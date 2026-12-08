@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { CheckCircle2, Edit3, Plus, Sparkles } from 'lucide-react';
+import { CheckCircle2, Edit3, Plus, Sparkles, Tag } from 'lucide-react';
 import { createClient } from '@/lib/supabase/client';
 
 function toSlug(text) {
@@ -12,8 +12,13 @@ function toSlug(text) {
     .replace(/^-+|-+$/g, '');
 }
 
-export default function AdminBatchesClient({ exams, initialBatches }) {
+export default function AdminBatchesClient({
+  exams,
+  initialBatches,
+  initialCoupons = [],
+}) {
   const [batches, setBatches] = useState(initialBatches);
+  const [coupons, setCoupons] = useState(initialCoupons);
   const [editingId, setEditingId] = useState(null);
   const [planType, setPlanType] = useState('batch');
   const [examId, setExamId] = useState(exams[0]?.id ?? '');
@@ -26,6 +31,14 @@ export default function AdminBatchesClient({ exams, initialBatches }) {
   const [saving, setSaving] = useState(false);
   const [statusMsg, setStatusMsg] = useState('');
   const [errorMsg, setErrorMsg] = useState('');
+
+  // Coupon form state
+  const [couponCode, setCouponCode] = useState('');
+  const [discountType, setDiscountType] = useState('percent');
+  const [discountValue, setDiscountValue] = useState(20);
+  const [maxUses, setMaxUses] = useState(100);
+  const [expiresAt, setExpiresAt] = useState('');
+  const [savingCoupon, setSavingCoupon] = useState(false);
 
   function resetForm() {
     setEditingId(null);
@@ -122,6 +135,58 @@ export default function AdminBatchesClient({ exams, initialBatches }) {
       setBatches((prev) =>
         prev.map((b) =>
           b.id === batch.id ? { ...b, is_published: !b.is_published } : b
+        )
+      );
+    }
+  }
+
+  async function handleCreateCoupon(e) {
+    e.preventDefault();
+    setSavingCoupon(true);
+    setStatusMsg('');
+    setErrorMsg('');
+
+    try {
+      const supabase = createClient();
+      const { data, error } = await supabase
+        .from('coupons')
+        .insert({
+          code: couponCode.trim().toUpperCase(),
+          discount_type: discountType,
+          discount_value: Number(discountValue),
+          max_uses: maxUses ? Number(maxUses) : null,
+          used_count: 0,
+          expires_at: expiresAt ? new Date(expiresAt).toISOString() : null,
+          is_active: true,
+        })
+        .select('*')
+        .single();
+
+      if (error) {
+        setErrorMsg(error.message);
+        return;
+      }
+
+      setCoupons((prev) => [data, ...prev]);
+      setCouponCode('');
+      setExpiresAt('');
+      setStatusMsg(`Created coupon code "${data.code}".`);
+    } finally {
+      setSavingCoupon(false);
+    }
+  }
+
+  async function toggleCouponActive(coupon) {
+    const supabase = createClient();
+    const { error } = await supabase
+      .from('coupons')
+      .update({ is_active: !coupon.is_active })
+      .eq('id', coupon.id);
+
+    if (!error) {
+      setCoupons((prev) =>
+        prev.map((c) =>
+          c.id === coupon.id ? { ...c, is_active: !c.is_active } : c
         )
       );
     }
@@ -325,6 +390,120 @@ export default function AdminBatchesClient({ exams, initialBatches }) {
           );
         })}
       </div>
+
+      {/* Coupon Codes Section */}
+      <section className="space-y-4 border-t border-slate-800 pt-8">
+        <div>
+          <h2 className="flex items-center gap-2 text-xl font-bold text-white">
+            <Tag className="h-5 w-5 text-indigo-400" />
+            <span>Coupon Codes</span>
+          </h2>
+          <p className="mt-1 text-xs text-slate-400">
+            Create percentage or flat INR promo codes and manage active status.
+          </p>
+        </div>
+
+        <form
+          onSubmit={handleCreateCoupon}
+          className="grid gap-3 rounded-2xl border border-slate-800 bg-slate-900/80 p-5 sm:grid-cols-2 lg:grid-cols-6"
+        >
+          <input
+            type="text"
+            required
+            value={couponCode}
+            onChange={(e) => setCouponCode(e.target.value.toUpperCase())}
+            placeholder="CODE (e.g. LAUNCH50)"
+            className="rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm uppercase text-white"
+          />
+
+          <select
+            value={discountType}
+            onChange={(e) => setDiscountType(e.target.value)}
+            className="rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white"
+          >
+            <option value="percent">Percent (%)</option>
+            <option value="flat">Flat (₹)</option>
+          </select>
+
+          <input
+            type="number"
+            required
+            min={1}
+            value={discountValue}
+            onChange={(e) => setDiscountValue(e.target.value)}
+            placeholder="Value"
+            className="rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white"
+          />
+
+          <input
+            type="number"
+            min={1}
+            value={maxUses}
+            onChange={(e) => setMaxUses(e.target.value)}
+            placeholder="Max Uses"
+            className="rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white"
+          />
+
+          <input
+            type="datetime-local"
+            value={expiresAt}
+            onChange={(e) => setExpiresAt(e.target.value)}
+            className="rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white"
+          />
+
+          <button
+            type="submit"
+            disabled={savingCoupon}
+            className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-indigo-600 px-4 py-2 text-sm font-semibold text-white hover:bg-indigo-500 disabled:opacity-50"
+          >
+            <Plus className="h-4 w-4" />
+            <span>{savingCoupon ? 'Adding...' : 'Add Coupon'}</span>
+          </button>
+        </form>
+
+        <div className="overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/70">
+          {coupons.length > 0 ? (
+            <div className="divide-y divide-slate-800">
+              {coupons.map((c) => (
+                <div
+                  key={c.id}
+                  className="flex flex-wrap items-center justify-between gap-3 px-5 py-3 text-sm"
+                >
+                  <div>
+                    <p className="font-mono font-bold text-white">{c.code}</p>
+                    <p className="text-xs text-slate-400">
+                      {c.discount_type === 'percent'
+                        ? `${c.discount_value}% off`
+                        : `₹${c.discount_value} flat off`}{' '}
+                      • Used {c.used_count ?? 0}
+                      {c.max_uses ? ` / ${c.max_uses}` : ''}
+                      {c.expires_at
+                        ? ` • Expires ${new Date(c.expires_at).toLocaleDateString('en-IN')}`
+                        : ' • No expiry'}
+                    </p>
+                  </div>
+
+                  <button
+                    type="button"
+                    onClick={() => toggleCouponActive(c)}
+                    className={`rounded-lg px-3 py-1 text-xs font-semibold ${
+                      c.is_active
+                        ? 'bg-emerald-500/15 text-emerald-300'
+                        : 'bg-slate-800 text-slate-400'
+                    }`}
+                  >
+                    {c.is_active ? 'Active' : 'Inactive'}
+                  </button>
+                </div>
+              ))}
+            </div>
+          ) : (
+            <p className="p-6 text-center text-xs text-slate-400">
+              No coupon codes created yet.
+            </p>
+          )}
+        </div>
+      </section>
     </div>
   );
 }

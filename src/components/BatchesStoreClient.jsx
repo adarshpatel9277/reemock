@@ -8,6 +8,8 @@ import {
   Crown,
   ShieldCheck,
   Sparkles,
+  Tag,
+  X,
   Zap,
 } from 'lucide-react';
 
@@ -38,9 +40,90 @@ export default function BatchesStoreClient({
   const [error, setError] = useState('');
   const [successMsg, setSuccessMsg] = useState('');
 
+  // Coupon state
+  const [couponInput, setCouponInput] = useState('');
+  const [applyingCoupon, setApplyingCoupon] = useState(false);
+  const [appliedCode, setAppliedCode] = useState('');
+  const [couponFeedback, setCouponFeedback] = useState('');
+  const [couponError, setCouponError] = useState('');
+  const [discountsByBatch, setDiscountsByBatch] = useState({});
+
   const activeSet = new Set(activeBatchIds);
   const passes = batches.filter((b) => b.plan_type === 'all_access_pass');
-  const individualBatches = batches.filter((b) => b.plan_type !== 'all_access_pass');
+  const individualBatches = batches.filter(
+    (b) => b.plan_type !== 'all_access_pass'
+  );
+
+  async function handleApplyCoupon(e) {
+    e.preventDefault();
+    const code = couponInput.trim().toUpperCase();
+    setCouponError('');
+    setCouponFeedback('');
+
+    if (!code) {
+      setCouponError('Please enter a coupon code.');
+      return;
+    }
+
+    if (batches.length === 0) {
+      setCouponError('No published plans available to apply this coupon.');
+      return;
+    }
+
+    setApplyingCoupon(true);
+    try {
+      const results = await Promise.all(
+        batches.map(async (batch) => {
+          const res = await fetch('/api/coupons/validate', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ code, batchId: batch.id }),
+          });
+          const data = await res.json();
+          return { batchId: batch.id, ok: res.ok, data };
+        })
+      );
+
+      const firstValid = results.find((r) => r.ok && r.data?.valid);
+      if (!firstValid) {
+        setAppliedCode('');
+        setDiscountsByBatch({});
+        setCouponError(
+          results[0]?.data?.message || 'Invalid or expired coupon code.'
+        );
+        return;
+      }
+
+      const nextMap = {};
+      results.forEach((r) => {
+        if (r.ok && r.data?.valid) {
+          nextMap[r.batchId] = {
+            discountInr: r.data.discountInr,
+            finalPriceInr: r.data.finalPriceInr,
+          };
+        }
+      });
+
+      setAppliedCode(code);
+      setCouponInput(code);
+      setDiscountsByBatch(nextMap);
+      setCouponFeedback(
+        `Coupon "${code}" applied! Discounted prices are shown on each plan below.`
+      );
+    } catch {
+      setCouponError('Could not validate coupon. Please try again.');
+    } finally {
+      setApplyingCoupon(false);
+    }
+  }
+
+  function clearCoupon() {
+    setCouponInput('');
+    setAppliedCode('');
+    setDiscountsByBatch({});
+    setCouponFeedback('');
+    setCouponError('');
+  }
 
   async function handleBuy(batch) {
     if (!PAYMENTS_ENABLED) return;
@@ -64,7 +147,10 @@ export default function BatchesStoreClient({
       const res = await fetch('/api/razorpay/order', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ batchId: batch.id }),
+        body: JSON.stringify({
+          batchId: batch.id,
+          couponCode: appliedCode || undefined,
+        }),
       });
 
       const data = await res.json();
@@ -88,10 +174,32 @@ export default function BatchesStoreClient({
         theme: {
           color: '#4f46e5',
         },
-        handler: () => {
-          setSuccessMsg(
-            `Payment successful for "${batch.title}"! Your enrollment is activating now.`
-          );
+        handler: async (response) => {
+          try {
+            const verifyRes = await fetch('/api/razorpay/verify', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({
+                razorpay_order_id: response.razorpay_order_id,
+                razorpay_payment_id: response.razorpay_payment_id,
+                razorpay_signature: response.razorpay_signature,
+                couponCode: appliedCode || undefined,
+              }),
+            });
+            if (verifyRes.ok) {
+              setSuccessMsg(
+                `Payment verified for "${batch.title}"! Your plan is now active.`
+              );
+            } else {
+              setSuccessMsg(
+                `Payment received for "${batch.title}"! Your enrollment is activating now.`
+              );
+            }
+          } catch {
+            setSuccessMsg(
+              `Payment received for "${batch.title}"! Your enrollment is activating now.`
+            );
+          }
           router.refresh();
           setTimeout(() => router.refresh(), 2500);
         },
@@ -107,6 +215,37 @@ export default function BatchesStoreClient({
     } finally {
       setLoadingId(null);
     }
+  }
+
+  function renderPlanPrice(item, isLarge) {
+    const discount = discountsByBatch[item.id];
+    const hasDiscount = Boolean(discount && discount.discountInr > 0);
+    const finalPrice = hasDiscount ? discount.finalPriceInr : item.price_inr;
+
+    return (
+      <div className={isLarge ? 'mt-5' : 'mt-4'}>
+        <div className="flex flex-wrap items-baseline gap-2">
+          {hasDiscount && (
+            <span className="text-base font-semibold text-slate-500 line-through">
+              ₹{item.price_inr}
+            </span>
+          )}
+          <span
+            className={`${isLarge ? 'text-3xl' : 'text-2xl'} font-extrabold text-white`}
+          >
+            ₹{finalPrice}
+          </span>
+          <span className="text-xs text-slate-400">
+            / {item.validity_days} days
+          </span>
+        </div>
+        {hasDiscount && (
+          <p className="mt-1 text-xs font-semibold text-emerald-300">
+            Save ₹{discount.discountInr} with {appliedCode}
+          </p>
+        )}
+      </div>
+    );
   }
 
   function renderPlanAction(item, isActive, isPass) {
@@ -134,6 +273,9 @@ export default function BatchesStoreClient({
       );
     }
 
+    const discount = discountsByBatch[item.id];
+    const payablePrice = discount ? discount.finalPriceInr : item.price_inr;
+
     return (
       <button
         type="button"
@@ -149,14 +291,14 @@ export default function BatchesStoreClient({
         <span>
           {loadingId === item.id
             ? 'Starting Checkout...'
-            : `Buy Now — ₹${item.price_inr}`}
+            : `Buy Now — ₹${payablePrice}`}
         </span>
       </button>
     );
   }
 
   return (
-    <div className="space-y-10">
+    <div className="space-y-8">
       {!PAYMENTS_ENABLED && (
         <div className="flex items-center gap-2.5 rounded-xl border border-amber-500/30 bg-amber-500/10 px-4 py-3 text-sm text-amber-200">
           <Clock className="h-4 w-4 shrink-0 text-amber-400" />
@@ -166,6 +308,7 @@ export default function BatchesStoreClient({
           </span>
         </div>
       )}
+
       <div className="rounded-2xl border border-slate-800 bg-slate-900/80 p-6">
         <div className="flex flex-wrap items-center justify-between gap-4">
           <div>
@@ -188,6 +331,53 @@ export default function BatchesStoreClient({
             </span>
           )}
         </div>
+
+        {/* Coupon Code Bar */}
+        <form
+          onSubmit={handleApplyCoupon}
+          className="mt-5 border-t border-slate-800 pt-5"
+        >
+          <label className="mb-2 flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-slate-300">
+            <Tag className="h-3.5 w-3.5 text-indigo-400" />
+            <span>Have a Coupon Code?</span>
+          </label>
+          <div className="flex flex-wrap items-center gap-2">
+            <input
+              type="text"
+              value={couponInput}
+              onChange={(e) => setCouponInput(e.target.value.toUpperCase())}
+              placeholder="Enter promo code (e.g. NULL50)"
+              className="w-full max-w-xs rounded-xl border border-slate-700 bg-slate-950 px-3.5 py-2 text-sm uppercase text-white placeholder-slate-500 focus:border-indigo-500 focus:outline-none"
+            />
+            <button
+              type="submit"
+              disabled={applyingCoupon}
+              className="rounded-xl bg-indigo-600 px-4 py-2 text-sm font-semibold text-white transition hover:bg-indigo-500 disabled:opacity-50"
+            >
+              {applyingCoupon ? 'Checking...' : 'Apply'}
+            </button>
+            {appliedCode && (
+              <button
+                type="button"
+                onClick={clearCoupon}
+                className="inline-flex items-center gap-1 rounded-xl border border-slate-700 px-3 py-2 text-xs font-medium text-slate-300 hover:bg-slate-800"
+              >
+                <X className="h-3.5 w-3.5" />
+                Clear
+              </button>
+            )}
+          </div>
+          {couponFeedback && (
+            <p className="mt-2 text-xs font-medium text-emerald-300">
+              {couponFeedback}
+            </p>
+          )}
+          {couponError && (
+            <p className="mt-2 text-xs font-medium text-rose-300">
+              {couponError}
+            </p>
+          )}
+        </form>
       </div>
 
       {error && (
@@ -231,14 +421,7 @@ export default function BatchesStoreClient({
                       {plan.description ||
                         'Unlimited access to all exam mock tests, sectional tests, and PYQ PDFs.'}
                     </p>
-                    <div className="mt-5 flex items-baseline gap-1.5">
-                      <span className="text-3xl font-extrabold text-white">
-                        ₹{plan.price_inr}
-                      </span>
-                      <span className="text-xs text-slate-400">
-                        / {plan.validity_days} days
-                      </span>
-                    </div>
+                    {renderPlanPrice(plan, true)}
                   </div>
 
                   {renderPlanAction(plan, isActive, true)}
@@ -274,14 +457,7 @@ export default function BatchesStoreClient({
                       {batch.description ||
                         'Targeted mock test series & bilingual PYQ material.'}
                     </p>
-                    <div className="mt-4 flex items-baseline gap-1.5">
-                      <span className="text-2xl font-extrabold text-white">
-                        ₹{batch.price_inr}
-                      </span>
-                      <span className="text-xs text-slate-400">
-                        / {batch.validity_days} days
-                      </span>
-                    </div>
+                    {renderPlanPrice(batch, false)}
                   </div>
 
                   {renderPlanAction(batch, isActive, false)}

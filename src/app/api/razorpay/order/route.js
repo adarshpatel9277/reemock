@@ -1,6 +1,8 @@
 import { NextResponse } from 'next/server';
 import Razorpay from 'razorpay';
 import { createClient } from '@/lib/supabase/server';
+import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
+import { validateCouponForPrice } from '@/lib/coupons';
 
 export async function POST(request) {
   try {
@@ -13,7 +15,7 @@ export async function POST(request) {
       return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
     }
 
-    const { batchId } = await request.json();
+    const { batchId, couponCode } = await request.json();
     if (!batchId) {
       return NextResponse.json(
         { error: 'batchId is required' },
@@ -21,23 +23,48 @@ export async function POST(request) {
       );
     }
 
-    const { data: batch, error: batchError } = await supabase
+    const db = hasServiceRoleKey() ? createAdminClient() : supabase;
+
+    const { data: batch, error: batchError } = await db
       .from('batches')
       .select('id, title, price_inr, is_published')
       .eq('id', batchId)
       .eq('is_published', true)
-      .single();
+      .maybeSingle();
 
     if (batchError || !batch) {
       return NextResponse.json({ error: 'Batch not found' }, { status: 404 });
     }
 
-    const priceInr = Number(batch.price_inr);
-    if (!Number.isFinite(priceInr) || priceInr <= 0) {
+    const basePriceInr = Number(batch.price_inr);
+    if (!Number.isFinite(basePriceInr) || basePriceInr <= 0) {
       return NextResponse.json(
         { error: 'Invalid batch price' },
         { status: 400 }
       );
+    }
+
+    let finalPriceInr = basePriceInr;
+    let discountInr = 0;
+    let appliedCouponId = null;
+    let appliedCode = null;
+
+    if (couponCode && String(couponCode).trim()) {
+      const validation = await validateCouponForPrice(
+        db,
+        couponCode,
+        basePriceInr
+      );
+      if (!validation.valid) {
+        return NextResponse.json(
+          { error: validation.message },
+          { status: 400 }
+        );
+      }
+      finalPriceInr = validation.finalPriceInr;
+      discountInr = validation.discountInr;
+      appliedCouponId = validation.couponId;
+      appliedCode = validation.code;
     }
 
     const keyId = process.env.NEXT_PUBLIC_RAZORPAY_KEY_ID;
@@ -54,7 +81,7 @@ export async function POST(request) {
       key_secret: keySecret,
     });
 
-    const amountPaise = Math.round(priceInr * 100);
+    const amountPaise = Math.round(finalPriceInr * 100);
     const order = await razorpay.orders.create({
       amount: amountPaise,
       currency: 'INR',
@@ -62,16 +89,18 @@ export async function POST(request) {
       notes: {
         user_id: user.id,
         batch_id: batch.id,
+        coupon_id: appliedCouponId || '',
+        coupon_code: appliedCode || '',
       },
     });
 
-    const { error: paymentInsertError } = await supabase
+    const { error: paymentInsertError } = await db
       .from('payments')
       .insert({
         user_id: user.id,
         batch_id: batch.id,
         razorpay_order_id: order.id,
-        amount_inr: priceInr,
+        amount_inr: finalPriceInr,
         status: 'created',
       });
 
@@ -86,6 +115,9 @@ export async function POST(request) {
       orderId: order.id,
       amount: order.amount,
       keyId,
+      finalPriceInr,
+      discountInr,
+      couponCode: appliedCode,
     });
   } catch {
     return NextResponse.json(

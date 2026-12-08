@@ -13,6 +13,11 @@ import {
 import { createClient } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import { getActiveEnrollments, hasContentAccess } from '@/lib/access';
+import {
+  aggregateWeakSections,
+  computeIstPracticeStreak,
+} from '@/lib/analytics';
+import StudentAnalytics from '@/components/StudentAnalytics';
 
 export const dynamic = 'force-dynamic';
 
@@ -49,7 +54,7 @@ export default async function DashboardPage() {
         .eq('user_id', user.id)
         .eq('status', 'submitted')
         .order('submitted_at', { ascending: false })
-        .limit(10),
+        .limit(30),
     ]);
 
   const studentName =
@@ -70,7 +75,23 @@ export default async function DashboardPage() {
       .order('created_at', { ascending: false });
     tests = retry.data ?? [];
   }
-  const attempts = attemptsRes.data ?? [];
+  const allSubmittedAttempts = attemptsRes.data ?? [];
+  const attempts = allSubmittedAttempts.slice(0, 10);
+  const streakDays = computeIstPracticeStreak(
+    allSubmittedAttempts.map((a) => a.submitted_at)
+  );
+
+  let weakSections = [];
+  if (allSubmittedAttempts.length > 0) {
+    const attemptIds = allSubmittedAttempts.map((a) => a.id);
+    const analyticsDb = hasServiceRoleKey() ? createAdminClient() : supabase;
+    const { data: answerRows } = await analyticsDb
+      .from('attempt_answers')
+      .select('selected_option, questions(section_name, correct_option)')
+      .in('attempt_id', attemptIds);
+    weakSections = aggregateWeakSections(answerRows);
+  }
+
   const hasAllAccess = activeEnrollments.some(
     (e) => e.batches?.plan_type === 'all_access_pass'
   );
@@ -176,6 +197,13 @@ export default async function DashboardPage() {
           </div>
         )}
       </section>
+
+      {/* Performance Analytics */}
+      <StudentAnalytics
+        trendAttempts={allSubmittedAttempts.slice(0, 8)}
+        weakSections={weakSections}
+        streakDays={streakDays}
+      />
 
       {/* Available Mock Tests */}
       <section>

@@ -7,6 +7,7 @@ import {
   Bookmark,
   CheckCircle2,
   Clock,
+  Flag,
   Languages,
   MinusCircle,
   Target,
@@ -22,6 +23,13 @@ function formatDuration(sec) {
   return `${mins}m ${rem}s`;
 }
 
+const REPORT_PRESETS = [
+  'Wrong Answer Key',
+  'Hindi Translation Error',
+  'Typo / Unclear Question',
+  'Custom Note',
+];
+
 export default function ResultSolutionsClient({
   test,
   attempt,
@@ -34,6 +42,12 @@ export default function ResultSolutionsClient({
   const [bookmarkedSet, setBookmarkedSet] = useState(
     () => new Set(initialBookmarkedIds)
   );
+  const [reportingQuestionId, setReportingQuestionId] = useState(null);
+  const [reportPreset, setReportPreset] = useState(REPORT_PRESETS[0]);
+  const [reportNote, setReportNote] = useState('');
+  const [reportBusy, setReportBusy] = useState(false);
+  const [reportedIds, setReportedIds] = useState(() => new Set());
+  const [reportError, setReportError] = useState('');
 
   const sectionSummary = useMemo(() => {
     const grouped = {};
@@ -78,6 +92,58 @@ export default function ResultSolutionsClient({
       if (!error) {
         setBookmarkedSet((prev) => new Set(prev).add(questionId));
       }
+    }
+  }
+
+  function openReportForm(questionId) {
+    setReportError('');
+    if (reportingQuestionId === questionId) {
+      setReportingQuestionId(null);
+      return;
+    }
+    setReportingQuestionId(questionId);
+    setReportPreset(REPORT_PRESETS[0]);
+    setReportNote('');
+  }
+
+  async function submitQuestionReport(e, questionId) {
+    e.preventDefault();
+    setReportError('');
+
+    const trimmedNote = reportNote.trim();
+    const finalReason =
+      reportPreset === 'Custom Note'
+        ? trimmedNote
+        : trimmedNote
+          ? `${reportPreset}: ${trimmedNote}`
+          : reportPreset;
+
+    if (!finalReason) {
+      setReportError('Please enter a brief description of the issue.');
+      return;
+    }
+
+    setReportBusy(true);
+    try {
+      const supabase = createClient();
+      const { error } = await supabase.from('question_reports').insert({
+        user_id: userId,
+        question_id: questionId,
+        test_id: test.id,
+        reason: finalReason,
+        status: 'open',
+      });
+
+      if (error) {
+        setReportError(error.message);
+        return;
+      }
+
+      setReportedIds((prev) => new Set(prev).add(questionId));
+      setReportingQuestionId(null);
+      setReportNote('');
+    } finally {
+      setReportBusy(false);
     }
   }
 
@@ -284,22 +350,40 @@ export default function ResultSolutionsClient({
                   )}
                 </div>
 
-                <button
-                  type="button"
-                  onClick={() => toggleBookmark(q.id)}
-                  className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1 text-xs font-medium transition ${
-                    isBookmarked
-                      ? 'border-amber-500/50 bg-amber-500/15 text-amber-300'
-                      : 'border-slate-700 bg-slate-950 text-slate-300 hover:border-slate-600'
-                  }`}
-                >
-                  <Bookmark
-                    className={`h-3.5 w-3.5 ${
-                      isBookmarked ? 'fill-amber-400 text-amber-400' : ''
+                <div className="flex items-center gap-2">
+                  <button
+                    type="button"
+                    onClick={() => openReportForm(q.id)}
+                    disabled={reportedIds.has(q.id)}
+                    className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1 text-xs font-medium transition ${
+                      reportedIds.has(q.id)
+                        ? 'border-emerald-500/40 bg-emerald-500/10 text-emerald-300'
+                        : 'border-slate-700 bg-slate-950 text-slate-300 hover:border-rose-500/50 hover:text-rose-300'
                     }`}
-                  />
-                  <span>{isBookmarked ? 'Bookmarked' : 'Bookmark'}</span>
-                </button>
+                  >
+                    <Flag className="h-3.5 w-3.5" />
+                    <span>
+                      {reportedIds.has(q.id) ? 'Reported' : 'Report Issue'}
+                    </span>
+                  </button>
+
+                  <button
+                    type="button"
+                    onClick={() => toggleBookmark(q.id)}
+                    className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1 text-xs font-medium transition ${
+                      isBookmarked
+                        ? 'border-amber-500/50 bg-amber-500/15 text-amber-300'
+                        : 'border-slate-700 bg-slate-950 text-slate-300 hover:border-slate-600'
+                    }`}
+                  >
+                    <Bookmark
+                      className={`h-3.5 w-3.5 ${
+                        isBookmarked ? 'fill-amber-400 text-amber-400' : ''
+                      }`}
+                    />
+                    <span>{isBookmarked ? 'Bookmarked' : 'Bookmark'}</span>
+                  </button>
+                </div>
               </div>
 
               <p className="mt-3 whitespace-pre-wrap text-sm font-medium leading-relaxed text-white">
@@ -359,6 +443,63 @@ export default function ResultSolutionsClient({
                   </span>
                   {explanation}
                 </div>
+              )}
+
+              {reportingQuestionId === q.id && (
+                <form
+                  onSubmit={(e) => submitQuestionReport(e, q.id)}
+                  className="mt-4 space-y-3 rounded-xl border border-rose-500/30 bg-slate-950/90 p-3.5"
+                >
+                  <p className="text-xs font-semibold text-rose-200">
+                    Report Question Issue
+                  </p>
+                  <div className="flex flex-wrap gap-1.5">
+                    {REPORT_PRESETS.map((preset) => (
+                      <button
+                        key={preset}
+                        type="button"
+                        onClick={() => setReportPreset(preset)}
+                        className={`rounded-lg px-2.5 py-1 text-xs font-medium transition ${
+                          reportPreset === preset
+                            ? 'bg-rose-600 text-white'
+                            : 'border border-slate-700 bg-slate-900 text-slate-300 hover:border-slate-600'
+                        }`}
+                      >
+                        {preset}
+                      </button>
+                    ))}
+                  </div>
+                  <input
+                    type="text"
+                    value={reportNote}
+                    onChange={(e) => setReportNote(e.target.value)}
+                    placeholder={
+                      reportPreset === 'Custom Note'
+                        ? 'Describe the issue...'
+                        : 'Optional note (e.g. option B should be 120)...'
+                    }
+                    className="w-full rounded-lg border border-slate-700 bg-slate-900 px-3 py-1.5 text-xs text-white placeholder-slate-500 focus:border-indigo-500 focus:outline-none"
+                  />
+                  {reportError && (
+                    <p className="text-xs text-rose-300">{reportError}</p>
+                  )}
+                  <div className="flex items-center justify-end gap-2">
+                    <button
+                      type="button"
+                      onClick={() => setReportingQuestionId(null)}
+                      className="rounded-lg border border-slate-700 px-3 py-1 text-xs text-slate-300 hover:bg-slate-800"
+                    >
+                      Cancel
+                    </button>
+                    <button
+                      type="submit"
+                      disabled={reportBusy}
+                      className="rounded-lg bg-rose-600 px-3 py-1 text-xs font-semibold text-white hover:bg-rose-500 disabled:opacity-50"
+                    >
+                      {reportBusy ? 'Submitting...' : 'Submit Report'}
+                    </button>
+                  </div>
+                </form>
               )}
             </div>
           );

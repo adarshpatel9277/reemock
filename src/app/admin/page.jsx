@@ -10,6 +10,7 @@ import {
 } from 'lucide-react';
 import { createClient } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
+import AdminReportsList from '@/components/AdminReportsList';
 
 export const dynamic = 'force-dynamic';
 
@@ -18,7 +19,7 @@ export default async function AdminOverviewPage() {
   const db = hasServiceRoleKey() ? createAdminClient() : supabase;
   const nowIso = new Date().toISOString();
 
-  const [studentsRes, testsRes, enrollmentsRes, paymentsRes] =
+  const [studentsRes, testsRes, enrollmentsRes, paymentsRes, reportsRes] =
     await Promise.all([
       db
         .from('profiles')
@@ -36,7 +37,39 @@ export default async function AdminOverviewPage() {
         .from('payments')
         .select('amount_inr')
         .eq('status', 'paid'),
+      db
+        .from('question_reports')
+        .select(
+          'id, user_id, question_id, test_id, reason, status, created_at, questions(question_en, question_hi, section_name)'
+        )
+        .eq('status', 'open')
+        .order('created_at', { ascending: false })
+        .limit(50),
     ]);
+
+  const rawReports = reportsRes.data ?? [];
+  const reporterIds = Array.from(
+    new Set(rawReports.map((r) => r.user_id).filter(Boolean))
+  );
+  const nameByUserId = {};
+  if (reporterIds.length > 0) {
+    const { data: reporterProfiles } = await db
+      .from('profiles')
+      .select('id, full_name')
+      .in('id', reporterIds);
+    (reporterProfiles ?? []).forEach((p) => {
+      nameByUserId[p.id] = p.full_name || 'Student';
+    });
+  }
+
+  const openReports = rawReports.map((r) => ({
+    id: r.id,
+    reason: r.reason,
+    studentName: nameByUserId[r.user_id] || 'Student',
+    sectionName: r.questions?.section_name || '',
+    questionText:
+      r.questions?.question_en || r.questions?.question_hi || 'Question removed',
+  }));
 
   const totalStudents = studentsRes.count ?? 0;
   const publishedTests = testsRes.count ?? 0;
@@ -152,6 +185,8 @@ export default async function AdminOverviewPage() {
           </span>
         </Link>
       </div>
+
+      <AdminReportsList initialReports={openReports} />
     </div>
   );
 }

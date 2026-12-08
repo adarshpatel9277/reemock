@@ -68,6 +68,8 @@ export async function POST(request) {
       );
     }
 
+    const alreadyPaid = payment.status === 'paid';
+
     await admin
       .from('payments')
       .update({
@@ -75,6 +77,23 @@ export async function POST(request) {
         razorpay_payment_id: razorpayPaymentId,
       })
       .eq('id', payment.id);
+
+    const couponCodeFromNotes =
+      paymentEntity?.notes?.coupon_code || orderEntity?.notes?.coupon_code;
+    if (!alreadyPaid && couponCodeFromNotes) {
+      const normalized = String(couponCodeFromNotes).trim().toUpperCase();
+      const { data: coupon } = await admin
+        .from('coupons')
+        .select('id, used_count')
+        .eq('code', normalized)
+        .maybeSingle();
+      if (coupon) {
+        await admin
+          .from('coupons')
+          .update({ used_count: Number(coupon.used_count || 0) + 1 })
+          .eq('id', coupon.id);
+      }
+    }
 
     const { data: batch } = await admin
       .from('batches')

@@ -8,11 +8,15 @@ export default async function AdminBatchesPage() {
   const supabase = await createClient();
   const db = hasServiceRoleKey() ? createAdminClient() : supabase;
 
-  const [examsRes, batchesRes] = await Promise.all([
+  const [examsRes, batchesRes, couponsRes] = await Promise.all([
     db.from('exams').select('id, name').order('name', { ascending: true }),
     db
       .from('batches')
       .select('*, exams(name)')
+      .order('created_at', { ascending: false }),
+    db
+      .from('coupons')
+      .select('*')
       .order('created_at', { ascending: false }),
   ]);
 
@@ -20,6 +24,7 @@ export default async function AdminBatchesPage() {
     <AdminBatchesClient
       exams={examsRes.data ?? []}
       initialBatches={batchesRes.data ?? []}
+      initialCoupons={couponsRes.data ?? []}
     />
   );
 }
