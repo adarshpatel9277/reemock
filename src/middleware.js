@@ -1,5 +1,6 @@
 import { createServerClient } from '@supabase/ssr';
 import { NextResponse } from 'next/server';
+import { getUserRole } from '@/lib/supabase/admin';
 
 const PROTECTED_PREFIXES = ['/dashboard', '/test', '/bookmarks', '/admin'];
 
@@ -47,13 +48,9 @@ export async function middleware(request) {
     (pathname === '/admin' || pathname.startsWith('/admin/')) &&
     user
   ) {
-    const { data: profile } = await supabase
-      .from('profiles')
-      .select('role')
-      .eq('id', user.id)
-      .single();
+    const role = await getUserRole(supabase, user.id);
 
-    if (profile?.role !== 'admin') {
+    if (role !== 'admin') {
       const dashboardUrl = request.nextUrl.clone();
       dashboardUrl.pathname = '/dashboard';
       return NextResponse.redirect(dashboardUrl);

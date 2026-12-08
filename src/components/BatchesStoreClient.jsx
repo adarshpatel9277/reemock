@@ -4,11 +4,14 @@ import { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import {
   CheckCircle2,
+  Clock,
   Crown,
   ShieldCheck,
   Sparkles,
   Zap,
 } from 'lucide-react';
+
+const PAYMENTS_ENABLED = false;
 
 function loadRazorpayScript() {
   return new Promise((resolve) => {
@@ -40,6 +43,7 @@ export default function BatchesStoreClient({
   const individualBatches = batches.filter((b) => b.plan_type !== 'all_access_pass');
 
   async function handleBuy(batch) {
+    if (!PAYMENTS_ENABLED) return;
     setError('');
     setSuccessMsg('');
 
@@ -105,8 +109,63 @@ export default function BatchesStoreClient({
     }
   }
 
+  function renderPlanAction(item, isActive, isPass) {
+    if (isActive) {
+      return (
+        <div
+          className={`${isPass ? 'mt-6 py-2.5' : 'mt-5 py-2'} inline-flex items-center justify-center gap-2 rounded-xl border border-emerald-500/40 bg-emerald-500/15 px-4 text-sm font-semibold text-emerald-300`}
+        >
+          <CheckCircle2 className="h-4 w-4" />
+          <span>Already Active</span>
+        </div>
+      );
+    }
+
+    if (!PAYMENTS_ENABLED) {
+      return (
+        <button
+          type="button"
+          disabled
+          className={`${isPass ? 'mt-6 py-2.5' : 'mt-5 py-2'} inline-flex cursor-not-allowed items-center justify-center gap-2 rounded-xl border border-slate-700 bg-slate-800/70 px-4 text-xs font-semibold text-slate-300 opacity-80 sm:text-sm`}
+        >
+          <Clock className="h-4 w-4 text-amber-400" />
+          <span>Coming Soon — Payments Opening Shortly</span>
+        </button>
+      );
+    }
+
+    return (
+      <button
+        type="button"
+        disabled={loadingId === item.id}
+        onClick={() => handleBuy(item)}
+        className={
+          isPass
+            ? 'mt-6 inline-flex items-center justify-center gap-2 rounded-xl bg-indigo-600 px-4 py-2.5 text-sm font-semibold text-white shadow-lg shadow-indigo-600/30 transition hover:bg-indigo-500 disabled:opacity-50'
+            : 'mt-5 inline-flex items-center justify-center gap-2 rounded-xl border border-indigo-500/50 bg-indigo-600/90 px-4 py-2 text-sm font-semibold text-white transition hover:bg-indigo-500 disabled:opacity-50'
+        }
+      >
+        {isPass && <Zap className="h-4 w-4" />}
+        <span>
+          {loadingId === item.id
+            ? 'Starting Checkout...'
+            : `Buy Now — ₹${item.price_inr}`}
+        </span>
+      </button>
+    );
+  }
+
   return (
     <div className="space-y-10">
+      {!PAYMENTS_ENABLED && (
+        <div className="flex items-center gap-2.5 rounded-xl border border-amber-500/30 bg-amber-500/10 px-4 py-3 text-sm text-amber-200">
+          <Clock className="h-4 w-4 shrink-0 text-amber-400" />
+          <span>
+            Paid batches &amp; All-Access Pass checkout is launching soon. Enjoy
+            our Free Mock Tests &amp; PYQs right now!
+          </span>
+        </div>
+      )}
       <div className="rounded-2xl border border-slate-800 bg-slate-900/80 p-6">
         <div className="flex flex-wrap items-center justify-between gap-4">
           <div>
@@ -182,26 +241,7 @@ export default function BatchesStoreClient({
                     </div>
                   </div>
 
-                  {isActive ? (
-                    <div className="mt-6 inline-flex items-center justify-center gap-2 rounded-xl border border-emerald-500/40 bg-emerald-500/15 px-4 py-2.5 text-sm font-semibold text-emerald-300">
-                      <CheckCircle2 className="h-4 w-4" />
-                      <span>Already Active</span>
-                    </div>
-                  ) : (
-                    <button
-                      type="button"
-                      disabled={loadingId === plan.id}
-                      onClick={() => handleBuy(plan)}
-                      className="mt-6 inline-flex items-center justify-center gap-2 rounded-xl bg-indigo-600 px-4 py-2.5 text-sm font-semibold text-white shadow-lg shadow-indigo-600/30 transition hover:bg-indigo-500 disabled:opacity-50"
-                    >
-                      <Zap className="h-4 w-4" />
-                      <span>
-                        {loadingId === plan.id
-                          ? 'Starting Checkout...'
-                          : `Buy Now — ₹${plan.price_inr}`}
-                      </span>
-                    </button>
-                  )}
+                  {renderPlanAction(plan, isActive, true)}
                 </div>
               );
             })}
@@ -244,25 +284,7 @@ export default function BatchesStoreClient({
                     </div>
                   </div>
 
-                  {isActive ? (
-                    <div className="mt-5 inline-flex items-center justify-center gap-2 rounded-xl border border-emerald-500/40 bg-emerald-500/15 px-4 py-2 text-sm font-semibold text-emerald-300">
-                      <CheckCircle2 className="h-4 w-4" />
-                      <span>Already Active</span>
-                    </div>
-                  ) : (
-                    <button
-                      type="button"
-                      disabled={loadingId === batch.id}
-                      onClick={() => handleBuy(batch)}
-                      className="mt-5 inline-flex items-center justify-center gap-2 rounded-xl border border-indigo-500/50 bg-indigo-600/90 px-4 py-2 text-sm font-semibold text-white transition hover:bg-indigo-500 disabled:opacity-50"
-                    >
-                      <span>
-                        {loadingId === batch.id
-                          ? 'Starting Checkout...'
-                          : `Buy Now — ₹${batch.price_inr}`}
-                      </span>
-                    </button>
-                  )}
+                  {renderPlanAction(batch, isActive, false)}
                 </div>
               );
             })}

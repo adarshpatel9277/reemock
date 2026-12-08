@@ -2,12 +2,14 @@ import { notFound, redirect } from 'next/navigation';
 import Navbar from '@/components/Navbar';
 import ResultSolutionsClient from '@/components/ResultSolutionsClient';
 import { createClient } from '@/lib/supabase/server';
+import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 
 export const dynamic = 'force-dynamic';
 
 export default async function TestResultPage({ params }) {
   const { testId, attemptId } = await params;
   const supabase = await createClient();
+  const fallback = hasServiceRoleKey() ? createAdminClient() : null;
 
   const {
     data: { user },
@@ -23,7 +25,7 @@ export default async function TestResultPage({ params }) {
         .from('mock_tests')
         .select('id, title, positive_marks, negative_marks')
         .eq('id', testId)
-        .single(),
+        .maybeSingle(),
       supabase
         .from('test_attempts')
         .select(
@@ -32,7 +34,7 @@ export default async function TestResultPage({ params }) {
         .eq('id', attemptId)
         .eq('test_id', testId)
         .eq('user_id', user.id)
-        .single(),
+        .maybeSingle(),
       supabase
         .from('questions')
         .select(
@@ -50,8 +52,30 @@ export default async function TestResultPage({ params }) {
         .eq('user_id', user.id),
     ]);
 
-  if (!testRes.data || !attemptRes.data) {
+  let testData = testRes.data;
+  if (testRes.error && fallback) {
+    const retryTest = await fallback
+      .from('mock_tests')
+      .select('id, title, positive_marks, negative_marks')
+      .eq('id', testId)
+      .maybeSingle();
+    testData = retryTest.data ?? null;
+  }
+
+  if (!testData || !attemptRes.data) {
     notFound();
+  }
+
+  let questions = questionsRes.data ?? [];
+  if (questionsRes.error && fallback) {
+    const retryQuestions = await fallback
+      .from('questions')
+      .select(
+        'id, section_name, question_order, question_en, question_hi, options_en, options_hi, correct_option, explanation_en, explanation_hi, image_url'
+      )
+      .eq('test_id', testId)
+      .order('question_order', { ascending: true });
+    questions = retryQuestions.data ?? [];
   }
 
   const answerMap = {};
@@ -68,9 +92,9 @@ export default async function TestResultPage({ params }) {
       <Navbar />
       <main className="mx-auto max-w-6xl px-4 py-8 sm:px-6">
         <ResultSolutionsClient
-          test={testRes.data}
+          test={testData}
           attempt={attemptRes.data}
-          questions={questionsRes.data ?? []}
+          questions={questions}
           answerMap={answerMap}
           userId={user.id}
           initialBookmarkedIds={initialBookmarkedIds}

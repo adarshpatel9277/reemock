@@ -9,6 +9,7 @@ import {
 } from 'lucide-react';
 import Navbar from '@/components/Navbar';
 import { createClient } from '@/lib/supabase/server';
+import { getUserRole } from '@/lib/supabase/admin';
 
 export const dynamic = 'force-dynamic';
 
@@ -22,13 +23,9 @@ export default async function AdminLayout({ children }) {
     redirect('/sign-in?next=/admin');
   }
 
-  const { data: profile } = await supabase
-    .from('profiles')
-    .select('role')
-    .eq('id', user.id)
-    .single();
+  const role = await getUserRole(supabase, user.id);
 
-  if (profile?.role !== 'admin') {
+  if (role !== 'admin') {
     redirect('/dashboard');
   }
 

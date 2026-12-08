@@ -2,6 +2,7 @@ import Link from 'next/link';
 import {
   BookOpen,
   Bookmark,
+  ClipboardList,
   Crown,
   FileText,
   LayoutDashboard,
@@ -9,6 +10,7 @@ import {
   Terminal,
 } from 'lucide-react';
 import { createClient } from '@/lib/supabase/server';
+import { getUserRole } from '@/lib/supabase/admin';
 import SignOutButton from '@/components/SignOutButton';
 
 export default async function Navbar() {
@@ -21,12 +23,8 @@ export default async function Navbar() {
     user = data?.user ?? null;
 
     if (user) {
-      const { data: profile } = await supabase
-        .from('profiles')
-        .select('role')
-        .eq('id', user.id)
-        .single();
-      isAdmin = profile?.role === 'admin';
+      const role = await getUserRole(supabase, user.id);
+      isAdmin = role === 'admin';
     }
   } catch {
     user = null;
@@ -60,6 +58,13 @@ export default async function Navbar() {
                 <span>Dashboard</span>
               </Link>
               <Link
+                href="/mocks"
+                className="inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm font-medium text-slate-300 transition hover:bg-slate-800 hover:text-white"
+              >
+                <ClipboardList className="h-4 w-4 text-indigo-400" />
+                <span>Mock Tests</span>
+              </Link>
+              <Link
                 href="/pyq"
                 className="inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm font-medium text-slate-300 transition hover:bg-slate-800 hover:text-white"
               >
@@ -83,9 +88,9 @@ export default async function Navbar() {
               {isAdmin && (
                 <Link
                   href="/admin"
-                  className="inline-flex items-center gap-1.5 rounded-lg border border-indigo-500/30 bg-indigo-500/10 px-3 py-1.5 text-sm font-medium text-indigo-300 transition hover:bg-indigo-500/20"
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-indigo-500/40 bg-indigo-500/15 px-3 py-1.5 text-sm font-semibold text-indigo-200 transition hover:bg-indigo-500/25"
                 >
-                  <ShieldCheck className="h-4 w-4" />
+                  <ShieldCheck className="h-4 w-4 text-indigo-400" />
                   <span>Admin Panel</span>
                 </Link>
               )}
@@ -93,6 +98,13 @@ export default async function Navbar() {
             </>
           ) : (
             <>
+              <Link
+                href="/mocks"
+                className="inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm font-medium text-slate-300 transition hover:bg-slate-800 hover:text-white"
+              >
+                <ClipboardList className="h-4 w-4 text-indigo-400" />
+                <span>Mock Tests</span>
+              </Link>
               <Link
                 href="/pyq"
                 className="hidden items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm font-medium text-slate-300 transition hover:bg-slate-800 hover:text-white sm:inline-flex"

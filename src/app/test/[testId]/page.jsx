@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { notFound, redirect } from 'next/navigation';
 import { ArrowLeft, Crown, Lock } from 'lucide-react';
 import { createClient } from '@/lib/supabase/server';
+import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import { canAccessContent } from '@/lib/access';
 import CbtTestEngine from '@/components/CbtTestEngine';
 
@@ -10,6 +11,7 @@ export const dynamic = 'force-dynamic';
 export default async function TestPage({ params }) {
   const { testId } = await params;
   const supabase = await createClient();
+  const fallback = hasServiceRoleKey() ? createAdminClient() : null;
 
   const {
     data: { user },
@@ -19,13 +21,24 @@ export default async function TestPage({ params }) {
     redirect(`/sign-in?next=/test/${testId}`);
   }
 
-  const { data: test } = await supabase
+  let { data: test, error: testError } = await supabase
     .from('mock_tests')
     .select(
       'id, exam_id, batch_id, title, test_type, duration_minutes, positive_marks, negative_marks, is_free, is_published'
     )
     .eq('id', testId)
-    .single();
+    .maybeSingle();
+
+  if (testError && fallback) {
+    const retry = await fallback
+      .from('mock_tests')
+      .select(
+        'id, exam_id, batch_id, title, test_type, duration_minutes, positive_marks, negative_marks, is_free, is_published'
+      )
+      .eq('id', testId)
+      .maybeSingle();
+    test = retry.data ?? null;
+  }
 
   if (!test || !test.is_published) {
     notFound();
@@ -84,12 +97,24 @@ export default async function TestPage({ params }) {
       .from('profiles')
       .select('preferred_lang')
       .eq('id', user.id)
-      .single(),
+      .maybeSingle(),
     supabase
       .from('bookmarks')
       .select('question_id')
       .eq('user_id', user.id),
   ]);
+
+  let questions = questionsRes.data ?? [];
+  if (questionsRes.error && fallback) {
+    const retryQ = await fallback
+      .from('questions')
+      .select(
+        'id, test_id, section_name, question_order, question_en, question_hi, options_en, options_hi, image_url'
+      )
+      .eq('test_id', test.id)
+      .order('question_order', { ascending: true });
+    questions = retryQ.data ?? [];
+  }
 
   const initialBookmarkedIds = (bookmarksRes.data ?? []).map(
     (b) => b.question_id
@@ -98,7 +123,7 @@ export default async function TestPage({ params }) {
   return (
     <CbtTestEngine
       test={test}
-      questions={questionsRes.data ?? []}
+      questions={questions}
       userId={user.id}
       initialLang={profileRes.data?.preferred_lang ?? 'en'}
       initialBookmarkedIds={initialBookmarkedIds}

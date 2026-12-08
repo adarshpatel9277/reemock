@@ -14,6 +14,7 @@ import {
 } from 'lucide-react';
 import Navbar from '@/components/Navbar';
 import { createClient } from '@/lib/supabase/server';
+import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 
 const FALLBACK_TRACKS = [
   {
@@ -47,6 +48,7 @@ export default async function HomePage() {
 
   try {
     const supabase = await createClient();
+    const fallback = hasServiceRoleKey() ? createAdminClient() : null;
 
     const [catRes, testRes, batchRes] = await Promise.all([
       supabase
@@ -72,6 +74,38 @@ export default async function HomePage() {
     categories = catRes.data ?? [];
     freeTests = testRes.data ?? [];
     batches = batchRes.data ?? [];
+
+    if (fallback && (catRes.error || testRes.error || batchRes.error)) {
+      const [c2, t2, b2] = await Promise.all([
+        catRes.error
+          ? fallback
+              .from('exam_categories')
+              .select('id, name, slug, display_order, exams(id, name, slug, description, is_active)')
+              .order('display_order', { ascending: true })
+          : Promise.resolve(catRes),
+        testRes.error
+          ? fallback
+              .from('mock_tests')
+              .select('id, title, test_type, duration_minutes, positive_marks, negative_marks, exams(name, slug)')
+              .eq('is_free', true)
+              .eq('is_published', true)
+              .order('created_at', { ascending: false })
+              .limit(6)
+          : Promise.resolve(testRes),
+        batchRes.error
+          ? fallback
+              .from('batches')
+              .select('id, title, slug, plan_type, description, price_inr, validity_days, exams(name)')
+              .eq('is_published', true)
+              .order('plan_type', { ascending: false })
+              .order('price_inr', { ascending: true })
+              .limit(4)
+          : Promise.resolve(batchRes),
+      ]);
+      categories = c2.data ?? [];
+      freeTests = t2.data ?? [];
+      batches = b2.data ?? [];
+    }
   } catch {
     categories = [];
     freeTests = [];
@@ -107,11 +141,11 @@ export default async function HomePage() {
 
               <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
                 <Link
-                  href="#free-mocks"
+                  href="/mocks"
                   className="inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-indigo-600/30 transition hover:bg-indigo-500"
                 >
                   <Zap className="h-4 w-4" />
-                  <span>Start Free Mock</span>
+                  <span>Explore Mock Tests</span>
                   <ArrowRight className="h-4 w-4" />
                 </Link>
                 <Link
@@ -251,10 +285,10 @@ export default async function HomePage() {
                 </p>
               </div>
               <Link
-                href="/dashboard"
+                href="/mocks"
                 className="inline-flex items-center gap-1.5 text-sm font-semibold text-indigo-400 hover:text-indigo-300"
               >
-                <span>Open Student Dashboard</span>
+                <span>Browse All Mock Tests</span>
                 <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
@@ -272,7 +306,7 @@ export default async function HomePage() {
                           FREE
                         </span>
                         <span className="text-xs font-medium uppercase text-slate-400">
-                          {test.test_type.replace('_', ' ')}
+                          {(test.test_type || 'full_mock').replace(/_/g, ' ')}
                         </span>
                       </div>
                       <h3 className="mt-3 text-lg font-semibold text-white">

@@ -9,28 +9,30 @@ import {
   Users,
 } from 'lucide-react';
 import { createClient } from '@/lib/supabase/server';
+import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 
 export const dynamic = 'force-dynamic';
 
 export default async function AdminOverviewPage() {
   const supabase = await createClient();
+  const db = hasServiceRoleKey() ? createAdminClient() : supabase;
   const nowIso = new Date().toISOString();
 
   const [studentsRes, testsRes, enrollmentsRes, paymentsRes] =
     await Promise.all([
-      supabase
+      db
         .from('profiles')
         .select('*', { count: 'exact', head: true })
         .eq('role', 'student'),
-      supabase
+      db
         .from('mock_tests')
         .select('*', { count: 'exact', head: true })
         .eq('is_published', true),
-      supabase
+      db
         .from('user_enrollments')
         .select('*', { count: 'exact', head: true })
         .gt('expires_at', nowIso),
-      supabase
+      db
         .from('payments')
         .select('amount_inr')
         .eq('status', 'paid'),

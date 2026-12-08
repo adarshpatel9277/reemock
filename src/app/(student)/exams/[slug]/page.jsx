@@ -9,6 +9,7 @@ import {
   Play,
 } from 'lucide-react';
 import { createClient } from '@/lib/supabase/server';
+import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import { getActiveEnrollments, hasContentAccess } from '@/lib/access';
 
 export const dynamic = 'force-dynamic';
@@ -16,12 +17,22 @@ export const dynamic = 'force-dynamic';
 export default async function ExamDetailPage({ params }) {
   const { slug } = await params;
   const supabase = await createClient();
+  const fallback = hasServiceRoleKey() ? createAdminClient() : null;
 
-  const { data: exam } = await supabase
+  let { data: exam, error: examErr } = await supabase
     .from('exams')
     .select('id, name, slug, description, exam_categories(name)')
     .eq('slug', slug)
-    .single();
+    .maybeSingle();
+
+  if (examErr && fallback) {
+    const retry = await fallback
+      .from('exams')
+      .select('id, name, slug, description, exam_categories(name)')
+      .eq('slug', slug)
+      .maybeSingle();
+    exam = retry.data ?? null;
+  }
 
   if (!exam) {
     notFound();
@@ -48,8 +59,28 @@ export default async function ExamDetailPage({ params }) {
       .order('year', { ascending: false }),
   ]);
 
-  const tests = testsRes.data ?? [];
-  const pyqs = pyqsRes.data ?? [];
+  let tests = testsRes.data ?? [];
+  if (testsRes.error && fallback) {
+    const retry = await fallback
+      .from('mock_tests')
+      .select(
+        'id, title, test_type, duration_minutes, positive_marks, negative_marks, year, shift, is_free, batch_id'
+      )
+      .eq('exam_id', exam.id)
+      .eq('is_published', true)
+      .order('created_at', { ascending: false });
+    tests = retry.data ?? [];
+  }
+
+  let pyqs = pyqsRes.data ?? [];
+  if (pyqsRes.error && fallback) {
+    const retry = await fallback
+      .from('pyq_materials')
+      .select('id, title, year, shift, subject, pdf_url, is_free, batch_id')
+      .eq('exam_id', exam.id)
+      .order('year', { ascending: false });
+    pyqs = retry.data ?? [];
+  }
 
   return (
     <div className="space-y-8">
@@ -114,7 +145,7 @@ export default async function ExamDetailPage({ params }) {
                             : 'PREMIUM'}
                       </span>
                       <span className="text-[11px] uppercase text-slate-400">
-                        {test.test_type.replace('_', ' ')}
+                        {(test.test_type || 'full_mock').replace(/_/g, ' ')}
                       </span>
                     </div>
                     <h3 className="mt-3 font-semibold text-white">

@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
 import { createClient } from '@/lib/supabase/server';
+import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import { canAccessContent } from '@/lib/access';
 
 export async function POST(request) {
@@ -23,13 +24,15 @@ export async function POST(request) {
       );
     }
 
-    const { data: test, error: testError } = await supabase
+    const readDb = hasServiceRoleKey() ? createAdminClient() : supabase;
+
+    const { data: test, error: testError } = await readDb
       .from('mock_tests')
       .select(
         'id, is_free, batch_id, is_published, positive_marks, negative_marks'
       )
       .eq('id', testId)
-      .single();
+      .maybeSingle();
 
     if (testError || !test || !test.is_published) {
       return NextResponse.json({ error: 'Test not found' }, { status: 404 });
@@ -44,7 +47,7 @@ export async function POST(request) {
       return NextResponse.json({ error: 'Access denied' }, { status: 403 });
     }
 
-    const { data: questions, error: qError } = await supabase
+    const { data: questions, error: qError } = await readDb
       .from('questions')
       .select('id, correct_option')
       .eq('test_id', testId);

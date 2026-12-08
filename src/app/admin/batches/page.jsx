@@ -1,14 +1,16 @@
 import { createClient } from '@/lib/supabase/server';
+import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import AdminBatchesClient from '@/components/AdminBatchesClient';
 
 export const dynamic = 'force-dynamic';
 
 export default async function AdminBatchesPage() {
   const supabase = await createClient();
+  const db = hasServiceRoleKey() ? createAdminClient() : supabase;
 
   const [examsRes, batchesRes] = await Promise.all([
-    supabase.from('exams').select('id, name').order('name', { ascending: true }),
-    supabase
+    db.from('exams').select('id, name').order('name', { ascending: true }),
+    db
       .from('batches')
       .select('*, exams(name)')
       .order('created_at', { ascending: false }),

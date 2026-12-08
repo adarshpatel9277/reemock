@@ -1,18 +1,20 @@
 import { createClient } from '@/lib/supabase/server';
+import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import AdminPyqClient from '@/components/AdminPyqClient';
 
 export const dynamic = 'force-dynamic';
 
 export default async function AdminPyqPage() {
   const supabase = await createClient();
+  const db = hasServiceRoleKey() ? createAdminClient() : supabase;
 
   const [examsRes, batchesRes, materialsRes] = await Promise.all([
-    supabase.from('exams').select('id, name').order('name', { ascending: true }),
-    supabase
+    db.from('exams').select('id, name').order('name', { ascending: true }),
+    db
       .from('batches')
       .select('id, title')
       .order('title', { ascending: true }),
-    supabase
+    db
       .from('pyq_materials')
       .select('*, exams(name)')
       .order('created_at', { ascending: false }),

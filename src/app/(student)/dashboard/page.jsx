@@ -11,6 +11,7 @@ import {
   TrendingUp,
 } from 'lucide-react';
 import { createClient } from '@/lib/supabase/server';
+import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import { getActiveEnrollments, hasContentAccess } from '@/lib/access';
 
 export const dynamic = 'force-dynamic';
@@ -31,7 +32,7 @@ export default async function DashboardPage() {
         .from('profiles')
         .select('full_name, role, preferred_lang')
         .eq('id', user.id)
-        .single(),
+        .maybeSingle(),
       getActiveEnrollments(supabase, user.id),
       supabase
         .from('mock_tests')
@@ -57,7 +58,18 @@ export default async function DashboardPage() {
     user.email?.split('@')[0] ||
     'Aspirant';
 
-  const tests = testsRes.data ?? [];
+  let tests = testsRes.data ?? [];
+  if (testsRes.error && hasServiceRoleKey()) {
+    const admin = createAdminClient();
+    const retry = await admin
+      .from('mock_tests')
+      .select(
+        'id, title, test_type, duration_minutes, positive_marks, negative_marks, is_free, batch_id, exams(name, slug)'
+      )
+      .eq('is_published', true)
+      .order('created_at', { ascending: false });
+    tests = retry.data ?? [];
+  }
   const attempts = attemptsRes.data ?? [];
   const hasAllAccess = activeEnrollments.some(
     (e) => e.batches?.plan_type === 'all_access_pass'
@@ -79,6 +91,12 @@ export default async function DashboardPage() {
           </p>
         </div>
         <div className="flex flex-wrap items-center gap-3">
+          <Link
+            href="/mocks"
+            className="rounded-xl border border-indigo-500/40 bg-indigo-500/15 px-4 py-2 text-sm font-semibold text-indigo-200 transition hover:bg-indigo-500/25"
+          >
+            Mock Tests
+          </Link>
           <Link
             href="/pyq"
             className="rounded-xl border border-slate-700 bg-slate-800 px-4 py-2 text-sm font-medium text-slate-200 transition hover:bg-slate-700"
@@ -161,13 +179,22 @@ export default async function DashboardPage() {
 
       {/* Available Mock Tests */}
       <section>
-        <div className="flex items-center justify-between">
+        <div className="flex flex-wrap items-center justify-between gap-2">
           <h2 className="text-lg font-bold text-white">
             Available Mock Tests
           </h2>
-          <span className="text-xs text-slate-400">
-            {tests.length} published
-          </span>
+          <div className="flex items-center gap-3">
+            <span className="text-xs text-slate-400">
+              {tests.length} published
+            </span>
+            <Link
+              href="/mocks"
+              className="inline-flex items-center gap-1 text-xs font-semibold text-indigo-400 hover:text-indigo-300"
+            >
+              <span>Filter All Mock Tests</span>
+              <ArrowRight className="h-3.5 w-3.5" />
+            </Link>
+          </div>
         </div>
 
         {tests.length > 0 ? (
@@ -199,7 +226,7 @@ export default async function DashboardPage() {
                         </span>
                       )}
                       <span className="text-[11px] uppercase tracking-wide text-slate-400">
-                        {test.test_type.replace('_', ' ')}
+                        {(test.test_type || 'full_mock').replace(/_/g, ' ')}
                       </span>
                     </div>
 
