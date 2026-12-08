@@ -35,6 +35,8 @@ export default async function MocksPage() {
   const fallbackClient = hasServiceRoleKey() ? createAdminClient() : null;
 
   let rawTests = testsRes.data ?? [];
+  let testsError = testsRes.error?.message ?? null;
+
   if (testsRes.error && fallbackClient) {
     const retry = await fallbackClient
       .from('mock_tests')
@@ -44,6 +46,7 @@ export default async function MocksPage() {
       .eq('is_published', true)
       .order('created_at', { ascending: false });
     rawTests = retry.data ?? [];
+    testsError = retry.error?.message ?? null;
   }
 
   let categories = categoriesRes.data ?? [];
@@ -102,6 +105,7 @@ export default async function MocksPage() {
       categories={categories}
       exams={exams}
       tests={enrichedTests}
+      queryError={testsError}
     />
   );
 }

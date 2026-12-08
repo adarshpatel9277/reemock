@@ -3,6 +3,7 @@
 import { useMemo, useState } from 'react';
 import Link from 'next/link';
 import {
+  AlertTriangle,
   ClipboardList,
   Clock,
   Filter,
@@ -12,7 +13,12 @@ import {
   Sparkles,
 } from 'lucide-react';
 
-export default function MocksCatalogClient({ categories, exams, tests }) {
+export default function MocksCatalogClient({
+  categories,
+  exams,
+  tests,
+  queryError = null,
+}) {
   const [categoryFilter, setCategoryFilter] = useState('all');
   const [examFilter, setExamFilter] = useState('all');
 
@@ -104,7 +110,17 @@ export default function MocksCatalogClient({ categories, exams, tests }) {
         </div>
       </div>
 
-      {tests.length === 0 ? (
+      {queryError ? (
+        <div className="rounded-2xl border border-rose-500/40 bg-rose-500/10 p-6 text-sm text-rose-200">
+          <div className="flex items-center gap-2 font-semibold text-rose-100">
+            <AlertTriangle className="h-4 w-4 shrink-0 text-rose-400" />
+            <span>Failed to load mock tests from Supabase</span>
+          </div>
+          <p className="mt-1.5 font-mono text-xs text-rose-300">
+            {queryError}
+          </p>
+        </div>
+      ) : tests.length === 0 ? (
         <div className="rounded-2xl border border-dashed border-slate-800 bg-slate-900/50 p-10 text-center">
           <ClipboardList className="mx-auto h-9 w-9 text-indigo-400" />
           <p className="mt-3 text-base font-semibold text-white">
