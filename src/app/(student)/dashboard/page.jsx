@@ -1,0 +1,329 @@
+import Link from 'next/link';
+import { redirect } from 'next/navigation';
+import {
+  ArrowRight,
+  Award,
+  CheckCircle2,
+  Clock,
+  Crown,
+  Lock,
+  Play,
+  TrendingUp,
+} from 'lucide-react';
+import { createClient } from '@/lib/supabase/server';
+import { getActiveEnrollments, hasContentAccess } from '@/lib/access';
+
+export const dynamic = 'force-dynamic';
+
+export default async function DashboardPage() {
+  const supabase = await createClient();
+  const {
+    data: { user },
+  } = await supabase.auth.getUser();
+
+  if (!user) {
+    redirect('/sign-in');
+  }
+
+  const [profileRes, activeEnrollments, testsRes, attemptsRes] =
+    await Promise.all([
+      supabase
+        .from('profiles')
+        .select('full_name, role, preferred_lang')
+        .eq('id', user.id)
+        .single(),
+      getActiveEnrollments(supabase, user.id),
+      supabase
+        .from('mock_tests')
+        .select(
+          'id, title, test_type, duration_minutes, positive_marks, negative_marks, is_free, batch_id, exams(name, slug)'
+        )
+        .eq('is_published', true)
+        .order('created_at', { ascending: false }),
+      supabase
+        .from('test_attempts')
+        .select(
+          'id, test_id, score, accuracy, correct_count, wrong_count, unattempted_count, submitted_at, mock_tests(title, exams(name))'
+        )
+        .eq('user_id', user.id)
+        .eq('status', 'submitted')
+        .order('submitted_at', { ascending: false })
+        .limit(10),
+    ]);
+
+  const studentName =
+    profileRes.data?.full_name ||
+    user.user_metadata?.full_name ||
+    user.email?.split('@')[0] ||
+    'Aspirant';
+
+  const tests = testsRes.data ?? [];
+  const attempts = attemptsRes.data ?? [];
+  const hasAllAccess = activeEnrollments.some(
+    (e) => e.batches?.plan_type === 'all_access_pass'
+  );
+
+  return (
+    <div className="space-y-8">
+      {/* Header */}
+      <div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-slate-800 bg-slate-900/80 p-6">
+        <div>
+          <p className="text-xs font-semibold uppercase tracking-wider text-indigo-400">
+            Student Dashboard
+          </p>
+          <h1 className="mt-1 text-2xl font-bold text-white sm:text-3xl">
+            Welcome, {studentName}
+          </h1>
+          <p className="mt-1 text-sm text-slate-400">
+            Zero Noise. Pure Practice. Pick a mock test or review past attempts.
+          </p>
+        </div>
+        <div className="flex flex-wrap items-center gap-3">
+          <Link
+            href="/pyq"
+            className="rounded-xl border border-slate-700 bg-slate-800 px-4 py-2 text-sm font-medium text-slate-200 transition hover:bg-slate-700"
+          >
+            PYQ Library
+          </Link>
+          <Link
+            href="/batches"
+            className="inline-flex items-center gap-1.5 rounded-xl bg-indigo-600 px-4 py-2 text-sm font-semibold text-white transition hover:bg-indigo-500"
+          >
+            <Crown className="h-4 w-4 text-amber-300" />
+            <span>{hasAllAccess ? 'Manage Plans' : 'Upgrade to Pass'}</span>
+          </Link>
+        </div>
+      </div>
+
+      {/* Active Batches / Pass */}
+      <section>
+        <h2 className="text-lg font-bold text-white">
+          Active Batches &amp; All-Access Pass
+        </h2>
+        {activeEnrollments.length > 0 ? (
+          <div className="mt-3 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {activeEnrollments.map((enr) => {
+              const isPass = enr.batches?.plan_type === 'all_access_pass';
+              return (
+                <div
+                  key={enr.id}
+                  className={`rounded-2xl border p-4 ${
+                    isPass
+                      ? 'border-indigo-500/60 bg-indigo-950/30'
+                      : 'border-slate-800 bg-slate-900/70'
+                  }`}
+                >
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-300">
+                      <CheckCircle2 className="h-4 w-4" />
+                      Active
+                    </span>
+                    <span className="rounded bg-slate-800 px-2 py-0.5 text-[11px] font-medium text-slate-300">
+                      {isPass ? 'All-Access Pass' : 'Paid Batch'}
+                    </span>
+                  </div>
+                  <h3 className="mt-2 font-semibold text-white">
+                    {enr.batches?.title ?? 'Enrolled Plan'}
+                  </h3>
+                  <p className="mt-1 text-xs text-slate-400">
+                    Expires on{' '}
+                    {new Date(enr.expires_at).toLocaleDateString('en-IN', {
+                      day: 'numeric',
+                      month: 'short',
+                      year: 'numeric',
+                    })}
+                  </p>
+                </div>
+              );
+            })}
+          </div>
+        ) : (
+          <div className="mt-3 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-dashed border-slate-800 bg-slate-900/40 p-5">
+            <div>
+              <p className="text-sm font-medium text-slate-200">
+                No active paid batches or All-Access Pass
+              </p>
+              <p className="text-xs text-slate-400">
+                You can attempt all Free Mock Tests right now, or unlock every
+                exam series.
+              </p>
+            </div>
+            <Link
+              href="/batches"
+              className="inline-flex items-center gap-1.5 rounded-xl bg-indigo-600 px-4 py-2 text-xs font-semibold text-white hover:bg-indigo-500"
+            >
+              <span>Explore Batches</span>
+              <ArrowRight className="h-3.5 w-3.5" />
+            </Link>
+          </div>
+        )}
+      </section>
+
+      {/* Available Mock Tests */}
+      <section>
+        <div className="flex items-center justify-between">
+          <h2 className="text-lg font-bold text-white">
+            Available Mock Tests
+          </h2>
+          <span className="text-xs text-slate-400">
+            {tests.length} published
+          </span>
+        </div>
+
+        {tests.length > 0 ? (
+          <div className="mt-3 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {tests.map((test) => {
+              const unlocked = hasContentAccess(activeEnrollments, {
+                is_free: test.is_free,
+                batch_id: test.batch_id,
+              });
+
+              return (
+                <div
+                  key={test.id}
+                  className="flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/80 p-5 transition hover:border-slate-700"
+                >
+                  <div>
+                    <div className="flex items-center justify-between gap-2">
+                      {test.is_free ? (
+                        <span className="rounded-md bg-emerald-500/15 px-2.5 py-0.5 text-xs font-semibold text-emerald-300">
+                          FREE
+                        </span>
+                      ) : unlocked ? (
+                        <span className="rounded-md bg-indigo-500/20 px-2.5 py-0.5 text-xs font-semibold text-indigo-300">
+                          UNLOCKED
+                        </span>
+                      ) : (
+                        <span className="inline-flex items-center gap-1 rounded-md bg-amber-500/15 px-2.5 py-0.5 text-xs font-semibold text-amber-300">
+                          <Lock className="h-3 w-3" /> PREMIUM
+                        </span>
+                      )}
+                      <span className="text-[11px] uppercase tracking-wide text-slate-400">
+                        {test.test_type.replace('_', ' ')}
+                      </span>
+                    </div>
+
+                    <h3 className="mt-3 font-semibold text-white">
+                      {test.title}
+                    </h3>
+                    {test.exams?.name && (
+                      <Link
+                        href={`/exams/${test.exams.slug}`}
+                        className="mt-1 inline-block text-xs font-medium text-indigo-400 hover:underline"
+                      >
+                        {test.exams.name}
+                      </Link>
+                    )}
+
+                    <div className="mt-4 flex items-center gap-4 text-xs text-slate-400">
+                      <span className="inline-flex items-center gap-1">
+                        <Clock className="h-3.5 w-3.5" />
+                        {test.duration_minutes} min
+                      </span>
+                      <span>
+                        +{test.positive_marks} / -{test.negative_marks}
+                      </span>
+                    </div>
+                  </div>
+
+                  {unlocked ? (
+                    <Link
+                      href={`/test/${test.id}`}
+                      className="mt-5 inline-flex items-center justify-center gap-2 rounded-xl bg-indigo-600 px-4 py-2 text-sm font-semibold text-white transition hover:bg-indigo-500"
+                    >
+                      <Play className="h-4 w-4" />
+                      <span>Start Test</span>
+                    </Link>
+                  ) : (
+                    <Link
+                      href="/batches"
+                      className="mt-5 inline-flex items-center justify-center gap-2 rounded-xl border border-amber-500/40 bg-amber-500/10 px-4 py-2 text-sm font-semibold text-amber-200 transition hover:bg-amber-500/20"
+                    >
+                      <Lock className="h-4 w-4" />
+                      <span>Unlock via Batch</span>
+                    </Link>
+                  )}
+                </div>
+              );
+            })}
+          </div>
+        ) : (
+          <div className="mt-3 rounded-2xl border border-dashed border-slate-800 bg-slate-900/40 p-8 text-center text-sm text-slate-400">
+            No published mock tests found yet.
+          </div>
+        )}
+      </section>
+
+      {/* Recent Attempts */}
+      <section>
+        <div className="flex items-center gap-2">
+          <TrendingUp className="h-5 w-5 text-indigo-400" />
+          <h2 className="text-lg font-bold text-white">Recent Attempts</h2>
+        </div>
+
+        {attempts.length > 0 ? (
+          <div className="mt-3 overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/70">
+            <div className="overflow-x-auto">
+              <table className="w-full text-left text-sm">
+                <thead className="border-b border-slate-800 bg-slate-900 text-xs uppercase text-slate-400">
+                  <tr>
+                    <th className="px-4 py-3">Test</th>
+                    <th className="px-4 py-3">Score</th>
+                    <th className="px-4 py-3">Accuracy</th>
+                    <th className="px-4 py-3">C / W / U</th>
+                    <th className="px-4 py-3 text-right">Action</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-slate-800/80">
+                  {attempts.map((att) => (
+                    <tr key={att.id} className="hover:bg-slate-800/40">
+                      <td className="px-4 py-3">
+                        <p className="font-medium text-white">
+                          {att.mock_tests?.title ?? 'Mock Test'}
+                        </p>
+                        <p className="text-xs text-slate-400">
+                          {att.mock_tests?.exams?.name ?? ''}
+                        </p>
+                      </td>
+                      <td className="px-4 py-3 font-semibold text-indigo-300">
+                        {Number(att.score).toFixed(2)}
+                      </td>
+                      <td className="px-4 py-3 text-emerald-300">
+                        {Number(att.accuracy).toFixed(1)}%
+                      </td>
+                      <td className="px-4 py-3 text-xs text-slate-300">
+                        <span className="text-emerald-400">
+                          {att.correct_count}
+                        </span>{' '}
+                        /{' '}
+                        <span className="text-rose-400">{att.wrong_count}</span>{' '}
+                        /{' '}
+                        <span className="text-slate-400">
+                          {att.unattempted_count}
+                        </span>
+                      </td>
+                      <td className="px-4 py-3 text-right">
+                        <Link
+                          href={`/test/${att.test_id}/result/${att.id}`}
+                          className="inline-flex items-center gap-1 rounded-lg border border-slate-700 px-3 py-1 text-xs font-medium text-slate-200 hover:border-indigo-500 hover:text-indigo-300"
+                        >
+                          <Award className="h-3.5 w-3.5" />
+                          <span>Solutions</span>
+                        </Link>
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        ) : (
+          <div className="mt-3 rounded-2xl border border-dashed border-slate-800 bg-slate-900/40 p-6 text-center text-sm text-slate-400">
+            You haven&apos;t submitted any mock tests yet. Start a test above to
+            see your score &amp; accuracy analytics here.
+          </div>
+        )}
+      </section>
+    </div>
+  );
+}

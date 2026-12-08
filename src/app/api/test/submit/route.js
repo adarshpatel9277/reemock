@@ -1,0 +1,162 @@
+import { NextResponse } from 'next/server';
+import { createClient } from '@/lib/supabase/server';
+import { canAccessContent } from '@/lib/access';
+
+export async function POST(request) {
+  try {
+    const supabase = await createClient();
+    const {
+      data: { user },
+    } = await supabase.auth.getUser();
+
+    if (!user) {
+      return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
+    }
+
+    const body = await request.json();
+    const { testId, startedAt, timeSpentSeconds, answers } = body ?? {};
+
+    if (!testId || !Array.isArray(answers)) {
+      return NextResponse.json(
+        { error: 'Invalid submission payload' },
+        { status: 400 }
+      );
+    }
+
+    const { data: test, error: testError } = await supabase
+      .from('mock_tests')
+      .select(
+        'id, is_free, batch_id, is_published, positive_marks, negative_marks'
+      )
+      .eq('id', testId)
+      .single();
+
+    if (testError || !test || !test.is_published) {
+      return NextResponse.json({ error: 'Test not found' }, { status: 404 });
+    }
+
+    const allowed = await canAccessContent(supabase, user.id, {
+      is_free: test.is_free,
+      batch_id: test.batch_id,
+    });
+
+    if (!allowed) {
+      return NextResponse.json({ error: 'Access denied' }, { status: 403 });
+    }
+
+    const { data: questions, error: qError } = await supabase
+      .from('questions')
+      .select('id, correct_option')
+      .eq('test_id', testId);
+
+    if (qError || !questions) {
+      return NextResponse.json(
+        { error: 'Failed to load test answer key' },
+        { status: 500 }
+      );
+    }
+
+    const answerByQuestionId = new Map();
+    answers.forEach((ans) => {
+      if (ans?.question_id) {
+        answerByQuestionId.set(ans.question_id, ans);
+      }
+    });
+
+    let correctCount = 0;
+    let wrongCount = 0;
+    let unattemptedCount = 0;
+
+    const positiveMarks = Number(test.positive_marks ?? 1);
+    const negativeMarks = Number(test.negative_marks ?? 0);
+
+    const answerRows = questions.map((q) => {
+      const submitted = answerByQuestionId.get(q.id);
+      const selected =
+        submitted?.selected_option !== null &&
+        submitted?.selected_option !== undefined
+          ? Number(submitted.selected_option)
+          : null;
+
+      if (selected === null || Number.isNaN(selected)) {
+        unattemptedCount += 1;
+      } else if (selected === q.correct_option) {
+        correctCount += 1;
+      } else {
+        wrongCount += 1;
+      }
+
+      return {
+        question_id: q.id,
+        selected_option: selected,
+        is_marked_for_review: Boolean(submitted?.is_marked_for_review),
+        time_spent_seconds: Math.max(
+          0,
+          Math.floor(Number(submitted?.time_spent_seconds ?? 0))
+        ),
+      };
+    });
+
+    const score = Number(
+      (correctCount * positiveMarks - wrongCount * negativeMarks).toFixed(2)
+    );
+    const attemptedTotal = correctCount + wrongCount;
+    const accuracy =
+      attemptedTotal > 0
+        ? Number(((correctCount / attemptedTotal) * 100).toFixed(2))
+        : 0;
+
+    const { data: attempt, error: attemptError } = await supabase
+      .from('test_attempts')
+      .insert({
+        user_id: user.id,
+        test_id: testId,
+        status: 'submitted',
+        started_at: startedAt || new Date().toISOString(),
+        submitted_at: new Date().toISOString(),
+        time_spent_seconds: Math.max(0, Math.floor(Number(timeSpentSeconds ?? 0))),
+        score,
+        correct_count: correctCount,
+        wrong_count: wrongCount,
+        unattempted_count: unattemptedCount,
+        accuracy,
+      })
+      .select('id')
+      .single();
+
+    if (attemptError || !attempt) {
+      return NextResponse.json(
+        { error: attemptError?.message || 'Failed to save test attempt' },
+        { status: 500 }
+      );
+    }
+
+    if (answerRows.length > 0) {
+      const rowsWithAttempt = answerRows.map((row) => ({
+        ...row,
+        attempt_id: attempt.id,
+      }));
+      const { error: answersError } = await supabase
+        .from('attempt_answers')
+        .insert(rowsWithAttempt);
+
+      if (answersError) {
+        return NextResponse.json(
+          { error: answersError.message || 'Failed to save answers' },
+          { status: 500 }
+        );
+      }
+    }
+
+    return NextResponse.json({
+      attemptId: attempt.id,
+      score,
+      accuracy,
+    });
+  } catch {
+    return NextResponse.json(
+      { error: 'Unexpected error submitting test' },
+      { status: 500 }
+    );
+  }
+}
