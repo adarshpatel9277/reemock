@@ -10,6 +10,7 @@ import {
   HelpCircle,
   Lock,
   Play,
+  Search,
   Sparkles,
 } from 'lucide-react';
 
@@ -17,10 +18,12 @@ export default function MocksCatalogClient({
   categories,
   exams,
   tests,
+  initialQuery = '',
   queryError = null,
 }) {
   const [categoryFilter, setCategoryFilter] = useState('all');
   const [examFilter, setExamFilter] = useState('all');
+  const [searchQuery, setSearchQuery] = useState(initialQuery);
 
   const visibleExams = useMemo(() => {
     if (categoryFilter === 'all') return exams;
@@ -28,6 +31,7 @@ export default function MocksCatalogClient({
   }, [exams, categoryFilter]);
 
   const filteredTests = useMemo(() => {
+    const q = searchQuery.trim().toLowerCase();
     return tests.filter((t) => {
       if (categoryFilter !== 'all' && t.categoryId !== categoryFilter) {
         return false;
@@ -35,9 +39,14 @@ export default function MocksCatalogClient({
       if (examFilter !== 'all' && t.exam_id !== examFilter) {
         return false;
       }
+      if (q) {
+        const haystack =
+          `${t.title} ${t.examName} ${t.categoryName}`.toLowerCase();
+        if (!haystack.includes(q)) return false;
+      }
       return true;
     });
-  }, [tests, categoryFilter, examFilter]);
+  }, [tests, categoryFilter, examFilter, searchQuery]);
 
   function handleCategoryChange(nextCatId) {
     setCategoryFilter(nextCatId);
@@ -71,8 +80,21 @@ export default function MocksCatalogClient({
         </div>
       </div>
 
-      {/* Category & Exam Filters */}
-      <div className="grid gap-3 rounded-2xl border border-slate-800 bg-slate-900/70 p-4 sm:grid-cols-2">
+      {/* Category, Exam & Search Filters */}
+      <div className="grid gap-3 rounded-2xl border border-slate-800 bg-slate-900/70 p-4 sm:grid-cols-3">
+        <div>
+          <label className="mb-1 flex items-center gap-1 text-xs font-medium text-slate-400">
+            <Search className="h-3 w-3" /> Search Exam / Test
+          </label>
+          <input
+            type="text"
+            value={searchQuery}
+            onChange={(e) => setSearchQuery(e.target.value)}
+            placeholder="SSC, Banking, Railway..."
+            className="w-full rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white placeholder-slate-500 focus:border-indigo-500 focus:outline-none"
+          />
+        </div>
+
         <div>
           <label className="mb-1 flex items-center gap-1 text-xs font-medium text-slate-400">
             <Filter className="h-3 w-3" /> Exam Category

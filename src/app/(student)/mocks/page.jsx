@@ -8,11 +8,13 @@ export const dynamic = 'force-dynamic';
 const TEST_SELECT =
   'id, exam_id, batch_id, title, test_type, duration_minutes, positive_marks, negative_marks, year, shift, is_free, is_published, created_at, exams(id, name, slug, category_id, exam_categories(id, name, slug))';
 
-export default async function MocksPage() {
-  const [supabase, user] = await Promise.all([
+export default async function MocksPage({ searchParams }) {
+  const [supabase, user, resolvedSearch] = await Promise.all([
     createClient(),
     getCachedUser(),
+    searchParams,
   ]);
+  const initialQuery = resolvedSearch?.q ? String(resolvedSearch.q).trim() : '';
 
   const [activeEnrollments, categoriesRes, examsRes, testsRes] =
     await Promise.all([
@@ -128,6 +130,7 @@ export default async function MocksPage() {
       categories={categories}
       exams={exams}
       tests={enrichedTests}
+      initialQuery={initialQuery}
       queryError={testsError}
     />
   );

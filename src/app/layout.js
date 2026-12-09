@@ -1,11 +1,19 @@
-import { Geist, Geist_Mono } from 'next/font/google';
+import { Inter, Noto_Sans_Devanagari, Geist_Mono } from 'next/font/google';
 import TopProgressBar from '@/components/TopProgressBar';
 import PwaInstallPrompt from '@/components/PwaInstallPrompt';
 import './globals.css';
 
-const geistSans = Geist({
-  variable: '--font-geist-sans',
+const inter = Inter({
+  variable: '--font-inter',
   subsets: ['latin'],
+  display: 'swap',
+});
+
+const devanagari = Noto_Sans_Devanagari({
+  variable: '--font-devanagari',
+  subsets: ['devanagari'],
+  weight: ['400', '500', '600', '700', '800'],
+  display: 'swap',
 });
 
 const geistMono = Geist_Mono({
@@ -14,9 +22,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: 'Null Mock — Zero Noise. Pure Practice.',
+  title: 'ReeMock — Zero Noise. Pure Practice.',
   description:
-    'Bilingual (English + Hindi) Indian competitive exam mock tests, TCS iON-style CBT practice, and PYQ library.',
+    'Bilingual (English + Hindi) Indian competitive exam mock tests, real CBT exam interface, PYQ library, and detailed accuracy analysis.',
   manifest: '/manifest.json',
   icons: {
     icon: '/icons/icon.svg',
@@ -25,16 +33,16 @@ export const metadata = {
 };
 
 export const viewport = {
-  themeColor: '#4f46e5',
+  themeColor: '#F36B21',
 };
 
 export default function RootLayout({ children }) {
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${inter.variable} ${devanagari.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full bg-slate-950 font-sans text-slate-100 antialiased">
+      <body className="min-h-full bg-white font-sans text-[#101827] antialiased">
         <TopProgressBar />
         {children}
         <PwaInstallPrompt />

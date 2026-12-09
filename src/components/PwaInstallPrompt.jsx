@@ -77,7 +77,7 @@ export default function PwaInstallPrompt() {
         <Smartphone className="h-5 w-5" />
       </div>
       <div className="min-w-0 flex-1">
-        <p className="text-xs font-bold text-white">Install Null Mock App</p>
+        <p className="text-xs font-bold text-white">Install ReeMock App</p>
         <p className="truncate text-[11px] text-slate-400">
           Fast 1-tap access on home screen
         </p>
