@@ -124,6 +124,7 @@ export function extractLatestMistakes(orderedAttemptsDesc, answerRows) {
         explanationEn: q.explanation_en,
         explanationHi: q.explanation_hi,
         imageUrl: q.image_url,
+        videoSolutionUrl: q.video_solution_url || null,
       });
     }
   }

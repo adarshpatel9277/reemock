@@ -24,6 +24,7 @@ import {
 } from 'lucide-react';
 import { createClient } from '@/lib/supabase/client';
 import { computeCutoffReadiness } from '@/lib/analytics';
+import VideoSolutionToggle from '@/components/VideoSolutionToggle';
 
 function formatDuration(sec) {
   const safe = Math.max(0, Math.floor(sec || 0));
@@ -836,6 +837,8 @@ export default function ResultSolutionsClient({
                   {explanation}
                 </div>
               )}
+
+              <VideoSolutionToggle url={q.video_solution_url} />
 
               {reportingQuestionId === q.id && (
                 <form

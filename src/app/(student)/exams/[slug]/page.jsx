@@ -245,15 +245,13 @@ export default async function ExamDetailPage({ params }) {
                   </div>
 
                   {unlocked ? (
-                    <a
-                      href={item.pdf_url}
-                      target="_blank"
-                      rel="noopener noreferrer"
+                    <Link
+                      href={`/pyq/view/${item.id}`}
                       className="mt-4 inline-flex items-center justify-center gap-2 rounded-xl border border-slate-700 bg-slate-800 px-4 py-2 text-sm font-medium text-white hover:border-indigo-500 hover:bg-slate-700"
                     >
                       <ExternalLink className="h-4 w-4" />
-                      <span>Open / Download PDF</span>
-                    </a>
+                      <span>View Protected PDF</span>
+                    </Link>
                   ) : (
                     <Link
                       href="/batches"

@@ -28,6 +28,8 @@ function toDatetimeLocalValue(isoString) {
 const SAMPLE_QUESTIONS_TEMPLATE = [
   {
     section_name: 'Quantitative Aptitude',
+    chapter_name: 'Percentage',
+    topic_name: 'Basic Percentage',
     question_order: 1,
     question_en: 'If 25% of a number is 75, what is 40% of that number?',
     question_hi:
@@ -38,6 +40,7 @@ const SAMPLE_QUESTIONS_TEMPLATE = [
     explanation_en: 'Number = 75 * 4 = 300. 40% of 300 = 120.',
     explanation_hi: 'संख्या = 75 * 4 = 300। 300 का 40% = 120।',
     image_url: '',
+    video_solution_url: 'https://www.youtube.com/watch?v=dQw4w9WgXcQ',
   },
 ];
 
@@ -95,6 +98,8 @@ export default function AdminTestsClient({
   // Question Form
   const [qTestId, setQTestId] = useState(initialTests[0]?.id ?? '');
   const [qSection, setQSection] = useState('General Intelligence');
+  const [qChapter, setQChapter] = useState('');
+  const [qTopic, setQTopic] = useState('');
   const [qOrder, setQOrder] = useState(1);
   const [qEn, setQEn] = useState('');
   const [qHi, setQHi] = useState('');
@@ -104,6 +109,7 @@ export default function AdminTestsClient({
   const [expEn, setExpEn] = useState('');
   const [expHi, setExpHi] = useState('');
   const [qImageUrl, setQImageUrl] = useState('');
+  const [qVideoUrl, setQVideoUrl] = useState('');
 
   // Bulk JSON Upload
   const [bulkTestId, setBulkTestId] = useState(initialTests[0]?.id ?? '');
@@ -322,6 +328,8 @@ export default function AdminTestsClient({
     const { error } = await supabase.from('questions').insert({
       test_id: qTestId,
       section_name: qSection.trim() || 'General',
+      chapter_name: qChapter.trim() || null,
+      topic_name: qTopic.trim() || null,
       question_order: Number(qOrder) || 1,
       question_en: qEn.trim(),
       question_hi: qHi.trim() || null,
@@ -333,6 +341,7 @@ export default function AdminTestsClient({
       explanation_en: expEn.trim() || null,
       explanation_hi: expHi.trim() || null,
       image_url: qImageUrl.trim() || null,
+      video_solution_url: qVideoUrl.trim() || null,
     });
 
     if (error) {
@@ -341,6 +350,8 @@ export default function AdminTestsClient({
     }
 
     setQOrder((prev) => Number(prev) + 1);
+    setQChapter('');
+    setQTopic('');
     setQEn('');
     setQHi('');
     setOptsEn(['', '', '', '']);
@@ -348,6 +359,7 @@ export default function AdminTestsClient({
     setExpEn('');
     setExpHi('');
     setQImageUrl('');
+    setQVideoUrl('');
     notify('Added bilingual question successfully.');
   }
 
@@ -399,6 +411,8 @@ export default function AdminTestsClient({
         return {
           test_id: bulkTestId,
           section_name: q.section_name || 'General',
+          chapter_name: q.chapter_name ? String(q.chapter_name) : null,
+          topic_name: q.topic_name ? String(q.topic_name) : null,
           question_order: Number(q.question_order ?? idx + 1),
           question_en: String(q.question_en),
           question_hi: q.question_hi ? String(q.question_hi) : null,
@@ -411,6 +425,9 @@ export default function AdminTestsClient({
           explanation_en: q.explanation_en ? String(q.explanation_en) : null,
           explanation_hi: q.explanation_hi ? String(q.explanation_hi) : null,
           image_url: q.image_url ? String(q.image_url) : null,
+          video_solution_url: q.video_solution_url
+            ? String(q.video_solution_url)
+            : null,
         };
       });
 
@@ -839,6 +856,30 @@ export default function AdminTestsClient({
             value={qOrder}
             onChange={(e) => setQOrder(e.target.value)}
             placeholder="Question Order"
+            className="rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white"
+          />
+
+          <input
+            type="text"
+            value={qChapter}
+            onChange={(e) => setQChapter(e.target.value)}
+            placeholder="Chapter Name (optional)"
+            className="rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white"
+          />
+
+          <input
+            type="text"
+            value={qTopic}
+            onChange={(e) => setQTopic(e.target.value)}
+            placeholder="Topic Name (optional)"
+            className="rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white"
+          />
+
+          <input
+            type="url"
+            value={qVideoUrl}
+            onChange={(e) => setQVideoUrl(e.target.value)}
+            placeholder="YouTube Video Solution URL (optional)"
             className="rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white"
           />
         </div>

@@ -12,6 +12,7 @@ import {
   XCircle,
 } from 'lucide-react';
 import { createClient } from '@/lib/supabase/client';
+import VideoSolutionToggle from '@/components/VideoSolutionToggle';
 
 export default function MistakeNotebookClient({
   mistakes,
@@ -302,6 +303,8 @@ export default function MistakeNotebookClient({
                     {explanation}
                   </div>
                 )}
+
+                <VideoSolutionToggle url={item.videoSolutionUrl} />
               </div>
             );
           })}

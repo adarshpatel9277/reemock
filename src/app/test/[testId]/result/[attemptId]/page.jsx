@@ -43,7 +43,7 @@ export default async function TestResultPage({ params }) {
     supabase
       .from('questions')
       .select(
-        'id, section_name, question_order, question_en, question_hi, options_en, options_hi, correct_option, explanation_en, explanation_hi, image_url'
+        'id, section_name, question_order, question_en, question_hi, options_en, options_hi, correct_option, explanation_en, explanation_hi, image_url, video_solution_url'
       )
       .eq('test_id', testId)
       .order('question_order', { ascending: true }),
@@ -81,7 +81,7 @@ export default async function TestResultPage({ params }) {
     const retryQuestions = await fallback
       .from('questions')
       .select(
-        'id, section_name, question_order, question_en, question_hi, options_en, options_hi, correct_option, explanation_en, explanation_hi, image_url'
+        'id, section_name, question_order, question_en, question_hi, options_en, options_hi, correct_option, explanation_en, explanation_hi, image_url, video_solution_url'
       )
       .eq('test_id', testId)
       .order('question_order', { ascending: true });

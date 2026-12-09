@@ -21,6 +21,8 @@ export default function AdminPyqClient({
   const [year, setYear] = useState(new Date().getFullYear());
   const [shift, setShift] = useState('');
   const [subject, setSubject] = useState('');
+  const [chapterName, setChapterName] = useState('');
+  const [materialType, setMaterialType] = useState('pyq');
   const [isFree, setIsFree] = useState(true);
   const [pdfFile, setPdfFile] = useState(null);
   const [uploading, setUploading] = useState(false);
@@ -68,6 +70,8 @@ export default function AdminPyqClient({
           year: Number(year) || null,
           shift: shift.trim() || null,
           subject: subject.trim() || null,
+          chapter_name: chapterName.trim() || null,
+          material_type: materialType,
           pdf_url: publicUrl,
           is_free: isFree,
         })
@@ -83,6 +87,7 @@ export default function AdminPyqClient({
       setTitle('');
       setShift('');
       setSubject('');
+      setChapterName('');
       setPdfFile(null);
       setStatusMsg(`Uploaded "${inserted.title}" to pyq-pdfs bucket.`);
     } finally {
@@ -186,6 +191,24 @@ export default function AdminPyqClient({
             placeholder="Subject (e.g. Combined / Maths)"
             className="rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white"
           />
+
+          <select
+            value={materialType}
+            onChange={(e) => setMaterialType(e.target.value)}
+            className="rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white"
+          >
+            <option value="pyq">PYQ PDF</option>
+            <option value="formula_sheet">Formula Sheet</option>
+            <option value="revision_note">Revision Note</option>
+          </select>
+
+          <input
+            type="text"
+            value={chapterName}
+            onChange={(e) => setChapterName(e.target.value)}
+            placeholder="Chapter Name (optional)"
+            className="rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white"
+          />
         </div>
 
         <div className="flex flex-wrap items-center gap-4">
@@ -231,9 +254,14 @@ export default function AdminPyqClient({
               className="flex flex-wrap items-center justify-between gap-3 px-5 py-3 text-sm"
             >
               <div>
-                <p className="font-semibold text-white">{m.title}</p>
+                <div className="flex flex-wrap items-center gap-2">
+                  <p className="font-semibold text-white">{m.title}</p>
+                  <span className="rounded bg-indigo-500/15 px-2 py-0.5 text-[10px] font-semibold uppercase text-indigo-300">
+                    {(m.material_type || 'pyq').replace('_', ' ')}
+                  </span>
+                </div>
                 <p className="text-xs text-slate-400">
-                  {[m.exams?.name, m.year, m.shift, m.subject]
+                  {[m.exams?.name, m.year, m.shift, m.subject, m.chapter_name]
                     .filter(Boolean)
                     .join(' • ')}{' '}
                   • {m.is_free ? 'Free' : 'Paid'}

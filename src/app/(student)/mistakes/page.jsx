@@ -39,7 +39,7 @@ export default async function MistakesPage() {
     const { data: answerRows } = await readDb
       .from('attempt_answers')
       .select(
-        'attempt_id, question_id, selected_option, questions(id, test_id, section_name, question_en, question_hi, options_en, options_hi, correct_option, explanation_en, explanation_hi, image_url)'
+        'attempt_id, question_id, selected_option, questions(id, test_id, section_name, question_en, question_hi, options_en, options_hi, correct_option, explanation_en, explanation_hi, image_url, video_solution_url)'
       )
       .in('attempt_id', attemptIds);
 
