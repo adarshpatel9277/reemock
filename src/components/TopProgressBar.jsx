@@ -66,9 +66,12 @@ function ProgressBarInner() {
   return (
     <div
       aria-hidden="true"
-      className="no-print pointer-events-none fixed left-0 right-0 top-0 z-50 h-0.5 overflow-hidden bg-indigo-950/50"
+      className="no-print pointer-events-none fixed left-0 right-0 top-0 z-50 h-0.5 overflow-hidden bg-orange-100"
     >
-      <div className="h-full w-2/3 animate-pulse rounded-r-full bg-gradient-to-r from-indigo-500 via-cyan-400 to-indigo-400 shadow-[0_0_12px_rgba(99,102,241,0.9)]" />
+      <div
+        style={{ backgroundColor: 'var(--brand-accent, #FF6B00)' }}
+        className="h-full w-2/3 animate-pulse rounded-r-full shadow-[0_0_10px_rgba(255,107,0,0.65)]"
+      />
     </div>
   );
 }

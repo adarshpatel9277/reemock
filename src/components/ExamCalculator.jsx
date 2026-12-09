@@ -12,7 +12,7 @@ const BUTTON_ROWS = [
   ['√', '0', '.', '='],
 ];
 
-export default function ExamCalculator({ onClose, lightMode = false }) {
+export default function ExamCalculator({ onClose, paperWarm = false }) {
   const [display, setDisplay] = useState('0');
   const [errorMsg, setErrorMsg] = useState('');
 
@@ -74,24 +74,22 @@ export default function ExamCalculator({ onClose, lightMode = false }) {
 
   return (
     <div
-      className={`fixed bottom-4 right-4 z-50 w-72 rounded-2xl border p-3.5 shadow-2xl ${
-        lightMode
-          ? 'border-slate-300 bg-white text-slate-900'
-          : 'border-slate-700 bg-slate-900 text-slate-100'
+      className={`fixed bottom-4 right-4 z-50 w-72 rounded-2xl border p-3.5 shadow-xl ${
+        paperWarm
+          ? 'border-[#E6DEC8] bg-[#FAF7F0] text-[#0E1324]'
+          : 'border-slate-200 bg-white text-[#0E1324]'
       }`}
     >
       <div className="mb-2.5 flex items-center justify-between">
-        <span className="inline-flex items-center gap-1.5 text-xs font-bold">
-          <Calculator className="h-3.5 w-3.5 text-indigo-500" />
+        <span className="inline-flex items-center gap-1.5 text-xs font-bold text-[#0E1324]">
+          <Calculator className="h-3.5 w-3.5 text-[#FF6B00]" />
           Exam Calculator
         </span>
         <button
           type="button"
           onClick={onClose}
           aria-label="Close calculator"
-          className={`rounded-lg p-1 transition ${
-            lightMode ? 'hover:bg-slate-100' : 'hover:bg-slate-800'
-          }`}
+          className="rounded-lg p-1 text-slate-500 transition hover:bg-slate-100 hover:text-[#0E1324]"
         >
           <X className="h-4 w-4" />
         </button>
@@ -99,13 +97,13 @@ export default function ExamCalculator({ onClose, lightMode = false }) {
 
       <div
         className={`mb-2.5 rounded-xl border px-3 py-2 text-right font-mono ${
-          lightMode
-            ? 'border-slate-200 bg-slate-100 text-slate-900'
-            : 'border-slate-800 bg-slate-950 text-white'
+          paperWarm
+            ? 'border-[#E6DEC8] bg-[#F5F0E6] text-[#0E1324]'
+            : 'border-slate-200 bg-slate-50 text-[#0E1324]'
         }`}
       >
         {errorMsg ? (
-          <p className="text-sm font-semibold text-rose-500">{errorMsg}</p>
+          <p className="text-sm font-semibold text-rose-600">{errorMsg}</p>
         ) : (
           <p className="truncate text-lg font-bold">{display}</p>
         )}
@@ -115,33 +113,21 @@ export default function ExamCalculator({ onClose, lightMode = false }) {
         <button
           type="button"
           onClick={() => handleKey('x²')}
-          className={`col-span-2 rounded-lg py-1.5 text-xs font-semibold transition ${
-            lightMode
-              ? 'bg-slate-100 text-slate-800 hover:bg-slate-200'
-              : 'bg-slate-800 text-slate-200 hover:bg-slate-700'
-          }`}
+          className="col-span-2 rounded-lg border border-slate-200 bg-slate-50 py-1.5 text-xs font-semibold text-slate-700 transition hover:bg-slate-100"
         >
           x²
         </button>
         <button
           type="button"
           onClick={() => handleKey('(')}
-          className={`rounded-lg py-1.5 text-xs font-semibold transition ${
-            lightMode
-              ? 'bg-slate-100 text-slate-800 hover:bg-slate-200'
-              : 'bg-slate-800 text-slate-200 hover:bg-slate-700'
-          }`}
+          className="rounded-lg border border-slate-200 bg-slate-50 py-1.5 text-xs font-semibold text-slate-700 transition hover:bg-slate-100"
         >
           (
         </button>
         <button
           type="button"
           onClick={() => handleKey(')')}
-          className={`rounded-lg py-1.5 text-xs font-semibold transition ${
-            lightMode
-              ? 'bg-slate-100 text-slate-800 hover:bg-slate-200'
-              : 'bg-slate-800 text-slate-200 hover:bg-slate-700'
-          }`}
+          className="rounded-lg border border-slate-200 bg-slate-50 py-1.5 text-xs font-semibold text-slate-700 transition hover:bg-slate-100"
         >
           )
         </button>
@@ -153,18 +139,18 @@ export default function ExamCalculator({ onClose, lightMode = false }) {
           const isClear = btn === 'C';
           const isOp = ['+', '-', '×', '÷', '%', '√', '⌫'].includes(btn);
 
-          let btnStyle = lightMode
-            ? 'bg-slate-100 text-slate-900 hover:bg-slate-200'
-            : 'bg-slate-800/90 text-slate-100 hover:bg-slate-700';
+          let btnStyle =
+            'border border-slate-200 bg-slate-50 text-[#0E1324] hover:bg-slate-100';
 
           if (isEq) {
-            btnStyle = 'bg-indigo-600 text-white hover:bg-indigo-500';
+            btnStyle =
+              'bg-[#FF6B00] text-white shadow-sm hover:bg-[#EA580C]';
           } else if (isClear) {
-            btnStyle = 'bg-rose-600/20 text-rose-400 hover:bg-rose-600/30';
+            btnStyle =
+              'border border-rose-200 bg-rose-50 text-rose-700 hover:bg-rose-100';
           } else if (isOp) {
-            btnStyle = lightMode
-              ? 'bg-indigo-50 text-indigo-700 hover:bg-indigo-100'
-              : 'bg-indigo-950/60 text-indigo-300 hover:bg-indigo-900/60';
+            btnStyle =
+              'border border-blue-200 bg-[#F3F8FF] text-[#0E1324] hover:bg-blue-100';
           }
 
           return (

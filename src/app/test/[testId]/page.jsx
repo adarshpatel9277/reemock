@@ -4,22 +4,24 @@ import { ArrowLeft, Crown, Lock } from 'lucide-react';
 import { createClient, getCachedUserProfile } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import { getActiveEnrollments, hasContentAccess } from '@/lib/access';
+import { getSiteSettings } from '@/lib/siteSettings';
 import CbtTestEngine from '@/components/CbtTestEngine';
 import LiveCountdownWait from '@/components/LiveCountdownWait';
 
 export const dynamic = 'force-dynamic';
 
 export default async function TestPage({ params, searchParams }) {
-  const [{ testId }, resolvedSearch, supabase, { user, profile }] =
+  const [{ testId }, resolvedSearch, supabase, { user, profile }, settings] =
     await Promise.all([
       params,
       searchParams,
       createClient(),
       getCachedUserProfile(),
+      getSiteSettings(),
     ]);
 
   if (!user) {
-    redirect(`/sign-in?next=/test/${testId}`);
+    redirect(`/login?next=/test/${testId}`);
   }
 
   const isReattemptRequested =
@@ -125,29 +127,29 @@ export default async function TestPage({ params, searchParams }) {
 
   if (!allowed) {
     return (
-      <div className="flex min-h-screen items-center justify-center bg-slate-950 p-4">
-        <div className="w-full max-w-md rounded-2xl border border-amber-500/40 bg-slate-900 p-8 text-center shadow-2xl">
-          <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl bg-amber-500/15 text-amber-300">
+      <div className="flex min-h-screen items-center justify-center bg-[#F8FAFC] p-4">
+        <div className="w-full max-w-md rounded-2xl border border-amber-200 bg-white p-8 text-center shadow-sm">
+          <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl bg-amber-50 text-amber-600">
             <Lock className="h-6 w-6" />
           </div>
-          <h1 className="mt-4 text-xl font-bold text-white">
+          <h1 className="mt-4 text-xl font-bold text-[#0E1324]">
             Premium Mock Test Locked
           </h1>
-          <p className="mt-2 text-sm text-slate-400">
-            <strong>{test.title}</strong> requires an active Paid Batch or the
-            All-Access Pass.
+          <p className="mt-2 text-sm text-slate-600">
+            <strong className="text-[#0E1324]">{test.title}</strong> requires an
+            active Paid Batch or the All-Access Pass.
           </p>
           <div className="mt-6 flex flex-col gap-3">
             <Link
               href="/batches"
-              className="inline-flex items-center justify-center gap-2 rounded-xl bg-indigo-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-indigo-500"
+              className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#FF6B00] px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-[#EA580C]"
             >
-              <Crown className="h-4 w-4 text-amber-300" />
+              <Crown className="h-4 w-4 text-white" />
               <span>View Batches &amp; All-Access Pass</span>
             </Link>
             <Link
               href="/dashboard"
-              className="inline-flex items-center justify-center gap-1.5 text-xs font-medium text-slate-400 hover:text-white"
+              className="inline-flex items-center justify-center gap-1.5 text-xs font-medium text-slate-500 hover:text-[#0E1324]"
             >
               <ArrowLeft className="h-3.5 w-3.5" />
               <span>Back to Dashboard</span>
@@ -223,6 +225,8 @@ export default async function TestPage({ params, searchParams }) {
       initialBookmarkedIds={initialBookmarkedIds}
       isReattempt={isReattempt}
       challengeSummary={challengeSummary}
+      cbtSettings={settings.cbt_settings}
+      siteName={settings.site_name}
     />
   );
 }

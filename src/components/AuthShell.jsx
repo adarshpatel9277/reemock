@@ -1,41 +1,24 @@
 'use client';
 
-import { useState } from 'react';
-import Image from 'next/image';
+/* eslint-disable @next/next/no-img-element */
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { ArrowLeft, CheckCircle2, Flame, Home, Send } from 'lucide-react';
 import { setSiteLang, useSiteLang } from '@/components/SiteLangProvider';
-
-function AuthIllustrationFallback() {
-  return (
-    <svg
-      viewBox="0 0 320 260"
-      className="h-auto w-full max-w-[300px]"
-      fill="none"
-      aria-hidden="true"
-    >
-      <rect x="70" y="34" width="176" height="202" rx="18" fill="#101827" />
-      <rect x="86" y="54" width="144" height="166" rx="10" fill="#FFFFFF" />
-      <rect x="122" y="24" width="72" height="22" rx="8" fill="#334155" />
-      <rect x="104" y="80" width="22" height="22" rx="5" stroke="#101827" strokeWidth="2.5" />
-      <path d="M108 91L114 97L124 85" stroke="#FF6B00" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round" />
-      <rect x="138" y="86" width="72" height="8" rx="4" fill="#CBD5E1" />
-      <rect x="104" y="120" width="22" height="22" rx="5" stroke="#101827" strokeWidth="2.5" />
-      <path d="M108 131L114 137L124 125" stroke="#FF6B00" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round" />
-      <rect x="138" y="126" width="72" height="8" rx="4" fill="#CBD5E1" />
-      <circle cx="242" cy="186" r="40" fill="#101827" />
-      <circle cx="242" cy="186" r="30" fill="#FFFFFF" />
-      <path d="M242 168V186L255 194" stroke="#101827" strokeWidth="3.5" strokeLinecap="round" />
-    </svg>
-  );
-}
+import { useSiteSettings } from '@/components/SiteSettingsContext';
+import AuthScholarGraphic from '@/components/graphics/AuthScholarGraphic';
 
 export default function AuthShell({ children }) {
   const router = useRouter();
   const lang = useSiteLang();
+  const settings = useSiteSettings();
   const isHi = lang === 'hi';
-  const [imgError, setImgError] = useState(false);
+
+  const siteName = settings.site_name || 'ReeMock';
+  const logoUrl = settings.logo_url || '/logo.png';
+  const tagline = settings.tagline || 'Zero Noise. Pure Practice.';
+  const footerText = settings.footer_text || 'Practice. Prepare. Perform.';
+  const socials = settings.social_links || {};
 
   function handleGoBack() {
     if (typeof window !== 'undefined' && window.history.length > 1) {
@@ -46,21 +29,26 @@ export default function AuthShell({ children }) {
   }
 
   return (
-    <div className="flex min-h-screen flex-col bg-gradient-to-br from-[#F3F8FF] via-white to-[#EEF5FF] text-[#0E1324]">
+    <div
+      style={{
+        backgroundImage: `linear-gradient(135deg, ${settings.brand_tint || '#F3F8FF'} 0%, #FFFFFF 55%, #EEF5FF 100%)`,
+      }}
+      className="flex min-h-screen flex-col text-[#0E1324]"
+    >
       {/* Top Header Bar */}
-      <header className="sticky top-0 z-30 border-b border-slate-100 bg-white/80 backdrop-blur">
+      <header className="sticky top-0 z-30 border-b border-slate-100 bg-white/85 backdrop-blur">
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3 sm:px-6">
-          <Link href="/" className="inline-flex items-center gap-2">
-            <Image
-              src="/logo.png"
-              alt="ReeMock"
-              width={64}
-              height={57}
-              className="h-8 w-auto object-contain"
-              priority
+          <Link href="/" className="inline-flex select-none items-center gap-2">
+            <img
+              src={logoUrl}
+              alt={siteName}
+              draggable={false}
+              onContextMenu={(e) => e.preventDefault()}
+              style={{ WebkitUserDrag: 'none' }}
+              className="pointer-events-none h-8 w-auto select-none object-contain"
             />
             <span className="text-xl font-extrabold tracking-tight text-[#0E1324]">
-              ReeMock
+              {siteName}
             </span>
           </Link>
 
@@ -68,7 +56,7 @@ export default function AuthShell({ children }) {
             <div
               role="group"
               aria-label="Language switcher"
-              className="inline-flex items-center rounded-full border border-slate-200 bg-[#F5F7FA] p-0.5 text-xs font-semibold"
+              className="inline-flex items-center rounded-full border border-slate-200 bg-[#F8FAFC] p-0.5 text-xs font-semibold"
             >
               <button
                 type="button"
@@ -119,21 +107,25 @@ export default function AuthShell({ children }) {
       {/* Main Split Container */}
       <main className="mx-auto flex w-full max-w-5xl flex-1 items-center px-4 py-8 sm:px-6 lg:py-12">
         <div className="grid w-full items-center gap-10 lg:grid-cols-2 lg:gap-12">
-          {/* Left Side: Branding + Animated 3D Mock Illustration */}
+          {/* Left Side: Branding + Pure-Code Protected 3D Mock Illustration */}
           <div className="flex flex-col items-start">
             <span className="inline-flex items-center gap-1.5 rounded-full border border-orange-200/80 bg-orange-50 px-3.5 py-1 text-xs font-semibold text-[#FF6B00]">
               <Flame className="h-3.5 w-3.5 fill-[#FF6B00] text-[#FF6B00]" />
               <span>
-                {isHi
-                  ? 'शोर शराबा नहीं। सिर्फ सटीक अभ्यास।'
-                  : 'Zero Noise. Pure Practice.'}
+                {isHi ? 'शोर शराबा नहीं। सिर्फ सटीक अभ्यास।' : tagline}
               </span>
             </span>
 
             <h1 className="mt-4 text-3xl font-extrabold tracking-tight text-[#0E1324] sm:text-4xl">
               {isHi ? 'स्वागत है — ' : 'Welcome to '}
-              <span className="text-[#0E1324]">Ree</span>
-              <span className="text-[#FF6B00]">Mock</span>
+              {siteName === 'ReeMock' ? (
+                <>
+                  <span className="text-[#0E1324]">Ree</span>
+                  <span className="text-[#FF6B00]">Mock</span>
+                </>
+              ) : (
+                <span className="text-[#FF6B00]">{siteName}</span>
+              )}
             </h1>
 
             <p className="mt-2 text-base font-medium text-slate-600">
@@ -169,47 +161,8 @@ export default function AuthShell({ children }) {
               </li>
             </ul>
 
-            {/* Animated 3D Mock Illustration + Sequential Opening Pills */}
-            <div className="relative mt-7 w-full max-w-[330px] self-center lg:self-start">
-              <div className="animate-auth-enter">
-                <div className="animate-float-slow">
-                  {imgError ? (
-                    <AuthIllustrationFallback />
-                  ) : (
-                    <Image
-                      src="/auth-illustration.png"
-                      alt="ReeMock 3D mock exam checklist, graduation cap, books, and live timer"
-                      width={720}
-                      height={768}
-                      priority
-                      onError={() => setImgError(true)}
-                      className="h-auto w-full object-contain mix-blend-multiply"
-                    />
-                  )}
-                </div>
-              </div>
-
-              {/* 3 Opening Mock Test Micro-Animation Pills */}
-              <div
-                style={{ animationDelay: '0.2s' }}
-                className="animate-pill-pop pointer-events-none absolute -right-4 top-3 hidden items-center gap-1.5 rounded-full border border-orange-200 bg-orange-50/95 px-3 py-1 text-[11px] font-bold text-[#C2410C] shadow-sm sm:inline-flex"
-              >
-                <span>⏱ 14:32 Live Timer</span>
-              </div>
-
-              <div
-                style={{ animationDelay: '0.5s' }}
-                className="animate-pill-pop pointer-events-none absolute -left-5 top-1/2 hidden -translate-y-1/2 items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50/95 px-3 py-1 text-[11px] font-bold text-emerald-700 shadow-sm sm:inline-flex"
-              >
-                <span>✓ Q.14 Answered</span>
-              </div>
-
-              <div
-                style={{ animationDelay: '0.8s' }}
-                className="animate-pill-pop pointer-events-none absolute -bottom-1 right-2 hidden items-center gap-1.5 rounded-full border border-blue-200 bg-blue-50/95 px-3 py-1 text-[11px] font-bold text-blue-700 shadow-sm sm:inline-flex"
-              >
-                <span>EN / हिंदी Ready</span>
-              </div>
+            <div className="mt-6 self-center lg:self-start">
+              <AuthScholarGraphic />
             </div>
           </div>
 
@@ -224,41 +177,45 @@ export default function AuthShell({ children }) {
       <footer className="border-t border-slate-100 bg-white/80 py-4 text-xs text-slate-500">
         <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 px-4 sm:flex-row sm:px-6">
           <div className="flex items-center gap-2">
-            <Image
-              src="/logo.png"
-              alt="ReeMock"
-              width={48}
-              height={42}
-              className="h-6 w-auto object-contain"
+            <img
+              src={logoUrl}
+              alt={siteName}
+              draggable={false}
+              style={{ WebkitUserDrag: 'none' }}
+              className="pointer-events-none h-6 w-auto select-none object-contain"
             />
-            <span className="font-bold text-[#0E1324]">ReeMock</span>
+            <span className="font-bold text-[#0E1324]">{siteName}</span>
             <span className="text-slate-300">|</span>
-            <span>Practice. Prepare. Perform.</span>
+            <span>{footerText}</span>
           </div>
 
           <div className="flex flex-wrap items-center justify-center gap-4">
             <div className="flex items-center gap-2 text-slate-400">
-              <Link
-                href="/mocks"
-                aria-label="ReeMock Video Solutions"
+              <a
+                href={socials.youtube || '/mocks'}
+                target={socials.youtube ? '_blank' : undefined}
+                rel={socials.youtube ? 'noreferrer' : undefined}
+                aria-label={`${siteName} YouTube`}
                 className="transition hover:text-[#0E1324]"
               >
                 <svg className="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                   <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.2 31.2 0 0 0 0 12a31.2 31.2 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-5.8.5-5.8s0-3.9-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z" />
                 </svg>
-              </Link>
-              <Link
-                href="/live"
-                aria-label="ReeMock Live Tests"
+              </a>
+              <a
+                href={socials.telegram || '/live'}
+                target={socials.telegram ? '_blank' : undefined}
+                rel={socials.telegram ? 'noreferrer' : undefined}
+                aria-label={`${siteName} Telegram`}
                 className="transition hover:text-[#0E1324]"
               >
                 <Send className="h-3.5 w-3.5" />
-              </Link>
+              </a>
               <a
-                href="https://github.com/adarshpatel9277/reemock"
+                href={socials.github || 'https://github.com/adarshpatel9277/reemock'}
                 target="_blank"
                 rel="noreferrer"
-                aria-label="ReeMock GitHub"
+                aria-label={`${siteName} GitHub`}
                 className="transition hover:text-[#0E1324]"
               >
                 <svg className="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -282,7 +239,7 @@ export default function AuthShell({ children }) {
             </nav>
 
             <span className="text-slate-400">
-              © 2026 ReeMock. All rights reserved.
+              © {new Date().getFullYear()} {siteName}. All rights reserved.
             </span>
           </div>
         </div>

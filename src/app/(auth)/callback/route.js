@@ -29,22 +29,33 @@ export async function GET(request) {
         const googleName = String(
           user.user_metadata?.full_name || user.user_metadata?.name || ''
         ).trim();
+        const googleAvatar = String(
+          user.user_metadata?.avatar_url || user.user_metadata?.picture || ''
+        ).trim();
 
         const { data: existingProfile } = await db
           .from('profiles')
-          .select('id, full_name')
+          .select('id, full_name, avatar_url')
           .eq('id', user.id)
           .maybeSingle();
 
         if (!existingProfile) {
-          await db
-            .from('profiles')
-            .insert({ id: user.id, full_name: googleName || null });
-        } else if (!existingProfile.full_name && googleName) {
-          await db
-            .from('profiles')
-            .update({ full_name: googleName })
-            .eq('id', user.id);
+          await db.from('profiles').insert({
+            id: user.id,
+            full_name: googleName || null,
+            avatar_url: googleAvatar || null,
+          });
+        } else {
+          const patch = {};
+          if (!existingProfile.full_name && googleName) {
+            patch.full_name = googleName;
+          }
+          if (!existingProfile.avatar_url && googleAvatar) {
+            patch.avatar_url = googleAvatar;
+          }
+          if (Object.keys(patch).length > 0) {
+            await db.from('profiles').update(patch).eq('id', user.id);
+          }
         }
 
         const isGoogleProvider =

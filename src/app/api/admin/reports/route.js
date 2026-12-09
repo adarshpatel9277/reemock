@@ -1,29 +1,12 @@
 import { NextResponse } from 'next/server';
-import { createClient } from '@/lib/supabase/server';
-import {
-  createAdminClient,
-  getUserRole,
-  hasServiceRoleKey,
-  isStaffRole,
-} from '@/lib/supabase/admin';
+import { requireAdminApi } from '@/lib/adminAuth';
 
 export async function PATCH(request) {
   try {
-    const supabase = await createClient();
-    const {
-      data: { user },
-    } = await supabase.auth.getUser();
+    const auth = await requireAdminApi({ allowTeacher: true });
+    if (auth.error) return auth.error;
 
-    if (!user) {
-      return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
-    }
-
-    const role = await getUserRole(supabase, user.id);
-    if (!isStaffRole(role)) {
-      return NextResponse.json({ error: 'Forbidden' }, { status: 403 });
-    }
-
-    const { reportId } = await request.json();
+    const { reportId, status } = await request.json();
     if (!reportId) {
       return NextResponse.json(
         { error: 'reportId is required' },
@@ -31,20 +14,58 @@ export async function PATCH(request) {
       );
     }
 
-    const db = hasServiceRoleKey() ? createAdminClient() : supabase;
-    const { error } = await db
+    const nextStatus = status === 'open' ? 'open' : 'resolved';
+    const { error } = await auth.db
       .from('question_reports')
-      .update({ status: 'resolved' })
+      .update({ status: nextStatus })
       .eq('id', reportId);
 
     if (error) {
       return NextResponse.json({ error: error.message }, { status: 500 });
     }
 
-    return NextResponse.json({ resolved: true });
+    return NextResponse.json({ status: nextStatus });
   } catch {
     return NextResponse.json(
-      { error: 'Failed to resolve report' },
+      { error: 'Failed to update report' },
+      { status: 500 }
+    );
+  }
+}
+
+export async function DELETE(request) {
+  try {
+    const auth = await requireAdminApi({ allowTeacher: true });
+    if (auth.error) return auth.error;
+
+    const { searchParams } = new URL(request.url);
+    let id = searchParams.get('id');
+    if (!id) {
+      try {
+        const body = await request.json();
+        id = body?.reportId || body?.id;
+      } catch {
+        id = null;
+      }
+    }
+
+    if (!id) {
+      return NextResponse.json({ error: 'id is required' }, { status: 400 });
+    }
+
+    const { error } = await auth.db
+      .from('question_reports')
+      .delete()
+      .eq('id', id);
+
+    if (error) {
+      return NextResponse.json({ error: error.message }, { status: 500 });
+    }
+
+    return NextResponse.json({ deleted: true });
+  } catch {
+    return NextResponse.json(
+      { error: 'Failed to delete report' },
       { status: 500 }
     );
   }

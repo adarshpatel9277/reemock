@@ -12,7 +12,7 @@ export default function FreeTrialBanner({ userLoggedIn = true }) {
 
   async function handleActivateTrial() {
     if (!userLoggedIn) {
-      router.push('/sign-up');
+      router.push('/signup');
       return;
     }
 
@@ -37,24 +37,24 @@ export default function FreeTrialBanner({ userLoggedIn = true }) {
   }
 
   return (
-    <div className="rounded-2xl border border-indigo-500/50 bg-gradient-to-r from-indigo-950/80 via-slate-900 to-cyan-950/40 p-5 shadow-lg shadow-indigo-950/20">
+    <div className="rounded-2xl border border-orange-200 bg-gradient-to-r from-[#FFF7ED] via-white to-[#F3F8FF] p-5 shadow-xs">
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div className="space-y-1">
-          <span className="inline-flex items-center gap-1.5 rounded-full bg-indigo-500/20 px-2.5 py-0.5 text-xs font-bold text-indigo-300">
-            <Sparkles className="h-3.5 w-3.5 text-amber-300" />
+          <span className="inline-flex items-center gap-1.5 rounded-full bg-orange-100 px-2.5 py-0.5 text-xs font-bold text-[#FF6B00]">
+            <Sparkles className="h-3.5 w-3.5" />
             LIMITED WELCOME OFFER
           </span>
-          <h2 className="text-lg font-bold text-white">
+          <h2 className="text-lg font-extrabold text-[#0E1324]">
             Unlock 24-Hour Free All-Access Trial
           </h2>
-          <p className="text-xs text-slate-300">
+          <p className="text-xs text-slate-600">
             Test every paid batch, premium mock test, PYQ PDF, formula sheet,
             and revision note free for 24 hours — no card required.
           </p>
         </div>
 
         {activatedMsg ? (
-          <span className="inline-flex items-center gap-2 rounded-xl border border-emerald-500/40 bg-emerald-500/15 px-4 py-2.5 text-sm font-semibold text-emerald-300">
+          <span className="inline-flex items-center gap-2 rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-2.5 text-sm font-semibold text-emerald-700">
             <CheckCircle2 className="h-4 w-4" />
             <span>{activatedMsg}</span>
           </span>
@@ -63,9 +63,10 @@ export default function FreeTrialBanner({ userLoggedIn = true }) {
             type="button"
             disabled={loading}
             onClick={handleActivateTrial}
-            className="inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-indigo-600/30 transition hover:bg-indigo-500 disabled:opacity-50"
+            style={{ backgroundColor: 'var(--brand-accent, #FF6B00)' }}
+            className="inline-flex items-center gap-2 rounded-xl px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:opacity-95 disabled:opacity-50"
           >
-            <Zap className="h-4 w-4 text-amber-300" />
+            <Zap className="h-4 w-4" />
             <span>
               {loading
                 ? 'Activating...'
@@ -76,7 +77,7 @@ export default function FreeTrialBanner({ userLoggedIn = true }) {
       </div>
 
       {error && (
-        <p className="mt-3 text-xs font-medium text-rose-300">{error}</p>
+        <p className="mt-3 text-xs font-medium text-rose-600">{error}</p>
       )}
     </div>
   );

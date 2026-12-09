@@ -1,17 +1,24 @@
 import { notFound, redirect } from 'next/navigation';
 import Navbar from '@/components/Navbar';
+import Footer from '@/components/Footer';
 import ResultSolutionsClient from '@/components/ResultSolutionsClient';
 import { createClient, getCachedUserProfile } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
+import { getSiteSettings } from '@/lib/siteSettings';
 
 export const dynamic = 'force-dynamic';
 
 export default async function TestResultPage({ params }) {
-  const [{ testId, attemptId }, supabase, { user, profile }] =
-    await Promise.all([params, createClient(), getCachedUserProfile()]);
+  const [{ testId, attemptId }, supabase, { user, profile }, settings] =
+    await Promise.all([
+      params,
+      createClient(),
+      getCachedUserProfile(),
+      getSiteSettings(),
+    ]);
 
   if (!user) {
-    redirect('/sign-in');
+    redirect('/login');
   }
 
   const fallback = hasServiceRoleKey() ? createAdminClient() : null;
@@ -137,9 +144,9 @@ export default async function TestResultPage({ params }) {
   );
 
   return (
-    <div className="min-h-screen bg-slate-950 text-slate-100">
+    <div className="flex min-h-screen flex-col bg-[#F8FAFC] text-[#0E1324]">
       <Navbar />
-      <main className="mx-auto max-w-6xl px-4 py-8 sm:px-6">
+      <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-8 sm:px-6">
         <ResultSolutionsClient
           test={testData}
           attempt={attemptRes.data}
@@ -150,8 +157,10 @@ export default async function TestResultPage({ params }) {
           topperStats={topperStats}
           studentName={studentName}
           rankInfo={{ rank, totalParticipants, percentile }}
+          siteName={settings.site_name}
         />
       </main>
+      <Footer />
     </div>
   );
 }

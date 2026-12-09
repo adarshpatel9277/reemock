@@ -1,34 +1,43 @@
 import Link from 'next/link';
 import {
+  Activity,
   ArrowRight,
+  Award,
   BookOpen,
   Crown,
   FileUp,
+  Flag,
+  FolderTree,
   IndianRupee,
   Layers,
+  Sliders,
+  Tag,
   Users,
 } from 'lucide-react';
 import { createClient, getCachedUserProfile } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import AdminReportsList from '@/components/AdminReportsList';
-import AdminTeamClient from '@/components/AdminTeamClient';
-import AdminTestimonialsClient from '@/components/AdminTestimonialsClient';
 
 export const dynamic = 'force-dynamic';
 
 export default async function AdminOverviewPage() {
-  const { user, role } = await getCachedUserProfile();
+  const { role } = await getCachedUserProfile();
   const isAdmin = role === 'admin';
 
   const supabase = await createClient();
   const db = hasServiceRoleKey() ? createAdminClient() : supabase;
   const nowIso = new Date().toISOString();
 
-  const [testsRes, reportsRes] = await Promise.all([
+  const [testsRes, attemptsRes, reportsCountRes, reportsRes] = await Promise.all([
     db
       .from('mock_tests')
       .select('id', { count: 'exact', head: true })
       .eq('is_published', true),
+    db.from('test_attempts').select('id', { count: 'exact', head: true }),
+    db
+      .from('question_reports')
+      .select('id', { count: 'exact', head: true })
+      .eq('status', 'open'),
     db
       .from('question_reports')
       .select(
@@ -36,23 +45,15 @@ export default async function AdminOverviewPage() {
       )
       .eq('status', 'open')
       .order('created_at', { ascending: false })
-      .limit(50),
+      .limit(10),
   ]);
 
   let totalStudents = 0;
   let activeEnrollments = 0;
   let totalRevenue = 0;
-  let testimonials = [];
-  let teamMembers = [];
 
   if (isAdmin) {
-    const [
-      studentsRes,
-      enrollmentsRes,
-      paymentsRes,
-      testimonialsRes,
-      teamProfilesRes,
-    ] = await Promise.all([
+    const [studentsRes, enrollmentsRes, paymentsRes] = await Promise.all([
       db
         .from('profiles')
         .select('id', { count: 'exact', head: true })
@@ -62,18 +63,6 @@ export default async function AdminOverviewPage() {
         .select('id', { count: 'exact', head: true })
         .gt('expires_at', nowIso),
       db.from('payments').select('amount_inr').eq('status', 'paid'),
-      db
-        .from('testimonials')
-        .select(
-          'id, student_name, exam_cleared, rank_or_score, message, is_featured, created_at'
-        )
-        .order('created_at', { ascending: false })
-        .limit(50),
-      db
-        .from('profiles')
-        .select('id, full_name, role, created_at')
-        .in('role', ['admin', 'teacher'])
-        .order('role', { ascending: true }),
     ]);
 
     totalStudents = studentsRes.count ?? 0;
@@ -82,29 +71,6 @@ export default async function AdminOverviewPage() {
       (sum, p) => sum + Number(p.amount_inr || 0),
       0
     );
-    testimonials = testimonialsRes.data ?? [];
-
-    const emailById = {};
-    if (hasServiceRoleKey() && (teamProfilesRes.data ?? []).length > 0) {
-      try {
-        const { data: usersPage } = await db.auth.admin.listUsers({
-          page: 1,
-          perPage: 1000,
-        });
-        (usersPage?.users ?? []).forEach((u) => {
-          emailById[u.id] = u.email || '';
-        });
-      } catch {
-        // Ignore auth admin list failure; team still renders names and roles
-      }
-    }
-
-    teamMembers = (teamProfilesRes.data ?? []).map((p) => ({
-      id: p.id,
-      full_name: p.full_name || 'Team Member',
-      role: p.role,
-      email: emailById[p.id] || '',
-    }));
   }
 
   const rawReports = reportsRes.data ?? [];
@@ -124,6 +90,7 @@ export default async function AdminOverviewPage() {
 
   const openReports = rawReports.map((r) => ({
     id: r.id,
+    status: r.status || 'open',
     reason: r.reason,
     studentName: nameByUserId[r.user_id] || 'Student',
     sectionName: r.questions?.section_name || '',
@@ -132,152 +99,225 @@ export default async function AdminOverviewPage() {
   }));
 
   const publishedTests = testsRes.count ?? 0;
+  const totalAttempts = attemptsRes.count ?? 0;
+  const openReportsCount = reportsCountRes.count ?? openReports.length;
+
+  const quickLinks = [
+    ...(isAdmin
+      ? [
+          {
+            href: '/admin/settings',
+            title: 'Site Customizer & Controls',
+            desc: 'Logo, branding, hero copy, theme colors, feature flags & CBT rules.',
+            icon: Sliders,
+            accent: 'text-[#FF6B00]',
+          },
+          {
+            href: '/admin/exams',
+            title: 'Exams & Categories',
+            desc: 'Create, edit, and delete exam categories and individual exams.',
+            icon: FolderTree,
+            accent: 'text-blue-600',
+          },
+        ]
+      : []),
+    {
+      href: '/admin/mocks',
+      title: 'Mock Tests & Questions',
+      desc: 'Create, edit, delete tests & questions, or import Excel/CSV/JSON.',
+      icon: BookOpen,
+      accent: 'text-[#FF6B00]',
+    },
+    {
+      href: '/admin/pyqs',
+      title: 'PYQs & Study Materials',
+      desc: 'Upload, edit, and manage PYQ PDFs, formula sheets & revision notes.',
+      icon: FileUp,
+      accent: 'text-blue-600',
+    },
+    ...(isAdmin
+      ? [
+          {
+            href: '/admin/batches',
+            title: 'Batches & Pricing',
+            desc: 'Manage Paid Batches and All-Access Passes with INR pricing.',
+            icon: Crown,
+            accent: 'text-amber-600',
+          },
+          {
+            href: '/admin/coupons',
+            title: 'Discount Coupons',
+            desc: 'Create, toggle, edit, and remove promo codes and expiry limits.',
+            icon: Tag,
+            accent: 'text-emerald-600',
+          },
+          {
+            href: '/admin/users',
+            title: 'Users, Roles & Enrollments',
+            desc: 'Manage student/teacher/admin roles, enrollments & free trials.',
+            icon: Users,
+            accent: 'text-[#0E1324]',
+          },
+          {
+            href: '/admin/testimonials',
+            title: 'Testimonials & Toppers Wall',
+            desc: 'Approve, feature, add, or remove aspirant success stories.',
+            icon: Award,
+            accent: 'text-amber-600',
+          },
+          {
+            href: '/admin/payments',
+            title: 'Payment History',
+            desc: 'Inspect real Razorpay transactions and view GST receipts.',
+            icon: IndianRupee,
+            accent: 'text-emerald-600',
+          },
+        ]
+      : []),
+    {
+      href: '/admin/reports',
+      title: 'All Question Reports',
+      desc: 'Review student-reported doubts, resolve issues, or clean resolved rows.',
+      icon: Flag,
+      accent: 'text-rose-600',
+    },
+  ];
 
   return (
     <div className="space-y-8">
       <div>
-        <h1 className="text-2xl font-bold text-white sm:text-3xl">
+        <h1 className="text-2xl font-extrabold text-[#0E1324] sm:text-3xl">
           {isAdmin ? 'Admin Control Center' : 'Teacher Content Workspace'}
         </h1>
-        <p className="mt-1 text-sm text-slate-400">
+        <p className="mt-1 text-sm text-slate-600">
           {isAdmin
-            ? 'Manage exams, bilingual mock tests, PYQ PDFs, team roles, and Razorpay-powered batches.'
-            : 'Create mock tests, bulk-import Excel/CSV/JSON questions, upload PYQ PDFs, and resolve flagged questions.'}
+            ? 'Full live control over branding, feature switches, CBT rules, exams, mock tests, users, and revenue.'
+            : 'Manage mock tests, bilingual Excel/CSV/JSON questions, PYQ PDFs, and student-flagged question reports.'}
         </p>
       </div>
 
+      {/* Live KPIs */}
       {isAdmin ? (
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          <div className="rounded-2xl border border-slate-800 bg-slate-900/80 p-5">
-            <div className="flex items-center gap-2 text-xs font-medium text-slate-400">
-              <Users className="h-4 w-4 text-indigo-400" />
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+          <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+            <div className="flex items-center gap-2 text-xs font-semibold text-slate-500">
+              <Users className="h-4 w-4 text-[#FF6B00]" />
               <span>Total Students</span>
             </div>
-            <p className="mt-2 text-3xl font-extrabold text-white">
+            <p className="mt-2 text-2xl font-extrabold text-[#0E1324]">
               {totalStudents}
             </p>
           </div>
 
-          <div className="rounded-2xl border border-slate-800 bg-slate-900/80 p-5">
-            <div className="flex items-center gap-2 text-xs font-medium text-slate-400">
-              <Layers className="h-4 w-4 text-cyan-400" />
-              <span>Published Tests</span>
+          <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+            <div className="flex items-center gap-2 text-xs font-semibold text-slate-500">
+              <Activity className="h-4 w-4 text-blue-600" />
+              <span>Total Attempts</span>
             </div>
-            <p className="mt-2 text-3xl font-extrabold text-white">
-              {publishedTests}
+            <p className="mt-2 text-2xl font-extrabold text-[#0E1324]">
+              {totalAttempts}
+            </p>
+            <p className="mt-0.5 text-[11px] text-slate-500">
+              {publishedTests} published tests
             </p>
           </div>
 
-          <div className="rounded-2xl border border-slate-800 bg-slate-900/80 p-5">
-            <div className="flex items-center gap-2 text-xs font-medium text-slate-400">
-              <Crown className="h-4 w-4 text-amber-400" />
+          <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+            <div className="flex items-center gap-2 text-xs font-semibold text-slate-500">
+              <Crown className="h-4 w-4 text-amber-600" />
               <span>Active Enrollments</span>
             </div>
-            <p className="mt-2 text-3xl font-extrabold text-white">
+            <p className="mt-2 text-2xl font-extrabold text-[#0E1324]">
               {activeEnrollments}
             </p>
           </div>
 
-          <div className="rounded-2xl border border-slate-800 bg-slate-900/80 p-5">
-            <div className="flex items-center gap-2 text-xs font-medium text-slate-400">
-              <IndianRupee className="h-4 w-4 text-emerald-400" />
-              <span>Total Paid Revenue</span>
+          <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+            <div className="flex items-center gap-2 text-xs font-semibold text-slate-500">
+              <IndianRupee className="h-4 w-4 text-emerald-600" />
+              <span>Paid Revenue</span>
             </div>
-            <p className="mt-2 text-3xl font-extrabold text-emerald-300">
+            <p className="mt-2 text-2xl font-extrabold text-emerald-700">
               ₹{totalRevenue.toLocaleString('en-IN')}
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+            <div className="flex items-center gap-2 text-xs font-semibold text-slate-500">
+              <Flag className="h-4 w-4 text-rose-600" />
+              <span>Open Reports</span>
+            </div>
+            <p className="mt-2 text-2xl font-extrabold text-rose-600">
+              {openReportsCount}
             </p>
           </div>
         </div>
       ) : (
-        <div className="grid gap-4 sm:grid-cols-2">
-          <div className="rounded-2xl border border-slate-800 bg-slate-900/80 p-5">
-            <div className="flex items-center gap-2 text-xs font-medium text-slate-400">
-              <Layers className="h-4 w-4 text-cyan-400" />
+        <div className="grid gap-4 sm:grid-cols-3">
+          <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+            <div className="flex items-center gap-2 text-xs font-semibold text-slate-500">
+              <Layers className="h-4 w-4 text-blue-600" />
               <span>Published Tests</span>
             </div>
-            <p className="mt-2 text-3xl font-extrabold text-white">
+            <p className="mt-2 text-2xl font-extrabold text-[#0E1324]">
               {publishedTests}
             </p>
           </div>
 
-          <div className="rounded-2xl border border-slate-800 bg-slate-900/80 p-5">
-            <div className="flex items-center gap-2 text-xs font-medium text-slate-400">
-              <BookOpen className="h-4 w-4 text-amber-400" />
-              <span>Open Question Reports</span>
+          <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+            <div className="flex items-center gap-2 text-xs font-semibold text-slate-500">
+              <Activity className="h-4 w-4 text-[#FF6B00]" />
+              <span>Total Attempts</span>
             </div>
-            <p className="mt-2 text-3xl font-extrabold text-amber-300">
-              {openReports.length}
+            <p className="mt-2 text-2xl font-extrabold text-[#0E1324]">
+              {totalAttempts}
+            </p>
+          </div>
+
+          <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+            <div className="flex items-center gap-2 text-xs font-semibold text-slate-500">
+              <Flag className="h-4 w-4 text-rose-600" />
+              <span>Open Reports</span>
+            </div>
+            <p className="mt-2 text-2xl font-extrabold text-rose-600">
+              {openReportsCount}
             </p>
           </div>
         </div>
       )}
 
-      <div className={`grid gap-5 ${isAdmin ? 'md:grid-cols-3' : 'md:grid-cols-2'}`}>
-        <Link
-          href="/admin/tests"
-          className="group rounded-2xl border border-slate-800 bg-slate-900/70 p-6 transition hover:border-indigo-500/60"
-        >
-          <BookOpen className="h-7 w-7 text-indigo-400" />
-          <h2 className="mt-3 text-lg font-bold text-white">
-            Exams, Tests &amp; Questions
-          </h2>
-          <p className="mt-1 text-xs text-slate-400">
-            Create categories, exams, mock tests, and bulk-upload Excel, CSV, or
-            JSON bilingual questions.
-          </p>
-          <span className="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-indigo-400 transition group-hover:translate-x-0.5">
-            Open Manager <ArrowRight className="h-3.5 w-3.5" />
-          </span>
-        </Link>
+      {/* Quick Navigation Modules */}
+      <section className="space-y-3">
+        <h2 className="text-lg font-extrabold text-[#0E1324]">
+          Management Modules
+        </h2>
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {quickLinks.map((card) => {
+            const Icon = card.icon;
+            return (
+              <Link
+                key={card.href}
+                href={card.href}
+                className="group rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:border-[#FF6B00]"
+              >
+                <Icon className={`h-6 w-6 ${card.accent}`} />
+                <h3 className="mt-3 text-base font-bold text-[#0E1324]">
+                  {card.title}
+                </h3>
+                <p className="mt-1 text-xs leading-relaxed text-slate-600">
+                  {card.desc}
+                </p>
+                <span className="mt-3 inline-flex items-center gap-1 text-xs font-semibold text-[#FF6B00] transition group-hover:translate-x-0.5">
+                  Open <ArrowRight className="h-3.5 w-3.5" />
+                </span>
+              </Link>
+            );
+          })}
+        </div>
+      </section>
 
-        <Link
-          href="/admin/pyq"
-          className="group rounded-2xl border border-slate-800 bg-slate-900/70 p-6 transition hover:border-indigo-500/60"
-        >
-          <FileUp className="h-7 w-7 text-cyan-400" />
-          <h2 className="mt-3 text-lg font-bold text-white">
-            PYQ PDF Library Uploader
-          </h2>
-          <p className="mt-1 text-xs text-slate-400">
-            Upload PDFs directly to Supabase Storage bucket `pyq-pdfs` and
-            attach exam/year/shift metadata.
-          </p>
-          <span className="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-indigo-400 transition group-hover:translate-x-0.5">
-            Manage PYQs <ArrowRight className="h-3.5 w-3.5" />
-          </span>
-        </Link>
-
-        {isAdmin && (
-          <Link
-            href="/admin/batches"
-            className="group rounded-2xl border border-slate-800 bg-slate-900/70 p-6 transition hover:border-indigo-500/60"
-          >
-            <Crown className="h-7 w-7 text-amber-400" />
-            <h2 className="mt-3 text-lg font-bold text-white">
-              Batches &amp; All-Access Passes
-            </h2>
-            <p className="mt-1 text-xs text-slate-400">
-              Create, edit, and publish Paid Batches and All-Access Passes with
-              INR pricing, coupons &amp; validity.
-            </p>
-            <span className="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-indigo-400 transition group-hover:translate-x-0.5">
-              Manage Pricing <ArrowRight className="h-3.5 w-3.5" />
-            </span>
-          </Link>
-        )}
-      </div>
-
+      {/* Open Reports Queue */}
       <AdminReportsList initialReports={openReports} />
-
-      {isAdmin && (
-        <>
-          <AdminTeamClient
-            initialTeam={teamMembers}
-            currentUserId={user?.id || ''}
-          />
-          <AdminTestimonialsClient initialTestimonials={testimonials} />
-        </>
-      )}
     </div>
   );
 }

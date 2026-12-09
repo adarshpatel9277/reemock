@@ -1,29 +1,38 @@
-import Image from 'next/image';
+'use client';
+
+/* eslint-disable @next/next/no-img-element */
 import Link from 'next/link';
+import { useSiteSettings } from '@/components/SiteSettingsContext';
 
 export default function ReeMockLogo({
   href = '/',
   size = 'md',
   showText = true,
 }) {
+  const settings = useSiteSettings();
+  const logoSrc = settings.logo_url || '/logo.png';
+  const siteName = settings.site_name || 'ReeMock';
+
   const imgClass =
-    size === 'sm' ? 'h-7 w-auto object-contain' : 'h-8 w-auto object-contain';
+    size === 'sm'
+      ? 'h-7 w-auto select-none pointer-events-none object-contain'
+      : 'h-8 w-auto select-none pointer-events-none object-contain';
   const textClass =
     size === 'sm'
-      ? 'text-lg font-extrabold tracking-tight text-[#101827]'
-      : 'text-xl font-extrabold tracking-tight text-[#101827]';
+      ? 'text-lg font-extrabold tracking-tight text-[var(--brand-primary,#0E1324)]'
+      : 'text-xl font-extrabold tracking-tight text-[var(--brand-primary,#0E1324)]';
 
   const content = (
-    <span className="inline-flex items-center gap-2">
-      <Image
-        src="/images/reemock-logo.png"
-        alt="ReeMock"
-        width={64}
-        height={57}
+    <span className="inline-flex select-none items-center gap-2">
+      <img
+        src={logoSrc}
+        alt={siteName}
+        draggable={false}
+        onContextMenu={(e) => e.preventDefault()}
+        style={{ WebkitUserDrag: 'none' }}
         className={imgClass}
-        priority={size !== 'sm'}
       />
-      {showText && <span className={textClass}>ReeMock</span>}
+      {showText && <span className={textClass}>{siteName}</span>}
     </span>
   );
 

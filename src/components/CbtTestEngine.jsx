@@ -21,18 +21,17 @@ import {
   Flag,
   Languages,
   Maximize2,
-  Moon,
   Play,
   RotateCcw,
   Send,
   ShieldAlert,
+  Sparkles,
   Sun,
   Swords,
 } from 'lucide-react';
 import { createClient } from '@/lib/supabase/client';
 import ExamCalculator from '@/components/ExamCalculator';
 
-const MAX_TAB_WARNINGS = 3;
 const DRAFT_MAX_AGE_MS = 24 * 60 * 60 * 1000;
 
 function formatSeconds(totalSec) {
@@ -69,16 +68,34 @@ export default function CbtTestEngine({
   initialBookmarkedIds = [],
   isReattempt = false,
   challengeSummary = null,
+  cbtSettings = {
+    enforce_fullscreen: true,
+    max_tab_switches: 3,
+    calculator_enabled: true,
+    autosave_seconds: 15,
+  },
+  siteName = 'ReeMock',
 }) {
   const router = useRouter();
   const totalDurationSec = (test.duration_minutes || 60) * 60;
   const draftKey = `nullmock_draft_${test.id}`;
+  const maxTabWarnings = Math.max(
+    1,
+    Number(cbtSettings?.max_tab_switches ?? 3)
+  );
+  const enforceFullscreen = cbtSettings?.enforce_fullscreen !== false;
+  const calculatorEnabled = cbtSettings?.calculator_enabled !== false;
+  const autosaveSeconds = Math.max(
+    5,
+    Number(cbtSettings?.autosave_seconds ?? 15)
+  );
+  const autosaveMs = autosaveSeconds * 1000;
 
   const [mountNow] = useState(() => Date.now());
   const [started, setStarted] = useState(false);
   const [lang, setLang] = useState(initialLang === 'hi' ? 'hi' : 'en');
   const [fontSize, setFontSize] = useState('base');
-  const [eyeCareLight, setEyeCareLight] = useState(false);
+  const [eyeCareWarm, setEyeCareWarm] = useState(false);
   const [showCalc, setShowCalc] = useState(false);
 
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -224,10 +241,17 @@ export default function CbtTestEngine({
     setVisitedMap(questions.length > 0 ? { [questions[0].id]: true } : {});
     setTabWarnings(0);
     setStarted(true);
-    if (!isReattempt) {
+    if (!isReattempt && enforceFullscreen) {
       await requestFullscreenSafely();
     }
-  }, [clearDraft, totalDurationSec, questions, isReattempt, requestFullscreenSafely]);
+  }, [
+    clearDraft,
+    totalDurationSec,
+    questions,
+    isReattempt,
+    enforceFullscreen,
+    requestFullscreenSafely,
+  ]);
 
   const resumeSavedDraft = useCallback(async () => {
     if (!savedDraft) {
@@ -258,10 +282,18 @@ export default function CbtTestEngine({
     setVisitedMap(initialVisited);
     setSavedLabel('Restored');
     setStarted(true);
-    if (!isReattempt) {
+    if (!isReattempt && enforceFullscreen) {
       await requestFullscreenSafely();
     }
-  }, [savedDraft, startFreshTest, questions, totalDurationSec, isReattempt, requestFullscreenSafely]);
+  }, [
+    savedDraft,
+    startFreshTest,
+    questions,
+    totalDurationSec,
+    isReattempt,
+    enforceFullscreen,
+    requestFullscreenSafely,
+  ]);
 
   const handleSubmitTest = useCallback(async () => {
     if (submitting) return;
@@ -320,9 +352,11 @@ export default function CbtTestEngine({
     router,
   ]);
 
-  // Fullscreen exit monitor (active non-reattempt tests)
+  // Fullscreen exit monitor (active non-reattempt tests when enforced)
   useEffect(() => {
-    if (!started || submitting || isReattempt) return undefined;
+    if (!started || submitting || isReattempt || !enforceFullscreen) {
+      return undefined;
+    }
 
     function handleFullscreenChange() {
       if (document.fullscreenElement) {
@@ -337,7 +371,7 @@ export default function CbtTestEngine({
     return () => {
       document.removeEventListener('fullscreenchange', handleFullscreenChange);
     };
-  }, [started, submitting, isReattempt]);
+  }, [started, submitting, isReattempt, enforceFullscreen]);
 
   // Strict Anti-Cheat: visibilitychange, contextmenu, copy/cut/paste/view-source shortcuts
   useEffect(() => {
@@ -373,18 +407,18 @@ export default function CbtTestEngine({
     };
   }, [started, submitting]);
 
-  // Auto-submit when MAX_TAB_WARNINGS reached
+  // Auto-submit when maxTabWarnings reached
   useEffect(() => {
     if (
       started &&
-      tabWarnings >= MAX_TAB_WARNINGS &&
+      tabWarnings >= maxTabWarnings &&
       !hasAutoSubmittedRef.current &&
       questions.length > 0
     ) {
       hasAutoSubmittedRef.current = true;
       handleSubmitTest();
     }
-  }, [started, tabWarnings, questions.length, handleSubmitTest]);
+  }, [started, tabWarnings, maxTabWarnings, questions.length, handleSubmitTest]);
 
   // Live countdown timer + per-question time tracker (only when started)
   useEffect(() => {
@@ -404,14 +438,14 @@ export default function CbtTestEngine({
     return () => clearInterval(timer);
   }, [started, questions.length]);
 
-  // Auto-save draft every 15 seconds while active
+  // Auto-save draft periodically while active
   useEffect(() => {
     if (!started || submitting || isReattempt) return undefined;
     const interval = setInterval(() => {
       persistDraft();
-    }, 15000);
+    }, autosaveMs);
     return () => clearInterval(interval);
-  }, [started, submitting, isReattempt, persistDraft]);
+  }, [started, submitting, isReattempt, autosaveMs, persistDraft]);
 
   // Auto-submit when timer hits 0
   useEffect(() => {
@@ -513,10 +547,10 @@ export default function CbtTestEngine({
 
   if (!currentQuestion) {
     return (
-      <div className="flex min-h-screen items-center justify-center bg-slate-950 p-6 text-center">
-        <div className="max-w-md rounded-2xl border border-slate-800 bg-slate-900 p-8">
-          <h1 className="text-xl font-bold text-white">{test.title}</h1>
-          <p className="mt-2 text-sm text-slate-400">
+      <div className="flex min-h-screen items-center justify-center bg-[#F8FAFC] p-6 text-center text-[#0E1324]">
+        <div className="max-w-md rounded-2xl border border-slate-200 bg-white p-8 shadow-sm">
+          <h1 className="text-xl font-bold text-[#0E1324]">{test.title}</h1>
+          <p className="mt-2 text-sm text-slate-600">
             {isReattempt
               ? 'Great job! You had zero wrong or skipped questions in that attempt.'
               : 'This mock test does not have any questions uploaded yet.'}
@@ -529,32 +563,32 @@ export default function CbtTestEngine({
   // Exam Instructions Gate (before timer starts)
   if (!started) {
     return (
-      <div className="flex min-h-screen items-center justify-center bg-slate-950 px-4 py-10 text-slate-100">
-        <div className="w-full max-w-2xl rounded-2xl border border-slate-800 bg-slate-900/90 p-6 shadow-2xl sm:p-8">
+      <div className="flex min-h-screen items-center justify-center bg-gradient-to-br from-[#F3F8FF] via-white to-[#EEF5FF] px-4 py-10 text-[#0E1324]">
+        <div className="w-full max-w-2xl rounded-3xl border border-slate-200 bg-white p-6 shadow-xl shadow-blue-900/5 sm:p-8">
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <span className="rounded-full border border-indigo-500/30 bg-indigo-500/15 px-3 py-1 text-xs font-semibold text-indigo-300">
+            <span className="rounded-full border border-orange-200 bg-[#FFF3EB] px-3 py-1 text-xs font-semibold text-[#FF6B00]">
               {isReattempt
                 ? 'Practice Re-Attempt Mode'
                 : 'TCS iON-Style Pro CBT Exam Room'}
             </span>
-            <span className="text-xs text-slate-400">
-              Null Mock • Zero Noise. Pure Practice.
+            <span className="text-xs font-medium text-slate-500">
+              {siteName} • Zero Noise. Pure Practice.
             </span>
           </div>
 
-          <h1 className="mt-4 text-2xl font-bold text-white sm:text-3xl">
+          <h1 className="mt-4 text-2xl font-extrabold text-[#0E1324] sm:text-3xl">
             {test.title}
           </h1>
           {isReattempt && (
-            <p className="mt-1 text-xs font-medium text-amber-300">
+            <p className="mt-1 text-xs font-semibold text-amber-700">
               Practicing only your wrong &amp; skipped questions from the
               selected attempt.
             </p>
           )}
 
           {challengeSummary && (
-            <div className="mt-4 flex items-center gap-3 rounded-xl border border-amber-500/40 bg-amber-500/10 p-3.5 text-sm text-amber-100">
-              <Swords className="h-5 w-5 shrink-0 text-amber-400" />
+            <div className="mt-4 flex items-center gap-3 rounded-xl border border-amber-200 bg-amber-50 p-3.5 text-sm text-amber-950">
+              <Swords className="h-5 w-5 shrink-0 text-[#FF6B00]" />
               <p>
                 Challenge from{' '}
                 <strong>
@@ -569,34 +603,42 @@ export default function CbtTestEngine({
           )}
 
           <div className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-4">
-            <div className="rounded-xl border border-slate-800 bg-slate-950 p-3">
-              <p className="text-[11px] uppercase text-slate-400">Questions</p>
-              <p className="mt-1 text-lg font-bold text-white">
+            <div className="rounded-xl border border-slate-200 bg-[#F8FAFC] p-3">
+              <p className="text-[11px] font-medium uppercase text-slate-500">
+                Questions
+              </p>
+              <p className="mt-1 text-lg font-extrabold text-[#0E1324]">
                 {questions.length}
               </p>
             </div>
-            <div className="rounded-xl border border-slate-800 bg-slate-950 p-3">
-              <p className="text-[11px] uppercase text-slate-400">Duration</p>
-              <p className="mt-1 text-lg font-bold text-white">
+            <div className="rounded-xl border border-slate-200 bg-[#F8FAFC] p-3">
+              <p className="text-[11px] font-medium uppercase text-slate-500">
+                Duration
+              </p>
+              <p className="mt-1 text-lg font-extrabold text-[#0E1324]">
                 {test.duration_minutes} min
               </p>
             </div>
-            <div className="rounded-xl border border-slate-800 bg-slate-950 p-3">
-              <p className="text-[11px] uppercase text-slate-400">Correct</p>
-              <p className="mt-1 text-lg font-bold text-emerald-300">
+            <div className="rounded-xl border border-slate-200 bg-emerald-50/70 p-3">
+              <p className="text-[11px] font-medium uppercase text-emerald-700">
+                Correct
+              </p>
+              <p className="mt-1 text-lg font-extrabold text-emerald-700">
                 +{test.positive_marks}
               </p>
             </div>
-            <div className="rounded-xl border border-slate-800 bg-slate-950 p-3">
-              <p className="text-[11px] uppercase text-slate-400">Negative</p>
-              <p className="mt-1 text-lg font-bold text-rose-300">
+            <div className="rounded-xl border border-slate-200 bg-rose-50/70 p-3">
+              <p className="text-[11px] font-medium uppercase text-rose-700">
+                Negative
+              </p>
+              <p className="mt-1 text-lg font-extrabold text-rose-700">
                 -{test.negative_marks}
               </p>
             </div>
           </div>
 
-          <div className="mt-6 space-y-2 rounded-xl border border-slate-800 bg-slate-950/80 p-4 text-xs leading-relaxed text-slate-300">
-            <p className="font-semibold text-white">Exam Instructions:</p>
+          <div className="mt-6 space-y-2 rounded-xl border border-blue-100 bg-[#F3F8FF] p-4 text-xs leading-relaxed text-slate-700">
+            <p className="font-bold text-[#0E1324]">Exam Instructions:</p>
             <ul className="list-disc space-y-1 pl-4">
               <li>
                 You can switch between <strong>English</strong> and{' '}
@@ -604,14 +646,18 @@ export default function CbtTestEngine({
               </li>
               {!isReattempt && (
                 <li>
-                  The exam launches in <strong>Fullscreen Mode</strong> and
-                  auto-saves your answers every 15 seconds for crash recovery.
+                  {enforceFullscreen
+                    ? 'The exam launches in Fullscreen Mode and '
+                    : 'The exam '}
+                  auto-saves your answers every{' '}
+                  <strong>{autosaveSeconds} seconds</strong> for crash
+                  recovery.
                 </li>
               )}
               <li>
                 Right-click, text copy shortcuts, and tab switching are
                 monitored. Reaching{' '}
-                <strong>{MAX_TAB_WARNINGS} tab-switch warnings</strong>{' '}
+                <strong>{maxTabWarnings} tab-switch warnings</strong>{' '}
                 automatically submits the test.
               </li>
             </ul>
@@ -619,17 +665,17 @@ export default function CbtTestEngine({
 
           <div className="mt-5 flex flex-wrap items-center justify-between gap-4">
             <div>
-              <p className="text-xs font-semibold text-slate-400">
+              <p className="text-xs font-semibold text-slate-600">
                 Default Exam Language
               </p>
-              <div className="mt-1.5 inline-flex rounded-xl border border-slate-700 bg-slate-950 p-1">
+              <div className="mt-1.5 inline-flex rounded-xl border border-slate-200 bg-[#F8FAFC] p-1">
                 <button
                   type="button"
                   onClick={() => setLang('en')}
                   className={`rounded-lg px-3.5 py-1.5 text-xs font-semibold transition ${
                     lang === 'en'
-                      ? 'bg-indigo-600 text-white'
-                      : 'text-slate-400 hover:text-white'
+                      ? 'bg-[#0E1324] text-white'
+                      : 'text-slate-600 hover:text-[#0E1324]'
                   }`}
                 >
                   English
@@ -639,8 +685,8 @@ export default function CbtTestEngine({
                   onClick={() => setLang('hi')}
                   className={`rounded-lg px-3.5 py-1.5 text-xs font-semibold transition ${
                     lang === 'hi'
-                      ? 'bg-indigo-600 text-white'
-                      : 'text-slate-400 hover:text-white'
+                      ? 'bg-[#0E1324] text-white'
+                      : 'text-slate-600 hover:text-[#0E1324]'
                   }`}
                 >
                   हिन्दी
@@ -653,7 +699,7 @@ export default function CbtTestEngine({
                 <button
                   type="button"
                   onClick={resumeSavedDraft}
-                  className="inline-flex items-center gap-2 rounded-xl border border-emerald-500/50 bg-emerald-500/15 px-4 py-2.5 text-sm font-semibold text-emerald-200 transition hover:bg-emerald-500/25"
+                  className="inline-flex items-center gap-2 rounded-xl border border-emerald-300 bg-emerald-50 px-4 py-2.5 text-sm font-semibold text-emerald-700 transition hover:bg-emerald-100"
                 >
                   <RotateCcw className="h-4 w-4" />
                   <span>Resume Previous Attempt</span>
@@ -663,12 +709,18 @@ export default function CbtTestEngine({
               <button
                 type="button"
                 onClick={startFreshTest}
-                className="inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-indigo-600/30 transition hover:bg-indigo-500"
+                className="inline-flex items-center gap-2 rounded-xl bg-[#FF6B00] px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-[#EA580C]"
               >
-                {isReattempt ? (
+                {isReattempt || !enforceFullscreen ? (
                   <>
                     <Play className="h-4 w-4" />
-                    <span>Start Practice Re-Attempt</span>
+                    <span>
+                      {isReattempt
+                        ? 'Start Practice Re-Attempt'
+                        : savedDraft
+                          ? 'Start Fresh Test'
+                          : 'Start Mock Test'}
+                    </span>
                   </>
                 ) : (
                   <>
@@ -704,16 +756,16 @@ export default function CbtTestEngine({
   const selectedOpt = selectedMap[currentQuestion.id];
   const fontScale = FONT_SIZE_CLASSES[fontSize] || FONT_SIZE_CLASSES.base;
 
-  const surfaceBg = eyeCareLight
-    ? 'bg-stone-50 text-slate-900'
-    : 'bg-slate-950 text-slate-100';
-  const headerBg = eyeCareLight
-    ? 'border-stone-200 bg-white text-slate-900'
-    : 'border-slate-800 bg-slate-900 text-white';
-  const subtleBorder = eyeCareLight ? 'border-stone-200' : 'border-slate-800';
-  const controlBtn = eyeCareLight
-    ? 'border-stone-300 bg-stone-100 text-slate-700 hover:bg-stone-200'
-    : 'border-slate-700 bg-slate-950 text-slate-300 hover:text-white';
+  const surfaceBg = eyeCareWarm
+    ? 'bg-[#FAF7F0] text-[#0E1324]'
+    : 'bg-[#F8FAFC] text-[#0E1324]';
+  const headerBg = eyeCareWarm
+    ? 'border-[#E6DEC8] bg-[#FFFDF8] text-[#0E1324]'
+    : 'border-slate-200 bg-white text-[#0E1324]';
+  const subtleBorder = eyeCareWarm ? 'border-[#E6DEC8]' : 'border-slate-200';
+  const controlBtn = eyeCareWarm
+    ? 'border-[#DDD3BC] bg-[#F5F0E6] text-[#0E1324] hover:bg-[#EDE6D6]'
+    : 'border-slate-200 bg-white text-slate-700 hover:bg-slate-50 hover:text-[#0E1324]';
 
   return (
     <div className={`flex min-h-screen flex-col ${surfaceBg}`}>
@@ -723,20 +775,16 @@ export default function CbtTestEngine({
       >
         <div className="min-w-0">
           <div className="flex flex-wrap items-center gap-2">
-            <p className="truncate text-sm font-bold sm:text-base">
+            <p className="truncate text-sm font-bold text-[#0E1324] sm:text-base">
               {test.title}
             </p>
             {isReattempt && (
-              <span className="rounded-md bg-amber-500/20 px-2 py-0.5 text-[11px] font-semibold text-amber-400">
+              <span className="rounded-md border border-amber-200 bg-amber-50 px-2 py-0.5 text-[11px] font-semibold text-amber-800">
                 Practice Re-Attempt Mode
               </span>
             )}
           </div>
-          <p
-            className={`text-[11px] ${
-              eyeCareLight ? 'text-slate-500' : 'text-slate-400'
-            }`}
-          >
+          <p className="text-[11px] text-slate-500">
             +{test.positive_marks} / -{test.negative_marks} marking •{' '}
             {questions.length} Questions
           </p>
@@ -744,7 +792,7 @@ export default function CbtTestEngine({
 
         <div className="flex flex-wrap items-center gap-2">
           {savedLabel && (
-            <span className="inline-flex items-center gap-1 rounded-lg bg-emerald-500/15 px-2 py-1 text-[11px] font-medium text-emerald-400">
+            <span className="inline-flex items-center gap-1 rounded-lg border border-emerald-200 bg-emerald-50 px-2 py-1 text-[11px] font-semibold text-emerald-700">
               <Check className="h-3 w-3" />
               {savedLabel}
             </span>
@@ -765,8 +813,8 @@ export default function CbtTestEngine({
                 onClick={() => setFontSize(item.key)}
                 className={`rounded-md px-2 py-1 text-xs font-bold transition ${
                   fontSize === item.key
-                    ? 'bg-indigo-600 text-white'
-                    : 'opacity-75 hover:opacity-100'
+                    ? 'bg-[#0E1324] text-white'
+                    : 'text-slate-600 hover:text-[#0E1324]'
                 }`}
               >
                 {item.label}
@@ -774,47 +822,53 @@ export default function CbtTestEngine({
             ))}
           </div>
 
-          {/* Eye-Care Light / Dark Toggle */}
+          {/* Warm Paper Eye-Care Toggle */}
           <button
             type="button"
-            onClick={() => setEyeCareLight((prev) => !prev)}
-            title="Toggle Eye-Care Light / Dark Mode"
-            className={`inline-flex items-center gap-1 rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition ${controlBtn}`}
+            onClick={() => setEyeCareWarm((prev) => !prev)}
+            title="Toggle Warm Paper Eye-Care Mode"
+            className={`inline-flex items-center gap-1 rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition ${
+              eyeCareWarm
+                ? 'border-[#D9C79E] bg-[#F3EBD8] text-[#0E1324]'
+                : controlBtn
+            }`}
           >
-            {eyeCareLight ? (
-              <Moon className="h-3.5 w-3.5 text-indigo-600" />
+            {eyeCareWarm ? (
+              <Sun className="h-3.5 w-3.5 text-[#FF6B00]" />
             ) : (
-              <Sun className="h-3.5 w-3.5 text-amber-300" />
+              <Sparkles className="h-3.5 w-3.5 text-[#FF6B00]" />
             )}
             <span className="hidden sm:inline">
-              {eyeCareLight ? 'Dark' : 'Eye-Care'}
+              {eyeCareWarm ? 'Crisp White' : 'Warm Paper'}
             </span>
           </button>
 
           {/* Calculator Toggle */}
-          <button
-            type="button"
-            onClick={() => setShowCalc((prev) => !prev)}
-            className={`inline-flex items-center gap-1 rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition ${
-              showCalc
-                ? 'border-indigo-500 bg-indigo-600 text-white'
-                : controlBtn
-            }`}
-          >
-            <Calculator className="h-3.5 w-3.5" />
-            <span className="hidden sm:inline">Calculator</span>
-          </button>
+          {calculatorEnabled && (
+            <button
+              type="button"
+              onClick={() => setShowCalc((prev) => !prev)}
+              className={`inline-flex items-center gap-1 rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition ${
+                showCalc
+                  ? 'border-[#FF6B00] bg-[#FF6B00] text-white'
+                  : controlBtn
+              }`}
+            >
+              <Calculator className="h-3.5 w-3.5" />
+              <span className="hidden sm:inline">Calculator</span>
+            </button>
+          )}
 
           {/* Language Toggle */}
           <div
             className={`inline-flex items-center rounded-lg border p-0.5 ${controlBtn}`}
           >
-            <Languages className="ml-1.5 mr-1 h-3.5 w-3.5 text-indigo-400" />
+            <Languages className="ml-1.5 mr-1 h-3.5 w-3.5 text-[#FF6B00]" />
             <button
               type="button"
               onClick={() => setLang('en')}
               className={`rounded-md px-2 py-1 text-xs font-semibold transition ${
-                lang === 'en' ? 'bg-indigo-600 text-white' : ''
+                lang === 'en' ? 'bg-[#0E1324] text-white' : 'text-slate-600'
               }`}
             >
               EN
@@ -823,7 +877,7 @@ export default function CbtTestEngine({
               type="button"
               onClick={() => setLang('hi')}
               className={`rounded-md px-2 py-1 text-xs font-semibold transition ${
-                lang === 'hi' ? 'bg-indigo-600 text-white' : ''
+                lang === 'hi' ? 'bg-[#0E1324] text-white' : 'text-slate-600'
               }`}
             >
               हिन्दी
@@ -834,10 +888,8 @@ export default function CbtTestEngine({
           <div
             className={`inline-flex items-center gap-1.5 rounded-lg border px-3 py-1 font-mono text-sm font-bold ${
               secondsLeft <= 300
-                ? 'border-rose-500/50 bg-rose-500/15 text-rose-400'
-                : eyeCareLight
-                  ? 'border-emerald-300 bg-emerald-50 text-emerald-700'
-                  : 'border-slate-700 bg-slate-950 text-emerald-300'
+                ? 'border-rose-300 bg-rose-50 text-rose-700'
+                : 'border-emerald-200 bg-emerald-50 text-emerald-700'
             }`}
           >
             <Clock className="h-4 w-4" />
@@ -847,7 +899,7 @@ export default function CbtTestEngine({
           <button
             type="button"
             onClick={() => setShowSubmitModal(true)}
-            className="inline-flex items-center gap-1.5 rounded-lg bg-emerald-600 px-3.5 py-1.5 text-xs font-semibold text-white transition hover:bg-emerald-500 sm:text-sm"
+            className="inline-flex items-center gap-1.5 rounded-lg bg-emerald-600 px-3.5 py-1.5 text-xs font-semibold text-white transition hover:bg-emerald-700 sm:text-sm"
           >
             <Send className="h-3.5 w-3.5" />
             <span>Submit Test</span>
@@ -857,14 +909,14 @@ export default function CbtTestEngine({
 
       {/* Anti-Cheat Tab Warning Banner */}
       {tabWarnings > 0 && (
-        <div className="flex items-center justify-center gap-2 border-b border-rose-500/40 bg-rose-500/15 px-4 py-2 text-xs font-semibold text-rose-300">
+        <div className="flex items-center justify-center gap-2 border-b border-rose-200 bg-rose-50 px-4 py-2 text-xs font-semibold text-rose-700">
           <ShieldAlert className="h-4 w-4 shrink-0" />
           <span>
-            {tabWarnings >= MAX_TAB_WARNINGS
-              ? `Warning ${MAX_TAB_WARNINGS}/${MAX_TAB_WARNINGS} — Maximum tab switches reached. Auto-submitting test...`
-              : tabWarnings === MAX_TAB_WARNINGS - 1
-                ? `Warning ${tabWarnings}/${MAX_TAB_WARNINGS} — switching tabs again will auto-submit your test.`
-                : `Warning ${tabWarnings}/${MAX_TAB_WARNINGS} — please stay on the exam window.`}
+            {tabWarnings >= maxTabWarnings
+              ? `Warning ${maxTabWarnings}/${maxTabWarnings} — Maximum tab switches reached. Auto-submitting test...`
+              : tabWarnings === maxTabWarnings - 1
+                ? `Warning ${tabWarnings}/${maxTabWarnings} — switching tabs again will auto-submit your test.`
+                : `Warning ${tabWarnings}/${maxTabWarnings} — please stay on the exam window.`}
           </span>
         </div>
       )}
@@ -872,14 +924,12 @@ export default function CbtTestEngine({
       {/* Section Tabs */}
       <div
         className={`flex items-center gap-2 overflow-x-auto border-b px-4 py-2 sm:px-6 ${
-          eyeCareLight ? 'border-stone-200 bg-stone-100' : 'border-slate-800 bg-slate-900/60'
+          eyeCareWarm
+            ? 'border-[#E6DEC8] bg-[#F5F0E6]'
+            : 'border-slate-200 bg-[#F3F8FF]'
         }`}
       >
-        <span
-          className={`shrink-0 text-xs font-medium ${
-            eyeCareLight ? 'text-slate-500' : 'text-slate-400'
-          }`}
-        >
+        <span className="shrink-0 text-xs font-semibold text-slate-600">
           Sections:
         </span>
         {sections.map((sec) => {
@@ -892,10 +942,8 @@ export default function CbtTestEngine({
               onClick={() => goToQuestion(sec.firstIndex)}
               className={`shrink-0 rounded-lg px-3 py-1 text-xs font-semibold transition ${
                 isCurrentSection
-                  ? 'bg-indigo-600 text-white'
-                  : eyeCareLight
-                    ? 'border border-stone-300 bg-white text-slate-700 hover:border-indigo-400'
-                    : 'border border-slate-700 bg-slate-900 text-slate-300 hover:border-indigo-500/50'
+                  ? 'bg-[#0E1324] text-white'
+                  : 'border border-slate-200 bg-white text-slate-700 hover:border-[#FF6B00] hover:text-[#FF6B00]'
               }`}
             >
               {sec.name}
@@ -908,19 +956,21 @@ export default function CbtTestEngine({
       <div className="flex flex-1 flex-col lg:flex-row">
         {/* Question Canvas (text selection disabled while active) */}
         <section className="flex flex-1 select-none flex-col justify-between p-4 sm:p-6">
-          <div>
+          <div
+            className={`rounded-2xl border p-5 shadow-sm ${
+              eyeCareWarm
+                ? 'border-[#E6DEC8] bg-[#FFFDF8]'
+                : 'border-slate-200 bg-white'
+            }`}
+          >
             <div
               className={`flex flex-wrap items-center justify-between gap-2 border-b pb-3 ${subtleBorder}`}
             >
               <div className="flex items-center gap-2">
-                <span className="rounded-lg bg-indigo-500/20 px-2.5 py-1 text-xs font-bold text-indigo-400">
+                <span className="rounded-lg bg-[#FFF3EB] px-2.5 py-1 text-xs font-bold text-[#FF6B00]">
                   Question {currentIndex + 1} of {questions.length}
                 </span>
-                <span
-                  className={`text-xs ${
-                    eyeCareLight ? 'text-slate-500' : 'text-slate-400'
-                  }`}
-                >
+                <span className="text-xs font-medium text-slate-500">
                   {currentQuestion.section_name || 'General'}
                 </span>
               </div>
@@ -930,13 +980,13 @@ export default function CbtTestEngine({
                 onClick={toggleBookmark}
                 className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1 text-xs font-medium transition ${
                   isCurrentBookmarked
-                    ? 'border-amber-500/50 bg-amber-500/15 text-amber-400'
+                    ? 'border-amber-300 bg-amber-50 text-amber-700'
                     : controlBtn
                 }`}
               >
                 <Bookmark
                   className={`h-3.5 w-3.5 ${
-                    isCurrentBookmarked ? 'fill-amber-400 text-amber-400' : ''
+                    isCurrentBookmarked ? 'fill-amber-500 text-amber-500' : ''
                   }`}
                 />
                 <span>{isCurrentBookmarked ? 'Bookmarked' : 'Bookmark'}</span>
@@ -945,9 +995,7 @@ export default function CbtTestEngine({
 
             <div className="mt-5 space-y-5">
               <p
-                className={`whitespace-pre-wrap font-medium leading-relaxed ${fontScale.question} ${
-                  eyeCareLight ? 'text-slate-900' : 'text-white'
-                }`}
+                className={`whitespace-pre-wrap font-medium leading-relaxed text-[#0E1324] ${fontScale.question}`}
               >
                 {questionText}
               </p>
@@ -957,11 +1005,7 @@ export default function CbtTestEngine({
                 <img
                   src={currentQuestion.image_url}
                   alt={`Question ${currentIndex + 1} figure`}
-                  className={`max-h-72 rounded-xl border object-contain p-2 ${
-                    eyeCareLight
-                      ? 'border-stone-200 bg-white'
-                      : 'border-slate-800 bg-slate-900'
-                  }`}
+                  className="max-h-72 rounded-xl border border-slate-200 bg-white object-contain p-2"
                 />
               )}
 
@@ -975,21 +1019,17 @@ export default function CbtTestEngine({
                       onClick={() => selectOption(currentQuestion.id, idx)}
                       className={`flex w-full items-start gap-3 rounded-xl border p-3.5 text-left transition ${fontScale.option} ${
                         isSelected
-                          ? eyeCareLight
-                            ? 'border-indigo-600 bg-indigo-50 text-indigo-950'
-                            : 'border-indigo-500 bg-indigo-600/20 text-white'
-                          : eyeCareLight
-                            ? 'border-stone-200 bg-white text-slate-800 hover:border-stone-300'
-                            : 'border-slate-800 bg-slate-900/70 text-slate-200 hover:border-slate-700 hover:bg-slate-900'
+                          ? 'border-[#FF6B00] bg-[#FFF3EB] text-[#0E1324]'
+                          : eyeCareWarm
+                            ? 'border-[#E6DEC8] bg-[#FAF7F0] text-[#0E1324] hover:border-[#D3C4A4]'
+                            : 'border-slate-200 bg-white text-slate-800 hover:border-slate-300 hover:bg-slate-50'
                       }`}
                     >
                       <span
                         className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full border text-xs font-bold ${
                           isSelected
-                            ? 'border-indigo-400 bg-indigo-600 text-white'
-                            : eyeCareLight
-                              ? 'border-stone-300 bg-stone-100 text-slate-600'
-                              : 'border-slate-700 bg-slate-950 text-slate-400'
+                            ? 'border-[#FF6B00] bg-[#FF6B00] text-white'
+                            : 'border-slate-300 bg-slate-50 text-slate-700'
                         }`}
                       >
                         {String.fromCharCode(65 + idx)}
@@ -1004,7 +1044,7 @@ export default function CbtTestEngine({
 
           {/* Bottom Controls */}
           <div
-            className={`mt-8 flex flex-wrap items-center justify-between gap-3 border-t pt-4 ${subtleBorder}`}
+            className={`mt-6 flex flex-wrap items-center justify-between gap-3 border-t pt-4 ${subtleBorder}`}
           >
             <div className="flex flex-wrap items-center gap-2">
               <button
@@ -1012,7 +1052,7 @@ export default function CbtTestEngine({
                 onClick={toggleMarkForReview}
                 className={`inline-flex items-center gap-1.5 rounded-xl border px-3.5 py-2 text-xs font-semibold transition sm:text-sm ${
                   isCurrentMarked
-                    ? 'border-purple-500 bg-purple-600/25 text-purple-300'
+                    ? 'border-purple-300 bg-purple-50 text-purple-700'
                     : controlBtn
                 }`}
               >
@@ -1051,7 +1091,7 @@ export default function CbtTestEngine({
                     currentIndex + 1 < questions.length ? currentIndex + 1 : 0
                   )
                 }
-                className="inline-flex items-center gap-1 rounded-xl bg-indigo-600 px-4 py-2 text-xs font-semibold text-white transition hover:bg-indigo-500 sm:text-sm"
+                className="inline-flex items-center gap-1 rounded-xl bg-[#FF6B00] px-4 py-2 text-xs font-semibold text-white shadow-sm transition hover:bg-[#EA580C] sm:text-sm"
               >
                 <span>Save &amp; Next</span>
                 <ChevronRight className="h-4 w-4" />
@@ -1063,18 +1103,14 @@ export default function CbtTestEngine({
         {/* Right Question Palette Sidebar */}
         <aside
           className={`w-full shrink-0 border-t p-4 lg:w-80 lg:border-l lg:border-t-0 ${
-            eyeCareLight
-              ? 'border-stone-200 bg-white'
-              : 'border-slate-800 bg-slate-900/60'
+            eyeCareWarm
+              ? 'border-[#E6DEC8] bg-[#FFFDF8]'
+              : 'border-slate-200 bg-white'
           }`}
         >
-          <h2 className="text-sm font-bold">Question Palette</h2>
+          <h2 className="text-sm font-bold text-[#0E1324]">Question Palette</h2>
 
-          <div
-            className={`mt-3 grid grid-cols-2 gap-2 text-[11px] ${
-              eyeCareLight ? 'text-slate-600' : 'text-slate-300'
-            }`}
-          >
+          <div className="mt-3 grid grid-cols-2 gap-2 text-[11px] text-slate-600">
             <div className="flex items-center gap-2">
               <span className="h-3.5 w-3.5 rounded bg-emerald-600" />
               <span>Answered ({stats.answered})</span>
@@ -1088,11 +1124,7 @@ export default function CbtTestEngine({
               <span>Unanswered ({stats.unansweredVisited})</span>
             </div>
             <div className="flex items-center gap-2">
-              <span
-                className={`h-3.5 w-3.5 rounded ${
-                  eyeCareLight ? 'bg-stone-300' : 'bg-slate-700'
-                }`}
-              />
+              <span className="h-3.5 w-3.5 rounded bg-slate-200" />
               <span>Not Visited ({stats.notVisited})</span>
             </div>
           </div>
@@ -1104,16 +1136,15 @@ export default function CbtTestEngine({
               const isVisited = Boolean(visitedMap[q.id]);
               const isCurrent = idx === currentIndex;
 
-              let colorClass = eyeCareLight
-                ? 'bg-stone-200 text-slate-700 hover:bg-stone-300'
-                : 'bg-slate-800 text-slate-300 hover:bg-slate-700';
+              let colorClass =
+                'bg-slate-100 text-slate-700 hover:bg-slate-200 border border-slate-200';
 
               if (isMarked) {
-                colorClass = 'bg-purple-600 text-white hover:bg-purple-500';
+                colorClass = 'bg-purple-600 text-white hover:bg-purple-700';
               } else if (hasAns) {
-                colorClass = 'bg-emerald-600 text-white hover:bg-emerald-500';
+                colorClass = 'bg-emerald-600 text-white hover:bg-emerald-700';
               } else if (isVisited) {
-                colorClass = 'bg-rose-600 text-white hover:bg-rose-500';
+                colorClass = 'bg-rose-600 text-white hover:bg-rose-700';
               }
 
               return (
@@ -1122,18 +1153,12 @@ export default function CbtTestEngine({
                   type="button"
                   onClick={() => goToQuestion(idx)}
                   className={`relative flex h-9 items-center justify-center rounded-lg text-xs font-bold transition ${colorClass} ${
-                    isCurrent
-                      ? `ring-2 ${
-                          eyeCareLight
-                            ? 'ring-indigo-600 ring-offset-white'
-                            : 'ring-white ring-offset-slate-900'
-                        } ring-offset-2`
-                      : ''
+                    isCurrent ? 'ring-2 ring-[#FF6B00] ring-offset-2 ring-offset-white' : ''
                   }`}
                 >
                   {idx + 1}
                   {isMarked && hasAns && (
-                    <span className="absolute -right-0.5 -top-0.5 h-2.5 w-2.5 rounded-full border border-slate-900 bg-emerald-400" />
+                    <span className="absolute -right-0.5 -top-0.5 h-2.5 w-2.5 rounded-full border border-white bg-emerald-500" />
                   )}
                 </button>
               );
@@ -1143,24 +1168,24 @@ export default function CbtTestEngine({
       </div>
 
       {/* On-Screen Exam Calculator */}
-      {showCalc && (
+      {calculatorEnabled && showCalc && (
         <ExamCalculator
-          lightMode={eyeCareLight}
+          paperWarm={eyeCareWarm}
           onClose={() => setShowCalc(false)}
         />
       )}
 
       {/* Blocking Fullscreen Exited Modal */}
       {showFullscreenModal && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/90 p-4 backdrop-blur-sm">
-          <div className="w-full max-w-md rounded-2xl border border-rose-500/40 bg-slate-900 p-6 text-slate-100 shadow-2xl">
-            <div className="flex items-center gap-2.5 text-rose-300">
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-[#0E1324]/50 p-4 backdrop-blur-sm">
+          <div className="w-full max-w-md rounded-2xl border border-rose-200 bg-white p-6 text-[#0E1324] shadow-2xl">
+            <div className="flex items-center gap-2.5 text-rose-600">
               <Maximize2 className="h-5 w-5" />
-              <h3 className="text-lg font-bold text-white">
+              <h3 className="text-lg font-bold text-[#0E1324]">
                 Fullscreen Exited
               </h3>
             </div>
-            <p className="mt-2 text-sm text-slate-300">
+            <p className="mt-2 text-sm text-slate-600">
               You exited fullscreen mode while the exam is active. Return to
               fullscreen to continue, or submit your test now.
             </p>
@@ -1169,7 +1194,7 @@ export default function CbtTestEngine({
                 type="button"
                 disabled={submitting}
                 onClick={handleSubmitTest}
-                className="rounded-xl border border-rose-500/40 bg-rose-500/15 px-4 py-2 text-sm font-semibold text-rose-200 hover:bg-rose-500/25 disabled:opacity-50"
+                className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-2 text-sm font-semibold text-rose-700 hover:bg-rose-100 disabled:opacity-50"
               >
                 Submit Test Now
               </button>
@@ -1179,7 +1204,7 @@ export default function CbtTestEngine({
                   await requestFullscreenSafely();
                   setShowFullscreenModal(false);
                 }}
-                className="inline-flex items-center gap-1.5 rounded-xl bg-indigo-600 px-4 py-2 text-sm font-semibold text-white hover:bg-indigo-500"
+                className="inline-flex items-center gap-1.5 rounded-xl bg-[#FF6B00] px-4 py-2 text-sm font-semibold text-white hover:bg-[#EA580C]"
               >
                 <Maximize2 className="h-4 w-4" />
                 <span>Return to Fullscreen</span>
@@ -1191,34 +1216,36 @@ export default function CbtTestEngine({
 
       {/* Submit Confirmation Modal */}
       {showSubmitModal && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/80 p-4 backdrop-blur-sm">
-          <div className="w-full max-w-md rounded-2xl border border-slate-800 bg-slate-900 p-6 text-slate-100 shadow-2xl">
-            <div className="flex items-center gap-2 text-amber-300">
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-[#0E1324]/45 p-4 backdrop-blur-sm">
+          <div className="w-full max-w-md rounded-2xl border border-slate-200 bg-white p-6 text-[#0E1324] shadow-2xl">
+            <div className="flex items-center gap-2 text-[#FF6B00]">
               <AlertTriangle className="h-5 w-5" />
-              <h3 className="text-lg font-bold text-white">Submit Mock Test?</h3>
+              <h3 className="text-lg font-bold text-[#0E1324]">
+                Submit Mock Test?
+              </h3>
             </div>
-            <p className="mt-2 text-sm text-slate-400">
+            <p className="mt-2 text-sm text-slate-600">
               Once submitted, your answers will be graded on the server and you
               will be taken to your bilingual scorecard &amp; solutions.
             </p>
 
-            <div className="mt-4 grid grid-cols-2 gap-2 rounded-xl border border-slate-800 bg-slate-950 p-3 text-xs">
-              <div className="text-emerald-300">
+            <div className="mt-4 grid grid-cols-2 gap-2 rounded-xl border border-slate-200 bg-[#F8FAFC] p-3 text-xs">
+              <div className="text-emerald-700">
                 Answered: <strong>{stats.answered}</strong>
               </div>
-              <div className="text-purple-300">
+              <div className="text-purple-700">
                 Marked Review: <strong>{stats.marked}</strong>
               </div>
-              <div className="text-rose-300">
+              <div className="text-rose-700">
                 Unanswered: <strong>{stats.unansweredVisited}</strong>
               </div>
-              <div className="text-slate-400">
+              <div className="text-slate-600">
                 Not Visited: <strong>{stats.notVisited}</strong>
               </div>
             </div>
 
             {submitError && (
-              <p className="mt-3 rounded-lg border border-rose-500/40 bg-rose-500/10 p-2.5 text-xs text-rose-200">
+              <p className="mt-3 rounded-lg border border-rose-200 bg-rose-50 p-2.5 text-xs text-rose-700">
                 {submitError}
               </p>
             )}
@@ -1228,7 +1255,7 @@ export default function CbtTestEngine({
                 type="button"
                 disabled={submitting}
                 onClick={() => setShowSubmitModal(false)}
-                className="rounded-xl border border-slate-700 px-4 py-2 text-sm font-medium text-slate-300 hover:bg-slate-800"
+                className="rounded-xl border border-slate-200 bg-white px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50"
               >
                 Resume Test
               </button>
@@ -1236,7 +1263,7 @@ export default function CbtTestEngine({
                 type="button"
                 disabled={submitting}
                 onClick={handleSubmitTest}
-                className="rounded-xl bg-emerald-600 px-4 py-2 text-sm font-semibold text-white hover:bg-emerald-500 disabled:opacity-50"
+                className="rounded-xl bg-emerald-600 px-4 py-2 text-sm font-semibold text-white hover:bg-emerald-700 disabled:opacity-50"
               >
                 {submitting ? 'Grading...' : 'Confirm & Submit'}
               </button>

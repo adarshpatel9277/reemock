@@ -16,6 +16,7 @@ import {
 } from 'lucide-react';
 import { createClient } from '@/lib/supabase/client';
 import AuthShell from '@/components/AuthShell';
+import { useSiteSettings } from '@/components/SiteSettingsContext';
 
 const REMEMBER_EMAIL_KEY = 'reemock_remember_email';
 const REMEMBER_EVENT = 'reemock-remember-change';
@@ -42,6 +43,8 @@ function getRememberedSnapshot() {
 export default function AuthExperience({ initialMode = 'signin' }) {
   const router = useRouter();
   const searchParams = useSearchParams();
+  const settings = useSiteSettings();
+  const googleLoginEnabled = settings.feature_flags?.google_login_enabled !== false;
   const rawNext = searchParams.get('next');
   const nextPath =
     rawNext && rawNext.startsWith('/') && !rawNext.startsWith('//')
@@ -540,32 +543,36 @@ export default function AuthExperience({ initialMode = 'signin' }) {
 
         {mode !== 'forgot' ? (
           <>
-            <div className="my-5 flex items-center gap-3">
-              <div className="h-px flex-1 bg-slate-200" />
-              <span className="text-[11px] font-semibold uppercase tracking-wider text-slate-400">
-                OR
-              </span>
-              <div className="h-px flex-1 bg-slate-200" />
-            </div>
+            {googleLoginEnabled && (
+              <>
+                <div className="my-5 flex items-center gap-3">
+                  <div className="h-px flex-1 bg-slate-200" />
+                  <span className="text-[11px] font-semibold uppercase tracking-wider text-slate-400">
+                    OR
+                  </span>
+                  <div className="h-px flex-1 bg-slate-200" />
+                </div>
 
-            <button
-              type="button"
-              onClick={handleGoogleAuth}
-              disabled={googleLoading || loading}
-              className="flex w-full items-center justify-center gap-2.5 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold text-[#0E1324] shadow-xs transition hover:bg-slate-50 disabled:opacity-50"
-            >
-              <svg className="h-4 w-4" viewBox="0 0 24 24" aria-hidden="true">
-                <path
-                  fill="#EA4335"
-                  d="M12 10.2v3.9h5.5c-.2 1.3-1.5 3.9-5.5 3.9-3.3 0-6-2.7-6-6s2.7-6 6-6c1.9 0 3.1.8 3.9 1.5l2.7-2.6C16.9 3.3 14.7 2.4 12 2.4 6.7 2.4 2.4 6.7 2.4 12s4.3 9.6 9.6 9.6c5.5 0 9.2-3.9 9.2-9.4 0-.6-.1-1.1-.2-1.6H12z"
-                />
-              </svg>
-              <span>
-                {googleLoading
-                  ? 'Connecting to Google...'
-                  : 'Continue with Google'}
-              </span>
-            </button>
+                <button
+                  type="button"
+                  onClick={handleGoogleAuth}
+                  disabled={googleLoading || loading}
+                  className="flex w-full items-center justify-center gap-2.5 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold text-[#0E1324] shadow-xs transition hover:bg-slate-50 disabled:opacity-50"
+                >
+                  <svg className="h-4 w-4" viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      fill="#EA4335"
+                      d="M12 10.2v3.9h5.5c-.2 1.3-1.5 3.9-5.5 3.9-3.3 0-6-2.7-6-6s2.7-6 6-6c1.9 0 3.1.8 3.9 1.5l2.7-2.6C16.9 3.3 14.7 2.4 12 2.4 6.7 2.4 2.4 6.7 2.4 12s4.3 9.6 9.6 9.6c5.5 0 9.2-3.9 9.2-9.4 0-.6-.1-1.1-.2-1.6H12z"
+                    />
+                  </svg>
+                  <span>
+                    {googleLoading
+                      ? 'Connecting to Google...'
+                      : 'Continue with Google'}
+                  </span>
+                </button>
+              </>
+            )}
 
             <p className="mt-6 text-center text-xs text-slate-500">
               {mode === 'signup' ? (

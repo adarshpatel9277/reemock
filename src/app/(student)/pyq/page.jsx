@@ -1,11 +1,18 @@
 import { createClient, getCachedUser } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import { getActiveEnrollments, hasContentAccess } from '@/lib/access';
+import { getSiteSettings } from '@/lib/siteSettings';
 import PyqLibraryClient from '@/components/PyqLibraryClient';
+import FeatureDisabledNotice from '@/components/FeatureDisabledNotice';
 
 export const dynamic = 'force-dynamic';
 
 export default async function PyqPage() {
+  const settings = await getSiteSettings();
+  if (settings.feature_flags?.pyq_library_enabled === false) {
+    return <FeatureDisabledNotice title="PYQ & Study Library" />;
+  }
+
   const [supabase, user] = await Promise.all([
     createClient(),
     getCachedUser(),

@@ -89,22 +89,22 @@ export default async function ExamDetailPage({ params }) {
       <div>
         <Link
           href="/"
-          className="inline-flex items-center gap-1.5 text-xs font-medium text-slate-400 hover:text-indigo-300"
+          className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-500 hover:text-[#FF6B00]"
         >
           <ArrowLeft className="h-3.5 w-3.5" />
           <span>Back to Home</span>
         </Link>
 
-        <div className="mt-3 rounded-2xl border border-slate-800 bg-slate-900/80 p-6">
+        <div className="mt-3 rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
           {exam.exam_categories?.name && (
-            <span className="rounded-md bg-indigo-500/15 px-2.5 py-1 text-xs font-semibold text-indigo-300">
+            <span className="rounded-md bg-orange-50 px-2.5 py-1 text-xs font-semibold text-[#FF6B00]">
               {exam.exam_categories.name}
             </span>
           )}
-          <h1 className="mt-3 text-2xl font-bold text-white sm:text-3xl">
+          <h1 className="mt-3 text-2xl font-extrabold text-[#0E1324] sm:text-3xl">
             {exam.name}
           </h1>
-          <p className="mt-2 max-w-2xl text-sm text-slate-400">
+          <p className="mt-2 max-w-2xl text-sm text-slate-600">
             {exam.description ||
               `Bilingual mock tests, sectional practice, and PYQ materials for ${exam.name}.`}
           </p>
@@ -113,7 +113,7 @@ export default async function ExamDetailPage({ params }) {
 
       {/* Mock Tests */}
       <section>
-        <h2 className="text-lg font-bold text-white">
+        <h2 className="text-lg font-extrabold text-[#0E1324]">
           Mock Tests ({tests.length})
         </h2>
         {tests.length > 0 ? (
@@ -127,17 +127,17 @@ export default async function ExamDetailPage({ params }) {
               return (
                 <div
                   key={test.id}
-                  className="flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/80 p-5"
+                  className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-xs"
                 >
                   <div>
                     <div className="flex items-center justify-between">
                       <span
                         className={`rounded-md px-2 py-0.5 text-xs font-semibold ${
                           test.is_free
-                            ? 'bg-emerald-500/15 text-emerald-300'
+                            ? 'bg-emerald-50 text-emerald-700'
                             : unlocked
-                              ? 'bg-indigo-500/20 text-indigo-300'
-                              : 'bg-amber-500/15 text-amber-300'
+                              ? 'bg-blue-50 text-blue-700'
+                              : 'bg-orange-50 text-[#FF6B00]'
                         }`}
                       >
                         {test.is_free
@@ -146,21 +146,21 @@ export default async function ExamDetailPage({ params }) {
                             ? 'UNLOCKED'
                             : 'PREMIUM'}
                       </span>
-                      <span className="text-[11px] uppercase text-slate-400">
+                      <span className="text-[11px] font-medium uppercase text-slate-400">
                         {(test.test_type || 'full_mock').replace(/_/g, ' ')}
                       </span>
                     </div>
-                    <h3 className="mt-3 font-semibold text-white">
+                    <h3 className="mt-3 font-bold text-[#0E1324]">
                       {test.title}
                     </h3>
                     {(test.year || test.shift) && (
-                      <p className="mt-1 text-xs text-slate-400">
+                      <p className="mt-1 text-xs text-slate-500">
                         {[test.year, test.shift].filter(Boolean).join(' • ')}
                       </p>
                     )}
-                    <div className="mt-3 flex items-center gap-4 text-xs text-slate-400">
+                    <div className="mt-3 flex items-center gap-4 text-xs text-slate-500">
                       <span className="inline-flex items-center gap-1">
-                        <Clock className="h-3.5 w-3.5" />
+                        <Clock className="h-3.5 w-3.5 text-[#FF6B00]" />
                         {test.duration_minutes} mins
                       </span>
                       <span>
@@ -172,7 +172,8 @@ export default async function ExamDetailPage({ params }) {
                   {unlocked ? (
                     <Link
                       href={`/test/${test.id}`}
-                      className="mt-5 inline-flex items-center justify-center gap-2 rounded-xl bg-indigo-600 px-4 py-2 text-sm font-semibold text-white hover:bg-indigo-500"
+                      style={{ backgroundColor: 'var(--brand-accent, #FF6B00)' }}
+                      className="mt-5 inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold text-white hover:opacity-95"
                     >
                       <Play className="h-4 w-4" />
                       <span>Start Test</span>
@@ -180,7 +181,7 @@ export default async function ExamDetailPage({ params }) {
                   ) : (
                     <Link
                       href="/batches"
-                      className="mt-5 inline-flex items-center justify-center gap-2 rounded-xl border border-amber-500/40 bg-amber-500/10 px-4 py-2 text-sm font-semibold text-amber-200 hover:bg-amber-500/20"
+                      className="mt-5 inline-flex items-center justify-center gap-2 rounded-xl border border-orange-200 bg-orange-50 px-4 py-2 text-sm font-semibold text-[#FF6B00] hover:bg-orange-100"
                     >
                       <Lock className="h-4 w-4" />
                       <span>Unlock Plan</span>
@@ -191,7 +192,7 @@ export default async function ExamDetailPage({ params }) {
             })}
           </div>
         ) : (
-          <p className="mt-3 rounded-xl border border-dashed border-slate-800 p-6 text-sm text-slate-400">
+          <p className="mt-3 rounded-xl border border-dashed border-slate-300 bg-white p-6 text-sm text-slate-500">
             No published mock tests for this exam yet.
           </p>
         )}
@@ -199,7 +200,7 @@ export default async function ExamDetailPage({ params }) {
 
       {/* PYQ Materials */}
       <section>
-        <h2 className="text-lg font-bold text-white">
+        <h2 className="text-lg font-extrabold text-[#0E1324]">
           PYQ PDF Materials ({pyqs.length})
         </h2>
         {pyqs.length > 0 ? (
@@ -213,18 +214,18 @@ export default async function ExamDetailPage({ params }) {
               return (
                 <div
                   key={item.id}
-                  className="flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/80 p-5"
+                  className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-xs"
                 >
                   <div>
                     <div className="flex items-center justify-between">
-                      <FileText className="h-5 w-5 text-indigo-400" />
+                      <FileText className="h-5 w-5 text-[#FF6B00]" />
                       <span
                         className={`rounded-md px-2 py-0.5 text-xs font-semibold ${
                           item.is_free
-                            ? 'bg-emerald-500/15 text-emerald-300'
+                            ? 'bg-emerald-50 text-emerald-700'
                             : unlocked
-                              ? 'bg-indigo-500/20 text-indigo-300'
-                              : 'bg-amber-500/15 text-amber-300'
+                              ? 'bg-blue-50 text-blue-700'
+                              : 'bg-orange-50 text-[#FF6B00]'
                         }`}
                       >
                         {item.is_free
@@ -234,10 +235,10 @@ export default async function ExamDetailPage({ params }) {
                             : 'PREMIUM'}
                       </span>
                     </div>
-                    <h3 className="mt-3 font-semibold text-white">
+                    <h3 className="mt-3 font-bold text-[#0E1324]">
                       {item.title}
                     </h3>
-                    <p className="mt-1 text-xs text-slate-400">
+                    <p className="mt-1 text-xs text-slate-500">
                       {[item.year, item.shift, item.subject]
                         .filter(Boolean)
                         .join(' • ')}
@@ -247,7 +248,7 @@ export default async function ExamDetailPage({ params }) {
                   {unlocked ? (
                     <Link
                       href={`/pyq/view/${item.id}`}
-                      className="mt-4 inline-flex items-center justify-center gap-2 rounded-xl border border-slate-700 bg-slate-800 px-4 py-2 text-sm font-medium text-white hover:border-indigo-500 hover:bg-slate-700"
+                      className="mt-4 inline-flex items-center justify-center gap-2 rounded-xl border border-slate-200 bg-[#0E1324] px-4 py-2 text-sm font-semibold text-white hover:bg-slate-800"
                     >
                       <ExternalLink className="h-4 w-4" />
                       <span>View Protected PDF</span>
@@ -255,7 +256,7 @@ export default async function ExamDetailPage({ params }) {
                   ) : (
                     <Link
                       href="/batches"
-                      className="mt-4 inline-flex items-center justify-center gap-2 rounded-xl border border-amber-500/40 bg-amber-500/10 px-4 py-2 text-sm font-semibold text-amber-200 hover:bg-amber-500/20"
+                      className="mt-4 inline-flex items-center justify-center gap-2 rounded-xl border border-orange-200 bg-orange-50 px-4 py-2 text-sm font-semibold text-[#FF6B00] hover:bg-orange-100"
                     >
                       <Lock className="h-4 w-4" />
                       <span>Unlock via Batch</span>
@@ -266,7 +267,7 @@ export default async function ExamDetailPage({ params }) {
             })}
           </div>
         ) : (
-          <p className="mt-3 rounded-xl border border-dashed border-slate-800 p-6 text-sm text-slate-400">
+          <p className="mt-3 rounded-xl border border-dashed border-slate-300 bg-white p-6 text-sm text-slate-500">
             No PYQ PDF materials uploaded for this exam yet.
           </p>
         )}

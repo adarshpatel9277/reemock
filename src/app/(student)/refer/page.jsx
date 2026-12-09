@@ -1,25 +1,32 @@
 import { redirect } from 'next/navigation';
 import { createClient, getCachedUserProfile } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
+import { getSiteSettings } from '@/lib/siteSettings';
 import ReferClient from '@/components/ReferClient';
+import FeatureDisabledNotice from '@/components/FeatureDisabledNotice';
 
 export const dynamic = 'force-dynamic';
 
 export default async function ReferPage() {
+  const settings = await getSiteSettings();
+  if (settings.feature_flags?.referral_enabled === false) {
+    return <FeatureDisabledNotice title="Refer & Earn" />;
+  }
+
   const [supabase, { user, profile }] = await Promise.all([
     createClient(),
     getCachedUserProfile(),
   ]);
 
   if (!user) {
-    redirect('/sign-in?next=/refer');
+    redirect('/login?next=/refer');
   }
 
   const db = hasServiceRoleKey() ? createAdminClient() : supabase;
 
   let referralCode = profile?.referral_code || null;
   if (!referralCode) {
-    referralCode = `NM${user.id.replace(/-/g, '').slice(0, 6).toUpperCase()}`;
+    referralCode = `RM${user.id.replace(/-/g, '').slice(0, 6).toUpperCase()}`;
     await db
       .from('profiles')
       .upsert({ id: user.id, referral_code: referralCode });

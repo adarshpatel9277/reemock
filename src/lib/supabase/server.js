@@ -3,6 +3,11 @@ import { createServerClient } from '@supabase/ssr';
 import { cookies } from 'next/headers';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 
+const PROFILE_SELECT_FULL =
+  'role, full_name, avatar_url, target_exam, phone, preferred_lang, referral_code, referred_by, trial_used, created_at';
+const PROFILE_SELECT_CORE =
+  'role, full_name, preferred_lang, referral_code, referred_by, trial_used, created_at';
+
 export const createClient = cache(async () => {
   const cookieStore = await cookies();
 
@@ -39,6 +44,30 @@ export const getCachedUser = cache(async () => {
   }
 });
 
+async function fetchProfileSafely(client, userId) {
+  const first = await client
+    .from('profiles')
+    .select(PROFILE_SELECT_FULL)
+    .eq('id', userId)
+    .maybeSingle();
+
+  if (!first.error) {
+    return { data: first.data ?? null, error: null };
+  }
+
+  // Fallback to core columns if newer profile columns aren't migrated yet
+  const fallback = await client
+    .from('profiles')
+    .select(PROFILE_SELECT_CORE)
+    .eq('id', userId)
+    .maybeSingle();
+
+  return {
+    data: fallback.data ?? null,
+    error: fallback.error ?? null,
+  };
+}
+
 export const getCachedUserProfile = cache(async () => {
   const user = await getCachedUser();
   if (!user) {
@@ -50,13 +79,8 @@ export const getCachedUserProfile = cache(async () => {
 
   try {
     const supabase = await createClient();
-    const { data: userProfile, error: userProfileErr } = await supabase
-      .from('profiles')
-      .select(
-        'role, full_name, preferred_lang, referral_code, referred_by, trial_used'
-      )
-      .eq('id', user.id)
-      .maybeSingle();
+    const { data: userProfile, error: userProfileErr } =
+      await fetchProfileSafely(supabase, user.id);
 
     profile = userProfile ?? null;
     if (userProfileErr) {
@@ -69,13 +93,8 @@ export const getCachedUserProfile = cache(async () => {
   if ((!profile || !profile.role || queryError) && hasServiceRoleKey()) {
     try {
       const admin = createAdminClient();
-      const { data: adminProfile, error: adminErr } = await admin
-        .from('profiles')
-        .select(
-          'role, full_name, preferred_lang, referral_code, referred_by, trial_used'
-        )
-        .eq('id', user.id)
-        .maybeSingle();
+      const { data: adminProfile, error: adminErr } =
+        await fetchProfileSafely(admin, user.id);
 
       if (adminProfile) {
         profile = adminProfile;

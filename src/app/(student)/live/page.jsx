@@ -1,6 +1,8 @@
 import { createClient } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
+import { getSiteSettings } from '@/lib/siteSettings';
 import LiveTestsClient from '@/components/LiveTestsClient';
+import FeatureDisabledNotice from '@/components/FeatureDisabledNotice';
 
 export const dynamic = 'force-dynamic';
 
@@ -8,6 +10,11 @@ const LIVE_SELECT =
   'id, title, duration_minutes, is_free, is_live, live_starts_at, live_ends_at, exams(name, slug)';
 
 export default async function LiveTestsPage() {
+  const settings = await getSiteSettings();
+  if (settings.feature_flags?.live_mocks_enabled === false) {
+    return <FeatureDisabledNotice title="Live Mock Tests" />;
+  }
+
   const supabase = await createClient();
   const fallback = hasServiceRoleKey() ? createAdminClient() : null;
 

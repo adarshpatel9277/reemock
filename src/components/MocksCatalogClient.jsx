@@ -13,6 +13,7 @@ import {
   Search,
   Sparkles,
 } from 'lucide-react';
+import EmptyStateGraphic from '@/components/graphics/EmptyStateGraphic';
 
 export default function MocksCatalogClient({
   categories,
@@ -60,30 +61,32 @@ export default function MocksCatalogClient({
 
   return (
     <div className="space-y-6">
-      <div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-slate-800 bg-slate-900/80 p-6">
+      <div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
         <div>
-          <span className="inline-flex items-center gap-1.5 rounded-full bg-indigo-500/15 px-3 py-1 text-xs font-semibold text-indigo-300">
+          <span className="inline-flex items-center gap-1.5 rounded-full bg-orange-50 px-3 py-1 text-xs font-semibold text-[#FF6B00]">
             <ClipboardList className="h-3.5 w-3.5" />
-            Bilingual EN / हिन्दी CBT Practice
+            Bilingual EN / हिंदी CBT Practice
           </span>
-          <h1 className="mt-3 text-2xl font-bold text-white sm:text-3xl">
+          <h1 className="mt-3 text-2xl font-extrabold text-[#0E1324] sm:text-3xl">
             Mock Tests
           </h1>
-          <p className="mt-1 text-sm text-slate-400">
+          <p className="mt-1 text-sm text-slate-600">
             Browse all published full-length mocks, sectional drills, and PYQ
             mock tests.
           </p>
         </div>
-        <div className="text-right">
-          <p className="text-2xl font-extrabold text-white">{tests.length}</p>
-          <p className="text-xs text-slate-400">Published Tests</p>
+        <div className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-4 py-2.5 text-right">
+          <p className="text-2xl font-extrabold text-[#0E1324]">
+            {tests.length}
+          </p>
+          <p className="text-xs font-medium text-slate-500">Published Tests</p>
         </div>
       </div>
 
       {/* Category, Exam & Search Filters */}
-      <div className="grid gap-3 rounded-2xl border border-slate-800 bg-slate-900/70 p-4 sm:grid-cols-3">
+      <div className="grid gap-3 rounded-2xl border border-slate-200 bg-white p-4 shadow-xs sm:grid-cols-3">
         <div>
-          <label className="mb-1 flex items-center gap-1 text-xs font-medium text-slate-400">
+          <label className="mb-1 flex items-center gap-1 text-xs font-semibold text-slate-600">
             <Search className="h-3 w-3" /> Search Exam / Test
           </label>
           <input
@@ -91,18 +94,18 @@ export default function MocksCatalogClient({
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
             placeholder="SSC, Banking, Railway..."
-            className="w-full rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white placeholder-slate-500 focus:border-indigo-500 focus:outline-none"
+            className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] placeholder-slate-400 focus:border-blue-500 focus:bg-white focus:outline-none"
           />
         </div>
 
         <div>
-          <label className="mb-1 flex items-center gap-1 text-xs font-medium text-slate-400">
+          <label className="mb-1 flex items-center gap-1 text-xs font-semibold text-slate-600">
             <Filter className="h-3 w-3" /> Exam Category
           </label>
           <select
             value={categoryFilter}
             onChange={(e) => handleCategoryChange(e.target.value)}
-            className="w-full rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white focus:border-indigo-500 focus:outline-none"
+            className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-blue-500 focus:bg-white focus:outline-none"
           >
             <option value="all">All Categories</option>
             {categories.map((cat) => (
@@ -114,13 +117,13 @@ export default function MocksCatalogClient({
         </div>
 
         <div>
-          <label className="mb-1 block text-xs font-medium text-slate-400">
+          <label className="mb-1 block text-xs font-semibold text-slate-600">
             Exam Name
           </label>
           <select
             value={examFilter}
             onChange={(e) => setExamFilter(e.target.value)}
-            className="w-full rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white focus:border-indigo-500 focus:outline-none"
+            className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-blue-500 focus:bg-white focus:outline-none"
           >
             <option value="all">All Exams</option>
             {visibleExams.map((ex) => (
@@ -133,49 +136,52 @@ export default function MocksCatalogClient({
       </div>
 
       {queryError ? (
-        <div className="rounded-2xl border border-rose-500/40 bg-rose-500/10 p-6 text-sm text-rose-200">
-          <div className="flex items-center gap-2 font-semibold text-rose-100">
-            <AlertTriangle className="h-4 w-4 shrink-0 text-rose-400" />
+        <div className="rounded-2xl border border-rose-200 bg-rose-50 p-6 text-sm text-rose-700">
+          <div className="flex items-center gap-2 font-semibold text-rose-800">
+            <AlertTriangle className="h-4 w-4 shrink-0 text-rose-600" />
             <span>Failed to load mock tests from Supabase</span>
           </div>
-          <p className="mt-1.5 font-mono text-xs text-rose-300">
+          <p className="mt-1.5 font-mono text-xs text-rose-600">
             {queryError}
           </p>
         </div>
       ) : tests.length === 0 ? (
-        <div className="rounded-2xl border border-dashed border-slate-800 bg-slate-900/50 p-10 text-center">
-          <ClipboardList className="mx-auto h-9 w-9 text-indigo-400" />
-          <p className="mt-3 text-base font-semibold text-white">
+        <div className="rounded-2xl border border-dashed border-slate-300 bg-white p-10 text-center">
+          <EmptyStateGraphic />
+          <p className="mt-4 text-base font-bold text-[#0E1324]">
             No mock tests have been published yet
           </p>
-          <p className="mt-1 text-sm text-slate-400">
-            Publish a test from the Admin Panel (`Exams &amp; Tests`) and it
-            will appear here immediately.
+          <p className="mt-1 text-sm text-slate-500">
+            Publish a test from the Admin Panel (`Mock Tests &amp; Questions`)
+            and it will appear here immediately.
           </p>
         </div>
       ) : filteredTests.length === 0 ? (
-        <div className="rounded-2xl border border-dashed border-slate-800 bg-slate-900/50 p-8 text-center text-sm text-slate-400">
-          No published mock tests match the selected category or exam filter.
+        <div className="rounded-2xl border border-dashed border-slate-300 bg-white p-8 text-center">
+          <EmptyStateGraphic />
+          <p className="mt-3 text-sm font-semibold text-slate-600">
+            No published mock tests match the selected filter.
+          </p>
         </div>
       ) : (
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {filteredTests.map((test) => (
             <div
               key={test.id}
-              className="flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/80 p-5 transition hover:border-indigo-500/40"
+              className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-xs transition hover:border-[#FF6B00]/50 hover:shadow-md"
             >
               <div>
                 <div className="flex items-center justify-between gap-2">
                   {test.is_free ? (
-                    <span className="inline-flex items-center gap-1 rounded-md bg-emerald-500/15 px-2.5 py-0.5 text-xs font-semibold text-emerald-300">
+                    <span className="inline-flex items-center gap-1 rounded-md bg-emerald-50 px-2.5 py-0.5 text-xs font-semibold text-emerald-700">
                       <Sparkles className="h-3 w-3" /> Free
                     </span>
                   ) : test.unlocked ? (
-                    <span className="rounded-md bg-indigo-500/20 px-2.5 py-0.5 text-xs font-semibold text-indigo-300">
+                    <span className="rounded-md bg-blue-50 px-2.5 py-0.5 text-xs font-semibold text-blue-700">
                       Premium • Unlocked
                     </span>
                   ) : (
-                    <span className="inline-flex items-center gap-1 rounded-md bg-amber-500/15 px-2.5 py-0.5 text-xs font-semibold text-amber-300">
+                    <span className="inline-flex items-center gap-1 rounded-md bg-orange-50 px-2.5 py-0.5 text-xs font-semibold text-[#FF6B00]">
                       <Lock className="h-3 w-3" /> Premium
                     </span>
                   )}
@@ -185,25 +191,25 @@ export default function MocksCatalogClient({
                   </span>
                 </div>
 
-                <h2 className="mt-3 text-lg font-semibold text-white">
+                <h2 className="mt-3 text-lg font-bold text-[#0E1324]">
                   {test.title}
                 </h2>
 
                 {(test.examName || test.categoryName) && (
-                  <p className="mt-1 text-xs font-medium text-indigo-300">
+                  <p className="mt-1 text-xs font-semibold text-[#FF6B00]">
                     {[test.categoryName, test.examName]
                       .filter(Boolean)
                       .join(' • ')}
                   </p>
                 )}
 
-                <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-slate-300">
+                <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-slate-600">
                   <span className="inline-flex items-center gap-1">
-                    <HelpCircle className="h-3.5 w-3.5 text-indigo-400" />
+                    <HelpCircle className="h-3.5 w-3.5 text-blue-600" />
                     {test.questionCount} Qs
                   </span>
                   <span className="inline-flex items-center gap-1">
-                    <Clock className="h-3.5 w-3.5 text-cyan-400" />
+                    <Clock className="h-3.5 w-3.5 text-[#FF6B00]" />
                     {test.duration_minutes} mins
                   </span>
                   <span className="text-slate-400">
@@ -214,7 +220,8 @@ export default function MocksCatalogClient({
 
               <Link
                 href={`/test/${test.id}`}
-                className="mt-5 inline-flex items-center justify-center gap-2 rounded-xl bg-indigo-600 px-4 py-2.5 text-sm font-semibold text-white shadow-sm shadow-indigo-600/25 transition hover:bg-indigo-500"
+                style={{ backgroundColor: 'var(--brand-accent, #FF6B00)' }}
+                className="mt-5 inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold text-white shadow-xs transition hover:opacity-95"
               >
                 <Play className="h-4 w-4" />
                 <span>Start Mock Test</span>

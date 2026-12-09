@@ -50,6 +50,7 @@ export default function ResultSolutionsClient({
   topperStats = null,
   studentName = 'Aspirant',
   rankInfo = { rank: 1, totalParticipants: 1, percentile: 100 },
+  siteName = 'ReeMock',
 }) {
   const [lang, setLang] = useState('en');
   const [bookmarkedSet, setBookmarkedSet] = useState(
@@ -170,7 +171,7 @@ export default function ResultSolutionsClient({
       2
     )} (${Number(attempt.accuracy).toFixed(1)}% accuracy) on "${
       test.title
-    }" at Null Mock! Think you can beat me? Try now: ${challengeUrl}`;
+    }" at ${siteName}! Think you can beat me? Try now: ${challengeUrl}`;
 
     try {
       await navigator.clipboard.writeText(whatsappMessage);
@@ -212,64 +213,65 @@ export default function ResultSolutionsClient({
     const ctx = canvas.getContext('2d');
     if (!ctx) return;
 
-    // Background gradient
+    // Crisp ReeMock Light Card Background
     const bgGrad = ctx.createLinearGradient(0, 0, 1080, 1080);
-    bgGrad.addColorStop(0, '#020617');
-    bgGrad.addColorStop(0.55, '#0f172a');
-    bgGrad.addColorStop(1, '#1e1b4b');
+    bgGrad.addColorStop(0, '#F3F8FF');
+    bgGrad.addColorStop(0.5, '#FFFFFF');
+    bgGrad.addColorStop(1, '#FFF3EB');
     ctx.fillStyle = bgGrad;
     ctx.fillRect(0, 0, 1080, 1080);
 
-    // Subtle indigo glow
-    const glow = ctx.createRadialGradient(850, 180, 30, 850, 180, 420);
-    glow.addColorStop(0, 'rgba(99, 102, 241, 0.35)');
-    glow.addColorStop(1, 'rgba(99, 102, 241, 0)');
-    ctx.fillStyle = glow;
-    ctx.fillRect(0, 0, 1080, 1080);
+    // Top Navy Header Stripe
+    ctx.fillStyle = '#0E1324';
+    ctx.fillRect(44, 44, 992, 165);
 
-    // Card Border
-    ctx.strokeStyle = 'rgba(99, 102, 241, 0.55)';
+    // Saffron Accent Line
+    ctx.fillStyle = '#FF6B00';
+    ctx.fillRect(44, 209, 992, 8);
+
+    // Card Outer Border
+    ctx.strokeStyle = '#E2E8F0';
     ctx.lineWidth = 4;
     ctx.strokeRect(44, 44, 992, 992);
 
     // Branding
-    ctx.fillStyle = '#818cf8';
-    ctx.font = 'bold 28px sans-serif';
-    ctx.fillText('NULL MOCK', 96, 128);
-    ctx.fillStyle = '#94a3b8';
-    ctx.font = '22px sans-serif';
-    ctx.fillText('Zero Noise. Pure Practice.', 96, 164);
+    ctx.fillStyle = '#FFFFFF';
+    ctx.font = 'bold 34px sans-serif';
+    ctx.fillText(String(siteName || 'ReeMock').toUpperCase(), 96, 122);
+    ctx.fillStyle = '#FF6B00';
+    ctx.font = 'bold 22px sans-serif';
+    ctx.fillText('Zero Noise. Pure Practice.', 96, 162);
 
     // Rank Badge Pill
-    ctx.fillStyle = 'rgba(16, 185, 129, 0.16)';
+    ctx.fillStyle = 'rgba(255, 107, 0, 0.16)';
     ctx.fillRect(720, 96, 264, 52);
-    ctx.strokeStyle = 'rgba(16, 185, 129, 0.55)';
+    ctx.strokeStyle = '#FF6B00';
     ctx.lineWidth = 2;
     ctx.strokeRect(720, 96, 264, 52);
-    ctx.fillStyle = '#6ee7b7';
+    ctx.fillStyle = '#FFFFFF';
     ctx.font = 'bold 22px sans-serif';
     ctx.textAlign = 'center';
     ctx.fillText('VERIFIED SCORECARD', 852, 130);
     ctx.textAlign = 'left';
 
     // Student & Test Title
-    ctx.fillStyle = '#cbd5e1';
-    ctx.font = '26px sans-serif';
-    ctx.fillText('ASPIRANT', 96, 260);
-    ctx.fillStyle = '#ffffff';
+    ctx.fillStyle = '#64748B';
+    ctx.font = 'bold 24px sans-serif';
+    ctx.fillText('ASPIRANT', 96, 282);
+    ctx.fillStyle = '#0E1324';
     ctx.font = 'bold 52px sans-serif';
-    ctx.fillText(String(studentName).slice(0, 28), 96, 322);
+    ctx.fillText(String(studentName).slice(0, 28), 96, 342);
 
-    ctx.fillStyle = '#a5b4fc';
+    ctx.fillStyle = '#FF6B00';
     ctx.font = 'bold 30px sans-serif';
-    ctx.fillText(String(test.title).slice(0, 42), 96, 386);
+    ctx.fillText(String(test.title).slice(0, 42), 96, 398);
 
     // Divider
-    ctx.strokeStyle = 'rgba(148, 163, 184, 0.25)';
+    ctx.strokeStyle = '#E2E8F0';
     ctx.lineWidth = 2;
     ctx.beginPath();
-    ctx.moveTo(96, 430);
-    ctx.lineTo(984, 430);
+    ctx.moveTo(96, 434);
+    ctx.lineTo(984, 434);
     ctx.stroke();
 
     // 4 Stat Boxes
@@ -277,41 +279,41 @@ export default function ResultSolutionsClient({
       {
         label: 'SCORE',
         value: `${Number(attempt.score).toFixed(2)}`,
-        color: '#ffffff',
+        color: '#0E1324',
         x: 96,
         y: 480,
       },
       {
         label: 'ACCURACY',
         value: `${Number(attempt.accuracy).toFixed(1)}%`,
-        color: '#22d3ee',
+        color: '#FF6B00',
         x: 560,
         y: 480,
       },
       {
         label: 'ALL-INDIA RANK',
         value: `#${rankInfo.rank} / ${rankInfo.totalParticipants}`,
-        color: '#fbbf24',
+        color: '#B45309',
         x: 96,
         y: 700,
       },
       {
         label: 'PERCENTILE',
         value: `${rankInfo.percentile}%`,
-        color: '#34d399',
+        color: '#047857',
         x: 560,
         y: 700,
       },
     ];
 
     cards.forEach((card) => {
-      ctx.fillStyle = 'rgba(15, 23, 42, 0.85)';
+      ctx.fillStyle = '#FFFFFF';
       ctx.fillRect(card.x, card.y, 424, 180);
-      ctx.strokeStyle = 'rgba(71, 85, 105, 0.7)';
+      ctx.strokeStyle = '#E2E8F0';
       ctx.lineWidth = 2;
       ctx.strokeRect(card.x, card.y, 424, 180);
 
-      ctx.fillStyle = '#94a3b8';
+      ctx.fillStyle = '#64748B';
       ctx.font = 'bold 22px sans-serif';
       ctx.fillText(card.label, card.x + 32, card.y + 56);
 
@@ -321,19 +323,19 @@ export default function ResultSolutionsClient({
     });
 
     // Footer
-    ctx.fillStyle = '#94a3b8';
+    ctx.fillStyle = '#475569';
     ctx.font = '24px sans-serif';
     ctx.fillText(
       `Correct: ${attempt.correct_count}   |   Wrong: ${attempt.wrong_count}   |   Skipped: ${attempt.unattempted_count}`,
       96,
       948
     );
-    ctx.fillStyle = '#818cf8';
+    ctx.fillStyle = '#FF6B00';
     ctx.font = 'bold 26px sans-serif';
     ctx.fillText('reemock.vercel.app', 96, 998);
 
     const link = document.createElement('a');
-    link.download = 'null-mock-rank-card.png';
+    link.download = 'reemock-rank-card.png';
     link.href = canvas.toDataURL('image/png');
     link.click();
   }
@@ -345,7 +347,7 @@ export default function ResultSolutionsClient({
         <div className="flex items-center justify-between">
           <div>
             <h1 className="text-2xl font-bold">
-              Null Mock — Official Scorecard
+              {siteName} — Official Scorecard
             </h1>
             <p className="text-xs">Zero Noise. Pure Practice. • reemock.vercel.app</p>
           </div>
@@ -361,12 +363,12 @@ export default function ResultSolutionsClient({
         <div>
           <Link
             href="/dashboard"
-            className="inline-flex items-center gap-1.5 text-xs font-medium text-slate-400 hover:text-indigo-300"
+            className="inline-flex items-center gap-1.5 text-xs font-medium text-slate-600 hover:text-[#FF6B00]"
           >
             <ArrowLeft className="h-3.5 w-3.5" />
             <span>Back to Dashboard</span>
           </Link>
-          <h1 className="mt-2 text-2xl font-bold text-white sm:text-3xl">
+          <h1 className="mt-2 text-2xl font-extrabold text-[#0E1324] sm:text-3xl">
             {test.title} — Result &amp; Solutions
           </h1>
         </div>
@@ -375,18 +377,18 @@ export default function ResultSolutionsClient({
           <button
             type="button"
             onClick={handlePrintScorecard}
-            className="inline-flex items-center gap-1.5 rounded-xl border border-slate-700 bg-slate-900 px-3.5 py-2 text-xs font-semibold text-slate-200 transition hover:border-indigo-500 sm:text-sm"
+            className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-xs font-semibold text-[#0E1324] shadow-sm transition hover:border-[#FF6B00] sm:text-sm"
           >
-            <Printer className="h-4 w-4 text-indigo-400" />
+            <Printer className="h-4 w-4 text-[#FF6B00]" />
             <span>Download / Print Scorecard (PDF)</span>
           </button>
 
           <button
             type="button"
             onClick={handleDownloadRankCard}
-            className="inline-flex items-center gap-1.5 rounded-xl border border-amber-500/40 bg-amber-500/10 px-3.5 py-2 text-xs font-semibold text-amber-200 transition hover:bg-amber-500/20 sm:text-sm"
+            className="inline-flex items-center gap-1.5 rounded-xl border border-amber-300 bg-amber-50 px-3.5 py-2 text-xs font-semibold text-amber-800 transition hover:bg-amber-100 sm:text-sm"
           >
-            <ImageIcon className="h-4 w-4 text-amber-400" />
+            <ImageIcon className="h-4 w-4 text-amber-600" />
             <Download className="h-3.5 w-3.5" />
             <span>Download Rank Card (PNG)</span>
           </button>
@@ -394,11 +396,11 @@ export default function ResultSolutionsClient({
           <button
             type="button"
             onClick={handleChallengeFriend}
-            className="inline-flex items-center gap-2 rounded-xl border border-emerald-500/40 bg-emerald-500/15 px-3.5 py-2 text-xs font-semibold text-emerald-200 transition hover:bg-emerald-500/25 sm:text-sm"
+            className="inline-flex items-center gap-2 rounded-xl border border-emerald-300 bg-emerald-50 px-3.5 py-2 text-xs font-semibold text-emerald-700 transition hover:bg-emerald-100 sm:text-sm"
           >
             {challengeCopied ? (
               <>
-                <Check className="h-4 w-4 text-emerald-400" />
+                <Check className="h-4 w-4 text-emerald-600" />
                 <span>Copied! Share on WhatsApp</span>
               </>
             ) : (
@@ -412,22 +414,22 @@ export default function ResultSolutionsClient({
           {wrongOrSkippedCount > 0 && (
             <Link
               href={`/test/${test.id}?mode=reattempt&from=${attempt.id}`}
-              className="inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-3.5 py-2 text-xs font-semibold text-white shadow-lg shadow-indigo-600/25 transition hover:bg-indigo-500 sm:text-sm"
+              className="inline-flex items-center gap-2 rounded-xl bg-[#FF6B00] px-3.5 py-2 text-xs font-semibold text-white shadow-sm transition hover:bg-[#EA580C] sm:text-sm"
             >
               <RotateCcw className="h-4 w-4" />
               <span>Re-Attempt Wrong &amp; Skipped Questions</span>
             </Link>
           )}
 
-          <div className="inline-flex items-center gap-1 rounded-xl border border-slate-800 bg-slate-900 p-1">
-          <Languages className="ml-2 h-4 w-4 text-indigo-400" />
+          <div className="inline-flex items-center gap-1 rounded-xl border border-slate-200 bg-white p-1 shadow-sm">
+          <Languages className="ml-2 h-4 w-4 text-[#FF6B00]" />
           <button
             type="button"
             onClick={() => setLang('en')}
             className={`rounded-lg px-3 py-1 text-xs font-semibold transition ${
               lang === 'en'
-                ? 'bg-indigo-600 text-white'
-                : 'text-slate-400 hover:text-white'
+                ? 'bg-[#0E1324] text-white'
+                : 'text-slate-600 hover:text-[#0E1324]'
             }`}
           >
             English
@@ -437,8 +439,8 @@ export default function ResultSolutionsClient({
             onClick={() => setLang('hi')}
             className={`rounded-lg px-3 py-1 text-xs font-semibold transition ${
               lang === 'hi'
-                ? 'bg-indigo-600 text-white'
-                : 'text-slate-400 hover:text-white'
+                ? 'bg-[#0E1324] text-white'
+                : 'text-slate-600 hover:text-[#0E1324]'
             }`}
           >
             हिन्दी
@@ -450,50 +452,50 @@ export default function ResultSolutionsClient({
       {/* Scorecard (Printable Container) */}
       <div className="print-scorecard space-y-6">
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
-        <div className="rounded-2xl border border-indigo-500/40 bg-indigo-950/30 p-4">
-          <div className="flex items-center gap-2 text-xs font-medium text-indigo-300">
+        <div className="rounded-2xl border border-orange-200 bg-[#FFF3EB] p-4 shadow-sm">
+          <div className="flex items-center gap-2 text-xs font-semibold text-[#FF6B00]">
             <Trophy className="h-4 w-4" /> Total Score
           </div>
-          <p className="mt-2 text-2xl font-extrabold text-white">
+          <p className="mt-2 text-2xl font-extrabold text-[#0E1324]">
             {Number(attempt.score).toFixed(2)}
           </p>
         </div>
 
-        <div className="rounded-2xl border border-slate-800 bg-slate-900/80 p-4">
-          <div className="flex items-center gap-2 text-xs font-medium text-slate-400">
-            <Target className="h-4 w-4 text-cyan-400" /> Accuracy
+        <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
+          <div className="flex items-center gap-2 text-xs font-medium text-slate-500">
+            <Target className="h-4 w-4 text-blue-600" /> Accuracy
           </div>
-          <p className="mt-2 text-2xl font-extrabold text-cyan-300">
+          <p className="mt-2 text-2xl font-extrabold text-blue-700">
             {Number(attempt.accuracy).toFixed(1)}%
           </p>
         </div>
 
-        <div className="rounded-2xl border border-slate-800 bg-slate-900/80 p-4">
-          <div className="flex items-center gap-2 text-xs font-medium text-emerald-400">
+        <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
+          <div className="flex items-center gap-2 text-xs font-semibold text-emerald-700">
             <CheckCircle2 className="h-4 w-4" /> Correct
           </div>
-          <p className="mt-2 text-2xl font-extrabold text-white">
+          <p className="mt-2 text-2xl font-extrabold text-[#0E1324]">
             {attempt.correct_count}
           </p>
         </div>
 
-        <div className="rounded-2xl border border-slate-800 bg-slate-900/80 p-4">
-          <div className="flex items-center gap-2 text-xs font-medium text-rose-400">
+        <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
+          <div className="flex items-center gap-2 text-xs font-semibold text-rose-600">
             <XCircle className="h-4 w-4" /> Wrong
           </div>
-          <p className="mt-2 text-2xl font-extrabold text-white">
+          <p className="mt-2 text-2xl font-extrabold text-[#0E1324]">
             {attempt.wrong_count}
           </p>
         </div>
 
-        <div className="rounded-2xl border border-slate-800 bg-slate-900/80 p-4">
-          <div className="flex items-center gap-2 text-xs font-medium text-slate-400">
-            <Clock className="h-4 w-4 text-amber-400" /> Time Spent
+        <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
+          <div className="flex items-center gap-2 text-xs font-medium text-slate-500">
+            <Clock className="h-4 w-4 text-amber-600" /> Time Spent
           </div>
-          <p className="mt-2 text-2xl font-extrabold text-white">
+          <p className="mt-2 text-2xl font-extrabold text-[#0E1324]">
             {formatDuration(attempt.time_spent_seconds)}
           </p>
-          <p className="mt-0.5 text-[11px] text-slate-400">
+          <p className="mt-0.5 text-[11px] text-slate-500">
             Unattempted: {attempt.unattempted_count}
           </p>
         </div>
@@ -501,13 +503,13 @@ export default function ResultSolutionsClient({
 
       {/* You vs Topper vs Average & Cutoff Readiness Meter */}
       <div className="grid gap-5 lg:grid-cols-2">
-        <div className="rounded-2xl border border-slate-800 bg-slate-900/80 p-5">
+        <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
           <div className="flex items-center justify-between">
-            <h2 className="flex items-center gap-2 text-sm font-bold text-white">
-              <Users className="h-4 w-4 text-indigo-400" />
+            <h2 className="flex items-center gap-2 text-sm font-bold text-[#0E1324]">
+              <Users className="h-4 w-4 text-[#FF6B00]" />
               <span>You vs. Topper vs. Average</span>
             </h2>
-            <span className="text-xs text-slate-400">
+            <span className="text-xs font-medium text-slate-500">
               Rank #{rankInfo.rank} of {rankInfo.totalParticipants} (
               {rankInfo.percentile}%ile)
             </span>
@@ -515,27 +517,27 @@ export default function ResultSolutionsClient({
 
           <div className="mt-4 overflow-x-auto">
             <table className="w-full text-left text-xs">
-              <thead className="border-b border-slate-800 text-slate-400">
+              <thead className="border-b border-slate-200 text-slate-500">
                 <tr>
                   <th className="py-2">Metric</th>
-                  <th className="py-2 text-indigo-300">You</th>
-                  <th className="py-2 text-amber-300">Topper</th>
-                  <th className="py-2 text-slate-300">Class Avg</th>
+                  <th className="py-2 text-[#FF6B00]">You</th>
+                  <th className="py-2 text-amber-700">Topper</th>
+                  <th className="py-2 text-slate-600">Class Avg</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-slate-800/70">
+              <tbody className="divide-y divide-slate-100">
                 <tr>
-                  <td className="py-2.5 text-slate-300">Score</td>
-                  <td className="py-2.5 font-bold text-white">
+                  <td className="py-2.5 text-slate-600">Score</td>
+                  <td className="py-2.5 font-bold text-[#0E1324]">
                     {Number(attempt.score).toFixed(2)}
                   </td>
-                  <td className="py-2.5 font-bold text-amber-300">
+                  <td className="py-2.5 font-bold text-amber-700">
                     {topperStats?.topper_score !== null &&
                     topperStats?.topper_score !== undefined
                       ? Number(topperStats.topper_score).toFixed(2)
                       : '—'}
                   </td>
-                  <td className="py-2.5 text-slate-300">
+                  <td className="py-2.5 text-slate-600">
                     {topperStats?.avg_score !== null &&
                     topperStats?.avg_score !== undefined
                       ? Number(topperStats.avg_score).toFixed(2)
@@ -543,47 +545,47 @@ export default function ResultSolutionsClient({
                   </td>
                 </tr>
                 <tr>
-                  <td className="py-2.5 text-slate-300">Accuracy %</td>
-                  <td className="py-2.5 font-bold text-cyan-300">
+                  <td className="py-2.5 text-slate-600">Accuracy %</td>
+                  <td className="py-2.5 font-bold text-blue-700">
                     {Number(attempt.accuracy).toFixed(1)}%
                   </td>
-                  <td className="py-2.5 font-bold text-amber-300">
+                  <td className="py-2.5 font-bold text-amber-700">
                     {topperStats?.topper_accuracy !== null &&
                     topperStats?.topper_accuracy !== undefined
                       ? `${Number(topperStats.topper_accuracy).toFixed(1)}%`
                       : '—'}
                   </td>
-                  <td className="py-2.5 text-slate-500">—</td>
+                  <td className="py-2.5 text-slate-400">—</td>
                 </tr>
                 <tr>
-                  <td className="py-2.5 text-slate-300">Avg Sec / Question</td>
-                  <td className="py-2.5 font-bold text-white">
+                  <td className="py-2.5 text-slate-600">Avg Sec / Question</td>
+                  <td className="py-2.5 font-bold text-[#0E1324]">
                     {yourAvgTimePerQ}s
                   </td>
-                  <td className="py-2.5 font-bold text-amber-300">
+                  <td className="py-2.5 font-bold text-amber-700">
                     {topperAvgTimePerQ !== null ? `${topperAvgTimePerQ}s` : '—'}
                   </td>
-                  <td className="py-2.5 text-slate-500">—</td>
+                  <td className="py-2.5 text-slate-400">—</td>
                 </tr>
               </tbody>
             </table>
           </div>
         </div>
 
-        <div className="flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/80 p-5">
+        <div className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
           <div>
             <div className="flex flex-wrap items-center justify-between gap-2">
-              <h2 className="flex items-center gap-2 text-sm font-bold text-white">
-                <Gauge className="h-4 w-4 text-cyan-400" />
+              <h2 className="flex items-center gap-2 text-sm font-bold text-[#0E1324]">
+                <Gauge className="h-4 w-4 text-blue-600" />
                 <span>Cutoff Predictor &amp; Exam Readiness</span>
               </h2>
               <span
                 className={`rounded-md px-2.5 py-0.5 text-xs font-bold ${
                   cutoff.tier === 'safe'
-                    ? 'bg-emerald-500/20 text-emerald-300'
+                    ? 'bg-emerald-50 text-emerald-700'
                     : cutoff.tier === 'borderline'
-                      ? 'bg-amber-500/20 text-amber-300'
-                      : 'bg-rose-500/20 text-rose-300'
+                      ? 'bg-amber-50 text-amber-700'
+                      : 'bg-rose-50 text-rose-700'
                 }`}
               >
                 {cutoff.status}
@@ -591,23 +593,23 @@ export default function ResultSolutionsClient({
             </div>
 
             <div className="mt-4 flex flex-wrap items-baseline justify-between gap-2 text-xs">
-              <span className="text-slate-400">
+              <span className="text-slate-600">
                 Your Score:{' '}
-                <strong className="text-white">
+                <strong className="text-[#0E1324]">
                   {Number(attempt.score).toFixed(2)}
                 </strong>{' '}
                 / {cutoff.maxScore}
               </span>
-              <span className="text-slate-300">
+              <span className="text-slate-600">
                 Cutoff Benchmark:{' '}
-                <strong className="text-amber-300">
+                <strong className="text-amber-700">
                   {cutoff.cutoffTarget}
                 </strong>{' '}
                 {cutoff.isDefaultBenchmark ? '(65% target)' : '(admin cutoff)'}
               </span>
             </div>
 
-            <div className="relative mt-3 h-3.5 w-full overflow-hidden rounded-full bg-slate-800">
+            <div className="relative mt-3 h-3.5 w-full overflow-hidden rounded-full bg-slate-200">
               <div
                 className={`h-full rounded-full transition-all ${
                   cutoff.tier === 'safe'
@@ -620,14 +622,14 @@ export default function ResultSolutionsClient({
               />
               <div
                 title={`Cutoff: ${cutoff.cutoffTarget}`}
-                className="absolute top-0 bottom-0 w-0.5 bg-white"
+                className="absolute top-0 bottom-0 w-0.5 bg-[#0E1324]"
                 style={{ left: `${cutoff.cutoffPct}%` }}
               />
             </div>
           </div>
 
-          <p className="mt-4 text-xs text-slate-400">
-            White vertical marker shows the target cutoff line (
+          <p className="mt-4 text-xs text-slate-500">
+            Navy vertical marker shows the target cutoff line (
             {cutoff.cutoffTarget} marks).
           </p>
         </div>
@@ -635,15 +637,15 @@ export default function ResultSolutionsClient({
 
       {/* Section-wise Summary */}
       {sectionSummary.length > 0 && (
-        <div className="overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/70">
-          <div className="border-b border-slate-800 px-5 py-3">
-            <h2 className="text-sm font-bold text-white">
+        <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
+          <div className="border-b border-slate-200 px-5 py-3">
+            <h2 className="text-sm font-bold text-[#0E1324]">
               Section-wise Summary
             </h2>
           </div>
           <div className="overflow-x-auto">
             <table className="w-full text-left text-sm">
-              <thead className="border-b border-slate-800 bg-slate-900 text-xs uppercase text-slate-400">
+              <thead className="border-b border-slate-200 bg-[#F8FAFC] text-xs uppercase text-slate-500">
                 <tr>
                   <th className="px-4 py-2.5">Section</th>
                   <th className="px-4 py-2.5">Questions</th>
@@ -653,24 +655,24 @@ export default function ResultSolutionsClient({
                   <th className="px-4 py-2.5">Accuracy</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-slate-800/80">
+              <tbody className="divide-y divide-slate-100">
                 {sectionSummary.map((sec) => {
                   const att = sec.correct + sec.wrong;
                   const acc = att > 0 ? ((sec.correct / att) * 100).toFixed(1) : '0.0';
                   return (
                     <tr key={sec.name}>
-                      <td className="px-4 py-2.5 font-medium text-white">
+                      <td className="px-4 py-2.5 font-semibold text-[#0E1324]">
                         {sec.name}
                       </td>
-                      <td className="px-4 py-2.5 text-slate-300">{sec.total}</td>
-                      <td className="px-4 py-2.5 text-emerald-400">
+                      <td className="px-4 py-2.5 text-slate-600">{sec.total}</td>
+                      <td className="px-4 py-2.5 font-semibold text-emerald-700">
                         {sec.correct}
                       </td>
-                      <td className="px-4 py-2.5 text-rose-400">{sec.wrong}</td>
-                      <td className="px-4 py-2.5 text-slate-400">
+                      <td className="px-4 py-2.5 font-semibold text-rose-600">{sec.wrong}</td>
+                      <td className="px-4 py-2.5 text-slate-500">
                         {sec.unattempted}
                       </td>
-                      <td className="px-4 py-2.5 font-semibold text-indigo-300">
+                      <td className="px-4 py-2.5 font-bold text-[#FF6B00]">
                         {acc}%
                       </td>
                     </tr>
@@ -686,7 +688,7 @@ export default function ResultSolutionsClient({
 
       {/* Question-by-Question Review */}
       <div className="no-print space-y-4">
-        <h2 className="text-lg font-bold text-white">
+        <h2 className="text-lg font-extrabold text-[#0E1324]">
           Question-by-Question Review
         </h2>
 
@@ -716,28 +718,28 @@ export default function ResultSolutionsClient({
           return (
             <div
               key={q.id}
-              className="rounded-2xl border border-slate-800 bg-slate-900/80 p-5"
+              className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm"
             >
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <div className="flex flex-wrap items-center gap-2 text-xs">
-                  <span className="rounded bg-indigo-500/20 px-2 py-0.5 font-bold text-indigo-300">
+                  <span className="rounded bg-[#FFF3EB] px-2 py-0.5 font-bold text-[#FF6B00]">
                     Q{idx + 1}
                   </span>
                   {q.section_name && (
-                    <span className="rounded bg-slate-800 px-2 py-0.5 text-slate-300">
+                    <span className="rounded bg-[#F3F8FF] px-2 py-0.5 font-medium text-[#0E1324]">
                       {q.section_name}
                     </span>
                   )}
                   {isUnattempted ? (
-                    <span className="inline-flex items-center gap-1 rounded bg-slate-800 px-2 py-0.5 text-slate-300">
+                    <span className="inline-flex items-center gap-1 rounded bg-slate-100 px-2 py-0.5 text-slate-600">
                       <MinusCircle className="h-3.5 w-3.5" /> Unattempted
                     </span>
                   ) : isCorrect ? (
-                    <span className="inline-flex items-center gap-1 rounded bg-emerald-500/15 px-2 py-0.5 font-semibold text-emerald-300">
+                    <span className="inline-flex items-center gap-1 rounded bg-emerald-50 px-2 py-0.5 font-semibold text-emerald-700">
                       <CheckCircle2 className="h-3.5 w-3.5" /> Correct
                     </span>
                   ) : (
-                    <span className="inline-flex items-center gap-1 rounded bg-rose-500/15 px-2 py-0.5 font-semibold text-rose-300">
+                    <span className="inline-flex items-center gap-1 rounded bg-rose-50 px-2 py-0.5 font-semibold text-rose-700">
                       <XCircle className="h-3.5 w-3.5" /> Incorrect
                     </span>
                   )}
@@ -750,8 +752,8 @@ export default function ResultSolutionsClient({
                     disabled={reportedIds.has(q.id)}
                     className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1 text-xs font-medium transition ${
                       reportedIds.has(q.id)
-                        ? 'border-emerald-500/40 bg-emerald-500/10 text-emerald-300'
-                        : 'border-slate-700 bg-slate-950 text-slate-300 hover:border-rose-500/50 hover:text-rose-300'
+                        ? 'border-emerald-200 bg-emerald-50 text-emerald-700'
+                        : 'border-slate-200 bg-white text-slate-600 hover:border-rose-300 hover:text-rose-600'
                     }`}
                   >
                     <Flag className="h-3.5 w-3.5" />
@@ -765,13 +767,13 @@ export default function ResultSolutionsClient({
                     onClick={() => toggleBookmark(q.id)}
                     className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1 text-xs font-medium transition ${
                       isBookmarked
-                        ? 'border-amber-500/50 bg-amber-500/15 text-amber-300'
-                        : 'border-slate-700 bg-slate-950 text-slate-300 hover:border-slate-600'
+                        ? 'border-amber-300 bg-amber-50 text-amber-700'
+                        : 'border-slate-200 bg-white text-slate-600 hover:border-slate-300'
                     }`}
                   >
                     <Bookmark
                       className={`h-3.5 w-3.5 ${
-                        isBookmarked ? 'fill-amber-400 text-amber-400' : ''
+                        isBookmarked ? 'fill-amber-500 text-amber-500' : ''
                       }`}
                     />
                     <span>{isBookmarked ? 'Bookmarked' : 'Bookmark'}</span>
@@ -779,7 +781,7 @@ export default function ResultSolutionsClient({
                 </div>
               </div>
 
-              <p className="mt-3 whitespace-pre-wrap text-sm font-medium leading-relaxed text-white">
+              <p className="mt-3 whitespace-pre-wrap text-sm font-medium leading-relaxed text-[#0E1324]">
                 {questionText}
               </p>
 
@@ -788,7 +790,7 @@ export default function ResultSolutionsClient({
                 <img
                   src={q.image_url}
                   alt={`Question ${idx + 1} diagram`}
-                  className="mt-3 max-h-60 rounded-xl border border-slate-800 object-contain"
+                  className="mt-3 max-h-60 rounded-xl border border-slate-200 object-contain"
                 />
               )}
 
@@ -798,13 +800,13 @@ export default function ResultSolutionsClient({
                   const isUserChoice = optIdx === selected;
 
                   let optStyle =
-                    'border-slate-800 bg-slate-950/70 text-slate-300';
+                    'border-slate-200 bg-[#F8FAFC] text-slate-700';
                   if (isRightOpt) {
                     optStyle =
-                      'border-emerald-500/60 bg-emerald-500/10 text-emerald-200';
+                      'border-emerald-300 bg-emerald-50 text-emerald-900 font-medium';
                   } else if (isUserChoice && !isRightOpt) {
                     optStyle =
-                      'border-rose-500/60 bg-rose-500/10 text-rose-200';
+                      'border-rose-300 bg-rose-50 text-rose-900';
                   }
 
                   return (
@@ -819,10 +821,10 @@ export default function ResultSolutionsClient({
                         <span>{optText}</span>
                       </div>
                       {isRightOpt && (
-                        <CheckCircle2 className="h-4 w-4 shrink-0 text-emerald-400" />
+                        <CheckCircle2 className="h-4 w-4 shrink-0 text-emerald-600" />
                       )}
                       {isUserChoice && !isRightOpt && (
-                        <XCircle className="h-4 w-4 shrink-0 text-rose-400" />
+                        <XCircle className="h-4 w-4 shrink-0 text-rose-600" />
                       )}
                     </div>
                   );
@@ -830,8 +832,8 @@ export default function ResultSolutionsClient({
               </div>
 
               {explanation && (
-                <div className="mt-4 rounded-xl border border-indigo-500/25 bg-indigo-950/20 p-3 text-xs leading-relaxed text-slate-300">
-                  <span className="font-semibold text-indigo-300">
+                <div className="mt-4 rounded-xl border border-blue-100 bg-[#F3F8FF] p-3 text-xs leading-relaxed text-slate-700">
+                  <span className="font-bold text-[#0E1324]">
                     Explanation:{' '}
                   </span>
                   {explanation}
@@ -843,9 +845,9 @@ export default function ResultSolutionsClient({
               {reportingQuestionId === q.id && (
                 <form
                   onSubmit={(e) => submitQuestionReport(e, q.id)}
-                  className="mt-4 space-y-3 rounded-xl border border-rose-500/30 bg-slate-950/90 p-3.5"
+                  className="mt-4 space-y-3 rounded-xl border border-rose-200 bg-rose-50/50 p-3.5"
                 >
-                  <p className="text-xs font-semibold text-rose-200">
+                  <p className="text-xs font-semibold text-rose-700">
                     Report Question Issue
                   </p>
                   <div className="flex flex-wrap gap-1.5">
@@ -857,7 +859,7 @@ export default function ResultSolutionsClient({
                         className={`rounded-lg px-2.5 py-1 text-xs font-medium transition ${
                           reportPreset === preset
                             ? 'bg-rose-600 text-white'
-                            : 'border border-slate-700 bg-slate-900 text-slate-300 hover:border-slate-600'
+                            : 'border border-slate-200 bg-white text-slate-700 hover:border-slate-300'
                         }`}
                       >
                         {preset}
@@ -873,23 +875,23 @@ export default function ResultSolutionsClient({
                         ? 'Describe the issue...'
                         : 'Optional note (e.g. option B should be 120)...'
                     }
-                    className="w-full rounded-lg border border-slate-700 bg-slate-900 px-3 py-1.5 text-xs text-white placeholder-slate-500 focus:border-indigo-500 focus:outline-none"
+                    className="w-full rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs text-[#0E1324] placeholder-slate-400 focus:border-[#FF6B00] focus:outline-none"
                   />
                   {reportError && (
-                    <p className="text-xs text-rose-300">{reportError}</p>
+                    <p className="text-xs text-rose-600">{reportError}</p>
                   )}
                   <div className="flex items-center justify-end gap-2">
                     <button
                       type="button"
                       onClick={() => setReportingQuestionId(null)}
-                      className="rounded-lg border border-slate-700 px-3 py-1 text-xs text-slate-300 hover:bg-slate-800"
+                      className="rounded-lg border border-slate-200 bg-white px-3 py-1 text-xs text-slate-700 hover:bg-slate-50"
                     >
                       Cancel
                     </button>
                     <button
                       type="submit"
                       disabled={reportBusy}
-                      className="rounded-lg bg-rose-600 px-3 py-1 text-xs font-semibold text-white hover:bg-rose-500 disabled:opacity-50"
+                      className="rounded-lg bg-rose-600 px-3 py-1 text-xs font-semibold text-white hover:bg-rose-700 disabled:opacity-50"
                     >
                       {reportBusy ? 'Submitting...' : 'Submit Report'}
                     </button>

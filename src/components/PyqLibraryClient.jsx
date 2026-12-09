@@ -156,18 +156,18 @@ export default function PyqLibraryClient({
 
   return (
     <div className="space-y-6">
-      <div>
-        <h1 className="text-2xl font-bold text-white sm:text-3xl">
+      <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
+        <h1 className="text-2xl font-extrabold text-[#0E1324] sm:text-3xl">
           PYQ, Notes &amp; Chapter Practice Hub
         </h1>
-        <p className="mt-1 text-sm text-slate-400">
+        <p className="mt-1 text-sm text-slate-600">
           Access watermarked PYQ PDFs, formula sheets, revision notes, timed
           PYQ mocks, and interactive chapter-wise practice.
         </p>
       </div>
 
       {/* Tabs */}
-      <div className="flex flex-wrap items-center gap-2 border-b border-slate-800 pb-3">
+      <div className="flex flex-wrap items-center gap-2 border-b border-slate-200 pb-3">
         {[
           {
             key: 'pyq',
@@ -204,8 +204,8 @@ export default function PyqLibraryClient({
               onClick={() => setActiveTab(tabItem.key)}
               className={`inline-flex items-center gap-2 rounded-xl px-3.5 py-2 text-xs font-semibold transition sm:text-sm ${
                 isCurrent
-                  ? 'bg-indigo-600 text-white'
-                  : 'bg-slate-900 text-slate-400 hover:text-white'
+                  ? 'bg-[#0E1324] text-white'
+                  : 'border border-slate-200 bg-white text-slate-600 hover:text-[#0E1324]'
               }`}
             >
               <Icon className="h-4 w-4" />
@@ -218,9 +218,9 @@ export default function PyqLibraryClient({
       {/* Chapter-Wise Practice Tab */}
       {activeTab === 'chapter_practice' ? (
         <div className="space-y-5">
-          <div className="grid gap-3 rounded-2xl border border-slate-800 bg-slate-900/70 p-4 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid gap-3 rounded-2xl border border-slate-200 bg-white p-4 shadow-xs sm:grid-cols-2 lg:grid-cols-4">
             <div>
-              <label className="mb-1 flex items-center gap-1 text-xs font-medium text-slate-400">
+              <label className="mb-1 flex items-center gap-1 text-xs font-semibold text-slate-600">
                 <Filter className="h-3 w-3" /> Exam
               </label>
               <select
@@ -231,7 +231,7 @@ export default function PyqLibraryClient({
                   setPracticeChapter('all');
                   setPracticeIdx(0);
                 }}
-                className="w-full rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white focus:border-indigo-500 focus:outline-none"
+                className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-blue-500 focus:bg-white focus:outline-none"
               >
                 <option value="all">All Exams</option>
                 {exams.map((ex) => (
@@ -243,7 +243,7 @@ export default function PyqLibraryClient({
             </div>
 
             <div>
-              <label className="mb-1 block text-xs font-medium text-slate-400">
+              <label className="mb-1 block text-xs font-semibold text-slate-600">
                 Section
               </label>
               <select
@@ -253,7 +253,7 @@ export default function PyqLibraryClient({
                   setPracticeChapter('all');
                   setPracticeIdx(0);
                 }}
-                className="w-full rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white focus:border-indigo-500 focus:outline-none"
+                className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-blue-500 focus:bg-white focus:outline-none"
               >
                 <option value="all">All Sections</option>
                 {practiceSections.map((sec) => (
@@ -265,7 +265,7 @@ export default function PyqLibraryClient({
             </div>
 
             <div>
-              <label className="mb-1 block text-xs font-medium text-slate-400">
+              <label className="mb-1 block text-xs font-semibold text-slate-600">
                 Chapter
               </label>
               <select
@@ -274,7 +274,7 @@ export default function PyqLibraryClient({
                   setPracticeChapter(e.target.value);
                   setPracticeIdx(0);
                 }}
-                className="w-full rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white focus:border-indigo-500 focus:outline-none"
+                className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-blue-500 focus:bg-white focus:outline-none"
               >
                 <option value="all">All Chapters</option>
                 {practiceChapters.map((chap) => (
@@ -286,15 +286,15 @@ export default function PyqLibraryClient({
             </div>
 
             <div className="flex items-end">
-              <div className="inline-flex w-full items-center justify-center gap-1 rounded-xl border border-slate-700 bg-slate-950 p-1">
-                <Languages className="ml-2 h-4 w-4 text-indigo-400" />
+              <div className="inline-flex w-full items-center justify-center gap-1 rounded-xl border border-slate-200 bg-[#F8FAFC] p-1">
+                <Languages className="ml-2 h-4 w-4 text-[#FF6B00]" />
                 <button
                   type="button"
                   onClick={() => setPracticeLang('en')}
                   className={`flex-1 rounded-lg px-3 py-1.5 text-xs font-semibold transition ${
                     practiceLang === 'en'
-                      ? 'bg-indigo-600 text-white'
-                      : 'text-slate-400 hover:text-white'
+                      ? 'bg-[#0E1324] text-white'
+                      : 'text-slate-600 hover:text-[#0E1324]'
                   }`}
                 >
                   English
@@ -304,8 +304,8 @@ export default function PyqLibraryClient({
                   onClick={() => setPracticeLang('hi')}
                   className={`flex-1 rounded-lg px-3 py-1.5 text-xs font-semibold transition ${
                     practiceLang === 'hi'
-                      ? 'bg-indigo-600 text-white'
-                      : 'text-slate-400 hover:text-white'
+                      ? 'bg-[#0E1324] text-white'
+                      : 'text-slate-600 hover:text-[#0E1324]'
                   }`}
                 >
                   हिन्दी
@@ -315,29 +315,29 @@ export default function PyqLibraryClient({
           </div>
 
           {activeQuestion ? (
-            <div className="rounded-2xl border border-slate-800 bg-slate-900/80 p-6">
-              <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-3 text-xs">
+            <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
+              <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 pb-3 text-xs">
                 <div className="flex flex-wrap items-center gap-2">
-                  <span className="rounded bg-indigo-500/20 px-2.5 py-1 font-bold text-indigo-300">
+                  <span className="rounded bg-orange-50 px-2.5 py-1 font-bold text-[#FF6B00]">
                     Question {safePracticeIdx + 1} of{' '}
                     {filteredPracticeQuestions.length}
                   </span>
-                  <span className="rounded bg-slate-800 px-2 py-0.5 text-slate-300">
+                  <span className="rounded bg-[#F8FAFC] px-2 py-0.5 font-medium text-slate-700">
                     {activeQuestion.section_name || 'General'}
                   </span>
                   {activeQuestion.chapter_name && (
-                    <span className="rounded bg-cyan-500/15 px-2 py-0.5 text-cyan-300">
+                    <span className="rounded bg-blue-50 px-2 py-0.5 font-medium text-blue-700">
                       {activeQuestion.chapter_name}
                     </span>
                   )}
                   {activeQuestion.topic_name && (
-                    <span className="text-slate-400">
+                    <span className="text-slate-500">
                       • {activeQuestion.topic_name}
                     </span>
                   )}
                 </div>
                 {activeQuestion.examName && (
-                  <span className="font-medium text-indigo-300">
+                  <span className="font-semibold text-[#FF6B00]">
                     {activeQuestion.examName}
                   </span>
                 )}
@@ -363,7 +363,7 @@ export default function PyqLibraryClient({
 
                 return (
                   <div className="mt-4 space-y-4">
-                    <p className="whitespace-pre-wrap text-base font-medium leading-relaxed text-white">
+                    <p className="whitespace-pre-wrap text-base font-semibold leading-relaxed text-[#0E1324]">
                       {qText}
                     </p>
 
@@ -372,7 +372,7 @@ export default function PyqLibraryClient({
                       <img
                         src={activeQuestion.image_url}
                         alt="Question diagram"
-                        className="max-h-60 rounded-xl border border-slate-800 object-contain"
+                        className="max-h-60 rounded-xl border border-slate-200 object-contain"
                       />
                     )}
 
@@ -382,17 +382,17 @@ export default function PyqLibraryClient({
                         const isUser = optIdx === chosen;
 
                         let style =
-                          'border-slate-800 bg-slate-950/70 text-slate-200 hover:border-indigo-500/50';
+                          'border-slate-200 bg-[#F8FAFC] text-[#0E1324] hover:border-[#FF6B00]';
                         if (hasChosen) {
                           if (isRight) {
                             style =
-                              'border-emerald-500/60 bg-emerald-500/15 text-emerald-200';
+                              'border-emerald-300 bg-emerald-50 font-semibold text-emerald-900';
                           } else if (isUser && !isRight) {
                             style =
-                              'border-rose-500/60 bg-rose-500/15 text-rose-200';
+                              'border-rose-300 bg-rose-50 font-medium text-rose-900';
                           } else {
                             style =
-                              'border-slate-800 bg-slate-950/50 text-slate-400';
+                              'border-slate-200 bg-white text-slate-400';
                           }
                         }
 
@@ -415,10 +415,10 @@ export default function PyqLibraryClient({
                               <span>{optText}</span>
                             </span>
                             {hasChosen && isRight && (
-                              <CheckCircle2 className="h-4 w-4 shrink-0 text-emerald-400" />
+                              <CheckCircle2 className="h-4 w-4 shrink-0 text-emerald-600" />
                             )}
                             {hasChosen && isUser && !isRight && (
-                              <XCircle className="h-4 w-4 shrink-0 text-rose-400" />
+                              <XCircle className="h-4 w-4 shrink-0 text-rose-600" />
                             )}
                           </button>
                         );
@@ -426,9 +426,9 @@ export default function PyqLibraryClient({
                     </div>
 
                     {hasChosen && (
-                      <div className="space-y-3 rounded-xl border border-indigo-500/25 bg-indigo-950/20 p-4 text-xs leading-relaxed text-slate-300">
+                      <div className="space-y-3 rounded-xl border border-blue-200 bg-[#F3F8FF] p-4 text-xs leading-relaxed text-slate-700">
                         <p>
-                          <span className="font-semibold text-indigo-300">
+                          <span className="font-bold text-[#0E1324]">
                             Explanation:{' '}
                           </span>
                           {exp || 'No text explanation added yet.'}
@@ -442,14 +442,14 @@ export default function PyqLibraryClient({
                 );
               })()}
 
-              <div className="mt-6 flex items-center justify-between border-t border-slate-800 pt-4">
+              <div className="mt-6 flex items-center justify-between border-t border-slate-200 pt-4">
                 <button
                   type="button"
                   disabled={safePracticeIdx === 0}
                   onClick={() =>
                     setPracticeIdx(Math.max(0, safePracticeIdx - 1))
                   }
-                  className="inline-flex items-center gap-1 rounded-xl border border-slate-700 bg-slate-950 px-4 py-2 text-xs font-semibold text-slate-200 hover:bg-slate-800 disabled:opacity-40"
+                  className="inline-flex items-center gap-1 rounded-xl border border-slate-200 bg-[#F8FAFC] px-4 py-2 text-xs font-semibold text-[#0E1324] hover:bg-slate-100 disabled:opacity-40"
                 >
                   <ChevronLeft className="h-4 w-4" /> Previous
                 </button>
@@ -467,16 +467,17 @@ export default function PyqLibraryClient({
                       )
                     )
                   }
-                  className="inline-flex items-center gap-1 rounded-xl bg-indigo-600 px-4 py-2 text-xs font-semibold text-white hover:bg-indigo-500 disabled:opacity-40"
+                  style={{ backgroundColor: 'var(--brand-accent, #FF6B00)' }}
+                  className="inline-flex items-center gap-1 rounded-xl px-4 py-2 text-xs font-semibold text-white hover:opacity-95 disabled:opacity-40"
                 >
                   Next <ChevronRight className="h-4 w-4" />
                 </button>
               </div>
             </div>
           ) : (
-            <div className="rounded-2xl border border-dashed border-slate-800 p-10 text-center text-sm text-slate-400">
-              <BookOpen className="mx-auto h-8 w-8 text-indigo-400" />
-              <p className="mt-2">
+            <div className="rounded-2xl border border-dashed border-slate-300 bg-white p-10 text-center text-sm text-slate-500">
+              <BookOpen className="mx-auto h-8 w-8 text-[#FF6B00]" />
+              <p className="mt-2 font-medium text-[#0E1324]">
                 No accessible questions found for the selected Exam / Section /
                 Chapter filters.
               </p>
@@ -486,15 +487,15 @@ export default function PyqLibraryClient({
       ) : (
         <>
           {/* Filters for PDF / Formula / Revision / PYQ Mock tabs */}
-          <div className="grid gap-3 rounded-2xl border border-slate-800 bg-slate-900/70 p-4 sm:grid-cols-2 lg:grid-cols-5">
+          <div className="grid gap-3 rounded-2xl border border-slate-200 bg-white p-4 shadow-xs sm:grid-cols-2 lg:grid-cols-5">
             <div>
-              <label className="mb-1 flex items-center gap-1 text-xs font-medium text-slate-400">
+              <label className="mb-1 flex items-center gap-1 text-xs font-semibold text-slate-600">
                 <Filter className="h-3 w-3" /> Exam
               </label>
               <select
                 value={examFilter}
                 onChange={(e) => setExamFilter(e.target.value)}
-                className="w-full rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white focus:border-indigo-500 focus:outline-none"
+                className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-blue-500 focus:bg-white focus:outline-none"
               >
                 <option value="all">All Exams</option>
                 {exams.map((ex) => (
@@ -506,13 +507,13 @@ export default function PyqLibraryClient({
             </div>
 
             <div>
-              <label className="mb-1 block text-xs font-medium text-slate-400">
+              <label className="mb-1 block text-xs font-semibold text-slate-600">
                 Year
               </label>
               <select
                 value={yearFilter}
                 onChange={(e) => setYearFilter(e.target.value)}
-                className="w-full rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white focus:border-indigo-500 focus:outline-none"
+                className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-blue-500 focus:bg-white focus:outline-none"
               >
                 <option value="all">All Years</option>
                 {filterOptions.years.map((y) => (
@@ -524,13 +525,13 @@ export default function PyqLibraryClient({
             </div>
 
             <div>
-              <label className="mb-1 block text-xs font-medium text-slate-400">
+              <label className="mb-1 block text-xs font-semibold text-slate-600">
                 Shift
               </label>
               <select
                 value={shiftFilter}
                 onChange={(e) => setShiftFilter(e.target.value)}
-                className="w-full rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white focus:border-indigo-500 focus:outline-none"
+                className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-blue-500 focus:bg-white focus:outline-none"
               >
                 <option value="all">All Shifts</option>
                 {filterOptions.shifts.map((s) => (
@@ -542,14 +543,14 @@ export default function PyqLibraryClient({
             </div>
 
             <div>
-              <label className="mb-1 block text-xs font-medium text-slate-400">
+              <label className="mb-1 block text-xs font-semibold text-slate-600">
                 Subject
               </label>
               <select
                 value={subjectFilter}
                 disabled={!isPdfTab}
                 onChange={(e) => setSubjectFilter(e.target.value)}
-                className="w-full rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white focus:border-indigo-500 focus:outline-none disabled:opacity-50"
+                className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-blue-500 focus:bg-white focus:outline-none disabled:opacity-50"
               >
                 <option value="all">All Subjects</option>
                 {filterOptions.subjects.map((subj) => (
@@ -561,14 +562,14 @@ export default function PyqLibraryClient({
             </div>
 
             <div>
-              <label className="mb-1 block text-xs font-medium text-slate-400">
+              <label className="mb-1 block text-xs font-semibold text-slate-600">
                 Chapter Name
               </label>
               <select
                 value={chapterFilter}
                 disabled={!isPdfTab}
                 onChange={(e) => setChapterFilter(e.target.value)}
-                className="w-full rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white focus:border-indigo-500 focus:outline-none disabled:opacity-50"
+                className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-blue-500 focus:bg-white focus:outline-none disabled:opacity-50"
               >
                 <option value="all">All Chapters</option>
                 {filterOptions.chapters.map((chap) => (
@@ -587,20 +588,20 @@ export default function PyqLibraryClient({
                 {filteredMaterials.map((item) => (
                   <div
                     key={item.id}
-                    className="flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/80 p-5"
+                    className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-xs"
                   >
                     <div>
                       <div className="flex items-center justify-between gap-2">
-                        <span className="text-xs font-medium text-indigo-300">
+                        <span className="text-xs font-semibold text-[#FF6B00]">
                           {item.examName || 'Study Material'}
                         </span>
                         <span
                           className={`rounded-md px-2 py-0.5 text-xs font-semibold ${
                             item.is_free
-                              ? 'bg-emerald-500/15 text-emerald-300'
+                              ? 'bg-emerald-50 text-emerald-700'
                               : item.unlocked
-                                ? 'bg-indigo-500/20 text-indigo-300'
-                                : 'bg-amber-500/15 text-amber-300'
+                                ? 'bg-blue-50 text-blue-700'
+                                : 'bg-orange-50 text-[#FF6B00]'
                           }`}
                         >
                           {item.is_free
@@ -610,10 +611,10 @@ export default function PyqLibraryClient({
                               : 'PREMIUM'}
                         </span>
                       </div>
-                      <h3 className="mt-2 font-semibold text-white">
+                      <h3 className="mt-2 font-bold text-[#0E1324]">
                         {item.title}
                       </h3>
-                      <p className="mt-1 text-xs text-slate-400">
+                      <p className="mt-1 text-xs text-slate-500">
                         {[
                           item.year,
                           item.shift,
@@ -628,7 +629,7 @@ export default function PyqLibraryClient({
                     {item.unlocked ? (
                       <Link
                         href={`/pyq/view/${item.id}`}
-                        className="mt-5 inline-flex items-center justify-center gap-2 rounded-xl bg-indigo-600 px-4 py-2 text-sm font-semibold text-white hover:bg-indigo-500"
+                        className="mt-5 inline-flex items-center justify-center gap-2 rounded-xl bg-[#0E1324] px-4 py-2 text-sm font-semibold text-white hover:bg-slate-800"
                       >
                         <ShieldCheck className="h-4 w-4" />
                         <span>View Protected PDF</span>
@@ -636,7 +637,7 @@ export default function PyqLibraryClient({
                     ) : (
                       <Link
                         href="/batches"
-                        className="mt-5 inline-flex items-center justify-center gap-2 rounded-xl border border-amber-500/40 bg-amber-500/10 px-4 py-2 text-sm font-semibold text-amber-200 hover:bg-amber-500/20"
+                        className="mt-5 inline-flex items-center justify-center gap-2 rounded-xl border border-orange-200 bg-orange-50 px-4 py-2 text-sm font-semibold text-[#FF6B00] hover:bg-orange-100"
                       >
                         <Lock className="h-4 w-4" />
                         <span>Unlock via Batch</span>
@@ -646,7 +647,7 @@ export default function PyqLibraryClient({
                 ))}
               </div>
             ) : (
-              <div className="rounded-2xl border border-dashed border-slate-800 p-8 text-center text-sm text-slate-400">
+              <div className="rounded-2xl border border-dashed border-slate-300 bg-white p-8 text-center text-sm text-slate-500">
                 No materials found in this category matching the selected
                 filters.
               </div>
@@ -656,20 +657,20 @@ export default function PyqLibraryClient({
               {filteredMocks.map((test) => (
                 <div
                   key={test.id}
-                  className="flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/80 p-5"
+                  className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-xs"
                 >
                   <div>
                     <div className="flex items-center justify-between gap-2">
-                      <span className="text-xs font-medium text-indigo-300">
+                      <span className="text-xs font-semibold text-[#FF6B00]">
                         {test.examName || 'PYQ Mock'}
                       </span>
                       <span
                         className={`rounded-md px-2 py-0.5 text-xs font-semibold ${
                           test.is_free
-                            ? 'bg-emerald-500/15 text-emerald-300'
+                            ? 'bg-emerald-50 text-emerald-700'
                             : test.unlocked
-                              ? 'bg-indigo-500/20 text-indigo-300'
-                              : 'bg-amber-500/15 text-amber-300'
+                              ? 'bg-blue-50 text-blue-700'
+                              : 'bg-orange-50 text-[#FF6B00]'
                         }`}
                       >
                         {test.is_free
@@ -679,15 +680,15 @@ export default function PyqLibraryClient({
                             : 'PREMIUM'}
                       </span>
                     </div>
-                    <h3 className="mt-2 font-semibold text-white">
+                    <h3 className="mt-2 font-bold text-[#0E1324]">
                       {test.title}
                     </h3>
-                    <p className="mt-1 text-xs text-slate-400">
+                    <p className="mt-1 text-xs text-slate-500">
                       {[test.year, test.shift].filter(Boolean).join(' • ')}
                     </p>
-                    <div className="mt-3 flex items-center gap-4 text-xs text-slate-400">
+                    <div className="mt-3 flex items-center gap-4 text-xs text-slate-500">
                       <span className="inline-flex items-center gap-1">
-                        <Clock className="h-3.5 w-3.5" />
+                        <Clock className="h-3.5 w-3.5 text-[#FF6B00]" />
                         {test.duration_minutes} min
                       </span>
                       <span>
@@ -699,7 +700,8 @@ export default function PyqLibraryClient({
                   {test.unlocked ? (
                     <Link
                       href={`/test/${test.id}`}
-                      className="mt-5 inline-flex items-center justify-center gap-2 rounded-xl bg-indigo-600 px-4 py-2 text-sm font-semibold text-white hover:bg-indigo-500"
+                      style={{ backgroundColor: 'var(--brand-accent, #FF6B00)' }}
+                      className="mt-5 inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold text-white hover:opacity-95"
                     >
                       <Play className="h-4 w-4" />
                       <span>Attempt PYQ Mock</span>
@@ -707,7 +709,7 @@ export default function PyqLibraryClient({
                   ) : (
                     <Link
                       href="/batches"
-                      className="mt-5 inline-flex items-center justify-center gap-2 rounded-xl border border-amber-500/40 bg-amber-500/10 px-4 py-2 text-sm font-semibold text-amber-200 hover:bg-amber-500/20"
+                      className="mt-5 inline-flex items-center justify-center gap-2 rounded-xl border border-orange-200 bg-orange-50 px-4 py-2 text-sm font-semibold text-[#FF6B00] hover:bg-orange-100"
                     >
                       <Lock className="h-4 w-4" />
                       <span>Unlock via Batch</span>
@@ -717,7 +719,7 @@ export default function PyqLibraryClient({
               ))}
             </div>
           ) : (
-            <div className="rounded-2xl border border-dashed border-slate-800 p-8 text-center text-sm text-slate-400">
+            <div className="rounded-2xl border border-dashed border-slate-300 bg-white p-8 text-center text-sm text-slate-500">
               No PYQ mocks match the selected filters.
             </div>
           )}

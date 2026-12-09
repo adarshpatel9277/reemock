@@ -91,7 +91,7 @@ export default function GoogleNameConfirmModal({
   }
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/70 p-4 backdrop-blur-xs">
+    <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/45 p-4 backdrop-blur-xs">
       <div className="w-full max-w-md rounded-3xl border border-slate-200 bg-white p-6 text-[#0E1324] shadow-2xl">
         <div className="flex items-start justify-between gap-3">
           <div className="inline-flex items-center gap-1.5 rounded-full bg-orange-50 px-3 py-1 text-xs font-semibold text-[#FF6B00]">

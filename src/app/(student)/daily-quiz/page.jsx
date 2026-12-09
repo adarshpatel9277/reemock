@@ -9,10 +9,18 @@ import {
 } from 'lucide-react';
 import { createClient, getCachedUser } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
+import { getSiteSettings } from '@/lib/siteSettings';
+import FeatureDisabledNotice from '@/components/FeatureDisabledNotice';
+import EmptyStateGraphic from '@/components/graphics/EmptyStateGraphic';
 
 export const dynamic = 'force-dynamic';
 
 export default async function DailyQuizPage() {
+  const settings = await getSiteSettings();
+  if (settings.feature_flags?.daily_quiz_enabled === false) {
+    return <FeatureDisabledNotice title="Daily Quiz" />;
+  }
+
   const [supabase, user] = await Promise.all([
     createClient(),
     getCachedUser(),
@@ -75,15 +83,15 @@ export default async function DailyQuizPage() {
 
   return (
     <div className="space-y-8">
-      <div className="rounded-2xl border border-amber-500/30 bg-gradient-to-r from-amber-950/30 via-slate-900 to-slate-900 p-6">
-        <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-500/15 px-3 py-1 text-xs font-semibold text-amber-300">
+      <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
+        <span className="inline-flex items-center gap-1.5 rounded-full bg-orange-50 px-3 py-1 text-xs font-semibold text-[#FF6B00]">
           <Sparkles className="h-3.5 w-3.5" />
           Daily Free Mini Quiz
         </span>
-        <h1 className="mt-3 text-2xl font-bold text-white sm:text-3xl">
+        <h1 className="mt-3 text-2xl font-extrabold text-[#0E1324] sm:text-3xl">
           Daily Practice Quizzes
         </h1>
-        <p className="mt-1 text-sm text-slate-300">
+        <p className="mt-1 text-sm text-slate-600">
           Keep your Practice Streak alive with short, high-yield bilingual
           quizzes every day.
         </p>
@@ -98,42 +106,42 @@ export default async function DailyQuizPage() {
             return (
               <div
                 key={quiz.id}
-                className="flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/80 p-5"
+                className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-xs"
               >
                 <div>
                   <div className="flex items-center justify-between gap-2">
-                    <span className="rounded-md bg-emerald-500/15 px-2.5 py-0.5 text-xs font-semibold text-emerald-300">
+                    <span className="rounded-md bg-emerald-50 px-2.5 py-0.5 text-xs font-semibold text-emerald-700">
                       FREE QUIZ
                     </span>
                     {completedAttempt && (
-                      <span className="inline-flex items-center gap-1 rounded-md bg-indigo-500/20 px-2.5 py-0.5 text-xs font-semibold text-indigo-300">
+                      <span className="inline-flex items-center gap-1 rounded-md bg-blue-50 px-2.5 py-0.5 text-xs font-semibold text-blue-700">
                         <CheckCircle2 className="h-3.5 w-3.5" /> Completed
                       </span>
                     )}
                   </div>
 
-                  <h2 className="mt-3 text-lg font-bold text-white">
+                  <h2 className="mt-3 text-lg font-bold text-[#0E1324]">
                     {quiz.title}
                   </h2>
                   {quiz.exams?.name && (
-                    <p className="mt-1 text-xs font-medium text-indigo-300">
+                    <p className="mt-1 text-xs font-semibold text-[#FF6B00]">
                       {quiz.exams.name}
                     </p>
                   )}
 
-                  <div className="mt-4 flex flex-wrap gap-4 text-xs text-slate-300">
+                  <div className="mt-4 flex flex-wrap gap-4 text-xs text-slate-600">
                     <span className="inline-flex items-center gap-1">
-                      <HelpCircle className="h-3.5 w-3.5 text-indigo-400" />
+                      <HelpCircle className="h-3.5 w-3.5 text-blue-600" />
                       {qCount} Qs
                     </span>
                     <span className="inline-flex items-center gap-1">
-                      <Clock className="h-3.5 w-3.5 text-cyan-400" />
+                      <Clock className="h-3.5 w-3.5 text-[#FF6B00]" />
                       {quiz.duration_minutes} min
                     </span>
                   </div>
 
                   {completedAttempt && (
-                    <p className="mt-3 text-xs text-emerald-300">
+                    <p className="mt-3 text-xs font-semibold text-emerald-700">
                       Last Score: {Number(completedAttempt.score).toFixed(2)} (
                       {Number(completedAttempt.accuracy).toFixed(1)}%)
                     </p>
@@ -144,14 +152,15 @@ export default async function DailyQuizPage() {
                   <div className="mt-5 flex gap-2">
                     <Link
                       href={`/test/${quiz.id}/result/${completedAttempt.id}`}
-                      className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-xl border border-slate-700 bg-slate-800 px-3 py-2 text-xs font-semibold text-white hover:border-indigo-500"
+                      className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-xs font-semibold text-[#0E1324] hover:border-slate-300"
                     >
                       <Award className="h-3.5 w-3.5" />
                       <span>Solutions</span>
                     </Link>
                     <Link
                       href={`/test/${quiz.id}`}
-                      className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-xl bg-indigo-600 px-3 py-2 text-xs font-semibold text-white hover:bg-indigo-500"
+                      style={{ backgroundColor: 'var(--brand-accent, #FF6B00)' }}
+                      className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-xl px-3 py-2 text-xs font-semibold text-white hover:opacity-95"
                     >
                       <Play className="h-3.5 w-3.5" />
                       <span>Re-Attempt</span>
@@ -160,7 +169,8 @@ export default async function DailyQuizPage() {
                 ) : (
                   <Link
                     href={`/test/${quiz.id}`}
-                    className="mt-5 inline-flex items-center justify-center gap-2 rounded-xl bg-indigo-600 px-4 py-2.5 text-sm font-semibold text-white hover:bg-indigo-500"
+                    style={{ backgroundColor: 'var(--brand-accent, #FF6B00)' }}
+                    className="mt-5 inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold text-white hover:opacity-95"
                   >
                     <Play className="h-4 w-4" />
                     <span>Attempt Today&apos;s Quiz</span>
@@ -171,9 +181,14 @@ export default async function DailyQuizPage() {
           })}
         </div>
       ) : (
-        <div className="rounded-2xl border border-dashed border-slate-800 bg-slate-900/50 p-10 text-center text-sm text-slate-400">
-          No Daily Free Quizzes published yet. Check back soon or explore Mock
-          Tests!
+        <div className="rounded-2xl border border-dashed border-slate-300 bg-white p-10 text-center">
+          <EmptyStateGraphic />
+          <p className="mt-3 text-sm font-semibold text-[#0E1324]">
+            No Daily Free Quizzes published yet.
+          </p>
+          <p className="mt-1 text-xs text-slate-500">
+            Check back soon or explore Mock Tests!
+          </p>
         </div>
       )}
     </div>

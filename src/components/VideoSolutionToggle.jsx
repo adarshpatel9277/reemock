@@ -15,14 +15,14 @@ export default function VideoSolutionToggle({ url }) {
       <button
         type="button"
         onClick={() => setOpen((prev) => !prev)}
-        className="inline-flex items-center gap-1.5 rounded-lg border border-rose-500/40 bg-rose-500/10 px-3 py-1.5 text-xs font-semibold text-rose-200 transition hover:bg-rose-500/20"
+        className="inline-flex items-center gap-1.5 rounded-lg border border-rose-200 bg-rose-50 px-3 py-1.5 text-xs font-semibold text-rose-700 transition hover:bg-rose-100"
       >
-        <PlayCircle className="h-4 w-4 text-rose-400" />
+        <PlayCircle className="h-4 w-4 text-rose-600" />
         <span>{open ? 'Hide Video Solution' : 'Watch Video Solution'}</span>
       </button>
 
       {open && (
-        <div className="aspect-video w-full max-w-2xl overflow-hidden rounded-xl border border-slate-800 bg-slate-950">
+        <div className="aspect-video w-full max-w-2xl overflow-hidden rounded-xl border border-slate-200 bg-slate-100">
           <iframe
             src={embedUrl}
             title="Question Video Solution"

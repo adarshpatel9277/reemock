@@ -3,9 +3,11 @@
 import { useState } from 'react';
 import {
   CheckCircle2,
+  Edit3,
   ExternalLink,
   FileUp,
   Trash2,
+  X,
 } from 'lucide-react';
 import { createClient } from '@/lib/supabase/client';
 
@@ -15,6 +17,7 @@ export default function AdminPyqClient({
   initialMaterials,
 }) {
   const [materials, setMaterials] = useState(initialMaterials);
+  const [editingId, setEditingId] = useState(null);
   const [examId, setExamId] = useState(exams[0]?.id ?? '');
   const [batchId, setBatchId] = useState('');
   const [title, setTitle] = useState('');
@@ -25,118 +28,185 @@ export default function AdminPyqClient({
   const [materialType, setMaterialType] = useState('pyq');
   const [isFree, setIsFree] = useState(true);
   const [pdfFile, setPdfFile] = useState(null);
+  const [existingPdfUrl, setExistingPdfUrl] = useState('');
   const [uploading, setUploading] = useState(false);
   const [statusMsg, setStatusMsg] = useState('');
   const [errorMsg, setErrorMsg] = useState('');
 
-  async function handleUpload(e) {
+  function resetForm() {
+    setEditingId(null);
+    setExamId(exams[0]?.id ?? '');
+    setBatchId('');
+    setTitle('');
+    setYear(new Date().getFullYear());
+    setShift('');
+    setSubject('');
+    setChapterName('');
+    setMaterialType('pyq');
+    setIsFree(true);
+    setPdfFile(null);
+    setExistingPdfUrl('');
+  }
+
+  function startEdit(m) {
+    setEditingId(m.id);
+    setExamId(m.exam_id || '');
+    setBatchId(m.batch_id || '');
+    setTitle(m.title || '');
+    setYear(m.year || new Date().getFullYear());
+    setShift(m.shift || '');
+    setSubject(m.subject || '');
+    setChapterName(m.chapter_name || '');
+    setMaterialType(m.material_type || 'pyq');
+    setIsFree(Boolean(m.is_free));
+    setPdfFile(null);
+    setExistingPdfUrl(m.pdf_url || '');
+    setStatusMsg('');
+    setErrorMsg('');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  async function handleSave(e) {
     e.preventDefault();
     setStatusMsg('');
     setErrorMsg('');
 
-    if (!pdfFile) {
+    if (!editingId && !pdfFile) {
       setErrorMsg('Please choose a PDF file to upload.');
       return;
     }
 
     setUploading(true);
     try {
-      const supabase = createClient();
-      const safeName = pdfFile.name.replace(/[^a-zA-Z0-9._-]/g, '_');
-      const filePath = `${examId || 'general'}/${Date.now()}_${safeName}`;
+      let pdfUrl = existingPdfUrl;
 
-      const { error: uploadError } = await supabase.storage
-        .from('pyq-pdfs')
-        .upload(filePath, pdfFile, {
-          contentType: 'application/pdf',
-          upsert: false,
-        });
+      if (pdfFile) {
+        const supabase = createClient();
+        const safeName = pdfFile.name.replace(/[^a-zA-Z0-9._-]/g, '_');
+        const filePath = `${examId || 'general'}/${Date.now()}_${safeName}`;
 
-      if (uploadError) {
-        setErrorMsg(`Storage upload failed: ${uploadError.message}`);
+        const { error: uploadError } = await supabase.storage
+          .from('pyq-pdfs')
+          .upload(filePath, pdfFile, {
+            contentType: 'application/pdf',
+            upsert: false,
+          });
+
+        if (uploadError) {
+          setErrorMsg(`Storage upload failed: ${uploadError.message}`);
+          return;
+        }
+
+        const {
+          data: { publicUrl },
+        } = supabase.storage.from('pyq-pdfs').getPublicUrl(filePath);
+        pdfUrl = publicUrl;
+      }
+
+      const payload = {
+        exam_id: examId || null,
+        batch_id: batchId || null,
+        title: title.trim(),
+        year: Number(year) || null,
+        shift: shift.trim() || null,
+        subject: subject.trim() || null,
+        chapter_name: chapterName.trim() || null,
+        material_type: materialType,
+        pdf_url: pdfUrl,
+        is_free: isFree,
+      };
+
+      const res = await fetch('/api/admin/pyqs', {
+        method: editingId ? 'PATCH' : 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          ...(editingId ? { id: editingId } : {}),
+          payload,
+        }),
+      });
+      const data = await res.json();
+      if (!res.ok || !data?.material) {
+        setErrorMsg(data?.error || 'Failed to save material.');
         return;
       }
 
-      const {
-        data: { publicUrl },
-      } = supabase.storage.from('pyq-pdfs').getPublicUrl(filePath);
-
-      const { data: inserted, error: insertError } = await supabase
-        .from('pyq_materials')
-        .insert({
-          exam_id: examId,
-          batch_id: batchId || null,
-          title: title.trim(),
-          year: Number(year) || null,
-          shift: shift.trim() || null,
-          subject: subject.trim() || null,
-          chapter_name: chapterName.trim() || null,
-          material_type: materialType,
-          pdf_url: publicUrl,
-          is_free: isFree,
-        })
-        .select('*, exams(name)')
-        .single();
-
-      if (insertError) {
-        setErrorMsg(insertError.message);
-        return;
+      if (editingId) {
+        setMaterials((prev) =>
+          prev.map((m) => (m.id === editingId ? data.material : m))
+        );
+        setStatusMsg(`Updated "${data.material.title}".`);
+      } else {
+        setMaterials((prev) => [data.material, ...prev]);
+        setStatusMsg(`Uploaded "${data.material.title}" to pyq-pdfs bucket.`);
       }
-
-      setMaterials((prev) => [inserted, ...prev]);
-      setTitle('');
-      setShift('');
-      setSubject('');
-      setChapterName('');
-      setPdfFile(null);
-      setStatusMsg(`Uploaded "${inserted.title}" to pyq-pdfs bucket.`);
+      resetForm();
     } finally {
       setUploading(false);
     }
   }
 
-  async function handleDelete(id) {
-    const supabase = createClient();
-    const { error } = await supabase.from('pyq_materials').delete().eq('id', id);
-    if (!error) {
-      setMaterials((prev) => prev.filter((m) => m.id !== id));
+  async function handleDelete(m) {
+    if (!window.confirm(`Delete "${m.title}"?`)) return;
+    const res = await fetch(
+      `/api/admin/pyqs?id=${encodeURIComponent(m.id)}`,
+      { method: 'DELETE' }
+    );
+    if (res.ok) {
+      setMaterials((prev) => prev.filter((item) => item.id !== m.id));
+      if (editingId === m.id) resetForm();
+      setStatusMsg(`Deleted "${m.title}".`);
     }
   }
 
   return (
     <div className="space-y-8">
       <div>
-        <h1 className="text-2xl font-bold text-white">
-          PYQ PDF Uploader (`pyq-pdfs`)
+        <h1 className="text-2xl font-extrabold text-[#0E1324]">
+          PYQs, Formula Sheets &amp; Revision Notes
         </h1>
-        <p className="mt-1 text-sm text-slate-400">
-          Upload Previous Year Question PDFs to Supabase Storage and save
-          searchable metadata.
+        <p className="mt-1 text-sm text-slate-600">
+          Upload PDFs directly to Supabase Storage (`pyq-pdfs`), or edit and
+          remove existing study materials.
         </p>
       </div>
 
       {statusMsg && (
-        <div className="flex items-center gap-2 rounded-xl border border-emerald-500/40 bg-emerald-500/10 px-4 py-3 text-sm text-emerald-200">
-          <CheckCircle2 className="h-4 w-4 shrink-0" />
+        <div className="flex items-center gap-2 rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm font-medium text-emerald-800">
+          <CheckCircle2 className="h-4 w-4 shrink-0 text-emerald-600" />
           <span>{statusMsg}</span>
         </div>
       )}
       {errorMsg && (
-        <div className="rounded-xl border border-rose-500/40 bg-rose-500/10 px-4 py-3 text-sm text-rose-200">
+        <div className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm font-medium text-rose-700">
           {errorMsg}
         </div>
       )}
 
       <form
-        onSubmit={handleUpload}
-        className="space-y-4 rounded-2xl border border-slate-800 bg-slate-900/80 p-6"
+        onSubmit={handleSave}
+        className="space-y-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm"
       >
+        <div className="flex items-center justify-between">
+          <h2 className="text-base font-bold text-[#0E1324]">
+            {editingId ? 'Edit Study Material' : 'Upload New Study PDF'}
+          </h2>
+          {editingId && (
+            <button
+              type="button"
+              onClick={resetForm}
+              className="inline-flex items-center gap-1 text-xs font-semibold text-slate-500 hover:text-[#0E1324]"
+            >
+              <X className="h-3.5 w-3.5" /> Cancel Edit
+            </button>
+          )}
+        </div>
+
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           <select
             required
             value={examId}
             onChange={(e) => setExamId(e.target.value)}
-            className="rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white"
+            className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
           >
             <option value="">Select Exam</option>
             {exams.map((ex) => (
@@ -149,7 +219,7 @@ export default function AdminPyqClient({
           <select
             value={batchId}
             onChange={(e) => setBatchId(e.target.value)}
-            className="rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white"
+            className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
           >
             <option value="">No specific batch (Free / Pass)</option>
             {batches.map((b) => (
@@ -165,7 +235,7 @@ export default function AdminPyqClient({
             value={title}
             onChange={(e) => setTitle(e.target.value)}
             placeholder="Title (e.g. SSC CGL 2024 Tier-1 Paper)"
-            className="rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white"
+            className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
           />
 
           <input
@@ -173,7 +243,7 @@ export default function AdminPyqClient({
             value={year}
             onChange={(e) => setYear(e.target.value)}
             placeholder="Year"
-            className="rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white"
+            className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
           />
 
           <input
@@ -181,7 +251,7 @@ export default function AdminPyqClient({
             value={shift}
             onChange={(e) => setShift(e.target.value)}
             placeholder="Shift (e.g. Shift 1)"
-            className="rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white"
+            className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
           />
 
           <input
@@ -189,13 +259,13 @@ export default function AdminPyqClient({
             value={subject}
             onChange={(e) => setSubject(e.target.value)}
             placeholder="Subject (e.g. Combined / Maths)"
-            className="rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white"
+            className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
           />
 
           <select
             value={materialType}
             onChange={(e) => setMaterialType(e.target.value)}
-            className="rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white"
+            className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
           >
             <option value="pyq">PYQ PDF</option>
             <option value="formula_sheet">Formula Sheet</option>
@@ -207,7 +277,7 @@ export default function AdminPyqClient({
             value={chapterName}
             onChange={(e) => setChapterName(e.target.value)}
             placeholder="Chapter Name (optional)"
-            className="rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white"
+            className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
           />
         </div>
 
@@ -215,17 +285,17 @@ export default function AdminPyqClient({
           <input
             type="file"
             accept="application/pdf,.pdf"
-            required
+            required={!editingId}
             onChange={(e) => setPdfFile(e.target.files?.[0] ?? null)}
-            className="text-sm text-slate-300 file:mr-3 file:rounded-lg file:border-0 file:bg-slate-800 file:px-3 file:py-2 file:text-xs file:font-semibold file:text-white hover:file:bg-slate-700"
+            className="text-sm text-slate-600 file:mr-3 file:rounded-lg file:border file:border-slate-200 file:bg-[#F8FAFC] file:px-3 file:py-2 file:text-xs file:font-semibold file:text-[#0E1324] hover:file:bg-slate-100"
           />
 
-          <label className="flex items-center gap-2 text-sm text-slate-300">
+          <label className="flex items-center gap-2 text-xs font-semibold text-slate-600">
             <input
               type="checkbox"
               checked={isFree}
               onChange={(e) => setIsFree(e.target.checked)}
-              className="h-4 w-4 accent-indigo-600"
+              className="h-4 w-4 accent-[#FF6B00]"
             />
             Free PDF
           </label>
@@ -234,20 +304,26 @@ export default function AdminPyqClient({
         <button
           type="submit"
           disabled={uploading}
-          className="inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-indigo-500 disabled:opacity-50"
+          className="inline-flex items-center gap-2 rounded-xl bg-[#FF6B00] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#EA580C] disabled:opacity-50"
         >
           <FileUp className="h-4 w-4" />
-          <span>{uploading ? 'Uploading PDF...' : 'Upload & Save PYQ'}</span>
+          <span>
+            {uploading
+              ? 'Saving PDF...'
+              : editingId
+                ? 'Update Material'
+                : 'Upload & Save Material'}
+          </span>
         </button>
       </form>
 
-      <div className="overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/70">
-        <div className="border-b border-slate-800 px-5 py-3">
-          <h2 className="text-sm font-bold text-white">
-            Uploaded PYQ Materials ({materials.length})
+      <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
+        <div className="border-b border-slate-200 px-5 py-3">
+          <h2 className="text-sm font-bold text-[#0E1324]">
+            Uploaded Materials ({materials.length})
           </h2>
         </div>
-        <div className="divide-y divide-slate-800">
+        <div className="divide-y divide-slate-100">
           {materials.map((m) => (
             <div
               key={m.id}
@@ -255,12 +331,12 @@ export default function AdminPyqClient({
             >
               <div>
                 <div className="flex flex-wrap items-center gap-2">
-                  <p className="font-semibold text-white">{m.title}</p>
-                  <span className="rounded bg-indigo-500/15 px-2 py-0.5 text-[10px] font-semibold uppercase text-indigo-300">
+                  <p className="font-semibold text-[#0E1324]">{m.title}</p>
+                  <span className="rounded bg-[#FFF3EB] px-2 py-0.5 text-[10px] font-bold uppercase text-[#FF6B00]">
                     {(m.material_type || 'pyq').replace('_', ' ')}
                   </span>
                 </div>
-                <p className="text-xs text-slate-400">
+                <p className="text-xs text-slate-500">
                   {[m.exams?.name, m.year, m.shift, m.subject, m.chapter_name]
                     .filter(Boolean)
                     .join(' • ')}{' '}
@@ -272,16 +348,23 @@ export default function AdminPyqClient({
                   href={m.pdf_url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1 rounded-lg border border-slate-700 px-2.5 py-1 text-xs text-slate-200 hover:border-indigo-500"
+                  className="inline-flex items-center gap-1 rounded-lg border border-slate-200 px-2.5 py-1 text-xs font-semibold text-[#0E1324] hover:border-[#FF6B00]"
                 >
                   <ExternalLink className="h-3.5 w-3.5" /> View
                 </a>
                 <button
                   type="button"
-                  onClick={() => handleDelete(m.id)}
-                  className="rounded-lg border border-slate-700 p-1.5 text-slate-400 hover:border-rose-500/50 hover:text-rose-300"
+                  onClick={() => startEdit(m)}
+                  className="inline-flex items-center gap-1 rounded-lg border border-slate-200 px-2.5 py-1 text-xs font-semibold text-[#0E1324] hover:border-[#FF6B00]"
                 >
-                  <Trash2 className="h-3.5 w-3.5" />
+                  <Edit3 className="h-3.5 w-3.5" /> Edit
+                </button>
+                <button
+                  type="button"
+                  onClick={() => handleDelete(m)}
+                  className="inline-flex items-center gap-1 rounded-lg border border-rose-200 bg-rose-50 px-2.5 py-1 text-xs font-semibold text-rose-700 hover:bg-rose-100"
+                >
+                  <Trash2 className="h-3.5 w-3.5" /> Delete
                 </button>
               </div>
             </div>

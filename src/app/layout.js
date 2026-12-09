@@ -1,6 +1,11 @@
+import Link from 'next/link';
 import { Inter, Noto_Sans_Devanagari, Geist_Mono } from 'next/font/google';
+import { Megaphone } from 'lucide-react';
 import TopProgressBar from '@/components/TopProgressBar';
 import PwaInstallPrompt from '@/components/PwaInstallPrompt';
+import SiteSettingsProvider from '@/components/SiteSettingsContext';
+import { getSiteSettings } from '@/lib/siteSettings';
+import { getCachedUserProfile } from '@/lib/supabase/server';
 import './globals.css';
 
 const inter = Inter({
@@ -21,26 +26,69 @@ const geistMono = Geist_Mono({
   subsets: ['latin'],
 });
 
-export const metadata = {
-  title: 'ReeMock — Zero Noise. Pure Practice.',
-  description:
-    'Bilingual (English + Hindi) Indian competitive exam mock tests, real CBT exam interface, PYQ library, and detailed accuracy analysis.',
-  manifest: '/manifest.json',
-};
+export async function generateMetadata() {
+  const settings = await getSiteSettings();
+  return {
+    title: `${settings.site_name} — ${settings.tagline}`,
+    description:
+      'Bilingual (English + Hindi) Indian competitive exam mock tests, real CBT exam interface, PYQ library, and detailed accuracy analysis.',
+    manifest: '/manifest.json',
+  };
+}
 
-export const viewport = {
-  themeColor: '#F36B21',
-};
+export async function generateViewport() {
+  const settings = await getSiteSettings();
+  return {
+    themeColor: settings.brand_accent || '#FF6B00',
+  };
+}
 
-export default function RootLayout({ children }) {
+export default async function RootLayout({ children }) {
+  const [settings, { role }] = await Promise.all([
+    getSiteSettings(),
+    getCachedUserProfile(),
+  ]);
+
+  const themeVars = {
+    '--brand-primary': settings.brand_primary,
+    '--brand-accent': settings.brand_accent,
+    '--brand-tint': settings.brand_tint,
+  };
+
   return (
     <html
       lang="en"
+      style={themeVars}
       className={`${inter.variable} ${devanagari.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full bg-white font-sans text-[#101827] antialiased">
+      <body className="min-h-full bg-white font-sans text-[#0E1324] antialiased">
         <TopProgressBar />
-        {children}
+        {settings.announcement_enabled && settings.announcement_text && (
+          <div
+            style={{ backgroundColor: settings.brand_primary }}
+            className="no-print px-4 py-2 text-center text-xs font-medium text-white"
+          >
+            <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-center gap-2">
+              <Megaphone
+                style={{ color: settings.brand_accent }}
+                className="h-3.5 w-3.5 shrink-0"
+              />
+              <span>{settings.announcement_text}</span>
+              {settings.announcement_link && (
+                <Link
+                  href={settings.announcement_link}
+                  style={{ color: settings.brand_accent }}
+                  className="font-bold underline underline-offset-2 hover:opacity-90"
+                >
+                  Check Now →
+                </Link>
+              )}
+            </div>
+          </div>
+        )}
+        <SiteSettingsProvider settings={settings} isAdmin={role === 'admin'}>
+          {children}
+        </SiteSettingsProvider>
         <PwaInstallPrompt />
       </body>
     </html>

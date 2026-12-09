@@ -1,23 +1,27 @@
 'use client';
 
 import { useState } from 'react';
-import { CheckCircle2, Edit3, Plus, Sparkles, Tag } from 'lucide-react';
+import Link from 'next/link';
+import {
+  CheckCircle2,
+  Edit3,
+  Plus,
+  Sparkles,
+  Tag,
+  Trash2,
+  X,
+} from 'lucide-react';
 
 function toSlug(text) {
-  return text
+  return String(text || '')
     .toLowerCase()
     .trim()
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-+|-+$/g, '');
 }
 
-export default function AdminBatchesClient({
-  exams,
-  initialBatches,
-  initialCoupons = [],
-}) {
+export default function AdminBatchesClient({ exams, initialBatches }) {
   const [batches, setBatches] = useState(initialBatches);
-  const [coupons, setCoupons] = useState(initialCoupons);
   const [editingId, setEditingId] = useState(null);
   const [planType, setPlanType] = useState('batch');
   const [examId, setExamId] = useState(exams[0]?.id ?? '');
@@ -28,16 +32,9 @@ export default function AdminBatchesClient({
   const [validityDays, setValidityDays] = useState(180);
   const [isPublished, setIsPublished] = useState(true);
   const [saving, setSaving] = useState(false);
+  const [busyId, setBusyId] = useState('');
   const [statusMsg, setStatusMsg] = useState('');
   const [errorMsg, setErrorMsg] = useState('');
-
-  // Coupon form state
-  const [couponCode, setCouponCode] = useState('');
-  const [discountType, setDiscountType] = useState('percent');
-  const [discountValue, setDiscountValue] = useState(20);
-  const [maxUses, setMaxUses] = useState(100);
-  const [expiresAt, setExpiresAt] = useState('');
-  const [savingCoupon, setSavingCoupon] = useState(false);
 
   function resetForm() {
     setEditingId(null);
@@ -63,6 +60,7 @@ export default function AdminBatchesClient({
     setIsPublished(Boolean(batch.is_published));
     setStatusMsg('');
     setErrorMsg('');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 
   async function handleSave(e) {
@@ -100,9 +98,7 @@ export default function AdminBatchesClient({
 
       const data = result.batch;
       if (editingId) {
-        setBatches((prev) =>
-          prev.map((b) => (b.id === editingId ? data : b))
-        );
+        setBatches((prev) => prev.map((b) => (b.id === editingId ? data : b)));
         setStatusMsg(`Updated "${data.title}".`);
       } else {
         setBatches((prev) => [data, ...prev]);
@@ -115,122 +111,99 @@ export default function AdminBatchesClient({
   }
 
   async function togglePublish(batch) {
-    const res = await fetch('/api/admin/batches', {
-      method: 'PATCH',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        kind: 'batch',
-        id: batch.id,
-        payload: { is_published: !batch.is_published },
-      }),
-    });
-
-    if (res.ok) {
-      setBatches((prev) =>
-        prev.map((b) =>
-          b.id === batch.id ? { ...b, is_published: !b.is_published } : b
-        )
-      );
-    }
-  }
-
-  async function handleCreateCoupon(e) {
-    e.preventDefault();
-    setSavingCoupon(true);
-    setStatusMsg('');
-    setErrorMsg('');
-
+    setBusyId(batch.id);
     try {
       const res = await fetch('/api/admin/batches', {
-        method: 'POST',
+        method: 'PATCH',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          kind: 'coupon',
-          payload: {
-            code: couponCode.trim().toUpperCase(),
-            discount_type: discountType,
-            discount_value: Number(discountValue),
-            max_uses: maxUses ? Number(maxUses) : null,
-            used_count: 0,
-            expires_at: expiresAt ? new Date(expiresAt).toISOString() : null,
-            is_active: true,
-          },
+          kind: 'batch',
+          id: batch.id,
+          payload: { is_published: !batch.is_published },
         }),
       });
-      const result = await res.json();
-      if (!res.ok || !result?.coupon) {
-        setErrorMsg(result?.error || 'Failed to create coupon.');
-        return;
-      }
 
-      setCoupons((prev) => [result.coupon, ...prev]);
-      setCouponCode('');
-      setExpiresAt('');
-      setStatusMsg(`Created coupon code "${result.coupon.code}".`);
+      if (res.ok) {
+        setBatches((prev) =>
+          prev.map((b) =>
+            b.id === batch.id ? { ...b, is_published: !b.is_published } : b
+          )
+        );
+      }
     } finally {
-      setSavingCoupon(false);
+      setBusyId('');
     }
   }
 
-  async function toggleCouponActive(coupon) {
-    const res = await fetch('/api/admin/batches', {
-      method: 'PATCH',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        kind: 'coupon',
-        id: coupon.id,
-        payload: { is_active: !coupon.is_active },
-      }),
-    });
-
-    if (res.ok) {
-      setCoupons((prev) =>
-        prev.map((c) =>
-          c.id === coupon.id ? { ...c, is_active: !c.is_active } : c
-        )
+  async function handleDelete(batch) {
+    if (!window.confirm(`Delete batch "${batch.title}"?`)) return;
+    setBusyId(batch.id);
+    try {
+      const res = await fetch(
+        `/api/admin/batches?kind=batch&id=${encodeURIComponent(batch.id)}`,
+        { method: 'DELETE' }
       );
+      const data = await res.json();
+      if (!res.ok) {
+        setErrorMsg(data?.error || 'Could not delete batch.');
+        return;
+      }
+      setBatches((prev) => prev.filter((b) => b.id !== batch.id));
+      if (editingId === batch.id) resetForm();
+      setStatusMsg(`Deleted "${batch.title}".`);
+    } finally {
+      setBusyId('');
     }
   }
 
   return (
     <div className="space-y-8">
-      <div>
-        <h1 className="text-2xl font-bold text-white">
-          Paid Batches &amp; All-Access Passes
-        </h1>
-        <p className="mt-1 text-sm text-slate-400">
-          Create, edit, and publish individual exam batches (`batch`) or
-          platform-wide passes (`all_access_pass`).
-        </p>
+      <div className="flex flex-wrap items-center justify-between gap-4">
+        <div>
+          <h1 className="text-2xl font-extrabold text-[#0E1324]">
+            Paid Batches &amp; All-Access Passes
+          </h1>
+          <p className="mt-1 text-sm text-slate-600">
+            Create, edit, publish, or remove exam batches and All-Access Passes.
+          </p>
+        </div>
+
+        <Link
+          href="/admin/coupons"
+          className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-4 py-2 text-xs font-semibold text-[#0E1324] shadow-sm hover:border-[#FF6B00] hover:text-[#FF6B00]"
+        >
+          <Tag className="h-4 w-4 text-[#FF6B00]" />
+          <span>Manage Discount Coupons</span>
+        </Link>
       </div>
 
       {statusMsg && (
-        <div className="flex items-center gap-2 rounded-xl border border-emerald-500/40 bg-emerald-500/10 px-4 py-3 text-sm text-emerald-200">
-          <CheckCircle2 className="h-4 w-4 shrink-0" />
+        <div className="flex items-center gap-2 rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm font-medium text-emerald-800">
+          <CheckCircle2 className="h-4 w-4 shrink-0 text-emerald-600" />
           <span>{statusMsg}</span>
         </div>
       )}
       {errorMsg && (
-        <div className="rounded-xl border border-rose-500/40 bg-rose-500/10 px-4 py-3 text-sm text-rose-200">
+        <div className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm font-medium text-rose-700">
           {errorMsg}
         </div>
       )}
 
       <form
         onSubmit={handleSave}
-        className="space-y-4 rounded-2xl border border-slate-800 bg-slate-900/80 p-6"
+        className="space-y-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm"
       >
         <div className="flex items-center justify-between">
-          <h2 className="text-base font-bold text-white">
+          <h2 className="text-base font-bold text-[#0E1324]">
             {editingId ? 'Edit Plan' : 'Create New Batch / Pass'}
           </h2>
           {editingId && (
             <button
               type="button"
               onClick={resetForm}
-              className="text-xs font-medium text-slate-400 hover:text-white"
+              className="inline-flex items-center gap-1 text-xs font-semibold text-slate-500 hover:text-[#0E1324]"
             >
-              Cancel Edit
+              <X className="h-3.5 w-3.5" /> Cancel Edit
             </button>
           )}
         </div>
@@ -239,7 +212,7 @@ export default function AdminBatchesClient({
           <select
             value={planType}
             onChange={(e) => setPlanType(e.target.value)}
-            className="rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white"
+            className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
           >
             <option value="batch">Individual Paid Batch (batch)</option>
             <option value="all_access_pass">
@@ -252,7 +225,7 @@ export default function AdminBatchesClient({
               required
               value={examId}
               onChange={(e) => setExamId(e.target.value)}
-              className="rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white"
+              className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
             >
               <option value="">Select Exam</option>
               {exams.map((ex) => (
@@ -269,7 +242,7 @@ export default function AdminBatchesClient({
             value={title}
             onChange={(e) => setTitle(e.target.value)}
             placeholder="Plan Title"
-            className="rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white"
+            className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
           />
 
           <input
@@ -277,7 +250,7 @@ export default function AdminBatchesClient({
             value={slug}
             onChange={(e) => setSlug(e.target.value)}
             placeholder="slug (optional)"
-            className="rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white"
+            className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
           />
 
           <input
@@ -287,7 +260,7 @@ export default function AdminBatchesClient({
             value={priceInr}
             onChange={(e) => setPriceInr(e.target.value)}
             placeholder="Price (INR ₹)"
-            className="rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white"
+            className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
           />
 
           <input
@@ -297,7 +270,7 @@ export default function AdminBatchesClient({
             value={validityDays}
             onChange={(e) => setValidityDays(e.target.value)}
             placeholder="Validity (Days)"
-            className="rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white"
+            className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
           />
         </div>
 
@@ -306,16 +279,16 @@ export default function AdminBatchesClient({
           value={description}
           onChange={(e) => setDescription(e.target.value)}
           placeholder="Description"
-          className="w-full rounded-xl border border-slate-700 bg-slate-950 p-3 text-sm text-white"
+          className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] p-3 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
         />
 
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <label className="flex items-center gap-2 text-sm text-slate-300">
+          <label className="flex items-center gap-2 text-xs font-semibold text-slate-600">
             <input
               type="checkbox"
               checked={isPublished}
               onChange={(e) => setIsPublished(e.target.checked)}
-              className="h-4 w-4 accent-indigo-600"
+              className="h-4 w-4 accent-[#FF6B00]"
             />
             Published on Storefront
           </label>
@@ -323,7 +296,7 @@ export default function AdminBatchesClient({
           <button
             type="submit"
             disabled={saving}
-            className="inline-flex items-center gap-1.5 rounded-xl bg-indigo-600 px-5 py-2 text-sm font-semibold text-white hover:bg-indigo-500 disabled:opacity-50"
+            className="inline-flex items-center gap-1.5 rounded-xl bg-[#FF6B00] px-5 py-2 text-sm font-semibold text-white hover:bg-[#EA580C] disabled:opacity-50"
           >
             <Plus className="h-4 w-4" />
             <span>
@@ -343,167 +316,66 @@ export default function AdminBatchesClient({
           return (
             <div
               key={b.id}
-              className={`flex flex-col justify-between rounded-2xl border p-5 ${
+              className={`flex flex-col justify-between rounded-2xl border p-5 shadow-sm ${
                 isPass
-                  ? 'border-indigo-500/50 bg-indigo-950/20'
-                  : 'border-slate-800 bg-slate-900/80'
+                  ? 'border-orange-200 bg-[#FFFDFB]'
+                  : 'border-slate-200 bg-white'
               }`}
             >
               <div>
                 <div className="flex items-center justify-between gap-2">
-                  <span className="inline-flex items-center gap-1 rounded bg-slate-800 px-2 py-0.5 text-xs font-medium text-indigo-300">
-                    {isPass && <Sparkles className="h-3 w-3 text-amber-400" />}
+                  <span className="inline-flex items-center gap-1 rounded-full bg-[#F3F8FF] px-2.5 py-0.5 text-xs font-semibold text-[#0E1324]">
+                    {isPass && <Sparkles className="h-3 w-3 text-[#FF6B00]" />}
                     {isPass
                       ? 'All-Access Pass'
                       : b.exams?.name ?? 'Exam Batch'}
                   </span>
                   <button
                     type="button"
+                    disabled={busyId === b.id}
                     onClick={() => togglePublish(b)}
-                    className={`rounded px-2 py-0.5 text-xs font-semibold ${
+                    className={`rounded-full px-2.5 py-0.5 text-[11px] font-bold ${
                       b.is_published
-                        ? 'bg-emerald-500/15 text-emerald-300'
-                        : 'bg-slate-800 text-slate-400'
+                        ? 'bg-emerald-50 text-emerald-700'
+                        : 'bg-slate-100 text-slate-500'
                     }`}
                   >
                     {b.is_published ? 'Published' : 'Draft'}
                   </button>
                 </div>
-                <h3 className="mt-3 text-lg font-bold text-white">{b.title}</h3>
-                <p className="mt-1 text-xs text-slate-400">{b.description}</p>
-                <p className="mt-3 text-xl font-extrabold text-white">
+                <h3 className="mt-3 text-lg font-bold text-[#0E1324]">
+                  {b.title}
+                </h3>
+                <p className="mt-1 text-xs text-slate-600">{b.description}</p>
+                <p className="mt-3 text-xl font-extrabold text-[#0E1324]">
                   ₹{b.price_inr}{' '}
-                  <span className="text-xs font-normal text-slate-400">
+                  <span className="text-xs font-normal text-slate-500">
                     / {b.validity_days} days
                   </span>
                 </p>
               </div>
 
-              <button
-                type="button"
-                onClick={() => startEdit(b)}
-                className="mt-4 inline-flex items-center justify-center gap-1.5 rounded-xl border border-slate-700 px-3 py-2 text-xs font-semibold text-slate-200 hover:border-indigo-500"
-              >
-                <Edit3 className="h-3.5 w-3.5" /> Edit Plan
-              </button>
+              <div className="mt-4 flex items-center gap-2">
+                <button
+                  type="button"
+                  onClick={() => startEdit(b)}
+                  className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-xl border border-slate-200 px-3 py-2 text-xs font-semibold text-[#0E1324] hover:border-[#FF6B00]"
+                >
+                  <Edit3 className="h-3.5 w-3.5" /> Edit
+                </button>
+                <button
+                  type="button"
+                  disabled={busyId === b.id}
+                  onClick={() => handleDelete(b)}
+                  className="inline-flex items-center justify-center gap-1 rounded-xl border border-rose-200 bg-rose-50 px-3 py-2 text-xs font-semibold text-rose-700 hover:bg-rose-100"
+                >
+                  <Trash2 className="h-3.5 w-3.5" />
+                </button>
+              </div>
             </div>
           );
         })}
       </div>
-
-      {/* Coupon Codes Section */}
-      <section className="space-y-4 border-t border-slate-800 pt-8">
-        <div>
-          <h2 className="flex items-center gap-2 text-xl font-bold text-white">
-            <Tag className="h-5 w-5 text-indigo-400" />
-            <span>Coupon Codes</span>
-          </h2>
-          <p className="mt-1 text-xs text-slate-400">
-            Create percentage or flat INR promo codes and manage active status.
-          </p>
-        </div>
-
-        <form
-          onSubmit={handleCreateCoupon}
-          className="grid gap-3 rounded-2xl border border-slate-800 bg-slate-900/80 p-5 sm:grid-cols-2 lg:grid-cols-6"
-        >
-          <input
-            type="text"
-            required
-            value={couponCode}
-            onChange={(e) => setCouponCode(e.target.value.toUpperCase())}
-            placeholder="CODE (e.g. LAUNCH50)"
-            className="rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm uppercase text-white"
-          />
-
-          <select
-            value={discountType}
-            onChange={(e) => setDiscountType(e.target.value)}
-            className="rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white"
-          >
-            <option value="percent">Percent (%)</option>
-            <option value="flat">Flat (₹)</option>
-          </select>
-
-          <input
-            type="number"
-            required
-            min={1}
-            value={discountValue}
-            onChange={(e) => setDiscountValue(e.target.value)}
-            placeholder="Value"
-            className="rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white"
-          />
-
-          <input
-            type="number"
-            min={1}
-            value={maxUses}
-            onChange={(e) => setMaxUses(e.target.value)}
-            placeholder="Max Uses"
-            className="rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white"
-          />
-
-          <input
-            type="datetime-local"
-            value={expiresAt}
-            onChange={(e) => setExpiresAt(e.target.value)}
-            className="rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white"
-          />
-
-          <button
-            type="submit"
-            disabled={savingCoupon}
-            className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-indigo-600 px-4 py-2 text-sm font-semibold text-white hover:bg-indigo-500 disabled:opacity-50"
-          >
-            <Plus className="h-4 w-4" />
-            <span>{savingCoupon ? 'Adding...' : 'Add Coupon'}</span>
-          </button>
-        </form>
-
-        <div className="overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/70">
-          {coupons.length > 0 ? (
-            <div className="divide-y divide-slate-800">
-              {coupons.map((c) => (
-                <div
-                  key={c.id}
-                  className="flex flex-wrap items-center justify-between gap-3 px-5 py-3 text-sm"
-                >
-                  <div>
-                    <p className="font-mono font-bold text-white">{c.code}</p>
-                    <p className="text-xs text-slate-400">
-                      {c.discount_type === 'percent'
-                        ? `${c.discount_value}% off`
-                        : `₹${c.discount_value} flat off`}{' '}
-                      • Used {c.used_count ?? 0}
-                      {c.max_uses ? ` / ${c.max_uses}` : ''}
-                      {c.expires_at
-                        ? ` • Expires ${new Date(c.expires_at).toLocaleDateString('en-IN')}`
-                        : ' • No expiry'}
-                    </p>
-                  </div>
-
-                  <button
-                    type="button"
-                    onClick={() => toggleCouponActive(c)}
-                    className={`rounded-lg px-3 py-1 text-xs font-semibold ${
-                      c.is_active
-                        ? 'bg-emerald-500/15 text-emerald-300'
-                        : 'bg-slate-800 text-slate-400'
-                    }`}
-                  >
-                    {c.is_active ? 'Active' : 'Inactive'}
-                  </button>
-                </div>
-              ))}
-            </div>
-          ) : (
-            <p className="p-6 text-center text-xs text-slate-400">
-              No coupon codes created yet.
-            </p>
-          )}
-        </div>
-      </section>
     </div>
   );
 }

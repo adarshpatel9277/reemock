@@ -5,10 +5,20 @@
   --font-mono: var(--font-geist-mono), ui-monospace, monospace;
 }
 
+:root {
+  --brand-primary: #0E1324;
+  --brand-accent: #FF6B00;
+  --brand-tint: #F3F8FF;
+  --surface-white: #FFFFFF;
+  --surface-mist: #F8FAFC;
+  --border-hairline: #E2E8F0;
+  --text-body: #475569;
+}
+
 html,
 body {
   background-color: #ffffff;
-  color: #101827;
+  color: var(--brand-primary, #0E1324);
 }
 
 .no-scrollbar::-webkit-scrollbar {
@@ -37,7 +47,7 @@ body {
     transform: translateY(0);
   }
   50% {
-    transform: translateY(-8px);
+    transform: translateY(-7px);
   }
 }
 
@@ -49,6 +59,27 @@ body {
   100% {
     opacity: 1;
     transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes tickDraw {
+  0% {
+    stroke-dashoffset: 32;
+    opacity: 0.35;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+}
+
+@keyframes pulseSoftBar {
+  0%,
+  100% {
+    opacity: 0.85;
+  }
+  50% {
+    opacity: 1;
   }
 }
 
@@ -73,6 +104,15 @@ body {
 
 .animate-pill-pop {
   animation: pillPopOpen 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-tick-draw {
+  stroke-dasharray: 32;
+  animation: tickDraw 0.7s ease-out both;
+}
+
+.animate-soft-pulse {
+  animation: pulseSoftBar 2.8s ease-in-out infinite;
 }
 
 .animate-auth-panel {

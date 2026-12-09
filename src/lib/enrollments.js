@@ -41,7 +41,7 @@ export async function ensureAllAccessBatch(admin) {
     .from('batches')
     .insert({
       exam_id: null,
-      title: 'Null Mock All-Access Pass',
+      title: 'ReeMock All-Access Pass',
       slug: `all-access-pass-${Date.now()}`,
       plan_type: 'all_access_pass',
       description: 'Unlimited access to all exam mock tests, PYQ PDFs, and notes.',

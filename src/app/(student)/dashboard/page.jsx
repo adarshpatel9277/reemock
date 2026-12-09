@@ -24,23 +24,29 @@ import {
   computeIstPracticeStreak,
   extractLatestMistakes,
 } from '@/lib/analytics';
+import { getSiteSettings } from '@/lib/siteSettings';
 import StudentAnalyticsClient from '@/components/StudentAnalyticsClient';
 import FreeTrialBanner from '@/components/FreeTrialBanner';
 import GoogleNameConfirmModal from '@/components/GoogleNameConfirmModal';
+import EmptyStateGraphic from '@/components/graphics/EmptyStateGraphic';
 
 export const dynamic = 'force-dynamic';
 
 export default async function DashboardPage({ searchParams }) {
-  const [supabase, { user, profile }, resolvedSearch] = await Promise.all([
-    createClient(),
-    getCachedUserProfile(),
-    searchParams,
-  ]);
+  const [supabase, { user, profile }, resolvedSearch, settings] =
+    await Promise.all([
+      createClient(),
+      getCachedUserProfile(),
+      searchParams,
+      getSiteSettings(),
+    ]);
   const showWelcomeGoogle = resolvedSearch?.welcome_google === '1';
 
   if (!user) {
-    redirect('/sign-in');
+    redirect('/login');
   }
+
+  const flags = settings.feature_flags || {};
 
   const [activeEnrollments, testsRes, attemptsRes, dailyQuizRes, paymentsRes] =
     await Promise.all([
@@ -83,6 +89,7 @@ export default async function DashboardPage({ searchParams }) {
   const studentName =
     profile?.full_name ||
     user.user_metadata?.full_name ||
+    user.user_metadata?.name ||
     user.email?.split('@')[0] ||
     'Aspirant';
 
@@ -118,6 +125,10 @@ export default async function DashboardPage({ searchParams }) {
 
   const allSubmittedAttempts = attemptsRes.data ?? [];
   const attempts = allSubmittedAttempts.slice(0, 10);
+  const completedQuizAttempt = todaysQuiz
+    ? allSubmittedAttempts.find((a) => a.test_id === todaysQuiz.id)
+    : null;
+
   const streakDays = computeIstPracticeStreak(
     allSubmittedAttempts.map((a) => a.submitted_at)
   );
@@ -126,19 +137,15 @@ export default async function DashboardPage({ searchParams }) {
     streakDays
   );
 
-  const completedQuizAttempt = todaysQuiz
-    ? allSubmittedAttempts.find((a) => a.test_id === todaysQuiz.id)
-    : null;
-
+  const attemptIds = allSubmittedAttempts.map((a) => a.id);
   let weakSections = [];
   let mistakeCount = 0;
-  if (allSubmittedAttempts.length > 0) {
-    const attemptIds = allSubmittedAttempts.map((a) => a.id);
-    const analyticsDb = fallbackAdmin ?? supabase;
-    const { data: answerRows } = await analyticsDb
+
+  if (attemptIds.length > 0) {
+    const { data: answerRows } = await supabase
       .from('attempt_answers')
       .select(
-        'attempt_id, question_id, selected_option, questions(id, test_id, section_name, correct_option)'
+        'attempt_id, question_id, selected_option, questions(id, section_name, correct_option)'
       )
       .in('attempt_id', attemptIds);
     weakSections = aggregateWeakSections(answerRows);
@@ -151,7 +158,10 @@ export default async function DashboardPage({ searchParams }) {
   const hasAllAccess = activeEnrollments.some(
     (e) => e.batches?.plan_type === 'all_access_pass'
   );
-  const showTrialBanner = profile?.trial_used !== true && !hasAllAccess;
+  const showTrialBanner =
+    flags.free_trial_enabled !== false &&
+    profile?.trial_used !== true &&
+    !hasAllAccess;
   const paidPayments = paymentsRes.data ?? [];
 
   return (
@@ -167,37 +177,41 @@ export default async function DashboardPage({ searchParams }) {
         showWelcome={showWelcomeGoogle}
       />
       {showTrialBanner && <FreeTrialBanner userLoggedIn />}
+
       {/* Header */}
-      <div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-slate-800 bg-slate-900/80 p-6">
+      <div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
         <div>
-          <p className="text-xs font-semibold uppercase tracking-wider text-indigo-400">
+          <p className="text-xs font-bold uppercase tracking-wider text-[#FF6B00]">
             Student Dashboard
           </p>
-          <h1 className="mt-1 text-2xl font-bold text-white sm:text-3xl">
+          <h1 className="mt-1 text-2xl font-extrabold text-[#0E1324] sm:text-3xl">
             Welcome, {studentName}
           </h1>
-          <p className="mt-1 text-sm text-slate-400">
-            Zero Noise. Pure Practice. Pick a mock test or review past attempts.
+          <p className="mt-1 text-sm text-slate-600">
+            {settings.tagline} Pick a mock test or review past attempts.
           </p>
         </div>
-        <div className="flex flex-wrap items-center gap-3">
+        <div className="flex flex-wrap items-center gap-2.5">
           <Link
             href="/mocks"
-            className="rounded-xl border border-indigo-500/40 bg-indigo-500/15 px-4 py-2 text-sm font-semibold text-indigo-200 transition hover:bg-indigo-500/25"
+            style={{ backgroundColor: 'var(--brand-accent, #FF6B00)' }}
+            className="rounded-xl px-4 py-2 text-xs font-semibold text-white transition hover:opacity-95 sm:text-sm"
           >
             Mock Tests
           </Link>
-          <Link
-            href="/pyq"
-            className="rounded-xl border border-slate-700 bg-slate-800 px-4 py-2 text-sm font-medium text-slate-200 transition hover:bg-slate-700"
-          >
-            PYQ Library
-          </Link>
+          {flags.pyq_library_enabled !== false && (
+            <Link
+              href="/pyq"
+              className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-4 py-2 text-xs font-semibold text-[#0E1324] transition hover:bg-slate-100 sm:text-sm"
+            >
+              PYQ Library
+            </Link>
+          )}
           <Link
             href="/batches"
-            className="inline-flex items-center gap-1.5 rounded-xl bg-indigo-600 px-4 py-2 text-sm font-semibold text-white transition hover:bg-indigo-500"
+            className="inline-flex items-center gap-1.5 rounded-xl bg-[#0E1324] px-4 py-2 text-xs font-semibold text-white transition hover:bg-slate-800 sm:text-sm"
           >
-            <Crown className="h-4 w-4 text-amber-300" />
+            <Crown className="h-4 w-4 text-amber-400" />
             <span>{hasAllAccess ? 'Manage Plans' : 'Upgrade to Pass'}</span>
           </Link>
         </div>
@@ -205,7 +219,7 @@ export default async function DashboardPage({ searchParams }) {
 
       {/* Active Batches / Pass */}
       <section>
-        <h2 className="text-lg font-bold text-white">
+        <h2 className="text-lg font-extrabold text-[#0E1324]">
           Active Batches &amp; All-Access Pass
         </h2>
         {activeEnrollments.length > 0 ? (
@@ -215,25 +229,25 @@ export default async function DashboardPage({ searchParams }) {
               return (
                 <div
                   key={enr.id}
-                  className={`rounded-2xl border p-4 ${
+                  className={`rounded-2xl border p-4 shadow-xs ${
                     isPass
-                      ? 'border-indigo-500/60 bg-indigo-950/30'
-                      : 'border-slate-800 bg-slate-900/70'
+                      ? 'border-[#FF6B00]/50 bg-orange-50/50'
+                      : 'border-slate-200 bg-white'
                   }`}
                 >
                   <div className="flex items-center justify-between gap-2">
-                    <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-300">
+                    <span className="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-700">
                       <CheckCircle2 className="h-4 w-4" />
                       Active
                     </span>
-                    <span className="rounded bg-slate-800 px-2 py-0.5 text-[11px] font-medium text-slate-300">
+                    <span className="rounded bg-white px-2 py-0.5 text-[11px] font-semibold text-slate-600 shadow-2xs">
                       {isPass ? 'All-Access Pass' : 'Paid Batch'}
                     </span>
                   </div>
-                  <h3 className="mt-2 font-semibold text-white">
+                  <h3 className="mt-2 font-bold text-[#0E1324]">
                     {enr.batches?.title ?? 'Enrolled Plan'}
                   </h3>
-                  <p className="mt-1 text-xs text-slate-400">
+                  <p className="mt-1 text-xs text-slate-500">
                     Expires on{' '}
                     {new Date(enr.expires_at).toLocaleDateString('en-IN', {
                       day: 'numeric',
@@ -246,19 +260,19 @@ export default async function DashboardPage({ searchParams }) {
             })}
           </div>
         ) : (
-          <div className="mt-3 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-dashed border-slate-800 bg-slate-900/40 p-5">
+          <div className="mt-3 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-dashed border-slate-300 bg-white p-5">
             <div>
-              <p className="text-sm font-medium text-slate-200">
+              <p className="text-sm font-semibold text-[#0E1324]">
                 No active paid batches or All-Access Pass
               </p>
-              <p className="text-xs text-slate-400">
+              <p className="text-xs text-slate-500">
                 You can attempt all Free Mock Tests right now, or unlock every
                 exam series.
               </p>
             </div>
             <Link
               href="/batches"
-              className="inline-flex items-center gap-1.5 rounded-xl bg-indigo-600 px-4 py-2 text-xs font-semibold text-white hover:bg-indigo-500"
+              className="inline-flex items-center gap-1.5 rounded-xl bg-[#0E1324] px-4 py-2 text-xs font-semibold text-white hover:bg-slate-800"
             >
               <span>Explore Batches</span>
               <ArrowRight className="h-3.5 w-3.5" />
@@ -269,25 +283,31 @@ export default async function DashboardPage({ searchParams }) {
 
       {/* Gamification: Streak, Total XP, Achievement Badges & Daily Quiz */}
       <section className="grid gap-4 lg:grid-cols-3">
-        <div className="rounded-2xl border border-slate-800 bg-slate-900/80 p-5 lg:col-span-2">
+        <div
+          className={`rounded-2xl border border-slate-200 bg-white p-5 shadow-xs ${
+            flags.daily_quiz_enabled !== false ? 'lg:col-span-2' : 'lg:col-span-3'
+          }`}
+        >
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div className="flex flex-wrap items-center gap-3">
-              <div className="inline-flex items-center gap-2 rounded-xl border border-amber-500/40 bg-amber-500/15 px-3.5 py-2 text-xs font-bold text-amber-200">
-                <Flame className="h-4 w-4 text-amber-400" />
+              <div className="inline-flex items-center gap-2 rounded-xl border border-orange-200 bg-orange-50 px-3.5 py-2 text-xs font-bold text-[#C2410C]">
+                <Flame className="h-4 w-4 text-[#FF6B00]" />
                 <span>{streakDays}-Day Streak (IST)</span>
               </div>
-              <div className="inline-flex items-center gap-2 rounded-xl border border-indigo-500/40 bg-indigo-500/15 px-3.5 py-2 text-xs font-bold text-indigo-200">
-                <Zap className="h-4 w-4 text-indigo-400" />
+              <div className="inline-flex items-center gap-2 rounded-xl border border-blue-200 bg-blue-50 px-3.5 py-2 text-xs font-bold text-blue-700">
+                <Zap className="h-4 w-4 text-blue-600" />
                 <span>{gamification.totalXp} Total XP</span>
               </div>
             </div>
-            <Link
-              href="/leaderboard"
-              className="inline-flex items-center gap-1 text-xs font-semibold text-amber-300 hover:underline"
-            >
-              <Trophy className="h-3.5 w-3.5" />
-              <span>Leaderboard</span>
-            </Link>
+            {flags.leaderboard_enabled !== false && (
+              <Link
+                href="/leaderboard"
+                className="inline-flex items-center gap-1 text-xs font-semibold text-[#FF6B00] hover:underline"
+              >
+                <Trophy className="h-3.5 w-3.5" />
+                <span>Leaderboard</span>
+              </Link>
+            )}
           </div>
 
           <div className="mt-4 grid grid-cols-2 gap-2.5 sm:grid-cols-4">
@@ -296,19 +316,19 @@ export default async function DashboardPage({ searchParams }) {
                 key={badge.id}
                 className={`rounded-xl border p-3 ${
                   badge.unlocked
-                    ? 'border-emerald-500/40 bg-emerald-500/10'
-                    : 'border-slate-800 bg-slate-950/70 opacity-60'
+                    ? 'border-emerald-200 bg-emerald-50/70'
+                    : 'border-slate-200 bg-[#F8FAFC] opacity-75'
                 }`}
               >
-                <div className="flex items-center gap-1.5 text-xs font-bold text-white">
+                <div className="flex items-center gap-1.5 text-xs font-bold text-[#0E1324]">
                   {badge.unlocked ? (
-                    <Award className="h-3.5 w-3.5 text-emerald-400" />
+                    <Award className="h-3.5 w-3.5 text-emerald-600" />
                   ) : (
-                    <Lock className="h-3.5 w-3.5 text-slate-500" />
+                    <Lock className="h-3.5 w-3.5 text-slate-400" />
                   )}
                   <span className="truncate">{badge.label}</span>
                 </div>
-                <p className="mt-1 text-[11px] text-slate-400">
+                <p className="mt-1 text-[11px] text-slate-500">
                   {badge.description}
                 </p>
               </div>
@@ -317,65 +337,68 @@ export default async function DashboardPage({ searchParams }) {
         </div>
 
         {/* Today's Daily Quiz Card */}
-        <div className="flex flex-col justify-between rounded-2xl border border-amber-500/35 bg-gradient-to-b from-amber-950/30 to-slate-900 p-5">
-          <div>
-            <div className="flex items-center justify-between gap-2">
-              <span className="inline-flex items-center gap-1 rounded-md bg-amber-500/20 px-2 py-0.5 text-[11px] font-bold text-amber-300">
-                <Sparkles className="h-3 w-3" /> Today&apos;s Daily Quiz
-              </span>
-              <Link
-                href="/daily-quiz"
-                className="text-xs font-semibold text-indigo-300 hover:underline"
-              >
-                View All
-              </Link>
+        {flags.daily_quiz_enabled !== false && (
+          <div className="flex flex-col justify-between rounded-2xl border border-orange-200 bg-gradient-to-b from-[#FFF7ED] to-white p-5 shadow-xs">
+            <div>
+              <div className="flex items-center justify-between gap-2">
+                <span className="inline-flex items-center gap-1 rounded-md bg-orange-100 px-2 py-0.5 text-[11px] font-bold text-[#FF6B00]">
+                  <Sparkles className="h-3 w-3" /> Today&apos;s Daily Quiz
+                </span>
+                <Link
+                  href="/daily-quiz"
+                  className="text-xs font-semibold text-[#FF6B00] hover:underline"
+                >
+                  View All
+                </Link>
+              </div>
+
+              {todaysQuiz ? (
+                <>
+                  <h3 className="mt-3 font-bold text-[#0E1324]">
+                    {todaysQuiz.title}
+                  </h3>
+                  <p className="mt-1 text-xs text-slate-500">
+                    {todaysQuiz.exams?.name || 'Daily Practice'} •{' '}
+                    {todaysQuiz.duration_minutes} mins
+                  </p>
+                </>
+              ) : (
+                <p className="mt-3 text-xs text-slate-500">
+                  No Daily Quiz published yet today.
+                </p>
+              )}
             </div>
 
             {todaysQuiz ? (
-              <>
-                <h3 className="mt-3 font-bold text-white">
-                  {todaysQuiz.title}
-                </h3>
-                <p className="mt-1 text-xs text-slate-400">
-                  {todaysQuiz.exams?.name || 'Daily Practice'} •{' '}
-                  {todaysQuiz.duration_minutes} mins
-                </p>
-              </>
+              completedQuizAttempt ? (
+                <Link
+                  href={`/test/${todaysQuiz.id}/result/${completedQuizAttempt.id}`}
+                  className="mt-4 inline-flex items-center justify-center gap-1.5 rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-2 text-xs font-semibold text-emerald-700 hover:bg-emerald-100"
+                >
+                  <CheckCircle2 className="h-3.5 w-3.5" />
+                  <span>Completed — View Solutions</span>
+                </Link>
+              ) : (
+                <Link
+                  href={`/test/${todaysQuiz.id}`}
+                  style={{ backgroundColor: 'var(--brand-accent, #FF6B00)' }}
+                  className="mt-4 inline-flex items-center justify-center gap-1.5 rounded-xl px-4 py-2 text-xs font-bold text-white hover:opacity-95"
+                >
+                  <Play className="h-3.5 w-3.5" />
+                  <span>Attempt Today&apos;s Quiz</span>
+                </Link>
+              )
             ) : (
-              <p className="mt-3 text-xs text-slate-400">
-                No Daily Quiz published yet today.
-              </p>
+              <Link
+                href="/daily-quiz"
+                className="mt-4 inline-flex items-center justify-center gap-1.5 rounded-xl border border-slate-200 bg-white px-4 py-2 text-xs font-semibold text-[#0E1324] hover:border-[#FF6B00]"
+              >
+                <span>Open Daily Quiz</span>
+                <ArrowRight className="h-3.5 w-3.5" />
+              </Link>
             )}
           </div>
-
-          {todaysQuiz ? (
-            completedQuizAttempt ? (
-              <Link
-                href={`/test/${todaysQuiz.id}/result/${completedQuizAttempt.id}`}
-                className="mt-4 inline-flex items-center justify-center gap-1.5 rounded-xl border border-emerald-500/40 bg-emerald-500/15 px-4 py-2 text-xs font-semibold text-emerald-200 hover:bg-emerald-500/25"
-              >
-                <CheckCircle2 className="h-3.5 w-3.5" />
-                <span>Completed — View Solutions</span>
-              </Link>
-            ) : (
-              <Link
-                href={`/test/${todaysQuiz.id}`}
-                className="mt-4 inline-flex items-center justify-center gap-1.5 rounded-xl bg-amber-500 px-4 py-2 text-xs font-bold text-slate-950 hover:bg-amber-400"
-              >
-                <Play className="h-3.5 w-3.5" />
-                <span>Attempt Today&apos;s Quiz</span>
-              </Link>
-            )
-          ) : (
-            <Link
-              href="/daily-quiz"
-              className="mt-4 inline-flex items-center justify-center gap-1.5 rounded-xl border border-slate-700 px-4 py-2 text-xs font-semibold text-slate-200 hover:border-indigo-500"
-            >
-              <span>Open Daily Quiz</span>
-              <ArrowRight className="h-3.5 w-3.5" />
-            </Link>
-          )}
-        </div>
+        )}
       </section>
 
       {/* Performance Analytics */}
@@ -389,16 +412,16 @@ export default async function DashboardPage({ searchParams }) {
       {/* Available Mock Tests */}
       <section>
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <h2 className="text-lg font-bold text-white">
+          <h2 className="text-lg font-extrabold text-[#0E1324]">
             Available Mock Tests
           </h2>
           <div className="flex items-center gap-3">
-            <span className="text-xs text-slate-400">
+            <span className="text-xs font-medium text-slate-500">
               {tests.length} published
             </span>
             <Link
               href="/mocks"
-              className="inline-flex items-center gap-1 text-xs font-semibold text-indigo-400 hover:text-indigo-300"
+              className="inline-flex items-center gap-1 text-xs font-semibold text-[#FF6B00] hover:underline"
             >
               <span>Filter All Mock Tests</span>
               <ArrowRight className="h-3.5 w-3.5" />
@@ -417,43 +440,43 @@ export default async function DashboardPage({ searchParams }) {
               return (
                 <div
                   key={test.id}
-                  className="flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/80 p-5 transition hover:border-slate-700"
+                  className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-xs transition hover:border-[#FF6B00]/50"
                 >
                   <div>
                     <div className="flex items-center justify-between gap-2">
                       {test.is_free ? (
-                        <span className="rounded-md bg-emerald-500/15 px-2.5 py-0.5 text-xs font-semibold text-emerald-300">
+                        <span className="rounded-md bg-emerald-50 px-2.5 py-0.5 text-xs font-semibold text-emerald-700">
                           FREE
                         </span>
                       ) : unlocked ? (
-                        <span className="rounded-md bg-indigo-500/20 px-2.5 py-0.5 text-xs font-semibold text-indigo-300">
+                        <span className="rounded-md bg-blue-50 px-2.5 py-0.5 text-xs font-semibold text-blue-700">
                           UNLOCKED
                         </span>
                       ) : (
-                        <span className="inline-flex items-center gap-1 rounded-md bg-amber-500/15 px-2.5 py-0.5 text-xs font-semibold text-amber-300">
+                        <span className="inline-flex items-center gap-1 rounded-md bg-orange-50 px-2.5 py-0.5 text-xs font-semibold text-[#FF6B00]">
                           <Lock className="h-3 w-3" /> PREMIUM
                         </span>
                       )}
-                      <span className="text-[11px] uppercase tracking-wide text-slate-400">
+                      <span className="text-[11px] font-medium uppercase tracking-wide text-slate-400">
                         {(test.test_type || 'full_mock').replace(/_/g, ' ')}
                       </span>
                     </div>
 
-                    <h3 className="mt-3 font-semibold text-white">
+                    <h3 className="mt-3 font-bold text-[#0E1324]">
                       {test.title}
                     </h3>
                     {test.exams?.name && (
                       <Link
                         href={`/exams/${test.exams.slug}`}
-                        className="mt-1 inline-block text-xs font-medium text-indigo-400 hover:underline"
+                        className="mt-1 inline-block text-xs font-semibold text-[#FF6B00] hover:underline"
                       >
                         {test.exams.name}
                       </Link>
                     )}
 
-                    <div className="mt-4 flex items-center gap-4 text-xs text-slate-400">
+                    <div className="mt-4 flex items-center gap-4 text-xs text-slate-500">
                       <span className="inline-flex items-center gap-1">
-                        <Clock className="h-3.5 w-3.5" />
+                        <Clock className="h-3.5 w-3.5 text-[#FF6B00]" />
                         {test.duration_minutes} min
                       </span>
                       <span>
@@ -465,7 +488,8 @@ export default async function DashboardPage({ searchParams }) {
                   {unlocked ? (
                     <Link
                       href={`/test/${test.id}`}
-                      className="mt-5 inline-flex items-center justify-center gap-2 rounded-xl bg-indigo-600 px-4 py-2 text-sm font-semibold text-white transition hover:bg-indigo-500"
+                      style={{ backgroundColor: 'var(--brand-accent, #FF6B00)' }}
+                      className="mt-5 inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold text-white transition hover:opacity-95"
                     >
                       <Play className="h-4 w-4" />
                       <span>Start Test</span>
@@ -473,7 +497,7 @@ export default async function DashboardPage({ searchParams }) {
                   ) : (
                     <Link
                       href="/batches"
-                      className="mt-5 inline-flex items-center justify-center gap-2 rounded-xl border border-amber-500/40 bg-amber-500/10 px-4 py-2 text-sm font-semibold text-amber-200 transition hover:bg-amber-500/20"
+                      className="mt-5 inline-flex items-center justify-center gap-2 rounded-xl border border-orange-200 bg-orange-50 px-4 py-2 text-sm font-semibold text-[#FF6B00] transition hover:bg-orange-100"
                     >
                       <Lock className="h-4 w-4" />
                       <span>Unlock via Batch</span>
@@ -484,8 +508,11 @@ export default async function DashboardPage({ searchParams }) {
             })}
           </div>
         ) : (
-          <div className="mt-3 rounded-2xl border border-dashed border-slate-800 bg-slate-900/40 p-8 text-center text-sm text-slate-400">
-            No published mock tests found yet.
+          <div className="mt-3 rounded-2xl border border-dashed border-slate-300 bg-white p-8 text-center">
+            <EmptyStateGraphic />
+            <p className="mt-3 text-sm font-semibold text-[#0E1324]">
+              No published mock tests found yet.
+            </p>
           </div>
         )}
       </section>
@@ -493,15 +520,17 @@ export default async function DashboardPage({ searchParams }) {
       {/* Recent Attempts */}
       <section>
         <div className="flex items-center gap-2">
-          <TrendingUp className="h-5 w-5 text-indigo-400" />
-          <h2 className="text-lg font-bold text-white">Recent Attempts</h2>
+          <TrendingUp className="h-5 w-5 text-[#FF6B00]" />
+          <h2 className="text-lg font-extrabold text-[#0E1324]">
+            Recent Attempts
+          </h2>
         </div>
 
         {attempts.length > 0 ? (
-          <div className="mt-3 overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/70">
+          <div className="mt-3 overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xs">
             <div className="overflow-x-auto">
               <table className="w-full text-left text-sm">
-                <thead className="border-b border-slate-800 bg-slate-900 text-xs uppercase text-slate-400">
+                <thead className="border-b border-slate-200 bg-[#F8FAFC] text-xs uppercase text-slate-500">
                   <tr>
                     <th className="px-4 py-3">Test</th>
                     <th className="px-4 py-3">Score</th>
@@ -510,29 +539,29 @@ export default async function DashboardPage({ searchParams }) {
                     <th className="px-4 py-3 text-right">Action</th>
                   </tr>
                 </thead>
-                <tbody className="divide-y divide-slate-800/80">
+                <tbody className="divide-y divide-slate-100">
                   {attempts.map((att) => (
-                    <tr key={att.id} className="hover:bg-slate-800/40">
+                    <tr key={att.id} className="hover:bg-[#F8FAFC]">
                       <td className="px-4 py-3">
-                        <p className="font-medium text-white">
+                        <p className="font-semibold text-[#0E1324]">
                           {att.mock_tests?.title ?? 'Mock Test'}
                         </p>
-                        <p className="text-xs text-slate-400">
+                        <p className="text-xs text-slate-500">
                           {att.mock_tests?.exams?.name ?? ''}
                         </p>
                       </td>
-                      <td className="px-4 py-3 font-semibold text-indigo-300">
+                      <td className="px-4 py-3 font-bold text-[#0E1324]">
                         {Number(att.score).toFixed(2)}
                       </td>
-                      <td className="px-4 py-3 text-emerald-300">
+                      <td className="px-4 py-3 font-semibold text-emerald-700">
                         {Number(att.accuracy).toFixed(1)}%
                       </td>
-                      <td className="px-4 py-3 text-xs text-slate-300">
-                        <span className="text-emerald-400">
+                      <td className="px-4 py-3 text-xs font-medium text-slate-600">
+                        <span className="text-emerald-700">
                           {att.correct_count}
                         </span>{' '}
                         /{' '}
-                        <span className="text-rose-400">{att.wrong_count}</span>{' '}
+                        <span className="text-rose-600">{att.wrong_count}</span>{' '}
                         /{' '}
                         <span className="text-slate-400">
                           {att.unattempted_count}
@@ -541,7 +570,7 @@ export default async function DashboardPage({ searchParams }) {
                       <td className="px-4 py-3 text-right">
                         <Link
                           href={`/test/${att.test_id}/result/${att.id}`}
-                          className="inline-flex items-center gap-1 rounded-lg border border-slate-700 px-3 py-1 text-xs font-medium text-slate-200 hover:border-indigo-500 hover:text-indigo-300"
+                          className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-[#F8FAFC] px-3 py-1 text-xs font-semibold text-[#0E1324] hover:border-[#FF6B00] hover:text-[#FF6B00]"
                         >
                           <Award className="h-3.5 w-3.5" />
                           <span>Solutions</span>
@@ -554,7 +583,7 @@ export default async function DashboardPage({ searchParams }) {
             </div>
           </div>
         ) : (
-          <div className="mt-3 rounded-2xl border border-dashed border-slate-800 bg-slate-900/40 p-6 text-center text-sm text-slate-400">
+          <div className="mt-3 rounded-2xl border border-dashed border-slate-300 bg-white p-6 text-center text-sm text-slate-500">
             You haven&apos;t submitted any mock tests yet. Start a test above to
             see your score &amp; accuracy analytics here.
           </div>
@@ -565,22 +594,22 @@ export default async function DashboardPage({ searchParams }) {
       {paidPayments.length > 0 && (
         <section>
           <div className="flex items-center gap-2">
-            <FileText className="h-5 w-5 text-emerald-400" />
-            <h2 className="text-lg font-bold text-white">
+            <FileText className="h-5 w-5 text-emerald-600" />
+            <h2 className="text-lg font-extrabold text-[#0E1324]">
               Payment Receipts &amp; Tax Invoices
             </h2>
           </div>
-          <div className="mt-3 divide-y divide-slate-800/80 overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/70">
+          <div className="mt-3 divide-y divide-slate-100 overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xs">
             {paidPayments.map((p) => (
               <div
                 key={p.id}
                 className="flex flex-wrap items-center justify-between gap-3 px-4 py-3 text-sm"
               >
                 <div>
-                  <p className="font-semibold text-white">
-                    {p.batches?.title || 'Null Mock Batch'}
+                  <p className="font-bold text-[#0E1324]">
+                    {p.batches?.title || `${settings.site_name} Batch`}
                   </p>
-                  <p className="text-xs text-slate-400">
+                  <p className="text-xs text-slate-500">
                     ₹{p.amount_inr} •{' '}
                     {new Date(p.created_at).toLocaleDateString('en-IN', {
                       day: 'numeric',
@@ -591,7 +620,7 @@ export default async function DashboardPage({ searchParams }) {
                 </div>
                 <Link
                   href={`/invoice/${p.id}`}
-                  className="inline-flex items-center gap-1.5 rounded-lg border border-slate-700 bg-slate-800 px-3 py-1.5 text-xs font-semibold text-slate-200 hover:border-indigo-500 hover:text-indigo-300"
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 bg-[#F8FAFC] px-3 py-1.5 text-xs font-semibold text-[#0E1324] hover:border-[#FF6B00] hover:text-[#FF6B00]"
                 >
                   <FileText className="h-3.5 w-3.5" />
                   <span>View Receipt</span>

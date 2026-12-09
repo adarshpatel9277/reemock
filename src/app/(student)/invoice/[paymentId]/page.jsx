@@ -1,22 +1,26 @@
 import Link from 'next/link';
 import { notFound, redirect } from 'next/navigation';
-import { ArrowLeft, CheckCircle2, FileText, Terminal } from 'lucide-react';
+import { ArrowLeft, CheckCircle2, FileText } from 'lucide-react';
 import { createClient, getCachedUserProfile } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import { computeGstBreakdown } from '@/lib/enrollments';
+import { getSiteSettings } from '@/lib/siteSettings';
 import InvoicePrintButton from '@/components/InvoicePrintButton';
+import ReeMockLogo from '@/components/ReeMockLogo';
 
 export const dynamic = 'force-dynamic';
 
 export default async function InvoicePage({ params }) {
-  const [{ paymentId }, supabase, { user, profile, role }] = await Promise.all([
-    params,
-    createClient(),
-    getCachedUserProfile(),
-  ]);
+  const [{ paymentId }, supabase, { user, profile, role }, settings] =
+    await Promise.all([
+      params,
+      createClient(),
+      getCachedUserProfile(),
+      getSiteSettings(),
+    ]);
 
   if (!user) {
-    redirect(`/sign-in?next=/invoice/${paymentId}`);
+    redirect(`/login?next=/invoice/${paymentId}`);
   }
 
   const db = hasServiceRoleKey() ? createAdminClient() : supabase;
@@ -63,7 +67,7 @@ export default async function InvoicePage({ params }) {
   const { totalPaid, baseAmount, gstAmount } = computeGstBreakdown(
     payment.amount_inr
   );
-  const invoiceNumber = `NM-${String(payment.id).slice(0, 8).toUpperCase()}`;
+  const invoiceNumber = `RM-${String(payment.id).slice(0, 8).toUpperCase()}`;
   const paymentDate = new Date(payment.created_at).toLocaleDateString('en-IN', {
     day: 'numeric',
     month: 'short',
@@ -75,7 +79,7 @@ export default async function InvoicePage({ params }) {
       <div className="no-print flex flex-wrap items-center justify-between gap-3">
         <Link
           href="/batches"
-          className="inline-flex items-center gap-1.5 text-xs font-medium text-slate-400 hover:text-indigo-300"
+          className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-500 hover:text-[#FF6B00]"
         >
           <ArrowLeft className="h-3.5 w-3.5" />
           <span>Back to Batches &amp; Payments</span>
@@ -84,62 +88,57 @@ export default async function InvoicePage({ params }) {
         <InvoicePrintButton />
       </div>
 
-      <div className="print-scorecard rounded-2xl border border-slate-800 bg-slate-900 p-6 shadow-2xl sm:p-8">
+      <div className="print-scorecard rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
         {/* Header */}
-        <div className="flex flex-wrap items-start justify-between gap-4 border-b border-slate-800 pb-6">
-          <div className="flex items-center gap-3">
-            <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-600 text-white">
-              <Terminal className="h-5 w-5" />
-            </span>
-            <div>
-              <h1 className="text-xl font-bold text-white">Null Mock</h1>
-              <p className="text-xs text-slate-400">
-                Zero Noise. Pure Practice. • Tax Invoice / Payment Receipt
-              </p>
-            </div>
+        <div className="flex flex-wrap items-start justify-between gap-4 border-b border-slate-200 pb-6">
+          <div>
+            <ReeMockLogo href="" />
+            <p className="mt-1 text-xs text-slate-500">
+              {settings.tagline} • Tax Invoice / Payment Receipt
+            </p>
           </div>
 
           <div className="text-left sm:text-right">
             <span
               className={`inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-bold uppercase ${
                 payment.status === 'paid'
-                  ? 'bg-emerald-500/20 text-emerald-300'
-                  : 'bg-amber-500/20 text-amber-300'
+                  ? 'bg-emerald-50 text-emerald-700'
+                  : 'bg-amber-50 text-amber-700'
               }`}
             >
               <CheckCircle2 className="h-3.5 w-3.5" />
               <span>{payment.status}</span>
             </span>
-            <p className="mt-2 font-mono text-xs text-slate-300">
+            <p className="mt-2 font-mono text-xs text-slate-700">
               Invoice ID: <strong>{invoiceNumber}</strong>
             </p>
-            <p className="text-xs text-slate-400">Date: {paymentDate}</p>
+            <p className="text-xs text-slate-500">Date: {paymentDate}</p>
           </div>
         </div>
 
         {/* Billed To & Payment Metadata */}
-        <div className="grid gap-6 border-b border-slate-800 py-6 sm:grid-cols-2">
+        <div className="grid gap-6 border-b border-slate-200 py-6 sm:grid-cols-2">
           <div>
-            <p className="text-xs font-semibold uppercase tracking-wider text-slate-400">
+            <p className="text-xs font-semibold uppercase tracking-wider text-slate-500">
               Billed To
             </p>
-            <p className="mt-1.5 text-base font-bold text-white">
+            <p className="mt-1.5 text-base font-bold text-[#0E1324]">
               {studentName}
             </p>
             {studentEmail && (
-              <p className="text-xs text-slate-300">{studentEmail}</p>
+              <p className="text-xs text-slate-600">{studentEmail}</p>
             )}
           </div>
 
           <div className="sm:text-right">
-            <p className="text-xs font-semibold uppercase tracking-wider text-slate-400">
+            <p className="text-xs font-semibold uppercase tracking-wider text-slate-500">
               Payment Reference
             </p>
-            <p className="mt-1.5 font-mono text-xs text-slate-200">
+            <p className="mt-1.5 font-mono text-xs text-slate-700">
               Razorpay Payment ID:{' '}
               <strong>{payment.razorpay_payment_id || 'Pending / N/A'}</strong>
             </p>
-            <p className="font-mono text-xs text-slate-400">
+            <p className="font-mono text-xs text-slate-500">
               Order ID: {payment.razorpay_order_id || 'N/A'}
             </p>
           </div>
@@ -149,7 +148,7 @@ export default async function InvoicePage({ params }) {
         <div className="py-6">
           <div className="overflow-x-auto">
             <table className="w-full text-left text-sm">
-              <thead className="border-b border-slate-800 text-xs uppercase text-slate-400">
+              <thead className="border-b border-slate-200 text-xs uppercase text-slate-500">
                 <tr>
                   <th className="py-2.5">Description</th>
                   <th className="py-2.5">Plan Type</th>
@@ -157,18 +156,18 @@ export default async function InvoicePage({ params }) {
                   <th className="py-2.5 text-right">Amount (₹)</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-slate-800/70">
+              <tbody className="divide-y divide-slate-100">
                 <tr>
-                  <td className="py-3 font-semibold text-white">
-                    {payment.batches?.title || 'Null Mock Enrollment'}
+                  <td className="py-3 font-bold text-[#0E1324]">
+                    {payment.batches?.title || `${settings.site_name} Enrollment`}
                   </td>
-                  <td className="py-3 text-xs uppercase text-slate-300">
+                  <td className="py-3 text-xs uppercase text-slate-600">
                     {(payment.batches?.plan_type || 'batch').replace(/_/g, ' ')}
                   </td>
-                  <td className="py-3 text-slate-300">
+                  <td className="py-3 text-slate-600">
                     {payment.batches?.validity_days ?? 365} Days
                   </td>
-                  <td className="py-3 text-right font-semibold text-white">
+                  <td className="py-3 text-right font-bold text-[#0E1324]">
                     ₹{baseAmount.toFixed(2)}
                   </td>
                 </tr>
@@ -177,17 +176,17 @@ export default async function InvoicePage({ params }) {
           </div>
 
           {/* 18% Inclusive GST Breakdown */}
-          <div className="mt-6 flex justify-end border-t border-slate-800 pt-4">
+          <div className="mt-6 flex justify-end border-t border-slate-200 pt-4">
             <div className="w-full max-w-xs space-y-2 text-xs">
-              <div className="flex justify-between text-slate-300">
+              <div className="flex justify-between text-slate-600">
                 <span>Base Taxable Value</span>
                 <span>₹{baseAmount.toFixed(2)}</span>
               </div>
-              <div className="flex justify-between text-slate-300">
+              <div className="flex justify-between text-slate-600">
                 <span>GST (18% Inclusive)</span>
                 <span>₹{gstAmount.toFixed(2)}</span>
               </div>
-              <div className="flex justify-between border-t border-slate-700 pt-2 text-base font-extrabold text-white">
+              <div className="flex justify-between border-t border-slate-200 pt-2 text-base font-extrabold text-[#0E1324]">
                 <span>Total Paid</span>
                 <span>₹{totalPaid.toFixed(2)}</span>
               </div>
@@ -195,11 +194,11 @@ export default async function InvoicePage({ params }) {
           </div>
         </div>
 
-        <div className="flex items-center gap-2 border-t border-slate-800 pt-4 text-[11px] text-slate-400">
-          <FileText className="h-3.5 w-3.5 shrink-0 text-indigo-400" />
+        <div className="flex items-center gap-2 border-t border-slate-200 pt-4 text-[11px] text-slate-500">
+          <FileText className="h-3.5 w-3.5 shrink-0 text-[#FF6B00]" />
           <span>
             This is a computer-generated GST tax invoice &amp; payment receipt
-            from Null Mock (reemock.vercel.app).
+            from {settings.site_name} ({settings.support_email}).
           </span>
         </div>
       </div>

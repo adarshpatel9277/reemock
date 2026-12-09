@@ -10,6 +10,7 @@ import {
   Target,
   TrendingUp,
 } from 'lucide-react';
+import EmptyStateGraphic from '@/components/graphics/EmptyStateGraphic';
 
 export default function StudentAnalyticsClient({
   trendAttempts = [],
@@ -50,8 +51,8 @@ export default function StudentAnalyticsClient({
     <section className="space-y-4">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div className="flex items-center gap-2">
-          <TrendingUp className="h-5 w-5 text-indigo-400" />
-          <h2 className="text-lg font-bold text-white">
+          <TrendingUp className="h-5 w-5 text-[#FF6B00]" />
+          <h2 className="text-lg font-extrabold text-[#0E1324]">
             Deep Performance Analytics
           </h2>
         </div>
@@ -60,13 +61,13 @@ export default function StudentAnalyticsClient({
           <div
             className={`inline-flex items-center gap-2 rounded-xl border px-3.5 py-1.5 text-xs font-semibold ${
               streakDays > 0
-                ? 'border-amber-500/40 bg-amber-500/15 text-amber-200'
-                : 'border-slate-800 bg-slate-900 text-slate-400'
+                ? 'border-orange-200 bg-orange-50 text-[#C2410C]'
+                : 'border-slate-200 bg-white text-slate-600'
             }`}
           >
             <Flame
               className={`h-4 w-4 ${
-                streakDays > 0 ? 'text-amber-400' : 'text-slate-500'
+                streakDays > 0 ? 'text-[#FF6B00]' : 'text-slate-400'
               }`}
             />
             <span>
@@ -78,9 +79,9 @@ export default function StudentAnalyticsClient({
 
           <Link
             href="/mistakes"
-            className="inline-flex items-center gap-2 rounded-xl border border-rose-500/40 bg-rose-500/10 px-3.5 py-1.5 text-xs font-semibold text-rose-200 transition hover:bg-rose-500/20"
+            className="inline-flex items-center gap-2 rounded-xl border border-rose-200 bg-rose-50 px-3.5 py-1.5 text-xs font-semibold text-rose-700 transition hover:bg-rose-100"
           >
-            <BookX className="h-4 w-4 text-rose-400" />
+            <BookX className="h-4 w-4 text-rose-600" />
             <span>Mistake Notebook ({mistakeCount})</span>
             <ArrowRight className="h-3.5 w-3.5" />
           </Link>
@@ -89,28 +90,28 @@ export default function StudentAnalyticsClient({
 
       <div className="grid gap-5 lg:grid-cols-5">
         {/* Score & Accuracy Trend (Last 10 Tests) */}
-        <div className="rounded-2xl border border-slate-800 bg-slate-900/80 p-5 lg:col-span-3">
+        <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs lg:col-span-3">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <div>
-              <h3 className="text-sm font-bold text-white">
+              <h3 className="text-sm font-bold text-[#0E1324]">
                 Score &amp; Accuracy Trend (Last 10 Mocks)
               </h3>
-              <p className="text-xs text-slate-400">
+              <p className="text-xs text-slate-500">
                 Hover over any point to inspect score &amp; accuracy %
               </p>
             </div>
-            <Target className="h-4 w-4 text-cyan-400" />
+            <Target className="h-4 w-4 text-blue-600" />
           </div>
 
           {chartPoints.length > 0 ? (
             <div className="mt-4 space-y-3">
-              <div className="relative rounded-xl border border-slate-800/80 bg-slate-950/70 p-3">
+              <div className="relative rounded-xl border border-slate-200 bg-[#F8FAFC] p-3">
                 {hoveredPoint && (
-                  <div className="mb-2 flex flex-wrap items-center justify-between gap-2 rounded-lg border border-indigo-500/40 bg-indigo-950/50 px-3 py-1.5 text-xs">
-                    <span className="truncate font-semibold text-white">
+                  <div className="mb-2 flex flex-wrap items-center justify-between gap-2 rounded-lg border border-orange-200 bg-orange-50 px-3 py-1.5 text-xs">
+                    <span className="truncate font-semibold text-[#0E1324]">
                       {hoveredPoint.item.mock_tests?.title || 'Mock Test'}
                     </span>
-                    <span className="font-mono font-bold text-cyan-300">
+                    <span className="font-mono font-bold text-[#FF6B00]">
                       Score: {Number(hoveredPoint.item.score).toFixed(2)} •{' '}
                       {hoveredPoint.acc.toFixed(1)}% Accuracy
                     </span>
@@ -132,10 +133,10 @@ export default function StudentAnalyticsClient({
                           y1={y}
                           x2={svgWidth - padX}
                           y2={y}
-                          stroke="#1e293b"
+                          stroke="#E2E8F0"
                           strokeDasharray="3 3"
                         />
-                        <text x={0} y={y + 3} fill="#64748b" fontSize="9">
+                        <text x={0} y={y + 3} fill="#64748B" fontSize="9">
                           {tick}%
                         </text>
                       </g>
@@ -145,7 +146,7 @@ export default function StudentAnalyticsClient({
                   {coordinates.length > 1 && (
                     <polyline
                       fill="none"
-                      stroke="#6366f1"
+                      stroke="#FF6B00"
                       strokeWidth="2.5"
                       strokeLinecap="round"
                       strokeLinejoin="round"
@@ -166,15 +167,15 @@ export default function StudentAnalyticsClient({
                           cx={pt.x}
                           cy={pt.y}
                           r={isHovered ? '7' : '5'}
-                          fill={isHovered ? '#a5b4fc' : '#22d3ee'}
-                          stroke="#0f172a"
+                          fill={isHovered ? '#0E1324' : '#FF6B00'}
+                          stroke="#FFFFFF"
                           strokeWidth="2"
                         />
                         <text
                           x={pt.x}
                           y={pt.y - 10}
                           textAnchor="middle"
-                          fill="#e2e8f0"
+                          fill="#0E1324"
                           fontSize="9.5"
                           fontWeight="600"
                         >
@@ -194,16 +195,16 @@ export default function StudentAnalyticsClient({
                     onMouseLeave={() => setHoveredIdx(null)}
                     className={`cursor-pointer rounded-lg border px-2.5 py-1.5 transition ${
                       hoveredIdx === idx
-                        ? 'border-indigo-500 bg-indigo-950/30'
-                        : 'border-slate-800 bg-slate-950/70'
+                        ? 'border-[#FF6B00] bg-orange-50'
+                        : 'border-slate-200 bg-[#F8FAFC]'
                     }`}
                   >
-                    <p className="truncate text-[11px] font-medium text-slate-300">
+                    <p className="truncate text-[11px] font-medium text-slate-600">
                       #{idx + 1} {item.mock_tests?.title || 'Mock'}
                     </p>
-                    <p className="mt-0.5 text-xs font-bold text-indigo-300">
+                    <p className="mt-0.5 text-xs font-bold text-[#0E1324]">
                       {Number(item.score).toFixed(1)}{' '}
-                      <span className="text-cyan-300">
+                      <span className="text-[#FF6B00]">
                         ({Number(item.accuracy).toFixed(0)}%)
                       </span>
                     </p>
@@ -212,26 +213,29 @@ export default function StudentAnalyticsClient({
               </div>
             </div>
           ) : (
-            <div className="mt-4 rounded-xl border border-dashed border-slate-800 p-8 text-center text-xs text-slate-400">
-              Submit your first mock test to unlock your Score &amp; Accuracy
-              trend chart.
+            <div className="mt-4 rounded-xl border border-dashed border-slate-300 bg-[#F8FAFC] p-6 text-center text-xs text-slate-500">
+              <EmptyStateGraphic />
+              <p className="mt-2 font-medium text-[#0E1324]">
+                Submit your first mock test to unlock your Score &amp; Accuracy
+                trend chart.
+              </p>
             </div>
           )}
         </div>
 
         {/* Weak Section / Topic Detector */}
-        <div className="flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/80 p-5 lg:col-span-2">
+        <div className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-xs lg:col-span-2">
           <div>
             <div className="flex items-center justify-between">
               <div>
-                <h3 className="text-sm font-bold text-white">
+                <h3 className="text-sm font-bold text-[#0E1324]">
                   Weak Section / Topic Detector
                 </h3>
-                <p className="text-xs text-slate-400">
+                <p className="text-xs text-slate-500">
                   Sorted weakest → strongest across all attempts
                 </p>
               </div>
-              <AlertCircle className="h-4 w-4 text-amber-400" />
+              <AlertCircle className="h-4 w-4 text-[#FF6B00]" />
             </div>
 
             {weakSections.length > 0 ? (
@@ -239,22 +243,22 @@ export default function StudentAnalyticsClient({
                 {weakSections.map((sec) => {
                   let barColor = 'bg-emerald-500';
                   let badgeText = 'Strong';
-                  let badgeStyle = 'bg-emerald-500/15 text-emerald-300';
+                  let badgeStyle = 'bg-emerald-50 text-emerald-700';
 
                   if (sec.accuracy < 50) {
                     barColor = 'bg-rose-500';
                     badgeText = 'Needs Revision';
-                    badgeStyle = 'bg-rose-500/15 text-rose-300';
+                    badgeStyle = 'bg-rose-50 text-rose-700';
                   } else if (sec.accuracy <= 75) {
-                    barColor = 'bg-amber-400';
+                    barColor = 'bg-amber-500';
                     badgeText = 'Improving';
-                    badgeStyle = 'bg-amber-500/15 text-amber-300';
+                    badgeStyle = 'bg-amber-50 text-amber-700';
                   }
 
                   return (
                     <div key={sec.sectionName} className="space-y-1">
                       <div className="flex items-center justify-between gap-2 text-xs">
-                        <span className="truncate font-medium text-slate-200">
+                        <span className="truncate font-semibold text-[#0E1324]">
                           {sec.sectionName}
                         </span>
                         <span
@@ -263,7 +267,7 @@ export default function StudentAnalyticsClient({
                           {badgeText}
                         </span>
                       </div>
-                      <div className="flex items-center justify-between text-[11px] text-slate-400">
+                      <div className="flex items-center justify-between text-[11px] text-slate-500">
                         <span>
                           {sec.accuracy}% accuracy • {sec.wrong} wrong
                         </span>
@@ -271,7 +275,7 @@ export default function StudentAnalyticsClient({
                           {sec.correct}/{sec.attempted}
                         </span>
                       </div>
-                      <div className="h-2 w-full overflow-hidden rounded-full bg-slate-800">
+                      <div className="h-2 w-full overflow-hidden rounded-full bg-slate-100">
                         <div
                           className={`h-full rounded-full ${barColor}`}
                           style={{
@@ -284,7 +288,7 @@ export default function StudentAnalyticsClient({
                 })}
               </div>
             ) : (
-              <div className="mt-4 rounded-xl border border-dashed border-slate-800 p-8 text-center text-xs text-slate-400">
+              <div className="mt-4 rounded-xl border border-dashed border-slate-300 bg-[#F8FAFC] p-6 text-center text-xs text-slate-500">
                 Section-level diagnostics will appear here once you attempt a
                 mock test.
               </div>
@@ -293,7 +297,7 @@ export default function StudentAnalyticsClient({
 
           <Link
             href="/mistakes"
-            className="mt-5 inline-flex items-center justify-center gap-2 rounded-xl border border-rose-500/40 bg-rose-500/10 px-4 py-2 text-xs font-semibold text-rose-200 transition hover:bg-rose-500/20"
+            className="mt-5 inline-flex items-center justify-center gap-2 rounded-xl border border-rose-200 bg-rose-50 px-4 py-2 text-xs font-semibold text-rose-700 transition hover:bg-rose-100"
           >
             <BookX className="h-4 w-4" />
             <span>

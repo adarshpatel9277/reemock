@@ -1,36 +1,10 @@
 import { NextResponse } from 'next/server';
-import { createClient } from '@/lib/supabase/server';
-import {
-  createAdminClient,
-  getUserRole,
-  hasServiceRoleKey,
-} from '@/lib/supabase/admin';
-
-async function requireStrictAdminDb() {
-  const supabase = await createClient();
-  const {
-    data: { user },
-  } = await supabase.auth.getUser();
-
-  if (!user) {
-    return {
-      error: NextResponse.json({ error: 'Unauthorized' }, { status: 401 }),
-    };
-  }
-
-  const role = await getUserRole(supabase, user.id);
-  if (role !== 'admin') {
-    return {
-      error: NextResponse.json({ error: 'Forbidden' }, { status: 403 }),
-    };
-  }
-
-  return { db: hasServiceRoleKey() ? createAdminClient() : supabase };
-}
+import { revalidatePath } from 'next/cache';
+import { requireAdminApi } from '@/lib/adminAuth';
 
 export async function POST(request) {
   try {
-    const auth = await requireStrictAdminDb();
+    const auth = await requireAdminApi({ allowTeacher: false });
     if (auth.error) return auth.error;
 
     const body = await request.json();
@@ -45,6 +19,7 @@ export async function POST(request) {
       if (error) {
         return NextResponse.json({ error: error.message }, { status: 500 });
       }
+      revalidatePath('/batches');
       return NextResponse.json({ coupon: data }, { status: 201 });
     }
 
@@ -57,6 +32,8 @@ export async function POST(request) {
     if (error) {
       return NextResponse.json({ error: error.message }, { status: 500 });
     }
+    revalidatePath('/batches');
+    revalidatePath('/');
     return NextResponse.json({ batch: data }, { status: 201 });
   } catch {
     return NextResponse.json(
@@ -68,7 +45,7 @@ export async function POST(request) {
 
 export async function PATCH(request) {
   try {
-    const auth = await requireStrictAdminDb();
+    const auth = await requireAdminApi({ allowTeacher: false });
     if (auth.error) return auth.error;
 
     const body = await request.json();
@@ -88,6 +65,7 @@ export async function PATCH(request) {
       if (error) {
         return NextResponse.json({ error: error.message }, { status: 500 });
       }
+      revalidatePath('/batches');
       return NextResponse.json({ coupon: data });
     }
 
@@ -101,10 +79,53 @@ export async function PATCH(request) {
     if (error) {
       return NextResponse.json({ error: error.message }, { status: 500 });
     }
+    revalidatePath('/batches');
+    revalidatePath('/');
     return NextResponse.json({ batch: data });
   } catch {
     return NextResponse.json(
       { error: 'Failed to update record' },
+      { status: 500 }
+    );
+  }
+}
+
+export async function DELETE(request) {
+  try {
+    const auth = await requireAdminApi({ allowTeacher: false });
+    if (auth.error) return auth.error;
+
+    const { searchParams } = new URL(request.url);
+    let kind = searchParams.get('kind');
+    let id = searchParams.get('id');
+
+    if (!id) {
+      try {
+        const body = await request.json();
+        kind = body?.kind || kind;
+        id = body?.id || id;
+      } catch {
+        id = null;
+      }
+    }
+
+    if (!id) {
+      return NextResponse.json({ error: 'id is required' }, { status: 400 });
+    }
+
+    const table = kind === 'coupon' ? 'coupons' : 'batches';
+    const { error } = await auth.db.from(table).delete().eq('id', id);
+
+    if (error) {
+      return NextResponse.json({ error: error.message }, { status: 500 });
+    }
+
+    revalidatePath('/batches');
+    revalidatePath('/');
+    return NextResponse.json({ deleted: true });
+  } catch {
+    return NextResponse.json(
+      { error: 'Failed to delete record' },
       { status: 500 }
     );
   }

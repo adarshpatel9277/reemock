@@ -13,6 +13,7 @@ import {
 } from 'lucide-react';
 import { createClient } from '@/lib/supabase/client';
 import VideoSolutionToggle from '@/components/VideoSolutionToggle';
+import EmptyStateGraphic from '@/components/graphics/EmptyStateGraphic';
 
 export default function MistakeNotebookClient({
   mistakes,
@@ -84,30 +85,30 @@ export default function MistakeNotebookClient({
 
   return (
     <div className="space-y-6">
-      <div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-rose-500/30 bg-gradient-to-r from-rose-950/25 via-slate-900 to-slate-900 p-6">
+      <div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
         <div>
-          <span className="inline-flex items-center gap-1.5 rounded-full bg-rose-500/15 px-3 py-1 text-xs font-semibold text-rose-300">
+          <span className="inline-flex items-center gap-1.5 rounded-full bg-rose-50 px-3 py-1 text-xs font-semibold text-rose-700">
             <BookX className="h-3.5 w-3.5" />
             Auto-Collected From Latest Attempts
           </span>
-          <h1 className="mt-3 text-2xl font-bold text-white sm:text-3xl">
+          <h1 className="mt-3 text-2xl font-extrabold text-[#0E1324] sm:text-3xl">
             Mistake Notebook ({mistakes.length})
           </h1>
-          <p className="mt-1 text-sm text-slate-400">
+          <p className="mt-1 text-sm text-slate-600">
             Every question you answered incorrectly in your latest attempts is
             collected here automatically for fast revision.
           </p>
         </div>
 
-        <div className="inline-flex items-center gap-1 rounded-xl border border-slate-800 bg-slate-900 p-1">
-          <Languages className="ml-2 h-4 w-4 text-indigo-400" />
+        <div className="inline-flex items-center gap-1 rounded-xl border border-slate-200 bg-[#F8FAFC] p-1">
+          <Languages className="ml-2 h-4 w-4 text-[#FF6B00]" />
           <button
             type="button"
             onClick={() => setLang('en')}
             className={`rounded-lg px-3 py-1 text-xs font-semibold transition ${
               lang === 'en'
-                ? 'bg-indigo-600 text-white'
-                : 'text-slate-400 hover:text-white'
+                ? 'bg-[#0E1324] text-white'
+                : 'text-slate-600 hover:text-[#0E1324]'
             }`}
           >
             English
@@ -117,8 +118,8 @@ export default function MistakeNotebookClient({
             onClick={() => setLang('hi')}
             className={`rounded-lg px-3 py-1 text-xs font-semibold transition ${
               lang === 'hi'
-                ? 'bg-indigo-600 text-white'
-                : 'text-slate-400 hover:text-white'
+                ? 'bg-[#0E1324] text-white'
+                : 'text-slate-600 hover:text-[#0E1324]'
             }`}
           >
             हिन्दी
@@ -127,15 +128,15 @@ export default function MistakeNotebookClient({
       </div>
 
       {/* Filters */}
-      <div className="grid gap-3 rounded-2xl border border-slate-800 bg-slate-900/70 p-4 sm:grid-cols-2">
+      <div className="grid gap-3 rounded-2xl border border-slate-200 bg-white p-4 shadow-xs sm:grid-cols-2">
         <div>
-          <label className="mb-1 flex items-center gap-1 text-xs font-medium text-slate-400">
+          <label className="mb-1 flex items-center gap-1 text-xs font-semibold text-slate-600">
             <Filter className="h-3 w-3" /> Section Name
           </label>
           <select
             value={sectionFilter}
             onChange={(e) => setSectionFilter(e.target.value)}
-            className="w-full rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white focus:border-indigo-500 focus:outline-none"
+            className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-blue-500 focus:bg-white focus:outline-none"
           >
             <option value="all">All Sections</option>
             {filterOptions.sections.map((sec) => (
@@ -147,13 +148,13 @@ export default function MistakeNotebookClient({
         </div>
 
         <div>
-          <label className="mb-1 block text-xs font-medium text-slate-400">
+          <label className="mb-1 block text-xs font-semibold text-slate-600">
             Mock Test
           </label>
           <select
             value={testFilter}
             onChange={(e) => setTestFilter(e.target.value)}
-            className="w-full rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white focus:border-indigo-500 focus:outline-none"
+            className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-blue-500 focus:bg-white focus:outline-none"
           >
             <option value="all">All Mock Tests</option>
             {filterOptions.tests.map((t) => (
@@ -166,18 +167,18 @@ export default function MistakeNotebookClient({
       </div>
 
       {mistakes.length === 0 ? (
-        <div className="rounded-2xl border border-dashed border-slate-800 bg-slate-900/50 p-10 text-center">
-          <CheckCircle2 className="mx-auto h-9 w-9 text-emerald-400" />
-          <p className="mt-3 text-base font-semibold text-white">
+        <div className="rounded-2xl border border-dashed border-slate-300 bg-white p-10 text-center">
+          <EmptyStateGraphic />
+          <p className="mt-3 text-base font-bold text-[#0E1324]">
             Zero active mistakes!
           </p>
-          <p className="mt-1 text-sm text-slate-400">
+          <p className="mt-1 text-sm text-slate-500">
             Any question you answer wrong in a mock test will appear here until
             you master it.
           </p>
         </div>
       ) : filteredMistakes.length === 0 ? (
-        <div className="rounded-2xl border border-dashed border-slate-800 p-8 text-center text-sm text-slate-400">
+        <div className="rounded-2xl border border-dashed border-slate-300 bg-white p-8 text-center text-sm text-slate-500">
           No mistakes match the selected section or mock test filter.
         </div>
       ) : (
@@ -202,32 +203,34 @@ export default function MistakeNotebookClient({
             return (
               <div
                 key={item.questionId}
-                className="rounded-2xl border border-slate-800 bg-slate-900/80 p-5"
+                className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs"
               >
                 <div className="flex flex-wrap items-center justify-between gap-3">
                   <div className="flex flex-wrap items-center gap-2 text-xs">
-                    <span className="rounded bg-rose-500/15 px-2 py-0.5 font-bold text-rose-300">
+                    <span className="rounded bg-rose-50 px-2 py-0.5 font-bold text-rose-700">
                       Mistake #{idx + 1}
                     </span>
-                    <span className="rounded bg-slate-800 px-2 py-0.5 text-slate-300">
+                    <span className="rounded bg-[#F8FAFC] px-2 py-0.5 font-medium text-slate-700">
                       {item.sectionName}
                     </span>
-                    <span className="text-indigo-300">{item.testTitle}</span>
+                    <span className="font-semibold text-[#FF6B00]">
+                      {item.testTitle}
+                    </span>
                   </div>
 
                   <div className="flex flex-wrap items-center gap-2">
                     <button
                       type="button"
                       onClick={() => toggleBookmark(item.questionId)}
-                      className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1 text-xs font-medium transition ${
+                      className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1 text-xs font-semibold transition ${
                         isBookmarked
-                          ? 'border-amber-500/50 bg-amber-500/15 text-amber-300'
-                          : 'border-slate-700 bg-slate-950 text-slate-300 hover:border-slate-600'
+                          ? 'border-amber-300 bg-amber-50 text-amber-800'
+                          : 'border-slate-200 bg-[#F8FAFC] text-slate-600 hover:border-slate-300'
                       }`}
                     >
                       <Bookmark
                         className={`h-3.5 w-3.5 ${
-                          isBookmarked ? 'fill-amber-400 text-amber-400' : ''
+                          isBookmarked ? 'fill-amber-500 text-amber-500' : ''
                         }`}
                       />
                       <span>{isBookmarked ? 'Bookmarked' : 'Bookmark'}</span>
@@ -236,7 +239,8 @@ export default function MistakeNotebookClient({
                     {item.testId && (
                       <Link
                         href={`/test/${item.testId}`}
-                        className="inline-flex items-center gap-1.5 rounded-lg bg-indigo-600 px-3 py-1 text-xs font-semibold text-white transition hover:bg-indigo-500"
+                        style={{ backgroundColor: 'var(--brand-accent, #FF6B00)' }}
+                        className="inline-flex items-center gap-1.5 rounded-lg px-3 py-1 text-xs font-semibold text-white transition hover:opacity-95"
                       >
                         <Play className="h-3 w-3" />
                         <span>Practice Test Again</span>
@@ -245,7 +249,7 @@ export default function MistakeNotebookClient({
                   </div>
                 </div>
 
-                <p className="mt-3 whitespace-pre-wrap text-sm font-medium leading-relaxed text-white">
+                <p className="mt-3 whitespace-pre-wrap text-sm font-semibold leading-relaxed text-[#0E1324]">
                   {questionText}
                 </p>
 
@@ -254,7 +258,7 @@ export default function MistakeNotebookClient({
                   <img
                     src={item.imageUrl}
                     alt={`Mistake ${idx + 1} figure`}
-                    className="mt-3 max-h-60 rounded-xl border border-slate-800 object-contain"
+                    className="mt-3 max-h-60 rounded-xl border border-slate-200 object-contain"
                   />
                 )}
 
@@ -264,13 +268,13 @@ export default function MistakeNotebookClient({
                     const isWrongChoice = optIdx === item.selectedOption;
 
                     let optStyle =
-                      'border-slate-800 bg-slate-950/70 text-slate-300';
+                      'border-slate-200 bg-[#F8FAFC] text-slate-700';
                     if (isCorrect) {
                       optStyle =
-                        'border-emerald-500/60 bg-emerald-500/10 text-emerald-200';
+                        'border-emerald-300 bg-emerald-50 font-semibold text-emerald-900';
                     } else if (isWrongChoice) {
                       optStyle =
-                        'border-rose-500/60 bg-rose-500/10 text-rose-200';
+                        'border-rose-300 bg-rose-50 font-medium text-rose-900';
                     }
 
                     return (
@@ -285,10 +289,10 @@ export default function MistakeNotebookClient({
                           <span>{optText}</span>
                         </div>
                         {isCorrect && (
-                          <CheckCircle2 className="h-4 w-4 shrink-0 text-emerald-400" />
+                          <CheckCircle2 className="h-4 w-4 shrink-0 text-emerald-600" />
                         )}
                         {isWrongChoice && !isCorrect && (
-                          <XCircle className="h-4 w-4 shrink-0 text-rose-400" />
+                          <XCircle className="h-4 w-4 shrink-0 text-rose-600" />
                         )}
                       </div>
                     );
@@ -296,8 +300,8 @@ export default function MistakeNotebookClient({
                 </div>
 
                 {explanation && (
-                  <div className="mt-4 rounded-xl border border-indigo-500/25 bg-indigo-950/20 p-3 text-xs leading-relaxed text-slate-300">
-                    <span className="font-semibold text-indigo-300">
+                  <div className="mt-4 rounded-xl border border-blue-200 bg-[#F3F8FF] p-3 text-xs leading-relaxed text-slate-700">
+                    <span className="font-bold text-[#0E1324]">
                       Explanation:{' '}
                     </span>
                     {explanation}
