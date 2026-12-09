@@ -179,8 +179,8 @@ export default function AuthShell({ children }) {
                     <Image
                       src="/auth-illustration.png"
                       alt="ReeMock 3D mock exam checklist, graduation cap, books, and live timer"
-                      width={620}
-                      height={496}
+                      width={720}
+                      height={768}
                       priority
                       onError={() => setImgError(true)}
                       className="h-auto w-full object-contain mix-blend-multiply"
