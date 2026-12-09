@@ -1,5 +1,5 @@
 import { redirect } from 'next/navigation';
-import { createClient } from '@/lib/supabase/server';
+import { createClient, getCachedUser } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import { extractLatestMistakes } from '@/lib/analytics';
 import MistakeNotebookClient from '@/components/MistakeNotebookClient';
@@ -7,10 +7,10 @@ import MistakeNotebookClient from '@/components/MistakeNotebookClient';
 export const dynamic = 'force-dynamic';
 
 export default async function MistakesPage() {
-  const supabase = await createClient();
-  const {
-    data: { user },
-  } = await supabase.auth.getUser();
+  const [supabase, user] = await Promise.all([
+    createClient(),
+    getCachedUser(),
+  ]);
 
   if (!user) {
     redirect('/sign-in?next=/mistakes');

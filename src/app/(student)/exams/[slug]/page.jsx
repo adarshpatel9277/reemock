@@ -8,24 +8,31 @@ import {
   Lock,
   Play,
 } from 'lucide-react';
-import { createClient } from '@/lib/supabase/server';
+import { createClient, getCachedUser } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import { getActiveEnrollments, hasContentAccess } from '@/lib/access';
 
 export const dynamic = 'force-dynamic';
 
 export default async function ExamDetailPage({ params }) {
-  const { slug } = await params;
-  const supabase = await createClient();
+  const [{ slug }, supabase, user] = await Promise.all([
+    params,
+    createClient(),
+    getCachedUser(),
+  ]);
   const fallback = hasServiceRoleKey() ? createAdminClient() : null;
 
-  let { data: exam, error: examErr } = await supabase
-    .from('exams')
-    .select('id, name, slug, description, exam_categories(name)')
-    .eq('slug', slug)
-    .maybeSingle();
+  const [examRes, activeEnrollments] = await Promise.all([
+    supabase
+      .from('exams')
+      .select('id, name, slug, description, exam_categories(name)')
+      .eq('slug', slug)
+      .maybeSingle(),
+    getActiveEnrollments(supabase, user?.id),
+  ]);
 
-  if (examErr && fallback) {
+  let exam = examRes.data;
+  if (examRes.error && fallback) {
     const retry = await fallback
       .from('exams')
       .select('id, name, slug, description, exam_categories(name)')
@@ -38,12 +45,7 @@ export default async function ExamDetailPage({ params }) {
     notFound();
   }
 
-  const {
-    data: { user },
-  } = await supabase.auth.getUser();
-
-  const [activeEnrollments, testsRes, pyqsRes] = await Promise.all([
-    getActiveEnrollments(supabase, user?.id),
+  const [testsRes, pyqsRes] = await Promise.all([
     supabase
       .from('mock_tests')
       .select(

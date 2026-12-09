@@ -1,23 +1,21 @@
 import { notFound, redirect } from 'next/navigation';
 import Navbar from '@/components/Navbar';
 import ResultSolutionsClient from '@/components/ResultSolutionsClient';
-import { createClient } from '@/lib/supabase/server';
+import { createClient, getCachedUserProfile } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 
 export const dynamic = 'force-dynamic';
 
 export default async function TestResultPage({ params }) {
-  const { testId, attemptId } = await params;
-  const supabase = await createClient();
-  const fallback = hasServiceRoleKey() ? createAdminClient() : null;
-
-  const {
-    data: { user },
-  } = await supabase.auth.getUser();
+  const [{ testId, attemptId }, supabase, { user, profile }] =
+    await Promise.all([params, createClient(), getCachedUserProfile()]);
 
   if (!user) {
     redirect('/sign-in');
   }
+
+  const fallback = hasServiceRoleKey() ? createAdminClient() : null;
+  const readDb = fallback ?? supabase;
 
   const [
     testRes,
@@ -25,8 +23,8 @@ export default async function TestResultPage({ params }) {
     questionsRes,
     answersRes,
     bookmarksRes,
-    profileRes,
     topperRes,
+    testScoresRes,
   ] = await Promise.all([
     supabase
       .from('mock_tests')
@@ -55,16 +53,13 @@ export default async function TestResultPage({ params }) {
         'question_id, selected_option, is_marked_for_review, time_spent_seconds'
       )
       .eq('attempt_id', attemptId),
-    supabase
-      .from('bookmarks')
-      .select('question_id')
-      .eq('user_id', user.id),
-    supabase
-      .from('profiles')
-      .select('full_name')
-      .eq('id', user.id)
-      .maybeSingle(),
+    supabase.from('bookmarks').select('question_id').eq('user_id', user.id),
     supabase.rpc('get_test_topper_stats', { p_test_id: testId }),
+    readDb
+      .from('test_attempts')
+      .select('id, score, time_spent_seconds')
+      .eq('test_id', testId)
+      .eq('status', 'submitted'),
   ]);
 
   let testData = testRes.data;
@@ -105,14 +100,7 @@ export default async function TestResultPage({ params }) {
       : retryTopper.data ?? null;
   }
 
-  const readDb = fallback ?? supabase;
-  const { data: testScores } = await readDb
-    .from('test_attempts')
-    .select('id, score, time_spent_seconds')
-    .eq('test_id', testId)
-    .eq('status', 'submitted');
-
-  const allScores = testScores ?? [];
+  const allScores = testScoresRes.data ?? [];
   const currentScore = Number(attemptRes.data.score || 0);
   const currentTime = Number(attemptRes.data.time_spent_seconds || 0);
   const totalParticipants = Math.max(
@@ -134,7 +122,7 @@ export default async function TestResultPage({ params }) {
   );
 
   const studentName =
-    profileRes.data?.full_name ||
+    profile?.full_name ||
     user.user_metadata?.full_name ||
     user.email?.split('@')[0] ||
     'Aspirant';

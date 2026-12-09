@@ -14,7 +14,7 @@ import {
   Trophy,
   Zap,
 } from 'lucide-react';
-import { createClient } from '@/lib/supabase/server';
+import { createClient, getCachedUserProfile } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import { getActiveEnrollments, hasContentAccess } from '@/lib/access';
 import {
@@ -28,22 +28,17 @@ import StudentAnalyticsClient from '@/components/StudentAnalyticsClient';
 export const dynamic = 'force-dynamic';
 
 export default async function DashboardPage() {
-  const supabase = await createClient();
-  const {
-    data: { user },
-  } = await supabase.auth.getUser();
+  const [supabase, { user, profile }] = await Promise.all([
+    createClient(),
+    getCachedUserProfile(),
+  ]);
 
   if (!user) {
     redirect('/sign-in');
   }
 
-  const [profileRes, activeEnrollments, testsRes, attemptsRes, dailyQuizRes] =
+  const [activeEnrollments, testsRes, attemptsRes, dailyQuizRes] =
     await Promise.all([
-      supabase
-        .from('profiles')
-        .select('full_name, role, preferred_lang')
-        .eq('id', user.id)
-        .maybeSingle(),
       getActiveEnrollments(supabase, user.id),
       supabase
         .from('mock_tests')
@@ -72,23 +67,41 @@ export default async function DashboardPage() {
     ]);
 
   const studentName =
-    profileRes.data?.full_name ||
+    profile?.full_name ||
     user.user_metadata?.full_name ||
     user.email?.split('@')[0] ||
     'Aspirant';
 
+  const fallbackAdmin = hasServiceRoleKey() ? createAdminClient() : null;
   let tests = testsRes.data ?? [];
-  if (testsRes.error && hasServiceRoleKey()) {
-    const admin = createAdminClient();
-    const retry = await admin
-      .from('mock_tests')
-      .select(
-        'id, title, test_type, duration_minutes, positive_marks, negative_marks, is_free, batch_id, exams(name, slug)'
-      )
-      .eq('is_published', true)
-      .order('created_at', { ascending: false });
-    tests = retry.data ?? [];
+  let todaysQuiz = dailyQuizRes.data ?? null;
+
+  if (fallbackAdmin && (testsRes.error || dailyQuizRes.error)) {
+    const [tRetry, qRetry] = await Promise.all([
+      testsRes.error
+        ? fallbackAdmin
+            .from('mock_tests')
+            .select(
+              'id, title, test_type, duration_minutes, positive_marks, negative_marks, is_free, batch_id, exams(name, slug)'
+            )
+            .eq('is_published', true)
+            .order('created_at', { ascending: false })
+        : Promise.resolve(testsRes),
+      dailyQuizRes.error
+        ? fallbackAdmin
+            .from('mock_tests')
+            .select('id, title, duration_minutes, exams(name)')
+            .eq('is_published', true)
+            .eq('is_daily_quiz', true)
+            .order('created_at', { ascending: false })
+            .limit(1)
+            .maybeSingle()
+        : Promise.resolve(dailyQuizRes),
+    ]);
+    tests = tRetry.data ?? [];
+    todaysQuiz = qRetry.data ?? null;
   }
+
   const allSubmittedAttempts = attemptsRes.data ?? [];
   const attempts = allSubmittedAttempts.slice(0, 10);
   const streakDays = computeIstPracticeStreak(
@@ -99,20 +112,6 @@ export default async function DashboardPage() {
     streakDays
   );
 
-  let todaysQuiz = dailyQuizRes.data ?? null;
-  if (dailyQuizRes.error && hasServiceRoleKey()) {
-    const admin = createAdminClient();
-    const retryQuiz = await admin
-      .from('mock_tests')
-      .select('id, title, duration_minutes, exams(name)')
-      .eq('is_published', true)
-      .eq('is_daily_quiz', true)
-      .order('created_at', { ascending: false })
-      .limit(1)
-      .maybeSingle();
-    todaysQuiz = retryQuiz.data ?? null;
-  }
-
   const completedQuizAttempt = todaysQuiz
     ? allSubmittedAttempts.find((a) => a.test_id === todaysQuiz.id)
     : null;
@@ -121,7 +120,7 @@ export default async function DashboardPage() {
   let mistakeCount = 0;
   if (allSubmittedAttempts.length > 0) {
     const attemptIds = allSubmittedAttempts.map((a) => a.id);
-    const analyticsDb = hasServiceRoleKey() ? createAdminClient() : supabase;
+    const analyticsDb = fallbackAdmin ?? supabase;
     const { data: answerRows } = await analyticsDb
       .from('attempt_answers')
       .select(

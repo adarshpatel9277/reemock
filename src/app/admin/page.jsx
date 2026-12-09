@@ -23,15 +23,15 @@ export default async function AdminOverviewPage() {
     await Promise.all([
       db
         .from('profiles')
-        .select('*', { count: 'exact', head: true })
+        .select('id', { count: 'exact', head: true })
         .eq('role', 'student'),
       db
         .from('mock_tests')
-        .select('*', { count: 'exact', head: true })
+        .select('id', { count: 'exact', head: true })
         .eq('is_published', true),
       db
         .from('user_enrollments')
-        .select('*', { count: 'exact', head: true })
+        .select('id', { count: 'exact', head: true })
         .gt('expires_at', nowIso),
       db
         .from('payments')

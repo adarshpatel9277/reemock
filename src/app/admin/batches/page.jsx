@@ -12,11 +12,15 @@ export default async function AdminBatchesPage() {
     db.from('exams').select('id, name').order('name', { ascending: true }),
     db
       .from('batches')
-      .select('*, exams(name)')
+      .select(
+        'id, exam_id, title, slug, plan_type, description, price_inr, validity_days, is_published, created_at, exams(name)'
+      )
       .order('created_at', { ascending: false }),
     db
       .from('coupons')
-      .select('*')
+      .select(
+        'id, code, discount_type, discount_value, max_uses, used_count, expires_at, is_active, created_at'
+      )
       .order('created_at', { ascending: false }),
   ]);
 

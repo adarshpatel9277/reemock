@@ -16,7 +16,9 @@ export default async function AdminPyqPage() {
       .order('title', { ascending: true }),
     db
       .from('pyq_materials')
-      .select('*, exams(name)')
+      .select(
+        'id, exam_id, batch_id, title, year, shift, subject, pdf_url, is_free, created_at, exams(name)'
+      )
       .order('created_at', { ascending: false }),
   ]);
 

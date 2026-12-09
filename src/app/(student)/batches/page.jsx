@@ -1,14 +1,14 @@
-import { createClient } from '@/lib/supabase/server';
+import { createClient, getCachedUser } from '@/lib/supabase/server';
 import { getActiveEnrollments } from '@/lib/access';
 import BatchesStoreClient from '@/components/BatchesStoreClient';
 
 export const dynamic = 'force-dynamic';
 
 export default async function BatchesPage() {
-  const supabase = await createClient();
-  const {
-    data: { user },
-  } = await supabase.auth.getUser();
+  const [supabase, user] = await Promise.all([
+    createClient(),
+    getCachedUser(),
+  ]);
 
   const [batchesRes, activeEnrollments] = await Promise.all([
     supabase

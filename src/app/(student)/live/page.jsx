@@ -4,15 +4,16 @@ import LiveTestsClient from '@/components/LiveTestsClient';
 
 export const dynamic = 'force-dynamic';
 
+const LIVE_SELECT =
+  'id, title, duration_minutes, is_free, is_live, live_starts_at, live_ends_at, exams(name, slug)';
+
 export default async function LiveTestsPage() {
   const supabase = await createClient();
   const fallback = hasServiceRoleKey() ? createAdminClient() : null;
 
   let { data: tests, error } = await supabase
     .from('mock_tests')
-    .select(
-      'id, title, duration_minutes, is_free, is_live, live_starts_at, live_ends_at, exams(name, slug)'
-    )
+    .select(`${LIVE_SELECT}, questions(count)`)
     .eq('is_published', true)
     .eq('is_live', true)
     .order('live_starts_at', { ascending: true });
@@ -20,27 +21,40 @@ export default async function LiveTestsPage() {
   if (error && fallback) {
     const retry = await fallback
       .from('mock_tests')
-      .select(
-        'id, title, duration_minutes, is_free, is_live, live_starts_at, live_ends_at, exams(name, slug)'
-      )
+      .select(`${LIVE_SELECT}, questions(count)`)
       .eq('is_published', true)
       .eq('is_live', true)
       .order('live_starts_at', { ascending: true });
     tests = retry.data ?? [];
+    error = retry.error ?? null;
   }
 
-  const rawTests = tests ?? [];
-  const countClient = fallback ?? supabase;
-  const counts = await Promise.all(
-    rawTests.map((t) =>
-      countClient
-        .from('questions')
-        .select('*', { count: 'exact', head: true })
-        .eq('test_id', t.id)
-    )
-  );
+  let rawTests = tests ?? [];
+  if (error) {
+    const countClient = fallback ?? supabase;
+    const plainRes = await countClient
+      .from('mock_tests')
+      .select(LIVE_SELECT)
+      .eq('is_published', true)
+      .eq('is_live', true)
+      .order('live_starts_at', { ascending: true });
+    rawTests = plainRes.data ?? [];
 
-  const enriched = rawTests.map((t, idx) => ({
+    const counts = await Promise.all(
+      rawTests.map((t) =>
+        countClient
+          .from('questions')
+          .select('id', { count: 'exact', head: true })
+          .eq('test_id', t.id)
+      )
+    );
+    rawTests = rawTests.map((t, i) => ({
+      ...t,
+      questions: [{ count: counts[i]?.count ?? 0 }],
+    }));
+  }
+
+  const enriched = rawTests.map((t) => ({
     id: t.id,
     title: t.title,
     duration_minutes: t.duration_minutes,
@@ -49,7 +63,9 @@ export default async function LiveTestsPage() {
     live_starts_at: t.live_starts_at,
     live_ends_at: t.live_ends_at,
     examName: t.exams?.name ?? '',
-    questionCount: counts[idx]?.count ?? 0,
+    questionCount: Array.isArray(t.questions)
+      ? Number(t.questions[0]?.count ?? 0)
+      : 0,
   }));
 
   return <LiveTestsClient liveTests={enriched} />;

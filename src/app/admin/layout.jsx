@@ -10,62 +10,17 @@ import {
   ShieldCheck,
 } from 'lucide-react';
 import Navbar from '@/components/Navbar';
-import { createClient } from '@/lib/supabase/server';
-import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
+import { getCachedUserProfile } from '@/lib/supabase/server';
 
 export const dynamic = 'force-dynamic';
 
 export default async function AdminLayout({ children }) {
-  const supabase = await createClient();
-  const {
-    data: { user },
-  } = await supabase.auth.getUser();
+  const { user, profile, role: normalizedRole, queryError } =
+    await getCachedUserProfile();
 
   if (!user) {
     redirect('/sign-in?next=/admin');
   }
-
-  let profile = null;
-  let queryError = null;
-
-  const { data: userProfile, error: userProfileErr } = await supabase
-    .from('profiles')
-    .select('role, full_name')
-    .eq('id', user.id)
-    .maybeSingle();
-
-  profile = userProfile ?? null;
-  if (userProfileErr) {
-    queryError = userProfileErr.message;
-  }
-
-  if ((!profile || !profile.role || userProfileErr) && hasServiceRoleKey()) {
-    try {
-      const admin = createAdminClient();
-      const { data: adminProfile, error: adminErr } = await admin
-        .from('profiles')
-        .select('role, full_name')
-        .eq('id', user.id)
-        .maybeSingle();
-
-      if (adminProfile) {
-        profile = adminProfile;
-        queryError = null;
-      } else if (adminErr) {
-        queryError = queryError
-          ? `${queryError} | Admin fallback: ${adminErr.message}`
-          : adminErr.message;
-      }
-    } catch (err) {
-      queryError = queryError
-        ? `${queryError} | Admin fallback: ${err.message}`
-        : err.message;
-    }
-  }
-
-  const normalizedRole = profile?.role
-    ? String(profile.role).trim().toLowerCase()
-    : null;
 
   if (normalizedRole !== 'admin') {
     const fixSql = `insert into public.profiles (id, role) values ('${user.id}', 'admin') on conflict (id) do update set role = 'admin';`;

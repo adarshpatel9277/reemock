@@ -7,18 +7,17 @@ import {
   Play,
   Sparkles,
 } from 'lucide-react';
-import { createClient } from '@/lib/supabase/server';
+import { createClient, getCachedUser } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 
 export const dynamic = 'force-dynamic';
 
 export default async function DailyQuizPage() {
-  const supabase = await createClient();
+  const [supabase, user] = await Promise.all([
+    createClient(),
+    getCachedUser(),
+  ]);
   const fallback = hasServiceRoleKey() ? createAdminClient() : null;
-
-  const {
-    data: { user },
-  } = await supabase.auth.getUser();
 
   let { data: quizzes, error } = await supabase
     .from('mock_tests')
@@ -49,7 +48,7 @@ export default async function DailyQuizPage() {
       rawQuizzes.map((q) =>
         countClient
           .from('questions')
-          .select('*', { count: 'exact', head: true })
+          .select('id', { count: 'exact', head: true })
           .eq('test_id', q.id)
       )
     ),

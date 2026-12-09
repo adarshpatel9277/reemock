@@ -1,15 +1,18 @@
-import { createClient } from '@/lib/supabase/server';
+import { createClient, getCachedUser } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import { getActiveEnrollments, hasContentAccess } from '@/lib/access';
 import MocksCatalogClient from '@/components/MocksCatalogClient';
 
 export const dynamic = 'force-dynamic';
 
+const TEST_SELECT =
+  'id, exam_id, batch_id, title, test_type, duration_minutes, positive_marks, negative_marks, year, shift, is_free, is_published, created_at, exams(id, name, slug, category_id, exam_categories(id, name, slug))';
+
 export default async function MocksPage() {
-  const supabase = await createClient();
-  const {
-    data: { user },
-  } = await supabase.auth.getUser();
+  const [supabase, user] = await Promise.all([
+    createClient(),
+    getCachedUser(),
+  ]);
 
   const [activeEnrollments, categoriesRes, examsRes, testsRes] =
     await Promise.all([
@@ -25,9 +28,7 @@ export default async function MocksPage() {
         .order('name', { ascending: true }),
       supabase
         .from('mock_tests')
-        .select(
-          'id, exam_id, batch_id, title, test_type, duration_minutes, positive_marks, negative_marks, year, shift, is_free, is_published, created_at, exams(id, name, slug, category_id, exam_categories(id, name, slug))'
-        )
+        .select(`${TEST_SELECT}, questions(count)`)
         .eq('is_published', true)
         .order('created_at', { ascending: false }),
     ]);
@@ -36,49 +37,69 @@ export default async function MocksPage() {
 
   let rawTests = testsRes.data ?? [];
   let testsError = testsRes.error?.message ?? null;
+  let categories = categoriesRes.data ?? [];
+  let exams = examsRes.data ?? [];
 
-  if (testsRes.error && fallbackClient) {
-    const retry = await fallbackClient
+  if (
+    fallbackClient &&
+    (testsRes.error || categoriesRes.error || examsRes.error)
+  ) {
+    const [tRetry, cRetry, eRetry] = await Promise.all([
+      testsRes.error
+        ? fallbackClient
+            .from('mock_tests')
+            .select(`${TEST_SELECT}, questions(count)`)
+            .eq('is_published', true)
+            .order('created_at', { ascending: false })
+        : Promise.resolve(testsRes),
+      categoriesRes.error
+        ? fallbackClient
+            .from('exam_categories')
+            .select('id, name, slug, display_order')
+            .order('display_order', { ascending: true })
+        : Promise.resolve(categoriesRes),
+      examsRes.error
+        ? fallbackClient
+            .from('exams')
+            .select('id, category_id, name, slug')
+            .eq('is_active', true)
+            .order('name', { ascending: true })
+        : Promise.resolve(examsRes),
+    ]);
+    rawTests = tRetry.data ?? [];
+    testsError = tRetry.error?.message ?? null;
+    categories = cRetry.data ?? [];
+    exams = eRetry.data ?? [];
+  }
+
+  // Fallback without embedded count if relationship count errored
+  if (testsError) {
+    const readClient = fallbackClient ?? supabase;
+    const plainRes = await readClient
       .from('mock_tests')
-      .select(
-        'id, exam_id, batch_id, title, test_type, duration_minutes, positive_marks, negative_marks, year, shift, is_free, is_published, created_at, exams(id, name, slug, category_id, exam_categories(id, name, slug))'
-      )
+      .select(TEST_SELECT)
       .eq('is_published', true)
       .order('created_at', { ascending: false });
-    rawTests = retry.data ?? [];
-    testsError = retry.error?.message ?? null;
+
+    if (!plainRes.error) {
+      rawTests = plainRes.data ?? [];
+      testsError = null;
+      const counts = await Promise.all(
+        rawTests.map((t) =>
+          readClient
+            .from('questions')
+            .select('id', { count: 'exact', head: true })
+            .eq('test_id', t.id)
+        )
+      );
+      rawTests = rawTests.map((t, i) => ({
+        ...t,
+        questions: [{ count: counts[i]?.count ?? 0 }],
+      }));
+    }
   }
 
-  let categories = categoriesRes.data ?? [];
-  if (categoriesRes.error && fallbackClient) {
-    const retry = await fallbackClient
-      .from('exam_categories')
-      .select('id, name, slug, display_order')
-      .order('display_order', { ascending: true });
-    categories = retry.data ?? [];
-  }
-
-  let exams = examsRes.data ?? [];
-  if (examsRes.error && fallbackClient) {
-    const retry = await fallbackClient
-      .from('exams')
-      .select('id, category_id, name, slug')
-      .eq('is_active', true)
-      .order('name', { ascending: true });
-    exams = retry.data ?? [];
-  }
-
-  const countClient = fallbackClient ?? supabase;
-  const questionCounts = await Promise.all(
-    rawTests.map((t) =>
-      countClient
-        .from('questions')
-        .select('*', { count: 'exact', head: true })
-        .eq('test_id', t.id)
-    )
-  );
-
-  const enrichedTests = rawTests.map((test, idx) => ({
+  const enrichedTests = rawTests.map((test) => ({
     id: test.id,
     exam_id: test.exam_id,
     batch_id: test.batch_id,
@@ -93,7 +114,9 @@ export default async function MocksPage() {
     examName: test.exams?.name ?? '',
     categoryId: test.exams?.category_id ?? test.exams?.exam_categories?.id ?? null,
     categoryName: test.exams?.exam_categories?.name ?? '',
-    questionCount: questionCounts[idx]?.count ?? 0,
+    questionCount: Array.isArray(test.questions)
+      ? Number(test.questions[0]?.count ?? 0)
+      : 0,
     unlocked: hasContentAccess(activeEnrollments, {
       is_free: test.is_free,
       batch_id: test.batch_id,

@@ -1,17 +1,27 @@
 import Link from 'next/link';
 import { notFound, redirect } from 'next/navigation';
 import { ArrowLeft, Crown, Lock } from 'lucide-react';
-import { createClient } from '@/lib/supabase/server';
+import { createClient, getCachedUserProfile } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
-import { canAccessContent } from '@/lib/access';
+import { getActiveEnrollments, hasContentAccess } from '@/lib/access';
 import CbtTestEngine from '@/components/CbtTestEngine';
 import LiveCountdownWait from '@/components/LiveCountdownWait';
 
 export const dynamic = 'force-dynamic';
 
 export default async function TestPage({ params, searchParams }) {
-  const { testId } = await params;
-  const resolvedSearch = await searchParams;
+  const [{ testId }, resolvedSearch, supabase, { user, profile }] =
+    await Promise.all([
+      params,
+      searchParams,
+      createClient(),
+      getCachedUserProfile(),
+    ]);
+
+  if (!user) {
+    redirect(`/sign-in?next=/test/${testId}`);
+  }
+
   const isReattemptRequested =
     resolvedSearch?.mode === 'reattempt' && Boolean(resolvedSearch?.from);
   const fromAttemptId = isReattemptRequested ? String(resolvedSearch.from) : null;
@@ -19,26 +29,67 @@ export default async function TestPage({ params, searchParams }) {
     ? String(resolvedSearch.challenge)
     : null;
 
-  const supabase = await createClient();
   const fallback = hasServiceRoleKey() ? createAdminClient() : null;
+  const serverRead = fallback ?? supabase;
 
-  const {
-    data: { user },
-  } = await supabase.auth.getUser();
+  // Run all independent reads in parallel to avoid waterfalls.
+  // Questions intentionally omit correct_option, explanation_en, and explanation_hi.
+  const [
+    testRes,
+    activeEnrollments,
+    questionsRes,
+    bookmarksRes,
+    prevAttemptRes,
+    prevAnswersRes,
+    keyRes,
+    challengeRes,
+  ] = await Promise.all([
+    supabase
+      .from('mock_tests')
+      .select(
+        'id, exam_id, batch_id, title, test_type, duration_minutes, positive_marks, negative_marks, is_free, is_published, is_live, live_starts_at, live_ends_at, is_daily_quiz'
+      )
+      .eq('id', testId)
+      .maybeSingle(),
+    getActiveEnrollments(supabase, user.id),
+    supabase
+      .from('questions')
+      .select(
+        'id, test_id, section_name, question_order, question_en, question_hi, options_en, options_hi, image_url'
+      )
+      .eq('test_id', testId)
+      .order('question_order', { ascending: true }),
+    supabase.from('bookmarks').select('question_id').eq('user_id', user.id),
+    fromAttemptId
+      ? supabase
+          .from('test_attempts')
+          .select('id, user_id, test_id')
+          .eq('id', fromAttemptId)
+          .eq('user_id', user.id)
+          .eq('test_id', testId)
+          .maybeSingle()
+      : Promise.resolve({ data: null }),
+    fromAttemptId
+      ? supabase
+          .from('attempt_answers')
+          .select('question_id, selected_option')
+          .eq('attempt_id', fromAttemptId)
+      : Promise.resolve({ data: [] }),
+    fromAttemptId
+      ? serverRead
+          .from('questions')
+          .select('id, correct_option')
+          .eq('test_id', testId)
+      : Promise.resolve({ data: [] }),
+    challengeAttemptId
+      ? supabase.rpc('get_challenge_summary', {
+          p_attempt_id: challengeAttemptId,
+        })
+      : Promise.resolve({ data: null, error: null }),
+  ]);
 
-  if (!user) {
-    redirect(`/sign-in?next=/test/${testId}`);
-  }
-
-  let { data: test, error: testError } = await supabase
-    .from('mock_tests')
-    .select(
-      'id, exam_id, batch_id, title, test_type, duration_minutes, positive_marks, negative_marks, is_free, is_published, is_live, live_starts_at, live_ends_at, is_daily_quiz'
-    )
-    .eq('id', testId)
-    .maybeSingle();
-
-  if (testError && fallback) {
+  let test = testRes.data;
+  if (testRes.error && fallback) {
     const retry = await fallback
       .from('mock_tests')
       .select(
@@ -67,7 +118,7 @@ export default async function TestPage({ params, searchParams }) {
     );
   }
 
-  const allowed = await canAccessContent(supabase, user.id, {
+  const allowed = hasContentAccess(activeEnrollments, {
     is_free: test.is_free,
     batch_id: test.batch_id,
   });
@@ -107,26 +158,6 @@ export default async function TestPage({ params, searchParams }) {
     );
   }
 
-  // Intentionally omit correct_option, explanation_en, and explanation_hi so answers are never sent to the test client.
-  const [questionsRes, profileRes, bookmarksRes] = await Promise.all([
-    supabase
-      .from('questions')
-      .select(
-        'id, test_id, section_name, question_order, question_en, question_hi, options_en, options_hi, image_url'
-      )
-      .eq('test_id', test.id)
-      .order('question_order', { ascending: true }),
-    supabase
-      .from('profiles')
-      .select('preferred_lang')
-      .eq('id', user.id)
-      .maybeSingle(),
-    supabase
-      .from('bookmarks')
-      .select('question_id')
-      .eq('user_id', user.id),
-  ]);
-
   let questions = questionsRes.data ?? [];
   if (questionsRes.error && fallback) {
     const retryQ = await fallback
@@ -140,74 +171,42 @@ export default async function TestPage({ params, searchParams }) {
   }
 
   let isReattempt = false;
-  if (fromAttemptId && questions.length > 0) {
-    const { data: prevAttempt } = await supabase
-      .from('test_attempts')
-      .select('id, user_id, test_id')
-      .eq('id', fromAttemptId)
-      .eq('user_id', user.id)
-      .eq('test_id', test.id)
-      .maybeSingle();
+  if (prevAttemptRes.data && questions.length > 0) {
+    isReattempt = true;
+    const selectedByQ = new Map();
+    (prevAnswersRes.data ?? []).forEach((row) => {
+      selectedByQ.set(row.question_id, row.selected_option);
+    });
 
-    if (prevAttempt) {
-      isReattempt = true;
-      const serverRead = fallback ?? supabase;
-      const [prevAnswersRes, keyRes] = await Promise.all([
-        supabase
-          .from('attempt_answers')
-          .select('question_id, selected_option')
-          .eq('attempt_id', prevAttempt.id),
-        serverRead
-          .from('questions')
-          .select('id, correct_option')
-          .eq('test_id', test.id),
-      ]);
+    const correctByQ = new Map();
+    (keyRes.data ?? []).forEach((row) => {
+      correctByQ.set(row.id, row.correct_option);
+    });
 
-      const selectedByQ = new Map();
-      (prevAnswersRes.data ?? []).forEach((row) => {
-        selectedByQ.set(row.question_id, row.selected_option);
-      });
-
-      const correctByQ = new Map();
-      (keyRes.data ?? []).forEach((row) => {
-        correctByQ.set(row.id, row.correct_option);
-      });
-
-      questions = questions.filter((q) => {
-        const selected = selectedByQ.get(q.id);
-        const correct = correctByQ.get(q.id);
-        return (
-          selected === null ||
-          selected === undefined ||
-          Number(selected) !== Number(correct)
-        );
-      });
-    }
+    questions = questions.filter((q) => {
+      const selected = selectedByQ.get(q.id);
+      const correct = correctByQ.get(q.id);
+      return (
+        selected === null ||
+        selected === undefined ||
+        Number(selected) !== Number(correct)
+      );
+    });
   }
 
-  let challengeSummary = null;
-  if (challengeAttemptId) {
-    try {
-      const { data: rpcData, error: rpcErr } = await supabase.rpc(
-        'get_challenge_summary',
-        { p_attempt_id: challengeAttemptId }
-      );
-      const raw = Array.isArray(rpcData) ? rpcData[0] : rpcData;
-      if (!rpcErr && raw) {
-        challengeSummary = raw;
-      } else if (rpcErr && fallback) {
-        const retryRpc = await fallback.rpc('get_challenge_summary', {
-          p_attempt_id: challengeAttemptId,
-        });
-        const retryRaw = Array.isArray(retryRpc.data)
-          ? retryRpc.data[0]
-          : retryRpc.data;
-        if (!retryRpc.error && retryRaw) {
-          challengeSummary = retryRaw;
-        }
-      }
-    } catch {
-      challengeSummary = null;
+  let challengeSummary = Array.isArray(challengeRes.data)
+    ? challengeRes.data[0] ?? null
+    : challengeRes.data ?? null;
+
+  if (challengeAttemptId && challengeRes.error && fallback) {
+    const retryRpc = await fallback.rpc('get_challenge_summary', {
+      p_attempt_id: challengeAttemptId,
+    });
+    const retryRaw = Array.isArray(retryRpc.data)
+      ? retryRpc.data[0]
+      : retryRpc.data;
+    if (!retryRpc.error && retryRaw) {
+      challengeSummary = retryRaw;
     }
   }
 
@@ -220,7 +219,7 @@ export default async function TestPage({ params, searchParams }) {
       test={test}
       questions={questions}
       userId={user.id}
-      initialLang={profileRes.data?.preferred_lang ?? 'en'}
+      initialLang={profile?.preferred_lang ?? 'en'}
       initialBookmarkedIds={initialBookmarkedIds}
       isReattempt={isReattempt}
       challengeSummary={challengeSummary}

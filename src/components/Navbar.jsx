@@ -12,26 +12,12 @@ import {
   Terminal,
   Trophy,
 } from 'lucide-react';
-import { createClient } from '@/lib/supabase/server';
-import { getUserRole } from '@/lib/supabase/admin';
+import { getCachedUserProfile } from '@/lib/supabase/server';
 import SignOutButton from '@/components/SignOutButton';
 
 export default async function Navbar() {
-  let user = null;
-  let isAdmin = false;
-
-  try {
-    const supabase = await createClient();
-    const { data } = await supabase.auth.getUser();
-    user = data?.user ?? null;
-
-    if (user) {
-      const role = await getUserRole(supabase, user.id);
-      isAdmin = role === 'admin';
-    }
-  } catch {
-    user = null;
-  }
+  const { user, role } = await getCachedUserProfile();
+  const isAdmin = role === 'admin';
 
   return (
     <header className="no-print sticky top-0 z-40 border-b border-slate-800/80 bg-slate-950/90 backdrop-blur-md">
