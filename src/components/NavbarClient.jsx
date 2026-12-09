@@ -196,7 +196,7 @@ export default function NavbarClient({ isLoggedIn = false, role = null }) {
             </div>
           ) : (
             <Link
-              href="/sign-in"
+              href="/login"
               className="inline-flex items-center gap-1.5 rounded-full border border-blue-200 bg-white px-4 py-1.5 text-xs font-semibold text-[#101827] shadow-xs transition hover:border-[#F36B21]/60 hover:bg-[#FFF4EC]"
             >
               <User className="h-3.5 w-3.5 text-blue-600" />
@@ -216,7 +216,7 @@ export default function NavbarClient({ isLoggedIn = false, role = null }) {
           </button>
           {!isLoggedIn && (
             <Link
-              href="/sign-in"
+              href="/login"
               className="inline-flex items-center gap-1 rounded-full bg-[#101827] px-3 py-1.5 text-xs font-semibold text-white"
             >
               <User className="h-3.5 w-3.5" />
@@ -332,14 +332,14 @@ export default function NavbarClient({ isLoggedIn = false, role = null }) {
             ) : (
               <div className="flex gap-2 pt-2">
                 <Link
-                  href="/sign-in"
+                  href="/login"
                   onClick={() => setMobileOpen(false)}
                   className="flex-1 rounded-full border border-slate-200 px-4 py-2 text-center text-xs font-semibold text-[#101827]"
                 >
                   Sign In
                 </Link>
                 <Link
-                  href="/sign-up"
+                  href="/signup"
                   onClick={() => setMobileOpen(false)}
                   className="flex-1 rounded-full bg-[#F36B21] px-4 py-2 text-center text-xs font-semibold text-white"
                 >

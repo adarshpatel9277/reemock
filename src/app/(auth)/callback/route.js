@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
 import { createClient } from '@/lib/supabase/server';
+import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 
 export async function GET(request) {
   const { searchParams, origin } = new URL(request.url);
@@ -12,11 +13,64 @@ export async function GET(request) {
 
   if (code) {
     const supabase = await createClient();
-    const { error } = await supabase.auth.exchangeCodeForSession(code);
+    const { data, error } = await supabase.auth.exchangeCodeForSession(code);
+
     if (!error) {
-      return NextResponse.redirect(`${origin}${nextPath}`);
+      let user = data?.user ?? null;
+      if (!user) {
+        const userRes = await supabase.auth.getUser();
+        user = userRes.data?.user ?? null;
+      }
+
+      let isFirstTimeGoogle = false;
+
+      if (user) {
+        const db = hasServiceRoleKey() ? createAdminClient() : supabase;
+        const googleName = String(
+          user.user_metadata?.full_name || user.user_metadata?.name || ''
+        ).trim();
+
+        const { data: existingProfile } = await db
+          .from('profiles')
+          .select('id, full_name')
+          .eq('id', user.id)
+          .maybeSingle();
+
+        if (!existingProfile) {
+          await db
+            .from('profiles')
+            .insert({ id: user.id, full_name: googleName || null });
+        } else if (!existingProfile.full_name && googleName) {
+          await db
+            .from('profiles')
+            .update({ full_name: googleName })
+            .eq('id', user.id);
+        }
+
+        const isGoogleProvider =
+          user.app_metadata?.provider === 'google' ||
+          (Array.isArray(user.app_metadata?.providers) &&
+            user.app_metadata.providers.includes('google'));
+
+        const createdMs = user.created_at
+          ? new Date(user.created_at).getTime()
+          : 0;
+        const isNewlyCreated =
+          createdMs > 0 && Date.now() - createdMs < 2 * 60 * 1000;
+
+        isFirstTimeGoogle = Boolean(
+          isGoogleProvider && (!existingProfile || isNewlyCreated)
+        );
+      }
+
+      const redirectUrl = new URL(`${origin}${nextPath}`);
+      if (isFirstTimeGoogle) {
+        redirectUrl.searchParams.set('welcome_google', '1');
+      }
+
+      return NextResponse.redirect(redirectUrl.toString());
     }
   }
 
-  return NextResponse.redirect(`${origin}/sign-in?error=oauth_failed`);
+  return NextResponse.redirect(`${origin}/login?error=oauth_failed`);
 }

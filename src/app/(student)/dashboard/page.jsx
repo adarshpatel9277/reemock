@@ -26,14 +26,17 @@ import {
 } from '@/lib/analytics';
 import StudentAnalyticsClient from '@/components/StudentAnalyticsClient';
 import FreeTrialBanner from '@/components/FreeTrialBanner';
+import GoogleNameConfirmModal from '@/components/GoogleNameConfirmModal';
 
 export const dynamic = 'force-dynamic';
 
-export default async function DashboardPage() {
-  const [supabase, { user, profile }] = await Promise.all([
+export default async function DashboardPage({ searchParams }) {
+  const [supabase, { user, profile }, resolvedSearch] = await Promise.all([
     createClient(),
     getCachedUserProfile(),
+    searchParams,
   ]);
+  const showWelcomeGoogle = resolvedSearch?.welcome_google === '1';
 
   if (!user) {
     redirect('/sign-in');
@@ -153,6 +156,16 @@ export default async function DashboardPage() {
 
   return (
     <div className="space-y-8">
+      <GoogleNameConfirmModal
+        userId={user.id}
+        initialName={
+          profile?.full_name ||
+          user.user_metadata?.full_name ||
+          user.user_metadata?.name ||
+          ''
+        }
+        showWelcome={showWelcomeGoogle}
+      />
       {showTrialBanner && <FreeTrialBanner userLoggedIn />}
       {/* Header */}
       <div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-slate-800 bg-slate-900/80 p-6">

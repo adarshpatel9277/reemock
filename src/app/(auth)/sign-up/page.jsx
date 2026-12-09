@@ -1,10 +1,10 @@
 import { Suspense } from 'react';
-import AuthForm from '@/components/AuthForm';
+import AuthExperience from '@/components/AuthExperience';
 
 export default function SignUpPage() {
   return (
-    <Suspense fallback={<div className="min-h-screen bg-slate-950" />}>
-      <AuthForm mode="signup" />
+    <Suspense fallback={<div className="min-h-screen bg-[#F3F8FF]" />}>
+      <AuthExperience initialMode="signup" />
     </Suspense>
   );
 }
