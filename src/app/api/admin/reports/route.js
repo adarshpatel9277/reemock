@@ -4,6 +4,7 @@ import {
   createAdminClient,
   getUserRole,
   hasServiceRoleKey,
+  isStaffRole,
 } from '@/lib/supabase/admin';
 
 export async function PATCH(request) {
@@ -18,7 +19,7 @@ export async function PATCH(request) {
     }
 
     const role = await getUserRole(supabase, user.id);
-    if (role !== 'admin') {
+    if (!isStaffRole(role)) {
       return NextResponse.json({ error: 'Forbidden' }, { status: 403 });
     }
 

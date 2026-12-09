@@ -3,7 +3,14 @@
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { useRouter, useSearchParams } from 'next/navigation';
-import { ArrowRight, Lock, Mail, Terminal, User } from 'lucide-react';
+import {
+  AlertTriangle,
+  ArrowRight,
+  Lock,
+  Mail,
+  Terminal,
+  User,
+} from 'lucide-react';
 import { createClient } from '@/lib/supabase/client';
 
 export default function AuthForm({ mode }) {
@@ -15,6 +22,9 @@ export default function AuthForm({ mode }) {
     rawNext && rawNext.startsWith('/') && !rawNext.startsWith('//')
       ? rawNext
       : '/dashboard';
+
+  const reason = searchParams.get('reason');
+  const kickedFromDevice = reason === 'another_device';
 
   const [fullName, setFullName] = useState('');
   const [email, setEmail] = useState('');
@@ -37,6 +47,22 @@ export default function AuthForm({ mode }) {
       }
     }
   }, [searchParams]);
+
+  async function claimDeviceSession() {
+    try {
+      const res = await fetch('/api/auth/session-lock', {
+        method: 'POST',
+        cache: 'no-store',
+      });
+      if (!res.ok) return;
+      const data = await res.json();
+      if (data?.token) {
+        window.localStorage.setItem('nullmock_device_token', data.token);
+      }
+    } catch {
+      // Ignore transient errors on device lock
+    }
+  }
 
   async function tryClaimStoredReferral() {
     try {
@@ -81,7 +107,7 @@ export default function AuthForm({ mode }) {
           await supabase
             .from('profiles')
             .upsert({ id: data.user.id, full_name: fullName.trim() });
-          await tryClaimStoredReferral();
+          await Promise.all([claimDeviceSession(), tryClaimStoredReferral()]);
           router.push(nextPath);
           router.refresh();
           return;
@@ -101,7 +127,7 @@ export default function AuthForm({ mode }) {
           return;
         }
 
-        await tryClaimStoredReferral();
+        await Promise.all([claimDeviceSession(), tryClaimStoredReferral()]);
         router.push(nextPath);
         router.refresh();
       }
@@ -116,6 +142,11 @@ export default function AuthForm({ mode }) {
     setError('');
     setGoogleLoading(true);
     try {
+      try {
+        window.localStorage.removeItem('nullmock_device_token');
+      } catch {
+        // Ignore storage error
+      }
       const supabase = createClient();
       const { error: oauthError } = await supabase.auth.signInWithOAuth({
         provider: 'google',
@@ -158,6 +189,16 @@ export default function AuthForm({ mode }) {
             ? 'Start practicing bilingual CBT mock tests and PYQs.'
             : 'Sign in to resume your mock tests and track accuracy.'}
         </p>
+
+        {kickedFromDevice && (
+          <div className="mt-4 flex items-start gap-2.5 rounded-xl border border-amber-500/40 bg-amber-500/10 px-4 py-3 text-sm text-amber-200">
+            <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0 text-amber-400" />
+            <span>
+              You were signed out because your account was logged in on another
+              device.
+            </span>
+          </div>
+        )}
 
         {error && (
           <div className="mt-4 rounded-xl border border-rose-500/40 bg-rose-500/10 px-4 py-3 text-sm text-rose-200">

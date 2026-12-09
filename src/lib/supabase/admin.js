@@ -24,6 +24,11 @@ export function createAdminClient() {
   );
 }
 
+export function isStaffRole(role) {
+  const normalized = role ? String(role).trim().toLowerCase() : '';
+  return normalized === 'admin' || normalized === 'teacher';
+}
+
 export async function getUserRole(supabase, userId) {
   if (!userId) return null;
 

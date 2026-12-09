@@ -1,0 +1,96 @@
+'use client';
+
+import { useEffect, useRef } from 'react';
+import { usePathname, useRouter } from 'next/navigation';
+import { createClient } from '@/lib/supabase/client';
+
+const STORAGE_KEY = 'nullmock_device_token';
+
+function isStaff(role) {
+  return role === 'admin' || role === 'teacher';
+}
+
+export default function SingleDeviceGuard({ userId, role }) {
+  const pathname = usePathname();
+  const router = useRouter();
+  const checkingRef = useRef(false);
+
+  useEffect(() => {
+    if (!userId || isStaff(role) || typeof window === 'undefined') {
+      return undefined;
+    }
+
+    let cancelled = false;
+
+    async function verifyOrClaim() {
+      if (checkingRef.current || cancelled) return;
+      checkingRef.current = true;
+
+      try {
+        let localToken = '';
+        try {
+          localToken = window.localStorage.getItem(STORAGE_KEY) || '';
+        } catch {
+          return;
+        }
+
+        if (!localToken) {
+          const res = await fetch('/api/auth/session-lock', {
+            method: 'POST',
+            cache: 'no-store',
+          });
+          if (!res.ok || cancelled) return;
+          const data = await res.json();
+          if (isStaff(data?.role)) return;
+          if (data?.token) {
+            try {
+              window.localStorage.setItem(STORAGE_KEY, data.token);
+            } catch {
+              // Ignore storage write error
+            }
+          }
+          return;
+        }
+
+        const res = await fetch('/api/auth/session-lock', {
+          method: 'GET',
+          headers: { 'x-device-token': localToken },
+          cache: 'no-store',
+        });
+
+        if (!res.ok || cancelled) return;
+        const data = await res.json();
+
+        if (isStaff(data?.role)) return;
+
+        if (data?.valid === false) {
+          try {
+            window.localStorage.removeItem(STORAGE_KEY);
+          } catch {
+            // Ignore storage clear error
+          }
+          const supabase = createClient();
+          await supabase.auth.signOut();
+          if (!cancelled) {
+            router.replace('/sign-in?reason=another_device');
+            router.refresh();
+          }
+        }
+      } catch {
+        // Ignore transient network errors
+      } finally {
+        checkingRef.current = false;
+      }
+    }
+
+    verifyOrClaim();
+    window.addEventListener('focus', verifyOrClaim);
+
+    return () => {
+      cancelled = true;
+      window.removeEventListener('focus', verifyOrClaim);
+    };
+  }, [userId, role, pathname, router]);
+
+  return null;
+}

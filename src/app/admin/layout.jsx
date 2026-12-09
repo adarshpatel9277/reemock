@@ -11,6 +11,7 @@ import {
 } from 'lucide-react';
 import Navbar from '@/components/Navbar';
 import { getCachedUserProfile } from '@/lib/supabase/server';
+import { isStaffRole } from '@/lib/supabase/admin';
 
 export const dynamic = 'force-dynamic';
 
@@ -22,7 +23,7 @@ export default async function AdminLayout({ children }) {
     redirect('/sign-in?next=/admin');
   }
 
-  if (normalizedRole !== 'admin') {
+  if (!isStaffRole(normalizedRole)) {
     const fixSql = `insert into public.profiles (id, role) values ('${user.id}', 'admin') on conflict (id) do update set role = 'admin';`;
 
     return (
@@ -39,8 +40,8 @@ export default async function AdminLayout({ children }) {
                   Admin Access Required
                 </h1>
                 <p className="text-xs text-slate-400">
-                  Your account does not currently have `role = &apos;admin&apos;` in
-                  `public.profiles`.
+                  Your account does not currently have `role = &apos;admin&apos;`
+                  or `&apos;teacher&apos;` in `public.profiles`.
                 </p>
               </div>
             </div>
@@ -102,7 +103,8 @@ export default async function AdminLayout({ children }) {
       <div className="border-b border-slate-800 bg-slate-900/60">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center gap-2 px-4 py-3 sm:px-6">
           <span className="mr-2 inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-indigo-400">
-            <ShieldCheck className="h-4 w-4" /> Admin
+            <ShieldCheck className="h-4 w-4" />
+            <span>{normalizedRole === 'admin' ? 'Admin' : 'Teacher'}</span>
           </span>
           <Link
             href="/admin"
@@ -125,13 +127,15 @@ export default async function AdminLayout({ children }) {
             <FileUp className="h-3.5 w-3.5" />
             <span>PYQ PDFs</span>
           </Link>
-          <Link
-            href="/admin/batches"
-            className="inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold text-slate-300 hover:bg-slate-800 hover:text-white"
-          >
-            <Crown className="h-3.5 w-3.5" />
-            <span>Batches &amp; Passes</span>
-          </Link>
+          {normalizedRole === 'admin' && (
+            <Link
+              href="/admin/batches"
+              className="inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold text-slate-300 hover:bg-slate-800 hover:text-white"
+            >
+              <Crown className="h-3.5 w-3.5" />
+              <span>Batches &amp; Passes</span>
+            </Link>
+          )}
         </div>
       </div>
 

@@ -1,10 +1,19 @@
-import { createClient } from '@/lib/supabase/server';
+import { redirect } from 'next/navigation';
+import { createClient, getCachedUserProfile } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import AdminBatchesClient from '@/components/AdminBatchesClient';
 
 export const dynamic = 'force-dynamic';
 
 export default async function AdminBatchesPage() {
+  const { user, role } = await getCachedUserProfile();
+  if (!user) {
+    redirect('/sign-in?next=/admin/batches');
+  }
+  if (role !== 'admin') {
+    redirect('/admin');
+  }
+
   const supabase = await createClient();
   const db = hasServiceRoleKey() ? createAdminClient() : supabase;
 

@@ -14,11 +14,12 @@ import {
   Trophy,
 } from 'lucide-react';
 import { getCachedUserProfile } from '@/lib/supabase/server';
+import { isStaffRole } from '@/lib/supabase/admin';
 import SignOutButton from '@/components/SignOutButton';
 
 export default async function Navbar() {
   const { user, role } = await getCachedUserProfile();
-  const isAdmin = role === 'admin';
+  const isStaff = isStaffRole(role);
 
   return (
     <header className="no-print sticky top-0 z-40 border-b border-slate-800/80 bg-slate-950/90 backdrop-blur-md">
@@ -103,13 +104,13 @@ export default async function Navbar() {
                 <Gift className="h-4 w-4 text-emerald-400" />
                 <span>Refer &amp; Earn</span>
               </Link>
-              {isAdmin && (
+              {isStaff && (
                 <Link
                   href="/admin"
                   className="inline-flex items-center gap-1.5 rounded-lg border border-indigo-500/40 bg-indigo-500/15 px-2.5 py-1.5 text-xs font-semibold text-indigo-200 transition hover:bg-indigo-500/25 sm:text-sm"
                 >
                   <ShieldCheck className="h-4 w-4 text-indigo-400" />
-                  <span>Admin Panel</span>
+                  <span>{role === 'admin' ? 'Admin Panel' : 'Teacher Panel'}</span>
                 </Link>
               )}
               <SignOutButton />

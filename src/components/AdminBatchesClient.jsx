@@ -2,7 +2,6 @@
 
 import { useState } from 'react';
 import { CheckCircle2, Edit3, Plus, Sparkles, Tag } from 'lucide-react';
-import { createClient } from '@/lib/supabase/client';
 
 function toSlug(text) {
   return text
@@ -73,7 +72,6 @@ export default function AdminBatchesClient({
     setErrorMsg('');
 
     try {
-      const supabase = createClient();
       const payload = {
         exam_id: planType === 'all_access_pass' ? null : examId || null,
         title: title.trim(),
@@ -85,53 +83,49 @@ export default function AdminBatchesClient({
         is_published: isPublished,
       };
 
+      const res = await fetch('/api/admin/batches', {
+        method: editingId ? 'PATCH' : 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          kind: 'batch',
+          ...(editingId ? { id: editingId } : {}),
+          payload,
+        }),
+      });
+      const result = await res.json();
+      if (!res.ok || !result?.batch) {
+        setErrorMsg(result?.error || 'Failed to save batch.');
+        return;
+      }
+
+      const data = result.batch;
       if (editingId) {
-        const { data, error } = await supabase
-          .from('batches')
-          .update(payload)
-          .eq('id', editingId)
-          .select('*, exams(name)')
-          .single();
-
-        if (error) {
-          setErrorMsg(error.message);
-          return;
-        }
-
         setBatches((prev) =>
           prev.map((b) => (b.id === editingId ? data : b))
         );
         setStatusMsg(`Updated "${data.title}".`);
-        resetForm();
       } else {
-        const { data, error } = await supabase
-          .from('batches')
-          .insert(payload)
-          .select('*, exams(name)')
-          .single();
-
-        if (error) {
-          setErrorMsg(error.message);
-          return;
-        }
-
         setBatches((prev) => [data, ...prev]);
         setStatusMsg(`Created "${data.title}".`);
-        resetForm();
       }
+      resetForm();
     } finally {
       setSaving(false);
     }
   }
 
   async function togglePublish(batch) {
-    const supabase = createClient();
-    const { error } = await supabase
-      .from('batches')
-      .update({ is_published: !batch.is_published })
-      .eq('id', batch.id);
+    const res = await fetch('/api/admin/batches', {
+      method: 'PATCH',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        kind: 'batch',
+        id: batch.id,
+        payload: { is_published: !batch.is_published },
+      }),
+    });
 
-    if (!error) {
+    if (res.ok) {
       setBatches((prev) =>
         prev.map((b) =>
           b.id === batch.id ? { ...b, is_published: !b.is_published } : b
@@ -147,43 +141,49 @@ export default function AdminBatchesClient({
     setErrorMsg('');
 
     try {
-      const supabase = createClient();
-      const { data, error } = await supabase
-        .from('coupons')
-        .insert({
-          code: couponCode.trim().toUpperCase(),
-          discount_type: discountType,
-          discount_value: Number(discountValue),
-          max_uses: maxUses ? Number(maxUses) : null,
-          used_count: 0,
-          expires_at: expiresAt ? new Date(expiresAt).toISOString() : null,
-          is_active: true,
-        })
-        .select('*')
-        .single();
-
-      if (error) {
-        setErrorMsg(error.message);
+      const res = await fetch('/api/admin/batches', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          kind: 'coupon',
+          payload: {
+            code: couponCode.trim().toUpperCase(),
+            discount_type: discountType,
+            discount_value: Number(discountValue),
+            max_uses: maxUses ? Number(maxUses) : null,
+            used_count: 0,
+            expires_at: expiresAt ? new Date(expiresAt).toISOString() : null,
+            is_active: true,
+          },
+        }),
+      });
+      const result = await res.json();
+      if (!res.ok || !result?.coupon) {
+        setErrorMsg(result?.error || 'Failed to create coupon.');
         return;
       }
 
-      setCoupons((prev) => [data, ...prev]);
+      setCoupons((prev) => [result.coupon, ...prev]);
       setCouponCode('');
       setExpiresAt('');
-      setStatusMsg(`Created coupon code "${data.code}".`);
+      setStatusMsg(`Created coupon code "${result.coupon.code}".`);
     } finally {
       setSavingCoupon(false);
     }
   }
 
   async function toggleCouponActive(coupon) {
-    const supabase = createClient();
-    const { error } = await supabase
-      .from('coupons')
-      .update({ is_active: !coupon.is_active })
-      .eq('id', coupon.id);
+    const res = await fetch('/api/admin/batches', {
+      method: 'PATCH',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        kind: 'coupon',
+        id: coupon.id,
+        payload: { is_active: !coupon.is_active },
+      }),
+    });
 
-    if (!error) {
+    if (res.ok) {
       setCoupons((prev) =>
         prev.map((c) =>
           c.id === coupon.id ? { ...c, is_active: !c.is_active } : c

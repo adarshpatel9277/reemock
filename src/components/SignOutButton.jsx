@@ -12,6 +12,11 @@ export default function SignOutButton({ className = '' }) {
   async function handleSignOut() {
     setLoading(true);
     try {
+      try {
+        window.localStorage.removeItem('nullmock_device_token');
+      } catch {
+        // Ignore storage errors
+      }
       const supabase = createClient();
       await supabase.auth.signOut();
       router.push('/sign-in');

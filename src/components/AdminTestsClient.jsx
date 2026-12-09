@@ -7,13 +7,20 @@ import {
   Download,
   Edit3,
   FileJson,
+  FileSpreadsheet,
   FolderPlus,
   Plus,
   Radio,
   Sparkles,
   Upload,
+  X,
 } from 'lucide-react';
 import { createClient } from '@/lib/supabase/client';
+import {
+  buildSampleCsvContent,
+  normalizeJsonQuestions,
+  normalizeSheetRows,
+} from '@/lib/questionImport';
 
 function toDatetimeLocalValue(isoString) {
   if (!isoString) return '';
@@ -111,9 +118,11 @@ export default function AdminTestsClient({
   const [qImageUrl, setQImageUrl] = useState('');
   const [qVideoUrl, setQVideoUrl] = useState('');
 
-  // Bulk JSON Upload
+  // Bulk JSON / CSV / Excel Upload
   const [bulkTestId, setBulkTestId] = useState(initialTests[0]?.id ?? '');
   const [bulkBusy, setBulkBusy] = useState(false);
+  const [bulkPreviewRows, setBulkPreviewRows] = useState([]);
+  const [bulkFileName, setBulkFileName] = useState('');
 
   function notify(msg, isError = false) {
     if (isError) {
@@ -363,87 +372,119 @@ export default function AdminTestsClient({
     notify('Added bilingual question successfully.');
   }
 
-  function downloadSampleJson() {
-    const blob = new Blob(
-      [JSON.stringify(SAMPLE_QUESTIONS_TEMPLATE, null, 2)],
-      { type: 'application/json' }
-    );
+  function triggerBlobDownload(filename, content, mimeType) {
+    const blob = new Blob([content], { type: mimeType });
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = 'null-mock-questions-template.json';
+    a.download = filename;
     a.click();
     URL.revokeObjectURL(url);
   }
 
-  async function handleBulkJsonUpload(e) {
+  function downloadSampleJson() {
+    triggerBlobDownload(
+      'null-mock-questions-template.json',
+      JSON.stringify(SAMPLE_QUESTIONS_TEMPLATE, null, 2),
+      'application/json'
+    );
+  }
+
+  function downloadSampleCsv() {
+    triggerBlobDownload(
+      'null-mock-questions-template.csv',
+      buildSampleCsvContent(),
+      'text/csv;charset=utf-8;'
+    );
+  }
+
+  async function handleBulkFileSelect(e) {
     const file = e.target.files?.[0];
     if (!file) return;
-    if (!bulkTestId) {
-      notify('Select a Mock Test for bulk upload first.', true);
+
+    setBulkBusy(true);
+    try {
+      const lowerName = file.name.toLowerCase();
+      let normalized = [];
+
+      if (lowerName.endsWith('.json')) {
+        const parsed = JSON.parse(await file.text());
+        normalized = normalizeJsonQuestions(parsed);
+      } else if (
+        lowerName.endsWith('.csv') ||
+        lowerName.endsWith('.xlsx') ||
+        lowerName.endsWith('.xls')
+      ) {
+        const XLSX = await import('xlsx');
+        let workbook;
+        if (lowerName.endsWith('.csv')) {
+          const text = await file.text();
+          workbook = XLSX.read(text.replace(/^\uFEFF/, ''), { type: 'string' });
+        } else {
+          const buffer = await file.arrayBuffer();
+          workbook = XLSX.read(buffer, { type: 'array' });
+        }
+        const firstSheetName = workbook.SheetNames?.[0];
+        if (!firstSheetName) {
+          throw new Error('No worksheet found inside the uploaded file.');
+        }
+        const rawRows = XLSX.utils.sheet_to_json(
+          workbook.Sheets[firstSheetName],
+          { defval: '' }
+        );
+        normalized = normalizeSheetRows(rawRows);
+      } else {
+        throw new Error('Please upload a .json, .csv, or .xlsx file.');
+      }
+
+      setBulkPreviewRows(normalized);
+      setBulkFileName(file.name);
+      notify(`Parsed ${normalized.length} questions from "${file.name}". Ready to upload.`);
+    } catch (err) {
+      setBulkPreviewRows([]);
+      setBulkFileName('');
+      notify(err.message || 'Failed to parse bulk upload file.', true);
+    } finally {
+      setBulkBusy(false);
       e.target.value = '';
+    }
+  }
+
+  async function handleConfirmBulkUpload() {
+    if (!bulkTestId) {
+      notify('Select a Target Mock Test before uploading.', true);
+      return;
+    }
+    if (bulkPreviewRows.length === 0) {
+      notify('Select a .json, .csv, or .xlsx file first.', true);
       return;
     }
 
     setBulkBusy(true);
     try {
-      const text = await file.text();
-      const parsed = JSON.parse(text);
-      if (!Array.isArray(parsed) || parsed.length === 0) {
-        notify('JSON must be a non-empty array of questions.', true);
-        return;
-      }
-
-      const rows = parsed.map((q, idx) => {
-        if (
-          !q.question_en ||
-          !Array.isArray(q.options_en) ||
-          q.options_en.length !== 4 ||
-          typeof q.correct_option !== 'number' ||
-          q.correct_option < 0 ||
-          q.correct_option > 3
-        ) {
-          throw new Error(
-            `Invalid question at index ${idx}: needs question_en, 4 options_en, and correct_option (0..3).`
-          );
-        }
-
-        return {
-          test_id: bulkTestId,
-          section_name: q.section_name || 'General',
-          chapter_name: q.chapter_name ? String(q.chapter_name) : null,
-          topic_name: q.topic_name ? String(q.topic_name) : null,
-          question_order: Number(q.question_order ?? idx + 1),
-          question_en: String(q.question_en),
-          question_hi: q.question_hi ? String(q.question_hi) : null,
-          options_en: q.options_en.map(String),
-          options_hi:
-            Array.isArray(q.options_hi) && q.options_hi.length === 4
-              ? q.options_hi.map(String)
-              : null,
-          correct_option: q.correct_option,
-          explanation_en: q.explanation_en ? String(q.explanation_en) : null,
-          explanation_hi: q.explanation_hi ? String(q.explanation_hi) : null,
-          image_url: q.image_url ? String(q.image_url) : null,
-          video_solution_url: q.video_solution_url
-            ? String(q.video_solution_url)
-            : null,
-        };
-      });
+      const rows = bulkPreviewRows.map((row) => ({
+        ...row,
+        test_id: bulkTestId,
+      }));
 
       const supabase = createClient();
-      const { error } = await supabase.from('questions').insert(rows);
-      if (error) {
-        notify(error.message, true);
-        return;
+      const chunkSize = 100;
+      for (let i = 0; i < rows.length; i += chunkSize) {
+        const chunk = rows.slice(i, i + chunkSize);
+        const { error } = await supabase.from('questions').insert(chunk);
+        if (error) {
+          notify(error.message, true);
+          return;
+        }
       }
 
       notify(`Bulk uploaded ${rows.length} questions successfully.`);
+      setBulkPreviewRows([]);
+      setBulkFileName('');
     } catch (err) {
-      notify(err.message || 'Failed to parse or upload JSON file.', true);
+      notify(err.message || 'Failed to insert bulk questions.', true);
     } finally {
       setBulkBusy(false);
-      e.target.value = '';
     }
   }
 
@@ -765,28 +806,37 @@ export default function AdminTestsClient({
         </button>
       </form>
 
-      {/* Bulk JSON Uploader */}
+      {/* Bulk Excel / CSV / JSON Uploader */}
       <div className="space-y-4 rounded-2xl border border-indigo-500/40 bg-indigo-950/20 p-5">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
             <h2 className="flex items-center gap-2 text-base font-bold text-white">
-              <FileJson className="h-4 w-4 text-indigo-400" /> Bulk Upload
-              Questions (JSON)
+              <FileSpreadsheet className="h-4 w-4 text-emerald-400" />
+              <span>Bulk Upload Questions (Excel / CSV / JSON)</span>
             </h2>
             <p className="text-xs text-slate-400">
-              Upload a `.json` array of bilingual questions directly into a mock
-              test.
+              Import `.xlsx`, `.csv`, or `.json` files with bilingual columns (`A/B/C/D` or `0..3` correct_option).
             </p>
           </div>
 
-          <button
-            type="button"
-            onClick={downloadSampleJson}
-            className="inline-flex items-center gap-1.5 rounded-xl border border-slate-700 bg-slate-900 px-3 py-1.5 text-xs font-semibold text-slate-200 hover:border-indigo-500"
-          >
-            <Download className="h-3.5 w-3.5" />
-            <span>Download Sample JSON</span>
-          </button>
+          <div className="flex flex-wrap items-center gap-2">
+            <button
+              type="button"
+              onClick={downloadSampleCsv}
+              className="inline-flex items-center gap-1.5 rounded-xl border border-emerald-500/40 bg-emerald-500/10 px-3 py-1.5 text-xs font-semibold text-emerald-200 hover:bg-emerald-500/20"
+            >
+              <Download className="h-3.5 w-3.5" />
+              <span>Download Sample CSV Template</span>
+            </button>
+            <button
+              type="button"
+              onClick={downloadSampleJson}
+              className="inline-flex items-center gap-1.5 rounded-xl border border-slate-700 bg-slate-900 px-3 py-1.5 text-xs font-semibold text-slate-200 hover:border-indigo-500"
+            >
+              <FileJson className="h-3.5 w-3.5" />
+              <span>Download Sample JSON</span>
+            </button>
+          </div>
         </div>
 
         <div className="flex flex-wrap items-center gap-3">
@@ -805,16 +855,76 @@ export default function AdminTestsClient({
 
           <label className="inline-flex cursor-pointer items-center gap-2 rounded-xl bg-indigo-600 px-4 py-2 text-sm font-semibold text-white hover:bg-indigo-500">
             <Upload className="h-4 w-4" />
-            <span>{bulkBusy ? 'Uploading...' : 'Select JSON File'}</span>
+            <span>
+              {bulkBusy ? 'Processing...' : 'Select .xlsx / .csv / .json File'}
+            </span>
             <input
               type="file"
-              accept=".json,application/json"
+              accept=".json,.csv,.xlsx,.xls,application/json,text/csv,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,application/vnd.ms-excel"
               disabled={bulkBusy}
-              onChange={handleBulkJsonUpload}
+              onChange={handleBulkFileSelect}
               className="hidden"
             />
           </label>
         </div>
+
+        {bulkPreviewRows.length > 0 && (
+          <div className="space-y-3 rounded-xl border border-emerald-500/40 bg-slate-950/80 p-4">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <p className="text-sm font-bold text-emerald-300">
+                  Ready to upload {bulkPreviewRows.length} questions
+                </p>
+                <p className="text-xs text-slate-400">
+                  Source file: {bulkFileName}
+                </p>
+              </div>
+              <div className="flex items-center gap-2">
+                <button
+                  type="button"
+                  disabled={bulkBusy}
+                  onClick={() => {
+                    setBulkPreviewRows([]);
+                    setBulkFileName('');
+                  }}
+                  className="inline-flex items-center gap-1 rounded-lg border border-slate-700 bg-slate-900 px-3 py-1.5 text-xs font-medium text-slate-300 hover:text-white disabled:opacity-50"
+                >
+                  <X className="h-3.5 w-3.5" />
+                  <span>Clear</span>
+                </button>
+                <button
+                  type="button"
+                  disabled={bulkBusy || !bulkTestId}
+                  onClick={handleConfirmBulkUpload}
+                  className="inline-flex items-center gap-1.5 rounded-lg bg-emerald-600 px-4 py-1.5 text-xs font-semibold text-white transition hover:bg-emerald-500 disabled:opacity-50"
+                >
+                  <Upload className="h-3.5 w-3.5" />
+                  <span>
+                    {bulkBusy
+                      ? 'Uploading...'
+                      : `Upload ${bulkPreviewRows.length} Questions`}
+                  </span>
+                </button>
+              </div>
+            </div>
+
+            <div className="space-y-1.5 border-t border-slate-800 pt-2.5 text-xs text-slate-300">
+              {bulkPreviewRows.slice(0, 3).map((row, idx) => (
+                <div key={idx} className="truncate">
+                  <span className="font-semibold text-indigo-300">
+                    Q{idx + 1} [{row.section_name}]:
+                  </span>{' '}
+                  {row.question_en}
+                </div>
+              ))}
+              {bulkPreviewRows.length > 3 && (
+                <p className="text-[11px] text-slate-500">
+                  +{bulkPreviewRows.length - 3} more questions ready...
+                </p>
+              )}
+            </div>
+          </div>
+        )}
       </div>
 
       {/* Add Individual Bilingual Question */}
