@@ -54,6 +54,7 @@ export function aggregateWeakSections(answerRows) {
         total: 0,
         attempted: 0,
         correct: 0,
+        wrong: 0,
       });
     }
 
@@ -64,6 +65,8 @@ export function aggregateWeakSections(answerRows) {
       bucket.attempted += 1;
       if (Number(row.selected_option) === Number(q.correct_option)) {
         bucket.correct += 1;
+      } else {
+        bucket.wrong += 1;
       }
     }
   });
@@ -74,7 +77,58 @@ export function aggregateWeakSections(answerRows) {
       ...s,
       accuracy: Number(((s.correct / s.attempted) * 100).toFixed(1)),
     }))
-    .sort((a, b) => a.accuracy - b.accuracy || b.attempted - a.attempted);
+    .sort((a, b) => a.accuracy - b.accuracy || b.wrong - a.wrong);
+}
+
+export function extractLatestMistakes(orderedAttemptsDesc, answerRows) {
+  const attemptOrder = new Map();
+  const attemptMeta = new Map();
+  (orderedAttemptsDesc ?? []).forEach((att, idx) => {
+    attemptOrder.set(att.id, idx);
+    attemptMeta.set(att.id, att);
+  });
+
+  const sortedAnswers = [...(answerRows ?? [])].sort((a, b) => {
+    const idxA = attemptOrder.get(a.attempt_id) ?? Number.MAX_SAFE_INTEGER;
+    const idxB = attemptOrder.get(b.attempt_id) ?? Number.MAX_SAFE_INTEGER;
+    return idxA - idxB;
+  });
+
+  const seenQuestions = new Set();
+  const mistakes = [];
+
+  for (const row of sortedAnswers) {
+    const q = row?.questions;
+    if (!q || !q.id) continue;
+    if (row.selected_option === null || row.selected_option === undefined) {
+      continue;
+    }
+    if (seenQuestions.has(q.id)) {
+      continue;
+    }
+    seenQuestions.add(q.id);
+
+    if (Number(row.selected_option) !== Number(q.correct_option)) {
+      const att = attemptMeta.get(row.attempt_id);
+      mistakes.push({
+        questionId: q.id,
+        testId: q.test_id || att?.test_id || null,
+        testTitle: att?.mock_tests?.title || 'Mock Test',
+        sectionName: q.section_name || 'General',
+        selectedOption: Number(row.selected_option),
+        correctOption: Number(q.correct_option),
+        questionEn: q.question_en,
+        questionHi: q.question_hi,
+        optionsEn: q.options_en,
+        optionsHi: q.options_hi,
+        explanationEn: q.explanation_en,
+        explanationHi: q.explanation_hi,
+        imageUrl: q.image_url,
+      });
+    }
+  }
+
+  return mistakes;
 }
 
 export function computeGamificationStats(submittedAttempts, streakDays = 0) {
@@ -126,4 +180,51 @@ export function computeGamificationStats(submittedAttempts, streakDays = 0) {
     badges,
   };
 }
+
+export function computeCutoffReadiness(
+  score,
+  totalQuestions,
+  positiveMarks,
+  cutoffMarks
+) {
+  const maxScore = Math.max(
+    1,
+    Number(totalQuestions || 0) * Number(positiveMarks || 1)
+  );
+  const hasExplicitCutoff =
+    cutoffMarks !== null &&
+    cutoffMarks !== undefined &&
+    Number(cutoffMarks) > 0;
+  const cutoffTarget = hasExplicitCutoff
+    ? Number(cutoffMarks)
+    : Number((maxScore * 0.65).toFixed(2));
+  const currentScore = Number(score || 0);
+
+  let status = 'Needs Work (Below Cutoff)';
+  let tier = 'needs_work';
+  if (currentScore >= cutoffTarget) {
+    status = 'Safe Zone (Above Cutoff)';
+    tier = 'safe';
+  } else if (currentScore >= cutoffTarget * 0.9) {
+    status = 'Borderline (Within 10% of Cutoff)';
+    tier = 'borderline';
+  }
+
+  return {
+    maxScore: Number(maxScore.toFixed(2)),
+    cutoffTarget: Number(cutoffTarget.toFixed(2)),
+    isDefaultBenchmark: !hasExplicitCutoff,
+    status,
+    tier,
+    progressPct: Math.min(
+      100,
+      Math.max(0, Number(((currentScore / maxScore) * 100).toFixed(1)))
+    ),
+    cutoffPct: Math.min(
+      100,
+      Math.max(0, Number(((cutoffTarget / maxScore) * 100).toFixed(1)))
+    ),
+  };
+}
+
 

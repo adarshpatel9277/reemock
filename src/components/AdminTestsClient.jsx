@@ -82,6 +82,7 @@ export default function AdminTestsClient({
   const [durationMin, setDurationMin] = useState(60);
   const [posMarks, setPosMarks] = useState(2);
   const [negMarks, setNegMarks] = useState(0.5);
+  const [cutoffMarks, setCutoffMarks] = useState('');
   const [testYear, setTestYear] = useState('');
   const [testShift, setTestShift] = useState('');
   const [testIsFree, setTestIsFree] = useState(true);
@@ -183,6 +184,7 @@ export default function AdminTestsClient({
     setDurationMin(60);
     setPosMarks(2);
     setNegMarks(0.5);
+    setCutoffMarks('');
     setTestYear('');
     setTestShift('');
     setTestIsFree(true);
@@ -202,6 +204,11 @@ export default function AdminTestsClient({
     setDurationMin(test.duration_minutes ?? 60);
     setPosMarks(test.positive_marks ?? 2);
     setNegMarks(test.negative_marks ?? 0.5);
+    setCutoffMarks(
+      test.cutoff_marks !== null && test.cutoff_marks !== undefined
+        ? String(test.cutoff_marks)
+        : ''
+    );
     setTestYear(test.year ? String(test.year) : '');
     setTestShift(test.shift || '');
     setTestIsFree(Boolean(test.is_free));
@@ -224,6 +231,10 @@ export default function AdminTestsClient({
       duration_minutes: Number(durationMin) || 60,
       positive_marks: Number(posMarks) || 1,
       negative_marks: Number(negMarks) || 0,
+      cutoff_marks:
+        cutoffMarks !== '' && Number.isFinite(Number(cutoffMarks))
+          ? Number(cutoffMarks)
+          : null,
       year: testYear ? Number(testYear) : null,
       shift: testShift.trim() || null,
       is_free: testIsFree,
@@ -648,6 +659,15 @@ export default function AdminTestsClient({
             value={testShift}
             onChange={(e) => setTestShift(e.target.value)}
             placeholder="Shift (optional, e.g. Shift 1)"
+            className="rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white"
+          />
+
+          <input
+            type="number"
+            step="0.5"
+            value={cutoffMarks}
+            onChange={(e) => setCutoffMarks(e.target.value)}
+            placeholder="Expected Cutoff Marks (optional)"
             className="rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white"
           />
 

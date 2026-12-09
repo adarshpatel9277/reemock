@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import {
   BookOpen,
+  BookX,
   Bookmark,
   ClipboardList,
   Crown,
@@ -33,7 +34,7 @@ export default async function Navbar() {
   }
 
   return (
-    <header className="sticky top-0 z-40 border-b border-slate-800/80 bg-slate-950/90 backdrop-blur-md">
+    <header className="no-print sticky top-0 z-40 border-b border-slate-800/80 bg-slate-950/90 backdrop-blur-md">
       <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-6">
         <Link href="/" className="group flex items-center gap-2.5">
           <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-indigo-600 text-white shadow-lg shadow-indigo-600/25 transition group-hover:bg-indigo-500">
@@ -100,6 +101,13 @@ export default async function Navbar() {
               >
                 <Bookmark className="h-4 w-4 text-indigo-400" />
                 <span>Bookmarks</span>
+              </Link>
+              <Link
+                href="/mistakes"
+                className="inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-xs font-medium text-rose-300 transition hover:bg-slate-800 hover:text-rose-200 sm:text-sm"
+              >
+                <BookX className="h-4 w-4 text-rose-400" />
+                <span>Mistakes</span>
               </Link>
               {isAdmin && (
                 <Link

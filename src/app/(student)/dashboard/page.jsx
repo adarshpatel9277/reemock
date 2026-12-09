@@ -21,8 +21,9 @@ import {
   aggregateWeakSections,
   computeGamificationStats,
   computeIstPracticeStreak,
+  extractLatestMistakes,
 } from '@/lib/analytics';
-import StudentAnalytics from '@/components/StudentAnalytics';
+import StudentAnalyticsClient from '@/components/StudentAnalyticsClient';
 
 export const dynamic = 'force-dynamic';
 
@@ -117,14 +118,21 @@ export default async function DashboardPage() {
     : null;
 
   let weakSections = [];
+  let mistakeCount = 0;
   if (allSubmittedAttempts.length > 0) {
     const attemptIds = allSubmittedAttempts.map((a) => a.id);
     const analyticsDb = hasServiceRoleKey() ? createAdminClient() : supabase;
     const { data: answerRows } = await analyticsDb
       .from('attempt_answers')
-      .select('selected_option, questions(section_name, correct_option)')
+      .select(
+        'attempt_id, question_id, selected_option, questions(id, test_id, section_name, correct_option)'
+      )
       .in('attempt_id', attemptIds);
     weakSections = aggregateWeakSections(answerRows);
+    mistakeCount = extractLatestMistakes(
+      allSubmittedAttempts,
+      answerRows
+    ).length;
   }
 
   const hasAllAccess = activeEnrollments.some(
@@ -345,10 +353,11 @@ export default async function DashboardPage() {
       </section>
 
       {/* Performance Analytics */}
-      <StudentAnalytics
-        trendAttempts={allSubmittedAttempts.slice(0, 8)}
+      <StudentAnalyticsClient
+        trendAttempts={allSubmittedAttempts.slice(0, 10)}
         weakSections={weakSections}
         streakDays={streakDays}
+        mistakeCount={mistakeCount}
       />
 
       {/* Available Mock Tests */}
