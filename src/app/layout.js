@@ -26,10 +26,6 @@ export const metadata = {
   description:
     'Bilingual (English + Hindi) Indian competitive exam mock tests, real CBT exam interface, PYQ library, and detailed accuracy analysis.',
   manifest: '/manifest.json',
-  icons: {
-    icon: '/icons/icon.svg',
-    apple: '/icons/icon.svg',
-  },
 };
 
 export const viewport = {
