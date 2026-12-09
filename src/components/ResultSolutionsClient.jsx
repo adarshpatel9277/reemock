@@ -5,12 +5,14 @@ import Link from 'next/link';
 import {
   ArrowLeft,
   Bookmark,
+  Check,
   CheckCircle2,
   Clock,
   Flag,
   Languages,
   MinusCircle,
   RotateCcw,
+  Share2,
   Target,
   Trophy,
   XCircle,
@@ -49,6 +51,7 @@ export default function ResultSolutionsClient({
   const [reportBusy, setReportBusy] = useState(false);
   const [reportedIds, setReportedIds] = useState(() => new Set());
   const [reportError, setReportError] = useState('');
+  const [challengeCopied, setChallengeCopied] = useState(false);
 
   const sectionSummary = useMemo(() => {
     const grouped = {};
@@ -151,6 +154,23 @@ export default function ResultSolutionsClient({
   const wrongOrSkippedCount =
     Number(attempt.wrong_count || 0) + Number(attempt.unattempted_count || 0);
 
+  async function handleChallengeFriend() {
+    const challengeUrl = `${window.location.origin}/test/${test.id}?challenge=${attempt.id}`;
+    const whatsappMessage = `I scored ${Number(attempt.score).toFixed(
+      2
+    )} (${Number(attempt.accuracy).toFixed(1)}% accuracy) on "${
+      test.title
+    }" at Null Mock! Think you can beat me? Try now: ${challengeUrl}`;
+
+    try {
+      await navigator.clipboard.writeText(whatsappMessage);
+      setChallengeCopied(true);
+      setTimeout(() => setChallengeCopied(false), 3000);
+    } catch {
+      window.prompt('Copy this challenge link to share with your friend:', whatsappMessage);
+    }
+  }
+
   return (
     <div className="space-y-8">
       {/* Header */}
@@ -169,6 +189,24 @@ export default function ResultSolutionsClient({
         </div>
 
         <div className="flex flex-wrap items-center gap-3">
+          <button
+            type="button"
+            onClick={handleChallengeFriend}
+            className="inline-flex items-center gap-2 rounded-xl border border-emerald-500/40 bg-emerald-500/15 px-4 py-2 text-xs font-semibold text-emerald-200 transition hover:bg-emerald-500/25 sm:text-sm"
+          >
+            {challengeCopied ? (
+              <>
+                <Check className="h-4 w-4 text-emerald-400" />
+                <span>Copied! Share on WhatsApp</span>
+              </>
+            ) : (
+              <>
+                <Share2 className="h-4 w-4" />
+                <span>Challenge a Friend</span>
+              </>
+            )}
+          </button>
+
           {wrongOrSkippedCount > 0 && (
             <Link
               href={`/test/${test.id}?mode=reattempt&from=${attempt.id}`}

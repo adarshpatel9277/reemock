@@ -5,12 +5,25 @@ import { useRouter } from 'next/navigation';
 import {
   CheckCircle2,
   Download,
+  Edit3,
   FileJson,
   FolderPlus,
   Plus,
+  Radio,
+  Sparkles,
   Upload,
 } from 'lucide-react';
 import { createClient } from '@/lib/supabase/client';
+
+function toDatetimeLocalValue(isoString) {
+  if (!isoString) return '';
+  const d = new Date(isoString);
+  if (Number.isNaN(d.getTime())) return '';
+  const pad = (n) => String(n).padStart(2, '0');
+  return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}T${pad(
+    d.getHours()
+  )}:${pad(d.getMinutes())}`;
+}
 
 const SAMPLE_QUESTIONS_TEMPLATE = [
   {
@@ -61,6 +74,7 @@ export default function AdminTestsClient({
   const [examDesc, setExamDesc] = useState('');
 
   // Mock Test Form
+  const [editingTestId, setEditingTestId] = useState(null);
   const [testExamId, setTestExamId] = useState(initialExams[0]?.id ?? '');
   const [testBatchId, setTestBatchId] = useState('');
   const [testTitle, setTestTitle] = useState('');
@@ -72,6 +86,10 @@ export default function AdminTestsClient({
   const [testShift, setTestShift] = useState('');
   const [testIsFree, setTestIsFree] = useState(true);
   const [testIsPublished, setTestIsPublished] = useState(true);
+  const [testIsLive, setTestIsLive] = useState(false);
+  const [liveStartsAt, setLiveStartsAt] = useState('');
+  const [liveEndsAt, setLiveEndsAt] = useState('');
+  const [testIsDailyQuiz, setTestIsDailyQuiz] = useState(false);
 
   // Question Form
   const [qTestId, setQTestId] = useState(initialTests[0]?.id ?? '');
@@ -157,24 +175,94 @@ export default function AdminTestsClient({
     router.refresh();
   }
 
-  async function handleCreateTest(e) {
+  function resetTestForm() {
+    setEditingTestId(null);
+    setTestBatchId('');
+    setTestTitle('');
+    setTestType('full_mock');
+    setDurationMin(60);
+    setPosMarks(2);
+    setNegMarks(0.5);
+    setTestYear('');
+    setTestShift('');
+    setTestIsFree(true);
+    setTestIsPublished(true);
+    setTestIsLive(false);
+    setLiveStartsAt('');
+    setLiveEndsAt('');
+    setTestIsDailyQuiz(false);
+  }
+
+  function startEditTest(test) {
+    setEditingTestId(test.id);
+    setTestExamId(test.exam_id || '');
+    setTestBatchId(test.batch_id || '');
+    setTestTitle(test.title || '');
+    setTestType(test.test_type || 'full_mock');
+    setDurationMin(test.duration_minutes ?? 60);
+    setPosMarks(test.positive_marks ?? 2);
+    setNegMarks(test.negative_marks ?? 0.5);
+    setTestYear(test.year ? String(test.year) : '');
+    setTestShift(test.shift || '');
+    setTestIsFree(Boolean(test.is_free));
+    setTestIsPublished(Boolean(test.is_published));
+    setTestIsLive(Boolean(test.is_live));
+    setLiveStartsAt(toDatetimeLocalValue(test.live_starts_at));
+    setLiveEndsAt(toDatetimeLocalValue(test.live_ends_at));
+    setTestIsDailyQuiz(Boolean(test.is_daily_quiz));
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  async function handleSaveTest(e) {
     e.preventDefault();
     const supabase = createClient();
+    const payload = {
+      exam_id: testExamId || null,
+      batch_id: testBatchId || null,
+      title: testTitle.trim(),
+      test_type: testType,
+      duration_minutes: Number(durationMin) || 60,
+      positive_marks: Number(posMarks) || 1,
+      negative_marks: Number(negMarks) || 0,
+      year: testYear ? Number(testYear) : null,
+      shift: testShift.trim() || null,
+      is_free: testIsFree,
+      is_published: testIsPublished,
+      is_live: testIsLive,
+      live_starts_at:
+        testIsLive && liveStartsAt
+          ? new Date(liveStartsAt).toISOString()
+          : null,
+      live_ends_at:
+        testIsLive && liveEndsAt ? new Date(liveEndsAt).toISOString() : null,
+      is_daily_quiz: testIsDailyQuiz,
+    };
+
+    if (editingTestId) {
+      const { data, error } = await supabase
+        .from('mock_tests')
+        .update(payload)
+        .eq('id', editingTestId)
+        .select('*, exams(name)')
+        .single();
+
+      if (error) {
+        notify(error.message, true);
+        return;
+      }
+
+      setTests((prev) =>
+        prev.map((t) => (t.id === editingTestId ? data : t))
+      );
+      resetTestForm();
+      notify(`Updated mock test "${data.title}".`);
+      router.refresh();
+      return;
+    }
+
     const { data, error } = await supabase
       .from('mock_tests')
-      .insert({
-        exam_id: testExamId,
-        batch_id: testBatchId || null,
-        title: testTitle.trim(),
-        test_type: testType,
-        duration_minutes: Number(durationMin) || 60,
-        positive_marks: Number(posMarks) || 1,
-        negative_marks: Number(negMarks) || 0,
-        year: testYear ? Number(testYear) : null,
-        shift: testShift.trim() || null,
-        is_free: testIsFree,
-        is_published: testIsPublished,
-      })
+      .insert(payload)
       .select('*, exams(name)')
       .single();
 
@@ -186,7 +274,7 @@ export default function AdminTestsClient({
     setTests((prev) => [data, ...prev]);
     if (!qTestId) setQTestId(data.id);
     if (!bulkTestId) setBulkTestId(data.id);
-    setTestTitle('');
+    resetTestForm();
     notify(`Created mock test "${data.title}".`);
     router.refresh();
   }
@@ -452,12 +540,25 @@ export default function AdminTestsClient({
         </form>
       </div>
 
-      {/* Create Mock Test */}
+      {/* Create / Edit Mock Test */}
       <form
-        onSubmit={handleCreateTest}
+        onSubmit={handleSaveTest}
         className="space-y-4 rounded-2xl border border-slate-800 bg-slate-900/80 p-5"
       >
-        <h2 className="text-base font-bold text-white">Create Mock Test</h2>
+        <div className="flex items-center justify-between gap-2">
+          <h2 className="text-base font-bold text-white">
+            {editingTestId ? 'Edit Mock Test' : 'Create Mock Test'}
+          </h2>
+          {editingTestId && (
+            <button
+              type="button"
+              onClick={resetTestForm}
+              className="text-xs font-medium text-slate-400 hover:text-white"
+            >
+              Cancel Edit
+            </button>
+          )}
+        </div>
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           <select
             required
@@ -569,13 +670,61 @@ export default function AdminTestsClient({
             />
             Publish Immediately
           </label>
+
+          <label className="flex items-center gap-2 text-sm text-emerald-300">
+            <input
+              type="checkbox"
+              checked={testIsLive}
+              onChange={(e) => setTestIsLive(e.target.checked)}
+              className="h-4 w-4 accent-emerald-500"
+            />
+            Live All-India Test
+          </label>
+
+          <label className="flex items-center gap-2 text-sm text-amber-300">
+            <input
+              type="checkbox"
+              checked={testIsDailyQuiz}
+              onChange={(e) => setTestIsDailyQuiz(e.target.checked)}
+              className="h-4 w-4 accent-amber-500"
+            />
+            Daily Free Quiz
+          </label>
         </div>
+
+        {testIsLive && (
+          <div className="grid gap-3 rounded-xl border border-emerald-500/30 bg-emerald-950/20 p-3.5 sm:grid-cols-2">
+            <div>
+              <label className="mb-1 block text-xs font-medium text-emerald-300">
+                Live Start Time (`live_starts_at`)
+              </label>
+              <input
+                type="datetime-local"
+                value={liveStartsAt}
+                onChange={(e) => setLiveStartsAt(e.target.value)}
+                className="w-full rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white"
+              />
+            </div>
+            <div>
+              <label className="mb-1 block text-xs font-medium text-emerald-300">
+                Live End Time (`live_ends_at`)
+              </label>
+              <input
+                type="datetime-local"
+                value={liveEndsAt}
+                onChange={(e) => setLiveEndsAt(e.target.value)}
+                className="w-full rounded-xl border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-white"
+              />
+            </div>
+          </div>
+        )}
 
         <button
           type="submit"
           className="inline-flex items-center gap-1.5 rounded-xl bg-indigo-600 px-4 py-2 text-sm font-semibold text-white hover:bg-indigo-500"
         >
-          <Plus className="h-4 w-4" /> Create Mock Test
+          <Plus className="h-4 w-4" />{' '}
+          {editingTestId ? 'Save Test Changes' : 'Create Mock Test'}
         </button>
       </form>
 
@@ -795,24 +944,45 @@ export default function AdminTestsClient({
               className="flex flex-wrap items-center justify-between gap-3 px-5 py-3 text-sm"
             >
               <div>
-                <p className="font-semibold text-white">{test.title}</p>
+                <div className="flex flex-wrap items-center gap-2">
+                  <p className="font-semibold text-white">{test.title}</p>
+                  {test.is_live && (
+                    <span className="inline-flex items-center gap-1 rounded bg-emerald-500/20 px-2 py-0.5 text-[10px] font-bold text-emerald-300">
+                      <Radio className="h-3 w-3" /> LIVE
+                    </span>
+                  )}
+                  {test.is_daily_quiz && (
+                    <span className="inline-flex items-center gap-1 rounded bg-amber-500/20 px-2 py-0.5 text-[10px] font-bold text-amber-300">
+                      <Sparkles className="h-3 w-3" /> DAILY QUIZ
+                    </span>
+                  )}
+                </div>
                 <p className="text-xs text-slate-400">
                   {test.exams?.name ?? 'Exam'} • {test.test_type} •{' '}
                   {test.duration_minutes}m •{' '}
                   {test.is_free ? 'Free' : 'Paid'}
                 </p>
               </div>
-              <button
-                type="button"
-                onClick={() => handleTogglePublish(test)}
-                className={`rounded-lg px-3 py-1 text-xs font-semibold ${
-                  test.is_published
-                    ? 'bg-emerald-500/15 text-emerald-300'
-                    : 'bg-slate-800 text-slate-400'
-                }`}
-              >
-                {test.is_published ? 'Published' : 'Draft'}
-              </button>
+              <div className="flex items-center gap-2">
+                <button
+                  type="button"
+                  onClick={() => startEditTest(test)}
+                  className="inline-flex items-center gap-1 rounded-lg border border-slate-700 px-2.5 py-1 text-xs font-medium text-slate-200 hover:border-indigo-500"
+                >
+                  <Edit3 className="h-3.5 w-3.5" /> Edit
+                </button>
+                <button
+                  type="button"
+                  onClick={() => handleTogglePublish(test)}
+                  className={`rounded-lg px-3 py-1 text-xs font-semibold ${
+                    test.is_published
+                      ? 'bg-emerald-500/15 text-emerald-300'
+                      : 'bg-slate-800 text-slate-400'
+                  }`}
+                >
+                  {test.is_published ? 'Published' : 'Draft'}
+                </button>
+              </div>
             </div>
           ))}
         </div>

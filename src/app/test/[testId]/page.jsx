@@ -5,6 +5,7 @@ import { createClient } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import { canAccessContent } from '@/lib/access';
 import CbtTestEngine from '@/components/CbtTestEngine';
+import LiveCountdownWait from '@/components/LiveCountdownWait';
 
 export const dynamic = 'force-dynamic';
 
@@ -14,6 +15,9 @@ export default async function TestPage({ params, searchParams }) {
   const isReattemptRequested =
     resolvedSearch?.mode === 'reattempt' && Boolean(resolvedSearch?.from);
   const fromAttemptId = isReattemptRequested ? String(resolvedSearch.from) : null;
+  const challengeAttemptId = resolvedSearch?.challenge
+    ? String(resolvedSearch.challenge)
+    : null;
 
   const supabase = await createClient();
   const fallback = hasServiceRoleKey() ? createAdminClient() : null;
@@ -29,7 +33,7 @@ export default async function TestPage({ params, searchParams }) {
   let { data: test, error: testError } = await supabase
     .from('mock_tests')
     .select(
-      'id, exam_id, batch_id, title, test_type, duration_minutes, positive_marks, negative_marks, is_free, is_published'
+      'id, exam_id, batch_id, title, test_type, duration_minutes, positive_marks, negative_marks, is_free, is_published, is_live, live_starts_at, live_ends_at, is_daily_quiz'
     )
     .eq('id', testId)
     .maybeSingle();
@@ -38,7 +42,7 @@ export default async function TestPage({ params, searchParams }) {
     const retry = await fallback
       .from('mock_tests')
       .select(
-        'id, exam_id, batch_id, title, test_type, duration_minutes, positive_marks, negative_marks, is_free, is_published'
+        'id, exam_id, batch_id, title, test_type, duration_minutes, positive_marks, negative_marks, is_free, is_published, is_live, live_starts_at, live_ends_at, is_daily_quiz'
       )
       .eq('id', testId)
       .maybeSingle();
@@ -47,6 +51,20 @@ export default async function TestPage({ params, searchParams }) {
 
   if (!test || !test.is_published) {
     notFound();
+  }
+
+  // Enforce Live Test start window
+  if (
+    test.is_live === true &&
+    test.live_starts_at &&
+    new Date() < new Date(test.live_starts_at)
+  ) {
+    return (
+      <LiveCountdownWait
+        title={test.title}
+        startsAt={test.live_starts_at}
+      />
+    );
   }
 
   const allowed = await canAccessContent(supabase, user.id, {
@@ -167,6 +185,32 @@ export default async function TestPage({ params, searchParams }) {
     }
   }
 
+  let challengeSummary = null;
+  if (challengeAttemptId) {
+    try {
+      const { data: rpcData, error: rpcErr } = await supabase.rpc(
+        'get_challenge_summary',
+        { p_attempt_id: challengeAttemptId }
+      );
+      const raw = Array.isArray(rpcData) ? rpcData[0] : rpcData;
+      if (!rpcErr && raw) {
+        challengeSummary = raw;
+      } else if (rpcErr && fallback) {
+        const retryRpc = await fallback.rpc('get_challenge_summary', {
+          p_attempt_id: challengeAttemptId,
+        });
+        const retryRaw = Array.isArray(retryRpc.data)
+          ? retryRpc.data[0]
+          : retryRpc.data;
+        if (!retryRpc.error && retryRaw) {
+          challengeSummary = retryRaw;
+        }
+      }
+    } catch {
+      challengeSummary = null;
+    }
+  }
+
   const initialBookmarkedIds = (bookmarksRes.data ?? []).map(
     (b) => b.question_id
   );
@@ -179,6 +223,7 @@ export default async function TestPage({ params, searchParams }) {
       initialLang={profileRes.data?.preferred_lang ?? 'en'}
       initialBookmarkedIds={initialBookmarkedIds}
       isReattempt={isReattempt}
+      challengeSummary={challengeSummary}
     />
   );
 }

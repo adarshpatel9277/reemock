@@ -27,6 +27,7 @@ import {
   Send,
   ShieldAlert,
   Sun,
+  Swords,
 } from 'lucide-react';
 import { createClient } from '@/lib/supabase/client';
 import ExamCalculator from '@/components/ExamCalculator';
@@ -67,6 +68,7 @@ export default function CbtTestEngine({
   initialLang = 'en',
   initialBookmarkedIds = [],
   isReattempt = false,
+  challengeSummary = null,
 }) {
   const router = useRouter();
   const totalDurationSec = (test.duration_minutes || 60) * 60;
@@ -548,6 +550,22 @@ export default function CbtTestEngine({
               Practicing only your wrong &amp; skipped questions from the
               selected attempt.
             </p>
+          )}
+
+          {challengeSummary && (
+            <div className="mt-4 flex items-center gap-3 rounded-xl border border-amber-500/40 bg-amber-500/10 p-3.5 text-sm text-amber-100">
+              <Swords className="h-5 w-5 shrink-0 text-amber-400" />
+              <p>
+                Challenge from{' '}
+                <strong>
+                  {challengeSummary.challenger_name || 'a Friend'}
+                </strong>
+                : Beat their score of{' '}
+                <strong>{Number(challengeSummary.score).toFixed(2)}</strong> (
+                <strong>{Number(challengeSummary.accuracy).toFixed(1)}%</strong>{' '}
+                accuracy)!
+              </p>
+            </div>
           )}
 
           <div className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-4">

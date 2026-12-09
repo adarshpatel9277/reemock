@@ -76,3 +76,54 @@ export function aggregateWeakSections(answerRows) {
     }))
     .sort((a, b) => a.accuracy - b.accuracy || b.attempted - a.attempted);
 }
+
+export function computeGamificationStats(submittedAttempts, streakDays = 0) {
+  const attempts = Array.isArray(submittedAttempts) ? submittedAttempts : [];
+  const totalSubmitted = attempts.length;
+  const totalCorrect = attempts.reduce(
+    (sum, a) => sum + Number(a.correct_count || 0),
+    0
+  );
+  const bestAccuracy = attempts.reduce(
+    (max, a) => Math.max(max, Number(a.accuracy || 0)),
+    0
+  );
+
+  const totalXp = totalCorrect * 10 + totalSubmitted * 25;
+
+  const badges = [
+    {
+      id: 'first_mock',
+      label: 'First Mock',
+      description: 'Submitted your 1st mock test',
+      unlocked: totalSubmitted >= 1,
+    },
+    {
+      id: 'high_accuracy',
+      label: '80%+ Accuracy',
+      description: 'Scored 80%+ accuracy in a test',
+      unlocked: bestAccuracy >= 80,
+    },
+    {
+      id: 'three_day_streak',
+      label: '3-Day Streak',
+      description: 'Practiced 3 consecutive IST days',
+      unlocked: streakDays >= 3,
+    },
+    {
+      id: 'five_mocks',
+      label: '5+ Mocks Completed',
+      description: 'Completed 5 or more mock tests',
+      unlocked: totalSubmitted >= 5,
+    },
+  ];
+
+  return {
+    totalXp,
+    totalSubmitted,
+    totalCorrect,
+    bestAccuracy,
+    badges,
+  };
+}
+

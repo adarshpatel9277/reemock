@@ -8,6 +8,7 @@ import {
   Crown,
   Languages,
   Layers,
+  Radio,
   ShieldCheck,
   Sparkles,
   Zap,
@@ -44,13 +45,14 @@ export const dynamic = 'force-dynamic';
 export default async function HomePage() {
   let categories = [];
   let freeTests = [];
+  let liveTests = [];
   let batches = [];
 
   try {
     const supabase = await createClient();
     const fallback = hasServiceRoleKey() ? createAdminClient() : null;
 
-    const [catRes, testRes, batchRes] = await Promise.all([
+    const [catRes, testRes, liveRes, batchRes] = await Promise.all([
       supabase
         .from('exam_categories')
         .select('id, name, slug, display_order, exams(id, name, slug, description, is_active)')
@@ -63,6 +65,13 @@ export default async function HomePage() {
         .order('created_at', { ascending: false })
         .limit(6),
       supabase
+        .from('mock_tests')
+        .select('id, title, duration_minutes, live_starts_at, live_ends_at, exams(name)')
+        .eq('is_live', true)
+        .eq('is_published', true)
+        .order('live_starts_at', { ascending: true })
+        .limit(3),
+      supabase
         .from('batches')
         .select('id, title, slug, plan_type, description, price_inr, validity_days, exams(name)')
         .eq('is_published', true)
@@ -73,10 +82,11 @@ export default async function HomePage() {
 
     categories = catRes.data ?? [];
     freeTests = testRes.data ?? [];
+    liveTests = liveRes.data ?? [];
     batches = batchRes.data ?? [];
 
-    if (fallback && (catRes.error || testRes.error || batchRes.error)) {
-      const [c2, t2, b2] = await Promise.all([
+    if (fallback && (catRes.error || testRes.error || liveRes.error || batchRes.error)) {
+      const [c2, t2, l2, b2] = await Promise.all([
         catRes.error
           ? fallback
               .from('exam_categories')
@@ -92,6 +102,15 @@ export default async function HomePage() {
               .order('created_at', { ascending: false })
               .limit(6)
           : Promise.resolve(testRes),
+        liveRes.error
+          ? fallback
+              .from('mock_tests')
+              .select('id, title, duration_minutes, live_starts_at, live_ends_at, exams(name)')
+              .eq('is_live', true)
+              .eq('is_published', true)
+              .order('live_starts_at', { ascending: true })
+              .limit(3)
+          : Promise.resolve(liveRes),
         batchRes.error
           ? fallback
               .from('batches')
@@ -104,11 +123,13 @@ export default async function HomePage() {
       ]);
       categories = c2.data ?? [];
       freeTests = t2.data ?? [];
+      liveTests = l2.data ?? [];
       batches = b2.data ?? [];
     }
   } catch {
     categories = [];
     freeTests = [];
+    liveTests = [];
     batches = [];
   }
 
@@ -178,6 +199,71 @@ export default async function HomePage() {
             </div>
           </div>
         </section>
+
+        {/* All-India Live Tests Highlight */}
+        {liveTests.length > 0 && (
+          <section className="border-b border-emerald-500/20 bg-emerald-950/15 py-10">
+            <div className="mx-auto max-w-7xl px-4 sm:px-6">
+              <div className="flex flex-wrap items-end justify-between gap-4">
+                <div>
+                  <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-500/15 px-3 py-1 text-xs font-bold text-emerald-300">
+                    <Radio className="h-3.5 w-3.5 animate-pulse" /> All-India
+                    Live Tests
+                  </span>
+                  <h2 className="mt-2 text-2xl font-bold text-white">
+                    Live &amp; Upcoming National Mocks
+                  </h2>
+                </div>
+                <Link
+                  href="/live"
+                  className="inline-flex items-center gap-1.5 text-sm font-semibold text-emerald-300 hover:text-emerald-200"
+                >
+                  <span>Open Live Test Center</span>
+                  <ArrowRight className="h-4 w-4" />
+                </Link>
+              </div>
+
+              <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                {liveTests.map((lt) => (
+                  <div
+                    key={lt.id}
+                    className="flex flex-col justify-between rounded-2xl border border-emerald-500/40 bg-slate-900/90 p-5"
+                  >
+                    <div>
+                      <span className="inline-flex items-center gap-1.5 rounded bg-emerald-500/20 px-2 py-0.5 text-[11px] font-bold text-emerald-300">
+                        <Radio className="h-3 w-3" /> ALL-INDIA LIVE
+                      </span>
+                      <h3 className="mt-3 font-bold text-white">{lt.title}</h3>
+                      {lt.exams?.name && (
+                        <p className="mt-1 text-xs text-indigo-300">
+                          {lt.exams.name}
+                        </p>
+                      )}
+                      <p className="mt-2 text-xs text-slate-400">
+                        {lt.duration_minutes} mins
+                        {lt.live_starts_at
+                          ? ` • Starts ${new Date(
+                              lt.live_starts_at
+                            ).toLocaleDateString('en-IN', {
+                              day: 'numeric',
+                              month: 'short',
+                            })}`
+                          : ''}
+                      </p>
+                    </div>
+                    <Link
+                      href={`/test/${lt.id}`}
+                      className="mt-4 inline-flex items-center justify-center gap-1.5 rounded-xl bg-emerald-600 px-4 py-2 text-xs font-semibold text-white hover:bg-emerald-500"
+                    >
+                      <span>Join Live Test</span>
+                      <ArrowRight className="h-3.5 w-3.5" />
+                    </Link>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </section>
+        )}
 
         {/* Exam Categories Showcase */}
         <section className="mx-auto max-w-7xl px-4 py-14 sm:px-6">

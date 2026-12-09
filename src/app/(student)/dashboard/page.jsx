@@ -6,15 +6,20 @@ import {
   CheckCircle2,
   Clock,
   Crown,
+  Flame,
   Lock,
   Play,
+  Sparkles,
   TrendingUp,
+  Trophy,
+  Zap,
 } from 'lucide-react';
 import { createClient } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import { getActiveEnrollments, hasContentAccess } from '@/lib/access';
 import {
   aggregateWeakSections,
+  computeGamificationStats,
   computeIstPracticeStreak,
 } from '@/lib/analytics';
 import StudentAnalytics from '@/components/StudentAnalytics';
@@ -31,7 +36,7 @@ export default async function DashboardPage() {
     redirect('/sign-in');
   }
 
-  const [profileRes, activeEnrollments, testsRes, attemptsRes] =
+  const [profileRes, activeEnrollments, testsRes, attemptsRes, dailyQuizRes] =
     await Promise.all([
       supabase
         .from('profiles')
@@ -54,7 +59,15 @@ export default async function DashboardPage() {
         .eq('user_id', user.id)
         .eq('status', 'submitted')
         .order('submitted_at', { ascending: false })
-        .limit(30),
+        .limit(100),
+      supabase
+        .from('mock_tests')
+        .select('id, title, duration_minutes, exams(name)')
+        .eq('is_published', true)
+        .eq('is_daily_quiz', true)
+        .order('created_at', { ascending: false })
+        .limit(1)
+        .maybeSingle(),
     ]);
 
   const studentName =
@@ -80,6 +93,28 @@ export default async function DashboardPage() {
   const streakDays = computeIstPracticeStreak(
     allSubmittedAttempts.map((a) => a.submitted_at)
   );
+  const gamification = computeGamificationStats(
+    allSubmittedAttempts,
+    streakDays
+  );
+
+  let todaysQuiz = dailyQuizRes.data ?? null;
+  if (dailyQuizRes.error && hasServiceRoleKey()) {
+    const admin = createAdminClient();
+    const retryQuiz = await admin
+      .from('mock_tests')
+      .select('id, title, duration_minutes, exams(name)')
+      .eq('is_published', true)
+      .eq('is_daily_quiz', true)
+      .order('created_at', { ascending: false })
+      .limit(1)
+      .maybeSingle();
+    todaysQuiz = retryQuiz.data ?? null;
+  }
+
+  const completedQuizAttempt = todaysQuiz
+    ? allSubmittedAttempts.find((a) => a.test_id === todaysQuiz.id)
+    : null;
 
   let weakSections = [];
   if (allSubmittedAttempts.length > 0) {
@@ -196,6 +231,117 @@ export default async function DashboardPage() {
             </Link>
           </div>
         )}
+      </section>
+
+      {/* Gamification: Streak, Total XP, Achievement Badges & Daily Quiz */}
+      <section className="grid gap-4 lg:grid-cols-3">
+        <div className="rounded-2xl border border-slate-800 bg-slate-900/80 p-5 lg:col-span-2">
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <div className="flex flex-wrap items-center gap-3">
+              <div className="inline-flex items-center gap-2 rounded-xl border border-amber-500/40 bg-amber-500/15 px-3.5 py-2 text-xs font-bold text-amber-200">
+                <Flame className="h-4 w-4 text-amber-400" />
+                <span>{streakDays}-Day Streak (IST)</span>
+              </div>
+              <div className="inline-flex items-center gap-2 rounded-xl border border-indigo-500/40 bg-indigo-500/15 px-3.5 py-2 text-xs font-bold text-indigo-200">
+                <Zap className="h-4 w-4 text-indigo-400" />
+                <span>{gamification.totalXp} Total XP</span>
+              </div>
+            </div>
+            <Link
+              href="/leaderboard"
+              className="inline-flex items-center gap-1 text-xs font-semibold text-amber-300 hover:underline"
+            >
+              <Trophy className="h-3.5 w-3.5" />
+              <span>Leaderboard</span>
+            </Link>
+          </div>
+
+          <div className="mt-4 grid grid-cols-2 gap-2.5 sm:grid-cols-4">
+            {gamification.badges.map((badge) => (
+              <div
+                key={badge.id}
+                className={`rounded-xl border p-3 ${
+                  badge.unlocked
+                    ? 'border-emerald-500/40 bg-emerald-500/10'
+                    : 'border-slate-800 bg-slate-950/70 opacity-60'
+                }`}
+              >
+                <div className="flex items-center gap-1.5 text-xs font-bold text-white">
+                  {badge.unlocked ? (
+                    <Award className="h-3.5 w-3.5 text-emerald-400" />
+                  ) : (
+                    <Lock className="h-3.5 w-3.5 text-slate-500" />
+                  )}
+                  <span className="truncate">{badge.label}</span>
+                </div>
+                <p className="mt-1 text-[11px] text-slate-400">
+                  {badge.description}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        {/* Today's Daily Quiz Card */}
+        <div className="flex flex-col justify-between rounded-2xl border border-amber-500/35 bg-gradient-to-b from-amber-950/30 to-slate-900 p-5">
+          <div>
+            <div className="flex items-center justify-between gap-2">
+              <span className="inline-flex items-center gap-1 rounded-md bg-amber-500/20 px-2 py-0.5 text-[11px] font-bold text-amber-300">
+                <Sparkles className="h-3 w-3" /> Today&apos;s Daily Quiz
+              </span>
+              <Link
+                href="/daily-quiz"
+                className="text-xs font-semibold text-indigo-300 hover:underline"
+              >
+                View All
+              </Link>
+            </div>
+
+            {todaysQuiz ? (
+              <>
+                <h3 className="mt-3 font-bold text-white">
+                  {todaysQuiz.title}
+                </h3>
+                <p className="mt-1 text-xs text-slate-400">
+                  {todaysQuiz.exams?.name || 'Daily Practice'} •{' '}
+                  {todaysQuiz.duration_minutes} mins
+                </p>
+              </>
+            ) : (
+              <p className="mt-3 text-xs text-slate-400">
+                No Daily Quiz published yet today.
+              </p>
+            )}
+          </div>
+
+          {todaysQuiz ? (
+            completedQuizAttempt ? (
+              <Link
+                href={`/test/${todaysQuiz.id}/result/${completedQuizAttempt.id}`}
+                className="mt-4 inline-flex items-center justify-center gap-1.5 rounded-xl border border-emerald-500/40 bg-emerald-500/15 px-4 py-2 text-xs font-semibold text-emerald-200 hover:bg-emerald-500/25"
+              >
+                <CheckCircle2 className="h-3.5 w-3.5" />
+                <span>Completed — View Solutions</span>
+              </Link>
+            ) : (
+              <Link
+                href={`/test/${todaysQuiz.id}`}
+                className="mt-4 inline-flex items-center justify-center gap-1.5 rounded-xl bg-amber-500 px-4 py-2 text-xs font-bold text-slate-950 hover:bg-amber-400"
+              >
+                <Play className="h-3.5 w-3.5" />
+                <span>Attempt Today&apos;s Quiz</span>
+              </Link>
+            )
+          ) : (
+            <Link
+              href="/daily-quiz"
+              className="mt-4 inline-flex items-center justify-center gap-1.5 rounded-xl border border-slate-700 px-4 py-2 text-xs font-semibold text-slate-200 hover:border-indigo-500"
+            >
+              <span>Open Daily Quiz</span>
+              <ArrowRight className="h-3.5 w-3.5" />
+            </Link>
+          )}
+        </div>
       </section>
 
       {/* Performance Analytics */}
