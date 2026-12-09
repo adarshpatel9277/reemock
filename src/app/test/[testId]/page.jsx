@@ -8,8 +8,13 @@ import CbtTestEngine from '@/components/CbtTestEngine';
 
 export const dynamic = 'force-dynamic';
 
-export default async function TestPage({ params }) {
+export default async function TestPage({ params, searchParams }) {
   const { testId } = await params;
+  const resolvedSearch = await searchParams;
+  const isReattemptRequested =
+    resolvedSearch?.mode === 'reattempt' && Boolean(resolvedSearch?.from);
+  const fromAttemptId = isReattemptRequested ? String(resolvedSearch.from) : null;
+
   const supabase = await createClient();
   const fallback = hasServiceRoleKey() ? createAdminClient() : null;
 
@@ -116,6 +121,52 @@ export default async function TestPage({ params }) {
     questions = retryQ.data ?? [];
   }
 
+  let isReattempt = false;
+  if (fromAttemptId && questions.length > 0) {
+    const { data: prevAttempt } = await supabase
+      .from('test_attempts')
+      .select('id, user_id, test_id')
+      .eq('id', fromAttemptId)
+      .eq('user_id', user.id)
+      .eq('test_id', test.id)
+      .maybeSingle();
+
+    if (prevAttempt) {
+      isReattempt = true;
+      const serverRead = fallback ?? supabase;
+      const [prevAnswersRes, keyRes] = await Promise.all([
+        supabase
+          .from('attempt_answers')
+          .select('question_id, selected_option')
+          .eq('attempt_id', prevAttempt.id),
+        serverRead
+          .from('questions')
+          .select('id, correct_option')
+          .eq('test_id', test.id),
+      ]);
+
+      const selectedByQ = new Map();
+      (prevAnswersRes.data ?? []).forEach((row) => {
+        selectedByQ.set(row.question_id, row.selected_option);
+      });
+
+      const correctByQ = new Map();
+      (keyRes.data ?? []).forEach((row) => {
+        correctByQ.set(row.id, row.correct_option);
+      });
+
+      questions = questions.filter((q) => {
+        const selected = selectedByQ.get(q.id);
+        const correct = correctByQ.get(q.id);
+        return (
+          selected === null ||
+          selected === undefined ||
+          Number(selected) !== Number(correct)
+        );
+      });
+    }
+  }
+
   const initialBookmarkedIds = (bookmarksRes.data ?? []).map(
     (b) => b.question_id
   );
@@ -127,6 +178,7 @@ export default async function TestPage({ params }) {
       userId={user.id}
       initialLang={profileRes.data?.preferred_lang ?? 'en'}
       initialBookmarkedIds={initialBookmarkedIds}
+      isReattempt={isReattempt}
     />
   );
 }

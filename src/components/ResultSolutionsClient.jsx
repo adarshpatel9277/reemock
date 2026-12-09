@@ -10,6 +10,7 @@ import {
   Flag,
   Languages,
   MinusCircle,
+  RotateCcw,
   Target,
   Trophy,
   XCircle,
@@ -147,6 +148,9 @@ export default function ResultSolutionsClient({
     }
   }
 
+  const wrongOrSkippedCount =
+    Number(attempt.wrong_count || 0) + Number(attempt.unattempted_count || 0);
+
   return (
     <div className="space-y-8">
       {/* Header */}
@@ -164,7 +168,18 @@ export default function ResultSolutionsClient({
           </h1>
         </div>
 
-        <div className="inline-flex items-center gap-1 rounded-xl border border-slate-800 bg-slate-900 p-1">
+        <div className="flex flex-wrap items-center gap-3">
+          {wrongOrSkippedCount > 0 && (
+            <Link
+              href={`/test/${test.id}?mode=reattempt&from=${attempt.id}`}
+              className="inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-4 py-2 text-xs font-semibold text-white shadow-lg shadow-indigo-600/25 transition hover:bg-indigo-500 sm:text-sm"
+            >
+              <RotateCcw className="h-4 w-4" />
+              <span>Re-Attempt Wrong &amp; Skipped Questions</span>
+            </Link>
+          )}
+
+          <div className="inline-flex items-center gap-1 rounded-xl border border-slate-800 bg-slate-900 p-1">
           <Languages className="ml-2 h-4 w-4 text-indigo-400" />
           <button
             type="button"
@@ -188,6 +203,7 @@ export default function ResultSolutionsClient({
           >
             हिन्दी
           </button>
+          </div>
         </div>
       </div>
 
