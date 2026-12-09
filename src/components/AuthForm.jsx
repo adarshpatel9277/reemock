@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { useRouter, useSearchParams } from 'next/navigation';
 import { ArrowRight, Lock, Mail, Terminal, User } from 'lucide-react';
@@ -23,6 +23,35 @@ export default function AuthForm({ mode }) {
   const [googleLoading, setGoogleLoading] = useState(false);
   const [error, setError] = useState('');
   const [message, setMessage] = useState('');
+
+  useEffect(() => {
+    const refParam = searchParams.get('ref');
+    if (refParam && refParam.trim()) {
+      try {
+        window.localStorage.setItem(
+          'nullmock_ref_code',
+          refParam.trim().toUpperCase()
+        );
+      } catch {
+        // Ignore storage error
+      }
+    }
+  }, [searchParams]);
+
+  async function tryClaimStoredReferral() {
+    try {
+      const refCode = window.localStorage.getItem('nullmock_ref_code');
+      if (!refCode) return;
+      await fetch('/api/referrals/claim', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ refCode }),
+      });
+      window.localStorage.removeItem('nullmock_ref_code');
+    } catch {
+      // Ignore silent referral claim errors
+    }
+  }
 
   async function handleSubmit(e) {
     e.preventDefault();
@@ -52,6 +81,7 @@ export default function AuthForm({ mode }) {
           await supabase
             .from('profiles')
             .upsert({ id: data.user.id, full_name: fullName.trim() });
+          await tryClaimStoredReferral();
           router.push(nextPath);
           router.refresh();
           return;
@@ -71,6 +101,7 @@ export default function AuthForm({ mode }) {
           return;
         }
 
+        await tryClaimStoredReferral();
         router.push(nextPath);
         router.refresh();
       }

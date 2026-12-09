@@ -6,6 +6,8 @@ const PROTECTED_PREFIXES = [
   '/test',
   '/bookmarks',
   '/mistakes',
+  '/refer',
+  '/invoice',
   '/admin',
 ];
 
@@ -58,6 +60,8 @@ export const config = {
     '/test/:path*',
     '/bookmarks/:path*',
     '/mistakes/:path*',
+    '/refer/:path*',
+    '/invoice/:path*',
     '/admin/:path*',
   ],
 };

@@ -6,6 +6,7 @@ import {
   ClipboardList,
   Crown,
   FileText,
+  Gift,
   LayoutDashboard,
   Radio,
   ShieldCheck,
@@ -94,6 +95,13 @@ export default async function Navbar() {
               >
                 <BookX className="h-4 w-4 text-rose-400" />
                 <span>Mistakes</span>
+              </Link>
+              <Link
+                href="/refer"
+                className="inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-xs font-medium text-emerald-300 transition hover:bg-slate-800 hover:text-emerald-200 sm:text-sm"
+              >
+                <Gift className="h-4 w-4 text-emerald-400" />
+                <span>Refer &amp; Earn</span>
               </Link>
               {isAdmin && (
                 <Link

@@ -8,6 +8,7 @@ import {
   Crown,
   Languages,
   Layers,
+  Quote,
   Radio,
   ShieldCheck,
   Sparkles,
@@ -47,12 +48,13 @@ export default async function HomePage() {
   let freeTests = [];
   let liveTests = [];
   let batches = [];
+  let testimonials = [];
 
   try {
     const supabase = await createClient();
     const fallback = hasServiceRoleKey() ? createAdminClient() : null;
 
-    const [catRes, testRes, liveRes, batchRes] = await Promise.all([
+    const [catRes, testRes, liveRes, batchRes, testimonialRes] = await Promise.all([
       supabase
         .from('exam_categories')
         .select('id, name, slug, display_order, exams(id, name, slug, description, is_active)')
@@ -78,15 +80,29 @@ export default async function HomePage() {
         .order('plan_type', { ascending: false })
         .order('price_inr', { ascending: true })
         .limit(4),
+      supabase
+        .from('testimonials')
+        .select('id, student_name, exam_cleared, rank_or_score, message')
+        .eq('is_featured', true)
+        .order('created_at', { ascending: false })
+        .limit(6),
     ]);
 
     categories = catRes.data ?? [];
     freeTests = testRes.data ?? [];
     liveTests = liveRes.data ?? [];
     batches = batchRes.data ?? [];
+    testimonials = testimonialRes.data ?? [];
 
-    if (fallback && (catRes.error || testRes.error || liveRes.error || batchRes.error)) {
-      const [c2, t2, l2, b2] = await Promise.all([
+    if (
+      fallback &&
+      (catRes.error ||
+        testRes.error ||
+        liveRes.error ||
+        batchRes.error ||
+        testimonialRes.error)
+    ) {
+      const [c2, t2, l2, b2, ts2] = await Promise.all([
         catRes.error
           ? fallback
               .from('exam_categories')
@@ -120,17 +136,27 @@ export default async function HomePage() {
               .order('price_inr', { ascending: true })
               .limit(4)
           : Promise.resolve(batchRes),
+        testimonialRes.error
+          ? fallback
+              .from('testimonials')
+              .select('id, student_name, exam_cleared, rank_or_score, message')
+              .eq('is_featured', true)
+              .order('created_at', { ascending: false })
+              .limit(6)
+          : Promise.resolve(testimonialRes),
       ]);
       categories = c2.data ?? [];
       freeTests = t2.data ?? [];
       liveTests = l2.data ?? [];
       batches = b2.data ?? [];
+      testimonials = ts2.data ?? [];
     }
   } catch {
     categories = [];
     freeTests = [];
     liveTests = [];
     batches = [];
+    testimonials = [];
   }
 
   return (
@@ -567,6 +593,62 @@ export default async function HomePage() {
             </div>
           )}
         </section>
+
+        {testimonials.length > 0 && (
+          <section className="space-y-6">
+            <div className="flex flex-wrap items-end justify-between gap-4">
+              <div>
+                <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-amber-300">
+                  <Award className="h-4 w-4" />
+                  Verified Achievers
+                </div>
+                <h2 className="mt-1 text-2xl font-bold text-white">
+                  Toppers Wall &amp; Aspirant Stories
+                </h2>
+                <p className="mt-1 text-sm text-slate-400">
+                  Real aspirants who sharpened their exam temperament on Null Mock.
+                </p>
+              </div>
+              <Link
+                href="/leaderboard"
+                className="text-sm font-medium text-indigo-400 hover:text-indigo-300"
+              >
+                View Live Leaderboard →
+              </Link>
+            </div>
+
+            <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+              {testimonials.map((item) => (
+                <div
+                  key={item.id}
+                  className="flex flex-col justify-between rounded-2xl border border-slate-800 bg-slate-900/70 p-6"
+                >
+                  <div>
+                    <Quote className="h-5 w-5 text-indigo-400/80" />
+                    <p className="mt-3 text-sm leading-relaxed text-slate-200">
+                      &ldquo;{item.message}&rdquo;
+                    </p>
+                  </div>
+                  <div className="mt-5 flex items-center justify-between gap-3 border-t border-slate-800 pt-4">
+                    <div>
+                      <div className="text-sm font-bold text-white">
+                        {item.student_name}
+                      </div>
+                      <div className="text-xs text-slate-400">
+                        {item.exam_cleared}
+                      </div>
+                    </div>
+                    {item.rank_or_score && (
+                      <span className="rounded-full border border-amber-500/30 bg-amber-500/10 px-2.5 py-1 text-[11px] font-semibold text-amber-300">
+                        {item.rank_or_score}
+                      </span>
+                    )}
+                  </div>
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
       </main>
 
       <footer className="border-t border-slate-800/80 py-8 text-center text-xs text-slate-500">

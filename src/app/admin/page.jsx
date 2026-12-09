@@ -11,6 +11,7 @@ import {
 import { createClient } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import AdminReportsList from '@/components/AdminReportsList';
+import AdminTestimonialsClient from '@/components/AdminTestimonialsClient';
 
 export const dynamic = 'force-dynamic';
 
@@ -19,8 +20,14 @@ export default async function AdminOverviewPage() {
   const db = hasServiceRoleKey() ? createAdminClient() : supabase;
   const nowIso = new Date().toISOString();
 
-  const [studentsRes, testsRes, enrollmentsRes, paymentsRes, reportsRes] =
-    await Promise.all([
+  const [
+    studentsRes,
+    testsRes,
+    enrollmentsRes,
+    paymentsRes,
+    reportsRes,
+    testimonialsRes,
+  ] = await Promise.all([
       db
         .from('profiles')
         .select('id', { count: 'exact', head: true })
@@ -43,6 +50,11 @@ export default async function AdminOverviewPage() {
           'id, user_id, question_id, test_id, reason, status, created_at, questions(question_en, question_hi, section_name)'
         )
         .eq('status', 'open')
+        .order('created_at', { ascending: false })
+        .limit(50),
+      db
+        .from('testimonials')
+        .select('id, student_name, exam_cleared, rank_or_score, message, is_featured, created_at')
         .order('created_at', { ascending: false })
         .limit(50),
     ]);
@@ -187,6 +199,7 @@ export default async function AdminOverviewPage() {
       </div>
 
       <AdminReportsList initialReports={openReports} />
+      <AdminTestimonialsClient initialTestimonials={testimonialsRes.data ?? []} />
     </div>
   );
 }

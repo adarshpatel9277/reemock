@@ -6,6 +6,7 @@ import {
   CheckCircle2,
   Clock,
   Crown,
+  FileText,
   Flame,
   Lock,
   Play,
@@ -24,6 +25,7 @@ import {
   extractLatestMistakes,
 } from '@/lib/analytics';
 import StudentAnalyticsClient from '@/components/StudentAnalyticsClient';
+import FreeTrialBanner from '@/components/FreeTrialBanner';
 
 export const dynamic = 'force-dynamic';
 
@@ -37,7 +39,7 @@ export default async function DashboardPage() {
     redirect('/sign-in');
   }
 
-  const [activeEnrollments, testsRes, attemptsRes, dailyQuizRes] =
+  const [activeEnrollments, testsRes, attemptsRes, dailyQuizRes, paymentsRes] =
     await Promise.all([
       getActiveEnrollments(supabase, user.id),
       supabase
@@ -64,6 +66,15 @@ export default async function DashboardPage() {
         .order('created_at', { ascending: false })
         .limit(1)
         .maybeSingle(),
+      supabase
+        .from('payments')
+        .select(
+          'id, batch_id, razorpay_payment_id, amount_inr, status, created_at, batches(title)'
+        )
+        .eq('user_id', user.id)
+        .eq('status', 'paid')
+        .order('created_at', { ascending: false })
+        .limit(10),
     ]);
 
   const studentName =
@@ -137,9 +148,12 @@ export default async function DashboardPage() {
   const hasAllAccess = activeEnrollments.some(
     (e) => e.batches?.plan_type === 'all_access_pass'
   );
+  const showTrialBanner = profile?.trial_used !== true && !hasAllAccess;
+  const paidPayments = paymentsRes.data ?? [];
 
   return (
     <div className="space-y-8">
+      {showTrialBanner && <FreeTrialBanner userLoggedIn />}
       {/* Header */}
       <div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-slate-800 bg-slate-900/80 p-6">
         <div>
@@ -533,6 +547,47 @@ export default async function DashboardPage() {
           </div>
         )}
       </section>
+
+      {/* Paid Payment Receipts */}
+      {paidPayments.length > 0 && (
+        <section>
+          <div className="flex items-center gap-2">
+            <FileText className="h-5 w-5 text-emerald-400" />
+            <h2 className="text-lg font-bold text-white">
+              Payment Receipts &amp; Tax Invoices
+            </h2>
+          </div>
+          <div className="mt-3 divide-y divide-slate-800/80 overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/70">
+            {paidPayments.map((p) => (
+              <div
+                key={p.id}
+                className="flex flex-wrap items-center justify-between gap-3 px-4 py-3 text-sm"
+              >
+                <div>
+                  <p className="font-semibold text-white">
+                    {p.batches?.title || 'Null Mock Batch'}
+                  </p>
+                  <p className="text-xs text-slate-400">
+                    ₹{p.amount_inr} •{' '}
+                    {new Date(p.created_at).toLocaleDateString('en-IN', {
+                      day: 'numeric',
+                      month: 'short',
+                      year: 'numeric',
+                    })}
+                  </p>
+                </div>
+                <Link
+                  href={`/invoice/${p.id}`}
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-slate-700 bg-slate-800 px-3 py-1.5 text-xs font-semibold text-slate-200 hover:border-indigo-500 hover:text-indigo-300"
+                >
+                  <FileText className="h-3.5 w-3.5" />
+                  <span>View Receipt</span>
+                </Link>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
     </div>
   );
 }

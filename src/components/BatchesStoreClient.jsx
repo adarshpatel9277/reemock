@@ -1,17 +1,20 @@
 'use client';
 
 import { useState } from 'react';
+import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import {
   CheckCircle2,
   Clock,
   Crown,
+  FileText,
   ShieldCheck,
   Sparkles,
   Tag,
   X,
   Zap,
 } from 'lucide-react';
+import FreeTrialBanner from '@/components/FreeTrialBanner';
 
 const PAYMENTS_ENABLED = false;
 
@@ -33,6 +36,8 @@ export default function BatchesStoreClient({
   batches,
   activeBatchIds,
   hasAllAccess,
+  showTrialBanner = false,
+  paidPayments = [],
   user,
 }) {
   const router = useRouter();
@@ -299,6 +304,8 @@ export default function BatchesStoreClient({
 
   return (
     <div className="space-y-8">
+      {showTrialBanner && <FreeTrialBanner userLoggedIn={Boolean(user)} />}
+
       {!PAYMENTS_ENABLED && (
         <div className="flex items-center gap-2.5 rounded-xl border border-amber-500/30 bg-amber-500/10 px-4 py-3 text-sm text-amber-200">
           <Clock className="h-4 w-4 shrink-0 text-amber-400" />
@@ -471,6 +478,50 @@ export default function BatchesStoreClient({
           </div>
         )}
       </section>
+
+      {/* Payment Receipts */}
+      {paidPayments.length > 0 && (
+        <section className="space-y-4 border-t border-slate-800 pt-8">
+          <div className="flex items-center gap-2">
+            <FileText className="h-5 w-5 text-emerald-400" />
+            <h2 className="text-xl font-bold text-white">
+              Payment History &amp; Receipts
+            </h2>
+          </div>
+
+          <div className="divide-y divide-slate-800 overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/70">
+            {paidPayments.map((p) => (
+              <div
+                key={p.id}
+                className="flex flex-wrap items-center justify-between gap-3 px-5 py-3.5 text-sm"
+              >
+                <div>
+                  <p className="font-semibold text-white">
+                    {p.batches?.title || 'Null Mock Batch'}
+                  </p>
+                  <p className="text-xs text-slate-400">
+                    ₹{p.amount_inr} •{' '}
+                    {p.razorpay_payment_id || 'Razorpay Paid'} •{' '}
+                    {new Date(p.created_at).toLocaleDateString('en-IN', {
+                      day: 'numeric',
+                      month: 'short',
+                      year: 'numeric',
+                    })}
+                  </p>
+                </div>
+
+                <Link
+                  href={`/invoice/${p.id}`}
+                  className="inline-flex items-center gap-1.5 rounded-xl border border-slate-700 bg-slate-800 px-3.5 py-1.5 text-xs font-semibold text-slate-200 hover:border-indigo-500 hover:text-indigo-300"
+                >
+                  <FileText className="h-3.5 w-3.5" />
+                  <span>View Receipt</span>
+                </Link>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
     </div>
   );
 }

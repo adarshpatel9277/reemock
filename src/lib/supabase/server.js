@@ -52,7 +52,9 @@ export const getCachedUserProfile = cache(async () => {
     const supabase = await createClient();
     const { data: userProfile, error: userProfileErr } = await supabase
       .from('profiles')
-      .select('role, full_name, preferred_lang')
+      .select(
+        'role, full_name, preferred_lang, referral_code, referred_by, trial_used'
+      )
       .eq('id', user.id)
       .maybeSingle();
 
@@ -69,7 +71,9 @@ export const getCachedUserProfile = cache(async () => {
       const admin = createAdminClient();
       const { data: adminProfile, error: adminErr } = await admin
         .from('profiles')
-        .select('role, full_name, preferred_lang')
+        .select(
+          'role, full_name, preferred_lang, referral_code, referred_by, trial_used'
+        )
         .eq('id', user.id)
         .maybeSingle();
 
