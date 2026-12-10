@@ -19,6 +19,14 @@ html,
 body {
   background-color: #ffffff;
   color: var(--brand-primary, #0E1324);
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  overflow-x: hidden;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
 }
 
 .no-scrollbar::-webkit-scrollbar {

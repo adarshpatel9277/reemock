@@ -4,9 +4,9 @@ import { cookies } from 'next/headers';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 
 const PROFILE_SELECT_FULL =
-  'role, full_name, avatar_url, target_exam, phone, preferred_lang, referral_code, referred_by, trial_used, created_at';
+  'id, role, full_name, avatar_url, target_exam, phone, preferred_lang, referral_code, referred_by, trial_used, created_at';
 const PROFILE_SELECT_CORE =
-  'role, full_name, preferred_lang, referral_code, referred_by, trial_used, created_at';
+  'id, role, full_name, preferred_lang, created_at';
 
 export const createClient = cache(async () => {
   const cookieStore = await cookies();
@@ -45,27 +45,51 @@ export const getCachedUser = cache(async () => {
 });
 
 async function fetchProfileSafely(client, userId) {
-  const first = await client
-    .from('profiles')
-    .select(PROFILE_SELECT_FULL)
-    .eq('id', userId)
-    .maybeSingle();
+  try {
+    const first = await client
+      .from('profiles')
+      .select('*')
+      .eq('id', userId)
+      .maybeSingle();
 
-  if (!first.error) {
-    return { data: first.data ?? null, error: null };
+    if (!first.error) {
+      return { data: first.data ?? null, error: null };
+    }
+  } catch {
+    // Fall back below
   }
 
-  // Fallback to core columns if newer profile columns aren't migrated yet
-  const fallback = await client
-    .from('profiles')
-    .select(PROFILE_SELECT_CORE)
-    .eq('id', userId)
-    .maybeSingle();
+  try {
+    const second = await client
+      .from('profiles')
+      .select(PROFILE_SELECT_FULL)
+      .eq('id', userId)
+      .maybeSingle();
 
-  return {
-    data: fallback.data ?? null,
-    error: fallback.error ?? null,
-  };
+    if (!second.error) {
+      return { data: second.data ?? null, error: null };
+    }
+  } catch {
+    // Fall back below
+  }
+
+  try {
+    const fallback = await client
+      .from('profiles')
+      .select(PROFILE_SELECT_CORE)
+      .eq('id', userId)
+      .maybeSingle();
+
+    return {
+      data: fallback.data ?? null,
+      error: fallback.error ?? null,
+    };
+  } catch (err) {
+    return {
+      data: null,
+      error: { message: err?.message || 'Profile fetch failed' },
+    };
+  }
 }
 
 export const getCachedUserProfile = cache(async () => {

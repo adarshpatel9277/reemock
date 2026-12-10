@@ -141,9 +141,9 @@ export default function AdminSidebarShell({
       <div className="space-y-5">
         <div className="flex items-center gap-3 rounded-xl border border-slate-200 bg-[#F8FAFC] p-3">
           <UserAvatar
+            src={avatarUrl || ''}
             name={fullName || 'Admin'}
-            avatarUrl={avatarUrl}
-            size="md"
+            size={36}
           />
           <div className="min-w-0 flex-1">
             <p className="truncate text-xs font-bold text-[#0E1324]">

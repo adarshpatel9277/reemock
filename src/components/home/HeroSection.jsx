@@ -2,68 +2,34 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
-import {
-  ArrowRight,
-  CheckCircle2,
-  Flame,
-  Play,
-  X,
-} from 'lucide-react';
-import { useSiteLang } from '@/components/SiteLangProvider';
+import { ArrowRight, CheckCircle2, Play, X } from 'lucide-react';
 import { useSiteSettings } from '@/components/SiteSettingsContext';
-import HeroExamGraphic from '@/components/graphics/HeroExamGraphic';
+import HeroPreviewCarousel from '@/components/graphics/HeroPreviewCarousel';
 
 const DEMO_QUESTION = {
-  en: {
-    question: 'If 25% of a number is 75, what is 40% of that number?',
-    options: ['100', '120', '140', '150'],
-    explanation: '25% = 75 -> 100% = 300 -> 40% of 300 = 120.',
-  },
-  hi: {
-    question: 'यदि किसी संख्या का 25% मान 75 है, तो उस संख्या का 40% क्या होगा?',
-    options: ['100', '120', '140', '150'],
-    explanation: '25% = 75 -> संख्या = 300 -> 300 का 40% = 120।',
-  },
+  question: 'If 25% of a number is 75, what is 40% of that number?',
+  options: ['100', '120', '140', '150'],
+  explanation: '25% = 75 -> 100% = 300 -> 40% of 300 = 120.',
 };
 
 export default function HeroSection() {
-  const lang = useSiteLang();
   const settings = useSiteSettings();
   const [demoOpen, setDemoOpen] = useState(false);
-  const [demoLang, setDemoLang] = useState('en');
   const [selectedOpt, setSelectedOpt] = useState(null);
 
-  const isHi = lang === 'hi';
-  const activeDemo = DEMO_QUESTION[demoLang];
   const heroTitle = settings.hero_title || 'Your Exam. Your Preparation.';
-  const dotParts = heroTitle.split('.').map((s) => s.trim()).filter(Boolean);
+  const dotParts = heroTitle
+    .split('.')
+    .map((s) => s.trim())
+    .filter(Boolean);
 
   return (
     <section className="relative bg-white">
-      <div className="mx-auto grid max-w-7xl items-center gap-8 px-4 pb-8 pt-8 sm:px-6 lg:grid-cols-12 lg:gap-10 lg:pb-12 lg:pt-12">
+      <div className="mx-auto grid max-w-7xl items-center gap-6 px-4 pb-5 pt-5 sm:px-6 lg:grid-cols-12 lg:gap-8 lg:pb-7 lg:pt-7">
         {/* Left Copy */}
-        <div className="lg:col-span-7">
-          <div className="inline-flex items-center gap-2 rounded-full border border-orange-200/80 bg-[#FFF4EC] px-3.5 py-1.5 text-xs font-semibold text-[#0E1324]">
-            <Flame className="h-3.5 w-3.5 fill-[#FF6B00] text-[#FF6B00]" />
-            <span>
-              {isHi
-                ? 'शोर शराबा नहीं। सिर्फ सटीक अभ्यास।'
-                : settings.hero_badge || 'Zero Noise. Pure Practice.'}
-            </span>
-          </div>
-
-          <h1 className="mt-5 text-4xl font-extrabold tracking-tight text-[#0E1324] sm:text-5xl lg:text-[52px] lg:leading-[1.08]">
-            {isHi ? (
-              <>
-                <span className="block">आपकी परीक्षा।</span>
-                <span className="block">
-                  आपकी{' '}
-                  <span style={{ color: 'var(--brand-accent, #FF6B00)' }}>
-                    तैयारी।
-                  </span>
-                </span>
-              </>
-            ) : dotParts.length === 2 ? (
+        <div className="lg:col-span-5">
+          <h1 className="text-4xl font-extrabold tracking-tight text-[#0E1324] sm:text-[44px] lg:text-[50px] lg:leading-[1.08]">
+            {dotParts.length === 2 ? (
               <>
                 <span className="block">{dotParts[0]}.</span>
                 <span className="block">
@@ -86,31 +52,24 @@ export default function HeroSection() {
             )}
           </h1>
 
-          <p className="mt-4 max-w-xl text-base leading-relaxed text-slate-600 sm:text-lg">
-            {isHi
-              ? 'स्मार्ट तरीके से अभ्यास करें, बेहतर तैयारी करें और आत्मविश्वास के साथ परीक्षा दें।'
-              : settings.hero_subtitle ||
-                'Practice smarter. Prepare better. Perform with confidence.'}
+          <p className="mt-3.5 max-w-md text-base leading-relaxed text-slate-600 sm:text-lg">
+            {settings.hero_subtitle ||
+              'Practice smarter. Prepare better. Perform with confidence.'}
           </p>
 
-          <div className="mt-7 flex flex-wrap items-center gap-4">
+          <div className="mt-6 flex flex-wrap items-center gap-4">
             <Link
               href={settings.hero_cta_link || '/mocks'}
               style={{ backgroundColor: 'var(--brand-accent, #FF6B00)' }}
               className="inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-semibold text-white shadow-md shadow-orange-500/20 transition hover:opacity-95"
             >
-              <span>
-                {isHi
-                  ? 'मॉक टेस्ट देखें'
-                  : settings.hero_cta_text || 'Explore Mock Tests'}
-              </span>
+              <span>{settings.hero_cta_text || 'Explore Mock Tests'}</span>
               <ArrowRight className="h-4 w-4" />
             </Link>
 
             <button
               type="button"
               onClick={() => {
-                setDemoLang(lang);
                 setSelectedOpt(null);
                 setDemoOpen(true);
               }}
@@ -119,14 +78,14 @@ export default function HeroSection() {
               <span className="flex h-8 w-8 items-center justify-center rounded-full border border-slate-300 bg-[#F8FAFC] text-[#0E1324]">
                 <Play className="h-3.5 w-3.5 fill-[#0E1324]" />
               </span>
-              <span>{isHi ? 'डेमो देखें' : 'Watch Demo'}</span>
+              <span>Watch Demo</span>
             </button>
           </div>
         </div>
 
-        {/* Right Pure-Code Protected Hero Illustration */}
-        <div className="flex justify-center lg:col-span-5 lg:justify-end">
-          <HeroExamGraphic />
+        {/* Right 3-Card Interactive Coverflow Carousel */}
+        <div className="lg:col-span-7">
+          <HeroPreviewCarousel />
         </div>
       </div>
 
@@ -146,7 +105,7 @@ export default function HeroSection() {
                   {settings.site_name || 'ReeMock'} Interactive Demo
                 </p>
                 <h2 className="text-lg font-bold text-[#0E1324]">
-                  Bilingual CBT Exam Preview
+                  CBT Exam Question Preview
                 </h2>
               </div>
               <button
@@ -163,38 +122,17 @@ export default function HeroSection() {
               <span className="rounded-md bg-[#F8FAFC] px-2.5 py-1 text-xs font-semibold text-slate-600">
                 Quantitative Aptitude • Q1
               </span>
-              <div className="inline-flex rounded-full border border-slate-200 bg-[#F8FAFC] p-0.5 text-xs font-semibold">
-                <button
-                  type="button"
-                  onClick={() => setDemoLang('en')}
-                  className={`rounded-full px-2.5 py-1 ${
-                    demoLang === 'en'
-                      ? 'bg-[#0E1324] text-white'
-                      : 'text-slate-600'
-                  }`}
-                >
-                  English
-                </button>
-                <button
-                  type="button"
-                  onClick={() => setDemoLang('hi')}
-                  className={`rounded-full px-2.5 py-1 ${
-                    demoLang === 'hi'
-                      ? 'bg-[#0E1324] text-white'
-                      : 'text-slate-600'
-                  }`}
-                >
-                  हिंदी
-                </button>
-              </div>
+              <span className="text-[11px] font-medium text-slate-500">
+                EN / हिंदी available inside Full Mock Test
+              </span>
             </div>
 
             <p className="mt-4 text-sm font-semibold text-[#0E1324]">
-              {activeDemo.question}
+              {DEMO_QUESTION.question}
             </p>
 
             <div className="mt-3 grid grid-cols-2 gap-2.5">
-              {activeDemo.options.map((opt, idx) => {
+              {DEMO_QUESTION.options.map((opt, idx) => {
                 const isSelected = selectedOpt === idx;
                 const isCorrect = idx === 1;
                 let btnStyle =
@@ -226,7 +164,7 @@ export default function HeroSection() {
             {selectedOpt !== null && (
               <div className="mt-4 flex items-start gap-2 rounded-xl border border-emerald-200 bg-emerald-50 p-3 text-xs text-emerald-900">
                 <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-emerald-600" />
-                <span>{activeDemo.explanation}</span>
+                <span>{DEMO_QUESTION.explanation}</span>
               </div>
             )}
 

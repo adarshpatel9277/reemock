@@ -5,7 +5,6 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import {
   ChevronDown,
-  Home,
   LayoutDashboard,
   Menu,
   ShieldCheck,
@@ -15,7 +14,6 @@ import {
 import ReeMockLogo from '@/components/ReeMockLogo';
 import SignOutButton from '@/components/SignOutButton';
 import UserAvatar from '@/components/UserAvatar';
-import { setSiteLang, useSiteLang } from '@/components/SiteLangProvider';
 import { useSiteSettings } from '@/components/SiteSettingsContext';
 
 export default function NavbarClient({
@@ -25,7 +23,6 @@ export default function NavbarClient({
   avatarUrl = '',
 }) {
   const pathname = usePathname();
-  const lang = useSiteLang();
   const settings = useSiteSettings();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [mockMenuOpen, setMockMenuOpen] = useState(false);
@@ -51,11 +48,6 @@ export default function NavbarClient({
 
         {/* Desktop Nav */}
         <nav className="hidden items-center gap-5 md:flex lg:gap-6">
-          <Link href="/" className={navLinkClass(pathname === '/')}>
-            <Home className="h-4 w-4 text-[#0E1324]" />
-            <span>{lang === 'hi' ? 'होम' : 'Home'}</span>
-          </Link>
-
           <div
             className="relative"
             onMouseEnter={() => setMockMenuOpen(true)}
@@ -63,7 +55,7 @@ export default function NavbarClient({
           >
             <div className="flex items-center gap-0.5">
               <Link href="/mocks" className={navLinkClass(isMockActive)}>
-                <span>{lang === 'hi' ? 'मॉक टेस्ट' : 'Mock Tests'}</span>
+                <span>Mock Tests</span>
               </Link>
               <button
                 type="button"
@@ -83,7 +75,7 @@ export default function NavbarClient({
                     onClick={() => setMockMenuOpen(false)}
                     className="block rounded-lg px-3 py-2 text-xs font-medium text-[#0E1324] hover:bg-[#F8FAFC]"
                   >
-                    {lang === 'hi' ? 'सभी मॉक टेस्ट' : 'All Mock Tests'}
+                    All Mock Tests
                   </Link>
                   {flags.live_mocks_enabled !== false && (
                     <Link
@@ -91,9 +83,7 @@ export default function NavbarClient({
                       onClick={() => setMockMenuOpen(false)}
                       className="block rounded-lg px-3 py-2 text-xs font-medium text-[#0E1324] hover:bg-[#F8FAFC]"
                     >
-                      {lang === 'hi'
-                        ? 'लाइव ऑल-इंडिया टेस्ट'
-                        : 'Live All-India Tests'}
+                      Live All-India Tests
                     </Link>
                   )}
                   {flags.daily_quiz_enabled !== false && (
@@ -102,7 +92,7 @@ export default function NavbarClient({
                       onClick={() => setMockMenuOpen(false)}
                       className="block rounded-lg px-3 py-2 text-xs font-medium text-[#0E1324] hover:bg-[#F8FAFC]"
                     >
-                      {lang === 'hi' ? 'डेली फ्री क्विज़' : 'Daily Free Quiz'}
+                      Daily Free Quiz
                     </Link>
                   )}
                   {isLoggedIn && (
@@ -130,7 +120,10 @@ export default function NavbarClient({
           </div>
 
           {flags.pyq_library_enabled !== false && (
-            <Link href="/pyq" className={navLinkClass(pathname?.startsWith('/pyq'))}>
+            <Link
+              href="/pyq"
+              className={navLinkClass(pathname?.startsWith('/pyq'))}
+            >
               <span>PYQ</span>
             </Link>
           )}
@@ -139,7 +132,7 @@ export default function NavbarClient({
             href="/batches"
             className={navLinkClass(pathname?.startsWith('/batches'))}
           >
-            <span>{lang === 'hi' ? 'बैच' : 'Batches'}</span>
+            <span>Batches</span>
           </Link>
 
           {flags.leaderboard_enabled !== false && (
@@ -147,7 +140,7 @@ export default function NavbarClient({
               href="/leaderboard"
               className={navLinkClass(pathname?.startsWith('/leaderboard'))}
             >
-              <span>{lang === 'hi' ? 'लीडरबोर्ड' : 'Leaderboard'}</span>
+              <span>Leaderboard</span>
             </Link>
           )}
 
@@ -157,42 +150,13 @@ export default function NavbarClient({
               className={navLinkClass(pathname?.startsWith('/dashboard'))}
             >
               <LayoutDashboard className="h-3.5 w-3.5 text-[#FF6B00]" />
-              <span>{lang === 'hi' ? 'डैशबोर्ड' : 'Dashboard'}</span>
+              <span>Dashboard</span>
             </Link>
           )}
         </nav>
 
         {/* Right Controls */}
         <div className="hidden items-center gap-2.5 md:flex">
-          <div
-            role="group"
-            aria-label="Language switch"
-            className="inline-flex items-center rounded-full border border-slate-200 bg-[#F8FAFC] p-0.5 text-xs font-semibold"
-          >
-            <button
-              type="button"
-              onClick={() => setSiteLang('en')}
-              className={`rounded-full px-3 py-1 transition ${
-                lang === 'en'
-                  ? 'bg-[#0E1324] text-white shadow-xs'
-                  : 'text-slate-600 hover:text-[#0E1324]'
-              }`}
-            >
-              English
-            </button>
-            <button
-              type="button"
-              onClick={() => setSiteLang('hi')}
-              className={`rounded-full px-3 py-1 transition ${
-                lang === 'hi'
-                  ? 'bg-[#0E1324] text-white shadow-xs'
-                  : 'text-slate-600 hover:text-[#0E1324]'
-              }`}
-            >
-              हिंदी
-            </button>
-          </div>
-
           {isLoggedIn ? (
             <div className="flex items-center gap-2">
               {isStaff && (
@@ -221,20 +185,13 @@ export default function NavbarClient({
               className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-4 py-1.5 text-xs font-semibold text-[#0E1324] shadow-xs transition hover:border-[#FF6B00]/60 hover:bg-orange-50"
             >
               <User className="h-3.5 w-3.5 text-[#FF6B00]" />
-              <span>{lang === 'hi' ? 'साइन इन' : 'Sign In'}</span>
+              <span>Sign In</span>
             </Link>
           )}
         </div>
 
         {/* Mobile Header Actions */}
         <div className="flex items-center gap-2 md:hidden">
-          <button
-            type="button"
-            onClick={() => setSiteLang(lang === 'en' ? 'hi' : 'en')}
-            className="rounded-full border border-slate-200 bg-[#F8FAFC] px-2.5 py-1 text-[11px] font-semibold text-[#0E1324]"
-          >
-            {lang === 'en' ? 'EN | हिं' : 'हिं | EN'}
-          </button>
           {isLoggedIn ? (
             <Link href="/profile" aria-label="Profile">
               <UserAvatar src={avatarUrl} name={userName} size={28} />
@@ -267,13 +224,6 @@ export default function NavbarClient({
       {mobileOpen && (
         <div className="border-t border-slate-200 bg-white px-4 py-4 md:hidden">
           <div className="grid gap-1.5 text-sm font-medium text-[#0E1324]">
-            <Link
-              href="/"
-              onClick={() => setMobileOpen(false)}
-              className="rounded-lg px-3 py-2 hover:bg-[#F8FAFC]"
-            >
-              Home
-            </Link>
             <Link
               href="/mocks"
               onClick={() => setMobileOpen(false)}

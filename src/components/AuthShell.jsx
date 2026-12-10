@@ -3,20 +3,16 @@
 /* eslint-disable @next/next/no-img-element */
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
-import { ArrowLeft, CheckCircle2, Flame, Home, Send } from 'lucide-react';
-import { setSiteLang, useSiteLang } from '@/components/SiteLangProvider';
+import { ArrowLeft, Send } from 'lucide-react';
 import { useSiteSettings } from '@/components/SiteSettingsContext';
 import AuthScholarGraphic from '@/components/graphics/AuthScholarGraphic';
 
 export default function AuthShell({ children }) {
   const router = useRouter();
-  const lang = useSiteLang();
   const settings = useSiteSettings();
-  const isHi = lang === 'hi';
 
   const siteName = settings.site_name || 'ReeMock';
   const logoUrl = settings.logo_url || '/logo.png';
-  const tagline = settings.tagline || 'Zero Noise. Pure Practice.';
   const footerText = settings.footer_text || 'Practice. Prepare. Perform.';
   const socials = settings.social_links || {};
 
@@ -53,52 +49,13 @@ export default function AuthShell({ children }) {
           </Link>
 
           <div className="flex items-center gap-2 sm:gap-3">
-            <div
-              role="group"
-              aria-label="Language switcher"
-              className="inline-flex items-center rounded-full border border-slate-200 bg-[#F8FAFC] p-0.5 text-xs font-semibold"
-            >
-              <button
-                type="button"
-                onClick={() => setSiteLang('en')}
-                className={`rounded-full px-2.5 py-1 transition ${
-                  lang === 'en'
-                    ? 'bg-[#0E1324] text-white'
-                    : 'text-slate-600 hover:text-[#0E1324]'
-                }`}
-              >
-                English
-              </button>
-              <button
-                type="button"
-                onClick={() => setSiteLang('hi')}
-                className={`rounded-full px-2.5 py-1 transition ${
-                  lang === 'hi'
-                    ? 'bg-[#0E1324] text-white'
-                    : 'text-slate-600 hover:text-[#0E1324]'
-                }`}
-              >
-                हिंदी
-              </button>
-            </div>
-
-            <Link
-              href="/"
-              className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-[#0E1324] transition hover:border-slate-300 hover:bg-slate-50"
-            >
-              <Home className="h-3.5 w-3.5" />
-              <span className="hidden sm:inline">{isHi ? 'होम' : 'Home'}</span>
-            </Link>
-
             <button
               type="button"
               onClick={handleGoBack}
               className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-[#0E1324] transition hover:border-slate-300 hover:bg-slate-50"
             >
               <ArrowLeft className="h-3.5 w-3.5" />
-              <span className="hidden sm:inline">
-                {isHi ? 'वापस' : 'Go Back'}
-              </span>
+              <span>Go Back</span>
             </button>
           </div>
         </div>
@@ -107,17 +64,10 @@ export default function AuthShell({ children }) {
       {/* Main Split Container */}
       <main className="mx-auto flex w-full max-w-5xl flex-1 items-center px-4 py-8 sm:px-6 lg:py-12">
         <div className="grid w-full items-center gap-10 lg:grid-cols-2 lg:gap-12">
-          {/* Left Side: Branding + Pure-Code Protected 3D Mock Illustration */}
+          {/* Left Side: Clean Branding + Animated Pure-Code Scholar Illustration */}
           <div className="flex flex-col items-start">
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-orange-200/80 bg-orange-50 px-3.5 py-1 text-xs font-semibold text-[#FF6B00]">
-              <Flame className="h-3.5 w-3.5 fill-[#FF6B00] text-[#FF6B00]" />
-              <span>
-                {isHi ? 'शोर शराबा नहीं। सिर्फ सटीक अभ्यास।' : tagline}
-              </span>
-            </span>
-
-            <h1 className="mt-4 text-3xl font-extrabold tracking-tight text-[#0E1324] sm:text-4xl">
-              {isHi ? 'स्वागत है — ' : 'Welcome to '}
+            <h1 className="text-3xl font-extrabold tracking-tight text-[#0E1324] sm:text-4xl">
+              Welcome to{' '}
               {siteName === 'ReeMock' ? (
                 <>
                   <span className="text-[#0E1324]">Ree</span>
@@ -129,37 +79,8 @@ export default function AuthShell({ children }) {
             </h1>
 
             <p className="mt-2 text-base font-medium text-slate-600">
-              {isHi
-                ? 'आपकी परीक्षा। आपकी तैयारी।'
-                : 'Your Exam. Your Preparation.'}
+              Your Exam. Your Preparation.
             </p>
-
-            <ul className="mt-5 space-y-2.5 text-sm font-medium text-slate-700">
-              <li className="flex items-center gap-2.5">
-                <CheckCircle2 className="h-4 w-4 shrink-0 text-[#FF6B00]" />
-                <span>
-                  {isHi
-                    ? 'असली परीक्षा पैटर्न के साथ अभ्यास करें'
-                    : 'Practice with Real Exam Pattern'}
-                </span>
-              </li>
-              <li className="flex items-center gap-2.5">
-                <CheckCircle2 className="h-4 w-4 shrink-0 text-[#FF6B00]" />
-                <span>
-                  {isHi
-                    ? 'अपने प्रदर्शन का सटीक विश्लेषण करें'
-                    : 'Track Your Performance'}
-                </span>
-              </li>
-              <li className="flex items-center gap-2.5">
-                <CheckCircle2 className="h-4 w-4 shrink-0 text-[#FF6B00]" />
-                <span>
-                  {isHi
-                    ? 'अपनी परीक्षा में सबसे आगे निकलें'
-                    : 'Get Ahead in Your Exams'}
-                </span>
-              </li>
-            </ul>
 
             <div className="mt-6 self-center lg:self-start">
               <AuthScholarGraphic />

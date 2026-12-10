@@ -90,21 +90,6 @@ export default function HeroExamGraphic({ className = '' }) {
             </svg>
           </div>
         </div>
-
-        {/* Floating Live Metrics Pills */}
-        <div
-          style={{ animationDelay: '0.25s' }}
-          className="animate-pill-pop pointer-events-none absolute -right-2 top-3 hidden items-center gap-1.5 rounded-full border border-orange-200 bg-white px-3 py-1 text-[11px] font-bold text-[#FF6B00] shadow-md sm:inline-flex"
-        >
-          <span>EN / हिंदी CBT</span>
-        </div>
-
-        <div
-          style={{ animationDelay: '0.55s' }}
-          className="animate-pill-pop pointer-events-none absolute -bottom-2 left-4 hidden items-center gap-1.5 rounded-full border border-emerald-200 bg-white px-3 py-1 text-[11px] font-bold text-emerald-700 shadow-md sm:inline-flex"
-        >
-          <span>✓ Accuracy Tracked</span>
-        </div>
       </div>
     </ProtectedGraphic>
   );

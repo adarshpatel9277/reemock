@@ -13,15 +13,14 @@ import {
   Shield,
   TrainFront,
 } from 'lucide-react';
-import { useSiteLang } from '@/components/SiteLangProvider';
 
 const PRIMARY_EXAMS = [
-  { key: 'ssc', label: 'SSC', labelHi: 'SSC', Icon: Landmark },
-  { key: 'bank', label: 'Banking', labelHi: 'बैंकिंग', Icon: Building2 },
-  { key: 'rail', label: 'Railway', labelHi: 'रेलवे', Icon: TrainFront },
-  { key: 'upsc', label: 'UPSC', labelHi: 'UPSC', Icon: Shield },
-  { key: 'uppsc', label: 'UPPSC', labelHi: 'UPPSC', Icon: Award },
-  { key: 'police', label: 'Police', labelHi: 'पुलिस', Icon: BadgeCheck },
+  { key: 'ssc', label: 'SSC', Icon: Landmark },
+  { key: 'bank', label: 'Banking', Icon: Building2 },
+  { key: 'rail', label: 'Railway', Icon: TrainFront },
+  { key: 'upsc', label: 'UPSC', Icon: Shield },
+  { key: 'uppsc', label: 'UPPSC', Icon: Award },
+  { key: 'police', label: 'Police', Icon: BadgeCheck },
 ];
 
 function findMatchingExamHref(keyword, flatExams) {
@@ -38,7 +37,6 @@ function findMatchingExamHref(keyword, flatExams) {
 }
 
 export default function ExamSelectionBar({ categories = [] }) {
-  const lang = useSiteLang();
   const [showMore, setShowMore] = useState(false);
 
   const flatExams = useMemo(() => {
@@ -59,9 +57,7 @@ export default function ExamSelectionBar({ categories = [] }) {
         <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:gap-6">
           <div className="shrink-0 lg:w-40 lg:border-r lg:border-slate-200 lg:pr-5">
             <h2 className="text-base font-bold leading-snug text-[#101827]">
-              {lang === 'hi'
-                ? 'अपनी परीक्षा चुनें'
-                : 'Choose Your Examination'}
+              Choose Your Examination
             </h2>
           </div>
 
@@ -77,7 +73,7 @@ export default function ExamSelectionBar({ categories = [] }) {
                 >
                   <Icon className="h-6 w-6 text-[#101827] transition group-hover:text-[#F36B21]" />
                   <span className="text-xs font-semibold text-[#101827]">
-                    {lang === 'hi' ? item.labelHi : item.label}
+                    {item.label}
                   </span>
                 </Link>
               );
@@ -95,7 +91,7 @@ export default function ExamSelectionBar({ categories = [] }) {
             >
               <LayoutGrid className="h-6 w-6 text-[#101827]" />
               <span className="inline-flex items-center gap-1 text-xs font-semibold">
-                <span>{lang === 'hi' ? 'अन्य' : 'More'}</span>
+                <span>More</span>
                 {showMore ? (
                   <ChevronUp className="h-3.5 w-3.5" />
                 ) : (

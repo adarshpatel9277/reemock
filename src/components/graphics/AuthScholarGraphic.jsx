@@ -126,28 +126,6 @@ export default function AuthScholarGraphic({ className = '' }) {
             </svg>
           </div>
         </div>
-
-        {/* 3 Opening Mock Test Micro-Animation Pills */}
-        <div
-          style={{ animationDelay: '0.2s' }}
-          className="animate-pill-pop pointer-events-none absolute -right-2 top-3 hidden items-center gap-1.5 rounded-full border border-orange-200 bg-orange-50/95 px-3 py-1 text-[11px] font-bold text-[#C2410C] shadow-sm sm:inline-flex"
-        >
-          <span>⏱ 14:32 Live Timer</span>
-        </div>
-
-        <div
-          style={{ animationDelay: '0.5s' }}
-          className="animate-pill-pop pointer-events-none absolute -left-3 top-1/2 hidden -translate-y-1/2 items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50/95 px-3 py-1 text-[11px] font-bold text-emerald-700 shadow-sm sm:inline-flex"
-        >
-          <span>✓ Q.14 Answered</span>
-        </div>
-
-        <div
-          style={{ animationDelay: '0.8s' }}
-          className="animate-pill-pop pointer-events-none absolute -bottom-1 right-3 hidden items-center gap-1.5 rounded-full border border-blue-200 bg-blue-50/95 px-3 py-1 text-[11px] font-bold text-blue-700 shadow-sm sm:inline-flex"
-        >
-          <span>EN / हिंदी Ready</span>
-        </div>
       </div>
     </ProtectedGraphic>
   );

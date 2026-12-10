@@ -6,6 +6,68 @@ import ProfileClient from '@/components/ProfileClient';
 
 export const dynamic = 'force-dynamic';
 
+async function safeUpsertProfile(supabase, db, userId, payload) {
+  const tryClients = db && db !== supabase ? [db, supabase] : [supabase];
+
+  for (const client of tryClients) {
+    try {
+      const { data, error } = await client
+        .from('profiles')
+        .upsert({ id: userId, ...payload }, { onConflict: 'id' })
+        .select('*')
+        .maybeSingle();
+
+      if (!error && data) return data;
+    } catch {
+      // Retry without optional columns below
+    }
+
+    // Minimal safe fallback if avatar_url column doesn't exist yet
+    try {
+      const minimalPayload = { id: userId };
+      if (payload.full_name) minimalPayload.full_name = payload.full_name;
+      const { data, error } = await client
+        .from('profiles')
+        .upsert(minimalPayload, { onConflict: 'id' })
+        .select('*')
+        .maybeSingle();
+
+      if (!error && data) return data;
+    } catch {
+      // Continue safely
+    }
+  }
+
+  return null;
+}
+
+async function safeFetchAttempts(supabase, userId) {
+  try {
+    const { data, error } = await supabase
+      .from('test_attempts')
+      .select('id, accuracy, submitted_at')
+      .eq('user_id', userId)
+      .eq('status', 'submitted')
+      .order('submitted_at', { ascending: false })
+      .limit(200);
+
+    if (error) return [];
+    return Array.isArray(data) ? data : [];
+  } catch {
+    return [];
+  }
+}
+
+async function safeFetchLeaderboard(supabase) {
+  try {
+    const { data, error } = await supabase.rpc('get_global_leaderboard');
+    if (error) return [];
+    return Array.isArray(data) ? data : [];
+  } catch {
+    return [];
+  }
+}
+
 export default async function ProfilePage() {
   const [supabase, { user, profile }] = await Promise.all([
     createClient(),
@@ -16,41 +78,48 @@ export default async function ProfilePage() {
     redirect('/login?next=/profile');
   }
 
-  // Auto-sync Google name/avatar when currently empty without overwriting custom edits
   const googleName = String(
     user.user_metadata?.full_name || user.user_metadata?.name || ''
   ).trim();
   const googleAvatar = String(
     user.user_metadata?.avatar_url || user.user_metadata?.picture || ''
   ).trim();
+  const emailPrefix = String(user.email || '').split('@')[0] || 'Aspirant';
+  const fallbackName = googleName || emailPrefix;
 
-  let syncedProfile = profile ? { ...profile } : {};
-  const patch = {};
-  if (!syncedProfile.full_name && googleName) patch.full_name = googleName;
-  if (!syncedProfile.avatar_url && googleAvatar) patch.avatar_url = googleAvatar;
+  const db = hasServiceRoleKey() ? createAdminClient() : supabase;
+  let syncedProfile = profile ? { ...profile } : null;
 
-  if (Object.keys(patch).length > 0) {
-    try {
-      const db = hasServiceRoleKey() ? createAdminClient() : supabase;
-      await db.from('profiles').upsert({ id: user.id, ...patch });
-      syncedProfile = { ...syncedProfile, ...patch };
-    } catch {
-      // Safe fallback even if column migration is pending
+  if (!syncedProfile) {
+    const created = await safeUpsertProfile(supabase, db, user.id, {
+      full_name: fallbackName,
+      ...(googleAvatar ? { avatar_url: googleAvatar } : {}),
+    });
+    syncedProfile = created || {
+      id: user.id,
+      full_name: fallbackName,
+      avatar_url: googleAvatar,
+    };
+  } else {
+    const patch = {};
+    if (!syncedProfile.full_name && fallbackName) patch.full_name = fallbackName;
+    if (!syncedProfile.avatar_url && googleAvatar) {
+      patch.avatar_url = googleAvatar;
+    }
+
+    if (Object.keys(patch).length > 0) {
+      const updated = await safeUpsertProfile(supabase, db, user.id, patch);
+      syncedProfile = updated
+        ? { ...syncedProfile, ...updated }
+        : { ...syncedProfile, ...patch };
     }
   }
 
-  const [attemptsRes, leaderboardRes] = await Promise.all([
-    supabase
-      .from('test_attempts')
-      .select('id, accuracy, submitted_at')
-      .eq('user_id', user.id)
-      .eq('status', 'submitted')
-      .order('submitted_at', { ascending: false })
-      .limit(200),
-    supabase.rpc('get_global_leaderboard').catch(() => ({ data: [] })),
+  const [attempts, boardRows] = await Promise.all([
+    safeFetchAttempts(supabase, user.id),
+    safeFetchLeaderboard(supabase),
   ]);
 
-  const attempts = attemptsRes.data ?? [];
   const streakDays = computeIstPracticeStreak(
     attempts.map((a) => a.submitted_at)
   );
@@ -63,9 +132,6 @@ export default async function ProfilePage() {
         )
       : 0;
 
-  const boardRows = Array.isArray(leaderboardRes?.data)
-    ? leaderboardRes.data
-    : [];
   const myRankRow = boardRows.find((r) => r?.is_current_user === true);
   const globalRank =
     testsAttempted > 0 && myRankRow?.rank ? Number(myRankRow.rank) : null;
@@ -91,7 +157,7 @@ export default async function ProfilePage() {
       memberSince={memberSince}
       isEmailAccount={isEmailAccount}
       initialProfile={{
-        full_name: syncedProfile.full_name || googleName || '',
+        full_name: syncedProfile.full_name || fallbackName,
         avatar_url: syncedProfile.avatar_url || googleAvatar || '',
         target_exam: syncedProfile.target_exam || 'SSC CGL',
         phone: syncedProfile.phone || '',

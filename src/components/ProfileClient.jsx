@@ -22,7 +22,6 @@ import {
 import { createClient } from '@/lib/supabase/client';
 import UserAvatar from '@/components/UserAvatar';
 import SignOutButton from '@/components/SignOutButton';
-import { setSiteLang } from '@/components/SiteLangProvider';
 import { useSiteSettings } from '@/components/SiteSettingsContext';
 
 const TARGET_EXAM_OPTIONS = [
@@ -60,9 +59,6 @@ export default function ProfileClient({
     initialProfile?.target_exam || 'SSC CGL'
   );
   const [phone, setPhone] = useState(initialProfile?.phone || '');
-  const [preferredLang, setPreferredLang] = useState(
-    initialProfile?.preferred_lang === 'hi' ? 'hi' : 'en'
-  );
   const [avatarUrl, setAvatarUrl] = useState(initialProfile?.avatar_url || '');
 
   const [saving, setSaving] = useState(false);
@@ -174,7 +170,6 @@ export default function ProfileClient({
         full_name: trimmedName,
         target_exam: targetExam || null,
         phone: phone.trim() || null,
-        preferred_lang: preferredLang,
       });
 
       const supabase = createClient();
@@ -182,7 +177,6 @@ export default function ProfileClient({
         data: { full_name: trimmedName },
       });
 
-      setSiteLang(preferredLang);
       setStatusMsg('Profile settings saved successfully.');
       router.refresh();
     } catch (err) {
@@ -409,36 +403,6 @@ export default function ProfileClient({
                 placeholder="+91 98XXXXXXXX"
                 className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-blue-500 focus:bg-white focus:outline-none"
               />
-            </div>
-          </div>
-
-          <div>
-            <label className="mb-1.5 block text-xs font-semibold text-slate-700">
-              Preferred Language
-            </label>
-            <div className="inline-flex rounded-xl border border-slate-200 bg-[#F8FAFC] p-1 text-xs font-semibold">
-              <button
-                type="button"
-                onClick={() => setPreferredLang('en')}
-                className={`rounded-lg px-4 py-2 transition ${
-                  preferredLang === 'en'
-                    ? 'bg-[#0E1324] text-white'
-                    : 'text-slate-600 hover:text-[#0E1324]'
-                }`}
-              >
-                English
-              </button>
-              <button
-                type="button"
-                onClick={() => setPreferredLang('hi')}
-                className={`rounded-lg px-4 py-2 transition ${
-                  preferredLang === 'hi'
-                    ? 'bg-[#0E1324] text-white'
-                    : 'text-slate-600 hover:text-[#0E1324]'
-                }`}
-              >
-                हिन्दी
-              </button>
             </div>
           </div>
 

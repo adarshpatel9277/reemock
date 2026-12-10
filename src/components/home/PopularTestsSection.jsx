@@ -11,7 +11,6 @@ import {
   Shield,
   TrainFront,
 } from 'lucide-react';
-import { useSiteLang } from '@/components/SiteLangProvider';
 
 function getTestBadgeIcon(test) {
   const text = `${test.title || ''} ${test.exams?.name || ''}`.toLowerCase();
@@ -34,20 +33,17 @@ function getTestBadgeIcon(test) {
 }
 
 export default function PopularTestsSection({ tests = [] }) {
-  const lang = useSiteLang();
-  const isHi = lang === 'hi';
-
   return (
-    <section className="mx-auto max-w-7xl px-4 pb-12 pt-2 sm:px-6">
+    <section className="mx-auto max-w-7xl px-4 pb-10 pt-2 sm:px-6">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <h2 className="text-xl font-extrabold tracking-tight text-[#101827] sm:text-2xl">
-          {isHi ? 'लोकप्रिय मॉक टेस्ट' : 'Popular Mock Tests'}
+          Popular Mock Tests
         </h2>
         <Link
           href="/mocks"
           className="inline-flex items-center gap-1 text-sm font-semibold text-[#F36B21] transition hover:text-[#dc5b17]"
         >
-          <span>{isHi ? 'सभी टेस्ट देखें' : 'View All Tests'}</span>
+          <span>View All Tests</span>
           <ArrowRight className="h-4 w-4" />
         </Link>
       </div>
@@ -96,7 +92,7 @@ export default function PopularTestsSection({ tests = [] }) {
                   href={`/test/${test.id}`}
                   className="mt-4 inline-flex w-full items-center justify-center gap-1.5 rounded-full bg-[#101827] px-4 py-2 text-xs font-semibold text-white transition hover:bg-[#1e293b]"
                 >
-                  <span>{isHi ? 'टेस्ट शुरू करें' : 'Start Test'}</span>
+                  <span>Start Test</span>
                   <ArrowRight className="h-3.5 w-3.5" />
                 </Link>
               </div>

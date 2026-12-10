@@ -1,6 +1,10 @@
 'use client';
 
-export default function ProtectedGraphic({ children, className = '' }) {
+export default function ProtectedGraphic({
+  children,
+  className = '',
+  interactive = false,
+}) {
   return (
     <div
       draggable={false}
@@ -14,10 +18,12 @@ export default function ProtectedGraphic({ children, className = '' }) {
       className={`relative select-none ${className}`}
     >
       {children}
-      <div
-        className="pointer-events-auto absolute inset-0 z-10"
-        aria-hidden="true"
-      />
+      {!interactive && (
+        <div
+          className="pointer-events-auto absolute inset-0 z-10"
+          aria-hidden="true"
+        />
+      )}
     </div>
   );
 }
