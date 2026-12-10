@@ -1,11 +1,15 @@
 import { NextResponse } from 'next/server';
 import { createClient } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
-import { canAccessContent } from '@/lib/access';
+import { getActiveEnrollments, hasContentAccess } from '@/lib/access';
 
 export async function POST(request) {
   try {
-    const supabase = await createClient();
+    const [supabase, body] = await Promise.all([
+      createClient(),
+      request.json().catch(() => null),
+    ]);
+
     const {
       data: { user },
     } = await supabase.auth.getUser();
@@ -14,9 +18,7 @@ export async function POST(request) {
       return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
     }
 
-    const body = await request.json();
     const { testId, startedAt, timeSpentSeconds, answers } = body ?? {};
-
     if (!testId || !Array.isArray(answers)) {
       return NextResponse.json(
         { error: 'Invalid submission payload' },
@@ -24,21 +26,30 @@ export async function POST(request) {
       );
     }
 
-    const readDb = hasServiceRoleKey() ? createAdminClient() : supabase;
+    const db = hasServiceRoleKey() ? createAdminClient() : supabase;
 
-    const { data: test, error: testError } = await readDb
-      .from('mock_tests')
-      .select(
-        'id, is_free, batch_id, is_published, positive_marks, negative_marks'
-      )
-      .eq('id', testId)
-      .maybeSingle();
+    // Fetch test rules, answer key, and user enrollments in parallel (1 roundtrip)
+    const [testRes, questionsRes, activeEnrollments] = await Promise.all([
+      db
+        .from('mock_tests')
+        .select(
+          'id, is_free, batch_id, is_published, positive_marks, negative_marks'
+        )
+        .eq('id', testId)
+        .maybeSingle(),
+      db
+        .from('questions')
+        .select('id, correct_option')
+        .eq('test_id', testId),
+      getActiveEnrollments(supabase, user.id),
+    ]);
 
-    if (testError || !test || !test.is_published) {
+    const test = testRes.data;
+    if (testRes.error || !test || !test.is_published) {
       return NextResponse.json({ error: 'Test not found' }, { status: 404 });
     }
 
-    const allowed = await canAccessContent(supabase, user.id, {
+    const allowed = hasContentAccess(activeEnrollments, {
       is_free: test.is_free,
       batch_id: test.batch_id,
     });
@@ -47,12 +58,8 @@ export async function POST(request) {
       return NextResponse.json({ error: 'Access denied' }, { status: 403 });
     }
 
-    const { data: questions, error: qError } = await readDb
-      .from('questions')
-      .select('id, correct_option')
-      .eq('test_id', testId);
-
-    if (qError || !questions) {
+    const questions = questionsRes.data;
+    if (questionsRes.error || !questions) {
       return NextResponse.json(
         { error: 'Failed to load test answer key' },
         { status: 500 }
@@ -109,7 +116,8 @@ export async function POST(request) {
         ? Number(((correctCount / attemptedTotal) * 100).toFixed(2))
         : 0;
 
-    const { data: attempt, error: attemptError } = await supabase
+    // Insert attempt row using verified user.id
+    const { data: attempt, error: attemptError } = await db
       .from('test_attempts')
       .insert({
         user_id: user.id,
@@ -117,7 +125,10 @@ export async function POST(request) {
         status: 'submitted',
         started_at: startedAt || new Date().toISOString(),
         submitted_at: new Date().toISOString(),
-        time_spent_seconds: Math.max(0, Math.floor(Number(timeSpentSeconds ?? 0))),
+        time_spent_seconds: Math.max(
+          0,
+          Math.floor(Number(timeSpentSeconds ?? 0))
+        ),
         score,
         correct_count: correctCount,
         wrong_count: wrongCount,
@@ -134,12 +145,13 @@ export async function POST(request) {
       );
     }
 
+    // Single bulk insert for all answer rows (zero row-by-row loops)
     if (answerRows.length > 0) {
       const rowsWithAttempt = answerRows.map((row) => ({
         ...row,
         attempt_id: attempt.id,
       }));
-      const { error: answersError } = await supabase
+      const { error: answersError } = await db
         .from('attempt_answers')
         .insert(rowsWithAttempt);
 

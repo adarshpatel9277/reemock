@@ -25,6 +25,7 @@ import {
   extractLatestMistakes,
 } from '@/lib/analytics';
 import { getSiteSettings } from '@/lib/siteSettings';
+import { withTimeout } from '@/lib/async';
 import StudentAnalyticsClient from '@/components/StudentAnalyticsClient';
 import FreeTrialBanner from '@/components/FreeTrialBanner';
 import GoogleNameConfirmModal from '@/components/GoogleNameConfirmModal';
@@ -48,9 +49,15 @@ export default async function DashboardPage({ searchParams }) {
 
   const flags = settings.feature_flags || {};
 
-  const [activeEnrollments, testsRes, attemptsRes, dailyQuizRes, paymentsRes] =
-    await Promise.all([
-      getActiveEnrollments(supabase, user.id),
+  const [
+    enrollmentsSettled,
+    testsSettled,
+    attemptsSettled,
+    dailyQuizSettled,
+    paymentsSettled,
+  ] = await Promise.allSettled([
+    getActiveEnrollments(supabase, user.id),
+    withTimeout(
       supabase
         .from('mock_tests')
         .select(
@@ -58,6 +65,10 @@ export default async function DashboardPage({ searchParams }) {
         )
         .eq('is_published', true)
         .order('created_at', { ascending: false }),
+      8000,
+      { data: [], error: null }
+    ),
+    withTimeout(
       supabase
         .from('test_attempts')
         .select(
@@ -67,6 +78,10 @@ export default async function DashboardPage({ searchParams }) {
         .eq('status', 'submitted')
         .order('submitted_at', { ascending: false })
         .limit(100),
+      8000,
+      { data: [], error: null }
+    ),
+    withTimeout(
       supabase
         .from('mock_tests')
         .select('id, title, duration_minutes, exams(name)')
@@ -75,6 +90,10 @@ export default async function DashboardPage({ searchParams }) {
         .order('created_at', { ascending: false })
         .limit(1)
         .maybeSingle(),
+      6000,
+      { data: null, error: null }
+    ),
+    withTimeout(
       supabase
         .from('payments')
         .select(
@@ -84,7 +103,32 @@ export default async function DashboardPage({ searchParams }) {
         .eq('status', 'paid')
         .order('created_at', { ascending: false })
         .limit(10),
-    ]);
+      6000,
+      { data: [], error: null }
+    ),
+  ]);
+
+  const activeEnrollments =
+    enrollmentsSettled.status === 'fulfilled' &&
+    Array.isArray(enrollmentsSettled.value)
+      ? enrollmentsSettled.value
+      : [];
+  const testsRes =
+    testsSettled.status === 'fulfilled'
+      ? testsSettled.value
+      : { data: [], error: null };
+  const attemptsRes =
+    attemptsSettled.status === 'fulfilled'
+      ? attemptsSettled.value
+      : { data: [], error: null };
+  const dailyQuizRes =
+    dailyQuizSettled.status === 'fulfilled'
+      ? dailyQuizSettled.value
+      : { data: null, error: null };
+  const paymentsRes =
+    paymentsSettled.status === 'fulfilled'
+      ? paymentsSettled.value
+      : { data: [], error: null };
 
   const studentName =
     profile?.full_name ||
@@ -142,16 +186,20 @@ export default async function DashboardPage({ searchParams }) {
   let mistakeCount = 0;
 
   if (attemptIds.length > 0) {
-    const { data: answerRows } = await supabase
-      .from('attempt_answers')
-      .select(
-        'attempt_id, question_id, selected_option, questions(id, section_name, correct_option)'
-      )
-      .in('attempt_id', attemptIds);
-    weakSections = aggregateWeakSections(answerRows);
+    const { data: answerRows } = await withTimeout(
+      supabase
+        .from('attempt_answers')
+        .select(
+          'attempt_id, question_id, selected_option, questions(id, section_name, correct_option)'
+        )
+        .in('attempt_id', attemptIds),
+      6000,
+      { data: [] }
+    );
+    weakSections = aggregateWeakSections(answerRows ?? []);
     mistakeCount = extractLatestMistakes(
       allSubmittedAttempts,
-      answerRows
+      answerRows ?? []
     ).length;
   }
 

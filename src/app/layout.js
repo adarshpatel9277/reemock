@@ -44,10 +44,13 @@ export async function generateViewport() {
 }
 
 export default async function RootLayout({ children }) {
-  const [settings, { role }] = await Promise.all([
-    getSiteSettings(),
-    getCachedUserProfile(),
-  ]);
+  const settings = await getSiteSettings();
+  let isAdmin = false;
+
+  if (settings.feature_flags?.maintenance_mode) {
+    const { role } = await getCachedUserProfile();
+    isAdmin = role === 'admin';
+  }
 
   const themeVars = {
     '--brand-primary': settings.brand_primary,
@@ -86,7 +89,7 @@ export default async function RootLayout({ children }) {
             </div>
           </div>
         )}
-        <SiteSettingsProvider settings={settings} isAdmin={role === 'admin'}>
+        <SiteSettingsProvider settings={settings} isAdmin={isAdmin}>
           {children}
         </SiteSettingsProvider>
         <PwaInstallPrompt />

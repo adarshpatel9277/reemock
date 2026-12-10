@@ -1,6 +1,7 @@
 import { createClient, getCachedUserProfile } from '@/lib/supabase/server';
 import { getActiveEnrollments } from '@/lib/access';
 import { getSiteSettings } from '@/lib/siteSettings';
+import { withTimeout } from '@/lib/async';
 import BatchesStoreClient from '@/components/BatchesStoreClient';
 
 export const dynamic = 'force-dynamic';
@@ -12,28 +13,51 @@ export default async function BatchesPage() {
     getSiteSettings(),
   ]);
 
-  const [batchesRes, activeEnrollments, paymentsRes] = await Promise.all([
-    supabase
-      .from('batches')
-      .select(
-        'id, exam_id, title, slug, plan_type, description, price_inr, validity_days, exams(name)'
-      )
-      .eq('is_published', true)
-      .order('plan_type', { ascending: false })
-      .order('price_inr', { ascending: true }),
-    getActiveEnrollments(supabase, user?.id),
-    user
-      ? supabase
-          .from('payments')
+  const [batchesResult, enrollmentsResult, paymentsResult] =
+    await Promise.allSettled([
+      withTimeout(
+        supabase
+          .from('batches')
           .select(
-            'id, batch_id, razorpay_payment_id, amount_inr, status, created_at, batches(title)'
+            'id, exam_id, title, slug, plan_type, description, price_inr, validity_days, exams(name)'
           )
-          .eq('user_id', user.id)
-          .eq('status', 'paid')
-          .order('created_at', { ascending: false })
-          .limit(15)
-      : Promise.resolve({ data: [] }),
-  ]);
+          .eq('is_published', true)
+          .order('plan_type', { ascending: false })
+          .order('price_inr', { ascending: true }),
+        8000,
+        { data: [], error: null }
+      ),
+      getActiveEnrollments(supabase, user?.id),
+      user
+        ? withTimeout(
+            supabase
+              .from('payments')
+              .select(
+                'id, batch_id, razorpay_payment_id, amount_inr, status, created_at, batches(title)'
+              )
+              .eq('user_id', user.id)
+              .eq('status', 'paid')
+              .order('created_at', { ascending: false })
+              .limit(15),
+            8000,
+            { data: [], error: null }
+          )
+        : Promise.resolve({ data: [] }),
+    ]);
+
+  const batchesData =
+    batchesResult.status === 'fulfilled'
+      ? batchesResult.value?.data ?? []
+      : [];
+  const activeEnrollments =
+    enrollmentsResult.status === 'fulfilled' &&
+    Array.isArray(enrollmentsResult.value)
+      ? enrollmentsResult.value
+      : [];
+  const paymentsData =
+    paymentsResult.status === 'fulfilled'
+      ? paymentsResult.value?.data ?? []
+      : [];
 
   const hasAllAccess = activeEnrollments.some(
     (e) => e.batches?.plan_type === 'all_access_pass'
@@ -48,11 +72,11 @@ export default async function BatchesPage() {
 
   return (
     <BatchesStoreClient
-      batches={batchesRes.data ?? []}
+      batches={batchesData}
       activeBatchIds={activeBatchIds}
       hasAllAccess={hasAllAccess}
       showTrialBanner={showTrialBanner}
-      paidPayments={paymentsRes.data ?? []}
+      paidPayments={paymentsData}
       user={
         user
           ? {

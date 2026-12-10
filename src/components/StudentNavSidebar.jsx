@@ -73,6 +73,7 @@ export default function StudentNavSidebar({
       <div className="rounded-2xl border border-slate-200 bg-white p-3 shadow-xs lg:sticky lg:top-20">
         <Link
           href="/profile"
+          prefetch={true}
           className="mb-3 flex items-center gap-3 rounded-xl border border-slate-100 bg-[#F8FAFC] p-2.5 transition hover:border-[#FF6B00]/40"
         >
           <UserAvatar src={avatarUrl} name={userName} size={38} />
@@ -96,6 +97,7 @@ export default function StudentNavSidebar({
               <Link
                 key={item.href}
                 href={item.href}
+                prefetch={true}
                 className={`inline-flex shrink-0 items-center gap-2.5 rounded-xl px-3 py-2 text-xs font-semibold transition ${
                   active
                     ? 'bg-orange-50 text-[#FF6B00]'

@@ -2,83 +2,131 @@ import { createClient, getCachedUser } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import { getActiveEnrollments, hasContentAccess } from '@/lib/access';
 import { getSiteSettings } from '@/lib/siteSettings';
+import { withTimeout } from '@/lib/async';
 import PyqLibraryClient from '@/components/PyqLibraryClient';
 import FeatureDisabledNotice from '@/components/FeatureDisabledNotice';
 
 export const dynamic = 'force-dynamic';
 
 export default async function PyqPage() {
-  const settings = await getSiteSettings();
-  if (settings.feature_flags?.pyq_library_enabled === false) {
-    return <FeatureDisabledNotice title="PYQ & Study Library" />;
-  }
-
-  const [supabase, user] = await Promise.all([
+  const [settings, supabase, user] = await Promise.all([
+    getSiteSettings(),
     createClient(),
     getCachedUser(),
   ]);
 
-  const [activeEnrollments, examsRes, materialsRes, testsRes] =
-    await Promise.all([
+  if (settings.feature_flags?.pyq_library_enabled === false) {
+    return <FeatureDisabledNotice title="PYQ & Study Library" />;
+  }
+
+  const [enrollmentsSettled, examsSettled, materialsSettled, testsSettled] =
+    await Promise.allSettled([
       getActiveEnrollments(supabase, user?.id),
-      supabase
-        .from('exams')
-        .select('id, name, slug')
-        .eq('is_active', true)
-        .order('name', { ascending: true }),
-      supabase
-        .from('pyq_materials')
-        .select(
-          'id, exam_id, batch_id, title, year, shift, subject, chapter_name, material_type, pdf_url, is_free, exams(name)'
-        )
-        .order('year', { ascending: false }),
-      supabase
-        .from('mock_tests')
-        .select(
-          'id, exam_id, batch_id, title, test_type, year, shift, duration_minutes, positive_marks, negative_marks, is_free, exams(name)'
-        )
-        .eq('is_published', true)
-        .order('created_at', { ascending: false }),
+      withTimeout(
+        supabase
+          .from('exams')
+          .select('id, name, slug')
+          .eq('is_active', true)
+          .order('name', { ascending: true }),
+        8000,
+        { data: [], error: null }
+      ),
+      withTimeout(
+        supabase
+          .from('pyq_materials')
+          .select(
+            'id, exam_id, batch_id, title, year, shift, subject, chapter_name, material_type, is_free, exams(name)'
+          )
+          .order('year', { ascending: false }),
+        8000,
+        { data: [], error: null }
+      ),
+      withTimeout(
+        supabase
+          .from('mock_tests')
+          .select(
+            'id, exam_id, batch_id, title, test_type, year, shift, duration_minutes, positive_marks, negative_marks, is_free, exams(name)'
+          )
+          .eq('is_published', true)
+          .order('created_at', { ascending: false }),
+        8000,
+        { data: [], error: null }
+      ),
     ]);
 
-  let examsData = examsRes.data ?? [];
-  let materialsData = materialsRes.data ?? [];
-  let testsData = testsRes.data ?? [];
+  const activeEnrollments =
+    enrollmentsSettled.status === 'fulfilled' &&
+    Array.isArray(enrollmentsSettled.value)
+      ? enrollmentsSettled.value
+      : [];
+  const examsRes =
+    examsSettled.status === 'fulfilled'
+      ? examsSettled.value
+      : { data: [], error: null };
+  const materialsRes =
+    materialsSettled.status === 'fulfilled'
+      ? materialsSettled.value
+      : { data: [], error: null };
+  const testsRes =
+    testsSettled.status === 'fulfilled'
+      ? testsSettled.value
+      : { data: [], error: null };
+
+  let examsData = examsRes?.data ?? [];
+  let materialsData = materialsRes?.data ?? [];
+  let testsData = testsRes?.data ?? [];
 
   const fallback = hasServiceRoleKey() ? createAdminClient() : null;
   if (
     fallback &&
-    (examsRes.error || materialsRes.error || testsRes.error)
+    (examsRes?.error || materialsRes?.error || testsRes?.error)
   ) {
-    const [e2, m2, t2] = await Promise.all([
-      examsRes.error
-        ? fallback
-            .from('exams')
-            .select('id, name, slug')
-            .eq('is_active', true)
-            .order('name', { ascending: true })
+    const [e2, m2, t2] = await Promise.allSettled([
+      examsRes?.error
+        ? withTimeout(
+            fallback
+              .from('exams')
+              .select('id, name, slug')
+              .eq('is_active', true)
+              .order('name', { ascending: true }),
+            6000,
+            examsRes
+          )
         : Promise.resolve(examsRes),
-      materialsRes.error
-        ? fallback
-            .from('pyq_materials')
-            .select(
-              'id, exam_id, batch_id, title, year, shift, subject, chapter_name, material_type, pdf_url, is_free, exams(name)'
-            )
-            .order('year', { ascending: false })
+      materialsRes?.error
+        ? withTimeout(
+            fallback
+              .from('pyq_materials')
+              .select(
+                'id, exam_id, batch_id, title, year, shift, subject, chapter_name, material_type, is_free, exams(name)'
+              )
+              .order('year', { ascending: false }),
+            6000,
+            materialsRes
+          )
         : Promise.resolve(materialsRes),
-      testsRes.error
-        ? fallback
-            .from('mock_tests')
-            .select(
-              'id, exam_id, batch_id, title, test_type, year, shift, duration_minutes, positive_marks, negative_marks, is_free, exams(name)'
-            )
-            .eq('is_published', true)
-            .order('created_at', { ascending: false })
+      testsRes?.error
+        ? withTimeout(
+            fallback
+              .from('mock_tests')
+              .select(
+                'id, exam_id, batch_id, title, test_type, year, shift, duration_minutes, positive_marks, negative_marks, is_free, exams(name)'
+              )
+              .eq('is_published', true)
+              .order('created_at', { ascending: false }),
+            6000,
+            testsRes
+          )
         : Promise.resolve(testsRes),
     ]);
-    examsData = e2.data ?? [];
-    materialsData = m2.data ?? [];
-    testsData = t2.data ?? [];
+    examsData =
+      e2.status === 'fulfilled' ? e2.value?.data ?? examsData : examsData;
+    materialsData =
+      m2.status === 'fulfilled'
+        ? m2.value?.data ?? materialsData
+        : materialsData;
+    testsData =
+      t2.status === 'fulfilled' ? t2.value?.data ?? testsData : testsData;
   }
 
   const materials = materialsData.map((item) => {
@@ -120,7 +168,6 @@ export default async function PyqPage() {
       }),
     }));
 
-  // Load Chapter-Wise Practice questions strictly from tests the user has access to
   const unlockedTestsById = new Map();
   testsData.forEach((t) => {
     if (
@@ -137,16 +184,20 @@ export default async function PyqPage() {
   const unlockedIds = Array.from(unlockedTestsById.keys());
   if (unlockedIds.length > 0) {
     const qClient = fallback ?? supabase;
-    const { data: qRows } = await qClient
-      .from('questions')
-      .select(
-        'id, test_id, section_name, chapter_name, topic_name, question_en, question_hi, options_en, options_hi, correct_option, explanation_en, explanation_hi, image_url, video_solution_url'
-      )
-      .in('test_id', unlockedIds)
-      .order('question_order', { ascending: true })
-      .limit(300);
+    const qRes = await withTimeout(
+      qClient
+        .from('questions')
+        .select(
+          'id, test_id, section_name, chapter_name, topic_name, question_en, question_hi, options_en, options_hi, correct_option, explanation_en, explanation_hi, image_url, video_solution_url'
+        )
+        .in('test_id', unlockedIds)
+        .order('question_order', { ascending: true })
+        .limit(200),
+      6000,
+      { data: [] }
+    );
 
-    practiceQuestions = (qRows ?? []).map((q) => {
+    practiceQuestions = (qRes?.data ?? []).map((q) => {
       const parent = unlockedTestsById.get(q.test_id);
       return {
         ...q,

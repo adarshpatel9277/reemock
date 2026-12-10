@@ -1,6 +1,7 @@
 import { createClient, getCachedUser } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import { getActiveEnrollments, hasContentAccess } from '@/lib/access';
+import { withTimeout } from '@/lib/async';
 import MocksCatalogClient from '@/components/MocksCatalogClient';
 
 export const dynamic = 'force-dynamic';
@@ -16,24 +17,54 @@ export default async function MocksPage({ searchParams }) {
   ]);
   const initialQuery = resolvedSearch?.q ? String(resolvedSearch.q).trim() : '';
 
-  const [activeEnrollments, categoriesRes, examsRes, testsRes] =
-    await Promise.all([
+  const [enrollmentsSettled, categoriesSettled, examsSettled, testsSettled] =
+    await Promise.allSettled([
       getActiveEnrollments(supabase, user?.id),
-      supabase
-        .from('exam_categories')
-        .select('id, name, slug, display_order')
-        .order('display_order', { ascending: true }),
-      supabase
-        .from('exams')
-        .select('id, category_id, name, slug')
-        .eq('is_active', true)
-        .order('name', { ascending: true }),
-      supabase
-        .from('mock_tests')
-        .select(`${TEST_SELECT}, questions(count)`)
-        .eq('is_published', true)
-        .order('created_at', { ascending: false }),
+      withTimeout(
+        supabase
+          .from('exam_categories')
+          .select('id, name, slug, display_order')
+          .order('display_order', { ascending: true }),
+        8000,
+        { data: [], error: null }
+      ),
+      withTimeout(
+        supabase
+          .from('exams')
+          .select('id, category_id, name, slug')
+          .eq('is_active', true)
+          .order('name', { ascending: true }),
+        8000,
+        { data: [], error: null }
+      ),
+      withTimeout(
+        supabase
+          .from('mock_tests')
+          .select(`${TEST_SELECT}, questions(count)`)
+          .eq('is_published', true)
+          .order('created_at', { ascending: false }),
+        8000,
+        { data: [], error: { message: 'Timed out loading mock tests.' } }
+      ),
     ]);
+
+  const activeEnrollments =
+    enrollmentsSettled.status === 'fulfilled' &&
+    Array.isArray(enrollmentsSettled.value)
+      ? enrollmentsSettled.value
+      : [];
+  const categoriesRes =
+    categoriesSettled.status === 'fulfilled'
+      ? categoriesSettled.value
+      : { data: [], error: null };
+  const examsRes =
+    examsSettled.status === 'fulfilled'
+      ? examsSettled.value
+      : { data: [], error: null };
+  const testsRes =
+    testsSettled.status === 'fulfilled'
+      ? testsSettled.value
+      : { data: [], error: null };
 
   const fallbackClient = hasServiceRoleKey() ? createAdminClient() : null;
 

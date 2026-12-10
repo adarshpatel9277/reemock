@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import {
@@ -41,8 +41,24 @@ export default function NavbarClient({
         : 'border-transparent text-slate-600 hover:text-[#0E1324]'
     }`;
 
+  const [prevPath, setPrevPath] = useState(pathname);
+  if (prevPath !== pathname) {
+    setPrevPath(pathname);
+    if (mockMenuOpen) setMockMenuOpen(false);
+    if (mobileOpen) setMobileOpen(false);
+  }
+
+  useEffect(() => {
+    if (!mockMenuOpen) return undefined;
+    function handleEsc(e) {
+      if (e.key === 'Escape') setMockMenuOpen(false);
+    }
+    document.addEventListener('keydown', handleEsc);
+    return () => document.removeEventListener('keydown', handleEsc);
+  }, [mockMenuOpen]);
+
   return (
-    <header className="no-print sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur-md">
+    <header className="no-print sticky top-0 z-50 border-b border-slate-200 bg-white/95 backdrop-blur-md">
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
         <ReeMockLogo href="/" />
 
@@ -54,7 +70,7 @@ export default function NavbarClient({
             onMouseLeave={() => setMockMenuOpen(false)}
           >
             <div className="flex items-center gap-0.5">
-              <Link href="/mocks" className={navLinkClass(isMockActive)}>
+              <Link href="/mocks" prefetch={true} className={navLinkClass(isMockActive)}>
                 <span>Mock Tests</span>
               </Link>
               <button
@@ -122,6 +138,7 @@ export default function NavbarClient({
           {flags.pyq_library_enabled !== false && (
             <Link
               href="/pyq"
+              prefetch={true}
               className={navLinkClass(pathname?.startsWith('/pyq'))}
             >
               <span>PYQ</span>
@@ -130,6 +147,7 @@ export default function NavbarClient({
 
           <Link
             href="/batches"
+            prefetch={true}
             className={navLinkClass(pathname?.startsWith('/batches'))}
           >
             <span>Batches</span>
@@ -138,6 +156,7 @@ export default function NavbarClient({
           {flags.leaderboard_enabled !== false && (
             <Link
               href="/leaderboard"
+              prefetch={true}
               className={navLinkClass(pathname?.startsWith('/leaderboard'))}
             >
               <span>Leaderboard</span>
@@ -147,6 +166,7 @@ export default function NavbarClient({
           {isLoggedIn && (
             <Link
               href="/dashboard"
+              prefetch={true}
               className={navLinkClass(pathname?.startsWith('/dashboard'))}
             >
               <LayoutDashboard className="h-3.5 w-3.5 text-[#FF6B00]" />
@@ -170,6 +190,7 @@ export default function NavbarClient({
               )}
               <Link
                 href="/profile"
+                prefetch={true}
                 className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-[#F8FAFC] py-1 pl-1 pr-3 text-xs font-semibold text-[#0E1324] transition hover:border-[#FF6B00]/50 hover:bg-white"
               >
                 <UserAvatar src={avatarUrl} name={userName} size={24} />

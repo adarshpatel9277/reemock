@@ -1,12 +1,18 @@
 'use client';
 
-import { Suspense, useEffect, useState } from 'react';
+import { Suspense, useEffect, useRef, useState } from 'react';
 import { usePathname, useSearchParams } from 'next/navigation';
 
 function ProgressBarInner() {
   const pathname = usePathname();
   const searchParams = useSearchParams();
-  const currentKey = `${pathname}?${searchParams.toString()}`;
+  const searchStr = searchParams.toString();
+  const currentKey = searchStr ? `${pathname}?${searchStr}` : pathname;
+
+  const currentKeyRef = useRef(currentKey);
+  useEffect(() => {
+    currentKeyRef.current = currentKey;
+  }, [currentKey]);
 
   const [activeFromKey, setActiveFromKey] = useState(null);
   const isNavigating = activeFromKey !== null && activeFromKey === currentKey;
@@ -30,15 +36,24 @@ function ProgressBarInner() {
       if (anchor.hasAttribute('download')) return;
 
       const href = anchor.getAttribute('href');
-      if (!href || href.startsWith('#') || href.startsWith('mailto:') || href.startsWith('tel:')) {
+      if (
+        !href ||
+        href.startsWith('#') ||
+        href.startsWith('mailto:') ||
+        href.startsWith('tel:')
+      ) {
         return;
       }
 
       try {
         const nextUrl = new URL(anchor.href, window.location.href);
         if (nextUrl.origin !== window.location.origin) return;
-        const nextKey = `${nextUrl.pathname}?${nextUrl.searchParams.toString()}`;
-        const hereKey = `${window.location.pathname}?${window.location.search.replace(/^\?/, '')}`;
+        const nextSearch = nextUrl.searchParams.toString();
+        const nextKey = nextSearch
+          ? `${nextUrl.pathname}?${nextSearch}`
+          : nextUrl.pathname;
+        const hereKey = currentKeyRef.current;
+
         if (nextKey !== hereKey) {
           setActiveFromKey(hereKey);
         }
@@ -57,7 +72,7 @@ function ProgressBarInner() {
     if (!isNavigating) return undefined;
     const timeout = setTimeout(() => {
       setActiveFromKey(null);
-    }, 8000);
+    }, 6000);
     return () => clearTimeout(timeout);
   }, [isNavigating]);
 

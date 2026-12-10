@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import { revalidatePath } from 'next/cache';
+import { revalidatePath, revalidateTag } from 'next/cache';
 import { createClient } from '@/lib/supabase/server';
 import {
   createAdminClient,
@@ -123,6 +123,7 @@ async function saveSiteSettings(request) {
     );
   }
 
+  revalidateTag('site-settings', { expire: 0 });
   revalidatePath('/', 'layout');
 
   return NextResponse.json({

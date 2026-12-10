@@ -1,3 +1,5 @@
+import { withTimeout } from '@/lib/async';
+
 export function hasContentAccess(activeEnrollments, { is_free, batch_id }) {
   if (is_free === true) {
     return true;
@@ -25,17 +27,23 @@ export async function getActiveEnrollments(supabase, userId) {
   if (!userId) return [];
 
   const nowIso = new Date().toISOString();
-  const { data, error } = await supabase
-    .from('user_enrollments')
-    .select('id, batch_id, starts_at, expires_at, batches(id, title, plan_type, exam_id)')
-    .eq('user_id', userId)
-    .gt('expires_at', nowIso);
+  const res = await withTimeout(
+    supabase
+      .from('user_enrollments')
+      .select(
+        'id, batch_id, starts_at, expires_at, batches(id, title, plan_type, exam_id)'
+      )
+      .eq('user_id', userId)
+      .gt('expires_at', nowIso),
+    6000,
+    { data: [], error: null }
+  );
 
-  if (error || !data) {
+  if (!res || res.error || !Array.isArray(res.data)) {
     return [];
   }
 
-  return data;
+  return res.data;
 }
 
 export async function canAccessContent(supabase, userId, { is_free, batch_id }) {

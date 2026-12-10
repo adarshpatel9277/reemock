@@ -2,13 +2,17 @@ import Link from 'next/link';
 import { Award, Medal, Play, Trophy, Zap } from 'lucide-react';
 import { createClient } from '@/lib/supabase/server';
 import { getSiteSettings } from '@/lib/siteSettings';
+import { withTimeout } from '@/lib/async';
 import FeatureDisabledNotice from '@/components/FeatureDisabledNotice';
 import EmptyStateGraphic from '@/components/graphics/EmptyStateGraphic';
 
 export const dynamic = 'force-dynamic';
 
 export default async function LeaderboardPage() {
-  const settings = await getSiteSettings();
+  const [settings, supabase] = await Promise.all([
+    getSiteSettings(),
+    createClient(),
+  ]);
   if (settings.feature_flags?.leaderboard_enabled === false) {
     return <FeatureDisabledNotice title="Global Leaderboard" />;
   }
@@ -17,12 +21,18 @@ export default async function LeaderboardPage() {
   let rpcError = null;
 
   try {
-    const supabase = await createClient();
-    const { data, error } = await supabase.rpc('get_global_leaderboard');
-    if (error) {
-      rpcError = error.message;
+    const result = await withTimeout(
+      supabase.rpc('get_global_leaderboard'),
+      8000,
+      {
+        data: null,
+        error: { message: 'Leaderboard request timed out. Please refresh.' },
+      }
+    );
+    if (result?.error) {
+      rpcError = result.error.message;
     } else {
-      rows = Array.isArray(data) ? data : [];
+      rows = Array.isArray(result?.data) ? result.data : [];
     }
   } catch {
     rows = [];

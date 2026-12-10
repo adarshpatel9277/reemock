@@ -6,6 +6,7 @@ const PROTECTED_PREFIXES = [
   '/profile',
   '/analytics',
   '/test',
+  '/result',
   '/bookmarks',
   '/mistakes',
   '/refer',
@@ -14,6 +15,25 @@ const PROTECTED_PREFIXES = [
 ];
 
 export async function middleware(request) {
+  const { pathname } = request.nextUrl;
+
+  // Skip middleware auth overhead on RSC prefetches and static asset requests
+  if (
+    request.headers.get('next-router-prefetch') ||
+    request.headers.get('purpose') === 'prefetch' ||
+    pathname.startsWith('/_next') ||
+    /\.(?:svg|png|jpg|jpeg|gif|webp|ico|css|js|woff2?)$/i.test(pathname)
+  ) {
+    return NextResponse.next({ request });
+  }
+
+  const isProtected = PROTECTED_PREFIXES.some(
+    (prefix) => pathname === prefix || pathname.startsWith(`${prefix}/`)
+  );
+  if (!isProtected) {
+    return NextResponse.next({ request });
+  }
+
   let supabaseResponse = NextResponse.next({ request });
 
   const supabase = createServerClient(
@@ -41,12 +61,7 @@ export async function middleware(request) {
     data: { user },
   } = await supabase.auth.getUser();
 
-  const { pathname } = request.nextUrl;
-  const isProtected = PROTECTED_PREFIXES.some(
-    (prefix) => pathname === prefix || pathname.startsWith(`${prefix}/`)
-  );
-
-  if (isProtected && !user) {
+  if (!user) {
     const loginUrl = request.nextUrl.clone();
     loginUrl.pathname = '/login';
     loginUrl.searchParams.set('next', pathname);
@@ -62,6 +77,7 @@ export const config = {
     '/profile/:path*',
     '/analytics/:path*',
     '/test/:path*',
+    '/result/:path*',
     '/bookmarks/:path*',
     '/mistakes/:path*',
     '/refer/:path*',

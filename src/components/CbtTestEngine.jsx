@@ -20,6 +20,7 @@ import {
   Eraser,
   Flag,
   Languages,
+  Loader2,
   Maximize2,
   Play,
   RotateCcw,
@@ -119,7 +120,12 @@ export default function CbtTestEngine({
   const startedAtRef = useRef(new Date().toISOString());
   const activeTickQuestionRef = useRef(questions[0]?.id ?? null);
   const hasAutoSubmittedRef = useRef(false);
+  const isSubmittingRef = useRef(false);
   const wasFullscreenRef = useRef(false);
+  const secondsLeftRef = useRef(totalDurationSec);
+  const selectedMapRef = useRef(selectedMap);
+  const reviewMapRef = useRef(reviewMap);
+  const questionTimeMapRef = useRef(questionTimeMap);
   const draftSnapshotRef = useRef({
     answers: {},
     marked: {},
@@ -296,19 +302,29 @@ export default function CbtTestEngine({
   ]);
 
   const handleSubmitTest = useCallback(async () => {
-    if (submitting) return;
+    if (isSubmittingRef.current) return;
+    isSubmittingRef.current = true;
+    wasFullscreenRef.current = false;
     setSubmitting(true);
     setSubmitError('');
     setShowFullscreenModal(false);
+    setShowSubmitModal(false);
 
     try {
-      const timeSpentSeconds = Math.max(0, totalDurationSec - secondsLeft);
+      const timeSpentSeconds = Math.max(
+        0,
+        totalDurationSec - secondsLeftRef.current
+      );
+      const latestSelected = selectedMapRef.current;
+      const latestReview = reviewMapRef.current;
+      const latestTime = questionTimeMapRef.current;
+
       const answers = questions.map((q) => ({
         question_id: q.id,
         selected_option:
-          selectedMap[q.id] !== undefined ? selectedMap[q.id] : null,
-        is_marked_for_review: Boolean(reviewMap[q.id]),
-        time_spent_seconds: questionTimeMap[q.id] || 0,
+          latestSelected[q.id] !== undefined ? latestSelected[q.id] : null,
+        is_marked_for_review: Boolean(latestReview[q.id]),
+        time_spent_seconds: latestTime[q.id] || 0,
       }));
 
       const res = await fetch('/api/test/submit', {
@@ -322,43 +338,64 @@ export default function CbtTestEngine({
         }),
       });
 
-      const payload = await res.json();
-      if (!res.ok) {
-        setSubmitError(payload.error || 'Failed to submit test.');
+      const payload = await res.json().catch(() => ({}));
+      if (!res.ok || !payload?.attemptId) {
+        isSubmittingRef.current = false;
         setSubmitting(false);
+        setSubmitError(
+          payload?.error || 'Failed to submit test. Please try again.'
+        );
+        setShowSubmitModal(true);
         return;
       }
 
       clearDraft();
       if (typeof document !== 'undefined' && document.fullscreenElement) {
-        await document.exitFullscreen().catch(() => {});
+        document.exitFullscreen?.().catch(() => {});
       }
 
-      router.replace(`/test/${test.id}/result/${payload.attemptId}`);
+      const resultUrl = `/test/${test.id}/result/${payload.attemptId}`;
+      router.replace(resultUrl);
+      if (typeof window !== 'undefined') {
+        const absoluteResultUrl = new URL(resultUrl, window.location.origin).href;
+        setTimeout(() => {
+          if (window.location.pathname !== resultUrl) {
+            window.location.replace(absoluteResultUrl);
+          }
+        }, 1500);
+      }
     } catch {
-      setSubmitError('Network error while submitting test. Please try again.');
+      isSubmittingRef.current = false;
       setSubmitting(false);
+      setSubmitError(
+        'Network error while submitting test. Please check your connection and try again.'
+      );
+      setShowSubmitModal(true);
     }
-  }, [
-    submitting,
-    totalDurationSec,
-    secondsLeft,
-    questions,
-    selectedMap,
-    reviewMap,
-    questionTimeMap,
-    test.id,
-    clearDraft,
-    router,
-  ]);
+  }, [totalDurationSec, questions, test.id, clearDraft, router]);
+
+  // Keep live snapshot refs updated so submit handler stays stable across timer ticks
+  useEffect(() => {
+    secondsLeftRef.current = secondsLeft;
+    selectedMapRef.current = selectedMap;
+    reviewMapRef.current = reviewMap;
+    questionTimeMapRef.current = questionTimeMap;
+  }, [secondsLeft, selectedMap, reviewMap, questionTimeMap]);
 
   // Fullscreen exit monitor (active non-reattempt tests when enforced)
   useEffect(() => {
-    if (!started || submitting || isReattempt || !enforceFullscreen) {
+    if (
+      !started ||
+      submitting ||
+      isSubmittingRef.current ||
+      isReattempt ||
+      !enforceFullscreen
+    ) {
       return undefined;
     }
 
     function handleFullscreenChange() {
+      if (isSubmittingRef.current) return;
       if (document.fullscreenElement) {
         wasFullscreenRef.current = true;
         setShowFullscreenModal(false);
@@ -375,9 +412,10 @@ export default function CbtTestEngine({
 
   // Strict Anti-Cheat: visibilitychange, contextmenu, copy/cut/paste/view-source shortcuts
   useEffect(() => {
-    if (!started || submitting) return undefined;
+    if (!started || submitting || isSubmittingRef.current) return undefined;
 
     function handleVisibilityChange() {
+      if (isSubmittingRef.current) return;
       if (document.hidden) {
         setTabWarnings((count) => count + 1);
       }
@@ -898,11 +936,21 @@ export default function CbtTestEngine({
 
           <button
             type="button"
+            disabled={submitting}
             onClick={() => setShowSubmitModal(true)}
-            className="inline-flex items-center gap-1.5 rounded-lg bg-emerald-600 px-3.5 py-1.5 text-xs font-semibold text-white transition hover:bg-emerald-700 sm:text-sm"
+            className="inline-flex items-center gap-1.5 rounded-lg bg-emerald-600 px-3.5 py-1.5 text-xs font-semibold text-white transition hover:bg-emerald-700 disabled:opacity-60 sm:text-sm"
           >
-            <Send className="h-3.5 w-3.5" />
-            <span>Submit Test</span>
+            {submitting ? (
+              <>
+                <Loader2 className="h-3.5 w-3.5 animate-spin" />
+                <span>Submitting...</span>
+              </>
+            ) : (
+              <>
+                <Send className="h-3.5 w-3.5" />
+                <span>Submit Test</span>
+              </>
+            )}
           </button>
         </div>
       </header>
@@ -918,6 +966,14 @@ export default function CbtTestEngine({
                 ? `Warning ${tabWarnings}/${maxTabWarnings} — switching tabs again will auto-submit your test.`
                 : `Warning ${tabWarnings}/${maxTabWarnings} — please stay on the exam window.`}
           </span>
+        </div>
+      )}
+
+      {/* Submit Error Banner */}
+      {submitError && !showSubmitModal && (
+        <div className="flex items-center justify-center gap-2 border-b border-rose-200 bg-rose-50 px-4 py-2 text-xs font-semibold text-rose-700">
+          <AlertTriangle className="h-4 w-4 shrink-0" />
+          <span>{submitError}</span>
         </div>
       )}
 
@@ -1194,9 +1250,10 @@ export default function CbtTestEngine({
                 type="button"
                 disabled={submitting}
                 onClick={handleSubmitTest}
-                className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-2 text-sm font-semibold text-rose-700 hover:bg-rose-100 disabled:opacity-50"
+                className="inline-flex items-center gap-1.5 rounded-xl border border-rose-200 bg-rose-50 px-4 py-2 text-sm font-semibold text-rose-700 hover:bg-rose-100 disabled:opacity-60"
               >
-                Submit Test Now
+                {submitting && <Loader2 className="h-4 w-4 animate-spin" />}
+                <span>{submitting ? 'Submitting...' : 'Submit Test Now'}</span>
               </button>
               <button
                 type="button"
@@ -1263,9 +1320,10 @@ export default function CbtTestEngine({
                 type="button"
                 disabled={submitting}
                 onClick={handleSubmitTest}
-                className="rounded-xl bg-emerald-600 px-4 py-2 text-sm font-semibold text-white hover:bg-emerald-700 disabled:opacity-50"
+                className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-600 px-4 py-2 text-sm font-semibold text-white hover:bg-emerald-700 disabled:opacity-60"
               >
-                {submitting ? 'Grading...' : 'Confirm & Submit'}
+                {submitting && <Loader2 className="h-4 w-4 animate-spin" />}
+                <span>{submitting ? 'Submitting...' : 'Confirm & Submit'}</span>
               </button>
             </div>
           </div>
