@@ -1,0 +1,1752 @@
+[
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Percentage",
+    "topic_name": "Basic Percentage Comparison",
+    "difficulty": "easy",
+    "question_en": "If A earns 25% more than B, then by what percentage is B’s income less than that of A?",
+    "question_hi": "यदि A की आय B से 25% अधिक है, तो B की आय A से कितने प्रतिशत कम है?",
+    "options_en": [
+      "25%",
+      "20%",
+      "15%",
+      "16.67%"
+    ],
+    "options_hi": [
+      "25%",
+      "20%",
+      "15%",
+      "16.67%"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Let B’s income = 100. Then A’s income = 125. Difference = 25. Required reduction = (25 / 125) × 100 = 20%.",
+    "explanation_hi": "माना B की आय = 100 है, तो A की आय = 125 होगी। अंतर = 25। अभीष्ट कमी = (25 / 125) × 100 = 20%।",
+    "shortcut_en": "25% = 1/4 increase -> 1/(4+1) = 1/5 = 20% decrease.",
+    "shortcut_hi": "25% = 1/4 वृद्धि -> 1/(4+1) = 1/5 = 20% कमी।",
+    "formula_text": "Decrease % = [R / (100 + R)] × 100",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Percentage",
+    "topic_name": "Fraction-Percentage Equivalence",
+    "difficulty": "easy",
+    "question_en": "If 35% of a number is 140, what is 60% of the same number?",
+    "question_hi": "यदि किसी संख्या का 35% मान 140 है, तो उसी संख्या का 60% कितना होगा?",
+    "options_en": [
+      "210",
+      "280",
+      "180",
+      "240"
+    ],
+    "options_hi": [
+      "210",
+      "280",
+      "180",
+      "240"
+    ],
+    "correct_option": 3,
+    "explanation_en": "35% = 140, so 1% = 4. Thus the number = 400, and 60% of 400 = 240.",
+    "explanation_hi": "35% = 140, इसलिए 1% = 4। अतः संख्या = 400, और 400 का 60% = 240।",
+    "shortcut_en": "Unitary method: (140 / 35) × 60 = 4 × 60 = 240.",
+    "shortcut_hi": "ऐकिक नियम: (140 / 35) × 60 = 4 × 60 = 240।",
+    "formula_text": "Required Value = (Given Value / Given %) × Target %",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Percentage",
+    "topic_name": "Percentage of Value",
+    "difficulty": "easy",
+    "question_en": "What is 15% of 480 plus 20% of 320?",
+    "question_hi": "480 का 15% और 320 का 20% का योगफल कितना होगा?",
+    "options_en": [
+      "136",
+      "128",
+      "144",
+      "132"
+    ],
+    "options_hi": [
+      "136",
+      "128",
+      "144",
+      "132"
+    ],
+    "correct_option": 0,
+    "explanation_en": "15% of 480 = 72 and 20% of 320 = 64. Total = 72 + 64 = 136.",
+    "explanation_hi": "480 का 15% = 72 तथा 320 का 20% = 64। कुल योग = 72 + 64 = 136।",
+    "shortcut_en": "10%+5% of 480 = 48+24 = 72; 1/5 of 320 = 64 -> Sum = 136.",
+    "shortcut_hi": "480 का 10%+5% = 48+24 = 72; 320 का 1/5 = 64 -> योग = 136।",
+    "formula_text": "(a% of X) + (b% of Y) = (aX + bY) / 100",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Percentage",
+    "topic_name": "Successive Percentage Change",
+    "difficulty": "moderate",
+    "question_en": "The price of a laptop is increased by 20% and then reduced by 15%. What is the net percentage change in the price?",
+    "question_hi": "एक लैपटॉप की कीमत में पहले 20% की वृद्धि की जाती है और फिर 15% की कमी की जाती है। कीमत में शुद्ध प्रतिशत परिवर्तन क्या है?",
+    "options_en": [
+      "5% increase",
+      "2% decrease",
+      "2% increase",
+      "3% increase"
+    ],
+    "options_hi": [
+      "5% वृद्धि",
+      "2% कमी",
+      "2% वृद्धि",
+      "3% वृद्धि"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Using net successive change = x + y + (xy)/100 = +20 - 15 + (20 × -15)/100 = 5 - 3 = +2% (increase).",
+    "explanation_hi": "क्रमिक परिवर्तन सूत्र = x + y + (xy)/100 = +20 - 15 - (300/100) = 5 - 3 = +2% (वृद्धि)।",
+    "shortcut_en": "20 - 15 - 3 = +2% net.",
+    "shortcut_hi": "20 - 15 - 3 = +2% शुद्ध।",
+    "formula_text": "Net % Change = a + b + (ab / 100)",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Percentage",
+    "topic_name": "Exam Passing Marks",
+    "difficulty": "moderate",
+    "question_en": "In an examination, a student scores 28% marks and fails by 18 marks, while another student scores 40% marks and gets 30 marks more than the passing marks. Find the maximum marks.",
+    "question_hi": "एक परीक्षा में एक छात्र 28% अंक प्राप्त करता है और 18 अंकों से अनुत्तीर्ण हो जाता है, जबकि दूसरा छात्र 40% अंक प्राप्त कर उत्तीर्णांक से 30 अंक अधिक पाता है। परीक्षा के अधिकतम अंक ज्ञात कीजिए।",
+    "options_en": [
+      "350",
+      "400",
+      "450",
+      "500"
+    ],
+    "options_hi": [
+      "350",
+      "400",
+      "450",
+      "500"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Difference in percentage = 40% - 28% = 12%. Difference in marks = 30 - (-18) = 48. So 12% = 48 -> 100% = (48/12) × 100 = 400.",
+    "explanation_hi": "प्रतिशत का अंतर = 40% - 28% = 12%। अंकों का अंतर = 18 + 30 = 48। अतः 12% = 48 -> 100% = 400।",
+    "shortcut_en": "Max Marks = (Fail + Extra) / (% Diff) × 100 = (48 / 12) × 100 = 400.",
+    "shortcut_hi": "अधिकतम अंक = (18 + 30) / (40 - 28)% = 48 / 12% = 400।",
+    "formula_text": "Max Marks = [(Marks Short + Marks Excess) / (% Difference)] × 100",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Percentage",
+    "topic_name": "Venn Diagram Percentages",
+    "difficulty": "moderate",
+    "question_en": "In a class, 65% of students passed in Mathematics, 55% passed in English, and 30% passed in both subjects. What percentage of students failed in both subjects?",
+    "question_hi": "एक कक्षा में 65% छात्र गणित में, 55% अंग्रेजी में तथा 30% दोनों विषयों में उत्तीर्ण हुए। दोनों विषयों में अनुत्तीर्ण छात्रों का प्रतिशत क्या है?",
+    "options_en": [
+      "15%",
+      "20%",
+      "10%",
+      "5%"
+    ],
+    "options_hi": [
+      "15%",
+      "20%",
+      "10%",
+      "5%"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Passed in at least one subject = 65% + 55% - 30% = 90%. Hence failed in both = 100% - 90% = 10%.",
+    "explanation_hi": "कम से कम एक विषय में उत्तीर्ण = 65% + 55% - 30% = 90%। अतः दोनों में अनुत्तीर्ण = 100% - 90% = 10%।",
+    "shortcut_en": "Fail in both = 100 - (65 + 55 - 30) = 10%.",
+    "shortcut_hi": "दोनों में अनुत्तीर्ण = 100 - (65 + 55 - 30) = 10%।",
+    "formula_text": "n(A ∪ B) = n(A) + n(B) - n(A ∩ B)",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Percentage",
+    "topic_name": "Population Growth",
+    "difficulty": "moderate",
+    "question_en": "The present population of a town is 50,000. If it increases by 10% in the first year and by 20% in the second year, what will be the population after 2 years?",
+    "question_hi": "एक शहर की वर्तमान जनसंख्या 50,000 है। यदि पहले वर्ष में 10% और दूसरे वर्ष में 20% की वृद्धि होती है, तो 2 वर्ष बाद जनसंख्या कितनी होगी?",
+    "options_en": [
+      "66,000",
+      "65,000",
+      "64,500",
+      "68,000"
+    ],
+    "options_hi": [
+      "66,000",
+      "65,000",
+      "64,500",
+      "68,000"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Population after 2 years = 50,000 × (110/100) × (120/100) = 50,000 × 1.1 × 1.2 = 66,000.",
+    "explanation_hi": "2 वर्ष बाद जनसंख्या = 50,000 × 1.1 × 1.2 = 66,000।",
+    "shortcut_en": "Net 10% and 20% -> +32%. 50,000 + 32% = 50,000 + 16,000 = 66,000.",
+    "shortcut_hi": "10% व 20% की क्रमिक वृद्धि = 32%। 50,000 + 16,000 = 66,000।",
+    "formula_text": "P_new = P × (1 + r1/100) × (1 + r2/100)",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Percentage",
+    "topic_name": "Price-Consumption Expenditure",
+    "difficulty": "moderate",
+    "question_en": "The price of cooking oil rises by 25%. If a family wants to increase its expenditure on oil by only 10%, by what percentage must it reduce its consumption?",
+    "question_hi": "खाना पकाने के तेल की कीमत 25% बढ़ जाती है। यदि एक परिवार तेल पर अपना खर्च केवल 10% बढ़ाना चाहता है, तो उसे खपत में कितने प्रतिशत की कमी करनी होगी?",
+    "options_en": [
+      "15%",
+      "10%",
+      "12.5%",
+      "12%"
+    ],
+    "options_hi": [
+      "15%",
+      "10%",
+      "12.5%",
+      "12%"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Let initial Price = 100, Consumption = 100 -> Expenditure = 10,000. New Price = 125, New Expenditure = 11,000. New Consumption = 11,000/125 = 88 -> 12% decrease.",
+    "explanation_hi": "प्रारंभिक खर्च = 100 मानें। नया मूल्य = 125, नया वांछित खर्च = 110। खपत में कमी = (125 - 110)/125 × 100 = 15/125 × 100 = 12%।",
+    "shortcut_en": "Consumption ratio: 125 -> 110, drop of 15 on 125 = 3/25 = 12%.",
+    "shortcut_hi": "खपत अनुपात: 125 से 110, कमी = 15/125 = 12%।",
+    "formula_text": "Reduction % = [(New Price - New Exp) / New Price] × 100 (Base=100)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Percentage",
+    "topic_name": "Election Votes Calculation",
+    "difficulty": "hard",
+    "question_en": "In an election between two candidates, 10% of voters did not cast their votes and 10% of the votes cast were declared invalid. The winning candidate received 54% of the valid votes and won by 1,620 votes. Find the total number of registered voters.",
+    "question_hi": "दो उम्मीदवारों के बीच एक चुनाव में 10% मतदाताओं ने मतदान नहीं किया और डाले गए मतों में से 10% अवैध घोषित किए गए। विजेता को वैध मतों का 54% मिला और वह 1,620 मतों से जीता। कुल पंजीकृत मतदाताओं की संख्या ज्ञात कीजिए।",
+    "options_en": [
+      "20,000",
+      "22,500",
+      "25,000",
+      "30,000"
+    ],
+    "options_hi": [
+      "20,000",
+      "22,500",
+      "25,000",
+      "30,000"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Valid votes = 0.9 × 0.9 × V = 0.81V. Winning margin = (54% - 46%) = 8% of valid votes. So 0.08 × 0.81V = 1620 -> 0.0648V = 1620 -> V = 25,000.",
+    "explanation_hi": "वैध मत = V × 0.9 × 0.9 = 0.81V। जीत का अंतर = वैध मतों का (54% - 46%) = 8%। अतः 0.81V × 0.08 = 1620 -> V = 25,000।",
+    "shortcut_en": "V × (9/10) × (9/10) × (8/100) = 1620 -> 1620/(81×8) × 10000 = 25,000.",
+    "shortcut_hi": "V × (9/10) × (9/10) × (8/100) = 1620 -> V = 25,000।",
+    "formula_text": "Margin = Total × (Cast %) × (Valid %) × (% Margin)",
+    "est_time_sec": 80,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Percentage",
+    "topic_name": "Mixture Evaporation",
+    "difficulty": "hard",
+    "question_en": "20 litres of a salt-water mixture contains 15% salt. If 5 litres of pure water is evaporated by boiling, what will be the percentage of salt in the remaining mixture?",
+    "question_hi": "20 लीटर नमक और पानी के मिश्रण में 15% नमक है। यदि उबालकर 5 लीटर शुद्ध पानी वाष्पित कर दिया जाए, तो शेष मिश्रण में नमक का प्रतिशत कितना होगा?",
+    "options_en": [
+      "20%",
+      "18%",
+      "22.5%",
+      "25%"
+    ],
+    "options_hi": [
+      "20%",
+      "18%",
+      "22.5%",
+      "25%"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Salt quantity = 15% of 20 = 3 litres (remains constant). Remaining mixture = 20 - 5 = 15 litres. New salt % = (3 / 15) × 100 = 20%.",
+    "explanation_hi": "नमक की मात्रा = 20 का 15% = 3 लीटर (अपरिवर्तित)। शेष मिश्रण = 20 - 5 = 15 लीटर। नया नमक प्रतिशत = (3 / 15) × 100 = 20%।",
+    "shortcut_en": "Salt stays equal: 20 × 15% = 15 × x% -> x = 20%.",
+    "shortcut_hi": "नमक की मात्रा समान रहेगी: 20 × 15% = 15 × x% -> x = 20%।",
+    "formula_text": "Initial Qty × Initial Solute % = Final Qty × Final Solute %",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Profit & Loss",
+    "topic_name": "Basic Profit & Selling Price",
+    "difficulty": "easy",
+    "question_en": "An article bought for ₹1,250 is sold at a profit of 16%. Find its selling price.",
+    "question_hi": "₹1,250 में खरीदी गई एक वस्तु को 16% के लाभ पर बेचा जाता है। इसका विक्रय मूल्य ज्ञात कीजिए।",
+    "options_en": [
+      "₹1,400",
+      "₹1,425",
+      "₹1,475",
+      "₹1,450"
+    ],
+    "options_hi": [
+      "₹1,400",
+      "₹1,425",
+      "₹1,475",
+      "₹1,450"
+    ],
+    "correct_option": 3,
+    "explanation_en": "SP = CP × (100 + Profit%)/100 = 1250 × 116 / 100 = ₹1,450.",
+    "explanation_hi": "विक्रय मूल्य = क्रय मूल्य × (116/100) = 1250 × 1.16 = ₹1,450।",
+    "shortcut_en": "16% of 1250 = 16 × 12.5 = 200. SP = 1250 + 200 = ₹1,450.",
+    "shortcut_hi": "1250 का 16% = 200। विक्रय मूल्य = 1250 + 200 = ₹1,450।",
+    "formula_text": "SP = CP × (1 + Profit% / 100)",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Profit & Loss",
+    "topic_name": "Loss Percentage Calculation",
+    "difficulty": "easy",
+    "question_en": "A bicycle was purchased for ₹4,500 and sold for ₹3,960. Find the loss percentage.",
+    "question_hi": "एक साइकिल ₹4,500 में खरीदी गई और ₹3,960 में बेची गई। हानि प्रतिशत ज्ञात कीजिए।",
+    "options_en": [
+      "10%",
+      "12%",
+      "14%",
+      "15%"
+    ],
+    "options_hi": [
+      "10%",
+      "12%",
+      "14%",
+      "15%"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Loss = 4500 - 3960 = ₹540. Loss % = (540 / 4500) × 100 = 12%.",
+    "explanation_hi": "हानि = 4500 - 3960 = ₹540। हानि % = (540 / 4500) × 100 = 12%।",
+    "shortcut_en": "540 / 45 = 12%.",
+    "shortcut_hi": "540 / 45 = 12%।",
+    "formula_text": "Loss % = [(CP - SP) / CP] × 100",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Profit & Loss",
+    "topic_name": "Finding Cost Price from SP",
+    "difficulty": "easy",
+    "question_en": "By selling a watch for ₹2,200, a trader earns a profit of 10%. What was the cost price of the watch?",
+    "question_hi": "एक घड़ी को ₹2,200 में बेचने पर व्यापारी को 10% का लाभ होता है। घड़ी का क्रय मूल्य क्या था?",
+    "options_en": [
+      "₹1,980",
+      "₹2,100",
+      "₹2,000",
+      "₹1,950"
+    ],
+    "options_hi": [
+      "₹1,980",
+      "₹2,100",
+      "₹2,000",
+      "₹1,950"
+    ],
+    "correct_option": 2,
+    "explanation_en": "110% of CP = 2200 -> CP = (2200 / 110) × 100 = ₹2,000.",
+    "explanation_hi": "क्रय मूल्य का 110% = 2200 -> क्रय मूल्य = ₹2,000।",
+    "shortcut_en": "2200 × (10/11) = ₹2,000.",
+    "shortcut_hi": "2200 × (10/11) = ₹2,000।",
+    "formula_text": "CP = (SP × 100) / (100 + Profit%)",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Profit & Loss",
+    "topic_name": "CP-SP Article Equivalence",
+    "difficulty": "moderate",
+    "question_en": "The cost price of 24 pens is equal to the selling price of 20 pens. What is the profit percentage?",
+    "question_hi": "24 पेन का क्रय मूल्य 20 पेन के विक्रय मूल्य के बराबर है। लाभ प्रतिशत क्या है?",
+    "options_en": [
+      "20%",
+      "16.67%",
+      "24%",
+      "25%"
+    ],
+    "options_hi": [
+      "20%",
+      "16.67%",
+      "24%",
+      "25%"
+    ],
+    "correct_option": 0,
+    "explanation_en": "24 × CP = 20 × SP -> SP/CP = 24/20 = 6/5. Profit % = (1/5) × 100 = 20%.",
+    "explanation_hi": "24 CP = 20 SP -> SP/CP = 6/5। लाभ % = (1/5) × 100 = 20%।",
+    "shortcut_en": "Profit on article count = (24 - 20)/20 × 100 = 20%.",
+    "shortcut_hi": "लाभ % = (24 - 20)/20 × 100 = 20%।",
+    "formula_text": "Profit % = [(x - y) / y] × 100 when x CP = y SP",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Profit & Loss",
+    "topic_name": "Successive Discounts",
+    "difficulty": "moderate",
+    "question_en": "Two successive discounts of 20% and 10% are equivalent to what single discount percentage?",
+    "question_hi": "20% और 10% की दो क्रमिक छूटें किस एकल छूट प्रतिशत के बराबर हैं?",
+    "options_en": [
+      "30%",
+      "26%",
+      "25%",
+      "28%"
+    ],
+    "options_hi": [
+      "30%",
+      "26%",
+      "25%",
+      "28%"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Equivalent single discount = 20 + 10 - (20 × 10)/100 = 30 - 2 = 28%.",
+    "explanation_hi": "समतुल्य एकल छूट = 20 + 10 - (20 × 10)/100 = 30 - 2 = 28%।",
+    "shortcut_en": "100 -> 80 -> 72 -> Single discount = 28%.",
+    "shortcut_hi": "100 -> 80 -> 72 -> एकल छूट = 28%।",
+    "formula_text": "Single Discount % = d1 + d2 - (d1 × d2 / 100)",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Profit & Loss",
+    "topic_name": "Marked Price & Discount",
+    "difficulty": "moderate",
+    "question_en": "A shopkeeper allows a discount of 20% on the marked price of a jacket and still makes a 20% profit. If the cost price is ₹1,200, what is the marked price?",
+    "question_hi": "एक दुकानदार जैकेट के अंकित मूल्य पर 20% की छूट देता है और फिर भी 20% का लाभ कमाता है। यदि क्रय मूल्य ₹1,200 है, तो अंकित मूल्य क्या है?",
+    "options_en": [
+      "₹1,800",
+      "₹1,680",
+      "₹1,750",
+      "₹1,920"
+    ],
+    "options_hi": [
+      "₹1,800",
+      "₹1,680",
+      "₹1,750",
+      "₹1,920"
+    ],
+    "correct_option": 0,
+    "explanation_en": "CP : MP = (100 - Discount%) : (100 + Profit%) = 80 : 120 = 2 : 3. Since CP = 1200 (2 parts = 1200 -> 1 part = 600), MP = 3 × 600 = ₹1,800.",
+    "explanation_hi": "CP : MP = (100 - छूट%) : (100 + लाभ%) = 80 : 120 = 2 : 3। यदि 2 इकाई = ₹1,200, तो अंकित मूल्य (3 इकाई) = ₹1,800।",
+    "shortcut_en": "MP = 1200 × (120 / 80) = 1200 × 1.5 = ₹1,800.",
+    "shortcut_hi": "MP = 1200 × (120 / 80) = ₹1,800।",
+    "formula_text": "CP / MP = (100 - Discount%) / (100 + Profit%)",
+    "est_time_sec": 50,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Profit & Loss",
+    "topic_name": "Same SP Equal Profit & Loss",
+    "difficulty": "moderate",
+    "question_en": "A dealer sells two TVs for ₹9,900 each, gaining 10% on one and losing 10% on the other. Find the net percentage gain or loss in the whole transaction.",
+    "question_hi": "एक विक्रेता दो टीवी ₹9,900 प्रत्येक की दर से बेचता है, जिससे एक पर 10% लाभ और दूसरे पर 10% हानि होती है। पूरे लेनदेन में शुद्ध प्रतिशत लाभ या हानि ज्ञात कीजिए।",
+    "options_en": [
+      "No profit no loss",
+      "1% loss",
+      "1% gain",
+      "2% loss"
+    ],
+    "options_hi": [
+      "न लाभ न हानि",
+      "1% हानि",
+      "1% लाभ",
+      "2% हानि"
+    ],
+    "correct_option": 1,
+    "explanation_en": "When two items are sold at the same SP with equal r% profit and r% loss, there is always a net loss of (r²/100)% = (10²/100)% = 1% loss.",
+    "explanation_hi": "जब दो वस्तुएं समान विक्रय मूल्य पर x% लाभ और x% हानि पर बेची जाएं, तो सदैव (x²/100)% की हानि होती है = (100/100)% = 1% हानि।",
+    "shortcut_en": "Always loss = (x/10)²% = (10/10)² = 1% loss.",
+    "shortcut_hi": "सदैव हानि = (x/10)²% = 1% हानि।",
+    "formula_text": "Net Loss % = (x² / 100)% when SP1 = SP2 and Profit% = Loss% = x%",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Profit & Loss",
+    "topic_name": "Selling Price Shift Change",
+    "difficulty": "moderate",
+    "question_en": "A book was sold at a 10% loss. Had it been sold for ₹120 more, there would have been a 14% profit. Find the cost price of the book.",
+    "question_hi": "एक पुस्तक 10% की हानि पर बेची गई। यदि इसे ₹120 अधिक में बेचा गया होता, तो 14% का लाभ होता। पुस्तक का क्रय मूल्य ज्ञात कीजिए।",
+    "options_en": [
+      "₹450",
+      "₹600",
+      "₹500",
+      "₹550"
+    ],
+    "options_hi": [
+      "₹450",
+      "₹600",
+      "₹500",
+      "₹550"
+    ],
+    "correct_option": 2,
+    "explanation_en": "The difference from -10% to +14% is 24% of CP. So 24% = ₹120 -> 1% = ₹5 -> CP (100%) = ₹500.",
+    "explanation_hi": "-10% से +14% के बीच कुल अंतर = 24%। 24% = ₹120, अतः 100% (क्रय मूल्य) = ₹500।",
+    "shortcut_en": "CP = 120 / (10 + 14)% = (120 / 24) × 100 = ₹500.",
+    "shortcut_hi": "क्रय मूल्य = (120 / 24) × 100 = ₹500।",
+    "formula_text": "CP = [Price Diff / (Profit% + Loss%)] × 100",
+    "est_time_sec": 50,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Profit & Loss",
+    "topic_name": "Dishonest Shopkeeper Weights",
+    "difficulty": "hard",
+    "question_en": "A dishonest trader claims to sell goods at cost price, but uses a false weight of 800 grams instead of 1 kg. What is his actual profit percentage?",
+    "question_hi": "एक बेईमान व्यापारी क्रय मूल्य पर ही सामान बेचने का दावा करता है, लेकिन 1 किग्रा के बजाय 800 ग्राम के गलत बाट का उपयोग करता है। उसका वास्तविक लाभ प्रतिशत क्या है?",
+    "options_en": [
+      "20%",
+      "22.5%",
+      "30%",
+      "25%"
+    ],
+    "options_hi": [
+      "20%",
+      "22.5%",
+      "30%",
+      "25%"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Trader invests cost of 800 g and charges customer for 1000 g. Profit = 200 g on 800 g outlay -> Profit % = (200 / 800) × 100 = 25%.",
+    "explanation_hi": "व्यापारी की लागत 800 ग्राम की है और वह 1000 ग्राम का मूल्य लेता है। लाभ % = (200 / 800) × 100 = 25%।",
+    "shortcut_en": "Profit % = Error / True-used weight = 200 / 800 = 1/4 = 25%.",
+    "shortcut_hi": "लाभ % = त्रुटि / प्रयुक्त वजन = 200 / 800 = 25%।",
+    "formula_text": "Profit % = [Error / (True Weight - Error)] × 100",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Profit & Loss",
+    "topic_name": "Chain Transactions",
+    "difficulty": "hard",
+    "question_en": "A sells a bicycle to B at a 20% profit, and B sells it to C at a 25% profit. If C pays ₹2,250 for the bicycle, how much did A pay for it?",
+    "question_hi": "A ने एक साइकिल B को 20% लाभ पर बेची और B ने उसे C को 25% लाभ पर बेचा। यदि C ने इसके लिए ₹2,250 का भुगतान किया, तो A ने इसे कितने में खरीदा था?",
+    "options_en": [
+      "₹1,600",
+      "₹1,500",
+      "₹1,450",
+      "₹1,550"
+    ],
+    "options_hi": [
+      "₹1,600",
+      "₹1,500",
+      "₹1,450",
+      "₹1,550"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Let A’s cost = x. x × (6/5) × (5/4) = 2250 -> x × (3/2) = 2250 -> x = 2250 × (2/3) = ₹1,500.",
+    "explanation_hi": "माना A का क्रय मूल्य = x है। x × (120/100) × (125/100) = 2250 -> 1.5x = 2250 -> x = ₹1,500।",
+    "shortcut_en": "20% and 25% successive = +50% overall (1.5x). x = 2250 / 1.5 = ₹1,500.",
+    "shortcut_hi": "20% व 25% क्रमिक लाभ = 50% कुल लाभ। x = 2250 / 1.5 = ₹1,500।",
+    "formula_text": "Final Price = Initial CP × (1 + r1/100) × (1 + r2/100)",
+    "est_time_sec": 65,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Ratio & Proportion",
+    "topic_name": "Combining Ratios",
+    "difficulty": "easy",
+    "question_en": "If A : B = 2 : 3 and B : C = 4 : 5, what is the ratio A : B : C?",
+    "question_hi": "यदि A : B = 2 : 3 और B : C = 4 : 5 है, तो A : B : C का अनुपात क्या होगा?",
+    "options_en": [
+      "8 : 12 : 15",
+      "6 : 12 : 15",
+      "8 : 10 : 15",
+      "4 : 12 : 15"
+    ],
+    "options_hi": [
+      "8 : 12 : 15",
+      "6 : 12 : 15",
+      "8 : 10 : 15",
+      "4 : 12 : 15"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Equalize B using LCM(3, 4) = 12: A:B = 8:12 and B:C = 12:15. Hence A : B : C = 8 : 12 : 15.",
+    "explanation_hi": "B का मान समान करने पर (ल.स. 12): A:B = 8:12 तथा B:C = 12:15। अतः A:B:C = 8:12:15।",
+    "shortcut_en": "Multiply: (2×4) : (3×4) : (3×5) = 8 : 12 : 15.",
+    "shortcut_hi": "सीधा गुणा: (2×4) : (3×4) : (3×5) = 8 : 12 : 15।",
+    "formula_text": "If A:B = a:b and B:C = c:d, A:B:C = ac : bc : bd",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Ratio & Proportion",
+    "topic_name": "Dividing Sum in Ratio",
+    "difficulty": "easy",
+    "question_en": "₹2,400 is divided among P, Q, and R in the ratio 3 : 4 : 5. How much money does R get?",
+    "question_hi": "₹2,400 को P, Q और R में 3 : 4 : 5 के अनुपात में बाँटा गया है। R को कितनी राशि मिलेगी?",
+    "options_en": [
+      "₹800",
+      "₹600",
+      "₹1,000",
+      "₹1,200"
+    ],
+    "options_hi": [
+      "₹800",
+      "₹600",
+      "₹1,000",
+      "₹1,200"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Total parts = 3 + 4 + 5 = 12. 1 part = 2400 / 12 = ₹200. R’s share = 5 × 200 = ₹1,000.",
+    "explanation_hi": "कुल भाग = 3 + 4 + 5 = 12। 1 भाग = ₹200। R का हिस्सा = 5 × 200 = ₹1,000।",
+    "shortcut_en": "(5 / 12) × 2400 = 5 × 200 = ₹1,000.",
+    "shortcut_hi": "(5 / 12) × 2400 = ₹1,000।",
+    "formula_text": "Share = (Individual Ratio / Sum of Ratios) × Total Amount",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Ratio & Proportion",
+    "topic_name": "Third & Mean Proportion",
+    "difficulty": "easy",
+    "question_en": "Find the mean proportional between 9 and 25.",
+    "question_hi": "9 और 25 के बीच मध्यानुपाती (Mean Proportional) ज्ञात कीजिए।",
+    "options_en": [
+      "17",
+      "12",
+      "18",
+      "15"
+    ],
+    "options_hi": [
+      "17",
+      "12",
+      "18",
+      "15"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Mean proportional between a and b is √(a × b) = √(9 × 25) = √225 = 15.",
+    "explanation_hi": "a और b का मध्यानुपाती = √(a × b) = √(9 × 25) = 3 × 5 = 15।",
+    "shortcut_en": "√9 × √25 = 3 × 5 = 15.",
+    "shortcut_hi": "√9 × √25 = 3 × 5 = 15।",
+    "formula_text": "Mean Proportional = √(a × b)",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Ratio & Proportion",
+    "topic_name": "Fourth Proportional",
+    "difficulty": "moderate",
+    "question_en": "Find the fourth proportional to 12, 18, and 28.",
+    "question_hi": "12, 18 और 28 का चतुर्थानुपाती (Fourth Proportional) ज्ञात कीजिए।",
+    "options_en": [
+      "36",
+      "42",
+      "48",
+      "40"
+    ],
+    "options_hi": [
+      "36",
+      "42",
+      "48",
+      "40"
+    ],
+    "correct_option": 1,
+    "explanation_en": "12 : 18 :: 28 : x -> x = (18 × 28) / 12 = (3 × 28) / 2 = 3 × 14 = 42.",
+    "explanation_hi": "12 : 18 :: 28 : x -> x = (18 × 28) / 12 = 42।",
+    "shortcut_en": "Fourth proportional = (b × c) / a = (18 × 28) / 12 = 42.",
+    "shortcut_hi": "चतुर्थानुपाती = (b × c) / a = (18 × 28) / 12 = 42।",
+    "formula_text": "Fourth Proportional x = (b × c) / a",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Ratio & Proportion",
+    "topic_name": "Adding/Subtracting from Ratio",
+    "difficulty": "moderate",
+    "question_en": "Two numbers are in the ratio 5 : 7. If 9 is added to both numbers, the ratio becomes 7 : 9. Find the smaller number.",
+    "question_hi": "दो संख्याएँ 5 : 7 के अनुपात में हैं। यदि दोनों में 9 जोड़ दिया जाए, तो नया अनुपात 7 : 9 हो जाता है। छोटी संख्या ज्ञात कीजिए।",
+    "options_en": [
+      "22.5",
+      "20",
+      "25",
+      "31.5"
+    ],
+    "options_hi": [
+      "22.5",
+      "20",
+      "25",
+      "31.5"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Both 5->7 and 7->9 increase by 2 units. Since 2 units = 9, 1 unit = 4.5. Smaller number = 5 × 4.5 = 22.5.",
+    "explanation_hi": "दोनों अनुपात 5 से 7 तथा 7 से 9, अर्थात् समान रूप से 2 इकाई बढ़ते हैं। 2 इकाई = 9 -> 1 इकाई = 4.5। छोटी संख्या = 5 × 4.5 = 22.5।",
+    "shortcut_en": "Gap equal (2 units = 9). Smaller = 5 × 4.5 = 22.5.",
+    "shortcut_hi": "समान अंतर (2 इकाई = 9) -> छोटी संख्या = 5 × 4.5 = 22.5।",
+    "formula_text": "Equal Shift k units = Added Value => 1 unit = Value / k",
+    "est_time_sec": 50,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Ratio & Proportion",
+    "topic_name": "Coins & Denominations Ratio",
+    "difficulty": "moderate",
+    "question_en": "X can complete a job in 12 days and Y in 18 days. They undertake it together for ₹2,700, and with Z’s help they finish it in 4 days. Find Z’s share of the wages.",
+    "question_hi": "X एक कार्य को 12 दिनों में और Y 18 दिनों में कर सकता है। वे ₹2,700 में कार्य का ठेका लेते हैं और Z की सहायता से इसे 4 दिनों में पूरा करते हैं। Z का हिस्सा ज्ञात कीजिए।",
+    "options_en": [
+      "80",
+      "60",
+      "20",
+      "40"
+    ],
+    "options_hi": [
+      "80",
+      "60",
+      "20",
+      "40"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Value ratio = (1×4) : (2×3) : (5×2) = 4 : 6 : 10 -> Sum = 20 units = ₹400 -> 1 unit = 20. Number of ₹5 coins = 2 × 20 = 40.",
+    "explanation_hi": "मूल्य अनुपात = 4 : 6 : 10। कुल 20 इकाई = ₹400 -> 1 इकाई = 20। ₹5 के सिक्के = 2 × 20 = 40।",
+    "shortcut_en": "4 + 6 + 10 = 20 -> 400/20 = 20 -> 2 × 20 = 40.",
+    "shortcut_hi": "4 + 6 + 10 = 20 -> 400/20 = 20 -> 2 × 20 = 40।",
+    "formula_text": "Total Value = k × Σ(Coin Value × Coin Ratio)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Ratio & Proportion",
+    "topic_name": "Income, Expenditure & Savings",
+    "difficulty": "moderate",
+    "question_en": "The ratio of monthly incomes of A and B is 5 : 4 and their expenditures are in the ratio 7 : 5. If each saves ₹3,000 per month, find A’s monthly income.",
+    "question_hi": "A और B की मासिक आय का अनुपात 5 : 4 है और उनके खर्चों का अनुपात 7 : 5 है। यदि प्रत्येक ₹3,000 प्रति माह बचाता है, तो A की मासिक आय ज्ञात कीजिए।",
+    "options_en": [
+      "₹8,000",
+      "₹10,000",
+      "₹12,000",
+      "₹15,000"
+    ],
+    "options_hi": [
+      "₹8,000",
+      "₹10,000",
+      "₹12,000",
+      "₹15,000"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Make difference between terms equal: multiply Income (5:4) by 2 -> 10:8 vs Exp 7:5. Each saves 3 units = ₹3,000 -> 1 unit = ₹1,000 -> A’s income = 10 × 1000 = ₹10,000.",
+    "explanation_hi": "आय अनुपात (5:4) को 2 से गुणा करने पर 10:8 बनता है, जो खर्च 7:5 से प्रत्येक में 3 इकाई अधिक है। 3 इकाई = ₹3,000 -> A की आय = 10 × 1000 = ₹10,000।",
+    "shortcut_en": "Cross-multiplication: |(5×5)-(4×7)| = 3 units; (7-5)×3000 = 6000 -> 1 unit = 2000 -> 5×2000 = ₹10,000.",
+    "shortcut_hi": "वज्र गुणन: 3 इकाई = 6000 -> 1 इकाई = 2000 -> A की आय = 5 × 2000 = ₹10,000।",
+    "formula_text": "Income - Expenditure = Savings",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Ratio & Proportion",
+    "topic_name": "Partnership Profit Share",
+    "difficulty": "moderate",
+    "question_en": "A and B start a business by investing ₹15,000 and ₹25,000 respectively. After 4 months, A withdraws ₹5,000 while B adds ₹5,000. In what ratio will they share the annual profit?",
+    "question_hi": "A और B क्रमशः ₹15,000 और ₹25,000 के निवेश से एक व्यवसाय शुरू करते हैं। 4 महीने बाद A ₹5,000 निकाल लेता है जबकि B ₹5,000 और जोड़ता है। वे वार्षिक लाभ को किस अनुपात में बाँटेंगे?",
+    "options_en": [
+      "3 : 5",
+      "5 : 12",
+      "7 : 17",
+      "8 : 17"
+    ],
+    "options_hi": [
+      "3 : 5",
+      "5 : 12",
+      "7 : 17",
+      "8 : 17"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Using units in thousands: A = 15×4 + 10×8 = 60 + 80 = 140. B = 25×4 + 30×8 = 100 + 240 = 340. Ratio = 140 : 340 = 7 : 17.",
+    "explanation_hi": "हजार रुपये में निवेश×समय: A = 15×4 + 10×8 = 140; B = 25×4 + 30×8 = 340। अनुपात = 140 : 340 = 7 : 17।",
+    "shortcut_en": "Cancel 000s directly: (60+80) : (100+240) = 140:340 = 7:17.",
+    "shortcut_hi": "शून्य हटाकर: 140 : 340 = 7 : 17।",
+    "formula_text": "Profit Ratio = (Capital_A × Time_A) : (Capital_B × Time_B)",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Ratio & Proportion",
+    "topic_name": "Mixture Replacement Ratio",
+    "difficulty": "hard",
+    "question_en": "Two vessels contain milk and water in the ratios 3 : 2 and 7 : 3 respectively. In what ratio should the contents of the two vessels be mixed to get a final mixture with milk and water in the ratio 2 : 1?",
+    "question_hi": "दो बर्तनों में दूध और पानी का अनुपात क्रमशः 3 : 2 और 7 : 3 है। दोनों बर्तनों के मिश्रणों को किस अनुपात में मिलाया जाए कि अंतिम मिश्रण में दूध और पानी 2 : 1 के अनुपात में हो जाए?",
+    "options_en": [
+      "1 : 2",
+      "2 : 1",
+      "3 : 2",
+      "1 : 3"
+    ],
+    "options_hi": [
+      "1 : 2",
+      "2 : 1",
+      "3 : 2",
+      "1 : 3"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Milk fraction in Vessel 1 = 3/5 = 18/30, Vessel 2 = 7/10 = 21/30, Mean = 2/3 = 20/30. By alligation: (21 - 20) : (20 - 18) = 1 : 2.",
+    "explanation_hi": "पहले बर्तन में दूध = 3/5 = 18/30, दूसरे में = 7/10 = 21/30, औसत = 2/3 = 20/30। मिश्रण नियम से अनुपात = (21 - 20) : (20 - 18) = 1 : 2।",
+    "shortcut_en": "LCM 30 of denominators (5,10,3): 18 & 21 -> mean 20 => (21-20):(20-18) = 1:2.",
+    "shortcut_hi": "हरों का ल.स. 30 लें: 18 व 21 से औसत 20 => (21-20):(20-18) = 1:2।",
+    "formula_text": "Alligation Ratio = (High - Mean) : (Mean - Low)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Ratio & Proportion",
+    "topic_name": "Componendo-Dividendo / Variation",
+    "difficulty": "hard",
+    "question_en": "If (4x + 5y) : (4x - 5y) = 19 : 9, then find the ratio x : y.",
+    "question_hi": "यदि (4x + 5y) : (4x - 5y) = 19 : 9 है, तो x : y का मान ज्ञात कीजिए।",
+    "options_en": [
+      "14 : 5",
+      "5 : 2",
+      "7 : 2",
+      "7 : 4"
+    ],
+    "options_hi": [
+      "14 : 5",
+      "5 : 2",
+      "7 : 2",
+      "7 : 4"
+    ],
+    "correct_option": 2,
+    "explanation_en": "By Componendo and Dividendo: (4x)/(5y) = (19 + 9)/(19 - 9) = 28/10 = 14/5. Therefore x/y = (14/5) × (5/4) = 7/2 = 7 : 2.",
+    "explanation_hi": "योगांतरानुपात (Componendo-Dividendo) से: 4x/5y = (19+9)/(19-9) = 28/10 = 14/5। अतः x/y = (14/5) × (5/4) = 7 : 2।",
+    "shortcut_en": "4x/5y = (19+9)/(19-9) = 28/10 => x/y = (28×5)/(10×4) = 7/2.",
+    "shortcut_hi": "4x/5y = 28/10 => x/y = (28×5)/(10×4) = 7/2।",
+    "formula_text": "If (a+b)/(a-b) = p/q then a/b = (p+q)/(p-q)",
+    "est_time_sec": 65,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Time & Work",
+    "topic_name": "Three Workers Combined",
+    "difficulty": "easy",
+    "question_en": "P, Q, and R can finish a task separately in 10 days, 12 days, and 15 days respectively. In how many days will they finish it together?",
+    "question_hi": "P, Q और R अलग-अलग एक कार्य को क्रमशः 10, 12 और 15 दिनों में पूरा कर सकते हैं। वे एक साथ मिलकर कार्य को कितने दिनों में पूरा करेंगे?",
+    "options_en": [
+      "5 days",
+      "3 days",
+      "4 days",
+      "6 days"
+    ],
+    "options_hi": [
+      "5 दिन",
+      "3 दिन",
+      "4 दिन",
+      "6 दिन"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Total work = LCM(10, 12, 15) = 60 units. Daily efficiencies: P=6, Q=5, R=4 -> Combined = 15 units/day. Days = 60/15 = 4 days.",
+    "explanation_hi": "कुल कार्य = ल.स.(10, 12, 15) = 60 इकाई। क्षमताएँ: P=6, Q=5, R=4 (कुल 15/दिन)। अभीष्ट समय = 60/15 = 4 दिन।",
+    "shortcut_en": "LCM = 60; 60 / (6 + 5 + 4) = 60 / 15 = 4 days.",
+    "shortcut_hi": "ल.स. 60; 60 / (6 + 5 + 4) = 4 दिन।",
+    "formula_text": "Time = Total Work (LCM) / Sum of Efficiencies",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Time & Work",
+    "topic_name": "Finding Individual Time",
+    "difficulty": "easy",
+    "question_en": "A and B together can paint a wall in 6 days. If A alone can paint it in 10 days, in how many days can B alone paint it?",
+    "question_hi": "A और B मिलकर एक दीवार को 6 दिनों में रंग सकते हैं। यदि A अकेले उसे 10 दिनों में रंग सकता है, तो B अकेले उसे कितने दिनों में रंगेगा?",
+    "options_en": [
+      "15 days",
+      "12 days",
+      "16 days",
+      "18 days"
+    ],
+    "options_hi": [
+      "15 दिन",
+      "12 दिन",
+      "16 दिन",
+      "18 दिन"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Total work = LCM(6, 10) = 30 units. (A+B) = 5 units/day, A = 3 units/day -> B = 2 units/day. Time for B = 30/2 = 15 days.",
+    "explanation_hi": "कुल कार्य = 30 इकाई। (A+B) की क्षमता = 5, A की = 3 -> B की क्षमता = 2 इकाई/दिन। समय = 30/2 = 15 दिन।",
+    "shortcut_en": "B’s time = (x × y) / (y - x) = (6 × 10) / (10 - 6) = 60/4 = 15 days.",
+    "shortcut_hi": "B का समय = (6 × 10) / (10 - 6) = 15 दिन।",
+    "formula_text": "B_days = (AB_days × A_days) / (A_days - AB_days)",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Time & Work",
+    "topic_name": "Men-Days Chain Rule",
+    "difficulty": "easy",
+    "question_en": "If 15 workers can build a boundary wall in 12 days, how many workers are needed to build the same wall in 9 days?",
+    "question_hi": "यदि 15 मजदूर एक चारदीवारी को 12 दिनों में बना सकते हैं, तो उसी दीवार को 9 दिनों में बनाने के लिए कितने मजदूरों की आवश्यकता होगी?",
+    "options_en": [
+      "18",
+      "20",
+      "24",
+      "16"
+    ],
+    "options_hi": [
+      "18",
+      "20",
+      "24",
+      "16"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Using M1 × D1 = M2 × D2 -> 15 × 12 = M2 × 9 -> M2 = 180 / 9 = 20 workers.",
+    "explanation_hi": "M1 × D1 = M2 × D2 से: 15 × 12 = M2 × 9 -> M2 = 180 / 9 = 20 मजदूर।",
+    "shortcut_en": "M2 = (15 × 12) / 9 = 20.",
+    "shortcut_hi": "M2 = (15 × 12) / 9 = 20।",
+    "formula_text": "M1 × D1 = M2 × D2",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Time & Work",
+    "topic_name": "Worker Leaving Mid-Way",
+    "difficulty": "moderate",
+    "question_en": "A can finish a job in 16 days and B in 24 days. They start together, but A leaves after 4 days. In how many more days will B complete the remaining work?",
+    "question_hi": "A एक कार्य को 16 दिनों में और B 24 दिनों में पूरा कर सकता है। वे साथ काम शुरू करते हैं, लेकिन 4 दिन बाद A काम छोड़ देता है। शेष कार्य B अकेले कितने और दिनों में पूरा करेगा?",
+    "options_en": [
+      "12 days",
+      "10 days",
+      "16 days",
+      "14 days"
+    ],
+    "options_hi": [
+      "12 दिन",
+      "10 दिन",
+      "16 दिन",
+      "14 दिन"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Total work = LCM(16, 24) = 48 units. A=3, B=2 units/day. In 4 days they do 4 × 5 = 20 units. Remaining = 28 units. B takes 28/2 = 14 more days.",
+    "explanation_hi": "कुल कार्य = 48 इकाई। क्षमता: A=3, B=2। 4 दिन में कार्य = 4×5 = 20। शेष = 28 इकाई। B को लगा शेष समय = 28/2 = 14 दिन।",
+    "shortcut_en": "48 - 4×(3+2) = 28 -> 28/2 = 14 days.",
+    "shortcut_hi": "48 - 20 = 28 इकाई -> B द्वारा समय = 28/2 = 14 दिन।",
+    "formula_text": "Remaining Time = (Total Work - Work Done) / Remaining Efficiency",
+    "est_time_sec": 50,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Time & Work",
+    "topic_name": "Efficiency Percentage",
+    "difficulty": "moderate",
+    "question_en": "Amit is 50% more efficient than Sumit. If Sumit alone completes a task in 30 days, in how many days can both working together complete the task?",
+    "question_hi": "अमित, सुमित से 50% अधिक कुशल है। यदि सुमित अकेले एक कार्य को 30 दिनों में पूरा करता है, तो दोनों मिलकर उस कार्य को कितने दिनों में पूरा करेंगे?",
+    "options_en": [
+      "15 days",
+      "10 days",
+      "12 days",
+      "18 days"
+    ],
+    "options_hi": [
+      "15 दिन",
+      "10 दिन",
+      "12 दिन",
+      "18 दिन"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Efficiency ratio Amit : Sumit = 3 : 2. Total work = 30 × 2 = 60 units. Together efficiency = 5 -> Days = 60 / 5 = 12 days.",
+    "explanation_hi": "क्षमता अनुपात अमित : सुमित = 3 : 2। कुल कार्य = 30 × 2 = 60 इकाई। संयुक्त क्षमता = 5 -> समय = 60 / 5 = 12 दिन।",
+    "shortcut_en": "Sumit=2, Amit=3 -> Work=60 -> 60/(2+3) = 12 days.",
+    "shortcut_hi": "क्षमता 2 व 3 -> कार्य 60 -> 60/5 = 12 दिन।",
+    "formula_text": "Work = Efficiency × Time",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Time & Work",
+    "topic_name": "Wages Distribution by Work",
+    "difficulty": "moderate",
+    "question_en": "X can complete a job in 12 days and Y in 18 days. They undertake it together for ₹3,000, and with Z’s help they finish it in 4 days. Find Z’s share of the wages.",
+    "question_hi": "X एक कार्य को 12 दिनों में और Y 18 दिनों में कर सकता है। वे ₹3,000 में कार्य का ठेका लेते हैं और Z की सहायता से इसे 4 दिनों में पूरा करते हैं। Z का हिस्सा ज्ञात कीजिए।",
+    "options_en": [
+      "₹900",
+      "₹1,200",
+      "₹600",
+      "₹1,500"
+    ],
+    "options_hi": [
+      "₹900",
+      "₹1,200",
+      "₹600",
+      "₹1,500"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Total work = LCM(12, 18, 4) = 36 units. Efficiencies: X=3, Y=2, X+Y+Z = 9 -> Z = 9 - 5 = 4 units/day. Z’s share = (4/9) × 2700 = ₹1,200.",
+    "explanation_hi": "कुल कार्य = 36 इकाई। क्षमताएँ: X=3, Y=2, X+Y+Z=9 -> Z=4। ₹2,700 कुल मजदूरी में Z का हिस्सा = (4/9) × 2700 = ₹1,200।",
+    "shortcut_en": "Z’s share fraction = 4 / 9 of ₹2,700 = ₹1,200.",
+    "shortcut_hi": "Z का भाग = 4/9 × 2700 = ₹1,200।",
+    "formula_text": "Wage Share ∝ Work Done (= Efficiency when time is equal)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Time & Work",
+    "topic_name": "Pipes & Cisterns",
+    "difficulty": "moderate",
+    "question_en": "Pipe A can fill a tank in 12 hours and Pipe B can fill it in 15 hours, while an outlet Pipe C can empty the full tank in 20 hours. If all three are opened together, in how many hours will the tank be full?",
+    "question_hi": "पाइप A एक टंकी को 12 घंटे में तथा पाइप B 15 घंटे में भर सकता है, जबकि निकासी पाइप C भरी टंकी को 20 घंटे में खाली कर सकता है। यदि तीनों को एक साथ खोला जाए, तो टंकी कितने घंटे में भर जाएगी?",
+    "options_en": [
+      "12 hours",
+      "8 hours",
+      "15 hours",
+      "10 hours"
+    ],
+    "options_hi": [
+      "12 घंटे",
+      "8 घंटे",
+      "15 घंटे",
+      "10 घंटे"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Capacity = LCM(12, 15, 20) = 60 units. Net fill rate = +5 + 4 - 3 = 6 units/hr. Time = 60 / 6 = 10 hours.",
+    "explanation_hi": "टंकी की क्षमता = 60 इकाई। शुद्ध दर = 5 + 4 - 3 = 6 इकाई/घंटा। समय = 60 / 6 = 10 घंटे।",
+    "shortcut_en": "60 / (5 + 4 - 3) = 60 / 6 = 10 hrs.",
+    "shortcut_hi": "60 / (5 + 4 - 3) = 10 घंटे।",
+    "formula_text": "Net Rate = Inlet Rates Sum - Outlet Rate",
+    "est_time_sec": 50,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Time & Work",
+    "topic_name": "M-D-H-W Formula",
+    "difficulty": "moderate",
+    "question_en": "If 20 men working 6 hours a day can dig 120 metres of trench in 8 days, how many days will 16 men working 8 hours a day take to dig 160 metres?",
+    "question_hi": "यदि 20 व्यक्ति प्रतिदिन 6 घंटे काम करके 8 दिनों में 120 मीटर खाई खोद सकते हैं, तो 16 व्यक्ति प्रतिदिन 8 घंटे काम करके 160 मीटर खाई कितने दिनों में खोदेंगे?",
+    "options_en": [
+      "10 days",
+      "12 days",
+      "8 days",
+      "9 days"
+    ],
+    "options_hi": [
+      "10 दिन",
+      "12 दिन",
+      "8 दिन",
+      "9 दिन"
+    ],
+    "correct_option": 0,
+    "explanation_en": "(M1×H1×D1)/W1 = (M2×H2×D2)/W2 -> (20×6×8)/120 = (16×8×D2)/160 -> 8 = 0.8 × D2 -> D2 = 10 days.",
+    "explanation_hi": "(20×6×8)/120 = (16×8×D2)/160 -> 8 = 0.8 × D2 -> D2 = 10 दिन।",
+    "shortcut_en": "D2 = (20 × 6 × 8 × 160) / (120 × 16 × 8) = 10 days.",
+    "shortcut_hi": "D2 = (20 × 6 × 8 × 160) / (120 × 16 × 8) = 10 दिन।",
+    "formula_text": "(M1 × D1 × H1) / W1 = (M2 × D2 × H2) / W2",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Time & Work",
+    "topic_name": "Alternate Days Work",
+    "difficulty": "hard",
+    "question_en": "A can do a piece of work in 12 days and B can do it in 18 days. If they work on alternate days starting with A, in how many days will the work be finished?",
+    "question_hi": "A किसी कार्य को 12 दिनों में और B उसे 18 दिनों में कर सकता है। यदि वे A से शुरू करते हुए एक-एक दिन छोड़कर (Alternate Days) काम करें, तो कार्य कितने दिनों में समाप्त होगा?",
+    "options_en": [
+      "14½ days",
+      "14⅓ days",
+      "15 days",
+      "13⅔ days"
+    ],
+    "options_hi": [
+      "14½ दिन",
+      "14⅓ दिन",
+      "15 दिन",
+      "13⅔ दिन"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Work = LCM(12, 18) = 36 units. A=3, B=2. In 2 days = 5 units. In 7 cycles (14 days) = 35 units. On Day 15, A completes remaining 1 unit in 1/3 day. Total = 14⅓ days.",
+    "explanation_hi": "कुल कार्य = 36 इकाई। 2 दिन = 5 इकाई। 14 दिन (7 चक्र) = 35 इकाई। 15वें दिन A शेष 1 इकाई 1/3 दिन में करेगा। कुल = 14⅓ दिन।",
+    "shortcut_en": "2 days=5 -> 14 days=35 -> +1/3 by A = 14⅓ days.",
+    "shortcut_hi": "2 दिन=5 -> 14 दिन=35 -> +1/3 (A) = 14⅓ दिन।",
+    "formula_text": "Cycle Work = Sum over 1 alternate cycle; finish remainder sequentially",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Time & Work",
+    "topic_name": "Men-Women Equivalence",
+    "difficulty": "hard",
+    "question_en": "4 men and 6 women can finish a project in 8 days, while 3 men and 7 women can finish it in 10 days. In how many days will 10 women finish the same project?",
+    "question_hi": "4 पुरुष और 6 महिलाएँ एक कार्य को 8 दिनों में पूरा कर सकते हैं, जबकि 3 पुरुष और 7 महिलाएँ इसे 10 दिनों में पूरा कर सकते हैं। 10 महिलाएँ उसी कार्य को कितने दिनों में पूरा करेंगी?",
+    "options_en": [
+      "35 days",
+      "45 days",
+      "50 days",
+      "40 days"
+    ],
+    "options_hi": [
+      "35 दिन",
+      "45 दिन",
+      "50 दिन",
+      "40 दिन"
+    ],
+    "correct_option": 3,
+    "explanation_en": "8(4M + 6W) = 10(3M + 7W) -> 32M + 48W = 30M + 70W -> 2M = 22W -> 1M = 11W. Total work = 8(44W + 6W) = 400 woman-days. For 10 women: 400 / 10 = 40 days.",
+    "explanation_hi": "8(4M + 6W) = 10(3M + 7W) -> 2M = 22W -> M = 11W। कुल कार्य = 8(44W + 6W) = 400 महिला-दिन। 10 महिलाओं का समय = 400/10 = 40 दिन।",
+    "shortcut_en": "(32-30)M = (70-48)W -> M=11W -> Work=400W -> 400/10 = 40 days.",
+    "shortcut_hi": "2M = 22W -> M = 11W -> कुल कार्य 400W -> 400/10 = 40 दिन।",
+    "formula_text": "Equate Man-Woman Days to find efficiency ratio, then Total Work / Target Efficiency",
+    "est_time_sec": 85,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Simple & Compound Interest",
+    "topic_name": "Basic Simple Interest",
+    "difficulty": "easy",
+    "question_en": "Find the simple interest on ₹6,500 at 6% per annum for 4 years.",
+    "question_hi": "₹6,500 पर 6% वार्षिक दर से 4 वर्षों का साधारण ब्याज ज्ञात कीजिए।",
+    "options_en": [
+      "₹1,560",
+      "₹1,460",
+      "₹1,620",
+      "₹1,500"
+    ],
+    "options_hi": [
+      "₹1,560",
+      "₹1,460",
+      "₹1,620",
+      "₹1,500"
+    ],
+    "correct_option": 0,
+    "explanation_en": "SI = (P × R × T)/100 = (6500 × 6 × 4)/100 = 65 × 24 = ₹1,560.",
+    "explanation_hi": "साधारण ब्याज = (6500 × 6 × 4)/100 = 65 × 24 = ₹1,560।",
+    "shortcut_en": "24% of 6,500 = 65 × 24 = ₹1,560.",
+    "shortcut_hi": "6,500 का 24% = ₹1,560।",
+    "formula_text": "SI = (P × R × T) / 100",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Simple & Compound Interest",
+    "topic_name": "Finding Rate in SI",
+    "difficulty": "easy",
+    "question_en": "At what annual rate of simple interest will ₹4,000 amount to ₹5,200 in 5 years?",
+    "question_hi": "किस वार्षिक साधारण ब्याज दर पर ₹4,000 की राशि 5 वर्षों में ₹5,200 हो जाएगी?",
+    "options_en": [
+      "5%",
+      "6%",
+      "8%",
+      "7.5%"
+    ],
+    "options_hi": [
+      "5%",
+      "6%",
+      "8%",
+      "7.5%"
+    ],
+    "correct_option": 1,
+    "explanation_en": "SI = 5200 - 4000 = ₹1,200. Rate = (1200 × 100) / (4000 × 5) = 120000 / 20000 = 6%.",
+    "explanation_hi": "ब्याज = 5200 - 4000 = ₹1,200। दर = (1200 × 100) / (4000 × 5) = 6%।",
+    "shortcut_en": "Total SI % = 1200/4000 = 30% over 5 years -> 30/5 = 6% p.a.",
+    "shortcut_hi": "कुल ब्याज = 30% (5 वर्षों में) -> वार्षिक दर = 30/5 = 6%।",
+    "formula_text": "R = (SI × 100) / (P × T)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Simple & Compound Interest",
+    "topic_name": "Basic Compound Interest",
+    "difficulty": "easy",
+    "question_en": "Find the compound interest on ₹12,500 at 8% per annum for 2 years, compounded annually.",
+    "question_hi": "₹12,500 पर 8% वार्षिक चक्रवृद्धि ब्याज दर से 2 वर्षों का चक्रवृद्धि ब्याज ज्ञात कीजिए।",
+    "options_en": [
+      "₹2,000",
+      "₹2,160",
+      "₹2,080",
+      "₹1,980"
+    ],
+    "options_hi": [
+      "₹2,000",
+      "₹2,160",
+      "₹2,080",
+      "₹1,980"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Effective CI% for 2 yrs at 8% = 8 + 8 + (8×8)/100 = 16.64%. CI = 12,500 × 16.64% = ₹2,080.",
+    "explanation_hi": "8% से 2 वर्ष की प्रभावी दर = 16.64%। चक्रवृद्धि ब्याज = 12,500 × 16.64/100 = ₹2,080।",
+    "shortcut_en": "Year 1 = 1000, Year 2 = 1000 + 80 = 1080 -> Total = ₹2,080.",
+    "shortcut_hi": "प्रथम वर्ष = 1000, द्वितीय वर्ष = 1000 + 80 = ₹2,080।",
+    "formula_text": "CI = P × [(1 + R/100)^T - 1]",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Simple & Compound Interest",
+    "topic_name": "SI-CI Difference (2 Years)",
+    "difficulty": "moderate",
+    "question_en": "The difference between compound interest and simple interest on a certain sum for 2 years at 10% per annum is ₹150. Find the principal sum.",
+    "question_hi": "एक निश्चित राशि पर 10% वार्षिक दर से 2 वर्षों के चक्रवृद्धि ब्याज और साधारण ब्याज के बीच अंतर ₹150 है। मूलधन ज्ञात कीजिए।",
+    "options_en": [
+      "₹12,000",
+      "₹18,000",
+      "₹10,000",
+      "₹15,000"
+    ],
+    "options_hi": [
+      "₹12,000",
+      "₹18,000",
+      "₹10,000",
+      "₹15,000"
+    ],
+    "correct_option": 3,
+    "explanation_en": "For 2 years, CI - SI = P × (R/100)². So 150 = P × (10/100)² = P/100 -> P = ₹15,000.",
+    "explanation_hi": "2 वर्षों के लिए CI - SI = P × (R/100)²। अतः 150 = P × 1/100 -> P = ₹15,000।",
+    "shortcut_en": "(10%)² = 1% = ₹150 -> 100% = ₹15,000.",
+    "shortcut_hi": "1% = ₹150 -> मूलधन (100%) = ₹15,000।",
+    "formula_text": "CI - SI (2 yrs) = P × (R / 100)²",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Simple & Compound Interest",
+    "topic_name": "SI Sum Multiples Time",
+    "difficulty": "moderate",
+    "question_en": "A sum of money doubles itself in 6 years at simple interest. In how many years will it become 5 times itself at the same rate?",
+    "question_hi": "कोई धनराशि साधारण ब्याज पर 6 वर्षों में दोगुनी हो जाती है। उसी दर से यह कितने वर्षों में स्वयं की 5 गुनी हो जाएगी?",
+    "options_en": [
+      "30 years",
+      "24 years",
+      "18 years",
+      "20 years"
+    ],
+    "options_hi": [
+      "30 वर्ष",
+      "24 वर्ष",
+      "18 वर्ष",
+      "20 वर्ष"
+    ],
+    "correct_option": 1,
+    "explanation_en": "To double, interest earned = 1P in 6 years. To become 5 times, interest needed = 4P -> Time = 4 × 6 = 24 years.",
+    "explanation_hi": "दोगुना होने में 1P ब्याज 6 वर्ष में बनता है। 5 गुना होने के लिए 4P ब्याज चाहिए -> समय = 4 × 6 = 24 वर्ष।",
+    "shortcut_en": "T2 = [(n2 - 1) / (n1 - 1)] × T1 = (4 / 1) × 6 = 24 years.",
+    "shortcut_hi": "समय = (4 / 1) × 6 = 24 वर्ष।",
+    "formula_text": "T2 = [(n2 - 1) / (n1 - 1)] × T1 (Simple Interest)",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Simple & Compound Interest",
+    "topic_name": "CI Sum Multiples",
+    "difficulty": "moderate",
+    "question_en": "At compound interest, a sum becomes 3 times itself in 4 years. In how many years will it become 27 times itself at the same rate?",
+    "question_hi": "चक्रवृद्धि ब्याज पर कोई धनराशि 4 वर्षों में स्वयं की 3 गुनी हो जाती है। उसी दर से यह कितने वर्षों में 27 गुनी हो जाएगी?",
+    "options_en": [
+      "12 years",
+      "16 years",
+      "9 years",
+      "36 years"
+    ],
+    "options_hi": [
+      "12 वर्ष",
+      "16 वर्ष",
+      "9 वर्ष",
+      "36 वर्ष"
+    ],
+    "correct_option": 0,
+    "explanation_en": "In CI, times multiply over equal periods: 3^1 in 4 yrs -> 3^3 (= 27 times) in 3 × 4 = 12 years.",
+    "explanation_hi": "चक्रवृद्धि ब्याज में गुणज घात में बढ़ते हैं: 4 वर्ष में 3^1 गुना -> 27 (= 3^3) गुना होने में 4 × 3 = 12 वर्ष लगेंगे।",
+    "shortcut_en": "27 = 3³ -> Multiply power 3 × 4 years = 12 years.",
+    "shortcut_hi": "27 = 3³ -> घात 3 × 4 वर्ष = 12 वर्ष।",
+    "formula_text": "If sum becomes k times in T yrs, it becomes k^n times in nT yrs",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Simple & Compound Interest",
+    "topic_name": "Half-Yearly Compounding",
+    "difficulty": "moderate",
+    "question_en": "What will be the compound interest on ₹10,000 at 20% per annum for 1 year if the interest is compounded half-yearly?",
+    "question_hi": "₹10,000 पर 20% वार्षिक दर से 1 वर्ष का चक्रवृद्धि ब्याज क्या होगा, यदि ब्याज अर्धवार्षिक रूप से संयोजित किया जाए?",
+    "options_en": [
+      "₹2,000",
+      "₹2,200",
+      "₹2,050",
+      "₹2,100"
+    ],
+    "options_hi": [
+      "₹2,000",
+      "₹2,200",
+      "₹2,050",
+      "₹2,100"
+    ],
+    "correct_option": 3,
+    "explanation_en": "For half-yearly compounding: Rate = 20%/2 = 10% per half-year, n = 2 periods. Effective CI% = 10+10+(100/100) = 21%. CI = 21% of 10,000 = ₹2,100.",
+    "explanation_hi": "अर्धवार्षिक संयोजन में दर = 10% तथा समय = 2 छमाही। प्रभावी दर = 21%। ब्याज = ₹2,100।",
+    "shortcut_en": "10% for 2 cycles = 21% of 10,000 = ₹2,100.",
+    "shortcut_hi": "10% के 2 चक्र = 21% -> ₹2,100।",
+    "formula_text": "Half-Yearly: R_eff = R/2, Periods n = 2T",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Simple & Compound Interest",
+    "topic_name": "Ratio of Compound Amounts",
+    "difficulty": "moderate",
+    "question_en": "A sum at compound interest amounts to ₹4,840 in 2 years and ₹5,324 in 3 years. Find the annual rate of interest.",
+    "question_hi": "चक्रवृद्धि ब्याज पर कोई राशि 2 वर्षों में ₹4,840 और 3 वर्षों में ₹5,324 हो जाती है। ब्याज की वार्षिक दर ज्ञात कीजिए।",
+    "options_en": [
+      "8%",
+      "12%",
+      "10%",
+      "11%"
+    ],
+    "options_hi": [
+      "8%",
+      "12%",
+      "10%",
+      "11%"
+    ],
+    "correct_option": 2,
+    "explanation_en": "1-year growth from year 2 to year 3 = 5324 - 4840 = ₹484. Rate = (484 / 4840) × 100 = 10%.",
+    "explanation_hi": "तीसरे वर्ष में ब्याज वृद्धि = 5324 - 4840 = ₹484। वार्षिक दर = (484 / 4840) × 100 = 10%।",
+    "shortcut_en": "484 / 4840 = 1/10 = 10%.",
+    "shortcut_hi": "484 / 4840 = 10%।",
+    "formula_text": "Rate = [(A_{n+1} - A_n) / A_n] × 100",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Simple & Compound Interest",
+    "topic_name": "SI-CI Difference (3 Years)",
+    "difficulty": "hard",
+    "question_en": "The difference between compound interest and simple interest on a sum for 3 years at 10% per annum is ₹93. Find the principal sum.",
+    "question_hi": "किसी धनराशि पर 10% वार्षिक दर से 3 वर्षों के चक्रवृद्धि ब्याज और साधारण ब्याज का अंतर ₹93 है। मूलधन ज्ञात कीजिए।",
+    "options_en": [
+      "₹3,000",
+      "₹2,500",
+      "₹3,500",
+      "₹4,000"
+    ],
+    "options_hi": [
+      "₹3,000",
+      "₹2,500",
+      "₹3,500",
+      "₹4,000"
+    ],
+    "correct_option": 0,
+    "explanation_en": "For 3 years, CI% at 10% = 33.1%, SI% = 30%. Difference = 3.1% = ₹93 -> 1% = ₹30 -> Principal (100%) = ₹3,000.",
+    "explanation_hi": "10% से 3 वर्षों का CI = 33.1% और SI = 30%। अंतर = 3.1% = ₹93 -> 1% = 30 -> मूलधन = ₹3,000।",
+    "shortcut_en": "3.1% = 93 -> P = (93 / 3.1) × 100 = ₹3,000.",
+    "shortcut_hi": "3.1% = 93 -> P = ₹3,000।",
+    "formula_text": "CI - SI (3 yrs) = P × (R/100)² × (3 + R/100)",
+    "est_time_sec": 65,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Simple & Compound Interest",
+    "topic_name": "Split Loan Simple Interest",
+    "difficulty": "hard",
+    "question_en": "A person invests ₹12,000 in two parts: part one at 10% p.a. and the rest at 15% p.a. simple interest. If the total annual interest earned from both parts is ₹1,450, find the sum invested at 15%.",
+    "question_hi": "एक व्यक्ति ₹12,000 को दो भागों में निवेश करता है: पहला भाग 10% वार्षिक और शेष 15% वार्षिक साधारण ब्याज पर। यदि दोनों से कुल वार्षिक ब्याज ₹1,450 प्राप्त होता है, तो 15% पर निवेशित राशि ज्ञात कीजिए।",
+    "options_en": [
+      "₹7,000",
+      "₹5,000",
+      "₹6,000",
+      "₹4,500"
+    ],
+    "options_hi": [
+      "₹7,000",
+      "₹5,000",
+      "₹6,000",
+      "₹4,500"
+    ],
+    "correct_option": 1,
+    "explanation_en": "If all ₹12,000 were at 10%, interest = ₹1,200. Extra interest = 1450 - 1200 = ₹250, which comes from the extra 5% on the second part -> 5% of P2 = 250 -> P2 = ₹5,000.",
+    "explanation_hi": "यदि पूरा ₹12,000 10% पर होता, तो ब्याज = ₹1,200। अतिरिक्त ₹250 दूसरे भाग के अतिरिक्त 5% से मिलता है -> 5% = 250 -> दूसरा भाग = ₹5,000।",
+    "shortcut_en": "Extra Interest / Extra Rate = (1450 - 1200) / 5% = 250 × 20 = ₹5,000.",
+    "shortcut_hi": "अतिरिक्त ब्याज / दर अंतर = (1450 - 1200) / 5% = ₹5,000।",
+    "formula_text": "Part 2 = (Total SI - P × R1%) / (R2% - R1%)",
+    "est_time_sec": 70,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  }
+]

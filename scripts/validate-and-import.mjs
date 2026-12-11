@@ -6,6 +6,7 @@ import {
   fetchExamsLookup,
   insertRowsWithColumnFallback,
   normalizeTextKey,
+  updateRowWithColumnFallback,
   upsertQuestionExamMappings,
 } from './supabase-cli.mjs';
 
@@ -18,9 +19,10 @@ Usage:
   node scripts/validate-and-import.mjs <batch-file.json> [options]
 
 Options:
-  --draft      Import valid questions as status="pending_review" instead of "published"
-  --dry-run    Validate JSON, check DB duplicates & exam slugs without inserting rows
-  --help, -h   Show this help message
+  --draft          Import valid questions as status="pending_review" instead of "published"
+  --sync-mappings  Backfill rich fields & question_exam_map for existing questions in batch
+  --dry-run        Validate JSON, check DB duplicates & exam slugs without inserting rows
+  --help, -h       Show this help message
 `);
 }
 
@@ -28,12 +30,15 @@ function parseArgs(argv) {
   const args = argv.slice(2);
   let filePath = '';
   let isDraft = false;
+  let syncMappings = false;
   let dryRun = false;
   let help = false;
 
   for (const arg of args) {
     if (arg === '--draft') {
       isDraft = true;
+    } else if (arg === '--sync-mappings') {
+      syncMappings = true;
     } else if (arg === '--dry-run') {
       dryRun = true;
     } else if (arg === '--help' || arg === '-h') {
@@ -45,7 +50,7 @@ function parseArgs(argv) {
     }
   }
 
-  return { filePath, isDraft, dryRun, help };
+  return { filePath, isDraft, syncMappings, dryRun, help };
 }
 
 function validateOptionsArray(raw, langLabel) {
@@ -112,7 +117,9 @@ function validateQuestion(raw, index, examBySlug) {
   if (!explanationEn) errors.push('explanation_en is required');
   if (!explanationHi) errors.push('explanation_hi is required');
 
-  const subjectName = String(raw.subject_name ?? '').trim();
+  const subjectName = String(
+    raw.subject_name ?? raw.section ?? raw.section_name ?? ''
+  ).trim();
   const chapterName = String(raw.chapter_name ?? '').trim();
   if (!subjectName) errors.push('subject_name is required');
   if (!chapterName) errors.push('chapter_name is required');
@@ -153,7 +160,12 @@ function validateQuestion(raw, index, examBySlug) {
   };
 
   const subtopic = optionalClean(raw.topic_name || raw.subtopic);
-  const estSec = Number(raw.estimated_seconds);
+  const estSec = Number(raw.est_time_sec ?? raw.estimated_seconds);
+  const rawAuth = String(
+    raw.authenticity_type ?? raw.pyq_authenticity ?? ''
+  )
+    .trim()
+    .toLowerCase();
 
   return {
     ok: true,
@@ -181,7 +193,7 @@ function validateQuestion(raw, index, examBySlug) {
       passage_hi: optionalClean(raw.passage_hi),
       shortcut_en: optionalClean(raw.shortcut_en),
       shortcut_hi: optionalClean(raw.shortcut_hi),
-      formula: optionalClean(raw.formula),
+      formula: optionalClean(raw.formula_text ?? raw.formula),
       common_mistake_en: optionalClean(raw.common_mistake_en),
       common_mistake_hi: optionalClean(raw.common_mistake_hi),
       estimated_seconds:
@@ -196,21 +208,20 @@ function validateQuestion(raw, index, examBySlug) {
       pyq_stage: optionalClean(raw.pyq_stage),
       pyq_shift: optionalClean(raw.pyq_shift),
       pyq_authenticity:
-        raw.pyq_authenticity === 'pyq_pattern' ||
-        raw.pyq_authenticity === 'pattern_practice'
+        rawAuth === 'pyq_pattern' || rawAuth === 'pattern_practice'
           ? 'pattern_practice'
           : 'verified_official',
     },
   };
 }
 
-async function fetchExistingQuestionKeys(db) {
-  const keys = new Set();
+async function fetchExistingQuestionIndex(db) {
+  const idByKey = new Map();
   const pageSize = 1000;
   for (let from = 0; ; from += pageSize) {
     const { data, error } = await db
       .from('questions')
-      .select('question_en')
+      .select('id, question_en')
       .range(from, from + pageSize - 1);
 
     if (error) {
@@ -219,11 +230,11 @@ async function fetchExistingQuestionKeys(db) {
     const rows = data ?? [];
     for (const row of rows) {
       const k = normalizeTextKey(row.question_en);
-      if (k) keys.add(k);
+      if (k && !idByKey.has(k)) idByKey.set(k, row.id);
     }
     if (rows.length < pageSize) break;
   }
-  return keys;
+  return idByKey;
 }
 
 function appendContentProgress(projectRoot, stats) {
@@ -249,7 +260,9 @@ function appendContentProgress(projectRoot, stats) {
 }
 
 async function main() {
-  const { filePath, isDraft, dryRun, help } = parseArgs(process.argv);
+  const { filePath, isDraft, syncMappings, dryRun, help } = parseArgs(
+    process.argv
+  );
   if (help) {
     printUsage();
     process.exit(0);
@@ -287,9 +300,9 @@ async function main() {
   const db = createCliSupabase(projectRoot);
   const targetStatus = isDraft ? 'pending_review' : 'published';
 
-  const [{ bySlug: examBySlug }, existingQuestionKeys] = await Promise.all([
+  const [{ bySlug: examBySlug }, existingIdByKey] = await Promise.all([
     fetchExamsLookup(db),
-    fetchExistingQuestionKeys(db),
+    fetchExistingQuestionIndex(db),
   ]);
 
   const invalidRows = [];
@@ -304,13 +317,22 @@ async function main() {
   }
 
   let duplicatesSkipped = 0;
+  let syncedExisting = 0;
   const toInsert = [];
+  const toSync = [];
+  const seenBatchKeys = new Set();
+
   for (const item of validRows) {
-    if (existingQuestionKeys.has(item.normalizedKey)) {
+    const existingId = existingIdByKey.get(item.normalizedKey);
+    if (existingId || seenBatchKeys.has(item.normalizedKey)) {
       duplicatesSkipped += 1;
+      if (syncMappings && existingId && !seenBatchKeys.has(item.normalizedKey)) {
+        toSync.push({ ...item, existingId });
+      }
+      seenBatchKeys.add(item.normalizedKey);
       continue;
     }
-    existingQuestionKeys.add(item.normalizedKey);
+    seenBatchKeys.add(item.normalizedKey);
     toInsert.push({
       ...item,
       row: {
@@ -369,6 +391,28 @@ async function main() {
     }
   }
 
+  if (!dryRun && syncMappings && toSync.length > 0) {
+    const syncPairs = [];
+    for (const item of toSync) {
+      await updateRowWithColumnFallback(db, 'questions', item.existingId, {
+        ...item.row,
+        status: targetStatus,
+      });
+      syncedExisting += 1;
+      for (let k = 0; k < item.examIds.length; k += 1) {
+        syncPairs.push({
+          question_id: item.existingId,
+          exam_id: item.examIds[k],
+        });
+        const slug = item.examSlugs[k];
+        perSlugCounts.set(slug, (perSlugCounts.get(slug) || 0) + 1);
+      }
+    }
+    const syncRes = await upsertQuestionExamMappings(db, syncPairs);
+    mappedExamLinks += syncRes.mappedPairs;
+    if (syncRes.warning) mappingWarnings.add(syncRes.warning);
+  }
+
   const mappedSlugs = Array.from(perSlugCounts.keys()).sort();
   const relPath = path.relative(projectRoot, resolvedBatchPath).replace(/\\/g, '/');
 
@@ -380,6 +424,9 @@ async function main() {
   console.log(`Invalid            : ${invalidRows.length}`);
   console.log(`Duplicates Skipped : ${duplicatesSkipped}`);
   console.log(`Inserted           : ${insertedCount}`);
+  if (syncedExisting > 0) {
+    console.log(`Synced Existing    : ${syncedExisting}`);
+  }
   console.log(
     `Mapped Exams       : ${mappedSlugs.length} exam(s), ${mappedExamLinks} mapping row(s)`
   );

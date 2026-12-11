@@ -88,7 +88,7 @@ export async function insertRowsWithColumnFallback(
   selectCols = 'id'
 ) {
   let payloadRows = rows.map((r) => ({ ...r }));
-  for (let attempt = 0; attempt < 10; attempt += 1) {
+  for (let attempt = 0; attempt < 30; attempt += 1) {
     const query = db.from(table).insert(payloadRows);
     const res = selectCols ? await query.select(selectCols) : await query;
     if (!res.error) return res;
@@ -107,6 +107,28 @@ export async function insertRowsWithColumnFallback(
   return {
     data: null,
     error: { message: `Insert into "${table}" failed after schema column retries.` },
+  };
+}
+
+/**
+ * Updates a single row while safely stripping unmigrated optional columns if needed.
+ */
+export async function updateRowWithColumnFallback(db, table, id, row) {
+  const payload = { ...row };
+  for (let attempt = 0; attempt < 30; attempt += 1) {
+    if (Object.keys(payload).length === 0) return { error: null };
+    const res = await db.from(table).update(payload).eq('id', id);
+    if (!res.error) return res;
+
+    const badCol = extractMissingColumnName(res.error.message);
+    if (badCol && Object.prototype.hasOwnProperty.call(payload, badCol)) {
+      delete payload[badCol];
+      continue;
+    }
+    return res;
+  }
+  return {
+    error: { message: `Update on "${table}" failed after schema column retries.` },
   };
 }
 
