@@ -156,6 +156,22 @@ export default async function MocksPage({ searchParams }) {
     }),
   }));
 
+  const inProgressSettled = user
+    ? await withTimeout(
+        supabase
+          .from('test_attempts')
+          .select('id, test_id, started_at, mock_tests(id, title)')
+          .eq('user_id', user.id)
+          .eq('status', 'in_progress')
+          .order('started_at', { ascending: false })
+          .limit(1)
+          .maybeSingle(),
+        5000,
+        { data: null }
+      )
+    : { data: null };
+  const serverInProgress = inProgressSettled?.data ?? null;
+
   return (
     <MocksCatalogClient
       categories={categories}
@@ -163,6 +179,7 @@ export default async function MocksPage({ searchParams }) {
       tests={enrichedTests}
       initialQuery={initialQuery}
       queryError={testsError}
+      serverInProgress={serverInProgress}
     />
   );
 }

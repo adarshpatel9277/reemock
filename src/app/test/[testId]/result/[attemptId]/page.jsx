@@ -5,6 +5,7 @@ import ResultSolutionsClient from '@/components/ResultSolutionsClient';
 import { createClient, getCachedUserProfile } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import { getSiteSettings } from '@/lib/siteSettings';
+import { fetchQuestionsForTest } from '@/lib/questionSharing';
 
 export const dynamic = 'force-dynamic';
 
@@ -47,13 +48,7 @@ export default async function TestResultPage({ params }) {
       .eq('test_id', testId)
       .eq('user_id', user.id)
       .maybeSingle(),
-    supabase
-      .from('questions')
-      .select(
-        'id, section_name, question_order, question_en, question_hi, options_en, options_hi, correct_option, explanation_en, explanation_hi, image_url, video_solution_url'
-      )
-      .eq('test_id', testId)
-      .order('question_order', { ascending: true }),
+    fetchQuestionsForTest(readDb, testId, '*'),
     supabase
       .from('attempt_answers')
       .select(
@@ -83,17 +78,7 @@ export default async function TestResultPage({ params }) {
     notFound();
   }
 
-  let questions = questionsRes.data ?? [];
-  if (questionsRes.error && fallback) {
-    const retryQuestions = await fallback
-      .from('questions')
-      .select(
-        'id, section_name, question_order, question_en, question_hi, options_en, options_hi, correct_option, explanation_en, explanation_hi, image_url, video_solution_url'
-      )
-      .eq('test_id', testId)
-      .order('question_order', { ascending: true });
-    questions = retryQuestions.data ?? [];
-  }
+  const questions = Array.isArray(questionsRes) ? questionsRes : [];
 
   let topperStats = Array.isArray(topperRes.data)
     ? topperRes.data[0] ?? null

@@ -2,7 +2,7 @@
 
 import { useEffect } from 'react';
 import Link from 'next/link';
-import { ArrowLeft, FileText, ShieldCheck } from 'lucide-react';
+import { ArrowLeft, ArrowRight, FileText, ShieldCheck } from 'lucide-react';
 import { useSiteSettings } from '@/components/SiteSettingsContext';
 
 const TYPE_LABELS = {
@@ -45,6 +45,19 @@ export default function ProtectedPdfViewer({
   const watermarkText = `${userDisplayName} • ${userEmail} • ${siteName}`;
   const pdfSrc = `${material.pdf_url}#toolbar=0&navpanes=0`;
 
+  const practiceParams = new URLSearchParams();
+  if (material.exam_id) practiceParams.set('exam', material.exam_id);
+  if (material.chapter_name) {
+    practiceParams.set('chapter', material.chapter_name);
+  } else if (material.subject) {
+    practiceParams.set('section', material.subject);
+  }
+  const practiceQuery = practiceParams.toString();
+  const practiceHref = practiceQuery ? `/practice?${practiceQuery}` : '/practice';
+  const practiceLabel = material.chapter_name
+    ? 'Practice Questions from this Chapter'
+    : 'Practice Topic Questions';
+
   return (
     <div className="no-print space-y-4 select-none">
       <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-slate-200 bg-white p-4 shadow-xs">
@@ -64,18 +77,34 @@ export default function ProtectedPdfViewer({
               TYPE_LABELS[material.material_type] || 'PYQ PDF',
               material.exams?.name,
               material.year,
+              material.stage,
               material.subject,
               material.chapter_name,
+              (material.authenticity || 'verified_official') ===
+              'pyq_pattern'
+                ? 'PYQ-Pattern Practice'
+                : 'Verified Official PYQ',
             ]
               .filter(Boolean)
               .join(' • ')}
           </p>
         </div>
 
-        <span className="inline-flex items-center gap-1.5 rounded-xl border border-orange-200 bg-orange-50 px-3 py-1.5 text-xs font-semibold text-[#FF6B00]">
-          <ShieldCheck className="h-4 w-4" />
-          <span>Protected Watermarked Viewer</span>
-        </span>
+        <div className="flex flex-wrap items-center gap-2">
+          {(material.chapter_name || material.subject || material.exam_id) && (
+            <Link
+              href={practiceHref}
+              className="inline-flex items-center gap-1.5 rounded-xl bg-[#FF6B00] px-3.5 py-2 text-xs font-bold text-white shadow-xs hover:bg-[#EA580C]"
+            >
+              <span>{practiceLabel}</span>
+              <ArrowRight className="h-3.5 w-3.5" />
+            </Link>
+          )}
+          <span className="inline-flex items-center gap-1.5 rounded-xl border border-orange-200 bg-orange-50 px-3 py-1.5 text-xs font-semibold text-[#FF6B00]">
+            <ShieldCheck className="h-4 w-4" />
+            <span>Protected Watermarked Viewer</span>
+          </span>
+        </div>
       </div>
 
       {/* PDF Iframe with Diagonal Watermark Overlay */}

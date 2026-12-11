@@ -1,6 +1,8 @@
 import { NextResponse } from 'next/server';
+import crypto from 'crypto';
 import { createClient, getCachedUser } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
+import { buildQuestionExamLookup } from '@/lib/questionSharing';
 import { getActiveEnrollments } from '@/lib/access';
 
 function shuffleArray(items) {
@@ -20,6 +22,8 @@ export async function POST(request) {
     const examId = body?.examId || 'all';
     const section = body?.section || 'all';
     const chapter = body?.chapter || 'all';
+    const difficulty = body?.difficulty || 'all';
+    const poolMode = body?.pool || 'all'; // all | wrong | unattempted | bookmarked
     const requestedCount = Math.min(50, Math.max(1, Number(body?.count) || 10));
 
     const [supabase, user] = await Promise.all([
@@ -27,73 +31,167 @@ export async function POST(request) {
       getCachedUser(),
     ]);
 
+    if (user) {
+      const { data: prof } = await supabase
+        .from('profiles')
+        .select('is_suspended')
+        .eq('id', user.id)
+        .maybeSingle();
+      if (prof?.is_suspended) {
+        return NextResponse.json(
+          {
+            error:
+              'Your account is currently suspended. Contact support for help.',
+          },
+          { status: 403 }
+        );
+      }
+    }
+
     const enrollments = user ? await getActiveEnrollments(supabase, user.id) : [];
     const hasAllAccess = enrollments.some(
       (item) => item.batches?.plan_type === 'all_access_pass'
     );
     const activeBatchIds = new Set(enrollments.map((item) => item.batch_id));
-
     const db = hasServiceRoleKey() ? createAdminClient() : supabase;
 
-    let testsQuery = db
-      .from('mock_tests')
-      .select('id, exam_id, batch_id, is_free, exams(name)')
-      .eq('is_published', true);
+    // Smart pool filters (#21) for authenticated users
+    let includeQuestionIds = null;
+    let excludeAttemptedIds = null;
 
-    if (examId && examId !== 'all') {
-      testsQuery = testsQuery.eq('exam_id', examId);
+    if (poolMode !== 'all') {
+      if (!user) {
+        return NextResponse.json(
+          { error: 'Please sign in to filter by your personal wrong, unattempted, or bookmarked pool.' },
+          { status: 401 }
+        );
+      }
+      if (poolMode === 'bookmarked') {
+        const { data: bm } = await supabase
+          .from('bookmarks')
+          .select('question_id')
+          .eq('user_id', user.id);
+        includeQuestionIds = (bm ?? []).map((r) => r.question_id);
+        if (includeQuestionIds.length === 0) {
+          return NextResponse.json({
+            questions: [],
+            availableCount: 0,
+            returnedCount: 0,
+            message: 'You have no bookmarked questions yet.',
+          });
+        }
+      } else if (poolMode === 'wrong' || poolMode === 'unattempted') {
+        const { data: attempts } = await supabase
+          .from('test_attempts')
+          .select('id')
+          .eq('user_id', user.id)
+          .eq('status', 'submitted')
+          .limit(200);
+        const attIds = (attempts ?? []).map((a) => a.id);
+        const attemptedSet = new Set();
+        const wrongSet = new Set();
+
+        if (attIds.length > 0) {
+          const { data: ansRows } = await db
+            .from('attempt_answers')
+            .select('question_id, selected_option, questions(correct_option)')
+            .in('attempt_id', attIds);
+          (ansRows ?? []).forEach((row) => {
+            if (!row.question_id) return;
+            if (row.selected_option !== null && row.selected_option !== undefined) {
+              attemptedSet.add(row.question_id);
+              if (
+                row.questions &&
+                Number(row.selected_option) !== Number(row.questions.correct_option)
+              ) {
+                wrongSet.add(row.question_id);
+              }
+            }
+          });
+        }
+
+        if (poolMode === 'wrong') {
+          includeQuestionIds = Array.from(wrongSet);
+          if (includeQuestionIds.length === 0) {
+            return NextResponse.json({
+              questions: [],
+              availableCount: 0,
+              returnedCount: 0,
+              message: 'Great work — zero incorrect questions found in your recent attempts!',
+            });
+          }
+        } else {
+          excludeAttemptedIds = attemptedSet;
+        }
+      }
     }
 
-    const { data: candidateTests, error: testsErr } = await testsQuery;
-    if (testsErr) {
-      return NextResponse.json({ error: testsErr.message }, { status: 500 });
+    // Core #17: Combine question_exam_map + accessible mock_tests
+    const [testsRes, lookup] = await Promise.all([
+      db
+        .from('mock_tests')
+        .select('id, exam_id, batch_id, is_free, exams(name)')
+        .eq('is_published', true),
+      buildQuestionExamLookup(db),
+    ]);
+
+    if (testsRes.error) {
+      return NextResponse.json({ error: testsRes.error.message }, { status: 500 });
     }
 
-    const accessibleTests = (candidateTests ?? []).filter((t) => {
+    const accessibleTests = (testsRes.data ?? []).filter((t) => {
       if (t.is_free) return true;
       if (!user) return false;
       if (hasAllAccess) return true;
       return Boolean(t.batch_id && activeBatchIds.has(t.batch_id));
     });
 
-    if (accessibleTests.length === 0) {
-      return NextResponse.json({
-        questions: [],
-        availableCount: 0,
-        returnedCount: 0,
-        message:
-          'No accessible published mock tests matched your selected exam. Try All Exams or unlock batches.',
-      });
-    }
-
-    const testIds = accessibleTests.map((t) => t.id);
+    const accessibleTestIds = new Set(accessibleTests.map((t) => t.id));
     const examNameByTestId = Object.fromEntries(
       accessibleTests.map((t) => [t.id, t.exams?.name || 'Exam'])
     );
 
-    let qQuery = db
-      .from('questions')
-      .select(
-        'id, test_id, section_name, chapter_name, topic_name, question_en, question_hi, options_en, options_hi, correct_option, explanation_en, explanation_hi, image_url, video_solution_url'
-      )
-      .in('test_id', testIds);
+    const mappedExamQIds =
+      examId && examId !== 'all'
+        ? lookup.questionIdsByExam.get(examId) ?? new Set()
+        : null;
 
-    if (section && section !== 'all') {
-      qQuery = qQuery.eq('section_name', section);
-    }
-    if (chapter && chapter !== 'all') {
-      qQuery = qQuery.eq('chapter_name', chapter);
+    let qQuery = db.from('questions').select('*').limit(1500);
+    if (section && section !== 'all') qQuery = qQuery.eq('section_name', section);
+    if (chapter && chapter !== 'all') qQuery = qQuery.eq('chapter_name', chapter);
+    if (difficulty && difficulty !== 'all') qQuery = qQuery.eq('difficulty', difficulty);
+    if (includeQuestionIds) qQuery = qQuery.in('id', includeQuestionIds.slice(0, 500));
+
+    let rowsRes = await qQuery;
+    if (rowsRes.error) {
+      // Retry without optional difficulty filter if column not yet present
+      let retryQ = db.from('questions').select('*').limit(1500);
+      if (section && section !== 'all') retryQ = retryQ.eq('section_name', section);
+      if (chapter && chapter !== 'all') retryQ = retryQ.eq('chapter_name', chapter);
+      if (includeQuestionIds) retryQ = retryQ.in('id', includeQuestionIds.slice(0, 500));
+      rowsRes = await retryQ;
     }
 
-    const { data: rows, error: qErr } = await qQuery;
-    if (qErr) {
-      return NextResponse.json({ error: qErr.message }, { status: 500 });
+    if (rowsRes.error) {
+      return NextResponse.json({ error: rowsRes.error.message }, { status: 500 });
     }
 
-    const pool = (rows ?? []).map((row) => ({
-      ...row,
-      exam_name: examNameByTestId[row.test_id] || 'Exam',
-    }));
+    const pool = (rowsRes.data ?? [])
+      .filter((row) => {
+        if (row.status === 'archived' || row.status === 'draft') return false;
+        // Access gate: free standalone bank Qs (test_id null) OR accessible test
+        if (row.test_id && !accessibleTestIds.has(row.test_id)) return false;
+        // #17 Multi-Exam filter via question_exam_map
+        if (mappedExamQIds && !mappedExamQIds.has(row.id)) return false;
+        if (excludeAttemptedIds && excludeAttemptedIds.has(row.id)) return false;
+        return true;
+      })
+      .map((row) => ({
+        ...row,
+        exam_name:
+          (row.test_id && examNameByTestId[row.test_id]) || 'Multi-Exam Bank',
+      }));
+
     const availableCount = pool.length;
     const selected = shuffleArray(pool).slice(0, requestedCount);
 
@@ -103,7 +201,7 @@ export async function POST(request) {
       returnedCount: selected.length,
       message:
         availableCount === 0
-          ? 'No questions found matching this Exam, Section, and Chapter combination.'
+          ? 'No questions found matching your selected Exam, Subject, Chapter, and Smart Pool.'
           : availableCount < requestedCount
             ? `Found ${availableCount} matching questions (requested ${requestedCount}). Loaded all ${availableCount} for practice.`
             : `Loaded ${selected.length} practice questions.`,
@@ -114,4 +212,8 @@ export async function POST(request) {
       { status: 500 }
     );
   }
+}
+
+export function generateShareCode() {
+  return crypto.randomBytes(4).toString('hex');
 }

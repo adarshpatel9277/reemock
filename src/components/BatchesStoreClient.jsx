@@ -231,7 +231,7 @@ export default function BatchesStoreClient({
     const discount = discountsByBatch[item.id];
     const hasCouponDiscount = Boolean(discount && discount.discountInr > 0);
     const finalPrice = hasCouponDiscount ? discount.finalPriceInr : item.price_inr;
-    const mrpInr = Number(item.mrp_inr || 0);
+    const mrpInr = Number(item.original_price_inr ?? item.mrp_inr ?? 0);
     const strikePrice = hasCouponDiscount
       ? Math.max(mrpInr, Number(item.price_inr || 0))
       : mrpInr > Number(item.price_inr || 0)

@@ -1,10 +1,11 @@
 import Link from 'next/link';
 import { notFound, redirect } from 'next/navigation';
-import { ArrowLeft, Crown, Lock } from 'lucide-react';
+import { ArrowLeft, Ban, Crown, Lock } from 'lucide-react';
 import { createClient, getCachedUserProfile } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import { getActiveEnrollments, hasContentAccess } from '@/lib/access';
 import { getSiteSettings } from '@/lib/siteSettings';
+import { fetchQuestionsForTest } from '@/lib/questionSharing';
 import CbtTestEngine from '@/components/CbtTestEngine';
 import LiveCountdownWait from '@/components/LiveCountdownWait';
 
@@ -24,6 +25,46 @@ export default async function TestPage({ params, searchParams }) {
     redirect(`/login?next=/test/${testId}`);
   }
 
+  if (profile?.is_suspended) {
+    return (
+      <div className="flex min-h-screen items-center justify-center bg-[#F8FAFC] p-4">
+        <div className="w-full max-w-md rounded-2xl border border-rose-200 bg-white p-8 text-center shadow-sm">
+          <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl bg-rose-50 text-rose-600">
+            <Ban className="h-6 w-6" />
+          </div>
+          <h1 className="mt-4 text-xl font-extrabold text-[#0E1324]">
+            Account Temporarily Suspended
+          </h1>
+          <p className="mt-2 text-sm text-slate-600">
+            {profile?.suspended_reason ||
+              'Your account is currently suspended from attempting tests.'}
+          </p>
+          <p className="mt-2 text-xs text-slate-500">
+            Please contact{' '}
+            <span className="font-semibold text-[#0E1324]">
+              {settings.support_email || 'support@reemock.com'}
+            </span>{' '}
+            for review.
+          </p>
+          <div className="mt-6 flex justify-center gap-3">
+            <Link
+              href="/contact"
+              className="rounded-xl bg-[#FF6B00] px-4 py-2 text-xs font-bold text-white hover:bg-[#EA580C]"
+            >
+              Contact Support
+            </Link>
+            <Link
+              href="/dashboard"
+              className="rounded-xl border border-[#E2E8F0] px-4 py-2 text-xs font-bold text-[#0E1324]"
+            >
+              Back to Dashboard
+            </Link>
+          </div>
+        </div>
+      </div>
+    );
+  }
+
   const isReattemptRequested =
     resolvedSearch?.mode === 'reattempt' && Boolean(resolvedSearch?.from);
   const fromAttemptId = isReattemptRequested ? String(resolvedSearch.from) : null;
@@ -39,28 +80,19 @@ export default async function TestPage({ params, searchParams }) {
   const [
     testRes,
     activeEnrollments,
-    questionsRes,
+    rawQuestions,
     bookmarksRes,
     prevAttemptRes,
     prevAnswersRes,
-    keyRes,
     challengeRes,
   ] = await Promise.all([
     supabase
       .from('mock_tests')
-      .select(
-        'id, exam_id, batch_id, title, test_type, duration_minutes, positive_marks, negative_marks, is_free, is_published, is_live, live_starts_at, live_ends_at, is_daily_quiz'
-      )
+      .select('*')
       .eq('id', testId)
       .maybeSingle(),
     getActiveEnrollments(supabase, user.id),
-    supabase
-      .from('questions')
-      .select(
-        'id, test_id, section_name, question_order, question_en, question_hi, options_en, options_hi, image_url'
-      )
-      .eq('test_id', testId)
-      .order('question_order', { ascending: true }),
+    fetchQuestionsForTest(serverRead, testId, '*'),
     supabase.from('bookmarks').select('question_id').eq('user_id', user.id),
     fromAttemptId
       ? supabase
@@ -77,12 +109,6 @@ export default async function TestPage({ params, searchParams }) {
           .select('question_id, selected_option')
           .eq('attempt_id', fromAttemptId)
       : Promise.resolve({ data: [] }),
-    fromAttemptId
-      ? serverRead
-          .from('questions')
-          .select('id, correct_option')
-          .eq('test_id', testId)
-      : Promise.resolve({ data: [] }),
     challengeAttemptId
       ? supabase.rpc('get_challenge_summary', {
           p_attempt_id: challengeAttemptId,
@@ -94,9 +120,7 @@ export default async function TestPage({ params, searchParams }) {
   if (testRes.error && fallback) {
     const retry = await fallback
       .from('mock_tests')
-      .select(
-        'id, exam_id, batch_id, title, test_type, duration_minutes, positive_marks, negative_marks, is_free, is_published, is_live, live_starts_at, live_ends_at, is_daily_quiz'
-      )
+      .select('*')
       .eq('id', testId)
       .maybeSingle();
     test = retry.data ?? null;
@@ -160,41 +184,41 @@ export default async function TestPage({ params, searchParams }) {
     );
   }
 
-  let questions = questionsRes.data ?? [];
-  if (questionsRes.error && fallback) {
-    const retryQ = await fallback
-      .from('questions')
-      .select(
-        'id, test_id, section_name, question_order, question_en, question_hi, options_en, options_hi, image_url'
-      )
-      .eq('test_id', test.id)
-      .order('question_order', { ascending: true });
-    questions = retryQ.data ?? [];
-  }
+  const fullQuestions = Array.isArray(rawQuestions) ? rawQuestions : [];
 
   let isReattempt = false;
-  if (prevAttemptRes.data && questions.length > 0) {
+  let eligibleQuestions = fullQuestions;
+  if (prevAttemptRes.data && fullQuestions.length > 0) {
     isReattempt = true;
     const selectedByQ = new Map();
     (prevAnswersRes.data ?? []).forEach((row) => {
       selectedByQ.set(row.question_id, row.selected_option);
     });
 
-    const correctByQ = new Map();
-    (keyRes.data ?? []).forEach((row) => {
-      correctByQ.set(row.id, row.correct_option);
-    });
-
-    questions = questions.filter((q) => {
+    eligibleQuestions = fullQuestions.filter((q) => {
       const selected = selectedByQ.get(q.id);
-      const correct = correctByQ.get(q.id);
       return (
         selected === null ||
         selected === undefined ||
-        Number(selected) !== Number(correct)
+        Number(selected) !== Number(q.correct_option)
       );
     });
   }
+
+  // Strip answer key and solutions strictly before sending to CBT client
+  const questions = eligibleQuestions.map(
+    ({
+      correct_option: _c,
+      explanation_en: _ee,
+      explanation_hi: _eh,
+      shortcut_en: _se,
+      shortcut_hi: _sh,
+      formula: _f,
+      common_mistake_en: _cme,
+      common_mistake_hi: _cmh,
+      ...safeQuestion
+    }) => safeQuestion
+  );
 
   let challengeSummary = Array.isArray(challengeRes.data)
     ? challengeRes.data[0] ?? null

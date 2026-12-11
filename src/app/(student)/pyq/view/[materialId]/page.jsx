@@ -22,18 +22,14 @@ export default async function ProtectedPdfViewPage({ params }) {
   const fallback = hasServiceRoleKey() ? createAdminClient() : null;
   let { data: material, error } = await supabase
     .from('pyq_materials')
-    .select(
-      'id, exam_id, batch_id, title, year, shift, subject, chapter_name, material_type, pdf_url, is_free, exams(name)'
-    )
+    .select('*, exams(name)')
     .eq('id', materialId)
     .maybeSingle();
 
   if (error && fallback) {
     const retry = await fallback
       .from('pyq_materials')
-      .select(
-        'id, exam_id, batch_id, title, year, shift, subject, chapter_name, material_type, pdf_url, is_free, exams(name)'
-      )
+      .select('*, exams(name)')
       .eq('id', materialId)
       .maybeSingle();
     material = retry.data ?? null;

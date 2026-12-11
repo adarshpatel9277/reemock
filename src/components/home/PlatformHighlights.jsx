@@ -109,9 +109,10 @@ export default function PlatformHighlights({
             {batches.map((batch) => {
               const isPass = batch.plan_type === 'all_access_pass';
               const isPopular = Boolean(batch.is_popular);
+              const mrpVal = batch.original_price_inr ?? batch.mrp_inr;
               const discountPct = getBatchDiscountPercent(
                 batch.price_inr,
-                batch.mrp_inr
+                mrpVal
               );
               const highlights = getBatchFeaturesList(batch).slice(0, 2);
               return (
@@ -157,9 +158,9 @@ export default function PlatformHighlights({
                       <span className="text-2xl font-extrabold text-[#0E1324]">
                         ₹{batch.price_inr}
                       </span>
-                      {Number(batch.mrp_inr) > Number(batch.price_inr) && (
+                      {Number(mrpVal) > Number(batch.price_inr) && (
                         <span className="text-xs font-semibold text-slate-400 line-through">
-                          ₹{batch.mrp_inr}
+                          ₹{mrpVal}
                         </span>
                       )}
                       {discountPct > 0 && (

@@ -7,6 +7,8 @@ import {
   hasServiceRoleKey,
 } from '@/lib/supabase/admin';
 import { getSiteSettings, normalizeSiteSettings } from '@/lib/siteSettings';
+import { isAdminOrOwner } from '@/lib/rbac';
+import { logAdminAction } from '@/lib/auditLog';
 
 function buildSettingsPayload(input) {
   const normalized = normalizeSiteSettings(input);
@@ -58,7 +60,7 @@ async function saveSiteSettings(request) {
   }
 
   const role = await getUserRole(supabase, user.id);
-  if (role !== 'admin') {
+  if (!isAdminOrOwner(role)) {
     return NextResponse.json({ error: 'Forbidden' }, { status: 403 });
   }
 
@@ -122,6 +124,15 @@ async function saveSiteSettings(request) {
       { status: 500 }
     );
   }
+
+  await logAdminAction(db, {
+    actorId: user.id,
+    actorRole: role,
+    action: 'settings_updated',
+    entityType: 'site_settings',
+    entityId: 'global',
+    summary: 'Updated site branding, feature toggles, or CBT rules',
+  });
 
   revalidateTag('site-settings', { expire: 0 });
   revalidatePath('/', 'layout');

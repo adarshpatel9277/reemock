@@ -1,4 +1,5 @@
 import { createClient as createSupabaseClient } from '@supabase/supabase-js';
+import { isStaffRole as isStaffRbacRole } from '@/lib/rbac';
 
 export function hasServiceRoleKey() {
   const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
@@ -25,8 +26,7 @@ export function createAdminClient() {
 }
 
 export function isStaffRole(role) {
-  const normalized = role ? String(role).trim().toLowerCase() : '';
-  return normalized === 'admin' || normalized === 'teacher';
+  return isStaffRbacRole(role);
 }
 
 export async function getUserRole(supabase, userId) {

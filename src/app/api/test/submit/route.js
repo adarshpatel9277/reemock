@@ -2,6 +2,7 @@ import { NextResponse } from 'next/server';
 import { createClient } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import { getActiveEnrollments, hasContentAccess } from '@/lib/access';
+import { fetchQuestionsForTest } from '@/lib/questionSharing';
 
 export async function POST(request) {
   try {
@@ -28,21 +29,31 @@ export async function POST(request) {
 
     const db = hasServiceRoleKey() ? createAdminClient() : supabase;
 
-    // Fetch test rules, answer key, and user enrollments in parallel (1 roundtrip)
-    const [testRes, questionsRes, activeEnrollments] = await Promise.all([
-      db
-        .from('mock_tests')
-        .select(
-          'id, is_free, batch_id, is_published, positive_marks, negative_marks'
-        )
-        .eq('id', testId)
-        .maybeSingle(),
-      db
-        .from('questions')
-        .select('id, correct_option')
-        .eq('test_id', testId),
-      getActiveEnrollments(supabase, user.id),
-    ]);
+    // Fetch suspension status, test rules, answer key, and user enrollments in parallel
+    const [profileRes, testRes, questions, activeEnrollments] =
+      await Promise.all([
+        db
+          .from('profiles')
+          .select('is_suspended')
+          .eq('id', user.id)
+          .maybeSingle(),
+        db
+          .from('mock_tests')
+          .select(
+            'id, is_free, batch_id, is_published, positive_marks, negative_marks'
+          )
+          .eq('id', testId)
+          .maybeSingle(),
+        fetchQuestionsForTest(db, testId, 'id, correct_option, question_order'),
+        getActiveEnrollments(supabase, user.id),
+      ]);
+
+    if (profileRes.data?.is_suspended) {
+      return NextResponse.json(
+        { error: 'Account suspended. Contact support for help.' },
+        { status: 403 }
+      );
+    }
 
     const test = testRes.data;
     if (testRes.error || !test || !test.is_published) {
@@ -58,8 +69,7 @@ export async function POST(request) {
       return NextResponse.json({ error: 'Access denied' }, { status: 403 });
     }
 
-    const questions = questionsRes.data;
-    if (questionsRes.error || !questions) {
+    if (!Array.isArray(questions)) {
       return NextResponse.json(
         { error: 'Failed to load test answer key' },
         { status: 500 }

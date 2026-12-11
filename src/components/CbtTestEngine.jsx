@@ -79,6 +79,10 @@ export default function CbtTestEngine({
 }) {
   const router = useRouter();
   const totalDurationSec = (test.duration_minutes || 60) * 60;
+  const sectionalLocking = Boolean(
+    test.sectional_locking_enabled || test.sectional_timing_enabled
+  );
+  const sectionalTiming = Boolean(test.sectional_timing_enabled);
   const draftKey = `nullmock_draft_${test.id}`;
   const maxTabWarnings = Math.max(
     1,
@@ -100,6 +104,8 @@ export default function CbtTestEngine({
   const [showCalc, setShowCalc] = useState(false);
 
   const [currentIndex, setCurrentIndex] = useState(0);
+  const [activeSectionIdx, setActiveSectionIdx] = useState(0);
+  const [sectionSecondsLeft, setSectionSecondsLeft] = useState(0);
   const [secondsLeft, setSecondsLeft] = useState(totalDurationSec);
   const [selectedMap, setSelectedMap] = useState({});
   const [reviewMap, setReviewMap] = useState({});
@@ -172,13 +178,28 @@ export default function CbtTestEngine({
     const map = {};
     questions.forEach((q, idx) => {
       const sec = q.section_name || 'General';
-      if (!map[sec]) {
+      if (!map[sec] && map[sec] !== 0) {
         map[sec] = idx;
         seen.push(sec);
       }
     });
     return seen.map((name) => ({ name, firstIndex: map[name] }));
   }, [questions]);
+
+  const activeSectionName = sections[activeSectionIdx]?.name || null;
+
+  const getSectionDurationSeconds = useCallback(
+    (sectionName) => {
+      if (!sectionalTiming || sections.length === 0) return 0;
+      const customMin = Number(test.section_durations?.[sectionName] || 0);
+      if (customMin > 0) return Math.round(customMin * 60);
+      return Math.max(
+        60,
+        Math.round(totalDurationSec / Math.max(1, sections.length))
+      );
+    },
+    [sectionalTiming, sections.length, test.section_durations, totalDurationSec]
+  );
 
   const currentQuestion = questions[currentIndex] ?? null;
 
@@ -243,6 +264,10 @@ export default function CbtTestEngine({
     setSelectedMap({});
     setReviewMap({});
     setCurrentIndex(0);
+    setActiveSectionIdx(0);
+    if (sectionalTiming && sections[0]) {
+      setSectionSecondsLeft(getSectionDurationSeconds(sections[0].name));
+    }
     setSecondsLeft(totalDurationSec);
     setVisitedMap(questions.length > 0 ? { [questions[0].id]: true } : {});
     setTabWarnings(0);
@@ -257,6 +282,9 @@ export default function CbtTestEngine({
     isReattempt,
     enforceFullscreen,
     requestFullscreenSafely,
+    sectionalTiming,
+    sections,
+    getSectionDurationSeconds,
   ]);
 
   const resumeSavedDraft = useCallback(async () => {
@@ -471,10 +499,31 @@ export default function CbtTestEngine({
       }
 
       setSecondsLeft((prev) => (prev <= 1 ? 0 : prev - 1));
+      if (sectionalTiming) {
+        setSectionSecondsLeft((prev) => (prev <= 1 ? 0 : prev - 1));
+      }
     }, 1000);
 
     return () => clearInterval(timer);
-  }, [started, questions.length]);
+  }, [started, questions.length, sectionalTiming]);
+
+  // Auto-advance section or submit test when sectional countdown reaches 0
+  useEffect(() => {
+    if (
+      started &&
+      sectionalTiming &&
+      sectionSecondsLeft === 0 &&
+      sections.length > 1
+    ) {
+      if (activeSectionIdx < sections.length - 1) {
+        advanceToNextSection();
+      } else if (!hasAutoSubmittedRef.current) {
+        hasAutoSubmittedRef.current = true;
+        handleSubmitTest();
+      }
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [started, sectionalTiming, sectionSecondsLeft]);
 
   // Auto-save draft periodically while active
   useEffect(() => {
@@ -553,13 +602,38 @@ export default function CbtTestEngine({
 
   function goToQuestion(idx) {
     if (idx >= 0 && idx < questions.length) {
-      const targetId = questions[idx]?.id;
+      const target = questions[idx];
+      if (
+        sectionalLocking &&
+        activeSectionName &&
+        (target?.section_name || 'General') !== activeSectionName
+      ) {
+        return;
+      }
+      const targetId = target?.id;
       if (targetId) {
         setVisitedMap((prev) =>
           prev[targetId] ? prev : { ...prev, [targetId]: true }
         );
       }
       setCurrentIndex(idx);
+    }
+  }
+
+  function advanceToNextSection() {
+    const nextIdx = activeSectionIdx + 1;
+    if (nextIdx >= sections.length) return;
+    const nextSec = sections[nextIdx];
+    setActiveSectionIdx(nextIdx);
+    if (sectionalTiming && nextSec) {
+      setSectionSecondsLeft(getSectionDurationSeconds(nextSec.name));
+    }
+    if (nextSec && questions[nextSec.firstIndex]) {
+      const targetId = questions[nextSec.firstIndex].id;
+      setVisitedMap((prev) =>
+        prev[targetId] ? prev : { ...prev, [targetId]: true }
+      );
+      setCurrentIndex(nextSec.firstIndex);
     }
   }
 
@@ -977,35 +1051,59 @@ export default function CbtTestEngine({
         </div>
       )}
 
-      {/* Section Tabs */}
+      {/* Section Tabs (enforces Sectional Locking & Timing when enabled #9) */}
       <div
-        className={`flex items-center gap-2 overflow-x-auto border-b px-4 py-2 sm:px-6 ${
+        className={`flex items-center justify-between gap-2 overflow-x-auto border-b px-4 py-2 sm:px-6 ${
           eyeCareWarm
             ? 'border-[#E6DEC8] bg-[#F5F0E6]'
             : 'border-slate-200 bg-[#F3F8FF]'
         }`}
       >
-        <span className="shrink-0 text-xs font-semibold text-slate-600">
-          Sections:
-        </span>
-        {sections.map((sec) => {
-          const isCurrentSection =
-            (currentQuestion.section_name || 'General') === sec.name;
-          return (
+        <div className="flex items-center gap-2">
+          <span className="shrink-0 text-xs font-semibold text-slate-600">
+            Sections:
+          </span>
+          {sections.map((sec, sIdx) => {
+            const isCurrentSection =
+              (currentQuestion.section_name || 'General') === sec.name;
+            const isLockedSec = sectionalLocking && sIdx !== activeSectionIdx;
+            return (
+              <button
+                key={sec.name}
+                type="button"
+                disabled={isLockedSec}
+                onClick={() => goToQuestion(sec.firstIndex)}
+                className={`shrink-0 rounded-lg px-3 py-1 text-xs font-semibold transition ${
+                  isCurrentSection
+                    ? 'bg-[#0E1324] text-white'
+                    : isLockedSec
+                      ? 'cursor-not-allowed border border-slate-200 bg-slate-100 text-slate-400'
+                      : 'border border-slate-200 bg-white text-slate-700 hover:border-[#FF6B00] hover:text-[#FF6B00]'
+                }`}
+              >
+                {sec.name}
+                {isLockedSec ? ' (Locked)' : ''}
+              </button>
+            );
+          })}
+        </div>
+
+        {sectionalLocking && activeSectionIdx < sections.length - 1 && (
+          <div className="flex shrink-0 items-center gap-2">
+            {sectionalTiming && sectionSecondsLeft > 0 && (
+              <span className="rounded-lg bg-amber-50 px-2.5 py-1 font-mono text-xs font-bold text-amber-800">
+                Section: {formatSeconds(sectionSecondsLeft)}
+              </span>
+            )}
             <button
-              key={sec.name}
               type="button"
-              onClick={() => goToQuestion(sec.firstIndex)}
-              className={`shrink-0 rounded-lg px-3 py-1 text-xs font-semibold transition ${
-                isCurrentSection
-                  ? 'bg-[#0E1324] text-white'
-                  : 'border border-slate-200 bg-white text-slate-700 hover:border-[#FF6B00] hover:text-[#FF6B00]'
-              }`}
+              onClick={advanceToNextSection}
+              className="rounded-lg bg-[#FF6B00] px-3 py-1 text-xs font-bold text-white hover:bg-[#EA580C]"
             >
-              {sec.name}
+              Next Section →
             </button>
-          );
-        })}
+          </div>
+        )}
       </div>
 
       {/* Main Two-Column CBT Area */}
@@ -1050,6 +1148,19 @@ export default function CbtTestEngine({
             </div>
 
             <div className="mt-5 space-y-5">
+              {(currentQuestion.passage_en || currentQuestion.passage_hi) && (
+                <div className="rounded-xl border border-blue-200 bg-[#F3F8FF] p-4 text-xs leading-relaxed text-[#0E1324]">
+                  <p className="mb-1 text-[11px] font-extrabold uppercase tracking-wide text-blue-700">
+                    Directions / Passage
+                  </p>
+                  <p className="whitespace-pre-wrap">
+                    {lang === 'hi' && currentQuestion.passage_hi
+                      ? currentQuestion.passage_hi
+                      : currentQuestion.passage_en || currentQuestion.passage_hi}
+                  </p>
+                </div>
+              )}
+
               <p
                 className={`whitespace-pre-wrap font-medium leading-relaxed text-[#0E1324] ${fontScale.question}`}
               >
@@ -1191,11 +1302,18 @@ export default function CbtTestEngine({
               const isMarked = Boolean(reviewMap[q.id]);
               const isVisited = Boolean(visitedMap[q.id]);
               const isCurrent = idx === currentIndex;
+              const isLockedQuestion =
+                sectionalLocking &&
+                activeSectionName &&
+                (q.section_name || 'General') !== activeSectionName;
 
               let colorClass =
                 'bg-slate-100 text-slate-700 hover:bg-slate-200 border border-slate-200';
 
-              if (isMarked) {
+              if (isLockedQuestion) {
+                colorClass =
+                  'cursor-not-allowed bg-slate-50 text-slate-300 border border-slate-100';
+              } else if (isMarked) {
                 colorClass = 'bg-purple-600 text-white hover:bg-purple-700';
               } else if (hasAns) {
                 colorClass = 'bg-emerald-600 text-white hover:bg-emerald-700';
@@ -1207,6 +1325,7 @@ export default function CbtTestEngine({
                 <button
                   key={q.id}
                   type="button"
+                  disabled={isLockedQuestion}
                   onClick={() => goToQuestion(idx)}
                   className={`relative flex h-9 items-center justify-center rounded-lg text-xs font-bold transition ${colorClass} ${
                     isCurrent ? 'ring-2 ring-[#FF6B00] ring-offset-2 ring-offset-white' : ''

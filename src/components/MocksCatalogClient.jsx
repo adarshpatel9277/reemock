@@ -15,6 +15,7 @@ import {
   Sparkles,
 } from 'lucide-react';
 import EmptyStateGraphic from '@/components/graphics/EmptyStateGraphic';
+import ResumeUnfinishedBanner from '@/components/ResumeUnfinishedBanner';
 
 export default function MocksCatalogClient({
   categories,
@@ -22,6 +23,7 @@ export default function MocksCatalogClient({
   tests,
   initialQuery = '',
   queryError = null,
+  serverInProgress = null,
 }) {
   const [categoryFilter, setCategoryFilter] = useState('all');
   const [examFilter, setExamFilter] = useState('all');
@@ -93,6 +95,36 @@ export default function MocksCatalogClient({
             </p>
           </div>
         </div>
+      </div>
+
+      <ResumeUnfinishedBanner
+        publishedTests={tests}
+        serverInProgress={serverInProgress}
+      />
+
+      {/* Browse Specialized Views (#20 Sectional & Topic-Wise Links) */}
+      <div className="flex flex-wrap items-center gap-2">
+        <span className="rounded-xl bg-[#0E1324] px-3.5 py-2 text-xs font-bold text-white">
+          All Mocks Catalog
+        </span>
+        <Link
+          href="/tests/sectional"
+          className="rounded-xl border border-[#E2E8F0] bg-white px-3.5 py-2 text-xs font-bold text-[#0E1324] hover:border-[#FF6B00] hover:text-[#FF6B00]"
+        >
+          Sectional Tests
+        </Link>
+        <Link
+          href="/tests/topic-wise"
+          className="rounded-xl border border-[#E2E8F0] bg-white px-3.5 py-2 text-xs font-bold text-[#0E1324] hover:border-[#FF6B00] hover:text-[#FF6B00]"
+        >
+          Topic-Wise Practice
+        </Link>
+        <Link
+          href="/practice"
+          className="rounded-xl border border-[#E2E8F0] bg-white px-3.5 py-2 text-xs font-bold text-[#FF6B00] hover:border-[#FF6B00]"
+        >
+          Custom Builder →
+        </Link>
       </div>
 
       {/* Category, Exam & Search Filters */}

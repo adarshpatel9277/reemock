@@ -1,6 +1,7 @@
 import { redirect } from 'next/navigation';
 import { createClient, getCachedUserProfile } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
+import { isAdminOrOwner } from '@/lib/rbac';
 import AdminExamsClient from '@/components/AdminExamsClient';
 
 export const dynamic = 'force-dynamic';
@@ -10,7 +11,7 @@ export default async function AdminExamsPage() {
   if (!user) {
     redirect('/login?next=/admin/exams');
   }
-  if (role !== 'admin') {
+  if (!isAdminOrOwner(role)) {
     redirect('/admin');
   }
 
@@ -24,7 +25,7 @@ export default async function AdminExamsPage() {
       .order('display_order', { ascending: true }),
     db
       .from('exams')
-      .select('id, category_id, name, slug, description, is_active')
+      .select('*')
       .order('name', { ascending: true }),
   ]);
 

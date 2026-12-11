@@ -107,9 +107,12 @@ export default function AdminBatchesClient({ exams, initialBatches }) {
     setIsPublished(Boolean(batch.is_published));
     setPriceInr(String(batch.price_inr ?? 199));
     setMrpInr(
-      batch.mrp_inr !== null && batch.mrp_inr !== undefined
-        ? String(batch.mrp_inr)
-        : ''
+      batch.original_price_inr !== null &&
+        batch.original_price_inr !== undefined
+        ? String(batch.original_price_inr)
+        : batch.mrp_inr !== null && batch.mrp_inr !== undefined
+          ? String(batch.mrp_inr)
+          : ''
     );
     setValidityDays(String(batch.validity_days ?? 90));
     setFeatures(getDefaultFeaturesInput(batch.features));
@@ -162,7 +165,8 @@ export default function AdminBatchesClient({ exams, initialBatches }) {
         plan_type: planType,
         description: description.trim() || null,
         price_inr: numericPrice,
-        mrp_inr: numericMrp && numericMrp > numericPrice ? numericMrp : null,
+        original_price_inr:
+          numericMrp && numericMrp > numericPrice ? numericMrp : null,
         validity_days: numericValidity,
         features: cleanedFeatures,
         is_popular: isPopular,
@@ -187,7 +191,8 @@ export default function AdminBatchesClient({ exams, initialBatches }) {
       // Preserve client-entered optional display fields if DB table lacks optional columns
       const mergedBatch = {
         ...result.batch,
-        mrp_inr: result.batch.mrp_inr ?? payload.mrp_inr,
+        original_price_inr:
+          result.batch.original_price_inr ?? payload.original_price_inr,
         features:
           Array.isArray(result.batch.features) && result.batch.features.length > 0
             ? result.batch.features
@@ -786,7 +791,8 @@ export default function AdminBatchesClient({ exams, initialBatches }) {
 
         <div className="grid gap-4 md:grid-cols-2">
           {batches.map((b) => {
-            const pctOff = getBatchDiscountPercent(b.price_inr, b.mrp_inr);
+            const mrpVal = b.original_price_inr ?? b.mrp_inr;
+            const pctOff = getBatchDiscountPercent(b.price_inr, mrpVal);
             const planFeatures = getBatchFeaturesList(b);
             return (
               <div
@@ -862,9 +868,9 @@ export default function AdminBatchesClient({ exams, initialBatches }) {
                     <span className="rounded-lg bg-[#0E1324] px-2.5 py-1 text-xs font-extrabold text-white">
                       ₹{b.price_inr}
                     </span>
-                    {Number(b.mrp_inr) > Number(b.price_inr) && (
+                    {Number(mrpVal) > Number(b.price_inr) && (
                       <span className="rounded-lg bg-slate-100 px-2.5 py-1 text-xs font-semibold text-slate-500 line-through">
-                        ₹{b.mrp_inr} MRP
+                        ₹{mrpVal} MRP
                       </span>
                     )}
                     {pctOff > 0 && (

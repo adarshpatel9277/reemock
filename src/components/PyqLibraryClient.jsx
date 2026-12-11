@@ -3,6 +3,7 @@
 import { useMemo, useState } from 'react';
 import Link from 'next/link';
 import {
+  ArrowRight,
   BookOpen,
   Calculator,
   CheckCircle2,
@@ -31,7 +32,9 @@ export default function PyqLibraryClient({
   const [activeTab, setActiveTab] = useState('pyq');
   const [examFilter, setExamFilter] = useState('all');
   const [yearFilter, setYearFilter] = useState('all');
+  const [stageFilter, setStageFilter] = useState('all');
   const [shiftFilter, setShiftFilter] = useState('all');
+  const [authenticityFilter, setAuthenticityFilter] = useState('all');
   const [subjectFilter, setSubjectFilter] = useState('all');
   const [chapterFilter, setChapterFilter] = useState('all');
 
@@ -39,18 +42,21 @@ export default function PyqLibraryClient({
   const [practiceExam, setPracticeExam] = useState('all');
   const [practiceSection, setPracticeSection] = useState('all');
   const [practiceChapter, setPracticeChapter] = useState('all');
+  const [practiceAuthenticity, setPracticeAuthenticity] = useState('all');
   const [practiceLang, setPracticeLang] = useState('en');
   const [practiceIdx, setPracticeIdx] = useState(0);
   const [selectedAnswers, setSelectedAnswers] = useState({});
 
   const filterOptions = useMemo(() => {
     const years = new Set();
+    const stages = new Set();
     const shifts = new Set();
     const subjects = new Set();
     const chapters = new Set();
 
     materials.forEach((m) => {
       if (m.year) years.add(String(m.year));
+      if (m.stage) stages.add(m.stage);
       if (m.shift) shifts.add(m.shift);
       if (m.subject) subjects.add(m.subject);
       if (m.chapter_name) chapters.add(m.chapter_name);
@@ -62,6 +68,7 @@ export default function PyqLibraryClient({
 
     return {
       years: Array.from(years).sort((a, b) => Number(b) - Number(a)),
+      stages: Array.from(stages).sort(),
       shifts: Array.from(shifts).sort(),
       subjects: Array.from(subjects).sort(),
       chapters: Array.from(chapters).sort(),
@@ -87,7 +94,15 @@ export default function PyqLibraryClient({
       if (mType !== activeTab) return false;
       if (examFilter !== 'all' && item.exam_id !== examFilter) return false;
       if (yearFilter !== 'all' && String(item.year) !== yearFilter) return false;
+      if (stageFilter !== 'all' && (item.stage || '') !== stageFilter)
+        return false;
       if (shiftFilter !== 'all' && item.shift !== shiftFilter) return false;
+      if (
+        authenticityFilter !== 'all' &&
+        (item.authenticity || 'verified_official') !== authenticityFilter
+      ) {
+        return false;
+      }
       if (subjectFilter !== 'all' && item.subject !== subjectFilter)
         return false;
       if (chapterFilter !== 'all' && item.chapter_name !== chapterFilter)
@@ -99,7 +114,9 @@ export default function PyqLibraryClient({
     activeTab,
     examFilter,
     yearFilter,
+    stageFilter,
     shiftFilter,
+    authenticityFilter,
     subjectFilter,
     chapterFilter,
   ]);
@@ -113,11 +130,17 @@ export default function PyqLibraryClient({
     });
   }, [pyqMocks, examFilter, yearFilter, shiftFilter]);
 
-  // Cascading Chapter-Wise Practice options: Exam -> Section -> Chapter
+  // Cascading Chapter-Wise Practice options: Exam -> Section -> Chapter (#17 examIds aware)
   const practiceSections = useMemo(() => {
     const secs = new Set();
     practiceQuestions.forEach((q) => {
-      if (practiceExam !== 'all' && q.exam_id !== practiceExam) return;
+      if (
+        practiceExam !== 'all' &&
+        !q.examIds?.includes(practiceExam) &&
+        q.exam_id !== practiceExam
+      ) {
+        return;
+      }
       secs.add(q.section_name || 'General');
     });
     return Array.from(secs).sort();
@@ -126,7 +149,13 @@ export default function PyqLibraryClient({
   const practiceChapters = useMemo(() => {
     const chaps = new Set();
     practiceQuestions.forEach((q) => {
-      if (practiceExam !== 'all' && q.exam_id !== practiceExam) return;
+      if (
+        practiceExam !== 'all' &&
+        !q.examIds?.includes(practiceExam) &&
+        q.exam_id !== practiceExam
+      ) {
+        return;
+      }
       const sec = q.section_name || 'General';
       if (practiceSection !== 'all' && sec !== practiceSection) return;
       chaps.add(q.chapter_name || sec);
@@ -136,14 +165,34 @@ export default function PyqLibraryClient({
 
   const filteredPracticeQuestions = useMemo(() => {
     return practiceQuestions.filter((q) => {
-      if (practiceExam !== 'all' && q.exam_id !== practiceExam) return false;
+      if (
+        practiceExam !== 'all' &&
+        !q.examIds?.includes(practiceExam) &&
+        q.exam_id !== practiceExam
+      ) {
+        return false;
+      }
       const sec = q.section_name || 'General';
       if (practiceSection !== 'all' && sec !== practiceSection) return false;
       const chap = q.chapter_name || sec;
       if (practiceChapter !== 'all' && chap !== practiceChapter) return false;
+      if (practiceAuthenticity !== 'all') {
+        if (!q.is_pyq) return false;
+        if (
+          (q.pyq_authenticity || 'verified_official') !== practiceAuthenticity
+        ) {
+          return false;
+        }
+      }
       return true;
     });
-  }, [practiceQuestions, practiceExam, practiceSection, practiceChapter]);
+  }, [
+    practiceQuestions,
+    practiceExam,
+    practiceSection,
+    practiceChapter,
+    practiceAuthenticity,
+  ]);
 
   const safePracticeIdx = Math.min(
     practiceIdx,
@@ -219,7 +268,7 @@ export default function PyqLibraryClient({
       {/* Chapter-Wise Practice Tab */}
       {activeTab === 'chapter_practice' ? (
         <div className="space-y-5">
-          <div className="grid gap-3 rounded-2xl border border-slate-200 bg-white p-4 shadow-xs sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid gap-3 rounded-2xl border border-slate-200 bg-white p-4 shadow-xs sm:grid-cols-2 lg:grid-cols-5">
             <div>
               <label className="mb-1 flex items-center gap-1 text-xs font-semibold text-slate-600">
                 <Filter className="h-3 w-3" /> Exam
@@ -286,6 +335,24 @@ export default function PyqLibraryClient({
               </select>
             </div>
 
+            <div>
+              <label className="mb-1 block text-xs font-semibold text-slate-600">
+                PYQ Authenticity
+              </label>
+              <select
+                value={practiceAuthenticity}
+                onChange={(e) => {
+                  setPracticeAuthenticity(e.target.value);
+                  setPracticeIdx(0);
+                }}
+                className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-blue-500 focus:bg-white focus:outline-none"
+              >
+                <option value="all">All Questions</option>
+                <option value="verified_official">Verified Official PYQ</option>
+                <option value="pyq_pattern">PYQ-Pattern Practice</option>
+              </select>
+            </div>
+
             <div className="flex items-end">
               <div className="inline-flex w-full items-center justify-center gap-1 rounded-xl border border-slate-200 bg-[#F8FAFC] p-1">
                 <Languages className="ml-2 h-4 w-4 text-[#FF6B00]" />
@@ -334,6 +401,24 @@ export default function PyqLibraryClient({
                   {activeQuestion.topic_name && (
                     <span className="text-slate-500">
                       • {activeQuestion.topic_name}
+                    </span>
+                  )}
+                  {activeQuestion.is_pyq && (
+                    <span
+                      className={`rounded px-2 py-0.5 font-bold ${
+                        (activeQuestion.pyq_authenticity ||
+                          'verified_official') === 'verified_official'
+                          ? 'bg-emerald-50 text-emerald-700'
+                          : 'bg-blue-50 text-blue-700'
+                      }`}
+                    >
+                      {(activeQuestion.pyq_authenticity ||
+                        'verified_official') === 'verified_official'
+                        ? 'Verified Official PYQ'
+                        : 'PYQ-Pattern'}
+                      {activeQuestion.pyq_stage
+                        ? ` (${activeQuestion.pyq_stage})`
+                        : ''}
                     </span>
                   )}
                 </div>
@@ -488,7 +573,7 @@ export default function PyqLibraryClient({
       ) : (
         <>
           {/* Filters for PDF / Formula / Revision / PYQ Mock tabs */}
-          <div className="grid gap-3 rounded-2xl border border-slate-200 bg-white p-4 shadow-xs sm:grid-cols-2 lg:grid-cols-5">
+          <div className="grid gap-3 rounded-2xl border border-slate-200 bg-white p-4 shadow-xs sm:grid-cols-2 lg:grid-cols-4">
             <div>
               <label className="mb-1 flex items-center gap-1 text-xs font-semibold text-slate-600">
                 <Filter className="h-3 w-3" /> Exam
@@ -527,6 +612,25 @@ export default function PyqLibraryClient({
 
             <div>
               <label className="mb-1 block text-xs font-semibold text-slate-600">
+                Exam Stage
+              </label>
+              <select
+                value={stageFilter}
+                disabled={!isPdfTab}
+                onChange={(e) => setStageFilter(e.target.value)}
+                className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-blue-500 focus:bg-white focus:outline-none disabled:opacity-50"
+              >
+                <option value="all">All Stages</option>
+                {filterOptions.stages.map((st) => (
+                  <option key={st} value={st}>
+                    {st}
+                  </option>
+                ))}
+              </select>
+            </div>
+
+            <div>
+              <label className="mb-1 block text-xs font-semibold text-slate-600">
                 Shift
               </label>
               <select
@@ -540,6 +644,22 @@ export default function PyqLibraryClient({
                     {s}
                   </option>
                 ))}
+              </select>
+            </div>
+
+            <div>
+              <label className="mb-1 block text-xs font-semibold text-slate-600">
+                Authenticity
+              </label>
+              <select
+                value={authenticityFilter}
+                disabled={!isPdfTab}
+                onChange={(e) => setAuthenticityFilter(e.target.value)}
+                className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-blue-500 focus:bg-white focus:outline-none disabled:opacity-50"
+              >
+                <option value="all">All Authenticity Types</option>
+                <option value="verified_official">Verified Official PYQ</option>
+                <option value="pyq_pattern">PYQ-Pattern Practice</option>
               </select>
             </div>
 
@@ -586,66 +706,115 @@ export default function PyqLibraryClient({
           {isPdfTab ? (
             filteredMaterials.length > 0 ? (
               <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-                {filteredMaterials.map((item) => (
-                  <div
-                    key={item.id}
-                    className="flex h-full flex-col justify-between rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-xs"
-                  >
-                    <div>
-                      <div className="flex items-center justify-between gap-2">
-                        <span className="text-xs font-semibold text-[#FF6B00]">
-                          {item.examName || 'Study Material'}
-                        </span>
-                        <span
-                          className={`rounded-md px-2 py-0.5 text-xs font-semibold ${
-                            item.is_free
-                              ? 'bg-emerald-50 text-emerald-700'
-                              : item.unlocked
-                                ? 'bg-blue-50 text-blue-700'
-                                : 'bg-orange-50 text-[#FF6B00]'
-                          }`}
-                        >
-                          {item.is_free
-                            ? 'FREE'
-                            : item.unlocked
-                              ? 'UNLOCKED'
-                              : 'PREMIUM'}
-                        </span>
-                      </div>
-                      <h3 className="mt-2 font-bold text-[#0E1324]">
-                        {item.title}
-                      </h3>
-                      <p className="mt-1 text-xs text-slate-500">
-                        {[
-                          item.year,
-                          item.shift,
-                          item.subject,
-                          item.chapter_name,
-                        ]
-                          .filter(Boolean)
-                          .join(' • ')}
-                      </p>
-                    </div>
+                {filteredMaterials.map((item) => {
+                  const isVerifiedOfficial =
+                    (item.authenticity || 'verified_official') ===
+                    'verified_official';
+                  const pParams = new URLSearchParams();
+                  if (item.exam_id) pParams.set('exam', item.exam_id);
+                  if (item.chapter_name) {
+                    pParams.set('chapter', item.chapter_name);
+                  } else if (item.subject) {
+                    pParams.set('section', item.subject);
+                  }
+                  const pQuery = pParams.toString();
+                  const practiceHref = pQuery
+                    ? `/practice?${pQuery}`
+                    : '/practice';
+                  const showPracticeLink = Boolean(
+                    item.chapter_name || item.subject || item.exam_id
+                  );
 
-                    {item.unlocked ? (
-                      <Link
-                        href={`/pyq/view/${item.id}`}
-                        className="mt-5 inline-flex items-center justify-center gap-2 rounded-xl bg-[#0E1324] px-4 py-2 text-sm font-semibold text-white hover:bg-slate-800"
-                      >
-                        <ShieldCheck className="h-4 w-4" />
-                        <span>View Protected PDF</span>
-                      </Link>
-                    ) : (
-                      <Link
-                        href="/batches"
-                        className="mt-5 inline-flex items-center justify-center gap-2 rounded-xl border border-orange-200 bg-orange-50 px-4 py-2 text-sm font-semibold text-[#FF6B00] hover:bg-orange-100"
-                      >
-                        <Lock className="h-4 w-4" />
-                        <span>Unlock via Batch</span>
-                      </Link>
-                    )}
-                  </div>
-                ))}
+                  return (
+                    <div
+                      key={item.id}
+                      className="flex h-full flex-col justify-between rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-xs"
+                    >
+                      <div>
+                        <div className="flex flex-wrap items-center justify-between gap-2">
+                          <span className="text-xs font-semibold text-[#FF6B00]">
+                            {item.examName || 'Study Material'}
+                          </span>
+                          <div className="flex flex-wrap items-center gap-1.5">
+                            <span
+                              className={`rounded-md px-2 py-0.5 text-[10px] font-bold ${
+                                isVerifiedOfficial
+                                  ? 'bg-emerald-50 text-emerald-700'
+                                  : 'bg-blue-50 text-blue-700'
+                              }`}
+                            >
+                              {isVerifiedOfficial
+                                ? 'Verified Official'
+                                : 'PYQ-Pattern'}
+                            </span>
+                            <span
+                              className={`rounded-md px-2 py-0.5 text-xs font-semibold ${
+                                item.is_free
+                                  ? 'bg-emerald-50 text-emerald-700'
+                                  : item.unlocked
+                                    ? 'bg-blue-50 text-blue-700'
+                                    : 'bg-orange-50 text-[#FF6B00]'
+                              }`}
+                            >
+                              {item.is_free
+                                ? 'FREE'
+                                : item.unlocked
+                                  ? 'UNLOCKED'
+                                  : 'PREMIUM'}
+                            </span>
+                          </div>
+                        </div>
+                        <h3 className="mt-2 font-bold text-[#0E1324]">
+                          {item.title}
+                        </h3>
+                        <p className="mt-1 text-xs text-slate-500">
+                          {[
+                            item.year,
+                            item.stage,
+                            item.shift,
+                            item.subject,
+                            item.chapter_name,
+                          ]
+                            .filter(Boolean)
+                            .join(' • ')}
+                        </p>
+                      </div>
+
+                      <div className="mt-5 space-y-2">
+                        {item.unlocked ? (
+                          <Link
+                            href={`/pyq/view/${item.id}`}
+                            className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#0E1324] px-4 py-2 text-sm font-semibold text-white hover:bg-slate-800"
+                          >
+                            <ShieldCheck className="h-4 w-4" />
+                            <span>View Protected PDF</span>
+                          </Link>
+                        ) : (
+                          <Link
+                            href="/batches"
+                            className="inline-flex w-full items-center justify-center gap-2 rounded-xl border border-orange-200 bg-orange-50 px-4 py-2 text-sm font-semibold text-[#FF6B00] hover:bg-orange-100"
+                          >
+                            <Lock className="h-4 w-4" />
+                            <span>Unlock via Batch</span>
+                          </Link>
+                        )}
+                        {showPracticeLink && (
+                          <Link
+                            href={practiceHref}
+                            className="inline-flex w-full items-center justify-center gap-1.5 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-xs font-bold text-[#0E1324] hover:border-[#FF6B00] hover:text-[#FF6B00]"
+                          >
+                            <span>
+                              {item.chapter_name
+                                ? 'Practice Questions from this Chapter'
+                                : 'Practice Topic Questions'}
+                            </span>
+                            <ArrowRight className="h-3.5 w-3.5" />
+                          </Link>
+                        )}
+                      </div>
+                    </div>
+                  );
+                })}
               </div>
             ) : (
               <div className="rounded-2xl border border-[#E2E8F0] bg-white p-8 text-center shadow-xs">

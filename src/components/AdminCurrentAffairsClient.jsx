@@ -6,6 +6,7 @@ import {
   Calendar,
   CheckCircle2,
   Edit3,
+  ExternalLink,
   Newspaper,
   Plus,
   Trash2,
@@ -20,6 +21,12 @@ const CATEGORIES = [
   'Science & Tech',
   'Sports',
   'State',
+];
+
+const PERIOD_TYPES = [
+  { value: 'daily', label: 'Daily Capsule' },
+  { value: 'weekly', label: 'Weekly Digest' },
+  { value: 'monthly', label: 'Monthly Digest' },
 ];
 
 function getTodayDateString() {
@@ -40,9 +47,12 @@ export default function AdminCurrentAffairsClient({
 }) {
   const [items, setItems] = useState(initialItems);
   const [editingId, setEditingId] = useState(null);
-  const [headline, setHeadline] = useState('');
+  const [title, setTitle] = useState('');
   const [category, setCategory] = useState('National');
+  const [periodType, setPeriodType] = useState('daily');
   const [publishedDate, setPublishedDate] = useState(getTodayDateString);
+  const [eventDate, setEventDate] = useState('');
+  const [sourceUrl, setSourceUrl] = useState('');
   const [summary, setSummary] = useState('');
   const [linkedMockId, setLinkedMockId] = useState('');
   const [isPublished, setIsPublished] = useState(true);
@@ -59,9 +69,12 @@ export default function AdminCurrentAffairsClient({
 
   function resetForm() {
     setEditingId(null);
-    setHeadline('');
+    setTitle('');
     setCategory('National');
+    setPeriodType('daily');
     setPublishedDate(getTodayDateString());
+    setEventDate('');
+    setSourceUrl('');
     setSummary('');
     setLinkedMockId('');
     setIsPublished(true);
@@ -69,13 +82,16 @@ export default function AdminCurrentAffairsClient({
 
   function startEdit(item) {
     setEditingId(item.id);
-    setHeadline(item.headline || item.title || '');
+    setTitle(item.title || item.headline || '');
     setCategory(item.category || 'National');
+    setPeriodType(item.period_type || 'daily');
     setPublishedDate(
       item.published_date
         ? String(item.published_date).slice(0, 10)
         : getTodayDateString()
     );
+    setEventDate(item.event_date ? String(item.event_date).slice(0, 10) : '');
+    setSourceUrl(item.source_url || '');
     setSummary(item.summary || '');
     setLinkedMockId(item.linked_mock_id || '');
     setIsPublished(item.is_published !== false);
@@ -92,9 +108,12 @@ export default function AdminCurrentAffairsClient({
 
     try {
       const payload = {
-        headline: headline.trim(),
+        title: title.trim(),
         category,
+        period_type: periodType,
         published_date: publishedDate || getTodayDateString(),
+        event_date: eventDate || null,
+        source_url: sourceUrl.trim() || null,
         summary: summary.trim(),
         linked_mock_id: linkedMockId || null,
         is_published: isPublished,
@@ -115,18 +134,22 @@ export default function AdminCurrentAffairsClient({
 
       const savedItem = {
         ...result.item,
-        headline: result.item.headline ?? payload.headline,
+        title: result.item.title ?? payload.title,
+        period_type: result.item.period_type ?? payload.period_type,
         published_date: result.item.published_date ?? payload.published_date,
+        event_date: result.item.event_date ?? payload.event_date,
+        source_url: result.item.source_url ?? payload.source_url,
       };
+      const itemTitle = savedItem.title || savedItem.headline || 'capsule';
 
       if (editingId) {
         setItems((prev) =>
           prev.map((it) => (it.id === editingId ? savedItem : it))
         );
-        setStatusMsg(`Updated "${savedItem.headline}".`);
+        setStatusMsg(`Updated "${itemTitle}".`);
       } else {
         setItems((prev) => [savedItem, ...prev]);
-        setStatusMsg(`Published "${savedItem.headline}".`);
+        setStatusMsg(`Published "${itemTitle}".`);
       }
       resetForm();
     } finally {
@@ -200,21 +223,35 @@ export default function AdminCurrentAffairsClient({
           </div>
 
           <AdminField
-            label="Headline"
+            label="Headline / Title"
             required
             helper="Crisp newspaper-style headline readable in one glance."
           >
             <input
               type="text"
               required
-              value={headline}
-              onChange={(e) => setHeadline(e.target.value)}
+              value={title}
+              onChange={(e) => setTitle(e.target.value)}
               placeholder="e.g. RBI Launches Unified Digital Credit Regulatory Framework"
               className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
             />
           </AdminField>
 
-          <div className="grid gap-4 sm:grid-cols-2">
+          <div className="grid gap-4 sm:grid-cols-3">
+            <AdminField label="Digest Period" required>
+              <select
+                value={periodType}
+                onChange={(e) => setPeriodType(e.target.value)}
+                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              >
+                {PERIOD_TYPES.map((p) => (
+                  <option key={p.value} value={p.value}>
+                    {p.label}
+                  </option>
+                ))}
+              </select>
+            </AdminField>
+
             <AdminField label="Category" required>
               <select
                 value={category}
@@ -229,12 +266,39 @@ export default function AdminCurrentAffairsClient({
               </select>
             </AdminField>
 
-            <AdminField label="Capsule Date" required>
+            <AdminField label="Published Date" required>
               <input
                 type="date"
                 required
                 value={publishedDate}
                 onChange={(e) => setPublishedDate(e.target.value)}
+                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              />
+            </AdminField>
+          </div>
+
+          <div className="grid gap-4 sm:grid-cols-2">
+            <AdminField
+              label="Event Date (Optional)"
+              helper="Actual date when the news or announcement occurred."
+            >
+              <input
+                type="date"
+                value={eventDate}
+                onChange={(e) => setEventDate(e.target.value)}
+                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              />
+            </AdminField>
+
+            <AdminField
+              label="Source Reference URL (Optional)"
+              helper="Official PIB, RBI, or government press release link."
+            >
+              <input
+                type="url"
+                value={sourceUrl}
+                onChange={(e) => setSourceUrl(e.target.value)}
+                placeholder="https://pib.gov.in/..."
                 className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
               />
             </AdminField>
@@ -316,17 +380,22 @@ export default function AdminCurrentAffairsClient({
             </p>
             <div className="rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-sm">
               <div className="flex flex-wrap items-center justify-between gap-2">
-                <span className="rounded-full bg-[#FFF7ED] px-3 py-1 text-xs font-bold text-[#FF6B00]">
-                  {category}
-                </span>
+                <div className="flex flex-wrap items-center gap-1.5">
+                  <span className="rounded-full bg-[#FFF7ED] px-3 py-1 text-xs font-bold text-[#FF6B00]">
+                    {category}
+                  </span>
+                  <span className="rounded-full bg-[#F3F8FF] px-2.5 py-1 text-[11px] font-bold uppercase text-[#0E1324]">
+                    {periodType}
+                  </span>
+                </div>
                 <span className="inline-flex items-center gap-1 text-xs font-semibold text-slate-500">
                   <Calendar className="h-3.5 w-3.5" />
-                  {publishedDate || getTodayDateString()}
+                  {eventDate || publishedDate || getTodayDateString()}
                 </span>
               </div>
 
               <h3 className="mt-3 text-lg font-extrabold leading-snug text-[#0E1324]">
-                {headline.trim() || 'Headline Preview Appears Here'}
+                {title.trim() || 'Headline Preview Appears Here'}
               </h3>
 
               <ul className="mt-3 space-y-2 border-t border-slate-100 pt-3">
@@ -347,15 +416,23 @@ export default function AdminCurrentAffairsClient({
                 )}
               </ul>
 
-              {linkedMockId && (
-                <div className="mt-4 border-t border-slate-100 pt-3">
-                  <span className="inline-flex items-center gap-1.5 text-xs font-bold text-[#FF6B00]">
-                    <span>
-                      Take Related Quiz:{' '}
-                      {mockTitleById[linkedMockId] || 'Linked Mock'}
+              {(linkedMockId || sourceUrl.trim()) && (
+                <div className="mt-4 flex flex-wrap items-center justify-between gap-2 border-t border-slate-100 pt-3">
+                  {linkedMockId && (
+                    <span className="inline-flex items-center gap-1.5 text-xs font-bold text-[#FF6B00]">
+                      <span>
+                        Take Related Quiz:{' '}
+                        {mockTitleById[linkedMockId] || 'Linked Mock'}
+                      </span>
+                      <ArrowRight className="h-3.5 w-3.5" />
                     </span>
-                    <ArrowRight className="h-3.5 w-3.5" />
-                  </span>
+                  )}
+                  {sourceUrl.trim() && (
+                    <span className="inline-flex items-center gap-1 text-xs font-semibold text-slate-500">
+                      <ExternalLink className="h-3.5 w-3.5" />
+                      <span>Source Reference</span>
+                    </span>
+                  )}
                 </div>
               )}
             </div>
@@ -387,9 +464,17 @@ export default function AdminCurrentAffairsClient({
                     <span className="rounded-full bg-[#FFF7ED] px-2.5 py-0.5 text-[11px] font-bold text-[#FF6B00]">
                       {item.category || 'National'}
                     </span>
+                    <span className="rounded-full bg-[#F3F8FF] px-2.5 py-0.5 text-[10px] font-bold uppercase text-[#0E1324]">
+                      {item.period_type || 'daily'}
+                    </span>
                     <span className="text-xs font-semibold text-slate-500">
                       {String(item.published_date || '').slice(0, 10)}
                     </span>
+                    {item.event_date && (
+                      <span className="text-xs font-medium text-slate-400">
+                        Event: {String(item.event_date).slice(0, 10)}
+                      </span>
+                    )}
                     <span
                       className={`rounded-full px-2.5 py-0.5 text-[10px] font-bold ${
                         item.is_published !== false
@@ -401,7 +486,7 @@ export default function AdminCurrentAffairsClient({
                     </span>
                   </div>
                   <p className="mt-1.5 font-bold text-[#0E1324]">
-                    {item.headline || item.title}
+                    {item.title || item.headline}
                   </p>
                 </div>
 

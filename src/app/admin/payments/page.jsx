@@ -3,6 +3,7 @@ import { redirect } from 'next/navigation';
 import { IndianRupee, Receipt } from 'lucide-react';
 import { createClient, getCachedUserProfile } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
+import { isAdminOrOwner } from '@/lib/rbac';
 import EmptyStateGraphic from '@/components/graphics/EmptyStateGraphic';
 
 export const dynamic = 'force-dynamic';
@@ -12,7 +13,7 @@ export default async function AdminPaymentsPage() {
   if (!user) {
     redirect('/login?next=/admin/payments');
   }
-  if (role !== 'admin') {
+  if (!isAdminOrOwner(role)) {
     redirect('/admin');
   }
 

@@ -1,13 +1,18 @@
 import { createClient, getCachedUser } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import { getActiveEnrollments } from '@/lib/access';
+import { buildQuestionExamLookup } from '@/lib/questionSharing';
 import { withTimeout } from '@/lib/async';
 import CustomPracticeClient from '@/components/CustomPracticeClient';
 
 export const dynamic = 'force-dynamic';
 
-export default async function PracticeBuilderPage() {
-  const [supabase, user] = await Promise.all([createClient(), getCachedUser()]);
+export default async function PracticeBuilderPage({ searchParams }) {
+  const [resolvedSearch, supabase, user] = await Promise.all([
+    searchParams,
+    createClient(),
+    getCachedUser(),
+  ]);
   const db = hasServiceRoleKey() ? createAdminClient() : supabase;
 
   const enrollments = user ? await getActiveEnrollments(supabase, user.id) : [];
@@ -16,7 +21,7 @@ export default async function PracticeBuilderPage() {
   );
   const activeBatchIds = new Set(enrollments.map((item) => item.batch_id));
 
-  const [examsRes, testsRes] = await Promise.allSettled([
+  const [examsRes, testsRes, lookup] = await Promise.allSettled([
     withTimeout(
       db
         .from('exams')
@@ -34,12 +39,17 @@ export default async function PracticeBuilderPage() {
       6000,
       { data: [] }
     ),
+    buildQuestionExamLookup(db),
   ]);
 
   const exams =
     examsRes.status === 'fulfilled' ? examsRes.value?.data ?? [] : [];
   const tests =
     testsRes.status === 'fulfilled' ? testsRes.value?.data ?? [] : [];
+  const qLookup =
+    lookup.status === 'fulfilled'
+      ? lookup.value
+      : { examIdsByQuestion: new Map() };
 
   const accessibleTests = tests.filter((t) => {
     if (t.is_free) return true;
@@ -47,35 +57,43 @@ export default async function PracticeBuilderPage() {
     if (hasAllAccess) return true;
     return Boolean(t.batch_id && activeBatchIds.has(t.batch_id));
   });
-
-  const testExamById = Object.fromEntries(
-    accessibleTests.map((t) => [t.id, t.exam_id])
-  );
-  const accessibleTestIds = accessibleTests.map((t) => t.id);
+  const accessibleTestIds = new Set(accessibleTests.map((t) => t.id));
 
   let questionMeta = [];
-  if (accessibleTestIds.length > 0) {
-    const metaRes = await withTimeout(
-      db
-        .from('questions')
-        .select('test_id, section_name, chapter_name')
-        .in('test_id', accessibleTestIds)
-        .limit(2000),
-      6000,
-      { data: [] }
-    );
-    questionMeta = (metaRes?.data ?? []).map((row) => ({
-      examId: testExamById[row.test_id] || '',
+  const metaRes = await withTimeout(
+    db.from('questions').select('id, test_id, section_name, chapter_name').limit(3000),
+    6000,
+    { data: [] }
+  );
+
+  (metaRes?.data ?? []).forEach((row) => {
+    if (row.test_id && !accessibleTestIds.has(row.test_id)) return;
+    const mappedExams = Array.from(qLookup.examIdsByQuestion.get(row.id) ?? []);
+    questionMeta.push({
+      id: row.id,
+      examIds: mappedExams,
       section: row.section_name || 'General',
       chapter: row.chapter_name || '',
-    }));
-  }
+    });
+  });
+
+  const initialFilters = {
+    examId: resolvedSearch?.exam ? String(resolvedSearch.exam) : 'all',
+    section: resolvedSearch?.section ? String(resolvedSearch.section) : 'all',
+    chapter: resolvedSearch?.chapter ? String(resolvedSearch.chapter) : 'all',
+    difficulty: resolvedSearch?.difficulty
+      ? String(resolvedSearch.difficulty)
+      : 'all',
+    pool: resolvedSearch?.pool ? String(resolvedSearch.pool) : 'all',
+    count: resolvedSearch?.count ? Number(resolvedSearch.count) || 10 : 10,
+  };
 
   return (
     <CustomPracticeClient
       exams={exams}
       questionMeta={questionMeta}
       isLoggedIn={Boolean(user)}
+      initialFilters={initialFilters}
     />
   );
 }

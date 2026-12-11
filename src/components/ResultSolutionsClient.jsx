@@ -840,6 +840,64 @@ export default function ResultSolutionsClient({
                 </div>
               )}
 
+              {/* #18 Pro Solution Enhancements */}
+              {(q.shortcut_en ||
+                q.shortcut_hi ||
+                q.formula ||
+                q.common_mistake_en ||
+                q.common_mistake_hi ||
+                q.estimated_seconds) && (
+                <div className="mt-3 grid gap-2.5 sm:grid-cols-2">
+                  {(q.shortcut_en || q.shortcut_hi) && (
+                    <div className="rounded-xl border border-orange-200 bg-[#FFF7ED] p-3 text-xs text-[#0E1324]">
+                      <p className="font-extrabold text-[#FF6B00]">
+                        Shortcut / Exam Trick
+                      </p>
+                      <p className="mt-1 leading-relaxed text-slate-700">
+                        {lang === 'hi' && q.shortcut_hi
+                          ? q.shortcut_hi
+                          : q.shortcut_en || q.shortcut_hi}
+                      </p>
+                    </div>
+                  )}
+
+                  {q.formula && (
+                    <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-xs text-[#0E1324]">
+                      <p className="font-extrabold text-[#0E1324]">
+                        Key Formula
+                      </p>
+                      <p className="mt-1 font-mono text-[11px] text-slate-700">
+                        {q.formula}
+                      </p>
+                    </div>
+                  )}
+
+                  {(q.common_mistake_en || q.common_mistake_hi) && (
+                    <div className="rounded-xl border border-rose-200 bg-rose-50/70 p-3 text-xs text-rose-900">
+                      <p className="font-extrabold text-rose-700">
+                        Common Mistake Alert
+                      </p>
+                      <p className="mt-1 leading-relaxed">
+                        {lang === 'hi' && q.common_mistake_hi
+                          ? q.common_mistake_hi
+                          : q.common_mistake_en || q.common_mistake_hi}
+                      </p>
+                    </div>
+                  )}
+
+                  {q.estimated_seconds && (
+                    <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-xs text-slate-600">
+                      <p className="font-extrabold text-[#0E1324]">
+                        Benchmark Solving Time
+                      </p>
+                      <p className="mt-1 font-bold text-[#FF6B00]">
+                        ~{q.estimated_seconds} seconds recommended
+                      </p>
+                    </div>
+                  )}
+                </div>
+              )}
+
               <VideoSolutionToggle url={q.video_solution_url} />
 
               {reportingQuestionId === q.id && (

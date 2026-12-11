@@ -5,8 +5,14 @@ import {
   getUserRole,
   hasServiceRoleKey,
 } from '@/lib/supabase/admin';
+import {
+  canModifyTargetUser,
+  isAdminOrOwner,
+  normalizeRole,
+} from '@/lib/rbac';
+import { logAdminAction } from '@/lib/auditLog';
 
-const ALLOWED_TARGET_ROLES = ['teacher', 'student'];
+const ALLOWED_TARGET_ROLES = ['owner', 'admin', 'editor', 'reviewer', 'student'];
 
 async function findAuthUserByEmail(admin, normalizedEmail) {
   let page = 1;
@@ -43,8 +49,8 @@ export async function POST(request) {
       return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
     }
 
-    const callerRole = await getUserRole(supabase, user.id);
-    if (callerRole !== 'admin') {
+    const callerRole = normalizeRole(await getUserRole(supabase, user.id));
+    if (!isAdminOrOwner(callerRole)) {
       return NextResponse.json({ error: 'Forbidden' }, { status: 403 });
     }
 
@@ -57,11 +63,11 @@ export async function POST(request) {
 
     const body = await request.json();
     const email = String(body?.email || '').trim().toLowerCase();
-    const nextRole = String(body?.role || '').trim().toLowerCase();
+    const nextRole = normalizeRole(body?.role);
 
     if (!email || !ALLOWED_TARGET_ROLES.includes(nextRole)) {
       return NextResponse.json(
-        { error: 'Valid email and role (teacher or student) are required.' },
+        { error: 'Valid email and role are required.' },
         { status: 400 }
       );
     }
@@ -76,28 +82,23 @@ export async function POST(request) {
       );
     }
 
-    if (targetUser.id === user.id) {
-      return NextResponse.json(
-        { error: 'You cannot change your own admin role.' },
-        { status: 400 }
-      );
-    }
-
     const { data: existingProfile } = await admin
       .from('profiles')
       .select('id, role, full_name')
       .eq('id', targetUser.id)
       .maybeSingle();
 
-    const currentRole = existingProfile?.role
-      ? String(existingProfile.role).trim().toLowerCase()
-      : 'student';
+    const currentRole = existingProfile?.role || 'student';
+    const perm = canModifyTargetUser({
+      actorRole: callerRole,
+      actorId: user.id,
+      targetRole: currentRole,
+      targetId: targetUser.id,
+      nextRole,
+    });
 
-    if (currentRole === 'admin') {
-      return NextResponse.json(
-        { error: 'Full admin accounts cannot be downgraded from this panel.' },
-        { status: 400 }
-      );
+    if (!perm.allowed) {
+      return NextResponse.json({ error: perm.reason }, { status: 400 });
     }
 
     if (existingProfile) {
@@ -118,6 +119,15 @@ export async function POST(request) {
         return NextResponse.json({ error: insertErr.message }, { status: 500 });
       }
     }
+
+    await logAdminAction(admin, {
+      actorId: user.id,
+      actorRole: callerRole,
+      action: 'role_updated',
+      entityType: 'profile',
+      entityId: targetUser.id,
+      summary: `Changed role of ${email} to ${nextRole}`,
+    });
 
     return NextResponse.json({
       member: {

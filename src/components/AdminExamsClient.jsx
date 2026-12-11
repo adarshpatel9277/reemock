@@ -27,12 +27,16 @@ export default function AdminExamsClient({ initialCategories, initialExams }) {
   const [catSlug, setCatSlug] = useState('');
   const [catOrder, setCatOrder] = useState(1);
 
-  // Exam Form
+  // Exam Form (#9 Deeper Hierarchy + Official URL + Pattern + Syllabus)
   const [editingExamId, setEditingExamId] = useState(null);
   const [examCatId, setExamCatId] = useState(initialCategories[0]?.id ?? '');
   const [examName, setExamName] = useState('');
   const [examSlug, setExamSlug] = useState('');
   const [examDesc, setExamDesc] = useState('');
+  const [officialSourceUrl, setOfficialSourceUrl] = useState('');
+  const [stagesText, setStagesText] = useState('Tier-1 (Prelims), Tier-2 (Mains)');
+  const [patternSummary, setPatternSummary] = useState('');
+  const [syllabusInput, setSyllabusInput] = useState('[]');
   const [examActive, setExamActive] = useState(true);
 
   function notify(msg, isError = false) {
@@ -132,6 +136,10 @@ export default function AdminExamsClient({ initialCategories, initialExams }) {
     setExamName('');
     setExamSlug('');
     setExamDesc('');
+    setOfficialSourceUrl('');
+    setStagesText('Tier-1 (Prelims), Tier-2 (Mains)');
+    setPatternSummary('');
+    setSyllabusInput('[]');
     setExamActive(true);
   }
 
@@ -141,6 +149,23 @@ export default function AdminExamsClient({ initialCategories, initialExams }) {
     setExamName(exam.name || '');
     setExamSlug(exam.slug || '');
     setExamDesc(exam.description || '');
+    setOfficialSourceUrl(exam.official_source_url || '');
+    setStagesText(
+      Array.isArray(exam.stages_json) && exam.stages_json.length > 0
+        ? exam.stages_json.join(', ')
+        : ''
+    );
+    setPatternSummary(
+      exam.pattern_json?.summary ||
+        (exam.pattern_json && Object.keys(exam.pattern_json).length > 0
+          ? JSON.stringify(exam.pattern_json)
+          : '')
+    );
+    setSyllabusInput(
+      Array.isArray(exam.syllabus_json) && exam.syllabus_json.length > 0
+        ? JSON.stringify(exam.syllabus_json, null, 2)
+        : '[\n  {\n    "stage": "Tier-1",\n    "subject": "Quantitative Aptitude",\n    "topics": ["Percentage", "Ratio", "Profit & Loss"]\n  }\n]'
+    );
     setExamActive(exam.is_active !== false);
   }
 
@@ -148,6 +173,30 @@ export default function AdminExamsClient({ initialCategories, initialExams }) {
     e.preventDefault();
     setBusyId('exam');
     try {
+      let parsedSyllabus = [];
+      try {
+        const tmp = JSON.parse(syllabusInput || '[]');
+        if (Array.isArray(tmp)) parsedSyllabus = tmp;
+      } catch {
+        parsedSyllabus = [];
+      }
+
+      let parsedPattern = {};
+      if (patternSummary.trim().startsWith('{')) {
+        try {
+          parsedPattern = JSON.parse(patternSummary);
+        } catch {
+          parsedPattern = { summary: patternSummary.trim() };
+        }
+      } else if (patternSummary.trim()) {
+        parsedPattern = { summary: patternSummary.trim() };
+      }
+
+      const stagesJson = stagesText
+        .split(',')
+        .map((s) => s.trim())
+        .filter(Boolean);
+
       const res = await fetch('/api/admin/exams', {
         method: editingExamId ? 'PATCH' : 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -159,6 +208,10 @@ export default function AdminExamsClient({ initialCategories, initialExams }) {
             name: examName,
             slug: examSlug,
             description: examDesc,
+            official_source_url: officialSourceUrl,
+            stages_json: stagesJson,
+            pattern_json: parsedPattern,
+            syllabus_json: parsedSyllabus,
             is_active: examActive,
           },
         }),
@@ -378,6 +431,55 @@ export default function AdminExamsClient({ initialCategories, initialExams }) {
               onChange={(e) => setExamDesc(e.target.value)}
               placeholder="One-line exam overview for students"
               className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+            />
+          </AdminField>
+          <div className="grid gap-3 sm:grid-cols-2">
+            <AdminField
+              label="Official Source URL (Optional)"
+              helper="Displayed on the public SEO Exam page."
+            >
+              <input
+                type="url"
+                value={officialSourceUrl}
+                onChange={(e) => setOfficialSourceUrl(e.target.value)}
+                placeholder="https://ssc.gov.in"
+                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              />
+            </AdminField>
+            <AdminField
+              label="Exam Stages (Comma Separated)"
+              helper="e.g. Tier-1, Tier-2, Skill Test"
+            >
+              <input
+                type="text"
+                value={stagesText}
+                onChange={(e) => setStagesText(e.target.value)}
+                placeholder="Tier-1, Tier-2"
+                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              />
+            </AdminField>
+          </div>
+          <AdminField
+            label="Exam Pattern Summary (or JSON)"
+            helper="Appears cleanly inside the Exam Pattern card on /exams/[slug]."
+          >
+            <input
+              type="text"
+              value={patternSummary}
+              onChange={(e) => setPatternSummary(e.target.value)}
+              placeholder="100 Questions • 200 Marks • 60 Minutes • +2 / -0.5 Marking"
+              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+            />
+          </AdminField>
+          <AdminField
+            label="Structured Syllabus JSON (Stage -> Subject -> Topics -> Subtopics)"
+            helper='Example: [{"stage":"Tier-1","subject":"Maths","topics":["Percentage","Ratio"]}]'
+          >
+            <textarea
+              rows={3}
+              value={syllabusInput}
+              onChange={(e) => setSyllabusInput(e.target.value)}
+              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-3 font-mono text-xs text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
             />
           </AdminField>
           <label className="flex items-center gap-2 text-xs font-semibold text-slate-600">

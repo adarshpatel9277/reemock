@@ -1,6 +1,8 @@
 import { NextResponse } from 'next/server';
 import { revalidatePath } from 'next/cache';
 import { requireAdminApi } from '@/lib/adminAuth';
+import { runWithColumnFallback } from '@/lib/dbSafe';
+import { logAdminAction } from '@/lib/auditLog';
 
 function toSlug(text) {
   return String(text || '')
@@ -57,6 +59,14 @@ export async function POST(request) {
       if (error) {
         return NextResponse.json({ error: error.message }, { status: 500 });
       }
+      await logAdminAction(auth.db, {
+        actorId: auth.user.id,
+        actorRole: auth.normalizedRole,
+        action: 'category_created',
+        entityType: 'exam_category',
+        entityId: data.id,
+        summary: `Created exam category "${name}"`,
+      });
       revalidatePath('/', 'layout');
       return NextResponse.json({ category: data }, { status: 201 });
     }
@@ -69,23 +79,44 @@ export async function POST(request) {
       );
     }
 
-    const { data, error } = await auth.db
-      .from('exams')
-      .insert({
-        category_id: payload.category_id,
-        name,
-        slug: toSlug(payload.slug || name),
-        description: payload.description
-          ? String(payload.description).trim()
-          : null,
-        is_active: payload.is_active !== false,
-      })
-      .select('id, category_id, name, slug, description, is_active')
-      .single();
+    const insertPayload = {
+      category_id: payload.category_id,
+      name,
+      slug: toSlug(payload.slug || name),
+      description: payload.description
+        ? String(payload.description).trim()
+        : null,
+      is_active: payload.is_active !== false,
+      official_source_url: payload.official_source_url
+        ? String(payload.official_source_url).trim()
+        : null,
+      stages_json: Array.isArray(payload.stages_json) ? payload.stages_json : [],
+      syllabus_json: Array.isArray(payload.syllabus_json)
+        ? payload.syllabus_json
+        : [],
+      pattern_json:
+        payload.pattern_json && typeof payload.pattern_json === 'object'
+          ? payload.pattern_json
+          : {},
+    };
+
+    const { data, error } = await runWithColumnFallback(
+      insertPayload,
+      (safePayload) =>
+        auth.db.from('exams').insert(safePayload).select('*').single()
+    );
 
     if (error) {
       return NextResponse.json({ error: error.message }, { status: 500 });
     }
+    await logAdminAction(auth.db, {
+      actorId: auth.user.id,
+      actorRole: auth.normalizedRole,
+      action: 'exam_created',
+      entityType: 'exam',
+      entityId: data.id,
+      summary: `Created exam "${name}"`,
+    });
     revalidatePath('/', 'layout');
     return NextResponse.json({ exam: data }, { status: 201 });
   } catch {
@@ -144,18 +175,50 @@ export async function PATCH(request) {
     if (payload.is_active !== undefined) {
       updates.is_active = Boolean(payload.is_active);
     }
+    if (payload.official_source_url !== undefined) {
+      updates.official_source_url = payload.official_source_url
+        ? String(payload.official_source_url).trim()
+        : null;
+    }
+    if (payload.stages_json !== undefined) {
+      updates.stages_json = Array.isArray(payload.stages_json)
+        ? payload.stages_json
+        : [];
+    }
+    if (payload.syllabus_json !== undefined) {
+      updates.syllabus_json = Array.isArray(payload.syllabus_json)
+        ? payload.syllabus_json
+        : [];
+    }
+    if (payload.pattern_json !== undefined) {
+      updates.pattern_json =
+        payload.pattern_json && typeof payload.pattern_json === 'object'
+          ? payload.pattern_json
+          : {};
+    }
 
-    const { data, error } = await auth.db
-      .from('exams')
-      .update(updates)
-      .eq('id', id)
-      .select('id, category_id, name, slug, description, is_active')
-      .single();
+    const { data, error } = await runWithColumnFallback(updates, (safePayload) =>
+      auth.db
+        .from('exams')
+        .update(safePayload)
+        .eq('id', id)
+        .select('*')
+        .single()
+    );
 
     if (error) {
       return NextResponse.json({ error: error.message }, { status: 500 });
     }
+    await logAdminAction(auth.db, {
+      actorId: auth.user.id,
+      actorRole: auth.normalizedRole,
+      action: 'exam_updated',
+      entityType: 'exam',
+      entityId: data.id,
+      summary: `Updated exam "${data.name}"`,
+    });
     revalidatePath('/', 'layout');
+    revalidatePath(`/exams/${data.slug}`);
     return NextResponse.json({ exam: data });
   } catch {
     return NextResponse.json(

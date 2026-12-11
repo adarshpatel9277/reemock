@@ -1,5 +1,6 @@
 import { createClient, getCachedUserProfile } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
+import { isAdminOrOwner } from '@/lib/rbac';
 import AdminTestsClient from '@/components/AdminTestsClient';
 
 export const dynamic = 'force-dynamic';
@@ -31,7 +32,7 @@ export default async function AdminMocksPage() {
       initialExams={examRes.data ?? []}
       initialBatches={batchRes.data ?? []}
       initialTests={testRes.data ?? []}
-      isAdmin={role === 'admin'}
+      isAdmin={isAdminOrOwner(role)}
     />
   );
 }

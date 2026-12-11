@@ -3,11 +3,12 @@
 import { useEffect, useRef } from 'react';
 import { usePathname, useRouter } from 'next/navigation';
 import { createClient } from '@/lib/supabase/client';
+import { isStaffRole } from '@/lib/rbac';
 
 const STORAGE_KEY = 'nullmock_device_token';
 
 function isStaff(role) {
-  return role === 'admin' || role === 'teacher';
+  return isStaffRole(role);
 }
 
 export default function SingleDeviceGuard({ userId, role }) {

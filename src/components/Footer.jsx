@@ -91,12 +91,21 @@ export default function Footer() {
             </a>
           </div>
 
-          <nav className="flex items-center gap-4 text-xs font-medium text-slate-600">
+          <nav className="flex flex-wrap items-center justify-center gap-4 text-xs font-medium text-slate-600">
             <Link href="/about" className="transition hover:text-[#0E1324]">
               About
             </Link>
             <Link href="/privacy" className="transition hover:text-[#0E1324]">
               Privacy
+            </Link>
+            <Link href="/terms" className="transition hover:text-[#0E1324]">
+              Terms
+            </Link>
+            <Link
+              href="/refund-policy"
+              className="transition hover:text-[#0E1324]"
+            >
+              Refund Policy
             </Link>
             <Link href="/contact" className="transition hover:text-[#0E1324]">
               Contact

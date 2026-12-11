@@ -19,6 +19,7 @@ import { createClient, getCachedUserProfile } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import { getActiveEnrollments, hasContentAccess } from '@/lib/access';
 import {
+  aggregateWeakChapters,
   aggregateWeakSections,
   computeGamificationStats,
   computeIstPracticeStreak,
@@ -29,6 +30,7 @@ import { withTimeout } from '@/lib/async';
 import StudentAnalyticsClient from '@/components/StudentAnalyticsClient';
 import FreeTrialBanner from '@/components/FreeTrialBanner';
 import GoogleNameConfirmModal from '@/components/GoogleNameConfirmModal';
+import ResumeUnfinishedBanner from '@/components/ResumeUnfinishedBanner';
 import EmptyStateGraphic from '@/components/graphics/EmptyStateGraphic';
 
 export const dynamic = 'force-dynamic';
@@ -53,6 +55,7 @@ export default async function DashboardPage({ searchParams }) {
     enrollmentsSettled,
     testsSettled,
     attemptsSettled,
+    inProgressSettled,
     dailyQuizSettled,
     paymentsSettled,
   ] = await Promise.allSettled([
@@ -80,6 +83,18 @@ export default async function DashboardPage({ searchParams }) {
         .limit(100),
       8000,
       { data: [], error: null }
+    ),
+    withTimeout(
+      supabase
+        .from('test_attempts')
+        .select('id, test_id, started_at, mock_tests(id, title)')
+        .eq('user_id', user.id)
+        .eq('status', 'in_progress')
+        .order('started_at', { ascending: false })
+        .limit(1)
+        .maybeSingle(),
+      5000,
+      { data: null, error: null }
     ),
     withTimeout(
       supabase
@@ -182,7 +197,12 @@ export default async function DashboardPage({ searchParams }) {
   );
 
   const attemptIds = allSubmittedAttempts.map((a) => a.id);
+  const inProgressAttempt =
+    inProgressSettled.status === 'fulfilled'
+      ? inProgressSettled.value?.data ?? null
+      : null;
   let weakSections = [];
+  let weakChapters = [];
   let mistakeCount = 0;
 
   if (attemptIds.length > 0) {
@@ -190,18 +210,21 @@ export default async function DashboardPage({ searchParams }) {
       supabase
         .from('attempt_answers')
         .select(
-          'attempt_id, question_id, selected_option, questions(id, section_name, correct_option)'
+          'attempt_id, question_id, selected_option, questions(id, section_name, chapter_name, correct_option)'
         )
         .in('attempt_id', attemptIds),
       6000,
       { data: [] }
     );
     weakSections = aggregateWeakSections(answerRows ?? []);
+    weakChapters = aggregateWeakChapters(answerRows ?? []);
     mistakeCount = extractLatestMistakes(
       allSubmittedAttempts,
       answerRows ?? []
     ).length;
   }
+  const weakestChapter = weakChapters[0] ?? null;
+  const weakestSection = weakSections[0] ?? null;
 
   const hasAllAccess = activeEnrollments.some(
     (e) => e.batches?.plan_type === 'all_access_pass'
@@ -225,6 +248,51 @@ export default async function DashboardPage({ searchParams }) {
         showWelcome={showWelcomeGoogle}
       />
       {showTrialBanner && <FreeTrialBanner userLoggedIn />}
+      <ResumeUnfinishedBanner
+        publishedTests={tests}
+        serverInProgress={inProgressAttempt}
+      />
+
+      {/* #5 Smart Revision Recommendation */}
+      {(weakestChapter || weakestSection) && (
+        <div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-xs">
+          <div className="flex items-start gap-3">
+            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#F3F8FF] text-[#0E1324]">
+              <TrendingUp className="h-5 w-5 text-[#FF6B00]" />
+            </div>
+            <div>
+              <span className="rounded-full bg-[#FFF7ED] px-2.5 py-0.5 text-[10px] font-extrabold uppercase tracking-wide text-[#FF6B00]">
+                Recommended Revision
+              </span>
+              <h2 className="mt-1 text-base font-extrabold text-[#0E1324]">
+                Focus Next:{' '}
+                {weakestChapter
+                  ? `${weakestChapter.chapterName} (${weakestChapter.accuracy}% Accuracy)`
+                  : `${weakestSection.sectionName} (${weakestSection.accuracy}% Accuracy)`}
+              </h2>
+              <p className="text-xs text-slate-500">
+                Targeted 10-question adaptive drill generated directly from your
+                lowest-accuracy topic.
+              </p>
+            </div>
+          </div>
+
+          <Link
+            href={
+              weakestChapter
+                ? `/practice?chapter=${encodeURIComponent(
+                    weakestChapter.chapterName
+                  )}&count=10`
+                : `/practice?section=${encodeURIComponent(
+                    weakestSection.sectionName
+                  )}&count=10`
+            }
+            className="inline-flex items-center gap-1.5 rounded-xl bg-[#FF6B00] px-4 py-2.5 text-xs font-bold text-white shadow-xs hover:bg-[#EA580C]"
+          >
+            <span>Revise Weak Chapter (10 Qs) →</span>
+          </Link>
+        </div>
+      )}
 
       {/* Header */}
       <div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">

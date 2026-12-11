@@ -2,6 +2,7 @@ import { createClient, getCachedUser } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import { getActiveEnrollments, hasContentAccess } from '@/lib/access';
 import { getSiteSettings } from '@/lib/siteSettings';
+import { buildQuestionExamLookup } from '@/lib/questionSharing';
 import { withTimeout } from '@/lib/async';
 import PyqLibraryClient from '@/components/PyqLibraryClient';
 import FeatureDisabledNotice from '@/components/FeatureDisabledNotice';
@@ -34,9 +35,7 @@ export default async function PyqPage() {
       withTimeout(
         supabase
           .from('pyq_materials')
-          .select(
-            'id, exam_id, batch_id, title, year, shift, subject, chapter_name, material_type, is_free, exams(name)'
-          )
+          .select('*, exams(name)')
           .order('year', { ascending: false }),
         8000,
         { data: [], error: null }
@@ -97,9 +96,7 @@ export default async function PyqPage() {
         ? withTimeout(
             fallback
               .from('pyq_materials')
-              .select(
-                'id, exam_id, batch_id, title, year, shift, subject, chapter_name, material_type, is_free, exams(name)'
-              )
+              .select('*, exams(name)')
               .order('year', { ascending: false }),
             6000,
             materialsRes
@@ -143,6 +140,8 @@ export default async function PyqPage() {
       shift: item.shift,
       subject: item.subject,
       chapter_name: item.chapter_name ?? '',
+      stage: item.stage ?? '',
+      authenticity: item.authenticity || 'verified_official',
       material_type: item.material_type || 'pyq',
       is_free: item.is_free,
       unlocked,
@@ -180,33 +179,62 @@ export default async function PyqPage() {
     }
   });
 
-  let practiceQuestions = [];
-  const unlockedIds = Array.from(unlockedTestsById.keys());
-  if (unlockedIds.length > 0) {
-    const qClient = fallback ?? supabase;
-    const qRes = await withTimeout(
-      qClient
-        .from('questions')
-        .select(
-          'id, test_id, section_name, chapter_name, topic_name, question_en, question_hi, options_en, options_hi, correct_option, explanation_en, explanation_hi, image_url, video_solution_url'
-        )
-        .in('test_id', unlockedIds)
-        .order('question_order', { ascending: true })
-        .limit(200),
+  const examNameById = new Map(examsData.map((ex) => [ex.id, ex.name]));
+  const qClient = fallback ?? supabase;
+  const [qResSettled, lookupSettled] = await Promise.allSettled([
+    withTimeout(
+      qClient.from('questions').select('*').limit(400),
       6000,
       { data: [] }
-    );
+    ),
+    withTimeout(buildQuestionExamLookup(qClient), 6000, {
+      examIdsByQuestion: new Map(),
+    }),
+  ]);
 
-    practiceQuestions = (qRes?.data ?? []).map((q) => {
-      const parent = unlockedTestsById.get(q.test_id);
+  const rawQuestions =
+    qResSettled.status === 'fulfilled' ? qResSettled.value?.data ?? [] : [];
+  const qLookup =
+    lookupSettled.status === 'fulfilled'
+      ? lookupSettled.value
+      : { examIdsByQuestion: new Map() };
+
+  const practiceQuestions = rawQuestions
+    .filter((q) => {
+      if (
+        q.status &&
+        ['draft', 'pending_review', 'rejected', 'archived'].includes(q.status)
+      ) {
+        return false;
+      }
+      if (q.test_id) {
+        return unlockedTestsById.has(q.test_id);
+      }
+      return true;
+    })
+    .map((q) => {
+      const parent = q.test_id ? unlockedTestsById.get(q.test_id) : null;
+      const mappedExamIds = Array.from(
+        qLookup.examIdsByQuestion.get(q.id) ?? []
+      );
+      if (parent?.exam_id && !mappedExamIds.includes(parent.exam_id)) {
+        mappedExamIds.push(parent.exam_id);
+      }
+      const primaryExamId = parent?.exam_id ?? mappedExamIds[0] ?? null;
       return {
         ...q,
-        exam_id: parent?.exam_id ?? null,
-        examName: parent?.exams?.name ?? '',
-        testTitle: parent?.title ?? '',
+        exam_id: primaryExamId,
+        examIds: mappedExamIds,
+        examName:
+          parent?.exams?.name ??
+          (primaryExamId ? examNameById.get(primaryExamId) || '' : ''),
+        testTitle: parent?.title ?? 'Shared Question Bank',
+        section_name: q.section_name || q.subject || 'General',
+        chapter_name: q.chapter_name || q.topic || '',
+        pyq_stage: q.pyq_stage || '',
+        pyq_authenticity: q.pyq_authenticity || 'verified_official',
       };
     });
-  }
 
   return (
     <PyqLibraryClient

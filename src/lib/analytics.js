@@ -80,6 +80,45 @@ export function aggregateWeakSections(answerRows) {
     .sort((a, b) => a.accuracy - b.accuracy || b.wrong - a.wrong);
 }
 
+export function aggregateWeakChapters(answerRows) {
+  const byChapter = new Map();
+
+  (answerRows ?? []).forEach((row) => {
+    const q = row?.questions;
+    if (!q) return;
+    const chapter = q.chapter_name || q.topic || '';
+    if (!chapter) return;
+
+    if (!byChapter.has(chapter)) {
+      byChapter.set(chapter, {
+        chapterName: chapter,
+        sectionName: q.section_name || 'General',
+        attempted: 0,
+        correct: 0,
+        wrong: 0,
+      });
+    }
+
+    const bucket = byChapter.get(chapter);
+    if (row.selected_option !== null && row.selected_option !== undefined) {
+      bucket.attempted += 1;
+      if (Number(row.selected_option) === Number(q.correct_option)) {
+        bucket.correct += 1;
+      } else {
+        bucket.wrong += 1;
+      }
+    }
+  });
+
+  return Array.from(byChapter.values())
+    .filter((c) => c.attempted > 0)
+    .map((c) => ({
+      ...c,
+      accuracy: Number(((c.correct / c.attempted) * 100).toFixed(1)),
+    }))
+    .sort((a, b) => a.accuracy - b.accuracy || b.wrong - a.wrong);
+}
+
 export function extractLatestMistakes(orderedAttemptsDesc, answerRows) {
   const attemptOrder = new Map();
   const attemptMeta = new Map();

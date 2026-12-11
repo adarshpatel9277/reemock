@@ -2,8 +2,13 @@ import { NextResponse } from 'next/server';
 import { revalidatePath } from 'next/cache';
 import { requireAdminApi } from '@/lib/adminAuth';
 import { extendUserEnrollmentByHours } from '@/lib/enrollments';
-
-const VALID_ROLES = ['student', 'teacher', 'admin'];
+import {
+  ALL_ROLES,
+  canModifyTargetUser,
+  normalizeRole,
+} from '@/lib/rbac';
+import { runWithColumnFallback } from '@/lib/dbSafe';
+import { logAdminAction } from '@/lib/auditLog';
 
 export async function PATCH(request) {
   try {
@@ -21,6 +26,14 @@ export async function PATCH(request) {
       );
     }
 
+    const { data: existingProfile } = await auth.db
+      .from('profiles')
+      .select('id, full_name, role')
+      .eq('id', targetUserId)
+      .maybeSingle();
+
+    const targetCurrentRole = existingProfile?.role || 'student';
+
     if (action === 'reset_trial') {
       const { error } = await auth.db
         .from('profiles')
@@ -30,25 +43,91 @@ export async function PATCH(request) {
       if (error) {
         return NextResponse.json({ error: error.message }, { status: 500 });
       }
+      await logAdminAction(auth.db, {
+        actorId: auth.user.id,
+        actorRole: auth.normalizedRole,
+        action: 'reset_trial',
+        entityType: 'profile',
+        entityId: targetUserId,
+        summary: `Reset 24h free trial for user ${existingProfile?.full_name || targetUserId}`,
+      });
       return NextResponse.json({ trial_used: false });
     }
 
-    const nextRole = String(body?.role || '')
-      .trim()
-      .toLowerCase();
+    if (action === 'suspend' || action === 'restore') {
+      const perm = canModifyTargetUser({
+        actorRole: auth.normalizedRole,
+        actorId: auth.user.id,
+        targetRole: targetCurrentRole,
+        targetId: targetUserId,
+      });
+      if (!perm.allowed) {
+        return NextResponse.json({ error: perm.reason }, { status: 400 });
+      }
+      if (targetUserId === auth.user.id) {
+        return NextResponse.json(
+          { error: 'You cannot suspend your own account.' },
+          { status: 400 }
+        );
+      }
 
-    if (!VALID_ROLES.includes(nextRole)) {
+      const suspending = action === 'suspend';
+      const patch = {
+        is_suspended: suspending,
+        suspended_at: suspending ? new Date().toISOString() : null,
+        suspended_reason: suspending
+          ? String(body?.reason || 'Suspended by administrator').trim()
+          : null,
+      };
+
+      const { data, error } = await runWithColumnFallback(patch, (safePatch) =>
+        auth.db
+          .from('profiles')
+          .update(safePatch)
+          .eq('id', targetUserId)
+          .select('*')
+          .single()
+      );
+
+      if (error) {
+        return NextResponse.json({ error: error.message }, { status: 500 });
+      }
+
+      await logAdminAction(auth.db, {
+        actorId: auth.user.id,
+        actorRole: auth.normalizedRole,
+        action: suspending ? 'user_suspended' : 'user_restored',
+        entityType: 'profile',
+        entityId: targetUserId,
+        summary: `${suspending ? 'Suspended' : 'Restored'} account for ${
+          existingProfile?.full_name || targetUserId
+        }`,
+      });
+
+      revalidatePath('/admin/users');
+      return NextResponse.json({ profile: data });
+    }
+
+    const nextRole = normalizeRole(body?.role);
+    if (!ALL_ROLES.includes(nextRole)) {
       return NextResponse.json(
-        { error: 'Role must be student, teacher, or admin.' },
+        {
+          error:
+            'Role must be owner, admin, editor, reviewer, or student.',
+        },
         { status: 400 }
       );
     }
 
-    if (targetUserId === auth.user.id && nextRole !== 'admin') {
-      return NextResponse.json(
-        { error: 'You cannot downgrade your own admin account.' },
-        { status: 400 }
-      );
+    const perm = canModifyTargetUser({
+      actorRole: auth.normalizedRole,
+      actorId: auth.user.id,
+      targetRole: targetCurrentRole,
+      targetId: targetUserId,
+      nextRole,
+    });
+    if (!perm.allowed) {
+      return NextResponse.json({ error: perm.reason }, { status: 400 });
     }
 
     const { data, error } = await auth.db
@@ -57,12 +136,23 @@ export async function PATCH(request) {
         id: targetUserId,
         role: nextRole,
       })
-      .select('id, full_name, role, target_exam, trial_used')
+      .select('*')
       .single();
 
     if (error) {
       return NextResponse.json({ error: error.message }, { status: 500 });
     }
+
+    await logAdminAction(auth.db, {
+      actorId: auth.user.id,
+      actorRole: auth.normalizedRole,
+      action: 'role_changed',
+      entityType: 'profile',
+      entityId: targetUserId,
+      summary: `Changed role for ${
+        existingProfile?.full_name || targetUserId
+      } from ${targetCurrentRole} to ${nextRole}`,
+    });
 
     revalidatePath('/admin/users');
     return NextResponse.json({ profile: data });
@@ -104,15 +194,27 @@ export async function POST(request) {
       );
     }
 
-    const days = validityDays > 0 ? validityDays : Number(batch.validity_days || 180);
+    const days =
+      validityDays > 0 ? validityDays : Number(batch.validity_days || 180);
     await extendUserEnrollmentByHours(auth.db, userId, batch.id, days * 24);
 
     const { data: enrollment } = await auth.db
       .from('user_enrollments')
-      .select('id, user_id, batch_id, starts_at, expires_at, batches(id, title, plan_type)')
+      .select(
+        'id, user_id, batch_id, starts_at, expires_at, batches(id, title, plan_type)'
+      )
       .eq('user_id', userId)
       .eq('batch_id', batch.id)
       .maybeSingle();
+
+    await logAdminAction(auth.db, {
+      actorId: auth.user.id,
+      actorRole: auth.normalizedRole,
+      action: 'enrollment_granted',
+      entityType: 'user_enrollment',
+      entityId: enrollment?.id || batch.id,
+      summary: `Granted batch "${batch.title}" (${days} days) to user ${userId}`,
+    });
 
     revalidatePath('/admin/users');
     return NextResponse.json({ enrollment }, { status: 201 });
@@ -155,6 +257,15 @@ export async function DELETE(request) {
     if (error) {
       return NextResponse.json({ error: error.message }, { status: 500 });
     }
+
+    await logAdminAction(auth.db, {
+      actorId: auth.user.id,
+      actorRole: auth.normalizedRole,
+      action: 'enrollment_revoked',
+      entityType: 'user_enrollment',
+      entityId: enrollmentId,
+      summary: `Revoked enrollment ${enrollmentId}`,
+    });
 
     revalidatePath('/admin/users');
     return NextResponse.json({ deleted: true });

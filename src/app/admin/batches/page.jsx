@@ -1,6 +1,7 @@
 import { redirect } from 'next/navigation';
 import { createClient, getCachedUserProfile } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
+import { isAdminOrOwner } from '@/lib/rbac';
 import AdminBatchesClient from '@/components/AdminBatchesClient';
 
 export const dynamic = 'force-dynamic';
@@ -10,7 +11,7 @@ export default async function AdminBatchesPage() {
   if (!user) {
     redirect('/login?next=/admin/batches');
   }
-  if (role !== 'admin') {
+  if (!isAdminOrOwner(role)) {
     redirect('/admin');
   }
 

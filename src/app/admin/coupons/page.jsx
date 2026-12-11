@@ -1,6 +1,7 @@
 import { redirect } from 'next/navigation';
 import { createClient, getCachedUserProfile } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
+import { isAdminOrOwner } from '@/lib/rbac';
 import AdminCouponsClient from '@/components/AdminCouponsClient';
 
 export const dynamic = 'force-dynamic';
@@ -10,7 +11,7 @@ export default async function AdminCouponsPage() {
   if (!user) {
     redirect('/login?next=/admin/coupons');
   }
-  if (role !== 'admin') {
+  if (!isAdminOrOwner(role)) {
     redirect('/admin');
   }
 

@@ -190,3 +190,122 @@ export function buildSampleCsvContent() {
   // UTF-8 BOM ensures Excel renders Hindi Devanagari characters properly.
   return `\uFEFF${headerLine}\r\n${dataLine}\r\n`;
 }
+
+/**
+ * Validates raw parsed JSON or Spreadsheet rows for the Guided Bulk Import Wizard (#11),
+ * returning `{ validRows, errorRows }` row-by-row with #10/#18/#19 optional metadata preserved.
+ */
+export function validateImportRowsWithReport(rawRows, { isJson = false } = {}) {
+  const validRows = [];
+  const errorRows = [];
+
+  if (!Array.isArray(rawRows) || rawRows.length === 0) {
+    return {
+      validRows: [],
+      errorRows: [{ rowNumber: 1, reason: 'File contains zero question rows.' }],
+    };
+  }
+
+  rawRows.forEach((raw, idx) => {
+    const rowNumber = isJson ? idx + 1 : idx + 2;
+    const isBlank =
+      !raw ||
+      Object.values(raw).every((v) => String(v ?? '').trim() === '');
+    if (isBlank) return;
+
+    const qEn = String(raw.question_en ?? '').trim();
+    const optsEn = isJson && Array.isArray(raw.options_en)
+      ? raw.options_en.slice(0, 4).map((o) => String(o ?? '').trim())
+      : [
+          String(raw.option_a_en ?? '').trim(),
+          String(raw.option_b_en ?? '').trim(),
+          String(raw.option_c_en ?? '').trim(),
+          String(raw.option_d_en ?? '').trim(),
+        ];
+
+    if (!qEn) {
+      errorRows.push({
+        rowNumber,
+        question_en: '(empty)',
+        reason: 'Missing question_en statement.',
+      });
+      return;
+    }
+
+    if (optsEn.length !== 4 || optsEn.some((o) => !o)) {
+      errorRows.push({
+        rowNumber,
+        question_en: qEn.slice(0, 60),
+        reason: 'Requires all 4 non-empty English options (A, B, C, D).',
+      });
+      return;
+    }
+
+    const correctIdx = parseCorrectOption(raw.correct_option);
+    if (correctIdx < 0 || correctIdx > 3) {
+      errorRows.push({
+        rowNumber,
+        question_en: qEn.slice(0, 60),
+        reason: `Invalid correct_option "${raw.correct_option ?? ''}" (expected A-D or 0-3).`,
+      });
+      return;
+    }
+
+    const optsHi = isJson && Array.isArray(raw.options_hi)
+      ? raw.options_hi.slice(0, 4).map((o) => String(o ?? '').trim())
+      : [
+          String(raw.option_a_hi ?? '').trim(),
+          String(raw.option_b_hi ?? '').trim(),
+          String(raw.option_c_hi ?? '').trim(),
+          String(raw.option_d_hi ?? '').trim(),
+        ];
+
+    const diff = String(raw.difficulty ?? 'moderate').trim().toLowerCase();
+    const safeDiff = ['easy', 'moderate', 'hard'].includes(diff)
+      ? diff
+      : 'moderate';
+
+    const subjectVal =
+      String(raw.subject || raw.section_name || '').trim() || 'General';
+    const topicVal = cleanOptionalText(raw.topic || raw.chapter_name);
+    const subtopicVal = cleanOptionalText(raw.subtopic || raw.topic_name);
+
+    validRows.push({
+      section_name: subjectVal,
+      subject: subjectVal,
+      chapter_name: topicVal,
+      topic: topicVal,
+      topic_name: subtopicVal,
+      subtopic: subtopicVal,
+      question_order: Number(raw.question_order) || idx + 1,
+      question_en: qEn,
+      question_hi: cleanOptionalText(raw.question_hi),
+      options_en: optsEn,
+      options_hi: optsHi.some(Boolean) ? optsHi : null,
+      correct_option: correctIdx,
+      explanation_en: cleanOptionalText(raw.explanation_en),
+      explanation_hi: cleanOptionalText(raw.explanation_hi),
+      image_url: cleanOptionalText(raw.image_url),
+      video_solution_url: cleanOptionalText(raw.video_solution_url),
+      difficulty: safeDiff,
+      shortcut_en: cleanOptionalText(raw.shortcut_en),
+      shortcut_hi: cleanOptionalText(raw.shortcut_hi),
+      formula: cleanOptionalText(raw.formula),
+      common_mistake_en: cleanOptionalText(raw.common_mistake_en),
+      common_mistake_hi: cleanOptionalText(raw.common_mistake_hi),
+      estimated_seconds: raw.estimated_seconds
+        ? Math.max(5, Number(raw.estimated_seconds) || 45)
+        : null,
+      is_pyq: Boolean(raw.is_pyq || raw.pyq_year),
+      pyq_year: raw.pyq_year ? Number(raw.pyq_year) : null,
+      pyq_stage: cleanOptionalText(raw.pyq_stage),
+      pyq_shift: cleanOptionalText(raw.pyq_shift),
+      pyq_authenticity:
+        raw.pyq_authenticity === 'pattern_practice'
+          ? 'pattern_practice'
+          : 'verified_official',
+    });
+  });
+
+  return { validRows, errorRows };
+}

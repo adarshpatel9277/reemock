@@ -15,6 +15,7 @@ import ReeMockLogo from '@/components/ReeMockLogo';
 import SignOutButton from '@/components/SignOutButton';
 import UserAvatar from '@/components/UserAvatar';
 import { useSiteSettings } from '@/components/SiteSettingsContext';
+import { getRoleDisplayLabel, isStaffRole } from '@/lib/rbac';
 
 export default function NavbarClient({
   isLoggedIn = false,
@@ -28,7 +29,7 @@ export default function NavbarClient({
   const [mockMenuOpen, setMockMenuOpen] = useState(false);
 
   const flags = settings.feature_flags || {};
-  const isStaff = role === 'admin' || role === 'teacher';
+  const isStaff = isStaffRole(role);
   const isMockActive =
     pathname?.startsWith('/mocks') ||
     pathname?.startsWith('/practice') ||
@@ -201,7 +202,7 @@ export default function NavbarClient({
                   className="inline-flex items-center gap-1 rounded-full border border-orange-200 bg-orange-50 px-3 py-1.5 text-xs font-semibold text-[#FF6B00] transition hover:bg-orange-100"
                 >
                   <ShieldCheck className="h-3.5 w-3.5" />
-                  <span>{role === 'admin' ? 'Admin' : 'Teacher'}</span>
+                  <span>{getRoleDisplayLabel(role)}</span>
                 </Link>
               )}
               <Link
@@ -371,7 +372,7 @@ export default function NavbarClient({
                     onClick={() => setMobileOpen(false)}
                     className="rounded-lg bg-orange-50 px-3 py-2 font-semibold text-[#FF6B00]"
                   >
-                    {role === 'admin' ? 'Admin Panel' : 'Teacher Panel'}
+                    {getRoleDisplayLabel(role)} Panel
                   </Link>
                 )}
                 <div className="pt-2">

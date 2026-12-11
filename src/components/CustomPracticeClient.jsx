@@ -6,12 +6,14 @@ import {
   ArrowLeft,
   ArrowRight,
   Award,
+  Check,
   CheckCircle2,
   Clock,
   Info,
   Languages,
   Play,
   RotateCcw,
+  Share2,
   SlidersHorizontal,
   Sparkles,
   Video,
@@ -28,6 +30,13 @@ const TIMER_OPTIONS = [
   { label: 'No Timer', minutes: 0 },
 ];
 
+const POOL_OPTIONS = [
+  { key: 'all', label: 'All Questions' },
+  { key: 'wrong', label: 'My Wrong Questions' },
+  { key: 'unattempted', label: 'Unattempted Questions' },
+  { key: 'bookmarked', label: 'My Bookmarked Questions' },
+];
+
 function formatTime(totalSeconds) {
   const safe = Math.max(0, Math.floor(totalSeconds));
   const mins = Math.floor(safe / 60);
@@ -35,46 +44,105 @@ function formatTime(totalSeconds) {
   return `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
 }
 
+function ProSolutionCards({ q, lang }) {
+  const shortcut =
+    lang === 'hi' && q.shortcut_hi ? q.shortcut_hi : q.shortcut_en || q.shortcut_hi;
+  const mistake =
+    lang === 'hi' && q.common_mistake_hi
+      ? q.common_mistake_hi
+      : q.common_mistake_en || q.common_mistake_hi;
+
+  if (!shortcut && !q.formula && !mistake && !q.estimated_seconds) return null;
+
+  return (
+    <div className="mt-3 grid gap-2.5 sm:grid-cols-2">
+      {shortcut && (
+        <div className="rounded-xl border border-orange-200 bg-[#FFF7ED] p-3 text-xs text-[#0E1324]">
+          <p className="font-extrabold text-[#FF6B00]">Shortcut / Trick</p>
+          <p className="mt-1 leading-relaxed text-slate-700">{shortcut}</p>
+        </div>
+      )}
+      {q.formula && (
+        <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-xs text-[#0E1324]">
+          <p className="font-extrabold text-[#0E1324]">Key Formula</p>
+          <p className="mt-1 font-mono text-[11px] text-slate-700">{q.formula}</p>
+        </div>
+      )}
+      {mistake && (
+        <div className="rounded-xl border border-rose-200 bg-rose-50/70 p-3 text-xs text-rose-900">
+          <p className="font-extrabold text-rose-700">Common Mistake Alert</p>
+          <p className="mt-1 leading-relaxed">{mistake}</p>
+        </div>
+      )}
+      {q.estimated_seconds && (
+        <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-xs text-slate-600">
+          <p className="font-extrabold text-[#0E1324]">Ideal Solving Time</p>
+          <p className="mt-1 font-bold text-[#FF6B00]">
+            ~{q.estimated_seconds} seconds
+          </p>
+        </div>
+      )}
+    </div>
+  );
+}
+
 export default function CustomPracticeClient({
   exams = [],
   questionMeta = [],
   isLoggedIn = false,
+  initialFilters = null,
+  initialSharedTest = null,
 }) {
-  // Configurator State
-  const [examId, setExamId] = useState('all');
-  const [section, setSection] = useState('all');
-  const [chapter, setChapter] = useState('all');
-  const [questionCount, setQuestionCount] = useState(10);
-  const [timerMinutes, setTimerMinutes] = useState(10);
-  const [practiceMode, setPracticeMode] = useState('learning'); // 'exam' | 'learning'
+  const [examId, setExamId] = useState(initialFilters?.examId || 'all');
+  const [section, setSection] = useState(initialFilters?.section || 'all');
+  const [chapter, setChapter] = useState(initialFilters?.chapter || 'all');
+  const [difficulty, setDifficulty] = useState(
+    initialFilters?.difficulty || 'all'
+  );
+  const [poolMode, setPoolMode] = useState(initialFilters?.pool || 'all');
+  const [questionCount, setQuestionCount] = useState(
+    QUESTION_COUNTS.includes(initialFilters?.count) ? initialFilters.count : 10
+  );
+  const [timerMinutes, setTimerMinutes] = useState(
+    initialSharedTest?.config?.timerMinutes ?? 10
+  );
+  const [practiceMode, setPracticeMode] = useState(
+    initialSharedTest?.config?.practiceMode || 'learning'
+  );
 
-  // Session State
-  const [phase, setPhase] = useState('config'); // 'config' | 'active' | 'summary'
+  const [phase, setPhase] = useState(initialSharedTest ? 'active' : 'config');
   const [generating, setGenerating] = useState(false);
   const [notice, setNotice] = useState('');
   const [errorMsg, setErrorMsg] = useState('');
 
-  const [questions, setQuestions] = useState([]);
+  const [questions, setQuestions] = useState(initialSharedTest?.questions ?? []);
   const [currentIndex, setCurrentIndex] = useState(0);
   const [answers, setAnswers] = useState({});
   const [marked, setMarked] = useState({});
   const [lang, setLang] = useState('en');
-  const [secondsValue, setSecondsValue] = useState(0); // countdown if timerMinutes > 0, else elapsed
+  const [secondsValue, setSecondsValue] = useState(
+    (initialSharedTest?.config?.timerMinutes ?? 0) * 60
+  );
   const [elapsedSeconds, setElapsedSeconds] = useState(0);
   const [expandedVideoIds, setExpandedVideoIds] = useState({});
+
+  // Shareable Practice URL state (#4)
+  const [sharing, setSharing] = useState(false);
+  const [sharedUrl, setSharedUrl] = useState('');
+  const [copiedShare, setCopiedShare] = useState(false);
 
   const sectionOptions = useMemo(() => {
     const filtered =
       examId === 'all'
         ? questionMeta
-        : questionMeta.filter((m) => m.examId === examId);
+        : questionMeta.filter((m) => (m.examIds || []).includes(examId));
     const set = new Set(filtered.map((m) => m.section).filter(Boolean));
     return Array.from(set).sort((a, b) => a.localeCompare(b));
   }, [questionMeta, examId]);
 
   const chapterOptions = useMemo(() => {
     const filtered = questionMeta.filter((m) => {
-      if (examId !== 'all' && m.examId !== examId) return false;
+      if (examId !== 'all' && !(m.examIds || []).includes(examId)) return false;
       if (section !== 'all' && m.section !== section) return false;
       return Boolean(m.chapter);
     });
@@ -84,7 +152,7 @@ export default function CustomPracticeClient({
 
   const matchingAvailableCount = useMemo(() => {
     return questionMeta.filter((m) => {
-      if (examId !== 'all' && m.examId !== examId) return false;
+      if (examId !== 'all' && !(m.examIds || []).includes(examId)) return false;
       if (section !== 'all' && m.section !== section) return false;
       if (chapter !== 'all' && m.chapter !== chapter) return false;
       return true;
@@ -107,6 +175,7 @@ export default function CustomPracticeClient({
     setGenerating(true);
     setErrorMsg('');
     setNotice('');
+    setSharedUrl('');
 
     try {
       const res = await fetch('/api/practice/generate', {
@@ -116,6 +185,8 @@ export default function CustomPracticeClient({
           examId,
           section,
           chapter,
+          difficulty,
+          pool: poolMode,
           count: questionCount,
           mode: practiceMode,
         }),
@@ -152,7 +223,39 @@ export default function CustomPracticeClient({
     }
   }
 
-  // Active session timer
+  async function handleShareTest() {
+    if (questions.length === 0) return;
+    setSharing(true);
+    try {
+      const res = await fetch('/api/practice/share', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          title:
+            chapter !== 'all'
+              ? `${chapter} Practice Set (${questions.length} Qs)`
+              : section !== 'all'
+                ? `${section} Practice Set (${questions.length} Qs)`
+                : `Custom ReeMock Practice Set (${questions.length} Qs)`,
+          configJson: { timerMinutes, practiceMode, difficulty, poolMode },
+          questionIds: questions.map((q) => q.id),
+        }),
+      });
+      const data = await res.json();
+      if (!res.ok || !data?.shareUrl) {
+        setErrorMsg(data?.error || 'Could not generate share link.');
+        return;
+      }
+      const fullUrl = `${window.location.origin}${data.shareUrl}`;
+      setSharedUrl(fullUrl);
+      navigator.clipboard?.writeText(fullUrl).catch(() => {});
+      setCopiedShare(true);
+      window.setTimeout(() => setCopiedShare(false), 3000);
+    } finally {
+      setSharing(false);
+    }
+  }
+
   useEffect(() => {
     if (phase !== 'active') return undefined;
     const id = window.setInterval(() => {
@@ -181,13 +284,9 @@ export default function CustomPracticeClient({
     let skipped = 0;
     questions.forEach((q) => {
       const sel = answers[q.id];
-      if (sel === undefined || sel === null) {
-        skipped += 1;
-      } else if (Number(sel) === Number(q.correct_option)) {
-        correct += 1;
-      } else {
-        wrong += 1;
-      }
+      if (sel === undefined || sel === null) skipped += 1;
+      else if (Number(sel) === Number(q.correct_option)) correct += 1;
+      else wrong += 1;
     });
     const attempted = correct + wrong;
     const accuracy =
@@ -229,6 +328,7 @@ export default function CustomPracticeClient({
     setMarked({});
     setNotice('');
     setErrorMsg('');
+    setSharedUrl('');
   }
 
   // ======================== VIEW 1: CONFIGURATOR ========================
@@ -239,14 +339,14 @@ export default function CustomPracticeClient({
           <div>
             <span className="inline-flex items-center gap-1.5 rounded-full bg-[#FFF7ED] px-3 py-1 text-xs font-bold text-[#FF6B00]">
               <SlidersHorizontal className="h-3.5 w-3.5" />
-              Custom Drill Generator
+              Smart Practice Generator (#17 + #21)
             </span>
             <h1 className="mt-3 text-2xl font-extrabold text-[#0E1324] sm:text-3xl">
               Custom Practice Test Builder
             </h1>
             <p className="mt-1 text-sm text-slate-600">
-              Mix real questions by Exam, Section, and Chapter with your choice
-              of timer and instant feedback mode.
+              Filter by Exam, Subject, Chapter, Difficulty, or your Wrong &amp;
+              Bookmarked pools and generate shareable drills.
             </p>
           </div>
           <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-4 py-2.5 text-right">
@@ -262,8 +362,8 @@ export default function CustomPracticeClient({
         {!isLoggedIn && (
           <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-blue-200 bg-[#F3F8FF] px-5 py-3.5 text-xs font-medium text-[#0E1324]">
             <span>
-              Practicing free questions as a guest. Sign in to include your paid
-              batch question banks in custom drills.
+              Practicing free questions as a guest. Sign in to unlock My Wrong,
+              Unattempted &amp; Bookmarked smart filters.
             </span>
             <Link
               href="/login?next=/practice"
@@ -284,7 +384,7 @@ export default function CustomPracticeClient({
           onSubmit={handleStartPractice}
           className="space-y-6 rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-sm"
         >
-          <div className="grid gap-5 md:grid-cols-3">
+          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             <div>
               <label className="mb-1.5 block text-xs font-bold uppercase tracking-wide text-[#0E1324]">
                 1. Target Exam
@@ -292,7 +392,7 @@ export default function CustomPracticeClient({
               <select
                 value={examId}
                 onChange={(e) => handleExamChange(e.target.value)}
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324]"
               >
                 <option value="all">All Exams</option>
                 {exams.map((ex) => (
@@ -305,14 +405,14 @@ export default function CustomPracticeClient({
 
             <div>
               <label className="mb-1.5 block text-xs font-bold uppercase tracking-wide text-[#0E1324]">
-                2. Section / Subject
+                2. Subject / Section
               </label>
               <select
                 value={section}
                 onChange={(e) => handleSectionChange(e.target.value)}
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324]"
               >
-                <option value="all">All Sections</option>
+                <option value="all">All Subjects</option>
                 {sectionOptions.map((sec) => (
                   <option key={sec} value={sec}>
                     {sec}
@@ -323,12 +423,12 @@ export default function CustomPracticeClient({
 
             <div>
               <label className="mb-1.5 block text-xs font-bold uppercase tracking-wide text-[#0E1324]">
-                3. Chapter Focus
+                3. Chapter / Topic
               </label>
               <select
                 value={chapter}
                 onChange={(e) => setChapter(e.target.value)}
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324]"
               >
                 <option value="all">All Chapters</option>
                 {chapterOptions.map((ch) => (
@@ -338,12 +438,55 @@ export default function CustomPracticeClient({
                 ))}
               </select>
             </div>
+
+            <div>
+              <label className="mb-1.5 block text-xs font-bold uppercase tracking-wide text-[#0E1324]">
+                4. Difficulty Level
+              </label>
+              <select
+                value={difficulty}
+                onChange={(e) => setDifficulty(e.target.value)}
+                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324]"
+              >
+                <option value="all">Mixed Difficulty</option>
+                <option value="easy">Easy Only</option>
+                <option value="moderate">Moderate Only</option>
+                <option value="hard">Hard Only</option>
+              </select>
+            </div>
+          </div>
+
+          {/* #21 Smart Question Pool */}
+          <div className="border-t border-slate-100 pt-5">
+            <label className="mb-2 block text-xs font-bold uppercase tracking-wide text-[#0E1324]">
+              5. Smart Source Pool (#21)
+            </label>
+            <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
+              {POOL_OPTIONS.map((opt) => {
+                const locked = opt.key !== 'all' && !isLoggedIn;
+                return (
+                  <button
+                    key={opt.key}
+                    type="button"
+                    disabled={locked}
+                    onClick={() => setPoolMode(opt.key)}
+                    className={`rounded-xl border px-3 py-2.5 text-xs font-bold transition ${
+                      poolMode === opt.key
+                        ? 'border-[#FF6B00] bg-[#FFF7ED] text-[#FF6B00]'
+                        : 'border-[#E2E8F0] bg-[#F8FAFC] text-[#0E1324] hover:border-slate-300 disabled:opacity-45'
+                    }`}
+                  >
+                    {opt.label}
+                  </button>
+                );
+              })}
+            </div>
           </div>
 
           <div className="grid gap-6 border-t border-slate-100 pt-5 md:grid-cols-2">
             <div>
               <label className="mb-2 block text-xs font-bold uppercase tracking-wide text-[#0E1324]">
-                4. Number of Questions
+                6. Number of Questions
               </label>
               <div className="grid grid-cols-3 gap-2">
                 {QUESTION_COUNTS.map((cnt) => (
@@ -354,7 +497,7 @@ export default function CustomPracticeClient({
                     className={`rounded-xl border px-4 py-2.5 text-sm font-bold transition-colors ${
                       questionCount === cnt
                         ? 'border-[#FF6B00] bg-[#FFF7ED] text-[#FF6B00]'
-                        : 'border-[#E2E8F0] bg-[#F8FAFC] text-[#0E1324] hover:border-slate-300'
+                        : 'border-[#E2E8F0] bg-[#F8FAFC] text-[#0E1324]'
                     }`}
                   >
                     {cnt} Questions
@@ -365,7 +508,7 @@ export default function CustomPracticeClient({
 
             <div>
               <label className="mb-2 block text-xs font-bold uppercase tracking-wide text-[#0E1324]">
-                5. Timer Mode
+                7. Timer Mode
               </label>
               <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
                 {TIMER_OPTIONS.map((opt) => (
@@ -376,7 +519,7 @@ export default function CustomPracticeClient({
                     className={`rounded-xl border px-3 py-2.5 text-xs font-bold transition-colors ${
                       timerMinutes === opt.minutes
                         ? 'border-[#FF6B00] bg-[#FFF7ED] text-[#FF6B00]'
-                        : 'border-[#E2E8F0] bg-[#F8FAFC] text-[#0E1324] hover:border-slate-300'
+                        : 'border-[#E2E8F0] bg-[#F8FAFC] text-[#0E1324]'
                     }`}
                   >
                     {opt.label}
@@ -388,7 +531,7 @@ export default function CustomPracticeClient({
 
           <div className="border-t border-slate-100 pt-5">
             <label className="mb-2 block text-xs font-bold uppercase tracking-wide text-[#0E1324]">
-              6. Practice Mode
+              8. Practice Mode
             </label>
             <div className="grid gap-3 sm:grid-cols-2">
               <button
@@ -397,15 +540,14 @@ export default function CustomPracticeClient({
                 className={`rounded-xl border p-4 text-left transition-colors ${
                   practiceMode === 'learning'
                     ? 'border-[#FF6B00] bg-[#FFF7ED]'
-                    : 'border-[#E2E8F0] bg-[#F8FAFC] hover:border-slate-300'
+                    : 'border-[#E2E8F0] bg-[#F8FAFC]'
                 }`}
               >
                 <p className="text-sm font-extrabold text-[#0E1324]">
                   Learning Mode — Instant Answer Check
                 </p>
                 <p className="mt-1 text-xs text-slate-600">
-                  See whether your answer is right immediately after clicking
-                  with full bilingual explanation.
+                  Instant right/wrong validation with formulas, shortcuts, and bilingual solutions.
                 </p>
               </button>
 
@@ -415,15 +557,14 @@ export default function CustomPracticeClient({
                 className={`rounded-xl border p-4 text-left transition-colors ${
                   practiceMode === 'exam'
                     ? 'border-[#FF6B00] bg-[#FFF7ED]'
-                    : 'border-[#E2E8F0] bg-[#F8FAFC] hover:border-slate-300'
+                    : 'border-[#E2E8F0] bg-[#F8FAFC]'
                 }`}
               >
                 <p className="text-sm font-extrabold text-[#0E1324]">
                   Exam Mode — Submit at End
                 </p>
                 <p className="mt-1 text-xs text-slate-600">
-                  Simulate real CBT flow with Mark for Review and view full
-                  scorecard once finished.
+                  Full CBT workflow with Mark for Review and scorecard breakdown at submission.
                 </p>
               </button>
             </div>
@@ -434,8 +575,9 @@ export default function CustomPracticeClient({
               <div className="flex items-center gap-2 rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-xs font-medium text-amber-800">
                 <Info className="h-4 w-4 shrink-0" />
                 <span>
-                  Only {matchingAvailableCount} questions exist for this filter
-                  right now. Starting will load all {matchingAvailableCount}.
+                  Only {matchingAvailableCount} questions match this Exam /
+                  Section / Chapter filter. Starting will load all{' '}
+                  {matchingAvailableCount}.
                 </span>
               </div>
             )}
@@ -447,8 +589,7 @@ export default function CustomPracticeClient({
                 No Questions Found for This Combination
               </p>
               <p className="mt-1 text-xs text-slate-500">
-                Switch Chapter or Section back to &ldquo;All&rdquo; to broaden
-                your practice pool.
+                Reset Chapter or Exam filter back to &ldquo;All&rdquo; to broaden your set.
               </p>
             </div>
           )}
@@ -501,19 +642,39 @@ export default function CustomPracticeClient({
 
     return (
       <div className="space-y-4">
-        {/* Top Runner Header */}
         <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-[#E2E8F0] bg-white px-5 py-3.5 shadow-sm">
           <div className="flex flex-wrap items-center gap-2.5">
             <span className="rounded-full bg-[#FFF7ED] px-3 py-1 text-xs font-bold text-[#FF6B00]">
-              {practiceMode === 'learning' ? 'Learning Mode' : 'Exam Mode'}
+              {initialSharedTest ? initialSharedTest.title : practiceMode === 'learning' ? 'Learning Mode' : 'Exam Mode'}
             </span>
             <span className="text-xs font-semibold text-slate-600">
               Question {currentIndex + 1} of {questions.length}
             </span>
           </div>
 
-          <div className="flex flex-wrap items-center gap-2.5">
-            {/* Bilingual toggle strictly inside Practice / Mock UI */}
+          <div className="flex flex-wrap items-center gap-2">
+            {/* #4 Share Custom Practice Test Button */}
+            {!initialSharedTest && (
+              <button
+                type="button"
+                disabled={sharing}
+                onClick={handleShareTest}
+                className="inline-flex items-center gap-1.5 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-1.5 text-xs font-bold text-[#0E1324] hover:border-[#FF6B00] hover:text-[#FF6B00]"
+              >
+                {copiedShare ? (
+                  <>
+                    <Check className="h-3.5 w-3.5 text-emerald-600" />
+                    <span>Link Copied!</span>
+                  </>
+                ) : (
+                  <>
+                    <Share2 className="h-3.5 w-3.5 text-[#FF6B00]" />
+                    <span>{sharing ? 'Saving...' : 'Share This Test'}</span>
+                  </>
+                )}
+              </button>
+            )}
+
             <button
               type="button"
               onClick={() => setLang((prev) => (prev === 'en' ? 'hi' : 'en'))}
@@ -542,6 +703,14 @@ export default function CustomPracticeClient({
           </div>
         </div>
 
+        {sharedUrl && (
+          <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-2.5 text-xs text-emerald-900">
+            <span className="truncate font-semibold">
+              Shareable link ready: <code>{sharedUrl}</code>
+            </span>
+          </div>
+        )}
+
         {notice && (
           <div className="rounded-xl border border-blue-200 bg-[#F3F8FF] px-4 py-2.5 text-xs font-medium text-[#0E1324]">
             {notice}
@@ -549,7 +718,6 @@ export default function CustomPracticeClient({
         )}
 
         <div className="grid gap-5 lg:grid-cols-12">
-          {/* Question Card */}
           <div className="space-y-5 rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-sm lg:col-span-8">
             <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3">
               <div className="flex flex-wrap items-center gap-2 text-xs">
@@ -563,9 +731,22 @@ export default function CustomPracticeClient({
                 )}
               </div>
               <span className="text-xs font-semibold text-slate-400">
-                {currentQuestion.exam_name}
+                {currentQuestion.exam_name || 'Shared Bank'}
               </span>
             </div>
+
+            {(currentQuestion.passage_en || currentQuestion.passage_hi) && (
+              <div className="rounded-xl border border-blue-200 bg-[#F3F8FF] p-4 text-xs leading-relaxed text-[#0E1324]">
+                <p className="mb-1 text-[11px] font-extrabold uppercase text-blue-700">
+                  Directions / Passage
+                </p>
+                <p className="whitespace-pre-wrap">
+                  {lang === 'hi' && currentQuestion.passage_hi
+                    ? currentQuestion.passage_hi
+                    : currentQuestion.passage_en || currentQuestion.passage_hi}
+                </p>
+              </div>
+            )}
 
             <p className="text-base font-semibold leading-relaxed text-[#0E1324]">
               {qText}
@@ -627,17 +808,20 @@ export default function CustomPracticeClient({
             </div>
 
             {showInstantSolution && (
-              <div className="rounded-xl border border-emerald-200 bg-emerald-50/70 p-4 text-sm text-[#0E1324]">
-                <p className="text-xs font-extrabold uppercase tracking-wide text-emerald-800">
-                  Explanation (Correct Answer:{' '}
-                  {String.fromCharCode(
-                    65 + Number(currentQuestion.correct_option)
-                  )}
-                  )
-                </p>
-                <p className="mt-1.5 text-sm leading-relaxed text-slate-700">
-                  {expText || 'No detailed explanation provided.'}
-                </p>
+              <div className="space-y-3">
+                <div className="rounded-xl border border-emerald-200 bg-emerald-50/70 p-4 text-sm text-[#0E1324]">
+                  <p className="text-xs font-extrabold uppercase tracking-wide text-emerald-800">
+                    Explanation (Correct Answer:{' '}
+                    {String.fromCharCode(
+                      65 + Number(currentQuestion.correct_option)
+                    )}
+                    )
+                  </p>
+                  <p className="mt-1.5 text-sm leading-relaxed text-slate-700">
+                    {expText || 'No detailed explanation provided.'}
+                  </p>
+                </div>
+                <ProSolutionCards q={currentQuestion} lang={lang} />
               </div>
             )}
 
@@ -703,7 +887,6 @@ export default function CustomPracticeClient({
             </div>
           </div>
 
-          {/* Right Question Palette */}
           <aside className="rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-sm lg:col-span-4">
             <h2 className="text-sm font-extrabold text-[#0E1324]">
               Question Palette
@@ -766,6 +949,17 @@ export default function CustomPracticeClient({
           </div>
 
           <div className="flex flex-wrap items-center gap-2">
+            {!initialSharedTest && (
+              <button
+                type="button"
+                disabled={sharing}
+                onClick={handleShareTest}
+                className="inline-flex items-center gap-1.5 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-xs font-bold text-[#0E1324] hover:border-[#FF6B00]"
+              >
+                <Share2 className="h-3.5 w-3.5 text-[#FF6B00]" />
+                <span>{copiedShare ? 'Share Link Copied!' : 'Share Set'}</span>
+              </button>
+            )}
             <button
               type="button"
               onClick={() => setLang((prev) => (prev === 'en' ? 'hi' : 'en'))}
@@ -787,9 +981,7 @@ export default function CustomPracticeClient({
 
         <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-4">
-            <p className="text-xs font-semibold text-slate-500">
-              Score (Correct)
-            </p>
+            <p className="text-xs font-semibold text-slate-500">Score (Correct)</p>
             <p className="mt-1 text-2xl font-extrabold text-[#0E1324]">
               {summaryStats.correct} / {summaryStats.total}
             </p>
@@ -826,8 +1018,10 @@ export default function CustomPracticeClient({
         {questions.map((q, idx) => {
           const userOpt = answers[q.id];
           const isSkipped = userOpt === undefined || userOpt === null;
-          const isRight = !isSkipped && Number(userOpt) === Number(q.correct_option);
-          const qText = lang === 'hi' && q.question_hi ? q.question_hi : q.question_en;
+          const isRight =
+            !isSkipped && Number(userOpt) === Number(q.correct_option);
+          const qText =
+            lang === 'hi' && q.question_hi ? q.question_hi : q.question_en;
           const opts =
             lang === 'hi' &&
             Array.isArray(q.options_hi) &&
@@ -837,7 +1031,9 @@ export default function CustomPracticeClient({
                 ? q.options_en
                 : [];
           const expText =
-            lang === 'hi' && q.explanation_hi ? q.explanation_hi : q.explanation_en;
+            lang === 'hi' && q.explanation_hi
+              ? q.explanation_hi
+              : q.explanation_en;
           const embedUrl = getYouTubeEmbedUrl(q.video_solution_url);
           const showVideo = Boolean(expandedVideoIds[q.id]);
 
@@ -901,11 +1097,11 @@ export default function CustomPracticeClient({
               </div>
 
               <div className="mt-3 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-3.5 text-xs leading-relaxed text-slate-700">
-                <span className="font-extrabold text-[#0E1324]">
-                  Solution:{' '}
-                </span>
+                <span className="font-extrabold text-[#0E1324]">Solution: </span>
                 {expText || 'Correct option is marked in green above.'}
               </div>
+
+              <ProSolutionCards q={q} lang={lang} />
 
               {embedUrl && (
                 <div className="mt-3">
@@ -921,9 +1117,7 @@ export default function CustomPracticeClient({
                   >
                     <Video className="h-3.5 w-3.5 text-[#FF6B00]" />
                     <span>
-                      {showVideo
-                        ? 'Hide Video Solution'
-                        : 'Watch Video Solution'}
+                      {showVideo ? 'Hide Video Solution' : 'Watch Video Solution'}
                     </span>
                   </button>
                   {showVideo && (

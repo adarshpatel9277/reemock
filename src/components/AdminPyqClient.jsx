@@ -23,7 +23,9 @@ export default function AdminPyqClient({
   const [batchId, setBatchId] = useState('');
   const [title, setTitle] = useState('');
   const [year, setYear] = useState(new Date().getFullYear());
+  const [stage, setStage] = useState('');
   const [shift, setShift] = useState('');
+  const [authenticity, setAuthenticity] = useState('verified_official');
   const [subject, setSubject] = useState('');
   const [chapterName, setChapterName] = useState('');
   const [materialType, setMaterialType] = useState('pyq');
@@ -40,7 +42,9 @@ export default function AdminPyqClient({
     setBatchId('');
     setTitle('');
     setYear(new Date().getFullYear());
+    setStage('');
     setShift('');
+    setAuthenticity('verified_official');
     setSubject('');
     setChapterName('');
     setMaterialType('pyq');
@@ -55,7 +59,9 @@ export default function AdminPyqClient({
     setBatchId(m.batch_id || '');
     setTitle(m.title || '');
     setYear(m.year || new Date().getFullYear());
+    setStage(m.stage || '');
     setShift(m.shift || '');
+    setAuthenticity(m.authenticity || 'verified_official');
     setSubject(m.subject || '');
     setChapterName(m.chapter_name || '');
     setMaterialType(m.material_type || 'pyq');
@@ -109,7 +115,9 @@ export default function AdminPyqClient({
         batch_id: batchId || null,
         title: title.trim(),
         year: Number(year) || null,
+        stage: stage.trim() || null,
         shift: shift.trim() || null,
+        authenticity: authenticity || 'verified_official',
         subject: subject.trim() || null,
         chapter_name: chapterName.trim() || null,
         material_type: materialType,
@@ -267,6 +275,16 @@ export default function AdminPyqClient({
             </div>
           </AdminField>
 
+          <AdminField label="Exam Stage (Optional)" helper="e.g. Tier-1, Tier-2, Prelims, Mains.">
+            <input
+              type="text"
+              value={stage}
+              onChange={(e) => setStage(e.target.value)}
+              placeholder="e.g. Tier-1 / Prelims"
+              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+            />
+          </AdminField>
+
           <AdminField label="Shift (Optional)">
             <input
               type="text"
@@ -275,6 +293,20 @@ export default function AdminPyqClient({
               placeholder="e.g. Shift 1"
               className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
             />
+          </AdminField>
+
+          <AdminField
+            label="Authenticity Tag"
+            helper="Verify whether this is an official memory/official paper or pattern set."
+          >
+            <select
+              value={authenticity}
+              onChange={(e) => setAuthenticity(e.target.value)}
+              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+            >
+              <option value="verified_official">Verified Official PYQ</option>
+              <option value="pyq_pattern">PYQ-Pattern Practice</option>
+            </select>
           </AdminField>
 
           <AdminField label="Subject (Optional)">
@@ -363,6 +395,24 @@ export default function AdminPyqClient({
                   <p className="font-semibold text-[#0E1324]">{m.title}</p>
                   <span className="rounded bg-[#FFF3EB] px-2 py-0.5 text-[10px] font-bold uppercase text-[#FF6B00]">
                     {(m.material_type || 'pyq').replace('_', ' ')}
+                  </span>
+                  {m.stage && (
+                    <span className="rounded bg-slate-100 px-2 py-0.5 text-[10px] font-bold text-[#0E1324]">
+                      {m.stage}
+                    </span>
+                  )}
+                  <span
+                    className={`rounded px-2 py-0.5 text-[10px] font-bold ${
+                      (m.authenticity || 'verified_official') ===
+                      'verified_official'
+                        ? 'bg-emerald-50 text-emerald-700'
+                        : 'bg-blue-50 text-blue-700'
+                    }`}
+                  >
+                    {(m.authenticity || 'verified_official') ===
+                    'verified_official'
+                      ? 'Verified Official PYQ'
+                      : 'PYQ-Pattern Practice'}
                   </span>
                 </div>
                 <p className="text-xs text-slate-500">

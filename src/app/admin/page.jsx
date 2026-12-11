@@ -1,39 +1,113 @@
-import Link from 'next/link';
-import {
-  Activity,
-  ArrowRight,
-  Award,
-  BookOpen,
-  Crown,
-  FileUp,
-  Flag,
-  FolderTree,
-  IndianRupee,
-  Layers,
-  Sliders,
-  Tag,
-  Users,
-} from 'lucide-react';
 import { createClient, getCachedUserProfile } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
-import AdminReportsList from '@/components/AdminReportsList';
+import { isAdminOrOwner } from '@/lib/rbac';
+import { buildQuestionExamLookup } from '@/lib/questionSharing';
+import AdminOverviewClient from '@/components/AdminOverviewClient';
 
 export const dynamic = 'force-dynamic';
 
-export default async function AdminOverviewPage() {
-  const { role } = await getCachedUserProfile();
-  const isAdmin = role === 'admin';
+function resolveDateRange(search) {
+  const rangeKey = String(search?.range || '30d');
+  const now = new Date();
+  let start = new Date(now);
+  let end = new Date(now);
+
+  if (rangeKey === 'today') {
+    start.setHours(0, 0, 0, 0);
+  } else if (rangeKey === '7d') {
+    start.setDate(start.getDate() - 6);
+    start.setHours(0, 0, 0, 0);
+  } else if (rangeKey === 'custom' && search?.from && search?.to) {
+    const parsedFrom = new Date(`${search.from}T00:00:00`);
+    const parsedTo = new Date(`${search.to}T23:59:59`);
+    if (!Number.isNaN(parsedFrom.getTime()) && !Number.isNaN(parsedTo.getTime())) {
+      start = parsedFrom;
+      end = parsedTo;
+    } else {
+      start.setDate(start.getDate() - 29);
+    }
+  } else {
+    start.setDate(start.getDate() - 29);
+    start.setHours(0, 0, 0, 0);
+  }
+
+  return {
+    rangeKey: ['today', '7d', '30d', 'custom'].includes(rangeKey)
+      ? rangeKey
+      : '30d',
+    startIso: start.toISOString(),
+    endIso: end.toISOString(),
+    startDate: start,
+    endDate: end,
+    customFrom: search?.from || start.toISOString().slice(0, 10),
+    customTo: search?.to || end.toISOString().slice(0, 10),
+  };
+}
+
+function buildDailySeries(rows, dateField, startDate, endDate) {
+  const buckets = new Map();
+  const cursor = new Date(startDate);
+  cursor.setHours(0, 0, 0, 0);
+  const stop = new Date(endDate);
+  stop.setHours(23, 59, 59, 999);
+
+  let guard = 0;
+  while (cursor <= stop && guard < 90) {
+    const key = cursor.toISOString().slice(0, 10);
+    buckets.set(key, 0);
+    cursor.setDate(cursor.getDate() + 1);
+    guard += 1;
+  }
+
+  (rows ?? []).forEach((row) => {
+    const raw = row?.[dateField];
+    if (!raw) return;
+    const key = new Date(raw).toISOString().slice(0, 10);
+    if (buckets.has(key)) {
+      buckets.set(key, buckets.get(key) + 1);
+    }
+  });
+
+  return Array.from(buckets.entries()).map(([key, value]) => ({
+    label: key,
+    shortLabel: key.slice(5),
+    value,
+  }));
+}
+
+export default async function AdminOverviewPage({ searchParams }) {
+  const [resolvedSearch, { role }] = await Promise.all([
+    searchParams,
+    getCachedUserProfile(),
+  ]);
+  const isAdmin = isAdminOrOwner(role);
+  const range = resolveDateRange(resolvedSearch);
 
   const supabase = await createClient();
   const db = hasServiceRoleKey() ? createAdminClient() : supabase;
   const nowIso = new Date().toISOString();
 
-  const [testsRes, attemptsRes, reportsCountRes, reportsRes] = await Promise.all([
+  const [
+    testsRes,
+    attemptsRangeRes,
+    uniqueQCountRes,
+    qLookup,
+    reportsCountRes,
+    reportsRes,
+    questionGrowthRes,
+  ] = await Promise.all([
     db
       .from('mock_tests')
       .select('id', { count: 'exact', head: true })
       .eq('is_published', true),
-    db.from('test_attempts').select('id', { count: 'exact', head: true }),
+    db
+      .from('test_attempts')
+      .select('id, status, started_at')
+      .gte('started_at', range.startIso)
+      .lte('started_at', range.endIso)
+      .limit(5000),
+    db.from('questions').select('id', { count: 'exact', head: true }),
+    buildQuestionExamLookup(db),
     db
       .from('question_reports')
       .select('id', { count: 'exact', head: true })
@@ -46,32 +120,55 @@ export default async function AdminOverviewPage() {
       .eq('status', 'open')
       .order('created_at', { ascending: false })
       .limit(10),
+    db
+      .from('questions')
+      .select('id, created_at')
+      .gte('created_at', range.startIso)
+      .lte('created_at', range.endIso)
+      .limit(5000),
   ]);
 
   let totalStudents = 0;
+  let rangeSignupsRows = [];
   let activeEnrollments = 0;
   let totalRevenue = 0;
 
   if (isAdmin) {
-    const [studentsRes, enrollmentsRes, paymentsRes] = await Promise.all([
-      db
-        .from('profiles')
-        .select('id', { count: 'exact', head: true })
-        .eq('role', 'student'),
-      db
-        .from('user_enrollments')
-        .select('id', { count: 'exact', head: true })
-        .gt('expires_at', nowIso),
-      db.from('payments').select('amount_inr').eq('status', 'paid'),
-    ]);
+    const [studentsRes, signupsRangeRes, enrollmentsRes, paymentsRes] =
+      await Promise.all([
+        db
+          .from('profiles')
+          .select('id', { count: 'exact', head: true })
+          .eq('role', 'student'),
+        db
+          .from('profiles')
+          .select('id, created_at')
+          .gte('created_at', range.startIso)
+          .lte('created_at', range.endIso)
+          .limit(5000),
+        db
+          .from('user_enrollments')
+          .select('id', { count: 'exact', head: true })
+          .gt('expires_at', nowIso),
+        db.from('payments').select('amount_inr').eq('status', 'paid'),
+      ]);
 
     totalStudents = studentsRes.count ?? 0;
+    rangeSignupsRows = signupsRangeRes.data ?? [];
     activeEnrollments = enrollmentsRes.count ?? 0;
     totalRevenue = (paymentsRes.data ?? []).reduce(
       (sum, p) => sum + Number(p.amount_inr || 0),
       0
     );
   }
+
+  const attemptsData = attemptsRangeRes.data ?? [];
+  const rangeAttempts = attemptsData.length;
+  const rangeSubmitted = attemptsData.filter(
+    (a) => a.status === 'submitted'
+  ).length;
+  const completionRate =
+    rangeAttempts > 0 ? Math.round((rangeSubmitted / rangeAttempts) * 100) : 0;
 
   const rawReports = reportsRes.data ?? [];
   const reporterIds = Array.from(
@@ -98,226 +195,163 @@ export default async function AdminOverviewPage() {
       r.questions?.question_en || r.questions?.question_hi || 'Question removed',
   }));
 
-  const publishedTests = testsRes.count ?? 0;
-  const totalAttempts = attemptsRes.count ?? 0;
-  const openReportsCount = reportsCountRes.count ?? openReports.length;
+  const questionGrowthRows = !questionGrowthRes?.error
+    ? questionGrowthRes.data ?? []
+    : [];
 
   const quickLinks = [
+    {
+      href: '/admin/questions',
+      title: '100k Question Bank & Bulk Publish',
+      desc: 'Paginated search, Select-All Bulk Publish, multi-exam mapping (#17) & validation checks.',
+      iconName: 'Database',
+      accent: 'text-[#FF6B00]',
+    },
+    {
+      href: '/admin/questions/import',
+      title: 'Guided Bulk Import Wizard',
+      desc: 'Import CSV, XLSX, or JSON files with duplicate check, validation & multi-exam tagging.',
+      iconName: 'Upload',
+      accent: 'text-emerald-600',
+    },
+    {
+      href: '/admin/mocks/builder',
+      title: 'Smart Mock Test Builder',
+      desc: 'Multi-step wizard with auto-pick from shared question bank, rules & CBT preview.',
+      iconName: 'Sparkles',
+      accent: 'text-blue-600',
+    },
+    {
+      href: '/admin/mocks',
+      title: 'Mock Tests Manager',
+      desc: 'Edit test settings, negative marking, cutoff benchmarks & live schedule windows.',
+      iconName: 'BookOpen',
+      accent: 'text-[#0E1324]',
+    },
+    {
+      href: '/admin/pyqs',
+      title: 'PYQs & Study Notes',
+      desc: 'Upload verified official PYQs, formula sheets, and revision PDFs with stage filters.',
+      iconName: 'FileUp',
+      accent: 'text-blue-600',
+    },
+    {
+      href: '/admin/current-affairs',
+      title: 'Current Affairs Capsules',
+      desc: 'Publish Daily, Weekly & Monthly digests with source URLs & related quizzes.',
+      iconName: 'Newspaper',
+      accent: 'text-[#FF6B00]',
+    },
     ...(isAdmin
       ? [
           {
-            href: '/admin/settings',
-            title: 'Site Customizer & Controls',
-            desc: 'Logo, branding, hero copy, theme colors, feature flags & CBT rules.',
-            icon: Sliders,
+            href: '/admin/analytics',
+            title: 'Content Analytics & CSV Export',
+            desc: 'Most attempted exams, test accuracy, skipped question insights & CSV downloads.',
+            iconName: 'BarChart3',
             accent: 'text-[#FF6B00]',
           },
           {
             href: '/admin/exams',
-            title: 'Exams & Categories',
-            desc: 'Create, edit, and delete exam categories and individual exams.',
-            icon: FolderTree,
+            title: 'Exams & Hierarchy',
+            desc: 'Manage categories, exam stages, subjects, topics, pattern JSON & official URLs.',
+            iconName: 'FolderTree',
             accent: 'text-blue-600',
           },
-        ]
-      : []),
-    {
-      href: '/admin/mocks',
-      title: 'Mock Tests & Questions',
-      desc: 'Create, edit, delete tests & questions, or import Excel/CSV/JSON.',
-      icon: BookOpen,
-      accent: 'text-[#FF6B00]',
-    },
-    {
-      href: '/admin/pyqs',
-      title: 'PYQs & Study Materials',
-      desc: 'Upload, edit, and manage PYQ PDFs, formula sheets & revision notes.',
-      icon: FileUp,
-      accent: 'text-blue-600',
-    },
-    ...(isAdmin
-      ? [
+          {
+            href: '/admin/users',
+            title: 'Users, 5-Role RBAC & Access',
+            desc: 'Assign Owner/Admin/Editor/Reviewer/Learner roles, suspend accounts & grant batches.',
+            iconName: 'Users',
+            accent: 'text-[#0E1324]',
+          },
           {
             href: '/admin/batches',
             title: 'Batches & Pricing',
-            desc: 'Manage Paid Batches and All-Access Passes with INR pricing.',
-            icon: Crown,
+            desc: 'Manage exam batches, MRP savings, feature lists & All-Access Passes.',
+            iconName: 'Crown',
             accent: 'text-amber-600',
           },
           {
             href: '/admin/coupons',
             title: 'Discount Coupons',
-            desc: 'Create, toggle, edit, and remove promo codes and expiry limits.',
-            icon: Tag,
+            desc: 'Configure percentage/flat promo codes, caps, usage limits & expiry.',
+            iconName: 'Tag',
             accent: 'text-emerald-600',
           },
           {
-            href: '/admin/users',
-            title: 'Users, Roles & Enrollments',
-            desc: 'Manage student/teacher/admin roles, enrollments & free trials.',
-            icon: Users,
-            accent: 'text-[#0E1324]',
+            href: '/admin/audit-logs',
+            title: 'Audit Logs',
+            desc: 'Inspect staff actions across question edits, publishes, roles & suspensions.',
+            iconName: 'History',
+            accent: 'text-slate-700',
           },
           {
-            href: '/admin/testimonials',
-            title: 'Testimonials & Toppers Wall',
-            desc: 'Approve, feature, add, or remove aspirant success stories.',
-            icon: Award,
-            accent: 'text-amber-600',
-          },
-          {
-            href: '/admin/payments',
-            title: 'Payment History',
-            desc: 'Inspect real Razorpay transactions and view GST receipts.',
-            icon: IndianRupee,
+            href: '/admin/backup',
+            title: 'Data Export & Backup',
+            desc: 'Download Exams, Questions with mappings, Mocks & Materials as JSON or CSV.',
+            iconName: 'Download',
             accent: 'text-emerald-600',
+          },
+          {
+            href: '/admin/settings',
+            title: 'Site Customizer',
+            desc: 'Update branding, logo, colors, feature toggles & CBT rules live.',
+            iconName: 'Sliders',
+            accent: 'text-[#FF6B00]',
           },
         ]
       : []),
     {
       href: '/admin/reports',
-      title: 'All Question Reports',
-      desc: 'Review student-reported doubts, resolve issues, or clean resolved rows.',
-      icon: Flag,
+      title: 'Question Reports Queue',
+      desc: 'Review student-reported doubts and resolve or archive flagged issues.',
+      iconName: 'Flag',
       accent: 'text-rose-600',
     },
   ];
 
   return (
-    <div className="space-y-8">
-      <div>
-        <h1 className="text-2xl font-extrabold text-[#0E1324] sm:text-3xl">
-          {isAdmin ? 'Admin Control Center' : 'Teacher Content Workspace'}
-        </h1>
-        <p className="mt-1 text-sm text-slate-600">
-          {isAdmin
-            ? 'Full live control over branding, feature switches, CBT rules, exams, mock tests, users, and revenue.'
-            : 'Manage mock tests, bilingual Excel/CSV/JSON questions, PYQ PDFs, and student-flagged question reports.'}
-        </p>
-      </div>
-
-      {/* Live KPIs */}
-      {isAdmin ? (
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
-          <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-            <div className="flex items-center gap-2 text-xs font-semibold text-slate-500">
-              <Users className="h-4 w-4 text-[#FF6B00]" />
-              <span>Total Students</span>
-            </div>
-            <p className="mt-2 text-2xl font-extrabold text-[#0E1324]">
-              {totalStudents}
-            </p>
-          </div>
-
-          <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-            <div className="flex items-center gap-2 text-xs font-semibold text-slate-500">
-              <Activity className="h-4 w-4 text-blue-600" />
-              <span>Total Attempts</span>
-            </div>
-            <p className="mt-2 text-2xl font-extrabold text-[#0E1324]">
-              {totalAttempts}
-            </p>
-            <p className="mt-0.5 text-[11px] text-slate-500">
-              {publishedTests} published tests
-            </p>
-          </div>
-
-          <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-            <div className="flex items-center gap-2 text-xs font-semibold text-slate-500">
-              <Crown className="h-4 w-4 text-amber-600" />
-              <span>Active Enrollments</span>
-            </div>
-            <p className="mt-2 text-2xl font-extrabold text-[#0E1324]">
-              {activeEnrollments}
-            </p>
-          </div>
-
-          <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-            <div className="flex items-center gap-2 text-xs font-semibold text-slate-500">
-              <IndianRupee className="h-4 w-4 text-emerald-600" />
-              <span>Paid Revenue</span>
-            </div>
-            <p className="mt-2 text-2xl font-extrabold text-emerald-700">
-              ₹{totalRevenue.toLocaleString('en-IN')}
-            </p>
-          </div>
-
-          <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-            <div className="flex items-center gap-2 text-xs font-semibold text-slate-500">
-              <Flag className="h-4 w-4 text-rose-600" />
-              <span>Open Reports</span>
-            </div>
-            <p className="mt-2 text-2xl font-extrabold text-rose-600">
-              {openReportsCount}
-            </p>
-          </div>
-        </div>
-      ) : (
-        <div className="grid gap-4 sm:grid-cols-3">
-          <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-            <div className="flex items-center gap-2 text-xs font-semibold text-slate-500">
-              <Layers className="h-4 w-4 text-blue-600" />
-              <span>Published Tests</span>
-            </div>
-            <p className="mt-2 text-2xl font-extrabold text-[#0E1324]">
-              {publishedTests}
-            </p>
-          </div>
-
-          <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-            <div className="flex items-center gap-2 text-xs font-semibold text-slate-500">
-              <Activity className="h-4 w-4 text-[#FF6B00]" />
-              <span>Total Attempts</span>
-            </div>
-            <p className="mt-2 text-2xl font-extrabold text-[#0E1324]">
-              {totalAttempts}
-            </p>
-          </div>
-
-          <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-            <div className="flex items-center gap-2 text-xs font-semibold text-slate-500">
-              <Flag className="h-4 w-4 text-rose-600" />
-              <span>Open Reports</span>
-            </div>
-            <p className="mt-2 text-2xl font-extrabold text-rose-600">
-              {openReportsCount}
-            </p>
-          </div>
-        </div>
-      )}
-
-      {/* Quick Navigation Modules */}
-      <section className="space-y-3">
-        <h2 className="text-lg font-extrabold text-[#0E1324]">
-          Management Modules
-        </h2>
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {quickLinks.map((card) => {
-            const Icon = card.icon;
-            return (
-              <Link
-                key={card.href}
-                href={card.href}
-                className="group rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:border-[#FF6B00]"
-              >
-                <Icon className={`h-6 w-6 ${card.accent}`} />
-                <h3 className="mt-3 text-base font-bold text-[#0E1324]">
-                  {card.title}
-                </h3>
-                <p className="mt-1 text-xs leading-relaxed text-slate-600">
-                  {card.desc}
-                </p>
-                <span className="mt-3 inline-flex items-center gap-1 text-xs font-semibold text-[#FF6B00] transition group-hover:translate-x-0.5">
-                  Open <ArrowRight className="h-3.5 w-3.5" />
-                </span>
-              </Link>
-            );
-          })}
-        </div>
-      </section>
-
-      {/* Open Reports Queue */}
-      <AdminReportsList initialReports={openReports} />
-    </div>
+    <AdminOverviewClient
+      role={role}
+      rangeKey={range.rangeKey}
+      customFrom={range.customFrom}
+      customTo={range.customTo}
+      kpis={{
+        uniqueQuestions: uniqueQCountRes.count ?? 0,
+        totalExamMappings: qLookup.totalMappings ?? 0,
+        publishedTests: testsRes.count ?? 0,
+        rangeAttempts,
+        rangeSubmitted,
+        completionRate,
+        openReportsCount: reportsCountRes.count ?? openReports.length,
+        totalStudents,
+        rangeSignups: rangeSignupsRows.length,
+        activeEnrollments,
+        totalRevenue,
+      }}
+      charts={{
+        registrations: buildDailySeries(
+          rangeSignupsRows,
+          'created_at',
+          range.startDate,
+          range.endDate
+        ),
+        attempts: buildDailySeries(
+          attemptsData,
+          'started_at',
+          range.startDate,
+          range.endDate
+        ),
+        questionGrowth: buildDailySeries(
+          questionGrowthRows,
+          'created_at',
+          range.startDate,
+          range.endDate
+        ),
+      }}
+      quickLinks={quickLinks}
+      openReports={openReports}
+    />
   );
 }

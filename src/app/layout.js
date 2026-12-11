@@ -6,6 +6,7 @@ import PwaInstallPrompt from '@/components/PwaInstallPrompt';
 import SiteSettingsProvider from '@/components/SiteSettingsContext';
 import { getSiteSettings } from '@/lib/siteSettings';
 import { getCachedUserProfile } from '@/lib/supabase/server';
+import { isAdminOrOwner } from '@/lib/rbac';
 import './globals.css';
 
 const inter = Inter({
@@ -28,11 +29,17 @@ const geistMono = Geist_Mono({
 
 export async function generateMetadata() {
   const settings = await getSiteSettings();
+  const iconUrl = settings.logo_url || '/logo.png';
   return {
     title: `${settings.site_name} — ${settings.tagline}`,
     description:
       'Bilingual (English + Hindi) Indian competitive exam mock tests, real CBT exam interface, PYQ library, and detailed accuracy analysis.',
     manifest: '/manifest.json',
+    icons: {
+      icon: iconUrl,
+      shortcut: iconUrl,
+      apple: iconUrl,
+    },
   };
 }
 
@@ -49,7 +56,7 @@ export default async function RootLayout({ children }) {
 
   if (settings.feature_flags?.maintenance_mode) {
     const { role } = await getCachedUserProfile();
-    isAdmin = role === 'admin';
+    isAdmin = isAdminOrOwner(role);
   }
 
   const themeVars = {

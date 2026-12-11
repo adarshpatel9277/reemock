@@ -3,8 +3,8 @@ import { redirect } from 'next/navigation';
 import { ArrowLeft, ShieldAlert } from 'lucide-react';
 import Navbar from '@/components/Navbar';
 import AdminSidebarShell from '@/components/AdminSidebarShell';
-import { getCachedUserProfile } from '@/lib/supabase/server';
-import { isStaffRole } from '@/lib/supabase/admin';
+import { createClient, getCachedUserProfile } from '@/lib/supabase/server';
+import { createAdminClient, hasServiceRoleKey, isStaffRole } from '@/lib/supabase/admin';
 
 export const dynamic = 'force-dynamic';
 
@@ -33,10 +33,9 @@ export default async function AdminLayout({ children }) {
                   Admin Access Required
                 </h1>
                 <p className="text-xs text-slate-600">
-                  Your account does not currently have{' '}
-                  <code>role = &apos;admin&apos;</code> or{' '}
-                  <code>&apos;teacher&apos;</code> in{' '}
-                  <code>public.profiles</code>.
+                  Your account does not currently have a staff role (
+                  <code>owner</code>, <code>admin</code>, <code>editor</code>, or{' '}
+                  <code>reviewer</code>) in <code>public.profiles</code>.
                 </p>
               </div>
             </div>
@@ -92,6 +91,29 @@ export default async function AdminLayout({ children }) {
     );
   }
 
+  const supabase = await createClient();
+  const db = hasServiceRoleKey() ? createAdminClient() : supabase;
+
+  const [reportsCountRes, pendingCountRes] = await Promise.allSettled([
+    db
+      .from('question_reports')
+      .select('id', { count: 'exact', head: true })
+      .eq('status', 'open'),
+    db
+      .from('questions')
+      .select('id', { count: 'exact', head: true })
+      .eq('status', 'pending_review'),
+  ]);
+
+  const openReportsCount =
+    reportsCountRes.status === 'fulfilled' && !reportsCountRes.value?.error
+      ? reportsCountRes.value.count ?? 0
+      : 0;
+  const pendingReviewCount =
+    pendingCountRes.status === 'fulfilled' && !pendingCountRes.value?.error
+      ? pendingCountRes.value.count ?? 0
+      : 0;
+
   return (
     <div className="flex min-h-screen flex-col bg-[#F8FAFC] text-[#0E1324]">
       <Navbar />
@@ -100,6 +122,8 @@ export default async function AdminLayout({ children }) {
         fullName={profile?.full_name}
         avatarUrl={profile?.avatar_url}
         email={user.email}
+        openReportsCount={openReportsCount}
+        pendingReviewCount={pendingReviewCount}
       >
         {children}
       </AdminSidebarShell>

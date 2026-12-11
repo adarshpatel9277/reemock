@@ -1,6 +1,7 @@
 import { redirect } from 'next/navigation';
 import { getCachedUserProfile } from '@/lib/supabase/server';
 import { getSiteSettings } from '@/lib/siteSettings';
+import { isAdminOrOwner } from '@/lib/rbac';
 import AdminSettingsClient from '@/components/AdminSettingsClient';
 
 export const dynamic = 'force-dynamic';
@@ -14,7 +15,7 @@ export default async function AdminSettingsPage() {
   if (!user) {
     redirect('/login?next=/admin/settings');
   }
-  if (role !== 'admin') {
+  if (!isAdminOrOwner(role)) {
     redirect('/admin');
   }
 
