@@ -26,6 +26,7 @@ import {
   Sliders,
   Sparkles,
   Tag,
+  Target,
   Upload,
   UserCheck,
   Users,
@@ -47,6 +48,7 @@ const SEGMENT_LABELS = {
   import: 'Bulk Import Wizard',
   pyqs: 'PYQs & Study Notes',
   pyq: 'PYQs & Study Notes',
+  coverage: 'Syllabus Coverage',
   'current-affairs': 'Current Affairs',
   reports: 'Question Reports',
   analytics: 'Content Analytics',
@@ -101,6 +103,11 @@ export default function AdminSidebarShell({
       href: '/admin/questions/import',
       label: 'Bulk Import Wizard',
       icon: Upload,
+    },
+    {
+      href: '/admin/coverage',
+      label: 'Syllabus Coverage',
+      icon: Target,
     },
     {
       href: '/admin/mocks',

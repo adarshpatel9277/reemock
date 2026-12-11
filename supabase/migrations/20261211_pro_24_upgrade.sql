@@ -161,3 +161,20 @@ alter table public.pyq_materials add column if not exists authenticity text not 
 alter table public.current_affairs add column if not exists event_date date;
 alter table public.current_affairs add column if not exists source_url text;
 alter table public.current_affairs add column if not exists period_type text not null default 'daily';
+
+-- 10. Expand mock_tests.test_type check constraint for topic, live & daily_quiz tests
+do $$
+begin
+  if exists (
+    select 1 from pg_constraint
+    where conrelid = 'public.mock_tests'::regclass
+      and conname = 'mock_tests_test_type_check'
+  ) then
+    alter table public.mock_tests drop constraint mock_tests_test_type_check;
+  end if;
+exception when others then null;
+end $$;
+
+alter table public.mock_tests
+  add constraint mock_tests_test_type_check
+  check (test_type in ('full_mock', 'sectional', 'pyq_mock', 'topic', 'live', 'daily_quiz'));
