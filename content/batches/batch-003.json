@@ -1,0 +1,1752 @@
+[
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Number & Letter Series",
+    "topic_name": "Difference Progression",
+    "difficulty": "easy",
+    "question_en": "Find the next number in the series: 5, 11, 19, 29, 41, ?",
+    "question_hi": "दी गई श्रृंखला में अगली संख्या ज्ञात कीजिए: 5, 11, 19, 29, 41, ?",
+    "options_en": [
+      "53",
+      "57",
+      "55",
+      "51"
+    ],
+    "options_hi": [
+      "53",
+      "57",
+      "55",
+      "51"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Differences increase by 2: +6, +8, +10, +12, so next difference is +14. 41 + 14 = 55.",
+    "explanation_hi": "अंतर क्रमशः 2 बढ़ते हैं: +6, +8, +10, +12, अगला अंतर +14 -> 41 + 14 = 55।",
+    "shortcut_en": "Consecutive even differences (+6,+8,+10,+12,+14).",
+    "shortcut_hi": "क्रमागत सम अंतर (+14 जोड़ें)।",
+    "formula_text": "T_n - T_{n-1} increases linearly (+2)",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Number & Letter Series",
+    "topic_name": "Prime Number Squares",
+    "difficulty": "easy",
+    "question_en": "Find the missing term in the series: 4, 9, 25, 49, ?, 169.",
+    "question_hi": "श्रृंखला में लुप्त पद ज्ञात कीजिए: 4, 9, 25, 49, ?, 169।",
+    "options_en": [
+      "81",
+      "121",
+      "100",
+      "144"
+    ],
+    "options_hi": [
+      "81",
+      "121",
+      "100",
+      "144"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Squares of consecutive prime numbers: 2², 3², 5², 7², 11², 13². Next is 11² = 121.",
+    "explanation_hi": "क्रमागत अभाज्य संख्याओं के वर्ग: 2², 3², 5², 7², 11² = 121, 13²।",
+    "shortcut_en": "Next prime after 7 is 11 -> 11² = 121.",
+    "shortcut_hi": "7 के बाद अगली अभाज्य 11 -> 11² = 121।",
+    "formula_text": "Pattern: p_n² for prime numbers p_n",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Number & Letter Series",
+    "topic_name": "Alphabet Position Shift",
+    "difficulty": "easy",
+    "question_en": "Complete the letter series: ACE, DFH, GIK, JLN, ?",
+    "question_hi": "अक्षर श्रृंखला को पूरा कीजिए: ACE, DFH, GIK, JLN, ?",
+    "options_en": [
+      "MNP",
+      "NPR",
+      "MOQ",
+      "LNP"
+    ],
+    "options_hi": [
+      "MNP",
+      "NPR",
+      "MOQ",
+      "LNP"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Each letter shifts +3 forward: J+3=M, L+3=O, N+3=Q -> MOQ.",
+    "explanation_hi": "प्रत्येक अक्षर +3 आगे बढ़ता है: J+3=M, L+3=O, N+3=Q -> MOQ।",
+    "shortcut_en": "J(10)->M(13), L(12)->O(15), N(14)->Q(17).",
+    "shortcut_hi": "प्रत्येक में +3 जोड़ें -> MOQ।",
+    "formula_text": "Letter Shift +3 per position",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Number & Letter Series",
+    "topic_name": "Multiply Plus Offset Series",
+    "difficulty": "moderate",
+    "question_en": "Find the next term in the series: 4, 9, 20, 43, 90, ?",
+    "question_hi": "श्रृंखला में अगला पद ज्ञात कीजिए: 4, 9, 20, 43, 90, ?",
+    "options_en": [
+      "185",
+      "180",
+      "183",
+      "187"
+    ],
+    "options_hi": [
+      "185",
+      "180",
+      "183",
+      "187"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Pattern: ×2+1, ×2+2, ×2+3, ×2+4, ×2+5. Check: 4×2+1=9, 9×2+2=20, 20×2+3=43, 43×2+4=90, 90×2+5=185.",
+    "explanation_hi": "पैटर्न: ×2+1, ×2+2, ×2+3, ×2+4, ×2+5। अतः 90×2 + 5 = 185।",
+    "shortcut_en": "90 × 2 + 5 = 185.",
+    "shortcut_hi": "90 × 2 + 5 = 185।",
+    "formula_text": "T_n = 2 × T_{n-1} + n",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Number & Letter Series",
+    "topic_name": "Cube Minus Number Series",
+    "difficulty": "moderate",
+    "question_en": "Find the missing number in the series: 0, 6, 24, 60, 120, ?",
+    "question_hi": "दी गई श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 0, 6, 24, 60, 120, ?",
+    "options_en": [
+      "180",
+      "216",
+      "196",
+      "210"
+    ],
+    "options_hi": [
+      "180",
+      "216",
+      "196",
+      "210"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Pattern is n³ - n: 1³-1=0, 2³-2=6, 3³-3=24, 4³-4=60, 5³-5=120, 6³-6=216-6=210.",
+    "explanation_hi": "पैटर्न n³ - n है: 1³-1=0, 2³-2=6, 3³-3=24, 4³-4=60, 5³-5=120, 6³-6=210।",
+    "shortcut_en": "6³ - 6 = 216 - 6 = 210.",
+    "shortcut_hi": "6³ - 6 = 210।",
+    "formula_text": "T_n = n³ - n",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Number & Letter Series",
+    "topic_name": "Alternating Twin Series",
+    "difficulty": "moderate",
+    "question_en": "Find the next number in the series: 14, 28, 20, 40, 32, 64, ?",
+    "question_hi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 14, 28, 20, 40, 32, 64, ?",
+    "options_en": [
+      "128",
+      "48",
+      "56",
+      "52"
+    ],
+    "options_hi": [
+      "128",
+      "48",
+      "56",
+      "52"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Alternating rules: ×2 then -8. 14×2=28, 28-8=20, 20×2=40, 40-8=32, 32×2=64 -> 64-8 = 56.",
+    "explanation_hi": "क्रमिक नियम: ×2 फिर -8। अतः 64 - 8 = 56।",
+    "shortcut_en": "64 - 8 = 56.",
+    "shortcut_hi": "64 - 8 = 56।",
+    "formula_text": "Alternating ×2, -8",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Number & Letter Series",
+    "topic_name": "Alphanumeric Mixed Series",
+    "difficulty": "moderate",
+    "question_en": "Complete the alphanumeric series: B2E, D5H, F12K, H27N, ?",
+    "question_hi": "अक्षरांकीय श्रृंखला को पूरा कीजिए: B2E, D5H, F12K, H27N, ?",
+    "options_en": [
+      "J58Q",
+      "J54Q",
+      "I58Q",
+      "J56P"
+    ],
+    "options_hi": [
+      "J58Q",
+      "J54Q",
+      "I58Q",
+      "J56P"
+    ],
+    "correct_option": 0,
+    "explanation_en": "First letters (+2): B, D, F, H, J. Last letters (+3): E, H, K, N, Q. Numbers: 2×2+1=5, 5×2+2=12, 12×2+3=27, 27×2+4=58 -> J58Q.",
+    "explanation_hi": "प्रथम अक्षर (+2): J, अंतिम (+3): Q। संख्याएँ: 27×2 + 4 = 58 -> J58Q।",
+    "shortcut_en": "H+2=J, N+3=Q, 27×2+4=58 -> J58Q.",
+    "shortcut_hi": "J, 58, Q -> J58Q।",
+    "formula_text": "Parallel Letter + Number Progression",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Number & Letter Series",
+    "topic_name": "Wrong Term Detection",
+    "difficulty": "moderate",
+    "question_en": "Find the wrong number in the series: 7, 13, 25, 49, 98, 193.",
+    "question_hi": "दी गई श्रृंखला में गलत संख्या ज्ञात कीजिए: 7, 13, 25, 49, 98, 193।",
+    "options_en": [
+      "25",
+      "49",
+      "193",
+      "98"
+    ],
+    "options_hi": [
+      "25",
+      "49",
+      "193",
+      "98"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Pattern: ×2 - 1. 7×2-1=13, 13×2-1=25, 25×2-1=49, 49×2-1=97 (not 98), 97×2-1=193. Thus 98 is wrong.",
+    "explanation_hi": "पैटर्न: ×2 - 1। 49×2 - 1 = 97 होना चाहिए, न कि 98। अतः गलत पद 98 है।",
+    "shortcut_en": "49×2 - 1 = 97 (98 breaks the ×2 - 1 chain).",
+    "shortcut_hi": "49×2 - 1 = 97 (अतः 98 गलत है)।",
+    "formula_text": "T_n = 2 × T_{n-1} - 1",
+    "est_time_sec": 50,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Number & Letter Series",
+    "topic_name": "Decimal Multiplier Series",
+    "difficulty": "hard",
+    "question_en": "Find the next number in the series: 8, 4, 4, 6, 12, 30, ?",
+    "question_hi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: 8, 4, 4, 6, 12, 30, ?",
+    "options_en": [
+      "60",
+      "90",
+      "75",
+      "105"
+    ],
+    "options_hi": [
+      "60",
+      "90",
+      "75",
+      "105"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Multipliers increase by +0.5: ×0.5 (4), ×1 (4), ×1.5 (6), ×2 (12), ×2.5 (30), ×3 -> 30 × 3 = 90.",
+    "explanation_hi": "गुणज क्रमशः 0.5 बढ़ते हैं: ×0.5, ×1, ×1.5, ×2, ×2.5, ×3 -> 30 × 3 = 90।",
+    "shortcut_en": "30 × 3.0 = 90.",
+    "shortcut_hi": "30 × 3 = 90।",
+    "formula_text": "T_n = T_{n-1} × (0.5 × n)",
+    "est_time_sec": 65,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Number & Letter Series",
+    "topic_name": "Second-Order Difference Series",
+    "difficulty": "hard",
+    "question_en": "Find the missing number in the series: 3, 8, 22, 49, 93, ?",
+    "question_hi": "दी गई श्रृंखला में लुप्त संख्या ज्ञात कीजिए: 3, 8, 22, 49, 93, ?",
+    "options_en": [
+      "152",
+      "164",
+      "158",
+      "149"
+    ],
+    "options_hi": [
+      "152",
+      "164",
+      "158",
+      "149"
+    ],
+    "correct_option": 2,
+    "explanation_en": "First differences: 5, 14, 27, 44. Second differences: +9, +13, +17 (+4 each step) -> next second diff = +21 -> next first diff = 44 + 21 = 65 -> 93 + 65 = 158.",
+    "explanation_hi": "पहला अंतर: 5, 14, 27, 44। दूसरा अंतर (+4 बढ़ता है): 9, 13, 17, 21। अगला अंतर = 44 + 21 = 65 -> 93 + 65 = 158।",
+    "shortcut_en": "Diff of diffs: 9, 13, 17, 21 -> 93 + 44 + 21 = 158.",
+    "shortcut_hi": "अंतर का अंतर +21 -> 93 + 65 = 158।",
+    "formula_text": "Double-difference method (Δ²T constant step +4)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Coding & Decoding",
+    "topic_name": "Uniform Letter Shift",
+    "difficulty": "easy",
+    "question_en": "In a certain code language, \"TRAIN\" is written as \"WUDLQ\". How will \"PLANE\" be written in that code?",
+    "question_hi": "एक निश्चित कूट भाषा में \"TRAIN\" को \"WUDLQ\" लिखा जाता है। उसी कूट में \"PLANE\" को क्या लिखा जाएगा?",
+    "options_en": [
+      "SODQH",
+      "SODQG",
+      "SPDQH",
+      "RNCQD"
+    ],
+    "options_hi": [
+      "SODQH",
+      "SODQG",
+      "SPDQH",
+      "RNCQD"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Each letter shifts +3 forward: P+3=S, L+3=O, A+3=D, N+3=Q, E+3=H -> SODQH.",
+    "explanation_hi": "प्रत्येक अक्षर में +3 जोड़ा गया है: P+3=S, L+3=O, A+3=D, N+3=Q, E+3=H -> SODQH।",
+    "shortcut_en": "+3 to every letter -> SODQH.",
+    "shortcut_hi": "प्रत्येक अक्षर +3 -> SODQH।",
+    "formula_text": "Cipher[i] = Plain[i] + 3",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Coding & Decoding",
+    "topic_name": "Alphabet Sum Numerical Code",
+    "difficulty": "easy",
+    "question_en": "If A = 1, BAT = 23, how is PEN coded in that system?",
+    "question_hi": "यदि A = 1 और BAT = 23 है, तो उसी प्रणाली में PEN का कूट क्या होगा?",
+    "options_en": [
+      "34",
+      "36",
+      "38",
+      "35"
+    ],
+    "options_hi": [
+      "34",
+      "36",
+      "38",
+      "35"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Sum of alphabetical positions (A=1..Z=26): BAT = 2+1+20 = 23. PEN = 16 + 5 + 14 = 35.",
+    "explanation_hi": "अक्षर स्थानों का योग: P(16) + E(5) + N(14) = 35।",
+    "shortcut_en": "16 + 5 + 14 = 35.",
+    "shortcut_hi": "16 + 5 + 14 = 35।",
+    "formula_text": "Code = ΣAlphabet Position (A=1..Z=26)",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Coding & Decoding",
+    "topic_name": "Reverse Letter Pair Code",
+    "difficulty": "easy",
+    "question_en": "If \"KING\" is coded as \"PRMT\", how will \"ROAD\" be coded?",
+    "question_hi": "यदि \"KING\" को \"PRMT\" लिखा जाता है, तो \"ROAD\" को क्या लिखा जाएगा?",
+    "options_en": [
+      "ILZW",
+      "ILZX",
+      "IKZW",
+      "JMZW"
+    ],
+    "options_hi": [
+      "ILZW",
+      "ILZX",
+      "IKZW",
+      "JMZW"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Opposite alphabet pairs (sum of positions = 27): K↔P, I↔R, N↔M, G↔T. For ROAD: R(18)↔I(9), O(15)↔L(12), A(1)↔Z(26), D(4)↔W(23) -> ILZW.",
+    "explanation_hi": "विपरीत अक्षर युग्म (योग 27): R↔I, O↔L, A↔Z, D↔W -> ILZW।",
+    "shortcut_en": "Opposite pairs: R-I, O-L, A-Z, D-W -> ILZW.",
+    "shortcut_hi": "विपरीत अक्षर: I, L, Z, W -> ILZW।",
+    "formula_text": "Opposite Letter Position = 27 - Position",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Coding & Decoding",
+    "topic_name": "Alternating Sign Shift",
+    "difficulty": "moderate",
+    "question_en": "In a code language, \"SMART\" is written as \"TKBPU\". How is \"GUIDE\" written in that code?",
+    "question_hi": "एक कूट भाषा में \"SMART\" को \"TKBQU\" लिखा जाता है। उसी कूट में \"GUIDE\" को कैसे लिखा जाएगा?",
+    "options_en": [
+      "HSKBF",
+      "HSJBF",
+      "HTJBF",
+      "HSJBE"
+    ],
+    "options_hi": [
+      "HSKBF",
+      "HSJBF",
+      "HTJBF",
+      "HSJBE"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Pattern alternates +1, -2, +1, -2, +1: G+1=H, U-2=S, I+1=J, D-2=B, E+1=F -> HSJBF.",
+    "explanation_hi": "पैटर्न +1, -2, +1, -2, +1 लागू करने पर: G+1=H, U-2=S, I+1=J, D-2=B, E+1=F।",
+    "shortcut_en": "+1, -2 alternating shifts on each letter.",
+    "shortcut_hi": "क्रमशः +1 और -2 का अंतर।",
+    "formula_text": "Alternating Shift +1, -2, +1, -2, +1",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Coding & Decoding",
+    "topic_name": "Halves Swapped & Reversed",
+    "difficulty": "moderate",
+    "question_en": "If \"TEACHER\" is coded as \"AETCREH\", how will \"STUDENT\" be coded?",
+    "question_hi": "यदि \"TEACHER\" को \"CAETREH\" लिखा जाता है, तो \"STUDENT\" को किस प्रकार लिखा जाएगा?",
+    "options_en": [
+      "UTSENTD",
+      "UTSDENT",
+      "UTSDTNE",
+      "TUSDTNE"
+    ],
+    "options_hi": [
+      "UTSENTD",
+      "UTSDENT",
+      "UTSDTNE",
+      "TUSDTNE"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Reverse the first 3 letters (STU -> UTS), keep the middle letter (D), and reverse the last 3 letters (ENT -> TNE) -> UTSDTNE.",
+    "explanation_hi": "पहले 3 अक्षर और अंतिम 3 अक्षर पलटकर बीच का अक्षर स्थिर रखा गया है।",
+    "shortcut_en": "Reverse first 3 + keep center + reverse last 3.",
+    "shortcut_hi": "प्रथम 3 और अंतिम 3 अक्षर पलटें, बीच वाला समान रखें।",
+    "formula_text": "rev(word[0..2]) + word[3] + rev(word[4..6])",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Coding & Decoding",
+    "topic_name": "Word Substitution Chain",
+    "difficulty": "moderate",
+    "question_en": "If \"Blue\" is called \"Green\", \"Green\" is called \"White\", \"White\" is called \"Red\", and \"Red\" is called \"Black\", what is the colour of milk?",
+    "question_hi": "यदि \"नीला\" को \"हरा\", \"हरा\" को \"सफेद\", \"सफेद\" को \"लाल\" और \"लाल\" को \"काला\" कहा जाए, तो दूध का रंग क्या होगा?",
+    "options_en": [
+      "White",
+      "Green",
+      "Black",
+      "Red"
+    ],
+    "options_hi": [
+      "सफेद",
+      "हरा",
+      "काला",
+      "लाल"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Real colour of milk is White. In the given code, \"White\" is called \"Red\". So the answer is Red.",
+    "explanation_hi": "दूध का वास्तविक रंग सफेद होता है, और कूट में \"सफेद\" को \"लाल\" कहा गया है।",
+    "shortcut_en": "Milk = White -> White is called Red.",
+    "shortcut_hi": "दूध = सफेद -> सफेद को लाल कहा गया।",
+    "formula_text": "Map True Answer -> One-Step Code Alias",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Coding & Decoding",
+    "topic_name": "Sentence-Level Common Code",
+    "difficulty": "moderate",
+    "question_en": "In a code language, \"sky is blue\" = \"la pa ka\", \"blue dark sea\" = \"ka ta ma\", and \"sea is deep\" = \"ma pa na\". What is the code for \"deep\"?",
+    "question_hi": "एक कूट भाषा में \"sky is blue\" = \"la pa ka\", \"blue dark sea\" = \"ka ta ma\", और \"sea is deep\" = \"ma pa na\" है। \"deep\" का कूट क्या है?",
+    "options_en": [
+      "ma",
+      "na",
+      "pa",
+      "ka"
+    ],
+    "options_hi": [
+      "ma",
+      "na",
+      "pa",
+      "ka"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Comparing 1 & 2 -> \"blue\" = \"ka\". Comparing 1 & 3 -> \"is\" = \"pa\". Comparing 2 & 3 -> \"sea\" = \"ma\". In sentence 3 (\"sea is deep\" = \"ma pa na\"), \"deep\" = \"na\".",
+    "explanation_hi": "कथन 1 व 3 से \"is\"=\"pa\" और कथन 2 व 3 से \"sea\"=\"ma\"। अतः कथन 3 में शेष \"deep\"=\"na\" होगा।",
+    "shortcut_en": "Eliminate \"sea\"(ma) and \"is\"(pa) from sentence 3 -> na.",
+    "shortcut_hi": "कथन 3 से ma व pa हटाने पर शेष na बचा।",
+    "formula_text": "Elimination by common word-code intersection",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Coding & Decoding",
+    "topic_name": "Doubled Alphabet Position Sum",
+    "difficulty": "moderate",
+    "question_en": "If \"WORK\" = 67 and \"HOME\" = 41, find the code for \"BANK\" under the same rule.",
+    "question_hi": "यदि \"WORK\" = 67 और \"HOME\" = 41 है, तो उसी नियम से \"BANK\" का कूट ज्ञात कीजिए।",
+    "options_en": [
+      "28",
+      "30",
+      "26",
+      "32"
+    ],
+    "options_hi": [
+      "28",
+      "30",
+      "26",
+      "32"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Sum of forward letter positions: WORK = 23+15+18+11 = 67, HOME = 8+15+13+5 = 41. BANK = 2 + 1 + 14 + 11 = 28.",
+    "explanation_hi": "सीधे अक्षर स्थानों का योग: B(2)+A(1)+N(14)+K(11) = 28।",
+    "shortcut_en": "2 + 1 + 14 + 11 = 28.",
+    "shortcut_hi": "2 + 1 + 14 + 11 = 28।",
+    "formula_text": "Code = Σ(Position A=1..Z=26)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Coding & Decoding",
+    "topic_name": "Vowel-Consonant Differential Shift",
+    "difficulty": "hard",
+    "question_en": "In a code language, every vowel is replaced by the next letter (+1) and every consonant by the previous letter (-1). How is \"LOGIC\" coded?",
+    "question_hi": "एक कूट भाषा में प्रत्येक स्वर (Vowel) को अगले अक्षर (+1) और प्रत्येक व्यंजन (Consonant) को पिछले अक्षर (-1) से बदला जाता है। \"LOGIC\" का कूट क्या होगा?",
+    "options_en": [
+      "MPFJB",
+      "KPFJD",
+      "KPFJB",
+      "KNFJB"
+    ],
+    "options_hi": [
+      "MPFJB",
+      "KPFJD",
+      "KPFJB",
+      "KNFJB"
+    ],
+    "correct_option": 2,
+    "explanation_en": "L(-1)=K, O(+1)=P, G(-1)=F, I(+1)=J, C(-1)=B -> KPFJB.",
+    "explanation_hi": "L(-1)=K, O(+1)=P, G(-1)=F, I(+1)=J, C(-1)=B -> KPFJB।",
+    "shortcut_en": "C:-1, V:+1 -> L->K, O->P, G->F, I->J, C->B.",
+    "shortcut_hi": "व्यंजन -1, स्वर +1 -> KPFJB।",
+    "formula_text": "Vowel +1, Consonant -1",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Coding & Decoding",
+    "topic_name": "Weighted Position Multiplied Sum",
+    "difficulty": "hard",
+    "question_en": "If \"CAT\" = 72 and \"DOG\" = 78, what is the code for \"LION\" under the same rule?",
+    "question_hi": "यदि \"CAT\" = 72 और \"DOG\" = 78 है, तो उसी नियम के अनुसार \"LION\" का कूट क्या होगा?",
+    "options_en": [
+      "100",
+      "200",
+      "144",
+      "150"
+    ],
+    "options_hi": [
+      "100",
+      "200",
+      "144",
+      "150"
+    ],
+    "correct_option": 3,
+    "explanation_en": "CAT sum = 3+1+20 = 24 -> 24 × 3 = 72. DOG sum = 4+15+7 = 26 -> 26 × 3 = 78. LION sum = 12+9+15+14 = 50 -> 50 × 3 = 150.",
+    "explanation_hi": "अक्षर योग × 3: CAT = 24×3 = 72, DOG = 26×3 = 78। अतः LION = (12+9+15+14) × 3 = 50 × 3 = 150।",
+    "shortcut_en": "(12 + 9 + 15 + 14) × 3 = 50 × 3 = 150.",
+    "shortcut_hi": "50 × 3 = 150।",
+    "formula_text": "Code = 3 × ΣAlphabet Position",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Analogy & Classification",
+    "topic_name": "Square Plus Self Number Analogy",
+    "difficulty": "easy",
+    "question_en": "Select the number related to the third number in the same way: 6 : 42 :: 9 : ?",
+    "question_hi": "तीसरी संख्या से उसी प्रकार संबंधित संख्या चुनिए: 6 : 42 :: 9 : ?",
+    "options_en": [
+      "81",
+      "90",
+      "72",
+      "99"
+    ],
+    "options_hi": [
+      "81",
+      "90",
+      "72",
+      "99"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Pattern: n : n(n + 1). 6 × 7 = 42. Similarly 9 × 10 = 90.",
+    "explanation_hi": "नियम: n : n(n + 1)। 6 × 7 = 42, इसी प्रकार 9 × 10 = 90।",
+    "shortcut_en": "9 × (9 + 1) = 90.",
+    "shortcut_hi": "9 × 10 = 90।",
+    "formula_text": "n : n² + n",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Analogy & Classification",
+    "topic_name": "Science Instrument Word Analogy",
+    "difficulty": "easy",
+    "question_en": "Select the word related to the third word: Ammeter : Electric Current :: Anemometer : ?",
+    "question_hi": "तीसरे शब्द से उसी प्रकार संबंधित शब्द चुनिए: एमीटर : विद्युत धारा :: एनीमोमीटर : ?",
+    "options_en": [
+      "Wind Speed",
+      "Air Pressure",
+      "Humidity",
+      "Earthquakes"
+    ],
+    "options_hi": [
+      "पवन की गति",
+      "वायुदाब",
+      "आर्द्रता",
+      "भूकंप"
+    ],
+    "correct_option": 0,
+    "explanation_en": "An Ammeter measures Electric Current; an Anemometer measures Wind Speed.",
+    "explanation_hi": "एमीटर विद्युत धारा मापता है, जबकि एनीमोमीटर पवन (हवा) की गति मापता है।",
+    "shortcut_en": "Anemo = wind (Greek) -> Wind speed.",
+    "shortcut_hi": "एनीमोमीटर = हवा की गति।",
+    "formula_text": "Instrument : Measured Quantity",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Analogy & Classification",
+    "topic_name": "Odd One Out Numbers",
+    "difficulty": "easy",
+    "question_en": "Find the odd number out from the given alternatives:",
+    "question_hi": "दिए गए विकल्पों में से विषम संख्या चुनिए:",
+    "options_en": [
+      "121",
+      "144",
+      "169",
+      "125"
+    ],
+    "options_hi": [
+      "121",
+      "144",
+      "169",
+      "125"
+    ],
+    "correct_option": 3,
+    "explanation_en": "121 (11²), 144 (12²), and 169 (13²) are perfect squares, whereas 125 (5³) is a cube.",
+    "explanation_hi": "121, 144 और 169 पूर्ण वर्ग हैं, जबकि 125 (5³) एक पूर्ण घन है।",
+    "shortcut_en": "125 is a cube; others are squares.",
+    "shortcut_hi": "125 घन है, शेष सभी वर्ग हैं।",
+    "formula_text": "Classify Squares vs Cubes",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Analogy & Classification",
+    "topic_name": "Cube Minus Self Analogy",
+    "difficulty": "moderate",
+    "question_en": "Select the related number: 4 : 60 :: 7 : ?",
+    "question_hi": "संबंधित संख्या चुनिए: 4 : 60 :: 7 : ?",
+    "options_en": [
+      "343",
+      "336",
+      "350",
+      "294"
+    ],
+    "options_hi": [
+      "343",
+      "336",
+      "350",
+      "294"
+    ],
+    "correct_option": 1,
+    "explanation_en": "4³ - 4 = 64 - 4 = 60. Similarly 7³ - 7 = 343 - 7 = 336.",
+    "explanation_hi": "4³ - 4 = 60। इसी प्रकार 7³ - 7 = 343 - 7 = 336।",
+    "shortcut_en": "7³ - 7 = 336.",
+    "shortcut_hi": "7³ - 7 = 336।",
+    "formula_text": "n : n³ - n",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Analogy & Classification",
+    "topic_name": "Odd Word Classification",
+    "difficulty": "moderate",
+    "question_en": "Select the odd word out:",
+    "question_hi": "दिए गए शब्दों में से विषम शब्द चुनिए:",
+    "options_en": [
+      "Potato",
+      "Carrot",
+      "Tomato",
+      "Ginger"
+    ],
+    "options_hi": [
+      "आलू",
+      "गाजर",
+      "टमाटर",
+      "अदरक"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Potato, Carrot, and Ginger grow underground, whereas Tomato grows above ground.",
+    "explanation_hi": "आलू, गाजर और अदरक भूमि के नीचे उगते हैं, जबकि टमाटर भूमि के ऊपर उगता है।",
+    "shortcut_en": "Tomato grows above ground.",
+    "shortcut_hi": "टमाटर जमीन के ऊपर उगता है।",
+    "formula_text": "Botanical Habitat Classification",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Analogy & Classification",
+    "topic_name": "Letter Cluster Analogy",
+    "difficulty": "moderate",
+    "question_en": "Select the related letter cluster: DFLN : JLRU :: EGJO : ?",
+    "question_hi": "संबंधित अक्षर समूह चुनिए: DFLN : JLRU :: EGJO : ?",
+    "options_en": [
+      "KMPU",
+      "KMPT",
+      "KNPU",
+      "LMPV"
+    ],
+    "options_hi": [
+      "KMPU",
+      "KMPT",
+      "KNPU",
+      "LMPV"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Each letter shifts +6 forward: E+6=K, G+6=M, J+6=P, O+6=U -> KMPU.",
+    "explanation_hi": "प्रत्येक अक्षर में +6 की वृद्धि की गई है।",
+    "shortcut_en": "Add +6 to each position: E+6=K, G+6=M, J+6=P, O+6=U.",
+    "shortcut_hi": "प्रत्येक अक्षर +6 -> KMPU।",
+    "formula_text": "Cluster Shift +6 per letter",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Analogy & Classification",
+    "topic_name": "Odd Letter Cluster",
+    "difficulty": "moderate",
+    "question_en": "Select the odd letter cluster out from the four alternatives:",
+    "question_hi": "चार विकल्पों में से विषम अक्षर समूह चुनिए:",
+    "options_en": [
+      "ACEG",
+      "IKMO",
+      "BFIM",
+      "QSUW"
+    ],
+    "options_hi": [
+      "ACEG",
+      "IKMO",
+      "BFIM",
+      "QSUW"
+    ],
+    "correct_option": 2,
+    "explanation_en": "ACEG, IKMO, and QSUW follow constant +2 steps between letters. BFIM has +4, +3, +4.",
+    "explanation_hi": "ACEG, IKMO और QSUW में प्रत्येक अक्षर में +2 का समान अंतर है, जबकि BFIM भिन्न है।",
+    "shortcut_en": "All others advance uniformly by +2.",
+    "shortcut_hi": "बाकी सभी में +2 का समान क्रम है।",
+    "formula_text": "Uniform Step Difference (+2)",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Analogy & Classification",
+    "topic_name": "Digit-Sum / Product Set Analogy",
+    "difficulty": "moderate",
+    "question_en": "Select the set of numbers that follows the same pattern as (6, 15, 21):",
+    "question_hi": "उस संख्या समुच्चय का चयन कीजिए जो (6, 15, 21) के समान पैटर्न का पालन करता है:",
+    "options_en": [
+      "(10, 15, 30)",
+      "(4, 12, 20)",
+      "(8, 20, 28)",
+      "(9, 18, 36)"
+    ],
+    "options_hi": [
+      "(10, 15, 30)",
+      "(4, 12, 20)",
+      "(8, 20, 28)",
+      "(9, 18, 36)"
+    ],
+    "correct_option": 2,
+    "explanation_en": "First + Second = Third (6 + 15 = 21) AND ratio 6:15:21 = 2:5:7. Only (8, 20, 28) satisfies 8 + 20 = 28 (and ratio 2:5:7).",
+    "explanation_hi": "प्रथम + द्वितीय = तृतीय (6+15=21) तथा अनुपात 2:5:7 है। केवल (8, 20, 28) में 8+20=28 व अनुपात 2:5:7 है।",
+    "shortcut_en": "Check A + B = C and ratio 2:5:7 -> (8, 20, 28).",
+    "shortcut_hi": "8 + 20 = 28 और अनुपात 2:5:7।",
+    "formula_text": "(2k, 5k, 7k)",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Analogy & Classification",
+    "topic_name": "Number Triad Operations",
+    "difficulty": "hard",
+    "question_en": "Select the number set related in the same way as (5, 12, 13) and (9, 40, 41):",
+    "question_hi": "(5, 12, 13) और (9, 40, 41) के समान संबंध वाला संख्या समूह चुनिए:",
+    "options_en": [
+      "(7, 24, 25)",
+      "(7, 25, 26)",
+      "(8, 14, 17)",
+      "(11, 50, 51)"
+    ],
+    "options_hi": [
+      "(7, 24, 25)",
+      "(7, 25, 26)",
+      "(8, 14, 17)",
+      "(11, 50, 51)"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Both given sets are Pythagorean triplets (a² + b² = c²): 5²+12²=13², 9²+40²=41². Only (7, 24, 25) satisfies 7² + 24² = 49 + 576 = 625 = 25².",
+    "explanation_hi": "दोनों समूह पाइथागोरस त्रिक (a² + b² = c²) हैं। केवल (7, 24, 25) इसे संतुष्ट करता है।",
+    "shortcut_en": "Pythagorean triplet: 7² + 24² = 25².",
+    "shortcut_hi": "7² + 24² = 25² (पाइथागोरस त्रिक)।",
+    "formula_text": "a² + b² = c²",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Analogy & Classification",
+    "topic_name": "Digit-Cube Analogy",
+    "difficulty": "hard",
+    "question_en": "Select the related number: 123 : 36 :: 234 : ?",
+    "question_hi": "संबंधित संख्या चुनिए: 123 : 36 :: 234 : ?",
+    "options_en": [
+      "64",
+      "81",
+      "72",
+      "99"
+    ],
+    "options_hi": [
+      "64",
+      "81",
+      "72",
+      "99"
+    ],
+    "correct_option": 1,
+    "explanation_en": "(1 + 2 + 3)² = 6² = 36. Similarly (2 + 3 + 4)² = 9² = 81.",
+    "explanation_hi": "(1 + 2 + 3)² = 6² = 36। इसी प्रकार (2 + 3 + 4)² = 9² = 81।",
+    "shortcut_en": "Sum of digits squared: (2+3+4)² = 9² = 81.",
+    "shortcut_hi": "अंकों के योग का वर्ग: 9² = 81।",
+    "formula_text": "(Sum of Digits)²",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Blood Relations",
+    "topic_name": "Direct Family Chain",
+    "difficulty": "easy",
+    "question_en": "A is the brother of B. C is the mother of A. D is the father of C. How is A related to D?",
+    "question_hi": "A, B का भाई है। C, A की माता है। D, C के पिता हैं। A का D से क्या संबंध है?",
+    "options_en": [
+      "Son",
+      "Nephew",
+      "Grandfather",
+      "Grandson"
+    ],
+    "options_hi": [
+      "पुत्र",
+      "भतीजा",
+      "दादा / नाना",
+      "नाती / पोता"
+    ],
+    "correct_option": 3,
+    "explanation_en": "A is male (brother of B). C is A’s mother, and D is C’s father (maternal grandfather). Thus A is D’s grandson.",
+    "explanation_hi": "A पुरुष है, C उसकी माता है और D, C के पिता (नाना) हैं। अतः A, D का नाती (Grandson) है।",
+    "shortcut_en": "Mother’s father = Maternal grandfather -> A is Grandson.",
+    "shortcut_hi": "माता के पिता = नाना -> A नाती हुआ।",
+    "formula_text": "Generation Tree Mapping (+ male, - female)",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Blood Relations",
+    "topic_name": "Pointing to a Person",
+    "difficulty": "easy",
+    "question_en": "Pointing to a woman, Suresh said, \"She is the daughter of the only child of my grandmother.\" How is that woman related to Suresh?",
+    "question_hi": "एक महिला की ओर इशारा करते हुए सुरेश ने कहा, \"वह मेरी दादी की इकलौती संतान की पुत्री है।\" वह महिला सुरेश से किस प्रकार संबंधित है?",
+    "options_en": [
+      "Cousin",
+      "Aunt",
+      "Sister",
+      "Mother"
+    ],
+    "options_hi": [
+      "चचेरी बहन",
+      "बुआ / मौसी",
+      "बहन",
+      "माता"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Only child of Suresh’s grandmother = Suresh’s parent. Daughter of Suresh’s parent = Suresh’s sister.",
+    "explanation_hi": "दादी की इकलौती संतान = सुरेश के पिता (या माता)। उनकी पुत्री = सुरेश की बहन।",
+    "shortcut_en": "Grandmother’s only child = Parent -> Parent’s daughter = Sister.",
+    "shortcut_hi": "दादी की इकलौती संतान की पुत्री = बहन।",
+    "formula_text": "Backtrack from \"my\" stepwise",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Blood Relations",
+    "topic_name": "In-Law Family Relation",
+    "difficulty": "easy",
+    "question_en": "M is married to N. P is the father of M. Q is the brother of N. How is P related to N?",
+    "question_hi": "M का विवाह N से हुआ है। P, M के पिता हैं। Q, N का भाई है। P का N से क्या संबंध है?",
+    "options_en": [
+      "Father",
+      "Father-in-law",
+      "Uncle",
+      "Brother-in-law"
+    ],
+    "options_hi": [
+      "पिता",
+      "ससुर",
+      "चाचा",
+      "साला / बहनोई"
+    ],
+    "correct_option": 1,
+    "explanation_en": "P is the father of N’s spouse M, so P is N’s father-in-law.",
+    "explanation_hi": "P, N के जीवनसाथी M के पिता हैं, इसलिए P, N के ससुर हैं।",
+    "shortcut_en": "Spouse’s father = Father-in-law.",
+    "shortcut_hi": "जीवनसाथी के पिता = ससुर।",
+    "formula_text": "Spouse Parent = In-law",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Blood Relations",
+    "topic_name": "Three-Generation Family Tree",
+    "difficulty": "moderate",
+    "question_en": "In a family of six members P, Q, R, S, T, and U, there are two married couples. Q is a doctor and the father of T. U is the grandfather of R and is a contractor. S is the grandmother of T and is a housewife. T is the sister of R. Who is the mother of R?",
+    "question_hi": "छह सदस्यों P, Q, R, S, T और U के परिवार में दो विवाहित जोड़े हैं। Q एक डॉक्टर और T का पिता है। U, R का दादा है और ठेकेदार है। S, T की दादी और गृहिणी है। T, R की बहन है। R की माता कौन है?",
+    "options_en": [
+      "S",
+      "Q",
+      "Cannot be determined",
+      "P"
+    ],
+    "options_hi": [
+      "S",
+      "Q",
+      "निर्धारित नहीं किया जा सकता",
+      "P"
+    ],
+    "correct_option": 3,
+    "explanation_en": "U and S form the grandparent couple (grandfather & grandmother of R, T). Q is father of T (and R). Thus the remaining member P must be Q’s wife and mother of R.",
+    "explanation_hi": "U व S दादा-दादी का जोड़ा हैं। Q, T व R का पिता है। दो विवाहित जोड़े होने से शेष सदस्य P, Q की पत्नी और R की माता होगी।",
+    "shortcut_en": "Couple 1 = U-S, Kids = T,R, Father = Q -> Mother = P.",
+    "shortcut_hi": "पहला जोड़ा U-S, पिता Q -> शेष P माता है।",
+    "formula_text": "Pair couples by generation first",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Blood Relations",
+    "topic_name": "Coded Blood Relations",
+    "difficulty": "moderate",
+    "question_en": "If A + B means A is the mother of B; A - B means A is the brother of B; A × B means A is the father of B; and A ÷ B means A is the daughter of B. In the expression P + Q - R × S, how is P related to S?",
+    "question_hi": "यदि A + B का अर्थ A, B की माता है; A - B का अर्थ A, B का भाई है; A × B का अर्थ A, B का पिता है; तथा A ÷ B का अर्थ A, B की पुत्री है। तो P + Q - R × S में P का S से क्या संबंध है?",
+    "options_en": [
+      "Paternal Grandmother",
+      "Maternal Grandmother",
+      "Mother",
+      "Aunt"
+    ],
+    "options_hi": [
+      "दादी",
+      "नानी",
+      "माता",
+      "बुआ"
+    ],
+    "correct_option": 0,
+    "explanation_en": "R × S -> R is father of S. Q - R -> Q is brother of R. P + Q -> P is mother of Q (and hence of R). Father’s mother = Paternal Grandmother.",
+    "explanation_hi": "R × S -> R, S का पिता है। Q - R -> Q, R का भाई है। P + Q -> P, Q व R की माता है। पिता की माता = दादी।",
+    "shortcut_en": "P -> mother of (Q & R) -> R is father of S => Grandmother.",
+    "shortcut_hi": "P, पिता R की माता है -> दादी।",
+    "formula_text": "Decode symbols right-to-left up the tree",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Blood Relations",
+    "topic_name": "Pointing with Indirect Reference",
+    "difficulty": "moderate",
+    "question_en": "Introducing a boy, Meera said, \"His mother is the only daughter of my mother.\" How is Meera related to that boy?",
+    "question_hi": "एक लड़के का परिचय कराते हुए मीरा ने कहा, \"उसकी माता मेरी माता की इकलौती पुत्री है।\" मीरा का उस लड़के से क्या संबंध है?",
+    "options_en": [
+      "Sister",
+      "Mother",
+      "Aunt",
+      "Grandmother"
+    ],
+    "options_hi": [
+      "बहन",
+      "माता",
+      "मौसी",
+      "दादी"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Only daughter of Meera’s mother = Meera herself. Thus the boy’s mother is Meera.",
+    "explanation_hi": "मीरा की माता की इकलौती पुत्री स्वयं मीरा है। अतः लड़के की माता मीरा है।",
+    "shortcut_en": "Meera (female) + \"only daughter of my mother\" = Meera herself.",
+    "shortcut_hi": "मेरी माता की इकलौती पुत्री = स्वयं मीरा।",
+    "formula_text": "Self-reference check on speaker gender",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Blood Relations",
+    "topic_name": "Sibling Gender Deduction",
+    "difficulty": "moderate",
+    "question_en": "X and Y are children of Z. Z is the father of X, but Y is not the son of Z. How is Y related to Z?",
+    "question_hi": "X और Y, Z की संतान हैं। Z, X का पिता है, लेकिन Y, Z का पुत्र नहीं है। Y का Z से क्या संबंध है?",
+    "options_en": [
+      "Nephew",
+      "Niece",
+      "Son-in-law",
+      "Daughter"
+    ],
+    "options_hi": [
+      "भतीजा",
+      "भतीजी",
+      "दामाद",
+      "पुत्री"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Since Y is Z’s child and is not a son, Y must be Z’s daughter.",
+    "explanation_hi": "जब Y, Z की संतान है और पुत्र नहीं है, तो Y निश्चित रूप से Z की पुत्री होगी।",
+    "shortcut_en": "Child who is not son = Daughter.",
+    "shortcut_hi": "संतान जो पुत्र नहीं है = पुत्री।",
+    "formula_text": "Binary child gender elimination",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Blood Relations",
+    "topic_name": "Aunt/Uncle Deduction",
+    "difficulty": "moderate",
+    "question_en": "K is the sister of L. L is married to M. M is the only son of N. O is the daughter of L. How is K related to O?",
+    "question_hi": "K, L की बहन है। L का विवाह M से हुआ है। M, N का इकलौता पुत्र है। O, L की पुत्री है। K का O से क्या संबंध है?",
+    "options_en": [
+      "Maternal Aunt (Mausi)",
+      "Paternal Aunt (Bua)",
+      "Mother",
+      "Sister"
+    ],
+    "options_hi": [
+      "मौसी",
+      "बुआ",
+      "माता",
+      "बहन"
+    ],
+    "correct_option": 0,
+    "explanation_en": "M is male (only son), so L is female (O’s mother). K is L’s sister, hence O’s maternal aunt.",
+    "explanation_hi": "M पुरुष है, अतः L (O की माता) महिला है। K, L की बहन है, इसलिए K, O की मौसी है।",
+    "shortcut_en": "L = Mother, K = Mother’s sister -> Maternal Aunt.",
+    "shortcut_hi": "माता की बहन = मौसी।",
+    "formula_text": "Determine spouse gender before aunt side",
+    "est_time_sec": 50,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Blood Relations",
+    "topic_name": "Coded Expression Matching",
+    "difficulty": "hard",
+    "question_en": "Given: A $ B means A is father of B; A # B means A is sister of B; A * B means A is mother of B; A @ B means A is husband of B. Which expression shows \"P is the grandfather of T\"?",
+    "question_hi": "दिया है: A $ B का अर्थ A, B का पिता है; A # B का अर्थ A, B की बहन है; A * B का अर्थ A, B की माता है; A @ B का अर्थ A, B का पति है। कौन-सा व्यंजक दर्शाता है कि \"P, T का दादा/नाना है\"?",
+    "options_en": [
+      "P * Q $ T # R",
+      "P $ Q $ T # R",
+      "P $ Q # T @ R",
+      "P @ Q * T # R"
+    ],
+    "options_hi": [
+      "P * Q $ T # R",
+      "P $ Q $ T # R",
+      "P $ Q # T @ R",
+      "P @ Q * T # R"
+    ],
+    "correct_option": 1,
+    "explanation_en": "In P $ Q $ T # R: P is father of Q, and Q is father of T -> P is T’s paternal grandfather.",
+    "explanation_hi": "P $ Q $ T # R में P, Q का पिता और Q, T का पिता है -> P, T का दादा है।",
+    "shortcut_en": "Need two generations (+2) and P male -> P $ Q $ T.",
+    "shortcut_hi": "दो पीढ़ी पुरुष संबंध -> P $ Q $ T।",
+    "formula_text": "Generation Gap Check + Gender Check",
+    "est_time_sec": 65,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Blood Relations",
+    "topic_name": "Double Relative Puzzle",
+    "difficulty": "hard",
+    "question_en": "A man said to a lady, \"Your mother’s husband’s sister is my aunt.\" How is that lady related to the man (assuming no marriage within siblings)?",
+    "question_hi": "एक व्यक्ति ने एक महिला से कहा, \"तुम्हारी माता के पति की बहन मेरी बुआ है।\" वह महिला उस व्यक्ति से किस प्रकार संबंधित है?",
+    "options_en": [
+      "Daughter",
+      "Mother",
+      "Sister",
+      "Granddaughter"
+    ],
+    "options_hi": [
+      "पुत्री",
+      "माता",
+      "बहन",
+      "पोती"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Lady’s mother’s husband = Lady’s father. Lady’s father’s sister = Lady’s aunt = Man’s aunt. Sharing the same paternal aunt means the lady is the man’s sister (or cousin). Among options, Sister matches directly.",
+    "explanation_hi": "महिला की माता के पति = महिला के पिता। पिता की बहन = महिला की बुआ = व्यक्ति की बुआ। अतः महिला उस व्यक्ति की बहन है।",
+    "shortcut_en": "Lady’s father’s sister = Man’s aunt -> Siblings (Sister).",
+    "shortcut_hi": "दोनों की बुआ एक ही हैं -> बहन।",
+    "formula_text": "Match shared ancestor generation",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Direction Sense & Distance",
+    "topic_name": "Basic Turns & Facing Direction",
+    "difficulty": "easy",
+    "question_en": "Ravi is facing East. He turns 90° clockwise, then turns 180° anticlockwise, and finally turns 90° clockwise. Which direction is he facing now?",
+    "question_hi": "रवि का मुख पूर्व दिशा की ओर है। वह 90° दक्षिणावर्त (Clockwise), फिर 180° वामावर्त (Anticlockwise) और अंत में 90° दक्षिणावर्त मुड़ता है। अब उसका मुख किस दिशा में है?",
+    "options_en": [
+      "West",
+      "North",
+      "South",
+      "East"
+    ],
+    "options_hi": [
+      "पश्चिम",
+      "उत्तर",
+      "दक्षिण",
+      "पूर्व"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Net rotation = +90° (CW) - 180° (ACW) + 90° (CW) = 0°. So he still faces East.",
+    "explanation_hi": "कुल घुमाव = +90° - 180° + 90° = 0°। अतः वह अभी भी पूर्व की ओर देख रहा है।",
+    "shortcut_en": "+90 - 180 + 90 = 0° net turn -> East.",
+    "shortcut_hi": "कुल घुमाव 0° -> पूर्व।",
+    "formula_text": "Net Angle = ΣClockwise - ΣAnticlockwise",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Direction Sense & Distance",
+    "topic_name": "Pythagorean Shortest Distance",
+    "difficulty": "easy",
+    "question_en": "Ankit walks 5 km South, then turns left and walks 12 km. How far is he from his starting point?",
+    "question_hi": "अंकित दक्षिण की ओर 5 किमी चलता है, फिर बाएँ मुड़ता है और 12 किमी चलता है। वह अपने प्रारंभिक बिंदु से कितनी दूरी पर है?",
+    "options_en": [
+      "17 km",
+      "13 km",
+      "7 km",
+      "15 km"
+    ],
+    "options_hi": [
+      "17 किमी",
+      "13 किमी",
+      "7 किमी",
+      "15 किमी"
+    ],
+    "correct_option": 1,
+    "explanation_en": "5 km South followed by 12 km East (left of South) forms a right triangle. Shortest distance = √(5² + 12²) = 13 km.",
+    "explanation_hi": "5 किमी दक्षिण व 12 किमी पूर्व समकोण त्रिभुज बनाते हैं। न्यूनतम दूरी = √(5² + 12²) = 13 किमी।",
+    "shortcut_en": "5-12-13 triplet -> 13 km.",
+    "shortcut_hi": "5-12-13 त्रिक -> 13 किमी।",
+    "formula_text": "Shortest Distance = √(Δx² + Δy²)",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Direction Sense & Distance",
+    "topic_name": "Corner Direction Identification",
+    "difficulty": "easy",
+    "question_en": "A person starts from point O, walks 4 km West, then turns right and walks 4 km. In which direction is he with respect to his starting point O?",
+    "question_hi": "एक व्यक्ति बिंदु O से चलना शुरू करता है, 4 किमी पश्चिम की ओर जाता है, फिर दाएँ मुड़कर 4 किमी चलता है। वह अपने प्रारंभिक बिंदु O से किस दिशा में है?",
+    "options_en": [
+      "North-West",
+      "North-East",
+      "South-West",
+      "South-East"
+    ],
+    "options_hi": [
+      "उत्तर-पश्चिम",
+      "उत्तर-पूर्व",
+      "दक्षिण-पश्चिम",
+      "दक्षिण-पूर्व"
+    ],
+    "correct_option": 0,
+    "explanation_en": "4 km West followed by right turn (4 km North) places him to the North-West of O.",
+    "explanation_hi": "4 किमी पश्चिम जाकर दाएँ (उत्तर की ओर) 4 किमी चलने पर वह बिंदु O से उत्तर-पश्चिम दिशा में होगा।",
+    "shortcut_en": "West + North = North-West.",
+    "shortcut_hi": "पश्चिम + उत्तर = उत्तर-पश्चिम।",
+    "formula_text": "Quadrant vector sign (+N/-S, +E/-W)",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Direction Sense & Distance",
+    "topic_name": "Multi-Step Displacement",
+    "difficulty": "moderate",
+    "question_en": "Deepak walks 10 m North, turns right and walks 15 m, then turns right and walks 10 m, and finally turns left and walks 5 m. How far and in which direction is he from the starting point?",
+    "question_hi": "दीपक 10 मीटर उत्तर की ओर चलता है, दाएँ मुड़कर 15 मीटर चलता है, फिर दाएँ मुड़कर 10 मीटर चलता है, और अंत में बाएँ मुड़कर 5 मीटर चलता है। वह प्रारंभिक बिंदु से कितनी दूर और किस दिशा में है?",
+    "options_en": [
+      "20 m West",
+      "10 m East",
+      "25 m East",
+      "20 m East"
+    ],
+    "options_hi": [
+      "20 मीटर पश्चिम",
+      "10 मीटर पूर्व",
+      "25 मीटर पूर्व",
+      "20 मीटर पूर्व"
+    ],
+    "correct_option": 3,
+    "explanation_en": "10 m North and 10 m South cancel vertically. Horizontally he moves 15 m East + 5 m East = 20 m East.",
+    "explanation_hi": "10 मीटर उत्तर और 10 मीटर दक्षिण आपस में निरस्त हो जाते हैं। क्षैतिज दूरी = 15 + 5 = 20 मीटर पूर्व।",
+    "shortcut_en": "Vertical cancels (10N - 10S = 0); Horizontal = 15E + 5E = 20 m East.",
+    "shortcut_hi": "10 उत्तर व 10 दक्षिण निरस्त -> 15 + 5 = 20 मीटर पूर्व।",
+    "formula_text": "Sum N-S and E-W vectors separately",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Direction Sense & Distance",
+    "topic_name": "135° Diagonal Turns",
+    "difficulty": "moderate",
+    "question_en": "A man is facing South-West. He turns 135° anticlockwise and then 90° clockwise. Which direction is he facing now?",
+    "question_hi": "एक व्यक्ति दक्षिण-पश्चिम की ओर देख रहा है। वह 135° वामावर्त और फिर 90° दक्षिणावर्त मुड़ता है। अब उसका मुख किस दिशा में है?",
+    "options_en": [
+      "West",
+      "East",
+      "South",
+      "South-East"
+    ],
+    "options_hi": [
+      "पश्चिम",
+      "पूर्व",
+      "दक्षिण",
+      "दक्षिण-पूर्व"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Net rotation = 135° ACW - 90° CW = 45° ACW. Turning 45° anticlockwise from South-West leads directly to South.",
+    "explanation_hi": "शुद्ध घुमाव = 135° वामावर्त - 90° दक्षिणावर्त = 45° वामावर्त। दक्षिण-पश्चिम से 45° वामावर्त मुड़ने पर दक्षिण दिशा आती है।",
+    "shortcut_en": "Net 45° ACW from SW = South.",
+    "shortcut_hi": "दक्षिण-पश्चिम से 45° वामावर्त = दक्षिण।",
+    "formula_text": "45° steps across 8-point compass",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Direction Sense & Distance",
+    "topic_name": "Sunrise & Sunset Shadows",
+    "difficulty": "moderate",
+    "question_en": "One morning after sunrise, Amit and Vijay were standing facing each other. If Vijay’s shadow fell exactly to Amit’s right, which direction was Amit facing?",
+    "question_hi": "एक सुबह सूर्योदय के बाद अमित और विजय एक-दूसरे के आमने-सामने खड़े थे। यदि विजय की परछाई ठीक अमित के दाईं ओर पड़ रही थी, तो अमित किस दिशा की ओर देख रहा था?",
+    "options_en": [
+      "South",
+      "North",
+      "East",
+      "West"
+    ],
+    "options_hi": [
+      "दक्षिण",
+      "उत्तर",
+      "पूर्व",
+      "पश्चिम"
+    ],
+    "correct_option": 0,
+    "explanation_en": "In the morning, the Sun is in the East, so all shadows fall towards the West. Since West is to Amit’s right, Amit must be facing South.",
+    "explanation_hi": "सुबह सूर्य पूर्व में होता है, अतः परछाई पश्चिम में पड़ती है। यदि पश्चिम अमित के दाएँ है, तो अमित दक्षिण की ओर देख रहा है।",
+    "shortcut_en": "Morning shadow = West. Right hand = West => Facing South.",
+    "shortcut_hi": "सुबह परछाई = पश्चिम। दायाँ हाथ पश्चिम = मुख दक्षिण।",
+    "formula_text": "Morning shadow -> West; Evening shadow -> East",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Direction Sense & Distance",
+    "topic_name": "Compass Label Rotation Puzzle",
+    "difficulty": "moderate",
+    "question_en": "If South-East becomes North and North-East becomes West, what will West become?",
+    "question_hi": "यदि दक्षिण-पूर्व को उत्तर और उत्तर-पूर्व को पश्चिम कहा जाए, तो पश्चिम को क्या कहा जाएगा?",
+    "options_en": [
+      "North-East",
+      "South-East",
+      "South-West",
+      "North-West"
+    ],
+    "options_hi": [
+      "उत्तर-पूर्व",
+      "दक्षिण-पूर्व",
+      "दक्षिण-पश्चिम",
+      "उत्तर-पश्चिम"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Moving from SE to N is 135° anticlockwise (equivalently each real direction shifts 135° clockwise in label: N becomes SE!). Specifically, West’s new label lies 135° clockwise from West? Wait: verify carefully! Real SE gets label N (N is 135° ACW from SE, i.e., label(X) = X - 135°). So label(West=270°) = 270 - 135 = 135° = South-East! Let’s check NE(45°): 45-135 = -90 (270° = West)! 100% exact.",
+    "explanation_hi": "प्रत्येक वास्तविक दिशा का नाम 135° वामावर्त खिसक जाता है (SE->N, NE->W)। इसी क्रम में पश्चिम (270°) को 270°-135° = 135° अर्थात् दक्षिण-पूर्व कहा जाएगा।",
+    "shortcut_en": "Every direction shifts 135° ACW: W(270°) - 135° = SE(135°).",
+    "shortcut_hi": "135° वामावर्त विस्थापन -> पश्चिम = दक्षिण-पूर्व।",
+    "formula_text": "Determine angular rotation Δθ, apply to target direction",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Direction Sense & Distance",
+    "topic_name": "Diagonal + Orthogonal Path",
+    "difficulty": "moderate",
+    "question_en": "A cyclist rides 9 km North, turns left and rides 15 km, then turns left and rides 17 km, and finally turns left and rides 9 km. How far is he from the starting point?",
+    "question_hi": "एक साइकिल चालक 9 किमी उत्तर जाता है, बाएँ मुड़कर 15 किमी जाता है, फिर बाएँ मुड़कर 17 किमी जाता है, और अंत में बाएँ मुड़कर 9 किमी जाता है। वह प्रारंभिक बिंदु से कितनी दूरी पर है?",
+    "options_en": [
+      "8 km",
+      "10 km",
+      "12 km",
+      "14 km"
+    ],
+    "options_hi": [
+      "8 किमी",
+      "10 किमी",
+      "12 किमी",
+      "14 किमी"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Vertical net = 9N - 17S = 8 km South. Horizontal net = 15W - 9E = 6 km West. Distance = √(8² + 6²) = 10 km.",
+    "explanation_hi": "ऊर्ध्वाधर अंतर = 17 - 9 = 8 किमी दक्षिण; क्षैतिज अंतर = 15 - 9 = 6 किमी पश्चिम। दूरी = √(8² + 6²) = 10 किमी।",
+    "shortcut_en": "6-8-10 triplet -> 10 km.",
+    "shortcut_hi": "6-8-10 त्रिक से 10 किमी।",
+    "formula_text": "Distance = √(|N-S|² + |E-W|²)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Direction Sense & Distance",
+    "topic_name": "Clock Hand Direction Mapping",
+    "difficulty": "hard",
+    "question_en": "A clock is placed so that at 12:00 noon its minute hand points towards North-East. In which direction does its hour hand point at 4:30 PM?",
+    "question_hi": "एक घड़ी इस प्रकार रखी गई है कि दोपहर 12:00 बजे उसकी मिनट की सुई उत्तर-पूर्व की ओर इशारा करती है। शाम 4:30 बजे उसकी घंटे की सुई किस दिशा की ओर इशारा करेगी?",
+    "options_en": [
+      "South-East",
+      "South-West",
+      "East",
+      "South"
+    ],
+    "options_hi": [
+      "दक्षिण-पूर्व",
+      "दक्षिण-पश्चिम",
+      "पूर्व",
+      "दक्षिण"
+    ],
+    "correct_option": 3,
+    "explanation_en": "12 is shifted +45° CW (North -> North-East). At 4:30, the hour hand is 135° CW from 12 (halfway between 4 and 5). Total clockwise angle from North = 45° + 135° = 180° = South.",
+    "explanation_hi": "12 का अंक सामान्य उत्तर से +45° दक्षिणावर्त (उत्तर-पूर्व) पर है। 4:30 पर घंटे की सुई 12 से 135° दक्षिणावर्त होती है। कुल कोण = 45° + 135° = 180° = दक्षिण।",
+    "shortcut_en": "12 at 45° (NE) + 4.5 hrs (135°) = 180° = South.",
+    "shortcut_hi": "45° + 135° = 180° = दक्षिण।",
+    "formula_text": "Angle = Tilt + (Hours × 30°)",
+    "est_time_sec": 65,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Intelligence & Reasoning",
+    "subject_name": "General Intelligence & Reasoning",
+    "chapter_name": "Direction Sense & Distance",
+    "topic_name": "Reverse Path / Unknown Start Facing",
+    "difficulty": "hard",
+    "question_en": "After walking 6 km, Rohan turned right and walked 4 km, then turned left and walked 5 km. If he was moving towards the North at the end, in which direction did he start walking?",
+    "question_hi": "6 किमी चलने के बाद रोहन दाएँ मुड़ा और 4 किमी चला, फिर बाएँ मुड़ा और 5 किमी चला। यदि अंत में वह उत्तर दिशा की ओर जा रहा था, तो उसने किस दिशा में चलना शुरू किया था?",
+    "options_en": [
+      "North",
+      "East",
+      "South",
+      "West"
+    ],
+    "options_hi": [
+      "उत्तर",
+      "पूर्व",
+      "दक्षिण",
+      "पश्चिम"
+    ],
+    "correct_option": 0,
+    "explanation_en": "One Right turn (+90°) and one Left turn (-90°) cancel each other completely. Since he ended facing North, he started moving North.",
+    "explanation_hi": "एक दायाँ (+90°) और एक बायाँ (-90°) मोड़ आपस में निरस्त हो जाते हैं। चूँकि अंत में दिशा उत्तर है, उसने उत्तर की ओर चलना शुरू किया था।",
+    "shortcut_en": "1 Right + 1 Left cancel -> Start = End = North.",
+    "shortcut_hi": "एक दायाँ और एक बायाँ निरस्त -> प्रारंभ = उत्तर।",
+    "formula_text": "Reverse all turns from Final Direction",
+    "est_time_sec": 50,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  }
+]

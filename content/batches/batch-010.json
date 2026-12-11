@@ -1,0 +1,1752 @@
+[
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mixture & Alligation",
+    "topic_name": "Basic Two-Rice Alligation",
+    "difficulty": "easy",
+    "question_en": "In what ratio must rice costing ₹40/kg be mixed with rice costing ₹60/kg so that the mixture is worth ₹52/kg?",
+    "question_hi": "₹40/किग्रा वाले चावल को ₹60/किग्रा वाले चावल के साथ किस अनुपात में मिलाया जाए कि मिश्रण का मूल्य ₹52/किग्रा हो जाए?",
+    "options_en": [
+      "3 : 2",
+      "1 : 2",
+      "4 : 5",
+      "2 : 3"
+    ],
+    "options_hi": [
+      "3 : 2",
+      "1 : 2",
+      "4 : 5",
+      "2 : 3"
+    ],
+    "correct_option": 3,
+    "explanation_en": "By alligation: (60 - 52) : (52 - 40) = 8 : 12 = 2 : 3.",
+    "explanation_hi": "मिश्रण नियम से अनुपात = (60 - 52) : (52 - 40) = 8 : 12 = 2 : 3।",
+    "shortcut_en": "8 : 12 = 2 : 3.",
+    "shortcut_hi": "8 : 12 = 2 : 3।",
+    "formula_text": "Qty_Cheap : Qty_Dear = (Dear - Mean) : (Mean - Cheap)",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mixture & Alligation",
+    "topic_name": "Milk-Water Ratio Addition",
+    "difficulty": "easy",
+    "question_en": "A 45-litre mixture of milk and water has them in the ratio 4 : 1. How many litres of water are present in this mixture?",
+    "question_hi": "दूध और पानी के 45 लीटर मिश्रण में इनका अनुपात 4 : 1 है। इस मिश्रण में कितने लीटर पानी है?",
+    "options_en": [
+      "36 litres",
+      "9 litres",
+      "12 litres",
+      "8 litres"
+    ],
+    "options_hi": [
+      "36 लीटर",
+      "9 लीटर",
+      "12 लीटर",
+      "8 लीटर"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Total = 4 + 1 = 5 parts = 45 litres -> 1 part (Water) = 9 litres.",
+    "explanation_hi": "कुल 5 भाग = 45 लीटर -> पानी (1 भाग) = 9 लीटर।",
+    "shortcut_en": "45 / 5 = 9 litres.",
+    "shortcut_hi": "45 / 5 = 9 लीटर।",
+    "formula_text": "Water Qty = [Ratio_W / (Ratio_M + Ratio_W)] × Total",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mixture & Alligation",
+    "topic_name": "Weighted Average Price of Blend",
+    "difficulty": "easy",
+    "question_en": "4 kg of tea at ₹200/kg is mixed with 6 kg of tea at ₹250/kg. Find the price per kg of the resultant mixture.",
+    "question_hi": "₹200/किग्रा वाली 4 किग्रा चाय को ₹250/किग्रा वाली 6 किग्रा चाय के साथ मिलाया जाता है। परिणामी मिश्रण का प्रति किग्रा मूल्य ज्ञात कीजिए।",
+    "options_en": [
+      "₹225",
+      "₹235",
+      "₹230",
+      "₹220"
+    ],
+    "options_hi": [
+      "₹225",
+      "₹235",
+      "₹230",
+      "₹220"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Mean price = (4×200 + 6×250) / 10 = (800 + 1500) / 10 = ₹230/kg.",
+    "explanation_hi": "औसत मूल्य = (800 + 1500) / 10 = ₹230 प्रति किग्रा।",
+    "shortcut_en": "200 + 50 × (6/10) = 200 + 30 = ₹230.",
+    "shortcut_hi": "200 + 30 = ₹230।",
+    "formula_text": "Mean Price = (n1P1 + n2P2) / (n1 + n2)",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mixture & Alligation",
+    "topic_name": "Profit Selling Mixture Alligation",
+    "difficulty": "moderate",
+    "question_en": "In what ratio must water (cost ₹0) be mixed with milk costing ₹60/litre so as to gain 25% by selling the mixture at ₹60/litre?",
+    "question_hi": "₹60/लीटर वाले दूध में पानी (लागत ₹0) किस अनुपात में मिलाया जाए कि मिश्रण को ₹60/लीटर पर बेचने पर 25% का लाभ हो?",
+    "options_en": [
+      "1 : 4",
+      "4 : 1",
+      "1 : 5",
+      "1 : 3"
+    ],
+    "options_hi": [
+      "1 : 4",
+      "4 : 1",
+      "1 : 5",
+      "1 : 3"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Asking for Water : Milk (since water is named first). Cost price of mixture = 60 / 1.25 = ₹48/L. By alligation: Water(0) vs Milk(60) around 48 -> Water : Milk = (60-48) : (48-0) = 12 : 48 = 1 : 4.",
+    "explanation_hi": "मिश्रण का क्रय मूल्य = 60 / 1.25 = ₹48। पानी(0) व दूध(60) से अनुपात = (60 - 48) : (48 - 0) = 12 : 48 = 1 : 4।",
+    "shortcut_en": "Profit 25% = 1/4 by free water -> Water : Milk = 1 : 4!",
+    "shortcut_hi": "25% लाभ (= 1/4) मुफ्त पानी से -> पानी : दूध = 1 : 4।",
+    "formula_text": "Water : Milk = Profit% : 100 when sold at Milk CP",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mixture & Alligation",
+    "topic_name": "Adding Water to Shift Ratio",
+    "difficulty": "moderate",
+    "question_en": "A 60-litre mixture has milk and water in the ratio 3 : 2. How much water must be added to make the ratio of milk to water 1 : 1?",
+    "question_hi": "60 लीटर के मिश्रण में दूध और पानी का अनुपात 3 : 2 है। दूध और पानी का अनुपात 1 : 1 करने के लिए इसमें कितना पानी मिलाना होगा?",
+    "options_en": [
+      "15 litres",
+      "10 litres",
+      "18 litres",
+      "12 litres"
+    ],
+    "options_hi": [
+      "15 लीटर",
+      "10 लीटर",
+      "18 लीटर",
+      "12 लीटर"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Initially: Milk = 36 L, Water = 24 L. Milk remains 36 L, so for 1 : 1 ratio Water must also become 36 L -> Add 36 - 24 = 12 litres.",
+    "explanation_hi": "प्रारंभ में दूध = 36 ली, पानी = 24 ली। 1:1 अनुपात हेतु पानी भी 36 ली चाहिए -> मिलाया गया पानी = 36 - 24 = 12 लीटर।",
+    "shortcut_en": "Keep Milk constant (3:2 -> 3:3): add 1 part = 60/5 = 12 L.",
+    "shortcut_hi": "दूध समान (3:2 से 3:3) -> +1 भाग = 12 लीटर।",
+    "formula_text": "Keep unchanged component constant in ratio",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mixture & Alligation",
+    "topic_name": "Acid Concentration Blending",
+    "difficulty": "moderate",
+    "question_en": "How many litres of a 40% alcohol solution must be added to 10 litres of a 25% alcohol solution to make a 30% alcohol solution?",
+    "question_hi": "30% अल्कोहल वाला मिश्रण बनाने के लिए 25% अल्कोहल वाले 10 लीटर घोल में 40% अल्कोहल वाले कितने लीटर घोल मिलाना होगा?",
+    "options_en": [
+      "5 litres",
+      "10 litres",
+      "6 litres",
+      "4 litres"
+    ],
+    "options_hi": [
+      "5 लीटर",
+      "10 लीटर",
+      "6 लीटर",
+      "4 लीटर"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Alligation: Qty(40%) : Qty(25%) = (30 - 25) : (40 - 30) = 5 : 10 = 1 : 2. Since Qty(25%) = 10 L, Qty(40%) = 5 litres.",
+    "explanation_hi": "मिश्रण नियम: 40% व 25% की मात्राओं का अनुपात = (30-25):(40-30) = 1:2। यदि 25% घोल 10 लीटर है, तो 40% घोल = 5 लीटर।",
+    "shortcut_en": "Ratio 1 : 2 -> half of 10 L = 5 L.",
+    "shortcut_hi": "अनुपात 1 : 2 -> 10 का आधा = 5 लीटर।",
+    "formula_text": "Q1 : Q2 = (C2 - C_m) : (C_m - C1)",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mixture & Alligation",
+    "topic_name": "Equal Vessel Blending Ratio",
+    "difficulty": "moderate",
+    "question_en": "Two equal glasses are filled with spirit and water mixtures in ratios 2 : 1 and 3 : 2 respectively. When both are poured into a larger jar, find the new ratio of spirit to water.",
+    "question_hi": "दो समान गिलास स्पिरिट और पानी के मिश्रण से क्रमशः 2 : 1 और 3 : 2 के अनुपात में भरे हैं। दोनों को एक बड़े जार में मिलाने पर स्पिरिट और पानी का नया अनुपात क्या होगा?",
+    "options_en": [
+      "5 : 3",
+      "19 : 11",
+      "17 : 13",
+      "11 : 19"
+    ],
+    "options_hi": [
+      "5 : 3",
+      "19 : 11",
+      "17 : 13",
+      "11 : 19"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Equalize vessel sums (3 and 5 -> LCM = 15): Glass 1 = 10 : 5, Glass 2 = 9 : 6. Combined = (10 + 9) : (5 + 6) = 19 : 11.",
+    "explanation_hi": "दोनों गिलासों का कुल योग समान (15) करने पर: पहला = 10:5, दूसरा = 9:6। मिलाने पर = 19 : 11।",
+    "shortcut_en": "Scale 2:1 (×5 -> 10:5) + 3:2 (×3 -> 9:6) = 19 : 11.",
+    "shortcut_hi": "10:5 + 9:6 = 19 : 11।",
+    "formula_text": "Equalize sum of ratio terms via LCM before adding",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mixture & Alligation",
+    "topic_name": "Alligation in Average Weight / Marks",
+    "difficulty": "moderate",
+    "question_en": "The average salary of all 100 employees in an office is ₹16,000. The average salary of officers is ₹24,000 and that of clerks is ₹14,000. Find the number of officers.",
+    "question_hi": "एक कार्यालय के सभी 100 कर्मचारियों का औसत वेतन ₹16,000 है। अधिकारियों का औसत वेतन ₹24,000 और क्लर्कों का ₹14,000 है। अधिकारियों की संख्या ज्ञात कीजिए।",
+    "options_en": [
+      "25",
+      "30",
+      "20",
+      "80"
+    ],
+    "options_hi": [
+      "25",
+      "30",
+      "20",
+      "80"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Officers : Clerks = (16000 - 14000) : (24000 - 16000) = 2000 : 8000 = 1 : 4. Out of 100, Officers = (1/5) × 100 = 20.",
+    "explanation_hi": "अधिकारी : क्लर्क = (16000-14000) : (24000-16000) = 2:8 = 1:4। कुल 100 में अधिकारी = 100/5 = 20।",
+    "shortcut_en": "Ratio 2 : 8 = 1 : 4 -> 100/5 = 20.",
+    "shortcut_hi": "अनुपात 1 : 4 -> 100 / 5 = 20।",
+    "formula_text": "N_A : N_B = |Mean - B| : |A - Mean|",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mixture & Alligation",
+    "topic_name": "Successive Replacement Formula",
+    "difficulty": "hard",
+    "question_en": "A container holds 80 litres of pure milk. 8 litres of milk is drawn out and replaced with water. This operation is performed once more (twice in total). How much milk remains in the container?",
+    "question_hi": "एक बर्तन में 80 लीटर शुद्ध दूध है। इसमें से 8 लीटर दूध निकालकर पानी भर दिया जाता है। यह प्रक्रिया एक बार और दोहराई जाती है (कुल 2 बार)। बर्तन में कितना दूध शेष बचा है?",
+    "options_en": [
+      "64 litres",
+      "65.2 litres",
+      "72 litres",
+      "64.8 litres"
+    ],
+    "options_hi": [
+      "64 लीटर",
+      "65.2 लीटर",
+      "72 लीटर",
+      "64.8 लीटर"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Remaining Milk = V × (1 - x/V)^n = 80 × (1 - 8/80)² = 80 × (9/10)² = 80 × 0.81 = 64.8 litres.",
+    "explanation_hi": "शेष दूध = 80 × (1 - 8/80)² = 80 × (81/100) = 64.8 लीटर।",
+    "shortcut_en": "80 × (9/10) × (9/10) = 64.8 L.",
+    "shortcut_hi": "80 × 0.9 × 0.9 = 64.8 लीटर।",
+    "formula_text": "Remaining = Total × (1 - Removed / Total)^n",
+    "est_time_sec": 50,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mixture & Alligation",
+    "topic_name": "Single Draw & Full Replacement",
+    "difficulty": "hard",
+    "question_en": "A vessel is filled with liquid containing 3 parts water and 5 parts syrup. How much of the mixture must be drawn off and replaced with water so that the mixture becomes half water and half syrup?",
+    "question_hi": "एक बर्तन में 3 भाग पानी और 5 भाग सिरप का मिश्रण है। मिश्रण का कितना भाग निकालकर उतना ही पानी मिलाया जाए ताकि मिश्रण में आधा पानी और आधा सिरप हो जाए?",
+    "options_en": [
+      "1/4",
+      "1/5",
+      "1/8",
+      "1/3"
+    ],
+    "options_hi": [
+      "1/4",
+      "1/5",
+      "1/8",
+      "1/3"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Syrup starts at 5/8 and must drop to 1/2 (= 4/8) when replaced by water. Since Syrup reduces from 5 parts to 4 parts, fraction replaced = (5 - 4)/5 = 1/5.",
+    "explanation_hi": "सिरप 5/8 से घटकर 4/8 (= 1/2) करना है। शुद्ध पानी मिलाने पर सिरप 5 से 4 हो रहा है, अतः निकाला गया भाग = (5 - 4)/5 = 1/5।",
+    "shortcut_en": "Target unchanged solute falls 5/8 -> 4/8 => Fraction = (5-4)/5 = 1/5.",
+    "shortcut_hi": "सिरप 5 से 4 होता है -> हटाया गया भाग = (5-4)/5 = 1/5।",
+    "formula_text": "Replaced Fraction = (Initial Fraction - Target Fraction) / Initial Fraction",
+    "est_time_sec": 65,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Average Speed, Trains & Boats",
+    "topic_name": "Train Crossing Pole",
+    "difficulty": "easy",
+    "question_en": "A train 210 metres long is moving at 63 km/h. In how many seconds will it cross a signal post?",
+    "question_hi": "210 मीटर लंबी एक ट्रेन 63 किमी/घंटा की चाल से चल रही है। वह एक सिग्नल पोस्ट को कितने सेकंड में पार करेगी?",
+    "options_en": [
+      "12 seconds",
+      "10 seconds",
+      "14 seconds",
+      "15 seconds"
+    ],
+    "options_hi": [
+      "12 सेकंड",
+      "10 सेकंड",
+      "14 सेकंड",
+      "15 सेकंड"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Speed = 63 × 5/18 = 17.5 m/s. Time = 210 / 17.5 = 12 seconds.",
+    "explanation_hi": "चाल = 63 × 5/18 = 17.5 मी/से। समय = 210 / 17.5 = 12 सेकंड।",
+    "shortcut_en": "(210 × 18) / (63 × 5) = 12 seconds.",
+    "shortcut_hi": "(210 × 18)/(63 × 5) = 12 सेकंड।",
+    "formula_text": "Time = Length / Speed",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Average Speed, Trains & Boats",
+    "topic_name": "Downstream-Upstream Boat Speed",
+    "difficulty": "easy",
+    "question_en": "The speed of a boat in still water is 11 km/h and the speed of the river current is 3 km/h. How long will it take to travel 56 km downstream?",
+    "question_hi": "शांत जल में एक नाव की चाल 11 किमी/घंटा और धारा की चाल 3 किमी/घंटा है। धारा के अनुकूल 56 किमी जाने में कितना समय लगेगा?",
+    "options_en": [
+      "5 hours",
+      "7 hours",
+      "4 hours",
+      "3.5 hours"
+    ],
+    "options_hi": [
+      "5 घंटे",
+      "7 घंटे",
+      "4 घंटे",
+      "3.5 घंटे"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Downstream speed = 11 + 3 = 14 km/h. Time = 56 / 14 = 4 hours.",
+    "explanation_hi": "अनुकूल चाल = 11 + 3 = 14 किमी/घंटा। समय = 56 / 14 = 4 घंटे।",
+    "shortcut_en": "56 / (11 + 3) = 4 hours.",
+    "shortcut_hi": "56 / 14 = 4 घंटे।",
+    "formula_text": "Downstream Speed = u + v",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Average Speed, Trains & Boats",
+    "topic_name": "Overall Average Speed Total D / Total T",
+    "difficulty": "easy",
+    "question_en": "A bike travels 120 km in 2 hours and the next 180 km in 3 hours. What is the overall average speed of the bike?",
+    "question_hi": "एक बाइक पहले 120 किमी की दूरी 2 घंटे में और अगले 180 किमी की दूरी 3 घंटे में तय करती है। बाइक की कुल औसत चाल क्या है?",
+    "options_en": [
+      "55 km/h",
+      "65 km/h",
+      "50 km/h",
+      "60 km/h"
+    ],
+    "options_hi": [
+      "55 किमी/घंटा",
+      "65 किमी/घंटा",
+      "50 किमी/घंटा",
+      "60 किमी/घंटा"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Average Speed = Total Distance / Total Time = (120 + 180) / (2 + 3) = 300 / 5 = 60 km/h.",
+    "explanation_hi": "औसत चाल = कुल दूरी / कुल समय = 300 / 5 = 60 किमी/घंटा।",
+    "shortcut_en": "300 / 5 = 60 km/h.",
+    "shortcut_hi": "300 / 5 = 60 किमी/घंटा।",
+    "formula_text": "Average Speed = Total Distance / Total Time",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Average Speed, Trains & Boats",
+    "topic_name": "Three Equal Segments Harmonic Mean",
+    "difficulty": "moderate",
+    "question_en": "A car covers three equal stretches at speeds of 20 km/h, 30 km/h, and 60 km/h respectively. Find the average speed for the whole journey.",
+    "question_hi": "एक कार तीन समान दूरियाँ क्रमशः 20 किमी/घंटा, 30 किमी/घंटा और 60 किमी/घंटा की चाल से तय करती है। पूरी यात्रा की औसत चाल ज्ञात कीजिए।",
+    "options_en": [
+      "36.67 km/h",
+      "30 km/h",
+      "35 km/h",
+      "32 km/h"
+    ],
+    "options_hi": [
+      "36.67 किमी/घंटा",
+      "30 किमी/घंटा",
+      "35 किमी/घंटा",
+      "32 किमी/घंटा"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Assume each stretch = LCM(20, 30, 60) = 60 km. Total distance = 180 km; Total time = 3 + 2 + 1 = 6 hours. Avg speed = 180 / 6 = 30 km/h.",
+    "explanation_hi": "प्रत्येक भाग की दूरी 60 किमी मानें: कुल दूरी = 180 किमी, कुल समय = 3+2+1 = 6 घंटे। औसत चाल = 180 / 6 = 30 किमी/घंटा।",
+    "shortcut_en": "3 / (1/20 + 1/30 + 1/60) = 3 / (6/60) = 30 km/h.",
+    "shortcut_hi": "180 / (3 + 2 + 1) = 30 किमी/घंटा।",
+    "formula_text": "Harmonic Mean of 3 equal distances = 3xyz / (xy + yz + zx)",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Average Speed, Trains & Boats",
+    "topic_name": "Train Overtaking Same-Direction Train",
+    "difficulty": "moderate",
+    "question_en": "A train 200 m long moving at 72 km/h overtakes a goods train 250 m long moving in the SAME direction at 36 km/h. How long does the faster train take to completely pass the goods train?",
+    "question_hi": "72 किमी/घंटा की चाल से चल रही 200 मीटर लंबी ट्रेन, उसी दिशा में 36 किमी/घंटा की चाल से चल रही 250 मीटर लंबी मालगाड़ी को पूरी तरह पार करने में कितना समय लेगी?",
+    "options_en": [
+      "45 seconds",
+      "15 seconds",
+      "30 seconds",
+      "50 seconds"
+    ],
+    "options_hi": [
+      "45 सेकंड",
+      "15 सेकंड",
+      "30 सेकंड",
+      "50 सेकंड"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Total distance = 200 + 250 = 450 m. Same-direction relative speed = 72 - 36 = 36 km/h = 10 m/s. Time = 450 / 10 = 45 seconds.",
+    "explanation_hi": "कुल दूरी = 450 मीटर। समान दिशा सापेक्ष चाल = 72 - 36 = 36 किमी/घंटा = 10 मी/से। समय = 450 / 10 = 45 सेकंड।",
+    "shortcut_en": "450 / 10 = 45 s.",
+    "shortcut_hi": "450 / 10 = 45 सेकंड।",
+    "formula_text": "Time = (L1 + L2) / (S1 - S2) (Same Direction)",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Average Speed, Trains & Boats",
+    "topic_name": "Boat Round Trip Fixed Time",
+    "difficulty": "moderate",
+    "question_en": "A man can row at 6 km/h in still water. If the river flows at 2 km/h, it takes him 3 hours to row to a place and come back. How far is that place?",
+    "question_hi": "एक व्यक्ति शांत जल में 6 किमी/घंटा की चाल से नाव चला सकता है। यदि नदी का प्रवाह 2 किमी/घंटा है और उसे एक स्थान तक जाकर वापस आने में 3 घंटे लगते हैं, तो वह स्थान कितनी दूर है?",
+    "options_en": [
+      "9 km",
+      "6 km",
+      "12 km",
+      "8 km"
+    ],
+    "options_hi": [
+      "9 किमी",
+      "6 किमी",
+      "12 किमी",
+      "8 किमी"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Downstream = 8 km/h, Upstream = 4 km/h. D/8 + D/4 = 3 -> 3D/8 = 3 -> D = 8 km.",
+    "explanation_hi": "अनुकूल चाल = 8, प्रतिकूल = 4। D/8 + D/4 = 3 -> 3D/8 = 3 -> D = 8 किमी।",
+    "shortcut_en": "D = T × (u² - v²) / (2u) = 3 × (36 - 4) / 12 = 8 km.",
+    "shortcut_hi": "D = 3 × (36 - 4) / 12 = 8 किमी।",
+    "formula_text": "D = T_total × (u² - v²) / (2u)",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Average Speed, Trains & Boats",
+    "topic_name": "Train Crossing Moving Man",
+    "difficulty": "moderate",
+    "question_en": "A 150 m long train passes a jogger running at 6 km/h in the OPPOSITE direction in 6 seconds. Find the speed of the train.",
+    "question_hi": "150 मीटर लंबी एक ट्रेन विपरीत दिशा में 6 किमी/घंटा की चाल से दौड़ रहे एक व्यक्ति को 6 सेकंड में पार करती है। ट्रेन की चाल ज्ञात कीजिए।",
+    "options_en": [
+      "90 km/h",
+      "84 km/h",
+      "96 km/h",
+      "78 km/h"
+    ],
+    "options_hi": [
+      "90 किमी/घंटा",
+      "84 किमी/घंटा",
+      "96 किमी/घंटा",
+      "78 किमी/घंटा"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Relative speed = 150/6 = 25 m/s = 25 × 18/5 = 90 km/h. Since opposite directions add speeds, Train speed = 90 - 6 = 84 km/h.",
+    "explanation_hi": "सापेक्ष चाल = 150/6 = 25 मी/से = 90 किमी/घंटा। विपरीत दिशा होने से ट्रेन की चाल = 90 - 6 = 84 किमी/घंटा।",
+    "shortcut_en": "150/6 = 25 m/s = 90 km/h -> 90 - 6 = 84 km/h.",
+    "shortcut_hi": "90 - 6 = 84 किमी/घंटा।",
+    "formula_text": "Opposite Relative Speed = S_train + S_man",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Average Speed, Trains & Boats",
+    "topic_name": "Two Trains Meeting & Remaining Time Formula",
+    "difficulty": "moderate",
+    "question_en": "A train starts from P towards Q and another from Q towards P simultaneously. After passing each other, they take 9 hours and 16 hours respectively to reach Q and P. If the first train travels at 48 km/h, find the speed of the second train.",
+    "question_hi": "दो ट्रेनें क्रमशः P से Q और Q से P की ओर एक साथ चलती हैं। एक-दूसरे को पार करने के बाद वे क्रमशः 9 घंटे और 16 घंटे में गंतव्य पर पहुँचती हैं। यदि पहली ट्रेन की चाल 48 किमी/घंटा है, तो दूसरी ट्रेन की चाल ज्ञात कीजिए।",
+    "options_en": [
+      "32 km/h",
+      "64 km/h",
+      "36 km/h",
+      "40 km/h"
+    ],
+    "options_hi": [
+      "32 किमी/घंटा",
+      "64 किमी/घंटा",
+      "36 किमी/घंटा",
+      "40 किमी/घंटा"
+    ],
+    "correct_option": 2,
+    "explanation_en": "S1 / S2 = √(t2 / t1) -> 48 / S2 = √(16/9) = 4/3 -> S2 = 48 × 3/4 = 36 km/h.",
+    "explanation_hi": "सूत्र S1/S2 = √(t2/t1) से 48/S2 = √(16/9) = 4/3 -> S2 = 36 किमी/घंटा।",
+    "shortcut_en": "48 / S2 = 4 / 3 -> S2 = 36 km/h.",
+    "shortcut_hi": "48 / S2 = 4 / 3 -> 36 किमी/घंटा।",
+    "formula_text": "S1 / S2 = √(t2 / t1)",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Average Speed, Trains & Boats",
+    "topic_name": "Two-Platform Crossing Speed & Length",
+    "difficulty": "hard",
+    "question_en": "A train running at constant speed crosses a 120 m long bridge in 18 seconds and a 200 m long platform in 22 seconds. Find the length of the train.",
+    "question_hi": "एक निश्चित चाल से चल रही ट्रेन 120 मीटर लंबे पुल को 18 सेकंड में और 200 मीटर लंबे प्लेटफॉर्म को 22 सेकंड में पार करती है। ट्रेन की लंबाई ज्ञात कीजिए।",
+    "options_en": [
+      "240 m",
+      "200 m",
+      "220 m",
+      "260 m"
+    ],
+    "options_hi": [
+      "240 मीटर",
+      "200 मीटर",
+      "220 मीटर",
+      "260 मीटर"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Extra 80 m takes extra 4 s -> Speed = 80/4 = 20 m/s. Distance in 18 s = L + 120 = 20 × 18 = 360 -> Train length L = 360 - 120 = 240 m.",
+    "explanation_hi": "अतिरिक्त 80 मीटर दूरी तय करने में 4 सेकंड लगे -> चाल = 20 मी/से। 18 सेकंड में तय दूरी = 360 -> ट्रेन की लंबाई = 360 - 120 = 240 मीटर।",
+    "shortcut_en": "Speed = (200-120)/(22-18) = 20 m/s -> L = 20×18 - 120 = 240 m.",
+    "shortcut_hi": "चाल = 80/4 = 20 मी/से -> लंबाई = 360 - 120 = 240 मी।",
+    "formula_text": "Speed = (P2 - P1) / (T2 - T1)",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Average Speed, Trains & Boats",
+    "topic_name": "Circular Track Meeting Time",
+    "difficulty": "hard",
+    "question_en": "Two runners start simultaneously from the same point on a 600 m circular track running in OPPOSITE directions at speeds of 6 m/s and 4 m/s. When will they meet for the very first time?",
+    "question_hi": "दो धावक 600 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से एक साथ विपरीत दिशाओं में 6 मी/से और 4 मी/से की चाल से दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
+    "options_en": [
+      "300 seconds",
+      "100 seconds",
+      "60 seconds",
+      "75 seconds"
+    ],
+    "options_hi": [
+      "300 सेकंड",
+      "100 सेकंड",
+      "60 सेकंड",
+      "75 सेकंड"
+    ],
+    "correct_option": 2,
+    "explanation_en": "In opposite directions around a track, first meeting happens when combined distance equals 1 lap = 600 m. Relative speed = 6 + 4 = 10 m/s -> Time = 600 / 10 = 60 seconds.",
+    "explanation_hi": "विपरीत दिशाओं में पहली मुलाकात के लिए सापेक्ष चाल = 6 + 4 = 10 मी/से। समय = 600 / 10 = 60 सेकंड।",
+    "shortcut_en": "Track / (S1 + S2) = 600 / 10 = 60 s.",
+    "shortcut_hi": "600 / (6 + 4) = 60 सेकंड।",
+    "formula_text": "First Meeting on Circular Track = Track Length / Relative Speed",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry: Triangles & Circles",
+    "topic_name": "Interior Angles Ratio of Triangle",
+    "difficulty": "easy",
+    "question_en": "The angles of a triangle are in the ratio 2 : 3 : 4. Find the measure of the largest angle.",
+    "question_hi": "एक त्रिभुज के कोणों का अनुपात 2 : 3 : 4 है। सबसे बड़े कोण का माप ज्ञात कीजिए।",
+    "options_en": [
+      "60°",
+      "90°",
+      "80°",
+      "100°"
+    ],
+    "options_hi": [
+      "60°",
+      "90°",
+      "80°",
+      "100°"
+    ],
+    "correct_option": 2,
+    "explanation_en": "2 + 3 + 4 = 9 parts = 180° -> 1 part = 20°. Largest angle = 4 × 20° = 80°.",
+    "explanation_hi": "9 भाग = 180° -> 1 भाग = 20°। सबसे बड़ा कोण = 4 × 20° = 80°।",
+    "shortcut_en": "(4 / 9) × 180° = 80°.",
+    "shortcut_hi": "(4 / 9) × 180° = 80°।",
+    "formula_text": "Sum of interior angles of a triangle = 180°",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry: Triangles & Circles",
+    "topic_name": "Supplementary & Complementary Angles",
+    "difficulty": "easy",
+    "question_en": "An angle is 30° more than its complement. Find the measure of the angle.",
+    "question_hi": "एक कोण अपने पूरक कोण (Complement) से 30° अधिक है। उस कोण का माप ज्ञात कीजिए।",
+    "options_en": [
+      "60°",
+      "45°",
+      "75°",
+      "50°"
+    ],
+    "options_hi": [
+      "60°",
+      "45°",
+      "75°",
+      "50°"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Let angle = x, complement = 90 - x. Given x - (90 - x) = 30 -> 2x = 120 -> x = 60°.",
+    "explanation_hi": "x - (90 - x) = 30 -> 2x = 120 -> x = 60°।",
+    "shortcut_en": "(90 + 30)/2 = 60°.",
+    "shortcut_hi": "(90 + 30)/2 = 60°।",
+    "formula_text": "Complementary sum = 90° | Supplementary sum = 180°",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry: Triangles & Circles",
+    "topic_name": "Angle Subtended at Centre vs Circumference",
+    "difficulty": "easy",
+    "question_en": "A chord AB subtends an angle of 110° at the centre O of a circle. What angle does chord AB subtend at any point C on the major arc?",
+    "question_hi": "एक वृत्त की जीवा AB केंद्र O पर 110° का कोण बनाती है। दीर्घ चाप पर स्थित किसी बिंदु C पर जीवा AB कितना कोण बनाएगी?",
+    "options_en": [
+      "110°",
+      "55°",
+      "70°",
+      "220°"
+    ],
+    "options_hi": [
+      "110°",
+      "55°",
+      "70°",
+      "220°"
+    ],
+    "correct_option": 1,
+    "explanation_en": "The angle subtended at the centre is twice the angle at any point on the remaining arc: ∠ACB = 110° / 2 = 55°.",
+    "explanation_hi": "केंद्र पर बना कोण शेष परिधि पर बने कोण का दोगुना होता है, अतः ∠ACB = 110° / 2 = 55°।",
+    "shortcut_en": "Circumference Angle = Centre Angle / 2 = 55°.",
+    "shortcut_hi": "परिधि कोण = 110° / 2 = 55°।",
+    "formula_text": "∠AOB = 2 × ∠ACB",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry: Triangles & Circles",
+    "topic_name": "Cyclic Quadrilateral Opposite Angles",
+    "difficulty": "moderate",
+    "question_en": "ABCD is a cyclic quadrilateral. If ∠A = 78° and ∠B = 105°, find the sum of ∠C + ∠D.",
+    "question_hi": "ABCD एक चक्रीय चतुर्भुज (Cyclic Quadrilateral) है। यदि ∠A = 78° और ∠B = 105° है, तो ∠C + ∠D का मान ज्ञात कीजिए।",
+    "options_en": [
+      "183°",
+      "175°",
+      "180°",
+      "177°"
+    ],
+    "options_hi": [
+      "183°",
+      "175°",
+      "180°",
+      "177°"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Opposite angles of a cyclic quadrilateral sum to 180°: ∠C = 180 - 78 = 102°, ∠D = 180 - 105 = 75°. Thus ∠C + ∠D = 102° + 75° = 177°.",
+    "explanation_hi": "चक्रीय चतुर्भुज के सम्मुख कोणों का योग 180° होता है: ∠C=102°, ∠D=75° -> योग = 177°।",
+    "shortcut_en": "360 - (78 + 105) = 360 - 183 = 177°.",
+    "shortcut_hi": "360° - 183° = 177°।",
+    "formula_text": "Cyclic Quad: ∠A + ∠C = 180° & ∠B + ∠D = 180°",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry: Triangles & Circles",
+    "topic_name": "Chord Distance from Circle Centre",
+    "difficulty": "moderate",
+    "question_en": "A chord of length 24 cm is drawn in a circle of radius 13 cm. Find the perpendicular distance of the chord from the centre.",
+    "question_hi": "13 सेमी त्रिज्या वाले एक वृत्त में 24 सेमी लंबी जीवा खींची जाती है। केंद्र से जीवा की लंबवत दूरी ज्ञात कीजिए।",
+    "options_en": [
+      "7 cm",
+      "6 cm",
+      "5 cm",
+      "8 cm"
+    ],
+    "options_hi": [
+      "7 सेमी",
+      "6 सेमी",
+      "5 सेमी",
+      "8 सेमी"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Perpendicular from centre bisects the chord into 12 cm halves. Distance = √(13² - 12²) = 5 cm.",
+    "explanation_hi": "केंद्र से डाला गया लंब जीवा को समद्विभाजित (12 सेमी) करता है। दूरी = √(13² - 12²) = 5 सेमी।",
+    "shortcut_en": "5-12-13 triplet -> distance = 5 cm.",
+    "shortcut_hi": "5-12-13 त्रिक से दूरी = 5 सेमी।",
+    "formula_text": "d = √(r² - (L/2)²)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry: Triangles & Circles",
+    "topic_name": "Similar Triangles Area & Side Ratio",
+    "difficulty": "moderate",
+    "question_en": "Triangles ΔABC and ΔPQR are similar, and the ratio of their areas is 16 : 49. If BC = 8 cm, find the corresponding side QR.",
+    "question_hi": "त्रिभुज ΔABC और ΔPQR समरूप हैं तथा उनके क्षेत्रफलों का अनुपात 16 : 49 है। यदि BC = 8 सेमी है, तो संगत भुजा QR की लंबाई ज्ञात कीजिए।",
+    "options_en": [
+      "12 cm",
+      "14 cm",
+      "16 cm",
+      "24.5 cm"
+    ],
+    "options_hi": [
+      "12 सेमी",
+      "14 सेमी",
+      "16 सेमी",
+      "24.5 सेमी"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Ratio of sides = √(16 / 49) = 4 / 7. So BC / QR = 4 / 7 -> 8 / QR = 4 / 7 -> QR = 14 cm.",
+    "explanation_hi": "भुजाओं का अनुपात = √(16/49) = 4/7। अतः 8 / QR = 4/7 -> QR = 14 सेमी।",
+    "shortcut_en": "Side ratio 4:7 -> 8 becomes 14 cm.",
+    "shortcut_hi": "भुजा अनुपात 4:7 -> QR = 14 सेमी।",
+    "formula_text": "Area1 / Area2 = (Side1 / Side2)²",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry: Triangles & Circles",
+    "topic_name": "Incentre Angle Theorem",
+    "difficulty": "moderate",
+    "question_en": "In ΔABC, the internal bisectors of ∠B and ∠C meet at the incentre I. If ∠A = 68°, find ∠BIC.",
+    "question_hi": "ΔABC में ∠B और ∠C के आंतरिक समद्विभाजक अंतःकेंद्र I पर मिलते हैं। यदि ∠A = 68° है, तो ∠BIC ज्ञात कीजिए।",
+    "options_en": [
+      "112°",
+      "136°",
+      "104°",
+      "124°"
+    ],
+    "options_hi": [
+      "112°",
+      "136°",
+      "104°",
+      "124°"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Internal angle bisector formula: ∠BIC = 90° + ∠A/2 = 90° + 34° = 124°.",
+    "explanation_hi": "अंतःकेंद्र कोण सूत्र: ∠BIC = 90° + ∠A/2 = 90° + 34° = 124°।",
+    "shortcut_en": "90 + 68/2 = 90 + 34 = 124°.",
+    "shortcut_hi": "90° + 34° = 124°।",
+    "formula_text": "Incentre: ∠BIC = 90° + ∠A/2 | Excentre: 90° - ∠A/2",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry: Triangles & Circles",
+    "topic_name": "External Tangent Length from Point",
+    "difficulty": "moderate",
+    "question_en": "From an external point P at a distance of 17 cm from the centre O of a circle, a tangent PT of length 15 cm is drawn. Find the radius of the circle.",
+    "question_hi": "एक वृत्त के केंद्र O से 17 सेमी दूर स्थित बाह्य बिंदु P से 15 सेमी लंबी स्पर्श रेखा PT खींची जाती है। वृत्त की त्रिज्या ज्ञात कीजिए।",
+    "options_en": [
+      "8 cm",
+      "6 cm",
+      "10 cm",
+      "9 cm"
+    ],
+    "options_hi": [
+      "8 सेमी",
+      "6 सेमी",
+      "10 सेमी",
+      "9 सेमी"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Radius OT is perpendicular to tangent PT at T, forming right triangle OTP. Radius = √(17² - 15²) = √64 = 8 cm.",
+    "explanation_hi": "त्रिज्या स्पर्श रेखा पर लंब होती है। अतः त्रिज्या = √(17² - 15²) = 8 सेमी।",
+    "shortcut_en": "8-15-17 triplet -> Radius = 8 cm.",
+    "shortcut_hi": "8-15-17 त्रिक -> त्रिज्या = 8 सेमी।",
+    "formula_text": "OP² = OT² + PT² (∠OTP = 90°)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry: Triangles & Circles",
+    "topic_name": "Direct Common Tangent of Two Circles",
+    "difficulty": "hard",
+    "question_en": "Two circles of radii 9 cm and 4 cm touch each other externally. Find the length of their direct common tangent.",
+    "question_hi": "9 सेमी और 4 सेमी त्रिज्या वाले दो वृत्त एक-दूसरे को बाह्य रूप से स्पर्श करते हैं। उनकी उभयनिष्ठ अनुस्पर्श रेखा (Direct Common Tangent) की लंबाई ज्ञात कीजिए।",
+    "options_en": [
+      "13 cm",
+      "12 cm",
+      "10 cm",
+      "15 cm"
+    ],
+    "options_hi": [
+      "13 सेमी",
+      "12 सेमी",
+      "10 सेमी",
+      "15 सेमी"
+    ],
+    "correct_option": 1,
+    "explanation_en": "When two circles of radii R and r touch externally, Direct Common Tangent length = 2√(Rr) = 2√(9 × 4) = 2 × 6 = 12 cm.",
+    "explanation_hi": "जब दो वृत्त बाह्य रूप से स्पर्श करें, तो उभयनिष्ठ अनुस्पर्श रेखा = 2√(Rr) = 2√36 = 12 सेमी।",
+    "shortcut_en": "2 × √(9 × 4) = 2 × 6 = 12 cm.",
+    "shortcut_hi": "2√(9×4) = 12 सेमी।",
+    "formula_text": "Direct Common Tangent (touching externally) = 2√(R × r)",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry: Triangles & Circles",
+    "topic_name": "Intersecting Secant-Tangent Power of Point",
+    "difficulty": "hard",
+    "question_en": "A tangent PT and a secant PAB are drawn from an external point P to a circle. If PT = 12 cm and PA = 8 cm, find the length of chord AB.",
+    "question_hi": "एक बाह्य बिंदु P से वृत्त पर एक स्पर्श रेखा PT और एक छेदक रेखा PAB खींची गई है। यदि PT = 12 सेमी और PA = 8 सेमी है, तो जीवा AB की लंबाई ज्ञात कीजिए।",
+    "options_en": [
+      "18 cm",
+      "12 cm",
+      "9 cm",
+      "10 cm"
+    ],
+    "options_hi": [
+      "18 सेमी",
+      "12 सेमी",
+      "9 सेमी",
+      "10 सेमी"
+    ],
+    "correct_option": 3,
+    "explanation_en": "By Tangent-Secant Theorem: PT² = PA × PB -> 12² = 8 × PB -> PB = 144 / 8 = 18 cm. Hence chord AB = PB - PA = 18 - 8 = 10 cm.",
+    "explanation_hi": "स्पर्श-छेदक प्रमेय से: PT² = PA × PB -> 144 = 8 × PB -> PB = 18 सेमी। जीवा AB = 18 - 8 = 10 सेमी।",
+    "shortcut_en": "PB = 144 / 8 = 18 -> AB = 18 - 8 = 10 cm.",
+    "shortcut_hi": "PB = 144/8 = 18 -> AB = 10 सेमी।",
+    "formula_text": "PT² = PA × PB (where PB = PA + AB)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Data Interpretation & Statistics",
+    "topic_name": "Median of Ungrouped Data",
+    "difficulty": "easy",
+    "question_en": "Find the median of the observations: 14, 9, 22, 18, 7, 25, 11.",
+    "question_hi": "दिए गए आँकड़ों की माध्यिका (Median) ज्ञात कीजिए: 14, 9, 22, 18, 7, 25, 11।",
+    "options_en": [
+      "14",
+      "18",
+      "11",
+      "15"
+    ],
+    "options_hi": [
+      "14",
+      "18",
+      "11",
+      "15"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Arrange in ascending order: 7, 9, 11, 14, 18, 22, 25. The 4th (middle) observation is 14.",
+    "explanation_hi": "आरोही क्रम: 7, 9, 11, 14, 18, 22, 25। बीच की (चौथी) संख्या 14 है।",
+    "shortcut_en": "Sort first -> 4th of 7 items = 14.",
+    "shortcut_hi": "क्रम से सजाने पर मध्य पद = 14।",
+    "formula_text": "Median (odd n) = Value at [(n+1)/2]th position after sorting",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Data Interpretation & Statistics",
+    "topic_name": "Mode & Range Identification",
+    "difficulty": "easy",
+    "question_en": "Find the sum of the Mode and Range of the dataset: 4, 8, 6, 8, 12, 8, 15, 6.",
+    "question_hi": "आँकड़ों 4, 8, 6, 8, 12, 8, 15, 6 के बहुलक (Mode) और परिसर (Range) का योगफल ज्ञात कीजिए।",
+    "options_en": [
+      "11",
+      "19",
+      "17",
+      "20"
+    ],
+    "options_hi": [
+      "11",
+      "19",
+      "17",
+      "20"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Mode (most frequent) = 8 (appears 3 times). Range = Max - Min = 15 - 4 = 11. Sum = 8 + 11 = 19.",
+    "explanation_hi": "बहुलक = 8 (सर्वाधिक 3 बार), परिसर = 15 - 4 = 11। योग = 8 + 11 = 19।",
+    "shortcut_en": "8 + (15 - 4) = 19.",
+    "shortcut_hi": "8 + 11 = 19।",
+    "formula_text": "Range = Max - Min | Mode = Highest Frequency Term",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Data Interpretation & Statistics",
+    "topic_name": "Pie Chart Degree to Percent Conversion",
+    "difficulty": "easy",
+    "question_en": "In a family monthly expenditure pie chart, Education occupies a central angle of 54°. What percentage of the total expenditure is spent on Education?",
+    "question_hi": "एक परिवार के मासिक व्यय के पाई चार्ट में शिक्षा का केंद्रीय कोण 54° है। कुल व्यय का कितना प्रतिशत शिक्षा पर खर्च होता है?",
+    "options_en": [
+      "18%",
+      "12%",
+      "15%",
+      "20%"
+    ],
+    "options_hi": [
+      "18%",
+      "12%",
+      "15%",
+      "20%"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Percentage = (54° / 360°) × 100 = 15%.",
+    "explanation_hi": "प्रतिशत = (54° / 360°) × 100 = 15%।",
+    "shortcut_en": "18° = 5% -> 54° (3×18°) = 15%.",
+    "shortcut_hi": "18° = 5% -> 54° = 15%।",
+    "formula_text": "Percent = (Angle / 360°) × 100",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Data Interpretation & Statistics",
+    "topic_name": "Empirical Mean-Median-Mode Relation",
+    "difficulty": "moderate",
+    "question_en": "For a moderately skewed distribution, if the Mean is 26 and the Median is 29, find the Mode using the empirical relation.",
+    "question_hi": "एक वितरण के लिए यदि माध्य (Mean) 26 और माध्यिका (Median) 29 है, तो आनुभविक संबंध से बहुलक (Mode) ज्ञात कीजिए।",
+    "options_en": [
+      "32",
+      "23",
+      "38",
+      "35"
+    ],
+    "options_hi": [
+      "32",
+      "23",
+      "38",
+      "35"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Mode = 3 × Median - 2 × Mean = 3(29) - 2(26) = 87 - 52 = 35.",
+    "explanation_hi": "बहुलक = 3 × माध्यिका - 2 × माध्य = 3(29) - 2(26) = 87 - 52 = 35।",
+    "shortcut_en": "3(29) - 2(26) = 87 - 52 = 35.",
+    "shortcut_hi": "87 - 52 = 35।",
+    "formula_text": "Mode = 3·Median - 2·Mean",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Data Interpretation & Statistics",
+    "topic_name": "Table Data Percentage Growth DI",
+    "difficulty": "moderate",
+    "question_en": "Company A produced 4,000 bikes in 2022 and 5,200 bikes in 2023. Company B produced 5,000 bikes in 2022 and 6,000 bikes in 2023. By how many percentage points is Company A’s growth rate higher than Company B’s?",
+    "question_hi": "कंपनी A ने 2022 में 4,000 और 2023 में 5,200 बाइक बनाईं, जबकि कंपनी B ने 2022 में 5,000 और 2023 में 6,000 बाइक बनाईं। कंपनी A की वृद्धि दर, B की वृद्धि दर से कितने प्रतिशत अंक अधिक है?",
+    "options_en": [
+      "15%",
+      "10%",
+      "50%",
+      "8%"
+    ],
+    "options_hi": [
+      "15%",
+      "10%",
+      "50%",
+      "8%"
+    ],
+    "correct_option": 1,
+    "explanation_en": "A’s growth = (1200/4000)×100 = 30%. B’s growth = (1000/5000)×100 = 20%. Difference = 30% - 20% = 10% (percentage points).",
+    "explanation_hi": "A की वृद्धि = 1200/4000 = 30%; B की वृद्धि = 1000/5000 = 20%। अंतर = 30% - 20% = 10%।",
+    "shortcut_en": "30% - 20% = 10%.",
+    "shortcut_hi": "30% - 20% = 10%।",
+    "formula_text": "Growth % = [(New - Old) / Old] × 100",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Data Interpretation & Statistics",
+    "topic_name": "Standard Deviation from Variance",
+    "difficulty": "moderate",
+    "question_en": "If the variance of a dataset of observations is 196, find its Standard Deviation.",
+    "question_hi": "यदि प्रेक्षणों के एक समूह का प्रसरण (Variance) 196 है, तो उसका मानक विचलन (Standard Deviation) ज्ञात कीजिए।",
+    "options_en": [
+      "14",
+      "16",
+      "12",
+      "98"
+    ],
+    "options_hi": [
+      "14",
+      "16",
+      "12",
+      "98"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Standard Deviation (SD) = √Variance = √196 = 14 (always non-negative).",
+    "explanation_hi": "मानक विचलन = √प्रसरण = √196 = 14।",
+    "shortcut_en": "√196 = 14.",
+    "shortcut_hi": "√196 = 14।",
+    "formula_text": "Standard Deviation σ = √Variance",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Data Interpretation & Statistics",
+    "topic_name": "Pie Chart Value Difference",
+    "difficulty": "moderate",
+    "question_en": "Total annual budget of a college is ₹72 lakh. In a pie chart, Library gets 65° and Sports gets 40°. How much MORE money is allocated to Library than Sports?",
+    "question_hi": "एक कॉलेज का कुल वार्षिक बजट ₹72 लाख है। पाई चार्ट में पुस्तकालय को 65° और खेल को 40° मिला है। खेल की तुलना में पुस्तकालय को कितना अधिक धन आवंटित किया गया?",
+    "options_en": [
+      "₹4 lakh",
+      "₹6 lakh",
+      "₹8 lakh",
+      "₹5 lakh"
+    ],
+    "options_hi": [
+      "₹4 लाख",
+      "₹6 लाख",
+      "₹8 लाख",
+      "₹5 लाख"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Angle difference = 65° - 40° = 25°. Amount difference = (25 / 360) × 72 lakh = (25 / 5) = ₹5 lakh.",
+    "explanation_hi": "कोण अंतर = 65° - 40° = 25°। धन अंतर = (25 / 360) × 72 = ₹5 लाख।",
+    "shortcut_en": "360° = 72L => 5° = 1L => 25° = ₹5 lakh.",
+    "shortcut_hi": "5° = 1 लाख => 25° = ₹5 लाख।",
+    "formula_text": "Diff = (Δθ / 360°) × Total Budget",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Data Interpretation & Statistics",
+    "topic_name": "Even Count Median Calculation",
+    "difficulty": "moderate",
+    "question_en": "Find the median of the 8 numbers: 18, 12, 24, 30, 10, 22, 16, 26.",
+    "question_hi": "8 संख्याओं 18, 12, 24, 30, 10, 22, 16, 26 की माध्यिका (Median) ज्ञात कीजिए।",
+    "options_en": [
+      "18",
+      "22",
+      "20",
+      "19.5"
+    ],
+    "options_hi": [
+      "18",
+      "22",
+      "20",
+      "19.5"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Sorted: 10, 12, 16, 18, 22, 24, 26, 30. Median = average of 4th & 5th items = (18 + 22) / 2 = 20.",
+    "explanation_hi": "आरोही क्रम: 10, 12, 16, 18, 22, 24, 26, 30। माध्यिका = (18 + 22)/2 = 20।",
+    "shortcut_en": "Middle two = 18 & 22 -> mean = 20.",
+    "shortcut_hi": "मध्य दो पदों (18, 22) का औसत = 20।",
+    "formula_text": "Median (even n) = (Item[n/2] + Item[n/2 + 1]) / 2",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Data Interpretation & Statistics",
+    "topic_name": "Coefficient of Variation (CV)",
+    "difficulty": "hard",
+    "question_en": "If the Arithmetic Mean of a dataset is 40 and its Standard Deviation is 6, what is the Coefficient of Variation (CV)?",
+    "question_hi": "यदि किसी डेटा समूह का समांतर माध्य 40 और मानक विचलन 6 है, तो विचरण गुणांक (Coefficient of Variation) क्या होगा?",
+    "options_en": [
+      "15%",
+      "12%",
+      "20%",
+      "6%"
+    ],
+    "options_hi": [
+      "15%",
+      "12%",
+      "20%",
+      "6%"
+    ],
+    "correct_option": 0,
+    "explanation_en": "CV = (Standard Deviation / Mean) × 100 = (6 / 40) × 100 = 15%.",
+    "explanation_hi": "विचरण गुणांक = (मानक विचलन / माध्य) × 100 = (6 / 40) × 100 = 15%।",
+    "shortcut_en": "(6 / 40) × 100 = 15%.",
+    "shortcut_hi": "(6 / 40) × 100 = 15%।",
+    "formula_text": "CV = (σ / Mean) × 100",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Data Interpretation & Statistics",
+    "topic_name": "Grouped Frequency Mean",
+    "difficulty": "hard",
+    "question_en": "Find the arithmetic mean of the frequency distribution: (x = 10, f = 3), (x = 20, f = 5), (x = 30, f = 2).",
+    "question_hi": "निम्नलिखित बारंबारता बंटन का समांतर माध्य ज्ञात कीजिए: (x = 10, f = 3), (x = 20, f = 5), (x = 30, f = 2)।",
+    "options_en": [
+      "20",
+      "19",
+      "18",
+      "21"
+    ],
+    "options_hi": [
+      "20",
+      "19",
+      "18",
+      "21"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Mean = Σ(f·x) / Σf = (30 + 100 + 60) / (3 + 5 + 2) = 190 / 10 = 19.",
+    "explanation_hi": "माध्य = (30 + 100 + 60) / 10 = 190 / 10 = 19।",
+    "shortcut_en": "190 / 10 = 19.",
+    "shortcut_hi": "190 / 10 = 19।",
+    "formula_text": "Mean = Σ(f_i × x_i) / Σf_i",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Partnership & Simplification",
+    "topic_name": "BODMAS Exact Evaluation",
+    "difficulty": "easy",
+    "question_en": "Simplify: 48 ÷ 6 × 2 + 15 - 7.",
+    "question_hi": "सरल कीजिए: 48 ÷ 6 × 2 + 15 - 7।",
+    "options_en": [
+      "12",
+      "24",
+      "20",
+      "28"
+    ],
+    "options_hi": [
+      "12",
+      "24",
+      "20",
+      "28"
+    ],
+    "correct_option": 1,
+    "explanation_en": "48 ÷ 6 = 8 -> 8 × 2 = 16 -> 16 + 15 - 7 = 24.",
+    "explanation_hi": "48 ÷ 6 = 8 -> 8 × 2 = 16 -> 16 + 15 - 7 = 24।",
+    "shortcut_en": "8×2 + 8 = 24.",
+    "shortcut_hi": "16 + 8 = 24।",
+    "formula_text": "VBODMAS Left-to-Right for ÷/× and +/-",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Partnership & Simplification",
+    "topic_name": "Equal-Time Partnership Split",
+    "difficulty": "easy",
+    "question_en": "Ram and Shyam invest ₹24,000 and ₹36,000 respectively for 1 year. Out of a total profit of ₹15,000, what is Shyam’s share?",
+    "question_hi": "राम और श्याम क्रमशः ₹24,000 और ₹36,000 एक वर्ष के लिए निवेश करते हैं। ₹15,000 के कुल लाभ में से श्याम का हिस्सा कितना होगा?",
+    "options_en": [
+      "₹6,000",
+      "₹7,500",
+      "₹10,000",
+      "₹9,000"
+    ],
+    "options_hi": [
+      "₹6,000",
+      "₹7,500",
+      "₹10,000",
+      "₹9,000"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Profit ratio = 24 : 36 = 2 : 3 (5 parts). Shyam = (3/5) × 15,000 = ₹9,000.",
+    "explanation_hi": "लाभ अनुपात = 24:36 = 2:3। श्याम = (3/5) × 15,000 = ₹9,000।",
+    "shortcut_en": "(3/5) × 15,000 = ₹9,000.",
+    "shortcut_hi": "(3/5) × 15,000 = ₹9,000।",
+    "formula_text": "Equal Time => Profit Ratio = Capital Ratio",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Partnership & Simplification",
+    "topic_name": "Decimal Square Simplification",
+    "difficulty": "easy",
+    "question_en": "Evaluate: (6.5)² - (3.5)².",
+    "question_hi": "मान ज्ञात कीजिए: (6.5)² - (3.5)²।",
+    "options_en": [
+      "30",
+      "32",
+      "28",
+      "25"
+    ],
+    "options_hi": [
+      "30",
+      "32",
+      "28",
+      "25"
+    ],
+    "correct_option": 0,
+    "explanation_en": "a² - b² = (a + b)(a - b) = (6.5 + 3.5)(6.5 - 3.5) = 10 × 3 = 30.",
+    "explanation_hi": "a² - b² = (6.5 + 3.5)(6.5 - 3.5) = 10 × 3 = 30।",
+    "shortcut_en": "10 × 3 = 30.",
+    "shortcut_hi": "10 × 3 = 30।",
+    "formula_text": "a² - b² = (a + b)(a - b)",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Partnership & Simplification",
+    "topic_name": "Delayed Join Partner",
+    "difficulty": "moderate",
+    "question_en": "A starts a business with ₹40,000. After 4 months, B joins him with ₹60,000. Find the ratio of their profits at the end of the year.",
+    "question_hi": "A ₹40,000 से व्यवसाय शुरू करता है। 4 महीने बाद B ₹60,000 के साथ जुड़ता है। वर्ष के अंत में उनके लाभ का अनुपात ज्ञात कीजिए।",
+    "options_en": [
+      "2 : 3",
+      "4 : 3",
+      "1 : 1",
+      "3 : 2"
+    ],
+    "options_hi": [
+      "2 : 3",
+      "4 : 3",
+      "1 : 1",
+      "3 : 2"
+    ],
+    "correct_option": 2,
+    "explanation_en": "A invests 40 for 12 months -> 480. B invests 60 for 8 months -> 480. Profit ratio = 480 : 480 = 1 : 1.",
+    "explanation_hi": "A = 40 × 12 = 480; B = 60 × 8 = 480। अनुपात = 1 : 1।",
+    "shortcut_en": "40×12 = 60×8 = 480 -> 1 : 1.",
+    "shortcut_hi": "40×12 = 60×8 -> 1 : 1।",
+    "formula_text": "Profit Ratio = C1×T1 : C2×T2",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Partnership & Simplification",
+    "topic_name": "BODMAS with \"Of\" & Bracket",
+    "difficulty": "moderate",
+    "question_en": "Simplify: 36 ÷ [12 - {14 - (15 - 4 ÷ 2 × 2)}].",
+    "question_hi": "सरल कीजिए: 36 ÷ [12 - {14 - (15 - 4 ÷ 2 × 2)}]।",
+    "options_en": [
+      "3",
+      "4",
+      "6",
+      "2"
+    ],
+    "options_hi": [
+      "3",
+      "4",
+      "6",
+      "2"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Solve innermost: (15 - 4 ÷ 2 × 2) = 15 - 4 = 11. Next: {14 - 11} = 3. Next: [12 - 3] = 9. Finally: 36 ÷ 9 = 4.",
+    "explanation_hi": "(15 - 4) = 11 -> {14 - 11} = 3 -> [12 - 3] = 9 -> 36 ÷ 9 = 4।",
+    "shortcut_en": "Inner=11 -> Curly=3 -> Square=9 -> 36/9 = 4.",
+    "shortcut_hi": "36 / 9 = 4।",
+    "formula_text": "BODMAS order: () -> {} -> [] -> ÷",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Partnership & Simplification",
+    "topic_name": "Sleeping vs Active Working Partner",
+    "difficulty": "moderate",
+    "question_en": "A and B invest ₹30,000 and ₹50,000 in a shop. A receives 20% of the total profit for managing the shop, and the rest is shared in capital ratio. If total profit is ₹10,000, find A’s total earning.",
+    "question_hi": "A और B एक दुकान में ₹30,000 और ₹50,000 निवेश करते हैं। प्रबंधन के लिए A को कुल लाभ का 20% मिलता है और शेष पूँजी अनुपात में बँटता है। यदि कुल लाभ ₹10,000 है, तो A की कुल कमाई ज्ञात कीजिए।",
+    "options_en": [
+      "₹3,750",
+      "₹4,500",
+      "₹5,000",
+      "₹5,500"
+    ],
+    "options_hi": [
+      "₹3,750",
+      "₹4,500",
+      "₹5,000",
+      "₹5,500"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Management fee for A = 20% of 10,000 = ₹2,000. Remaining profit = ₹8,000 divided in 3 : 5 -> A gets (3/8)×8000 = ₹3,000. Total for A = 2000 + 3000 = ₹5,000.",
+    "explanation_hi": "प्रबंधन शुल्क = ₹2,000। शेष ₹8,000 का 3/8 भाग = ₹3,000। A की कुल आय = ₹2,000 + ₹3,000 = ₹5,000।",
+    "shortcut_en": "2000 + (3/8)×8000 = ₹5,000.",
+    "shortcut_hi": "2000 + 3000 = ₹5,000।",
+    "formula_text": "Active Partner = Salary + Share of (Profit - Salary)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Partnership & Simplification",
+    "topic_name": "Reciprocal Time Given Profit & Capital Ratio",
+    "difficulty": "moderate",
+    "question_en": "Three partners invested in the ratio 2 : 3 : 4 and shared annual profits in the ratio 4 : 9 : 8. Find the ratio of their investment durations.",
+    "question_hi": "तीन साझेदारों ने 2 : 3 : 4 के अनुपात में पूँजी निवेश की और 4 : 9 : 8 के अनुपात में लाभ प्राप्त किया। उनके निवेश की समयावधि का अनुपात ज्ञात कीजिए।",
+    "options_en": [
+      "2 : 3 : 2",
+      "4 : 3 : 2",
+      "2 : 3 : 4",
+      "1 : 3 : 2"
+    ],
+    "options_hi": [
+      "2 : 3 : 2",
+      "4 : 3 : 2",
+      "2 : 3 : 4",
+      "1 : 3 : 2"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Time = Profit / Capital = (4/2) : (9/3) : (8/4) = 2 : 3 : 2.",
+    "explanation_hi": "समय अनुपात = लाभ / पूँजी = (4/2) : (9/3) : (8/4) = 2 : 3 : 2।",
+    "shortcut_en": "Divide profit by capital directly: 4/2 : 9/3 : 8/4 = 2:3:2.",
+    "shortcut_hi": "4/2 : 9/3 : 8/4 = 2 : 3 : 2।",
+    "formula_text": "Time Ratio = (P1/C1) : (P2/C2) : (P3/C3)",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Partnership & Simplification",
+    "topic_name": "Nested Square Roots Simplification",
+    "difficulty": "moderate",
+    "question_en": "Simplify: √(59 + √(19 + √(33 + √9))).",
+    "question_hi": "सरल कीजिए: √(59 + √(19 + √(33 + √9)))।",
+    "options_en": [
+      "7",
+      "9",
+      "6",
+      "8"
+    ],
+    "options_hi": [
+      "7",
+      "9",
+      "6",
+      "8"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Work from inside out: √9 = 3 -> √(33 + 3) = √36 = 6 -> √(19 + 6) = √25 = 5 -> √(59 + 5) = √64 = 8.",
+    "explanation_hi": "अंदर से बाहर हल करें: √9=3 -> √36=6 -> √25=5 -> √(59+5)=√64 = 8।",
+    "shortcut_en": "3 -> 6 -> 5 -> √(59+5) = 8.",
+    "shortcut_hi": "3 -> 6 -> 5 -> √64 = 8।",
+    "formula_text": "Evaluate nested radicals from innermost outwards",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Partnership & Simplification",
+    "topic_name": "Surd Identity & Cube Difference Fraction",
+    "difficulty": "hard",
+    "question_en": "Evaluate: (0.7³ - 0.3³) / (0.7² + 0.7 × 0.3 + 0.3²).",
+    "question_hi": "मान ज्ञात कीजिए: (0.7³ - 0.3³) / (0.7² + 0.7 × 0.3 + 0.3²)।",
+    "options_en": [
+      "1.0",
+      "0.21",
+      "0.4",
+      "0.49"
+    ],
+    "options_hi": [
+      "1.0",
+      "0.21",
+      "0.4",
+      "0.49"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Since (a³ - b³)/(a² + ab + b²) = a - b, the expression simplifies immediately to 0.7 - 0.3 = 0.4.",
+    "explanation_hi": "सर्वसमिका (a³ - b³)/(a² + ab + b²) = a - b से सीधा उत्तर = 0.7 - 0.3 = 0.4।",
+    "shortcut_en": "a - b = 0.7 - 0.3 = 0.4.",
+    "shortcut_hi": "0.7 - 0.3 = 0.4।",
+    "formula_text": "(a³ - b³) / (a² + ab + b²) = a - b",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Partnership & Simplification",
+    "topic_name": "Three-Partner Staggered Investment & Tax/Charity Pool",
+    "difficulty": "hard",
+    "question_en": "A, B, and C enter a partnership with capitals in ratio 1/2 : 1/3 : 1/4. After 2 months, A withdraws half of his capital. If total annual profit is ₹37,800, find B’s share.",
+    "question_hi": "A, B और C क्रमशः 1/2 : 1/3 : 1/4 के अनुपात में पूँजी लगाकर साझेदारी करते हैं। 2 महीने बाद A अपनी आधी पूँजी निकाल लेता है। यदि वार्षिक कुल लाभ ₹37,800 है, तो B का हिस्सा ज्ञात कीजिए।",
+    "options_en": [
+      "₹14,400",
+      "₹12,600",
+      "₹10,800",
+      "₹16,200"
+    ],
+    "options_hi": [
+      "₹14,400",
+      "₹12,600",
+      "₹10,800",
+      "₹16,200"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Scale 1/2 : 1/3 : 1/4 by LCM 12 -> Initial capitals = 6 : 4 : 3. Effective cap×months: A = 6×2 + 3×10 = 42; B = 4×12 = 48; C = 3×12 = 36. Ratio = 7 : 8 : 6 (sum 21). B = (8/21) × 37,800 = ₹14,400.",
+    "explanation_hi": "प्रारंभिक पूँजी = 6 : 4 : 3। A = 6×2 + 3×10 = 42; B = 4×12 = 48; C = 3×12 = 36 -> अनुपात = 7 : 8 : 6। B का हिस्सा = (8/21) × 37,800 = ₹14,400।",
+    "shortcut_en": "LCM 12 -> 6:4:3 -> A=42, B=48, C=36 -> 7:8:6 -> 8/21 × 37,800 = ₹14,400.",
+    "shortcut_hi": "अनुपात 7:8:6 -> B = (8/21)×37,800 = ₹14,400।",
+    "formula_text": "Clear fractions via LCM first, then Σ(C_i × T_i)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  }
+]

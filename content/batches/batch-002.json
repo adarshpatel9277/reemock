@@ -1,0 +1,1752 @@
+[
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System & HCF-LCM",
+    "topic_name": "HCF & LCM Relationship",
+    "difficulty": "easy",
+    "question_en": "The HCF and LCM of two numbers are 12 and 144 respectively. If one of the numbers is 36, find the other number.",
+    "question_hi": "दो संख्याओं का म.स. (HCF) और ल.स. (LCM) क्रमशः 12 और 144 है। यदि उनमें से एक संख्या 36 है, तो दूसरी संख्या ज्ञात कीजिए।",
+    "options_en": [
+      "48",
+      "36",
+      "60",
+      "72"
+    ],
+    "options_hi": [
+      "48",
+      "36",
+      "60",
+      "72"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Product of two numbers = HCF × LCM -> 36 × x = 12 × 144 -> x = 1728 / 36 = 48.",
+    "explanation_hi": "दो संख्याओं का गुणनफल = HCF × LCM -> 36 × x = 12 × 144 -> x = 48।",
+    "shortcut_en": "(12 × 144) / 36 = 144 / 3 = 48.",
+    "shortcut_hi": "(12 × 144) / 36 = 48।",
+    "formula_text": "Number 1 × Number 2 = HCF × LCM",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System & HCF-LCM",
+    "topic_name": "Divisibility Rules (11)",
+    "difficulty": "easy",
+    "question_en": "If the 5-digit number 47x29 is completely divisible by 11, find the digit x (where 0 ≤ x ≤ 9).",
+    "question_hi": "यदि 5 अंकों की संख्या 47x29 संख्या 11 से पूर्णतः विभाज्य है, तो अंक x का मान ज्ञात कीजिए (जहाँ 0 ≤ x ≤ 9)।",
+    "options_en": [
+      "5",
+      "4",
+      "7",
+      "9"
+    ],
+    "options_hi": [
+      "5",
+      "4",
+      "7",
+      "9"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Divisibility by 11: |(4 + x + 9) - (7 + 2)| = |(13 + x) - 9| = |x + 4| must be a multiple of 11. For 0 ≤ x ≤ 9, x + 4 = 11 -> x = 7.",
+    "explanation_hi": "11 से विभाज्यता: |(4 + x + 9) - (7 + 2)| = |x + 4| को 11 का गुणज होना चाहिए। अतः x + 4 = 11 -> x = 7।",
+    "shortcut_en": "(13 + x) - 9 = 11 -> x = 7.",
+    "shortcut_hi": "x + 4 = 11 -> x = 7।",
+    "formula_text": "Divisible by 11 iff |Sum(odd places) - Sum(even places)| is 0 or 11k",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System & HCF-LCM",
+    "topic_name": "Unit Digit Cyclicity",
+    "difficulty": "easy",
+    "question_en": "Find the unit digit of 7^25 + 3^14.",
+    "question_hi": "7^25 + 3^14 का इकाई अंक ज्ञात कीजिए।",
+    "options_en": [
+      "4",
+      "6",
+      "8",
+      "2"
+    ],
+    "options_hi": [
+      "4",
+      "6",
+      "8",
+      "2"
+    ],
+    "correct_option": 1,
+    "explanation_en": "25 mod 4 = 1 -> unit digit of 7^1 is 7. 14 mod 4 = 2 -> unit digit of 3^2 is 9. Unit digit of sum = (7 + 9) mod 10 = 6.",
+    "explanation_hi": "25 में 4 का भाग देने पर शेष 1 -> 7^1 का इकाई अंक 7। 14 में 4 का भाग देने पर शेष 2 -> 3^2 का इकाई अंक 9। योग = 7 + 9 = 16 -> इकाई अंक 6।",
+    "shortcut_en": "7^1 + 3^2 = 7 + 9 = 16 -> 6.",
+    "shortcut_hi": "7^1 + 3^2 = 7 + 9 = 16 -> इकाई अंक 6।",
+    "formula_text": "Unit digit of a^n uses exponent n mod 4 (use 4 when remainder 0)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System & HCF-LCM",
+    "topic_name": "Least Remainder Multiple",
+    "difficulty": "moderate",
+    "question_en": "Find the smallest 4-digit number which when divided by 12, 15, and 18 leaves a remainder of 5 in each case.",
+    "question_hi": "वह सबसे छोटी 4 अंकों की संख्या ज्ञात कीजिए जिसे 12, 15 और 18 से विभाजित करने पर प्रत्येक स्थिति में शेषफल 5 बचे।",
+    "options_en": [
+      "1,075",
+      "1,095",
+      "1,085",
+      "1,265"
+    ],
+    "options_hi": [
+      "1,075",
+      "1,095",
+      "1,085",
+      "1,265"
+    ],
+    "correct_option": 2,
+    "explanation_en": "LCM(12, 15, 18) = 180. Smallest 4-digit multiple of 180 is 180 × 6 = 1,080. Adding remainder 5 gives 1,085.",
+    "explanation_hi": "ल.स.(12, 15, 18) = 180। 180 का सबसे छोटा 4-अंकीय गुणज = 180 × 6 = 1,080। शेषफल 5 जोड़ने पर = 1,085।",
+    "shortcut_en": "180 × 6 + 5 = 1,080 + 5 = 1,085.",
+    "shortcut_hi": "180 × 6 + 5 = 1,085।",
+    "formula_text": "Required Number = k × LCM(divisors) + Common Remainder",
+    "est_time_sec": 50,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System & HCF-LCM",
+    "topic_name": "Trailing Zeros in Factorial",
+    "difficulty": "moderate",
+    "question_en": "How many trailing zeros are there at the end of 125! (125 factorial)?",
+    "question_hi": "125! (125 फैक्टोरियल) के अंत में शून्यों की संख्या कितनी होगी?",
+    "options_en": [
+      "31",
+      "30",
+      "28",
+      "32"
+    ],
+    "options_hi": [
+      "31",
+      "30",
+      "28",
+      "32"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Trailing zeros depend on powers of 5: floor(125/5) + floor(125/25) + floor(125/125) = 25 + 5 + 1 = 31.",
+    "explanation_hi": "अंतिम शून्यों की संख्या 5 की घात से मिलती है: ⌊125/5⌋ + ⌊125/25⌋ + ⌊125/125⌋ = 25 + 5 + 1 = 31।",
+    "shortcut_en": "25 + 5 + 1 = 31.",
+    "shortcut_hi": "25 + 5 + 1 = 31।",
+    "formula_text": "Zeros in n! = ⌊n/5⌋ + ⌊n/25⌋ + ⌊n/125⌋ + ...",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System & HCF-LCM",
+    "topic_name": "Remainder Theorem",
+    "difficulty": "moderate",
+    "question_en": "A number when divided by 119 leaves a remainder of 19. What remainder will the same number leave when divided by 17?",
+    "question_hi": "किसी संख्या को 119 से विभाजित करने पर शेषफल 19 बचता है। उसी संख्या को 17 से विभाजित करने पर शेषफल क्या बचेगा?",
+    "options_en": [
+      "3",
+      "5",
+      "1",
+      "2"
+    ],
+    "options_hi": [
+      "3",
+      "5",
+      "1",
+      "2"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Since 17 divides 119 evenly (119 = 17 × 7), divide the remainder 19 directly by 17: 19 = 17 × 1 + 2. Remainder = 2.",
+    "explanation_hi": "चूँकि 119 संख्या 17 से पूर्णतः विभाज्य है, अतः सीधे शेषफल 19 को 17 से भाग दें -> 19 mod 17 = 2।",
+    "shortcut_en": "19 mod 17 = 2.",
+    "shortcut_hi": "19 ÷ 17 से शेष = 2।",
+    "formula_text": "If d2 divides d1, new remainder = R1 mod d2",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System & HCF-LCM",
+    "topic_name": "HCF of Fractions",
+    "difficulty": "moderate",
+    "question_en": "Find the HCF of 4/9, 8/15, and 12/25.",
+    "question_hi": "4/9, 8/15 और 12/25 का म.स. (HCF) ज्ञात कीजिए।",
+    "options_en": [
+      "2/225",
+      "24/225",
+      "4/225",
+      "4/45"
+    ],
+    "options_hi": [
+      "2/225",
+      "24/225",
+      "4/225",
+      "4/45"
+    ],
+    "correct_option": 2,
+    "explanation_en": "HCF of fractions = HCF(4, 8, 12) / LCM(9, 15, 25) = 4 / 225.",
+    "explanation_hi": "भिन्नों का म.स. = अंशों का म.स. (4, 8, 12) / हरों का ल.स. (9, 15, 25) = 4/225।",
+    "shortcut_en": "HCF(4,8,12) = 4; LCM(9,15,25) = 225 -> 4/225.",
+    "shortcut_hi": "HCF(4,8,12) = 4; LCM(9,15,25) = 225 -> 4/225।",
+    "formula_text": "HCF of Fractions = HCF(Numerators) / LCM(Denominators)",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System & HCF-LCM",
+    "topic_name": "Traffic Lights / Bell Synchronization",
+    "difficulty": "moderate",
+    "question_en": "Four bells toll at intervals of 6, 8, 12, and 18 seconds respectively. If they toll together at 9:00:00 AM, after how many seconds will they next toll together?",
+    "question_hi": "चार घंटियाँ क्रमशः 6, 8, 12 और 18 सेकंड के अंतराल पर बजती हैं। यदि वे सुबह 9:00:00 बजे एक साथ बजती हैं, तो वे अगली बार कितने सेकंड बाद एक साथ बजेंगी?",
+    "options_en": [
+      "72 seconds",
+      "36 seconds",
+      "48 seconds",
+      "96 seconds"
+    ],
+    "options_hi": [
+      "72 सेकंड",
+      "36 सेकंड",
+      "48 सेकंड",
+      "96 सेकंड"
+    ],
+    "correct_option": 0,
+    "explanation_en": "They toll together again after LCM(6, 8, 12, 18) = 72 seconds.",
+    "explanation_hi": "वे अगली बार ल.स.(6, 8, 12, 18) = 72 सेकंड बाद एक साथ बजेंगी।",
+    "shortcut_en": "LCM(6, 8, 12, 18) = 72.",
+    "shortcut_hi": "ल.स.(6, 8, 12, 18) = 72 सेकंड।",
+    "formula_text": "Simultaneous Interval = LCM(individual intervals)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System & HCF-LCM",
+    "topic_name": "Sum of Factors",
+    "difficulty": "hard",
+    "question_en": "How many positive divisors (factors) does 720 have?",
+    "question_hi": "720 के कुल कितने धनात्मक गुणनखंड (Divisors) हैं?",
+    "options_en": [
+      "24",
+      "28",
+      "36",
+      "30"
+    ],
+    "options_hi": [
+      "24",
+      "28",
+      "36",
+      "30"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Prime factorization: 720 = 2^4 × 3^2 × 5^1. Number of factors = (4+1)(2+1)(1+1) = 5 × 3 × 2 = 30.",
+    "explanation_hi": "अभाज्य गुणनखंड: 720 = 2^4 × 3^2 × 5^1। कुल गुणनखंड = (4+1)(2+1)(1+1) = 5 × 3 × 2 = 30।",
+    "shortcut_en": "72 × 10 = (8×9) × (2×5) = 2^4 × 3^2 × 5^1 -> 5×3×2 = 30.",
+    "shortcut_hi": "720 = 2^4 × 3^2 × 5^1 -> (4+1)(2+1)(1+1) = 30।",
+    "formula_text": "Total Factors of p^a q^b r^c = (a+1)(b+1)(c+1)",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System & HCF-LCM",
+    "topic_name": "Coprime HCF Pairs",
+    "difficulty": "hard",
+    "question_en": "The sum of two numbers is 216 and their HCF is 27. How many such pairs of positive numbers are possible?",
+    "question_hi": "दो संख्याओं का योग 216 है और उनका म.स. (HCF) 27 है। ऐसी धनात्मक संख्याओं के कितने युग्म संभव हैं?",
+    "options_en": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "options_hi": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Let numbers be 27a and 27b with gcd(a, b) = 1. Then 27(a + b) = 216 -> a + b = 8. Coprime pairs summing to 8 are (1, 7) and (3, 5) -> 2 pairs.",
+    "explanation_hi": "संख्याएँ 27a और 27b मानें जहाँ gcd(a, b) = 1। a + b = 216/27 = 8। 8 का योग देने वाले सह-अभाज्य युग्म (1, 7) और (3, 5) हैं -> 2 युग्म।",
+    "shortcut_en": "a + b = 216/27 = 8. Coprime pairs: (1,7), (3,5) = 2.",
+    "shortcut_hi": "a + b = 8 के सह-अभाज्य युग्म: (1,7), (3,5) = 2।",
+    "formula_text": "Numbers = HCF×a, HCF×b where gcd(a, b) = 1",
+    "est_time_sec": 70,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Time, Speed & Distance",
+    "topic_name": "Unit Conversion & Distance",
+    "difficulty": "easy",
+    "question_en": "A car travels at a uniform speed of 54 km/h. How many metres will it cover in 40 seconds?",
+    "question_hi": "एक कार 54 किमी/घंटा की एकसमान चाल से चल रही है। यह 40 सेकंड में कितने मीटर की दूरी तय करेगी?",
+    "options_en": [
+      "540 m",
+      "480 m",
+      "600 m",
+      "720 m"
+    ],
+    "options_hi": [
+      "540 मीटर",
+      "480 मीटर",
+      "600 मीटर",
+      "720 मीटर"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Speed = 54 × (5/18) = 15 m/s. Distance in 40 s = 15 × 40 = 600 m.",
+    "explanation_hi": "चाल = 54 × (5/18) = 15 मी/से। 40 सेकंड में दूरी = 15 × 40 = 600 मीटर।",
+    "shortcut_en": "54 km/h = 15 m/s -> 15 × 40 = 600 m.",
+    "shortcut_hi": "54 किमी/घंटा = 15 मी/से -> 15 × 40 = 600 मी।",
+    "formula_text": "Speed (m/s) = Speed (km/h) × 5/18",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Time, Speed & Distance",
+    "topic_name": "Average Speed Equal Distance",
+    "difficulty": "easy",
+    "question_en": "A motorist goes from City A to City B at 40 km/h and returns along the same route at 60 km/h. Find his average speed for the entire round trip.",
+    "question_hi": "एक मोटरसाइकिल चालक शहर A से B तक 40 किमी/घंटा की चाल से जाता है और उसी मार्ग से 60 किमी/घंटा की चाल से लौटता है। पूरी यात्रा की औसत चाल ज्ञात कीजिए।",
+    "options_en": [
+      "48 km/h",
+      "50 km/h",
+      "45 km/h",
+      "52 km/h"
+    ],
+    "options_hi": [
+      "48 किमी/घंटा",
+      "50 किमी/घंटा",
+      "45 किमी/घंटा",
+      "52 किमी/घंटा"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Equal distance average speed = (2 × S1 × S2) / (S1 + S2) = (2 × 40 × 60) / 100 = 48 km/h.",
+    "explanation_hi": "समान दूरी के लिए औसत चाल = 2xy/(x+y) = (2 × 40 × 60)/100 = 48 किमी/घंटा।",
+    "shortcut_en": "2 × 40 × 60 / 100 = 48 km/h.",
+    "shortcut_hi": "2 × 40 × 60 / 100 = 48 किमी/घंटा।",
+    "formula_text": "Average Speed = (2xy) / (x + y)",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Time, Speed & Distance",
+    "topic_name": "Basic Speed-Time",
+    "difficulty": "easy",
+    "question_en": "A bus covers a distance of 315 km in 5 hours. How long will it take to cover 441 km at the same speed?",
+    "question_hi": "एक बस 5 घंटे में 315 किमी की दूरी तय करती है। उसी चाल से 441 किमी की दूरी तय करने में उसे कितना समय लगेगा?",
+    "options_en": [
+      "6 hours",
+      "8 hours",
+      "6.5 hours",
+      "7 hours"
+    ],
+    "options_hi": [
+      "6 घंटे",
+      "8 घंटे",
+      "6.5 घंटे",
+      "7 घंटे"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Speed = 315 / 5 = 63 km/h. Required time = 441 / 63 = 7 hours.",
+    "explanation_hi": "चाल = 315 / 5 = 63 किमी/घंटा। समय = 441 / 63 = 7 घंटे।",
+    "shortcut_en": "Speed = 63 km/h; 63 × 7 = 441 -> 7 hours.",
+    "shortcut_hi": "चाल = 63 -> 441 / 63 = 7 घंटे।",
+    "formula_text": "Time = Distance / Speed",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Time, Speed & Distance",
+    "topic_name": "Train Crossing Platform",
+    "difficulty": "moderate",
+    "question_en": "A 240 m long train running at 90 km/h crosses a railway platform in 20 seconds. Find the length of the platform.",
+    "question_hi": "90 किमी/घंटा की चाल से चल रही 240 मीटर लंबी एक ट्रेन एक रेलवे प्लेटफॉर्म को 20 सेकंड में पार करती है। प्लेटफॉर्म की लंबाई ज्ञात कीजिए।",
+    "options_en": [
+      "260 m",
+      "220 m",
+      "240 m",
+      "300 m"
+    ],
+    "options_hi": [
+      "260 मीटर",
+      "220 मीटर",
+      "240 मीटर",
+      "300 मीटर"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Speed = 90 × (5/18) = 25 m/s. Total distance covered in 20 s = 25 × 20 = 500 m. Platform length = 500 - 240 = 260 m.",
+    "explanation_hi": "चाल = 25 मी/से। 20 सेकंड में कुल दूरी = 25 × 20 = 500 मीटर। प्लेटफॉर्म की लंबाई = 500 - 240 = 260 मीटर।",
+    "shortcut_en": "25 × 20 - 240 = 500 - 240 = 260 m.",
+    "shortcut_hi": "500 - 240 = 260 मीटर।",
+    "formula_text": "Train Length + Platform Length = Speed × Crossing Time",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Time, Speed & Distance",
+    "topic_name": "Early-Late Reaching Distance",
+    "difficulty": "moderate",
+    "question_en": "Walking at 4 km/h, a student reaches school 10 minutes late. Walking at 6 km/h, he reaches 5 minutes early. Find the distance from his home to school.",
+    "question_hi": "4 किमी/घंटा की चाल से चलने पर एक छात्र स्कूल 10 मिनट देरी से पहुँचता है। 6 किमी/घंटा की चाल से चलने पर वह 5 मिनट पहले पहुँचता है। घर से स्कूल की दूरी ज्ञात कीजिए।",
+    "options_en": [
+      "2.5 km",
+      "3 km",
+      "4 km",
+      "3.5 km"
+    ],
+    "options_hi": [
+      "2.5 किमी",
+      "3 किमी",
+      "4 किमी",
+      "3.5 किमी"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Difference in time = 10 + 5 = 15 min = 1/4 hr. Distance = [(S1 × S2)/(S2 - S1)] × ΔT = [(4×6)/2] × (1/4) = 12 × 1/4 = 3 km.",
+    "explanation_hi": "समय का अंतर = 10 + 5 = 15 मिनट = 1/4 घंटा। दूरी = [(4×6)/(6-4)] × (1/4) = 12 × 1/4 = 3 किमी।",
+    "shortcut_en": "(4 × 6 / 2) × (15 / 60) = 12 / 4 = 3 km.",
+    "shortcut_hi": "(4 × 6 / 2) × (15/60) = 3 किमी।",
+    "formula_text": "D = [S1 × S2 / |S1 - S2|] × Δt",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Time, Speed & Distance",
+    "topic_name": "Boats & Streams",
+    "difficulty": "moderate",
+    "question_en": "A boat takes 3 hours to travel 36 km downstream and 4 hours to return upstream. Find the speed of the stream.",
+    "question_hi": "एक नाव धारा के अनुकूल 36 किमी जाने में 3 घंटे और धारा के प्रतिकूल लौटने में 4 घंटे लेती है। धारा की चाल ज्ञात कीजिए।",
+    "options_en": [
+      "2 km/h",
+      "3 km/h",
+      "1.5 km/h",
+      "1 km/h"
+    ],
+    "options_hi": [
+      "2 किमी/घंटा",
+      "3 किमी/घंटा",
+      "1.5 किमी/घंटा",
+      "1 किमी/घंटा"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Downstream speed D = 36/3 = 12 km/h. Upstream speed U = 36/4 = 9 km/h. Stream speed = (D - U)/2 = (12 - 9)/2 = 1.5 km/h.",
+    "explanation_hi": "अनुकूल चाल D = 36/3 = 12; प्रतिकूल चाल U = 36/4 = 9। धारा की चाल = (12 - 9)/2 = 1.5 किमी/घंटा।",
+    "shortcut_en": "(12 - 9) / 2 = 1.5 km/h.",
+    "shortcut_hi": "(12 - 9) / 2 = 1.5 किमी/घंटा।",
+    "formula_text": "Stream Speed y = (Downstream - Upstream) / 2",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Time, Speed & Distance",
+    "topic_name": "Opposite Trains Relative Speed",
+    "difficulty": "moderate",
+    "question_en": "Two trains of lengths 160 m and 190 m run on parallel tracks in opposite directions at 54 km/h and 72 km/h respectively. How long will they take to completely cross each other?",
+    "question_hi": "160 मीटर और 190 मीटर लंबी दो ट्रेनें समानांतर पटरियों पर विपरीत दिशाओं में क्रमशः 54 किमी/घंटा और 72 किमी/घंटा की चाल से चल रही हैं। एक-दूसरे को पूरी तरह पार करने में उन्हें कितना समय लगेगा?",
+    "options_en": [
+      "12 seconds",
+      "8 seconds",
+      "14 seconds",
+      "10 seconds"
+    ],
+    "options_hi": [
+      "12 सेकंड",
+      "8 सेकंड",
+      "14 सेकंड",
+      "10 सेकंड"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Total distance = 160 + 190 = 350 m. Relative speed = (54 + 72) km/h = 126 × 5/18 = 35 m/s. Time = 350 / 35 = 10 seconds.",
+    "explanation_hi": "कुल लंबाई = 350 मीटर। सापेक्ष चाल = 54 + 72 = 126 किमी/घंटा = 35 मी/से। समय = 350 / 35 = 10 सेकंड।",
+    "shortcut_en": "350 / (126 × 5/18) = 350 / 35 = 10 s.",
+    "shortcut_hi": "350 / 35 = 10 सेकंड।",
+    "formula_text": "Time = (L1 + L2) / (S1 + S2) (Opposite Direction)",
+    "est_time_sec": 50,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Time, Speed & Distance",
+    "topic_name": "Speed Fraction Effect on Time",
+    "difficulty": "moderate",
+    "question_en": "Walking at 3/4 of his usual speed, a person reaches his office 15 minutes late. What is his usual travel time?",
+    "question_hi": "अपनी सामान्य चाल की 3/4 चाल से चलने पर एक व्यक्ति अपने कार्यालय 15 मिनट देरी से पहुँचता है। उसका सामान्य यात्रा समय क्या है?",
+    "options_en": [
+      "60 minutes",
+      "45 minutes",
+      "30 minutes",
+      "40 minutes"
+    ],
+    "options_hi": [
+      "60 मिनट",
+      "45 मिनट",
+      "30 मिनट",
+      "40 मिनट"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Speed ratio = 4 : 3 -> Time ratio = 3 : 4. Difference of 1 unit = 15 minutes -> Usual time = 3 × 15 = 45 minutes.",
+    "explanation_hi": "चाल अनुपात = 4 : 3 -> समय अनुपात = 3 : 4। अंतर 1 इकाई = 15 मिनट -> सामान्य समय = 3 × 15 = 45 मिनट।",
+    "shortcut_en": "Usual time = [p / (q - p)] × delay = (3 / 1) × 15 = 45 min.",
+    "shortcut_hi": "सामान्य समय = [3 / (4 - 3)] × 15 = 45 मिनट।",
+    "formula_text": "Usual Time = [p / |q - p|] × Δt when new speed = (p/q) × usual",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Time, Speed & Distance",
+    "topic_name": "Thief & Police Chase",
+    "difficulty": "hard",
+    "question_en": "A thief is spotted by a policeman from a distance of 300 metres. Both start running simultaneously; the thief at 10 km/h and the policeman at 13 km/h. How far will the thief run before being caught?",
+    "question_hi": "एक पुलिसकर्मी 300 मीटर की दूरी से एक चोर को देखता है। दोनों एक साथ दौड़ना शुरू करते हैं; चोर 10 किमी/घंटा और पुलिसकर्मी 13 किमी/घंटा की चाल से। पकड़े जाने से पहले चोर कितनी दूरी दौड़ चुका होगा?",
+    "options_en": [
+      "1 km",
+      "1.2 km",
+      "1.3 km",
+      "0.9 km"
+    ],
+    "options_hi": [
+      "1 किमी",
+      "1.2 किमी",
+      "1.3 किमी",
+      "0.9 किमी"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Relative speed = 13 - 10 = 3 km/h. Initial gap = 0.3 km. Time to catch = 0.3 / 3 = 0.1 hour. Distance run by thief = 10 × 0.1 = 1 km.",
+    "explanation_hi": "सापेक्ष चाल = 13 - 10 = 3 किमी/घंटा। पकड़ने का समय = 0.3 / 3 = 0.1 घंटा। चोर द्वारा तय दूरी = 10 × 0.1 = 1 किमी।",
+    "shortcut_en": "Distance ratio = 10 : 13 -> Gap 3 units = 300 m -> 1 unit = 100 m -> Thief runs 10 × 100 m = 1 km.",
+    "shortcut_hi": "3 इकाई = 300 मी -> 10 इकाई = 1000 मी = 1 किमी।",
+    "formula_text": "Chase Time = Initial Gap / (S_chaser - S_target)",
+    "est_time_sec": 65,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Time, Speed & Distance",
+    "topic_name": "Stoppage Time Calculation",
+    "difficulty": "hard",
+    "question_en": "Excluding stoppages, the speed of an express train is 80 km/h, and including stoppages it is 64 km/h. For how many minutes does the train stop per hour?",
+    "question_hi": "ठहराव को छोड़कर एक एक्सप्रेस ट्रेन की चाल 80 किमी/घंटा है, और ठहराव सहित इसकी चाल 64 किमी/घंटा है। ट्रेन प्रति घंटे कितने मिनट रुकती है?",
+    "options_en": [
+      "10 minutes",
+      "15 minutes",
+      "12 minutes",
+      "16 minutes"
+    ],
+    "options_hi": [
+      "10 मिनट",
+      "15 मिनट",
+      "12 मिनट",
+      "16 मिनट"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Speed loss per hour = 80 - 64 = 16 km. Stoppage time per hour = (16 / 80) × 60 = 1/5 × 60 = 12 minutes.",
+    "explanation_hi": "प्रति घंटे चाल में कमी = 80 - 64 = 16 किमी। प्रति घंटा ठहराव = (16 / 80) × 60 = 12 मिनट।",
+    "shortcut_en": "(Diff / Fast Speed) × 60 = (16 / 80) × 60 = 12 min.",
+    "shortcut_hi": "(16 / 80) × 60 = 12 मिनट।",
+    "formula_text": "Stoppage Minutes / Hour = [(S_fast - S_avg) / S_fast] × 60",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Average & Ages",
+    "topic_name": "Basic Arithmetic Mean",
+    "difficulty": "easy",
+    "question_en": "The average of 6 observations is 28. If one new observation 42 is included, what is the new average?",
+    "question_hi": "6 प्रेक्षणों का औसत 28 है। यदि एक नया प्रेक्षण 42 शामिल किया जाए, तो नया औसत क्या होगा?",
+    "options_en": [
+      "32",
+      "29",
+      "31",
+      "30"
+    ],
+    "options_hi": [
+      "32",
+      "29",
+      "31",
+      "30"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Sum of 6 = 6 × 28 = 168. Adding 42 makes total = 210 for 7 items. New average = 210 / 7 = 30.",
+    "explanation_hi": "6 प्रेक्षणों का योग = 168। 42 जोड़ने पर कुल = 210। नया औसत = 210 / 7 = 30।",
+    "shortcut_en": "Excess = 42 - 28 = 14 distributed over 7 items = +2 -> 28 + 2 = 30.",
+    "shortcut_hi": "अतिरिक्त 14 को 7 में बाँटने पर +2 वृद्धि -> 28 + 2 = 30।",
+    "formula_text": "New Avg = Old Avg + (New Value - Old Avg) / New Count",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Average & Ages",
+    "topic_name": "Consecutive Odd Numbers",
+    "difficulty": "easy",
+    "question_en": "The average of 7 consecutive odd numbers is 33. Find the largest among these numbers.",
+    "question_hi": "7 क्रमागत विषम संख्याओं का औसत 33 है। इनमें से सबसे बड़ी संख्या ज्ञात कीजिए।",
+    "options_en": [
+      "37",
+      "39",
+      "41",
+      "35"
+    ],
+    "options_hi": [
+      "37",
+      "39",
+      "41",
+      "35"
+    ],
+    "correct_option": 1,
+    "explanation_en": "In 7 consecutive odd numbers, the 4th (middle) number is the average = 33. Largest (7th) = 33 + 2×3 = 39.",
+    "explanation_hi": "7 क्रमागत विषम संख्याओं में चौथी संख्या औसत (33) होगी। सबसे बड़ी = 33 + 2×3 = 39।",
+    "shortcut_en": "Middle = 33 -> + (7 - 1) = 33 + 6 = 39.",
+    "shortcut_hi": "मध्य 33 -> 33 + 6 = 39।",
+    "formula_text": "Largest of n consecutive odd/even numbers = Avg + (n - 1)",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Average & Ages",
+    "topic_name": "Present Age Sum & Ratio",
+    "difficulty": "easy",
+    "question_en": "The sum of the present ages of a father and his son is 56 years. If the ratio of their ages is 5 : 2, what is the son’s present age?",
+    "question_hi": "एक पिता और पुत्र की वर्तमान आयु का योग 56 वर्ष है। यदि उनकी आयु का अनुपात 5 : 2 है, तो पुत्र की वर्तमान आयु कितनी है?",
+    "options_en": [
+      "16 years",
+      "14 years",
+      "20 years",
+      "18 years"
+    ],
+    "options_hi": [
+      "16 वर्ष",
+      "14 वर्ष",
+      "20 वर्ष",
+      "18 वर्ष"
+    ],
+    "correct_option": 0,
+    "explanation_en": "7 units = 56 -> 1 unit = 8. Son’s age = 2 × 8 = 16 years.",
+    "explanation_hi": "7 इकाई = 56 -> 1 इकाई = 8। पुत्र की आयु = 2 × 8 = 16 वर्ष।",
+    "shortcut_en": "(2 / 7) × 56 = 16 years.",
+    "shortcut_hi": "(2 / 7) × 56 = 16 वर्ष।",
+    "formula_text": "Share = (Ratio Part / Sum of Ratios) × Total",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Average & Ages",
+    "topic_name": "Replacement in Average",
+    "difficulty": "moderate",
+    "question_en": "The average weight of 12 men increases by 1.5 kg when one man weighing 54 kg is replaced by a new man. Find the weight of the new man.",
+    "question_hi": "12 व्यक्तियों के औसत वजन में 1.5 किग्रा की वृद्धि हो जाती है जब 54 किग्रा वजन वाले एक व्यक्ति के स्थान पर एक नया व्यक्ति आ जाता है। नए व्यक्ति का वजन ज्ञात कीजिए।",
+    "options_en": [
+      "68 kg",
+      "70 kg",
+      "75 kg",
+      "72 kg"
+    ],
+    "options_hi": [
+      "68 किग्रा",
+      "70 किग्रा",
+      "75 किग्रा",
+      "72 किग्रा"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Total increase = 12 × 1.5 = 18 kg. New weight = Replaced weight + Increase = 54 + 18 = 72 kg.",
+    "explanation_hi": "कुल वृद्धि = 12 × 1.5 = 18 किग्रा। नए व्यक्ति का वजन = 54 + 18 = 72 किग्रा।",
+    "shortcut_en": "54 + (12 × 1.5) = 54 + 18 = 72 kg.",
+    "shortcut_hi": "54 + 18 = 72 किग्रा।",
+    "formula_text": "New Weight = Outgoing Weight + (Count × Avg Change)",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Average & Ages",
+    "topic_name": "Cricket Batting Average",
+    "difficulty": "moderate",
+    "question_en": "A cricketer has a certain batting average for 11 innings. In his 12th innings, he scores 90 runs, thereby increasing his average by 5 runs. What is his new average after the 12th innings?",
+    "question_hi": "एक क्रिकेटर का 11 पारियों में एक निश्चित बल्लेबाजी औसत था। अपनी 12वीं पारी में वह 90 रन बनाता है, जिससे उसका औसत 5 रन बढ़ जाता है। 12वीं पारी के बाद उसका नया औसत क्या है?",
+    "options_en": [
+      "30",
+      "35",
+      "40",
+      "45"
+    ],
+    "options_hi": [
+      "30",
+      "35",
+      "40",
+      "45"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Let old average = x. Then 11x + 90 = 12(x + 5) -> x = 90 - 60 = 30. New average = 30 + 5 = 35.",
+    "explanation_hi": "माना पुराना औसत = x। 11x + 90 = 12(x + 5) -> x = 30। नया औसत = 30 + 5 = 35।",
+    "shortcut_en": "New Avg = Score - (Old Innings × Avg Increase) = 90 - (11 × 5) = 35.",
+    "shortcut_hi": "नया औसत = 90 - (11 × 5) = 35।",
+    "formula_text": "New Avg = Latest Score - (n_old × Avg Rise)",
+    "est_time_sec": 50,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Average & Ages",
+    "topic_name": "Two-Period Age Ratio",
+    "difficulty": "moderate",
+    "question_en": "Five years ago, the ratio of ages of Neha and Ritu was 3 : 4. Five years hence, the ratio will become 5 : 6. Find Neha’s present age.",
+    "question_hi": "5 वर्ष पहले नेहा और ऋतु की आयु का अनुपात 3 : 4 था। 5 वर्ष बाद यह अनुपात 5 : 6 हो जाएगा। नेहा की वर्तमान आयु ज्ञात कीजिए।",
+    "options_en": [
+      "15 years",
+      "25 years",
+      "20 years",
+      "22 years"
+    ],
+    "options_hi": [
+      "15 वर्ष",
+      "25 वर्ष",
+      "20 वर्ष",
+      "22 वर्ष"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Time gap from -5 yrs to +5 yrs = 10 years. Ratio shift (3->5 and 4->6) is 2 units = 10 yrs -> 1 unit = 5 yrs. Neha 5 yrs ago = 3 × 5 = 15 -> Present age = 15 + 5 = 20 years.",
+    "explanation_hi": "कुल समयांतर = 5 + 5 = 10 वर्ष। अनुपात में 2 इकाई परिवर्तन = 10 वर्ष -> 1 इकाई = 5 वर्ष। 5 वर्ष पूर्व नेहा = 15 वर्ष -> वर्तमान = 20 वर्ष।",
+    "shortcut_en": "2 units = 10 yrs -> 3 units = 15 -> +5 = 20 years.",
+    "shortcut_hi": "2 इकाई = 10 वर्ष -> 15 + 5 = 20 वर्ष।",
+    "formula_text": "Equal Ratio Shift k units = Total Year Gap",
+    "est_time_sec": 50,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Average & Ages",
+    "topic_name": "Wrongly Read Observation",
+    "difficulty": "moderate",
+    "question_en": "The average marks of 25 students were calculated as 64. Later it was noticed that the marks of one student were wrongly read as 44 instead of 69. Find the correct average.",
+    "question_hi": "25 छात्रों के औसत अंक 64 आंके गए। बाद में पता चला कि एक छात्र के अंक गलती से 69 के बजाय 44 पढ़ लिए गए थे। सही औसत ज्ञात कीजिए।",
+    "options_en": [
+      "65",
+      "63",
+      "66",
+      "64.5"
+    ],
+    "options_hi": [
+      "65",
+      "63",
+      "66",
+      "64.5"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Net shortfall = 69 - 44 = +25 marks across 25 students = +1 per student. Correct average = 64 + 1 = 65.",
+    "explanation_hi": "अंकों में कमी = 69 - 44 = +25 (25 छात्रों में +1 प्रति छात्र)। सही औसत = 64 + 1 = 65।",
+    "shortcut_en": "64 + (69 - 44)/25 = 64 + 1 = 65.",
+    "shortcut_hi": "64 + 25/25 = 65।",
+    "formula_text": "Correct Avg = Old Avg + (True - Wrong) / n",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Average & Ages",
+    "topic_name": "Combined Group Average",
+    "difficulty": "moderate",
+    "question_en": "The average score of 30 boys in a class is 72 and that of 20 girls is 82. What is the combined average score of all 50 students?",
+    "question_hi": "एक कक्षा में 30 लड़कों का औसत स्कोर 72 है और 20 लड़कियों का 82 है। सभी 50 छात्रों का संयुक्त औसत स्कोर क्या है?",
+    "options_en": [
+      "77",
+      "75",
+      "76",
+      "78"
+    ],
+    "options_hi": [
+      "77",
+      "75",
+      "76",
+      "78"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Weighted mean = (30×72 + 20×82) / 50 = (2160 + 1640) / 50 = 3800 / 50 = 76.",
+    "explanation_hi": "संयुक्त औसत = (30×72 + 20×82)/50 = 3800/50 = 76।",
+    "shortcut_en": "Ratio 3:2 -> 72 + (10 × 2/5) = 72 + 4 = 76.",
+    "shortcut_hi": "अनुपात 3:2 -> 72 + (10 × 2/5) = 76।",
+    "formula_text": "Weighted Avg = (n1·A1 + n2·A2) / (n1 + n2)",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Average & Ages",
+    "topic_name": "Middle Overlapping Observation",
+    "difficulty": "hard",
+    "question_en": "The average of 13 numbers is 45. The average of the first 7 numbers is 42 and that of the last 7 numbers is 49. Find the 7th number.",
+    "question_hi": "13 संख्याओं का औसत 45 है। पहली 7 संख्याओं का औसत 42 है और अंतिम 7 संख्याओं का औसत 49 है। 7वीं संख्या ज्ञात कीजिए।",
+    "options_en": [
+      "48",
+      "55",
+      "52",
+      "50"
+    ],
+    "options_hi": [
+      "48",
+      "55",
+      "52",
+      "50"
+    ],
+    "correct_option": 2,
+    "explanation_en": "7th number = (Sum of first 7 + Sum of last 7) - Total Sum = (7×42 + 7×49) - (13×45) = 294 + 343 - 585 = 52.",
+    "explanation_hi": "7वीं संख्या = (7×42 + 7×49) - (13×45) = 294 + 343 - 585 = 52।",
+    "shortcut_en": "Deviation from 45: 7×(-3) + 7×(+4) = +7 -> 7th = 45 + 7 = 52.",
+    "shortcut_hi": "45 से विचलन: 7×(-3) + 7×(+4) = +7 -> 45 + 7 = 52।",
+    "formula_text": "Overlap = Overall Avg + ΣDeviations",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Average & Ages",
+    "topic_name": "Family Marriage & Child Age",
+    "difficulty": "hard",
+    "question_en": "Three years ago, the average age of a family of 5 members was 17 years. A baby having been born, the average age of the family is the same today. What is the present age of the baby?",
+    "question_hi": "तीन वर्ष पहले 5 सदस्यों वाले एक परिवार की औसत आयु 17 वर्ष थी। एक शिशु के जन्म के बाद, आज परिवार की औसत आयु वही है। शिशु की वर्तमान आयु क्या है?",
+    "options_en": [
+      "2 years",
+      "1 year",
+      "3 years",
+      "4 years"
+    ],
+    "options_hi": [
+      "2 वर्ष",
+      "1 वर्ष",
+      "3 वर्ष",
+      "4 वर्ष"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Sum of 5 members 3 yrs ago = 5×17 = 85 -> Sum of those 5 today = 85 + 15 = 100. Present sum of 6 members = 6×17 = 102. Baby’s age = 102 - 100 = 2 years.",
+    "explanation_hi": "3 वर्ष पहले 5 सदस्यों का योग = 85 -> आज उन 5 का योग = 100। आज 6 सदस्यों का योग = 6×17 = 102। शिशु की आयु = 102 - 100 = 2 वर्ष।",
+    "shortcut_en": "102 - 100 = 2 years.",
+    "shortcut_hi": "6×17 - 5×20 = 102 - 100 = 2 वर्ष।",
+    "formula_text": "New Member Age = New Total Today - Old Members Total Today",
+    "est_time_sec": 65,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 2D & 3D",
+    "topic_name": "Rectangle Area & Perimeter",
+    "difficulty": "easy",
+    "question_en": "The length of a rectangle is 18 cm and its breadth is 12 cm. Find its area.",
+    "question_hi": "एक आयत की लंबाई 18 सेमी और चौड़ाई 12 सेमी है। इसका क्षेत्रफल ज्ञात कीजिए।",
+    "options_en": [
+      "60 sq. cm",
+      "216 sq. cm",
+      "196 sq. cm",
+      "240 sq. cm"
+    ],
+    "options_hi": [
+      "60 वर्ग सेमी",
+      "216 वर्ग सेमी",
+      "196 वर्ग सेमी",
+      "240 वर्ग सेमी"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Area of rectangle = Length × Breadth = 18 × 12 = 216 sq. cm.",
+    "explanation_hi": "आयत का क्षेत्रफल = लंबाई × चौड़ाई = 18 × 12 = 216 वर्ग सेमी।",
+    "shortcut_en": "18 × 12 = 216.",
+    "shortcut_hi": "18 × 12 = 216।",
+    "formula_text": "Area = l × b",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 2D & 3D",
+    "topic_name": "Circle Circumference & Area",
+    "difficulty": "easy",
+    "question_en": "Find the area of a circle whose radius is 14 cm (take π = 22/7).",
+    "question_hi": "14 सेमी त्रिज्या वाले वृत्त का क्षेत्रफल ज्ञात कीजिए (π = 22/7 लें)।",
+    "options_en": [
+      "308 sq. cm",
+      "154 sq. cm",
+      "440 sq. cm",
+      "616 sq. cm"
+    ],
+    "options_hi": [
+      "308 वर्ग सेमी",
+      "154 वर्ग सेमी",
+      "440 वर्ग सेमी",
+      "616 वर्ग सेमी"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Area = πr² = (22/7) × 14 × 14 = 22 × 28 = 616 sq. cm.",
+    "explanation_hi": "क्षेत्रफल = πr² = (22/7) × 14 × 14 = 616 वर्ग सेमी।",
+    "shortcut_en": "When r=7 Area=154; when r=14 (2×), Area = 154 × 4 = 616.",
+    "shortcut_hi": "त्रिज्या 7 से 14 (दोगुनी) होने पर क्षेत्रफल = 154 × 4 = 616।",
+    "formula_text": "Area of Circle = πr²",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 2D & 3D",
+    "topic_name": "Cube Volume & Edge",
+    "difficulty": "easy",
+    "question_en": "Find the total surface area of a cube whose side length is 6 cm.",
+    "question_hi": "6 सेमी भुजा वाले एक घन का कुल पृष्ठीय क्षेत्रफल ज्ञात कीजिए।",
+    "options_en": [
+      "144 sq. cm",
+      "256 sq. cm",
+      "216 sq. cm",
+      "180 sq. cm"
+    ],
+    "options_hi": [
+      "144 वर्ग सेमी",
+      "256 वर्ग सेमी",
+      "216 वर्ग सेमी",
+      "180 वर्ग सेमी"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Total surface area of cube = 6a² = 6 × 6² = 6 × 36 = 216 sq. cm.",
+    "explanation_hi": "घन का संपूर्ण पृष्ठीय क्षेत्रफल = 6a² = 6 × 36 = 216 वर्ग सेमी।",
+    "shortcut_en": "6 × 36 = 216.",
+    "shortcut_hi": "6 × 36 = 216।",
+    "formula_text": "TSA of Cube = 6a²",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 2D & 3D",
+    "topic_name": "Square Diagonal & Area",
+    "difficulty": "moderate",
+    "question_en": "If the diagonal of a square is 12√2 cm, find its area.",
+    "question_hi": "यदि एक वर्ग का विकर्ण 12√2 सेमी है, तो इसका क्षेत्रफल ज्ञात कीजिए।",
+    "options_en": [
+      "72 sq. cm",
+      "144 sq. cm",
+      "288 sq. cm",
+      "120 sq. cm"
+    ],
+    "options_hi": [
+      "72 वर्ग सेमी",
+      "144 वर्ग सेमी",
+      "288 वर्ग सेमी",
+      "120 वर्ग सेमी"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Side = Diagonal / √2 = 12√2 / √2 = 12 cm. Area = 12² = 144 sq. cm (or d²/2 = 288/2 = 144).",
+    "explanation_hi": "भुजा = 12√2 / √2 = 12 सेमी। क्षेत्रफल = 12² = 144 वर्ग सेमी।",
+    "shortcut_en": "Side = 12 -> Area = 144 sq. cm.",
+    "shortcut_hi": "भुजा = 12 -> क्षेत्रफल = 144 वर्ग सेमी।",
+    "formula_text": "Area of Square = d² / 2",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 2D & 3D",
+    "topic_name": "Rhombus Area from Diagonals",
+    "difficulty": "moderate",
+    "question_en": "The lengths of the two diagonals of a rhombus are 16 cm and 12 cm. Find the perimeter of the rhombus.",
+    "question_hi": "एक समचतुर्भुज (Rhombus) के दो विकर्णों की लंबाई 16 सेमी और 12 सेमी है। समचतुर्भुज का परिमाप ज्ञात कीजिए।",
+    "options_en": [
+      "48 cm",
+      "56 cm",
+      "36 cm",
+      "40 cm"
+    ],
+    "options_hi": [
+      "48 सेमी",
+      "56 सेमी",
+      "36 सेमी",
+      "40 सेमी"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Diagonals of a rhombus bisect at 90°. Half-diagonals = 8 cm and 6 cm. Side = √(8² + 6²) = 10 cm. Perimeter = 4 × 10 = 40 cm.",
+    "explanation_hi": "समचतुर्भुज के विकर्ण समकोण पर समद्विभाजित करते हैं। आधे विकर्ण = 8 और 6 सेमी -> भुजा = √(8²+6²) = 10 सेमी। परिमाप = 4 × 10 = 40 सेमी।",
+    "shortcut_en": "6-8-10 Pythagorean triplet -> side=10 -> 4×10 = 40 cm.",
+    "shortcut_hi": "6-8-10 त्रिक से भुजा=10 -> परिमाप = 40 सेमी।",
+    "formula_text": "Side = √[(d1/2)² + (d2/2)²]; Perimeter = 4 × Side",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 2D & 3D",
+    "topic_name": "Right Circular Cylinder Volume",
+    "difficulty": "moderate",
+    "question_en": "Find the curved surface area (CSA) of a right circular cylinder whose base radius is 7 cm and height is 15 cm (π = 22/7).",
+    "question_hi": "एक लंब वृत्तीय बेलन का वक्र पृष्ठीय क्षेत्रफल (CSA) ज्ञात कीजिए जिसके आधार की त्रिज्या 7 सेमी और ऊँचाई 15 सेमी है (π = 22/7)।",
+    "options_en": [
+      "660 sq. cm",
+      "330 sq. cm",
+      "968 sq. cm",
+      "540 sq. cm"
+    ],
+    "options_hi": [
+      "660 वर्ग सेमी",
+      "330 वर्ग सेमी",
+      "968 वर्ग सेमी",
+      "540 वर्ग सेमी"
+    ],
+    "correct_option": 0,
+    "explanation_en": "CSA of cylinder = 2πrh = 2 × (22/7) × 7 × 15 = 44 × 15 = 660 sq. cm.",
+    "explanation_hi": "बेलन का वक्र पृष्ठ = 2πrh = 2 × (22/7) × 7 × 15 = 44 × 15 = 660 वर्ग सेमी।",
+    "shortcut_en": "2πr = 44 when r=7; 44 × 15 = 660.",
+    "shortcut_hi": "44 × 15 = 660 वर्ग सेमी।",
+    "formula_text": "CSA of Cylinder = 2πrh",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 2D & 3D",
+    "topic_name": "Right Circular Cone Slant Height",
+    "difficulty": "moderate",
+    "question_en": "A cone has a radius of 5 cm and a vertical height of 12 cm. Find its curved surface area in terms of π.",
+    "question_hi": "एक शंकु की त्रिज्या 5 सेमी और ऊँचाई 12 सेमी है। π के पदों में इसका वक्र पृष्ठीय क्षेत्रफल ज्ञात कीजिए।",
+    "options_en": [
+      "60π sq. cm",
+      "65π sq. cm",
+      "85π sq. cm",
+      "50π sq. cm"
+    ],
+    "options_hi": [
+      "60π वर्ग सेमी",
+      "65π वर्ग सेमी",
+      "85π वर्ग सेमी",
+      "50π वर्ग सेमी"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Slant height l = √(r² + h²) = √(5² + 12²) = 13 cm. CSA = πrl = π × 5 × 13 = 65π sq. cm.",
+    "explanation_hi": "तिर्यक ऊँचाई l = √(5² + 12²) = 13 सेमी। वक्र पृष्ठ = πrl = 65π वर्ग सेमी।",
+    "shortcut_en": "5-12-13 triplet -> l=13 -> 5×13π = 65π.",
+    "shortcut_hi": "5-12-13 त्रिक से l=13 -> 65π वर्ग सेमी।",
+    "formula_text": "CSA of Cone = πrl, where l = √(r² + h²)",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 2D & 3D",
+    "topic_name": "Equilateral Triangle Area",
+    "difficulty": "moderate",
+    "question_en": "If the perimeter of an equilateral triangle is 36 cm, find its area.",
+    "question_hi": "यदि एक समबाहु त्रिभुज का परिमाप 36 सेमी है, तो इसका क्षेत्रफल ज्ञात कीजिए।",
+    "options_en": [
+      "24√3 sq. cm",
+      "48√3 sq. cm",
+      "18√3 sq. cm",
+      "36√3 sq. cm"
+    ],
+    "options_hi": [
+      "24√3 वर्ग सेमी",
+      "48√3 वर्ग सेमी",
+      "18√3 वर्ग सेमी",
+      "36√3 वर्ग सेमी"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Side a = 36 / 3 = 12 cm. Area = (√3 / 4) × 12² = (√3 / 4) × 144 = 36√3 sq. cm.",
+    "explanation_hi": "भुजा a = 36 / 3 = 12 सेमी। क्षेत्रफल = (√3/4) × 12² = 36√3 वर्ग सेमी।",
+    "shortcut_en": "a = 12 -> (144/4)√3 = 36√3.",
+    "shortcut_hi": "भुजा 12 -> 36√3 वर्ग सेमी।",
+    "formula_text": "Area of Equilateral Triangle = (√3 / 4) × a²",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 2D & 3D",
+    "topic_name": "Melting & Recasting Sphere to Cylinder",
+    "difficulty": "hard",
+    "question_en": "A metallic sphere of radius 6 cm is melted and recast into small spherical balls of radius 2 cm each. How many such small balls are formed?",
+    "question_hi": "6 सेमी त्रिज्या वाले एक धातु के गोले को पिघलाकर 2 सेमी त्रिज्या वाली छोटी गोलाकार गेंदों में ढाला जाता है। ऐसी कितनी छोटी गेंदें बनेंगी?",
+    "options_en": [
+      "27",
+      "9",
+      "18",
+      "36"
+    ],
+    "options_hi": [
+      "27",
+      "9",
+      "18",
+      "36"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Number of balls = Volume of large sphere / Volume of small sphere = [(4/3)πR³] / [(4/3)πr³] = (6/2)³ = 3³ = 27.",
+    "explanation_hi": "गेंदों की संख्या = (R/r)³ = (6/2)³ = 3³ = 27।",
+    "shortcut_en": "(R / r)³ = (6 / 2)³ = 27.",
+    "shortcut_hi": "(6 / 2)³ = 27।",
+    "formula_text": "Count = (R / r)³",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 2D & 3D",
+    "topic_name": "Rectangular Path Around Field",
+    "difficulty": "hard",
+    "question_en": "A rectangular lawn measures 30 m by 20 m. A path 2 m wide runs outside all around the lawn. Find the area of the path.",
+    "question_hi": "एक आयताकार लॉन 30 मी × 20 मी का है। लॉन के बाहर चारों ओर 2 मीटर चौड़ा रास्ता बना है। रास्ते का क्षेत्रफल ज्ञात कीजिए।",
+    "options_en": [
+      "200 sq. m",
+      "216 sq. m",
+      "184 sq. m",
+      "240 sq. m"
+    ],
+    "options_hi": [
+      "200 वर्ग मी",
+      "216 वर्ग मी",
+      "184 वर्ग मी",
+      "240 वर्ग मी"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Outer dimensions = (30 + 4) × (20 + 4) = 34 × 24 = 816 sq. m. Lawn area = 30 × 20 = 600 sq. m. Path area = 816 - 600 = 216 sq. m.",
+    "explanation_hi": "बाहरी क्षेत्रफल = (30+4)(20+4) = 816 वर्ग मी। लॉन = 600 वर्ग मी। रास्ते का क्षेत्रफल = 816 - 600 = 216 वर्ग मी।",
+    "shortcut_en": "2w(l + b + 2w) = 4 × (30 + 20 + 4) = 4 × 54 = 216 sq. m.",
+    "shortcut_hi": "2w(l + b + 2w) = 4 × 54 = 216 वर्ग मी।",
+    "formula_text": "Outer Path Area = 2w(l + b + 2w)",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Algebra & Trigonometry",
+    "topic_name": "Algebraic Cube Identity",
+    "difficulty": "easy",
+    "question_en": "If x + 1/x = 4, then what is the value of x³ + 1/x³?",
+    "question_hi": "यदि x + 1/x = 4 है, तो x³ + 1/x³ का मान क्या होगा?",
+    "options_en": [
+      "64",
+      "48",
+      "52",
+      "76"
+    ],
+    "options_hi": [
+      "64",
+      "48",
+      "52",
+      "76"
+    ],
+    "correct_option": 2,
+    "explanation_en": "If x + 1/x = k, then x³ + 1/x³ = k³ - 3k = 4³ - 3(4) = 64 - 12 = 52.",
+    "explanation_hi": "यदि x + 1/x = k, तो x³ + 1/x³ = k³ - 3k = 64 - 12 = 52।",
+    "shortcut_en": "k³ - 3k = 64 - 12 = 52.",
+    "shortcut_hi": "4³ - 3×4 = 52।",
+    "formula_text": "If x + 1/x = k, then x³ + 1/x³ = k³ - 3k",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Algebra & Trigonometry",
+    "topic_name": "Trigonometric Complementary Angles",
+    "difficulty": "easy",
+    "question_en": "What is the value of (sin 35° / cos 55°) + (tan 28° / cot 62°)?",
+    "question_hi": "(sin 35° / cos 55°) + (tan 28° / cot 62°) का मान क्या है?",
+    "options_en": [
+      "1",
+      "0",
+      "√2",
+      "2"
+    ],
+    "options_hi": [
+      "1",
+      "0",
+      "√2",
+      "2"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Since 35°+55°=90°, sin 35° = cos 55° -> first term = 1. Similarly tan 28° = cot 62° -> second term = 1. Sum = 1 + 1 = 2.",
+    "explanation_hi": "sin 35° = cos 55° तथा tan 28° = cot 62° (पूरक कोण)। अतः 1 + 1 = 2।",
+    "shortcut_en": "Complementary ratios cancel cleanly: 1 + 1 = 2.",
+    "shortcut_hi": "पूरक कोण अनुपात = 1 + 1 = 2।",
+    "formula_text": "sin θ = cos(90° - θ), tan θ = cot(90° - θ)",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Algebra & Trigonometry",
+    "topic_name": "Zero-Sum Cube Identity",
+    "difficulty": "easy",
+    "question_en": "If a = 24, b = -15, and c = -9, find the value of a³ + b³ + c³.",
+    "question_hi": "यदि a = 24, b = -15 और c = -9 है, तो a³ + b³ + c³ का मान ज्ञात कीजिए।",
+    "options_en": [
+      "3240",
+      "9720",
+      "6480",
+      "8640"
+    ],
+    "options_hi": [
+      "3240",
+      "9720",
+      "6480",
+      "8640"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Here a + b + c = 24 - 15 - 9 = 0. Therefore a³ + b³ + c³ = 3abc = 3 × 24 × (-15) × (-9) = 9720.",
+    "explanation_hi": "यहाँ a + b + c = 24 - 15 - 9 = 0। अतः a³ + b³ + c³ = 3abc = 3 × 24 × 15 × 9 = 9720।",
+    "shortcut_en": "Since sum = 0 -> 3abc = 72 × 135 = 9720.",
+    "shortcut_hi": "योग = 0 -> 3abc = 9720।",
+    "formula_text": "If a + b + c = 0, then a³ + b³ + c³ = 3abc",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Algebra & Trigonometry",
+    "topic_name": "Sec-Tan Reciprocal Identity",
+    "difficulty": "moderate",
+    "question_en": "If sec θ + tan θ = 5, what is the value of sec θ - tan θ?",
+    "question_hi": "यदि sec θ + tan θ = 5 है, तो sec θ - tan θ का मान क्या होगा?",
+    "options_en": [
+      "1/5",
+      "5",
+      "4/5",
+      "2/5"
+    ],
+    "options_hi": [
+      "1/5",
+      "5",
+      "4/5",
+      "2/5"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Since sec²θ - tan²θ = 1, (sec θ + tan θ)(sec θ - tan θ) = 1. Hence sec θ - tan θ = 1/5.",
+    "explanation_hi": "चूँकि sec²θ - tan²θ = 1 होता है, अतः (sec θ - tan θ) = 1 / (sec θ + tan θ) = 1/5।",
+    "shortcut_en": "Reciprocal of 5 = 1/5.",
+    "shortcut_hi": "5 का व्युत्क्रम = 1/5।",
+    "formula_text": "sec²θ - tan²θ = 1 => (sec θ - tan θ) = 1 / (sec θ + tan θ)",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Algebra & Trigonometry",
+    "topic_name": "Quadratic Reciprocal Shift",
+    "difficulty": "moderate",
+    "question_en": "If x - 1/x = 6, find the value of x² + 1/x².",
+    "question_hi": "यदि x - 1/x = 6 है, तो x² + 1/x² का मान ज्ञात कीजिए।",
+    "options_en": [
+      "34",
+      "36",
+      "40",
+      "38"
+    ],
+    "options_hi": [
+      "34",
+      "36",
+      "40",
+      "38"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Squaring both sides: x² + 1/x² - 2 = 36 -> x² + 1/x² = 38.",
+    "explanation_hi": "दोनों पक्षों का वर्ग करने पर: x² + 1/x² - 2 = 36 -> x² + 1/x² = 38।",
+    "shortcut_en": "k² + 2 = 36 + 2 = 38.",
+    "shortcut_hi": "6² + 2 = 38।",
+    "formula_text": "If x - 1/x = k, then x² + 1/x² = k² + 2",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Algebra & Trigonometry",
+    "topic_name": "Heights & Distances",
+    "difficulty": "moderate",
+    "question_en": "The angle of elevation of the top of a tower from a point on the ground 30√3 m away from its foot is 30°. Find the height of the tower.",
+    "question_hi": "एक मीनार के पाद से 30√3 मीटर दूर भूमि पर स्थित एक बिंदु से मीनार के शीर्ष का उन्नयन कोण 30° है। मीनार की ऊँचाई ज्ञात कीजिए।",
+    "options_en": [
+      "30√3 m",
+      "60 m",
+      "30 m",
+      "15 m"
+    ],
+    "options_hi": [
+      "30√3 मीटर",
+      "60 मीटर",
+      "30 मीटर",
+      "15 मीटर"
+    ],
+    "correct_option": 2,
+    "explanation_en": "tan 30° = Height / Base = h / (30√3). Since tan 30° = 1/√3, h = (30√3) / √3 = 30 m.",
+    "explanation_hi": "tan 30° = h / (30√3) -> 1/√3 = h / (30√3) -> h = 30 मीटर।",
+    "shortcut_en": "For 30°, Height = Base / √3 = 30√3 / √3 = 30 m.",
+    "shortcut_hi": "30° कोण पर ऊँचाई = आधार / √3 = 30 मीटर।",
+    "formula_text": "tan θ = Height / Base",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Algebra & Trigonometry",
+    "topic_name": "Right Triangle Trig Ratios",
+    "difficulty": "moderate",
+    "question_en": "If sin A = 8/17 and A is an acute angle, find the value of sec A + tan A.",
+    "question_hi": "यदि sin A = 8/17 और A एक न्यून कोण है, तो sec A + tan A का मान ज्ञात कीजिए।",
+    "options_en": [
+      "5/3",
+      "3/5",
+      "17/15",
+      "4/3"
+    ],
+    "options_hi": [
+      "5/3",
+      "3/5",
+      "17/15",
+      "4/3"
+    ],
+    "correct_option": 0,
+    "explanation_en": "8-15-17 is a Pythagorean triplet, so Base = 15. sec A = 17/15, tan A = 8/15. Sum = 25/15 = 5/3.",
+    "explanation_hi": "8-15-17 त्रिक से आधार = 15। sec A = 17/15, tan A = 8/15। योग = 25/15 = 5/3।",
+    "shortcut_en": "(17 + 8) / 15 = 25 / 15 = 5/3.",
+    "shortcut_hi": "(17 + 8)/15 = 5/3।",
+    "formula_text": "sec A = Hypotenuse / Base, tan A = Perpendicular / Base",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Algebra & Trigonometry",
+    "topic_name": "Linear System Value Substitution",
+    "difficulty": "moderate",
+    "question_en": "If a + b = 10 and ab = 21, find the value of a² + b².",
+    "question_hi": "यदि a + b = 10 और ab = 21 है, तो a² + b² का मान ज्ञात कीजिए।",
+    "options_en": [
+      "100",
+      "58",
+      "79",
+      "42"
+    ],
+    "options_hi": [
+      "100",
+      "58",
+      "79",
+      "42"
+    ],
+    "correct_option": 1,
+    "explanation_en": "a² + b² = (a + b)² - 2ab = 10² - 2(21) = 100 - 42 = 58.",
+    "explanation_hi": "a² + b² = (a+b)² - 2ab = 100 - 42 = 58।",
+    "shortcut_en": "7² + 3² = 49 + 9 = 58 (since 7+3=10, 7×3=21).",
+    "shortcut_hi": "a=7, b=3 -> 49 + 9 = 58।",
+    "formula_text": "a² + b² = (a + b)² - 2ab",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Algebra & Trigonometry",
+    "topic_name": "Symmetric Zero Quadratic Minimum",
+    "difficulty": "hard",
+    "question_en": "If (x - 3)² + (y - 5)² + (z + 4)² = 0, then find the value of x + y - z.",
+    "question_hi": "यदि (x - 3)² + (y - 5)² + (z + 4)² = 0 है, तो x + y - z का मान ज्ञात कीजिए।",
+    "options_en": [
+      "4",
+      "12",
+      "8",
+      "0"
+    ],
+    "options_hi": [
+      "4",
+      "12",
+      "8",
+      "0"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Sum of squares is 0 only when each term is 0: x = 3, y = 5, z = -4. Hence x + y - z = 3 + 5 - (-4) = 12.",
+    "explanation_hi": "वर्गों का योग शून्य तभी होता है जब प्रत्येक पद शून्य हो: x=3, y=5, z=-4। अतः 3 + 5 - (-4) = 12।",
+    "shortcut_en": "3 + 5 + 4 = 12.",
+    "shortcut_hi": "3 + 5 + 4 = 12।",
+    "formula_text": "A² + B² + C² = 0 => A = 0, B = 0, C = 0",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Algebra & Trigonometry",
+    "topic_name": "Trigonometric Maximum/Identity",
+    "difficulty": "hard",
+    "question_en": "If sin θ + cos θ = √2 cos θ (θ acute), what is the value of cot θ?",
+    "question_hi": "यदि sin θ + cos θ = √2 cos θ (θ न्यून कोण) है, तो cot θ का मान क्या होगा?",
+    "options_en": [
+      "√2 - 1",
+      "√2",
+      "1",
+      "√2 + 1"
+    ],
+    "options_hi": [
+      "√2 - 1",
+      "√2",
+      "1",
+      "√2 + 1"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Divide by cos θ: tan θ + 1 = √2 -> tan θ = √2 - 1. Therefore cot θ = 1 / (√2 - 1) = √2 + 1.",
+    "explanation_hi": "cos θ से भाग देने पर: tan θ + 1 = √2 -> tan θ = √2 - 1। अतः cot θ = 1/(√2 - 1) = √2 + 1।",
+    "shortcut_en": "tan θ = √2 - 1 -> cot θ conjugate = √2 + 1.",
+    "shortcut_hi": "tan θ = √2 - 1 -> cot θ = √2 + 1।",
+    "formula_text": "cot θ = 1 / tan θ; 1/(√2 - 1) = √2 + 1",
+    "est_time_sec": 65,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  }
+]

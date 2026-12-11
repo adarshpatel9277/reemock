@@ -1,0 +1,1742 @@
+[
+  {
+    "section": "Computer Knowledge",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Computer Fundamentals & Networking",
+    "topic_name": "CPU & Volatile Primary Memory (RAM)",
+    "difficulty": "easy",
+    "question_en": "Which type of computer memory is volatile (loses its stored data immediately when power is turned off)?",
+    "question_hi": "निम्नलिखित में से कौन-सी कंप्यूटर मेमोरी अस्थायी (Volatile) होती है, जिसमें बिजली बंद होते ही डेटा नष्ट हो जाता है?",
+    "options_en": [
+      "RAM (Random Access Memory)",
+      "ROM (Read Only Memory)",
+      "Hard Disk Drive (HDD)",
+      "Solid State Drive (SSD)"
+    ],
+    "options_hi": [
+      "RAM (रैंडम एक्सेस मेमोरी)",
+      "ROM (रीड ओनली मेमोरी)",
+      "हार्ड डिस्क ड्राइव (HDD)",
+      "सॉलिड स्टेट ड्राइव (SSD)"
+    ],
+    "correct_option": 0,
+    "explanation_en": "RAM (DRAM/SRAM) & CPU Registers/Cache are volatile memory. ROM, SSD, HDD, and Flash drives are non-volatile.",
+    "explanation_hi": "RAM (तथा कैश मेमोरी) अस्थायी/Volatile मेमोरी हैं, जबकि ROM, HDD और SSD स्थायी (Non-volatile) हैं।",
+    "shortcut_en": "RAM & Cache = Volatile; ROM/HDD/SSD = Non-volatile.",
+    "shortcut_hi": "RAM = अस्थायी (Volatile)।",
+    "formula_text": "Speed: Register > Cache > RAM > SSD > HDD",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "Computer Knowledge",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Computer Fundamentals & Networking",
+    "topic_name": "HTTP & Web Port Protocols",
+    "difficulty": "easy",
+    "question_en": "What does the acronym \"HTTP\" stand for in web communications?",
+    "question_hi": "वेब संचार में संक्षिप्त शब्द \"HTTP\" का पूर्ण रूप क्या है?",
+    "options_en": [
+      "HyperText Transmission Process",
+      "High Transfer Text Protocol",
+      "Hyperlink Transport Terminal Protocol",
+      "HyperText Transfer Protocol"
+    ],
+    "options_hi": [
+      "HyperText Transmission Process",
+      "High Transfer Text Protocol",
+      "Hyperlink Transport Terminal Protocol",
+      "HyperText Transfer Protocol"
+    ],
+    "correct_option": 3,
+    "explanation_en": "HTTP stands for HyperText Transfer Protocol (HTTPS adds SSL/TLS encryption on top, port 443 vs port 80).",
+    "explanation_hi": "HTTP का पूर्ण रूप HyperText Transfer Protocol है।",
+    "shortcut_en": "HTTP = HyperText Transfer Protocol.",
+    "shortcut_hi": "HTTP = HyperText Transfer Protocol।",
+    "formula_text": "HTTP (Port 80) | HTTPS (Port 443) | SMTP (Email Send)",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "Computer Knowledge",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Computer Fundamentals & Networking",
+    "topic_name": "Binary Byte & Nibble Sizes",
+    "difficulty": "easy",
+    "question_en": "How many bits make 1 Byte, and how many bits make 1 Nibble?",
+    "question_hi": "1 बाइट (Byte) में कितने बिट होते हैं और 1 निबल (Nibble) में कितने बिट होते हैं?",
+    "options_en": [
+      "16 bits and 8 bits",
+      "8 bits and 4 bits",
+      "4 bits and 2 bits",
+      "8 bits and 2 bits"
+    ],
+    "options_hi": [
+      "16 बिट और 8 बिट",
+      "8 बिट और 4 बिट",
+      "4 बिट और 2 बिट",
+      "8 बिट और 2 बिट"
+    ],
+    "correct_option": 1,
+    "explanation_en": "1 Nibble = 4 bits; 1 Byte = 8 bits (= 2 Nibbles). 1 Kilobyte (KB) = 1024 Bytes.",
+    "explanation_hi": "1 निबल में 4 बिट तथा 1 बाइट में 8 बिट होते हैं। (1 KB = 1024 बाइट्स)।",
+    "shortcut_en": "Nibble = 4 bits; Byte = 8 bits.",
+    "shortcut_hi": "बाइट = 8 बिट, निबल = 4 बिट।",
+    "formula_text": "4 bits = 1 Nibble | 8 bits = 1 Byte | 1024 B = 1 KB",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "Computer Knowledge",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Computer Fundamentals & Networking",
+    "topic_name": "Keyboard Shortcuts (MS Office / Browser)",
+    "difficulty": "moderate",
+    "question_en": "In Microsoft Word and Windows applications, which keyboard shortcut is universally used to \"Undo\" the last action?",
+    "question_hi": "माइक्रोसॉफ्ट वर्ड और विंडोज में अंतिम क्रिया को \"Undo\" (पूर्ववत) करने के लिए किस कीबोर्ड शॉर्टकट का प्रयोग किया जाता है?",
+    "options_en": [
+      "Ctrl + Y",
+      "Ctrl + X",
+      "Ctrl + Z",
+      "Ctrl + R"
+    ],
+    "options_hi": [
+      "Ctrl + Y",
+      "Ctrl + X",
+      "Ctrl + Z",
+      "Ctrl + R"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Ctrl + Z = Undo; Ctrl + Y = Redo; Ctrl + X = Cut; Ctrl + C = Copy; Ctrl + V = Paste.",
+    "explanation_hi": "Ctrl + Z से Undo तथा Ctrl + Y से Redo किया जाता है।",
+    "shortcut_en": "Z=Undo, Y=Redo, X=Cut, C=Copy, V=Paste.",
+    "shortcut_hi": "Undo = Ctrl + Z।",
+    "formula_text": "Ctrl+Z (Undo) | Ctrl+Y (Redo) | Ctrl+H (Replace)",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "Computer Knowledge",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Computer Fundamentals & Networking",
+    "topic_name": "Computer Generations Switching Devices",
+    "difficulty": "moderate",
+    "question_en": "Which core electronic switching technology defined the SECOND Generation of computers (1956–1963)?",
+    "question_hi": "कंप्यूटर की द्वितीय पीढ़ी (1956–1963) में मुख्य इलेक्ट्रॉनिक स्विचिंग तकनीक के रूप में किसका प्रयोग किया गया था?",
+    "options_en": [
+      "Transistors",
+      "Vacuum Tubes",
+      "Integrated Circuits (ICs)",
+      "Microprocessors (VLSI)"
+    ],
+    "options_hi": [
+      "ट्रांजिस्टर (Transistors)",
+      "वैक्यूम ट्यूब",
+      "एकीकृत परिपथ (IC)",
+      "माइक्रोप्रोसेसर (VLSI)"
+    ],
+    "correct_option": 0,
+    "explanation_en": "1st Gen = Vacuum Tubes; 2nd Gen = Transistors; 3rd Gen = Integrated Circuits (ICs); 4th Gen = VLSI Microprocessors; 5th Gen = ULSI + AI.",
+    "explanation_hi": "पहली पीढ़ी में वैक्यूम ट्यूब, दूसरी में ट्रांजिस्टर, तीसरी में IC, चौथी में माइक्रोप्रोसेसर (VLSI) का उपयोग हुआ।",
+    "shortcut_en": "1:Vacuum -> 2:Transistor -> 3:IC -> 4:Microprocessor -> 5:AI/ULSI.",
+    "shortcut_hi": "द्वितीय पीढ़ी = ट्रांजिस्टर।",
+    "formula_text": "VT (1) -> Transistor (2) -> IC (3) -> VLSI (4) -> ULSI (5)",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "Computer Knowledge",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Computer Fundamentals & Networking",
+    "topic_name": "OSI 7 Layers Model",
+    "difficulty": "moderate",
+    "question_en": "In the 7-layer OSI Networking Model, which layer is responsible for logical addressing (IP addresses) and packet routing?",
+    "question_hi": "7-स्तरीय OSI नेटवर्किंग मॉडल में तार्किक एड्रेसिंग (IP एड्रेस) और डेटा पैकेट रूटिंग के लिए कौन-सी परत उत्तरदायी है?",
+    "options_en": [
+      "Data Link Layer (Layer 2)",
+      "Transport Layer (Layer 4)",
+      "Physical Layer (Layer 1)",
+      "Network Layer (Layer 3)"
+    ],
+    "options_hi": [
+      "डेटा लिंक लेयर (लेयर 2)",
+      "ट्रांसपोर्ट लेयर (लेयर 4)",
+      "फिजिकल लेयर (लेयर 1)",
+      "नेटवर्क लेयर (लेयर 3)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "OSI Layer 1 Physical (bits); Layer 2 Data Link (MAC address/Switch); Layer 3 Network (IP address/Router); Layer 4 Transport (TCP/UDP ports).",
+    "explanation_hi": "नेटवर्क लेयर (Layer 3) IP एड्रेस और राउटर द्वारा पैकेट रूटिंग संभालती है; डेटा लिंक लेयर MAC एड्रेस संभालती है।",
+    "shortcut_en": "Layer 2 = MAC (Switch); Layer 3 = IP (Router).",
+    "shortcut_hi": "IP एड्रेस व राउटिंग = नेटवर्क लेयर (3)।",
+    "formula_text": "P-D-N-T-S-P-A (Layers 1..7)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "Computer Knowledge",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Computer Fundamentals & Networking",
+    "topic_name": "IPv4 Address Size in Bits",
+    "difficulty": "moderate",
+    "question_en": "How many bits long is a standard IPv4 address (for example, 192.168.1.1)?",
+    "question_hi": "एक मानक IPv4 एड्रेस (जैसे 192.168.1.1) कितने बिट लंबा होता है?",
+    "options_en": [
+      "32 bits",
+      "48 bits",
+      "64 bits",
+      "128 bits"
+    ],
+    "options_hi": [
+      "32 बिट",
+      "48 बिट",
+      "64 बिट",
+      "128 बिट"
+    ],
+    "correct_option": 0,
+    "explanation_en": "IPv4 has 4 octets × 8 bits = 32 bits. MAC address = 48 bits. IPv6 = 128 bits.",
+    "explanation_hi": "IPv4 32-बिट का होता है (4 ऑक्टेट), MAC एड्रेस 48-बिट का और IPv6 128-बिट का होता है।",
+    "shortcut_en": "IPv4 = 32 bit | MAC = 48 bit | IPv6 = 128 bit.",
+    "shortcut_hi": "IPv4 = 32 बिट | IPv6 = 128 बिट।",
+    "formula_text": "IPv4 = 32 bits | MAC = 48 bits | IPv6 = 128 bits",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "Computer Knowledge",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Computer Fundamentals & Networking",
+    "topic_name": "Email Protocols (SMTP vs POP3/IMAP)",
+    "difficulty": "moderate",
+    "question_en": "Which standard protocol is used to SEND outgoing emails from a mail client to a mail server?",
+    "question_hi": "ईमेल क्लाइंट से मेल सर्वर पर ईमेल भेजने (Send) के लिए किस मानक प्रोटोकॉल का उपयोग किया जाता है?",
+    "options_en": [
+      "POP3",
+      "SMTP",
+      "IMAP",
+      "FTP"
+    ],
+    "options_hi": [
+      "POP3",
+      "SMTP",
+      "IMAP",
+      "FTP"
+    ],
+    "correct_option": 1,
+    "explanation_en": "SMTP (Simple Mail Transfer Protocol) pushes/sends emails, whereas POP3 and IMAP retrieve/receive emails from servers. FTP transfers files.",
+    "explanation_hi": "SMTP का प्रयोग ईमेल भेजने के लिए होता है, जबकि POP3 और IMAP ईमेल प्राप्त करने के लिए उपयोग होते हैं।",
+    "shortcut_en": "SMTP = Send Mail (\"S\" for Send); POP3/IMAP = Receive.",
+    "shortcut_hi": "SMTP = ईमेल भेजना।",
+    "formula_text": "Send: SMTP | Receive: IMAP / POP3 | Files: FTP",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "Computer Knowledge",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Computer Fundamentals & Networking",
+    "topic_name": "Phishing & Ransomware Cyber Security",
+    "difficulty": "hard",
+    "question_en": "What type of cyberattack uses deceptive look-alike emails or fake websites posing as trustworthy banks/institutions to steal passwords or OTPs?",
+    "question_hi": "वह कौन-सा साइबर हमला है जिसमें विश्वसनीय बैंकों या संस्थाओं के नाम पर नकली ईमेल या फर्जी वेबसाइट के माध्यम से पासवर्ड और OTP चुराए जाते हैं?",
+    "options_en": [
+      "Ransomware",
+      "DDoS Attack",
+      "Phishing",
+      "SQL Injection"
+    ],
+    "options_hi": [
+      "रैंसमवेयर",
+      "DDoS हमला",
+      "फिशिंग (Phishing)",
+      "SQL इंजेक्शन"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Phishing uses spoofed lures/links to harvest credentials. Ransomware encrypts files and demands payment; DDoS floods servers with traffic.",
+    "explanation_hi": "फिशिंग में नकली ईमेल/लिंक द्वारा लॉगिन व गोपनीय जानकारी चुराई जाती है। (रैंसमवेयर फाइलें एन्क्रिप्ट करके फिरौती मांगता है)।",
+    "shortcut_en": "Fake email bait for passwords = Phishing.",
+    "shortcut_hi": "फर्जी लिंक/ईमेल से पासवर्ड चुराना = फिशिंग।",
+    "formula_text": "Phishing(Steal creds) | Ransomware(Encrypt + Extort) | DDoS(Flood)",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "Computer Knowledge",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Computer Fundamentals & Networking",
+    "topic_name": "Binary to Decimal Conversion",
+    "difficulty": "hard",
+    "question_en": "What is the decimal equivalent of the binary number (10110)₂?",
+    "question_hi": "द्विआधारी संख्या (Binary) (10110)₂ का दशमलव (Decimal) मान क्या होगा?",
+    "options_en": [
+      "20",
+      "24",
+      "26",
+      "22"
+    ],
+    "options_hi": [
+      "20",
+      "24",
+      "26",
+      "22"
+    ],
+    "correct_option": 3,
+    "explanation_en": "(10110)₂ = 1×2⁴ + 0×2³ + 1×2² + 1×2¹ + 0×2⁰ = 16 + 0 + 4 + 2 + 0 = 22.",
+    "explanation_hi": "1×16 + 0×8 + 1×4 + 1×2 + 0×1 = 16 + 4 + 2 = 22।",
+    "shortcut_en": "Weights 16-8-4-2-1 under 1-0-1-1-0 -> 16 + 4 + 2 = 22.",
+    "shortcut_hi": "16 + 4 + 2 = 22।",
+    "formula_text": "Σ(bit_i × 2^i)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "General Awareness",
+    "subject_name": "General Awareness",
+    "chapter_name": "Books, Authors, Awards & Days",
+    "topic_name": "Indian Nobel Laureates",
+    "difficulty": "easy",
+    "question_en": "For which poetic collection did Rabindranath Tagore become the first Asian to win the Nobel Prize in Literature in 1913?",
+    "question_hi": "1913 में किस काव्य संग्रह के लिए रवींद्रनाथ टैगोर साहित्य का नोबेल पुरस्कार पाने वाले पहले एशियाई बने थे?",
+    "options_en": [
+      "Gora",
+      "Gitanjali",
+      "Ghare Baire",
+      "Kabuliwala"
+    ],
+    "options_hi": [
+      "गोरा",
+      "गीतांजलि",
+      "घरे बाइरे",
+      "काबुलीवाला"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Rabindranath Tagore won the 1913 Nobel Prize in Literature for the English translation of \"Gitanjali\" (Song Offerings).",
+    "explanation_hi": "रवींद्रनाथ टैगोर को 1913 में \"गीतांजलि\" के लिए साहित्य का नोबेल पुरस्कार प्राप्त हुआ था।",
+    "shortcut_en": "1913 Literature Nobel -> Gitanjali.",
+    "shortcut_hi": "1913 नोबेल = गीतांजलि।",
+    "formula_text": "Tagore 1913(Lit), C.V. Raman 1930(Phys), Amartya Sen 1998(Econ)",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "General Awareness",
+    "subject_name": "General Awareness",
+    "chapter_name": "Books, Authors, Awards & Days",
+    "topic_name": "National Youth & Voters Days",
+    "difficulty": "easy",
+    "question_en": "National Voters’ Day is celebrated every year across India on which date (marking the founding of the Election Commission in 1950)?",
+    "question_hi": "भारत में प्रतिवर्ष \"राष्ट्रीय मतदाता दिवस\" किस तिथि को मनाया जाता है (1950 में चुनाव आयोग की स्थापना के उपलक्ष्य में)?",
+    "options_en": [
+      "January 25",
+      "January 12",
+      "January 26",
+      "January 15"
+    ],
+    "options_hi": [
+      "25 जनवरी",
+      "12 जनवरी",
+      "26 जनवरी",
+      "15 जनवरी"
+    ],
+    "correct_option": 0,
+    "explanation_en": "ECI was founded on January 25, 1950, so January 25 is National Voters’ Day (also National Tourism Day). Jan 12 = National Youth Day (Vivekananda); Jan 15 = Army Day.",
+    "explanation_hi": "25 जनवरी 1950 को निर्वाचन आयोग की स्थापना हुई, अतः 25 जनवरी को राष्ट्रीय मतदाता दिवस मनाया जाता है। (12 जनवरी = युवा दिवस)।",
+    "shortcut_en": "Jan 25 = Voters Day (1 day before Republic Day).",
+    "shortcut_hi": "25 जनवरी = राष्ट्रीय मतदाता दिवस।",
+    "formula_text": "Jan 12(Youth), Jan 15(Army), Jan 25(Voters), Feb 28(Science)",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "General Awareness",
+    "subject_name": "General Awareness",
+    "chapter_name": "Books, Authors, Awards & Days",
+    "topic_name": "Wings of Fire & Famous Books",
+    "difficulty": "easy",
+    "question_en": "\"Wings of Fire\" is the famous autobiography co-authored by Dr. A. P. J. Abdul Kalam and whom?",
+    "question_hi": "प्रसिद्ध आत्मकथा \"विंग्स ऑफ फायर\" (Wings of Fire) डॉ. ए. पी. जे. अब्दुल कलाम ने किसके साथ सह-लेखन में लिखी थी?",
+    "options_en": [
+      "Vikram Seth",
+      "Shashi Tharoor",
+      "Arun Tiwari",
+      "Raghuram Rajan"
+    ],
+    "options_hi": [
+      "विक्रम सेठ",
+      "शशि थरूर",
+      "अरुण तिवारी",
+      "रघुराम राजन"
+    ],
+    "correct_option": 2,
+    "explanation_en": "\"Wings of Fire\" (1999) was written by Dr. A. P. J. Abdul Kalam with Arun Tiwari.",
+    "explanation_hi": "डॉ. ए. पी. जे. अब्दुल कलाम की आत्मकथा \"विंग्स ऑफ फायर\" के सह-लेखक अरुण तिवारी थे।",
+    "shortcut_en": "Wings of Fire -> A. P. J. Abdul Kalam + Arun Tiwari.",
+    "shortcut_hi": "विंग्स ऑफ फायर = कलाम + अरुण तिवारी।",
+    "formula_text": "Kalam Books: Wings of Fire, Ignited Minds, India 2020",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "General Awareness",
+    "subject_name": "General Awareness",
+    "chapter_name": "Books, Authors, Awards & Days",
+    "topic_name": "Jnanpith & Saraswati Literary Awards",
+    "difficulty": "moderate",
+    "question_en": "Who was the very first recipient of the Jnanpith Award (1965), India’s highest literary honour?",
+    "question_hi": "भारत के सर्वोच्च साहित्यिक सम्मान \"ज्ञानपीठ पुरस्कार\" (1965) के सर्वप्रथम विजेता कौन थे?",
+    "options_en": [
+      "Sumitranandan Pant",
+      "Ashapoorna Devi",
+      "Kuvempu",
+      "G. Sankara Kurup"
+    ],
+    "options_hi": [
+      "सुमित्रानंदन पंत",
+      "आशापूर्णा देवी",
+      "कुवेम्पु",
+      "जी. शंकर कुरुप"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Malayalam poet G. Sankara Kurup won the 1st Jnanpith Award (1965) for \"Odakkuzhal\". Sumitranandan Pant (1968, Chidambara) was the first Hindi recipient; Ashapoorna Devi (1976) was the first woman recipient.",
+    "explanation_hi": "मलयालम कवि जी. शंकर कुरुप 1965 में प्रथम ज्ञानपीठ विजेता बने। (प्रथम हिंदी = सुमित्रानंदन पंत; प्रथम महिला = आशापूर्णा देवी)।",
+    "shortcut_en": "1st Jnanpith = G. Sankara Kurup; 1st Hindi = Pant; 1st Woman = Ashapoorna Devi.",
+    "shortcut_hi": "प्रथम ज्ञानपीठ = जी. शंकर कुरुप (1965)।",
+    "formula_text": "Jnanpith Firsts: Kurup(Overall) | Pant(Hindi) | Ashapoorna Devi(Woman)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "General Awareness",
+    "subject_name": "General Awareness",
+    "chapter_name": "Books, Authors, Awards & Days",
+    "topic_name": "Classical Sanskrit Literature (Kalidasa / Kautilya)",
+    "difficulty": "moderate",
+    "question_en": "Who authored \"Mudrarakshasa\", a famous Sanskrit political drama depicting Chandragupta Maurya’s rise to power with Chanakya’s diplomacy?",
+    "question_hi": "चाणक्य की कूटनीति और चंद्रगुप्त मौर्य के राज्यारोहण का वर्णन करने वाला प्रसिद्ध संस्कृत नाटक \"मुद्राराक्षस\" किसने लिखा था?",
+    "options_en": [
+      "Kalidasa",
+      "Vishakhadatta",
+      "Banabhatta",
+      "Shudraka"
+    ],
+    "options_hi": [
+      "कालिदास",
+      "विशाखदत्त",
+      "बाणभट्ट",
+      "शूद्रक"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Vishakhadatta wrote Mudrarakshasa; Shudraka wrote Mrichchhakatika; Banabhatta wrote Harshacharita & Kadambari; Kalidasa wrote Abhijnanashakuntalam.",
+    "explanation_hi": "विशाखदत्त ने \"मुद्राराक्षस\" की रचना की थी। (शूद्रक = मृच्छकटिकम्; बाणभट्ट = हर्षचरित)।",
+    "shortcut_en": "Mudrarakshasa = Vishakhadatta.",
+    "shortcut_hi": "मुद्राराक्षस = विशाखदत्त।",
+    "formula_text": "Vishakhadatta(Mudrarakshasa), Shudraka(Mrichchhakatika), Banabhatta(Harshacharita)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "General Awareness",
+    "subject_name": "General Awareness",
+    "chapter_name": "Books, Authors, Awards & Days",
+    "topic_name": "Important Science & Environment Days",
+    "difficulty": "moderate",
+    "question_en": "National Science Day in India is celebrated annually on February 28 to commemorate what scientific milestone?",
+    "question_hi": "भारत में प्रतिवर्ष 28 फरवरी को \"राष्ट्रीय विज्ञान दिवस\" किस वैज्ञानिक उपलब्धि की स्मृति में मनाया जाता है?",
+    "options_en": [
+      "Discovery of the Raman Effect by C. V. Raman",
+      "Launch of Aryabhata satellite",
+      "Birth anniversary of Homi J. Bhabha",
+      "First Pokhran nuclear test"
+    ],
+    "options_hi": [
+      "सी. वी. रमन द्वारा रमन प्रभाव (Raman Effect) की खोज",
+      "आर्यभट्ट उपग्रह का प्रक्षेपण",
+      "होमी जे. भाभा की जयंती",
+      "प्रथम पोखरण परमाणु परीक्षण"
+    ],
+    "correct_option": 0,
+    "explanation_en": "On February 28, 1928, Sir C. V. Raman announced the discovery of the Raman Effect (inelastic scattering of light), winning the 1930 Nobel Prize.",
+    "explanation_hi": "28 फरवरी 1928 को सर सी. वी. रमन ने \"रमन प्रभाव\" की खोज की घोषणा की थी (1930 नोबेल विजेता)।",
+    "shortcut_en": "Feb 28 = Raman Effect Discovery.",
+    "shortcut_hi": "28 फरवरी = रमन प्रभाव खोज।",
+    "formula_text": "Feb 28 = National Science Day (Raman Effect 1928)",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "General Awareness",
+    "subject_name": "General Awareness",
+    "chapter_name": "Books, Authors, Awards & Days",
+    "topic_name": "Poverty & Un-British Rule / Famous Classics",
+    "difficulty": "moderate",
+    "question_en": "Who wrote the landmark book \"Poverty and Un-British Rule in India\" propounding the \"Drain of Wealth\" theory?",
+    "question_hi": "\"धन के निष्कासन सिद्धांत\" (Drain of Wealth) को प्रतिपादित करने वाली पुस्तक \"पॉवर्टी एंड अन-ब्रिटिश रूल इन इंडिया\" किसने लिखी थी?",
+    "options_en": [
+      "R. C. Dutt",
+      "Gopal Krishna Gokhale",
+      "M. G. Ranade",
+      "Dadabhai Naoroji"
+    ],
+    "options_hi": [
+      "आर. सी. दत्त",
+      "गोपाल कृष्ण गोखले",
+      "एम. जी. रानाडे",
+      "दादाभाई नौरोजी"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Dadabhai Naoroji (\"Grand Old Man of India\") authored \"Poverty and Un-British Rule in India\" (1901) quantifying British economic drain.",
+    "explanation_hi": "भारत के वयोवृद्ध पुरुष दादाभाई नौरोजी ने यह प्रसिद्ध पुस्तक लिखकर ब्रिटिश आर्थिक शोषण का सिद्धांत प्रस्तुत किया।",
+    "shortcut_en": "Drain of Wealth = Dadabhai Naoroji.",
+    "shortcut_hi": "धन का बहिर्गमन सिद्धांत = दादाभाई नौरोजी।",
+    "formula_text": "Naoroji -> Drain Theory | R.C. Dutt -> Economic History of India",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "General Awareness",
+    "subject_name": "General Awareness",
+    "chapter_name": "Books, Authors, Awards & Days",
+    "topic_name": "Dadasaheb Phalke & Gallantry Awards",
+    "difficulty": "moderate",
+    "question_en": "Which is India’s HIGHEST peacetime gallantry award (parallel to the wartime Param Vir Chakra)?",
+    "question_hi": "भारत का सर्वोच्च शांतिकालीन वीरता पुरस्कार कौन-सा है (युद्धकालीन परमवीर चक्र के समकक्ष)?",
+    "options_en": [
+      "Vir Chakra",
+      "Ashoka Chakra",
+      "Kirti Chakra",
+      "Shaurya Chakra"
+    ],
+    "options_hi": [
+      "वीर चक्र",
+      "अशोक चक्र",
+      "कीर्ति चक्र",
+      "शौर्य चक्र"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Wartime gallantry order: Param Vir Chakra > Maha Vir Chakra > Vir Chakra. Peacetime order: Ashoka Chakra > Kirti Chakra > Shaurya Chakra.",
+    "explanation_hi": "शांतिकालीन सर्वोच्च वीरता सम्मान \"अशोक चक्र\" है (क्रम: अशोक चक्र > कीर्ति चक्र > शौर्य चक्र)।",
+    "shortcut_en": "Wartime=PVC/MVC/VC | Peacetime=Ashoka/Kirti/Shaurya.",
+    "shortcut_hi": "शांतिकालीन सर्वोच्च = अशोक चक्र।",
+    "formula_text": "Peace: Ashoka > Kirti > Shaurya | War: Param Vir > Maha Vir > Vir",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "General Awareness",
+    "subject_name": "General Awareness",
+    "chapter_name": "Books, Authors, Awards & Days",
+    "topic_name": "International Booker Prize Indian Winner",
+    "difficulty": "hard",
+    "question_en": "Which Hindi novel by Geetanjali Shree (translated by Daisy Rockwell) became the first Indian-language book to win the International Booker Prize in 2022?",
+    "question_hi": "गीतांजलि श्री के किस हिंदी उपन्यास (डेजी रॉकवेल द्वारा अनूदित) ने 2022 में अंतर्राष्ट्रीय बुकर पुरस्कार जीतने वाली पहली भारतीय भाषा की पुस्तक बनकर इतिहास रचा?",
+    "options_en": [
+      "Godan",
+      "Raag Darbari",
+      "Tomb of Sand (Ret Samadhi)",
+      "Maila Anchal"
+    ],
+    "options_hi": [
+      "गोदान",
+      "राग दरबारी",
+      "रेत समाधि (Tomb of Sand)",
+      "मैला आँचल"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Geetanjali Shree’s Hindi novel \"Ret Samadhi\" (English: \"Tomb of Sand\") won the 2022 International Booker Prize.",
+    "explanation_hi": "गीतांजलि श्री का उपन्यास \"रेत समाधि\" (Tomb of Sand) 2022 में अंतर्राष्ट्रीय बुकर पुरस्कार विजेता बना।",
+    "shortcut_en": "Geetanjali Shree = Ret Samadhi / Tomb of Sand (2022).",
+    "shortcut_hi": "गीतांजलि श्री = रेत समाधि।",
+    "formula_text": "2022 Int’l Booker: Geetanjali Shree + Daisy Rockwell",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "General Awareness",
+    "subject_name": "General Awareness",
+    "chapter_name": "Books, Authors, Awards & Days",
+    "topic_name": "Ramon Magsaysay Award Origins",
+    "difficulty": "hard",
+    "question_en": "Which award is widely regarded as \"Asia’s Nobel Prize\" and named after a former President of the Philippines? (Vinoba Bhave was its first Indian winner in 1958).",
+    "question_hi": "किस पुरस्कार को \"एशिया का नोबेल पुरस्कार\" कहा जाता है और जो फिलीपींस के पूर्व राष्ट्रपति के नाम पर दिया जाता है? (आचार्य विनोबा भावे 1958 में इसके पहले भारतीय विजेता थे)।",
+    "options_en": [
+      "Ramon Magsaysay Award",
+      "Pulitzer Prize",
+      "Abel Prize",
+      "Right Livelihood Award"
+    ],
+    "options_hi": [
+      "रेमन मैग्सेसे पुरस्कार",
+      "पुलित्जर पुरस्कार",
+      "एबेल पुरस्कार",
+      "राइट लाइवलीहुड पुरस्कार"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Established in 1957 in Manila, Philippines, the Ramon Magsaysay Award honours outstanding leadership in Asia; Acharya Vinoba Bhave won in 1958.",
+    "explanation_hi": "1957 में स्थापित रेमन मैग्सेसे पुरस्कार को एशिया का नोबेल कहा जाता है; आचार्य विनोबा भावे पहले भारतीय प्राप्तकर्ता थे।",
+    "shortcut_en": "Asia’s Nobel + Philippines + Vinoba Bhave = Ramon Magsaysay.",
+    "shortcut_hi": "एशिया का नोबेल = रेमन मैग्सेसे पुरस्कार।",
+    "formula_text": "Magsaysay (1957 Manila) -> 1st Indian: Vinoba Bhave (1958)",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "General Awareness",
+    "subject_name": "General Awareness",
+    "chapter_name": "Sports, International Orgs & Headquarters",
+    "topic_name": "UN Agencies Headquarters (WHO/UNESCO/UNICEF)",
+    "difficulty": "easy",
+    "question_en": "Where is the headquarters of the World Health Organization (WHO) located?",
+    "question_hi": "विश्व स्वास्थ्य संगठन (WHO) का मुख्यालय कहाँ स्थित है?",
+    "options_en": [
+      "Paris, France",
+      "New York, USA",
+      "Geneva, Switzerland",
+      "Vienna, Austria"
+    ],
+    "options_hi": [
+      "पेरिस, फ्रांस",
+      "न्यूयॉर्क, यूएसए",
+      "जिनेवा, स्विट्जरलैंड",
+      "वियना, ऑस्ट्रिया"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Geneva hosts WHO, WTO, ILO, WIPO, and WMO. (UNESCO = Paris; UNICEF/UN = New York; IAEA/OPEC = Vienna).",
+    "explanation_hi": "WHO, WTO और ILO का मुख्यालय जिनेवा में है। (UNESCO = पेरिस; UNICEF = न्यूयॉर्क; IAEA/OPEC = वियना)।",
+    "shortcut_en": "Geneva = WHO, WTO, ILO, WIPO (Work/Wealth/Weather/Trade/Health).",
+    "shortcut_hi": "WHO = जिनेवा।",
+    "formula_text": "Geneva(WHO/WTO/ILO) | Paris(UNESCO) | NY(UN/UNICEF) | Vienna(OPEC/IAEA)",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "General Awareness",
+    "subject_name": "General Awareness",
+    "chapter_name": "Sports, International Orgs & Headquarters",
+    "topic_name": "Cricket / Football / Hockey Trophies",
+    "difficulty": "easy",
+    "question_en": "\"Ranji Trophy\", \"Irani Cup\", and \"Duleep Trophy\" are prestigious domestic tournaments associated with which sport in India?",
+    "question_hi": "\"रणजी ट्रॉफी\", \"ईरानी कप\" और \"दिलीप ट्रॉफी\" भारत में किस खेल की प्रतिष्ठित घरेलू प्रतियोगिताएँ हैं?",
+    "options_en": [
+      "Field Hockey",
+      "Football",
+      "Cricket",
+      "Badminton"
+    ],
+    "options_hi": [
+      "हॉकी",
+      "फुटबॉल",
+      "क्रिकेट",
+      "बैडमिंटन"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Ranji, Duleep, Irani, Vijay Hazare, and Deodhar trophies belong to Indian domestic Cricket. (Santosh Trophy & Durand Cup = Football; Sultan Azlan Shah = Hockey).",
+    "explanation_hi": "रणजी, ईरानी व दिलीप ट्रॉफी क्रिकेट से जुड़ी हैं। (संतोष ट्रॉफी व डूरंड कप = फुटबॉल)।",
+    "shortcut_en": "Ranji / Duleep / Irani / Vijay Hazare = Cricket.",
+    "shortcut_hi": "रणजी/ईरानी/दिलीप = क्रिकेट।",
+    "formula_text": "Cricket(Ranji,Duleep) | Football(Santosh,Durand) | Badminton(Thomas,Uber)",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "General Awareness",
+    "subject_name": "General Awareness",
+    "chapter_name": "Sports, International Orgs & Headquarters",
+    "topic_name": "BIMSTEC / SAARC / BRICS Headquarters",
+    "difficulty": "easy",
+    "question_en": "Where is the permanent Secretariat of SAARC (South Asian Association for Regional Cooperation) located?",
+    "question_hi": "दक्षिण एशियाई क्षेत्रीय सहयोग संगठन (SAARC) का स्थायी सचिवालय कहाँ स्थित है?",
+    "options_en": [
+      "Kathmandu, Nepal",
+      "Dhaka, Bangladesh",
+      "New Delhi, India",
+      "Colombo, Sri Lanka"
+    ],
+    "options_hi": [
+      "काठमांडू, नेपाल",
+      "ढाका, बांग्लादेश",
+      "नई दिल्ली, भारत",
+      "कोलंबो, श्रीलंका"
+    ],
+    "correct_option": 0,
+    "explanation_en": "SAARC was founded in Dhaka (1985), with its Secretariat in Kathmandu (Nepal). BIMSTEC Secretariat is in Dhaka (Bangladesh); ASEAN in Jakarta.",
+    "explanation_hi": "SAARC की स्थापना ढाका (1985) में हुई थी तथा इसका मुख्यालय काठमांडू (नेपाल) में है। (BIMSTEC = ढाका)।",
+    "shortcut_en": "SAARC = Kathmandu; BIMSTEC = Dhaka; ASEAN = Jakarta.",
+    "shortcut_hi": "SAARC सचिवालय = काठमांडू।",
+    "formula_text": "SAARC(Kathmandu, 8 members) | BIMSTEC(Dhaka, 7 members)",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "General Awareness",
+    "subject_name": "General Awareness",
+    "chapter_name": "Sports, International Orgs & Headquarters",
+    "topic_name": "Thomas Cup & Uber Cup (Badminton)",
+    "difficulty": "moderate",
+    "question_en": "The Thomas Cup (Men) and Uber Cup (Women) are premier international team championships for which sport?",
+    "question_hi": "थॉमस कप (पुरुष) और उबेर कप (महिला) किस खेल की प्रमुख अंतर्राष्ट्रीय टीम चैंपियनशिप हैं?",
+    "options_en": [
+      "Table Tennis",
+      "Badminton",
+      "Lawn Tennis",
+      "Squash"
+    ],
+    "options_hi": [
+      "टेबल टेनिस",
+      "बैडमिंटन",
+      "लॉन टेनिस",
+      "स्क्वैश"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Thomas Cup (Men) & Uber Cup (Women) are Badminton world team events (India won its historic maiden Thomas Cup in 2022!). Davis Cup & Billie Jean King Cup are Tennis.",
+    "explanation_hi": "थॉमस कप और उबेर कप बैडमिंटन से संबंधित हैं (भारत ने 2022 में पहली बार थॉमस कप जीता)। (डेविस कप = टेनिस)।",
+    "shortcut_en": "Thomas + Uber = Badminton; Davis = Tennis.",
+    "shortcut_hi": "थॉमस व उबेर कप = बैडमिंटन।",
+    "formula_text": "Badminton: Thomas(M), Uber(W), Sudirman(Mixed)",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "General Awareness",
+    "subject_name": "General Awareness",
+    "chapter_name": "Sports, International Orgs & Headquarters",
+    "topic_name": "Asian Development Bank (ADB) & AIIB HQ",
+    "difficulty": "moderate",
+    "question_en": "Where is the headquarters of the Asian Development Bank (ADB) situated?",
+    "question_hi": "एशियाई विकास बैंक (ADB) का मुख्यालय कहाँ स्थित है?",
+    "options_en": [
+      "Shanghai, China",
+      "Tokyo, Japan",
+      "Singapore",
+      "Manila, Philippines"
+    ],
+    "options_hi": [
+      "शंघाई, चीन",
+      "टोक्यो, जापान",
+      "सिंगापुर",
+      "मनीला, फिलीपींस"
+    ],
+    "correct_option": 3,
+    "explanation_en": "ADB (founded 1966) = Mandaluyong, Metro Manila (Philippines). New Development Bank (BRICS Bank) = Shanghai; AIIB = Beijing.",
+    "explanation_hi": "ADB (स्थापना 1966) का मुख्यालय मनीला (फिलीपींस) में है। (ब्रिक्स NDB बैंक = शंघाई; AIIB = बीजिंग)।",
+    "shortcut_en": "ADB = Manila; NDB(BRICS) = Shanghai; AIIB = Beijing.",
+    "shortcut_hi": "ADB = मनीला।",
+    "formula_text": "ADB(Manila) | NDB(Shanghai) | AIIB(Beijing)",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "General Awareness",
+    "subject_name": "General Awareness",
+    "chapter_name": "Sports, International Orgs & Headquarters",
+    "topic_name": "Major Dhyan Chand & National Sports Day",
+    "difficulty": "moderate",
+    "question_en": "India celebrates National Sports Day every year on August 29 to mark the birth anniversary of which legendary athlete?",
+    "question_hi": "भारत में प्रतिवर्ष 29 अगस्त को \"राष्ट्रीय खेल दिवस\" किस महान खिलाड़ी की जयंती के उपलक्ष्य में मनाया जाता है?",
+    "options_en": [
+      "Milkha Singh",
+      "K. D. Jadhav",
+      "Major Dhyan Chand",
+      "Balbir Singh Sr."
+    ],
+    "options_hi": [
+      "मिल्खा सिंह",
+      "के. डी. जाधव",
+      "मेजर ध्यानचंद",
+      "बलबीर सिंह सीनियर"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Hockey wizard Major Dhyan Chand (born August 29, 1905 in Prayagraj) won 3 Olympic golds (1928, 1932, 1936). India’s highest sporting honour is now the Major Dhyan Chand Khel Ratna Award.",
+    "explanation_hi": "हॉकी के जादूगर मेजर ध्यानचंद की जयंती (29 अगस्त) को राष्ट्रीय खेल दिवस के रूप में मनाया जाता है।",
+    "shortcut_en": "Aug 29 = Major Dhyan Chand.",
+    "shortcut_hi": "29 अगस्त = मेजर ध्यानचंद।",
+    "formula_text": "Aug 29 -> National Sports Day (Dhyan Chand, 1905)",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "General Awareness",
+    "subject_name": "General Awareness",
+    "chapter_name": "Sports, International Orgs & Headquarters",
+    "topic_name": "Grand Slam Court Surfaces",
+    "difficulty": "moderate",
+    "question_en": "Which among the four Tennis Grand Slam tournaments is played on Clay Courts?",
+    "question_hi": "चारों टेनिस ग्रैंड स्लैम टूर्नामेंटों में से कौन-सा \"क्ले कोर्ट\" (मिट्टी के कोर्ट) पर खेला जाता है?",
+    "options_en": [
+      "Wimbledon",
+      "French Open (Roland-Garros)",
+      "Australian Open",
+      "US Open"
+    ],
+    "options_hi": [
+      "विंबलडन",
+      "फ्रेंच ओपन (रोलां गैरो)",
+      "ऑस्ट्रेलियन ओपन",
+      "यूएस ओपन"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Grand Slams: Australian Open & US Open = Hard Court; French Open = Red Clay; Wimbledon = Grass.",
+    "explanation_hi": "फ्रेंच ओपन क्ले कोर्ट पर, विंबलडन घास (Grass) पर, तथा ऑस्ट्रेलियन व यूएस ओपन हार्ड कोर्ट पर खेले जाते हैं।",
+    "shortcut_en": "Aus/US = Hard; French = Clay; Wimbledon = Grass.",
+    "shortcut_hi": "फ्रेंच = क्ले; विंबलडन = घास।",
+    "formula_text": "Calendar Order: Aus(Hard) -> French(Clay) -> Wimbledon(Grass) -> US(Hard)",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "General Awareness",
+    "subject_name": "General Awareness",
+    "chapter_name": "Sports, International Orgs & Headquarters",
+    "topic_name": "ICJ Location (Peace Palace The Hague)",
+    "difficulty": "moderate",
+    "question_en": "Where is the permanent seat of the International Court of Justice (ICJ), the principal judicial organ of the United Nations?",
+    "question_hi": "संयुक्त राष्ट्र के प्रमुख न्यायिक अंग \"अंतर्राष्ट्रीय न्यायालय\" (ICJ) का मुख्यालय कहाँ स्थित है?",
+    "options_en": [
+      "Geneva, Switzerland",
+      "New York, USA",
+      "Brussels, Belgium",
+      "The Hague, Netherlands"
+    ],
+    "options_hi": [
+      "जिनेवा, स्विट्जरलैंड",
+      "न्यूयॉर्क, यूएसए",
+      "ब्रुसेल्स, बेल्जियम",
+      "द हेग, नीदरलैंड्स"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Out of the 6 principal organs of the UN, 5 sit in New York while ONLY the ICJ sits outside — at the Peace Palace in The Hague, Netherlands (15 judges, 9-year term).",
+    "explanation_hi": "संयुक्त राष्ट्र के 6 अंगों में से केवल ICJ का मुख्यालय न्यूयॉर्क से बाहर द हेग (नीदरलैंड्स) में स्थित है (15 न्यायाधीश, 9 वर्ष कार्यकाल)।",
+    "shortcut_en": "ICJ = Peace Palace, The Hague (15 judges, 9-yr term).",
+    "shortcut_hi": "ICJ = द हेग (नीदरलैंड्स)।",
+    "formula_text": "ICJ: 15 Judges | 9-yr Term | Seat: The Hague",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "General Awareness",
+    "subject_name": "General Awareness",
+    "chapter_name": "Sports, International Orgs & Headquarters",
+    "topic_name": "International Solar Alliance HQ (India)",
+    "difficulty": "hard",
+    "question_en": "Which major intergovernmental organization founded jointly by India and France at COP21 (2015) has its headquarters in Gurugram, India?",
+    "question_hi": "भारत और फ्रांस द्वारा संयुक्त रूप से COP21 (2015) में स्थापित किस अंतर-सरकारी संगठन का मुख्यालय गुरुग्राम (भारत) में स्थित है?",
+    "options_en": [
+      "International Solar Alliance (ISA)",
+      "Global Biofuels Alliance",
+      "Coalition for Disaster Resilient Infrastructure (New Delhi)",
+      "International Renewable Energy Agency (Abu Dhabi)"
+    ],
+    "options_hi": [
+      "अंतर्राष्ट्रीय सौर गठबंधन (ISA)",
+      "ग्लोबल बायोफ्यूल्स एलायंस",
+      "CDRI (नई दिल्ली)",
+      "IRENA (अबू धाबी)"
+    ],
+    "correct_option": 0,
+    "explanation_en": "International Solar Alliance (ISA), launched by India & France at Paris COP21 in Nov 2015, is headquartered in Gurugram, Haryana. (Note: CDRI HQ is in New Delhi; IRENA is in Masdar, UAE).",
+    "explanation_hi": "भारत व फ्रांस द्वारा पेरिस जलवायु सम्मेलन 2015 में स्थापित अंतर्राष्ट्रीय सौर गठबंधन (ISA) का मुख्यालय गुरुग्राम (हरियाणा) में है।",
+    "shortcut_en": "ISA HQ = Gurugram, Haryana (2015 India-France).",
+    "shortcut_hi": "ISA मुख्यालय = गुरुग्राम।",
+    "formula_text": "ISA: Gurugram | IRENA: Abu Dhabi | UNEP: Nairobi",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "General Awareness",
+    "subject_name": "General Awareness",
+    "chapter_name": "Sports, International Orgs & Headquarters",
+    "topic_name": "Olympic First Indian Individual Medalists",
+    "difficulty": "hard",
+    "question_en": "Who became the FIRST Indian woman to win an individual Olympic medal (Bronze in Weightlifting at Sydney 2000)?",
+    "question_hi": "ओलंपिक में व्यक्तिगत पदक (सिडनी 2000 भारोत्तोलन में कांस्य) जीतने वाली पहली भारतीय महिला कौन बनी थीं?",
+    "options_en": [
+      "P. T. Usha",
+      "Karnam Malleswari",
+      "Mary Kom",
+      "P. V. Sindhu"
+    ],
+    "options_hi": [
+      "पी. टी. उषा",
+      "कर्णम मल्लेश्वरी",
+      "मैरी कॉम",
+      "पी. वी. सिंधु"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Karnam Malleswari (Sydney 2000, Weightlifting 69 kg Bronze) was the first Indian woman Olympic medalist. Abhinav Bindra (Beijing 2008) won India’s first individual Gold; Neeraj Chopra (Tokyo 2020) won first Athletics Gold.",
+    "explanation_hi": "कर्णम मल्लेश्वरी (2000 सिडनी, भारोत्तोलन) ओलंपिक पदक जीतने वाली प्रथम भारतीय महिला थीं।",
+    "shortcut_en": "1st Indian Woman Olympic Medalist = Karnam Malleswari (2000).",
+    "shortcut_hi": "प्रथम भारतीय महिला ओलंपिक पदक विजेता = कर्णम मल्लेश्वरी।",
+    "formula_text": "K.D. Jadhav(1952) | Malleswari(2000) | Bindra(2008) | Neeraj(2020)",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "General Awareness",
+    "subject_name": "General Awareness",
+    "chapter_name": "Uttar Pradesh History, Culture & Geography",
+    "topic_name": "UP Classical Dance (Kathak)",
+    "difficulty": "easy",
+    "question_en": "Which classical dance form of India is native to Uttar Pradesh, notably patronized by Lucknow and Banaras gharanas?",
+    "question_hi": "उत्तर प्रदेश से संबंधित भारत का प्रमुख शास्त्रीय नृत्य कौन-सा है, जिसे लखनऊ व बनारस घरानों का विशेष संरक्षण प्राप्त है?",
+    "options_en": [
+      "Kathakali",
+      "Odissi",
+      "Kuchipudi",
+      "Kathak"
+    ],
+    "options_hi": [
+      "कथकली",
+      "ओडिसी",
+      "कुचिपुड़ी",
+      "कथक"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Kathak is Uttar Pradesh’s classical dance (Birju Maharaj, Sitara Devi, Shambhu Maharaj). Kathakali hails from Kerala.",
+    "explanation_hi": "कथक उत्तर प्रदेश का एकमात्र शास्त्रीय नृत्य है (प्रमुख कलाकार: पं. बिरजू महाराज)।",
+    "shortcut_en": "UP = Kathak; Kerala = Kathakali.",
+    "shortcut_hi": "उत्तर प्रदेश = कथक।",
+    "formula_text": "UP Classical Dance: Kathak (Lucknow & Banaras Gharanas)",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "General Awareness",
+    "subject_name": "General Awareness",
+    "chapter_name": "Uttar Pradesh History, Culture & Geography",
+    "topic_name": "State Symbols of Uttar Pradesh",
+    "difficulty": "easy",
+    "question_en": "Which flower and tree are the official State Flower and State Tree of Uttar Pradesh respectively?",
+    "question_hi": "उत्तर प्रदेश का आधिकारिक राजकीय पुष्प और राजकीय वृक्ष क्रमशः कौन-सा है?",
+    "options_en": [
+      "Palash (Tesu) and Ashoka tree",
+      "Lotus and Banyan",
+      "Marigold and Neem",
+      "Rose and Peepal"
+    ],
+    "options_hi": [
+      "पलाश (टेसू) और अशोक वृक्ष",
+      "कमल और बरगद",
+      "गेंदा और नीम",
+      "गुलाब और पीपल"
+    ],
+    "correct_option": 0,
+    "explanation_en": "UP State Symbols: Animal = Barasingha (Swamp Deer); Bird = Sarus Crane; Flower = Palash (Tesu, Flame of Forest); Tree = Ashoka.",
+    "explanation_hi": "उत्तर प्रदेश के राजकीय प्रतीक: पशु = बारहसिंघा, पक्षी = सारस क्रेन, पुष्प = पलाश (टेसू), वृक्ष = अशोक।",
+    "shortcut_en": "UP: Animal(Barasingha), Bird(Sarus), Flower(Palash), Tree(Ashoka).",
+    "shortcut_hi": "UP प्रतीक: पुष्प = पलाश; वृक्ष = अशोक।",
+    "formula_text": "UP State Symbols: Barasingha | Sarus Crane | Palash | Ashoka",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "General Awareness",
+    "subject_name": "General Awareness",
+    "chapter_name": "Uttar Pradesh History, Culture & Geography",
+    "topic_name": "Ganga Entry & Exit Districts in UP",
+    "difficulty": "easy",
+    "question_en": "Through which district does the Ganga River FIRST enter Uttar Pradesh from Uttarakhand?",
+    "question_hi": "उत्तराखंड से निकलने के बाद गंगा नदी उत्तर प्रदेश के किस जिले में सर्वप्रथम प्रवेश करती है?",
+    "options_en": [
+      "Saharanpur",
+      "Bijnor",
+      "Haridwar",
+      "Ballia"
+    ],
+    "options_hi": [
+      "सहारनपुर",
+      "बिजनौर",
+      "हरिद्वार",
+      "बलिया"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Ganga enters UP at Bijnor, flows across 28 districts, and exits UP into Bihar at Ballia (the easternmost district of UP).",
+    "explanation_hi": "गंगा नदी उत्तर प्रदेश में बिजनौर जिले से प्रवेश करती है और सबसे पूर्वी जिले बलिया से बाहर निकलती है।",
+    "shortcut_en": "Entry = Bijnor; Exit = Ballia (28 districts in UP).",
+    "shortcut_hi": "प्रवेश = बिजनौर; निकास = बलिया।",
+    "formula_text": "Ganga in UP: Enters Bijnor -> Exits Ballia (28 districts)",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "General Awareness",
+    "subject_name": "General Awareness",
+    "chapter_name": "Uttar Pradesh History, Culture & Geography",
+    "topic_name": "Extreme Cardinal Districts of UP",
+    "difficulty": "moderate",
+    "question_en": "Which district of Uttar Pradesh is the ONLY district that touches four different states (Madhya Pradesh, Chhattisgarh, Jharkhand, and Bihar)?",
+    "question_hi": "उत्तर प्रदेश का कौन-सा एकमात्र जिला चार राज्यों (मध्य प्रदेश, छत्तीसगढ़, झारखंड और बिहार) की सीमाओं को स्पर्श करता है?",
+    "options_en": [
+      "Lalitpur",
+      "Saharanpur",
+      "Sonbhadra",
+      "Ballia"
+    ],
+    "options_hi": [
+      "ललितपुर",
+      "सहारनपुर",
+      "सोनभद्र",
+      "बलिया"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Sonbhadra (southernmost district) borders MP, Chhattisgarh, Jharkhand, and Bihar. Note: Lalitpur is surrounded on three sides by MP; Saharanpur touches HP, HR & UK.",
+    "explanation_hi": "दक्षिणी जिला सोनभद्र चार राज्यों (MP, CG, JH, BR) से सीमा साझा करता है। सहारनपुर तीन राज्यों (HP, HR, UK) से मिलता है।",
+    "shortcut_en": "4 states = Sonbhadra; 3 states North = Saharanpur; 3 sides MP = Lalitpur.",
+    "shortcut_hi": "4 राज्यों की सीमा = सोनभद्र।",
+    "formula_text": "UP Cardinal Districts: E=Ballia, W=Shamli, N=Saharanpur, S=Sonbhadra",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "General Awareness",
+    "subject_name": "General Awareness",
+    "chapter_name": "Uttar Pradesh History, Culture & Geography",
+    "topic_name": "1857 Spark & Meerut / Chauri Chaura",
+    "difficulty": "moderate",
+    "question_en": "From which city of Uttar Pradesh did the Revolt of 1857 formally begin as a military mutiny on May 10, 1857?",
+    "question_hi": "10 मई 1857 को उत्तर प्रदेश के किस शहर से 1857 के प्रथम स्वतंत्रता संग्राम का सैनिक विद्रोह प्रारंभ हुआ था?",
+    "options_en": [
+      "Kanpur",
+      "Barrackpore",
+      "Jhansi",
+      "Meerut"
+    ],
+    "options_hi": [
+      "कानपुर",
+      "बैरकपुर",
+      "झांसी",
+      "मेरठ"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Though Mangal Pandey revolted in Barrackpore (Bengal, March 1857), the widespread organized uprising started in Meerut on May 10, 1857.",
+    "explanation_hi": "10 मई 1857 को मेरठ छावनी से 1857 के व्यापक विद्रोह की शुरुआत हुई थी।",
+    "shortcut_en": "May 10, 1857 uprising start = Meerut.",
+    "shortcut_hi": "10 मई 1857 शुरुआत = मेरठ।",
+    "formula_text": "May 10, 1857 = Meerut Cantt -> Marched to Delhi",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "General Awareness",
+    "subject_name": "General Awareness",
+    "chapter_name": "Uttar Pradesh History, Culture & Geography",
+    "topic_name": "UP Handicraft & GI Hubs (ODOP)",
+    "difficulty": "moderate",
+    "question_en": "Under Uttar Pradesh’s \"One District One Product\" (ODOP) scheme, which city is world-famous for Brassware (\"Peetal Nagari\"), and which for Glass Bangles?",
+    "question_hi": "उत्तर प्रदेश की \"एक जिला एक उत्पाद\" (ODOP) योजना के तहत कौन-सा शहर पीतल नगरी (Brassware) और कौन-सा कांच की चूड़ियों के लिए विश्व प्रसिद्ध है?",
+    "options_en": [
+      "Aligarh and Meerut",
+      "Moradabad and Firozabad",
+      "Kanpur and Agra",
+      "Varanasi and Bhadohi"
+    ],
+    "options_hi": [
+      "अलीगढ़ और मेरठ",
+      "मुरादाबाद और फिरोजाबाद",
+      "कानपुर और आगरा",
+      "वाराणसी और भदोही"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Moradabad = Brassware (\"Peetal Nagari\"); Firozabad = Glassware/Bangles (\"Suhag Nagari\"); Aligarh = Locks; Meerut = Sports Goods; Bhadohi = Carpets.",
+    "explanation_hi": "मुरादाबाद पीतल के काम के लिए तथा फिरोजाबाद कांच की चूड़ियों (सुहाग नगरी) के लिए प्रसिद्ध है।",
+    "shortcut_en": "Moradabad=Brass | Firozabad=Glass | Aligarh=Locks | Meerut=Sports.",
+    "shortcut_hi": "पीतल=मुरादाबाद | कांच की चूड़ियाँ=फिरोजाबाद।",
+    "formula_text": "UP Industrial Cities: Moradabad(Brass), Firozabad(Glass), Kannauj(Perfume)",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "General Awareness",
+    "subject_name": "General Awareness",
+    "chapter_name": "Uttar Pradesh History, Culture & Geography",
+    "topic_name": "Chauri Chaura & Kakori Incidents",
+    "difficulty": "moderate",
+    "question_en": "In which district of Uttar Pradesh did the Chauri Chaura incident occur on February 4, 1922, leading Gandhi to suspend the Non-Cooperation Movement?",
+    "question_hi": "4 फरवरी 1922 को चौरी-चौरा की घटना उत्तर प्रदेश के किस जिले में हुई थी, जिसके बाद गांधीजी ने असहयोग आंदोलन वापस ले लिया?",
+    "options_en": [
+      "Gorakhpur",
+      "Deoria",
+      "Azamgarh",
+      "Prayagraj"
+    ],
+    "options_hi": [
+      "गोरखपुर",
+      "देवरिया",
+      "आजमगढ़",
+      "प्रयागराज"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Chauri Chaura lies in Gorakhpur district of eastern UP; following the police station burning (Feb 1922), Gandhi halted NCM via the Bardoli Resolution.",
+    "explanation_hi": "चौरी-चौरा उत्तर प्रदेश के गोरखपुर जिले में स्थित है। इस घटना के बाद बारदोली प्रस्ताव से असहयोग आंदोलन स्थगित हुआ।",
+    "shortcut_en": "Chauri Chaura (Feb 1922) = Gorakhpur.",
+    "shortcut_hi": "चौरी-चौरा = गोरखपुर।",
+    "formula_text": "Chauri Chaura (Feb 4, 1922) = Gorakhpur | Kakori (Aug 1925) = Lucknow",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "General Awareness",
+    "subject_name": "General Awareness",
+    "chapter_name": "Uttar Pradesh History, Culture & Geography",
+    "topic_name": "UP Major Rivers & Dams (Rihand)",
+    "difficulty": "moderate",
+    "question_en": "Govind Ballabh Pant Sagar, India’s largest artificial reservoir by volume, is created by the Rihand Dam in which district of Uttar Pradesh?",
+    "question_hi": "भारत की सबसे बड़ी कृत्रिम झील \"गोविंद बल्लभ पंत सागर\" उत्तर प्रदेश के किस जिले में रिहंद बांध पर स्थित है?",
+    "options_en": [
+      "Mirzapur",
+      "Jhansi",
+      "Lalitpur",
+      "Sonbhadra"
+    ],
+    "options_hi": [
+      "मिर्जापुर",
+      "झांसी",
+      "ललितपुर",
+      "सोनभद्र"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Rihand Dam (Pipri, Sonbhadra) sits on the Rihand river (a tributary of the Son), forming the Govind Ballabh Pant Sagar reservoir.",
+    "explanation_hi": "रिहंद नदी (सोन की सहायक) पर सोनभद्र (पिपरी) में निर्मित बांध के पीछे गोविंद बल्लभ पंत सागर जलाशय स्थित है।",
+    "shortcut_en": "Rihand Dam / GB Pant Sagar = Sonbhadra; Matatila = Betwa (Lalitpur).",
+    "shortcut_hi": "रिहंद बांध / गो. ब. पंत सागर = सोनभद्र।",
+    "formula_text": "Rihand(Sonbhadra) | Matatila(Betwa-Lalitpur)",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "General Awareness",
+    "subject_name": "General Awareness",
+    "chapter_name": "Uttar Pradesh History, Culture & Geography",
+    "topic_name": "Largest & Smallest UP Districts by Area",
+    "difficulty": "hard",
+    "question_en": "Which is the LARGEST and SMALLEST district of Uttar Pradesh by geographical area respectively?",
+    "question_hi": "क्षेत्रफल की दृष्टि से उत्तर प्रदेश का क्रमशः सबसे बड़ा और सबसे छोटा जिला कौन-सा है?",
+    "options_en": [
+      "Prayagraj and Bhadohi",
+      "Sonbhadra and Shamli",
+      "Lakhimpur Kheri and Hapur",
+      "Sitapur and Mahoba"
+    ],
+    "options_hi": [
+      "प्रयागराज और भदोही",
+      "सोनभद्र और शामली",
+      "लखीमपुर खीरी और हापुड़",
+      "सीतापुर और महोबा"
+    ],
+    "correct_option": 2,
+    "explanation_en": "By Area in UP: Largest = Lakhimpur Kheri (~7,680 sq km); Smallest = Hapur (~660 sq km). By Population (2011): Largest = Prayagraj; Smallest = Mahoba.",
+    "explanation_hi": "क्षेत्रफल में सबसे बड़ा जिला लखीमपुर खीरी और सबसे छोटा हापुड़ है। (जनसंख्या में सबसे बड़ा प्रयागराज और सबसे छोटा महोबा है)।",
+    "shortcut_en": "Area: Max=Kheri, Min=Hapur | Population: Max=Prayagraj, Min=Mahoba.",
+    "shortcut_hi": "क्षेत्रफल: बड़ा=लखीमपुर खीरी, छोटा=हापुड़।",
+    "formula_text": "UP Area: Kheri > Sonbhadra > Hardoi ... Min: Hapur",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "General Awareness",
+    "subject_name": "General Awareness",
+    "chapter_name": "Uttar Pradesh History, Culture & Geography",
+    "topic_name": "Buddha Sarnath, Shravasti & Kushinagar in UP",
+    "difficulty": "hard",
+    "question_en": "Where did Gautama Buddha spend the maximum number of rainy seasons (Vassa) and deliver the highest number of sermons in Uttar Pradesh?",
+    "question_hi": "गौतम बुद्ध ने उत्तर प्रदेश के किस स्थान पर सर्वाधिक वर्षावास (चातुर्मास) व्यतीत किए और सर्वाधिक उपदेश दिए?",
+    "options_en": [
+      "Shravasti",
+      "Kaushambi",
+      "Kushinagar",
+      "Sarnath"
+    ],
+    "options_hi": [
+      "श्रावस्ती",
+      "कौशांबी",
+      "कुशीनगर",
+      "सारनाथ"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Buddha delivered the maximum sermons and spent 25 rainy seasons at Shravasti (ancient capital of Kosala Mahajanapada). First sermon was at Sarnath; Mahaparinirvana at Kushinagar.",
+    "explanation_hi": "बुद्ध ने कोसल महाजनपद की राजधानी श्रावस्ती में सर्वाधिक उपदेश दिए और सर्वाधिक वर्षावास व्यतीत किए।",
+    "shortcut_en": "First Sermon=Sarnath | Most Sermons=Shravasti | Death=Kushinagar.",
+    "shortcut_hi": "सर्वाधिक उपदेश = श्रावस्ती।",
+    "formula_text": "Shravasti(Most Sermons) | Sarnath(1st) | Kushinagar(Mahaparinirvana)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "General Awareness",
+    "subject_name": "General Awareness",
+    "chapter_name": "UP Governance, Polity & Schemes",
+    "topic_name": "UP Assembly, Council & Parliamentary Seats",
+    "difficulty": "easy",
+    "question_en": "How many seats does Uttar Pradesh have in the Lok Sabha and Rajya Sabha respectively (the highest among all Indian states)?",
+    "question_hi": "लोकसभा और राज्यसभा में उत्तर प्रदेश के पास क्रमशः कितनी सीटें हैं (जो सभी भारतीय राज्यों में सर्वाधिक हैं)?",
+    "options_en": [
+      "75 Lok Sabha and 30 Rajya Sabha",
+      "80 Lok Sabha and 31 Rajya Sabha",
+      "85 Lok Sabha and 35 Rajya Sabha",
+      "78 Lok Sabha and 28 Rajya Sabha"
+    ],
+    "options_hi": [
+      "75 लोकसभा और 30 राज्यसभा",
+      "80 लोकसभा और 31 राज्यसभा",
+      "85 लोकसभा और 35 राज्यसभा",
+      "78 लोकसभा और 28 राज्यसभा"
+    ],
+    "correct_option": 1,
+    "explanation_en": "UP seats: 80 Lok Sabha, 31 Rajya Sabha, 403 Vidhan Sabha (Legislative Assembly), 100 Vidhan Parishad (Legislative Council), across 75 districts.",
+    "explanation_hi": "उत्तर प्रदेश में 80 लोकसभा, 31 राज्यसभा, 403 विधानसभा, 100 विधान परिषद सीटें तथा 75 जिले (18 मंडल) हैं।",
+    "shortcut_en": "UP Numbers: Districts=75, LS=80, RS=31, VS=403, VP=100.",
+    "shortcut_hi": "LS=80, RS=31, विधानसभा=403, विधानपरिषद=100।",
+    "formula_text": "UP: 75 Dist | 18 Divisions | 80 LS | 31 RS | 403 MLA | 100 MLC",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "General Awareness",
+    "subject_name": "General Awareness",
+    "chapter_name": "UP Governance, Polity & Schemes",
+    "topic_name": "UP First Governor & Chief Minister",
+    "difficulty": "easy",
+    "question_en": "Who was the first Governor of Uttar Pradesh (then United Provinces, and also the first woman Governor of any Indian state)?",
+    "question_hi": "उत्तर प्रदेश (तत्कालीन संयुक्त प्रांत) की प्रथम राज्यपाल तथा स्वतंत्र भारत के किसी भी राज्य की पहली महिला राज्यपाल कौन थीं?",
+    "options_en": [
+      "Sucheta Kripalani",
+      "Sarojini Naidu",
+      "Vijayalakshmi Pandit",
+      "Anandiben Patel"
+    ],
+    "options_hi": [
+      "सुचेता कृपलानी",
+      "सरोजिनी नायडू",
+      "विजयलक्ष्मी पंडित",
+      "आनंदीबेन पटेल"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Sarojini Naidu (1947–49) = 1st Governor of UP (and India’s 1st woman Governor). Sucheta Kripalani (1963) = 1st Woman Chief Minister (UP). Govind Ballabh Pant = 1st CM of UP.",
+    "explanation_hi": "सरोजिनी नायडू उत्तर प्रदेश की प्रथम राज्यपाल (तथा देश की प्रथम महिला राज्यपाल) थीं; सुचेता कृपलानी देश की प्रथम महिला मुख्यमंत्री (UP) थीं।",
+    "shortcut_en": "1st Governor = Sarojini Naidu; 1st CM = G.B. Pant; 1st Woman CM = Sucheta Kripalani.",
+    "shortcut_hi": "प्रथम राज्यपाल = सरोजिनी नायडू।",
+    "formula_text": "UP Firsts: Gov(Sarojini Naidu), CM(G.B. Pant), Woman CM(Sucheta Kripalani)",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "General Awareness",
+    "subject_name": "General Awareness",
+    "chapter_name": "UP Governance, Polity & Schemes",
+    "topic_name": "UP Administrative Divisions & Districts",
+    "difficulty": "easy",
+    "question_en": "How many total Districts and Administrative Divisions (Mandals) does Uttar Pradesh currently have?",
+    "question_hi": "वर्तमान में उत्तर प्रदेश में कुल कितने जिले और प्रशासनिक मंडल (Divisions) हैं?",
+    "options_en": [
+      "72 Districts and 16 Divisions",
+      "75 Districts and 20 Divisions",
+      "70 Districts and 18 Divisions",
+      "75 Districts and 18 Divisions"
+    ],
+    "options_hi": [
+      "72 जिले और 16 मंडल",
+      "75 जिले और 20 मंडल",
+      "70 जिले और 18 मंडल",
+      "75 जिले और 18 मंडल"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Uttar Pradesh consists of 75 Districts grouped into 18 Administrative Divisions (Aligarh was the 18th Division created in 2008).",
+    "explanation_hi": "उत्तर प्रदेश में 75 जिले और 18 मंडल हैं (अलीगढ़ 18वाँ मंडल है)।",
+    "shortcut_en": "75 Districts + 18 Mandals.",
+    "shortcut_hi": "75 जिले और 18 मंडल।",
+    "formula_text": "UP Administrative Map = 18 Mandals -> 75 Districts",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "General Awareness",
+    "subject_name": "General Awareness",
+    "chapter_name": "UP Governance, Polity & Schemes",
+    "topic_name": "Allahabad High Court Establishment",
+    "difficulty": "moderate",
+    "question_en": "In which year was the High Court of Judicature at Allahabad (originally established at Agra in 1866) shifted to Allahabad (Prayagraj)?",
+    "question_hi": "मूल रूप से 1866 में आगरा में स्थापित इलाहाबाद उच्च न्यायालय को किस वर्ष इलाहाबाद (प्रयागराज) स्थानांतरित किया गया था?",
+    "options_en": [
+      "1869",
+      "1862",
+      "1875",
+      "1858"
+    ],
+    "options_hi": [
+      "1869",
+      "1862",
+      "1875",
+      "1858"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Established on March 17, 1866 at Agra under the Indian High Courts Act 1861, it moved to Allahabad in 1869 (its bench is in Lucknow).",
+    "explanation_hi": "1866 में आगरा में स्थापित होने के बाद इसे 1869 में इलाहाबाद (प्रयागराज) स्थानांतरित किया गया (खंडपीठ: लखनऊ)।",
+    "shortcut_en": "Agra 1866 -> Moved to Allahabad 1869.",
+    "shortcut_hi": "1866 आगरा -> 1869 प्रयागराज।",
+    "formula_text": "Allahabad HC: Est 1866(Agra) -> 1869(Prayagraj) | Bench: Lucknow",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "General Awareness",
+    "subject_name": "General Awareness",
+    "chapter_name": "UP Governance, Polity & Schemes",
+    "topic_name": "UP Official Languages Timeline",
+    "difficulty": "moderate",
+    "question_en": "Besides Hindi (1947), which language was declared the SECOND official language of Uttar Pradesh in 1989?",
+    "question_hi": "हिंदी (1947) के अतिरिक्त, 1989 में उत्तर प्रदेश की द्वितीय राजभाषा के रूप में किस भाषा को घोषित किया गया था?",
+    "options_en": [
+      "Sanskrit",
+      "Awadhi",
+      "Urdu",
+      "Bhojpuri"
+    ],
+    "options_hi": [
+      "संस्कृत",
+      "अवधी",
+      "उर्दू",
+      "भोजपुरी"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Hindi became official in Oct 1947 (mandatory in offices 1968), and Urdu became UP’s 2nd official language in 1989.",
+    "explanation_hi": "1989 में उर्दू को उत्तर प्रदेश की दूसरी राजभाषा का दर्जा दिया गया था।",
+    "shortcut_en": "1st = Hindi (1947), 2nd = Urdu (1989).",
+    "shortcut_hi": "द्वितीय राजभाषा (1989) = उर्दू।",
+    "formula_text": "UP Official Languages: Hindi (1947), Urdu (1989)",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "General Awareness",
+    "subject_name": "General Awareness",
+    "chapter_name": "UP Governance, Polity & Schemes",
+    "topic_name": "UP Emergency Dial 112 & Women Helpline",
+    "difficulty": "moderate",
+    "question_en": "What is the unified UP Police Integrated Emergency Number (integrating Police 100, Fire 101, Ambulance & Disaster services across UP)?",
+    "question_hi": "उत्तर प्रदेश पुलिस की एकीकृत आपातकालीन सेवा संख्या (पुलिस, अग्निशमन व आपदा सेवाओं को जोड़ने वाला नंबर) क्या है?",
+    "options_en": [
+      "1090",
+      "112 (UP-112)",
+      "1076",
+      "108"
+    ],
+    "options_hi": [
+      "1090",
+      "112 (UP-112)",
+      "1076",
+      "108"
+    ],
+    "correct_option": 1,
+    "explanation_en": "UP-112 is the pan-state unified emergency helpline. (1090 = UP Women Power Line; 1076 = CM Helpline; 1098 = Childline).",
+    "explanation_hi": "UP-112 एकीकृत आपातकालीन नंबर है। (1090 = वीमेन पावर लाइन; 1076 = मुख्यमंत्री हेल्पलाइन)।",
+    "shortcut_en": "112 = Unified Police Emergency; 1090 = Women Power Line; 1076 = CM Helpline.",
+    "shortcut_hi": "112 = पुलिस इमरजेंसी; 1090 = महिला हेल्पलाइन।",
+    "formula_text": "UP Helplines: 112(Emergency), 1090(Women), 1076(CM)",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "General Awareness",
+    "subject_name": "General Awareness",
+    "chapter_name": "UP Governance, Polity & Schemes",
+    "topic_name": "UP Panchayati Raj Act 1947 Three-Tier",
+    "difficulty": "moderate",
+    "question_en": "Which is the three-tier Panchayati Raj structure operating across Uttar Pradesh?",
+    "question_hi": "उत्तर प्रदेश में कार्यरत त्रि-स्तरीय पंचायती राज व्यवस्था के तीन स्तर कौन-से हैं?",
+    "options_en": [
+      "Nyaya Panchayat, Tehsil Council, State Senate",
+      "Gram Sabha, Nagar Nigam, Mandal Parishad",
+      "Gram Panchayat, Kshetra Panchayat (Block), and Zila Panchayat (District)",
+      "Mandal Panchayat, Block Samiti, Village Sabha"
+    ],
+    "options_hi": [
+      "न्याय पंचायत, तहसील परिषद, राज्य सीनेट",
+      "ग्राम सभा, नगर निगम, मंडल परिषद",
+      "ग्राम पंचायत, क्षेत्र पंचायत और जिला पंचायत",
+      "मंडल पंचायत, ब्लॉक समिति, ग्राम सभा"
+    ],
+    "correct_option": 2,
+    "explanation_en": "UP follows Balwant Rai Mehta’s 3-tier system: Gram Panchayat (Village), Kshetra Panchayat (Block), and Zila Panchayat (District).",
+    "explanation_hi": "उत्तर प्रदेश में बलवंत राय मेहता समिति के अनुरूप ग्राम पंचायत, क्षेत्र पंचायत (ब्लॉक) तथा जिला पंचायत तीन स्तर हैं।",
+    "shortcut_en": "Village (Gram) -> Block (Kshetra) -> District (Zila).",
+    "shortcut_hi": "ग्राम -> क्षेत्र -> जिला पंचायत।",
+    "formula_text": "UP 3-Tier PRI: Gram -> Kshetra -> Zila",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "General Awareness",
+    "subject_name": "General Awareness",
+    "chapter_name": "UP Governance, Polity & Schemes",
+    "topic_name": "Kanya Sumangala Yojana",
+    "difficulty": "moderate",
+    "question_en": "Uttar Pradesh’s flagship \"Mukhyamantri Kanya Sumangala Yojana\" supports what core objective?",
+    "question_hi": "उत्तर प्रदेश की प्रमुख योजना \"मुख्यमंत्री कन्या सुमंगला योजना\" किस मुख्य उद्देश्य से संबंधित है?",
+    "options_en": [
+      "Phased financial assistance for girl child’s birth, health, and education up to graduation",
+      "Free tractor subsidy for marginal farmers",
+      "Interest-free loans for rural powerlooms",
+      "Crop insurance for sugarcane mills"
+    ],
+    "options_hi": [
+      "बालिका के जन्म, स्वास्थ्य, टीकाकरण और स्नातक तक शिक्षा हेतु चरणबद्ध आर्थिक सहायता",
+      "सीमांत किसानों को मुफ्त ट्रैक्टर",
+      "ग्रामीण पावरलूम हेतु ब्याज मुक्त ऋण",
+      "गन्ना मिलों का फसल बीमा"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Launched in 2019 (enhanced to ₹25,000 total grant across 6 milestones from April 2024), Kanya Sumangala promotes girl child education, immunization, and equal social status.",
+    "explanation_hi": "कन्या सुमंगला योजना के तहत बालिका के जन्म से लेकर स्नातक/डिप्लोमा तक 6 चरणों में आर्थिक सहायता प्रदान की जाती है (अप्रैल 2024 से कुल ₹25,000)।",
+    "shortcut_en": "Kanya Sumangala = Girl child birth-to-graduation milestone grant (₹25,000).",
+    "shortcut_hi": "कन्या सुमंगला = बालिका शिक्षा व स्वास्थ्य हेतु 6 चरणों में ₹25,000 सहायता।",
+    "formula_text": "Kanya Sumangala (6 stages): ₹25,000 cumulative assistance",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "General Awareness",
+    "subject_name": "General Awareness",
+    "chapter_name": "UP Governance, Polity & Schemes",
+    "topic_name": "UP Police Commissionerate Cities",
+    "difficulty": "hard",
+    "question_en": "Which two cities in Uttar Pradesh were the FIRST to have the Police Commissionerate system implemented in January 2020?",
+    "question_hi": "जनवरी 2020 में उत्तर प्रदेश के किन दो शहरों में सर्वप्रथम पुलिस कमिश्नरेट प्रणाली लागू की गई थी?",
+    "options_en": [
+      "Kanpur and Varanasi",
+      "Agra and Ghaziabad",
+      "Prayagraj and Meerut",
+      "Lucknow and Gautam Buddha Nagar (Noida)"
+    ],
+    "options_hi": [
+      "कानपुर और वाराणसी",
+      "आगरा और गाजियाबाद",
+      "प्रयागराज और मेरठ",
+      "लखनऊ और गौतम बुद्ध नगर (नोएडा)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Lucknow and Gautam Buddha Nagar received Commissionerate status in Jan 2020; Kanpur & Varanasi followed in 2021; Agra, Ghaziabad & Prayagraj in Nov 2022 (total 7 cities).",
+    "explanation_hi": "जनवरी 2020 में सबसे पहले लखनऊ और गौतम बुद्ध नगर में कमिश्नरेट प्रणाली लागू हुई; वर्तमान में कुल 7 शहरों में यह प्रणाली है।",
+    "shortcut_en": "1st Phase (Jan 2020) = Lucknow + Noida (GB Nagar). Total = 7.",
+    "shortcut_hi": "प्रथम चरण (जनवरी 2020) = लखनऊ व नोएडा (कुल 7 शहर)।",
+    "formula_text": "7 UP Commissionerates: LKO, GBN (2020) -> KNP, VNS (2021) -> AGR, GZB, PRJ (2022)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "uppsc-pcs"
+    ]
+  },
+  {
+    "section": "General Awareness",
+    "subject_name": "General Awareness",
+    "chapter_name": "UP Governance, Polity & Schemes",
+    "topic_name": "UP State Reorganization 2000 & NCR Districts",
+    "difficulty": "hard",
+    "question_en": "How many districts of Uttar Pradesh are currently included in the National Capital Region (NCR)?",
+    "question_hi": "वर्तमान में उत्तर प्रदेश के कुल कितने जिले राष्ट्रीय राजधानी क्षेत्र (NCR) में शामिल हैं?",
+    "options_en": [
+      "6 districts",
+      "7 districts",
+      "8 districts",
+      "10 districts"
+    ],
+    "options_hi": [
+      "6 जिले",
+      "7 जिले",
+      "8 जिले",
+      "10 जिले"
+    ],
+    "correct_option": 2,
+    "explanation_en": "8 UP districts fall under NCR: Meerut, Ghaziabad, Gautam Buddha Nagar, Bulandshahr, Hapur, Baghpat, Muzaffarnagar, and Shamli (8th, added 2017).",
+    "explanation_hi": "UP के 8 जिले NCR में हैं: मेरठ, गाजियाबाद, गौतम बुद्ध नगर, बुलंदशहर, हापुड़, बागपत, मुजफ्फरनगर और शामली।",
+    "shortcut_en": "UP in NCR = 8 districts (8th = Shamli).",
+    "shortcut_hi": "NCR में UP के 8 जिले।",
+    "formula_text": "UP NCR = 8 Districts (latest: Shamli)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "uppsc-pcs"
+    ]
+  }
+]
