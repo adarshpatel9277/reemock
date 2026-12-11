@@ -60,7 +60,7 @@ export default function NavbarClient({
   }, [mockMenuOpen]);
 
   return (
-    <header className="no-print sticky top-0 z-50 border-b border-slate-200 bg-white/95 backdrop-blur-md">
+    <header className="no-print sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur-md">
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
         <ReeMockLogo href="/" />
 

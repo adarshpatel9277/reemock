@@ -1,10 +1,39 @@
 #!/usr/bin/env node
 import {
   createCliSupabase,
+  ensureTargetExams,
   fetchExamsLookup,
   insertSingleWithColumnFallback,
   normalizeTextKey,
 } from './supabase-cli.mjs';
+
+const SUBJECT_ALIASES = new Map([
+  ['reasoning ability', ['reasoning ability', 'general intelligence & reasoning', 'reasoning']],
+  ['general knowledge', ['general knowledge', 'general awareness', 'gk', 'up special']],
+  ['english language', ['english language', 'english comprehension', 'english']],
+  ['computer awareness', ['computer awareness', 'computer knowledge', 'computer']],
+  ['quantitative aptitude', ['quantitative aptitude', 'maths', 'mathematics', 'numerical ability']],
+  ['general science', ['general science', 'science']],
+  ['general hindi', ['general hindi', 'hindi']],
+]);
+
+function subjectMatches(qSubject, targetSubject) {
+  const qNorm = normalizeTextKey(qSubject);
+  const tNorm = normalizeTextKey(targetSubject);
+  if (qNorm === tNorm) return true;
+  const aliases = SUBJECT_ALIASES.get(tNorm);
+  if (aliases && aliases.includes(qNorm)) return true;
+  return qNorm.includes(tNorm) || tNorm.includes(qNorm);
+}
+
+function topicMatches(qChapter, qSubject, targetTokens) {
+  const cNorm = normalizeTextKey(qChapter);
+  const sNorm = normalizeTextKey(qSubject);
+  return targetTokens.some((tok) => {
+    const t = normalizeTextKey(tok);
+    return cNorm.includes(t) || sNorm === t;
+  });
+}
 
 function printUsage() {
   console.log(`
@@ -197,7 +226,8 @@ async function fetchMappedQuestionPool(db, examId, includeApproved) {
       loaded.push({
         id: row.id,
         subject: row.subject || row.section_name || 'General',
-        chapter: row.topic || row.chapter_name || 'General',
+        chapter: row.chapter_name || row.topic || 'General',
+        subtopic: row.topic || '',
         difficulty: row.difficulty || 'moderate',
         status: st,
       });
@@ -227,11 +257,9 @@ function selectBalancedFullMock(pool, targetCount, sectionSpecs) {
     const selected = [];
     const selectedIds = new Set();
     for (const spec of sectionSpecs) {
-      const key = normalizeTextKey(spec.subject);
       const matching = shuffle(
         pool.filter(
-          (q) =>
-            !selectedIds.has(q.id) && normalizeTextKey(q.subject) === key
+          (q) => !selectedIds.has(q.id) && subjectMatches(q.subject, spec.subject)
         )
       ).slice(0, spec.count);
 
@@ -278,6 +306,38 @@ function selectBalancedFullMock(pool, targetCount, sectionSpecs) {
 }
 
 async function createAndLinkTest(db, exam, batchId, plan, opts) {
+  // Strictly idempotent check by normalized title & exam_id
+  const { data: existingList } = await db
+    .from('mock_tests')
+    .select('id, title, test_type, is_published')
+    .eq('exam_id', exam.id);
+
+  const wantedKey = normalizeTextKey(plan.title);
+  const existingMatch = (existingList ?? []).find(
+    (t) => normalizeTextKey(t.title) === wantedKey
+  );
+
+  if (existingMatch) {
+    const { count: existingLinks } = await db
+      .from('mock_test_questions')
+      .select('question_id', { count: 'exact', head: true })
+      .eq('test_id', existingMatch.id);
+
+    if ((existingLinks ?? 0) > 0) {
+      return { ...existingMatch, skippedDuplicate: true };
+    }
+
+    const backfillRows = plan.questions.map((q, idx) => ({
+      test_id: existingMatch.id,
+      question_id: q.id,
+      question_order: idx + 1,
+    }));
+    for (let i = 0; i < backfillRows.length; i += 100) {
+      await db.from('mock_test_questions').insert(backfillRows.slice(i, i + 100));
+    }
+    return { ...existingMatch, skippedDuplicate: true };
+  }
+
   const testPayload = {
     exam_id: exam.id,
     batch_id: batchId || null,
@@ -331,6 +391,215 @@ async function createAndLinkTest(db, exam, batchId, plan, opts) {
   return created;
 }
 
+async function runRollout48(db, dryRun) {
+  const { bySlug } = await fetchExamsLookup(db);
+  const poolCache = new Map();
+  const getPool = async (slug) => {
+    if (!poolCache.has(slug)) {
+      const exam = bySlug.get(slug);
+      if (!exam) throw new Error(`Missing required exam slug: ${slug}`);
+      const res = await fetchMappedQuestionPool(db, exam.id, false);
+      poolCache.set(slug, { exam, ...res });
+    }
+    return poolCache.get(slug);
+  };
+
+  const fullMockSpecs = [
+    {
+      examSlug: 'ssc-cgl',
+      title: 'SSC CGL Tier-1 Full Mock #1',
+      durationMinutes: 60,
+      pos: 2,
+      neg: 0.5,
+      cutoff: 135,
+      sections: [
+        { subject: 'Quantitative Aptitude', count: 25 },
+        { subject: 'Reasoning Ability', count: 25 },
+        { subject: 'General Knowledge', count: 25 },
+        { subject: 'English Language', count: 25 },
+      ],
+    },
+    {
+      examSlug: 'rrb-ntpc',
+      title: 'RRB NTPC CBT-1 Full Mock #1',
+      durationMinutes: 90,
+      pos: 1,
+      neg: 0.33,
+      cutoff: 68,
+      sections: [
+        { subject: 'Quantitative Aptitude', count: 30 },
+        { subject: 'Reasoning Ability', count: 30 },
+        { subject: 'General Knowledge', count: 20 },
+        { subject: 'General Science', count: 12 },
+        { subject: 'Computer Awareness', count: 8 },
+      ],
+    },
+    {
+      examSlug: 'up-police',
+      title: 'UP Police Constable Full Mock #1',
+      durationMinutes: 120,
+      pos: 2,
+      neg: 0.5,
+      cutoff: 140,
+      sections: [
+        { subject: 'General Knowledge', count: 25 },
+        { subject: 'General Hindi', count: 25 },
+        { subject: 'Quantitative Aptitude', count: 25 },
+        { subject: 'Reasoning Ability', count: 25 },
+      ],
+    },
+  ];
+
+  const sectionalSpecs = [
+    // 3 Quantitative Aptitude
+    { examSlug: 'ssc-cgl', title: 'SSC CGL — Quantitative Aptitude Sectional Test', subject: 'Quantitative Aptitude', count: 25, durationMinutes: 25, pos: 2, neg: 0.5, cutoff: 35 },
+    { examSlug: 'ssc-chsl', title: 'SSC CHSL — Quantitative Aptitude Sectional Test', subject: 'Quantitative Aptitude', count: 25, durationMinutes: 25, pos: 2, neg: 0.5, cutoff: 34 },
+    { examSlug: 'rrb-ntpc', title: 'RRB NTPC — Quantitative Aptitude Sectional Test', subject: 'Quantitative Aptitude', count: 25, durationMinutes: 25, pos: 1, neg: 0.33, cutoff: 17 },
+    // 3 Reasoning Ability
+    { examSlug: 'ssc-cgl', title: 'SSC CGL — Reasoning Ability Sectional Test', subject: 'Reasoning Ability', count: 25, durationMinutes: 20, pos: 2, neg: 0.5, cutoff: 38 },
+    { examSlug: 'rrb-ntpc', title: 'RRB NTPC — Reasoning Ability Sectional Test', subject: 'Reasoning Ability', count: 25, durationMinutes: 22, pos: 1, neg: 0.33, cutoff: 18 },
+    { examSlug: 'up-police', title: 'UP Police Constable — Reasoning Ability Sectional Test', subject: 'Reasoning Ability', count: 25, durationMinutes: 25, pos: 2, neg: 0.5, cutoff: 36 },
+    // 3 General Knowledge
+    { examSlug: 'ssc-cgl', title: 'SSC CGL — General Knowledge Sectional Test', subject: 'General Knowledge', count: 25, durationMinutes: 15, pos: 2, neg: 0.5, cutoff: 30 },
+    { examSlug: 'rrb-ntpc', title: 'RRB NTPC — General Knowledge Sectional Test', subject: 'General Knowledge', count: 25, durationMinutes: 15, pos: 1, neg: 0.33, cutoff: 16 },
+    { examSlug: 'up-police', title: 'UP Police Constable — General Knowledge & UP GK Sectional Test', subject: 'General Knowledge', count: 25, durationMinutes: 18, pos: 2, neg: 0.5, cutoff: 30 },
+    // 2 General Science
+    { examSlug: 'rrb-ntpc', title: 'RRB NTPC — General Science Sectional Test', subject: 'General Science', count: 25, durationMinutes: 18, pos: 1, neg: 0.33, cutoff: 17 },
+    { examSlug: 'upsssc-pet', title: 'UPSSSC PET — General Science Sectional Test', subject: 'General Science', count: 25, durationMinutes: 18, pos: 1, neg: 0.25, cutoff: 16 },
+    // 2 English Language
+    { examSlug: 'ssc-cgl', title: 'SSC CGL — English Language Sectional Test', subject: 'English Language', count: 25, durationMinutes: 18, pos: 2, neg: 0.5, cutoff: 36 },
+    { examSlug: 'ssc-chsl', title: 'SSC CHSL — English Language Sectional Test', subject: 'English Language', count: 25, durationMinutes: 18, pos: 2, neg: 0.5, cutoff: 35 },
+    // 1 General Hindi
+    { examSlug: 'up-police', title: 'UP Police Constable — General Hindi Sectional Test', subject: 'General Hindi', count: 25, durationMinutes: 18, pos: 2, neg: 0.5, cutoff: 34 },
+    // 1 Computer Awareness
+    { examSlug: 'ssc-cgl', title: 'SSC CGL — Computer Awareness Sectional Test', subject: 'Computer Awareness', count: 25, durationMinutes: 15, pos: 2, neg: 0.5, cutoff: 32 },
+  ];
+
+  const topicSpecs = [
+    { examSlug: 'ssc-cgl', title: 'SSC CGL — Percentage Topic Test', subject: 'Quantitative Aptitude', chapter: 'Percentage', tokens: ['percentage'] },
+    { examSlug: 'ssc-cgl', title: 'SSC CGL — Profit & Loss Topic Test', subject: 'Quantitative Aptitude', chapter: 'Profit & Loss', tokens: ['profit & loss', 'profit and loss'] },
+    { examSlug: 'ssc-cgl', title: 'SSC CGL — Ratio & Proportion Topic Test', subject: 'Quantitative Aptitude', chapter: 'Ratio & Proportion', tokens: ['ratio & proportion', 'ratio'] },
+    { examSlug: 'ssc-cgl', title: 'SSC CGL — Time & Work Topic Test', subject: 'Quantitative Aptitude', chapter: 'Time & Work', tokens: ['time & work'] },
+    { examSlug: 'ssc-cgl', title: 'SSC CGL — SI & CI Topic Test', subject: 'Quantitative Aptitude', chapter: 'Simple & Compound Interest', tokens: ['simple & compound interest'] },
+    { examSlug: 'ssc-chsl', title: 'SSC CHSL — Number System & HCF-LCM Topic Test', subject: 'Quantitative Aptitude', chapter: 'Number System & HCF-LCM', tokens: ['number system', 'hcf-lcm'] },
+    { examSlug: 'ssc-chsl', title: 'SSC CHSL — Average & Partnership Topic Test', subject: 'Quantitative Aptitude', chapter: 'Average & Partnership', tokens: ['average', 'partnership'] },
+    { examSlug: 'rrb-ntpc', title: 'RRB NTPC — Speed, Time, Distance & Trains Topic Test', subject: 'Quantitative Aptitude', chapter: 'Speed, Time, Distance & Trains', tokens: ['speed', 'distance', 'trains'] },
+    { examSlug: 'ssc-cgl', title: 'SSC CGL — Algebra & Simplification Topic Test', subject: 'Quantitative Aptitude', chapter: 'Algebra & Simplification', tokens: ['algebra', 'simplification'] },
+    { examSlug: 'ssc-cgl', title: 'SSC CGL — Geometry & Mensuration Topic Test', subject: 'Quantitative Aptitude', chapter: 'Geometry & Mensuration', tokens: ['geometry', 'mensuration'] },
+    { examSlug: 'ssc-chsl', title: 'SSC CHSL — Number & Alphabet Series Topic Test', subject: 'Reasoning Ability', chapter: 'Number & Alphabet Series', tokens: ['series'] },
+    { examSlug: 'ssc-chsl', title: 'SSC CHSL — Coding-Decoding Topic Test', subject: 'Reasoning Ability', chapter: 'Coding-Decoding', tokens: ['coding'] },
+    { examSlug: 'ssc-chsl', title: 'SSC CHSL — Analogy Topic Test', subject: 'Reasoning Ability', chapter: 'Analogy', tokens: ['analogy'] },
+    { examSlug: 'up-police', title: 'UP Police — Blood Relations Topic Test', subject: 'Reasoning Ability', chapter: 'Blood Relations', tokens: ['blood relations'] },
+    { examSlug: 'rrb-ntpc', title: 'RRB NTPC — Direction Sense Topic Test', subject: 'Reasoning Ability', chapter: 'Direction Sense', tokens: ['direction sense'] },
+    { examSlug: 'rrb-ntpc', title: 'RRB NTPC — Ranking & Order Topic Test', subject: 'Reasoning Ability', chapter: 'Ranking & Order', tokens: ['ranking'] },
+    { examSlug: 'ssc-cgl', title: 'SSC CGL — Syllogism Topic Test', subject: 'Reasoning Ability', chapter: 'Syllogism', tokens: ['syllogism'] },
+    { examSlug: 'ssc-cgl', title: 'SSC CGL — Seating Arrangement & Puzzles Topic Test', subject: 'Reasoning Ability', chapter: 'Seating Arrangement & Puzzles', tokens: ['seating', 'puzzles'] },
+    { examSlug: 'rrb-ntpc', title: 'RRB NTPC — Calendar & Clock Topic Test', subject: 'Reasoning Ability', chapter: 'Calendar & Clock', tokens: ['clock', 'calendar'] },
+    { examSlug: 'ssc-cgl', title: 'SSC CGL — Indian History Topic Test', subject: 'General Knowledge', chapter: 'Indian History', tokens: ['indian history', 'history'] },
+    { examSlug: 'ssc-cgl', title: 'SSC CGL — Indian Polity & Constitution Topic Test', subject: 'General Knowledge', chapter: 'Indian Polity & Constitution', tokens: ['polity', 'constitution'] },
+    { examSlug: 'ssc-cgl', title: 'SSC CGL — Indian Economy & Banking Topic Test', subject: 'General Knowledge', chapter: 'Indian Economy & Banking', tokens: ['economy', 'banking'] },
+    { examSlug: 'rrb-ntpc', title: 'RRB NTPC — Indian Geography & Rivers Topic Test', subject: 'General Knowledge', chapter: 'Indian Geography & Rivers', tokens: ['geography', 'rivers'] },
+    { examSlug: 'upsssc-pet', title: 'UPSSSC PET — UP Special GK Topic Test', subject: 'General Knowledge', chapter: 'Uttar Pradesh Special GK', tokens: ['uttar pradesh', 'up governance', 'up special'] },
+    { examSlug: 'rrb-ntpc', title: 'RRB NTPC — Physics Topic Test', subject: 'General Science', chapter: 'Physics', tokens: ['physics', 'mechanics', 'optics', 'units, heat'] },
+    { examSlug: 'rrb-ntpc', title: 'RRB NTPC — Chemistry Topic Test', subject: 'General Science', chapter: 'Chemistry', tokens: ['chemistry', 'atomic structure', 'acids'] },
+    { examSlug: 'rrb-ntpc', title: 'RRB NTPC — Biology Topic Test', subject: 'General Science', chapter: 'Biology', tokens: ['biology', 'human anatomy', 'cell biology'] },
+    { examSlug: 'ssc-cgl', title: 'SSC CGL — English Grammar & Vocabulary Topic Test', subject: 'English Language', chapter: 'Grammar, SVA & Vocabulary', tokens: ['grammar', 'error', 'synonyms', 'idioms', 'substitution'] },
+    { examSlug: 'upsssc-pet', title: 'UPSSSC PET — General Hindi Topic Test', subject: 'General Hindi', chapter: 'संधि, समास, पर्यायवाची व मुहावरे', tokens: ['general hindi', 'संधि', 'पर्यायवाची', 'मुहावरे', 'उपसर्ग', 'वाक्य'] },
+    { examSlug: 'ssc-cgl', title: 'SSC CGL — Computer Fundamentals Topic Test', subject: 'Computer Awareness', chapter: 'Computer Fundamentals & Memory', tokens: ['computer fundamentals', 'operating systems', 'internet'] },
+  ];
+
+  let createdCount = 0;
+  let skippedCount = 0;
+
+  for (const spec of fullMockSpecs) {
+    const { exam, questions: pool } = await getPool(spec.examSlug);
+    const chosen = selectBalancedFullMock(pool, 100, spec.sections);
+    if (dryRun) {
+      console.log(`[PLAN full_mock] ${spec.title} -> ${chosen.length} Qs`);
+      continue;
+    }
+    const res = await createAndLinkTest(
+      db,
+      exam,
+      null,
+      {
+        testType: 'full_mock',
+        title: spec.title,
+        subjectName: null,
+        topicName: null,
+        durationMinutes: spec.durationMinutes,
+        questions: chosen,
+      },
+      { pos: spec.pos, neg: spec.neg, cutoff: spec.cutoff, paid: false, draft: false }
+    );
+    if (res.skippedDuplicate) skippedCount += 1;
+    else createdCount += 1;
+    console.log(`[${res.skippedDuplicate ? 'EXISTS' : 'CREATED'}] full_mock: "${spec.title}" (${chosen.length} Qs)`);
+  }
+
+  for (const spec of sectionalSpecs) {
+    const { exam, questions: pool } = await getPool(spec.examSlug);
+    const chosen = shuffle(pool.filter((q) => subjectMatches(q.subject, spec.subject))).slice(0, spec.count);
+    if (chosen.length < 10) {
+      throw new Error(`Insufficient pool (${chosen.length}) for sectional "${spec.title}"`);
+    }
+    if (dryRun) {
+      console.log(`[PLAN sectional] ${spec.title} -> ${chosen.length} Qs`);
+      continue;
+    }
+    const res = await createAndLinkTest(
+      db,
+      exam,
+      null,
+      {
+        testType: 'sectional',
+        title: spec.title,
+        subjectName: spec.subject,
+        topicName: null,
+        durationMinutes: spec.durationMinutes,
+        questions: chosen,
+      },
+      { pos: spec.pos, neg: spec.neg, cutoff: spec.cutoff, paid: false, draft: false }
+    );
+    if (res.skippedDuplicate) skippedCount += 1;
+    else createdCount += 1;
+    console.log(`[${res.skippedDuplicate ? 'EXISTS' : 'CREATED'}] sectional: "${spec.title}" (${chosen.length} Qs)`);
+  }
+
+  for (const spec of topicSpecs) {
+    const { exam, questions: pool } = await getPool(spec.examSlug);
+    const chosen = shuffle(
+      pool.filter((q) => topicMatches(q.chapter, q.subject, spec.tokens))
+    ).slice(0, 15);
+    if (chosen.length < 10) {
+      throw new Error(`Insufficient pool (${chosen.length}) for topic "${spec.title}"`);
+    }
+    if (dryRun) {
+      console.log(`[PLAN topic] ${spec.title} -> ${chosen.length} Qs`);
+      continue;
+    }
+    const res = await createAndLinkTest(
+      db,
+      exam,
+      null,
+      {
+        testType: 'topic',
+        title: spec.title,
+        subjectName: spec.subject,
+        topicName: spec.chapter,
+        durationMinutes: 15,
+        questions: chosen,
+      },
+      { pos: 2, neg: 0.5, cutoff: 18, paid: false, draft: false }
+    );
+    if (res.skippedDuplicate) skippedCount += 1;
+    else createdCount += 1;
+    console.log(`[${res.skippedDuplicate ? 'EXISTS' : 'CREATED'}] topic: "${spec.title}" (${chosen.length} Qs)`);
+  }
+
+  console.log(`\n=== 48-Test Rollout Summary: Created=${createdCount}, Already Existed=${skippedCount} ===`);
+}
+
 async function main() {
   const opts = parseArgs(process.argv);
   if (opts.help) {
@@ -338,9 +607,13 @@ async function main() {
     process.exit(0);
   }
 
+  const projectRoot = process.cwd();
+  const db = createCliSupabase(projectRoot);
+  await ensureTargetExams(db);
+
   if (!opts.examSlug) {
-    printUsage();
-    throw new Error('--exam <slug> is required.');
+    await runRollout48(db, opts.dryRun);
+    return;
   }
 
   const normalizedType =
@@ -376,8 +649,6 @@ async function main() {
     Number(opts.duration || defaultDurations[normalizedType])
   );
 
-  const projectRoot = process.cwd();
-  const db = createCliSupabase(projectRoot);
   const { bySlug } = await fetchExamsLookup(db);
 
   const exam = bySlug.get(opts.examSlug);

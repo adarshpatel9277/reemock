@@ -40,8 +40,9 @@ export default async function MocksPage({ searchParams }) {
       withTimeout(
         supabase
           .from('mock_tests')
-          .select(`${TEST_SELECT}, questions(count)`)
+          .select(`${TEST_SELECT}, questions(count), mock_test_questions(count)`)
           .eq('is_published', true)
+          .is('university_subject_id', null)
           .order('created_at', { ascending: false }),
         8000,
         { data: [], error: { message: 'Timed out loading mock tests.' } }
@@ -81,8 +82,9 @@ export default async function MocksPage({ searchParams }) {
       testsRes.error
         ? fallbackClient
             .from('mock_tests')
-            .select(`${TEST_SELECT}, questions(count)`)
+            .select(`${TEST_SELECT}, questions(count), mock_test_questions(count)`)
             .eq('is_published', true)
+            .is('university_subject_id', null)
             .order('created_at', { ascending: false })
         : Promise.resolve(testsRes),
       categoriesRes.error
@@ -112,22 +114,34 @@ export default async function MocksPage({ searchParams }) {
       .from('mock_tests')
       .select(TEST_SELECT)
       .eq('is_published', true)
+      .is('university_subject_id', null)
       .order('created_at', { ascending: false });
 
     if (!plainRes.error) {
       rawTests = plainRes.data ?? [];
       testsError = null;
-      const counts = await Promise.all(
-        rawTests.map((t) =>
-          readClient
-            .from('questions')
-            .select('id', { count: 'exact', head: true })
-            .eq('test_id', t.id)
-        )
-      );
+      const [counts, linkedCounts] = await Promise.all([
+        Promise.all(
+          rawTests.map((t) =>
+            readClient
+              .from('questions')
+              .select('id', { count: 'exact', head: true })
+              .eq('test_id', t.id)
+          )
+        ),
+        Promise.all(
+          rawTests.map((t) =>
+            readClient
+              .from('mock_test_questions')
+              .select('question_id', { count: 'exact', head: true })
+              .eq('test_id', t.id)
+          )
+        ),
+      ]);
       rawTests = rawTests.map((t, i) => ({
         ...t,
         questions: [{ count: counts[i]?.count ?? 0 }],
+        mock_test_questions: [{ count: linkedCounts[i]?.count ?? 0 }],
       }));
     }
   }
@@ -147,9 +161,12 @@ export default async function MocksPage({ searchParams }) {
     examName: test.exams?.name ?? '',
     categoryId: test.exams?.category_id ?? test.exams?.exam_categories?.id ?? null,
     categoryName: test.exams?.exam_categories?.name ?? '',
-    questionCount: Array.isArray(test.questions)
-      ? Number(test.questions[0]?.count ?? 0)
-      : 0,
+    questionCount: Math.max(
+      Array.isArray(test.questions) ? Number(test.questions[0]?.count ?? 0) : 0,
+      Array.isArray(test.mock_test_questions)
+        ? Number(test.mock_test_questions[0]?.count ?? 0)
+        : 0
+    ),
     unlocked: hasContentAccess(activeEnrollments, {
       is_free: test.is_free,
       batch_id: test.batch_id,

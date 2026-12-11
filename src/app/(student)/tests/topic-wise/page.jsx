@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { BookOpen, Clock, Play } from 'lucide-react';
 import { createClient } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
-import { buildQuestionExamLookup } from '@/lib/questionSharing';
+import { buildQuestionExamLookup, fetchAllPaginated } from '@/lib/questionSharing';
 import EmptyStateGraphic from '@/components/graphics/EmptyStateGraphic';
 
 export const dynamic = 'force-dynamic';
@@ -26,10 +26,9 @@ export default async function TopicWiseTestsPage({ searchParams }) {
       .eq('is_published', true)
       .eq('test_type', 'topic')
       .order('created_at', { ascending: false }),
-    db
-      .from('questions')
-      .select('id, section_name, chapter_name')
-      .limit(2500),
+    fetchAllPaginated((from, to) =>
+      db.from('questions').select('id, section_name, chapter_name').range(from, to)
+    ),
     buildQuestionExamLookup(db),
   ]);
 

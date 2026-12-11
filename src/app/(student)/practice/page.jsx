@@ -1,7 +1,7 @@
 import { createClient, getCachedUser } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import { getActiveEnrollments } from '@/lib/access';
-import { buildQuestionExamLookup } from '@/lib/questionSharing';
+import { buildQuestionExamLookup, fetchAllPaginated } from '@/lib/questionSharing';
 import { withTimeout } from '@/lib/async';
 import CustomPracticeClient from '@/components/CustomPracticeClient';
 
@@ -61,7 +61,9 @@ export default async function PracticeBuilderPage({ searchParams }) {
 
   let questionMeta = [];
   const metaRes = await withTimeout(
-    db.from('questions').select('id, test_id, section_name, chapter_name').limit(3000),
+    fetchAllPaginated((from, to) =>
+      db.from('questions').select('id, test_id, section_name, chapter_name').range(from, to)
+    ),
     6000,
     { data: [] }
   );

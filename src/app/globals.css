@@ -127,6 +127,43 @@ body::-webkit-scrollbar {
   animation: authPanelFade 0.25s ease-out both;
 }
 
+@keyframes explorerZoomIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.94);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes explorerZoomOut {
+  0% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+}
+
+.animate-explorer-in {
+  animation: explorerZoomIn 210ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-explorer-out {
+  animation: explorerZoomOut 160ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-explorer-in,
+  .animate-explorer-out {
+    animation: none;
+  }
+}
+
 .print-only {
   display: none;
 }

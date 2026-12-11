@@ -2,7 +2,7 @@ import { redirect } from 'next/navigation';
 import { createClient, getCachedUserProfile } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import { isStaffRole } from '@/lib/rbac';
-import { buildQuestionExamLookup } from '@/lib/questionSharing';
+import { buildQuestionExamLookup, fetchAllPaginated } from '@/lib/questionSharing';
 import { withTimeout } from '@/lib/async';
 import AdminCoverageClient from '@/components/AdminCoverageClient';
 
@@ -34,10 +34,12 @@ export default async function AdminCoveragePage() {
         { data: null, error: { message: 'timeout' } }
       ),
       withTimeout(
-        db
-          .from('questions')
-          .select('id, test_id, section_name, subject, chapter_name, topic, status')
-          .limit(15000),
+        fetchAllPaginated((from, to) =>
+          db
+            .from('questions')
+            .select('id, test_id, section_name, subject, chapter_name, topic, status')
+            .range(from, to)
+        ),
         10000,
         { data: null, error: { message: 'timeout' } }
       ),
@@ -65,10 +67,9 @@ export default async function AdminCoveragePage() {
       : [];
 
   if (questionsSettled.status === 'fulfilled' && questionsSettled.value?.error) {
-    const basicQs = await db
-      .from('questions')
-      .select('id, test_id, section_name, chapter_name')
-      .limit(15000);
+    const basicQs = await fetchAllPaginated((from, to) =>
+      db.from('questions').select('id, test_id, section_name, chapter_name').range(from, to)
+    );
     questions = basicQs.data ?? [];
   }
 

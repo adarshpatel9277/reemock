@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useMemo, useState } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import {
@@ -10,6 +10,7 @@ import {
   FileJson,
   FileSpreadsheet,
   FolderTree,
+  Layers,
   ListChecks,
   Plus,
   Radio,
@@ -23,7 +24,9 @@ import {
   normalizeJsonQuestions,
   normalizeSheetRows,
 } from '@/lib/questionImport';
+import { getExamPatternPills } from '@/lib/catalogData';
 import AdminField from '@/components/AdminField';
+import AdminSlotQuestionStudio from '@/components/AdminSlotQuestionStudio';
 
 const NEGATIVE_MARK_PRESETS = [0, 0.25, 0.33, 0.5];
 
@@ -56,15 +59,86 @@ const SAMPLE_QUESTIONS_TEMPLATE = [
 ];
 
 export default function AdminTestsClient({
+  initialCategories = [],
   initialExams = [],
+  initialExamSubjects = [],
+  initialSlotsIndex = {},
   initialBatches = [],
   initialTests = [],
   isAdmin = false,
 }) {
   const router = useRouter();
+  const [studioMode, setStudioMode] = useState(
+    initialCategories.length > 0 ? 'slots' : 'classic'
+  );
   const [tests, setTests] = useState(initialTests);
   const [statusMsg, setStatusMsg] = useState('');
   const [errorMsg, setErrorMsg] = useState('');
+
+  // Slot Drill-Down Studio state
+  const [slotsIndex, setSlotsIndex] = useState(initialSlotsIndex);
+  const [slotCatId, setSlotCatId] = useState(initialCategories[0]?.id || '');
+
+  const examsInCategory = useMemo(
+    () =>
+      initialExams.filter((ex) =>
+        slotCatId ? ex.category_id === slotCatId : true
+      ),
+    [initialExams, slotCatId]
+  );
+
+  const [slotExamId, setSlotExamId] = useState(
+    initialExams.find((ex) => ex.category_id === initialCategories[0]?.id)?.id ||
+      initialExams[0]?.id ||
+      ''
+  );
+
+  const activeSlotExam = useMemo(
+    () => initialExams.find((ex) => ex.id === slotExamId) || examsInCategory[0] || null,
+    [initialExams, examsInCategory, slotExamId]
+  );
+
+  const subjectsForExam = useMemo(
+    () =>
+      activeSlotExam
+        ? initialExamSubjects.filter((s) => s.exam_id === activeSlotExam.id)
+        : [],
+    [initialExamSubjects, activeSlotExam]
+  );
+
+  const [slotSubjectId, setSlotSubjectId] = useState('full');
+
+  const activeSlotSubject = useMemo(() => {
+    if (!activeSlotExam || slotSubjectId === 'full') return null;
+    return subjectsForExam.find((s) => s.id === slotSubjectId) || null;
+  }, [activeSlotExam, subjectsForExam, slotSubjectId]);
+
+  function handleSlotCategoryChange(nextCatId) {
+    setSlotCatId(nextCatId);
+    const firstExam = initialExams.find((ex) => ex.category_id === nextCatId);
+    setSlotExamId(firstExam?.id || '');
+    setSlotSubjectId('full');
+  }
+
+  function handleSlotExamChange(nextExamId) {
+    setSlotExamId(nextExamId);
+    setSlotSubjectId('full');
+  }
+
+  function handleCompetitiveSlotUpdated(slotNum, testObj, qCount) {
+    if (!activeSlotExam) return;
+    const bucketKey = activeSlotSubject ? activeSlotSubject.id : 'full';
+    setSlotsIndex((prev) => ({
+      ...prev,
+      [activeSlotExam.id]: {
+        ...(prev[activeSlotExam.id] || {}),
+        [bucketKey]: {
+          ...(prev[activeSlotExam.id]?.[bucketKey] || {}),
+          [slotNum]: { ...testObj, questionCount: qCount },
+        },
+      },
+    }));
+  }
 
   // Mock Test Form
   const [editingTestId, setEditingTestId] = useState(null);
@@ -586,6 +660,34 @@ export default function AdminTestsClient({
         )}
       </div>
 
+      {/* Mode Switcher: 4-Level Slot Studio vs Classic / Live / Daily */}
+      <div className="inline-flex flex-wrap gap-1.5 rounded-2xl border border-[#E2E8F0] bg-white p-1.5 shadow-xs">
+        <button
+          type="button"
+          onClick={() => setStudioMode('slots')}
+          className={`inline-flex items-center gap-1.5 rounded-xl px-4 py-2 text-xs font-bold transition ${
+            studioMode === 'slots'
+              ? 'bg-[#0E1324] text-white'
+              : 'text-slate-600 hover:bg-[#F8FAFC] hover:text-[#0E1324]'
+          }`}
+        >
+          <Layers className="h-3.5 w-3.5 text-[#FF6B00]" />
+          <span>Slot Drill-Down Studio (#001 – #050)</span>
+        </button>
+        <button
+          type="button"
+          onClick={() => setStudioMode('classic')}
+          className={`inline-flex items-center gap-1.5 rounded-xl px-4 py-2 text-xs font-bold transition ${
+            studioMode === 'classic'
+              ? 'bg-[#0E1324] text-white'
+              : 'text-slate-600 hover:bg-[#F8FAFC] hover:text-[#0E1324]'
+          }`}
+        >
+          <Radio className="h-3.5 w-3.5 text-emerald-500" />
+          <span>All Tests, Live &amp; Daily Quizzes ({tests.length})</span>
+        </button>
+      </div>
+
       {statusMsg && (
         <div className="flex items-center gap-2 rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm font-medium text-emerald-800">
           <CheckCircle2 className="h-4 w-4 shrink-0 text-emerald-600" />
@@ -597,6 +699,108 @@ export default function AdminTestsClient({
           {errorMsg}
         </div>
       )}
+
+      {studioMode === 'slots' && initialCategories.length > 0 && (
+        <div className="space-y-6">
+          <div className="grid gap-4 rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-xs sm:grid-cols-3">
+            <AdminField label="1. Select Category" required>
+              <select
+                value={slotCatId}
+                onChange={(e) => handleSlotCategoryChange(e.target.value)}
+                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm font-bold text-[#0E1324]"
+              >
+                {initialCategories.map((cat) => (
+                  <option key={cat.id} value={cat.id}>
+                    {cat.name}
+                  </option>
+                ))}
+              </select>
+            </AdminField>
+
+            <AdminField label="2. Select Exam" required>
+              <select
+                value={activeSlotExam?.id || ''}
+                onChange={(e) => handleSlotExamChange(e.target.value)}
+                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm font-bold text-[#0E1324]"
+              >
+                {examsInCategory.map((ex) => (
+                  <option key={ex.id} value={ex.id}>
+                    {ex.name}
+                  </option>
+                ))}
+              </select>
+            </AdminField>
+
+            <AdminField label="3. Select Subject" required>
+              <select
+                value={slotSubjectId}
+                onChange={(e) => setSlotSubjectId(e.target.value)}
+                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm font-bold text-[#0E1324]"
+              >
+                <option value="full">Full-Length Mocks (All Sections)</option>
+                {subjectsForExam.map((subj) => (
+                  <option key={subj.id} value={subj.id}>
+                    {subj.name} ({subj.question_count} Qs)
+                  </option>
+                ))}
+              </select>
+            </AdminField>
+
+            {activeSlotExam && (
+              <div className="flex flex-wrap items-center gap-2 sm:col-span-3">
+                <span className="text-[11px] font-extrabold uppercase tracking-wide text-slate-500">
+                  2026 Pattern Defaults:
+                </span>
+                {getExamPatternPills(activeSlotExam).map((pill) => (
+                  <span
+                    key={pill}
+                    className="rounded-lg border border-[#E2E8F0] bg-[#F3F8FF] px-2.5 py-1 text-xs font-bold text-[#0E1324]"
+                  >
+                    {pill}
+                  </span>
+                ))}
+              </div>
+            )}
+          </div>
+
+          {activeSlotExam && (
+            <AdminSlotQuestionStudio
+              key={`comp-${activeSlotExam.id}-${activeSlotSubject?.id || 'full'}`}
+              apiBase="/api/admin/mocks"
+              scopeKey={`comp-${activeSlotExam.id}-${activeSlotSubject?.id || 'full'}`}
+              slotContextPayload={{
+                examId: activeSlotExam.id,
+                ...(activeSlotSubject ? { examSubjectId: activeSlotSubject.id } : {}),
+              }}
+              defaultTitlePrefix={`${activeSlotExam.name} — ${
+                activeSlotSubject ? activeSlotSubject.name : 'Full-Length'
+              }`}
+              defaultSectionName={
+                activeSlotSubject ? activeSlotSubject.name : 'General'
+              }
+              defaultDuration={
+                Number(activeSlotExam.pattern_json?.duration_minutes) || 60
+              }
+              defaultPositiveMarks={
+                Number(activeSlotExam.pattern_json?.positive_marks) || 1
+              }
+              defaultNegativeMarks={
+                Number(activeSlotExam.pattern_json?.negative_marks ?? 0)
+              }
+              slotsByNumber={
+                slotsIndex[activeSlotExam.id]?.[
+                  activeSlotSubject ? activeSlotSubject.id : 'full'
+                ] || {}
+              }
+              onSlotTestUpdated={handleCompetitiveSlotUpdated}
+              onNotify={notify}
+            />
+          )}
+        </div>
+      )}
+
+      {studioMode === 'classic' && (
+        <>
 
       {/* Create / Edit Mock Test */}
       <form
@@ -1520,6 +1724,8 @@ export default function AdminTestsClient({
           ))}
         </div>
       </div>
+        </>
+      )}
     </div>
   );
 }

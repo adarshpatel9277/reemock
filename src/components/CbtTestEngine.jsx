@@ -12,26 +12,22 @@ import { useRouter } from 'next/navigation';
 import {
   AlertTriangle,
   Bookmark,
-  Calculator,
   Check,
   ChevronLeft,
   ChevronRight,
-  Clock,
   Eraser,
   Flag,
-  Languages,
   Loader2,
   Maximize2,
   Play,
   RotateCcw,
-  Send,
   ShieldAlert,
   Sparkles,
   Sun,
   Swords,
 } from 'lucide-react';
 import { createClient } from '@/lib/supabase/client';
-import ExamCalculator from '@/components/ExamCalculator';
+import FullscreenExamShell from '@/components/FullscreenExamShell';
 
 const DRAFT_MAX_AGE_MS = 24 * 60 * 60 * 1000;
 
@@ -101,7 +97,6 @@ export default function CbtTestEngine({
   const [lang, setLang] = useState(initialLang === 'hi' ? 'hi' : 'en');
   const [fontSize, setFontSize] = useState('base');
   const [eyeCareWarm, setEyeCareWarm] = useState(false);
-  const [showCalc, setShowCalc] = useState(false);
 
   const [currentIndex, setCurrentIndex] = useState(0);
   const [activeSectionIdx, setActiveSectionIdx] = useState(0);
@@ -868,170 +863,96 @@ export default function CbtTestEngine({
   const selectedOpt = selectedMap[currentQuestion.id];
   const fontScale = FONT_SIZE_CLASSES[fontSize] || FONT_SIZE_CLASSES.base;
 
-  const surfaceBg = eyeCareWarm
-    ? 'bg-[#FAF7F0] text-[#0E1324]'
-    : 'bg-[#F8FAFC] text-[#0E1324]';
-  const headerBg = eyeCareWarm
-    ? 'border-[#E6DEC8] bg-[#FFFDF8] text-[#0E1324]'
-    : 'border-slate-200 bg-white text-[#0E1324]';
   const subtleBorder = eyeCareWarm ? 'border-[#E6DEC8]' : 'border-slate-200';
   const controlBtn = eyeCareWarm
     ? 'border-[#DDD3BC] bg-[#F5F0E6] text-[#0E1324] hover:bg-[#EDE6D6]'
     : 'border-slate-200 bg-white text-slate-700 hover:bg-slate-50 hover:text-[#0E1324]';
 
-  return (
-    <div className={`flex min-h-screen flex-col ${surfaceBg}`}>
-      {/* Top CBT Header */}
-      <header
-        className={`sticky top-0 z-30 flex flex-wrap items-center justify-between gap-2.5 border-b px-4 py-2.5 sm:px-6 ${headerBg}`}
+  const paletteItems = questions.map((q, idx) => {
+    const hasAns = selectedMap[q.id] !== undefined;
+    const isMarked = Boolean(reviewMap[q.id]);
+    const isVisited = Boolean(visitedMap[q.id]);
+    const isLockedQuestion =
+      sectionalLocking &&
+      activeSectionName &&
+      (q.section_name || 'General') !== activeSectionName;
+
+    let state = 'not_visited';
+    if (isLockedQuestion) state = 'locked';
+    else if (isMarked) state = 'marked';
+    else if (hasAns) state = 'answered';
+    else if (isVisited) state = 'unanswered';
+
+    return {
+      id: q.id,
+      label: idx + 1,
+      state,
+      isCurrent: idx === currentIndex,
+      disabled: isLockedQuestion,
+      hasDot: isMarked && hasAns,
+      onClick: () => goToQuestion(idx),
+    };
+  });
+
+  const extraHeaderActions = (
+    <>
+      {savedLabel && (
+        <span className="inline-flex items-center gap-1 rounded-lg border border-emerald-200 bg-emerald-50 px-2 py-1 text-[11px] font-semibold text-emerald-700">
+          <Check className="h-3 w-3" />
+          {savedLabel}
+        </span>
+      )}
+
+      {/* Font Size Controls */}
+      <div className={`inline-flex items-center rounded-lg border p-0.5 ${controlBtn}`}>
+        {[
+          { key: 'sm', label: 'A-' },
+          { key: 'base', label: 'A' },
+          { key: 'lg', label: 'A+' },
+        ].map((item) => (
+          <button
+            key={item.key}
+            type="button"
+            onClick={() => setFontSize(item.key)}
+            className={`rounded-md px-2 py-1 text-xs font-bold transition ${
+              fontSize === item.key
+                ? 'bg-[#0E1324] text-white'
+                : 'text-slate-600 hover:text-[#0E1324]'
+            }`}
+          >
+            {item.label}
+          </button>
+        ))}
+      </div>
+
+      {/* Warm Paper Eye-Care Toggle */}
+      <button
+        type="button"
+        onClick={() => setEyeCareWarm((prev) => !prev)}
+        title="Toggle Warm Paper Eye-Care Mode"
+        className={`inline-flex items-center gap-1 rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition ${
+          eyeCareWarm
+            ? 'border-[#D9C79E] bg-[#F3EBD8] text-[#0E1324]'
+            : controlBtn
+        }`}
       >
-        <div className="min-w-0">
-          <div className="flex flex-wrap items-center gap-2">
-            <p className="truncate text-sm font-bold text-[#0E1324] sm:text-base">
-              {test.title}
-            </p>
-            {isReattempt && (
-              <span className="rounded-md border border-amber-200 bg-amber-50 px-2 py-0.5 text-[11px] font-semibold text-amber-800">
-                Practice Re-Attempt Mode
-              </span>
-            )}
-          </div>
-          <p className="text-[11px] text-slate-500">
-            +{test.positive_marks} / -{test.negative_marks} marking •{' '}
-            {questions.length} Questions
-          </p>
-        </div>
+        {eyeCareWarm ? (
+          <Sun className="h-3.5 w-3.5 text-[#FF6B00]" />
+        ) : (
+          <Sparkles className="h-3.5 w-3.5 text-[#FF6B00]" />
+        )}
+        <span className="hidden sm:inline">
+          {eyeCareWarm ? 'Crisp White' : 'Warm Paper'}
+        </span>
+      </button>
+    </>
+  );
 
-        <div className="flex flex-wrap items-center gap-2">
-          {savedLabel && (
-            <span className="inline-flex items-center gap-1 rounded-lg border border-emerald-200 bg-emerald-50 px-2 py-1 text-[11px] font-semibold text-emerald-700">
-              <Check className="h-3 w-3" />
-              {savedLabel}
-            </span>
-          )}
-
-          {/* Font Size Controls */}
-          <div
-            className={`inline-flex items-center rounded-lg border p-0.5 ${controlBtn}`}
-          >
-            {[
-              { key: 'sm', label: 'A-' },
-              { key: 'base', label: 'A' },
-              { key: 'lg', label: 'A+' },
-            ].map((item) => (
-              <button
-                key={item.key}
-                type="button"
-                onClick={() => setFontSize(item.key)}
-                className={`rounded-md px-2 py-1 text-xs font-bold transition ${
-                  fontSize === item.key
-                    ? 'bg-[#0E1324] text-white'
-                    : 'text-slate-600 hover:text-[#0E1324]'
-                }`}
-              >
-                {item.label}
-              </button>
-            ))}
-          </div>
-
-          {/* Warm Paper Eye-Care Toggle */}
-          <button
-            type="button"
-            onClick={() => setEyeCareWarm((prev) => !prev)}
-            title="Toggle Warm Paper Eye-Care Mode"
-            className={`inline-flex items-center gap-1 rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition ${
-              eyeCareWarm
-                ? 'border-[#D9C79E] bg-[#F3EBD8] text-[#0E1324]'
-                : controlBtn
-            }`}
-          >
-            {eyeCareWarm ? (
-              <Sun className="h-3.5 w-3.5 text-[#FF6B00]" />
-            ) : (
-              <Sparkles className="h-3.5 w-3.5 text-[#FF6B00]" />
-            )}
-            <span className="hidden sm:inline">
-              {eyeCareWarm ? 'Crisp White' : 'Warm Paper'}
-            </span>
-          </button>
-
-          {/* Calculator Toggle */}
-          {calculatorEnabled && (
-            <button
-              type="button"
-              onClick={() => setShowCalc((prev) => !prev)}
-              className={`inline-flex items-center gap-1 rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition ${
-                showCalc
-                  ? 'border-[#FF6B00] bg-[#FF6B00] text-white'
-                  : controlBtn
-              }`}
-            >
-              <Calculator className="h-3.5 w-3.5" />
-              <span className="hidden sm:inline">Calculator</span>
-            </button>
-          )}
-
-          {/* Language Toggle */}
-          <div
-            className={`inline-flex items-center rounded-lg border p-0.5 ${controlBtn}`}
-          >
-            <Languages className="ml-1.5 mr-1 h-3.5 w-3.5 text-[#FF6B00]" />
-            <button
-              type="button"
-              onClick={() => setLang('en')}
-              className={`rounded-md px-2 py-1 text-xs font-semibold transition ${
-                lang === 'en' ? 'bg-[#0E1324] text-white' : 'text-slate-600'
-              }`}
-            >
-              EN
-            </button>
-            <button
-              type="button"
-              onClick={() => setLang('hi')}
-              className={`rounded-md px-2 py-1 text-xs font-semibold transition ${
-                lang === 'hi' ? 'bg-[#0E1324] text-white' : 'text-slate-600'
-              }`}
-            >
-              हिन्दी
-            </button>
-          </div>
-
-          {/* Countdown Timer */}
-          <div
-            className={`inline-flex items-center gap-1.5 rounded-lg border px-3 py-1 font-mono text-sm font-bold ${
-              secondsLeft <= 300
-                ? 'border-rose-300 bg-rose-50 text-rose-700'
-                : 'border-emerald-200 bg-emerald-50 text-emerald-700'
-            }`}
-          >
-            <Clock className="h-4 w-4" />
-            <span>{formatSeconds(secondsLeft)}</span>
-          </div>
-
-          <button
-            type="button"
-            disabled={submitting}
-            onClick={() => setShowSubmitModal(true)}
-            className="inline-flex items-center gap-1.5 rounded-lg bg-emerald-600 px-3.5 py-1.5 text-xs font-semibold text-white transition hover:bg-emerald-700 disabled:opacity-60 sm:text-sm"
-          >
-            {submitting ? (
-              <>
-                <Loader2 className="h-3.5 w-3.5 animate-spin" />
-                <span>Submitting...</span>
-              </>
-            ) : (
-              <>
-                <Send className="h-3.5 w-3.5" />
-                <span>Submit Test</span>
-              </>
-            )}
-          </button>
-        </div>
-      </header>
-
+  const subHeader = (
+    <>
       {/* Anti-Cheat Tab Warning Banner */}
       {tabWarnings > 0 && (
-        <div className="flex items-center justify-center gap-2 border-b border-rose-200 bg-rose-50 px-4 py-2 text-xs font-semibold text-rose-700">
+        <div className="shrink-0 flex items-center justify-center gap-2 border-b border-rose-200 bg-rose-50 px-4 py-2 text-xs font-semibold text-rose-700">
           <ShieldAlert className="h-4 w-4 shrink-0" />
           <span>
             {tabWarnings >= maxTabWarnings
@@ -1045,7 +966,7 @@ export default function CbtTestEngine({
 
       {/* Submit Error Banner */}
       {submitError && !showSubmitModal && (
-        <div className="flex items-center justify-center gap-2 border-b border-rose-200 bg-rose-50 px-4 py-2 text-xs font-semibold text-rose-700">
+        <div className="shrink-0 flex items-center justify-center gap-2 border-b border-rose-200 bg-rose-50 px-4 py-2 text-xs font-semibold text-rose-700">
           <AlertTriangle className="h-4 w-4 shrink-0" />
           <span>{submitError}</span>
         </div>
@@ -1053,7 +974,7 @@ export default function CbtTestEngine({
 
       {/* Section Tabs (enforces Sectional Locking & Timing when enabled #9) */}
       <div
-        className={`flex items-center justify-between gap-2 overflow-x-auto border-b px-4 py-2 sm:px-6 ${
+        className={`shrink-0 flex items-center justify-between gap-2 overflow-x-auto border-b px-4 py-2 sm:px-6 ${
           eyeCareWarm
             ? 'border-[#E6DEC8] bg-[#F5F0E6]'
             : 'border-slate-200 bg-[#F3F8FF]'
@@ -1105,251 +1026,11 @@ export default function CbtTestEngine({
           </div>
         )}
       </div>
+    </>
+  );
 
-      {/* Main Two-Column CBT Area */}
-      <div className="flex flex-1 flex-col lg:flex-row">
-        {/* Question Canvas (text selection disabled while active) */}
-        <section className="flex flex-1 select-none flex-col justify-between p-4 sm:p-6">
-          <div
-            className={`rounded-2xl border p-5 shadow-sm ${
-              eyeCareWarm
-                ? 'border-[#E6DEC8] bg-[#FFFDF8]'
-                : 'border-slate-200 bg-white'
-            }`}
-          >
-            <div
-              className={`flex flex-wrap items-center justify-between gap-2 border-b pb-3 ${subtleBorder}`}
-            >
-              <div className="flex items-center gap-2">
-                <span className="rounded-lg bg-[#FFF3EB] px-2.5 py-1 text-xs font-bold text-[#FF6B00]">
-                  Question {currentIndex + 1} of {questions.length}
-                </span>
-                <span className="text-xs font-medium text-slate-500">
-                  {currentQuestion.section_name || 'General'}
-                </span>
-              </div>
-
-              <button
-                type="button"
-                onClick={toggleBookmark}
-                className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1 text-xs font-medium transition ${
-                  isCurrentBookmarked
-                    ? 'border-amber-300 bg-amber-50 text-amber-700'
-                    : controlBtn
-                }`}
-              >
-                <Bookmark
-                  className={`h-3.5 w-3.5 ${
-                    isCurrentBookmarked ? 'fill-amber-500 text-amber-500' : ''
-                  }`}
-                />
-                <span>{isCurrentBookmarked ? 'Bookmarked' : 'Bookmark'}</span>
-              </button>
-            </div>
-
-            <div className="mt-5 space-y-5">
-              {(currentQuestion.passage_en || currentQuestion.passage_hi) && (
-                <div className="rounded-xl border border-blue-200 bg-[#F3F8FF] p-4 text-xs leading-relaxed text-[#0E1324]">
-                  <p className="mb-1 text-[11px] font-extrabold uppercase tracking-wide text-blue-700">
-                    Directions / Passage
-                  </p>
-                  <p className="whitespace-pre-wrap">
-                    {lang === 'hi' && currentQuestion.passage_hi
-                      ? currentQuestion.passage_hi
-                      : currentQuestion.passage_en || currentQuestion.passage_hi}
-                  </p>
-                </div>
-              )}
-
-              <p
-                className={`whitespace-pre-wrap font-medium leading-relaxed text-[#0E1324] ${fontScale.question}`}
-              >
-                {questionText}
-              </p>
-
-              {currentQuestion.image_url && (
-                // eslint-disable-next-line @next/next/no-img-element
-                <img
-                  src={currentQuestion.image_url}
-                  alt={`Question ${currentIndex + 1} figure`}
-                  className="max-h-72 rounded-xl border border-slate-200 bg-white object-contain p-2"
-                />
-              )}
-
-              <div className="space-y-2.5">
-                {options.map((optText, idx) => {
-                  const isSelected = selectedOpt === idx;
-                  return (
-                    <button
-                      key={idx}
-                      type="button"
-                      onClick={() => selectOption(currentQuestion.id, idx)}
-                      className={`flex w-full items-start gap-3 rounded-xl border p-3.5 text-left transition ${fontScale.option} ${
-                        isSelected
-                          ? 'border-[#FF6B00] bg-[#FFF3EB] text-[#0E1324]'
-                          : eyeCareWarm
-                            ? 'border-[#E6DEC8] bg-[#FAF7F0] text-[#0E1324] hover:border-[#D3C4A4]'
-                            : 'border-slate-200 bg-white text-slate-800 hover:border-slate-300 hover:bg-slate-50'
-                      }`}
-                    >
-                      <span
-                        className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full border text-xs font-bold ${
-                          isSelected
-                            ? 'border-[#FF6B00] bg-[#FF6B00] text-white'
-                            : 'border-slate-300 bg-slate-50 text-slate-700'
-                        }`}
-                      >
-                        {String.fromCharCode(65 + idx)}
-                      </span>
-                      <span className="pt-0.5 leading-relaxed">{optText}</span>
-                    </button>
-                  );
-                })}
-              </div>
-            </div>
-          </div>
-
-          {/* Bottom Controls */}
-          <div
-            className={`mt-6 flex flex-wrap items-center justify-between gap-3 border-t pt-4 ${subtleBorder}`}
-          >
-            <div className="flex flex-wrap items-center gap-2">
-              <button
-                type="button"
-                onClick={toggleMarkForReview}
-                className={`inline-flex items-center gap-1.5 rounded-xl border px-3.5 py-2 text-xs font-semibold transition sm:text-sm ${
-                  isCurrentMarked
-                    ? 'border-purple-300 bg-purple-50 text-purple-700'
-                    : controlBtn
-                }`}
-              >
-                <Flag className="h-4 w-4" />
-                <span>
-                  {isCurrentMarked ? 'Unmark Review' : 'Mark for Review'}
-                </span>
-              </button>
-
-              <button
-                type="button"
-                onClick={clearResponse}
-                disabled={selectedOpt === undefined}
-                className={`inline-flex items-center gap-1.5 rounded-xl border px-3.5 py-2 text-xs font-semibold transition disabled:opacity-40 sm:text-sm ${controlBtn}`}
-              >
-                <Eraser className="h-4 w-4" />
-                <span>Clear Response</span>
-              </button>
-            </div>
-
-            <div className="flex items-center gap-2">
-              <button
-                type="button"
-                onClick={() => goToQuestion(currentIndex - 1)}
-                disabled={currentIndex === 0}
-                className={`inline-flex items-center gap-1 rounded-xl border px-3.5 py-2 text-xs font-semibold transition disabled:opacity-40 sm:text-sm ${controlBtn}`}
-              >
-                <ChevronLeft className="h-4 w-4" />
-                <span>Previous</span>
-              </button>
-
-              <button
-                type="button"
-                onClick={() =>
-                  goToQuestion(
-                    currentIndex + 1 < questions.length ? currentIndex + 1 : 0
-                  )
-                }
-                className="inline-flex items-center gap-1 rounded-xl bg-[#FF6B00] px-4 py-2 text-xs font-semibold text-white shadow-sm transition hover:bg-[#EA580C] sm:text-sm"
-              >
-                <span>Save &amp; Next</span>
-                <ChevronRight className="h-4 w-4" />
-              </button>
-            </div>
-          </div>
-        </section>
-
-        {/* Right Question Palette Sidebar */}
-        <aside
-          className={`w-full shrink-0 border-t p-4 lg:w-80 lg:border-l lg:border-t-0 ${
-            eyeCareWarm
-              ? 'border-[#E6DEC8] bg-[#FFFDF8]'
-              : 'border-slate-200 bg-white'
-          }`}
-        >
-          <h2 className="text-sm font-bold text-[#0E1324]">Question Palette</h2>
-
-          <div className="mt-3 grid grid-cols-2 gap-2 text-[11px] text-slate-600">
-            <div className="flex items-center gap-2">
-              <span className="h-3.5 w-3.5 rounded bg-emerald-600" />
-              <span>Answered ({stats.answered})</span>
-            </div>
-            <div className="flex items-center gap-2">
-              <span className="h-3.5 w-3.5 rounded bg-purple-600" />
-              <span>Review ({stats.marked})</span>
-            </div>
-            <div className="flex items-center gap-2">
-              <span className="h-3.5 w-3.5 rounded bg-rose-600" />
-              <span>Unanswered ({stats.unansweredVisited})</span>
-            </div>
-            <div className="flex items-center gap-2">
-              <span className="h-3.5 w-3.5 rounded bg-slate-200" />
-              <span>Not Visited ({stats.notVisited})</span>
-            </div>
-          </div>
-
-          <div className="mt-4 grid grid-cols-5 gap-2 sm:grid-cols-8 lg:grid-cols-5">
-            {questions.map((q, idx) => {
-              const hasAns = selectedMap[q.id] !== undefined;
-              const isMarked = Boolean(reviewMap[q.id]);
-              const isVisited = Boolean(visitedMap[q.id]);
-              const isCurrent = idx === currentIndex;
-              const isLockedQuestion =
-                sectionalLocking &&
-                activeSectionName &&
-                (q.section_name || 'General') !== activeSectionName;
-
-              let colorClass =
-                'bg-slate-100 text-slate-700 hover:bg-slate-200 border border-slate-200';
-
-              if (isLockedQuestion) {
-                colorClass =
-                  'cursor-not-allowed bg-slate-50 text-slate-300 border border-slate-100';
-              } else if (isMarked) {
-                colorClass = 'bg-purple-600 text-white hover:bg-purple-700';
-              } else if (hasAns) {
-                colorClass = 'bg-emerald-600 text-white hover:bg-emerald-700';
-              } else if (isVisited) {
-                colorClass = 'bg-rose-600 text-white hover:bg-rose-700';
-              }
-
-              return (
-                <button
-                  key={q.id}
-                  type="button"
-                  disabled={isLockedQuestion}
-                  onClick={() => goToQuestion(idx)}
-                  className={`relative flex h-9 items-center justify-center rounded-lg text-xs font-bold transition ${colorClass} ${
-                    isCurrent ? 'ring-2 ring-[#FF6B00] ring-offset-2 ring-offset-white' : ''
-                  }`}
-                >
-                  {idx + 1}
-                  {isMarked && hasAns && (
-                    <span className="absolute -right-0.5 -top-0.5 h-2.5 w-2.5 rounded-full border border-white bg-emerald-500" />
-                  )}
-                </button>
-              );
-            })}
-          </div>
-        </aside>
-      </div>
-
-      {/* On-Screen Exam Calculator */}
-      {calculatorEnabled && showCalc && (
-        <ExamCalculator
-          paperWarm={eyeCareWarm}
-          onClose={() => setShowCalc(false)}
-        />
-      )}
-
+  const modals = (
+    <>
       {/* Blocking Fullscreen Exited Modal */}
       {showFullscreenModal && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-[#0E1324]/50 p-4 backdrop-blur-sm">
@@ -1448,6 +1129,184 @@ export default function CbtTestEngine({
           </div>
         </div>
       )}
-    </div>
+    </>
+  );
+
+  return (
+    <FullscreenExamShell
+      title={test.title}
+      subtitle={`+${test.positive_marks} / -${test.negative_marks} marking • ${questions.length} Questions`}
+      badge={isReattempt ? 'Practice Re-Attempt Mode' : ''}
+      lang={lang}
+      onLangChange={setLang}
+      timerText={formatSeconds(secondsLeft)}
+      timerUrgent={secondsLeft <= 300}
+      submitLabel="Submit Test"
+      submitting={submitting}
+      onSubmit={() => setShowSubmitModal(true)}
+      calculatorEnabled={calculatorEnabled}
+      eyeCareWarm={eyeCareWarm}
+      extraHeaderActions={extraHeaderActions}
+      subHeader={subHeader}
+      paletteStats={stats}
+      paletteItems={paletteItems}
+      modals={modals}
+    >
+      <div
+        className={`rounded-2xl border p-5 shadow-sm ${
+          eyeCareWarm
+            ? 'border-[#E6DEC8] bg-[#FFFDF8]'
+            : 'border-slate-200 bg-white'
+        }`}
+      >
+        <div
+          className={`flex flex-wrap items-center justify-between gap-2 border-b pb-3 ${subtleBorder}`}
+        >
+          <div className="flex items-center gap-2">
+            <span className="rounded-lg bg-[#FFF3EB] px-2.5 py-1 text-xs font-bold text-[#FF6B00]">
+              Question {currentIndex + 1} of {questions.length}
+            </span>
+            <span className="text-xs font-medium text-slate-500">
+              {currentQuestion.section_name || 'General'}
+            </span>
+          </div>
+
+          <button
+            type="button"
+            onClick={toggleBookmark}
+            className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1 text-xs font-medium transition ${
+              isCurrentBookmarked
+                ? 'border-amber-300 bg-amber-50 text-amber-700'
+                : controlBtn
+            }`}
+          >
+            <Bookmark
+              className={`h-3.5 w-3.5 ${
+                isCurrentBookmarked ? 'fill-amber-500 text-amber-500' : ''
+              }`}
+            />
+            <span>{isCurrentBookmarked ? 'Bookmarked' : 'Bookmark'}</span>
+          </button>
+        </div>
+
+        <div className="mt-5 space-y-5">
+          {(currentQuestion.passage_en || currentQuestion.passage_hi) && (
+            <div className="rounded-xl border border-blue-200 bg-[#F3F8FF] p-4 text-xs leading-relaxed text-[#0E1324]">
+              <p className="mb-1 text-[11px] font-extrabold uppercase tracking-wide text-blue-700">
+                Directions / Passage
+              </p>
+              <p className="whitespace-pre-wrap">
+                {lang === 'hi' && currentQuestion.passage_hi
+                  ? currentQuestion.passage_hi
+                  : currentQuestion.passage_en || currentQuestion.passage_hi}
+              </p>
+            </div>
+          )}
+
+          <p
+            className={`whitespace-pre-wrap font-medium leading-relaxed text-[#0E1324] ${fontScale.question}`}
+          >
+            {questionText}
+          </p>
+
+          {currentQuestion.image_url && (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img
+              src={currentQuestion.image_url}
+              alt={`Question ${currentIndex + 1} figure`}
+              className="max-h-72 rounded-xl border border-slate-200 bg-white object-contain p-2"
+            />
+          )}
+
+          <div className="space-y-2.5">
+            {options.map((optText, idx) => {
+              const isSelected = selectedOpt === idx;
+              return (
+                <button
+                  key={idx}
+                  type="button"
+                  onClick={() => selectOption(currentQuestion.id, idx)}
+                  className={`flex w-full items-start gap-3 rounded-xl border p-3.5 text-left transition ${fontScale.option} ${
+                    isSelected
+                      ? 'border-[#FF6B00] bg-[#FFF3EB] text-[#0E1324]'
+                      : eyeCareWarm
+                        ? 'border-[#E6DEC8] bg-[#FAF7F0] text-[#0E1324] hover:border-[#D3C4A4]'
+                        : 'border-slate-200 bg-white text-slate-800 hover:border-slate-300 hover:bg-slate-50'
+                  }`}
+                >
+                  <span
+                    className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-full border text-xs font-bold ${
+                      isSelected
+                        ? 'border-[#FF6B00] bg-[#FF6B00] text-white'
+                        : 'border-slate-300 bg-slate-50 text-slate-700'
+                    }`}
+                  >
+                    {String.fromCharCode(65 + idx)}
+                  </span>
+                  <span className="pt-0.5 leading-relaxed">{optText}</span>
+                </button>
+              );
+            })}
+          </div>
+        </div>
+      </div>
+
+      {/* Bottom Controls */}
+      <div
+        className={`mt-6 flex flex-wrap items-center justify-between gap-3 border-t pt-4 ${subtleBorder}`}
+      >
+        <div className="flex flex-wrap items-center gap-2">
+          <button
+            type="button"
+            onClick={toggleMarkForReview}
+            className={`inline-flex items-center gap-1.5 rounded-xl border px-3.5 py-2 text-xs font-semibold transition sm:text-sm ${
+              isCurrentMarked
+                ? 'border-purple-300 bg-purple-50 text-purple-700'
+                : controlBtn
+            }`}
+          >
+            <Flag className="h-4 w-4" />
+            <span>
+              {isCurrentMarked ? 'Unmark Review' : 'Mark for Review'}
+            </span>
+          </button>
+
+          <button
+            type="button"
+            onClick={clearResponse}
+            disabled={selectedOpt === undefined}
+            className={`inline-flex items-center gap-1.5 rounded-xl border px-3.5 py-2 text-xs font-semibold transition disabled:opacity-40 sm:text-sm ${controlBtn}`}
+          >
+            <Eraser className="h-4 w-4" />
+            <span>Clear Response</span>
+          </button>
+        </div>
+
+        <div className="flex items-center gap-2">
+          <button
+            type="button"
+            onClick={() => goToQuestion(currentIndex - 1)}
+            disabled={currentIndex === 0}
+            className={`inline-flex items-center gap-1 rounded-xl border px-3.5 py-2 text-xs font-semibold transition disabled:opacity-40 sm:text-sm ${controlBtn}`}
+          >
+            <ChevronLeft className="h-4 w-4" />
+            <span>Previous</span>
+          </button>
+
+          <button
+            type="button"
+            onClick={() =>
+              goToQuestion(
+                currentIndex + 1 < questions.length ? currentIndex + 1 : 0
+              )
+            }
+            className="inline-flex items-center gap-1 rounded-xl bg-[#FF6B00] px-4 py-2 text-xs font-semibold text-white shadow-sm transition hover:bg-[#EA580C] sm:text-sm"
+          >
+            <span>Save &amp; Next</span>
+            <ChevronRight className="h-4 w-4" />
+          </button>
+        </div>
+      </div>
+    </FullscreenExamShell>
   );
 }

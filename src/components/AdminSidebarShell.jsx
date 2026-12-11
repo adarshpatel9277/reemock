@@ -16,6 +16,7 @@ import {
   FileUp,
   Flag,
   FolderTree,
+  GraduationCap,
   History,
   IndianRupee,
   LayoutGrid,
@@ -44,6 +45,7 @@ const SEGMENT_LABELS = {
   mocks: 'Mock Tests',
   tests: 'Mock Tests',
   builder: 'Smart Builder',
+  university: 'University Courses (NEP)',
   questions: 'Question Bank',
   import: 'Bulk Import Wizard',
   pyqs: 'PYQs & Study Notes',
@@ -120,6 +122,11 @@ export default function AdminSidebarShell({
       href: '/admin/mocks/builder',
       label: 'Smart Mock Builder',
       icon: Sparkles,
+    },
+    {
+      href: '/admin/university',
+      label: 'University Courses',
+      icon: GraduationCap,
     },
     {
       href: '/admin/pyqs',

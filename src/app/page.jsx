@@ -2,6 +2,7 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import HeroSection from '@/components/home/HeroSection';
 import ExamSelectionBar from '@/components/home/ExamSelectionBar';
+import UniversityCoursesBar from '@/components/home/UniversityCoursesBar';
 import FeaturesSection from '@/components/home/FeaturesSection';
 import PopularTestsSection from '@/components/home/PopularTestsSection';
 import PlatformHighlights from '@/components/home/PlatformHighlights';
@@ -15,6 +16,7 @@ const POPULAR_TEST_SELECT =
 
 export default async function HomePage() {
   let categories = [];
+  let universityCourses = [];
   let popularTests = [];
   let liveTests = [];
   let batches = [];
@@ -24,7 +26,7 @@ export default async function HomePage() {
     const supabase = await createClient();
     const fallback = hasServiceRoleKey() ? createAdminClient() : null;
 
-    const [catRes, testRes, liveRes, batchRes, testimonialRes] =
+    const [catRes, uniRes, testRes, liveRes, batchRes, testimonialRes] =
       await Promise.all([
         supabase
           .from('exam_categories')
@@ -33,9 +35,15 @@ export default async function HomePage() {
           )
           .order('display_order', { ascending: true }),
         supabase
+          .from('university_courses')
+          .select('id, name, slug, short_code, total_semesters, sort_order')
+          .eq('is_active', true)
+          .order('sort_order', { ascending: true }),
+        supabase
           .from('mock_tests')
           .select(`${POPULAR_TEST_SELECT}, questions(count)`)
           .eq('is_published', true)
+          .is('university_subject_id', null)
           .order('is_free', { ascending: false })
           .order('created_at', { ascending: false })
           .limit(4),
@@ -64,6 +72,7 @@ export default async function HomePage() {
       ]);
 
     categories = catRes.data ?? [];
+    universityCourses = uniRes.data ?? [];
     let rawPopularTests = testRes.data ?? [];
     liveTests = liveRes.data ?? [];
     batches = batchRes.data ?? [];
@@ -72,12 +81,13 @@ export default async function HomePage() {
     if (
       fallback &&
       (catRes.error ||
+        uniRes.error ||
         testRes.error ||
         liveRes.error ||
         batchRes.error ||
         testimonialRes.error)
     ) {
-      const [c2, t2, l2, b2, ts2] = await Promise.all([
+      const [c2, u2, t2, l2, b2, ts2] = await Promise.all([
         catRes.error
           ? fallback
               .from('exam_categories')
@@ -86,11 +96,19 @@ export default async function HomePage() {
               )
               .order('display_order', { ascending: true })
           : Promise.resolve(catRes),
+        uniRes.error
+          ? fallback
+              .from('university_courses')
+              .select('id, name, slug, short_code, total_semesters, sort_order')
+              .eq('is_active', true)
+              .order('sort_order', { ascending: true })
+          : Promise.resolve(uniRes),
         testRes.error
           ? fallback
               .from('mock_tests')
               .select(`${POPULAR_TEST_SELECT}, questions(count)`)
               .eq('is_published', true)
+              .is('university_subject_id', null)
               .order('is_free', { ascending: false })
               .order('created_at', { ascending: false })
               .limit(4)
@@ -125,6 +143,7 @@ export default async function HomePage() {
           : Promise.resolve(testimonialRes),
       ]);
       categories = c2.data ?? [];
+      universityCourses = u2.data ?? [];
       rawPopularTests = t2.data ?? [];
       liveTests = l2.data ?? [];
       batches = b2.data ?? [];
@@ -179,6 +198,7 @@ export default async function HomePage() {
       <main className="flex-1">
         <HeroSection />
         <ExamSelectionBar categories={categories} />
+        <UniversityCoursesBar courses={universityCourses} />
         <FeaturesSection />
         <PopularTestsSection tests={popularTests} />
         <PlatformHighlights

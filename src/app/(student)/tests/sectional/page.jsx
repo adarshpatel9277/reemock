@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { Clock, Layers, Play } from 'lucide-react';
 import { createClient } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
-import { buildQuestionExamLookup } from '@/lib/questionSharing';
+import { buildQuestionExamLookup, fetchAllPaginated } from '@/lib/questionSharing';
 import EmptyStateGraphic from '@/components/graphics/EmptyStateGraphic';
 
 export const dynamic = 'force-dynamic';
@@ -16,12 +16,12 @@ export default async function SectionalTestsPage() {
       .from('mock_tests')
       .select('id, title, subject_name, test_type, duration_minutes, positive_marks, negative_marks, is_free, exams(id, name)')
       .eq('is_published', true)
+      .is('university_subject_id', null)
       .eq('test_type', 'sectional')
       .order('created_at', { ascending: false }),
-    db
-      .from('questions')
-      .select('id, section_name')
-      .limit(2000),
+    fetchAllPaginated((from, to) =>
+      db.from('questions').select('id, section_name').range(from, to)
+    ),
     buildQuestionExamLookup(db),
   ]);
 

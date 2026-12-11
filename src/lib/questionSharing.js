@@ -4,6 +4,23 @@
  */
 
 /**
+ * Paginates through all rows of a Supabase table cleanly beyond the 1,000-row PostgREST cap.
+ */
+export async function fetchAllPaginated(buildPageQuery, pageSize = 1000, maxRows = 20000) {
+  const all = [];
+  for (let from = 0; from < maxRows; from += pageSize) {
+    const res = await buildPageQuery(from, from + pageSize - 1);
+    if (res?.error) {
+      return { data: all, error: res.error };
+    }
+    const batch = res?.data ?? [];
+    all.push(...batch);
+    if (batch.length < pageSize) break;
+  }
+  return { data: all, error: null };
+}
+
+/**
  * Loads `questionId -> Set(examId)` from `question_exam_map` plus legacy `test.exam_id` fallback.
  */
 export async function buildQuestionExamLookup(db) {
@@ -25,12 +42,16 @@ export async function buildQuestionExamLookup(db) {
   };
 
   const [mapRes, legacyRes] = await Promise.allSettled([
-    db.from('question_exam_map').select('question_id, exam_id').limit(10000),
-    db
-      .from('questions')
-      .select('id, mock_tests(exam_id)')
-      .not('test_id', 'is', null)
-      .limit(10000),
+    fetchAllPaginated((from, to) =>
+      db.from('question_exam_map').select('question_id, exam_id').range(from, to)
+    ),
+    fetchAllPaginated((from, to) =>
+      db
+        .from('questions')
+        .select('id, mock_tests(exam_id)')
+        .not('test_id', 'is', null)
+        .range(from, to)
+    ),
   ]);
 
   if (mapRes.status === 'fulfilled' && !mapRes.value?.error) {

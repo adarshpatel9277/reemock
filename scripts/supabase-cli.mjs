@@ -182,6 +182,63 @@ export async function upsertQuestionExamMappings(db, pairs) {
 }
 
 /**
+ * Ensures the 5 core target exam slugs (`ssc-cgl`, `ssc-chsl`, `rrb-ntpc`, `up-police`, `upsssc-pet`)
+ * exist in `public.exams` without modifying existing records.
+ */
+export async function ensureTargetExams(db) {
+  const TARGET_EXAMS = [
+    { slug: 'ssc-cgl', name: 'SSC CGL', catSlug: 'ssc', catName: 'SSC' },
+    { slug: 'ssc-chsl', name: 'SSC CHSL', catSlug: 'ssc', catName: 'SSC' },
+    { slug: 'rrb-ntpc', name: 'RRB NTPC', catSlug: 'railways', catName: 'Railways' },
+    { slug: 'up-police', name: 'UP Police Constable', catSlug: 'police', catName: 'Police' },
+    { slug: 'upsssc-pet', name: 'UPSSSC PET', catSlug: 'upsc-state-psc', catName: 'UPSC & State PSC' },
+  ];
+
+  const { data: existingExams, error: exErr } = await db
+    .from('exams')
+    .select('id, slug');
+  if (exErr) return;
+
+  const existingSlugs = new Set(
+    (existingExams ?? []).map((e) => String(e.slug || '').trim().toLowerCase())
+  );
+  const missing = TARGET_EXAMS.filter((t) => !existingSlugs.has(t.slug));
+  if (missing.length === 0) return;
+
+  const { data: cats } = await db
+    .from('exam_categories')
+    .select('id, slug, name');
+  const catBySlug = new Map(
+    (cats ?? []).map((c) => [String(c.slug || '').trim().toLowerCase(), c.id])
+  );
+
+  for (const item of missing) {
+    let categoryId = catBySlug.get(item.catSlug) ?? null;
+    if (!categoryId) {
+      const { data: createdCat } = await db
+        .from('exam_categories')
+        .insert({ name: item.catName, slug: item.catSlug, display_order: 50 })
+        .select('id')
+        .maybeSingle();
+      if (createdCat?.id) {
+        categoryId = createdCat.id;
+        catBySlug.set(item.catSlug, categoryId);
+      }
+    }
+
+    await db.from('exams').upsert(
+      {
+        name: item.name,
+        slug: item.slug,
+        category_id: categoryId,
+        is_active: true,
+      },
+      { onConflict: 'slug', ignoreDuplicates: true }
+    );
+  }
+}
+
+/**
  * Fetches all rows from `public.exams` keyed by lowercased slug.
  */
 export async function fetchExamsLookup(db) {

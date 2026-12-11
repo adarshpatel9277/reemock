@@ -7,6 +7,8 @@ const BASE_URL =
 export default async function sitemap() {
   const staticRoutes = [
     '',
+    '/exams',
+    '/university',
     '/mocks',
     '/tests/sectional',
     '/tests/topic-wise',

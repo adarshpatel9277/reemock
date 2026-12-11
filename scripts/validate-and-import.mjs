@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {
   createCliSupabase,
+  ensureTargetExams,
   fetchExamsLookup,
   insertRowsWithColumnFallback,
   normalizeTextKey,
@@ -298,6 +299,7 @@ async function main() {
   }
 
   const db = createCliSupabase(projectRoot);
+  await ensureTargetExams(db);
   const targetStatus = isDraft ? 'pending_review' : 'published';
 
   const [{ bySlug: examBySlug }, existingIdByKey] = await Promise.all([

@@ -8,18 +8,17 @@ import {
   Award,
   Check,
   CheckCircle2,
-  Clock,
   Info,
   Languages,
   Play,
   RotateCcw,
   Share2,
   SlidersHorizontal,
-  Sparkles,
   Video,
   XCircle,
 } from 'lucide-react';
 import EmptyStateGraphic from '@/components/graphics/EmptyStateGraphic';
+import FullscreenExamShell from '@/components/FullscreenExamShell';
 import { getYouTubeEmbedUrl } from '@/lib/youtube';
 
 const QUESTION_COUNTS = [10, 20, 30];
@@ -617,7 +616,7 @@ export default function CustomPracticeClient({
     );
   }
 
-  // ======================== VIEW 2: ACTIVE PRACTICE RUNNER ========================
+  // ======================== VIEW 2: ACTIVE PRACTICE RUNNER (FULLSCREEN CBT) ========================
   if (phase === 'active' && currentQuestion) {
     const qText =
       lang === 'hi' && currentQuestion.question_hi
@@ -640,296 +639,277 @@ export default function CustomPracticeClient({
     const showInstantSolution =
       practiceMode === 'learning' && hasAnsweredCurrent;
 
+    const paletteStates = questions.map((q) => {
+      const ans = answers[q.id];
+      const isAns = ans !== undefined && ans !== null;
+      const isReview = Boolean(marked[q.id]);
+
+      if (practiceMode === 'learning' && isAns) {
+        return Number(ans) === Number(q.correct_option) ? 'answered' : 'wrong';
+      }
+      if (isReview) return 'marked';
+      if (isAns) return 'answered';
+      return 'not_visited';
+    });
+
+    const answeredCount = paletteStates.filter((s) => s === 'answered').length;
+    const markedCount = paletteStates.filter((s) => s === 'marked').length;
+    const wrongCount = paletteStates.filter((s) => s === 'wrong').length;
+    const notVisitedCount = paletteStates.filter(
+      (s) => s === 'not_visited'
+    ).length;
+
+    const paletteItems = questions.map((q, idx) => ({
+      id: q.id,
+      label: idx + 1,
+      state: paletteStates[idx],
+      isCurrent: idx === currentIndex,
+      onClick: () => setCurrentIndex(idx),
+    }));
+
+    const activeTitle = initialSharedTest
+      ? initialSharedTest.title
+      : chapter !== 'all'
+        ? `${chapter} Practice`
+        : section !== 'all'
+          ? `${section} Practice`
+          : 'Custom Practice Session';
+
     return (
-      <div className="space-y-4">
-        <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-[#E2E8F0] bg-white px-5 py-3.5 shadow-sm">
-          <div className="flex flex-wrap items-center gap-2.5">
-            <span className="rounded-full bg-[#FFF7ED] px-3 py-1 text-xs font-bold text-[#FF6B00]">
-              {initialSharedTest ? initialSharedTest.title : practiceMode === 'learning' ? 'Learning Mode' : 'Exam Mode'}
-            </span>
-            <span className="text-xs font-semibold text-slate-600">
-              Question {currentIndex + 1} of {questions.length}
-            </span>
-          </div>
-
-          <div className="flex flex-wrap items-center gap-2">
-            {/* #4 Share Custom Practice Test Button */}
-            {!initialSharedTest && (
-              <button
-                type="button"
-                disabled={sharing}
-                onClick={handleShareTest}
-                className="inline-flex items-center gap-1.5 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-1.5 text-xs font-bold text-[#0E1324] hover:border-[#FF6B00] hover:text-[#FF6B00]"
-              >
-                {copiedShare ? (
-                  <>
-                    <Check className="h-3.5 w-3.5 text-emerald-600" />
-                    <span>Link Copied!</span>
-                  </>
-                ) : (
-                  <>
-                    <Share2 className="h-3.5 w-3.5 text-[#FF6B00]" />
-                    <span>{sharing ? 'Saving...' : 'Share This Test'}</span>
-                  </>
-                )}
-              </button>
-            )}
-
+      <FullscreenExamShell
+        title={activeTitle}
+        subtitle={`Question ${currentIndex + 1} of ${questions.length} • ${
+          practiceMode === 'learning' ? 'Learning Mode' : 'Exam Mode'
+        }`}
+        badge={initialSharedTest ? 'Shared Set' : practiceMode === 'learning' ? 'Instant Check' : 'CBT Mode'}
+        lang={lang}
+        onLangChange={setLang}
+        timerText={
+          timerMinutes > 0
+            ? formatTime(secondsValue)
+            : `Elapsed ${formatTime(secondsValue)}`
+        }
+        timerUrgent={timerMinutes > 0 && secondsValue <= 60}
+        submitLabel="Submit Test"
+        onSubmit={() => setPhase('summary')}
+        extraHeaderActions={
+          !initialSharedTest ? (
             <button
               type="button"
-              onClick={() => setLang((prev) => (prev === 'en' ? 'hi' : 'en'))}
-              className="inline-flex items-center gap-1.5 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-1.5 text-xs font-bold text-[#0E1324] hover:border-[#FF6B00]"
+              disabled={sharing}
+              onClick={handleShareTest}
+              className="inline-flex items-center gap-1.5 rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] px-2.5 py-1.5 text-xs font-bold text-[#0E1324] hover:border-[#FF6B00] hover:text-[#FF6B00]"
             >
-              <Languages className="h-3.5 w-3.5 text-[#FF6B00]" />
-              <span>{lang === 'en' ? 'English | हिंदी' : 'हिंदी | English'}</span>
+              {copiedShare ? (
+                <>
+                  <Check className="h-3.5 w-3.5 text-emerald-600" />
+                  <span>Copied</span>
+                </>
+              ) : (
+                <>
+                  <Share2 className="h-3.5 w-3.5 text-[#FF6B00]" />
+                  <span className="hidden sm:inline">
+                    {sharing ? 'Saving...' : 'Share'}
+                  </span>
+                </>
+              )}
             </button>
-
-            <div className="inline-flex items-center gap-1.5 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-1.5 text-xs font-extrabold text-[#0E1324]">
-              <Clock className="h-3.5 w-3.5 text-[#FF6B00]" />
-              <span>
-                {timerMinutes > 0
-                  ? formatTime(secondsValue)
-                  : `Elapsed ${formatTime(secondsValue)}`}
-              </span>
+          ) : null
+        }
+        subHeader={
+          sharedUrl || notice ? (
+            <div className="shrink-0 space-y-1 border-b border-[#E2E8F0] bg-[#F3F8FF] px-4 py-2 text-xs text-[#0E1324]">
+              {sharedUrl && (
+                <p className="truncate font-semibold text-emerald-800">
+                  Shareable link ready: <code>{sharedUrl}</code>
+                </p>
+              )}
+              {notice && <p className="font-medium">{notice}</p>}
             </div>
-
-            <button
-              type="button"
-              onClick={() => setPhase('summary')}
-              className="rounded-xl bg-[#0E1324] px-4 py-1.5 text-xs font-bold text-white hover:bg-[#1e293b]"
-            >
-              Finish &amp; View Summary
-            </button>
+          ) : null
+        }
+        paletteSubtitle="Jump directly to any question below."
+        paletteStats={{
+          answered: answeredCount,
+          marked: markedCount,
+          unansweredVisited: wrongCount,
+          wrongLabel: practiceMode === 'learning' ? 'Wrong' : 'Unanswered',
+          notVisited: notVisitedCount,
+        }}
+        paletteItems={paletteItems}
+      >
+        <div className="space-y-5 rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-sm">
+          <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3">
+            <div className="flex flex-wrap items-center gap-2 text-xs">
+              <span className="rounded-md bg-[#FFF3EB] px-2.5 py-1 font-bold text-[#FF6B00]">
+                Question {currentIndex + 1} of {questions.length}
+              </span>
+              <span className="rounded-md bg-[#F3F8FF] px-2.5 py-1 font-bold text-[#0E1324]">
+                {currentQuestion.section_name}
+              </span>
+              {currentQuestion.chapter_name && (
+                <span className="rounded-md bg-slate-100 px-2.5 py-1 font-semibold text-slate-600">
+                  {currentQuestion.chapter_name}
+                </span>
+              )}
+            </div>
+            <span className="text-xs font-semibold text-slate-400">
+              {currentQuestion.exam_name || 'Shared Bank'}
+            </span>
           </div>
+
+          {(currentQuestion.passage_en || currentQuestion.passage_hi) && (
+            <div className="rounded-xl border border-blue-200 bg-[#F3F8FF] p-4 text-xs leading-relaxed text-[#0E1324]">
+              <p className="mb-1 text-[11px] font-extrabold uppercase text-blue-700">
+                Directions / Passage
+              </p>
+              <p className="whitespace-pre-wrap">
+                {lang === 'hi' && currentQuestion.passage_hi
+                  ? currentQuestion.passage_hi
+                  : currentQuestion.passage_en || currentQuestion.passage_hi}
+              </p>
+            </div>
+          )}
+
+          <p className="whitespace-pre-wrap text-base font-semibold leading-relaxed text-[#0E1324]">
+            {qText}
+          </p>
+
+          {currentQuestion.image_url && (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img
+              src={currentQuestion.image_url}
+              alt="Question illustration"
+              className="max-h-60 rounded-xl border border-[#E2E8F0] object-contain"
+            />
+          )}
+
+          <div className="space-y-2.5">
+            {opts.map((opt, idx) => {
+              const isSelected = Number(selectedOpt) === idx;
+              const isCorrectOpt =
+                Number(currentQuestion.correct_option) === idx;
+
+              let optClass =
+                'border-[#E2E8F0] bg-[#F8FAFC] hover:border-slate-300 text-[#0E1324]';
+              if (showInstantSolution) {
+                if (isCorrectOpt) {
+                  optClass =
+                    'border-emerald-500 bg-emerald-50 text-emerald-900 font-semibold';
+                } else if (isSelected && !isCorrectOpt) {
+                  optClass =
+                    'border-rose-500 bg-rose-50 text-rose-900 font-semibold';
+                } else {
+                  optClass =
+                    'border-[#E2E8F0] bg-white text-slate-500 opacity-80';
+                }
+              } else if (isSelected) {
+                optClass =
+                  'border-[#FF6B00] bg-[#FFF7ED] text-[#0E1324] font-semibold';
+              }
+
+              return (
+                <button
+                  key={idx}
+                  type="button"
+                  onClick={() => selectAnswer(currentQuestion.id, idx)}
+                  className={`flex w-full items-center gap-3 rounded-xl border px-4 py-3 text-left text-sm transition-colors ${optClass}`}
+                >
+                  <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-current/25 bg-white text-xs font-extrabold">
+                    {String.fromCharCode(65 + idx)}
+                  </span>
+                  <span className="flex-1">{opt}</span>
+                  {showInstantSolution && isCorrectOpt && (
+                    <CheckCircle2 className="h-4 w-4 shrink-0 text-emerald-600" />
+                  )}
+                  {showInstantSolution && isSelected && !isCorrectOpt && (
+                    <XCircle className="h-4 w-4 shrink-0 text-rose-600" />
+                  )}
+                </button>
+              );
+            })}
+          </div>
+
+          {showInstantSolution && (
+            <div className="space-y-3">
+              <div className="rounded-xl border border-emerald-200 bg-emerald-50/70 p-4 text-sm text-[#0E1324]">
+                <p className="text-xs font-extrabold uppercase tracking-wide text-emerald-800">
+                  Explanation (Correct Answer:{' '}
+                  {String.fromCharCode(
+                    65 + Number(currentQuestion.correct_option)
+                  )}
+                  )
+                </p>
+                <p className="mt-1.5 text-sm leading-relaxed text-slate-700">
+                  {expText || 'No detailed explanation provided.'}
+                </p>
+              </div>
+              <ProSolutionCards q={currentQuestion} lang={lang} />
+            </div>
+          )}
         </div>
 
-        {sharedUrl && (
-          <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-2.5 text-xs text-emerald-900">
-            <span className="truncate font-semibold">
-              Shareable link ready: <code>{sharedUrl}</code>
-            </span>
-          </div>
-        )}
-
-        {notice && (
-          <div className="rounded-xl border border-blue-200 bg-[#F3F8FF] px-4 py-2.5 text-xs font-medium text-[#0E1324]">
-            {notice}
-          </div>
-        )}
-
-        <div className="grid gap-5 lg:grid-cols-12">
-          <div className="space-y-5 rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-sm lg:col-span-8">
-            <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3">
-              <div className="flex flex-wrap items-center gap-2 text-xs">
-                <span className="rounded-md bg-[#F3F8FF] px-2.5 py-1 font-bold text-[#0E1324]">
-                  {currentQuestion.section_name}
-                </span>
-                {currentQuestion.chapter_name && (
-                  <span className="rounded-md bg-slate-100 px-2.5 py-1 font-semibold text-slate-600">
-                    {currentQuestion.chapter_name}
-                  </span>
-                )}
-              </div>
-              <span className="text-xs font-semibold text-slate-400">
-                {currentQuestion.exam_name || 'Shared Bank'}
-              </span>
-            </div>
-
-            {(currentQuestion.passage_en || currentQuestion.passage_hi) && (
-              <div className="rounded-xl border border-blue-200 bg-[#F3F8FF] p-4 text-xs leading-relaxed text-[#0E1324]">
-                <p className="mb-1 text-[11px] font-extrabold uppercase text-blue-700">
-                  Directions / Passage
-                </p>
-                <p className="whitespace-pre-wrap">
-                  {lang === 'hi' && currentQuestion.passage_hi
-                    ? currentQuestion.passage_hi
-                    : currentQuestion.passage_en || currentQuestion.passage_hi}
-                </p>
-              </div>
-            )}
-
-            <p className="text-base font-semibold leading-relaxed text-[#0E1324]">
-              {qText}
-            </p>
-
-            {currentQuestion.image_url && (
-              // eslint-disable-next-line @next/next/no-img-element
-              <img
-                src={currentQuestion.image_url}
-                alt="Question illustration"
-                className="max-h-60 rounded-xl border border-[#E2E8F0] object-contain"
-              />
-            )}
-
-            <div className="space-y-2.5">
-              {opts.map((opt, idx) => {
-                const isSelected = Number(selectedOpt) === idx;
-                const isCorrectOpt =
-                  Number(currentQuestion.correct_option) === idx;
-
-                let optClass =
-                  'border-[#E2E8F0] bg-[#F8FAFC] hover:border-slate-300 text-[#0E1324]';
-                if (showInstantSolution) {
-                  if (isCorrectOpt) {
-                    optClass =
-                      'border-emerald-500 bg-emerald-50 text-emerald-900 font-semibold';
-                  } else if (isSelected && !isCorrectOpt) {
-                    optClass =
-                      'border-rose-500 bg-rose-50 text-rose-900 font-semibold';
-                  } else {
-                    optClass =
-                      'border-[#E2E8F0] bg-white text-slate-500 opacity-80';
-                  }
-                } else if (isSelected) {
-                  optClass =
-                    'border-[#FF6B00] bg-[#FFF7ED] text-[#0E1324] font-semibold';
-                }
-
-                return (
-                  <button
-                    key={idx}
-                    type="button"
-                    onClick={() => selectAnswer(currentQuestion.id, idx)}
-                    className={`flex w-full items-center gap-3 rounded-xl border px-4 py-3 text-left text-sm transition-colors ${optClass}`}
-                  >
-                    <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-current/25 bg-white text-xs font-extrabold">
-                      {String.fromCharCode(65 + idx)}
-                    </span>
-                    <span className="flex-1">{opt}</span>
-                    {showInstantSolution && isCorrectOpt && (
-                      <CheckCircle2 className="h-4 w-4 shrink-0 text-emerald-600" />
-                    )}
-                    {showInstantSolution && isSelected && !isCorrectOpt && (
-                      <XCircle className="h-4 w-4 shrink-0 text-rose-600" />
-                    )}
-                  </button>
-                );
-              })}
-            </div>
-
-            {showInstantSolution && (
-              <div className="space-y-3">
-                <div className="rounded-xl border border-emerald-200 bg-emerald-50/70 p-4 text-sm text-[#0E1324]">
-                  <p className="text-xs font-extrabold uppercase tracking-wide text-emerald-800">
-                    Explanation (Correct Answer:{' '}
-                    {String.fromCharCode(
-                      65 + Number(currentQuestion.correct_option)
-                    )}
-                    )
-                  </p>
-                  <p className="mt-1.5 text-sm leading-relaxed text-slate-700">
-                    {expText || 'No detailed explanation provided.'}
-                  </p>
-                </div>
-                <ProSolutionCards q={currentQuestion} lang={lang} />
-              </div>
-            )}
-
-            <div className="flex flex-wrap items-center justify-between gap-2 border-t border-slate-100 pt-4">
-              <div className="flex flex-wrap items-center gap-2">
-                {practiceMode === 'exam' && (
-                  <>
-                    <button
-                      type="button"
-                      onClick={() => toggleMarkForReview(currentQuestion.id)}
-                      className={`rounded-xl border px-3.5 py-2 text-xs font-bold ${
-                        marked[currentQuestion.id]
-                          ? 'border-purple-300 bg-purple-50 text-purple-700'
-                          : 'border-[#E2E8F0] bg-white text-slate-600 hover:border-purple-300'
-                      }`}
-                    >
-                      {marked[currentQuestion.id]
-                        ? 'Marked for Review'
-                        : 'Mark for Review'}
-                    </button>
-                    <button
-                      type="button"
-                      onClick={() => clearAnswer(currentQuestion.id)}
-                      className="rounded-xl border border-[#E2E8F0] bg-white px-3.5 py-2 text-xs font-semibold text-slate-600 hover:text-[#0E1324]"
-                    >
-                      Clear
-                    </button>
-                  </>
-                )}
-              </div>
-
-              <div className="flex items-center gap-2">
+        <div className="mt-6 flex flex-wrap items-center justify-between gap-2 border-t border-slate-200 pt-4">
+          <div className="flex flex-wrap items-center gap-2">
+            {practiceMode === 'exam' && (
+              <>
                 <button
                   type="button"
-                  disabled={currentIndex === 0}
-                  onClick={() => setCurrentIndex((i) => Math.max(0, i - 1))}
-                  className="inline-flex items-center gap-1 rounded-xl border border-[#E2E8F0] bg-white px-3.5 py-2 text-xs font-bold text-[#0E1324] disabled:opacity-40"
+                  onClick={() => toggleMarkForReview(currentQuestion.id)}
+                  className={`rounded-xl border px-3.5 py-2 text-xs font-bold ${
+                    marked[currentQuestion.id]
+                      ? 'border-purple-300 bg-purple-50 text-purple-700'
+                      : 'border-[#E2E8F0] bg-white text-slate-600 hover:border-purple-300'
+                  }`}
                 >
-                  <ArrowLeft className="h-3.5 w-3.5" /> Prev
+                  {marked[currentQuestion.id]
+                    ? 'Marked for Review'
+                    : 'Mark for Review'}
                 </button>
-                {currentIndex < questions.length - 1 ? (
-                  <button
-                    type="button"
-                    onClick={() =>
-                      setCurrentIndex((i) =>
-                        Math.min(questions.length - 1, i + 1)
-                      )
-                    }
-                    className="inline-flex items-center gap-1 rounded-xl bg-[#FF6B00] px-4 py-2 text-xs font-bold text-white hover:bg-[#EA580C]"
-                  >
-                    Next <ArrowRight className="h-3.5 w-3.5" />
-                  </button>
-                ) : (
-                  <button
-                    type="button"
-                    onClick={() => setPhase('summary')}
-                    className="inline-flex items-center gap-1 rounded-xl bg-emerald-600 px-4 py-2 text-xs font-bold text-white hover:bg-emerald-700"
-                  >
-                    Finish Session
-                  </button>
-                )}
-              </div>
-            </div>
+                <button
+                  type="button"
+                  onClick={() => clearAnswer(currentQuestion.id)}
+                  className="rounded-xl border border-[#E2E8F0] bg-white px-3.5 py-2 text-xs font-semibold text-slate-600 hover:text-[#0E1324]"
+                >
+                  Clear Response
+                </button>
+              </>
+            )}
           </div>
 
-          <aside className="rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-sm lg:col-span-4">
-            <h2 className="text-sm font-extrabold text-[#0E1324]">
-              Question Palette
-            </h2>
-            <p className="mt-0.5 text-xs text-slate-500">
-              Jump directly to any question below.
-            </p>
-            <div className="mt-4 grid grid-cols-5 gap-2">
-              {questions.map((q, idx) => {
-                const ans = answers[q.id];
-                const isAns = ans !== undefined && ans !== null;
-                const isCurr = idx === currentIndex;
-                const isReview = Boolean(marked[q.id]);
-
-                let cls = 'border-[#E2E8F0] bg-[#F8FAFC] text-[#0E1324]';
-                if (practiceMode === 'learning' && isAns) {
-                  cls =
-                    Number(ans) === Number(q.correct_option)
-                      ? 'border-emerald-500 bg-emerald-500 text-white'
-                      : 'border-rose-500 bg-rose-500 text-white';
-                } else if (isReview) {
-                  cls = 'border-purple-600 bg-purple-600 text-white';
-                } else if (isAns) {
-                  cls = 'border-emerald-600 bg-emerald-600 text-white';
+          <div className="flex items-center gap-2">
+            <button
+              type="button"
+              disabled={currentIndex === 0}
+              onClick={() => setCurrentIndex((i) => Math.max(0, i - 1))}
+              className="inline-flex items-center gap-1 rounded-xl border border-[#E2E8F0] bg-white px-3.5 py-2 text-xs font-bold text-[#0E1324] disabled:opacity-40"
+            >
+              <ArrowLeft className="h-3.5 w-3.5" /> Previous
+            </button>
+            {currentIndex < questions.length - 1 ? (
+              <button
+                type="button"
+                onClick={() =>
+                  setCurrentIndex((i) =>
+                    Math.min(questions.length - 1, i + 1)
+                  )
                 }
-
-                return (
-                  <button
-                    key={q.id}
-                    type="button"
-                    onClick={() => setCurrentIndex(idx)}
-                    className={`h-9 rounded-lg border text-xs font-bold transition-all ${cls} ${
-                      isCurr ? 'ring-2 ring-[#FF6B00] ring-offset-1' : ''
-                    }`}
-                  >
-                    {idx + 1}
-                  </button>
-                );
-              })}
-            </div>
-          </aside>
+                className="inline-flex items-center gap-1 rounded-xl bg-[#FF6B00] px-4 py-2 text-xs font-bold text-white hover:bg-[#EA580C]"
+              >
+                Save &amp; Next <ArrowRight className="h-3.5 w-3.5" />
+              </button>
+            ) : (
+              <button
+                type="button"
+                onClick={() => setPhase('summary')}
+                className="inline-flex items-center gap-1 rounded-xl bg-emerald-600 px-4 py-2 text-xs font-bold text-white hover:bg-emerald-700"
+              >
+                Submit &amp; View Scorecard
+              </button>
+            )}
+          </div>
         </div>
-      </div>
+      </FullscreenExamShell>
     );
   }
 
