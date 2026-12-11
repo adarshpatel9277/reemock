@@ -23,6 +23,9 @@ import {
   normalizeJsonQuestions,
   normalizeSheetRows,
 } from '@/lib/questionImport';
+import AdminField from '@/components/AdminField';
+
+const NEGATIVE_MARK_PRESETS = [0, 0.25, 0.33, 0.5];
 
 function toDatetimeLocalValue(isoString) {
   if (!isoString) return '';
@@ -41,13 +44,12 @@ const SAMPLE_QUESTIONS_TEMPLATE = [
     topic_name: 'Basic Percentage',
     question_order: 1,
     question_en: 'If 25% of a number is 75, what is 40% of that number?',
-    question_hi:
-      'यदि किसी संख्या का 25% मान 75 है, तो उस संख्या का 40% क्या होगा?',
+    question_hi: 'Optional Hindi question text',
     options_en: ['100', '120', '140', '150'],
     options_hi: ['100', '120', '140', '150'],
     correct_option: 1,
     explanation_en: 'Number = 75 * 4 = 300. 40% of 300 = 120.',
-    explanation_hi: 'संख्या = 75 * 4 = 300। 300 का 40% = 120।',
+    explanation_hi: 'Optional Hindi explanation text',
     image_url: '',
     video_solution_url: 'https://www.youtube.com/watch?v=dQw4w9WgXcQ',
   },
@@ -71,6 +73,7 @@ export default function AdminTestsClient({
   const [testTitle, setTestTitle] = useState('');
   const [testType, setTestType] = useState('full_mock');
   const [durationMin, setDurationMin] = useState(60);
+  const [totalMarks, setTotalMarks] = useState('');
   const [posMarks, setPosMarks] = useState(2);
   const [negMarks, setNegMarks] = useState(0.5);
   const [cutoffMarks, setCutoffMarks] = useState('');
@@ -78,11 +81,13 @@ export default function AdminTestsClient({
   const [testShift, setTestShift] = useState('');
   const [testIsFree, setTestIsFree] = useState(true);
   const [testIsPublished, setTestIsPublished] = useState(true);
-  const [testIsLive, setTestIsLive] = useState(false);
+  const [scheduleMode, setScheduleMode] = useState('regular');
   const [liveStartsAt, setLiveStartsAt] = useState('');
   const [liveEndsAt, setLiveEndsAt] = useState('');
-  const [testIsDailyQuiz, setTestIsDailyQuiz] = useState(false);
   const [savingTest, setSavingTest] = useState(false);
+
+  const testIsLive = scheduleMode === 'live';
+  const testIsDailyQuiz = scheduleMode === 'daily';
 
   // Question Form & Loaded Question List
   const [editingQuestionId, setEditingQuestionId] = useState(null);
@@ -128,6 +133,7 @@ export default function AdminTestsClient({
     setTestTitle('');
     setTestType('full_mock');
     setDurationMin(60);
+    setTotalMarks('');
     setPosMarks(2);
     setNegMarks(0.5);
     setCutoffMarks('');
@@ -135,10 +141,9 @@ export default function AdminTestsClient({
     setTestShift('');
     setTestIsFree(true);
     setTestIsPublished(true);
-    setTestIsLive(false);
+    setScheduleMode('regular');
     setLiveStartsAt('');
     setLiveEndsAt('');
-    setTestIsDailyQuiz(false);
   }
 
   function startEditTest(test) {
@@ -148,6 +153,11 @@ export default function AdminTestsClient({
     setTestTitle(test.title || '');
     setTestType(test.test_type || 'full_mock');
     setDurationMin(test.duration_minutes ?? 60);
+    setTotalMarks(
+      test.total_marks !== null && test.total_marks !== undefined
+        ? String(test.total_marks)
+        : ''
+    );
     setPosMarks(test.positive_marks ?? 2);
     setNegMarks(test.negative_marks ?? 0.5);
     setCutoffMarks(
@@ -159,10 +169,15 @@ export default function AdminTestsClient({
     setTestShift(test.shift || '');
     setTestIsFree(Boolean(test.is_free));
     setTestIsPublished(Boolean(test.is_published));
-    setTestIsLive(Boolean(test.is_live));
+    if (test.is_live) {
+      setScheduleMode('live');
+    } else if (test.is_daily_quiz) {
+      setScheduleMode('daily');
+    } else {
+      setScheduleMode('regular');
+    }
     setLiveStartsAt(toDatetimeLocalValue(test.live_starts_at));
     setLiveEndsAt(toDatetimeLocalValue(test.live_ends_at));
-    setTestIsDailyQuiz(Boolean(test.is_daily_quiz));
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 
@@ -176,6 +191,10 @@ export default function AdminTestsClient({
         title: testTitle.trim(),
         test_type: testType,
         duration_minutes: Number(durationMin) || 60,
+        total_marks:
+          totalMarks !== '' && Number.isFinite(Number(totalMarks))
+            ? Number(totalMarks)
+            : null,
         positive_marks: Number(posMarks) || 1,
         negative_marks: Number(negMarks) || 0,
         cutoff_marks:
@@ -582,203 +601,390 @@ export default function AdminTestsClient({
       {/* Create / Edit Mock Test */}
       <form
         onSubmit={handleSaveTest}
-        className="space-y-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm"
+        className="space-y-6 rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-sm"
       >
-        <div className="flex items-center justify-between gap-2">
-          <h2 className="text-base font-bold text-[#0E1324]">
-            {editingTestId ? 'Edit Mock Test' : 'Create Mock Test'}
-          </h2>
+        <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-4">
+          <div>
+            <h2 className="text-base font-bold text-[#0E1324]">
+              {editingTestId ? 'Edit Mock Test' : 'Create Mock Test'}
+            </h2>
+            <p className="text-xs text-slate-500">
+              Organized into Test Basics, Marking &amp; Cutoff, and Schedule Mode.
+            </p>
+          </div>
           {editingTestId && (
             <button
               type="button"
               onClick={resetTestForm}
-              className="inline-flex items-center gap-1 text-xs font-semibold text-slate-500 hover:text-[#0E1324]"
+              className="inline-flex items-center gap-1 rounded-lg border border-slate-200 px-3 py-1.5 text-xs font-semibold text-slate-600 hover:text-[#0E1324]"
             >
               <X className="h-3.5 w-3.5" /> Cancel Edit
             </button>
           )}
         </div>
 
-        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-          <select
-            required
-            value={testExamId}
-            onChange={(e) => setTestExamId(e.target.value)}
-            className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
-          >
-            <option value="">Select Exam</option>
-            {initialExams.map((ex) => (
-              <option key={ex.id} value={ex.id}>
-                {ex.name}
-              </option>
-            ))}
-          </select>
+        {/* Section 1: Test Basics */}
+        <div className="space-y-4">
+          <p className="text-xs font-extrabold uppercase tracking-wider text-slate-500">
+            1. Test Basics
+          </p>
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            <AdminField
+              label="Mock Test Title"
+              required
+              className="sm:col-span-2"
+              helper="Full name displayed to students in the test library."
+            >
+              <input
+                type="text"
+                required
+                value={testTitle}
+                onChange={(e) => setTestTitle(e.target.value)}
+                placeholder="e.g. SSC CGL Full Mock #1"
+                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              />
+            </AdminField>
 
-          <select
-            value={testBatchId}
-            onChange={(e) => setTestBatchId(e.target.value)}
-            className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
-          >
-            <option value="">No specific batch (Free / Pass)</option>
-            {initialBatches.map((b) => (
-              <option key={b.id} value={b.id}>
-                {b.title}
-              </option>
-            ))}
-          </select>
+            <AdminField
+              label="Target Exam"
+              required
+              helper="Exam category where this test will be listed."
+            >
+              <select
+                required
+                value={testExamId}
+                onChange={(e) => setTestExamId(e.target.value)}
+                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              >
+                <option value="">Select Exam</option>
+                {initialExams.map((ex) => (
+                  <option key={ex.id} value={ex.id}>
+                    {ex.name}
+                  </option>
+                ))}
+              </select>
+            </AdminField>
 
-          <input
-            type="text"
-            required
-            value={testTitle}
-            onChange={(e) => setTestTitle(e.target.value)}
-            placeholder="Test Title (e.g. SSC CGL Full Mock #1)"
-            className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none sm:col-span-2"
-          />
+            <AdminField
+              label="Test Format"
+              helper="Determines badge filter in the Mock Tests catalog."
+            >
+              <select
+                value={testType}
+                onChange={(e) => setTestType(e.target.value)}
+                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              >
+                <option value="full_mock">Full-Length Mock</option>
+                <option value="sectional">Sectional Test</option>
+                <option value="pyq_mock">Previous Year (PYQ) Mock</option>
+              </select>
+            </AdminField>
 
-          <select
-            value={testType}
-            onChange={(e) => setTestType(e.target.value)}
-            className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
-          >
-            <option value="full_mock">Full Mock</option>
-            <option value="sectional">Sectional</option>
-            <option value="pyq_mock">PYQ Mock</option>
-          </select>
+            <AdminField
+              label="Access Type"
+              helper="Free tests are open to all signed-in aspirants."
+            >
+              <div className="grid grid-cols-2 gap-1.5 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-1">
+                <button
+                  type="button"
+                  onClick={() => setTestIsFree(true)}
+                  className={`rounded-lg px-3 py-2 text-xs font-bold transition-colors ${
+                    testIsFree
+                      ? 'bg-emerald-600 text-white'
+                      : 'text-slate-600 hover:text-[#0E1324]'
+                  }`}
+                >
+                  Free Access
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setTestIsFree(false)}
+                  className={`rounded-lg px-3 py-2 text-xs font-bold transition-colors ${
+                    !testIsFree
+                      ? 'bg-[#FF6B00] text-white'
+                      : 'text-slate-600 hover:text-[#0E1324]'
+                  }`}
+                >
+                  Paid Batch
+                </button>
+              </div>
+            </AdminField>
 
-          <input
-            type="number"
-            required
-            value={durationMin}
-            onChange={(e) => setDurationMin(e.target.value)}
-            placeholder="Duration (mins)"
-            className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
-          />
+            <AdminField
+              label="Linked Paid Batch (Optional)"
+              helper="Students enrolled in this batch or All-Access Pass unlock it."
+            >
+              <select
+                value={testBatchId}
+                onChange={(e) => setTestBatchId(e.target.value)}
+                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              >
+                <option value="">No specific batch (Free / All-Access Pass)</option>
+                {initialBatches.map((b) => (
+                  <option key={b.id} value={b.id}>
+                    {b.title}
+                  </option>
+                ))}
+              </select>
+            </AdminField>
 
-          <input
-            type="number"
-            step="0.25"
-            required
-            value={posMarks}
-            onChange={(e) => setPosMarks(e.target.value)}
-            placeholder="Positive Marks"
-            className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
-          />
+            <AdminField
+              label="Exam Year (Optional)"
+              helper="Helpful for Previous Year Paper mocks (e.g. 2024)."
+            >
+              <input
+                type="number"
+                value={testYear}
+                onChange={(e) => setTestYear(e.target.value)}
+                placeholder="e.g. 2024"
+                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              />
+            </AdminField>
 
-          <input
-            type="number"
-            step="0.05"
-            required
-            value={negMarks}
-            onChange={(e) => setNegMarks(e.target.value)}
-            placeholder="Negative Marks"
-            className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
-          />
+            <AdminField
+              label="Exam Shift (Optional)"
+              helper="Shift or Tier label (e.g. Tier-1 Shift 2)."
+            >
+              <input
+                type="text"
+                value={testShift}
+                onChange={(e) => setTestShift(e.target.value)}
+                placeholder="e.g. Shift 1"
+                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              />
+            </AdminField>
 
-          <input
-            type="number"
-            value={testYear}
-            onChange={(e) => setTestYear(e.target.value)}
-            placeholder="Year (optional, e.g. 2024)"
-            className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
-          />
-
-          <input
-            type="text"
-            value={testShift}
-            onChange={(e) => setTestShift(e.target.value)}
-            placeholder="Shift (optional, e.g. Shift 1)"
-            className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
-          />
-
-          <input
-            type="number"
-            step="0.5"
-            value={cutoffMarks}
-            onChange={(e) => setCutoffMarks(e.target.value)}
-            placeholder="Expected Cutoff Marks (optional)"
-            className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
-          />
-
-          <label className="flex items-center gap-2 text-xs font-semibold text-slate-600">
-            <input
-              type="checkbox"
-              checked={testIsFree}
-              onChange={(e) => setTestIsFree(e.target.checked)}
-              className="h-4 w-4 accent-[#FF6B00]"
-            />
-            Free Test
-          </label>
-
-          <label className="flex items-center gap-2 text-xs font-semibold text-slate-600">
-            <input
-              type="checkbox"
-              checked={testIsPublished}
-              onChange={(e) => setTestIsPublished(e.target.checked)}
-              className="h-4 w-4 accent-[#FF6B00]"
-            />
-            Publish Immediately
-          </label>
-
-          <label className="flex items-center gap-2 text-xs font-semibold text-emerald-700">
-            <input
-              type="checkbox"
-              checked={testIsLive}
-              onChange={(e) => setTestIsLive(e.target.checked)}
-              className="h-4 w-4 accent-emerald-600"
-            />
-            Live All-India Test
-          </label>
-
-          <label className="flex items-center gap-2 text-xs font-semibold text-amber-700">
-            <input
-              type="checkbox"
-              checked={testIsDailyQuiz}
-              onChange={(e) => setTestIsDailyQuiz(e.target.checked)}
-              className="h-4 w-4 accent-amber-600"
-            />
-            Daily Free Quiz
-          </label>
+            <AdminField
+              label="Visibility Status"
+              helper="Draft tests remain visible only inside Admin Panel."
+            >
+              <label className="flex h-[42px] cursor-pointer items-center gap-2.5 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 text-xs font-bold text-[#0E1324]">
+                <input
+                  type="checkbox"
+                  checked={testIsPublished}
+                  onChange={(e) => setTestIsPublished(e.target.checked)}
+                  className="h-4 w-4 accent-[#FF6B00]"
+                />
+                <span>Publish Test Immediately</span>
+              </label>
+            </AdminField>
+          </div>
         </div>
 
-        {testIsLive && (
-          <div className="grid gap-3 rounded-xl border border-emerald-200 bg-emerald-50/70 p-3.5 sm:grid-cols-2">
-            <div>
-              <label className="mb-1 block text-xs font-semibold text-emerald-800">
-                Live Start Time (`live_starts_at`)
-              </label>
-              <input
-                type="datetime-local"
-                value={liveStartsAt}
-                onChange={(e) => setLiveStartsAt(e.target.value)}
-                className="w-full rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm text-[#0E1324]"
-              />
-            </div>
-            <div>
-              <label className="mb-1 block text-xs font-semibold text-emerald-800">
-                Live End Time (`live_ends_at`)
-              </label>
-              <input
-                type="datetime-local"
-                value={liveEndsAt}
-                onChange={(e) => setLiveEndsAt(e.target.value)}
-                className="w-full rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm text-[#0E1324]"
-              />
-            </div>
+        {/* Section 2: Marking & Cutoff */}
+        <div className="space-y-4 border-t border-slate-100 pt-5">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <p className="text-xs font-extrabold uppercase tracking-wider text-slate-500">
+              2. Marking Scheme &amp; Cutoff
+            </p>
+            {Number(totalMarks) > 0 && cutoffMarks !== '' && (
+              <span className="rounded-full bg-[#FFF7ED] px-3 py-1 text-xs font-extrabold text-[#FF6B00]">
+                Passing Benchmark: {cutoffMarks} / {totalMarks} (
+                {Math.round((Number(cutoffMarks) / Number(totalMarks)) * 100)}%)
+              </span>
+            )}
           </div>
-        )}
+
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            <AdminField
+              label="Test Duration"
+              required
+              helper="Total countdown minutes in CBT exam room."
+            >
+              <div className="flex items-center overflow-hidden rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] focus-within:border-[#FF6B00] focus-within:bg-white">
+                <input
+                  type="number"
+                  required
+                  min={1}
+                  value={durationMin}
+                  onChange={(e) => setDurationMin(e.target.value)}
+                  className="w-full bg-transparent px-3.5 py-2.5 text-sm font-bold text-[#0E1324] focus:outline-none"
+                />
+                <span className="border-l border-[#E2E8F0] bg-slate-100 px-3 py-2.5 text-xs font-bold text-slate-600">
+                  Min
+                </span>
+              </div>
+            </AdminField>
+
+            <AdminField
+              label="Total Marks (Optional)"
+              helper="Used to calculate live passing cutoff percentage."
+            >
+              <div className="flex items-center overflow-hidden rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] focus-within:border-[#FF6B00] focus-within:bg-white">
+                <input
+                  type="number"
+                  step="0.5"
+                  min={1}
+                  value={totalMarks}
+                  onChange={(e) => setTotalMarks(e.target.value)}
+                  placeholder="e.g. 50"
+                  className="w-full bg-transparent px-3.5 py-2.5 text-sm font-semibold text-[#0E1324] focus:outline-none"
+                />
+                <span className="border-l border-[#E2E8F0] bg-slate-100 px-3 py-2.5 text-xs font-bold text-slate-600">
+                  Marks
+                </span>
+              </div>
+            </AdminField>
+
+            <AdminField
+              label="Marks per Correct Answer"
+              required
+              helper="Marks awarded for every correct response."
+            >
+              <div className="flex items-center overflow-hidden rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] focus-within:border-[#FF6B00] focus-within:bg-white">
+                <input
+                  type="number"
+                  step="0.25"
+                  min={0.25}
+                  required
+                  value={posMarks}
+                  onChange={(e) => setPosMarks(e.target.value)}
+                  className="w-full bg-transparent px-3.5 py-2.5 text-sm font-bold text-[#0E1324] focus:outline-none"
+                />
+                <span className="border-l border-[#E2E8F0] bg-slate-100 px-3 py-2.5 text-xs font-bold text-slate-600">
+                  Marks
+                </span>
+              </div>
+            </AdminField>
+
+            <AdminField
+              label="Passing / Cutoff Marks"
+              helper="Target score benchmark shown on result card."
+            >
+              <div className="flex items-center overflow-hidden rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] focus-within:border-[#FF6B00] focus-within:bg-white">
+                <input
+                  type="number"
+                  step="0.5"
+                  min={0}
+                  value={cutoffMarks}
+                  onChange={(e) => setCutoffMarks(e.target.value)}
+                  placeholder="e.g. 34"
+                  className="w-full bg-transparent px-3.5 py-2.5 text-sm font-semibold text-[#0E1324] focus:outline-none"
+                />
+                <span className="border-l border-[#E2E8F0] bg-slate-100 px-3 py-2.5 text-xs font-bold text-slate-600">
+                  Marks
+                </span>
+              </div>
+            </AdminField>
+
+            <AdminField
+              label="Negative Marking Penalty"
+              required
+              className="sm:col-span-2 lg:col-span-4"
+              helper="Pick a standard deduction preset or enter custom marks deducted per wrong answer."
+            >
+              <div className="flex flex-wrap items-center gap-2">
+                {NEGATIVE_MARK_PRESETS.map((preset) => {
+                  const active = Number(negMarks) === preset;
+                  return (
+                    <button
+                      key={preset}
+                      type="button"
+                      onClick={() => setNegMarks(preset)}
+                      className={`rounded-xl border px-3.5 py-2 text-xs font-bold transition-colors ${
+                        active
+                          ? 'border-[#FF6B00] bg-[#FFF7ED] text-[#FF6B00]'
+                          : 'border-[#E2E8F0] bg-[#F8FAFC] text-slate-700 hover:border-slate-300'
+                      }`}
+                    >
+                      {preset === 0 ? '0 (No Negative)' : `-${preset} Marks`}
+                    </button>
+                  );
+                })}
+                <div className="flex w-40 items-center overflow-hidden rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] focus-within:border-[#FF6B00] focus-within:bg-white">
+                  <input
+                    type="number"
+                    step="0.01"
+                    min={0}
+                    required
+                    value={negMarks}
+                    onChange={(e) => setNegMarks(e.target.value)}
+                    className="w-full bg-transparent px-3 py-2 text-sm font-bold text-[#0E1324] focus:outline-none"
+                  />
+                  <span className="border-l border-[#E2E8F0] bg-slate-100 px-2.5 py-2 text-xs font-bold text-slate-600">
+                    Marks
+                  </span>
+                </div>
+              </div>
+            </AdminField>
+          </div>
+        </div>
+
+        {/* Section 3: Schedule Mode */}
+        <div className="space-y-4 border-t border-slate-100 pt-5">
+          <p className="text-xs font-extrabold uppercase tracking-wider text-slate-500">
+            3. Schedule Mode
+          </p>
+
+          <AdminField
+            label="Test Mode"
+            helper="Regular mocks are always open; Live Mocks unlock inside a time window; Daily Quizzes appear on the Daily Quiz hub."
+          >
+            <div className="grid gap-2 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-1 sm:grid-cols-3">
+              {[
+                { key: 'regular', label: 'Regular Mock' },
+                { key: 'live', label: 'Live All-India Mock' },
+                { key: 'daily', label: 'Daily Free Quiz' },
+              ].map((mode) => (
+                <button
+                  key={mode.key}
+                  type="button"
+                  onClick={() => setScheduleMode(mode.key)}
+                  className={`rounded-lg px-3 py-2 text-xs font-bold transition-colors ${
+                    scheduleMode === mode.key
+                      ? mode.key === 'live'
+                        ? 'bg-emerald-600 text-white'
+                        : mode.key === 'daily'
+                        ? 'bg-[#FF6B00] text-white'
+                        : 'bg-[#0E1324] text-white'
+                      : 'text-slate-600 hover:text-[#0E1324]'
+                  }`}
+                >
+                  {mode.label}
+                </button>
+              ))}
+            </div>
+          </AdminField>
+
+          {testIsLive && (
+            <div className="grid gap-4 rounded-xl border border-emerald-200 bg-emerald-50/70 p-4 sm:grid-cols-2">
+              <AdminField
+                label="Live Window Start Time"
+                helper="Students see a countdown until this exact time."
+              >
+                <input
+                  type="datetime-local"
+                  value={liveStartsAt}
+                  onChange={(e) => setLiveStartsAt(e.target.value)}
+                  className="w-full rounded-xl border border-[#E2E8F0] bg-white px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:outline-none"
+                />
+              </AdminField>
+              <AdminField
+                label="Live Window End Time"
+                helper="After closing, test moves to Completed Live Tests."
+              >
+                <input
+                  type="datetime-local"
+                  value={liveEndsAt}
+                  onChange={(e) => setLiveEndsAt(e.target.value)}
+                  className="w-full rounded-xl border border-[#E2E8F0] bg-white px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:outline-none"
+                />
+              </AdminField>
+            </div>
+          )}
+        </div>
 
         <button
           type="submit"
           disabled={savingTest}
-          className="inline-flex items-center gap-1.5 rounded-xl bg-[#FF6B00] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#EA580C] disabled:opacity-50"
+          className="inline-flex items-center gap-1.5 rounded-xl bg-[#FF6B00] px-6 py-2.5 text-sm font-bold text-white shadow-sm hover:bg-[#EA580C] disabled:opacity-50"
         >
           <Plus className="h-4 w-4" />
           <span>
             {savingTest
-              ? 'Saving...'
+              ? 'Saving Mock Test...'
               : editingTestId
-                ? 'Save Test Changes'
+                ? 'Save Mock Test Changes'
                 : 'Create Mock Test'}
           </span>
         </button>
@@ -944,85 +1150,102 @@ export default function AdminTestsClient({
           </div>
         </div>
 
-        <div className="grid gap-3 sm:grid-cols-3">
-          <select
-            required
-            value={qTestId}
-            onChange={(e) => setQTestId(e.target.value)}
-            className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
-          >
-            <option value="">Select Mock Test</option>
-            {tests.map((t) => (
-              <option key={t.id} value={t.id}>
-                {t.title}
-              </option>
-            ))}
-          </select>
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <AdminField label="Target Mock Test" required>
+            <select
+              required
+              value={qTestId}
+              onChange={(e) => setQTestId(e.target.value)}
+              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+            >
+              <option value="">Select Mock Test</option>
+              {tests.map((t) => (
+                <option key={t.id} value={t.id}>
+                  {t.title}
+                </option>
+              ))}
+            </select>
+          </AdminField>
 
-          <input
-            type="text"
-            required
-            value={qSection}
-            onChange={(e) => setQSection(e.target.value)}
-            placeholder="Section Name"
-            className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
-          />
+          <AdminField label="Section Name" required>
+            <input
+              type="text"
+              required
+              value={qSection}
+              onChange={(e) => setQSection(e.target.value)}
+              placeholder="e.g. Quantitative Aptitude"
+              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+            />
+          </AdminField>
 
-          <input
-            type="number"
-            required
-            value={qOrder}
-            onChange={(e) => setQOrder(e.target.value)}
-            placeholder="Question Order"
-            className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
-          />
+          <AdminField label="Question Order" required>
+            <input
+              type="number"
+              required
+              min={1}
+              value={qOrder}
+              onChange={(e) => setQOrder(e.target.value)}
+              placeholder="1"
+              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+            />
+          </AdminField>
 
-          <input
-            type="text"
-            value={qChapter}
-            onChange={(e) => setQChapter(e.target.value)}
-            placeholder="Chapter Name (optional)"
-            className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
-          />
+          <AdminField label="Chapter Name (Optional)">
+            <input
+              type="text"
+              value={qChapter}
+              onChange={(e) => setQChapter(e.target.value)}
+              placeholder="e.g. Percentage"
+              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+            />
+          </AdminField>
 
-          <input
-            type="text"
-            value={qTopic}
-            onChange={(e) => setQTopic(e.target.value)}
-            placeholder="Topic Name (optional)"
-            className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
-          />
+          <AdminField label="Topic Name (Optional)">
+            <input
+              type="text"
+              value={qTopic}
+              onChange={(e) => setQTopic(e.target.value)}
+              placeholder="e.g. Profit & Loss Basics"
+              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+            />
+          </AdminField>
 
-          <input
-            type="url"
-            value={qVideoUrl}
-            onChange={(e) => setQVideoUrl(e.target.value)}
-            placeholder="YouTube Video Solution URL (optional)"
-            className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
-          />
+          <AdminField label="Video Solution URL (Optional)">
+            <input
+              type="url"
+              value={qVideoUrl}
+              onChange={(e) => setQVideoUrl(e.target.value)}
+              placeholder="https://youtube.com/watch?v=..."
+              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+            />
+          </AdminField>
         </div>
 
-        <div className="grid gap-3 sm:grid-cols-2">
-          <textarea
-            required
-            rows={3}
-            value={qEn}
-            onChange={(e) => setQEn(e.target.value)}
-            placeholder="Question (English)"
-            className="rounded-xl border border-slate-200 bg-[#F8FAFC] p-3 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
-          />
-          <textarea
-            rows={3}
-            value={qHi}
-            onChange={(e) => setQHi(e.target.value)}
-            placeholder="प्रश्न (हिन्दी - optional)"
-            className="rounded-xl border border-slate-200 bg-[#F8FAFC] p-3 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
-          />
+        <div className="grid gap-4 sm:grid-cols-2">
+          <AdminField label="Question Text (English)" required>
+            <textarea
+              required
+              rows={3}
+              value={qEn}
+              onChange={(e) => setQEn(e.target.value)}
+              placeholder="Enter full question statement in English..."
+              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+            />
+          </AdminField>
+          <AdminField label="Question Text (Hindi Translation - Optional)">
+            <textarea
+              rows={3}
+              value={qHi}
+              onChange={(e) => setQHi(e.target.value)}
+              placeholder="Enter Hindi translation of this question (optional)..."
+              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+            />
+          </AdminField>
         </div>
 
-        <div className="grid gap-3 sm:grid-cols-2">
+        <div className="grid gap-4 sm:grid-cols-2">
           <div className="space-y-2">
-            <p className="text-xs font-semibold text-slate-500">
+            <p className="text-xs font-bold uppercase tracking-wide text-[#0E1324]">
               Options (English)
             </p>
             {optsEn.map((val, i) => (
@@ -1036,15 +1259,15 @@ export default function AdminTestsClient({
                   next[i] = e.target.value;
                   setOptsEn(next);
                 }}
-                placeholder={`Option ${String.fromCharCode(65 + i)} (EN)`}
-                className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+                placeholder={`Option ${String.fromCharCode(65 + i)} (English)`}
+                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
               />
             ))}
           </div>
 
           <div className="space-y-2">
-            <p className="text-xs font-semibold text-slate-500">
-              Options (हिन्दी - optional)
+            <p className="text-xs font-bold uppercase tracking-wide text-[#0E1324]">
+              Options (Hindi Translation - Optional)
             </p>
             {optsHi.map((val, i) => (
               <input
@@ -1056,49 +1279,57 @@ export default function AdminTestsClient({
                   next[i] = e.target.value;
                   setOptsHi(next);
                 }}
-                placeholder={`विकल्प ${String.fromCharCode(65 + i)} (HI)`}
-                className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+                placeholder={`Option ${String.fromCharCode(65 + i)} (Hindi - Optional)`}
+                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
               />
             ))}
           </div>
         </div>
 
-        <div className="grid gap-3 sm:grid-cols-2">
-          <select
-            value={qCorrect}
-            onChange={(e) => setQCorrect(Number(e.target.value))}
-            className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
-          >
-            <option value={0}>Correct Option: A (0)</option>
-            <option value={1}>Correct Option: B (1)</option>
-            <option value={2}>Correct Option: C (2)</option>
-            <option value={3}>Correct Option: D (3)</option>
-          </select>
+        <div className="grid gap-4 sm:grid-cols-2">
+          <AdminField label="Correct Option" required>
+            <select
+              value={qCorrect}
+              onChange={(e) => setQCorrect(Number(e.target.value))}
+              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+            >
+              <option value={0}>Correct Answer: Option A</option>
+              <option value={1}>Correct Answer: Option B</option>
+              <option value={2}>Correct Answer: Option C</option>
+              <option value={3}>Correct Answer: Option D</option>
+            </select>
+          </AdminField>
 
-          <input
-            type="url"
-            value={qImageUrl}
-            onChange={(e) => setQImageUrl(e.target.value)}
-            placeholder="Image URL (optional)"
-            className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
-          />
+          <AdminField label="Question Diagram URL (Optional)">
+            <input
+              type="url"
+              value={qImageUrl}
+              onChange={(e) => setQImageUrl(e.target.value)}
+              placeholder="https://..."
+              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+            />
+          </AdminField>
         </div>
 
-        <div className="grid gap-3 sm:grid-cols-2">
-          <textarea
-            rows={2}
-            value={expEn}
-            onChange={(e) => setExpEn(e.target.value)}
-            placeholder="Explanation (English)"
-            className="rounded-xl border border-slate-200 bg-[#F8FAFC] p-3 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
-          />
-          <textarea
-            rows={2}
-            value={expHi}
-            onChange={(e) => setExpHi(e.target.value)}
-            placeholder="व्याख्या (हिन्दी - optional)"
-            className="rounded-xl border border-slate-200 bg-[#F8FAFC] p-3 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
-          />
+        <div className="grid gap-4 sm:grid-cols-2">
+          <AdminField label="Solution Explanation (English)">
+            <textarea
+              rows={2}
+              value={expEn}
+              onChange={(e) => setExpEn(e.target.value)}
+              placeholder="Step-by-step explanation in English..."
+              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+            />
+          </AdminField>
+          <AdminField label="Solution Explanation (Hindi - Optional)">
+            <textarea
+              rows={2}
+              value={expHi}
+              onChange={(e) => setExpHi(e.target.value)}
+              placeholder="Optional Hindi explanation..."
+              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+            />
+          </AdminField>
         </div>
 
         <button
@@ -1218,10 +1449,37 @@ export default function AdminTestsClient({
                     </span>
                   )}
                 </div>
-                <p className="text-xs text-slate-500">
-                  {test.exams?.name ?? 'Exam'} • {test.test_type} •{' '}
-                  {test.duration_minutes}m • {test.is_free ? 'Free' : 'Paid'}
-                </p>
+                <div className="mt-2 flex flex-wrap items-center gap-1.5 text-[11px] font-semibold">
+                  <span className="rounded-md bg-[#F3F8FF] px-2 py-0.5 text-[#0E1324]">
+                    {test.exams?.name ?? 'General Exam'}
+                  </span>
+                  <span className="rounded-md bg-slate-100 px-2 py-0.5 uppercase text-slate-700">
+                    {String(test.test_type || 'full_mock').replace('_', ' ')}
+                  </span>
+                  <span className="rounded-md bg-slate-100 px-2 py-0.5 text-slate-700">
+                    {test.duration_minutes} Min
+                  </span>
+                  <span className="rounded-md bg-slate-100 px-2 py-0.5 text-slate-700">
+                    +{test.positive_marks ?? 1} / -{test.negative_marks ?? 0}{' '}
+                    Marks
+                  </span>
+                  {test.cutoff_marks !== null &&
+                    test.cutoff_marks !== undefined && (
+                      <span className="rounded-md bg-orange-50 px-2 py-0.5 text-[#FF6B00]">
+                        Cutoff: {test.cutoff_marks}
+                        {test.total_marks ? ` / ${test.total_marks}` : ' Marks'}
+                      </span>
+                    )}
+                  <span
+                    className={`rounded-md px-2 py-0.5 ${
+                      test.is_free
+                        ? 'bg-emerald-50 text-emerald-700'
+                        : 'bg-amber-50 text-amber-800'
+                    }`}
+                  >
+                    {test.is_free ? 'Free' : 'Paid'}
+                  </span>
+                </div>
               </div>
               <div className="flex flex-wrap items-center gap-2">
                 <button

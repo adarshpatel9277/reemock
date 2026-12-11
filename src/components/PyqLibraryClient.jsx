@@ -20,6 +20,7 @@ import {
   XCircle,
 } from 'lucide-react';
 import VideoSolutionToggle from '@/components/VideoSolutionToggle';
+import EmptyStateGraphic from '@/components/graphics/EmptyStateGraphic';
 
 export default function PyqLibraryClient({
   exams,
@@ -588,7 +589,7 @@ export default function PyqLibraryClient({
                 {filteredMaterials.map((item) => (
                   <div
                     key={item.id}
-                    className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-xs"
+                    className="flex h-full flex-col justify-between rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-xs"
                   >
                     <div>
                       <div className="flex items-center justify-between gap-2">
@@ -647,9 +648,21 @@ export default function PyqLibraryClient({
                 ))}
               </div>
             ) : (
-              <div className="rounded-2xl border border-dashed border-slate-300 bg-white p-8 text-center text-sm text-slate-500">
-                No materials found in this category matching the selected
-                filters.
+              <div className="rounded-2xl border border-[#E2E8F0] bg-white p-8 text-center shadow-xs">
+                <EmptyStateGraphic className="mx-auto h-28 w-40" />
+                <p className="mt-2 text-sm font-bold text-[#0E1324]">
+                  No Study Materials Match Your Filters
+                </p>
+                <p className="mt-1 text-xs text-slate-500">
+                  Reset one of the filters above or switch to Mock Tests to keep
+                  practicing.
+                </p>
+                <Link
+                  href="/mocks"
+                  className="mt-4 inline-flex rounded-xl bg-[#FF6B00] px-4 py-2 text-xs font-bold text-white hover:bg-[#EA580C]"
+                >
+                  Browse Mock Tests
+                </Link>
               </div>
             )
           ) : filteredMocks.length > 0 ? (
@@ -657,7 +670,7 @@ export default function PyqLibraryClient({
               {filteredMocks.map((test) => (
                 <div
                   key={test.id}
-                  className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-xs"
+                  className="flex h-full flex-col justify-between rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-xs"
                 >
                   <div>
                     <div className="flex items-center justify-between gap-2">
@@ -719,8 +732,20 @@ export default function PyqLibraryClient({
               ))}
             </div>
           ) : (
-            <div className="rounded-2xl border border-dashed border-slate-300 bg-white p-8 text-center text-sm text-slate-500">
-              No PYQ mocks match the selected filters.
+            <div className="rounded-2xl border border-[#E2E8F0] bg-white p-8 text-center shadow-xs">
+              <EmptyStateGraphic className="mx-auto h-28 w-40" />
+              <p className="mt-2 text-sm font-bold text-[#0E1324]">
+                No PYQ Mocks Match Selected Filters
+              </p>
+              <p className="mt-1 text-xs text-slate-500">
+                Try clearing year or shift filters, or build a custom drill right now.
+              </p>
+              <Link
+                href="/practice"
+                className="mt-4 inline-flex rounded-xl bg-[#FF6B00] px-4 py-2 text-xs font-bold text-white hover:bg-[#EA580C]"
+              >
+                Open Custom Practice Builder
+              </Link>
             </div>
           )}
         </>

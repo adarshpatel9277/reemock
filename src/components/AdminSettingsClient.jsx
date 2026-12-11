@@ -587,41 +587,57 @@ export default function AdminSettingsClient({ initialSettings }) {
           </label>
 
           <div className="rounded-xl border border-slate-200 bg-[#F8FAFC] p-3">
-            <label className="mb-1 block text-xs font-semibold text-slate-600">
-              Max Tab Switches
+            <label className="mb-1 block text-xs font-bold uppercase tracking-wide text-[#0E1324]">
+              Max Tab Warnings
             </label>
-            <input
-              type="number"
-              min={1}
-              max={20}
-              value={form.cbt_settings?.max_tab_switches ?? 3}
-              onChange={(e) =>
-                updateCbtSetting(
-                  'max_tab_switches',
-                  Math.max(1, Number(e.target.value) || 3)
-                )
-              }
-              className="w-full rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-sm font-bold text-[#0E1324] focus:border-[#FF6B00] focus:outline-none"
-            />
+            <div className="flex items-center overflow-hidden rounded-lg border border-slate-200 bg-white focus-within:border-[#FF6B00]">
+              <input
+                type="number"
+                min={1}
+                max={20}
+                value={form.cbt_settings?.max_tab_switches ?? 3}
+                onChange={(e) =>
+                  updateCbtSetting(
+                    'max_tab_switches',
+                    Math.max(1, Number(e.target.value) || 3)
+                  )
+                }
+                className="w-full bg-transparent px-2.5 py-1.5 text-sm font-bold text-[#0E1324] focus:outline-none"
+              />
+              <span className="border-l border-slate-200 bg-slate-50 px-2.5 py-1.5 text-xs font-bold text-slate-600">
+                Warnings
+              </span>
+            </div>
+            <p className="mt-1 text-[11px] text-slate-500">
+              Auto-submits test once student exceeds tab switch limit.
+            </p>
           </div>
 
           <div className="rounded-xl border border-slate-200 bg-[#F8FAFC] p-3">
-            <label className="mb-1 block text-xs font-semibold text-slate-600">
-              Auto-Save Interval (sec)
+            <label className="mb-1 block text-xs font-bold uppercase tracking-wide text-[#0E1324]">
+              Auto-Save Interval
             </label>
-            <input
-              type="number"
-              min={5}
-              max={120}
-              value={form.cbt_settings?.autosave_seconds ?? 15}
-              onChange={(e) =>
-                updateCbtSetting(
-                  'autosave_seconds',
-                  Math.max(5, Number(e.target.value) || 15)
-                )
-              }
-              className="w-full rounded-lg border border-slate-200 bg-white px-2.5 py-1.5 text-sm font-bold text-[#0E1324] focus:border-[#FF6B00] focus:outline-none"
-            />
+            <div className="flex items-center overflow-hidden rounded-lg border border-slate-200 bg-white focus-within:border-[#FF6B00]">
+              <input
+                type="number"
+                min={5}
+                max={120}
+                value={form.cbt_settings?.autosave_seconds ?? 15}
+                onChange={(e) =>
+                  updateCbtSetting(
+                    'autosave_seconds',
+                    Math.max(5, Number(e.target.value) || 15)
+                  )
+                }
+                className="w-full bg-transparent px-2.5 py-1.5 text-sm font-bold text-[#0E1324] focus:outline-none"
+              />
+              <span className="border-l border-slate-200 bg-slate-50 px-2.5 py-1.5 text-xs font-bold text-slate-600">
+                Sec
+              </span>
+            </div>
+            <p className="mt-1 text-[11px] text-slate-500">
+              Draft answers saved locally at this frequency.
+            </p>
           </div>
         </div>
       </section>

@@ -1,4 +1,12 @@
-export function calculateCouponDiscount(priceInr, discountType, discountValue) {
+/**
+ * Computes discounted INR price and clamped savings with optional max cap for percentage coupons.
+ */
+export function calculateCouponDiscount(
+  priceInr,
+  discountType,
+  discountValue,
+  maxDiscountInr = null
+) {
   const basePrice = Number(priceInr);
   const value = Number(discountValue);
 
@@ -9,6 +17,10 @@ export function calculateCouponDiscount(priceInr, discountType, discountValue) {
   let rawDiscount = 0;
   if (discountType === 'percent') {
     rawDiscount = Math.round((basePrice * Math.max(0, value)) / 100);
+    const cap = Number(maxDiscountInr);
+    if (Number.isFinite(cap) && cap > 0) {
+      rawDiscount = Math.min(rawDiscount, Math.round(cap));
+    }
   } else {
     rawDiscount = Math.round(Math.max(0, value));
   }
@@ -34,9 +46,7 @@ export async function validateCouponForPrice(db, code, priceInr) {
 
   const { data: coupon, error } = await db
     .from('coupons')
-    .select(
-      'id, code, discount_type, discount_value, max_uses, used_count, expires_at, is_active'
-    )
+    .select('*')
     .eq('code', normalizedCode)
     .maybeSingle();
 
@@ -91,7 +101,8 @@ export async function validateCouponForPrice(db, code, priceInr) {
   const { discountInr, finalPriceInr } = calculateCouponDiscount(
     priceInr,
     coupon.discount_type,
-    coupon.discount_value
+    coupon.discount_value,
+    coupon.max_discount_inr ?? null
   );
 
   return {

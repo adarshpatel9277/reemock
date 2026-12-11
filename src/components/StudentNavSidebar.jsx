@@ -11,7 +11,9 @@ import {
   FileText,
   Gift,
   LayoutDashboard,
+  Newspaper,
   Radio,
+  SlidersHorizontal,
   Trophy,
   User,
   Zap,
@@ -32,6 +34,18 @@ export default function StudentNavSidebar({
     { href: '/dashboard', label: 'Dashboard', Icon: LayoutDashboard, show: true },
     { href: '/analytics', label: 'Analytics', Icon: BarChart3, show: true },
     { href: '/mocks', label: 'Mock Tests', Icon: ClipboardList, show: true },
+    {
+      href: '/practice',
+      label: 'Custom Practice',
+      Icon: SlidersHorizontal,
+      show: true,
+    },
+    {
+      href: '/current-affairs',
+      label: 'Current Affairs',
+      Icon: Newspaper,
+      show: true,
+    },
     {
       href: '/live',
       label: 'Live Tests',

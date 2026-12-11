@@ -123,7 +123,7 @@ export default function HeroSection() {
                 Quantitative Aptitude • Q1
               </span>
               <span className="text-[11px] font-medium text-slate-500">
-                EN / हिंदी available inside Full Mock Test
+                EN / Hindi available inside Full Mock Test
               </span>
             </div>
 

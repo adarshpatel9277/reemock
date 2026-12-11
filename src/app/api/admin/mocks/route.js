@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import { revalidatePath } from 'next/cache';
 import { requireAdminApi } from '@/lib/adminAuth';
+import { runWithColumnFallback } from '@/lib/dbSafe';
 
 function revalidateTestViews() {
   revalidatePath('/');
@@ -8,6 +9,7 @@ function revalidateTestViews() {
   revalidatePath('/live');
   revalidatePath('/daily-quiz');
   revalidatePath('/pyq');
+  revalidatePath('/practice');
 }
 
 export async function GET(request) {
@@ -91,13 +93,9 @@ export async function POST(request) {
       return NextResponse.json({ question: data }, { status: 201 });
     }
 
-    const { data, error } = await auth.db
-      .from('mock_tests')
-      .insert(body.payload)
-      .select(
-        'id, exam_id, batch_id, title, test_type, duration_minutes, positive_marks, negative_marks, cutoff_marks, year, shift, is_free, is_published, is_live, live_starts_at, live_ends_at, is_daily_quiz, exams(name)'
-      )
-      .single();
+    const { data, error } = await runWithColumnFallback(body.payload, (payload) =>
+      auth.db.from('mock_tests').insert(payload).select('*, exams(name)').single()
+    );
 
     if (error) {
       return NextResponse.json({ error: error.message }, { status: 500 });
@@ -141,14 +139,14 @@ export async function PATCH(request) {
       return NextResponse.json({ question: data });
     }
 
-    const { data, error } = await auth.db
-      .from('mock_tests')
-      .update(body.payload)
-      .eq('id', id)
-      .select(
-        'id, exam_id, batch_id, title, test_type, duration_minutes, positive_marks, negative_marks, cutoff_marks, year, shift, is_free, is_published, is_live, live_starts_at, live_ends_at, is_daily_quiz, exams(name)'
-      )
-      .single();
+    const { data, error } = await runWithColumnFallback(body.payload, (payload) =>
+      auth.db
+        .from('mock_tests')
+        .update(payload)
+        .eq('id', id)
+        .select('*, exams(name)')
+        .single()
+    );
 
     if (error) {
       return NextResponse.json({ error: error.message }, { status: 500 });

@@ -11,6 +11,7 @@ import {
   Lock,
   Play,
   Search,
+  SlidersHorizontal,
   Sparkles,
 } from 'lucide-react';
 import EmptyStateGraphic from '@/components/graphics/EmptyStateGraphic';
@@ -65,7 +66,7 @@ export default function MocksCatalogClient({
         <div>
           <span className="inline-flex items-center gap-1.5 rounded-full bg-orange-50 px-3 py-1 text-xs font-semibold text-[#FF6B00]">
             <ClipboardList className="h-3.5 w-3.5" />
-            Bilingual EN / हिंदी CBT Practice
+            Bilingual EN / Hindi CBT Practice
           </span>
           <h1 className="mt-3 text-2xl font-extrabold text-[#0E1324] sm:text-3xl">
             Mock Tests
@@ -75,11 +76,22 @@ export default function MocksCatalogClient({
             mock tests.
           </p>
         </div>
-        <div className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-4 py-2.5 text-right">
-          <p className="text-2xl font-extrabold text-[#0E1324]">
-            {tests.length}
-          </p>
-          <p className="text-xs font-medium text-slate-500">Published Tests</p>
+        <div className="flex flex-wrap items-center gap-3">
+          <Link
+            href="/practice"
+            className="inline-flex items-center gap-2 rounded-xl bg-[#FF6B00] px-4 py-2.5 text-xs font-bold text-white shadow-xs transition hover:bg-[#EA580C]"
+          >
+            <SlidersHorizontal className="h-4 w-4" />
+            <span>Custom Practice</span>
+          </Link>
+          <div className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-4 py-2 text-right">
+            <p className="text-xl font-extrabold text-[#0E1324]">
+              {tests.length}
+            </p>
+            <p className="text-[11px] font-medium text-slate-500">
+              Published Tests
+            </p>
+          </div>
         </div>
       </div>
 
@@ -168,7 +180,7 @@ export default function MocksCatalogClient({
           {filteredTests.map((test) => (
             <div
               key={test.id}
-              className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-xs transition hover:border-[#FF6B00]/50 hover:shadow-md"
+              className="flex h-full flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-xs transition hover:border-[#FF6B00]/50 hover:shadow-md"
             >
               <div>
                 <div className="flex items-center justify-between gap-2">

@@ -11,6 +11,7 @@ import {
   Trash2,
   X,
 } from 'lucide-react';
+import AdminField from '@/components/AdminField';
 
 export default function AdminExamsClient({ initialCategories, initialExams }) {
   const router = useRouter();
@@ -256,29 +257,50 @@ export default function AdminExamsClient({ initialCategories, initialExams }) {
               </button>
             )}
           </div>
-          <input
-            type="text"
+          <AdminField
+            label="Category Name"
             required
-            value={catName}
-            onChange={(e) => setCatName(e.target.value)}
-            placeholder="Category Name (e.g. SSC / Banking / Railways)"
-            className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
-          />
-          <div className="grid grid-cols-2 gap-3">
+            helper="Parent group displayed in exam filters (e.g. SSC, Banking)."
+          >
             <input
               type="text"
-              value={catSlug}
-              onChange={(e) => setCatSlug(e.target.value)}
-              placeholder="Slug (auto if blank)"
-              className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              required
+              value={catName}
+              onChange={(e) => setCatName(e.target.value)}
+              placeholder="Category Name (e.g. SSC / Banking / Railways)"
+              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
             />
-            <input
-              type="number"
-              value={catOrder}
-              onChange={(e) => setCatOrder(e.target.value)}
-              placeholder="Display Order"
-              className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
-            />
+          </AdminField>
+          <div className="grid grid-cols-2 gap-3">
+            <AdminField
+              label="URL Slug"
+              helper="Auto-generated cleanly if left blank."
+            >
+              <input
+                type="text"
+                value={catSlug}
+                onChange={(e) => setCatSlug(e.target.value)}
+                placeholder="e.g. ssc"
+                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 font-mono text-xs text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              />
+            </AdminField>
+            <AdminField
+              label="Display Order"
+              helper="Lower numbers appear first."
+            >
+              <div className="flex items-center overflow-hidden rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] focus-within:border-[#FF6B00] focus-within:bg-white">
+                <input
+                  type="number"
+                  min={1}
+                  value={catOrder}
+                  onChange={(e) => setCatOrder(e.target.value)}
+                  className="w-full bg-transparent px-3.5 py-2.5 text-sm font-bold text-[#0E1324] focus:outline-none"
+                />
+                <span className="border-l border-[#E2E8F0] bg-slate-100 px-3 py-2.5 text-xs font-bold text-slate-600">
+                  Pos
+                </span>
+              </div>
+            </AdminField>
           </div>
           <button
             type="submit"
@@ -309,43 +331,55 @@ export default function AdminExamsClient({ initialCategories, initialExams }) {
               </button>
             )}
           </div>
-          <select
+          <AdminField
+            label="Parent Category"
             required
-            value={examCatId}
-            onChange={(e) => setExamCatId(e.target.value)}
-            className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+            helper="Choose the exam family this examination belongs to."
           >
-            <option value="">Select Category</option>
-            {categories.map((cat) => (
-              <option key={cat.id} value={cat.id}>
-                {cat.name}
-              </option>
-            ))}
-          </select>
-          <div className="grid grid-cols-2 gap-3">
-            <input
-              type="text"
+            <select
               required
-              value={examName}
-              onChange={(e) => setExamName(e.target.value)}
-              placeholder="Exam Name (e.g. SSC CGL)"
-              className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
-            />
+              value={examCatId}
+              onChange={(e) => setExamCatId(e.target.value)}
+              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+            >
+              <option value="">Select Category</option>
+              {categories.map((cat) => (
+                <option key={cat.id} value={cat.id}>
+                  {cat.name}
+                </option>
+              ))}
+            </select>
+          </AdminField>
+          <div className="grid grid-cols-2 gap-3">
+            <AdminField label="Exam Name" required>
+              <input
+                type="text"
+                required
+                value={examName}
+                onChange={(e) => setExamName(e.target.value)}
+                placeholder="e.g. SSC CGL"
+                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              />
+            </AdminField>
+            <AdminField label="URL Slug">
+              <input
+                type="text"
+                value={examSlug}
+                onChange={(e) => setExamSlug(e.target.value)}
+                placeholder="e.g. ssc-cgl"
+                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 font-mono text-xs text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              />
+            </AdminField>
+          </div>
+          <AdminField label="Short Description (Optional)">
             <input
               type="text"
-              value={examSlug}
-              onChange={(e) => setExamSlug(e.target.value)}
-              placeholder="Slug (e.g. ssc-cgl)"
-              className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              value={examDesc}
+              onChange={(e) => setExamDesc(e.target.value)}
+              placeholder="One-line exam overview for students"
+              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
             />
-          </div>
-          <input
-            type="text"
-            value={examDesc}
-            onChange={(e) => setExamDesc(e.target.value)}
-            placeholder="Short description (optional)"
-            className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
-          />
+          </AdminField>
           <label className="flex items-center gap-2 text-xs font-semibold text-slate-600">
             <input
               type="checkbox"

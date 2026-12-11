@@ -140,7 +140,7 @@ export default function LiveTestsClient({ liveTests }) {
                   {liveNow.map((t) => (
                     <div
                       key={t.id}
-                      className="flex flex-col justify-between rounded-2xl border border-emerald-300 bg-white p-5 shadow-xs"
+                      className="flex h-full flex-col justify-between rounded-2xl border border-emerald-300 bg-white p-5 shadow-xs"
                     >
                       <div>
                         <div className="flex items-center justify-between">
@@ -207,7 +207,7 @@ export default function LiveTestsClient({ liveTests }) {
                   {upcoming.map((t) => (
                     <div
                       key={t.id}
-                      className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-xs"
+                      className="flex h-full flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-xs"
                     >
                       <div>
                         <span className="rounded-md bg-blue-50 px-2.5 py-0.5 text-xs font-semibold text-blue-700">
@@ -265,7 +265,7 @@ export default function LiveTestsClient({ liveTests }) {
                   {completed.map((t) => (
                     <div
                       key={t.id}
-                      className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-xs"
+                      className="flex h-full flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-xs"
                     >
                       <div>
                         <span className="rounded-md bg-slate-100 px-2.5 py-0.5 text-xs font-semibold text-slate-600">

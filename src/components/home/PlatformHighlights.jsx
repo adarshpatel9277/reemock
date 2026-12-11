@@ -5,11 +5,13 @@ import {
   ArrowRight,
   Award,
   CheckCircle2,
+  Clock,
   Quote,
   Radio,
   ShieldCheck,
   Sparkles,
 } from 'lucide-react';
+import { getBatchDiscountPercent, getBatchFeaturesList } from '@/lib/pricing';
 
 export default function PlatformHighlights({
   liveTests = [],
@@ -106,21 +108,34 @@ export default function PlatformHighlights({
           <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {batches.map((batch) => {
               const isPass = batch.plan_type === 'all_access_pass';
+              const isPopular = Boolean(batch.is_popular);
+              const discountPct = getBatchDiscountPercent(
+                batch.price_inr,
+                batch.mrp_inr
+              );
+              const highlights = getBatchFeaturesList(batch).slice(0, 2);
               return (
                 <div
                   key={batch.id}
-                  className={`flex flex-col justify-between rounded-2xl border p-5 shadow-xs ${
-                    isPass
-                      ? 'border-[#F36B21]/60 bg-white ring-1 ring-[#F36B21]/20'
-                      : 'border-slate-200 bg-white'
+                  className={`relative flex h-full flex-col justify-between rounded-2xl bg-white p-6 shadow-sm ${
+                    isPopular
+                      ? 'border-2 border-[#FF6B00] shadow-md'
+                      : isPass
+                        ? 'border border-[#FF6B00]/60'
+                        : 'border border-[#E2E8F0]'
                   }`}
                 >
+                  {isPopular && (
+                    <span className="absolute -top-2.5 right-4 rounded-full bg-[#FF6B00] px-2.5 py-0.5 text-[10px] font-extrabold uppercase tracking-wide text-white shadow-xs">
+                      Most Popular
+                    </span>
+                  )}
                   <div>
                     <span
-                      className={`inline-flex items-center gap-1 rounded-md px-2.5 py-0.5 text-xs font-semibold ${
+                      className={`inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-semibold ${
                         isPass
-                          ? 'bg-[#FFF4EC] text-[#F36B21]'
-                          : 'bg-[#F5F7FA] text-slate-700'
+                          ? 'bg-[#FFF7ED] text-[#FF6B00]'
+                          : 'bg-[#F3F8FF] text-[#0E1324]'
                       }`}
                     >
                       {isPass ? (
@@ -131,29 +146,51 @@ export default function PlatformHighlights({
                         batch.exams?.name ?? 'Exam Batch'
                       )}
                     </span>
-                    <h3 className="mt-3 text-base font-bold text-[#101827]">
+                    <h3 className="mt-3 text-base font-bold text-[#0E1324]">
                       {batch.title}
                     </h3>
-                    <p className="mt-1.5 line-clamp-2 text-xs text-slate-500">
+                    <p className="mt-1.5 line-clamp-2 text-xs text-slate-600">
                       {batch.description ||
                         'Full bilingual test series, solutions, and PYQ PDFs.'}
                     </p>
-                    <div className="mt-4 flex items-baseline gap-1.5">
-                      <span className="text-2xl font-extrabold text-[#101827]">
+                    <div className="mt-4 flex flex-wrap items-baseline gap-2">
+                      <span className="text-2xl font-extrabold text-[#0E1324]">
                         ₹{batch.price_inr}
                       </span>
-                      <span className="text-xs text-slate-500">
-                        / {batch.validity_days} days
-                      </span>
+                      {Number(batch.mrp_inr) > Number(batch.price_inr) && (
+                        <span className="text-xs font-semibold text-slate-400 line-through">
+                          ₹{batch.mrp_inr}
+                        </span>
+                      )}
+                      {discountPct > 0 && (
+                        <span className="rounded-full bg-emerald-50 px-2 py-0.5 text-[10px] font-extrabold text-emerald-700">
+                          {discountPct}% OFF
+                        </span>
+                      )}
                     </div>
+                    <p className="mt-1.5 inline-flex items-center gap-1 text-[11px] font-semibold text-slate-500">
+                      <Clock className="h-3 w-3 text-[#FF6B00]" />
+                      Valid for {batch.validity_days} Days
+                    </p>
+                    <ul className="mt-3 space-y-1.5 border-t border-slate-100 pt-3">
+                      {highlights.map((item, idx) => (
+                        <li
+                          key={idx}
+                          className="flex items-start gap-1.5 text-[11px] text-slate-600"
+                        >
+                          <CheckCircle2 className="mt-0.5 h-3.5 w-3.5 shrink-0 text-emerald-600" />
+                          <span className="line-clamp-1">{item}</span>
+                        </li>
+                      ))}
+                    </ul>
                   </div>
 
                   <Link
                     href="/batches"
-                    className={`mt-5 inline-flex items-center justify-center gap-1.5 rounded-full px-4 py-2 text-xs font-semibold transition ${
-                      isPass
-                        ? 'bg-[#F36B21] text-white hover:bg-[#dc5b17]'
-                        : 'bg-[#101827] text-white hover:bg-[#1e293b]'
+                    className={`mt-5 inline-flex w-full items-center justify-center gap-1.5 rounded-xl px-4 py-2.5 text-xs font-bold transition ${
+                      isPass || isPopular
+                        ? 'bg-[#FF6B00] text-white hover:bg-[#EA580C]'
+                        : 'bg-[#0E1324] text-white hover:bg-[#1e293b]'
                     }`}
                   >
                     <span>Explore Plan</span>
@@ -180,7 +217,7 @@ export default function PlatformHighlights({
                 </li>
                 <li className="flex items-center gap-2">
                   <CheckCircle2 className="h-4 w-4 text-emerald-600" />
-                  Detailed English &amp; हिंदी explanations
+                  Detailed English &amp; Hindi explanations
                 </li>
               </ul>
             </div>

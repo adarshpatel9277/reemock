@@ -10,6 +10,7 @@ import {
   X,
 } from 'lucide-react';
 import { createClient } from '@/lib/supabase/client';
+import AdminField from '@/components/AdminField';
 
 export default function AdminPyqClient({
   exams,
@@ -201,84 +202,112 @@ export default function AdminPyqClient({
           )}
         </div>
 
-        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-          <select
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <AdminField
+            label="Target Exam"
             required
-            value={examId}
-            onChange={(e) => setExamId(e.target.value)}
-            className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+            helper="Exam under which this PDF appears."
           >
-            <option value="">Select Exam</option>
-            {exams.map((ex) => (
-              <option key={ex.id} value={ex.id}>
-                {ex.name}
-              </option>
-            ))}
-          </select>
+            <select
+              required
+              value={examId}
+              onChange={(e) => setExamId(e.target.value)}
+              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+            >
+              <option value="">Select Exam</option>
+              {exams.map((ex) => (
+                <option key={ex.id} value={ex.id}>
+                  {ex.name}
+                </option>
+              ))}
+            </select>
+          </AdminField>
 
-          <select
-            value={batchId}
-            onChange={(e) => setBatchId(e.target.value)}
-            className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+          <AdminField
+            label="Linked Batch (Optional)"
+            helper="Restricts PDF to enrolled batch or All-Access holders when Paid."
           >
-            <option value="">No specific batch (Free / Pass)</option>
-            {batches.map((b) => (
-              <option key={b.id} value={b.id}>
-                {b.title}
-              </option>
-            ))}
-          </select>
+            <select
+              value={batchId}
+              onChange={(e) => setBatchId(e.target.value)}
+              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+            >
+              <option value="">No specific batch (Free / All-Access Pass)</option>
+              {batches.map((b) => (
+                <option key={b.id} value={b.id}>
+                  {b.title}
+                </option>
+              ))}
+            </select>
+          </AdminField>
 
-          <input
-            type="text"
-            required
-            value={title}
-            onChange={(e) => setTitle(e.target.value)}
-            placeholder="Title (e.g. SSC CGL 2024 Tier-1 Paper)"
-            className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
-          />
+          <AdminField label="Material Title" required>
+            <input
+              type="text"
+              required
+              value={title}
+              onChange={(e) => setTitle(e.target.value)}
+              placeholder="e.g. SSC CGL 2024 Tier-1 Paper"
+              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+            />
+          </AdminField>
 
-          <input
-            type="number"
-            value={year}
-            onChange={(e) => setYear(e.target.value)}
-            placeholder="Year"
-            className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
-          />
+          <AdminField label="Exam Year" helper="Four-digit year label.">
+            <div className="flex items-center overflow-hidden rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] focus-within:border-[#FF6B00] focus-within:bg-white">
+              <input
+                type="number"
+                value={year}
+                onChange={(e) => setYear(e.target.value)}
+                placeholder="2024"
+                className="w-full bg-transparent px-3.5 py-2.5 text-sm font-semibold text-[#0E1324] focus:outline-none"
+              />
+              <span className="border-l border-[#E2E8F0] bg-slate-100 px-3 py-2.5 text-xs font-bold text-slate-600">
+                Year
+              </span>
+            </div>
+          </AdminField>
 
-          <input
-            type="text"
-            value={shift}
-            onChange={(e) => setShift(e.target.value)}
-            placeholder="Shift (e.g. Shift 1)"
-            className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
-          />
+          <AdminField label="Shift (Optional)">
+            <input
+              type="text"
+              value={shift}
+              onChange={(e) => setShift(e.target.value)}
+              placeholder="e.g. Shift 1"
+              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+            />
+          </AdminField>
 
-          <input
-            type="text"
-            value={subject}
-            onChange={(e) => setSubject(e.target.value)}
-            placeholder="Subject (e.g. Combined / Maths)"
-            className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
-          />
+          <AdminField label="Subject (Optional)">
+            <input
+              type="text"
+              value={subject}
+              onChange={(e) => setSubject(e.target.value)}
+              placeholder="e.g. Mathematics / Combined"
+              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+            />
+          </AdminField>
 
-          <select
-            value={materialType}
-            onChange={(e) => setMaterialType(e.target.value)}
-            className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
-          >
-            <option value="pyq">PYQ PDF</option>
-            <option value="formula_sheet">Formula Sheet</option>
-            <option value="revision_note">Revision Note</option>
-          </select>
+          <AdminField label="Material Category" required>
+            <select
+              value={materialType}
+              onChange={(e) => setMaterialType(e.target.value)}
+              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+            >
+              <option value="pyq">Previous Year Paper (PYQ PDF)</option>
+              <option value="formula_sheet">Formula Sheet</option>
+              <option value="revision_note">Short Revision Note</option>
+            </select>
+          </AdminField>
 
-          <input
-            type="text"
-            value={chapterName}
-            onChange={(e) => setChapterName(e.target.value)}
-            placeholder="Chapter Name (optional)"
-            className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
-          />
+          <AdminField label="Chapter Name (Optional)">
+            <input
+              type="text"
+              value={chapterName}
+              onChange={(e) => setChapterName(e.target.value)}
+              placeholder="e.g. Trigonometry"
+              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+            />
+          </AdminField>
         </div>
 
         <div className="flex flex-wrap items-center gap-4">

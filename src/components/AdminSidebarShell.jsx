@@ -14,6 +14,7 @@ import {
   IndianRupee,
   LayoutGrid,
   Menu,
+  Newspaper,
   ShieldCheck,
   Sliders,
   Tag,
@@ -47,6 +48,11 @@ export default function AdminSidebarShell({
       matchPrefixes: ['/admin/pyqs', '/admin/pyq'],
       label: 'PYQs & Study Notes',
       icon: FileUp,
+    },
+    {
+      href: '/admin/current-affairs',
+      label: 'Current Affairs',
+      icon: Newspaper,
     },
     {
       href: '/admin/reports',

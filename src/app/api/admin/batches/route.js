@@ -1,6 +1,14 @@
 import { NextResponse } from 'next/server';
 import { revalidatePath } from 'next/cache';
 import { requireAdminApi } from '@/lib/adminAuth';
+import { runWithColumnFallback } from '@/lib/dbSafe';
+
+function revalidateBatchRoutes() {
+  revalidatePath('/batches');
+  revalidatePath('/');
+  revalidatePath('/admin/batches');
+  revalidatePath('/admin/coupons');
+}
 
 export async function POST(request) {
   try {
@@ -10,30 +18,29 @@ export async function POST(request) {
     const body = await request.json();
 
     if (body?.kind === 'coupon') {
-      const { data, error } = await auth.db
-        .from('coupons')
-        .insert(body.payload)
-        .select('*')
-        .single();
+      const { data, error } = await runWithColumnFallback(
+        body.payload,
+        (payload) =>
+          auth.db.from('coupons').insert(payload).select('*').single()
+      );
 
       if (error) {
         return NextResponse.json({ error: error.message }, { status: 500 });
       }
-      revalidatePath('/batches');
+      revalidateBatchRoutes();
       return NextResponse.json({ coupon: data }, { status: 201 });
     }
 
-    const { data, error } = await auth.db
-      .from('batches')
-      .insert(body.payload)
-      .select('*, exams(name)')
-      .single();
+    const { data, error } = await runWithColumnFallback(
+      body.payload,
+      (payload) =>
+        auth.db.from('batches').insert(payload).select('*, exams(name)').single()
+    );
 
     if (error) {
       return NextResponse.json({ error: error.message }, { status: 500 });
     }
-    revalidatePath('/batches');
-    revalidatePath('/');
+    revalidateBatchRoutes();
     return NextResponse.json({ batch: data }, { status: 201 });
   } catch {
     return NextResponse.json(
@@ -55,32 +62,39 @@ export async function PATCH(request) {
     }
 
     if (body?.kind === 'coupon') {
-      const { data, error } = await auth.db
-        .from('coupons')
-        .update(body.payload)
-        .eq('id', id)
-        .select('*')
-        .single();
+      const { data, error } = await runWithColumnFallback(
+        body.payload,
+        (payload) =>
+          auth.db
+            .from('coupons')
+            .update(payload)
+            .eq('id', id)
+            .select('*')
+            .single()
+      );
 
       if (error) {
         return NextResponse.json({ error: error.message }, { status: 500 });
       }
-      revalidatePath('/batches');
+      revalidateBatchRoutes();
       return NextResponse.json({ coupon: data });
     }
 
-    const { data, error } = await auth.db
-      .from('batches')
-      .update(body.payload)
-      .eq('id', id)
-      .select('*, exams(name)')
-      .single();
+    const { data, error } = await runWithColumnFallback(
+      body.payload,
+      (payload) =>
+        auth.db
+          .from('batches')
+          .update(payload)
+          .eq('id', id)
+          .select('*, exams(name)')
+          .single()
+    );
 
     if (error) {
       return NextResponse.json({ error: error.message }, { status: 500 });
     }
-    revalidatePath('/batches');
-    revalidatePath('/');
+    revalidateBatchRoutes();
     return NextResponse.json({ batch: data });
   } catch {
     return NextResponse.json(
@@ -120,8 +134,7 @@ export async function DELETE(request) {
       return NextResponse.json({ error: error.message }, { status: 500 });
     }
 
-    revalidatePath('/batches');
-    revalidatePath('/');
+    revalidateBatchRoutes();
     return NextResponse.json({ deleted: true });
   } catch {
     return NextResponse.json(

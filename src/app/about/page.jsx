@@ -14,7 +14,7 @@ export default function AboutPage() {
           Zero Noise. Pure Practice.
         </h1>
         <p className="mt-4 text-base leading-relaxed text-slate-600">
-          ReeMock is a focused bilingual (English + हिंदी) Computer Based Test
+          ReeMock is a focused bilingual (English + Hindi) Computer Based Test
           (CBT) and Previous Year Question platform built for Indian competitive
           exam aspirants preparing for SSC, Banking, Railway, UPSC, UPPSC, and
           Police examinations.

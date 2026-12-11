@@ -31,6 +31,7 @@ export default function NavbarClient({
   const isStaff = role === 'admin' || role === 'teacher';
   const isMockActive =
     pathname?.startsWith('/mocks') ||
+    pathname?.startsWith('/practice') ||
     pathname?.startsWith('/live') ||
     pathname?.startsWith('/daily-quiz');
 
@@ -93,6 +94,13 @@ export default function NavbarClient({
                   >
                     All Mock Tests
                   </Link>
+                  <Link
+                    href="/practice"
+                    onClick={() => setMockMenuOpen(false)}
+                    className="block rounded-lg px-3 py-2 text-xs font-medium text-[#0E1324] hover:bg-[#F8FAFC]"
+                  >
+                    Custom Practice Builder
+                  </Link>
                   {flags.live_mocks_enabled !== false && (
                     <Link
                       href="/live"
@@ -144,6 +152,14 @@ export default function NavbarClient({
               <span>PYQ</span>
             </Link>
           )}
+
+          <Link
+            href="/current-affairs"
+            prefetch={true}
+            className={navLinkClass(pathname?.startsWith('/current-affairs'))}
+          >
+            <span>Current Affairs</span>
+          </Link>
 
           <Link
             href="/batches"
@@ -251,6 +267,20 @@ export default function NavbarClient({
               className="rounded-lg px-3 py-2 hover:bg-[#F8FAFC]"
             >
               Mock Tests
+            </Link>
+            <Link
+              href="/practice"
+              onClick={() => setMobileOpen(false)}
+              className="rounded-lg px-3 py-2 hover:bg-[#F8FAFC]"
+            >
+              Custom Practice Builder
+            </Link>
+            <Link
+              href="/current-affairs"
+              onClick={() => setMobileOpen(false)}
+              className="rounded-lg px-3 py-2 hover:bg-[#F8FAFC]"
+            >
+              Current Affairs
             </Link>
             {flags.live_mocks_enabled !== false && (
               <Link

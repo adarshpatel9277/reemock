@@ -18,9 +18,7 @@ export default async function BatchesPage() {
       withTimeout(
         supabase
           .from('batches')
-          .select(
-            'id, exam_id, title, slug, plan_type, description, price_inr, validity_days, exams(name)'
-          )
+          .select('*, exams(name)')
           .eq('is_published', true)
           .order('plan_type', { ascending: false })
           .order('price_inr', { ascending: true }),

@@ -50,9 +50,7 @@ export default async function HomePage() {
           .limit(3),
         supabase
           .from('batches')
-          .select(
-            'id, title, slug, plan_type, description, price_inr, validity_days, exams(name)'
-          )
+          .select('*, exams(name)')
           .eq('is_published', true)
           .order('plan_type', { ascending: false })
           .order('price_inr', { ascending: true })
@@ -111,9 +109,7 @@ export default async function HomePage() {
         batchRes.error
           ? fallback
               .from('batches')
-              .select(
-                'id, title, slug, plan_type, description, price_inr, validity_days, exams(name)'
-              )
+              .select('*, exams(name)')
               .eq('is_published', true)
               .order('plan_type', { ascending: false })
               .order('price_inr', { ascending: true })
