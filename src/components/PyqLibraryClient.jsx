@@ -281,7 +281,7 @@ export default function PyqLibraryClient({
                   setPracticeChapter('all');
                   setPracticeIdx(0);
                 }}
-                className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-blue-500 focus:bg-white focus:outline-none"
+                className="h-10 w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 text-sm text-[#0E1324] focus:border-blue-500 focus:bg-white focus:outline-none"
               >
                 <option value="all">All Exams</option>
                 {exams.map((ex) => (
@@ -303,7 +303,7 @@ export default function PyqLibraryClient({
                   setPracticeChapter('all');
                   setPracticeIdx(0);
                 }}
-                className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-blue-500 focus:bg-white focus:outline-none"
+                className="h-10 w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 text-sm text-[#0E1324] focus:border-blue-500 focus:bg-white focus:outline-none"
               >
                 <option value="all">All Sections</option>
                 {practiceSections.map((sec) => (
@@ -324,7 +324,7 @@ export default function PyqLibraryClient({
                   setPracticeChapter(e.target.value);
                   setPracticeIdx(0);
                 }}
-                className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-blue-500 focus:bg-white focus:outline-none"
+                className="h-10 w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 text-sm text-[#0E1324] focus:border-blue-500 focus:bg-white focus:outline-none"
               >
                 <option value="all">All Chapters</option>
                 {practiceChapters.map((chap) => (
@@ -345,7 +345,7 @@ export default function PyqLibraryClient({
                   setPracticeAuthenticity(e.target.value);
                   setPracticeIdx(0);
                 }}
-                className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-blue-500 focus:bg-white focus:outline-none"
+                className="h-10 w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 text-sm text-[#0E1324] focus:border-blue-500 focus:bg-white focus:outline-none"
               >
                 <option value="all">All Questions</option>
                 <option value="verified_official">Verified Official PYQ</option>
@@ -573,7 +573,7 @@ export default function PyqLibraryClient({
       ) : (
         <>
           {/* Filters for PDF / Formula / Revision / PYQ Mock tabs */}
-          <div className="grid gap-3 rounded-2xl border border-slate-200 bg-white p-4 shadow-xs sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid grid-cols-1 gap-3 rounded-2xl border border-slate-200 bg-white p-4 shadow-xs sm:grid-cols-2 lg:grid-cols-4">
             <div>
               <label className="mb-1 flex items-center gap-1 text-xs font-semibold text-slate-600">
                 <Filter className="h-3 w-3" /> Exam
@@ -581,7 +581,7 @@ export default function PyqLibraryClient({
               <select
                 value={examFilter}
                 onChange={(e) => setExamFilter(e.target.value)}
-                className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-blue-500 focus:bg-white focus:outline-none"
+                className="h-10 w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 text-sm text-[#0E1324] focus:border-blue-500 focus:bg-white focus:outline-none"
               >
                 <option value="all">All Exams</option>
                 {exams.map((ex) => (
@@ -599,7 +599,7 @@ export default function PyqLibraryClient({
               <select
                 value={yearFilter}
                 onChange={(e) => setYearFilter(e.target.value)}
-                className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-blue-500 focus:bg-white focus:outline-none"
+                className="h-10 w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 text-sm text-[#0E1324] focus:border-blue-500 focus:bg-white focus:outline-none"
               >
                 <option value="all">All Years</option>
                 {filterOptions.years.map((y) => (
@@ -618,7 +618,7 @@ export default function PyqLibraryClient({
                 value={stageFilter}
                 disabled={!isPdfTab}
                 onChange={(e) => setStageFilter(e.target.value)}
-                className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-blue-500 focus:bg-white focus:outline-none disabled:opacity-50"
+                className="h-10 w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 text-sm text-[#0E1324] focus:border-blue-500 focus:bg-white focus:outline-none disabled:opacity-50"
               >
                 <option value="all">All Stages</option>
                 {filterOptions.stages.map((st) => (
@@ -636,7 +636,7 @@ export default function PyqLibraryClient({
               <select
                 value={shiftFilter}
                 onChange={(e) => setShiftFilter(e.target.value)}
-                className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-blue-500 focus:bg-white focus:outline-none"
+                className="h-10 w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 text-sm text-[#0E1324] focus:border-blue-500 focus:bg-white focus:outline-none"
               >
                 <option value="all">All Shifts</option>
                 {filterOptions.shifts.map((s) => (
@@ -655,7 +655,7 @@ export default function PyqLibraryClient({
                 value={authenticityFilter}
                 disabled={!isPdfTab}
                 onChange={(e) => setAuthenticityFilter(e.target.value)}
-                className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-blue-500 focus:bg-white focus:outline-none disabled:opacity-50"
+                className="h-10 w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 text-sm text-[#0E1324] focus:border-blue-500 focus:bg-white focus:outline-none disabled:opacity-50"
               >
                 <option value="all">All Authenticity Types</option>
                 <option value="verified_official">Verified Official PYQ</option>
@@ -671,7 +671,7 @@ export default function PyqLibraryClient({
                 value={subjectFilter}
                 disabled={!isPdfTab}
                 onChange={(e) => setSubjectFilter(e.target.value)}
-                className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-blue-500 focus:bg-white focus:outline-none disabled:opacity-50"
+                className="h-10 w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 text-sm text-[#0E1324] focus:border-blue-500 focus:bg-white focus:outline-none disabled:opacity-50"
               >
                 <option value="all">All Subjects</option>
                 {filterOptions.subjects.map((subj) => (
@@ -690,7 +690,7 @@ export default function PyqLibraryClient({
                 value={chapterFilter}
                 disabled={!isPdfTab}
                 onChange={(e) => setChapterFilter(e.target.value)}
-                className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-blue-500 focus:bg-white focus:outline-none disabled:opacity-50"
+                className="h-10 w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 text-sm text-[#0E1324] focus:border-blue-500 focus:bg-white focus:outline-none disabled:opacity-50"
               >
                 <option value="all">All Chapters</option>
                 {filterOptions.chapters.map((chap) => (
@@ -699,6 +699,24 @@ export default function PyqLibraryClient({
                   </option>
                 ))}
               </select>
+            </div>
+
+            <div className="flex items-end justify-end">
+              <button
+                type="button"
+                onClick={() => {
+                  setExamFilter('all');
+                  setYearFilter('all');
+                  setStageFilter('all');
+                  setShiftFilter('all');
+                  setAuthenticityFilter('all');
+                  setSubjectFilter('all');
+                  setChapterFilter('all');
+                }}
+                className="h-10 w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-4 text-sm font-semibold text-[#0E1324] transition hover:border-[#FF6B00] hover:bg-orange-50 hover:text-[#FF6B00] sm:w-auto"
+              >
+                Reset Filters
+              </button>
             </div>
           </div>
 

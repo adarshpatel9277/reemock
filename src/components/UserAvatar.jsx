@@ -1,5 +1,7 @@
 'use client';
 
+import { useState } from 'react';
+
 /* eslint-disable @next/next/no-img-element */
 export default function UserAvatar({
   src = '',
@@ -7,22 +9,37 @@ export default function UserAvatar({
   size = 32,
   className = '',
 }) {
-  const cleanName = String(name || 'ReeMock').trim();
-  const initials = cleanName
-    .split(/\s+/)
-    .slice(0, 2)
-    .map((w) => w.charAt(0).toUpperCase())
-    .join('') || 'RM';
+  const [failedSrc, setFailedSrc] = useState('');
 
-  if (src) {
+  const cleanName = String(name || 'ReeMock').trim();
+  const initials =
+    cleanName
+      .split(/\s+/)
+      .slice(0, 2)
+      .map((w) => w.charAt(0).toUpperCase())
+      .join('') || 'RM';
+
+  const trimmedSrc = typeof src === 'string' ? src.trim() : '';
+  const isValidSrc =
+    trimmedSrc.length > 0 &&
+    (/^https?:\/\//i.test(trimmedSrc) || trimmedSrc.startsWith('/'));
+
+  const imgError = failedSrc === trimmedSrc;
+
+  if (isValidSrc && !imgError) {
     return (
-      <img
-        src={src}
-        alt={cleanName}
-        referrerPolicy="no-referrer"
+      <span
         style={{ width: size, height: size }}
-        className={`shrink-0 rounded-full border border-slate-200 object-cover ${className}`}
-      />
+        className={`inline-flex shrink-0 overflow-hidden rounded-full border border-slate-200 bg-slate-100 ${className}`}
+      >
+        <img
+          src={trimmedSrc}
+          alt={cleanName}
+          referrerPolicy="no-referrer"
+          onError={() => setFailedSrc(trimmedSrc)}
+          className="h-full w-full rounded-full object-cover"
+        />
+      </span>
     );
   }
 

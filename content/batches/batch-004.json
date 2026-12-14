@@ -1,65 +1,30 @@
 [
   {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Syllogism & Venn Diagrams",
-    "topic_name": "Universal Positive Syllogism",
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Direction Sense",
+    "topic_name": "Right-Angle Pythagorean Distance",
     "difficulty": "easy",
-    "question_en": "Statements: All apples are fruits. All fruits are sweet. Conclusions: I. All apples are sweet. II. All sweet things are apples.",
-    "question_hi": "कथन: सभी सेब फल हैं। सभी फल मीठे हैं। निष्कर्ष: I. सभी सेब मीठे हैं। II. सभी मीठी चीजें सेब हैं।",
+    "question_en": "Karan walks 9 km towards North and then turns East and walks 12 km. How far is he in a straight line from his starting point?",
+    "question_hi": "करण उत्तर की ओर 9 किमी चलता है और फिर पूर्व की ओर मुड़कर 12 किमी चलता है। वह अपने प्रारंभिक बिंदु से सीधी दूरी पर कितना दूर है?",
     "options_en": [
-      "Only Conclusion II follows",
-      "Only Conclusion I follows",
-      "Both I and II follow",
-      "Neither I nor II follows"
+      "18 km",
+      "15 km",
+      "21 km",
+      "14 km"
     ],
     "options_hi": [
-      "केवल निष्कर्ष II अनुसरण करता है",
-      "केवल निष्कर्ष I अनुसरण करता है",
-      "I और II दोनों अनुसरण करते हैं",
-      "न तो I और न ही II अनुसरण करता है"
+      "18 किमी",
+      "15 किमी",
+      "21 किमी",
+      "14 किमी"
     ],
     "correct_option": 1,
-    "explanation_en": "All apples ⊂ fruits ⊂ sweet, so Conclusion I (All apples are sweet) is definitely true. The reverse \"All sweet are apples\" does not follow.",
-    "explanation_hi": "सभी सेब ⊂ फल ⊂ मीठे, अतः सभी सेब मीठे हैं (निष्कर्ष I) निश्चित रूप से सत्य है। इसका उल्टा सत्य नहीं है।",
-    "shortcut_en": "All A->B + All B->C => All A->C follows.",
-    "shortcut_hi": "All A->B व All B->C से All A->C निकलता है।",
-    "formula_text": "A ⊂ B ⊂ C => A ⊂ C",
-    "est_time_sec": 30,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Syllogism & Venn Diagrams",
-    "topic_name": "Venn Diagram Relationship",
-    "difficulty": "easy",
-    "question_en": "Which of the following three-entity groups is best represented by three completely separate (disjoint) circles?",
-    "question_hi": "निम्नलिखित में से कौन-सा तीन वस्तुओं का समूह तीन पूर्णतः अलग-अलग (असंयुक्त) वृत्तों द्वारा सर्वोत्तम रूप से दर्शाया जाता है?",
-    "options_en": [
-      "Teacher, Doctor, Woman",
-      "Mango, Fruit, Food",
-      "Table, Chair, Fan",
-      "Dog, Animal, Pet"
-    ],
-    "options_hi": [
-      "शिक्षक, डॉक्टर, महिला",
-      "आम, फल, भोजन",
-      "मेज, कुर्सी, पंखा",
-      "कुत्ता, जानवर, पालतू"
-    ],
-    "correct_option": 2,
-    "explanation_en": "Table, Chair, and Fan are three mutually distinct items with no overlap, represented by three disjoint circles.",
-    "explanation_hi": "मेज, कुर्सी और पंखा तीन पूर्णतः अलग-अलग वस्तुएँ हैं, अतः तीन अलग वृत्त बनेंगे।",
-    "shortcut_en": "Pick items with zero intersection.",
-    "shortcut_hi": "जिसमें कोई साझा संबंध न हो।",
-    "formula_text": "Disjoint sets: A ∩ B = B ∩ C = A ∩ C = ∅",
+    "explanation_en": "Net North = 9 km, Net East = 12 km. Shortest distance = √(9² + 12²) = √225 = 15 km.",
+    "explanation_hi": "उत्तर = 9 किमी, पूर्व = 12 किमी। सीधी दूरी = √(9² + 12²) = √225 = 15 किमी।",
+    "shortcut_en": "3-4-5 triplet scaled ×3 -> 9-12-15.",
+    "shortcut_hi": "9-12-15 पाइथागोरस त्रिक -> 15 किमी।",
+    "formula_text": "Distance = √(Δx² + Δy²)",
     "est_time_sec": 25,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
@@ -70,102 +35,32 @@
     ]
   },
   {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Syllogism & Venn Diagrams",
-    "topic_name": "Some-All Deduction",
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Direction Sense",
+    "topic_name": "Final Facing Direction",
     "difficulty": "easy",
-    "question_en": "Statements: Some cats are dogs. All dogs are animals. Conclusions: I. Some cats are animals. II. All animals are dogs.",
-    "question_hi": "कथन: कुछ बिल्लियाँ कुत्ते हैं। सभी कुत्ते जानवर हैं। निष्कर्ष: I. कुछ बिल्लियाँ जानवर हैं। II. सभी जानवर कुत्ते हैं।",
+    "question_en": "A hiker is facing West. She turns 90° clockwise, then turns 180° anticlockwise, and finally turns 90° clockwise. Which direction is she facing now?",
+    "question_hi": "एक पर्वतारोही पश्चिम की ओर मुख करके खड़ी है। वह पहले दक्षिणावर्त 90°, फिर वामावर्त 180° और अंत में दक्षिणावर्त 90° घूमती है। अब उसका मुख किस दिशा में है?",
     "options_en": [
-      "Only Conclusion I follows",
-      "Only Conclusion II follows",
-      "Both I and II follow",
-      "Neither I nor II follows"
+      "North",
+      "East",
+      "West",
+      "South"
     ],
     "options_hi": [
-      "केवल निष्कर्ष I अनुसरण करता है",
-      "केवल निष्कर्ष II अनुसरण करता है",
-      "I और II दोनों अनुसरण करते हैं",
-      "न तो I और न ही II अनुसरण करता है"
-    ],
-    "correct_option": 0,
-    "explanation_en": "Since some cats are dogs and every dog is an animal, those cats are definitely animals (I follows). II reverses \"All dogs are animals\" illegally.",
-    "explanation_hi": "कुछ बिल्लियाँ कुत्ते हैं और सभी कुत्ते जानवर हैं, अतः कुछ बिल्लियाँ जानवर हैं (I सत्य)। II गलत है।",
-    "shortcut_en": "Some A->B + All B->C => Some A->C.",
-    "shortcut_hi": "Some + All = Some निष्कर्ष सत्य।",
-    "formula_text": "(A ∩ B ≠ ∅) & (B ⊂ C) => (A ∩ C ≠ ∅)",
-    "est_time_sec": 30,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Syllogism & Venn Diagrams",
-    "topic_name": "No-Some Negative Deduction",
-    "difficulty": "moderate",
-    "question_en": "Statements: Some cars are buses. No bus is a train. Conclusions: I. Some cars are not trains. II. No car is a train.",
-    "question_hi": "कथन: कुछ कारें बसें हैं। कोई बस ट्रेन नहीं है। निष्कर्ष: I. कुछ कारें ट्रेन नहीं हैं। II. कोई कार ट्रेन नहीं है।",
-    "options_en": [
-      "Only Conclusion II follows",
-      "Either I or II follows",
-      "Neither I nor II follows",
-      "Only Conclusion I follows"
-    ],
-    "options_hi": [
-      "केवल निष्कर्ष II अनुसरण करता है",
-      "या तो I या II अनुसरण करता है",
-      "न तो I और न ही II अनुसरण करता है",
-      "केवल निष्कर्ष I अनुसरण करता है"
-    ],
-    "correct_option": 3,
-    "explanation_en": "The part of Cars that is Buses cannot be Trains -> Some cars are definitely not trains (I follows). Remaining cars could be trains -> II fails.",
-    "explanation_hi": "कारों का जो भाग बस है वह ट्रेन नहीं हो सकता, अतः कुछ कारें ट्रेन नहीं हैं (I सत्य)।",
-    "shortcut_en": "Some + No = Some Not.",
-    "shortcut_hi": "Some + No => Some Not सदैव निकलता है।",
-    "formula_text": "(A ∩ B ≠ ∅) & (B ∩ C = ∅) => A ⊄ C",
-    "est_time_sec": 45,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Syllogism & Venn Diagrams",
-    "topic_name": "Either-Or Complementary Pair",
-    "difficulty": "moderate",
-    "question_en": "Statements: Some rivers are lakes. Some lakes are seas. Conclusions: I. Some rivers are seas. II. No river is a sea.",
-    "question_hi": "कथन: कुछ नदियाँ झीलें हैं। कुछ झीलें समुद्र हैं। निष्कर्ष: I. कुछ नदियाँ समुद्र हैं। II. कोई नदी समुद्र नहीं है।",
-    "options_en": [
-      "Only Conclusion I follows",
-      "Only Conclusion II follows",
-      "Either Conclusion I or II follows",
-      "Neither I nor II follows"
-    ],
-    "options_hi": [
-      "केवल निष्कर्ष I अनुसरण करता है",
-      "केवल निष्कर्ष II अनुसरण करता है",
-      "या तो निष्कर्ष I या II अनुसरण करता है",
-      "न तो I और न ही II अनुसरण करता है"
+      "उत्तर",
+      "पूर्व",
+      "पश्चिम",
+      "दक्षिण"
     ],
     "correct_option": 2,
-    "explanation_en": "Both I and II are individually uncertain (no direct relation between rivers and seas), have identical terms, and form a Some + No complementary pair -> Either I or II follows.",
-    "explanation_hi": "दोनों निष्कर्ष व्यक्तिगत रूप से अनिश्चित हैं, समान पद रखते हैं तथा Some + No पूरक युग्म बनाते हैं -> या तो I या II अनुसरण करता है।",
-    "shortcut_en": "Indefinite middle + Same terms + Some/No = Either-Or.",
-    "shortcut_hi": "समान पद + अनिश्चित संबंध + Some/No = Either-Or।",
-    "formula_text": "Complementary Pair: (Some A is B) + (No A is B)",
-    "est_time_sec": 45,
+    "explanation_en": "Net rotation = +90° (CW) - 180° (ACW) + 90° (CW) = 0°. Hence she ends up facing West.",
+    "explanation_hi": "कुल घुमाव = +90° - 180° + 90° = 0°। अतः उसका मुख पुनः पश्चिम दिशा की ओर होगा।",
+    "shortcut_en": "+90 + 90 - 180 = 0° -> remains West.",
+    "shortcut_hi": "कुल कोण परिवर्तन = 0° -> पश्चिम।",
+    "formula_text": "Net Angle = Σ CW - Σ ACW",
+    "est_time_sec": 20,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "ssc-cgl",
@@ -175,32 +70,32 @@
     ]
   },
   {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Syllogism & Venn Diagrams",
-    "topic_name": "Nested & Intersecting Venn",
-    "difficulty": "moderate",
-    "question_en": "Which set is best depicted by one circle completely inside a larger circle, and a third circle partially intersecting the outer circle without touching the inner one? (Or one intersecting both)",
-    "question_hi": "किस समुच्चय को एक छोटे वृत्त (बड़े वृत्त के पूर्णतः भीतर) और एक तीसरे वृत्त द्वारा दर्शाया जा सकता है जो दोनों से आंशिक रूप से जुड़ता हो?",
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Direction Sense",
+    "topic_name": "Cardinal Grid Net Displacement",
+    "difficulty": "easy",
+    "question_en": "Deepa cycles 7 km South, turns left and cycles 8 km, then turns left and cycles 7 km. How far and in which direction is she from the starting point?",
+    "question_hi": "दीपा दक्षिण की ओर 7 किमी साइकिल चलाती है, बाएँ मुड़कर 8 किमी चलती है और फिर बाएँ मुड़कर 7 किमी चलती है। वह प्रारंभिक बिंदु से कितनी दूर और किस दिशा में है?",
     "options_en": [
-      "Engineers, Graduates, Runners",
-      "Dogs, Mammals, Plants",
-      "Doctors, Fathers, Vehicles",
-      "Apples, Bananas, Grapes"
+      "8 km East",
+      "8 km West",
+      "14 km East",
+      "7 km North"
     ],
     "options_hi": [
-      "इंजीनियर, स्नातक, धावक",
-      "कुत्ते, स्तनधारी, पौधे",
-      "डॉक्टर, पिता, वाहन",
-      "सेब, केला, अंगूर"
+      "8 किमी पूर्व",
+      "8 किमी पश्चिम",
+      "14 किमी पूर्व",
+      "7 किमी उत्तर"
     ],
     "correct_option": 0,
-    "explanation_en": "All Engineers are Graduates (inner inside outer), and some Runners can be Engineers and/or Graduates (partial intersection with both).",
-    "explanation_hi": "सभी इंजीनियर स्नातक होते हैं (आंतरिक वृत्त बाहरी में), और कुछ धावक इंजीनियर व स्नातक दोनों हो सकते हैं।",
-    "shortcut_en": "Engineers ⊂ Graduates; Runners overlaps both.",
-    "shortcut_hi": "इंजीनियर ⊂ स्नातक; धावक दोनों को काटता है।",
-    "formula_text": "A ⊂ B, C intersects both A and B",
-    "est_time_sec": 50,
+    "explanation_en": "7 km South + left (8 km East) + left (7 km North). North and South 7 km cancel, leaving 8 km East.",
+    "explanation_hi": "7 किमी दक्षिण और अंत में 7 किमी उत्तर आपस में कट जाते हैं। केवल पूर्व दिशा में 8 किमी शेष बचता है।",
+    "shortcut_en": "7 S cancels 7 N; left from South is East -> 8 km East.",
+    "shortcut_hi": "दक्षिण का बायाँ पूर्व होता है; 7 S और 7 N निरस्त -> 8 किमी पूर्व।",
+    "formula_text": "Vector Sum (Δx, Δy)",
+    "est_time_sec": 25,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "ssc-cgl",
@@ -210,32 +105,32 @@
     ]
   },
   {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Syllogism & Venn Diagrams",
-    "topic_name": "Universal Negative Chain",
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Direction Sense",
+    "topic_name": "Multi-Turn Displacement",
     "difficulty": "moderate",
-    "question_en": "Statements: All papers are white. No white is blue. Conclusions: I. No paper is blue. II. Some white are papers.",
-    "question_hi": "कथन: सभी कागज सफेद हैं। कोई सफेद नीला नहीं है। निष्कर्ष: I. कोई कागज नीला नहीं है। II. कुछ सफेद कागज हैं।",
+    "question_en": "Ravi walks 10 m East, turns right and walks 6 m, turns right and walks 18 m, then turns right and walks 12 m. How far is he from the start?",
+    "question_hi": "रवि 10 मी पूर्व की ओर चलता है, दाएँ मुड़कर 6 मी चलता है, फिर दाएँ मुड़कर 18 मी और फिर दाएँ मुड़कर 12 मी चलता है। वह प्रारंभिक बिंदु से कितनी दूर है?",
     "options_en": [
-      "Only Conclusion I follows",
-      "Only Conclusion II follows",
-      "Neither I nor II follows",
-      "Both Conclusions I and II follow"
+      "8 m",
+      "12 m",
+      "14 m",
+      "10 m"
     ],
     "options_hi": [
-      "केवल निष्कर्ष I अनुसरण करता है",
-      "केवल निष्कर्ष II अनुसरण करता है",
-      "न तो I और न ही II अनुसरण करता है",
-      "निष्कर्ष I और II दोनों अनुसरण करते हैं"
+      "8 मीटर",
+      "12 मीटर",
+      "14 मीटर",
+      "10 मीटर"
     ],
     "correct_option": 3,
-    "explanation_en": "Paper ⊂ White and White ∩ Blue = ∅ -> No paper can be blue (I follows). Also \"All papers are white\" implies \"Some white are papers\" (II follows).",
-    "explanation_hi": "कागज पूर्णतः सफेद के अंदर है और सफेद व नीला अलग हैं -> I सत्य। \"सभी कागज सफेद हैं\" से \"कुछ सफेद कागज हैं\" (II) भी सत्य है।",
-    "shortcut_en": "All A->B + No B->C => No A->C AND Some B->A.",
-    "shortcut_hi": "दोनों निष्कर्ष निश्चित रूप से सत्य हैं।",
-    "formula_text": "(A ⊂ B) & (B ∩ C = ∅) => (A ∩ C = ∅) & (B ∩ A ≠ ∅)",
-    "est_time_sec": 45,
+    "explanation_en": "East-West net = 10 - 18 = 8 m West; South-North net = -6 + 12 = 6 m North. Straight distance = √(8² + 6²) = 10 m.",
+    "explanation_hi": "पश्चिम में 8 मी (10-18) तथा उत्तर में 6 मी (-6+12)। दूरी = √(8² + 6²) = 10 मीटर।",
+    "shortcut_en": "Net Δx = 8, Δy = 6 => 6-8-10 triplet.",
+    "shortcut_hi": "6-8-10 त्रिक => 10 मीटर।",
+    "formula_text": "√((Δx)² + (Δy)²)",
+    "est_time_sec": 40,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "ssc-cgl",
@@ -245,31 +140,66 @@
     ]
   },
   {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Syllogism & Venn Diagrams",
-    "topic_name": "Quantitative Overlapping Venn",
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Direction Sense",
+    "topic_name": "Sub-Cardinal Rotation",
     "difficulty": "moderate",
-    "question_en": "In a group of 60 people, 35 speak Hindi, 30 speak English, and 15 speak both Hindi and English. How many speak neither Hindi nor English?",
-    "question_hi": "60 लोगों के समूह में 35 हिंदी बोलते हैं, 30 अंग्रेजी बोलते हैं और 15 दोनों भाषाएँ बोलते हैं। कितने लोग न तो हिंदी बोलते हैं और न ही अंग्रेजी?",
+    "question_en": "If North-West becomes South, and South-West becomes East, then what will South-East become?",
+    "question_hi": "यदि उत्तर-पश्चिम (North-West) को दक्षिण कहा जाए और दक्षिण-पश्चिम (South-West) को पूर्व कहा जाए, तो दक्षिण-पूर्व (South-East) क्या कहलाएगा?",
     "options_en": [
-      "15",
-      "10",
-      "5",
-      "20"
+      "West",
+      "North-East",
+      "North",
+      "South-West"
     ],
     "options_hi": [
-      "15",
-      "10",
-      "5",
-      "20"
+      "पश्चिम",
+      "उत्तर-पूर्व",
+      "उत्तर",
+      "दक्षिण-पश्चिम"
     ],
-    "correct_option": 1,
-    "explanation_en": "Speak at least one language = 35 + 30 - 15 = 50. Speak neither = 60 - 50 = 10.",
-    "explanation_hi": "कम से कम एक भाषा बोलने वाले = 35 + 30 - 15 = 50। दोनों न बोलने वाले = 60 - 50 = 10।",
-    "shortcut_en": "60 - (35 + 30 - 15) = 60 - 50 = 10.",
-    "shortcut_hi": "60 - (35 + 30 - 15) = 10।",
-    "formula_text": "Neither = Total - (n(A) + n(B) - n(A ∩ B))",
+    "correct_option": 2,
+    "explanation_en": "NW (315°) moves 135° anticlockwise to South (180°); SW (225°) moves 135° anticlockwise to East (90°). Thus SE (135°) moves 135° anticlockwise to North (0°).",
+    "explanation_hi": "हर दिशा 135° वामावर्त घूमती है: NW->दक्षिण, SW->पूर्व। अतः SE से 135° वामावर्त जाने पर उत्तर (North) प्राप्त होता है।",
+    "shortcut_en": "Every direction shifts 135° ACW -> SE becomes North.",
+    "shortcut_hi": "135° वामावर्त घुमाने पर SE -> उत्तर।",
+    "formula_text": "Uniform Compass Rotation (-135°)",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Direction Sense",
+    "topic_name": "Morning & Evening Shadow",
+    "difficulty": "moderate",
+    "question_en": "One evening before sunset, Amit and Sumit were talking facing each other. If Sumit’s shadow fell directly to his right side, which direction was Amit facing?",
+    "question_hi": "एक शाम सूर्यास्त से पहले अमित और सुमित आमने-सामने खड़े होकर बात कर रहे थे। यदि सुमित की परछाईं ठीक उसके दाईं ओर पड़ रही थी, तो अमित का मुख किस दिशा में था?",
+    "options_en": [
+      "South",
+      "North",
+      "East",
+      "West"
+    ],
+    "options_hi": [
+      "दक्षिण",
+      "उत्तर",
+      "पूर्व",
+      "पश्चिम"
+    ],
+    "correct_option": 0,
+    "explanation_en": "In the evening the Sun is in the West, so shadows fall towards the East. Since East is to Sumit’s right, Sumit faces North. Facing him, Amit faces South.",
+    "explanation_hi": "शाम को सूर्य पश्चिम में होने से परछाईं पूर्व में बनती है। सुमित के दाएँ पूर्व है, अतः सुमित उत्तर की ओर देख रहा है और अमित दक्षिण की ओर देख रहा है।",
+    "shortcut_en": "Evening shadow = East = Sumit’s Right -> Sumit = North -> Amit = South.",
+    "shortcut_hi": "शाम परछाईं पूर्व में -> सुमित उत्तर -> अमित दक्षिण।",
+    "formula_text": "Evening: Sun=West, Shadow=East",
     "est_time_sec": 35,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
@@ -280,32 +210,102 @@
     ]
   },
   {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Syllogism & Venn Diagrams",
-    "topic_name": "Possibility Syllogism",
-    "difficulty": "hard",
-    "question_en": "Statements: Some stars are moons. No moon is a planet. Conclusions: I. All stars being planets is a possibility. II. Some stars are not planets.",
-    "question_hi": "कथन: कुछ तारे चंद्रमा हैं। कोई चंद्रमा ग्रह नहीं है। निष्कर्ष: I. सभी तारों के ग्रह होने की संभावना है। II. कुछ तारे ग्रह नहीं हैं।",
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Direction Sense",
+    "topic_name": "Relative Position Between Points",
+    "difficulty": "moderate",
+    "question_en": "Point B is 8 m North of Point A. Point C is 6 m East of Point B. Point D is 8 m South of Point C. Where is Point A with respect to Point D?",
+    "question_hi": "बिंदु B, बिंदु A के 8 मी उत्तर में है। बिंदु C, B के 6 मी पूर्व में है। बिंदु D, C के 8 मी दक्षिण में है। बिंदु D के सापेक्ष बिंदु A किस दिशा और दूरी पर है?",
     "options_en": [
-      "Only Conclusion I follows",
-      "Both I and II follow",
-      "Only Conclusion II follows",
-      "Neither I nor II follows"
+      "6 m East",
+      "8 m West",
+      "10 m North-West",
+      "6 m West"
     ],
     "options_hi": [
-      "केवल निष्कर्ष I अनुसरण करता है",
-      "I और II दोनों अनुसरण करते हैं",
-      "केवल निष्कर्ष II अनुसरण करता है",
-      "न तो I और न ही II अनुसरण करता है"
+      "6 मीटर पूर्व",
+      "8 मीटर पश्चिम",
+      "10 मीटर उत्तर-पश्चिम",
+      "6 मीटर पश्चिम"
+    ],
+    "correct_option": 3,
+    "explanation_en": "A=(0,0), B=(0,8), C=(6,8), D=(6,0). Thus A is 6 m West of D.",
+    "explanation_hi": "A=(0,0), B=(0,8), C=(6,8), D=(6,0)। अतः बिंदु A, D से 6 मीटर पश्चिम में है।",
+    "shortcut_en": "Rectangle ABCD with width 6 m -> A is 6 m West of D.",
+    "shortcut_hi": "आयत ABCD में A, D से 6 मी पश्चिम में है।",
+    "formula_text": "Cartesian Point Coordinates",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Direction Sense",
+    "topic_name": "Clock Hand Orientation",
+    "difficulty": "moderate",
+    "question_en": "A clock shows 4:30. If the minute hand points toward East, in which direction does the hour hand point?",
+    "question_hi": "एक घड़ी में 4:30 बजे हैं। यदि मिनट की सुई पूर्व (East) दिशा की ओर है, तो घंटे की सुई किस दिशा में होगी?",
+    "options_en": [
+      "North-West",
+      "North-East",
+      "South-East",
+      "North"
+    ],
+    "options_hi": [
+      "उत्तर-पश्चिम",
+      "उत्तर-पूर्व",
+      "दक्षिण-पूर्व",
+      "उत्तर"
+    ],
+    "correct_option": 1,
+    "explanation_en": "At 4:30, the hour hand is 45° behind the minute hand (anticlockwise). 45° anticlockwise from East is North-East.",
+    "explanation_hi": "4:30 पर घंटे की सुई, मिनट की सुई (6 पर) से 45° वामावर्त होती है। पूर्व से 45° वामावर्त जाने पर उत्तर-पूर्व दिशा आती है।",
+    "shortcut_en": "East - 45° ACW = North-East.",
+    "shortcut_hi": "पूर्व से 45° वामावर्त = उत्तर-पूर्व।",
+    "formula_text": "Clock Hand Angular Offset",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Direction Sense",
+    "topic_name": "Two-Person Meet Distance",
+    "difficulty": "hard",
+    "question_en": "Two friends X and Y start from the same point. X walks 15 m North, turns East and walks 20 m. Y walks 9 m South, turns West and walks 12 m. What is the straight-line distance between X and Y?",
+    "question_hi": "दो मित्र X और Y एक ही बिंदु से चलते हैं। X उत्तर की ओर 15 मी चलकर पूर्व मुड़ता है और 20 मी चलता है। Y दक्षिण की ओर 9 मी चलकर पश्चिम मुड़ता है और 12 मी चलता है। X और Y के बीच सीधी दूरी कितनी है?",
+    "options_en": [
+      "34 m",
+      "36 m",
+      "40 m",
+      "42 m"
+    ],
+    "options_hi": [
+      "34 मीटर",
+      "36 मीटर",
+      "40 मीटर",
+      "42 मीटर"
     ],
     "correct_option": 2,
-    "explanation_en": "Stars overlapping Moons can NEVER become Planets, so \"Some stars are not planets\" is definitely true (II follows), making \"All stars being planets\" impossible (I fails).",
-    "explanation_hi": "तारों का जो हिस्सा चंद्रमा है वह कभी ग्रह नहीं बन सकता, इसलिए II सत्य है और \"सभी तारों के ग्रह होने की संभावना\" (I) गलत है।",
-    "shortcut_en": " Definite \"Some A not C\" kills \"All A can be C\".",
-    "shortcut_hi": "निश्चित \"Some not\" होने पर \"All possibility\" असत्य होती है।",
-    "formula_text": "If A ⊄ C definitely, All A can be C is False",
-    "est_time_sec": 65,
+    "explanation_en": "X = (20, 15), Y = (-12, -9). Δx = 32 m, Δy = 24 m. Distance = √(32² + 24²) = √1600 = 40 m.",
+    "explanation_hi": "X=(20,15) और Y=(-12,-9)। कुल क्षैतिज अंतर = 32 मी, ऊर्ध्वाधर अंतर = 24 मी। दूरी = √(32²+24²) = 40 मीटर।",
+    "shortcut_en": "3-4-5 triplet ×8 -> 24-32-40 m.",
+    "shortcut_hi": "24-32-40 त्रिक => 40 मीटर।",
+    "formula_text": "Distance = √[(x1 - x2)² + (y1 - y2)²]",
+    "est_time_sec": 45,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "ssc-cgl",
@@ -315,32 +315,32 @@
     ]
   },
   {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Syllogism & Venn Diagrams",
-    "topic_name": "Only-A-Few Syllogism",
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Direction Sense",
+    "topic_name": "Coded Direction Expression",
     "difficulty": "hard",
-    "question_en": "Statements: Only a few keys are locks. All locks are doors. Conclusions: I. Some keys are doors. II. All keys can be locks.",
-    "question_hi": "कथन: केवल कुछ ही चाबियाँ ताले हैं। सभी ताले दरवाजे हैं। निष्कर्ष: I. कुछ चाबियाँ दरवाजे हैं। II. सभी चाबियाँ ताले हो सकती हैं।",
+    "question_en": "If \"A @ B\" means A is 5 m East of B, \"A # B\" means A is 12 m North of B, and \"A $ B\" means A is 5 m South of B, then how far and in which direction is P from R in \"P @ Q # R\"?",
+    "question_hi": "यदि \"A @ B\" का अर्थ A, B के 5 मी पूर्व में है, \"A # B\" का अर्थ A, B के 12 मी उत्तर में है और \"A $ B\" का अर्थ A, B के 5 मी दक्षिण में है, तो \"P @ Q # R\" में P, R से कितनी दूर और किस दिशा में है?",
     "options_en": [
-      "Only Conclusion I follows",
-      "Only Conclusion II follows",
-      "Both I and II follow",
-      "Neither I nor II follows"
+      "13 m North-East",
+      "17 m North-East",
+      "13 m South-West",
+      "12 m North"
     ],
     "options_hi": [
-      "केवल निष्कर्ष I अनुसरण करता है",
-      "केवल निष्कर्ष II अनुसरण करता है",
-      "I और II दोनों अनुसरण करते हैं",
-      "न तो I और न ही II अनुसरण करता है"
+      "13 मीटर उत्तर-पूर्व",
+      "17 मीटर उत्तर-पूर्व",
+      "13 मीटर दक्षिण-पश्चिम",
+      "12 मीटर उत्तर"
     ],
     "correct_option": 0,
-    "explanation_en": "\"Only a few keys are locks\" means Some keys are locks AND Some keys are NOT locks. Thus I follows via locks ⊂ doors, while \"All keys can be locks\" (II) is false.",
-    "explanation_hi": "\"केवल कुछ ही A, B हैं\" का अर्थ है कुछ A, B हैं और कुछ A, B नहीं हैं। अतः I सत्य है पर सभी चाबियाँ ताले नहीं हो सकतीं (II असत्य)।",
-    "shortcut_en": "Only a few = Some + Some Not -> All possibility forbidden.",
-    "shortcut_hi": "केवल कुछ = कुछ + कुछ नहीं -> सभी की संभावना गलत।",
-    "formula_text": "Only a few A are B => (A ∩ B ≠ ∅) & (A ⊄ B)",
-    "est_time_sec": 65,
+    "explanation_en": "Q # R puts Q at (0, 12) relative to R=(0,0). P @ Q puts P 5 m East of Q -> (5, 12). Distance = √(5²+12²) = 13 m in North-East.",
+    "explanation_hi": "Q, R से 12 मी उत्तर में और P, Q से 5 मी पूर्व में है => (5, 12)। दूरी = √(5²+12²) = 13 मी उत्तर-पूर्व।",
+    "shortcut_en": "5-12-13 triplet in Quadrant I -> 13 m North-East.",
+    "shortcut_hi": "5-12-13 त्रिक से 13 मीटर उत्तर-पूर्व।",
+    "formula_text": "Coded Vector Coordinates",
+    "est_time_sec": 45,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "ssc-cgl",
@@ -350,28 +350,28 @@
     ]
   },
   {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Order, Ranking & Seating",
-    "topic_name": "Single Row Rank Total",
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Ranking & Order",
+    "topic_name": "Single Row Rank Formula",
     "difficulty": "easy",
-    "question_en": "In a row of students, Aman is 14th from the left end and 19th from the right end. How many students are there in the row?",
-    "question_hi": "छात्रों की एक पंक्ति में अमन बाएँ छोर से 14वें और दाएँ छोर से 19वें स्थान पर है। पंक्ति में कुल कितने छात्र हैं?",
+    "question_en": "In a line of students, Aarav ranks 14th from the left end and 19th from the right end. How many students are in the line?",
+    "question_hi": "छात्रों की एक पंक्ति में आरव बाएँ छोर से 14वें और दाएँ छोर से 19वें स्थान पर है। पंक्ति में कुल कितने छात्र हैं?",
     "options_en": [
-      "33",
       "31",
+      "33",
       "34",
       "32"
     ],
     "options_hi": [
-      "33",
       "31",
+      "33",
       "34",
       "32"
     ],
     "correct_option": 3,
-    "explanation_en": "Total = Left rank + Right rank - 1 = 14 + 19 - 1 = 32.",
-    "explanation_hi": "कुल छात्र = बायाँ स्थान + दायाँ स्थान - 1 = 14 + 19 - 1 = 32।",
+    "explanation_en": "Total = Left + Right - 1 = 14 + 19 - 1 = 32.",
+    "explanation_hi": "कुल छात्र = बायाँ + दायाँ - 1 = 14 + 19 - 1 = 32।",
     "shortcut_en": "14 + 19 - 1 = 32.",
     "shortcut_hi": "14 + 19 - 1 = 32।",
     "formula_text": "Total = L + R - 1",
@@ -385,31 +385,66 @@
     ]
   },
   {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Order, Ranking & Seating",
-    "topic_name": "Rank from Opposite End",
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Ranking & Order",
+    "topic_name": "Reverse Rank Calculation",
     "difficulty": "easy",
-    "question_en": "In a class of 45 students, Priya ranks 12th from the top. What is her rank from the bottom?",
-    "question_hi": "45 छात्रों की एक कक्षा में प्रिया ऊपर से 12वें स्थान पर है। नीचे से उसका स्थान क्या होगा?",
+    "question_en": "In a class of 45 students, Priya ranks 16th from the top. What is her rank from the bottom?",
+    "question_hi": "45 छात्रों की एक कक्षा में प्रिया ऊपर से 16वें स्थान पर है। नीचे से उसका स्थान क्या होगा?",
     "options_en": [
-      "34th",
-      "33rd",
-      "35th",
-      "32nd"
+      "30th",
+      "28th",
+      "29th",
+      "31st"
     ],
     "options_hi": [
-      "34वाँ",
-      "33वाँ",
-      "35वाँ",
-      "32वाँ"
+      "30वाँ",
+      "28वाँ",
+      "29वाँ",
+      "31वाँ"
     ],
     "correct_option": 0,
-    "explanation_en": "Rank from bottom = Total - Top rank + 1 = 45 - 12 + 1 = 34th.",
-    "explanation_hi": "नीचे से स्थान = कुल - ऊपर से स्थान + 1 = 45 - 12 + 1 = 34वाँ।",
-    "shortcut_en": "45 - 12 + 1 = 34.",
-    "shortcut_hi": "45 - 12 + 1 = 34वाँ।",
-    "formula_text": "Other End Rank = Total - Known Rank + 1",
+    "explanation_en": "Rank from bottom = Total - Top + 1 = 45 - 16 + 1 = 30th.",
+    "explanation_hi": "नीचे से स्थान = कुल - ऊपर + 1 = 45 - 16 + 1 = 30वाँ।",
+    "shortcut_en": "45 - 16 + 1 = 30.",
+    "shortcut_hi": "45 - 16 + 1 = 30।",
+    "formula_text": "Bottom = Total - Top + 1",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Ranking & Order",
+    "topic_name": "Height Comparison Chain",
+    "difficulty": "easy",
+    "question_en": "Among five friends, Manoj is taller than Rakesh, Sanjay is taller than Manoj, Anil is shorter than Rakesh, and Vivek is shorter than Anil. Who is the tallest?",
+    "question_hi": "पाँच मित्रों में मनोज, राकेश से लंबा है; संजय, मनोज से लंबा है; अनिल, राकेश से छोटा है तथा विवेक, अनिल से छोटा है। इनमें सबसे लंबा कौन है?",
+    "options_en": [
+      "Manoj",
+      "Sanjay",
+      "Rakesh",
+      "Anil"
+    ],
+    "options_hi": [
+      "मनोज",
+      "संजय",
+      "राकेश",
+      "अनिल"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Order from tallest to shortest: Sanjay > Manoj > Rakesh > Anil > Vivek. Hence Sanjay is tallest.",
+    "explanation_hi": "लंबाई क्रम: संजय > मनोज > राकेश > अनिल > विवेक। अतः संजय सबसे लंबा है।",
+    "shortcut_en": "S > M > R > A > V -> Sanjay.",
+    "shortcut_hi": "S > M > R > A > V -> संजय।",
+    "formula_text": "Transitive Order Chain",
     "est_time_sec": 25,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
@@ -420,31 +455,31 @@
     ]
   },
   {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Order, Ranking & Seating",
-    "topic_name": "Height Comparison Ordering",
-    "difficulty": "easy",
-    "question_en": "Among five friends P, Q, R, S, and T, P is taller than Q but shorter than R. S is shorter than Q and R is shorter than T. Who is the tallest?",
-    "question_hi": "पाँच मित्रों P, Q, R, S और T में, P, Q से लंबा है लेकिन R से छोटा है। S, Q से छोटा है और R, T से छोटा है। सबसे लंबा कौन है?",
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Ranking & Order",
+    "topic_name": "Non-Overlapping Middle Count",
+    "difficulty": "moderate",
+    "question_en": "In a row of 50 people, Kavita is 17th from the left and Nisha is 21st from the right. How many people stand between them?",
+    "question_hi": "50 व्यक्तियों की एक पंक्ति में कविता बाएँ से 17वें तथा निशा दाएँ से 21वें स्थान पर है। उनके बीच कितने व्यक्ति खड़े हैं?",
     "options_en": [
-      "R",
-      "T",
-      "P",
-      "S"
+      "11",
+      "13",
+      "12",
+      "14"
     ],
     "options_hi": [
-      "R",
-      "T",
-      "P",
-      "S"
+      "11",
+      "13",
+      "12",
+      "14"
     ],
-    "correct_option": 1,
-    "explanation_en": "Order from tallest to shortest: T > R > P > Q > S. Therefore T is the tallest.",
-    "explanation_hi": "ऊँचाई का क्रम: T > R > P > Q > S। अतः सबसे लंबा T है।",
-    "shortcut_en": "T > R > P > Q > S -> T.",
-    "shortcut_hi": "T > R > P > Q > S -> T।",
-    "formula_text": "Chain inequalities monotonically",
+    "correct_option": 2,
+    "explanation_en": "Since L + R = 17 + 21 = 38 < 50 (no overlap), Between = Total - (L + R) = 50 - 38 = 12.",
+    "explanation_hi": "चूँकि 17 + 21 = 38 < 50 है, बीच के व्यक्ति = 50 - 38 = 12।",
+    "shortcut_en": "50 - (17 + 21) = 12.",
+    "shortcut_hi": "50 - 38 = 12।",
+    "formula_text": "Between (non-overlapping) = Total - (L + R)",
     "est_time_sec": 30,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
@@ -455,66 +490,31 @@
     ]
   },
   {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Order, Ranking & Seating",
-    "topic_name": "Position Interchange Ranking",
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Ranking & Order",
+    "topic_name": "Overlapping Middle Count",
     "difficulty": "moderate",
-    "question_en": "In a line, Rohan is 11th from the left and Sohan is 15th from the right. If they interchange their positions, Rohan becomes 18th from the left. Find the total number of people in the line.",
-    "question_hi": "एक पंक्ति में रोहन बाएँ से 11वें और सोहन दाएँ से 15वें स्थान पर है। यदि वे अपना स्थान आपस में बदल लेते हैं, तो रोहन बाएँ से 18वाँ हो जाता है। पंक्ति में कुल व्यक्तियों की संख्या ज्ञात कीजिए।",
+    "question_en": "In a queue of 40 students, Aman is 28th from the front and Rohit is 25th from the back. How many students are between Aman and Rohit?",
+    "question_hi": "40 छात्रों की एक कतार में अमन आगे से 28वें और रोहित पीछे से 25वें स्थान पर है। अमन और रोहित के बीच कितने छात्र हैं?",
     "options_en": [
-      "33",
-      "29",
-      "32",
-      "26"
+      "10",
+      "12",
+      "13",
+      "11"
     ],
     "options_hi": [
-      "33",
-      "29",
-      "32",
-      "26"
-    ],
-    "correct_option": 2,
-    "explanation_en": "Rohan’s new position (18th from left) was Sohan’s original spot (15th from right). Total = 18 + 15 - 1 = 32.",
-    "explanation_hi": "रोहन का नया स्थान (बाएँ से 18वाँ) सोहन का पुराना स्थान (दाएँ से 15वाँ) था। कुल = 18 + 15 - 1 = 32।",
-    "shortcut_en": "New rank of one + Old rank of other - 1 = 18 + 15 - 1 = 32.",
-    "shortcut_hi": "18 + 15 - 1 = 32।",
-    "formula_text": "Total = New Rank(A) + Old Rank(B) - 1",
-    "est_time_sec": 40,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Order, Ranking & Seating",
-    "topic_name": "People Between Two Non-Overlapping",
-    "difficulty": "moderate",
-    "question_en": "In a row of 50 children, A is 16th from the left and B is 21st from the right. How many children sit between A and B?",
-    "question_hi": "50 बच्चों की एक पंक्ति में A बाएँ से 16वाँ और B दाएँ से 21वाँ है। A और B के बीच कितने बच्चे बैठे हैं?",
-    "options_en": [
+      "10",
       "12",
-      "14",
-      "15",
-      "13"
-    ],
-    "options_hi": [
-      "12",
-      "14",
-      "15",
-      "13"
+      "13",
+      "11"
     ],
     "correct_option": 3,
-    "explanation_en": "Since L + R = 16 + 21 = 37 < 50 (non-overlapping), between count = 50 - 37 = 13.",
-    "explanation_hi": "चूँकि 16 + 21 = 37 < 50 है, बीच में बैठे बच्चे = 50 - 37 = 13।",
-    "shortcut_en": "50 - (16 + 21) = 13.",
-    "shortcut_hi": "50 - 37 = 13।",
-    "formula_text": "Between = Total - (L + R) when L + R < Total",
+    "explanation_en": "Since 28 + 25 = 53 > 40 (overlap case), Between = (L + R) - Total - 2 = 53 - 40 - 2 = 11.",
+    "explanation_hi": "यहाँ 28 + 25 = 53 > 40 (ओवरलैप स्थिति) है। बीच में छात्र = (28 + 25) - 40 - 2 = 11।",
+    "shortcut_en": "(28 + 25 - 40) - 2 = 13 - 2 = 11.",
+    "shortcut_hi": "53 - 40 - 2 = 11।",
+    "formula_text": "Between (overlap) = (L + R) - Total - 2",
     "est_time_sec": 35,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
@@ -525,31 +525,521 @@
     ]
   },
   {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Order, Ranking & Seating",
-    "topic_name": "Minimum Overlapping Row Count",
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Ranking & Order",
+    "topic_name": "Position Interchange",
     "difficulty": "moderate",
-    "question_en": "In a row, Kavita is 18th from the left and Sunita is 15th from the right. If there are 4 persons sitting between them, what is the minimum possible number of persons in the row?",
-    "question_hi": "एक पंक्ति में कविता बाएँ से 18वें और सुनीता दाएँ से 15वें स्थान पर है। यदि उनके बीच 4 व्यक्ति बैठे हैं, तो पंक्ति में व्यक्तियों की न्यूनतम संभावित संख्या क्या है?",
+    "question_en": "In a row of boys, Raj is 12th from the left and Dev is 18th from the right. After interchanging positions, Raj becomes 22nd from the left. How many boys are in the row?",
+    "question_hi": "लड़कों की एक पंक्ति में राज बाएँ से 12वें और देव दाएँ से 18वें स्थान पर है। स्थान बदलने के बाद राज बाएँ से 22वाँ हो जाता है। पंक्ति में कुल कितने लड़के हैं?",
     "options_en": [
-      "37",
-      "27",
-      "29",
-      "28"
+      "38",
+      "39",
+      "40",
+      "41"
     ],
     "options_hi": [
-      "37",
-      "27",
-      "29",
-      "28"
+      "38",
+      "39",
+      "40",
+      "41"
     ],
     "correct_option": 1,
-    "explanation_en": "Minimum count occurs in overlapping case: L + R - Between - 2 = 18 + 15 - 4 - 2 = 27.",
-    "explanation_hi": "न्यूनतम संख्या अतिव्यापन (Overlap) स्थिति में मिलती है = L + R - मध्य - 2 = 18 + 15 - 4 - 2 = 27।",
-    "shortcut_en": "Min Total = 18 + 15 - 4 - 2 = 27.",
-    "shortcut_hi": "न्यूनतम = 18 + 15 - 4 - 2 = 27।",
-    "formula_text": "Min Total = L + R - Between - 2 (when min(L,R) > Between + 1)",
+    "explanation_en": "Raj’s new seat from the left (22nd) is Dev’s original seat from the right (18th). Total = 22 + 18 - 1 = 39.",
+    "explanation_hi": "बदलने के बाद राज जिस सीट पर गया है (बाएँ से 22वाँ), वह दाएँ से 18वीं थी। कुल = 22 + 18 - 1 = 39।",
+    "shortcut_en": "New Left + Old Right - 1 = 22 + 18 - 1 = 39.",
+    "shortcut_hi": "22 + 18 - 1 = 39।",
+    "formula_text": "Total = NewRank_A + OldRank_B - 1",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Ranking & Order",
+    "topic_name": "Shift in Row Position",
+    "difficulty": "moderate",
+    "question_en": "In a row of 36 children facing North, Tarun was shifted 5 places to the right, making him 19th from the left end. What was his earlier position from the right end?",
+    "question_hi": "उत्तर की ओर मुख किए 36 बच्चों की पंक्ति में तरुण को दाईं ओर 5 स्थान खिसकाया गया, जिससे वह बाएँ से 19वाँ हो गया। दाएँ छोर से उसका पुराना स्थान क्या था?",
+    "options_en": [
+      "23rd",
+      "18th",
+      "22nd",
+      "24th"
+    ],
+    "options_hi": [
+      "23वाँ",
+      "18वाँ",
+      "22वाँ",
+      "24वाँ"
+    ],
+    "correct_option": 0,
+    "explanation_en": "After +5 shift to the right, left rank is 19. Earlier left rank = 19 - 5 = 14th. Earlier right rank = 36 - 14 + 1 = 23rd.",
+    "explanation_hi": "5 स्थान दाएँ खिसकने पर बायाँ 19 है, तो पहले बायाँ = 14वाँ था। दाएँ से पुराना स्थान = 36 - 14 + 1 = 23वाँ।",
+    "shortcut_en": "Old Left = 14 -> Old Right = 36 - 14 + 1 = 23.",
+    "shortcut_hi": "पुराना बायाँ 14 => पुराना दायाँ = 37 - 14 = 23।",
+    "formula_text": "Right = Total - OldLeft + 1",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Ranking & Order",
+    "topic_name": "Age Ordering Puzzle",
+    "difficulty": "moderate",
+    "question_en": "Among five cousins P, Q, R, S, and T: Q is older than T but younger than P; R is older than S; and T is older than R. Who is the third oldest?",
+    "question_hi": "पाँच चचेरे भाई-बहनों P, Q, R, S और T में: Q, T से बड़ा लेकिन P से छोटा है; R, S से बड़ा है तथा T, R से बड़ा है। आयु के घटते क्रम में तीसरा कौन है?",
+    "options_en": [
+      "Q",
+      "R",
+      "T",
+      "S"
+    ],
+    "options_hi": [
+      "Q",
+      "R",
+      "T",
+      "S"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Descending order: P > Q > T > R > S. The 3rd oldest is T.",
+    "explanation_hi": "अवरोही क्रम: P > Q > T > R > S। अतः तीसरा सबसे बड़ा T है।",
+    "shortcut_en": "P > Q > T > R > S -> 3rd is T.",
+    "shortcut_hi": "P > Q > T > R > S -> T।",
+    "formula_text": "Topological Sort Chain",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Ranking & Order",
+    "topic_name": "Minimum Row Size (Overlap)",
+    "difficulty": "hard",
+    "question_en": "In a row, Meera is 16th from the left and Sonia is 14th from the right, and there are 6 people sitting strictly between them. What is the MINIMUM possible total number of people in the row?",
+    "question_hi": "एक पंक्ति में मीरा बाएँ से 16वें और सोनिया दाएँ से 14वें स्थान पर है, तथा उनके ठीक बीच में 6 व्यक्ति बैठे हैं। पंक्ति में व्यक्तियों की न्यूनतम संभव संख्या क्या होगी?",
+    "options_en": [
+      "24",
+      "30",
+      "36",
+      "22"
+    ],
+    "options_hi": [
+      "24",
+      "30",
+      "36",
+      "22"
+    ],
+    "correct_option": 3,
+    "explanation_en": "For minimum count, use the overlapping arrangement (valid because 6 <= min(16,14)-2): Minimum = L + R - Between - 2 = 16 + 14 - 6 - 2 = 22.",
+    "explanation_hi": "न्यूनतम संख्या के लिए ओवरलैपिंग स्थिति: न्यूनतम = L + R - बीच के व्यक्ति - 2 = 16 + 14 - 6 - 2 = 22।",
+    "shortcut_en": "Min Total = L + R - M - 2 = 30 - 8 = 22.",
+    "shortcut_hi": "16 + 14 - 6 - 2 = 22।",
+    "formula_text": "Min Total = L + R - Middle - 2 (when M ≤ min(L,R)-2)",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Ranking & Order",
+    "topic_name": "Exam Merit List With Failed Candidates",
+    "difficulty": "hard",
+    "question_en": "Among the students who passed an exam, Ajay ranked 18th from the top and 27th from the bottom. Six students did not appear and five students failed. How many total students were in the class?",
+    "question_hi": "एक परीक्षा में उत्तीर्ण छात्रों में अजय ऊपर से 18वें और नीचे से 27वें स्थान पर रहा। 6 छात्र अनुपस्थित रहे और 5 छात्र अनुत्तीर्ण हुए। कक्षा में कुल कितने छात्र थे?",
+    "options_en": [
+      "54",
+      "55",
+      "56",
+      "44"
+    ],
+    "options_hi": [
+      "54",
+      "55",
+      "56",
+      "44"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Passed students = 18 + 27 - 1 = 44. Total class strength = Passed + Absent + Failed = 44 + 6 + 5 = 55.",
+    "explanation_hi": "उत्तीर्ण छात्र = 18 + 27 - 1 = 44। कुल छात्र = 44 + 6 + 5 = 55।",
+    "shortcut_en": "(18 + 27 - 1) + 6 + 5 = 44 + 11 = 55.",
+    "shortcut_hi": "44 + 6 + 5 = 55।",
+    "formula_text": "Class Total = Passed + Absent + Failed",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Syllogism",
+    "topic_name": "Universal Positive Transitivity",
+    "difficulty": "easy",
+    "question_en": "Statements: All pens are books. All books are bags.\nConclusions: (I) All pens are bags. (II) Some bags are pens.",
+    "question_hi": "कथन: सभी पेन किताबें हैं। सभी किताबें बैग हैं।\nनिष्कर्ष: (I) सभी पेन बैग हैं। (II) कुछ बैग पेन हैं।",
+    "options_en": [
+      "Both I and II follow",
+      "Only I follows",
+      "Only II follows",
+      "Neither I nor II follows"
+    ],
+    "options_hi": [
+      "I और II दोनों अनुसरण करते हैं",
+      "केवल I अनुसरण करता है",
+      "केवल II अनुसरण करता है",
+      "न तो I और न ही II अनुसरण करता है"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Pens ⊂ Books ⊂ Bags, so every pen is a bag (I follows), and by conversion some bags are pens (II follows).",
+    "explanation_hi": "पेन ⊂ किताबें ⊂ बैग। अतः सभी पेन बैग हैं (I) तथा कुछ बैग पेन हैं (II), दोनों सत्य हैं।",
+    "shortcut_en": "All A are B + All B are C => All A are C & Some C are A.",
+    "shortcut_hi": "सभी A->B->C होने पर I और II दोनों सही होते हैं।",
+    "formula_text": "A ⊂ B ⊂ C => A ⊂ C & (C ∩ A ≠ ∅)",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Syllogism",
+    "topic_name": "All + No Negative Deduction",
+    "difficulty": "easy",
+    "question_en": "Statements: All cats are mammals. No mammal is a reptile.\nConclusions: (I) No cat is a reptile. (II) Some reptiles are cats.",
+    "question_hi": "कथन: सभी बिल्लियाँ स्तनधारी हैं। कोई स्तनधारी सरीसृप नहीं है।\nनिष्कर्ष: (I) कोई बिल्ली सरीसृप नहीं है। (II) कुछ सरीसृप बिल्लियाँ हैं।",
+    "options_en": [
+      "Only II follows",
+      "Both I and II follow",
+      "Neither I nor II follows",
+      "Only I follows"
+    ],
+    "options_hi": [
+      "केवल II अनुसरण करता है",
+      "I और II दोनों अनुसरण करते हैं",
+      "न तो I और न ही II",
+      "केवल I अनुसरण करता है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Since Cats lie entirely inside Mammals and Mammals are disjoint from Reptiles, no cat can be a reptile (I follows, II false).",
+    "explanation_hi": "बिल्लियाँ स्तनधारी के अंदर हैं और स्तनधारी का सरीसृप से कोई संबंध नहीं है। अतः केवल निष्कर्ष I सत्य है।",
+    "shortcut_en": "Outer boundary disjoint => inner circle also disjoint.",
+    "shortcut_hi": "बाहरी घेरा अलग है तो भीतरी भी अलग होगा -> केवल I।",
+    "formula_text": "A ⊂ B, B ∩ C = ∅ => A ∩ C = ∅",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Syllogism",
+    "topic_name": "Some Conversion Symmetry",
+    "difficulty": "easy",
+    "question_en": "Statements: Some rivers are lakes. All lakes are oceans.\nConclusions: (I) Some rivers are oceans. (II) All oceans are lakes.",
+    "question_hi": "कथन: कुछ नदियाँ झीलें हैं। सभी झीलें महासागर हैं।\nनिष्कर्ष: (I) कुछ नदियाँ महासागर हैं। (II) सभी महासागर झीलें हैं।",
+    "options_en": [
+      "Only II follows",
+      "Only I follows",
+      "Both I and II follow",
+      "Neither I nor II follows"
+    ],
+    "options_hi": [
+      "केवल II अनुसरण करता है",
+      "केवल I अनुसरण करता है",
+      "I और II दोनों अनुसरण करते हैं",
+      "न तो I और न ही II"
+    ],
+    "correct_option": 1,
+    "explanation_en": "The rivers that are lakes must also be inside oceans, so Some rivers are oceans (I follows). \"All B are C\" does not imply \"All C are B\" (II false).",
+    "explanation_hi": "जो नदियाँ झीलें हैं वे महासागर भी हैं (I सही)। सभी महासागर झीलें होना आवश्यक नहीं (II गलत)।",
+    "shortcut_en": "Some A are B + All B are C => Some A are C.",
+    "shortcut_hi": "केवल I अनुसरण करता है।",
+    "formula_text": "Some + All = Definite Some Overlap",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Syllogism",
+    "topic_name": "Either-Or Complementary Pair",
+    "difficulty": "moderate",
+    "question_en": "Statements: Some stars are planets. Some planets are moons.\nConclusions: (I) Some stars are moons. (II) No star is a moon.",
+    "question_hi": "कथन: कुछ तारे ग्रह हैं। कुछ ग्रह चंद्रमा हैं।\nनिष्कर्ष: (I) कुछ तारे चंद्रमा हैं। (II) कोई तारा चंद्रमा नहीं है।",
+    "options_en": [
+      "Only I follows",
+      "Only II follows",
+      "Either I or II follows",
+      "Neither I nor II follows"
+    ],
+    "options_hi": [
+      "केवल I",
+      "केवल II",
+      "या तो I या II अनुसरण करता है",
+      "न तो I और न ही II"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Stars and Moons overlap Planets independently, so neither conclusion alone is definite, while both form a complementary (Some + No) pair on the same terms. Hence Either I or II follows.",
+    "explanation_hi": "तारे और चंद्रमा के बीच कोई निश्चित संबंध नहीं है तथा दोनों निष्कर्ष समान पदों वाले पूरक युग्म (Some + No) बनाते हैं। अतः या तो I या II सही है।",
+    "shortcut_en": "Uncertain link + same subject/predicate + (Some + No) => Either/Or.",
+    "shortcut_hi": "Some + No का पूरक युग्म -> या तो I या II।",
+    "formula_text": "Complementary Pair: Some A are C | No A is C",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Syllogism",
+    "topic_name": "Some-Not Deduction",
+    "difficulty": "moderate",
+    "question_en": "Statements: Some cups are plates. No plate is a spoon.\nConclusions: (I) Some cups are not spoons. (II) All cups are spoons.",
+    "question_hi": "कथन: कुछ कप प्लेट हैं। कोई प्लेट चम्मच नहीं है।\nनिष्कर्ष: (I) कुछ कप चम्मच नहीं हैं। (II) सभी कप चम्मच हैं।",
+    "options_en": [
+      "Only I follows",
+      "Only II follows",
+      "Both follow",
+      "Either I or II follows"
+    ],
+    "options_hi": [
+      "केवल I अनुसरण करता है",
+      "केवल II",
+      "दोनों सही",
+      "या तो I या II"
+    ],
+    "correct_option": 0,
+    "explanation_en": "The portion of Cups inside Plates cannot be Spoons (since No plate is a spoon). Therefore Some cups are not spoons (I follows; II impossible).",
+    "explanation_hi": "कप का जो भाग प्लेट है वह कभी चम्मच नहीं हो सकता। अतः कुछ कप चम्मच नहीं हैं (केवल I सही)।",
+    "shortcut_en": "Some A are B + No B is C => Some A are not C.",
+    "shortcut_hi": "Some + No => Some Not (केवल I)।",
+    "formula_text": "(A ∩ B ≠ ∅) & (B ∩ C = ∅) => (A - C ≠ ∅)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Syllogism",
+    "topic_name": "Reverse Positive Fallacy Check",
+    "difficulty": "moderate",
+    "question_en": "Statements: All apples are fruits. All mangoes are fruits.\nConclusions: (I) Some apples are mangoes. (II) All fruits are apples.",
+    "question_hi": "कथन: सभी सेब फल हैं। सभी आम फल हैं।\nनिष्कर्ष: (I) कुछ सेब आम हैं। (II) सभी फल सेब हैं।",
+    "options_en": [
+      "Only I follows",
+      "Only II follows",
+      "Neither I nor II follows",
+      "Both I and II follow"
+    ],
+    "options_hi": [
+      "केवल I",
+      "केवल II",
+      "न तो I और न ही II अनुसरण करता है",
+      "दोनों सही"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Apples and Mangoes can sit disjointly inside Fruits (so I is uncertain). Fruits being a superset does not mean all fruits are apples (II false).",
+    "explanation_hi": "सेब और आम दोनों फल के अंदर अलग-अलग हो सकते हैं (I अनिश्चित)। सभी फल सेब नहीं हो सकते (II गलत)।",
+    "shortcut_en": "Two subsets inside same superset need not touch.",
+    "shortcut_hi": "न तो I और न ही II अनुसरण करता है।",
+    "formula_text": "A ⊂ C & B ⊂ C does not imply A ∩ B ≠ ∅",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Syllogism",
+    "topic_name": "Three-Statement Overlap",
+    "difficulty": "moderate",
+    "question_en": "Statements: Some keys are locks. All locks are doors. Some doors are windows.\nConclusions: (I) Some keys are doors. (II) Some windows are locks.",
+    "question_hi": "कथन: कुछ चाबियाँ ताले हैं। सभी ताले दरवाजे हैं। कुछ दरवाजे खिड़कियाँ हैं।\nनिष्कर्ष: (I) कुछ चाबियाँ दरवाजे हैं। (II) कुछ खिड़कियाँ ताले हैं।",
+    "options_en": [
+      "Only II follows",
+      "Both I and II follow",
+      "Only I follows",
+      "Neither follows"
+    ],
+    "options_hi": [
+      "केवल II",
+      "दोनों सही",
+      "केवल I अनुसरण करता है",
+      "कोई नहीं"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Keys overlap Locks and all Locks are inside Doors -> Some keys are doors (I follows). Windows overlap Doors, not necessarily Locks (II unconfirmed).",
+    "explanation_hi": "चाबियाँ-ताले-दरवाजे के कारण कुछ चाबियाँ दरवाजे हैं (I सही), पर खिड़कियाँ और तालों में निश्चित संबंध नहीं है (II गलत)।",
+    "shortcut_en": "Keys ∩ Locks ⊂ Doors => Some Keys are Doors (Only I).",
+    "shortcut_hi": "केवल I सही है।",
+    "formula_text": "Chain Link vs Adjacent Unlinked Overlap",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Syllogism",
+    "topic_name": "Negative Conclusion Verification",
+    "difficulty": "moderate",
+    "question_en": "Statements: No wood is metal. Some metals are gold. All gold is expensive.\nConclusions: (I) Some expensive things are metals. (II) Some gold is wood.",
+    "question_hi": "कथन: कोई लकड़ी धातु नहीं है। कुछ धातु सोना हैं। सभी सोना महँगा है।\nनिष्कर्ष: (I) कुछ महँगी वस्तुएँ धातु हैं। (II) कुछ सोना लकड़ी है।",
+    "options_en": [
+      "Only I follows",
+      "Only II follows",
+      "Both follow",
+      "Neither follows"
+    ],
+    "options_hi": [
+      "केवल I अनुसरण करता है",
+      "केवल II",
+      "दोनों सही",
+      "कोई नहीं"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Some metals are gold and all gold is expensive -> Some expensive things are metals (I follows). No positive link exists between gold and wood (II false).",
+    "explanation_hi": "कुछ धातु सोना हैं और सभी सोना महँगा है, अतः कुछ महँगी वस्तुएँ धातु हैं (I सही)। सोना और लकड़ी में निश्चित संबंध नहीं (II गलत)।",
+    "shortcut_en": "Metals ∩ Gold ⊂ Expensive -> Only I.",
+    "shortcut_hi": "केवल I अनुसरण करता है।",
+    "formula_text": "Positive Subset Propagation",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Syllogism",
+    "topic_name": "Only a Few + Possibility",
+    "difficulty": "hard",
+    "question_en": "Statements: Only a few cities are towns. No town is a village.\nConclusions: (I) All cities can be villages (is a possibility). (II) Some cities are not villages.",
+    "question_hi": "कथन: केवल कुछ शहर कस्बे हैं। कोई कस्बा गाँव नहीं है।\nनिष्कर्ष: (I) सभी शहरों के गाँव होने की संभावना है। (II) कुछ शहर गाँव नहीं हैं।",
+    "options_en": [
+      "Only I follows",
+      "Only II follows",
+      "Both I and II follow",
+      "Neither follows"
+    ],
+    "options_hi": [
+      "केवल I",
+      "केवल II अनुसरण करता है",
+      "दोनों सही",
+      "कोई नहीं"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Because Some cities are towns and No town is a village, that overlapping part of cities can never be villages (II follows), making \"All cities can be villages\" impossible (I fails).",
+    "explanation_hi": "जो शहर कस्बे हैं, वे गाँव नहीं हो सकते। इसलिए \"कुछ शहर गाँव नहीं हैं\" (II) निश्चित रूप से सही है और सभी शहरों के गाँव होने की संभावना (I) गलत है।",
+    "shortcut_en": "Part of City in Town cannot enter Village -> II definite, I impossible.",
+    "shortcut_hi": "केवल II सत्य है।",
+    "formula_text": "\"Only a few\" = Some + Some Not",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Syllogism",
+    "topic_name": "Possibility Within Contained Set",
+    "difficulty": "hard",
+    "question_en": "Statements: All clouds are fog. Some fog is rain. No rain is snow.\nConclusions: (I) All fog can never be snow. (II) All clouds being snow is a possibility.",
+    "question_hi": "कथन: सभी बादल कोहरा हैं। कुछ कोहरा वर्षा है। कोई वर्षा बर्फ नहीं है।\nनिष्कर्ष: (I) सभी कोहरा कभी बर्फ नहीं हो सकता। (II) सभी बादलों के बर्फ होने की संभावना है।",
+    "options_en": [
+      "Only I follows",
+      "Only II follows",
+      "Neither follows",
+      "Both I and II follow"
+    ],
+    "options_hi": [
+      "केवल I",
+      "केवल II",
+      "कोई नहीं",
+      "I और II दोनों अनुसरण करते हैं"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Fog overlapping Rain can never be Snow (I follows). Clouds have no restriction against Snow, so All clouds can lie inside Snow (II follows).",
+    "explanation_hi": "कोहरे का जो भाग वर्षा है वह कभी बर्फ नहीं बन सकता (I सही)। बादल और बर्फ के बीच कोई सीधा प्रतिबंध नहीं है (II संभावना सही)।",
+    "shortcut_en": "Fog∩Rain blocks All Fog=Snow (I true); Clouds & Snow unrestricted (II true).",
+    "shortcut_hi": "दोनों निष्कर्ष I और II सही हैं।",
+    "formula_text": "Restricted vs Unrestricted Possibility",
     "est_time_sec": 50,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
@@ -560,67 +1050,32 @@
     ]
   },
   {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Order, Ranking & Seating",
-    "topic_name": "Linear Seating Facing North",
-    "difficulty": "moderate",
-    "question_en": "Six friends A, B, C, D, E, and F sit in a row facing North. C sits between A and E. B is to the immediate right of E. D sits at the right end and F is immediate left of A. Who sits second from the left end?",
-    "question_hi": "छह मित्र A, B, C, D, E और F उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। C, A और E के बीच में बैठा है। B, E के ठीक दाएँ है। D दाएँ छोर पर बैठा है और F, A के ठीक बाएँ है। बाएँ छोर से दूसरे स्थान पर कौन बैठा है?",
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Seating Arrangement & Puzzles",
+    "topic_name": "Linear Row North Facing",
+    "difficulty": "easy",
+    "question_en": "Five friends A, B, C, D, and E sit in a straight row facing North. C is in the exact middle. A sits to the immediate left of C, and E sits at the extreme right end. D does not sit adjacent to C. Who sits at the extreme left end?",
+    "question_hi": "पाँच मित्र A, B, C, D और E उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। C ठीक बीच में है। A, C के ठीक बाएँ है और E दाएँ अंतिम छोर पर है। D, C के बगल में नहीं बैठा है। बाएँ अंतिम छोर पर कौन बैठा है?",
     "options_en": [
       "A",
-      "F",
-      "C",
-      "E"
+      "B",
+      "D",
+      "C"
     ],
     "options_hi": [
       "A",
-      "F",
-      "C",
-      "E"
-    ],
-    "correct_option": 0,
-    "explanation_en": "Arrangement left to right: F - A - C - E - B - D. Check: F left of A, C between A&E, B right of E, D at right end. 2nd from left = A.",
-    "explanation_hi": "बाएँ से दाएँ क्रम: F - A - C - E - B - D। अतः बाएँ छोर से दूसरा A है।",
-    "shortcut_en": "Order: F, A, C, E, B, D -> 2nd = A.",
-    "shortcut_hi": "क्रम: F, A, C, E, B, D -> दूसरा स्थान A।",
-    "formula_text": "Anchor ends (D at right), chain adjacent pairs",
-    "est_time_sec": 55,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Order, Ranking & Seating",
-    "topic_name": "Circular Seating Inward",
-    "difficulty": "moderate",
-    "question_en": "Six friends P, Q, R, S, T, and U sit around a circular table facing the centre. P sits opposite Q. S sits to the immediate right of P, T sits to the immediate right of Q, and R sits between P and T. Who sits opposite S?",
-    "question_hi": "छह मित्र P, Q, R, S, T और U एक गोलाकार मेज के चारों ओर केंद्र की ओर मुख करके बैठे हैं। P, Q के ठीक सामने बैठा है। S, P के ठीक दाएँ बैठा है, T, Q के ठीक दाएँ बैठा है, तथा R, P और T के बीच में बैठा है। S के ठीक सामने कौन बैठा है?",
-    "options_en": [
-      "U",
-      "R",
-      "T",
-      "Q"
-    ],
-    "options_hi": [
-      "U",
-      "R",
-      "T",
-      "Q"
+      "B",
+      "D",
+      "C"
     ],
     "correct_option": 2,
-    "explanation_en": "Facing centre, P sits opposite Q. Moving 1 seat to the right from opposite positions keeps the two new seats opposite each other. Since S is immediate right of P and T is immediate right of Q, T sits opposite S.",
-    "explanation_hi": "केंद्र की ओर मुख होने पर दायाँ स्थान वामावर्त दिशा में होता है। इस क्रम में S के ठीक सामने T बैठा है।",
-    "shortcut_en": "Opposite of (right of P) is (right of opposite of P) = right of Q = T.",
-    "shortcut_hi": "P के विपरीत Q है, अतः P के ठीक दाएँ (S) के विपरीत Q के ठीक दाएँ (T) होगा।",
-    "formula_text": "Opposite(Right(P)) = Right(Opposite(P)) on symmetric circle",
-    "est_time_sec": 60,
+    "explanation_en": "Unique row left to right: D, A, C, B, E. Hence D sits at the extreme left end.",
+    "explanation_hi": "बाएँ से दाएँ क्रम: D, A, C, B, E। अतः बाएँ अंतिम छोर पर D बैठा है।",
+    "shortcut_en": "_ A C _ E with D not next to C -> D A C B E.",
+    "shortcut_hi": "क्रम: D A C B E -> D।",
+    "formula_text": "Linear Constraint Placement",
+    "est_time_sec": 35,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "ssc-cgl",
@@ -630,101 +1085,31 @@
     ]
   },
   {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Order, Ranking & Seating",
-    "topic_name": "Circular Eight-Seat Puzzle",
-    "difficulty": "hard",
-    "question_en": "Eight friends A, B, C, D, E, F, G, and H sit around a circular table facing the centre. D sits 4th to the left of H (opposite H). A sits 2nd to the right of D. B sits to the immediate left of D. Which position relative to B is opposite to A?",
-    "question_hi": "आठ मित्र A, B, C, D, E, F, G और H केंद्र की ओर मुख करके एक गोलाकार मेज पर बैठे हैं। D, H के ठीक सामने है। A, D के दाएँ दूसरे स्थान पर बैठा है और B, D के ठीक बाएँ बैठा है। B के सापेक्ष कौन-सा स्थान A के ठीक सामने है?",
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Seating Arrangement & Puzzles",
+    "topic_name": "Circular Four-Seat Setup",
+    "difficulty": "easy",
+    "question_en": "Four players P, Q, R, and S sit around a square table facing the centre, one at each corner. P sits opposite R, and Q sits to the immediate right of P. Who sits to the immediate left of R?",
+    "question_hi": "चार खिलाड़ी P, Q, R और S केंद्र की ओर मुख करके एक वर्गाकार मेज के चारों कोनों पर बैठे हैं। P, R के विपरीत बैठा है और Q, P के ठीक दाएँ है। R के ठीक बाएँ कौन बैठा है?",
     "options_en": [
-      "2nd to the left of B",
-      "Opposite D",
-      "3rd to the right of B",
-      "Immediate left of B"
+      "P",
+      "Q",
+      "S",
+      "Cannot be determined"
     ],
     "options_hi": [
-      "B के बाएँ दूसरे स्थान पर",
-      "D के सामने",
-      "B के दाएँ तीसरे स्थान पर",
-      "B के ठीक बाएँ"
-    ],
-    "correct_option": 3,
-    "explanation_en": "Number seats 1..8 counterclockwise (to the right when facing centre). Put D at 1 -> A is at 3 (2nd right), B is at 8 (immediate left). Opposite A(3) is seat 7 (3+4=7), which is 1 seat clockwise (immediate left) of B(8).",
-    "explanation_hi": "केंद्र की ओर मुख करने पर दायाँ वामावर्त होता है। यदि D सीट 1 पर है -> A सीट 3 (दाएँ दूसरा) और B सीट 8 (ठीक बाएँ) पर होगा। A(3) के सामने सीट 7 है, जो B(8) के ठीक बाएँ है।",
-    "shortcut_en": "Symmetry on 8-seat clock positions 1..8.",
-    "shortcut_hi": "8 सीटों की सममिति से स्थान ज्ञात करें।",
-    "formula_text": "Opposite seat in 8-seat circle = (pos + 4) mod 8",
-    "est_time_sec": 75,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Order, Ranking & Seating",
-    "topic_name": "Two-Variable Ranking Puzzle",
-    "difficulty": "hard",
-    "question_en": "In a class of 60 students where girls are twice that of boys, Kamal ranked 17th from the top. If there are 9 girls ahead of Kamal, how many boys are after him in rank?",
-    "question_hi": "60 छात्रों की एक कक्षा में लड़कियों की संख्या लड़कों से दोगुनी है। कमल ऊपर से 17वें स्थान पर है। यदि कमल से आगे 9 लड़कियाँ हैं, तो उसके बाद कितने लड़के हैं?",
-    "options_en": [
-      "11",
-      "12",
-      "13",
-      "10"
-    ],
-    "options_hi": [
-      "11",
-      "12",
-      "13",
-      "10"
+      "P",
+      "Q",
+      "S",
+      "निर्धारित नहीं किया जा सकता"
     ],
     "correct_option": 1,
-    "explanation_en": "Girls : Boys = 2 : 1 -> Boys = 20, Girls = 40. Students ahead of Kamal (17th) = 16, including 9 girls -> 7 boys ahead of Kamal. Including Kamal (male), 8 boys are ranked 1..17. Boys after Kamal = 20 - 8 = 12.",
-    "explanation_hi": "लड़के = 20, लड़कियाँ = 40। 17वें स्थान से आगे 16 छात्र हैं जिनमें 9 लड़कियाँ और 7 लड़के हैं। कमल को मिलाकर 8 लड़के शीर्ष 17 में हैं -> पीछे लड़के = 20 - 8 = 12।",
-    "shortcut_en": "Boys=20; boys ahead=16-9=7; including Kamal=8 -> 20-8 = 12.",
-    "shortcut_hi": "कुल लड़के=20; आगे 7 लड़के + कमल = 8 -> 20 - 8 = 12।",
-    "formula_text": "Boys After = Total Boys - (Boys Ahead + 1)",
-    "est_time_sec": 70,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Clocks, Calendars & Dice",
-    "topic_name": "Clock Hand Angle Formula",
-    "difficulty": "easy",
-    "question_en": "Find the acute angle between the hour hand and minute hand of a clock at 3:20.",
-    "question_hi": "3:20 बजे घड़ी की घंटे और मिनट की सुई के बीच न्यून कोण ज्ञात कीजिए।",
-    "options_en": [
-      "20°",
-      "30°",
-      "25°",
-      "15°"
-    ],
-    "options_hi": [
-      "20°",
-      "30°",
-      "25°",
-      "15°"
-    ],
-    "correct_option": 0,
-    "explanation_en": "Angle = |30H - (11/2)M| = |30(3) - 5.5(20)| = |90 - 110| = 20°.",
-    "explanation_hi": "कोण = |30H - 5.5M| = |90 - 110| = 20°।",
-    "shortcut_en": "|30×3 - 5.5×20| = |90 - 110| = 20°.",
-    "shortcut_hi": "|90 - 110| = 20°।",
-    "formula_text": "θ = |30H - 5.5M|",
+    "explanation_en": "Going anticlockwise facing centre: P -> Q -> R -> S. So Q sits to the immediate right of P and to the immediate left of opposite R.",
+    "explanation_hi": "केंद्र की ओर मुख करने पर Q, P के ठीक दाएँ तथा विपरीत बैठे R के ठीक बाएँ बैठता है।",
+    "shortcut_en": "Right of P = Left of opposite R -> Q.",
+    "shortcut_hi": "P का दायाँ = R का बायाँ -> Q।",
+    "formula_text": "4-Person Opposite Symmetry",
     "est_time_sec": 30,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
@@ -735,731 +1120,416 @@
     ]
   },
   {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Clocks, Calendars & Dice",
-    "topic_name": "Calendar Day Shift",
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Seating Arrangement & Puzzles",
+    "topic_name": "Vertical Stack Puzzle",
     "difficulty": "easy",
-    "question_en": "If January 1, 2023 was a Sunday, what day of the week was January 1, 2024?",
-    "question_hi": "यदि 1 जनवरी 2023 को रविवार था, तो 1 जनवरी 2024 को सप्ताह का कौन-सा दिन था?",
+    "question_en": "Four boxes Red, Blue, Green, and Yellow are stacked 1 (bottom) to 4 (top). Red is immediately below Blue. Yellow is above Green, and Green is at position 3. Which box is at the bottom (position 1)?",
+    "question_hi": "चार डिब्बे लाल, नीला, हरा और पीला नीचे (1) से ऊपर (4) रखे हैं। लाल, नीले के ठीक नीचे है। पीला, हरे से ऊपर है और हरा स्थान 3 पर है। सबसे नीचे (स्थान 1) कौन-सा डिब्बा है?",
+    "options_en": [
+      "Blue",
+      "Green",
+      "Yellow",
+      "Red"
+    ],
+    "options_hi": [
+      "नीला",
+      "हरा",
+      "पीला",
+      "लाल"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Pos 3 = Green, Pos 4 = Yellow, Pos 1 = Red, Pos 2 = Blue. So Red is at the bottom (1).",
+    "explanation_hi": "स्थान 3=हरा, 4=पीला, 1=लाल, 2=नीला। अतः सबसे नीचे स्थान 1 पर लाल डिब्बा है।",
+    "shortcut_en": "4=Yellow, 3=Green, 2=Blue, 1=Red.",
+    "shortcut_hi": "नीचे से क्रम: लाल, नीला, हरा, पीला -> लाल।",
+    "formula_text": "Vertical Stack Constraint Elimination",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Seating Arrangement & Puzzles",
+    "topic_name": "Circular Six-Person Table",
+    "difficulty": "moderate",
+    "question_en": "Six friends A, B, C, D, E, and F sit around a circular table facing the centre. A sits opposite D. B sits to the immediate right of A. F sits to the immediate right of D, and E sits adjacent to B. Who sits directly opposite B?",
+    "question_hi": "छह मित्र A, B, C, D, E और F केंद्र की ओर मुख करके एक गोल मेज के चारों ओर बैठे हैं। A, D के विपरीत बैठा है। B, A के ठीक दाएँ है। F, D के ठीक दाएँ है और E, B के बगल में बैठा है। B के ठीक विपरीत कौन बैठा है?",
+    "options_en": [
+      "F",
+      "C",
+      "D",
+      "E"
+    ],
+    "options_hi": [
+      "F",
+      "C",
+      "D",
+      "E"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Anticlockwise order around centre: A, B, E, D, F, C. Therefore F sits directly opposite B.",
+    "explanation_hi": "केंद्र की ओर मुख में वामावर्त क्रम: A, B, E, D, F, C। अतः B के ठीक विपरीत F बैठा है।",
+    "shortcut_en": "Circle ACW: A - B - E - D - F - C -> B opposite F.",
+    "shortcut_hi": "क्रम: A - B - E - D - F - C -> B के सामने F।",
+    "formula_text": "6-Seat Circular Symmetry",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Seating Arrangement & Puzzles",
+    "topic_name": "North-Facing Six-Chair Row",
+    "difficulty": "moderate",
+    "question_en": "Six cars P, Q, R, S, T, and U are parked side by side facing North. U is second from the left end. P is immediately between U and T. R is to the immediate right of T, and S is at the extreme right end. Which car is to the immediate left of U?",
+    "question_hi": "छह कारें P, Q, R, S, T और U उत्तर की ओर मुख करके एक पंक्ति में खड़ी हैं। U बाएँ से दूसरे स्थान पर है। P, U और T के ठीक बीच में है। R, T के ठीक दाएँ है और S दाएँ अंतिम छोर पर है। U के ठीक बाएँ कौन-सी कार है?",
+    "options_en": [
+      "P",
+      "Q",
+      "R",
+      "T"
+    ],
+    "options_hi": [
+      "P",
+      "Q",
+      "R",
+      "T"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Left-to-right slots 1..6: Q(1), U(2), P(3), T(4), R(5), S(6). Hence Q is to the immediate left of U.",
+    "explanation_hi": "बाएँ से दाएँ क्रम: Q, U, P, T, R, S। अतः U के ठीक बाएँ Q खड़ी है।",
+    "shortcut_en": "Slots 2..6 are filled by U-P-T-R-S -> Q takes slot 1.",
+    "shortcut_hi": "स्थान 2 से 6 तक U-P-T-R-S हैं -> स्थान 1 पर Q।",
+    "formula_text": "Sequential Adjacent Chain",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Seating Arrangement & Puzzles",
+    "topic_name": "Weekly Schedule Puzzle",
+    "difficulty": "moderate",
+    "question_en": "Five lectures Maths, Physics, Chemistry, English, and History are scheduled Monday to Friday (one per day). Maths is on Monday. History is immediately after Chemistry. English is on Thursday, and Physics is not on Wednesday. On which day is Chemistry scheduled?",
+    "question_hi": "सोमवार से शुक्रवार तक पाँच व्याख्यान गणित, भौतिकी, रसायन विज्ञान, अंग्रेजी और इतिहास होने हैं (प्रतिदिन एक)। गणित सोमवार को है। इतिहास, रसायन के ठीक बाद है। अंग्रेजी गुरुवार को है और भौतिकी बुधवार को नहीं है। रसायन विज्ञान किस दिन है?",
+    "options_en": [
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Tuesday"
+    ],
+    "options_hi": [
+      "बुधवार",
+      "गुरुवार",
+      "शुक्रवार",
+      "मंगलवार"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Mon=Maths, Thu=English. The consecutive pair Chemistry->History can only occupy Tue->Wed, leaving Fri=Physics. Thus Chemistry is on Tuesday.",
+    "explanation_hi": "सोम=गणित, गुरु=अंग्रेजी। लगातार जोड़ी रसायन->इतिहास केवल मंगल->बुध पर आ सकती है। अतः रसायन विज्ञान मंगलवार को है।",
+    "shortcut_en": "Only Mon..Fri consecutive slots free for Chem->Hist are Tue->Wed -> Tuesday.",
+    "shortcut_hi": "लगातार खाली दिन केवल मंगल-बुध हैं -> मंगलवार।",
+    "formula_text": "Adjacent Day Pair Slot Check",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Seating Arrangement & Puzzles",
+    "topic_name": "Six-Floor Apartment Puzzle",
+    "difficulty": "moderate",
+    "question_en": "Six people L, M, N, O, P, and Q live on floors 1 (ground) to 6 (top). N lives on floor 4. L lives two floors below N. Q lives on an odd-numbered floor above N. M lives on the bottommost floor, and P lives immediately above Q. Who lives on floor 3?",
+    "question_hi": "छह व्यक्ति L, M, N, O, P और Q तल 1 (नीचे) से तल 6 (ऊपर) पर रहते हैं। N तल 4 पर है। L, N से दो तल नीचे रहता है। Q, N से ऊपर किसी विषम संख्या वाले तल पर है। M सबसे निचले तल पर है और P, Q के ठीक ऊपर रहता है। तल 3 पर कौन रहता है?",
+    "options_en": [
+      "O",
+      "L",
+      "P",
+      "Q"
+    ],
+    "options_hi": [
+      "O",
+      "L",
+      "P",
+      "Q"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Floors 1..6 bottom to top: 1=M, 2=L, 3=O, 4=N, 5=Q, 6=P. Thus O lives on floor 3.",
+    "explanation_hi": "तल 1 से 6 तक क्रम: 1=M, 2=L, 3=O, 4=N, 5=Q, 6=P। अतः तल 3 पर O रहता है।",
+    "shortcut_en": "M=1, L=2, N=4, Q=5(odd>4), P=6 -> remaining O takes floor 3.",
+    "shortcut_hi": "शेष स्थान तल 3 पर O होगा।",
+    "formula_text": "Floor Number Parity Elimination",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Seating Arrangement & Puzzles",
+    "topic_name": "Linear Five-Member Merge",
+    "difficulty": "moderate",
+    "question_en": "Five members U, V, W, X, and Y sit in a row facing North. V sits between U and Y. W sits to the immediate right of Y and to the immediate left of X. Who sits exactly in the middle of the row?",
+    "question_hi": "पाँच सदस्य U, V, W, X और Y उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। V, U और Y के बीच है। W, Y के ठीक दाएँ और X के ठीक बाएँ बैठा है। पंक्ति के ठीक बीच में कौन बैठा है?",
+    "options_en": [
+      "V",
+      "Y",
+      "W",
+      "U"
+    ],
+    "options_hi": [
+      "V",
+      "Y",
+      "W",
+      "U"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Joining U-V-Y with Y-W-X produces U - V - Y - W - X. Middle seat = Y.",
+    "explanation_hi": "पूर्ण क्रम U - V - Y - W - X बनता है। अतः ठीक मध्य में Y बैठा है।",
+    "shortcut_en": "Join blocks U-V-Y and Y-W-X -> U-V-Y-W-X -> middle is Y.",
+    "shortcut_hi": "क्रम U-V-Y-W-X -> बीच में Y।",
+    "formula_text": "Overlapping Block Merge",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Seating Arrangement & Puzzles",
+    "topic_name": "Parallel Two-Row Facing Puzzle",
+    "difficulty": "hard",
+    "question_en": "Four boys (B1, B2, B3, B4 facing South in Row 1) sit directly opposite four girls (G1, G2, G3, G4 facing North in Row 2). G1 sits at the extreme left end of Row 2 and faces B2. G3 sits at the extreme right end of Row 2. G4 sits to the immediate left of G2 and faces B3. B1 does not sit at an extreme end. Who sits opposite G2?",
+    "question_hi": "चार लड़के (B1, B2, B3, B4 पंक्ति 1 में दक्षिण की ओर मुख करके) चार लड़कियों (G1, G2, G3, G4 पंक्ति 2 में उत्तर की ओर मुख करके) के ठीक सामने बैठे हैं। G1 पंक्ति 2 के बाएँ अंतिम छोर पर है और B2 के सामने है। G3 पंक्ति 2 के दाएँ अंतिम छोर पर है। G4, G2 के ठीक बाएँ है और B3 के सामने है। B1 किसी अंतिम छोर पर नहीं है। G2 के सामने कौन बैठा है?",
+    "options_en": [
+      "B2",
+      "B3",
+      "B1",
+      "B4"
+    ],
+    "options_hi": [
+      "B2",
+      "B3",
+      "B1",
+      "B4"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Row 2 (left to right): G1, G4, G2, G3. Matching columns in Row 1: B2 faces G1, B3 faces G4, B1 (cannot sit at end col 4) must face G2, and B4 faces G3.",
+    "explanation_hi": "पंक्ति 2 क्रम: G1, G4, G2, G3। पंक्ति 1 में G1 के सामने B2, G4 के सामने B3, तथा अंतिम छोर पर न होने से G2 के सामने B1 बैठता है।",
+    "shortcut_en": "Row 2 = G1-G4-G2-G3 -> G2 is interior Col 3 -> B1 takes Col 3.",
+    "shortcut_hi": "G2 के सामने मध्य स्थान पर B1 बैठा है।",
+    "formula_text": "Dual-Row Opposite Projection",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Seating Arrangement & Puzzles",
+    "topic_name": "Six-Person Circle With Opposite Clues",
+    "difficulty": "hard",
+    "question_en": "Six executives P, Q, R, S, T, and U sit around a circular table facing the centre. R is second to the right of P. Q sits immediately between P and R. T sits directly opposite Q, and U sits second to the right of Q. Who sits to the immediate left of P?",
+    "question_hi": "छह अधिकारी P, Q, R, S, T और U केंद्र की ओर मुख करके एक गोल मेज के चारों ओर बैठे हैं। R, P के दाएँ से दूसरे स्थान पर है। Q, P और R के ठीक बीच में बैठा है। T, Q के ठीक विपरीत बैठा है तथा U, Q के दाएँ से दूसरे स्थान पर है। P के ठीक बाएँ कौन बैठा है?",
+    "options_en": [
+      "Q",
+      "T",
+      "U",
+      "S"
+    ],
+    "options_hi": [
+      "Q",
+      "T",
+      "U",
+      "S"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Anticlockwise positions 0..5: P(0), Q(1), R(2), U(3), T(4), S(5). Thus S sits to the immediate left of P.",
+    "explanation_hi": "केंद्र की ओर मुख में वामावर्त क्रम: P, Q, R, U, T, S। अतः P के ठीक बाएँ S बैठा है।",
+    "shortcut_en": "ACW circle: P - Q - R - U - T - S -> left of P is S.",
+    "shortcut_hi": "वामावर्त क्रम P-Q-R-U-T-S -> P के बाएँ S।",
+    "formula_text": "Circular Multi-Constraint Elimination",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Calendar & Clock",
+    "topic_name": "Clock Mirror Image",
+    "difficulty": "easy",
+    "question_en": "If a clock shows 4:25, what time will appear in a vertical plane mirror placed beside it?",
+    "question_hi": "यदि किसी घड़ी में 4:25 का समय दिख रहा है, तो दर्पण प्रतिबिंब (Mirror Image) में क्या समय दिखाई देगा?",
+    "options_en": [
+      "7:25",
+      "7:35",
+      "8:35",
+      "6:35"
+    ],
+    "options_hi": [
+      "7:25",
+      "7:35",
+      "8:35",
+      "6:35"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Subtract the given time from 11:60 -> 11:60 - 4:25 = 7:35.",
+    "explanation_hi": "दर्पण प्रतिबिंब के लिए 11:60 से घटाते हैं: 11:60 - 4:25 = 7:35।",
+    "shortcut_en": "11:60 - 4:25 = 7:35.",
+    "shortcut_hi": "11:60 - 4:25 = 7:35।",
+    "formula_text": "Mirror Time = 11:60 - Actual Time",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Calendar & Clock",
+    "topic_name": "Clock Hand Angle",
+    "difficulty": "easy",
+    "question_en": "What is the smaller angle between the hour hand and the minute hand of a clock at 5:20?",
+    "question_hi": "5:20 बजे घड़ी की घंटे तथा मिनट की सुई के बीच छोटा कोण कितना होगा?",
+    "options_en": [
+      "40°",
+      "30°",
+      "45°",
+      "50°"
+    ],
+    "options_hi": [
+      "40°",
+      "30°",
+      "45°",
+      "50°"
+    ],
+    "correct_option": 0,
+    "explanation_en": "θ = |30H - 5.5M| = |30(5) - 5.5(20)| = |150 - 110| = 40°.",
+    "explanation_hi": "कोण θ = |30H - 5.5M| = |150 - 110| = 40°।",
+    "shortcut_en": "|30×5 - 11×10| = 150 - 110 = 40°.",
+    "shortcut_hi": "|150 - 110| = 40°।",
+    "formula_text": "θ = |30H - (11/2)M|",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Calendar & Clock",
+    "topic_name": "Leap Year Identification",
+    "difficulty": "easy",
+    "question_en": "Which of the following years is NOT a leap year?",
+    "question_hi": "निम्नलिखित में से कौन-सा वर्ष लीप वर्ष (अधिवर्ष) नहीं है?",
+    "options_en": [
+      "1600",
+      "2000",
+      "2024",
+      "1900"
+    ],
+    "options_hi": [
+      "1600",
+      "2000",
+      "2024",
+      "1900"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Century years are leap years only when divisible by 400. 1900 is divisible by 100 but NOT by 400, so 1900 is an ordinary year.",
+    "explanation_hi": "शताब्दी वर्ष लीप तभी होता है जब वह 400 से विभाज्य हो। 1900, 400 से विभाज्य नहीं है, अतः यह सामान्य वर्ष है।",
+    "shortcut_en": "Century years need ÷ 400: 1900 / 400 leaves remainder.",
+    "shortcut_hi": "1900, 400 से विभाज्य नहीं है।",
+    "formula_text": "Leap Year <=> (y%4==0 & y%100!=0) OR (y%400==0)",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Calendar & Clock",
+    "topic_name": "Forward Day Shift Calculation",
+    "difficulty": "moderate",
+    "question_en": "If January 15, 2023 was a Sunday, what day of the week was January 15, 2024?",
+    "question_hi": "यदि 15 जनवरी 2023 को रविवार था, तो 15 जनवरी 2024 को सप्ताह का कौन-सा दिन था?",
     "options_en": [
       "Tuesday",
       "Sunday",
-      "Wednesday",
-      "Monday"
+      "Monday",
+      "Wednesday"
     ],
     "options_hi": [
       "मंगलवार",
       "रविवार",
-      "बुधवार",
-      "सोमवार"
-    ],
-    "correct_option": 3,
-    "explanation_en": "2023 is an ordinary year (365 days = 52 weeks + 1 odd day). Hence Jan 1, 2024 advances by +1 day: Sunday + 1 = Monday.",
-    "explanation_hi": "2023 एक साधारण वर्ष है जिसमें 1 विषम दिन (Odd Day) होता है। अतः 1 जनवरी 2024 को रविवार + 1 = सोमवार था।",
-    "shortcut_en": "Ordinary year adds +1 day -> Monday.",
-    "shortcut_hi": "साधारण वर्ष में +1 दिन -> सोमवार।",
-    "formula_text": "Ordinary Year = +1 odd day; Leap Year (passing Feb 29) = +2 odd days",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Clocks, Calendars & Dice",
-    "topic_name": "Standard Dice Opposite Face",
-    "difficulty": "easy",
-    "question_en": "In a standard die (where opposite faces sum to 7), what number lies opposite to 2?",
-    "question_hi": "एक मानक पासे (Standard Die) में, जहाँ विपरीत फलकों का योग 7 होता है, 2 के विपरीत कौन-सी संख्या होगी?",
-    "options_en": [
-      "4",
-      "5",
-      "6",
-      "3"
-    ],
-    "options_hi": [
-      "4",
-      "5",
-      "6",
-      "3"
-    ],
-    "correct_option": 1,
-    "explanation_en": "In a standard die, opposite faces sum to 7. Thus opposite to 2 is 7 - 2 = 5.",
-    "explanation_hi": "मानक पासे में विपरीत फलकों का योग 7 होता है। अतः 2 के विपरीत 7 - 2 = 5 होगा।",
-    "shortcut_en": "7 - 2 = 5.",
-    "shortcut_hi": "7 - 2 = 5।",
-    "formula_text": "Standard Die: Opposite(x) = 7 - x",
-    "est_time_sec": 20,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Clocks, Calendars & Dice",
-    "topic_name": "Clock Reflex Angle",
-    "difficulty": "moderate",
-    "question_en": "Find the reflex angle between the hands of a clock at 10:25.",
-    "question_hi": "10:25 बजे घड़ी की सुइयों के बीच वृहत् कोण (Reflex Angle) ज्ञात कीजिए।",
-    "options_en": [
-      "162.5°",
-      "192.5°",
-      "197.5°",
-      "202.5°"
-    ],
-    "options_hi": [
-      "162.5°",
-      "192.5°",
-      "197.5°",
-      "202.5°"
-    ],
-    "correct_option": 2,
-    "explanation_en": "Smaller angle = |30(10) - 5.5(25)| = |300 - 137.5| = 162.5°. Reflex angle (>180°) = 360° - 162.5° = 197.5°.",
-    "explanation_hi": "छोटा कोण = |300 - 137.5| = 162.5°। वृहत् कोण = 360° - 162.5° = 197.5°।",
-    "shortcut_en": "360 - |300 - 137.5| = 360 - 162.5 = 197.5°.",
-    "shortcut_hi": "360° - 162.5° = 197.5°।",
-    "formula_text": "Reflex Angle = 360° - |30H - 5.5M|",
-    "est_time_sec": 45,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Clocks, Calendars & Dice",
-    "topic_name": "One-Common-Face Dice Rule",
-    "difficulty": "moderate",
-    "question_en": "Two positions of a cube are shown: View 1 shows faces (1, 3, 5) and View 2 shows faces (3, 4, 6). If 3 is rotated identically from front-right logic (1->4 clockwise around 3, 5->6? Make deterministic: in both views 3 is on top; View 1 front=1, right=5; View 2 front=4, right=6), which number is opposite to 5?",
-    "question_hi": "एक पासे की दो स्थितियाँ दी गई हैं: पहली स्थिति में शीर्ष=3, सामने=1, दाएँ=5 हैं; दूसरी स्थिति में शीर्ष=3, सामने=4, दाएँ=6 हैं। संख्या 5 के विपरीत कौन-सी संख्या होगी?",
-    "options_en": [
-      "6",
-      "4",
-      "1",
-      "2"
-    ],
-    "options_hi": [
-      "6",
-      "4",
-      "1",
-      "2"
-    ],
-    "correct_option": 0,
-    "explanation_en": "When the common face (3) occupies the exact same position (top) in both views, corresponding faces are directly opposite: front (1 ↔ 4) and right (5 ↔ 6). Thus opposite 5 is 6.",
-    "explanation_hi": "जब उभयनिष्ठ फलक (3) दोनों स्थितियों में समान स्थान (शीर्ष) पर हो, तो संगत फलक विपरीत होते हैं: 1↔4 और 5↔6। अतः 5 के विपरीत 6 है।",
-    "shortcut_en": "Same face 3 at top => right faces (5 and 6) are opposite.",
-    "shortcut_hi": "समान स्थान पर 3 -> दायाँ (5) विपरीत दायाँ (6)।",
-    "formula_text": "Common face same spot => corresponding sides are opposite",
-    "est_time_sec": 40,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Clocks, Calendars & Dice",
-    "topic_name": "Leap Year Odd Days",
-    "difficulty": "moderate",
-    "question_en": "If February 15, 2024 was a Thursday, what day of the week was March 15, 2024?",
-    "question_hi": "यदि 15 फरवरी 2024 को गुरुवार था, तो 15 मार्च 2024 को कौन-सा दिन था?",
-    "options_en": [
-      "Thursday",
-      "Saturday",
-      "Friday",
-      "Wednesday"
-    ],
-    "options_hi": [
-      "गुरुवार",
-      "शनिवार",
-      "शुक्रवार",
+      "सोमवार",
       "बुधवार"
     ],
     "correct_option": 2,
-    "explanation_en": "2024 is a leap year, so February has 29 days (29 mod 7 = 1 odd day). Hence March 15 is Thursday + 1 = Friday.",
-    "explanation_hi": "2024 एक लीप वर्ष है, इसलिए फरवरी में 29 दिन (1 विषम दिन) होंगे। अतः 15 मार्च = गुरुवार + 1 = शुक्रवार।",
-    "shortcut_en": "2024 leap Feb (29 days = 1 odd day) -> Thu + 1 = Friday.",
-    "shortcut_hi": "लीप फरवरी (1 विषम दिन) -> गुरुवार + 1 = शुक्रवार।",
-    "formula_text": "Odd days = Days between dates mod 7",
-    "est_time_sec": 35,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Clocks, Calendars & Dice",
-    "topic_name": "Clock Mirror Image Time",
-    "difficulty": "moderate",
-    "question_en": "A clock shows 4:40 when viewed directly. What time will appear in its mirror reflection?",
-    "question_hi": "एक घड़ी सीधे देखने पर 4:40 का समय दिखाती है। दर्पण प्रतिबिंब में क्या समय दिखाई देगा?",
-    "options_en": [
-      "8:20",
-      "7:40",
-      "7:20",
-      "6:20"
-    ],
-    "options_hi": [
-      "8:20",
-      "7:40",
-      "7:20",
-      "6:20"
-    ],
-    "correct_option": 2,
-    "explanation_en": "Mirror time = 11:60 - Actual time = 11:60 - 4:40 = 7:20.",
-    "explanation_hi": "दर्पण समय = 11:60 - वास्तविक समय = 11:60 - 4:40 = 7:20।",
-    "shortcut_en": "Subtract from 11:60 -> 7:20.",
-    "shortcut_hi": "11:60 में से घटाएँ -> 7:20।",
-    "formula_text": "Mirror Time = 11:60 - Given Time",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Clocks, Calendars & Dice",
-    "topic_name": "Repeated Calendar Year",
-    "difficulty": "moderate",
-    "question_en": "Which year after 2023 will have the exact same calendar as the year 2023?",
-    "question_hi": "वर्ष 2023 के बाद किस वर्ष का कैलेंडर ठीक वर्ष 2023 जैसा ही होगा?",
-    "options_en": [
-      "2034",
-      "2029",
-      "2035",
-      "2030"
-    ],
-    "options_hi": [
-      "2034",
-      "2029",
-      "2035",
-      "2030"
-    ],
-    "correct_option": 0,
-    "explanation_en": "2023 is (Leap + 3), which repeats after +11 years: 2023 + 11 = 2034 (total odd days from 2023 to 2033 = 14 ≡ 0 mod 7, and both are ordinary years).",
-    "explanation_hi": "2023 (लीप+3 वर्ष) का कैलेंडर 11 वर्ष बाद दोहराया जाता है = 2023 + 11 = 2034 (कुल 14 विषम दिन ≡ 0)।",
-    "shortcut_en": "Leap+1 -> +6 yrs; Leap+2 or Leap+3 -> +11 yrs => 2023+11 = 2034.",
-    "shortcut_hi": "लीप+3 वर्ष -> +11 जोड़ें = 2034।",
-    "formula_text": "Calendar Repeat: Leap->+28, L+1->+6, L+2/3->+11",
-    "est_time_sec": 45,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Clocks, Calendars & Dice",
-    "topic_name": "Right Angle Clock Coincidence",
-    "difficulty": "hard",
-    "question_en": "How many times in 12 hours do the hands of a clock form a right angle (90°)?",
-    "question_hi": "12 घंटों में कितनी बार घड़ी की दोनों सुइयाँ समकोण (90°) बनाती हैं?",
-    "options_en": [
-      "24",
-      "22",
-      "11",
-      "20"
-    ],
-    "options_hi": [
-      "24",
-      "22",
-      "11",
-      "20"
-    ],
-    "correct_option": 1,
-    "explanation_en": "Normally 2 right angles per hour, but between 2–4 PM and 8–10 PM only 3 right angles happen in each 2-hr block instead of 4. Total = 24 - 2 = 22 times in 12 hours.",
-    "explanation_hi": "सामान्यतः प्रति घंटे 2 बार, लेकिन 2-4 और 8-10 के बीच प्रत्येक 2 घंटे में 4 के बजाय 3 बार समकोण बनता है। अतः 12 घंटे में = 22 बार।",
-    "shortcut_en": "12 hours: 0° = 11, 180° = 11, 90° = 22.",
-    "shortcut_hi": "12 घंटे में 90° = 22 बार।",
-    "formula_text": "Right angles: 22 in 12h, 44 in 24h",
-    "est_time_sec": 45,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Clocks, Calendars & Dice",
-    "topic_name": "Day of Historical Date",
-    "difficulty": "hard",
-    "question_en": "What day of the week was August 15, 1947?",
-    "question_hi": "15 अगस्त 1947 को सप्ताह का कौन-सा दिन था?",
-    "options_en": [
-      "Thursday",
-      "Saturday",
-      "Monday",
-      "Friday"
-    ],
-    "options_hi": [
-      "गुरुवार",
-      "शनिवार",
-      "सोमवार",
-      "शुक्रवार"
-    ],
-    "correct_option": 3,
-    "explanation_en": "Up to 1946: 1600(0) + 300(1) + 46 yrs (11 leap + 35 ord = 57 ≡ 1 mod 7) -> 2 odd days. 1947 Jan..Aug 15 = 3+0+3+2+3+2+3+15 = 31 ≡ 3 odd days. Total = 2 + 3 = 5 -> Friday.",
-    "explanation_hi": "1946 तक विषम दिन = 1 + (46+11) mod 7 = 2। 1947 में 15 अगस्त तक 31 ≡ 3 विषम दिन। कुल = 2 + 3 = 5 -> शुक्रवार।",
-    "shortcut_en": "Total odd days = 5 -> Friday (India’s Independence Day).",
-    "shortcut_hi": "कुल 5 विषम दिन -> शुक्रवार।",
-    "formula_text": "0=Sun, 1=Mon, 2=Tue, 3=Wed, 4=Thu, 5=Fri, 6=Sat",
-    "est_time_sec": 65,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Mathematical Operations & Missing Number",
-    "topic_name": "Symbol Substitution BODMAS",
-    "difficulty": "easy",
-    "question_en": "If \"+\" means \"×\", \"×\" means \"÷\", \"÷\" means \"-\", and \"-\" means \"+\", evaluate: 18 × 3 + 4 - 6 ÷ 2.",
-    "question_hi": "यदि \"+\" का अर्थ \"×\", \"×\" का अर्थ \"÷\", \"÷\" का अर्थ \"-\", और \"-\" का अर्थ \"+\" है, तो मान ज्ञात कीजिए: 18 × 3 + 4 - 6 ÷ 2।",
-    "options_en": [
-      "24",
-      "30",
-      "28",
-      "26"
-    ],
-    "options_hi": [
-      "24",
-      "30",
-      "28",
-      "26"
-    ],
-    "correct_option": 2,
-    "explanation_en": "Replace symbols: 18 ÷ 3 × 4 + 6 - 2 = 6 × 4 + 6 - 2 = 24 + 6 - 2 = 28.",
-    "explanation_hi": "चिह्न बदलने पर: 18 ÷ 3 × 4 + 6 - 2 = 24 + 6 - 2 = 28।",
-    "shortcut_en": "(18/3)×4 + 6 - 2 = 28.",
-    "shortcut_hi": "6 × 4 + 6 - 2 = 28।",
-    "formula_text": "Substitute first, then strict BODMAS",
-    "est_time_sec": 35,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Mathematical Operations & Missing Number",
-    "topic_name": "Missing Number Multiplication Grid",
-    "difficulty": "easy",
-    "question_en": "Find the missing number: Row 1: (4, 6, 24), Row 2: (7, 5, 35), Row 3: (9, ?, 72).",
-    "question_hi": "लुप्त संख्या ज्ञात कीजिए: पंक्ति 1: (4, 6, 24), पंक्ति 2: (7, 5, 35), पंक्ति 3: (9, ?, 72)।",
-    "options_en": [
-      "6",
-      "8",
-      "9",
-      "7"
-    ],
-    "options_hi": [
-      "6",
-      "8",
-      "9",
-      "7"
-    ],
-    "correct_option": 1,
-    "explanation_en": "First × Second = Third: 4×6=24, 7×5=35, so 9 × ? = 72 -> ? = 8.",
-    "explanation_hi": "प्रथम × द्वितीय = तृतीय: 4×6=24, 7×5=35 -> 9 × ? = 72 -> ? = 8।",
-    "shortcut_en": "72 / 9 = 8.",
-    "shortcut_hi": "72 / 9 = 8।",
-    "formula_text": "Col 1 × Col 2 = Col 3",
-    "est_time_sec": 20,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Mathematical Operations & Missing Number",
-    "topic_name": "Sign Interchange Validation",
-    "difficulty": "easy",
-    "question_en": "Which two signs should be interchanged to make the equation true: 16 - 4 × 3 + 2 = 18?",
-    "question_hi": "समीकरण को सत्य बनाने के लिए किन दो चिह्नों को आपस में बदलना चाहिए: 16 - 4 × 3 + 2 = 18?",
-    "options_en": [
-      "- and +",
-      "- and ×",
-      "None of these",
-      "+ and ×"
-    ],
-    "options_hi": [
-      "- और +",
-      "- और ×",
-      "इनमें से कोई नहीं",
-      "+ और ×"
-    ],
-    "correct_option": 3,
-    "explanation_en": "Swapping + and × gives 16 - 4 + 3 × 2 = 16 - 4 + 6 = 18.",
-    "explanation_hi": "+ और × को बदलने पर: 16 - 4 + 3 × 2 = 16 - 4 + 6 = 18।",
-    "shortcut_en": "Test + ↔ ×: 16 - 4 + 6 = 18.",
-    "shortcut_hi": "+ ↔ × रखने पर 16 - 4 + 6 = 18।",
-    "formula_text": "Verify division compatibility first, then BODMAS",
-    "est_time_sec": 40,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Mathematical Operations & Missing Number",
-    "topic_name": "Sum of Squares Grid Pattern",
-    "difficulty": "moderate",
-    "question_en": "Find the missing number: Row 1: (3, 4, 25), Row 2: (5, 12, 169), Row 3: (6, 8, ?).",
-    "question_hi": "लुप्त संख्या ज्ञात कीजिए: पंक्ति 1: (3, 4, 25), पंक्ति 2: (5, 12, 169), पंक्ति 3: (6, 8, ?)।",
-    "options_en": [
-      "100",
-      "10",
-      "48",
-      "120"
-    ],
-    "options_hi": [
-      "100",
-      "10",
-      "48",
-      "120"
-    ],
-    "correct_option": 0,
-    "explanation_en": "Rule: a² + b² = c. 3²+4²=25, 5²+12²=169, so 6² + 8² = 36 + 64 = 100.",
-    "explanation_hi": "नियम: a² + b² = c। अतः 6² + 8² = 36 + 64 = 100।",
-    "shortcut_en": "36 + 64 = 100.",
-    "shortcut_hi": "36 + 64 = 100।",
-    "formula_text": "Col 1² + Col 2² = Col 3",
-    "est_time_sec": 35,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Mathematical Operations & Missing Number",
-    "topic_name": "Digit-Coded Equation",
-    "difficulty": "moderate",
-    "question_en": "If \"P\" means \"÷\", \"Q\" means \"×\", \"R\" means \"+\", and \"S\" means \"-\", find the value of: 48 P 6 Q 5 R 12 S 8.",
-    "question_hi": "यदि \"P\" का अर्थ \"÷\", \"Q\" का अर्थ \"×\", \"R\" का अर्थ \"+\", और \"S\" का अर्थ \"-\" है, तो मान ज्ञात कीजिए: 48 P 6 Q 5 R 12 S 8।",
-    "options_en": [
-      "40",
-      "44",
-      "48",
-      "36"
-    ],
-    "options_hi": [
-      "40",
-      "44",
-      "48",
-      "36"
-    ],
-    "correct_option": 1,
-    "explanation_en": "48 ÷ 6 × 5 + 12 - 8 = 8 × 5 + 12 - 8 = 40 + 4 = 44.",
-    "explanation_hi": "48 ÷ 6 × 5 + 12 - 8 = 40 + 12 - 8 = 44।",
-    "shortcut_en": "8 × 5 + 4 = 44.",
-    "shortcut_hi": "40 + 4 = 44।",
-    "formula_text": "Decode letters -> BODMAS",
-    "est_time_sec": 35,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Mathematical Operations & Missing Number",
-    "topic_name": "Non-Standard Operator Deduction",
-    "difficulty": "moderate",
-    "question_en": "If 4 * 5 = 41, 6 * 3 = 45, and 2 * 7 = 53, find the value of 5 * 8.",
-    "question_hi": "यदि 4 * 5 = 41, 6 * 3 = 45, और 2 * 7 = 53 है, तो 5 * 8 का मान ज्ञात कीजिए।",
-    "options_en": [
-      "40",
-      "80",
-      "69",
-      "89"
-    ],
-    "options_hi": [
-      "40",
-      "80",
-      "69",
-      "89"
-    ],
-    "correct_option": 3,
-    "explanation_en": "Rule: a * b = a² + b². Check: 4²+5²=41, 6²+3²=45, 2²+7²=53. Hence 5 * 8 = 5² + 8² = 25 + 64 = 89.",
-    "explanation_hi": "नियम: a * b = a² + b²। अतः 5² + 8² = 25 + 64 = 89।",
-    "shortcut_en": "25 + 64 = 89.",
-    "shortcut_hi": "25 + 64 = 89।",
-    "formula_text": "a * b = a² + b²",
-    "est_time_sec": 40,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Mathematical Operations & Missing Number",
-    "topic_name": "Star / Circle Quadrant Number",
-    "difficulty": "moderate",
-    "question_en": "Find the missing value in the 3rd triplet: (4, 8, 6), (9, 15, 12), (11, 23, ?).",
-    "question_hi": "तीसरे समूह में लुप्त संख्या ज्ञात कीजिए: (4, 8, 6), (9, 15, 12), (11, 23, ?)।",
-    "options_en": [
-      "17",
-      "16",
-      "18",
-      "19"
-    ],
-    "options_hi": [
-      "17",
-      "16",
-      "18",
-      "19"
-    ],
-    "correct_option": 0,
-    "explanation_en": "Third number is the average of the first two: (4+8)/2 = 6, (9+15)/2 = 12, (11+23)/2 = 34/2 = 17.",
-    "explanation_hi": "तीसरी संख्या पहली दो का औसत है: (11 + 23)/2 = 17।",
-    "shortcut_en": "(11 + 23)/2 = 17.",
-    "shortcut_hi": "(11 + 23)/2 = 17।",
-    "formula_text": "Third = (First + Second) / 2",
-    "est_time_sec": 35,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Mathematical Operations & Missing Number",
-    "topic_name": "Number & Sign Dual Interchange",
-    "difficulty": "moderate",
-    "question_en": "Which two numbers should be interchanged to balance the equation: 6 × 4 + 12 ÷ 3 - 5 = 16?",
-    "question_hi": "समीकरण को संतुलित करने के लिए किन दो संख्याओं को आपस में बदलना होगा: 6 × 4 + 12 ÷ 3 - 5 = 16?",
-    "options_en": [
-      "6 and 4",
-      "3 and 4",
-      "5 and 3",
-      "6 and 12"
-    ],
-    "options_hi": [
-      "6 और 4",
-      "3 और 4",
-      "5 और 3",
-      "6 और 12"
-    ],
-    "correct_option": 1,
-    "explanation_en": "With 6 × 4 + 12 ÷ 3 - 5 = 23, swapping 3 and 4 gives 6 × 3 + 12 ÷ 4 - 5 = 18 + 3 - 5 = 16.",
-    "explanation_hi": "3 और 4 को आपस में बदलने पर: 6 × 3 + 12 ÷ 4 - 5 = 18 + 3 - 5 = 16।",
-    "shortcut_en": "6 × 3 + 12 / 4 - 5 = 18 + 3 - 5 = 16.",
-    "shortcut_hi": "18 + 3 - 5 = 16।",
-    "formula_text": "Keep divisor intact check -> BODMAS",
-    "est_time_sec": 55,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Mathematical Operations & Missing Number",
-    "topic_name": "Cube-Minus-Square Matrix",
-    "difficulty": "hard",
-    "question_en": "Find the missing number in the pattern: Row 1: (2, 3, 5), Row 2: (3, 4, 15), Row 3: (4, 5, ?).",
-    "question_hi": "पैटर्न में लुप्त संख्या ज्ञात कीजिए: पंक्ति 1: (2, 3, 5), पंक्ति 2: (3, 4, 15), पंक्ति 3: (4, 5, ?)।",
-    "options_en": [
-      "25",
-      "31",
-      "29",
-      "27"
-    ],
-    "options_hi": [
-      "25",
-      "31",
-      "29",
-      "27"
-    ],
-    "correct_option": 2,
-    "explanation_en": "Rule: (a × b) + (a + b) = c. (2×3)+(2+3)=11, (3×4)+(3+4)=19, so (4×5)+(4+5) = 20 + 9 = 29.",
-    "explanation_hi": "नियम: (a × b) + (a + b) = c। (2×3)+5=11, (3×4)+7=19 -> (4×5)+9 = 29।",
-    "shortcut_en": "4×5 + 4 + 5 = 29.",
-    "shortcut_hi": "20 + 9 = 29।",
-    "formula_text": "Col 3 = (Col 1 × Col 2) + Col 1 + Col 2",
-    "est_time_sec": 60,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Mathematical Operations & Missing Number",
-    "topic_name": "Insert Mathematical Signs Puzzle",
-    "difficulty": "hard",
-    "question_en": "Find the correct sequence of mathematical signs to replace * signs in order: 24 * 6 * 3 * 5 * 17.",
-    "question_hi": "दिए गए समीकरण में * चिह्नों के स्थान पर सही गणितीय चिह्नों का क्रम चुनिए: 24 * 6 * 3 * 5 * 17।",
-    "options_en": [
-      "÷, +, ×, =",
-      "×, ÷, -, =",
-      "+, ×, ÷, =",
-      "÷, ×, +, ="
-    ],
-    "options_hi": [
-      "÷, +, ×, =",
-      "×, ÷, -, =",
-      "+, ×, ÷, =",
-      "÷, ×, +, ="
-    ],
-    "correct_option": 3,
-    "explanation_en": "Substitute ÷, ×, +, = into the equation: 24 ÷ 6 × 3 + 5 = 4 × 3 + 5 = 12 + 5 = 17.",
-    "explanation_hi": "÷, ×, +, = रखने पर: 24 ÷ 6 × 3 + 5 = 4 × 3 + 5 = 17।",
-    "shortcut_en": "24 ÷ 6 = 4 (exact integer division first) -> 4×3 + 5 = 17.",
-    "shortcut_hi": "24 ÷ 6 = 4 -> 4×3 + 5 = 17।",
-    "formula_text": "Check exact divisibility pairs first",
-    "est_time_sec": 55,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Statements, Assumptions & Conclusions",
-    "topic_name": "Implicit Assumption Public Notice",
-    "difficulty": "easy",
-    "question_en": "Statement: \"Please switch off your mobile phones inside the examination hall.\" — Exam Supervisor. Assumptions: I. Some candidates carry mobile phones to the hall. II. Mobile phones can cause disturbance or malpractice during the exam.",
-    "question_hi": "कथन: \"कृपया परीक्षा कक्ष के भीतर अपने मोबाइल फोन बंद कर दें।\" — परीक्षा निरीक्षक। पूर्वधारणाएँ: I. कुछ अभ्यर्थी कक्ष में मोबाइल फोन लेकर आते हैं। II. मोबाइल फोन परीक्षा के दौरान व्यवधान या अनुचित साधन का कारण बन सकते हैं।",
-    "options_en": [
-      "Only Assumption I is implicit",
-      "Both I and II are implicit",
-      "Only Assumption II is implicit",
-      "Neither I nor II is implicit"
-    ],
-    "options_hi": [
-      "केवल पूर्वधारणा I निहित है",
-      "I और II दोनों निहित हैं",
-      "केवल पूर्वधारणा II निहित है",
-      "न तो I और न ही II निहित है"
-    ],
-    "correct_option": 1,
-    "explanation_en": "The notice only makes sense if candidates might carry phones (I) and keeping them on poses distraction/malpractice risk (II). Both are implicit.",
-    "explanation_hi": "सूचना तभी सार्थक है जब अभ्यर्थी फोन लाते हों (I) और उनसे व्यवधान का जोखिम हो (II)। दोनों अंतर्निहित हैं।",
-    "shortcut_en": "Both address the direct purpose of the notice.",
-    "shortcut_hi": "दोनों सूचना के मूल कारण से सीधे जुड़े हैं।",
-    "formula_text": "Assumption = Unstated premise making the statement meaningful",
-    "est_time_sec": 40,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Statements, Assumptions & Conclusions",
-    "topic_name": "Cause & Effect Pair",
-    "difficulty": "easy",
-    "question_en": "Statements: I. Heavy unseasonal rainfall lashed the district for 48 hours. II. Standing wheat crops in low-lying fields suffered widespread damage.",
-    "question_hi": "कथन: I. जिले में 48 घंटों तक भारी बेमौसम बारिश हुई। II. निचले खेतों में खड़ी गेहूँ की फसलों को व्यापक नुकसान पहुँचा।",
-    "options_en": [
-      "Statement I is the cause and Statement II is its effect",
-      "Statement II is the cause and Statement I is its effect",
-      "Both I and II are independent causes",
-      "Both I and II are effects of independent causes"
-    ],
-    "options_hi": [
-      "कथन I कारण है और कथन II उसका प्रभाव है",
-      "कथन II कारण है और कथन I उसका प्रभाव है",
-      "I और II दोनों स्वतंत्र कारण हैं",
-      "I और II दोनों अलग कारणों के प्रभाव हैं"
-    ],
-    "correct_option": 0,
-    "explanation_en": "Continuous 48-hour heavy rainfall directly caused waterlogging and damage to standing crops.",
-    "explanation_hi": "48 घंटे की भारी बारिश सीधे तौर पर फसलों के नुकसान का कारण बनी।",
-    "shortcut_en": "Heavy rain -> crop damage.",
-    "shortcut_hi": "भारी बारिश -> फसल क्षति।",
-    "formula_text": "Chronological & physical causality test",
+    "explanation_en": "Between Jan 15, 2023 and Jan 15, 2024 there are 365 days (Feb 2024 has not occurred yet!), giving 1 odd day. Sunday + 1 = Monday.",
+    "explanation_hi": "15 जनवरी 2023 से 15 जनवरी 2024 के बीच 29 फरवरी अभी नहीं आई है, अतः 365 दिन = 1 विषम दिन। रविवार + 1 = सोमवार।",
+    "shortcut_en": "No Feb 29 crossed => +1 odd day -> Monday.",
+    "shortcut_hi": "365 दिन = 1 विषम दिन -> सोमवार।",
+    "formula_text": "Ordinary Year Span = +1 Odd Day",
     "est_time_sec": 30,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
@@ -1470,31 +1540,136 @@
     ]
   },
   {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Statements, Assumptions & Conclusions",
-    "topic_name": "Direct Fact Conclusion",
-    "difficulty": "easy",
-    "question_en": "Statement: \"Regular morning brisk walking reduces the risk of heart disease significantly.\" Conclusions: I. Morning brisk walking benefits cardiovascular health. II. People who do not walk always suffer heart attacks.",
-    "question_hi": "कथन: \"नियमित सुबह तेज चलना हृदय रोग के जोखिम को काफी कम करता है।\" निष्कर्ष: I. सुबह तेज चलना हृदय स्वास्थ्य के लिए लाभदायक है। II. जो लोग नहीं चलते उन्हें सदैव दिल का दौरा पड़ता है।",
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Calendar & Clock",
+    "topic_name": "Right Angle Frequency",
+    "difficulty": "moderate",
+    "question_en": "How many times in 12 hours do the hour hand and minute hand of a clock stand at a right angle (90°) to each other?",
+    "question_hi": "12 घंटों में घड़ी की घंटे और मिनट की सुइयाँ कितनी बार एक-दूसरे से समकोण (90°) पर होती हैं?",
     "options_en": [
-      "Only Conclusion II follows",
-      "Both I and II follow",
-      "Neither I nor II follows",
-      "Only Conclusion I follows"
+      "22 times",
+      "11 times",
+      "24 times",
+      "44 times"
     ],
     "options_hi": [
-      "केवल निष्कर्ष II अनुसरण करता है",
-      "I और II दोनों अनुसरण करते हैं",
-      "न तो I और न ही II अनुसरण करता है",
-      "केवल निष्कर्ष I अनुसरण करता है"
+      "22 बार",
+      "11 बार",
+      "24 बार",
+      "44 बार"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Normally hands form 90° twice per hour (24 times), but at 3:00 and 9:00 adjacent hours share the exact right-angle position, losing 2 occurrences in 12 hours -> 22 times.",
+    "explanation_hi": "प्रत्येक घंटे में सामान्यतः 2 बार समकोण बनता है, किंतु 3 बजे और 9 बजे उभयनिष्ठ होने के कारण 12 घंटे में 24 - 2 = 22 बार समकोण बनता है।",
+    "shortcut_en": "12 hrs = 22 right angles (24 hrs = 44).",
+    "shortcut_hi": "12 घंटे = 22 बार।",
+    "formula_text": "90° Frequency: 22 in 12h | 44 in 24h",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Calendar & Clock",
+    "topic_name": "Reference Date Exact Weekday",
+    "difficulty": "moderate",
+    "question_en": "What day of the week was October 2, 2026?",
+    "question_hi": "2 अक्टूबर 2026 को सप्ताह का कौन-सा दिन था?",
+    "options_en": [
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Monday"
+    ],
+    "options_hi": [
+      "गुरुवार",
+      "शुक्रवार",
+      "शनिवार",
+      "सोमवार"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Counting odd days from 2000: 25 full years (2001–2025) = 25 + 6 = 31 ≡ 3 odd days; Jan–Sep 2026 = 0 odd days; Oct 2 adds 2 -> Total 3 + 2 = 5 => Friday.",
+    "explanation_hi": "2000 से विषम दिन: 25 वर्ष = 3 विषम दिन; जन-सित 2026 = 0 विषम दिन; 2 अक्टूबर = 2 => कुल 5 => शुक्रवार।",
+    "shortcut_en": "Odd days = 5 => Friday.",
+    "shortcut_hi": "विषम दिन = 5 => शुक्रवार।",
+    "formula_text": "Odd Days (0=Sun .. 5=Fri, 6=Sat)",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Calendar & Clock",
+    "topic_name": "Clock Water Image",
+    "difficulty": "moderate",
+    "question_en": "If a clock shows 8:20, what time does its horizontal water reflection show?",
+    "question_hi": "यदि किसी घड़ी में 8:20 बजे हैं, तो उसके क्षैतिज जल प्रतिबिंब (Water Image) में क्या समय दिखाई देगा?",
+    "options_en": [
+      "10:40",
+      "10:10",
+      "9:10",
+      "3:40"
+    ],
+    "options_hi": [
+      "10:40",
+      "10:10",
+      "9:10",
+      "3:40"
+    ],
+    "correct_option": 1,
+    "explanation_en": "For water image time (when M <= 30), subtract from 18:30 -> 18:30 - 8:20 = 10:10.",
+    "explanation_hi": "जल प्रतिबिंब के लिए (जब मिनट <= 30) 18:30 से घटाएँ: 18:30 - 8:20 = 10:10।",
+    "shortcut_en": "18:30 - 8:20 = 10:10.",
+    "shortcut_hi": "18:30 - 8:20 = 10:10।",
+    "formula_text": "Water Image = 18:30 (or 17:90) - Actual Time",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Calendar & Clock",
+    "topic_name": "Calendar Repetition Rule",
+    "difficulty": "moderate",
+    "question_en": "The complete calendar for the year 2023 will match identically with which upcoming year?",
+    "question_hi": "वर्ष 2023 का संपूर्ण कैलेंडर आगामी किस वर्ष के बिल्कुल समान होगा?",
+    "options_en": [
+      "2029",
+      "2030",
+      "2035",
+      "2034"
+    ],
+    "options_hi": [
+      "2029",
+      "2030",
+      "2035",
+      "2034"
     ],
     "correct_option": 3,
-    "explanation_en": "Conclusion I directly restates the cardiovascular benefit. Conclusion II uses the extreme word \"always\", which goes beyond the statement.",
-    "explanation_hi": "निष्कर्ष I कथन से सीधे सिद्ध होता है। निष्कर्ष II में \"सदैव\" अतिशयोक्ति है।",
-    "shortcut_en": "Avoid extreme absolutes like \"always\" / \"only\".",
-    "shortcut_hi": "\"सदैव\" जैसे चरम शब्द निष्कर्ष को गलत बनाते हैं।",
-    "formula_text": "Eliminate extreme quantifiers not in statement",
+    "explanation_en": "2023 is Leap + 3, so its calendar repeats after +11 years: 2023 + 11 = 2034.",
+    "explanation_hi": "2023 लीप+3 वर्ष है, अतः इसका कैलेंडर 11 वर्ष बाद अर्थात 2023 + 11 = 2034 में समान होगा।",
+    "shortcut_en": "Leap + 3 repeats after +11 years -> 2034.",
+    "shortcut_hi": "लीप + 3 में +11 जोड़ें -> 2034।",
+    "formula_text": "Leap+1: +6 yrs | Leap+2/3: +11 yrs | Leap: +28 yrs",
     "est_time_sec": 35,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
@@ -1505,66 +1680,31 @@
     ]
   },
   {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Statements, Assumptions & Conclusions",
-    "topic_name": "Course of Action Traffic Problem",
-    "difficulty": "moderate",
-    "question_en": "Statement: Road accidents due to speeding on the city ring road have risen sharply over the past six months. Courses of Action: I. Traffic police should deploy speed cameras and issue strict e-challans. II. All private vehicles should be permanently banned from the ring road.",
-    "question_hi": "कथन: पिछले छह महीनों में शहर के रिंग रोड पर तेज गति के कारण सड़क दुर्घटनाएँ तेजी से बढ़ी हैं। कार्यवाहियाँ: I. यातायात पुलिस को स्पीड कैमरे लगाने चाहिए और सख्त ई-चालान जारी करने चाहिए। II. रिंग रोड पर सभी निजी वाहनों पर स्थायी प्रतिबंध लगा देना चाहिए।",
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Calendar & Clock",
+    "topic_name": "Exact Coincidence Minute Between Hours",
+    "difficulty": "hard",
+    "question_en": "At what time between 7 o’clock and 8 o’clock will the hour hand and the minute hand of a clock coincide (0°)?",
+    "question_hi": "7 बजे और 8 बजे के बीच किस समय घड़ी की घंटे और मिनट की सुइयाँ एक साथ (0° पर) होंगी?",
     "options_en": [
-      "Only Course of Action II follows",
-      "Both I and II follow",
-      "Only Course of Action I follows",
-      "Neither I nor II follows"
+      "7:38 2/11",
+      "7:35 5/11",
+      "7:37 3/11",
+      "7:40 2/11"
     ],
     "options_hi": [
-      "केवल कार्यवाही II अनुसरण करती है",
-      "I और II दोनों अनुसरण करती हैं",
-      "केवल कार्यवाही I अनुसरण करती है",
-      "न तो I और न ही II अनुसरण करती है"
-    ],
-    "correct_option": 2,
-    "explanation_en": "Speed cameras & e-challans (I) directly address speeding practically. Permanently banning all private vehicles (II) is extreme and impractical.",
-    "explanation_hi": "स्पीड कैमरे और चालान व्यावहारिक समाधान हैं (I), जबकि सभी निजी वाहनों पर स्थायी प्रतिबंध अव्यावहारिक है (II)।",
-    "shortcut_en": "Course of action must be proportional and practical.",
-    "shortcut_hi": "कार्यवाही व्यावहारिक और आनुपातिक होनी चाहिए।",
-    "formula_text": "Practical + Proportional Enforcement Test",
-    "est_time_sec": 45,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Statements, Assumptions & Conclusions",
-    "topic_name": "Marketing & Price Discount Assumption",
-    "difficulty": "moderate",
-    "question_en": "Statement: \"Buy our annual mock test pass this weekend and get 40% off!\" — EdTech Advertisement. Assumptions: I. Lower prices may attract more students to purchase the pass. II. Students have no interest in mock tests unless offered at a discount.",
-    "question_hi": "कथन: \"इस सप्ताहांत हमारा वार्षिक मॉक टेस्ट पास खरीदें और 40% की छूट पाएँ!\" — एडटेक विज्ञापन। पूर्वधारणाएँ: I. कम कीमत अधिक छात्रों को पास खरीदने के लिए आकर्षित कर सकती है। II. बिना छूट के छात्रों को मॉक टेस्ट में कोई रुचि नहीं होती।",
-    "options_en": [
-      "Only Assumption I is implicit",
-      "Only Assumption II is implicit",
-      "Both I and II are implicit",
-      "Neither I nor II is implicit"
-    ],
-    "options_hi": [
-      "केवल पूर्वधारणा I निहित है",
-      "केवल पूर्वधारणा II निहित है",
-      "I और II दोनों निहित हैं",
-      "न तो I और न ही II निहित है"
+      "7:38 2/11",
+      "7:35 5/11",
+      "7:37 3/11",
+      "7:40 2/11"
     ],
     "correct_option": 0,
-    "explanation_en": "Discount ads assume price cuts motivate buyers (I). Claiming students have zero interest without discounts (II) is an unwarranted extreme generalization.",
-    "explanation_hi": "छूट का विज्ञापन मानता है कि कम दाम खरीदारों को आकर्षित करेगा (I), पर II में \"कोई रुचि नहीं\" एक गलत अतिशयोक्ति है।",
-    "shortcut_en": "Advertisements always assume positive buyer response (I).",
-    "shortcut_hi": "विज्ञापन खरीदारों की सकारात्मक प्रतिक्रिया मानते हैं।",
-    "formula_text": "Ad Statements => Positive response is implicit",
+    "explanation_en": "M = (60/11) × H = (60 × 7) / 11 = 420/11 = 38 2/11 minutes past 7.",
+    "explanation_hi": "संपाती होने के लिए मिनट = (60/11) × H = 420 / 11 = 38 सही 2/11 मिनट। अतः समय 7:38 2/11 होगा।",
+    "shortcut_en": "(60/11) × 7 = 420/11 = 38 2/11.",
+    "shortcut_hi": "(60/11) × 7 = 38 2/11।",
+    "formula_text": "Overlap Minute = (60 / 11) × H",
     "est_time_sec": 45,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
@@ -1575,172 +1715,32 @@
     ]
   },
   {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Statements, Assumptions & Conclusions",
-    "topic_name": "Conditional Logic Deduction",
-    "difficulty": "moderate",
-    "question_en": "Statement: \"Only candidates who secure at least 60% marks in the written test are called for the interview.\" If Priya was called for the interview, which conclusion is definitely true?",
-    "question_hi": "कथन: \"केवल उन्हीं अभ्यर्थियों को साक्षात्कार के लिए बुलाया जाता है जो लिखित परीक्षा में कम से कम 60% अंक प्राप्त करते हैं।\" यदि प्रिया को साक्षात्कार के लिए बुलाया गया, तो कौन-सा निष्कर्ष निश्चित रूप से सत्य है?",
-    "options_en": [
-      "Priya topped the written exam",
-      "Priya scored at least 60% marks in the written test",
-      "All candidates scored 60% marks",
-      "Priya has already passed the interview"
-    ],
-    "options_hi": [
-      "प्रिया ने परीक्षा में शीर्ष स्थान पाया",
-      "प्रिया ने लिखित परीक्षा में कम से कम 60% अंक प्राप्त किए",
-      "सभी अभ्यर्थियों ने 60% अंक पाए",
-      "प्रिया साक्षात्कार उत्तीर्ण कर चुकी है"
-    ],
-    "correct_option": 1,
-    "explanation_en": "\"Only A -> B\" means B implies A. Since Priya was called for the interview (B), she necessarily scored ≥ 60% (A).",
-    "explanation_hi": "साक्षात्कार में बुलाए जाने की अनिवार्य शर्त ≥60% अंक है, अतः प्रिया ने कम से कम 60% अंक अवश्य प्राप्त किए हैं।",
-    "shortcut_en": "Necessary condition must hold true.",
-    "shortcut_hi": "अनिवार्य शर्त अवश्य सत्य होगी।",
-    "formula_text": "Only P -> Q means Q => P",
-    "est_time_sec": 40,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Statements, Assumptions & Conclusions",
-    "topic_name": "Strong vs Weak Argument",
-    "difficulty": "moderate",
-    "question_en": "Question: Should single-use plastic bags be banned across urban markets? Arguments: I. Yes, they choke drains and pollute soil and water for decades. II. No, shopkeepers prefer plastic because paper looks plain.",
-    "question_hi": "प्रश्न: क्या शहरी बाजारों में सिंगल-यूज प्लास्टिक बैग पर प्रतिबंध लगाया जाना चाहिए? तर्क: I. हाँ, ये नालियों को जाम करते हैं और दशकों तक मिट्टी व जल को प्रदूषित करते हैं। II. नहीं, दुकानदार प्लास्टिक पसंद करते हैं क्योंकि कागज सादा दिखता है।",
-    "options_en": [
-      "Only Argument II is strong",
-      "Only Argument I is strong",
-      "Both I and II are strong",
-      "Neither I nor II is strong"
-    ],
-    "options_hi": [
-      "केवल तर्क II प्रबल है",
-      "केवल तर्क I प्रबल है",
-      "I और II दोनों प्रबल हैं",
-      "न तो I और न ही II प्रबल है"
-    ],
-    "correct_option": 1,
-    "explanation_en": "Argument I gives substantial environmental and civic drainage evidence. Argument II relies on trivial aesthetics (\"looks plain\"), which is weak.",
-    "explanation_hi": "तर्क I ठोस पर्यावरणीय क्षति बताता है, जबकि तर्क II (कागज सादा दिखता है) एक कमजोर कारण है।",
-    "shortcut_en": "Substantial civic impact = Strong; trivial preference = Weak.",
-    "shortcut_hi": "ठोस पर्यावरणीय तथ्य = प्रबल; तुच्छ पसंद = कमजोर।",
-    "formula_text": "Strong Argument = Factually significant & directly linked",
-    "est_time_sec": 40,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Statements, Assumptions & Conclusions",
-    "topic_name": "Assertion & Reason Evaluation",
-    "difficulty": "moderate",
-    "question_en": "Assertion (A): Solar energy is increasingly preferred for rural street lighting in India. Reason (R): Solar panels convert sunlight directly into electricity with low maintenance once installed.",
-    "question_hi": "अभिकथन (A): भारत में ग्रामीण स्ट्रीट लाइटिंग के लिए सौर ऊर्जा को तेजी से प्राथमिकता दी जा रही है। कारण (R): सौर पैनल सूर्य के प्रकाश को सीधे बिजली में बदलते हैं और स्थापना के बाद इनका रखरखाव कम होता है।",
-    "options_en": [
-      "Both A and R are true, but R is not the correct explanation of A",
-      "A is true, but R is false",
-      "A is false, but R is true",
-      "Both A and R are true, and R is the correct explanation of A"
-    ],
-    "options_hi": [
-      "A और R दोनों सत्य हैं, परंतु R, A की सही व्याख्या नहीं है",
-      "A सत्य है, परंतु R असत्य है",
-      "A असत्य है, परंतु R सत्य है",
-      "A और R दोनों सत्य हैं, और R, A की सही व्याख्या है"
-    ],
-    "correct_option": 3,
-    "explanation_en": "Both statements are factually true, and direct photovoltaic generation with low maintenance explains why remote rural areas prefer solar streetlights.",
-    "explanation_hi": "दोनों कथन सत्य हैं और कम रखरखाव के साथ सीधी बिजली उत्पादन क्षमता ग्रामीण उपयोग की सही व्याख्या करती है।",
-    "shortcut_en": "Check \"A BECAUSE R\" -> makes complete logical sense.",
-    "shortcut_hi": "\"A क्योंकि R\" पूरी तरह तार्किक है।",
-    "formula_text": "A because R causation check",
-    "est_time_sec": 45,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Statements, Assumptions & Conclusions",
-    "topic_name": "Inference Without Overreach",
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Calendar & Clock",
+    "topic_name": "Faulty Clock True Elapsed Time",
     "difficulty": "hard",
-    "question_en": "Statement: \"Even after recruiting 120 new nurses, the district hospital’s emergency ward faces a 20% staff shortfall during night shifts.\" Which inference is best supported?",
-    "question_hi": "कथन: \"120 नई नर्सों की भर्ती के बाद भी जिला अस्पताल के आपातकालीन वार्ड में रात्रि पाली के दौरान 20% स्टाफ की कमी बनी हुई है।\" कौन-सा निष्कर्ष सबसे उपयुक्त है?",
+    "question_en": "A clock gains 10 seconds every 3 minutes. If it is set correctly at 7:00 AM, what time will it show when the true time is 4:00 PM the same day?",
+    "question_hi": "एक घड़ी प्रत्येक 3 मिनट में 10 सेकंड तेज हो जाती है। यदि इसे सुबह 7:00 बजे सही मिलाया जाए, तो उसी दिन दोपहर 4:00 बजे यह घड़ी क्या समय दिखाएगी?",
     "options_en": [
-      "The total staffing gap in the emergency ward before recruitment exceeded 120 nurses (or night scheduling needs further allocation)",
-      "None of the 120 recruited nurses work at night",
-      "The hospital should shut down its emergency ward",
-      "Day shifts have zero patients"
+      "4:20 PM",
+      "4:40 PM",
+      "4:30 PM",
+      "3:30 PM"
     ],
     "options_hi": [
-      "भर्ती से पहले कुल कमी 120 से अधिक थी अथवा रात्रि पाली में स्टाफ आवंटन अभी भी अपर्याप्त है",
-      "भर्ती हुई 120 नर्सों में से कोई भी रात में काम नहीं करती",
-      "अस्पताल को आपातकालीन वार्ड बंद कर देना चाहिए",
-      "दिन की पाली में कोई मरीज नहीं होता"
-    ],
-    "correct_option": 0,
-    "explanation_en": "If a 20% night shortfall persists despite 120 hires, either the total requirement was still larger or night-shift deployment remains insufficient. Other choices fabricate extreme or unsupported claims.",
-    "explanation_hi": "120 भर्तियों के बाद भी रात्रि पाली में 20% कमी दर्शाती है कि आवश्यकता इससे अधिक थी या रात्रि आवंटन अपर्याप्त है।",
-    "shortcut_en": "Reject extreme/fabricated inferences; keep strictly implied gap.",
-    "shortcut_hi": "केवल कथन से सीधे निकलने वाला तार्किक निष्कर्ष चुनें।",
-    "formula_text": "Inference must hold without introducing unstated absolutes",
-    "est_time_sec": 65,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "General Intelligence & Reasoning",
-    "subject_name": "General Intelligence & Reasoning",
-    "chapter_name": "Statements, Assumptions & Conclusions",
-    "topic_name": "Dual Statement Common Cause",
-    "difficulty": "hard",
-    "question_en": "Statements: I. Prices of pulses in local retail markets dropped by 18% this week. II. Vegetable prices across wholesale mandis also fell by 20% over the same week.",
-    "question_hi": "कथन: I. इस सप्ताह स्थानीय खुदरा बाजारों में दालों की कीमतों में 18% की गिरावट आई। II. उसी सप्ताह थोक मंडियों में सब्जियों की कीमतों में भी 20% की गिरावट आई।",
-    "options_en": [
-      "Statement I is the cause and Statement II is its effect",
-      "Statement II is the cause and Statement I is its effect",
-      "Both Statements I and II are effects of a common cause",
-      "Statement I is a cause and Statement II is an independent cause"
-    ],
-    "options_hi": [
-      "कथन I कारण है और II उसका प्रभाव है",
-      "कथन II कारण है और I उसका प्रभाव है",
-      "कथन I और II दोनों किसी सामान्य कारण के प्रभाव हैं",
-      "I कारण है और II स्वतंत्र कारण है"
+      "4:20 PM",
+      "4:40 PM",
+      "4:30 PM",
+      "3:30 PM"
     ],
     "correct_option": 2,
-    "explanation_en": "Simultaneous price drops in both pulses and vegetables point to a shared external driver (e.g., bumper harvest arrival or lower transport/fuel costs), rather than one causing the other.",
-    "explanation_hi": "एक ही सप्ताह में दालों और सब्जियों दोनों की कीमतों में गिरावट किसी साझा कारण (जैसे बंपर आवक या परिवहन लागत में कमी) का संयुक्त प्रभाव है।",
-    "shortcut_en": "Two parallel market drops -> effects of a common cause.",
-    "shortcut_hi": "समान अवधि में दो समान्तर गिरावटें -> साझा कारण का प्रभाव।",
-    "formula_text": "Parallel simultaneous trends => common external cause",
-    "est_time_sec": 55,
+    "explanation_en": "Elapsed true time = 9 hours = 540 minutes -> 180 intervals of 3 min -> 180 × 10 = 1800 sec = 30 minutes gain -> 4:30 PM.",
+    "explanation_hi": "सुबह 7 से शाम 4 बजे तक = 9 घंटे = 540 मिनट। कुल लाभ = (540/3) × 10 = 1800 सेकंड = 30 मिनट। अतः घड़ी 4:30 PM दिखाएगी।",
+    "shortcut_en": "10 sec per 3 min = 30 min gain in 9 hrs -> 4:30 PM.",
+    "shortcut_hi": "9 घंटे में 30 मिनट आगे -> 4:30 PM।",
+    "formula_text": "Displayed = TrueTime + (TrueMins / Interval) × Gain",
+    "est_time_sec": 50,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "ssc-cgl",

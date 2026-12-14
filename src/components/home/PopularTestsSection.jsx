@@ -66,7 +66,7 @@ export default function PopularTestsSection({ tests = [] }) {
                   </div>
                   <div className="min-w-0 flex-1">
                     <div className="flex items-center justify-between gap-1.5">
-                      <h3 className="truncate text-sm font-bold text-[#101827]">
+                      <h3 className="line-clamp-2 min-h-[2.5rem] text-sm font-bold leading-snug text-[#0E1324]">
                         {test.title}
                       </h3>
                       {test.is_free && (
@@ -90,7 +90,7 @@ export default function PopularTestsSection({ tests = [] }) {
 
                 <Link
                   href={`/test/${test.id}`}
-                  className="mt-4 inline-flex w-full items-center justify-center gap-1.5 rounded-full bg-[#101827] px-4 py-2 text-xs font-semibold text-white transition hover:bg-[#1e293b]"
+                  className="mt-4 inline-flex w-full items-center justify-center gap-1.5 rounded-xl bg-[#FF6B00] px-4 py-2 text-xs font-semibold text-white transition hover:bg-[#EA580C]"
                 >
                   <span>Start Test</span>
                   <ArrowRight className="h-3.5 w-3.5" />

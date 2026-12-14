@@ -28,6 +28,11 @@ export default function MocksCatalogClient({
   const [categoryFilter, setCategoryFilter] = useState('all');
   const [examFilter, setExamFilter] = useState('all');
   const [searchQuery, setSearchQuery] = useState(initialQuery);
+  const [visibleCounts, setVisibleCounts] = useState({
+    full_mock: 6,
+    sectional: 6,
+    topic: 4,
+  });
 
   const visibleExams = useMemo(() => {
     if (categoryFilter === 'all') return exams;
@@ -208,8 +213,46 @@ export default function MocksCatalogClient({
           </p>
         </div>
       ) : (
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {filteredTests.map((test) => (
+        <div className="space-y-10">
+          {[
+            {
+              key: 'full_mock',
+              title: 'Full-Length Mock Tests',
+              items: filteredTests.filter((t) => t.test_type === 'full_mock'),
+              step: 6,
+            },
+            {
+              key: 'sectional',
+              title: 'Sectional Tests',
+              items: filteredTests.filter((t) => t.test_type === 'sectional'),
+              step: 6,
+            },
+            {
+              key: 'topic',
+              title: 'Topic-Wise & PYQ Practice Tests',
+              items: filteredTests.filter(
+                (t) => t.test_type !== 'full_mock' && t.test_type !== 'sectional'
+              ),
+              step: 6,
+            },
+          ]
+            .filter((group) => group.items.length > 0)
+            .map((group) => {
+              const limit = visibleCounts[group.key] ?? 6;
+              const visibleItems = group.items.slice(0, limit);
+              const remaining = group.items.length - visibleItems.length;
+              return (
+                <section key={group.key}>
+                  <div className="mb-4 flex items-center justify-between gap-2">
+                    <h2 className="text-lg font-extrabold text-[#0E1324]">
+                      {group.title}
+                    </h2>
+                    <span className="rounded-full bg-[#F8FAFC] px-3 py-1 text-xs font-semibold text-slate-600 border border-[#E2E8F0]">
+                      Showing {visibleItems.length} of {group.items.length}
+                    </span>
+                  </div>
+                  <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+                    {visibleItems.map((test) => (
             <div
               key={test.id}
               className="flex h-full flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-xs transition hover:border-[#FF6B00]/50 hover:shadow-md"
@@ -235,9 +278,9 @@ export default function MocksCatalogClient({
                   </span>
                 </div>
 
-                <h2 className="mt-3 text-lg font-bold text-[#0E1324]">
+                <h3 className="mt-3 line-clamp-2 min-h-[2.75rem] text-base font-bold leading-snug text-[#0E1324]">
                   {test.title}
-                </h2>
+                </h3>
 
                 {(test.examName || test.categoryName) && (
                   <p className="mt-1 text-xs font-semibold text-[#FF6B00]">
@@ -272,6 +315,26 @@ export default function MocksCatalogClient({
               </Link>
             </div>
           ))}
+                  </div>
+                  {remaining > 0 && (
+                    <div className="mt-4 flex justify-center">
+                      <button
+                        type="button"
+                        onClick={() =>
+                          setVisibleCounts((prev) => ({
+                            ...prev,
+                            [group.key]: (prev[group.key] ?? 6) + group.step,
+                          }))
+                        }
+                        className="rounded-xl border border-[#E2E8F0] bg-white px-5 py-2 text-xs font-bold text-[#0E1324] shadow-xs transition hover:border-[#FF6B00] hover:bg-orange-50 hover:text-[#FF6B00]"
+                      >
+                        View More ({remaining} more)
+                      </button>
+                    </div>
+                  )}
+                </section>
+              );
+            })}
         </div>
       )}
     </div>

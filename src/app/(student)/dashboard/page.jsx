@@ -547,7 +547,13 @@ export default async function DashboardPage({ searchParams }) {
 
         {tests.length > 0 ? (
           <div className="mt-3 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {tests.map((test) => {
+            {[...tests]
+              .sort((a, b) => {
+                const rank = { full_mock: 0, sectional: 1, pyq_mock: 2, topic: 3 };
+                return (rank[a.test_type] ?? 4) - (rank[b.test_type] ?? 4);
+              })
+              .slice(0, 6)
+              .map((test) => {
               const unlocked = hasContentAccess(activeEnrollments, {
                 is_free: test.is_free,
                 batch_id: test.batch_id,
@@ -578,7 +584,7 @@ export default async function DashboardPage({ searchParams }) {
                       </span>
                     </div>
 
-                    <h3 className="mt-3 font-bold text-[#0E1324]">
+                    <h3 className="mt-3 line-clamp-2 min-h-[2.5rem] font-bold leading-snug text-[#0E1324]">
                       {test.title}
                     </h3>
                     {test.exams?.name && (

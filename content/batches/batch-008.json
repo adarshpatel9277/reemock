@@ -1,1802 +1,1652 @@
 [
   {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Mechanics, Optics & Electricity",
-    "topic_name": "Newton’s Laws & Inertia",
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "Grammar & Error Detection",
+    "topic_name": "Conditional Clauses",
     "difficulty": "easy",
-    "question_en": "When a moving bus stops suddenly, passengers tend to fall forward due to which physical property?",
-    "question_hi": "चलती हुई बस के अचानक रुकने पर यात्री आगे की ओर किस भौतिक गुण के कारण झुक जाते हैं?",
+    "question_en": "Identify the erroneous segment: \"Had he worked harder, he would have pass the competitive examination easily.\"",
+    "question_hi": "निम्न वाक्य में व्याकरणिक त्रुटि वाला भाग पहचानिए: \"Had he worked harder, he would have pass the competitive examination easily.\"",
     "options_en": [
-      "Gravitational Pull",
-      "Centrifugal Force",
-      "Inertia of Motion",
-      "Conservation of Energy"
+      "Had he worked harder",
+      "the competitive examination",
+      "he would have pass",
+      "No error"
     ],
     "options_hi": [
-      "गुरुत्वाकर्षण बल",
-      "अपकेंद्रीय बल",
-      "गति का जड़त्व (Inertia of Motion)",
-      "ऊर्जा संरक्षण"
+      "Had he worked harder",
+      "the competitive examination",
+      "he would have pass",
+      "No error"
     ],
     "correct_option": 2,
-    "explanation_en": "By Newton’s First Law (Law of Inertia), the upper body keeps moving forward while the feet stop with the bus floor.",
-    "explanation_hi": "न्यूटन के प्रथम नियम (जड़त्व के नियम) के अनुसार शरीर का ऊपरी भाग गतिशील अवस्था में बने रहने का प्रयास करता है।",
-    "shortcut_en": "Sudden brake -> Forward jerk = Inertia of Motion.",
-    "shortcut_hi": "अचानक ब्रेक -> गति का जड़त्व।",
-    "formula_text": "Newton 1st Law: Inertia resists change in velocity",
-    "est_time_sec": 20,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Mechanics, Optics & Electricity",
-    "topic_name": "Mirrors in Everyday Applications",
-    "difficulty": "easy",
-    "question_en": "Which type of mirror is used as a rear-view mirror in automobiles to give a wider field of view?",
-    "question_hi": "वाहनों में पीछे का विस्तृत दृश्य देखने के लिए साइड/रियर-व्यू दर्पण के रूप में किस दर्पण का उपयोग किया जाता है?",
-    "options_en": [
-      "Convex mirror",
-      "Concave mirror",
-      "Plane mirror",
-      "Parabolic concave mirror"
-    ],
-    "options_hi": [
-      "उत्तल दर्पण (Convex)",
-      "अवतल दर्पण (Concave)",
-      "समतल दर्पण",
-      "परवलयाकार अवतल दर्पण"
-    ],
-    "correct_option": 0,
-    "explanation_en": "Convex mirrors always form diminished, erect images and provide a wide rear field of view. Concave mirrors are used in headlights, shaving mirrors, and dental mirrors.",
-    "explanation_hi": "उत्तल दर्पण सदैव छोटा और सीधा प्रतिबिंब बनाता है तथा पीछे का बड़ा क्षेत्र दिखाता है। (हेडलाइट व दंत चिकित्सक = अवतल दर्पण)।",
-    "shortcut_en": "Rear-view = Convex; Headlight/Shaving/Dentist = Concave.",
-    "shortcut_hi": "रियर-व्यू = उत्तल दर्पण।",
-    "formula_text": "1/f = 1/v + 1/u (Mirror Formula)",
-    "est_time_sec": 20,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Mechanics, Optics & Electricity",
-    "topic_name": "Electric Power & Household Unit (kWh)",
-    "difficulty": "easy",
-    "question_en": "1 kilowatt-hour (kWh), the commercial unit of electrical energy, is equal to how many Joules?",
-    "question_hi": "विद्युत ऊर्जा की व्यावसायिक इकाई 1 किलोवाट-घंटा (kWh) कितने जूल के बराबर होती है?",
-    "options_en": [
-      "3.6 × 10⁵ J",
-      "3.6 × 10⁴ J",
-      "1.0 × 10⁶ J",
-      "3.6 × 10⁶ J"
-    ],
-    "options_hi": [
-      "3.6 × 10⁵ जूल",
-      "3.6 × 10⁴ जूल",
-      "1.0 × 10⁶ जूल",
-      "3.6 × 10⁶ जूल"
-    ],
-    "correct_option": 3,
-    "explanation_en": "1 kWh = 1000 W × 3600 s = 3,600,000 J = 3.6 × 10⁶ Joules.",
-    "explanation_hi": "1 kWh = 1000 वाट × 3600 सेकंड = 3.6 × 10⁶ जूल।",
-    "shortcut_en": "1000 × 3600 = 3.6 × 10⁶ J.",
-    "shortcut_hi": "1000 × 3600 = 3.6 × 10⁶ जूल।",
-    "formula_text": "1 kWh = 3.6 × 10⁶ J",
+    "explanation_en": "Third conditional requires \"would have + past participle (V3)\": use \"would have passed\", not \"would have pass\".",
+    "explanation_hi": "Third conditional संरचना में \"would have + V3 (past participle)\" आता है, इसलिए \"would have pass\" के स्थान पर \"would have passed\" होगा।",
+    "shortcut_en": "Had + S + V3 ... would have + V3 (passed).",
+    "shortcut_hi": "would have के बाद क्रिया का तीसरा रूप (passed) आता है।",
+    "formula_text": "If / Had + S + V3 -> S + would have + V3",
     "est_time_sec": 25,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
+      "ssc-chsl"
     ]
   },
   {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Mechanics, Optics & Electricity",
-    "topic_name": "Optical Phenomena (Twinkling, TIR, Dispersion)",
-    "difficulty": "moderate",
-    "question_en": "Mirages in deserts and the brilliance of a cut diamond are mainly caused by which optical phenomenon?",
-    "question_hi": "रेगिस्तान में मरीचिका (Mirage) का बनना और हीरे का चमकना मुख्यतः किस प्रकाशीय घटना के कारण होता है?",
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "Grammar & Error Detection",
+    "topic_name": "Prepositions After Verbs",
+    "difficulty": "easy",
+    "question_en": "Spot the error in the sentence: \"The committee discussed about the budget proposal for nearly two hours.\"",
+    "question_hi": "वाक्य में अशुद्ध भाग चुनिए: \"The committee discussed about the budget proposal for nearly two hours.\"",
     "options_en": [
-      "Diffraction of Light",
-      "Total Internal Reflection (TIR)",
-      "Polarization of Light",
-      "Rayleigh Scattering"
+      "discussed about the budget proposal",
+      "The committee",
+      "for nearly two hours",
+      "No error"
     ],
     "options_hi": [
-      "प्रकाश का विवर्तन",
-      "पूर्ण आंतरिक परावर्तन (TIR)",
-      "प्रकाश का ध्रुवण",
-      "रैले प्रकीर्णन"
+      "discussed about the budget proposal",
+      "The committee",
+      "for nearly two hours",
+      "No error"
+    ],
+    "correct_option": 0,
+    "explanation_en": "\"Discuss\" is a transitive verb meaning \"talk about\", so it takes a direct object without \"about\" -> \"discussed the budget proposal\".",
+    "explanation_hi": "\"Discuss\" सकर्मक क्रिया है जिसका अर्थ स्वयं \"के बारे में चर्चा करना\" होता है; इसके साथ \"about\" का प्रयोग अनावश्यक (superfluous) है।",
+    "shortcut_en": "Never use \"about\" after discuss, describe, or order (verb).",
+    "shortcut_hi": "Discuss के बाद about नहीं लगाते।",
+    "formula_text": "Transitive Verbs (No Preposition): discuss, order, emphasize, comprise",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "Grammar & Error Detection",
+    "topic_name": "Comparative Adjectives (Latin)",
+    "difficulty": "easy",
+    "question_en": "Choose the segment with a grammatical error: \"My elder sister is more senior than all other engineers in this department.\"",
+    "question_hi": "व्याकरणिक त्रुटि वाला भाग चुनिए: \"My elder sister is more senior than all other engineers in this department.\"",
+    "options_en": [
+      "My elder sister is",
+      "all other engineers",
+      "in this department",
+      "more senior than"
+    ],
+    "options_hi": [
+      "My elder sister is",
+      "all other engineers",
+      "in this department",
+      "more senior than"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Latin comparatives ending in \"-ior\" (senior, junior, superior, inferior, prior) take \"to\" instead of \"than\" and never take \"more\". Correct: \"senior to\".",
+    "explanation_hi": "senior, junior, superior आदि -ior शब्दों के साथ \"than\" नहीं बल्कि \"to\" आता है और \"more\" नहीं लगता। सही रूप: \"senior to\"।",
+    "shortcut_en": "Senior / Junior / Superior / Prefer take \"to\", never \"more...than\".",
+    "shortcut_hi": "Senior के साथ \"to\" लगाएँ, \"more...than\" नहीं।",
+    "formula_text": "Senior / Junior / Inferior + to",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "Grammar & Error Detection",
+    "topic_name": "Inversion With Negative Adverbs",
+    "difficulty": "moderate",
+    "question_en": "Identify the grammatical error: \"Scarcely we had stepped out of the house when it began to pour heavily.\"",
+    "question_hi": "निम्नलिखित वाक्य में त्रुटि पहचानिए: \"Scarcely we had stepped out of the house when it began to pour heavily.\"",
+    "options_en": [
+      "out of the house",
+      "Scarcely we had stepped",
+      "when it began",
+      "to pour heavily"
+    ],
+    "options_hi": [
+      "out of the house",
+      "Scarcely we had stepped",
+      "when it began",
+      "to pour heavily"
     ],
     "correct_option": 1,
-    "explanation_en": "Optical fibres, mirages, and diamond sparkle operate on Total Internal Reflection (when light travels denser -> rarer beyond critical angle). Sky blue color is due to Rayleigh scattering.",
-    "explanation_hi": "मरीचिका, हीरे की चमक और ऑप्टिकल फाइबर पूर्ण आंतरिक परावर्तन पर कार्य करते हैं। (आकाश का नीला रंग = प्रकीर्णन)।",
-    "shortcut_en": "Mirage + Diamond + Optical Fibre = Total Internal Reflection.",
-    "shortcut_hi": "मरीचिका + हीरा + ऑप्टिकल फाइबर = TIR।",
-    "formula_text": "sin(i_c) = 1 / μ (TIR requires i > i_c & denser -> rarer)",
+    "explanation_en": "When a sentence begins with \"Scarcely\", \"Hardly\", or \"No sooner\", subject-auxiliary inversion is mandatory: \"Scarcely had we stepped out... when\".",
+    "explanation_hi": "वाक्य की शुरुआत Scarcely/Hardly से होने पर सहायक क्रिया कर्ता से पहले आती है: \"Scarcely had we stepped...\"।",
+    "shortcut_en": "Scarcely / Hardly + had + Subject + V3 ... when.",
+    "shortcut_hi": "Scarcely के तुरंत बाद \"had + Subject\" आता है।",
+    "formula_text": "Hardly/Scarcely + Aux + Subject + Verb ... when",
     "est_time_sec": 30,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
+      "ssc-chsl"
     ]
   },
   {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Mechanics, Optics & Electricity",
-    "topic_name": "Series vs Parallel Resistors",
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "Grammar & Error Detection",
+    "topic_name": "Correlative Conjunctions",
     "difficulty": "moderate",
-    "question_en": "Two resistors of 6 Ω and 3 Ω are connected in PARALLEL. What is their equivalent resistance?",
-    "question_hi": "6 Ω और 3 Ω के दो प्रतिरोधक समानांतर क्रम (Parallel) में जुड़े हैं। उनका समतुल्य प्रतिरोध क्या होगा?",
+    "question_en": "Find the erroneous segment: \"The newly launched portal is not only fast but also offers accurate bilingual solutions.\"",
+    "question_hi": "निम्न वाक्य का अशुद्ध भाग चुनिए: \"The newly launched portal is not only fast but also offers accurate bilingual solutions.\"",
     "options_en": [
-      "9 Ω",
-      "4.5 Ω",
-      "2 Ω",
-      "1.5 Ω"
+      "The newly launched portal",
+      "accurate bilingual solutions",
+      "is not only fast but also offers",
+      "No error"
     ],
     "options_hi": [
-      "9 Ω",
-      "4.5 Ω",
-      "2 Ω",
-      "1.5 Ω"
+      "The newly launched portal",
+      "accurate bilingual solutions",
+      "is not only fast but also offers",
+      "No error"
     ],
     "correct_option": 2,
-    "explanation_en": "1/R_eq = 1/6 + 1/3 = 3/6 = 1/2 -> R_eq = 2 Ω.",
-    "explanation_hi": "1/R = 1/6 + 1/3 = 3/6 = 1/2 -> समतुल्य प्रतिरोध = 2 Ω।",
-    "shortcut_en": "Product / Sum = (6 × 3) / (6 + 3) = 18 / 9 = 2 Ω.",
-    "shortcut_hi": "(6 × 3) / (6 + 3) = 2 Ω।",
-    "formula_text": "Parallel: R_eq = (R1 × R2) / (R1 + R2)",
-    "est_time_sec": 30,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Mechanics, Optics & Electricity",
-    "topic_name": "Myopia & Hypermetropia Lenses",
-    "difficulty": "moderate",
-    "question_en": "Which lens is prescribed to correct Myopia (near-sightedness), where distant objects appear blurry?",
-    "question_hi": "निकट दृष्टि दोष (मायोपिया), जिसमें दूर की वस्तुएँ धुंधली दिखती हैं, के निवारण के लिए किस लेंस का प्रयोग किया जाता है?",
-    "options_en": [
-      "Concave lens",
-      "Convex lens",
-      "Cylindrical lens",
-      "Bifocal convex only"
-    ],
-    "options_hi": [
-      "अवतल लेंस (Concave)",
-      "उत्तल लेंस (Convex)",
-      "बेलनाकार लेंस",
-      "केवल द्वि-फोकसी उत्तल"
-    ],
-    "correct_option": 0,
-    "explanation_en": "Myopia (short-sightedness) is corrected with a diverging Concave lens; Hypermetropia (far-sightedness) with a Convex lens; Astigmatism with a Cylindrical lens.",
-    "explanation_hi": "मायोपिया (निकट दृष्टि दोष) के लिए अवतल लेंस तथा दूर दृष्टि दोष (हाइपरमेट्रोपिया) के लिए उत्तल लेंस प्रयोग होता है।",
-    "shortcut_en": "Myopia -> Concave; Hypermetropia -> Convex; Presbyopia -> Bifocal.",
-    "shortcut_hi": "निकट दृष्टि = अवतल; दूर दृष्टि = उत्तल।",
-    "formula_text": "Power P (Dioptre) = 1 / f(m)",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Mechanics, Optics & Electricity",
-    "topic_name": "Escape Velocity from Earth",
-    "difficulty": "moderate",
-    "question_en": "What is the approximate escape velocity required for an object to break free from Earth’s gravitational pull?",
-    "question_hi": "पृथ्वी के गुरुत्वाकर्षण से बाहर निकलने के लिए किसी वस्तु का पलायन वेग (Escape Velocity) लगभग कितना होता है?",
-    "options_en": [
-      "7.9 km/s",
-      "9.8 km/s",
-      "15.4 km/s",
-      "11.2 km/s"
-    ],
-    "options_hi": [
-      "7.9 किमी/सेकंड",
-      "9.8 किमी/सेकंड",
-      "15.4 किमी/सेकंड",
-      "11.2 किमी/सेकंड"
-    ],
-    "correct_option": 3,
-    "explanation_en": "Escape velocity v_e = √(2gR) ≈ 11.2 km/s for Earth (independent of the projectile’s mass!). Orbital velocity near Earth = 7.9 km/s.",
-    "explanation_hi": "पृथ्वी का पलायन वेग √(2gR) = 11.2 किमी/सेकंड होता है (यह प्रक्षेपित पिंड के द्रव्यमान से स्वतंत्र होता है)।",
-    "shortcut_en": "Earth Escape = 11.2 km/s (Moon ≈ 2.38 km/s).",
-    "shortcut_hi": "पृथ्वी पलायन वेग = 11.2 किमी/से।",
-    "formula_text": "v_escape = √(2GM/R) = √2 × v_orbital",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Mechanics, Optics & Electricity",
-    "topic_name": "Fuse Wire Properties",
-    "difficulty": "moderate",
-    "question_en": "An electrical fuse wire placed in series with domestic circuits must possess which combination of physical properties?",
-    "question_hi": "घरेलू विद्युत परिपथ में श्रेणीक्रम में लगाए जाने वाले फ्यूज तार में किन भौतिक गुणों का संयोजन होना चाहिए?",
-    "options_en": [
-      "High resistance and low melting point",
-      "Low resistance and high melting point",
-      "High resistance and high melting point",
-      "Zero resistance and zero melting point"
-    ],
-    "options_hi": [
-      "उच्च प्रतिरोध और निम्न गलनांक",
-      "निम्न प्रतिरोध और उच्च गलनांक",
-      "उच्च प्रतिरोध और उच्च गलनांक",
-      "शून्य प्रतिरोध व गलनांक"
-    ],
-    "correct_option": 0,
-    "explanation_en": "A fuse (tin-lead alloy) needs high resistance to heat up during overload (H = I²Rt) and a low melting point so it melts promptly to break the circuit.",
-    "explanation_hi": "फ्यूज तार (टिन-सीसा मिश्रधातु) में उच्च प्रतिरोध तथा कम गलनांक होना चाहिए ताकि अधिक धारा आने पर वह तुरंत पिघलकर परिपथ तोड़ दे।",
-    "shortcut_en": "Fuse = High R + Low MP; Heater coil = High R + High MP.",
-    "shortcut_hi": "फ्यूज = उच्च प्रतिरोध + निम्न गलनांक।",
-    "formula_text": "Joule Heating: H = I²Rt",
+    "explanation_en": "\"Not only...but also\" must connect parallel structures. Since \"fast\" is an adjective after \"is\" while \"offers\" is a main verb, revise to \"...not only is fast, but also offers\" or \"...is not only fast but also accurate\".",
+    "explanation_hi": "\"Not only ... but also\" समान व्याकरणिक इकाइयों (parallel parts) को जोड़ता है; यहाँ \"is\" से पहले \"not only\" लगना चाहिए या दोनों के बाद विशेषण होना चाहिए।",
+    "shortcut_en": "Parallelism: match adjective with adjective or verb with verb after \"not only\".",
+    "shortcut_hi": "Not only व but also के बाद समान पद-वर्ग होना चाहिए।",
+    "formula_text": "Parallelism in Correlative Conjunctions",
     "est_time_sec": 35,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
+      "ssc-chsl"
     ]
   },
   {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Mechanics, Optics & Electricity",
-    "topic_name": "Archimedes Buoyancy & Ice Melting",
-    "difficulty": "hard",
-    "question_en": "A block of ice floats in a glass filled to the brim with pure water. When the ice completely melts into water, what happens to the water level?",
-    "question_hi": "शुद्ध पानी से लबालब भरे गिलास में बर्फ का एक टुकड़ा तैर रहा है। जब बर्फ पूरी तरह पिघल जाती है, तो पानी के स्तर पर क्या प्रभाव पड़ेगा?",
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "Grammar & Error Detection",
+    "topic_name": "Relative Pronouns (Who vs Whom)",
+    "difficulty": "moderate",
+    "question_en": "Spot the error: \"She is one of the finest athletes whom has represented the country at international meets.\"",
+    "question_hi": "त्रुटिपूर्ण भाग चुनिए: \"She is one of the finest athletes whom has represented the country at international meets.\"",
     "options_en": [
-      "Overflows immediately",
-      "Remains unchanged (neither rises nor overflows)",
-      "Drops significantly",
-      "Rises slightly then falls"
+      "whom has represented",
+      "She is one of",
+      "the finest athletes",
+      "at international meets"
     ],
     "options_hi": [
-      "तुरंत छलक जाएगा",
-      "अपरिवर्तित रहेगा (न बढ़ेगा और न छलकेगा)",
-      "काफी नीचे गिर जाएगा",
-      "पहले बढ़ेगा फिर गिरेगा"
+      "whom has represented",
+      "She is one of",
+      "the finest athletes",
+      "at international meets"
     ],
-    "correct_option": 1,
-    "explanation_en": "By Archimedes’ Principle, floating ice displaces water whose weight equals the weight of the ice. Upon melting, the meltwater occupies the exact same displaced volume — so the level stays unchanged.",
-    "explanation_hi": "आर्किमिडीज के सिद्धांत के अनुसार, तैरती हुई बर्फ अपने भार के बराबर जल विस्थापित करती है; पिघलने पर बना जल ठीक उतना ही आयतन घेरता है। अतः स्तर समान रहता है।",
-    "shortcut_en": "Ice floating in pure water -> Level remains UNCHANGED.",
-    "shortcut_hi": "शुद्ध पानी में तैरती बर्फ पिघलने पर स्तर अपरिवर्तित रहता है।",
-    "formula_text": "Archimedes: V_melted = V_displaced",
-    "est_time_sec": 45,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Mechanics, Optics & Electricity",
-    "topic_name": "Electromagnetic Induction (Faraday)",
-    "difficulty": "hard",
-    "question_en": "An electric generator converts mechanical energy into electrical energy based on which principle?",
-    "question_hi": "विद्युत जनरेटर (Dynamo) किस भौतिक सिद्धांत पर आधारित होकर यांत्रिक ऊर्जा को विद्युत ऊर्जा में परिवर्तित करता है?",
-    "options_en": [
-      "Thermoelectric Seebeck Effect",
-      "Photoelectric Emission",
-      "Electromagnetic Induction",
-      "Electrolysis"
-    ],
-    "options_hi": [
-      "सीबेक ऊष्मीय प्रभाव",
-      "प्रकाश विद्युत प्रभाव",
-      "विद्युत-चुंबकीय प्रेरण (Electromagnetic Induction)",
-      "विद्युत अपघटन"
-    ],
-    "correct_option": 2,
-    "explanation_en": "Michael Faraday’s Electromagnetic Induction states that a changing magnetic flux induces an EMF in a conductor — the working principle of generators and transformers.",
-    "explanation_hi": "माइकल फैराडे के विद्युत-चुंबकीय प्रेरण सिद्धांत पर डायनेमो/जनरेटर और ट्रांसफॉर्मर कार्य करते हैं।",
-    "shortcut_en": "Generator/Dynamo/Transformer = Electromagnetic Induction.",
-    "shortcut_hi": "जनरेटर/ट्रांसफॉर्मर = विद्युत-चुंबकीय प्रेरण।",
-    "formula_text": "Induced EMF e = -dΦ/dt (Faraday & Lenz Law)",
+    "correct_option": 0,
+    "explanation_en": "Two errors align cleanly in this segment: (1) subjective pronoun \"who\" is needed for the verb, and (2) after \"one of the + plural noun\", the relative clause verb is plural -> \"who have represented\".",
+    "explanation_hi": "यहाँ कर्ता कारक \"who\" होना चाहिए और \"one of the finest athletes\" के अनुसार बहुवचन क्रिया \"have represented\" आएगी।",
+    "shortcut_en": "One of the + Plural Noun + who + Plural Verb.",
+    "shortcut_hi": "\"who have represented\" सही होगा।",
+    "formula_text": "One of the + Plural Noun + who + Plural Verb",
     "est_time_sec": 35,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
+      "ssc-chsl"
     ]
   },
   {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Units, Heat & Modern Physics",
-    "topic_name": "SI Units of Fundamental Quantities",
-    "difficulty": "easy",
-    "question_en": "What is the SI unit of Frequency?",
-    "question_hi": "आवृत्ति (Frequency) की SI इकाई क्या है?",
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "Grammar & Error Detection",
+    "topic_name": "Possessive Pronoun Before Gerund",
+    "difficulty": "moderate",
+    "question_en": "Identify the error: \"The coach did not object to him arriving fifteen minutes late for practice.\"",
+    "question_hi": "वाक्य में अशुद्धि पहचानिए: \"The coach did not object to him arriving fifteen minutes late for practice.\"",
     "options_en": [
-      "Decibel",
-      "Joule",
-      "Tesla",
-      "Hertz"
+      "The coach did not object",
+      "fifteen minutes late",
+      "for practice",
+      "to him arriving"
     ],
     "options_hi": [
-      "डेसीबल",
-      "जूल",
-      "टेस्ला",
-      "हर्ट्ज़ (Hertz)"
+      "The coach did not object",
+      "fifteen minutes late",
+      "for practice",
+      "to him arriving"
     ],
     "correct_option": 3,
-    "explanation_en": "Frequency = cycles per second = Hertz (Hz). Decibel measures sound intensity; Joule measures energy/work; Tesla measures magnetic flux density.",
-    "explanation_hi": "आवृत्ति की SI इकाई हर्ट्ज़ (Hz) है। (डेसीबल = ध्वनि तीव्रता; टेस्ला = चुंबकीय क्षेत्र)।",
-    "shortcut_en": "Frequency = Hz; Sound loudness = Decibel.",
-    "shortcut_hi": "आवृत्ति = हर्ट्ज़।",
-    "formula_text": "f = 1 / T (s^-1 = Hz)",
-    "est_time_sec": 20,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Units, Heat & Modern Physics",
-    "topic_name": "Light-Year Astronomical Unit",
-    "difficulty": "easy",
-    "question_en": "\"Light-year\" and \"Parsec\" are standard astronomical units used to measure what physical quantity?",
-    "question_hi": "\"प्रकाश वर्ष\" (Light-year) और \"पारसेक\" (Parsec) किस भौतिक राशि को मापने की खगोलीय इकाइयाँ हैं?",
-    "options_en": [
-      "Time",
-      "Distance",
-      "Intensity of Light",
-      "Stellar Mass"
-    ],
-    "options_hi": [
-      "समय",
-      "दूरी",
-      "प्रकाश की तीव्रता",
-      "तारों का द्रव्यमान"
-    ],
-    "correct_option": 1,
-    "explanation_en": "One light-year is the distance light travels in vacuum in one year (~9.46 × 10¹⁵ m). 1 Parsec ≈ 3.26 light-years (largest distance unit).",
-    "explanation_hi": "प्रकाश वर्ष और पारसेक दोनों खगोलीय दूरी मापने की इकाइयाँ हैं (1 पारसेक ≈ 3.26 प्रकाश वर्ष)।",
-    "shortcut_en": "Light-year / Parsec = Distance (NOT Time).",
-    "shortcut_hi": "प्रकाश वर्ष व पारसेक = दूरी की इकाई।",
-    "formula_text": "1 Parsec = 3.26 Light-years | 1 ly ≈ 9.46 × 10¹⁵ m",
-    "est_time_sec": 20,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Units, Heat & Modern Physics",
-    "topic_name": "Celsius-Fahrenheit Equality Point",
-    "difficulty": "easy",
-    "question_en": "At what temperature do the Celsius and Fahrenheit thermometer scales show the exact same numerical reading?",
-    "question_hi": "किस तापमान पर सेल्सियस और फारेनहाइट पैमाने का पाठ्यांक ठीक एक समान होता है?",
-    "options_en": [
-      "-40°",
-      "0°",
-      "-273°",
-      "32°"
-    ],
-    "options_hi": [
-      "-40°",
-      "0°",
-      "-273°",
-      "32°"
-    ],
-    "correct_option": 0,
-    "explanation_en": "Using C/5 = (F - 32)/9 with C = F = x: x/5 = (x - 32)/9 -> 9x = 5x - 160 -> 4x = -160 -> x = -40°.",
-    "explanation_hi": "C/5 = (F - 32)/9 में C = F रखने पर x = -40° प्राप्त होता है।",
-    "shortcut_en": "-40°C = -40°F.",
-    "shortcut_hi": "-40°C = -40°F।",
-    "formula_text": "C / 5 = (F - 32) / 9",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Units, Heat & Modern Physics",
-    "topic_name": "Anomalous Expansion of Water",
-    "difficulty": "moderate",
-    "question_en": "At what temperature does pure water attain its MAXIMUM density?",
-    "question_hi": "शुद्ध जल का घनत्व किस तापमान पर अधिकतम (Maximum) होता है?",
-    "options_en": [
-      "0°C",
-      "100°C",
-      "4°C",
-      "-4°C"
-    ],
-    "options_hi": [
-      "0°C",
-      "100°C",
-      "4°C",
-      "-4°C"
-    ],
-    "correct_option": 2,
-    "explanation_en": "Due to anomalous hydrogen-bonded expansion below 4°C, water reaches maximum density (and minimum volume) at 4°C (277 K), allowing aquatic life to survive beneath frozen lake surfaces.",
-    "explanation_hi": "जल का असंगत प्रसार होने से 4°C पर पानी का घनत्व अधिकतम और आयतन न्यूनतम होता है।",
-    "shortcut_en": "Max Density of Water = 4°C.",
-    "shortcut_hi": "जल का अधिकतम घनत्व = 4°C।",
-    "formula_text": "Water Density Max at 4°C = 1000 kg/m³",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Units, Heat & Modern Physics",
-    "topic_name": "Modes of Heat Transfer",
-    "difficulty": "moderate",
-    "question_en": "Heat from the Sun reaches Earth across the vacuum of space primarily through which mode of heat transfer?",
-    "question_hi": "सूर्य से ऊष्मा अंतरिक्ष के निर्वात से होकर पृथ्वी तक मुख्यतः किस ऊष्मा संचरण विधि द्वारा पहुँचती है?",
-    "options_en": [
-      "Conduction",
-      "Convection",
-      "Advection",
-      "Radiation"
-    ],
-    "options_hi": [
-      "चालन (Conduction)",
-      "संवहन (Convection)",
-      "अभिवहन",
-      "विकिरण (Radiation)"
-    ],
-    "correct_option": 3,
-    "explanation_en": "Conduction (solids) and Convection (liquids/gases) require a material medium, whereas Radiation transfers heat via electromagnetic waves even through vacuum.",
-    "explanation_hi": "चालन और संवहन के लिए माध्यम की आवश्यकता होती है, जबकि विकिरण (Radiation) बिना माध्यम (निर्वात) के भी ऊष्मा पहुँचाता है।",
-    "shortcut_en": "Vacuum / Sun-to-Earth = Radiation.",
-    "shortcut_hi": "निर्वात से सूर्य की ऊष्मा = विकिरण।",
-    "formula_text": "Solid: Conduction | Fluid: Convection | Vacuum: Radiation",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Units, Heat & Modern Physics",
-    "topic_name": "Sound Speed Medium Comparison",
-    "difficulty": "moderate",
-    "question_en": "In which medium does sound travel with the HIGHEST speed at room temperature?",
-    "question_hi": "कमरे के तापमान पर ध्वनि की चाल निम्नलिखित में से किस माध्यम में सर्वाधिक होती है?",
-    "options_en": [
-      "Distilled Water (Liquids)",
-      "Steel (Solids)",
-      "Dry Air (Gases)",
-      "Vacuum"
-    ],
-    "options_hi": [
-      "आसुत जल (द्रव)",
-      "स्टील (ठोस)",
-      "शुष्क वायु (गैस)",
-      "निर्वात"
-    ],
-    "correct_option": 1,
-    "explanation_en": "Sound requires an elastic medium (cannot travel in vacuum!). Speed order: Solids (Steel ~5,900 m/s) > Liquids (~1,500 m/s) > Gases (~343 m/s).",
-    "explanation_hi": "ध्वनि निर्वात में नहीं चल सकती। चाल का क्रम: ठोस (स्टील) > द्रव > गैस।",
-    "shortcut_en": "Sound Speed: Solid > Liquid > Gas (0 in Vacuum).",
-    "shortcut_hi": "ध्वनि वेग: ठोस > द्रव > गैस (निर्वात में 0)।",
-    "formula_text": "v_sound: Steel > Water > Air; Vacuum = 0",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Units, Heat & Modern Physics",
-    "topic_name": "Nuclear Fission vs Sun Fusion",
-    "difficulty": "moderate",
-    "question_en": "The immense energy radiated by the Sun and stars is produced by which nuclear process?",
-    "question_hi": "सूर्य और तारों में उत्पन्न होने वाली अपार ऊर्जा किस नाभिकीय प्रक्रिया द्वारा बनती है?",
-    "options_en": [
-      "Nuclear Fusion",
-      "Nuclear Fission",
-      "Beta Radioactive Decay",
-      "Photoelectric Absorption"
-    ],
-    "options_hi": [
-      "नाभिकीय संलयन (Nuclear Fusion)",
-      "नाभिकीय विखंडन (Fission)",
-      "बीटा क्षय",
-      "प्रकाश-विद्युत अवशोषण"
-    ],
-    "correct_option": 0,
-    "explanation_en": "Stars combine light Hydrogen nuclei into Helium via Nuclear Fusion. Nuclear power plants & atomic bombs use Nuclear Fission of Uranium/Plutonium.",
-    "explanation_hi": "सूर्य व तारों में हाइड्रोजन नाभिक मिलकर हीलियम बनाते हैं जिसे नाभिकीय संलयन (Fusion) कहते हैं। परमाणु रिएक्टर विखंडन पर चलते हैं।",
-    "shortcut_en": "Sun / Hydrogen Bomb = Fusion; Power Reactor = Fission.",
-    "shortcut_hi": "सूर्य व तारे = नाभिकीय संलयन।",
-    "formula_text": "Sun: 4 H -> He (Fusion) | Reactor: U-235 Fission",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Units, Heat & Modern Physics",
-    "topic_name": "Photoelectric Effect & Einstein",
-    "difficulty": "moderate",
-    "question_en": "Who won the 1921 Nobel Prize in Physics specifically for discovering the Law of the Photoelectric Effect?",
-    "question_hi": "प्रकाश-विद्युत प्रभाव (Photoelectric Effect) के नियम की खोज के लिए 1921 का भौतिकी नोबेल पुरस्कार किसे मिला था?",
-    "options_en": [
-      "Max Planck",
-      "Niels Bohr",
-      "C. V. Raman",
-      "Albert Einstein"
-    ],
-    "options_hi": [
-      "मैक्स प्लैंक",
-      "नील्स बोर",
-      "सी. वी. रमन",
-      "अल्बर्ट आइंस्टीन"
-    ],
-    "correct_option": 3,
-    "explanation_en": "Albert Einstein received the 1921 Nobel Prize for explaining the Photoelectric Effect via light quanta (photons). C. V. Raman won in 1930 for light scattering.",
-    "explanation_hi": "अल्बर्ट आइंस्टीन को 1921 में प्रकाश-विद्युत प्रभाव की व्याख्या के लिए नोबेल पुरस्कार मिला था।",
-    "shortcut_en": "Photoelectric Nobel (1921) = Einstein; Scattering (1930) = C.V. Raman.",
-    "shortcut_hi": "प्रकाश-विद्युत प्रभाव = अल्बर्ट आइंस्टीन।",
-    "formula_text": "K_max = hν - φ (Einstein Photoelectric Equation)",
+    "explanation_en": "A noun or pronoun preceding a gerund (\"arriving\") takes the possessive case: \"object to his arriving\".",
+    "explanation_hi": "Gerund (V-ing संज्ञा रूप) से पहले सदैव संबंध कारक (Possessive adjective) आता है: \"him arriving\" की जगह \"his arriving\" होगा।",
+    "shortcut_en": "Possessive Adjective + Gerund (his arriving, my coming).",
+    "shortcut_hi": "Gerund से पहले possessive (his/my) प्रयोग करें।",
+    "formula_text": "Object to + Possessive Pronoun + Gerund",
     "est_time_sec": 30,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
+      "ssc-chsl"
     ]
   },
   {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Units, Heat & Modern Physics",
-    "topic_name": "Latent Heat of Steam vs Boiling Water",
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "Grammar & Error Detection",
+    "topic_name": "Compound Noun Pluralization",
+    "difficulty": "moderate",
+    "question_en": "Identify the segment containing an error: \"Two passer-bys helped the injured cyclist reach the clinic quickly.\"",
+    "question_hi": "निम्न वाक्य का गलत भाग चुनिए: \"Two passer-bys helped the injured cyclist reach the clinic quickly.\"",
+    "options_en": [
+      "Two passer-bys",
+      "helped the injured cyclist",
+      "reach the clinic quickly",
+      "No error"
+    ],
+    "options_hi": [
+      "Two passer-bys",
+      "helped the injured cyclist",
+      "reach the clinic quickly",
+      "No error"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Compound nouns pluralize the root noun, not the trailing preposition: the plural of \"passer-by\" is \"passers-by\" (likewise \"mothers-in-law\", \"commanders-in-chief\").",
+    "explanation_hi": "संयुक्त संज्ञा का बहुवचन मुख्य शब्द में \"s\" जोड़कर बनता है, अतः \"passer-bys\" के स्थान पर \"passers-by\" होगा।",
+    "shortcut_en": "Root noun takes -s: passers-by, brothers-in-law.",
+    "shortcut_hi": "सही बहुवचन = passers-by।",
+    "formula_text": "Pluralize Principal Noun in Compounds",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "Grammar & Error Detection",
+    "topic_name": "Dangling Modifiers & Participles",
     "difficulty": "hard",
-    "question_en": "Why do burns caused by steam at 100°C prove far more severe than burns caused by boiling water at 100°C?",
-    "question_hi": "100°C पर उबलते पानी की तुलना में 100°C की भाप से जलना अधिक गंभीर क्यों होता है?",
+    "question_en": "Spot the grammatical flaw: \"Walking down the quiet street, a wallet full of currency notes was found by Ramesh.\"",
+    "question_hi": "निम्न वाक्य में व्याकरणिक त्रुटि वाला भाग चुनिए: \"Walking down the quiet street, a wallet full of currency notes was found by Ramesh.\"",
     "options_en": [
-      "Steam has a higher temperature than 100°C",
-      "Steam carries extra Latent Heat of Vaporization",
-      "Water has higher specific heat than steam vapor",
-      "Steam has lower molecular energy"
+      "full of currency notes",
+      "Walking down the quiet street, a wallet",
+      "was found by Ramesh",
+      "No error"
     ],
     "options_hi": [
-      "भाप का तापमान 100°C से अधिक होता है",
-      "भाप में वाष्पीकरण की अतिरिक्त गुप्त ऊष्मा होती है",
-      "पानी की विशिष्ट ऊष्मा अधिक होती है",
-      "भाप में अणु ऊर्जा कम होती है"
+      "full of currency notes",
+      "Walking down the quiet street, a wallet",
+      "was found by Ramesh",
+      "No error"
     ],
     "correct_option": 1,
-    "explanation_en": "Both are at 100°C, but 1 gram of steam releases an additional ~2,260 Joules (~540 calories) of Latent Heat of Vaporization upon condensing on skin.",
-    "explanation_hi": "100°C पर 1 ग्राम भाप त्वचा पर संघनित होते समय वाष्पीकरण की गुप्त ऊष्मा (लगभग 540 कैलोरी/ग्राम) अतिरिक्त रूप से छोड़ती है।",
-    "shortcut_en": "100°C Steam = 100°C Water + Latent Heat of Vaporization.",
-    "shortcut_hi": "भाप = अतिरिक्त गुप्त ऊष्मा।",
-    "formula_text": "Q_latent = m × L_v (~2260 J/g for water)",
-    "est_time_sec": 40,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Units, Heat & Modern Physics",
-    "topic_name": "Isotopes, Isobars & Radioactivity Moderator",
-    "difficulty": "hard",
-    "question_en": "In a nuclear fission reactor, which substance is used as a MODERATOR to slow down fast-moving neutrons?",
-    "question_hi": "परमाणु विखंडन रिएक्टर में तीव्र गति वाले न्यूट्रॉनों की गति धीमी करने के लिए मंदक (Moderator) के रूप में किसका उपयोग किया जाता है?",
-    "options_en": [
-      "Cadmium or Boron rods",
-      "Liquid Sodium",
-      "Heavy Water (D₂O) or Graphite",
-      "Uranium-238"
-    ],
-    "options_hi": [
-      "कैडमियम या बोरॉन की छड़ें",
-      "द्रव सोडियम",
-      "भारी जल (D₂O) या ग्रेफाइट",
-      "यूरेनियम-238"
-    ],
-    "correct_option": 2,
-    "explanation_en": "Heavy water (D₂O) & Graphite act as Moderators (slow neutrons). Cadmium/Boron rods act as Control Rods (absorb neutrons). Liquid sodium is a coolant.",
-    "explanation_hi": "भारी जल (D₂O) और ग्रेफाइट न्यूट्रॉन को धीमा करने (मंदक) के लिए प्रयुक्त होते हैं, जबकि कैडमियम/बोरॉन छड़ें न्यूट्रॉन अवशोषित (नियंत्रक) करती हैं।",
-    "shortcut_en": "Moderator = D2O / Graphite; Control Rods = Cadmium / Boron.",
-    "shortcut_hi": "मंदक = भारी जल/ग्रेफाइट; नियंत्रक छड़ = कैडमियम/बोरॉन।",
-    "formula_text": "Moderator (Slow n) = D₂O/Graphite | Control (Absorb n) = Cd/B",
-    "est_time_sec": 40,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Atomic Structure, Acids, Bases & Metals",
-    "topic_name": "pH Scale Neutrality & Lemon Acid",
-    "difficulty": "easy",
-    "question_en": "Which organic acid is naturally abundant in lemons and citrus fruits?",
-    "question_hi": "नींबू और खट्टे फलों में मुख्य रूप से कौन-सा कार्बनिक अम्ल पाया जाता है?",
-    "options_en": [
-      "Citric acid",
-      "Acetic acid",
-      "Tartaric acid",
-      "Lactic acid"
-    ],
-    "options_hi": [
-      "सिट्रिक अम्ल",
-      "एसिटिक अम्ल",
-      "टार्टरिक अम्ल",
-      "लैक्टिक अम्ल"
-    ],
-    "correct_option": 0,
-    "explanation_en": "Citrus fruits/lemons = Citric acid; Vinegar = Acetic acid; Tamarind/Grapes = Tartaric acid; Curd = Lactic acid; Ant sting = Formic/Methanoic acid.",
-    "explanation_hi": "खट्टे फलों में सिट्रिक अम्ल होता है। (सिरका = एसिटिक; इमली = टार्टरिक; दही = लैक्टिक; चींटी डंक = फॉर्मिक अम्ल)।",
-    "shortcut_en": "Citrus = Citric; Vinegar = Acetic; Curd = Lactic.",
-    "shortcut_hi": "नींबू = सिट्रिक अम्ल।",
-    "formula_text": "Acid Sources: Lemon(Citric), Vinegar(Acetic), Tamarind(Tartaric)",
-    "est_time_sec": 20,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Atomic Structure, Acids, Bases & Metals",
-    "topic_name": "Liquid Metal & Non-Metal at Room Temp",
-    "difficulty": "easy",
-    "question_en": "Which among the following non-metals exists as a liquid at standard room temperature?",
-    "question_hi": "निम्नलिखित में से कौन-सी अधातु (Non-metal) सामान्य कमरे के तापमान पर द्रव अवस्था में पाई जाती है?",
-    "options_en": [
-      "Mercury",
-      "Chlorine",
-      "Bromine",
-      "Gallium"
-    ],
-    "options_hi": [
-      "पारा (Mercury)",
-      "क्लोरीन",
-      "ब्रोमीन (Bromine)",
-      "गैलियम"
-    ],
-    "correct_option": 2,
-    "explanation_en": "Bromine is the only non-metal that is liquid at room temperature. Mercury is the only metal that is liquid at room temperature.",
-    "explanation_hi": "ब्रोमीन कमरे के तापमान पर द्रव अवस्था में पाई जाने वाली एकमात्र अधातु है, जबकि पारा एकमात्र द्रव धातु है।",
-    "shortcut_en": "Liquid Non-Metal = Bromine; Liquid Metal = Mercury.",
-    "shortcut_hi": "द्रव अधातु = ब्रोमीन; द्रव धातु = पारा।",
-    "formula_text": "Liquid at 25°C: Br₂ (Non-metal) & Hg (Metal)",
-    "est_time_sec": 20,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Atomic Structure, Acids, Bases & Metals",
-    "topic_name": "Baking Soda & Washing Soda Formulas",
-    "difficulty": "easy",
-    "question_en": "What is the chemical name of Baking Soda (NaHCO₃)?",
-    "question_hi": "बेकिंग सोडा (NaHCO₃) का रासायनिक नाम क्या है?",
-    "options_en": [
-      "Sodium carbonate",
-      "Calcium oxychloride",
-      "Sodium bicarbonate (Sodium hydrogen carbonate)",
-      "Sodium hydroxide"
-    ],
-    "options_hi": [
-      "सोडियम कार्बोनेट",
-      "कैल्शियम ऑक्सीक्लोराइड",
-      "सोडियम बाइकार्बोनेट (सोडियम हाइड्रोजन कार्बोनेट)",
-      "सोडियम हाइड्रॉक्साइड"
-    ],
-    "correct_option": 2,
-    "explanation_en": "Baking soda = NaHCO₃ (Sodium bicarbonate). Washing soda = Na₂CO₃·10H₂O (Sodium carbonate decahydrate). Bleaching powder = CaOCl₂.",
-    "explanation_hi": "बेकिंग सोडा (खाने का सोडा) NaHCO₃ अर्थात सोडियम बाइकार्बोनेट है। (धोने का सोडा = Na₂CO₃·10H₂O)।",
-    "shortcut_en": "\"B\" for Baking = \"B\" for Bicarbonate (NaHCO3).",
-    "shortcut_hi": "Baking = Bicarbonate (NaHCO₃)।",
-    "formula_text": "Baking Soda: NaHCO₃ | Washing Soda: Na₂CO₃·10H₂O",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Atomic Structure, Acids, Bases & Metals",
-    "topic_name": "Alloys (Brass vs Bronze vs Solder)",
-    "difficulty": "moderate",
-    "question_en": "Brass (पीतल) is an alloy composed mainly of which two metals?",
-    "question_hi": "पीतल (Brass) मुख्य रूप से किन दो धातुओं की मिश्रधातु है?",
-    "options_en": [
-      "Copper and Zinc",
-      "Copper and Tin",
-      "Lead and Tin",
-      "Iron and Chromium"
-    ],
-    "options_hi": [
-      "ताँबा और जस्ता (Copper + Zinc)",
-      "ताँबा और टिन",
-      "सीसा और टिन",
-      "लोहा और क्रोमियम"
-    ],
-    "correct_option": 0,
-    "explanation_en": "Brass = Copper + Zinc (\"पीताजी\" = पीतल = ताँबा + जिंक). Bronze = Copper + Tin. Solder = Lead + Tin.",
-    "explanation_hi": "पीतल (Brass) = ताँबा (Cu) + जस्ता (Zn)। (कांसा = ताँबा + टिन; टांका/Solder = सीसा + टिन)।",
-    "shortcut_en": "BraSS = Cu + Zn (\"Z\"); BronZe = Cu + Sn (Wait avoid Z confusion: \"पीताजी\" = पीतल -> ताँबा + जिंक).",
-    "shortcut_hi": "ट्रिक \"पीताजी\" = पीतल -> ताँबा + जिंक।",
-    "formula_text": "Brass: Cu+Zn | Bronze: Cu+Sn | Solder: Pb+Sn",
-    "est_time_sec": 30,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Atomic Structure, Acids, Bases & Metals",
-    "topic_name": "Subatomic Particles & Discoverers",
-    "difficulty": "moderate",
-    "question_en": "Who discovered the Neutron in 1932?",
-    "question_hi": "1932 में न्यूट्रॉन (Neutron) की खोज किसने की थी?",
-    "options_en": [
-      "J. J. Thomson",
-      "James Chadwick",
-      "Ernest Rutherford",
-      "Eugen Goldstein"
-    ],
-    "options_hi": [
-      "जे. जे. थॉमसन",
-      "जेम्स चैडविक",
-      "अर्नेस्ट रदरफोर्ड",
-      "यूजीन गोल्डस्टीन"
-    ],
-    "correct_option": 1,
-    "explanation_en": "Electron = J. J. Thomson; Proton = Goldstein/Rutherford (named by Rutherford); Neutron = James Chadwick (1932).",
-    "explanation_hi": "इलेक्ट्रॉन = थॉमसन; प्रोटॉन = गोल्डस्टीन/रदरफोर्ड; न्यूट्रॉन = जेम्स चैडविक (1932)।",
-    "shortcut_en": "\"ईंट पर नाच\" -> Electron(Thomson), Proton(Rutherford), Neutron(Chadwick).",
-    "shortcut_hi": "ट्रिक \"ईंट पर नाच\" -> न्यूट्रॉन = चैडविक।",
-    "formula_text": "e-(Thomson), p+(Rutherford/Goldstein), n0(Chadwick 1932)",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Atomic Structure, Acids, Bases & Metals",
-    "topic_name": "Aqua Regia Royal Water Ratio",
-    "difficulty": "moderate",
-    "question_en": "Aqua Regia (\"Royal Water\"), capable of dissolving noble metals like Gold and Platinum, is a freshly prepared mixture of concentrated HCl and concentrated HNO₃ in which volume ratio?",
-    "question_hi": "सोना और प्लैटिनम जैसी उत्कृष्ट धातुओं को घोलने में सक्षम \"अम्लराज\" (Aqua Regia) सांद्र HCl और सांद्र HNO₃ के किस आयतन अनुपात का मिश्रण है?",
-    "options_en": [
-      "1 : 3",
-      "2 : 1",
-      "1 : 1",
-      "3 : 1"
-    ],
-    "options_hi": [
-      "1 : 3",
-      "2 : 1",
-      "1 : 1",
-      "3 : 1"
-    ],
-    "correct_option": 3,
-    "explanation_en": "Aqua Regia = 3 parts concentrated HCl + 1 part concentrated HNO₃.",
-    "explanation_hi": "अम्लराज (Aqua Regia) में 3 भाग सांद्र हाइड्रोक्लोरिक अम्ल (HCl) तथा 1 भाग सांद्र नाइट्रिक अम्ल (HNO₃) होता है।",
-    "shortcut_en": "HCl (3 letters) : HNO3 -> 3 : 1.",
-    "shortcut_hi": "3 HCl : 1 HNO₃।",
-    "formula_text": "Aqua Regia = 3 HCl : 1 HNO₃",
-    "est_time_sec": 30,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Atomic Structure, Acids, Bases & Metals",
-    "topic_name": "Galvanization of Iron",
-    "difficulty": "moderate",
-    "question_en": "In the process of \"Galvanization\" to protect iron from rusting, iron is coated with a thin layer of which metal?",
-    "question_hi": "लोहे को जंग से बचाने के लिए \"यशदलेपन\" (Galvanization) की प्रक्रिया में किस धातु की परत चढ़ाई जाती है?",
-    "options_en": [
-      "Tin",
-      "Aluminium",
-      "Zinc",
-      "Copper"
-    ],
-    "options_hi": [
-      "टिन",
-      "एल्युमीनियम",
-      "जस्ता (Zinc)",
-      "ताँबा"
-    ],
-    "correct_option": 2,
-    "explanation_en": "Galvanization coats steel/iron with Zinc (Zn), which acts as a sacrificial anode against rusting.",
-    "explanation_hi": "गैल्वनाइजेशन (यशदलेपन) में लोहे पर जस्ते (Zinc) की सुरक्षात्मक परत चढ़ाई जाती है।",
-    "shortcut_en": "Galvanization = Zinc coating.",
-    "shortcut_hi": "यशदलेपन / गैल्वनीकरण = जस्ता (Zinc)।",
-    "formula_text": "Galvanization -> Zinc (Zn) sacrificial layer",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Atomic Structure, Acids, Bases & Metals",
-    "topic_name": "Plaster of Paris & Gypsum Formula",
-    "difficulty": "moderate",
-    "question_en": "What is the chemical formula of Plaster of Paris (POP), prepared by heating Gypsum at 373 K?",
-    "question_hi": "जिप्सम को 373 K पर गर्म करके प्राप्त किए जाने वाले प्लास्टर ऑफ पेरिस (POP) का रासायनिक सूत्र क्या है?",
-    "options_en": [
-      "CaSO₄·2H₂O",
-      "CaSO₄·½H₂O",
-      "CaCO₃",
-      "Ca(OH)₂"
-    ],
-    "options_hi": [
-      "CaSO₄·2H₂O",
-      "CaSO₄·½H₂O",
-      "CaCO₃",
-      "Ca(OH)₂"
-    ],
-    "correct_option": 1,
-    "explanation_en": "Gypsum = CaSO₄·2H₂O. Heating at 373 K (100°C) removes 1.5 H₂O, yielding Calcium sulphate hemihydrate (POP): CaSO₄·½H₂O.",
-    "explanation_hi": "जिप्सम (CaSO₄·2H₂O) को 373 K पर गर्म करने से प्लास्टर ऑफ पेरिस (CaSO₄·½H₂O) बनता है।",
-    "shortcut_en": "Gypsum = 2 H2O; POP = Half (1/2) H2O.",
-    "shortcut_hi": "जिप्सम = 2H₂O; POP = ½H₂O।",
-    "formula_text": "Gypsum (CaSO₄·2H₂O) -> POP (CaSO₄·½H₂O) + 1.5 H₂O",
+    "explanation_en": "A dangling participle occurs because \"a wallet\" was not walking down the street! Correct form: \"While Ramesh was walking down the quiet street, he found a wallet...\".",
+    "explanation_hi": "वाक्य की शुरुआत में \"Walking down...\" का कर्ता स्पष्ट नहीं है; बटुआ (wallet) सड़क पर नहीं चल रहा था। सही: \"Walking down..., Ramesh found a wallet...\"।",
+    "shortcut_en": "Subject of main clause must match the participial action.",
+    "shortcut_hi": "वाक्य का कर्ता वही होना चाहिए जो क्रिया कर रहा हो।",
+    "formula_text": "Participle Phrase Must Modify Main Subject",
     "est_time_sec": 35,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
+      "ssc-chsl"
     ]
   },
   {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Atomic Structure, Acids, Bases & Metals",
-    "topic_name": "Quantum / Isotope vs Isobar Distinction",
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "Grammar & Error Detection",
+    "topic_name": "Look Forward To + Gerund",
     "difficulty": "hard",
-    "question_en": "Atoms of different chemical elements having different atomic numbers (Z) but the SAME mass number (A) are known as what?",
-    "question_hi": "विभिन्न रासायनिक तत्वों के ऐसे परमाणु जिनकी परमाणु संख्या (Z) भिन्न हो लेकिन द्रव्यमान संख्या (A) समान हो, क्या कहलाते हैं?",
+    "question_en": "Select the erroneous segment: \"All selected candidates are looking forward to join the training academy next Monday.\"",
+    "question_hi": "निम्नलिखित वाक्य में अशुद्ध भाग पहचानिए: \"All selected candidates are looking forward to join the training academy next Monday.\"",
     "options_en": [
-      "Isotopes",
-      "Isotones",
-      "Allotropes",
-      "Isobars"
+      "All selected candidates are",
+      "the training academy",
+      "looking forward to join",
+      "next Monday"
     ],
     "options_hi": [
-      "समस्थानिक (Isotopes)",
-      "समन्यूट्रॉनिक (Isotones)",
-      "अपररूप (Allotropes)",
-      "समभारिक (Isobars)"
-    ],
-    "correct_option": 3,
-    "explanation_en": "Isotopes = Same Z (protons), diff A (e.g., C-12, C-14). Isobars = Same Mass Number A, diff Z (e.g., Ar-40, Ca-40). Isotones = Same neutron count (A - Z).",
-    "explanation_hi": "समान परमाणु संख्या = समस्थानिक (Isotopes); समान द्रव्यमान संख्या (भार) = समभारिक (Isobars); समान न्यूट्रॉन = समन्यूट्रॉनिक।",
-    "shortcut_en": "IsoBAR (bar = weight/mass) = Same Mass Number A.",
-    "shortcut_hi": "समभारिक (भार समान) = Isobars।",
-    "formula_text": "Isotope(same Z) | Isobar(same A) | Isotone(same N)",
-    "est_time_sec": 35,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Atomic Structure, Acids, Bases & Metals",
-    "topic_name": "Modern Periodic Table (Henry Moseley)",
-    "difficulty": "hard",
-    "question_en": "The Modern Periodic Law (1913), formulated by Henry Moseley, states that the physical and chemical properties of elements are periodic functions of their what?",
-    "question_hi": "हेनरी मोजले द्वारा प्रतिपादित आधुनिक आवर्त नियम (1913) के अनुसार तत्वों के भौतिक और रासायनिक गुण किसके आवर्ती फलन होते हैं?",
-    "options_en": [
-      "Atomic Numbers",
-      "Atomic Masses",
-      "Neutron Counts",
-      "Valence Electron Radii"
-    ],
-    "options_hi": [
-      "परमाणु क्रमांक (Atomic Number)",
-      "परमाणु द्रव्यमान",
-      "न्यूट्रॉन संख्या",
-      "संयोजकता त्रिज्या"
-    ],
-    "correct_option": 0,
-    "explanation_en": "Mendeleev’s periodic table used Atomic Mass, whereas Henry Moseley’s Modern Periodic Table uses Atomic Number (Z).",
-    "explanation_hi": "मेंडलीफ की आवर्त सारणी परमाणु भार पर थी, जबकि हेनरी मोजले का आधुनिक आवर्त नियम परमाणु क्रमांक (Z) पर आधारित है।",
-    "shortcut_en": "Mendeleev = Mass; Moseley (Modern) = Atomic Number.",
-    "shortcut_hi": "मेंडलीफ = भार; मोजले (आधुनिक) = परमाणु क्रमांक।",
-    "formula_text": "Modern Periodic Table: Groups=18, Periods=7 (by Z)",
-    "est_time_sec": 30,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Human Anatomy, Nutrition & Diseases",
-    "topic_name": "Heart Chambers & Circulatory System",
-    "difficulty": "easy",
-    "question_en": "How many chambers does a normal human heart have?",
-    "question_hi": "एक सामान्य मानव हृदय में कितने कक्ष (Chambers) होते हैं?",
-    "options_en": [
-      "2",
-      "4",
-      "3",
-      "5"
-    ],
-    "options_hi": [
-      "2",
-      "4",
-      "3",
-      "5"
-    ],
-    "correct_option": 1,
-    "explanation_en": "Humans/Mammals & Birds = 4 chambers (2 atria, 2 ventricles). Amphibians & most Reptiles = 3 chambers (Crocodile = exception 4). Fish = 2 chambers.",
-    "explanation_hi": "मानव व स्तनधारियों में 4 कक्ष (2 अलिंद, 2 निलय) होते हैं। (मछली = 2, उभयचर = 3)।",
-    "shortcut_en": "Fish=2, Amphibian/Reptile=3, Bird/Mammal=4.",
-    "shortcut_hi": "मछली 2, उभयचर 3, मनुष्य 4 कक्ष।",
-    "formula_text": "Human Heart: 2 Atria + 2 Ventricles = 4 Chambers",
-    "est_time_sec": 20,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Human Anatomy, Nutrition & Diseases",
-    "topic_name": "Largest Gland & Bile Production",
-    "difficulty": "easy",
-    "question_en": "Which is the largest internal organ and largest gland in the human body, responsible for producing bile?",
-    "question_hi": "मानव शरीर का सबसे बड़ा आंतरिक अंग और सबसे बड़ी ग्रंथि कौन-सी है, जो पित्त रस (Bile) का निर्माण करती है?",
-    "options_en": [
-      "Pancreas",
-      "Thyroid gland",
-      "Spleen",
-      "Liver"
-    ],
-    "options_hi": [
-      "अग्न्याशय",
-      "थायरॉइड ग्रंथि",
-      "प्लीहा (Spleen)",
-      "यकृत (Liver)"
-    ],
-    "correct_option": 3,
-    "explanation_en": "Liver is the largest gland; it produces bile (stored in the Gallbladder) and converts excess ammonia to urea.",
-    "explanation_hi": "यकृत (Liver) शरीर की सबसे बड़ी ग्रंथि है जो पित्त बनाती है (यह पित्ताशय में संचित होता है)।",
-    "shortcut_en": "Largest Gland = Liver; Bile produced by Liver, stored in Gallbladder.",
-    "shortcut_hi": "सबसे बड़ी ग्रंथि = यकृत (Liver)।",
-    "formula_text": "Liver -> Produces Bile | Gallbladder -> Stores Bile",
-    "est_time_sec": 20,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Human Anatomy, Nutrition & Diseases",
-    "topic_name": "Universal Blood Donor & Recipient",
-    "difficulty": "easy",
-    "question_en": "Which blood group is known as the \"Universal Recipient\" for red blood cell transfusions?",
-    "question_hi": "लाल रक्त कणिकाओं के आधान के लिए किस रक्त समूह को \"सार्वभौमिक प्राप्तकर्ता\" (Universal Recipient) कहा जाता है?",
-    "options_en": [
-      "AB Positive (AB+)",
-      "O Negative (O-)",
-      "O Positive (O+)",
-      "B Positive (B+)"
-    ],
-    "options_hi": [
-      "AB पॉजिटिव (AB+)",
-      "O नेगेटिव (O-)",
-      "O पॉजिटिव (O+)",
-      "B पॉजिटिव (B+)"
-    ],
-    "correct_option": 0,
-    "explanation_en": "AB+ lacks anti-A, anti-B, and anti-Rh antibodies, making it the Universal Recipient; O- lacks all A/B/Rh antigens, making it the Universal Donor.",
-    "explanation_hi": "AB+ में कोई एंटीबॉडी नहीं होने से यह सार्वभौमिक प्राप्तकर्ता है, जबकि O- में एंटीजन न होने से यह सार्वभौमिक दाता है।",
-    "shortcut_en": "Donor = O- ; Recipient = AB+.",
-    "shortcut_hi": "दाता = O- ; प्राप्तकर्ता = AB+।",
-    "formula_text": "RBC Transfer: O- (Donor) -> AB+ (Recipient)",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Human Anatomy, Nutrition & Diseases",
-    "topic_name": "Vitamins Deficiency Diseases (B1 / D / K)",
-    "difficulty": "moderate",
-    "question_en": "Which fat-soluble vitamin is essential for proper blood clotting in the human body?",
-    "question_hi": "मानव शरीर में रक्त का थक्का जमने (Blood Clotting) के लिए कौन-सा वसा-घुलनशील विटामिन अनिवार्य है?",
-    "options_en": [
-      "Vitamin A",
-      "Vitamin K",
-      "Vitamin E",
-      "Vitamin B12"
-    ],
-    "options_hi": [
-      "विटामिन A",
-      "विटामिन K",
-      "विटामिन E",
-      "विटामिन B12"
-    ],
-    "correct_option": 1,
-    "explanation_en": "Vitamin K (Phylloquinone) aids prothrombin synthesis for blood clotting. Fat-soluble vitamins: A, D, E, K (\"KEDA\"). Water-soluble: B & C.",
-    "explanation_hi": "विटामिन K रक्त का थक्का जमाने में सहायक है। वसा में घुलनशील विटामिन A, D, E, K हैं, तथा जल में घुलनशील B व C हैं।",
-    "shortcut_en": "K = Klotting (Blood clotting). Fat-soluble = KEDA.",
-    "shortcut_hi": "विटामिन K = रक्त का थक्का।",
-    "formula_text": "Fat-Soluble: A,D,E,K | Water-Soluble: B,C",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Human Anatomy, Nutrition & Diseases",
-    "topic_name": "Insulin Secretion & Pancreas Islets",
-    "difficulty": "moderate",
-    "question_en": "The hormone Insulin, which lowers elevated blood glucose levels, is secreted by which cells of the pancreas?",
-    "question_hi": "रक्त शर्करा के स्तर को कम करने वाला हार्मोन \"इंसुलिन\" अग्न्याशय (Pancreas) की किन कोशिकाओं द्वारा स्रावित होता है?",
-    "options_en": [
-      "Alpha cells of Islets of Langerhans",
-      "Follicular cells of Thyroid",
-      "Beta cells of Islets of Langerhans",
-      "Adrenal Cortex cells"
-    ],
-    "options_hi": [
-      "लैंगरहैंस की अल्फा कोशिकाएँ",
-      "थायरॉइड पुटक कोशिकाएँ",
-      "लैंगरहैंस द्वीपों की बीटा (β) कोशिकाएँ",
-      "अधिवृक्क प्रांतस्था कोशिकाएँ"
+      "All selected candidates are",
+      "the training academy",
+      "looking forward to join",
+      "next Monday"
     ],
     "correct_option": 2,
-    "explanation_en": "In the pancreas, Beta (β) cells secrete Insulin (decreases blood sugar) while Alpha (α) cells secrete Glucagon (increases blood sugar).",
-    "explanation_hi": "अग्न्याशय में लैंगरहैंस की बीटा कोशिकाएँ इंसुलिन (ग्लूकोज कम करती हैं) तथा अल्फा कोशिकाएँ ग्लूकागन स्रावित करती हैं।",
-    "shortcut_en": "Beta = Insulin; Alpha = Glucagon (Mixed/Heterocrine Pancreas).",
-    "shortcut_hi": "बीटा कोशिका = इंसुलिन।",
-    "formula_text": "Pancreas β-cells -> Insulin | α-cells -> Glucagon",
-    "est_time_sec": 35,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Human Anatomy, Nutrition & Diseases",
-    "topic_name": "Functional Unit of Kidney (Nephron)",
-    "difficulty": "moderate",
-    "question_en": "What is the structural and functional filtration unit of the human kidney?",
-    "question_hi": "मानव गुर्दे (Kidney) की संरचनात्मक और कार्यात्मक निस्यंदन इकाई क्या कहलाती है?",
-    "options_en": [
-      "Neuron",
-      "Alveoli",
-      "Glomerulus",
-      "Nephron"
-    ],
-    "options_hi": [
-      "न्यूरॉन",
-      "वायुकोश (Alveoli)",
-      "केशिकागुच्छ",
-      "नेफ्रॉन (Nephron)"
-    ],
-    "correct_option": 3,
-    "explanation_en": "Kidney unit = Nephron (~1 million per kidney); Nervous system unit = Neuron; Lungs gas-exchange unit = Alveoli.",
-    "explanation_hi": "वृक्क (Kidney) की इकाई नेफ्रॉन, तंत्रिका तंत्र की न्यूरॉन तथा फेफड़ों की एल्वियोली (वायुकोश) होती है।",
-    "shortcut_en": "Kidney -> Nephron; Brain -> Neuron; Lungs -> Alveoli.",
-    "shortcut_hi": "किडनी = नेफ्रॉन; मस्तिष्क = न्यूरॉन।",
-    "formula_text": "Kidney: Nephron | Brain: Neuron | Lung: Alveolus",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Human Anatomy, Nutrition & Diseases",
-    "topic_name": "Vector-Borne Protozoan Malaria",
-    "difficulty": "moderate",
-    "question_en": "Malaria is caused by the protozoan Plasmodium and transmitted to humans by which vector?",
-    "question_hi": "मलेरिया रोग प्लाज्मोडियम प्रोटोजोआ के कारण होता है, जिसका वाहक (Vector) कौन है?",
-    "options_en": [
-      "Female Aedes aegypti mosquito",
-      "Female Anopheles mosquito",
-      "Culex mosquito",
-      "Tsetse fly"
-    ],
-    "options_hi": [
-      "मादा एडीज इजिप्टी मच्छर",
-      "मादा एनोफिलीज मच्छर",
-      "क्यूलेक्स मच्छर",
-      "सी-सी मक्खी"
-    ],
-    "correct_option": 1,
-    "explanation_en": "Female Anopheles transmits Malaria (Plasmodium); Aedes aegypti transmits Dengue/Chikungunya/Zika; Culex transmits Filariasis.",
-    "explanation_hi": "मादा एनोफिलीज मलेरिया की वाहक है, जबकि एडीज मच्छर डेंगू/चिकनगुनिया फैलाता है।",
-    "shortcut_en": "Anopheles = Malaria; Aedes = Dengue.",
-    "shortcut_hi": "एनोफिलीज = मलेरिया; एडीज = डेंगू।",
-    "formula_text": "Plasmodium (Protozoa) -> Female Anopheles",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Human Anatomy, Nutrition & Diseases",
-    "topic_name": "Salivary Amylase Starch Digestion",
-    "difficulty": "moderate",
-    "question_en": "Human digestion of carbohydrates begins right in the mouth due to the action of which enzyme in saliva?",
-    "question_hi": "मानव शरीर में कार्बोहाइड्रेट का पाचन मुख से ही लार में उपस्थित किस एंजाइम की क्रिया से शुरू हो जाता है?",
-    "options_en": [
-      "Salivary Amylase (Ptyalin)",
-      "Pepsin",
-      "Trypsin",
-      "Lipase"
-    ],
-    "options_hi": [
-      "लार एमाइलेज (टायलिन)",
-      "पेप्सिन",
-      "ट्रिप्सिन",
-      "लाइपेज"
-    ],
-    "correct_option": 0,
-    "explanation_en": "Salivary Amylase (Ptyalin) converts starch into maltose inside the mouth. Pepsin & Trypsin digest proteins; Lipase digests fats.",
-    "explanation_hi": "लार में मौजूद एमाइलेज (टायलिन) मुंह में स्टार्च को माल्टोज में बदलता है। (पेप्सिन/ट्रिप्सिन प्रोटीन व लाइपेज वसा पचाते हैं)।",
-    "shortcut_en": "Mouth Starch = Ptyalin/Amylase; Stomach Protein = Pepsin.",
-    "shortcut_hi": "मुख में स्टार्च पाचन = टायलिन (एमाइलेज)।",
-    "formula_text": "Starch --(Amylase)--> Maltose",
+    "explanation_en": "In fixed prepositional phrases like \"look forward to\", \"be accustomed to\", \"be used to\", and \"with a view to\", \"to\" is a preposition requiring a gerund (-ing): \"looking forward to joining\".",
+    "explanation_hi": "\"look forward to\", \"with a view to\", \"used to\" के बाद क्रिया का -ing (Gerund) रूप आता है; अतः \"to joining\" सही होगा।",
+    "shortcut_en": "look forward to / addicted to / with a view to + V-ing.",
+    "shortcut_hi": "look forward to + joining (V-ing)।",
+    "formula_text": "Prepositional \"to\" Phrases + V-ing",
     "est_time_sec": 30,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
+      "ssc-chsl"
     ]
   },
   {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Human Anatomy, Nutrition & Diseases",
-    "topic_name": "RBC Life Span & Graveyard Spleen",
-    "difficulty": "hard",
-    "question_en": "What is the average lifespan of human Red Blood Cells (RBCs / Erythrocytes), and which organ is called the \"Graveyard of RBCs\"?",
-    "question_hi": "मानव लाल रक्त कणिकाओं (RBC) का औसत जीवनकाल कितना होता है और किस अंग को \"RBC का कब्रिस्तान\" कहा जाता है?",
-    "options_en": [
-      "90 days; Bone Marrow",
-      "120 days; Liver",
-      "10 days; Lymph Nodes",
-      "120 days; Spleen"
-    ],
-    "options_hi": [
-      "90 दिन; अस्थिमज्जा",
-      "120 दिन; यकृत",
-      "10 दिन; लसीका ग्रंथि",
-      "120 दिन; प्लीहा (Spleen)"
-    ],
-    "correct_option": 3,
-    "explanation_en": "Mature RBCs (enucleated in humans) live ~120 days; they are formed in Red Bone Marrow and broken down primarily in the Spleen (\"Graveyard of RBCs\").",
-    "explanation_hi": "मानव RBC का जीवनकाल लगभग 120 दिन होता है; इनका निर्माण अस्थिमज्जा में तथा विनाश प्लीहा (Spleen) में होता है।",
-    "shortcut_en": "RBC Birth = Bone Marrow; Life = 120 days; Graveyard = Spleen.",
-    "shortcut_hi": "120 दिन जीवनकाल; कब्रिस्तान = प्लीहा।",
-    "formula_text": "RBC: Life ~120d | Birth: Bone Marrow | Breakdown: Spleen",
-    "est_time_sec": 35,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Human Anatomy, Nutrition & Diseases",
-    "topic_name": "Smallest Bone & Cranial Nerves",
-    "difficulty": "hard",
-    "question_en": "In the human body, which gland is known as the \"Master Gland\" because its secretions regulate most other endocrine glands (while itself being controlled by the Hypothalamus)?",
-    "question_hi": "मानव शरीर की किस ग्रंथि को \"मास्टर ग्रंथि\" कहा जाता है क्योंकि इसके स्राव अधिकांश अन्य अंतःस्रावी ग्रंथियों को नियंत्रित करते हैं?",
-    "options_en": [
-      "Thyroid gland",
-      "Pineal gland",
-      "Pituitary gland",
-      "Thymus gland"
-    ],
-    "options_hi": [
-      "थायरॉइड ग्रंथि",
-      "पीनियल ग्रंथि",
-      "पीयूष ग्रंथि (Pituitary)",
-      "थाइमस ग्रंथि"
-    ],
-    "correct_option": 2,
-    "explanation_en": "The Pituitary gland (base of brain) controls Thyroid, Adrenal, and Gonads via trophic hormones, earning the title \"Master Gland\" (Hypothalamus = Master of Master).",
-    "explanation_hi": "मस्तिष्क के आधार पर स्थित पीयूष (पिट्यूटरी) ग्रंथि अन्य अंतःस्रावी ग्रंथियों को नियंत्रित करती है; हाइपोथैलेमस इसे नियंत्रित करता है।",
-    "shortcut_en": "Master Gland = Pituitary; Master of Master = Hypothalamus.",
-    "shortcut_hi": "मास्टर ग्रंथि = पीयूष ग्रंथि।",
-    "formula_text": "Hypothalamus -> Pituitary (Master) -> Target Glands",
-    "est_time_sec": 30,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Cell Biology, Genetics & Plant Kingdom",
-    "topic_name": "Powerhouse & Suicidal Bags Organelles",
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "Subject-Verb Agreement & Tenses",
+    "topic_name": "Paired Idiomatic Subjects",
     "difficulty": "easy",
-    "question_en": "Which cell organelle is known as the \"Powerhouse of the Cell\" because it generates ATP via cellular respiration?",
-    "question_hi": "कोशिका के किस अंगक को कोशिकीय श्वसन द्वारा ATP उत्पन्न करने के कारण \"कोशिका का पावरहाउस\" कहा जाता है?",
+    "question_en": "Choose the correct verb to complete the sentence: \"Slow and steady ____ the race.\"",
+    "question_hi": "रिक्त स्थान भरने के लिए सही क्रिया चुनिए: \"Slow and steady ____ the race.\"",
     "options_en": [
-      "Mitochondria",
-      "Lysosome",
-      "Golgi Apparatus",
-      "Ribosome"
+      "win",
+      "have won",
+      "are winning",
+      "wins"
     ],
     "options_hi": [
-      "माइटोकॉन्ड्रिया",
-      "लाइसोसोम",
-      "गॉल्जीकाय",
-      "राइबोसोम"
+      "win",
+      "have won",
+      "are winning",
+      "wins"
     ],
-    "correct_option": 0,
-    "explanation_en": "Mitochondria produce ATP (energy currency). Lysosomes = Suicidal Bags; Ribosomes = Protein Factories.",
-    "explanation_hi": "माइटोकॉन्ड्रिया ऊर्जा (ATP) बनाते हैं। (लाइसोसोम = आत्महत्या की थैली; राइबोसोम = प्रोटीन फैक्ट्री)।",
-    "shortcut_en": "Mitochondria=Powerhouse | Lysosome=Suicide Bag | Ribosome=Protein.",
-    "shortcut_hi": "पावरहाउस = माइटोकॉन्ड्रिया।",
-    "formula_text": "Mitochondria -> Cellular Respiration -> ATP",
+    "correct_option": 3,
+    "explanation_en": "When two singular nouns/adjectives joined by \"and\" express a single unified idea (slow and steady, bread and butter, horse and carriage), they take a singular verb -> \"wins\".",
+    "explanation_hi": "जब \"and\" से जुड़े दो शब्द एक ही विचार या इकाई का बोध कराते हैं, तो उनके साथ एकवचन क्रिया (\"wins\") आती है।",
+    "shortcut_en": "Unified idiomatic pair = Singular verb (wins).",
+    "shortcut_hi": "एकल विचार दर्शाने वाले युग्म के साथ एकवचन क्रिया (wins)।",
+    "formula_text": "Single-Idea Compound Subject + Singular Verb",
     "est_time_sec": 20,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
+      "ssc-chsl"
     ]
   },
   {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Cell Biology, Genetics & Plant Kingdom",
-    "topic_name": "Xylem vs Phloem Plant Transport",
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "Subject-Verb Agreement & Tenses",
+    "topic_name": "Present Perfect Continuous (Since/For)",
     "difficulty": "easy",
-    "question_en": "In vascular plants, which conducting tissue transports water and dissolved minerals upward from the roots to the leaves?",
-    "question_hi": "संवहनी पौधों में कौन-सा ऊतक जड़ों से पत्तियों तक जल और घुले खनिज लवणों का संवहन करता है?",
+    "question_en": "Fill in the blank with the right tense: \"Vikram ____ in this public library since 9:00 AM.\"",
+    "question_hi": "सही काल (Tense) से रिक्त स्थान भरिए: \"Vikram ____ in this public library since 9:00 AM.\"",
     "options_en": [
-      "Phloem",
-      "Xylem",
-      "Parenchyma",
-      "Sclerenchyma"
+      "is studying",
+      "has been studying",
+      "studies",
+      "was study"
     ],
     "options_hi": [
-      "फ्लोएम (Phloem)",
-      "जाइलम (Xylem)",
-      "पैरेन्काइमा",
-      "स्क्लेरेन्काइमा"
+      "is studying",
+      "has been studying",
+      "studies",
+      "was study"
     ],
     "correct_option": 1,
-    "explanation_en": "Xylem transports Water (जाइलम = जल); Phloem transports Food (फ्लोएम = फल/भोजन) bidirectionally.",
-    "explanation_hi": "जाइलम जल एवं खनिजों का ऊपर की ओर संवहन करता है, जबकि फ्लोएम पत्तियों में बने भोजन का परिवहन करता है।",
-    "shortcut_en": "\"ज\" से जाइलम = \"ज\" से जल; \"फ\" से फ्लोएम = \"फ\" से फल/भोजन।",
-    "shortcut_hi": "जाइलम = जल; फ्लोएम = भोजन।",
-    "formula_text": "Xylem -> Water (unidirectional) | Phloem -> Food (bidirectional)",
+    "explanation_en": "An action that started at a definite point in the past (\"since 9:00 AM\") and continues into the present requires Present Perfect Continuous -> \"has been studying\".",
+    "explanation_hi": "\"since 9:00 AM\" (निश्चित समय से अब तक जारी क्रिया) के साथ Present Perfect Continuous (\"has been studying\") प्रयुक्त होता है।",
+    "shortcut_en": "Since / For + ongoing into present -> has/have been + V-ing.",
+    "shortcut_hi": "Since + जारी कार्य -> has been studying।",
+    "formula_text": "has/have been + V-ing + since/for",
     "est_time_sec": 20,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
+      "ssc-chsl"
     ]
   },
   {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Cell Biology, Genetics & Plant Kingdom",
-    "topic_name": "Photosynthesis Element & Gas Exchange",
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "Subject-Verb Agreement & Tenses",
+    "topic_name": "Each / Every Distributive Subject",
     "difficulty": "easy",
-    "question_en": "Which metal atom sits at the centre of the Chlorophyll molecule essential for photosynthesis?",
-    "question_hi": "प्रकाश संश्लेषण के लिए आवश्यक क्लोरोफिल (पर्णहरित) अणु के केंद्र में कौन-सा धातु परमाणु स्थित होता है?",
+    "question_en": "Fill in the blank: \"Each of the three shortlisted applicants ____ asked to submit original certificates.\"",
+    "question_hi": "रिक्त स्थान भरिए: \"Each of the three shortlisted applicants ____ asked to submit original certificates.\"",
     "options_en": [
-      "Iron (Fe)",
-      "Magnesium (Mg)",
-      "Copper (Cu)",
-      "Cobalt (Co)"
+      "was",
+      "were",
+      "have been",
+      "are"
     ],
     "options_hi": [
-      "लोहा (Fe)",
-      "मैग्नीशियम (Mg)",
-      "ताँबा (Cu)",
-      "कोबाल्ट (Co)"
+      "was",
+      "were",
+      "have been",
+      "are"
     ],
-    "correct_option": 1,
-    "explanation_en": "Chlorophyll -> Magnesium (Mg); Haemoglobin -> Iron (Fe); Vitamin B12 -> Cobalt (Co).",
-    "explanation_hi": "क्लोरोफिल में मैग्नीशियम (Mg), हीमोग्लोबिन में लोहा (Fe), और विटामिन B12 में कोबाल्ट (Co) होता है।",
-    "shortcut_en": "Chlorophyll = Mg; Haemoglobin = Fe; Vit B12 = Co.",
-    "shortcut_hi": "क्लोरोफिल = मैग्नीशियम (Mg)।",
-    "formula_text": "Metal Cores: Chlorophyll(Mg), Haemoglobin(Fe), B12(Co)",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Cell Biology, Genetics & Plant Kingdom",
-    "topic_name": "Human Chromosomes & Sex Determination",
-    "difficulty": "moderate",
-    "question_en": "How many pairs of chromosomes are found in a normal human diploid somatic cell?",
-    "question_hi": "एक सामान्य मानव द्विगुणित दैहिक कोशिका में कुल कितने जोड़ी गुणसूत्र (Chromosomes) पाए जाते हैं?",
-    "options_en": [
-      "22 pairs (44 chromosomes)",
-      "24 pairs (48 chromosomes)",
-      "21 pairs (42 chromosomes)",
-      "23 pairs (46 chromosomes)"
-    ],
-    "options_hi": [
-      "22 जोड़ी (44 गुणसूत्र)",
-      "24 जोड़ी (48 गुणसूत्र)",
-      "21 जोड़ी (42 गुणसूत्र)",
-      "23 जोड़ी (46 गुणसूत्र)"
-    ],
-    "correct_option": 3,
-    "explanation_en": "Humans have 23 pairs = 46 chromosomes: 22 pairs of Autosomes + 1 pair of Sex chromosomes (XX female, XY male).",
-    "explanation_hi": "मनुष्य में 23 जोड़ी (कुल 46) गुणसूत्र होते हैं: 22 जोड़ी कायिक (Autosomes) और 1 जोड़ी लिंग गुणसूत्र।",
-    "shortcut_en": "23 pairs = 46 total (22 autosomes + 1 sex pair).",
-    "shortcut_hi": "23 जोड़ी = 46 गुणसूत्र।",
-    "formula_text": "46 = 44 Autosomes + XX/XY",
+    "correct_option": 0,
+    "explanation_en": "Indefinite distributives like \"Each\", \"Everyone\", \"Either\", and \"Neither\" take a singular verb even when followed by \"of + plural noun\" -> \"was\".",
+    "explanation_hi": "\"Each of + बहुवचन संज्ञा\" के साथ मुख्य कर्ता \"Each\" होने के कारण सदैव एकवचन क्रिया (\"was\") का प्रयोग होता है।",
+    "shortcut_en": "Each / Neither / Either of + Plural Noun + Singular Verb.",
+    "shortcut_hi": "Each of के साथ एकवचन क्रिया (was)।",
+    "formula_text": "Each / Every / Either of + Plural Noun -> Singular Verb",
     "est_time_sec": 20,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
+      "ssc-chsl"
     ]
   },
   {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Cell Biology, Genetics & Plant Kingdom",
-    "topic_name": "Semi-Autonomous DNA Organelles",
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "Subject-Verb Agreement & Tenses",
+    "topic_name": "Two-Action Past Sequence",
     "difficulty": "moderate",
-    "question_en": "Apart from the cell Nucleus, which two organelles in eukaryotic plant cells contain their own circular DNA and ribosomes?",
-    "question_hi": "कोशिका केंद्रक (Nucleus) के अतिरिक्त, यूकैरियोटिक पादप कोशिका के किन दो अंगकों में स्वयं का DNA और राइबोसोम पाया जाता है?",
+    "question_en": "Complete the sentence properly: \"By the time we reached the railway platform, the express train ____.\"",
+    "question_hi": "रिक्त स्थान की पूर्ति सही विकल्प से कीजिए: \"By the time we reached the railway platform, the express train ____.\"",
     "options_en": [
-      "Mitochondria and Plastids (Chloroplasts)",
-      "Golgi bodies and Lysosomes",
-      "Endoplasmic Reticulum and Vacuoles",
-      "Centrosomes and Peroxisomes"
+      "already left",
+      "has already left",
+      "had already left",
+      "was leaving"
     ],
     "options_hi": [
-      "माइटोकॉन्ड्रिया और लवक (क्लोरोप्लास्ट)",
-      "गॉल्जीकाय और लाइसोसोम",
-      "अंतःप्रद्रव्यी जालिका और रसधानी",
-      "तारककाय और परऑक्सीसोम"
-    ],
-    "correct_option": 0,
-    "explanation_en": "Mitochondria and Plastids/Chloroplasts are semi-autonomous organelles possessing their own DNA and 70S ribosomes.",
-    "explanation_hi": "माइटोकॉन्ड्रिया और लवक (प्लास्टिड/क्लोरोप्लास्ट) अर्ध-स्वायत्त अंगक हैं जिनमें स्वयं का DNA और 70S राइबोसोम होता है।",
-    "shortcut_en": "Semi-autonomous DNA organelles = Mitochondria + Chloroplast/Plastids.",
-    "shortcut_hi": "स्वयं का DNA = माइटोकॉन्ड्रिया व लवक।",
-    "formula_text": "Own DNA: Nucleus + Mitochondria + Plastids",
-    "est_time_sec": 35,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Cell Biology, Genetics & Plant Kingdom",
-    "topic_name": "Bryophytes Amphibians of Plant Kingdom",
-    "difficulty": "moderate",
-    "question_en": "Which division of the Plant Kingdom is called the \"Amphibians of the Plant Kingdom\" because they grow on land but require water for fertilization?",
-    "question_hi": "पादप जगत के किस वर्ग को \"पादप जगत का उभयचर\" (Amphibians of Plant Kingdom) कहा जाता है क्योंकि उन्हें निषेचन के लिए जल आवश्यक होता है?",
-    "options_en": [
-      "Thallophyta",
-      "Pteridophyta",
-      "Bryophyta",
-      "Gymnosperms"
-    ],
-    "options_hi": [
-      "थैलोफाइटा",
-      "टेरिडोफाइटा",
-      "ब्रायोफाइटा (Bryophyta)",
-      "जिम्नोस्पर्म"
+      "already left",
+      "has already left",
+      "had already left",
+      "was leaving"
     ],
     "correct_option": 2,
-    "explanation_en": "Bryophytes (mosses, liverworts like Riccia/Marchantia) live in moist soil but depend on water for sperm motility during sexual reproduction.",
-    "explanation_hi": "ब्रायोफाइटा (जैसे मॉस) भूमि पर उगते हैं किंतु लैंगिक जनन में निषेचन हेतु जल पर निर्भर रहते हैं।",
-    "shortcut_en": "Amphibians of Plant Kingdom = Bryophytes (Mosses).",
-    "shortcut_hi": "पादप उभयचर = ब्रायोफाइटा।",
-    "formula_text": "Thallophyta(Algae) -> Bryophyta(Amphibians) -> Pteridophyta(1st Vascular)",
-    "est_time_sec": 30,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Cell Biology, Genetics & Plant Kingdom",
-    "topic_name": "Cellulose vs Chitin Cell Wall",
-    "difficulty": "moderate",
-    "question_en": "What is the main structural polysaccharide found in the cell wall of Fungi (unlike Plant cell walls made of Cellulose)?",
-    "question_hi": "कवकों (Fungi) की कोशिका भित्ति मुख्यतः किस जटिल शर्करा की बनी होती है (जबकि पादप भित्ति सेलुलोज की होती है)?",
-    "options_en": [
-      "Peptidoglycan",
-      "Chitin",
-      "Lignin",
-      "Glycogen"
-    ],
-    "options_hi": [
-      "पेप्टिडोग्लाइकन",
-      "काइटिन (Chitin)",
-      "लिग्निन",
-      "ग्लाइकोजन"
-    ],
-    "correct_option": 1,
-    "explanation_en": "Plant cell wall = Cellulose; Fungi cell wall = Chitin (food stored as Glycogen); Bacteria cell wall = Peptidoglycan.",
-    "explanation_hi": "कवक की कोशिका भित्ति काइटिन (Chitin), पादपों की सेलुलोज तथा जीवाणुओं की पेप्टिडोग्लाइकन की बनी होती है।",
-    "shortcut_en": "Plant=Cellulose | Fungi=Chitin | Bacteria=Peptidoglycan.",
-    "shortcut_hi": "कवक भित्ति = काइटिन।",
-    "formula_text": "Cell Walls: Plants(Cellulose), Fungi(Chitin), Bacteria(Peptidoglycan)",
-    "est_time_sec": 30,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Cell Biology, Genetics & Plant Kingdom",
-    "topic_name": "Nitrogen Fixation Rhizobium Symbiosis",
-    "difficulty": "moderate",
-    "question_en": "Which symbiotic bacterium resides in the root nodules of leguminous plants to fix atmospheric nitrogen?",
-    "question_hi": "दलहनी पौधों की जड़ों की गांठों में रहकर वायुमंडलीय नाइट्रोजन का स्थिरीकरण करने वाला सहजीवी जीवाणु कौन-सा है?",
-    "options_en": [
-      "Lactobacillus",
-      "Pseudomonas",
-      "Rhizobium",
-      "Nitrosomonas"
-    ],
-    "options_hi": [
-      "लैक्टोबैसिलस",
-      "स्यूडोमोनास",
-      "राइजोबियम (Rhizobium)",
-      "नाइट्रोसोमोनास"
-    ],
-    "correct_option": 2,
-    "explanation_en": "Rhizobium fixes N₂ into ammonia inside legume root nodules (supported by oxygen-scavenging Leghaemoglobin).",
-    "explanation_hi": "राइजोबियम दलहनी फसलों की जड़ ग्रंथिकाओं में सहजीवी के रूप में नाइट्रोजन स्थिरीकरण करता है।",
-    "shortcut_en": "Legume root nodules = Rhizobium.",
-    "shortcut_hi": "दलहन जड़ गांठ = राइजोबियम।",
-    "formula_text": "N₂ --(Rhizobium Nitrogenase)--> NH₃",
+    "explanation_en": "When two actions occurred in the past, the earlier completed action takes Past Perfect (\"had + V3\") and the later action takes Simple Past (\"reached\").",
+    "explanation_hi": "भूतकाल की दो घटनाओं में जो कार्य पहले समाप्त हुआ हो वह Past Perfect (\"had already left\") में तथा बाद वाला Simple Past में होता है।",
+    "shortcut_en": "Earlier past action = had + V3; Later past action = V2.",
+    "shortcut_hi": "पहले घटित भूतकाल क्रिया = had + V3।",
+    "formula_text": "Past Perfect (Earlier) + Simple Past (Later)",
     "est_time_sec": 25,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
+      "ssc-chsl"
     ]
   },
   {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Cell Biology, Genetics & Plant Kingdom",
-    "topic_name": "Plant Hormones (Ethylene vs Auxin/Abscisic)",
-    "difficulty": "hard",
-    "question_en": "Which is the ONLY gaseous plant hormone, widely responsible for natural fruit ripening?",
-    "question_hi": "फलों को प्राकृतिक रूप से पकाने के लिए उत्तरदायी एकमात्र गैसीय पादप हार्मोन कौन-सा है?",
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "Subject-Verb Agreement & Tenses",
+    "topic_name": "As Well As / Along With Agreement",
+    "difficulty": "moderate",
+    "question_en": "Choose the correct verb form: \"The captain, along with all twenty sailors, ____ rescued before dusk.\"",
+    "question_hi": "सही क्रिया रूप चुनिए: \"The captain, along with all twenty sailors, ____ rescued before dusk.\"",
     "options_en": [
-      "Ethylene",
-      "Auxin",
-      "Gibberellin",
-      "Abscisic Acid (ABA)"
+      "were",
+      "have been",
+      "are being",
+      "was"
     ],
     "options_hi": [
-      "एथिलीन (Ethylene)",
-      "ऑक्सिन",
-      "जिबरेलिन",
-      "एब्सिसिक अम्ल (ABA)"
+      "were",
+      "have been",
+      "are being",
+      "was"
+    ],
+    "correct_option": 3,
+    "explanation_en": "When two subjects are joined by \"along with\", \"together with\", \"as well as\", or \"in addition to\", the verb agrees with the FIRST subject (\"The captain\", singular) -> \"was\".",
+    "explanation_hi": "\"along with / as well as\" से दो कर्ता जुड़ने पर क्रिया सदैव पहले कर्ता (\"The captain\" - एकवचन) के अनुसार आती है -> \"was\"।",
+    "shortcut_en": "First subject wins with \"as well as / along with / besides\".",
+    "shortcut_hi": "along with में क्रिया पहले कर्ता के अनुसार आती है।",
+    "formula_text": "Subject1 + along with + Subject2 -> Verb matches Subject1",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "Subject-Verb Agreement & Tenses",
+    "topic_name": "A Number Of vs The Number Of",
+    "difficulty": "moderate",
+    "question_en": "Select the accurate option: \"The number of aspirants appearing for civil services ____ increased steadily this year.\"",
+    "question_hi": "सही विकल्प चुनिए: \"The number of aspirants appearing for civil services ____ increased steadily this year.\"",
+    "options_en": [
+      "have",
+      "has",
+      "are",
+      "were"
+    ],
+    "options_hi": [
+      "have",
+      "has",
+      "are",
+      "were"
+    ],
+    "correct_option": 1,
+    "explanation_en": "\"The number of + plural noun\" refers to one single total figure and takes a singular verb (\"has\"), whereas \"A number of + plural noun\" means \"many\" and takes a plural verb.",
+    "explanation_hi": "\"The number of + बहुवचन संज्ञा\" एक निश्चित संख्या का बोध कराता है, अतः एकवचन क्रिया (\"has\") आती है; जबकि \"A number of\" के साथ बहुवचन क्रिया आती है।",
+    "shortcut_en": "THE number = Singular (\"has\"); A number = Plural (\"have\").",
+    "shortcut_hi": "THE number = एकवचन (has); A number = बहुवचन (have)।",
+    "formula_text": "The number -> Singular | A number -> Plural",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "Subject-Verb Agreement & Tenses",
+    "topic_name": "Subjunctive Mood (\"It is high time\")",
+    "difficulty": "moderate",
+    "question_en": "Choose the grammatically correct phrase: \"It is high time you ____ taking mock tests seriously.\"",
+    "question_hi": "सही व्याकरणिक विकल्प से रिक्त स्थान भरिए: \"It is high time you ____ taking mock tests seriously.\"",
+    "options_en": [
+      "started",
+      "start",
+      "will start",
+      "have started"
+    ],
+    "options_hi": [
+      "started",
+      "start",
+      "will start",
+      "have started"
     ],
     "correct_option": 0,
-    "explanation_en": "Ethylene (C₂H₄) is the sole gaseous phytohormone promoting fruit ripening & senescence. Note: Abscisic Acid (ABA) is the stress/dormancy hormone; Auxin controls phototropism.",
-    "explanation_hi": "एथिलीन एकमात्र गैसीय पादप हार्मोन है जो फलों को पकाने में मुख्य भूमिका निभाता है।",
-    "shortcut_en": "Gaseous + Fruit Ripening = Ethylene; Stress Hormone = ABA.",
-    "shortcut_hi": "गैसीय हार्मोन / फल पकाना = एथिलीन।",
-    "formula_text": "Phytohormones: Ethylene(Gas/Ripening), ABA(Stress), Auxin(Growth tip)",
+    "explanation_en": "The expressions \"It is time\", \"It is high time\", and \"It is about time\" followed by a subject always take the Past Simple form (V2) -> \"started\".",
+    "explanation_hi": "\"It is high time + Subject\" के बाद सदैव क्रिया का दूसरा रूप (Past Indefinite, V2) आता है -> \"started\"।",
+    "shortcut_en": "It is high time + Subject + V2 (Past Simple).",
+    "shortcut_hi": "It is high time + Subject + V2 (started)।",
+    "formula_text": "It is (high/about) time + S + V2",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "Subject-Verb Agreement & Tenses",
+    "topic_name": "Physics / Plural-Form Singular Nouns",
+    "difficulty": "moderate",
+    "question_en": "Complete the sentence: \"Statistics ____ a challenging branch of mathematics for many undergraduates.\"",
+    "question_hi": "रिक्त स्थान भरिए: \"Statistics ____ a challenging branch of mathematics for many undergraduates.\"",
+    "options_en": [
+      "are",
+      "were",
+      "have been",
+      "is"
+    ],
+    "options_hi": [
+      "are",
+      "were",
+      "have been",
+      "is"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Subject names ending in \"-ics\" (Statistics, Economics, Physics, Politics) take a singular verb (\"is\") when referring to the academic discipline itself.",
+    "explanation_hi": "Statistics जब एक विषय (Subject/Branch) के रूप में प्रयुक्त हो तो एकवचन क्रिया (\"is\") लेता है।",
+    "shortcut_en": "Subject name ending in -ics -> Singular verb (\"is\").",
+    "shortcut_hi": "विषय के नाम (-ics) के साथ एकवचन क्रिया (is)।",
+    "formula_text": "Discipline (-ics) + Singular Verb",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "Subject-Verb Agreement & Tenses",
+    "topic_name": "Many a vs Many Comparison",
+    "difficulty": "hard",
+    "question_en": "Identify the correct form: \"Many a diligent candidate ____ failed to clear the cutoff due to careless calculation errors.\"",
+    "question_hi": "सही विकल्प से वाक्य पूर्ण कीजिए: \"Many a diligent candidate ____ failed to clear the cutoff due to careless calculation errors.\"",
+    "options_en": [
+      "have",
+      "has",
+      "are",
+      "were"
+    ],
+    "options_hi": [
+      "have",
+      "has",
+      "are",
+      "were"
+    ],
+    "correct_option": 1,
+    "explanation_en": "\"Many a + singular countable noun\" means many individuals taken one by one and strictly takes a singular verb -> \"has failed\". (By contrast, \"A great many candidates have...\").",
+    "explanation_hi": "\"Many a + एकवचन संज्ञा\" संरचना हमेशा एकवचन क्रिया (\"has\") लेती है (जबकि \"Many + बहुवचन संज्ञा\" बहुवचन क्रिया लेती है)।",
+    "shortcut_en": "Many a + Singular Noun + Singular Verb (\"has\").",
+    "shortcut_hi": "Many a के साथ एकवचन संज्ञा और एकवचन क्रिया (has)।",
+    "formula_text": "Many a + Singular Noun -> Singular Verb",
     "est_time_sec": 30,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
+      "ssc-chsl"
     ]
   },
   {
-    "section": "General Science",
-    "subject_name": "General Science",
-    "chapter_name": "Cell Biology, Genetics & Plant Kingdom",
-    "topic_name": "Gregor Mendel Laws & DNA Base Pairing",
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "Subject-Verb Agreement & Tenses",
+    "topic_name": "More Than One vs More + Noun + Than One",
     "difficulty": "hard",
-    "question_en": "According to Chargaff’s Base Pairing Rule in a double-stranded DNA molecule, Adenine (A) always pairs with Thymine (T) via two hydrogen bonds, while Guanine (G) pairs with Cytosine (C) via how many hydrogen bonds?",
-    "question_hi": "द्वि-रज्जुक DNA अणु में चारगाफ के युग्मन नियम के अनुसार, एडेनिन (A) थाइमिन (T) से दो हाइड्रोजन बंधों से जुड़ता है, तो गुआनिन (G) साइटोसिन (C) से कितने हाइड्रोजन बंधों से जुड़ता है?",
+    "question_en": "Fill in the blank accurately: \"More than one rare manuscript ____ discovered during the archive digitisation drive.\"",
+    "question_hi": "रिक्त स्थान में सही क्रिया चुनिए: \"More than one rare manuscript ____ discovered during the archive digitisation drive.\"",
     "options_en": [
-      "One hydrogen bond",
-      "Two hydrogen bonds",
-      "Four covalent bonds",
-      "Three hydrogen bonds"
+      "were",
+      "have been",
+      "was",
+      "are"
     ],
     "options_hi": [
-      "एक हाइड्रोजन बंध",
-      "दो हाइड्रोजन बंध",
-      "चार सहसंयोजक बंध",
-      "तीन हाइड्रोजन बंध (3 H-bonds)"
+      "were",
+      "have been",
+      "was",
+      "are"
     ],
-    "correct_option": 3,
-    "explanation_en": "In DNA: A = T (2 hydrogen bonds) and G ≡ C (3 hydrogen bonds). Note: RNA replaces Thymine (T) with Uracil (U).",
-    "explanation_hi": "DNA में A=T (2 हाइड्रोजन बंध) तथा G≡C (3 हाइड्रोजन बंध) होते हैं। RNA में थाइमिन के स्थान पर यूरेसिल (U) होता है।",
-    "shortcut_en": "A=T (2 bonds), G≡C (3 bonds).",
-    "shortcut_hi": "A=T (2), G≡C (3 हाइड्रोजन बंध)।",
-    "formula_text": "DNA H-bonds: A=T (2), G≡C (3)",
-    "est_time_sec": 35,
+    "correct_option": 2,
+    "explanation_en": "\"More than one + singular noun\" agrees grammatically with \"one\" and takes a singular verb (\"was\"), whereas \"More manuscripts than one were...\" takes plural.",
+    "explanation_hi": "\"More than one + एकवचन संज्ञा\" के साथ एकवचन क्रिया (\"was\") आती है, जबकि \"More + बहुवचन संज्ञा + than one\" के साथ बहुवचन क्रिया आती है।",
+    "shortcut_en": "More than one + Singular Noun + Singular Verb (\"was\").",
+    "shortcut_hi": "More than one + एकवचन संज्ञा = was।",
+    "formula_text": "More than one + Sing Noun -> Sing Verb",
+    "est_time_sec": 30,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "Synonyms & Antonyms",
+    "topic_name": "Synonym Vocabulary (Meticulous)",
+    "difficulty": "easy",
+    "question_en": "Select the most appropriate SYNONYM of the word \"METICULOUS\".",
+    "question_hi": "दिए गए शब्द \"METICULOUS\" का सबसे उपयुक्त समानार्थी (Synonym) चुनिए।",
+    "options_en": [
+      "Scrupulous",
+      "Careless",
+      "Haphazard",
+      "Negligent"
+    ],
+    "options_hi": [
+      "Scrupulous",
+      "Careless",
+      "Haphazard",
+      "Negligent"
+    ],
+    "correct_option": 0,
+    "explanation_en": "\"Meticulous\" means showing extreme care and attention to minute details -> \"Scrupulous\" / \"Fastidious\".",
+    "explanation_hi": "\"Meticulous\" का अर्थ अत्यंत सूक्ष्म सावधानी और सटीकता से कार्य करने वाला होता है -> Scrupulous।",
+    "shortcut_en": "Meticulous = Thorough & careful (Scrupulous).",
+    "shortcut_hi": "Meticulous = अत्यंत सावधान (Scrupulous)।",
+    "formula_text": "High-Frequency SSC Vocabulary",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "Synonyms & Antonyms",
+    "topic_name": "Antonym Vocabulary (Loquacious)",
+    "difficulty": "easy",
+    "question_en": "Select the most appropriate ANTONYM of the word \"LOQUACIOUS\".",
+    "question_hi": "दिए गए शब्द \"LOQUACIOUS\" का सबसे उपयुक्त विलोम (Antonym) चुनिए।",
+    "options_en": [
+      "Garrulous",
+      "Verbose",
+      "Taciturn",
+      "Chatty"
+    ],
+    "options_hi": [
+      "Garrulous",
+      "Verbose",
+      "Taciturn",
+      "Chatty"
+    ],
+    "correct_option": 2,
+    "explanation_en": "\"Loquacious\" (\"loqui\"=speak) means talkative (similar to garrulous/verbose); its opposite is \"Taciturn\" (habitually silent/reserved).",
+    "explanation_hi": "\"Loquacious\" का अर्थ वाचाल (अधिक बोलने वाला) होता है; इसका सही विलोम \"Taciturn\" (मितभाषी / कम बोलने वाला) होगा।",
+    "shortcut_en": "Loquacious = Talkative <-> Antonym = Taciturn / Reticent.",
+    "shortcut_hi": "Loquacious (वाचाल) × Taciturn (मितभाषी)।",
+    "formula_text": "Root Loqui (Speech) vs Tacit (Silent)",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "Synonyms & Antonyms",
+    "topic_name": "Synonym Vocabulary (Benevolent)",
+    "difficulty": "easy",
+    "question_en": "Select the most appropriate SYNONYM of the word \"BENEVOLENT\".",
+    "question_hi": "दिए गए शब्द \"BENEVOLENT\" का सबसे उपयुक्त समानार्थी (Synonym) चुनिए।",
+    "options_en": [
+      "Malicious",
+      "Stingy",
+      "Charitable",
+      "Hostile"
+    ],
+    "options_hi": [
+      "Malicious",
+      "Stingy",
+      "Charitable",
+      "Hostile"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Root \"Bene\" = good; \"Benevolent\" means well-meaning and kindly/charitable. \"Malicious\" (\"mal\" = bad) is an antonym.",
+    "explanation_hi": "\"Benevolent\" का अर्थ परोपकारी और दयालु होता है -> Charitable।",
+    "shortcut_en": "Bene- = Good (Charitable / Kind); Male- = Evil.",
+    "shortcut_hi": "Benevolent = परोपकारी (Charitable)।",
+    "formula_text": "Latin Root: Bene (Good)",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "Synonyms & Antonyms",
+    "topic_name": "Antonym Vocabulary (Magnanimous)",
+    "difficulty": "moderate",
+    "question_en": "Select the most appropriate ANTONYM of the word \"MAGNANIMOUS\".",
+    "question_hi": "दिए गए शब्द \"MAGNANIMOUS\" का सबसे उपयुक्त विलोम (Antonym) चुनिए।",
+    "options_en": [
+      "Vindictive",
+      "Generous",
+      "Chivalrous",
+      "Benevolent"
+    ],
+    "options_hi": [
+      "Vindictive",
+      "Generous",
+      "Chivalrous",
+      "Benevolent"
+    ],
+    "correct_option": 0,
+    "explanation_en": "\"Magnanimous\" (\"magna\"=great + \"animus\"=soul) means generous and forgiving; \"Vindictive\" (petty, revengeful) is its exact opposite.",
+    "explanation_hi": "\"Magnanimous\" का अर्थ उदार और क्षमाशील होता है; इसका सही विलोम \"Vindictive\" (प्रतिशोधी / संकीर्ण) होगा।",
+    "shortcut_en": "Magnanimous = Big-hearted <-> Antonym = Vindictive / Petty.",
+    "shortcut_hi": "Magnanimous (उदार) × Vindictive (प्रतिशोधी)।",
+    "formula_text": "Latin Roots: Magna (Great) + Animus (Mind)",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "Synonyms & Antonyms",
+    "topic_name": "Synonym Vocabulary (Ubiquitous)",
+    "difficulty": "moderate",
+    "question_en": "Choose the closest SYNONYM of \"UBIQUITOUS\".",
+    "question_hi": "दिए गए शब्द \"UBIQUITOUS\" का निकटतम समानार्थी (Synonym) चुनिए।",
+    "options_en": [
+      "Scarce",
+      "Omnipresent",
+      "Obscure",
+      "Isolated"
+    ],
+    "options_hi": [
+      "Scarce",
+      "Omnipresent",
+      "Obscure",
+      "Isolated"
+    ],
+    "correct_option": 1,
+    "explanation_en": "\"Ubiquitous\" means found or appearing everywhere at the same time -> \"Omnipresent\" (\"omni\" = all).",
+    "explanation_hi": "\"Ubiquitous\" का अर्थ सर्वव्यापी (हर जगह उपस्थित) होता है -> Omnipresent।",
+    "shortcut_en": "Ubiquitous = Omnipresent (Everywhere).",
+    "shortcut_hi": "Ubiquitous = सर्वव्यापी (Omnipresent)।",
+    "formula_text": "High-Frequency Exam Vocab",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "Synonyms & Antonyms",
+    "topic_name": "Antonym Vocabulary (Mitigate)",
+    "difficulty": "moderate",
+    "question_en": "Select the most appropriate ANTONYM of \"MITIGATE\".",
+    "question_hi": "दिए गए शब्द \"MITIGATE\" का सबसे उपयुक्त विलोम (Antonym) चुनिए।",
+    "options_en": [
+      "Alleviate",
+      "Pacify",
+      "Diminish",
+      "Aggravate"
+    ],
+    "options_hi": [
+      "Alleviate",
+      "Pacify",
+      "Diminish",
+      "Aggravate"
+    ],
+    "correct_option": 3,
+    "explanation_en": "\"Mitigate\" means to make less severe or painful (similar to alleviate/lessen). Its antonym is \"Aggravate\" (to worsen or intensify).",
+    "explanation_hi": "\"Mitigate\" का अर्थ तीव्रता/कष्ट कम करना होता है; इसका विलोम \"Aggravate\" (अधिक गंभीर या बदतर करना) होगा।",
+    "shortcut_en": "Mitigate = Lessen/Alleviate <-> Antonym = Aggravate/Exacerbate.",
+    "shortcut_hi": "Mitigate (कम करना) × Aggravate (बढ़ाना/बिगाड़ना)।",
+    "formula_text": "Severity Verbs",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "Synonyms & Antonyms",
+    "topic_name": "Synonym Vocabulary (Sagacious)",
+    "difficulty": "moderate",
+    "question_en": "Choose the closest SYNONYM of \"SAGACIOUS\".",
+    "question_hi": "दिए गए शब्द \"SAGACIOUS\" का सबसे उपयुक्त समानार्थी (Synonym) चुनिए।",
+    "options_en": [
+      "Gullible",
+      "Apathetic",
+      "Shrewd and wise",
+      "Frivolous"
+    ],
+    "options_hi": [
+      "Gullible",
+      "Apathetic",
+      "Shrewd and wise",
+      "Frivolous"
+    ],
+    "correct_option": 2,
+    "explanation_en": "\"Sagacious\" means having keen mental discernment and sound practical judgement (\"wise / astute\").",
+    "explanation_hi": "\"Sagacious\" का अर्थ बुद्धिमान, दूरदर्शी और विवेकी होता है -> Shrewd and wise।",
+    "shortcut_en": "Sage -> Sagacious = Wise / Judicious.",
+    "shortcut_hi": "Sagacious = बुद्धिमान व दूरदर्शी।",
+    "formula_text": "Wisdom Vocabulary",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "Synonyms & Antonyms",
+    "topic_name": "Antonym Vocabulary (Frugal)",
+    "difficulty": "moderate",
+    "question_en": "Select the most appropriate ANTONYM of \"FRUGAL\".",
+    "question_hi": "दिए गए शब्द \"FRUGAL\" का सबसे उपयुक्त विलोम (Antonym) चुनिए।",
+    "options_en": [
+      "Thrifty",
+      "Extravagant",
+      "Economical",
+      "Prudent"
+    ],
+    "options_hi": [
+      "Thrifty",
+      "Extravagant",
+      "Economical",
+      "Prudent"
+    ],
+    "correct_option": 1,
+    "explanation_en": "\"Frugal\" means sparing or economical with money and resources; \"Extravagant\" (spending lavishly/wastefully) is its opposite.",
+    "explanation_hi": "\"Frugal\" का अर्थ मितव्ययी (कम खर्च करने वाला) होता है; इसका विलोम \"Extravagant\" (फिजूलखर्च) होगा।",
+    "shortcut_en": "Frugal = Thrifty <-> Antonym = Extravagant / Prodigal.",
+    "shortcut_hi": "Frugal (मितव्ययी) × Extravagant (फिजूलखर्च)।",
+    "formula_text": "Spending Behaviour Vocabulary",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "Synonyms & Antonyms",
+    "topic_name": "Synonym Vocabulary (Obdurate)",
+    "difficulty": "hard",
+    "question_en": "Identify the closest SYNONYM of \"OBDURATE\".",
+    "question_hi": "दिए गए शब्द \"OBDURATE\" का सबसे सटीक समानार्थी (Synonym) चुनिए।",
+    "options_en": [
+      "Compliant",
+      "Docile",
+      "Pliable",
+      "Adamant"
+    ],
+    "options_hi": [
+      "Compliant",
+      "Docile",
+      "Pliable",
+      "Adamant"
+    ],
+    "correct_option": 3,
+    "explanation_en": "\"Obdurate\" means stubbornly refusing to change one’s opinion or course of action -> \"Adamant\" / \"Obstinate\".",
+    "explanation_hi": "\"Obdurate\" का अर्थ अत्यंत हठी या जिद्दी (जो न झुकने वाला हो) होता है -> Adamant।",
+    "shortcut_en": "Obdurate = Stubborn / Adamant (Compliant = opposite).",
+    "shortcut_hi": "Obdurate = जिद्दी / अडिग (Adamant)।",
+    "formula_text": "Advanced SSC CGL Tier-2 Vocab",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "Synonyms & Antonyms",
+    "topic_name": "Antonym Vocabulary (Perspicacious)",
+    "difficulty": "hard",
+    "question_en": "Select the most accurate ANTONYM of \"PERSPICACIOUS\".",
+    "question_hi": "दिए गए शब्द \"PERSPICACIOUS\" का सबसे सटीक विलोम (Antonym) चुनिए।",
+    "options_en": [
+      "Obtuse",
+      "Astute",
+      "Perceptive",
+      "Incisive"
+    ],
+    "options_hi": [
+      "Obtuse",
+      "Astute",
+      "Perceptive",
+      "Incisive"
+    ],
+    "correct_option": 0,
+    "explanation_en": "\"Perspicacious\" means having sharp mental insight and understanding (astute/perceptive); \"Obtuse\" means annoyingly slow to understand.",
+    "explanation_hi": "\"Perspicacious\" का अर्थ तीक्ष्ण बुद्धि वाला / सूक्ष्मदर्शी होता है; इसका विलोम \"Obtuse\" (मंदबुद्धि / कुंद) होगा।",
+    "shortcut_en": "Perspicacious = Sharp insight <-> Antonym = Obtuse.",
+    "shortcut_hi": "Perspicacious × Obtuse।",
+    "formula_text": "Advanced Antonym Contrast",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "Idioms & Phrases",
+    "topic_name": "Common Idiom (A Blessing in Disguise)",
+    "difficulty": "easy",
+    "question_en": "Choose the exact meaning of the idiom: \"Once in a blue moon\".",
+    "question_hi": "मुहावरे \"Once in a blue moon\" का सही अर्थ चुनिए।",
+    "options_en": [
+      "Under bright moonlight",
+      "Very rarely",
+      "Twice every month",
+      "Without prior warning"
+    ],
+    "options_hi": [
+      "Under bright moonlight",
+      "Very rarely",
+      "Twice every month",
+      "Without prior warning"
+    ],
+    "correct_option": 1,
+    "explanation_en": "\"Once in a blue moon\" means something that happens extremely rarely.",
+    "explanation_hi": "\"Once in a blue moon\" का अर्थ \"कभी-कभार / अत्यंत दुर्लभ अवसर पर\" होता है।",
+    "shortcut_en": "Blue Moon = Very rare occurrence.",
+    "shortcut_hi": "बहुत कम / कभी-कभार (Very rarely)।",
+    "formula_text": "Standard Idiom Usage",
+    "est_time_sec": 15,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "Idioms & Phrases",
+    "topic_name": "Common Idiom (Bite the Bullet)",
+    "difficulty": "easy",
+    "question_en": "What does the idiom \"Break the ice\" signify?",
+    "question_hi": "मुहावरे \"Break the ice\" का सही भावार्थ क्या है?",
+    "options_en": [
+      "To ruin a friendly relationship permanently",
+      "To cool down a heated argument",
+      "To take a huge financial risk",
+      "To initiate conversation and ease social awkwardness"
+    ],
+    "options_hi": [
+      "To ruin a friendly relationship permanently",
+      "To cool down a heated argument",
+      "To take a huge financial risk",
+      "To initiate conversation and ease social awkwardness"
+    ],
+    "correct_option": 3,
+    "explanation_en": "\"Break the ice\" means saying or doing something to relieve initial tension and start conversation in an awkward or unfamiliar situation.",
+    "explanation_hi": "\"Break the ice\" का अर्थ चुप्पी तोड़कर औपचारिक बातचीत शुरू करना और संकोच दूर करना होता है।",
+    "shortcut_en": "Break the ice = Start conversation / remove awkwardness.",
+    "shortcut_hi": "चुप्पी तोड़कर बातचीत शुरू करना।",
+    "formula_text": "Everyday English Idioms",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "Idioms & Phrases",
+    "topic_name": "Common Idiom (Burn the Midnight Oil)",
+    "difficulty": "easy",
+    "question_en": "Select the right meaning of \"Burn the midnight oil\".",
+    "question_hi": "मुहावरे \"Burn the midnight oil\" का सही अर्थ चुनिए।",
+    "options_en": [
+      "Work or study late into the night",
+      "Waste expensive fuel carelessly",
+      "Start a sudden fire at night",
+      "Sleep peacefully without worry"
+    ],
+    "options_hi": [
+      "Work or study late into the night",
+      "Waste expensive fuel carelessly",
+      "Start a sudden fire at night",
+      "Sleep peacefully without worry"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Originating from oil lamps used before electricity, \"burn the midnight oil\" means reading or working late into the night.",
+    "explanation_hi": "\"Burn the midnight oil\" का अर्थ देर रात तक कड़ी मेहनत या अध्ययन करना होता है।",
+    "shortcut_en": "Midnight oil = Late-night hard work/study.",
+    "shortcut_hi": "देर रात तक पढ़ाई/परिश्रम करना।",
+    "formula_text": "Study & Effort Idioms",
+    "est_time_sec": 15,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "Idioms & Phrases",
+    "topic_name": "Moderate Idiom (Hit the Nail on the Head)",
+    "difficulty": "moderate",
+    "question_en": "What does the idiom \"At sixes and sevens\" mean?",
+    "question_hi": "मुहावरे \"At sixes and sevens\" का सटीक अर्थ क्या है?",
+    "options_en": [
+      "Perfectly arranged in ascending order",
+      "In a state of total confusion or disarray",
+      "Exactly between six and seven hours",
+      "Sharing profits equally among partners"
+    ],
+    "options_hi": [
+      "Perfectly arranged in ascending order",
+      "In a state of total confusion or disarray",
+      "Exactly between six and seven hours",
+      "Sharing profits equally among partners"
+    ],
+    "correct_option": 1,
+    "explanation_en": "\"At sixes and sevens\" means in complete disorder, chaos, or confusion.",
+    "explanation_hi": "\"At sixes and sevens\" का अर्थ अस्त-व्यस्त या पूर्ण भ्रम/अव्यवस्था की स्थिति में होना होता है।",
+    "shortcut_en": "Sixes & Sevens = Complete disorder / confusion.",
+    "shortcut_hi": "अस्त-व्यस्त / भ्रम की स्थिति।",
+    "formula_text": "Number-Based Idioms",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "Idioms & Phrases",
+    "topic_name": "Moderate Idiom (By Fits and Starts)",
+    "difficulty": "moderate",
+    "question_en": "Identify the meaning of \"By fits and starts\".",
+    "question_hi": "मुहावरे \"By fits and starts\" का सही अर्थ पहचानिए।",
+    "options_en": [
+      "With tireless enthusiasm from day one",
+      "Rapidly and smoothly to completion",
+      "Irregularly, without steady continuity",
+      "By strictly following daily timetables"
+    ],
+    "options_hi": [
+      "With tireless enthusiasm from day one",
+      "Rapidly and smoothly to completion",
+      "Irregularly, without steady continuity",
+      "By strictly following daily timetables"
+    ],
+    "correct_option": 2,
+    "explanation_en": "\"By fits and starts\" means stopping and starting repeatedly with irregular intervals instead of consistent effort.",
+    "explanation_hi": "\"By fits and starts\" का अर्थ अनियमित रूप से (रुक-रुक कर, बिना निरंतरता के) कार्य करना होता है।",
+    "shortcut_en": "Fits and starts = Irregularly / inconsistently.",
+    "shortcut_hi": "अनियमित ढंग से / रुक-रुक कर।",
+    "formula_text": "Prepositional Phrase Idioms",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "Idioms & Phrases",
+    "topic_name": "Moderate Idiom (Beat Around the Bush)",
+    "difficulty": "moderate",
+    "question_en": "Choose the best meaning of \"Beat around the bush\".",
+    "question_hi": "मुहावरे \"Beat around the bush\" का सबसे उपयुक्त अर्थ चुनिए।",
+    "options_en": [
+      "Search thoroughly inside dense forests",
+      "Punish a subordinate unfairly",
+      "Solve a difficult problem immediately",
+      "Avoid coming directly to the main point"
+    ],
+    "options_hi": [
+      "Search thoroughly inside dense forests",
+      "Punish a subordinate unfairly",
+      "Solve a difficult problem immediately",
+      "Avoid coming directly to the main point"
+    ],
+    "correct_option": 3,
+    "explanation_en": "\"Beat around (or about) the bush\" means speaking indirectly and delaying addressing the core topic.",
+    "explanation_hi": "\"Beat around the bush\" का अर्थ मुख्य बात पर न आकर घुमा-फिराकर बातें करना होता है।",
+    "shortcut_en": "Beat around the bush = Avoid the main topic.",
+    "shortcut_hi": "घुमा-फिराकर बात करना।",
+    "formula_text": "Communication Idioms",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "Idioms & Phrases",
+    "topic_name": "Moderate Idiom (Feather in One’s Cap)",
+    "difficulty": "moderate",
+    "question_en": "What is the meaning of \"A feather in one’s cap\"?",
+    "question_hi": "\"A feather in one’s cap\" मुहावरे का सही अर्थ क्या है?",
+    "options_en": [
+      "A decorative accessory worn at weddings",
+      "An achievement to be proud of",
+      "An unexpected burden of responsibility",
+      "A minor flaw in an otherwise good plan"
+    ],
+    "options_hi": [
+      "A decorative accessory worn at weddings",
+      "An achievement to be proud of",
+      "An unexpected burden of responsibility",
+      "A minor flaw in an otherwise good plan"
+    ],
+    "correct_option": 1,
+    "explanation_en": "\"A feather in one’s cap\" refers to an honour or notable achievement adding to one’s prestige.",
+    "explanation_hi": "\"A feather in one’s cap\" का अर्थ ऐसी उल्लेखनीय उपलब्धि है जिस पर गर्व किया जा सके।",
+    "shortcut_en": "Feather in cap = Proud achievement.",
+    "shortcut_hi": "गर्व करने योग्य उपलब्धि।",
+    "formula_text": "Honour & Success Idioms",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "Idioms & Phrases",
+    "topic_name": "Moderate Idiom (Throw Down the Gauntlet)",
+    "difficulty": "moderate",
+    "question_en": "Select the correct meaning of \"Throw down the gauntlet\".",
+    "question_hi": "मुहावरे \"Throw down the gauntlet\" का सही अर्थ क्या है?",
+    "options_en": [
+      "To issue an open challenge",
+      "To surrender unconditionally to an opponent",
+      "To discard useless winter clothing",
+      "To mediate peacefully between rivals"
+    ],
+    "options_hi": [
+      "To issue an open challenge",
+      "To surrender unconditionally to an opponent",
+      "To discard useless winter clothing",
+      "To mediate peacefully between rivals"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Dating to medieval knights throwing a metal glove to the ground, \"throw down the gauntlet\" means to challenge someone to a duel or contest (\"pick up the gauntlet\" = accept the challenge).",
+    "explanation_hi": "\"Throw down the gauntlet\" का अर्थ किसी को खुली चुनौती देना होता है।",
+    "shortcut_en": "Throw down the gauntlet = Give a challenge.",
+    "shortcut_hi": "खुली चुनौती देना।",
+    "formula_text": "Historical Idiom Origins",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "Idioms & Phrases",
+    "topic_name": "Advanced Idiom (Hobson’s Choice)",
+    "difficulty": "hard",
+    "question_en": "What does the expression \"Hobson’s choice\" refer to?",
+    "question_hi": "अंग्रेजी अभिव्यक्ति \"Hobson’s choice\" का सटीक अर्थ क्या है?",
+    "options_en": [
+      "An abundance of lucrative career offers",
+      "A fair compromise benefiting all parties",
+      "A risky gamble taken under peer pressure",
+      "No real choice at all (\"take it or leave it\")"
+    ],
+    "options_hi": [
+      "An abundance of lucrative career offers",
+      "A fair compromise benefiting all parties",
+      "A risky gamble taken under peer pressure",
+      "No real choice at all (\"take it or leave it\")"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Named after Thomas Hobson (a Cambridge stable owner who forced customers to take only the horse nearest the door or none), \"Hobson’s choice\" means the illusion of choice — take what is offered or nothing.",
+    "explanation_hi": "\"Hobson’s choice\" का अर्थ ऐसी स्थिति है जहाँ वास्तव में कोई विकल्प न हो (जो मिल रहा है वही स्वीकार करो या कुछ भी नहीं)।",
+    "shortcut_en": "Hobson’s choice = No real choice (take it or leave it).",
+    "shortcut_hi": "कोई वास्तविक विकल्प न होना।",
+    "formula_text": "Eponymous Idioms",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "Idioms & Phrases",
+    "topic_name": "Advanced Idiom (Pyrrhic Victory)",
+    "difficulty": "hard",
+    "question_en": "What is a \"Pyrrhic victory\"?",
+    "question_hi": "\"Pyrrhic victory\" वाक्यांश का क्या अर्थ होता है?",
+    "options_en": [
+      "An effortless victory achieved without opposition",
+      "A temporary truce declared before battle",
+      "A victory won at too heavy a cost to be worthwhile",
+      "A triumphant comeback after consecutive defeats"
+    ],
+    "options_hi": [
+      "An effortless victory achieved without opposition",
+      "A temporary truce declared before battle",
+      "A victory won at too heavy a cost to be worthwhile",
+      "A triumphant comeback after consecutive defeats"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Named after King Pyrrhus of Epirus, a \"Pyrrhic victory\" is one achieved with such devastating losses that it amounts almost to defeat.",
+    "explanation_hi": "\"Pyrrhic victory\" ऐसी जीत को कहते हैं जिसमें विजेता को इतनी भारी क्षति उठानी पड़े कि जीत बेकार/हार के समान लगे।",
+    "shortcut_en": "Pyrrhic victory = Victory at ruinous cost.",
+    "shortcut_hi": "अत्यधिक भारी नुकसान पर मिली जीत।",
+    "formula_text": "Classical History Idioms",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "One-Word Substitution & Active/Passive Voice",
+    "topic_name": "One-Word Substitution (Polyglot)",
+    "difficulty": "easy",
+    "question_en": "Choose one word for: \"A person who knows and can speak many languages.\"",
+    "question_hi": "वाक्यांश \"A person who knows and can speak many languages\" के लिए एक उपयुक्त शब्द चुनिए।",
+    "options_en": [
+      "Polyglot",
+      "Monolingual",
+      "Lexicographer",
+      "Pedant"
+    ],
+    "options_hi": [
+      "Polyglot",
+      "Monolingual",
+      "Lexicographer",
+      "Pedant"
+    ],
+    "correct_option": 0,
+    "explanation_en": "\"Polyglot\" (Greek poly=many + glotta=tongue) speaks many languages; \"Lexicographer\" compiles dictionaries.",
+    "explanation_hi": "अनेक भाषाओं का ज्ञाता/वक्ता \"Polyglot\" (बहुभाषी) कहलाता है; शब्दकोश बनाने वाले को Lexicographer कहते हैं।",
+    "shortcut_en": "Poly(many) + glot(tongue) = Polyglot.",
+    "shortcut_hi": "अनेक भाषा जानने वाला = Polyglot।",
+    "formula_text": "Greek Roots: Poly-, Glot-",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "One-Word Substitution & Active/Passive Voice",
+    "topic_name": "One-Word Substitution (Panacea)",
+    "difficulty": "easy",
+    "question_en": "Select the one-word substitute for: \"A universal remedy or cure for all diseases and difficulties.\"",
+    "question_hi": "वाक्यांश \"A universal remedy or cure for all diseases and difficulties\" के लिए एक शब्द चुनिए।",
+    "options_en": [
+      "Antidote",
+      "Panacea",
+      "Placebo",
+      "Elixir"
+    ],
+    "options_hi": [
+      "Antidote",
+      "Panacea",
+      "Placebo",
+      "Elixir"
+    ],
+    "correct_option": 1,
+    "explanation_en": "\"Panacea\" (pan=all + akos=cure) is a cure-all; \"Antidote\" neutralizes poison; \"Placebo\" is an inactive sugar pill.",
+    "explanation_hi": "सभी रोगों या समस्याओं की रामबाण औषधि \"Panacea\" (रामबाण) कहलाती है।",
+    "shortcut_en": "Pan(all) + cure = Panacea.",
+    "shortcut_hi": "सभी रोगों की दवा = Panacea।",
+    "formula_text": "Greek Root: Pan (All)",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "One-Word Substitution & Active/Passive Voice",
+    "topic_name": "Active to Passive (Simple Past)",
+    "difficulty": "easy",
+    "question_en": "Convert into Passive Voice: \"The scientist discovered a rare medicinal plant.\"",
+    "question_hi": "वाक्य को Passive Voice में बदलिए: \"The scientist discovered a rare medicinal plant.\"",
+    "options_en": [
+      "A rare medicinal plant is discovered by the scientist.",
+      "A rare medicinal plant was discovered by the scientist.",
+      "A rare medicinal plant had been discovered by the scientist.",
+      "The scientist was discovered by a rare medicinal plant."
+    ],
+    "options_hi": [
+      "A rare medicinal plant is discovered by the scientist.",
+      "A rare medicinal plant was discovered by the scientist.",
+      "A rare medicinal plant had been discovered by the scientist.",
+      "The scientist was discovered by a rare medicinal plant."
+    ],
+    "correct_option": 1,
+    "explanation_en": "Active Simple Past (S + V2 + O) becomes Passive Simple Past (O + was/were + V3 + by + S) -> \"was discovered\".",
+    "explanation_hi": "Simple Past (V2) का Passive बनाते समय सहायक क्रिया \"was/were + V3\" प्रयुक्त होती है -> \"was discovered\"।",
+    "shortcut_en": "V2 (discovered) -> was/were + V3 (was discovered).",
+    "shortcut_hi": "V2 -> was/were + V3।",
+    "formula_text": "Active V2 => Passive was/were + V3",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "One-Word Substitution & Active/Passive Voice",
+    "topic_name": "One-Word Substitution (Stoic)",
+    "difficulty": "moderate",
+    "question_en": "Choose the single word for: \"A person who endures pain or hardship without showing feelings or complaining.\"",
+    "question_hi": "वाक्यांश \"A person who endures pain or hardship without showing feelings or complaining\" के लिए एक शब्द चुनिए।",
+    "options_en": [
+      "Cynic",
+      "Epicurean",
+      "Hedonist",
+      "Stoic"
+    ],
+    "options_hi": [
+      "Cynic",
+      "Epicurean",
+      "Hedonist",
+      "Stoic"
+    ],
+    "correct_option": 3,
+    "explanation_en": "\"Stoic\" remains indifferent to both pleasure and pain; \"Hedonist\" pursues pleasure; \"Cynic\" distrusts human sincerity.",
+    "explanation_hi": "सुख-दुःख में समभाव रहने वाला और बिना शिकायत कष्ट सहने वाला व्यक्ति \"Stoic\" कहलाता है।",
+    "shortcut_en": "Indifferent to pain & pleasure = Stoic.",
+    "shortcut_hi": "दुःख-सुख में अविचलित = Stoic।",
+    "formula_text": "Philosophical Personalities",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "One-Word Substitution & Active/Passive Voice",
+    "topic_name": "One-Word Substitution (Incorrigible)",
+    "difficulty": "moderate",
+    "question_en": "Select the one-word substitute for: \"Someone or something incapable of being corrected or reformed.\"",
+    "question_hi": "\"Someone or something incapable of being corrected or reformed\" के लिए एक शब्द चुनिए।",
+    "options_en": [
+      "Incorrigible",
+      "Infallible",
+      "Ineffable",
+      "Indelible"
+    ],
+    "options_hi": [
+      "Incorrigible",
+      "Infallible",
+      "Ineffable",
+      "Indelible"
+    ],
+    "correct_option": 0,
+    "explanation_en": "\"Incorrigible\" = beyond correction; \"Infallible\" = incapable of making mistakes; \"Indelible\" = impossible to erase.",
+    "explanation_hi": "जिसे सुधारा न जा सके = \"Incorrigible\"; जिससे कोई भूल न हो = \"Infallible\"; जो मिट न सके = \"Indelible\"।",
+    "shortcut_en": "Corrig (correct) -> Incorrigible (cannot be corrected).",
+    "shortcut_hi": "जिसे सुधारा न जा सके = Incorrigible।",
+    "formula_text": "In- Negation Prefixes",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "One-Word Substitution & Active/Passive Voice",
+    "topic_name": "Active to Passive (Present Continuous)",
+    "difficulty": "moderate",
+    "question_en": "Convert into Passive Voice: \"The engineers are inspecting the newly constructed bridge.\"",
+    "question_hi": "वाक्य को Passive Voice में परिवर्तित कीजिए: \"The engineers are inspecting the newly constructed bridge.\"",
+    "options_en": [
+      "The newly constructed bridge has been inspected by the engineers.",
+      "The newly constructed bridge was being inspected by the engineers.",
+      "The newly constructed bridge is being inspected by the engineers.",
+      "The newly constructed bridge is inspected by the engineers."
+    ],
+    "options_hi": [
+      "The newly constructed bridge has been inspected by the engineers.",
+      "The newly constructed bridge was being inspected by the engineers.",
+      "The newly constructed bridge is being inspected by the engineers.",
+      "The newly constructed bridge is inspected by the engineers."
+    ],
+    "correct_option": 2,
+    "explanation_en": "Present Continuous Active (\"are + V-ing\") becomes Present Continuous Passive (\"is/are + being + V3\"). Since \"bridge\" is singular, use \"is being inspected\".",
+    "explanation_hi": "Present Continuous के Passive में \"is/are + being + V3\" आता है; \"bridge\" एकवचन है इसलिए \"is being inspected\" होगा।",
+    "shortcut_en": "is/are + V-ing => is/are + being + V3.",
+    "shortcut_hi": "are inspecting -> is being inspected।",
+    "formula_text": "Continuous Active -> Aux + being + V3",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "One-Word Substitution & Active/Passive Voice",
+    "topic_name": "Passive Interrogative Conversion",
+    "difficulty": "moderate",
+    "question_en": "Select the correct Passive Voice for: \"Who taught you advanced calculus?\"",
+    "question_hi": "प्रश्नवाचक वाक्य का सही Passive Voice चुनिए: \"Who taught you advanced calculus?\"",
+    "options_en": [
+      "Who were you taught advanced calculus?",
+      "By whom were you taught advanced calculus?",
+      "By whom was you taught advanced calculus?",
+      "By whom are you taught advanced calculus?"
+    ],
+    "options_hi": [
+      "Who were you taught advanced calculus?",
+      "By whom were you taught advanced calculus?",
+      "By whom was you taught advanced calculus?",
+      "By whom are you taught advanced calculus?"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Interrogative \"Who + V2 (past) + O\" converts to \"By whom + were/was + O + V3?\" -> \"By whom were you taught advanced calculus?\".",
+    "explanation_hi": "\"Who\" से शुरू होने वाले भूतकाल के वाक्य का Passive \"By whom + were + you + V3\" बनता है।",
+    "shortcut_en": "Who + V2 => By whom + was/were + Subject + V3.",
+    "shortcut_hi": "Who -> By whom + were + Subject + V3।",
+    "formula_text": "Who Active -> By whom Passive",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "One-Word Substitution & Active/Passive Voice",
+    "topic_name": "One-Word Substitution (Numismatics)",
+    "difficulty": "moderate",
+    "question_en": "What is the one-word term for \"the study or collection of coins and currency medals\"?",
+    "question_hi": "\"सिक्कों और पदकों का अध्ययन या संग्रह\" के लिए एक उपयुक्त शब्द क्या है?",
+    "options_en": [
+      "Philately",
+      "Epigraphy",
+      "Numismatics",
+      "Cartography"
+    ],
+    "options_hi": [
+      "Philately",
+      "Epigraphy",
+      "Numismatics",
+      "Cartography"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Numismatics = study/collection of coins; Philately = stamp collection; Epigraphy = inscriptions; Cartography = map-making.",
+    "explanation_hi": "सिक्कों का अध्ययन = Numismatics; डाक टिकट संग्रह = Philately; शिलालेख = Epigraphy; मानचित्र कला = Cartography।",
+    "shortcut_en": "Coins=Numismatics | Stamps=Philately | Maps=Cartography.",
+    "shortcut_hi": "सिक्कों का अध्ययन = Numismatics।",
+    "formula_text": "Hobby & Study Terminologies",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "One-Word Substitution & Active/Passive Voice",
+    "topic_name": "One-Word Substitution (Iconoclast)",
+    "difficulty": "hard",
+    "question_en": "Choose the exact one-word substitute for: \"A person who strongly attacks cherished beliefs, traditions, or established institutions.\"",
+    "question_hi": "वाक्यांश \"A person who strongly attacks cherished beliefs, traditions, or established institutions\" के लिए एक शब्द चुनिए।",
+    "options_en": [
+      "Iconoclast",
+      "Conformist",
+      "Philanthropist",
+      "Altruist"
+    ],
+    "options_hi": [
+      "Iconoclast",
+      "Conformist",
+      "Philanthropist",
+      "Altruist"
+    ],
+    "correct_option": 0,
+    "explanation_en": "\"Iconoclast\" breaks traditional dogmas or revered images/customs; a \"Conformist\" follows traditions strictly.",
+    "explanation_hi": "प्रचलित रूढ़ियों, परंपराओं या मूर्तियों का खंडन करने वाला व्यक्ति \"Iconoclast\" कहलाता है।",
+    "shortcut_en": "Icon (image/belief) + clast (breaker) = Iconoclast.",
+    "shortcut_hi": "रूढ़िभंजक = Iconoclast।",
+    "formula_text": "Greek Root: -clast (Breaker)",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "English Language",
+    "subject_name": "English Language",
+    "chapter_name": "One-Word Substitution & Active/Passive Voice",
+    "topic_name": "Imperative Passive With \"Let\" / Suggestion",
+    "difficulty": "hard",
+    "question_en": "Convert the passive sentence back into Active Voice: \"Let the confidential file not be leaked under any circumstance.\"",
+    "question_hi": "दिए गए Passive वाक्य को सही Active Voice में बदलिए: \"Let the confidential file not be leaked under any circumstance.\"",
+    "options_en": [
+      "Never let anyone leaking the confidential file.",
+      "Please should not leak the confidential file.",
+      "Did not leak the confidential file under any circumstance.",
+      "Do not leak the confidential file under any circumstance."
+    ],
+    "options_hi": [
+      "Never let anyone leaking the confidential file.",
+      "Please should not leak the confidential file.",
+      "Did not leak the confidential file under any circumstance.",
+      "Do not leak the confidential file under any circumstance."
+    ],
+    "correct_option": 3,
+    "explanation_en": "Negative imperative Active (\"Do not + V1 + Object\") converts to Passive as \"Let + Object + not be + V3\". Reversing gives \"Do not leak...\".",
+    "explanation_hi": "\"Let + Obj + not be + V3\" का Active रूप नकारात्मक आज्ञार्थक वाक्य \"Do not + V1 + Obj\" होता है।",
+    "shortcut_en": "Let X not be V3 <-> Do not + V1 + X.",
+    "shortcut_hi": "Let + Obj + not be + V3 = Do not + V1 + Obj।",
+    "formula_text": "Negative Imperative Voice Conversion",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl"
     ]
   }
 ]

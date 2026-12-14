@@ -16,37 +16,37 @@ const PRIMARY_CATEGORIES = [
   {
     key: 'ssc',
     label: 'SSC',
-    href: '/exams?category=ssc',
+    href: '/exams/ssc',
     Icon: Landmark,
   },
   {
     key: 'banking',
     label: 'Banking',
-    href: '/exams?category=banking',
+    href: '/exams/banking',
     Icon: Building2,
   },
   {
     key: 'railways',
     label: 'Railway',
-    href: '/exams?category=railways',
+    href: '/exams/railways',
     Icon: TrainFront,
   },
   {
     key: 'upsc',
     label: 'UPSC',
-    href: '/exams?category=upsc-state-psc',
+    href: '/exams/upsc-state-psc',
     Icon: Shield,
   },
   {
     key: 'uppsc',
     label: 'UPPSC',
-    href: '/exams?category=upsc-state-psc&exam=uppsc-pcs',
+    href: '/exams/upsc-state-psc/uppsc-pcs',
     Icon: Award,
   },
   {
     key: 'police',
     label: 'Police',
-    href: '/exams?category=police',
+    href: '/exams/police',
     Icon: BadgeCheck,
   },
 ];

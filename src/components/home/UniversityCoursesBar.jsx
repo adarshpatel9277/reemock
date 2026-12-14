@@ -59,7 +59,7 @@ export default function UniversityCoursesBar({ courses = [] }) {
               return (
                 <Link
                   key={course.slug}
-                  href={`/university?course=${encodeURIComponent(course.slug)}`}
+                  href={`/university/${encodeURIComponent(course.slug)}`}
                   prefetch={true}
                   className="group flex min-w-[104px] shrink-0 flex-col items-center justify-center gap-1.5 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-3 text-center transition hover:border-[#FF6B00]/70 hover:bg-[#FFF7ED]/50 hover:shadow-xs lg:min-w-0"
                 >

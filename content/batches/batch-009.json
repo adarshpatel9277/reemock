@@ -1,1742 +1,1652 @@
 [
   {
-    "section": "Computer Knowledge",
-    "subject_name": "Computer Knowledge",
-    "chapter_name": "Computer Fundamentals & Networking",
-    "topic_name": "CPU & Volatile Primary Memory (RAM)",
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "संधि और समास",
+    "topic_name": "वृद्धि स्वर संधि",
     "difficulty": "easy",
-    "question_en": "Which type of computer memory is volatile (loses its stored data immediately when power is turned off)?",
-    "question_hi": "निम्नलिखित में से कौन-सी कंप्यूटर मेमोरी अस्थायी (Volatile) होती है, जिसमें बिजली बंद होते ही डेटा नष्ट हो जाता है?",
+    "question_en": "Identify the correct Sandhi-Vicched of the Hindi word \"सदैव\":",
+    "question_hi": "शब्द \"सदैव\" का सही संधि-विच्छेद चुनिए:",
     "options_en": [
-      "RAM (Random Access Memory)",
-      "ROM (Read Only Memory)",
-      "Hard Disk Drive (HDD)",
-      "Solid State Drive (SSD)"
+      "सदा + एव",
+      "सद + एव",
+      "सत + ऐव",
+      "सदा + ऐव"
     ],
     "options_hi": [
-      "RAM (रैंडम एक्सेस मेमोरी)",
-      "ROM (रीड ओनली मेमोरी)",
-      "हार्ड डिस्क ड्राइव (HDD)",
-      "सॉलिड स्टेट ड्राइव (SSD)"
+      "सदा + एव",
+      "सद + एव",
+      "सत + ऐव",
+      "सदा + ऐव"
     ],
     "correct_option": 0,
-    "explanation_en": "RAM (DRAM/SRAM) & CPU Registers/Cache are volatile memory. ROM, SSD, HDD, and Flash drives are non-volatile.",
-    "explanation_hi": "RAM (तथा कैश मेमोरी) अस्थायी/Volatile मेमोरी हैं, जबकि ROM, HDD और SSD स्थायी (Non-volatile) हैं।",
-    "shortcut_en": "RAM & Cache = Volatile; ROM/HDD/SSD = Non-volatile.",
-    "shortcut_hi": "RAM = अस्थायी (Volatile)।",
-    "formula_text": "Speed: Register > Cache > RAM > SSD > HDD",
-    "est_time_sec": 20,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "Computer Knowledge",
-    "subject_name": "Computer Knowledge",
-    "chapter_name": "Computer Fundamentals & Networking",
-    "topic_name": "HTTP & Web Port Protocols",
-    "difficulty": "easy",
-    "question_en": "What does the acronym \"HTTP\" stand for in web communications?",
-    "question_hi": "वेब संचार में संक्षिप्त शब्द \"HTTP\" का पूर्ण रूप क्या है?",
-    "options_en": [
-      "HyperText Transmission Process",
-      "High Transfer Text Protocol",
-      "Hyperlink Transport Terminal Protocol",
-      "HyperText Transfer Protocol"
-    ],
-    "options_hi": [
-      "HyperText Transmission Process",
-      "High Transfer Text Protocol",
-      "Hyperlink Transport Terminal Protocol",
-      "HyperText Transfer Protocol"
-    ],
-    "correct_option": 3,
-    "explanation_en": "HTTP stands for HyperText Transfer Protocol (HTTPS adds SSL/TLS encryption on top, port 443 vs port 80).",
-    "explanation_hi": "HTTP का पूर्ण रूप HyperText Transfer Protocol है।",
-    "shortcut_en": "HTTP = HyperText Transfer Protocol.",
-    "shortcut_hi": "HTTP = HyperText Transfer Protocol।",
-    "formula_text": "HTTP (Port 80) | HTTPS (Port 443) | SMTP (Email Send)",
-    "est_time_sec": 20,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "Computer Knowledge",
-    "subject_name": "Computer Knowledge",
-    "chapter_name": "Computer Fundamentals & Networking",
-    "topic_name": "Binary Byte & Nibble Sizes",
-    "difficulty": "easy",
-    "question_en": "How many bits make 1 Byte, and how many bits make 1 Nibble?",
-    "question_hi": "1 बाइट (Byte) में कितने बिट होते हैं और 1 निबल (Nibble) में कितने बिट होते हैं?",
-    "options_en": [
-      "16 bits and 8 bits",
-      "8 bits and 4 bits",
-      "4 bits and 2 bits",
-      "8 bits and 2 bits"
-    ],
-    "options_hi": [
-      "16 बिट और 8 बिट",
-      "8 बिट और 4 बिट",
-      "4 बिट और 2 बिट",
-      "8 बिट और 2 बिट"
-    ],
-    "correct_option": 1,
-    "explanation_en": "1 Nibble = 4 bits; 1 Byte = 8 bits (= 2 Nibbles). 1 Kilobyte (KB) = 1024 Bytes.",
-    "explanation_hi": "1 निबल में 4 बिट तथा 1 बाइट में 8 बिट होते हैं। (1 KB = 1024 बाइट्स)।",
-    "shortcut_en": "Nibble = 4 bits; Byte = 8 bits.",
-    "shortcut_hi": "बाइट = 8 बिट, निबल = 4 बिट।",
-    "formula_text": "4 bits = 1 Nibble | 8 bits = 1 Byte | 1024 B = 1 KB",
-    "est_time_sec": 20,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "Computer Knowledge",
-    "subject_name": "Computer Knowledge",
-    "chapter_name": "Computer Fundamentals & Networking",
-    "topic_name": "Keyboard Shortcuts (MS Office / Browser)",
-    "difficulty": "moderate",
-    "question_en": "In Microsoft Word and Windows applications, which keyboard shortcut is universally used to \"Undo\" the last action?",
-    "question_hi": "माइक्रोसॉफ्ट वर्ड और विंडोज में अंतिम क्रिया को \"Undo\" (पूर्ववत) करने के लिए किस कीबोर्ड शॉर्टकट का प्रयोग किया जाता है?",
-    "options_en": [
-      "Ctrl + Y",
-      "Ctrl + X",
-      "Ctrl + Z",
-      "Ctrl + R"
-    ],
-    "options_hi": [
-      "Ctrl + Y",
-      "Ctrl + X",
-      "Ctrl + Z",
-      "Ctrl + R"
-    ],
-    "correct_option": 2,
-    "explanation_en": "Ctrl + Z = Undo; Ctrl + Y = Redo; Ctrl + X = Cut; Ctrl + C = Copy; Ctrl + V = Paste.",
-    "explanation_hi": "Ctrl + Z से Undo तथा Ctrl + Y से Redo किया जाता है।",
-    "shortcut_en": "Z=Undo, Y=Redo, X=Cut, C=Copy, V=Paste.",
-    "shortcut_hi": "Undo = Ctrl + Z।",
-    "formula_text": "Ctrl+Z (Undo) | Ctrl+Y (Redo) | Ctrl+H (Replace)",
-    "est_time_sec": 20,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "Computer Knowledge",
-    "subject_name": "Computer Knowledge",
-    "chapter_name": "Computer Fundamentals & Networking",
-    "topic_name": "Computer Generations Switching Devices",
-    "difficulty": "moderate",
-    "question_en": "Which core electronic switching technology defined the SECOND Generation of computers (1956–1963)?",
-    "question_hi": "कंप्यूटर की द्वितीय पीढ़ी (1956–1963) में मुख्य इलेक्ट्रॉनिक स्विचिंग तकनीक के रूप में किसका प्रयोग किया गया था?",
-    "options_en": [
-      "Transistors",
-      "Vacuum Tubes",
-      "Integrated Circuits (ICs)",
-      "Microprocessors (VLSI)"
-    ],
-    "options_hi": [
-      "ट्रांजिस्टर (Transistors)",
-      "वैक्यूम ट्यूब",
-      "एकीकृत परिपथ (IC)",
-      "माइक्रोप्रोसेसर (VLSI)"
-    ],
-    "correct_option": 0,
-    "explanation_en": "1st Gen = Vacuum Tubes; 2nd Gen = Transistors; 3rd Gen = Integrated Circuits (ICs); 4th Gen = VLSI Microprocessors; 5th Gen = ULSI + AI.",
-    "explanation_hi": "पहली पीढ़ी में वैक्यूम ट्यूब, दूसरी में ट्रांजिस्टर, तीसरी में IC, चौथी में माइक्रोप्रोसेसर (VLSI) का उपयोग हुआ।",
-    "shortcut_en": "1:Vacuum -> 2:Transistor -> 3:IC -> 4:Microprocessor -> 5:AI/ULSI.",
-    "shortcut_hi": "द्वितीय पीढ़ी = ट्रांजिस्टर।",
-    "formula_text": "VT (1) -> Transistor (2) -> IC (3) -> VLSI (4) -> ULSI (5)",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "Computer Knowledge",
-    "subject_name": "Computer Knowledge",
-    "chapter_name": "Computer Fundamentals & Networking",
-    "topic_name": "OSI 7 Layers Model",
-    "difficulty": "moderate",
-    "question_en": "In the 7-layer OSI Networking Model, which layer is responsible for logical addressing (IP addresses) and packet routing?",
-    "question_hi": "7-स्तरीय OSI नेटवर्किंग मॉडल में तार्किक एड्रेसिंग (IP एड्रेस) और डेटा पैकेट रूटिंग के लिए कौन-सी परत उत्तरदायी है?",
-    "options_en": [
-      "Data Link Layer (Layer 2)",
-      "Transport Layer (Layer 4)",
-      "Physical Layer (Layer 1)",
-      "Network Layer (Layer 3)"
-    ],
-    "options_hi": [
-      "डेटा लिंक लेयर (लेयर 2)",
-      "ट्रांसपोर्ट लेयर (लेयर 4)",
-      "फिजिकल लेयर (लेयर 1)",
-      "नेटवर्क लेयर (लेयर 3)"
-    ],
-    "correct_option": 3,
-    "explanation_en": "OSI Layer 1 Physical (bits); Layer 2 Data Link (MAC address/Switch); Layer 3 Network (IP address/Router); Layer 4 Transport (TCP/UDP ports).",
-    "explanation_hi": "नेटवर्क लेयर (Layer 3) IP एड्रेस और राउटर द्वारा पैकेट रूटिंग संभालती है; डेटा लिंक लेयर MAC एड्रेस संभालती है।",
-    "shortcut_en": "Layer 2 = MAC (Switch); Layer 3 = IP (Router).",
-    "shortcut_hi": "IP एड्रेस व राउटिंग = नेटवर्क लेयर (3)।",
-    "formula_text": "P-D-N-T-S-P-A (Layers 1..7)",
-    "est_time_sec": 35,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "Computer Knowledge",
-    "subject_name": "Computer Knowledge",
-    "chapter_name": "Computer Fundamentals & Networking",
-    "topic_name": "IPv4 Address Size in Bits",
-    "difficulty": "moderate",
-    "question_en": "How many bits long is a standard IPv4 address (for example, 192.168.1.1)?",
-    "question_hi": "एक मानक IPv4 एड्रेस (जैसे 192.168.1.1) कितने बिट लंबा होता है?",
-    "options_en": [
-      "32 bits",
-      "48 bits",
-      "64 bits",
-      "128 bits"
-    ],
-    "options_hi": [
-      "32 बिट",
-      "48 बिट",
-      "64 बिट",
-      "128 बिट"
-    ],
-    "correct_option": 0,
-    "explanation_en": "IPv4 has 4 octets × 8 bits = 32 bits. MAC address = 48 bits. IPv6 = 128 bits.",
-    "explanation_hi": "IPv4 32-बिट का होता है (4 ऑक्टेट), MAC एड्रेस 48-बिट का और IPv6 128-बिट का होता है।",
-    "shortcut_en": "IPv4 = 32 bit | MAC = 48 bit | IPv6 = 128 bit.",
-    "shortcut_hi": "IPv4 = 32 बिट | IPv6 = 128 बिट।",
-    "formula_text": "IPv4 = 32 bits | MAC = 48 bits | IPv6 = 128 bits",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "Computer Knowledge",
-    "subject_name": "Computer Knowledge",
-    "chapter_name": "Computer Fundamentals & Networking",
-    "topic_name": "Email Protocols (SMTP vs POP3/IMAP)",
-    "difficulty": "moderate",
-    "question_en": "Which standard protocol is used to SEND outgoing emails from a mail client to a mail server?",
-    "question_hi": "ईमेल क्लाइंट से मेल सर्वर पर ईमेल भेजने (Send) के लिए किस मानक प्रोटोकॉल का उपयोग किया जाता है?",
-    "options_en": [
-      "POP3",
-      "SMTP",
-      "IMAP",
-      "FTP"
-    ],
-    "options_hi": [
-      "POP3",
-      "SMTP",
-      "IMAP",
-      "FTP"
-    ],
-    "correct_option": 1,
-    "explanation_en": "SMTP (Simple Mail Transfer Protocol) pushes/sends emails, whereas POP3 and IMAP retrieve/receive emails from servers. FTP transfers files.",
-    "explanation_hi": "SMTP का प्रयोग ईमेल भेजने के लिए होता है, जबकि POP3 और IMAP ईमेल प्राप्त करने के लिए उपयोग होते हैं।",
-    "shortcut_en": "SMTP = Send Mail (\"S\" for Send); POP3/IMAP = Receive.",
-    "shortcut_hi": "SMTP = ईमेल भेजना।",
-    "formula_text": "Send: SMTP | Receive: IMAP / POP3 | Files: FTP",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "Computer Knowledge",
-    "subject_name": "Computer Knowledge",
-    "chapter_name": "Computer Fundamentals & Networking",
-    "topic_name": "Phishing & Ransomware Cyber Security",
-    "difficulty": "hard",
-    "question_en": "What type of cyberattack uses deceptive look-alike emails or fake websites posing as trustworthy banks/institutions to steal passwords or OTPs?",
-    "question_hi": "वह कौन-सा साइबर हमला है जिसमें विश्वसनीय बैंकों या संस्थाओं के नाम पर नकली ईमेल या फर्जी वेबसाइट के माध्यम से पासवर्ड और OTP चुराए जाते हैं?",
-    "options_en": [
-      "Ransomware",
-      "DDoS Attack",
-      "Phishing",
-      "SQL Injection"
-    ],
-    "options_hi": [
-      "रैंसमवेयर",
-      "DDoS हमला",
-      "फिशिंग (Phishing)",
-      "SQL इंजेक्शन"
-    ],
-    "correct_option": 2,
-    "explanation_en": "Phishing uses spoofed lures/links to harvest credentials. Ransomware encrypts files and demands payment; DDoS floods servers with traffic.",
-    "explanation_hi": "फिशिंग में नकली ईमेल/लिंक द्वारा लॉगिन व गोपनीय जानकारी चुराई जाती है। (रैंसमवेयर फाइलें एन्क्रिप्ट करके फिरौती मांगता है)।",
-    "shortcut_en": "Fake email bait for passwords = Phishing.",
-    "shortcut_hi": "फर्जी लिंक/ईमेल से पासवर्ड चुराना = फिशिंग।",
-    "formula_text": "Phishing(Steal creds) | Ransomware(Encrypt + Extort) | DDoS(Flood)",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "Computer Knowledge",
-    "subject_name": "Computer Knowledge",
-    "chapter_name": "Computer Fundamentals & Networking",
-    "topic_name": "Binary to Decimal Conversion",
-    "difficulty": "hard",
-    "question_en": "What is the decimal equivalent of the binary number (10110)₂?",
-    "question_hi": "द्विआधारी संख्या (Binary) (10110)₂ का दशमलव (Decimal) मान क्या होगा?",
-    "options_en": [
-      "20",
-      "24",
-      "26",
-      "22"
-    ],
-    "options_hi": [
-      "20",
-      "24",
-      "26",
-      "22"
-    ],
-    "correct_option": 3,
-    "explanation_en": "(10110)₂ = 1×2⁴ + 0×2³ + 1×2² + 1×2¹ + 0×2⁰ = 16 + 0 + 4 + 2 + 0 = 22.",
-    "explanation_hi": "1×16 + 0×8 + 1×4 + 1×2 + 0×1 = 16 + 4 + 2 = 22।",
-    "shortcut_en": "Weights 16-8-4-2-1 under 1-0-1-1-0 -> 16 + 4 + 2 = 22.",
-    "shortcut_hi": "16 + 4 + 2 = 22।",
-    "formula_text": "Σ(bit_i × 2^i)",
-    "est_time_sec": 35,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Awareness",
-    "subject_name": "General Awareness",
-    "chapter_name": "Books, Authors, Awards & Days",
-    "topic_name": "Indian Nobel Laureates",
-    "difficulty": "easy",
-    "question_en": "For which poetic collection did Rabindranath Tagore become the first Asian to win the Nobel Prize in Literature in 1913?",
-    "question_hi": "1913 में किस काव्य संग्रह के लिए रवींद्रनाथ टैगोर साहित्य का नोबेल पुरस्कार पाने वाले पहले एशियाई बने थे?",
-    "options_en": [
-      "Gora",
-      "Gitanjali",
-      "Ghare Baire",
-      "Kabuliwala"
-    ],
-    "options_hi": [
-      "गोरा",
-      "गीतांजलि",
-      "घरे बाइरे",
-      "काबुलीवाला"
-    ],
-    "correct_option": 1,
-    "explanation_en": "Rabindranath Tagore won the 1913 Nobel Prize in Literature for the English translation of \"Gitanjali\" (Song Offerings).",
-    "explanation_hi": "रवींद्रनाथ टैगोर को 1913 में \"गीतांजलि\" के लिए साहित्य का नोबेल पुरस्कार प्राप्त हुआ था।",
-    "shortcut_en": "1913 Literature Nobel -> Gitanjali.",
-    "shortcut_hi": "1913 नोबेल = गीतांजलि।",
-    "formula_text": "Tagore 1913(Lit), C.V. Raman 1930(Phys), Amartya Sen 1998(Econ)",
-    "est_time_sec": 20,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Awareness",
-    "subject_name": "General Awareness",
-    "chapter_name": "Books, Authors, Awards & Days",
-    "topic_name": "National Youth & Voters Days",
-    "difficulty": "easy",
-    "question_en": "National Voters’ Day is celebrated every year across India on which date (marking the founding of the Election Commission in 1950)?",
-    "question_hi": "भारत में प्रतिवर्ष \"राष्ट्रीय मतदाता दिवस\" किस तिथि को मनाया जाता है (1950 में चुनाव आयोग की स्थापना के उपलक्ष्य में)?",
-    "options_en": [
-      "January 25",
-      "January 12",
-      "January 26",
-      "January 15"
-    ],
-    "options_hi": [
-      "25 जनवरी",
-      "12 जनवरी",
-      "26 जनवरी",
-      "15 जनवरी"
-    ],
-    "correct_option": 0,
-    "explanation_en": "ECI was founded on January 25, 1950, so January 25 is National Voters’ Day (also National Tourism Day). Jan 12 = National Youth Day (Vivekananda); Jan 15 = Army Day.",
-    "explanation_hi": "25 जनवरी 1950 को निर्वाचन आयोग की स्थापना हुई, अतः 25 जनवरी को राष्ट्रीय मतदाता दिवस मनाया जाता है। (12 जनवरी = युवा दिवस)।",
-    "shortcut_en": "Jan 25 = Voters Day (1 day before Republic Day).",
-    "shortcut_hi": "25 जनवरी = राष्ट्रीय मतदाता दिवस।",
-    "formula_text": "Jan 12(Youth), Jan 15(Army), Jan 25(Voters), Feb 28(Science)",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Awareness",
-    "subject_name": "General Awareness",
-    "chapter_name": "Books, Authors, Awards & Days",
-    "topic_name": "Wings of Fire & Famous Books",
-    "difficulty": "easy",
-    "question_en": "\"Wings of Fire\" is the famous autobiography co-authored by Dr. A. P. J. Abdul Kalam and whom?",
-    "question_hi": "प्रसिद्ध आत्मकथा \"विंग्स ऑफ फायर\" (Wings of Fire) डॉ. ए. पी. जे. अब्दुल कलाम ने किसके साथ सह-लेखन में लिखी थी?",
-    "options_en": [
-      "Vikram Seth",
-      "Shashi Tharoor",
-      "Arun Tiwari",
-      "Raghuram Rajan"
-    ],
-    "options_hi": [
-      "विक्रम सेठ",
-      "शशि थरूर",
-      "अरुण तिवारी",
-      "रघुराम राजन"
-    ],
-    "correct_option": 2,
-    "explanation_en": "\"Wings of Fire\" (1999) was written by Dr. A. P. J. Abdul Kalam with Arun Tiwari.",
-    "explanation_hi": "डॉ. ए. पी. जे. अब्दुल कलाम की आत्मकथा \"विंग्स ऑफ फायर\" के सह-लेखक अरुण तिवारी थे।",
-    "shortcut_en": "Wings of Fire -> A. P. J. Abdul Kalam + Arun Tiwari.",
-    "shortcut_hi": "विंग्स ऑफ फायर = कलाम + अरुण तिवारी।",
-    "formula_text": "Kalam Books: Wings of Fire, Ignited Minds, India 2020",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Awareness",
-    "subject_name": "General Awareness",
-    "chapter_name": "Books, Authors, Awards & Days",
-    "topic_name": "Jnanpith & Saraswati Literary Awards",
-    "difficulty": "moderate",
-    "question_en": "Who was the very first recipient of the Jnanpith Award (1965), India’s highest literary honour?",
-    "question_hi": "भारत के सर्वोच्च साहित्यिक सम्मान \"ज्ञानपीठ पुरस्कार\" (1965) के सर्वप्रथम विजेता कौन थे?",
-    "options_en": [
-      "Sumitranandan Pant",
-      "Ashapoorna Devi",
-      "Kuvempu",
-      "G. Sankara Kurup"
-    ],
-    "options_hi": [
-      "सुमित्रानंदन पंत",
-      "आशापूर्णा देवी",
-      "कुवेम्पु",
-      "जी. शंकर कुरुप"
-    ],
-    "correct_option": 3,
-    "explanation_en": "Malayalam poet G. Sankara Kurup won the 1st Jnanpith Award (1965) for \"Odakkuzhal\". Sumitranandan Pant (1968, Chidambara) was the first Hindi recipient; Ashapoorna Devi (1976) was the first woman recipient.",
-    "explanation_hi": "मलयालम कवि जी. शंकर कुरुप 1965 में प्रथम ज्ञानपीठ विजेता बने। (प्रथम हिंदी = सुमित्रानंदन पंत; प्रथम महिला = आशापूर्णा देवी)।",
-    "shortcut_en": "1st Jnanpith = G. Sankara Kurup; 1st Hindi = Pant; 1st Woman = Ashapoorna Devi.",
-    "shortcut_hi": "प्रथम ज्ञानपीठ = जी. शंकर कुरुप (1965)।",
-    "formula_text": "Jnanpith Firsts: Kurup(Overall) | Pant(Hindi) | Ashapoorna Devi(Woman)",
-    "est_time_sec": 35,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Awareness",
-    "subject_name": "General Awareness",
-    "chapter_name": "Books, Authors, Awards & Days",
-    "topic_name": "Classical Sanskrit Literature (Kalidasa / Kautilya)",
-    "difficulty": "moderate",
-    "question_en": "Who authored \"Mudrarakshasa\", a famous Sanskrit political drama depicting Chandragupta Maurya’s rise to power with Chanakya’s diplomacy?",
-    "question_hi": "चाणक्य की कूटनीति और चंद्रगुप्त मौर्य के राज्यारोहण का वर्णन करने वाला प्रसिद्ध संस्कृत नाटक \"मुद्राराक्षस\" किसने लिखा था?",
-    "options_en": [
-      "Kalidasa",
-      "Vishakhadatta",
-      "Banabhatta",
-      "Shudraka"
-    ],
-    "options_hi": [
-      "कालिदास",
-      "विशाखदत्त",
-      "बाणभट्ट",
-      "शूद्रक"
-    ],
-    "correct_option": 1,
-    "explanation_en": "Vishakhadatta wrote Mudrarakshasa; Shudraka wrote Mrichchhakatika; Banabhatta wrote Harshacharita & Kadambari; Kalidasa wrote Abhijnanashakuntalam.",
-    "explanation_hi": "विशाखदत्त ने \"मुद्राराक्षस\" की रचना की थी। (शूद्रक = मृच्छकटिकम्; बाणभट्ट = हर्षचरित)।",
-    "shortcut_en": "Mudrarakshasa = Vishakhadatta.",
-    "shortcut_hi": "मुद्राराक्षस = विशाखदत्त।",
-    "formula_text": "Vishakhadatta(Mudrarakshasa), Shudraka(Mrichchhakatika), Banabhatta(Harshacharita)",
-    "est_time_sec": 35,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Awareness",
-    "subject_name": "General Awareness",
-    "chapter_name": "Books, Authors, Awards & Days",
-    "topic_name": "Important Science & Environment Days",
-    "difficulty": "moderate",
-    "question_en": "National Science Day in India is celebrated annually on February 28 to commemorate what scientific milestone?",
-    "question_hi": "भारत में प्रतिवर्ष 28 फरवरी को \"राष्ट्रीय विज्ञान दिवस\" किस वैज्ञानिक उपलब्धि की स्मृति में मनाया जाता है?",
-    "options_en": [
-      "Discovery of the Raman Effect by C. V. Raman",
-      "Launch of Aryabhata satellite",
-      "Birth anniversary of Homi J. Bhabha",
-      "First Pokhran nuclear test"
-    ],
-    "options_hi": [
-      "सी. वी. रमन द्वारा रमन प्रभाव (Raman Effect) की खोज",
-      "आर्यभट्ट उपग्रह का प्रक्षेपण",
-      "होमी जे. भाभा की जयंती",
-      "प्रथम पोखरण परमाणु परीक्षण"
-    ],
-    "correct_option": 0,
-    "explanation_en": "On February 28, 1928, Sir C. V. Raman announced the discovery of the Raman Effect (inelastic scattering of light), winning the 1930 Nobel Prize.",
-    "explanation_hi": "28 फरवरी 1928 को सर सी. वी. रमन ने \"रमन प्रभाव\" की खोज की घोषणा की थी (1930 नोबेल विजेता)।",
-    "shortcut_en": "Feb 28 = Raman Effect Discovery.",
-    "shortcut_hi": "28 फरवरी = रमन प्रभाव खोज।",
-    "formula_text": "Feb 28 = National Science Day (Raman Effect 1928)",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Awareness",
-    "subject_name": "General Awareness",
-    "chapter_name": "Books, Authors, Awards & Days",
-    "topic_name": "Poverty & Un-British Rule / Famous Classics",
-    "difficulty": "moderate",
-    "question_en": "Who wrote the landmark book \"Poverty and Un-British Rule in India\" propounding the \"Drain of Wealth\" theory?",
-    "question_hi": "\"धन के निष्कासन सिद्धांत\" (Drain of Wealth) को प्रतिपादित करने वाली पुस्तक \"पॉवर्टी एंड अन-ब्रिटिश रूल इन इंडिया\" किसने लिखी थी?",
-    "options_en": [
-      "R. C. Dutt",
-      "Gopal Krishna Gokhale",
-      "M. G. Ranade",
-      "Dadabhai Naoroji"
-    ],
-    "options_hi": [
-      "आर. सी. दत्त",
-      "गोपाल कृष्ण गोखले",
-      "एम. जी. रानाडे",
-      "दादाभाई नौरोजी"
-    ],
-    "correct_option": 3,
-    "explanation_en": "Dadabhai Naoroji (\"Grand Old Man of India\") authored \"Poverty and Un-British Rule in India\" (1901) quantifying British economic drain.",
-    "explanation_hi": "भारत के वयोवृद्ध पुरुष दादाभाई नौरोजी ने यह प्रसिद्ध पुस्तक लिखकर ब्रिटिश आर्थिक शोषण का सिद्धांत प्रस्तुत किया।",
-    "shortcut_en": "Drain of Wealth = Dadabhai Naoroji.",
-    "shortcut_hi": "धन का बहिर्गमन सिद्धांत = दादाभाई नौरोजी।",
-    "formula_text": "Naoroji -> Drain Theory | R.C. Dutt -> Economic History of India",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Awareness",
-    "subject_name": "General Awareness",
-    "chapter_name": "Books, Authors, Awards & Days",
-    "topic_name": "Dadasaheb Phalke & Gallantry Awards",
-    "difficulty": "moderate",
-    "question_en": "Which is India’s HIGHEST peacetime gallantry award (parallel to the wartime Param Vir Chakra)?",
-    "question_hi": "भारत का सर्वोच्च शांतिकालीन वीरता पुरस्कार कौन-सा है (युद्धकालीन परमवीर चक्र के समकक्ष)?",
-    "options_en": [
-      "Vir Chakra",
-      "Ashoka Chakra",
-      "Kirti Chakra",
-      "Shaurya Chakra"
-    ],
-    "options_hi": [
-      "वीर चक्र",
-      "अशोक चक्र",
-      "कीर्ति चक्र",
-      "शौर्य चक्र"
-    ],
-    "correct_option": 1,
-    "explanation_en": "Wartime gallantry order: Param Vir Chakra > Maha Vir Chakra > Vir Chakra. Peacetime order: Ashoka Chakra > Kirti Chakra > Shaurya Chakra.",
-    "explanation_hi": "शांतिकालीन सर्वोच्च वीरता सम्मान \"अशोक चक्र\" है (क्रम: अशोक चक्र > कीर्ति चक्र > शौर्य चक्र)।",
-    "shortcut_en": "Wartime=PVC/MVC/VC | Peacetime=Ashoka/Kirti/Shaurya.",
-    "shortcut_hi": "शांतिकालीन सर्वोच्च = अशोक चक्र।",
-    "formula_text": "Peace: Ashoka > Kirti > Shaurya | War: Param Vir > Maha Vir > Vir",
-    "est_time_sec": 30,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Awareness",
-    "subject_name": "General Awareness",
-    "chapter_name": "Books, Authors, Awards & Days",
-    "topic_name": "International Booker Prize Indian Winner",
-    "difficulty": "hard",
-    "question_en": "Which Hindi novel by Geetanjali Shree (translated by Daisy Rockwell) became the first Indian-language book to win the International Booker Prize in 2022?",
-    "question_hi": "गीतांजलि श्री के किस हिंदी उपन्यास (डेजी रॉकवेल द्वारा अनूदित) ने 2022 में अंतर्राष्ट्रीय बुकर पुरस्कार जीतने वाली पहली भारतीय भाषा की पुस्तक बनकर इतिहास रचा?",
-    "options_en": [
-      "Godan",
-      "Raag Darbari",
-      "Tomb of Sand (Ret Samadhi)",
-      "Maila Anchal"
-    ],
-    "options_hi": [
-      "गोदान",
-      "राग दरबारी",
-      "रेत समाधि (Tomb of Sand)",
-      "मैला आँचल"
-    ],
-    "correct_option": 2,
-    "explanation_en": "Geetanjali Shree’s Hindi novel \"Ret Samadhi\" (English: \"Tomb of Sand\") won the 2022 International Booker Prize.",
-    "explanation_hi": "गीतांजलि श्री का उपन्यास \"रेत समाधि\" (Tomb of Sand) 2022 में अंतर्राष्ट्रीय बुकर पुरस्कार विजेता बना।",
-    "shortcut_en": "Geetanjali Shree = Ret Samadhi / Tomb of Sand (2022).",
-    "shortcut_hi": "गीतांजलि श्री = रेत समाधि।",
-    "formula_text": "2022 Int’l Booker: Geetanjali Shree + Daisy Rockwell",
-    "est_time_sec": 30,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Awareness",
-    "subject_name": "General Awareness",
-    "chapter_name": "Books, Authors, Awards & Days",
-    "topic_name": "Ramon Magsaysay Award Origins",
-    "difficulty": "hard",
-    "question_en": "Which award is widely regarded as \"Asia’s Nobel Prize\" and named after a former President of the Philippines? (Vinoba Bhave was its first Indian winner in 1958).",
-    "question_hi": "किस पुरस्कार को \"एशिया का नोबेल पुरस्कार\" कहा जाता है और जो फिलीपींस के पूर्व राष्ट्रपति के नाम पर दिया जाता है? (आचार्य विनोबा भावे 1958 में इसके पहले भारतीय विजेता थे)।",
-    "options_en": [
-      "Ramon Magsaysay Award",
-      "Pulitzer Prize",
-      "Abel Prize",
-      "Right Livelihood Award"
-    ],
-    "options_hi": [
-      "रेमन मैग्सेसे पुरस्कार",
-      "पुलित्जर पुरस्कार",
-      "एबेल पुरस्कार",
-      "राइट लाइवलीहुड पुरस्कार"
-    ],
-    "correct_option": 0,
-    "explanation_en": "Established in 1957 in Manila, Philippines, the Ramon Magsaysay Award honours outstanding leadership in Asia; Acharya Vinoba Bhave won in 1958.",
-    "explanation_hi": "1957 में स्थापित रेमन मैग्सेसे पुरस्कार को एशिया का नोबेल कहा जाता है; आचार्य विनोबा भावे पहले भारतीय प्राप्तकर्ता थे।",
-    "shortcut_en": "Asia’s Nobel + Philippines + Vinoba Bhave = Ramon Magsaysay.",
-    "shortcut_hi": "एशिया का नोबेल = रेमन मैग्सेसे पुरस्कार।",
-    "formula_text": "Magsaysay (1957 Manila) -> 1st Indian: Vinoba Bhave (1958)",
-    "est_time_sec": 30,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Awareness",
-    "subject_name": "General Awareness",
-    "chapter_name": "Sports, International Orgs & Headquarters",
-    "topic_name": "UN Agencies Headquarters (WHO/UNESCO/UNICEF)",
-    "difficulty": "easy",
-    "question_en": "Where is the headquarters of the World Health Organization (WHO) located?",
-    "question_hi": "विश्व स्वास्थ्य संगठन (WHO) का मुख्यालय कहाँ स्थित है?",
-    "options_en": [
-      "Paris, France",
-      "New York, USA",
-      "Geneva, Switzerland",
-      "Vienna, Austria"
-    ],
-    "options_hi": [
-      "पेरिस, फ्रांस",
-      "न्यूयॉर्क, यूएसए",
-      "जिनेवा, स्विट्जरलैंड",
-      "वियना, ऑस्ट्रिया"
-    ],
-    "correct_option": 2,
-    "explanation_en": "Geneva hosts WHO, WTO, ILO, WIPO, and WMO. (UNESCO = Paris; UNICEF/UN = New York; IAEA/OPEC = Vienna).",
-    "explanation_hi": "WHO, WTO और ILO का मुख्यालय जिनेवा में है। (UNESCO = पेरिस; UNICEF = न्यूयॉर्क; IAEA/OPEC = वियना)।",
-    "shortcut_en": "Geneva = WHO, WTO, ILO, WIPO (Work/Wealth/Weather/Trade/Health).",
-    "shortcut_hi": "WHO = जिनेवा।",
-    "formula_text": "Geneva(WHO/WTO/ILO) | Paris(UNESCO) | NY(UN/UNICEF) | Vienna(OPEC/IAEA)",
-    "est_time_sec": 20,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Awareness",
-    "subject_name": "General Awareness",
-    "chapter_name": "Sports, International Orgs & Headquarters",
-    "topic_name": "Cricket / Football / Hockey Trophies",
-    "difficulty": "easy",
-    "question_en": "\"Ranji Trophy\", \"Irani Cup\", and \"Duleep Trophy\" are prestigious domestic tournaments associated with which sport in India?",
-    "question_hi": "\"रणजी ट्रॉफी\", \"ईरानी कप\" और \"दिलीप ट्रॉफी\" भारत में किस खेल की प्रतिष्ठित घरेलू प्रतियोगिताएँ हैं?",
-    "options_en": [
-      "Field Hockey",
-      "Football",
-      "Cricket",
-      "Badminton"
-    ],
-    "options_hi": [
-      "हॉकी",
-      "फुटबॉल",
-      "क्रिकेट",
-      "बैडमिंटन"
-    ],
-    "correct_option": 2,
-    "explanation_en": "Ranji, Duleep, Irani, Vijay Hazare, and Deodhar trophies belong to Indian domestic Cricket. (Santosh Trophy & Durand Cup = Football; Sultan Azlan Shah = Hockey).",
-    "explanation_hi": "रणजी, ईरानी व दिलीप ट्रॉफी क्रिकेट से जुड़ी हैं। (संतोष ट्रॉफी व डूरंड कप = फुटबॉल)।",
-    "shortcut_en": "Ranji / Duleep / Irani / Vijay Hazare = Cricket.",
-    "shortcut_hi": "रणजी/ईरानी/दिलीप = क्रिकेट।",
-    "formula_text": "Cricket(Ranji,Duleep) | Football(Santosh,Durand) | Badminton(Thomas,Uber)",
-    "est_time_sec": 20,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Awareness",
-    "subject_name": "General Awareness",
-    "chapter_name": "Sports, International Orgs & Headquarters",
-    "topic_name": "BIMSTEC / SAARC / BRICS Headquarters",
-    "difficulty": "easy",
-    "question_en": "Where is the permanent Secretariat of SAARC (South Asian Association for Regional Cooperation) located?",
-    "question_hi": "दक्षिण एशियाई क्षेत्रीय सहयोग संगठन (SAARC) का स्थायी सचिवालय कहाँ स्थित है?",
-    "options_en": [
-      "Kathmandu, Nepal",
-      "Dhaka, Bangladesh",
-      "New Delhi, India",
-      "Colombo, Sri Lanka"
-    ],
-    "options_hi": [
-      "काठमांडू, नेपाल",
-      "ढाका, बांग्लादेश",
-      "नई दिल्ली, भारत",
-      "कोलंबो, श्रीलंका"
-    ],
-    "correct_option": 0,
-    "explanation_en": "SAARC was founded in Dhaka (1985), with its Secretariat in Kathmandu (Nepal). BIMSTEC Secretariat is in Dhaka (Bangladesh); ASEAN in Jakarta.",
-    "explanation_hi": "SAARC की स्थापना ढाका (1985) में हुई थी तथा इसका मुख्यालय काठमांडू (नेपाल) में है। (BIMSTEC = ढाका)।",
-    "shortcut_en": "SAARC = Kathmandu; BIMSTEC = Dhaka; ASEAN = Jakarta.",
-    "shortcut_hi": "SAARC सचिवालय = काठमांडू।",
-    "formula_text": "SAARC(Kathmandu, 8 members) | BIMSTEC(Dhaka, 7 members)",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Awareness",
-    "subject_name": "General Awareness",
-    "chapter_name": "Sports, International Orgs & Headquarters",
-    "topic_name": "Thomas Cup & Uber Cup (Badminton)",
-    "difficulty": "moderate",
-    "question_en": "The Thomas Cup (Men) and Uber Cup (Women) are premier international team championships for which sport?",
-    "question_hi": "थॉमस कप (पुरुष) और उबेर कप (महिला) किस खेल की प्रमुख अंतर्राष्ट्रीय टीम चैंपियनशिप हैं?",
-    "options_en": [
-      "Table Tennis",
-      "Badminton",
-      "Lawn Tennis",
-      "Squash"
-    ],
-    "options_hi": [
-      "टेबल टेनिस",
-      "बैडमिंटन",
-      "लॉन टेनिस",
-      "स्क्वैश"
-    ],
-    "correct_option": 1,
-    "explanation_en": "Thomas Cup (Men) & Uber Cup (Women) are Badminton world team events (India won its historic maiden Thomas Cup in 2022!). Davis Cup & Billie Jean King Cup are Tennis.",
-    "explanation_hi": "थॉमस कप और उबेर कप बैडमिंटन से संबंधित हैं (भारत ने 2022 में पहली बार थॉमस कप जीता)। (डेविस कप = टेनिस)।",
-    "shortcut_en": "Thomas + Uber = Badminton; Davis = Tennis.",
-    "shortcut_hi": "थॉमस व उबेर कप = बैडमिंटन।",
-    "formula_text": "Badminton: Thomas(M), Uber(W), Sudirman(Mixed)",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Awareness",
-    "subject_name": "General Awareness",
-    "chapter_name": "Sports, International Orgs & Headquarters",
-    "topic_name": "Asian Development Bank (ADB) & AIIB HQ",
-    "difficulty": "moderate",
-    "question_en": "Where is the headquarters of the Asian Development Bank (ADB) situated?",
-    "question_hi": "एशियाई विकास बैंक (ADB) का मुख्यालय कहाँ स्थित है?",
-    "options_en": [
-      "Shanghai, China",
-      "Tokyo, Japan",
-      "Singapore",
-      "Manila, Philippines"
-    ],
-    "options_hi": [
-      "शंघाई, चीन",
-      "टोक्यो, जापान",
-      "सिंगापुर",
-      "मनीला, फिलीपींस"
-    ],
-    "correct_option": 3,
-    "explanation_en": "ADB (founded 1966) = Mandaluyong, Metro Manila (Philippines). New Development Bank (BRICS Bank) = Shanghai; AIIB = Beijing.",
-    "explanation_hi": "ADB (स्थापना 1966) का मुख्यालय मनीला (फिलीपींस) में है। (ब्रिक्स NDB बैंक = शंघाई; AIIB = बीजिंग)।",
-    "shortcut_en": "ADB = Manila; NDB(BRICS) = Shanghai; AIIB = Beijing.",
-    "shortcut_hi": "ADB = मनीला।",
-    "formula_text": "ADB(Manila) | NDB(Shanghai) | AIIB(Beijing)",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Awareness",
-    "subject_name": "General Awareness",
-    "chapter_name": "Sports, International Orgs & Headquarters",
-    "topic_name": "Major Dhyan Chand & National Sports Day",
-    "difficulty": "moderate",
-    "question_en": "India celebrates National Sports Day every year on August 29 to mark the birth anniversary of which legendary athlete?",
-    "question_hi": "भारत में प्रतिवर्ष 29 अगस्त को \"राष्ट्रीय खेल दिवस\" किस महान खिलाड़ी की जयंती के उपलक्ष्य में मनाया जाता है?",
-    "options_en": [
-      "Milkha Singh",
-      "K. D. Jadhav",
-      "Major Dhyan Chand",
-      "Balbir Singh Sr."
-    ],
-    "options_hi": [
-      "मिल्खा सिंह",
-      "के. डी. जाधव",
-      "मेजर ध्यानचंद",
-      "बलबीर सिंह सीनियर"
-    ],
-    "correct_option": 2,
-    "explanation_en": "Hockey wizard Major Dhyan Chand (born August 29, 1905 in Prayagraj) won 3 Olympic golds (1928, 1932, 1936). India’s highest sporting honour is now the Major Dhyan Chand Khel Ratna Award.",
-    "explanation_hi": "हॉकी के जादूगर मेजर ध्यानचंद की जयंती (29 अगस्त) को राष्ट्रीय खेल दिवस के रूप में मनाया जाता है।",
-    "shortcut_en": "Aug 29 = Major Dhyan Chand.",
-    "shortcut_hi": "29 अगस्त = मेजर ध्यानचंद।",
-    "formula_text": "Aug 29 -> National Sports Day (Dhyan Chand, 1905)",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Awareness",
-    "subject_name": "General Awareness",
-    "chapter_name": "Sports, International Orgs & Headquarters",
-    "topic_name": "Grand Slam Court Surfaces",
-    "difficulty": "moderate",
-    "question_en": "Which among the four Tennis Grand Slam tournaments is played on Clay Courts?",
-    "question_hi": "चारों टेनिस ग्रैंड स्लैम टूर्नामेंटों में से कौन-सा \"क्ले कोर्ट\" (मिट्टी के कोर्ट) पर खेला जाता है?",
-    "options_en": [
-      "Wimbledon",
-      "French Open (Roland-Garros)",
-      "Australian Open",
-      "US Open"
-    ],
-    "options_hi": [
-      "विंबलडन",
-      "फ्रेंच ओपन (रोलां गैरो)",
-      "ऑस्ट्रेलियन ओपन",
-      "यूएस ओपन"
-    ],
-    "correct_option": 1,
-    "explanation_en": "Grand Slams: Australian Open & US Open = Hard Court; French Open = Red Clay; Wimbledon = Grass.",
-    "explanation_hi": "फ्रेंच ओपन क्ले कोर्ट पर, विंबलडन घास (Grass) पर, तथा ऑस्ट्रेलियन व यूएस ओपन हार्ड कोर्ट पर खेले जाते हैं।",
-    "shortcut_en": "Aus/US = Hard; French = Clay; Wimbledon = Grass.",
-    "shortcut_hi": "फ्रेंच = क्ले; विंबलडन = घास।",
-    "formula_text": "Calendar Order: Aus(Hard) -> French(Clay) -> Wimbledon(Grass) -> US(Hard)",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Awareness",
-    "subject_name": "General Awareness",
-    "chapter_name": "Sports, International Orgs & Headquarters",
-    "topic_name": "ICJ Location (Peace Palace The Hague)",
-    "difficulty": "moderate",
-    "question_en": "Where is the permanent seat of the International Court of Justice (ICJ), the principal judicial organ of the United Nations?",
-    "question_hi": "संयुक्त राष्ट्र के प्रमुख न्यायिक अंग \"अंतर्राष्ट्रीय न्यायालय\" (ICJ) का मुख्यालय कहाँ स्थित है?",
-    "options_en": [
-      "Geneva, Switzerland",
-      "New York, USA",
-      "Brussels, Belgium",
-      "The Hague, Netherlands"
-    ],
-    "options_hi": [
-      "जिनेवा, स्विट्जरलैंड",
-      "न्यूयॉर्क, यूएसए",
-      "ब्रुसेल्स, बेल्जियम",
-      "द हेग, नीदरलैंड्स"
-    ],
-    "correct_option": 3,
-    "explanation_en": "Out of the 6 principal organs of the UN, 5 sit in New York while ONLY the ICJ sits outside — at the Peace Palace in The Hague, Netherlands (15 judges, 9-year term).",
-    "explanation_hi": "संयुक्त राष्ट्र के 6 अंगों में से केवल ICJ का मुख्यालय न्यूयॉर्क से बाहर द हेग (नीदरलैंड्स) में स्थित है (15 न्यायाधीश, 9 वर्ष कार्यकाल)।",
-    "shortcut_en": "ICJ = Peace Palace, The Hague (15 judges, 9-yr term).",
-    "shortcut_hi": "ICJ = द हेग (नीदरलैंड्स)।",
-    "formula_text": "ICJ: 15 Judges | 9-yr Term | Seat: The Hague",
-    "est_time_sec": 30,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Awareness",
-    "subject_name": "General Awareness",
-    "chapter_name": "Sports, International Orgs & Headquarters",
-    "topic_name": "International Solar Alliance HQ (India)",
-    "difficulty": "hard",
-    "question_en": "Which major intergovernmental organization founded jointly by India and France at COP21 (2015) has its headquarters in Gurugram, India?",
-    "question_hi": "भारत और फ्रांस द्वारा संयुक्त रूप से COP21 (2015) में स्थापित किस अंतर-सरकारी संगठन का मुख्यालय गुरुग्राम (भारत) में स्थित है?",
-    "options_en": [
-      "International Solar Alliance (ISA)",
-      "Global Biofuels Alliance",
-      "Coalition for Disaster Resilient Infrastructure (New Delhi)",
-      "International Renewable Energy Agency (Abu Dhabi)"
-    ],
-    "options_hi": [
-      "अंतर्राष्ट्रीय सौर गठबंधन (ISA)",
-      "ग्लोबल बायोफ्यूल्स एलायंस",
-      "CDRI (नई दिल्ली)",
-      "IRENA (अबू धाबी)"
-    ],
-    "correct_option": 0,
-    "explanation_en": "International Solar Alliance (ISA), launched by India & France at Paris COP21 in Nov 2015, is headquartered in Gurugram, Haryana. (Note: CDRI HQ is in New Delhi; IRENA is in Masdar, UAE).",
-    "explanation_hi": "भारत व फ्रांस द्वारा पेरिस जलवायु सम्मेलन 2015 में स्थापित अंतर्राष्ट्रीय सौर गठबंधन (ISA) का मुख्यालय गुरुग्राम (हरियाणा) में है।",
-    "shortcut_en": "ISA HQ = Gurugram, Haryana (2015 India-France).",
-    "shortcut_hi": "ISA मुख्यालय = गुरुग्राम।",
-    "formula_text": "ISA: Gurugram | IRENA: Abu Dhabi | UNEP: Nairobi",
-    "est_time_sec": 35,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Awareness",
-    "subject_name": "General Awareness",
-    "chapter_name": "Sports, International Orgs & Headquarters",
-    "topic_name": "Olympic First Indian Individual Medalists",
-    "difficulty": "hard",
-    "question_en": "Who became the FIRST Indian woman to win an individual Olympic medal (Bronze in Weightlifting at Sydney 2000)?",
-    "question_hi": "ओलंपिक में व्यक्तिगत पदक (सिडनी 2000 भारोत्तोलन में कांस्य) जीतने वाली पहली भारतीय महिला कौन बनी थीं?",
-    "options_en": [
-      "P. T. Usha",
-      "Karnam Malleswari",
-      "Mary Kom",
-      "P. V. Sindhu"
-    ],
-    "options_hi": [
-      "पी. टी. उषा",
-      "कर्णम मल्लेश्वरी",
-      "मैरी कॉम",
-      "पी. वी. सिंधु"
-    ],
-    "correct_option": 1,
-    "explanation_en": "Karnam Malleswari (Sydney 2000, Weightlifting 69 kg Bronze) was the first Indian woman Olympic medalist. Abhinav Bindra (Beijing 2008) won India’s first individual Gold; Neeraj Chopra (Tokyo 2020) won first Athletics Gold.",
-    "explanation_hi": "कर्णम मल्लेश्वरी (2000 सिडनी, भारोत्तोलन) ओलंपिक पदक जीतने वाली प्रथम भारतीय महिला थीं।",
-    "shortcut_en": "1st Indian Woman Olympic Medalist = Karnam Malleswari (2000).",
-    "shortcut_hi": "प्रथम भारतीय महिला ओलंपिक पदक विजेता = कर्णम मल्लेश्वरी।",
-    "formula_text": "K.D. Jadhav(1952) | Malleswari(2000) | Bindra(2008) | Neeraj(2020)",
-    "est_time_sec": 30,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Awareness",
-    "subject_name": "General Awareness",
-    "chapter_name": "Uttar Pradesh History, Culture & Geography",
-    "topic_name": "UP Classical Dance (Kathak)",
-    "difficulty": "easy",
-    "question_en": "Which classical dance form of India is native to Uttar Pradesh, notably patronized by Lucknow and Banaras gharanas?",
-    "question_hi": "उत्तर प्रदेश से संबंधित भारत का प्रमुख शास्त्रीय नृत्य कौन-सा है, जिसे लखनऊ व बनारस घरानों का विशेष संरक्षण प्राप्त है?",
-    "options_en": [
-      "Kathakali",
-      "Odissi",
-      "Kuchipudi",
-      "Kathak"
-    ],
-    "options_hi": [
-      "कथकली",
-      "ओडिसी",
-      "कुचिपुड़ी",
-      "कथक"
-    ],
-    "correct_option": 3,
-    "explanation_en": "Kathak is Uttar Pradesh’s classical dance (Birju Maharaj, Sitara Devi, Shambhu Maharaj). Kathakali hails from Kerala.",
-    "explanation_hi": "कथक उत्तर प्रदेश का एकमात्र शास्त्रीय नृत्य है (प्रमुख कलाकार: पं. बिरजू महाराज)।",
-    "shortcut_en": "UP = Kathak; Kerala = Kathakali.",
-    "shortcut_hi": "उत्तर प्रदेश = कथक।",
-    "formula_text": "UP Classical Dance: Kathak (Lucknow & Banaras Gharanas)",
+    "explanation_en": "आ + ए = ऐ (Vriddhi Swar Sandhi): सदा + एव = सदैव।",
+    "explanation_hi": "\"सदैव\" में आ + ए के मेल से \"ऐ\" बनता है (वृद्धि स्वर संधि): सदा + एव = सदैव।",
+    "shortcut_en": "ऐ/औ मात्रा दिखाई दे तो प्रायः वृद्धि संधि: सदा + एव।",
+    "shortcut_hi": "ऐ की मात्रा -> वृद्धि संधि (सदा + एव)।",
+    "formula_text": "अ/आ + ए/ऐ -> ऐ (वृद्धि संधि)",
     "est_time_sec": 20,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "up-police",
-      "uppsc-pcs"
+      "upsssc-pet"
     ]
   },
   {
-    "section": "General Awareness",
-    "subject_name": "General Awareness",
-    "chapter_name": "Uttar Pradesh History, Culture & Geography",
-    "topic_name": "State Symbols of Uttar Pradesh",
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "संधि और समास",
+    "topic_name": "दीर्घ स्वर संधि",
     "difficulty": "easy",
-    "question_en": "Which flower and tree are the official State Flower and State Tree of Uttar Pradesh respectively?",
-    "question_hi": "उत्तर प्रदेश का आधिकारिक राजकीय पुष्प और राजकीय वृक्ष क्रमशः कौन-सा है?",
+    "question_en": "Choose the correct Sandhi-Vicched of \"विद्यालय\":",
+    "question_hi": "\"विद्यालय\" शब्द का सही संधि-विच्छेद क्या होगा?",
     "options_en": [
-      "Palash (Tesu) and Ashoka tree",
-      "Lotus and Banyan",
-      "Marigold and Neem",
-      "Rose and Peepal"
+      "विद्य + आलय",
+      "विद्या + अलय",
+      "विद् + आलय",
+      "विद्या + आलय"
     ],
     "options_hi": [
-      "पलाश (टेसू) और अशोक वृक्ष",
-      "कमल और बरगद",
-      "गेंदा और नीम",
-      "गुलाब और पीपल"
-    ],
-    "correct_option": 0,
-    "explanation_en": "UP State Symbols: Animal = Barasingha (Swamp Deer); Bird = Sarus Crane; Flower = Palash (Tesu, Flame of Forest); Tree = Ashoka.",
-    "explanation_hi": "उत्तर प्रदेश के राजकीय प्रतीक: पशु = बारहसिंघा, पक्षी = सारस क्रेन, पुष्प = पलाश (टेसू), वृक्ष = अशोक।",
-    "shortcut_en": "UP: Animal(Barasingha), Bird(Sarus), Flower(Palash), Tree(Ashoka).",
-    "shortcut_hi": "UP प्रतीक: पुष्प = पलाश; वृक्ष = अशोक।",
-    "formula_text": "UP State Symbols: Barasingha | Sarus Crane | Palash | Ashoka",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Awareness",
-    "subject_name": "General Awareness",
-    "chapter_name": "Uttar Pradesh History, Culture & Geography",
-    "topic_name": "Ganga Entry & Exit Districts in UP",
-    "difficulty": "easy",
-    "question_en": "Through which district does the Ganga River FIRST enter Uttar Pradesh from Uttarakhand?",
-    "question_hi": "उत्तराखंड से निकलने के बाद गंगा नदी उत्तर प्रदेश के किस जिले में सर्वप्रथम प्रवेश करती है?",
-    "options_en": [
-      "Saharanpur",
-      "Bijnor",
-      "Haridwar",
-      "Ballia"
-    ],
-    "options_hi": [
-      "सहारनपुर",
-      "बिजनौर",
-      "हरिद्वार",
-      "बलिया"
-    ],
-    "correct_option": 1,
-    "explanation_en": "Ganga enters UP at Bijnor, flows across 28 districts, and exits UP into Bihar at Ballia (the easternmost district of UP).",
-    "explanation_hi": "गंगा नदी उत्तर प्रदेश में बिजनौर जिले से प्रवेश करती है और सबसे पूर्वी जिले बलिया से बाहर निकलती है।",
-    "shortcut_en": "Entry = Bijnor; Exit = Ballia (28 districts in UP).",
-    "shortcut_hi": "प्रवेश = बिजनौर; निकास = बलिया।",
-    "formula_text": "Ganga in UP: Enters Bijnor -> Exits Ballia (28 districts)",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Awareness",
-    "subject_name": "General Awareness",
-    "chapter_name": "Uttar Pradesh History, Culture & Geography",
-    "topic_name": "Extreme Cardinal Districts of UP",
-    "difficulty": "moderate",
-    "question_en": "Which district of Uttar Pradesh is the ONLY district that touches four different states (Madhya Pradesh, Chhattisgarh, Jharkhand, and Bihar)?",
-    "question_hi": "उत्तर प्रदेश का कौन-सा एकमात्र जिला चार राज्यों (मध्य प्रदेश, छत्तीसगढ़, झारखंड और बिहार) की सीमाओं को स्पर्श करता है?",
-    "options_en": [
-      "Lalitpur",
-      "Saharanpur",
-      "Sonbhadra",
-      "Ballia"
-    ],
-    "options_hi": [
-      "ललितपुर",
-      "सहारनपुर",
-      "सोनभद्र",
-      "बलिया"
-    ],
-    "correct_option": 2,
-    "explanation_en": "Sonbhadra (southernmost district) borders MP, Chhattisgarh, Jharkhand, and Bihar. Note: Lalitpur is surrounded on three sides by MP; Saharanpur touches HP, HR & UK.",
-    "explanation_hi": "दक्षिणी जिला सोनभद्र चार राज्यों (MP, CG, JH, BR) से सीमा साझा करता है। सहारनपुर तीन राज्यों (HP, HR, UK) से मिलता है।",
-    "shortcut_en": "4 states = Sonbhadra; 3 states North = Saharanpur; 3 sides MP = Lalitpur.",
-    "shortcut_hi": "4 राज्यों की सीमा = सोनभद्र।",
-    "formula_text": "UP Cardinal Districts: E=Ballia, W=Shamli, N=Saharanpur, S=Sonbhadra",
-    "est_time_sec": 30,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Awareness",
-    "subject_name": "General Awareness",
-    "chapter_name": "Uttar Pradesh History, Culture & Geography",
-    "topic_name": "1857 Spark & Meerut / Chauri Chaura",
-    "difficulty": "moderate",
-    "question_en": "From which city of Uttar Pradesh did the Revolt of 1857 formally begin as a military mutiny on May 10, 1857?",
-    "question_hi": "10 मई 1857 को उत्तर प्रदेश के किस शहर से 1857 के प्रथम स्वतंत्रता संग्राम का सैनिक विद्रोह प्रारंभ हुआ था?",
-    "options_en": [
-      "Kanpur",
-      "Barrackpore",
-      "Jhansi",
-      "Meerut"
-    ],
-    "options_hi": [
-      "कानपुर",
-      "बैरकपुर",
-      "झांसी",
-      "मेरठ"
+      "विद्य + आलय",
+      "विद्या + अलय",
+      "विद् + आलय",
+      "विद्या + आलय"
     ],
     "correct_option": 3,
-    "explanation_en": "Though Mangal Pandey revolted in Barrackpore (Bengal, March 1857), the widespread organized uprising started in Meerut on May 10, 1857.",
-    "explanation_hi": "10 मई 1857 को मेरठ छावनी से 1857 के व्यापक विद्रोह की शुरुआत हुई थी।",
-    "shortcut_en": "May 10, 1857 uprising start = Meerut.",
-    "shortcut_hi": "10 मई 1857 शुरुआत = मेरठ।",
-    "formula_text": "May 10, 1857 = Meerut Cantt -> Marched to Delhi",
-    "est_time_sec": 25,
+    "explanation_en": "आ + आ = आ (Deergha Swar Sandhi): विद्या + आलय = विद्यालय।",
+    "explanation_hi": "विद्या + आलय = विद्यालय (आ + आ = आ, दीर्घ स्वर संधि)।",
+    "shortcut_en": "समान दीर्घ स्वर संधि: विद्या + आलय।",
+    "shortcut_hi": "दीर्घ संधि: विद्या + आलय।",
+    "formula_text": "अ/आ + अ/आ -> आ",
+    "est_time_sec": 15,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "up-police",
-      "uppsc-pcs"
+      "upsssc-pet"
     ]
   },
   {
-    "section": "General Awareness",
-    "subject_name": "General Awareness",
-    "chapter_name": "Uttar Pradesh History, Culture & Geography",
-    "topic_name": "UP Handicraft & GI Hubs (ODOP)",
-    "difficulty": "moderate",
-    "question_en": "Under Uttar Pradesh’s \"One District One Product\" (ODOP) scheme, which city is world-famous for Brassware (\"Peetal Nagari\"), and which for Glass Bangles?",
-    "question_hi": "उत्तर प्रदेश की \"एक जिला एक उत्पाद\" (ODOP) योजना के तहत कौन-सा शहर पीतल नगरी (Brassware) और कौन-सा कांच की चूड़ियों के लिए विश्व प्रसिद्ध है?",
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "संधि और समास",
+    "topic_name": "द्विगु समास",
+    "difficulty": "easy",
+    "question_en": "Which Samas (compound) is present in the Hindi word \"चौराहा\" (meeting of four roads)?",
+    "question_hi": "शब्द \"चौराहा\" में कौन-सा समास निहित है?",
     "options_en": [
-      "Aligarh and Meerut",
-      "Moradabad and Firozabad",
-      "Kanpur and Agra",
-      "Varanasi and Bhadohi"
+      "द्वंद्व समास",
+      "द्विगु समास",
+      "अव्ययीभाव समास",
+      "कर्मधारय समास"
     ],
     "options_hi": [
-      "अलीगढ़ और मेरठ",
-      "मुरादाबाद और फिरोजाबाद",
-      "कानपुर और आगरा",
-      "वाराणसी और भदोही"
+      "द्वंद्व समास",
+      "द्विगु समास",
+      "अव्ययीभाव समास",
+      "कर्मधारय समास"
     ],
     "correct_option": 1,
-    "explanation_en": "Moradabad = Brassware (\"Peetal Nagari\"); Firozabad = Glassware/Bangles (\"Suhag Nagari\"); Aligarh = Locks; Meerut = Sports Goods; Bhadohi = Carpets.",
-    "explanation_hi": "मुरादाबाद पीतल के काम के लिए तथा फिरोजाबाद कांच की चूड़ियों (सुहाग नगरी) के लिए प्रसिद्ध है।",
-    "shortcut_en": "Moradabad=Brass | Firozabad=Glass | Aligarh=Locks | Meerut=Sports.",
-    "shortcut_hi": "पीतल=मुरादाबाद | कांच की चूड़ियाँ=फिरोजाबाद।",
-    "formula_text": "UP Industrial Cities: Moradabad(Brass), Firozabad(Glass), Kannauj(Perfume)",
-    "est_time_sec": 30,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Awareness",
-    "subject_name": "General Awareness",
-    "chapter_name": "Uttar Pradesh History, Culture & Geography",
-    "topic_name": "Chauri Chaura & Kakori Incidents",
-    "difficulty": "moderate",
-    "question_en": "In which district of Uttar Pradesh did the Chauri Chaura incident occur on February 4, 1922, leading Gandhi to suspend the Non-Cooperation Movement?",
-    "question_hi": "4 फरवरी 1922 को चौरी-चौरा की घटना उत्तर प्रदेश के किस जिले में हुई थी, जिसके बाद गांधीजी ने असहयोग आंदोलन वापस ले लिया?",
-    "options_en": [
-      "Gorakhpur",
-      "Deoria",
-      "Azamgarh",
-      "Prayagraj"
-    ],
-    "options_hi": [
-      "गोरखपुर",
-      "देवरिया",
-      "आजमगढ़",
-      "प्रयागराज"
-    ],
-    "correct_option": 0,
-    "explanation_en": "Chauri Chaura lies in Gorakhpur district of eastern UP; following the police station burning (Feb 1922), Gandhi halted NCM via the Bardoli Resolution.",
-    "explanation_hi": "चौरी-चौरा उत्तर प्रदेश के गोरखपुर जिले में स्थित है। इस घटना के बाद बारदोली प्रस्ताव से असहयोग आंदोलन स्थगित हुआ।",
-    "shortcut_en": "Chauri Chaura (Feb 1922) = Gorakhpur.",
-    "shortcut_hi": "चौरी-चौरा = गोरखपुर।",
-    "formula_text": "Chauri Chaura (Feb 4, 1922) = Gorakhpur | Kakori (Aug 1925) = Lucknow",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Awareness",
-    "subject_name": "General Awareness",
-    "chapter_name": "Uttar Pradesh History, Culture & Geography",
-    "topic_name": "UP Major Rivers & Dams (Rihand)",
-    "difficulty": "moderate",
-    "question_en": "Govind Ballabh Pant Sagar, India’s largest artificial reservoir by volume, is created by the Rihand Dam in which district of Uttar Pradesh?",
-    "question_hi": "भारत की सबसे बड़ी कृत्रिम झील \"गोविंद बल्लभ पंत सागर\" उत्तर प्रदेश के किस जिले में रिहंद बांध पर स्थित है?",
-    "options_en": [
-      "Mirzapur",
-      "Jhansi",
-      "Lalitpur",
-      "Sonbhadra"
-    ],
-    "options_hi": [
-      "मिर्जापुर",
-      "झांसी",
-      "ललितपुर",
-      "सोनभद्र"
-    ],
-    "correct_option": 3,
-    "explanation_en": "Rihand Dam (Pipri, Sonbhadra) sits on the Rihand river (a tributary of the Son), forming the Govind Ballabh Pant Sagar reservoir.",
-    "explanation_hi": "रिहंद नदी (सोन की सहायक) पर सोनभद्र (पिपरी) में निर्मित बांध के पीछे गोविंद बल्लभ पंत सागर जलाशय स्थित है।",
-    "shortcut_en": "Rihand Dam / GB Pant Sagar = Sonbhadra; Matatila = Betwa (Lalitpur).",
-    "shortcut_hi": "रिहंद बांध / गो. ब. पंत सागर = सोनभद्र।",
-    "formula_text": "Rihand(Sonbhadra) | Matatila(Betwa-Lalitpur)",
-    "est_time_sec": 30,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Awareness",
-    "subject_name": "General Awareness",
-    "chapter_name": "Uttar Pradesh History, Culture & Geography",
-    "topic_name": "Largest & Smallest UP Districts by Area",
-    "difficulty": "hard",
-    "question_en": "Which is the LARGEST and SMALLEST district of Uttar Pradesh by geographical area respectively?",
-    "question_hi": "क्षेत्रफल की दृष्टि से उत्तर प्रदेश का क्रमशः सबसे बड़ा और सबसे छोटा जिला कौन-सा है?",
-    "options_en": [
-      "Prayagraj and Bhadohi",
-      "Sonbhadra and Shamli",
-      "Lakhimpur Kheri and Hapur",
-      "Sitapur and Mahoba"
-    ],
-    "options_hi": [
-      "प्रयागराज और भदोही",
-      "सोनभद्र और शामली",
-      "लखीमपुर खीरी और हापुड़",
-      "सीतापुर और महोबा"
-    ],
-    "correct_option": 2,
-    "explanation_en": "By Area in UP: Largest = Lakhimpur Kheri (~7,680 sq km); Smallest = Hapur (~660 sq km). By Population (2011): Largest = Prayagraj; Smallest = Mahoba.",
-    "explanation_hi": "क्षेत्रफल में सबसे बड़ा जिला लखीमपुर खीरी और सबसे छोटा हापुड़ है। (जनसंख्या में सबसे बड़ा प्रयागराज और सबसे छोटा महोबा है)।",
-    "shortcut_en": "Area: Max=Kheri, Min=Hapur | Population: Max=Prayagraj, Min=Mahoba.",
-    "shortcut_hi": "क्षेत्रफल: बड़ा=लखीमपुर खीरी, छोटा=हापुड़।",
-    "formula_text": "UP Area: Kheri > Sonbhadra > Hardoi ... Min: Hapur",
-    "est_time_sec": 35,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Awareness",
-    "subject_name": "General Awareness",
-    "chapter_name": "Uttar Pradesh History, Culture & Geography",
-    "topic_name": "Buddha Sarnath, Shravasti & Kushinagar in UP",
-    "difficulty": "hard",
-    "question_en": "Where did Gautama Buddha spend the maximum number of rainy seasons (Vassa) and deliver the highest number of sermons in Uttar Pradesh?",
-    "question_hi": "गौतम बुद्ध ने उत्तर प्रदेश के किस स्थान पर सर्वाधिक वर्षावास (चातुर्मास) व्यतीत किए और सर्वाधिक उपदेश दिए?",
-    "options_en": [
-      "Shravasti",
-      "Kaushambi",
-      "Kushinagar",
-      "Sarnath"
-    ],
-    "options_hi": [
-      "श्रावस्ती",
-      "कौशांबी",
-      "कुशीनगर",
-      "सारनाथ"
-    ],
-    "correct_option": 0,
-    "explanation_en": "Buddha delivered the maximum sermons and spent 25 rainy seasons at Shravasti (ancient capital of Kosala Mahajanapada). First sermon was at Sarnath; Mahaparinirvana at Kushinagar.",
-    "explanation_hi": "बुद्ध ने कोसल महाजनपद की राजधानी श्रावस्ती में सर्वाधिक उपदेश दिए और सर्वाधिक वर्षावास व्यतीत किए।",
-    "shortcut_en": "First Sermon=Sarnath | Most Sermons=Shravasti | Death=Kushinagar.",
-    "shortcut_hi": "सर्वाधिक उपदेश = श्रावस्ती।",
-    "formula_text": "Shravasti(Most Sermons) | Sarnath(1st) | Kushinagar(Mahaparinirvana)",
-    "est_time_sec": 35,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Awareness",
-    "subject_name": "General Awareness",
-    "chapter_name": "UP Governance, Polity & Schemes",
-    "topic_name": "UP Assembly, Council & Parliamentary Seats",
-    "difficulty": "easy",
-    "question_en": "How many seats does Uttar Pradesh have in the Lok Sabha and Rajya Sabha respectively (the highest among all Indian states)?",
-    "question_hi": "लोकसभा और राज्यसभा में उत्तर प्रदेश के पास क्रमशः कितनी सीटें हैं (जो सभी भारतीय राज्यों में सर्वाधिक हैं)?",
-    "options_en": [
-      "75 Lok Sabha and 30 Rajya Sabha",
-      "80 Lok Sabha and 31 Rajya Sabha",
-      "85 Lok Sabha and 35 Rajya Sabha",
-      "78 Lok Sabha and 28 Rajya Sabha"
-    ],
-    "options_hi": [
-      "75 लोकसभा और 30 राज्यसभा",
-      "80 लोकसभा और 31 राज्यसभा",
-      "85 लोकसभा और 35 राज्यसभा",
-      "78 लोकसभा और 28 राज्यसभा"
-    ],
-    "correct_option": 1,
-    "explanation_en": "UP seats: 80 Lok Sabha, 31 Rajya Sabha, 403 Vidhan Sabha (Legislative Assembly), 100 Vidhan Parishad (Legislative Council), across 75 districts.",
-    "explanation_hi": "उत्तर प्रदेश में 80 लोकसभा, 31 राज्यसभा, 403 विधानसभा, 100 विधान परिषद सीटें तथा 75 जिले (18 मंडल) हैं।",
-    "shortcut_en": "UP Numbers: Districts=75, LS=80, RS=31, VS=403, VP=100.",
-    "shortcut_hi": "LS=80, RS=31, विधानसभा=403, विधानपरिषद=100।",
-    "formula_text": "UP: 75 Dist | 18 Divisions | 80 LS | 31 RS | 403 MLA | 100 MLC",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Awareness",
-    "subject_name": "General Awareness",
-    "chapter_name": "UP Governance, Polity & Schemes",
-    "topic_name": "UP First Governor & Chief Minister",
-    "difficulty": "easy",
-    "question_en": "Who was the first Governor of Uttar Pradesh (then United Provinces, and also the first woman Governor of any Indian state)?",
-    "question_hi": "उत्तर प्रदेश (तत्कालीन संयुक्त प्रांत) की प्रथम राज्यपाल तथा स्वतंत्र भारत के किसी भी राज्य की पहली महिला राज्यपाल कौन थीं?",
-    "options_en": [
-      "Sucheta Kripalani",
-      "Sarojini Naidu",
-      "Vijayalakshmi Pandit",
-      "Anandiben Patel"
-    ],
-    "options_hi": [
-      "सुचेता कृपलानी",
-      "सरोजिनी नायडू",
-      "विजयलक्ष्मी पंडित",
-      "आनंदीबेन पटेल"
-    ],
-    "correct_option": 1,
-    "explanation_en": "Sarojini Naidu (1947–49) = 1st Governor of UP (and India’s 1st woman Governor). Sucheta Kripalani (1963) = 1st Woman Chief Minister (UP). Govind Ballabh Pant = 1st CM of UP.",
-    "explanation_hi": "सरोजिनी नायडू उत्तर प्रदेश की प्रथम राज्यपाल (तथा देश की प्रथम महिला राज्यपाल) थीं; सुचेता कृपलानी देश की प्रथम महिला मुख्यमंत्री (UP) थीं।",
-    "shortcut_en": "1st Governor = Sarojini Naidu; 1st CM = G.B. Pant; 1st Woman CM = Sucheta Kripalani.",
-    "shortcut_hi": "प्रथम राज्यपाल = सरोजिनी नायडू।",
-    "formula_text": "UP Firsts: Gov(Sarojini Naidu), CM(G.B. Pant), Woman CM(Sucheta Kripalani)",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Awareness",
-    "subject_name": "General Awareness",
-    "chapter_name": "UP Governance, Polity & Schemes",
-    "topic_name": "UP Administrative Divisions & Districts",
-    "difficulty": "easy",
-    "question_en": "How many total Districts and Administrative Divisions (Mandals) does Uttar Pradesh currently have?",
-    "question_hi": "वर्तमान में उत्तर प्रदेश में कुल कितने जिले और प्रशासनिक मंडल (Divisions) हैं?",
-    "options_en": [
-      "72 Districts and 16 Divisions",
-      "75 Districts and 20 Divisions",
-      "70 Districts and 18 Divisions",
-      "75 Districts and 18 Divisions"
-    ],
-    "options_hi": [
-      "72 जिले और 16 मंडल",
-      "75 जिले और 20 मंडल",
-      "70 जिले और 18 मंडल",
-      "75 जिले और 18 मंडल"
-    ],
-    "correct_option": 3,
-    "explanation_en": "Uttar Pradesh consists of 75 Districts grouped into 18 Administrative Divisions (Aligarh was the 18th Division created in 2008).",
-    "explanation_hi": "उत्तर प्रदेश में 75 जिले और 18 मंडल हैं (अलीगढ़ 18वाँ मंडल है)।",
-    "shortcut_en": "75 Districts + 18 Mandals.",
-    "shortcut_hi": "75 जिले और 18 मंडल।",
-    "formula_text": "UP Administrative Map = 18 Mandals -> 75 Districts",
+    "explanation_en": "When the first member (पूर्वपद) denotes a number indicating a group (चार राहों का समाहार), it is Dvigu Samas.",
+    "explanation_hi": "जिस समास का पहला पद संख्यावाचक विशेषण हो (चार राहों का समूह), उसे द्विगु समास कहते हैं।",
+    "shortcut_en": "पहला पद संख्या (\"चौ\"=4) -> द्विगु समास।",
+    "shortcut_hi": "संख्यावाची पूर्वपद -> द्विगु समास।",
+    "formula_text": "संख्यावाचक पूर्वपद = द्विगु समास",
     "est_time_sec": 20,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "up-police",
-      "uppsc-pcs"
+      "upsssc-pet"
     ]
   },
   {
-    "section": "General Awareness",
-    "subject_name": "General Awareness",
-    "chapter_name": "UP Governance, Polity & Schemes",
-    "topic_name": "Allahabad High Court Establishment",
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "संधि और समास",
+    "topic_name": "यण स्वर संधि",
     "difficulty": "moderate",
-    "question_en": "In which year was the High Court of Judicature at Allahabad (originally established at Agra in 1866) shifted to Allahabad (Prayagraj)?",
-    "question_hi": "मूल रूप से 1866 में आगरा में स्थापित इलाहाबाद उच्च न्यायालय को किस वर्ष इलाहाबाद (प्रयागराज) स्थानांतरित किया गया था?",
+    "question_en": "Select the correct Sandhi-Vicched of \"अत्यधिक\":",
+    "question_hi": "\"अत्यधिक\" शब्द का सही संधि-विच्छेद चुनिए:",
     "options_en": [
-      "1869",
-      "1862",
-      "1875",
-      "1858"
+      "अत्य + अधिक",
+      "अती + अधिक",
+      "अति + अधिक",
+      "अत + यधिक"
     ],
     "options_hi": [
-      "1869",
-      "1862",
-      "1875",
-      "1858"
-    ],
-    "correct_option": 0,
-    "explanation_en": "Established on March 17, 1866 at Agra under the Indian High Courts Act 1861, it moved to Allahabad in 1869 (its bench is in Lucknow).",
-    "explanation_hi": "1866 में आगरा में स्थापित होने के बाद इसे 1869 में इलाहाबाद (प्रयागराज) स्थानांतरित किया गया (खंडपीठ: लखनऊ)।",
-    "shortcut_en": "Agra 1866 -> Moved to Allahabad 1869.",
-    "shortcut_hi": "1866 आगरा -> 1869 प्रयागराज।",
-    "formula_text": "Allahabad HC: Est 1866(Agra) -> 1869(Prayagraj) | Bench: Lucknow",
-    "est_time_sec": 35,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Awareness",
-    "subject_name": "General Awareness",
-    "chapter_name": "UP Governance, Polity & Schemes",
-    "topic_name": "UP Official Languages Timeline",
-    "difficulty": "moderate",
-    "question_en": "Besides Hindi (1947), which language was declared the SECOND official language of Uttar Pradesh in 1989?",
-    "question_hi": "हिंदी (1947) के अतिरिक्त, 1989 में उत्तर प्रदेश की द्वितीय राजभाषा के रूप में किस भाषा को घोषित किया गया था?",
-    "options_en": [
-      "Sanskrit",
-      "Awadhi",
-      "Urdu",
-      "Bhojpuri"
-    ],
-    "options_hi": [
-      "संस्कृत",
-      "अवधी",
-      "उर्दू",
-      "भोजपुरी"
+      "अत्य + अधिक",
+      "अती + अधिक",
+      "अति + अधिक",
+      "अत + यधिक"
     ],
     "correct_option": 2,
-    "explanation_en": "Hindi became official in Oct 1947 (mandatory in offices 1968), and Urdu became UP’s 2nd official language in 1989.",
-    "explanation_hi": "1989 में उर्दू को उत्तर प्रदेश की दूसरी राजभाषा का दर्जा दिया गया था।",
-    "shortcut_en": "1st = Hindi (1947), 2nd = Urdu (1989).",
-    "shortcut_hi": "द्वितीय राजभाषा (1989) = उर्दू।",
-    "formula_text": "UP Official Languages: Hindi (1947), Urdu (1989)",
+    "explanation_en": "इ + अ = य (Yan Swar Sandhi): अति + अधिक = अत्यधिक।",
+    "explanation_hi": "\"इ/ई\" के बाद भिन्न स्वर आने पर \"य्\" बनता है (यण संधि): अति + अधिक = अत्यधिक।",
+    "shortcut_en": "य/व के पहले आधा व्यंजन हो तो यण संधि: अति + अधिक।",
+    "shortcut_hi": "इ + अ = य -> अति + अधिक।",
+    "formula_text": "इ/ई + भिन्न स्वर -> य् + स्वर (यण संधि)",
     "est_time_sec": 25,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "up-police",
-      "uppsc-pcs"
+      "upsssc-pet"
     ]
   },
   {
-    "section": "General Awareness",
-    "subject_name": "General Awareness",
-    "chapter_name": "UP Governance, Polity & Schemes",
-    "topic_name": "UP Emergency Dial 112 & Women Helpline",
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "संधि और समास",
+    "topic_name": "विसर्ग संधि",
     "difficulty": "moderate",
-    "question_en": "What is the unified UP Police Integrated Emergency Number (integrating Police 100, Fire 101, Ambulance & Disaster services across UP)?",
-    "question_hi": "उत्तर प्रदेश पुलिस की एकीकृत आपातकालीन सेवा संख्या (पुलिस, अग्निशमन व आपदा सेवाओं को जोड़ने वाला नंबर) क्या है?",
+    "question_en": "Choose the correct Sandhi-Vicched of \"मनोरथ\":",
+    "question_hi": "\"मनोरथ\" का सही संधि-विच्छेद निम्नलिखित में से कौन-सा है?",
     "options_en": [
-      "1090",
-      "112 (UP-112)",
-      "1076",
-      "108"
+      "मनः + रथ",
+      "मनो + रथ",
+      "मन + उरथ",
+      "मना + रथ"
     ],
     "options_hi": [
-      "1090",
-      "112 (UP-112)",
-      "1076",
-      "108"
+      "मनः + रथ",
+      "मनो + रथ",
+      "मन + उरथ",
+      "मना + रथ"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Visarga preceded by \"अ\" and followed by soft consonant \"र\" turns into \"ओ\" (Visarga Sandhi): मनः + रथ = मनोरथ।",
+    "explanation_hi": "विसर्ग (ः) के पहले \"अ\" तथा बाद में \"र\" आने पर विसर्ग का \"ओ\" हो जाता है (विसर्ग संधि): मनः + रथ = मनोरथ।",
+    "shortcut_en": "मनोरथ, तपोवन, यशोदा -> मनः/तपः/यशः + ... (विसर्ग संधि)।",
+    "shortcut_hi": "विसर्ग संधि: मनः + रथ।",
+    "formula_text": "अः + मृदु व्यंजन -> ओ (विसर्ग संधि)",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "संधि और समास",
+    "topic_name": "व्यंजन संधि",
+    "difficulty": "moderate",
+    "question_en": "Identify the Sandhi-Vicched of \"सज्जन\" (virtuous person):",
+    "question_hi": "शब्द \"सज्जन\" का सही संधि-विच्छेद बताइए:",
+    "options_en": [
+      "सज् + जन",
+      "सत + जन",
+      "सद् + जन",
+      "सत् + जन"
+    ],
+    "options_hi": [
+      "सज् + जन",
+      "सत + जन",
+      "सद् + जन",
+      "सत् + जन"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Vyanjan Sandhi: त्/द् followed by ज् changes त् into ज् -> सत् + जन = सज्जन।",
+    "explanation_hi": "व्यंजन संधि के नियम से त् के बाद ज आने पर त् का ज् हो जाता है: सत् + जन = सज्जन।",
+    "shortcut_en": "त् + ज = ज्ज -> सत् + जन।",
+    "shortcut_hi": "व्यंजन संधि: सत् + जन।",
+    "formula_text": "त् + ज -> ज्ज",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "संधि और समास",
+    "topic_name": "अव्ययीभाव समास",
+    "difficulty": "moderate",
+    "question_en": "Which Samas is used in the word \"यथाशक्ति\" (according to one’s strength)?",
+    "question_hi": "\"यथाशक्ति\" शब्द में निम्नलिखित में से कौन-सा समास है?",
+    "options_en": [
+      "अव्ययीभाव समास",
+      "तत्पुरुष समास",
+      "बहुव्रीहि समास",
+      "द्वंद्व समास"
+    ],
+    "options_hi": [
+      "अव्ययीभाव समास",
+      "तत्पुरुष समास",
+      "बहुव्रीहि समास",
+      "द्वंद्व समास"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Words beginning with an indeclinable prefix/avyaya such as यथा, प्रति, आ belong to Avyayibhav Samas (\"शक्ति के अनुसार\")।",
+    "explanation_hi": "यथा, प्रति, आ आदि अव्यय/उपसर्ग पूर्वपद होने पर अव्ययीभाव समास होता है (यथाशक्ति = शक्ति के अनुसार)।",
+    "shortcut_en": "यथा / प्रति / भर / आ-उपसर्ग -> अव्ययीभाव समास।",
+    "shortcut_hi": "पूर्वपद अव्यय (यथा) = अव्ययीभाव समास।",
+    "formula_text": "अव्यय पूर्वपद + संज्ञा = अव्ययीभाव समास",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "संधि और समास",
+    "topic_name": "तत्पुरुष समास",
+    "difficulty": "moderate",
+    "question_en": "Identify the Samas in \"रसोईघर\" (kitchen — रसोई के लिए घर):",
+    "question_hi": "शब्द \"रसोईघर\" में किस प्रकार का समास है?",
+    "options_en": [
+      "कर्मधारय समास",
+      "संप्रदान तत्पुरुष समास",
+      "द्विगु समास",
+      "द्वंद्व समास"
+    ],
+    "options_hi": [
+      "कर्मधारय समास",
+      "संप्रदान तत्पुरुष समास",
+      "द्विगु समास",
+      "द्वंद्व समास"
     ],
     "correct_option": 1,
-    "explanation_en": "UP-112 is the pan-state unified emergency helpline. (1090 = UP Women Power Line; 1076 = CM Helpline; 1098 = Childline).",
-    "explanation_hi": "UP-112 एकीकृत आपातकालीन नंबर है। (1090 = वीमेन पावर लाइन; 1076 = मुख्यमंत्री हेल्पलाइन)।",
-    "shortcut_en": "112 = Unified Police Emergency; 1090 = Women Power Line; 1076 = CM Helpline.",
-    "shortcut_hi": "112 = पुलिस इमरजेंसी; 1090 = महिला हेल्पलाइन।",
-    "formula_text": "UP Helplines: 112(Emergency), 1090(Women), 1076(CM)",
+    "explanation_en": "\"रसोई के लिए घर\" drops the dative case-marker \"के लिए\" (Sampradan Karak), making it Sampradan Tatpurush Samas.",
+    "explanation_hi": "\"रसोई के लिए घर\" में संप्रदान कारक की विभक्ति (\"के लिए\") का लोप हुआ है, अतः यह संप्रदान तत्पुरुष समास है।",
+    "shortcut_en": "\"के लिए\" विभक्ति लोप -> संप्रदान तत्पुरुष।",
+    "shortcut_hi": "रसोई के लिए घर = संप्रदान तत्पुरुष।",
+    "formula_text": "कारक चिह्न लोप = तत्पुरुष समास",
     "est_time_sec": 25,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "up-police",
-      "uppsc-pcs"
+      "upsssc-pet"
     ]
   },
   {
-    "section": "General Awareness",
-    "subject_name": "General Awareness",
-    "chapter_name": "UP Governance, Polity & Schemes",
-    "topic_name": "UP Panchayati Raj Act 1947 Three-Tier",
-    "difficulty": "moderate",
-    "question_en": "Which is the three-tier Panchayati Raj structure operating across Uttar Pradesh?",
-    "question_hi": "उत्तर प्रदेश में कार्यरत त्रि-स्तरीय पंचायती राज व्यवस्था के तीन स्तर कौन-से हैं?",
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "संधि और समास",
+    "topic_name": "अयादि स्वर संधि",
+    "difficulty": "hard",
+    "question_en": "Select the accurate Sandhi-Vicched of \"पावक\" (fire):",
+    "question_hi": "\"पावक\" शब्द का शुद्ध संधि-विच्छेद निम्नलिखित में से कौन-सा है?",
     "options_en": [
-      "Nyaya Panchayat, Tehsil Council, State Senate",
-      "Gram Sabha, Nagar Nigam, Mandal Parishad",
-      "Gram Panchayat, Kshetra Panchayat (Block), and Zila Panchayat (District)",
-      "Mandal Panchayat, Block Samiti, Village Sabha"
+      "पो + अक",
+      "पा + वक",
+      "पौ + अक",
+      "पव + अक"
     ],
     "options_hi": [
-      "न्याय पंचायत, तहसील परिषद, राज्य सीनेट",
-      "ग्राम सभा, नगर निगम, मंडल परिषद",
-      "ग्राम पंचायत, क्षेत्र पंचायत और जिला पंचायत",
-      "मंडल पंचायत, ब्लॉक समिति, ग्राम सभा"
+      "पो + अक",
+      "पा + वक",
+      "पौ + अक",
+      "पव + अक"
     ],
     "correct_option": 2,
-    "explanation_en": "UP follows Balwant Rai Mehta’s 3-tier system: Gram Panchayat (Village), Kshetra Panchayat (Block), and Zila Panchayat (District).",
-    "explanation_hi": "उत्तर प्रदेश में बलवंत राय मेहता समिति के अनुरूप ग्राम पंचायत, क्षेत्र पंचायत (ब्लॉक) तथा जिला पंचायत तीन स्तर हैं।",
-    "shortcut_en": "Village (Gram) -> Block (Kshetra) -> District (Zila).",
-    "shortcut_hi": "ग्राम -> क्षेत्र -> जिला पंचायत।",
-    "formula_text": "UP 3-Tier PRI: Gram -> Kshetra -> Zila",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "up-police",
-      "uppsc-pcs"
-    ]
-  },
-  {
-    "section": "General Awareness",
-    "subject_name": "General Awareness",
-    "chapter_name": "UP Governance, Polity & Schemes",
-    "topic_name": "Kanya Sumangala Yojana",
-    "difficulty": "moderate",
-    "question_en": "Uttar Pradesh’s flagship \"Mukhyamantri Kanya Sumangala Yojana\" supports what core objective?",
-    "question_hi": "उत्तर प्रदेश की प्रमुख योजना \"मुख्यमंत्री कन्या सुमंगला योजना\" किस मुख्य उद्देश्य से संबंधित है?",
-    "options_en": [
-      "Phased financial assistance for girl child’s birth, health, and education up to graduation",
-      "Free tractor subsidy for marginal farmers",
-      "Interest-free loans for rural powerlooms",
-      "Crop insurance for sugarcane mills"
-    ],
-    "options_hi": [
-      "बालिका के जन्म, स्वास्थ्य, टीकाकरण और स्नातक तक शिक्षा हेतु चरणबद्ध आर्थिक सहायता",
-      "सीमांत किसानों को मुफ्त ट्रैक्टर",
-      "ग्रामीण पावरलूम हेतु ब्याज मुक्त ऋण",
-      "गन्ना मिलों का फसल बीमा"
-    ],
-    "correct_option": 0,
-    "explanation_en": "Launched in 2019 (enhanced to ₹25,000 total grant across 6 milestones from April 2024), Kanya Sumangala promotes girl child education, immunization, and equal social status.",
-    "explanation_hi": "कन्या सुमंगला योजना के तहत बालिका के जन्म से लेकर स्नातक/डिप्लोमा तक 6 चरणों में आर्थिक सहायता प्रदान की जाती है (अप्रैल 2024 से कुल ₹25,000)।",
-    "shortcut_en": "Kanya Sumangala = Girl child birth-to-graduation milestone grant (₹25,000).",
-    "shortcut_hi": "कन्या सुमंगला = बालिका शिक्षा व स्वास्थ्य हेतु 6 चरणों में ₹25,000 सहायता।",
-    "formula_text": "Kanya Sumangala (6 stages): ₹25,000 cumulative assistance",
+    "explanation_en": "Ayadi Swar Sandhi: औ + अ = आव् + अ -> पौ + अक = पावक। (Whereas पो + अन = पवन)।",
+    "explanation_hi": "अयादि संधि में औ + अ = आव होता है: पौ + अक = पावक (जबकि पो + अन = पवन)।",
+    "shortcut_en": "आव -> औ (पौ + अक); अव -> ओ (पो + अन)।",
+    "shortcut_hi": "अयादि संधि: पौ + अक = पावक।",
+    "formula_text": "औ + अ -> आव (अयादि संधि)",
     "est_time_sec": 30,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "up-police",
-      "uppsc-pcs"
+      "upsssc-pet"
     ]
   },
   {
-    "section": "General Awareness",
-    "subject_name": "General Awareness",
-    "chapter_name": "UP Governance, Polity & Schemes",
-    "topic_name": "UP Police Commissionerate Cities",
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "संधि और समास",
+    "topic_name": "बहुव्रीहि समास भेद",
     "difficulty": "hard",
-    "question_en": "Which two cities in Uttar Pradesh were the FIRST to have the Police Commissionerate system implemented in January 2020?",
-    "question_hi": "जनवरी 2020 में उत्तर प्रदेश के किन दो शहरों में सर्वप्रथम पुलिस कमिश्नरेट प्रणाली लागू की गई थी?",
+    "question_en": "Which Samas applies primarily to \"चक्रपाणि\" (He who holds the Chakra in his hand — Lord Vishnu)?",
+    "question_hi": "\"चक्रपाणि\" (चक्र है पाणि/हाथ में जिसके अर्थात् श्री विष्णु) शब्द में कौन-सा समास है?",
     "options_en": [
-      "Kanpur and Varanasi",
-      "Agra and Ghaziabad",
-      "Prayagraj and Meerut",
-      "Lucknow and Gautam Buddha Nagar (Noida)"
+      "अव्ययीभाव समास",
+      "द्वंद्व समास",
+      "द्विगु समास",
+      "बहुव्रीहि समास"
     ],
     "options_hi": [
-      "कानपुर और वाराणसी",
-      "आगरा और गाजियाबाद",
-      "प्रयागराज और मेरठ",
-      "लखनऊ और गौतम बुद्ध नगर (नोएडा)"
+      "अव्ययीभाव समास",
+      "द्वंद्व समास",
+      "द्विगु समास",
+      "बहुव्रीहि समास"
     ],
     "correct_option": 3,
-    "explanation_en": "Lucknow and Gautam Buddha Nagar received Commissionerate status in Jan 2020; Kanpur & Varanasi followed in 2021; Agra, Ghaziabad & Prayagraj in Nov 2022 (total 7 cities).",
-    "explanation_hi": "जनवरी 2020 में सबसे पहले लखनऊ और गौतम बुद्ध नगर में कमिश्नरेट प्रणाली लागू हुई; वर्तमान में कुल 7 शहरों में यह प्रणाली है।",
-    "shortcut_en": "1st Phase (Jan 2020) = Lucknow + Noida (GB Nagar). Total = 7.",
-    "shortcut_hi": "प्रथम चरण (जनवरी 2020) = लखनऊ व नोएडा (कुल 7 शहर)।",
-    "formula_text": "7 UP Commissionerates: LKO, GBN (2020) -> KNP, VNS (2021) -> AGR, GZB, PRJ (2022)",
-    "est_time_sec": 35,
+    "explanation_en": "When both parts combine to point to a third external entity (\"चक्र है हाथ में जिसके\" -> विष्णु), it is Bahuvrihi Samas.",
+    "explanation_hi": "जहाँ दोनों पद मिलकर किसी तीसरे विशिष्ट अर्थ (विष्णु) का बोध कराएँ, वहाँ बहुव्रीहि समास होता है।",
+    "shortcut_en": "तीसरा विशेष अर्थ (विष्णु) -> बहुव्रीहि समास।",
+    "shortcut_hi": "अन्य पद प्रधान = बहुव्रीहि समास।",
+    "formula_text": "तीसरा विशेष अर्थ = बहुव्रीहि समास",
+    "est_time_sec": 25,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "up-police",
-      "uppsc-pcs"
+      "upsssc-pet"
     ]
   },
   {
-    "section": "General Awareness",
-    "subject_name": "General Awareness",
-    "chapter_name": "UP Governance, Polity & Schemes",
-    "topic_name": "UP State Reorganization 2000 & NCR Districts",
-    "difficulty": "hard",
-    "question_en": "How many districts of Uttar Pradesh are currently included in the National Capital Region (NCR)?",
-    "question_hi": "वर्तमान में उत्तर प्रदेश के कुल कितने जिले राष्ट्रीय राजधानी क्षेत्र (NCR) में शामिल हैं?",
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "पर्यायवाची और विलोम शब्द",
+    "topic_name": "कमल का पर्यायवाची",
+    "difficulty": "easy",
+    "question_en": "Which of the following is NOT a synonym (पर्यायवाची) of \"कमल\" (Lotus)?",
+    "question_hi": "निम्नलिखित में से कौन-सा शब्द \"कमल\" का पर्यायवाची नहीं है?",
     "options_en": [
-      "6 districts",
-      "7 districts",
-      "8 districts",
-      "10 districts"
+      "पंकज",
+      "जलद",
+      "सरोज",
+      "राजीव"
     ],
     "options_hi": [
-      "6 जिले",
-      "7 जिले",
-      "8 जिले",
-      "10 जिले"
+      "पंकज",
+      "जलद",
+      "सरोज",
+      "राजीव"
     ],
-    "correct_option": 2,
-    "explanation_en": "8 UP districts fall under NCR: Meerut, Ghaziabad, Gautam Buddha Nagar, Bulandshahr, Hapur, Baghpat, Muzaffarnagar, and Shamli (8th, added 2017).",
-    "explanation_hi": "UP के 8 जिले NCR में हैं: मेरठ, गाजियाबाद, गौतम बुद्ध नगर, बुलंदशहर, हापुड़, बागपत, मुजफ्फरनगर और शामली।",
-    "shortcut_en": "UP in NCR = 8 districts (8th = Shamli).",
-    "shortcut_hi": "NCR में UP के 8 जिले।",
-    "formula_text": "UP NCR = 8 Districts (latest: Shamli)",
-    "est_time_sec": 35,
+    "correct_option": 1,
+    "explanation_en": "जल + द (\"giving water\") = Cloud (बादल). जल + ज (\"born in water\") = Lotus (जलज, पंकज, सरोज, नीरज).",
+    "explanation_hi": "\"जलद\" का अर्थ बादल होता है (\"द\" = देने वाला), जबकि पंकज, सरोज, राजीव और जलज कमल के पर्यायवाची हैं।",
+    "shortcut_en": "ज = कमल (जलज); द = बादल (जलद); धि = समुद्र (जलधि)।",
+    "shortcut_hi": "जलद = बादल (कमल नहीं)।",
+    "formula_text": "जल+ज(कमल) | जल+द(बादल) | जल+धि(समुद्र)",
+    "est_time_sec": 20,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "up-police",
-      "uppsc-pcs"
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "पर्यायवाची और विलोम शब्द",
+    "topic_name": "आलोक / तिमिर विलोम",
+    "difficulty": "easy",
+    "question_en": "What is the correct antonym (विलोम शब्द) of \"आलोक\" (Light / Brightness)?",
+    "question_hi": "\"आलोक\" शब्द का सही विलोम शब्द चुनिए:",
+    "options_en": [
+      "तिमिर",
+      "प्रकाश",
+      "उजाला",
+      "प्रभा"
+    ],
+    "options_hi": [
+      "तिमिर",
+      "प्रकाश",
+      "उजाला",
+      "प्रभा"
+    ],
+    "correct_option": 0,
+    "explanation_en": "\"आलोक\" means light; its standard Tat-sama antonym is \"तिमिर\" (darkness).",
+    "explanation_hi": "\"आलोक\" का अर्थ प्रकाश होता है, और इसका शुद्ध विलोम शब्द \"तिमिर\" (अंधकार) है।",
+    "shortcut_en": "आलोक (प्रकाश) × तिमिर (अंधकार)।",
+    "shortcut_hi": "आलोक का विलोम = तिमिर।",
+    "formula_text": "तत्सम विलोम युग्म",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "पर्यायवाची और विलोम शब्द",
+    "topic_name": "सूर्य का पर्यायवाची",
+    "difficulty": "easy",
+    "question_en": "Which word is a correct synonym (पर्यायवाची) of \"सूर्य\" (Sun)?",
+    "question_hi": "निम्न में से \"सूर्य\" का सही पर्यायवाची शब्द कौन-सा है?",
+    "options_en": [
+      "शशांक",
+      "मयंक",
+      "दिवाकर",
+      "राकेश"
+    ],
+    "options_hi": [
+      "शशांक",
+      "मयंक",
+      "दिवाकर",
+      "राकेश"
+    ],
+    "correct_option": 2,
+    "explanation_en": "दिवाकर, भास्कर, आदित्य mean Sun; शशांक, मयंक, राकेश mean Moon (चंद्रमा)।",
+    "explanation_hi": "दिवाकर, भास्कर और आदित्य सूर्य के पर्यायवाची हैं, जबकि शशांक, मयंक व राकेश चंद्रमा के पर्यायवाची हैं।",
+    "shortcut_en": "दिवाकर = सूर्य; शशांक/मयंक/राकेश = चंद्रमा।",
+    "shortcut_hi": "सूर्य = दिवाकर।",
+    "formula_text": "सूर्य बनाम चंद्र पर्यायवाची",
+    "est_time_sec": 15,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "पर्यायवाची और विलोम शब्द",
+    "topic_name": "स्थावर-जंगम विलोम",
+    "difficulty": "moderate",
+    "question_en": "Choose the exact antonym (विलोम) of \"स्थावर\" (Immovable / Stationary):",
+    "question_hi": "\"स्थावर\" का सटीक विलोम शब्द निम्नलिखित में से कौन-सा है?",
+    "options_en": [
+      "स्थिर",
+      "अचल",
+      "जड़",
+      "जंगम"
+    ],
+    "options_hi": [
+      "स्थिर",
+      "अचल",
+      "जड़",
+      "जंगम"
+    ],
+    "correct_option": 3,
+    "explanation_en": "स्थावर (stationary) × जंगम (movable / dynamic).",
+    "explanation_hi": "\"स्थावर\" (एक स्थान पर स्थिर) का सटीक विलोम \"जंगम\" (चलने-फिरने वाला) होता है।",
+    "shortcut_en": "स्थावर × जंगम (अत्यंत महत्वपूर्ण युग्म)।",
+    "shortcut_hi": "स्थावर का विलोम = जंगम।",
+    "formula_text": "स्थावर <-> जंगम",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "पर्यायवाची और विलोम शब्द",
+    "topic_name": "अमृत पर्यायवाची",
+    "difficulty": "moderate",
+    "question_en": "Which among the following is a synonym (पर्यायवाची) of \"अमृत\" (Nectar)?",
+    "question_hi": "निम्नलिखित में से कौन-सा शब्द \"अमृत\" का पर्यायवाची है?",
+    "options_en": [
+      "गरल",
+      "पीयूष",
+      "हलाहल",
+      "कालकूट"
+    ],
+    "options_hi": [
+      "गरल",
+      "पीयूष",
+      "हलाहल",
+      "कालकूट"
+    ],
+    "correct_option": 1,
+    "explanation_en": "पीयूष, सुधा, अमिय mean nectar; गरल, हलाहल, कालकूट mean poison (विष)।",
+    "explanation_hi": "पीयूष, सुधा, अमिय और सोम अमृत के पर्यायवाची हैं, जबकि गरल, हलाहल और कालकूट विष के पर्यायवाची हैं।",
+    "shortcut_en": "पीयूष / सुधा / अमिय = अमृत; गरल / कालकूट = विष।",
+    "shortcut_hi": "अमृत = पीयूष।",
+    "formula_text": "अमृत बनाम विष पर्यायवाची",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "पर्यायवाची और विलोम शब्द",
+    "topic_name": "उत्कर्ष-अपकर्ष विलोम",
+    "difficulty": "moderate",
+    "question_en": "Select the accurate antonym (विलोम) of \"उत्कर्ष\" (Rise / Prosperity):",
+    "question_hi": "\"उत्कर्ष\" शब्द का सही विलोम शब्द चुनिए:",
+    "options_en": [
+      "अपकर्ष",
+      "विकास",
+      "उन्नति",
+      "आरोह"
+    ],
+    "options_hi": [
+      "अपकर्ष",
+      "विकास",
+      "उन्नति",
+      "आरोह"
+    ],
+    "correct_option": 0,
+    "explanation_en": "उत्कर्ष (upward rise) × अपकर्ष (decline/downfall).",
+    "explanation_hi": "\"उत्कर्ष\" का सही विलोम \"अपकर्ष\" होता है (जबकि उन्नति का विलोम अवनति होता है)।",
+    "shortcut_en": "उत्कर्ष × अपकर्ष।",
+    "shortcut_hi": "उत्कर्ष का विलोम = अपकर्ष।",
+    "formula_text": "उपसर्ग-आधारित विलोम (उत् <-> अप)",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "पर्यायवाची और विलोम शब्द",
+    "topic_name": "सरस्वती पर्यायवाची",
+    "difficulty": "moderate",
+    "question_en": "Which word is a synonym (पर्यायवाची) of \"सरस्वती\" (Goddess of Learning)?",
+    "question_hi": "इनमें से कौन-सा शब्द \"सरस्वती\" का पर्यायवाची है?",
+    "options_en": [
+      "पद्मा",
+      "रमा",
+      "कमला",
+      "वीणापाणि"
+    ],
+    "options_hi": [
+      "पद्मा",
+      "रमा",
+      "कमला",
+      "वीणापाणि"
+    ],
+    "correct_option": 3,
+    "explanation_en": "वीणापाणि, वागीश्वरी, शारदा, भारती mean Saraswati; रमा, कमला, पद्मा mean Lakshmi.",
+    "explanation_hi": "वीणापाणि, शारदा, भारती सरस्वती के पर्यायवाची हैं; जबकि पद्मा, रमा और कमला लक्ष्मी जी के पर्यायवाची हैं।",
+    "shortcut_en": "वीणापाणि = सरस्वती; रमा / पद्मा / कमला = लक्ष्मी।",
+    "shortcut_hi": "सरस्वती = वीणापाणि।",
+    "formula_text": "देवी पर्यायवाची भेद",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "पर्यायवाची और विलोम शब्द",
+    "topic_name": "उन्मुख-विमुख विलोम",
+    "difficulty": "moderate",
+    "question_en": "Choose the right antonym of \"उन्मुख\" (Inclined / Facing towards):",
+    "question_hi": "\"उन्मुख\" शब्द का सही विलोम चुनिए:",
+    "options_en": [
+      "संमुख",
+      "विमुख",
+      "तत्पर",
+      "प्रमुख"
+    ],
+    "options_hi": [
+      "संमुख",
+      "विमुख",
+      "तत्पर",
+      "प्रमुख"
+    ],
+    "correct_option": 1,
+    "explanation_en": "उन्मुख (turned towards) × विमुख (averse / turned away).",
+    "explanation_hi": "\"उन्मुख\" (किसी ओर झुका हुआ) का विलोम \"विमुख\" (मुख फेरने वाला / उदासीन) होता है।",
+    "shortcut_en": "उन्मुख × विमुख।",
+    "shortcut_hi": "उन्मुख का विलोम = विमुख।",
+    "formula_text": "उन्मुख <-> विमुख",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "पर्यायवाची और विलोम शब्द",
+    "topic_name": "ऋजु-वक्र विलोम",
+    "difficulty": "hard",
+    "question_en": "What is the precise antonym of \"ऋजु\" (Straight / Honest)?",
+    "question_hi": "तत्सम शब्द \"ऋजु\" का सही विलोम शब्द क्या होता है?",
+    "options_en": [
+      "सरल",
+      "सीधा",
+      "वक्र",
+      "सत्य"
+    ],
+    "options_hi": [
+      "सरल",
+      "सीधा",
+      "वक्र",
+      "सत्य"
+    ],
+    "correct_option": 2,
+    "explanation_en": "\"ऋजु\" means straight (सीधा); its exact antonym is \"वक्र\" (curved / crooked).",
+    "explanation_hi": "\"ऋजु\" का अर्थ सीधा या सरल होता है, और इसका शुद्ध तत्सम विलोम \"वक्र\" (टेढ़ा) होता है।",
+    "shortcut_en": "ऋजु (सीधा) × वक्र (टेढ़ा)।",
+    "shortcut_hi": "ऋजु × वक्र।",
+    "formula_text": "ऋजु <-> वक्र",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "पर्यायवाची और विलोम शब्द",
+    "topic_name": "नदी बनाम नौका शब्द भेद",
+    "difficulty": "hard",
+    "question_en": "Identify which word is NOT a synonym of \"नदी\" (River):",
+    "question_hi": "निम्नलिखित में से कौन-सा शब्द \"नदी\" का पर्यायवाची नहीं है?",
+    "options_en": [
+      "तरणी",
+      "सरिता",
+      "तटिनी",
+      "निम्नगा"
+    ],
+    "options_hi": [
+      "तरणी",
+      "सरिता",
+      "तटिनी",
+      "निम्नगा"
+    ],
+    "correct_option": 0,
+    "explanation_en": "\"तरणी\" (with णी) means Boat (नौका), whereas सरिता, तटिनी, आपगा, निम्नगा mean River (नदी). (Note: तरणि with छोटी इ means Sun).",
+    "explanation_hi": "\"तरणी\" का अर्थ नौका (नाव) होता है (और \"तरणि\" का अर्थ सूर्य), जबकि सरिता, तटिनी व निम्नगा नदी के पर्यायवाची हैं।",
+    "shortcut_en": "तटिनी = नदी | तरणी = नाव | तरणि = सूर्य।",
+    "shortcut_hi": "तरणी = नाव (नदी नहीं)।",
+    "formula_text": "श्रुतिसम भिन्नार्थक शब्द भेद",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "मुहावरे और लोकोक्तियाँ",
+    "topic_name": "नौ दो ग्यारह होना",
+    "difficulty": "easy",
+    "question_en": "Choose the exact meaning of the Hindi idiom \"नौ दो ग्यारह होना\":",
+    "question_hi": "\"नौ दो ग्यारह होना\" मुहावरे का सही अर्थ चुनिए:",
+    "options_en": [
+      "जोड़-घटाव में गलती करना",
+      "संगठन में शक्ति दिखाना",
+      "चुपके से भाग जाना",
+      "अत्यधिक क्रोधित होना"
+    ],
+    "options_hi": [
+      "जोड़-घटाव में गलती करना",
+      "संगठन में शक्ति दिखाना",
+      "चुपके से भाग जाना",
+      "अत्यधिक क्रोधित होना"
+    ],
+    "correct_option": 2,
+    "explanation_en": "\"नौ दो ग्यारह होना\" means to flee or slip away quietly (\"भाग जाना\").",
+    "explanation_hi": "\"नौ दो ग्यारह होना\" मुहावरे का प्रचलित अर्थ \"चुपचाप भाग जाना\" होता है।",
+    "shortcut_en": "9 + 2 = 11 -> एक और एक ग्यारह = संगठन; नौ दो ग्यारह = भाग जाना।",
+    "shortcut_hi": "नौ दो ग्यारह = भाग जाना।",
+    "formula_text": "प्रसिद्ध हिंदी मुहावरे",
+    "est_time_sec": 15,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "मुहावरे और लोकोक्तियाँ",
+    "topic_name": "आँख का तारा होना",
+    "difficulty": "easy",
+    "question_en": "What does the idiom \"आँख का तारा होना\" mean?",
+    "question_hi": "\"आँख का तारा होना\" मुहावरे का सही अर्थ क्या है?",
+    "options_en": [
+      "आँखों में चमक आना",
+      "शत्रु बन जाना",
+      "अत्यंत प्रिय होना",
+      "अहंकारी होना"
+    ],
+    "options_hi": [
+      "आँखों में चमक आना",
+      "शत्रु बन जाना",
+      "अत्यंत प्रिय होना",
+      "अहंकारी होना"
+    ],
+    "correct_option": 2,
+    "explanation_en": "\"आँख का तारा\" means someone extraordinarily dear or beloved (\"बहुत प्यारा\").",
+    "explanation_hi": "\"आँख का तारा होना\" का अर्थ \"बहुत प्यारा / अत्यंत प्रिय होना\" होता है।",
+    "shortcut_en": "आँख का तारा = अत्यंत प्रिय।",
+    "shortcut_hi": "आँख का तारा = बहुत प्यारा।",
+    "formula_text": "हिंदी मुहावरा कोश",
+    "est_time_sec": 15,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "मुहावरे और लोकोक्तियाँ",
+    "topic_name": "अंधे की लाठी",
+    "difficulty": "easy",
+    "question_en": "Select the accurate meaning of \"अंधे की लाठी होना\":",
+    "question_hi": "मुहावरे \"अंधे की लाठी\" का सही अर्थ बताइए:",
+    "options_en": [
+      "एकमात्र सहारा होना",
+      "बिना सोचे-समझे चलना",
+      "कठोर दंड देना",
+      "व्यर्थ की वस्तु"
+    ],
+    "options_hi": [
+      "एकमात्र सहारा होना",
+      "बिना सोचे-समझे चलना",
+      "कठोर दंड देना",
+      "व्यर्थ की वस्तु"
+    ],
+    "correct_option": 0,
+    "explanation_en": "\"अंधे की लाठी\" refers to the sole support or anchor for someone in need (\"एकमात्र सहारा\").",
+    "explanation_hi": "\"अंधे की लाठी\" मुहावरे का सही अर्थ \"एकमात्र सहारा\" होता है।",
+    "shortcut_en": "अंधे की लाठी = एकमात्र सहारा।",
+    "shortcut_hi": "एकमात्र सहारा होना।",
+    "formula_text": "दैनिक प्रचलित मुहावरे",
+    "est_time_sec": 15,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "मुहावरे और लोकोक्तियाँ",
+    "topic_name": "ईद का चाँद होना",
+    "difficulty": "moderate",
+    "question_en": "Identify the meaning of \"ईद का चाँद होना\":",
+    "question_hi": "\"ईद का चाँद होना\" मुहावरे का सही अर्थ चुनिए:",
+    "options_en": [
+      "अमावस्या की तरह छिप जाना",
+      "बहुत दिनों बाद दिखाई देना",
+      "त्योहार के दिन रूठना",
+      "शांति का संदेश देना"
+    ],
+    "options_hi": [
+      "अमावस्या की तरह छिप जाना",
+      "बहुत दिनों बाद दिखाई देना",
+      "त्योहार के दिन रूठना",
+      "शांति का संदेश देना"
+    ],
+    "correct_option": 1,
+    "explanation_en": "\"ईद का चाँद होना\" means appearing very rarely after a long gap.",
+    "explanation_hi": "बहुत लंबे अंतराल के बाद दर्शन देने या दिखाई पड़ने को \"ईद का चाँद होना\" कहते हैं।",
+    "shortcut_en": "ईद का चाँद = बहुत दिनों बाद दिखना।",
+    "shortcut_hi": "बहुत दिनों बाद दिखाई देना।",
+    "formula_text": "दुर्लभ दर्शन मुहावरा",
+    "est_time_sec": 15,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "मुहावरे और लोकोक्तियाँ",
+    "topic_name": "ऊँट के मुँह में जीरा",
+    "difficulty": "moderate",
+    "question_en": "Choose the right meaning of the proverb (लोकोक्ति) \"ऊँट के मुँह में जीरा\":",
+    "question_hi": "लोकोक्ति \"ऊँट के मुँह में जीरा\" का सटीक अर्थ चुनिए:",
+    "options_en": [
+      "बड़े जानवर को मसाले खिलाना",
+      "असंभव कार्य को सहज करना",
+      "कंजूस व्यक्ति से सहायता माँगना",
+      "अधिक आवश्यकता वाले को बहुत कम वस्तु मिलना"
+    ],
+    "options_hi": [
+      "बड़े जानवर को मसाले खिलाना",
+      "असंभव कार्य को सहज करना",
+      "कंजूस व्यक्ति से सहायता माँगना",
+      "अधिक आवश्यकता वाले को बहुत कम वस्तु मिलना"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Giving tiny cumin seeds to a huge camel symbolises a grossly inadequate supply relative to vast need.",
+    "explanation_hi": "जिसकी जरूरत बहुत बड़ी हो उसे नाममात्र या बहुत थोड़ी सामग्री मिलना \"ऊँट के मुँह में जीरा\" कहलाता है।",
+    "shortcut_en": "बड़ी आवश्यकता पर बहुत कम मिलना।",
+    "shortcut_hi": "बहुत अधिक आवश्यकता, बहुत कम पूर्ति।",
+    "formula_text": "लोकप्रिय हिंदी लोकोक्तियाँ",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "मुहावरे और लोकोक्तियाँ",
+    "topic_name": "काठ का उल्लू",
+    "difficulty": "moderate",
+    "question_en": "What is the correct meaning of \"काठ का उल्लू\"?",
+    "question_hi": "\"काठ का उल्लू\" मुहावरे का सही अर्थ क्या होता है?",
+    "options_en": [
+      "लकड़ी का सुंदर खिलौना",
+      "अत्यंत चालाक व्यक्ति",
+      "महामूर्ख (बिल्कुल बुद्धिहीन)",
+      "रात में जागने वाला"
+    ],
+    "options_hi": [
+      "लकड़ी का सुंदर खिलौना",
+      "अत्यंत चालाक व्यक्ति",
+      "महामूर्ख (बिल्कुल बुद्धिहीन)",
+      "रात में जागने वाला"
+    ],
+    "correct_option": 2,
+    "explanation_en": "\"काठ का उल्लू\" means a total fool / devoid of practical sense.",
+    "explanation_hi": "\"काठ का उल्लू\" मुहावरे का अर्थ \"निरा मूर्ख / महामूर्ख\" होता है।",
+    "shortcut_en": "काठ का उल्लू = महामूर्ख।",
+    "shortcut_hi": "महामूर्ख व्यक्ति।",
+    "formula_text": "UPSSSC PET प्रचलित मुहावरे",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "मुहावरे और लोकोक्तियाँ",
+    "topic_name": "खोदा पहाड़ निकली चुहिया",
+    "difficulty": "moderate",
+    "question_en": "What does the proverb \"खोदा पहाड़ निकली चुहिया\" express?",
+    "question_hi": "लोकोक्ति \"खोदा पहाड़ निकली चुहिया\" का सही अर्थ क्या है?",
+    "options_en": [
+      "बिना मेहनत के बड़ा फल पाना",
+      "परिश्रम अधिक और लाभ अत्यंत कम",
+      "अचानक बड़ी आपदा आ जाना",
+      "कठिन कार्य से डरकर भागना"
+    ],
+    "options_hi": [
+      "बिना मेहनत के बड़ा फल पाना",
+      "परिश्रम अधिक और लाभ अत्यंत कम",
+      "अचानक बड़ी आपदा आ जाना",
+      "कठिन कार्य से डरकर भागना"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Expending massive effort only to obtain a tiny, trivial result.",
+    "explanation_hi": "बहुत अधिक परिश्रम करने के बाद अत्यंत तुच्छ या नगण्य परिणाम प्राप्त होना।",
+    "shortcut_en": "अधिक मेहनत, नगण्य परिणाम।",
+    "shortcut_hi": "परिश्रम अधिक, फल कम।",
+    "formula_text": "लोकोक्ति अर्थ बोध",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "मुहावरे और लोकोक्तियाँ",
+    "topic_name": "हाथ कंगन को आरसी क्या",
+    "difficulty": "moderate",
+    "question_en": "Identify the meaning of the proverb \"हाथ कंगन को आरसी क्या\":",
+    "question_hi": "लोकोक्ति \"हाथ कंगन को आरसी क्या\" का सही भावार्थ चुनिए:",
+    "options_en": [
+      "गहने पहनकर दर्पण देखना आवश्यक है",
+      "सुंदर व्यक्ति को श्रृंगार नहीं चाहिए",
+      "बिना श्रम के सम्मान नहीं मिलता",
+      "प्रत्यक्ष को प्रमाण की आवश्यकता नहीं होती"
+    ],
+    "options_hi": [
+      "गहने पहनकर दर्पण देखना आवश्यक है",
+      "सुंदर व्यक्ति को श्रृंगार नहीं चाहिए",
+      "बिना श्रम के सम्मान नहीं मिलता",
+      "प्रत्यक्ष को प्रमाण की आवश्यकता नहीं होती"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Just as you do not need a mirror (\"आरसी\") to see a bangle already on your wrist, a self-evident fact needs no external proof.",
+    "explanation_hi": "जो बात आँखों के सामने प्रत्यक्ष हो उसे सिद्ध करने के लिए किसी बाहरी प्रमाण या गवाह की जरूरत नहीं होती।",
+    "shortcut_en": "आरसी = दर्पण -> प्रत्यक्ष को प्रमाण की जरूरत नहीं।",
+    "shortcut_hi": "प्रत्यक्ष को प्रमाण क्या।",
+    "formula_text": "कहावत / लोकोक्ति",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "मुहावरे और लोकोक्तियाँ",
+    "topic_name": "का बरखा जब कृषि सुखाने",
+    "difficulty": "hard",
+    "question_en": "What does Tulsidas’s famous saying \"का बरखा जब कृषि सुखाने\" mean?",
+    "question_hi": "लोकोक्ति \"का बरखा जब कृषि सुखाने\" का सही अर्थ निम्नलिखित में से कौन-सा है?",
+    "options_en": [
+      "अवसर बीत जाने के बाद मिलने वाली सहायता व्यर्थ होती है",
+      "वर्षा न होने पर सिंचाई बंद कर देनी चाहिए",
+      "किसानों को सदैव समय से पहले बोआई करनी चाहिए",
+      "विपत्ति में मित्र ही सच्चा सहारा होता है"
+    ],
+    "options_hi": [
+      "अवसर बीत जाने के बाद मिलने वाली सहायता व्यर्थ होती है",
+      "वर्षा न होने पर सिंचाई बंद कर देनी चाहिए",
+      "किसानों को सदैव समय से पहले बोआई करनी चाहिए",
+      "विपत्ति में मित्र ही सच्चा सहारा होता है"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Rain is useless after the crop has already withered; timely help matters.",
+    "explanation_hi": "फसल सूख जाने पर बारिश होने का कोई लाभ नहीं, अर्थात् समय निकल जाने के बाद सहायता व्यर्थ हो जाती है।",
+    "shortcut_en": "समय बीतने पर सहायता निरर्थक।",
+    "shortcut_hi": "समय चूकने के बाद मदद व्यर्थ।",
+    "formula_text": "साहित्यिक लोकोक्ति",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "मुहावरे और लोकोक्तियाँ",
+    "topic_name": "तीन लोक से मथुरा न्यारी",
+    "difficulty": "hard",
+    "question_en": "Choose the exact meaning of \"तीन लोक से मथुरा न्यारी\":",
+    "question_hi": "\"तीन लोक से मथुरा न्यारी\" लोकोक्ति का सटीक अर्थ चुनिए:",
+    "options_en": [
+      "तीर्थयात्रा से मोक्ष प्राप्त होना",
+      "सबसे निराला या अनूठा ढंग अपनाना",
+      "अधिक स्थान पर कम साधन होना",
+      "बड़ों की आज्ञा की अवहेलना करना"
+    ],
+    "options_hi": [
+      "तीर्थयात्रा से मोक्ष प्राप्त होना",
+      "सबसे निराला या अनूठा ढंग अपनाना",
+      "अधिक स्थान पर कम साधन होना",
+      "बड़ों की आज्ञा की अवहेलना करना"
+    ],
+    "correct_option": 1,
+    "explanation_en": "\"तीन लोक से मथुरा न्यारी\" refers to someone holding uniquely different habits or opinions distinct from everyone else.",
+    "explanation_hi": "संसार या सब लोगों से अलग एवं सबसे निराला व्यवहार या विचार रखना।",
+    "shortcut_en": "सबसे अलग/अनोखा होना।",
+    "shortcut_hi": "सबसे निराला होना।",
+    "formula_text": "विशिष्ट लोकोक्ति कोश",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "उपसर्ग, प्रत्यय और तत्सम-तद्भव",
+    "topic_name": "उपसर्ग पहचान (प्रत्येक)",
+    "difficulty": "easy",
+    "question_en": "Identify the prefix (उपसर्ग) used in the Hindi word \"प्रत्येक\" (each one):",
+    "question_hi": "शब्द \"प्रत्येक\" में कौन-सा उपसर्ग प्रयुक्त हुआ है?",
+    "options_en": [
+      "प्र",
+      "प्रत्",
+      "अति",
+      "प्रति"
+    ],
+    "options_hi": [
+      "प्र",
+      "प्रत्",
+      "अति",
+      "प्रति"
+    ],
+    "correct_option": 3,
+    "explanation_en": "प्रत्येक = प्रति + एक (यण संधि से इ + अ/ए -> त्य), इसलिए मूल उपसर्ग \"प्रति\" है।",
+    "explanation_hi": "\"प्रत्येक\" का विच्छेद प्रति + एक होता है; अतः इसमें \"प्रति\" उपसर्ग लगा है।",
+    "shortcut_en": "प्रत्येक = प्रति + एक -> उपसर्ग \"प्रति\"।",
+    "shortcut_hi": "प्रति + एक => उपसर्ग \"प्रति\"।",
+    "formula_text": "संधि द्वारा उपसर्ग पहचान",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "उपसर्ग, प्रत्यय और तत्सम-तद्भव",
+    "topic_name": "तद्भव से तत्सम (अग्नि)",
+    "difficulty": "easy",
+    "question_en": "Choose the correct Tatsam (Sanskrit origin) form of the Tadbhav word \"आग\" (Fire):",
+    "question_hi": "तद्भव शब्द \"आग\" का शुद्ध तत्सम रूप चुनिए:",
+    "options_en": [
+      "अग्नि",
+      "अनल",
+      "पावक",
+      "ज्वाला"
+    ],
+    "options_hi": [
+      "अग्नि",
+      "अनल",
+      "पावक",
+      "ज्वाला"
+    ],
+    "correct_option": 0,
+    "explanation_en": "अग्नि is the direct Tatsam source of आग; अनल/पावक/ज्वाला are synonyms, not its phonological Tatsam equivalent.",
+    "explanation_hi": "\"आग\" का सीधा तत्सम शब्द \"अग्नि\" होता है (अनल/पावक पर्यायवाची हैं, तत्सम रूप नहीं)।",
+    "shortcut_en": "आग -> अग्नि (तत्सम), सूर्य -> सूरज, दूध -> दुग्ध।",
+    "shortcut_hi": "आग का तत्सम = अग्नि।",
+    "formula_text": "तत्सम-तद्भव प्रत्यक्ष युग्म",
+    "est_time_sec": 15,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "उपसर्ग, प्रत्यय और तत्सम-तद्भव",
+    "topic_name": "प्रत्यय पहचान (लड़ाकू)",
+    "difficulty": "easy",
+    "question_en": "Which suffix (प्रत्यय) is attached in the word \"लड़ाकू\" (quarrelsome/fighter)?",
+    "question_hi": "शब्द \"लड़ाकू\" में कौन-सा प्रत्यय जुड़ा हुआ है?",
+    "options_en": [
+      "कू",
+      "आकू",
+      "ऊ",
+      "आक"
+    ],
+    "options_hi": [
+      "कू",
+      "आकू",
+      "ऊ",
+      "आक"
+    ],
+    "correct_option": 1,
+    "explanation_en": "लड़ (मूल धातु) + आकू (कृदंत प्रत्यय) = लड़ाकू (इसी प्रकार पढ़ाकू, उड़ाकू)।",
+    "explanation_hi": "मूल धातु \"लड़\" में \"आकू\" प्रत्यय जुड़ने से \"लड़ाकू\" शब्द बनता है।",
+    "shortcut_en": "लड़ + आकू = लड़ाकू।",
+    "shortcut_hi": "लड़ + आकू -> प्रत्यय \"आकू\"।",
+    "formula_text": "कृदंत प्रत्यय विश्लेषण",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "उपसर्ग, प्रत्यय और तत्सम-तद्भव",
+    "topic_name": "तत्सम-तद्भव युग्म (गोबर / गोमय)",
+    "difficulty": "moderate",
+    "question_en": "What is the accurate Tatsam (तत्सम) form of \"गोबर\" (cow dung)?",
+    "question_hi": "तद्भव शब्द \"गोबर\" का सही तत्सम रूप क्या है?",
+    "options_en": [
+      "गोविष्ठ",
+      "गोधूम",
+      "गोमय",
+      "गोचर"
+    ],
+    "options_hi": [
+      "गोविष्ठ",
+      "गोधूम",
+      "गोमय",
+      "गोचर"
+    ],
+    "correct_option": 2,
+    "explanation_en": "गोमय -> गोबर; गोधूम -> गेहूँ; गोस्वामी -> गुसाईं।",
+    "explanation_hi": "\"गोबर\" का तत्सम \"गोमय\" होता है (जबकि \"गोधूम\" गेहूँ का तत्सम रूप है)।",
+    "shortcut_en": "गोबर = गोमय | गेहूँ = गोधूम।",
+    "shortcut_hi": "गोबर का तत्सम = गोमय।",
+    "formula_text": "महत्वपूर्ण तत्सम युग्म",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "उपसर्ग, प्रत्यय और तत्सम-तद्भव",
+    "topic_name": "प्रत्यय और संज्ञा निर्माण (इक प्रत्यय)",
+    "difficulty": "moderate",
+    "question_en": "When the suffix \"इक\" is added to the word \"समाज\", which grammatically correct word is formed?",
+    "question_hi": "मूल शब्द \"समाज\" में \"इक\" प्रत्यय जोड़ने पर कौन-सा शुद्ध शब्द बनता है?",
+    "options_en": [
+      "समाजिक",
+      "सामाजीक",
+      "समाजीक",
+      "सामाजिक"
+    ],
+    "options_hi": [
+      "समाजिक",
+      "सामाजीक",
+      "समाजीक",
+      "सामाजिक"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Adding \"-इक\" lengthens the initial vowel (अ -> आ, इ/ई -> ऐ, उ/ऊ -> औ): समाज + इक = सामाजिक।",
+    "explanation_hi": "\"इक\" प्रत्यय जुड़ने पर प्रथम स्वर की वृद्धि (अ -> आ) हो जाती है, अतः \"समाज + इक = सामाजिक\" शुद्ध है (\"समाजिक\" अशुद्ध है)।",
+    "shortcut_en": "समाज + इक = सामाजिक (धर्म->धार्मिक, नीति->नैतिक, भूगोल->भौगोलिक)।",
+    "shortcut_hi": "प्रथम अक्षर \"आ\" -> सामाजिक।",
+    "formula_text": "इक प्रत्यय आदि-वृद्धि नियम",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "उपसर्ग, प्रत्यय और तत्सम-तद्भव",
+    "topic_name": "अति उपसर्ग युक्त शब्द",
+    "difficulty": "moderate",
+    "question_en": "Which among the following words does NOT contain the prefix \"अति\" (excess/beyond)?",
+    "question_hi": "निम्नलिखित में से किस शब्द में \"अति\" उपसर्ग का प्रयोग नहीं हुआ है?",
+    "options_en": [
+      "अत्याचार",
+      "अतिथि",
+      "अत्यंत",
+      "अतिरिक्त"
+    ],
+    "options_hi": [
+      "अत्याचार",
+      "अतिथि",
+      "अत्यंत",
+      "अतिरिक्त"
+    ],
+    "correct_option": 1,
+    "explanation_en": "अत्याचार (अति+आचार), अत्यंत (अति+अंत), अतिरिक्त (अति+रिक्त) all have \"अति\"; \"अतिथि\" comes from अ + तिथि (no fixed date), using the negative prefix \"अ\"।",
+    "explanation_hi": "\"अतिथि\" का विच्छेद \"अ + तिथि\" (जिसके आने की कोई तिथि न हो) होता है, अतः इसमें \"अ\" उपसर्ग है, \"अति\" नहीं।",
+    "shortcut_en": "अतिथि = अ + तिथि -> \"अ\" उपसर्ग।",
+    "shortcut_hi": "अतिथि में \"अ\" उपसर्ग है।",
+    "formula_text": "उपसर्ग + मूल सार्थक शब्द",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "उपसर्ग, प्रत्यय और तत्सम-तद्भव",
+    "topic_name": "तद्भव से तत्सम (खीर / क्षीर)",
+    "difficulty": "moderate",
+    "question_en": "Which of the following pairs of \"Tadbhav : Tatsam\" is INCORRECT?",
+    "question_hi": "निम्न में से कौन-सा \"तद्भव : तत्सम\" युग्म अशुद्ध (गलत) है?",
+    "options_en": [
+      "हल्दी : हरित",
+      "खीर : क्षीर",
+      "दही : दधि",
+      "घी : घृत"
+    ],
+    "options_hi": [
+      "हल्दी : हरित",
+      "खीर : क्षीर",
+      "दही : दधि",
+      "घी : घृत"
+    ],
+    "correct_option": 0,
+    "explanation_en": "हल्दी comes from \"हरिद्रा\" (NOT हरित; हरित means green / हरा); खीर=क्षीर, दही=दधि, घी=घृत are correct.",
+    "explanation_hi": "\"हल्दी\" का शुद्ध तत्सम रूप \"हरिद्रा\" होता है (\"हरित\" नहीं; हरित का तद्भव \"हरा\" होता है)।",
+    "shortcut_en": "हल्दी = हरिद्रा (हरा = हरित)।",
+    "shortcut_hi": "हल्दी का तत्सम = हरिद्रा।",
+    "formula_text": "क्ष->ख | दधि->दही | हरिद्रा->हल्दी",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "उपसर्ग, प्रत्यय और तत्सम-तद्भव",
+    "topic_name": "अभि उपसर्ग / तद्भव शब्द भेद",
+    "difficulty": "moderate",
+    "question_en": "Identify which word among the choices is a TATSAM (pure Sanskrit) word:",
+    "question_hi": "निम्नलिखित विकल्पों में से शुद्ध \"तत्सम\" शब्द की पहचान कीजिए:",
+    "options_en": [
+      "चौदह",
+      "काज",
+      "आँख",
+      "चतुर्दश"
+    ],
+    "options_hi": [
+      "चौदह",
+      "काज",
+      "आँख",
+      "चतुर्दश"
+    ],
+    "correct_option": 3,
+    "explanation_en": "चतुर्दश is Tatsam (its Tadbhav is चौदह); काज (कार्य) and आँख (अक्षि) are Tadbhav words.",
+    "explanation_hi": "\"चतुर्दश\" शुद्ध तत्सम शब्द है (जिसका तद्भव \"चौदह\" है); काज और आँख तद्भव शब्द हैं।",
+    "shortcut_en": "अनुस्वार/संयुक्ताक्षर प्रायः तत्सम; चंद्रबिंदु (ँ) प्रायः तद्भव।",
+    "shortcut_hi": "चतुर्दश = तत्सम (चौदह = तद्भव)।",
+    "formula_text": "तत्सम पहचान चिह्न (क्ष, त्र, ज्ञ, ऋ, र्)",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "उपसर्ग, प्रत्यय और तत्सम-तद्भव",
+    "topic_name": "दोहरे उपसर्ग वाला शब्द",
+    "difficulty": "hard",
+    "question_en": "How many prefixes (उपसर्ग) are combined in the Hindi word \"निरभिमान\" (free from pride)?",
+    "question_hi": "शब्द \"निरभिमान\" में मूल शब्द \"मान\" के आगे कितने उपसर्ग जुड़े हुए हैं?",
+    "options_en": [
+      "एक (निर्)",
+      "एक (निः)",
+      "दो (निर् + अभि)",
+      "तीन (नि + र + अभि)"
+    ],
+    "options_hi": [
+      "एक (निर्)",
+      "एक (निः)",
+      "दो (निर् + अभि)",
+      "तीन (नि + र + अभि)"
+    ],
+    "correct_option": 2,
+    "explanation_en": "निरभिमान = निर् + अभि + मान (2 prefixes: निर् and अभि preceding root word मान; similarly असुरक्षित = अ + सु + रक्षित)।",
+    "explanation_hi": "निरभिमान में \"मान\" मूल शब्द से पहले दो उपसर्ग जुड़े हैं: निर् + अभि + मान।",
+    "shortcut_en": "निर् + अभि + मान -> 2 उपसर्ग।",
+    "shortcut_hi": "दो उपसर्ग (निर् + अभि)।",
+    "formula_text": "बहु-उपसर्ग विखंडन",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "उपसर्ग, प्रत्यय और तत्सम-तद्भव",
+    "topic_name": "कपूर / कपास तत्सम भेद",
+    "difficulty": "hard",
+    "question_en": "Choose the exact Tatsam form of the word \"भौंरा\" (Bumblebee):",
+    "question_hi": "तद्भव शब्द \"भौंरा\" का सही तत्सम रूप निम्नलिखित में से कौन-सा है?",
+    "options_en": [
+      "भ्रमर",
+      "भ्रम",
+      "भँवर",
+      "भौरा"
+    ],
+    "options_hi": [
+      "भ्रमर",
+      "भ्रम",
+      "भँवर",
+      "भौरा"
+    ],
+    "correct_option": 0,
+    "explanation_en": "भ्रमर is the Sanskrit Tatsam word corresponding to Tadbhav भौंरा (notice चंद्रबिंदु ँ signals Tadbhav).",
+    "explanation_hi": "\"भौंरा\" तद्भव शब्द का शुद्ध तत्सम रूप \"भ्रमर\" होता है।",
+    "shortcut_en": "भौंरा (ँ तद्भव) -> भ्रमर (रेफ \"्र\" तत्सम)।",
+    "shortcut_hi": "भौंरा = भ्रमर।",
+    "formula_text": "रेफ/पदेन \"्र\" युक्त शब्द सामान्यतः तत्सम",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "वाक्य शुद्धि और वाक्यांश के लिए एक शब्द",
+    "topic_name": "वाक्यांश के लिए एक शब्द (जिसे जीता न जा सके)",
+    "difficulty": "easy",
+    "question_en": "Select the one-word Hindi substitute for \"जिसे जीता न जा सके\" (Invincible):",
+    "question_hi": "वाक्यांश \"जिसे जीता न जा सके\" के लिए एक उपयुक्त शब्द चुनिए:",
+    "options_en": [
+      "अज्ञेय",
+      "अजेय",
+      "अविजित",
+      "अपरिमेय"
+    ],
+    "options_hi": [
+      "अज्ञेय",
+      "अजेय",
+      "अविजित",
+      "अपरिमेय"
+    ],
+    "correct_option": 1,
+    "explanation_en": "जिसे जीता न जा सके = अजेय; जिसे जाना न जा सके = अज्ञेय; जिसे मापा न जा सके = अपरिमेय।",
+    "explanation_hi": "जिसे जीता न जा सके वह \"अजेय\" कहलाता है; जिसे जाना न जा सके वह \"अज्ञेय\" कहलाता है।",
+    "shortcut_en": "न जीता जा सके = अजेय | न जाना जा सके = अज्ञेय।",
+    "shortcut_hi": "अजेय = जिसे जीता न जा सके।",
+    "formula_text": "अनेक शब्दों के लिए एक शब्द",
+    "est_time_sec": 15,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "वाक्य शुद्धि और वाक्यांश के लिए एक शब्द",
+    "topic_name": "वाक्यांश (जो सब कुछ जानता हो)",
+    "difficulty": "easy",
+    "question_en": "Choose the single Hindi word for \"जो सब कुछ जानता हो\" (Omniscient):",
+    "question_hi": "\"जो सब कुछ जानता हो\" — इस वाक्यांश के लिए एक शब्द क्या होगा?",
+    "options_en": [
+      "अल्पज्ञ",
+      "सर्वज्ञ",
+      "विद्वान",
+      "बहुज्ञ"
+    ],
+    "options_hi": [
+      "अल्पज्ञ",
+      "सर्वज्ञ",
+      "विद्वान",
+      "बहुज्ञ"
+    ],
+    "correct_option": 1,
+    "explanation_en": "सब कुछ जानने वाला = सर्वज्ञ; कम जानने वाला = अल्पज्ञ; बहुत कुछ जानने वाला = बहुज्ञ।",
+    "explanation_hi": "जो सब कुछ जानता हो उसे \"सर्वज्ञ\" कहते हैं; कम जानने वाले को \"अल्पज्ञ\" कहते हैं।",
+    "shortcut_en": "सर्व (सब) + ज्ञ (जानने वाला) = सर्वज्ञ।",
+    "shortcut_hi": "सर्वज्ञ = सब कुछ जानने वाला।",
+    "formula_text": "मूल धातु \"-ज्ञ\" शब्द",
+    "est_time_sec": 15,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "वाक्य शुद्धि और वाक्यांश के लिए एक शब्द",
+    "topic_name": "वर्तनी व वाक्य शुद्धि (कवयित्री)",
+    "difficulty": "easy",
+    "question_en": "Identify the grammatically and orthographically CORRECT sentence below:",
+    "question_hi": "निम्नलिखित में से शुद्ध वाक्य की पहचान कीजिए:",
+    "options_en": [
+      "महादेवी वर्मा हिंदी की प्रसिद्ध कवियित्री थीं।",
+      "महादेवी वर्मा हिंदी की प्रसिद्ध कवयत्री थीं।",
+      "महादेवी वर्मा हिंदी का प्रसिद्ध कवियत्री थीं।",
+      "महादेवी वर्मा हिंदी की प्रसिद्ध कवयित्री थीं।"
+    ],
+    "options_hi": [
+      "महादेवी वर्मा हिंदी की प्रसिद्ध कवियित्री थीं।",
+      "महादेवी वर्मा हिंदी की प्रसिद्ध कवयत्री थीं।",
+      "महादेवी वर्मा हिंदी का प्रसिद्ध कवियत्री थीं।",
+      "महादेवी वर्मा हिंदी की प्रसिद्ध कवयित्री थीं।"
+    ],
+    "correct_option": 3,
+    "explanation_en": "The correct feminine spelling of कवि is \"कवयित्री\" (य पर छोटी इ की मात्रा, व पर नहीं) with feminine verb agreement \"हिंदी की... थीं\"।",
+    "explanation_hi": "\"कवि\" का शुद्ध स्त्रीलिंग रूप \"कवयित्री\" होता है (\"कवियित्री\" या \"कवयत्री\" अशुद्ध हैं)।",
+    "shortcut_en": "शुद्ध वर्तनी = क-व-यि-त्री (व पर मात्रा नहीं, य पर छोटी इ)।",
+    "shortcut_hi": "कवयित्री शुद्ध वर्तनी है।",
+    "formula_text": "स्त्रीलिंग व वर्तनी शुद्धि",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "वाक्य शुद्धि और वाक्यांश के लिए एक शब्द",
+    "topic_name": "पुनरुक्ति दोष निवारण",
+    "difficulty": "moderate",
+    "question_en": "Select the sentence FREE from superfluous repetition (पुनरुक्ति दोष):",
+    "question_hi": "पुनरुक्ति दोष से मुक्त शुद्ध वाक्य का चयन कीजिए:",
+    "options_en": [
+      "कृपया मुझे दो दिन का अवकाश प्रदान करें।",
+      "कृपया कर के मुझे दो दिन का अवकाश देने की कृपा करें।",
+      "यह काम केवल मात्र वही कर सकता है।",
+      "मेरे पास केवल मात्र सौ रुपये बचे हैं।"
+    ],
+    "options_hi": [
+      "कृपया मुझे दो दिन का अवकाश प्रदान करें।",
+      "कृपया कर के मुझे दो दिन का अवकाश देने की कृपा करें।",
+      "यह काम केवल मात्र वही कर सकता है।",
+      "मेरे पास केवल मात्र सौ रुपये बचे हैं।"
+    ],
+    "correct_option": 0,
+    "explanation_en": "\"कृपया... कृपा करें\" and \"केवल मात्र\" suffer from redundancy/tautology. Only \"कृपया मुझे दो दिन का अवकाश प्रदान करें।\" is crisp and grammatically pure.",
+    "explanation_hi": "\"कृपया\" के साथ \"कृपा करें\" तथा \"केवल\" के साथ \"मात्र\" का प्रयोग पुनरुक्ति दोष उत्पन्न करता है।",
+    "shortcut_en": "\"कृपया + कृपा\" और \"केवल + मात्र\" एक साथ अशुद्ध होते हैं।",
+    "shortcut_hi": "पुनरुक्ति दोष से बचें -> विकल्प \"कृपया मुझे दो दिन...\"।",
+    "formula_text": "वाक्य अनावश्यक शब्द लोप",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "वाक्य शुद्धि और वाक्यांश के लिए एक शब्द",
+    "topic_name": "वाक्यांश (किए गए उपकार को मानने वाला)",
+    "difficulty": "moderate",
+    "question_en": "Choose the right one-word term for \"किए गए उपकार को मानने वाला\" (Grateful):",
+    "question_hi": "\"किए गए उपकार को मानने वाला\" वाक्यांश के लिए एक शब्द चुनिए:",
+    "options_en": [
+      "कृतघ्न",
+      "उपकारी",
+      "कृतज्ञ",
+      "परोपकारी"
+    ],
+    "options_hi": [
+      "कृतघ्न",
+      "उपकारी",
+      "कृतज्ञ",
+      "परोपकारी"
+    ],
+    "correct_option": 2,
+    "explanation_en": "उपकार मानने वाला = कृतज्ञ (Grateful); उपकार न मानने वाला = कृतघ्न (Ungrateful).",
+    "explanation_hi": "किए गए उपकार को मानने वाले को \"कृतज्ञ\" तथा न मानने वाले को \"कृतघ्न\" कहते हैं।",
+    "shortcut_en": "मानने वाला = कृतज्ञ × न मानने वाला = कृतघ्न।",
+    "shortcut_hi": "कृतज्ञ = उपकार मानने वाला।",
+    "formula_text": "कृतज्ञ <-> कृतघ्न",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "वाक्य शुद्धि और वाक्यांश के लिए एक शब्द",
+    "topic_name": "कारक एवं वचन शुद्धि",
+    "difficulty": "moderate",
+    "question_en": "Pick the grammatically pure sentence (watch out for प्राण / हस्ताक्षर / दर्शन plural rule):",
+    "question_hi": "नित्य बहुवचन संज्ञाओं के प्रयोग की दृष्टि से शुद्ध वाक्य चुनिए:",
+    "options_en": [
+      "उसका प्राण निकल गया।",
+      "उनके प्राण पखेरू उड़ गए।",
+      "मेरा हस्ताक्षर कागज पर अंकित है।",
+      "आज मुझे भगवान का दर्शन हुआ।"
+    ],
+    "options_hi": [
+      "उसका प्राण निकल गया।",
+      "उनके प्राण पखेरू उड़ गए।",
+      "मेरा हस्ताक्षर कागज पर अंकित है।",
+      "आज मुझे भगवान का दर्शन हुआ।"
+    ],
+    "correct_option": 1,
+    "explanation_en": "प्राण, हस्ताक्षर, दर्शन, आँसू, और होश are ALWAYS treated as plural (\"नित्य बहुवचन\"): \"प्राण उड़ गए\", \"हस्ताक्षर किए गए\", \"दर्शन हुए\"।",
+    "explanation_hi": "प्राण, हस्ताक्षर, दर्शन, आँसू, बाल और होश हिंदी में सदैव बहुवचन (नित्य बहुवचन) होते हैं, अतः \"उनके प्राण पखेरू उड़ गए\" शुद्ध है।",
+    "shortcut_en": "प्राण, दर्शन, हस्ताक्षर, आँसू, होश = सदैव बहुवचन।",
+    "shortcut_hi": "प्राण = बहुवचन क्रिया (\"उड़ गए\")।",
+    "formula_text": "नित्य बहुवचन संज्ञा नियम",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "वाक्य शुद्धि और वाक्यांश के लिए एक शब्द",
+    "topic_name": "वाक्यांश (जो पहले कभी न हुआ हो)",
+    "difficulty": "moderate",
+    "question_en": "What is the one-word substitute for \"जो पहले कभी न हुआ हो\" (Unprecedented)?",
+    "question_hi": "वाक्यांश \"जो पहले कभी न हुआ हो\" के लिए उपयुक्त एक शब्द चुनिए:",
+    "options_en": [
+      "अनुपम",
+      "अप्रत्याशित",
+      "अभूतपूर्व",
+      "अनिर्वचनीय"
+    ],
+    "options_hi": [
+      "अनुपम",
+      "अप्रत्याशित",
+      "अभूतपूर्व",
+      "अनिर्वचनीय"
+    ],
+    "correct_option": 2,
+    "explanation_en": "जो पहले कभी न हुआ हो = अभूतपूर्व; जिसकी उपमा न हो = अनुपम; जिसकी आशा न की गई हो = अप्रत्याशित।",
+    "explanation_hi": "\"अभूतपूर्व\" का अर्थ जो पहले कभी घटित न हुआ हो (अ = नहीं + भूत = बीता हुआ + पूर्व = पहले); आशा से परे = अप्रत्याशित।",
+    "shortcut_en": "पहले कभी न हुआ = अभूतपूर्व।",
+    "shortcut_hi": "अभूतपूर्व।",
+    "formula_text": "वाक्यांश एकार्थी शब्द",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "वाक्य शुद्धि और वाक्यांश के लिए एक शब्द",
+    "topic_name": "अनेकों बनाम अनेक त्रुटि",
+    "difficulty": "moderate",
+    "question_en": "Choose the sentence that does NOT contain the common error of \"अनेकों\":",
+    "question_hi": "निम्न में से सही वचन प्रयोग वाला शुद्ध वाक्य चुनिए:",
+    "options_en": [
+      "भारत में अनेक दर्शनीय स्थल हैं।",
+      "भारत में अनेकों दर्शनीय स्थल हैं।",
+      "वहाँ अनेकों लोग एकत्रित हुए थे।",
+      "पेड़ों पर अनेकों पक्षी चहचहा रहे थे।"
+    ],
+    "options_hi": [
+      "भारत में अनेक दर्शनीय स्थल हैं।",
+      "भारत में अनेकों दर्शनीय स्थल हैं।",
+      "वहाँ अनेकों लोग एकत्रित हुए थे।",
+      "पेड़ों पर अनेकों पक्षी चहचहा रहे थे।"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Since \"अनेक\" itself is already plural (\"many\" = न एक), \"अनेकों\" is NEVER grammatically correct in Hindi.",
+    "explanation_hi": "\"एक\" का बहुवचन \"अनेक\" स्वयं बहुवचन है; इसलिए \"अनेकों\" शब्द हिंदी व्याकरण में सदैव अशुद्ध माना जाता है।",
+    "shortcut_en": "अनेकों हमेशा गलत -> सदैव \"अनेक\" प्रयोग करें।",
+    "shortcut_hi": "अनेकों अशुद्ध है, सही रूप = अनेक।",
+    "formula_text": "एक -> अनेक (\"अनेकों\" वर्जित)",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "वाक्य शुद्धि और वाक्यांश के लिए एक शब्द",
+    "topic_name": "उज्ज्वल / कवयित्री वर्तनी वाक्य शुद्धि",
+    "difficulty": "hard",
+    "question_en": "Select the sentence with 100% accurate Hindi spelling (वर्तनी शुद्धि):",
+    "question_hi": "शुद्ध वर्तनी वाला वाक्य चुनिए:",
+    "options_en": [
+      "उज्वल भविष्य के लिए अनुशासन और आर्शीवाद दोनों आवश्यक हैं।",
+      "उज्जवल भविष्य के लिए अनुशासन और आशिर्वाद दोनों आवश्यक हैं।",
+      "उजज्वल भविष्य के लिए अनुशासन और अशीर्वाद दोनों आवश्यक हैं।",
+      "उज्ज्वल भविष्य के लिए अनुशासन और आशीर्वाद दोनों आवश्यक हैं।"
+    ],
+    "options_hi": [
+      "उज्वल भविष्य के लिए अनुशासन और आर्शीवाद दोनों आवश्यक हैं।",
+      "उज्जवल भविष्य के लिए अनुशासन और आशिर्वाद दोनों आवश्यक हैं।",
+      "उजज्वल भविष्य के लिए अनुशासन और अशीर्वाद दोनों आवश्यक हैं।",
+      "उज्ज्वल भविष्य के लिए अनुशासन और आशीर्वाद दोनों आवश्यक हैं।"
+    ],
+    "correct_option": 3,
+    "explanation_en": "In \"उज्ज्वल\" (उत् + ज्वल), BOTH \"ज\" letters are half-consonants (\"ज्ज्व\"). In \"आशीर्वाद\", रेफ (र्) sits above \"वा\", and \"शी\" has बड़ी ई।",
+    "explanation_hi": "\"उज्ज्वल\" में दोनों ज आधे (ज्ज्व) होते हैं तथा \"आशीर्वाद\" में श पर बड़ी ई और व पर रेफ (र्) लगता है।",
+    "shortcut_en": "उज्ज्वल (दोनों आधे ज) + आशीर्वाद (\"वा\" के ऊपर र)।",
+    "shortcut_hi": "उज्ज्वल + आशीर्वाद शुद्ध रूप हैं।",
+    "formula_text": "कठिन हिंदी वर्तनी नियम",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "वाक्य शुद्धि और वाक्यांश के लिए एक शब्द",
+    "topic_name": "वाक्यांश (रंगमंच के पर्दे के पीछे का स्थान)",
+    "difficulty": "hard",
+    "question_en": "What is the one-word Hindi term for \"रंगमंच के पर्दे के पीछे का स्थान\" (Backstage)?",
+    "question_hi": "\"रंगमंच के पर्दे के पीछे का स्थान\" — इसके लिए एक सटीक शब्द क्या है?",
+    "options_en": [
+      "मंचपृष्ठ",
+      "प्रेक्षागृह",
+      "नेपथ्य",
+      "अंतःपुर"
+    ],
+    "options_hi": [
+      "मंचपृष्ठ",
+      "प्रेक्षागृह",
+      "नेपथ्य",
+      "अंतःपुर"
+    ],
+    "correct_option": 2,
+    "explanation_en": "नेपथ्य = backstage behind theatre curtain; प्रेक्षागृह = auditorium for spectators; अंतःपुर = inner royal chambers.",
+    "explanation_hi": "रंगमंच पर पर्दे के पीछे के स्थान को \"नेपथ्य\" और दर्शकों के बैठने के स्थान को \"प्रेक्षागृह\" कहते हैं।",
+    "shortcut_en": "पर्दे के पीछे = नेपथ्य।",
+    "shortcut_hi": "पर्दे के पीछे का स्थान = नेपथ्य।",
+    "formula_text": "नाट्यशास्त्र शब्दावली",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "upsssc-pet"
     ]
   }
 ]

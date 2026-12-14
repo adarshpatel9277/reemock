@@ -41,12 +41,12 @@ export default async function HomePage() {
           .order('sort_order', { ascending: true }),
         supabase
           .from('mock_tests')
-          .select(`${POPULAR_TEST_SELECT}, questions(count)`)
+          .select(`${POPULAR_TEST_SELECT}, test_type, questions(count), mock_test_questions(count)`)
           .eq('is_published', true)
           .is('university_subject_id', null)
           .order('is_free', { ascending: false })
           .order('created_at', { ascending: false })
-          .limit(4),
+          .limit(20),
         supabase
           .from('mock_tests')
           .select(
@@ -177,12 +177,17 @@ export default async function HomePage() {
       }
     }
 
-    popularTests = rawPopularTests.map((t) => ({
-      ...t,
-      questionCount: Array.isArray(t.questions)
-        ? Number(t.questions[0]?.count ?? 0)
-        : 0,
-    }));
+    const typeRank = { full_mock: 0, sectional: 1, pyq_mock: 2, topic: 3 };
+    popularTests = [...rawPopularTests]
+      .sort((a, b) => (typeRank[a.test_type] ?? 4) - (typeRank[b.test_type] ?? 4))
+      .slice(0, 4)
+      .map((t) => ({
+        ...t,
+        questionCount: Math.max(
+          Array.isArray(t.questions) ? Number(t.questions[0]?.count ?? 0) : 0,
+          Array.isArray(t.mock_test_questions) ? Number(t.mock_test_questions[0]?.count ?? 0) : 0
+        ),
+      }));
   } catch {
     categories = [];
     popularTests = [];

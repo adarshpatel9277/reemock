@@ -187,20 +187,21 @@ export default function StudentAnalyticsClient({
                 </svg>
               </div>
 
-              <div className="grid grid-cols-2 gap-2 sm:grid-cols-5">
+              <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-2">
                 {chartPoints.map((item, idx) => (
                   <div
                     key={item.id}
+                    title={item.mock_tests?.title || `Mock #${idx + 1}`}
                     onMouseEnter={() => setHoveredIdx(idx)}
                     onMouseLeave={() => setHoveredIdx(null)}
-                    className={`cursor-pointer rounded-lg border px-2.5 py-1.5 transition ${
+                    className={`cursor-pointer rounded-lg border px-2.5 py-2 transition ${
                       hoveredIdx === idx
                         ? 'border-[#FF6B00] bg-orange-50'
                         : 'border-slate-200 bg-[#F8FAFC]'
                     }`}
                   >
-                    <p className="truncate text-[11px] font-medium text-slate-600">
-                      #{idx + 1} {item.mock_tests?.title || 'Mock'}
+                    <p className="text-[11px] font-semibold text-slate-600">
+                      Mock #{idx + 1}
                     </p>
                     <p className="mt-0.5 text-xs font-bold text-[#0E1324]">
                       {Number(item.score).toFixed(1)}{' '}

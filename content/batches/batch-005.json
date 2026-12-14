@@ -1,1652 +1,1752 @@
 [
   {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Error Spotting & Grammar",
-    "topic_name": "Subject-Verb Agreement (Either/Or)",
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Ancient & Medieval Indian History",
+    "topic_name": "Indus Valley Civilization",
     "difficulty": "easy",
-    "question_en": "Identify the segment that contains a grammatical error: \"Neither the manager nor the employees was informed about the schedule change.\"",
-    "question_hi": "निम्नलिखित वाक्य के किस भाग में व्याकरणिक त्रुटि है: \"Neither the manager nor the employees was informed about the schedule change.\"?",
+    "question_en": "Which Indus Valley site is famous for the discovery of a tidal dockyard?",
+    "question_hi": "सिंधु घाटी सभ्यता का कौन-सा स्थल अपने प्राचीन गोदीवाड़ा (बंदरगाह/डॉकयार्ड) के लिए प्रसिद्ध है?",
     "options_en": [
-      "Neither the manager",
-      "nor the employees",
-      "was informed",
-      "about the schedule change"
+      "Kalibangan",
+      "Banawali",
+      "Lothal",
+      "Rakhigarhi"
     ],
     "options_hi": [
-      "Neither the manager",
-      "nor the employees",
-      "was informed",
-      "about the schedule change"
+      "कालीबंगा",
+      "बनावली",
+      "लोथल",
+      "राखीगढ़ी"
     ],
     "correct_option": 2,
-    "explanation_en": "With \"Neither...nor\", the verb agrees with the nearer subject (\"employees\", plural), so \"was informed\" should be \"were informed\".",
-    "explanation_hi": "\"Neither...nor\" के साथ क्रिया निकटतम कर्ता (\"employees\", बहुवचन) के अनुसार आती है, अतः \"was informed\" के स्थान पर \"were informed\" होगा।",
-    "shortcut_en": "Nearer subject \"employees\" is plural -> \"were informed\".",
-    "shortcut_hi": "निकटतम कर्ता बहुवचन है -> \"were\" का प्रयोग करें।",
-    "formula_text": "Neither X nor Y + Verb matching Y",
+    "explanation_en": "Lothal (in Gujarat on the Bhogava river) had a brick-built tidal dockyard connecting to the Gulf of Khambhat trade route.",
+    "explanation_hi": "गुजरात में भोगवा नदी के तट पर स्थित लोथल में पक्की ईंटों का प्राचीन गोदीवाड़ा (डॉकयार्ड) मिला है।",
+    "shortcut_en": "Lothal = Gujarat = Ancient Dockyard.",
+    "shortcut_hi": "लोथल = गुजरात का प्राचीन बंदरगाह।",
+    "formula_text": "Harappan Trade Port",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Ancient & Medieval Indian History",
+    "topic_name": "Mauryan Administration",
+    "difficulty": "easy",
+    "question_en": "Who authored the ancient Indian treatise on statecraft titled \"Arthashastra\"?",
+    "question_hi": "राजनीति और शासन व्यवस्था पर आधारित प्राचीन ग्रंथ \"अर्थशास्त्र\" की रचना किसने की थी?",
+    "options_en": [
+      "Kautilya (Chanakya)",
+      "Megasthenes",
+      "Patnjali",
+      "Vishakhadatta"
+    ],
+    "options_hi": [
+      "कौटिल्य (चाणक्य)",
+      "मेगस्थनीज",
+      "पतंजलि",
+      "विशाखदत्त"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Kautilya (Vishnugupta / Chanakya), prime advisor to Chandragupta Maurya, authored the Arthashastra.",
+    "explanation_hi": "चंद्रगुप्त मौर्य के महामंत्री कौटिल्य (चाणक्य / विष्णुगुप्त) ने अर्थशास्त्र की रचना की थी।",
+    "shortcut_en": "Arthashastra = Kautilya; Indica = Megasthenes.",
+    "shortcut_hi": "अर्थशास्त्र = कौटिल्य।",
+    "formula_text": "Classical Mauryan Literature",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Ancient & Medieval Indian History",
+    "topic_name": "Delhi Sultanate Architecture",
+    "difficulty": "easy",
+    "question_en": "Construction of the Qutub Minar in Delhi was started by Qutb-ud-din Aibak and completed by which ruler?",
+    "question_hi": "दिल्ली में कुतुब मीनार का निर्माण कुतुबुद्दीन ऐबक ने शुरू करवाया था; इसे किस शासक ने पूर्ण करवाया?",
+    "options_en": [
+      "Balban",
+      "Alauddin Khalji",
+      "Razia Sultan",
+      "Iltutmish"
+    ],
+    "options_hi": [
+      "बलबन",
+      "अलाउद्दीन खिलजी",
+      "रजिया सुल्तान",
+      "इल्तुतमिश"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Qutb-ud-din Aibak built only the first storey; his successor Iltutmish added three storeys to complete the tower (later repaired by Firoz Shah Tughlaq).",
+    "explanation_hi": "कुतुबुद्दीन ऐबक ने केवल पहली मंजिल बनवाई थी; इसके पश्चात् इल्तुतमिश ने शेष तीन मंजिलों का निर्माण पूर्ण कराया।",
+    "shortcut_en": "Started: Aibak -> Completed: Iltutmish -> Repaired: Firoz Tughlaq.",
+    "shortcut_hi": "शुरू: ऐबक -> पूर्ण: इल्तुतमिश।",
+    "formula_text": "Slave Dynasty Monuments",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Ancient & Medieval Indian History",
+    "topic_name": "Buddhist Councils",
+    "difficulty": "moderate",
+    "question_en": "Under whose royal patronage was the Fourth Buddhist Council held in Kundalvana (Kashmir)?",
+    "question_hi": "कुंडलवन (कश्मीर) में आयोजित चतुर्थ बौद्ध संगीति किस शासक के संरक्षण में हुई थी?",
+    "options_en": [
+      "Ashoka",
+      "Ajatashatru",
+      "Kanishka",
+      "Kalashoka"
+    ],
+    "options_hi": [
+      "अशोक",
+      "अजातशत्रु",
+      "कनिष्क",
+      "कालाशोक"
+    ],
+    "correct_option": 2,
+    "explanation_en": "The 4th Buddhist Council (c. 1st century CE) was patronised by Kushan emperor Kanishka in Kashmir and presided over by Vasumitra.",
+    "explanation_hi": "चतुर्थ बौद्ध संगीति का आयोजन कुषाण शासक कनिष्क के शासनकाल में कुंडलवन (कश्मीर) में वसुमित्र की अध्यक्षता में हुआ।",
+    "shortcut_en": "Councils 1-4: Ajatashatru -> Kalashoka -> Ashoka -> Kanishka.",
+    "shortcut_hi": "4 संगीतियाँ: अजातशत्रु -> कालाशोक -> अशोक -> कनिष्क।",
+    "formula_text": "AKAK Patronage Sequence",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Ancient & Medieval Indian History",
+    "topic_name": "Gupta Golden Age & Titles",
+    "difficulty": "moderate",
+    "question_en": "Who was the author of the Allahabad Pillar Inscription (Prayag Prashasti) praising Samudragupta?",
+    "question_hi": "समुद्रगुप्त की विजयों का वर्णन करने वाले प्रयाग प्रशस्ति (इलाहाबाद स्तंभ लेख) की रचना किसने की थी?",
+    "options_en": [
+      "Harishena",
+      "Kalidasa",
+      "Banabhatta",
+      "Ravikirti"
+    ],
+    "options_hi": [
+      "हरिषेण",
+      "कालिदास",
+      "बाणभट्ट",
+      "रविकीर्ति"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Harishena, court poet and minister (Sandhivigrahika) of Samudragupta, composed the Sanskrit Prayag Prashasti.",
+    "explanation_hi": "समुद्रगुप्त के दरबारी कवि हरिषेण ने संस्कृत में प्रयाग प्रशस्ति की रचना की थी।",
+    "shortcut_en": "Prayag Prashasti = Harishena; Aihole = Ravikirti.",
+    "shortcut_hi": "प्रयाग प्रशस्ति = हरिषेण।",
+    "formula_text": "Classical Inscriptions & Poets",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Ancient & Medieval Indian History",
+    "topic_name": "Chola Local Governance",
+    "difficulty": "moderate",
+    "question_en": "The Chola Empire of South India is particularly celebrated in historical inscriptions (like Uttaramerur) for which administrative feature?",
+    "question_hi": "दक्षिण भारत का चोल साम्राज्य उत्तरमेरुर अभिलेख जैसी शिलालेखीय परंपराओं में किस प्रशासनिक व्यवस्था के लिए विशेष रूप से प्रसिद्ध है?",
+    "options_en": [
+      "Mansabdari military grading",
+      "Iqta land revenue assignments",
+      "Ryotwari cash settlement",
+      "Village self-government (Sabha and Ur)"
+    ],
+    "options_hi": [
+      "मनसबदारी प्रथा",
+      "इक्ता प्रणाली",
+      "रैयतवाड़ी बंदोबस्त",
+      "ग्राम स्वशासन (सभा और उर)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Chola inscriptions such as Uttaramerur (Parantaka I’s reign) provide detailed rules for village assemblies (Sabha, Ur, and committee elections via Kudavolai).",
+    "explanation_hi": "उत्तरमेरुर अभिलेख से चोल काल की सुविकसित ग्राम स्वशासन प्रणाली (सभा, उर तथा कुदावोलाई चुनाव) का विस्तृत प्रमाण मिलता है।",
+    "shortcut_en": "Cholas = Local Village Self-Government (Uttaramerur).",
+    "shortcut_hi": "चोल साम्राज्य = ग्राम स्वशासन।",
+    "formula_text": "Chola Sabha & Ur Institutions",
     "est_time_sec": 30,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "ssc-cgl",
-      "ssc-chsl"
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
     ]
   },
   {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Error Spotting & Grammar",
-    "topic_name": "Uncountable Nouns (Scenery/Luggage)",
-    "difficulty": "easy",
-    "question_en": "Spot the grammatical error in the sentence: \"The sceneries of Kashmir attract thousands of tourists every year.\"",
-    "question_hi": "वाक्य में व्याकरणिक त्रुटि पहचानिए: \"The sceneries of Kashmir attract thousands of tourists every year.\"",
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Ancient & Medieval Indian History",
+    "topic_name": "Mughal Revenue & Akbar",
+    "difficulty": "moderate",
+    "question_en": "Who was the chief finance minister of Emperor Akbar who introduced the Dahsala (Todar Mal’s Bandobast) land revenue system?",
+    "question_hi": "अकबर के शासनकाल में \"दहसाला बंदोबस्त\" भू-राजस्व प्रणाली किस वित्त मंत्री ने लागू की थी?",
     "options_en": [
-      "The sceneries of Kashmir attract",
-      "thousands of tourists",
-      "every year",
-      "No error"
+      "Raja Birbal",
+      "Raja Todar Mal",
+      "Abul Fazl",
+      "Raja Man Singh"
     ],
     "options_hi": [
-      "The sceneries of Kashmir attract",
-      "thousands of tourists",
-      "every year",
-      "No error"
+      "राजा बीरबल",
+      "राजा टोडरमल",
+      "अबुल फ़ज़ल",
+      "राजा मानसिंह"
     ],
-    "correct_option": 0,
-    "explanation_en": "\"Scenery\" is an uncountable noun and has no plural \"sceneries\". It takes a singular verb: \"The scenery of Kashmir attracts...\".",
-    "explanation_hi": "\"Scenery\" एक अगणनीय संज्ञा है; इसका बहुवचन \"sceneries\" नहीं होता और इसके साथ एकवचन क्रिया \"attracts\" आती है।",
-    "shortcut_en": "Scenery, poetry, furniture, luggage never take -ies/-s plural.",
-    "shortcut_hi": "Scenery का बहुवचन नहीं बनता; एकवचन क्रिया आती है।",
-    "formula_text": "Uncountable Noun (scenery) + Singular Verb",
+    "correct_option": 1,
+    "explanation_en": "Raja Todar Mal introduced the Ain-i-Dahsala (10-year average crop yield & price system) around 1580 CE under Akbar.",
+    "explanation_hi": "राजा टोडरमल ने अकबर के समय लगभग 1580 ई. में 10 वर्ष के औसत उत्पादन पर आधारित दहसाला बंदोबस्त प्रणाली लागू की।",
+    "shortcut_en": "Dahsala / Zabt System = Todar Mal.",
+    "shortcut_hi": "दहसाला प्रणाली = टोडरमल।",
+    "formula_text": "Mughal Navratna Portfolios",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Ancient & Medieval Indian History",
+    "topic_name": "Vijayanagara Empire",
+    "difficulty": "moderate",
+    "question_en": "Who authored the famous Telugu political epic \"Amuktamalyada\" and belonged to the Tuluva dynasty?",
+    "question_hi": "प्रसिद्ध तेलुगु ग्रंथ \"आमुक्तमाल्यद\" की रचना तुलुव वंश के किस महान शासक ने की थी?",
+    "options_en": [
+      "Harihara I",
+      "Deva Raya II",
+      "Krishnadevaraya",
+      "Bukka Raya"
+    ],
+    "options_hi": [
+      "हरिहर प्रथम",
+      "देवराय द्वितीय",
+      "कृष्णदेवराय",
+      "बुक्का राय"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Emperor Krishnadevaraya (reigned 1509–1529 CE) of the Tuluva dynasty wrote Amuktamalyada in Telugu and patronised the Ashtadiggajas.",
+    "explanation_hi": "तुलुव वंश के सम्राट कृष्णदेवराय ने तेलुगु में \"आमुक्तमाल्यद\" की रचना की थी तथा अष्टदिग्गजों को संरक्षण दिया।",
+    "shortcut_en": "Amuktamalyada + Ashtadiggajas = Krishnadevaraya.",
+    "shortcut_hi": "आमुक्तमाल्यद = कृष्णदेवराय।",
+    "formula_text": "Vijayanagara Literary Patronage",
     "est_time_sec": 30,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "ssc-cgl",
-      "ssc-chsl"
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
     ]
   },
   {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Error Spotting & Grammar",
-    "topic_name": "Conditional Sentences (Type 2)",
-    "difficulty": "easy",
-    "question_en": "Choose the segment with a grammatical error: \"If I was you, I would start revising early for the exam.\"",
-    "question_hi": "वाक्य में अशुद्ध भाग चुनिए: \"If I was you, I would start revising early for the exam.\"",
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Ancient & Medieval Indian History",
+    "topic_name": "Vedic Texts & Philosophy",
+    "difficulty": "hard",
+    "question_en": "The famous dialogue between young Nachiketa and Yama (Lord of Death) appears in which Upanishad?",
+    "question_hi": "नचिकेता और यमराज के बीच प्रसिद्ध आध्यात्मिक संवाद किस उपनिषद में वर्णित है?",
     "options_en": [
-      "I would start",
-      "revising early",
-      "for the exam",
-      "If I was you"
+      "Kathopanishad",
+      "Mundaka Upanishad",
+      "Chandogya Upanishad",
+      "Brihadaranyaka Upanishad"
     ],
     "options_hi": [
-      "I would start",
-      "revising early",
-      "for the exam",
-      "If I was you"
+      "कठोपनिषद",
+      "मुंडकोपनिषद",
+      "छांदोग्य उपनिषद",
+      "बृहदारण्यक उपनिषद"
     ],
-    "correct_option": 3,
-    "explanation_en": "For hypothetical/unreal present situations (\"If I were you\"), subjunctive \"were\" is used instead of \"was\".",
-    "explanation_hi": "काल्पनिक स्थिति (\"यदि मैं तुम्हारी जगह होता\") के लिए \"was\" के बजाय सदैव \"were\" का प्रयोग होता है।",
-    "shortcut_en": "Imaginary condition -> \"If I were you\".",
-    "shortcut_hi": "काल्पनिक शर्त में \"If I were\" प्रयुक्त होता है।",
-    "formula_text": "If + Subject + were ..., Subject + would + V1",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl"
-    ]
-  },
-  {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Error Spotting & Grammar",
-    "topic_name": "Fixed Preposition Pairs (Superior to)",
-    "difficulty": "moderate",
-    "question_en": "Identify the incorrect part of the sentence: \"This digital edition is far superior than the printed booklet available in stores.\"",
-    "question_hi": "वाक्य का त्रुटिपूर्ण भाग पहचानिए: \"This digital edition is far superior than the printed booklet available in stores.\"",
-    "options_en": [
-      "This digital edition",
-      "the printed booklet",
-      "superior than",
-      "available in stores"
-    ],
-    "options_hi": [
-      "This digital edition",
-      "the printed booklet",
-      "superior than",
-      "available in stores"
-    ],
-    "correct_option": 2,
-    "explanation_en": "Latin comparative adjectives ending in \"-ior\" (superior, inferior, senior, junior, prior) take \"to\", never \"than\". Correct: \"superior to\".",
-    "explanation_hi": "\"-ior\" से समाप्त होने वाले विशेषण (superior, senior, junior, inferior) अपने बाद \"than\" नहीं, बल्कि \"to\" लेते हैं।",
-    "shortcut_en": "superior / senior / junior + TO (never than).",
-    "shortcut_hi": "superior के साथ हमेशा \"to\" आता है।",
-    "formula_text": "Superior / Inferior / Senior / Junior + to",
+    "correct_option": 0,
+    "explanation_en": "The Nachiketa-Yama dialogue is the core of Kathopanishad; meanwhile, \"Satyameva Jayate\" comes from Mundaka Upanishad.",
+    "explanation_hi": "यम और नचिकेता का संवाद कठोपनिषद में है, जबकि \"सत्यमेव जयते\" मुंडकोपनिषद से लिया गया है।",
+    "shortcut_en": "Nachiketa-Yama = Katha; Satyameva Jayate = Mundaka.",
+    "shortcut_hi": "नचिकेता संवाद = कठोपनिषद।",
+    "formula_text": "Upanishadic Sources",
     "est_time_sec": 30,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "ssc-cgl",
-      "ssc-chsl"
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
     ]
   },
   {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Error Spotting & Grammar",
-    "topic_name": "Inversion after Hardly/Scarcely",
-    "difficulty": "moderate",
-    "question_en": "Find the error in the sentence: \"Hardly had the train left the station than it started raining heavily.\"",
-    "question_hi": "वाक्य में त्रुटि पहचानिए: \"Hardly had the train left the station than it started raining heavily.\"",
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Ancient & Medieval Indian History",
+    "topic_name": "Maratha Administration",
+    "difficulty": "hard",
+    "question_en": "In Chhatrapati Shivaji Maharaj’s Ashta Pradhan (Council of Eight Ministers), who held the title \"Dabir\" (or Sumant)?",
+    "question_hi": "छत्रपति शिवाजी महाराज के अष्टप्रधान मंत्रिमंडल में \"सुमंत\" (या दबीर) का क्या कार्य था?",
     "options_en": [
-      "than it started",
-      "Hardly had",
-      "the train left",
-      "the station"
+      "Finance Minister",
+      "Commander-in-Chief",
+      "Chief Justice",
+      "Minister of Foreign Affairs"
     ],
     "options_hi": [
-      "than it started",
-      "Hardly had",
-      "the train left",
-      "the station"
+      "वित्त मंत्री",
+      "सेनापति",
+      "मुख्य न्यायाधीश",
+      "विदेश मंत्री"
     ],
-    "correct_option": 0,
-    "explanation_en": "\"Hardly\" and \"Scarcely\" pair with \"when\" (not \"than\"). \"No sooner\" pairs with \"than\". Correct: \"when it started\".",
-    "explanation_hi": "\"Hardly/Scarcely\" के साथ \"than\" नहीं, बल्कि \"when\" का जोड़ा बनता है। (\"No sooner\" के साथ \"than\" आता है।)",
-    "shortcut_en": "Hardly/Scarcely ... when | No sooner ... than.",
-    "shortcut_hi": "Hardly ... when का प्रयोग करें।",
-    "formula_text": "Hardly / Scarcely + had + S + V3 ... when",
+    "correct_option": 3,
+    "explanation_en": "In Shivaji’s Ashta Pradhan: Sumant/Dabir handled foreign affairs, Amatya handled finance, Sar-i-Naubat was military commander, and Nyayadhish was chief justice.",
+    "explanation_hi": "शिवाजी के अष्टप्रधान में सुमंत/दबीर विदेश मंत्री थे, अमात्य वित्त मंत्री थे और सर-ए-नौबत सेनापति थे।",
+    "shortcut_en": "Sumant/Dabir = Foreign; Amatya = Finance; Peshwa = PM.",
+    "shortcut_hi": "सुमंत = विदेश मंत्री।",
+    "formula_text": "Ashta Pradhan Portfolios",
     "est_time_sec": 35,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "ssc-cgl",
-      "ssc-chsl"
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
     ]
   },
   {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Error Spotting & Grammar",
-    "topic_name": "Since vs For in Perfect Continuous",
-    "difficulty": "moderate",
-    "question_en": "Spot the error: \"Meera has been preparing for competitive exams since three years without a break.\"",
-    "question_hi": "त्रुटि पहचानिए: \"Meera has been preparing for competitive exams since three years without a break.\"",
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Modern History & Freedom Struggle",
+    "topic_name": "Revolt of 1857",
+    "difficulty": "easy",
+    "question_en": "Who led the Revolt of 1857 in Lucknow and Avadh?",
+    "question_hi": "1857 के विद्रोह में लखनऊ और अवध का नेतृत्व किसने किया था?",
     "options_en": [
-      "Meera has been",
-      "preparing for",
-      "without a break",
-      "since three years"
+      "Begum Hazrat Mahal",
+      "Rani Lakshmibai",
+      "Nana Saheb",
+      "Kunwar Singh"
     ],
     "options_hi": [
-      "Meera has been",
-      "preparing for",
-      "without a break",
-      "since three years"
+      "बेगम हजरत महल",
+      "रानी लक्ष्मीबाई",
+      "नाना साहेब",
+      "कुँवर सिंह"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Begum Hazrat Mahal led the uprising in Lucknow (Avadh), Kunwar Singh in Arrah (Bihar), and Nana Saheb in Kanpur.",
+    "explanation_hi": "1857 के संग्राम में लखनऊ का नेतृत्व बेगम हजरत महल ने किया, बिहार में कुँवर सिंह ने और कानपुर में नाना साहेब ने।",
+    "shortcut_en": "Lucknow = Begum Hazrat Mahal.",
+    "shortcut_hi": "लखनऊ = बेगम हजरत महल।",
+    "formula_text": "1857 Regional Centres & Leaders",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Modern History & Freedom Struggle",
+    "topic_name": "Social Reform Movements",
+    "difficulty": "easy",
+    "question_en": "Who founded the \"Satya Shodhak Samaj\" (Truth-Seekers Society) in Pune in 1873?",
+    "question_hi": "1873 में पुणे में \"सत्यशोधक समाज\" की स्थापना किसने की थी?",
+    "options_en": [
+      "Swami Dayananda Saraswati",
+      "Jyotirao Phule",
+      "Ishwar Chandra Vidyasagar",
+      "Keshab Chandra Sen"
+    ],
+    "options_hi": [
+      "स्वामी दयानंद सरस्वती",
+      "ज्योतिराव फुले",
+      "ईश्वर चंद्र विद्यासागर",
+      "केशव चंद्र सेन"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Mahatma Jyotirao Phule founded Satyashodhak Samaj in 1873 in Maharashtra for social equality and education.",
+    "explanation_hi": "महात्मा ज्योतिराव फुले ने 1873 में सामाजिक समानता और शिक्षा के लिए सत्यशोधक समाज की स्थापना की थी।",
+    "shortcut_en": "Satyashodhak Samaj (1873) + Gulamgiri = Jyotiba Phule.",
+    "shortcut_hi": "सत्यशोधक समाज = ज्योतिराव फुले।",
+    "formula_text": "19th Century Reform Societies",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Modern History & Freedom Struggle",
+    "topic_name": "Gandhian Satyagrahas",
+    "difficulty": "easy",
+    "question_en": "From which place did Mahatma Gandhi begin the historic Dandi Salt March on March 12, 1930?",
+    "question_hi": "महात्मा गांधी ने 12 मार्च 1930 को ऐतिहासिक दांडी नमक मार्च की शुरुआत किस स्थान से की थी?",
+    "options_en": [
+      "Sevagram Ashram",
+      "Champaran",
+      "Sabarmati Ashram",
+      "Wardha"
+    ],
+    "options_hi": [
+      "सेवाग्राम आश्रम",
+      "चंपारण",
+      "साबरमती आश्रम",
+      "वर्धा"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Gandhiji started the 240-mile march with 78 followers from Sabarmati Ashram (Ahmedabad) on March 12, 1930, reaching Dandi on April 6, 1930.",
+    "explanation_hi": "गांधीजी ने 12 मार्च 1930 को 78 अनुयायियों के साथ साबरमती आश्रम से दांडी मार्च आरंभ कर 6 अप्रैल 1930 को नमक कानून तोड़ा।",
+    "shortcut_en": "Sabarmati -> Dandi (24 days, 78 followers).",
+    "shortcut_hi": "साबरमती आश्रम से दांडी।",
+    "formula_text": "Civil Disobedience Timeline",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Modern History & Freedom Struggle",
+    "topic_name": "Congress Sessions",
+    "difficulty": "moderate",
+    "question_en": "Who was the first Indian woman President of the Indian National Congress (Kanpur Session, 1925)?",
+    "question_hi": "भारतीय राष्ट्रीय कांग्रेस की प्रथम भारतीय महिला अध्यक्ष (कानपुर अधिवेशन, 1925) कौन थीं?",
+    "options_en": [
+      "Annie Besant",
+      "Sucheta Kripalani",
+      "Nellie Sengupta",
+      "Sarojini Naidu"
+    ],
+    "options_hi": [
+      "एनी बेसेंट",
+      "सुचेता कृपलानी",
+      "नेली सेनगुप्ता",
+      "सरोजिनी नायडू"
     ],
     "correct_option": 3,
-    "explanation_en": "\"Three years\" denotes a duration/period of time, which requires \"for\", not \"since\" (used for point of time like 2022).",
-    "explanation_hi": "\"Three years\" एक समयावधि (Period of time) है, जिसके लिए \"since\" नहीं बल्कि \"for\" प्रयुक्त होता है।",
-    "shortcut_en": "Period of time = \"for three years\"; Point of time = \"since 2022\".",
-    "shortcut_hi": "अवधि के लिए \"for\" और निश्चित बिंदु के लिए \"since\"।",
-    "formula_text": "For + Duration | Since + Point in Time",
+    "explanation_en": "Annie Besant (1917, Calcutta) was the first woman INC President overall; Sarojini Naidu (1925, Kanpur) was the first Indian woman President.",
+    "explanation_hi": "एनी बेसेंट (1917) प्रथम महिला अध्यक्ष थीं, जबकि सरोजिनी नायडू (1925, कानपुर) प्रथम भारतीय महिला अध्यक्ष बनीं।",
+    "shortcut_en": "First woman = Annie Besant (1917); First Indian woman = Sarojini Naidu (1925).",
+    "shortcut_hi": "प्रथम भारतीय महिला अध्यक्ष = सरोजिनी नायडू (1925)।",
+    "formula_text": "Landmark INC Presidencies",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Modern History & Freedom Struggle",
+    "topic_name": "Acts & Constitutional Reforms",
+    "difficulty": "moderate",
+    "question_en": "Which British Act introduced \"Dyarchy\" (dual governance) in the Indian provinces for the first time?",
+    "question_hi": "किस ब्रिटिश अधिनियम ने पहली बार प्रांतों में \"द्वैध शासन\" (Dyarchy) प्रणाली लागू की थी?",
+    "options_en": [
+      "Indian Councils Act, 1909",
+      "Government of India Act, 1919",
+      "Government of India Act, 1935",
+      "Charter Act, 1853"
+    ],
+    "options_hi": [
+      "भारतीय परिषद अधिनियम, 1909",
+      "भारत शासन अधिनियम, 1919",
+      "भारत शासन अधिनियम, 1935",
+      "चार्टर अधिनियम, 1853"
+    ],
+    "correct_option": 1,
+    "explanation_en": "The Montagu-Chelmsford Reforms (Government of India Act, 1919) introduced Dyarchy in provinces (Transferred vs Reserved subjects). The 1935 Act abolished provincial dyarchy and proposed it at the Centre.",
+    "explanation_hi": "मोंटेग्यू-चेम्सफोर्ड सुधार (भारत शासन अधिनियम 1919) ने प्रांतों में द्वैध शासन शुरू किया, जिसे 1935 के अधिनियम ने प्रांतों में समाप्त कर केंद्र में प्रस्तावित किया।",
+    "shortcut_en": "1919 = Provincial Dyarchy; 1935 = Provincial Autonomy.",
+    "shortcut_hi": "1919 = प्रांतीय द्वैध शासन; 1935 = प्रांतीय स्वायत्तता।",
+    "formula_text": "1909 (Communal Electorate) | 1919 (Dyarchy) | 1935 (Federal/Autonomy)",
     "est_time_sec": 30,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "ssc-cgl",
-      "ssc-chsl"
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
     ]
   },
   {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Error Spotting & Grammar",
-    "topic_name": "Parallelism & Gerund After Look Forward To",
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Modern History & Freedom Struggle",
+    "topic_name": "Revolutionary Organisations",
     "difficulty": "moderate",
-    "question_en": "Spot the error: \"All candidates look forward to receive their admit cards by Monday.\"",
-    "question_hi": "वाक्य में त्रुटि बताइए: \"All candidates look forward to receive their admit cards by Monday.\"",
+    "question_en": "In 1928, Chandrashekhar Azad, Bhagat Singh, and Sukhdev reorganised HRA into HSRA at which historic ground in Delhi?",
+    "question_hi": "1928 में चंद्रशेखर आजाद, भगत सिंह और सुखदेव ने दिल्ली के किस मैदान में HRA का पुनर्गठन कर HSRA (हिंदुस्तान सोशलिस्ट रिपब्लिकन एसोसिएशन) बनाया?",
     "options_en": [
-      "All candidates",
-      "to receive",
-      "look forward",
-      "by Monday"
+      "Feroz Shah Kotla",
+      "Ramlila Maidan",
+      "Jantar Mantar",
+      "Red Fort Grounds"
     ],
     "options_hi": [
-      "All candidates",
-      "to receive",
-      "look forward",
-      "by Monday"
+      "फिरोजशाह कोटला",
+      "रामलीला मैदान",
+      "जंतर मंतर",
+      "लाल किला मैदान"
     ],
-    "correct_option": 1,
-    "explanation_en": "Phrases ending in preposition \"to\" (\"look forward to\", \"with a view to\", \"accustomed to\") take a gerund (V+ing): \"to receiving\".",
-    "explanation_hi": "\"look forward to\" के बाद क्रिया की -ing (Gerund) रूप \"receiving\" का प्रयोग होता है, न कि \"receive\" का।",
-    "shortcut_en": "look forward to + V-ing (\"to receiving\").",
-    "shortcut_hi": "look forward to + V-ing (receiving)।",
-    "formula_text": "look forward to + Gerund (V1 + ing)",
-    "est_time_sec": 40,
+    "correct_option": 0,
+    "explanation_en": "In September 1928 at the ruins of Feroz Shah Kotla in Delhi, HRA was renamed Hindustan Socialist Republican Association (HSRA).",
+    "explanation_hi": "सितंबर 1928 में दिल्ली के फिरोजशाह कोटला में चंद्रशेखर आजाद व भगत सिंह के नेतृत्व में HSRA की स्थापना हुई।",
+    "shortcut_en": "HSRA (1928) = Feroz Shah Kotla, Delhi.",
+    "shortcut_hi": "HSRA 1928 = फिरोजशाह कोटला, दिल्ली।",
+    "formula_text": "HRA (1924 Kanpur) -> HSRA (1928 Delhi)",
+    "est_time_sec": 25,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "ssc-cgl",
-      "ssc-chsl"
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
     ]
   },
   {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Error Spotting & Grammar",
-    "topic_name": "Who vs Whom Relative Pronoun",
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Modern History & Freedom Struggle",
+    "topic_name": "Swadeshi & Partition of Bengal",
     "difficulty": "moderate",
-    "question_en": "Identify the grammatical error: \"One of my friends are going to attend the seminar in Bengaluru tomorrow.\"",
-    "question_hi": "वाक्य में व्याकरणिक त्रुटि चुनिए: \"One of my friends are going to attend the seminar in Bengaluru tomorrow.\"",
+    "question_en": "The Partition of Bengal (announced in 1905 under Lord Curzon) was officially annulled in 1911 during which event?",
+    "question_hi": "लॉर्ड कर्जन द्वारा 1905 में किए गए बंगाल विभाजन को 1911 में किस अवसर पर रद्द किया गया था?",
     "options_en": [
-      "One of my friends",
-      "attend the seminar",
-      "are going to",
-      "in Bengaluru tomorrow"
+      "Surat Split Session",
+      "Lucknow Pact",
+      "Delhi Durbar (King George V)",
+      "Simla Conference"
     ],
     "options_hi": [
-      "One of my friends",
-      "attend the seminar",
-      "are going to",
-      "in Bengaluru tomorrow"
+      "सूरत अधिवेशन",
+      "लखनऊ समझौता",
+      "दिल्ली दरबार (सम्राट जॉर्ज पंचम)",
+      "शिमला सम्मेलन"
     ],
     "correct_option": 2,
-    "explanation_en": "\"One of + plural noun\" refers to a single individual (\"One\"), so it takes a singular verb: \"is going to\".",
-    "explanation_hi": "\"One of + बहुवचन संज्ञा\" का मुख्य कर्ता \"One\" (एकवचन) होता है, इसलिए क्रिया \"is going to\" होगी।",
-    "shortcut_en": "One of + Plural Noun + Singular Verb (is).",
-    "shortcut_hi": "One of + बहुवचन संज्ञा + एकवचन क्रिया (is)।",
-    "formula_text": "One of + Plural Noun + Singular Verb",
+    "explanation_en": "At the 1911 Delhi Durbar under Lord Hardinge II, King George V annulled the Partition of Bengal and shifted the capital from Calcutta to Delhi.",
+    "explanation_hi": "1911 के दिल्ली दरबार में सम्राट जॉर्ज पंचम ने बंगाल विभाजन रद्द करने और राजधानी कलकत्ता से दिल्ली स्थानांतरित करने की घोषणा की।",
+    "shortcut_en": "1911 Delhi Durbar = Partition Annulled + Capital -> Delhi.",
+    "shortcut_hi": "1911 दिल्ली दरबार = बंगाल विभाजन रद्द + दिल्ली राजधानी।",
+    "formula_text": "1905 Partition (Curzon) -> 1911 Annulment (Hardinge)",
     "est_time_sec": 30,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "ssc-cgl",
-      "ssc-chsl"
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
     ]
   },
   {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Error Spotting & Grammar",
-    "topic_name": "Type-3 Past Unreal Conditional",
-    "difficulty": "hard",
-    "question_en": "Find the grammatical error: \"Had you informed me earlier, I would help you prepare the presentation.\"",
-    "question_hi": "वाक्य में त्रुटि पहचानिए: \"Had you informed me earlier, I would help you prepare the presentation.\"",
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Modern History & Freedom Struggle",
+    "topic_name": "Quit India Movement & Slogans",
+    "difficulty": "moderate",
+    "question_en": "When Mahatma Gandhi launched the Quit India Movement in August 1942 at Gowalia Tank (Bombay), who hoisted the national flag there despite British arrests?",
+    "question_hi": "अगस्त 1942 में मुंबई के ग्वालिया टैंक मैदान में भारत छोड़ो आंदोलन के दौरान प्रमुख नेताओं की गिरफ्तारी के बीच किसने भारतीय ध्वज फहराया था?",
     "options_en": [
-      "I would help",
-      "Had you informed",
-      "me earlier",
-      "prepare the presentation"
+      "Usha Mehta",
+      "Kasturba Gandhi",
+      "Vijaya Lakshmi Pandit",
+      "Aruna Asaf Ali"
     ],
     "options_hi": [
-      "I would help",
-      "Had you informed",
-      "me earlier",
-      "prepare the presentation"
-    ],
-    "correct_option": 0,
-    "explanation_en": "Type-3 conditional (\"Had + S + V3\" = If you had informed) requires \"would have + V3\" in the main clause -> \"I would have helped\".",
-    "explanation_hi": "\"Had + कर्ता + V3\" (भूतकाल की काल्पनिक शर्त) वाले वाक्य के मुख्य भाग में \"would have + V3\" (would have helped) आता है।",
-    "shortcut_en": "Had + S + V3 -> S + would have + V3.",
-    "shortcut_hi": "Had + V3 के साथ \"would have + V3\" आता है।",
-    "formula_text": "Had + S + V3, S + would have + V3",
-    "est_time_sec": 45,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl"
-    ]
-  },
-  {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Error Spotting & Grammar",
-    "topic_name": "Collective Noun Unanimity & Pronoun",
-    "difficulty": "hard",
-    "question_en": "Identify the error: \"The committee were divided in its opinions regarding the new examination pattern.\"",
-    "question_hi": "निम्नलिखित वाक्य में त्रुटि पहचानिए: \"The committee were divided in its opinions regarding the new examination pattern.\"",
-    "options_en": [
-      "The committee were",
-      "divided",
-      "regarding the new examination pattern",
-      "in its opinions"
-    ],
-    "options_hi": [
-      "The committee were",
-      "divided",
-      "regarding the new examination pattern",
-      "in its opinions"
+      "उषा मेहता",
+      "कस्तूरबा गांधी",
+      "विजयलक्ष्मी पंडित",
+      "अरुणा आसफ अली"
     ],
     "correct_option": 3,
-    "explanation_en": "When a collective noun acts as divided individuals (\"committee were divided\"), both the verb AND the possessive pronoun must be plural -> \"in their opinions\".",
-    "explanation_hi": "जब समूहवाचक संज्ञा विभाजित हो (\"were divided\"), तो क्रिया और सर्वनाम दोनों बहुवचन होते हैं -> \"its\" के बजाय \"their\"।",
-    "shortcut_en": "Divided committee -> \"were\" + \"their opinions\".",
-    "shortcut_hi": "विभाजित समूह -> बहुवचन क्रिया और सर्वनाम \"their\"।",
-    "formula_text": "Divided Collective Noun => Plural Verb + Plural Pronoun (their)",
-    "est_time_sec": 55,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl"
-    ]
-  },
-  {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Synonyms & Antonyms",
-    "topic_name": "High-Frequency Synonym (Pragmatic)",
-    "difficulty": "easy",
-    "question_en": "Select the most appropriate synonym of the word \"PRAGMATIC\".",
-    "question_hi": "शब्द \"PRAGMATIC\" का सबसे उपयुक्त समानार्थी (Synonym) चुनिए।",
-    "options_en": [
-      "Practical",
-      "Idealistic",
-      "Reckless",
-      "Stubborn"
-    ],
-    "options_hi": [
-      "Practical",
-      "Idealistic",
-      "Reckless",
-      "Stubborn"
-    ],
-    "correct_option": 0,
-    "explanation_en": "\"Pragmatic\" means dealing with things sensibly and realistically -> \"Practical\".",
-    "explanation_hi": "\"Pragmatic\" का अर्थ है व्यावहारिक और यथार्थवादी, जिसका समानार्थी \"Practical\" है।",
-    "shortcut_en": "Pragmatic = Practical, realistic.",
-    "shortcut_hi": "Pragmatic = Practical (व्यावहारिक)।",
-    "formula_text": "Synonym: Pragmatic ≡ Practical",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl"
-    ]
-  },
-  {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Synonyms & Antonyms",
-    "topic_name": "High-Frequency Antonym (Diligent)",
-    "difficulty": "easy",
-    "question_en": "Select the most appropriate antonym of the word \"DILIGENT\".",
-    "question_hi": "शब्द \"DILIGENT\" का सबसे उपयुक्त विलोम (Antonym) चुनिए।",
-    "options_en": [
-      "Hardworking",
-      "Lazy",
-      "Alert",
-      "Sincere"
-    ],
-    "options_hi": [
-      "Hardworking",
-      "Lazy",
-      "Alert",
-      "Sincere"
-    ],
-    "correct_option": 1,
-    "explanation_en": "\"Diligent\" means showing care and persistent effort (hardworking). Its opposite is \"Lazy\".",
-    "explanation_hi": "\"Diligent\" का अर्थ है मेहनती/परिश्रमी; इसका विलोम \"Lazy\" (आलसी) होगा।",
-    "shortcut_en": "Diligent = Hardworking ↔ Antonym = Lazy.",
-    "shortcut_hi": "Diligent (मेहनती) का विलोम = Lazy (आलसी)।",
-    "formula_text": "Antonym: Diligent ↔ Lazy",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl"
-    ]
-  },
-  {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Synonyms & Antonyms",
-    "topic_name": "High-Frequency Synonym (Candid)",
-    "difficulty": "easy",
-    "question_en": "Select the most appropriate synonym of the word \"CANDID\".",
-    "question_hi": "शब्द \"CANDID\" का सबसे उपयुक्त समानार्थी (Synonym) चुनिए।",
-    "options_en": [
-      "Deceitful",
-      "Secretive",
-      "Frank",
-      "Timid"
-    ],
-    "options_hi": [
-      "Deceitful",
-      "Secretive",
-      "Frank",
-      "Timid"
-    ],
-    "correct_option": 2,
-    "explanation_en": "\"Candid\" means truthful and straightforward -> \"Frank\".",
-    "explanation_hi": "\"Candid\" का अर्थ है स्पष्टवादी और निष्कपट -> \"Frank\"।",
-    "shortcut_en": "Candid = Frank / Outspoken.",
-    "shortcut_hi": "Candid = Frank (स्पष्टवादी)।",
-    "formula_text": "Synonym: Candid ≡ Frank",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl"
-    ]
-  },
-  {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Synonyms & Antonyms",
-    "topic_name": "SSC Tier-1 Antonym (Ephemeral)",
-    "difficulty": "moderate",
-    "question_en": "Select the most appropriate antonym of the word \"EPHEMERAL\".",
-    "question_hi": "शब्द \"EPHEMERAL\" का सबसे उपयुक्त विलोम (Antonym) चुनिए।",
-    "options_en": [
-      "Brief",
-      "Fleeting",
-      "Fragile",
-      "Permanent"
-    ],
-    "options_hi": [
-      "Brief",
-      "Fleeting",
-      "Fragile",
-      "Permanent"
-    ],
-    "correct_option": 3,
-    "explanation_en": "\"Ephemeral\" means lasting for a very short time (short-lived / fleeting). Its opposite is \"Permanent\".",
-    "explanation_hi": "\"Ephemeral\" का अर्थ है क्षणभंगुर/अल्पकालिक; इसका विलोम \"Permanent\" (स्थायी) होगा।",
-    "shortcut_en": "Ephemeral = Short-lived ↔ Permanent.",
-    "shortcut_hi": "Ephemeral (क्षणिक) का विलोम Permanent (स्थायी)।",
-    "formula_text": "Antonym: Ephemeral ↔ Permanent",
-    "est_time_sec": 35,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl"
-    ]
-  },
-  {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Synonyms & Antonyms",
-    "topic_name": "SSC Tier-1 Synonym (Mitigate)",
-    "difficulty": "moderate",
-    "question_en": "Select the most appropriate synonym of the word \"MITIGATE\".",
-    "question_hi": "शब्द \"MITIGATE\" का सबसे उपयुक्त समानार्थी (Synonym) चुनिए।",
-    "options_en": [
-      "Aggravate",
-      "Alleviate",
-      "Intensify",
-      "Provoke"
-    ],
-    "options_hi": [
-      "Aggravate",
-      "Alleviate",
-      "Intensify",
-      "Provoke"
-    ],
-    "correct_option": 1,
-    "explanation_en": "\"Mitigate\" means to make less severe or painful -> \"Alleviate\" (reduce severity).",
-    "explanation_hi": "\"Mitigate\" का अर्थ है कम करना या हल्का करना (तीव्रता घटाना), जिसका समानार्थी \"Alleviate\" है।",
-    "shortcut_en": "Mitigate = Alleviate / Reduce pain.",
-    "shortcut_hi": "Mitigate ≡ Alleviate (कम करना)।",
-    "formula_text": "Synonym: Mitigate ≡ Alleviate",
-    "est_time_sec": 35,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl"
-    ]
-  },
-  {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Synonyms & Antonyms",
-    "topic_name": "SSC Tier-1 Antonym (Frugal)",
-    "difficulty": "moderate",
-    "question_en": "Select the most appropriate antonym of the word \"FRUGAL\".",
-    "question_hi": "शब्द \"FRUGAL\" का सबसे उपयुक्त विलोम (Antonym) चुनिए।",
-    "options_en": [
-      "Extravagant",
-      "Thrifty",
-      "Economical",
-      "Prudent"
-    ],
-    "options_hi": [
-      "Extravagant",
-      "Thrifty",
-      "Economical",
-      "Prudent"
-    ],
-    "correct_option": 0,
-    "explanation_en": "\"Frugal\" means economical and careful with spending. Its antonym is \"Extravagant\" (wasteful/lavish).",
-    "explanation_hi": "\"Frugal\" का अर्थ है मितव्ययी (कम खर्च करने वाला); इसका विलोम \"Extravagant\" (फिजूलखर्च) होगा।",
-    "shortcut_en": "Frugal = Thrifty ↔ Extravagant = Wasteful.",
-    "shortcut_hi": "Frugal (मितव्ययी) का विलोम Extravagant (अपव्ययी)।",
-    "formula_text": "Antonym: Frugal ↔ Extravagant",
-    "est_time_sec": 35,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl"
-    ]
-  },
-  {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Synonyms & Antonyms",
-    "topic_name": "SSC Tier-1 Synonym (Ubiquitous)",
-    "difficulty": "moderate",
-    "question_en": "Select the most appropriate synonym of the word \"UBIQUITOUS\".",
-    "question_hi": "शब्द \"UBIQUITOUS\" का सबसे उपयुक्त समानार्थी (Synonym) चुनिए।",
-    "options_en": [
-      "Rare",
-      "Scarce",
-      "Omnipresent",
-      "Hidden"
-    ],
-    "options_hi": [
-      "Rare",
-      "Scarce",
-      "Omnipresent",
-      "Hidden"
-    ],
-    "correct_option": 2,
-    "explanation_en": "\"Ubiquitous\" means present everywhere at the same time -> \"Omnipresent\".",
-    "explanation_hi": "\"Ubiquitous\" का अर्थ है सर्वव्यापी (जो हर जगह मौजूद हो) -> \"Omnipresent\"।",
-    "shortcut_en": "Ubiquitous = Found everywhere = Omnipresent.",
-    "shortcut_hi": "Ubiquitous = सर्वव्यापी = Omnipresent।",
-    "formula_text": "Synonym: Ubiquitous ≡ Omnipresent",
-    "est_time_sec": 35,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl"
-    ]
-  },
-  {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Synonyms & Antonyms",
-    "topic_name": "SSC Tier-1 Antonym (Gregarious)",
-    "difficulty": "moderate",
-    "question_en": "Select the most appropriate antonym of the word \"GREGARIOUS\".",
-    "question_hi": "शब्द \"GREGARIOUS\" का सबसे उपयुक्त विलोम (Antonym) चुनिए।",
-    "options_en": [
-      "Sociable",
-      "Friendly",
-      "Outgoing",
-      "Reclusive"
-    ],
-    "options_hi": [
-      "Sociable",
-      "Friendly",
-      "Outgoing",
-      "Reclusive"
-    ],
-    "correct_option": 3,
-    "explanation_en": "\"Gregarious\" means fond of company / sociable. Its opposite is \"Reclusive\" (preferring solitude).",
-    "explanation_hi": "\"Gregarious\" का अर्थ है मिलनसार (समूह में रहने वाला); इसका विलोम \"Reclusive\" (एकांतप्रिय) होगा।",
-    "shortcut_en": "Gregarious (sociable) ↔ Reclusive (solitary).",
-    "shortcut_hi": "Gregarious (मिलनसार) का विलोम Reclusive (एकांतप्रिय)।",
-    "formula_text": "Antonym: Gregarious ↔ Reclusive",
-    "est_time_sec": 40,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl"
-    ]
-  },
-  {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Synonyms & Antonyms",
-    "topic_name": "Advanced Synonym (Fastidious)",
-    "difficulty": "hard",
-    "question_en": "Select the most appropriate synonym of the word \"FASTIDIOUS\".",
-    "question_hi": "शब्द \"FASTIDIOUS\" का सबसे उपयुक्त समानार्थी (Synonym) चुनिए।",
-    "options_en": [
-      "Careless",
-      "Meticulous",
-      "Indifferent",
-      "Sloppy"
-    ],
-    "options_hi": [
-      "Careless",
-      "Meticulous",
-      "Indifferent",
-      "Sloppy"
-    ],
-    "correct_option": 1,
-    "explanation_en": "\"Fastidious\" means very attentive to accuracy and detail (hard to please) -> \"Meticulous\".",
-    "explanation_hi": "\"Fastidious\" का अर्थ है अत्यंत बारीकी और सटीकता पर ध्यान देने वाला -> \"Meticulous\"।",
-    "shortcut_en": "Fastidious = Ultra-careful about details = Meticulous.",
-    "shortcut_hi": "Fastidious = सूक्ष्मग्राही / अति सावधान = Meticulous।",
-    "formula_text": "Synonym: Fastidious ≡ Meticulous",
-    "est_time_sec": 45,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl"
-    ]
-  },
-  {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Synonyms & Antonyms",
-    "topic_name": "Advanced Antonym (Parsimonious)",
-    "difficulty": "hard",
-    "question_en": "Select the most appropriate antonym of the word \"PARSIMONIOUS\".",
-    "question_hi": "शब्द \"PARSIMONIOUS\" का सबसे उपयुक्त विलोम (Antonym) चुनिए।",
-    "options_en": [
-      "Munificent",
-      "Stingy",
-      "Miserly",
-      "Niggardly"
-    ],
-    "options_hi": [
-      "Munificent",
-      "Stingy",
-      "Miserly",
-      "Niggardly"
-    ],
-    "correct_option": 0,
-    "explanation_en": "\"Parsimonious\" means extremely unwilling to spend money (stingy). Its opposite is \"Munificent\" (very generous).",
-    "explanation_hi": "\"Parsimonious\" का अर्थ है अत्यधिक कंजूस; इसका सटीक विलोम \"Munificent\" (अत्यंत उदार) होगा।",
-    "shortcut_en": "Parsimonious = Stingy ↔ Munificent = Generous.",
-    "shortcut_hi": "Parsimonious (कंजूस) ↔ Munificent (उदार)।",
-    "formula_text": "Antonym: Parsimonious ↔ Munificent",
-    "est_time_sec": 50,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl"
-    ]
-  },
-  {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Idioms, Phrases & One-Word Substitution",
-    "topic_name": "Common Idiom (A Blessing in Disguise)",
-    "difficulty": "easy",
-    "question_en": "Choose the correct meaning of the idiom: \"A blessing in disguise\".",
-    "question_hi": "दिए गए मुहावरे का सही अर्थ चुनिए: \"A blessing in disguise\"।",
-    "options_en": [
-      "A sudden financial loss",
-      "A secret enemy pretending to be a friend",
-      "An unexpected award ceremony",
-      "An apparent misfortune that eventually turns out to be good"
-    ],
-    "options_hi": [
-      "A sudden financial loss",
-      "A secret enemy pretending to be a friend",
-      "An unexpected award ceremony",
-      "An apparent misfortune that eventually turns out to be good"
-    ],
-    "correct_option": 3,
-    "explanation_en": "\"A blessing in disguise\" refers to something that seems bad at first but results in something beneficial later.",
-    "explanation_hi": "\"A blessing in disguise\" का अर्थ है कोई ऐसी स्थिति जो शुरू में बुरी लगे, पर अंततः लाभदायक सिद्ध हो (दुःख के भेष में सुख)।",
-    "shortcut_en": "Bad at first -> Good outcome later.",
-    "shortcut_hi": "शुरू में बुरा लगना पर परिणाम अच्छा होना।",
-    "formula_text": "Idiom: Apparent bad -> Hidden good",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl"
-    ]
-  },
-  {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Idioms, Phrases & One-Word Substitution",
-    "topic_name": "One-Word (Ambidextrous)",
-    "difficulty": "easy",
-    "question_en": "Select the one-word substitute for: \"A person who can use both hands equally well.\"",
-    "question_hi": "वाक्यांश के लिए एक शब्द चुनिए: \"वह व्यक्ति जो दोनों हाथों से समान कुशलता से लिख या कार्य कर सके।\"",
-    "options_en": [
-      "Bilingual",
-      "Ambidextrous",
-      "Amphibian",
-      "Ambivalent"
-    ],
-    "options_hi": [
-      "Bilingual",
-      "Ambidextrous",
-      "Amphibian",
-      "Ambivalent"
-    ],
-    "correct_option": 1,
-    "explanation_en": "Ambi (both) + dextrous (skillful) = Ambidextrous.",
-    "explanation_hi": "दोनों हाथों में समान दक्षता रखने वाले को \"Ambidextrous\" (उभयहस्त) कहते हैं।",
-    "shortcut_en": "Ambi = both, dextrous = skilled.",
-    "shortcut_hi": "Ambi (दोनों) + dextrous (निपुण)।",
-    "formula_text": "Root: Ambi (both) + Dexter (right/skillful)",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl"
-    ]
-  },
-  {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Idioms, Phrases & One-Word Substitution",
-    "topic_name": "Common Idiom (Spill the Beans)",
-    "difficulty": "easy",
-    "question_en": "Select the correct meaning of the idiom: \"Spill the beans\".",
-    "question_hi": "मुहावरे का सही अर्थ चुनिए: \"Spill the beans\"।",
-    "options_en": [
-      "To waste food carelessly",
-      "To lose an easy contest",
-      "To reveal a secret accidentally or prematurely",
-      "To postpone an urgent task"
-    ],
-    "options_hi": [
-      "To waste food carelessly",
-      "To lose an easy contest",
-      "To reveal a secret accidentally or prematurely",
-      "To postpone an urgent task"
-    ],
-    "correct_option": 2,
-    "explanation_en": "\"Spill the beans\" means to disclose confidential information or give away a secret.",
-    "explanation_hi": "\"Spill the beans\" का अर्थ है किसी गोपनीय बात या रहस्य को उजागर कर देना।",
-    "shortcut_en": "Spill beans = Leak the secret.",
-    "shortcut_hi": "Spill the beans = रहस्य उजागर करना।",
-    "formula_text": "Idiom: Reveal secret info",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl"
-    ]
-  },
-  {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Idioms, Phrases & One-Word Substitution",
-    "topic_name": "One-Word (Iconoclast)",
-    "difficulty": "moderate",
-    "question_en": "Select the one-word substitute for: \"A person who attacks or criticizes traditional beliefs and institutions.\"",
-    "question_hi": "वाक्यांश के लिए एक शब्द चुनिए: \"ऐसा व्यक्ति जो पारंपरिक मान्यताओं या मूर्तियों/परंपराओं का खंडन करता हो।\"",
-    "options_en": [
-      "Iconoclast",
-      "Philanthropist",
-      "Stoic",
-      "Altruist"
-    ],
-    "options_hi": [
-      "Iconoclast",
-      "Philanthropist",
-      "Stoic",
-      "Altruist"
-    ],
-    "correct_option": 0,
-    "explanation_en": "An \"Iconoclast\" is someone who challenges or destroys cherished traditional beliefs or images.",
-    "explanation_hi": "पारंपरिक रूढ़ियों या मूर्तियों का विरोध करने वाले को \"Iconoclast\" (मूर्तिभंजक/परंपरा विरोधी) कहते हैं।",
-    "shortcut_en": "Icon + clast (breaker) = Iconoclast.",
-    "shortcut_hi": "Icon (मूर्ति/परंपरा) + clast (तोड़ने वाला)।",
-    "formula_text": "Iconoclast = Breaker of cherished traditions",
-    "est_time_sec": 35,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl"
-    ]
-  },
-  {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Idioms, Phrases & One-Word Substitution",
-    "topic_name": "Idiom (Bite the Bullet)",
-    "difficulty": "moderate",
-    "question_en": "Choose the correct meaning of the idiom: \"To bite the bullet\".",
-    "question_hi": "मुहावरे का सही अर्थ चुनिए: \"To bite the bullet\"।",
-    "options_en": [
-      "To act impulsively without thinking",
-      "To quit before finishing work",
-      "To endure a difficult or unpleasant situation bravely",
-      "To exaggerate a minor problem"
-    ],
-    "options_hi": [
-      "To act impulsively without thinking",
-      "To quit before finishing work",
-      "To endure a difficult or unpleasant situation bravely",
-      "To exaggerate a minor problem"
-    ],
-    "correct_option": 2,
-    "explanation_en": "\"Bite the bullet\" means to face an unavoidable painful or tough situation with courage.",
-    "explanation_hi": "\"Bite the bullet\" का अर्थ है किसी कठिन या अप्रिय परिस्थिति का साहसपूर्वक सामना करना।",
-    "shortcut_en": "Face painful necessity bravely.",
-    "shortcut_hi": "कठिन परिस्थिति का डटकर सामना करना।",
-    "formula_text": "Idiom: Accept hardship courageously",
-    "est_time_sec": 35,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl"
-    ]
-  },
-  {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Idioms, Phrases & One-Word Substitution",
-    "topic_name": "One-Word (Ephemeral vs Panacea)",
-    "difficulty": "moderate",
-    "question_en": "Select the one-word substitute for: \"A universal remedy for all diseases or difficulties.\"",
-    "question_hi": "वाक्यांश के लिए एक शब्द चुनिए: \"सभी रोगों या समस्याओं की एकमात्र अचूक औषधि (रामबाण)।\"",
-    "options_en": [
-      "Antidote",
-      "Antibiotic",
-      "Panacea",
-      "Placebo"
-    ],
-    "options_hi": [
-      "Antidote",
-      "Antibiotic",
-      "Panacea",
-      "Placebo"
-    ],
-    "correct_option": 2,
-    "explanation_en": "\"Panacea\" (pan = all) means a cure-all or solution for all difficulties.",
-    "explanation_hi": "सभी रोगों या कष्टों की दवा (रामबाण उपाय) को \"Panacea\" कहते हैं।",
-    "shortcut_en": "Pan (all) + acea (cure) = Panacea.",
-    "shortcut_hi": "Pan (सभी) + cure -> Panacea (रामबाण)।",
-    "formula_text": "Root: Pan- (all) => Panacea",
+    "explanation_en": "Aruna Asaf Ali bravely hoisted the Congress flag at Gowalia Tank Maidan on August 9, 1942; Usha Mehta ran the secret Congress Radio.",
+    "explanation_hi": "अरुणा आसफ अली ने 9 अगस्त 1942 को ग्वालिया टैंक मैदान में ध्वजारोहण किया (इन्हें \"ग्रैंड ओल्ड लेडी ऑफ इंडिपेंडेंस\" कहा जाता है)।",
+    "shortcut_en": "Gowalia Tank Flag = Aruna Asaf Ali; Underground Radio = Usha Mehta.",
+    "shortcut_hi": "ध्वजारोहण = अरुणा आसफ अली।",
+    "formula_text": "Quit India Heroes (1942)",
     "est_time_sec": 30,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "ssc-cgl",
-      "ssc-chsl"
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
     ]
   },
   {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Idioms, Phrases & One-Word Substitution",
-    "topic_name": "Idiom (Burn the Midnight Oil)",
-    "difficulty": "moderate",
-    "question_en": "What does the idiom \"Burn the midnight oil\" mean?",
-    "question_hi": "मुहावरे \"Burn the midnight oil\" का क्या अर्थ है?",
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Modern History & Freedom Struggle",
+    "topic_name": "Poona Pact & Round Table Conferences",
+    "difficulty": "hard",
+    "question_en": "The Poona Pact (September 1932), which substituted separate electorates for Depressed Classes with reserved seats in joint electorates, was signed between Mahatma Gandhi and whom?",
+    "question_hi": "सितंबर 1932 में हुआ \"पूना समझौता\" (Poona Pact), जिसमें पृथक निर्वाचक मंडल के बजाय संयुक्त निर्वाचक मंडल में आरक्षित सीटें दी गईं, किन दो नेताओं के बीच हुआ था?",
     "options_en": [
-      "To work or study late into the night",
-      "To waste precious resources",
-      "To create an unnecessary dispute",
-      "To wake up very early at dawn"
+      "Muhammad Ali Jinnah",
+      "Dr. B.R. Ambedkar (at Yerwada Jail)",
+      "Tej Bahadur Sapru",
+      "Madan Mohan Malaviya (as opposing signatory against Gandhi)"
     ],
     "options_hi": [
-      "To work or study late into the night",
-      "To waste precious resources",
-      "To create an unnecessary dispute",
-      "To wake up very early at dawn"
+      "मोहम्मद अली जिन्ना",
+      "डॉ. भीमराव अंबेडकर (यरवदा जेल में)",
+      "तेज बहादुर सप्रू",
+      "सी. राजगोपालाचारी"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Following Ramsay MacDonald’s Communal Award (1932), Mahatma Gandhi fasted in Yerwada Jail and reached the Poona Pact with Dr. B.R. Ambedkar (signed by Malaviya on Gandhi’s behalf).",
+    "explanation_hi": "सांप्रदायिक पंचाट (1932) के बाद गांधीजी व डॉ. अंबेडकर के बीच यरवदा जेल (पुणे) में पूना पैक्ट हुआ, जिससे दलित वर्ग को संयुक्त निर्वाचन में आरक्षित सीटें मिलीं।",
+    "shortcut_en": "Poona Pact (1932) = Gandhi & Ambedkar.",
+    "shortcut_hi": "पूना पैक्ट (1932) = गांधी व अंबेडकर।",
+    "formula_text": "Communal Award -> Poona Pact (1932)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Modern History & Freedom Struggle",
+    "topic_name": "INA & Subhas Chandra Bose",
+    "difficulty": "hard",
+    "question_en": "In October 1943, Netaji Subhas Chandra Bose proclaimed the Provisional Government of Free India (Azad Hind Hukumat) in which city?",
+    "question_hi": "अक्टूबर 1943 में नेताजी सुभाष चंद्र बोस ने स्वतंत्र भारत की अस्थायी सरकार (आजाद हिंद सरकार) की स्थापना किस शहर में की थी?",
+    "options_en": [
+      "Singapore",
+      "Tokyo",
+      "Berlin",
+      "Rangoon"
+    ],
+    "options_hi": [
+      "सिंगापुर",
+      "टोक्यो",
+      "बर्लिन",
+      "रंगून"
     ],
     "correct_option": 0,
-    "explanation_en": "\"Burn the midnight oil\" historically came from using oil lamps late at night while studying or working hard.",
-    "explanation_hi": "\"Burn the midnight oil\" का अर्थ है देर रात तक जागकर मेहनत या अध्ययन करना।",
-    "shortcut_en": "Midnight oil = Studying/working late into the night.",
-    "shortcut_hi": "देर रात तक पढ़ाई या कार्य करना।",
-    "formula_text": "Idiom: Late-night diligent study/work",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl"
-    ]
-  },
-  {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Idioms, Phrases & One-Word Substitution",
-    "topic_name": "One-Word (Infallible)",
-    "difficulty": "moderate",
-    "question_en": "Select the one-word substitute for: \"Incapable of making mistakes or being wrong.\"",
-    "question_hi": "वाक्यांश के लिए एक शब्द चुनिए: \"जो कभी गलती न कर सके (अचूक)।\"",
-    "options_en": [
-      "Invincible",
-      "Infallible",
-      "Inevitable",
-      "Incorrigible"
-    ],
-    "options_hi": [
-      "Invincible",
-      "Infallible",
-      "Inevitable",
-      "Incorrigible"
-    ],
-    "correct_option": 1,
-    "explanation_en": "\"Infallible\" = incapable of error. (Invincible = unconquerable; Inevitable = unavoidable; Incorrigible = impossible to reform).",
-    "explanation_hi": "जिससे कभी त्रुटि न हो उसे \"Infallible\" (अचूक) कहते हैं।",
-    "shortcut_en": "In (not) + fallible (able to fail/err) = Infallible.",
-    "shortcut_hi": "गलती न करने वाला = Infallible।",
-    "formula_text": "Infallible = Error-proof",
-    "est_time_sec": 35,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl"
-    ]
-  },
-  {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Idioms, Phrases & One-Word Substitution",
-    "topic_name": "Idiom (A White Elephant)",
-    "difficulty": "hard",
-    "question_en": "Select the correct meaning of the idiom: \"A white elephant\".",
-    "question_hi": "मुहावरे \"A white elephant\" का सटीक अर्थ चुनिए।",
-    "options_en": [
-      "An extremely rare fortune",
-      "A peaceful diplomatic agreement",
-      "An honest and loyal advisor",
-      "A costly possession that is useless or burdensome to maintain"
-    ],
-    "options_hi": [
-      "An extremely rare fortune",
-      "A peaceful diplomatic agreement",
-      "An honest and loyal advisor",
-      "A costly possession that is useless or burdensome to maintain"
-    ],
-    "correct_option": 3,
-    "explanation_en": "\"A white elephant\" refers to an expensive asset whose upkeep costs exceed its usefulness.",
-    "explanation_hi": "\"सफेद हाथी\" (White elephant) का अर्थ है ऐसी अत्यंत खर्चीली वस्तु जो रखरखाव में बोझ हो और अधिक उपयोगी न हो।",
-    "shortcut_en": "High cost, low utility burden.",
-    "shortcut_hi": "महंगी परंतु कम उपयोगी व बोझिल वस्तु।",
-    "formula_text": "Idiom: Costly & impractical possession",
-    "est_time_sec": 35,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl"
-    ]
-  },
-  {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Idioms, Phrases & One-Word Substitution",
-    "topic_name": "One-Word (Philanthropist vs Misogynist vs Somnambulist)",
-    "difficulty": "hard",
-    "question_en": "Select the one-word substitute for: \"A person who walks in his or her sleep.\"",
-    "question_hi": "वाक्यांश के लिए एक शब्द चुनिए: \"नींद में चलने वाला व्यक्ति।\"",
-    "options_en": [
-      "Somniloquist",
-      "Insomniac",
-      "Somnambulist",
-      "Egoist"
-    ],
-    "options_hi": [
-      "Somniloquist",
-      "Insomniac",
-      "Somnambulist",
-      "Egoist"
-    ],
-    "correct_option": 2,
-    "explanation_en": "Somn (sleep) + ambul (walk) = Somnambulist (sleepwalker). Note: Somniloquist talks in sleep; Insomniac cannot sleep.",
-    "explanation_hi": "Somn (नींद) + ambul (चलना) = Somnambulist (नींद में चलने वाला)। (Somniloquist = नींद में बोलने वाला।)",
-    "shortcut_en": "Somn (sleep) + ambul (walk) = Somnambulist.",
-    "shortcut_hi": "Somn (नींद) + ambul (चलना) = Somnambulist।",
-    "formula_text": "Somn (sleep) + Ambul (walk)",
-    "est_time_sec": 40,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl"
-    ]
-  },
-  {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Active-Passive & Direct-Indirect Speech",
-    "topic_name": "Simple Past Passive",
-    "difficulty": "easy",
-    "question_en": "Convert to Passive Voice: \"The chef cooked a delicious meal.\"",
-    "question_hi": "दिए गए वाक्य को कर्मवाच्य (Passive Voice) में बदलिए: \"The chef cooked a delicious meal.\"",
-    "options_en": [
-      "A delicious meal is cooked by the chef.",
-      "A delicious meal was cooked by the chef.",
-      "A delicious meal had been cooked by the chef.",
-      "The chef was cooked a delicious meal."
-    ],
-    "options_hi": [
-      "A delicious meal is cooked by the chef.",
-      "A delicious meal was cooked by the chef.",
-      "A delicious meal had been cooked by the chef.",
-      "The chef was cooked a delicious meal."
-    ],
-    "correct_option": 1,
-    "explanation_en": "Simple past active (V2: cooked) converts to \"was/were + V3\": \"A delicious meal was cooked by the chef.\"",
-    "explanation_hi": "Simple Past (V2) का Passive \"was/were + V3\" से बनता है -> \"was cooked\"।",
-    "shortcut_en": "V2 (cooked) -> was + cooked.",
-    "shortcut_hi": "V2 (cooked) -> was + V3।",
-    "formula_text": "Active: S + V2 + O => Passive: O + was/were + V3 + by S",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl"
-    ]
-  },
-  {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Active-Passive & Direct-Indirect Speech",
-    "topic_name": "Direct to Indirect Statement (Simple Present)",
-    "difficulty": "easy",
-    "question_en": "Convert into Indirect Speech: He said to me, \"I like classical music.\"",
-    "question_hi": "अप्रत्यक्ष कथन (Indirect Speech) में बदलिए: He said to me, \"I like classical music.\"",
-    "options_en": [
-      "He told me that he likes classical music.",
-      "He asked me that he liked classical music.",
-      "He said to me that I liked classical music.",
-      "He told me that he liked classical music."
-    ],
-    "options_hi": [
-      "He told me that he likes classical music.",
-      "He asked me that he liked classical music.",
-      "He said to me that I liked classical music.",
-      "He told me that he liked classical music."
-    ],
-    "correct_option": 3,
-    "explanation_en": "\"Said to me\" becomes \"told me\"; pronoun \"I\" shifts to \"he\"; Simple Present \"like\" shifts back to Simple Past \"liked\".",
-    "explanation_hi": "\"Said to\" बदलकर \"told\" हो जाता है, \"I\" का \"he\" बनता है और Simple Present (\"like\") का Simple Past (\"liked\") हो जाता है।",
-    "shortcut_en": "said to -> told; V1 -> V2 (\"liked\").",
-    "shortcut_hi": "said to -> told और Present का Past (liked)।",
-    "formula_text": "Reporting Past + V1 => V2",
+    "explanation_en": "On October 21, 1943, Subhas Chandra Bose proclaimed the Azad Hind Government in Singapore (later shifting its headquarters to Rangoon in Jan 1944).",
+    "explanation_hi": "21 अक्टूबर 1943 को सुभाष चंद्र बोस ने सिंगापुर में स्वतंत्र भारत की अस्थायी सरकार (आजाद हिंद सरकार) का गठन किया था।",
+    "shortcut_en": "Azad Hind Govt (Oct 21, 1943) = Singapore.",
+    "shortcut_hi": "आजाद हिंद सरकार (1943) = सिंगापुर।",
+    "formula_text": "INA Milestones",
     "est_time_sec": 30,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "ssc-cgl",
-      "ssc-chsl"
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
     ]
   },
   {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Active-Passive & Direct-Indirect Speech",
-    "topic_name": "Modal Auxiliary Passive",
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Indian Polity & Constitution",
+    "topic_name": "Fundamental Rights Articles",
     "difficulty": "easy",
-    "question_en": "Convert to Passive Voice: \"Candidates must follow the exam instructions.\"",
-    "question_hi": "कर्मवाच्य (Passive Voice) में बदलिए: \"Candidates must follow the exam instructions.\"",
+    "question_en": "Which Article of the Indian Constitution abolishes \"Untouchability\" and forbids its practice in any form?",
+    "question_hi": "भारतीय संविधान का कौन-सा अनुच्छेद \"अस्पृश्यता\" (छुआछूत) का अंत करता है और इसके आचरण को निषिद्ध करता है?",
     "options_en": [
-      "The exam instructions must be followed by candidates.",
-      "The exam instructions should followed by candidates.",
-      "The exam instructions must followed by candidates.",
-      "The exam instructions were followed by candidates."
+      "Article 14",
+      "Article 15",
+      "Article 18",
+      "Article 17"
     ],
     "options_hi": [
-      "The exam instructions must be followed by candidates.",
-      "The exam instructions should followed by candidates.",
-      "The exam instructions must followed by candidates.",
-      "The exam instructions were followed by candidates."
+      "अनुच्छेद 14",
+      "अनुच्छेद 15",
+      "अनुच्छेद 18",
+      "अनुच्छेद 17"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Article 17 under Right to Equality abolishes untouchability; Article 18 abolishes titles.",
+    "explanation_hi": "अनुच्छेद 17 अस्पृश्यता का उन्मूलन करता है और अनुच्छेद 18 उपाधियों का अंत करता है।",
+    "shortcut_en": "Art 14=Equality, 15=No Discrimination, 16=Jobs, 17=Untouchability, 18=Titles.",
+    "shortcut_hi": "अनुच्छेद 17 = अस्पृश्यता उन्मूलन।",
+    "formula_text": "Articles 14–18: Right to Equality",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Indian Polity & Constitution",
+    "topic_name": "Constituent Assembly & Dates",
+    "difficulty": "easy",
+    "question_en": "Who served as the Chairman of the Drafting Committee of the Indian Constitution?",
+    "question_hi": "भारतीय संविधान की प्रारूप समिति (Drafting Committee) के अध्यक्ष कौन थे?",
+    "options_en": [
+      "Dr. Rajendra Prasad",
+      "Dr. B.R. Ambedkar",
+      "B.N. Rau",
+      "Alladi Krishnaswami Ayyar"
+    ],
+    "options_hi": [
+      "डॉ. राजेंद्र प्रसाद",
+      "डॉ. भीमराव अंबेडकर",
+      "बी.एन. राव",
+      "अल्लादि कृष्णस्वामी अय्यर"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Dr. B.R. Ambedkar chaired the 7-member Drafting Committee formed on August 29, 1947. Dr. Rajendra Prasad was the President of the Constituent Assembly and B.N. Rau was its Constitutional Advisor.",
+    "explanation_hi": "डॉ. भीमराव अंबेडकर प्रारूप समिति के अध्यक्ष थे; डॉ. राजेंद्र प्रसाद संविधान सभा के अध्यक्ष और बी.एन. राव संवैधानिक सलाहकार थे।",
+    "shortcut_en": "Drafting = Ambedkar; Assembly President = Rajendra Prasad; Advisor = B.N. Rau.",
+    "shortcut_hi": "प्रारूप समिति = डॉ. अंबेडकर।",
+    "formula_text": "Constituent Assembly Roles",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Indian Polity & Constitution",
+    "topic_name": "Constitutional Borrowings",
+    "difficulty": "easy",
+    "question_en": "The Directive Principles of State Policy (DPSP, Part IV) in the Indian Constitution were borrowed primarily from the Constitution of which country?",
+    "question_hi": "भारतीय संविधान में \"राज्य के नीति निदेशक तत्व\" (भाग IV) मुख्यतः किस देश के संविधान से लिए गए हैं?",
+    "options_en": [
+      "United States",
+      "Canada",
+      "Ireland",
+      "Australia"
+    ],
+    "options_hi": [
+      "संयुक्त राज्य अमेरिका",
+      "कनाडा",
+      "आयरलैंड",
+      "ऑस्ट्रेलिया"
+    ],
+    "correct_option": 2,
+    "explanation_en": "DPSPs (Part IV, Articles 36–51) were borrowed from Ireland; Fundamental Rights came from the USA; Concurrent List came from Australia.",
+    "explanation_hi": "राज्य के नीति निदेशक तत्व आयरलैंड से, मौलिक अधिकार अमेरिका से तथा समवर्ती सूची ऑस्ट्रेलिया से ली गई है।",
+    "shortcut_en": "DPSP = Ireland; FR = USA; Duties = USSR.",
+    "shortcut_hi": "नीति निदेशक तत्व = आयरलैंड।",
+    "formula_text": "Sources of Indian Constitution",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Indian Polity & Constitution",
+    "topic_name": "Writs & Constitutional Remedies",
+    "difficulty": "easy",
+    "question_en": "Which Fundamental Right was called the \"Heart and Soul of the Constitution\" by Dr. B.R. Ambedkar?",
+    "question_hi": "डॉ. बी.आर. अंबेडकर ने किस मौलिक अधिकार को \"संविधान का हृदय और आत्मा\" कहा था?",
+    "options_en": [
+      "Right to Constitutional Remedies (Article 32)",
+      "Right to Equality (Article 14)",
+      "Right to Freedom of Religion (Article 25)",
+      "Right to Life (Article 21)"
+    ],
+    "options_hi": [
+      "संवैधानिक उपचारों का अधिकार (अनुच्छेद 32)",
+      "समानता का अधिकार (अनुच्छेद 14)",
+      "धार्मिक स्वतंत्रता (अनुच्छेद 25)",
+      "जीवन का अधिकार (अनुच्छेद 21)"
     ],
     "correct_option": 0,
-    "explanation_en": "Modal active (must + V1) converts to \"must + be + V3\": \"must be followed\".",
-    "explanation_hi": "Modal (must + V1) का Passive \"must + be + V3\" से बनता है -> \"must be followed\"।",
-    "shortcut_en": "Modal + V1 -> Modal + be + V3.",
-    "shortcut_hi": "Modal + V1 -> Modal + be + V3।",
-    "formula_text": "Active: S + Modal + V1 + O => Passive: O + Modal + be + V3",
+    "explanation_en": "Article 32 empowers citizens to directly move the Supreme Court via five writs (Habeas Corpus, Mandamus, Prohibition, Certiorari, Quo Warranto) to enforce Fundamental Rights.",
+    "explanation_hi": "अनुच्छेद 32 नागरिकों को मौलिक अधिकारों के उल्लंघन पर सीधे सर्वोच्च न्यायालय में रिट याचिका दायर करने का अधिकार देता है।",
+    "shortcut_en": "Article 32 = Constitutional Remedies (Heart & Soul).",
+    "shortcut_hi": "अनुच्छेद 32 = संवैधानिक उपचारों का अधिकार।",
+    "formula_text": "Article 32 (SC) & Article 226 (HC)",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Indian Polity & Constitution",
+    "topic_name": "President Qualifications & Election",
+    "difficulty": "easy",
+    "question_en": "What is the minimum age required to be eligible for election as President of India?",
+    "question_hi": "भारत के राष्ट्रपति के रूप में निर्वाचित होने के लिए न्यूनतम आयु कितनी निर्धारित है?",
+    "options_en": [
+      "25 years",
+      "30 years",
+      "35 years",
+      "40 years"
+    ],
+    "options_hi": [
+      "25 वर्ष",
+      "30 वर्ष",
+      "35 वर्ष",
+      "40 वर्ष"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Under Article 58, minimum age for President (and Vice-President/Governor) is 35 years; Rajya Sabha is 30; Lok Sabha/MLA is 25; Panchayat is 21.",
+    "explanation_hi": "अनुच्छेद 58 के अनुसार राष्ट्रपति हेतु न्यूनतम आयु 35 वर्ष, राज्यसभा हेतु 30 वर्ष, लोकसभा हेतु 25 वर्ष तथा पंचायत हेतु 21 वर्ष है।",
+    "shortcut_en": "Panchayat=21, LS=25, RS=30, President/Governor=35.",
+    "shortcut_hi": "राष्ट्रपति / राज्यपाल = 35 वर्ष।",
+    "formula_text": "Constitutional Age Thresholds",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Indian Polity & Constitution",
+    "topic_name": "Constitutional Amendments",
+    "difficulty": "moderate",
+    "question_en": "Which Constitutional Amendment removed the \"Right to Property\" from Fundamental Rights and made it a legal right under Article 300A?",
+    "question_hi": "किस संविधान संशोधन द्वारा \"संपत्ति के अधिकार\" को मौलिक अधिकारों की सूची से हटाकर अनुच्छेद 300A के तहत कानूनी अधिकार बनाया गया?",
+    "options_en": [
+      "42nd Amendment Act, 1976",
+      "52nd Amendment Act, 1985",
+      "44th Amendment Act, 1978",
+      "86th Amendment Act, 2002"
+    ],
+    "options_hi": [
+      "42वाँ संशोधन",
+      "52वाँ संशोधन",
+      "44वाँ संविधान संशोधन अधिनियम, 1978",
+      "86वाँ संशोधन"
+    ],
+    "correct_option": 2,
+    "explanation_en": "The 44th Constitutional Amendment Act (1978) omitted Article 31 as a Fundamental Right and inserted Article 300A in Part XII, making Property a constitutional legal right.",
+    "explanation_hi": "44वें संविधान संशोधन अधिनियम (1978) द्वारा संपत्ति के अधिकार को अनुच्छेद 31 से हटाकर अनुच्छेद 300A में विधिक अधिकार बना दिया गया।",
+    "shortcut_en": "44th Amendment (1978) = Property -> Art 300A Legal Right.",
+    "shortcut_hi": "44वाँ संशोधन (1978) = संपत्ति का अधिकार (300A)।",
+    "formula_text": "Article 31 -> Article 300A",
     "est_time_sec": 25,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "ssc-cgl",
-      "ssc-chsl"
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
     ]
   },
   {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Active-Passive & Direct-Indirect Speech",
-    "topic_name": "Present Continuous Passive",
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Indian Polity & Constitution",
+    "topic_name": "Schedules of the Constitution",
     "difficulty": "moderate",
-    "question_en": "Select the correct Passive form: \"The engineers are repairing the main bridge.\"",
-    "question_hi": "सही Passive Voice चुनिए: \"The engineers are repairing the main bridge.\"",
+    "question_en": "The Anti-Defection Law (disqualification on grounds of defection) is contained in which Schedule of the Constitution?",
+    "question_hi": "दल-बदल विरोधी कानून (Anti-Defection Law) भारतीय संविधान की किस अनुसूची में वर्णित है?",
     "options_en": [
-      "The main bridge has been repaired by the engineers.",
-      "The main bridge is being repaired by the engineers.",
-      "The main bridge was being repaired by the engineers.",
-      "The main bridge is repaired by the engineers."
+      "10th Schedule",
+      "8th Schedule",
+      "9th Schedule",
+      "11th Schedule"
     ],
     "options_hi": [
-      "The main bridge has been repaired by the engineers.",
-      "The main bridge is being repaired by the engineers.",
-      "The main bridge was being repaired by the engineers.",
-      "The main bridge is repaired by the engineers."
-    ],
-    "correct_option": 1,
-    "explanation_en": "Present Continuous (\"are repairing\") becomes singular \"is being repaired\" because \"the main bridge\" is singular.",
-    "explanation_hi": "Present Continuous का Passive \"is/are + being + V3\" होता है; एकवचन पुल के लिए \"is being repaired\" सही है।",
-    "shortcut_en": "is/are + V-ing -> is/are + being + V3.",
-    "shortcut_hi": "Continuous में \"being + V3\" अनिवार्य है।",
-    "formula_text": "S + is/are + V-ing + O => O + is/are + being + V3",
-    "est_time_sec": 35,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl"
-    ]
-  },
-  {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Active-Passive & Direct-Indirect Speech",
-    "topic_name": "Interrogative Indirect Speech",
-    "difficulty": "moderate",
-    "question_en": "Convert into Indirect Speech: She asked Rohit, \"Have you submitted the application form?\"",
-    "question_hi": "Indirect Speech में परिवर्तित कीजिए: She asked Rohit, \"Have you submitted the application form?\"",
-    "options_en": [
-      "She asked Rohit if he has submitted the application form.",
-      "She asked Rohit whether did he submit the application form.",
-      "She told Rohit that had he submitted the application form.",
-      "She asked Rohit if he had submitted the application form."
-    ],
-    "options_hi": [
-      "She asked Rohit if he has submitted the application form.",
-      "She asked Rohit whether did he submit the application form.",
-      "She told Rohit that had he submitted the application form.",
-      "She asked Rohit if he had submitted the application form."
-    ],
-    "correct_option": 3,
-    "explanation_en": "Yes/No question uses \"if/whether\" + assertive word order (Subject + Verb). Present Perfect (\"Have submitted\") shifts to Past Perfect (\"had submitted\").",
-    "explanation_hi": "Yes/No प्रश्न में \"if/whether\" के बाद सीधा कर्ता+क्रिया क्रम आता है और Present Perfect का Past Perfect (\"had submitted\") हो जाता है।",
-    "shortcut_en": "if + he + had submitted (assertive order, no question mark).",
-    "shortcut_hi": "if + कर्ता + had + V3।",
-    "formula_text": "asked + O + if + S + had + V3",
-    "est_time_sec": 45,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl"
-    ]
-  },
-  {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Active-Passive & Direct-Indirect Speech",
-    "topic_name": "Imperative Passive (Let / Ordered)",
-    "difficulty": "moderate",
-    "question_en": "Convert to Passive Voice: \"Open all windows immediately.\"",
-    "question_hi": "Passive Voice में बदलिए: \"Open all windows immediately.\"",
-    "options_en": [
-      "Let all windows be opened immediately.",
-      "All windows are opened immediately.",
-      "Let all windows opened immediately.",
-      "Let all windows to be opened immediately."
-    ],
-    "options_hi": [
-      "Let all windows be opened immediately.",
-      "All windows are opened immediately.",
-      "Let all windows opened immediately.",
-      "Let all windows to be opened immediately."
+      "10वीं अनुसूची",
+      "8वीं अनुसूची",
+      "9वीं अनुसूची",
+      "11वीं अनुसूची"
     ],
     "correct_option": 0,
-    "explanation_en": "Imperative command with object takes the structure \"Let + Object + be + V3\".",
-    "explanation_hi": "आज्ञावाचक वाक्य (Imperative) का Passive \"Let + कर्म + be + V3\" से बनता है।",
-    "shortcut_en": "Let + O + be + V3 (\"Let all windows be opened\").",
-    "shortcut_hi": "Let + Object + be + V3।",
-    "formula_text": "V1 + Object => Let + Object + be + V3",
-    "est_time_sec": 35,
+    "explanation_en": "Added by the 52nd Amendment Act, 1985, the 10th Schedule deals with disqualification of MPs/MLAs on grounds of defection.",
+    "explanation_hi": "52वें संविधान संशोधन (1985) द्वारा जोड़ी गई 10वीं अनुसूची में दल-बदल से संबंधित प्रावधान हैं।",
+    "shortcut_en": "10th Schedule = \"Das\" -> Dal-Badal (52nd Amendment 1985).",
+    "shortcut_hi": "10वीं अनुसूची = दल-बदल कानून।",
+    "formula_text": "Schedules 8 (Lang), 9 (Land), 10 (Defection), 11 (Panchayat), 12 (Municipality)",
+    "est_time_sec": 25,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "ssc-cgl",
-      "ssc-chsl"
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
     ]
   },
   {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Active-Passive & Direct-Indirect Speech",
-    "topic_name": "Universal Truth in Reported Speech",
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Indian Polity & Constitution",
+    "topic_name": "Money Bill Procedure",
     "difficulty": "moderate",
-    "question_en": "Convert into Indirect Speech: The teacher said, \"The Earth revolves around the Sun.\"",
-    "question_hi": "Indirect Speech में बदलिए: The teacher said, \"The Earth revolves around the Sun.\"",
+    "question_en": "For how many maximum days can the Rajya Sabha delay a Money Bill (Article 110) passed by the Lok Sabha?",
+    "question_hi": "लोकसभा द्वारा पारित धन विधेयक (अनुच्छेद 110) को राज्यसभा अधिकतम कितने दिनों तक रोक सकती है?",
     "options_en": [
-      "The teacher said that the Earth revolved around the Sun.",
-      "The teacher said that the Earth revolves around the Sun.",
-      "The teacher told that the Earth was revolving around the Sun.",
-      "The teacher asked if the Earth revolves around the Sun."
+      "30 days",
+      "14 days",
+      "60 days",
+      "6 months"
     ],
     "options_hi": [
-      "The teacher said that the Earth revolved around the Sun.",
-      "The teacher said that the Earth revolves around the Sun.",
-      "The teacher told that the Earth was revolving around the Sun.",
-      "The teacher asked if the Earth revolves around the Sun."
+      "30 दिन",
+      "14 दिन",
+      "60 दिन",
+      "6 माह"
     ],
     "correct_option": 1,
-    "explanation_en": "Universal truths and scientific facts NEVER change tense in indirect speech — \"revolves\" remains in Simple Present.",
-    "explanation_hi": "सार्वभौमिक सत्य और वैज्ञानिक तथ्यों का काल (Tense) Indirect Speech में नहीं बदलता, अतः \"revolves\" यथावत रहेगा।",
-    "shortcut_en": "Universal truth -> Tense stays Present (\"revolves\").",
-    "shortcut_hi": "सार्वभौमिक सत्य का Tense नहीं बदलता।",
-    "formula_text": "Universal Fact => Keep Present Simple",
+    "explanation_en": "Under Article 109, the Rajya Sabha must return a Money Bill within 14 days (with or without recommendations); otherwise it is deemed passed.",
+    "explanation_hi": "अनुच्छेद 109 के अंतर्गत राज्यसभा धन विधेयक को अधिकतम 14 दिनों तक ही रोक सकती है; इसके बाद वह स्वतः पारित मान लिया जाता है।",
+    "shortcut_en": "Money Bill (Art 110) -> Rajya Sabha max delay = 14 days (no joint sitting).",
+    "shortcut_hi": "धन विधेयक पर राज्यसभा की सीमा = 14 दिन।",
+    "formula_text": "Article 109 & 110 (Money Bill)",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Indian Polity & Constitution",
+    "topic_name": "Joint Sitting of Parliament",
+    "difficulty": "moderate",
+    "question_en": "Who presides over a Joint Sitting of both Houses of Parliament summoned by the President under Article 108?",
+    "question_hi": "अनुच्छेद 108 के तहत राष्ट्रपति द्वारा बुलाए गए संसद के दोनों सदनों की संयुक्त बैठक की अध्यक्षता कौन करता है?",
+    "options_en": [
+      "President of India",
+      "Chairman of Rajya Sabha (Vice-President)",
+      "Prime Minister",
+      "Speaker of the Lok Sabha"
+    ],
+    "options_hi": [
+      "भारत के राष्ट्रपति",
+      "राज्यसभा के सभापति",
+      "प्रधानमंत्री",
+      "लोकसभा अध्यक्ष (स्पीकर)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "The President summons a Joint Sitting (Art 108), while the Speaker of the Lok Sabha presides over it (Art 118(4)).",
+    "explanation_hi": "संयुक्त बैठक राष्ट्रपति बुलाते हैं (अनुच्छेद 108), लेकिन इसकी अध्यक्षता लोकसभा अध्यक्ष करते हैं।",
+    "shortcut_en": "Summons: President | Presides: Lok Sabha Speaker.",
+    "shortcut_hi": "बुलाता है: राष्ट्रपति | अध्यक्षता: लोकसभा स्पीकर।",
+    "formula_text": "Article 108 (Summon) & 118 (Preside)",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Indian Polity & Constitution",
+    "topic_name": "Fundamental Duties",
+    "difficulty": "moderate",
+    "question_en": "Which Constitutional Amendment added the 11th Fundamental Duty (providing education opportunities to children aged 6–14 years) under Article 51A?",
+    "question_hi": "किस संविधान संशोधन द्वारा अनुच्छेद 51A में 11वाँ मौलिक कर्तव्य (6–14 वर्ष के बच्चों को शिक्षा के अवसर) जोड़ा गया?",
+    "options_en": [
+      "42nd Amendment Act, 1976",
+      "44th Amendment Act, 1978",
+      "86th Amendment Act, 2002",
+      "91st Amendment Act, 2003"
+    ],
+    "options_hi": [
+      "42वाँ संशोधन",
+      "44वाँ संशोधन",
+      "86वाँ संविधान संशोधन अधिनियम, 2002",
+      "91वाँ संशोधन"
+    ],
+    "correct_option": 2,
+    "explanation_en": "The 42nd Amendment (1976, Swaran Singh Committee) added 10 Fundamental Duties; the 86th Amendment (2002) added Article 21A and the 11th Duty (51A(k)).",
+    "explanation_hi": "42वें संशोधन (1976) से 10 मौलिक कर्तव्य जुड़े थे, जबकि 86वें संशोधन (2002) ने अनुच्छेद 21A तथा 11वाँ कर्तव्य जोड़ा।",
+    "shortcut_en": "86th Amendment 2002 = Art 21A + 45 update + 11th Duty (51A(k)).",
+    "shortcut_hi": "86वाँ संशोधन (2002) = 11वाँ मौलिक कर्तव्य।",
+    "formula_text": "42nd (10 Duties) -> 86th (+1 = 11 Duties)",
     "est_time_sec": 30,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "ssc-cgl",
-      "ssc-chsl"
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
     ]
   },
   {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Active-Passive & Direct-Indirect Speech",
-    "topic_name": "Passive Question Starting With Who",
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Indian Polity & Constitution",
+    "topic_name": "Finance Commission & Constitutional Bodies",
     "difficulty": "moderate",
-    "question_en": "Convert to Passive Voice: \"Who designed this website?\"",
-    "question_hi": "Passive Voice में बदलिए: \"Who designed this website?\"",
+    "question_en": "Under which Article of the Indian Constitution is the Finance Commission constituted every five years by the President?",
+    "question_hi": "भारतीय संविधान के किस अनुच्छेद के अंतर्गत राष्ट्रपति द्वारा प्रत्येक पाँच वर्ष में वित्त आयोग का गठन किया जाता है?",
     "options_en": [
-      "Who was this website designed?",
-      "By whom is this website designed?",
-      "By whom was this website designed?",
-      "Whom was designed this website?"
+      "Article 263",
+      "Article 280",
+      "Article 315",
+      "Article 324"
     ],
     "options_hi": [
-      "Who was this website designed?",
-      "By whom is this website designed?",
-      "By whom was this website designed?",
-      "Whom was designed this website?"
-    ],
-    "correct_option": 2,
-    "explanation_en": "\"Who + V2 + O?\" changes into \"By whom + was/were + O + V3?\" -> \"By whom was this website designed?\"",
-    "explanation_hi": "\"Who\" वाले प्रश्नवाचक वाक्य का Passive \"By whom + सहायक क्रिया + कर्म + V3?\" से बनता है।",
-    "shortcut_en": "Who + V2 -> By whom + was + O + V3?",
-    "shortcut_hi": "Who -> By whom + was + O + V3?",
-    "formula_text": "Who + V2 + O? => By whom + was/were + O + V3?",
-    "est_time_sec": 40,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl"
-    ]
-  },
-  {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Active-Passive & Direct-Indirect Speech",
-    "topic_name": "Exclamatory Sentence Speech",
-    "difficulty": "hard",
-    "question_en": "Convert into Indirect Speech: Riya said, \"Hurrah! We have won the trophy.\"",
-    "question_hi": "Indirect Speech में बदलिए: Riya said, \"Hurrah! We have won the trophy.\"",
-    "options_en": [
-      "Riya exclaimed with sorrow that they had won the trophy.",
-      "Riya said with joy that we have won the trophy.",
-      "Riya exclaimed with joy that they have won the trophy.",
-      "Riya exclaimed with joy that they had won the trophy."
-    ],
-    "options_hi": [
-      "Riya exclaimed with sorrow that they had won the trophy.",
-      "Riya said with joy that we have won the trophy.",
-      "Riya exclaimed with joy that they have won the trophy.",
-      "Riya exclaimed with joy that they had won the trophy."
-    ],
-    "correct_option": 3,
-    "explanation_en": "\"Hurrah!\" converts to \"exclaimed with joy\"; \"We\" shifts to \"they\", and Present Perfect \"have won\" shifts to Past Perfect \"had won\".",
-    "explanation_hi": "\"Hurrah!\" का परिवर्तन \"exclaimed with joy\" में, \"We\" का \"they\" में और \"have won\" का \"had won\" में होता है।",
-    "shortcut_en": "Hurrah -> exclaimed with joy; have won -> had won.",
-    "shortcut_hi": "Hurrah -> exclaimed with joy + they had won।",
-    "formula_text": "Hurrah! -> exclaimed with joy that + S + Past Perfect",
-    "est_time_sec": 45,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl"
-    ]
-  },
-  {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Active-Passive & Direct-Indirect Speech",
-    "topic_name": "Passive of Infinitive / Let Construction",
-    "difficulty": "hard",
-    "question_en": "Convert into Active Voice: \"Let the broken chair not be thrown away.\"",
-    "question_hi": "दिए गए वाक्य को Active Voice में बदलिए: \"Let the broken chair not be thrown away.\"",
-    "options_en": [
-      "Never throwing away the broken chair.",
-      "Do not throw away the broken chair.",
-      "Let us not throwing the broken chair.",
-      "You do not be throwing the broken chair."
-    ],
-    "options_hi": [
-      "Never throwing away the broken chair.",
-      "Do not throw away the broken chair.",
-      "Let us not throwing the broken chair.",
-      "You do not be throwing the broken chair."
+      "अनुच्छेद 263",
+      "अनुच्छेद 280",
+      "अनुच्छेद 315",
+      "अनुच्छेद 324"
     ],
     "correct_option": 1,
-    "explanation_en": "Negative imperative passive \"Let + O + not be + V3\" converts back to \"Do not + V1 + O\".",
-    "explanation_hi": "नकारात्मक आज्ञावाचक Passive \"Let + O + not be + V3\" का Active \"Do not + V1 + O\" होता है।",
-    "shortcut_en": "Let X not be V3 <-> Do not + V1 + X.",
-    "shortcut_hi": "Let ... not be V3 -> Do not + V1।",
-    "formula_text": "Do not + V1 + O <=> Let + O + not be + V3",
-    "est_time_sec": 45,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl"
-    ]
-  },
-  {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Sentence Improvement & Cloze Fillers",
-    "topic_name": "Preposition Filler (Accused of)",
-    "difficulty": "easy",
-    "question_en": "Fill in the blank with the appropriate preposition: \"The witness was accused ______ giving false testimony.\"",
-    "question_hi": "उपयुक्त पूर्वसर्ग (Preposition) से रिक्त स्थान भरिए: \"The witness was accused ______ giving false testimony.\"",
-    "options_en": [
-      "of",
-      "for",
-      "with",
-      "from"
-    ],
-    "options_hi": [
-      "of",
-      "for",
-      "with",
-      "from"
-    ],
-    "correct_option": 0,
-    "explanation_en": "\"Accused\" always takes the fixed preposition \"of\" (accused of a crime/action).",
-    "explanation_hi": "\"Accused\" के साथ सदैव निश्चित Preposition \"of\" का प्रयोग होता है।",
-    "shortcut_en": "Accused + OF.",
-    "shortcut_hi": "Accused के साथ हमेशा \"of\" आता है।",
-    "formula_text": "Fixed Preposition: accused of",
+    "explanation_en": "Article 280 provides for the Finance Commission; Article 315 covers UPSC/SPSCs; Article 324 covers Election Commission; Article 263 covers Inter-State Council.",
+    "explanation_hi": "अनुच्छेद 280 = वित्त आयोग, 315 = संघ/राज्य लोक सेवा आयोग, 324 = निर्वाचन आयोग, 263 = अंतर-राज्य परिषद।",
+    "shortcut_en": "280=Finance Comm | 324=EC | 148=CAG | 76=Attorney General.",
+    "shortcut_hi": "अनुच्छेद 280 = वित्त आयोग।",
+    "formula_text": "Constitutional Body Articles",
     "est_time_sec": 25,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "ssc-cgl",
-      "ssc-chsl"
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
     ]
   },
   {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Sentence Improvement & Cloze Fillers",
-    "topic_name": "Quantifier Filler (Few vs A Few)",
-    "difficulty": "easy",
-    "question_en": "Improve the underlined phrase: \"Could you lend me **few** books for the weekend?\"",
-    "question_hi": "रेखांकित वाक्यांश को सुधारिए: \"Could you lend me **few** books for the weekend?\"",
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Indian Polity & Constitution",
+    "topic_name": "Panchayati Raj & 73rd Amendment",
+    "difficulty": "moderate",
+    "question_en": "Which Committee recommended the three-tier Panchayati Raj system (Gram Panchayat, Panchayat Samiti, Zila Parishad) inaugurated at Nagaur in 1959?",
+    "question_hi": "1959 में नागौर में शुरू की गई त्रि-स्तरीय पंचायती राज व्यवस्था (ग्राम, ब्लॉक, जिला स्तर) की सिफारिश किस समिति ने की थी?",
     "options_en": [
-      "little",
-      "a little",
-      "the little",
-      "a few"
+      "Ashok Mehta Committee",
+      "L.M. Singhvi Committee",
+      "Sarkaria Commission",
+      "Balwant Rai Mehta Committee"
     ],
     "options_hi": [
-      "little",
-      "a little",
-      "the little",
-      "a few"
+      "अशोक मेहता समिति",
+      "एल.एम. सिंघवी समिति",
+      "सरकारिया आयोग",
+      "बलवंत राय मेहता समिति"
     ],
     "correct_option": 3,
-    "explanation_en": "Countable plural noun \"books\" in a polite positive request needs \"a few\" (some), whereas bare \"few\" carries a negative sense (\"almost none\").",
-    "explanation_hi": "गिने जा सकने वाले बहुवचन (books) के साथ सकारात्मक अनुरोध में \"a few\" (कुछ) प्रयुक्त होता है।",
-    "shortcut_en": "Positive countable \"some\" = \"a few\".",
-    "shortcut_hi": "सकारात्मक अर्थ में गणनीय संज्ञा के साथ \"a few\"।",
-    "formula_text": "Countable: a few (some) vs few (almost none)",
+    "explanation_en": "Balwant Rai Mehta Committee (1957) recommended 3 tiers (first adopted in Nagaur, Rajasthan on Oct 2, 1959); Ashok Mehta (1977) suggested 2 tiers; L.M. Singhvi (1986) sought constitutional status.",
+    "explanation_hi": "बलवंत राय मेहता समिति (1957) ने 3-स्तरीय पंचायती राज की सिफारिश की; नागौर (राजस्थान) में 2 अक्टूबर 1959 को इसका शुभारंभ हुआ।",
+    "shortcut_en": "Balwant Rai Mehta (3 words -> 3 tiers); Ashok Mehta (2 words -> 2 tiers).",
+    "shortcut_hi": "बलवंत राय मेहता = 3-स्तरीय व्यवस्था।",
+    "formula_text": "Panchayati Raj Evolution",
     "est_time_sec": 30,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "ssc-cgl",
-      "ssc-chsl"
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
     ]
   },
   {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Sentence Improvement & Cloze Fillers",
-    "topic_name": "Contextual Phrasal Verb",
-    "difficulty": "easy",
-    "question_en": "Select the correct option to complete the sentence: \"The outdoor sports event was ______ due to heavy rain.\"",
-    "question_hi": "सही विकल्प चुनकर वाक्य पूरा कीजिए: \"The outdoor sports event was ______ due to heavy rain.\"",
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Indian Polity & Constitution",
+    "topic_name": "Emergency Provisions",
+    "difficulty": "hard",
+    "question_en": "Which two Fundamental Rights CANNOT be suspended even during a National Emergency proclaimed under Article 352?",
+    "question_hi": "अनुच्छेद 352 के अंतर्गत राष्ट्रीय आपातकाल के दौरान भी कौन-से दो मौलिक अधिकार निलंबित नहीं किए जा सकते?",
     "options_en": [
-      "called on",
-      "called out",
-      "called off",
-      "called in"
+      "Articles 20 and 21",
+      "Articles 14 and 19",
+      "Articles 21 and 22",
+      "Articles 19 and 20"
     ],
     "options_hi": [
-      "called on",
-      "called out",
-      "called off",
-      "called in"
-    ],
-    "correct_option": 2,
-    "explanation_en": "\"Called off\" means cancelled. (\"Called on\" = visited; \"Called in\" = summoned).",
-    "explanation_hi": "\"Call off\" का अर्थ है रद्द करना। भारी बारिश के कारण कार्यक्रम रद्द (\"called off\") किया गया।",
-    "shortcut_en": "Call off = Cancel.",
-    "shortcut_hi": "Call off = रद्द करना।",
-    "formula_text": "Phrasal Verb: call off = cancel",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl"
-    ]
-  },
-  {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Sentence Improvement & Cloze Fillers",
-    "topic_name": "Lest + Should Usage",
-    "difficulty": "moderate",
-    "question_en": "Improve the underlined clause: \"Walk carefully lest you **will fall** on the wet floor.\"",
-    "question_hi": "रेखांकित भाग को सुधारिए: \"Walk carefully lest you **will fall** on the wet floor.\"",
-    "options_en": [
-      "should fall",
-      "would fall",
-      "might not fall",
-      "shall fall"
-    ],
-    "options_hi": [
-      "should fall",
-      "would fall",
-      "might not fall",
-      "shall fall"
+      "अनुच्छेद 20 और 21",
+      "अनुच्छेद 14 और 19",
+      "अनुच्छेद 21 और 22",
+      "अनुच्छेद 19 और 20"
     ],
     "correct_option": 0,
-    "explanation_en": "The conjunction \"lest\" (meaning \"so that ... not\") is always followed by \"should\" (never \"will\" or \"not\").",
-    "explanation_hi": "संयोजक \"lest\" (कहीं ऐसा न हो कि) के साथ सदैव \"should\" आता है, \"will\" या \"not\" नहीं।",
-    "shortcut_en": "lest + Subject + should + V1.",
-    "shortcut_hi": "lest के बाद हमेशा \"should + V1\" आता है।",
-    "formula_text": "lest + S + should + V1",
-    "est_time_sec": 35,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl"
-    ]
-  },
-  {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Sentence Improvement & Cloze Fillers",
-    "topic_name": "Vocabulary Contextual Cloze",
-    "difficulty": "moderate",
-    "question_en": "Select the best word to fill the blank: \"Consistent practice is the most ______ way to improve calculation speed.\"",
-    "question_hi": "रिक्त स्थान के लिए सबसे उपयुक्त शब्द चुनिए: \"Consistent practice is the most ______ way to improve calculation speed.\"",
-    "options_en": [
-      "fragile",
-      "effective",
-      "redundant",
-      "ambiguous"
-    ],
-    "options_hi": [
-      "fragile",
-      "effective",
-      "redundant",
-      "ambiguous"
-    ],
-    "correct_option": 1,
-    "explanation_en": "\"Effective\" (producing a desired result) fits the context naturally.",
-    "explanation_hi": "संदर्भ के अनुसार \"effective\" (प्रभावी) सबसे उपयुक्त शब्द है।",
-    "shortcut_en": "Positive context: effective = productive.",
-    "shortcut_hi": "सकारात्मक संदर्भ: effective (प्रभावी)।",
-    "formula_text": "Contextual Semantic Fit",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl"
-    ]
-  },
-  {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Sentence Improvement & Cloze Fillers",
-    "topic_name": "No Sooner Inversion Improvement",
-    "difficulty": "moderate",
-    "question_en": "Improve the underlined part: \"**No sooner he reached** the airport than the flight took off.\"",
-    "question_hi": "रेखांकित भाग को शुद्ध कीजिए: \"**No sooner he reached** the airport than the flight took off.\"",
-    "options_en": [
-      "No sooner he had reached",
-      "No sooner had he reached",
-      "No sooner did he reached",
-      "No improvement required"
-    ],
-    "options_hi": [
-      "No sooner he had reached",
-      "No sooner had he reached",
-      "No sooner did he reached",
-      "No improvement required"
-    ],
-    "correct_option": 1,
-    "explanation_en": "Negative adverbial \"No sooner\" at the start triggers subject-verb inversion: \"No sooner had he reached...\" (or \"did he reach\").",
-    "explanation_hi": "\"No sooner\" वाक्य के प्रारंभ में आने पर Inversion नियम लागू होता है: \"No sooner + सहायक क्रिया (had/did) + कर्ता + मुख्य क्रिया\"।",
-    "shortcut_en": "No sooner + had/did + Subject + Verb.",
-    "shortcut_hi": "No sooner के तुरंत बाद सहायक क्रिया (had) आती है।",
-    "formula_text": "No sooner + had + S + V3 ... than",
-    "est_time_sec": 40,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl"
-    ]
-  },
-  {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Sentence Improvement & Cloze Fillers",
-    "topic_name": "Each Other vs One Another",
-    "difficulty": "moderate",
-    "question_en": "Improve the underlined phrase: \"The five members of the panel congratulated **each other** after the announcement.\"",
-    "question_hi": "रेखांकित वाक्यांश को सुधारिए: \"The five members of the panel congratulated **each other** after the announcement.\"",
-    "options_en": [
-      "themselves",
-      "everyone",
-      "No improvement required",
-      "one another"
-    ],
-    "options_hi": [
-      "themselves",
-      "everyone",
-      "No improvement required",
-      "one another"
-    ],
-    "correct_option": 3,
-    "explanation_en": "\"Each other\" is strictly used for two people/entities, whereas \"one another\" is used for more than two (\"five members\").",
-    "explanation_hi": "दो के लिए \"each other\" तथा दो से अधिक (\"पाँच सदस्यों\") के लिए \"one another\" का प्रयोग होता है।",
-    "shortcut_en": "2 persons = each other; >2 persons = one another.",
-    "shortcut_hi": "दो के लिए each other; दो से अधिक के लिए one another।",
-    "formula_text": "Reciprocal Pronoun: 2 -> each other, 3+ -> one another",
+    "explanation_en": "After the 44th Constitutional Amendment Act, 1978, Article 359 strictly prohibits suspending Article 20 (protection in respect of conviction) and Article 21 (life and personal liberty) during Emergency.",
+    "explanation_hi": "44वें संविधान संशोधन (1978) के बाद अनुच्छेद 359 के तहत राष्ट्रीय आपातकाल में भी अनुच्छेद 20 और 21 कभी निलंबित नहीं होते।",
+    "shortcut_en": "44th Amendment shield: Art 20 & 21 never suspended.",
+    "shortcut_hi": "आपातकाल में भी सुरक्षित = अनुच्छेद 20 व 21।",
+    "formula_text": "Article 359 Exception (44th Amendment)",
     "est_time_sec": 30,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "ssc-cgl",
-      "ssc-chsl"
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
     ]
   },
   {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Sentence Improvement & Cloze Fillers",
-    "topic_name": "Subjunctive After It Is High Time",
-    "difficulty": "moderate",
-    "question_en": "Improve the underlined verb: \"It is high time that students **start** solving timed mock tests.\"",
-    "question_hi": "रेखांकित क्रिया को सुधारिए: \"It is high time that students **start** solving timed mock tests.\"",
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Indian Polity & Constitution",
+    "topic_name": "Judicial Review & Basic Structure",
+    "difficulty": "hard",
+    "question_en": "In which landmark 1973 Supreme Court judgment was the \"Basic Structure Doctrine\" (limiting Parliament’s amending power under Article 368) propounded?",
+    "question_hi": "सर्वोच्च न्यायालय के 1973 के किस ऐतिहासिक निर्णय में \"संविधान के मूल ढांचे\" (Basic Structure) का सिद्धांत प्रतिपादित किया गया था?",
     "options_en": [
-      "started",
-      "will start",
-      "have started",
-      "are starting"
+      "Golaknath v. State of Punjab",
+      "Kesavananda Bharati v. State of Kerala",
+      "Minerva Mills v. Union of India",
+      "Maneka Gandhi v. Union of India"
     ],
     "options_hi": [
-      "started",
-      "will start",
-      "have started",
-      "are starting"
+      "गोलकनाथ केस",
+      "केशवानंद भारती बनाम केरल राज्य",
+      "मिनर्वा मिल्स केस",
+      "मेनका गांधी केस"
+    ],
+    "correct_option": 1,
+    "explanation_en": "A 13-judge Constitution Bench ruled in Kesavananda Bharati (April 24, 1973) that Parliament can amend any part of the Constitution except its \"Basic Structure\".",
+    "explanation_hi": "24 अप्रैल 1973 को 13 न्यायाधीशों की पीठ ने केशवानंद भारती मामले में निर्णय दिया कि संसद संविधान के मूल ढांचे में संशोधन नहीं कर सकती।",
+    "shortcut_en": "Basic Structure (1973, 13 judges) = Kesavananda Bharati.",
+    "shortcut_hi": "मूल ढांचा (1973) = केशवानंद भारती।",
+    "formula_text": "Landmark SC Constitutional Cases",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Indian Polity & Constitution",
+    "topic_name": "Cabinet Size Cap",
+    "difficulty": "hard",
+    "question_en": "Which Constitutional Amendment capped the total strength of the Council of Ministers (including PM/CM) at 15% of the strength of the Lok Sabha / Legislative Assembly?",
+    "question_hi": "किस संविधान संशोधन द्वारा मंत्रिपरिषद की कुल सदस्य संख्या को लोकसभा / विधानसभा के कुल सदस्यों के 15% तक सीमित कर दिया गया?",
+    "options_en": [
+      "84th Amendment Act, 2001",
+      "89th Amendment Act, 2003",
+      "97th Amendment Act, 2011",
+      "91st Amendment Act, 2003"
+    ],
+    "options_hi": [
+      "84वाँ संशोधन",
+      "89वाँ संशोधन",
+      "97वाँ संशोधन",
+      "91वाँ संविधान संशोधन अधिनियम, 2003"
+    ],
+    "correct_option": 3,
+    "explanation_en": "The 91st Constitutional Amendment Act, 2003 amended Articles 75 and 164 so that the Council of Ministers shall not exceed 15% of Lok Sabha/Assembly strength (minimum 12 in states).",
+    "explanation_hi": "91वें संविधान संशोधन (2003) ने मंत्रिपरिषद का आकार अधिकतम 15% (राज्यों में न्यूनतम 12) निर्धारित किया।",
+    "shortcut_en": "91st Amendment = 15% Ministerial Cap.",
+    "shortcut_hi": "91वाँ संशोधन = 15% मंत्री सीमा।",
+    "formula_text": "Articles 75(1A) & 164(1A)",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Indian Economy & Banking",
+    "topic_name": "RBI Establishment & HQ",
+    "difficulty": "easy",
+    "question_en": "On the recommendation of which commission was the Reserve Bank of India (RBI) established in 1935?",
+    "question_hi": "भारतीय रिज़र्व बैंक (RBI) की स्थापना 1935 में किस आयोग की सिफारिश पर की गई थी?",
+    "options_en": [
+      "Hilton Young Commission",
+      "Simon Commission",
+      "Hunter Commission",
+      "Kothari Commission"
+    ],
+    "options_hi": [
+      "हिल्टन यंग कमीशन",
+      "साइमन कमीशन",
+      "हंटर कमीशन",
+      "कोठारी आयोग"
     ],
     "correct_option": 0,
-    "explanation_en": "After \"It is time / It is high time + Subject\", English grammar mandates the Simple Past (V2) -> \"started\".",
-    "explanation_hi": "\"It is time\" या \"It is high time\" के बाद कर्ता आने पर सदैव Past Simple (V2: started) का प्रयोग होता है।",
-    "shortcut_en": "It is high time + Subject + V2.",
-    "shortcut_hi": "It is high time + कर्ता + V2।",
-    "formula_text": "It is (high) time + S + V2",
+    "explanation_en": "Based on the Hilton Young Commission (Royal Commission on Indian Currency and Finance, 1926), the RBI was established on April 1, 1935 (nationalised Jan 1, 1949).",
+    "explanation_hi": "हिल्टन यंग कमीशन की संस्तुति पर RBI अधिनियम 1934 के तहत 1 अप्रैल 1935 को RBI की स्थापना हुई (राष्ट्रीयकरण 1 जनवरी 1949)।",
+    "shortcut_en": "RBI (1935) = Hilton Young Commission; HQ Mumbai (shifted 1937).",
+    "shortcut_hi": "RBI = हिल्टन यंग आयोग।",
+    "formula_text": "RBI Founding Origins",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Indian Economy & Banking",
+    "topic_name": "GST Implementation",
+    "difficulty": "easy",
+    "question_en": "Which Constitutional Amendment enabled the rollout of Goods and Services Tax (GST) in India from July 1, 2017?",
+    "question_hi": "भारत में 1 जुलाई 2017 से वस्तु एवं सेवा कर (GST) लागू करने के लिए कौन-सा संविधान संशोधन अधिनियम पारित किया गया था?",
+    "options_en": [
+      "100th Amendment Act",
+      "101st Amendment Act, 2016",
+      "102nd Amendment Act",
+      "103rd Amendment Act"
+    ],
+    "options_hi": [
+      "100वाँ संशोधन",
+      "101वाँ संविधान संशोधन अधिनियम, 2016",
+      "102वाँ संशोधन",
+      "103वाँ संशोधन"
+    ],
+    "correct_option": 1,
+    "explanation_en": "The 101st Constitutional Amendment Act (2016) introduced Article 279A (GST Council) and launched GST on July 1, 2017.",
+    "explanation_hi": "101वें संविधान संशोधन (2016) द्वारा अनुच्छेद 279A (GST परिषद) जोड़ा गया तथा 1 जुलाई 2017 से GST लागू हुआ।",
+    "shortcut_en": "101 = GST Shagun; 102=NCBC; 103=EWS; 104=SC/ST Ext.",
+    "shortcut_hi": "101वाँ संशोधन = GST।",
+    "formula_text": "Article 279A (GST Council)",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Indian Economy & Banking",
+    "topic_name": "Five-Year Plans Models",
+    "difficulty": "easy",
+    "question_en": "India’s Second Five-Year Plan (1956–1961), which focused on rapid heavy industrialisation, was based on which economic model?",
+    "question_hi": "भारी औद्योगीकरण पर केंद्रित भारत की द्वितीय पंचवर्षीय योजना (1956–1961) किस आर्थिक मॉडल पर आधारित थी?",
+    "options_en": [
+      "Harrod-Domar Model",
+      "Rao-Manmohan Model",
+      "P.C. Mahalanobis Model",
+      "Gandhian Model"
+    ],
+    "options_hi": [
+      "हैरोड-डोमर मॉडल",
+      "राव-मनमोहन मॉडल",
+      "पी.सी. महालनोबिस मॉडल",
+      "गांधीवादी मॉडल"
+    ],
+    "correct_option": 2,
+    "explanation_en": "1st FYP (1951–56) followed the Harrod-Domar model (agriculture focus); 2nd FYP (1956–61) followed the Mahalanobis two-sector heavy-industry model.",
+    "explanation_hi": "प्रथम योजना हैरोड-डोमर मॉडल पर थी, जबकि द्वितीय पंचवर्षीय योजना प्रो. पी.सी. महालनोबिस मॉडल पर आधारित थी।",
+    "shortcut_en": "1st = Harrod-Domar (Agri); 2nd = Mahalanobis (Heavy Industry).",
+    "shortcut_hi": "द्वितीय योजना = महालनोबिस मॉडल।",
+    "formula_text": "Five-Year Plan Frameworks",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Indian Economy & Banking",
+    "topic_name": "Banking Reform Committees",
+    "difficulty": "easy",
+    "question_en": "Where is the headquarters of SIDBI (Small Industries Development Bank of India), established in 1990?",
+    "question_hi": "1990 में स्थापित सिडबी (SIDBI - भारतीय लघु उद्योग विकास बैंक) का मुख्यालय कहाँ स्थित है?",
+    "options_en": [
+      "Mumbai",
+      "New Delhi",
+      "Bengaluru",
+      "Lucknow"
+    ],
+    "options_hi": [
+      "मुंबई",
+      "नई दिल्ली",
+      "बेंगलुरु",
+      "लखनऊ"
+    ],
+    "correct_option": 3,
+    "explanation_en": "SIDBI (Small Industries Development Bank of India), set up on April 2, 1990 as the principal financial institution for MSMEs, has its headquarters in Lucknow.",
+    "explanation_hi": "2 अप्रैल 1990 को MSME क्षेत्र के वित्तपोषण हेतु स्थापित SIDBI का मुख्यालय लखनऊ (उत्तर प्रदेश) में स्थित है।",
+    "shortcut_en": "SIDBI (MSME apex bank) = Lucknow; NABARD/RBI/SBI = Mumbai.",
+    "shortcut_hi": "SIDBI = लखनऊ (उ.प्र.)।",
+    "formula_text": "Development Financial Institutions",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Indian Economy & Banking",
+    "topic_name": "Monetary Policy Tools",
+    "difficulty": "moderate",
+    "question_en": "When the RBI wants to control inflation by absorbing excess liquidity from the banking system, what does it typically do to the Repo Rate?",
+    "question_hi": "जब भारतीय रिज़र्व बैंक मुद्रास्फीति (महँगाई) को नियंत्रित करने के लिए बाजार से अतिरिक्त तरलता कम करना चाहता है, तो वह रेपो दर (Repo Rate) के साथ क्या करता है?",
+    "options_en": [
+      "Decreases the Repo Rate",
+      "Increases the Repo Rate",
+      "Reduces CRR to zero",
+      "Buys government bonds via OMO"
+    ],
+    "options_hi": [
+      "रेपो दर घटाता है",
+      "रेपो दर बढ़ाता है",
+      "CRR शून्य करता है",
+      "सरकारी बांड खरीदता है"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Raising the Repo Rate makes borrowing from RBI costlier for commercial banks, raising lending rates and curbing money supply and inflation.",
+    "explanation_hi": "रेपो दर बढ़ाने से वाणिज्यिक बैंकों के लिए RBI से कर्ज लेना महँगा हो जाता है, जिससे बाजार में मुद्रा आपूर्ति घटती है और मुद्रास्फीति नियंत्रित होती है।",
+    "shortcut_en": "Inflation high -> Dear Money Policy -> Increase Repo / CRR / SLR.",
+    "shortcut_hi": "मुद्रास्फीति नियंत्रण = रेपो दर में वृद्धि।",
+    "formula_text": "Hawkish Policy: ↑ Repo => ↓ Liquidity",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Indian Economy & Banking",
+    "topic_name": "Fiscal Deficit Definition",
+    "difficulty": "moderate",
+    "question_en": "In Union Budget accounting, what does \"Primary Deficit\" equal?",
+    "question_hi": "केंद्रीय बजट लेखांकन में \"प्राथमिक घाटा\" (Primary Deficit) किसके बराबर होता है?",
+    "options_en": [
+      "Fiscal Deficit minus Interest Payments",
+      "Revenue Deficit plus Capital Expenditure",
+      "Total Expenditure minus Total Receipts",
+      "Fiscal Deficit plus Subsidies"
+    ],
+    "options_hi": [
+      "राजकोषीय घाटा माइनस ब्याज भुगतान",
+      "राजस्व घाटा + पूंजीगत व्यय",
+      "कुल व्यय - कुल प्राप्तियाँ",
+      "राजकोषीय घाटा + सब्सिडी"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Primary Deficit = Fiscal Deficit - Interest Payments on previous borrowings. It shows current-year borrowing requirement excluding past debt servicing.",
+    "explanation_hi": "प्राथमिक घाटा = राजकोषीय घाटा - पिछले ऋणों पर ब्याज भुगतान।",
+    "shortcut_en": "Primary Deficit = Fiscal Deficit - Interest Payments.",
+    "shortcut_hi": "प्राथमिक घाटा = राजकोषीय घाटा - ब्याज भुगतान।",
+    "formula_text": "Primary Deficit = Fiscal Deficit - Interest Payments",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Indian Economy & Banking",
+    "topic_name": "National Income Aggregates",
+    "difficulty": "moderate",
+    "question_en": "How is Net National Product (NNP) obtained from Gross National Product (GNP)?",
+    "question_hi": "सकल राष्ट्रीय उत्पाद (GNP) से शुद्ध राष्ट्रीय उत्पाद (NNP) कैसे प्राप्त किया जाता है?",
+    "options_en": [
+      "NNP = GNP plus Net Factor Income from Abroad",
+      "NNP = GNP minus Indirect Taxes",
+      "NNP = GDP minus Imports",
+      "NNP = GNP minus Depreciation"
+    ],
+    "options_hi": [
+      "NNP = GNP + विदेश से शुद्ध आय",
+      "NNP = GNP - अप्रत्यक्ष कर",
+      "NNP = GDP - आयात",
+      "NNP = GNP माइनस मूल्यह्रास (Depreciation)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Any \"Gross\" aggregate becomes \"Net\" by subtracting Depreciation (consumption of fixed capital). Domestic becomes National by adding NFIA.",
+    "explanation_hi": "सकल (Gross) से शुद्ध (Net) प्राप्त करने के लिए मूल्यह्रास (Depreciation) घटाया जाता है: NNP = GNP - मूल्यह्रास।",
+    "shortcut_en": "Gross - Depreciation = Net | Domestic + NFIA = National.",
+    "shortcut_hi": "सकल - मूल्यह्रास = शुद्ध (NNP = GNP - Dep)।",
+    "formula_text": "Net = Gross - Depreciation",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Indian Economy & Banking",
+    "topic_name": "Money Supply Measures",
+    "difficulty": "moderate",
+    "question_en": "In RBI monetary aggregates (M1, M2, M3, M4), which measure is popularly known as \"Broad Money\" and is the most widely used indicator of money supply?",
+    "question_hi": "RBI के मुद्रा आपूर्ति मापों (M1, M2, M3, M4) में किसे \"व्यापक मुद्रा\" (Broad Money) कहा जाता है?",
+    "options_en": [
+      "M1",
+      "M2",
+      "M3",
+      "M0"
+    ],
+    "options_hi": [
+      "M1",
+      "M2",
+      "M3",
+      "M0"
+    ],
+    "correct_option": 2,
+    "explanation_en": "M1 is Narrow Money (most liquid: currency with public + demand deposits); M3 = M1 + Time deposits with banks, called Broad Money.",
+    "explanation_hi": "M1 संकीर्ण मुद्रा (सबसे अधिक तरल) है, जबकि M3 = M1 + बैंकों के पास सावधि जमा, जिसे व्यापक मुद्रा (Broad Money) कहते हैं।",
+    "shortcut_en": "M0=Reserve, M1=Narrow (max liquidity), M3=Broad Money.",
+    "shortcut_hi": "M1 = संकीर्ण मुद्रा; M3 = व्यापक मुद्रा।",
+    "formula_text": "M3 = M1 + Time Deposits with Banks",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Indian Economy & Banking",
+    "topic_name": "Elasticity & Giffen Paradox",
+    "difficulty": "moderate",
+    "question_en": "In microeconomics, what happens to the quantity demanded of a Giffen good when its price rises?",
+    "question_hi": "व्यष्टि अर्थशास्त्र में किसी \"गिफेन वस्तु\" (Giffen Good) की कीमत बढ़ने पर उसकी माँग की मात्रा पर क्या प्रभाव पड़ता है?",
+    "options_en": [
+      "Quantity demanded increases (exceptions to Law of Demand)",
+      "Quantity demanded falls sharply",
+      "Quantity demanded stays strictly zero",
+      "Price elasticity equals minus infinity"
+    ],
+    "options_hi": [
+      "माँग की मात्रा बढ़ती है (माँग के नियम का अपवाद)",
+      "माँग की मात्रा तेजी से घटती है",
+      "माँग शून्य हो जाती है",
+      "माँग पूर्णतः लोचदार होती है"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Giffen goods are strongly inferior goods where the negative income effect outweighs the substitution effect, producing an upward-sloping demand curve.",
+    "explanation_hi": "गिफेन वस्तुएँ ऐसी निकृष्ट वस्तुएँ होती हैं जिनकी कीमत बढ़ने पर उनकी माँग भी बढ़ जाती है (माँग के नियम का अपवाद)।",
+    "shortcut_en": "Giffen Good = ↑Price -> ↑Demand (upward demand curve).",
+    "shortcut_hi": "गिफेन वस्तु = कीमत बढ़ने पर माँग बढ़ना।",
+    "formula_text": "Exception to Law of Demand",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Indian Economy & Banking",
+    "topic_name": "Capital Markets & SEBI",
+    "difficulty": "moderate",
+    "question_en": "In which year was SEBI (Securities and Exchange Board of India) granted statutory powers via the SEBI Act?",
+    "question_hi": "भारतीय प्रतिभूति एवं विनिमय बोर्ड (SEBI) को किस वर्ष वैधानिक (Statutory) दर्जा प्राप्त हुआ?",
+    "options_en": [
+      "1988",
+      "1992",
+      "1990",
+      "1995"
+    ],
+    "options_hi": [
+      "1988",
+      "1992",
+      "1990",
+      "1995"
+    ],
+    "correct_option": 1,
+    "explanation_en": "SEBI was initially constituted as a non-statutory body in April 1988 and received statutory status on January 30, 1992 via the SEBI Act, 1992.",
+    "explanation_hi": "SEBI की स्थापना 1988 में हुई थी और SEBI अधिनियम 1992 द्वारा इसे 30 जनवरी 1992 को वैधानिक शक्तियाँ प्रदान की गईं।",
+    "shortcut_en": "Setup 1988 -> Statutory Act 1992.",
+    "shortcut_hi": "स्थापना 1988 -> वैधानिक दर्जा 1992।",
+    "formula_text": "Financial Regulator Milestones",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Indian Economy & Banking",
+    "topic_name": "Agricultural Revolutions & MSP",
+    "difficulty": "moderate",
+    "question_en": "Who recommends the Minimum Support Price (MSP) for crops to the Government of India?",
+    "question_hi": "भारत सरकार को फसलों के लिए न्यूनतम समर्थन मूल्य (MSP) की सिफारिश कौन-सा निकाय करता है?",
+    "options_en": [
+      "Food Corporation of India (FCI)",
+      "Commission for Agricultural Costs and Prices (CACP)",
+      "NABARD",
+      "NITI Aayog"
+    ],
+    "options_hi": [
+      "भारतीय खाद्य निगम (FCI)",
+      "कृषि लागत और मूल्य आयोग (CACP)",
+      "नाबार्ड (NABARD)",
+      "नीति आयोग"
+    ],
+    "correct_option": 1,
+    "explanation_en": "CACP (established 1965 as Agricultural Prices Commission) recommends MSP; the Cabinet Committee on Economic Affairs (CCEA) announces final MSP; FCI handles procurement.",
+    "explanation_hi": "CACP न्यूनतम समर्थन मूल्य (MSP) की सिफारिश करता है, आर्थिक मामलों की मंत्रिमंडलीय समिति (CCEA) घोषणा करती है और FCI खरीद करती है।",
+    "shortcut_en": "Recommends: CACP | Announces: CCEA | Procures: FCI.",
+    "shortcut_hi": "सिफारिश = CACP।",
+    "formula_text": "MSP Institutional Mechanism",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Indian Economy & Banking",
+    "topic_name": "NITI Aayog & Planning",
+    "difficulty": "moderate",
+    "question_en": "NITI Aayog replaced the Planning Commission of India on which exact date?",
+    "question_hi": "नीति आयोग (NITI Aayog) ने भारत के योजना आयोग का स्थान किस तिथि को लिया था?",
+    "options_en": [
+      "August 15, 2014",
+      "April 1, 2015",
+      "July 1, 2016",
+      "January 1, 2015"
+    ],
+    "options_hi": [
+      "15 अगस्त 2014",
+      "1 अप्रैल 2015",
+      "1 जुलाई 2016",
+      "1 जनवरी 2015"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Established via Cabinet resolution on January 1, 2015, NITI Aayog (National Institution for Transforming India) is chaired ex-officio by the Prime Minister.",
+    "explanation_hi": "1 जनवरी 2015 को योजना आयोग के स्थान पर नीति आयोग (अध्यक्ष: प्रधानमंत्री) का गठन किया गया।",
+    "shortcut_en": "NITI Aayog = Jan 1, 2015.",
+    "shortcut_hi": "1 जनवरी 2015 = नीति आयोग।",
+    "formula_text": "Cooperative Federalism Think Tank",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Indian Economy & Banking",
+    "topic_name": "Gini Coefficient & Lorenz Curve",
+    "difficulty": "hard",
+    "question_en": "What does a Gini Coefficient value of 0 represent regarding income distribution in an economy?",
+    "question_hi": "किसी अर्थव्यवस्था में आय वितरण के संदर्भ में गिनी गुणांक (Gini Coefficient) का मान \"0\" क्या दर्शाता है?",
+    "options_en": [
+      "Perfect income equality",
+      "Complete income inequality",
+      "Zero GDP growth",
+      "100% inflation"
+    ],
+    "options_hi": [
+      "पूर्ण आय समानता",
+      "पूर्ण आय असमानता",
+      "शून्य GDP वृद्धि",
+      "100% मुद्रास्फीति"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Derived from the Lorenz Curve, Gini = 0 means every individual has the same income (perfect equality), while Gini = 1 means one person holds all income (total inequality).",
+    "explanation_hi": "लॉरेंज वक्र पर आधारित गिनी गुणांक 0 होने का अर्थ पूर्ण आय समानता है और 1 होने का अर्थ पूर्ण असमानता है।",
+    "shortcut_en": "Gini 0 = 0 inequality (Perfect Equality); Gini 1 = Max inequality.",
+    "shortcut_hi": "गिनी 0 = पूर्ण समानता; 1 = अधिकतम असमानता।",
+    "formula_text": "Lorenz Curve & Gini ∈ [0, 1]",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Indian Economy & Banking",
+    "topic_name": "Balance of Payments Accounts",
+    "difficulty": "hard",
+    "question_en": "In India’s Balance of Payments (BoP), remittances sent home by Indians working abroad are recorded under which account?",
+    "question_hi": "भारत के भुगतान संतुलन (BoP) में विदेश में कार्यरत भारतीयों द्वारा स्वदेश भेजे गए धन (रेमिटेंस) को किस खाते में दर्ज किया जाता है?",
+    "options_en": [
+      "Capital Account (FDI)",
+      "Official Forex Reserve Account",
+      "Current Account (Secondary Income / Transfers)",
+      "External Commercial Borrowings"
+    ],
+    "options_hi": [
+      "पूंजी खाता (FDI)",
+      "विदेशी मुद्रा भंडार",
+      "चालू खाता (Current Account - द्वितीयक आय / हस्तांतरण)",
+      "बाह्य वाणिज्यिक उधार"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Private remittances are unilateral current transfers (no future repayment obligation) and therefore form part of Invisible Receipts under the Current Account.",
+    "explanation_hi": "रेमिटेंस बिना किसी भविष्य की देयता वाले एकपक्षीय हस्तांतरण होते हैं, इसलिए इन्हें भुगतान संतुलन के चालू खाते (Current Account) में शामिल किया जाता है।",
+    "shortcut_en": "Remittances & Services = Invisibles in Current Account; FDI/Loans = Capital Account.",
+    "shortcut_hi": "रेमिटेंस = चालू खाता (Current Account)।",
+    "formula_text": "BoP = Current Account + Capital Account",
     "est_time_sec": 35,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "ssc-cgl",
-      "ssc-chsl"
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
     ]
   },
   {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Sentence Improvement & Cloze Fillers",
-    "topic_name": "Preposition After Comprise / Consist",
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Indian Economy & Banking",
+    "topic_name": "Monetary Policy Committee",
     "difficulty": "hard",
-    "question_en": "Improve the underlined phrase: \"The new syllabus **comprises of** four core sections.\"",
-    "question_hi": "रेखांकित वाक्यांश को सुधारिए: \"The new syllabus **comprises of** four core sections.\"",
+    "question_en": "What is the total membership of India’s statutory Monetary Policy Committee (MPC), and who chairs it?",
+    "question_hi": "भारत की वैधानिक मौद्रिक नीति समिति (MPC) में कुल कितने सदस्य होते हैं और इसकी अध्यक्षता कौन करता है?",
     "options_en": [
-      "comprise of",
-      "consists",
-      "comprises",
-      "contains with"
+      "5 members, chaired by the Union Finance Minister",
+      "6 members, chaired by the RBI Governor",
+      "7 members, chaired by the Chief Economic Advisor",
+      "4 members, chaired by Deputy Governor"
     ],
     "options_hi": [
-      "comprise of",
-      "consists",
-      "comprises",
-      "contains with"
-    ],
-    "correct_option": 2,
-    "explanation_en": "In active voice, \"comprise\" means \"consist of\" and NEVER takes \"of\". Hence \"comprises four core sections\" (singular verb for \"syllabus\").",
-    "explanation_hi": "Active Voice में \"comprise\" के बाद \"of\" नहीं आता (यह स्वयं \"consist of\" के बराबर है)। अतः केवल \"comprises\" सही है।",
-    "shortcut_en": "Active: comprise = consist of (no \"of\" after comprise).",
-    "shortcut_hi": "comprise के बाद \"of\" नहीं लगता।",
-    "formula_text": "comprises X ≡ consists of X",
-    "est_time_sec": 40,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl"
-    ]
-  },
-  {
-    "section": "English Comprehension",
-    "subject_name": "English Comprehension",
-    "chapter_name": "Sentence Improvement & Cloze Fillers",
-    "topic_name": "Prefer X to Y Gerund Comparison",
-    "difficulty": "hard",
-    "question_en": "Improve the underlined part: \"Most aspirants prefer solving previous papers **than reading** lengthy guides.\"",
-    "question_hi": "रेखांकित भाग को सुधारिए: \"Most aspirants prefer solving previous papers **than reading** lengthy guides.\"",
-    "options_en": [
-      "over reading",
-      "to reading",
-      "instead of read",
-      "than to read"
-    ],
-    "options_hi": [
-      "over reading",
-      "to reading",
-      "instead of read",
-      "than to read"
+      "5 सदस्य, वित्त मंत्री अध्यक्ष",
+      "6 सदस्य, अध्यक्षता RBI गवर्नर करते हैं",
+      "7 सदस्य, मुख्य आर्थिक सलाहकार",
+      "4 सदस्य, डिप्टी गवर्नर"
     ],
     "correct_option": 1,
-    "explanation_en": "\"Prefer\" takes the preposition \"to\" between two gerunds/nouns (prefer X-ing TO Y-ing), never \"than\".",
-    "explanation_hi": "\"Prefer\" के साथ तुलना के लिए \"than\" नहीं, बल्कि \"to\" प्रयुक्त होता है (prefer V-ing to V-ing)।",
-    "shortcut_en": "prefer + V-ing + TO + V-ing.",
-    "shortcut_hi": "prefer ... to (V-ing)।",
-    "formula_text": "Prefer + Noun/Gerund + to + Noun/Gerund",
-    "est_time_sec": 40,
+    "explanation_en": "Under Section 45ZB of the RBI Act (added 2016), MPC has 6 members (3 from RBI + 3 government nominees) and is chaired ex-officio by the RBI Governor (who also holds a casting vote in case of tie).",
+    "explanation_hi": "MPC में कुल 6 सदस्य (3 RBI से तथा 3 सरकार द्वारा नामित) होते हैं और इसकी पदेन अध्यक्षता RBI गवर्नर करते हैं।",
+    "shortcut_en": "MPC = 6 members (3 RBI + 3 Govt), RBI Governor = Chair + Tie-break vote.",
+    "shortcut_hi": "MPC = 6 सदस्य (अध्यक्ष: RBI गवर्नर)।",
+    "formula_text": "RBI Act Sec 45ZB (2016)",
+    "est_time_sec": 35,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "ssc-cgl",
-      "ssc-chsl"
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
     ]
   }
 ]

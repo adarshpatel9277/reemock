@@ -1,31 +1,31 @@
 [
   {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Mixture & Alligation",
-    "topic_name": "Basic Two-Rice Alligation",
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Computer Fundamentals & Memory",
+    "topic_name": "Volatile vs Non-Volatile Memory",
     "difficulty": "easy",
-    "question_en": "In what ratio must rice costing ₹40/kg be mixed with rice costing ₹60/kg so that the mixture is worth ₹52/kg?",
-    "question_hi": "₹40/किग्रा वाले चावल को ₹60/किग्रा वाले चावल के साथ किस अनुपात में मिलाया जाए कि मिश्रण का मूल्य ₹52/किग्रा हो जाए?",
+    "question_en": "Which type of primary computer memory loses all stored data immediately when electrical power is switched off?",
+    "question_hi": "बिजली (Power) बंद होते ही किस प्रकार की प्राथमिक कंप्यूटर मेमोरी में संग्रहित सारा डेटा तुरंत समाप्त हो जाता है?",
     "options_en": [
-      "3 : 2",
-      "1 : 2",
-      "4 : 5",
-      "2 : 3"
+      "ROM (Read-Only Memory)",
+      "SSD (Solid State Drive)",
+      "EEPROM",
+      "RAM (Random Access Memory)"
     ],
     "options_hi": [
-      "3 : 2",
-      "1 : 2",
-      "4 : 5",
-      "2 : 3"
+      "ROM",
+      "SSD",
+      "EEPROM",
+      "RAM (रैंडम एक्सेस मेमोरी)"
     ],
     "correct_option": 3,
-    "explanation_en": "By alligation: (60 - 52) : (52 - 40) = 8 : 12 = 2 : 3.",
-    "explanation_hi": "मिश्रण नियम से अनुपात = (60 - 52) : (52 - 40) = 8 : 12 = 2 : 3।",
-    "shortcut_en": "8 : 12 = 2 : 3.",
-    "shortcut_hi": "8 : 12 = 2 : 3।",
-    "formula_text": "Qty_Cheap : Qty_Dear = (Dear - Mean) : (Mean - Cheap)",
-    "est_time_sec": 25,
+    "explanation_en": "RAM is volatile memory requiring continuous power to retain data, whereas ROM, EEPROM, Flash/SSD, and HDDs are non-volatile.",
+    "explanation_hi": "RAM एक अस्थायी (Volatile) मेमोरी है जिसमें विद्युत आपूर्ति बंद होते ही डेटा मिट जाता है, जबकि ROM और SSD स्थायी (Non-volatile) हैं।",
+    "shortcut_en": "RAM = Volatile (Temporary); ROM / SSD / HDD = Non-Volatile.",
+    "shortcut_hi": "RAM = अस्थायी (Volatile) मेमोरी।",
+    "formula_text": "Memory Volatility Classification",
+    "est_time_sec": 15,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "ssc-cgl",
@@ -35,31 +35,31 @@
     ]
   },
   {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Mixture & Alligation",
-    "topic_name": "Milk-Water Ratio Addition",
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Computer Fundamentals & Memory",
+    "topic_name": "Units of Digital Storage",
     "difficulty": "easy",
-    "question_en": "A 45-litre mixture of milk and water has them in the ratio 4 : 1. How many litres of water are present in this mixture?",
-    "question_hi": "दूध और पानी के 45 लीटर मिश्रण में इनका अनुपात 4 : 1 है। इस मिश्रण में कितने लीटर पानी है?",
+    "question_en": "How many bits make 1 Nibble, and how many bytes equal 1 Kilobyte (binary IEC/standard textbook value 2^10 bytes)?",
+    "question_hi": "1 निबल (Nibble) में कितने बिट होते हैं, तथा बाइनरी मान के अनुसार 1 किलोबाइट (KB) में कितने बाइट होते हैं?",
     "options_en": [
-      "36 litres",
-      "9 litres",
-      "12 litres",
-      "8 litres"
+      "8 bits; 1024 bytes",
+      "4 bits; 1024 bytes",
+      "4 bits; 1000 bytes",
+      "2 bits; 512 bytes"
     ],
     "options_hi": [
-      "36 लीटर",
-      "9 लीटर",
-      "12 लीटर",
-      "8 लीटर"
+      "8 बिट; 1024 बाइट",
+      "4 बिट; 1024 बाइट",
+      "4 बिट; 1000 बाइट",
+      "2 बिट; 512 बाइट"
     ],
     "correct_option": 1,
-    "explanation_en": "Total = 4 + 1 = 5 parts = 45 litres -> 1 part (Water) = 9 litres.",
-    "explanation_hi": "कुल 5 भाग = 45 लीटर -> पानी (1 भाग) = 9 लीटर।",
-    "shortcut_en": "45 / 5 = 9 litres.",
-    "shortcut_hi": "45 / 5 = 9 लीटर।",
-    "formula_text": "Water Qty = [Ratio_W / (Ratio_M + Ratio_W)] × Total",
+    "explanation_en": "1 Nibble = 4 bits (half a byte = 8 bits), and in binary addressing 1 KB (KiB) = 2^10 = 1024 bytes.",
+    "explanation_hi": "1 निबल में 4 बिट होते हैं (1 बाइट = 8 बिट) तथा बाइनरी गणना में 1 KB = 2^10 = 1024 बाइट होते हैं।",
+    "shortcut_en": "1 Nibble=4 bits | 1 Byte=8 bits | 1 KB=1024 B.",
+    "shortcut_hi": "1 निबल = 4 बिट | 1 KB = 1024 बाइट।",
+    "formula_text": "Storage Scale: Bit -> Nibble (4) -> Byte (8) -> KB (1024 B)",
     "est_time_sec": 20,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
@@ -70,381 +70,31 @@
     ]
   },
   {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Mixture & Alligation",
-    "topic_name": "Weighted Average Price of Blend",
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Computer Fundamentals & Memory",
+    "topic_name": "Input vs Output Peripherals",
     "difficulty": "easy",
-    "question_en": "4 kg of tea at ₹200/kg is mixed with 6 kg of tea at ₹250/kg. Find the price per kg of the resultant mixture.",
-    "question_hi": "₹200/किग्रा वाली 4 किग्रा चाय को ₹250/किग्रा वाली 6 किग्रा चाय के साथ मिलाया जाता है। परिणामी मिश्रण का प्रति किग्रा मूल्य ज्ञात कीजिए।",
+    "question_en": "Which peripheral among the choices below is strictly an OUTPUT device?",
+    "question_hi": "निम्नलिखित में से कौन-सा उपकरण केवल एक आउटपुट डिवाइस (Output Device) है?",
     "options_en": [
-      "₹225",
-      "₹235",
-      "₹230",
-      "₹220"
+      "MICR (Magnetic Ink Character Reader)",
+      "Trackball",
+      "Plotter",
+      "Light Pen"
     ],
     "options_hi": [
-      "₹225",
-      "₹235",
-      "₹230",
-      "₹220"
+      "MICR",
+      "ट्रैकबॉल",
+      "प्लॉटर (Plotter)",
+      "लाइट पेन"
     ],
     "correct_option": 2,
-    "explanation_en": "Mean price = (4×200 + 6×250) / 10 = (800 + 1500) / 10 = ₹230/kg.",
-    "explanation_hi": "औसत मूल्य = (800 + 1500) / 10 = ₹230 प्रति किग्रा।",
-    "shortcut_en": "200 + 50 × (6/10) = 200 + 30 = ₹230.",
-    "shortcut_hi": "200 + 30 = ₹230।",
-    "formula_text": "Mean Price = (n1P1 + n2P2) / (n1 + n2)",
-    "est_time_sec": 30,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Mixture & Alligation",
-    "topic_name": "Profit Selling Mixture Alligation",
-    "difficulty": "moderate",
-    "question_en": "In what ratio must water (cost ₹0) be mixed with milk costing ₹60/litre so as to gain 25% by selling the mixture at ₹60/litre?",
-    "question_hi": "₹60/लीटर वाले दूध में पानी (लागत ₹0) किस अनुपात में मिलाया जाए कि मिश्रण को ₹60/लीटर पर बेचने पर 25% का लाभ हो?",
-    "options_en": [
-      "1 : 4",
-      "4 : 1",
-      "1 : 5",
-      "1 : 3"
-    ],
-    "options_hi": [
-      "1 : 4",
-      "4 : 1",
-      "1 : 5",
-      "1 : 3"
-    ],
-    "correct_option": 0,
-    "explanation_en": "Asking for Water : Milk (since water is named first). Cost price of mixture = 60 / 1.25 = ₹48/L. By alligation: Water(0) vs Milk(60) around 48 -> Water : Milk = (60-48) : (48-0) = 12 : 48 = 1 : 4.",
-    "explanation_hi": "मिश्रण का क्रय मूल्य = 60 / 1.25 = ₹48। पानी(0) व दूध(60) से अनुपात = (60 - 48) : (48 - 0) = 12 : 48 = 1 : 4।",
-    "shortcut_en": "Profit 25% = 1/4 by free water -> Water : Milk = 1 : 4!",
-    "shortcut_hi": "25% लाभ (= 1/4) मुफ्त पानी से -> पानी : दूध = 1 : 4।",
-    "formula_text": "Water : Milk = Profit% : 100 when sold at Milk CP",
-    "est_time_sec": 45,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Mixture & Alligation",
-    "topic_name": "Adding Water to Shift Ratio",
-    "difficulty": "moderate",
-    "question_en": "A 60-litre mixture has milk and water in the ratio 3 : 2. How much water must be added to make the ratio of milk to water 1 : 1?",
-    "question_hi": "60 लीटर के मिश्रण में दूध और पानी का अनुपात 3 : 2 है। दूध और पानी का अनुपात 1 : 1 करने के लिए इसमें कितना पानी मिलाना होगा?",
-    "options_en": [
-      "15 litres",
-      "10 litres",
-      "18 litres",
-      "12 litres"
-    ],
-    "options_hi": [
-      "15 लीटर",
-      "10 लीटर",
-      "18 लीटर",
-      "12 लीटर"
-    ],
-    "correct_option": 3,
-    "explanation_en": "Initially: Milk = 36 L, Water = 24 L. Milk remains 36 L, so for 1 : 1 ratio Water must also become 36 L -> Add 36 - 24 = 12 litres.",
-    "explanation_hi": "प्रारंभ में दूध = 36 ली, पानी = 24 ली। 1:1 अनुपात हेतु पानी भी 36 ली चाहिए -> मिलाया गया पानी = 36 - 24 = 12 लीटर।",
-    "shortcut_en": "Keep Milk constant (3:2 -> 3:3): add 1 part = 60/5 = 12 L.",
-    "shortcut_hi": "दूध समान (3:2 से 3:3) -> +1 भाग = 12 लीटर।",
-    "formula_text": "Keep unchanged component constant in ratio",
-    "est_time_sec": 40,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Mixture & Alligation",
-    "topic_name": "Acid Concentration Blending",
-    "difficulty": "moderate",
-    "question_en": "How many litres of a 40% alcohol solution must be added to 10 litres of a 25% alcohol solution to make a 30% alcohol solution?",
-    "question_hi": "30% अल्कोहल वाला मिश्रण बनाने के लिए 25% अल्कोहल वाले 10 लीटर घोल में 40% अल्कोहल वाले कितने लीटर घोल मिलाना होगा?",
-    "options_en": [
-      "5 litres",
-      "10 litres",
-      "6 litres",
-      "4 litres"
-    ],
-    "options_hi": [
-      "5 लीटर",
-      "10 लीटर",
-      "6 लीटर",
-      "4 लीटर"
-    ],
-    "correct_option": 0,
-    "explanation_en": "Alligation: Qty(40%) : Qty(25%) = (30 - 25) : (40 - 30) = 5 : 10 = 1 : 2. Since Qty(25%) = 10 L, Qty(40%) = 5 litres.",
-    "explanation_hi": "मिश्रण नियम: 40% व 25% की मात्राओं का अनुपात = (30-25):(40-30) = 1:2। यदि 25% घोल 10 लीटर है, तो 40% घोल = 5 लीटर।",
-    "shortcut_en": "Ratio 1 : 2 -> half of 10 L = 5 L.",
-    "shortcut_hi": "अनुपात 1 : 2 -> 10 का आधा = 5 लीटर।",
-    "formula_text": "Q1 : Q2 = (C2 - C_m) : (C_m - C1)",
-    "est_time_sec": 45,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Mixture & Alligation",
-    "topic_name": "Equal Vessel Blending Ratio",
-    "difficulty": "moderate",
-    "question_en": "Two equal glasses are filled with spirit and water mixtures in ratios 2 : 1 and 3 : 2 respectively. When both are poured into a larger jar, find the new ratio of spirit to water.",
-    "question_hi": "दो समान गिलास स्पिरिट और पानी के मिश्रण से क्रमशः 2 : 1 और 3 : 2 के अनुपात में भरे हैं। दोनों को एक बड़े जार में मिलाने पर स्पिरिट और पानी का नया अनुपात क्या होगा?",
-    "options_en": [
-      "5 : 3",
-      "19 : 11",
-      "17 : 13",
-      "11 : 19"
-    ],
-    "options_hi": [
-      "5 : 3",
-      "19 : 11",
-      "17 : 13",
-      "11 : 19"
-    ],
-    "correct_option": 1,
-    "explanation_en": "Equalize vessel sums (3 and 5 -> LCM = 15): Glass 1 = 10 : 5, Glass 2 = 9 : 6. Combined = (10 + 9) : (5 + 6) = 19 : 11.",
-    "explanation_hi": "दोनों गिलासों का कुल योग समान (15) करने पर: पहला = 10:5, दूसरा = 9:6। मिलाने पर = 19 : 11।",
-    "shortcut_en": "Scale 2:1 (×5 -> 10:5) + 3:2 (×3 -> 9:6) = 19 : 11.",
-    "shortcut_hi": "10:5 + 9:6 = 19 : 11।",
-    "formula_text": "Equalize sum of ratio terms via LCM before adding",
-    "est_time_sec": 45,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Mixture & Alligation",
-    "topic_name": "Alligation in Average Weight / Marks",
-    "difficulty": "moderate",
-    "question_en": "The average salary of all 100 employees in an office is ₹16,000. The average salary of officers is ₹24,000 and that of clerks is ₹14,000. Find the number of officers.",
-    "question_hi": "एक कार्यालय के सभी 100 कर्मचारियों का औसत वेतन ₹16,000 है। अधिकारियों का औसत वेतन ₹24,000 और क्लर्कों का ₹14,000 है। अधिकारियों की संख्या ज्ञात कीजिए।",
-    "options_en": [
-      "25",
-      "30",
-      "20",
-      "80"
-    ],
-    "options_hi": [
-      "25",
-      "30",
-      "20",
-      "80"
-    ],
-    "correct_option": 2,
-    "explanation_en": "Officers : Clerks = (16000 - 14000) : (24000 - 16000) = 2000 : 8000 = 1 : 4. Out of 100, Officers = (1/5) × 100 = 20.",
-    "explanation_hi": "अधिकारी : क्लर्क = (16000-14000) : (24000-16000) = 2:8 = 1:4। कुल 100 में अधिकारी = 100/5 = 20।",
-    "shortcut_en": "Ratio 2 : 8 = 1 : 4 -> 100/5 = 20.",
-    "shortcut_hi": "अनुपात 1 : 4 -> 100 / 5 = 20।",
-    "formula_text": "N_A : N_B = |Mean - B| : |A - Mean|",
-    "est_time_sec": 45,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Mixture & Alligation",
-    "topic_name": "Successive Replacement Formula",
-    "difficulty": "hard",
-    "question_en": "A container holds 80 litres of pure milk. 8 litres of milk is drawn out and replaced with water. This operation is performed once more (twice in total). How much milk remains in the container?",
-    "question_hi": "एक बर्तन में 80 लीटर शुद्ध दूध है। इसमें से 8 लीटर दूध निकालकर पानी भर दिया जाता है। यह प्रक्रिया एक बार और दोहराई जाती है (कुल 2 बार)। बर्तन में कितना दूध शेष बचा है?",
-    "options_en": [
-      "64 litres",
-      "65.2 litres",
-      "72 litres",
-      "64.8 litres"
-    ],
-    "options_hi": [
-      "64 लीटर",
-      "65.2 लीटर",
-      "72 लीटर",
-      "64.8 लीटर"
-    ],
-    "correct_option": 3,
-    "explanation_en": "Remaining Milk = V × (1 - x/V)^n = 80 × (1 - 8/80)² = 80 × (9/10)² = 80 × 0.81 = 64.8 litres.",
-    "explanation_hi": "शेष दूध = 80 × (1 - 8/80)² = 80 × (81/100) = 64.8 लीटर।",
-    "shortcut_en": "80 × (9/10) × (9/10) = 64.8 L.",
-    "shortcut_hi": "80 × 0.9 × 0.9 = 64.8 लीटर।",
-    "formula_text": "Remaining = Total × (1 - Removed / Total)^n",
-    "est_time_sec": 50,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Mixture & Alligation",
-    "topic_name": "Single Draw & Full Replacement",
-    "difficulty": "hard",
-    "question_en": "A vessel is filled with liquid containing 3 parts water and 5 parts syrup. How much of the mixture must be drawn off and replaced with water so that the mixture becomes half water and half syrup?",
-    "question_hi": "एक बर्तन में 3 भाग पानी और 5 भाग सिरप का मिश्रण है। मिश्रण का कितना भाग निकालकर उतना ही पानी मिलाया जाए ताकि मिश्रण में आधा पानी और आधा सिरप हो जाए?",
-    "options_en": [
-      "1/4",
-      "1/5",
-      "1/8",
-      "1/3"
-    ],
-    "options_hi": [
-      "1/4",
-      "1/5",
-      "1/8",
-      "1/3"
-    ],
-    "correct_option": 1,
-    "explanation_en": "Syrup starts at 5/8 and must drop to 1/2 (= 4/8) when replaced by water. Since Syrup reduces from 5 parts to 4 parts, fraction replaced = (5 - 4)/5 = 1/5.",
-    "explanation_hi": "सिरप 5/8 से घटकर 4/8 (= 1/2) करना है। शुद्ध पानी मिलाने पर सिरप 5 से 4 हो रहा है, अतः निकाला गया भाग = (5 - 4)/5 = 1/5।",
-    "shortcut_en": "Target unchanged solute falls 5/8 -> 4/8 => Fraction = (5-4)/5 = 1/5.",
-    "shortcut_hi": "सिरप 5 से 4 होता है -> हटाया गया भाग = (5-4)/5 = 1/5।",
-    "formula_text": "Replaced Fraction = (Initial Fraction - Target Fraction) / Initial Fraction",
-    "est_time_sec": 65,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Average Speed, Trains & Boats",
-    "topic_name": "Train Crossing Pole",
-    "difficulty": "easy",
-    "question_en": "A train 210 metres long is moving at 63 km/h. In how many seconds will it cross a signal post?",
-    "question_hi": "210 मीटर लंबी एक ट्रेन 63 किमी/घंटा की चाल से चल रही है। वह एक सिग्नल पोस्ट को कितने सेकंड में पार करेगी?",
-    "options_en": [
-      "12 seconds",
-      "10 seconds",
-      "14 seconds",
-      "15 seconds"
-    ],
-    "options_hi": [
-      "12 सेकंड",
-      "10 सेकंड",
-      "14 सेकंड",
-      "15 सेकंड"
-    ],
-    "correct_option": 0,
-    "explanation_en": "Speed = 63 × 5/18 = 17.5 m/s. Time = 210 / 17.5 = 12 seconds.",
-    "explanation_hi": "चाल = 63 × 5/18 = 17.5 मी/से। समय = 210 / 17.5 = 12 सेकंड।",
-    "shortcut_en": "(210 × 18) / (63 × 5) = 12 seconds.",
-    "shortcut_hi": "(210 × 18)/(63 × 5) = 12 सेकंड।",
-    "formula_text": "Time = Length / Speed",
-    "est_time_sec": 30,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Average Speed, Trains & Boats",
-    "topic_name": "Downstream-Upstream Boat Speed",
-    "difficulty": "easy",
-    "question_en": "The speed of a boat in still water is 11 km/h and the speed of the river current is 3 km/h. How long will it take to travel 56 km downstream?",
-    "question_hi": "शांत जल में एक नाव की चाल 11 किमी/घंटा और धारा की चाल 3 किमी/घंटा है। धारा के अनुकूल 56 किमी जाने में कितना समय लगेगा?",
-    "options_en": [
-      "5 hours",
-      "7 hours",
-      "4 hours",
-      "3.5 hours"
-    ],
-    "options_hi": [
-      "5 घंटे",
-      "7 घंटे",
-      "4 घंटे",
-      "3.5 घंटे"
-    ],
-    "correct_option": 2,
-    "explanation_en": "Downstream speed = 11 + 3 = 14 km/h. Time = 56 / 14 = 4 hours.",
-    "explanation_hi": "अनुकूल चाल = 11 + 3 = 14 किमी/घंटा। समय = 56 / 14 = 4 घंटे।",
-    "shortcut_en": "56 / (11 + 3) = 4 hours.",
-    "shortcut_hi": "56 / 14 = 4 घंटे।",
-    "formula_text": "Downstream Speed = u + v",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Average Speed, Trains & Boats",
-    "topic_name": "Overall Average Speed Total D / Total T",
-    "difficulty": "easy",
-    "question_en": "A bike travels 120 km in 2 hours and the next 180 km in 3 hours. What is the overall average speed of the bike?",
-    "question_hi": "एक बाइक पहले 120 किमी की दूरी 2 घंटे में और अगले 180 किमी की दूरी 3 घंटे में तय करती है। बाइक की कुल औसत चाल क्या है?",
-    "options_en": [
-      "55 km/h",
-      "65 km/h",
-      "50 km/h",
-      "60 km/h"
-    ],
-    "options_hi": [
-      "55 किमी/घंटा",
-      "65 किमी/घंटा",
-      "50 किमी/घंटा",
-      "60 किमी/घंटा"
-    ],
-    "correct_option": 3,
-    "explanation_en": "Average Speed = Total Distance / Total Time = (120 + 180) / (2 + 3) = 300 / 5 = 60 km/h.",
-    "explanation_hi": "औसत चाल = कुल दूरी / कुल समय = 300 / 5 = 60 किमी/घंटा।",
-    "shortcut_en": "300 / 5 = 60 km/h.",
-    "shortcut_hi": "300 / 5 = 60 किमी/घंटा।",
-    "formula_text": "Average Speed = Total Distance / Total Time",
+    "explanation_en": "A Plotter prints high-precision vector engineering drawings and maps onto paper (Output); MICR, Trackball, and Light Pen are Input devices.",
+    "explanation_hi": "प्लॉटर (Plotter) बड़े इंजीनियरिंग नक्शे व ग्राफिक्स प्रिंट करने वाला आउटपुट डिवाइस है, जबकि MICR, ट्रैकबॉल व लाइट पेन इनपुट डिवाइस हैं।",
+    "shortcut_en": "Plotter = Large Vector Output; MICR/OCR/Trackball = Input.",
+    "shortcut_hi": "प्लॉटर = आउटपुट डिवाइस।",
+    "formula_text": "I/O Peripheral Devices",
     "est_time_sec": 20,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
@@ -455,67 +105,32 @@
     ]
   },
   {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Average Speed, Trains & Boats",
-    "topic_name": "Three Equal Segments Harmonic Mean",
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Computer Fundamentals & Memory",
+    "topic_name": "Memory Speed Hierarchy",
     "difficulty": "moderate",
-    "question_en": "A car covers three equal stretches at speeds of 20 km/h, 30 km/h, and 60 km/h respectively. Find the average speed for the whole journey.",
-    "question_hi": "एक कार तीन समान दूरियाँ क्रमशः 20 किमी/घंटा, 30 किमी/घंटा और 60 किमी/घंटा की चाल से तय करती है। पूरी यात्रा की औसत चाल ज्ञात कीजिए।",
+    "question_en": "Arrange the following memory types from FASTEST access speed to SLOWEST access speed: Registers, RAM, Cache, SSD.",
+    "question_hi": "निम्न मेमोरी प्रकारों को सबसे तेज (Fastest) से सबसे धीमी (Slowest) एक्सेस गति के क्रम में व्यवस्थित कीजिए: Registers, RAM, Cache, SSD।",
     "options_en": [
-      "36.67 km/h",
-      "30 km/h",
-      "35 km/h",
-      "32 km/h"
+      "CPU Registers > Cache > RAM > SSD",
+      "Cache > CPU Registers > RAM > SSD",
+      "RAM > Cache > CPU Registers > SSD",
+      "CPU Registers > RAM > Cache > SSD"
     ],
     "options_hi": [
-      "36.67 किमी/घंटा",
-      "30 किमी/घंटा",
-      "35 किमी/घंटा",
-      "32 किमी/घंटा"
-    ],
-    "correct_option": 1,
-    "explanation_en": "Assume each stretch = LCM(20, 30, 60) = 60 km. Total distance = 180 km; Total time = 3 + 2 + 1 = 6 hours. Avg speed = 180 / 6 = 30 km/h.",
-    "explanation_hi": "प्रत्येक भाग की दूरी 60 किमी मानें: कुल दूरी = 180 किमी, कुल समय = 3+2+1 = 6 घंटे। औसत चाल = 180 / 6 = 30 किमी/घंटा।",
-    "shortcut_en": "3 / (1/20 + 1/30 + 1/60) = 3 / (6/60) = 30 km/h.",
-    "shortcut_hi": "180 / (3 + 2 + 1) = 30 किमी/घंटा।",
-    "formula_text": "Harmonic Mean of 3 equal distances = 3xyz / (xy + yz + zx)",
-    "est_time_sec": 40,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Average Speed, Trains & Boats",
-    "topic_name": "Train Overtaking Same-Direction Train",
-    "difficulty": "moderate",
-    "question_en": "A train 200 m long moving at 72 km/h overtakes a goods train 250 m long moving in the SAME direction at 36 km/h. How long does the faster train take to completely pass the goods train?",
-    "question_hi": "72 किमी/घंटा की चाल से चल रही 200 मीटर लंबी ट्रेन, उसी दिशा में 36 किमी/घंटा की चाल से चल रही 250 मीटर लंबी मालगाड़ी को पूरी तरह पार करने में कितना समय लेगी?",
-    "options_en": [
-      "45 seconds",
-      "15 seconds",
-      "30 seconds",
-      "50 seconds"
-    ],
-    "options_hi": [
-      "45 सेकंड",
-      "15 सेकंड",
-      "30 सेकंड",
-      "50 सेकंड"
+      "CPU रजिस्टर > कैश मेमोरी > RAM > SSD",
+      "कैश > रजिस्टर > RAM > SSD",
+      "RAM > कैश > रजिस्टर > SSD",
+      "रजिस्टर > RAM > कैश > SSD"
     ],
     "correct_option": 0,
-    "explanation_en": "Total distance = 200 + 250 = 450 m. Same-direction relative speed = 72 - 36 = 36 km/h = 10 m/s. Time = 450 / 10 = 45 seconds.",
-    "explanation_hi": "कुल दूरी = 450 मीटर। समान दिशा सापेक्ष चाल = 72 - 36 = 36 किमी/घंटा = 10 मी/से। समय = 450 / 10 = 45 सेकंड।",
-    "shortcut_en": "450 / 10 = 45 s.",
-    "shortcut_hi": "450 / 10 = 45 सेकंड।",
-    "formula_text": "Time = (L1 + L2) / (S1 - S2) (Same Direction)",
-    "est_time_sec": 45,
+    "explanation_en": "Memory speed drops (and capacity rises) moving away from the ALU: Registers (inside CPU) > Cache (L1/L2/L3 SRAM) > Main RAM (DRAM) > Secondary Storage (SSD/HDD).",
+    "explanation_hi": "गति का घटता क्रम: CPU रजिस्टर (सर्वाधिक तेज) > कैश (SRAM) > मुख्य मेमोरी (RAM) > द्वितीयक भंडारण (SSD)।",
+    "shortcut_en": "Fastest to Slowest: Registers > Cache > RAM > SSD.",
+    "shortcut_hi": "सबसे तेज रजिस्टर -> कैश -> RAM -> SSD।",
+    "formula_text": "Speed ↑ as Distance from CPU ↓",
+    "est_time_sec": 25,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "ssc-cgl",
@@ -525,206 +140,31 @@
     ]
   },
   {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Average Speed, Trains & Boats",
-    "topic_name": "Boat Round Trip Fixed Time",
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Computer Fundamentals & Memory",
+    "topic_name": "Computer Generations & Technology",
     "difficulty": "moderate",
-    "question_en": "A man can row at 6 km/h in still water. If the river flows at 2 km/h, it takes him 3 hours to row to a place and come back. How far is that place?",
-    "question_hi": "एक व्यक्ति शांत जल में 6 किमी/घंटा की चाल से नाव चला सकता है। यदि नदी का प्रवाह 2 किमी/घंटा है और उसे एक स्थान तक जाकर वापस आने में 3 घंटे लगते हैं, तो वह स्थान कितनी दूर है?",
+    "question_en": "Which switching hardware component defined Second-Generation computers (1956–1963), replacing bulky Vacuum Tubes?",
+    "question_hi": "द्वितीय पीढ़ी (Second Generation) के कंप्यूटरों में वैक्यूम ट्यूब के स्थान पर किस प्रमुख हार्डवेयर घटक का उपयोग किया गया था?",
     "options_en": [
-      "9 km",
-      "6 km",
-      "12 km",
-      "8 km"
+      "Integrated Circuits (ICs)",
+      "VLSI Microprocessors",
+      "Magnetic Relay Coils",
+      "Transistors"
     ],
     "options_hi": [
-      "9 किमी",
-      "6 किमी",
-      "12 किमी",
-      "8 किमी"
+      "इंटीग्रेटेड सर्किट (IC)",
+      "VLSI माइक्रोप्रोसेसर",
+      "मैग्नेटिक रिले",
+      "ट्रांजिस्टर (Transistors)"
     ],
     "correct_option": 3,
-    "explanation_en": "Downstream = 8 km/h, Upstream = 4 km/h. D/8 + D/4 = 3 -> 3D/8 = 3 -> D = 8 km.",
-    "explanation_hi": "अनुकूल चाल = 8, प्रतिकूल = 4। D/8 + D/4 = 3 -> 3D/8 = 3 -> D = 8 किमी।",
-    "shortcut_en": "D = T × (u² - v²) / (2u) = 3 × (36 - 4) / 12 = 8 km.",
-    "shortcut_hi": "D = 3 × (36 - 4) / 12 = 8 किमी।",
-    "formula_text": "D = T_total × (u² - v²) / (2u)",
-    "est_time_sec": 45,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Average Speed, Trains & Boats",
-    "topic_name": "Train Crossing Moving Man",
-    "difficulty": "moderate",
-    "question_en": "A 150 m long train passes a jogger running at 6 km/h in the OPPOSITE direction in 6 seconds. Find the speed of the train.",
-    "question_hi": "150 मीटर लंबी एक ट्रेन विपरीत दिशा में 6 किमी/घंटा की चाल से दौड़ रहे एक व्यक्ति को 6 सेकंड में पार करती है। ट्रेन की चाल ज्ञात कीजिए।",
-    "options_en": [
-      "90 km/h",
-      "84 km/h",
-      "96 km/h",
-      "78 km/h"
-    ],
-    "options_hi": [
-      "90 किमी/घंटा",
-      "84 किमी/घंटा",
-      "96 किमी/घंटा",
-      "78 किमी/घंटा"
-    ],
-    "correct_option": 1,
-    "explanation_en": "Relative speed = 150/6 = 25 m/s = 25 × 18/5 = 90 km/h. Since opposite directions add speeds, Train speed = 90 - 6 = 84 km/h.",
-    "explanation_hi": "सापेक्ष चाल = 150/6 = 25 मी/से = 90 किमी/घंटा। विपरीत दिशा होने से ट्रेन की चाल = 90 - 6 = 84 किमी/घंटा।",
-    "shortcut_en": "150/6 = 25 m/s = 90 km/h -> 90 - 6 = 84 km/h.",
-    "shortcut_hi": "90 - 6 = 84 किमी/घंटा।",
-    "formula_text": "Opposite Relative Speed = S_train + S_man",
-    "est_time_sec": 45,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Average Speed, Trains & Boats",
-    "topic_name": "Two Trains Meeting & Remaining Time Formula",
-    "difficulty": "moderate",
-    "question_en": "A train starts from P towards Q and another from Q towards P simultaneously. After passing each other, they take 9 hours and 16 hours respectively to reach Q and P. If the first train travels at 48 km/h, find the speed of the second train.",
-    "question_hi": "दो ट्रेनें क्रमशः P से Q और Q से P की ओर एक साथ चलती हैं। एक-दूसरे को पार करने के बाद वे क्रमशः 9 घंटे और 16 घंटे में गंतव्य पर पहुँचती हैं। यदि पहली ट्रेन की चाल 48 किमी/घंटा है, तो दूसरी ट्रेन की चाल ज्ञात कीजिए।",
-    "options_en": [
-      "32 km/h",
-      "64 km/h",
-      "36 km/h",
-      "40 km/h"
-    ],
-    "options_hi": [
-      "32 किमी/घंटा",
-      "64 किमी/घंटा",
-      "36 किमी/घंटा",
-      "40 किमी/घंटा"
-    ],
-    "correct_option": 2,
-    "explanation_en": "S1 / S2 = √(t2 / t1) -> 48 / S2 = √(16/9) = 4/3 -> S2 = 48 × 3/4 = 36 km/h.",
-    "explanation_hi": "सूत्र S1/S2 = √(t2/t1) से 48/S2 = √(16/9) = 4/3 -> S2 = 36 किमी/घंटा।",
-    "shortcut_en": "48 / S2 = 4 / 3 -> S2 = 36 km/h.",
-    "shortcut_hi": "48 / S2 = 4 / 3 -> 36 किमी/घंटा।",
-    "formula_text": "S1 / S2 = √(t2 / t1)",
-    "est_time_sec": 45,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Average Speed, Trains & Boats",
-    "topic_name": "Two-Platform Crossing Speed & Length",
-    "difficulty": "hard",
-    "question_en": "A train running at constant speed crosses a 120 m long bridge in 18 seconds and a 200 m long platform in 22 seconds. Find the length of the train.",
-    "question_hi": "एक निश्चित चाल से चल रही ट्रेन 120 मीटर लंबे पुल को 18 सेकंड में और 200 मीटर लंबे प्लेटफॉर्म को 22 सेकंड में पार करती है। ट्रेन की लंबाई ज्ञात कीजिए।",
-    "options_en": [
-      "240 m",
-      "200 m",
-      "220 m",
-      "260 m"
-    ],
-    "options_hi": [
-      "240 मीटर",
-      "200 मीटर",
-      "220 मीटर",
-      "260 मीटर"
-    ],
-    "correct_option": 0,
-    "explanation_en": "Extra 80 m takes extra 4 s -> Speed = 80/4 = 20 m/s. Distance in 18 s = L + 120 = 20 × 18 = 360 -> Train length L = 360 - 120 = 240 m.",
-    "explanation_hi": "अतिरिक्त 80 मीटर दूरी तय करने में 4 सेकंड लगे -> चाल = 20 मी/से। 18 सेकंड में तय दूरी = 360 -> ट्रेन की लंबाई = 360 - 120 = 240 मीटर।",
-    "shortcut_en": "Speed = (200-120)/(22-18) = 20 m/s -> L = 20×18 - 120 = 240 m.",
-    "shortcut_hi": "चाल = 80/4 = 20 मी/से -> लंबाई = 360 - 120 = 240 मी।",
-    "formula_text": "Speed = (P2 - P1) / (T2 - T1)",
-    "est_time_sec": 60,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Average Speed, Trains & Boats",
-    "topic_name": "Circular Track Meeting Time",
-    "difficulty": "hard",
-    "question_en": "Two runners start simultaneously from the same point on a 600 m circular track running in OPPOSITE directions at speeds of 6 m/s and 4 m/s. When will they meet for the very first time?",
-    "question_hi": "दो धावक 600 मीटर के वृत्ताकार ट्रैक पर एक ही बिंदु से एक साथ विपरीत दिशाओं में 6 मी/से और 4 मी/से की चाल से दौड़ना शुरू करते हैं। वे पहली बार कितने समय बाद मिलेंगे?",
-    "options_en": [
-      "300 seconds",
-      "100 seconds",
-      "60 seconds",
-      "75 seconds"
-    ],
-    "options_hi": [
-      "300 सेकंड",
-      "100 सेकंड",
-      "60 सेकंड",
-      "75 सेकंड"
-    ],
-    "correct_option": 2,
-    "explanation_en": "In opposite directions around a track, first meeting happens when combined distance equals 1 lap = 600 m. Relative speed = 6 + 4 = 10 m/s -> Time = 600 / 10 = 60 seconds.",
-    "explanation_hi": "विपरीत दिशाओं में पहली मुलाकात के लिए सापेक्ष चाल = 6 + 4 = 10 मी/से। समय = 600 / 10 = 60 सेकंड।",
-    "shortcut_en": "Track / (S1 + S2) = 600 / 10 = 60 s.",
-    "shortcut_hi": "600 / (6 + 4) = 60 सेकंड।",
-    "formula_text": "First Meeting on Circular Track = Track Length / Relative Speed",
-    "est_time_sec": 40,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Geometry: Triangles & Circles",
-    "topic_name": "Interior Angles Ratio of Triangle",
-    "difficulty": "easy",
-    "question_en": "The angles of a triangle are in the ratio 2 : 3 : 4. Find the measure of the largest angle.",
-    "question_hi": "एक त्रिभुज के कोणों का अनुपात 2 : 3 : 4 है। सबसे बड़े कोण का माप ज्ञात कीजिए।",
-    "options_en": [
-      "60°",
-      "90°",
-      "80°",
-      "100°"
-    ],
-    "options_hi": [
-      "60°",
-      "90°",
-      "80°",
-      "100°"
-    ],
-    "correct_option": 2,
-    "explanation_en": "2 + 3 + 4 = 9 parts = 180° -> 1 part = 20°. Largest angle = 4 × 20° = 80°.",
-    "explanation_hi": "9 भाग = 180° -> 1 भाग = 20°। सबसे बड़ा कोण = 4 × 20° = 80°।",
-    "shortcut_en": "(4 / 9) × 180° = 80°.",
-    "shortcut_hi": "(4 / 9) × 180° = 80°।",
-    "formula_text": "Sum of interior angles of a triangle = 180°",
+    "explanation_en": "5 Generations: 1st = Vacuum Tubes, 2nd = Transistors, 3rd = ICs, 4th = Microprocessors (VLSI), 5th = ULSI & AI.",
+    "explanation_hi": "कंप्यूटर की पीढ़ियाँ: प्रथम=वैक्यूम ट्यूब, द्वितीय=ट्रांजिस्टर, तृतीय=IC चिप, चतुर्थ=माइक्रोप्रोसेसर (VLSI), पंचम=AI/ULSI।",
+    "shortcut_en": "1:Vacuum -> 2:Transistor -> 3:IC -> 4:Microprocessor -> 5:AI/ULSI.",
+    "shortcut_hi": "द्वितीय पीढ़ी = ट्रांजिस्टर।",
+    "formula_text": "Five Generations of Computers",
     "est_time_sec": 20,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
@@ -735,31 +175,31 @@
     ]
   },
   {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Geometry: Triangles & Circles",
-    "topic_name": "Supplementary & Complementary Angles",
-    "difficulty": "easy",
-    "question_en": "An angle is 30° more than its complement. Find the measure of the angle.",
-    "question_hi": "एक कोण अपने पूरक कोण (Complement) से 30° अधिक है। उस कोण का माप ज्ञात कीजिए।",
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Computer Fundamentals & Memory",
+    "topic_name": "SRAM vs DRAM Distinction",
+    "difficulty": "moderate",
+    "question_en": "Which type of RAM uses flip-flop transistor circuits, does NOT require constant refreshing, and is used to manufacture CPU Cache memory?",
+    "question_hi": "किस प्रकार की RAM फ्लिप-फ्लॉप सर्किट का उपयोग करती है, जिसे बार-बार रिफ्रेश करने की आवश्यकता नहीं होती और जिससे CPU कैश मेमोरी बनाई जाती है?",
     "options_en": [
-      "60°",
-      "45°",
-      "75°",
-      "50°"
+      "SRAM (Static RAM)",
+      "DRAM (Dynamic RAM)",
+      "PROM (Programmable ROM)",
+      "DDR4 SDRAM"
     ],
     "options_hi": [
-      "60°",
-      "45°",
-      "75°",
-      "50°"
+      "SRAM (स्टैटिक रैम)",
+      "DRAM (डायनामिक रैम)",
+      "PROM",
+      "DDR4 SDRAM"
     ],
     "correct_option": 0,
-    "explanation_en": "Let angle = x, complement = 90 - x. Given x - (90 - x) = 30 -> 2x = 120 -> x = 60°.",
-    "explanation_hi": "x - (90 - x) = 30 -> 2x = 120 -> x = 60°।",
-    "shortcut_en": "(90 + 30)/2 = 60°.",
-    "shortcut_hi": "(90 + 30)/2 = 60°।",
-    "formula_text": "Complementary sum = 90° | Supplementary sum = 180°",
+    "explanation_en": "SRAM holds data in flip-flops (faster, costlier, no refresh cycle needed -> Cache), whereas DRAM stores bits in tiny capacitors needing periodic refreshing -> main RAM.",
+    "explanation_hi": "SRAM (स्टैटिक रैम) ट्रांजिस्टर फ्लिप-फ्लॉप से बनती है और रिफ्रेश के बिना तेज गति देती है, इसलिए CPU कैश में इसका उपयोग होता है।",
+    "shortcut_en": "Cache = SRAM (Static, Flip-Flop, No Refresh); Main RAM = DRAM (Capacitor).",
+    "shortcut_hi": "CPU कैश = SRAM।",
+    "formula_text": "SRAM (Cache) vs DRAM (Main Memory)",
     "est_time_sec": 25,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
@@ -770,66 +210,31 @@
     ]
   },
   {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Geometry: Triangles & Circles",
-    "topic_name": "Angle Subtended at Centre vs Circumference",
-    "difficulty": "easy",
-    "question_en": "A chord AB subtends an angle of 110° at the centre O of a circle. What angle does chord AB subtend at any point C on the major arc?",
-    "question_hi": "एक वृत्त की जीवा AB केंद्र O पर 110° का कोण बनाती है। दीर्घ चाप पर स्थित किसी बिंदु C पर जीवा AB कितना कोण बनाएगी?",
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Computer Fundamentals & Memory",
+    "topic_name": "Binary Number Conversion",
+    "difficulty": "moderate",
+    "question_en": "What is the decimal (base-10) equivalent of the binary number (101101)2?",
+    "question_hi": "बाइनरी संख्या (101101)2 का दशमलव (Decimal) मान क्या होगा?",
     "options_en": [
-      "110°",
-      "55°",
-      "70°",
-      "220°"
+      "41",
+      "45",
+      "43",
+      "47"
     ],
     "options_hi": [
-      "110°",
-      "55°",
-      "70°",
-      "220°"
+      "41",
+      "45",
+      "43",
+      "47"
     ],
     "correct_option": 1,
-    "explanation_en": "The angle subtended at the centre is twice the angle at any point on the remaining arc: ∠ACB = 110° / 2 = 55°.",
-    "explanation_hi": "केंद्र पर बना कोण शेष परिधि पर बने कोण का दोगुना होता है, अतः ∠ACB = 110° / 2 = 55°।",
-    "shortcut_en": "Circumference Angle = Centre Angle / 2 = 55°.",
-    "shortcut_hi": "परिधि कोण = 110° / 2 = 55°।",
-    "formula_text": "∠AOB = 2 × ∠ACB",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Geometry: Triangles & Circles",
-    "topic_name": "Cyclic Quadrilateral Opposite Angles",
-    "difficulty": "moderate",
-    "question_en": "ABCD is a cyclic quadrilateral. If ∠A = 78° and ∠B = 105°, find the sum of ∠C + ∠D.",
-    "question_hi": "ABCD एक चक्रीय चतुर्भुज (Cyclic Quadrilateral) है। यदि ∠A = 78° और ∠B = 105° है, तो ∠C + ∠D का मान ज्ञात कीजिए।",
-    "options_en": [
-      "183°",
-      "175°",
-      "180°",
-      "177°"
-    ],
-    "options_hi": [
-      "183°",
-      "175°",
-      "180°",
-      "177°"
-    ],
-    "correct_option": 3,
-    "explanation_en": "Opposite angles of a cyclic quadrilateral sum to 180°: ∠C = 180 - 78 = 102°, ∠D = 180 - 105 = 75°. Thus ∠C + ∠D = 102° + 75° = 177°.",
-    "explanation_hi": "चक्रीय चतुर्भुज के सम्मुख कोणों का योग 180° होता है: ∠C=102°, ∠D=75° -> योग = 177°।",
-    "shortcut_en": "360 - (78 + 105) = 360 - 183 = 177°.",
-    "shortcut_hi": "360° - 183° = 177°।",
-    "formula_text": "Cyclic Quad: ∠A + ∠C = 180° & ∠B + ∠D = 180°",
+    "explanation_en": "(101101)2 = 1×32 + 0×16 + 1×8 + 1×4 + 0×2 + 1×1 = 32 + 8 + 4 + 1 = 45.",
+    "explanation_hi": "(101101)2 = 32 + 0 + 8 + 4 + 0 + 1 = 45।",
+    "shortcut_en": "Powers of 2: 32 + 8 + 4 + 1 = 45.",
+    "shortcut_hi": "32 + 8 + 4 + 1 = 45।",
+    "formula_text": "Σ bit_i × 2^i",
     "est_time_sec": 30,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
@@ -840,416 +245,31 @@
     ]
   },
   {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Geometry: Triangles & Circles",
-    "topic_name": "Chord Distance from Circle Centre",
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Computer Fundamentals & Memory",
+    "topic_name": "CPU Fetch-Decode-Execute Components",
     "difficulty": "moderate",
-    "question_en": "A chord of length 24 cm is drawn in a circle of radius 13 cm. Find the perpendicular distance of the chord from the centre.",
-    "question_hi": "13 सेमी त्रिज्या वाले एक वृत्त में 24 सेमी लंबी जीवा खींची जाती है। केंद्र से जीवा की लंबवत दूरी ज्ञात कीजिए।",
+    "question_en": "Within a CPU, which component fetches instructions from memory, decodes them, and generates timing/control signals to direct all units?",
+    "question_hi": "CPU के भीतर कौन-सा भाग मेमोरी से निर्देश लाकर उन्हें डिकोड करता है और सभी इकाइयों के लिए नियंत्रण संकेत (Control Signals) उत्पन्न करता है?",
     "options_en": [
-      "7 cm",
-      "6 cm",
-      "5 cm",
-      "8 cm"
+      "Arithmetic Logic Unit (ALU)",
+      "EEPROM Array",
+      "Control Unit (CU)",
+      "CMOS Battery"
     ],
     "options_hi": [
-      "7 सेमी",
-      "6 सेमी",
-      "5 सेमी",
-      "8 सेमी"
+      "ALU",
+      "EEPROM ऐरे",
+      "कंट्रोल यूनिट (CU)",
+      "CMOS बैटरी"
     ],
     "correct_option": 2,
-    "explanation_en": "Perpendicular from centre bisects the chord into 12 cm halves. Distance = √(13² - 12²) = 5 cm.",
-    "explanation_hi": "केंद्र से डाला गया लंब जीवा को समद्विभाजित (12 सेमी) करता है। दूरी = √(13² - 12²) = 5 सेमी।",
-    "shortcut_en": "5-12-13 triplet -> distance = 5 cm.",
-    "shortcut_hi": "5-12-13 त्रिक से दूरी = 5 सेमी।",
-    "formula_text": "d = √(r² - (L/2)²)",
-    "est_time_sec": 35,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Geometry: Triangles & Circles",
-    "topic_name": "Similar Triangles Area & Side Ratio",
-    "difficulty": "moderate",
-    "question_en": "Triangles ΔABC and ΔPQR are similar, and the ratio of their areas is 16 : 49. If BC = 8 cm, find the corresponding side QR.",
-    "question_hi": "त्रिभुज ΔABC और ΔPQR समरूप हैं तथा उनके क्षेत्रफलों का अनुपात 16 : 49 है। यदि BC = 8 सेमी है, तो संगत भुजा QR की लंबाई ज्ञात कीजिए।",
-    "options_en": [
-      "12 cm",
-      "14 cm",
-      "16 cm",
-      "24.5 cm"
-    ],
-    "options_hi": [
-      "12 सेमी",
-      "14 सेमी",
-      "16 सेमी",
-      "24.5 सेमी"
-    ],
-    "correct_option": 1,
-    "explanation_en": "Ratio of sides = √(16 / 49) = 4 / 7. So BC / QR = 4 / 7 -> 8 / QR = 4 / 7 -> QR = 14 cm.",
-    "explanation_hi": "भुजाओं का अनुपात = √(16/49) = 4/7। अतः 8 / QR = 4/7 -> QR = 14 सेमी।",
-    "shortcut_en": "Side ratio 4:7 -> 8 becomes 14 cm.",
-    "shortcut_hi": "भुजा अनुपात 4:7 -> QR = 14 सेमी।",
-    "formula_text": "Area1 / Area2 = (Side1 / Side2)²",
-    "est_time_sec": 35,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Geometry: Triangles & Circles",
-    "topic_name": "Incentre Angle Theorem",
-    "difficulty": "moderate",
-    "question_en": "In ΔABC, the internal bisectors of ∠B and ∠C meet at the incentre I. If ∠A = 68°, find ∠BIC.",
-    "question_hi": "ΔABC में ∠B और ∠C के आंतरिक समद्विभाजक अंतःकेंद्र I पर मिलते हैं। यदि ∠A = 68° है, तो ∠BIC ज्ञात कीजिए।",
-    "options_en": [
-      "112°",
-      "136°",
-      "104°",
-      "124°"
-    ],
-    "options_hi": [
-      "112°",
-      "136°",
-      "104°",
-      "124°"
-    ],
-    "correct_option": 3,
-    "explanation_en": "Internal angle bisector formula: ∠BIC = 90° + ∠A/2 = 90° + 34° = 124°.",
-    "explanation_hi": "अंतःकेंद्र कोण सूत्र: ∠BIC = 90° + ∠A/2 = 90° + 34° = 124°।",
-    "shortcut_en": "90 + 68/2 = 90 + 34 = 124°.",
-    "shortcut_hi": "90° + 34° = 124°।",
-    "formula_text": "Incentre: ∠BIC = 90° + ∠A/2 | Excentre: 90° - ∠A/2",
-    "est_time_sec": 30,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Geometry: Triangles & Circles",
-    "topic_name": "External Tangent Length from Point",
-    "difficulty": "moderate",
-    "question_en": "From an external point P at a distance of 17 cm from the centre O of a circle, a tangent PT of length 15 cm is drawn. Find the radius of the circle.",
-    "question_hi": "एक वृत्त के केंद्र O से 17 सेमी दूर स्थित बाह्य बिंदु P से 15 सेमी लंबी स्पर्श रेखा PT खींची जाती है। वृत्त की त्रिज्या ज्ञात कीजिए।",
-    "options_en": [
-      "8 cm",
-      "6 cm",
-      "10 cm",
-      "9 cm"
-    ],
-    "options_hi": [
-      "8 सेमी",
-      "6 सेमी",
-      "10 सेमी",
-      "9 सेमी"
-    ],
-    "correct_option": 0,
-    "explanation_en": "Radius OT is perpendicular to tangent PT at T, forming right triangle OTP. Radius = √(17² - 15²) = √64 = 8 cm.",
-    "explanation_hi": "त्रिज्या स्पर्श रेखा पर लंब होती है। अतः त्रिज्या = √(17² - 15²) = 8 सेमी।",
-    "shortcut_en": "8-15-17 triplet -> Radius = 8 cm.",
-    "shortcut_hi": "8-15-17 त्रिक -> त्रिज्या = 8 सेमी।",
-    "formula_text": "OP² = OT² + PT² (∠OTP = 90°)",
-    "est_time_sec": 35,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Geometry: Triangles & Circles",
-    "topic_name": "Direct Common Tangent of Two Circles",
-    "difficulty": "hard",
-    "question_en": "Two circles of radii 9 cm and 4 cm touch each other externally. Find the length of their direct common tangent.",
-    "question_hi": "9 सेमी और 4 सेमी त्रिज्या वाले दो वृत्त एक-दूसरे को बाह्य रूप से स्पर्श करते हैं। उनकी उभयनिष्ठ अनुस्पर्श रेखा (Direct Common Tangent) की लंबाई ज्ञात कीजिए।",
-    "options_en": [
-      "13 cm",
-      "12 cm",
-      "10 cm",
-      "15 cm"
-    ],
-    "options_hi": [
-      "13 सेमी",
-      "12 सेमी",
-      "10 सेमी",
-      "15 सेमी"
-    ],
-    "correct_option": 1,
-    "explanation_en": "When two circles of radii R and r touch externally, Direct Common Tangent length = 2√(Rr) = 2√(9 × 4) = 2 × 6 = 12 cm.",
-    "explanation_hi": "जब दो वृत्त बाह्य रूप से स्पर्श करें, तो उभयनिष्ठ अनुस्पर्श रेखा = 2√(Rr) = 2√36 = 12 सेमी।",
-    "shortcut_en": "2 × √(9 × 4) = 2 × 6 = 12 cm.",
-    "shortcut_hi": "2√(9×4) = 12 सेमी।",
-    "formula_text": "Direct Common Tangent (touching externally) = 2√(R × r)",
-    "est_time_sec": 45,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Geometry: Triangles & Circles",
-    "topic_name": "Intersecting Secant-Tangent Power of Point",
-    "difficulty": "hard",
-    "question_en": "A tangent PT and a secant PAB are drawn from an external point P to a circle. If PT = 12 cm and PA = 8 cm, find the length of chord AB.",
-    "question_hi": "एक बाह्य बिंदु P से वृत्त पर एक स्पर्श रेखा PT और एक छेदक रेखा PAB खींची गई है। यदि PT = 12 सेमी और PA = 8 सेमी है, तो जीवा AB की लंबाई ज्ञात कीजिए।",
-    "options_en": [
-      "18 cm",
-      "12 cm",
-      "9 cm",
-      "10 cm"
-    ],
-    "options_hi": [
-      "18 सेमी",
-      "12 सेमी",
-      "9 सेमी",
-      "10 सेमी"
-    ],
-    "correct_option": 3,
-    "explanation_en": "By Tangent-Secant Theorem: PT² = PA × PB -> 12² = 8 × PB -> PB = 144 / 8 = 18 cm. Hence chord AB = PB - PA = 18 - 8 = 10 cm.",
-    "explanation_hi": "स्पर्श-छेदक प्रमेय से: PT² = PA × PB -> 144 = 8 × PB -> PB = 18 सेमी। जीवा AB = 18 - 8 = 10 सेमी।",
-    "shortcut_en": "PB = 144 / 8 = 18 -> AB = 18 - 8 = 10 cm.",
-    "shortcut_hi": "PB = 144/8 = 18 -> AB = 10 सेमी।",
-    "formula_text": "PT² = PA × PB (where PB = PA + AB)",
-    "est_time_sec": 55,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Data Interpretation & Statistics",
-    "topic_name": "Median of Ungrouped Data",
-    "difficulty": "easy",
-    "question_en": "Find the median of the observations: 14, 9, 22, 18, 7, 25, 11.",
-    "question_hi": "दिए गए आँकड़ों की माध्यिका (Median) ज्ञात कीजिए: 14, 9, 22, 18, 7, 25, 11।",
-    "options_en": [
-      "14",
-      "18",
-      "11",
-      "15"
-    ],
-    "options_hi": [
-      "14",
-      "18",
-      "11",
-      "15"
-    ],
-    "correct_option": 0,
-    "explanation_en": "Arrange in ascending order: 7, 9, 11, 14, 18, 22, 25. The 4th (middle) observation is 14.",
-    "explanation_hi": "आरोही क्रम: 7, 9, 11, 14, 18, 22, 25। बीच की (चौथी) संख्या 14 है।",
-    "shortcut_en": "Sort first -> 4th of 7 items = 14.",
-    "shortcut_hi": "क्रम से सजाने पर मध्य पद = 14।",
-    "formula_text": "Median (odd n) = Value at [(n+1)/2]th position after sorting",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Data Interpretation & Statistics",
-    "topic_name": "Mode & Range Identification",
-    "difficulty": "easy",
-    "question_en": "Find the sum of the Mode and Range of the dataset: 4, 8, 6, 8, 12, 8, 15, 6.",
-    "question_hi": "आँकड़ों 4, 8, 6, 8, 12, 8, 15, 6 के बहुलक (Mode) और परिसर (Range) का योगफल ज्ञात कीजिए।",
-    "options_en": [
-      "11",
-      "19",
-      "17",
-      "20"
-    ],
-    "options_hi": [
-      "11",
-      "19",
-      "17",
-      "20"
-    ],
-    "correct_option": 1,
-    "explanation_en": "Mode (most frequent) = 8 (appears 3 times). Range = Max - Min = 15 - 4 = 11. Sum = 8 + 11 = 19.",
-    "explanation_hi": "बहुलक = 8 (सर्वाधिक 3 बार), परिसर = 15 - 4 = 11। योग = 8 + 11 = 19।",
-    "shortcut_en": "8 + (15 - 4) = 19.",
-    "shortcut_hi": "8 + 11 = 19।",
-    "formula_text": "Range = Max - Min | Mode = Highest Frequency Term",
-    "est_time_sec": 30,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Data Interpretation & Statistics",
-    "topic_name": "Pie Chart Degree to Percent Conversion",
-    "difficulty": "easy",
-    "question_en": "In a family monthly expenditure pie chart, Education occupies a central angle of 54°. What percentage of the total expenditure is spent on Education?",
-    "question_hi": "एक परिवार के मासिक व्यय के पाई चार्ट में शिक्षा का केंद्रीय कोण 54° है। कुल व्यय का कितना प्रतिशत शिक्षा पर खर्च होता है?",
-    "options_en": [
-      "18%",
-      "12%",
-      "15%",
-      "20%"
-    ],
-    "options_hi": [
-      "18%",
-      "12%",
-      "15%",
-      "20%"
-    ],
-    "correct_option": 2,
-    "explanation_en": "Percentage = (54° / 360°) × 100 = 15%.",
-    "explanation_hi": "प्रतिशत = (54° / 360°) × 100 = 15%।",
-    "shortcut_en": "18° = 5% -> 54° (3×18°) = 15%.",
-    "shortcut_hi": "18° = 5% -> 54° = 15%।",
-    "formula_text": "Percent = (Angle / 360°) × 100",
-    "est_time_sec": 25,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Data Interpretation & Statistics",
-    "topic_name": "Empirical Mean-Median-Mode Relation",
-    "difficulty": "moderate",
-    "question_en": "For a moderately skewed distribution, if the Mean is 26 and the Median is 29, find the Mode using the empirical relation.",
-    "question_hi": "एक वितरण के लिए यदि माध्य (Mean) 26 और माध्यिका (Median) 29 है, तो आनुभविक संबंध से बहुलक (Mode) ज्ञात कीजिए।",
-    "options_en": [
-      "32",
-      "23",
-      "38",
-      "35"
-    ],
-    "options_hi": [
-      "32",
-      "23",
-      "38",
-      "35"
-    ],
-    "correct_option": 3,
-    "explanation_en": "Mode = 3 × Median - 2 × Mean = 3(29) - 2(26) = 87 - 52 = 35.",
-    "explanation_hi": "बहुलक = 3 × माध्यिका - 2 × माध्य = 3(29) - 2(26) = 87 - 52 = 35।",
-    "shortcut_en": "3(29) - 2(26) = 87 - 52 = 35.",
-    "shortcut_hi": "87 - 52 = 35।",
-    "formula_text": "Mode = 3·Median - 2·Mean",
-    "est_time_sec": 30,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Data Interpretation & Statistics",
-    "topic_name": "Table Data Percentage Growth DI",
-    "difficulty": "moderate",
-    "question_en": "Company A produced 4,000 bikes in 2022 and 5,200 bikes in 2023. Company B produced 5,000 bikes in 2022 and 6,000 bikes in 2023. By how many percentage points is Company A’s growth rate higher than Company B’s?",
-    "question_hi": "कंपनी A ने 2022 में 4,000 और 2023 में 5,200 बाइक बनाईं, जबकि कंपनी B ने 2022 में 5,000 और 2023 में 6,000 बाइक बनाईं। कंपनी A की वृद्धि दर, B की वृद्धि दर से कितने प्रतिशत अंक अधिक है?",
-    "options_en": [
-      "15%",
-      "10%",
-      "50%",
-      "8%"
-    ],
-    "options_hi": [
-      "15%",
-      "10%",
-      "50%",
-      "8%"
-    ],
-    "correct_option": 1,
-    "explanation_en": "A’s growth = (1200/4000)×100 = 30%. B’s growth = (1000/5000)×100 = 20%. Difference = 30% - 20% = 10% (percentage points).",
-    "explanation_hi": "A की वृद्धि = 1200/4000 = 30%; B की वृद्धि = 1000/5000 = 20%। अंतर = 30% - 20% = 10%।",
-    "shortcut_en": "30% - 20% = 10%.",
-    "shortcut_hi": "30% - 20% = 10%।",
-    "formula_text": "Growth % = [(New - Old) / Old] × 100",
-    "est_time_sec": 45,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Data Interpretation & Statistics",
-    "topic_name": "Standard Deviation from Variance",
-    "difficulty": "moderate",
-    "question_en": "If the variance of a dataset of observations is 196, find its Standard Deviation.",
-    "question_hi": "यदि प्रेक्षणों के एक समूह का प्रसरण (Variance) 196 है, तो उसका मानक विचलन (Standard Deviation) ज्ञात कीजिए।",
-    "options_en": [
-      "14",
-      "16",
-      "12",
-      "98"
-    ],
-    "options_hi": [
-      "14",
-      "16",
-      "12",
-      "98"
-    ],
-    "correct_option": 0,
-    "explanation_en": "Standard Deviation (SD) = √Variance = √196 = 14 (always non-negative).",
-    "explanation_hi": "मानक विचलन = √प्रसरण = √196 = 14।",
-    "shortcut_en": "√196 = 14.",
-    "shortcut_hi": "√196 = 14।",
-    "formula_text": "Standard Deviation σ = √Variance",
+    "explanation_en": "The Control Unit (CU) acts as the coordinator/supervisor of the CPU, while the ALU executes arithmetic and logical comparisons.",
+    "explanation_hi": "कंट्रोल यूनिट (CU) कंप्यूटर के सभी घटकों के बीच समन्वय व नियंत्रण संकेत भेजती है, जबकि ALU गणितीय और तार्किक गणनाएँ करता है।",
+    "shortcut_en": "Coordinator/Signals = Control Unit; Calculations = ALU.",
+    "shortcut_hi": "निर्देश नियंत्रण = कंट्रोल यूनिट (CU)।",
+    "formula_text": "CPU = ALU + CU + Registers",
     "est_time_sec": 20,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
@@ -1260,31 +280,31 @@
     ]
   },
   {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Data Interpretation & Statistics",
-    "topic_name": "Pie Chart Value Difference",
-    "difficulty": "moderate",
-    "question_en": "Total annual budget of a college is ₹72 lakh. In a pie chart, Library gets 65° and Sports gets 40°. How much MORE money is allocated to Library than Sports?",
-    "question_hi": "एक कॉलेज का कुल वार्षिक बजट ₹72 लाख है। पाई चार्ट में पुस्तकालय को 65° और खेल को 40° मिला है। खेल की तुलना में पुस्तकालय को कितना अधिक धन आवंटित किया गया?",
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Computer Fundamentals & Memory",
+    "topic_name": "Hexadecimal Representation",
+    "difficulty": "hard",
+    "question_en": "What is the hexadecimal (base-16) equivalent of the decimal number 250?",
+    "question_hi": "दशमलव संख्या 250 का हेक्साडेसिमल (आधार-16) समतुल्य क्या होगा?",
     "options_en": [
-      "₹4 lakh",
-      "₹6 lakh",
-      "₹8 lakh",
-      "₹5 lakh"
+      "F8",
+      "EA",
+      "AF",
+      "FA"
     ],
     "options_hi": [
-      "₹4 लाख",
-      "₹6 लाख",
-      "₹8 लाख",
-      "₹5 लाख"
+      "F8",
+      "EA",
+      "AF",
+      "FA"
     ],
     "correct_option": 3,
-    "explanation_en": "Angle difference = 65° - 40° = 25°. Amount difference = (25 / 360) × 72 lakh = (25 / 5) = ₹5 lakh.",
-    "explanation_hi": "कोण अंतर = 65° - 40° = 25°। धन अंतर = (25 / 360) × 72 = ₹5 लाख।",
-    "shortcut_en": "360° = 72L => 5° = 1L => 25° = ₹5 lakh.",
-    "shortcut_hi": "5° = 1 लाख => 25° = ₹5 लाख।",
-    "formula_text": "Diff = (Δθ / 360°) × Total Budget",
+    "explanation_en": "250 ÷ 16 = 15 (F) with remainder 10 (A). Reading quotient then remainder gives (FA)16.",
+    "explanation_hi": "250 को 16 से भाग देने पर भागफल 15 (F) और शेषफल 10 (A) आता है; अतः मान (FA)16 होगा।",
+    "shortcut_en": "15×16 + 10 = 240 + 10 = 250 => F=15, A=10 => FA.",
+    "shortcut_hi": "15(F)×16 + 10(A) = 250 => FA।",
+    "formula_text": "Hex Digits: 10=A, 11=B, 12=C, 13=D, 14=E, 15=F",
     "est_time_sec": 35,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
@@ -1295,171 +315,31 @@
     ]
   },
   {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Data Interpretation & Statistics",
-    "topic_name": "Even Count Median Calculation",
-    "difficulty": "moderate",
-    "question_en": "Find the median of the 8 numbers: 18, 12, 24, 30, 10, 22, 16, 26.",
-    "question_hi": "8 संख्याओं 18, 12, 24, 30, 10, 22, 16, 26 की माध्यिका (Median) ज्ञात कीजिए।",
-    "options_en": [
-      "18",
-      "22",
-      "20",
-      "19.5"
-    ],
-    "options_hi": [
-      "18",
-      "22",
-      "20",
-      "19.5"
-    ],
-    "correct_option": 2,
-    "explanation_en": "Sorted: 10, 12, 16, 18, 22, 24, 26, 30. Median = average of 4th & 5th items = (18 + 22) / 2 = 20.",
-    "explanation_hi": "आरोही क्रम: 10, 12, 16, 18, 22, 24, 26, 30। माध्यिका = (18 + 22)/2 = 20।",
-    "shortcut_en": "Middle two = 18 & 22 -> mean = 20.",
-    "shortcut_hi": "मध्य दो पदों (18, 22) का औसत = 20।",
-    "formula_text": "Median (even n) = (Item[n/2] + Item[n/2 + 1]) / 2",
-    "est_time_sec": 35,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Data Interpretation & Statistics",
-    "topic_name": "Coefficient of Variation (CV)",
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Computer Fundamentals & Memory",
+    "topic_name": "BIOS & Booting Firmware",
     "difficulty": "hard",
-    "question_en": "If the Arithmetic Mean of a dataset is 40 and its Standard Deviation is 6, what is the Coefficient of Variation (CV)?",
-    "question_hi": "यदि किसी डेटा समूह का समांतर माध्य 40 और मानक विचलन 6 है, तो विचरण गुणांक (Coefficient of Variation) क्या होगा?",
+    "question_en": "Which firmware stored on motherboard non-volatile flash/ROM runs POST (Power-On Self-Test) when a PC turns on before loading the OS?",
+    "question_hi": "कंप्यूटर चालू करने पर मदरबोर्ड की ROM/फ्लैश मेमोरी में संग्रहित कौन-सा फर्मवेयर POST (Power-On Self-Test) चलाकर ऑपरेटिंग सिस्टम लोड करने से पहले हार्डवेयर जाँचता है?",
     "options_en": [
-      "15%",
-      "12%",
-      "20%",
-      "6%"
+      "Kernel Daemon",
+      "BIOS / UEFI",
+      "Virtual Pagefile",
+      "Device Spooler"
     ],
     "options_hi": [
-      "15%",
-      "12%",
-      "20%",
-      "6%"
-    ],
-    "correct_option": 0,
-    "explanation_en": "CV = (Standard Deviation / Mean) × 100 = (6 / 40) × 100 = 15%.",
-    "explanation_hi": "विचरण गुणांक = (मानक विचलन / माध्य) × 100 = (6 / 40) × 100 = 15%।",
-    "shortcut_en": "(6 / 40) × 100 = 15%.",
-    "shortcut_hi": "(6 / 40) × 100 = 15%।",
-    "formula_text": "CV = (σ / Mean) × 100",
-    "est_time_sec": 35,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Data Interpretation & Statistics",
-    "topic_name": "Grouped Frequency Mean",
-    "difficulty": "hard",
-    "question_en": "Find the arithmetic mean of the frequency distribution: (x = 10, f = 3), (x = 20, f = 5), (x = 30, f = 2).",
-    "question_hi": "निम्नलिखित बारंबारता बंटन का समांतर माध्य ज्ञात कीजिए: (x = 10, f = 3), (x = 20, f = 5), (x = 30, f = 2)।",
-    "options_en": [
-      "20",
-      "19",
-      "18",
-      "21"
-    ],
-    "options_hi": [
-      "20",
-      "19",
-      "18",
-      "21"
+      "कर्नल डेमन",
+      "BIOS / UEFI",
+      "वर्चुअल पेजफाइल",
+      "डिवाइस स्पूलर"
     ],
     "correct_option": 1,
-    "explanation_en": "Mean = Σ(f·x) / Σf = (30 + 100 + 60) / (3 + 5 + 2) = 190 / 10 = 19.",
-    "explanation_hi": "माध्य = (30 + 100 + 60) / 10 = 190 / 10 = 19।",
-    "shortcut_en": "190 / 10 = 19.",
-    "shortcut_hi": "190 / 10 = 19।",
-    "formula_text": "Mean = Σ(f_i × x_i) / Σf_i",
-    "est_time_sec": 35,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Partnership & Simplification",
-    "topic_name": "BODMAS Exact Evaluation",
-    "difficulty": "easy",
-    "question_en": "Simplify: 48 ÷ 6 × 2 + 15 - 7.",
-    "question_hi": "सरल कीजिए: 48 ÷ 6 × 2 + 15 - 7।",
-    "options_en": [
-      "12",
-      "24",
-      "20",
-      "28"
-    ],
-    "options_hi": [
-      "12",
-      "24",
-      "20",
-      "28"
-    ],
-    "correct_option": 1,
-    "explanation_en": "48 ÷ 6 = 8 -> 8 × 2 = 16 -> 16 + 15 - 7 = 24.",
-    "explanation_hi": "48 ÷ 6 = 8 -> 8 × 2 = 16 -> 16 + 15 - 7 = 24।",
-    "shortcut_en": "8×2 + 8 = 24.",
-    "shortcut_hi": "16 + 8 = 24।",
-    "formula_text": "VBODMAS Left-to-Right for ÷/× and +/-",
-    "est_time_sec": 20,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Partnership & Simplification",
-    "topic_name": "Equal-Time Partnership Split",
-    "difficulty": "easy",
-    "question_en": "Ram and Shyam invest ₹24,000 and ₹36,000 respectively for 1 year. Out of a total profit of ₹15,000, what is Shyam’s share?",
-    "question_hi": "राम और श्याम क्रमशः ₹24,000 और ₹36,000 एक वर्ष के लिए निवेश करते हैं। ₹15,000 के कुल लाभ में से श्याम का हिस्सा कितना होगा?",
-    "options_en": [
-      "₹6,000",
-      "₹7,500",
-      "₹10,000",
-      "₹9,000"
-    ],
-    "options_hi": [
-      "₹6,000",
-      "₹7,500",
-      "₹10,000",
-      "₹9,000"
-    ],
-    "correct_option": 3,
-    "explanation_en": "Profit ratio = 24 : 36 = 2 : 3 (5 parts). Shyam = (3/5) × 15,000 = ₹9,000.",
-    "explanation_hi": "लाभ अनुपात = 24:36 = 2:3। श्याम = (3/5) × 15,000 = ₹9,000।",
-    "shortcut_en": "(3/5) × 15,000 = ₹9,000.",
-    "shortcut_hi": "(3/5) × 15,000 = ₹9,000।",
-    "formula_text": "Equal Time => Profit Ratio = Capital Ratio",
+    "explanation_en": "BIOS (Basic Input/Output System) or modern UEFI performs POST and invokes the bootloader to load the OS from disk into RAM.",
+    "explanation_hi": "BIOS (बेसिक इनपुट/आउटपुट सिस्टम) बूटिंग के समय POST परीक्षण कर हार्डवेयर की जाँच करता है और ऑपरेटिंग सिस्टम को RAM में लोड कराता है।",
+    "shortcut_en": "Power-On -> BIOS/UEFI -> POST -> Bootloader -> OS.",
+    "shortcut_hi": "POST चलाने वाला फर्मवेयर = BIOS / UEFI।",
+    "formula_text": "Cold Booting Sequence",
     "est_time_sec": 25,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
@@ -1470,31 +350,66 @@
     ]
   },
   {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Partnership & Simplification",
-    "topic_name": "Decimal Square Simplification",
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Operating Systems & MS Office Shortcuts",
+    "topic_name": "MS Word Undo / Redo Shortcuts",
     "difficulty": "easy",
-    "question_en": "Evaluate: (6.5)² - (3.5)².",
-    "question_hi": "मान ज्ञात कीजिए: (6.5)² - (3.5)²।",
+    "question_en": "Which keyboard shortcut is used in MS Word and Windows to REDO (repeat) the last undone action?",
+    "question_hi": "MS Word और Windows में पिछले अनडू (Undo) किए गए कार्य को पुनः करने (Redo) के लिए किस कीबोर्ड शॉर्टकट का प्रयोग होता है?",
     "options_en": [
-      "30",
-      "32",
-      "28",
-      "25"
+      "Ctrl + Y",
+      "Ctrl + Z",
+      "Ctrl + R",
+      "Ctrl + X"
     ],
     "options_hi": [
-      "30",
-      "32",
-      "28",
-      "25"
+      "Ctrl + Y",
+      "Ctrl + Z",
+      "Ctrl + R",
+      "Ctrl + X"
     ],
     "correct_option": 0,
-    "explanation_en": "a² - b² = (a + b)(a - b) = (6.5 + 3.5)(6.5 - 3.5) = 10 × 3 = 30.",
-    "explanation_hi": "a² - b² = (6.5 + 3.5)(6.5 - 3.5) = 10 × 3 = 30।",
-    "shortcut_en": "10 × 3 = 30.",
-    "shortcut_hi": "10 × 3 = 30।",
-    "formula_text": "a² - b² = (a + b)(a - b)",
+    "explanation_en": "Ctrl + Z performs Undo; Ctrl + Y performs Redo; Ctrl + X Cuts; Ctrl + R aligns text Right in MS Word.",
+    "explanation_hi": "MS Word में Ctrl+Y से Redo, Ctrl+Z से Undo, Ctrl+X से Cut तथा Ctrl+R से दायाँ संरेखण (Right Align) होता है।",
+    "shortcut_en": "Z=Undo | Y=Redo | X=Cut | C=Copy | V=Paste.",
+    "shortcut_hi": "Redo = Ctrl + Y | Undo = Ctrl + Z।",
+    "formula_text": "Core Editing Shortcuts",
+    "est_time_sec": 15,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Operating Systems & MS Office Shortcuts",
+    "topic_name": "MS Word Formatting Shortcuts",
+    "difficulty": "easy",
+    "question_en": "In MS Word, which shortcut key aligns a selected paragraph to the CENTER?",
+    "question_hi": "MS Word में चयनित अनुच्छेद को बीच में (Center Align) करने के लिए किस शॉर्टकट कुंजी का उपयोग किया जाता है?",
+    "options_en": [
+      "Ctrl + C",
+      "Ctrl + J",
+      "Ctrl + E",
+      "Ctrl + L"
+    ],
+    "options_hi": [
+      "Ctrl + C",
+      "Ctrl + J",
+      "Ctrl + E",
+      "Ctrl + L"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Alignments in MS Word: Ctrl+L (Left), Ctrl+R (Right), Ctrl+E (Center — since Ctrl+C is Copy), Ctrl+J (Justify).",
+    "explanation_hi": "MS Word में Ctrl+E = Center Align होता है (क्योंकि Ctrl+C Copy के लिए आरक्षित है); Ctrl+J = Justify, Ctrl+L = Left।",
+    "shortcut_en": "Center = Ctrl + E (NOT C!); Justify = Ctrl + J.",
+    "shortcut_hi": "Center Align = Ctrl + E।",
+    "formula_text": "L=Left | R=Right | E=Center | J=Justify",
     "est_time_sec": 20,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
@@ -1505,31 +420,731 @@
     ]
   },
   {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Partnership & Simplification",
-    "topic_name": "Delayed Join Partner",
-    "difficulty": "moderate",
-    "question_en": "A starts a business with ₹40,000. After 4 months, B joins him with ₹60,000. Find the ratio of their profits at the end of the year.",
-    "question_hi": "A ₹40,000 से व्यवसाय शुरू करता है। 4 महीने बाद B ₹60,000 के साथ जुड़ता है। वर्ष के अंत में उनके लाभ का अनुपात ज्ञात कीजिए।",
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Operating Systems & MS Office Shortcuts",
+    "topic_name": "MS PowerPoint Slideshow Keys",
+    "difficulty": "easy",
+    "question_en": "Which function key starts a PowerPoint presentation slideshow from the VERY FIRST slide?",
+    "question_hi": "MS PowerPoint में पहली स्लाइड से स्लाइड शो (Slideshow) शुरू करने के लिए किस फंक्शन कुंजी का उपयोग होता है?",
     "options_en": [
-      "2 : 3",
-      "4 : 3",
-      "1 : 1",
-      "3 : 2"
+      "F1",
+      "F7",
+      "F12",
+      "F5"
     ],
     "options_hi": [
-      "2 : 3",
-      "4 : 3",
-      "1 : 1",
-      "3 : 2"
+      "F1",
+      "F7",
+      "F12",
+      "F5"
+    ],
+    "correct_option": 3,
+    "explanation_en": "F5 starts slideshow from Slide 1; Shift + F5 starts from the current slide; F7 runs Spell Check; F12 opens Save As.",
+    "explanation_hi": "F5 पहली स्लाइड से स्लाइड शो चलाता है; Shift+F5 वर्तमान स्लाइड से; F7 स्पेल चेक और F12 Save As खोलता है।",
+    "shortcut_en": "F5 = From Beginning | Shift+F5 = From Current Slide.",
+    "shortcut_hi": "पहली स्लाइड से स्लाइड शो = F5।",
+    "formula_text": "PowerPoint Function Keys",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Operating Systems & MS Office Shortcuts",
+    "topic_name": "MS Excel Cell Addressing",
+    "difficulty": "moderate",
+    "question_en": "In MS Excel, what symbol is placed before column letter and/or row number (such as $A$1) to create an ABSOLUTE cell reference?",
+    "question_hi": "MS Excel में निरपेक्ष सेल संदर्भ (Absolute Cell Reference, जैसे $A$1) बनाने के लिए कॉलम और पंक्ति के आगे कौन-सा चिह्न लगाया जाता है?",
+    "options_en": [
+      "Hash (#)",
+      "Dollar sign ($)",
+      "Ampersand (&)",
+      "At sign (@)"
+    ],
+    "options_hi": [
+      "हैश (#)",
+      "डॉलर चिह्न ($)",
+      "एम्परसैंड (&)",
+      "एट चिह्न (@)"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Prefixing $ locks a row/column when copying formulas ($A$1; toggled rapidly with F4 key). Also every Excel formula begins with \"=\".",
+    "explanation_hi": "फार्मूला कॉपी करते समय सेल पता स्थिर रखने हेतु $ चिह्न ($A$1) लगाते हैं (F4 कुंजी से टॉगल होता है)।",
+    "shortcut_en": "Absolute Ref = $A$1 (F4 key toggles); Formula starts with \"=\".",
+    "shortcut_hi": "Absolute Reference चिह्न = $।",
+    "formula_text": "Excel Reference Prefix ($)",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Operating Systems & MS Office Shortcuts",
+    "topic_name": "MS Word Hyperlink & Replace",
+    "difficulty": "moderate",
+    "question_en": "Which keyboard shortcut opens the \"Insert Hyperlink\" dialog box across MS Word, Excel, and PowerPoint?",
+    "question_hi": "MS Word, Excel और PowerPoint में \"Insert Hyperlink\" डायलॉग बॉक्स खोलने की शॉर्टकट कुंजी क्या है?",
+    "options_en": [
+      "Ctrl + K",
+      "Ctrl + H",
+      "Ctrl + L",
+      "Ctrl + N"
+    ],
+    "options_hi": [
+      "Ctrl + K",
+      "Ctrl + H",
+      "Ctrl + L",
+      "Ctrl + N"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Ctrl + K inserts a Hyperlink; Ctrl + H opens Find & Replace; Ctrl + N opens a New file.",
+    "explanation_hi": "Ctrl + K से हाइपरलिंक जुड़ता है; Ctrl + H से Find & Replace और Ctrl + N से नई फाइल खुलती है।",
+    "shortcut_en": "HyperlinK = Ctrl + K | Replace = Ctrl + H.",
+    "shortcut_hi": "हाइपरलिंक = Ctrl + K।",
+    "formula_text": "Office Productivity Shortcuts",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Operating Systems & MS Office Shortcuts",
+    "topic_name": "Windows OS File Management",
+    "difficulty": "moderate",
+    "question_en": "In Windows File Explorer, which shortcut permanently deletes a selected file WITHOUT moving it to the Recycle Bin?",
+    "question_hi": "Windows में किसी चयनित फाइल को Recycle Bin में भेजे बिना स्थायी रूप से हटाने (Permanent Delete) के लिए किस शॉर्टकट का प्रयोग किया जाता है?",
+    "options_en": [
+      "Ctrl + Delete",
+      "Alt + Delete",
+      "Ctrl + Shift + D",
+      "Shift + Delete"
+    ],
+    "options_hi": [
+      "Ctrl + Delete",
+      "Alt + Delete",
+      "Ctrl + Shift + D",
+      "Shift + Delete"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Pressing Delete moves files to the Recycle Bin; Shift + Delete bypasses the Recycle Bin and deletes immediately.",
+    "explanation_hi": "Delete दबाने पर फाइल Recycle Bin में जाती है, जबकि Shift + Delete फाइल को स्थायी रूप से मिटा देता है।",
+    "shortcut_en": "Permanent Delete = Shift + Del.",
+    "shortcut_hi": "स्थायी डिलीट = Shift + Delete।",
+    "formula_text": "Windows Shell Shortcuts",
+    "est_time_sec": 15,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Operating Systems & MS Office Shortcuts",
+    "topic_name": "OS Kernel & Virtual Memory",
+    "difficulty": "moderate",
+    "question_en": "In an Operating System, what technique allows running programs larger than physical RAM by swapping inactive pages onto secondary disk space?",
+    "question_hi": "ऑपरेटिंग सिस्टम में वह कौन-सी तकनीक है जो सेकेंडरी डिस्क स्पेस का उपयोग करके भौतिक RAM से बड़े प्रोग्राम चलाने की सुविधा देती है?",
+    "options_en": [
+      "Spooling",
+      "Virtual Memory (Paging)",
+      "Thread Starvation",
+      "DMA Buffering"
+    ],
+    "options_hi": [
+      "स्पूलिंग",
+      "वर्चुअल मेमोरी (पेजिंग)",
+      "थ्रेड स्टार्वेशन",
+      "DMA बफरिंग"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Virtual Memory uses disk swap/pagefiles alongside RAM via paging so processes can exceed installed RAM size.",
+    "explanation_hi": "वर्चुअल मेमोरी हार्ड डिस्क/SSD के एक हिस्से को अस्थायी RAM की तरह प्रयोग करती है ताकि बड़े प्रोग्राम आसानी से चल सकें।",
+    "shortcut_en": "Disk extending RAM via paging = Virtual Memory.",
+    "shortcut_hi": "RAM से बड़े प्रोग्राम हेतु = वर्चुअल मेमोरी।",
+    "formula_text": "OS Memory Virtualisation",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Operating Systems & MS Office Shortcuts",
+    "topic_name": "MS Word Print Preview & Close",
+    "difficulty": "moderate",
+    "question_en": "What is the modern default file extension for documents saved in Microsoft Excel (2007 and later) and Microsoft Word (2007 and later) respectively?",
+    "question_hi": "Microsoft Excel (2007 व बाद के संस्करण) तथा Microsoft Word की डिफ़ॉल्ट फाइल एक्सटेंशन क्रमशः क्या हैं?",
+    "options_en": [
+      ".xls and .doc",
+      ".xlxs and .docm",
+      ".xlsx and .docx",
+      ".csv and .txt"
+    ],
+    "options_hi": [
+      ".xls व .doc",
+      ".xlxs व .docm",
+      ".xlsx और .docx",
+      ".csv व .txt"
     ],
     "correct_option": 2,
-    "explanation_en": "A invests 40 for 12 months -> 480. B invests 60 for 8 months -> 480. Profit ratio = 480 : 480 = 1 : 1.",
-    "explanation_hi": "A = 40 × 12 = 480; B = 60 × 8 = 480। अनुपात = 1 : 1।",
-    "shortcut_en": "40×12 = 60×8 = 480 -> 1 : 1.",
-    "shortcut_hi": "40×12 = 60×8 -> 1 : 1।",
-    "formula_text": "Profit Ratio = C1×T1 : C2×T2",
+    "explanation_en": "Since Office 2007 (OpenXML standard), Word uses .docx, Excel uses .xlsx, and PowerPoint uses .pptx (older 97–2003 used .doc/.xls/.ppt).",
+    "explanation_hi": "MS Office 2007 और उसके बाद से Word का डिफ़ॉल्ट एक्सटेंशन .docx, Excel का .xlsx और PowerPoint का .pptx है।",
+    "shortcut_en": "Office 2007+: .docx, .xlsx, .pptx (\"x\" = XML).",
+    "shortcut_hi": "Excel = .xlsx, Word = .docx।",
+    "formula_text": "OpenXML File Extensions",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Operating Systems & MS Office Shortcuts",
+    "topic_name": "MS Excel Sum / Current Date Shortcuts",
+    "difficulty": "hard",
+    "question_en": "In MS Excel, which keyboard shortcut inserts the CURRENT DATE into the active cell?",
+    "question_hi": "MS Excel में सक्रिय सेल (Active Cell) में वर्तमान तिथि (Current Date) डालने की शॉर्टकट कुंजी क्या है?",
+    "options_en": [
+      "Ctrl + ; (Semicolon)",
+      "Ctrl + Shift + ;",
+      "Alt + D",
+      "Ctrl + T"
+    ],
+    "options_hi": [
+      "Ctrl + ; (सेमीकॉलन)",
+      "Ctrl + Shift + ;",
+      "Alt + D",
+      "Ctrl + T"
+    ],
+    "correct_option": 0,
+    "explanation_en": "In MS Excel: Ctrl + ; inserts the static Current Date; Ctrl + Shift + ; (i.e., Ctrl + :) inserts the static Current Time; Alt + = inserts AutoSum.",
+    "explanation_hi": "Excel में Ctrl + ; वर्तमान दिनांक (Date) डालता है, Ctrl + Shift + ; वर्तमान समय (Time) और Alt + = AutoSum करता है।",
+    "shortcut_en": "Ctrl+; = Date | Ctrl+Shift+; = Time | Alt+= = AutoSum.",
+    "shortcut_hi": "दिनांक = Ctrl + ; | समय = Ctrl + Shift + ;।",
+    "formula_text": "Excel Quick Entry Keys",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Operating Systems & MS Office Shortcuts",
+    "topic_name": "CPU Scheduling Algorithms",
+    "difficulty": "hard",
+    "question_en": "Which CPU scheduling algorithm assigns a fixed time quantum to each process in a cyclic queue, making it ideal for interactive time-sharing systems?",
+    "question_hi": "कौन-सा CPU शेड्यूलिंग एल्गोरिद्म प्रत्येक प्रक्रिया को चक्रीय कतार में एक निश्चित टाइम क्वांटम (Time Quantum) आवंटित करता है?",
+    "options_en": [
+      "First-Come First-Served (FCFS)",
+      "Shortest Job Next (SJN)",
+      "Round Robin Scheduling",
+      "Non-preemptive Priority"
+    ],
+    "options_hi": [
+      "FCFS",
+      "SJN",
+      "राउंड रॉबिन (Round Robin) शेड्यूलिंग",
+      "गैर-प्रीएम्प्टिव प्राथमिकता"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Round Robin cycles through ready processes granting each a fixed time slice (quantum), preventing starvation and keeping interactive UIs responsive.",
+    "explanation_hi": "राउंड रॉबिन एल्गोरिद्म प्रत्येक प्रोसेस को समान टाइम स्लाइस (Time Quantum) देकर बारी-बारी से निष्पादित करता है (Time-sharing OS का आधार)।",
+    "shortcut_en": "Time Quantum + Preemptive Cyclic Queue = Round Robin.",
+    "shortcut_hi": "फिक्स्ड टाइम क्वांटम = राउंड रॉबिन।",
+    "formula_text": "OS Process Scheduling",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Internet, Networking & Cybersecurity",
+    "topic_name": "Standard Web Protocols (HTTP/HTTPS)",
+    "difficulty": "easy",
+    "question_en": "What does the letter \"S\" stand for in the web protocol \"HTTPS\"?",
+    "question_hi": "वेब प्रोटोकॉल \"HTTPS\" में अक्षर \"S\" का पूरा अर्थ क्या है?",
+    "options_en": [
+      "System",
+      "Server",
+      "Secure",
+      "Standard"
+    ],
+    "options_hi": [
+      "सिस्टम",
+      "सर्वर",
+      "सिक्योर (Secure)",
+      "स्टैंडर्ड"
+    ],
+    "correct_option": 2,
+    "explanation_en": "HTTPS stands for HyperText Transfer Protocol Secure — HTTP encrypted over TLS/SSL (standard TCP port 443; plain HTTP uses port 80).",
+    "explanation_hi": "HTTPS का पूर्ण रूप HyperText Transfer Protocol Secure है; यह TLS/SSL एन्क्रिप्शन के साथ पोर्ट 443 का उपयोग करता है।",
+    "shortcut_en": "HTTPS = HyperText Transfer Protocol Secure (Port 443).",
+    "shortcut_hi": "S = Secure।",
+    "formula_text": "HTTP (80) vs HTTPS (443)",
+    "est_time_sec": 15,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Internet, Networking & Cybersecurity",
+    "topic_name": "DNS Purpose",
+    "difficulty": "easy",
+    "question_en": "Which internet system acts like a phonebook by translating human-readable domain names (like reemock.com) into numerical IP addresses?",
+    "question_hi": "कौन-सी इंटरनेट प्रणाली मानव-पठनीय डोमेन नाम (जैसे reemock.com) को संख्यात्मक IP पते में अनुवादित करती है?",
+    "options_en": [
+      "DNS (Domain Name System)",
+      "DHCP",
+      "SMTP",
+      "ARP"
+    ],
+    "options_hi": [
+      "DNS (डोमेन नेम सिस्टम)",
+      "DHCP",
+      "SMTP",
+      "ARP"
+    ],
+    "correct_option": 0,
+    "explanation_en": "DNS translates domain names to IP addresses (port 53); DHCP dynamically assigns IP addresses; SMTP sends outgoing emails; ARP maps IP to MAC address.",
+    "explanation_hi": "DNS डोमेन नाम को IP पते में बदलता है (SMTP ईमेल भेजने के लिए और DHCP स्वतः IP आवंटन के लिए है)।",
+    "shortcut_en": "Domain <-> IP = DNS.",
+    "shortcut_hi": "डोमेन को IP में बदलना = DNS।",
+    "formula_text": "DNS Resolution (Port 53)",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Internet, Networking & Cybersecurity",
+    "topic_name": "Phishing Cyber Attack",
+    "difficulty": "easy",
+    "question_en": "Sending fraudulent emails or SMS disguised as a trusted bank or company to steal user passwords and OTPs is called:",
+    "question_hi": "विश्वसनीय बैंक या कंपनी के नाम से नकली ईमेल या संदेश भेजकर उपयोगकर्ता के पासवर्ड व OTP चुराने की साइबर धोखाधड़ी क्या कहलाती है?",
+    "options_en": [
+      "Spamming",
+      "Phishing",
+      "Firewall Filtering",
+      "Defragmentation"
+    ],
+    "options_hi": [
+      "स्पैमिंग",
+      "फ़िशिंग (Phishing)",
+      "फायरवॉल फिल्टरिंग",
+      "डीफ्रेग्मेंटेशन"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Phishing uses fake emails/websites (\"baiting\" victims); Vishing is voice-call phishing; Smishing is SMS phishing.",
+    "explanation_hi": "नकली ईमेल/वेबसाइट से संवेदनशील जानकारी चुराना Phishing कहलाता है (SMS द्वारा हो तो Smishing और कॉल द्वारा हो तो Vishing)।",
+    "shortcut_en": "Email lure=Phishing | SMS=Smishing | Voice Call=Vishing.",
+    "shortcut_hi": "नकली ईमेल जाल = फ़िशिंग (Phishing)।",
+    "formula_text": "Social Engineering Threats",
+    "est_time_sec": 15,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Internet, Networking & Cybersecurity",
+    "topic_name": "Email Field Semantics (BCC vs CC)",
+    "difficulty": "easy",
+    "question_en": "In an email client, if you want recipients to receive the message WITHOUT seeing the email addresses of other recipients, which field must you use?",
+    "question_hi": "ईमेल भेजते समय यदि आप चाहते हैं कि प्राप्तकर्ताओं को अन्य प्राप्तकर्ताओं के ईमेल पते दिखाई न दें, तो आप किस फील्ड का उपयोग करेंगे?",
+    "options_en": [
+      "CC (Carbon Copy)",
+      "To (Primary Recipient)",
+      "Reply-All",
+      "BCC (Blind Carbon Copy)"
+    ],
+    "options_hi": [
+      "CC (कार्बन कॉपी)",
+      "To",
+      "Reply-All",
+      "BCC (ब्लाइंड कार्बन कॉपी)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Recipients listed in CC are visible to everyone, whereas recipients listed in BCC (Blind Carbon Copy) remain hidden from one another.",
+    "explanation_hi": "BCC (Blind Carbon Copy) में दर्ज किए गए ईमेल पते अन्य प्राप्तकर्ताओं से छिपे रहते हैं, जबकि CC के सभी को दिखते हैं।",
+    "shortcut_en": "Hidden Recipients = Blind Carbon Copy (BCC).",
+    "shortcut_hi": "गुप्त प्राप्तकर्ता = BCC।",
+    "formula_text": "Email Header Privacy",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Internet, Networking & Cybersecurity",
+    "topic_name": "Firewall Security Function",
+    "difficulty": "easy",
+    "question_en": "What is the primary purpose of a Firewall in a computer network?",
+    "question_hi": "कंप्यूटर नेटवर्क में \"फायरवॉल\" (Firewall) का मुख्य कार्य क्या होता है?",
+    "options_en": [
+      "Increase Wi-Fi router transmit wattage",
+      "Compress large video files automatically",
+      "Monitor and block unauthorised incoming/outgoing network traffic based on security rules",
+      "Cool down server processors"
+    ],
+    "options_hi": [
+      "वाई-फाई की रेंज बढ़ाना",
+      "वीडियो फाइल संपीड़ित करना",
+      "सुरक्षा नियमों के आधार पर अनधिकृत नेटवर्क ट्रैफिक की निगरानी करना और उसे रोकना",
+      "प्रोसेसर को ठंडा रखना"
+    ],
+    "correct_option": 2,
+    "explanation_en": "A Firewall acts as a security barrier between trusted internal networks and untrusted external networks (Internet), filtering packets by IP/port/protocol rules.",
+    "explanation_hi": "फायरवॉल सुरक्षित आंतरिक नेटवर्क और बाहरी इंटरनेट के बीच सुरक्षा दीवार का कार्य करती है तथा अनधिकृत एक्सेस को रोकती है।",
+    "shortcut_en": "Firewall = Network Traffic Gatekeeper.",
+    "shortcut_hi": "फायरवॉल = अनधिकृत ट्रैफिक अवरोधक।",
+    "formula_text": "Perimeter Network Security",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Internet, Networking & Cybersecurity",
+    "topic_name": "IPv4 vs IPv6 Bit Length",
+    "difficulty": "moderate",
+    "question_en": "How many bits long are IPv4 and IPv6 addresses respectively?",
+    "question_hi": "IPv4 और IPv6 इंटरनेट प्रोटोकॉल पतों की लंबाई क्रमशः कितने बिट होती है?",
+    "options_en": [
+      "16 bits and 64 bits",
+      "32 bits and 128 bits",
+      "32 bits and 64 bits",
+      "48 bits and 128 bits"
+    ],
+    "options_hi": [
+      "16 व 64 बिट",
+      "32 बिट और 128 बिट",
+      "32 व 64 बिट",
+      "48 व 128 बिट"
+    ],
+    "correct_option": 1,
+    "explanation_en": "IPv4 uses 32 bits (4 octets separated by dots, e.g., 192.168.1.1); IPv6 uses 128 bits (hexadecimal groups separated by colons); a hardware MAC address is 48 bits.",
+    "explanation_hi": "IPv4 पता 32-बिट (4 बाइट) का होता है, IPv6 पता 128-बिट (16 बाइट) का होता है और MAC पता 48-बिट का होता है।",
+    "shortcut_en": "IPv4=32 bits | MAC=48 bits | IPv6=128 bits.",
+    "shortcut_hi": "IPv4=32, MAC=48, IPv6=128 बिट।",
+    "formula_text": "Network Addressing Bit Widths",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Internet, Networking & Cybersecurity",
+    "topic_name": "Email Protocols (SMTP / IMAP / POP3)",
+    "difficulty": "moderate",
+    "question_en": "Which protocol is specifically used to SEND/PUSH outgoing emails from a client to a mail server and between mail servers?",
+    "question_hi": "क्लाइंट से मेल सर्वर तक तथा दो मेल सर्वरों के बीच ईमेल भेजने (Outgoing) के लिए मुख्यतः किस प्रोटोकॉल का उपयोग होता है?",
+    "options_en": [
+      "POP3",
+      "IMAP",
+      "SNMP",
+      "SMTP (Simple Mail Transfer Protocol)"
+    ],
+    "options_hi": [
+      "POP3",
+      "IMAP",
+      "SNMP",
+      "SMTP (सिंपल मेल ट्रांसफर प्रोटोकॉल)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "SMTP sends/pushes mail (Port 25/587), while POP3 (Port 110) and IMAP (Port 143) retrieve incoming mail; SNMP manages network devices.",
+    "explanation_hi": "SMTP का उपयोग ईमेल भेजने के लिए होता है, जबकि POP3 और IMAP का उपयोग ईमेल प्राप्त (Receive) करने के लिए किया जाता है।",
+    "shortcut_en": "Send Mail = SMTP; Receive Mail = IMAP / POP3.",
+    "shortcut_hi": "भेजना (Send) = SMTP; प्राप्त करना = IMAP/POP3।",
+    "formula_text": "Mail Transfer Protocols",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Internet, Networking & Cybersecurity",
+    "topic_name": "OSI Model Seven Layers",
+    "difficulty": "moderate",
+    "question_en": "Which layer of the 7-layer OSI Networking Model handles logical IP addressing and packet routing across different networks?",
+    "question_hi": "7-स्तरीय OSI नेटवर्किंग मॉडल की कौन-सी परत तार्किक IP एड्रेसिंग और विभिन्न नेटवर्कों के बीच पैकेट रूटिंग (Routing) का कार्य करती है?",
+    "options_en": [
+      "Layer 3 — Network Layer",
+      "Layer 2 — Data Link Layer",
+      "Layer 4 — Transport Layer",
+      "Layer 1 — Physical Layer"
+    ],
+    "options_hi": [
+      "परत 3 — नेटवर्क लेयर (Network Layer)",
+      "परत 2 — डेटा लिंक लेयर",
+      "परत 4 — ट्रांसपोर्ट लेयर",
+      "परत 1 — फिजिकल लेयर"
+    ],
+    "correct_option": 0,
+    "explanation_en": "OSI Layers bottom-up: 1 Physical -> 2 Data Link (MAC/Frames/Switch) -> 3 Network (IP/Packets/Router) -> 4 Transport (TCP/UDP) -> 5 Session -> 6 Presentation -> 7 Application.",
+    "explanation_hi": "OSI परत 3 (Network Layer) IP पते व राउटर द्वारा रूटिंग सँभालती है; डेटा लिंक लेयर पर MAC व स्विच काम करते हैं।",
+    "shortcut_en": "Layer 2=Switch/MAC | Layer 3=Router/IP | Layer 4=TCP/UDP.",
+    "shortcut_hi": "Layer 3 = Network Layer (Router/IP)।",
+    "formula_text": "OSI Reference Model (1..7)",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Internet, Networking & Cybersecurity",
+    "topic_name": "Malware Types (Ransomware vs Trojan)",
+    "difficulty": "moderate",
+    "question_en": "What type of malicious software encrypts a victim’s files and demands payment (often in cryptocurrency) to restore the decryption key?",
+    "question_hi": "वह कौन-सा मैलवेयर (Malware) है जो पीड़ित की फाइलों को एन्क्रिप्ट (लॉक) कर देता है और उन्हें खोलने की कुंजी के बदले फिरौती माँगता है?",
+    "options_en": [
+      "Adware",
+      "Ransomware",
+      "Keylogger",
+      "Rootkit"
+    ],
+    "options_hi": [
+      "एडवेयर",
+      "रैंसमवेयर (Ransomware)",
+      "कीलॉगर",
+      "रूटकिट"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Ransomware (like WannaCry, LockBit) locks/encrypts victim data for ransom; Trojan disguises itself as legitimate software; Worm self-replicates over networks.",
+    "explanation_hi": "रैंसमवेयर कंप्यूटर डेटा को एन्क्रिप्ट कर फिरौती (Ransom) माँगता है; ट्रोजन वैध सॉफ्टवेयर का रूप धारण करता है।",
+    "shortcut_en": "Encrypts files + Demands Money = Ransomware.",
+    "shortcut_hi": "फाइल लॉक कर फिरौती माँगना = रैंसमवेयर।",
+    "formula_text": "Cyber Threat Taxonomy",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Internet, Networking & Cybersecurity",
+    "topic_name": "Network Topologies",
+    "difficulty": "moderate",
+    "question_en": "In which network topology does every single node connect directly to every other node, yielding maximum fault tolerance at the cost of n(n-1)/2 cables?",
+    "question_hi": "किस नेटवर्क टोपोलॉजी में प्रत्येक नोड सीधे अन्य सभी नोड्स से जुड़ा होता है, जिसमें सर्वाधिक विश्वसनीयता पर n(n-1)/2 केबल लगती हैं?",
+    "options_en": [
+      "Star Topology",
+      "Bus Topology",
+      "Ring Topology",
+      "Mesh Topology"
+    ],
+    "options_hi": [
+      "स्टार टोपोलॉजी",
+      "बस टोपोलॉजी",
+      "रिंग टोपोलॉजी",
+      "मेश टोपोलॉजी (Mesh Topology)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Full Mesh has point-to-point dedicated links between every pair of devices -> n(n-1)/2 links, offering zero single-point-of-failure.",
+    "explanation_hi": "मेश टोपोलॉजी में हर डिवाइस बाकी सभी डिवाइसों से सीधे जुड़ा होता है (n(n-1)/2 कनेक्शन), जिससे एक लिंक टूटने पर भी नेटवर्क चलता रहता है।",
+    "shortcut_en": "Full Mesh = n(n-1)/2 links (highest reliability).",
+    "shortcut_hi": "n(n-1)/2 केबल = मेश टोपोलॉजी।",
+    "formula_text": "Full Mesh Links = n(n - 1) / 2",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Internet, Networking & Cybersecurity",
+    "topic_name": "Router vs Switch vs Hub",
+    "difficulty": "moderate",
+    "question_en": "Unlike a simple Hub that broadcasts data to all ports, which LAN networking device inspects MAC addresses to forward frames ONLY to the intended destination port?",
+    "question_hi": "हब (Hub) के विपरीत कौन-सा नेटवर्क उपकरण डेटा फ्रेम को सभी पोर्ट्स पर भेजने के बजाय MAC पते देखकर केवल लक्षित पोर्ट को ही भेजता है?",
+    "options_en": [
+      "Switch",
+      "Repeater",
+      "Hub",
+      "Modem"
+    ],
+    "options_hi": [
+      "स्विच (Switch)",
+      "रिपीटर",
+      "हब",
+      "मॉडेम"
+    ],
+    "correct_option": 0,
+    "explanation_en": "A Switch builds a MAC address table at Layer 2 and forwards frames only to the target port (collision domain per port), unlike a dumb Layer-1 Hub.",
+    "explanation_hi": "लेयर-2 पर कार्य करने वाला स्विच (Switch) MAC एड्रेस तालिका की मदद से डेटा केवल सही पोर्ट पर भेजता है, जबकि हब सभी पोर्ट्स पर ब्रॉडकास्ट करता है।",
+    "shortcut_en": "Broadcasts=Hub | MAC Unicast LAN=Switch | IP Inter-network=Router.",
+    "shortcut_hi": "MAC पते के अनुसार डेटा भेजना = स्विच।",
+    "formula_text": "LAN Hardware Layers",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Internet, Networking & Cybersecurity",
+    "topic_name": "VPN & Encryption Basics",
+    "difficulty": "moderate",
+    "question_en": "What does a VPN (Virtual Private Network) create over a public internet connection to protect user data and mask the client’s IP address?",
+    "question_hi": "VPN (वर्चुअल प्राइवेट नेटवर्क) सार्वजनिक इंटरनेट पर उपयोगकर्ता डेटा की सुरक्षा और वास्तविक IP पता छिपाने के लिए क्या बनाता है?",
+    "options_en": [
+      "A physical fiber cable directly to every server",
+      "An encrypted private tunnel",
+      "An unencrypted plaintext proxy cache",
+      "A public DNS broadcast table"
+    ],
+    "options_hi": [
+      "एक भौतिक फाइबर केबल",
+      "एक एन्क्रिप्टेड निजी सुरंग (Encrypted Tunnel)",
+      "असुरक्षित प्रॉक्सी कैश",
+      "सार्वजनिक DNS सूची"
+    ],
+    "correct_option": 1,
+    "explanation_en": "A VPN encapsulates and encrypts traffic inside a secure tunnel across public networks, protecting confidentiality even on public Wi-Fi.",
+    "explanation_hi": "VPN सार्वजनिक नेटवर्क के भीतर एक सुरक्षित एन्क्रिप्टेड टनल बनाता है जिससे डेटा व वास्तविक लोकेशन सुरक्षित रहती है।",
+    "shortcut_en": "VPN = Encrypted Tunnel over Public Network.",
+    "shortcut_hi": "VPN = एन्क्रिप्टेड टनल।",
+    "formula_text": "Encrypted Tunnelling",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Internet, Networking & Cybersecurity",
+    "topic_name": "Symmetric vs Asymmetric Cryptography",
+    "difficulty": "hard",
+    "question_en": "In Asymmetric (Public-Key) Cryptography (such as RSA), which key is used by a sender to ENCRYPT a confidential message meant for Bob, and which key does Bob use to DECRYPT it?",
+    "question_hi": "असममित (Public-Key) क्रिप्टोग्राफी (जैसे RSA) में प्रेषक बॉब के लिए संदेश को एन्क्रिप्ट (Encrypt) करने हेतु किस कुंजी का उपयोग करता है, और बॉब उसे डिक्रिप्ट (Decrypt) करने हेतु किस कुंजी का उपयोग करता है?",
+    "options_en": [
+      "Encrypted with Bob’s Private Key; decrypted with Bob’s Public Key",
+      "Encrypted and decrypted using the same shared secret key",
+      "Encrypted with Bob’s Public Key; decrypted with Bob’s Private Key",
+      "Encrypted with Sender’s Private Key; decrypted with Sender’s Private Key"
+    ],
+    "options_hi": [
+      "बॉब की प्राइवेट कुंजी से एन्क्रिप्ट; पब्लिक से डिक्रिप्ट",
+      "दोनों तरफ एक ही गुप्त कुंजी से",
+      "बॉब की पब्लिक कुंजी से एन्क्रिप्ट; बॉब की प्राइवेट कुंजी से डिक्रिप्ट",
+      "प्रेषक की प्राइवेट कुंजी से दोनों कार्य"
+    ],
+    "correct_option": 2,
+    "explanation_en": "For confidentiality, anyone can encrypt using Bob’s openly published Public Key, and ONLY Bob holding his matching secret Private Key can decrypt it.",
+    "explanation_hi": "गोपनीयता के लिए कोई भी प्राप्तकर्ता (बॉब) की पब्लिक कुंजी से डेटा एन्क्रिप्ट कर सकता है, किंतु उसे केवल बॉब अपनी गुप्त प्राइवेट कुंजी से ही खोल (Decrypt) सकता है।",
+    "shortcut_en": "Confidentiality: Lock with Receiver’s Public Key -> Unlock with Receiver’s Private Key.",
+    "shortcut_hi": "पब्लिक कुंजी से लॉक, प्राइवेट कुंजी से अनलॉक।",
+    "formula_text": "Asymmetric Public/Private Key Pair",
     "est_time_sec": 35,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
@@ -1540,137 +1155,32 @@
     ]
   },
   {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Partnership & Simplification",
-    "topic_name": "BODMAS with \"Of\" & Bracket",
-    "difficulty": "moderate",
-    "question_en": "Simplify: 36 ÷ [12 - {14 - (15 - 4 ÷ 2 × 2)}].",
-    "question_hi": "सरल कीजिए: 36 ÷ [12 - {14 - (15 - 4 ÷ 2 × 2)}]।",
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Internet, Networking & Cybersecurity",
+    "topic_name": "DDoS & Botnet Concepts",
+    "difficulty": "hard",
+    "question_en": "An attack in which thousands of compromised zombie computers (a botnet) simultaneously flood a target web server with traffic to make it unavailable to real users is called:",
+    "question_hi": "जब हजारों संक्रमित कंप्यूटर (बॉटनेट) एक साथ किसी वेब सर्वर पर अत्यधिक ट्रैफिक भेजकर उसे वैध उपयोगकर्ताओं के लिए ठप कर देते हैं, तो इस हमले को क्या कहते हैं?",
     "options_en": [
-      "3",
-      "4",
-      "6",
-      "2"
+      "SQL Injection",
+      "ARP Poisoning",
+      "Cross-Site Scripting (XSS)",
+      "DDoS (Distributed Denial of Service)"
     ],
     "options_hi": [
-      "3",
-      "4",
-      "6",
-      "2"
-    ],
-    "correct_option": 1,
-    "explanation_en": "Solve innermost: (15 - 4 ÷ 2 × 2) = 15 - 4 = 11. Next: {14 - 11} = 3. Next: [12 - 3] = 9. Finally: 36 ÷ 9 = 4.",
-    "explanation_hi": "(15 - 4) = 11 -> {14 - 11} = 3 -> [12 - 3] = 9 -> 36 ÷ 9 = 4।",
-    "shortcut_en": "Inner=11 -> Curly=3 -> Square=9 -> 36/9 = 4.",
-    "shortcut_hi": "36 / 9 = 4।",
-    "formula_text": "BODMAS order: () -> {} -> [] -> ÷",
-    "est_time_sec": 45,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Partnership & Simplification",
-    "topic_name": "Sleeping vs Active Working Partner",
-    "difficulty": "moderate",
-    "question_en": "A and B invest ₹30,000 and ₹50,000 in a shop. A receives 20% of the total profit for managing the shop, and the rest is shared in capital ratio. If total profit is ₹10,000, find A’s total earning.",
-    "question_hi": "A और B एक दुकान में ₹30,000 और ₹50,000 निवेश करते हैं। प्रबंधन के लिए A को कुल लाभ का 20% मिलता है और शेष पूँजी अनुपात में बँटता है। यदि कुल लाभ ₹10,000 है, तो A की कुल कमाई ज्ञात कीजिए।",
-    "options_en": [
-      "₹3,750",
-      "₹4,500",
-      "₹5,000",
-      "₹5,500"
-    ],
-    "options_hi": [
-      "₹3,750",
-      "₹4,500",
-      "₹5,000",
-      "₹5,500"
-    ],
-    "correct_option": 2,
-    "explanation_en": "Management fee for A = 20% of 10,000 = ₹2,000. Remaining profit = ₹8,000 divided in 3 : 5 -> A gets (3/8)×8000 = ₹3,000. Total for A = 2000 + 3000 = ₹5,000.",
-    "explanation_hi": "प्रबंधन शुल्क = ₹2,000। शेष ₹8,000 का 3/8 भाग = ₹3,000। A की कुल आय = ₹2,000 + ₹3,000 = ₹5,000।",
-    "shortcut_en": "2000 + (3/8)×8000 = ₹5,000.",
-    "shortcut_hi": "2000 + 3000 = ₹5,000।",
-    "formula_text": "Active Partner = Salary + Share of (Profit - Salary)",
-    "est_time_sec": 55,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Partnership & Simplification",
-    "topic_name": "Reciprocal Time Given Profit & Capital Ratio",
-    "difficulty": "moderate",
-    "question_en": "Three partners invested in the ratio 2 : 3 : 4 and shared annual profits in the ratio 4 : 9 : 8. Find the ratio of their investment durations.",
-    "question_hi": "तीन साझेदारों ने 2 : 3 : 4 के अनुपात में पूँजी निवेश की और 4 : 9 : 8 के अनुपात में लाभ प्राप्त किया। उनके निवेश की समयावधि का अनुपात ज्ञात कीजिए।",
-    "options_en": [
-      "2 : 3 : 2",
-      "4 : 3 : 2",
-      "2 : 3 : 4",
-      "1 : 3 : 2"
-    ],
-    "options_hi": [
-      "2 : 3 : 2",
-      "4 : 3 : 2",
-      "2 : 3 : 4",
-      "1 : 3 : 2"
-    ],
-    "correct_option": 0,
-    "explanation_en": "Time = Profit / Capital = (4/2) : (9/3) : (8/4) = 2 : 3 : 2.",
-    "explanation_hi": "समय अनुपात = लाभ / पूँजी = (4/2) : (9/3) : (8/4) = 2 : 3 : 2।",
-    "shortcut_en": "Divide profit by capital directly: 4/2 : 9/3 : 8/4 = 2:3:2.",
-    "shortcut_hi": "4/2 : 9/3 : 8/4 = 2 : 3 : 2।",
-    "formula_text": "Time Ratio = (P1/C1) : (P2/C2) : (P3/C3)",
-    "est_time_sec": 40,
-    "authenticity_type": "pattern_practice",
-    "exam_slugs": [
-      "ssc-cgl",
-      "ssc-chsl",
-      "rrb-ntpc",
-      "up-police"
-    ]
-  },
-  {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Partnership & Simplification",
-    "topic_name": "Nested Square Roots Simplification",
-    "difficulty": "moderate",
-    "question_en": "Simplify: √(59 + √(19 + √(33 + √9))).",
-    "question_hi": "सरल कीजिए: √(59 + √(19 + √(33 + √9)))।",
-    "options_en": [
-      "7",
-      "9",
-      "6",
-      "8"
-    ],
-    "options_hi": [
-      "7",
-      "9",
-      "6",
-      "8"
+      "SQL इंजेक्शन",
+      "ARP पॉइजनिंग",
+      "XSS हमला",
+      "DDoS (डिस्ट्रीब्यूटेड डिनायल ऑफ सर्विस)"
     ],
     "correct_option": 3,
-    "explanation_en": "Work from inside out: √9 = 3 -> √(33 + 3) = √36 = 6 -> √(19 + 6) = √25 = 5 -> √(59 + 5) = √64 = 8.",
-    "explanation_hi": "अंदर से बाहर हल करें: √9=3 -> √36=6 -> √25=5 -> √(59+5)=√64 = 8।",
-    "shortcut_en": "3 -> 6 -> 5 -> √(59+5) = 8.",
-    "shortcut_hi": "3 -> 6 -> 5 -> √64 = 8।",
-    "formula_text": "Evaluate nested radicals from innermost outwards",
-    "est_time_sec": 40,
+    "explanation_en": "DDoS overwhelms bandwidth/server resources from distributed compromised hosts (\"botnet\") to deny service availability; SQLi injects database queries.",
+    "explanation_hi": "DDoS हमले में कई संक्रमित सिस्टम (Botnet) एक साथ सर्वर पर ट्रैफिक की बाढ़ लाकर उसकी सेवाएँ बंद (Denial of Service) कर देते हैं।",
+    "shortcut_en": "Traffic flood from Botnet = DDoS.",
+    "shortcut_hi": "बॉटनेट ट्रैफिक बाढ़ = DDoS हमला।",
+    "formula_text": "CIA Triad: Availability Attack",
+    "est_time_sec": 25,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "ssc-cgl",
@@ -1680,32 +1190,32 @@
     ]
   },
   {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Partnership & Simplification",
-    "topic_name": "Surd Identity & Cube Difference Fraction",
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Internet, Networking & Cybersecurity",
+    "topic_name": "TCP vs UDP Characteristics",
     "difficulty": "hard",
-    "question_en": "Evaluate: (0.7³ - 0.3³) / (0.7² + 0.7 × 0.3 + 0.3²).",
-    "question_hi": "मान ज्ञात कीजिए: (0.7³ - 0.3³) / (0.7² + 0.7 × 0.3 + 0.3²)।",
+    "question_en": "Which Transport Layer protocol is connection-oriented, guarantees ordered and reliable packet delivery via 3-way handshake, and handles retransmissions?",
+    "question_hi": "ट्रांसपोर्ट लेयर का कौन-सा प्रोटोकॉल कनेक्शन-ओरिएंटेड (Connection-oriented) है और 3-वे हैंडशेक द्वारा डेटा की विश्वसनीय व क्रमबद्ध डिलीवरी सुनिश्चित करता है?",
     "options_en": [
-      "1.0",
-      "0.21",
-      "0.4",
-      "0.49"
+      "UDP (User Datagram Protocol)",
+      "TCP (Transmission Control Protocol)",
+      "ICMP",
+      "RIP"
     ],
     "options_hi": [
-      "1.0",
-      "0.21",
-      "0.4",
-      "0.49"
+      "UDP",
+      "TCP (ट्रांसमिशन कंट्रोल प्रोटोकॉल)",
+      "ICMP",
+      "RIP"
     ],
-    "correct_option": 2,
-    "explanation_en": "Since (a³ - b³)/(a² + ab + b²) = a - b, the expression simplifies immediately to 0.7 - 0.3 = 0.4.",
-    "explanation_hi": "सर्वसमिका (a³ - b³)/(a² + ab + b²) = a - b से सीधा उत्तर = 0.7 - 0.3 = 0.4।",
-    "shortcut_en": "a - b = 0.7 - 0.3 = 0.4.",
-    "shortcut_hi": "0.7 - 0.3 = 0.4।",
-    "formula_text": "(a³ - b³) / (a² + ab + b²) = a - b",
-    "est_time_sec": 30,
+    "correct_option": 1,
+    "explanation_en": "TCP uses SYN -> SYN-ACK -> ACK 3-way handshake and guarantees reliable ordered delivery; UDP is connectionless and faster (used for live streaming/DNS).",
+    "explanation_hi": "TCP एक कनेक्शन-ओरिएंटेड प्रोटोकॉल है जो 3-वे हैंडशेक से विश्वसनीय डिलीवरी देता है, जबकि UDP कनेक्शनलेस और तेज है।",
+    "shortcut_en": "Reliable + 3-way handshake = TCP; Fast/Connectionless = UDP.",
+    "shortcut_hi": "विश्वसनीय व हैंडशेक = TCP।",
+    "formula_text": "TCP (Reliable) vs UDP (Best-Effort)",
+    "est_time_sec": 25,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "ssc-cgl",
@@ -1715,32 +1225,522 @@
     ]
   },
   {
-    "section": "Quantitative Aptitude",
-    "subject_name": "Quantitative Aptitude",
-    "chapter_name": "Partnership & Simplification",
-    "topic_name": "Three-Partner Staggered Investment & Tax/Charity Pool",
-    "difficulty": "hard",
-    "question_en": "A, B, and C enter a partnership with capitals in ratio 1/2 : 1/3 : 1/4. After 2 months, A withdraws half of his capital. If total annual profit is ₹37,800, find B’s share.",
-    "question_hi": "A, B और C क्रमशः 1/2 : 1/3 : 1/4 के अनुपात में पूँजी लगाकर साझेदारी करते हैं। 2 महीने बाद A अपनी आधी पूँजी निकाल लेता है। यदि वार्षिक कुल लाभ ₹37,800 है, तो B का हिस्सा ज्ञात कीजिए।",
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Static GK — Awards, Books & Orgs",
+    "topic_name": "UNESCO & UN Headquarters",
+    "difficulty": "easy",
+    "question_en": "Where is the headquarters of UNESCO (United Nations Educational, Scientific and Cultural Organization) located?",
+    "question_hi": "यूनेस्को (UNESCO) का मुख्यालय कहाँ स्थित है?",
     "options_en": [
-      "₹14,400",
-      "₹12,600",
-      "₹10,800",
-      "₹16,200"
+      "Paris, France",
+      "Geneva, Switzerland",
+      "Vienna, Austria",
+      "Rome, Italy"
     ],
     "options_hi": [
-      "₹14,400",
-      "₹12,600",
-      "₹10,800",
-      "₹16,200"
+      "पेरिस, फ्रांस",
+      "जिनेवा, स्विट्जरलैंड",
+      "वियना, ऑस्ट्रिया",
+      "रोम, इटली"
     ],
     "correct_option": 0,
-    "explanation_en": "Scale 1/2 : 1/3 : 1/4 by LCM 12 -> Initial capitals = 6 : 4 : 3. Effective cap×months: A = 6×2 + 3×10 = 42; B = 4×12 = 48; C = 3×12 = 36. Ratio = 7 : 8 : 6 (sum 21). B = (8/21) × 37,800 = ₹14,400.",
-    "explanation_hi": "प्रारंभिक पूँजी = 6 : 4 : 3। A = 6×2 + 3×10 = 42; B = 4×12 = 48; C = 3×12 = 36 -> अनुपात = 7 : 8 : 6। B का हिस्सा = (8/21) × 37,800 = ₹14,400।",
-    "shortcut_en": "LCM 12 -> 6:4:3 -> A=42, B=48, C=36 -> 7:8:6 -> 8/21 × 37,800 = ₹14,400.",
-    "shortcut_hi": "अनुपात 7:8:6 -> B = (8/21)×37,800 = ₹14,400।",
-    "formula_text": "Clear fractions via LCM first, then Σ(C_i × T_i)",
-    "est_time_sec": 75,
+    "explanation_en": "UNESCO HQ = Paris; UNICEF HQ = New York; WHO/WTO/ILO = Geneva; FAO/WFP = Rome; IAEA/OPEC = Vienna.",
+    "explanation_hi": "UNESCO का मुख्यालय पेरिस (फ्रांस) में है; WHO/WTO जिनेवा में, यूनिसेफ न्यूयॉर्क में और IAEA वियना में है।",
+    "shortcut_en": "UNESCO = Paris | WHO/WTO/ILO = Geneva | FAO = Rome.",
+    "shortcut_hi": "यूनेस्को = पेरिस।",
+    "formula_text": "UN Specialized Agency HQs",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Static GK — Awards, Books & Orgs",
+    "topic_name": "National Important Days",
+    "difficulty": "easy",
+    "question_en": "National Science Day is celebrated across India on February 28 every year to commemorate which scientific discovery?",
+    "question_hi": "भारत में प्रतिवर्ष 28 फरवरी को \"राष्ट्रीय विज्ञान दिवस\" किस वैज्ञानिक खोज की स्मृति में मनाया जाता है?",
+    "options_en": [
+      "Birth anniversary of Homi J. Bhabha",
+      "Launch of Aryabhata satellite",
+      "Discovery of Boson statistics by S.N. Bose",
+      "Discovery of the Raman Effect by C.V. Raman (1928)"
+    ],
+    "options_hi": [
+      "होमी जहांगीर भाभा की जयंती",
+      "आर्यभट्ट उपग्रह प्रक्षेपण",
+      "बोस-आइंस्टीन सांख्यिकी",
+      "सी.वी. रमन द्वारा \"रमन प्रभाव\" की खोज (1928)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Sir C.V. Raman announced the discovery of the Raman Effect on February 28, 1928, earning India’s first science Nobel Prize in Physics in 1930.",
+    "explanation_hi": "सर सी.वी. रमन ने 28 फरवरी 1928 को रमन प्रभाव की खोज की घोषणा की थी (1930 में भौतिकी का नोबेल मिला)।",
+    "shortcut_en": "Feb 28 = National Science Day = Raman Effect (1928).",
+    "shortcut_hi": "28 फरवरी = रमन प्रभाव (विज्ञान दिवस)।",
+    "formula_text": "Indian Scientific Days",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Static GK — Awards, Books & Orgs",
+    "topic_name": "Indian Literary Awards",
+    "difficulty": "easy",
+    "question_en": "Which is India’s highest literary award, instituted by Bharatiya Jnanpith in 1961 (first awarded to G. Sankara Kurup in 1965)?",
+    "question_hi": "भारत का सर्वोच्च साहित्यिक पुरस्कार कौन-सा है जिसकी स्थापना 1961 में हुई और प्रथम विजेता जी. शंकर कुरुप (1965) थे?",
+    "options_en": [
+      "Sahitya Akademi Fellowship",
+      "Vyas Samman",
+      "Jnanpith Award",
+      "Saraswati Samman"
+    ],
+    "options_hi": [
+      "साहित्य अकादमी पुरस्कार",
+      "व्यास सम्मान",
+      "ज्ञानपीठ पुरस्कार",
+      "सरस्वती सम्मान"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Jnanpith Award honours authors across 22 Eighth Schedule languages (+ English since 2018); first winner was Malayalam poet G. Sankara Kurup (1965), first Hindi winner Sumitranandan Pant (1968).",
+    "explanation_hi": "ज्ञानपीठ पुरस्कार भारत का सर्वोच्च साहित्य सम्मान है (प्रथम विजेता जी. शंकर कुरुप; प्रथम हिंदी विजेता सुमित्रानंदन पंत)।",
+    "shortcut_en": "Highest Literary = Jnanpith (1965: G. Sankara Kurup; Hindi 1st: Pant).",
+    "shortcut_hi": "सर्वोच्च साहित्य सम्मान = ज्ञानपीठ।",
+    "formula_text": "National Honours & Awards",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Static GK — Awards, Books & Orgs",
+    "topic_name": "Famous Autobiographies",
+    "difficulty": "easy",
+    "question_en": "Who co-authored (with Arun Tiwari) the celebrated Indian autobiography \"Wings of Fire\"?",
+    "question_hi": "प्रसिद्ध आत्मकथा \"विंग्स ऑफ फायर\" (Wings of Fire) किस महान भारतीय व्यक्तित्व से संबंधित है?",
+    "options_en": [
+      "Dr. A.P.J. Abdul Kalam",
+      "Dr. Vikram Sarabhai",
+      "Atal Bihari Vajpayee",
+      "Dr. Verghese Kurien"
+    ],
+    "options_hi": [
+      "डॉ. ए.पी.जे. अब्दुल कलाम",
+      "डॉ. विक्रम साराभाई",
+      "अटल बिहारी वाजपेयी",
+      "डॉ. वर्गीज कुरियन"
+    ],
+    "correct_option": 0,
+    "explanation_en": "\"Wings of Fire\" (1999) chronicles the early life and rocketry/missile work of Dr. A.P.J. Abdul Kalam (also author of \"Ignited Minds\" and \"India 2020\").",
+    "explanation_hi": "\"विंग्स ऑफ फायर\" (अग्नि की उड़ान) भारत के मिसाइल मैन एवं पूर्व राष्ट्रपति डॉ. ए.पी.जे. अब्दुल कलाम की आत्मकथा है।",
+    "shortcut_en": "Wings of Fire + Ignited Minds = Dr. APJ Abdul Kalam.",
+    "shortcut_hi": "विंग्स ऑफ फायर = डॉ. ए.पी.जे. अब्दुल कलाम।",
+    "formula_text": "Famous Books & Authors",
+    "est_time_sec": 15,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Static GK — Awards, Books & Orgs",
+    "topic_name": "Global Days & Awareness Dates",
+    "difficulty": "moderate",
+    "question_en": "Which pair of \"Important Day : Date\" is INCORRECT?",
+    "question_hi": "निम्नलिखित में से कौन-सा \"महत्वपूर्ण दिवस : तिथि\" युग्म गलत है?",
+    "options_en": [
+      "International Yoga Day : June 21",
+      "World Environment Day : July 5",
+      "National Voters Day : January 25",
+      "World Water Day : March 22"
+    ],
+    "options_hi": [
+      "अंतर्राष्ट्रीय योग दिवस : 21 जून",
+      "विश्व पर्यावरण दिवस : 5 जुलाई",
+      "राष्ट्रीय मतदाता दिवस : 25 जनवरी",
+      "विश्व जल दिवस : 22 मार्च"
+    ],
+    "correct_option": 1,
+    "explanation_en": "World Environment Day is observed on June 5 (commemorating the 1972 Stockholm Conference), NOT July 5.",
+    "explanation_hi": "विश्व पर्यावरण दिवस प्रतिवर्ष 5 जून को मनाया जाता है (5 जुलाई को नहीं)।",
+    "shortcut_en": "Environment=June 5 | Water=Mar 22 | Earth=Apr 22 | Biodiversity=May 22.",
+    "shortcut_hi": "विश्व पर्यावरण दिवस = 5 जून।",
+    "formula_text": "22nd Series: Water(Mar) -> Earth(Apr) -> Bio(May)",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Static GK — Awards, Books & Orgs",
+    "topic_name": "International Organisations Founded in 1945/48/95",
+    "difficulty": "moderate",
+    "question_en": "The World Trade Organization (WTO) officially came into existence on January 1, 1995, replacing which earlier trade agreement via the Marrakesh Agreement?",
+    "question_hi": "1 जनवरी 1995 को मराकेश समझौते के तहत स्थापित विश्व व्यापार संगठन (WTO) ने किस पूर्ववर्ती व्यापार समझौते का स्थान लिया था?",
+    "options_en": [
+      "NATO",
+      "GATT (General Agreement on Tariffs and Trade)",
+      "NAFTA",
+      "COMECON"
+    ],
+    "options_hi": [
+      "NATO",
+      "GATT (जनरल एग्रीमेंट ऑन टैरिफ्स एंड ट्रेड)",
+      "NAFTA",
+      "COMECON"
+    ],
+    "correct_option": 1,
+    "explanation_en": "WTO (HQ Geneva) replaced GATT (established 1948) on Jan 1, 1995 following the Uruguay Round & Marrakesh Agreement (1994).",
+    "explanation_hi": "उरुग्वे दौर और मराकेश समझौते (1994) के बाद 1 जनवरी 1995 को GATT के स्थान पर WTO (मुख्यालय जिनेवा) की स्थापना हुई।",
+    "shortcut_en": "GATT (1948) -> WTO (Jan 1, 1995, Geneva).",
+    "shortcut_hi": "WTO ने GATT का स्थान लिया (1995)।",
+    "formula_text": "Bretton Woods & Trade Orgs",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Static GK — Awards, Books & Orgs",
+    "topic_name": "Dadasaheb Phalke & Bharat Ratna",
+    "difficulty": "moderate",
+    "question_en": "Who was the FIRST recipient of the Dadasaheb Phalke Award (instituted in 1969), India’s highest honour in cinema?",
+    "question_hi": "भारतीय सिनेमा के सर्वोच्च सम्मान \"दादासाहब फाल्के पुरस्कार\" (स्थापना 1969) की प्रथम प्राप्तकर्ता कौन थीं?",
+    "options_en": [
+      "Prithviraj Kapoor",
+      "Satyajit Ray",
+      "Nargis Dutt",
+      "Devika Rani Roerich"
+    ],
+    "options_hi": [
+      "पृथ्वीराज कपूर",
+      "सत्यजीत रे",
+      "नरगिस दत्त",
+      "देविका रानी रोरिक"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Actress Devika Rani received the inaugural Dadasaheb Phalke Award in 1969 for lifetime contribution to Indian cinema.",
+    "explanation_hi": "अभिनेत्री देविका रानी को 1969 में पहला दादासाहब फाल्के पुरस्कार प्रदान किया गया था।",
+    "shortcut_en": "1st Dadasaheb Phalke (1969) = Devika Rani.",
+    "shortcut_hi": "प्रथम दादासाहब फाल्के = देविका रानी।",
+    "formula_text": "First Recipients in Cinema & Arts",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Static GK — Awards, Books & Orgs",
+    "topic_name": "Nobel Prize & Indian Laureates",
+    "difficulty": "moderate",
+    "question_en": "In which category is the Nobel Prize awarded in Oslo (Norway) rather than Stockholm (Sweden)?",
+    "question_hi": "निम्नलिखित में से किस एक श्रेणी का नोबेल पुरस्कार स्वीडन (स्टॉकहोम) के बजाय नॉर्वे (ओस्लो) में प्रदान किया जाता है?",
+    "options_en": [
+      "Nobel Peace Prize",
+      "Nobel Prize in Physics",
+      "Nobel Prize in Literature",
+      "Nobel Prize in Medicine"
+    ],
+    "options_hi": [
+      "नोबेल शांति पुरस्कार (Peace)",
+      "भौतिकी",
+      "साहित्य",
+      "चिकित्सा विज्ञान"
+    ],
+    "correct_option": 0,
+    "explanation_en": "As mandated in Alfred Nobel’s will, Physics, Chemistry, Medicine, Literature (plus Economics) are awarded in Stockholm, while the Nobel Peace Prize is awarded by the Norwegian Nobel Committee in Oslo.",
+    "explanation_hi": "अल्फ्रेड नोबेल की वसीयत के अनुसार शांति का नोबेल पुरस्कार ओस्लो (नॉर्वे) में दिया जाता है, जबकि शेष सभी श्रेणियाँ स्टॉकहोम (स्वीडन) में दी जाती हैं।",
+    "shortcut_en": "Peace = Oslo, Norway; All other 5 = Stockholm, Sweden.",
+    "shortcut_hi": "शांति नोबेल = ओस्लो (नॉर्वे)।",
+    "formula_text": "Nobel Prize Institutions",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Static GK — Awards, Books & Orgs",
+    "topic_name": "BIMSTEC & Regional Blocs",
+    "difficulty": "moderate",
+    "question_en": "Where is the permanent Secretariat of SAARC (South Asian Association for Regional Cooperation) situated?",
+    "question_hi": "दक्षिण एशियाई क्षेत्रीय सहयोग संगठन (SAARC / दक्षेस) का स्थायी सचिवालय कहाँ स्थित है?",
+    "options_en": [
+      "Dhaka, Bangladesh",
+      "New Delhi, India",
+      "Kathmandu, Nepal",
+      "Colombo, Sri Lanka"
+    ],
+    "options_hi": [
+      "ढाका, बांग्लादेश",
+      "नई दिल्ली, भारत",
+      "काठमांडू, नेपाल",
+      "कोलंबो, श्रीलंका"
+    ],
+    "correct_option": 2,
+    "explanation_en": "SAARC (8 members, founded Dec 8, 1985 in Dhaka) has its Secretariat in Kathmandu (Nepal); BIMSTEC (founded 1997) has its Secretariat in Dhaka.",
+    "explanation_hi": "SAARC की स्थापना 1985 में ढाका में हुई थी तथा इसका स्थायी सचिवालय काठमांडू (नेपाल) में स्थित है (BIMSTEC का सचिवालय ढाका में है)।",
+    "shortcut_en": "SAARC HQ = Kathmandu; BIMSTEC HQ = Dhaka; ASEAN = Jakarta.",
+    "shortcut_hi": "सार्क मुख्यालय = काठमांडू; बिम्सटेक = ढाका।",
+    "formula_text": "Asian Regional Organizations",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Static GK — Awards, Books & Orgs",
+    "topic_name": "Classical Historical & Modern Books",
+    "difficulty": "moderate",
+    "question_en": "Who wrote the classic anti-colonial economic critique \"Poverty and Un-British Rule in India\", putting forward the \"Drain of Wealth\" theory?",
+    "question_hi": "धन के निष्कासन सिद्धांत (Drain of Wealth) पर आधारित प्रसिद्ध पुस्तक \"पॉवर्टी एंड अन-ब्रिटिश रूल इन इंडिया\" किसने लिखी थी?",
+    "options_en": [
+      "R.C. Dutt",
+      "Dadabhai Naoroji",
+      "Gopal Krishna Gokhale",
+      "Mahadev Govind Ranade"
+    ],
+    "options_hi": [
+      "आर.सी. दत्त",
+      "दादाभाई नौरोजी",
+      "गोपाल कृष्ण गोखले",
+      "महादेव गोविंद रानाडे"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Dadabhai Naoroji (known as the \"Grand Old Man of India\") authored \"Poverty and Un-British Rule in India\" (1901) formulating the Drain Theory.",
+    "explanation_hi": "\"ग्रैंड ओल्ड मैन ऑफ इंडिया\" दादाभाई नौरोजी ने 1901 में यह पुस्तक लिखकर ब्रिटिश आर्थिक शोषण (धन निष्कासन सिद्धांत) को उजागर किया।",
+    "shortcut_en": "Drain of Wealth + Poverty & Un-British Rule = Dadabhai Naoroji.",
+    "shortcut_hi": "दादाभाई नौरोजी (Grand Old Man of India)।",
+    "formula_text": "Economic Nationalism Literature",
+    "est_time_sec": 20,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Static GK — Awards, Books & Orgs",
+    "topic_name": "Sports Trophies & National Days",
+    "difficulty": "moderate",
+    "question_en": "National Sports Day (August 29) in India honours the birth anniversary of which legendary hockey Olympian?",
+    "question_hi": "भारत में 29 अगस्त को \"राष्ट्रीय खेल दिवस\" किस महान हॉकी खिलाड़ी की जयंती के उपलक्ष्य में मनाया जाता है?",
+    "options_en": [
+      "Balbir Singh Sr.",
+      "Milkha Singh",
+      "Major Dhyan Chand",
+      "K.D. Jadhav"
+    ],
+    "options_hi": [
+      "बलबीर सिंह सीनियर",
+      "मिल्खा सिंह",
+      "मेजर ध्यानचंद",
+      "के.डी. जाधव"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Born August 29, 1905 in Prayagraj, hockey wizard Major Dhyan Chand won three Olympic gold medals (1928, 1932, 1936). The highest sporting honour was also renamed Major Dhyan Chand Khel Ratna Award.",
+    "explanation_hi": "29 अगस्त 1905 को प्रयागराज में जन्मे हॉकी के जादूगर मेजर ध्यानचंद की जयंती पर राष्ट्रीय खेल दिवस मनाया जाता है।",
+    "shortcut_en": "Aug 29 = Major Dhyan Chand = National Sports Day.",
+    "shortcut_hi": "29 अगस्त = मेजर ध्यानचंद।",
+    "formula_text": "Major Dhyan Chand Legacy",
+    "est_time_sec": 15,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Static GK — Awards, Books & Orgs",
+    "topic_name": "International Organisations (ADB & BRICS NDB)",
+    "difficulty": "moderate",
+    "question_en": "Where are the headquarters of the Asian Development Bank (ADB) and the BRICS New Development Bank (NDB) located respectively?",
+    "question_hi": "एशियाई विकास बैंक (ADB) और BRICS न्यू डेवलपमेंट बैंक (NDB) के मुख्यालय क्रमशः कहाँ स्थित हैं?",
+    "options_en": [
+      "Mandaluyong (Manila, Philippines) and Shanghai (China)",
+      "Beijing and Tokyo",
+      "Singapore and New Delhi",
+      "Tokyo and Shanghai"
+    ],
+    "options_hi": [
+      "मनीला (फिलीपींस) और शंघाई (चीन)",
+      "बीजिंग व टोक्यो",
+      "सिंगापुर व नई दिल्ली",
+      "टोक्यो व शंघाई"
+    ],
+    "correct_option": 0,
+    "explanation_en": "ADB (est. 1966) HQ = Mandaluyong (Metro Manila, Philippines); NDB (BRICS, est. 2014/15) HQ = Shanghai, China; AIIB HQ = Beijing.",
+    "explanation_hi": "ADB का मुख्यालय मनीला (फिलीपींस) में है तथा BRICS न्यू डेवलपमेंट बैंक (NDB) का मुख्यालय शंघाई (चीन) में है (AIIB बीजिंग में)।",
+    "shortcut_en": "ADB=Manila | NDB=Shanghai | AIIB=Beijing.",
+    "shortcut_hi": "ADB = मनीला | NDB = शंघाई।",
+    "formula_text": "Multilateral Development Banks",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Static GK — Awards, Books & Orgs",
+    "topic_name": "Magsaysay & Booker Indian Winners",
+    "difficulty": "hard",
+    "question_en": "Who was the FIRST Indian citizen to win the Ramon Magsaysay Award (1958, often called Asia’s Nobel Prize) in Community Leadership?",
+    "question_hi": "सामुदायिक नेतृत्व श्रेणी में रेमन मैग्सेसे पुरस्कार (1958) जीतने वाले प्रथम भारतीय कौन थे?",
+    "options_en": [
+      "Mother Teresa",
+      "Verghese Kurien",
+      "Jayaprakash Narayan",
+      "Acharya Vinoba Bhave"
+    ],
+    "options_hi": [
+      "मदर टेरेसा",
+      "वर्गीज कुरियन",
+      "जयप्रकाश नारायण",
+      "आचार्य विनोबा भावे"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Bhoodan Movement leader Acharya Vinoba Bhave won the inaugural 1958 Ramon Magsaysay Award for Community Leadership.",
+    "explanation_hi": "भूदान आंदोलन के प्रणेता आचार्य विनोबा भावे 1958 में प्रथम रेमन मैग्सेसे पुरस्कार विजेता भारतीय थे।",
+    "shortcut_en": "1st Indian Magsaysay (1958) + 1st Individual Satyagrahi (1940) = Vinoba Bhave.",
+    "shortcut_hi": "प्रथम मैग्सेसे विजेता भारतीय = विनोबा भावे (1958)।",
+    "formula_text": "Indian Magsaysay Pioneers",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Static GK — Awards, Books & Orgs",
+    "topic_name": "International Booker Prize Translation",
+    "difficulty": "hard",
+    "question_en": "Which Hindi novel authored by Geetanjali Shree (and translated into English by Daisy Rockwell) became the FIRST book written in an Indian language to win the International Booker Prize (2022)?",
+    "question_hi": "गीतांजलि श्री द्वारा लिखित किस हिंदी उपन्यास (अंग्रेजी अनुवाद: डेज़ी रॉकवेल) ने 2022 में पहली बार अंतर्राष्ट्रीय बुकर पुरस्कार जीतकर इतिहास रचा?",
+    "options_en": [
+      "Ret ki Machhli",
+      "Tamasa",
+      "Tomb of Sand (रेत समाधि)",
+      "Maila Anchal"
+    ],
+    "options_hi": [
+      "रेत की मछली",
+      "तमस",
+      "रेत समाधि (Tomb of Sand)",
+      "मैला आँचल"
+    ],
+    "correct_option": 2,
+    "explanation_en": "\"Ret Samadhi\" (translated as \"Tomb of Sand\" by Daisy Rockwell) won the 2022 International Booker Prize — the first translated Hindi work to win.",
+    "explanation_hi": "\"रेत समाधि\" (Tomb of Sand) अंतर्राष्ट्रीय बुकर पुरस्कार (2022) जीतने वाला पहला हिंदी/भारतीय भाषा का उपन्यास बना।",
+    "shortcut_en": "Ret Samadhi / Tomb of Sand (2022) = Geetanjali Shree.",
+    "shortcut_hi": "रेत समाधि = गीतांजलि श्री।",
+    "formula_text": "Landmark Literary Breakthroughs",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police"
+    ]
+  },
+  {
+    "section": "General Knowledge",
+    "subject_name": "General Knowledge",
+    "chapter_name": "Static GK — Awards, Books & Orgs",
+    "topic_name": "Pravasi Bharatiya & UN Official Languages",
+    "difficulty": "hard",
+    "question_en": "How many official languages does the United Nations (UN) recognise, and which two are working languages of the UN Secretariat?",
+    "question_hi": "संयुक्त राष्ट्र (UN) की कुल कितनी आधिकारिक भाषाएँ हैं तथा UN सचिवालय की मुख्य कार्यकारी भाषाएँ कौन-सी दो हैं?",
+    "options_en": [
+      "6 official languages; English and French are working languages",
+      "5 official languages; English and Spanish are working languages",
+      "6 official languages; English and Chinese are working languages",
+      "7 official languages; English, French, and German are working languages"
+    ],
+    "options_hi": [
+      "6 आधिकारिक भाषाएँ; अंग्रेजी और फ्रेंच मुख्य कार्यकारी भाषाएँ हैं",
+      "5 भाषाएँ; अंग्रेजी व स्पेनिश",
+      "6 भाषाएँ; अंग्रेजी व चीनी",
+      "7 भाषाएँ; अंग्रेजी, फ्रेंच व जर्मन"
+    ],
+    "correct_option": 0,
+    "explanation_en": "The UN has 6 official languages — Arabic, Chinese, English, French, Russian, and Spanish (FACERS acronym). English and French are the two working languages of the UN Secretariat.",
+    "explanation_hi": "UN की 6 आधिकारिक भाषाएँ (FACERS: French, Arabic, Chinese, English, Russian, Spanish) हैं, जिनमें अंग्रेजी व फ्रेंच सचिवालय की कार्यकारी भाषाएँ हैं।",
+    "shortcut_en": "6 UN Languages = FACERS; Working = English + French.",
+    "shortcut_hi": "UN 6 भाषाएँ (FACERS); कार्यकारी = अंग्रेजी व फ्रेंच।",
+    "formula_text": "UN Charter Languages (FACERS)",
+    "est_time_sec": 30,
     "authenticity_type": "pattern_practice",
     "exam_slugs": [
       "ssc-cgl",
