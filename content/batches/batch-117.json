@@ -1,0 +1,1752 @@
+[
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Number Series",
+    "topic_name": "Cube + 1 Sequence",
+    "difficulty": "easy",
+    "question_en": "Find the missing term in the series: `2, 9, 28, 65, 126, ?`",
+    "question_hi": "श्रेणी `2, 9, 28, 65, 126, ?` में अगला पद ज्ञात कीजिए।",
+    "options_en": [
+      "216",
+      "215",
+      "217",
+      "225"
+    ],
+    "options_hi": [
+      "216",
+      "215",
+      "217",
+      "225"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Rule: n³ + 1 for n = 1..6 -> 6³ + 1 = 216 + 1 = 217.",
+    "explanation_hi": "नियम: n³ + 1 (n=6 पर 216 + 1 = 217)।",
+    "shortcut_en": "Rule: n³ + 1 for n = 1..6 -> 6³ + 1 = 216 + 1 = 217.",
+    "shortcut_hi": "नियम: n³ + 1 (n=6 पर 216 + 1 = 217)।",
+    "formula_text": "n³ + 1",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Alphabet Analogy",
+    "topic_name": "Shift +4 Letter Analogy",
+    "difficulty": "easy",
+    "question_en": "Complete the letter analogy: BDHL : FHLP :: CEMP : ?",
+    "question_hi": "अक्षर सादृश्य पूर्ण कीजिए: BDHL : FHLP :: CEMP : ?",
+    "options_en": [
+      "GHQT",
+      "GJRT",
+      "HIQT",
+      "GIQT"
+    ],
+    "options_hi": [
+      "GHQT",
+      "GJRT",
+      "HIQT",
+      "GIQT"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Each letter advances by +4: C->G, E->I, M->Q, P->T -> GIQT.",
+    "explanation_hi": "प्रत्येक अक्षर में +4 करने पर GIQT प्राप्त होता है।",
+    "shortcut_en": "Each letter advances by +4: C->G, E->I, M->Q, P->T -> GIQT.",
+    "shortcut_hi": "प्रत्येक अक्षर में +4 करने पर GIQT प्राप्त होता है।",
+    "formula_text": "+4 letter shift",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Word Analogy",
+    "topic_name": "State and High Court Seat UP",
+    "difficulty": "easy",
+    "question_en": "Maharashtra : Mumbai High Court :: Uttar Pradesh : ?",
+    "question_hi": "महाराष्ट्र : मुंबई उच्च न्यायालय :: उत्तर प्रदेश : ?",
+    "options_en": [
+      "Kanpur",
+      "Prayagraj (Allahabad High Court)",
+      "Meerut",
+      "Varanasi"
+    ],
+    "options_hi": [
+      "कानपुर",
+      "प्रयागराज (इलाहाबाद उच्च न्यायालय)",
+      "मेरठ",
+      "वाराणसी"
+    ],
+    "correct_option": 1,
+    "explanation_en": "UP High Court is seated at Prayagraj (with Lucknow Bench).",
+    "explanation_hi": "उत्तर प्रदेश का उच्च न्यायालय प्रयागराज (इलाहाबाद) में स्थित है।",
+    "shortcut_en": "UP High Court is seated at Prayagraj (with Lucknow Bench).",
+    "shortcut_hi": "उत्तर प्रदेश का उच्च न्यायालय प्रयागराज (इलाहाबाद) में स्थित है।",
+    "formula_text": "State High Court Principal Seat",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Word Digit Count & Reverse Code",
+    "difficulty": "easy",
+    "question_en": "In a code language, \"POLICE\" is written as \"ECILOP\". How will \"DAROGA\" be written?",
+    "question_hi": "यदि कूट भाषा में \"POLICE\" को \"ECILOP\" लिखा जाए, तो \"DAROGA\" को क्या लिखा जाएगा?",
+    "options_en": [
+      "AGORAD",
+      "ARGODA",
+      "AGORDA",
+      "ADOGAR"
+    ],
+    "options_hi": [
+      "AGORAD",
+      "ARGODA",
+      "AGORDA",
+      "ADOGAR"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Simple reversal of the letters -> D-A-R-O-G-A reversed = AGORAD.",
+    "explanation_hi": "अक्षरों को उल्टे क्रम में लिखने पर AGORAD प्राप्त होता है।",
+    "shortcut_en": "Simple reversal of the letters -> D-A-R-O-G-A reversed = AGORAD.",
+    "shortcut_hi": "अक्षरों को उल्टे क्रम में लिखने पर AGORAD प्राप्त होता है।",
+    "formula_text": "Full letter reversal",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Odd One Out",
+    "topic_name": "Capitals vs Non-Capital City",
+    "difficulty": "easy",
+    "question_en": "Pick the odd city out: Patna, Bhopal, Jaipur, Kanpur.",
+    "question_hi": "निम्नलिखित शहरों में से असंगत शहर चुनिए: पटना, भोपाल, जयपुर, कानपुर।",
+    "options_en": [
+      "Patna",
+      "Bhopal",
+      "Kanpur",
+      "Jaipur"
+    ],
+    "options_hi": [
+      "पटना",
+      "भोपाल",
+      "कानपुर",
+      "जयपुर"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Patna (Bihar), Bhopal (MP), Jaipur (Rajasthan) are State Capitals; Kanpur is not a State Capital.",
+    "explanation_hi": "पटना, भोपाल व जयपुर राज्यों की राजधानियाँ हैं जबकि कानपुर राजधानी नहीं है।",
+    "shortcut_en": "Patna (Bihar), Bhopal (MP), Jaipur (Rajasthan) are State Capitals; Kanpur is not a State Capital.",
+    "shortcut_hi": "पटना, भोपाल व जयपुर राज्यों की राजधानियाँ हैं जबकि कानपुर राजधानी नहीं है।",
+    "formula_text": "State capitals vs industrial city",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Blood Relations",
+    "topic_name": "Brother of Father Maternal/Paternal",
+    "difficulty": "easy",
+    "question_en": "Anil says, \"Sita is the wife of the grandson of my mother.\" How is Anil related to Sita (assuming Anil has no siblings)?",
+    "question_hi": "अनिल कहता है, \"सीता मेरी माता के पोते की पत्नी है।\" यदि अनिल इकलौती संतान है, तो अनिल का सीता से क्या संबंध है?",
+    "options_en": [
+      "Father",
+      "Husband",
+      "Uncle",
+      "Father-in-law"
+    ],
+    "options_hi": [
+      "पिता",
+      "पति",
+      "चाचा",
+      "ससुर"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Mother's grandson (Anil being only child) = Anil's son; son's wife = daughter-in-law -> Anil is Father-in-law.",
+    "explanation_hi": "माता का पोता = अनिल का पुत्र; पुत्र की पत्नी सीता = बहू => अनिल ससुर हैं।",
+    "shortcut_en": "Mother's grandson (Anil being only child) = Anil's son; son's wife = daughter-in-law -> Anil is Father-in-law.",
+    "shortcut_hi": "माता का पोता = अनिल का पुत्र; पुत्र की पत्नी सीता = बहू => अनिल ससुर हैं।",
+    "formula_text": "Only child grandson = own son",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Direction Sense",
+    "topic_name": "Final Facing Direction After Turns",
+    "difficulty": "easy",
+    "question_en": "Meera faces South. She turns 90° clockwise, walks 10 m, turns 90° clockwise again, and walks 5 m. Which direction is she facing now?",
+    "question_hi": "मीरा दक्षिण की ओर मुख करके खड़ी है। वह 90° दक्षिणावर्त घूमकर 10 मी चलती है, फिर 90° दक्षिणावर्त घूमकर 5 मी चलती है। अब उसका मुख किस दिशा में है?",
+    "options_en": [
+      "East",
+      "North",
+      "West",
+      "South"
+    ],
+    "options_hi": [
+      "पूर्व",
+      "उत्तर",
+      "पश्चिम",
+      "दक्षिण"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Two 90° clockwise turns = 180° reversal -> opposite of South = North.",
+    "explanation_hi": "दो बार 90° दक्षिणावर्त = 180° मुड़ना => दक्षिण का विपरीत उत्तर।",
+    "shortcut_en": "Two 90° clockwise turns = 180° reversal -> opposite of South = North.",
+    "shortcut_hi": "दो बार 90° दक्षिणावर्त = 180° मुड़ना => दक्षिण का विपरीत उत्तर।",
+    "formula_text": "180° reversal",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Venn Diagram",
+    "topic_name": "Animal Mammal Dog Relation",
+    "difficulty": "easy",
+    "question_en": "Which Venn diagram correctly connects: \"Dogs\", \"Mammals\", \"Animals\"?",
+    "question_hi": "\"कुत्ते\", \"स्तनधारी (Mammals)\" और \"पशु/जानवर (Animals)\" के बीच सही वेन आरेख संबंध क्या है?",
+    "options_en": [
+      "Three strictly concentric nested circles (Dogs inside Mammals inside Animals)",
+      "Three disjoint circles",
+      "Two overlapping outside third",
+      "Mammals inside Dogs"
+    ],
+    "options_hi": [
+      "तीन संकेंद्री वृत्त (कुत्ते ⊂ स्तनधारी ⊂ जानवर)",
+      "तीन अलग वृत्त",
+      "आंशिक कटे वृत्त",
+      "कुत्ते में स्तनधारी"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Every Dog is a Mammal and every Mammal is an Animal -> strictly nested subsets.",
+    "explanation_hi": "सभी कुत्ते स्तनधारी हैं और सभी स्तनधारी जानवर हैं => तीन संकेंद्री वृत्त।",
+    "shortcut_en": "Every Dog is a Mammal and every Mammal is an Animal -> strictly nested subsets.",
+    "shortcut_hi": "सभी कुत्ते स्तनधारी हैं और सभी स्तनधारी जानवर हैं => तीन संकेंद्री वृत्त।",
+    "formula_text": "Strict subset chain",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Mathematical Operations",
+    "topic_name": "Interchange Plus & Multiply",
+    "difficulty": "easy",
+    "question_en": "If you interchange signs `+` and `×` as well as numbers `4` and `6`, find the value of `4 × 5 + 6`.",
+    "question_hi": "यदि चिह्नों `+` व `×` तथा संख्याओं `4` व `6` को आपस में बदल दिया जाए, तो `4 × 5 + 6` का मान क्या होगा?",
+    "options_en": [
+      "34",
+      "24",
+      "30",
+      "26"
+    ],
+    "options_hi": [
+      "34",
+      "24",
+      "30",
+      "26"
+    ],
+    "correct_option": 3,
+    "explanation_en": "New expression: 6 + 5 × 4 = 6 + 20 = 26.",
+    "explanation_hi": "परिवर्तन के बाद: 6 + 5 × 4 = 26।",
+    "shortcut_en": "New expression: 6 + 5 × 4 = 6 + 20 = 26.",
+    "shortcut_hi": "परिवर्तन के बाद: 6 + 5 × 4 = 26।",
+    "formula_text": "Swap symbols + digits then BODMAS",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Order & Ranking",
+    "topic_name": "Counting People Between Two Positions",
+    "difficulty": "easy",
+    "question_en": "In a row of 45 cadets, Vikas is 12th from the left and Rahul is 19th from the right. How many cadets are standing BETWEEN Vikas and Rahul?",
+    "question_hi": "45 कैडेटों की पंक्ति में विकास बाएं से 12वें व राहुल दाएं से 19वें स्थान पर है। दोनों के बीच कितने कैडेट खड़े हैं?",
+    "options_en": [
+      "15",
+      "14",
+      "13",
+      "16"
+    ],
+    "options_hi": [
+      "15",
+      "14",
+      "13",
+      "16"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Since L + R = 12 + 19 = 31 < 45 (non-overlapping), Between = 45 - 31 = 14.",
+    "explanation_hi": "12 + 19 = 31 (< 45) => बीच में = 45 - 31 = 14।",
+    "shortcut_en": "Since L + R = 12 + 19 = 31 < 45 (non-overlapping), Between = 45 - 31 = 14.",
+    "shortcut_hi": "12 + 19 = 31 (< 45) => बीच में = 45 - 31 = 14।",
+    "formula_text": "N - (L + R) when L+R < N",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Mirror & Water Image",
+    "topic_name": "Clock Water Image 04:20",
+    "difficulty": "easy",
+    "question_en": "If a clock shows `04:20`, what time will appear in its horizontal WATER reflection?",
+    "question_hi": "यदि किसी घड़ी में `04:20` बज रहे हैं, तो उसके क्षैतिज जल प्रतिबिंब (Water Image) में क्या समय दिखेगा?",
+    "options_en": [
+      "07:40",
+      "01:10",
+      "02:10",
+      "02:40"
+    ],
+    "options_hi": [
+      "07:40",
+      "01:10",
+      "02:10",
+      "02:40"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Water image of clock = 18:30 (or 06:30) - 04:20 = 02:10.",
+    "explanation_hi": "जल प्रतिबिंब = 06:30 - 04:20 = 02:10 (या 18:30 में से घटाने पर 14:10 = 02:10)।",
+    "shortcut_en": "Water image of clock = 18:30 (or 06:30) - 04:20 = 02:10.",
+    "shortcut_hi": "जल प्रतिबिंब = 06:30 - 04:20 = 02:10 (या 18:30 में से घटाने पर 14:10 = 02:10)।",
+    "formula_text": "18:30 - Time",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Number Analogy",
+    "topic_name": "Square Minus One Analogy",
+    "difficulty": "easy",
+    "question_en": "11 : 120 :: 15 : ?",
+    "question_hi": "11 : 120 :: 15 : ?",
+    "options_en": [
+      "224",
+      "225",
+      "226",
+      "210"
+    ],
+    "options_hi": [
+      "224",
+      "225",
+      "226",
+      "210"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Rule: n² - 1 -> 11² - 1 = 120; 15² - 1 = 225 - 1 = 224.",
+    "explanation_hi": "नियम: n² - 1 => 15² - 1 = 224।",
+    "shortcut_en": "Rule: n² - 1 -> 11² - 1 = 120; 15² - 1 = 225 - 1 = 224.",
+    "shortcut_hi": "नियम: n² - 1 => 15² - 1 = 224।",
+    "formula_text": "n² - 1",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Dictionary Order",
+    "topic_name": "Alphabetical Word Ordering Last",
+    "difficulty": "easy",
+    "question_en": "Which word appears LAST in an English dictionary: Guard, Guess, Guest, Guide?",
+    "question_hi": "अंग्रेजी शब्दकोश क्रम में सबसे अंत में कौन सा शब्द आएगा: Guard, Guess, Guest, Guide?",
+    "options_en": [
+      "Guest",
+      "Guess",
+      "Guide",
+      "Guard"
+    ],
+    "options_hi": [
+      "Guest",
+      "Guess",
+      "Guide",
+      "Guard"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Gu-a (Guard) -> Gu-e-s-s (Guess) -> Gu-e-s-t (Guest) -> Gu-i (Guide).",
+    "explanation_hi": "क्रम: Guard, Guess, Guest, Guide => अंतिम शब्द Guide।",
+    "shortcut_en": "Gu-a (Guard) -> Gu-e-s-s (Guess) -> Gu-e-s-t (Guest) -> Gu-i (Guide).",
+    "shortcut_hi": "क्रम: Guard, Guess, Guest, Guide => अंतिम शब्द Guide।",
+    "formula_text": "Lexicographic check",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Calendars",
+    "topic_name": "Same Calendar Year Repeat Basic",
+    "difficulty": "easy",
+    "question_en": "Which calendar year will have the EXACT same calendar (every date & day) as the ordinary year 2023?",
+    "question_hi": "वर्ष 2023 का कैलेंडर ठीक उसी रूप में पुनः किस वर्ष दोहराया जाएगा?",
+    "options_en": [
+      "2029",
+      "2030",
+      "2034",
+      "2028"
+    ],
+    "options_hi": [
+      "2029",
+      "2030",
+      "2034",
+      "2028"
+    ],
+    "correct_option": 2,
+    "explanation_en": "2023 is 3 years after a leap year (2020 = +3 -> add +11 rule) -> 2023 + 11 = 2034.",
+    "explanation_hi": "लीप वर्ष + 3 वाला सामान्य वर्ष (2020 + 3 = 2023) 11 वर्षों बाद 2034 में दोहराता है।",
+    "shortcut_en": "2023 is 3 years after a leap year (2020 = +3 -> add +11 rule) -> 2023 + 11 = 2034.",
+    "shortcut_hi": "लीप वर्ष + 3 वाला सामान्य वर्ष (2020 + 3 = 2023) 11 वर्षों बाद 2034 में दोहराता है।",
+    "formula_text": "Leap+1 -> +6; Leap+2/+3 -> +11",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Logical Sequence",
+    "topic_name": "Rank Progression Indian Police Ascending",
+    "difficulty": "easy",
+    "question_en": "Arrange UP Police ranks in ASCENDING order (lowest to highest): 1. Inspector, 2. Constable, 3. SP, 4. Sub-Inspector, 5. Head Constable.",
+    "question_hi": "उत्तर प्रदेश पुलिस के पदों को आरोही क्रम (निम्न से उच्च) में व्यवस्थित कीजिए: 1. निरीक्षक, 2. आरक्षी, 3. पुलिस अधीक्षक, 4. उप-निरीक्षक, 5. मुख्य आरक्षी।",
+    "options_en": [
+      "2, 5, 4, 1, 3",
+      "2, 4, 5, 1, 3",
+      "5, 2, 4, 1, 3",
+      "2, 5, 1, 4, 3"
+    ],
+    "options_hi": [
+      "2, 5, 4, 1, 3",
+      "2, 4, 5, 1, 3",
+      "5, 2, 4, 1, 3",
+      "2, 5, 1, 4, 3"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Constable (2) -> Head Constable (5) -> SI (4) -> Inspector (1) -> SP (3).",
+    "explanation_hi": "आरक्षी -> मुख्य आरक्षी -> उप-निरीक्षक -> निरीक्षक -> पुलिस अधीक्षक (2, 5, 4, 1, 3)।",
+    "shortcut_en": "Constable (2) -> Head Constable (5) -> SI (4) -> Inspector (1) -> SP (3).",
+    "shortcut_hi": "आरक्षी -> मुख्य आरक्षी -> उप-निरीक्षक -> निरीक्षक -> पुलिस अधीक्षक (2, 5, 4, 1, 3)।",
+    "formula_text": "Police rank hierarchy",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Number Series",
+    "topic_name": "Alternating Prime Addition Series",
+    "difficulty": "moderate",
+    "question_en": "Find the missing term in the series: `11, 13, 17, 23, 31, 41, ?`",
+    "question_hi": "श्रेणी `11, 13, 17, 23, 31, 41, ?` में अगला पद ज्ञात कीजिए।",
+    "options_en": [
+      "51",
+      "53",
+      "55",
+      "49"
+    ],
+    "options_hi": [
+      "51",
+      "53",
+      "55",
+      "49"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Increments grow by +2 each time: +2, +4, +6, +8, +10, +12 -> 41 + 12 = 53.",
+    "explanation_hi": "अंतर क्रमशः +2, +4, +6, +8, +10, +12 हैं => 41 + 12 = 53।",
+    "shortcut_en": "Increments grow by +2 each time: +2, +4, +6, +8, +10, +12 -> 41 + 12 = 53.",
+    "shortcut_hi": "अंतर क्रमशः +2, +4, +6, +8, +10, +12 हैं => 41 + 12 = 53।",
+    "formula_text": "+2n arithmetic differences",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Vowel Next Consonant Previous Rule",
+    "difficulty": "moderate",
+    "question_en": "In a code language, every VOWEL is replaced by the next letter (+1) and every CONSONANT is replaced by the previous letter (-1). How will \"BRAVE\" be coded?",
+    "question_hi": "एक कूट भाषा में प्रत्येक स्वर (+1) व प्रत्येक व्यंजन (-1) से बदला जाता है। इसी नियम से \"BRAVE\" को क्या लिखा जाएगा?",
+    "options_en": [
+      "CSBWF",
+      "AQBUE",
+      "ARBVF",
+      "AQBUF"
+    ],
+    "options_hi": [
+      "CSBWF",
+      "AQBUE",
+      "ARBVF",
+      "AQBUF"
+    ],
+    "correct_option": 3,
+    "explanation_en": "B(-1)=A, R(-1)=Q, A(+1)=B, V(-1)=U, E(+1)=F -> AQBUF.",
+    "explanation_hi": "B->A, R->Q, A->B, V->U, E->F => AQBUF।",
+    "shortcut_en": "B(-1)=A, R(-1)=Q, A(+1)=B, V(-1)=U, E(+1)=F -> AQBUF.",
+    "shortcut_hi": "B->A, R->Q, A->B, V->U, E->F => AQBUF।",
+    "formula_text": "Vowel +1, Consonant -1",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Syllogism",
+    "topic_name": "All-No-Some Standard Two-Conclusion",
+    "difficulty": "moderate",
+    "question_en": "Statements: All pens are pencils. Some pencils are erasers. No eraser is a scale. Conclusions: I. Some pencils are NOT scales. II. Some pens are erasers.",
+    "question_hi": "कथन: सभी पेन पेंसिल हैं। कुछ पेंसिल रबड़ हैं। कोई रबड़ स्केल नहीं है। निष्कर्ष I: कुछ पेंसिल स्केल नहीं हैं। II: कुछ पेन रबड़ हैं।",
+    "options_en": [
+      "Only Conclusion II follows",
+      "Both I and II follow",
+      "Only Conclusion I follows",
+      "Neither follows"
+    ],
+    "options_hi": [
+      "केवल II",
+      "दोनों I व II",
+      "केवल निष्कर्ष I अनुसरण करता है",
+      "कोई नहीं"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Pencils intersecting erasers cannot be scales (I definite); pens and erasers need not intersect (II doubtful).",
+    "explanation_hi": "रबड़ के अंदर आने वाली पेंसिल स्केल नहीं हैं (I सत्य); पेन व रबड़ का संबंध निश्चित नहीं (II असत्य)।",
+    "shortcut_en": "Pencils intersecting erasers cannot be scales (I definite); pens and erasers need not intersect (II doubtful).",
+    "shortcut_hi": "रबड़ के अंदर आने वाली पेंसिल स्केल नहीं हैं (I सत्य); पेन व रबड़ का संबंध निश्चित नहीं (II असत्य)।",
+    "formula_text": "Negative intersection transfer",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Direction Sense",
+    "topic_name": "Right-Left Multi-Step Cardinal Path",
+    "difficulty": "moderate",
+    "question_en": "A patrol van starts facing East and drives 5 km, turns right and goes 6 km, then turns left and goes 3 km before stopping. What is its straight-line distance and direction from the starting point?",
+    "question_hi": "एक गश्ती वैन पूर्व दिशा में 5 किमी चलती है, फिर दाएं मुड़कर 6 किमी चलती है और अंत में बाएं मुड़कर 3 किमी चलती है। प्रारंभिक बिंदु से उसकी न्यूनतम दूरी और दिशा क्या है?",
+    "options_en": [
+      "14 km, North-East",
+      "10 km, South-East",
+      "10 km, North-East",
+      "8 km, South-East"
+    ],
+    "options_hi": [
+      "14 किमी, उत्तर-पूर्व",
+      "10 किमी, दक्षिण-पूर्व",
+      "10 किमी, उत्तर-पूर्व",
+      "8 किमी, दक्षिण-पूर्व"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Total East = 5 + 3 = 8 km; South = 6 km -> Distance = √(8² + 6²) = 10 km, South-East.",
+    "explanation_hi": "पूर्व = 5 + 3 = 8 किमी; दक्षिण = 6 किमी => सीधी दूरी = √(8² + 6²) = 10 किमी दक्षिण-पूर्व।",
+    "shortcut_en": "Total East = 5 + 3 = 8 km; South = 6 km -> Distance = √(8² + 6²) = 10 km, South-East.",
+    "shortcut_hi": "पूर्व = 5 + 3 = 8 किमी; दक्षिण = 6 किमी => सीधी दूरी = √(8² + 6²) = 10 किमी दक्षिण-पूर्व।",
+    "formula_text": "6-8-10 right triangle",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Clocks",
+    "topic_name": "Angle Between Hands at 07:40",
+    "difficulty": "moderate",
+    "question_en": "What is the smaller angle between the hour hand and minute hand of a clock at `07:40`?",
+    "question_hi": "`07:40` बजे घड़ी की घंटे व मिनट की सुइयों के बीच छोटा कोण कितने डिग्री का होगा?",
+    "options_en": [
+      "20°",
+      "30°",
+      "40°",
+      "10°"
+    ],
+    "options_hi": [
+      "20°",
+      "30°",
+      "40°",
+      "10°"
+    ],
+    "correct_option": 3,
+    "explanation_en": "|30(7) - 5.5(40)| = |210 - 220| = 10°.",
+    "explanation_hi": "|30×7 - 5.5×40| = |210 - 220| = 10°।",
+    "shortcut_en": "|30(7) - 5.5(40)| = |210 - 220| = 10°.",
+    "shortcut_hi": "|30×7 - 5.5×40| = |210 - 220| = 10°।",
+    "formula_text": "|30H - 5.5M|",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Dice & Cubes",
+    "topic_name": "Two Views Common Face Opposite Rule",
+    "difficulty": "moderate",
+    "question_en": "Two positions of a single die are shown: View 1 shows faces (2, 4, 6); View 2 shows faces (4, 3, 5). Notice ONLY face 4 is common! Moving clockwise from 4 in View 1 gives 4 -> 6 -> 2, and clockwise from 4 in View 2 gives 4 -> 5 -> 3. Which number is opposite to 6?",
+    "question_hi": "एक ही पासे की दो स्थितियाँ दी गई हैं: पहली में घड़ी की सुई की दिशा में क्रम 4 -> 6 -> 2 है और दूसरी में घड़ी की सुई की दिशा में क्रम 4 -> 5 -> 3 है। 6 के विपरीत कौन सा अंक होगा?",
+    "options_en": [
+      "5",
+      "3",
+      "2",
+      "1"
+    ],
+    "options_hi": [
+      "5",
+      "3",
+      "2",
+      "1"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Aligning clockwise sequences from common face 4: (4->6->2) vs (4->5->3) -> 6 is opposite 5, 2 is opposite 3, 4 is opposite 1.",
+    "explanation_hi": "उभयनिष्ठ अंक 4 से दक्षिणावर्त क्रम 4-6-2 तथा 4-5-3 मिलाने पर 6 के विपरीत 5 आता है।",
+    "shortcut_en": "Aligning clockwise sequences from common face 4: (4->6->2) vs (4->5->3) -> 6 is opposite 5, 2 is opposite 3, 4 is opposite 1.",
+    "shortcut_hi": "उभयनिष्ठ अंक 4 से दक्षिणावर्त क्रम 4-6-2 तथा 4-5-3 मिलाने पर 6 के विपरीत 5 आता है।",
+    "formula_text": "Rotate clockwise from single common face",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Number Matrix",
+    "topic_name": "3x3 Row Multiplication Plus Constant",
+    "difficulty": "moderate",
+    "question_en": "Find the missing number: Row 1: (6, 5, 34) | Row 2: (8, 4, 36) | Row 3: (9, 7, ?).",
+    "question_hi": "लुप्त संख्या ज्ञात कीजिए: पंक्ति 1: (6, 5, 34) | पंक्ति 2: (8, 4, 36) | पंक्ति 3: (9, 7, ?)।",
+    "options_en": [
+      "63",
+      "67",
+      "71",
+      "65"
+    ],
+    "options_hi": [
+      "63",
+      "67",
+      "71",
+      "65"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Rule: A × B + 4 = C -> 6×5 + 4 = 34; 8×4 + 4 = 36; 9×7 + 4 = 67.",
+    "explanation_hi": "नियम: A×B + 4 = C => 9×7 + 4 = 67।",
+    "shortcut_en": "Rule: A × B + 4 = C -> 6×5 + 4 = 34; 8×4 + 4 = 36; 9×7 + 4 = 67.",
+    "shortcut_hi": "नियम: A×B + 4 = C => 9×7 + 4 = 67।",
+    "formula_text": "A×B + 4",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Counting Figures",
+    "topic_name": "Diagonals Square Nested Triangle Count",
+    "difficulty": "moderate",
+    "question_en": "A square has BOTH its diagonals drawn and is then divided into two equal rectangles by ONE vertical mid-line passing through the center intersection. How many total triangles are formed?",
+    "question_hi": "एक वर्ग के दोनों विकर्ण खींचे गए हैं तथा केंद्र से गुजरने वाली एक ऊर्ध्वाधर मध्य रेखा से इसे दो भागों में बाँटा गया है। इसमें कुल कितने त्रिभुज हैं?",
+    "options_en": [
+      "8",
+      "10",
+      "16",
+      "12"
+    ],
+    "options_hi": [
+      "8",
+      "10",
+      "16",
+      "12"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Standard diagonal square gives 8 triangles; the vertical mid-line splits both the top triangle and bottom triangle into 2 smaller triangles each (+4) -> 8 + 4 = 12 triangles.",
+    "explanation_hi": "मूल 8 त्रिभुज + ऊर्ध्वाधर रेखा द्वारा ऊपर व नीचे बने 2+2 = 4 नए त्रिभुज => कुल 12 त्रिभुज।",
+    "shortcut_en": "Standard diagonal square gives 8 triangles; the vertical mid-line splits both the top triangle and bottom triangle into 2 smaller triangles ",
+    "shortcut_hi": "मूल 8 त्रिभुज + ऊर्ध्वाधर रेखा द्वारा ऊपर व नीचे बने 2+2 = 4 नए त्रिभुज => कुल 12 त्रिभुज।",
+    "formula_text": "6 center segments -> 6×2 = 12",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Statement & Assumption",
+    "topic_name": "Highway Helmet Enforcement Signboard",
+    "difficulty": "moderate",
+    "question_en": "Statement: Traffic Police put up boards across city highways reading \"Wear Helmet — Your Family Waits for You at Home.\" Which assumption is implicit?",
+    "question_hi": "कथन: यातायात पुलिस ने राजमार्गों पर बोर्ड लगाए — \"हेलमेट पहनें — घर पर आपका परिवार आपकी प्रतीक्षा कर रहा है।\" कौन सी पूर्वधारणा अंतर्निहित है?",
+    "options_en": [
+      "Emotional reminders about family responsibility motivate riders to follow safety rules",
+      "Helmets make motorcycles drive faster",
+      "Nobody has a family in rural villages",
+      "Boards replace all traffic signals"
+    ],
+    "options_hi": [
+      "परिवार के प्रति भावनात्मक जिम्मेदारी की याद दिलाने से चालक सुरक्षा नियमों का पालन करने को प्रेरित होंगे",
+      "हेलमेट से गति बढ़ती है",
+      "गाँवों में परिवार नहीं होते",
+      "बोर्ड सिग्नल हटा देते हैं"
+    ],
+    "correct_option": 0,
+    "explanation_en": "The campaign explicitly appeals to rider care for family to encourage helmet compliance.",
+    "explanation_hi": "पारिवारिक दायित्व का भाव चालकों को हेलमेट पहनने हेतु प्रेरित करेगा — यही पूर्वधारणा निहित है।",
+    "shortcut_en": "The campaign explicitly appeals to rider care for family to encourage helmet compliance.",
+    "shortcut_hi": "पारिवारिक दायित्व का भाव चालकों को हेलमेट पहनने हेतु प्रेरित करेगा — यही पूर्वधारणा निहित है।",
+    "formula_text": "Implicit campaign purpose",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Blood Relations",
+    "topic_name": "Three-Generation Family Count",
+    "difficulty": "moderate",
+    "question_en": "In a family of 6: A is father of B, C is daughter of A, D is brother of B, E is mother of D, and F is sister of A. How is F related to C?",
+    "question_hi": "एक परिवार में A, B का पिता है; C, A की पुत्री है; D, B का भाई है; E, D की माता है और F, A की बहन है। F का C से क्या संबंध है?",
+    "options_en": [
+      "Maternal Aunt",
+      "Paternal Aunt (बुआ)",
+      "Sister",
+      "Mother"
+    ],
+    "options_hi": [
+      "मौसी",
+      "बुआ (Paternal Aunt)",
+      "बहन",
+      "माता"
+    ],
+    "correct_option": 1,
+    "explanation_en": "A is father of B, C, D; F is A's sister -> F is C's father's sister (Bua / Paternal Aunt).",
+    "explanation_hi": "A, C के पिता हैं और F, A की बहन हैं => F, C की बुआ हैं।",
+    "shortcut_en": "A is father of B, C, D; F is A's sister -> F is C's father's sister (Bua / Paternal Aunt).",
+    "shortcut_hi": "A, C के पिता हैं और F, A की बहन हैं => F, C की बुआ हैं।",
+    "formula_text": "Father's sister = Bua",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Data Sufficiency",
+    "topic_name": "Comparison of Heights Five Friends",
+    "difficulty": "moderate",
+    "question_en": "Question: Who is the TALLEST among P, Q, R, S, T? Statement I: P is taller than Q and R, while S is shorter than T. Statement II: T is taller than P, and S is shorter than P.",
+    "question_hi": "प्रश्न: P, Q, R, S, T में सबसे लंबा कौन है? कथन I: P, Q व R से लंबा है और S, T से छोटा है। कथन II: T, P से लंबा है तथा S, P से छोटा है।",
+    "options_en": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Both Statements I and II together are necessary to answer",
+      "Even together they are not sufficient"
+    ],
+    "options_hi": [
+      "केवल कथन I पर्याप्त है",
+      "केवल कथन II पर्याप्त है",
+      "कथन I और II दोनों एक साथ आवश्यक हैं",
+      "दोनों मिलाकर अपर्याप्त"
+    ],
+    "correct_option": 2,
+    "explanation_en": "I gives P > Q, R and T > S. II gives T > P > S. Combining gives T > P > (Q, R, S), proving T is tallest!",
+    "explanation_hi": "दोनों कथनों को मिलाने पर T > P > (Q, R, S) बनता है, जिससे T सबसे लंबा सिद्ध होता है।",
+    "shortcut_en": "I gives P > Q, R and T > S. II gives T > P > S. Combining gives T > P > (Q, R, S), proving T is tallest!",
+    "shortcut_hi": "दोनों कथनों को मिलाने पर T > P > (Q, R, S) बनता है, जिससे T सबसे लंबा सिद्ध होता है।",
+    "formula_text": "Merge inequality chains",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Order & Ranking",
+    "topic_name": "Minimum Total Overlap Case",
+    "difficulty": "moderate",
+    "question_en": "In a single row, Mohan is 15th from the left and Sohan is 18th from the right. If there are exactly 4 students BETWEEN them, what is the MINIMUM possible number of students in the row?",
+    "question_hi": "एक पंक्ति में मोहन बाएं से 15वें व सोहन दाएं से 18वें स्थान पर है। यदि दोनों के बीच ठीक 4 छात्र हैं, तो पंक्ति में छात्रों की न्यूनतम संभव संख्या कितनी है?",
+    "options_en": [
+      "37",
+      "29",
+      "25",
+      "27"
+    ],
+    "options_hi": [
+      "37",
+      "29",
+      "25",
+      "27"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Minimum overlap formula = L + R - Between - 2 = 15 + 18 - 4 - 2 = 27.",
+    "explanation_hi": "न्यूनतम संख्या (अतिव्यापन) = 15 + 18 - 4 - 2 = 27।",
+    "shortcut_en": "Minimum overlap formula = L + R - Between - 2 = 15 + 18 - 4 - 2 = 27.",
+    "shortcut_hi": "न्यूनतम संख्या (अतिव्यापन) = 15 + 18 - 4 - 2 = 27।",
+    "formula_text": "L + R - Between - 2",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Circular Seating",
+    "topic_name": "6 Friends Around Hexagonal Table",
+    "difficulty": "moderate",
+    "question_en": "Six cadets U, V, W, X, Y, Z sit facing the center around a round table. V is opposite Z. X sits immediate right of V. U sits strictly between Z and Y, and W is NOT adjacent to V. Who sits immediate LEFT of V?",
+    "question_hi": "छह कैडेट U, V, W, X, Y, Z केंद्र की ओर गोल मेज पर बैठे हैं। V, Z के ठीक सामने है। X, V के ठीक दाएं बैठा है। U, Z व Y के ठीक बीच है और W, V का पड़ोसी नहीं है। V के ठीक बाएं कौन बैठा है?",
+    "options_en": [
+      "W",
+      "Y",
+      "U",
+      "X"
+    ],
+    "options_hi": [
+      "W",
+      "Y",
+      "U",
+      "X"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Anti-clockwise = Right: V(0), X(1), W(2), Z(3), U(4), Y(5). Immediately left (clockwise) of V(0) is Y(5).",
+    "explanation_hi": "वामावर्त क्रम: V, X, W, Z, U, Y => V के ठीक बाएं Y बैठा है।",
+    "shortcut_en": "Anti-clockwise = Right: V(0), X(1), W(2), Z(3), U(4), Y(5). Immediately left (clockwise) of V(0) is Y(5).",
+    "shortcut_hi": "वामावर्त क्रम: V, X, W, Z, U, Y => V के ठीक बाएं Y बैठा है।",
+    "formula_text": "ACW = Right, CW = Left",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Odd Number Pair",
+    "topic_name": "Cube vs Square Relationship",
+    "difficulty": "moderate",
+    "question_en": "Find the odd number pair out: (4, 64), (5, 125), (6, 216), (7, 349).",
+    "question_hi": "असंगत संख्या-युग्म चुनिए: (4, 64), (5, 125), (6, 216), (7, 349)।",
+    "options_en": [
+      "(7, 349)",
+      "(4, 64)",
+      "(5, 125)",
+      "(6, 216)"
+    ],
+    "options_hi": [
+      "(7, 349)",
+      "(4, 64)",
+      "(5, 125)",
+      "(6, 216)"
+    ],
+    "correct_option": 0,
+    "explanation_en": "4³=64, 5³=125, 6³=216, whereas 7³ = 343 ≠ 349.",
+    "explanation_hi": "7³ = 343 होता है, जबकि विकल्प में 349 दिया गया है।",
+    "shortcut_en": "4³=64, 5³=125, 6³=216, whereas 7³ = 343 ≠ 349.",
+    "shortcut_hi": "7³ = 343 होता है, जबकि विकल्प में 349 दिया गया है।",
+    "formula_text": "Compare n : n³",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Repeated Letter Series",
+    "topic_name": "Alternating Block abc_cab",
+    "difficulty": "moderate",
+    "question_en": "Fill the blanks cleanly to complete the repeating cycle: `p _ r s p q _ s _ q r _ p q r s`.",
+    "question_hi": "रिक्त स्थानों की पूर्ति कर अक्षर श्रेणी पूर्ण कीजिए: `p _ r s p q _ s _ q r _ p q r s`।",
+    "options_en": [
+      "q, p, r, s",
+      "r, q, p, s",
+      "p, q, r, s",
+      "q, r, p, s"
+    ],
+    "options_hi": [
+      "q, p, r, s",
+      "r, q, p, s",
+      "p, q, r, s",
+      "q, r, p, s"
+    ],
+    "correct_option": 3,
+    "explanation_en": "4-letter cycle `pqrs`: p(q)rs / pq(r)s / (p)qr(s) / pqrs -> q, r, p, s.",
+    "explanation_hi": "4-अक्षर चक्र `pqrs` के अनुसार रिक्त स्थान q, r, p, s होंगे।",
+    "shortcut_en": "4-letter cycle `pqrs`: p(q)rs / pq(r)s / (p)qr(s) / pqrs -> q, r, p, s.",
+    "shortcut_hi": "4-अक्षर चक्र `pqrs` के अनुसार रिक्त स्थान q, r, p, s होंगे।",
+    "formula_text": "4-letter block pqrs",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Syllogism",
+    "topic_name": "Only A Few + Some Not Deduction",
+    "difficulty": "moderate",
+    "question_en": "Statements: Only a few cities are towns. No town is a village. Conclusion I: Some cities are NOT villages. Conclusion II: All cities being villages is a possibility.",
+    "question_hi": "कथन: केवल कुछ शहर कस्बे हैं। कोई कस्बा गाँव नहीं है। निष्कर्ष I: कुछ शहर गाँव नहीं हैं। II: सभी शहरों के गाँव होने की संभावना है।",
+    "options_en": [
+      "Only Conclusion II follows",
+      "Both I and II follow",
+      "Only Conclusion I follows",
+      "Neither follows"
+    ],
+    "options_hi": [
+      "केवल II",
+      "दोनों I व II",
+      "केवल निष्कर्ष I अनुसरण करता है",
+      "कोई नहीं"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Only a few cities are towns implies some cities are towns; since no town is a village, those cities cannot be villages (I true, II impossible).",
+    "explanation_hi": "कस्बों के अंदर आने वाले कुछ शहर कभी गाँव नहीं हो सकते => केवल निष्कर्ष I सत्य है।",
+    "shortcut_en": "Only a few cities are towns implies some cities are towns; since no town is a village, those cities cannot be villages (I true, II impossibl",
+    "shortcut_hi": "कस्बों के अंदर आने वाले कुछ शहर कभी गाँव नहीं हो सकते => केवल निष्कर्ष I सत्य है।",
+    "formula_text": "Positive overlap inside excluded set",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Clocks",
+    "topic_name": "Right Angle 90° Count in 24 Hours",
+    "difficulty": "moderate",
+    "question_en": "How many times in a full 24-hour day are the hour and minute hands of an analog clock perpendicular (at 90° right angle)?",
+    "question_hi": "पूरे 24 घंटे (एक दिन) में घड़ी की घंटे व मिनट की सुइयाँ कुल कितनी बार समकोण (90°) बनाती हैं?",
+    "options_en": [
+      "44 times",
+      "22 times",
+      "48 times",
+      "24 times"
+    ],
+    "options_hi": [
+      "44 बार",
+      "22 बार",
+      "48 बार",
+      "24 बार"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Hands form 90° twice per hour EXCEPT at 3:00 and 9:00 overlap skips -> 22 times in 12 hrs -> 44 times in 24 hrs.",
+    "explanation_hi": "12 घंटे में 22 बार तथा 24 घंटे में 44 बार सुइयाँ समकोण बनाती हैं।",
+    "shortcut_en": "Hands form 90° twice per hour EXCEPT at 3:00 and 9:00 overlap skips -> 22 times in 12 hrs -> 44 times in 24 hrs.",
+    "shortcut_hi": "12 घंटे में 22 बार तथा 24 घंटे में 44 बार सुइयाँ समकोण बनाती हैं।",
+    "formula_text": "22 times per 12 hrs",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Paper Cutting",
+    "topic_name": "Diagonal Triangle Cut Unfolding",
+    "difficulty": "moderate",
+    "question_en": "A square sheet is folded diagonally along both diagonals into 1/4th triangle, and a small semi-circular notch is cut out from the hypotenuse edge (outer border). When unfolded completely, how many edge notches appear on the perimeter?",
+    "question_hi": "एक वर्गाकार कागज को दोनों विकर्णों पर मोड़कर 1/4 त्रिभुज बनाया जाता है और बाहरी भुजा (कर्ण) पर एक अर्धवृत्ताकार कट लगाया जाता है। पूरा खोलने पर चारों बाहरी किनारों पर कुल कितने कट दिखेंगे?",
+    "options_en": [
+      "2 notches",
+      "4 notches (1 on each of the 4 sides)",
+      "8 notches",
+      "1 central hole"
+    ],
+    "options_hi": [
+      "2 कट",
+      "4 कट (प्रत्येक भुजा के बीच 1-1 कट)",
+      "8 कट",
+      "बीच में 1 छेद"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Each unfolded quarter maps one triangle hypotenuse to one outer square edge -> 4 edge notches.",
+    "explanation_hi": "चारों मोड़ी गई परतों के बाहरी किनारे खुलने पर वर्ग की 4 भुजाओं पर 4 कट बनेंगे।",
+    "shortcut_en": "Each unfolded quarter maps one triangle hypotenuse to one outer square edge -> 4 edge notches.",
+    "shortcut_hi": "चारों मोड़ी गई परतों के बाहरी किनारे खुलने पर वर्ग की 4 भुजाओं पर 4 कट बनेंगे।",
+    "formula_text": "Symmetry across 4 quadrants",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Product of Vowels Minus Consonants",
+    "difficulty": "moderate",
+    "question_en": "In a code, \"RAM\" = 32 and \"SIT\" = 48. Using the alphabetical positions (A=1..Z=26), what will \"COP\" equal?",
+    "question_hi": "किसी कूट भाषा में \"RAM\" = 32 तथा \"SIT\" = 48 है। वर्णमाला क्रमांक (A=1..Z=26) से \"COP\" का मान क्या होगा?",
+    "options_en": [
+      "32",
+      "34",
+      "36",
+      "30"
+    ],
+    "options_hi": [
+      "32",
+      "34",
+      "36",
+      "30"
+    ],
+    "correct_option": 1,
+    "explanation_en": "R(18)+A(1)+M(13) = 32; S(19)+I(9)+T(20) = 48 -> Simple positional sum! C(3)+O(15)+P(16) = 34.",
+    "explanation_hi": "अक्षर क्रमांक योग: C(3)+O(15)+P(16) = 34।",
+    "shortcut_en": "R(18)+A(1)+M(13) = 32; S(19)+I(9)+T(20) = 48 -> Simple positional sum! C(3)+O(15)+P(16) = 34.",
+    "shortcut_hi": "अक्षर क्रमांक योग: C(3)+O(15)+P(16) = 34।",
+    "formula_text": "Sum of alphabet positions",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Inequalities",
+    "topic_name": "Either-Or Complement Inequality",
+    "difficulty": "moderate",
+    "question_en": "Statements: A ≥ B = C ≥ D < E. Conclusions: I. A > D. II. A = D.",
+    "question_hi": "कथन: A ≥ B = C ≥ D < E। निष्कर्ष I: A > D। II: A = D।",
+    "options_en": [
+      "Only I follows",
+      "Only II follows",
+      "Neither follows",
+      "Either Conclusion I or Conclusion II follows"
+    ],
+    "options_hi": [
+      "केवल I",
+      "केवल II",
+      "कोई नहीं",
+      "या तो निष्कर्ष I या II अनुसरण करता है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Chain A ≥ B = C ≥ D guarantees A ≥ D, which splits cleanly into Either A > D or A = D.",
+    "explanation_hi": "A ≥ D होने से या तो A > D या A = D अवश्य सत्य होगा।",
+    "shortcut_en": "Chain A ≥ B = C ≥ D guarantees A ≥ D, which splits cleanly into Either A > D or A = D.",
+    "shortcut_hi": "A ≥ D होने से या तो A > D या A = D अवश्य सत्य होगा।",
+    "formula_text": "A ≥ D splits to > or =",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Number Triad",
+    "topic_name": "Cube Difference Pattern",
+    "difficulty": "moderate",
+    "question_en": "Select the option matching the pattern of `(3, 5, 16)` and `(4, 6, 20)`.",
+    "question_hi": "उस विकल्प को चुनिए जो `(3, 5, 16)` तथा `(4, 6, 20)` जैसा ही संबंध रखता हो।",
+    "options_en": [
+      "(5, 7, 24)",
+      "(5, 8, 30)",
+      "(6, 7, 25)",
+      "(5, 6, 22)"
+    ],
+    "options_hi": [
+      "(5, 7, 24)",
+      "(5, 8, 30)",
+      "(6, 7, 25)",
+      "(5, 6, 22)"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Rule: (a + b) × 2 = c -> (3+5)×2 = 16; (4+6)×2 = 20; (5+7)×2 = 24.",
+    "explanation_hi": "नियम: (a + b) × 2 = c => (5+7)×2 = 24।",
+    "shortcut_en": "Rule: (a + b) × 2 = c -> (3+5)×2 = 16; (4+6)×2 = 20; (5+7)×2 = 24.",
+    "shortcut_hi": "नियम: (a + b) × 2 = c => (5+7)×2 = 24।",
+    "formula_text": "2(a + b) = c",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Course of Action",
+    "topic_name": "Exam Paper Leak Prevention",
+    "difficulty": "moderate",
+    "question_en": "Statement: Several coaching candidates were caught using Bluetooth earpieces outside an exam center. Which Course of Action is logical?",
+    "question_hi": "कथन: परीक्षा केंद्र के बाहर कई अभ्यर्थी ब्लूटूथ उपकरणों के साथ पकड़े गए। कौन सी कार्यवाही तर्कसंगत है?",
+    "options_en": [
+      "Cancel the entire education board forever",
+      "Reward those caught for cleverness",
+      "Seize devices, register criminal cases under Anti-Cheating Law, install signal jammers/metal frisking, and probe the supply network",
+      "Stop using written exams everywhere"
+    ],
+    "options_hi": [
+      "शिक्षा बोर्ड बंद करना",
+      "पकड़े गए छात्रों को इनाम देना",
+      "उपकरण जब्त कर नकल-रोधी कानून में केस दर्ज करना, फ्रिस्किंग/जैमर सुदृढ़ करना और गिरोह की जांच करना",
+      "लिखित परीक्षा बंद करना"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Balanced enforcement + preventive tech security + tracing the racket addresses root cause without hurting honest aspirants.",
+    "explanation_hi": "कठोर कानूनी कार्रवाई, तकनीकी सुरक्षा व गिरोह की जड़ तक जांच ही उचित कार्यवाही है।",
+    "shortcut_en": "Balanced enforcement + preventive tech security + tracing the racket addresses root cause without hurting honest aspirants.",
+    "shortcut_hi": "कठोर कानूनी कार्रवाई, तकनीकी सुरक्षा व गिरोह की जड़ तक जांच ही उचित कार्यवाही है।",
+    "formula_text": "Proportional deterrence",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Venn Quantitative",
+    "topic_name": "At Least One Newspaper Survey",
+    "difficulty": "moderate",
+    "question_en": "In a colony of 200 families, 120 read Hindi paper, 95 read English paper, and 35 read BOTH. How many families read ONLY ONE newspaper?",
+    "question_hi": "200 परिवारों की कॉलोनी में 120 हिंदी अखबार, 95 अंग्रेजी अखबार और 35 दोनों अखबार पढ़ते हैं। कितने परिवार केवल एक ही अखबार पढ़ते हैं?",
+    "options_en": [
+      "180",
+      "145",
+      "165",
+      "110"
+    ],
+    "options_hi": [
+      "180",
+      "145",
+      "165",
+      "110"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Only Hindi = 120 - 35 = 85; Only English = 95 - 35 = 60 -> Only one = 85 + 60 = 145.",
+    "explanation_hi": "केवल हिंदी (85) + केवल अंग्रेजी (60) = 145 परिवार।",
+    "shortcut_en": "Only Hindi = 120 - 35 = 85; Only English = 95 - 35 = 60 -> Only one = 85 + 60 = 145.",
+    "shortcut_hi": "केवल हिंदी (85) + केवल अंग्रेजी (60) = 145 परिवार।",
+    "formula_text": "(A - A∩B) + (B - A∩B)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Missing Letter",
+    "topic_name": "Column Position Product Pattern",
+    "difficulty": "moderate",
+    "question_en": "In a 3-column letter grid: Row 1: C(3), D(4), L(12) | Row 2: B(2), G(7), N(14) | Row 3: E(5), E(5), ?",
+    "question_hi": "अक्षर तालिका: पंक्ति 1: C, D, L | पंक्ति 2: B, G, N | पंक्ति 3: E, E, ? में प्रश्नचिह्न के स्थान पर कौन सा अक्षर आएगा?",
+    "options_en": [
+      "Z",
+      "X",
+      "Y",
+      "W"
+    ],
+    "options_hi": [
+      "Z",
+      "X",
+      "Y",
+      "W"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Pos(Col 1) × Pos(Col 2) = Pos(Col 3): 3×4=12(L), 2×7=14(N), 5×5 = 25 -> Y.",
+    "explanation_hi": "प्रथम व द्वितीय अक्षर के क्रमांकों का गुणनफल = तीसरा अक्षर: 5×5 = 25 => Y।",
+    "shortcut_en": "Pos(Col 1) × Pos(Col 2) = Pos(Col 3): 3×4=12(L), 2×7=14(N), 5×5 = 25 -> Y.",
+    "shortcut_hi": "प्रथम व द्वितीय अक्षर के क्रमांकों का गुणनफल = तीसरा अक्षर: 5×5 = 25 => Y।",
+    "formula_text": "Rank(A) × Rank(B) = Rank(C)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Cube Painting",
+    "topic_name": "0-Face Painted Inner Cubes 5x5x5",
+    "difficulty": "moderate",
+    "question_en": "A `5 cm × 5 cm × 5 cm` solid cube is painted blue outside and sliced into 125 unit cubes of 1 cm side. How many small cubes have NO face painted at all?",
+    "question_hi": "5 सेमी के ठोस घन को बाहर से नीला रंगकर 1 सेमी के 125 छोटे घनों में काटा गया। कितने छोटे घनों का कोई भी फलक रंगा हुआ नहीं होगा?",
+    "options_en": [
+      "27",
+      "8",
+      "64",
+      "36"
+    ],
+    "options_hi": [
+      "27",
+      "8",
+      "64",
+      "36"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Unpainted inner cubes = (n - 2)³ = (5 - 2)³ = 3³ = 27.",
+    "explanation_hi": "बिना रंगे केंद्रीय घन = (5 - 2)³ = 27।",
+    "shortcut_en": "Unpainted inner cubes = (n - 2)³ = (5 - 2)³ = 3³ = 27.",
+    "shortcut_hi": "बिना रंगे केंद्रीय घन = (5 - 2)³ = 27।",
+    "formula_text": "(n - 2)³",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Reverse Vowel Swap + Position Sum Weight",
+    "difficulty": "hard",
+    "question_en": "If \"CAT\" = 60, \"BAT\" = 40, and \"RAT\" = 360, following the SAME operation on letter positions, what does \"MAT\" equal?",
+    "question_hi": "यदि किसी कूट प्रणाली में \"CAT\" = 60, \"BAT\" = 40 और \"RAT\" = 360 हो, तो उसी नियम से \"MAT\" का मान क्या होगा?",
+    "options_en": [
+      "320",
+      "240",
+      "280",
+      "260"
+    ],
+    "options_hi": [
+      "320",
+      "240",
+      "280",
+      "260"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Rule: Product of alphabet positions! C(3)×A(1)×T(20) = 60; B(2)×A(1)×T(20) = 40; R(18)×1×20 = 360 -> M(13)×1×20 = 260.",
+    "explanation_hi": "अक्षर क्रमांकों का गुणनफल: M(13) × A(1) × T(20) = 260।",
+    "shortcut_en": "Rule: Product of alphabet positions! C(3)×A(1)×T(20) = 60; B(2)×A(1)×T(20) = 40; R(18)×1×20 = 360 -> M(13)×1×20 = 260.",
+    "shortcut_hi": "अक्षर क्रमांकों का गुणनफल: M(13) × A(1) × T(20) = 260।",
+    "formula_text": "Product of letter positions",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Number Series",
+    "topic_name": "Alternating Prime Cube Square Difference",
+    "difficulty": "hard",
+    "question_en": "Find the missing term in the series: `3, 12, 39, 120, 363, ?`",
+    "question_hi": "श्रेणी `3, 12, 39, 120, 363, ?` में लुप्त संख्या ज्ञात कीजिए।",
+    "options_en": [
+      "1089",
+      "1095",
+      "1092",
+      "1086"
+    ],
+    "options_hi": [
+      "1089",
+      "1095",
+      "1092",
+      "1086"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Rule: ×3 + 3 at each step -> 3×3+3=12, 12×3+3=39, 39×3+3=120, 120×3+3=363, 363×3+3 = 1092.",
+    "explanation_hi": "नियम: ×3 + 3 => 363 × 3 + 3 = 1,092।",
+    "shortcut_en": "Rule: ×3 + 3 at each step -> 3×3+3=12, 12×3+3=39, 39×3+3=120, 120×3+3=363, 363×3+3 = 1092.",
+    "shortcut_hi": "नियम: ×3 + 3 => 363 × 3 + 3 = 1,092।",
+    "formula_text": "T_n = 3·T_(n-1) + 3",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Seating Arrangement",
+    "topic_name": "Square Table 4 Corners Out 4 Mid In",
+    "difficulty": "hard",
+    "question_en": "Eight officers sit around a square table (4 at corners facing OUTWARD, 4 at middle of sides facing INWARD). P sits at a corner. Q sits 2nd to the right of P. How many persons sit between P and Q when counted along the shorter path?",
+    "question_hi": "आठ अधिकारी वर्गाकार मेज के चारों ओर बैठे हैं (4 कोनों पर बाहर की ओर, 4 भुजाओं के मध्य में अंदर की ओर)। P एक कोने पर बैठा है और Q, P के दाएं दूसरे स्थान पर है। छोटे रास्ते से गिनने पर P और Q के बीच कितने व्यक्ति बैठे हैं?",
+    "options_en": [
+      "1 person",
+      "2 persons",
+      "3 persons",
+      "0 persons"
+    ],
+    "options_hi": [
+      "1 व्यक्ति",
+      "2 व्यक्ति",
+      "3 व्यक्ति",
+      "कोई नहीं"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Regardless of facing direction, \"2nd to the right\" ALWAYS leaves exactly 1 person strictly between P and Q on the shorter side.",
+    "explanation_hi": "किसी भी व्यक्ति के दाएं दूसरे स्थान का अर्थ है कि छोटे रास्ते पर उन दोनों के बीच ठीक 1 व्यक्ति बैठा है।",
+    "shortcut_en": "Regardless of facing direction, \"2nd to the right\" ALWAYS leaves exactly 1 person strictly between P and Q on the shorter side.",
+    "shortcut_hi": "किसी भी व्यक्ति के दाएं दूसरे स्थान का अर्थ है कि छोटे रास्ते पर उन दोनों के बीच ठीक 1 व्यक्ति बैठा है।",
+    "formula_text": "Rank gap of 2 always = 1 person between",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Calendars",
+    "topic_name": "Exact Day of Historic Date 26 Jan 1950",
+    "difficulty": "hard",
+    "question_en": "Using standard Gregorian calendar odd-day calculation, which day of the week fell on `26 January 1950` (India's First Republic Day)?",
+    "question_hi": "मानक ग्रेगोरियन कैलेंडर विषम-दिन गणना के अनुसार `26 जनवरी 1950` (भारत का प्रथम गणतंत्र दिवस) सप्ताह का कौन सा दिन था?",
+    "options_en": [
+      "Wednesday",
+      "Friday",
+      "Monday",
+      "Thursday"
+    ],
+    "options_hi": [
+      "बुधवार",
+      "शुक्रवार",
+      "सोमवार",
+      "गुरुवार (बृहस्पतिवार)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "1600 yrs=0 odd; 300 yrs=1 odd; 49 completed yrs = 12 leap + 37 ordinary = 24+37 = 61 = 5 odd days; Jan 26 = 26 = 5 odd days. Total = 0+1+5+5 = 11 mod 7 = 4 -> Thursday!",
+    "explanation_hi": "1949 वर्ष तक कुल विषम दिन 6 + जनवरी 26 के 5 = 11 % 7 = 4 => गुरुवार।",
+    "shortcut_en": "1600 yrs=0 odd; 300 yrs=1 odd; 49 completed yrs = 12 leap + 37 ordinary = 24+37 = 61 = 5 odd days; Jan 26 = 26 = 5 odd days. Total = 0+1+5+5",
+    "shortcut_hi": "1949 वर्ष तक कुल विषम दिन 6 + जनवरी 26 के 5 = 11 % 7 = 4 => गुरुवार।",
+    "formula_text": "Odd days modulo 7",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Blood Relations",
+    "topic_name": "Six Member Married Couple Profession Puzzle",
+    "difficulty": "hard",
+    "question_en": "In a family of 6 (A, B, C, D, E, F), there are two married couples. D is grandmother of A and mother of B. C is wife of B and mother of F. F is granddaughter of E. How is E related to A?",
+    "question_hi": "6 सदस्यों (A, B, C, D, E, F) के परिवार में दो विवाहित जोड़े हैं। D, A की दादी और B की माता है। C, B की पत्नी और F की माता है। F, E की पोती है। E का A से क्या संबंध है?",
+    "options_en": [
+      "Father",
+      "Paternal Grandfather (दादा)",
+      "Uncle",
+      "Brother"
+    ],
+    "options_hi": [
+      "पिता",
+      "दादा (Grandfather)",
+      "चाचा",
+      "भाई"
+    ],
+    "correct_option": 1,
+    "explanation_en": "D (female) is mother of B; F is daughter of B & C and granddaughter of E -> D & E form the elder married couple -> E is grandfather of A & F.",
+    "explanation_hi": "D (दादी) और E वृद्ध विवाहित जोड़ा हैं, अतः E, A और F के दादा हैं।",
+    "shortcut_en": "D (female) is mother of B; F is daughter of B & C and granddaughter of E -> D & E form the elder married couple -> E is grandfather of A & F",
+    "shortcut_hi": "D (दादी) और E वृद्ध विवाहित जोड़ा हैं, अतः E, A और F के दादा हैं।",
+    "formula_text": "Match two couples across 3 generations",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Clocks",
+    "topic_name": "Exact Mirror Reflection Minutes Fraction",
+    "difficulty": "hard",
+    "question_en": "If a clock shows `08:47:20`, what exact time appears in a vertical plane mirror?",
+    "question_hi": "यदि घड़ी में `08:47:20` समय हो रहा है, तो ऊर्ध्वाधर दर्पण में क्या समय दिखाई देगा?",
+    "options_en": [
+      "03:13:40",
+      "04:12:40",
+      "03:12:40",
+      "03:12:20"
+    ],
+    "options_hi": [
+      "03:13:40",
+      "04:12:40",
+      "03:12:40",
+      "03:12:20"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Subtract from 11:59:60 -> 11-8 = 03 hr, 59-47 = 12 min, 60-20 = 40 sec -> 03:12:40.",
+    "explanation_hi": "11:59:60 में से 08:47:20 घटाने पर 03:12:40 प्राप्त होता है।",
+    "shortcut_en": "Subtract from 11:59:60 -> 11-8 = 03 hr, 59-47 = 12 min, 60-20 = 40 sec -> 03:12:40.",
+    "shortcut_hi": "11:59:60 में से 08:47:20 घटाने पर 03:12:40 प्राप्त होता है।",
+    "formula_text": "11:59:60 - HH:MM:SS",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Input-Output",
+    "topic_name": "Descending Odd Ascending Even Shift",
+    "difficulty": "hard",
+    "question_en": "A sorting machine arranges numbers in ascending order from left AND words in reverse alphabetical order from right in ONE combined shift per step (one smallest number left + one alphabetically last word right). Given Input: `75 apple 21 mango 42 banana`, which arrangement appears AFTER Step 1?",
+    "question_hi": "एक मशीन प्रत्येक चरण में एक साथ सबसे छोटी संख्या को एकदम बाएं और वर्णक्रमानुसार अंतिम शब्द को एकदम दाएं ले जाती है। इनपुट `75 apple 21 mango 42 banana` का चरण-1 क्या होगा?",
+    "options_en": [
+      "21 75 apple 42 banana mango",
+      "21 apple 75 mango 42 banana",
+      "21 75 apple mango 42 banana",
+      "75 21 apple 42 banana mango"
+    ],
+    "options_hi": [
+      "21 75 apple 42 banana mango",
+      "21 apple 75 mango 42 banana",
+      "21 75 apple mango 42 banana",
+      "75 21 apple 42 banana mango"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Smallest number = 21 moves to left; alphabetically last word = \"mango\" moves to far right -> remaining order intact: `21 75 apple 42 banana mango`.",
+    "explanation_hi": "बाएं सबसे छोटी संख्या (21) व दाएं वर्णक्रम में अंतिम शब्द (mango) ले जाने पर `21 75 apple 42 banana mango` बनेगा।",
+    "shortcut_en": "Smallest number = 21 moves to left; alphabetically last word = \"mango\" moves to far right -> remaining order intact: `21 75 apple 42 banana ",
+    "shortcut_hi": "बाएं सबसे छोटी संख्या (21) व दाएं वर्णक्रम में अंतिम शब्द (mango) ले जाने पर `21 75 apple 42 banana mango` बनेगा।",
+    "formula_text": "Dual-end simultaneous shifting",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Syllogism",
+    "topic_name": "Three Statements Reverse Deduction Check",
+    "difficulty": "hard",
+    "question_en": "Which Conclusion DEFINITELY follows from: \"No A is B. All B are C. Some C are D.\"?",
+    "question_hi": "कथन \"कोई A, B नहीं है। सभी B, C हैं। कुछ C, D हैं।\" से कौन सा निष्कर्ष निश्चित रूप से सत्य है?",
+    "options_en": [
+      "No C is A",
+      "All D are B",
+      "Some A are D",
+      "Some C are NOT A"
+    ],
+    "options_hi": [
+      "कोई C, A नहीं है",
+      "सभी D, B हैं",
+      "कुछ A, D हैं",
+      "कुछ C, A नहीं हैं"
+    ],
+    "correct_option": 3,
+    "explanation_en": "All B are C and No B is A -> the part of C which equals B can NEVER be A -> \"Some C are NOT A\" is 100% certain.",
+    "explanation_hi": "चूंकि सभी B, C के भीतर हैं और कोई B, A नहीं है, इसलिए C का वह हिस्सा (B) कभी A नहीं होगा => \"कुछ C, A नहीं हैं\"।",
+    "shortcut_en": "All B are C and No B is A -> the part of C which equals B can NEVER be A -> \"Some C are NOT A\" is 100% certain.",
+    "shortcut_hi": "चूंकि सभी B, C के भीतर हैं और कोई B, A नहीं है, इसलिए C का वह हिस्सा (B) कभी A नहीं होगा => \"कुछ C, A नहीं हैं\"।",
+    "formula_text": "Subset inside excluded region",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Puzzle",
+    "topic_name": "Floor Scheduling Days Mon-Sat Exam Mock",
+    "difficulty": "hard",
+    "question_en": "Five exams (Maths, Hindi, Law, Polity, GK) are held Monday to Friday (1 per day). Law is on Wednesday. Polity is immediately BEFORE Maths. Hindi is NOT on Friday or Monday. GK is held after Law. On which day is Hindi held?",
+    "question_hi": "पाँच परीक्षाएँ (गणित, हिंदी, कानून, राजव्यवस्था, GK) सोमवार से शुक्रवार (प्रतिदिन 1) आयोजित होती हैं। कानून बुधवार को है। राजव्यवस्था ठीक गणित से पहले है। हिंदी सोमवार या शुक्रवार को नहीं है। GK, कानून के बाद है। हिंदी किस दिन होगी?",
+    "options_en": [
+      "Thursday",
+      "Monday",
+      "Tuesday",
+      "Friday"
+    ],
+    "options_hi": [
+      "गुरुवार",
+      "सोमवार",
+      "मंगलवार",
+      "शुक्रवार"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Wed = Law. GK must be AFTER Law (Thu or Fri). Polity immediately before Maths needs 2 consecutive slots: Mon-Tue or Thu-Fri. Placing GK after Law forces Mon = Polity, Tue = Maths, Wed = Law, Thu = Hindi, Fri = GK. Hence Hindi is on Thursday.",
+    "explanation_hi": "चूंकि GK बुधवार (Law) के बाद है (Thu या Fri), और राजव्यवस्था-गणित लगातार 2 दिन (सोम-मंगल) बैठेंगे, अतः सोम=राजव्यवस्था, मंगल=गणित, बुध=कानून, गुरु=हिंदी, शुक्र=GK!",
+    "shortcut_en": "Wed = Law. GK must be AFTER Law (Thu or Fri). Polity immediately before Maths needs 2 consecutive slots (Mon-Tue or Thu-Fri). Since GK is af",
+    "shortcut_hi": "चूंकि GK बुधवार (Law) के बाद है (Thu या Fri), और राजव्यवस्था-गणित लगातार 2 दिन (सोम-मंगल) बैठेंगे, अतः सोम=राजव्यवस्था, मंगल=गणित, बुध=कानून",
+    "formula_text": "Constraint propagation on 5 days",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning & IQ",
+    "subject_name": "UP Police Reasoning & Logic",
+    "chapter_name": "Number Logic",
+    "topic_name": "Digital Root & Positional Square Sum",
+    "difficulty": "hard",
+    "question_en": "In a number puzzle, `(2, 3, 4) -> 29` and `(3, 4, 5) -> 50`. Using the SAME rule, find `(4, 5, 6) -> ?`",
+    "question_hi": "संख्या पहेली में `(2, 3, 4) -> 29` और `(3, 4, 5) -> 50` है। उसी नियम से `(4, 5, 6) -> ?` क्या होगा?",
+    "options_en": [
+      "75",
+      "77",
+      "81",
+      "72"
+    ],
+    "options_hi": [
+      "75",
+      "77",
+      "81",
+      "72"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Rule: a² + b² + c² -> 4 + 9 + 16 = 29; 9 + 16 + 25 = 50; 16 + 25 + 36 = 77.",
+    "explanation_hi": "नियम: a² + b² + c² => 4² + 5² + 6² = 16 + 25 + 36 = 77।",
+    "shortcut_en": "Rule: a² + b² + c² -> 4 + 9 + 16 = 29; 9 + 16 + 25 = 50; 16 + 25 + 36 = 77.",
+    "shortcut_hi": "नियम: a² + b² + c² => 4² + 5² + 6² = 16 + 25 + 36 = 77।",
+    "formula_text": "Sum of squares",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "upsssc-pet",
+      "ssc-gd"
+    ]
+  }
+]

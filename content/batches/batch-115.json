@@ -1,0 +1,1752 @@
+[
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Ratio & Proportion",
+    "topic_name": "Combining A:B and B:C Ratios",
+    "difficulty": "easy",
+    "question_en": "If `A : B = 3 : 4` and `B : C = 8 : 9`, find `A : B : C`.",
+    "question_hi": "यदि `A : B = 3 : 4` तथा `B : C = 8 : 9` है, तो `A : B : C` ज्ञात कीजिए।",
+    "options_en": [
+      "6 : 8 : 9",
+      "3 : 8 : 9",
+      "6 : 4 : 9",
+      "12 : 16 : 27"
+    ],
+    "options_hi": [
+      "6 : 8 : 9",
+      "3 : 8 : 9",
+      "6 : 4 : 9",
+      "12 : 16 : 27"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Multiply A:B by 2 to match B=8 -> A:B:C = 6 : 8 : 9.",
+    "explanation_hi": "B को 8 बराबर करने हेतु पहले अनुपात को 2 से गुणा => 6 : 8 : 9।",
+    "shortcut_en": "Multiply A:B by 2 to match B=8 -> A:B:C = 6 : 8 : 9.",
+    "shortcut_hi": "B को 8 बराबर करने हेतु पहले अनुपात को 2 से गुणा => 6 : 8 : 9।",
+    "formula_text": "Equalize common term B",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Partnership",
+    "topic_name": "Equal Time Capital Profit Split",
+    "difficulty": "easy",
+    "question_en": "Ravi and Karan invest ₹24,000 and ₹36,000 respectively in a shop for 1 year. If total profit is ₹15,000, find Karan's share.",
+    "question_hi": "रवि और करण ने 1 वर्ष के लिए क्रमशः ₹24,000 व ₹36,000 का निवेश किया। ₹15,000 के कुल लाभ में करण का हिस्सा कितना होगा?",
+    "options_en": [
+      "₹6,000",
+      "₹9,000",
+      "₹10,000",
+      "₹8,500"
+    ],
+    "options_hi": [
+      "₹6,000",
+      "₹9,000",
+      "₹10,000",
+      "₹8,500"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Capital ratio = 24 : 36 = 2 : 3. Karan = (3/5) × 15,000 = ₹9,000.",
+    "explanation_hi": "अनुपात = 2 : 3 => करण = (3/5) × 15,000 = ₹9,000।",
+    "shortcut_en": "Capital ratio = 24 : 36 = 2 : 3. Karan = (3/5) × 15,000 = ₹9,000.",
+    "shortcut_hi": "अनुपात = 2 : 3 => करण = (3/5) × 15,000 = ₹9,000।",
+    "formula_text": "Profit ∝ Capital × Time",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Averages",
+    "topic_name": "Average of First 15 Multiples of 4",
+    "difficulty": "easy",
+    "question_en": "Find the average of the first 15 positive multiples of 4 (`4, 8, 12, ..., 60`).",
+    "question_hi": "4 के प्रथम 15 धनात्मक गुणजों (`4, 8, 12, ..., 60`) का औसत ज्ञात कीजिए।",
+    "options_en": [
+      "30",
+      "34",
+      "32",
+      "36"
+    ],
+    "options_hi": [
+      "30",
+      "34",
+      "32",
+      "36"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Arithmetic progression average = (First + Last) / 2 = (4 + 60) / 2 = 32.",
+    "explanation_hi": "समांतर श्रेणी औसत = (4 + 60)/2 = 32।",
+    "shortcut_en": "Arithmetic progression average = (First + Last) / 2 = (4 + 60) / 2 = 32.",
+    "shortcut_hi": "समांतर श्रेणी औसत = (4 + 60)/2 = 32।",
+    "formula_text": "(First + Last) / 2",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Ages",
+    "topic_name": "Present Age Ratio Sum Check",
+    "difficulty": "easy",
+    "question_en": "The present ages of Aman and Vijay are in the ratio 4 : 5, and the sum of their ages is 54 years. Find Aman's present age.",
+    "question_hi": "अमन और विजय की वर्तमान आयु का अनुपात 4 : 5 है और उनकी आयु का योग 54 वर्ष है। अमन की वर्तमान आयु क्या है?",
+    "options_en": [
+      "30 years",
+      "20 years",
+      "28 years",
+      "24 years"
+    ],
+    "options_hi": [
+      "30 वर्ष",
+      "20 वर्ष",
+      "28 वर्ष",
+      "24 वर्ष"
+    ],
+    "correct_option": 3,
+    "explanation_en": "4x + 5x = 9x = 54 -> x = 6 -> Aman = 4 × 6 = 24 years.",
+    "explanation_hi": "9x = 54 => x = 6 => अमन = 24 वर्ष।",
+    "shortcut_en": "4x + 5x = 9x = 54 -> x = 6 -> Aman = 4 × 6 = 24 years.",
+    "shortcut_hi": "9x = 54 => x = 6 => अमन = 24 वर्ष।",
+    "formula_text": "Sum / ratio sum",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Time & Work",
+    "topic_name": "Two Persons Working Together",
+    "difficulty": "easy",
+    "question_en": "A can complete a task in 12 days and B can complete the same task in 24 days. In how many days will BOTH working together finish it?",
+    "question_hi": "A किसी काम को 12 दिनों में व B 24 दिनों में पूरा करता है। दोनों मिलकर उसी काम को कितने दिनों में पूरा करेंगे?",
+    "options_en": [
+      "9 days",
+      "8 days",
+      "6 days",
+      "10 days"
+    ],
+    "options_hi": [
+      "9 दिन",
+      "8 दिन",
+      "6 दिन",
+      "10 दिन"
+    ],
+    "correct_option": 1,
+    "explanation_en": "ab / (a + b) = (12 × 24) / (12 + 24) = 288 / 36 = 8 days.",
+    "explanation_hi": "(12×24)/(12+24) = 8 दिन।",
+    "shortcut_en": "ab / (a + b) = (12 × 24) / (12 + 24) = 288 / 36 = 8 days.",
+    "shortcut_hi": "(12×24)/(12+24) = 8 दिन।",
+    "formula_text": "ab / (a + b)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Time & Distance",
+    "topic_name": "km/h to m/s Train Conversion",
+    "difficulty": "easy",
+    "question_en": "A bus runs at a uniform speed of 72 km/h. How many meters does it travel in 15 seconds?",
+    "question_hi": "एक बस 72 किमी/घंटा की एकसमान चाल से चल रही है। यह 15 सेकंड में कितने मीटर की दूरी तय करेगी?",
+    "options_en": [
+      "300 m",
+      "250 m",
+      "360 m",
+      "200 m"
+    ],
+    "options_hi": [
+      "300 मीटर",
+      "250 मीटर",
+      "360 मीटर",
+      "200 मीटर"
+    ],
+    "correct_option": 0,
+    "explanation_en": "72 km/h = 72 × (5/18) = 20 m/s. Distance in 15 s = 20 × 15 = 300 m.",
+    "explanation_hi": "72 × 5/18 = 20 मी/से => दूरी = 20 × 15 = 300 मीटर।",
+    "shortcut_en": "72 km/h = 72 × (5/18) = 20 m/s. Distance in 15 s = 20 × 15 = 300 m.",
+    "shortcut_hi": "72 × 5/18 = 20 मी/से => दूरी = 20 × 15 = 300 मीटर।",
+    "formula_text": "Multiply km/h by 5/18",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Trains",
+    "topic_name": "Train Crossing Electric Pole Time",
+    "difficulty": "easy",
+    "question_en": "A 180-meter-long train travelling at 54 km/h will take how many seconds to pass a standing electric pole?",
+    "question_hi": "54 किमी/घंटा की चाल से चल रही 180 मीटर लंबी रेलगाड़ी एक बिजली के खंभे को कितने सेकंड में पार करेगी?",
+    "options_en": [
+      "10 sec",
+      "15 sec",
+      "12 sec",
+      "18 sec"
+    ],
+    "options_hi": [
+      "10 सेकंड",
+      "15 सेकंड",
+      "12 सेकंड",
+      "18 सेकंड"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Speed = 54 × 5/18 = 15 m/s. Time = 180 / 15 = 12 seconds.",
+    "explanation_hi": "चाल = 15 मी/से => समय = 180 / 15 = 12 सेकंड।",
+    "shortcut_en": "Speed = 54 × 5/18 = 15 m/s. Time = 180 / 15 = 12 seconds.",
+    "shortcut_hi": "चाल = 15 मी/से => समय = 180 / 15 = 12 सेकंड।",
+    "formula_text": "Length / Speed",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Boats & Streams",
+    "topic_name": "Upstream Downstream Basic Speed",
+    "difficulty": "easy",
+    "question_en": "A boat's speed in still water is 14 km/h and the speed of the river stream is 4 km/h. How much distance will it travel downstream in 3 hours?",
+    "question_hi": "शांत जल में नाव की चाल 14 किमी/घंटा तथा धारा की चाल 4 किमी/घंटा है। धारा की दिशा में 3 घंटे में वह कितनी दूरी तय करेगी?",
+    "options_en": [
+      "30 km",
+      "42 km",
+      "48 km",
+      "54 km"
+    ],
+    "options_hi": [
+      "30 किमी",
+      "42 किमी",
+      "48 किमी",
+      "54 किमी"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Downstream speed = 14 + 4 = 18 km/h. Distance in 3 hours = 18 × 3 = 54 km.",
+    "explanation_hi": "अनुकूल चाल = 14 + 4 = 18 किमी/घंटा => दूरी = 18 × 3 = 54 किमी।",
+    "shortcut_en": "Downstream speed = 14 + 4 = 18 km/h. Distance in 3 hours = 18 × 3 = 54 km.",
+    "shortcut_hi": "अनुकूल चाल = 14 + 4 = 18 किमी/घंटा => दूरी = 18 × 3 = 54 किमी।",
+    "formula_text": "(B + S) × T",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Mensuration 2D",
+    "topic_name": "Rectangle Diagonal Length Check",
+    "difficulty": "easy",
+    "question_en": "The length and breadth of a rectangular field are 24 m and 7 m respectively. Find the length of its diagonal.",
+    "question_hi": "एक आयताकार मैदान की लंबाई 24 मीटर तथा चौड़ाई 7 मीटर है। इसके विकर्ण की लंबाई ज्ञात कीजिए।",
+    "options_en": [
+      "26 m",
+      "25 m",
+      "31 m",
+      "20 m"
+    ],
+    "options_hi": [
+      "26 मीटर",
+      "25 मीटर",
+      "31 मीटर",
+      "20 मीटर"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Diagonal = √(24² + 7²) = √(576 + 49) = √625 = 25 m.",
+    "explanation_hi": "विकर्ण = √(24² + 7²) = √625 = 25 मीटर।",
+    "shortcut_en": "Diagonal = √(24² + 7²) = √(576 + 49) = √625 = 25 m.",
+    "shortcut_hi": "विकर्ण = √(24² + 7²) = √625 = 25 मीटर।",
+    "formula_text": "Pythagorean triplet 7-24-25",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Cube Total Surface Area",
+    "difficulty": "easy",
+    "question_en": "If the volume of a solid cube is `216 cm³`, find its Total Surface Area (TSA).",
+    "question_hi": "यदि एक ठोस घन का आयतन `216 घन सेमी` है, तो इसका संपूर्ण पृष्ठीय क्षेत्रफल (TSA) ज्ञात कीजिए।",
+    "options_en": [
+      "216 cm²",
+      "144 cm²",
+      "256 cm²",
+      "196 cm²"
+    ],
+    "options_hi": [
+      "216 वर्ग सेमी",
+      "144 वर्ग सेमी",
+      "256 वर्ग सेमी",
+      "196 वर्ग सेमी"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Side a = ∛216 = 6 cm. TSA = 6a² = 6 × 36 = 216 cm².",
+    "explanation_hi": "भुजा = 6 सेमी => TSA = 6 × 6² = 216 वर्ग सेमी।",
+    "shortcut_en": "Side a = ∛216 = 6 cm. TSA = 6a² = 6 × 36 = 216 cm².",
+    "shortcut_hi": "भुजा = 6 सेमी => TSA = 6 × 6² = 216 वर्ग सेमी।",
+    "formula_text": "6a²",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Mixture & Alligation",
+    "topic_name": "Two Rice Varieties Mixing Ratio",
+    "difficulty": "easy",
+    "question_en": "In what ratio must rice costing ₹40/kg be mixed with rice costing ₹65/kg so that the mixture is worth ₹50/kg?",
+    "question_hi": "₹40/किग्रा और ₹65/किग्रा वाले दो प्रकार के चावलों को किस अनुपात में मिलाया जाए कि मिश्रण का मूल्य ₹50/किग्रा हो जाए?",
+    "options_en": [
+      "2 : 3",
+      "5 : 3",
+      "3 : 5",
+      "3 : 2"
+    ],
+    "options_hi": [
+      "2 : 3",
+      "5 : 3",
+      "3 : 5",
+      "3 : 2"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Alligation: (65 - 50) : (50 - 40) = 15 : 10 = 3 : 2.",
+    "explanation_hi": "मिश्रण नियम: (65-50) : (50-40) = 15 : 10 = 3 : 2।",
+    "shortcut_en": "Alligation: (65 - 50) : (50 - 40) = 15 : 10 = 3 : 2.",
+    "shortcut_hi": "मिश्रण नियम: (65-50) : (50-40) = 15 : 10 = 3 : 2।",
+    "formula_text": "Alligation cross difference",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Pipes & Cisterns",
+    "topic_name": "Fill and Empty Pipe Net Time",
+    "difficulty": "easy",
+    "question_en": "Pipe A can fill a tank in 15 hours and Pipe B can empty the full tank in 30 hours. If both are opened together, how many hours will it take to fill the empty tank?",
+    "question_hi": "पाइप A एक टंकी को 15 घंटे में भरता है तथा पाइप B भरी टंकी को 30 घंटे में खाली करता है। दोनों को एक साथ खोलने पर टंकी कितने घंटे में भरेगी?",
+    "options_en": [
+      "15 hours",
+      "30 hours",
+      "20 hours",
+      "45 hours"
+    ],
+    "options_hi": [
+      "15 घंटे",
+      "30 घंटे",
+      "20 घंटे",
+      "45 घंटे"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Net rate = 1/15 - 1/30 = 1/30 per hour -> 30 hours.",
+    "explanation_hi": "शुद्ध दर = 1/15 - 1/30 = 1/30 => 30 घंटे।",
+    "shortcut_en": "Net rate = 1/15 - 1/30 = 1/30 per hour -> 30 hours.",
+    "shortcut_hi": "शुद्ध दर = 1/15 - 1/30 = 1/30 => 30 घंटे।",
+    "formula_text": "ab / (b - a)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Data Interpretation",
+    "topic_name": "Basic Pie Chart Central Angle",
+    "difficulty": "easy",
+    "question_en": "In a pie chart representing a family's monthly expenditure of ₹40,000, if Education accounts for 25% of total spending, what central angle (in degrees) represents Education?",
+    "question_hi": "एक पाई चार्ट में ₹40,000 के मासिक खर्च में यदि शिक्षा पर 25% व्यय होता है, तो शिक्षा क्षेत्र का केंद्रीय कोण कितने डिग्री होगा?",
+    "options_en": [
+      "72°",
+      "108°",
+      "90°",
+      "45°"
+    ],
+    "options_hi": [
+      "72°",
+      "108°",
+      "90°",
+      "45°"
+    ],
+    "correct_option": 2,
+    "explanation_en": "25% of 360° = 0.25 × 360° = 90°.",
+    "explanation_hi": "360° का 25% = 90°।",
+    "shortcut_en": "25% of 360° = 0.25 × 360° = 90°.",
+    "shortcut_hi": "360° का 25% = 90°।",
+    "formula_text": "Percent × 3.6°",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Ratio & Proportion",
+    "topic_name": "Mean Proportional Between 9 and 25",
+    "difficulty": "easy",
+    "question_en": "Find the Mean Proportional between `9` and `25`.",
+    "question_hi": "`9` और `25` के बीच मध्यानुपाती (Mean Proportional) ज्ञात कीजिए।",
+    "options_en": [
+      "15",
+      "17",
+      "12",
+      "20"
+    ],
+    "options_hi": [
+      "15",
+      "17",
+      "12",
+      "20"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Mean proportional = √(a × b) = √(9 × 25) = 3 × 5 = 15.",
+    "explanation_hi": "मध्यानुपाती = √(9 × 25) = 15।",
+    "shortcut_en": "Mean proportional = √(a × b) = √(9 × 25) = 3 × 5 = 15.",
+    "shortcut_hi": "मध्यानुपाती = √(9 × 25) = 15।",
+    "formula_text": "√(ab)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Time & Work",
+    "topic_name": "Chain Rule Men Days Equivalence",
+    "difficulty": "easy",
+    "question_en": "If 18 workers can build a wall in 12 days, how many days will 24 workers take to build the same wall?",
+    "question_hi": "यदि 18 मजदूर एक दीवार को 12 दिनों में बना सकते हैं, तो 24 मजदूर उसी दीवार को कितने दिनों में बनाएंगे?",
+    "options_en": [
+      "16 days",
+      "8 days",
+      "9 days",
+      "10 days"
+    ],
+    "options_hi": [
+      "16 दिन",
+      "8 दिन",
+      "9 दिन",
+      "10 दिन"
+    ],
+    "correct_option": 2,
+    "explanation_en": "M1·D1 = M2·D2 -> 18 × 12 = 24 × D2 -> D2 = 216 / 24 = 9 days.",
+    "explanation_hi": "18 × 12 / 24 = 9 दिन।",
+    "shortcut_en": "M1·D1 = M2·D2 -> 18 × 12 = 24 × D2 -> D2 = 216 / 24 = 9 days.",
+    "shortcut_hi": "18 × 12 / 24 = 9 दिन।",
+    "formula_text": "M1·D1 = M2·D2",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Partnership",
+    "topic_name": "Time-Weighted Dynamic Investment",
+    "difficulty": "moderate",
+    "question_en": "Anil starts a business with ₹40,000. After 4 months, Sunil joins with ₹60,000. At the end of 1 year, total profit is ₹28,000. Find Sunil's share.",
+    "question_hi": "अनिल ₹40,000 के साथ व्यवसाय शुरू करता है। 4 महीने बाद सुनील ₹60,000 लेकर जुड़ता है। वर्ष के अंत में ₹28,000 के लाभ में सुनील का हिस्सा क्या होगा?",
+    "options_en": [
+      "₹12,000",
+      "₹16,000",
+      "₹14,000",
+      "₹10,500"
+    ],
+    "options_hi": [
+      "₹12,000",
+      "₹16,000",
+      "₹14,000",
+      "₹10,500"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Ratio = (40000×12) : (60000×8) = 4,80,000 : 4,80,000 = 1 : 1 -> Sunil gets half = ₹14,000.",
+    "explanation_hi": "अनुपात = (40×12) : (60×8) = 1 : 1 => सुनील का हिस्सा = ₹14,000।",
+    "shortcut_en": "Ratio = (40000×12) : (60000×8) = 4,80,000 : 4,80,000 = 1 : 1 -> Sunil gets half = ₹14,000.",
+    "shortcut_hi": "अनुपात = (40×12) : (60×8) = 1 : 1 => सुनील का हिस्सा = ₹14,000।",
+    "formula_text": "Capital × active months",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Averages",
+    "topic_name": "Replacement of Two Students Weight Change",
+    "difficulty": "moderate",
+    "question_en": "The average weight of 20 boys increases by 0.5 kg when a boy weighing 48 kg leaves and a new boy joins. Find the weight of the new boy.",
+    "question_hi": "20 लड़कों का औसत वजन 0.5 किग्रा बढ़ जाता है जब 48 किग्रा वजन वाले एक लड़के की जगह एक नया लड़का आ जाता है। नए लड़के का वजन ज्ञात कीजिए।",
+    "options_en": [
+      "58 kg",
+      "52 kg",
+      "56 kg",
+      "60 kg"
+    ],
+    "options_hi": [
+      "58 किग्रा",
+      "52 किग्रा",
+      "56 किग्रा",
+      "60 किग्रा"
+    ],
+    "correct_option": 0,
+    "explanation_en": "New weight = Old weight + N × rise = 48 + 20 × 0.5 = 48 + 10 = 58 kg.",
+    "explanation_hi": "नया वजन = 48 + 20 × 0.5 = 58 किग्रा।",
+    "shortcut_en": "New weight = Old weight + N × rise = 48 + 20 × 0.5 = 48 + 10 = 58 kg.",
+    "shortcut_hi": "नया वजन = 48 + 20 × 0.5 = 58 किग्रा।",
+    "formula_text": "Replaced + N·Δavg",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Ages",
+    "topic_name": "Father Son Ratio Past & Future",
+    "difficulty": "moderate",
+    "question_en": "Six years ago, the ratio of ages of Kunal and Sagar was 6 : 5. Four years HENCE, the ratio of their ages will be 11 : 10. What is Sagar's present age?",
+    "question_hi": "6 वर्ष पूर्व कुणाल और सागर की आयु का अनुपात 6 : 5 था। 4 वर्ष बाद यह अनुपात 11 : 10 होगा। सागर की वर्तमान आयु क्या है?",
+    "options_en": [
+      "18 years",
+      "16 years",
+      "20 years",
+      "14 years"
+    ],
+    "options_hi": [
+      "18 वर्ष",
+      "16 वर्ष",
+      "20 वर्ष",
+      "14 वर्ष"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Ratio units change from (6:5) to (11:10) -> +5 units in 6 + 4 = 10 years -> 1 unit = 2 years. 6 years ago Sagar = 5×2 = 10 -> Present = 16 years.",
+    "explanation_hi": "5 इकाई अंतर = 10 वर्ष => 1 इकाई = 2 वर्ष => 6 वर्ष पहले सागर 10 वर्ष के थे, अतः वर्तमान आयु = 16 वर्ष।",
+    "shortcut_en": "Ratio units change from (6:5) to (11:10) -> +5 units in 6 + 4 = 10 years -> 1 unit = 2 years. 6 years ago Sagar = 5×2 = 10 -> Present = 16 y",
+    "shortcut_hi": "5 इकाई अंतर = 10 वर्ष => 1 इकाई = 2 वर्ष => 6 वर्ष पहले सागर 10 वर्ष के थे, अतः वर्तमान आयु = 16 वर्ष।",
+    "formula_text": "Equal ratio gap = year gap",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Time & Work",
+    "topic_name": "Men and Women Efficiency Equation",
+    "difficulty": "moderate",
+    "question_en": "3 Men OR 5 Women can finish a project in 24 days. In how many days will 6 Men AND 5 Women together finish the SAME project?",
+    "question_hi": "3 पुरुष अथवा 5 महिलाएँ एक कार्य को 24 दिनों में कर सकते हैं। 6 पुरुष और 5 महिलाएँ मिलकर उसी कार्य को कितने दिनों में करेंगे?",
+    "options_en": [
+      "6 days",
+      "10 days",
+      "12 days",
+      "8 days"
+    ],
+    "options_hi": [
+      "6 दिन",
+      "10 दिन",
+      "12 दिन",
+      "8 दिन"
+    ],
+    "correct_option": 3,
+    "explanation_en": "3M = 5W -> 6M + 5W = 6M + 3M = 9M. Since 3M take 24 days -> 9M take 24 / 3 = 8 days.",
+    "explanation_hi": "5W = 3M रखने पर कुल 9 पुरुष => 3×24 / 9 = 8 दिन।",
+    "shortcut_en": "3M = 5W -> 6M + 5W = 6M + 3M = 9M. Since 3M take 24 days -> 9M take 24 / 3 = 8 days.",
+    "shortcut_hi": "5W = 3M रखने पर कुल 9 पुरुष => 3×24 / 9 = 8 दिन।",
+    "formula_text": "AND / OR Days formula",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Time & Distance",
+    "topic_name": "Two Trains Opposite Direction Crossing",
+    "difficulty": "moderate",
+    "question_en": "Two trains 140 m and 160 m long run in OPPOSITE directions on parallel tracks at 40 km/h and 50 km/h respectively. How many seconds will they take to cross each other completely?",
+    "question_hi": "140 मी व 160 मी लंबी दो रेलगाड़ियाँ समांतर पटरियों पर विपरीत दिशाओं में क्रमशः 40 किमी/घंटा व 50 किमी/घंटा से चल रही हैं। वे एक-दूसरे को कितने सेकंड में पार करेंगी?",
+    "options_en": [
+      "10 sec",
+      "15 sec",
+      "12 sec",
+      "20 sec"
+    ],
+    "options_hi": [
+      "10 सेकंड",
+      "15 सेकंड",
+      "12 सेकंड",
+      "20 सेकंड"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Total length = 140 + 160 = 300 m. Relative speed = (40 + 50) × 5/18 = 25 m/s. Time = 300 / 25 = 12 sec.",
+    "explanation_hi": "कुल लंबाई = 300 मी; सापेक्ष चाल = 90×5/18 = 25 मी/से => समय = 300/25 = 12 सेकंड।",
+    "shortcut_en": "Total length = 140 + 160 = 300 m. Relative speed = (40 + 50) × 5/18 = 25 m/s. Time = 300 / 25 = 12 sec.",
+    "shortcut_hi": "कुल लंबाई = 300 मी; सापेक्ष चाल = 90×5/18 = 25 मी/से => समय = 300/25 = 12 सेकंड।",
+    "formula_text": "(L1 + L2) / (S1 + S2)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Time & Distance",
+    "topic_name": "Late Early Office Arrival Speed Swap",
+    "difficulty": "moderate",
+    "question_en": "Walking at 4 km/h, a student reaches school 15 minutes LATE. Next day walking at 6 km/h, he reaches 10 minutes EARLY. Find the distance to his school.",
+    "question_hi": "4 किमी/घंटा से चलने पर एक छात्र 15 मिनट देरी से स्कूल पहुँचता है। अगले दिन 6 किमी/घंटा से चलने पर वह 10 मिनट जल्दी पहुँचता है। स्कूल की दूरी ज्ञात कीजिए।",
+    "options_en": [
+      "4 km",
+      "5 km",
+      "6 km",
+      "7.5 km"
+    ],
+    "options_hi": [
+      "4 किमी",
+      "5 किमी",
+      "6 किमी",
+      "7.5 किमी"
+    ],
+    "correct_option": 1,
+    "explanation_en": "D = [v1·v2 / (v2 - v1)] × Δt = [(4×6)/(6-4)] × (25/60) = 12 × (5/12) = 5 km.",
+    "explanation_hi": "दूरी = [4×6 / (6-4)] × (25/60) = 12 × 25/60 = 5 किमी।",
+    "shortcut_en": "D = [v1·v2 / (v2 - v1)] × Δt = [(4×6)/(6-4)] × (25/60) = 12 × (5/12) = 5 km.",
+    "shortcut_hi": "दूरी = [4×6 / (6-4)] × (25/60) = 12 × 25/60 = 5 किमी।",
+    "formula_text": "v1v2/Δv × Δt",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Boats & Streams",
+    "topic_name": "Round Trip Time Still Water Speed",
+    "difficulty": "moderate",
+    "question_en": "A swimmer takes twice as long to row a certain distance UPSTREAM as to row the SAME distance DOWNSTREAM. If the river flows at 3 km/h, find the speed of the boat in still water.",
+    "question_hi": "एक नाविक को धारा के प्रतिकूल जाने में अनुकूल जाने से ठीक दोगुना समय लगता है। यदि धारा की चाल 3 किमी/घंटा हो, तो शांत जल में नाव की चाल क्या होगी?",
+    "options_en": [
+      "6 km/h",
+      "12 km/h",
+      "7.5 km/h",
+      "9 km/h"
+    ],
+    "options_hi": [
+      "6 किमी/घंटा",
+      "12 किमी/घंटा",
+      "7.5 किमी/घंटा",
+      "9 किमी/घंटा"
+    ],
+    "correct_option": 3,
+    "explanation_en": "B / S = (n + 1) / (n - 1) = (2 + 1) / (2 - 1) = 3 / 1 -> B = 3 × 3 = 9 km/h.",
+    "explanation_hi": "नाव : धारा = (2+1) : (2-1) = 3 : 1 => शांत जल में चाल = 3×3 = 9 किमी/घंटा।",
+    "shortcut_en": "B / S = (n + 1) / (n - 1) = (2 + 1) / (2 - 1) = 3 / 1 -> B = 3 × 3 = 9 km/h.",
+    "shortcut_hi": "नाव : धारा = (2+1) : (2-1) = 3 : 1 => शांत जल में चाल = 3×3 = 9 किमी/घंटा।",
+    "formula_text": "B/S = (t_up + t_down)/(t_up - t_down)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Mensuration 2D",
+    "topic_name": "Circular Track Path Outer Ring Area",
+    "difficulty": "moderate",
+    "question_en": "A circular garden of radius 14 m is surrounded outside by a 7 m wide circular path. Find the area of the path (`π = 22/7`).",
+    "question_hi": "14 मीटर त्रिज्या वाले एक वृत्ताकार बगीचे के बाहर चारों ओर 7 मीटर चौड़ा रास्ता बनाया गया है। रास्ते का क्षेत्रफल (`π = 22/7`) ज्ञात कीजिए।",
+    "options_en": [
+      "770 m²",
+      "616 m²",
+      "1386 m²",
+      "550 m²"
+    ],
+    "options_hi": [
+      "770 वर्ग मीटर",
+      "616 वर्ग मी",
+      "1386 वर्ग मी",
+      "550 वर्ग मी"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Outer R = 21, Inner r = 14 -> Area = (22/7)(21² - 14²) = (22/7)(35 × 7) = 22 × 35 = 770 m².",
+    "explanation_hi": "(22/7) × (21² - 14²) = 22 × 35 = 770 वर्ग मीटर।",
+    "shortcut_en": "Outer R = 21, Inner r = 14 -> Area = (22/7)(21² - 14²) = (22/7)(35 × 7) = 22 × 35 = 770 m².",
+    "shortcut_hi": "(22/7) × (21² - 14²) = 22 × 35 = 770 वर्ग मीटर।",
+    "formula_text": "π(R² - r²)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Sphere Melted into Cones Count",
+    "difficulty": "moderate",
+    "question_en": "A solid metallic sphere of radius 6 cm is melted and recast into small right circular cones each of radius 3 cm and height 4 cm. How many cones are formed?",
+    "question_hi": "6 सेमी त्रिज्या वाले एक ठोस धातु के गोले को पिघलाकर 3 सेमी त्रिज्या व 4 सेमी ऊँचाई वाले कितने छोटे शंकु बनाए जा सकते हैं?",
+    "options_en": [
+      "16",
+      "24",
+      "18",
+      "32"
+    ],
+    "options_hi": [
+      "16",
+      "24",
+      "18",
+      "32"
+    ],
+    "correct_option": 1,
+    "explanation_en": "N = [(4/3)π·6³] / [(1/3)π·3²·4] = (4 × 216) / (9 × 4) = 216 / 9 = 24 cones.",
+    "explanation_hi": "शंकुओं की संख्या = (4×216) / (9×4) = 24।",
+    "shortcut_en": "N = [(4/3)π·6³] / [(1/3)π·3²·4] = (4 × 216) / (9 × 4) = 216 / 9 = 24 cones.",
+    "shortcut_hi": "शंकुओं की संख्या = (4×216) / (9×4) = 24।",
+    "formula_text": "Vol(Sphere) / Vol(Cone)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Mixture & Alligation",
+    "topic_name": "Milk Water Replacement 3 Times",
+    "difficulty": "moderate",
+    "question_en": "A container holds 80 litres of pure milk. 8 litres of milk is drawn out and replaced with water, and this process is repeated ONCE MORE (total 2 times). How much pure milk remains?",
+    "question_hi": "एक बर्तन में 80 लीटर शुद्ध दूध है। इसमें से 8 लीटर दूध निकालकर उतना ही पानी मिला दिया जाता है और यह प्रक्रिया एक बार और दोहराई जाती है (कुल 2 बार)। अंत में कितना शुद्ध दूध शेष रहेगा?",
+    "options_en": [
+      "64 litres",
+      "65.6 litres",
+      "68.4 litres",
+      "64.8 litres"
+    ],
+    "options_hi": [
+      "64 लीटर",
+      "65.6 लीटर",
+      "68.4 लीटर",
+      "64.8 लीटर"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Remaining = 80 × (1 - 8/80)² = 80 × 0.81 = 64.8 litres.",
+    "explanation_hi": "शेष दूध = 80 × (1 - 8/80)² = 80 × 0.81 = 64.8 लीटर।",
+    "shortcut_en": "Remaining = 80 × (1 - 8/80)² = 80 × 0.81 = 64.8 litres.",
+    "shortcut_hi": "शेष दूध = 80 × (1 - 8/80)² = 80 × 0.81 = 64.8 लीटर।",
+    "formula_text": "V(1 - x/V)^n",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Pipes & Cisterns",
+    "topic_name": "Two Fill Pipes Plus Leak Time",
+    "difficulty": "moderate",
+    "question_en": "Pipes A and B can fill a cistern in 12 hours and 15 hours respectively. Due to a leak at the bottom, both together take 10 hours to fill it. How many hours will the leak alone take to empty the full cistern?",
+    "question_hi": "पाइप A व B एक टंकी को क्रमशः 12 व 15 घंटे में भर सकते हैं। तली में एक रिसाव होने के कारण दोनों को टंकी भरने में कुल 10 घंटे लगते हैं। रिसाव अकेले भरी टंकी को कितने घंटे में खाली कर देगा?",
+    "options_en": [
+      "20 hours",
+      "30 hours",
+      "24 hours",
+      "15 hours"
+    ],
+    "options_hi": [
+      "20 घंटे",
+      "30 घंटे",
+      "24 घंटे",
+      "15 घंटे"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Leak rate = (1/12 + 1/15) - 1/10 = (5 + 4 - 6)/60 = 3/60 = 1/20 -> 20 hours.",
+    "explanation_hi": "रिसाव की दर = 1/12 + 1/15 - 1/10 = 3/60 = 1/20 => 20 घंटे।",
+    "shortcut_en": "Leak rate = (1/12 + 1/15) - 1/10 = (5 + 4 - 6)/60 = 3/60 = 1/20 -> 20 hours.",
+    "shortcut_hi": "रिसाव की दर = 1/12 + 1/15 - 1/10 = 3/60 = 1/20 => 20 घंटे।",
+    "formula_text": "Rate_A + Rate_B - Rate_Net",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Ratio & Proportion",
+    "topic_name": "Coins in Bag 1 Rupee 50 Paise 25 Paise",
+    "difficulty": "moderate",
+    "question_en": "A bag contains ₹1, 50-paisa, and 25-paisa coins in the ratio 5 : 6 : 8. If the total amount in the bag is ₹210, find the number of 50-paisa coins.",
+    "question_hi": "एक थैले में ₹1, 50 पैसे और 25 पैसे के सिक्के 5 : 6 : 8 के अनुपात में हैं। यदि कुल राशि ₹210 हो, तो 50 पैसे के सिक्कों की संख्या ज्ञात कीजिए।",
+    "options_en": [
+      "105",
+      "126",
+      "168",
+      "120"
+    ],
+    "options_hi": [
+      "105",
+      "126",
+      "168",
+      "120"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Value of 1 set = 5(1) + 6(0.5) + 8(0.25) = ₹10 -> Sets = 210/10 = 21 -> 50p coins = 6 × 21 = 126.",
+    "explanation_hi": "1 सेट का मान = 5 + 3 + 2 = ₹10 => कुल सेट = 21 => 50 पैसे के सिक्के = 6 × 21 = 126।",
+    "shortcut_en": "Value of 1 set = 5(1) + 6(0.5) + 8(0.25) = ₹10 -> Sets = 210/10 = 21 -> 50p coins = 6 × 21 = 126.",
+    "shortcut_hi": "1 सेट का मान = 5 + 3 + 2 = ₹10 => कुल सेट = 21 => 50 पैसे के सिक्के = 6 × 21 = 126।",
+    "formula_text": "Total Value / Value per ratio unit",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Time & Distance",
+    "topic_name": "Police Thief Chase Catch Time",
+    "difficulty": "moderate",
+    "question_en": "A policeman spots a thief 200 m ahead and starts chasing him. The thief runs at 10 km/h and the policeman runs at 12 km/h. In how many MINUTES will the policeman catch the thief?",
+    "question_hi": "एक सिपाही अपने से 200 मीटर आगे एक चोर को देखकर उसका पीछा करता है। चोर 10 किमी/घंटा से व सिपाही 12 किमी/घंटा से दौड़ता है। सिपाही चोर को कितने मिनट में पकड़ लेगा?",
+    "options_en": [
+      "5 minutes",
+      "8 minutes",
+      "6 minutes",
+      "10 minutes"
+    ],
+    "options_hi": [
+      "5 मिनट",
+      "8 मिनट",
+      "6 मिनट",
+      "10 मिनट"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Relative speed = 12 - 10 = 2 km/h = 2000 m / 60 min. Time to cover 200 m = 200 / (2000/60) = 6 minutes.",
+    "explanation_hi": "सापेक्ष चाल = 2 किमी/घंटा = 2000 मी/60 मिनट => 200 मी तय करने में लगा समय = 6 मिनट।",
+    "shortcut_en": "Relative speed = 12 - 10 = 2 km/h = 2000 m / 60 min. Time to cover 200 m = 200 / (2000/60) = 6 minutes.",
+    "shortcut_hi": "सापेक्ष चाल = 2 किमी/घंटा = 2000 मी/60 मिनट => 200 मी तय करने में लगा समय = 6 मिनट।",
+    "formula_text": "Gap / (V_police - V_thief)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Data Interpretation",
+    "topic_name": "Bar Graph Percentage Increase Comparison",
+    "difficulty": "moderate",
+    "question_en": "In a company production table: Output in 2023 = 480 units and in 2024 = 540 units; Output in 2025 = 675 units. Find the percentage increase in 2025 over 2023.",
+    "question_hi": "एक कंपनी का उत्पादन 2023 में 480 इकाई, 2024 में 540 इकाई और 2025 में 675 इकाई रहा। 2023 की तुलना में 2025 में उत्पादन में कितने प्रतिशत वृद्धि हुई?",
+    "options_en": [
+      "35.5%",
+      "42.25%",
+      "25%",
+      "40.625%"
+    ],
+    "options_hi": [
+      "35.5%",
+      "42.25%",
+      "25%",
+      "40.625%"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Increase = (675 - 480) / 480 × 100 = 195 / 480 × 100 = 40.625%.",
+    "explanation_hi": "वृद्धि% = (675 - 480)/480 × 100 = 40.625%।",
+    "shortcut_en": "Increase = (675 - 480) / 480 × 100 = 195 / 480 × 100 = 40.625%.",
+    "shortcut_hi": "वृद्धि% = (675 - 480)/480 × 100 = 40.625%।",
+    "formula_text": "(New - Base) / Base × 100",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Averages",
+    "topic_name": "Bowling Average Score Target",
+    "difficulty": "moderate",
+    "question_en": "A batsman had a certain average after 11 innings. In his 12th innings he scored 90 runs, thereby INCREASING his batting average by 5 runs. What is his new batting average?",
+    "question_hi": "एक बल्लेबाज का 11 पारियों में कुछ औसत था। 12वीं पारी में उसने 90 रन बनाए जिससे उसका औसत 5 रन बढ़ गया। उसका नया औसत क्या है?",
+    "options_en": [
+      "30 runs",
+      "35 runs",
+      "40 runs",
+      "45 runs"
+    ],
+    "options_hi": [
+      "30 रन",
+      "35 रन",
+      "40 रन",
+      "45 रन"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Extra runs given to previous 11 innings = 11 × 5 = 55 -> New average = 90 - 55 = 35 runs.",
+    "explanation_hi": "पिछली 11 पारियों को दिए गए अतिरिक्त रन = 55 => नया औसत = 90 - 55 = 35 रन।",
+    "shortcut_en": "Extra runs given to previous 11 innings = 11 × 5 = 55 -> New average = 90 - 55 = 35 runs.",
+    "shortcut_hi": "पिछली 11 पारियों को दिए गए अतिरिक्त रन = 55 => नया औसत = 90 - 55 = 35 रन।",
+    "formula_text": "Score - (n-1)·rise",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Mensuration 2D",
+    "topic_name": "Square Perimeter Equals Circle Circumference",
+    "difficulty": "moderate",
+    "question_en": "A wire bent into a square encloses an area of `484 cm²`. If the SAME wire is bent into a circle, find the area enclosed by the circle (`π = 22/7`).",
+    "question_hi": "एक तार को वर्ग के रूप में मोड़ने पर वह `484 वर्ग सेमी` क्षेत्रफल घेरता है। यदि उसी तार से वृत्त बनाया जाए, तो वृत्त का क्षेत्रफल (`π = 22/7`) क्या होगा?",
+    "options_en": [
+      "616 cm²",
+      "550 cm²",
+      "640 cm²",
+      "528 cm²"
+    ],
+    "options_hi": [
+      "616 वर्ग सेमी",
+      "550 वर्ग सेमी",
+      "640 वर्ग सेमी",
+      "528 वर्ग सेमी"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Side = √484 = 22 cm -> Wire length = 4×22 = 88 cm = 2πr -> r = 88×7 / 44 = 14 cm -> Area = (22/7)×14² = 616 cm².",
+    "explanation_hi": "परिमाप = 88 सेमी => r = 14 सेमी => वृत्त क्षेत्रफल = 616 वर्ग सेमी।",
+    "shortcut_en": "Side = √484 = 22 cm -> Wire length = 4×22 = 88 cm = 2πr -> r = 88×7 / 44 = 14 cm -> Area = (22/7)×14² = 616 cm².",
+    "shortcut_hi": "परिमाप = 88 सेमी => r = 14 सेमी => वृत्त क्षेत्रफल = 616 वर्ग सेमी।",
+    "formula_text": "Equal perimeter/circumference",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Time & Work",
+    "topic_name": "Wages Division Proportional to Work Done",
+    "difficulty": "moderate",
+    "question_en": "A and B can do a job in 10 days and 15 days respectively. They finish it together with the help of C in 5 days for a total wage of ₹6,000. Find C's share.",
+    "question_hi": "A व B एक काम क्रमशः 10 व 15 दिन में करते हैं। C की सहायता से तीनों ने 5 दिन में काम पूरा कर ₹6,000 मजदूरी पाई। C का हिस्सा ज्ञात कीजिए।",
+    "options_en": [
+      "₹1,500",
+      "₹2,000",
+      "₹1,200",
+      "₹1,000"
+    ],
+    "options_hi": [
+      "₹1,500",
+      "₹2,000",
+      "₹1,200",
+      "₹1,000"
+    ],
+    "correct_option": 3,
+    "explanation_en": "In 5 days: A does 5/10 = 1/2; B does 5/15 = 1/3 -> C does 1 - 1/2 - 1/3 = 1/6 -> C's share = (1/6) × 6,000 = ₹1,000.",
+    "explanation_hi": "A=1/2, B=1/3 => C का काम = 1/6 => C की मजदूरी = 6000/6 = ₹1,000।",
+    "shortcut_en": "In 5 days: A does 5/10 = 1/2; B does 5/15 = 1/3 -> C does 1 - 1/2 - 1/3 = 1/6 -> C's share = (1/6) × 6,000 = ₹1,000.",
+    "shortcut_hi": "A=1/2, B=1/3 => C का काम = 1/6 => C की मजदूरी = 6000/6 = ₹1,000।",
+    "formula_text": "Share ∝ Work fraction",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Ratio & Proportion",
+    "topic_name": "Milk Water Addition Ratio Change",
+    "difficulty": "moderate",
+    "question_en": "A 60-litre mixture of milk and water is in the ratio 2 : 1. How many litres of WATER must be added to reverse the ratio to 1 : 2?",
+    "question_hi": "60 लीटर दूध व पानी के मिश्रण में अनुपात 2 : 1 है। अनुपात को 1 : 2 करने के लिए इसमें कितना लीटर पानी मिलाना होगा?",
+    "options_en": [
+      "30 litres",
+      "40 litres",
+      "60 litres",
+      "45 litres"
+    ],
+    "options_hi": [
+      "30 लीटर",
+      "40 लीटर",
+      "60 लीटर",
+      "45 लीटर"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Milk = 40 L, Water = 20 L. To get 1:2 with Milk = 40 -> Water must become 80 L -> Add 80 - 20 = 60 litres.",
+    "explanation_hi": "दूध = 40 ली (स्थिर), पानी = 20 ली; 1:2 हेतु पानी = 80 ली => 60 लीटर पानी मिलाना होगा।",
+    "shortcut_en": "Milk = 40 L, Water = 20 L. To get 1:2 with Milk = 40 -> Water must become 80 L -> Add 80 - 20 = 60 litres.",
+    "shortcut_hi": "दूध = 40 ली (स्थिर), पानी = 20 ली; 1:2 हेतु पानी = 80 ली => 60 लीटर पानी मिलाना होगा।",
+    "formula_text": "Milk quantity stays constant",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Time & Distance",
+    "topic_name": "Average Speed Unequal Distances vs Equal",
+    "difficulty": "moderate",
+    "question_en": "A car travels the first 120 km at 40 km/h and the next 180 km at 60 km/h. Find the average speed for the entire 300 km journey.",
+    "question_hi": "एक कार पहले 120 किमी की दूरी 40 किमी/घंटा से और अगले 180 किमी की दूरी 60 किमी/घंटा से तय करती है। पूरी यात्रा की औसत चाल ज्ञात कीजिए।",
+    "options_en": [
+      "50 km/h",
+      "48 km/h",
+      "52 km/h",
+      "54 km/h"
+    ],
+    "options_hi": [
+      "50 किमी/घंटा",
+      "48 किमी/घंटा",
+      "52 किमी/घंटा",
+      "54 किमी/घंटा"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Total Distance = 300 km; Total Time = 120/40 + 180/60 = 3 + 3 = 6 hours -> Avg Speed = 300/6 = 50 km/h.",
+    "explanation_hi": "कुल दूरी 300 किमी, कुल समय = 3 + 3 = 6 घंटे => औसत चाल = 300/6 = 50 किमी/घंटा।",
+    "shortcut_en": "Total Distance = 300 km; Total Time = 120/40 + 180/60 = 3 + 3 = 6 hours -> Avg Speed = 300/6 = 50 km/h.",
+    "shortcut_hi": "कुल दूरी 300 किमी, कुल समय = 3 + 3 = 6 घंटे => औसत चाल = 300/6 = 50 किमी/घंटा।",
+    "formula_text": "Total Dist / Total Time",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Cylinder Radius Doubled Height Halved",
+    "difficulty": "moderate",
+    "question_en": "If the radius of a right circular cylinder is DOUBLED and its height is HALVED, what is the percentage change in its Volume?",
+    "question_hi": "यदि एक बेलन की त्रिज्या को दोगुना तथा ऊँचाई को आधा कर दिया जाए, तो उसके आयतन में कितने प्रतिशत परिवर्तन होगा?",
+    "options_en": [
+      "No change",
+      "100% increase (doubles)",
+      "50% increase",
+      "200% increase"
+    ],
+    "options_hi": [
+      "कोई परिवर्तन नहीं",
+      "100% वृद्धि (दोगुना)",
+      "50% वृद्धि",
+      "200% वृद्धि"
+    ],
+    "correct_option": 1,
+    "explanation_en": "New Volume ratio = r²·h -> (2)² × (1/2) = 4 × 0.5 = 2 -> 100% increase.",
+    "explanation_hi": "आयतन अनुपात = (2)² × (1/2) = 2 => 100% की वृद्धि।",
+    "shortcut_en": "New Volume ratio = r²·h -> (2)² × (1/2) = 4 × 0.5 = 2 -> 100% increase.",
+    "shortcut_hi": "आयतन अनुपात = (2)² × (1/2) = 2 => 100% की वृद्धि।",
+    "formula_text": "V ∝ r²h",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Ages",
+    "topic_name": "Mother Daughter 5 Years Ago Age Difference",
+    "difficulty": "moderate",
+    "question_en": "The difference between the ages of a mother and daughter is 24 years, and 4 years ago the mother was 4 times as old as her daughter. Find the daughter's PRESENT age.",
+    "question_hi": "माता व पुत्री की आयु में 24 वर्ष का अंतर है तथा 4 वर्ष पहले माता की आयु पुत्री की 4 गुनी थी। पुत्री की वर्तमान आयु ज्ञात कीजिए।",
+    "options_en": [
+      "8 years",
+      "12 years",
+      "10 years",
+      "14 years"
+    ],
+    "options_hi": [
+      "8 वर्ष",
+      "12 वर्ष",
+      "10 वर्ष",
+      "14 वर्ष"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Age difference (24) never changes -> 4x - x = 3x = 24 -> 4 years ago daughter = 8 -> Present age = 8 + 4 = 12 years.",
+    "explanation_hi": "3 इकाई अंतर = 24 => 4 वर्ष पहले पुत्री = 8 वर्ष => वर्तमान आयु = 12 वर्ष।",
+    "shortcut_en": "Age difference (24) never changes -> 4x - x = 3x = 24 -> 4 years ago daughter = 8 -> Present age = 8 + 4 = 12 years.",
+    "shortcut_hi": "3 इकाई अंतर = 24 => 4 वर्ष पहले पुत्री = 8 वर्ष => वर्तमान आयु = 12 वर्ष।",
+    "formula_text": "Age gap remains constant",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Data Interpretation",
+    "topic_name": "Average Ratio From Multi-Year Table",
+    "difficulty": "moderate",
+    "question_en": "Candidates appearing in UP exam from Zone A over 4 years: 2022 (1200), 2023 (1500), 2024 (1800), 2025 (2300). Find the average annual candidates.",
+    "question_hi": "जोन A से परीक्षा में बैठने वाले अभ्यर्थी: 2022 (1200), 2023 (1500), 2024 (1800), 2025 (2300)। चारों वर्षों का औसत क्या है?",
+    "options_en": [
+      "1,650",
+      "1,750",
+      "1,600",
+      "1,700"
+    ],
+    "options_hi": [
+      "1,650",
+      "1,750",
+      "1,600",
+      "1,700"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Sum = 1200 + 1500 + 1800 + 2300 = 6,800 -> Avg = 6,800 / 4 = 1,700.",
+    "explanation_hi": "योग = 6,800 => औसत = 6,800 / 4 = 1,700।",
+    "shortcut_en": "Sum = 1200 + 1500 + 1800 + 2300 = 6,800 -> Avg = 6,800 / 4 = 1,700.",
+    "shortcut_hi": "योग = 6,800 => औसत = 6,800 / 4 = 1,700।",
+    "formula_text": "Sum / N",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Partnership",
+    "topic_name": "Working Partner Salary Plus Profit",
+    "difficulty": "moderate",
+    "question_en": "A and B invest ₹30,000 and ₹50,000 in a joint venture. A is an active working partner and receives 20% of total profit as salary before sharing remaining profit by capital. Out of ₹50,000 total profit, find A's total receipt.",
+    "question_hi": "A व B क्रमशः ₹30,000 व ₹50,000 लगाते हैं। सक्रिय साझेदार A को कुल लाभ का 20% वेतन के रूप में अलग से मिलता है और शेष लाभ पूंजी अनुपात में बँटता है। ₹50,000 कुल लाभ में A को कुल कितना मिलेगा?",
+    "options_en": [
+      "₹25,000",
+      "₹15,000",
+      "₹20,000",
+      "₹30,000"
+    ],
+    "options_hi": [
+      "₹25,000",
+      "₹15,000",
+      "₹20,000",
+      "₹30,000"
+    ],
+    "correct_option": 0,
+    "explanation_en": "A salary = 20% of 50,000 = ₹10,000. Remaining ₹40,000 split 3 : 5 -> A gets (3/8)×40,000 = ₹15,000. Total A = 10,000 + 15,000 = ₹25,000.",
+    "explanation_hi": "वेतन = ₹10,000 + शेष ₹40,000 का 3/8 (₹15,000) = ₹25,000।",
+    "shortcut_en": "A salary = 20% of 50,000 = ₹10,000. Remaining ₹40,000 split 3 : 5 -> A gets (3/8)×40,000 = ₹15,000. Total A = 10,000 + 15,000 = ₹25,000.",
+    "shortcut_hi": "वेतन = ₹10,000 + शेष ₹40,000 का 3/8 (₹15,000) = ₹25,000।",
+    "formula_text": "Salary + Capital Share",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Trains",
+    "topic_name": "Train Passing Platform vs Man",
+    "difficulty": "moderate",
+    "question_en": "A train running at uniform speed passes a stationary man in 9 seconds and a 260-meter-long platform in 22 seconds. Find the length of the train.",
+    "question_hi": "एकसमान चाल से चलती रेलगाड़ी एक खड़े व्यक्ति को 9 सेकंड में तथा 260 मीटर लंबे प्लेटफॉर्म को 22 सेकंड में पार करती है। रेलगाड़ी की लंबाई ज्ञात कीजिए।",
+    "options_en": [
+      "160 m",
+      "200 m",
+      "180 m",
+      "220 m"
+    ],
+    "options_hi": [
+      "160 मीटर",
+      "200 मीटर",
+      "180 मीटर",
+      "220 मीटर"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Extra time (22 - 9 = 13 s) covers platform 260 m -> Speed = 260/13 = 20 m/s -> Length = 20 × 9 = 180 m.",
+    "explanation_hi": "प्लेटफॉर्म पार करने में अतिरिक्त 13 सेकंड => चाल = 260/13 = 20 मी/से => लंबाई = 20 × 9 = 180 मीटर।",
+    "shortcut_en": "Extra time (22 - 9 = 13 s) covers platform 260 m -> Speed = 260/13 = 20 m/s -> Length = 20 × 9 = 180 m.",
+    "shortcut_hi": "प्लेटफॉर्म पार करने में अतिरिक्त 13 सेकंड => चाल = 260/13 = 20 मी/से => लंबाई = 20 × 9 = 180 मीटर।",
+    "formula_text": "Speed = L_plat / Δt",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Averages",
+    "topic_name": "Wrong Entry Correction Average",
+    "difficulty": "moderate",
+    "question_en": "The average marks of 40 students was calculated as 68. Later it was found that one student's marks were wrongly entered as 42 instead of 82. Find the correct average.",
+    "question_hi": "40 छात्रों का औसत अंक 68 निकाला गया। बाद में पता चला कि एक छात्र के 82 अंक के स्थान पर गलती से 42 लिख दिया गया था। सही औसत ज्ञात कीजिए।",
+    "options_en": [
+      "67",
+      "69",
+      "70",
+      "68.5"
+    ],
+    "options_hi": [
+      "67",
+      "69",
+      "70",
+      "68.5"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Net addition = 82 - 42 = +40 across 40 students -> +40/40 = +1 -> Correct average = 68 + 1 = 69.",
+    "explanation_hi": "शुद्ध अंतर +40 / 40 छात्र = +1 => सही औसत = 68 + 1 = 69।",
+    "shortcut_en": "Net addition = 82 - 42 = +40 across 40 students -> +40/40 = +1 -> Correct average = 68 + 1 = 69.",
+    "shortcut_hi": "शुद्ध अंतर +40 / 40 छात्र = +1 => सही औसत = 68 + 1 = 69।",
+    "formula_text": "Avg + (Correct - Wrong)/N",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Time & Work",
+    "topic_name": "Alternate Day Working A Starts Plus Residual",
+    "difficulty": "hard",
+    "question_en": "A can complete a work in 12 days and B in 15 days. If they work on ALTERNATE days starting with A on Day 1, in how many days will the work be finished?",
+    "question_hi": "A एक काम को 12 दिनों में व B 15 दिनों में पूरा कर सकता है। यदि वे A से शुरुआत करते हुए एक-एक दिन छोड़कर (Alternate Days) काम करें, तो काम कितने दिनों में पूरा होगा?",
+    "options_en": [
+      "13 days",
+      "13 1/2 days",
+      "13 1/4 days",
+      "14 days"
+    ],
+    "options_hi": [
+      "13 दिन",
+      "13 1/2 दिन",
+      "13 1/4 दिन",
+      "14 दिन"
+    ],
+    "correct_option": 2,
+    "explanation_en": "LCM = 60 (A=5, B=4). 2-day cycle = 9 units. 6 cycles (12 days) = 54 units. Day 13 (A) adds 5 -> 59 units. Remaining 1 unit done by B in 1/4 day -> 13 1/4 days.",
+    "explanation_hi": "6 चक्र (12 दिन) = 54 इकाई; 13वां दिन A=5 (कुल 59); शेष 1 इकाई B द्वारा 1/4 दिन में => 13 1/4 दिन।",
+    "shortcut_en": "LCM = 60 (A=5, B=4). 2-day cycle = 9 units. 6 cycles (12 days) = 54 units. Day 13 (A) adds 5 -> 59 units. Remaining 1 unit done by B in 1/4 ",
+    "shortcut_hi": "6 चक्र (12 दिन) = 54 इकाई; 13वां दिन A=5 (कुल 59); शेष 1 इकाई B द्वारा 1/4 दिन में => 13 1/4 दिन।",
+    "formula_text": "2-day pair LCM simulation",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Pipes & Cisterns",
+    "topic_name": "Three Pipes A B Empty C Alternate",
+    "difficulty": "hard",
+    "question_en": "Pipes A and B fill a tank in 20 and 30 minutes respectively, while waste pipe C empties it in 15 minutes. If A is opened for min 1, B for min 2, and C for min 3 cyclically, when is the tank FIRST completely filled (during an active filling turn)?",
+    "question_hi": "पाइप A व B टंकी को क्रमशः 20 व 30 मिनट में भरते हैं जबकि पाइप C 15 मिनट में खाली करता है। यदि तीनों को क्रमशः A, B, C के रूप में 1-1 मिनट बारी-बारी खोला जाए, तो टंकी पहली बार कब भरेगी?",
+    "options_en": [
+      "167 minutes",
+      "180 minutes",
+      "165 minutes",
+      "170 minutes"
+    ],
+    "options_hi": [
+      "167 मिनट",
+      "180 मिनट",
+      "165 मिनट",
+      "170 मिनट"
+    ],
+    "correct_option": 0,
+    "explanation_en": "LCM = 60 (A=+3, B=+2, C=-4 -> 3-min cycle = +1 unit!). Reserve max fill capacity in final A+B turn (5 units): 60 - 5 = 55 units take 55 × 3 = 165 min. Min 166 (A=+3 -> 58), Min 167 (B=+2 -> 60 full!).",
+    "explanation_hi": "3 मिनट का चक्र = +1 इकाई; अंतिम 5 इकाई से पहले 55 चक्र = 165 मिनट, फिर A(166वां) व B(167वां मिनट) में टंकी 60 भर जाएगी।",
+    "shortcut_en": "LCM = 60 (A=+3, B=+2, C=-4 -> 3-min cycle = +1 unit!). Reserve max fill capacity in final A+B turn (5 units): 60 - 5 = 55 units take 55 × 3 ",
+    "shortcut_hi": "3 मिनट का चक्र = +1 इकाई; अंतिम 5 इकाई से पहले 55 चक्र = 165 मिनट, फिर A(166वां) व B(167वां मिनट) में टंकी 60 भर जाएगी।",
+    "formula_text": "Target - Max Positive Phase before cycles",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Boats & Streams",
+    "topic_name": "Upstream Downstream Pair Equations",
+    "difficulty": "hard",
+    "question_en": "A boat covers 24 km upstream and 36 km downstream in 6 hours, while it covers 36 km upstream and 24 km downstream in 6.5 hours. Find the speed of the current (stream).",
+    "question_hi": "एक नाव 24 किमी धारा के प्रतिकूल व 36 किमी अनुकूल जाने में 6 घंटे लेती है, जबकि 36 किमी प्रतिकूल व 24 किमी अनुकूल जाने में 6.5 घंटे लेती है। धारा की चाल ज्ञात कीजिए।",
+    "options_en": [
+      "4 km/h",
+      "6 km/h",
+      "3 km/h",
+      "2 km/h"
+    ],
+    "options_hi": [
+      "4 किमी/घंटा",
+      "6 किमी/घंटा",
+      "3 किमी/घंटा",
+      "2 किमी/घंटा"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Let u=downstream, v=upstream: 24/v + 36/u = 6 and 36/v + 24/u = 6.5. Solving gives u = 12 km/h and v = 8 km/h -> Stream = (12 - 8)/2 = 2 km/h.",
+    "explanation_hi": "अनुकूल u=12 व प्रतिकूल v=8 किमी/घंटा => धारा की चाल = (12 - 8)/2 = 2 किमी/घंटा।",
+    "shortcut_en": "Let u=downstream, v=upstream: 24/v + 36/u = 6 and 36/v + 24/u = 6.5. Solving gives u = 12 km/h and v = 8 km/h -> Stream = (12 - 8)/2 = 2 km/",
+    "shortcut_hi": "अनुकूल u=12 व प्रतिकूल v=8 किमी/घंटा => धारा की चाल = (12 - 8)/2 = 2 किमी/घंटा।",
+    "formula_text": "(u - v) / 2",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Hollow Cylinder Iron Volume Weight",
+    "difficulty": "hard",
+    "question_en": "A 21-cm-tall hollow cylindrical metallic pipe has outer radius 4 cm and inner radius 3 cm. Find the volume of metal used (`π = 22/7`).",
+    "question_hi": "21 सेमी ऊँचे एक खोखले बेलनाकार पाइप की बाह्य त्रिज्या 4 सेमी व आंतरिक त्रिज्या 3 सेमी है। इसमें प्रयुक्त धातु का आयतन (`π = 22/7`) ज्ञात कीजिए।",
+    "options_en": [
+      "396 cm³",
+      "528 cm³",
+      "462 cm³",
+      "440 cm³"
+    ],
+    "options_hi": [
+      "396 घन सेमी",
+      "528 घन सेमी",
+      "462 घन सेमी",
+      "440 घन सेमी"
+    ],
+    "correct_option": 2,
+    "explanation_en": "V = π(R² - r²)h = (22/7)(16 - 9)(21) = 22 × 7 × 3 = 462 cm³.",
+    "explanation_hi": "आयतन = (22/7) × (4² - 3²) × 21 = 462 घन सेमी।",
+    "shortcut_en": "V = π(R² - r²)h = (22/7)(16 - 9)(21) = 22 × 7 × 3 = 462 cm³.",
+    "shortcut_hi": "आयतन = (22/7) × (4² - 3²) × 21 = 462 घन सेमी।",
+    "formula_text": "π(R² - r²)h",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Frustum of Cone Capacity Buckets",
+    "difficulty": "hard",
+    "question_en": "A bucket in the shape of a frustum of a cone is 21 cm high with top radius 20 cm and bottom radius 10 cm. Find its volume in cm³ (`π = 22/7`).",
+    "question_hi": "शंकु के छिन्नक (Frustum) आकार की एक बाल्टी की ऊँचाई 21 सेमी तथा शीर्ष व पेंदी की त्रिज्याएँ क्रमशः 20 सेमी व 10 सेमी हैं। इसका आयतन (`π = 22/7`) क्या होगा?",
+    "options_en": [
+      "15,400 cm³",
+      "14,200 cm³",
+      "16,800 cm³",
+      "13,200 cm³"
+    ],
+    "options_hi": [
+      "15,400 घन सेमी",
+      "14,200 घन सेमी",
+      "16,800 घन सेमी",
+      "13,200 घन सेमी"
+    ],
+    "correct_option": 0,
+    "explanation_en": "V = (1/3)πh(R² + r² + Rr) = (1/3)(22/7)(21)(400 + 100 + 200) = 22 × 700 = 15,400 cm³.",
+    "explanation_hi": "आयतन = (1/3)×(22/7)×21×(400+100+200) = 15,400 घन सेमी।",
+    "shortcut_en": "V = (1/3)πh(R² + r² + Rr) = (1/3)(22/7)(21)(400 + 100 + 200) = 22 × 700 = 15,400 cm³.",
+    "shortcut_hi": "आयतन = (1/3)×(22/7)×21×(400+100+200) = 15,400 घन सेमी।",
+    "formula_text": "(1/3)πh(R²+r²+Rr)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Mixture & Alligation",
+    "topic_name": "Milkman Water Free Profit Percent",
+    "difficulty": "hard",
+    "question_en": "A milkman buys pure milk at ₹30/litre, adds water (free) to it, and sells the mixture at Cost Price (₹30/litre) to earn a 25% profit. Find the ratio of water to milk in the mixture.",
+    "question_hi": "एक दूधवाला ₹30/लीटर से शुद्ध दूध खरीदता है, उसमें मुफ्त पानी मिलाता है और मिश्रण को क्रय मूल्य (₹30/लीटर) पर ही बेचकर 25% लाभ कमाता है। मिश्रण में पानी और दूध का अनुपात क्या है?",
+    "options_en": [
+      "4 : 1",
+      "1 : 5",
+      "1 : 3",
+      "1 : 4"
+    ],
+    "options_hi": [
+      "4 : 1",
+      "1 : 5",
+      "1 : 3",
+      "1 : 4"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Selling at CP means Profit% comes directly from Water / Milk -> 25% = 25 / 100 = 1 : 4.",
+    "explanation_hi": "क्रय मूल्य पर बेचने से लाभ% सीधे पानी/दूध अनुपात के बराबर होता है => 25 : 100 = 1 : 4।",
+    "shortcut_en": "Selling at CP means Profit% comes directly from Water / Milk -> 25% = 25 / 100 = 1 : 4.",
+    "shortcut_hi": "क्रय मूल्य पर बेचने से लाभ% सीधे पानी/दूध अनुपात के बराबर होता है => 25 : 100 = 1 : 4।",
+    "formula_text": "Water : Milk = Profit% : 100",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Time & Distance",
+    "topic_name": "Circular Track Opposite First Meeting",
+    "difficulty": "hard",
+    "question_en": "Two runners A and B start simultaneously from the SAME point on a 1,200 m circular track running in OPPOSITE directions at 6 m/s and 4 m/s. After how many seconds will they cross each other for the THIRD time?",
+    "question_hi": "1,200 मीटर लंबे वृत्ताकार ट्रैक पर एक ही बिंदु से A और B विपरीत दिशाओं में क्रमशः 6 मी/से व 4 मी/से की चाल से दौड़ते हैं। वे तीसरी बार कितने सेकंड बाद मिलेंगे?",
+    "options_en": [
+      "120 seconds",
+      "360 seconds",
+      "240 seconds",
+      "600 seconds"
+    ],
+    "options_hi": [
+      "120 सेकंड",
+      "360 सेकंड",
+      "240 सेकंड",
+      "600 सेकंड"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Time for 1st meeting = 1200 / (6 + 4) = 120 s. Time for 3rd meeting = 3 × 120 = 360 seconds.",
+    "explanation_hi": "पहली मुलाकात = 1200/10 = 120 सेकंड => तीसरी मुलाकात = 3 × 120 = 360 सेकंड।",
+    "shortcut_en": "Time for 1st meeting = 1200 / (6 + 4) = 120 s. Time for 3rd meeting = 3 × 120 = 360 seconds.",
+    "shortcut_hi": "पहली मुलाकात = 1200/10 = 120 सेकंड => तीसरी मुलाकात = 3 × 120 = 360 सेकंड।",
+    "formula_text": "k × L / (v1 + v2)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Mensuration 2D",
+    "topic_name": "Horse Tethered Corner Square Grazing Area",
+    "difficulty": "hard",
+    "question_en": "A horse is tied to one corner peg of a `30 m × 30 m` square grass field with a rope 14 m long. Find the maximum area of grass inside the square that the horse can graze (`π = 22/7`).",
+    "question_hi": "`30 मी × 30 मी` वर्गाकार घास के मैदान के एक कोने से 14 मीटर लंबी रस्सी द्वारा एक घोड़ा बँधा है। वह मैदान के कितने क्षेत्रफल की घास चर सकता है (`π = 22/7`)?",
+    "options_en": [
+      "616 m²",
+      "308 m²",
+      "154 m²",
+      "77 m²"
+    ],
+    "options_hi": [
+      "616 वर्ग मी",
+      "308 वर्ग मी",
+      "154 वर्ग मीटर",
+      "77 वर्ग मी"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Inside a square corner (90°), grazed area is a quadrant = (1/4)πr² = (1/4)(22/7)(14²) = 154 m².",
+    "explanation_hi": "कोने का कोण 90° होने से चतुर्थांश क्षेत्रफल = (1/4)×(22/7)×196 = 154 वर्ग मीटर।",
+    "shortcut_en": "Inside a square corner (90°), grazed area is a quadrant = (1/4)πr² = (1/4)(22/7)(14²) = 154 m².",
+    "shortcut_hi": "कोने का कोण 90° होने से चतुर्थांश क्षेत्रफल = (1/4)×(22/7)×196 = 154 वर्ग मीटर।",
+    "formula_text": "(1/4)πr²",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Partnership",
+    "topic_name": "Three Partners Staggered Entry & Withdrawal",
+    "difficulty": "hard",
+    "question_en": "P, Q, R enter partnership with ₹20,000 each. After 5 months P withdraws ₹5,000, Q withdraws ₹4,000, and R invests ₹6,000 more. At year-end total profit is ₹69,900. Find R's share.",
+    "question_hi": "P, Q, R प्रत्येक ₹20,000 लगाकर व्यापार शुरू करते हैं। 5 माह बाद P ₹5,000 निकालता है, Q ₹4,000 निकालता है और R ₹6,000 और निवेश करता है। वर्षांत में ₹69,900 के लाभ में R का हिस्सा क्या होगा?",
+    "options_en": [
+      "₹28,200",
+      "₹20,500",
+      "₹21,200",
+      "₹26,400"
+    ],
+    "options_hi": [
+      "₹28,200",
+      "₹20,500",
+      "₹21,200",
+      "₹26,400"
+    ],
+    "correct_option": 0,
+    "explanation_en": "In thousands: P = 20×5 + 15×7 = 205; Q = 20×5 + 16×7 = 212; R = 20×5 + 26×7 = 282. Total parts = 699 -> 1 part = ₹100 -> R = 282 × 100 = ₹28,200.",
+    "explanation_hi": "हजार में निवेश: P=205, Q=212, R=282 (योग 699) => 1 भाग = ₹100 => R = ₹28,200।",
+    "shortcut_en": "In thousands: P = 20×5 + 15×7 = 205; Q = 20×5 + 16×7 = 212; R = 20×5 + 26×7 = 282. Total parts = 699 -> 1 part = ₹100 -> R = 282 × 100 = ₹28",
+    "shortcut_hi": "हजार में निवेश: P=205, Q=212, R=282 (योग 699) => 1 भाग = ₹100 => R = ₹28,200।",
+    "formula_text": "Piecewise Σ(Capital×Months)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Numerical Ability",
+    "subject_name": "UP Police Arithmetic Part 2 & DI",
+    "chapter_name": "Time & Work",
+    "topic_name": "Contractor Extra Men Deadline Project",
+    "difficulty": "hard",
+    "question_en": "A contractor undertakes to finish a highway stretch in 40 days and employs 100 men. After 35 days he employs 100 MORE men and finishes just on time (day 40). If he had NOT hired extra men, how many days behind schedule would the work finish?",
+    "question_hi": "एक ठेकेदार 40 दिन में सड़क बनाने हेतु 100 मजदूर लगाता है। 35 दिन बाद वह 100 अतिरिक्त मजदूर और लगाकर काम ठीक समय (40वें दिन) पर पूरा करता है। अतिरिक्त मजदूर न लगाने पर काम कितने दिन देरी से पूरा होता?",
+    "options_en": [
+      "10 days late",
+      "4 days late",
+      "8 days late",
+      "5 days late"
+    ],
+    "options_hi": [
+      "10 दिन देरी से",
+      "4 दिन देरी से",
+      "8 दिन देरी से",
+      "5 दिन देरी से"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Last 5 days used 200 men = 1,000 man-days. Original 100 men would have needed 1000 / 100 = 10 days -> 35 + 10 = 45 days -> 5 days behind the 40-day deadline.",
+    "explanation_hi": "अंतिम 5 दिन 200 मजदूर = 1000 मानव-दिन; 100 मजदूरों को 10 दिन लगते (कुल 45 दिन), अतः 5 दिन देरी होती।",
+    "shortcut_en": "Last 5 days used 200 men = 1,000 man-days. Original 100 men would have needed 1000 / 100 = 10 days -> 35 + 10 = 45 days -> 5 days behind the",
+    "shortcut_hi": "अंतिम 5 दिन 200 मजदूर = 1000 मानव-दिन; 100 मजदूरों को 10 दिन लगते (कुल 45 दिन), अतः 5 दिन देरी होती।",
+    "formula_text": "Extra man-days / Original men",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police-si",
+      "up-police",
+      "ssc-gd",
+      "rrb-ntpc"
+    ]
+  }
+]

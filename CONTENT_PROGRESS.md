@@ -185,3 +185,16 @@
 - **Milestone 2F — Checkpoint 1 COMPLETE (`Batches #099–#108`, `+500` Qs -> `5,892` Live Unique Questions)**:
   - Covered SSC Tier-1/2 Geometry, Mensuration 2D/3D, Trigonometry, Algebra, Statistics & Probability, Tier-2 Arithmetic, Verbal/Analytical/Spatial Reasoning, English Comprehension/Voice/Cloze/Vocabulary, and Tier-2 Computer Proficiency.
   - Added `+2,000` `#17 question_exam_map` rows (`27,943` total) and ran `build-tests-from-bank.mjs` (`ssc-cgl`, `ssc-chsl`). Verified `TS_FILES_FOUND=0` and `npx eslint src` clean. Live `mock_tests`: `864`.
+| 2026-12-15T21:02:05.306Z | `content/batches/batch-109.json` | `published` | 50 | 50 | 0 | 0 | 50 | 100 links (`up-police`, `up-police-si`) |
+| 2026-12-15T21:02:15.611Z | `content/batches/batch-110.json` | `published` | 50 | 50 | 0 | 0 | 50 | 100 links (`up-police`, `up-police-si`) |
+| 2026-12-15T21:02:26.001Z | `content/batches/batch-111.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`ssc-cgl`, `up-police`, `up-police-si`, `upsssc-pet`) |
+| 2026-12-15T21:02:37.717Z | `content/batches/batch-112.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`ssc-gd`, `up-police`, `up-police-si`, `upsssc-pet`) |
+| 2026-12-15T21:02:45.834Z | `content/batches/batch-113.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`up-police`, `up-police-si`, `uppsc-ro-aro`, `upsssc-pet`) |
+| 2026-12-15T21:02:55.710Z | `content/batches/batch-114.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`ssc-gd`, `up-police`, `up-police-si`, `upsssc-lekhpal`) |
+| 2026-12-15T21:03:04.818Z | `content/batches/batch-115.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`rrb-ntpc`, `ssc-gd`, `up-police`, `up-police-si`) |
+| 2026-12-15T21:03:13.622Z | `content/batches/batch-116.json` | `published` | 50 | 50 | 0 | 0 | 50 | 100 links (`up-police`, `up-police-si`) |
+| 2026-12-15T21:03:22.816Z | `content/batches/batch-117.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`ssc-gd`, `up-police`, `up-police-si`, `upsssc-pet`) |
+| 2026-12-15T21:03:30.902Z | `content/batches/batch-118.json` | `published` | 50 | 50 | 0 | 0 | 50 | 250 links (`up-police`, `up-police-si`, `uppsc-ro-aro`, `upsssc-lekhpal`, `upsssc-pet`) |
+- **Milestone 2F — Checkpoint 2 COMPLETE (`Batches #109–#118`, `+500` Qs -> `6,392` Live Unique Questions)**:
+  - Covered UP Police SI / Constable Moolvidhi (BNS/BNSS/BSA 2023, IT Act, Traffic, POCSO, RTI, SC/ST, Human Rights), Indian Constitution & Polity, General Hindi Grammar/Poetics/Vocabulary/Literature, UP Police Numerical & Mental Aptitude/Policing Logic, Reasoning, and UP GK/ODOP.
+  - Added `+1,750` `#17 question_exam_map` rows (`29,693` total) and ran `build-tests-from-bank.mjs` (`up-police-si`, `up-police`). Verified `TS_FILES_FOUND=0` and `npx eslint src` clean. Live `mock_tests`: `887`.
