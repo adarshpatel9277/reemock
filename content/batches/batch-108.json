@@ -1,0 +1,1752 @@
+[
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "CPU & Memory",
+    "topic_name": "Volatile Primary Memory RAM",
+    "difficulty": "easy",
+    "question_en": "Which type of computer memory is VOLATILE, losing its stored data immediately when power turns off?",
+    "question_hi": "निम्नलिखित में से कौन सी मेमोरी अस्थायी (Volatile) होती है, जिसका डेटा बिजली बंद होते ही मिट जाता है?",
+    "options_en": [
+      "ROM",
+      "SSD",
+      "RAM",
+      "EPROM"
+    ],
+    "options_hi": [
+      "ROM",
+      "SSD",
+      "RAM (रैम)",
+      "EPROM"
+    ],
+    "correct_option": 2,
+    "explanation_en": "RAM (Random Access Memory) is volatile; ROM and SSDs retain data without power.",
+    "explanation_hi": "RAM अस्थायी (Volatile) मेमोरी है जबकि ROM व SSD गैर-अस्थायी हैं।",
+    "shortcut_en": "RAM (Random Access Memory) is volatile; ROM and SSDs retain data without power.",
+    "shortcut_hi": "RAM अस्थायी (Volatile) मेमोरी है जबकि ROM व SSD गैर-अस्थायी हैं।",
+    "formula_text": "CPU & Memory — Volatile Primary Memory RAM",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "MS Excel Shortcuts",
+    "topic_name": "Sum Function AutoSum Key",
+    "difficulty": "easy",
+    "question_en": "Which keyboard shortcut inserts the AutoSum `=SUM(...)` formula directly into a selected cell in MS Excel?",
+    "question_hi": "MS Excel में AutoSum `=SUM(...)` फॉर्मूला तुरंत डालने के लिए कौन सा कीबोर्ड शॉर्टकट उपयोग होता है?",
+    "options_en": [
+      "Alt + =",
+      "Ctrl + =",
+      "Shift + S",
+      "F4"
+    ],
+    "options_hi": [
+      "Alt + =",
+      "Ctrl + =",
+      "Shift + S",
+      "F4"
+    ],
+    "correct_option": 0,
+    "explanation_en": "`Alt + =` triggers AutoSum across adjacent numeric rows/columns.",
+    "explanation_hi": "Excel में `Alt + =` शॉर्टकट से तुरंत AutoSum लग जाता है।",
+    "shortcut_en": "`Alt + =` triggers AutoSum across adjacent numeric rows/columns.",
+    "shortcut_hi": "Excel में `Alt + =` शॉर्टकट से तुरंत AutoSum लग जाता है।",
+    "formula_text": "MS Excel Shortcuts — Sum Function AutoSum Key",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Networking",
+    "topic_name": "HTTP Port Number Default",
+    "difficulty": "easy",
+    "question_en": "What standard TCP port number does unencrypted HTTP web traffic use by default?",
+    "question_hi": "सामान्य बिना-एन्क्रिप्टेड HTTP वेब ट्रैफिक डिफ़ॉल्ट रूप से किस TCP पोर्ट नंबर का उपयोग करता है?",
+    "options_en": [
+      "443",
+      "21",
+      "25",
+      "80"
+    ],
+    "options_hi": [
+      "443",
+      "21",
+      "25",
+      "80"
+    ],
+    "correct_option": 3,
+    "explanation_en": "HTTP uses Port 80; HTTPS uses 443; FTP uses 20/21; SMTP uses 25.",
+    "explanation_hi": "HTTP पोर्ट 80 पर तथा HTTPS पोर्ट 443 पर कार्य करता है।",
+    "shortcut_en": "HTTP uses Port 80; HTTPS uses 443; FTP uses 20/21; SMTP uses 25.",
+    "shortcut_hi": "HTTP पोर्ट 80 पर तथा HTTPS पोर्ट 443 पर कार्य करता है।",
+    "formula_text": "Networking — HTTP Port Number Default",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Number Systems",
+    "topic_name": "Binary to Decimal 10110",
+    "difficulty": "easy",
+    "question_en": "Convert the unsigned binary number `10110` (base 2) into decimal (base 10).",
+    "question_hi": "बाइनरी संख्या `10110` को दशमलव (Decimal) संख्या में बदलें।",
+    "options_en": [
+      "20",
+      "22",
+      "24",
+      "26"
+    ],
+    "options_hi": [
+      "20",
+      "22",
+      "24",
+      "26"
+    ],
+    "correct_option": 1,
+    "explanation_en": "1×16 + 0×8 + 1×4 + 1×2 + 0×1 = 16 + 4 + 2 = 22.",
+    "explanation_hi": "16 + 4 + 2 = 22।",
+    "shortcut_en": "1×16 + 0×8 + 1×4 + 1×2 + 0×1 = 16 + 4 + 2 = 22.",
+    "shortcut_hi": "16 + 4 + 2 = 22।",
+    "formula_text": "Sum powers of 2",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "MS Word Shortcuts",
+    "topic_name": "Undo vs Redo Ctrl Y",
+    "difficulty": "easy",
+    "question_en": "In MS Word and Excel, what does pressing `Ctrl + Y` perform?",
+    "question_hi": "MS Word और Excel में `Ctrl + Y` दबाने से क्या होता है?",
+    "options_en": [
+      "Undo the last edit",
+      "Cut selected text",
+      "Redo (reapplies the last undone action)",
+      "Open Hyperlink dialog"
+    ],
+    "options_hi": [
+      "अंतिम बदलाव Undo करना",
+      "टेक्स्ट Cut करना",
+      "Redo (अंतिम Undo किए गए कार्य को पुनः लागू करना)",
+      "हाइपरलिंक खोलना"
+    ],
+    "correct_option": 2,
+    "explanation_en": "`Ctrl + Z` undoes; `Ctrl + Y` redoes/repeats the action.",
+    "explanation_hi": "`Ctrl + Y` Redo तथा `Ctrl + Z` Undo करता है।",
+    "shortcut_en": "`Ctrl + Z` undoes; `Ctrl + Y` redoes/repeats the action.",
+    "shortcut_hi": "`Ctrl + Y` Redo तथा `Ctrl + Z` Undo करता है।",
+    "formula_text": "MS Word Shortcuts — Undo vs Redo Ctrl Y",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Storage Units",
+    "topic_name": "1 Kilobyte Exact Bytes",
+    "difficulty": "easy",
+    "question_en": "In classic binary memory addressing (IEC KiB / computer architecture), 1 Kilobyte equals how many bytes?",
+    "question_hi": "कंप्यूटर मेमोरी आर्किटेक्चर के अनुसार 1 किलोबाइट (KB) ठीक कितने बाइट्स के बराबर होता है?",
+    "options_en": [
+      "1024 bytes",
+      "1000 bytes",
+      "512 bytes",
+      "2048 bytes"
+    ],
+    "options_hi": [
+      "1024 बाइट्स",
+      "1000 बाइट्स",
+      "512 बाइट्स",
+      "2048 बाइट्स"
+    ],
+    "correct_option": 0,
+    "explanation_en": "2¹⁰ = 1024 bytes.",
+    "explanation_hi": "2¹⁰ = 1024 बाइट्स।",
+    "shortcut_en": "2¹⁰ = 1024 bytes.",
+    "shortcut_hi": "2¹⁰ = 1024 बाइट्स।",
+    "formula_text": "2^10 = 1024",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Input Output",
+    "topic_name": "MICR Banking Cheques",
+    "difficulty": "easy",
+    "question_en": "Which input technology reads the special magnetized ink characters printed at the bottom of bank cheques?",
+    "question_hi": "बैंक चेक के नीचे छपे विशेष चुंबकीय स्याही वाले अक्षरों को पढ़ने हेतु किस इनपुट तकनीक का प्रयोग होता है?",
+    "options_en": [
+      "OCR",
+      "OMR",
+      "Barcode Reader",
+      "MICR"
+    ],
+    "options_hi": [
+      "OCR",
+      "OMR",
+      "Barcode Reader",
+      "MICR (एमआईसीआर)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "MICR = Magnetic Ink Character Recognition, designed specifically for tamper-resistant cheque clearing.",
+    "explanation_hi": "MICR (Magnetic Ink Character Recognition) का प्रयोग बैंक चेक प्रोसेसिंग में होता है।",
+    "shortcut_en": "MICR = Magnetic Ink Character Recognition, designed specifically for tamper-resistant cheque clearing.",
+    "shortcut_hi": "MICR (Magnetic Ink Character Recognition) का प्रयोग बैंक चेक प्रोसेसिंग में होता है।",
+    "formula_text": "Input Output — MICR Banking Cheques",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Email Protocols",
+    "topic_name": "SMTP Sending Mail",
+    "difficulty": "easy",
+    "question_en": "Which protocol is primarily used to PUSH/SEND outgoing emails from a mail client to a mail server?",
+    "question_hi": "ईमेल भेजने (Outgoing Mail) के लिए मुख्य रूप से किस प्रोटोकॉल का प्रयोग होता है?",
+    "options_en": [
+      "SMTP",
+      "POP3",
+      "IMAP",
+      "FTP"
+    ],
+    "options_hi": [
+      "SMTP",
+      "POP3",
+      "IMAP",
+      "FTP"
+    ],
+    "correct_option": 0,
+    "explanation_en": "SMTP (Simple Mail Transfer Protocol) sends emails; POP3 and IMAP retrieve emails.",
+    "explanation_hi": "SMTP ईमेल भेजता है, जबकि POP3 और IMAP ईमेल प्राप्त करने हेतु हैं।",
+    "shortcut_en": "SMTP (Simple Mail Transfer Protocol) sends emails; POP3 and IMAP retrieve emails.",
+    "shortcut_hi": "SMTP ईमेल भेजता है, जबकि POP3 और IMAP ईमेल प्राप्त करने हेतु हैं।",
+    "formula_text": "Email Protocols — SMTP Sending Mail",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Keyboard Shortcuts",
+    "topic_name": "Task Manager Windows Ctrl Shift Esc",
+    "difficulty": "easy",
+    "question_en": "Which Windows keyboard shortcut launches the Task Manager directly without going through the lock menu?",
+    "question_hi": "Windows में लॉक स्क्रीन पर जाए बिना सीधे Task Manager खोलने की शॉर्टकट कुंजी क्या है?",
+    "options_en": [
+      "Ctrl + Alt + Tab",
+      "Ctrl + Shift + Esc",
+      "Alt + F4",
+      "Win + L"
+    ],
+    "options_hi": [
+      "Ctrl + Alt + Tab",
+      "Ctrl + Shift + Esc",
+      "Alt + F4",
+      "Win + L"
+    ],
+    "correct_option": 1,
+    "explanation_en": "`Ctrl + Shift + Esc` opens Task Manager directly; `Win + L` locks the PC.",
+    "explanation_hi": "`Ctrl + Shift + Esc` सीधे Task Manager खोलता है।",
+    "shortcut_en": "`Ctrl + Shift + Esc` opens Task Manager directly; `Win + L` locks the PC.",
+    "shortcut_hi": "`Ctrl + Shift + Esc` सीधे Task Manager खोलता है।",
+    "formula_text": "Keyboard Shortcuts — Task Manager Windows Ctrl Shift Esc",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "DBMS Basics",
+    "topic_name": "Primary Key Uniqueness Not Null",
+    "difficulty": "easy",
+    "question_en": "What TWO strict constraints MUST every Primary Key column satisfy in a relational database table?",
+    "question_hi": "रिलेशनल डेटाबेस में Primary Key कॉलम पर कौन से दो नियम अनिवार्य रूप से लागू होते हैं?",
+    "options_en": [
+      "Allow duplicates and NULLs",
+      "Auto-encrypted text only",
+      "UNIQUE values and NOT NULL",
+      "Always stored in reverse order"
+    ],
+    "options_hi": [
+      "डुप्लिकेट व NULL अनुमत",
+      "केवल एन्क्रिप्टेड टेक्स्ट",
+      "अद्वितीय (UNIQUE) और अशून्य (NOT NULL)",
+      "हमेशा उल्टे क्रम में"
+    ],
+    "correct_option": 2,
+    "explanation_en": "A Primary Key uniquely identifies every row -> UNIQUE + NOT NULL.",
+    "explanation_hi": "प्राइमरी की प्रत्येक पंक्ति की विशिष्ट पहचान हेतु UNIQUE और NOT NULL होती है।",
+    "shortcut_en": "A Primary Key uniquely identifies every row -> UNIQUE + NOT NULL.",
+    "shortcut_hi": "प्राइमरी की प्रत्येक पंक्ति की विशिष्ट पहचान हेतु UNIQUE और NOT NULL होती है।",
+    "formula_text": "DBMS Basics — Primary Key Uniqueness Not Null",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Browsers",
+    "topic_name": "Private Incognito Mode Meaning",
+    "difficulty": "easy",
+    "question_en": "When browsing in Chrome Incognito / Private Window mode, which item is NOT saved locally after closing all incognito tabs?",
+    "question_hi": "ब्राउज़र के Incognito मोड में विंडो बंद करने पर निम्न में से क्या डिवाइस पर सहेजा नहीं जाता?",
+    "options_en": [
+      "Files you manually clicked Download to save",
+      "Bookmarks you explicitly added",
+      "Your ISP or office router visibility",
+      "Browsing history, cookies, and temporary site data on your device"
+    ],
+    "options_hi": [
+      "स्वयं डाउनलोड की गई फाइलें",
+      "स्वयं जोड़े बुकमार्क",
+      "ISP की नेटवर्क निगरानी",
+      "डिवाइस पर ब्राउज़िंग हिस्ट्री, कुकीज़ व अस्थायी साइट डेटा"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Incognito clears local history/cookies on close, though downloads, bookmarks, and ISP/server logs still persist.",
+    "explanation_hi": "Incognito मोड बंद करने पर स्थानीय हिस्ट्री व कुकीज़ हट जाती हैं (डाउनलोड व बुकमार्क रहते हैं)।",
+    "shortcut_en": "Incognito clears local history/cookies on close, though downloads, bookmarks, and ISP/server logs still persist.",
+    "shortcut_hi": "Incognito मोड बंद करने पर स्थानीय हिस्ट्री व कुकीज़ हट जाती हैं (डाउनलोड व बुकमार्क रहते हैं)।",
+    "formula_text": "Browsers — Private Incognito Mode Meaning",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "MS Excel",
+    "topic_name": "Formula Must Start With",
+    "difficulty": "easy",
+    "question_en": "Every valid formula or function in Microsoft Excel MUST begin with which symbol?",
+    "question_hi": "MS Excel में कोई भी वैध फॉर्मूला किस चिन्ह से शुरू होना अनिवार्य है?",
+    "options_en": [
+      "#",
+      "=",
+      "@",
+      "$"
+    ],
+    "options_hi": [
+      "#",
+      "=",
+      "@",
+      "$"
+    ],
+    "correct_option": 1,
+    "explanation_en": "All Excel formulas start with `=` (e.g., `=AVERAGE(A1:A10)`).",
+    "explanation_hi": "Excel में प्रत्येक फॉर्मूला `=` चिन्ह से शुरू होता है।",
+    "shortcut_en": "All Excel formulas start with `=` (e.g., `=AVERAGE(A1:A10)`).",
+    "shortcut_hi": "Excel में प्रत्येक फॉर्मूला `=` चिन्ह से शुरू होता है।",
+    "formula_text": "MS Excel — Formula Must Start With",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Networking",
+    "topic_name": "DNS Name to IP Resolution",
+    "difficulty": "easy",
+    "question_en": "What is the core responsibility of DNS (Domain Name System) on the Internet?",
+    "question_hi": "इंटरनेट पर DNS (Domain Name System) का मुख्य कार्य क्या है?",
+    "options_en": [
+      "Translating human-readable domain names (like reemock.com) into numeric IP addresses",
+      "Encrypting Wi-Fi passwords on routers",
+      "Compressing PNG images for faster load",
+      "Blocking spam attachments inside Outlook"
+    ],
+    "options_hi": [
+      "मानव-पठनीय डोमेन नामों को संख्यात्मक IP पते में बदलना",
+      "Wi-Fi पासवर्ड एन्क्रिप्ट करना",
+      "इमेज कंप्रेस करना",
+      "स्पैम अटैचमेंट रोकना"
+    ],
+    "correct_option": 0,
+    "explanation_en": "DNS resolves domain names into IPv4/IPv6 addresses.",
+    "explanation_hi": "DNS डोमेन नाम को IP पते में परिवर्तित करता है।",
+    "shortcut_en": "DNS resolves domain names into IPv4/IPv6 addresses.",
+    "shortcut_hi": "DNS डोमेन नाम को IP पते में परिवर्तित करता है।",
+    "formula_text": "Networking — DNS Name to IP Resolution",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Software Types",
+    "topic_name": "Firmware ROM Definition",
+    "difficulty": "easy",
+    "question_en": "Software permanently embedded inside hardware ROM chips (such as motherboard BIOS/UEFI) to initialize devices at boot is called:",
+    "question_hi": "हार्डवेयर की ROM चिप में स्थायी रूप से संचित सॉफ्टवेयर (जैसे BIOS/UEFI) क्या कहलाता है?",
+    "options_en": [
+      "Middleware",
+      "Shareware",
+      "Firmware",
+      "Spyware"
+    ],
+    "options_hi": [
+      "मिडलवेयर",
+      "शेयरवेयर",
+      "फर्मवेयर (Firmware)",
+      "स्पाइवेयर"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Firmware provides low-level hardware control stored in non-volatile flash/ROM.",
+    "explanation_hi": "हार्डवेयर में स्थायी रूप से संचित नियंत्रण प्रोग्राम Firmware कहलाता है।",
+    "shortcut_en": "Firmware provides low-level hardware control stored in non-volatile flash/ROM.",
+    "shortcut_hi": "हार्डवेयर में स्थायी रूप से संचित नियंत्रण प्रोग्राम Firmware कहलाता है।",
+    "formula_text": "Software Types — Firmware ROM Definition",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Number Systems",
+    "topic_name": "Hexadecimal Base 16 Symbols",
+    "difficulty": "easy",
+    "question_en": "In the Hexadecimal number system (Base 16), which letters represent decimal values 10 through 15?",
+    "question_hi": "हेक्साडेसिमल संख्या प्रणाली (Base 16) में दशमलव 10 से 15 को किन अक्षरों से दर्शाया जाता है?",
+    "options_en": [
+      "X through Z",
+      "H through M",
+      "P through U",
+      "A through F"
+    ],
+    "options_hi": [
+      "X से Z",
+      "H से M",
+      "P से U",
+      "A से F"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Hex digits are 0–9 and A(10), B(11), C(12), D(13), E(14), F(15).",
+    "explanation_hi": "Hexadecimal में 0–9 के बाद 10..15 के लिए A से F प्रयोग होते हैं।",
+    "shortcut_en": "Hex digits are 0–9 and A(10), B(11), C(12), D(13), E(14), F(15).",
+    "shortcut_hi": "Hexadecimal में 0–9 के बाद 10..15 के लिए A से F प्रयोग होते हैं।",
+    "formula_text": "Number Systems — Hexadecimal Base 16 Symbols",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "CPU Registers",
+    "topic_name": "Program Counter vs MAR vs MDR",
+    "difficulty": "moderate",
+    "question_en": "Which specialized CPU register ALWAYS holds the memory address of the NEXT instruction to be fetched and executed?",
+    "question_hi": "CPU का कौन सा विशेष रजिस्टर हमेशा अगली निष्पादित होने वाली Instruction का मेमोरी पता (Address) रखता है?",
+    "options_en": [
+      "Accumulator (AC)",
+      "Program Counter (PC)",
+      "Instruction Register (IR)",
+      "Memory Data Register (MDR)"
+    ],
+    "options_hi": [
+      "एक्यूमुलेटर",
+      "प्रोग्राम काउंटर (PC)",
+      "इंस्ट्रक्शन रजिस्टर",
+      "मेमोरी डेटा रजिस्टर"
+    ],
+    "correct_option": 1,
+    "explanation_en": "PC points to the next instruction address; IR holds the current fetched instruction; AC stores ALU intermediate results.",
+    "explanation_hi": "Program Counter अगली Instruction का पता रखता है (IR वर्तमान Instruction रखता है)।",
+    "shortcut_en": "PC points to the next instruction address; IR holds the current fetched instruction; AC stores ALU intermediate results.",
+    "shortcut_hi": "Program Counter अगली Instruction का पता रखता है (IR वर्तमान Instruction रखता है)।",
+    "formula_text": "CPU Registers — Program Counter vs MAR vs MDR",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Memory Hierarchy",
+    "topic_name": "Fastest to Slowest Order",
+    "difficulty": "moderate",
+    "question_en": "Arrange the memory components from FASTEST access speed to SLOWEST:",
+    "question_hi": "मेमोरी घटकों को सबसे तेज से सबसे धीमे अभिगम समय (Access Speed) के क्रम में लगाएं:",
+    "options_en": [
+      "CPU Registers > Cache (L1/L2) > Main RAM > NVMe SSD",
+      "Cache > CPU Registers > RAM > SSD",
+      "RAM > Cache > CPU Registers > SSD",
+      "SSD > RAM > Cache > Registers"
+    ],
+    "options_hi": [
+      "CPU रजिस्टर > कैश (L1/L2) > मुख्य RAM > NVMe SSD",
+      "कैश > रजिस्टर > RAM > SSD",
+      "RAM > कैश > रजिस्टर > SSD",
+      "SSD > RAM > कैश > रजिस्टर"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Access latency grows outward: Registers (<1ns) -> L1/L2/L3 Cache -> DRAM -> SSD -> HDD.",
+    "explanation_hi": "रजिस्टर सबसे तेज, फिर कैश, फिर RAM और फिर SSD आते हैं।",
+    "shortcut_en": "Access latency grows outward: Registers (<1ns) -> L1/L2/L3 Cache -> DRAM -> SSD -> HDD.",
+    "shortcut_hi": "रजिस्टर सबसे तेज, फिर कैश, फिर RAM और फिर SSD आते हैं।",
+    "formula_text": "Memory Hierarchy — Fastest to Slowest Order",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "MS Excel Formulas",
+    "topic_name": "Absolute Cell Reference Dollar Sign",
+    "difficulty": "moderate",
+    "question_en": "In MS Excel, if you copy the formula `=$A$1 + B1` from cell C1 down to cell C4, what formula appears inside cell C4?",
+    "question_hi": "MS Excel में यदि सेल C1 से फॉर्मूला `=$A$1 + B1` को नीचे सेल C4 में कॉपी किया जाए, तो C4 में क्या फॉर्मूला बनेगा?",
+    "options_en": [
+      "=$A$4 + B4",
+      "=$A$1 + B1",
+      "=$D$1 + E4",
+      "=$A$1 + B4"
+    ],
+    "options_hi": [
+      "=$A$4 + B4",
+      "=$A$1 + B1",
+      "=$D$1 + E4",
+      "=$A$1 + B4"
+    ],
+    "correct_option": 3,
+    "explanation_en": "`$A$1` is an absolute reference (both column A and row 1 locked); `B1` is relative and shifts down 3 rows to `B4`.",
+    "explanation_hi": "`$A$1` लॉक होने से स्थिर रहता है जबकि `B1` बदलकर `B4` हो जाएगा।",
+    "shortcut_en": "`$A$1` is an absolute reference (both column A and row 1 locked); `B1` is relative and shifts down 3 rows to `B4`.",
+    "shortcut_hi": "`$A$1` लॉक होने से स्थिर रहता है जबकि `B1` बदलकर `B4` हो जाएगा।",
+    "formula_text": "MS Excel Formulas — Absolute Cell Reference Dollar Sign",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "MS Excel Functions",
+    "topic_name": "COUNTA vs COUNT Difference",
+    "difficulty": "moderate",
+    "question_en": "Suppose cells A1:A5 contain: `10`, `\"Delhi\"`, `\"\"` (empty), `25`, `\"Pass\"`. What do `=COUNT(A1:A5)` and `=COUNTA(A1:A5)` return respectively?",
+    "question_hi": "मान लें A1:A5 में `10`, `\"Delhi\"`, (खाली), `25`, `\"Pass\"` हैं। `=COUNT(A1:A5)` और `=COUNTA(A1:A5)` क्रमशः क्या परिणाम देंगे?",
+    "options_en": [
+      "4 and 5",
+      "2 and 4",
+      "2 and 5",
+      "3 and 4"
+    ],
+    "options_hi": [
+      "4 और 5",
+      "2 और 4",
+      "2 और 5",
+      "3 और 4"
+    ],
+    "correct_option": 1,
+    "explanation_en": "`COUNT` counts ONLY numeric cells (`10`, `25` -> 2); `COUNTA` counts ALL non-empty cells (text + numbers -> 4).",
+    "explanation_hi": "`COUNT` केवल संख्याएं गिनता है (2) और `COUNTA` सभी गैर-खाली सेल गिनता है (4)।",
+    "shortcut_en": "`COUNT` counts ONLY numeric cells (`10`, `25` -> 2); `COUNTA` counts ALL non-empty cells (text + numbers -> 4).",
+    "shortcut_hi": "`COUNT` केवल संख्याएं गिनता है (2) और `COUNTA` सभी गैर-खाली सेल गिनता है (4)।",
+    "formula_text": "COUNT numeric; COUNTA non-blank",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "OSI Model",
+    "topic_name": "Layer Protocols Match Router Switch",
+    "difficulty": "moderate",
+    "question_en": "At which two layers of the 7-layer OSI model do a MAC Address Switch and an IP Router primarily operate respectively?",
+    "question_hi": "7-परत वाले OSI मॉडल में क्रमशः MAC स्विच और IP राउटर मुख्य रूप से किन परतों पर कार्य करते हैं?",
+    "options_en": [
+      "Physical Layer (Layer 1) and Transport Layer (Layer 4)",
+      "Network Layer (Layer 3) and Session Layer (Layer 5)",
+      "Data Link Layer (Layer 2) and Network Layer (Layer 3)",
+      "Application Layer (Layer 7) and Presentation Layer (Layer 6)"
+    ],
+    "options_hi": [
+      "फिजिकल व ट्रांसपोर्ट लेयर",
+      "नेटवर्क व सेशन लेयर",
+      "डेटा लिंक लेयर (लेयर 2) व नेटवर्क लेयर (लेयर 3)",
+      "एप्लिकेशन व प्रेजेंटेशन लेयर"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Switches forward Ethernet frames using MAC addresses at Layer 2 (Data Link); Routers forward IP packets at Layer 3 (Network).",
+    "explanation_hi": "स्विच Layer 2 (MAC फ्रेम) और राउटर Layer 3 (IP पैकेट) पर काम करते हैं।",
+    "shortcut_en": "Switches forward Ethernet frames using MAC addresses at Layer 2 (Data Link); Routers forward IP packets at Layer 3 (Network).",
+    "shortcut_hi": "स्विच Layer 2 (MAC फ्रेम) और राउटर Layer 3 (IP पैकेट) पर काम करते हैं।",
+    "formula_text": "OSI Model — Layer Protocols Match Router Switch",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "TCP/IP Ports",
+    "topic_name": "HTTPS SSH DNS FTP Ports",
+    "difficulty": "moderate",
+    "question_en": "Which default port numbers belong respectively to HTTPS, SSH, and DNS?",
+    "question_hi": "HTTPS, SSH और DNS के डिफ़ॉल्ट पोर्ट नंबर क्रमशः क्या हैं?",
+    "options_en": [
+      "443, 22, 53",
+      "80, 23, 53",
+      "443, 21, 110",
+      "25, 22, 443"
+    ],
+    "options_hi": [
+      "443, 22, 53",
+      "80, 23, 53",
+      "443, 21, 110",
+      "25, 22, 443"
+    ],
+    "correct_option": 0,
+    "explanation_en": "HTTPS = 443, SSH = 22, DNS = 53 (Telnet = 23, FTP = 21, POP3 = 110).",
+    "explanation_hi": "HTTPS=443, SSH=22 तथा DNS=53 मानक पोर्ट हैं।",
+    "shortcut_en": "HTTPS = 443, SSH = 22, DNS = 53 (Telnet = 23, FTP = 21, POP3 = 110).",
+    "shortcut_hi": "HTTPS=443, SSH=22 तथा DNS=53 मानक पोर्ट हैं।",
+    "formula_text": "TCP/IP Ports — HTTPS SSH DNS FTP Ports",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Cyber Security",
+    "topic_name": "Ransomware vs Phishing vs Trojan",
+    "difficulty": "moderate",
+    "question_en": "What type of malware disguises itself as legitimate useful software (like a free PDF tool) to trick the user into installing it, often creating a hidden backdoor?",
+    "question_hi": "कौन सा मैलवेयर वैध/उपयोगी सॉफ्टवेयर (जैसे मुफ्त PDF टूल) का रूप धारण कर उपयोगकर्ता से इंस्टॉल करवाता है व गुप्त बैकडोर बनाता है?",
+    "options_en": [
+      "Worm",
+      "Ransomware",
+      "Trojan Horse",
+      "Adware"
+    ],
+    "options_hi": [
+      "वॉर्म",
+      "रैनसमवेयर",
+      "ट्रोजन हॉर्स (Trojan Horse)",
+      "एडवेयर"
+    ],
+    "correct_option": 2,
+    "explanation_en": "A Trojan pretends to be benign software; Worms self-replicate across networks; Ransomware encrypts files for money.",
+    "explanation_hi": "ट्रोजन हॉर्स वैध सॉफ्टवेयर बनकर छुपे रूप से सिस्टम में प्रवेश करता है।",
+    "shortcut_en": "A Trojan pretends to be benign software; Worms self-replicate across networks; Ransomware encrypts files for money.",
+    "shortcut_hi": "ट्रोजन हॉर्स वैध सॉफ्टवेयर बनकर छुपे रूप से सिस्टम में प्रवेश करता है।",
+    "formula_text": "Cyber Security — Ransomware vs Phishing vs Trojan",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Cryptography",
+    "topic_name": "Symmetric vs Asymmetric RSA AES",
+    "difficulty": "moderate",
+    "question_en": "Which cryptographic pair correctly classifies AES (Advanced Encryption Standard) and RSA respectively?",
+    "question_hi": "AES और RSA एन्क्रिप्शन का सही वर्गीकरण क्रमशः क्या है?",
+    "options_en": [
+      "Both AES and RSA use the exact same single shared key",
+      "AES is Asymmetric; RSA is Symmetric",
+      "AES is Symmetric (single shared key); RSA is Asymmetric (public/private key pair)",
+      "Neither supports digital signatures or encryption"
+    ],
+    "options_hi": [
+      "दोनों एक ही कुंजी उपयोग करते हैं",
+      "AES असममित व RSA सममित है",
+      "AES सममित (Symmetric - एक कुंजी) है; RSA असममित (Asymmetric - पब्लिक/प्राइवेट कुंजी) है",
+      "कोई एन्क्रिप्शन नहीं करता"
+    ],
+    "correct_option": 2,
+    "explanation_en": "AES uses one secret key for speed on bulk data; RSA uses a public/private key pair for key exchange and signatures.",
+    "explanation_hi": "AES सिंगल-की सममित एन्क्रिप्शन है जबकि RSA पब्लिक-प्राइवेट कुंजी युग्म पर आधारित है।",
+    "shortcut_en": "AES uses one secret key for speed on bulk data; RSA uses a public/private key pair for key exchange and signatures.",
+    "shortcut_hi": "AES सिंगल-की सममित एन्क्रिप्शन है जबकि RSA पब्लिक-प्राइवेट कुंजी युग्म पर आधारित है।",
+    "formula_text": "Cryptography — Symmetric vs Asymmetric RSA AES",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "IPv4 Addressing",
+    "topic_name": "Class C Subnet & Bit Count",
+    "difficulty": "moderate",
+    "question_en": "How many bits long are an IPv4 address, an IPv6 address, and an Ethernet MAC address respectively?",
+    "question_hi": "एक IPv4 पता, एक IPv6 पता और एक MAC पता क्रमशः कितने बिट्स के होते हैं?",
+    "options_en": [
+      "32 bits, 128 bits, 48 bits",
+      "32 bits, 64 bits, 48 bits",
+      "16 bits, 128 bits, 32 bits",
+      "48 bits, 128 bits, 64 bits"
+    ],
+    "options_hi": [
+      "32 बिट्स, 128 बिट्स, 48 बिट्स",
+      "32, 64, 48 बिट्स",
+      "16, 128, 32 बिट्स",
+      "48, 128, 64 बिट्स"
+    ],
+    "correct_option": 0,
+    "explanation_en": "IPv4 = 32 bits (4 octets), IPv6 = 128 bits (8 hex groups), MAC = 48 bits (6 hex pairs).",
+    "explanation_hi": "IPv4 = 32 बिट्स, IPv6 = 128 बिट्स तथा MAC = 48 बिट्स का होता है।",
+    "shortcut_en": "IPv4 = 32 bits (4 octets), IPv6 = 128 bits (8 hex groups), MAC = 48 bits (6 hex pairs).",
+    "shortcut_hi": "IPv4 = 32 बिट्स, IPv6 = 128 बिट्स तथा MAC = 48 बिट्स का होता है।",
+    "formula_text": "IPv4 Addressing — Class C Subnet & Bit Count",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "MS Word Shortcuts",
+    "topic_name": "Superscript & Subscript Shortcuts",
+    "difficulty": "moderate",
+    "question_en": "In MS Word (Windows), which shortcut toggles SUBSCRIPT (`H₂O`) vs SUPERSCRIPT (`x²`) respectively?",
+    "question_hi": "MS Word (Windows) में क्रमशः Subscript (`H₂O`) और Superscript (`x²`) लगाने की शॉर्टकट कुंजियाँ क्या हैं?",
+    "options_en": [
+      "Ctrl + B and Ctrl + I",
+      "Ctrl + = (Subscript) and Ctrl + Shift + + (Superscript)",
+      "Alt + = and Ctrl + Shift + =",
+      "Shift + = and Alt + Shift + ="
+    ],
+    "options_hi": [
+      "Ctrl+B व Ctrl+I",
+      "Ctrl + = (Subscript) व Ctrl + Shift + + (Superscript)",
+      "Alt+= व Ctrl+Shift+=",
+      "Shift+= व Alt+Shift+="
+    ],
+    "correct_option": 1,
+    "explanation_en": "`Ctrl + =` applies Subscript; `Ctrl + Shift + +` applies Superscript.",
+    "explanation_hi": "Subscript के लिए `Ctrl + =` तथा Superscript के लिए `Ctrl + Shift + +` उपयोग होता है।",
+    "shortcut_en": "`Ctrl + =` applies Subscript; `Ctrl + Shift + +` applies Superscript.",
+    "shortcut_hi": "Subscript के लिए `Ctrl + =` तथा Superscript के लिए `Ctrl + Shift + +` उपयोग होता है।",
+    "formula_text": "MS Word Shortcuts — Superscript & Subscript Shortcuts",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "MS PowerPoint",
+    "topic_name": "Start Slideshow Current vs Beginning",
+    "difficulty": "moderate",
+    "question_en": "In MS PowerPoint, what is the difference between pressing `F5` and `Shift + F5`?",
+    "question_hi": "MS PowerPoint में `F5` और `Shift + F5` दबाने में क्या अंतर है?",
+    "options_en": [
+      "`F5` saves the file; `Shift + F5` prints handouts",
+      "`F5` adds a new slide; `Shift + F5` deletes the slide",
+      "Both open Font formatting settings",
+      "`F5` starts slideshow from Slide 1; `Shift + F5` starts from the CURRENT slide"
+    ],
+    "options_hi": [
+      "F5 सेव और Shift+F5 प्रिंट करता है",
+      "नई स्लाइड जोड़ना/हटाना",
+      "फ़ॉन्ट सेटिंग खोलना",
+      "`F5` पहली स्लाइड से व `Shift + F5` वर्तमान स्लाइड से स्लाइडशो शुरू करता है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "`F5` launches slideshow from the start; `Shift + F5` starts from the active slide.",
+    "explanation_hi": "`F5` शुरुआत से व `Shift + F5` मौजूदा स्लाइड से प्रस्तुति चलाता है।",
+    "shortcut_en": "`F5` launches slideshow from the start; `Shift + F5` starts from the active slide.",
+    "shortcut_hi": "`F5` शुरुआत से व `Shift + F5` मौजूदा स्लाइड से प्रस्तुति चलाता है।",
+    "formula_text": "MS PowerPoint — Start Slideshow Current vs Beginning",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Operating Systems",
+    "topic_name": "Virtual Memory Paging & Thrashing",
+    "difficulty": "moderate",
+    "question_en": "When a system spends more CPU time continuously swapping pages between RAM and disk than executing actual program instructions, this condition is called:",
+    "question_hi": "जब सिस्टम प्रोग्राम चलाने से अधिक समय RAM व डिस्क के बीच लगातार पेज स्वैप करने में खर्च करने लगे, तो उस स्थिति को क्या कहते हैं?",
+    "options_en": [
+      "Spooling",
+      "Deadlock",
+      "Thrashing",
+      "Fragmentation"
+    ],
+    "options_hi": [
+      "स्पूलिंग",
+      "डेडलॉक",
+      "थ्रैशिंग (Thrashing)",
+      "फ्रैगमेंटेशन"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Thrashing occurs when working sets exceed physical RAM frames causing excessive page faults.",
+    "explanation_hi": "अत्यधिक Page Fault के कारण निरंतर पेज अदला-बदली होना Thrashing कहलाता है।",
+    "shortcut_en": "Thrashing occurs when working sets exceed physical RAM frames causing excessive page faults.",
+    "shortcut_hi": "अत्यधिक Page Fault के कारण निरंतर पेज अदला-बदली होना Thrashing कहलाता है।",
+    "formula_text": "Operating Systems — Virtual Memory Paging & Thrashing",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "DBMS Keys",
+    "topic_name": "Foreign Key Referential Integrity",
+    "difficulty": "moderate",
+    "question_en": "What database rule guarantees that every non-null Foreign Key value in a child table MUST match an existing Primary Key row in the referenced parent table?",
+    "question_hi": "डेटाबेस में कौन सा नियम सुनिश्चित करता है कि चाइल्ड टेबल में हर Foreign Key मान पेरेंट टेबल की मौजूदा Primary Key से मेल खाए?",
+    "options_en": [
+      "Domain Normalization",
+      "Referential Integrity",
+      "Polymorphic Inheritance",
+      "Lossy Decomposition"
+    ],
+    "options_hi": [
+      "डोमेन नॉर्मलाइजेशन",
+      "रेफरेंशियल इंटीग्रिटी (Referential Integrity)",
+      "पॉलीमॉर्फिज्म",
+      "लॉसी विभाजन"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Referential integrity prevents orphan child records pointing to non-existent parent rows.",
+    "explanation_hi": "Referential Integrity चाइल्ड व पेरेंट टेबल के संबंधों की वैधता सुनिश्चित करती है।",
+    "shortcut_en": "Referential integrity prevents orphan child records pointing to non-existent parent rows.",
+    "shortcut_hi": "Referential Integrity चाइल्ड व पेरेंट टेबल के संबंधों की वैधता सुनिश्चित करती है।",
+    "formula_text": "DBMS Keys — Foreign Key Referential Integrity",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Number Systems",
+    "topic_name": "Binary Addition 1011 + 1101",
+    "difficulty": "moderate",
+    "question_en": "Compute the binary sum of `1011` (base 2) + `1101` (base 2).",
+    "question_hi": "बाइनरी योग `1011₂ + 1101₂` ज्ञात कीजिए।",
+    "options_en": [
+      "10100",
+      "11010",
+      "10000",
+      "11000"
+    ],
+    "options_hi": [
+      "10100",
+      "11010",
+      "10000",
+      "11000"
+    ],
+    "correct_option": 3,
+    "explanation_en": "1011 (11) + 1101 (13) = 24 in decimal = `11000` in binary (16 + 8).",
+    "explanation_hi": "11 + 13 = 24 => बाइनरी रूप `11000`।",
+    "shortcut_en": "1011 (11) + 1101 (13) = 24 in decimal = `11000` in binary (16 + 8).",
+    "shortcut_hi": "11 + 13 = 24 => बाइनरी रूप `11000`।",
+    "formula_text": "11 + 13 = 24₂",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Web Basics",
+    "topic_name": "Cookie vs Cache Purpose",
+    "difficulty": "moderate",
+    "question_en": "What is the key functional distinction between browser CACHE and HTTP COOKIES?",
+    "question_hi": "ब्राउज़र कैश (Cache) और HTTP कुकीज़ (Cookies) के बीच मुख्य कार्यात्मक अंतर क्या है?",
+    "options_en": [
+      "Cache stores static files (images/CSS/JS) to speed up loading; Cookies store small stateful session/preference tokens",
+      "Cookies store full 4K videos; Cache verifies credit cards",
+      "Both perform identical virus scanning",
+      "Cookies run CPU cooling fans silently"
+    ],
+    "options_hi": [
+      "Cache स्थैतिक फाइलें (CSS/इमेज) तेजी से लोड करने हेतु रखता है; Cookies छोटे सत्र/लॉगिन टोकन सहेजती हैं",
+      "कुकीज़ 4K वीडियो रखती हैं",
+      "दोनों वायरस स्कैन करते हैं",
+      "सीपीयू कूलिंग करते हैं"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Caches optimize asset delivery speed; Cookies maintain user sessions/state across stateless HTTP.",
+    "explanation_hi": "Cache वेब संसाधनों की गति बढ़ाता है, जबकि Cookies लॉगिन व सत्र की जानकारी रखती हैं।",
+    "shortcut_en": "Caches optimize asset delivery speed; Cookies maintain user sessions/state across stateless HTTP.",
+    "shortcut_hi": "Cache वेब संसाधनों की गति बढ़ाता है, जबकि Cookies लॉगिन व सत्र की जानकारी रखती हैं।",
+    "formula_text": "Web Basics — Cookie vs Cache Purpose",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "MS Excel Errors",
+    "topic_name": "#DIV/0! vs #NAME? vs #REF!",
+    "difficulty": "moderate",
+    "question_en": "In MS Excel, which error appears when you accidentally misspell a function name (e.g., typing `=SUMM(A1:A5)` instead of `=SUM`)?",
+    "question_hi": "MS Excel में यदि किसी फंक्शन का नाम गलत लिखा जाए (जैसे `=SUMM(A1:A5)`), तो कौन सी त्रुटि दिखती है?",
+    "options_en": [
+      "#VALUE!",
+      "#NAME?",
+      "#REF!",
+      "#N/A"
+    ],
+    "options_hi": [
+      "#VALUE!",
+      "#NAME?",
+      "#REF!",
+      "#N/A"
+    ],
+    "correct_option": 1,
+    "explanation_en": "`#NAME?` triggers when Excel does not recognize text/function names; `#REF!` indicates a deleted cell reference.",
+    "explanation_hi": "गलत फंक्शन/टेक्स्ट नाम पर `#NAME?` त्रुटि आती है (हटाए गए सेल संदर्भ पर `#REF!`)।",
+    "shortcut_en": "`#NAME?` triggers when Excel does not recognize text/function names; `#REF!` indicates a deleted cell reference.",
+    "shortcut_hi": "गलत फंक्शन/टेक्स्ट नाम पर `#NAME?` त्रुटि आती है (हटाए गए सेल संदर्भ पर `#REF!`)।",
+    "formula_text": "MS Excel Errors — #DIV/0! vs #NAME? vs #REF!",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Logic Gates",
+    "topic_name": "Universal Gates NAND and NOR",
+    "difficulty": "moderate",
+    "question_en": "Which two digital logic gates are known as \"Universal Gates\" because any Boolean circuit (AND, OR, NOT) can be constructed using them alone?",
+    "question_hi": "किन दो लॉजिक गेट्स को \"यूनिवर्सल गेट\" (Universal Gates) कहा जाता है क्योंकि इनसे कोई भी अन्य गेट बनाया जा सकता है?",
+    "options_en": [
+      "AND and OR",
+      "XOR and XNOR",
+      "NOT and Buffer",
+      "NAND and NOR"
+    ],
+    "options_hi": [
+      "AND और OR",
+      "XOR और XNOR",
+      "NOT और Buffer",
+      "NAND और NOR"
+    ],
+    "correct_option": 3,
+    "explanation_en": "NAND and NOR are functionally complete universal logic gates.",
+    "explanation_hi": "NAND और NOR को यूनिवर्सल लॉजिक गेट कहते हैं।",
+    "shortcut_en": "NAND and NOR are functionally complete universal logic gates.",
+    "shortcut_hi": "NAND और NOR को यूनिवर्सल लॉजिक गेट कहते हैं।",
+    "formula_text": "Logic Gates — Universal Gates NAND and NOR",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Networking Devices",
+    "topic_name": "Gateway vs Repeater vs Hub",
+    "difficulty": "moderate",
+    "question_en": "Which networking device boosts/regenerates weak incoming electrical or optical signals along long cables at the Physical Layer without reading addresses?",
+    "question_hi": "कौन सा नेटवर्किंग उपकरण पते पढ़े बिना ही Physical Layer पर कमजोर सिग्नल को पुनः प्रवर्धित (Regenerate) करता है?",
+    "options_en": [
+      "Repeater",
+      "Router",
+      "Firewall",
+      "DNS Resolver"
+    ],
+    "options_hi": [
+      "रिपीटर (Repeater)",
+      "राउटर",
+      "फ़ायरवॉल",
+      "DNS रिज़ॉल्वर"
+    ],
+    "correct_option": 0,
+    "explanation_en": "A Repeater works at Layer 1 simply regenerating bits over long cable spans.",
+    "explanation_hi": "रिपीटर Physical Layer (Layer 1) पर कमजोर सिग्नल को पुनः शक्ति देता है।",
+    "shortcut_en": "A Repeater works at Layer 1 simply regenerating bits over long cable spans.",
+    "shortcut_hi": "रिपीटर Physical Layer (Layer 1) पर कमजोर सिग्नल को पुनः शक्ति देता है।",
+    "formula_text": "Networking Devices — Gateway vs Repeater vs Hub",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Computer Shortcuts",
+    "topic_name": "Ctrl + Shift + T Reopen Closed Tab",
+    "difficulty": "moderate",
+    "question_en": "In Google Chrome, Edge, and Firefox, pressing `Ctrl + Shift + T` performs which useful action?",
+    "question_hi": "Chrome, Edge व Firefox ब्राउज़र में `Ctrl + Shift + T` दबाने से क्या होता है?",
+    "options_en": [
+      "Opens full Download history",
+      "Reopens the most recently closed browser tab",
+      "Permanently wipes all saved bookmarks",
+      "Creates a new private window"
+    ],
+    "options_hi": [
+      "डाउनलोड इतिहास खोलता है",
+      "सबसे हाल में बंद किए गए टैब को पुनः खोलता है",
+      "बुकमार्क मिटाता है",
+      "नई प्राइवेट विंडो खोलता है"
+    ],
+    "correct_option": 1,
+    "explanation_en": "`Ctrl + Shift + T` restores closed tabs in reverse order; `Ctrl + J` opens Downloads.",
+    "explanation_hi": "`Ctrl + Shift + T` गलती से बंद हुए टैब को वापस खोल देता है।",
+    "shortcut_en": "`Ctrl + Shift + T` restores closed tabs in reverse order; `Ctrl + J` opens Downloads.",
+    "shortcut_hi": "`Ctrl + Shift + T` गलती से बंद हुए टैब को वापस खोल देता है।",
+    "formula_text": "Computer Shortcuts — Ctrl + Shift + T Reopen Closed Tab",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "MS Excel Math",
+    "topic_name": "Evaluate ROUND and MOD Excel",
+    "difficulty": "moderate",
+    "question_en": "What exact value does the MS Excel formula `=MOD(29, 6) + ROUND(4.678, 1)` evaluate to?",
+    "question_hi": "MS Excel फॉर्मूला `=MOD(29, 6) + ROUND(4.678, 1)` का सटीक मान क्या होगा?",
+    "options_en": [
+      "9.6",
+      "10.7",
+      "9.7",
+      "8.7"
+    ],
+    "options_hi": [
+      "9.6",
+      "10.7",
+      "9.7",
+      "8.7"
+    ],
+    "correct_option": 2,
+    "explanation_en": "MOD(29, 6) = 5 (remainder of 29/6). ROUND(4.678, 1) = 4.7. Sum = 5 + 4.7 = 9.7.",
+    "explanation_hi": "MOD(29,6) = 5 और ROUND(4.678, 1) = 4.7 => योग = 9.7।",
+    "shortcut_en": "MOD(29, 6) = 5 (remainder of 29/6). ROUND(4.678, 1) = 4.7. Sum = 5 + 4.7 = 9.7.",
+    "shortcut_hi": "MOD(29,6) = 5 और ROUND(4.678, 1) = 4.7 => योग = 9.7।",
+    "formula_text": "MOD = remainder; ROUND = decimal",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Operating Systems",
+    "topic_name": "BIOS POST Self Test Boot",
+    "difficulty": "moderate",
+    "question_en": "During computer startup, what diagnostic routine does BIOS/UEFI run first to verify RAM, keyboard, and storage readiness before loading the OS?",
+    "question_hi": "कंप्यूटर बूट होते समय OS लोड होने से पहले BIOS/UEFI द्वारा हार्डवेयर (RAM, कीबोर्ड) जांचने की प्रक्रिया क्या कहलाती है?",
+    "options_en": [
+      "Spooling",
+      "Defragmentation",
+      "RAID Striping",
+      "POST (Power-On Self-Test)"
+    ],
+    "options_hi": [
+      "स्पूलिंग",
+      "डीफ्रैगमेंटेशन",
+      "RAID",
+      "POST (पावर-ऑन सेल्फ-टेस्ट)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "POST checks core hardware integrity at power-on before handing off to the bootloader.",
+    "explanation_hi": "बूटिंग में सर्वप्रथम POST (Power-On Self-Test) हार्डवेयर की जांच करता है।",
+    "shortcut_en": "POST checks core hardware integrity at power-on before handing off to the bootloader.",
+    "shortcut_hi": "बूटिंग में सर्वप्रथम POST (Power-On Self-Test) हार्डवेयर की जांच करता है।",
+    "formula_text": "Operating Systems — BIOS POST Self Test Boot",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Printers & Peripherals",
+    "topic_name": "Laser Printer Toner vs Inkjet",
+    "difficulty": "moderate",
+    "question_en": "Which printer technology uses electrostatic charge on a photosensitive drum and dry powdered toner fused by heat to print crisp pages rapidly?",
+    "question_hi": "कौन सा प्रिंटर फोटोसेंसिटिव ड्रम, स्थैतिक आवेश व सूखे टोनर पाउडर को ऊष्मा से चिपकाकर उच्च गति से प्रिंट करता है?",
+    "options_en": [
+      "Dot Matrix Printer",
+      "Laser Printer",
+      "Thermal Receipt Printer",
+      "Daisy Wheel Printer"
+    ],
+    "options_hi": [
+      "डॉट मैट्रिक्स",
+      "लेज़र प्रिंटर (Laser Printer)",
+      "थर्मल प्रिंटर",
+      "डेज़ी व्हील"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Laser printers fuse toner powder electrostatically; Dot-matrix and Daisy-wheel are impact printers.",
+    "explanation_hi": "लेज़र प्रिंटर ड्रम व टोनर पाउडर की तकनीक से तेज व स्पष्ट प्रिंट करता है।",
+    "shortcut_en": "Laser printers fuse toner powder electrostatically; Dot-matrix and Daisy-wheel are impact printers.",
+    "shortcut_hi": "लेज़र प्रिंटर ड्रम व टोनर पाउडर की तकनीक से तेज व स्पष्ट प्रिंट करता है।",
+    "formula_text": "Printers & Peripherals — Laser Printer Toner vs Inkjet",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "File Extensions",
+    "topic_name": "Executable vs Spreadsheet vs Vector",
+    "difficulty": "moderate",
+    "question_en": "Which file extension belongs strictly to a modern XML-based Microsoft Excel workbook (Office 2007 and newer)?",
+    "question_hi": "आधुनिक MS Excel (2007 व उसके बाद) की सामान्य वर्कबुक का फाइल एक्सटेंशन क्या होता है?",
+    "options_en": [
+      ".xlsx",
+      ".docx",
+      ".pptx",
+      ".accdb"
+    ],
+    "options_hi": [
+      ".xlsx",
+      ".docx",
+      ".pptx",
+      ".accdb"
+    ],
+    "correct_option": 0,
+    "explanation_en": "`.xlsx` = Excel workbook; `.docx` = Word; `.pptx` = PowerPoint; `.accdb` = MS Access.",
+    "explanation_hi": "Excel हेतु `.xlsx`, Word हेतु `.docx` और PowerPoint हेतु `.pptx` होता है।",
+    "shortcut_en": "`.xlsx` = Excel workbook; `.docx` = Word; `.pptx` = PowerPoint; `.accdb` = MS Access.",
+    "shortcut_hi": "Excel हेतु `.xlsx`, Word हेतु `.docx` और PowerPoint हेतु `.pptx` होता है।",
+    "formula_text": "File Extensions — Executable vs Spreadsheet vs Vector",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Computer Networks",
+    "topic_name": "Simplex Half-Duplex Full-Duplex",
+    "difficulty": "moderate",
+    "question_en": "A traditional walkie-talkie radio where only ONE person can talk at a time (\"Over\") demonstrates which transmission mode?",
+    "question_hi": "पारंपरिक वॉकी-टॉकी जहाँ एक समय में केवल एक व्यक्ति बोल सकता है, किस डेटा संचरण मोड का उदाहरण है?",
+    "options_en": [
+      "Simplex",
+      "Full-Duplex",
+      "Multicast",
+      "Half-Duplex"
+    ],
+    "options_hi": [
+      "सिम्प्लेक्स",
+      "फुल-डुप्लेक्स",
+      "मल्टीकास्ट",
+      "हाफ-डुप्लेक्स (Half-Duplex)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Simplex = one-way only (TV/radio); Half-Duplex = two-way, one at a time; Full-Duplex = simultaneous two-way (phone call).",
+    "explanation_hi": "Half-Duplex में दोनों तरफ संवाद होता है पर एक समय में एक ही दिशा में (जैसे वॉकी-टॉकी)।",
+    "shortcut_en": "Simplex = one-way only (TV/radio); Half-Duplex = two-way, one at a time; Full-Duplex = simultaneous two-way (phone call).",
+    "shortcut_hi": "Half-Duplex में दोनों तरफ संवाद होता है पर एक समय में एक ही दिशा में (जैसे वॉकी-टॉकी)।",
+    "formula_text": "Computer Networks — Simplex Half-Duplex Full-Duplex",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Cyber Law & Security",
+    "topic_name": "Two-Factor Authentication Categories",
+    "difficulty": "moderate",
+    "question_en": "Combining an ATM Debit Card (\"something you have\") with a 4-digit PIN (\"something you know\") or Fingerprint (\"something you are\") implements:",
+    "question_hi": "ATM कार्ड (जो आपके पास है) के साथ 4-अंकीय PIN (जो आप जानते हैं) या फिंगरप्रिंट का संयुक्त उपयोग किस सुरक्षा तंत्र का उदाहरण है?",
+    "options_en": [
+      "Plaintext Session Caching",
+      "IP Address Spoofing",
+      "Multi-Factor Authentication (MFA / 2FA)",
+      "ARP Poisoning"
+    ],
+    "options_hi": [
+      "प्लेनटेक्स्ट कैशिंग",
+      "IP स्पूफिंग",
+      "मल्टी-फैक्टर ऑथेंटिकेशन (MFA / 2FA)",
+      "ARP पॉइज़निंग"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Using two independent authentication factors creates 2FA/MFA.",
+    "explanation_hi": "दो अलग प्रमाणीकरण श्रेणियों का संयोजन Two-Factor / Multi-Factor Authentication कहलाता है।",
+    "shortcut_en": "Using two independent authentication factors creates 2FA/MFA.",
+    "shortcut_hi": "दो अलग प्रमाणीकरण श्रेणियों का संयोजन Two-Factor / Multi-Factor Authentication कहलाता है।",
+    "formula_text": "Cyber Law & Security — Two-Factor Authentication Categories",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Number Systems",
+    "topic_name": "Two-s Complement Binary Negative",
+    "difficulty": "hard",
+    "question_en": "In an 8-bit Two's Complement signed binary system, what is the binary representation of `-18`?",
+    "question_hi": "8-बिट Two's Complement साइन बाइनरी प्रणाली में `-18` का बाइनरी मान क्या होगा?",
+    "options_en": [
+      "11101110",
+      "10010010",
+      "11101101",
+      "00010010"
+    ],
+    "options_hi": [
+      "11101110",
+      "10010010",
+      "11101101",
+      "00010010"
+    ],
+    "correct_option": 0,
+    "explanation_en": "+18 = `00010010`. Flip bits (1's comp) = `11101101`. Add 1 (2's comp) = `11101110`.",
+    "explanation_hi": "+18 (`00010010`) के बिट्स पलटने (`11101101`) में +1 जोड़ने पर `11101110` प्राप्त होता है।",
+    "shortcut_en": "+18 = `00010010`. Flip bits (1's comp) = `11101101`. Add 1 (2's comp) = `11101110`.",
+    "shortcut_hi": "+18 (`00010010`) के बिट्स पलटने (`11101101`) में +1 जोड़ने पर `11101110` प्राप्त होता है।",
+    "formula_text": "2^8 - |x| in 8-bit",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "IPv4 Subnetting",
+    "topic_name": "CIDR /26 Usable Host Addresses",
+    "difficulty": "hard",
+    "question_en": "How many USABLE host IP addresses are available inside a single IPv4 subnet with CIDR prefix `/26`?",
+    "question_hi": "CIDR उपसर्ग `/26` वाले एक IPv4 सबनेट में कितने उपयोग योग्य (Usable) होस्ट IP पते उपलब्ध होते हैं?",
+    "options_en": [
+      "64",
+      "62",
+      "30",
+      "126"
+    ],
+    "options_hi": [
+      "64",
+      "62",
+      "30",
+      "126"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Host bits = 32 - 26 = 6 bits -> 2⁶ - 2 (minus Network & Broadcast addresses) = 64 - 2 = 62 usable hosts.",
+    "explanation_hi": "होस्ट बिट्स = 32 - 26 = 6 => उपयोग योग्य IP = 2⁶ - 2 = 62।",
+    "shortcut_en": "Host bits = 32 - 26 = 6 bits -> 2⁶ - 2 (minus Network & Broadcast addresses) = 64 - 2 = 62 usable hosts.",
+    "shortcut_hi": "होस्ट बिट्स = 32 - 26 = 6 => उपयोग योग्य IP = 2⁶ - 2 = 62।",
+    "formula_text": "2^(32 - prefix) - 2",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "CPU Cache",
+    "topic_name": "Write-Through vs Write-Back Policy",
+    "difficulty": "hard",
+    "question_en": "In CPU cache architecture, how does a \"Write-Back\" cache differ from a \"Write-Through\" cache?",
+    "question_hi": "CPU कैश में \"Write-Back\" और \"Write-Through\" नीति के बीच मुख्य अंतर क्या है?",
+    "options_en": [
+      "Write-Back permanently disables L1 cache; Write-Through disables RAM",
+      "Write-Back updates RAM only when a dirty cache line is evicted; Write-Through updates cache AND RAM simultaneously on every write",
+      "Both send data straight to the printer",
+      "Write-Through works only on magnetic tape drives"
+    ],
+    "options_hi": [
+      "Write-Back L1 बंद कर देता है",
+      "Write-Back केवल कैश लाइन हटने (eviction) पर RAM अपडेट करता है; Write-Through हर लेखन पर कैश व RAM दोनों तुरंत अपडेट करता है",
+      "दोनों प्रिंटर को डेटा भेजते हैं",
+      "केवल चुंबकीय टेप पर चलता है"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Write-Back improves write speed using a dirty bit at the cost of complexity; Write-Through guarantees constant RAM sync.",
+    "explanation_hi": "Write-Back तेज़ लेखन हेतु dirty-bit से बाद में RAM अपडेट करता है जबकि Write-Through हर बार साथ अपडेट करता है।",
+    "shortcut_en": "Write-Back improves write speed using a dirty bit at the cost of complexity; Write-Through guarantees constant RAM sync.",
+    "shortcut_hi": "Write-Back तेज़ लेखन हेतु dirty-bit से बाद में RAM अपडेट करता है जबकि Write-Through हर बार साथ अपडेट करता है।",
+    "formula_text": "CPU Cache — Write-Through vs Write-Back Policy",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "DBMS Normal Forms",
+    "topic_name": "2NF Partial vs 3NF Transitive Dependency",
+    "difficulty": "hard",
+    "question_en": "A relation in Second Normal Form (2NF) is strictly converted into Third Normal Form (3NF) by eliminating which anomaly?",
+    "question_hi": "Second Normal Form (2NF) से Third Normal Form (3NF) में बदलने हेतु किस निर्भरता को समाप्त किया जाता है?",
+    "options_en": [
+      "All integer columns in every table",
+      "Single-column primary keys completely",
+      "Every Foreign Key relationship",
+      "Transitive dependencies (non-prime attribute depending on another non-prime attribute)"
+    ],
+    "options_hi": [
+      "सभी पूर्णांक कॉलम",
+      "सिंगल प्राइमरी की",
+      "सभी फॉरेन की संबंध",
+      "सकर्मक निर्भरता (Transitive Dependency — गैर-प्राइम एट्रिब्यूट की अन्य गैर-प्राइम पर निर्भरता)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "1NF = atomic values; 2NF = no partial dependency; 3NF = no transitive dependency.",
+    "explanation_hi": "2NF आंशिक निर्भरता हटाता है और 3NF सकर्मक निर्भरता (Transitive Dependency) समाप्त करता है।",
+    "shortcut_en": "1NF = atomic values; 2NF = no partial dependency; 3NF = no transitive dependency.",
+    "shortcut_hi": "2NF आंशिक निर्भरता हटाता है और 3NF सकर्मक निर्भरता (Transitive Dependency) समाप्त करता है।",
+    "formula_text": "DBMS Normal Forms — 2NF Partial vs 3NF Transitive Dependency",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "MS Excel Advanced",
+    "topic_name": "VLOOKUP Exact Match 4th Argument",
+    "difficulty": "hard",
+    "question_en": "In Excel `=VLOOKUP(1045, A2:D100, 3, FALSE)`, what do the arguments `3` and `FALSE` specifically instruct Excel to do?",
+    "question_hi": "Excel में `=VLOOKUP(1045, A2:D100, 3, FALSE)` के अंतर्गत `3` और `FALSE` क्रमशः क्या निर्देश देते हैं?",
+    "options_en": [
+      "Return the value from Column C (3rd column in range) requiring an EXACT match for 1045",
+      "Look up 3 rows above and allow approximate sorted matching",
+      "Sort Column 3 descending and hide Column A",
+      "Return False if the sum of 3 columns exceeds 1045"
+    ],
+    "options_hi": [
+      "रेंज के तीसरे कॉलम (C) से मान लौटाना और 1045 का बिल्कुल सटीक (Exact) मिलान करना",
+      "ऊपर की 3 पंक्तियाँ देखना",
+      "कॉलम 3 को सॉर्ट करना",
+      "योग 1045 से अधिक होने पर False देना"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Arg 3 = column index in `A2:D100` (A=1, B=2, C=3); `FALSE` (or `0`) enforces Exact Match.",
+    "explanation_hi": "तीसरा तर्क कॉलम इंडेक्स (3 = C) तथा `FALSE` सटीक (Exact) मिलान तय करता है।",
+    "shortcut_en": "Arg 3 = column index in `A2:D100` (A=1, B=2, C=3); `FALSE` (or `0`) enforces Exact Match.",
+    "shortcut_hi": "तीसरा तर्क कॉलम इंडेक्स (3 = C) तथा `FALSE` सटीक (Exact) मिलान तय करता है।",
+    "formula_text": "MS Excel Advanced — VLOOKUP Exact Match 4th Argument",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Boolean Logic",
+    "topic_name": "De Morgan Law NOT(A AND B)",
+    "difficulty": "hard",
+    "question_en": "According to De Morgan's Theorem in Boolean algebra, `NOT (A AND B)` simplifies identically to:",
+    "question_hi": "बूलियन बीजगणित में डी मॉर्गन प्रमेय के अनुसार `NOT (A AND B)` किसके समतुल्य है?",
+    "options_en": [
+      "(NOT A) AND (NOT B)",
+      "A OR B",
+      "(NOT A) OR (NOT B)",
+      "NOT (A OR B)"
+    ],
+    "options_hi": [
+      "(NOT A) AND (NOT B)",
+      "A OR B",
+      "(NOT A) OR (NOT B)",
+      "NOT (A OR B)"
+    ],
+    "correct_option": 2,
+    "explanation_en": "De Morgan flips AND <-> OR while inverting operands: `!(A · B) = !A + !B`.",
+    "explanation_hi": "डी मॉर्गन नियम: `!(A AND B) = (!A) OR (!B)`।",
+    "shortcut_en": "De Morgan flips AND <-> OR while inverting operands: `!(A · B) = !A + !B`.",
+    "shortcut_hi": "डी मॉर्गन नियम: `!(A AND B) = (!A) OR (!B)`।",
+    "formula_text": "Boolean Logic — De Morgan Law NOT(A AND B)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "RAID Storage",
+    "topic_name": "RAID 0 vs RAID 1 Mirroring Fault Tolerance",
+    "difficulty": "hard",
+    "question_en": "Which RAID configuration provides pure disk MIRRORING (100% redundancy, tolerating 1 drive failure cleanly across a 2-drive array) without parity calculations?",
+    "question_hi": "कौन सा RAID स्तर बिना पैरिटी गणना के पूर्ण डिस्क मिररिंग (100% बैकअप व 1 ड्राइव विफलता सहनशीलता) प्रदान करता है?",
+    "options_en": [
+      "RAID 0",
+      "RAID 1",
+      "RAID 5",
+      "JBOD"
+    ],
+    "options_hi": [
+      "RAID 0",
+      "RAID 1",
+      "RAID 5",
+      "JBOD"
+    ],
+    "correct_option": 1,
+    "explanation_en": "RAID 0 = striping (zero fault tolerance); RAID 1 = mirroring; RAID 5 = distributed parity (min 3 disks).",
+    "explanation_hi": "RAID 1 शुद्ध मिररिंग (100% प्रतिलिपि) प्रदान करता है जबकि RAID 0 केवल स्ट्राइपिंग करता है।",
+    "shortcut_en": "RAID 0 = striping (zero fault tolerance); RAID 1 = mirroring; RAID 5 = distributed parity (min 3 disks).",
+    "shortcut_hi": "RAID 1 शुद्ध मिररिंग (100% प्रतिलिपि) प्रदान करता है जबकि RAID 0 केवल स्ट्राइपिंग करता है।",
+    "formula_text": "RAID Storage — RAID 0 vs RAID 1 Mirroring Fault Tolerance",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Deadlock Conditions",
+    "topic_name": "Coffman Four Deadlock Conditions",
+    "difficulty": "hard",
+    "question_en": "Which ONE of the following is NOT among the four classic Coffman necessary conditions for an Operating System deadlock?",
+    "question_hi": "ऑपरेटिंग सिस्टम में डेडलॉक (Deadlock) की चार आवश्यक कॉफ़मैन शर्तों में निम्नलिखित में से कौन सी शर्त शामिल नहीं है?",
+    "options_en": [
+      "Mutual Exclusion",
+      "Hold and Wait",
+      "Preemptive Priority Scheduling",
+      "Circular Wait"
+    ],
+    "options_hi": [
+      "म्यूचुअल एक्सक्लूजन",
+      "होल्ड एंड वेट",
+      "प्रीएम्प्टिव प्रायोरिटी शेड्यूलिंग (Preemptive Priority)",
+      "सर्कुलर वेट"
+    ],
+    "correct_option": 2,
+    "explanation_en": "The 4 Coffman conditions are: Mutual Exclusion, Hold & Wait, No Preemption, and Circular Wait.",
+    "explanation_hi": "डेडलॉक की 4 शर्तें: Mutual Exclusion, Hold & Wait, No Preemption और Circular Wait हैं।",
+    "shortcut_en": "The 4 Coffman conditions are: Mutual Exclusion, Hold & Wait, No Preemption, and Circular Wait.",
+    "shortcut_hi": "डेडलॉक की 4 शर्तें: Mutual Exclusion, Hold & Wait, No Preemption और Circular Wait हैं।",
+    "formula_text": "Deadlock Conditions — Coffman Four Deadlock Conditions",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "SQL Queries",
+    "topic_name": "WHERE vs HAVING Group Filter",
+    "difficulty": "hard",
+    "question_en": "In SQL `SELECT dept, COUNT(*) FROM emp WHERE salary > 30000 GROUP BY dept HAVING COUNT(*) >= 5;`, what is the difference between `WHERE` and `HAVING`?",
+    "question_hi": "SQL क्वेरी में `WHERE` और `HAVING` क्लॉज़ के बीच सही तकनीकी अंतर क्या है?",
+    "options_en": [
+      "`WHERE` filters individual rows BEFORE grouping; `HAVING` filters grouped aggregates AFTER `GROUP BY`",
+      "Both execute strictly in alphabetical order after printing",
+      "`HAVING` deletes rows from disk while `WHERE` creates indexes",
+      "`WHERE` supports `COUNT(*)` directly while `HAVING` cannot"
+    ],
+    "options_hi": [
+      "`WHERE` ग्रुपिंग से पहले व्यक्तिगत पंक्तियाँ छांटता है; `HAVING` `GROUP BY` के बाद समूहों को छांटता है",
+      "दोनों प्रिंटिंग के बाद चलते हैं",
+      "HAVING डिस्क से पंक्ति मिटाता है",
+      "WHERE सीधे COUNT(*) लेता है"
+    ],
+    "correct_option": 0,
+    "explanation_en": "SQL order of execution: `FROM -> WHERE -> GROUP BY -> HAVING -> SELECT -> ORDER BY`.",
+    "explanation_hi": "SQL क्रम: `WHERE` पंक्ति-स्तर पर व `HAVING` समूहीकृत (Aggregate) परिणाम पर चलता है।",
+    "shortcut_en": "SQL order of execution: `FROM -> WHERE -> GROUP BY -> HAVING -> SELECT -> ORDER BY`.",
+    "shortcut_hi": "SQL क्रम: `WHERE` पंक्ति-स्तर पर व `HAVING` समूहीकृत (Aggregate) परिणाम पर चलता है।",
+    "formula_text": "SQL Queries — WHERE vs HAVING Group Filter",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Network Security",
+    "topic_name": "ARP vs DNS vs DHCP Functions",
+    "difficulty": "hard",
+    "question_en": "Which protocol dynamically assigns IPv4 addresses, subnet masks, and default gateways automatically when a laptop connects to a Wi-Fi network?",
+    "question_hi": "जब कोई लैपटॉप Wi-Fi से जुड़ता है, तो उसे स्वतः IP पता, सबनेट मास्क व डिफ़ॉल्ट गेटवे आवंटित करने वाला प्रोटोकॉल कौन सा है?",
+    "options_en": [
+      "ARP (Address Resolution Protocol)",
+      "ICMP (Ping Protocol)",
+      "SNMP (Simple Network Mgmt Protocol)",
+      "DHCP (Dynamic Host Configuration Protocol)"
+    ],
+    "options_hi": [
+      "ARP",
+      "ICMP",
+      "SNMP",
+      "DHCP"
+    ],
+    "correct_option": 3,
+    "explanation_en": "DHCP leases IP config (DORA: Discover, Offer, Request, Acknowledge); ARP maps IP -> MAC.",
+    "explanation_hi": "DHCP स्वतः IP कॉन्फ़िगरेशन प्रदान करता है (जबकि ARP IP से MAC पता खोजता है)।",
+    "shortcut_en": "DHCP leases IP config (DORA: Discover, Offer, Request, Acknowledge); ARP maps IP -> MAC.",
+    "shortcut_hi": "DHCP स्वतः IP कॉन्फ़िगरेशन प्रदान करता है (जबकि ARP IP से MAC पता खोजता है)।",
+    "formula_text": "Network Security — ARP vs DNS vs DHCP Functions",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "upsssc-lekhpal",
+      "gate-2026"
+    ]
+  }
+]

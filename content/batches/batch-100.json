@@ -1,0 +1,1752 @@
+[
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 2D",
+    "topic_name": "Rhombus Area from Diagonals",
+    "difficulty": "easy",
+    "question_en": "The diagonals of a rhombus measure 18 cm and 24 cm. Find its perimeter in cm.",
+    "question_hi": "एक समचतुर्भुज के विकर्ण 18 सेमी व 24 सेमी हैं। इसका परिमाप (सेमी में) ज्ञात कीजिए।",
+    "options_en": [
+      "42 cm",
+      "60 cm",
+      "48 cm",
+      "72 cm"
+    ],
+    "options_hi": [
+      "42 सेमी",
+      "60 सेमी",
+      "48 सेमी",
+      "72 सेमी"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Half-diagonals are 9 cm and 12 cm. Side = √(9² + 12²) = 15 cm -> Perimeter = 4 × 15 = 60 cm.",
+    "explanation_hi": "अर्ध-विकर्ण 9 व 12 सेमी => भुजा = 15 सेमी => परिमाप = 4 × 15 = 60 सेमी।",
+    "shortcut_en": "Half-diagonals are 9 cm and 12 cm. Side = √(9² + 12²) = 15 cm -> Perimeter = 4 × 15 = 60 cm.",
+    "shortcut_hi": "अर्ध-विकर्ण 9 व 12 सेमी => भुजा = 15 सेमी => परिमाप = 4 × 15 = 60 सेमी।",
+    "formula_text": "P = 4√((d1/2)²+(d2/2)²)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 2D",
+    "topic_name": "Trapezium Parallel Side",
+    "difficulty": "easy",
+    "question_en": "The area of a trapezium is 360 cm² and the perpendicular height is 12 cm. If one parallel side is 24 cm, find the other parallel side.",
+    "question_hi": "एक समलंब चतुर्भुज का क्षेत्रफल 360 वर्ग सेमी व ऊँचाई 12 सेमी है। यदि एक समांतर भुजा 24 सेमी हो, तो दूसरी समांतर भुजा ज्ञात कीजिए।",
+    "options_en": [
+      "30 cm",
+      "40 cm",
+      "28 cm",
+      "36 cm"
+    ],
+    "options_hi": [
+      "30 सेमी",
+      "40 सेमी",
+      "28 सेमी",
+      "36 सेमी"
+    ],
+    "correct_option": 3,
+    "explanation_en": "½(24 + b) × 12 = 360 -> 24 + b = 60 -> b = 36 cm.",
+    "explanation_hi": "½(24 + b) × 12 = 360 => b = 60 - 24 = 36 सेमी।",
+    "shortcut_en": "½(24 + b) × 12 = 360 -> 24 + b = 60 -> b = 36 cm.",
+    "shortcut_hi": "½(24 + b) × 12 = 360 => b = 60 - 24 = 36 सेमी।",
+    "formula_text": "Area = ½(a+b)h",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 2D",
+    "topic_name": "Sector Area Exact Pi",
+    "difficulty": "easy",
+    "question_en": "Find the area of a sector of a circle with radius 14 cm and central angle 45° (take π = 22/7).",
+    "question_hi": "14 सेमी त्रिज्या और 45° केंद्रीय कोण वाले वृत्त के त्रिज्यखंड का क्षेत्रफल ज्ञात कीजिए (π = 22/7)।",
+    "options_en": [
+      "77 cm²",
+      "154 cm²",
+      "38.5 cm²",
+      "88 cm²"
+    ],
+    "options_hi": [
+      "77 वर्ग सेमी",
+      "154 वर्ग सेमी",
+      "38.5 वर्ग सेमी",
+      "88 वर्ग सेमी"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Area = (45/360) × (22/7) × 14 × 14 = (1/8) × 616 = 77 cm².",
+    "explanation_hi": "क्षेत्रफल = (45/360) × (22/7) × 14² = 616 / 8 = 77 वर्ग सेमी।",
+    "shortcut_en": "Area = (45/360) × (22/7) × 14 × 14 = (1/8) × 616 = 77 cm².",
+    "shortcut_hi": "क्षेत्रफल = (45/360) × (22/7) × 14² = 616 / 8 = 77 वर्ग सेमी।",
+    "formula_text": "(θ/360)πr²",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Cube Space Diagonal to Volume",
+    "difficulty": "easy",
+    "question_en": "The space diagonal of a cube is 9√3 cm. Calculate its volume.",
+    "question_hi": "एक घन का मुख्य विकर्ण 9√3 सेमी है। इसका आयतन ज्ञात कीजिए।",
+    "options_en": [
+      "243 cm³",
+      "486 cm³",
+      "729 cm³",
+      "810 cm³"
+    ],
+    "options_hi": [
+      "243 घन सेमी",
+      "486 घन सेमी",
+      "729 घन सेमी",
+      "810 घन सेमी"
+    ],
+    "correct_option": 2,
+    "explanation_en": "a√3 = 9√3 -> side a = 9 cm -> Volume = 9³ = 729 cm³.",
+    "explanation_hi": "भुजा a = 9 सेमी => आयतन = 9³ = 729 घन सेमी।",
+    "shortcut_en": "a√3 = 9√3 -> side a = 9 cm -> Volume = 9³ = 729 cm³.",
+    "shortcut_hi": "भुजा a = 9 सेमी => आयतन = 9³ = 729 घन सेमी।",
+    "formula_text": "diag = a√3; V = a³",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Cuboid Total Surface Area",
+    "difficulty": "easy",
+    "question_en": "Find the total surface area of a rectangular cuboid measuring 10 cm × 8 cm × 5 cm.",
+    "question_hi": "10 सेमी × 8 सेमी × 5 सेमी माप वाले घनाभ का कुल पृष्ठीय क्षेत्रफल ज्ञात कीजिए।",
+    "options_en": [
+      "400 cm²",
+      "340 cm²",
+      "170 cm²",
+      "320 cm²"
+    ],
+    "options_hi": [
+      "400 वर्ग सेमी",
+      "340 वर्ग सेमी",
+      "170 वर्ग सेमी",
+      "320 वर्ग सेमी"
+    ],
+    "correct_option": 1,
+    "explanation_en": "TSA = 2(lb + bh + hl) = 2(80 + 40 + 50) = 2 × 170 = 340 cm².",
+    "explanation_hi": "TSA = 2(80 + 40 + 50) = 340 वर्ग सेमी।",
+    "shortcut_en": "TSA = 2(lb + bh + hl) = 2(80 + 40 + 50) = 2 × 170 = 340 cm².",
+    "shortcut_hi": "TSA = 2(80 + 40 + 50) = 340 वर्ग सेमी।",
+    "formula_text": "2(lb+bh+hl)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Cylinder Curved Surface Area",
+    "difficulty": "easy",
+    "question_en": "A right circular cylinder has base radius 7 cm and height 15 cm. Find its Curved Surface Area (CSA, π = 22/7).",
+    "question_hi": "एक लंबवृत्तीय बेलन की त्रिज्या 7 सेमी व ऊँचाई 15 सेमी है। इसका वक्र पृष्ठीय क्षेत्रफल (CSA) ज्ञात कीजिए (π = 22/7)।",
+    "options_en": [
+      "440 cm²",
+      "968 cm²",
+      "660 cm²",
+      "330 cm²"
+    ],
+    "options_hi": [
+      "440 वर्ग सेमी",
+      "968 वर्ग सेमी",
+      "660 वर्ग सेमी",
+      "330 वर्ग सेमी"
+    ],
+    "correct_option": 2,
+    "explanation_en": "CSA = 2πrh = 2 × (22/7) × 7 × 15 = 44 × 15 = 660 cm².",
+    "explanation_hi": "CSA = 2 × (22/7) × 7 × 15 = 660 वर्ग सेमी।",
+    "shortcut_en": "CSA = 2πrh = 2 × (22/7) × 7 × 15 = 44 × 15 = 660 cm².",
+    "shortcut_hi": "CSA = 2 × (22/7) × 7 × 15 = 660 वर्ग सेमी।",
+    "formula_text": "CSA = 2πrh",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Cone Volume Base Radius & Height",
+    "difficulty": "easy",
+    "question_en": "Find the volume of a right circular cone of radius 6 cm and height 14 cm (take π = 22/7).",
+    "question_hi": "6 सेमी त्रिज्या और 14 सेमी ऊँचाई वाले शंकु का आयतन ज्ञात कीजिए (π = 22/7)।",
+    "options_en": [
+      "528 cm³",
+      "1584 cm³",
+      "264 cm³",
+      "616 cm³"
+    ],
+    "options_hi": [
+      "528 घन सेमी",
+      "1584 घन सेमी",
+      "264 घन सेमी",
+      "616 घन सेमी"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Volume = (1/3) × (22/7) × 6² × 14 = 22 × 12 × 2 = 528 cm³.",
+    "explanation_hi": "आयतन = ⅓ × (22/7) × 36 × 14 = 528 घन सेमी।",
+    "shortcut_en": "Volume = (1/3) × (22/7) × 6² × 14 = 22 × 12 × 2 = 528 cm³.",
+    "shortcut_hi": "आयतन = ⅓ × (22/7) × 36 × 14 = 528 घन सेमी।",
+    "formula_text": "V = ⅓πr²h",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Sphere Surface Area",
+    "difficulty": "easy",
+    "question_en": "What is the total surface area of a sphere of radius 10.5 cm (π = 22/7)?",
+    "question_hi": "10.5 सेमी त्रिज्या वाले गोले का पृष्ठीय क्षेत्रफल ज्ञात कीजिए (π = 22/7)।",
+    "options_en": [
+      "693 cm²",
+      "2772 cm²",
+      "1286 cm²",
+      "1386 cm²"
+    ],
+    "options_hi": [
+      "693 वर्ग सेमी",
+      "2772 वर्ग सेमी",
+      "1286 वर्ग सेमी",
+      "1386 वर्ग सेमी"
+    ],
+    "correct_option": 3,
+    "explanation_en": "TSA = 4πr² = 4 × (22/7) × 10.5 × 10.5 = 4 × 22 × 1.5 × 10.5 = 1386 cm².",
+    "explanation_hi": "गोले का पृष्ठीय क्षेत्रफल = 4 × (22/7) × 10.5² = 1386 वर्ग सेमी।",
+    "shortcut_en": "TSA = 4πr² = 4 × (22/7) × 10.5 × 10.5 = 4 × 22 × 1.5 × 10.5 = 1386 cm².",
+    "shortcut_hi": "गोले का पृष्ठीय क्षेत्रफल = 4 × (22/7) × 10.5² = 1386 वर्ग सेमी।",
+    "formula_text": "4πr²",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 2D",
+    "topic_name": "Circular Ring Width Area",
+    "difficulty": "easy",
+    "question_en": "The radii of two concentric circles are 15 cm and 12 cm. Find the area of the circular ring between them (in π).",
+    "question_hi": "15 सेमी व 12 सेमी त्रिज्या वाले दो संकेंद्री वृत्तों के बीच बने वलय (Ring) का क्षेत्रफल π के पदों में ज्ञात कीजिए।",
+    "options_en": [
+      "9π cm²",
+      "27π cm²",
+      "81π cm²",
+      "64π cm²"
+    ],
+    "options_hi": [
+      "9π वर्ग सेमी",
+      "27π वर्ग सेमी",
+      "81π वर्ग सेमी",
+      "64π वर्ग सेमी"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Ring Area = π(R² - r²) = π(225 - 144) = 81π cm².",
+    "explanation_hi": "वलय क्षेत्रफल = π(15² - 12²) = 81π वर्ग सेमी।",
+    "shortcut_en": "Ring Area = π(R² - r²) = π(225 - 144) = 81π cm².",
+    "shortcut_hi": "वलय क्षेत्रफल = π(15² - 12²) = 81π वर्ग सेमी।",
+    "formula_text": "π(R² - r²)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 2D",
+    "topic_name": "Semicircle Perimeter Exact",
+    "difficulty": "easy",
+    "question_en": "Find the total perimeter of a semicircular protractor of radius 14 cm (take π = 22/7).",
+    "question_hi": "14 सेमी त्रिज्या वाले अर्धवृत्ताकार चाँदे (Protractor) का कुल परिमाप ज्ञात कीजिए (π = 22/7)।",
+    "options_en": [
+      "72 cm",
+      "44 cm",
+      "88 cm",
+      "58 cm"
+    ],
+    "options_hi": [
+      "72 सेमी",
+      "44 सेमी",
+      "88 सेमी",
+      "58 सेमी"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Perimeter = πr + 2r = (22/7)×14 + 28 = 44 + 28 = 72 cm.",
+    "explanation_hi": "अर्धवृत्त का परिमाप = πr + 2r = 44 + 28 = 72 सेमी।",
+    "shortcut_en": "Perimeter = πr + 2r = (22/7)×14 + 28 = 44 + 28 = 72 cm.",
+    "shortcut_hi": "अर्धवृत्त का परिमाप = πr + 2r = 44 + 28 = 72 सेमी।",
+    "formula_text": "P = r(π + 2)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Hemisphere TSA",
+    "difficulty": "easy",
+    "question_en": "A solid hemisphere has radius 7 cm. What is its Total Surface Area (take π = 22/7)?",
+    "question_hi": "7 सेमी त्रिज्या वाले एक ठोस अर्धगोले का कुल पृष्ठीय क्षेत्रफल ज्ञात कीजिए (π = 22/7)।",
+    "options_en": [
+      "308 cm²",
+      "616 cm²",
+      "154 cm²",
+      "462 cm²"
+    ],
+    "options_hi": [
+      "308 वर्ग सेमी",
+      "616 वर्ग सेमी",
+      "154 वर्ग सेमी",
+      "462 वर्ग सेमी"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Solid hemisphere TSA = 3πr² = 3 × (22/7) × 49 = 462 cm².",
+    "explanation_hi": "ठोस अर्धगोले का कुल क्षेत्रफल = 3πr² = 3 × 154 = 462 वर्ग सेमी।",
+    "shortcut_en": "Solid hemisphere TSA = 3πr² = 3 × (22/7) × 49 = 462 cm².",
+    "shortcut_hi": "ठोस अर्धगोले का कुल क्षेत्रफल = 3πr² = 3 × 154 = 462 वर्ग सेमी।",
+    "formula_text": "TSA = 3πr²",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 2D",
+    "topic_name": "Square Perimeter vs Circle Circumference",
+    "difficulty": "easy",
+    "question_en": "A wire bent into a square encloses an area of 484 cm². If the same wire is rebent into a circle, find the radius of the circle (π = 22/7).",
+    "question_hi": "एक तार से बने वर्ग का क्षेत्रफल 484 वर्ग सेमी है। उसी तार को मोड़कर एक वृत्त बनाया जाए तो वृत्त की त्रिज्या क्या होगी (π = 22/7)?",
+    "options_en": [
+      "22 cm",
+      "14 cm",
+      "7 cm",
+      "21 cm"
+    ],
+    "options_hi": [
+      "22 सेमी",
+      "14 सेमी",
+      "7 सेमी",
+      "21 सेमी"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Square side = √484 = 22 cm -> wire length = 4×22 = 88 cm. 2πr = 88 -> r = 88 × 7 / 44 = 14 cm.",
+    "explanation_hi": "वर्ग की भुजा = 22, परिमाप = 88 सेमी => 2×(22/7)×r = 88 => r = 14 सेमी।",
+    "shortcut_en": "Square side = √484 = 22 cm -> wire length = 4×22 = 88 cm. 2πr = 88 -> r = 88 × 7 / 44 = 14 cm.",
+    "shortcut_hi": "वर्ग की भुजा = 22, परिमाप = 88 सेमी => 2×(22/7)×r = 88 => r = 14 सेमी।",
+    "formula_text": "2πr = 4a",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 2D",
+    "topic_name": "Four Walls Room Area",
+    "difficulty": "easy",
+    "question_en": "A rectangular room is 12 m long, 8 m wide, and 4 m high. Find the total area of its four walls.",
+    "question_hi": "एक कमरे की लंबाई 12 मी, चौड़ाई 8 मी और ऊँचाई 4 मी है। इसकी चारों दीवारों का क्षेत्रफल ज्ञात कीजिए।",
+    "options_en": [
+      "384 m²",
+      "80 m²",
+      "160 m²",
+      "192 m²"
+    ],
+    "options_hi": [
+      "384 वर्ग मी",
+      "80 वर्ग मी",
+      "160 वर्ग मी",
+      "192 वर्ग मी"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Area of 4 walls = 2(l + b)h = 2(12 + 8) × 4 = 160 m².",
+    "explanation_hi": "चार दीवारों का क्षेत्रफल = 2(l + b)h = 40 × 4 = 160 वर्ग मी।",
+    "shortcut_en": "Area of 4 walls = 2(l + b)h = 2(12 + 8) × 4 = 160 m².",
+    "shortcut_hi": "चार दीवारों का क्षेत्रफल = 2(l + b)h = 40 × 4 = 160 वर्ग मी।",
+    "formula_text": "LSA = 2(l+b)h",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Cone Slant Height",
+    "difficulty": "easy",
+    "question_en": "The base radius and vertical height of a conical tent are 9 m and 40 m respectively. Find its slant height.",
+    "question_hi": "एक शंक्वाकार तंबू की आधार त्रिज्या 9 मी व ऊर्ध्वाधर ऊँचाई 40 मी है। इसकी तिर्यक ऊँचाई ज्ञात कीजिए।",
+    "options_en": [
+      "41 m",
+      "49 m",
+      "31 m",
+      "45 m"
+    ],
+    "options_hi": [
+      "41 मी",
+      "49 मी",
+      "31 मी",
+      "45 मी"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Slant height l = √(r² + h²) = √(9² + 40²) = √1681 = 41 m.",
+    "explanation_hi": "तिर्यक ऊँचाई l = √(9² + 40²) = 41 मी।",
+    "shortcut_en": "Slant height l = √(r² + h²) = √(9² + 40²) = √1681 = 41 m.",
+    "shortcut_hi": "तिर्यक ऊँचाई l = √(9² + 40²) = 41 मी।",
+    "formula_text": "l² = r² + h²",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 2D",
+    "topic_name": "Diagonal Scaling Rectangle Area",
+    "difficulty": "easy",
+    "question_en": "If the length of a rectangle increases by 20% and breadth decreases by 20%, what is the net percentage change in area?",
+    "question_hi": "यदि किसी आयत की लंबाई 20% बढ़ाई जाए व चौड़ाई 20% घटाई जाए, तो क्षेत्रफल में शुद्ध प्रतिशत परिवर्तन क्या होगा?",
+    "options_en": [
+      "0% no change",
+      "4% increase",
+      "8% decrease",
+      "4% decrease"
+    ],
+    "options_hi": [
+      "कोई परिवर्तन नहीं",
+      "4% वृद्धि",
+      "8% कमी",
+      "4% कमी"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Net change = +20 - 20 - (20×20)/100 = -4% (4% decrease).",
+    "explanation_hi": "शुद्ध परिवर्तन = -(20²/100) = -4% (कमी)।",
+    "shortcut_en": "Net change = +20 - 20 - (20×20)/100 = -4% (4% decrease).",
+    "shortcut_hi": "शुद्ध परिवर्तन = -(20²/100) = -4% (कमी)।",
+    "formula_text": "x + y + xy/100",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Melting Spheres Into Single Sphere",
+    "difficulty": "moderate",
+    "question_en": "Three solid metallic spheres of radii 3 cm, 4 cm, and 5 cm are melted and recast into a single solid sphere. Find the radius of the new sphere.",
+    "question_hi": "3 सेमी, 4 सेमी व 5 सेमी त्रिज्या वाले तीन ठोस गोलों को पिघलाकर एक बड़ा गोला बनाया जाता है। नए गोले की त्रिज्या क्या होगी?",
+    "options_en": [
+      "6 cm",
+      "12 cm",
+      "7.5 cm",
+      "8 cm"
+    ],
+    "options_hi": [
+      "6 सेमी",
+      "12 सेमी",
+      "7.5 सेमी",
+      "8 सेमी"
+    ],
+    "correct_option": 0,
+    "explanation_en": "R³ = 3³ + 4³ + 5³ = 27 + 64 + 125 = 216 -> R = 6 cm.",
+    "explanation_hi": "R³ = 3³ + 4³ + 5³ = 216 => R = 6 सेमी।",
+    "shortcut_en": "R³ = 3³ + 4³ + 5³ = 27 + 64 + 125 = 216 -> R = 6 cm.",
+    "shortcut_hi": "R³ = 3³ + 4³ + 5³ = 216 => R = 6 सेमी।",
+    "formula_text": "R³ = r1³ + r2³ + r3³",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Hollow Cylinder Metal Volume",
+    "difficulty": "moderate",
+    "question_en": "A hollow metallic cylindrical pipe is 14 cm long with external radius 5 cm and internal radius 3 cm. Find the volume of metal used (π = 22/7).",
+    "question_hi": "एक 14 सेमी लंबे खोखले धातु बेलन की बाहरी त्रिज्या 5 सेमी व भीतरी त्रिज्या 3 सेमी है। प्रयुक्त धातु का आयतन ज्ञात कीजिए (π = 22/7)।",
+    "options_en": [
+      "352 cm³",
+      "704 cm³",
+      "176 cm³",
+      "880 cm³"
+    ],
+    "options_hi": [
+      "352 घन सेमी",
+      "704 घन सेमी",
+      "176 घन सेमी",
+      "880 घन सेमी"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Volume = π(R² - r²)h = (22/7) × (25 - 9) × 14 = 22 × 16 × 2 = 704 cm³.",
+    "explanation_hi": "आयतन = (22/7) × (25 - 9) × 14 = 704 घन सेमी।",
+    "shortcut_en": "Volume = π(R² - r²)h = (22/7) × (25 - 9) × 14 = 22 × 16 × 2 = 704 cm³.",
+    "shortcut_hi": "आयतन = (22/7) × (25 - 9) × 14 = 704 घन सेमी।",
+    "formula_text": "π(R²-r²)h",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Cylinder Melted to Cones",
+    "difficulty": "moderate",
+    "question_en": "A solid metallic cylinder of base radius 6 cm and height 10 cm is melted to cast solid cones of radius 3 cm and height 4 cm. How many cones are formed?",
+    "question_hi": "6 सेमी त्रिज्या व 10 सेमी ऊँचाई वाले ठोस बेलन को पिघलाकर 3 सेमी त्रिज्या व 4 सेमी ऊँचाई के कितने शंकु बनाए जा सकते हैं?",
+    "options_en": [
+      "10",
+      "20",
+      "30",
+      "24"
+    ],
+    "options_hi": [
+      "10",
+      "20",
+      "30",
+      "24"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Number = (π×6²×10) / ((1/3)×π×3²×4) = 360 / 12 = 30 cones.",
+    "explanation_hi": "संख्या = (6² × 10) / (⅓ × 3² × 4) = 360 / 12 = 30 शंकु।",
+    "shortcut_en": "Number = (π×6²×10) / ((1/3)×π×3²×4) = 360 / 12 = 30 cones.",
+    "shortcut_hi": "संख्या = (6² × 10) / (⅓ × 3² × 4) = 360 / 12 = 30 शंकु।",
+    "formula_text": "V_cyl / V_cone",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Right Triangular Prism Volume & TSA",
+    "difficulty": "moderate",
+    "question_en": "A right prism has an equilateral triangular base of side 8 cm and height 15 cm. Find its volume.",
+    "question_hi": "एक लंब प्रिज्म का आधार 8 सेमी भुजा वाला समबाहु त्रिभुज है तथा ऊँचाई 15 सेमी है। इसका आयतन ज्ञात कीजिए।",
+    "options_en": [
+      "120√3 cm³",
+      "480√3 cm³",
+      "160√3 cm³",
+      "240√3 cm³"
+    ],
+    "options_hi": [
+      "120√3 घन सेमी",
+      "480√3 घन सेमी",
+      "160√3 घन सेमी",
+      "240√3 घन सेमी"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Base area = (√3/4)×64 = 16√3 cm². Volume = Base area × height = 16√3 × 15 = 240√3 cm³.",
+    "explanation_hi": "आधार क्षेत्रफल = 16√3 वर्ग सेमी => आयतन = 16√3 × 15 = 240√3 घन सेमी।",
+    "shortcut_en": "Base area = (√3/4)×64 = 16√3 cm². Volume = Base area × height = 16√3 × 15 = 240√3 cm³.",
+    "shortcut_hi": "आधार क्षेत्रफल = 16√3 वर्ग सेमी => आयतन = 16√3 × 15 = 240√3 घन सेमी।",
+    "formula_text": "V_prism = BaseArea × h",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Square Pyramid Volume",
+    "difficulty": "moderate",
+    "question_en": "A right pyramid stands on a square base of side 12 cm and has vertical height 14 cm. Find its volume.",
+    "question_hi": "एक लंब पिरामिड 12 सेमी भुजा वाले वर्गाकार आधार पर खड़ा है व इसकी ऊँचाई 14 सेमी है। इसका आयतन ज्ञात कीजिए।",
+    "options_en": [
+      "2016 cm³",
+      "672 cm³",
+      "336 cm³",
+      "504 cm³"
+    ],
+    "options_hi": [
+      "2016 घन सेमी",
+      "672 घन सेमी",
+      "336 घन सेमी",
+      "504 घन सेमी"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Volume = (1/3) × Base area × height = (1/3) × 144 × 14 = 48 × 14 = 672 cm³.",
+    "explanation_hi": "पिरामिड आयतन = ⅓ × 144 × 14 = 672 घन सेमी।",
+    "shortcut_en": "Volume = (1/3) × Base area × height = (1/3) × 144 × 14 = 48 × 14 = 672 cm³.",
+    "shortcut_hi": "पिरामिड आयतन = ⅓ × 144 × 14 = 672 घन सेमी।",
+    "formula_text": "V_pyr = ⅓ BaseArea × h",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Square Pyramid Lateral Surface Area",
+    "difficulty": "moderate",
+    "question_en": "A right square pyramid has base side 16 cm and vertical height 6 cm. Find its Lateral Surface Area (LSA).",
+    "question_hi": "एक लंब वर्गाकार पिरामिड के आधार की भुजा 16 सेमी व ऊर्ध्वाधर ऊँचाई 6 सेमी है। इसका पार्श्व पृष्ठीय क्षेत्रफल (LSA) ज्ञात कीजिए।",
+    "options_en": [
+      "320 cm²",
+      "576 cm²",
+      "192 cm²",
+      "384 cm²"
+    ],
+    "options_hi": [
+      "320 वर्ग सेमी",
+      "576 वर्ग सेमी",
+      "192 वर्ग सेमी",
+      "384 वर्ग सेमी"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Slant height l = √(h² + (a/2)²) = √(6² + 8²) = 10 cm. LSA = ½ × Perimeter × l = ½ × 64 × 10 = 320 cm².",
+    "explanation_hi": "तिर्यक ऊँचाई l = √(6²+8²) = 10 सेमी => LSA = ½ × 64 × 10 = 320 वर्ग सेमी।",
+    "shortcut_en": "Slant height l = √(h² + (a/2)²) = √(6² + 8²) = 10 cm. LSA = ½ × Perimeter × l = ½ × 64 × 10 = 320 cm².",
+    "shortcut_hi": "तिर्यक ऊँचाई l = √(6²+8²) = 10 सेमी => LSA = ½ × 64 × 10 = 320 वर्ग सेमी।",
+    "formula_text": "LSA = ½·P·l",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Water Tank Embankment Around Well",
+    "difficulty": "moderate",
+    "question_en": "A cylindrical well of radius 7 m and depth 16 m is dug out, and the earth is spread evenly around it in a circular ring of outer radius 14 m. Find the height of the embankment.",
+    "question_hi": "7 मी त्रिज्या व 16 मी गहरा एक कुआँ खोदकर निकली मिट्टी को चारों ओर 14 मी बाहरी त्रिज्या के वलय में फैलाया गया है। चबूतरे की ऊँचाई क्या होगी?",
+    "options_en": [
+      "4 m",
+      "8/3 m",
+      "16/3 m",
+      "6 m"
+    ],
+    "options_hi": [
+      "4 मी",
+      "8/3 मी",
+      "16/3 मी",
+      "6 मी"
+    ],
+    "correct_option": 2,
+    "explanation_en": "πr²d = π(R² - r²)h -> 49 × 16 = (196 - 49) × h = 147h -> h = 16/3 m (= 5⅓ m).",
+    "explanation_hi": "π×7²×16 = π(14²-7²)h => h = (49×16)/147 = 16/3 मी।",
+    "shortcut_en": "πr²d = π(R² - r²)h -> 49 × 16 = (196 - 49) × h = 147h -> h = 16/3 m (= 5⅓ m).",
+    "shortcut_hi": "π×7²×16 = π(14²-7²)h => h = (49×16)/147 = 16/3 मी।",
+    "formula_text": "h = r²d / (R² - r²)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Frustum of Cone Volume",
+    "difficulty": "moderate",
+    "question_en": "A bucket in the shape of a frustum of a cone is 21 cm tall with circular end radii 9 cm and 5 cm. Find its capacity (volume in cm³, π = 22/7).",
+    "question_hi": "शंकु के छिन्नक (Frustum) के आकार की एक बाल्टी 21 सेमी ऊँची है तथा सिरों की त्रिज्याएं 9 व 5 सेमी हैं। इसकी धारिता ज्ञात कीजिए (π = 22/7)।",
+    "options_en": [
+      "3122 cm³",
+      "3522 cm³",
+      "1661 cm³",
+      "3322 cm³"
+    ],
+    "options_hi": [
+      "3122 घन सेमी",
+      "3522 घन सेमी",
+      "1661 घन सेमी",
+      "3322 घन सेमी"
+    ],
+    "correct_option": 3,
+    "explanation_en": "V = (1/3)πh(R² + r² + Rr) = (1/3)(22/7)(21)(81 + 25 + 45) = 22 × 151 = 3322 cm³.",
+    "explanation_hi": "V = ⅓×(22/7)×21×(81+25+45) = 22 × 151 = 3322 घन सेमी।",
+    "shortcut_en": "V = (1/3)πh(R² + r² + Rr) = (1/3)(22/7)(21)(81 + 25 + 45) = 22 × 151 = 3322 cm³.",
+    "shortcut_hi": "V = ⅓×(22/7)×21×(81+25+45) = 22 × 151 = 3322 घन सेमी।",
+    "formula_text": "⅓πh(R²+r²+Rr)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Road Roller Revolutions",
+    "difficulty": "moderate",
+    "question_en": "A cylindrical road roller has diameter 1.4 m and length 2 m. How many revolutions does it take to level an area of 4400 m² (π = 22/7)?",
+    "question_hi": "1.4 मी व्यास व 2 मी लंबे एक रोड रोलर को 4400 वर्ग मी क्षेत्र समतल करने हेतु कितने चक्कर लगाने होंगे (π = 22/7)?",
+    "options_en": [
+      "250",
+      "500",
+      "400",
+      "1000"
+    ],
+    "options_hi": [
+      "250",
+      "500",
+      "400",
+      "1000"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Area per rev = CSA = πdl = (22/7) × 1.4 × 2 = 8.8 m². Revolutions = 4400 / 8.8 = 500.",
+    "explanation_hi": "1 चक्कर = (22/7)×1.4×2 = 8.8 वर्ग मी => चक्कर = 4400/8.8 = 500।",
+    "shortcut_en": "Area per rev = CSA = πdl = (22/7) × 1.4 × 2 = 8.8 m². Revolutions = 4400 / 8.8 = 500.",
+    "shortcut_hi": "1 चक्कर = (22/7)×1.4×2 = 8.8 वर्ग मी => चक्कर = 4400/8.8 = 500।",
+    "formula_text": "N = Area / (πdh)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 2D",
+    "topic_name": "Four Circles Touching Shaded Area",
+    "difficulty": "moderate",
+    "question_en": "Four equal circles of radius 7 cm touch each other externally forming a square joining their centers. Find the area enclosed BETWEEN the four circles (π = 22/7).",
+    "question_hi": "7 सेमी त्रिज्या वाले चार समान वृत्त परस्पर बाह्य स्पर्श करते हैं। चारों वृत्तों के बीच घिरे खाली भाग का क्षेत्रफल क्या होगा (π = 22/7)?",
+    "options_en": [
+      "42 cm²",
+      "56 cm²",
+      "28 cm²",
+      "49 cm²"
+    ],
+    "options_hi": [
+      "42 वर्ग सेमी",
+      "56 वर्ग सेमी",
+      "28 वर्ग सेमी",
+      "49 वर्ग सेमी"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Square side = 2r = 14 cm, Area = 196 cm². Minus 4 quadrants (= 1 full circle) = 196 - 154 = 42 cm².",
+    "explanation_hi": "वर्ग (14×14 = 196) - 1 वृत्त (154) = 42 वर्ग सेमी।",
+    "shortcut_en": "Square side = 2r = 14 cm, Area = 196 cm². Minus 4 quadrants (= 1 full circle) = 196 - 154 = 42 cm².",
+    "shortcut_hi": "वर्ग (14×14 = 196) - 1 वृत्त (154) = 42 वर्ग सेमी।",
+    "formula_text": "(4 - π)r²",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Cuboid Adjacent Faces Product",
+    "difficulty": "moderate",
+    "question_en": "The areas of three mutually adjacent faces of a cuboid are 18 cm², 20 cm², and 40 cm². What is the volume of the cuboid?",
+    "question_hi": "एक घनाभ के तीन संलग्न फलकों के क्षेत्रफल 18, 20 और 40 वर्ग सेमी हैं। घनाभ का आयतन क्या है?",
+    "options_en": [
+      "144 cm³",
+      "240 cm³",
+      "100 cm³",
+      "120 cm³"
+    ],
+    "options_hi": [
+      "144 घन सेमी",
+      "240 घन सेमी",
+      "100 घन सेमी",
+      "120 घन सेमी"
+    ],
+    "correct_option": 3,
+    "explanation_en": "V = √(A1 × A2 × A3) = √(18 × 20 × 40) = √14400 = 120 cm³.",
+    "explanation_hi": "आयतन V = √(18×20×40) = √14400 = 120 घन सेमी।",
+    "shortcut_en": "V = √(A1 × A2 × A3) = √(18 × 20 × 40) = √14400 = 120 cm³.",
+    "shortcut_hi": "आयतन V = √(18×20×40) = √14400 = 120 घन सेमी।",
+    "formula_text": "V = √(xy·yz·zx)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 2D",
+    "topic_name": "Area of Leaf / Overlap Two Quadrants",
+    "difficulty": "moderate",
+    "question_en": "Two quarter-circles (quadrants) are drawn inside a square of side 7 cm from opposite corners. Find the area of the overlapping leaf-shaped region between them (π = 22/7).",
+    "question_hi": "7 सेमी भुजा वाले वर्ग के विपरीत कोनों से दो चतुर्थांश खींचे जाते हैं। उनके बीच बनी पत्तीनुमा उभयनिष्ठ आकृति का क्षेत्रफल क्या होगा?",
+    "options_en": [
+      "21 cm²",
+      "28 cm²",
+      "14 cm²",
+      "35 cm²"
+    ],
+    "options_hi": [
+      "21 वर्ग सेमी",
+      "28 वर्ग सेमी",
+      "14 वर्ग सेमी",
+      "35 वर्ग सेमी"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Leaf area = (π/2 - 1)a² = (11/7 - 1) × 49 = (4/7) × 49 = 28 cm².",
+    "explanation_hi": "पत्ती का क्षेत्रफल = (4/7)a² = (4/7) × 49 = 28 वर्ग सेमी।",
+    "shortcut_en": "Leaf area = (π/2 - 1)a² = (11/7 - 1) × 49 = (4/7) × 49 = 28 cm².",
+    "shortcut_hi": "पत्ती का क्षेत्रफल = (4/7)a² = (4/7) × 49 = 28 वर्ग सेमी।",
+    "formula_text": "(π/2 - 1)a²",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Regular Tetrahedron Volume",
+    "difficulty": "moderate",
+    "question_en": "Calculate the volume of a regular tetrahedron of edge length 6 cm.",
+    "question_hi": "6 सेमी कोर वाले एक सम चतुष्फलक (Regular Tetrahedron) का आयतन ज्ञात कीजिए।",
+    "options_en": [
+      "36√2 cm³",
+      "9√2 cm³",
+      "18√2 cm³",
+      "18√3 cm³"
+    ],
+    "options_hi": [
+      "36√2 घन सेमी",
+      "9√2 घन सेमी",
+      "18√2 घन सेमी",
+      "18√3 घन सेमी"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Volume = a³ / (6√2) = 216 / (6√2) = 36 / √2 = 18√2 cm³.",
+    "explanation_hi": "सम चतुष्फलक आयतन = a³/(6√2) = 216/(6√2) = 18√2 घन सेमी।",
+    "shortcut_en": "Volume = a³ / (6√2) = 216 / (6√2) = 36 / √2 = 18√2 cm³.",
+    "shortcut_hi": "सम चतुष्फलक आयतन = a³/(6√2) = 216/(6√2) = 18√2 घन सेमी।",
+    "formula_text": "V = a³/(6√2)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Sphere Inside Cube Volume Ratio",
+    "difficulty": "moderate",
+    "question_en": "What is the ratio of the volume of a cube to the volume of the largest possible sphere inscribed inside that cube (use π)?",
+    "question_hi": "एक घन के आयतन तथा उसके अंदर बने अधिकतम आकार के गोले के आयतन का अनुपात (π के पदों में) क्या होगा?",
+    "options_en": [
+      "6 : π",
+      "3 : π",
+      "4 : π",
+      "12 : π"
+    ],
+    "options_hi": [
+      "6 : π",
+      "3 : π",
+      "4 : π",
+      "12 : π"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Let cube side = a -> r = a/2. V_cube = a³, V_sphere = (4/3)π(a/2)³ = πa³/6. Ratio = 6 : π.",
+    "explanation_hi": "V_घन = a³, V_गोला = (π/6)a³ => अनुपात = 6 : π।",
+    "shortcut_en": "Let cube side = a -> r = a/2. V_cube = a³, V_sphere = (4/3)π(a/2)³ = πa³/6. Ratio = 6 : π.",
+    "shortcut_hi": "V_घन = a³, V_गोला = (π/6)a³ => अनुपात = 6 : π।",
+    "formula_text": "V_c : V_s = 6 : π",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Cone & Hemisphere Equal Radius Height",
+    "difficulty": "moderate",
+    "question_en": "A cone, a hemisphere, and a cylinder stand on equal bases and have the exact same vertical height. Find the ratio of their volumes.",
+    "question_hi": "समान आधार त्रिज्या और समान ऊँचाई वाले शंकु, अर्धगोले और बेलन के आयतनों का अनुपात क्या होगा?",
+    "options_en": [
+      "1 : 3 : 2",
+      "2 : 1 : 3",
+      "1 : 2 : 3",
+      "1 : 2 : 4"
+    ],
+    "options_hi": [
+      "1 : 3 : 2",
+      "2 : 1 : 3",
+      "1 : 2 : 3",
+      "1 : 2 : 4"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Here h = r. Volumes: Cone = (1/3)πr³, Hemisphere = (2/3)πr³, Cylinder = πr³ -> 1 : 2 : 3.",
+    "explanation_hi": "यहाँ h = r है। शंकु : अर्धगोला : बेलन = ⅓ : ⅔ : 1 = 1 : 2 : 3।",
+    "shortcut_en": "Here h = r. Volumes: Cone = (1/3)πr³, Hemisphere = (2/3)πr³, Cylinder = πr³ -> 1 : 2 : 3.",
+    "shortcut_hi": "यहाँ h = r है। शंकु : अर्धगोला : बेलन = ⅓ : ⅔ : 1 = 1 : 2 : 3।",
+    "formula_text": "⅓ : ⅔ : 1",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 2D",
+    "topic_name": "Circular Track Path Area",
+    "difficulty": "moderate",
+    "question_en": "A circular garden of radius 20 m has a 3 m wide concrete path running around its outside. Find the area of the path (in π).",
+    "question_hi": "20 मी त्रिज्या वाले वृत्ताकार बाग के बाहर चारों ओर 3 मी चौड़ा रास्ता बना है। रास्ते का क्षेत्रफल π के पदों में ज्ञात कीजिए।",
+    "options_en": [
+      "120π m²",
+      "139π m²",
+      "129π m²",
+      "111π m²"
+    ],
+    "options_hi": [
+      "120π वर्ग मी",
+      "139π वर्ग मी",
+      "129π वर्ग मी",
+      "111π वर्ग मी"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Area = π(23² - 20²) = π × 3 × 43 = 129π m².",
+    "explanation_hi": "क्षेत्रफल = π(23² - 20²) = 129π वर्ग मी।",
+    "shortcut_en": "Area = π(23² - 20²) = π × 3 × 43 = 129π m².",
+    "shortcut_hi": "क्षेत्रफल = π(23² - 20²) = 129π वर्ग मी।",
+    "formula_text": "π(R² - r²)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Cube Painted Faces Cut",
+    "difficulty": "moderate",
+    "question_en": "A 5 cm cube is painted red on all 6 faces and then sliced into 1 cm small cubes. How many small cubes have EXACTLY TWO faces painted?",
+    "question_hi": "5 सेमी भुजा वाले घन को सभी 6 फलकों पर लाल रंग कर 1 सेमी के छोटे घनों में काटा गया। ठीक दो फलकों पर रंग वाले कितने छोटे घन होंगे?",
+    "options_en": [
+      "36",
+      "54",
+      "24",
+      "12"
+    ],
+    "options_hi": [
+      "36",
+      "54",
+      "24",
+      "12"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Cubes on 12 edges excluding corners = 12(n - 2) = 12 × 3 = 36.",
+    "explanation_hi": "ठीक 2 रंगे फलक = 12(n - 2) = 12 × 3 = 36।",
+    "shortcut_en": "Cubes on 12 edges excluding corners = 12(n - 2) = 12 × 3 = 36.",
+    "shortcut_hi": "ठीक 2 रंगे फलक = 12(n - 2) = 12 × 3 = 36।",
+    "formula_text": "12(n - 2)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Cylinder Height Increase vs Radius Decrease",
+    "difficulty": "moderate",
+    "question_en": "If the radius of a cylinder is decreased by 20% and height is increased by 25%, what is the net change in its volume?",
+    "question_hi": "यदि एक बेलन की त्रिज्या 20% घटाई जाए व ऊँचाई 25% बढ़ाई जाए, तो आयतन में क्या परिवर्तन होगा?",
+    "options_en": [
+      "25% decrease",
+      "20% decrease",
+      "16% decrease",
+      "No change"
+    ],
+    "options_hi": [
+      "25% कमी",
+      "20% कमी",
+      "16% कमी",
+      "कोई बदलाव नहीं"
+    ],
+    "correct_option": 1,
+    "explanation_en": "V_new / V_old = (0.8)² × 1.25 = 0.64 × 1.25 = 0.80 -> 20% decrease.",
+    "explanation_hi": "नया आयतन = 0.64 × 1.25 = 0.80 => 20% कमी।",
+    "shortcut_en": "V_new / V_old = (0.8)² × 1.25 = 0.64 × 1.25 = 0.80 -> 20% decrease.",
+    "shortcut_hi": "नया आयतन = 0.64 × 1.25 = 0.80 => 20% कमी।",
+    "formula_text": "V ∝ r²h",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Hemispherical Bowl Lead Shots",
+    "difficulty": "moderate",
+    "question_en": "A solid sphere of radius 6 cm is melted into spherical lead shots each of radius 0.5 cm. How many shots can be made?",
+    "question_hi": "6 सेमी त्रिज्या वाले ठोस गोले को पिघलाकर 0.5 सेमी त्रिज्या वाली कितनी गोलियां बनाई जा सकती हैं?",
+    "options_en": [
+      "864",
+      "144",
+      "2160",
+      "1728"
+    ],
+    "options_hi": [
+      "864",
+      "144",
+      "2160",
+      "1728"
+    ],
+    "correct_option": 3,
+    "explanation_en": "N = (R / r)³ = (6 / 0.5)³ = 12³ = 1728.",
+    "explanation_hi": "गोलियों की संख्या = (6 / 0.5)³ = 12³ = 1728।",
+    "shortcut_en": "N = (R / r)³ = (6 / 0.5)³ = 12³ = 1728.",
+    "shortcut_hi": "गोलियों की संख्या = (6 / 0.5)³ = 12³ = 1728।",
+    "formula_text": "N = (R/r)³",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 2D",
+    "topic_name": "Segment of Circle 90 Degree",
+    "difficulty": "moderate",
+    "question_en": "Find the area of a minor segment of a circle of radius 14 cm formed by a chord subtending 90° at the centre (π = 22/7).",
+    "question_hi": "14 सेमी त्रिज्या वाले वृत्त में केंद्र पर 90° कोण बनाने वाली जीवा द्वारा निर्मित लघु वृत्तखंड का क्षेत्रफल क्या है (π = 22/7)?",
+    "options_en": [
+      "154 cm²",
+      "98 cm²",
+      "56 cm²",
+      "112 cm²"
+    ],
+    "options_hi": [
+      "154 वर्ग सेमी",
+      "98 वर्ग सेमी",
+      "56 वर्ग सेमी",
+      "112 वर्ग सेमी"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Segment = Sector(90°) - Δ = ¼×(22/7)×196 - ½×14×14 = 154 - 98 = 56 cm².",
+    "explanation_hi": "लघु वृत्तखंड = 154 - 98 = 56 वर्ग सेमी।",
+    "shortcut_en": "Segment = Sector(90°) - Δ = ¼×(22/7)×196 - ½×14×14 = 154 - 98 = 56 cm².",
+    "shortcut_hi": "लघु वृत्तखंड = 154 - 98 = 56 वर्ग सेमी।",
+    "formula_text": "Sector - Triangle",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Diagonal Cuboid Formula",
+    "difficulty": "moderate",
+    "question_en": "Sum of length, breadth, and height of a cuboid is 19 cm, and its diagonal is 11 cm. Find its Total Surface Area.",
+    "question_hi": "एक घनाभ की लंबाई, चौड़ाई व ऊँचाई का योग 19 सेमी और विकर्ण 11 सेमी है। कुल पृष्ठीय क्षेत्रफल ज्ञात कीजिए।",
+    "options_en": [
+      "120 cm²",
+      "240 cm²",
+      "220 cm²",
+      "280 cm²"
+    ],
+    "options_hi": [
+      "120 वर्ग सेमी",
+      "240 वर्ग सेमी",
+      "220 वर्ग सेमी",
+      "280 वर्ग सेमी"
+    ],
+    "correct_option": 1,
+    "explanation_en": "(l + b + h)² = (l² + b² + h²) + TSA -> 19² = 11² + TSA -> TSA = 361 - 121 = 240 cm².",
+    "explanation_hi": "TSA = (l+b+h)² - d² = 361 - 121 = 240 वर्ग सेमी।",
+    "shortcut_en": "(l + b + h)² = (l² + b² + h²) + TSA -> 19² = 11² + TSA -> TSA = 361 - 121 = 240 cm².",
+    "shortcut_hi": "TSA = (l+b+h)² - d² = 361 - 121 = 240 वर्ग सेमी।",
+    "formula_text": "(l+b+h)² = d² + TSA",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 2D",
+    "topic_name": "Parallelogram Height Dual Base",
+    "difficulty": "moderate",
+    "question_en": "Adjacent sides of a parallelogram are 24 cm and 18 cm. If the distance between the longer sides is 12 cm, find the distance between the shorter sides.",
+    "question_hi": "समांतर चतुर्भुज की संलग्न भुजाएं 24 सेमी व 18 सेमी हैं। यदि बड़ी भुजाओं के बीच की दूरी 12 सेमी हो, तो छोटी भुजाओं के बीच की दूरी क्या होगी?",
+    "options_en": [
+      "9 cm",
+      "14 cm",
+      "15 cm",
+      "16 cm"
+    ],
+    "options_hi": [
+      "9 सेमी",
+      "14 सेमी",
+      "15 सेमी",
+      "16 सेमी"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Area = 24 × 12 = 18 × h2 -> h2 = 288 / 18 = 16 cm.",
+    "explanation_hi": "क्षेत्रफल समान होगा: 24 × 12 = 18 × h2 => h2 = 16 सेमी।",
+    "shortcut_en": "Area = 24 × 12 = 18 × h2 -> h2 = 288 / 18 = 16 cm.",
+    "shortcut_hi": "क्षेत्रफल समान होगा: 24 × 12 = 18 × h2 => h2 = 16 सेमी।",
+    "formula_text": "b1·h1 = b2·h2",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Cylinder Total Surface Area Ratio",
+    "difficulty": "moderate",
+    "question_en": "A cylinder has radius 14 cm and height 6 cm. Calculate its Total Surface Area (take π = 22/7).",
+    "question_hi": "14 सेमी त्रिज्या व 6 सेमी ऊँचाई वाले ठोस बेलन का कुल पृष्ठीय क्षेत्रफल ज्ञात कीजिए (π = 22/7)।",
+    "options_en": [
+      "1760 cm²",
+      "528 cm²",
+      "1232 cm²",
+      "1440 cm²"
+    ],
+    "options_hi": [
+      "1760 वर्ग सेमी",
+      "528 वर्ग सेमी",
+      "1232 वर्ग सेमी",
+      "1440 वर्ग सेमी"
+    ],
+    "correct_option": 0,
+    "explanation_en": "TSA = 2πr(r + h) = 2 × (22/7) × 14 × (14 + 6) = 88 × 20 = 1760 cm².",
+    "explanation_hi": "TSA = 2 × (22/7) × 14 × 20 = 1760 वर्ग सेमी।",
+    "shortcut_en": "TSA = 2πr(r + h) = 2 × (22/7) × 14 × (14 + 6) = 88 × 20 = 1760 cm².",
+    "shortcut_hi": "TSA = 2 × (22/7) × 14 × 20 = 1760 वर्ग सेमी।",
+    "formula_text": "2πr(r+h)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Canvas Needed for Conical Tent",
+    "difficulty": "moderate",
+    "question_en": "Find the area of canvas required to build a conical tent of base radius 7 m and vertical height 24 m (π = 22/7).",
+    "question_hi": "7 मी आधार त्रिज्या व 24 मी ऊँचाई वाला शंक्वाकार तंबू बनाने हेतु कितने वर्ग मी कैनवास की आवश्यकता होगी?",
+    "options_en": [
+      "1232 m²",
+      "550 m²",
+      "528 m²",
+      "704 m²"
+    ],
+    "options_hi": [
+      "1232 वर्ग मी",
+      "550 वर्ग मी",
+      "528 वर्ग मी",
+      "704 वर्ग मी"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Slant height l = √(7² + 24²) = 25 m. Canvas = πrl = (22/7) × 7 × 25 = 550 m².",
+    "explanation_hi": "l = 25 मी; कैनवास CSA = (22/7)×7×25 = 550 वर्ग मी।",
+    "shortcut_en": "Slant height l = √(7² + 24²) = 25 m. Canvas = πrl = (22/7) × 7 × 25 = 550 m².",
+    "shortcut_hi": "l = 25 मी; कैनवास CSA = (22/7)×7×25 = 550 वर्ग मी।",
+    "formula_text": "CSA = πrl",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 2D",
+    "topic_name": "Semicircles on Sides of Right Triangle",
+    "difficulty": "moderate",
+    "question_en": "Find the sum of the circumradius and inradius of a triangle whose sides measure 12 cm, 16 cm, and 20 cm.",
+    "question_hi": "12 सेमी, 16 सेमी व 20 सेमी भुजाओं वाले त्रिभुज की परित्रिज्या R और अंतःत्रिज्या r का योग ज्ञात कीजिए।",
+    "options_en": [
+      "10 cm",
+      "12 cm",
+      "16 cm",
+      "14 cm"
+    ],
+    "options_hi": [
+      "10 सेमी",
+      "12 सेमी",
+      "16 सेमी",
+      "14 सेमी"
+    ],
+    "correct_option": 3,
+    "explanation_en": "12, 16, 20 is right-angled -> R = 20/2 = 10 cm, r = (12+16-20)/2 = 4 cm. R + r = 14 cm.",
+    "explanation_hi": "समकोण त्रिभुज हेतु R = 10 व r = 4 सेमी => R + r = 14 सेमी।",
+    "shortcut_en": "12, 16, 20 is right-angled -> R = 20/2 = 10 cm, r = (12+16-20)/2 = 4 cm. R + r = 14 cm.",
+    "shortcut_hi": "समकोण त्रिभुज हेतु R = 10 व r = 4 सेमी => R + r = 14 सेमी।",
+    "formula_text": "R + r = (a + b)/2",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Sector Rolled Into Cone",
+    "difficulty": "hard",
+    "question_en": "A circular sector of radius 25 cm and central angle 144° is folded into a right circular cone by joining its two straight radii. Find the vertical height of the resulting cone.",
+    "question_hi": "25 सेमी त्रिज्या व 144° केंद्रीय कोण वाले त्रिज्यखंड को मोड़कर एक शंकु बनाया जाता है। इस शंकु की ऊर्ध्वाधर ऊँचाई क्या होगी?",
+    "options_en": [
+      "√525 cm",
+      "10 cm",
+      "15 cm",
+      "20 cm"
+    ],
+    "options_hi": [
+      "√525 सेमी",
+      "10 सेमी",
+      "15 सेमी",
+      "20 सेमी"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Slant height l = R = 25 cm. Cone radius r = R × (144/360) = 25 × 0.4 = 10 cm. Height h = √(25² - 10²) = √525 cm (= 5√21 cm).",
+    "explanation_hi": "l = 25, r = 25×(144/360) = 10 सेमी => h = √(625 - 100) = √525 सेमी।",
+    "shortcut_en": "Slant height l = R = 25 cm. Cone radius r = R × (144/360) = 25 × 0.4 = 10 cm. Height h = √(25² - 10²) = √525 cm (= 5√21 cm).",
+    "shortcut_hi": "l = 25, r = 25×(144/360) = 10 सेमी => h = √(625 - 100) = √525 सेमी।",
+    "formula_text": "r = R(θ/360); h = √(l²-r²)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Cone Cut Parallel to Base Three Equal Heights",
+    "difficulty": "hard",
+    "question_en": "A solid cone is cut into two parts by a plane parallel to its base at one-third of its height from the top vertex. What is the ratio of the volume of the top small cone to the bottom frustum?",
+    "question_hi": "एक ठोस शंकु को शीर्ष से कुल ऊँचाई के एक-तिहाई बिंदु पर आधार के समांतर काटा जाता है। ऊपरी छोटे शंकु और निचले छिन्नक के आयतन का अनुपात क्या होगा?",
+    "options_en": [
+      "1 : 27",
+      "1 : 26",
+      "1 : 8",
+      "1 : 9"
+    ],
+    "options_hi": [
+      "1 : 27",
+      "1 : 26",
+      "1 : 8",
+      "1 : 9"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Top cone to full cone = (1/3)³ = 1/27. Thus Top : Frustum = 1 : (27 - 1) = 1 : 26.",
+    "explanation_hi": "ऊपरी : संपूर्ण = (1/3)³ = 1 : 27 => ऊपरी : छिन्नक = 1 : 26।",
+    "shortcut_en": "Top cone to full cone = (1/3)³ = 1/27. Thus Top : Frustum = 1 : (27 - 1) = 1 : 26.",
+    "shortcut_hi": "ऊपरी : संपूर्ण = (1/3)³ = 1 : 27 => ऊपरी : छिन्नक = 1 : 26।",
+    "formula_text": "1 : (k³ - 1)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Wire Drawn From Sphere",
+    "difficulty": "hard",
+    "question_en": "A solid copper sphere of radius 9 cm is drawn into a cylindrical wire of uniform diameter 4 mm (0.2 cm radius). Find the length of the wire in meters.",
+    "question_hi": "9 सेमी त्रिज्या वाले ठोस तांबे के गोले को पिघलाकर 4 मिमी व्यास (0.2 सेमी त्रिज्या) का एक तार बनाया जाता है। तार की लंबाई मीटर में क्या होगी?",
+    "options_en": [
+      "24.3 m",
+      "2.43 m",
+      "243 m",
+      "32.4 m"
+    ],
+    "options_hi": [
+      "24.3 मी",
+      "2.43 मी",
+      "243 मी",
+      "32.4 मी"
+    ],
+    "correct_option": 2,
+    "explanation_en": "(4/3)π(9³) = π(0.2)²L -> 972 = 0.04 L -> L = 24,300 cm = 243 m.",
+    "explanation_hi": "⅓×4×729 = 0.04 × L => L = 972 / 0.04 = 24,300 सेमी = 243 मी।",
+    "shortcut_en": "(4/3)π(9³) = π(0.2)²L -> 972 = 0.04 L -> L = 24,300 cm = 243 m.",
+    "shortcut_hi": "⅓×4×729 = 0.04 × L => L = 972 / 0.04 = 24,300 सेमी = 243 मी।",
+    "formula_text": "(4/3)R³ = r²L",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Cylinder Wrapped Helical String",
+    "difficulty": "hard",
+    "question_en": "A uniform string winds completely around a cylinder of circumference 12 cm and height 15 cm in exactly 3 symmetric turns from bottom to top. Find the minimum length of the string.",
+    "question_hi": "12 सेमी परिधि व 15 सेमी ऊँचाई वाले बेलन पर एक धागा नीचे से ऊपर तक ठीक 3 चक्करों में एकसमान लपेटा जाता है। धागे की न्यूनतम लंबाई ज्ञात कीजिए।",
+    "options_en": [
+      "36 cm",
+      "45 cm",
+      "51 cm",
+      "39 cm"
+    ],
+    "options_hi": [
+      "36 सेमी",
+      "45 सेमी",
+      "51 सेमी",
+      "39 सेमी"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Unrolling 3 turns creates a rectangle of horizontal width = 3×12 = 36 cm and vertical height = 15 cm. Hypotenuse = √(36² + 15²) = 39 cm.",
+    "explanation_hi": "3 चक्कर खोलने पर चौड़ाई 3×12 = 36 सेमी व ऊँचाई 15 सेमी => लंबाई = √(36² + 15²) = 39 सेमी।",
+    "shortcut_en": "Unrolling 3 turns creates a rectangle of horizontal width = 3×12 = 36 cm and vertical height = 15 cm. Hypotenuse = √(36² + 15²) = 39 cm.",
+    "shortcut_hi": "3 चक्कर खोलने पर चौड़ाई 3×12 = 36 सेमी व ऊँचाई 15 सेमी => लंबाई = √(36² + 15²) = 39 सेमी।",
+    "formula_text": "L = √((nC)² + h²)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Floating Water Rise Sphere Submerged",
+    "difficulty": "hard",
+    "question_en": "A solid sphere of radius 6 cm is completely submerged into a cylindrical vessel of base radius 12 cm containing water. By how many cm does the water level rise?",
+    "question_hi": "12 सेमी आधार त्रिज्या वाले पानी से भरे बेलनाकार बर्तन में 6 सेमी त्रिज्या का ठोस गोला पूर्णतः डुबोया जाता है। पानी का स्तर कितने सेमी ऊपर उठेगा?",
+    "options_en": [
+      "4 cm",
+      "2 cm",
+      "1.5 cm",
+      "3 cm"
+    ],
+    "options_hi": [
+      "4 सेमी",
+      "2 सेमी",
+      "1.5 सेमी",
+      "3 सेमी"
+    ],
+    "correct_option": 1,
+    "explanation_en": "π(12²)h = (4/3)π(6³) -> 144h = 288 -> h = 2 cm.",
+    "explanation_hi": "π×12²×h = (4/3)π×6³ => 144h = 288 => h = 2 सेमी।",
+    "shortcut_en": "π(12²)h = (4/3)π(6³) -> 144h = 288 -> h = 2 cm.",
+    "shortcut_hi": "π×12²×h = (4/3)π×6³ => 144h = 288 => h = 2 सेमी।",
+    "formula_text": "πR²h = (4/3)πr³",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Frustum Slant Height & CSA",
+    "difficulty": "hard",
+    "question_en": "A frustum of a cone has vertical height 8 cm and base radii 11 cm and 5 cm. Find its Curved Surface Area in terms of π.",
+    "question_hi": "शंकु के एक छिन्नक की ऊँचाई 8 सेमी तथा दोनों सिरों की त्रिज्याएं 11 सेमी व 5 सेमी हैं। इसका वक्र पृष्ठीय क्षेत्रफल π के पदों में ज्ञात कीजिए।",
+    "options_en": [
+      "160π cm²",
+      "128π cm²",
+      "144π cm²",
+      "192π cm²"
+    ],
+    "options_hi": [
+      "160π वर्ग सेमी",
+      "128π वर्ग सेमी",
+      "144π वर्ग सेमी",
+      "192π वर्ग सेमी"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Slant height l = √(h² + (R - r)²) = √(8² + 6²) = 10 cm. CSA = π(R + r)l = π(16)(10) = 160π cm².",
+    "explanation_hi": "l = √(8² + 6²) = 10 सेमी => CSA = π(11+5)×10 = 160π वर्ग सेमी।",
+    "shortcut_en": "Slant height l = √(h² + (R - r)²) = √(8² + 6²) = 10 cm. CSA = π(R + r)l = π(16)(10) = 160π cm².",
+    "shortcut_hi": "l = √(8² + 6²) = 10 सेमी => CSA = π(11+5)×10 = 160π वर्ग सेमी।",
+    "formula_text": "CSA = π(R+r)√(h²+(R-r)²)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Cube Cut Diagonal Plane Area",
+    "difficulty": "hard",
+    "question_en": "A solid cube of side 10 cm is cut cleanly into two halves along a plane passing through two opposite parallel face diagonals. Find the area of ONE newly exposed rectangular cross-section.",
+    "question_hi": "10 सेमी भुजा वाले ठोस घन को दो विपरीत फलक विकर्णों से गुजरने वाले तल द्वारा काटा जाता है। कटे हुए आयताकार क्रॉस-सेक्शन का क्षेत्रफल क्या होगा?",
+    "options_en": [
+      "100 cm²",
+      "200√2 cm²",
+      "50√2 cm²",
+      "100√2 cm²"
+    ],
+    "options_hi": [
+      "100 वर्ग सेमी",
+      "200√2 वर्ग सेमी",
+      "50√2 वर्ग सेमी",
+      "100√2 वर्ग सेमी"
+    ],
+    "correct_option": 3,
+    "explanation_en": "The diagonal slice forms a rectangle of dimensions 10 cm × 10√2 cm -> Area = 100√2 cm².",
+    "explanation_hi": "यह काट 10 सेमी × 10√2 सेमी का आयत बनाती है => क्षेत्रफल = 100√2 वर्ग सेमी।",
+    "shortcut_en": "The diagonal slice forms a rectangle of dimensions 10 cm × 10√2 cm -> Area = 100√2 cm².",
+    "shortcut_hi": "यह काट 10 सेमी × 10√2 सेमी का आयत बनाती है => क्षेत्रफल = 100√2 वर्ग सेमी।",
+    "formula_text": "Area = a · a√2",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Triangular Prism Right Base 5-12-13",
+    "difficulty": "hard",
+    "question_en": "A right prism stands on a triangular base with sides 5 cm, 12 cm, and 13 cm. If its total surface area is 360 cm², find its height.",
+    "question_hi": "एक लंब प्रिज्म का आधार 5, 12 व 13 सेमी भुजाओं वाला त्रिभुज है। यदि इसका कुल पृष्ठीय क्षेत्रफल 360 वर्ग सेमी हो, तो इसकी ऊँचाई ज्ञात कीजिए।",
+    "options_en": [
+      "12 cm",
+      "8 cm",
+      "10 cm",
+      "15 cm"
+    ],
+    "options_hi": [
+      "12 सेमी",
+      "8 सेमी",
+      "10 सेमी",
+      "15 सेमी"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Base is right triangle -> Base area = ½×5×12 = 30 cm². Two bases = 60 cm². LSA = Perimeter×h = 30h. 60 + 30h = 360 -> h = 10 cm.",
+    "explanation_hi": "आधार क्षेत्रफल = 30; दो आधार = 60; परिमाप = 30 => 60 + 30h = 360 => h = 10 सेमी।",
+    "shortcut_en": "Base is right triangle -> Base area = ½×5×12 = 30 cm². Two bases = 60 cm². LSA = Perimeter×h = 30h. 60 + 30h = 360 -> h = 10 cm.",
+    "shortcut_hi": "आधार क्षेत्रफल = 30; दो आधार = 60; परिमाप = 30 => 60 + 30h = 360 => h = 10 सेमी।",
+    "formula_text": "TSA = 2B + Ph",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Cylinder Melted Cones Equal Sphere Check",
+    "difficulty": "hard",
+    "question_en": "A cone of height 24 cm has Curved Surface Area 550 cm² (π = 22/7). Find its total volume.",
+    "question_hi": "24 सेमी ऊँचाई वाले एक शंकु का वक्र पृष्ठीय क्षेत्रफल 550 वर्ग सेमी है (π = 22/7)। इसका आयतन ज्ञात कीजिए।",
+    "options_en": [
+      "1232 cm³",
+      "1540 cm³",
+      "924 cm³",
+      "2464 cm³"
+    ],
+    "options_hi": [
+      "1232 घन सेमी",
+      "1540 घन सेमी",
+      "924 घन सेमी",
+      "2464 घन सेमी"
+    ],
+    "correct_option": 0,
+    "explanation_en": "r√(r² + 576) = 550 × 7 / 22 = 175 -> testing r = 7 gives 7 × 25 = 175. Volume = (1/3)(22/7)(49)(24) = 1232 cm³.",
+    "explanation_hi": "r·l = 175 => r = 7 सेमी (7,24,25 त्रिक) => आयतन = ⅓×(22/7)×49×24 = 1232 घन सेमी।",
+    "shortcut_en": "r√(r² + 576) = 550 × 7 / 22 = 175 -> testing r = 7 gives 7 × 25 = 175. Volume = (1/3)(22/7)(49)(24) = 1232 cm³.",
+    "shortcut_hi": "r·l = 175 => r = 7 सेमी (7,24,25 त्रिक) => आयतन = ⅓×(22/7)×49×24 = 1232 घन सेमी।",
+    "formula_text": "πrl = 550 -> r=7, l=25",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Hollow Sphere Shell Volume",
+    "difficulty": "hard",
+    "question_en": "A spherical shell has external radius 6 cm and internal radius 3 cm. Find the volume of material in terms of π.",
+    "question_hi": "6 सेमी बाहरी त्रिज्या और 3 सेमी भीतरी त्रिज्या वाले एक खोखले गोलीय कोश में लगी धातु का आयतन π के पदों में ज्ञात कीजिए।",
+    "options_en": [
+      "189π cm³",
+      "252π cm³",
+      "324π cm³",
+      "216π cm³"
+    ],
+    "options_hi": [
+      "189π घन सेमी",
+      "252π घन सेमी",
+      "324π घन सेमी",
+      "216π घन सेमी"
+    ],
+    "correct_option": 1,
+    "explanation_en": "V = (4/3)π(6³ - 3³) = (4/3)π(216 - 27) = (4/3)π × 189 = 252π cm³.",
+    "explanation_hi": "आयतन = (4/3)π(216 - 27) = 252π घन सेमी।",
+    "shortcut_en": "V = (4/3)π(6³ - 3³) = (4/3)π(216 - 27) = (4/3)π × 189 = 252π cm³.",
+    "shortcut_hi": "आयतन = (4/3)π(216 - 27) = 252π घन सेमी।",
+    "formula_text": "(4/3)π(R³ - r³)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  }
+]

@@ -1,0 +1,1752 @@
+[
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Clocks",
+    "topic_name": "Angle Between Hands at Exact Hour",
+    "difficulty": "easy",
+    "question_en": "What is the smaller angle between the hour hand and minute hand of a clock at 04:00?",
+    "question_hi": "04:00 बजे घड़ी की घंटे व मिनट की सुइयों के बीच छोटा कोण कितना होगा?",
+    "options_en": [
+      "90°",
+      "150°",
+      "120°",
+      "240°"
+    ],
+    "options_hi": [
+      "90°",
+      "150°",
+      "120°",
+      "240°"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Each hour division = 30°. At 4:00 -> 4 × 30° = 120°.",
+    "explanation_hi": "प्रत्येक घंटे का अंतर 30° => 4 × 30° = 120°।",
+    "shortcut_en": "Each hour division = 30°. At 4:00 -> 4 × 30° = 120°.",
+    "shortcut_hi": "प्रत्येक घंटे का अंतर 30° => 4 × 30° = 120°।",
+    "formula_text": "30 × H",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Calendars",
+    "topic_name": "Day After Fixed Days Mod 7",
+    "difficulty": "easy",
+    "question_en": "If today is Wednesday, what day of the week will it be 45 days from today?",
+    "question_hi": "यदि आज बुधवार है, तो आज से 45 दिन बाद सप्ताह का कौन सा दिन होगा?",
+    "options_en": [
+      "Saturday",
+      "Friday",
+      "Sunday",
+      "Thursday"
+    ],
+    "options_hi": [
+      "शनिवार",
+      "शुक्रवार",
+      "रविवार",
+      "गुरुवार"
+    ],
+    "correct_option": 0,
+    "explanation_en": "45 mod 7 = 3 odd days -> Wednesday + 3 days = Saturday.",
+    "explanation_hi": "45 ÷ 7 शेष = 3 विषम दिन => बुधवार + 3 दिन = शनिवार।",
+    "shortcut_en": "45 mod 7 = 3 odd days -> Wednesday + 3 days = Saturday.",
+    "shortcut_hi": "45 ÷ 7 शेष = 3 विषम दिन => बुधवार + 3 दिन = शनिवार।",
+    "formula_text": "Days mod 7",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Dice & Cubes",
+    "topic_name": "Standard Dice Opposite Face",
+    "difficulty": "easy",
+    "question_en": "In a standard dice (sum of opposite faces equals 7), which face lies opposite to 2?",
+    "question_hi": "एक मानक पासे (Standard Dice) में विपरीत फलकों का योग 7 होता है। अंक 2 के विपरीत कौन सा अंक होगा?",
+    "options_en": [
+      "4",
+      "6",
+      "1",
+      "5"
+    ],
+    "options_hi": [
+      "4",
+      "6",
+      "1",
+      "5"
+    ],
+    "correct_option": 3,
+    "explanation_en": "7 - 2 = 5.",
+    "explanation_hi": "7 - 2 = 5।",
+    "shortcut_en": "7 - 2 = 5.",
+    "shortcut_hi": "7 - 2 = 5।",
+    "formula_text": "Opposite = 7 - face",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Syllogism",
+    "topic_name": "All A are B, All B are C",
+    "difficulty": "easy",
+    "question_en": "Statements: All pens are books. All books are papers. Conclusion: I. All pens are papers. II. All papers are pens.",
+    "question_hi": "कथन: सभी कलम किताबें हैं। सभी किताबें कागज हैं। निष्कर्ष: I. सभी कलम कागज हैं। II. सभी कागज कलम हैं।",
+    "options_en": [
+      "Only Conclusion II follows",
+      "Both I and II follow",
+      "Only Conclusion I follows",
+      "Neither I nor II follows"
+    ],
+    "options_hi": [
+      "केवल II",
+      "दोनों I व II",
+      "केवल निष्कर्ष I अनुसरण करता है",
+      "कोई नहीं"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Inner-to-outer \"All\" holds true (Pens -> Papers), while reverse \"All\" is not guaranteed.",
+    "explanation_hi": "सभी कलम कागज के अंदर हैं (I सत्य), पर सभी कागज कलम आवश्यक नहीं (II असत्य)।",
+    "shortcut_en": "Inner-to-outer \"All\" holds true (Pens -> Papers), while reverse \"All\" is not guaranteed.",
+    "shortcut_hi": "सभी कलम कागज के अंदर हैं (I सत्य), पर सभी कागज कलम आवश्यक नहीं (II असत्य)।",
+    "formula_text": "A ⊂ B ⊂ C => A ⊂ C",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Counting Figures",
+    "topic_name": "Triangles Divided by Vertical Lines",
+    "difficulty": "easy",
+    "question_en": "A triangle has 4 line segments drawn from its top vertex to its base (splitting the base into 5 smaller segments). How many total triangles are formed?",
+    "question_hi": "एक त्रिभुज के शीर्ष से आधार पर 4 रेखाएं खींची जाती हैं (आधार 5 भागों में बंटता है)। कुल कितने त्रिभुज बनेंगे?",
+    "options_en": [
+      "15",
+      "10",
+      "20",
+      "12"
+    ],
+    "options_hi": [
+      "15",
+      "10",
+      "20",
+      "12"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Sum 1 + 2 + 3 + 4 + 5 = (5×6)/2 = 15 triangles.",
+    "explanation_hi": "1 + 2 + 3 + 4 + 5 = 15 त्रिभुज।",
+    "shortcut_en": "Sum 1 + 2 + 3 + 4 + 5 = (5×6)/2 = 15 triangles.",
+    "shortcut_hi": "1 + 2 + 3 + 4 + 5 = 15 त्रिभुज।",
+    "formula_text": "n(n+1)/2",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Clocks",
+    "topic_name": "Right Angles in 12 Hours",
+    "difficulty": "easy",
+    "question_en": "How many times do the two hands of an analog clock form a 90° angle (right angle) in 12 hours?",
+    "question_hi": "12 घंटे में एक घड़ी की दोनों सुइयां कितनी बार 90° का समकोण बनाती हैं?",
+    "options_en": [
+      "24 times",
+      "11 times",
+      "44 times",
+      "22 times"
+    ],
+    "options_hi": [
+      "24 बार",
+      "11 बार",
+      "44 बार",
+      "22 बार"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Twice per hour normally (24), minus 2 overlaps around 3:00 and 9:00 = 22 times.",
+    "explanation_hi": "प्रत्येक 12 घंटे में 22 बार (3 व 9 बजे पर उभयनिष्ठ समकोण घटते हैं)।",
+    "shortcut_en": "Twice per hour normally (24), minus 2 overlaps around 3:00 and 9:00 = 22 times.",
+    "shortcut_hi": "प्रत्येक 12 घंटे में 22 बार (3 व 9 बजे पर उभयनिष्ठ समकोण घटते हैं)।",
+    "formula_text": "22 times per 12h",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Calendars",
+    "topic_name": "Identify Non-Leap Century Year",
+    "difficulty": "easy",
+    "question_en": "Which century year among 1600, 1800, 2000, and 2400 is NOT a leap year?",
+    "question_hi": "शताब्दी वर्षों 1600, 1800, 2000 व 2400 में से कौन सा वर्ष अधिवर्ष (Leap Year) नहीं है?",
+    "options_en": [
+      "2000",
+      "1800",
+      "2400",
+      "1600"
+    ],
+    "options_hi": [
+      "2000",
+      "1800",
+      "2400",
+      "1600"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Century years must be divisible by 400 to be leap years; 1800 is not divisible by 400.",
+    "explanation_hi": "शताब्दी वर्ष 400 से विभाज्य होने पर ही लीप वर्ष होता है; 1800 अपूर्णतः भाज्य नहीं है।",
+    "shortcut_en": "Century years must be divisible by 400 to be leap years; 1800 is not divisible by 400.",
+    "shortcut_hi": "शताब्दी वर्ष 400 से विभाज्य होने पर ही लीप वर्ष होता है; 1800 अपूर्णतः भाज्य नहीं है।",
+    "formula_text": "Century % 400 === 0",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Dice & Cubes",
+    "topic_name": "Zero Faces Painted Small Cubes",
+    "difficulty": "easy",
+    "question_en": "A solid 4 cm cube painted blue on all sides is cut into 64 identical 1 cm cubes. How many small cubes have ZERO faces painted?",
+    "question_hi": "4 सेमी के नीले रंगे घन को 1 सेमी के 64 छोटे घनों में काटा गया। कितने घनों पर एक भी फलक रंगा नहीं होगा?",
+    "options_en": [
+      "24",
+      "16",
+      "8",
+      "12"
+    ],
+    "options_hi": [
+      "24",
+      "16",
+      "8",
+      "12"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Unpainted inner core = (n - 2)³ = (4 - 2)³ = 2³ = 8.",
+    "explanation_hi": "बिना रंगे भीतरी घन = (n - 2)³ = 2³ = 8।",
+    "shortcut_en": "Unpainted inner core = (n - 2)³ = (4 - 2)³ = 2³ = 8.",
+    "shortcut_hi": "बिना रंगे भीतरी घन = (n - 2)³ = 2³ = 8।",
+    "formula_text": "(n - 2)³",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Counting Figures",
+    "topic_name": "Squares in 3x3 Grid",
+    "difficulty": "easy",
+    "question_en": "How many total squares (of all sizes) are contained in a standard 3 × 3 grid?",
+    "question_hi": "एक 3 × 3 वर्गाकार ग्रिड में कुल कितने वर्ग (सभी आकारों के) होंगे?",
+    "options_en": [
+      "14",
+      "9",
+      "13",
+      "16"
+    ],
+    "options_hi": [
+      "14",
+      "9",
+      "13",
+      "16"
+    ],
+    "correct_option": 0,
+    "explanation_en": "1² + 2² + 3² = 1 + 4 + 9 = 14 squares.",
+    "explanation_hi": "1² + 2² + 3² = 1 + 4 + 9 = 14 वर्ग।",
+    "shortcut_en": "1² + 2² + 3² = 1 + 4 + 9 = 14 squares.",
+    "shortcut_hi": "1² + 2² + 3² = 1 + 4 + 9 = 14 वर्ग।",
+    "formula_text": "Σ k²",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Syllogism",
+    "topic_name": "Some A are B, No B is C",
+    "difficulty": "easy",
+    "question_en": "Statements: Some cats are dogs. No dog is a lion. Valid Conclusion:",
+    "question_hi": "कथन: कुछ बिल्लियाँ कुत्ते हैं। कोई कुत्ता शेर नहीं है। सही निष्कर्ष चुनिए:",
+    "options_en": [
+      "No cat is a lion",
+      "All lions are cats",
+      "All dogs are cats",
+      "Some cats are definitely NOT lions"
+    ],
+    "options_hi": [
+      "कोई बिल्ली शेर नहीं है",
+      "सभी शेर बिल्लियाँ हैं",
+      "सभी कुत्ते बिल्लियाँ हैं",
+      "कुछ बिल्लियाँ निश्चित रूप से शेर नहीं हैं"
+    ],
+    "correct_option": 3,
+    "explanation_en": "The cats that are dogs cannot be lions -> Some cats are not lions.",
+    "explanation_hi": "वे बिल्लियाँ जो कुत्ते हैं, शेर नहीं हो सकतीं => कुछ बिल्लियाँ शेर नहीं हैं।",
+    "shortcut_en": "The cats that are dogs cannot be lions -> Some cats are not lions.",
+    "shortcut_hi": "वे बिल्लियाँ जो कुत्ते हैं, शेर नहीं हो सकतीं => कुछ बिल्लियाँ शेर नहीं हैं।",
+    "formula_text": "Some + No => Some not",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Mirror & Water Image",
+    "topic_name": "Water Image Clock 04:15",
+    "difficulty": "easy",
+    "question_en": "A clock reads 04:15. What approximate time does its HORIZONTAL water image show?",
+    "question_hi": "एक घड़ी में 04:15 बज रहे हैं। इसके क्षैतिज जल प्रतिबिंब (Water Image) में लगभग क्या समय दिखेगा?",
+    "options_en": [
+      "02:15",
+      "07:45",
+      "01:15",
+      "02:45"
+    ],
+    "options_hi": [
+      "02:15",
+      "07:45",
+      "01:15",
+      "02:45"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Subtract from 18:30 -> 18:30 - 04:15 = 14:15 = 02:15.",
+    "explanation_hi": "18:30 - 04:15 = 14:15 अर्थात 02:15।",
+    "shortcut_en": "Subtract from 18:30 -> 18:30 - 04:15 = 14:15 = 02:15.",
+    "shortcut_hi": "18:30 - 04:15 = 14:15 अर्थात 02:15।",
+    "formula_text": "18:30 - T",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Dice & Cubes",
+    "topic_name": "Adjacent Common Face Single Spin",
+    "difficulty": "easy",
+    "question_en": "Two positions of a dice show faces (1, 2, 3) and (1, 5, 6). Which face is opposite to 1?",
+    "question_hi": "एक पासे की दो स्थितियों में (1, 2, 3) व (1, 5, 6) दिखते हैं। अंक 1 के विपरीत कौन सा अंक होगा?",
+    "options_en": [
+      "2",
+      "4",
+      "5",
+      "6"
+    ],
+    "options_hi": [
+      "2",
+      "4",
+      "5",
+      "6"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Since 2, 3, 5, 6 all appear adjacent to 1, the only remaining hidden number is 4.",
+    "explanation_hi": "2, 3, 5, 6 सभी 1 के संलग्न हैं, अतः विपरीत फलक 4 होगा।",
+    "shortcut_en": "Since 2, 3, 5, 6 all appear adjacent to 1, the only remaining hidden number is 4.",
+    "shortcut_hi": "2, 3, 5, 6 सभी 1 के संलग्न हैं, अतः विपरीत फलक 4 होगा।",
+    "formula_text": "Hidden number opposite common face",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Counting Figures",
+    "topic_name": "Rectangles in 2x2 Grid",
+    "difficulty": "easy",
+    "question_en": "How many TOTAL rectangles (including squares) exist in a 2 × 2 square grid?",
+    "question_hi": "एक 2 × 2 ग्रिड में कुल कितने आयत (वर्गों सहित) होते हैं?",
+    "options_en": [
+      "5",
+      "8",
+      "9",
+      "4"
+    ],
+    "options_hi": [
+      "5",
+      "8",
+      "9",
+      "4"
+    ],
+    "correct_option": 2,
+    "explanation_en": "(1+2) × (1+2) = 3 × 3 = 9 rectangles.",
+    "explanation_hi": "(1+2) × (1+2) = 9 आयत।",
+    "shortcut_en": "(1+2) × (1+2) = 3 × 3 = 9 rectangles.",
+    "shortcut_hi": "(1+2) × (1+2) = 9 आयत।",
+    "formula_text": "(Σr)(Σc)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Calendars",
+    "topic_name": "Ordinary Year Jan 1 to Dec 31",
+    "difficulty": "easy",
+    "question_en": "In a non-leap (ordinary) year, if 1st January is a Friday, what day is 31st December of the SAME year?",
+    "question_hi": "किसी साधारण (अ-लीप) वर्ष में यदि 1 जनवरी को शुक्रवार है, तो उसी वर्ष 31 दिसंबर को कौन सा दिन होगा?",
+    "options_en": [
+      "Saturday",
+      "Thursday",
+      "Sunday",
+      "Friday"
+    ],
+    "options_hi": [
+      "शनिवार",
+      "गुरुवार",
+      "रविवार",
+      "शुक्रवार"
+    ],
+    "correct_option": 3,
+    "explanation_en": "An ordinary year starts and ends on the exact same weekday (365 - 1 = 364 days = exact 52 weeks).",
+    "explanation_hi": "साधारण वर्ष का पहला और अंतिम दिन सदैव समान होता है => शुक्रवार।",
+    "shortcut_en": "An ordinary year starts and ends on the exact same weekday (365 - 1 = 364 days = exact 52 weeks).",
+    "shortcut_hi": "साधारण वर्ष का पहला और अंतिम दिन सदैव समान होता है => शुक्रवार।",
+    "formula_text": "364 % 7 = 0",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Venn Diagram",
+    "topic_name": "India Uttar Pradesh Lucknow Containment",
+    "difficulty": "easy",
+    "question_en": "Which Venn diagram correctly models \"Lucknow\", \"Uttar Pradesh\", and \"India\"?",
+    "question_hi": "\"लखनऊ\", \"उत्तर प्रदेश\" व \"भारत\" के लिए सही वेन आरेख कैसा होगा?",
+    "options_en": [
+      "Two overlapping circles",
+      "Three concentric circles: Lucknow inside Uttar Pradesh inside India",
+      "Three separate circles",
+      "Lucknow overlapping India only"
+    ],
+    "options_hi": [
+      "दो काटते वृत्त",
+      "तीन संकेंद्री वृत्त: भारत के अंदर उत्तर प्रदेश के अंदर लखनऊ",
+      "तीन अलग वृत्त",
+      "केवल आंशिक ओवरलैप"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Lucknow ⊂ Uttar Pradesh ⊂ India -> 3 nested concentric circles.",
+    "explanation_hi": "लखनऊ ⊂ उत्तर प्रदेश ⊂ भारत => तीन संकेंद्री वृत्त।",
+    "shortcut_en": "Lucknow ⊂ Uttar Pradesh ⊂ India -> 3 nested concentric circles.",
+    "shortcut_hi": "लखनऊ ⊂ उत्तर प्रदेश ⊂ भारत => तीन संकेंद्री वृत्त।",
+    "formula_text": "Strict hierarchy containment",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Clocks",
+    "topic_name": "Angle Between Hands at 07:20",
+    "difficulty": "moderate",
+    "question_en": "Calculate the smaller angle between the hour hand and minute hand at 07:20.",
+    "question_hi": "07:20 बजे घड़ी की घंटे व मिनट की सुइयों के बीच छोटा कोण ज्ञात कीजिए।",
+    "options_en": [
+      "100°",
+      "110°",
+      "90°",
+      "120°"
+    ],
+    "options_hi": [
+      "100°",
+      "110°",
+      "90°",
+      "120°"
+    ],
+    "correct_option": 0,
+    "explanation_en": "|30H - 5.5M| = |30(7) - 5.5(20)| = |210 - 110| = 100°.",
+    "explanation_hi": "|30H - 11M/2| = |210 - 110| = 100°।",
+    "shortcut_en": "|30H - 5.5M| = |30(7) - 5.5(20)| = |210 - 110| = 100°.",
+    "shortcut_hi": "|30H - 11M/2| = |210 - 110| = 100°।",
+    "formula_text": "|30H - 5.5M|",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Clocks",
+    "topic_name": "Exact Minute Hands Coincide Between 3 and 4",
+    "difficulty": "moderate",
+    "question_en": "Between 3 o'clock and 4 o'clock, at exactly how many minutes past 3 do the hour and minute hands coincide (0°)?",
+    "question_hi": "3 से 4 बजे के बीच ठीक किस समय पर घड़ी की दोनों सुइयां आपस में मिलती हैं (0° बनाती हैं)?",
+    "options_en": [
+      "15 min past 3",
+      "16 6/11 min past 3",
+      "16 4/11 min past 3",
+      "17 3/11 min past 3"
+    ],
+    "options_hi": [
+      "3:15",
+      "3:16 6/11",
+      "3 बजकर 16 4/11 मिनट",
+      "3:17 3/11"
+    ],
+    "correct_option": 2,
+    "explanation_en": "M = (60/11) × H = 180/11 = 16 4/11 minutes past 3.",
+    "explanation_hi": "M = (60/11) × 3 = 180/11 = 16 4/11 मिनट पर।",
+    "shortcut_en": "M = (60/11) × H = 180/11 = 16 4/11 minutes past 3.",
+    "shortcut_hi": "M = (60/11) × 3 = 180/11 = 16 4/11 मिनट पर।",
+    "formula_text": "M = (60/11)·H",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Calendars",
+    "topic_name": "Exact Day of Historic Date 15 Aug 1947",
+    "difficulty": "moderate",
+    "question_en": "What day of the week fell on 15th August 1947?",
+    "question_hi": "15 अगस्त 1947 को सप्ताह का कौन सा दिन था?",
+    "options_en": [
+      "Thursday",
+      "Saturday",
+      "Wednesday",
+      "Friday"
+    ],
+    "options_hi": [
+      "गुरुवार",
+      "शनिवार",
+      "बुधवार",
+      "शुक्रवार"
+    ],
+    "correct_option": 3,
+    "explanation_en": "1600(0) + 300(1) + 46 yrs (11 leap + 35 ord = 57 ≡ 1) + Aug 15 days (Jan3+Feb0+Mar3+Apr2+May3+Jun2+Jul3+15 = 31 ≡ 3) -> Total = 0+1+1+3 = 5 -> Friday.",
+    "explanation_hi": "विषम दिन = 0+1+1+3 = 5 => शुक्रवार (Friday)।",
+    "shortcut_en": "1600(0) + 300(1) + 46 yrs (11 leap + 35 ord = 57 ≡ 1) + Aug 15 days (Jan3+Feb0+Mar3+Apr2+May3+Jun2+Jul3+15 = 31 ≡ 3) -> Total = 0+1+1+3 = 5 ",
+    "shortcut_hi": "विषम दिन = 0+1+1+3 = 5 => शुक्रवार (Friday)।",
+    "formula_text": "Odd days method",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Calendars",
+    "topic_name": "Repeat Calendar Year Non-Leap 2019",
+    "difficulty": "moderate",
+    "question_en": "Which future calendar year will have the EXACT same calendar (same dates on same weekdays) as the year 2019?",
+    "question_hi": "वर्ष 2019 के समान पूरा कैलेंडर (समान तिथियों पर समान दिन) आगामी किस वर्ष में फिर आएगा?",
+    "options_en": [
+      "2025",
+      "2030",
+      "2031",
+      "2026"
+    ],
+    "options_hi": [
+      "2025",
+      "2030",
+      "2031",
+      "2026"
+    ],
+    "correct_option": 1,
+    "explanation_en": "2019 % 4 = 3 -> Leap + 3 years repeat cleanly after +11 years -> 2019 + 11 = 2030.",
+    "explanation_hi": "लीप वर्ष + 3 (2019) का कैलेंडर 11 वर्ष बाद अर्थात् 2030 में दोहराता है।",
+    "shortcut_en": "2019 % 4 = 3 -> Leap + 3 years repeat cleanly after +11 years -> 2019 + 11 = 2030.",
+    "shortcut_hi": "लीप वर्ष + 3 (2019) का कैलेंडर 11 वर्ष बाद अर्थात् 2030 में दोहराता है।",
+    "formula_text": "Rem 3 => +11 years",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Dice & Cubes",
+    "topic_name": "Two Dice One Common Rotate Rule",
+    "difficulty": "moderate",
+    "question_en": "Two views of a single die show: View 1 = (Top 4, Front 2, Right 6); View 2 = (Top 3, Front 6, Right 5). What number is on the face opposite to 2?",
+    "question_hi": "एक पासे की दो स्थितियां: स्थिति 1 (4, 2, 6) व स्थिति 2 (3, 6, 5) हैं। अंक 2 के विपरीत कौन सा अंक होगा?",
+    "options_en": [
+      "5",
+      "3",
+      "1",
+      "4"
+    ],
+    "options_hi": [
+      "5",
+      "3",
+      "1",
+      "4"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Clockwise from common 6 -> View 1: 6 -> 2 -> 4; View 2: 6 -> 5 -> 3 -> matching pairs: 2<->5 and 4<->3 -> opposite 2 is 5.",
+    "explanation_hi": "उभयनिष्ठ 6 से दक्षिणावर्त घूमने पर 6-2-4 व 6-5-3 => 2 के विपरीत 5 है।",
+    "shortcut_en": "Clockwise from common 6 -> View 1: 6 -> 2 -> 4; View 2: 6 -> 5 -> 3 -> matching pairs: 2<->5 and 4<->3 -> opposite 2 is 5.",
+    "shortcut_hi": "उभयनिष्ठ 6 से दक्षिणावर्त घूमने पर 6-2-4 व 6-5-3 => 2 के विपरीत 5 है।",
+    "formula_text": "Clockwise trace from common face",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Dice & Cubes",
+    "topic_name": "Unfolded Cube Net Opposite Check",
+    "difficulty": "moderate",
+    "question_en": "In a standard T-shaped unfolded net of a cube with vertical strip 1-2-3-4 and side flaps 5 (left of 2) and 6 (right of 2), which face lies opposite to 1?",
+    "question_hi": "एक खुले पासे के जाल में ऊर्ध्वाधर पट्टी 1-2-3-4 है तथा 2 के बाएं 5 व दाएं 6 है। मोड़ने पर 1 के विपरीत कौन सा फलक आएगा?",
+    "options_en": [
+      "4",
+      "5",
+      "6",
+      "3"
+    ],
+    "options_hi": [
+      "4",
+      "5",
+      "6",
+      "3"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Alternate faces in a straight strip of 4 are opposite: 1<->3, 2<->4, and 5<->6.",
+    "explanation_hi": "सीधी पट्टी में एक छोड़कर एक फलक विपरीत होते हैं => 1 के विपरीत 3।",
+    "shortcut_en": "Alternate faces in a straight strip of 4 are opposite: 1<->3, 2<->4, and 5<->6.",
+    "shortcut_hi": "सीधी पट्टी में एक छोड़कर एक फलक विपरीत होते हैं => 1 के विपरीत 3।",
+    "formula_text": "Alternate faces in linear strip",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Counting Figures",
+    "topic_name": "Triangles Inside Square Both Diagonals",
+    "difficulty": "moderate",
+    "question_en": "A large square has both diagonals drawn, PLUS both horizontal and vertical midlines dividing it into 8 small right triangles meeting at the center. How many TOTAL triangles exist in this figure?",
+    "question_hi": "एक वर्ग में दोनों विकर्ण व दोनों मध्य-रेखाएं खींची जाती हैं जिससे केंद्र पर 8 छोटे त्रिभुज बनते हैं। इस आकृति में कुल कितने त्रिभुज हैं?",
+    "options_en": [
+      "8",
+      "16",
+      "12",
+      "20"
+    ],
+    "options_hi": [
+      "8",
+      "16",
+      "12",
+      "20"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Count parts meeting at center = 8 -> Total triangles = 2 × 8 = 16.",
+    "explanation_hi": "केंद्र पर मिलने वाले खंड = 8 => कुल त्रिभुज = 2 × 8 = 16।",
+    "shortcut_en": "Count parts meeting at center = 8 -> Total triangles = 2 × 8 = 16.",
+    "shortcut_hi": "केंद्र पर मिलने वाले खंड = 8 => कुल त्रिभुज = 2 × 8 = 16।",
+    "formula_text": "2 × base segments",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Counting Figures",
+    "topic_name": "Squares in 4x5 Rectangle Grid",
+    "difficulty": "moderate",
+    "question_en": "Count the total number of squares inside a 4 × 5 rectangular grid.",
+    "question_hi": "एक 4 × 5 आयताकार ग्रिड में कुल कितने वर्ग होंगे?",
+    "options_en": [
+      "20",
+      "30",
+      "40",
+      "50"
+    ],
+    "options_hi": [
+      "20",
+      "30",
+      "40",
+      "50"
+    ],
+    "correct_option": 2,
+    "explanation_en": "4×5 + 3×4 + 2×3 + 1×2 = 20 + 12 + 6 + 2 = 40.",
+    "explanation_hi": "4×5 + 3×4 + 2×3 + 1×2 = 20 + 12 + 6 + 2 = 40 वर्ग।",
+    "shortcut_en": "4×5 + 3×4 + 2×3 + 1×2 = 20 + 12 + 6 + 2 = 40.",
+    "shortcut_hi": "4×5 + 3×4 + 2×3 + 1×2 = 20 + 12 + 6 + 2 = 40 वर्ग।",
+    "formula_text": "Σ (m-k)(n-k)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Syllogism",
+    "topic_name": "Either-Or Complementary Pair",
+    "difficulty": "moderate",
+    "question_en": "Statements: Some books are novels. Some novels are poems. Conclusions: I. Some books are poems. II. No book is a poem.",
+    "question_hi": "कथन: कुछ किताबें उपन्यास हैं। कुछ उपन्यास कविताएं हैं। निष्कर्ष: I. कुछ किताबें कविताएं हैं। II. कोई किताब कविता नहीं है।",
+    "options_en": [
+      "Either Conclusion I or Conclusion II follows",
+      "Neither I nor II follows",
+      "Only Conclusion I follows",
+      "Both I and II follow"
+    ],
+    "options_hi": [
+      "या तो निष्कर्ष I या II अनुसरण करता है",
+      "न I न II",
+      "केवल I",
+      "दोनों I व II"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Neither is individually definite, and \"Some\" + \"No\" form a complementary Either-Or pair.",
+    "explanation_hi": "\"कुछ\" व \"कोई नहीं\" का पूरक युग्म होने से या तो I या II अनुसरण करता है।",
+    "shortcut_en": "Neither is individually definite, and \"Some\" + \"No\" form a complementary Either-Or pair.",
+    "shortcut_hi": "\"कुछ\" व \"कोई नहीं\" का पूरक युग्म होने से या तो I या II अनुसरण करता है।",
+    "formula_text": "Some + No complementary pair",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Clocks",
+    "topic_name": "Faulty Fast/Slow Clock True Time",
+    "difficulty": "moderate",
+    "question_en": "A faulty clock gains 5 minutes every hour. It was set right at 8:00 AM on Monday. What actual true time will it be when the faulty clock shows 09:00 PM on the SAME day?",
+    "question_hi": "एक खराब घड़ी प्रति घंटे 5 मिनट तेज हो जाती है। सोमवार सुबह 8:00 बजे इसे सही मिलाया गया। उसी दिन जब यह घड़ी रात 9:00 बजाएगी, तब वास्तविक सही समय क्या होगा?",
+    "options_en": [
+      "08:05 PM",
+      "07:55 PM",
+      "08:00 PM",
+      "08:15 PM"
+    ],
+    "options_hi": [
+      "08:05 PM",
+      "07:55 PM",
+      "08:00 PM",
+      "08:15 PM"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Faulty clock elapsed = 13 hours (8 AM to 9 PM). Faulty runs at 65 min/60 min = 13/12 speed. True hours = 13 × (12/13) = 12 hours -> 8 AM + 12 h = 08:00 PM.",
+    "explanation_hi": "खराब घड़ी की 13 घंटों की चाल = वास्तविक 12 घंटे => 8 AM + 12 घंटे = 08:00 PM।",
+    "shortcut_en": "Faulty clock elapsed = 13 hours (8 AM to 9 PM). Faulty runs at 65 min/60 min = 13/12 speed. True hours = 13 × (12/13) = 12 hours -> 8 AM + 1",
+    "shortcut_hi": "खराब घड़ी की 13 घंटों की चाल = वास्तविक 12 घंटे => 8 AM + 12 घंटे = 08:00 PM।",
+    "formula_text": "True = Faulty × (60 / 65)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Dice & Cubes",
+    "topic_name": "1-Face Painted Count 6x6x6",
+    "difficulty": "moderate",
+    "question_en": "A 6 cm cube is painted green on all faces and cut into 216 small 1 cm cubes. How many small cubes have ONLY ONE face painted?",
+    "question_hi": "6 सेमी घन को सभी ओर हरा रंग कर 216 छोटे 1 सेमी घनों में काटा गया। ठीक 1 फलक रंगे कितने घन होंगे?",
+    "options_en": [
+      "64",
+      "48",
+      "96",
+      "128"
+    ],
+    "options_hi": [
+      "64",
+      "48",
+      "96",
+      "128"
+    ],
+    "correct_option": 2,
+    "explanation_en": "1-face painted = 6(n - 2)² = 6 × 4² = 6 × 16 = 96.",
+    "explanation_hi": "1 फलक रंगे घन = 6(6 - 2)² = 6 × 16 = 96।",
+    "shortcut_en": "1-face painted = 6(n - 2)² = 6 × 4² = 6 × 16 = 96.",
+    "shortcut_hi": "1 फलक रंगे घन = 6(6 - 2)² = 6 × 16 = 96।",
+    "formula_text": "6(n - 2)²",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Calendars",
+    "topic_name": "Exact Days Between Dates Same Year",
+    "difficulty": "moderate",
+    "question_en": "If 12th March 2024 was a Tuesday, what day was 18th May 2024?",
+    "question_hi": "यदि 12 मार्च 2024 को मंगलवार था, तो 18 मई 2024 को कौन सा दिन था?",
+    "options_en": [
+      "Saturday",
+      "Friday",
+      "Sunday",
+      "Thursday"
+    ],
+    "options_hi": [
+      "शनिवार",
+      "शुक्रवार",
+      "रविवार",
+      "गुरुवार"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Remaining March = 19 days, April = 30 days, May = 18 days -> Total = 67 days -> 67 mod 7 = 4 -> Tuesday + 4 = Saturday.",
+    "explanation_hi": "कुल दिन = 19 + 30 + 18 = 67 => 67 % 7 = 4 => मंगलवार + 4 = शनिवार।",
+    "shortcut_en": "Remaining March = 19 days, April = 30 days, May = 18 days -> Total = 67 days -> 67 mod 7 = 4 -> Tuesday + 4 = Saturday.",
+    "shortcut_hi": "कुल दिन = 19 + 30 + 18 = 67 => 67 % 7 = 4 => मंगलवार + 4 = शनिवार।",
+    "formula_text": "Sum exact day gap mod 7",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Clocks",
+    "topic_name": "Reflex Angle at 10:25",
+    "difficulty": "moderate",
+    "question_en": "Find the REFLEX angle (greater than 180°) between the hands of a clock at 10:25.",
+    "question_hi": "10:25 बजे घड़ी की सुइयों के बीच वृहत कोण (Reflex Angle > 180°) ज्ञात कीजिए।",
+    "options_en": [
+      "162.5°",
+      "197.5°",
+      "192.5°",
+      "202.5°"
+    ],
+    "options_hi": [
+      "162.5°",
+      "197.5°",
+      "192.5°",
+      "202.5°"
+    ],
+    "correct_option": 1,
+    "explanation_en": "|30(10) - 5.5(25)| = |300 - 137.5| = 162.5°. Reflex = 360° - 162.5° = 197.5°.",
+    "explanation_hi": "छोटा कोण = |300 - 137.5| = 162.5° => वृहत कोण = 360° - 162.5° = 197.5°।",
+    "shortcut_en": "|30(10) - 5.5(25)| = |300 - 137.5| = 162.5°. Reflex = 360° - 162.5° = 197.5°.",
+    "shortcut_hi": "छोटा कोण = |300 - 137.5| = 162.5° => वृहत कोण = 360° - 162.5° = 197.5°।",
+    "formula_text": "360° - |30H - 5.5M|",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Counting Figures",
+    "topic_name": "Stacked 3-Layer Triangle Pyramid",
+    "difficulty": "moderate",
+    "question_en": "A symmetric triangle is sliced horizontally by 2 parallel lines into 3 horizontal tiers, AND has 3 line segments drawn from top vertex to base splitting the base into 4 segments. Find the TOTAL number of triangles.",
+    "question_hi": "एक त्रिभुज को 2 समांतर क्षैतिज रेखाओं द्वारा 3 स्तरों में काटा गया तथा शीर्ष से आधार पर 3 रेखाएं खींची गईं (4 आधार खंड)। कुल कितने त्रिभुज हैं?",
+    "options_en": [
+      "10",
+      "20",
+      "24",
+      "30"
+    ],
+    "options_hi": [
+      "10",
+      "20",
+      "24",
+      "30"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Each tier has 1+2+3+4 = 10 triangles -> 3 horizontal tiers × 10 = 30 triangles.",
+    "explanation_hi": "प्रत्येक क्षैतिज आधार पर 10 त्रिभुज × 3 आधार = 30 त्रिभुज।",
+    "shortcut_en": "Each tier has 1+2+3+4 = 10 triangles -> 3 horizontal tiers × 10 = 30 triangles.",
+    "shortcut_hi": "प्रत्येक क्षैतिज आधार पर 10 त्रिभुज × 3 आधार = 30 त्रिभुज।",
+    "formula_text": "Tiers × n(n+1)/2",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Syllogism",
+    "topic_name": "Possibility Case All Some",
+    "difficulty": "moderate",
+    "question_en": "Statements: Some rivers are lakes. All lakes are oceans. Conclusion I: All rivers being oceans IS A POSSIBILITY. Conclusion II: At least some oceans are rivers.",
+    "question_hi": "कथन: कुछ नदियाँ झीलें हैं। सभी झीलें महासागर हैं। निष्कर्ष I: सभी नदियों के महासागर होने की संभावना है। II: कम से कम कुछ महासागर नदियाँ हैं।",
+    "options_en": [
+      "Only I follows",
+      "Only II follows",
+      "Both Conclusions I and II follow",
+      "Neither I nor II follows"
+    ],
+    "options_hi": [
+      "केवल I",
+      "केवल II",
+      "निष्कर्ष I और II दोनों अनुसरण करते हैं",
+      "कोई नहीं"
+    ],
+    "correct_option": 2,
+    "explanation_en": "There is no negative restriction preventing all rivers from fitting inside oceans (I true), and river∩lake implies ocean∩river (II true).",
+    "explanation_hi": "कोई नकारात्मक प्रतिबंध न होने से संभावना सत्य है (I) तथा कुछ नदियाँ महासागर अवश्य हैं (II)।",
+    "shortcut_en": "There is no negative restriction preventing all rivers from fitting inside oceans (I true), and river∩lake implies ocean∩river (II true).",
+    "shortcut_hi": "कोई नकारात्मक प्रतिबंध न होने से संभावना सत्य है (I) तथा कुछ नदियाँ महासागर अवश्य हैं (II)।",
+    "formula_text": "Unrestricted possibility + overlap",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Paper Folding & Cutting",
+    "topic_name": "Square Folded Twice Quarter Corner Punch",
+    "difficulty": "moderate",
+    "question_en": "A square sheet of paper is folded cleanly in half top-to-bottom and then left-to-right into a quarter square. One circular hole is punched right on the central corner where all 4 folded corners meet. When unfolded fully, what appears?",
+    "question_hi": "एक वर्गाकार कागज को दो बार आधा मोड़कर चौथाई बनाया जाता है और केंद्र वाले कोने पर एक गोल छेद किया जाता है। पूरा खोलने पर कागज पर कितने छेद दिखेंगे?",
+    "options_en": [
+      "4 separate holes",
+      "1 large center hole",
+      "2 holes",
+      "8 holes"
+    ],
+    "options_hi": [
+      "4 अलग छेद",
+      "केंद्र में 1 बड़ा गोल छेद",
+      "2 छेद",
+      "8 छेद"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Punching a hole at the corner where all four folded layers meet merges all quadrants into a single central hole on unfolding.",
+    "explanation_hi": "केंद्र वाले कोने पर सभी 4 परतें मिलने से खोलने पर ठीक बीच में केवल 1 बड़ा छेद बनता है।",
+    "shortcut_en": "Punching a hole at the corner where all four folded layers meet merges all quadrants into a single central hole on unfolding.",
+    "shortcut_hi": "केंद्र वाले कोने पर सभी 4 परतें मिलने से खोलने पर ठीक बीच में केवल 1 बड़ा छेद बनता है।",
+    "formula_text": "Corner punch merges at symmetry center",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Clocks",
+    "topic_name": "Straight Line Opposite 180 Between 2 and 3",
+    "difficulty": "moderate",
+    "question_en": "At what exact time between 2 PM and 3 PM do the hands of a clock point in OPPOSITE directions (180°)?",
+    "question_hi": "दोपहर 2 से 3 बजे के बीच ठीक किस समय घड़ी की दोनों सुइयां विपरीत दिशा में (180°) होंगी?",
+    "options_en": [
+      "40 min past 2",
+      "42 6/11 min past 2",
+      "45 5/11 min past 2",
+      "43 7/11 min past 2"
+    ],
+    "options_hi": [
+      "2:40",
+      "2:42 6/11",
+      "2:45 5/11",
+      "2 बजकर 43 7/11 मिनट"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Since H = 2 (< 6), M = (60/11)(H + 6) = (60/11) × 8 = 480/11 = 43 7/11 min past 2.",
+    "explanation_hi": "H < 6 हेतु M = (60/11)(2 + 6) = 480/11 = 43 7/11 मिनट।",
+    "shortcut_en": "Since H = 2 (< 6), M = (60/11)(H + 6) = (60/11) × 8 = 480/11 = 43 7/11 min past 2.",
+    "shortcut_hi": "H < 6 हेतु M = (60/11)(2 + 6) = 480/11 = 43 7/11 मिनट।",
+    "formula_text": "(60/11)(H ± 6)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Dice & Cubes",
+    "topic_name": "3-Face Painted Corner Cubes",
+    "difficulty": "moderate",
+    "question_en": "A 7 cm × 7 cm × 7 cm cube is painted red on all 6 faces and sliced into 343 unit cubes. How many unit cubes have AT LEAST TWO faces painted?",
+    "question_hi": "7 सेमी घन को सभी 6 फलकों पर लाल रंग कर 343 घनों में काटा गया। कम से कम 2 रंगे फलक वाले कुल कितने घन होंगे?",
+    "options_en": [
+      "68",
+      "60",
+      "72",
+      "56"
+    ],
+    "options_hi": [
+      "68",
+      "60",
+      "72",
+      "56"
+    ],
+    "correct_option": 0,
+    "explanation_en": "2-face + 3-face = 12(7 - 2) + 8 = 60 + 8 = 68.",
+    "explanation_hi": "2-फलक (12×5=60) + 3-फलक (8 कोने) = 68 घन।",
+    "shortcut_en": "2-face + 3-face = 12(7 - 2) + 8 = 60 + 8 = 68.",
+    "shortcut_hi": "2-फलक (12×5=60) + 3-फलक (8 कोने) = 68 घन।",
+    "formula_text": "12(n-2) + 8",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Calendars",
+    "topic_name": "Count Leap Years in 100 vs 400 Years",
+    "difficulty": "moderate",
+    "question_en": "How many TOTAL leap years occur in a span of 400 consecutive calendar years (Years 1 to 400)?",
+    "question_hi": "लगातार 400 वर्षों (वर्ष 1 से 400) की अवधि में कुल कितने लीप वर्ष (अधिवर्ष) होते हैं?",
+    "options_en": [
+      "100",
+      "97",
+      "96",
+      "98"
+    ],
+    "options_hi": [
+      "100",
+      "97",
+      "96",
+      "98"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Every 100 years has 24 leap years except the 4th century (divisible by 400) adds 1 -> 24×4 + 1 = 97.",
+    "explanation_hi": "प्रथम 3 शताब्दियों में 24-24 तथा चौथी शताब्दी (400 से भाज्य) में 25 => 24×4 + 1 = 97।",
+    "shortcut_en": "Every 100 years has 24 leap years except the 4th century (divisible by 400) adds 1 -> 24×4 + 1 = 97.",
+    "shortcut_hi": "प्रथम 3 शताब्दियों में 24-24 तथा चौथी शताब्दी (400 से भाज्य) में 25 => 24×4 + 1 = 97।",
+    "formula_text": "97 leap years per 400 yrs",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Syllogism",
+    "topic_name": "Only A Few Concept SSC/Bank",
+    "difficulty": "moderate",
+    "question_en": "Statements: Only a few laptops are tablets. All tablets are phones. Which conclusion is DEFINITELY TRUE?",
+    "question_hi": "कथन: केवल कुछ लैपटॉप टैबलेट हैं। सभी टैबलेट फोन हैं। निम्नलिखित में से कौन सा निष्कर्ष निश्चित रूप से सत्य है?",
+    "options_en": [
+      "All laptops are tablets",
+      "No phone is a laptop",
+      "Some phones are not laptops necessarily",
+      "Some laptops are phones AND Some laptops are not tablets"
+    ],
+    "options_hi": [
+      "सभी लैपटॉप टैबलेट हैं",
+      "कोई फोन लैपटॉप नहीं है",
+      "निश्चित कुछ फोन लैपटॉप नहीं हैं",
+      "कुछ लैपटॉप फोन हैं तथा कुछ लैपटॉप टैबलेट नहीं हैं"
+    ],
+    "correct_option": 3,
+    "explanation_en": "\"Only a few L are T\" means both \"Some L are T\" and \"Some L are not T\"; since all T are P, those L inside T are definitely P.",
+    "explanation_hi": "केवल कुछ L, T होने का अर्थ है कुछ L, T हैं और कुछ नहीं हैं; और सभी T, P होने से कुछ L निश्चित ही P हैं।",
+    "shortcut_en": "\"Only a few L are T\" means both \"Some L are T\" and \"Some L are not T\"; since all T are P, those L inside T are definitely P.",
+    "shortcut_hi": "केवल कुछ L, T होने का अर्थ है कुछ L, T हैं और कुछ नहीं हैं; और सभी T, P होने से कुछ L निश्चित ही P हैं।",
+    "formula_text": "Only a few = Some + Some not",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Counting Figures",
+    "topic_name": "Straight Lines Minimum Needed Grid",
+    "difficulty": "moderate",
+    "question_en": "What is the MINIMUM number of straight lines required to construct a closed 3 × 3 square grid containing 9 small unit squares?",
+    "question_hi": "9 छोटे इकाई वर्गों वाला एक बंद 3 × 3 ग्रिड बनाने हेतु न्यूनतम कितनी सीधी रेखाओं की आवश्यकता होगी?",
+    "options_en": [
+      "8",
+      "9",
+      "12",
+      "6"
+    ],
+    "options_hi": [
+      "8",
+      "9",
+      "12",
+      "6"
+    ],
+    "correct_option": 0,
+    "explanation_en": "4 horizontal lines + 4 vertical lines = 8 straight lines.",
+    "explanation_hi": "4 क्षैतिज + 4 ऊर्ध्वाधर = 8 सीधी रेखाएं।",
+    "shortcut_en": "4 horizontal lines + 4 vertical lines = 8 straight lines.",
+    "shortcut_hi": "4 क्षैतिज + 4 ऊर्ध्वाधर = 8 सीधी रेखाएं।",
+    "formula_text": "(r+1) + (c+1)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Dice & Cubes",
+    "topic_name": "Selective Opposite Face Painted 3x3x3",
+    "difficulty": "moderate",
+    "question_en": "Opposite pairs of faces on a 3 cm cube are painted: Top/Bottom Red, Front/Back Blue, Left/Right Green. When cut into 27 small 1 cm cubes, how many cubes have NO Red paint at all?",
+    "question_hi": "3 सेमी घन के ऊपर/नीचे लाल, आगे/पीछे नीला तथा दाएं/बाएं हरा रंग किया गया और 27 छोटे घनों में काटा गया। कितने छोटे घनों पर लाल रंग बिल्कुल नहीं होगा?",
+    "options_en": [
+      "18",
+      "9",
+      "8",
+      "12"
+    ],
+    "options_hi": [
+      "18",
+      "9",
+      "8",
+      "12"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Only the middle horizontal layer (3 × 3 = 9 cubes) touches neither Top nor Bottom -> 9 cubes.",
+    "explanation_hi": "केवल मध्य परत (3 × 3 = 9 घन) ऊपर व नीचे की लाल सतहों से दूर रहती है।",
+    "shortcut_en": "Only the middle horizontal layer (3 × 3 = 9 cubes) touches neither Top nor Bottom -> 9 cubes.",
+    "shortcut_hi": "केवल मध्य परत (3 × 3 = 9 घन) ऊपर व नीचे की लाल सतहों से दूर रहती है।",
+    "formula_text": "Middle layer = n × n",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Mirror & Water Image",
+    "topic_name": "Alphabet Symmetry Count Mirror",
+    "difficulty": "moderate",
+    "question_en": "How many CAPITAL English letters look IDENTICAL in a vertical mirror image (e.g., A, H, I...)?",
+    "question_hi": "अंग्रेजी वर्णमाला के कितने बड़े अक्षर (A से Z) ऊर्ध्वाधर दर्पण प्रतिबिंब में बिल्कुल समान दिखते हैं?",
+    "options_en": [
+      "9",
+      "12",
+      "11",
+      "10"
+    ],
+    "options_hi": [
+      "9",
+      "12",
+      "11",
+      "10"
+    ],
+    "correct_option": 2,
+    "explanation_en": "The 11 symmetric capital letters (vertical axis) are A, H, I, M, O, T, U, V, W, X, Y.",
+    "explanation_hi": "ऊर्ध्वाधर सममित 11 अक्षर: A, H, I, M, O, T, U, V, W, X, Y।",
+    "shortcut_en": "The 11 symmetric capital letters (vertical axis) are A, H, I, M, O, T, U, V, W, X, Y.",
+    "shortcut_hi": "ऊर्ध्वाधर सममित 11 अक्षर: A, H, I, M, O, T, U, V, W, X, Y।",
+    "formula_text": "Vertical reflection symmetry",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Clocks",
+    "topic_name": "Clock Time Elapsed Degree Minute Hand",
+    "difficulty": "moderate",
+    "question_en": "Through how many degrees does the HOUR hand rotate from 1:15 PM to 4:35 PM on the same afternoon?",
+    "question_hi": "उसी दोपहर 1:15 PM से 4:35 PM के बीच घंटे की सुई कुल कितने डिग्री घूमेगी?",
+    "options_en": [
+      "90°",
+      "110°",
+      "120°",
+      "100°"
+    ],
+    "options_hi": [
+      "90°",
+      "110°",
+      "120°",
+      "100°"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Elapsed time = 3 hrs 20 min = 200 minutes. Hour hand moves 0.5°/min -> 200 × 0.5° = 100°.",
+    "explanation_hi": "कुल समय = 200 मिनट; घंटे की सुई 0.5°/मिनट चलती है => 200 × 0.5° = 100°।",
+    "shortcut_en": "Elapsed time = 3 hrs 20 min = 200 minutes. Hour hand moves 0.5°/min -> 200 × 0.5° = 100°.",
+    "shortcut_hi": "कुल समय = 200 मिनट; घंटे की सुई 0.5°/मिनट चलती है => 200 × 0.5° = 100°।",
+    "formula_text": "Hour hand = 0.5°/min",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Calendars",
+    "topic_name": "Same Date Next Year +1 or +2",
+    "difficulty": "moderate",
+    "question_en": "If 10th March 2023 was a Friday, what day of the week was 10th March 2024 (remember 2024 is a leap year)?",
+    "question_hi": "यदि 10 मार्च 2023 को शुक्रवार था, तो 10 मार्च 2024 (अधिवर्ष) को सप्ताह का कौन सा दिन था?",
+    "options_en": [
+      "Saturday",
+      "Sunday",
+      "Monday",
+      "Friday"
+    ],
+    "options_hi": [
+      "शनिवार",
+      "रविवार",
+      "सोमवार",
+      "शुक्रवार"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Span includes 29th Feb 2024 -> +2 odd days -> Friday + 2 = Sunday.",
+    "explanation_hi": "इस अवधि में 29 फरवरी 2024 शामिल होने से +2 विषम दिन => शुक्रवार + 2 = रविवार।",
+    "shortcut_en": "Span includes 29th Feb 2024 -> +2 odd days -> Friday + 2 = Sunday.",
+    "shortcut_hi": "इस अवधि में 29 फरवरी 2024 शामिल होने से +2 विषम दिन => शुक्रवार + 2 = रविवार।",
+    "formula_text": "+2 when crossing Feb 29",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Clocks",
+    "topic_name": "Two Faulty Clocks Meet Same Time Again",
+    "difficulty": "hard",
+    "question_en": "Clock A gains 2 minutes per hour and Clock B loses 1 minute per hour. Both are synchronized at 12:00 Noon. After how many TRUE hours will the two clocks show the EXACT same reading (on a 12-hour analog dial) again?",
+    "question_hi": "घड़ी A प्रति घंटे 2 मिनट तेज व घड़ी B 1 मिनट धीमी चलती है। दोनों को दोपहर 12:00 बजे मिलाया गया। कितने वास्तविक घंटों बाद दोनों 12-घंटे वाली घड़ी में फिर समान समय दिखाएंगी?",
+    "options_en": [
+      "240 hours",
+      "120 hours",
+      "360 hours",
+      "480 hours"
+    ],
+    "options_hi": [
+      "240 घंटे",
+      "120 घंटे",
+      "360 घंटे",
+      "480 घंटे"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Relative divergence = 2 - (-1) = 3 minutes/hour. On a 12-hour dial they show the same time when divergence hits 12 hours = 720 minutes -> 720 / 3 = 240 hours (= 10 days).",
+    "explanation_hi": "सापेक्ष अंतर = 3 मिनट/घंटा; 12 घंटे (720 मिनट) का अंतर 720/3 = 240 घंटों बाद पूरा होगा।",
+    "shortcut_en": "Relative divergence = 2 - (-1) = 3 minutes/hour. On a 12-hour dial they show the same time when divergence hits 12 hours = 720 minutes -> 72",
+    "shortcut_hi": "सापेक्ष अंतर = 3 मिनट/घंटा; 12 घंटे (720 मिनट) का अंतर 720/3 = 240 घंटों बाद पूरा होगा।",
+    "formula_text": "720 min / (gain + loss)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Dice & Cubes",
+    "topic_name": "Cuboid 4x5x6 Cut Painted Counting",
+    "difficulty": "hard",
+    "question_en": "A wooden rectangular block of dimensions 4 cm × 5 cm × 6 cm is painted on all 6 faces and sliced into 1 cm unit cubes. How many unit cubes have EXACTLY ONE face painted?",
+    "question_hi": "4 सेमी × 5 सेमी × 6 सेमी के घनाभ को सभी ओर रंग कर 1 सेमी के 120 घनों में काटा गया। ठीक 1 फलक रंगे कितने घन होंगे?",
+    "options_en": [
+      "48",
+      "36",
+      "60",
+      "52"
+    ],
+    "options_hi": [
+      "48",
+      "36",
+      "60",
+      "52"
+    ],
+    "correct_option": 3,
+    "explanation_en": "1-face count = 2[(l-2)(b-2) + (b-2)(h-2) + (h-2)(l-2)] = 2[(2×3) + (3×4) + (4×2)] = 2(6 + 12 + 8) = 52.",
+    "explanation_hi": "2[(4-2)(5-2) + (5-2)(6-2) + (6-2)(4-2)] = 2(6 + 12 + 8) = 52।",
+    "shortcut_en": "1-face count = 2[(l-2)(b-2) + (b-2)(h-2) + (h-2)(l-2)] = 2[(2×3) + (3×4) + (4×2)] = 2(6 + 12 + 8) = 52.",
+    "shortcut_hi": "2[(4-2)(5-2) + (5-2)(6-2) + (6-2)(4-2)] = 2(6 + 12 + 8) = 52।",
+    "formula_text": "2Σ(a-2)(b-2)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Calendars",
+    "topic_name": "First Sunday of Month Century Rule",
+    "difficulty": "hard",
+    "question_en": "On which dates of October 2026 does a Sunday fall? (Hint: check 1st Oct 2026 = Thursday -> first Sunday is Oct 4).",
+    "question_hi": "अक्टूबर 2026 में रविवार किस-किस तिथि को पड़ेगा?",
+    "options_en": [
+      "3, 10, 17, 24 October",
+      "5, 12, 19, 26 October",
+      "4, 11, 18, 25 October",
+      "2, 9, 16, 23, 30 October"
+    ],
+    "options_hi": [
+      "3, 10, 17, 24 अक्टूबर",
+      "5, 12, 19, 26 अक्टूबर",
+      "4, 11, 18, 25 अक्टूबर",
+      "2, 9, 16, 23, 30 अक्टूबर"
+    ],
+    "correct_option": 2,
+    "explanation_en": "1st Oct 2026 is Thursday -> 4th Oct is Sunday -> Sundays: 4, 11, 18, 25.",
+    "explanation_hi": "1 अक्टूबर 2026 को गुरुवार होने से पहला रविवार 4 अक्टूबर को पड़ेगा (4, 11, 18, 25)।",
+    "shortcut_en": "1st Oct 2026 is Thursday -> 4th Oct is Sunday -> Sundays: 4, 11, 18, 25.",
+    "shortcut_hi": "1 अक्टूबर 2026 को गुरुवार होने से पहला रविवार 4 अक्टूबर को पड़ेगा (4, 11, 18, 25)।",
+    "formula_text": "Find 1st weekday of month",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Counting Figures",
+    "topic_name": "Triangles Inside 5-Pointed Star vs Pentagon",
+    "difficulty": "hard",
+    "question_en": "How many TOTAL triangles exist inside a classic regular 5-pointed star (pentagram made by 5 intersecting chords)?",
+    "question_hi": "5 रेखाखंडों से बने एक सामान्य पंचकोणीय तारे (5-Pointed Star) में कुल कितने त्रिभुज होते हैं?",
+    "options_en": [
+      "10",
+      "5",
+      "8",
+      "12"
+    ],
+    "options_hi": [
+      "10",
+      "5",
+      "8",
+      "12"
+    ],
+    "correct_option": 0,
+    "explanation_en": "5 outer small tip triangles + 5 composite larger triangles formed by each vertex paired across the inner pentagon = 10 triangles.",
+    "explanation_hi": "5 बाहरी कोनों के छोटे त्रिभुज + 5 आंतरिक बड़े त्रिभुज = कुल 10 त्रिभुज।",
+    "shortcut_en": "5 outer small tip triangles + 5 composite larger triangles formed by each vertex paired across the inner pentagon = 10 triangles.",
+    "shortcut_hi": "5 बाहरी कोनों के छोटे त्रिभुज + 5 आंतरिक बड़े त्रिभुज = कुल 10 त्रिभुज।",
+    "formula_text": "5-pointed star = 10 triangles",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Clocks",
+    "topic_name": "Clock Gaining Linearly Between Correct Readings",
+    "difficulty": "hard",
+    "question_en": "A watch runs uniformly slow. It is 2 minutes FAST at 12 Noon on Monday, and 4 minutes 48 seconds SLOW at 2 PM on the FOLLOWING Monday (170 hours later). When was it showing the EXACT right time?",
+    "question_hi": "एक घड़ी एकसमान दर से धीमी हो रही है। सोमवार दोपहर 12 बजे यह 2 मिनट आगे थी और अगले सोमवार दोपहर 2 बजे (170 घंटे बाद) 4 मिनट 48 सेकंड पीछे हो गई। इसने ठीक सही समय कब दिखाया था?",
+    "options_en": [
+      "Tuesday at 2:00 PM",
+      "Wednesday at 2:00 PM",
+      "Wednesday at 12:00 Noon",
+      "Thursday at 2:00 AM"
+    ],
+    "options_hi": [
+      "मंगलवार दोपहर 2 बजे",
+      "बुधवार दोपहर 2:00 बजे",
+      "बुधवार दोपहर 12 बजे",
+      "गुरुवार रात 2 बजे"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Total drift = 2 + 4.8 = 6.8 min over 170 hrs -> time to lose initial 2 min = (2 / 6.8) × 170 = 50 hours! Mon 12 Noon + 48 hrs (Wed 12 Noon) + 2 hrs = Wednesday 2:00 PM.",
+    "explanation_hi": "कुल 6.8 मिनट विचलन 170 घंटे में => 2 मिनट विचलन = (2/6.8)×170 = 50 घंटे बाद = बुधवार दोपहर 2:00 बजे।",
+    "shortcut_en": "Total drift = 2 + 4.8 = 6.8 min over 170 hrs -> time to lose initial 2 min = (2 / 6.8) × 170 = 50 hours! Mon 12 Noon + 48 hrs (Wed 12 Noon) ",
+    "shortcut_hi": "कुल 6.8 मिनट विचलन 170 घंटे में => 2 मिनट विचलन = (2/6.8)×170 = 50 घंटे बाद = बुधवार दोपहर 2:00 बजे।",
+    "formula_text": "t = (err1 / (err1 + err2)) × ΔT",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Syllogism",
+    "topic_name": "Four Statements Complex Chain",
+    "difficulty": "hard",
+    "question_en": "Statements: All metals are solids. No solid is liquid. Some liquids are gases. Conclusions: I. No metal is liquid. II. Some gases are NOT solids.",
+    "question_hi": "कथन: सभी धातु ठोस हैं। कोई ठोस द्रव नहीं है। कुछ द्रव गैस हैं। निष्कर्ष I: कोई धातु द्रव नहीं है। II: कुछ गैस ठोस नहीं हैं।",
+    "options_en": [
+      "Only I follows",
+      "Both Conclusions I and II follow",
+      "Only II follows",
+      "Neither follows"
+    ],
+    "options_hi": [
+      "केवल I",
+      "निष्कर्ष I और II दोनों अनुसरण करते हैं",
+      "केवल II",
+      "कोई नहीं"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Since Metals ⊂ Solids and Solids∩Liquids = ∅, no Metal can be Liquid (I). Gases overlapping Liquids cannot overlap Solids (II).",
+    "explanation_hi": "सभी धातु ठोस में होने से कोई धातु द्रव नहीं (I), तथा द्रव वाली गैस ठोस नहीं (II)।",
+    "shortcut_en": "Since Metals ⊂ Solids and Solids∩Liquids = ∅, no Metal can be Liquid (I). Gases overlapping Liquids cannot overlap Solids (II).",
+    "shortcut_hi": "सभी धातु ठोस में होने से कोई धातु द्रव नहीं (I), तथा द्रव वाली गैस ठोस नहीं (II)।",
+    "formula_text": "Containment + Mutual Exclusion",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Venn Quantitative",
+    "topic_name": "Three Subjects Survey Overlap",
+    "difficulty": "hard",
+    "question_en": "In a survey of 110 aspirants: 50 like Maths, 45 like Science, 40 like English; 15 like both M & S, 12 like both S & E, 10 like both M & E, and 5 like ALL three. How many like NONE of the three subjects?",
+    "question_hi": "110 छात्रों में 50 गणित, 45 विज्ञान, 40 अंग्रेजी पसंद करते हैं; 15 M&S, 12 S&E, 10 M&E व 5 तीनों पसंद करते हैं। कितने इनमें से कुछ भी पसंद नहीं करते?",
+    "options_en": [
+      "5",
+      "3",
+      "9",
+      "7"
+    ],
+    "options_hi": [
+      "5",
+      "3",
+      "9",
+      "7"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Union = 50 + 45 + 40 - (15 + 12 + 10) + 5 = 135 - 37 + 5 = 103. Neither = 110 - 103 = 7.",
+    "explanation_hi": "110 - [50+45+40 - (15+12+10) + 5] = 110 - 103 = 7।",
+    "shortcut_en": "Union = 50 + 45 + 40 - (15 + 12 + 10) + 5 = 135 - 37 + 5 = 103. Neither = 110 - 103 = 7.",
+    "shortcut_hi": "110 - [50+45+40 - (15+12+10) + 5] = 110 - 103 = 7।",
+    "formula_text": "n(A∪B∪C) = ΣA - ΣAB + ABC",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Dice & Cubes",
+    "topic_name": "3-Step Rotation Cube Face Match",
+    "difficulty": "hard",
+    "question_en": "In a standard die (opposite faces sum to 7) with 1 on TOP and 2 in FRONT, you roll the die ONCE forward toward yourself (moving Top 1 to Front). What number is now on TOP?",
+    "question_hi": "एक मानक पासे (विपरीत योग 7) में यदि 1 ऊपर (Top) और 2 सामने (Front) है, और आप पासे को ठीक एक बार आगे अपनी ओर (Top -> Front) लुढ़काते हैं, तो अब ऊपर (Top) क्या आएगा?",
+    "options_en": [
+      "5",
+      "6",
+      "2",
+      "3"
+    ],
+    "options_hi": [
+      "5",
+      "6",
+      "2",
+      "3"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Rolling forward moves Top(1) -> Front, Front(2) -> Bottom, Bottom(6) -> Back, and Back(opposite 2 = 5) -> Top! Thus 5 comes to Top.",
+    "explanation_hi": "आगे लुढ़काने पर पीछे (2 के विपरीत 5) वाला फलक ऊपर (Top) आ जाएगा => 5।",
+    "shortcut_en": "Rolling forward moves Top(1) -> Front, Front(2) -> Bottom, Bottom(6) -> Back, and Back(opposite 2 = 5) -> Top! Thus 5 comes to Top.",
+    "shortcut_hi": "आगे लुढ़काने पर पीछे (2 के विपरीत 5) वाला फलक ऊपर (Top) आ जाएगा => 5।",
+    "formula_text": "Back rolls to Top",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Puzzle",
+    "topic_name": "Circle Quadrant Outer Multiply Minus",
+    "difficulty": "hard",
+    "question_en": "In a number puzzle circle: Circle 1 outer numbers (2, 3, 4, 5) have center = 26; Circle 2 outer numbers (4, 5, 6, 3) have center = 38. Find center of Circle 3 with outer numbers (7, 2, 5, 4).",
+    "question_hi": "एक पहेली वृत्त में: वृत्त 1 बाह्य (2,3,4,5) का केंद्र = 26; वृत्त 2 बाह्य (4,5,6,3) का केंद्र = 38 है। बाह्य (7,2,5,4) वाले वृत्त 3 का केंद्र क्या होगा?",
+    "options_en": [
+      "42",
+      "30",
+      "34",
+      "28"
+    ],
+    "options_hi": [
+      "42",
+      "30",
+      "34",
+      "28"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Rule: (product of first two numbers) + (product of last two numbers). Circle 1: (2×3)+(4×5)=26; Circle 2: (4×5)+(6×3)=38; Circle 3: (7×2)+(5×4)=14+20 = 34.",
+    "explanation_hi": "नियम: (प्रथम दो का गुणनफल) + (अंतिम दो का गुणनफल) => (7×2) + (5×4) = 14 + 20 = 34।",
+    "shortcut_en": "Rule: (product of first two numbers) + (product of last two numbers). Circle 1: (2×3)+(4×5)=26; Circle 2: (4×5)+(6×3)=38; Circle 3: (7×2)+(5",
+    "shortcut_hi": "नियम: (प्रथम दो का गुणनफल) + (अंतिम दो का गुणनफल) => (7×2) + (5×4) = 14 + 20 = 34।",
+    "formula_text": "(a×b) + (c×d)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Calendars",
+    "topic_name": "400th Year Feb 29 Frequency Check",
+    "difficulty": "hard",
+    "question_en": "How many times does the 29th day of a month occur in 400 consecutive calendar years?",
+    "question_hi": "लगातार 400 वर्षों की अवधि में किसी भी माह की \"29 तारीख\" कुल कितनी बार आएगी?",
+    "options_en": [
+      "4800",
+      "4497",
+      "4400",
+      "4496"
+    ],
+    "options_hi": [
+      "4800",
+      "4497",
+      "4400",
+      "4496"
+    ],
+    "correct_option": 1,
+    "explanation_en": "11 non-Feb months have a 29th every year -> 11 × 400 = 4,400 times. Plus Feb 29 occurs 97 times in 400 years -> 4,400 + 97 = 4,497 times.",
+    "explanation_hi": "11 महीनों में प्रतिवर्ष 400×11 = 4400 बार + 97 बार 29 फरवरी = 4497 बार।",
+    "shortcut_en": "11 non-Feb months have a 29th every year -> 11 × 400 = 4,400 times. Plus Feb 29 occurs 97 times in 400 years -> 4,400 + 97 = 4,497 times.",
+    "shortcut_hi": "11 महीनों में प्रतिवर्ष 400×11 = 4400 बार + 97 बार 29 फरवरी = 4497 बार।",
+    "formula_text": "11×400 + LeapCount(400)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "rrb-ntpc"
+    ]
+  }
+]

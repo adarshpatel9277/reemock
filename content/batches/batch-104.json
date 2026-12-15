@@ -1,0 +1,1752 @@
+[
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Increasing Squares Difference Series",
+    "difficulty": "easy",
+    "question_en": "Find the missing term in the number series: 4, 8, 17, 33, 58, ?",
+    "question_hi": "संख्या श्रेणी 4, 8, 17, 33, 58, ? में लुप्त पद ज्ञात कीजिए।",
+    "options_en": [
+      "92",
+      "94",
+      "89",
+      "96"
+    ],
+    "options_hi": [
+      "92",
+      "94",
+      "89",
+      "96"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Differences are consecutive squares: +4 (2²), +9 (3²), +16 (4²), +25 (5²), +36 (6²) -> 58 + 36 = 94.",
+    "explanation_hi": "अंतर क्रमशः 2², 3², 4², 5², 6² हैं => 58 + 36 = 94।",
+    "shortcut_en": "Differences are consecutive squares: +4 (2²), +9 (3²), +16 (4²), +25 (5²), +36 (6²) -> 58 + 36 = 94.",
+    "shortcut_hi": "अंतर क्रमशः 2², 3², 4², 5², 6² हैं => 58 + 36 = 94।",
+    "formula_text": "+n² increments",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Alternating Multiply & Add",
+    "difficulty": "easy",
+    "question_en": "Complete the series: 5, 11, 23, 47, 95, ?",
+    "question_hi": "श्रेणी 5, 11, 23, 47, 95, ? को पूरा कीजिए।",
+    "options_en": [
+      "189",
+      "193",
+      "191",
+      "190"
+    ],
+    "options_hi": [
+      "189",
+      "193",
+      "191",
+      "190"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Rule: ×2 + 1 at each step -> 95 × 2 + 1 = 191.",
+    "explanation_hi": "नियम: ×2 + 1 => 95 × 2 + 1 = 191।",
+    "shortcut_en": "Rule: ×2 + 1 at each step -> 95 × 2 + 1 = 191.",
+    "shortcut_hi": "नियम: ×2 + 1 => 95 × 2 + 1 = 191।",
+    "formula_text": "T_n = 2·T_(n-1) + 1",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Letter Analogy",
+    "topic_name": "Shift +3 Letter Pattern",
+    "difficulty": "easy",
+    "question_en": "ACEG : DFHJ :: KMOQ : ?",
+    "question_hi": "अक्षर सादृश्य पूरा करें: ACEG : DFHJ :: KMOQ : ?",
+    "options_en": [
+      "NPRT",
+      "NPRU",
+      "MPSU",
+      "OQSU"
+    ],
+    "options_hi": [
+      "NPRT",
+      "NPRU",
+      "MPSU",
+      "OQSU"
+    ],
+    "correct_option": 0,
+    "explanation_en": "A(+3)->D, C(+3)->F, E(+3)->H, G(+3)->J. Applying +3 to each letter of KMOQ: K(11)->N(14), M(13)->P(16), O(15)->R(18), Q(17)->T(20), giving NPRT.",
+    "explanation_hi": "प्रत्येक अक्षर में +3 करने पर K->N, M->P, O->R, Q->T => NPRT।",
+    "shortcut_en": "A(+3)->D, C(+3)->F, E(+3)->H, G(+3)->J. Applying +3 to each letter of KMOQ: K(11)->N(14), M(13)->P(16), O(15)->R(18), Q(17)->T(20), giving N",
+    "shortcut_hi": "प्रत्येक अक्षर में +3 करने पर K->N, M->P, O->R, Q->T => NPRT।",
+    "formula_text": "+3 to each letter",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Reverse Alphabet Sum Code",
+    "difficulty": "easy",
+    "question_en": "In a code language, if CAT is coded as 24 and DOG as 26, how is FOX coded?",
+    "question_hi": "यदि किसी कूट भाषा में CAT को 24 व DOG को 26 लिखा जाता है, तो FOX को कैसे लिखा जाएगा?",
+    "options_en": [
+      "42",
+      "48",
+      "40",
+      "45"
+    ],
+    "options_hi": [
+      "42",
+      "48",
+      "40",
+      "45"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Sum of alphabetical positions (A=1..Z=26): C(3)+A(1)+T(20)=24; D(4)+O(15)+G(7)=26; F(6)+O(15)+X(24)=45.",
+    "explanation_hi": "वर्णमाला स्थानों का योग: F(6)+O(15)+X(24) = 45।",
+    "shortcut_en": "Sum of alphabetical positions (A=1..Z=26): C(3)+A(1)+T(20)=24; D(4)+O(15)+G(7)=26; F(6)+O(15)+X(24)=45.",
+    "shortcut_hi": "वर्णमाला स्थानों का योग: F(6)+O(15)+X(24) = 45।",
+    "formula_text": "Sum of letter ranks",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Odd One Out",
+    "topic_name": "Prime vs Composite Number Triad",
+    "difficulty": "easy",
+    "question_en": "Identify the odd number out among: 121, 169, 289, 361, 441.",
+    "question_hi": "निम्नलिखित में से असंगत संख्या चुनिए: 121, 169, 289, 361, 441।",
+    "options_en": [
+      "121",
+      "169",
+      "441",
+      "289"
+    ],
+    "options_hi": [
+      "121",
+      "169",
+      "441",
+      "289"
+    ],
+    "correct_option": 2,
+    "explanation_en": "121 (11²), 169 (13²), 289 (17²), 361 (19²) are squares of PRIME numbers; 441 = 21² (composite).",
+    "explanation_hi": "441 (21²) को छोड़कर अन्य सभी अभाज्य संख्याओं के वर्ग हैं।",
+    "shortcut_en": "121 (11²), 169 (13²), 289 (17²), 361 (19²) are squares of PRIME numbers; 441 = 21² (composite).",
+    "shortcut_hi": "441 (21²) को छोड़कर अन्य सभी अभाज्य संख्याओं के वर्ग हैं।",
+    "formula_text": "Composite vs Prime squares",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Direction Sense",
+    "topic_name": "Simple Turn Displacement",
+    "difficulty": "easy",
+    "question_en": "Aman walks 12 m North, turns right and walks 9 m, then stops. What is the shortest straight-line distance from his starting point?",
+    "question_hi": "अमन 12 मी उत्तर की ओर चलकर दाएं मुड़ता है और 9 मी चलकर रुक जाता है। प्रारंभिक बिंदु से उसकी न्यूनतम दूरी क्या है?",
+    "options_en": [
+      "15 m",
+      "21 m",
+      "12 m",
+      "18 m"
+    ],
+    "options_hi": [
+      "15 मी",
+      "21 मी",
+      "12 मी",
+      "18 मी"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Right triangle with legs 12 m and 9 m -> Hypotenuse = √(12² + 9²) = 15 m.",
+    "explanation_hi": "√(12² + 9²) = √225 = 15 मी।",
+    "shortcut_en": "Right triangle with legs 12 m and 9 m -> Hypotenuse = √(12² + 9²) = 15 m.",
+    "shortcut_hi": "√(12² + 9²) = √225 = 15 मी।",
+    "formula_text": "√(N² + E²)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Blood Relations",
+    "topic_name": "Direct Family Relation",
+    "difficulty": "easy",
+    "question_en": "Pointing to a photograph, Ravi says, \"He is the only son of my grandfather's only son.\" How is the person in the photograph related to Ravi?",
+    "question_hi": "एक तस्वीर की ओर इशारा करते हुए रवि ने कहा, \"वह मेरे दादाजी के इकलौते पुत्र का इकलौता पुत्र है।\" तस्वीर वाला व्यक्ति रवि से किस प्रकार संबंधित है?",
+    "options_en": [
+      "Ravi's brother",
+      "Ravi's cousin",
+      "Ravi's father",
+      "Ravi himself"
+    ],
+    "options_hi": [
+      "रवि का भाई",
+      "चचेरा भाई",
+      "पिता",
+      "स्वयं रवि"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Grandfather's only son = Ravi's father; father's only son = Ravi himself.",
+    "explanation_hi": "दादाजी के इकलौते पुत्र = पिता; पिता के इकलौते पुत्र = स्वयं रवि।",
+    "shortcut_en": "Grandfather's only son = Ravi's father; father's only son = Ravi himself.",
+    "shortcut_hi": "दादाजी के इकलौते पुत्र = पिता; पिता के इकलौते पुत्र = स्वयं रवि।",
+    "formula_text": "Trace from \"my\" backwards",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Order & Ranking",
+    "topic_name": "Single Row Total Students",
+    "difficulty": "easy",
+    "question_en": "In a single queue, Priya ranks 17th from the front and 24th from the back. How many students are in the queue?",
+    "question_hi": "एक पंक्ति में प्रिया आगे से 17वें और पीछे से 24वें स्थान पर है। पंक्ति में कुल कितने विद्यार्थी हैं?",
+    "options_en": [
+      "41",
+      "40",
+      "39",
+      "42"
+    ],
+    "options_hi": [
+      "41",
+      "40",
+      "39",
+      "42"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Total = Left + Right - 1 = 17 + 24 - 1 = 40.",
+    "explanation_hi": "कुल विद्यार्थी = 17 + 24 - 1 = 40।",
+    "shortcut_en": "Total = Left + Right - 1 = 17 + 24 - 1 = 40.",
+    "shortcut_hi": "कुल विद्यार्थी = 17 + 24 - 1 = 40।",
+    "formula_text": "T = L + R - 1",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Dictionary Order",
+    "topic_name": "Alphabetical Word Sequence",
+    "difficulty": "easy",
+    "question_en": "Arrange the words in English dictionary order and identify which comes THIRD: 1. Miracle, 2. Mirror, 3. Mirth, 4. Mirage, 5. Minority.",
+    "question_hi": "अंग्रेजी शब्दकोश क्रम में व्यवस्थित करने पर तीसरे स्थान पर कौन सा शब्द आएगा: 1. Miracle, 2. Mirror, 3. Mirth, 4. Mirage, 5. Minority?",
+    "options_en": [
+      "Miracle",
+      "Mirror",
+      "Mirage",
+      "Mirth"
+    ],
+    "options_hi": [
+      "Miracle",
+      "Mirror",
+      "Mirage",
+      "Mirth"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Order: 5 Minority -> 1 Miracle -> 4 Mirage -> 2 Mirror -> 3 Mirth. Third is Mirage.",
+    "explanation_hi": "क्रम: Minority, Miracle, Mirage, Mirror, Mirth => तीसरा शब्द Mirage है।",
+    "shortcut_en": "Order: 5 Minority -> 1 Miracle -> 4 Mirage -> 2 Mirror -> 3 Mirth. Third is Mirage.",
+    "shortcut_hi": "क्रम: Minority, Miracle, Mirage, Mirror, Mirth => तीसरा शब्द Mirage है।",
+    "formula_text": "Dictionary sort",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Analogy",
+    "topic_name": "Cube Plus Self Pattern",
+    "difficulty": "easy",
+    "question_en": "6 : 222 :: 8 : ?",
+    "question_hi": "6 : 222 :: 8 : ?",
+    "options_en": [
+      "520",
+      "512",
+      "504",
+      "528"
+    ],
+    "options_hi": [
+      "520",
+      "512",
+      "504",
+      "528"
+    ],
+    "correct_option": 0,
+    "explanation_en": "6³ + 6 = 216 + 6 = 222. Similarly 8³ + 8 = 512 + 8 = 520.",
+    "explanation_hi": "6³ + 6 = 222 => 8³ + 8 = 512 + 8 = 520।",
+    "shortcut_en": "6³ + 6 = 216 + 6 = 222. Similarly 8³ + 8 = 512 + 8 = 520.",
+    "shortcut_hi": "6³ + 6 = 222 => 8³ + 8 = 512 + 8 = 520।",
+    "formula_text": "n³ + n",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Word Analogy",
+    "topic_name": "Instrument & Measurement Unit",
+    "difficulty": "easy",
+    "question_en": "Anemometer : Wind Speed :: Hygrometer : ?",
+    "question_hi": "एनीमोमीटर : वायु वेग :: हाइग्रोमीटर : ?",
+    "options_en": [
+      "Atmospheric Pressure",
+      "Earthquake",
+      "Electric Current",
+      "Humidity"
+    ],
+    "options_hi": [
+      "वायुदाब",
+      "भूकंप",
+      "विद्युत धारा",
+      "आर्द्रता"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Anemometer measures wind speed; Hygrometer measures relative humidity.",
+    "explanation_hi": "हाइग्रोमीटर से वायुमंडलीय आर्द्रता (नमी) मापी जाती है।",
+    "shortcut_en": "Anemometer measures wind speed; Hygrometer measures relative humidity.",
+    "shortcut_hi": "हाइग्रोमीटर से वायुमंडलीय आर्द्रता (नमी) मापी जाती है।",
+    "formula_text": "Scientific instruments",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Venn Diagram",
+    "topic_name": "Doctors Fathers Males Relation",
+    "difficulty": "easy",
+    "question_en": "Which logical relation best describes the three classes: \"Engineers\", \"Graduates\", \"Humans\"?",
+    "question_hi": "\"इंजीनियर\", \"स्नातक (Graduates)\" और \"मनुष्य\" के बीच सही तार्किक वेन आरेख संबंध क्या होगा?",
+    "options_en": [
+      "All Engineers & Graduates are inside Humans, overlapping partially",
+      "Three completely disjoint circles",
+      "Three strictly nested concentric circles",
+      "Engineers outside Humans"
+    ],
+    "options_hi": [
+      "सभी इंजीनियर व स्नातक मनुष्य के भीतर परस्पर आंशिक काटते हैं",
+      "तीन अलग वृत्त",
+      "पूर्णतः संकेंद्री वृत्त",
+      "मनुष्य के बाहर इंजीनियर"
+    ],
+    "correct_option": 0,
+    "explanation_en": "All Engineers and all Graduates belong inside Humans, while Engineers partially overlap Graduates.",
+    "explanation_hi": "सभी इंजीनियर व स्नातक मनुष्य के अंतर्गत आते हैं और आपस में आंशिक रूप से ओवरलैप करते हैं।",
+    "shortcut_en": "All Engineers and all Graduates belong inside Humans, while Engineers partially overlap Graduates.",
+    "shortcut_hi": "सभी इंजीनियर व स्नातक मनुष्य के अंतर्गत आते हैं और आपस में आंशिक रूप से ओवरलैप करते हैं।",
+    "formula_text": "Set containment + intersection",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Letter Series",
+    "topic_name": "Gap Pattern +2 +3 +4",
+    "difficulty": "easy",
+    "question_en": "Find the missing letter in the series: B, D, G, K, P, ?",
+    "question_hi": "अक्षर श्रेणी B, D, G, K, P, ? में अगला अक्षर कौन सा होगा?",
+    "options_en": [
+      "U",
+      "V",
+      "W",
+      "T"
+    ],
+    "options_hi": [
+      "U",
+      "V",
+      "W",
+      "T"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Positions: B(2) +2 D(4) +3 G(7) +4 K(11) +5 P(16) +6 V(22).",
+    "explanation_hi": "स्थान अंतर +2, +3, +4, +5, +6 => P(16) + 6 = V(22)।",
+    "shortcut_en": "Positions: B(2) +2 D(4) +3 G(7) +4 K(11) +5 P(16) +6 V(22).",
+    "shortcut_hi": "स्थान अंतर +2, +3, +4, +5, +6 => P(16) + 6 = V(22)।",
+    "formula_text": "+2, +3, +4, +5, +6",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Mathematical Operations",
+    "topic_name": "Symbol Substitution BODMAS",
+    "difficulty": "easy",
+    "question_en": "If \"+\" means \"÷\", \"×\" means \"-\", \"-\" means \"×\", and \"÷\" means \"+\", then evaluate: 18 - 4 + 6 ÷ 10 × 5.",
+    "question_hi": "यदि \"+\" का अर्थ \"÷\", \"×\" का अर्थ \"-\", \"-\" का अर्थ \"×\" और \"÷\" का अर्थ \"+\" हो, तो मान ज्ञात कीजिए: 18 - 4 + 6 ÷ 10 × 5।",
+    "options_en": [
+      "15",
+      "19",
+      "17",
+      "22"
+    ],
+    "options_hi": [
+      "15",
+      "19",
+      "17",
+      "22"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Converted: 18 × 4 ÷ 6 + 10 - 5 = (72 ÷ 6) + 10 - 5 = 12 + 10 - 5 = 17.",
+    "explanation_hi": "18 × 4 ÷ 6 + 10 - 5 = 12 + 10 - 5 = 17।",
+    "shortcut_en": "Converted: 18 × 4 ÷ 6 + 10 - 5 = (72 ÷ 6) + 10 - 5 = 12 + 10 - 5 = 17.",
+    "shortcut_hi": "18 × 4 ÷ 6 + 10 - 5 = 12 + 10 - 5 = 17।",
+    "formula_text": "BODMAS after substitution",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Mirror & Water Image",
+    "topic_name": "Clock Mirror Time 03:40",
+    "difficulty": "easy",
+    "question_en": "A wall clock shows 03:40. What time will appear in its plane vertical mirror reflection?",
+    "question_hi": "एक दीवार घड़ी में 03:40 बज रहे हैं। इसके ऊर्ध्वाधर दर्पण प्रतिबिंब में क्या समय दिखेगा?",
+    "options_en": [
+      "08:40",
+      "09:20",
+      "07:20",
+      "08:20"
+    ],
+    "options_hi": [
+      "08:40",
+      "09:20",
+      "07:20",
+      "08:20"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Mirror time = 11:60 - 03:40 = 08:20.",
+    "explanation_hi": "दर्पण समय = 11:60 - 03:40 = 08:20।",
+    "shortcut_en": "Mirror time = 11:60 - 03:40 = 08:20.",
+    "shortcut_hi": "दर्पण समय = 11:60 - 03:40 = 08:20।",
+    "formula_text": "11:60 - T",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Double Difference Cubic Growth",
+    "difficulty": "moderate",
+    "question_en": "Find the next term in the series: 7, 15, 31, 63, 127, ?",
+    "question_hi": "श्रेणी 7, 15, 31, 63, 127, ? में अगला पद ज्ञात कीजिए।",
+    "options_en": [
+      "254",
+      "255",
+      "256",
+      "249"
+    ],
+    "options_hi": [
+      "254",
+      "255",
+      "256",
+      "249"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Rule: 2^n - 1 (or ×2 + 1): 127 × 2 + 1 = 255.",
+    "explanation_hi": "127 × 2 + 1 = 255 (या 2^8 - 1 = 255)।",
+    "shortcut_en": "Rule: 2^n - 1 (or ×2 + 1): 127 × 2 + 1 = 255.",
+    "shortcut_hi": "127 × 2 + 1 = 255 (या 2^8 - 1 = 255)।",
+    "formula_text": "2^n - 1",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Wrong Number in Series",
+    "difficulty": "moderate",
+    "question_en": "Find the WRONG number in the series: 5, 8, 17, 32, 54, 80, 113.",
+    "question_hi": "श्रेणी 5, 8, 17, 32, 54, 80, 113 में गलत संख्या पहचानिए।",
+    "options_en": [
+      "54",
+      "17",
+      "32",
+      "80"
+    ],
+    "options_hi": [
+      "54",
+      "17",
+      "32",
+      "80"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Differences should grow by +6 each step (+3, +9, +15, +21, +27, +33), so 32 + 21 = 53 instead of 54.",
+    "explanation_hi": "अंतर +3, +9, +15, +21, +27, +33 (+6 की वृद्धि) हैं => 32+21 = 53 होना चाहिए, न कि 54।",
+    "shortcut_en": "Differences should grow by +6 each step (+3, +9, +15, +21, +27, +33), so 32 + 21 = 53 instead of 54.",
+    "shortcut_hi": "अंतर +3, +9, +15, +21, +27, +33 (+6 की वृद्धि) हैं => 32+21 = 53 होना चाहिए, न कि 54।",
+    "formula_text": "Differences +3,+9,+15,+21,+27,+33",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Opposite Letter Pair Reverse Code",
+    "difficulty": "moderate",
+    "question_en": "In a code language, \"SILVER\" is written as \"HROEVI\". How will \"GOLD\" be written in that code?",
+    "question_hi": "एक कूट भाषा में \"SILVER\" को \"HROEVI\" लिखा जाता है। उसी भाषा में \"GOLD\" को कैसे लिखा जाएगा?",
+    "options_en": [
+      "TPOW",
+      "ULOW",
+      "TLOW",
+      "TLOV"
+    ],
+    "options_hi": [
+      "TPOW",
+      "ULOW",
+      "TLOW",
+      "TLOV"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Each letter is replaced by its opposite pair (A<->Z, sum=27): S<->H, I<->R, L<->O, V<->E, E<->V, R<->I. For GOLD: G<->T, O<->L, L<->O, D<->W -> TLOW.",
+    "explanation_hi": "विपरीत अक्षर युग्म (योग 27): G-T, O-L, L-O, D-W => TLOW।",
+    "shortcut_en": "Each letter is replaced by its opposite pair (A<->Z, sum=27): S<->H, I<->R, L<->O, V<->E, E<->V, R<->I. For GOLD: G<->T, O<->L, L<->O, D<->W",
+    "shortcut_hi": "विपरीत अक्षर युग्म (योग 27): G-T, O-L, L-O, D-W => TLOW।",
+    "formula_text": "Opposite letter pairs (sum 27)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Word Swap Matrix Sentences",
+    "difficulty": "moderate",
+    "question_en": "In a code: \"sky is blue\" = \"ta ka pa\", \"blue sea deep\" = \"pa sa la\", \"deep ocean\" = \"la ma\". What is the code for \"sea\"?",
+    "question_hi": "यदि \"sky is blue\" = \"ta ka pa\", \"blue sea deep\" = \"pa sa la\", और \"deep ocean\" = \"la ma\" है, तो \"sea\" का कूट क्या है?",
+    "options_en": [
+      "pa",
+      "la",
+      "ma",
+      "sa"
+    ],
+    "options_hi": [
+      "pa",
+      "la",
+      "ma",
+      "sa"
+    ],
+    "correct_option": 3,
+    "explanation_en": "\"blue\" = pa (1 & 2); \"deep\" = la (2 & 3). Remaining in \"blue sea deep\" is \"sea\" = sa.",
+    "explanation_hi": "blue = pa और deep = la, अतः शेष \"sea\" = sa होगा।",
+    "shortcut_en": "\"blue\" = pa (1 & 2); \"deep\" = la (2 & 3). Remaining in \"blue sea deep\" is \"sea\" = sa.",
+    "shortcut_hi": "blue = pa और deep = la, अतः शेष \"sea\" = sa होगा।",
+    "formula_text": "Common word elimination",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Blood Relations",
+    "topic_name": "Coded Relations Equation",
+    "difficulty": "moderate",
+    "question_en": "If \"P + Q\" means P is father of Q, \"P - Q\" means P is mother of Q, \"P × Q\" means P is brother of Q, and \"P ÷ Q\" means P is sister of Q, how is A related to D in: A × B - C ÷ D?",
+    "question_hi": "यदि P+Q = P, Q का पिता; P-Q = माता; P×Q = भाई; P÷Q = बहन हो, तो समीकरण A × B - C ÷ D में A का D से क्या संबंध है?",
+    "options_en": [
+      "Paternal Uncle",
+      "Maternal Uncle",
+      "Father",
+      "Grandfather"
+    ],
+    "options_hi": [
+      "चाचा",
+      "मामा",
+      "पिता",
+      "दादा"
+    ],
+    "correct_option": 1,
+    "explanation_en": "C is sister of D; B is mother of C (and D); A is brother of B -> A is D's mother's brother = Maternal Uncle.",
+    "explanation_hi": "B, C व D की माता है और A, B का भाई है => A, D के मामा हैं।",
+    "shortcut_en": "C is sister of D; B is mother of C (and D); A is brother of B -> A is D's mother's brother = Maternal Uncle.",
+    "shortcut_hi": "B, C व D की माता है और A, B का भाई है => A, D के मामा हैं।",
+    "formula_text": "Work right to left",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Direction Sense",
+    "topic_name": "Shadow Morning Yoga Direction",
+    "difficulty": "moderate",
+    "question_en": "At 7:30 AM (morning sunrise), Rohan and Mohan stand face-to-face talking. If Mohan's shadow falls directly to Rohan's LEFT, which direction is ROHAN facing?",
+    "question_hi": "सुबह 7:30 बजे रोहन व मोहन आमने-सामने बात कर रहे हैं। यदि मोहन की परछाई ठीक रोहन के बाईं ओर पड़ती है, तो रोहन किस दिशा में मुँह करके खड़ा है?",
+    "options_en": [
+      "North",
+      "South",
+      "East",
+      "West"
+    ],
+    "options_hi": [
+      "उत्तर",
+      "दक्षिण",
+      "पूर्व",
+      "पश्चिम"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Morning sun is in East -> all shadows fall to West. Since shadow falls to Rohan's LEFT, West is to Rohan's left -> Rohan faces NORTH.",
+    "explanation_hi": "प्रातः परछाई पश्चिम में बनती है; रोहन के बाईं ओर पश्चिम है => रोहन का मुख उत्तर (North) की ओर है।",
+    "shortcut_en": "Morning sun is in East -> all shadows fall to West. Since shadow falls to Rohan's LEFT, West is to Rohan's left -> Rohan faces NORTH.",
+    "shortcut_hi": "प्रातः परछाई पश्चिम में बनती है; रोहन के बाईं ओर पश्चिम है => रोहन का मुख उत्तर (North) की ओर है।",
+    "formula_text": "Morning shadow = West",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Order & Ranking",
+    "topic_name": "Position Interchange Two Friends",
+    "difficulty": "moderate",
+    "question_en": "In a row of students facing North, Amit is 14th from the left end and Sumit is 18th from the right end. After interchanging positions, Amit becomes 23rd from the left end. How many total students are in the row?",
+    "question_hi": "एक पंक्ति में अमित बाएं से 14वें व सुमित दाएं से 18वें स्थान पर है। स्थान बदलने पर अमित बाएं से 23वें स्थान पर आ जाता है। पंक्ति में कुल कितने विद्यार्थी हैं?",
+    "options_en": [
+      "41",
+      "39",
+      "36",
+      "40"
+    ],
+    "options_hi": [
+      "41",
+      "39",
+      "36",
+      "40"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Total = Amit's new Left rank + Sumit's old Right rank - 1 = 23 + 18 - 1 = 40.",
+    "explanation_hi": "कुल = 23 + 18 - 1 = 40।",
+    "shortcut_en": "Total = Amit's new Left rank + Sumit's old Right rank - 1 = 23 + 18 - 1 = 40.",
+    "shortcut_hi": "कुल = 23 + 18 - 1 = 40।",
+    "formula_text": "T = NewL + OldR - 1",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Seating Arrangement",
+    "topic_name": "Linear Row 6 Friends Facing North",
+    "difficulty": "moderate",
+    "question_en": "Six friends P, Q, R, S, T, U sit in a straight line facing North. P sits at the left end, U sits at the right end, Q sits immediate right of P, R sits third from left, and T sits strictly between R and S. Who sits strictly between R and S?",
+    "question_hi": "छह मित्र P, Q, R, S, T, U उत्तर की ओर एक पंक्ति में बैठे हैं। P बाएं छोर पर, U दाएं छोर पर, Q, P के ठीक दाएं, R बाएं से तीसरे स्थान पर व T, R व S के बीच है। R और S के ठीक बीच कौन बैठा है?",
+    "options_en": [
+      "Q",
+      "T",
+      "R",
+      "S"
+    ],
+    "options_hi": [
+      "Q",
+      "T",
+      "R",
+      "S"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Order left to right: P(1), Q(2), R(3), T(4), S(5), U(6). T sits strictly between R and S.",
+    "explanation_hi": "बाएं से दाएं क्रम: P, Q, R, T, S, U => R और S के बीच T बैठा है।",
+    "shortcut_en": "Order left to right: P(1), Q(2), R(3), T(4), S(5), U(6). T sits strictly between R and S.",
+    "shortcut_hi": "बाएं से दाएं क्रम: P, Q, R, T, S, U => R और S के बीच T बैठा है।",
+    "formula_text": "Fix anchor positions first",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Matrix",
+    "topic_name": "3x3 Missing Grid Number",
+    "difficulty": "moderate",
+    "question_en": "Find the missing number in the matrix rows: Row 1: (7, 4, 33) | Row 2: (9, 5, 56) | Row 3: (11, 6, ?)",
+    "question_hi": "आव्यूह में लुप्त संख्या ज्ञात कीजिए: पंक्ति 1: (7, 4, 33) | पंक्ति 2: (9, 5, 56) | पंक्ति 3: (11, 6, ?)",
+    "options_en": [
+      "75",
+      "91",
+      "85",
+      "72"
+    ],
+    "options_hi": [
+      "75",
+      "91",
+      "85",
+      "72"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Rule: A² - B² = C -> 7² - 4² = 33; 9² - 5² = 56; 11² - 6² = 121 - 36 = 85.",
+    "explanation_hi": "नियम: A² - B² = C => 11² - 6² = 121 - 36 = 85।",
+    "shortcut_en": "Rule: A² - B² = C -> 7² - 4² = 33; 9² - 5² = 56; 11² - 6² = 121 - 36 = 85.",
+    "shortcut_hi": "नियम: A² - B² = C => 11² - 6² = 121 - 36 = 85।",
+    "formula_text": "A² - B² = C",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Triad Analogy",
+    "topic_name": "Set Similarity (4, 9, 37)",
+    "difficulty": "moderate",
+    "question_en": "Select the option set whose numbers share the SAME relationship as the given sets: (4, 7, 65) and (5, 6, 61).",
+    "question_hi": "उस समुच्चय को चुनिए जिसमें संख्याएं वही संबंध साझा करती हैं जो (4, 7, 65) व (5, 6, 61) में है।",
+    "options_en": [
+      "(6, 8, 100)",
+      "(3, 9, 80)",
+      "(7, 8, 115)",
+      "(4, 8, 72)"
+    ],
+    "options_hi": [
+      "(6, 8, 100)",
+      "(3, 9, 80)",
+      "(7, 8, 115)",
+      "(4, 8, 72)"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Rule: a² + b² = c -> 4² + 7² = 65; 5² + 6² = 61; 6² + 8² = 36 + 64 = 100.",
+    "explanation_hi": "नियम: a² + b² = c => 6² + 8² = 100।",
+    "shortcut_en": "Rule: a² + b² = c -> 4² + 7² = 65; 5² + 6² = 61; 6² + 8² = 36 + 64 = 100.",
+    "shortcut_hi": "नियम: a² + b² = c => 6² + 8² = 100।",
+    "formula_text": "a² + b² = c",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Consonant/Vowel Mixed Shift",
+    "difficulty": "moderate",
+    "question_en": "If \"TRAIN\" is coded as \"USBJO\" and \"PLANE\" as \"QMBOF\", how is \"CLOUD\" coded?",
+    "question_hi": "यदि \"TRAIN\" को \"USBJO\" व \"PLANE\" को \"QMBOF\" लिखा जाए, तो \"CLOUD\" को कैसे लिखा जाएगा?",
+    "options_en": [
+      "DMPVD",
+      "DLPWE",
+      "DMPVE",
+      "CMOVE"
+    ],
+    "options_hi": [
+      "DMPVD",
+      "DLPWE",
+      "DMPVE",
+      "CMOVE"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Each letter shifts +1 -> C->D, L->M, O->P, U->V, D->E -> DMPVE.",
+    "explanation_hi": "प्रत्येक अक्षर में +1 करने पर DMPVE प्राप्त होता है।",
+    "shortcut_en": "Each letter shifts +1 -> C->D, L->M, O->P, U->V, D->E -> DMPVE.",
+    "shortcut_hi": "प्रत्येक अक्षर में +1 करने पर DMPVE प्राप्त होता है।",
+    "formula_text": "+1 shift",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Logical Sequence",
+    "topic_name": "Meaningful Sequence Steps",
+    "difficulty": "moderate",
+    "question_en": "Arrange in meaningful order: 1. Application, 2. Probation, 3. Interview, 4. Advertisement, 5. Selection.",
+    "question_hi": "तार्किक क्रम में व्यवस्थित कीजिए: 1. आवेदन, 2. परिवीक्षा (Probation), 3. साक्षात्कार, 4. विज्ञापन, 5. चयन।",
+    "options_en": [
+      "4, 1, 5, 3, 2",
+      "1, 4, 3, 5, 2",
+      "4, 1, 3, 5, 2",
+      "4, 3, 1, 5, 2"
+    ],
+    "options_hi": [
+      "4, 1, 5, 3, 2",
+      "1, 4, 3, 5, 2",
+      "4, 1, 3, 5, 2",
+      "4, 3, 1, 5, 2"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Advertisement (4) -> Application (1) -> Interview (3) -> Selection (5) -> Probation (2).",
+    "explanation_hi": "विज्ञापन -> आवेदन -> साक्षात्कार -> चयन -> परिवीक्षा (4, 1, 3, 5, 2)।",
+    "shortcut_en": "Advertisement (4) -> Application (1) -> Interview (3) -> Selection (5) -> Probation (2).",
+    "shortcut_hi": "विज्ञापन -> आवेदन -> साक्षात्कार -> चयन -> परिवीक्षा (4, 1, 3, 5, 2)।",
+    "formula_text": "Chronological HR sequence",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Statement & Conclusion",
+    "topic_name": "Syllogism vs Assumption Basic",
+    "difficulty": "moderate",
+    "question_en": "Statement: \"Because city traffic is heavy after 5 PM, please take the Metro instead of driving to the stadium.\" Which assumption is implicit?",
+    "question_hi": "कथन: \"शाम 5 बजे के बाद शहर में भारी ट्रैफिक होने के कारण कृपया स्टेडियम कार के बजाय मेट्रो से आएं।\" कौन सी पूर्वधारणा अंतर्निहित है?",
+    "options_en": [
+      "Metro connects or serves the stadium route reliably during peak evening hours",
+      "All cars will be banned permanently across the country",
+      "Stadium tickets are free for Metro riders",
+      "Morning traffic is slower than walking"
+    ],
+    "options_hi": [
+      "शाम के व्यस्त समय में मेट्रो स्टेडियम मार्ग पर सुगम व उपलब्ध है",
+      "सभी कारें देश भर में बंद होंगी",
+      "मेट्रो यात्रियों को मुफ्त टिकट मिलेंगे",
+      "सुबह पैदल चलना धीमा है"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Recommending Metro as an alternative assumes Metro access works for the stadium trip.",
+    "explanation_hi": "कार के स्थान पर मेट्रो का सुझाव इस धारणा पर आधारित है कि शाम को मेट्रो से स्टेडियम पहुँचना सुलभ है।",
+    "shortcut_en": "Recommending Metro as an alternative assumes Metro access works for the stadium trip.",
+    "shortcut_hi": "कार के स्थान पर मेट्रो का सुझाव इस धारणा पर आधारित है कि शाम को मेट्रो से स्टेडियम पहुँचना सुलभ है।",
+    "formula_text": "Implicit practical assumption",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Odd Letter Cluster",
+    "topic_name": "Consonant Skip Gap Check",
+    "difficulty": "moderate",
+    "question_en": "Pick the odd letter cluster out: DFH, JLN, PRU, VXZ.",
+    "question_hi": "असंगत अक्षर-समूह चुनिए: DFH, JLN, PRU, VXZ।",
+    "options_en": [
+      "DFH",
+      "PRU",
+      "JLN",
+      "VXZ"
+    ],
+    "options_hi": [
+      "DFH",
+      "PRU",
+      "JLN",
+      "VXZ"
+    ],
+    "correct_option": 1,
+    "explanation_en": "D(+2)F(+2)H; J(+2)L(+2)N; V(+2)X(+2)Z; whereas P(16)+2=R(18)+3=U(21) breaks the +2/+2 pattern.",
+    "explanation_hi": "DFH, JLN व VXZ में +2, +2 का अंतर है जबकि PRU में +2, +3 है।",
+    "shortcut_en": "D(+2)F(+2)H; J(+2)L(+2)N; V(+2)X(+2)Z; whereas P(16)+2=R(18)+3=U(21) breaks the +2/+2 pattern.",
+    "shortcut_hi": "DFH, JLN व VXZ में +2, +2 का अंतर है जबकि PRU में +2, +3 है।",
+    "formula_text": "+2, +2 interval check",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Data Sufficiency",
+    "topic_name": "Single vs Two Statements Age Check",
+    "difficulty": "moderate",
+    "question_en": "Question: What is Neha's present age? Statement I: Neha is 4 years younger than her brother Raj. Statement II: Four years hence, Raj will be 24 years old.",
+    "question_hi": "प्रश्न: नेहा की वर्तमान आयु क्या है? कथन I: नेहा अपने भाई राज से 4 वर्ष छोटी है। कथन II: चार वर्ष बाद राज 24 वर्ष का होगा।",
+    "options_en": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Even both statements together are NOT sufficient",
+      "Both Statements I and II together are necessary to answer"
+    ],
+    "options_hi": [
+      "केवल कथन I पर्याप्त है",
+      "केवल कथन II पर्याप्त है",
+      "दोनों मिलाकर भी अपर्याप्त हैं",
+      "उत्तर देने हेतु कथन I और II दोनों एक साथ आवश्यक हैं"
+    ],
+    "correct_option": 3,
+    "explanation_en": "II gives Raj = 20 now; I gives Neha = 20 - 4 = 16. Both are needed together.",
+    "explanation_hi": "कथन II से राज = 20 वर्ष और I से नेहा = 16 वर्ष => दोनों आवश्यक हैं।",
+    "shortcut_en": "II gives Raj = 20 now; I gives Neha = 20 - 4 = 16. Both are needed together.",
+    "shortcut_hi": "कथन II से राज = 20 वर्ष और I से नेहा = 16 वर्ष => दोनों आवश्यक हैं।",
+    "formula_text": "Data Sufficiency",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Repeated Letter Pattern",
+    "topic_name": "Missing Cluster Fill Sequence",
+    "difficulty": "moderate",
+    "question_en": "Complete the repeating letter sequence: a _ c d _ b c d a _ c d a b _ d",
+    "question_hi": "श्रृंखला `a _ c d _ b c d a _ c d a b _ d` को पूर्ण करने वाले अक्षर चुनिए।",
+    "options_en": [
+      "a, b, c, d",
+      "b, c, a, d",
+      "b, a, b, c",
+      "c, a, b, d"
+    ],
+    "options_hi": [
+      "a, b, c, d",
+      "b, c, a, d",
+      "b, a, b, c",
+      "c, a, b, d"
+    ],
+    "correct_option": 2,
+    "explanation_en": "4-letter cycle `abcd`: `a (b) c d / (a) b c d / a (b) c d / a b (c) d` -> fills `b, a, b, c`.",
+    "explanation_hi": "4-अक्षर चक्र `abcd` दोहराता है => रिक्त अक्षर: `b, a, b, c`।",
+    "shortcut_en": "4-letter cycle `abcd`: `a (b) c d / (a) b c d / a (b) c d / a b (c) d` -> fills `b, a, b, c`.",
+    "shortcut_hi": "4-अक्षर चक्र `abcd` दोहराता है => रिक्त अक्षर: `b, a, b, c`।",
+    "formula_text": "Group into fixed cycle of 4",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Alternating Interleaved Dual Series",
+    "difficulty": "moderate",
+    "question_en": "Find the missing term in the interleaved series: 14, 28, 20, 40, 32, 64, ?",
+    "question_hi": "मिश्रित श्रेणी 14, 28, 20, 40, 32, 64, ? में अगला पद ज्ञात कीजिए।",
+    "options_en": [
+      "128",
+      "56",
+      "48",
+      "58"
+    ],
+    "options_hi": [
+      "128",
+      "56",
+      "48",
+      "58"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Pattern: ×2, -8, ×2, -8, ×2, -8 -> 64 - 8 = 56.",
+    "explanation_hi": "नियम: ×2, -8 दोहराता है => 64 - 8 = 56।",
+    "shortcut_en": "Pattern: ×2, -8, ×2, -8, ×2, -8 -> 64 - 8 = 56.",
+    "shortcut_hi": "नियम: ×2, -8 दोहराता है => 64 - 8 = 56।",
+    "formula_text": "Alternating ×2, -8",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Direction Sense",
+    "topic_name": "Clockwise & Anticlockwise Rotation",
+    "difficulty": "moderate",
+    "question_en": "Deepak is facing East. He rotates 100° clockwise and then rotates 145° anti-clockwise. Which direction is he facing now?",
+    "question_hi": "दीपक पूर्व (East) की ओर मुँह किए हुए है। वह 100° दक्षिणावर्त (Clockwise) घूमता है और फिर 145° वामावर्त (Anti-clockwise)। अब उसका मुख किस दिशा में है?",
+    "options_en": [
+      "North-West",
+      "South-East",
+      "North",
+      "North-East"
+    ],
+    "options_hi": [
+      "उत्तर-पश्चिम",
+      "दक्षिण-पूर्व",
+      "उत्तर",
+      "उत्तर-पूर्व"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Net turn = 145° ACW - 100° CW = 45° Anti-Clockwise from East -> North-East.",
+    "explanation_hi": "शुद्ध घुमाव = 45° वामावर्त; पूर्व से 45° वामावर्त = उत्तर-पूर्व (North-East)।",
+    "shortcut_en": "Net turn = 145° ACW - 100° CW = 45° Anti-Clockwise from East -> North-East.",
+    "shortcut_hi": "शुद्ध घुमाव = 45° वामावर्त; पूर्व से 45° वामावर्त = उत्तर-पूर्व (North-East)।",
+    "formula_text": "Net angle = ΣACW - ΣCW",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Number of Letters Square + Vowel",
+    "difficulty": "moderate",
+    "question_en": "If \"BOOK\" = 43 and \"PEN\" = 35, what will \"SCALE\" equal under the same positional rule?",
+    "question_hi": "यदि \"BOOK\" = 43 तथा \"PEN\" = 35 हो, तो उसी नियम से \"SCALE\" का मान क्या होगा?",
+    "options_en": [
+      "40",
+      "45",
+      "42",
+      "44"
+    ],
+    "options_hi": [
+      "40",
+      "45",
+      "42",
+      "44"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Sum of alphabetical positions (A=1..Z=26): B(2)+O(15)+O(15)+K(11)=43; P(16)+E(5)+N(14)=35; S(19)+C(3)+A(1)+L(12)+E(5) = 40.",
+    "explanation_hi": "अक्षर क्रमांक योग: S(19)+C(3)+A(1)+L(12)+E(5) = 40।",
+    "shortcut_en": "Sum of alphabetical positions (A=1..Z=26): B(2)+O(15)+O(15)+K(11)=43; P(16)+E(5)+N(14)=35; S(19)+C(3)+A(1)+L(12)+E(5) = 40.",
+    "shortcut_hi": "अक्षर क्रमांक योग: S(19)+C(3)+A(1)+L(12)+E(5) = 40।",
+    "formula_text": "Sum of positions",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Circular Seating",
+    "topic_name": "6 People Facing Center Opposite Pairs",
+    "difficulty": "moderate",
+    "question_en": "Six friends A, B, C, D, E, F sit around a circular table facing the center. A sits strictly opposite C. B sits immediate right of A. E sits strictly between C and D (not adjacent to A). If F sits immediate left of C, who sits immediate LEFT of A?",
+    "question_hi": "छह मित्र A, B, C, D, E, F केंद्र की ओर गोल मेज पर बैठे हैं। A, C के ठीक सामने है। B, A के ठीक दाएं है। F, C के ठीक बाएं है और E, A के पास नहीं है। A के ठीक बाएं कौन बैठा है?",
+    "options_en": [
+      "F",
+      "D",
+      "E",
+      "B"
+    ],
+    "options_hi": [
+      "F",
+      "D",
+      "E",
+      "B"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Facing the center, moving anti-clockwise equals moving right and moving clockwise equals moving left: A(pos 0), B(pos 1), F(pos 2), C(pos 3, opposite A), E(pos 4), D(pos 5). Since E is not adjacent to A, D sits at pos 5, immediate left of A.",
+    "explanation_hi": "केंद्रोन्मुख वामावर्त क्रम: A, B, F, C, E, D => A के ठीक बाएं D बैठा है।",
+    "shortcut_en": "Facing the center, moving anti-clockwise equals moving right and moving clockwise equals moving left: A(pos 0), B(pos 1), F(pos 2), C(pos 3,",
+    "shortcut_hi": "केंद्रोन्मुख वामावर्त क्रम: A, B, F, C, E, D => A के ठीक बाएं D बैठा है।",
+    "formula_text": "Trace circle ACW = Right",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Inequalities",
+    "topic_name": "Coded Symbol Inequality Chain",
+    "difficulty": "moderate",
+    "question_en": "Statements: M ≥ N > P = Q ≤ R < S. Which of the following conclusions is DEFINITELY TRUE?",
+    "question_hi": "कथन: M ≥ N > P = Q ≤ R < S। निम्नलिखित में से कौन सा निष्कर्ष निश्चित रूप से सत्य है?",
+    "options_en": [
+      "N > S",
+      "M ≤ R",
+      "P > S",
+      "M > Q"
+    ],
+    "options_hi": [
+      "N > S",
+      "M ≤ R",
+      "P > S",
+      "M > Q"
+    ],
+    "correct_option": 3,
+    "explanation_en": "From M ≥ N > P = Q, strict \">\" along the chain makes M > Q definitely true.",
+    "explanation_hi": "M ≥ N > P = Q से M > Q निश्चित रूप से सत्य है।",
+    "shortcut_en": "From M ≥ N > P = Q, strict \">\" along the chain makes M > Q definitely true.",
+    "shortcut_hi": "M ≥ N > P = Q से M > Q निश्चित रूप से सत्य है।",
+    "formula_text": "Chain dominance > beats ≥",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Analogy Logic",
+    "topic_name": "Digit Sum & Product Rule",
+    "difficulty": "moderate",
+    "question_en": "342 : 24 :: 524 : ?",
+    "question_hi": "342 : 24 :: 524 : ?",
+    "options_en": [
+      "40",
+      "11",
+      "32",
+      "48"
+    ],
+    "options_hi": [
+      "40",
+      "11",
+      "32",
+      "48"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Product of digits: 3 × 4 × 2 = 24 -> 5 × 2 × 4 = 40.",
+    "explanation_hi": "अंकों का गुणनफल: 3×4×2 = 24 => 5×2×4 = 40।",
+    "shortcut_en": "Product of digits: 3 × 4 × 2 = 24 -> 5 × 2 × 4 = 40.",
+    "shortcut_hi": "अंकों का गुणनफल: 3×4×2 = 24 => 5×2×4 = 40।",
+    "formula_text": "Product of digits",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Venn Quantitative",
+    "topic_name": "Three Circle Survey Two Languages",
+    "difficulty": "moderate",
+    "question_en": "In an office of 120 staff, 70 speak Hindi, 65 speak English, and 25 speak BOTH Hindi and English. How many speak NEITHER Hindi nor English?",
+    "question_hi": "120 कर्मचारियों वाले कार्यालय में 70 हिंदी बोलते हैं, 65 अंग्रेजी बोलते हैं व 25 दोनों बोलते हैं। कितने न हिंदी न अंग्रेजी बोलते हैं?",
+    "options_en": [
+      "15",
+      "10",
+      "5",
+      "20"
+    ],
+    "options_hi": [
+      "15",
+      "10",
+      "5",
+      "20"
+    ],
+    "correct_option": 1,
+    "explanation_en": "At least one = 70 + 65 - 25 = 110. Neither = 120 - 110 = 10.",
+    "explanation_hi": "कम से कम एक भाषा = 70+65-25 = 110 => दोनों में से कोई नहीं = 120 - 110 = 10।",
+    "shortcut_en": "At least one = 70 + 65 - 25 = 110. Neither = 120 - 110 = 10.",
+    "shortcut_hi": "कम से कम एक भाषा = 70+65-25 = 110 => दोनों में से कोई नहीं = 120 - 110 = 10।",
+    "formula_text": "N - (A + B - A∩B)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Blood Relations",
+    "topic_name": "Family Tree Gender Count",
+    "difficulty": "moderate",
+    "question_en": "In a family of 6 members P, Q, R, S, T, U: P and Q are a married couple (P is male). R is the only son of P. S is the sister of R. T is the mother of P, and U is Q's father. How is Q related to S?",
+    "question_hi": "6 सदस्यों P, Q, R, S, T, U के परिवार में P (पुरुष) व Q विवाहित जोड़ा हैं। R, P का इकलौता पुत्र और S, R की बहन है। Q का S से क्या संबंध है?",
+    "options_en": [
+      "Aunt",
+      "Grandmother",
+      "Mother",
+      "Sister"
+    ],
+    "options_hi": [
+      "चाची",
+      "दादी",
+      "माता",
+      "बहन"
+    ],
+    "correct_option": 2,
+    "explanation_en": "P is male spouse of Q -> Q is female (mother of R and S).",
+    "explanation_hi": "P पति व Q पत्नी हैं; R व S उनकी संतान हैं => Q, S की माता हैं।",
+    "shortcut_en": "P is male spouse of Q -> Q is female (mother of R and S).",
+    "shortcut_hi": "P पति व Q पत्नी हैं; R व S उनकी संतान हैं => Q, S की माता हैं।",
+    "formula_text": "Married couple gender inference",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Course of Action",
+    "topic_name": "Logical Administrative Response",
+    "difficulty": "moderate",
+    "question_en": "Statement: \"Unusually heavy monsoon rains have flooded three low-lying residential wards in the city.\" Which Course of Action logically follows?",
+    "question_hi": "कथन: \"असामान्य भारी बारिश से शहर के तीन निचले आवासीय वार्ड जलमग्न हो गए हैं।\" कौन सी कार्यवाही तार्किक है?",
+    "options_en": [
+      "Ban monsoon forecasts permanently",
+      "Close all hospitals across the state",
+      "Demolish all high-rise towers immediately",
+      "Deploy drainage pumps, evacuation boats, and temporary relief camps immediately"
+    ],
+    "options_hi": [
+      "मौसम पूर्वानुमान पर प्रतिबंध लगे",
+      "राज्य के सभी अस्पताल बंद करें",
+      "ऊँची इमारतें तुरंत गिराएं",
+      "तुरंत जल-निकासी पंप, बचाव नौकाएं व अस्थायी राहत शिविर तैनात किए जाएं"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Sound administrative course of action directly relieves the immediate flood problem.",
+    "explanation_hi": "जलभराव से राहत हेतु पंप व राहत शिविर ही व्यावहारिक कार्यवाही है।",
+    "shortcut_en": "Sound administrative course of action directly relieves the immediate flood problem.",
+    "shortcut_hi": "जलभराव से राहत हेतु पंप व राहत शिविर ही व्यावहारिक कार्यवाही है।",
+    "formula_text": "Proportionate actionable mitigation",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Fractional Mixed Geometric Series",
+    "difficulty": "hard",
+    "question_en": "Find the missing number in the series: 12, 6, 6, 9, 18, ?",
+    "question_hi": "श्रेणी 12, 6, 6, 9, 18, ? में लुप्त संख्या ज्ञात कीजिए।",
+    "options_en": [
+      "36",
+      "45",
+      "54",
+      "40"
+    ],
+    "options_hi": [
+      "36",
+      "45",
+      "54",
+      "40"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Multipliers increase by +0.5: ×0.5 (6), ×1 (6), ×1.5 (9), ×2 (18), ×2.5 (45).",
+    "explanation_hi": "गुणक क्रमशः ×0.5, ×1, ×1.5, ×2, ×2.5 हैं => 18 × 2.5 = 45।",
+    "shortcut_en": "Multipliers increase by +0.5: ×0.5 (6), ×1 (6), ×1.5 (9), ×2 (18), ×2.5 (45).",
+    "shortcut_hi": "गुणक क्रमशः ×0.5, ×1, ×1.5, ×2, ×2.5 हैं => 18 × 2.5 = 45।",
+    "formula_text": "×0.5, ×1.0, ×1.5, ×2.0, ×2.5",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Stepwise Odd/Even Index Cipher",
+    "difficulty": "hard",
+    "question_en": "In a code language, \"COMPUTER\" is coded as \"RFUVQNPC\". How will \"MEDICINE\" be coded using the SAME logic?",
+    "question_hi": "यदि कूट भाषा में \"COMPUTER\" को \"RFUVQNPC\" लिखा जाए, तो उसी तर्क से \"MEDICINE\" को क्या लिखा जाएगा?",
+    "options_en": [
+      "EOJDJEFM",
+      "EOJDEJFM",
+      "FOKDKFGN",
+      "EOJDJFME"
+    ],
+    "options_hi": [
+      "EOJDJEFM",
+      "EOJDEJFM",
+      "FOKDKFGN",
+      "EOJDJFME"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Reverse the word: COMPUTER becomes RETUPMOC. Keep the first and last letters unchanged and shift each middle letter by +1 to get RFUVQNPC. Reversing MEDICINE gives ENICIDEM; keeping E and M fixed and shifting NICIDE by +1 yields EOJDJEFM.",
+    "explanation_hi": "शब्द को उलटकर पहले व अंतिम अक्षर को स्थिर रख शेष मध्य अक्षरों में +1 करें: MEDICINE -> ENICIDEM -> EOJDJEFM।",
+    "shortcut_en": "Reverse the word: COMPUTER becomes RETUPMOC. Keep the first and last letters unchanged and shift each middle letter by +1 to get RFUVQNPC. R",
+    "shortcut_hi": "शब्द को उलटकर पहले व अंतिम अक्षर को स्थिर रख शेष मध्य अक्षरों में +1 करें: MEDICINE -> ENICIDEM -> EOJDJEFM।",
+    "formula_text": "Reverse + keep ends + middle +1",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Floor Puzzle",
+    "topic_name": "6-Floor Building Logic Inference",
+    "difficulty": "hard",
+    "question_en": "Six people P, Q, R, S, T, U live on 6 floors (1 bottom to 6 top). U lives on an even-numbered floor below floor 5. Two floors lie between U and S. Q lives immediately above R. T lives on floor 1. Who lives on Floor 3?",
+    "question_hi": "छह व्यक्ति P, Q, R, S, T, U एक 6 मंजिला इमारत (नीचे से ऊपर 1 से 6) में रहते हैं। T मंजिल 1 पर है। U मंजिल 5 से नीचे सम संख्या मंजिल पर है। U व S के बीच दो मंजिल हैं। Q, R के ठीक ऊपर रहता है। मंजिल 3 पर कौन रहता है?",
+    "options_en": [
+      "Q",
+      "P",
+      "S",
+      "R"
+    ],
+    "options_hi": [
+      "Q",
+      "P",
+      "S",
+      "R"
+    ],
+    "correct_option": 3,
+    "explanation_en": "T=1. U even below 5 -> U=2 or 4. If U=4, 2 floors between U(4) and S -> S=1 (taken by T!). So U MUST be Floor 2! Then 2 floors between U(2) and S -> S=5! Remaining floors: 3, 4, 6. Q immediately above R fits ONLY 4(Q) & 3(R) (leaving P=6)! Thus Floor 3 = R.",
+    "explanation_hi": "T=1 => U=2 (क्योंकि U=4 पर S=1 संभव नहीं), अतः S=5; Q ठीक R के ऊपर => Q=4, R=3, P=6। मंजिल 3 पर R रहता है।",
+    "shortcut_en": "T=1. U even below 5 -> U=2 or 4. If U=4, 2 floors between U(4) and S -> S=1 (taken by T!). So U MUST be Floor 2! Then 2 floors between U(2) ",
+    "shortcut_hi": "T=1 => U=2 (क्योंकि U=4 पर S=1 संभव नहीं), अतः S=5; Q ठीक R के ऊपर => Q=4, R=3, P=6। मंजिल 3 पर R रहता है।",
+    "formula_text": "Constraint elimination on floors",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Cube Minus Square Triple Pattern",
+    "difficulty": "hard",
+    "question_en": "Identify the next number in the series: 0, 4, 18, 48, 100, ?",
+    "question_hi": "श्रेणी 0, 4, 18, 48, 100, ? में अगली संख्या ज्ञात कीजिए।",
+    "options_en": [
+      "160",
+      "196",
+      "180",
+      "175"
+    ],
+    "options_hi": [
+      "160",
+      "196",
+      "180",
+      "175"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Rule: n³ - n² for n=1..6 -> 1-1=0, 8-4=4, 27-9=18, 64-16=48, 125-25=100, 216-36 = 180.",
+    "explanation_hi": "नियम: n³ - n² (n=6 पर 216 - 36 = 180)।",
+    "shortcut_en": "Rule: n³ - n² for n=1..6 -> 1-1=0, 8-4=4, 27-9=18, 64-16=48, 125-25=100, 216-36 = 180.",
+    "shortcut_hi": "नियम: n³ - n² (n=6 पर 216 - 36 = 180)।",
+    "formula_text": "n³ - n²",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Blood Relations",
+    "topic_name": "Ambiguous Gender Trap Check",
+    "difficulty": "hard",
+    "question_en": "If A $ B means A is son of B, A # B means A is sister of B, A @ B means A is father of B, and A * B means A is mother of B, which expression proves \"P is Grandfather of S\"?",
+    "question_hi": "यदि A$B = A, B का पुत्र; A#B = बहन; A@B = पिता; A*B = माता हो, तो कौन सा समीकरण दर्शाता है कि \"P, S का दादा है\"?",
+    "options_en": [
+      "P @ Q @ S",
+      "P * Q @ S",
+      "P @ Q # S",
+      "S @ Q @ P"
+    ],
+    "options_hi": [
+      "P @ Q @ S",
+      "P * Q @ S",
+      "P @ Q # S",
+      "S @ Q @ P"
+    ],
+    "correct_option": 0,
+    "explanation_en": "P @ Q -> P is father of Q; Q @ S -> Q is father of S -> P is paternal grandfather of S.",
+    "explanation_hi": "P @ Q (P, Q के पिता) व Q @ S (Q, S के पिता) => P, S के दादा हैं।",
+    "shortcut_en": "P @ Q -> P is father of Q; Q @ S -> Q is father of S -> P is paternal grandfather of S.",
+    "shortcut_hi": "P @ Q (P, Q के पिता) व Q @ S (Q, S के पिता) => P, S के दादा हैं।",
+    "formula_text": "Chain two father links",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Input-Output",
+    "topic_name": "Machine Stepwise Word-Number Sort",
+    "difficulty": "hard",
+    "question_en": "How many steps does standard single-pass left-to-right selection shifting (\"number in ascending order, then word in alphabetical order\") take to arrange the input \"34 apple 12 zebra 25 mango\" into the final output \"12 apple 25 mango 34 zebra\"?",
+    "question_hi": "इनपुट \"34 apple 12 zebra 25 mango\" को प्रत्येक चरण में एक-एक करके बाएं से \"संख्या (बढ़ते क्रम) फिर शब्द (वर्णक्रम)\" व्यवस्थित करने पर अंतिम आउटपुट \"12 apple 25 mango 34 zebra\" कुल कितने चरणों में बनेगा?",
+    "options_en": [
+      "6 steps",
+      "4 steps",
+      "3 steps",
+      "5 steps"
+    ],
+    "options_hi": [
+      "6 चरण",
+      "4 चरण",
+      "3 चरण",
+      "5 चरण"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Step 1: [12] 34 apple zebra 25 mango. Step 2: 12 [apple] 34 zebra 25 mango. Step 3: 12 apple [25] 34 zebra mango. Step 4: 12 apple 25 [mango] 34 zebra (already 34 before zebra -> complete in 4 steps!).",
+    "explanation_hi": "चरण 1: 12 आगे; चरण 2: apple; चरण 3: 25; चरण 4: mango (शेष 34 zebra स्वतः व्यवस्थित) => कुल 4 चरण।",
+    "shortcut_en": "Step 1: [12] 34 apple zebra 25 mango. Step 2: 12 [apple] 34 zebra 25 mango. Step 3: 12 apple [25] 34 zebra mango. Step 4: 12 apple 25 [mango",
+    "shortcut_hi": "चरण 1: 12 आगे; चरण 2: apple; चरण 3: 25; चरण 4: mango (शेष 34 zebra स्वतः व्यवस्थित) => कुल 4 चरण।",
+    "formula_text": "Simulate step-by-step shifting",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Direction Sense",
+    "topic_name": "Multi-Leg Cartesian Displacement",
+    "difficulty": "hard",
+    "question_en": "Walking from Home, Priya goes 8 km East, turns left and walks 6 km, turns left and walks 16 km, and finally turns right and walks 9 km. What is her straight-line distance from Home?",
+    "question_hi": "प्रिया घर से 8 किमी पूर्व चलकर बाएं मुड़ती है और 6 किमी चलती है, फिर बाएं मुड़कर 16 किमी चलती है, और अंत में दाएं मुड़कर 9 किमी चलती है। घर से उसकी सीधी दूरी कितनी है?",
+    "options_en": [
+      "15 km",
+      "17 km",
+      "23 km",
+      "19 km"
+    ],
+    "options_hi": [
+      "15 किमी",
+      "17 किमी",
+      "23 किमी",
+      "19 किमी"
+    ],
+    "correct_option": 1,
+    "explanation_en": "East-West net = +8 - 16 = -8 km (8 km West). North-South net = +6 + 9 = +15 km (15 km North). Distance = √(8² + 15²) = 17 km.",
+    "explanation_hi": "क्षैतिज = 8 किमी पश्चिम; ऊर्ध्वाधर = 6+9 = 15 किमी उत्तर => दूरी = √(8²+15²) = 17 किमी।",
+    "shortcut_en": "East-West net = +8 - 16 = -8 km (8 km West). North-South net = +6 + 9 = +15 km (15 km North). Distance = √(8² + 15²) = 17 km.",
+    "shortcut_hi": "क्षैतिज = 8 किमी पश्चिम; ऊर्ध्वाधर = 6+9 = 15 किमी उत्तर => दूरी = √(8²+15²) = 17 किमी।",
+    "formula_text": "√(Δx² + Δy²)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Seating Arrangement",
+    "topic_name": "Two Parallel Rows 8 People",
+    "difficulty": "hard",
+    "question_en": "Four friends A, B, C, D sit in Row-1 facing South and P, Q, R, S sit in Row-2 facing North directly opposite them (A, B, C, D sit in left-to-right order from viewer perspective). A sits at one extreme end and faces P. B sits immediately next to A. D faces R, who sits at the other extreme end. S sits immediately next to P. Whom does C face?",
+    "question_hi": "चार मित्र A, B, C, D दक्षिण की ओर पंक्ति-1 में और P, Q, R, S उत्तर की ओर पंक्ति-2 में आमने-सामने बैठे हैं। A एक छोर पर P के सामने बैठा है। B, A के ठीक बगल में है। D, R के सामने है जो दूसरे छोर पर बैठा है। S, P के ठीक बगल में बैठा है। C किसके सामने बैठा है?",
+    "options_en": [
+      "S",
+      "P",
+      "R",
+      "Q"
+    ],
+    "options_hi": [
+      "S",
+      "P",
+      "R",
+      "Q"
+    ],
+    "correct_option": 3,
+    "explanation_en": "End 1: A faces P; next to them B faces S; next C faces Q; End 4: D faces R. Hence C faces Q.",
+    "explanation_hi": "छोर-1 पर A-P, फिर B-S, फिर C-Q और छोर-2 पर D-R बैठे हैं => C के सामने Q बैठा है।",
+    "shortcut_en": "End 1: A faces P; next to them B faces S; next C faces Q; End 4: D faces R. Hence C faces Q.",
+    "shortcut_hi": "छोर-1 पर A-P, फिर B-S, फिर C-Q और छोर-2 पर D-R बैठे हैं => C के सामने Q बैठा है।",
+    "formula_text": "Map opposite fixed slots",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Analogy",
+    "topic_name": "Prime Gap Logic (7, 13, 19)",
+    "difficulty": "hard",
+    "question_en": "Select the option related in the SAME way as (3, 18, 36) and (4, 32, 64) are related.",
+    "question_hi": "उस विकल्प को चुनिए जो ठीक उसी तरह संबंधित है जैसे (3, 18, 36) व (4, 32, 64) हैं।",
+    "options_en": [
+      "(5, 50, 100)",
+      "(5, 25, 75)",
+      "(6, 36, 108)",
+      "(5, 40, 80)"
+    ],
+    "options_hi": [
+      "(5, 50, 100)",
+      "(5, 25, 75)",
+      "(6, 36, 108)",
+      "(5, 40, 80)"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Rule: (n, 2n², 4n²) -> 3, 2×9=18, 4×9=36; 4, 2×16=32, 4×16=64; 5, 2×25=50, 4×25=100.",
+    "explanation_hi": "नियम: (n, 2n², 4n²) => (5, 50, 100)।",
+    "shortcut_en": "Rule: (n, 2n², 4n²) -> 3, 2×9=18, 4×9=36; 4, 2×16=32, 4×16=64; 5, 2×25=50, 4×25=100.",
+    "shortcut_hi": "नियम: (n, 2n², 4n²) => (5, 50, 100)।",
+    "formula_text": "(n, 2n², 4n²)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Critical Reasoning",
+    "topic_name": "Strong vs Weak Argument Policy Check",
+    "difficulty": "hard",
+    "question_en": "Statement: \"Should the government subsidize solar rooftop installations for rural households?\" Argument I: \"Yes, it reduces grid transmission losses and cuts recurring rural electricity bills.\" Argument II: \"No, solar panels work only in cities.\" Which argument is strong?",
+    "question_hi": "कथन: \"क्या सरकार को ग्रामीण घरों के लिए रूफटॉप सोलर पर सब्सिडी देनी चाहिए?\" तर्क I: \"हाँ, इससे बिजली ग्रिड हानि घटती है और ग्रामीण बिजली बिल कम होते हैं।\" तर्क II: \"नहीं, सोलर पैनल केवल शहरों में काम करते हैं।\" कौन सा तर्क प्रबल है?",
+    "options_en": [
+      "Only Argument II is strong",
+      "Both I and II are strong",
+      "Only Argument I is strong",
+      "Neither I nor II is strong"
+    ],
+    "options_hi": [
+      "केवल तर्क II प्रबल है",
+      "दोनों I व II प्रबल हैं",
+      "केवल तर्क I प्रबल है",
+      "न I न II प्रबल है"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Argument I states valid technical & economic benefits; Argument II is factually false.",
+    "explanation_hi": "तर्क I वास्तविक आर्थिक व तकनीकी लाभ बताता है जबकि तर्क II तथ्यहीन है।",
+    "shortcut_en": "Argument I states valid technical & economic benefits; Argument II is factually false.",
+    "shortcut_hi": "तर्क I वास्तविक आर्थिक व तकनीकी लाभ बताता है जबकि तर्क II तथ्यहीन है।",
+    "formula_text": "Factually grounded benefit = strong",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "ssc-gd"
+    ]
+  }
+]

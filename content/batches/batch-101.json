@@ -1,0 +1,1752 @@
+[
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Trigonometry",
+    "topic_name": "Basic Identity Sec2 - Tan2",
+    "difficulty": "easy",
+    "question_en": "Evaluate the exact value of 7sec²θ - 7tan²θ + 5.",
+    "question_hi": "7sec²θ - 7tan²θ + 5 का मान ज्ञात कीजिए।",
+    "options_en": [
+      "7",
+      "5",
+      "1",
+      "12"
+    ],
+    "options_hi": [
+      "7",
+      "5",
+      "1",
+      "12"
+    ],
+    "correct_option": 3,
+    "explanation_en": "7(sec²θ - tan²θ) + 5 = 7(1) + 5 = 12.",
+    "explanation_hi": "sec²θ - tan²θ = 1 => 7(1) + 5 = 12।",
+    "shortcut_en": "7(sec²θ - tan²θ) + 5 = 7(1) + 5 = 12.",
+    "shortcut_hi": "sec²θ - tan²θ = 1 => 7(1) + 5 = 12।",
+    "formula_text": "sec²θ - tan²θ = 1",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Trigonometry",
+    "topic_name": "Standard Angle Values",
+    "difficulty": "easy",
+    "question_en": "Find the value of (sin 30° + cos 60° + tan 45°).",
+    "question_hi": "(sin 30° + cos 60° + tan 45°) का मान क्या है?",
+    "options_en": [
+      "2",
+      "1",
+      "1.5",
+      "2.5"
+    ],
+    "options_hi": [
+      "2",
+      "1",
+      "1.5",
+      "2.5"
+    ],
+    "correct_option": 0,
+    "explanation_en": "sin 30° = 0.5, cos 60° = 0.5, tan 45° = 1 -> Sum = 2.",
+    "explanation_hi": "0.5 + 0.5 + 1 = 2।",
+    "shortcut_en": "sin 30° = 0.5, cos 60° = 0.5, tan 45° = 1 -> Sum = 2.",
+    "shortcut_hi": "0.5 + 0.5 + 1 = 2।",
+    "formula_text": "sin30=cos60=½",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Trigonometry",
+    "topic_name": "Complementary Angles Product",
+    "difficulty": "easy",
+    "question_en": "Find the value of tan 15° · tan 25° · tan 45° · tan 65° · tan 75°.",
+    "question_hi": "tan 15° · tan 25° · tan 45° · tan 65° · tan 75° का मान ज्ञात कीजिए।",
+    "options_en": [
+      "0",
+      "√3",
+      "1",
+      "1/√3"
+    ],
+    "options_hi": [
+      "0",
+      "√3",
+      "1",
+      "1/√3"
+    ],
+    "correct_option": 2,
+    "explanation_en": "tan A · tan(90°-A) = 1. Pairs (15°,75°) and (25°,65°) multiply to 1, and tan 45° = 1.",
+    "explanation_hi": "tan θ · cot θ = 1 से सभी युग्म 1 हो जाते हैं => उत्तर = 1।",
+    "shortcut_en": "tan A · tan(90°-A) = 1. Pairs (15°,75°) and (25°,65°) multiply to 1, and tan 45° = 1.",
+    "shortcut_hi": "tan θ · cot θ = 1 से सभी युग्म 1 हो जाते हैं => उत्तर = 1।",
+    "formula_text": "tan θ · tan(90°-θ) = 1",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Trigonometry",
+    "topic_name": "Right Triangle Sine Ratio",
+    "difficulty": "easy",
+    "question_en": "If sin θ = 8/17 (θ acute), find the value of sec θ.",
+    "question_hi": "यदि sin θ = 8/17 (θ न्यूनकोण) है, तो sec θ का मान क्या होगा?",
+    "options_en": [
+      "15/17",
+      "17/15",
+      "17/8",
+      "8/15"
+    ],
+    "options_hi": [
+      "15/17",
+      "17/15",
+      "17/8",
+      "8/15"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Using triplet (8, 15, 17): cos θ = 15/17 -> sec θ = 17/15.",
+    "explanation_hi": "त्रिक (8, 15, 17) से cos θ = 15/17 => sec θ = 17/15।",
+    "shortcut_en": "Using triplet (8, 15, 17): cos θ = 15/17 -> sec θ = 17/15.",
+    "shortcut_hi": "त्रिक (8, 15, 17) से cos θ = 15/17 => sec θ = 17/15।",
+    "formula_text": "sec θ = H/B",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Algebra",
+    "topic_name": "x + 1/x Square Identity",
+    "difficulty": "easy",
+    "question_en": "If m + 1/m = 9, find the value of m² + 1/m².",
+    "question_hi": "यदि m + 1/m = 9 हो, तो m² + 1/m² का मान क्या होगा?",
+    "options_en": [
+      "81",
+      "83",
+      "79",
+      "77"
+    ],
+    "options_hi": [
+      "81",
+      "83",
+      "79",
+      "77"
+    ],
+    "correct_option": 2,
+    "explanation_en": "m² + 1/m² = 9² - 2 = 81 - 2 = 79.",
+    "explanation_hi": "m² + 1/m² = 9² - 2 = 79।",
+    "shortcut_en": "m² + 1/m² = 9² - 2 = 81 - 2 = 79.",
+    "shortcut_hi": "m² + 1/m² = 9² - 2 = 79।",
+    "formula_text": "k² - 2",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Algebra",
+    "topic_name": "x - 1/x Square Identity",
+    "difficulty": "easy",
+    "question_en": "If a - 1/a = 6, calculate a² + 1/a².",
+    "question_hi": "यदि a - 1/a = 6 हो, तो a² + 1/a² का मान ज्ञात कीजिए।",
+    "options_en": [
+      "38",
+      "34",
+      "36",
+      "40"
+    ],
+    "options_hi": [
+      "38",
+      "34",
+      "36",
+      "40"
+    ],
+    "correct_option": 0,
+    "explanation_en": "a² + 1/a² = k² + 2 = 36 + 2 = 38.",
+    "explanation_hi": "a² + 1/a² = 6² + 2 = 38।",
+    "shortcut_en": "a² + 1/a² = k² + 2 = 36 + 2 = 38.",
+    "shortcut_hi": "a² + 1/a² = 6² + 2 = 38।",
+    "formula_text": "k² + 2",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Algebra",
+    "topic_name": "x + 1/x Cube Identity",
+    "difficulty": "easy",
+    "question_en": "If x + 1/x = 4, find x³ + 1/x³.",
+    "question_hi": "यदि x + 1/x = 4 हो, तो x³ + 1/x³ ज्ञात कीजिए।",
+    "options_en": [
+      "64",
+      "76",
+      "48",
+      "52"
+    ],
+    "options_hi": [
+      "64",
+      "76",
+      "48",
+      "52"
+    ],
+    "correct_option": 3,
+    "explanation_en": "x³ + 1/x³ = k³ - 3k = 64 - 12 = 52.",
+    "explanation_hi": "x³ + 1/x³ = 4³ - 3(4) = 52।",
+    "shortcut_en": "x³ + 1/x³ = k³ - 3k = 64 - 12 = 52.",
+    "shortcut_hi": "x³ + 1/x³ = 4³ - 3(4) = 52।",
+    "formula_text": "k³ - 3k",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Algebra",
+    "topic_name": "Sum of Squares Zero Property",
+    "difficulty": "easy",
+    "question_en": "If (a - 3)² + (b - 4)² + (c - 5)² = 0, find the value of (a + b + c).",
+    "question_hi": "यदि (a - 3)² + (b - 4)² + (c - 5)² = 0 हो, तो (a + b + c) ज्ञात कीजिए।",
+    "options_en": [
+      "0",
+      "10",
+      "12",
+      "14"
+    ],
+    "options_hi": [
+      "0",
+      "10",
+      "12",
+      "14"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Sum of real squares = 0 implies a = 3, b = 4, c = 5 -> Sum = 12.",
+    "explanation_hi": "प्रत्येक वर्ग पद शून्य होगा: a=3, b=4, c=5 => योग = 12।",
+    "shortcut_en": "Sum of real squares = 0 implies a = 3, b = 4, c = 5 -> Sum = 12.",
+    "shortcut_hi": "प्रत्येक वर्ग पद शून्य होगा: a=3, b=4, c=5 => योग = 12।",
+    "formula_text": "Sum of squares = 0",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Heights & Distances",
+    "topic_name": "Tower Elevation 60 Degrees",
+    "difficulty": "easy",
+    "question_en": "From a point 20 m away from the foot of a vertical tower, the angle of elevation of its top is 60°. Find the height of the tower.",
+    "question_hi": "एक मीनार के आधार से 20 मी दूर बिंदु से शिखर का उन्नयन कोण 60° है। मीनार की ऊँचाई ज्ञात कीजिए।",
+    "options_en": [
+      "20√3 m",
+      "20 m",
+      "20/√3 m",
+      "40 m"
+    ],
+    "options_hi": [
+      "20√3 मी",
+      "20 मी",
+      "20/√3 मी",
+      "40 मी"
+    ],
+    "correct_option": 0,
+    "explanation_en": "h / 20 = tan 60° = √3 -> h = 20√3 m.",
+    "explanation_hi": "ऊँचाई h = 20 × tan 60° = 20√3 मी।",
+    "shortcut_en": "h / 20 = tan 60° = √3 -> h = 20√3 m.",
+    "shortcut_hi": "ऊँचाई h = 20 × tan 60° = 20√3 मी।",
+    "formula_text": "h = d·tan θ",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Heights & Distances",
+    "topic_name": "Shadow Equal to Pole",
+    "difficulty": "easy",
+    "question_en": "When the length of the shadow of a vertical pole equals its height, what is the Sun's angle of elevation?",
+    "question_hi": "जब किसी ऊर्ध्वाधर खंभे की छाया की लंबाई उसकी ऊँचाई के बराबर हो, तो सूर्य का उन्नयन कोण कितना होगा?",
+    "options_en": [
+      "30°",
+      "60°",
+      "90°",
+      "45°"
+    ],
+    "options_hi": [
+      "30°",
+      "60°",
+      "90°",
+      "45°"
+    ],
+    "correct_option": 3,
+    "explanation_en": "tan θ = h / h = 1 -> θ = 45°.",
+    "explanation_hi": "tan θ = 1 => θ = 45°।",
+    "shortcut_en": "tan θ = h / h = 1 -> θ = 45°.",
+    "shortcut_hi": "tan θ = 1 => θ = 45°।",
+    "formula_text": "tan 45° = 1",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Algebra",
+    "topic_name": "Simple Two-Var Square Formula",
+    "difficulty": "easy",
+    "question_en": "If a + b = 11 and ab = 24, find a² + b².",
+    "question_hi": "यदि a + b = 11 व ab = 24 हो, तो a² + b² ज्ञात कीजिए।",
+    "options_en": [
+      "121",
+      "73",
+      "97",
+      "49"
+    ],
+    "options_hi": [
+      "121",
+      "73",
+      "97",
+      "49"
+    ],
+    "correct_option": 1,
+    "explanation_en": "a² + b² = (a + b)² - 2ab = 121 - 48 = 73.",
+    "explanation_hi": "a² + b² = 11² - 2(24) = 121 - 48 = 73।",
+    "shortcut_en": "a² + b² = (a + b)² - 2ab = 121 - 48 = 73.",
+    "shortcut_hi": "a² + b² = 11² - 2(24) = 121 - 48 = 73।",
+    "formula_text": "(a+b)² - 2ab",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Trigonometry",
+    "topic_name": "Cos2 - Sin2 Value",
+    "difficulty": "easy",
+    "question_en": "Given sin θ = 3/5 (θ acute), find the value of cos²θ - sin²θ.",
+    "question_hi": "यदि sin θ = 3/5 (θ न्यूनकोण) हो, तो cos²θ - sin²θ का मान ज्ञात कीजिए।",
+    "options_en": [
+      "16/25",
+      "1/5",
+      "7/25",
+      "24/25"
+    ],
+    "options_hi": [
+      "16/25",
+      "1/5",
+      "7/25",
+      "24/25"
+    ],
+    "correct_option": 2,
+    "explanation_en": "cos θ = 4/5 -> cos²θ - sin²θ = 16/25 - 9/25 = 7/25.",
+    "explanation_hi": "cos θ = 4/5 => 16/25 - 9/25 = 7/25।",
+    "shortcut_en": "cos θ = 4/5 -> cos²θ - sin²θ = 16/25 - 9/25 = 7/25.",
+    "shortcut_hi": "cos θ = 4/5 => 16/25 - 9/25 = 7/25।",
+    "formula_text": "cos 2θ = cos²θ - sin²θ",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Algebra",
+    "topic_name": "Difference of Cubes Factor",
+    "difficulty": "easy",
+    "question_en": "Evaluate (27³ - 17³) / (27² + 27×17 + 17²).",
+    "question_hi": "(27³ - 17³) / (27² + 27×17 + 17²) का मान ज्ञात कीजिए।",
+    "options_en": [
+      "10",
+      "44",
+      "20",
+      "17"
+    ],
+    "options_hi": [
+      "10",
+      "44",
+      "20",
+      "17"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Using (a³ - b³)/(a² + ab + b²) = a - b = 27 - 17 = 10.",
+    "explanation_hi": "(a³ - b³)/(a²+ab+b²) = a - b = 27 - 17 = 10।",
+    "shortcut_en": "Using (a³ - b³)/(a² + ab + b²) = a - b = 27 - 17 = 10.",
+    "shortcut_hi": "(a³ - b³)/(a²+ab+b²) = a - b = 27 - 17 = 10।",
+    "formula_text": "a³ - b³ identity",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Trigonometry",
+    "topic_name": "Sin A = Cos B Relation",
+    "difficulty": "easy",
+    "question_en": "If sin(3x - 15°) = cos(2x + 5°) where both angles are acute, find x.",
+    "question_hi": "यदि sin(3x - 15°) = cos(2x + 5°) (न्यूनकोण) हो, तो x का मान क्या होगा?",
+    "options_en": [
+      "18°",
+      "22°",
+      "15°",
+      "20°"
+    ],
+    "options_hi": [
+      "18°",
+      "22°",
+      "15°",
+      "20°"
+    ],
+    "correct_option": 3,
+    "explanation_en": "(3x - 15) + (2x + 5) = 90 -> 5x - 10 = 90 -> 5x = 100 -> x = 20°.",
+    "explanation_hi": "3x - 15 + 2x + 5 = 90 => 5x = 100 => x = 20°।",
+    "shortcut_en": "(3x - 15) + (2x + 5) = 90 -> 5x - 10 = 90 -> 5x = 100 -> x = 20°.",
+    "shortcut_hi": "3x - 15 + 2x + 5 = 90 => 5x = 100 => x = 20°।",
+    "formula_text": "sin A = cos B => A+B = 90°",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Algebra",
+    "topic_name": "x + 1/x = 2 Trick",
+    "difficulty": "easy",
+    "question_en": "If x + 1/x = 2, find the value of x^57 + 1/x^89.",
+    "question_hi": "यदि x + 1/x = 2 हो, तो x^57 + 1/x^89 का मान ज्ञात कीजिए।",
+    "options_en": [
+      "2",
+      "0",
+      "1",
+      "-2"
+    ],
+    "options_hi": [
+      "2",
+      "0",
+      "1",
+      "-2"
+    ],
+    "correct_option": 0,
+    "explanation_en": "x + 1/x = 2 implies x = 1, so 1^57 + 1/1^89 = 1 + 1 = 2.",
+    "explanation_hi": "x + 1/x = 2 => x = 1 => 1 + 1 = 2।",
+    "shortcut_en": "x + 1/x = 2 implies x = 1, so 1^57 + 1/1^89 = 1 + 1 = 2.",
+    "shortcut_hi": "x + 1/x = 2 => x = 1 => 1 + 1 = 2।",
+    "formula_text": "x = 1",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Algebra",
+    "topic_name": "Power 4 from x + 1/x",
+    "difficulty": "moderate",
+    "question_en": "If x - 1/x = 3, find x⁴ + 1/x⁴.",
+    "question_hi": "यदि x - 1/x = 3 हो, तो x⁴ + 1/x⁴ का मान ज्ञात कीजिए।",
+    "options_en": [
+      "121",
+      "119",
+      "123",
+      "47"
+    ],
+    "options_hi": [
+      "121",
+      "119",
+      "123",
+      "47"
+    ],
+    "correct_option": 1,
+    "explanation_en": "x² + 1/x² = 3² + 2 = 11. Then x⁴ + 1/x⁴ = 11² - 2 = 121 - 2 = 119.",
+    "explanation_hi": "x² + 1/x² = 11 => x⁴ + 1/x⁴ = 11² - 2 = 119।",
+    "shortcut_en": "x² + 1/x² = 3² + 2 = 11. Then x⁴ + 1/x⁴ = 11² - 2 = 121 - 2 = 119.",
+    "shortcut_hi": "x² + 1/x² = 11 => x⁴ + 1/x⁴ = 11² - 2 = 119।",
+    "formula_text": "(k²+2)² - 2",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Algebra",
+    "topic_name": "Power 5 Formula",
+    "difficulty": "moderate",
+    "question_en": "If x + 1/x = 3, compute x⁵ + 1/x⁵.",
+    "question_hi": "यदि x + 1/x = 3 हो, तो x⁵ + 1/x⁵ का मान ज्ञात कीजिए।",
+    "options_en": [
+      "126",
+      "119",
+      "123",
+      "141"
+    ],
+    "options_hi": [
+      "126",
+      "119",
+      "123",
+      "141"
+    ],
+    "correct_option": 2,
+    "explanation_en": "x²+1/x² = 7; x³+1/x³ = 18. Formula: x⁵+1/x⁵ = (x²+1/x²)(x³+1/x³) - (x+1/x) = 7×18 - 3 = 123.",
+    "explanation_hi": "x⁵+1/x⁵ = 7 × 18 - 3 = 123।",
+    "shortcut_en": "x²+1/x² = 7; x³+1/x³ = 18. Formula: x⁵+1/x⁵ = (x²+1/x²)(x³+1/x³) - (x+1/x) = 7×18 - 3 = 123.",
+    "shortcut_hi": "x⁵+1/x⁵ = 7 × 18 - 3 = 123।",
+    "formula_text": "P5 = P2·P3 - P1",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Algebra",
+    "topic_name": "Cubic Symmetric Sum a+b+c=0",
+    "difficulty": "moderate",
+    "question_en": "If a = 24, b = 15, and c = -39, evaluate a³ + b³ + c³.",
+    "question_hi": "यदि a = 24, b = 15 और c = -39 हो, तो a³ + b³ + c³ का मान ज्ञात कीजिए।",
+    "options_en": [
+      "42120",
+      "0",
+      "-14040",
+      "-42120"
+    ],
+    "options_hi": [
+      "42120",
+      "0",
+      "-14040",
+      "-42120"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Here a + b + c = 24 + 15 - 39 = 0, so a³ + b³ + c³ = 3abc = 3 × 24 × 15 × (-39) = -42120.",
+    "explanation_hi": "a+b+c = 0 => a³+b³+c³ = 3abc = 3×24×15×(-39) = -42120।",
+    "shortcut_en": "Here a + b + c = 24 + 15 - 39 = 0, so a³ + b³ + c³ = 3abc = 3 × 24 × 15 × (-39) = -42120.",
+    "shortcut_hi": "a+b+c = 0 => a³+b³+c³ = 3abc = 3×24×15×(-39) = -42120।",
+    "formula_text": "a+b+c=0 => sum(cubes)=3abc",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Algebra",
+    "topic_name": "Three Var Identity Sum Cubes Non-Zero",
+    "difficulty": "moderate",
+    "question_en": "If a + b + c = 9 and ab + bc + ca = 26, find a³ + b³ + c³ - 3abc.",
+    "question_hi": "यदि a + b + c = 9 तथा ab + bc + ca = 26 हो, तो a³ + b³ + c³ - 3abc ज्ञात कीजिए।",
+    "options_en": [
+      "81",
+      "27",
+      "54",
+      "9"
+    ],
+    "options_hi": [
+      "81",
+      "27",
+      "54",
+      "9"
+    ],
+    "correct_option": 1,
+    "explanation_en": "a³+b³+c³-3abc = (a+b+c)[(a+b+c)² - 3(ab+bc+ca)] = 9[81 - 78] = 9 × 3 = 27.",
+    "explanation_hi": "9 × (9² - 3×26) = 9 × 3 = 27।",
+    "shortcut_en": "a³+b³+c³-3abc = (a+b+c)[(a+b+c)² - 3(ab+bc+ca)] = 9[81 - 78] = 9 × 3 = 27.",
+    "shortcut_hi": "9 × (9² - 3×26) = 9 × 3 = 27।",
+    "formula_text": "(Σa)[(Σa)² - 3(Σab)]",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Trigonometry",
+    "topic_name": "Sec + Tan Reciprocal",
+    "difficulty": "moderate",
+    "question_en": "If sec θ + tan θ = 4, find the exact value of sin θ (where θ is acute).",
+    "question_hi": "यदि sec θ + tan θ = 4 (θ न्यूनकोण) हो, तो sin θ का मान क्या होगा?",
+    "options_en": [
+      "15/17",
+      "8/17",
+      "15/8",
+      "7/25"
+    ],
+    "options_hi": [
+      "15/17",
+      "8/17",
+      "15/8",
+      "7/25"
+    ],
+    "correct_option": 0,
+    "explanation_en": "sec θ - tan θ = 1/4. Adding gives 2 sec θ = 17/4 -> sec θ = 17/8 -> cos θ = 8/17 -> sin θ = 15/17.",
+    "explanation_hi": "sec - tan = 1/4 => sec θ = 17/8 => sin θ = 15/17।",
+    "shortcut_en": "sec θ - tan θ = 1/4. Adding gives 2 sec θ = 17/4 -> sec θ = 17/8 -> cos θ = 8/17 -> sin θ = 15/17.",
+    "shortcut_hi": "sec - tan = 1/4 => sec θ = 17/8 => sin θ = 15/17।",
+    "formula_text": "(p² - 1)/(p² + 1)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Trigonometry",
+    "topic_name": "Cosec - Cot Reciprocal",
+    "difficulty": "moderate",
+    "question_en": "If cosec θ - cot θ = 1/3, find the value of cos θ (θ acute).",
+    "question_hi": "यदि cosec θ - cot θ = 1/3 (θ न्यूनकोण) हो, तो cos θ का मान ज्ञात कीजिए।",
+    "options_en": [
+      "3/5",
+      "3/4",
+      "4/5",
+      "5/13"
+    ],
+    "options_hi": [
+      "3/5",
+      "3/4",
+      "4/5",
+      "5/13"
+    ],
+    "correct_option": 2,
+    "explanation_en": "cosec θ + cot θ = 3. Adding: 2 cosec θ = 10/3 -> cosec θ = 5/3 -> sin θ = 3/5 -> cos θ = 4/5.",
+    "explanation_hi": "cosec + cot = 3 => cosec θ = 5/3 => cos θ = 4/5।",
+    "shortcut_en": "cosec θ + cot θ = 3. Adding: 2 cosec θ = 10/3 -> cosec θ = 5/3 -> sin θ = 3/5 -> cos θ = 4/5.",
+    "shortcut_hi": "cosec + cot = 3 => cosec θ = 5/3 => cos θ = 4/5।",
+    "formula_text": "cosec+cot = 1/(cosec-cot)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Trigonometry",
+    "topic_name": "Maximum Value a sin + b cos",
+    "difficulty": "moderate",
+    "question_en": "Find the maximum value of the expression (5 sin θ + 12 cos θ + 7).",
+    "question_hi": "व्यंजक (5 sin θ + 12 cos θ + 7) का अधिकतम मान क्या होगा?",
+    "options_en": [
+      "24",
+      "13",
+      "19",
+      "20"
+    ],
+    "options_hi": [
+      "24",
+      "13",
+      "19",
+      "20"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Max(a sin θ + b cos θ) = √(a² + b²) = √(5² + 12²) = 13. Plus 7 = 20.",
+    "explanation_hi": "अधिकतम मान = √(5² + 12²) + 7 = 13 + 7 = 20।",
+    "shortcut_en": "Max(a sin θ + b cos θ) = √(a² + b²) = √(5² + 12²) = 13. Plus 7 = 20.",
+    "shortcut_hi": "अधिकतम मान = √(5² + 12²) + 7 = 13 + 7 = 20।",
+    "formula_text": "Max = √(a²+b²) + c",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Trigonometry",
+    "topic_name": "Minimum Value a sin² + b cosec²",
+    "difficulty": "moderate",
+    "question_en": "What is the minimum possible value of (9 sin²θ + 4 cosec²θ) for acute θ?",
+    "question_hi": "न्यूनकोण θ के लिए (9 sin²θ + 4 cosec²θ) का न्यूनतम संभव मान क्या है?",
+    "options_en": [
+      "13",
+      "12",
+      "6",
+      "10"
+    ],
+    "options_hi": [
+      "13",
+      "12",
+      "6",
+      "10"
+    ],
+    "correct_option": 1,
+    "explanation_en": "By AM ≥ GM (since 9 ≥ 4, equal sin²=2/3 possible): min = 2√(9 × 4) = 2 × 6 = 12.",
+    "explanation_hi": "न्यूनतम मान = 2√(a·b) = 2√(9×4) = 12।",
+    "shortcut_en": "By AM ≥ GM (since 9 ≥ 4, equal sin²=2/3 possible): min = 2√(9 × 4) = 2 × 6 = 12.",
+    "shortcut_hi": "न्यूनतम मान = 2√(a·b) = 2√(9×4) = 12।",
+    "formula_text": "Min = 2√(ab)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Heights & Distances",
+    "topic_name": "Two Angles Elevation Horizontal Distance",
+    "difficulty": "moderate",
+    "question_en": "From a point on ground, angle of elevation to the top of a vertical tower is 30°. Moving 40 m toward the base increases the elevation to 60°. Find the height of the tower.",
+    "question_hi": "भूमि के किसी बिंदु से मीनार के शिखर का उन्नयन कोण 30° है। आधार की ओर 40 मी बढ़ने पर कोण 60° हो जाता है। मीनार की ऊँचाई क्या है?",
+    "options_en": [
+      "20√3 m",
+      "40√3 m",
+      "20 m",
+      "10√3 m"
+    ],
+    "options_hi": [
+      "20√3 मी",
+      "40√3 मी",
+      "20 मी",
+      "10√3 मी"
+    ],
+    "correct_option": 0,
+    "explanation_en": "d = h(cot 30° - cot 60°) -> 40 = h(√3 - 1/√3) = h(2/√3) -> h = 20√3 m.",
+    "explanation_hi": "40 = h(√3 - 1/√3) => h = 20√3 मी।",
+    "shortcut_en": "d = h(cot 30° - cot 60°) -> 40 = h(√3 - 1/√3) = h(2/√3) -> h = 20√3 m.",
+    "shortcut_hi": "40 = h(√3 - 1/√3) => h = 20√3 मी।",
+    "formula_text": "d = h(cot α - cot β)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Heights & Distances",
+    "topic_name": "Broken Tree Touching Ground",
+    "difficulty": "moderate",
+    "question_en": "A vertical tree is broken by wind at a height above ground so its top touches the ground 15 m from the base at an angle of 30° with ground. Find the ORIGINAL total height of the tree.",
+    "question_hi": "हवा से टूटा एक पेड़ आधार से 15 मी दूर जमीन को 30° कोण पर छूता है। पेड़ की मूल (पूर्ण) ऊँचाई क्या थी?",
+    "options_en": [
+      "15 m",
+      "5√3 m",
+      "30√3 m",
+      "15√3 m"
+    ],
+    "options_hi": [
+      "15 मी",
+      "5√3 मी",
+      "30√3 मी",
+      "15√3 मी"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Vertical stub = 15 tan 30° = 5√3 m. Broken slant part = 15 sec 30° = 10√3 m. Total = 15√3 m.",
+    "explanation_hi": "सीधा भाग = 5√3 व झुका भाग = 10√3 => कुल ऊँचाई = 15√3 मी।",
+    "shortcut_en": "Vertical stub = 15 tan 30° = 5√3 m. Broken slant part = 15 sec 30° = 10√3 m. Total = 15√3 m.",
+    "shortcut_hi": "सीधा भाग = 5√3 व झुका भाग = 10√3 => कुल ऊँचाई = 15√3 मी।",
+    "formula_text": "H = d(tan θ + sec θ)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Algebra",
+    "topic_name": "Rationalized Fractional x = √7 + √6",
+    "difficulty": "moderate",
+    "question_en": "If x = (√5 + √3) / (√5 - √3) and y = (√5 - √3) / (√5 + √3), find the value of (x + y).",
+    "question_hi": "यदि x = (√5 + √3) / (√5 - √3) तथा y = (√5 - √3) / (√5 + √3) हो, तो (x + y) का मान ज्ञात कीजिए।",
+    "options_en": [
+      "16",
+      "8",
+      "4",
+      "2√15"
+    ],
+    "options_hi": [
+      "16",
+      "8",
+      "4",
+      "2√15"
+    ],
+    "correct_option": 1,
+    "explanation_en": "x + y = 2(a + b)/(a - b) = 2(5 + 3)/(5 - 3) = 16 / 2 = 8.",
+    "explanation_hi": "x + y = 2(5+3)/(5-3) = 8।",
+    "shortcut_en": "x + y = 2(a + b)/(a - b) = 2(5 + 3)/(5 - 3) = 16 / 2 = 8.",
+    "shortcut_hi": "x + y = 2(5+3)/(5-3) = 8।",
+    "formula_text": "2(a+b)/(a-b)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Algebra",
+    "topic_name": "Difference from x + 1/x",
+    "difficulty": "moderate",
+    "question_en": "If x > 1 and x² + 1/x² = 51, find the value of x³ - 1/x³.",
+    "question_hi": "यदि x > 1 तथा x² + 1/x² = 51 हो, तो x³ - 1/x³ का मान ज्ञात कीजिए।",
+    "options_en": [
+      "322",
+      "343",
+      "364",
+      "350"
+    ],
+    "options_hi": [
+      "322",
+      "343",
+      "364",
+      "350"
+    ],
+    "correct_option": 2,
+    "explanation_en": "(x - 1/x)² = 51 - 2 = 49 -> x - 1/x = 7. Thus x³ - 1/x³ = 7³ + 3×7 = 343 + 21 = 364.",
+    "explanation_hi": "x - 1/x = √(51-2) = 7 => x³ - 1/x³ = 7³ + 3(7) = 364।",
+    "shortcut_en": "(x - 1/x)² = 51 - 2 = 49 -> x - 1/x = 7. Thus x³ - 1/x³ = 7³ + 3×7 = 343 + 21 = 364.",
+    "shortcut_hi": "x - 1/x = √(51-2) = 7 => x³ - 1/x³ = 7³ + 3(7) = 364।",
+    "formula_text": "d = √(P2-2); D3 = d³+3d",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Trigonometry",
+    "topic_name": "Cos + Sin Sum to Product",
+    "difficulty": "moderate",
+    "question_en": "If sin θ + cos θ = √2 cos θ (θ acute), find the value of tan θ.",
+    "question_hi": "यदि sin θ + cos θ = √2 cos θ (θ न्यूनकोण) हो, तो tan θ का मान क्या होगा?",
+    "options_en": [
+      "√2 - 1",
+      "√2 + 1",
+      "√2",
+      "1/√2"
+    ],
+    "options_hi": [
+      "√2 - 1",
+      "√2 + 1",
+      "√2",
+      "1/√2"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Divide by cos θ: tan θ + 1 = √2 -> tan θ = √2 - 1.",
+    "explanation_hi": "cos θ से भाग देने पर tan θ + 1 = √2 => tan θ = √2 - 1।",
+    "shortcut_en": "Divide by cos θ: tan θ + 1 = √2 -> tan θ = √2 - 1.",
+    "shortcut_hi": "cos θ से भाग देने पर tan θ + 1 = √2 => tan θ = √2 - 1।",
+    "formula_text": "Divide by cos θ",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Trigonometry",
+    "topic_name": "Algebraic Cosine-Sine Sum Swap",
+    "difficulty": "moderate",
+    "question_en": "If 3 sin θ + 4 cos θ = 5, find the exact value of tan θ.",
+    "question_hi": "यदि 3 sin θ + 4 cos θ = 5 हो, तो tan θ का मान क्या होगा?",
+    "options_en": [
+      "4/3",
+      "3/5",
+      "3/4",
+      "4/5"
+    ],
+    "options_hi": [
+      "4/3",
+      "3/5",
+      "3/4",
+      "4/5"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Since 3² + 4² = 5², sin θ = 3/5 and cos θ = 4/5 -> tan θ = 3/4.",
+    "explanation_hi": "3²+4² = 5² से sin θ = 3/5 व cos θ = 4/5 => tan θ = 3/4।",
+    "shortcut_en": "Since 3² + 4² = 5², sin θ = 3/5 and cos θ = 4/5 -> tan θ = 3/4.",
+    "shortcut_hi": "3²+4² = 5² से sin θ = 3/5 व cos θ = 4/5 => tan θ = 3/4।",
+    "formula_text": "a sinθ + b cosθ = √(a²+b²) => tanθ = a/b",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Algebra",
+    "topic_name": "Special Symmetric a/b + b/a = -1",
+    "difficulty": "moderate",
+    "question_en": "If a/b + b/a = 1 (with a, b ≠ 0), find the value of a³ + b³.",
+    "question_hi": "यदि a/b + b/a = 1 (जहाँ a, b ≠ 0) हो, तो a³ + b³ का मान क्या होगा?",
+    "options_en": [
+      "1",
+      "3ab",
+      "0",
+      "-1"
+    ],
+    "options_hi": [
+      "1",
+      "3ab",
+      "0",
+      "-1"
+    ],
+    "correct_option": 2,
+    "explanation_en": "a² + b² = ab -> a² - ab + b² = 0 -> (a + b)(a² - ab + b²) = a³ + b³ = 0.",
+    "explanation_hi": "a² - ab + b² = 0 => a³ + b³ = (a+b)(0) = 0।",
+    "shortcut_en": "a² + b² = ab -> a² - ab + b² = 0 -> (a + b)(a² - ab + b²) = a³ + b³ = 0.",
+    "shortcut_hi": "a² - ab + b² = 0 => a³ + b³ = (a+b)(0) = 0।",
+    "formula_text": "a/b + b/a = 1 => a³ + b³ = 0",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Algebra",
+    "topic_name": "Quadratic Fractional Root Substitution",
+    "difficulty": "moderate",
+    "question_en": "If x² - 5x + 1 = 0, calculate the value of (x⁶ + x⁴ + x² + 1) / x³.",
+    "question_hi": "यदि x² - 5x + 1 = 0 हो, तो (x⁶ + x⁴ + x² + 1) / x³ का मान ज्ञात कीजिए।",
+    "options_en": [
+      "115",
+      "125",
+      "110",
+      "120"
+    ],
+    "options_hi": [
+      "115",
+      "125",
+      "110",
+      "120"
+    ],
+    "correct_option": 0,
+    "explanation_en": "x + 1/x = 5. Expression = (x³ + 1/x³) + (x + 1/x) = (125 - 15) + 5 = 115.",
+    "explanation_hi": "x + 1/x = 5; व्यंजक = (x³+1/x³) + (x+1/x) = 110 + 5 = 115।",
+    "shortcut_en": "x + 1/x = 5. Expression = (x³ + 1/x³) + (x + 1/x) = (125 - 15) + 5 = 115.",
+    "shortcut_hi": "x + 1/x = 5; व्यंजक = (x³+1/x³) + (x+1/x) = 110 + 5 = 115।",
+    "formula_text": "Divide by x³",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Trigonometry",
+    "topic_name": "Sin² Sum Series 5° to 85°",
+    "difficulty": "moderate",
+    "question_en": "Evaluate sin²5° + sin²10° + sin²15° + ... + sin²85° + sin²90°.",
+    "question_hi": "sin²5° + sin²10° + sin²15° + ... + sin²85° + sin²90° का मान ज्ञात कीजिए।",
+    "options_en": [
+      "9",
+      "9.5",
+      "8.5",
+      "10"
+    ],
+    "options_hi": [
+      "9",
+      "9.5",
+      "8.5",
+      "10"
+    ],
+    "correct_option": 1,
+    "explanation_en": "There are 17 terms from 5° to 85°: 8 complementary pairs summing to 1 each = 8, plus sin²45° = 0.5, plus sin²90° = 1 -> Total = 9.5.",
+    "explanation_hi": "5° से 85° में 8 युग्म (= 8) + sin²45° (0.5) + sin²90° (1) = 9.5।",
+    "shortcut_en": "There are 17 terms from 5° to 85°: 8 complementary pairs summing to 1 each = 8, plus sin²45° = 0.5, plus sin²90° = 1 -> Total = 9.5.",
+    "shortcut_hi": "5° से 85° में 8 युग्म (= 8) + sin²45° (0.5) + sin²90° (1) = 9.5।",
+    "formula_text": "sin²A + sin²(90°-A) = 1",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Algebra",
+    "topic_name": "Non-Zero Product a² = b+c Trick",
+    "difficulty": "moderate",
+    "question_en": "If x + 1/x = -1, evaluate x^99 + x^100 + x^101.",
+    "question_hi": "यदि x + 1/x = -1 हो, तो x^99 + x^100 + x^101 का मान क्या होगा?",
+    "options_en": [
+      "3",
+      "-1",
+      "1",
+      "0"
+    ],
+    "options_hi": [
+      "3",
+      "-1",
+      "1",
+      "0"
+    ],
+    "correct_option": 3,
+    "explanation_en": "x + 1/x = -1 -> x³ = 1 and x² + x + 1 = 0 -> x^99(1 + x + x²) = 1(0) = 0.",
+    "explanation_hi": "x² + x + 1 = 0 से किन्हीं 3 क्रमागत घातों का योग = 0 होता है।",
+    "shortcut_en": "x + 1/x = -1 -> x³ = 1 and x² + x + 1 = 0 -> x^99(1 + x + x²) = 1(0) = 0.",
+    "shortcut_hi": "x² + x + 1 = 0 से किन्हीं 3 क्रमागत घातों का योग = 0 होता है।",
+    "formula_text": "x + 1/x = -1 => x³ = 1",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Heights & Distances",
+    "topic_name": "Angle of Depression Building to Tower",
+    "difficulty": "moderate",
+    "question_en": "From the top of a 60 m high building, angles of depression to the top and bottom of a vertical pole are 30° and 60° respectively. Find the height of the pole.",
+    "question_hi": "60 मी ऊँचे भवन के शिखर से एक खंभे के शीर्ष और आधार के अवनमन कोण क्रमशः 30° व 60° हैं। खंभे की ऊँचाई क्या होगी?",
+    "options_en": [
+      "30 m",
+      "20 m",
+      "40 m",
+      "45 m"
+    ],
+    "options_hi": [
+      "30 मी",
+      "20 मी",
+      "40 मी",
+      "45 मी"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Horizontal distance d = 60 / tan 60° = 20√3 m. Drop = d tan 30° = 20 m -> Pole height = 60 - 20 = 40 m.",
+    "explanation_hi": "d = 60/√3 = 20√3; शीर्ष अंतर = 20 मी => खंभे की ऊँचाई = 60 - 20 = 40 मी।",
+    "shortcut_en": "Horizontal distance d = 60 / tan 60° = 20√3 m. Drop = d tan 30° = 20 m -> Pole height = 60 - 20 = 40 m.",
+    "shortcut_hi": "d = 60/√3 = 20√3; शीर्ष अंतर = 20 मी => खंभे की ऊँचाई = 60 - 20 = 40 मी।",
+    "formula_text": "h_pole = H(1 - tanα/tanβ)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Algebra",
+    "topic_name": "Square Root Nested Surd Reduction",
+    "difficulty": "moderate",
+    "question_en": "Simplify and find the positive value of √(28 - 10√3).",
+    "question_hi": "√(28 - 10√3) का सरल मान ज्ञात कीजिए।",
+    "options_en": [
+      "5 + √3",
+      "5 - √3",
+      "4 - √3",
+      "3√3 - 5"
+    ],
+    "options_hi": [
+      "5 + √3",
+      "5 - √3",
+      "4 - √3",
+      "3√3 - 5"
+    ],
+    "correct_option": 1,
+    "explanation_en": "28 - 2√75 = 25 + 3 - 2×5×√3 = (5 - √3)² -> positive root = 5 - √3.",
+    "explanation_hi": "28 - 2×5×√3 = (5 - √3)² => वर्गमूल = 5 - √3।",
+    "shortcut_en": "28 - 2√75 = 25 + 3 - 2×5×√3 = (5 - √3)² -> positive root = 5 - √3.",
+    "shortcut_hi": "28 - 2×5×√3 = (5 - √3)² => वर्गमूल = 5 - √3।",
+    "formula_text": "√(a+b - 2√ab) = √a - √b",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Trigonometry",
+    "topic_name": "Sin + Cosec = 2 Identity",
+    "difficulty": "moderate",
+    "question_en": "If sin θ + cosec θ = 2, evaluate sin^12(θ) + cosec^12(θ).",
+    "question_hi": "यदि sin θ + cosec θ = 2 हो, तो sin^12(θ) + cosec^12(θ) का मान ज्ञात कीजिए।",
+    "options_en": [
+      "1",
+      "0",
+      "4",
+      "2"
+    ],
+    "options_hi": [
+      "1",
+      "0",
+      "4",
+      "2"
+    ],
+    "correct_option": 3,
+    "explanation_en": "sin θ + 1/sin θ = 2 -> sin θ = 1 -> 1^12 + 1^12 = 2.",
+    "explanation_hi": "sin θ = 1 => 1 + 1 = 2।",
+    "shortcut_en": "sin θ + 1/sin θ = 2 -> sin θ = 1 -> 1^12 + 1^12 = 2.",
+    "shortcut_hi": "sin θ = 1 => 1 + 1 = 2।",
+    "formula_text": "sin θ = 1",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Algebra",
+    "topic_name": "Difference of Squares Algebraic Eval",
+    "difficulty": "moderate",
+    "question_en": "If a = 299, b = 301, and c = 303, compute a² + b² + c² - ab - bc - ca.",
+    "question_hi": "यदि a = 299, b = 301 और c = 303 हो, तो a² + b² + c² - ab - bc - ca ज्ञात कीजिए।",
+    "options_en": [
+      "12",
+      "4",
+      "6",
+      "16"
+    ],
+    "options_hi": [
+      "12",
+      "4",
+      "6",
+      "16"
+    ],
+    "correct_option": 0,
+    "explanation_en": "When a, b, c are in Arithmetic Progression with common difference d = 2, value = 3d² = 3 × 4 = 12.",
+    "explanation_hi": "समान अंतर d = 2 वाली AP हेतु मान = 3d² = 3 × 2² = 12।",
+    "shortcut_en": "When a, b, c are in Arithmetic Progression with common difference d = 2, value = 3d² = 3 × 4 = 12.",
+    "shortcut_hi": "समान अंतर d = 2 वाली AP हेतु मान = 3d² = 3 × 2² = 12।",
+    "formula_text": "3d² in AP",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Trigonometry",
+    "topic_name": "Tan(A+B) Expansion Angle Sum",
+    "difficulty": "moderate",
+    "question_en": "If tan A = 1/2 and tan B = 1/3 (A, B acute), find the value of (A + B).",
+    "question_hi": "यदि tan A = 1/2 तथा tan B = 1/3 (न्यूनकोण) हो, तो (A + B) का मान क्या होगा?",
+    "options_en": [
+      "30°",
+      "45°",
+      "60°",
+      "90°"
+    ],
+    "options_hi": [
+      "30°",
+      "45°",
+      "60°",
+      "90°"
+    ],
+    "correct_option": 1,
+    "explanation_en": "tan(A + B) = (1/2 + 1/3) / (1 - 1/6) = (5/6) / (5/6) = 1 -> A + B = 45°.",
+    "explanation_hi": "tan(A+B) = (5/6)/(5/6) = 1 => A + B = 45°।",
+    "shortcut_en": "tan(A + B) = (1/2 + 1/3) / (1 - 1/6) = (5/6) / (5/6) = 1 -> A + B = 45°.",
+    "shortcut_hi": "tan(A+B) = (5/6)/(5/6) = 1 => A + B = 45°।",
+    "formula_text": "tan(A+B) = (tA+tB)/(1-tA·tB)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Algebra",
+    "topic_name": "Linear Pair 3-Eq Sum Pattern",
+    "difficulty": "moderate",
+    "question_en": "If 3x + 5y = 14 and xy = 2 (x, y > 0), find 27x³ + 125y³.",
+    "question_hi": "यदि 3x + 5y = 14 तथा xy = 2 (x, y > 0) हो, तो 27x³ + 125y³ ज्ञात कीजिए।",
+    "options_en": [
+      "2744",
+      "1904",
+      "1344",
+      "1484"
+    ],
+    "options_hi": [
+      "2744",
+      "1904",
+      "1344",
+      "1484"
+    ],
+    "correct_option": 3,
+    "explanation_en": "(3x)³+(5y)³ = 14³ - 3(3x)(5y)(14) = 2744 - 45×2×14 = 2744 - 1260 = 1484.",
+    "explanation_hi": "14³ - 3(15xy)(14) = 2744 - 1260 = 1484।",
+    "shortcut_en": "(3x)³+(5y)³ = 14³ - 3(3x)(5y)(14) = 2744 - 45×2×14 = 2744 - 1260 = 1484.",
+    "shortcut_hi": "14³ - 3(15xy)(14) = 2744 - 1260 = 1484।",
+    "formula_text": "A³+B³ = (A+B)³ - 3AB(A+B)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Trigonometry",
+    "topic_name": "Cos20 Cos40 Cos80 Identity",
+    "difficulty": "moderate",
+    "question_en": "Evaluate the exact product: cos 20° · cos 40° · cos 80°.",
+    "question_hi": "cos 20° · cos 40° · cos 80° का सटीक मान ज्ञात कीजिए।",
+    "options_en": [
+      "1/8",
+      "1/4",
+      "√3/8",
+      "1/16"
+    ],
+    "options_hi": [
+      "1/8",
+      "1/4",
+      "√3/8",
+      "1/16"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Using cos θ · cos(60°-θ) · cos(60°+θ) = ¼ cos 3θ -> ¼ cos 60° = ¼ × ½ = 1/8.",
+    "explanation_hi": "¼ cos(3×20°) = ¼ cos 60° = 1/8।",
+    "shortcut_en": "Using cos θ · cos(60°-θ) · cos(60°+θ) = ¼ cos 3θ -> ¼ cos 60° = ¼ × ½ = 1/8.",
+    "shortcut_hi": "¼ cos(3×20°) = ¼ cos 60° = 1/8।",
+    "formula_text": "¼ cos 3θ",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Trigonometry",
+    "topic_name": "Higher Power sin + cos to sin^4 + cos^4",
+    "difficulty": "hard",
+    "question_en": "If sin θ + cos θ = √(7/5), find the value of (sin θ · cos θ).",
+    "question_hi": "यदि sin θ + cos θ = √(7/5) हो, तो (sin θ · cos θ) का मान क्या होगा?",
+    "options_en": [
+      "2/5",
+      "1/5",
+      "1/10",
+      "3/5"
+    ],
+    "options_hi": [
+      "2/5",
+      "1/5",
+      "1/10",
+      "3/5"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Squaring both sides: 1 + 2 sin θ cos θ = 7/5 -> 2 sin θ cos θ = 2/5 -> sin θ cos θ = 1/5.",
+    "explanation_hi": "वर्ग करने पर 1 + 2sinθcosθ = 7/5 => sinθcosθ = 1/5।",
+    "shortcut_en": "Squaring both sides: 1 + 2 sin θ cos θ = 7/5 -> 2 sin θ cos θ = 2/5 -> sin θ cos θ = 1/5.",
+    "shortcut_hi": "वर्ग करने पर 1 + 2sinθcosθ = 7/5 => sinθcosθ = 1/5।",
+    "formula_text": "(sin+cos)² = 1 + 2sin·cos",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Algebra",
+    "topic_name": "Reciprocal Nested Cube Trick x + 1/(x-4)",
+    "difficulty": "hard",
+    "question_en": "If x + 1 / (x - 4) = 6, find the value of (x - 4)³ + 1 / (x - 4)³.",
+    "question_hi": "यदि x + 1/(x - 4) = 6 हो, तो (x - 4)³ + 1/(x - 4)³ का मान क्या होगा?",
+    "options_en": [
+      "18",
+      "216",
+      "2",
+      "198"
+    ],
+    "options_hi": [
+      "18",
+      "216",
+      "2",
+      "198"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Subtract 4 from both sides: (x - 4) + 1/(x - 4) = 2 -> so (x - 4) = 1 -> 1³ + 1/1³ = 2.",
+    "explanation_hi": "दोनों पक्षों में 4 घटाने पर (x-4) + 1/(x-4) = 2 => x-4 = 1 => उत्तर = 2।",
+    "shortcut_en": "Subtract 4 from both sides: (x - 4) + 1/(x - 4) = 2 -> so (x - 4) = 1 -> 1³ + 1/1³ = 2.",
+    "shortcut_hi": "दोनों पक्षों में 4 घटाने पर (x-4) + 1/(x-4) = 2 => x-4 = 1 => उत्तर = 2।",
+    "formula_text": "Shift u = x - 4",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Trigonometry",
+    "topic_name": "Sin^6 + Cos^6 Algebra Link",
+    "difficulty": "hard",
+    "question_en": "If sin²θ · cos²θ = 1/6, evaluate sin⁶θ + cos⁶θ.",
+    "question_hi": "यदि sin²θ · cos²θ = 1/6 हो, तो sin⁶θ + cos⁶θ का मान ज्ञात कीजिए।",
+    "options_en": [
+      "1/3",
+      "2/3",
+      "5/6",
+      "1/2"
+    ],
+    "options_hi": [
+      "1/3",
+      "2/3",
+      "5/6",
+      "1/2"
+    ],
+    "correct_option": 3,
+    "explanation_en": "sin⁶θ + cos⁶θ = 1 - 3 sin²θ cos²θ = 1 - 3(1/6) = 1 - 1/2 = 1/2.",
+    "explanation_hi": "sin⁶θ + cos⁶θ = 1 - 3sin²θcos²θ = 1 - ½ = ½।",
+    "shortcut_en": "sin⁶θ + cos⁶θ = 1 - 3 sin²θ cos²θ = 1 - 3(1/6) = 1 - 1/2 = 1/2.",
+    "shortcut_hi": "sin⁶θ + cos⁶θ = 1 - 3sin²θcos²θ = 1 - ½ = ½।",
+    "formula_text": "1 - 3 sin²θ cos²θ",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Algebra",
+    "topic_name": "Sum Square Triple Fractional a/(1-a)",
+    "difficulty": "hard",
+    "question_en": "If a / (1 - a) + b / (1 - b) + c / (1 - c) = 1, find the value of 1 / (1 - a) + 1 / (1 - b) + 1 / (1 - c).",
+    "question_hi": "यदि a/(1-a) + b/(1-b) + c/(1-c) = 1 हो, तो 1/(1-a) + 1/(1-b) + 1/(1-c) का मान ज्ञात कीजिए।",
+    "options_en": [
+      "1",
+      "4",
+      "3",
+      "2"
+    ],
+    "options_hi": [
+      "1",
+      "4",
+      "3",
+      "2"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Add 1 to each of the 3 terms: [a/(1-a) + 1] = 1/(1-a). Adding 3 in total -> 1 + 3 = 4.",
+    "explanation_hi": "तीनों पदों में +1 जोड़ने पर 1/(1-a) बनता है => कुल मान = 1 + 3 = 4।",
+    "shortcut_en": "Add 1 to each of the 3 terms: [a/(1-a) + 1] = 1/(1-a). Adding 3 in total -> 1 + 3 = 4.",
+    "shortcut_hi": "तीनों पदों में +1 जोड़ने पर 1/(1-a) बनता है => कुल मान = 1 + 3 = 4।",
+    "formula_text": "a/(1-a) + 1 = 1/(1-a)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Trigonometry",
+    "topic_name": "Complicated Sec-Tan Quadratic Root",
+    "difficulty": "hard",
+    "question_en": "If 4 sin²θ - 4 sin θ + 1 = 0 (0° < θ < 90°), find the exact value of (tan²θ + sec²θ).",
+    "question_hi": "यदि 4 sin²θ - 4 sin θ + 1 = 0 (न्यूनकोण θ) हो, तो (tan²θ + sec²θ) का मान ज्ञात कीजिए।",
+    "options_en": [
+      "5/3",
+      "4/3",
+      "7/3",
+      "2"
+    ],
+    "options_hi": [
+      "5/3",
+      "4/3",
+      "7/3",
+      "2"
+    ],
+    "correct_option": 0,
+    "explanation_en": "(2 sin θ - 1)² = 0 -> sin θ = 1/2 -> θ = 30°. tan²30° + sec²30° = 1/3 + 4/3 = 5/3.",
+    "explanation_hi": "sin θ = 1/2 => θ = 30° => 1/3 + 4/3 = 5/3।",
+    "shortcut_en": "(2 sin θ - 1)² = 0 -> sin θ = 1/2 -> θ = 30°. tan²30° + sec²30° = 1/3 + 4/3 = 5/3.",
+    "shortcut_hi": "sin θ = 1/2 => θ = 30° => 1/3 + 4/3 = 5/3।",
+    "formula_text": "θ = 30°",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Algebra",
+    "topic_name": "Cube Root Rationalization p³ + 3p² + 3p",
+    "difficulty": "hard",
+    "question_en": "If p = 99, evaluate ∛(p(p² + 3p + 3) + 1).",
+    "question_hi": "यदि p = 99 हो, तो ∛(p(p² + 3p + 3) + 1) का मान ज्ञात कीजिए।",
+    "options_en": [
+      "99",
+      "101",
+      "990",
+      "100"
+    ],
+    "options_hi": [
+      "99",
+      "101",
+      "990",
+      "100"
+    ],
+    "correct_option": 3,
+    "explanation_en": "p³ + 3p² + 3p + 1 = (p + 1)³ -> cube root = p + 1 = 100.",
+    "explanation_hi": "यह व्यंजक (p + 1)³ है => घनमूल = 99 + 1 = 100।",
+    "shortcut_en": "p³ + 3p² + 3p + 1 = (p + 1)³ -> cube root = p + 1 = 100.",
+    "shortcut_hi": "यह व्यंजक (p + 1)³ है => घनमूल = 99 + 1 = 100।",
+    "formula_text": "(p + 1)³ identity",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Heights & Distances",
+    "topic_name": "Moving Boat Shadow Speed Time",
+    "difficulty": "hard",
+    "question_en": "A man on a lighthouse 75 m high observes a boat approaching directly. The angle of depression changes from 30° to 60° in 10 seconds. Find the boat speed in m/s (use √3 = 1.732).",
+    "question_hi": "75 मी ऊँचे प्रकाशस्तंभ से एक नाव को सीधे आते देखने पर 10 सेकंड में अवनमन कोण 30° से 60° हो जाता है। नाव की चाल (मी/से में, √3 = 1.732) ज्ञात कीजिए।",
+    "options_en": [
+      "4.33 m/s",
+      "12.99 m/s",
+      "8.66 m/s",
+      "17.32 m/s"
+    ],
+    "options_hi": [
+      "4.33 मी/से",
+      "12.99 मी/से",
+      "8.66 मी/से",
+      "17.32 मी/से"
+    ],
+    "correct_option": 2,
+    "explanation_en": "d = 75(√3 - 1/√3) = 75 × (2/√3) = 50√3 m. Speed = 50√3 / 10 = 5√3 = 5 × 1.732 = 8.66 m/s.",
+    "explanation_hi": "दूरी = 75(√3 - 1/√3) = 50√3 मी => चाल = 5√3 = 8.66 मी/से।",
+    "shortcut_en": "d = 75(√3 - 1/√3) = 75 × (2/√3) = 50√3 m. Speed = 50√3 / 10 = 5√3 = 5 × 1.732 = 8.66 m/s.",
+    "shortcut_hi": "दूरी = 75(√3 - 1/√3) = 50√3 मी => चाल = 5√3 = 8.66 मी/से।",
+    "formula_text": "Speed = h(cotα-cotβ)/t",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Algebra",
+    "topic_name": "Three Var Symmetric x² / yz Trick",
+    "difficulty": "hard",
+    "question_en": "If a + b + c = 0 (none zero), evaluate a²/(bc) + b²/(ca) + c²/(ab).",
+    "question_hi": "यदि a + b + c = 0 (सभी अशून्य) हो, तो a²/(bc) + b²/(ca) + c²/(ab) का मान क्या होगा?",
+    "options_en": [
+      "3",
+      "0",
+      "1",
+      "9"
+    ],
+    "options_hi": [
+      "3",
+      "0",
+      "1",
+      "9"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Common denominator abc gives (a³ + b³ + c³) / (abc) = 3abc / abc = 3.",
+    "explanation_hi": "(a³ + b³ + c³) / abc = 3abc / abc = 3।",
+    "shortcut_en": "Common denominator abc gives (a³ + b³ + c³) / (abc) = 3abc / abc = 3.",
+    "shortcut_hi": "(a³ + b³ + c³) / abc = 3abc / abc = 3।",
+    "formula_text": "a+b+c=0 => (a³+b³+c³)/abc = 3",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Trigonometry",
+    "topic_name": "Cot15 - Tan15 Exact",
+    "difficulty": "hard",
+    "question_en": "Evaluate the exact numerical value of (cot 15° - tan 15°).",
+    "question_hi": "(cot 15° - tan 15°) का सटीक मान ज्ञात कीजिए।",
+    "options_en": [
+      "4",
+      "2√3",
+      "2",
+      "4√3"
+    ],
+    "options_hi": [
+      "4",
+      "2√3",
+      "2",
+      "4√3"
+    ],
+    "correct_option": 1,
+    "explanation_en": "cot θ - tan θ = 2 cot 2θ -> 2 cot 30° = 2√3.",
+    "explanation_hi": "cot θ - tan θ = 2 cot 2θ = 2 cot 30° = 2√3।",
+    "shortcut_en": "cot θ - tan θ = 2 cot 2θ -> 2 cot 30° = 2√3.",
+    "shortcut_hi": "cot θ - tan θ = 2 cot 2θ = 2 cot 30° = 2√3।",
+    "formula_text": "cotθ - tanθ = 2cot2θ",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Algebra",
+    "topic_name": "Polynomial Remainder Zero Factor",
+    "difficulty": "hard",
+    "question_en": "When polynomial P(x) = x⁴ - 3x² + kx + 8 is divided by (x - 2), it leaves remainder 6. Find the value of k.",
+    "question_hi": "जब बहुपद P(x) = x⁴ - 3x² + kx + 8 को (x - 2) से विभाजित किया जाता है, तो शेषफल 6 प्राप्त होता है। k का मान ज्ञात कीजिए।",
+    "options_en": [
+      "3",
+      "-3",
+      "-5",
+      "2"
+    ],
+    "options_hi": [
+      "3",
+      "-3",
+      "-5",
+      "2"
+    ],
+    "correct_option": 1,
+    "explanation_en": "By Remainder Theorem, P(2) = 6 -> 16 - 12 + 2k + 8 = 6 -> 12 + 2k = 6 -> 2k = -6 -> k = -3.",
+    "explanation_hi": "शेषफल प्रमेय: P(2) = 16 - 12 + 2k + 8 = 6 => 2k = -6 => k = -3।",
+    "shortcut_en": "By Remainder Theorem, P(2) = 6 -> 16 - 12 + 2k + 8 = 6 -> 12 + 2k = 6 -> 2k = -6 -> k = -3.",
+    "shortcut_hi": "शेषफल प्रमेय: P(2) = 16 - 12 + 2k + 8 = 6 => 2k = -6 => k = -3।",
+    "formula_text": "Remainder = P(2)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  }
+]

@@ -1,0 +1,1752 @@
+[
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mixture & Alligation",
+    "topic_name": "Basic Milk Water Ratio",
+    "difficulty": "easy",
+    "question_en": "A 60-litre mixture has milk and water in ratio 7 : 5. How many litres of water must be added to make the ratio 7 : 8?",
+    "question_hi": "60 लीटर मिश्रण में दूध व पानी का अनुपात 7 : 5 है। अनुपात को 7 : 8 करने हेतु कितना पानी मिलाना होगा?",
+    "options_en": [
+      "12 litres",
+      "18 litres",
+      "15 litres",
+      "10 litres"
+    ],
+    "options_hi": [
+      "12 लीटर",
+      "18 लीटर",
+      "15 लीटर",
+      "10 लीटर"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Original parts = 12 (= 60 L -> 1 part = 5 L). Water increases from 5 to 8 parts (+3 parts) = 15 L.",
+    "explanation_hi": "12 भाग = 60 ली => 1 भाग = 5 ली; पानी 3 भाग बढ़ा = 15 लीटर।",
+    "shortcut_en": "Original parts = 12 (= 60 L -> 1 part = 5 L). Water increases from 5 to 8 parts (+3 parts) = 15 L.",
+    "shortcut_hi": "12 भाग = 60 ली => 1 भाग = 5 ली; पानी 3 भाग बढ़ा = 15 लीटर।",
+    "formula_text": "Milk fixed = 7 parts",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Pipes & Cisterns",
+    "topic_name": "Two Pipes Fill Tank",
+    "difficulty": "easy",
+    "question_en": "Pipe A can fill a tank in 15 hours and Pipe B can fill it in 10 hours. In how many hours will both fill it together?",
+    "question_hi": "पाइप A किसी टंकी को 15 घंटे में व पाइप B 10 घंटे में भरता है। दोनों मिलकर टंकी को कितने घंटे में भरेंगे?",
+    "options_en": [
+      "5 hours",
+      "6 hours",
+      "8 hours",
+      "12.5 hours"
+    ],
+    "options_hi": [
+      "5 घंटे",
+      "6 घंटे",
+      "8 घंटे",
+      "12.5 घंटे"
+    ],
+    "correct_option": 1,
+    "explanation_en": "ab/(a+b) = (15×10)/(25) = 6 hours.",
+    "explanation_hi": "(15×10)/(15+10) = 6 घंटे।",
+    "shortcut_en": "ab/(a+b) = (15×10)/(25) = 6 hours.",
+    "shortcut_hi": "(15×10)/(15+10) = 6 घंटे।",
+    "formula_text": "ab/(a+b)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Boats & Streams",
+    "topic_name": "Upstream Downstream Speed",
+    "difficulty": "easy",
+    "question_en": "A boat goes 36 km downstream in 3 hours and 24 km upstream in 4 hours. Find the speed of the boat in still water.",
+    "question_hi": "एक नाव धारा के अनुकूल 36 किमी 3 घंटे में व प्रतिकूल 24 किमी 4 घंटे में जाती है। शांत जल में नाव की चाल क्या है?",
+    "options_en": [
+      "6 km/h",
+      "12 km/h",
+      "9 km/h",
+      "3 km/h"
+    ],
+    "options_hi": [
+      "6 किमी/घंटा",
+      "12 किमी/घंटा",
+      "9 किमी/घंटा",
+      "3 किमी/घंटा"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Downstream D = 12 km/h, Upstream U = 6 km/h. Still speed = (12 + 6)/2 = 9 km/h.",
+    "explanation_hi": "अनुकूल = 12, प्रतिकूल = 6 => शांत जल चाल = (12+6)/2 = 9 किमी/घंटा।",
+    "shortcut_en": "Downstream D = 12 km/h, Upstream U = 6 km/h. Still speed = (12 + 6)/2 = 9 km/h.",
+    "shortcut_hi": "अनुकूल = 12, प्रतिकूल = 6 => शांत जल चाल = (12+6)/2 = 9 किमी/घंटा।",
+    "formula_text": "b = (D + U)/2",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Partnership",
+    "topic_name": "Capital Time Ratio Profit Split",
+    "difficulty": "easy",
+    "question_en": "A invests ₹12,000 and B invests ₹18,000 in a business for 1 full year. Out of a profit of ₹25,000, find B's share.",
+    "question_hi": "A ₹12,000 और B ₹18,000 एक वर्ष हेतु निवेश करते हैं। ₹25,000 के कुल लाभ में B का हिस्सा कितना होगा?",
+    "options_en": [
+      "₹15,000",
+      "₹10,000",
+      "₹12,500",
+      "₹16,000"
+    ],
+    "options_hi": [
+      "₹15,000",
+      "₹10,000",
+      "₹12,500",
+      "₹16,000"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Profit ratio = 12 : 18 = 2 : 3. B's share = (3/5) × 25,000 = ₹15,000.",
+    "explanation_hi": "अनुपात 2:3 => B = (3/5)×25,000 = ₹15,000।",
+    "shortcut_en": "Profit ratio = 12 : 18 = 2 : 3. B's share = (3/5) × 25,000 = ₹15,000.",
+    "shortcut_hi": "अनुपात 2:3 => B = (3/5)×25,000 = ₹15,000।",
+    "formula_text": "Share ∝ C×T",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Problems on Ages",
+    "topic_name": "Present Age Ratio",
+    "difficulty": "easy",
+    "question_en": "The ages of Ram and Shyam are in ratio 4 : 5. After 6 years, the sum of their ages will be 66 years. Find Ram's present age.",
+    "question_hi": "राम व श्याम की वर्तमान आयु का अनुपात 4 : 5 है। 6 वर्ष बाद उनकी आयु का योग 66 वर्ष होगा। राम की वर्तमान आयु क्या है?",
+    "options_en": [
+      "30 years",
+      "20 years",
+      "28 years",
+      "24 years"
+    ],
+    "options_hi": [
+      "30 वर्ष",
+      "20 वर्ष",
+      "28 वर्ष",
+      "24 वर्ष"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Present sum = 66 - 12 = 54 -> 9k = 54 -> k = 6. Ram = 4 × 6 = 24 years.",
+    "explanation_hi": "वर्तमान योग = 66 - 12 = 54 => 9 भाग = 54 => राम = 4×6 = 24 वर्ष।",
+    "shortcut_en": "Present sum = 66 - 12 = 54 -> 9k = 54 -> k = 6. Ram = 4 × 6 = 24 years.",
+    "shortcut_hi": "वर्तमान योग = 66 - 12 = 54 => 9 भाग = 54 => राम = 4×6 = 24 वर्ष।",
+    "formula_text": "Sum now = Sum future - 2n",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Time & Distance",
+    "topic_name": "Average Speed Equal Distances",
+    "difficulty": "easy",
+    "question_en": "A car travels from City A to B at 40 km/h and returns along the same route at 60 km/h. Find the average speed for the whole trip.",
+    "question_hi": "एक कार A से B तक 40 किमी/घंटा से जाती है और 60 किमी/घंटा से लौटती है। पूरी यात्रा की औसत चाल क्या होगी?",
+    "options_en": [
+      "50 km/h",
+      "52 km/h",
+      "48 km/h",
+      "45 km/h"
+    ],
+    "options_hi": [
+      "50 किमी/घंटा",
+      "52 किमी/घंटा",
+      "48 किमी/घंटा",
+      "45 किमी/घंटा"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Avg speed = 2xy/(x+y) = (2×40×60)/100 = 48 km/h.",
+    "explanation_hi": "औसत चाल = (2×40×60)/(40+60) = 48 किमी/घंटा।",
+    "shortcut_en": "Avg speed = 2xy/(x+y) = (2×40×60)/100 = 48 km/h.",
+    "shortcut_hi": "औसत चाल = (2×40×60)/(40+60) = 48 किमी/घंटा।",
+    "formula_text": "2uv/(u+v)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Trains",
+    "topic_name": "Train Crossing Pole",
+    "difficulty": "easy",
+    "question_en": "A 250 m long train passes a stationary pole in 10 seconds. Find its speed in km/h.",
+    "question_hi": "250 मी लंबी रेलगाड़ी एक खंभे को 10 सेकंड में पार करती है। रेलगाड़ी की चाल किमी/घंटा में ज्ञात कीजिए।",
+    "options_en": [
+      "90 km/h",
+      "72 km/h",
+      "80 km/h",
+      "108 km/h"
+    ],
+    "options_hi": [
+      "90 किमी/घंटा",
+      "72 किमी/घंटा",
+      "80 किमी/घंटा",
+      "108 किमी/घंटा"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Speed = (250 / 10) × (18/5) = 25 × 3.6 = 90 km/h.",
+    "explanation_hi": "चाल = 25 मी/से × 18/5 = 90 किमी/घंटा।",
+    "shortcut_en": "Speed = (250 / 10) × (18/5) = 25 × 3.6 = 90 km/h.",
+    "shortcut_hi": "चाल = 25 मी/से × 18/5 = 90 किमी/घंटा।",
+    "formula_text": "m/s × 18/5",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Alligation",
+    "topic_name": "Price Mixing Two Rice Varieties",
+    "difficulty": "easy",
+    "question_en": "In what ratio must rice at ₹45/kg be mixed with rice at ₹75/kg to obtain a mixture worth ₹57/kg?",
+    "question_hi": "₹45/किग्रा वाले चावल को ₹75/किग्रा वाले चावल के साथ किस अनुपात में मिलाया जाए कि मिश्रण का मूल्य ₹57/किग्रा हो?",
+    "options_en": [
+      "2 : 3",
+      "3 : 4",
+      "4 : 3",
+      "3 : 2"
+    ],
+    "options_hi": [
+      "2 : 3",
+      "3 : 4",
+      "4 : 3",
+      "3 : 2"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Alligation: (75 - 57) : (57 - 45) = 18 : 12 = 3 : 2.",
+    "explanation_hi": "(75 - 57) : (57 - 45) = 18 : 12 = 3 : 2।",
+    "shortcut_en": "Alligation: (75 - 57) : (57 - 45) = 18 : 12 = 3 : 2.",
+    "shortcut_hi": "(75 - 57) : (57 - 45) = 18 : 12 = 3 : 2।",
+    "formula_text": "Alligation Cross",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Pipes & Cisterns",
+    "topic_name": "Fill and Empty Pipe Net Rate",
+    "difficulty": "easy",
+    "question_en": "Pipe A fills a tank in 12 min and drain pipe B empties it in 20 min. If both are opened together, in how many minutes will the empty tank fill?",
+    "question_hi": "नल A टंकी को 12 मिनट में भरता है व नल B 20 मिनट में खाली करता है। दोनों साथ खोलने पर टंकी कितने मिनट में भरेगी?",
+    "options_en": [
+      "25 min",
+      "30 min",
+      "36 min",
+      "40 min"
+    ],
+    "options_hi": [
+      "25 मिनट",
+      "30 मिनट",
+      "36 मिनट",
+      "40 मिनट"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Net rate = 1/12 - 1/20 = 2/60 = 1/30 -> 30 minutes.",
+    "explanation_hi": "1/12 - 1/20 = 2/60 = 1/30 => 30 मिनट।",
+    "shortcut_en": "Net rate = 1/12 - 1/20 = 2/60 = 1/30 -> 30 minutes.",
+    "shortcut_hi": "1/12 - 1/20 = 2/60 = 1/30 => 30 मिनट।",
+    "formula_text": "ab/(b-a)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Races & Games",
+    "topic_name": "Linear Head Start Simple",
+    "difficulty": "easy",
+    "question_en": "In a 100 m race, A beats B by 10 m and B beats C by 10 m. By how many meters does A beat C?",
+    "question_hi": "100 मी की दौड़ में A, B को 10 मी से हराता है और B, C को 10 मी से। A, C को कितने मीटर से हराएगा?",
+    "options_en": [
+      "20 m",
+      "18 m",
+      "19 m",
+      "21 m"
+    ],
+    "options_hi": [
+      "20 मी",
+      "18 मी",
+      "19 मी",
+      "21 मी"
+    ],
+    "correct_option": 2,
+    "explanation_en": "A:B = 100:90, B:C = 100:90 -> When A=100, B=90, C=81 -> A beats C by 100 - 81 = 19 m.",
+    "explanation_hi": "A=100 पर B=90 व C=81 => A, C को 19 मी से हराएगा।",
+    "shortcut_en": "A:B = 100:90, B:C = 100:90 -> When A=100, B=90, C=81 -> A beats C by 100 - 81 = 19 m.",
+    "shortcut_hi": "A=100 पर B=90 व C=81 => A, C को 19 मी से हराएगा।",
+    "formula_text": "100(1 - 0.9×0.9)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Averages",
+    "topic_name": "Replacement Weight Increase",
+    "difficulty": "easy",
+    "question_en": "The average weight of 12 players increases by 1.5 kg when a new player replaces one weighing 54 kg. Find the weight of the new player.",
+    "question_hi": "54 किग्रा के एक खिलाड़ी के स्थान पर नया खिलाड़ी आने से 12 खिलाड़ियों का औसत वजन 1.5 किग्रा बढ़ जाता है। नए खिलाड़ी का वजन क्या है?",
+    "options_en": [
+      "72 kg",
+      "68 kg",
+      "70 kg",
+      "75 kg"
+    ],
+    "options_hi": [
+      "72 किग्रा",
+      "68 किग्रा",
+      "70 किग्रा",
+      "75 किग्रा"
+    ],
+    "correct_option": 0,
+    "explanation_en": "New weight = 54 + 12 × 1.5 = 54 + 18 = 72 kg.",
+    "explanation_hi": "नया वजन = 54 + 12 × 1.5 = 72 किग्रा।",
+    "shortcut_en": "New weight = 54 + 12 × 1.5 = 54 + 18 = 72 kg.",
+    "shortcut_hi": "नया वजन = 54 + 12 × 1.5 = 72 किग्रा।",
+    "formula_text": "W_new = W_old + n·Δavg",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Time & Work",
+    "topic_name": "Men Days Hours Chain Rule",
+    "difficulty": "easy",
+    "question_en": "15 workers finish a road repair in 12 days. How many days will 20 workers take working at the same pace?",
+    "question_hi": "15 मजदूर किसी कार्य को 12 दिनों में पूरा करते हैं। 20 मजदूर उसी कार्य को कितने दिनों में पूरा करेंगे?",
+    "options_en": [
+      "8 days",
+      "10 days",
+      "16 days",
+      "9 days"
+    ],
+    "options_hi": [
+      "8 दिन",
+      "10 दिन",
+      "16 दिन",
+      "9 दिन"
+    ],
+    "correct_option": 3,
+    "explanation_en": "M1·D1 = M2·D2 -> 15 × 12 = 20 × D2 -> D2 = 9 days.",
+    "explanation_hi": "15 × 12 = 20 × D2 => D2 = 9 दिन।",
+    "shortcut_en": "M1·D1 = M2·D2 -> 15 × 12 = 20 × D2 -> D2 = 9 days.",
+    "shortcut_hi": "15 × 12 = 20 × D2 => D2 = 9 दिन।",
+    "formula_text": "M1D1 = M2D2",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Partnership",
+    "topic_name": "Time-Varying Capital Simple",
+    "difficulty": "easy",
+    "question_en": "A starts with ₹10,000; 4 months later B joins with ₹15,000. Find the ratio of their profits at the end of 1 year.",
+    "question_hi": "A ₹10,000 से व्यापार शुरू करता है; 4 माह बाद B ₹15,000 लेकर जुड़ता है। वर्ष के अंत में उनके लाभ का अनुपात क्या होगा?",
+    "options_en": [
+      "1 : 1",
+      "2 : 3",
+      "3 : 2",
+      "4 : 3"
+    ],
+    "options_hi": [
+      "1 : 1",
+      "2 : 3",
+      "3 : 2",
+      "4 : 3"
+    ],
+    "correct_option": 0,
+    "explanation_en": "A: 10000×12 = 120000; B: 15000×8 = 120000 -> Ratio = 1 : 1.",
+    "explanation_hi": "A: 10×12 = 120; B: 15×8 = 120 => अनुपात 1 : 1।",
+    "shortcut_en": "A: 10000×12 = 120000; B: 15000×8 = 120000 -> Ratio = 1 : 1.",
+    "shortcut_hi": "A: 10×12 = 120; B: 15×8 = 120 => अनुपात 1 : 1।",
+    "formula_text": "C1T1 : C2T2",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Simple & Compound Interest",
+    "topic_name": "SI Rate Double Time",
+    "difficulty": "easy",
+    "question_en": "At what annual Simple Interest rate does a sum triple itself in 16 years?",
+    "question_hi": "किस वार्षिक साधारण ब्याज दर पर कोई धनराशि 16 वर्षों में स्वयं की तिगुनी हो जाएगी?",
+    "options_en": [
+      "15%",
+      "12.5%",
+      "10%",
+      "18.75%"
+    ],
+    "options_hi": [
+      "15%",
+      "12.5%",
+      "10%",
+      "18.75%"
+    ],
+    "correct_option": 1,
+    "explanation_en": "SI = 2P in 16 yrs -> R = (200 / 16) = 12.5% p.a.",
+    "explanation_hi": "ब्याज 200% / 16 वर्ष = 12.5% वार्षिक।",
+    "shortcut_en": "SI = 2P in 16 yrs -> R = (200 / 16) = 12.5% p.a.",
+    "shortcut_hi": "ब्याज 200% / 16 वर्ष = 12.5% वार्षिक।",
+    "formula_text": "R = (n-1)×100 / T",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Boats & Streams",
+    "topic_name": "Stream Speed from Difference",
+    "difficulty": "easy",
+    "question_en": "A rower goes 28 km downstream in 2 hours and 16 km upstream in 2 hours. What is the speed of the stream?",
+    "question_hi": "एक नाविक धारा के अनुकूल 28 किमी 2 घंटे में व प्रतिकूल 16 किमी 2 घंटे में जाता है। धारा की चाल ज्ञात कीजिए।",
+    "options_en": [
+      "6 km/h",
+      "11 km/h",
+      "3 km/h",
+      "4 km/h"
+    ],
+    "options_hi": [
+      "6 किमी/घंटा",
+      "11 किमी/घंटा",
+      "3 किमी/घंटा",
+      "4 किमी/घंटा"
+    ],
+    "correct_option": 2,
+    "explanation_en": "D = 14, U = 8 -> Stream speed = (14 - 8)/2 = 3 km/h.",
+    "explanation_hi": "धारा की चाल = (14 - 8)/2 = 3 किमी/घंटा।",
+    "shortcut_en": "D = 14, U = 8 -> Stream speed = (14 - 8)/2 = 3 km/h.",
+    "shortcut_hi": "धारा की चाल = (14 - 8)/2 = 3 किमी/घंटा।",
+    "formula_text": "s = (D - U)/2",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mixture & Alligation",
+    "topic_name": "Repeated Replacement Three Times",
+    "difficulty": "moderate",
+    "question_en": "A 80-litre drum contains pure milk. 16 litres is drawn out and replaced with water; this exact process is repeated TWICE MORE (3 times total). How much pure milk remains?",
+    "question_hi": "80 लीटर शुद्ध दूध वाले ड्रम से 16 लीटर दूध निकालकर पानी मिलाया गया और यह प्रक्रिया दो बार और दोहराई गई (कुल 3 बार)। अब कितना शुद्ध दूध बचा है?",
+    "options_en": [
+      "38.40 litres",
+      "42.24 litres",
+      "51.20 litres",
+      "40.96 litres"
+    ],
+    "options_hi": [
+      "38.40 लीटर",
+      "42.24 लीटर",
+      "51.20 लीटर",
+      "40.96 लीटर"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Remaining milk = 80 × (1 - 16/80)³ = 80 × (0.8)³ = 80 × 0.512 = 40.96 litres.",
+    "explanation_hi": "बचा दूध = 80 × (4/5)³ = 80 × 0.512 = 40.96 लीटर।",
+    "shortcut_en": "Remaining milk = 80 × (1 - 16/80)³ = 80 × (0.8)³ = 80 × 0.512 = 40.96 litres.",
+    "shortcut_hi": "बचा दूध = 80 × (4/5)³ = 80 × 0.512 = 40.96 लीटर।",
+    "formula_text": "V(1 - x/V)^n",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Pipes & Cisterns",
+    "topic_name": "Alternate Hours Fill Pipes",
+    "difficulty": "moderate",
+    "question_en": "Pipe A fills a tank in 12 hours and Pipe B fills it in 18 hours. If they are opened on alternate hours starting with A, in how many hours will the tank fill?",
+    "question_hi": "नल A टंकी को 12 घंटे में व नल B 18 घंटे में भरता है। दोनों को बारी-बारी 1-1 घंटे (A से शुरू कर) खोला जाए, तो टंकी कितने घंटे में भरेगी?",
+    "options_en": [
+      "14 hours 30 min",
+      "14 hours 20 min",
+      "15 hours",
+      "14 hours"
+    ],
+    "options_hi": [
+      "14 घंटे 30 मिनट",
+      "14 घंटे 20 मिनट",
+      "15 घंटे",
+      "14 घंटे"
+    ],
+    "correct_option": 1,
+    "explanation_en": "LCM = 36 units (A=3, B=2). In 2-hr cycle = 5 units -> 7 cycles (14 hrs) = 35 units. Remaining 1 unit filled by A in 1/3 hr = 20 min -> 14 hrs 20 min.",
+    "explanation_hi": "14 घंटे में 35 इकाई; शेष 1 इकाई A 1/3 घंटे (20 मिनट) में भरेगा => 14 घंटे 20 मिनट।",
+    "shortcut_en": "LCM = 36 units (A=3, B=2). In 2-hr cycle = 5 units -> 7 cycles (14 hrs) = 35 units. Remaining 1 unit filled by A in 1/3 hr = 20 min -> 14 hr",
+    "shortcut_hi": "14 घंटे में 35 इकाई; शेष 1 इकाई A 1/3 घंटे (20 मिनट) में भरेगा => 14 घंटे 20 मिनट।",
+    "formula_text": "2-hour cycle = 5/36",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Simple & Compound Interest",
+    "topic_name": "Equal Annual Installments Compound Interest",
+    "difficulty": "moderate",
+    "question_en": "A loan of ₹6,620 is to be paid back in 3 EQUAL annual installments at 10% p.a. compound interest. Find the value of each annual installment.",
+    "question_hi": "₹6,620 का ऋण 10% वार्षिक चक्रवृद्धि ब्याज दर पर तीन समान वार्षिक किस्तों में चुकाना है। प्रत्येक किस्त की राशि ज्ञात कीजिए।",
+    "options_en": [
+      "₹2,662",
+      "₹2,420",
+      "₹2,750",
+      "₹2,500"
+    ],
+    "options_hi": [
+      "₹2,662",
+      "₹2,420",
+      "₹2,750",
+      "₹2,500"
+    ],
+    "correct_option": 0,
+    "explanation_en": "10% -> ratio 10/11 -> Principal units = 10/11 + 100/121 + 1000/1331 = 3310/1331. Installment = 6620 × (1331 / 3310) = 2 × 1331 = ₹2,662.",
+    "explanation_hi": "1331/3310 अनुपात से प्रत्येक किस्त = 6620 × (1331/3310) = ₹2,662।",
+    "shortcut_en": "10% -> ratio 10/11 -> Principal units = 10/11 + 100/121 + 1000/1331 = 3310/1331. Installment = 6620 × (1331 / 3310) = 2 × 1331 = ₹2,662.",
+    "shortcut_hi": "1331/3310 अनुपात से प्रत्येक किस्त = 6620 × (1331/3310) = ₹2,662।",
+    "formula_text": "P = I(1/(1+r) + 1/(1+r)² + 1/(1+r)³)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Simple & Compound Interest",
+    "topic_name": "3-Year CI - SI Difference",
+    "difficulty": "moderate",
+    "question_en": "The difference between Compound Interest and Simple Interest on ₹25,000 for 3 years at 8% p.a. is:",
+    "question_hi": "₹25,000 पर 8% वार्षिक दर से 3 वर्षों के चक्रवृद्धि व साधारण ब्याज का अंतर कितना होगा?",
+    "options_en": [
+      "₹480.00",
+      "₹512.00",
+      "₹492.80",
+      "₹460.80"
+    ],
+    "options_hi": [
+      "₹480.00",
+      "₹512.00",
+      "₹492.80",
+      "₹460.80"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Diff = P·r²(300 + r)/100³ = 25000 × 64 × 308 / 1,000,000 = ₹492.80.",
+    "explanation_hi": "अंतर = P(r/100)²(3 + r/100) = 160×3.08 = ₹492.80।",
+    "shortcut_en": "Diff = P·r²(300 + r)/100³ = 25000 × 64 × 308 / 1,000,000 = ₹492.80.",
+    "shortcut_hi": "अंतर = P(r/100)²(3 + r/100) = 160×3.08 = ₹492.80।",
+    "formula_text": "Pr²(300+r)/100³",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Time & Work",
+    "topic_name": "Man Woman Boy Efficiency Split",
+    "difficulty": "moderate",
+    "question_en": "3 men or 5 women can complete a project in 24 days. In how many days will 6 men and 10 women working together complete it?",
+    "question_hi": "3 पुरुष या 5 महिलाएं किसी काम को 24 दिनों में पूरा कर सकते हैं। 6 पुरुष और 10 महिलाएं मिलकर उस काम को कितने दिनों में पूरा करेंगे?",
+    "options_en": [
+      "8 days",
+      "12 days",
+      "4.5 days",
+      "6 days"
+    ],
+    "options_hi": [
+      "8 दिन",
+      "12 दिन",
+      "4.5 दिन",
+      "6 दिन"
+    ],
+    "correct_option": 3,
+    "explanation_en": "6 men = 2×(3 men) = 2 batches, 10 women = 2 batches -> 4× workforce -> 24 / 4 = 6 days.",
+    "explanation_hi": "6 पुरुष (2 गुने) + 10 महिलाएं (2 गुनी) = 4 गुना क्षमता => 24/4 = 6 दिन।",
+    "shortcut_en": "6 men = 2×(3 men) = 2 batches, 10 women = 2 batches -> 4× workforce -> 24 / 4 = 6 days.",
+    "shortcut_hi": "6 पुरुष (2 गुने) + 10 महिलाएं (2 गुनी) = 4 गुना क्षमता => 24/4 = 6 दिन।",
+    "formula_text": "Days / (M2/M1 + W2/W1)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Boats & Streams",
+    "topic_name": "Round Trip Upstream & Downstream Total Time",
+    "difficulty": "moderate",
+    "question_en": "A motorboat whose still-water speed is 18 km/h takes 1 hour MORE to go 24 km upstream than to return downstream to the same spot. Find the speed of the stream.",
+    "question_hi": "शांत जल में 18 किमी/घंटा चाल वाली नाव को 24 किमी धारा प्रतिकूल जाने में अनुकूल लौटने से 1 घंटा अधिक लगता है। धारा की चाल क्या है?",
+    "options_en": [
+      "4 km/h",
+      "6 km/h",
+      "8 km/h",
+      "5 km/h"
+    ],
+    "options_hi": [
+      "4 किमी/घंटा",
+      "6 किमी/घंटा",
+      "8 किमी/घंटा",
+      "5 किमी/घंटा"
+    ],
+    "correct_option": 1,
+    "explanation_en": "24/(18 - s) - 24/(18 + s) = 1 -> testing s = 6: 24/12 - 24/24 = 2 - 1 = 1 hr!",
+    "explanation_hi": "24/(18-s) - 24/(18+s) = 1 => s = 6 किमी/घंटा (2 - 1 = 1 घंटा)।",
+    "shortcut_en": "24/(18 - s) - 24/(18 + s) = 1 -> testing s = 6: 24/12 - 24/24 = 2 - 1 = 1 hr!",
+    "shortcut_hi": "24/(18-s) - 24/(18+s) = 1 => s = 6 किमी/घंटा (2 - 1 = 1 घंटा)।",
+    "formula_text": "D/(b-s) - D/(b+s) = Δt",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Time & Distance",
+    "topic_name": "Two Trains Opposite Crossing",
+    "difficulty": "moderate",
+    "question_en": "Two trains 180 m and 220 m long run on parallel tracks in opposite directions at 54 km/h and 36 km/h. How many seconds do they take to cross each other completely?",
+    "question_hi": "180 मी व 220 मी लंबी दो गाड़ियां विपरीत दिशा में 54 व 36 किमी/घंटा से चल रही हैं। वे एक दूसरे को कितने सेकंड में पार करेंगी?",
+    "options_en": [
+      "16 seconds",
+      "12 seconds",
+      "20 seconds",
+      "18 seconds"
+    ],
+    "options_hi": [
+      "16 सेकंड",
+      "12 सेकंड",
+      "20 सेकंड",
+      "18 सेकंड"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Total dist = 400 m; Relative speed = (54+36)×(5/18) = 25 m/s -> Time = 400 / 25 = 16 s.",
+    "explanation_hi": "कुल दूरी 400 मी, सापेक्ष चाल 25 मी/से => 400/25 = 16 सेकंड।",
+    "shortcut_en": "Total dist = 400 m; Relative speed = (54+36)×(5/18) = 25 m/s -> Time = 400 / 25 = 16 s.",
+    "shortcut_hi": "कुल दूरी 400 मी, सापेक्ष चाल 25 मी/से => 400/25 = 16 सेकंड।",
+    "formula_text": "t = (L1+L2)/V_rel",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Time & Distance",
+    "topic_name": "Circular Track Opposite First Meet",
+    "difficulty": "moderate",
+    "question_en": "Two runners A and B start simultaneously from the same point on a 1200 m circular track running in OPPOSITE directions at 8 m/s and 12 m/s. After how many seconds do they meet for the FIRST time?",
+    "question_hi": "1200 मी के वृत्ताकार ट्रैक पर A (8 मी/से) व B (12 मी/से) विपरीत दिशाओं में एक ही स्थान से दौड़ते हैं। वे पहली बार कितने सेकंड बाद मिलेंगे?",
+    "options_en": [
+      "300 seconds",
+      "100 seconds",
+      "80 seconds",
+      "60 seconds"
+    ],
+    "options_hi": [
+      "300 सेकंड",
+      "100 सेकंड",
+      "80 सेकंड",
+      "60 सेकंड"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Relative speed = 8 + 12 = 20 m/s -> Time = 1200 / 20 = 60 seconds.",
+    "explanation_hi": "सापेक्ष चाल = 20 मी/से => समय = 1200/20 = 60 सेकंड।",
+    "shortcut_en": "Relative speed = 8 + 12 = 20 m/s -> Time = 1200 / 20 = 60 seconds.",
+    "shortcut_hi": "सापेक्ष चाल = 20 मी/से => समय = 1200/20 = 60 सेकंड।",
+    "formula_text": "L / (v1 + v2)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Time & Distance",
+    "topic_name": "Stoppages Bus Speed Reduction",
+    "difficulty": "moderate",
+    "question_en": "Excluding stoppages, a bus travels at 60 km/h; including stoppages, its overall speed is 45 km/h. For how many minutes does the bus stop per hour?",
+    "question_hi": "बिना रुके बस की चाल 60 किमी/घंटा है और रुकने सहित 45 किमी/घंटा। बस प्रति घंटे कितने मिनट रुकती है?",
+    "options_en": [
+      "12 min/hr",
+      "15 min/hr",
+      "20 min/hr",
+      "10 min/hr"
+    ],
+    "options_hi": [
+      "12 मिनट/घंटा",
+      "15 मिनट/घंटा",
+      "20 मिनट/घंटा",
+      "10 मिनट/घंटा"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Stop time/hr = ((60 - 45) / 60) × 60 = 15 minutes.",
+    "explanation_hi": "रुकने का समय = ((60-45)/60) × 60 = 15 मिनट प्रति घंटा।",
+    "shortcut_en": "Stop time/hr = ((60 - 45) / 60) × 60 = 15 minutes.",
+    "shortcut_hi": "रुकने का समय = ((60-45)/60) × 60 = 15 मिनट प्रति घंटा।",
+    "formula_text": "((S_fast - S_slow)/S_fast)×60",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mixture & Alligation",
+    "topic_name": "Two Alloys Copper Zinc Equal Mix",
+    "difficulty": "moderate",
+    "question_en": "Alloy A has Copper and Zinc in the ratio 4 : 3 and Alloy B has Copper and Zinc in the ratio 5 : 9. If equal weights of A and B are melted together, find the ratio of Copper to Zinc in the new alloy.",
+    "question_hi": "मिश्रधातु A में तांबा व जस्ता 4 : 3 तथा B में 5 : 9 के अनुपात में हैं। दोनों की समान मात्रा मिलाकर बनी नई मिश्रधातु में तांबा व जस्ता का अनुपात क्या होगा?",
+    "options_en": [
+      "9 : 12",
+      "11 : 17",
+      "13 : 15",
+      "15 : 13"
+    ],
+    "options_hi": [
+      "9 : 12",
+      "11 : 17",
+      "13 : 15",
+      "15 : 13"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Equalize totals (7 and 14 -> multiply A by 2 -> 8:6 and 5:9). Combined = (8+5) : (6+9) = 13 : 15.",
+    "explanation_hi": "कुल 14 बनाने हेतु A को 2 से गुणा (8:6) => योग = (8+5):(6+9) = 13 : 15।",
+    "shortcut_en": "Equalize totals (7 and 14 -> multiply A by 2 -> 8:6 and 5:9). Combined = (8+5) : (6+9) = 13 : 15.",
+    "shortcut_hi": "कुल 14 बनाने हेतु A को 2 से गुणा (8:6) => योग = (8+5):(6+9) = 13 : 15।",
+    "formula_text": "Equalize sum of parts",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Profit & Loss",
+    "topic_name": "Dishonest Dealer Faulty Weight & Markup",
+    "difficulty": "moderate",
+    "question_en": "A trader marks up goods by 25% above cost price and uses an 800 g weight instead of 1 kg while selling at Marked Price. Find his actual net profit percentage.",
+    "question_hi": "एक व्यापारी क्रय मूल्य से 25% अधिक अंकित करता है तथा बेचते समय 1 किग्रा के स्थान पर 800 ग्राम का बाट उपयोग करता है। उसका वास्तविक लाभ % क्या है?",
+    "options_en": [
+      "56.25%",
+      "50%",
+      "45%",
+      "62.5%"
+    ],
+    "options_hi": [
+      "56.25%",
+      "50%",
+      "45%",
+      "62.5%"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Factor = (1.25) × (1000 / 800) = 1.25 × 1.25 = 1.5625 -> 56.25% profit.",
+    "explanation_hi": "(125/100) × (1000/800) = 25/16 = 1.5625 => 56.25% लाभ।",
+    "shortcut_en": "Factor = (1.25) × (1000 / 800) = 1.25 × 1.25 = 1.5625 -> 56.25% profit.",
+    "shortcut_hi": "(125/100) × (1000/800) = 25/16 = 1.5625 => 56.25% लाभ।",
+    "formula_text": "(MP/CP)×(TrueW/FalseW)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Ratio & Proportion",
+    "topic_name": "Income Expenditure Savings Cross Method",
+    "difficulty": "moderate",
+    "question_en": "Monthly incomes of A and B are in ratio 5 : 3 and their expenditures are in ratio 9 : 5. If each saves ₹1,300 per month, find A's monthly income.",
+    "question_hi": "A व B की मासिक आय का अनुपात 5 : 3 तथा व्यय का अनुपात 9 : 5 है। यदि दोनों प्रत्येक माह ₹1,300 बचाते हैं, तो A की मासिक आय क्या होगी?",
+    "options_en": [
+      "₹15,000",
+      "₹10,400",
+      "₹13,000",
+      "₹18,000"
+    ],
+    "options_hi": [
+      "₹15,000",
+      "₹10,400",
+      "₹13,000",
+      "₹18,000"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Cross-product diff = |25 - 27| = 2; RHS diff = 1300×|9 - 5| = 5200 -> 1 unit = 2600 -> A income = 5 × 2600 = ₹13,000.",
+    "explanation_hi": "वज्र गुणन से 2 इकाई = 1300×4 => 1 इकाई = 2600 => A = 5×2600 = ₹13,000।",
+    "shortcut_en": "Cross-product diff = |25 - 27| = 2; RHS diff = 1300×|9 - 5| = 5200 -> 1 unit = 2600 -> A income = 5 × 2600 = ₹13,000.",
+    "shortcut_hi": "वज्र गुणन से 2 इकाई = 1300×4 => 1 इकाई = 2600 => A = 5×2600 = ₹13,000।",
+    "formula_text": "Cross Multiplication",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Time & Work",
+    "topic_name": "Left Before Completion",
+    "difficulty": "moderate",
+    "question_en": "A can finish a work in 20 days and B in 30 days. Both start together, but A leaves 5 days BEFORE the work finishes. Find total days taken.",
+    "question_hi": "A किसी काम को 20 दिन व B 30 दिन में करता है। दोनों साथ शुरू करते हैं पर काम खत्म होने से 5 दिन पहले A छोड़ देता है। कुल कितने दिन लगे?",
+    "options_en": [
+      "12 days",
+      "14 days",
+      "15 days",
+      "18 days"
+    ],
+    "options_hi": [
+      "12 दिन",
+      "14 दिन",
+      "15 दिन",
+      "18 दिन"
+    ],
+    "correct_option": 2,
+    "explanation_en": "LCM = 60 (A=3, B=2). Add A's 5 missing days = +15 -> 75 / (3+2) = 15 days.",
+    "explanation_hi": "(60 + 5×3) / (3+2) = 75/5 = 15 दिन।",
+    "shortcut_en": "LCM = 60 (A=3, B=2). Add A's 5 missing days = +15 -> 75 / (3+2) = 15 days.",
+    "shortcut_hi": "(60 + 5×3) / (3+2) = 75/5 = 15 दिन।",
+    "formula_text": "(W + A_missing)/(A+B)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Percentages",
+    "topic_name": "Price Consumption Expenditure Balance",
+    "difficulty": "moderate",
+    "question_en": "The price of sugar rises by 25%. By what percentage should a family reduce its consumption so that total expenditure increases by ONLY 10%?",
+    "question_hi": "चीनी का मूल्य 25% बढ़ गया। एक परिवार को खपत में कितने % कमी करनी चाहिए कि कुल खर्च केवल 10% बढ़े?",
+    "options_en": [
+      "12%",
+      "15%",
+      "10%",
+      "13.6%"
+    ],
+    "options_hi": [
+      "12%",
+      "15%",
+      "10%",
+      "13.6%"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Consumption shifts from 125 down to 110 -> Drop = (15 / 125) × 100 = 12%.",
+    "explanation_hi": "खपत 125 से घटकर 110 हो -> कमी = (15/125) × 100 = 12%।",
+    "shortcut_en": "Consumption shifts from 125 down to 110 -> Drop = (15 / 125) × 100 = 12%.",
+    "shortcut_hi": "खपत 125 से घटकर 110 हो -> कमी = (15/125) × 100 = 12%।",
+    "formula_text": "(125 - 110)/125 × 100",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Time & Distance",
+    "topic_name": "Thief Police Chase Distance",
+    "difficulty": "moderate",
+    "question_en": "A policeman spots a thief 300 m ahead. The thief starts running at 10 km/h and the policeman chases at 12 km/h. How far does the policeman run before catching the thief?",
+    "question_hi": "एक सिपाही 300 मी आगे चोर को देखता है। चोर 10 किमी/घंटा व सिपाही 12 किमी/घंटा से दौड़ते हैं। पकड़े जाने तक सिपाही कितनी दूरी दौड़ेगा?",
+    "options_en": [
+      "1.5 km",
+      "1.8 km",
+      "2.0 km",
+      "1.2 km"
+    ],
+    "options_hi": [
+      "1.5 किमी",
+      "1.8 किमी",
+      "2.0 किमी",
+      "1.2 किमी"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Speed ratio P:T = 12:10 = 6:5. Gap of 1 unit = 300 m -> Policeman distance = 6 × 300 = 1800 m = 1.8 km.",
+    "explanation_hi": "चाल अनुपात 6:5 => अंतर 1 इकाई = 300 मी => सिपाही की दूरी = 6×300 = 1.8 किमी।",
+    "shortcut_en": "Speed ratio P:T = 12:10 = 6:5. Gap of 1 unit = 300 m -> Policeman distance = 6 × 300 = 1800 m = 1.8 km.",
+    "shortcut_hi": "चाल अनुपात 6:5 => अंतर 1 इकाई = 300 मी => सिपाही की दूरी = 6×300 = 1.8 किमी।",
+    "formula_text": "Dist ∝ Speed",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Simple & Compound Interest",
+    "topic_name": "Half Yearly vs Annual Compound",
+    "difficulty": "moderate",
+    "question_en": "Find the Compound Interest on ₹16,000 for 9 months at 20% p.a. compounded QUARTERLY.",
+    "question_hi": "₹16,000 पर 20% वार्षिक दर से 9 माह का चक्रवृद्धि ब्याज ज्ञात कीजिए जबकि ब्याज तिमाही संयोजित हो।",
+    "options_en": [
+      "₹2,400",
+      "₹2,648",
+      "₹2,500",
+      "₹2,522"
+    ],
+    "options_hi": [
+      "₹2,400",
+      "₹2,648",
+      "₹2,500",
+      "₹2,522"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Quarterly rate = 20%/4 = 5%, quarters n = 3. A = 16000×(21/20)³ = 16000 × (9261/8000) = 18,522 -> CI = ₹2,522.",
+    "explanation_hi": "तिमाही दर = 5%, समय = 3 तिमाही => 16000×(1.05³ - 1) = ₹2,522।",
+    "shortcut_en": "Quarterly rate = 20%/4 = 5%, quarters n = 3. A = 16000×(21/20)³ = 16000 × (9261/8000) = 18,522 -> CI = ₹2,522.",
+    "shortcut_hi": "तिमाही दर = 5%, समय = 3 तिमाही => 16000×(1.05³ - 1) = ₹2,522।",
+    "formula_text": "P[(1+r/4)^n - 1]",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Pipes & Cisterns",
+    "topic_name": "Leak Empties Full Tank",
+    "difficulty": "moderate",
+    "question_en": "A tap fills a cistern in 8 hours, but due to a bottom leak it takes 10 hours to fill. In how many hours will the leak empty a full cistern?",
+    "question_hi": "एक नल टंकी को 8 घंटे में भरता है, पर रिसाव के कारण 10 घंटे लगते हैं। भरी टंकी को रिसाव कितने घंटे में खाली कर देगा?",
+    "options_en": [
+      "36 hours",
+      "45 hours",
+      "40 hours",
+      "32 hours"
+    ],
+    "options_hi": [
+      "36 घंटे",
+      "45 घंटे",
+      "40 घंटे",
+      "32 घंटे"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Leak rate = 1/8 - 1/10 = 2/80 = 1/40 -> 40 hours.",
+    "explanation_hi": "(8×10)/(10-8) = 40 घंटे।",
+    "shortcut_en": "Leak rate = 1/8 - 1/10 = 2/80 = 1/40 -> 40 hours.",
+    "shortcut_hi": "(8×10)/(10-8) = 40 घंटे।",
+    "formula_text": "ab/(b-a)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Partnership",
+    "topic_name": "Sleeping vs Active Partner Salary",
+    "difficulty": "moderate",
+    "question_en": "A and B invest ₹40,000 and ₹60,000. A manages the shop and gets 20% of total profit as salary, while the remaining profit is shared in investment ratio. If total profit is ₹25,000, find A's total receipt.",
+    "question_hi": "A व B क्रमशः ₹40,000 व ₹60,000 निवेश करते हैं। A को संचालन हेतु कुल लाभ का 20% वेतन व शेष लाभ निवेश अनुपात में मिलता है। ₹25,000 के लाभ में A को कुल कितने मिलेंगे?",
+    "options_en": [
+      "₹10,000",
+      "₹13,000",
+      "₹15,000",
+      "₹12,000"
+    ],
+    "options_hi": [
+      "₹10,000",
+      "₹13,000",
+      "₹15,000",
+      "₹12,000"
+    ],
+    "correct_option": 1,
+    "explanation_en": "A salary = 20% of 25000 = 5000. Remaining 20000 split 2:3 -> A gets (2/5)×20000 = 8000. Total = 5000 + 8000 = ₹13,000.",
+    "explanation_hi": "वेतन = ₹5,000; शेष ₹20,000 का 2/5 = ₹8,000 => कुल ₹13,000।",
+    "shortcut_en": "A salary = 20% of 25000 = 5000. Remaining 20000 split 2:3 -> A gets (2/5)×20000 = 8000. Total = 5000 + 8000 = ₹13,000.",
+    "shortcut_hi": "वेतन = ₹5,000; शेष ₹20,000 का 2/5 = ₹8,000 => कुल ₹13,000।",
+    "formula_text": "Salary + Capital Share",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Percentages",
+    "topic_name": "Election Two Candidates Invalid Votes",
+    "difficulty": "moderate",
+    "question_en": "In an election between two candidates, 10% voters did not cast votes, 10% of polled votes were invalid, and the winner got 54% of VALID votes winning by 1,620 votes. Find total registered voters.",
+    "question_hi": "एक चुनाव में 10% ने मतदान नहीं किया, 10% मत अवैध घोषित हुए और विजेता ने वैध मतों का 54% पाकर 1,620 मतों से जीत दर्ज की। कुल मतदाता कितने थे?",
+    "options_en": [
+      "20,000",
+      "30,000",
+      "22,500",
+      "25,000"
+    ],
+    "options_hi": [
+      "20,000",
+      "30,000",
+      "22,500",
+      "25,000"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Valid = V×0.9×0.9 = 0.81V. Margin = (54% - 46%) = 8% of 0.81V = 1620 -> 0.0648V = 1620 -> V = 25,000.",
+    "explanation_hi": "वैध मत = 0.81V; जीत अंतर = 8% × 0.81V = 1620 => V = 25,000।",
+    "shortcut_en": "Valid = V×0.9×0.9 = 0.81V. Margin = (54% - 46%) = 8% of 0.81V = 1620 -> 0.0648V = 1620 -> V = 25,000.",
+    "shortcut_hi": "वैध मत = 0.81V; जीत अंतर = 8% × 0.81V = 1620 => V = 25,000।",
+    "formula_text": "V × 0.9 × 0.9 × 0.08 = 1620",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Profit & Loss",
+    "topic_name": "Two Items Same Selling Price",
+    "difficulty": "moderate",
+    "question_en": "A shopkeeper sells two phones at ₹9,900 each, gaining 10% on one and losing 10% on the other. Find his overall rupee profit or loss.",
+    "question_hi": "एक दुकानदार दो फोन ₹9,900 प्रत्येक में बेचता है—एक पर 10% लाभ और दूसरे पर 10% हानि। पूरे सौदे में कुल लाभ/हानि (₹ में) क्या हुई?",
+    "options_en": [
+      "₹200 loss",
+      "No profit no loss",
+      "₹100 loss",
+      "₹220 loss"
+    ],
+    "options_hi": [
+      "₹200 हानि",
+      "कोई लाभ/हानि नहीं",
+      "₹100 हानि",
+      "₹220 हानि"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Loss% = 10²/100 = 1%. Total SP = 19,800 (99% of Total CP) -> Total CP = 20,000 -> Loss = ₹200.",
+    "explanation_hi": "कुल हानि 1% => SP 99% = 19,800 => CP = 20,000 => हानि = ₹200।",
+    "shortcut_en": "Loss% = 10²/100 = 1%. Total SP = 19,800 (99% of Total CP) -> Total CP = 20,000 -> Loss = ₹200.",
+    "shortcut_hi": "कुल हानि 1% => SP 99% = 19,800 => CP = 20,000 => हानि = ₹200।",
+    "formula_text": "Loss% = x²/100",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Time & Distance",
+    "topic_name": "Circular Track All Meet Starting Point",
+    "difficulty": "moderate",
+    "question_en": "A, B, C start from the same point in the same direction on a 600 m circular track at speeds 5 m/s, 10 m/s, and 15 m/s. After how many seconds will ALL THREE meet at the starting point together?",
+    "question_hi": "600 मी के वृत्ताकार ट्रैक पर A, B व C एक साथ 5, 10 व 15 मी/से चाल से दौड़ना शुरू करते हैं। तीनों प्रारंभिक बिंदु पर पहली बार कब मिलेंगे?",
+    "options_en": [
+      "60 seconds",
+      "120 seconds",
+      "240 seconds",
+      "180 seconds"
+    ],
+    "options_hi": [
+      "60 सेकंड",
+      "120 सेकंड",
+      "240 सेकंड",
+      "180 सेकंड"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Lap times = 600/5=120s, 600/10=60s, 600/15=40s. LCM(120, 60, 40) = 120 seconds.",
+    "explanation_hi": "चक्कर समय = 120, 60, 40 सेकंड => LCM = 120 सेकंड।",
+    "shortcut_en": "Lap times = 600/5=120s, 600/10=60s, 600/15=40s. LCM(120, 60, 40) = 120 seconds.",
+    "shortcut_hi": "चक्कर समय = 120, 60, 40 सेकंड => LCM = 120 सेकंड।",
+    "formula_text": "LCM of lap times",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Unit Digit Large Power Cycle",
+    "difficulty": "moderate",
+    "question_en": "Find the unit digit of (237^45 + 548^72 + 123^19).",
+    "question_hi": "(237^45 + 548^72 + 123^19) का इकाई अंक ज्ञात कीजिए।",
+    "options_en": [
+      "2",
+      "4",
+      "6",
+      "0"
+    ],
+    "options_hi": [
+      "2",
+      "4",
+      "6",
+      "0"
+    ],
+    "correct_option": 3,
+    "explanation_en": "7^45 -> 7^1 = 7; 8^72 -> 8^4 = 6; 3^19 -> 3^3 = 7. Sum = 7 + 6 + 7 = 20 -> unit digit 0.",
+    "explanation_hi": "इकाई अंक क्रमशः 7 + 6 + 7 = 20 => इकाई अंक 0।",
+    "shortcut_en": "7^45 -> 7^1 = 7; 8^72 -> 8^4 = 6; 3^19 -> 3^3 = 7. Sum = 7 + 6 + 7 = 20 -> unit digit 0.",
+    "shortcut_hi": "इकाई अंक क्रमशः 7 + 6 + 7 = 20 => इकाई अंक 0।",
+    "formula_text": "Cyclicity of 4",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "LCM HCF Relation Two Numbers",
+    "difficulty": "moderate",
+    "question_en": "The HCF and LCM of two two-digit numbers are 16 and 480 respectively. If both numbers are greater than 16, find their sum.",
+    "question_hi": "दो दो-अंकीय संख्याओं का म.स. (HCF) 16 और ल.स. (LCM) 480 है। यदि दोनों 16 से बड़ी हों, तो उनका योग क्या होगा?",
+    "options_en": [
+      "176",
+      "160",
+      "192",
+      "144"
+    ],
+    "options_hi": [
+      "176",
+      "160",
+      "192",
+      "144"
+    ],
+    "correct_option": 0,
+    "explanation_en": "ab = 480/16 = 30 with gcd(a,b)=1. Valid coprime two-digit pair (16a,16b < 100 => a,b ≤ 6): (5, 6)! Numbers = 80 and 96 -> Sum = 176.",
+    "explanation_hi": "30 के सह-अभाज्य गुणनखंड (5,6) => संख्याएं 80 व 96 => योग = 176।",
+    "shortcut_en": "ab = 480/16 = 30 with gcd(a,b)=1. Valid coprime two-digit pair (16a,16b < 100 => a,b ≤ 6): (5, 6)! Numbers = 80 and 96 -> Sum = 176.",
+    "shortcut_hi": "30 के सह-अभाज्य गुणनखंड (5,6) => संख्याएं 80 व 96 => योग = 176।",
+    "formula_text": "16(a+b), ab=30",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Successive Division Remainder",
+    "difficulty": "moderate",
+    "question_en": "A number when successively divided by 5 and 7 leaves remainders 3 and 4 respectively. What remainder does it leave when divided by 35?",
+    "question_hi": "एक संख्या को क्रमशः 5 व 7 से भाग देने पर शेषफल 3 व 4 बचते हैं। यदि उसी संख्या को 35 से भाग दें, तो शेषफल क्या होगा?",
+    "options_en": [
+      "17",
+      "23",
+      "28",
+      "19"
+    ],
+    "options_hi": [
+      "17",
+      "23",
+      "28",
+      "19"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Smallest N = 5(7×0 + 4) + 3 = 23 -> 23 mod 35 = 23.",
+    "explanation_hi": "न्यूनतम संख्या N = 5×4 + 3 = 23 => शेषफल = 23।",
+    "shortcut_en": "Smallest N = 5(7×0 + 4) + 3 = 23 -> 23 mod 35 = 23.",
+    "shortcut_hi": "न्यूनतम संख्या N = 5×4 + 3 = 23 => शेषफल = 23।",
+    "formula_text": "d1·r2 + r1",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Races & Games",
+    "topic_name": "Linear Race B Beats C Time",
+    "difficulty": "moderate",
+    "question_en": "In a 1 km race, A beats B by 100 m or 20 seconds. Find the time A takes to complete the 1 km race.",
+    "question_hi": "1 किमी की दौड़ में A, B को 100 मी या 20 सेकंड से हराता है। A को 1 किमी की दौड़ पूरी करने में कितना समय लगेगा?",
+    "options_en": [
+      "200 seconds",
+      "160 seconds",
+      "180 seconds",
+      "150 seconds"
+    ],
+    "options_hi": [
+      "200 सेकंड",
+      "160 सेकंड",
+      "180 सेकंड",
+      "150 सेकंड"
+    ],
+    "correct_option": 2,
+    "explanation_en": "B covers last 100 m in 20 s -> B speed = 5 m/s -> B total time = 1000/5 = 200 s. A takes 200 - 20 = 180 s.",
+    "explanation_hi": "B का समय = 200 सेकंड => A का समय = 200 - 20 = 180 सेकंड।",
+    "shortcut_en": "B covers last 100 m in 20 s -> B speed = 5 m/s -> B total time = 1000/5 = 200 s. A takes 200 - 20 = 180 s.",
+    "shortcut_hi": "B का समय = 200 सेकंड => A का समय = 200 - 20 = 180 सेकंड।",
+    "formula_text": "t_B = (D/d)·Δt; t_A = t_B - Δt",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Time & Distance",
+    "topic_name": "Late Early Speed Change Usual Time",
+    "difficulty": "hard",
+    "question_en": "Walking at 5/7 of his usual speed, a commuter reaches office 12 minutes late. Walking at 7/5 of his usual speed, how many minutes EARLY would he arrive?",
+    "question_hi": "अपनी सामान्य चाल की 5/7 चाल से चलने पर एक व्यक्ति 12 मिनट देर से पहुँचता है। सामान्य चाल की 7/5 चाल से चलने पर वह कितने मिनट पहले पहुँचेगा?",
+    "options_en": [
+      "10 min",
+      "8 min",
+      "48/7 min",
+      "60/7 min"
+    ],
+    "options_hi": [
+      "10 मिनट",
+      "8 मिनट",
+      "48/7 मिनट",
+      "60/7 मिनट"
+    ],
+    "correct_option": 3,
+    "explanation_en": "At 5/7 speed, time = 7/5 T (diff 2/5 T = 12 min -> Usual T = 30 min). At 7/5 speed, time = 5/7 × 30 = 150/7 min -> Early = 30 - 150/7 = 60/7 min.",
+    "explanation_hi": "सामान्य समय T = 30 मिनट; 7/5 चाल से समय = 150/7 मिनट => जल्दी = 30 - 150/7 = 60/7 मिनट।",
+    "shortcut_en": "At 5/7 speed, time = 7/5 T (diff 2/5 T = 12 min -> Usual T = 30 min). At 7/5 speed, time = 5/7 × 30 = 150/7 min -> Early = 30 - 150/7 = 60/7",
+    "shortcut_hi": "सामान्य समय T = 30 मिनट; 7/5 चाल से समय = 150/7 मिनट => जल्दी = 30 - 150/7 = 60/7 मिनट।",
+    "formula_text": "T_new = (5/7)T",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mixture & Alligation",
+    "topic_name": "Different Concentration Wine Removal Add Back",
+    "difficulty": "hard",
+    "question_en": "Vessel A (30 L) contains 60% acid; Vessel B (20 L) contains 85% acid. After mixing them together, how many litres of PURE water must be added to drop the concentration back to 50%?",
+    "question_hi": "बर्तन A (30 ली, 60% अम्ल) व B (20 ली, 85% अम्ल) को मिलाया जाता है। सांद्रता 50% करने हेतु कितने लीटर शुद्ध पानी मिलाना होगा?",
+    "options_en": [
+      "15 litres",
+      "20 litres",
+      "25 litres",
+      "18 litres"
+    ],
+    "options_hi": [
+      "15 लीटर",
+      "20 लीटर",
+      "25 लीटर",
+      "18 लीटर"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Pure acid = 0.6×30 + 0.85×20 = 18 + 17 = 35 L. For 50% strength, total mix = 70 L. Water added = 70 - (30 + 20) = 20 L.",
+    "explanation_hi": "कुल अम्ल = 18 + 17 = 35 ली; 50% हेतु कुल विलयन 70 ली => पानी = 70 - 50 = 20 लीटर।",
+    "shortcut_en": "Pure acid = 0.6×30 + 0.85×20 = 18 + 17 = 35 L. For 50% strength, total mix = 70 L. Water added = 70 - (30 + 20) = 20 L.",
+    "shortcut_hi": "कुल अम्ल = 18 + 17 = 35 ली; 50% हेतु कुल विलयन 70 ली => पानी = 70 - 50 = 20 लीटर।",
+    "formula_text": "Acid fixed = 50% NewTotal",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Simple & Compound Interest",
+    "topic_name": "Equal Final Amounts at 18 Years",
+    "difficulty": "hard",
+    "question_en": "₹39,030 is divided between two brothers aged 13 and 15 so that both receive EQUAL amounts when each turns 18 at 4% p.a. compound interest. Find the younger brother's present share.",
+    "question_hi": "₹39,030 को 13 व 15 वर्ष के दो भाइयों में इस प्रकार बांटा जाता है कि 4% वार्षिक चक्रवृद्धि ब्याज पर दोनों को 18 वर्ष के होने पर समान धन मिले। छोटे भाई का वर्तमान हिस्सा ज्ञात कीजिए।",
+    "options_en": [
+      "₹18,750",
+      "₹20,280",
+      "₹19,500",
+      "₹18,000"
+    ],
+    "options_hi": [
+      "₹18,750",
+      "₹20,280",
+      "₹19,500",
+      "₹18,000"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Age diff = 2 yrs, factor (1 + 0.04)² = (26/25)² = 676/625. Younger : Older = 625 : 676 (sum = 1301). Younger = (625/1301) × 39,030 = 625 × 30 = ₹18,750.",
+    "explanation_hi": "अनुपात 625 : 676 (योग 1301) => छोटे भाई का हिस्सा = 625 × 30 = ₹18,750।",
+    "shortcut_en": "Age diff = 2 yrs, factor (1 + 0.04)² = (26/25)² = 676/625. Younger : Older = 625 : 676 (sum = 1301). Younger = (625/1301) × 39,030 = 625 × 3",
+    "shortcut_hi": "अनुपात 625 : 676 (योग 1301) => छोटे भाई का हिस्सा = 625 × 30 = ₹18,750।",
+    "formula_text": "Ratio 1 : (1+r)^Δt",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Time & Work",
+    "topic_name": "A+B Together vs Solo Extra Days",
+    "difficulty": "hard",
+    "question_en": "A takes 9 days MORE than (A + B) together to finish a job, and B takes 16 days MORE than (A + B) together. In how many days can A and B together finish it?",
+    "question_hi": "A को (A + B) से 9 दिन अधिक व B को (A + B) से 16 दिन अधिक लगते हैं। दोनों मिलकर कार्य कितने दिनों में पूरा करेंगे?",
+    "options_en": [
+      "12.5 days",
+      "15 days",
+      "10 days",
+      "12 days"
+    ],
+    "options_hi": [
+      "12.5 दिन",
+      "15 दिन",
+      "10 दिन",
+      "12 दिन"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Shortcut: Time together = √(9 × 16) = √144 = 12 days.",
+    "explanation_hi": "सूत्र: √(a × b) = √(9 × 16) = 12 दिन।",
+    "shortcut_en": "Shortcut: Time together = √(9 × 16) = √144 = 12 days.",
+    "shortcut_hi": "सूत्र: √(a × b) = √(9 × 16) = 12 दिन।",
+    "formula_text": "T = √(dA · dB)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Euler Totient Remainder Mod 100 / 17",
+    "difficulty": "hard",
+    "question_en": "Find the remainder when (19^88) is divided by 17.",
+    "question_hi": "19^88 को 17 से विभाजित करने पर शेषफल क्या प्राप्त होगा?",
+    "options_en": [
+      "4",
+      "2",
+      "1",
+      "8"
+    ],
+    "options_hi": [
+      "4",
+      "2",
+      "1",
+      "8"
+    ],
+    "correct_option": 2,
+    "explanation_en": "19 ≡ 2 (mod 17). By Fermat's Little Theorem, 2^16 ≡ 1 (mod 17). Since 88 = 5×16 + 8, 2^8 = 256 = 17×15 + 1, so the remainder is 1.",
+    "explanation_hi": "19 ≡ 2 (mod 17); फ़र्मा प्रमेय से 2^16 ≡ 1 => 2^88 = (2^16)^5 × 2^8 ≡ 256 ≡ 1 (mod 17)।",
+    "shortcut_en": "19 ≡ 2 (mod 17). By Fermat's Little Theorem, 2^16 ≡ 1 (mod 17). Since 88 = 5×16 + 8, 2^8 = 256 = 17×15 + 1, so the remainder is 1.",
+    "shortcut_hi": "19 ≡ 2 (mod 17); फ़र्मा प्रमेय से 2^16 ≡ 1 => 2^88 = (2^16)^5 × 2^8 ≡ 256 ≡ 1 (mod 17)।",
+    "formula_text": "Fermat Little Theorem",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Profit & Loss",
+    "topic_name": "CP & SP Both Reduced Equal Amount",
+    "difficulty": "hard",
+    "question_en": "A merchant earns 20% profit on selling an item. If BOTH Cost Price and Selling Price were ₹400 less, his profit percentage would become 25%. Find the original Cost Price.",
+    "question_hi": "एक व्यापारी वस्तु पर 20% लाभ कमाता है। यदि क्रय मूल्य व विक्रय मूल्य दोनों ₹400 कम होते, तो लाभ 25% हो जाता। मूल क्रय मूल्य ज्ञात कीजिए।",
+    "options_en": [
+      "₹2,000",
+      "₹2,400",
+      "₹1,600",
+      "₹2,500"
+    ],
+    "options_hi": [
+      "₹2,000",
+      "₹2,400",
+      "₹1,600",
+      "₹2,500"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Let CP = 5x, SP = 6x. (6x - 400)/(5x - 400) = 5/4 -> 24x - 1600 = 25x - 2000 -> x = 400 -> CP = 5 × 400 = ₹2,000.",
+    "explanation_hi": "5x व 6x लेने पर (6x-400)/(5x-400) = 5/4 => x = 400 => CP = ₹2,000।",
+    "shortcut_en": "Let CP = 5x, SP = 6x. (6x - 400)/(5x - 400) = 5/4 -> 24x - 1600 = 25x - 2000 -> x = 400 -> CP = 5 × 400 = ₹2,000.",
+    "shortcut_hi": "5x व 6x लेने पर (6x-400)/(5x-400) = 5/4 => x = 400 => CP = ₹2,000।",
+    "formula_text": "Cross multiplication CP:SP",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Time & Distance",
+    "topic_name": "Two Cities Meeting After Crossing Ratio",
+    "difficulty": "hard",
+    "question_en": "Trains P and Q start simultaneously from Delhi and Agra toward each other. After meeting on the way, P takes 4 hours to reach Agra and Q takes 9 hours to reach Delhi. If P's speed is 60 km/h, find Q's speed.",
+    "question_hi": "दो रेलगाड़ियां P व Q क्रमशः दिल्ली व आगरा से एक-दूसरे की ओर चलती हैं। मिलने के बाद P 4 घंटे में आगरा व Q 9 घंटे में दिल्ली पहुँचती है। यदि P की चाल 60 किमी/घंटा हो, तो Q की चाल क्या होगी?",
+    "options_en": [
+      "90 km/h",
+      "40 km/h",
+      "45 km/h",
+      "36 km/h"
+    ],
+    "options_hi": [
+      "90 किमी/घंटा",
+      "40 किमी/घंटा",
+      "45 किमी/घंटा",
+      "36 किमी/घंटा"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Vp / Vq = √(Tq / Tp) = √(9 / 4) = 3 / 2 -> 60 / Vq = 3/2 -> Vq = 40 km/h.",
+    "explanation_hi": "Vp / Vq = √(9/4) = 3/2 => 60 / Vq = 3/2 => Vq = 40 किमी/घंटा।",
+    "shortcut_en": "Vp / Vq = √(Tq / Tp) = √(9 / 4) = 3 / 2 -> 60 / Vq = 3/2 -> Vq = 40 km/h.",
+    "shortcut_hi": "Vp / Vq = √(9/4) = 3/2 => 60 / Vq = 3/2 => Vq = 40 किमी/घंटा।",
+    "formula_text": "v1/v2 = √(t2/t1)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Pipes & Cisterns",
+    "topic_name": "Efficiency Drop Due to Partial Clog",
+    "difficulty": "hard",
+    "question_en": "Two pipes X and Y can fill a tank in 24 min and 32 min respectively. Both are opened together; after how many minutes should Y be turned off so that the tank is completely full in exactly 18 minutes?",
+    "question_hi": "दो पाइप X व Y टंकी को क्रमशः 24 व 32 मिनट में भरते हैं। दोनों को साथ खोलने के कितने मिनट बाद Y को बंद कर दें कि टंकी ठीक 18 मिनट में भर जाए?",
+    "options_en": [
+      "10 min",
+      "8 min",
+      "6 min",
+      "12 min"
+    ],
+    "options_hi": [
+      "10 मिनट",
+      "8 मिनट",
+      "6 मिनट",
+      "12 मिनट"
+    ],
+    "correct_option": 1,
+    "explanation_en": "LCM = 96 (X=4, Y=3). X works all 18 min -> 18×4 = 72 units. Remaining 24 units filled by Y in 24 / 3 = 8 minutes.",
+    "explanation_hi": "X पूरे 18 मिनट में 72 इकाई भरेगा; शेष 24 इकाई Y द्वारा 24/3 = 8 मिनट में भरी जाएंगी।",
+    "shortcut_en": "LCM = 96 (X=4, Y=3). X works all 18 min -> 18×4 = 72 units. Remaining 24 units filled by Y in 24 / 3 = 8 minutes.",
+    "shortcut_hi": "X पूरे 18 मिनट में 72 इकाई भरेगा; शेष 24 इकाई Y द्वारा 24/3 = 8 मिनट में भरी जाएंगी।",
+    "formula_text": "Work_Y = Total - Rate_X·18",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Trailing Zeroes Factorial Product",
+    "difficulty": "hard",
+    "question_en": "Find the exact number of trailing zeroes at the end of the product (125! × 60!).",
+    "question_hi": "(125! × 60!) के गुणनफल के अंत में शून्यों (Trailing Zeroes) की कुल संख्या कितनी होगी?",
+    "options_en": [
+      "31",
+      "14",
+      "44",
+      "45"
+    ],
+    "options_hi": [
+      "31",
+      "14",
+      "44",
+      "45"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Zeroes in 125! = 25+5+1 = 31. Zeroes in 60! = 12+2 = 14. Product zeroes add -> 31 + 14 = 45.",
+    "explanation_hi": "125! में 31 शून्य और 60! में 14 शून्य => गुणनफल में 31 + 14 = 45 शून्य।",
+    "shortcut_en": "Zeroes in 125! = 25+5+1 = 31. Zeroes in 60! = 12+2 = 14. Product zeroes add -> 31 + 14 = 45.",
+    "shortcut_hi": "125! में 31 शून्य और 60! में 14 शून्य => गुणनफल में 31 + 14 = 45 शून्य।",
+    "formula_text": "Z(A!) + Z(B!)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Averages",
+    "topic_name": "Consecutive Odd & Cricket Bowling Average",
+    "difficulty": "hard",
+    "question_en": "A bowler had a bowling average of 12.4 runs/wicket. In his next match he took 5 wickets for 26 runs, improving (lowering) his average by 0.4 runs/wicket. How many total wickets had he taken BEFORE that match?",
+    "question_hi": "एक गेंदबाज का औसत 12.4 रन/विकेट था। अगले मैच में 26 रन देकर 5 विकेट लेने से उसका औसत 0.4 कम हो गया। उस मैच से पहले उसने कुल कितने विकेट लिए थे?",
+    "options_en": [
+      "85",
+      "90",
+      "80",
+      "75"
+    ],
+    "options_hi": [
+      "85",
+      "90",
+      "80",
+      "75"
+    ],
+    "correct_option": 0,
+    "explanation_en": "New avg = 12.0; last match avg = 26/5 = 5.2. Alligation: (12.0 - 5.2) : (12.4 - 12.0) = 6.8 : 0.4 = 17 : 1 -> 1 unit = 5 wickets -> 17 units = 85 wickets.",
+    "explanation_hi": "मिश्रण नियम से अनुपात (12.0-5.2):(12.4-12.0) = 17:1 => 1=5 विकेट => पहले कुल 17×5 = 85 विकेट।",
+    "shortcut_en": "New avg = 12.0; last match avg = 26/5 = 5.2. Alligation: (12.0 - 5.2) : (12.4 - 12.0) = 6.8 : 0.4 = 17 : 1 -> 1 unit = 5 wickets -> 17 units",
+    "shortcut_hi": "मिश्रण नियम से अनुपात (12.0-5.2):(12.4-12.0) = 17:1 => 1=5 विकेट => पहले कुल 17×5 = 85 विकेट।",
+    "formula_text": "Alligation Bowling Avg",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-gd",
+      "ssc-cpo"
+    ]
+  }
+]

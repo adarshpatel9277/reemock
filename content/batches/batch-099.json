@@ -1,0 +1,1752 @@
+[
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Triangle Angle Sum & Exterior",
+    "difficulty": "easy",
+    "question_en": "In triangle ABC, interior angles A = 48° and B = 67°. Find the exterior angle formed by extending side BC past C.",
+    "question_hi": "त्रिभुज ABC में कोण A = 48° और B = 67° है। भुजा BC को C से आगे बढ़ाने पर बने बहिष्कोण का मान क्या होगा?",
+    "options_en": [
+      "65°",
+      "115°",
+      "125°",
+      "105°"
+    ],
+    "options_hi": [
+      "65°",
+      "115°",
+      "125°",
+      "105°"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Exterior angle at C = sum of opposite interior angles A + B = 48° + 67° = 115°.",
+    "explanation_hi": "बहिष्कोण = दूरस्थ अंतःकोणों का योग = 48° + 67° = 115°।",
+    "shortcut_en": "Exterior angle at C = sum of opposite interior angles A + B = 48° + 67° = 115°.",
+    "shortcut_hi": "बहिष्कोण = दूरस्थ अंतःकोणों का योग = 48° + 67° = 115°।",
+    "formula_text": "Ext(C) = A + B",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Supplementary Angles Ratio",
+    "difficulty": "easy",
+    "question_en": "Two supplementary angles are in the ratio 7 : 5. What is the measure of the smaller angle?",
+    "question_hi": "दो संपूरक कोणों का अनुपात 7 : 5 है। छोटे कोण की माप क्या है?",
+    "options_en": [
+      "105°",
+      "75°",
+      "65°",
+      "80°"
+    ],
+    "options_hi": [
+      "105°",
+      "75°",
+      "65°",
+      "80°"
+    ],
+    "correct_option": 1,
+    "explanation_en": "7k + 5k = 180° -> 12k = 180° -> k = 15°. Smaller angle = 5 × 15° = 75°.",
+    "explanation_hi": "12k = 180° => k = 15°, छोटा कोण = 5 × 15° = 75°।",
+    "shortcut_en": "7k + 5k = 180° -> 12k = 180° -> k = 15°. Smaller angle = 5 × 15° = 75°.",
+    "shortcut_hi": "12k = 180° => k = 15°, छोटा कोण = 5 × 15° = 75°।",
+    "formula_text": "A + B = 180°",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Circle Chord & Perpendicular",
+    "difficulty": "easy",
+    "question_en": "A chord of length 24 cm is at a perpendicular distance of 5 cm from the centre of a circle. Find the radius of the circle.",
+    "question_hi": "एक वृत्त के केंद्र से 5 सेमी की लंबवत दूरी पर स्थित जीवा की लंबाई 24 सेमी है। वृत्त की त्रिज्या ज्ञात कीजिए।",
+    "options_en": [
+      "12 cm",
+      "17 cm",
+      "15 cm",
+      "13 cm"
+    ],
+    "options_hi": [
+      "12 सेमी",
+      "17 सेमी",
+      "15 सेमी",
+      "13 सेमी"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Half-chord = 24/2 = 12 cm. Radius r = √(12² + 5²) = √169 = 13 cm.",
+    "explanation_hi": "अर्ध-जीवा = 12 सेमी; त्रिज्या = √(12² + 5²) = 13 सेमी।",
+    "shortcut_en": "Half-chord = 24/2 = 12 cm. Radius r = √(12² + 5²) = √169 = 13 cm.",
+    "shortcut_hi": "अर्ध-जीवा = 12 सेमी; त्रिज्या = √(12² + 5²) = 13 सेमी।",
+    "formula_text": "r² = d² + (L/2)²",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Regular Polygon Interior Angle",
+    "difficulty": "easy",
+    "question_en": "What is the measure of each interior angle of a regular octagon (8-sided polygon)?",
+    "question_hi": "एक सम अष्टभुज (8 भुजाओं वाले बहुभुज) के प्रत्येक अंतःकोण की माप कितनी होती है?",
+    "options_en": [
+      "135°",
+      "120°",
+      "144°",
+      "150°"
+    ],
+    "options_hi": [
+      "135°",
+      "120°",
+      "144°",
+      "150°"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Exterior angle = 360°/8 = 45°. Interior angle = 180° - 45° = 135°.",
+    "explanation_hi": "प्रत्येक बाह्य कोण = 360°/8 = 45°; अंतःकोण = 180° - 45° = 135°।",
+    "shortcut_en": "Exterior angle = 360°/8 = 45°. Interior angle = 180° - 45° = 135°.",
+    "shortcut_hi": "प्रत्येक बाह्य कोण = 360°/8 = 45°; अंतःकोण = 180° - 45° = 135°।",
+    "formula_text": "Int = 180° - 360°/n",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Diagonals of Polygon",
+    "difficulty": "easy",
+    "question_en": "How many distinct diagonals can be drawn inside a regular decagon (10-sided polygon)?",
+    "question_hi": "एक 10-भुजाओं वाले बहुभुज (दशभुज) में कुल कितने विकर्ण खींचे जा सकते हैं?",
+    "options_en": [
+      "40",
+      "45",
+      "35",
+      "27"
+    ],
+    "options_hi": [
+      "40",
+      "45",
+      "35",
+      "27"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Diagonals = n(n - 3)/2 = 10 × 7 / 2 = 35.",
+    "explanation_hi": "विकर्ण = n(n - 3)/2 = 10 × 7 / 2 = 35।",
+    "shortcut_en": "Diagonals = n(n - 3)/2 = 10 × 7 / 2 = 35.",
+    "shortcut_hi": "विकर्ण = n(n - 3)/2 = 10 × 7 / 2 = 35।",
+    "formula_text": "n(n-3)/2",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Angle in Semicircle & Cyclic",
+    "difficulty": "easy",
+    "question_en": "In cyclic quadrilateral PQRS, angle P = 78°. What is the measure of opposite angle R?",
+    "question_hi": "चक्रीय चतुर्भुज PQRS में यदि कोण P = 78° है, तो विपरीत कोण R का मान क्या होगा?",
+    "options_en": [
+      "78°",
+      "102°",
+      "112°",
+      "92°"
+    ],
+    "options_hi": [
+      "78°",
+      "102°",
+      "112°",
+      "92°"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Opposite angles of a cyclic quadrilateral sum to 180°, so R = 180° - 78° = 102°.",
+    "explanation_hi": "चक्रीय चतुर्भुज के सम्मुख कोणों का योग 180° होता है, अतः R = 180° - 78° = 102°।",
+    "shortcut_en": "Opposite angles of a cyclic quadrilateral sum to 180°, so R = 180° - 78° = 102°.",
+    "shortcut_hi": "चक्रीय चतुर्भुज के सम्मुख कोणों का योग 180° होता है, अतः R = 180° - 78° = 102°।",
+    "formula_text": "P + R = 180°",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Equilateral Triangle Height",
+    "difficulty": "easy",
+    "question_en": "The side of an equilateral triangle is 16 cm. Find its altitude (height) in cm.",
+    "question_hi": "एक समबाहु त्रिभुज की भुजा 16 सेमी है। इसकी ऊँचाई (सेमी में) ज्ञात कीजिए।",
+    "options_en": [
+      "4√3 cm",
+      "16√3 cm",
+      "8√3 cm",
+      "8√2 cm"
+    ],
+    "options_hi": [
+      "4√3 सेमी",
+      "16√3 सेमी",
+      "8√3 सेमी",
+      "8√2 सेमी"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Height of equilateral triangle = (√3 / 2) × side = (√3 / 2) × 16 = 8√3 cm.",
+    "explanation_hi": "समबाहु त्रिभुज की ऊँचाई = (√3/2) × भुजा = 8√3 सेमी।",
+    "shortcut_en": "Height of equilateral triangle = (√3 / 2) × side = (√3 / 2) × 16 = 8√3 cm.",
+    "shortcut_hi": "समबाहु त्रिभुज की ऊँचाई = (√3/2) × भुजा = 8√3 सेमी।",
+    "formula_text": "h = (√3/2)a",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Isosceles Triangle Vertex Angle",
+    "difficulty": "easy",
+    "question_en": "In isosceles triangle XYZ with XY = XZ, each base angle measures 56°. Find vertex angle X.",
+    "question_hi": "समद्विबाहु त्रिभुज XYZ में XY = XZ है तथा प्रत्येक आधार कोण 56° है। शीर्ष कोण X ज्ञात कीजिए।",
+    "options_en": [
+      "68°",
+      "56°",
+      "72°",
+      "64°"
+    ],
+    "options_hi": [
+      "68°",
+      "56°",
+      "72°",
+      "64°"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Angle X = 180° - (56° + 56°) = 68°.",
+    "explanation_hi": "कोण X = 180° - 112° = 68°।",
+    "shortcut_en": "Angle X = 180° - (56° + 56°) = 68°.",
+    "shortcut_hi": "कोण X = 180° - 112° = 68°।",
+    "formula_text": "X = 180° - 2B",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Tangent Radius Angle",
+    "difficulty": "easy",
+    "question_en": "PT is a tangent at point T on a circle of radius 9 cm centered at O. If OP = 15 cm, find tangent length PT.",
+    "question_hi": "O केंद्र व 9 सेमी त्रिज्या वाले वृत्त के बिंदु T पर PT स्पर्श रेखा है। यदि OP = 15 सेमी हो, तो PT की लंबाई क्या है?",
+    "options_en": [
+      "10 cm",
+      "14 cm",
+      "18 cm",
+      "12 cm"
+    ],
+    "options_hi": [
+      "10 सेमी",
+      "14 सेमी",
+      "18 सेमी",
+      "12 सेमी"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Since OT is perpendicular to PT, PT = √(OP² - OT²) = √(15² - 9²) = 12 cm.",
+    "explanation_hi": "त्रिज्या स्पर्श रेखा पर लंब होती है; PT = √(15² - 9²) = 12 सेमी।",
+    "shortcut_en": "Since OT is perpendicular to PT, PT = √(OP² - OT²) = √(15² - 9²) = 12 cm.",
+    "shortcut_hi": "त्रिज्या स्पर्श रेखा पर लंब होती है; PT = √(15² - 9²) = 12 सेमी।",
+    "formula_text": "PT² + r² = OP²",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Parallelogram Consecutive Angles",
+    "difficulty": "easy",
+    "question_en": "In parallelogram ABCD, angle A = (3x + 12)° and adjacent angle B = (2x + 18)°. Find angle A.",
+    "question_hi": "समांतर चतुर्भुज ABCD में कोण A = (3x + 12)° तथा आसन्न कोण B = (2x + 18)° है। कोण A ज्ञात कीजिए।",
+    "options_en": [
+      "90°",
+      "78°",
+      "102°",
+      "108°"
+    ],
+    "options_hi": [
+      "90°",
+      "78°",
+      "102°",
+      "108°"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Adjacent angles sum to 180°: 5x + 30 = 180 -> x = 30. Thus A = 3(30) + 12 = 102°.",
+    "explanation_hi": "आसन्न कोणों का योग 180° => 5x + 30 = 180 => x = 30 => कोण A = 102°।",
+    "shortcut_en": "Adjacent angles sum to 180°: 5x + 30 = 180 -> x = 30. Thus A = 3(30) + 12 = 102°.",
+    "shortcut_hi": "आसन्न कोणों का योग 180° => 5x + 30 = 180 => x = 30 => कोण A = 102°।",
+    "formula_text": "A + B = 180°",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Central vs Inscribed Angle",
+    "difficulty": "easy",
+    "question_en": "Minor arc AB subtends 124° at the centre O of a circle. What angle does it subtend at point C on the major arc?",
+    "question_hi": "लघु चाप AB वृत्त के केंद्र O पर 124° का कोण बनाता है। यह दीर्घ चाप पर स्थित बिंदु C पर कितना कोण बनाएगा?",
+    "options_en": [
+      "62°",
+      "124°",
+      "56°",
+      "72°"
+    ],
+    "options_hi": [
+      "62°",
+      "124°",
+      "56°",
+      "72°"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Inscribed angle = half of central angle = 124° / 2 = 62°.",
+    "explanation_hi": "परिधि पर बना कोण = केंद्र के कोण का आधा = 124°/2 = 62°।",
+    "shortcut_en": "Inscribed angle = half of central angle = 124° / 2 = 62°.",
+    "shortcut_hi": "परिधि पर बना कोण = केंद्र के कोण का आधा = 124°/2 = 62°।",
+    "formula_text": "∠ACB = ½∠AOB",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Sum of Interior Angles Heptagon",
+    "difficulty": "easy",
+    "question_en": "What is the sum of all interior angles of a convex heptagon (7 sides)?",
+    "question_hi": "एक उत्तल सप्तभुज (7 भुजाएं) के सभी अंतःकोणों का योग कितना होता है?",
+    "options_en": [
+      "720°",
+      "1080°",
+      "840°",
+      "900°"
+    ],
+    "options_hi": [
+      "720°",
+      "1080°",
+      "840°",
+      "900°"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Sum = (n - 2) × 180° = 5 × 180° = 900°.",
+    "explanation_hi": "अंतःकोणों का योग = (7 - 2) × 180° = 900°।",
+    "shortcut_en": "Sum = (n - 2) × 180° = 5 × 180° = 900°.",
+    "shortcut_hi": "अंतःकोणों का योग = (7 - 2) × 180° = 900°।",
+    "formula_text": "(n-2)×180°",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Midpoint Segment Theorem",
+    "difficulty": "easy",
+    "question_en": "In triangle ABC, D and E are midpoints of AB and AC. If BC = 29 cm, find length of DE.",
+    "question_hi": "त्रिभुज ABC में D और E क्रमशः AB व AC के मध्य बिंदु हैं। यदि BC = 29 सेमी हो, तो DE की लंबाई क्या है?",
+    "options_en": [
+      "15 cm",
+      "14.5 cm",
+      "14 cm",
+      "29 cm"
+    ],
+    "options_hi": [
+      "15 सेमी",
+      "14.5 सेमी",
+      "14 सेमी",
+      "29 सेमी"
+    ],
+    "correct_option": 1,
+    "explanation_en": "By Midpoint Theorem, DE = BC / 2 = 29 / 2 = 14.5 cm.",
+    "explanation_hi": "मध्य-बिंदु प्रमेय से DE = BC/2 = 14.5 सेमी।",
+    "shortcut_en": "By Midpoint Theorem, DE = BC / 2 = 29 / 2 = 14.5 cm.",
+    "shortcut_hi": "मध्य-बिंदु प्रमेय से DE = BC/2 = 14.5 सेमी।",
+    "formula_text": "DE = ½BC",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Pythagorean Triplet Scaling",
+    "difficulty": "easy",
+    "question_en": "The hypotenuse of a right triangle is 50 cm and one leg is 14 cm. Find the length of the other leg.",
+    "question_hi": "एक समकोण त्रिभुज का कर्ण 50 सेमी तथा एक भुजा 14 सेमी है। दूसरी भुजा की लंबाई ज्ञात कीजिए।",
+    "options_en": [
+      "46 cm",
+      "36 cm",
+      "48 cm",
+      "42 cm"
+    ],
+    "options_hi": [
+      "46 सेमी",
+      "36 सेमी",
+      "48 सेमी",
+      "42 सेमी"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Using scaled triplet 2×(7, 24, 25) = (14, 48, 50), the other leg is 48 cm.",
+    "explanation_hi": "समकोण त्रिक (14, 48, 50) से दूसरी भुजा = √(50² - 14²) = 48 सेमी।",
+    "shortcut_en": "Using scaled triplet 2×(7, 24, 25) = (14, 48, 50), the other leg is 48 cm.",
+    "shortcut_hi": "समकोण त्रिक (14, 48, 50) से दूसरी भुजा = √(50² - 14²) = 48 सेमी।",
+    "formula_text": "a² + b² = c²",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Complement & Supplement Relation",
+    "difficulty": "easy",
+    "question_en": "Find the angle whose supplement is equal to three times its complement.",
+    "question_hi": "उस कोण का मान ज्ञात कीजिए जिसका संपूरक कोण उसके पूरक कोण के तीन गुने के बराबर है।",
+    "options_en": [
+      "45°",
+      "30°",
+      "60°",
+      "40°"
+    ],
+    "options_hi": [
+      "45°",
+      "30°",
+      "60°",
+      "40°"
+    ],
+    "correct_option": 0,
+    "explanation_en": "180 - x = 3(90 - x) -> 180 - x = 270 - 3x -> 2x = 90 -> x = 45°.",
+    "explanation_hi": "180 - x = 3(90 - x) => 2x = 90 => x = 45°।",
+    "shortcut_en": "180 - x = 3(90 - x) -> 180 - x = 270 - 3x -> 2x = 90 -> x = 45°.",
+    "shortcut_hi": "180 - x = 3(90 - x) => 2x = 90 => x = 45°।",
+    "formula_text": "180-x = 3(90-x)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Direct Common Tangent Length",
+    "difficulty": "moderate",
+    "question_en": "Centers of two circles of radii 14 cm and 6 cm are 17 cm apart. Calculate the length of their Direct Common Tangent (DCT).",
+    "question_hi": "14 सेमी और 6 सेमी त्रिज्या वाले दो वृत्तों के केंद्रों के बीच की दूरी 17 सेमी है। उनकी उभयनिष्ठ अनुस्पर्श रेखा (DCT) की लंबाई क्या होगी?",
+    "options_en": [
+      "12 cm",
+      "16 cm",
+      "13 cm",
+      "15 cm"
+    ],
+    "options_hi": [
+      "12 सेमी",
+      "16 सेमी",
+      "13 सेमी",
+      "15 सेमी"
+    ],
+    "correct_option": 3,
+    "explanation_en": "DCT = √(d² - (R - r)²) = √(17² - 8²) = √(289 - 64) = √225 = 15 cm.",
+    "explanation_hi": "DCT = √(17² - (14-6)²) = √(289 - 64) = 15 सेमी।",
+    "shortcut_en": "DCT = √(d² - (R - r)²) = √(17² - 8²) = √(289 - 64) = √225 = 15 cm.",
+    "shortcut_hi": "DCT = √(17² - (14-6)²) = √(289 - 64) = 15 सेमी।",
+    "formula_text": "DCT = √(d²-(R-r)²)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Transverse Common Tangent Length",
+    "difficulty": "moderate",
+    "question_en": "Two circles with radii 7 cm and 5 cm have centers 20 cm apart. Find the length of their Transverse Common Tangent (TCT).",
+    "question_hi": "7 सेमी और 5 सेमी त्रिज्या वाले दो वृत्तों के केंद्र 20 सेमी दूर हैं। उनकी तिर्यक उभयनिष्ठ स्पर्श रेखा (TCT) की लंबाई ज्ञात कीजिए।",
+    "options_en": [
+      "16 cm",
+      "12 cm",
+      "18 cm",
+      "14 cm"
+    ],
+    "options_hi": [
+      "16 सेमी",
+      "12 सेमी",
+      "18 सेमी",
+      "14 सेमी"
+    ],
+    "correct_option": 0,
+    "explanation_en": "TCT = √(d² - (R + r)²) = √(20² - 12²) = √(400 - 144) = 16 cm.",
+    "explanation_hi": "TCT = √(20² - (7+5)²) = √(400 - 144) = 16 सेमी।",
+    "shortcut_en": "TCT = √(d² - (R + r)²) = √(20² - 12²) = √(400 - 144) = 16 cm.",
+    "shortcut_hi": "TCT = √(20² - (7+5)²) = √(400 - 144) = 16 सेमी।",
+    "formula_text": "TCT = √(d²-(R+r)²)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Intersecting Chords Inside Circle",
+    "difficulty": "moderate",
+    "question_en": "Chords AB and CD of a circle intersect internally at E. If AE = 6 cm, EB = 8 cm, and CE = 4 cm, find ED.",
+    "question_hi": "एक वृत्त की दो जीवाएं AB और CD परस्पर E पर काटती हैं। यदि AE = 6 सेमी, EB = 8 सेमी तथा CE = 4 सेमी हो, तो ED ज्ञात कीजिए।",
+    "options_en": [
+      "10 cm",
+      "12 cm",
+      "9 cm",
+      "16 cm"
+    ],
+    "options_hi": [
+      "10 सेमी",
+      "12 सेमी",
+      "9 सेमी",
+      "16 सेमी"
+    ],
+    "correct_option": 1,
+    "explanation_en": "AE × EB = CE × ED -> 6 × 8 = 4 × ED -> ED = 12 cm.",
+    "explanation_hi": "जीवा प्रमेय: AE × EB = CE × ED => 48 = 4 × ED => ED = 12 सेमी।",
+    "shortcut_en": "AE × EB = CE × ED -> 6 × 8 = 4 × ED -> ED = 12 cm.",
+    "shortcut_hi": "जीवा प्रमेय: AE × EB = CE × ED => 48 = 4 × ED => ED = 12 सेमी।",
+    "formula_text": "AE·EB = CE·ED",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Tangent-Secant Theorem",
+    "difficulty": "moderate",
+    "question_en": "From external point P, tangent PT = 12 cm and secant PAB meets the circle at A and B. If PA = 8 cm, find length of chord AB.",
+    "question_hi": "बाह्य बिंदु P से स्पर्श रेखा PT = 12 सेमी तथा छेदक रेखा PAB खींची गई है। यदि PA = 8 सेमी हो, तो जीवा AB की लंबाई क्या है?",
+    "options_en": [
+      "18 cm",
+      "8 cm",
+      "10 cm",
+      "14 cm"
+    ],
+    "options_hi": [
+      "18 सेमी",
+      "8 सेमी",
+      "10 सेमी",
+      "14 सेमी"
+    ],
+    "correct_option": 2,
+    "explanation_en": "PT² = PA × PB -> 144 = 8 × PB -> PB = 18 cm. Chord AB = PB - PA = 18 - 8 = 10 cm.",
+    "explanation_hi": "PT² = PA × PB => 144 = 8 × PB => PB = 18 सेमी => AB = 18 - 8 = 10 सेमी।",
+    "shortcut_en": "PT² = PA × PB -> 144 = 8 × PB -> PB = 18 cm. Chord AB = PB - PA = 18 - 8 = 10 cm.",
+    "shortcut_hi": "PT² = PA × PB => 144 = 8 × PB => PB = 18 सेमी => AB = 18 - 8 = 10 सेमी।",
+    "formula_text": "PT² = PA·PB",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Angle Bisector Theorem",
+    "difficulty": "moderate",
+    "question_en": "In triangle ABC, internal angle bisector AD meets BC at D. If AB = 15 cm, AC = 20 cm, and BC = 21 cm, find BD.",
+    "question_hi": "त्रिभुज ABC में कोण A का समद्विभाजक AD भुजा BC से D पर मिलता है। यदि AB = 15, AC = 20 व BC = 21 सेमी हो, तो BD ज्ञात कीजिए।",
+    "options_en": [
+      "12 cm",
+      "10 cm",
+      "8 cm",
+      "9 cm"
+    ],
+    "options_hi": [
+      "12 सेमी",
+      "10 सेमी",
+      "8 सेमी",
+      "9 सेमी"
+    ],
+    "correct_option": 3,
+    "explanation_en": "BD/DC = AB/AC = 15/20 = 3/4. Thus BD = (3/7) × 21 = 9 cm.",
+    "explanation_hi": "कोण समद्विभाजक प्रमेय: BD/DC = 15/20 = 3/4 => BD = (3/7)×21 = 9 सेमी।",
+    "shortcut_en": "BD/DC = AB/AC = 15/20 = 3/4. Thus BD = (3/7) × 21 = 9 cm.",
+    "shortcut_hi": "कोण समद्विभाजक प्रमेय: BD/DC = 15/20 = 3/4 => BD = (3/7)×21 = 9 सेमी।",
+    "formula_text": "BD/DC = AB/AC",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Incenter Angle Formula",
+    "difficulty": "moderate",
+    "question_en": "In triangle PQR, I is the incenter (meeting point of internal angle bisectors). If ∠P = 74°, find ∠QIR.",
+    "question_hi": "त्रिभुज PQR में I अंतःकेंद्र है। यदि ∠P = 74° हो, तो ∠QIR का मान ज्ञात कीजिए।",
+    "options_en": [
+      "106°",
+      "127°",
+      "148°",
+      "117°"
+    ],
+    "options_hi": [
+      "106°",
+      "127°",
+      "148°",
+      "117°"
+    ],
+    "correct_option": 1,
+    "explanation_en": "∠QIR = 90° + ∠P/2 = 90° + 37° = 127°.",
+    "explanation_hi": "अंतःकेंद्र कोण: ∠QIR = 90° + ∠P/2 = 90° + 37° = 127°।",
+    "shortcut_en": "∠QIR = 90° + ∠P/2 = 90° + 37° = 127°.",
+    "shortcut_hi": "अंतःकेंद्र कोण: ∠QIR = 90° + ∠P/2 = 90° + 37° = 127°।",
+    "formula_text": "90° + A/2",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Excenter External Angle Bisectors",
+    "difficulty": "moderate",
+    "question_en": "In triangle ABC, sides AB and AC are extended to E and F. External angle bisectors of ∠CBE and ∠BCF meet at O. If ∠BOC = 54°, find ∠A.",
+    "question_hi": "त्रिभुज ABC में भुजाएं AB व AC को आगे बढ़ाकर बने बाह्य कोणों के समद्विभाजक O पर मिलते हैं। यदि ∠BOC = 54° हो, तो ∠A ज्ञात कीजिए।",
+    "options_en": [
+      "72°",
+      "54°",
+      "108°",
+      "66°"
+    ],
+    "options_hi": [
+      "72°",
+      "54°",
+      "108°",
+      "66°"
+    ],
+    "correct_option": 0,
+    "explanation_en": "∠BOC = 90° - ∠A/2 -> 54° = 90° - ∠A/2 -> ∠A/2 = 36° -> ∠A = 72°.",
+    "explanation_hi": "बाह्य समद्विभाजक कोण = 90° - A/2 = 54° => A = 72°।",
+    "shortcut_en": "∠BOC = 90° - ∠A/2 -> 54° = 90° - ∠A/2 -> ∠A/2 = 36° -> ∠A = 72°.",
+    "shortcut_hi": "बाह्य समद्विभाजक कोण = 90° - A/2 = 54° => A = 72°।",
+    "formula_text": "90° - A/2",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Circumradius Right Triangle",
+    "difficulty": "moderate",
+    "question_en": "Sides of a triangle are 16 cm, 30 cm, and 34 cm. Find the circumradius R of this triangle.",
+    "question_hi": "एक त्रिभुज की भुजाएं 16 सेमी, 30 सेमी और 34 सेमी हैं। इस त्रिभुज की परित्रिज्या R ज्ञात कीजिए।",
+    "options_en": [
+      "15 cm",
+      "8 cm",
+      "17 cm",
+      "12 cm"
+    ],
+    "options_hi": [
+      "15 सेमी",
+      "8 सेमी",
+      "17 सेमी",
+      "12 सेमी"
+    ],
+    "correct_option": 2,
+    "explanation_en": "16² + 30² = 256 + 900 = 1156 = 34², so it is a right triangle. R = H/2 = 34/2 = 17 cm.",
+    "explanation_hi": "16, 30, 34 एक समकोण त्रिभुज की भुजाएं हैं; परित्रिज्या R = कर्ण/2 = 17 सेमी।",
+    "shortcut_en": "16² + 30² = 256 + 900 = 1156 = 34², so it is a right triangle. R = H/2 = 34/2 = 17 cm.",
+    "shortcut_hi": "16, 30, 34 एक समकोण त्रिभुज की भुजाएं हैं; परित्रिज्या R = कर्ण/2 = 17 सेमी।",
+    "formula_text": "R = H/2",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Inradius Right Triangle",
+    "difficulty": "moderate",
+    "question_en": "For a right-angled triangle with legs 20 cm and 21 cm (hypotenuse 29 cm), compute the inradius r.",
+    "question_hi": "20 सेमी व 21 सेमी समकोण भुजाओं और 29 सेमी कर्ण वाले समकोण त्रिभुज की अंतःत्रिज्या r ज्ञात कीजिए।",
+    "options_en": [
+      "5 cm",
+      "7.5 cm",
+      "8 cm",
+      "6 cm"
+    ],
+    "options_hi": [
+      "5 सेमी",
+      "7.5 सेमी",
+      "8 सेमी",
+      "6 सेमी"
+    ],
+    "correct_option": 3,
+    "explanation_en": "r = (a + b - c) / 2 = (20 + 21 - 29) / 2 = 12 / 2 = 6 cm.",
+    "explanation_hi": "अंतःत्रिज्या r = (a + b - c)/2 = (20+21-29)/2 = 6 सेमी।",
+    "shortcut_en": "r = (a + b - c) / 2 = (20 + 21 - 29) / 2 = 12 / 2 = 6 cm.",
+    "shortcut_hi": "अंतःत्रिज्या r = (a + b - c)/2 = (20+21-29)/2 = 6 सेमी।",
+    "formula_text": "r = (a+b-c)/2",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Centroid Median Trisection Ratio",
+    "difficulty": "moderate",
+    "question_en": "In triangle ABC, medians BE and CF intersect at centroid G at right angles. If BE = 9 cm and CF = 12 cm, find BC.",
+    "question_hi": "त्रिभुज ABC में माध्यिकाएं BE = 9 सेमी व CF = 12 सेमी केंद्रक G पर समकोण पर काटती हैं। भुजा BC ज्ञात कीजिए।",
+    "options_en": [
+      "15 cm",
+      "10 cm",
+      "12 cm",
+      "14 cm"
+    ],
+    "options_hi": [
+      "15 सेमी",
+      "10 सेमी",
+      "12 सेमी",
+      "14 सेमी"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Centroid divides medians 2:1 -> BG = (2/3)×9 = 6 cm, CG = (2/3)×12 = 8 cm. Since ∠BGC = 90°, BC = √(6² + 8²) = 10 cm.",
+    "explanation_hi": "BG = 6 सेमी व CG = 8 सेमी (2:1 अनुपात); समकोण ΔBGC से BC = √(6² + 8²) = 10 सेमी।",
+    "shortcut_en": "Centroid divides medians 2:1 -> BG = (2/3)×9 = 6 cm, CG = (2/3)×12 = 8 cm. Since ∠BGC = 90°, BC = √(6² + 8²) = 10 cm.",
+    "shortcut_hi": "BG = 6 सेमी व CG = 8 सेमी (2:1 अनुपात); समकोण ΔBGC से BC = √(6² + 8²) = 10 सेमी।",
+    "formula_text": "BG = ⅔BE; BC² = BG²+CG²",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Similar Triangles Area Ratio",
+    "difficulty": "moderate",
+    "question_en": "ΔABC ~ ΔPQR with Area(ΔABC) = 169 cm² and Area(ΔPQR) = 81 cm². If PR = 18 cm, find AC.",
+    "question_hi": "ΔABC ~ ΔPQR में क्षेत्रफल क्रमशः 169 व 81 वर्ग सेमी हैं। यदि PR = 18 सेमी हो, तो AC ज्ञात कीजिए।",
+    "options_en": [
+      "26 cm",
+      "24 cm",
+      "22 cm",
+      "30 cm"
+    ],
+    "options_hi": [
+      "26 सेमी",
+      "24 सेमी",
+      "22 सेमी",
+      "30 सेमी"
+    ],
+    "correct_option": 0,
+    "explanation_en": "(AC / PR)² = 169 / 81 -> AC / 18 = 13 / 9 -> AC = 26 cm.",
+    "explanation_hi": "क्षेत्रफल अनुपात = भुजाओं के वर्ग का अनुपात => AC/18 = 13/9 => AC = 26 सेमी।",
+    "shortcut_en": "(AC / PR)² = 169 / 81 -> AC / 18 = 13 / 9 -> AC = 26 cm.",
+    "shortcut_hi": "क्षेत्रफल अनुपात = भुजाओं के वर्ग का अनुपात => AC/18 = 13/9 => AC = 26 सेमी।",
+    "formula_text": "Area ratio = (side ratio)²",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Right Triangle Altitude to Hypotenuse",
+    "difficulty": "moderate",
+    "question_en": "In right ΔABC (∠B = 90°), BD is perpendicular to hypotenuse AC. If AD = 4 cm and DC = 9 cm, find BD.",
+    "question_hi": "समकोण ΔABC (∠B = 90°) में कर्ण AC पर लंब BD है। यदि AD = 4 सेमी व DC = 9 सेमी हो, तो BD ज्ञात कीजिए।",
+    "options_en": [
+      "6.5 cm",
+      "5 cm",
+      "8 cm",
+      "6 cm"
+    ],
+    "options_hi": [
+      "6.5 सेमी",
+      "5 सेमी",
+      "8 सेमी",
+      "6 सेमी"
+    ],
+    "correct_option": 3,
+    "explanation_en": "BD² = AD × DC = 4 × 9 = 36 -> BD = 6 cm.",
+    "explanation_hi": "समकोण शीर्ष लंब प्रमेय: BD = √(AD × DC) = √36 = 6 सेमी।",
+    "shortcut_en": "BD² = AD × DC = 4 × 9 = 36 -> BD = 6 cm.",
+    "shortcut_hi": "समकोण शीर्ष लंब प्रमेय: BD = √(AD × DC) = √36 = 6 सेमी।",
+    "formula_text": "BD² = AD·DC",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Tangent-Chord Alternate Segment Angle",
+    "difficulty": "moderate",
+    "question_en": "PAQ is a tangent at point A on a circle. Chord AB makes ∠BAQ = 58° with tangent AQ. Find ∠ACB where C lies in the alternate major arc.",
+    "question_hi": "वृत्त के बिंदु A पर स्पर्श रेखा PAQ है। जीवा AB स्पर्श रेखा AQ से 58° बनाती है। एकांतर दीर्घ चाप पर बिंदु C हेतु ∠ACB क्या होगा?",
+    "options_en": [
+      "122°",
+      "58°",
+      "32°",
+      "116°"
+    ],
+    "options_hi": [
+      "122°",
+      "58°",
+      "32°",
+      "116°"
+    ],
+    "correct_option": 1,
+    "explanation_en": "By Alternate Segment Theorem, angle between tangent & chord equals the angle subtended in the alternate segment = 58°.",
+    "explanation_hi": "एकांतर वृत्तखंड प्रमेय से ∠ACB = ∠BAQ = 58°।",
+    "shortcut_en": "By Alternate Segment Theorem, angle between tangent & chord equals the angle subtended in the alternate segment = 58°.",
+    "shortcut_hi": "एकांतर वृत्तखंड प्रमेय से ∠ACB = ∠BAQ = 58°।",
+    "formula_text": "Alternate Segment Theorem",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Tangential Quadrilateral Opposite Sides",
+    "difficulty": "moderate",
+    "question_en": "A circle is inscribed inside quadrilateral ABCD touching all four sides. If AB = 14 cm, BC = 11 cm, and CD = 16 cm, find DA.",
+    "question_hi": "एक चतुर्भुज ABCD के चारों भुजाओं को स्पर्श करता हुआ अंतःवृत्त बना है। यदि AB = 14, BC = 11 व CD = 16 सेमी हो, तो DA ज्ञात कीजिए।",
+    "options_en": [
+      "17 cm",
+      "13 cm",
+      "19 cm",
+      "21 cm"
+    ],
+    "options_hi": [
+      "17 सेमी",
+      "13 सेमी",
+      "19 सेमी",
+      "21 सेमी"
+    ],
+    "correct_option": 2,
+    "explanation_en": "AB + CD = BC + DA -> 14 + 16 = 11 + DA -> DA = 19 cm.",
+    "explanation_hi": "परिगत चतुर्भुज में AB + CD = BC + DA => 30 = 11 + DA => DA = 19 सेमी।",
+    "shortcut_en": "AB + CD = BC + DA -> 14 + 16 = 11 + DA -> DA = 19 cm.",
+    "shortcut_hi": "परिगत चतुर्भुज में AB + CD = BC + DA => 30 = 11 + DA => DA = 19 सेमी।",
+    "formula_text": "AB + CD = BC + DA",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Parallel Line Transversal Co-interior",
+    "difficulty": "moderate",
+    "question_en": "Line l is parallel to line m. A transversal intersects them creating co-interior angles (4x - 15)° and (5x + 15)°. Find the larger angle.",
+    "question_hi": "रेखाएं l और m समांतर हैं। एक तिर्यक रेखा द्वारा बने एक ही ओर के अंतःकोण (4x - 15)° व (5x + 15)° हैं। बड़ा कोण ज्ञात कीजिए।",
+    "options_en": [
+      "115°",
+      "65°",
+      "105°",
+      "125°"
+    ],
+    "options_hi": [
+      "115°",
+      "65°",
+      "105°",
+      "125°"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Co-interior angles sum to 180°: 9x = 180 -> x = 20. Angles are 65° and 115°.",
+    "explanation_hi": "सह-अंतःकोण योग 180° => 9x = 180 => x = 20 => बड़ा कोण 5(20)+15 = 115°।",
+    "shortcut_en": "Co-interior angles sum to 180°: 9x = 180 -> x = 20. Angles are 65° and 115°.",
+    "shortcut_hi": "सह-अंतःकोण योग 180° => 9x = 180 => x = 20 => बड़ा कोण 5(20)+15 = 115°।",
+    "formula_text": "α + β = 180°",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Apollonius Median Length Theorem",
+    "difficulty": "moderate",
+    "question_en": "In ΔABC, AB = 10 cm, AC = 14 cm, and BC = 12 cm. Find the length of median AD from A to side BC.",
+    "question_hi": "ΔABC में AB = 10, AC = 14 व BC = 12 सेमी है। भुजा BC पर खींची गई माध्यिका AD की लंबाई ज्ञात कीजिए।",
+    "options_en": [
+      "10 cm",
+      "12 cm",
+      "√112 cm",
+      "√96 cm"
+    ],
+    "options_hi": [
+      "10 सेमी",
+      "12 सेमी",
+      "√112 सेमी",
+      "√96 सेमी"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Apollonius: AB² + AC² = 2(AD² + BD²) -> 100 + 196 = 2(AD² + 36) -> 148 = AD² + 36 -> AD² = 112 -> √112 cm (= 4√7 cm).",
+    "explanation_hi": "अपोलोनियस प्रमेय: 100+196 = 2(AD² + 6²) => AD² = 148 - 36 = 112 => √112 सेमी।",
+    "shortcut_en": "Apollonius: AB² + AC² = 2(AD² + BD²) -> 100 + 196 = 2(AD² + 36) -> 148 = AD² + 36 -> AD² = 112 -> √112 cm (= 4√7 cm).",
+    "shortcut_hi": "अपोलोनियस प्रमेय: 100+196 = 2(AD² + 6²) => AD² = 148 - 36 = 112 => √112 सेमी।",
+    "formula_text": "AB²+AC² = 2(AD²+BD²)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Common Chord Length Intersecting Circles",
+    "difficulty": "moderate",
+    "question_en": "Two circles of radii 10 cm and 8 cm intersect such that the line joining their centers is perpendicular bisector of common chord of length 12 cm. Find distance between centers if both lie on opposite sides of the chord.",
+    "question_hi": "10 सेमी और 8 सेमी त्रिज्या वाले दो वृत्त परस्पर काटते हैं और उभयनिष्ठ जीवा की लंबाई 12 सेमी है। यदि केंद्र जीवा के विपरीत ओर हों, तो केंद्रों के बीच की दूरी क्या होगी?",
+    "options_en": [
+      "14 cm",
+      "12 cm",
+      "(8 + 2√7) cm",
+      "(6 + 2√7) cm"
+    ],
+    "options_hi": [
+      "14 सेमी",
+      "12 सेमी",
+      "(8 + 2√7) सेमी",
+      "(6 + 2√7) सेमी"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Half chord = 6 cm. d1 = √(10² - 6²) = 8 cm; d2 = √(8² - 6²) = √28 = 2√7 cm. Total = (8 + 2√7) cm.",
+    "explanation_hi": "अर्ध-जीवा = 6; केंद्र दूरी = √(10²-6²) + √(8²-6²) = 8 + √28 = (8 + 2√7) सेमी।",
+    "shortcut_en": "Half chord = 6 cm. d1 = √(10² - 6²) = 8 cm; d2 = √(8² - 6²) = √28 = 2√7 cm. Total = (8 + 2√7) cm.",
+    "shortcut_hi": "अर्ध-जीवा = 6; केंद्र दूरी = √(10²-6²) + √(8²-6²) = 8 + √28 = (8 + 2√7) सेमी।",
+    "formula_text": "d = √(R²-(c/2)²) + √(r²-(c/2)²)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Thales Basic Proportionality Trapezium",
+    "difficulty": "moderate",
+    "question_en": "In trapezium ABCD (AB || DC), diagonals intersect at O. If AO = 8 cm, OC = 12 cm, and full diagonal BD = 25 cm, find OB.",
+    "question_hi": "समलंब चतुर्भुज ABCD (AB || DC) के विकर्ण O पर काटते हैं। यदि AO = 8 सेमी, OC = 12 सेमी तथा पूरा विकर्ण BD = 25 सेमी हो, तो OB ज्ञात कीजिए।",
+    "options_en": [
+      "10 cm",
+      "15 cm",
+      "12 cm",
+      "8 cm"
+    ],
+    "options_hi": [
+      "10 सेमी",
+      "15 सेमी",
+      "12 सेमी",
+      "8 सेमी"
+    ],
+    "correct_option": 0,
+    "explanation_en": "ΔAOB ~ ΔCOD -> OB/OD = AO/OC = 8/12 = 2/3. Thus OB = (2/5) × 25 = 10 cm.",
+    "explanation_hi": "ΔAOB ~ ΔCOD => OB/OD = 8/12 = 2/3 => OB = (2/5) × 25 = 10 सेमी।",
+    "shortcut_en": "ΔAOB ~ ΔCOD -> OB/OD = AO/OC = 8/12 = 2/3. Thus OB = (2/5) × 25 = 10 cm.",
+    "shortcut_hi": "ΔAOB ~ ΔCOD => OB/OD = 8/12 = 2/3 => OB = (2/5) × 25 = 10 सेमी।",
+    "formula_text": "OB/OD = AO/OC",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Two Tangents External Angle",
+    "difficulty": "moderate",
+    "question_en": "PA and PB are two tangents from external point P to a circle centered at O. If ∠APB = 64°, find ∠OAB.",
+    "question_hi": "बाह्य बिंदु P से केंद्र O वाले वृत्त पर PA व PB स्पर्श रेखाएं हैं। यदि ∠APB = 64° हो, तो ∠OAB का मान क्या होगा?",
+    "options_en": [
+      "64°",
+      "32°",
+      "58°",
+      "26°"
+    ],
+    "options_hi": [
+      "64°",
+      "32°",
+      "58°",
+      "26°"
+    ],
+    "correct_option": 1,
+    "explanation_en": "∠AOB = 180° - 64° = 116°. Since OA = OB, ∠OAB = (180° - 116°)/2 = 32° = ½∠APB.",
+    "explanation_hi": "∠OAB = ½∠APB = 64° / 2 = 32°।",
+    "shortcut_en": "∠AOB = 180° - 64° = 116°. Since OA = OB, ∠OAB = (180° - 116°)/2 = 32° = ½∠APB.",
+    "shortcut_hi": "∠OAB = ½∠APB = 64° / 2 = 32°।",
+    "formula_text": "∠OAB = ½∠APB",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Circumcenter Acute Angle",
+    "difficulty": "moderate",
+    "question_en": "O is the circumcenter of acute triangle ABC. If ∠BAC = 55°, find ∠OBC.",
+    "question_hi": "न्यूनकोण त्रिभुज ABC का परिकेंद्र O है। यदि ∠BAC = 55° हो, तो ∠OBC ज्ञात कीजिए।",
+    "options_en": [
+      "55°",
+      "27.5°",
+      "110°",
+      "35°"
+    ],
+    "options_hi": [
+      "55°",
+      "27.5°",
+      "110°",
+      "35°"
+    ],
+    "correct_option": 3,
+    "explanation_en": "∠BOC = 2×55° = 110°. Since OB = OC (radii), ∠OBC = (180° - 110°)/2 = 35°.",
+    "explanation_hi": "∠BOC = 110° तथा OB = OC => ∠OBC = (180° - 110°)/2 = 35°।",
+    "shortcut_en": "∠BOC = 2×55° = 110°. Since OB = OC (radii), ∠OBC = (180° - 110°)/2 = 35°.",
+    "shortcut_hi": "∠BOC = 110° तथा OB = OC => ∠OBC = (180° - 110°)/2 = 35°।",
+    "formula_text": "∠OBC = 90° - ∠A",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Triangle Inequality Integer Sides",
+    "difficulty": "moderate",
+    "question_en": "Two sides of a triangle measure 7 cm and 11 cm. How many distinct integer values are possible for the third side?",
+    "question_hi": "एक त्रिभुज की दो भुजाएं 7 सेमी और 11 सेमी हैं। तीसरी भुजा के कितने भिन्न पूर्णांक मान संभव हैं?",
+    "options_en": [
+      "14",
+      "12",
+      "13",
+      "15"
+    ],
+    "options_hi": [
+      "14",
+      "12",
+      "13",
+      "15"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Third side c must satisfy (11 - 7) < c < (11 + 7), i.e., 4 < c < 18 -> integers 5..17 -> 13 values (= 2×7 - 1).",
+    "explanation_hi": "4 < c < 18 => 5 से 17 तक कुल 13 पूर्णांक मान संभव हैं।",
+    "shortcut_en": "Third side c must satisfy (11 - 7) < c < (11 + 7), i.e., 4 < c < 18 -> integers 5..17 -> 13 values (= 2×7 - 1).",
+    "shortcut_hi": "4 < c < 18 => 5 से 17 तक कुल 13 पूर्णांक मान संभव हैं।",
+    "formula_text": "2·min(a,b) - 1",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Stewarts / Angle Bisector Length Formula",
+    "difficulty": "moderate",
+    "question_en": "In right triangle PQR (∠Q = 90°), PQ = 12 cm and QR = 5 cm. Point S lies on QR such that PS bisects ∠P. Find the length of QS.",
+    "question_hi": "समकोण त्रिभुज PQR (∠Q = 90°) में PQ = 12 व QR = 5 सेमी है। यदि PS कोण P को समद्विभाजित कर QR को S पर मिले, तो QS कितना होगा?",
+    "options_en": [
+      "2.5 cm",
+      "2.4 cm",
+      "2.6 cm",
+      "2.0 cm"
+    ],
+    "options_hi": [
+      "2.5 सेमी",
+      "2.4 सेमी",
+      "2.6 सेमी",
+      "2.0 सेमी"
+    ],
+    "correct_option": 1,
+    "explanation_en": "PR = 13. By Angle Bisector Theorem: QS/SR = PQ/PR = 12/13. So QS = (12/25) × 5 = 2.4 cm.",
+    "explanation_hi": "PR = 13 सेमी; QS/SR = 12/13 => QS = (12/25) × 5 = 2.4 सेमी।",
+    "shortcut_en": "PR = 13. By Angle Bisector Theorem: QS/SR = PQ/PR = 12/13. So QS = (12/25) × 5 = 2.4 cm.",
+    "shortcut_hi": "PR = 13 सेमी; QS/SR = 12/13 => QS = (12/25) × 5 = 2.4 सेमी।",
+    "formula_text": "QS = QR·PQ/(PQ+PR)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Concentric Circles Chord Tangent",
+    "difficulty": "moderate",
+    "question_en": "Two concentric circles have radii 17 cm and 8 cm. Find the length of a chord of the larger circle that touches the smaller circle.",
+    "question_hi": "दो संकेंद्री वृत्तों की त्रिज्याएं 17 सेमी व 8 सेमी हैं। बड़े वृत्त की उस जीवा की लंबाई ज्ञात कीजिए जो छोटे वृत्त को स्पर्श करती है।",
+    "options_en": [
+      "15 cm",
+      "24 cm",
+      "28 cm",
+      "30 cm"
+    ],
+    "options_hi": [
+      "15 सेमी",
+      "24 सेमी",
+      "28 सेमी",
+      "30 सेमी"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Half-chord = √(17² - 8²) = 15 cm -> full chord = 30 cm.",
+    "explanation_hi": "अर्ध-जीवा = √(17² - 8²) = 15 सेमी => पूरी जीवा = 30 सेमी।",
+    "shortcut_en": "Half-chord = √(17² - 8²) = 15 cm -> full chord = 30 cm.",
+    "shortcut_hi": "अर्ध-जीवा = √(17² - 8²) = 15 सेमी => पूरी जीवा = 30 सेमी।",
+    "formula_text": "L = 2√(R² - r²)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Regular Hexagon Perimeter to Area",
+    "difficulty": "moderate",
+    "question_en": "Find the area of a regular hexagon whose perimeter is 48 cm.",
+    "question_hi": "उस सम षट्भुज का क्षेत्रफल ज्ञात कीजिए जिसका परिमाप 48 सेमी है।",
+    "options_en": [
+      "96√3 cm²",
+      "64√3 cm²",
+      "48√3 cm²",
+      "144√3 cm²"
+    ],
+    "options_hi": [
+      "96√3 वर्ग सेमी",
+      "64√3 वर्ग सेमी",
+      "48√3 वर्ग सेमी",
+      "144√3 वर्ग सेमी"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Side a = 48/6 = 8 cm. Area = 6 × (√3/4) × 8² = 96√3 cm².",
+    "explanation_hi": "भुजा = 48/6 = 8 सेमी; क्षेत्रफल = 6 × (√3/4) × 64 = 96√3 वर्ग सेमी।",
+    "shortcut_en": "Side a = 48/6 = 8 cm. Area = 6 × (√3/4) × 8² = 96√3 cm².",
+    "shortcut_hi": "भुजा = 48/6 = 8 सेमी; क्षेत्रफल = 6 × (√3/4) × 64 = 96√3 वर्ग सेमी।",
+    "formula_text": "Area = (3√3/2)a²",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Cevians Mass Point Area Split",
+    "difficulty": "moderate",
+    "question_en": "In ΔABC, D lies on BC such that BD : DC = 2 : 3, and E is midpoint of AD. If Area(ΔABC) = 60 cm², find Area(ΔBED).",
+    "question_hi": "ΔABC में भुजा BC पर D इस प्रकार है कि BD : DC = 2 : 3, तथा E भुजा AD का मध्य-बिंदु है। यदि ΔABC का क्षेत्रफल 60 वर्ग सेमी हो, तो ΔBED का क्षेत्रफल क्या होगा?",
+    "options_en": [
+      "24 cm²",
+      "12 cm²",
+      "15 cm²",
+      "10 cm²"
+    ],
+    "options_hi": [
+      "24 वर्ग सेमी",
+      "12 वर्ग सेमी",
+      "15 वर्ग सेमी",
+      "10 वर्ग सेमी"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Area(ΔABD) = (2/5)×60 = 24 cm². Since E is midpoint of AD, Area(ΔBED) = ½ Area(ΔABD) = 12 cm².",
+    "explanation_hi": "Area(ΔABD) = (2/5)×60 = 24; मध्य-बिंदु E हेतु Area(ΔBED) = 24/2 = 12 वर्ग सेमी।",
+    "shortcut_en": "Area(ΔABD) = (2/5)×60 = 24 cm². Since E is midpoint of AD, Area(ΔBED) = ½ Area(ΔABD) = 12 cm².",
+    "shortcut_hi": "Area(ΔABD) = (2/5)×60 = 24; मध्य-बिंदु E हेतु Area(ΔBED) = 24/2 = 12 वर्ग सेमी।",
+    "formula_text": "Equal height => area ∝ base",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Ptolemy Theorem Cyclic Quadrilateral",
+    "difficulty": "hard",
+    "question_en": "An isosceles trapezium inscribed in a circle has non-parallel equal legs of 13 cm each and parallel bases of 11 cm and 21 cm. Using Ptolemy Theorem, find the length of each diagonal.",
+    "question_hi": "एक वृत्त के अंतर्गत बने समद्विबाहु समलंब चतुर्भुज की असमांतर समान भुजाएं 13 सेमी तथा समांतर आधार 11 सेमी व 21 सेमी हैं। प्रत्येक विकर्ण की लंबाई ज्ञात कीजिए।",
+    "options_en": [
+      "18 cm",
+      "22 cm",
+      "24 cm",
+      "20 cm"
+    ],
+    "options_hi": [
+      "18 सेमी",
+      "22 सेमी",
+      "24 सेमी",
+      "20 सेमी"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Since both diagonals of an isosceles trapezium are equal (d), Ptolemy Theorem gives d×d = 13×13 + 11×21 = 169 + 231 = 400 -> d = 20 cm.",
+    "explanation_hi": "टॉलेमी प्रमेय से: d² = 13×13 + 11×21 = 169 + 231 = 400 => विकर्ण d = 20 सेमी।",
+    "shortcut_en": "Since both diagonals of an isosceles trapezium are equal (d), Ptolemy Theorem gives d×d = 13×13 + 11×21 = 169 + 231 = 400 -> d = 20 cm.",
+    "shortcut_hi": "टॉलेमी प्रमेय से: d² = 13×13 + 11×21 = 169 + 231 = 400 => विकर्ण d = 20 सेमी।",
+    "formula_text": "AC·BD = AB·CD + BC·DA",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Sine Rule Circumradius R",
+    "difficulty": "hard",
+    "question_en": "In ΔABC, side a = 14 cm and ∠A = 30°. Find the circumradius R of ΔABC.",
+    "question_hi": "ΔABC में भुजा a = 14 सेमी तथा कोण ∠A = 30° है। ΔABC की परित्रिज्या R ज्ञात कीजिए।",
+    "options_en": [
+      "14 cm",
+      "7 cm",
+      "28 cm",
+      "14√3 cm"
+    ],
+    "options_hi": [
+      "14 सेमी",
+      "7 सेमी",
+      "28 सेमी",
+      "14√3 सेमी"
+    ],
+    "correct_option": 0,
+    "explanation_en": "By Sine Rule, a / sin(A) = 2R -> 14 / (1/2) = 2R -> 2R = 28 -> R = 14 cm.",
+    "explanation_hi": "ज्या नियम से a / sin(A) = 2R => 14 / (0.5) = 2R => R = 14 सेमी।",
+    "shortcut_en": "By Sine Rule, a / sin(A) = 2R -> 14 / (1/2) = 2R -> 2R = 28 -> R = 14 cm.",
+    "shortcut_hi": "ज्या नियम से a / sin(A) = 2R => 14 / (0.5) = 2R => R = 14 सेमी।",
+    "formula_text": "2R = a / sin(A)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Three Mutually Tangent Circles / Kissing",
+    "difficulty": "hard",
+    "question_en": "Three circles with centers A, B, C touch each other externally. If AB = 14 cm, BC = 16 cm, and CA = 18 cm, find the radius of the largest circle.",
+    "question_hi": "A, B, C केंद्र वाले तीन वृत्त परस्पर बाह्य स्पर्श करते हैं। यदि AB = 14, BC = 16 तथा CA = 18 सेमी हो, तो सबसे बड़े वृत्त की त्रिज्या क्या है?",
+    "options_en": [
+      "8 cm",
+      "10 cm",
+      "6 cm",
+      "12 cm"
+    ],
+    "options_hi": [
+      "8 सेमी",
+      "10 सेमी",
+      "6 सेमी",
+      "12 सेमी"
+    ],
+    "correct_option": 1,
+    "explanation_en": "rA + rB = 14, rB + rC = 16, rC + rA = 18 -> Sum rA + rB + rC = 24. Radii = 8, 6, 10 cm; largest = 10 cm.",
+    "explanation_hi": "rA+rB+rC = (14+16+18)/2 = 24 => त्रिज्याएं = 10, 8, 6 सेमी => अधिकतम त्रिज्या = 10 सेमी।",
+    "shortcut_en": "rA + rB = 14, rB + rC = 16, rC + rA = 18 -> Sum rA + rB + rC = 24. Radii = 8, 6, 10 cm; largest = 10 cm.",
+    "shortcut_hi": "rA+rB+rC = (14+16+18)/2 = 24 => त्रिज्याएं = 10, 8, 6 सेमी => अधिकतम त्रिज्या = 10 सेमी।",
+    "formula_text": "2(r1+r2+r3) = Perimeter",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Two Chords Parallel Distance Same Side",
+    "difficulty": "hard",
+    "question_en": "Two parallel chords of lengths 48 cm and 30 cm lie on the SAME side of the center in a circle of radius 25 cm. Find the perpendicular distance between them.",
+    "question_hi": "25 सेमी त्रिज्या वाले वृत्त में केंद्र के एक ही ओर स्थित दो समांतर जीवाओं की लंबाई 48 सेमी और 30 सेमी है। उनके बीच की दूरी ज्ञात कीजिए।",
+    "options_en": [
+      "27 cm",
+      "7 cm",
+      "13 cm",
+      "15 cm"
+    ],
+    "options_hi": [
+      "27 सेमी",
+      "7 सेमी",
+      "13 सेमी",
+      "15 सेमी"
+    ],
+    "correct_option": 2,
+    "explanation_en": "d1 = √(25² - 24²) = 7 cm; d2 = √(25² - 15²) = 20 cm. Same side -> distance = |20 - 7| = 13 cm.",
+    "explanation_hi": "d1 = √(25²-24²) = 7 सेमी; d2 = √(25²-15²) = 20 सेमी; एक ही ओर दूरी = 20 - 7 = 13 सेमी।",
+    "shortcut_en": "d1 = √(25² - 24²) = 7 cm; d2 = √(25² - 15²) = 20 cm. Same side -> distance = |20 - 7| = 13 cm.",
+    "shortcut_hi": "d1 = √(25²-24²) = 7 सेमी; d2 = √(25²-15²) = 20 सेमी; एक ही ओर दूरी = 20 - 7 = 13 सेमी।",
+    "formula_text": "d = |√(r²-c1²) - √(r²-c2²)|",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Euler Line Centroid Circumcenter Orthocenter",
+    "difficulty": "hard",
+    "question_en": "In a non-equilateral triangle, the distance between the Orthocenter (H) and the Centroid (G) is 14 cm. Find the distance between the Orthocenter (H) and the Circumcenter (O).",
+    "question_hi": "एक विषमबाहु त्रिभुज में लंबकेंद्र (H) व केंद्रक (G) के बीच की दूरी 14 सेमी है। लंबकेंद्र (H) व परिकेंद्र (O) के बीच की दूरी ज्ञात कीजिए।",
+    "options_en": [
+      "28 cm",
+      "7 cm",
+      "18 cm",
+      "21 cm"
+    ],
+    "options_hi": [
+      "28 सेमी",
+      "7 सेमी",
+      "18 सेमी",
+      "21 सेमी"
+    ],
+    "correct_option": 3,
+    "explanation_en": "On the Euler line, Centroid G divides HO in ratio HG : GO = 2 : 1. Given HG = 14 -> GO = 7 -> HO = 21 cm.",
+    "explanation_hi": "ऑयलर रेखा पर G, HO को 2:1 में बांटता है; HG = 14 => GO = 7 => HO = 21 सेमी।",
+    "shortcut_en": "On the Euler line, Centroid G divides HO in ratio HG : GO = 2 : 1. Given HG = 14 -> GO = 7 -> HO = 21 cm.",
+    "shortcut_hi": "ऑयलर रेखा पर G, HO को 2:1 में बांटता है; HG = 14 => GO = 7 => HO = 21 सेमी।",
+    "formula_text": "HG : GO = 2 : 1",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Inscribed Circle Right Trapezium Height",
+    "difficulty": "hard",
+    "question_en": "A right triangle has legs a = 9 cm and b = 12 cm. A square of maximum possible area is inscribed inside it sharing the right angle corner. Find the side of the square.",
+    "question_hi": "एक समकोण त्रिभुज की लंब भुजाएं 9 सेमी व 12 सेमी हैं। समकोण शीर्ष को साझा करते हुए इसके अंदर बने अधिकतम क्षेत्रफल वाले वर्ग की भुजा ज्ञात कीजिए।",
+    "options_en": [
+      "5 cm",
+      "36/7 cm",
+      "42/7 cm",
+      "4.5 cm"
+    ],
+    "options_hi": [
+      "5 सेमी",
+      "36/7 सेमी",
+      "42/7 सेमी",
+      "4.5 सेमी"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Max square side sharing right-angle corner s = (a × b) / (a + b) = (9 × 12) / 21 = 108 / 21 = 36/7 cm.",
+    "explanation_hi": "समकोण शीर्ष साझा वर्ग की भुजा = ab/(a+b) = 108/21 = 36/7 सेमी।",
+    "shortcut_en": "Max square side sharing right-angle corner s = (a × b) / (a + b) = (9 × 12) / 21 = 108 / 21 = 36/7 cm.",
+    "shortcut_hi": "समकोण शीर्ष साझा वर्ग की भुजा = ab/(a+b) = 108/21 = 36/7 सेमी।",
+    "formula_text": "s = ab/(a+b)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Stewart Theorem Cevian Length",
+    "difficulty": "hard",
+    "question_en": "In isosceles ΔABC with AB = AC = 17 cm and BC = 16 cm, point D lies on BC such that BD = 6 cm and DC = 10 cm. Find length AD.",
+    "question_hi": "समद्विबाहु ΔABC में AB = AC = 17 सेमी व BC = 16 सेमी है। BC पर बिंदु D इस प्रकार है कि BD = 6 व DC = 10 सेमी है। AD ज्ञात कीजिए।",
+    "options_en": [
+      "√229 cm",
+      "15 cm",
+      "√240 cm",
+      "14 cm"
+    ],
+    "options_hi": [
+      "√229 सेमी",
+      "15 सेमी",
+      "√240 सेमी",
+      "14 सेमी"
+    ],
+    "correct_option": 0,
+    "explanation_en": "For isosceles Δ (AB = AC = b): AD² = b² - BD × DC = 17² - 6 × 10 = 289 - 60 = 229 -> AD = √229 cm.",
+    "explanation_hi": "समद्विबाहु त्रिभुज में AD² = AB² - BD·DC = 289 - 60 = 229 => AD = √229 सेमी।",
+    "shortcut_en": "For isosceles Δ (AB = AC = b): AD² = b² - BD × DC = 17² - 6 × 10 = 289 - 60 = 229 -> AD = √229 cm.",
+    "shortcut_hi": "समद्विबाहु त्रिभुज में AD² = AB² - BD·DC = 289 - 60 = 229 => AD = √229 सेमी।",
+    "formula_text": "AD² = b² - BD·DC",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Two Tangents & Third Circle Secant / Radius",
+    "difficulty": "hard",
+    "question_en": "Two parallel tangents of a circle are 24 cm apart. A third tangent intersects them at A and B respectively, and OA and OB meet at center O. What is the area of ΔAOB if AB = 25 cm?",
+    "question_hi": "एक वृत्त की दो समांतर स्पर्श रेखाओं के बीच की दूरी 24 सेमी है। एक तीसरी स्पर्श रेखा उन्हें A व B पर काटती है। यदि AB = 25 सेमी हो, तो केंद्र O से बने ΔAOB का क्षेत्रफल क्या होगा?",
+    "options_en": [
+      "300 cm²",
+      "120 cm²",
+      "180 cm²",
+      "150 cm²"
+    ],
+    "options_hi": [
+      "300 वर्ग सेमी",
+      "120 वर्ग सेमी",
+      "180 वर्ग सेमी",
+      "150 वर्ग सेमी"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Distance between parallel tangents = 2r = 24 -> r = 12 cm. Since radius to AB at touch point T is altitude of ΔAOB (which has ∠AOB = 90°), Area = ½ × AB × r = ½ × 25 × 12 = 150 cm².",
+    "explanation_hi": "व्यास = 24 => r = 12 सेमी; ΔAOB की ऊँचाई = r = 12 सेमी => क्षेत्रफल = ½ × 25 × 12 = 150 वर्ग सेमी।",
+    "shortcut_en": "Distance between parallel tangents = 2r = 24 -> r = 12 cm. Since radius to AB at touch point T is altitude of ΔAOB (which has ∠AOB = 90°), A",
+    "shortcut_hi": "व्यास = 24 => r = 12 सेमी; ΔAOB की ऊँचाई = r = 12 सेमी => क्षेत्रफल = ½ × 25 × 12 = 150 वर्ग सेमी।",
+    "formula_text": "∠AOB = 90°; Area = ½·AB·r",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "Brahmagupta Cyclic Quad Area",
+    "difficulty": "hard",
+    "question_en": "A cyclic quadrilateral has consecutive sides 3 cm, 4 cm, 5 cm, and 6 cm (semiperimeter s = 9 cm). Find its area using Brahmagupta formula.",
+    "question_hi": "एक चक्रीय चतुर्भुज की भुजाएं 3, 4, 5 और 6 सेमी हैं। ब्रह्मगुप्त सूत्र से इसका क्षेत्रफल ज्ञात कीजिए।",
+    "options_en": [
+      "18 cm²",
+      "3√10 cm²",
+      "6√10 cm²",
+      "12√5 cm²"
+    ],
+    "options_hi": [
+      "18 वर्ग सेमी",
+      "3√10 वर्ग सेमी",
+      "6√10 वर्ग सेमी",
+      "12√5 वर्ग सेमी"
+    ],
+    "correct_option": 2,
+    "explanation_en": "s = (3+4+5+6)/2 = 9. Area = √((9-3)(9-4)(9-5)(9-6)) = √(6×5×4×3) = √360 = 6√10 cm².",
+    "explanation_hi": "s = 9; क्षेत्रफल = √(6×5×4×3) = √360 = 6√10 वर्ग सेमी।",
+    "shortcut_en": "s = (3+4+5+6)/2 = 9. Area = √((9-3)(9-4)(9-5)(9-6)) = √(6×5×4×3) = √360 = 6√10 cm².",
+    "shortcut_hi": "s = 9; क्षेत्रफल = √(6×5×4×3) = √360 = 6√10 वर्ग सेमी।",
+    "formula_text": "√((s-a)(s-b)(s-c)(s-d))",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry",
+    "topic_name": "External Bisector & Tangent Triangle Inradius / Orthocenter",
+    "difficulty": "hard",
+    "question_en": "A square is inscribed in a circle of radius 10 cm, and another circle is inscribed inside that square. Find the ratio of the area of the outer circle to the inner circle.",
+    "question_hi": "10 सेमी त्रिज्या वाले वृत्त के भीतर एक वर्ग बना है, और उस वर्ग के भीतर एक अंतःवृत्त बना है। बाहरी वृत्त और भीतरी वृत्त के क्षेत्रफल का अनुपात क्या होगा?",
+    "options_en": [
+      "2 : 1",
+      "4 : 1",
+      "√2 : 1",
+      "3 : 2"
+    ],
+    "options_hi": [
+      "2 : 1",
+      "4 : 1",
+      "√2 : 1",
+      "3 : 2"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Outer circle diameter = 2R = square diagonal = s√2 -> s = R√2. Inner radius r = s/2 = R/√2. Area ratio = R² : (R²/2) = 2 : 1.",
+    "explanation_hi": "बाहरी त्रिज्या R और भीतरी त्रिज्या r = R/√2 => क्षेत्रफल अनुपात = R² : R²/2 = 2 : 1।",
+    "shortcut_en": "Outer circle diameter = 2R = square diagonal = s√2 -> s = R√2. Inner radius r = s/2 = R/√2. Area ratio = R² : (R²/2) = 2 : 1.",
+    "shortcut_hi": "बाहरी त्रिज्या R और भीतरी त्रिज्या r = R/√2 => क्षेत्रफल अनुपात = R² : R²/2 = 2 : 1।",
+    "formula_text": "r_in = R_out / √2",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ssc-cpo",
+      "upsc-cds"
+    ]
+  }
+]

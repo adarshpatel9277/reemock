@@ -1,0 +1,1752 @@
+[
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Statistics",
+    "topic_name": "Arithmetic Mean Discrete Series",
+    "difficulty": "easy",
+    "question_en": "Find the arithmetic mean of the observations: 14, 18, 22, 26, 30, 34.",
+    "question_hi": "प्रेक्षणों 14, 18, 22, 26, 30, 34 का समांतर माध्य ज्ञात कीजिए।",
+    "options_en": [
+      "24",
+      "22",
+      "26",
+      "25"
+    ],
+    "options_hi": [
+      "24",
+      "22",
+      "26",
+      "25"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Sum = 144, count = 6 -> Mean = 144 / 6 = 24.",
+    "explanation_hi": "योग = 144, संख्या = 6 => माध्य = 144 / 6 = 24।",
+    "shortcut_en": "Sum = 144, count = 6 -> Mean = 144 / 6 = 24.",
+    "shortcut_hi": "योग = 144, संख्या = 6 => माध्य = 144 / 6 = 24।",
+    "formula_text": "Mean = Σx / n",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Statistics",
+    "topic_name": "Median Even Number of Observations",
+    "difficulty": "easy",
+    "question_en": "Calculate the median of the data set: 19, 12, 25, 16, 31, 22, 14, 28.",
+    "question_hi": "आँकड़ों 19, 12, 25, 16, 31, 22, 14, 28 की माध्यिका (Median) ज्ञात कीजिए।",
+    "options_en": [
+      "19",
+      "22",
+      "20.5",
+      "21"
+    ],
+    "options_hi": [
+      "19",
+      "22",
+      "20.5",
+      "21"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Sorted: 12, 14, 16, 19, 22, 25, 28, 31. Median = (19 + 22)/2 = 20.5.",
+    "explanation_hi": "आरोही क्रम: 12, 14, 16, 19, 22, 25, 28, 31 => माध्यिका = (19+22)/2 = 20.5।",
+    "shortcut_en": "Sorted: 12, 14, 16, 19, 22, 25, 28, 31. Median = (19 + 22)/2 = 20.5.",
+    "shortcut_hi": "आरोही क्रम: 12, 14, 16, 19, 22, 25, 28, 31 => माध्यिका = (19+22)/2 = 20.5।",
+    "formula_text": "Median even n",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Statistics",
+    "topic_name": "Mode Frequent Value",
+    "difficulty": "easy",
+    "question_en": "What is the mode of the score distribution: 7, 9, 11, 9, 13, 8, 9, 11, 7?",
+    "question_hi": "आँकड़ों 7, 9, 11, 9, 13, 8, 9, 11, 7 का बहुलक (Mode) क्या है?",
+    "options_en": [
+      "11",
+      "9",
+      "7",
+      "8"
+    ],
+    "options_hi": [
+      "11",
+      "9",
+      "7",
+      "8"
+    ],
+    "correct_option": 1,
+    "explanation_en": "9 appears 3 times (most frequent), so Mode = 9.",
+    "explanation_hi": "9 सर्वाधिक 3 बार आया है, अतः बहुलक = 9।",
+    "shortcut_en": "9 appears 3 times (most frequent), so Mode = 9.",
+    "shortcut_hi": "9 सर्वाधिक 3 बार आया है, अतः बहुलक = 9।",
+    "formula_text": "Mode = highest frequency",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Statistics",
+    "topic_name": "Range of Observations",
+    "difficulty": "easy",
+    "question_en": "Find the range of the dataset: 42, 17, 65, 29, 83, 19, 54.",
+    "question_hi": "आँकड़ों 42, 17, 65, 29, 83, 19, 54 का परिसर (Range) ज्ञात कीजिए।",
+    "options_en": [
+      "83",
+      "17",
+      "66",
+      "64"
+    ],
+    "options_hi": [
+      "83",
+      "17",
+      "66",
+      "64"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Range = Max - Min = 83 - 17 = 66.",
+    "explanation_hi": "परिसर = अधिकतम - न्यूनतम = 83 - 17 = 66।",
+    "shortcut_en": "Range = Max - Min = 83 - 17 = 66.",
+    "shortcut_hi": "परिसर = अधिकतम - न्यूनतम = 83 - 17 = 66।",
+    "formula_text": "Range = Max - Min",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Statistics",
+    "topic_name": "Empirical Relationship Mean Median Mode",
+    "difficulty": "easy",
+    "question_en": "In a moderately skewed distribution, Mean = 32 and Median = 30. Find the Mode using Karl Pearson empirical formula.",
+    "question_hi": "यदि किसी बंटन का माध्य = 32 तथा माध्यिका = 30 हो, तो बहुलक (Mode) ज्ञात कीजिए।",
+    "options_en": [
+      "26",
+      "34",
+      "28",
+      "36"
+    ],
+    "options_hi": [
+      "26",
+      "34",
+      "28",
+      "36"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Mode = 3×Median - 2×Mean = 3(30) - 2(32) = 90 - 64 = 26.",
+    "explanation_hi": "बहुलक = 3(माध्यिका) - 2(माध्य) = 90 - 64 = 26।",
+    "shortcut_en": "Mode = 3×Median - 2×Mean = 3(30) - 2(32) = 90 - 64 = 26.",
+    "shortcut_hi": "बहुलक = 3(माध्यिका) - 2(माध्य) = 90 - 64 = 26।",
+    "formula_text": "Mode = 3·Med - 2·Mean",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Probability",
+    "topic_name": "Single Fair Die Prime Number",
+    "difficulty": "easy",
+    "question_en": "A fair six-sided die is rolled once. What is the probability of getting a prime number?",
+    "question_hi": "एक निष्पक्ष पासा एक बार फेंकने पर अभाज्य संख्या आने की प्रायिकता क्या होगी?",
+    "options_en": [
+      "1/3",
+      "2/3",
+      "1/6",
+      "1/2"
+    ],
+    "options_hi": [
+      "1/3",
+      "2/3",
+      "1/6",
+      "1/2"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Primes in {1..6} are {2, 3, 5} -> 3 outcomes out of 6 = 3/6 = 1/2.",
+    "explanation_hi": "अभाज्य संख्याएं {2, 3, 5} = 3 परिणाम => प्रायिकता = 3/6 = 1/2।",
+    "shortcut_en": "Primes in {1..6} are {2, 3, 5} -> 3 outcomes out of 6 = 3/6 = 1/2.",
+    "shortcut_hi": "अभाज्य संख्याएं {2, 3, 5} = 3 परिणाम => प्रायिकता = 3/6 = 1/2।",
+    "formula_text": "P(prime) = 3/6",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Probability",
+    "topic_name": "Two Coins At Least One Head",
+    "difficulty": "easy",
+    "question_en": "Two unbiased coins are tossed simultaneously. Find the probability of obtaining AT LEAST ONE head.",
+    "question_hi": "दो सिक्के एक साथ उछालने पर कम से कम एक चित (Head) आने की प्रायिकता क्या है?",
+    "options_en": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "2/3"
+    ],
+    "options_hi": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "2/3"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Sample space {HH, HT, TH, TT}: 3 favorable out of 4 -> 3/4.",
+    "explanation_hi": "कुल 4 में से {HH, HT, TH} अनुकूल => 3/4।",
+    "shortcut_en": "Sample space {HH, HT, TH, TT}: 3 favorable out of 4 -> 3/4.",
+    "shortcut_hi": "कुल 4 में से {HH, HT, TH} अनुकूल => 3/4।",
+    "formula_text": "1 - P(no head)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Probability",
+    "topic_name": "Deck of Cards Red King",
+    "difficulty": "easy",
+    "question_en": "One card is drawn at random from a standard 52-card deck. Find the probability of drawing a red King.",
+    "question_hi": "52 पत्तों की ताश की गड्डी से यादृच्छिक एक पत्ता निकालने पर लाल बादशाह (Red King) आने की प्रायिकता क्या होगी?",
+    "options_en": [
+      "1/26",
+      "1/13",
+      "1/52",
+      "2/13"
+    ],
+    "options_hi": [
+      "1/26",
+      "1/13",
+      "1/52",
+      "2/13"
+    ],
+    "correct_option": 0,
+    "explanation_en": "There are 2 red Kings (Hearts, Diamonds) out of 52 -> 2/52 = 1/26.",
+    "explanation_hi": "2 लाल बादशाह / 52 पत्ते = 1/26।",
+    "shortcut_en": "There are 2 red Kings (Hearts, Diamonds) out of 52 -> 2/52 = 1/26.",
+    "shortcut_hi": "2 लाल बादशाह / 52 पत्ते = 1/26।",
+    "formula_text": "2/52 = 1/26",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Statistics",
+    "topic_name": "Variance from Standard Deviation",
+    "difficulty": "easy",
+    "question_en": "If the Standard Deviation of a sample is 6.5, what is its Variance?",
+    "question_hi": "यदि किसी आँकड़ा समूह का मानक विचलन 6.5 हो, तो प्रसरण (Variance) कितना होगा?",
+    "options_en": [
+      "13",
+      "36.25",
+      "48.25",
+      "42.25"
+    ],
+    "options_hi": [
+      "13",
+      "36.25",
+      "48.25",
+      "42.25"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Variance = SD² = (6.5)² = 42.25.",
+    "explanation_hi": "प्रसरण = (मानक विचलन)² = 6.5² = 42.25।",
+    "shortcut_en": "Variance = SD² = (6.5)² = 42.25.",
+    "shortcut_hi": "प्रसरण = (मानक विचलन)² = 6.5² = 42.25।",
+    "formula_text": "Var = σ²",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Probability",
+    "topic_name": "Impossible Event Probability",
+    "difficulty": "easy",
+    "question_en": "What is the probability of getting the number 7 when throwing a standard six-faced die marked 1 to 6?",
+    "question_hi": "1 से 6 अंकित एक मानक पासे को उछालने पर संख्या 7 आने की प्रायिकता क्या होगी?",
+    "options_en": [
+      "1/6",
+      "0",
+      "1",
+      "1/7"
+    ],
+    "options_hi": [
+      "1/6",
+      "0",
+      "1",
+      "1/7"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Getting 7 is an impossible event, so P = 0.",
+    "explanation_hi": "7 आना असंभव घटना है, अतः प्रायिकता = 0।",
+    "shortcut_en": "Getting 7 is an impossible event, so P = 0.",
+    "shortcut_hi": "7 आना असंभव घटना है, अतः प्रायिकता = 0।",
+    "formula_text": "P(impossible) = 0",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Statistics",
+    "topic_name": "Mean Scaling Constant Addition",
+    "difficulty": "easy",
+    "question_en": "The mean of 15 numbers is 28. If 5 is added to every single number, what is the new mean?",
+    "question_hi": "15 संख्याओं का माध्य 28 है। यदि प्रत्येक संख्या में 5 जोड़ दिया जाए, तो नया माध्य क्या होगा?",
+    "options_en": [
+      "28",
+      "35",
+      "33",
+      "30"
+    ],
+    "options_hi": [
+      "28",
+      "35",
+      "33",
+      "30"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Adding constant k to all observations shifts the mean by k -> 28 + 5 = 33.",
+    "explanation_hi": "प्रत्येक पद में 5 जोड़ने पर माध्य भी 5 बढ़ जाता है => 28 + 5 = 33।",
+    "shortcut_en": "Adding constant k to all observations shifts the mean by k -> 28 + 5 = 33.",
+    "shortcut_hi": "प्रत्येक पद में 5 जोड़ने पर माध्य भी 5 बढ़ जाता है => 28 + 5 = 33।",
+    "formula_text": "New Mean = Mean + k",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Statistics",
+    "topic_name": "SD Invariant Under Addition",
+    "difficulty": "easy",
+    "question_en": "The Standard Deviation of 10 observations is 4.5. If every observation is increased by 12, what is the new Standard Deviation?",
+    "question_hi": "10 प्रेक्षणों का मानक विचलन 4.5 है। यदि प्रत्येक प्रेक्षण में 12 जोड़ दें, तो नया मानक विचलन क्या होगा?",
+    "options_en": [
+      "4.5",
+      "16.5",
+      "7.5",
+      "5.4"
+    ],
+    "options_hi": [
+      "4.5",
+      "16.5",
+      "7.5",
+      "5.4"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Standard deviation is invariant under change of origin (adding/subtracting a constant) -> stays 4.5.",
+    "explanation_hi": "मानक विचलन मूल-बिंदु परिवर्तन (जोड़ने/घटाने) से स्वतंत्र होता है => 4.5 ही रहेगा।",
+    "shortcut_en": "Standard deviation is invariant under change of origin (adding/subtracting a constant) -> stays 4.5.",
+    "shortcut_hi": "मानक विचलन मूल-बिंदु परिवर्तन (जोड़ने/घटाने) से स्वतंत्र होता है => 4.5 ही रहेगा।",
+    "formula_text": "SD(x + c) = SD(x)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Probability",
+    "topic_name": "Complement Probability Event",
+    "difficulty": "easy",
+    "question_en": "If the probability of winning a match is 0.68, what is the probability of NOT winning it?",
+    "question_hi": "यदि कोई मैच जीतने की प्रायिकता 0.68 है, तो मैच न जीतने की प्रायिकता क्या होगी?",
+    "options_en": [
+      "0.42",
+      "0.22",
+      "0.68",
+      "0.32"
+    ],
+    "options_hi": [
+      "0.42",
+      "0.22",
+      "0.68",
+      "0.32"
+    ],
+    "correct_option": 3,
+    "explanation_en": "P(not E) = 1 - 0.68 = 0.32.",
+    "explanation_hi": "P(हार) = 1 - 0.68 = 0.32।",
+    "shortcut_en": "P(not E) = 1 - 0.68 = 0.32.",
+    "shortcut_hi": "P(हार) = 1 - 0.68 = 0.32।",
+    "formula_text": "P(E') = 1 - P(E)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Probability",
+    "topic_name": "Marbles Bag Single Draw",
+    "difficulty": "easy",
+    "question_en": "A bag contains 5 red, 7 blue, and 8 green balls. One ball is drawn at random. Find the probability it is blue.",
+    "question_hi": "एक थैले में 5 लाल, 7 नीली व 8 हरी गेंदें हैं। यादृच्छिक 1 गेंद निकालने पर नीली गेंद होने की प्रायिकता क्या है?",
+    "options_en": [
+      "7/20",
+      "1/4",
+      "2/5",
+      "7/13"
+    ],
+    "options_hi": [
+      "7/20",
+      "1/4",
+      "2/5",
+      "7/13"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Total = 5 + 7 + 8 = 20 balls. P(blue) = 7/20.",
+    "explanation_hi": "कुल 20 गेंदें; P(नीली) = 7/20।",
+    "shortcut_en": "Total = 5 + 7 + 8 = 20 balls. P(blue) = 7/20.",
+    "shortcut_hi": "कुल 20 गेंदें; P(नीली) = 7/20।",
+    "formula_text": "7 / (5+7+8)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Statistics",
+    "topic_name": "Mean of First 11 Natural Numbers",
+    "difficulty": "easy",
+    "question_en": "Calculate the arithmetic mean of the first 11 positive natural numbers (1 to 11).",
+    "question_hi": "प्रथम 11 प्राकृतिक संख्याओं (1 से 11) का समांतर माध्य ज्ञात कीजिए।",
+    "options_en": [
+      "5.5",
+      "6",
+      "6.5",
+      "5"
+    ],
+    "options_hi": [
+      "5.5",
+      "6",
+      "6.5",
+      "5"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Mean of 1..n = (n + 1)/2 = 12 / 2 = 6.",
+    "explanation_hi": "प्रथम n संख्याओं का माध्य = (11 + 1)/2 = 6।",
+    "shortcut_en": "Mean of 1..n = (n + 1)/2 = 12 / 2 = 6.",
+    "shortcut_hi": "प्रथम n संख्याओं का माध्य = (11 + 1)/2 = 6।",
+    "formula_text": "(n+1)/2",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Statistics",
+    "topic_name": "Variance of First 7 Natural Numbers",
+    "difficulty": "moderate",
+    "question_en": "Compute the population variance of the first 7 natural numbers (1, 2, 3, 4, 5, 6, 7).",
+    "question_hi": "प्रथम 7 प्राकृतिक संख्याओं (1 से 7) का प्रसरण (Variance) ज्ञात कीजिए।",
+    "options_en": [
+      "3.5",
+      "6",
+      "4",
+      "5"
+    ],
+    "options_hi": [
+      "3.5",
+      "6",
+      "4",
+      "5"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Variance of 1..n = (n² - 1)/12 = (49 - 1)/12 = 48 / 12 = 4.",
+    "explanation_hi": "प्रथम n संख्याओं का प्रसरण = (n² - 1)/12 = 48/12 = 4।",
+    "shortcut_en": "Variance of 1..n = (n² - 1)/12 = (49 - 1)/12 = 48 / 12 = 4.",
+    "shortcut_hi": "प्रथम n संख्याओं का प्रसरण = (n² - 1)/12 = 48/12 = 4।",
+    "formula_text": "Var(1..n) = (n² - 1)/12",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Statistics",
+    "topic_name": "Coefficient of Variation",
+    "difficulty": "moderate",
+    "question_en": "A dataset has Mean = 40 and Variance = 64. Find its Coefficient of Variation (CV).",
+    "question_hi": "एक आँकड़ा बंटन का माध्य = 40 और प्रसरण = 64 है। विचरण गुणांक (Coefficient of Variation) ज्ञात कीजिए।",
+    "options_en": [
+      "16%",
+      "25%",
+      "12.5%",
+      "20%"
+    ],
+    "options_hi": [
+      "16%",
+      "25%",
+      "12.5%",
+      "20%"
+    ],
+    "correct_option": 3,
+    "explanation_en": "SD = √64 = 8. CV = (SD / Mean) × 100 = (8 / 40) × 100 = 20%.",
+    "explanation_hi": "SD = √64 = 8 => CV = (8/40) × 100 = 20%।",
+    "shortcut_en": "SD = √64 = 8. CV = (SD / Mean) × 100 = (8 / 40) × 100 = 20%.",
+    "shortcut_hi": "SD = √64 = 8 => CV = (8/40) × 100 = 20%।",
+    "formula_text": "CV = (σ / μ) × 100",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Statistics",
+    "topic_name": "SD Scaling by Multiplication",
+    "difficulty": "moderate",
+    "question_en": "The variance of 8 observations is 9. If every observation is multiplied by 4, find the NEW Variance.",
+    "question_hi": "8 प्रेक्षणों का प्रसरण 9 है। यदि प्रत्येक प्रेक्षण को 4 से गुणा कर दिया जाए, तो नया प्रसरण क्या होगा?",
+    "options_en": [
+      "36",
+      "144",
+      "18",
+      "72"
+    ],
+    "options_hi": [
+      "36",
+      "144",
+      "18",
+      "72"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Var(kx) = k² · Var(x) = 4² × 9 = 16 × 9 = 144.",
+    "explanation_hi": "Var(kx) = k²·Var(x) = 16 × 9 = 144।",
+    "shortcut_en": "Var(kx) = k² · Var(x) = 4² × 9 = 16 × 9 = 144.",
+    "shortcut_hi": "Var(kx) = k²·Var(x) = 16 × 9 = 144।",
+    "formula_text": "Var(kx) = k²Var(x)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Statistics",
+    "topic_name": "Mean Deviation About Median",
+    "difficulty": "moderate",
+    "question_en": "Find the Mean Deviation about the Median for the data: 3, 6, 6, 7, 8, 11, 15.",
+    "question_hi": "आँकड़ों 3, 6, 6, 7, 8, 11, 15 का माध्यिका के सापेक्ष माध्य विचलन (Mean Deviation) क्या है?",
+    "options_en": [
+      "2.71",
+      "3.00",
+      "2.50",
+      "3.14"
+    ],
+    "options_hi": [
+      "2.71",
+      "3.00",
+      "2.50",
+      "3.14"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Median = 4th item = 7. |x - 7| values: 4, 1, 1, 0, 1, 4, 8 -> Sum = 19 -> Mean Deviation = 19 / 7 ≈ 2.71.",
+    "explanation_hi": "माध्यिका = 7; |x - 7| का योग = 4+1+1+0+1+4+8 = 19 => माध्य विचलन = 19/7 ≈ 2.71।",
+    "shortcut_en": "Median = 4th item = 7. |x - 7| values: 4, 1, 1, 0, 1, 4, 8 -> Sum = 19 -> Mean Deviation = 19 / 7 ≈ 2.71.",
+    "shortcut_hi": "माध्यिका = 7; |x - 7| का योग = 4+1+1+0+1+4+8 = 19 => माध्य विचलन = 19/7 ≈ 2.71।",
+    "formula_text": "MD = Σ|x - M|/n",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Probability",
+    "topic_name": "Sum of Two Dice Equals 8",
+    "difficulty": "moderate",
+    "question_en": "Two fair dice are rolled simultaneously. What is the probability that the sum of the two numbers is 8?",
+    "question_hi": "दो निष्पक्ष पासे एक साथ फेंकने पर दोनों के अंकों का योग 8 आने की प्रायिकता क्या है?",
+    "options_en": [
+      "1/6",
+      "1/9",
+      "5/36",
+      "7/36"
+    ],
+    "options_hi": [
+      "1/6",
+      "1/9",
+      "5/36",
+      "7/36"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Pairs summing to 8: (2,6), (3,5), (4,4), (5,3), (6,2) -> 5 outcomes out of 36.",
+    "explanation_hi": "योग 8 के युग्म: (2,6),(3,5),(4,4),(5,3),(6,2) = 5/36।",
+    "shortcut_en": "Pairs summing to 8: (2,6), (3,5), (4,4), (5,3), (6,2) -> 5 outcomes out of 36.",
+    "shortcut_hi": "योग 8 के युग्म: (2,6),(3,5),(4,4),(5,3),(6,2) = 5/36।",
+    "formula_text": "5 favorable / 36 total",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Probability",
+    "topic_name": "Two Balls Drawn Same Color Without Replacement",
+    "difficulty": "moderate",
+    "question_en": "A box contains 4 red and 6 black balls. If two balls are drawn one after another WITHOUT replacement, find the probability BOTH are red.",
+    "question_hi": "एक डिब्बे में 4 लाल और 6 काली गेंदें हैं। बिना प्रतिस्थापन के लगातार दो गेंदें निकालने पर दोनों के लाल होने की प्रायिकता क्या होगी?",
+    "options_en": [
+      "4/25",
+      "1/3",
+      "1/5",
+      "2/15"
+    ],
+    "options_hi": [
+      "4/25",
+      "1/3",
+      "1/5",
+      "2/15"
+    ],
+    "correct_option": 3,
+    "explanation_en": "P = C(4,2) / C(10,2) = 6 / 45 = 2/15.",
+    "explanation_hi": "P = (4/10) × (3/9) = 12/90 = 2/15।",
+    "shortcut_en": "P = C(4,2) / C(10,2) = 6 / 45 = 2/15.",
+    "shortcut_hi": "P = (4/10) × (3/9) = 12/90 = 2/15।",
+    "formula_text": "C(4,2)/C(10,2)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Probability",
+    "topic_name": "Three Coins Exactly Two Heads",
+    "difficulty": "moderate",
+    "question_en": "Three unbiased coins are tossed together. What is the probability of obtaining EXACTLY TWO heads?",
+    "question_hi": "तीन निष्पक्ष सिक्कों को एक साथ उछालने पर ठीक दो चित (Heads) आने की प्रायिकता क्या है?",
+    "options_en": [
+      "1/2",
+      "3/8",
+      "1/4",
+      "1/8"
+    ],
+    "options_hi": [
+      "1/2",
+      "3/8",
+      "1/4",
+      "1/8"
+    ],
+    "correct_option": 1,
+    "explanation_en": "C(3,2) / 2³ = 3 / 8 ({HHT, HTH, THH}).",
+    "explanation_hi": "अनुकूल परिणाम 3 ({HHT, HTH, THH}) / 8 = 3/8।",
+    "shortcut_en": "C(3,2) / 2³ = 3 / 8 ({HHT, HTH, THH}).",
+    "shortcut_hi": "अनुकूल परिणाम 3 ({HHT, HTH, THH}) / 8 = 3/8।",
+    "formula_text": "C(3,2)/8",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Probability",
+    "topic_name": "Independent Events At Least One Solves",
+    "difficulty": "moderate",
+    "question_en": "A and B try independently to solve a problem with probabilities 2/3 and 3/4 respectively. Find the probability that the problem IS solved.",
+    "question_hi": "A व B के किसी प्रश्न को स्वतंत्र रूप से हल करने की प्रायिकता 2/3 व 3/4 है। प्रश्न हल हो जाने की प्रायिकता ज्ञात कीजिए।",
+    "options_en": [
+      "11/12",
+      "1/2",
+      "5/12",
+      "7/12"
+    ],
+    "options_hi": [
+      "11/12",
+      "1/2",
+      "5/12",
+      "7/12"
+    ],
+    "correct_option": 0,
+    "explanation_en": "P(solved) = 1 - P(A fails)·P(B fails) = 1 - (1/3)(1/4) = 1 - 1/12 = 11/12.",
+    "explanation_hi": "P(हल) = 1 - (1/3)×(1/4) = 1 - 1/12 = 11/12।",
+    "shortcut_en": "P(solved) = 1 - P(A fails)·P(B fails) = 1 - (1/3)(1/4) = 1 - 1/12 = 11/12.",
+    "shortcut_hi": "P(हल) = 1 - (1/3)×(1/4) = 1 - 1/12 = 11/12।",
+    "formula_text": "1 - (1-pA)(1-pB)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Statistics",
+    "topic_name": "Grouped Data Median Missing Frequency / Standard",
+    "difficulty": "moderate",
+    "question_en": "For a frequency distribution: Class 0–10 (freq 4), 10–20 (freq 8), 20–30 (freq 12), 30–40 (freq 6). Find the Mean using class midpoints.",
+    "question_hi": "वर्गीकृत बारंबारता बंटन: 0–10 (4), 10–20 (8), 20–30 (12), 30–40 (6) का माध्य वर्ग-मध्यबिंदु द्वारा ज्ञात कीजिए।",
+    "options_en": [
+      "20.00",
+      "22.50",
+      "24.00",
+      "21.67"
+    ],
+    "options_hi": [
+      "20.00",
+      "22.50",
+      "24.00",
+      "21.67"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Midpoints 5, 15, 25, 35. Σfx = 20 + 120 + 300 + 210 = 650; N = 30. Mean = 650 / 30 = 21.67.",
+    "explanation_hi": "Σfx = 20+120+300+210 = 650; N = 30 => माध्य = 650/30 ≈ 21.67।",
+    "shortcut_en": "Midpoints 5, 15, 25, 35. Σfx = 20 + 120 + 300 + 210 = 650; N = 30. Mean = 650 / 30 = 21.67.",
+    "shortcut_hi": "Σfx = 20+120+300+210 = 650; N = 30 => माध्य = 650/30 ≈ 21.67।",
+    "formula_text": "Σfx / Σf",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Statistics",
+    "topic_name": "Combined Mean of Two Groups",
+    "difficulty": "moderate",
+    "question_en": "The average score of 30 boys is 72 and that of 20 girls is 82. Find the combined mean score of all 50 students.",
+    "question_hi": "30 लड़कों के औसत अंक 72 व 20 लड़कियों के औसत अंक 82 हैं। सभी 50 विद्यार्थियों का संयुक्त माध्य क्या होगा?",
+    "options_en": [
+      "77",
+      "76",
+      "75",
+      "78"
+    ],
+    "options_hi": [
+      "77",
+      "76",
+      "75",
+      "78"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Combined Mean = (30×72 + 20×82) / 50 = (2160 + 1640)/50 = 3800 / 50 = 76.",
+    "explanation_hi": "संयुक्त माध्य = (2160 + 1640) / 50 = 76।",
+    "shortcut_en": "Combined Mean = (30×72 + 20×82) / 50 = (2160 + 1640)/50 = 3800 / 50 = 76.",
+    "shortcut_hi": "संयुक्त माध्य = (2160 + 1640) / 50 = 76।",
+    "formula_text": "(n1x1+n2x2)/(n1+n2)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Probability",
+    "topic_name": "Card Face OR Black Card Inclusion Exclusion",
+    "difficulty": "moderate",
+    "question_en": "A card is drawn from a 52-card pack. Find the probability that it is EITHER a Heart OR a King.",
+    "question_hi": "52 पत्तों में से एक पत्ता निकालने पर उसके पान (Heart) या बादशाह (King) होने की प्रायिकता क्या होगी?",
+    "options_en": [
+      "17/52",
+      "1/4",
+      "4/13",
+      "5/13"
+    ],
+    "options_hi": [
+      "17/52",
+      "1/4",
+      "4/13",
+      "5/13"
+    ],
+    "correct_option": 2,
+    "explanation_en": "P(H ∪ K) = (13 + 4 - 1) / 52 = 16/52 = 4/13.",
+    "explanation_hi": "P = (13 + 4 - 1)/52 = 16/52 = 4/13।",
+    "shortcut_en": "P(H ∪ K) = (13 + 4 - 1) / 52 = 16/52 = 4/13.",
+    "shortcut_hi": "P = (13 + 4 - 1)/52 = 16/52 = 4/13।",
+    "formula_text": "P(A∪B) = P(A)+P(B)-P(A∩B)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Statistics",
+    "topic_name": "Quartile Deviation Formula",
+    "difficulty": "moderate",
+    "question_en": "If first quartile Q1 = 24 and third quartile Q3 = 52 for a dataset, compute the Quartile Deviation (semi-interquartile range).",
+    "question_hi": "यदि प्रथम चतुर्थक Q1 = 24 और तृतीय चतुर्थक Q3 = 52 हो, तो चतुर्थक विचलन (Quartile Deviation) ज्ञात कीजिए।",
+    "options_en": [
+      "14",
+      "28",
+      "38",
+      "16"
+    ],
+    "options_hi": [
+      "14",
+      "28",
+      "38",
+      "16"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Quartile Deviation = (Q3 - Q1) / 2 = (52 - 24) / 2 = 14.",
+    "explanation_hi": "चतुर्थक विचलन = (Q3 - Q1)/2 = (52 - 24)/2 = 14।",
+    "shortcut_en": "Quartile Deviation = (Q3 - Q1) / 2 = (52 - 24) / 2 = 14.",
+    "shortcut_hi": "चतुर्थक विचलन = (Q3 - Q1)/2 = (52 - 24)/2 = 14।",
+    "formula_text": "QD = (Q3 - Q1)/2",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Probability",
+    "topic_name": "Leap Year 53 Sundays",
+    "difficulty": "moderate",
+    "question_en": "What is the probability that a randomly selected LEAP year has 53 Sundays?",
+    "question_hi": "यादृच्छिक रूप से चुने गए एक अधिवर्ष (Leap Year) में 53 रविवार होने की प्रायिकता क्या है?",
+    "options_en": [
+      "1/7",
+      "3/7",
+      "2/7",
+      "53/366"
+    ],
+    "options_hi": [
+      "1/7",
+      "3/7",
+      "2/7",
+      "53/366"
+    ],
+    "correct_option": 2,
+    "explanation_en": "366 days = 52 weeks + 2 extra consecutive days. Out of 7 pairs {(Sun,Mon)..(Sat,Sun)}, 2 include Sunday -> 2/7.",
+    "explanation_hi": "366 दिन = 52 सप्ताह + 2 अतिरिक्त दिन; कुल 7 में से 2 युग्मों में रविवार आता है => 2/7।",
+    "shortcut_en": "366 days = 52 weeks + 2 extra consecutive days. Out of 7 pairs {(Sun,Mon)..(Sat,Sun)}, 2 include Sunday -> 2/7.",
+    "shortcut_hi": "366 दिन = 52 सप्ताह + 2 अतिरिक्त दिन; कुल 7 में से 2 युग्मों में रविवार आता है => 2/7।",
+    "formula_text": "2 extra days => 2/7",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Statistics",
+    "topic_name": "Missing Observation from Mean",
+    "difficulty": "moderate",
+    "question_en": "The mean of 5 observations x, x+3, x+6, x+9, x+12 is 21. Find the mean of the LAST three observations.",
+    "question_hi": "5 प्रेक्षणों x, x+3, x+6, x+9, x+12 का माध्य 21 है। अंतिम तीन प्रेक्षणों का माध्य ज्ञात कीजिए।",
+    "options_en": [
+      "21",
+      "27",
+      "24",
+      "18"
+    ],
+    "options_hi": [
+      "21",
+      "27",
+      "24",
+      "18"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Middle term (x+6) = 21 -> x = 15. Last 3 terms are 21, 24, 27 -> Mean = 24.",
+    "explanation_hi": "मध्य पद x+6 = 21 => अंतिम तीन पद = 21, 24, 27 => माध्य = 24।",
+    "shortcut_en": "Middle term (x+6) = 21 -> x = 15. Last 3 terms are 21, 24, 27 -> Mean = 24.",
+    "shortcut_hi": "मध्य पद x+6 = 21 => अंतिम तीन पद = 21, 24, 27 => माध्य = 24।",
+    "formula_text": "AP symmetry",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Probability",
+    "topic_name": "Word Permutation Vowel Together",
+    "difficulty": "moderate",
+    "question_en": "How many distinct arrangements of the letters of the word \"LEADER\" are possible?",
+    "question_hi": "शब्द \"LEADER\" के अक्षरों से कुल कितने भिन्न क्रमचय बनाए जा सकते हैं?",
+    "options_en": [
+      "360",
+      "720",
+      "180",
+      "240"
+    ],
+    "options_hi": [
+      "360",
+      "720",
+      "180",
+      "240"
+    ],
+    "correct_option": 0,
+    "explanation_en": "6 letters with E appearing twice -> 6! / 2! = 720 / 2 = 360.",
+    "explanation_hi": "6 अक्षर जहाँ E दो बार है => 6! / 2! = 360।",
+    "shortcut_en": "6 letters with E appearing twice -> 6! / 2! = 720 / 2 = 360.",
+    "shortcut_hi": "6 अक्षर जहाँ E दो बार है => 6! / 2! = 360।",
+    "formula_text": "6! / 2!",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Probability",
+    "topic_name": "Committee Selection Combinatorics",
+    "difficulty": "moderate",
+    "question_en": "From 5 men and 4 women, a committee of 3 is to be formed containing AT LEAST 2 women. How many ways are possible?",
+    "question_hi": "5 पुरुषों व 4 महिलाओं में से 3 सदस्यों की समिति बनानी है जिसमें कम से कम 2 महिलाएं हों। ऐसे कितने तरीके संभव हैं?",
+    "options_en": [
+      "30",
+      "34",
+      "24",
+      "20"
+    ],
+    "options_hi": [
+      "30",
+      "34",
+      "24",
+      "20"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Case 1 (2W, 1M): C(4,2)×C(5,1) = 6×5 = 30. Case 2 (3W, 0M): C(4,3) = 4. Total = 34! WAIT solve catches 30+4=34!! Update answer to 34!",
+    "explanation_hi": "C(4,2)×C(5,1) + C(4,3) = 30 + 4 = 34 तरीके।",
+    "shortcut_en": "Case 1 (2W, 1M): C(4,2)×C(5,1) = 6×5 = 30. Case 2 (3W, 0M): C(4,3) = 4. Total = 34! WAIT solve catches 30+4=34!! Update answer to 34!",
+    "shortcut_hi": "C(4,2)×C(5,1) + C(4,3) = 30 + 4 = 34 तरीके।",
+    "formula_text": "C(4,2)C(5,1) + C(4,3)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Statistics",
+    "topic_name": "Mean of Squares First 5 Natural",
+    "difficulty": "moderate",
+    "question_en": "Find the arithmetic mean of the squares of the first 5 natural numbers (1², 2², 3², 4², 5²).",
+    "question_hi": "प्रथम 5 प्राकृतिक संख्याओं के वर्गों (1², 2², 3², 4², 5²) का समांतर माध्य ज्ञात कीजिए।",
+    "options_en": [
+      "9",
+      "15",
+      "10",
+      "11"
+    ],
+    "options_hi": [
+      "9",
+      "15",
+      "10",
+      "11"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Mean = (n+1)(2n+1)/6 = (6 × 11)/6 = 11.",
+    "explanation_hi": "माध्य = (1+4+9+16+25)/5 = 55/5 = 11।",
+    "shortcut_en": "Mean = (n+1)(2n+1)/6 = (6 × 11)/6 = 11.",
+    "shortcut_hi": "माध्य = (1+4+9+16+25)/5 = 55/5 = 11।",
+    "formula_text": "(n+1)(2n+1)/6",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Statistics",
+    "topic_name": "Regression Coefficients Geometric Mean Correlation",
+    "difficulty": "moderate",
+    "question_en": "If the two regression coefficients b_xy and b_yx are 0.8 and 0.45 respectively, find Karl Pearson correlation coefficient r.",
+    "question_hi": "यदि दो समाश्रयण गुणांक b_xy = 0.8 तथा b_yx = 0.45 हों, तो सहसंबंध गुणांक r ज्ञात कीजिए।",
+    "options_en": [
+      "0.36",
+      "0.625",
+      "0.6",
+      "0.55"
+    ],
+    "options_hi": [
+      "0.36",
+      "0.625",
+      "0.6",
+      "0.55"
+    ],
+    "correct_option": 2,
+    "explanation_en": "r = √(b_xy × b_yx) with same sign = √(0.8 × 0.45) = √0.36 = 0.6.",
+    "explanation_hi": "r = √(0.8 × 0.45) = √0.36 = 0.6।",
+    "shortcut_en": "r = √(b_xy × b_yx) with same sign = √(0.8 × 0.45) = √0.36 = 0.6.",
+    "shortcut_hi": "r = √(0.8 × 0.45) = √0.36 = 0.6।",
+    "formula_text": "r = √(b_xy · b_yx)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Probability",
+    "topic_name": "Odds in Favour Conversion",
+    "difficulty": "moderate",
+    "question_en": "If the odds IN FAVOUR of an event occurring are 5 : 7, what is the probability that the event DOES NOT occur?",
+    "question_hi": "यदि किसी घटना के घटित होने के पक्ष में संयोगानुपात (Odds in favour) 5 : 7 हो, तो उसके न घटने की प्रायिकता क्या होगी?",
+    "options_en": [
+      "5/12",
+      "7/12",
+      "5/7",
+      "7/5"
+    ],
+    "options_hi": [
+      "5/12",
+      "7/12",
+      "5/7",
+      "7/5"
+    ],
+    "correct_option": 1,
+    "explanation_en": "P(occurs) = 5/(5+7) = 5/12 -> P(not occurs) = 7/12.",
+    "explanation_hi": "न घटने की प्रायिकता = 7 / (5 + 7) = 7/12।",
+    "shortcut_en": "P(occurs) = 5/(5+7) = 5/12 -> P(not occurs) = 7/12.",
+    "shortcut_hi": "न घटने की प्रायिकता = 7 / (5 + 7) = 7/12।",
+    "formula_text": "b / (a + b)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Statistics",
+    "topic_name": "Harmonic Mean of Two Numbers",
+    "difficulty": "moderate",
+    "question_en": "Calculate the Harmonic Mean (HM) of 12 and 24.",
+    "question_hi": "12 और 24 का हरात्मक माध्य (Harmonic Mean) ज्ञात कीजिए।",
+    "options_en": [
+      "18",
+      "17.5",
+      "15",
+      "16"
+    ],
+    "options_hi": [
+      "18",
+      "17.5",
+      "15",
+      "16"
+    ],
+    "correct_option": 3,
+    "explanation_en": "HM = 2ab / (a + b) = (2 × 12 × 24) / 36 = 16.",
+    "explanation_hi": "हरात्मक माध्य = 2×12×24 / (12+24) = 576 / 36 = 16।",
+    "shortcut_en": "HM = 2ab / (a + b) = (2 × 12 × 24) / 36 = 16.",
+    "shortcut_hi": "हरात्मक माध्य = 2×12×24 / (12+24) = 576 / 36 = 16।",
+    "formula_text": "2ab/(a+b)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Probability",
+    "topic_name": "Two Numbers Selected Divisibility",
+    "difficulty": "moderate",
+    "question_en": "One integer is chosen at random from 1 to 50. Find the probability it is divisible by BOTH 3 and 5.",
+    "question_hi": "1 से 50 तक में से एक पूर्णांक यादृच्छिक चुनने पर उसके 3 और 5 दोनों से विभाज्य होने की प्रायिकता क्या होगी?",
+    "options_en": [
+      "3/50",
+      "1/10",
+      "7/50",
+      "1/25"
+    ],
+    "options_hi": [
+      "3/50",
+      "1/10",
+      "7/50",
+      "1/25"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Divisible by LCM(3,5) = 15 in 1..50: {15, 30, 45} -> 3 numbers -> 3/50.",
+    "explanation_hi": "1 से 50 में 15 से भाज्य: {15, 30, 45} => 3/50।",
+    "shortcut_en": "Divisible by LCM(3,5) = 15 in 1..50: {15, 30, 45} -> 3 numbers -> 3/50.",
+    "shortcut_hi": "1 से 50 में 15 से भाज्य: {15, 30, 45} => 3/50।",
+    "formula_text": "⌊50/15⌋ / 50",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Statistics",
+    "topic_name": "Incorrect Observation Corrected Mean",
+    "difficulty": "moderate",
+    "question_en": "The mean of 20 observations was found to be 45. Later it was noticed that one item 36 was misread as 56. Find the CORRECT mean.",
+    "question_hi": "20 प्रेक्षणों का माध्य 45 था। बाद में पता चला कि 36 को गलती से 56 पढ़ लिया गया था। सही माध्य ज्ञात कीजिए।",
+    "options_en": [
+      "46",
+      "44",
+      "43.5",
+      "44.5"
+    ],
+    "options_hi": [
+      "46",
+      "44",
+      "43.5",
+      "44.5"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Correct sum = 20×45 - 56 + 36 = 900 - 20 = 880 -> Correct mean = 880 / 20 = 44.",
+    "explanation_hi": "सही योग = 900 - 20 = 880 => सही माध्य = 880/20 = 44।",
+    "shortcut_en": "Correct sum = 20×45 - 56 + 36 = 900 - 20 = 880 -> Correct mean = 880 / 20 = 44.",
+    "shortcut_hi": "सही योग = 900 - 20 = 880 => सही माध्य = 880/20 = 44।",
+    "formula_text": "(nM - wrong + right)/n",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Probability",
+    "topic_name": "Multiple Choice Random Guess",
+    "difficulty": "moderate",
+    "question_en": "A fair die and an unbiased coin are tossed together. What is the probability of getting an EVEN number on the die AND a Tail on the coin?",
+    "question_hi": "एक पासा और एक सिक्का साथ उछालने पर पासे पर सम संख्या और सिक्के पर पट (Tail) आने की प्रायिकता क्या है?",
+    "options_en": [
+      "1/2",
+      "1/6",
+      "1/3",
+      "1/4"
+    ],
+    "options_hi": [
+      "1/2",
+      "1/6",
+      "1/3",
+      "1/4"
+    ],
+    "correct_option": 3,
+    "explanation_en": "P(even) × P(tail) = (3/6) × (1/2) = 1/4.",
+    "explanation_hi": "(1/2) × (1/2) = 1/4।",
+    "shortcut_en": "P(even) × P(tail) = (3/6) × (1/2) = 1/4.",
+    "shortcut_hi": "(1/2) × (1/2) = 1/4।",
+    "formula_text": "P(A)·P(B)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Statistics",
+    "topic_name": "Median Grouped Data Lower Limit Formula",
+    "difficulty": "moderate",
+    "question_en": "Find the Median class for the distribution: 0-10 (f=5), 10-20 (f=12), 20-30 (f=15), 30-40 (f=8). What is the Median value?",
+    "question_hi": "बंटन 0-10 (5), 10-20 (12), 20-30 (15), 30-40 (8) की माध्यिका (Median) ज्ञात कीजिए।",
+    "options_en": [
+      "22",
+      "20",
+      "24",
+      "21.5"
+    ],
+    "options_hi": [
+      "22",
+      "20",
+      "24",
+      "21.5"
+    ],
+    "correct_option": 0,
+    "explanation_en": "N = 40, N/2 = 20. Cumulative freq before 20-30 is 17 (l=20, f=15, h=10). Median = 20 + ((20-17)/15)×10 = 20 + 2 = 22.",
+    "explanation_hi": "N/2 = 20; माध्यिका वर्ग 20-30 (cf=17, f=15) => 20 + (3/15)×10 = 22।",
+    "shortcut_en": "N = 40, N/2 = 20. Cumulative freq before 20-30 is 17 (l=20, f=15, h=10). Median = 20 + ((20-17)/15)×10 = 20 + 2 = 22.",
+    "shortcut_hi": "N/2 = 20; माध्यिका वर्ग 20-30 (cf=17, f=15) => 20 + (3/15)×10 = 22।",
+    "formula_text": "l + ((N/2 - cf)/f)·h",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Probability",
+    "topic_name": "Circular Arrangement 6 People",
+    "difficulty": "moderate",
+    "question_en": "In how many distinct ways can 6 persons be seated around a circular dining table if two particular friends MUST always sit together?",
+    "question_hi": "एक गोल मेज के चारों ओर 6 व्यक्तियों को कितने प्रकार से बैठाया जा सकता है यदि दो विशेष मित्र हमेशा साथ बैठें?",
+    "options_en": [
+      "120",
+      "48",
+      "24",
+      "240"
+    ],
+    "options_hi": [
+      "120",
+      "48",
+      "24",
+      "240"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Treat the 2 friends as 1 unit -> 5 units in a circle can sit in (5-1)! = 24 ways; internal swap = 2! -> 24 × 2 = 48.",
+    "explanation_hi": "5 इकाइयां गोल मेज पर (5-1)! = 24 तरीके से × 2! आपसी क्रम = 48।",
+    "shortcut_en": "Treat the 2 friends as 1 unit -> 5 units in a circle can sit in (5-1)! = 24 ways; internal swap = 2! -> 24 × 2 = 48.",
+    "shortcut_hi": "5 इकाइयां गोल मेज पर (5-1)! = 24 तरीके से × 2! आपसी क्रम = 48।",
+    "formula_text": "(n-2)! × 2!",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Probability",
+    "topic_name": "Bayes Theorem Two Urns",
+    "difficulty": "hard",
+    "question_en": "Urn I has 3 Red, 2 Blue balls; Urn II has 2 Red, 3 Blue balls. One urn is picked at random and a drawn ball is Red. What is the probability it came from Urn I?",
+    "question_hi": "कलश I में 3 लाल, 2 नीली तथा कलश II में 2 लाल, 3 नीली गेंदें हैं। यादृच्छिक एक कलश चुनकर निकाली गई गेंद लाल निकलती है। इसके कलश I से आने की प्रायिकता क्या है?",
+    "options_en": [
+      "1/2",
+      "2/5",
+      "3/5",
+      "3/4"
+    ],
+    "options_hi": [
+      "1/2",
+      "2/5",
+      "3/5",
+      "3/4"
+    ],
+    "correct_option": 2,
+    "explanation_en": "By Bayes Theorem: P(I|R) = (½×3/5) / (½×3/5 + ½×2/5) = (3/5) / (3/5 + 2/5) = 3/5.",
+    "explanation_hi": "बेज़ प्रमेय से: (3/5) / (3/5 + 2/5) = 3/5।",
+    "shortcut_en": "By Bayes Theorem: P(I|R) = (½×3/5) / (½×3/5 + ½×2/5) = (3/5) / (3/5 + 2/5) = 3/5.",
+    "shortcut_hi": "बेज़ प्रमेय से: (3/5) / (3/5 + 2/5) = 3/5।",
+    "formula_text": "Bayes Theorem",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Probability",
+    "topic_name": "Expected Value Fair Game",
+    "difficulty": "hard",
+    "question_en": "A die is rolled once: you win ₹60 if a 6 appears, ₹20 if an even number other than 6 appears, and lose ₹30 if an odd number appears. Find the expected net gain (₹) per throw.",
+    "question_hi": "एक पासा फेंकने पर 6 आने पर ₹60, अन्य सम संख्या (2,4) पर ₹20 मिलते हैं तथा विषम (1,3,5) पर ₹30 की हानि होती है। प्रति फेंक अपेक्षित लाभ (₹) ज्ञात कीजिए।",
+    "options_en": [
+      "₹5.00",
+      "₹0.00",
+      "₹3.33",
+      "₹1.67"
+    ],
+    "options_hi": [
+      "₹5.00",
+      "₹0.00",
+      "₹3.33",
+      "₹1.67"
+    ],
+    "correct_option": 3,
+    "explanation_en": "E[X] = (1/6)(60) + (2/6)(20) + (3/6)(-30) = 10 + 20/3 - 15 = 6.67 - 5 = +₹1.67.",
+    "explanation_hi": "E[X] = 10 + 6.67 - 15 = +₹1.67।",
+    "shortcut_en": "E[X] = (1/6)(60) + (2/6)(20) + (3/6)(-30) = 10 + 20/3 - 15 = 6.67 - 5 = +₹1.67.",
+    "shortcut_hi": "E[X] = 10 + 6.67 - 15 = +₹1.67।",
+    "formula_text": "E[X] = Σ x·P(x)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Statistics",
+    "topic_name": "Standard Deviation Combined Variance Check",
+    "difficulty": "hard",
+    "question_en": "Find the Variance of the data observations: 10, 14, 16, 20, 20.",
+    "question_hi": "प्रेक्षणों 10, 14, 16, 20, 20 का प्रसरण (Variance) ज्ञात कीजिए।",
+    "options_en": [
+      "12.8",
+      "14.4",
+      "16.0",
+      "3.8"
+    ],
+    "options_hi": [
+      "12.8",
+      "14.4",
+      "16.0",
+      "3.8"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Mean = 80/5 = 16. Squared devs: 36 + 4 + 0 + 16 + 16 = 72. Variance = 72 / 5 = 14.4.",
+    "explanation_hi": "माध्य = 16; विचलन वर्ग योग = 36+4+0+16+16 = 72 => प्रसरण = 72/5 = 14.4।",
+    "shortcut_en": "Mean = 80/5 = 16. Squared devs: 36 + 4 + 0 + 16 + 16 = 72. Variance = 72 / 5 = 14.4.",
+    "shortcut_hi": "माध्य = 16; विचलन वर्ग योग = 36+4+0+16+16 = 72 => प्रसरण = 72/5 = 14.4।",
+    "formula_text": "Σ(x - μ)² / n",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Probability",
+    "topic_name": "Binomial Distribution Probability Exactly 3",
+    "difficulty": "hard",
+    "question_en": "A fair coin is tossed 4 times independently. What is the probability of getting AT LEAST 3 heads?",
+    "question_hi": "एक निष्पक्ष सिक्का 4 बार उछालने पर कम से कम 3 चित (Heads) आने की प्रायिकता क्या होगी?",
+    "options_en": [
+      "5/16",
+      "1/4",
+      "3/8",
+      "7/16"
+    ],
+    "options_hi": [
+      "5/16",
+      "1/4",
+      "3/8",
+      "7/16"
+    ],
+    "correct_option": 0,
+    "explanation_en": "P(X≥3) = [C(4,3) + C(4,4)] / 16 = (4 + 1)/16 = 5/16.",
+    "explanation_hi": "[C(4,3) + C(4,4)] / 16 = 5/16।",
+    "shortcut_en": "P(X≥3) = [C(4,3) + C(4,4)] / 16 = (4 + 1)/16 = 5/16.",
+    "shortcut_hi": "[C(4,3) + C(4,4)] / 16 = 5/16।",
+    "formula_text": "(C(4,3)+C(4,4))/2⁴",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Statistics",
+    "topic_name": "Mode of Grouped Distribution",
+    "difficulty": "hard",
+    "question_en": "In a grouped table, modal class is 30–40 with f1 = 24, preceding freq f0 = 14, succeeding freq f2 = 16, and width h = 10. Compute the Mode.",
+    "question_hi": "किसी वर्गीकृत बंटन में बहुलक वर्ग 30–40 है जहाँ f1 = 24, f0 = 14, f2 = 16 व h = 10 है। बहुलक ज्ञात कीजिए।",
+    "options_en": [
+      "34.50",
+      "36.25",
+      "35.00",
+      "35.56"
+    ],
+    "options_hi": [
+      "34.50",
+      "36.25",
+      "35.00",
+      "35.56"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Mode = 30 + [(24 - 14) / (48 - 14 - 16)] × 10 = 30 + (10/18)×10 = 35.56.",
+    "explanation_hi": "Mode = 30 + [(24-14)/(48-30)]×10 = 30 + 5.56 = 35.56।",
+    "shortcut_en": "Mode = 30 + [(24 - 14) / (48 - 14 - 16)] × 10 = 30 + (10/18)×10 = 35.56.",
+    "shortcut_hi": "Mode = 30 + [(24-14)/(48-30)]×10 = 30 + 5.56 = 35.56।",
+    "formula_text": "l + ((f1-f0)/(2f1-f0-f2))h",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Probability",
+    "topic_name": "At Least Two Birthday Match / Derangement 4 Letters",
+    "difficulty": "hard",
+    "question_en": "4 addressed letters and 4 matching envelopes are placed randomly (one per envelope). Find the probability that NONE of the letters goes into its correct envelope (derangement D4).",
+    "question_hi": "4 पत्रों को यादृच्छिक रूप से 4 पतों वाले लिफाफों में रखने पर एक भी पत्र अपने सही लिफाफे में न जाने की प्रायिकता क्या होगी?",
+    "options_en": [
+      "1/4",
+      "9/16",
+      "3/8",
+      "1/2"
+    ],
+    "options_hi": [
+      "1/4",
+      "9/16",
+      "3/8",
+      "1/2"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Derangements D4 = 9 out of 4! = 24 permutations -> 9/24 = 3/8.",
+    "explanation_hi": "विस्थापन (Derangements) D4 = 9; कुल 4! = 24 => 9/24 = 3/8।",
+    "shortcut_en": "Derangements D4 = 9 out of 4! = 24 permutations -> 9/24 = 3/8.",
+    "shortcut_hi": "विस्थापन (Derangements) D4 = 9; कुल 4! = 24 => 9/24 = 3/8।",
+    "formula_text": "D4 = 9; P = 9/24",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Probability",
+    "topic_name": "Conditional Probability Dice Product Even",
+    "difficulty": "hard",
+    "question_en": "Two dice are thrown. Given that the two faces show DIFFERENT numbers, what is the probability that their sum is 6?",
+    "question_hi": "दो पासे फेंके गए। यह ज्ञात होने पर कि दोनों पासों पर अलग-अलग संख्याएं आई हैं, उनके योग के 6 होने की सप्रतिबंध प्रायिकता क्या है?",
+    "options_en": [
+      "2/15",
+      "5/36",
+      "1/6",
+      "1/9"
+    ],
+    "options_hi": [
+      "2/15",
+      "5/36",
+      "1/6",
+      "1/9"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Different outcomes = 36 - 6 = 30. Sum 6 with distinct digits: (1,5), (2,4), (4,2), (5,1) -> 4 outcomes (excludes (3,3)). P = 4/30 = 2/15.",
+    "explanation_hi": "भिन्न संख्या परिणाम = 30; योग 6 वाले भिन्न युग्म {(1,5),(2,4),(4,2),(5,1)} = 4 => 4/30 = 2/15।",
+    "shortcut_en": "Different outcomes = 36 - 6 = 30. Sum 6 with distinct digits: (1,5), (2,4), (4,2), (5,1) -> 4 outcomes (excludes (3,3)). P = 4/30 = 2/15.",
+    "shortcut_hi": "भिन्न संख्या परिणाम = 30; योग 6 वाले भिन्न युग्म {(1,5),(2,4),(4,2),(5,1)} = 4 => 4/30 = 2/15।",
+    "formula_text": "P(A|B) = 4/30",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Statistics",
+    "topic_name": "Effect of Linear Transform on Variance",
+    "difficulty": "hard",
+    "question_en": "For variable X, Mean(X) = 15 and SD(X) = 4. Define Y = 3X - 10. Find Mean(Y) and Variance(Y).",
+    "question_hi": "चर X का माध्य 15 व मानक विचलन 4 है। यदि Y = 3X - 10 हो, तो माध्य(Y) और प्रसरण(Y) क्रमशः क्या होंगे?",
+    "options_en": [
+      "Mean = 35, Variance = 12",
+      "Mean = 35, Variance = 144",
+      "Mean = 45, Variance = 144",
+      "Mean = 35, Variance = 48"
+    ],
+    "options_hi": [
+      "माध्य = 35, प्रसरण = 12",
+      "माध्य = 35, प्रसरण = 144",
+      "माध्य = 45, प्रसरण = 144",
+      "माध्य = 35, प्रसरण = 48"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Mean(Y) = 3(15) - 10 = 35. SD(Y) = 3×4 = 12 -> Variance(Y) = 12² = 144.",
+    "explanation_hi": "माध्य(Y) = 3(15) - 10 = 35; प्रसरण(Y) = 3² × 4² = 144।",
+    "shortcut_en": "Mean(Y) = 3(15) - 10 = 35. SD(Y) = 3×4 = 12 -> Variance(Y) = 12² = 144.",
+    "shortcut_hi": "माध्य(Y) = 3(15) - 10 = 35; प्रसरण(Y) = 3² × 4² = 144।",
+    "formula_text": "μ_Y = aμ_X+b; σ²_Y = a²σ²_X",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Probability",
+    "topic_name": "Three Cards Same Suit",
+    "difficulty": "hard",
+    "question_en": "Two cards are drawn together without replacement from a standard 52-card pack. Find the probability BOTH cards belong to the SAME suit.",
+    "question_hi": "52 पत्तों की गड्डी से एक साथ दो पत्ते निकालने पर दोनों के एक ही रंग-चिन्ह (Suit) के होने की प्रायिकता क्या है?",
+    "options_en": [
+      "1/4",
+      "4/17",
+      "12/51",
+      "3/17"
+    ],
+    "options_hi": [
+      "1/4",
+      "4/17",
+      "12/51",
+      "3/17"
+    ],
+    "correct_option": 1,
+    "explanation_en": "After picking any first card (prob 1), 12 of the remaining 51 cards share its suit -> 12/51 = 4/17.",
+    "explanation_hi": "पहले पत्ते के बाद शेष 51 में 12 पत्ते उसी सूट के होते हैं => 12/51 = 4/17।",
+    "shortcut_en": "After picking any first card (prob 1), 12 of the remaining 51 cards share its suit -> 12/51 = 4/17.",
+    "shortcut_hi": "पहले पत्ते के बाद शेष 51 में 12 पत्ते उसी सूट के होते हैं => 12/51 = 4/17।",
+    "formula_text": "12/51 = 4/17",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Statistics",
+    "topic_name": "Median & Mean of Transformed Observations",
+    "difficulty": "hard",
+    "question_en": "If the mean of numbers a, b, c, d is M, and a²+b²+c²+d² = 4M² + 48, find the Standard Deviation of {a, b, c, d}.",
+    "question_hi": "यदि चार संख्याओं a, b, c, d का माध्य M है तथा a²+b²+c²+d² = 4M² + 48 हो, तो इनका मानक विचलन क्या होगा?",
+    "options_en": [
+      "12",
+      "4√3",
+      "√6",
+      "2√3"
+    ],
+    "options_hi": [
+      "12",
+      "4√3",
+      "√6",
+      "2√3"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Variance = (Σx² / n) - Mean² = (4M² + 48)/4 - M² = 12 -> SD = √12 = 2√3.",
+    "explanation_hi": "प्रसरण = (Σx²/4) - M² = M² + 12 - M² = 12 => मानक विचलन = √12 = 2√3।",
+    "shortcut_en": "Variance = (Σx² / n) - Mean² = (4M² + 48)/4 - M² = 12 -> SD = √12 = 2√3.",
+    "shortcut_hi": "प्रसरण = (Σx²/4) - M² = M² + 12 - M² = 12 => मानक विचलन = √12 = 2√3।",
+    "formula_text": "σ = √(Σx²/n - μ²)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "gate-2026"
+    ]
+  }
+]

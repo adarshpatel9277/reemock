@@ -172,3 +172,16 @@
   - Updated `22` existing unattempted mocks and created `6` new Tier-2 / Paper-II / 2026 Full Mocks (`28` aligned Full Mocks + synced `exams.pattern_json` across all 22 exams while keeping the 4 attempted legacy mocks untouched).
   - Created `124` playable Even-Semester (`Sem 2, 4, 6`, `+2 / 0 neg`, `30 min`) bilingual MCQ slot tests (`Slot #001` across **75/75** University Even-Semester subjects + `Slot #002` across `49` high-pool subjects).
   - Live verified totals: `5,392` published unique questions | `25,943` `question_exam_map` rows | `863` total `mock_tests` (`725` competitive + `138` university) | `0` empty tests | `0` Hindi characters in `mock_tests.title`/`topic_name`.
+| 2026-12-15T20:41:58.215Z | `content/batches/batch-099.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`ssc-cgl`, `ssc-chsl`, `ssc-cpo`, `upsc-cds`) |
+| 2026-12-15T20:42:09.217Z | `content/batches/batch-100.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`rrb-ntpc`, `ssc-cgl`, `ssc-chsl`, `ssc-cpo`) |
+| 2026-12-15T20:42:15.214Z | `content/batches/batch-101.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`ssc-cgl`, `ssc-chsl`, `ssc-cpo`, `upsc-cds`) |
+| 2026-12-15T20:42:24.694Z | `content/batches/batch-102.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`gate-2026`, `rrb-ntpc`, `ssc-cgl`, `ssc-chsl`) |
+| 2026-12-15T20:42:32.339Z | `content/batches/batch-103.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`ssc-cgl`, `ssc-chsl`, `ssc-cpo`, `ssc-gd`) |
+| 2026-12-15T20:42:39.758Z | `content/batches/batch-104.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`ssc-cgl`, `ssc-chsl`, `ssc-cpo`, `ssc-gd`) |
+| 2026-12-15T20:42:48.071Z | `content/batches/batch-105.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`rrb-ntpc`, `ssc-cgl`, `ssc-chsl`, `ssc-cpo`) |
+| 2026-12-15T20:42:55.442Z | `content/batches/batch-106.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`ssc-cgl`, `ssc-chsl`, `ssc-cpo`, `ssc-gd`) |
+| 2026-12-15T20:43:02.386Z | `content/batches/batch-107.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`ssc-cgl`, `ssc-chsl`, `ssc-cpo`, `upsc-cds`) |
+| 2026-12-15T20:43:09.068Z | `content/batches/batch-108.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`gate-2026`, `ssc-cgl`, `ssc-chsl`, `upsssc-lekhpal`) |
+- **Milestone 2F — Checkpoint 1 COMPLETE (`Batches #099–#108`, `+500` Qs -> `5,892` Live Unique Questions)**:
+  - Covered SSC Tier-1/2 Geometry, Mensuration 2D/3D, Trigonometry, Algebra, Statistics & Probability, Tier-2 Arithmetic, Verbal/Analytical/Spatial Reasoning, English Comprehension/Voice/Cloze/Vocabulary, and Tier-2 Computer Proficiency.
+  - Added `+2,000` `#17 question_exam_map` rows (`27,943` total) and ran `build-tests-from-bank.mjs` (`ssc-cgl`, `ssc-chsl`). Verified `TS_FILES_FOUND=0` and `npx eslint src` clean. Live `mock_tests`: `864`.
