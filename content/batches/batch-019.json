@@ -1,0 +1,1802 @@
+[
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Computer Fundamentals",
+    "topic_name": "Input & Output Devices",
+    "difficulty": "easy",
+    "question_en": "Which input device reads special characters printed in magnetic ink on the bottom of bank cheques?",
+    "question_hi": "बैंक चेक के निचले हिस्से में चुंबकीय स्याही से मुद्रित विशेष अक्षरों को पढ़ने के लिए किस इनपुट डिवाइस का उपयोग किया जाता है?",
+    "options_en": [
+      "OMR",
+      "MICR (Magnetic Ink Character Recognition)",
+      "OCR",
+      "Bar Code Reader"
+    ],
+    "options_hi": [
+      "OMR",
+      "MICR (मैग्नेटिक इंक कैरेक्टर रिकॉग्निशन)",
+      "OCR",
+      "बारकोड रीडर"
+    ],
+    "correct_option": 1,
+    "explanation_en": "MICR reads cheque routing numbers printed with iron oxide magnetic ink accurately and quickly.",
+    "explanation_hi": "बैंकिंग चेक के नीचे अंकित चुंबकीय कोड को पढ़ने के लिए MICR का प्रयोग किया जाता है।",
+    "shortcut_en": "IT Key Concept: MICR (Magnetic Ink Character Recognition).",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: MICR (मैग्नेटिक इंक कैरेक्टर रिकॉग्निशन)।",
+    "formula_text": "Computer Fundamentals — Input & Output Devices",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Computer Fundamentals",
+    "topic_name": "Memory Units",
+    "difficulty": "easy",
+    "question_en": "How many bytes equal exactly 1 Kilobyte (KB) in binary computer memory addressing?",
+    "question_hi": "द्विआधारी (Binary) कंप्यूटर मेमोरी मापन में 1 किलोबाइट (KB) कितने बाइट के बराबर होता है?",
+    "options_en": [
+      "1,024 bytes",
+      "1,000 bytes",
+      "512 bytes",
+      "2,048 bytes"
+    ],
+    "options_hi": [
+      "1,024 बाइट्स",
+      "1,000 बाइट्स",
+      "512 बाइट्स",
+      "2,048 बाइट्स"
+    ],
+    "correct_option": 0,
+    "explanation_en": "1 KB = 2¹⁰ bytes = 1,024 bytes; 1 MB = 1,024 KB.",
+    "explanation_hi": "बाइनरी मेमोरी में 1 KB = 2¹⁰ = 1,024 बाइट्स होते हैं।",
+    "shortcut_en": "IT Key Concept: 1,024 bytes.",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: 1,024 बाइट्स।",
+    "formula_text": "Computer Fundamentals — Memory Units",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Computer Fundamentals",
+    "topic_name": "CPU & ALU",
+    "difficulty": "easy",
+    "question_en": "Which component of the Central Processing Unit (CPU) performs arithmetic calculations (+, −, ×, ÷) and logical comparisons (>, <, =)?",
+    "question_hi": "सेंट्रल प्रोसेसिंग यूनिट (CPU) का कौन-सा भाग अंकगणितीय गणनाएँ और तार्किक तुलनाएँ करता है?",
+    "options_en": [
+      "Control Unit (CU)",
+      "Cache Memory",
+      "Arithmetic Logic Unit (ALU)",
+      "EEPROM"
+    ],
+    "options_hi": [
+      "कंट्रोल यूनिट (CU)",
+      "कैश मेमोरी",
+      "अंकगणितीय तर्क इकाई (ALU)",
+      "EEPROM"
+    ],
+    "correct_option": 2,
+    "explanation_en": "The ALU executes mathematical and logical operations while the Control Unit directs instruction flow.",
+    "explanation_hi": "ALU सभी गणितीय और तार्किक संक्रियाएँ करता है, जबकि CU निर्देशों का नियंत्रण करता है।",
+    "shortcut_en": "IT Key Concept: Arithmetic Logic Unit (ALU).",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: अंकगणितीय तर्क इकाई (ALU)।",
+    "formula_text": "Computer Fundamentals — CPU & ALU",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "MS Office & Shortcuts",
+    "topic_name": "MS Word",
+    "difficulty": "easy",
+    "question_en": "In Microsoft Word on Windows, which keyboard shortcut selects ALL content in the active document?",
+    "question_hi": "विंडोज पर MS Word में पूरे दस्तावेज की संपूर्ण सामग्री को एक साथ चुनने (Select All) की शॉर्टकट कुंजी क्या है?",
+    "options_en": [
+      "Ctrl + S",
+      "Ctrl + X",
+      "Ctrl + E",
+      "Ctrl + A"
+    ],
+    "options_hi": [
+      "Ctrl + S",
+      "Ctrl + X",
+      "Ctrl + E",
+      "Ctrl + A"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Ctrl+A selects all; Ctrl+E centers text; Ctrl+S saves.",
+    "explanation_hi": "Ctrl + A से पूरा डॉक्यूमेंट Select होता है (Ctrl + E केंद्र संरेखण और Ctrl + S सेव के लिए है)।",
+    "shortcut_en": "IT Key Concept: Ctrl + A.",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: Ctrl + A।",
+    "formula_text": "MS Office & Shortcuts — MS Word",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "MS Office & Shortcuts",
+    "topic_name": "MS Excel",
+    "difficulty": "easy",
+    "question_en": "Every mathematical formula or function typed inside a Microsoft Excel cell MUST begin with which symbol?",
+    "question_hi": "MS Excel के किसी सेल में कोई भी सूत्र (Formula) या फंक्शन लिखने की शुरुआत किस चिह्न से होना अनिवार्य है?",
+    "options_en": [
+      "# (Hash)",
+      "= (Equals sign)",
+      "@ (At symbol)",
+      "$ (Dollar)"
+    ],
+    "options_hi": [
+      "# (हैश)",
+      "= (बराबर का चिह्न)",
+      "@ (ऐट)",
+      "$ (डॉलर)"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Formulas in Excel begin with \"=\", e.g., =SUM(A1:A10).",
+    "explanation_hi": "एक्सेल में सभी फॉर्मूले \"=\" चिह्न से शुरू होते हैं।",
+    "shortcut_en": "IT Key Concept: = (Equals sign).",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: = (बराबर का चिह्न)।",
+    "formula_text": "MS Office & Shortcuts — MS Excel",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "MS Office & Shortcuts",
+    "topic_name": "MS PowerPoint",
+    "difficulty": "easy",
+    "question_en": "Which function key starts the Slide Show directly from the very first slide in Microsoft PowerPoint?",
+    "question_hi": "MS PowerPoint में पहली स्लाइड से सीधे स्लाइड शो (Slide Show) प्रारंभ करने के लिए किस फंक्शन कुंजी का उपयोग किया जाता है?",
+    "options_en": [
+      "F5",
+      "F1",
+      "F7",
+      "F11"
+    ],
+    "options_hi": [
+      "F5",
+      "F1",
+      "F7",
+      "F11"
+    ],
+    "correct_option": 0,
+    "explanation_en": "F5 begins the presentation from Slide 1; Shift + F5 starts from the current slide.",
+    "explanation_hi": "F5 पहली स्लाइड से और Shift + F5 वर्तमान स्लाइड से स्लाइड शो शुरू करता है।",
+    "shortcut_en": "IT Key Concept: F5.",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: F5।",
+    "formula_text": "MS Office & Shortcuts — MS PowerPoint",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Computer Fundamentals",
+    "topic_name": "Operating Systems",
+    "difficulty": "easy",
+    "question_en": "What is the core component of an operating system that manages CPU scheduling, memory, and hardware interrupts directly?",
+    "question_hi": "किसी ऑपरेटिंग सिस्टम का मुख्य केंद्रीय भाग कौन-सा है जो सीधे CPU, मेमोरी और हार्डवेयर संसाधनों का प्रबंधन करता है?",
+    "options_en": [
+      "Compiler",
+      "Browser",
+      "Spreadsheet",
+      "Kernel"
+    ],
+    "options_hi": [
+      "कंपाइलर",
+      "ब्राउजर",
+      "स्प्रेडशीट",
+      "कर्नेल (Kernel)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "The Kernel bridges hardware and user-space applications in OS architecture.",
+    "explanation_hi": "कर्नेल (Kernel) हार्डवेयर और एप्लिकेशन सॉफ्टवेयर के बीच मुख्य सेतु का कार्य करता है।",
+    "shortcut_en": "IT Key Concept: Kernel.",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: कर्नेल (Kernel)।",
+    "formula_text": "Computer Fundamentals — Operating Systems",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Internet & Networking",
+    "topic_name": "Web Browsers",
+    "difficulty": "easy",
+    "question_en": "Which keyboard shortcut opens a New Incognito / Private browsing tab in Google Chrome?",
+    "question_hi": "Google Chrome में नया Incognito (प्राइवेट) ब्राउजिंग विंडो खोलने की शॉर्टकट कुंजी क्या है?",
+    "options_en": [
+      "Ctrl + T",
+      "Ctrl + Shift + N",
+      "Ctrl + Shift + T",
+      "Ctrl + H"
+    ],
+    "options_hi": [
+      "Ctrl + T",
+      "Ctrl + Shift + N",
+      "Ctrl + Shift + T",
+      "Ctrl + H"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Ctrl+Shift+N opens Incognito; Ctrl+Shift+T reopens the last closed tab; Ctrl+H opens History.",
+    "explanation_hi": "Ctrl + Shift + N से गुप्त (Incognito) विंडो खुलती है, Ctrl + H से हिस्ट्री।",
+    "shortcut_en": "IT Key Concept: Ctrl + Shift + N.",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: Ctrl + Shift + N।",
+    "formula_text": "Internet & Networking — Web Browsers",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Computer Fundamentals",
+    "topic_name": "Number Systems",
+    "difficulty": "moderate",
+    "question_en": "Convert the decimal number 45 into its 8-bit / standard binary representation:",
+    "question_hi": "दशमलव संख्या 45 का द्विआधारी (Binary) समतुल्य क्या होगा?",
+    "options_en": [
+      "101011",
+      "110101",
+      "101101",
+      "100111"
+    ],
+    "options_hi": [
+      "101011",
+      "110101",
+      "101101",
+      "100111"
+    ],
+    "correct_option": 2,
+    "explanation_en": "45 = 32 + 8 + 4 + 1 = 1×2⁵ + 0×2⁴ + 1×2³ + 1×2² + 0×2¹ + 1×2⁰ = (101101)₂.",
+    "explanation_hi": "45 = 32 + 8 + 4 + 1, अतः द्विआधारी मान (101101)₂ है।",
+    "shortcut_en": "IT Key Concept: 101101.",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: 101101।",
+    "formula_text": "Computer Fundamentals — Number Systems",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Computer Fundamentals",
+    "topic_name": "Memory Hierarchy",
+    "difficulty": "moderate",
+    "question_en": "Among CPU Registers, L1 Cache, DRAM (RAM), and SSD, which storage tier provides the FASTEST access time for the processor?",
+    "question_hi": "CPU रजिस्टर, L1 कैश, RAM और SSD में से प्रोसेसर को डेटा तक सबसे तेज पहुँच (Fastest Access Time) कौन प्रदान करता है?",
+    "options_en": [
+      "CPU Registers",
+      "L1 Cache",
+      "DDR5 RAM",
+      "NVMe SSD"
+    ],
+    "options_hi": [
+      "CPU रजिस्टर",
+      "L1 कैश",
+      "DDR5 RAM",
+      "NVMe SSD"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Speed order fastest-to-slowest: Registers > L1/L2/L3 Cache > Main Memory (RAM) > Secondary Storage (SSD/HDD).",
+    "explanation_hi": "गति क्रम: CPU रजिस्टर > कैश मेमोरी > मुख्य मेमोरी (RAM) > सेकेंडरी स्टोरेज (SSD/HDD)।",
+    "shortcut_en": "IT Key Concept: CPU Registers.",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: CPU रजिस्टर।",
+    "formula_text": "Computer Fundamentals — Memory Hierarchy",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Computer Fundamentals",
+    "topic_name": "Firmware & Booting",
+    "difficulty": "moderate",
+    "question_en": "What is the first diagnostic program stored on ROM/Flash that runs immediately when a computer is powered on to test hardware components?",
+    "question_hi": "कंप्यूटर चालू करते ही हार्डवेयर घटकों की जांच के लिए ROM/फ़्लैश से सबसे पहले चलने वाला नैदानिक परीक्षण क्या कहलाता है?",
+    "options_en": [
+      "DNS Lookup",
+      "Defragmentation",
+      "POST (Power-On Self-Test)",
+      "Page Fault"
+    ],
+    "options_hi": [
+      "DNS लुकअप",
+      "डीफ्रेगमेंटेशन",
+      "POST (पावर-ऑन सेल्फ-टेस्ट)",
+      "पेज फॉल्ट"
+    ],
+    "correct_option": 2,
+    "explanation_en": "During booting, BIOS/UEFI executes POST before loading the OS bootloader.",
+    "explanation_hi": "बूटिंग के दौरान BIOS/UEFI सबसे पहले POST द्वारा सभी हार्डवेयर की जांच करता है।",
+    "shortcut_en": "IT Key Concept: POST (Power-On Self-Test).",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: POST (पावर-ऑन सेल्फ-टेस्ट)।",
+    "formula_text": "Computer Fundamentals — Firmware & Booting",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "MS Office & Shortcuts",
+    "topic_name": "MS Word Spelling",
+    "difficulty": "moderate",
+    "question_en": "Which function key launches Spelling & Grammar check directly in Microsoft Word and PowerPoint?",
+    "question_hi": "MS Word और PowerPoint में स्पेलिंग एवं ग्रामर (Spelling & Grammar) जांचने के लिए किस फंक्शन कुंजी का प्रयोग होता है?",
+    "options_en": [
+      "F2",
+      "F4",
+      "F7",
+      "F9"
+    ],
+    "options_hi": [
+      "F2",
+      "F4",
+      "F7",
+      "F9"
+    ],
+    "correct_option": 2,
+    "explanation_en": "F7 opens Spelling & Grammar; F2 renames files/edits Excel cells.",
+    "explanation_hi": "F7 से Spelling & Grammar चेक खुलता है (जबकि F2 से Excel सेल एडिट या फ़ाइल रीनेम होती है)।",
+    "shortcut_en": "IT Key Concept: F7.",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: F7।",
+    "formula_text": "MS Office & Shortcuts — MS Word Spelling",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "MS Office & Shortcuts",
+    "topic_name": "MS Excel Functions",
+    "difficulty": "moderate",
+    "question_en": "In Microsoft Excel, what does the formula =COUNT(10, \"ReeMock\", 25, TRUE) or =COUNTA(A1:A5) count — specifically, what does COUNT(range) include?",
+    "question_hi": "MS Excel में =COUNT() फ़ंक्शन केवल किस प्रकार की प्रविष्टियों वाले सेल की गिनती करता है?",
+    "options_en": [
+      "Only cells containing numeric values",
+      "All non-empty cells including text",
+      "Only blank empty cells",
+      "Only cells with error codes"
+    ],
+    "options_hi": [
+      "केवल संख्यात्मक मान (Numeric Values) वाले सेल",
+      "पाठ सहित सभी गैर-रिक्त सेल",
+      "केवल खाली सेल",
+      "केवल त्रुटि वाले सेल"
+    ],
+    "correct_option": 0,
+    "explanation_en": "COUNT() counts only numbers; COUNTA() counts all non-empty cells (text + numbers); COUNTBLANK() counts empty cells.",
+    "explanation_hi": "COUNT() केवल संख्याओं की गिनती करता है, जबकि COUNTA() सभी भरे हुए (टेक्स्ट व संख्या) सेलों को गिनता है।",
+    "shortcut_en": "IT Key Concept: Only cells containing numeric values.",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: केवल संख्यात्मक मान (Numeric Values) वाले सेल।",
+    "formula_text": "MS Office & Shortcuts — MS Excel Functions",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Computer Fundamentals",
+    "topic_name": "Language Translators",
+    "difficulty": "moderate",
+    "question_en": "Which translator converts the ENTIRE high-level language source code file into machine code before execution and generates an executable file?",
+    "question_hi": "कौन-सा अनुवादक पूरे हाई-लेवल सोर्स कोड को एक साथ मशीन कोड में बदलता है और निष्पादन योग्य (Executable) फ़ाइल बनाता है?",
+    "options_en": [
+      "Interpreter",
+      "Compiler",
+      "Assembler",
+      "Linker Only"
+    ],
+    "options_hi": [
+      "इंटरप्रेटर (Interpreter)",
+      "कंपाइलर (Compiler)",
+      "असेंबलर",
+      "लिंकर"
+    ],
+    "correct_option": 1,
+    "explanation_en": "A Compiler translates the entire program at once (C, C++), whereas an Interpreter translates line-by-line (Python).",
+    "explanation_hi": "कंपाइलर पूरे प्रोग्राम को एक साथ अनुवादित करता है, जबकि इंटरप्रेटर लाइन-दर-लाइन निष्पादित करता है।",
+    "shortcut_en": "IT Key Concept: Compiler.",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: कंपाइलर (Compiler)।",
+    "formula_text": "Computer Fundamentals — Language Translators",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Internet & Networking",
+    "topic_name": "OSI Model",
+    "difficulty": "moderate",
+    "question_en": "In the 7-layer OSI Networking Model, at which layer does a Network Router operate to forward IP packets across networks?",
+    "question_hi": "7-परतीय OSI नेटवर्किंग मॉडल में नेटवर्किंग \"राउटर\" (Router) किस परत पर कार्य करके IP पैकेट अग्रेषित करता है?",
+    "options_en": [
+      "Layer 1 — Physical Layer",
+      "Layer 2 — Data Link Layer",
+      "Layer 7 — Application Layer",
+      "Layer 3 — Network Layer"
+    ],
+    "options_hi": [
+      "लेयर 1 — फिजिकल लेयर",
+      "लेयर 2 — डेटा लिंक लेयर",
+      "लेयर 7 — एप्लिकेशन लेयर",
+      "लेयर 3 — नेटवर्क लेयर (Network Layer)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Routers operate at Layer 3 (IP addressing); Switches/Bridges operate at Layer 2 (MAC addresses); Hubs/Repeaters at Layer 1.",
+    "explanation_hi": "राउटर लेयर 3 (नेटवर्क लेयर / IP), स्विच लेयर 2 (MAC) और हब लेयर 1 पर कार्य करते हैं।",
+    "shortcut_en": "IT Key Concept: Layer 3 — Network Layer.",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: लेयर 3 — नेटवर्क लेयर (Network Layer)।",
+    "formula_text": "Internet & Networking — OSI Model",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Internet & Networking",
+    "topic_name": "IPv4 Addressing",
+    "difficulty": "moderate",
+    "question_en": "How many bits long is a standard IPv4 Internet address (e.g., 192.168.1.1)?",
+    "question_hi": "एक मानक IPv4 इंटरनेट पता (जैसे 192.168.1.1) कुल कितने बिट्स लंबा होता है?",
+    "options_en": [
+      "16 bits",
+      "64 bits",
+      "32 bits",
+      "128 bits"
+    ],
+    "options_hi": [
+      "16 बिट्स",
+      "64 बिट्स",
+      "32 बिट्स",
+      "128 बिट्स"
+    ],
+    "correct_option": 2,
+    "explanation_en": "IPv4 uses 32 bits (four 8-bit octets); IPv6 uses 128 bits.",
+    "explanation_hi": "IPv4 में 32 बिट्स (चार 8-बिट भाग) और IPv6 में 128 बिट्स होते हैं।",
+    "shortcut_en": "IT Key Concept: 32 bits.",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: 32 बिट्स।",
+    "formula_text": "Internet & Networking — IPv4 Addressing",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Internet & Networking",
+    "topic_name": "Ports & Protocols",
+    "difficulty": "moderate",
+    "question_en": "Which protocol securely encrypts web traffic between a browser and server over Port 443?",
+    "question_hi": "पोर्ट 443 (Port 443) पर ब्राउज़र और सर्वर के बीच वेब ट्रैफ़िक को सुरक्षित एन्क्रिप्ट करने के लिए किस प्रोटोकॉल का उपयोग होता है?",
+    "options_en": [
+      "FTP",
+      "HTTPS (HTTP over TLS/SSL)",
+      "SMTP",
+      "Telnet"
+    ],
+    "options_hi": [
+      "FTP",
+      "HTTPS (HTTP ओवर TLS/SSL)",
+      "SMTP",
+      "Telnet"
+    ],
+    "correct_option": 1,
+    "explanation_en": "HTTPS secures HTTP with TLS encryption on port 443 (unencrypted HTTP uses port 80).",
+    "explanation_hi": "HTTPS पोर्ट 443 पर TLS एन्क्रिप्शन के साथ सुरक्षित संचार प्रदान करता है (HTTP पोर्ट 80 उपयोग करता है)।",
+    "shortcut_en": "IT Key Concept: HTTPS (HTTP over TLS/SSL).",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: HTTPS (HTTP ओवर TLS/SSL)।",
+    "formula_text": "Internet & Networking — Ports & Protocols",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Internet & Networking",
+    "topic_name": "Email Protocols",
+    "difficulty": "moderate",
+    "question_en": "Which protocol is used primarily to SEND outgoing emails from a mail client to an email server?",
+    "question_hi": "ईमेल क्लाइंट से ईमेल सर्वर पर आउटगोइंग ईमेल भेजने (Send) के लिए किस प्रोटोकॉल का उपयोग किया जाता है?",
+    "options_en": [
+      "POP3",
+      "IMAP",
+      "ICMP",
+      "SMTP (Simple Mail Transfer Protocol)"
+    ],
+    "options_hi": [
+      "POP3",
+      "IMAP",
+      "ICMP",
+      "SMTP (सिंपल मेल ट्रांसफर प्रोटोकॉल)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "SMTP sends mail; POP3 and IMAP retrieve/sync incoming mail.",
+    "explanation_hi": "ईमेल भेजने के लिए SMTP और प्राप्त करने के लिए POP3 / IMAP का उपयोग होता है।",
+    "shortcut_en": "IT Key Concept: SMTP (Simple Mail Transfer Protocol).",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: SMTP (सिंपल मेल ट्रांसफर प्रोटोकॉल)।",
+    "formula_text": "Internet & Networking — Email Protocols",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Internet & Networking",
+    "topic_name": "Networking Hardware",
+    "difficulty": "moderate",
+    "question_en": "What is the length of a standard hardware MAC (Media Access Control) address burned into a Network Interface Card?",
+    "question_hi": "नेटवर्क इंटरफ़ेस कार्ड (NIC) में अंकित मानक MAC पते की लंबाई कितनी होती है?",
+    "options_en": [
+      "48 bits (6 bytes, hexadecimal)",
+      "32 bits",
+      "64 bits",
+      "128 bits"
+    ],
+    "options_hi": [
+      "48 बिट्स (6 बाइट्स, हेक्साडेसिमल)",
+      "32 बिट्स",
+      "64 बिट्स",
+      "128 बिट्स"
+    ],
+    "correct_option": 0,
+    "explanation_en": "A MAC address is a 48-bit unique physical identifier written as six pairs of hex digits (e.g., 00:1A:2B:3C:4D:5E).",
+    "explanation_hi": "MAC पता 48-बिट (6 बाइट) का अद्वितीय भौतिक पता होता है।",
+    "shortcut_en": "IT Key Concept: 48 bits (6 bytes, hexadecimal).",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: 48 बिट्स (6 बाइट्स, हेक्साडेसिमल)।",
+    "formula_text": "Internet & Networking — Networking Hardware",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Cybersecurity & Cloud",
+    "topic_name": "Malware Types",
+    "difficulty": "moderate",
+    "question_en": "Which category of malicious software encrypts all files on a victim's computer and demands money for the decryption key?",
+    "question_hi": "कौन-सा दुर्भावनापूर्ण सॉफ्टवेयर पीड़ित के कंप्यूटर की सभी फाइलों को एन्क्रिप्ट कर देता है और डिक्रिप्शन कुंजी के बदले पैसे की मांग करता है?",
+    "options_en": [
+      "Adware",
+      "Ransomware",
+      "Keylogger",
+      "Rootkit Only"
+    ],
+    "options_hi": [
+      "एडवेयर",
+      "रैनसमवेयर (Ransomware)",
+      "कीलॉगर",
+      "केवल रूटकिट"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Ransomware (e.g., WannaCry) locks data via encryption until a ransom is paid.",
+    "explanation_hi": "रैनसमवेयर डेटा को एन्क्रिप्ट करके लॉक कर देता है और फिरौती मांगता है।",
+    "shortcut_en": "IT Key Concept: Ransomware.",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: रैनसमवेयर (Ransomware)।",
+    "formula_text": "Cybersecurity & Cloud — Malware Types",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Cybersecurity & Cloud",
+    "topic_name": "Phishing & Social Engineering",
+    "difficulty": "hard",
+    "question_en": "Attempting to steal banking passwords or OTPs by sending fraudulent SMS messages posing as a trusted bank is specifically called:",
+    "question_hi": "किसी विश्वसनीय बैंक का रूप धारण करके धोखाधड़ी वाले SMS भेजकर पासवर्ड या OTP चुराने के प्रयास को विशेष रूप से क्या कहा जाता है?",
+    "options_en": [
+      "Vishing",
+      "Pharming",
+      "Watering Hole",
+      "Smishing"
+    ],
+    "options_hi": [
+      "विशिंग (Vishing)",
+      "फार्मिंग",
+      "वाटरिंग होल",
+      "स्मिशिंग (Smishing — SMS Phishing)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Smishing = SMS phishing; Vishing = Voice/phone call phishing; Email phishing targets inboxes.",
+    "explanation_hi": "SMS के माध्यम से फिशिंग \"स्मिशिंग\" और फोन कॉल द्वारा फिशिंग \"विशिंग\" कहलाती है।",
+    "shortcut_en": "IT Key Concept: Smishing.",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: स्मिशिंग (Smishing — SMS Phishing)।",
+    "formula_text": "Cybersecurity & Cloud — Phishing & Social Engineering",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Computer Fundamentals",
+    "topic_name": "Logic Gates",
+    "difficulty": "hard",
+    "question_en": "Which two digital logic gates are individually called \"Universal Gates\" because any Boolean function or other gate can be constructed solely from them?",
+    "question_hi": "किन दो लॉजिक गेट्स को \"सार्वत्रिक गेट\" (Universal Gates) कहा जाता है क्योंकि इनसे कोई भी अन्य लॉजिक गेट बनाया जा सकता है?",
+    "options_en": [
+      "NAND and NOR gates",
+      "AND and OR gates",
+      "XOR and XNOR gates",
+      "NOT and Buffer gates"
+    ],
+    "options_hi": [
+      "NAND और NOR गेट",
+      "AND और OR गेट",
+      "XOR और XNOR गेट",
+      "NOT और बफर गेट"
+    ],
+    "correct_option": 0,
+    "explanation_en": "NAND and NOR are functionally complete universal gates used in digital VLSI design.",
+    "explanation_hi": "NAND और NOR को सार्वत्रिक गेट कहा जाता है क्योंकि इनसे AND, OR, NOT आदि सभी गेट बनाए जा सकते हैं।",
+    "shortcut_en": "IT Key Concept: NAND and NOR gates.",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: NAND और NOR गेट।",
+    "formula_text": "Computer Fundamentals — Logic Gates",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Internet & Networking",
+    "topic_name": "DNS & IP Resolution",
+    "difficulty": "hard",
+    "question_en": "Which protocol automatically resolves an IP address on a Local Area Network into its corresponding physical MAC address?",
+    "question_hi": "लोकल एरिया नेटवर्क (LAN) में किसी IP पते से संबंधित भौतिक MAC पता स्वतः खोजने के लिए किस प्रोटोकॉल का उपयोग होता है?",
+    "options_en": [
+      "DNS (Domain Name System)",
+      "ARP (Address Resolution Protocol)",
+      "DHCP (Dynamic Host Configuration Protocol)",
+      "NTP (Network Time Protocol)"
+    ],
+    "options_hi": [
+      "DNS",
+      "ARP (एड्रेस रेजोल्यूशन प्रोटोकॉल)",
+      "DHCP",
+      "NTP"
+    ],
+    "correct_option": 1,
+    "explanation_en": "ARP maps IP -> MAC address on a LAN; DNS maps domain name -> IP; DHCP assigns dynamic IPs.",
+    "explanation_hi": "ARP नेटवर्क में IP पते के सापेक्ष MAC पता खोजता है (DNS डोमेन नेम को IP में बदलता है)।",
+    "shortcut_en": "IT Key Concept: ARP (Address Resolution Protocol).",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: ARP (एड्रेस रेजोल्यूशन प्रोटोकॉल)।",
+    "formula_text": "Internet & Networking — DNS & IP Resolution",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Cybersecurity & Cloud",
+    "topic_name": "Cryptography",
+    "difficulty": "hard",
+    "question_en": "In Asymmetric (Public-Key) Cryptography such as RSA, which key MUST the recipient use to DECRYPT a confidential message encrypted with their Public Key?",
+    "question_hi": "RSA जैसी असममित (Public-Key) क्रिप्टोग्राफी में, प्राप्तकर्ता अपनी पब्लिक कुंजी से एन्क्रिप्ट किए गए गुप्त संदेश को डिक्रिप्ट करने के लिए किस कुंजी का उपयोग करता है?",
+    "options_en": [
+      "Sender's Public Key",
+      "Recipient's Public Key again",
+      "Recipient's own Private Key",
+      "Symmetric Session Salt Only"
+    ],
+    "options_hi": [
+      "प्रेषक की पब्लिक कुंजी",
+      "प्राप्तकर्ता की पब्लिक कुंजी पुनः",
+      "प्राप्तकर्ता की अपनी प्राइवेट कुंजी (Private Key)",
+      "केवल सममित सॉल्ट"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Data encrypted with Receiver's Public Key can ONLY be decrypted by the matching Receiver's Private Key.",
+    "explanation_hi": "सार्वजनिक कुंजी से एन्क्रिप्ट डेटा को केवल संबंधित उपयोगकर्ता की निजी (Private) कुंजी से ही डिक्रिप्ट किया जा सकता है।",
+    "shortcut_en": "IT Key Concept: Recipient's own Private Key.",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: प्राप्तकर्ता की अपनी प्राइवेट कुंजी (Private Key)।",
+    "formula_text": "Cybersecurity & Cloud — Cryptography",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Computer Fundamentals",
+    "topic_name": "DBMS & SQL",
+    "difficulty": "hard",
+    "question_en": "In Relational Database Management Systems (RDBMS), which SQL constraint ensures that every value in a column exists in the referenced Primary Key of another table (maintaining Referential Integrity)?",
+    "question_hi": "रिलेशनल डेटाबेस (RDBMS) में कौन-सा SQL नियम (Constraint) यह सुनिश्चित करता है कि एक तालिका के स्तंभ का मान दूसरी तालिका की Primary Key से मेल खाए?",
+    "options_en": [
+      "UNIQUE",
+      "CHECK",
+      "NOT NULL",
+      "FOREIGN KEY"
+    ],
+    "options_hi": [
+      "UNIQUE",
+      "CHECK",
+      "NOT NULL",
+      "FOREIGN KEY"
+    ],
+    "correct_option": 3,
+    "explanation_en": "FOREIGN KEY enforces referential integrity across linked tables.",
+    "explanation_hi": "FOREIGN KEY दो तालिकाओं के बीच संदर्भात्मक अखंडता (Referential Integrity) बनाए रखता है।",
+    "shortcut_en": "IT Key Concept: FOREIGN KEY.",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: FOREIGN KEY।",
+    "formula_text": "Computer Fundamentals — DBMS & SQL",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Computer Fundamentals",
+    "topic_name": "File Extensions",
+    "difficulty": "easy",
+    "question_en": "What is the default file extension of documents saved in modern Microsoft Word (2007 and later)?",
+    "question_hi": "आधुनिक MS Word (2007 और उसके बाद के संस्करणों) में सहेजे गए दस्तावेज का डिफ़ॉल्ट फ़ाइल एक्सटेंशन क्या होता है?",
+    "options_en": [
+      ".xlsx",
+      ".docx",
+      ".pptx",
+      ".pdfx"
+    ],
+    "options_hi": [
+      ".xlsx",
+      ".docx",
+      ".pptx",
+      ".pdfx"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Word uses .docx, Excel uses .xlsx, and PowerPoint uses .pptx (Office Open XML standards).",
+    "explanation_hi": "MS Word का .docx, Excel का .xlsx और PowerPoint का .pptx डिफ़ॉल्ट एक्सटेंशन होता है।",
+    "shortcut_en": "IT Key Concept: .docx.",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: .docx।",
+    "formula_text": "Computer Fundamentals — File Extensions",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Computer Fundamentals",
+    "topic_name": "URL & Domain",
+    "difficulty": "easy",
+    "question_en": "What does \"URL\" stand for in web browsing?",
+    "question_hi": "वेब ब्राउजिंग के संदर्भ में \"URL\" का पूर्ण रूप क्या है?",
+    "options_en": [
+      "Uniform Resource Locator",
+      "Universal Reference Link",
+      "Unified Routing Layer",
+      "User Retrieval Line"
+    ],
+    "options_hi": [
+      "यूनिफॉर्म रिसोर्स लोकेटर (Uniform Resource Locator)",
+      "यूनिवर्सल रेफरेंस लिंक",
+      "यूनिफाइड रूटिंग लेयर",
+      "यूजर रिट्रीवल लाइन"
+    ],
+    "correct_option": 0,
+    "explanation_en": "URL stands for Uniform Resource Locator—the web address of a resource on the Internet.",
+    "explanation_hi": "URL का पूर्ण रूप Uniform Resource Locator है।",
+    "shortcut_en": "IT Key Concept: Uniform Resource Locator.",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: यूनिफॉर्म रिसोर्स लोकेटर (Uniform Resource Locator)।",
+    "formula_text": "Computer Fundamentals — URL & Domain",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "MS Office & Shortcuts",
+    "topic_name": "Copy & Paste",
+    "difficulty": "easy",
+    "question_en": "Which keyboard shortcut UNDOES the last action performed in Windows applications?",
+    "question_hi": "विंडोज एप्लिकेशन में अंतिम किए गए कार्य को पूर्ववत (Undo) करने की शॉर्टकट कुंजी क्या है?",
+    "options_en": [
+      "Ctrl + Y",
+      "Ctrl + V",
+      "Ctrl + W",
+      "Ctrl + Z"
+    ],
+    "options_hi": [
+      "Ctrl + Y",
+      "Ctrl + V",
+      "Ctrl + W",
+      "Ctrl + Z"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Ctrl+Z performs Undo, while Ctrl+Y performs Redo.",
+    "explanation_hi": "Ctrl + Z से Undo और Ctrl + Y से Redo किया जाता है।",
+    "shortcut_en": "IT Key Concept: Ctrl + Z.",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: Ctrl + Z।",
+    "formula_text": "MS Office & Shortcuts — Copy & Paste",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Computer Fundamentals",
+    "topic_name": "Volatile Memory",
+    "difficulty": "easy",
+    "question_en": "Why is RAM (Random Access Memory) classified as \"Volatile Memory\"?",
+    "question_hi": "RAM को \"वोलाटाइल मेमोरी\" (Volatile Memory) क्यों कहा जाता है?",
+    "options_en": [
+      "It permanently burns data onto laser discs",
+      "It cannot be overwritten once manufactured",
+      "Its stored data is lost as soon as power is turned off",
+      "It operates without electricity"
+    ],
+    "options_hi": [
+      "यह डेटा को स्थायी रूप से लेजर डिस्क पर लिखती है",
+      "इसे कभी बदला नहीं जा सकता",
+      "बिजली बंद होते ही इसमें संग्रहीत डेटा नष्ट हो जाता है",
+      "यह बिना बिजली के चलती है"
+    ],
+    "correct_option": 2,
+    "explanation_en": "RAM loses its contents on power off; ROM, SSD, and HDD are non-volatile.",
+    "explanation_hi": "पावर बंद होने पर RAM का डेटा मिट जाता है, इसलिए इसे अस्थायी (Volatile) मेमोरी कहते हैं।",
+    "shortcut_en": "IT Key Concept: Its stored data is lost as soon as power is turned off.",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: बिजली बंद होते ही इसमें संग्रहीत डेटा नष्ट हो जाता है।",
+    "formula_text": "Computer Fundamentals — Volatile Memory",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Computer Fundamentals",
+    "topic_name": "Generations of Computers",
+    "difficulty": "easy",
+    "question_en": "First-generation electronic computers (such as ENIAC and UNIVAC) relied on which core switching component?",
+    "question_hi": "प्रथम पीढ़ी के इलेक्ट्रॉनिक कंप्यूटरों (जैसे ENIAC और UNIVAC) में मुख्य स्विचिंग घटक के रूप में किसका उपयोग हुआ था?",
+    "options_en": [
+      "Vacuum Tubes",
+      "Transistors",
+      "Integrated Circuits",
+      "VLSI Microprocessors"
+    ],
+    "options_hi": [
+      "वैक्यूम ट्यूब (निर्वात नलिकाएँ)",
+      "ट्रांजिस्टर",
+      "इंटीग्रेटेड सर्किट (IC)",
+      "VLSI माइक्रोप्रोसेसर"
+    ],
+    "correct_option": 0,
+    "explanation_en": "1st Gen: Vacuum Tubes; 2nd Gen: Transistors; 3rd Gen: ICs; 4th Gen: VLSI Microprocessors; 5th Gen: ULSI & AI.",
+    "explanation_hi": "पहली पीढ़ी में वैक्यूम ट्यूब, दूसरी में ट्रांजिस्टर, तीसरी में IC और चौथी में माइक्रोप्रोसेसर का प्रयोग हुआ।",
+    "shortcut_en": "IT Key Concept: Vacuum Tubes.",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: वैक्यूम ट्यूब (निर्वात नलिकाएँ)।",
+    "formula_text": "Computer Fundamentals — Generations of Computers",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Internet & Networking",
+    "topic_name": "Search & Email",
+    "difficulty": "easy",
+    "question_en": "In an email message header, what does \"BCC\" allow a sender to do?",
+    "question_hi": "ईमेल भेजते समय \"BCC\" (Blind Carbon Copy) फ़ील्ड का उपयोग किस लिए किया जाता है?",
+    "options_en": [
+      "Compress large video attachments automatically",
+      "Send copies to recipients while hiding their email addresses from other recipients",
+      "Encrypt email subjects with OTP",
+      "Bounce spam mail back to ISP"
+    ],
+    "options_hi": [
+      "बड़ी वीडियो फाइलों को कंप्रेस करने के लिए",
+      "अन्य प्राप्तकर्ताओं से ईमेल पते छिपाकर प्रतिलिपि भेजने के लिए",
+      "ईमेल विषय को OTP से लॉक करने के लिए",
+      "स्पैम मेल वापस भेजने के लिए"
+    ],
+    "correct_option": 1,
+    "explanation_en": "BCC recipients receive the mail privately without exposing their email addresses to To/CC recipients.",
+    "explanation_hi": "BCC में रखे गए प्राप्तकर्ताओं के पते अन्य प्राप्तकर्ताओं को दिखाई नहीं देते।",
+    "shortcut_en": "IT Key Concept: Send copies to recipients while hiding their email addresses from other recipients.",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: अन्य प्राप्तकर्ताओं से ईमेल पते छिपाकर प्रतिलिपि भेजने के लिए।",
+    "formula_text": "Internet & Networking — Search & Email",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Computer Fundamentals",
+    "topic_name": "Data Units",
+    "difficulty": "easy",
+    "question_en": "How many bits make 1 Nibble in computer architecture?",
+    "question_hi": "कंप्यूटर आर्किटेक्चर में 1 निबल (Nibble) कितने बिट्स के बराबर होता है?",
+    "options_en": [
+      "2 bits",
+      "4 bits",
+      "8 bits",
+      "16 bits"
+    ],
+    "options_hi": [
+      "2 बिट्स",
+      "4 बिट्स",
+      "8 बिट्स",
+      "16 बिट्स"
+    ],
+    "correct_option": 1,
+    "explanation_en": "1 Nibble = 4 bits (half a byte); 1 Byte = 8 bits.",
+    "explanation_hi": "1 निबल = 4 बिट्स (आधा बाइट), जबकि 1 बाइट = 8 बिट्स होते हैं।",
+    "shortcut_en": "IT Key Concept: 4 bits.",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: 4 बिट्स।",
+    "formula_text": "Computer Fundamentals — Data Units",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "MS Office & Shortcuts",
+    "topic_name": "Excel Navigation",
+    "difficulty": "moderate",
+    "question_en": "In Microsoft Excel, what happens when you add \"$\" signs in a cell reference like $A$1?",
+    "question_hi": "MS Excel में $A$1 जैसे सेल रेफरेंस में \"$\" चिह्न लगाने से क्या होता है?",
+    "options_en": [
+      "It converts cell contents into US Dollar currency",
+      "It deletes the cell formula permanently",
+      "It locks the Excel workbook with a password",
+      "It creates an Absolute Cell Reference that stays fixed when copied"
+    ],
+    "options_hi": [
+      "सेल का मान डॉलर मुद्रा में बदल जाता है",
+      "फॉर्मूला स्थायी रूप से मिट जाता है",
+      "वर्कबुक पासवर्ड से लॉक हो जाती है",
+      "यह एक एब्सोल्यूट (स्थिर) सेल संदर्भ बनाता है जो कॉपी करने पर नहीं बदलता"
+    ],
+    "correct_option": 3,
+    "explanation_en": "$A$1 fixes both column A and row 1 across drag-copy operations.",
+    "explanation_hi": "$ चिह्न पंक्ति और स्तंभ दोनों को स्थिर (Absolute Reference) रखता है।",
+    "shortcut_en": "IT Key Concept: It creates an Absolute Cell Reference that stays fixed when copied.",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: यह एक एब्सोल्यूट (स्थिर) सेल संदर्भ बनाता है जो कॉपी करने पर नहीं बदलता।",
+    "formula_text": "MS Office & Shortcuts — Excel Navigation",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Operating Systems",
+    "topic_name": "Virtual Memory",
+    "difficulty": "moderate",
+    "question_en": "What is \"Thrashing\" in Operating System virtual memory management?",
+    "question_hi": "ऑपरेटिंग सिस्टम की वर्चुअल मेमोरी प्रबंधन प्रक्रिया में \"थ्रैशिंग\" (Thrashing) किसे कहते हैं?",
+    "options_en": [
+      "Excessive page swapping between RAM and disk leaving little time for actual execution",
+      "Rapidly emptying the Recycle Bin",
+      "Defragmenting a solid-state drive",
+      "Encrypting swap partitions"
+    ],
+    "options_hi": [
+      "RAM और डिस्क के बीच अत्यधिक पेज स्वैपिंग जिससे वास्तविक प्रोसेसिंग बहुत धीमी हो जाए",
+      "रीसायकल बिन तुरंत खाली करना",
+      "SSD को डीफ्रेगमेंट करना",
+      "स्वैप पार्टीशन एन्क्रिप्ट करना"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Thrashing occurs when working sets exceed physical RAM frames, causing constant page faults.",
+    "explanation_hi": "भौतिक RAM कम पड़ने पर लगातार पेज स्वैपिंग होना थ्रैशिंग कहलाता है।",
+    "shortcut_en": "IT Key Concept: Excessive page swapping between RAM and disk leaving little time for actual execution.",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: RAM और डिस्क के बीच अत्यधिक पेज स्वैपिंग जिससे वास्तविक प्रोसेसिंग बहुत धीमी हो जाए।",
+    "formula_text": "Operating Systems — Virtual Memory",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Computer Fundamentals",
+    "topic_name": "ASCII & Unicode",
+    "difficulty": "moderate",
+    "question_en": "How many bits does standard ASCII (American Standard Code for Information Interchange) originally use per character (excluding extended 8-bit ASCII)?",
+    "question_hi": "मानक (Standard) ASCII कोड में प्रत्येक वर्ण को दर्शाने के लिए मूलतः कितने बिट्स का उपयोग होता है?",
+    "options_en": [
+      "4 bits",
+      "16 bits",
+      "7 bits (representing 128 characters)",
+      "32 bits"
+    ],
+    "options_hi": [
+      "4 बिट्स",
+      "16 बिट्स",
+      "7 बिट्स (128 वर्ण)",
+      "32 बिट्स"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Standard ASCII uses 7 bits (0–127 = 128 codes); Extended ASCII uses 8 bits; Unicode UTF-8/UTF-16 supports global scripts like Devanagari.",
+    "explanation_hi": "मानक ASCII 7-बिट (128 वर्ण) प्रणाली है।",
+    "shortcut_en": "IT Key Concept: 7 bits (representing 128 characters).",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: 7 बिट्स (128 वर्ण)।",
+    "formula_text": "Computer Fundamentals — ASCII & Unicode",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Internet & Networking",
+    "topic_name": "Topologies",
+    "difficulty": "moderate",
+    "question_en": "Which network topology connects every node directly to a central switch or hub, ensuring one cable failure only affects a single workstation?",
+    "question_hi": "किस नेटवर्क टोपोलॉजी में प्रत्येक कंप्यूटर सीधे एक केंद्रीय स्विच या हब से जुड़ा होता है जिससे एक केबल खराब होने पर पूरा नेटवर्क बंद नहीं होता?",
+    "options_en": [
+      "Bus Topology",
+      "Star Topology",
+      "Ring Topology",
+      "Daisy-Chain Linear Topology"
+    ],
+    "options_hi": [
+      "बस टोपोलॉजी",
+      "स्टार टोपोलॉजी (Star Topology)",
+      "रिंग टोपोलॉजी",
+      "डेज़ी-चेन टोपोलॉजी"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Star topology isolates single cable faults to individual nodes, though the central hub is a single point of failure.",
+    "explanation_hi": "स्टार टोपोलॉजी में सभी नोड्स केंद्रीय हब/स्विच से जुड़ते हैं।",
+    "shortcut_en": "IT Key Concept: Star Topology.",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: स्टार टोपोलॉजी (Star Topology)।",
+    "formula_text": "Internet & Networking — Topologies",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Internet & Networking",
+    "topic_name": "DNS Hierarchy",
+    "difficulty": "moderate",
+    "question_en": "What is the core function of a DNS (Domain Name System) server on the Internet?",
+    "question_hi": "इंटरनेट पर DNS (डोमेन नेम सिस्टम) सर्वर का मुख्य कार्य क्या है?",
+    "options_en": [
+      "Assign MAC addresses to Wi-Fi routers",
+      "Scan email attachments for Trojans",
+      "Translate human-readable domain names (e.g., reemock.com) into numeric IP addresses",
+      "Compress HTML webpages using Gzip"
+    ],
+    "options_hi": [
+      "वाई-फाई राउटर को MAC पता देना",
+      "ईमेल में वायरस स्कैन करना",
+      "मनुष्य द्वारा पठनीय डोमेन नाम को संख्यात्मक IP पते में बदलना",
+      "HTML पेजों को कंप्रेस करना"
+    ],
+    "correct_option": 2,
+    "explanation_en": "DNS works like the Internet's phonebook, mapping domain names to IPv4/IPv6 addresses.",
+    "explanation_hi": "DNS डोमेन नामों को उनके संगत IP पतों में अनुवादित करता है।",
+    "shortcut_en": "IT Key Concept: Translate human-readable domain names (e.g., reemock.com) into numeric IP addresses.",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: मनुष्य द्वारा पठनीय डोमेन नाम को संख्यात्मक IP पते में बदलना।",
+    "formula_text": "Internet & Networking — DNS Hierarchy",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "DBMS & SQL",
+    "topic_name": "ACID Properties",
+    "difficulty": "moderate",
+    "question_en": "In Database transaction management (\"ACID\"), what does the letter \"A\" guarantee?",
+    "question_hi": "डेटाबेस लेन-देन के \"ACID\" गुणों में \"A\" (Atomicity) किस बात की गारंटी देता है?",
+    "options_en": [
+      "Either the entire transaction completes fully or rolls back completely (\"All or Nothing\")",
+      "Only Admin users can read rows",
+      "Data stays compressed automatically",
+      "Tables are indexed alphabetically"
+    ],
+    "options_hi": [
+      "या तो पूरा लेन-देन पूर्णतः सफल होगा या पूरी तरह निरस्त होगा (\"All or Nothing\")",
+      "केवल एडमिन पंक्तियाँ पढ़ सकता है",
+      "डेटा स्वतः संपीड़ित रहता है",
+      "तालिकाएँ वर्णानुक्रम में रहती हैं"
+    ],
+    "correct_option": 0,
+    "explanation_en": "ACID = Atomicity, Consistency, Isolation, Durability.",
+    "explanation_hi": "Atomicity (\"सब कुछ या कुछ भी नहीं\") सुनिश्चित करता है कि अधूरा लेन-देन वापस रोलबैक हो जाए।",
+    "shortcut_en": "IT Key Concept: Either the entire transaction completes fully or rolls back completely (\"All or Nothing\").",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: या तो पूरा लेन-देन पूर्णतः सफल होगा या पूरी तरह निरस्त होगा (\"All or Nothing\")।",
+    "formula_text": "DBMS & SQL — ACID Properties",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "MS Office & Shortcuts",
+    "topic_name": "Word Page Break",
+    "difficulty": "moderate",
+    "question_en": "In Microsoft Word, which keyboard shortcut inserts an immediate Page Break moving the cursor to the top of the next page?",
+    "question_hi": "MS Word में कर्सर के स्थान पर तुरंत नया पेज ब्रेक (Page Break) डालने की शॉर्टकट कुंजी क्या है?",
+    "options_en": [
+      "Shift + Enter",
+      "Alt + Enter",
+      "Ctrl + Spacebar",
+      "Ctrl + Enter"
+    ],
+    "options_hi": [
+      "Shift + Enter",
+      "Alt + Enter",
+      "Ctrl + Spacebar",
+      "Ctrl + Enter"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Ctrl+Enter inserts a hard page break; Shift+Enter inserts a line break.",
+    "explanation_hi": "Ctrl + Enter से पेज ब्रेक और Shift + Enter से लाइन ब्रेक डाला जाता है।",
+    "shortcut_en": "IT Key Concept: Ctrl + Enter.",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: Ctrl + Enter।",
+    "formula_text": "MS Office & Shortcuts — Word Page Break",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Operating Systems",
+    "topic_name": "CPU Scheduling",
+    "difficulty": "moderate",
+    "question_en": "Which CPU scheduling algorithm allocates fixed equal time slices (time quantum) cyclically to every ready process in a FIFO queue?",
+    "question_hi": "कौन-सी CPU शेड्यूलिंग विधि प्रत्येक प्रक्रिया को चक्रीय क्रम में एक समान निश्चित समय खंड (Time Quantum) प्रदान करती है?",
+    "options_en": [
+      "Shortest Job First (SJF) Non-preemptive",
+      "Priority Non-preemptive",
+      "Round Robin Scheduling",
+      "First-Come First-Served (FCFS) Non-preemptive"
+    ],
+    "options_hi": [
+      "शॉर्टेस्ट जॉब फर्स्ट",
+      "प्राथमिकता शेड्यूलिंग",
+      "राउंड रॉबिन शेड्यूलिंग (Round Robin)",
+      "FCFS"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Round Robin prevents starvation and ensures fair time-sharing across interactive tasks.",
+    "explanation_hi": "राउंड रॉबिन शेड्यूलिंग में प्रत्येक प्रक्रिया को बारी-बारी समान टाइम क्वांटम मिलता है।",
+    "shortcut_en": "IT Key Concept: Round Robin Scheduling.",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: राउंड रॉबिन शेड्यूलिंग (Round Robin)।",
+    "formula_text": "Operating Systems — CPU Scheduling",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Cybersecurity & Cloud",
+    "topic_name": "Two-Factor Auth",
+    "difficulty": "moderate",
+    "question_en": "Multi-Factor Authentication (MFA) requires verification from distinct authentication factors. A password paired with a fingerprint scan combines which two categories?",
+    "question_hi": "पासवर्ड (Knowledge) के साथ फिंगरप्रिंट स्कैन (Biometric) जोड़कर लॉगिन करना किस श्रेणी का प्रमाणीकरण संयोजन है?",
+    "options_en": [
+      "Something you know + Something you are",
+      "Something you have + Something you know",
+      "Only two passwords of different lengths",
+      "Two hardware tokens from the same vendor"
+    ],
+    "options_hi": [
+      "जो आप जानते हैं (Knowledge) + जो आप स्वयं हैं (Inherence/Biometric)",
+      "जो आपके पास है + जो आप जानते हैं",
+      "केवल दो अलग पासवर्ड",
+      "एक ही कंपनी के दो हार्डवेयर टोकन"
+    ],
+    "correct_option": 0,
+    "explanation_en": "The 3 classic MFA factors: Knowledge (password/PIN), Possession (OTP phone/smart card), Inherence (fingerprint/face biometric).",
+    "explanation_hi": "पासवर्ड ज्ञान-आधारित कारक है और फिंगरप्रिंट बायोमेट्रिक (Inherence) कारक है।",
+    "shortcut_en": "IT Key Concept: Something you know + Something you are.",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: जो आप जानते हैं (Knowledge) + जो आप स्वयं हैं (Inherence/Biometric)।",
+    "formula_text": "Cybersecurity & Cloud — Two-Factor Auth",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Computer Fundamentals",
+    "topic_name": "Open Source Software",
+    "difficulty": "moderate",
+    "question_en": "Which widely deployed server and desktop Operating System kernel was initially released by Linus Torvalds in 1991 under the GPL open-source license?",
+    "question_hi": "लिनस टोरवाल्ड्स द्वारा 1991 में GPL ओपन-सोर्स लाइसेंस के तहत जारी प्रसिद्ध ऑपरेटिंग सिस्टम कर्नेल कौन-सा है?",
+    "options_en": [
+      "macOS Darwin Closed Core",
+      "Windows NT Kernel",
+      "Solaris Proprietary",
+      "Linux"
+    ],
+    "options_hi": [
+      "macOS क्लोज्ड कोर",
+      "विंडोज NT कर्नेल",
+      "सोलारिस प्रोप्राइटरी",
+      "लिनक्स (Linux)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Linux powers most cloud servers, supercomputers, and Android kernels.",
+    "explanation_hi": "लिनस टोरवाल्ड्स द्वारा निर्मित लिनक्स कर्नेल ओपन-सोर्स सॉफ्टवेयर का प्रमुख आधार है।",
+    "shortcut_en": "IT Key Concept: Linux.",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: लिनक्स (Linux)।",
+    "formula_text": "Computer Fundamentals — Open Source Software",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Computer Fundamentals",
+    "topic_name": "Supercomputing in India",
+    "difficulty": "moderate",
+    "question_en": "Which supercomputer developed by C-DAC (1991) under Vijay Bhatkar is celebrated as India's first indigenously designed supercomputer?",
+    "question_hi": "विजय भटकर के नेतृत्व में C-DAC (1991) द्वारा विकसित भारत के पहले स्वदेशी सुपरकंप्यूटर का नाम क्या है?",
+    "options_en": [
+      "AIRAWAT",
+      "PARAM 8000",
+      "Pratyush",
+      "Mihir"
+    ],
+    "options_hi": [
+      "ऐरावत",
+      "परम 8000 (PARAM 8000)",
+      "प्रत्युष",
+      "मिहिर"
+    ],
+    "correct_option": 1,
+    "explanation_en": "PARAM 8000 (1991) inaugurated India's C-DAC PARAM supercomputing series.",
+    "explanation_hi": "C-DAC द्वारा 1991 में निर्मित परम 8000 भारत का पहला स्वदेशी सुपरकंप्यूटर था।",
+    "shortcut_en": "IT Key Concept: PARAM 8000.",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: परम 8000 (PARAM 8000)।",
+    "formula_text": "Computer Fundamentals — Supercomputing in India",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Internet & Networking",
+    "topic_name": "Wireless Standards",
+    "difficulty": "moderate",
+    "question_en": "The popular IEEE 802.11 technical standard family specifies protocols for which wireless networking technology?",
+    "question_hi": "लोकप्रिय IEEE 802.11 मानक श्रृंखला किस वायरलेस नेटवर्किंग तकनीक से संबंधित है?",
+    "options_en": [
+      "Bluetooth (IEEE 802.15.1)",
+      "Ethernet Wired (IEEE 802.3)",
+      "Wi-Fi (Wireless LAN)",
+      "Zigbee Smart Mesh"
+    ],
+    "options_hi": [
+      "ब्लूटूथ (802.15)",
+      "वायर्ड ईथरनेट (802.3)",
+      "वाई-फाई (Wi-Fi / WLAN)",
+      "ज़िगबी मेश"
+    ],
+    "correct_option": 2,
+    "explanation_en": "IEEE 802.11 = Wi-Fi; IEEE 802.3 = Wired Ethernet; IEEE 802.15.1 = Bluetooth.",
+    "explanation_hi": "IEEE 802.11 मानक Wi-Fi के लिए और IEEE 802.3 वायर्ड ईथरनेट के लिए है।",
+    "shortcut_en": "IT Key Concept: Wi-Fi (Wireless LAN).",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: वाई-फाई (Wi-Fi / WLAN)।",
+    "formula_text": "Internet & Networking — Wireless Standards",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Cybersecurity & Cloud",
+    "topic_name": "IT Governance India",
+    "difficulty": "moderate",
+    "question_en": "Which national nodal agency under MeitY operates in India to respond to cybersecurity incidents, issue vulnerability alerts, and coordinate cyber defence?",
+    "question_hi": "भारत में इलेक्ट्रॉनिक्स एवं सूचना प्रौद्योगिकी मंत्रालय (MeitY) के तहत साइबर सुरक्षा घटनाओं से निपटने और चेतावनी जारी करने वाली राष्ट्रीय नोडल एजेंसी कौन-सी है?",
+    "options_en": [
+      "CERT-In (Indian Computer Emergency Response Team)",
+      "TRAI",
+      "UIDAI",
+      "NITI Cyber Wing"
+    ],
+    "options_hi": [
+      "CERT-In (भारतीय कंप्यूटर आपातकालीन प्रतिक्रिया दल)",
+      "ट्राई (TRAI)",
+      "यूआईडीएआई (UIDAI)",
+      "नीति साइबर विंग"
+    ],
+    "correct_option": 0,
+    "explanation_en": "CERT-In is the statutory national nodal cybersecurity incident response agency under Section 70B of the IT Act.",
+    "explanation_hi": "IT अधिनियम की धारा 70B के अंतर्गत CERT-In भारत की राष्ट्रीय साइबर सुरक्षा नोडल एजेंसी है।",
+    "shortcut_en": "IT Key Concept: CERT-In (Indian Computer Emergency Response Team).",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: CERT-In (भारतीय कंप्यूटर आपातकालीन प्रतिक्रिया दल)।",
+    "formula_text": "Cybersecurity & Cloud — IT Governance India",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Data Representation",
+    "topic_name": "Hexadecimal Conversion",
+    "difficulty": "hard",
+    "question_en": "In Hexadecimal (Base-16) notation, what decimal value does the letter \"D\" represent?",
+    "question_hi": "हेक्साडेसिमल (आधार-16) संख्या प्रणाली में अक्षर \"D\" किस दशमलव मान को दर्शाता है?",
+    "options_en": [
+      "10",
+      "12",
+      "14",
+      "13"
+    ],
+    "options_hi": [
+      "10",
+      "12",
+      "14",
+      "13"
+    ],
+    "correct_option": 3,
+    "explanation_en": "In Hexadecimal: A=10, B=11, C=12, D=13, E=14, F=15.",
+    "explanation_hi": "हेक्साडेसिमल में A=10, B=11, C=12, D=13, E=14 और F=15 होता है।",
+    "shortcut_en": "IT Key Concept: 13.",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: 13।",
+    "formula_text": "Data Representation — Hexadecimal Conversion",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Internet & Networking",
+    "topic_name": "Subnetting & Loopback",
+    "difficulty": "hard",
+    "question_en": "Which IPv4 address block is permanently reserved as the local host \"Loopback\" address to test a device's own TCP/IP software stack?",
+    "question_hi": "किसी कंप्यूटर के स्वयं के TCP/IP नेटवर्क स्टैक का परीक्षण करने के लिए कौन-सा IPv4 पता \"लूपबैक\" (Loopback / localhost) के रूप में आरक्षित है?",
+    "options_en": [
+      "127.0.0.1 (127.0.0.0/8 block)",
+      "192.168.0.1",
+      "255.255.255.255",
+      "10.0.0.1"
+    ],
+    "options_hi": [
+      "127.0.0.1 (127.0.0.0/8 ब्लॉक)",
+      "192.168.0.1",
+      "255.255.255.255",
+      "10.0.0.1"
+    ],
+    "correct_option": 0,
+    "explanation_en": "127.0.0.1 resolves to localhost; 192.168.x.x and 10.x.x.x are private LAN subnets; 255.255.255.255 is broadcast.",
+    "explanation_hi": "127.0.0.1 लोकलहोस्ट (Loopback) पता है, जबकि 255.255.255.255 सीमित ब्रॉडकास्ट पता है।",
+    "shortcut_en": "IT Key Concept: 127.0.0.1 (127.0.0.0/8 block).",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: 127.0.0.1 (127.0.0.0/8 ब्लॉक)।",
+    "formula_text": "Internet & Networking — Subnetting & Loopback",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Computer Architecture",
+    "topic_name": "Pipelining & RISC",
+    "difficulty": "hard",
+    "question_en": "What does \"RISC\" stand for in modern ARM mobile & laptop processor architecture?",
+    "question_hi": "आधुनिक ARM मोबाइल व लैपटॉप प्रोसेसर आर्किटेक्चर में \"RISC\" का पूर्ण रूप क्या है?",
+    "options_en": [
+      "Rapid Internal Storage Cache",
+      "Reduced Instruction Set Computer",
+      "Random Integrated System Chip",
+      "Real-time Interrupt Sequence Controller"
+    ],
+    "options_hi": [
+      "रैपिड इंटरनल स्टोरेज कैश",
+      "रिड्यूस्ड इंस्ट्रक्शन सेट कंप्यूटर (Reduced Instruction Set Computer)",
+      "रैंडम इंटीग्रेटेड सिस्टम चिप",
+      "रियल-टाइम इंटरप्ट कंट्रोलर"
+    ],
+    "correct_option": 1,
+    "explanation_en": "RISC emphasizes small, uniform single-cycle instructions (unlike complex variable-length CISC x86 instructions).",
+    "explanation_hi": "RISC का अर्थ Reduced Instruction Set Computer है (जैसे ARM प्रोसेसर)।",
+    "shortcut_en": "IT Key Concept: Reduced Instruction Set Computer.",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: रिड्यूस्ड इंस्ट्रक्शन सेट कंप्यूटर (Reduced Instruction Set Computer)।",
+    "formula_text": "Computer Architecture — Pipelining & RISC",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Operating Systems",
+    "topic_name": "Deadlock Conditions",
+    "difficulty": "hard",
+    "question_en": "Which of the following is NOT one of the four Coffman necessary conditions for an Operating System Deadlock to occur?",
+    "question_hi": "ऑपरेटिंग सिस्टम में डेडलॉक (Deadlock) उत्पन्न होने की चार आवश्यक कॉफमैन शर्तों में से निम्नलिखित कौन-सी शर्त शामिल नहीं है?",
+    "options_en": [
+      "Mutual Exclusion",
+      "Hold and Wait",
+      "Preemption Allowed (Resources forcibly taken at any time)",
+      "Circular Wait"
+    ],
+    "options_hi": [
+      "परस्पर अपवर्जन (Mutual Exclusion)",
+      "होल्ड एंड वेट",
+      "प्रीएम्प्शन की अनुमति (संसाधन कभी भी बलपूर्वक छीने जा सकना)",
+      "सर्कुलर वेट"
+    ],
+    "correct_option": 2,
+    "explanation_en": "The four Coffman deadlock conditions are Mutual Exclusion, Hold and Wait, NO Preemption, and Circular Wait.",
+    "explanation_hi": "डेडलॉक के लिए Mutual Exclusion, Hold and Wait, No Preemption और Circular Wait चारों शर्तें आवश्यक हैं।",
+    "shortcut_en": "IT Key Concept: Preemption Allowed (Resources forcibly taken at any time).",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: प्रीएम्प्शन की अनुमति (संसाधन कभी भी बलपूर्वक छीने जा सकना)।",
+    "formula_text": "Operating Systems — Deadlock Conditions",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer Awareness",
+    "subject_name": "Computer Awareness",
+    "chapter_name": "Cloud Computing",
+    "topic_name": "Service Models",
+    "difficulty": "hard",
+    "question_en": "AWS EC2 and Google Compute Engine, where users rent raw virtual machines, storage, and networking while managing the OS themselves, exemplify which cloud model?",
+    "question_hi": "AWS EC2 और Google Compute Engine जैसी सेवाएँ, जहाँ उपयोगकर्ता वर्चुअल मशीनें किराए पर लेकर स्वयं ऑपरेटिंग सिस्टम संभालता है, किस क्लाउड मॉडल का उदाहरण हैं?",
+    "options_en": [
+      "SaaS (Software as a Service)",
+      "PaaS (Platform as a Service)",
+      "FaaS Only",
+      "IaaS (Infrastructure as a Service)"
+    ],
+    "options_hi": [
+      "SaaS",
+      "PaaS",
+      "केवल FaaS",
+      "IaaS (इन्फ्रास्ट्रक्चर ऐज अ सर्विस)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "IaaS provides virtualized compute/network infra; PaaS gives managed app runtime (e.g., Vercel/Heroku); SaaS delivers end-user apps (Gmail).",
+    "explanation_hi": "IaaS बुनियादी वर्चुअल हार्डवेयर ढांचा (जैसे EC2) प्रदान करता है।",
+    "shortcut_en": "IT Key Concept: IaaS (Infrastructure as a Service).",
+    "shortcut_hi": "मुख्य कंप्यूटर तथ्य: IaaS (इन्फ्रास्ट्रक्चर ऐज अ सर्विस)।",
+    "formula_text": "Cloud Computing — Service Models",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "up-police-si",
+      "ibps-po-prelims"
+    ]
+  }
+]

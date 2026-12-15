@@ -1,0 +1,1852 @@
+[
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "संधि",
+    "topic_name": "स्वर संधि",
+    "difficulty": "easy",
+    "question_en": "What is the correct Sandhi-Vichchhed (splitting) of the Hindi word \"विद्यालय\" (Vidyalaya)?",
+    "question_hi": "\"विद्यालय\" शब्द का सही संधि-विच्छेद निम्नलिखित में से कौन-सा है?",
+    "options_en": [
+      "विद्य + आलय",
+      "विद्या + लय",
+      "विद्या + आलय (दीर्घ स्वर संधि)",
+      "विद् + यालय"
+    ],
+    "options_hi": [
+      "विद्य + आलय",
+      "विद्या + लय",
+      "विद्या + आलय",
+      "विद् + यालय"
+    ],
+    "correct_option": 2,
+    "explanation_en": "आ + आ = आ बनने के कारण विद्या + आलय में दीर्घ स्वर संधि है।",
+    "explanation_hi": "आ + आ = आ होने से यहाँ दीर्घ स्वर संधि है।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: विद्या + आलय।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: विद्या + आलय।",
+    "formula_text": "संधि — स्वर संधि",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "संधि",
+    "topic_name": "गुण स्वर संधि",
+    "difficulty": "easy",
+    "question_en": "Identify the Sandhi type in \"सुरेंद्र\" (सुर + इंद्र) where अ/आ + इ/ई transforms into ए:",
+    "question_hi": "\"सुरेंद्र\" (सुर + इंद्र) में निम्नलिखित में से कौन-सी संधि है?",
+    "options_en": [
+      "वृद्धि स्वर संधि",
+      "यण् स्वर संधि",
+      "गुण स्वर संधि",
+      "अयादि स्वर संधि"
+    ],
+    "options_hi": [
+      "वृद्धि स्वर संधि",
+      "यण् स्वर संधि",
+      "गुण स्वर संधि",
+      "अयादि स्वर संधि"
+    ],
+    "correct_option": 2,
+    "explanation_en": "अ + इ = ए बनने के कारण यहाँ गुण स्वर संधि है।",
+    "explanation_hi": "अ + इ = ए नियम से गुण स्वर संधि होती है।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: गुण स्वर संधि।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: गुण स्वर संधि।",
+    "formula_text": "संधि — गुण स्वर संधि",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "संधि",
+    "topic_name": "वृद्धि स्वर संधि",
+    "difficulty": "easy",
+    "question_en": "What is the correct Sandhi-Vichchhed of \"सदैव\" (Always)?",
+    "question_hi": "\"सदैव\" शब्द का सही संधि-विच्छेद और संधि का नाम क्या है?",
+    "options_en": [
+      "सदा + एव (वृद्धि स्वर संधि)",
+      "सद + एव",
+      "सदा + ऐव",
+      "सत् + एव"
+    ],
+    "options_hi": [
+      "सदा + एव",
+      "सद + एव",
+      "सदा + ऐव",
+      "सत् + एव"
+    ],
+    "correct_option": 0,
+    "explanation_en": "आ + ए = ऐ होने के कारण सदा + एव में वृद्धि स्वर संधि है।",
+    "explanation_hi": "आ + ए = ऐ होने से यहाँ वृद्धि स्वर संधि है।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: सदा + एव।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: सदा + एव।",
+    "formula_text": "संधि — वृद्धि स्वर संधि",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "संधि",
+    "topic_name": "यण् स्वर संधि",
+    "difficulty": "moderate",
+    "question_en": "Choose the accurate Sandhi-Vichchhed of \"प्रत्येक\" (Each):",
+    "question_hi": "\"प्रत्येक\" शब्द का शुद्ध संधि-विच्छेद चुनें:",
+    "options_en": [
+      "प्रत्य + एक",
+      "प्रति + एक (यण् संधि)",
+      "प्रत + येक",
+      "प्रती + एक"
+    ],
+    "options_hi": [
+      "प्रत्य + एक",
+      "प्रति + एक",
+      "प्रत + येक",
+      "प्रती + एक"
+    ],
+    "correct_option": 1,
+    "explanation_en": "इ + ए = ये बनने के कारण प्रति + एक में यण् स्वर संधि है।",
+    "explanation_hi": "इ + ए = ये होने से यण् स्वर संधि है।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: प्रति + एक।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: प्रति + एक।",
+    "formula_text": "संधि — यण् स्वर संधि",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "संधि",
+    "topic_name": "अयादि स्वर संधि",
+    "difficulty": "moderate",
+    "question_en": "What is the Sandhi-Vichchhed of \"पावक\" (Fire)?",
+    "question_hi": "\"पावक\" शब्द का सही संधि-विच्छेद क्या है?",
+    "options_en": [
+      "पो + अक",
+      "पा + वक",
+      "पव + अक",
+      "पौ + अक (अयादि संधि)"
+    ],
+    "options_hi": [
+      "पो + अक",
+      "पा + वक",
+      "पव + अक",
+      "पौ + अक"
+    ],
+    "correct_option": 3,
+    "explanation_en": "औ + अ = आव् + अ होने से पौ + अक = पावक (अयादि स्वर संधि) बनता है (पवन = पो + अन)।",
+    "explanation_hi": "औ + अ = आव बनने से पौ + अक = पावक (अयादि संधि) बनता है।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: पौ + अक।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: पौ + अक।",
+    "formula_text": "संधि — अयादि स्वर संधि",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "संधि",
+    "topic_name": "व्यंजन संधि",
+    "difficulty": "moderate",
+    "question_en": "Identify the Sandhi-Vichchhed of \"जगदीश\" (Lord of the Universe):",
+    "question_hi": "\"जगदीश\" शब्द का सही संधि-विच्छेद निम्नलिखित में से कौन-सा है?",
+    "options_en": [
+      "जगद + ईश",
+      "जगत + इश",
+      "जगत् + ईश (व्यंजन संधि)",
+      "जग + दीश"
+    ],
+    "options_hi": [
+      "जगद + ईश",
+      "जगत + इश",
+      "जगत् + ईश",
+      "जग + दीश"
+    ],
+    "correct_option": 2,
+    "explanation_en": "प्रथम वर्ण त् का अपने वर्ग के तीसरे वर्ण द् में परिवर्तन (जगत् + ईश = जगदीश) व्यंजन संधि है।",
+    "explanation_hi": "त् + ई = दी होने से जगत् + ईश (व्यंजन संधि) सही रूप है।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: जगत् + ईश।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: जगत् + ईश।",
+    "formula_text": "संधि — व्यंजन संधि",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "संधि",
+    "topic_name": "व्यंजन संधि",
+    "difficulty": "moderate",
+    "question_en": "What is the correct Sandhi-Vichchhed of \"सज्जन\" (Virtuous person)?",
+    "question_hi": "\"सज्जन\" शब्द का शुद्ध संधि-विच्छेद क्या होगा?",
+    "options_en": [
+      "सज् + जन",
+      "सत् + जन (व्यंजन संधि)",
+      "सद + जन",
+      "सत + जन"
+    ],
+    "options_hi": [
+      "सज् + जन",
+      "सत् + जन",
+      "सद + जन",
+      "सत + जन"
+    ],
+    "correct_option": 1,
+    "explanation_en": "त् के बाद ज आने पर त् भी ज् में बदल जाता है: सत् + जन = सज्जन।",
+    "explanation_hi": "त् + ज = ज्ज (सत् + जन) व्यंजन संधि का नियम है।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: सत् + जन।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: सत् + जन।",
+    "formula_text": "संधि — व्यंजन संधि",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "संधि",
+    "topic_name": "विसर्ग संधि",
+    "difficulty": "moderate",
+    "question_en": "Select the correct Sandhi-Vichchhed of \"मनोरथ\":",
+    "question_hi": "\"मनोरथ\" शब्द का सही संधि-विच्छेद और प्रकार चुनें:",
+    "options_en": [
+      "मनो + रथ",
+      "मन + रथ",
+      "मनस् + ओरथ",
+      "मनः + रथ (विसर्ग संधि)"
+    ],
+    "options_hi": [
+      "मनो + रथ",
+      "मन + रथ",
+      "मनस् + ओरथ",
+      "मनः + रथ"
+    ],
+    "correct_option": 3,
+    "explanation_en": "विसर्ग (ः) का ओ में परिवर्तन होने से मनः + रथ = मनोरथ (विसर्ग संधि) बनता है।",
+    "explanation_hi": "मनः + रथ में विसर्ग संधि है।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: मनः + रथ।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: मनः + रथ।",
+    "formula_text": "संधि — विसर्ग संधि",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "संधि",
+    "topic_name": "विसर्ग संधि",
+    "difficulty": "hard",
+    "question_en": "What is the pure Sandhi-Vichchhed of \"निष्फल\" (Fruitless)?",
+    "question_hi": "\"निष्फल\" शब्द का शुद्ध संधि-विच्छेद क्या है?",
+    "options_en": [
+      "निः + फल",
+      "निष् + फल",
+      "निस + फल",
+      "नी + फल"
+    ],
+    "options_hi": [
+      "निः + फल",
+      "निष् + फल",
+      "निस + फल",
+      "नी + फल"
+    ],
+    "correct_option": 0,
+    "explanation_en": "इ/उ के बाद विसर्ग और फिर क/ख/प/फ आने पर विसर्ग \"ष्\" में बदल जाता है: निः + फल = निष्फल।",
+    "explanation_hi": "विसर्ग संधि के नियम से निः + फल का निष्फल बनता है।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: निः + फल।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: निः + फल।",
+    "formula_text": "संधि — विसर्ग संधि",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "संधि",
+    "topic_name": "व्यंजन संधि",
+    "difficulty": "hard",
+    "question_en": "Select the accurate Sandhi-Vichchhed of \"तल्लीन\" (Deeply absorbed):",
+    "question_hi": "\"तल्लीन\" शब्द का सही संधि-विच्छेद चुनें:",
+    "options_en": [
+      "तल + लीन",
+      "तत् + लीन",
+      "तल् + लीन",
+      "तद + लीन"
+    ],
+    "options_hi": [
+      "तल + लीन",
+      "तत् + लीन",
+      "तल् + लीन",
+      "तद + लीन"
+    ],
+    "correct_option": 1,
+    "explanation_en": "त् के बाद ल आने पर त् का ल् हो जाता है: तत् + लीन = तल्लीन।",
+    "explanation_hi": "त् + ल = ल्ल होने से तत् + लीन (व्यंजन संधि) सही रूप है।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: तत् + लीन।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: तत् + लीन।",
+    "formula_text": "संधि — व्यंजन संधि",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "समास",
+    "topic_name": "द्वंद्व समास",
+    "difficulty": "easy",
+    "question_en": "Identify the Samas in \"माता-पिता\" (Mother and Father) where both constituent words are equally prominent:",
+    "question_hi": "\"माता-पिता\" और \"राजा-रंक\" जैसे शब्दों में (जहाँ दोनों पद प्रधान होते हैं) कौन-सा समास होता है?",
+    "options_en": [
+      "द्विगु समास",
+      "अव्ययीभाव समास",
+      "कर्मधारय समास",
+      "द्वंद्व समास"
+    ],
+    "options_hi": [
+      "द्विगु समास",
+      "अव्ययीभाव समास",
+      "कर्मधारय समास",
+      "द्वंद्व समास"
+    ],
+    "correct_option": 3,
+    "explanation_en": "दोनों पद प्रधान होने और विग्रह में \"और/या\" लगने पर द्वंद्व समास होता है।",
+    "explanation_hi": "माता और पिता — दोनों पद प्रधान होने से द्वंद्व समास है।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: द्वंद्व समास।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: द्वंद्व समास।",
+    "formula_text": "समास — द्वंद्व समास",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "समास",
+    "topic_name": "द्विगु समास",
+    "difficulty": "easy",
+    "question_en": "Which Samas has a numeric first member (संख्यावाची) representing a group, such as \"चौराहा\" (Four roads) or \"नवरत्न\"?",
+    "question_hi": "जिस समास का पहला पद संख्यावाचक हो (जैसे \"चौराहा\", \"त्रिफला\", \"नवरत्न\"), उसे कौन-सा समास कहते हैं?",
+    "options_en": [
+      "द्विगु समास",
+      "तत्पुरुष समास",
+      "बहुव्रीहि समास",
+      "द्वंद्व समास"
+    ],
+    "options_hi": [
+      "द्विगु समास",
+      "तत्पुरुष समास",
+      "बहुव्रीहि समास",
+      "द्वंद्व समास"
+    ],
+    "correct_option": 0,
+    "explanation_en": "पहला पद संख्यावाची और समूह का बोध कराने पर द्विगु समास होता है।",
+    "explanation_hi": "प्रथम पद संख्यावाची होने से \"चौराहा\" आदि में द्विगु समास है।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: द्विगु समास।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: द्विगु समास।",
+    "formula_text": "समास — द्विगु समास",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "समास",
+    "topic_name": "अव्ययीभाव समास",
+    "difficulty": "easy",
+    "question_en": "Identify the Samas in \"यथाशक्ति\" (According to capacity) and \"प्रतिदिन\" (Every day):",
+    "question_hi": "\"यथाशक्ति\" (शक्ति के अनुसार) और \"प्रतिदिन\" शब्दों में कौन-सा समास है?",
+    "options_en": [
+      "कर्मधारय समास",
+      "अव्ययीभाव समास",
+      "तत्पुरुष समास",
+      "द्विगु समास"
+    ],
+    "options_hi": [
+      "कर्मधारय समास",
+      "अव्ययीभाव समास",
+      "तत्पुरुष समास",
+      "द्विगु समास"
+    ],
+    "correct_option": 1,
+    "explanation_en": "प्रथम पद अव्यय या उपसर्ग (यथा, प्रति, आ, भर) होने पर अव्ययीभाव समास होता है।",
+    "explanation_hi": "यथा व प्रति अव्यय होने से अव्ययीभाव समास है।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: अव्ययीभाव समास।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: अव्ययीभाव समास।",
+    "formula_text": "समास — अव्ययीभाव समास",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "समास",
+    "topic_name": "बहुव्रीहि समास",
+    "difficulty": "moderate",
+    "question_en": "Identify the Samas in \"दशानन\" (दस हैं आनन जिसके अर्थात् रावण) where neither member is dominant and a third meaning emerges:",
+    "question_hi": "\"दशानन\" (दस हैं आनन जिसके अर्थात् रावण) में मुख्य रूप से कौन-सा समास है?",
+    "options_en": [
+      "द्विगु समास",
+      "द्वंद्व समास",
+      "बहुव्रीहि समास",
+      "अव्ययीभाव समास"
+    ],
+    "options_hi": [
+      "द्विगु समास",
+      "द्वंद्व समास",
+      "बहुव्रीहि समास",
+      "अव्ययीभाव समास"
+    ],
+    "correct_option": 2,
+    "explanation_en": "जहाँ दोनों पद मिलकर किसी तीसरे विशेष व्यक्ति (रावण) का अर्थ प्रकट करें, वहाँ बहुव्रीहि समास होता है।",
+    "explanation_hi": "दस सिर वाला अर्थात \"रावण\" (तीसरा अर्थ) निकलने से बहुव्रीहि समास प्रमुख है।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: बहुव्रीहि समास।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: बहुव्रीहि समास।",
+    "formula_text": "समास — बहुव्रीहि समास",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "समास",
+    "topic_name": "कर्मधारय समास",
+    "difficulty": "moderate",
+    "question_en": "Identify the Samas in \"नीलकमल\" (नीला है जो कमल) exhibiting adjective-noun (विशेषण-विशेष्य) relation:",
+    "question_hi": "\"नीलकमल\" (नीला है जो कमल) और \"मृगनयन\" में कौन-सा समास होता है?",
+    "options_en": [
+      "तत्पुरुष समास",
+      "द्वंद्व समास",
+      "अव्ययीभाव समास",
+      "कर्मधारय समास"
+    ],
+    "options_hi": [
+      "तत्पुरुष समास",
+      "द्वंद्व समास",
+      "अव्ययीभाव समास",
+      "कर्मधारय समास"
+    ],
+    "correct_option": 3,
+    "explanation_en": "विशेषण-विशेष्य या उपमेय-उपमान संबंध होने पर कर्मधारय समास होता है।",
+    "explanation_hi": "विशेषण (नीला) और विशेष्य (कमल) के कारण कर्मधारय समास है।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: कर्मधारय समास।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: कर्मधारय समास।",
+    "formula_text": "समास — कर्मधारय समास",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "समास",
+    "topic_name": "तत्पुरुष समास",
+    "difficulty": "moderate",
+    "question_en": "Which Samas is present in \"रसोईघर\" (रसोई के लिए घर)?",
+    "question_hi": "\"रसोईघर\" (रसोई के लिए घर) में कौन-सा समास है?",
+    "options_en": [
+      "अपादान तत्पुरुष",
+      "संप्रदान तत्पुरुष समास",
+      "करण तत्पुरुष",
+      "कर्मधारय समास"
+    ],
+    "options_hi": [
+      "अपादान तत्पुरुष",
+      "संप्रदान तत्पुरुष समास",
+      "करण तत्पुरुष",
+      "कर्मधारय समास"
+    ],
+    "correct_option": 1,
+    "explanation_en": "\"के लिए\" संप्रदान कारक की विभक्ति होने से संप्रदान तत्पुरुष समास है।",
+    "explanation_hi": "\"के लिए\" कारक चिह्न के लोप के कारण संप्रदान तत्पुरुष समास है।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: संप्रदान तत्पुरुष समास।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: संप्रदान तत्पुरुष समास।",
+    "formula_text": "समास — तत्पुरुष समास",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "समास",
+    "topic_name": "तत्पुरुष समास",
+    "difficulty": "moderate",
+    "question_en": "Identify the Samas in \"देशनिकाला\" (देश से निकाला गया — अलग होने के भाव में):",
+    "question_hi": "\"देशनिकाला\" तथा \"रोगमुक्त\" शब्दों में कौन-सा तत्पुरुष समास प्रयुक्त है?",
+    "options_en": [
+      "अपादान तत्पुरुष समास",
+      "संबंध तत्पुरुष",
+      "अधिकरण तत्पुरुष",
+      "कर्म तत्पुरुष"
+    ],
+    "options_hi": [
+      "अपादान तत्पुरुष समास",
+      "संबंध तत्पुरुष",
+      "अधिकरण तत्पुरुष",
+      "कर्म तत्पुरुष"
+    ],
+    "correct_option": 0,
+    "explanation_en": "अलगाव के अर्थ में \"से\" (देश से अलग, रोग से मुक्त) आने पर अपादान तत्पुरुष होता है।",
+    "explanation_hi": "अलग होने के अर्थ में \"से\" विभक्ति से अपादान तत्पुरुष बनता है।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: अपादान तत्पुरुष समास।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: अपादान तत्पुरुष समास।",
+    "formula_text": "समास — तत्पुरुष समास",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "समास",
+    "topic_name": "अधिकरण तत्पुरुष",
+    "difficulty": "moderate",
+    "question_en": "Which Samas occurs in \"आपबीती\" (आप पर बीती) and \"जलमग्न\" (जल में मग्न)?",
+    "question_hi": "\"आपबीती\" (आप पर बीती) तथा \"जलमग्न\" (जल में मग्न) में कौन-सा समास है?",
+    "options_en": [
+      "करण तत्पुरुष",
+      "संबंध तत्पुरुष",
+      "द्विगु समास",
+      "अधिकरण तत्पुरुष समास"
+    ],
+    "options_hi": [
+      "करण तत्पुरुष",
+      "संबंध तत्पुरुष",
+      "द्विगु समास",
+      "अधिकरण तत्पुरुष समास"
+    ],
+    "correct_option": 3,
+    "explanation_en": "\"में / पर\" अधिकरण कारक की विभक्ति का लोप होने से अधिकरण तत्पुरुष है।",
+    "explanation_hi": "\"में/पर\" विभक्ति लोप के कारण अधिकरण तत्पुरुष समास है।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: अधिकरण तत्पुरुष समास।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: अधिकरण तत्पुरुष समास।",
+    "formula_text": "समास — अधिकरण तत्पुरुष",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "समास",
+    "topic_name": "नञ् तत्पुरुष",
+    "difficulty": "hard",
+    "question_en": "Which Samas occurs in negative prefixes like \"असत्य\" (न सत्य), \"अनंत\" (न अंत), and \"अधर्म\" (न धर्म)?",
+    "question_hi": "\"असत्य\", \"अधर्म\" तथा \"अनादि\" जैसे निषेधात्मक अर्थ वाले शब्दों में कौन-सा समास होता है?",
+    "options_en": [
+      "अव्ययीभाव समास",
+      "प्रद्विगु समास",
+      "नञ् तत्पुरुष समास",
+      "कर्मधारय समास"
+    ],
+    "options_hi": [
+      "अव्ययीभाव समास",
+      "द्विगु समास",
+      "नञ् तत्पुरुष समास",
+      "कर्मधारय समास"
+    ],
+    "correct_option": 2,
+    "explanation_en": "निषेध (अ, अन्, न) का बोध कराने वाले पदों में नञ् तत्पुरुष समास माना जाता है।",
+    "explanation_hi": "अभाव या निषेध दर्शाने वाले पूर्वपद के कारण नञ् तत्पुरुष समास होता है।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: नञ् तत्पुरुष समास।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: नञ् तत्पुरुष समास।",
+    "formula_text": "समास — नञ् तत्पुरुष",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "समास",
+    "topic_name": "द्वंद्व भेद",
+    "difficulty": "hard",
+    "question_en": "Notice the word \"धर्माधर्म\" (धर्म या अधर्म): which sub-type of Dwandwa Samas does it exemplify?",
+    "question_hi": "\"धर्माधर्म\" (धर्म या अधर्म) तथा \"पाप-पुण्य\" किस द्वंद्व समास के भेद के उदाहरण हैं?",
+    "options_en": [
+      "वैकल्पिक द्वंद्व समास",
+      "इतरेतर द्वंद्व",
+      "समाहार द्वंद्व",
+      "लुप्तपद तत्पुरुष"
+    ],
+    "options_hi": [
+      "वैकल्पिक द्वंद्व समास",
+      "इतरेतर द्वंद्व",
+      "समाहार द्वंद्व",
+      "लुप्तपद तत्पुरुष"
+    ],
+    "correct_option": 0,
+    "explanation_en": "विपरीत शब्दों के बीच \"या / अथवा\" का बोध कराने वाला द्वंद्व वैकल्पिक द्वंद्व कहलाता है।",
+    "explanation_hi": "जहाँ विग्रह में \"या/अथवा\" आए, वहाँ वैकल्पिक द्वंद्व समास होता है।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: वैकल्पिक द्वंद्व समास।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: वैकल्पिक द्वंद्व समास।",
+    "formula_text": "समास — द्वंद्व भेद",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "मुहावरे एवं लोकोक्तियाँ",
+    "topic_name": "प्रचलित मुहावरे",
+    "difficulty": "easy",
+    "question_en": "What is the Hindi idiomatic meaning of \"नौ दो ग्यारह होना\"?",
+    "question_hi": "\"नौ दो ग्यारह होना\" मुहावरे का सही अर्थ क्या है?",
+    "options_en": [
+      "गणित की गिनती करना",
+      "भाग जाना (रफूचक्कर होना)",
+      "इकट्ठा होकर बैठना",
+      "गहरी नींद सोना"
+    ],
+    "options_hi": [
+      "गणित की गिनती करना",
+      "भाग जाना (रफूचक्कर होना)",
+      "इकट्ठा होकर बैठना",
+      "गहरी नींद सोना"
+    ],
+    "correct_option": 1,
+    "explanation_en": "पुलिस को देखते ही चोर नौ दो ग्यारह हो गए अर्थात भाग गए।",
+    "explanation_hi": "इस मुहावरे का अर्थ तुरंत भाग निकलना है।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: भाग जाना (रफूचक्कर होना)।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: भाग जाना (रफूचक्कर होना)।",
+    "formula_text": "मुहावरे एवं लोकोक्तियाँ — प्रचलित मुहावरे",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "मुहावरे एवं लोकोक्तियाँ",
+    "topic_name": "प्रचलित मुहावरे",
+    "difficulty": "easy",
+    "question_en": "What is the meaning of the Hindi idiom \"ईद का चांद होना\"?",
+    "question_hi": "\"ईद का चांद होना\" मुहावरे का सही अर्थ निम्नलिखित में से कौन-सा है?",
+    "options_en": [
+      "अत्यंत क्रोधित होना",
+      "बहुत दिनों बाद दिखाई देना",
+      "खूबसूरत कपड़े पहनना",
+      "अचानक गायब हो जाना"
+    ],
+    "options_hi": [
+      "अत्यंत क्रोधित होना",
+      "बहुत दिनों बाद दिखाई देना",
+      "कपड़े पहनना",
+      "गायब होना"
+    ],
+    "correct_option": 1,
+    "explanation_en": "लंबे अंतराल के पश्चात मुलाकात होने पर \"ईद का चांद होना\" कहा जाता है।",
+    "explanation_hi": "बहुत समय बाद दर्शन देने के अर्थ में इस मुहावरे का प्रयोग होता है।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: बहुत दिनों बाद दिखाई देना।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: बहुत दिनों बाद दिखाई देना।",
+    "formula_text": "मुहावरे एवं लोकोक्तियाँ — प्रचलित मुहावरे",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "मुहावरे एवं लोकोक्तियाँ",
+    "topic_name": "प्रचलित मुहावरे",
+    "difficulty": "easy",
+    "question_en": "What does the idiom \"आँख का तारा\" mean?",
+    "question_hi": "\"आँख का तारा\" मुहावरे का सही अर्थ क्या है?",
+    "options_en": [
+      "आँखों की रोशनी कम होना",
+      "चुपचाप निगरानी रखना",
+      "शत्रु बन जाना",
+      "अत्यंत प्रिय होना"
+    ],
+    "options_hi": [
+      "रोशनी कम होना",
+      "निगरानी रखना",
+      "शत्रु बनना",
+      "अत्यंत प्रिय होना"
+    ],
+    "correct_option": 3,
+    "explanation_en": "बहुत प्यारे व्यक्ति (जैसे माता-पिता के लिए संतान) को आँख का तारा कहते हैं।",
+    "explanation_hi": "आँख का तारा का अर्थ बहुत प्यारा होना है।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: अत्यंत प्रिय होना।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: अत्यंत प्रिय होना।",
+    "formula_text": "मुहावरे एवं लोकोक्तियाँ — प्रचलित मुहावरे",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "वाक्यांश के लिए एक शब्द",
+    "topic_name": "एक शब्द",
+    "difficulty": "easy",
+    "question_en": "Choose the correct one-word Hindi term for: \"जो सब कुछ जानता हो\" (Omniscient):",
+    "question_hi": "\"जो सब कुछ जानता हो\" वाक्यांश के लिए एक शब्द क्या होगा?",
+    "options_en": [
+      "सर्वज्ञ",
+      "अल्पज्ञ",
+      "अज्ञ",
+      "मर्मज्ञ"
+    ],
+    "options_hi": [
+      "सर्वज्ञ",
+      "अल्पज्ञ",
+      "अज्ञ",
+      "मर्मज्ञ"
+    ],
+    "correct_option": 0,
+    "explanation_en": "सब कुछ जानने वाला = सर्वज्ञ; कम जानने वाला = अल्पज्ञ; कुछ न जानने वाला = अज्ञ।",
+    "explanation_hi": "सब कुछ जानने वाले को सर्वज्ञ कहते हैं।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: सर्वज्ञ।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: सर्वज्ञ।",
+    "formula_text": "वाक्यांश के लिए एक शब्द — एक शब्द",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "वाक्यांश के लिए एक शब्द",
+    "topic_name": "एक शब्द",
+    "difficulty": "easy",
+    "question_en": "Choose the one-word Hindi term for: \"जिसका कोई शत्रु न जन्मा हो\":",
+    "question_hi": "\"जिसका कोई शत्रु न जन्मा हो\" वाक्यांश के लिए एक उपयुक्त शब्द चुनें:",
+    "options_en": [
+      "अजय",
+      "अजेय",
+      "अजातशत्रु",
+      "अविजित"
+    ],
+    "options_hi": [
+      "अजय",
+      "अजेय",
+      "अजातशत्रु",
+      "अविजित"
+    ],
+    "correct_option": 2,
+    "explanation_en": "जिसका कोई शत्रु न हो उसे अजातशत्रु कहते हैं; जिसे जीता न जा सके वह अजेय है।",
+    "explanation_hi": "जिसका कोई शत्रु न जन्मा हो = अजातशत्रु।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: अजातशत्रु।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: अजातशत्रु।",
+    "formula_text": "वाक्यांश के लिए एक शब्द — एक शब्द",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "मुहावरे एवं लोकोक्तियाँ",
+    "topic_name": "लोकोक्तियाँ",
+    "difficulty": "moderate",
+    "question_en": "What is the true meaning of the proverb \"अधजल गगरी छलकत जाय\"?",
+    "question_hi": "\"अधजल गगरी छलकत जाय\" लोकोक्ति का सटीक अर्थ क्या है?",
+    "options_en": [
+      "पानी से भरा घड़ा हमेशा ठंडा रहता है",
+      "अल्प ज्ञान या कम गुण वाला व्यक्ति अधिक दिखावा (डींगें मारना) करता है",
+      "मेहनती लोग चुपचाप सफल होते हैं",
+      "दो नावों की सवारी खतरनाक है"
+    ],
+    "options_hi": [
+      "पानी ठंडा रहता है",
+      "कम ज्ञान वाला व्यक्ति अधिक दिखावा करता है",
+      "मेहनती लोग सफल होते हैं",
+      "दो नाव की सवारी"
+    ],
+    "correct_option": 1,
+    "explanation_en": "थोड़ा ज्ञान रखने पर अत्यधिक आडंबर करने के लिए यह लोकोक्ति प्रयुक्त होती है।",
+    "explanation_hi": "अधूरा ज्ञान रखने वाले का अधिक प्रदर्शन करना इसका सही भावार्थ है।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: कम ज्ञान वाला व्यक्ति अधिक दिखावा करता है।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: कम ज्ञान वाला व्यक्ति अधिक दिखावा करता है।",
+    "formula_text": "मुहावरे एवं लोकोक्तियाँ — लोकोक्तियाँ",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "मुहावरे एवं लोकोक्तियाँ",
+    "topic_name": "प्रचलित मुहावरे",
+    "difficulty": "moderate",
+    "question_en": "What does \"काठ का उल्लू\" signify in Hindi usage?",
+    "question_hi": "\"काठ का उल्लू\" मुहावरे का सही अर्थ क्या है?",
+    "options_en": [
+      "बहुत चालाक",
+      "अत्यंत परिश्रमी",
+      "बड़ा मूर्ख (अत्यंत जड़ बुद्धि)",
+      "जंगल में रहने वाला पक्षी"
+    ],
+    "options_hi": [
+      "बहुत चालाक",
+      "अत्यंत परिश्रमी",
+      "बड़ा मूर्ख",
+      "जंगली पक्षी"
+    ],
+    "correct_option": 2,
+    "explanation_en": "काठ के उल्लू का अर्थ पूरी तरह मूर्ख या निर्बुद्धि व्यक्ति होता है।",
+    "explanation_hi": "काठ का उल्लू से तात्पर्य महामूर्ख व्यक्ति से है।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: बड़ा मूर्ख।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: बड़ा मूर्ख।",
+    "formula_text": "मुहावरे एवं लोकोक्तियाँ — प्रचलित मुहावरे",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "मुहावरे एवं लोकोक्तियाँ",
+    "topic_name": "प्रचलित मुहावरे",
+    "difficulty": "moderate",
+    "question_en": "Choose the accurate meaning of \"अंगूठा दिखाना\":",
+    "question_hi": "\"अंगूठा दिखाना\" मुहावरे का सही अर्थ चुनें:",
+    "options_en": [
+      "मौके पर काम करने से साफ मना कर देना",
+      "हस्ताक्षर करके सहमति देना",
+      "प्रशंसा में ताली बजाना",
+      "दूर से इशारा कर बुलाना"
+    ],
+    "options_hi": [
+      "ऐन वक्त पर साफ इनकार कर देना",
+      "हस्ताक्षर करना",
+      "ताली बजाना",
+      "बुलाना"
+    ],
+    "correct_option": 0,
+    "explanation_en": "जरूरत के समय मदद से मुकर जाने को अंगूठा दिखाना कहते हैं।",
+    "explanation_hi": "अवसर पड़ने पर सहायता करने से स्पष्ट मना कर देना।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: ऐन वक्त पर साफ इनकार कर देना।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: ऐन वक्त पर साफ इनकार कर देना।",
+    "formula_text": "मुहावरे एवं लोकोक्तियाँ — प्रचलित मुहावरे",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "वाक्यांश के लिए एक शब्द",
+    "topic_name": "एक शब्द",
+    "difficulty": "moderate",
+    "question_en": "What is the exact one-word Hindi term for: \"जिसके समान दूसरा न हो\"?",
+    "question_hi": "\"जिसके समान कोई दूसरा न हो\" वाक्यांश के लिए एक शब्द चुनें:",
+    "options_en": [
+      "अतुलनीय",
+      "अलौकिक",
+      "अनुपम",
+      "अद्वितीय"
+    ],
+    "options_hi": [
+      "अतुलनीय",
+      "अलौकिक",
+      "अनुपम",
+      "अद्वितीय"
+    ],
+    "correct_option": 3,
+    "explanation_en": "जिसके समान कोई दूसरा न हो = अद्वितीय; जिसकी तुलना न हो सके = अतुलनीय।",
+    "explanation_hi": "अद्वितीय का अर्थ जिसके जैसा दूसरा कोई न हो।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: अद्वितीय।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: अद्वितीय।",
+    "formula_text": "वाक्यांश के लिए एक शब्द — एक शब्द",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "वाक्यांश के लिए एक शब्द",
+    "topic_name": "एक शब्द",
+    "difficulty": "moderate",
+    "question_en": "Select the single Hindi word for: \"गोद लिया हुआ पुत्र\":",
+    "question_hi": "\"गोद लिया हुआ पुत्र\" वाक्यांश के लिए एक सही शब्द क्या है?",
+    "options_en": [
+      "औरस",
+      "जायज",
+      "दत्तक",
+      "सहज"
+    ],
+    "options_hi": [
+      "औरस",
+      "जायज",
+      "दत्तक",
+      "सहज"
+    ],
+    "correct_option": 2,
+    "explanation_en": "विधिक रूप से गोद लिए गए पुत्र को दत्तक कहते हैं (विवाहिता पत्नी से उत्पन्न स्वयं का पुत्र = औरस)।",
+    "explanation_hi": "गोद लिए गए पुत्र को दत्तक पुत्र कहते हैं।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: दत्तक।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: दत्तक।",
+    "formula_text": "वाक्यांश के लिए एक शब्द — एक शब्द",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "वाक्यांश के लिए एक शब्द",
+    "topic_name": "एक शब्द",
+    "difficulty": "moderate",
+    "question_en": "Choose the accurate single word for: \"जिसे जानने की तीव्र इच्छा हो\" (Eager to know):",
+    "question_hi": "\"जानने की इच्छा रखने वाला\" वाक्यांश के लिए सही एक शब्द क्या होगा?",
+    "options_en": [
+      "जिज्ञासु",
+      "पिपासु",
+      "मुमुक्षु",
+      "बुभुक्षु"
+    ],
+    "options_hi": [
+      "जिज्ञासु",
+      "पिपासु",
+      "मुमुक्षु",
+      "बुभुक्षु"
+    ],
+    "correct_option": 0,
+    "explanation_en": "जानने की इच्छा वाला = जिज्ञासु; मोक्ष का इच्छुक = मुमुक्षु; पीने का इच्छुक = पिपासु; खाने का इच्छुक = बुभुक्षु।",
+    "explanation_hi": "जानने की इच्छा रखने वाले व्यक्ति को जिज्ञासु कहते हैं।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: जिज्ञासु।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: जिज्ञासु।",
+    "formula_text": "वाक्यांश के लिए एक शब्द — एक शब्द",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "मुहावरे एवं लोकोक्तियाँ",
+    "topic_name": "लोकोक्तियाँ",
+    "difficulty": "moderate",
+    "question_en": "What is the meaning of \"चोर की दाढ़ी में तिनका\"?",
+    "question_hi": "\"चोर की दाढ़ी में तिनका\" लोकोक्ति का सही भावार्थ क्या है?",
+    "options_en": [
+      "सफाई न रखने से अपराध बढ़ता है",
+      "निर्दोष व्यक्ति सबसे ज्यादा बोलता है",
+      "चोरी के बाद दाढ़ी कटवा लेनी चाहिए",
+      "अपराधी व्यक्ति स्वयं अपने मन के डर से सशंकित रहता है"
+    ],
+    "options_hi": [
+      "सफाई न रखना",
+      "निर्दोष का बोलना",
+      "दाढ़ी कटवाना",
+      "अपराधी का स्वयं शंका में रहना (दोषी का घबराना)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "दोषी व्यक्ति मन ही मन डरा रहता है और असामान्य व्यवहार से पकड़ा जाता है।",
+    "explanation_hi": "अपराधी व्यक्ति अपने ही मन के भय से घबराया और सशंकित रहता है।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: अपराधी का स्वयं शंका में रहना (दोषी का घबराना)।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: अपराधी का स्वयं शंका में रहना (दोषी का घबराना)।",
+    "formula_text": "मुहावरे एवं लोकोक्तियाँ — लोकोक्तियाँ",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "वाक्यांश के लिए एक शब्द",
+    "topic_name": "एक शब्द",
+    "difficulty": "hard",
+    "question_en": "What is the exact one-word term for \"कम खर्च करने वाला\" (Frugal/Thrifty)?",
+    "question_hi": "\"कम खर्च करने वाला\" वाक्यांश के लिए एक उपयुक्त शब्द चुनें:",
+    "options_en": [
+      "अल्पव्ययी केवल",
+      "मितव्ययी",
+      "कृपण (कंजूस)",
+      "अपव्ययी"
+    ],
+    "options_hi": [
+      "मितभाषी",
+      "मितव्ययी",
+      "कृपण",
+      "अपव्ययी"
+    ],
+    "correct_option": 1,
+    "explanation_en": "आवश्यकतानुसार कम व सोच-समझकर खर्च करने वाला \"मितव्ययी\", बिना सोचे अधिक खर्च करने वाला \"अपव्ययी\" तथा बिल्कुल न खर्च करने वाला \"कृपण\" कहलाता है।",
+    "explanation_hi": "सोच-समझकर कम खर्च करने वाले को मितव्ययी (अधिक खर्च = अपव्ययी) कहते हैं।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: मितव्ययी।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: मितव्ययी।",
+    "formula_text": "वाक्यांश के लिए एक शब्द — एक शब्द",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "मुहावरे एवं लोकोक्तियाँ",
+    "topic_name": "लोकोक्तियाँ",
+    "difficulty": "hard",
+    "question_en": "What does \"खग जाने खग ही की भाषा\" mean?",
+    "question_hi": "\"खग जाने खग ही की भाषा\" लोकोक्ति का सही अर्थ क्या है?",
+    "options_en": [
+      "पक्षियों की बोली वैज्ञानिक भी समझ सकते हैं",
+      "बोलचाल से भाषा समृद्ध होती है",
+      "समान प्रवृत्ति या संगति वाले लोग ही एक-दूसरे के मन की बात समझते हैं",
+      "पड़ोसी हमेशा झगड़ते रहते हैं"
+    ],
+    "options_hi": [
+      "वैज्ञानिक पक्षियों की बोली समझते हैं",
+      "भाषा समृद्ध होती है",
+      "समान प्रवृत्ति वाले ही एक-दूसरे को भली-भाँति समझते हैं",
+      "पड़ोसी झगड़ते हैं"
+    ],
+    "correct_option": 2,
+    "explanation_en": "एक जैसे स्वभाव या क्षेत्र के लोग अपने साथियों के संकेत तुरंत समझ लेते हैं।",
+    "explanation_hi": "समान स्वभाव वाले लोग ही आपस की गूढ़ बात समझ पाते हैं।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: समान प्रवृत्ति वाले ही एक-दूसरे को भली-भाँति समझते हैं।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: समान प्रवृत्ति वाले ही एक-दूसरे को भली-भाँति समझते हैं।",
+    "formula_text": "मुहावरे एवं लोकोक्तियाँ — लोकोक्तियाँ",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "वाक्यांश के लिए एक शब्द",
+    "topic_name": "एक शब्द",
+    "difficulty": "hard",
+    "question_en": "Select the single Hindi word for \"हाथी हाँकने का छोटा भाला / लोहे का हुक\":",
+    "question_hi": "\"हाथी हाँकने का लोहे का छोटा भाला (हुक)\" के लिए एक शब्द क्या होगा?",
+    "options_en": [
+      "अंकुश",
+      "परशु",
+      "त्रिशूल",
+      "पाश"
+    ],
+    "options_hi": [
+      "अंकुश",
+      "परशु",
+      "त्रिशूल",
+      "पाश"
+    ],
+    "correct_option": 0,
+    "explanation_en": "हाथी को नियंत्रित करने के लिए महावत के हाथ में रहने वाले हुकदार भाले को \"अंकुश\" कहते हैं।",
+    "explanation_hi": "हाथी को वश में करने वाले यंत्र को \"अंकुश\" कहा जाता है।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: अंकुश।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: अंकुश।",
+    "formula_text": "वाक्यांश के लिए एक शब्द — एक शब्द",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "उपसर्ग एवं प्रत्यय",
+    "topic_name": "उपसर्ग पहचान",
+    "difficulty": "easy",
+    "question_en": "Identify the prefix (उपसर्ग) in the Hindi word \"अधिकार\" (Right/Authority):",
+    "question_hi": "\"अधिकार\" शब्द में कौन-सा उपसर्ग प्रयुक्त हुआ है?",
+    "options_en": [
+      "अ",
+      "अध",
+      "कार",
+      "अधि"
+    ],
+    "options_hi": [
+      "अ",
+      "अध",
+      "कार",
+      "अधि"
+    ],
+    "correct_option": 3,
+    "explanation_en": "अधि + कार = अधिकार (यहाँ \"अधि\" संस्कृत उपसर्ग और \"कार\" मूल शब्द है)।",
+    "explanation_hi": "\"अधिकार\" में \"अधि\" उपसर्ग लगा है।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: अधि।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: अधि।",
+    "formula_text": "उपसर्ग एवं प्रत्यय — उपसर्ग पहचान",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "उपसर्ग एवं प्रत्यय",
+    "topic_name": "प्रत्यय पहचान",
+    "difficulty": "easy",
+    "question_en": "Identify the suffix (प्रत्यय) in the word \"लिखावट\" (Handwriting):",
+    "question_hi": "\"लिखावट\" शब्द में कौन-सा प्रत्यय लगा हुआ है?",
+    "options_en": [
+      "आवट",
+      "वट",
+      "अट",
+      "लिख"
+    ],
+    "options_hi": [
+      "आवट",
+      "वट",
+      "अट",
+      "लिख"
+    ],
+    "correct_option": 0,
+    "explanation_en": "लिख (धातु) + आवट = लिखावट (यह भाववाचक कृत प्रत्यय का उदाहरण है)।",
+    "explanation_hi": "लिख धातु में \"आवट\" प्रत्यय जोड़ने से \"लिखावट\" बनता है।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: आवट।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: आवट।",
+    "formula_text": "उपसर्ग एवं प्रत्यय — प्रत्यय पहचान",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "कारक एवं वचन",
+    "topic_name": "कारक विभक्ति",
+    "difficulty": "easy",
+    "question_en": "Identify the Karaka (कारक) in the sentence: \"पेड़ से पत्ता गिरा\":",
+    "question_hi": "\"पेड़ से पत्ता गिरा\" वाक्य में कौन-सा कारक प्रयुक्त हुआ है?",
+    "options_en": [
+      "करण कारक",
+      "अपादान कारक",
+      "संप्रदान कारक",
+      "संबंध कारक"
+    ],
+    "options_hi": [
+      "करण कारक",
+      "अपादान कारक",
+      "संप्रदान कारक",
+      "संबंध कारक"
+    ],
+    "correct_option": 1,
+    "explanation_en": "पत्ता पेड़ से अलग हो रहा है; अलगाव के अर्थ में \"से\" अपादान कारक होता है।",
+    "explanation_hi": "अलग होने (पृथकता) के भाव के कारण यहाँ अपादान कारक है।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: अपादान कारक।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: अपादान कारक।",
+    "formula_text": "कारक एवं वचन — कारक विभक्ति",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "हिंदी साहित्य एवं रचनाकार",
+    "topic_name": "प्रमुख रचनाएँ",
+    "difficulty": "easy",
+    "question_en": "Who composed the monumental Hindi epic \"कामायनी\" (Kamayani)?",
+    "question_hi": "प्रसिद्ध हिंदी महाकाव्य \"कामायनी\" के रचयिता कौन हैं?",
+    "options_en": [
+      "सुमित्रानंदन पंत",
+      "महादेवी वर्मा",
+      "जयशंकर प्रसाद",
+      "मैथिलीशरण गुप्त"
+    ],
+    "options_hi": [
+      "सुमित्रानंदन पंत",
+      "महादेवी वर्मा",
+      "जयशंकर प्रसाद",
+      "मैथिलीशरण गुप्त"
+    ],
+    "correct_option": 2,
+    "explanation_en": "छायावादी युग के प्रमुख स्तंभ जयशंकर प्रसाद ने 1936 में कामायनी महाकाव्य लिखा।",
+    "explanation_hi": "कामायनी महाकाव्य की रचना जयशंकर प्रसाद ने की थी।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: जयशंकर प्रसाद।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: जयशंकर प्रसाद।",
+    "formula_text": "हिंदी साहित्य एवं रचनाकार — प्रमुख रचनाएँ",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "उपसर्ग एवं प्रत्यय",
+    "topic_name": "उपसर्ग पहचान",
+    "difficulty": "moderate",
+    "question_en": "Identify the prefix (उपसर्ग) in \"अत्यधिक\" (Excessive):",
+    "question_hi": "\"अत्यधिक\" शब्द में प्रयुक्त सही उपसर्ग पहचानें:",
+    "options_en": [
+      "अ",
+      "अत्य",
+      "अत",
+      "अति"
+    ],
+    "options_hi": [
+      "अ",
+      "अत्य",
+      "अत",
+      "अति"
+    ],
+    "correct_option": 3,
+    "explanation_en": "अति + अधिक = अत्यधिक (यण् संधि के कारण इ का य हो जाता है)।",
+    "explanation_hi": "अति + अधिक से \"अत्यधिक\" बनता है, अतः उपसर्ग \"अति\" है।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: अति।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: अति।",
+    "formula_text": "उपसर्ग एवं प्रत्यय — उपसर्ग पहचान",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "उपसर्ग एवं प्रत्यय",
+    "topic_name": "प्रत्यय पहचान",
+    "difficulty": "moderate",
+    "question_en": "Identify the suffix in \"सुंदरता\" and note whether \"इक\" suffix changes the initial vowel in \"सामाजिक\": specifically, what is the root word + suffix in \"सामाजिक\"?",
+    "question_hi": "\"सामाजिक\" शब्द में मूल शब्द और प्रत्यय का सही विभाजन क्या है?",
+    "options_en": [
+      "सामाज + इक",
+      "समाज + इक",
+      "सम + आजिक",
+      "समाजि + क"
+    ],
+    "options_hi": [
+      "सामाज + इक",
+      "समाज + इक",
+      "सम + आजिक",
+      "समाजि + क"
+    ],
+    "correct_option": 1,
+    "explanation_en": "\"इक\" प्रत्यय लगने पर प्रथम स्वर अ का आ में दीर्घीकरण होता है: समाज + इक = सामाजिक।",
+    "explanation_hi": "समाज में \"इक\" प्रत्यय लगने से प्रथम स्वर \"स\" का \"सा\" हो जाता है: सामाजिक।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: समाज + इक।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: समाज + इक।",
+    "formula_text": "उपसर्ग एवं प्रत्यय — प्रत्यय पहचान",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "कारक एवं वचन",
+    "topic_name": "सदैव बहुवचन शब्द",
+    "difficulty": "moderate",
+    "question_en": "Which Hindi noun below is ALWAYS used in the Plural form (नित्य बहुवचन)?",
+    "question_hi": "निम्नलिखित में से कौन-सा शब्द हिंदी व्याकरण में \"सदैव बहुवचन\" (नित्य बहुवचन) के रूप में प्रयुक्त होता है?",
+    "options_en": [
+      "प्राण (तथा हस्ताक्षर, दर्शन, आँसू)",
+      "जनता",
+      "वर्षा",
+      "सोना"
+    ],
+    "options_hi": [
+      "प्राण (तथा दर्शन, आँसू)",
+      "जनता",
+      "वर्षा",
+      "सोना"
+    ],
+    "correct_option": 0,
+    "explanation_en": "प्राण, दर्शन, आँसू, होश, हस्ताक्षर, बाल हमेशा बहुवचन होते हैं; जनता, वर्षा, सोना व पानी नित्य एकवचन हैं।",
+    "explanation_hi": "\"प्राण\" शब्द सदैव बहुवचन में प्रयुक्त होता है (\"उसके प्राण निकल गए\")।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: प्राण (तथा दर्शन, आँसू)।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: प्राण (तथा दर्शन, आँसू)।",
+    "formula_text": "कारक एवं वचन — सदैव बहुवचन शब्द",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "कारक एवं वचन",
+    "topic_name": "संज्ञा एवं सर्वनाम",
+    "difficulty": "moderate",
+    "question_en": "Identify the total number of standard Sarvanam (Pronouns) count recognized in Hindi grammar (मैं, तू, आप, यह, वह, जो, सो, कौन, क्या, कोई, कुछ — i.e., total count):",
+    "question_hi": "हिंदी व्याकरण में मूल सर्वनामों की कुल संख्या कितनी मानी जाती है (जबकि सर्वनाम के भेद 6 हैं)?",
+    "options_en": [
+      "6 मूल सर्वनाम",
+      "8 मूल सर्वनाम",
+      "11 मूल सर्वनाम",
+      "14 मूल सर्वनाम"
+    ],
+    "options_hi": [
+      "6 मूल सर्वनाम",
+      "8 मूल सर्वनाम",
+      "11 मूल सर्वनाम",
+      "14 मूल सर्वनाम"
+    ],
+    "correct_option": 2,
+    "explanation_en": "हिंदी में सर्वनाम के 6 भेद हैं और कुल 11 मूल सर्वनाम (मैं, तू, आप, यह, वह, जो, सो, कौन, क्या, कोई, कुछ) हैं।",
+    "explanation_hi": "सर्वनाम के भेद 6 हैं, किंतु मूल सर्वनाम शब्दों की संख्या 11 होती है।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: 11 मूल सर्वनाम।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: 11 मूल सर्वनाम।",
+    "formula_text": "कारक एवं वचन — संज्ञा एवं सर्वनाम",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "क्रिया एवं वाच्य",
+    "topic_name": "वाच्य पहचान",
+    "difficulty": "moderate",
+    "question_en": "Identify the Voice (वाच्य) in: \"दादीजी से चला नहीं जाता\":",
+    "question_hi": "\"दादीजी से चला नहीं जाता\" वाक्य में कौन-सा वाच्य है?",
+    "options_en": [
+      "कर्तृवाच्य",
+      "कर्मवाच्य",
+      "प्रेरणार्थक वाच्य",
+      "भाववाच्य"
+    ],
+    "options_hi": [
+      "कर्तृवाच्य",
+      "कर्मवाच्य",
+      "प्रेरणार्थक वाच्य",
+      "भाववाच्य"
+    ],
+    "correct_option": 3,
+    "explanation_en": "अकर्मक क्रिया के साथ असमर्थता या भाव की प्रधानता होने पर भाववाच्य (सदैव एकवचन पुल्लिंग अन्य पुरुष क्रिया) होता है।",
+    "explanation_hi": "यहाँ अकर्मक क्रिया व असमर्थता का भाव प्रमुख होने से भाववाच्य है।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: भाववाच्य।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: भाववाच्य।",
+    "formula_text": "क्रिया एवं वाच्य — वाच्य पहचान",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "काल एवं क्रिया",
+    "topic_name": "अकर्मक क्रिया",
+    "difficulty": "moderate",
+    "question_en": "Identify the Intransitive Verb (अकर्मक क्रिया) sentence among the following:",
+    "question_hi": "निम्नलिखित में से किस वाक्य में \"अकर्मक क्रिया\" प्रयुक्त हुई है?",
+    "options_en": [
+      "राम ने रावण को मारा।",
+      "पक्षी आकाश में उड़ रहे हैं।",
+      "बच्चा दूध पी रहा है।",
+      "गीता पत्र लिखती है।"
+    ],
+    "options_hi": [
+      "राम ने रावण को मारा।",
+      "पक्षी आकाश में उड़ रहे हैं।",
+      "बच्चा दूध पी रहा है।",
+      "गीता पत्र लिखती है।"
+    ],
+    "correct_option": 1,
+    "explanation_en": "उड़ना, सोना, हँसना, रोना अकर्मक क्रियाएँ हैं क्योंकि इनमें कर्म की अपेक्षा नहीं होती (\"क्या उड़ा?\" का उत्तर कर्म नहीं देता)।",
+    "explanation_hi": "\"उड़ना\" अकर्मक क्रिया है, जबकि मारना, पीना और लिखना सकर्मक क्रियाएँ हैं।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: पक्षी आकाश में उड़ रहे हैं।।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: पक्षी आकाश में उड़ रहे हैं।।",
+    "formula_text": "काल एवं क्रिया — अकर्मक क्रिया",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "हिंदी साहित्य एवं रचनाकार",
+    "topic_name": "ज्ञानपीठ पुरस्कार",
+    "difficulty": "moderate",
+    "question_en": "For which poetry collection did Hindi poetess Mahadevi Verma receive the prestigious Jnanpith Award in 1982?",
+    "question_hi": "हिंदी कवयित्री महादेवी वर्मा को 1982 में किस काव्य-संग्रह के लिए भारतीय ज्ञानपीठ पुरस्कार प्रदान किया गया था?",
+    "options_en": [
+      "यामा (Yama)",
+      "निहार",
+      "नीरजा",
+      "दीपशिखा"
+    ],
+    "options_hi": [
+      "यामा",
+      "निहार",
+      "नीरजा",
+      "दीपशिखा"
+    ],
+    "correct_option": 0,
+    "explanation_en": "महादेवी वर्मा (\"आधुनिक युग की मीरा\") को 1982 में \"यामा\" पर ज्ञानपीठ पुरस्कार मिला था।",
+    "explanation_hi": "\"यामा\" कृति के लिए महादेवी वर्मा को 1982 में ज्ञानपीठ पुरस्कार से सम्मानित किया गया।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: यामा।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: यामा।",
+    "formula_text": "हिंदी साहित्य एवं रचनाकार — ज्ञानपीठ पुरस्कार",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "हिंदी साहित्य एवं रचनाकार",
+    "topic_name": "प्रथम ज्ञानपीठ हिंदी",
+    "difficulty": "moderate",
+    "question_en": "Who was the VERY FIRST Hindi poet to win the Jnanpith Award in 1968 for his poetry work \"चिदंबरा\"?",
+    "question_hi": "1968 में \"चिदंबरा\" कृति के लिए हिंदी साहित्य का प्रथम ज्ञानपीठ पुरस्कार किसे प्राप्त हुआ था?",
+    "options_en": [
+      "रामधारी सिंह दिनकर",
+      "सच्चिदानंद हीरानंद वात्स्यायन अज्ञेय",
+      "हरिवंशराय बच्चन",
+      "सुमित्रानंदन पंत"
+    ],
+    "options_hi": [
+      "रामधारी सिंह दिनकर",
+      "अज्ञेय",
+      "हरिवंशराय बच्चन",
+      "सुमित्रानंदन पंत"
+    ],
+    "correct_option": 3,
+    "explanation_en": "सुमित्रानंदन पंत (\"प्रकृति के सुकुमार कवि\") ने 1968 में हिंदी का पहला ज्ञानपीठ जीता; दिनकर को 1972 में उर्वशी के लिए मिला।",
+    "explanation_hi": "1968 में चिदंबरा के लिए सुमित्रानंदन पंत को प्रथम हिंदी ज्ञानपीठ मिला।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: सुमित्रानंदन पंत।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: सुमित्रानंदन पंत।",
+    "formula_text": "हिंदी साहित्य एवं रचनाकार — प्रथम ज्ञानपीठ हिंदी",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "भाषा एवं लिपि",
+    "topic_name": "संविधान की आठवीं अनुसूची",
+    "difficulty": "hard",
+    "question_en": "Under Article 343(1) of the Indian Constitution, what are the Official Language of the Union and its prescribed script?",
+    "question_hi": "भारतीय संविधान के अनुच्छेद 343(1) के अनुसार संघ की राजभाषा और उसकी निर्धारित लिपि क्रमशः क्या हैं?",
+    "options_en": [
+      "हिंदी तथा ब्राह्मी लिपि",
+      "हिंदी तथा देवनागरी लिपि",
+      "संस्कृत तथा देवनागरी लिपि",
+      "हिंदी तथा खरोष्ठी लिपि"
+    ],
+    "options_hi": [
+      "हिंदी व ब्राह्मी लिपि",
+      "हिंदी तथा देवनागरी लिपि",
+      "संस्कृत व देवनागरी लिपि",
+      "हिंदी व खरोष्ठी लिपि"
+    ],
+    "correct_option": 1,
+    "explanation_en": "14 सितंबर 1949 को संविधान सभा ने हिंदी को राजभाषा व देवनागरी को लिपि स्वीकार किया (14 सितंबर = राष्ट्रीय हिंदी दिवस)।",
+    "explanation_hi": "अनुच्छेद 343(1) के अनुसार संघ की राजभाषा हिंदी और लिपि देवनागरी है।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: हिंदी तथा देवनागरी लिपि।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: हिंदी तथा देवनागरी लिपि।",
+    "formula_text": "भाषा एवं लिपि — संविधान की आठवीं अनुसूची",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "भाषा एवं लिपि",
+    "topic_name": "हिंदी की बोलियाँ",
+    "difficulty": "hard",
+    "question_en": "\"ब्रजभाषा\", \"खड़ीबोली (कौरवी)\" तथा \"बुंदेली\" बोलियाँ हिंदी के किस उपभाषा वर्ग के अंतर्गत आती हैं?",
+    "question_hi": "\"ब्रजभाषा\", \"खड़ीबोली (कौरवी)\" और \"बुंदेली\" बोलियाँ हिंदी की किस उपभाषा के अंतर्गत आती हैं?",
+    "options_en": [
+      "पूर्वी हिंदी",
+      "बिहारी हिंदी",
+      "पश्चिमी हिंदी",
+      "पहाड़ी हिंदी"
+    ],
+    "options_hi": [
+      "पूर्वी हिंदी",
+      "बिहारी हिंदी",
+      "पश्चिमी हिंदी",
+      "पहाड़ी हिंदी"
+    ],
+    "correct_option": 2,
+    "explanation_en": "पश्चिमी हिंदी (शौरसेनी अपभ्रंश): खड़ीबोली, ब्रज, हरियाणवी (बांगरू), बुंदेली, कन्नौजी; पूर्वी हिंदी: अवधी, बघेली, छत्तीसगढ़ी।",
+    "explanation_hi": "खड़ीबोली, ब्रजभाषा और बुंदेली पश्चिमी हिंदी उपभाषा वर्ग की प्रमुख बोलियाँ हैं।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: पश्चिमी हिंदी।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: पश्चिमी हिंदी।",
+    "formula_text": "भाषा एवं लिपि — हिंदी की बोलियाँ",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  },
+  {
+    "section": "General Hindi",
+    "subject_name": "General Hindi",
+    "chapter_name": "शब्द भेद",
+    "topic_name": "विदेशी एवं संकर शब्द",
+    "difficulty": "hard",
+    "question_en": "\"रेलगाड़ी\" (अंग्रेजी Rail + हिंदी गाड़ी) तथा \"टिकटघर\" (टिकट + घर) किस श्रेणी के शब्द कहलाते हैं?",
+    "question_hi": "\"रेलगाड़ी\" (Rail + गाड़ी) और \"छायादार\" (संस्कृत + फारसी) जैसे दो अलग भाषाओं के शब्दों से बने शब्द क्या कहलाते हैं?",
+    "options_en": [
+      "संकर शब्द (Hybrid Words)",
+      "रूढ़ शब्द",
+      "यौगिक तत्सम केवल",
+      "योगरूढ़ देशज"
+    ],
+    "options_hi": [
+      "संकर शब्द",
+      "रूढ़ शब्द",
+      "यौगिक तत्सम",
+      "देशज"
+    ],
+    "correct_option": 0,
+    "explanation_en": "दो भिन्न भाषाओं के शब्दों के मेल से बने नए शब्द \"संकर शब्द\" कहलाते हैं।",
+    "explanation_hi": "दो अलग भाषाओं के योग से बनने वाले शब्द संकर शब्द कहलाते हैं।",
+    "shortcut_en": "मुख्य हिंदी व्याकरण नियम: संकर शब्द।",
+    "shortcut_hi": "मुख्य हिंदी व्याकरण नियम: संकर शब्द।",
+    "formula_text": "शब्द भेद — विदेशी एवं संकर शब्द",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "up-police",
+      "up-police-si",
+      "uppsc-ro-aro",
+      "upsssc-pet",
+      "upsssc-lekhpal",
+      "ctet"
+    ]
+  }
+]

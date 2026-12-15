@@ -1,0 +1,1802 @@
+[
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Computer Science & CS Core",
+    "topic_name": "Binary & Octal Systems",
+    "difficulty": "easy",
+    "question_en": "Which base-8 positional number system uses digits strictly from 0 through 7 and maps 3 binary bits per digit cleanly?",
+    "question_hi": "कौन-सी आधार-8 संख्या प्रणाली केवल 0 से 7 तक के अंकों का उपयोग करती है और प्रति अंक 3 बाइनरी बिट्स दर्शाती है?",
+    "options_en": [
+      "Hexadecimal System",
+      "Octal Number System",
+      "Decimal System",
+      "BCD Excess-3"
+    ],
+    "options_hi": [
+      "हेक्साडेसिमल",
+      "अष्टाधारी (Octal) संख्या प्रणाली",
+      "दशमलव प्रणाली",
+      "BCD एक्सेस-3"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Octal (Base 8) groups 3 binary bits; Hexadecimal (Base 16) groups 4 binary bits.",
+    "explanation_hi": "Octal प्रणाली का आधार 8 होता है और प्रत्येक ऑक्टल अंक 3 बिट्स का प्रतिनिधित्व करता है।",
+    "shortcut_en": "Key CS/Commerce Concept: Octal Number System.",
+    "shortcut_hi": "मुख्य सिद्धांत: अष्टाधारी (Octal) संख्या प्रणाली।",
+    "formula_text": "Computer Science & CS Core — Binary & Octal Systems",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Computer Science & CS Core",
+    "topic_name": "HTML & HTTP Codes",
+    "difficulty": "easy",
+    "question_en": "Which standard HTTP response status code indicates that a requested webpage or API endpoint could NOT be found on the server?",
+    "question_hi": "वेब ब्राउजिंग में कौन-सा मानक HTTP स्टेटस कोड दर्शाता है कि अनुरोधित वेबपेज सर्वर पर नहीं मिला (Not Found)?",
+    "options_en": [
+      "200 OK",
+      "301 Moved Permanently",
+      "500 Internal Server Error",
+      "404 Not Found"
+    ],
+    "options_hi": [
+      "200 OK",
+      "301 स्थायी पुनर्निर्देशन",
+      "500 आंतरिक सर्वर त्रुटि",
+      "404 Not Found"
+    ],
+    "correct_option": 3,
+    "explanation_en": "200 = Success; 301 = Permanent Redirect; 401 = Unauthorized; 404 = Not Found; 500 = Server Error.",
+    "explanation_hi": "404 का अर्थ Not Found, 200 का OK तथा 500 का Internal Server Error होता है।",
+    "shortcut_en": "Key CS/Commerce Concept: 404 Not Found.",
+    "shortcut_hi": "मुख्य सिद्धांत: 404 Not Found।",
+    "formula_text": "Computer Science & CS Core — HTML & HTTP Codes",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Computer Science & CS Core",
+    "topic_name": "SQL Aggregate Functions",
+    "difficulty": "easy",
+    "question_en": "Which SQL clause groups rows having identical values in specified columns before applying aggregate functions like COUNT() or SUM()?",
+    "question_hi": "SQL में COUNT() या SUM() जैसे एग्रीगेट फ़ंक्शन लगाने से पहले समान मान वाली पंक्तियों को एक समूह में बाँटने के लिए किस क्लॉज का उपयोग होता है?",
+    "options_en": [
+      "GROUP BY",
+      "ORDER BY",
+      "DISTINCT ONLY",
+      "TRUNCATE"
+    ],
+    "options_hi": [
+      "GROUP BY",
+      "ORDER BY",
+      "केवल DISTINCT",
+      "TRUNCATE"
+    ],
+    "correct_option": 0,
+    "explanation_en": "GROUP BY forms summary buckets; HAVING filters grouped aggregates (whereas WHERE filters individual rows prior to grouping).",
+    "explanation_hi": "GROUP BY समान मान वाली पंक्तियों का समूह बनाता है (और समूहित परिणामों को HAVING से फ़िल्टर किया जाता है)।",
+    "shortcut_en": "Key CS/Commerce Concept: GROUP BY.",
+    "shortcut_hi": "मुख्य सिद्धांत: GROUP BY।",
+    "formula_text": "Computer Science & CS Core — SQL Aggregate Functions",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Computer Science & CS Core",
+    "topic_name": "Python Fundamentals",
+    "difficulty": "easy",
+    "question_en": "In Python, which keyword is used to define a user-created reusable function block?",
+    "question_hi": "Python प्रोग्रामिंग में उपयोगकर्ता द्वारा नया फ़ंक्शन परिभाषित करने के लिए किस कीवर्ड का प्रयोग होता है?",
+    "options_en": [
+      "func",
+      "def",
+      "lambda_define",
+      "void"
+    ],
+    "options_hi": [
+      "func",
+      "def",
+      "lambda_define",
+      "void"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Python functions start with `def function_name(params):`.",
+    "explanation_hi": "Python में फ़ंक्शन बनाने के लिए `def` कीवर्ड का उपयोग किया जाता है।",
+    "shortcut_en": "Key CS/Commerce Concept: def.",
+    "shortcut_hi": "मुख्य सिद्धांत: def।",
+    "formula_text": "Computer Science & CS Core — Python Fundamentals",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Computer Science & CS Core",
+    "topic_name": "Data Structures Queue",
+    "difficulty": "easy",
+    "question_en": "Which fundamental operation adds a new item at the REAR end of a FIFO Queue?",
+    "question_hi": "FIFO क्यू (Queue) के पिछले (Rear) सिरे पर नया डेटा तत्व जोड़ने की मूलभूत संक्रिया क्या कहलाती है?",
+    "options_en": [
+      "Pop",
+      "Dequeue",
+      "Enqueue",
+      "Peek Only"
+    ],
+    "options_hi": [
+      "Pop",
+      "Dequeue",
+      "Enqueue",
+      "केवल Peek"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Enqueue inserts at the Rear; Dequeue removes from the Front.",
+    "explanation_hi": "क्यू में तत्व जोड़ना Enqueue और सामने से निकालना Dequeue कहलाता है।",
+    "shortcut_en": "Key CS/Commerce Concept: Enqueue.",
+    "shortcut_hi": "मुख्य सिद्धांत: Enqueue।",
+    "formula_text": "Computer Science & CS Core — Data Structures Queue",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Computer Science & CS Core",
+    "topic_name": "Web Security & Cookies",
+    "difficulty": "easy",
+    "question_en": "What small text file stored by a web browser on the user's device remembers login sessions and user preferences across page visits?",
+    "question_hi": "वेब ब्राउज़र द्वारा उपयोगकर्ता के कंप्यूटर पर सहेजी गई वह छोटी टेक्स्ट फ़ाइल क्या कहलाती है जो लॉगिन सेशन और प्राथमिकताएँ याद रखती है?",
+    "options_en": [
+      "MAC Frame",
+      "Firewall Packet",
+      "Bios Firmware",
+      "HTTP Cookie"
+    ],
+    "options_hi": [
+      "MAC फ्रेम",
+      "फ़ायरवॉल पैकेट",
+      "BIOS फर्मवेयर",
+      "HTTP कुकी (Cookie)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Cookies persist client session identifiers across stateless HTTP requests.",
+    "explanation_hi": "HTTP कुकीज़ वेब साइट पर लॉगिन स्टेट और उपयोगकर्ता प्राथमिकताएँ सहेजती हैं।",
+    "shortcut_en": "Key CS/Commerce Concept: HTTP Cookie.",
+    "shortcut_hi": "मुख्य सिद्धांत: HTTP कुकी (Cookie)।",
+    "formula_text": "Computer Science & CS Core — Web Security & Cookies",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Computer Science & CS Core",
+    "topic_name": "Git Version Control",
+    "difficulty": "easy",
+    "question_en": "In Git distributed version control, which command records a permanent snapshot of staged changes into the local repository history?",
+    "question_hi": "Git वर्जन कंट्रोल सिस्टम में स्टेज किए गए बदलावों का स्थायी स्नैपशॉट लोकल रिपॉजिटरी इतिहास में सेव करने के लिए किस कमांड का उपयोग होता है?",
+    "options_en": [
+      "git clone",
+      "git commit",
+      "git status",
+      "git fetch"
+    ],
+    "options_hi": [
+      "git clone",
+      "git commit",
+      "git status",
+      "git fetch"
+    ],
+    "correct_option": 1,
+    "explanation_en": "git add stages changes; git commit records snapshot locally; git push uploads commits to remote.",
+    "explanation_hi": "git add बदलावों को स्टेज करता है और git commit उन्हें रिपॉजिटरी इतिहास में दर्ज करता है।",
+    "shortcut_en": "Key CS/Commerce Concept: git commit.",
+    "shortcut_hi": "मुख्य सिद्धांत: git commit।",
+    "formula_text": "Computer Science & CS Core — Git Version Control",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Computer Science & CS Core",
+    "topic_name": "Spreadsheet Logic",
+    "difficulty": "easy",
+    "question_en": "Which Excel logical function tests a condition and returns one value if TRUE and another value if FALSE?",
+    "question_hi": "MS Excel में कौन-सा तार्किक फ़ंक्शन शर्त की जांच कर सत्य होने पर एक मान और असत्य होने पर दूसरा मान लौटाता है?",
+    "options_en": [
+      "IF()",
+      "VLOOKUP()",
+      "SUMIF()",
+      "CONCAT()"
+    ],
+    "options_hi": [
+      "IF()",
+      "VLOOKUP()",
+      "SUMIF()",
+      "CONCAT()"
+    ],
+    "correct_option": 0,
+    "explanation_en": "=IF(condition, value_if_true, value_if_false) implements conditional branching in spreadsheets.",
+    "explanation_hi": "=IF() फ़ंक्शन शर्त के सत्य/असत्य के अनुसार परिणाम प्रदान करता है।",
+    "shortcut_en": "Key CS/Commerce Concept: IF().",
+    "shortcut_hi": "मुख्य सिद्धांत: IF()।",
+    "formula_text": "Computer Science & CS Core — Spreadsheet Logic",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Computer Science & CS Core",
+    "topic_name": "SQL DDL vs DML",
+    "difficulty": "moderate",
+    "question_en": "Which SQL command belongs strictly to DDL (Data Definition Language) and removes BOTH all rows AND the table structure itself from the database?",
+    "question_hi": "कौन-सा SQL कमांड DDL श्रेणी का है जो तालिका की सभी पंक्तियों के साथ-साथ पूरी तालिका की संरचना को भी डेटाबेस से हटा देता है?",
+    "options_en": [
+      "DELETE FROM",
+      "UPDATE",
+      "SELECT",
+      "DROP TABLE"
+    ],
+    "options_hi": [
+      "DELETE FROM",
+      "UPDATE",
+      "SELECT",
+      "DROP TABLE"
+    ],
+    "correct_option": 3,
+    "explanation_en": "DROP TABLE removes schema + data (DDL); TRUNCATE removes all rows keeping empty structure (DDL); DELETE removes selective rows (DML).",
+    "explanation_hi": "DROP TABLE पूरी तालिका व उसकी संरचना हटा देता है, जबकि DELETE (DML) केवल पंक्तियाँ हटाता है।",
+    "shortcut_en": "Key CS/Commerce Concept: DROP TABLE.",
+    "shortcut_hi": "मुख्य सिद्धांत: DROP TABLE।",
+    "formula_text": "Computer Science & CS Core — SQL DDL vs DML",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Computer Science & CS Core",
+    "topic_name": "C++ OOP Concepts",
+    "difficulty": "moderate",
+    "question_en": "Which Object-Oriented Programming (OOP) mechanism bundles data fields and methods together inside a class while hiding internal state behind controlled access specifiers (private/public)?",
+    "question_hi": "ऑब्जेक्ट-ओरिएंटेड प्रोग्रामिंग (OOP) का कौन-सा सिद्धांत डेटा और मेथड्स को एक क्लास में बांधता है तथा निजी डेटा को नियंत्रित एक्सेस से सुरक्षित रखता है?",
+    "options_en": [
+      "Function Overloading",
+      "Recursion Unrolling",
+      "Encapsulation (with Data Hiding)",
+      "Linear Paging"
+    ],
+    "options_hi": [
+      "फ़ंक्शन ओवरलोडिंग",
+      "रिकर्शन",
+      "एनकैप्सुलेशन (Encapsulation / डेटा छिपाव)",
+      "लीनियर पेजिंग"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Encapsulation wraps data and behaviour together and restricts direct mutation via private/protected visibility.",
+    "explanation_hi": "एनकैप्सुलेशन डेटा और फंक्शन्स को एक इकाई में लपेटकर अनधिकृत एक्सेस से बचाता है।",
+    "shortcut_en": "Key CS/Commerce Concept: Encapsulation (with Data Hiding).",
+    "shortcut_hi": "मुख्य सिद्धांत: एनकैप्सुलेशन (Encapsulation / डेटा छिपाव)।",
+    "formula_text": "Computer Science & CS Core — C++ OOP Concepts",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Computer Science & CS Core",
+    "topic_name": "Breadth vs Depth Graph Search",
+    "difficulty": "moderate",
+    "question_en": "Which explicit data structure does Breadth-First Search (BFS) use to explore graph vertices level by level?",
+    "question_hi": "ग्राफ में Breadth-First Search (BFS) एल्गोरिदम स्तर-दर-स्तर (Level-by-level) नोड्स को खोजने के लिए किस डेटा स्ट्रक्चर का उपयोग करता है?",
+    "options_en": [
+      "Queue (FIFO)",
+      "Stack (LIFO)",
+      "Min-Heap Only",
+      "Hash Collision Tree"
+    ],
+    "options_hi": [
+      "क्यू (Queue — FIFO)",
+      "स्टैक (Stack)",
+      "मिन-हीप",
+      "हैश ट्री"
+    ],
+    "correct_option": 0,
+    "explanation_en": "BFS explores neighbors via a Queue; Depth-First Search (DFS) explores deep branches using a Stack/recursion.",
+    "explanation_hi": "BFS Queue का और DFS Stack (या रिकर्शन) का उपयोग करता है।",
+    "shortcut_en": "Key CS/Commerce Concept: Queue (FIFO).",
+    "shortcut_hi": "मुख्य सिद्धांत: क्यू (Queue — FIFO)।",
+    "formula_text": "Computer Science & CS Core — Breadth vs Depth Graph Search",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Computer Science & CS Core",
+    "topic_name": "OS Process States",
+    "difficulty": "moderate",
+    "question_en": "In Operating System scheduling, what triggers a Context Switch?",
+    "question_hi": "ऑपरेटिंग सिस्टम में \"कॉन्टेक्स्ट स्विच\" (Context Switch) के दौरान वास्तव में क्या होता है?",
+    "options_en": [
+      "A user shuts down the monitor display",
+      "CPU saves the state (registers/PCB) of the running process and loads the saved state of the next scheduled process",
+      "Hard disk spins down during sleep",
+      "Compiler fixes syntax warnings"
+    ],
+    "options_hi": [
+      "मॉनिटर बंद करना",
+      "CPU वर्तमान प्रक्रिया के रजिस्टर व स्टेट (PCB) को सहेजकर अगली प्रक्रिया का स्टेट लोड करता है",
+      "हार्ड डिस्क रोकना",
+      "सिंटैक्स त्रुटि सुधारना"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Context switching stores Process Control Block (PCB) state so multitasking OS switches processes cleanly.",
+    "explanation_hi": "कॉन्टेक्स्ट स्विच में ऑपरेटिंग सिस्टम चल रही प्रक्रिया का PCB सहेजकर दूसरी प्रक्रिया को CPU सौंपता है।",
+    "shortcut_en": "Key CS/Commerce Concept: CPU saves the state (registers/PCB) of the running process and loads the saved state of the next scheduled process.",
+    "shortcut_hi": "मुख्य सिद्धांत: CPU वर्तमान प्रक्रिया के रजिस्टर व स्टेट (PCB) को सहेजकर अगली प्रक्रिया का स्टेट लोड करता है।",
+    "formula_text": "Computer Science & CS Core — OS Process States",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Computer Science & CS Core",
+    "topic_name": "Binary Search Trees",
+    "difficulty": "moderate",
+    "question_en": "What is the AVERAGE-case time complexity of insertion, deletion, and lookup in a balanced Binary Search Tree (such as an AVL Tree or Red-Black Tree) with N nodes?",
+    "question_hi": "N नोड्स वाले एक संतुलित बाइनरी सर्च ट्री (जैसे AVL ट्री या रेड-ब्लैक ट्री) में डेटा खोजने, जोड़ने या हटाने की औसत टाइम कॉम्प्लेक्सिटी क्या होती है?",
+    "options_en": [
+      "O(N²)",
+      "O(log N)",
+      "O(N!)",
+      "O(N)"
+    ],
+    "options_hi": [
+      "O(N²)",
+      "O(log N)",
+      "O(N!)",
+      "O(N)"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Self-balancing BSTs keep height h = Θ(log N), ensuring worst-case and average O(log N) operations.",
+    "explanation_hi": "संतुलित BST की ऊँचाई log N रहती है, अतः खोज व संशोधन O(log N) समय में हो जाते हैं।",
+    "shortcut_en": "Key CS/Commerce Concept: O(log N).",
+    "shortcut_hi": "मुख्य सिद्धांत: O(log N)।",
+    "formula_text": "Computer Science & CS Core — Binary Search Trees",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Computer Science & CS Core",
+    "topic_name": "Hash Tables",
+    "difficulty": "moderate",
+    "question_en": "Which two well-known techniques handle Hash Collisions when two distinct keys map to the exact same hash bucket index?",
+    "question_hi": "हैश टेबल में दो अलग-अलग कुंजियों के एक ही इंडेक्स पर आने (Hash Collision) की समस्या को हल करने की दो प्रमुख तकनीकें कौन-सी हैं?",
+    "options_en": [
+      "Bubble Splitting and Merge Joining",
+      "Context Swapping and Deadlock",
+      "DFS Backtracking Only",
+      "Separate Chaining (Linked Lists) and Open Addressing (Linear/Quadratic Probing)"
+    ],
+    "options_hi": [
+      "बबल स्प्लिटिंग व मर्ज",
+      "कॉन्टेक्स्ट स्वैपिंग",
+      "केवल DFS बैकट्रैकिंग",
+      "सेपरेट चेनिंग (लिंक्ड लिस्ट) और ओपन एड्रेसिंग (लीनियर प्रोबिंग)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Separate chaining stores bucket linked lists; open addressing probes alternative free slots.",
+    "explanation_hi": "हैश टकराव (Collision) को सेपरेट चेनिंग और ओपन एड्रेसिंग द्वारा हल किया जाता है।",
+    "shortcut_en": "Key CS/Commerce Concept: Separate Chaining (Linked Lists) and Open Addressing (Linear/Quadratic Probing).",
+    "shortcut_hi": "मुख्य सिद्धांत: सेपरेट चेनिंग (लिंक्ड लिस्ट) और ओपन एड्रेसिंग (लीनियर प्रोबिंग)।",
+    "formula_text": "Computer Science & CS Core — Hash Tables",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Computer Science & CS Core",
+    "topic_name": "Software Testing",
+    "difficulty": "moderate",
+    "question_en": "Checking that previously tested working software features did NOT break after a new code edit or bug fix is specifically termed:",
+    "question_hi": "कोड में नया बदलाव या बग-फिक्स करने के बाद यह जांचना कि पहले से सही चल रही सुविधाएँ कहीं टूट तो नहीं गईं, किस प्रकार की टेस्टिंग कहलाती है?",
+    "options_en": [
+      "Regression Testing",
+      "Alpha Stress Fuzzing",
+      "Penetration Port Scan",
+      "White-Box Loop Induction Only"
+    ],
+    "options_hi": [
+      "रिग्रेशन टेस्टिंग (Regression Testing)",
+      "अल्फा स्ट्रेस टेस्टिंग",
+      "पेनेट्रेशन स्कैन",
+      "लूप इंडक्शन"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Regression testing re-runs functional test suites after modifications to prevent unintended regressions.",
+    "explanation_hi": "कोड संशोधन के बाद पुरानी कार्यक्षमता सुरक्षित रहने की पुष्टि करने को रिग्रेशन टेस्टिंग कहते हैं।",
+    "shortcut_en": "Key CS/Commerce Concept: Regression Testing.",
+    "shortcut_hi": "मुख्य सिद्धांत: रिग्रेशन टेस्टिंग (Regression Testing)।",
+    "formula_text": "Computer Science & CS Core — Software Testing",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Computer Science & CS Core",
+    "topic_name": "RESTful APIs",
+    "difficulty": "moderate",
+    "question_en": "Which HTTP method is designed to be idempotent and replace an existing resource completely, contrasted with non-idempotent POST for creating new resources?",
+    "question_hi": "कौन-सी HTTP विधि मौजूदा संसाधन को पूरी तरह अपडेट/प्रतिस्थापित करने के लिए प्रयोग की जाती है और आइडम्पोटेंट (Idempotent) मानी जाती है?",
+    "options_en": [
+      "POST",
+      "CONNECT",
+      "PUT",
+      "TRACE"
+    ],
+    "options_hi": [
+      "POST",
+      "CONNECT",
+      "PUT",
+      "TRACE"
+    ],
+    "correct_option": 2,
+    "explanation_en": "GET, PUT, and DELETE are idempotent by HTTP specification; repeating POST may create multiple duplicate resources.",
+    "explanation_hi": "PUT मौजूदा संसाधन को अपडेट/बदलता है और बार-बार चलाने पर भी समान परिणाम (Idempotent) देता है।",
+    "shortcut_en": "Key CS/Commerce Concept: PUT.",
+    "shortcut_hi": "मुख्य सिद्धांत: PUT।",
+    "formula_text": "Computer Science & CS Core — RESTful APIs",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Computer Science & CS Core",
+    "topic_name": "Two's Complement Arithmetic",
+    "difficulty": "moderate",
+    "question_en": "Why do modern CPUs represent signed negative integers using \"Two's Complement\" instead of Sign-Magnitude representation?",
+    "question_hi": "आधुनिक CPU ऋणात्मक पूर्णांकों को दर्शाने के लिए साइन-मैग्नीट्यूड के बजाय \"2's कॉम्प्लीमेंट\" (Two's Complement) का उपयोग क्यों करते हैं?",
+    "options_en": [
+      "It prevents numbers exceeding 16 always",
+      "It eliminates duplicate \"+0 / −0\" zero representations and unifies addition and subtraction circuitry",
+      "It doubles RAM bus bandwidth physically",
+      "It compresses decimal fractions directly"
+    ],
+    "options_hi": [
+      "यह संख्याओं को 16 तक सीमित करता है",
+      "इसमें दोहरे शून्य (+0 व −0) की समस्या समाप्त हो जाती है और जोड़-घटाव एक ही परिपथ से हो जाते हैं",
+      "RAM बैंडविड्थ दोगुनी करता है",
+      "दशमलव संपीड़ित करता है"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Two's complement has a single unique zero and turns subtraction (A − B) directly into addition A + (−B).",
+    "explanation_hi": "2's कॉम्प्लीमेंट में केवल एक ही शून्य होता है और जोड़ व घटाव समान इलेक्ट्रॉनिक सर्किट से हो जाते हैं।",
+    "shortcut_en": "Key CS/Commerce Concept: It eliminates duplicate \"+0 / −0\" zero representations and unifies addition and subtraction circuitry.",
+    "shortcut_hi": "मुख्य सिद्धांत: इसमें दोहरे शून्य (+0 व −0) की समस्या समाप्त हो जाती है और जोड़-घटाव एक ही परिपथ से हो जाते हैं।",
+    "formula_text": "Computer Science & CS Core — Two's Complement Arithmetic",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Computer Science & CS Core",
+    "topic_name": "Virtualization & Containers",
+    "difficulty": "moderate",
+    "question_en": "Compared to full Virtual Machines (VMs running guest OS kernels via hypervisor), what lightweight container technology packages an app and its dependencies sharing the host OS kernel?",
+    "question_hi": "पूर्ण वर्चुअल मशीनों (VMs) की तुलना में कौन-सी हल्की तकनीक होस्ट ऑपरेटिंग सिस्टम कर्नेल को साझा करते हुए ऐप व उसकी निर्भरताओं को अलग-थलग चलाती है?",
+    "options_en": [
+      "BIOS ROM Partitioning",
+      "RAID-0 Disk Striping",
+      "Docker / OS-Level Containers",
+      "Dual Boot Partitioning"
+    ],
+    "options_hi": [
+      "BIOS विभाजन",
+      "RAID-0 स्ट्राइपिंग",
+      "डॉकर (Docker / कंटेनराइजेशन)",
+      "डुअल बूट"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Containers isolate user-space environments via Linux namespaces & cgroups with near-zero OS overhead.",
+    "explanation_hi": "डॉकर जैसे कंटेनर होस्ट कर्नेल साझा करते हुए अत्यंत कम संसाधन में पृथक एप्लिकेशन चलाते हैं।",
+    "shortcut_en": "Key CS/Commerce Concept: Docker / OS-Level Containers.",
+    "shortcut_hi": "मुख्य सिद्धांत: डॉकर (Docker / कंटेनराइजेशन)।",
+    "formula_text": "Computer Science & CS Core — Virtualization & Containers",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Computer Science & CS Core",
+    "topic_name": "Dynamic Programming vs Greedy",
+    "difficulty": "moderate",
+    "question_en": "Which algorithmic design paradigm solves optimization problems by breaking them into overlapping subproblems and caching results (memoization/tabulation) instead of recomputing?",
+    "question_hi": "कौन-सी एल्गोरिदमिक तकनीक अतिव्यापी उप-समस्याओं (Overlapping Subproblems) के परिणामों को सहेजकर (Memoization/Tabulation) दोबारा गणना से बचाती है?",
+    "options_en": [
+      "Dynamic Programming (DP)",
+      "Divide & Conquer Without Overlap",
+      "Randomized Monte Carlo Walk",
+      "Exhaustive Brute Force Permutation"
+    ],
+    "options_hi": [
+      "डायनेमिक प्रोग्रामिंग (Dynamic Programming)",
+      "बिना ओवरलैप डिवाइड एंड कॉन्कर",
+      "मोंटे कार्लो वॉक",
+      "ब्रूट फोर्स"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Optimal Substructure + Overlapping Subproblems characterize Dynamic Programming (e.g., 0/1 Knapsack, LCS, Fibonacci DP).",
+    "explanation_hi": "डायनेमिक प्रोग्रामिंग में उप-समस्याओं के उत्तर मेमोइजेशन/सारणीबद्ध करके पुनः उपयोग किए जाते हैं।",
+    "shortcut_en": "Key CS/Commerce Concept: Dynamic Programming (DP).",
+    "shortcut_hi": "मुख्य सिद्धांत: डायनेमिक प्रोग्रामिंग (Dynamic Programming)।",
+    "formula_text": "Computer Science & CS Core — Dynamic Programming vs Greedy",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Computer Science & CS Core",
+    "topic_name": "K-Map Digital Logic",
+    "difficulty": "moderate",
+    "question_en": "What graphical tabular tool invented in 1953 simplifies Boolean algebra truth tables by grouping adjacent minterms (powers of 2: 1, 2, 4, 8) using Gray code?",
+    "question_hi": "ग्रे कोड (Gray Code) क्रम में 2 की घात (1, 2, 4, 8) वाले आसन्न पदों के समूह बनाकर बूलियन व्यंजकों को सरल करने वाली आरेखीय विधि क्या कहलाती है?",
+    "options_en": [
+      "Venn-Euler Tree",
+      "Huffman Frequency Tree",
+      "Dijkstra State Matrix",
+      "Karnaugh Map (K-Map)"
+    ],
+    "options_hi": [
+      "वेन-यूलर ट्री",
+      "हफमैन ट्री",
+      "डिज्क्स्ट्रा मैट्रिक्स",
+      "कर्नॉफ मैप (Karnaugh Map / K-Map)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "K-Maps minimize Sum-of-Products (SOP) and Product-of-Sums (POS) Boolean expressions visually.",
+    "explanation_hi": "K-Map (कर्नॉफ मैप) बूलियन लॉजिक गेट समीकरणों को न्यूनतम करने की मानक विधि है।",
+    "shortcut_en": "Key CS/Commerce Concept: Karnaugh Map (K-Map).",
+    "shortcut_hi": "मुख्य सिद्धांत: कर्नॉफ मैप (Karnaugh Map / K-Map)।",
+    "formula_text": "Computer Science & CS Core — K-Map Digital Logic",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Computer Science & CS Core",
+    "topic_name": "OS Page Replacement",
+    "difficulty": "hard",
+    "question_en": "Which Page Replacement anomaly occurs strictly in FIFO (First-In, First-Out) page replacement where allocating MORE physical RAM frames can paradoxically INCREASE page faults?",
+    "question_hi": "FIFO पेज रिप्लेसमेंट एल्गोरिदम में दिखाई देने वाली वह विसंगति कौन-सी है जिसमें भौतिक RAM फ्रेम बढ़ाने पर भी पेज फॉल्ट (Page Faults) बढ़ सकते हैं?",
+    "options_en": [
+      "Banker's Deadlock Paradox",
+      "Dijkstra Starvation Drift",
+      "Belady's Anomaly",
+      "Moore's Cache Decay"
+    ],
+    "options_hi": [
+      "बैंकर डेडलॉक विरोधाभास",
+      "स्टार्वेशन ड्रिफ्ट",
+      "बेलैडी की विसंगति (Belady's Anomaly)",
+      "मूर कैश क्षय"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Stack-based algorithms like LRU and Optimal NEVER suffer Belady's Anomaly; FIFO can.",
+    "explanation_hi": "बेलैडी विसंगति (Belady's Anomaly) में FIFO एल्गोरिदम में फ्रेम बढ़ाने पर भी पेज फॉल्ट बढ़ सकते हैं (LRU में ऐसा नहीं होता)।",
+    "shortcut_en": "Key CS/Commerce Concept: Belady's Anomaly.",
+    "shortcut_hi": "मुख्य सिद्धांत: बेलैडी की विसंगति (Belady's Anomaly)।",
+    "formula_text": "Computer Science & CS Core — OS Page Replacement",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Computer Science & CS Core",
+    "topic_name": "Master Theorem & Recurrences",
+    "difficulty": "hard",
+    "question_en": "Using the Master Theorem for divide-and-conquer recurrence T(n) = 2T(n/2) + O(n) (Merge Sort), what is the tight asymptotic time bound Θ(?)?",
+    "question_hi": "डिवाइड-एंड-कॉन्कर पुनरावृत्ति समीकरण T(n) = 2T(n/2) + O(n) (मर्ज सॉर्ट) के लिए मास्टर प्रमेय से समय जटिलता Θ(?) क्या होगी?",
+    "options_en": [
+      "Θ(n log n)",
+      "Θ(n)",
+      "Θ(n²)",
+      "Θ(log n)"
+    ],
+    "options_hi": [
+      "Θ(n log n)",
+      "Θ(n)",
+      "Θ(n²)",
+      "Θ(log n)"
+    ],
+    "correct_option": 0,
+    "explanation_en": "a = 2, b = 2 → n^(log_b a) = n¹ matches f(n) = Θ(n) (Master Theorem Case 2), giving Θ(n log n).",
+    "explanation_hi": "मास्टर प्रमेय केस-2 के अनुसार T(n) = 2T(n/2) + n का हल Θ(n log n) होता है।",
+    "shortcut_en": "Key CS/Commerce Concept: Θ(n log n).",
+    "shortcut_hi": "मुख्य सिद्धांत: Θ(n log n)।",
+    "formula_text": "Computer Science & CS Core — Master Theorem & Recurrences",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Computer Science & CS Core",
+    "topic_name": "Relational Algebra",
+    "difficulty": "hard",
+    "question_en": "In Relational Algebra (Codd's theoretical foundation for SQL), which two unary operators filter ROWS horizontally vs select COLUMNS vertically?",
+    "question_hi": "रिलेशनल अलजेब्रा में क्षैतिज रूप से पंक्तियों (Tuples) को छांटने तथा ऊर्ध्वाधर रूप से स्तंभों (Attributes) को चुनने के लिए क्रमशः कौन-से दो ऑपरेटर प्रयुक्त होते हैं?",
+    "options_en": [
+      "Cartesian (×) and Join (⋈)",
+      "Union (∪) and Set Difference (−)",
+      "Division (÷) and Rename (ρ)",
+      "Selection (σ) for rows and Projection (π) for columns"
+    ],
+    "options_hi": [
+      "कार्टेशियन व जॉइन",
+      "यूनियन व डिफरेंस",
+      "डिवीजन व रीनेम",
+      "पंक्तियों के लिए सिलेक्शन (σ) और स्तंभों के लिए प्रोजेक्शन (π)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "σ (Selection) filters rows matching a predicate (SQL WHERE); π (Projection) picks specific columns (SQL SELECT col1, col2).",
+    "explanation_hi": "पंक्तियों के चयन के लिए σ (Selection) और कॉलम चुनने के लिए π (Projection) ऑपरेटर प्रयुक्त होते हैं।",
+    "shortcut_en": "Key CS/Commerce Concept: Selection (σ) for rows and Projection (π) for columns.",
+    "shortcut_hi": "मुख्य सिद्धांत: पंक्तियों के लिए सिलेक्शन (σ) और स्तंभों के लिए प्रोजेक्शन (π)।",
+    "formula_text": "Computer Science & CS Core — Relational Algebra",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Computer Science & CS Core",
+    "topic_name": "CPU Pipelining Hazards",
+    "difficulty": "hard",
+    "question_en": "In a 5-stage RISC instruction pipeline (IF, ID, EX, MEM, WB), when an instruction tries to read a register before an immediately preceding instruction finishes writing its result back, which hazard occurs?",
+    "question_hi": "पाइपलाइन प्रोसेसर में जब कोई निर्देश पिछले निर्देश का परिणाम रजिस्टर में लिखे जाने से पहले ही उसे पढ़ने का प्रयास करे, तो कौन-सा हैज़र्ड (Hazard) उत्पन्न होता है?",
+    "options_en": [
+      "Structural Bus Collision Only",
+      "Data Hazard (specifically Read-After-Write / RAW true dependency)",
+      "Virtual TLB Page Thrash",
+      "Clock Crystal Frequency Drift"
+    ],
+    "options_hi": [
+      "केवल स्ट्रक्चरल बस टक्कर",
+      "डेटा हैज़र्ड (Read-After-Write / RAW)",
+      "TLB थ्रैश",
+      "क्लॉक ड्रिफ्ट"
+    ],
+    "correct_option": 1,
+    "explanation_en": "RAW (true dependency) is resolved by operand forwarding (bypassing) or pipeline stall bubbles.",
+    "explanation_hi": "परिणाम तैयार होने से पहले डेटा उपयोग करने की कोशिश से Data Hazard (RAW) होता है, जिसे फॉरवर्डिंग से सुधारा जाता है।",
+    "shortcut_en": "Key CS/Commerce Concept: Data Hazard (specifically Read-After-Write / RAW true dependency).",
+    "shortcut_hi": "मुख्य सिद्धांत: डेटा हैज़र्ड (Read-After-Write / RAW)।",
+    "formula_text": "Computer Science & CS Core — CPU Pipelining Hazards",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Computer Science & CS Core",
+    "topic_name": "Normalization BCNF",
+    "difficulty": "hard",
+    "question_en": "How does Boyce-Codd Normal Form (BCNF) tighten 3NF?",
+    "question_hi": "बॉयस-कॉड नॉर्मल फॉर्म (BCNF), तीसरे नॉर्मल फॉर्म (3NF) की तुलना में किस अधिक सख्त नियम को लागू करता है?",
+    "options_en": [
+      "All columns must store binary integers only",
+      "Zero foreign keys may reference other tables",
+      "For every non-trivial functional dependency X → Y, X MUST be a Superkey",
+      "Every table must have at most 2 columns"
+    ],
+    "options_hi": [
+      "सभी कॉलम बाइनरी हों",
+      "कोई फॉरेन की न हो",
+      "प्रत्येक गैर-तुच्छ कार्यात्मक निर्भरता X → Y के लिए निर्धारक X का एक सुपरकी (Superkey) होना अनिवार्य है",
+      "अधिकतम 2 कॉलम हों"
+    ],
+    "correct_option": 2,
+    "explanation_en": "3NF allows X → Y if Y is prime; BCNF eliminates even prime-attribute determinant anomalies by requiring X to always be a Superkey.",
+    "explanation_hi": "BCNF में प्रत्येक X → Y निर्भरता में बायाँ पक्ष X अनिवार्यतः एक Superkey होना चाहिए।",
+    "shortcut_en": "Key CS/Commerce Concept: For every non-trivial functional dependency X → Y, X MUST be a Superkey.",
+    "shortcut_hi": "मुख्य सिद्धांत: प्रत्येक गैर-तुच्छ कार्यात्मक निर्भरता X → Y के लिए निर्धारक X का एक सुपरकी (Superkey) होना अनिवार्य है।",
+    "formula_text": "Computer Science & CS Core — Normalization BCNF",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Commerce & Economics Core",
+    "topic_name": "Balance Sheet Classification",
+    "difficulty": "easy",
+    "question_en": "Under Schedule III of the Companies Act, 2013, Goodwill, Patents, and Software Licenses held long-term are classified on the Balance Sheet as:",
+    "question_hi": "कंपनी अधिनियम 2013 की अनुसूची III के अनुसार गुडविल (ख्याति), पेटेंट और कॉपीराइट को बैलेंस शीट में किस श्रेणी में दिखाया जाता है?",
+    "options_en": [
+      "Intangible Fixed Assets (Non-Current Assets)",
+      "Current Liabilities",
+      "Fictitious Operating Revenue",
+      "Short-Term Trade Payables"
+    ],
+    "options_hi": [
+      "अमूर्त स्थायी संपत्तियाँ (Intangible Fixed Assets)",
+      "चालू देनदारियाँ",
+      "काल्पनिक राजस्व",
+      "अल्पकालिक व्यापारिक देय"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Goodwill, patents, trademarks lack physical form yet deliver long-term economic value (Intangible Assets).",
+    "explanation_hi": "ख्याति (Goodwill), पेटेंट व ट्रेडमार्क अमूर्त स्थायी संपत्तियाँ (Intangible Assets) हैं।",
+    "shortcut_en": "Key CS/Commerce Concept: Intangible Fixed Assets (Non-Current Assets).",
+    "shortcut_hi": "मुख्य सिद्धांत: अमूर्त स्थायी संपत्तियाँ (Intangible Fixed Assets)।",
+    "formula_text": "Commerce & Economics Core — Balance Sheet Classification",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Commerce & Economics Core",
+    "topic_name": "Elasticity of Demand",
+    "difficulty": "easy",
+    "question_en": "What is the Price Elasticity of Demand (Ed) of vital life-saving medicines (like Insulin for a diabetic patient) where demand stays nearly constant despite price rises?",
+    "question_hi": "जीवन रक्षक दवाइयों (जैसे मधुमेह रोगी के लिए इंसुलिन) की कीमत बढ़ने पर भी उनकी मांग लगभग स्थिर रहती है—उनकी मांग की कीमत लोच कैसी होती है?",
+    "options_en": [
+      "Perfectly Elastic (Ed = ∞)",
+      "Unitary Elastic (Ed = 1)",
+      "Negative Luxury Veblen Loop",
+      "Highly Inelastic (Ed ≈ 0 / Perfectly or Relatively Inelastic)"
+    ],
+    "options_hi": [
+      "पूर्णतः लोचदार (Ed = ∞)",
+      "इकाई लोचदार",
+      "विलासिता लूप",
+      "अत्यधिक बेलोचदार (Inelastic, Ed ≈ 0)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Essential necessities with zero substitutes show near-zero price elasticity.",
+    "explanation_hi": "अनिवार्य जीवन-रक्षक वस्तुओं की मांग कीमत परिवर्तन के प्रति अत्यंत बेलोचदार (Inelastic) होती है।",
+    "shortcut_en": "Key CS/Commerce Concept: Highly Inelastic (Ed ≈ 0 / Perfectly or Relatively Inelastic).",
+    "shortcut_hi": "मुख्य सिद्धांत: अत्यधिक बेलोचदार (Inelastic, Ed ≈ 0)।",
+    "formula_text": "Commerce & Economics Core — Elasticity of Demand",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Commerce & Economics Core",
+    "topic_name": "Negotiable Instruments",
+    "difficulty": "easy",
+    "question_en": "How many parties are originally involved in a Promissory Note vs a Bill of Exchange respectively?",
+    "question_hi": "एक \"प्रतिज्ञा-पत्र\" (Promissory Note) और \"विनिमय-पत्र\" (Bill of Exchange) में क्रमशः मूलतः कितने पक्षकार (Parties) होते हैं?",
+    "options_en": [
+      "2 parties (Maker & Payee) in Promissory Note; 3 parties (Drawer, Drawee, Payee) in Bill of Exchange",
+      "3 parties in both always",
+      "2 parties in both always",
+      "4 parties and 2 parties"
+    ],
+    "options_hi": [
+      "प्रतिज्ञा-पत्र में 2 पक्ष तथा विनिमय-पत्र में 3 पक्ष",
+      "दोनों में 3 पक्ष",
+      "दोनों में 2 पक्ष",
+      "4 और 2 पक्ष"
+    ],
+    "correct_option": 0,
+    "explanation_en": "In a Promissory Note, the debtor promises payment directly (Maker & Payee = 2); a Bill of Exchange/Cheque has Drawer, Drawee, Payee (= 3).",
+    "explanation_hi": "प्रतिज्ञा-पत्र (Promissory Note) में 2 पक्ष (लेखक व आदाता) और विनिमय-पत्र/चेक में 3 पक्ष होते हैं।",
+    "shortcut_en": "Key CS/Commerce Concept: 2 parties (Maker & Payee) in Promissory Note; 3 parties (Drawer, Drawee, Payee) in Bill of Exchange.",
+    "shortcut_hi": "मुख्य सिद्धांत: प्रतिज्ञा-पत्र में 2 पक्ष तथा विनिमय-पत्र में 3 पक्ष।",
+    "formula_text": "Commerce & Economics Core — Negotiable Instruments",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Computer Science & CS Core",
+    "topic_name": "Cloud & Storage Units",
+    "difficulty": "easy",
+    "question_en": "How many Gigabytes (GB) equal 1 Terabyte (TB) in binary memory sizing (IEC/JEDEC binary factor)?",
+    "question_hi": "बाइनरी कंप्यूटर मेमोरी मापन में 1 टेराबाइट (TB) कितने गीगाबाइट (GB) के बराबर होता है?",
+    "options_en": [
+      "512 GB",
+      "1,024 GB",
+      "1,000 GB",
+      "2,048 GB"
+    ],
+    "options_hi": [
+      "512 GB",
+      "1,024 GB",
+      "1,000 GB",
+      "2,048 GB"
+    ],
+    "correct_option": 1,
+    "explanation_en": "1 TB = 2¹⁰ GB = 1,024 GB (following the 1,024 binary progression: Byte → KB → MB → GB → TB → PB).",
+    "explanation_hi": "बाइनरी प्रणाली में 1 TB = 1,024 GB होता है।",
+    "shortcut_en": "Key CS/Commerce Concept: 1,024 GB.",
+    "shortcut_hi": "मुख्य सिद्धांत: 1,024 GB।",
+    "formula_text": "Computer Science & CS Core — Cloud & Storage Units",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Commerce & Economics Core",
+    "topic_name": "Stock Market Indices",
+    "difficulty": "easy",
+    "question_en": "How many large, actively traded blue-chip companies make up the flagship Bombay Stock Exchange \"BSE SENSEX\" and National Stock Exchange \"NIFTY 50\" respectively?",
+    "question_hi": "बॉम्बे स्टॉक एक्सचेंज के \"BSE SENSEX\" और नेशनल स्टॉक एक्सचेंज के \"NIFTY 50\" सूचकांक में क्रमशः कितनी कंपनियाँ शामिल होती हैं?",
+    "options_en": [
+      "50 and 100 companies",
+      "20 and 40 companies",
+      "30 companies (SENSEX) and 50 companies (NIFTY 50)",
+      "100 and 500 companies"
+    ],
+    "options_hi": [
+      "50 व 100 कंपनियाँ",
+      "20 व 40 कंपनियाँ",
+      "30 कंपनियाँ (सेंसेक्स) और 50 कंपनियाँ (निफ्टी 50)",
+      "100 व 500 कंपनियाँ"
+    ],
+    "correct_option": 2,
+    "explanation_en": "BSE Sensex (Sensitive Index, base year 1978–79) tracks 30 benchmark stocks; NSE Nifty tracks 50.",
+    "explanation_hi": "BSE सेंसेक्स में 30 प्रमुख कंपनियाँ और NSE निफ्टी-50 में 50 कंपनियाँ शामिल हैं।",
+    "shortcut_en": "Key CS/Commerce Concept: 30 companies (SENSEX) and 50 companies (NIFTY 50).",
+    "shortcut_hi": "मुख्य सिद्धांत: 30 कंपनियाँ (सेंसेक्स) और 50 कंपनियाँ (निफ्टी 50)।",
+    "formula_text": "Commerce & Economics Core — Stock Market Indices",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Computer Science & CS Core",
+    "topic_name": "E-Governance India",
+    "difficulty": "easy",
+    "question_en": "What does the \"UMANG\" mobile platform launched by MeitY in India enable citizens to access?",
+    "question_hi": "भारत सरकार के MeitY द्वारा लॉन्च \"UMANG\" मोबाइल ऐप का मुख्य उद्देश्य नागरिकों को क्या सुविधा प्रदान करना है?",
+    "options_en": [
+      "Streaming commercial OTT movies only",
+      "Cryptocurrency spot exchange",
+      "Railway cargo freight booking only",
+      "Single unified app accessing hundreds of Central, State, and municipal e-Governance services (EPFO, DigiLocker, Passport, CBSE)"
+    ],
+    "options_hi": [
+      "केवल फिल्म स्ट्रीमिंग",
+      "क्रिप्टो ट्रेडिंग",
+      "केवल मालगाड़ी बुकिंग",
+      "केंद्र व राज्य की सैकड़ों ई-गवर्नेंस सेवाओं (EPFO, डिजिलॉकर आदि) तक एकीकृत मोबाइल पहुँच"
+    ],
+    "correct_option": 3,
+    "explanation_en": "UMANG (Unified Mobile Application for New-age Governance) integrates pan-India citizen public services.",
+    "explanation_hi": "UMANG (Unified Mobile Application for New-age Governance) एक ही ऐप पर सभी सरकारी सेवाएँ उपलब्ध कराता है।",
+    "shortcut_en": "Key CS/Commerce Concept: Single unified app accessing hundreds of Central, State, and municipal e-Governance services (EPFO, DigiLocker, Passport, CBSE).",
+    "shortcut_hi": "मुख्य सिद्धांत: केंद्र व राज्य की सैकड़ों ई-गवर्नेंस सेवाओं (EPFO, डिजिलॉकर आदि) तक एकीकृत मोबाइल पहुँच।",
+    "formula_text": "Computer Science & CS Core — E-Governance India",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Commerce & Economics Core",
+    "topic_name": "GST Council Structure",
+    "difficulty": "easy",
+    "question_en": "What is the official GST component levied jointly on INTRA-STATE sales (goods supplied within the same state like UP to UP)?",
+    "question_hi": "एक ही राज्य के भीतर (Intra-State) वस्तुओं या सेवाओं की आपूर्ति पर GST के कौन-से घटक लगते हैं?",
+    "options_en": [
+      "IGST + UTGST Only",
+      "CGST + SGST (split equally 50:50 between Centre and State)",
+      "Customs Duty + Stamp Cess",
+      "Double SGST Only"
+    ],
+    "options_hi": [
+      "केवल IGST",
+      "CGST + SGST (केंद्र और राज्य के बीच 50:50)",
+      "सीमा शुल्क + स्टाम्प सेस",
+      "दोहरा SGST"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Intra-state sales charge CGST + SGST; Inter-state sales charge IGST.",
+    "explanation_hi": "राज्य के भीतर बिक्री पर CGST + SGST और दो राज्यों के बीच बिक्री पर IGST लगता है।",
+    "shortcut_en": "Key CS/Commerce Concept: CGST + SGST (split equally 50:50 between Centre and State).",
+    "shortcut_hi": "मुख्य सिद्धांत: CGST + SGST (केंद्र और राज्य के बीच 50:50)।",
+    "formula_text": "Commerce & Economics Core — GST Council Structure",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Commerce & Economics Core",
+    "topic_name": "Depreciation Accounting",
+    "difficulty": "moderate",
+    "question_en": "Under the Written Down Value (WDV / Diminishing Balance) method of depreciation, how does the annual rupee amount of depreciation behave over successive years?",
+    "question_hi": "मूल्यह्रास की \"घटती शेष पद्धति\" (Written Down Value — WDV Method) में क्रमिक वर्षों के साथ प्रतिवर्ष मूल्यह्रास की राशि पर क्या प्रभाव पड़ता है?",
+    "options_en": [
+      "Annual depreciation amount decreases every year (applied at a fixed % on declining book value)",
+      "Remains strictly identical every year",
+      "Increases exponentially every year",
+      "Drops straight to zero in Year 2"
+    ],
+    "options_hi": [
+      "प्रतिवर्ष मूल्यह्रास की राशि घटती जाती है (क्योंकि प्रतिशत घटते हुए पुस्तक मूल्य पर लगता है)",
+      "हर साल बिल्कुल बराबर रहती है",
+      "हर साल तेजी से बढ़ती है",
+      "दूसरे वर्ष शून्य हो जाती है"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Straight-Line Method (SLM) charges equal annual depreciation on Original Cost; WDV applies fixed % on reducing balance.",
+    "explanation_hi": "सीधी रेखा विधि (SLM) में राशि समान रहती है, जबकि WDV में घटते शेष पर गणना होने से राशि प्रतिवर्ष कम होती है।",
+    "shortcut_en": "Key CS/Commerce Concept: Annual depreciation amount decreases every year (applied at a fixed % on declining book value).",
+    "shortcut_hi": "मुख्य सिद्धांत: प्रतिवर्ष मूल्यह्रास की राशि घटती जाती है (क्योंकि प्रतिशत घटते हुए पुस्तक मूल्य पर लगता है)।",
+    "formula_text": "Commerce & Economics Core — Depreciation Accounting",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Commerce & Economics Core",
+    "topic_name": "Law of Diminishing Marginal Utility",
+    "difficulty": "moderate",
+    "question_en": "At the point where Total Utility (TU) derived from consuming successive units of a commodity reaches its MAXIMUM (\"Point of Satiety\"), what is the Marginal Utility (MU)?",
+    "question_hi": "जब किसी वस्तु के लगातार उपभोग से प्राप्त कुल उपयोगिता (Total Utility) अपने अधिकतम शिखर पर पहुँचती है, तो सीमांत उपयोगिता (Marginal Utility) का मान क्या होता है?",
+    "options_en": [
+      "Positive and increasing",
+      "Negative (-10)",
+      "Zero (MU = 0)",
+      "Equal to Infinity"
+    ],
+    "options_hi": [
+      "धनात्मक व बढ़ती हुई",
+      "ऋणात्मक",
+      "शून्य (MU = 0)",
+      "अनंत के बराबर"
+    ],
+    "correct_option": 2,
+    "explanation_en": "TU rises while MU > 0, peaks when MU = 0, and declines once MU turns negative.",
+    "explanation_hi": "जब कुल उपयोगिता (TU) अधिकतम होती है, तब सीमांत उपयोगिता (MU) शून्य हो जाती है।",
+    "shortcut_en": "Key CS/Commerce Concept: Zero (MU = 0).",
+    "shortcut_hi": "मुख्य सिद्धांत: शून्य (MU = 0)।",
+    "formula_text": "Commerce & Economics Core — Law of Diminishing Marginal Utility",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Commerce & Economics Core",
+    "topic_name": "Indian Contract Act 1872",
+    "difficulty": "moderate",
+    "question_en": "Under Section 2(h) of the Indian Contract Act, 1872, how is a valid \"Contract\" concisely defined?",
+    "question_hi": "भारतीय संविदा अधिनियम (Indian Contract Act), 1872 की धारा 2(h) के अनुसार \"संविदा\" (Contract) की सटीक परिभाषा क्या है?",
+    "options_en": [
+      "Any verbal promise made between friends",
+      "Every social invitation to dinner",
+      "An unsigned draft email",
+      "An agreement enforceable by law"
+    ],
+    "options_hi": [
+      "मित्रों के बीच मौखिक वादा",
+      "रात्रिभोज का निमंत्रण",
+      "अहस्ताक्षरित ड्राफ्ट",
+      "ऐसा ठहराव जो विधि द्वारा प्रवर्तनीय हो (An agreement enforceable by law)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "All contracts are agreements, but only agreements backed by legal enforceability (free consent, lawful consideration, competent parties) become Contracts.",
+    "explanation_hi": "विधि द्वारा प्रवर्तनीय प्रत्येक ठहराव (Agreement) ही वैध संविदा (Contract) बनता है।",
+    "shortcut_en": "Key CS/Commerce Concept: An agreement enforceable by law.",
+    "shortcut_hi": "मुख्य सिद्धांत: ऐसा ठहराव जो विधि द्वारा प्रवर्तनीय हो (An agreement enforceable by law)।",
+    "formula_text": "Commerce & Economics Core — Indian Contract Act 1872",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Commerce & Economics Core",
+    "topic_name": "Marketing Segmentation",
+    "difficulty": "moderate",
+    "question_en": "In Marketing Management, Philip Kotler's STP strategy guiding modern product positioning stands for:",
+    "question_hi": "फिलिप कोटलर के मार्केटिंग प्रबंधन ढांचे में \"STP\" रणनीति का पूर्ण रूप क्या है?",
+    "options_en": [
+      "Sales, Taxation, and Profit",
+      "Segmentation, Targeting, and Positioning",
+      "Supply, Transport, and Pricing",
+      "Sampling, Testing, and Packaging"
+    ],
+    "options_hi": [
+      "सेल्स, टैक्सेशन व प्रॉफिट",
+      "सेगमेंटेशन, टारगेटिंग और पोजिशनिंग",
+      "सप्लाई, ट्रांसपोर्ट व प्राइसिंग",
+      "सैंपलिंग, टेस्टिंग व पैकेजिंग"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Firms divide markets (Segmentation), pick priority segments (Targeting), and craft distinct brand value (Positioning).",
+    "explanation_hi": "STP रणनीति का अर्थ बाजार विभाजन (Segmentation), लक्ष्य निर्धारण (Targeting) और स्थिति निर्माण (Positioning) है।",
+    "shortcut_en": "Key CS/Commerce Concept: Segmentation, Targeting, and Positioning.",
+    "shortcut_hi": "मुख्य सिद्धांत: सेगमेंटेशन, टारगेटिंग और पोजिशनिंग।",
+    "formula_text": "Commerce & Economics Core — Marketing Segmentation",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Commerce & Economics Core",
+    "topic_name": "Working Capital Formula",
+    "difficulty": "moderate",
+    "question_en": "In Financial Management, how is \"Net Working Capital\" (NWC) of a business calculated?",
+    "question_hi": "वित्तीय प्रबंधन में किसी व्यवसाय की \"शुद्ध कार्यशील पूँजी\" (Net Working Capital) की गणना कैसे की जाती है?",
+    "options_en": [
+      "Current Assets minus Current Liabilities",
+      "Fixed Assets minus Share Capital",
+      "Gross Sales minus Operating Tax",
+      "Long-Term Debt minus Cash"
+    ],
+    "options_hi": [
+      "चालू परिसंपत्तियाँ − चालू देनदारियाँ (Current Assets − Current Liabilities)",
+      "स्थायी संपत्ति − शेयर पूंजी",
+      "कुल बिक्री − कर",
+      "दीर्घकालिक ऋण − नकद"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Net Working Capital measures short-term operational liquidity buffer (CA − CL).",
+    "explanation_hi": "शुद्ध कार्यशील पूँजी = चालू संपत्तियाँ − चालू देनदारियाँ।",
+    "shortcut_en": "Key CS/Commerce Concept: Current Assets minus Current Liabilities.",
+    "shortcut_hi": "मुख्य सिद्धांत: चालू परिसंपत्तियाँ − चालू देनदारियाँ (Current Assets − Current Liabilities)।",
+    "formula_text": "Commerce & Economics Core — Working Capital Formula",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Commerce & Economics Core",
+    "topic_name": "Cost Accounting Overheads",
+    "difficulty": "moderate",
+    "question_en": "In Cost Sheet preparation, Direct Material + Direct Labour + Direct Expenses add up directly to:",
+    "question_hi": "लागत पत्रक (Cost Sheet) बनाते समय प्रत्यक्ष सामग्री + प्रत्यक्ष श्रम + प्रत्यक्ष व्यय का योग क्या कहलाता है?",
+    "options_en": [
+      "Works / Factory Cost",
+      "Cost of Production",
+      "Net Selling Overhead",
+      "Prime Cost"
+    ],
+    "options_hi": [
+      "कारखाना लागत",
+      "उत्पादन लागत",
+      "शुद्ध विक्रय उपरिव्यय",
+      "मूल लागत (Prime Cost)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Prime Cost = Direct Materials + Direct Labour + Direct Expenses; adding Factory Overheads yields Works Cost.",
+    "explanation_hi": "सभी प्रत्यक्ष लागतों (Material + Labour + Expenses) का योग मूल लागत (Prime Cost) कहलाता है।",
+    "shortcut_en": "Key CS/Commerce Concept: Prime Cost.",
+    "shortcut_hi": "मुख्य सिद्धांत: मूल लागत (Prime Cost)।",
+    "formula_text": "Commerce & Economics Core — Cost Accounting Overheads",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Computer Science & CS Core",
+    "topic_name": "HTTP vs REST Stateless",
+    "difficulty": "moderate",
+    "question_en": "Why is the standard HTTP protocol described as \"Stateless\"?",
+    "question_hi": "मानक HTTP प्रोटोकॉल को \"स्टेटलेस\" (Stateless) क्यों कहा जाता है?",
+    "options_en": [
+      "HTTP drops every TCP handshake immediately without response",
+      "Each HTTP request is processed independently by the server with zero memory of prior requests unless cookies/tokens are sent",
+      "HTTP cannot transmit images or JSON",
+      "Servers permanently forbid user authentication"
+    ],
+    "options_hi": [
+      "HTTP बिना उत्तर के कनेक्शन तोड़ देता है",
+      "सर्वर प्रत्येक HTTP अनुरोध को पिछले अनुरोध की किसी स्मृति के बिना स्वतंत्र रूप से संसाधित करता है",
+      "HTTP JSON नहीं भेज सकता",
+      "प्रमाणीकरण असंभव है"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Because HTTP stores no inherent per-client state on the protocol layer, web apps attach session cookies or JWT headers.",
+    "explanation_hi": "HTTP प्रोटोकॉल स्तर पर पिछले अनुरोध की स्थिति याद नहीं रखता; इसलिए सेशन कुकी या JWT टोकन का उपयोग होता है।",
+    "shortcut_en": "Key CS/Commerce Concept: Each HTTP request is processed independently by the server with zero memory of prior requests unless cookies/tokens are sent.",
+    "shortcut_hi": "मुख्य सिद्धांत: सर्वर प्रत्येक HTTP अनुरोध को पिछले अनुरोध की किसी स्मृति के बिना स्वतंत्र रूप से संसाधित करता है।",
+    "formula_text": "Computer Science & CS Core — HTTP vs REST Stateless",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Computer Science & CS Core",
+    "topic_name": "JSON Data Interchange",
+    "difficulty": "moderate",
+    "question_en": "What does the lightweight web API data interchange format \"JSON\" stand for?",
+    "question_hi": "वेब API डेटा आदान-प्रदान में प्रयुक्त हल्के प्रारूप \"JSON\" का पूर्ण रूप क्या है?",
+    "options_en": [
+      "Java Standard Output Network",
+      "Joint Syntax Object Node",
+      "JavaScript Object Notation",
+      "Joined Script Order Name"
+    ],
+    "options_hi": [
+      "जावा स्टैंडर्ड आउटपुट नेटवर्क",
+      "जॉइंट सिंटैक्स ऑब्जेक्ट नोड",
+      "जावास्क्रिप्ट ऑब्जेक्ट नोटेशन (JavaScript Object Notation)",
+      "जॉइन्ड स्क्रिप्ट नेम"
+    ],
+    "correct_option": 2,
+    "explanation_en": "JSON represents key-value objects and ordered arrays in human-readable language-independent text.",
+    "explanation_hi": "JSON का पूर्ण रूप JavaScript Object Notation है।",
+    "shortcut_en": "Key CS/Commerce Concept: JavaScript Object Notation.",
+    "shortcut_hi": "मुख्य सिद्धांत: जावास्क्रिप्ट ऑब्जेक्ट नोटेशन (JavaScript Object Notation)।",
+    "formula_text": "Computer Science & CS Core — JSON Data Interchange",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Computer Science & CS Core",
+    "topic_name": "Database Indexing",
+    "difficulty": "moderate",
+    "question_en": "Which balanced tree data structure is predominantly used by SQL database engines (PostgreSQL, MySQL InnoDB) for indexing columns to speed up range queries AND equality lookups?",
+    "question_hi": "PostgreSQL और MySQL जैसी आधुनिक SQL डेटाबेस प्रणालियाँ रेंज क्वेरी और त्वरित खोज के लिए कॉलम इंडेक्सिंग में मुख्यतः किस ट्री संरचना का उपयोग करती हैं?",
+    "options_en": [
+      "B+ Tree (Balanced Multi-way Search Tree)",
+      "Min-Priority Array Heap",
+      "Singly Unsorted Stack",
+      "Circular Array Queue"
+    ],
+    "options_hi": [
+      "B+ ट्री (Balanced Multi-way Search Tree)",
+      "मिन-हीप एरे",
+      "अनसॉर्टेड स्टैक",
+      "सर्कुलर क्यू"
+    ],
+    "correct_option": 0,
+    "explanation_en": "B+ Trees keep all record pointers at leaf nodes linked sequentially for fast BETWEEN range scans and minimal disk I/O.",
+    "explanation_hi": "B+ ट्री के लीफ नोड्स आपस में जुड़े होने से डेटाबेस में त्वरित खोज व रेंज स्कैन अत्यंत तेज होता है।",
+    "shortcut_en": "Key CS/Commerce Concept: B+ Tree (Balanced Multi-way Search Tree).",
+    "shortcut_hi": "मुख्य सिद्धांत: B+ ट्री (Balanced Multi-way Search Tree)।",
+    "formula_text": "Computer Science & CS Core — Database Indexing",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Commerce & Economics Core",
+    "topic_name": "Marginal Cost vs Marginal Revenue",
+    "difficulty": "moderate",
+    "question_en": "For any competitive or monopoly profit-maximizing firm, what two universal conditions identify the Profit-Maximizing output level?",
+    "question_hi": "किसी फर्म के लाभ अधिकतमकरण (Profit Maximization) के लिए उत्पादन स्तर पर कौन-सी दो सार्वभौमिक शर्तें पूरी होनी चाहिए?",
+    "options_en": [
+      "AR = Total Fixed Cost",
+      "TR drops below Zero",
+      "MR = MC, AND MC curve cuts MR curve from BELOW (rising MC)",
+      "MC cuts MR from ABOVE while falling"
+    ],
+    "options_hi": [
+      "AR = कुल स्थिर लागत",
+      "TR शून्य से नीचे आए",
+      "सीमांत आय = सीमांत लागत (MR = MC), तथा MC वक्र MR वक्र को नीचे से काटे",
+      "गिरता हुआ MC वक्र MR को ऊपर से काटे"
+    ],
+    "correct_option": 2,
+    "explanation_en": "At MR = MC with rising MC, every preceding unit adds profit (MR > MC) and any further unit reduces profit (MC > MR).",
+    "explanation_hi": "लाभ अधिकतम तब होता है जब MR = MC हो और MC वक्र MR को नीचे से ऊपर की ओर काटे।",
+    "shortcut_en": "Key CS/Commerce Concept: MR = MC, AND MC curve cuts MR curve from BELOW (rising MC).",
+    "shortcut_hi": "मुख्य सिद्धांत: सीमांत आय = सीमांत लागत (MR = MC), तथा MC वक्र MR वक्र को नीचे से काटे।",
+    "formula_text": "Commerce & Economics Core — Marginal Cost vs Marginal Revenue",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Commerce & Economics Core",
+    "topic_name": "Capital vs Revenue Expenditure",
+    "difficulty": "moderate",
+    "question_en": "Spending ₹2,00,000 on major overhauling and engine upgrade of a second-hand delivery van that substantially increases its seating/carrying life is classified in Accounting as:",
+    "question_hi": "पुरानी डिलीवरी वैन की कार्यक्षमता व जीवनकाल को स्थायी रूप से बढ़ाने के लिए उस पर किया गया ₹2,00,000 का बड़ा व्यय लेखांकन में क्या माना जाएगा?",
+    "options_en": [
+      "Deferred Sales Discount",
+      "Routine Revenue Repairs Expense",
+      "Capital Expenditure",
+      "Unearned Liability Provision"
+    ],
+    "options_hi": [
+      "आस्थगित विक्रय छूट",
+      "सामान्य राजस्व मरम्मत",
+      "पूंजीगत व्यय (Capital Expenditure)",
+      "अर्जित देयता"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Outlay that acquires or enhances fixed-asset earning capacity/useful life beyond one year is Capital Expenditure.",
+    "explanation_hi": "संपत्ति की क्षमता या उपयोगी जीवन बढ़ाने वाला बड़ा व्यय \"पूंजीगत व्यय\" (Capital Expenditure) कहलाता है।",
+    "shortcut_en": "Key CS/Commerce Concept: Capital Expenditure.",
+    "shortcut_hi": "मुख्य सिद्धांत: पूंजीगत व्यय (Capital Expenditure)।",
+    "formula_text": "Commerce & Economics Core — Capital vs Revenue Expenditure",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Computer Science & CS Core",
+    "topic_name": "OSI Transport vs Network",
+    "difficulty": "moderate",
+    "question_en": "What Protocol Data Unit (PDU) name corresponds respectively to OSI Layer 2 (Data Link), Layer 3 (Network), and Layer 4 (Transport)?",
+    "question_hi": "OSI मॉडल की लेयर-2 (डेटा लिंक), लेयर-3 (नेटवर्क) और लेयर-4 (ट्रांसपोर्ट) पर डेटा इकाई (PDU) को क्रमशः क्या कहा जाता है?",
+    "options_en": [
+      "Frame (Layer 2), Packet (Layer 3), and Segment (Layer 4)",
+      "Bit, Byte, and Character",
+      "Packet, Frame, and Datagram",
+      "Segment, Packet, and Bit"
+    ],
+    "options_hi": [
+      "फ्रेम (लेयर 2), पैकेट (लेयर 3) और सेगमेंट (लेयर 4)",
+      "बिट, बाइट, अक्षर",
+      "पैकेट, फ्रेम, डेटाग्राम",
+      "सेगमेंट, पैकेट, बिट"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Physical = Bits; Data Link = Frames; Network = Packets; Transport = Segments (TCP) / Datagrams (UDP).",
+    "explanation_hi": "लेयर 1 = बिट्स, लेयर 2 = फ्रेम, लेयर 3 = पैकेट और लेयर 4 = सेगमेंट/डेटाग्राम।",
+    "shortcut_en": "Key CS/Commerce Concept: Frame (Layer 2), Packet (Layer 3), and Segment (Layer 4).",
+    "shortcut_hi": "मुख्य सिद्धांत: फ्रेम (लेयर 2), पैकेट (लेयर 3) और सेगमेंट (लेयर 4)।",
+    "formula_text": "Computer Science & CS Core — OSI Transport vs Network",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Commerce & Economics Core",
+    "topic_name": "Pareto Optimality",
+    "difficulty": "moderate",
+    "question_en": "In Welfare Economics, an allocation of resources is called \"Pareto Optimal / Efficient\" when:",
+    "question_hi": "कल्याणकारी अर्थशास्त्र में संसाधनों के आवंटन को \"परेटो इष्टतम\" (Pareto Optimal) कब कहा जाता है?",
+    "options_en": [
+      "Every citizen earns strictly identical rupee pay",
+      "It is impossible to make any one individual better off without making at least one other person worse off",
+      "Government confiscates 100% corporate capital",
+      "Inflation equals 10% annually"
+    ],
+    "options_hi": [
+      "सभी को बिल्कुल बराबर वेतन मिले",
+      "किसी अन्य व्यक्ति की स्थिति को खराब किए बिना किसी भी एक व्यक्ति की स्थिति को और बेहतर बनाना संभव न हो",
+      "100% पूंजी जब्त हो",
+      "मुद्रास्फीति 10% रहे"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Pareto efficiency characterizes full allocative efficiency on the Production Possibility / Utility frontier.",
+    "explanation_hi": "परेटो दक्षता वह स्थिति है जहाँ किसी को नुकसान पहुँचाए बिना किसी अन्य को लाभ नहीं पहुँचाया जा सकता।",
+    "shortcut_en": "Key CS/Commerce Concept: It is impossible to make any one individual better off without making at least one other person worse off.",
+    "shortcut_hi": "मुख्य सिद्धांत: किसी अन्य व्यक्ति की स्थिति को खराब किए बिना किसी भी एक व्यक्ति की स्थिति को और बेहतर बनाना संभव न हो।",
+    "formula_text": "Commerce & Economics Core — Pareto Optimality",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Commerce & Economics Core",
+    "topic_name": "CAPM Finance",
+    "difficulty": "hard",
+    "question_en": "In the Capital Asset Pricing Model (CAPM) formula E(Rᵢ) = R_f + βᵢ(E(R_m) − R_f), what risk does Beta (β) measure?",
+    "question_hi": "पूंजी परिसंपत्ति मूल्य निर्धारण मॉडल (CAPM) में \"बीटा\" (β) गुणांक किस प्रकार के निवेश जोखिम को मापता है?",
+    "options_en": [
+      "Diversifiable company-specific factory strike risk only",
+      "Zero-risk sovereign bond duration",
+      "Foreign tourist inflation rate",
+      "Systematic (non-diversifiable) market risk relative to the overall market portfolio"
+    ],
+    "options_hi": [
+      "केवल कंपनी-विशिष्ट हड़ताल जोखिम",
+      "जोखिम-मुक्त बॉन्ड अवधि",
+      "पर्यटक मुद्रास्फीति",
+      "समग्र बाजार के सापेक्ष व्यवस्थित (अविविधता योग्य — Systematic) बाजार जोखिम"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Portfolio diversification removes unsystematic company risk, leaving Systematic Beta risk priced by CAPM.",
+    "explanation_hi": "CAPM में बीटा (β) बाजार के सापेक्ष व्यवस्थित जोखिम (Systematic Risk) को मापता है जिसे विविधीकरण से समाप्त नहीं किया जा सकता।",
+    "shortcut_en": "Key CS/Commerce Concept: Systematic (non-diversifiable) market risk relative to the overall market portfolio.",
+    "shortcut_hi": "मुख्य सिद्धांत: समग्र बाजार के सापेक्ष व्यवस्थित (अविविधता योग्य — Systematic) बाजार जोखिम।",
+    "formula_text": "Commerce & Economics Core — CAPM Finance",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Computer Science & CS Core",
+    "topic_name": "CAP Theorem Distributed",
+    "difficulty": "hard",
+    "question_en": "According to Eric Brewer's CAP Theorem for distributed databases, during a Network Partition (P), a distributed system must trade off between which two guarantees?",
+    "question_hi": "वितरित डेटाबेस के CAP प्रमेय के अनुसार, नेटवर्क विभाजन (Network Partition — P) होने पर सिस्टम को किन दो गुणों के बीच चयन करना पड़ता है?",
+    "options_en": [
+      "Encryption and Compression",
+      "CPU Clock and Hard Disk RPM",
+      "Consistency (C) and Availability (A)",
+      "Latency and Screen Resolution"
+    ],
+    "options_hi": [
+      "एन्क्रिप्शन व संपीड़न",
+      "CPU क्लॉक व RPM",
+      "संगति (Consistency) और उपलब्धता (Availability)",
+      "स्क्रीन रेजोल्यूशन"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Under network failure (P), nodes either serve possibly stale reads to stay Available (AP) or block writes/reads to stay Consistent (CP).",
+    "explanation_hi": "नेटवर्क विभाजन (P) की स्थिति में वितरित सिस्टम केवल Consistency (CP) या Availability (AP) में से एक चुन सकता है।",
+    "shortcut_en": "Key CS/Commerce Concept: Consistency (C) and Availability (A).",
+    "shortcut_hi": "मुख्य सिद्धांत: संगति (Consistency) और उपलब्धता (Availability)।",
+    "formula_text": "Computer Science & CS Core — CAP Theorem Distributed",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Commerce & Economics Core",
+    "topic_name": "DuPont ROE Formula",
+    "difficulty": "hard",
+    "question_en": "Which three financial ratios multiply together in classic 3-step DuPont Analysis to decompose Return on Equity (ROE)?",
+    "question_hi": "प्रसिद्ध 3-चरणीय \"ड्यूपॉन्ट विश्लेषण\" (DuPont Analysis) में इक्विटी पर प्रतिफल (ROE) निकालने के लिए किन तीन अनुपातों को गुणा किया जाता है?",
+    "options_en": [
+      "Current Ratio × Quick Ratio × Debt Ratio",
+      "Net Profit Margin × Total Asset Turnover × Equity Multiplier (Financial Leverage)",
+      "Gross Margin × Dividend Yield × Cash Ratio",
+      "Inventory Days × Tax Rate × Cash Coverage"
+    ],
+    "options_hi": [
+      "चालू अनुपात × त्वरित अनुपात",
+      "शुद्ध लाभ मार्जिन × कुल परिसंपत्ति टर्नओवर × इक्विटी गुणक (वित्तीय उत्तोलन)",
+      "सकल मार्जिन × लाभांश",
+      "कर दर × नकद कवरेज"
+    ],
+    "correct_option": 1,
+    "explanation_en": "ROE = (Net Income/Sales) × (Sales/Assets) × (Assets/Equity).",
+    "explanation_hi": "ड्यूपॉन्ट सूत्र: ROE = नेट प्रॉफिट मार्जिन × एसेट टर्नओवर × इक्विटी मल्टीप्लायर।",
+    "shortcut_en": "Key CS/Commerce Concept: Net Profit Margin × Total Asset Turnover × Equity Multiplier (Financial Leverage).",
+    "shortcut_hi": "मुख्य सिद्धांत: शुद्ध लाभ मार्जिन × कुल परिसंपत्ति टर्नओवर × इक्विटी गुणक (वित्तीय उत्तोलन)।",
+    "formula_text": "Commerce & Economics Core — DuPont ROE Formula",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Computer Science & CS Core",
+    "topic_name": "NP-Completeness",
+    "difficulty": "hard",
+    "question_en": "In Computational Complexity Theory, how is an \"NP-Complete\" decision problem formally characterized?",
+    "question_hi": "कम्प्यूटेशनल जटिलता सिद्धांत में एक \"NP-Complete\" समस्या को औपचारिक रूप से कैसे परिभाषित किया जाता है?",
+    "options_en": [
+      "It runs strictly in O(1) constant time",
+      "It cannot even be verified in finite universe time",
+      "It can only be solved with infinite memory arrays",
+      "It belongs to NP (polynomial-time verifiable) AND every problem in NP can be polynomial-time reduced to it (NP-Hard)"
+    ],
+    "options_hi": [
+      "यह O(1) समय में हल होती है",
+      "इसकी जांच भी असंभव है",
+      "अनंत मेमोरी चाहिए",
+      "यह NP में है (बहुपद समय में सत्यापित की जा सकती है) तथा NP की हर समस्या को इसमें बहुपद समय में घटाया जा सकता है (NP-Hard)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "NP-Complete = NP ∩ NP-Hard (e.g., SAT, 3-SAT, Traveling Salesman Decision, Graph 3-Coloring).",
+    "explanation_hi": "NP-Complete समस्याएँ NP और NP-Hard दोनों होती हैं—इनका हल सत्यापित करना आसान (Polynomial time) पर खोजना अत्यंत कठिन माना जाता है।",
+    "shortcut_en": "Key CS/Commerce Concept: It belongs to NP (polynomial-time verifiable) AND every problem in NP can be polynomial-time reduced to it (NP-Hard).",
+    "shortcut_hi": "मुख्य सिद्धांत: यह NP में है (बहुपद समय में सत्यापित की जा सकती है) तथा NP की हर समस्या को इसमें बहुपद समय में घटाया जा सकता है (NP-Hard)।",
+    "formula_text": "Computer Science & CS Core — NP-Completeness",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "Computer & Commerce Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "Commerce & Economics Core",
+    "topic_name": "FIFO vs LIFO Inventory Inflation",
+    "difficulty": "hard",
+    "question_en": "During periods of steadily RISING purchase prices (inflation), which inventory valuation method reports HIGHER Ending Inventory value and HIGHER Net Profit (though banned under Ind AS 2 / IFRS)?",
+    "question_hi": "मुद्रास्फीति (लगातार बढ़ती कीमतों) के समय कौन-सी स्टॉक मूल्यांकन विधि अधिक अंतिम स्टॉक मूल्य और अधिक शुद्ध लाभ दर्शाती है (जबकि Ind AS 2 / IFRS के तहत LIFO निषिद्ध है)?",
+    "options_en": [
+      "FIFO (First-In, First-Out)",
+      "LIFO (Last-In, First-Out)",
+      "Lowest Historical Scrap Value",
+      "Zero-Inventory Write-off"
+    ],
+    "options_hi": [
+      "FIFO (फर्स्ट-इन, फर्स्ट-आउट)",
+      "LIFO",
+      "न्यूनतम स्क्रैप मान",
+      "शून्य राइट-ऑफ"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Under FIFO during inflation, older cheaper costs move into COGS (lowering expense → higher profit) while newer higher-priced units stay in Closing Stock.",
+    "explanation_hi": "बढ़ती कीमतों में FIFO से पुरानी सस्ती लागत COGS में जाती है और महँगा नया स्टॉक क्लोजिंग स्टॉक में बचता है, जिससे लाभ अधिक दिखता है।",
+    "shortcut_en": "Key CS/Commerce Concept: FIFO (First-In, First-Out).",
+    "shortcut_hi": "मुख्य सिद्धांत: FIFO (फर्स्ट-इन, फर्स्ट-आउट)।",
+    "formula_text": "Commerce & Economics Core — FIFO vs LIFO Inventory Inflation",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims"
+    ]
+  }
+]

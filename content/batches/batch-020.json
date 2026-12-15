@@ -1,0 +1,1702 @@
+[
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "Stacks & Queues",
+    "difficulty": "easy",
+    "question_en": "Which linear data structure strictly follows the LIFO (Last-In, First-Out) principle?",
+    "question_hi": "कौन-सा रैखिक डेटा स्ट्रक्चर सख्ती से LIFO (Last-In, First-Out) सिद्धांत का पालन करता है?",
+    "options_en": [
+      "Stack",
+      "Queue",
+      "Circular Linked List",
+      "Binary Search Tree"
+    ],
+    "options_hi": [
+      "स्टैक (Stack)",
+      "क्यू (Queue)",
+      "सर्कुलर लिंक्ड लिस्ट",
+      "बाइनरी सर्च ट्री"
+    ],
+    "correct_option": 0,
+    "explanation_en": "A Stack pushes and pops elements from the same \"Top\" end (LIFO); a Queue uses FIFO.",
+    "explanation_hi": "स्टैक LIFO (अंतिम इन, प्रथम आउट) और क्यू FIFO सिद्धांत पर कार्य करता है।",
+    "shortcut_en": "University Key Concept: Stack.",
+    "shortcut_hi": "मुख्य अवधारणा: स्टैक (Stack)।",
+    "formula_text": "B.C.A. — Data Structures — Stacks & Queues",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — C Programming",
+    "topic_name": "Pointers & Memory",
+    "difficulty": "easy",
+    "question_en": "In standard C language, which operator is used to obtain the memory address of a variable?",
+    "question_hi": "C प्रोग्रामिंग भाषा में किसी वेरिएबल का मेमोरी पता (Address) प्राप्त करने के लिए किस ऑपरेटर का उपयोग होता है?",
+    "options_en": [
+      "* (Dereference)",
+      "% (Modulo)",
+      "& (Address-of operator)",
+      "-> (Arrow)"
+    ],
+    "options_hi": [
+      "* (डीरेफरेंस)",
+      "% (मॉड्यूलो)",
+      "& (Address-of ऑपरेटर)",
+      "-> (एरो)"
+    ],
+    "correct_option": 2,
+    "explanation_en": "The unary \"&\" yields the variable's memory address, while \"*\" dereferences a pointer.",
+    "explanation_hi": "यूनरी \"&\" ऑपरेटर वेरिएबल का मेमोरी एड्रेस देता है।",
+    "shortcut_en": "University Key Concept: & (Address-of operator).",
+    "shortcut_hi": "मुख्य अवधारणा: & (Address-of ऑपरेटर)।",
+    "formula_text": "B.C.A. — C Programming — Pointers & Memory",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Web Technologies",
+    "topic_name": "HTML & DOM",
+    "difficulty": "easy",
+    "question_en": "Which HTML5 element is semantically intended to define navigation links inside a webpage?",
+    "question_hi": "वेबपेज के भीतर मुख्य नेविगेशन लिंक को परिभाषित करने के लिए कौन-सा HTML5 सिमेंटिक टैग प्रयुक्त होता है?",
+    "options_en": [
+      "<aside>",
+      "<footer>",
+      "<figcaption>",
+      "<nav>"
+    ],
+    "options_hi": [
+      "<aside>",
+      "<footer>",
+      "<figcaption>",
+      "<nav>"
+    ],
+    "correct_option": 3,
+    "explanation_en": "HTML5 provides semantic <nav>, <header>, <main>, <article>, <section>, and <footer> elements.",
+    "explanation_hi": "HTML5 में नेविगेशन लिंक्स के लिए <nav> टैग का उपयोग होता है।",
+    "shortcut_en": "University Key Concept: <nav>.",
+    "shortcut_hi": "मुख्य अवधारणा: <nav>।",
+    "formula_text": "B.C.A. — Web Technologies — HTML & DOM",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — DBMS",
+    "topic_name": "Keys & Constraints",
+    "difficulty": "easy",
+    "question_en": "Which property MUST every Primary Key column satisfy in a relational database table?",
+    "question_hi": "रिलेशनल डेटाबेस तालिका में प्रत्येक Primary Key कॉलम को किस गुण को पूरा करना अनिवार्य है?",
+    "options_en": [
+      "Allows duplicate zeros",
+      "Unique values and NOT NULL",
+      "Must always be text string",
+      "Must contain NULL for deleted entries"
+    ],
+    "options_hi": [
+      "डुप्लीकेट मानों की अनुमति",
+      "अद्वितीय (Unique) मान और NOT NULL",
+      "हमेशा टेक्स्ट स्ट्रिंग होना",
+      "NULL मान रखना"
+    ],
+    "correct_option": 1,
+    "explanation_en": "A Primary Key uniquely identifies every tuple/row and cannot contain NULL.",
+    "explanation_hi": "Primary Key प्रत्येक पंक्ति की अद्वितीय पहचान करती है और NULL नहीं हो सकती।",
+    "shortcut_en": "University Key Concept: Unique values and NOT NULL.",
+    "shortcut_hi": "मुख्य अवधारणा: अद्वितीय (Unique) मान और NOT NULL।",
+    "formula_text": "B.C.A. — DBMS — Keys & Constraints",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Python Programming",
+    "topic_name": "Built-in Data Types",
+    "difficulty": "easy",
+    "question_en": "Which built-in sequence collection in Python is IMMUTABLE (elements cannot be modified after creation)?",
+    "question_hi": "Python में कौन-सा अंतर्निर्मित डेटा संग्रह अपरिवर्तनीय (Immutable) होता है (अर्थात बनने के बाद बदला नहीं जा सकता)?",
+    "options_en": [
+      "Tuple",
+      "List",
+      "Dictionary",
+      "Set"
+    ],
+    "options_hi": [
+      "टपल (Tuple)",
+      "लिस्ट (List)",
+      "डिक्शनरी (Dictionary)",
+      "सेट (Set)"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Tuples `()` and strings `str` are immutable; Lists `[]`, Dicts `{}`, and Sets `set()` are mutable.",
+    "explanation_hi": "Python में Tuple अपरिवर्तनीय होता है, जबकि List, Set और Dictionary परिवर्तनीय हैं।",
+    "shortcut_en": "University Key Concept: Tuple.",
+    "shortcut_hi": "मुख्य अवधारणा: टपल (Tuple)।",
+    "formula_text": "B.C.A. — Python Programming — Built-in Data Types",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "Algorithm Complexity",
+    "difficulty": "moderate",
+    "question_en": "What is the worst-case time complexity of searching an element in a sorted array of N elements using Binary Search?",
+    "question_hi": "N अवयवों वाले सॉर्टेड एरे (Sorted Array) में Binary Search द्वारा किसी तत्व को खोजने की वर्स्ट-केस टाइम कॉम्प्लेक्सिटी क्या होती है?",
+    "options_en": [
+      "O(1)",
+      "O(N)",
+      "O(N log N)",
+      "O(log N)"
+    ],
+    "options_hi": [
+      "O(1)",
+      "O(N)",
+      "O(N log N)",
+      "O(log N)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Binary Search halves the search space on every comparison, running in O(log₂ N) steps.",
+    "explanation_hi": "बाइनरी सर्च प्रत्येक तुलना में खोज क्षेत्र को आधा कर देता है, अतः जटिलता O(log N) है।",
+    "shortcut_en": "University Key Concept: O(log N).",
+    "shortcut_hi": "मुख्य अवधारणा: O(log N)।",
+    "formula_text": "B.C.A. — Data Structures — Algorithm Complexity",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "Tree Traversal",
+    "difficulty": "moderate",
+    "question_en": "Which Depth-First Traversal of a Binary Search Tree (BST) visits all node keys in strictly ASCENDING sorted order?",
+    "question_hi": "बाइनरी सर्च ट्री (BST) का कौन-सा ट्रैवर्सल सभी मानों को बढ़ते हुए क्रम (Ascending Sorted Order) में प्राप्त करता है?",
+    "options_en": [
+      "Pre-order Traversal",
+      "In-order Traversal (Left → Root → Right)",
+      "Post-order Traversal",
+      "Level-order Breadth First Traversal"
+    ],
+    "options_hi": [
+      "प्री-ऑर्डर ट्रैवर्सल",
+      "इन-ऑर्डर ट्रैवर्सल (Left → Root → Right)",
+      "पोस्ट-ऑर्डर ट्रैवर्सल",
+      "लेवल-ऑर्डर ट्रैवर्सल"
+    ],
+    "correct_option": 1,
+    "explanation_en": "In-order traversal processes the smaller left subtree, then root, then larger right subtree.",
+    "explanation_hi": "BST में In-order ट्रैवर्सल हमेशा आरोही क्रम (Ascending Order) में आउटपुट देता है।",
+    "shortcut_en": "University Key Concept: In-order Traversal (Left → Root → Right).",
+    "shortcut_hi": "मुख्य अवधारणा: इन-ऑर्डर ट्रैवर्सल (Left → Root → Right)।",
+    "formula_text": "B.C.A. — Data Structures — Tree Traversal",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — DBMS",
+    "topic_name": "Normalization",
+    "difficulty": "moderate",
+    "question_en": "A database relation in Second Normal Form (2NF) is promoted to Third Normal Form (3NF) specifically by removing which type of functional dependency?",
+    "question_hi": "डेटाबेस में 2NF तालिका को 3NF (Third Normal Form) में बदलने के लिए किस प्रकार की निर्भरता को हटाया जाता है?",
+    "options_en": [
+      "All foreign keys",
+      "Multivalued independent columns only",
+      "Transitive dependency of non-key attributes on candidate keys",
+      "Numeric primary keys"
+    ],
+    "options_hi": [
+      "सभी फॉरेन की",
+      "केवल बहु-मूल्यवान स्तंभ",
+      "गैर-कुंजी विशेषताओं की सकर्मक निर्भरता (Transitive Dependency)",
+      "संख्यात्मक प्राइमरी की"
+    ],
+    "correct_option": 2,
+    "explanation_en": "1NF removes repeating groups; 2NF removes partial dependencies; 3NF removes transitive dependencies (A → B → C).",
+    "explanation_hi": "2NF आंशिक निर्भरता और 3NF सकर्मक निर्भरता (Transitive Dependency) को समाप्त करता है।",
+    "shortcut_en": "University Key Concept: Transitive dependency of non-key attributes on candidate keys.",
+    "shortcut_hi": "मुख्य अवधारणा: गैर-कुंजी विशेषताओं की सकर्मक निर्भरता (Transitive Dependency)।",
+    "formula_text": "B.C.A. — DBMS — Normalization",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — C Programming",
+    "topic_name": "Storage Classes",
+    "difficulty": "moderate",
+    "question_en": "Which C storage class preserves a local variable's updated value across multiple function calls throughout the program's lifetime?",
+    "question_hi": "C भाषा की कौन-सी स्टोरेज क्लास किसी लोकल वेरिएबल के मान को फ़ंक्शन के बार-बार कॉल होने के बीच भी सुरक्षित बनाए रखती है?",
+    "options_en": [
+      "static",
+      "auto",
+      "register",
+      "volatile Only"
+    ],
+    "options_hi": [
+      "static",
+      "auto",
+      "register",
+      "केवल volatile"
+    ],
+    "correct_option": 0,
+    "explanation_en": "A `static` local variable retains its state between invocations and is initialized only once.",
+    "explanation_hi": "`static` स्टोरेज क्लास वेरिएबल को पूरे प्रोग्राम के दौरान मेमोरी में जीवित रखती है।",
+    "shortcut_en": "University Key Concept: static.",
+    "shortcut_hi": "मुख्य अवधारणा: static।",
+    "formula_text": "B.C.A. — C Programming — Storage Classes",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Computer Networks",
+    "topic_name": "TCP vs UDP",
+    "difficulty": "moderate",
+    "question_en": "Why is TCP classified as a reliable transport protocol compared to UDP?",
+    "question_hi": "UDP की तुलना में TCP को एक विश्वसनीय (Reliable) ट्रांसपोर्ट प्रोटोकॉल क्यों माना जाता है?",
+    "options_en": [
+      "TCP transmits without destination ports",
+      "TCP ignores checksum errors",
+      "TCP performs three-way handshake, packet sequencing, acknowledgements (ACK), and retransmission",
+      "TCP broadcasts packets to every host"
+    ],
+    "options_hi": [
+      "TCP बिना पोर्ट के डेटा भेजता है",
+      "TCP चेकसम त्रुटियों को अनदेखा करता है",
+      "TCP थ्री-वे हैंडशेक, पैकेट अनुक्रमण, ACK और खोए पैकेट का पुनः प्रेषण करता है",
+      "TCP सभी होस्ट को ब्रॉडकास्ट करता है"
+    ],
+    "correct_option": 2,
+    "explanation_en": "TCP guarantees ordered, error-checked delivery; UDP trades guarantees for minimal latency.",
+    "explanation_hi": "TCP थ्री-वे हैंडशेक व पावती (ACK) द्वारा विश्वसनीय डिलीवरी सुनिश्चित करता है।",
+    "shortcut_en": "University Key Concept: TCP performs three-way handshake, packet sequencing, acknowledgements (ACK), and retransmission.",
+    "shortcut_hi": "मुख्य अवधारणा: TCP थ्री-वे हैंडशेक, पैकेट अनुक्रमण, ACK और खोए पैकेट का पुनः प्रेषण करता है।",
+    "formula_text": "B.C.A. — Computer Networks — TCP vs UDP",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Java / OOP",
+    "topic_name": "Polymorphism",
+    "difficulty": "moderate",
+    "question_en": "Method Overloading (same method name with different parameter lists in the same class) in Java or C++ is an example of:",
+    "question_hi": "Java या C++ में एक ही क्लास के अंदर समान नाम किंतु भिन्न पैरामीटर वाली मेथड बनाना (Method Overloading) किसका उदाहरण है?",
+    "options_en": [
+      "Runtime Dynamic Dispatch",
+      "Multiple Inheritance Only",
+      "Compile-time (Static) Polymorphism",
+      "Interface Encapsulation"
+    ],
+    "options_hi": [
+      "रनटाइम डायनेमिक डिस्पैच",
+      "केवल मल्टीपल इनहेरिटेंस",
+      "कम्पाइल-टाइम (Static) पॉलीमॉर्फिज्म",
+      "इंटरफ़ेस एनकैप्सुलेशन"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Overloading resolves at compile time; Overriding resolves dynamically at runtime.",
+    "explanation_hi": "Method Overloading कम्पाइल-टाइम पॉलीमॉर्फिज्म का उदाहरण है।",
+    "shortcut_en": "University Key Concept: Compile-time (Static) Polymorphism.",
+    "shortcut_hi": "मुख्य अवधारणा: कम्पाइल-टाइम (Static) पॉलीमॉर्फिज्म।",
+    "formula_text": "B.C.A. — Java / OOP — Polymorphism",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Software Engineering",
+    "topic_name": "SDLC Models",
+    "difficulty": "moderate",
+    "question_en": "Which Software Development Life Cycle (SDLC) model explicitly centers each iterative loop around continuous Risk Analysis and prototyping?",
+    "question_hi": "सॉफ्टवेयर विकास जीवन चक्र (SDLC) का कौन-सा मॉडल प्रत्येक चक्र में जोखिम विश्लेषण (Risk Analysis) और प्रोटोटाइपिंग को केंद्र में रखता है?",
+    "options_en": [
+      "Spiral Model (Barry Boehm)",
+      "Waterfall Model",
+      "Big Bang Model",
+      "Static Linear Flow"
+    ],
+    "options_hi": [
+      "स्पाइरल मॉडल (Spiral Model)",
+      "वाटरफॉल मॉडल",
+      "बिग बैंग मॉडल",
+      "स्थिर रैखिक प्रवाह"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Barry Boehm's Spiral Model integrates iterative cycles with explicit risk assessment.",
+    "explanation_hi": "बैर्री बोहम द्वारा प्रस्तुत स्पाइरल मॉडल जोखिम विश्लेषण पर केंद्रित है।",
+    "shortcut_en": "University Key Concept: Spiral Model (Barry Boehm).",
+    "shortcut_hi": "मुख्य अवधारणा: स्पाइरल मॉडल (Spiral Model)।",
+    "formula_text": "B.C.A. — Software Engineering — SDLC Models",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "Sorting Algorithms",
+    "difficulty": "hard",
+    "question_en": "Which comparison-based sorting algorithm guarantees O(N log N) worst-case time complexity AND is naturally stable (preserving equal elements' relative order)?",
+    "question_hi": "कौन-सा तुलना-आधारित सॉर्टिंग एल्गोरिदम O(N log N) की वर्स्ट-केस जटिलता की गारंटी देता है और स्थिर (Stable) भी होता है?",
+    "options_en": [
+      "Quick Sort",
+      "Merge Sort",
+      "Heap Sort",
+      "Selection Sort"
+    ],
+    "options_hi": [
+      "क्विक सॉर्ट",
+      "मर्ज सॉर्ट (Merge Sort)",
+      "हीप सॉर्ट",
+      "सेलेक्शन सॉर्ट"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Merge Sort runs in guaranteed Θ(N log N) and preserves relative order; Quick Sort has O(N²) worst case and Heap Sort is unstable.",
+    "explanation_hi": "मर्ज सॉर्ट हमेशा O(N log N) समय लेता है और बराबर तत्वों का क्रम सुरक्षित रखता है (Stable)।",
+    "shortcut_en": "University Key Concept: Merge Sort.",
+    "shortcut_hi": "मुख्य अवधारणा: मर्ज सॉर्ट (Merge Sort)।",
+    "formula_text": "B.C.A. — Data Structures — Sorting Algorithms",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "Graph Algorithms",
+    "difficulty": "hard",
+    "question_en": "Which algorithm solves the Single-Source Shortest Path problem cleanly on directed/undirected graphs with NON-NEGATIVE edge weights?",
+    "question_hi": "गैर-ऋणात्मक (Non-negative) भार वाले ग्राफ में Single-Source Shortest Path समस्या को हल करने के लिए किस प्रसिद्ध एल्गोरिदम का उपयोग किया जाता है?",
+    "options_en": [
+      "Kruskal's MST Algorithm Only",
+      "Floyd-Warshall Matrix Only",
+      "Binary Bubble Scan",
+      "Dijkstra's Algorithm"
+    ],
+    "options_hi": [
+      "केवल क्रुस्कल MST",
+      "केवल फ्लॉयड-वॉर्शल",
+      "बाइनरी बबल स्कैन",
+      "डिज्क्स्ट्रा एल्गोरिदम (Dijkstra's Algorithm)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Dijkstra greedily relaxes shortest distances for non-negative weights (Bellman-Ford handles negative edge weights).",
+    "explanation_hi": "गैर-ऋणात्मक भारों वाले ग्राफ में न्यूनतम पथ के लिए डिज्क्स्ट्रा एल्गोरिदम उपयोग होता है।",
+    "shortcut_en": "University Key Concept: Dijkstra's Algorithm.",
+    "shortcut_hi": "मुख्य अवधारणा: डिज्क्स्ट्रा एल्गोरिदम (Dijkstra's Algorithm)।",
+    "formula_text": "B.C.A. — Data Structures — Graph Algorithms",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Automata & Compilers",
+    "topic_name": "Finite Automata",
+    "difficulty": "hard",
+    "question_en": "Regular Expressions and Finite Automata (DFA / NFA) exactly recognize which class of formal languages in the Chomsky Hierarchy?",
+    "question_hi": "चोमस्की पदानुक्रम (Chomsky Hierarchy) में रेगुलर एक्सप्रेशन और फाइनाइट ऑटोमेटा (DFA/NFA) किस श्रेणी की भाषाओं को पहचानते हैं?",
+    "options_en": [
+      "Type-2 (Context-Free Languages Only)",
+      "Type-1 (Context-Sensitive Only)",
+      "Type-3 (Regular Languages)",
+      "Type-0 (Unrestricted Recursively Enumerable)"
+    ],
+    "options_hi": [
+      "टाइप-2 (कॉन्टेक्स्ट-फ्री)",
+      "टाइप-1 (कॉन्टेक्स्ट-सेंसिटिव)",
+      "टाइप-3 (रेगुलर लैंग्वेज)",
+      "टाइप-0"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Type-3 Regular languages are recognized by Finite Automata; Type-2 Context-Free by Pushdown Automata; Type-0 by Turing Machines.",
+    "explanation_hi": "फाइनाइट ऑटोमेटा Type-3 (Regular Languages) को पहचानते हैं।",
+    "shortcut_en": "University Key Concept: Type-3 (Regular Languages).",
+    "shortcut_hi": "मुख्य अवधारणा: टाइप-3 (रेगुलर लैंग्वेज)।",
+    "formula_text": "B.C.A. — Automata & Compilers — Finite Automata",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Calculus & Math",
+    "topic_name": "Derivatives",
+    "difficulty": "easy",
+    "question_en": "What is the standard derivative d/dx of sin(3x) with respect to x?",
+    "question_hi": "x के सापेक्ष sin(3x) का अवकलज (Derivative) d/dx क्या होगा?",
+    "options_en": [
+      "cos(3x)",
+      "3 cos(3x)",
+      "-3 cos(3x)",
+      "3 sin(3x)"
+    ],
+    "options_hi": [
+      "cos(3x)",
+      "3 cos(3x)",
+      "-3 cos(3x)",
+      "3 sin(3x)"
+    ],
+    "correct_option": 1,
+    "explanation_en": "By chain rule: d/dx[sin(3x)] = cos(3x) · d/dx(3x) = 3 cos(3x).",
+    "explanation_hi": "शृंखला नियम से d/dx[sin(3x)] = 3 cos(3x) प्राप्त होता है।",
+    "shortcut_en": "University Key Concept: 3 cos(3x).",
+    "shortcut_hi": "मुख्य अवधारणा: 3 cos(3x)।",
+    "formula_text": "B.Sc. — Calculus & Math — Derivatives",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Semiconductors",
+    "difficulty": "easy",
+    "question_en": "Doping pure Silicon (Group 14) with a pentavalent impurity like Phosphorus or Arsenic produces which type of extrinsic semiconductor?",
+    "question_hi": "शुद्ध सिलिकॉन में फास्फोरस या आर्सेनिक जैसी पंचसंयोजी (Pentavalent) अशुद्धि मिलाने पर किस प्रकार का अर्धचालक बनता है?",
+    "options_en": [
+      "P-type Semiconductor",
+      "Superconductor",
+      "Dielectric Insulator",
+      "N-type Semiconductor"
+    ],
+    "options_hi": [
+      "P-प्रकार का अर्धचालक",
+      "अतिचालक",
+      "कुचालक",
+      "N-प्रकार का अर्धचालक (N-type)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Pentavalent donors contribute extra free electrons (majority carriers → N-type); trivalent acceptors create P-type.",
+    "explanation_hi": "पंचसंयोजी अशुद्धि अतिरिक्त मुक्त इलेक्ट्रॉन प्रदान कर N-टाइप अर्धचालक बनाती है।",
+    "shortcut_en": "University Key Concept: N-type Semiconductor.",
+    "shortcut_hi": "मुख्य अवधारणा: N-प्रकार का अर्धचालक (N-type)।",
+    "formula_text": "B.Sc. — Physics — Semiconductors",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Organic Chemistry",
+    "topic_name": "Hydrocarbons",
+    "difficulty": "easy",
+    "question_en": "What is the IUPAC name of the simplest ketone CH₃–CO–CH₃ (Acetone)?",
+    "question_hi": "सबसे सरल कीटोन CH₃–CO–CH₃ (एसीटोन) का IUPAC नाम क्या है?",
+    "options_en": [
+      "Propan-2-one (Propanone)",
+      "Propanal",
+      "Butanone",
+      "Ethanal"
+    ],
+    "options_hi": [
+      "प्रोपेन-2-ओन (Propanone)",
+      "प्रोपेनाल",
+      "ब्यूटेनोन",
+      "एथेनाल"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Three carbons in the chain with a C=O ketone group at C-2 is named Propan-2-one (Propanone).",
+    "explanation_hi": "3 कार्बन श्रृंखला के दूसरे कार्बन पर कीटोन समूह होने से IUPAC नाम प्रोपेन-2-ओन (Propanone) है।",
+    "shortcut_en": "University Key Concept: Propan-2-one (Propanone).",
+    "shortcut_hi": "मुख्य अवधारणा: प्रोपेन-2-ओन (Propanone)।",
+    "formula_text": "B.Sc. — Organic Chemistry — Hydrocarbons",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Botany & Zoology",
+    "topic_name": "Cell Division",
+    "difficulty": "easy",
+    "question_en": "During which stage of Meiosis I does \"Crossing Over\" (exchange of genetic material between non-sister chromatids) occur?",
+    "question_hi": "अर्धसूत्री विभाजन I (Meiosis I) के किस उप-चरण में \"जीन विनिमय\" (Crossing Over) की घटना होती है?",
+    "options_en": [
+      "Leptotene",
+      "Pachytene (Prophase I)",
+      "Metaphase II",
+      "Telophase I"
+    ],
+    "options_hi": [
+      "लेप्टोटीन",
+      "पैकीटीन (Pachytene — पूर्वावस्था I)",
+      "मध्यावस्था II",
+      "अंत्यावस्था I"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Crossing over mediated by recombinase occurs in the Pachytene substage of Prophase I.",
+    "explanation_hi": "जीन विनिमय (Crossing Over) पूर्वावस्था I के पैकीटीन उप-चरण में होता है।",
+    "shortcut_en": "University Key Concept: Pachytene (Prophase I).",
+    "shortcut_hi": "मुख्य अवधारणा: पैकीटीन (Pachytene — पूर्वावस्था I)।",
+    "formula_text": "B.Sc. — Botany & Zoology — Cell Division",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Thermodynamics",
+    "difficulty": "moderate",
+    "question_en": "What is the maximum theoretical efficiency (η) of a reversible Carnot heat engine operating between reservoirs at 600 K and 300 K?",
+    "question_hi": "600 K और 300 K के दो तापाशयों के बीच कार्य करने वाले एक उत्क्रमणीय कार्नो (Carnot) इंजन की अधिकतम सैद्धांतिक दक्षता (η) कितनी होगी?",
+    "options_en": [
+      "25%",
+      "75%",
+      "100%",
+      "50%"
+    ],
+    "options_hi": [
+      "25%",
+      "75%",
+      "100%",
+      "50%"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Efficiency η = 1 − (T_sink / T_source) = 1 − (300 / 600) = 0.5 = 50%.",
+    "explanation_hi": "कार्नो दक्षता η = 1 − (300 / 600) = 1 − 0.5 = 50%।",
+    "shortcut_en": "University Key Concept: 50%.",
+    "shortcut_hi": "मुख्य अवधारणा: 50%।",
+    "formula_text": "B.Sc. — Physics — Thermodynamics",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Linear Algebra",
+    "topic_name": "Matrices",
+    "difficulty": "moderate",
+    "question_en": "For a 2×2 matrix A = [[3, 2], [1, 4]], what is the determinant |A|?",
+    "question_hi": "2×2 आव्यूह A = [[3, 2], [1, 4]] का सारणिक (Determinant) |A| क्या होगा?",
+    "options_en": [
+      "10",
+      "14",
+      "6",
+      "-10"
+    ],
+    "options_hi": [
+      "10",
+      "14",
+      "6",
+      "-10"
+    ],
+    "correct_option": 0,
+    "explanation_en": "det([[a,b],[c,d]]) = ad − bc = (3×4) − (2×1) = 12 − 2 = 10.",
+    "explanation_hi": "|A| = (3 × 4) − (2 × 1) = 12 − 2 = 10।",
+    "shortcut_en": "University Key Concept: 10.",
+    "shortcut_hi": "मुख्य अवधारणा: 10।",
+    "formula_text": "B.Sc. — Linear Algebra — Matrices",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Wave Optics",
+    "difficulty": "moderate",
+    "question_en": "In Young's Double-Slit Interference Experiment (YDSE), if the distance D between the slits and screen is doubled, how does the fringe width β change?",
+    "question_hi": "यंग के द्वि-स्लिट व्यतिकरण प्रयोग (YDSE) में यदि स्लिट और पर्दे के बीच की दूरी D दोगुनी कर दी जाए, तो फ्रिंज चौड़ाई β पर क्या प्रभाव पड़ेगा?",
+    "options_en": [
+      "It halves (β/2)",
+      "It doubles (2β)",
+      "It becomes four times",
+      "It remains unchanged"
+    ],
+    "options_hi": [
+      "आधी हो जाती है",
+      "दोगुनी हो जाती है (2β)",
+      "चार गुनी हो जाती है",
+      "अपरिवर्तित रहती है"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Fringe width β = (λD) / d is directly proportional to screen distance D.",
+    "explanation_hi": "फ्रिंज चौड़ाई β = λD/d दूरी D के समानुपाती होती है, अतः D दोगुना करने पर β दोगुना हो जाता है।",
+    "shortcut_en": "University Key Concept: It doubles (2β).",
+    "shortcut_hi": "मुख्य अवधारणा: दोगुनी हो जाती है (2β)।",
+    "formula_text": "B.Sc. — Physics — Wave Optics",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Physical Chemistry",
+    "topic_name": "Chemical Kinetics",
+    "difficulty": "moderate",
+    "question_en": "For a First-Order chemical reaction, how does the Half-Life (t₁/₂ = 0.693 / k) depend on the initial reactant concentration [R]₀?",
+    "question_hi": "प्रथम कोटि की रासायनिक अभिक्रिया (First-Order Reaction) के लिए अर्ध-आयु काल (t₁/₂ = 0.693/k) अभिकारक की प्रारंभिक सांद्रता [R]₀ पर कैसे निर्भर करता है?",
+    "options_en": [
+      "Directly proportional to [R]₀",
+      "Inversely proportional to [R]₀",
+      "It is completely independent of initial concentration [R]₀",
+      "Proportional to [R]₀²"
+    ],
+    "options_hi": [
+      "[R]₀ के समानुपाती",
+      "[R]₀ के व्युत्क्रमानुपाती",
+      "यह प्रारंभिक सांद्रता [R]₀ से पूर्णतः स्वतंत्र होता है",
+      "[R]₀² के समानुपाती"
+    ],
+    "correct_option": 2,
+    "explanation_en": "First-order reactions have constant half-life t₁/₂ = ln(2)/k regardless of starting concentration.",
+    "explanation_hi": "प्रथम कोटि अभिक्रिया की अर्ध-आयु प्रारंभिक सांद्रता पर निर्भर नहीं करती।",
+    "shortcut_en": "University Key Concept: It is completely independent of initial concentration [R]₀.",
+    "shortcut_hi": "मुख्य अवधारणा: यह प्रारंभिक सांद्रता [R]₀ से पूर्णतः स्वतंत्र होता है।",
+    "formula_text": "B.Sc. — Physical Chemistry — Chemical Kinetics",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Organic Chemistry",
+    "topic_name": "Aromaticity",
+    "difficulty": "moderate",
+    "question_en": "According to Hückel's Rule, planar cyclic conjugated systems are aromatic when they possess how many delocalized π-electrons (for integer n ≥ 0)?",
+    "question_hi": "हकल नियम (Hückel's Rule) के अनुसार समतलीय चक्रीय संयुग्मित तंत्र एरोमैटिक (Aromatic) होते हैं यदि उनमें कितने π-इलेक्ट्रॉन हों?",
+    "options_en": [
+      "4n π-electrons",
+      "2n only without rings",
+      "(2n − 1) π-electrons",
+      "(4n + 2) π-electrons"
+    ],
+    "options_hi": [
+      "4n π-इलेक्ट्रॉन",
+      "केवल 2n",
+      "(2n − 1) π-इलेक्ट्रॉन",
+      "(4n + 2) π-इलेक्ट्रॉन"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Benzene has 6 π-electrons (n=1 in 4n+2), fulfilling Hückel's aromaticity criterion.",
+    "explanation_hi": "हकल नियम के अनुसार एरोमैटिक होने के लिए (4n + 2) π-इलेक्ट्रॉन आवश्यक हैं (जैसे बेंजीन में 6)।",
+    "shortcut_en": "University Key Concept: (4n + 2) π-electrons.",
+    "shortcut_hi": "मुख्य अवधारणा: (4n + 2) π-इलेक्ट्रॉन।",
+    "formula_text": "B.Sc. — Organic Chemistry — Aromaticity",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Zoology / Molecular Bio",
+    "topic_name": "Central Dogma",
+    "difficulty": "moderate",
+    "question_en": "Who demonstrated \"Reverse Transcription\" (RNA → cDNA synthesis) alongside David Baltimore, modifying Crick's classical Central Dogma?",
+    "question_hi": "डेविड बाल्टीमोर के साथ \"रिवर्स ट्रांसक्रिप्शन\" (RNA से DNA संश्लेषण) की खोज किसने की थी?",
+    "options_en": [
+      "Rosalind Franklin",
+      "Howard Temin",
+      "Alexander Fleming",
+      "Karl Landsteiner"
+    ],
+    "options_hi": [
+      "रोज़ालिंड फ्रैंकलिन",
+      "हॉवर्ड टेमिन (Howard Temin)",
+      "अलेक्जेंडर फ्लेमिंग",
+      "कार्ल लैंडस्टीनर"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Temin and Baltimore shared the 1975 Nobel Prize for discovering reverse transcriptase in retroviruses.",
+    "explanation_hi": "हॉवर्ड टेमिन और डेविड बाल्टीमोर ने रेट्रोवायरस में रिवर्स ट्रांसक्रिप्टेज एंजाइम की खोज की।",
+    "shortcut_en": "University Key Concept: Howard Temin.",
+    "shortcut_hi": "मुख्य अवधारणा: हॉवर्ड टेमिन (Howard Temin)।",
+    "formula_text": "B.Sc. — Zoology / Molecular Bio — Central Dogma",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Calculus",
+    "topic_name": "Differential Equations",
+    "difficulty": "hard",
+    "question_en": "What is the Order and Degree respectively of the differential equation: (d²y/dx²)³ + (dy/dx)⁴ + y = 0?",
+    "question_hi": "अवकल समीकरण (d²y/dx²)³ + (dy/dx)⁴ + y = 0 की कोटि (Order) और घात (Degree) क्रमशः क्या हैं?",
+    "options_en": [
+      "Order = 2, Degree = 3",
+      "Order = 4, Degree = 2",
+      "Order = 3, Degree = 2",
+      "Order = 2, Degree = 4"
+    ],
+    "options_hi": [
+      "कोटि = 2, घात = 3",
+      "कोटि = 4, घात = 2",
+      "कोटि = 3, घात = 2",
+      "कोटि = 2, घात = 4"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Highest derivative is d²y/dx² (Order = 2) and its power is 3 (Degree = 3).",
+    "explanation_hi": "उच्चतम अवकलज d²y/dx² होने से कोटि = 2 और उसकी घात 3 होने से घात = 3 है।",
+    "shortcut_en": "University Key Concept: Order = 2, Degree = 3.",
+    "shortcut_hi": "मुख्य अवधारणा: कोटि = 2, घात = 3।",
+    "formula_text": "B.Sc. — Calculus — Differential Equations",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Quantum Mechanics",
+    "topic_name": "Uncertainty Principle",
+    "difficulty": "hard",
+    "question_en": "Heisenberg's Uncertainty Principle states the fundamental lower bound on the simultaneous measurement uncertainty Δx · Δp ≥ ?",
+    "question_hi": "हाइजेनबर्ग के अनिश्चितता सिद्धांत के अनुसार स्थिति (Δx) और संवेग (Δp) की अनिश्चितताओं का गुणनफल Δx · Δp सदैव किससे बड़ा या बराबर होता है?",
+    "options_en": [
+      "2πh",
+      "h · c",
+      "0",
+      "h / (4π)  (or ℏ/2)"
+    ],
+    "options_hi": [
+      "2πh",
+      "h · c",
+      "0",
+      "h / (4π)  (या ℏ/2)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Δx · Δp ≥ ħ/2 = h/(4π) reflects wave-particle duality at quantum scales.",
+    "explanation_hi": "क्वांटम यांत्रिकी में Δx · Δp ≥ h / (4π) अनिश्चितता की मौलिक सीमा है।",
+    "shortcut_en": "University Key Concept: h / (4π)  (or ℏ/2).",
+    "shortcut_hi": "मुख्य अवधारणा: h / (4π)  (या ℏ/2)।",
+    "formula_text": "B.Sc. — Quantum Mechanics — Uncertainty Principle",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Com. — Financial Accounting",
+    "topic_name": "Accounting Concepts",
+    "difficulty": "easy",
+    "question_en": "Which fundamental accounting equation forms the mathematical foundation of Double-Entry Bookkeeping?",
+    "question_hi": "दोहरा लेखा प्रणाली (Double-Entry Bookkeeping) का मूल लेखांकन समीकरण निम्नलिखित में से कौन-सा है?",
+    "options_en": [
+      "Profit = Assets + Drawings",
+      "Liabilities = Assets + Revenue",
+      "Assets = Liabilities + Capital (Owner's Equity)",
+      "Capital = Cash − Sales"
+    ],
+    "options_hi": [
+      "लाभ = परिसंपत्तियाँ + आहरण",
+      "देनदारियाँ = परिसंपत्तियाँ + आय",
+      "परिसंपत्तियाँ = देनदारियाँ + पूँजी (Assets = Liabilities + Capital)",
+      "पूँजी = नकद − बिक्री"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Every transaction keeps the Balance Sheet identity Assets = Liabilities + Equity balanced.",
+    "explanation_hi": "प्रत्येक लेन-देन में परिसंपत्तियाँ सदैव देनदारियों और पूँजी के योग के बराबर रहती हैं।",
+    "shortcut_en": "University Key Concept: Assets = Liabilities + Capital (Owner's Equity).",
+    "shortcut_hi": "मुख्य अवधारणा: परिसंपत्तियाँ = देनदारियाँ + पूँजी (Assets = Liabilities + Capital)।",
+    "formula_text": "B.Com. — Financial Accounting — Accounting Concepts",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Com. — Financial Accounting",
+    "topic_name": "Golden Rules",
+    "difficulty": "easy",
+    "question_en": "According to the Golden Rules of Accounting, \"Debit what comes in, Credit what goes out\" applies to which class of accounts?",
+    "question_hi": "लेखांकन के स्वर्णिम नियमों में \"जो आए उसे डेबिट करो, जो जाए उसे क्रेडिट करो\" नियम किस प्रकार के खाते पर लागू होता है?",
+    "options_en": [
+      "Real Accounts (Assets & Properties)",
+      "Personal Accounts",
+      "Nominal Accounts",
+      "Suspense Accounts"
+    ],
+    "options_hi": [
+      "वास्तविक खाता (Real Account — संपत्तियाँ)",
+      "व्यक्तिगत खाता",
+      "नाममात्र खाता (Nominal)",
+      "उचंत खाता"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Personal = Debit the receiver, Credit the giver; Real = Debit what comes in; Nominal = Debit expenses/losses, Credit incomes/gains.",
+    "explanation_hi": "वास्तविक खाते (संपत्तियों जैसे मशीनरी, नकद) पर \"Debit what comes in, Credit what goes out\" लागू होता है।",
+    "shortcut_en": "University Key Concept: Real Accounts (Assets & Properties).",
+    "shortcut_hi": "मुख्य अवधारणा: वास्तविक खाता (Real Account — संपत्तियाँ)।",
+    "formula_text": "B.Com. — Financial Accounting — Golden Rules",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.B.A. — Marketing Management",
+    "topic_name": "Marketing Mix",
+    "difficulty": "easy",
+    "question_en": "Who popularized the classic \"4 Ps of Marketing\" framework (Product, Price, Place, Promotion)?",
+    "question_hi": "विपणन मिश्रण के प्रसिद्ध \"4 Ps\" (Product, Price, Place, Promotion) ढांचे को किसने प्रतिपादित किया था?",
+    "options_en": [
+      "Adam Smith",
+      "E. Jerome McCarthy",
+      "Frederick Taylor",
+      "Max Weber"
+    ],
+    "options_hi": [
+      "एडम स्मिथ",
+      "ई. जेरोम मैकार्थी (E. Jerome McCarthy)",
+      "फ्रेडरिक टेलर",
+      "मैक्स वेबर"
+    ],
+    "correct_option": 1,
+    "explanation_en": "McCarthy introduced the 4 Ps in 1960; Philip Kotler later expanded marketing theory globally.",
+    "explanation_hi": "1960 में ई. जेरोम मैकार्थी ने मार्केटिंग के 4 Ps का सिद्धांत प्रस्तुत किया।",
+    "shortcut_en": "University Key Concept: E. Jerome McCarthy.",
+    "shortcut_hi": "मुख्य अवधारणा: ई. जेरोम मैकार्थी (E. Jerome McCarthy)।",
+    "formula_text": "B.B.A. — Marketing Management — Marketing Mix",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Com. — Financial Accounting",
+    "topic_name": "Conservatism Principle",
+    "difficulty": "moderate",
+    "question_en": "Closing Inventory (Stock) is always valued at \"Cost Price or Net Realisable Value (Market Value), whichever is LOWER\" due to which accounting convention?",
+    "question_hi": "अंतिम स्टॉक (Closing Stock) का मूल्यांकन \"लागत मूल्य या बाजार मूल्य में जो कम हो\" किस लेखांकन परिपाटी के कारण किया जाता है?",
+    "options_en": [
+      "Money Measurement Concept",
+      "Prudence / Conservatism Convention",
+      "Dual Aspect Concept",
+      "Consistency Concept"
+    ],
+    "options_hi": [
+      "मुद्रा मापन अवधारणा",
+      "रूढ़िवादिता या सतर्कता परिपाटी (Conservatism)",
+      "द्विपक्षीय अवधारणा",
+      "निरंतरता अवधारणा"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Conservatism anticipates probable losses while never recognizing unrealized gains prematurely.",
+    "explanation_hi": "सतर्कता (Conservatism) सिद्धांत भविष्य के संभावित नुकसान को ध्यान में रखकर कम मूल्य पर स्टॉक दर्ज करता है।",
+    "shortcut_en": "University Key Concept: Prudence / Conservatism Convention.",
+    "shortcut_hi": "मुख्य अवधारणा: रूढ़िवादिता या सतर्कता परिपाटी (Conservatism)।",
+    "formula_text": "B.Com. — Financial Accounting — Conservatism Principle",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Com. — Financial Accounting",
+    "topic_name": "Ratio Analysis",
+    "difficulty": "moderate",
+    "question_en": "If Current Assets = ₹2,50,000 and Current Liabilities = ₹1,00,000, what is the firm's Current Ratio?",
+    "question_hi": "यदि चालू संपत्तियाँ ₹2,50,000 और चालू देनदारियाँ ₹1,00,000 हैं, तो कंपनी का चालू अनुपात (Current Ratio) क्या होगा?",
+    "options_en": [
+      "1.5 : 1",
+      "0.4 : 1",
+      "3.5 : 1",
+      "2.5 : 1"
+    ],
+    "options_hi": [
+      "1.5 : 1",
+      "0.4 : 1",
+      "3.5 : 1",
+      "2.5 : 1"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Current Ratio = Current Assets / Current Liabilities = 2,50,000 / 1,00,000 = 2.5 : 1.",
+    "explanation_hi": "चालू अनुपात = 2,50,000 / 1,00,000 = 2.5 : 1।",
+    "shortcut_en": "Divide 2.5 lakh by 1 lakh.",
+    "shortcut_hi": "चालू संपत्ति / चालू देयता = 2.5 : 1।",
+    "formula_text": "B.Com. — Financial Accounting — Ratio Analysis",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Com. — Cost Accounting",
+    "topic_name": "Break-Even Analysis",
+    "difficulty": "moderate",
+    "question_en": "At the Break-Even Point (BEP) in Cost-Volume-Profit analysis, what is true about Total Revenue and Total Costs?",
+    "question_hi": "लागत-मात्रा-लाभ विश्लेषण में सम-विच्छेद बिंदु (Break-Even Point) पर कुल आय और कुल लागत के बारे में क्या सत्य है?",
+    "options_en": [
+      "Total Revenue equals Total Cost (No Profit, No Loss)",
+      "Variable Cost exceeds Total Revenue",
+      "Fixed Cost drops to zero",
+      "Net Profit reaches maximum"
+    ],
+    "options_hi": [
+      "कुल आय कुल लागत के बराबर होती है (न लाभ, न हानि)",
+      "परिवर्तनशील लागत आय से अधिक होती है",
+      "स्थिर लागत शून्य हो जाती है",
+      "शुद्ध लाभ अधिकतम होता है"
+    ],
+    "correct_option": 0,
+    "explanation_en": "BEP Units = Fixed Cost / Contribution per Unit; at this point Profit = 0.",
+    "explanation_hi": "सम-विच्छेद बिंदु (BEP) पर लाभ शून्य होता है क्योंकि कुल आगम कुल लागत के बराबर होता है।",
+    "shortcut_en": "University Key Concept: Total Revenue equals Total Cost (No Profit, No Loss).",
+    "shortcut_hi": "मुख्य अवधारणा: कुल आय कुल लागत के बराबर होती है (न लाभ, न हानि)।",
+    "formula_text": "B.Com. — Cost Accounting — Break-Even Analysis",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Com. — Corporate Law",
+    "topic_name": "Companies Act 2013",
+    "difficulty": "moderate",
+    "question_en": "Under Section 2(68) of the Indian Companies Act, 2013, a Private Limited Company limits its maximum number of members (excluding current/past employees) to:",
+    "question_hi": "भारतीय कंपनी अधिनियम, 2013 की धारा 2(68) के तहत एक प्राइवेट लिमिटेड कंपनी में अधिकतम सदस्यों की सीमा (कर्मचारियों को छोड़कर) कितनी है?",
+    "options_en": [
+      "50 members",
+      "100 members",
+      "200 members",
+      "Unlimited"
+    ],
+    "options_hi": [
+      "50 सदस्य",
+      "100 सदस्य",
+      "200 सदस्य",
+      "असीमित"
+    ],
+    "correct_option": 2,
+    "explanation_en": "The Companies Act 2013 raised the private company member cap from 50 (1956 Act) to 200.",
+    "explanation_hi": "कंपनी अधिनियम 2013 ने प्राइवेट कंपनी में अधिकतम सदस्यों की संख्या 200 निर्धारित की है।",
+    "shortcut_en": "University Key Concept: 200 members.",
+    "shortcut_hi": "मुख्य अवधारणा: 200 सदस्य।",
+    "formula_text": "B.Com. — Corporate Law — Companies Act 2013",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.B.A. — Human Resource Mgmt",
+    "topic_name": "Motivation Theory",
+    "difficulty": "moderate",
+    "question_en": "In Abraham Maslow's Hierarchy of Needs Pyramid, which need sits at the highest peak of human motivation?",
+    "question_hi": "अब्राहम मैस्लो के आवश्यकता पदानुक्रम (Hierarchy of Needs) सिद्धांत में सबसे शीर्ष स्तर पर कौन-सी आवश्यकता होती है?",
+    "options_en": [
+      "Physiological Needs",
+      "Self-Actualization Needs",
+      "Safety & Security Needs",
+      "Social Belongingness Needs"
+    ],
+    "options_hi": [
+      "शारीरिक आवश्यकताएँ",
+      "आत्म-सिद्धि की आवश्यकता (Self-Actualization)",
+      "सुरक्षा आवश्यकताएँ",
+      "सामाजिक आवश्यकताएँ"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Maslow order from base to apex: Physiological → Safety → Social → Esteem → Self-Actualization.",
+    "explanation_hi": "मैस्लो के पदानुक्रम में सबसे ऊपर आत्म-सिद्धि (Self-Actualization) होती है।",
+    "shortcut_en": "University Key Concept: Self-Actualization Needs.",
+    "shortcut_hi": "मुख्य अवधारणा: आत्म-सिद्धि की आवश्यकता (Self-Actualization)।",
+    "formula_text": "B.B.A. — Human Resource Mgmt — Motivation Theory",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.B.A. — Strategic Mgmt",
+    "topic_name": "BCG Growth-Share Matrix",
+    "difficulty": "moderate",
+    "question_en": "In the Boston Consulting Group (BCG) Matrix, products holding a HIGH relative market share in a LOW-growth mature market generating steady surplus cash are called:",
+    "question_hi": "BCG ग्रोथ-शेयर मैट्रिक्स में कम विकास दर वाले परिपक्व बाजार में उच्च बाजार हिस्सेदारी रखने वाले उत्पाद जो लगातार नकदी उत्पन्न करते हैं, क्या कहलाते हैं?",
+    "options_en": [
+      "Stars",
+      "Question Marks",
+      "Cash Cows",
+      "Dogs"
+    ],
+    "options_hi": [
+      "स्टार्स (Stars)",
+      "क्वेश्चन मार्क्स",
+      "कैश काउ (Cash Cows)",
+      "डॉग्स (Dogs)"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Cash Cows generate excess cash in slow markets; Stars combine high share and high growth.",
+    "explanation_hi": "धीमे बाजार में उच्च हिस्सेदारी वाले नकदी-उत्पादक उत्पादों को कैश काउ (Cash Cows) कहते हैं।",
+    "shortcut_en": "University Key Concept: Cash Cows.",
+    "shortcut_hi": "मुख्य अवधारणा: कैश काउ (Cash Cows)।",
+    "formula_text": "B.B.A. — Strategic Mgmt — BCG Growth-Share Matrix",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Com. — Auditing",
+    "topic_name": "Vouching vs Verification",
+    "difficulty": "moderate",
+    "question_en": "In Financial Auditing, examining original documentary evidence (invoices, receipts) to verify book entries is specifically termed:",
+    "question_hi": "वित्तीय लेखा परीक्षा (Auditing) में बही-खातों की प्रविष्टियों को प्रमाणित करने हेतु मूल बिल, रसीद और वाउचर की जांच करना क्या कहलाता है?",
+    "options_en": [
+      "Vouching",
+      "Window Dressing",
+      "Depreciation Accounting",
+      "Budget Variance"
+    ],
+    "options_hi": [
+      "प्रमाणन (Vouching)",
+      "विंडो ड्रेसिंग",
+      "मूल्यह्रास लेखांकन",
+      "बजट विचरण"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Vouching verifies revenue/expense transactions via vouchers; Verification inspects existence/valuation of Balance Sheet assets.",
+    "explanation_hi": "मूल दस्तावेजों से प्रविष्टियों के सत्यापन को प्रमाणन (Vouching) कहते हैं (जो ऑडिटिंग की रीढ़ माना जाता है)।",
+    "shortcut_en": "University Key Concept: Vouching.",
+    "shortcut_hi": "मुख्य अवधारणा: प्रमाणन (Vouching)।",
+    "formula_text": "B.Com. — Auditing — Vouching vs Verification",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Com. — Accounting Standards",
+    "topic_name": "Cash Flow Statement (AS-3)",
+    "difficulty": "hard",
+    "question_en": "Under Accounting Standard AS-3 (and Ind AS 7), Cash paid to acquire Machinery or Property is classified under which section of the Cash Flow Statement?",
+    "question_hi": "लेखांकन मानक AS-3 के अनुसार मशीनरी या अचल संपत्ति खरीदने के लिए किए गए नकद भुगतान को रोकड़ प्रवाह विवरण (Cash Flow Statement) के किस भाग में दर्शाया जाता है?",
+    "options_en": [
+      "Cash Flow from Operating Activities",
+      "Cash Flow from Financing Activities",
+      "Non-Cash Capital Reserve",
+      "Cash Flow from Investing Activities"
+    ],
+    "options_hi": [
+      "संचालन क्रियाओं से रोकड़ प्रवाह",
+      "वित्तीय क्रियाओं से रोकड़ प्रवाह",
+      "गैर-नकद पूँजी आरक्षित",
+      "विनियोग क्रियाओं से रोकड़ प्रवाह (Investing Activities)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Purchase/sale of fixed assets & long-term investments are Investing Activities; issuing shares/loans are Financing Activities.",
+    "explanation_hi": "स्थायी संपत्तियों की खरीद-बिक्री Investing Activities (विनियोग क्रियाओं) के अंतर्गत आती है।",
+    "shortcut_en": "University Key Concept: Cash Flow from Investing Activities.",
+    "shortcut_hi": "मुख्य अवधारणा: विनियोग क्रियाओं से रोकड़ प्रवाह (Investing Activities)।",
+    "formula_text": "B.Com. — Accounting Standards — Cash Flow Statement (AS-3)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.B.A. — Operations Research",
+    "topic_name": "Decision Analysis",
+    "difficulty": "hard",
+    "question_en": "In Project Management PERT/CPM scheduling, which sequence of dependent activities determines the SHORTEST possible total project completion time with zero slack?",
+    "question_hi": "प्रोजेक्ट मैनेजमेंट (PERT/CPM) में शून्य स्लैक (Zero Slack) वाली गतिविधियों का कौन-सा मार्ग परियोजना के न्यूनतम कुल पूर्ण होने का समय निर्धारित करता है?",
+    "options_en": [
+      "Dummy Float Path",
+      "Shortest Slack Loop",
+      "Critical Path",
+      "Unbounded Free Path"
+    ],
+    "options_hi": [
+      "डमी फ्लोट पथ",
+      "न्यूनतम स्लैक लूप",
+      "क्रांतिक पथ (Critical Path)",
+      "अनबाउंडेड पथ"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Any delay along the Critical Path (where Slack/Float = 0) directly delays the entire project.",
+    "explanation_hi": "शून्य स्लैक वाला क्रांतिक पथ (Critical Path) परियोजना की कुल समय-सीमा तय करता है।",
+    "shortcut_en": "University Key Concept: Critical Path.",
+    "shortcut_hi": "मुख्य अवधारणा: क्रांतिक पथ (Critical Path)।",
+    "formula_text": "B.B.A. — Operations Research — Decision Analysis",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Com. — Financial Management",
+    "topic_name": "Leverage & Capital",
+    "difficulty": "hard",
+    "question_en": "Which corporate finance theorem by Modigliani and Miller (1958) states that in frictionless perfect capital markets without taxes or bankruptcy costs, firm value is independent of Debt-Equity Capital Structure?",
+    "question_hi": "मोदिग्लिआनी और मिलर (1958) के पूंजी संरचना प्रमेय के अनुसार कर-रहित पूर्ण बाजार में फर्म का कुल बाजार मूल्य किससे स्वतंत्र रहता है?",
+    "options_en": [
+      "Debt-Equity Capital Structure (Leverage)",
+      "Operating Profit Generation",
+      "Total Asset Productivity",
+      "Product Demand Elasticity"
+    ],
+    "options_hi": [
+      "ऋण-समता पूंजी संरचना (Debt-Equity Mix)",
+      "परिचालन लाभ निर्माण",
+      "संपत्ति उत्पादकता",
+      "मांग लोच"
+    ],
+    "correct_option": 0,
+    "explanation_en": "MM Proposition I proves capital structure irrelevance under ideal frictionless assumptions.",
+    "explanation_hi": "MM प्रमेय के अनुसार आदर्श कर-रहित बाजार में फर्म का मूल्य ऋण-समता अनुपात से स्वतंत्र होता है।",
+    "shortcut_en": "University Key Concept: Debt-Equity Capital Structure (Leverage).",
+    "shortcut_hi": "मुख्य अवधारणा: ऋण-समता पूंजी संरचना (Debt-Equity Mix)।",
+    "formula_text": "B.Com. — Financial Management — Leverage & Capital",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.A. — Economics",
+    "topic_name": "Microeconomics",
+    "difficulty": "easy",
+    "question_en": "According to the Law of Demand (ceteris paribus), when the price of a normal good rises, what happens to its quantity demanded?",
+    "question_hi": "मांग के नियम (Law of Demand) के अनुसार अन्य बातें समान रहने पर किसी सामान्य वस्तु की कीमत बढ़ने से उसकी मांगी गई मात्रा पर क्या प्रभाव पड़ता है?",
+    "options_en": [
+      "Quantity demanded increases proportionally",
+      "Supply drops to zero automatically",
+      "Price elasticity becomes negative infinity",
+      "Quantity demanded decreases"
+    ],
+    "options_hi": [
+      "मांगी गई मात्रा बढ़ती है",
+      "पूर्ति शून्य हो जाती है",
+      "मांग लोच अनंत हो जाती है",
+      "मांगी गई मात्रा घटती है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Price and quantity demanded move inversely for normal goods.",
+    "explanation_hi": "सामान्य वस्तु की कीमत और मांगी गई मात्रा के बीच विपरीत (Inverse) संबंध होता है।",
+    "shortcut_en": "University Key Concept: Quantity demanded decreases.",
+    "shortcut_hi": "मुख्य अवधारणा: मांगी गई मात्रा घटती है।",
+    "formula_text": "B.A. — Economics — Microeconomics",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.A. — Economics",
+    "topic_name": "Indifference Curve",
+    "difficulty": "easy",
+    "question_en": "An Indifference Curve representing combinations of two goods giving a consumer equal satisfaction is normally convex to the origin due to:",
+    "question_hi": "एक उपभोक्ता को समान संतुष्टि देने वाले दो वस्तुओं के संयोग दर्शाने वाला उदासीनता वक्र (Indifference Curve) मूल बिंदु की ओर उन्नतोदर (Convex) क्यों होता है?",
+    "options_en": [
+      "Increasing Marginal Cost of Supply",
+      "Diminishing Marginal Rate of Substitution (MRS)",
+      "Zero Opportunity Cost",
+      "Constant Returns to Monopoly"
+    ],
+    "options_hi": [
+      "बढ़ती सीमांत लागत",
+      "सीमांत प्रतिस्थापन दर (MRS) के ह्रासमान होने के कारण",
+      "शून्य अवसर लागत",
+      "एकाधिकार प्रतिफल"
+    ],
+    "correct_option": 1,
+    "explanation_en": "As a consumer gains more of Good X, they are willing to sacrifice less and less of Good Y.",
+    "explanation_hi": "एक वस्तु की अधिक मात्रा पाने पर दूसरी वस्तु के त्याग की दर (MRS) घटती जाती है।",
+    "shortcut_en": "University Key Concept: Diminishing Marginal Rate of Substitution (MRS).",
+    "shortcut_hi": "मुख्य अवधारणा: सीमांत प्रतिस्थापन दर (MRS) के ह्रासमान होने के कारण।",
+    "formula_text": "B.A. — Economics — Indifference Curve",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.A. — Political Theory",
+    "topic_name": "Social Contract Thinkers",
+    "difficulty": "easy",
+    "question_en": "Who authored the landmark political treatise \"The Social Contract\" (1762) beginning with \"Man is born free, and everywhere he is in chains\"?",
+    "question_hi": "प्रसिद्ध राजनीतिक ग्रंथ \"द सोशल कॉन्ट्रैक्ट\" (1762) के लेखक कौन हैं, जिसकी शुरुआत \"मनुष्य स्वतंत्र जन्मा है, पर वह हर जगह जंजीरों में जकड़ा है\" से होती है?",
+    "options_en": [
+      "John Locke",
+      "Thomas Hobbes",
+      "Jean-Jacques Rousseau",
+      "Niccolò Machiavelli"
+    ],
+    "options_hi": [
+      "जॉन लॉक",
+      "थॉमस हॉब्स",
+      "जीन-जैक्स रूसो (Rousseau)",
+      "मैकियावेली"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Rousseau propounded the theory of \"General Will\" and popular sovereignty in The Social Contract.",
+    "explanation_hi": "जीन-जैक्स रूसो ने \"जनरल विल\" (सामान्य इच्छा) व लोक-संप्रभुता का सिद्धांत दिया।",
+    "shortcut_en": "University Key Concept: Jean-Jacques Rousseau.",
+    "shortcut_hi": "मुख्य अवधारणा: जीन-जैक्स रूसो (Rousseau)।",
+    "formula_text": "B.A. — Political Theory — Social Contract Thinkers",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.A. — Sociology",
+    "topic_name": "Founders of Sociology",
+    "difficulty": "moderate",
+    "question_en": "Who coined the term \"Sociology\" in 1838 and formulated the Law of Three Stages (Theological, Metaphysical, Positive)?",
+    "question_hi": "1838 में \"समाजशास्त्र\" (Sociology) शब्द गढ़ने वाले और चिंतन के तीन चरणों का नियम देने वाले फ्रांसीसी विचारक कौन हैं?",
+    "options_en": [
+      "Auguste Comte",
+      "Émile Durkheim",
+      "Max Weber",
+      "Herbert Spencer"
+    ],
+    "options_hi": [
+      "ऑगस्त कॉम्ट (Auguste Comte)",
+      "एमाइल दुर्खीम",
+      "मैक्स वेबर",
+      "हर्बर्ट स्पेंसर"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Auguste Comte is regarded as the Father of Sociology for establishing positivism.",
+    "explanation_hi": "ऑगस्त कॉम्ट को समाजशास्त्र का जनक कहा जाता है।",
+    "shortcut_en": "University Key Concept: Auguste Comte.",
+    "shortcut_hi": "मुख्य अवधारणा: ऑगस्त कॉम्ट (Auguste Comte)।",
+    "formula_text": "B.A. — Sociology — Founders of Sociology",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.A. — Economics",
+    "topic_name": "Market Structures",
+    "difficulty": "moderate",
+    "question_en": "Under which market structure do a LARGE number of buyers and sellers trade an IDENTICAL (homogeneous) product with free entry and exit?",
+    "question_hi": "किस बाजार संरचना में बड़ी संख्या में क्रेता-विक्रेता बिल्कुल समरूप (Homogeneous) वस्तु का व्यापार करते हैं और फर्मों के प्रवेश-निकास की पूर्ण स्वतंत्रता होती है?",
+    "options_en": [
+      "Monopoly",
+      "Oligopoly",
+      "Monopolistic Competition",
+      "Perfect Competition"
+    ],
+    "options_hi": [
+      "एकाधिकार",
+      "अल्पाधिकार",
+      "एकाधिकारात्मक प्रतियोगिता",
+      "पूर्ण प्रतियोगिता (Perfect Competition)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Under Perfect Competition, individual firms are \"price takers\" facing a horizontal demand curve (P = AR = MR).",
+    "explanation_hi": "पूर्ण प्रतियोगिता बाजार में वस्तु समरूप होती है और प्रत्येक फर्म \"कीमत स्वीकर्ता\" (Price Taker) होती है।",
+    "shortcut_en": "University Key Concept: Perfect Competition.",
+    "shortcut_hi": "मुख्य अवधारणा: पूर्ण प्रतियोगिता (Perfect Competition)।",
+    "formula_text": "B.A. — Economics — Market Structures",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.A. — Economics",
+    "topic_name": "Keynesian Macroeconomics",
+    "difficulty": "moderate",
+    "question_en": "In John Maynard Keynes's macroeconomic theory, if Marginal Propensity to Consume (MPC) = 0.75, what is the value of the Investment Multiplier (K = 1 / (1 − MPC))?",
+    "question_hi": "कीन्स के समष्टि अर्थशास्त्र में यदि सीमांत उपभोग प्रवृत्ति (MPC) = 0.75 हो, तो निवेश गुणक (Investment Multiplier K = 1/(1−MPC)) का मान कितना होगा?",
+    "options_en": [
+      "4",
+      "1.33",
+      "3",
+      "5"
+    ],
+    "options_hi": [
+      "4",
+      "1.33",
+      "3",
+      "5"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Multiplier K = 1 / (1 − 0.75) = 1 / 0.25 = 4.",
+    "explanation_hi": "गुणक K = 1 / (1 − 0.75) = 1 / 0.25 = 4।",
+    "shortcut_en": "Divide 1 by MPS (0.25).",
+    "shortcut_hi": "K = 1 / MPS = 1 / 0.25 = 4।",
+    "formula_text": "B.A. — Economics — Keynesian Macroeconomics",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.A. — Political Theory",
+    "topic_name": "Justice & Rawls",
+    "difficulty": "moderate",
+    "question_en": "Which contemporary political philosopher proposed the \"Veil of Ignorance\" thought experiment in \"A Theory of Justice\" (1971)?",
+    "question_hi": "\"ए थ्योरी ऑफ जस्टिस\" (1971) में न्याय के सिद्धांत के लिए \"अज्ञानता का आवरण\" (Veil of Ignorance) प्रयोग किस दार्शनिक ने प्रस्तुत किया?",
+    "options_en": [
+      "Robert Nozick",
+      "John Rawls",
+      "Amartya Sen",
+      "Isaiah Berlin"
+    ],
+    "options_hi": [
+      "रॉबर्ट नोजिक",
+      "जॉन रॉल्स (John Rawls)",
+      "अमर्त्य सेन",
+      "यशायाह बर्लिन"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Rawls argued fair principles chosen behind a Veil of Ignorance protect the least advantaged (Difference Principle).",
+    "explanation_hi": "जॉन रॉल्स ने \"अज्ञानता के आवरण\" के माध्यम से निष्पक्ष न्याय सिद्धांत प्रस्तुत किया।",
+    "shortcut_en": "University Key Concept: John Rawls.",
+    "shortcut_hi": "मुख्य अवधारणा: जॉन रॉल्स (John Rawls)।",
+    "formula_text": "B.A. — Political Theory — Justice & Rawls",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.A. — Sociology",
+    "topic_name": "Indian Social Structure",
+    "difficulty": "moderate",
+    "question_en": "Who introduced the sociological concepts of \"Sanskritization\" and \"Dominant Caste\" while studying Indian villages?",
+    "question_hi": "भारतीय समाजशास्त्र में \"संस्कृतिकरण\" (Sanskritization) और \"प्रभु जाति\" (Dominant Caste) की अवधारणाएँ किसने प्रस्तुत कीं?",
+    "options_en": [
+      "G.S. Ghurye",
+      "Andre Beteille",
+      "M.N. Srinivas",
+      "Yogendra Singh"
+    ],
+    "options_hi": [
+      "जी.एस. घुर्ये",
+      "आंद्रे बेते",
+      "एम.एन. श्रीनिवास (M.N. Srinivas)",
+      "योगेंद्र सिंह"
+    ],
+    "correct_option": 2,
+    "explanation_en": "M.N. Srinivas studied Coorg and Rampura village to analyze social mobility via Sanskritization.",
+    "explanation_hi": "एम.एन. श्रीनिवास ने भारतीय गांवों के अध्ययन में संस्कृतिकरण व प्रभु जाति सिद्धांत दिया।",
+    "shortcut_en": "University Key Concept: M.N. Srinivas.",
+    "shortcut_hi": "मुख्य अवधारणा: एम.एन. श्रीनिवास (M.N. Srinivas)।",
+    "formula_text": "B.A. — Sociology — Indian Social Structure",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.A. — Economics",
+    "topic_name": "Giffen Goods",
+    "difficulty": "hard",
+    "question_en": "Why does a rare \"Giffen Good\" violate the standard Law of Demand with an upward-sloping demand curve?",
+    "question_hi": "एक दुर्लभ \"गिफिन वस्तु\" (Giffen Good) मांग के नियम का अपवाद क्यों होती है (जिसका मांग वक्र ऊपर की ओर झुकता है)?",
+    "options_en": [
+      "It is a luxury status diamond bought for prestige",
+      "Consumers lack knowledge of substitutes",
+      "Supply curve slopes downward faster",
+      "Its strongly negative Income Effect outweighs the negative Substitution Effect when price rises"
+    ],
+    "options_hi": [
+      "यह प्रतिष्ठा के लिए खरीदी गई विलासिता वस्तु है",
+      "उपभोक्ता विकल्प नहीं जानते",
+      "पूर्ति वक्र नीचे की ओर झुकता है",
+      "कीमत बढ़ने पर इसका अत्यंत प्रबल ऋणात्मक आय प्रभाव प्रतिस्थापन प्रभाव पर हावी हो जाता है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "For staple Giffen goods among poor households, higher prices squeeze budgets so severely they drop costlier food and buy MORE of the staple; luxury status items are Veblen goods.",
+    "explanation_hi": "गिफिन वस्तुओं में कीमत बढ़ने पर प्रबल ऋणात्मक आय प्रभाव के कारण मांग बढ़ जाती है।",
+    "shortcut_en": "University Key Concept: Its strongly negative Income Effect outweighs the negative Substitution Effect when price rises.",
+    "shortcut_hi": "मुख्य अवधारणा: कीमत बढ़ने पर इसका अत्यंत प्रबल ऋणात्मक आय प्रभाव प्रतिस्थापन प्रभाव पर हावी हो जाता है।",
+    "formula_text": "B.A. — Economics — Giffen Goods",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.A. — Economics",
+    "topic_name": "Phillips Curve",
+    "difficulty": "hard",
+    "question_en": "What inverse short-run macroeconomic trade-off is depicted by the classical \"Phillips Curve\"?",
+    "question_hi": "समष्टि अर्थशास्त्र में पारंपरिक \"फिलिप्स वक्र\" (Phillips Curve) किन दो चरों के बीच अल्पकालिक व्युत्क्रम संबंध दर्शाता है?",
+    "options_en": [
+      "Tax Rate and Government Tax Revenue",
+      "Rate of Unemployment and Rate of Inflation",
+      "Interest Rate and Bond Duration",
+      "Tariffs and Merchandise Exports"
+    ],
+    "options_hi": [
+      "कर दर और कर राजस्व",
+      "बेरोजगारी की दर और मुद्रास्फीति की दर",
+      "ब्याज दर और बॉन्ड अवधि",
+      "प्रशुल्क व निर्यात"
+    ],
+    "correct_option": 1,
+    "explanation_en": "A.W. Phillips documented an inverse short-run relationship between unemployment and wage/price inflation (whereas Laffer Curve relates tax rate and tax revenue).",
+    "explanation_hi": "फिलिप्स वक्र बेरोजगारी और मुद्रास्फीति के बीच विपरीत संबंध दर्शाता है (जबकि लाफर वक्र कर दर व कर राजस्व से जुड़ा है)।",
+    "shortcut_en": "University Key Concept: Rate of Unemployment and Rate of Inflation.",
+    "shortcut_hi": "मुख्य अवधारणा: बेरोजगारी की दर और मुद्रास्फीति की दर।",
+    "formula_text": "B.A. — Economics — Phillips Curve",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  }
+]
