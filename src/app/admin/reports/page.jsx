@@ -48,8 +48,7 @@ export default async function AdminReportsPage() {
           Student Question Reports
         </h1>
         <p className="mt-1 text-sm text-slate-600">
-          Review flagged questions, resolve issues after fixing them in Mocks,
-          or delete stale reports.
+          Inspect reported questions, edit answers or explanations inline, and resolve or dismiss student doubts.
         </p>
       </div>
       <AdminReportsList initialReports={formattedReports} allowFilter />

@@ -7,7 +7,7 @@ export async function GET(request) {
   const code = searchParams.get('code');
   const rawNext = searchParams.get('next');
   const nextPath =
-    rawNext && rawNext.startsWith('/') && !rawNext.startsWith('//')
+    rawNext && rawNext.startsWith('/') && !rawNext.startsWith('//') && rawNext !== '/'
       ? rawNext
       : '/dashboard';
 

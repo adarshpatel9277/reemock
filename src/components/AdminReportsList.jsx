@@ -1,20 +1,32 @@
 'use client';
 
 import { useState } from 'react';
-import { CheckCircle2, Flag, RotateCcw, Trash2 } from 'lucide-react';
+import { useRouter } from 'next/navigation';
+import {
+  CheckCircle2,
+  Eye,
+  Flag,
+  RotateCcw,
+  Trash2,
+} from 'lucide-react';
+import AdminReportInspectorModal from '@/components/AdminReportInspectorModal';
 
 export default function AdminReportsList({
   initialReports,
   allowFilter = false,
 }) {
+  const router = useRouter();
   const [reports, setReports] = useState(initialReports);
   const [filter, setFilter] = useState('open');
   const [busyId, setBusyId] = useState(null);
+  const [inspectReportId, setInspectReportId] = useState(null);
+  const [noticeMsg, setNoticeMsg] = useState('');
   const [errorMsg, setErrorMsg] = useState('');
 
   async function handleUpdateStatus(reportId, status) {
     setBusyId(reportId);
     setErrorMsg('');
+    setNoticeMsg('');
     try {
       const res = await fetch('/api/admin/reports', {
         method: 'PATCH',
@@ -27,13 +39,15 @@ export default function AdminReportsList({
         return;
       }
 
+      const finalStatus = data?.status || status;
       if (allowFilter) {
         setReports((prev) =>
-          prev.map((r) => (r.id === reportId ? { ...r, status } : r))
+          prev.map((r) => (r.id === reportId ? { ...r, status: finalStatus } : r))
         );
-      } else {
+      } else if (finalStatus !== 'open') {
         setReports((prev) => prev.filter((r) => r.id !== reportId));
       }
+      router.refresh();
     } catch {
       setErrorMsg('Network error while updating report.');
     } finally {
@@ -44,6 +58,7 @@ export default function AdminReportsList({
   async function handleDelete(reportId) {
     setBusyId(reportId);
     setErrorMsg('');
+    setNoticeMsg('');
     try {
       const res = await fetch(
         `/api/admin/reports?id=${encodeURIComponent(reportId)}`,
@@ -55,11 +70,40 @@ export default function AdminReportsList({
         return;
       }
       setReports((prev) => prev.filter((r) => r.id !== reportId));
+      router.refresh();
     } catch {
       setErrorMsg('Network error while deleting report.');
     } finally {
       setBusyId(null);
     }
+  }
+
+  function handleInspectorUpdated({ reportId, status, questionText, sectionName }) {
+    setErrorMsg('');
+    setNoticeMsg(
+      status === 'open'
+        ? 'Report reopened.'
+        : 'Question saved & report updated cleanly.'
+    );
+
+    if (allowFilter) {
+      setReports((prev) =>
+        prev.map((r) =>
+          r.id === reportId
+            ? {
+                ...r,
+                status,
+                questionText: questionText || r.questionText,
+                sectionName: sectionName ?? r.sectionName,
+              }
+            : r
+        )
+      );
+    } else if (status !== 'open') {
+      setReports((prev) => prev.filter((r) => r.id !== reportId));
+    }
+
+    router.refresh();
   }
 
   const visibleReports = allowFilter
@@ -85,6 +129,7 @@ export default function AdminReportsList({
             {[
               { id: 'open', label: 'Open' },
               { id: 'resolved', label: 'Resolved' },
+              { id: 'dismissed', label: 'Dismissed' },
               { id: 'all', label: 'All' },
             ].map((tab) => (
               <button
@@ -104,6 +149,12 @@ export default function AdminReportsList({
         )}
       </div>
 
+      {noticeMsg && (
+        <div className="rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-2.5 text-xs font-semibold text-emerald-700">
+          {noticeMsg}
+        </div>
+      )}
+
       {errorMsg && (
         <div className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-2.5 text-xs font-medium text-rose-700">
           {errorMsg}
@@ -113,22 +164,28 @@ export default function AdminReportsList({
       {visibleReports.length > 0 ? (
         <div className="divide-y divide-slate-100 overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
           {visibleReports.map((report) => {
-            const isResolved = report.status === 'resolved';
+            const isOpen = (report.status || 'open') === 'open';
             return (
               <div
                 key={report.id}
-                className="flex flex-wrap items-start justify-between gap-4 p-4"
+                className="flex flex-wrap items-start justify-between gap-4 p-4 transition hover:bg-[#F8FAFC]/60"
               >
-                <div className="min-w-0 flex-1 space-y-1.5">
+                <button
+                  type="button"
+                  onClick={() => setInspectReportId(report.id)}
+                  className="min-w-0 flex-1 space-y-1.5 text-left"
+                >
                   <div className="flex flex-wrap items-center gap-2 text-xs">
                     <span className="rounded bg-rose-50 px-2 py-0.5 font-semibold text-rose-700">
                       {report.reason}
                     </span>
                     <span
                       className={`rounded px-2 py-0.5 font-semibold uppercase ${
-                        isResolved
+                        report.status === 'resolved'
                           ? 'bg-emerald-50 text-emerald-700'
-                          : 'bg-amber-50 text-amber-700'
+                          : report.status === 'dismissed'
+                            ? 'bg-slate-100 text-slate-600'
+                            : 'bg-amber-50 text-amber-700'
                       }`}
                     >
                       {report.status || 'open'}
@@ -148,10 +205,20 @@ export default function AdminReportsList({
                   <p className="line-clamp-2 text-sm text-slate-700">
                     {report.questionText}
                   </p>
-                </div>
+                </button>
 
-                <div className="flex shrink-0 items-center gap-2">
-                  {!isResolved ? (
+                <div className="flex shrink-0 flex-wrap items-center gap-2">
+                  <button
+                    type="button"
+                    disabled={busyId === report.id}
+                    onClick={() => setInspectReportId(report.id)}
+                    className="inline-flex items-center gap-1.5 rounded-xl border border-orange-200 bg-[#FFF7ED] px-3 py-1.5 text-xs font-bold text-[#FF6B00] transition hover:border-[#FF6B00] hover:bg-orange-100 disabled:opacity-50"
+                  >
+                    <Eye className="h-3.5 w-3.5" />
+                    <span>View &amp; Edit</span>
+                  </button>
+
+                  {isOpen ? (
                     <button
                       type="button"
                       disabled={busyId === report.id}
@@ -160,7 +227,7 @@ export default function AdminReportsList({
                     >
                       <CheckCircle2 className="h-3.5 w-3.5" />
                       <span>
-                        {busyId === report.id ? 'Updating...' : 'Mark Resolved'}
+                        {busyId === report.id ? 'Updating...' : 'Resolve'}
                       </span>
                     </button>
                   ) : (
@@ -193,6 +260,15 @@ export default function AdminReportsList({
         <div className="rounded-2xl border border-dashed border-slate-200 bg-white p-6 text-center text-sm text-slate-500">
           No matching question reports. All student-flagged doubts are handled!
         </div>
+      )}
+
+      {inspectReportId && (
+        <AdminReportInspectorModal
+          key={inspectReportId}
+          reportId={inspectReportId}
+          onClose={() => setInspectReportId(null)}
+          onReportUpdated={handleInspectorUpdated}
+        />
       )}
     </section>
   );

@@ -1,7 +1,7 @@
 import { redirect } from 'next/navigation';
 import { createClient, getCachedUserProfile } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
-import { computeIstPracticeStreak } from '@/lib/analytics';
+import { computeCombinedUserStreak } from '@/lib/memoryRescue';
 import ProfileClient from '@/components/ProfileClient';
 
 export const dynamic = 'force-dynamic';
@@ -120,7 +120,9 @@ export default async function ProfilePage() {
     safeFetchLeaderboard(supabase),
   ]);
 
-  const streakDays = computeIstPracticeStreak(
+  const streakDays = await computeCombinedUserStreak(
+    db,
+    user.id,
     attempts.map((a) => a.submitted_at)
   );
   const testsAttempted = attempts.length;

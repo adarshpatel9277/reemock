@@ -2,11 +2,12 @@ import Link from 'next/link';
 import { redirect } from 'next/navigation';
 import { ArrowRight, BarChart3, Play } from 'lucide-react';
 import { createClient, getCachedUser } from '@/lib/supabase/server';
+import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import {
   aggregateWeakSections,
-  computeIstPracticeStreak,
   extractLatestMistakes,
 } from '@/lib/analytics';
+import { computeCombinedUserStreak } from '@/lib/memoryRescue';
 import StudentAnalyticsClient from '@/components/StudentAnalyticsClient';
 
 export const dynamic = 'force-dynamic';
@@ -49,7 +50,10 @@ export default async function AnalyticsPage() {
     mistakeCount = extractLatestMistakes(submitted, answerRows).length;
   }
 
-  const streakDays = computeIstPracticeStreak(
+  const streakDb = hasServiceRoleKey() ? createAdminClient() : supabase;
+  const streakDays = await computeCombinedUserStreak(
+    streakDb,
+    user.id,
     submitted.map((a) => a.submitted_at)
   );
 

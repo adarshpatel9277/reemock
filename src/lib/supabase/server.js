@@ -2,6 +2,7 @@ import { cache } from 'react';
 import { createServerClient } from '@supabase/ssr';
 import { cookies } from 'next/headers';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
+import { computeIstPracticeStreak, toIstDateKey } from '@/lib/analytics';
 
 const PROFILE_SELECT_FULL =
   'id, role, full_name, avatar_url, target_exam, phone, preferred_lang, referral_code, referred_by, trial_used, created_at';
@@ -140,4 +141,58 @@ export const getCachedUserProfile = cache(async () => {
     : null;
 
   return { user, profile, role, queryError };
+});
+
+export const getCachedUserStreak = cache(async () => {
+  const user = await getCachedUser();
+  if (!user) {
+    return { streakDays: 0, completedToday: false };
+  }
+
+  try {
+    const supabase = await createClient();
+    const rescueDb = hasServiceRoleKey() ? createAdminClient() : supabase;
+
+    const [attemptsSettled, rescuesSettled] = await Promise.allSettled([
+      supabase
+        .from('test_attempts')
+        .select('submitted_at')
+        .eq('user_id', user.id)
+        .eq('status', 'submitted')
+        .not('submitted_at', 'is', null)
+        .order('submitted_at', { ascending: false })
+        .limit(60),
+      rescueDb
+        .from('memory_rescues')
+        .select('last_reviewed_at')
+        .eq('user_id', user.id)
+        .not('last_reviewed_at', 'is', null)
+        .order('last_reviewed_at', { ascending: false })
+        .limit(60),
+    ]);
+
+    const attemptDates =
+      attemptsSettled.status === 'fulfilled' &&
+      !attemptsSettled.value?.error &&
+      Array.isArray(attemptsSettled.value?.data)
+        ? attemptsSettled.value.data.map((row) => row.submitted_at).filter(Boolean)
+        : [];
+
+    const rescueDates =
+      rescuesSettled.status === 'fulfilled' &&
+      !rescuesSettled.value?.error &&
+      Array.isArray(rescuesSettled.value?.data)
+        ? rescuesSettled.value.data
+            .map((row) => row.last_reviewed_at)
+            .filter(Boolean)
+        : [];
+
+    const timestamps = [...attemptDates, ...rescueDates];
+    const streakDays = computeIstPracticeStreak(timestamps);
+    const todayKey = toIstDateKey(new Date());
+    const completedToday = timestamps.some((ts) => toIstDateKey(ts) === todayKey);
+    return { streakDays, completedToday };
+  } catch {
+    return { streakDays: 0, completedToday: false };
+  }
 });

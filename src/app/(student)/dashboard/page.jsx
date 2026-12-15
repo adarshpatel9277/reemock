@@ -3,6 +3,7 @@ import { redirect } from 'next/navigation';
 import {
   ArrowRight,
   Award,
+  Brain,
   CheckCircle2,
   Clock,
   Crown,
@@ -26,6 +27,7 @@ import {
   extractLatestMistakes,
 } from '@/lib/analytics';
 import { getSiteSettings } from '@/lib/siteSettings';
+import { getMemoryRescueSummary } from '@/lib/memoryRescue';
 import { withTimeout } from '@/lib/async';
 import StudentAnalyticsClient from '@/components/StudentAnalyticsClient';
 import FreeTrialBanner from '@/components/FreeTrialBanner';
@@ -51,6 +53,8 @@ export default async function DashboardPage({ searchParams }) {
 
   const flags = settings.feature_flags || {};
 
+  const rescueDb = hasServiceRoleKey() ? createAdminClient() : supabase;
+
   const [
     enrollmentsSettled,
     testsSettled,
@@ -58,6 +62,7 @@ export default async function DashboardPage({ searchParams }) {
     inProgressSettled,
     dailyQuizSettled,
     paymentsSettled,
+    rescueSettled,
   ] = await Promise.allSettled([
     getActiveEnrollments(supabase, user.id),
     withTimeout(
@@ -121,6 +126,7 @@ export default async function DashboardPage({ searchParams }) {
       6000,
       { data: [], error: null }
     ),
+    getMemoryRescueSummary(rescueDb, user.id, { autoBackfill: true }),
   ]);
 
   const activeEnrollments =
@@ -144,6 +150,12 @@ export default async function DashboardPage({ searchParams }) {
     paymentsSettled.status === 'fulfilled'
       ? paymentsSettled.value
       : { data: [], error: null };
+  const rescueSummary =
+    rescueSettled.status === 'fulfilled'
+      ? rescueSettled.value
+      : { dueCount: 0, masteredCount: 0, totalCount: 0, reviewTimestamps: [] };
+  const sprintCount = Math.min(5, rescueSummary.dueCount);
+  const sprintMins = Math.max(1, Math.round(sprintCount * 0.6));
 
   const studentName =
     profile?.full_name ||
@@ -188,9 +200,10 @@ export default async function DashboardPage({ searchParams }) {
     ? allSubmittedAttempts.find((a) => a.test_id === todaysQuiz.id)
     : null;
 
-  const streakDays = computeIstPracticeStreak(
-    allSubmittedAttempts.map((a) => a.submitted_at)
-  );
+  const streakDays = computeIstPracticeStreak([
+    ...allSubmittedAttempts.map((a) => a.submitted_at),
+    ...rescueSummary.reviewTimestamps,
+  ]);
   const gamification = computeGamificationStats(
     allSubmittedAttempts,
     streakDays
@@ -293,6 +306,59 @@ export default async function DashboardPage({ searchParams }) {
           </Link>
         </div>
       )}
+
+      {/* Compact 5-Minute Daily Memory Rescue Card */}
+      <div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-[#E2E8F0] bg-[#FFFFFF] p-5 shadow-xs">
+        <div className="flex items-start gap-3.5">
+          <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#FFF7ED] text-[#FF6B00]">
+            <Brain className="h-5 w-5" />
+          </div>
+          <div>
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="rounded-full bg-[#F3F8FF] px-2.5 py-0.5 text-[10px] font-extrabold uppercase tracking-wide text-[#0E1324]">
+                Spaced Repetition
+              </span>
+              <span className="rounded-full bg-emerald-50 px-2.5 py-0.5 text-[10px] font-bold text-emerald-700">
+                {rescueSummary.masteredCount} Mastered
+              </span>
+            </div>
+            <h2 className="mt-1 text-base font-extrabold text-[#0E1324]">
+              Today&apos;s 5 Memory Rescues
+            </h2>
+            {rescueSummary.dueCount > 0 ? (
+              <p className="mt-0.5 text-xs text-slate-600">
+                {sprintCount} {sprintCount === 1 ? 'Card' : 'Cards'} &bull; ~{sprintMins}{' '}
+                {sprintMins === 1 ? 'Min' : 'Mins'}
+                {rescueSummary.dueCount > 5
+                  ? ` (${rescueSummary.dueCount} total due in queue)`
+                  : ' • Recall your past mistakes to master them'}
+              </p>
+            ) : (
+              <p className="mt-0.5 text-xs text-slate-600">
+                All caught up for today! Next review scheduled automatically.
+              </p>
+            )}
+          </div>
+        </div>
+
+        <div className="flex items-center gap-2.5">
+          {rescueSummary.dueCount > 0 ? (
+            <Link
+              href="/memory-rescue"
+              className="inline-flex items-center gap-1.5 rounded-xl bg-[#FF6B00] px-4 py-2.5 text-xs font-bold text-white shadow-xs transition hover:bg-[#EA580C]"
+            >
+              <span>Start 5-Min Rescue →</span>
+            </Link>
+          ) : (
+            <Link
+              href="/memory-rescue"
+              className="inline-flex items-center gap-1.5 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-4 py-2 text-xs font-bold text-[#0E1324] transition hover:border-[#FF6B00] hover:text-[#FF6B00]"
+            >
+              <span>Open Memory Rescue</span>
+            </Link>
+          )}
+        </div>
+      </div>
 
       {/* Header */}
       <div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">

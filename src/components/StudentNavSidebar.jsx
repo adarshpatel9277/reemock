@@ -6,6 +6,7 @@ import {
   BarChart3,
   BookX,
   Bookmark,
+  Brain,
   ClipboardList,
   Crown,
   FileText,
@@ -19,12 +20,14 @@ import {
   Zap,
 } from 'lucide-react';
 import UserAvatar from '@/components/UserAvatar';
+import SignOutButton from '@/components/SignOutButton';
 import { useSiteSettings } from '@/components/SiteSettingsContext';
 
 export default function StudentNavSidebar({
   userName = '',
   avatarUrl = '',
   targetExam = '',
+  memoryRescueDueCount = 0,
 }) {
   const pathname = usePathname();
   const settings = useSiteSettings();
@@ -74,6 +77,13 @@ export default function StudentNavSidebar({
     { href: '/bookmarks', label: 'Bookmarks', Icon: Bookmark, show: true },
     { href: '/mistakes', label: 'Mistake Notebook', Icon: BookX, show: true },
     {
+      href: '/memory-rescue',
+      label: 'Memory Rescue',
+      Icon: Brain,
+      badge: memoryRescueDueCount > 0 ? `${memoryRescueDueCount} due` : null,
+      show: true,
+    },
+    {
       href: '/refer',
       label: 'Refer & Earn',
       Icon: Gift,
@@ -83,8 +93,8 @@ export default function StudentNavSidebar({
   ].filter((item) => item.show);
 
   return (
-    <aside className="no-print w-full shrink-0 lg:w-60">
-      <div className="rounded-2xl border border-slate-200 bg-white p-3 shadow-xs lg:sticky lg:top-20">
+    <aside className="no-print sidebar-scroll w-full shrink-0 lg:sticky lg:top-[64px] lg:w-60 lg:self-start lg:max-h-[calc(100vh-72px)] lg:overflow-y-auto">
+      <div className="rounded-2xl border border-slate-200 bg-white p-3 shadow-xs">
         <Link
           href="/profile"
           prefetch={true}
@@ -119,11 +129,20 @@ export default function StudentNavSidebar({
                 }`}
               >
                 <Icon className="h-4 w-4 shrink-0" />
-                <span>{item.label}</span>
+                <span className="flex-1">{item.label}</span>
+                {item.badge && (
+                  <span className="rounded-full bg-orange-100 px-2 py-0.5 text-[10px] font-bold text-[#FF6B00]">
+                    {item.badge}
+                  </span>
+                )}
               </Link>
             );
           })}
         </nav>
+
+        <div className="mt-3 hidden border-t border-slate-100 pt-3 lg:block">
+          <SignOutButton className="w-full justify-center" />
+        </div>
       </div>
     </aside>
   );

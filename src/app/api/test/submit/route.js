@@ -3,6 +3,7 @@ import { createClient } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import { getActiveEnrollments, hasContentAccess } from '@/lib/access';
 import { fetchQuestionsForTest } from '@/lib/questionSharing';
+import { enqueueWrongQuestionsForUser } from '@/lib/memoryRescue';
 
 export async function POST(request) {
   try {
@@ -86,6 +87,7 @@ export async function POST(request) {
     let correctCount = 0;
     let wrongCount = 0;
     let unattemptedCount = 0;
+    const wrongQuestionIds = [];
 
     const positiveMarks = Number(test.positive_marks ?? 1);
     const negativeMarks = Number(test.negative_marks ?? 0);
@@ -104,6 +106,7 @@ export async function POST(request) {
         correctCount += 1;
       } else {
         wrongCount += 1;
+        wrongQuestionIds.push(q.id);
       }
 
       return {
@@ -171,6 +174,10 @@ export async function POST(request) {
           { status: 500 }
         );
       }
+    }
+
+    if (wrongQuestionIds.length > 0) {
+      await enqueueWrongQuestionsForUser(db, user.id, wrongQuestionIds);
     }
 
     return NextResponse.json({

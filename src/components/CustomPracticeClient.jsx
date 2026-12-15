@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import {
   ArrowLeft,
@@ -20,6 +20,7 @@ import {
 import EmptyStateGraphic from '@/components/graphics/EmptyStateGraphic';
 import FullscreenExamShell from '@/components/FullscreenExamShell';
 import { getYouTubeEmbedUrl } from '@/lib/youtube';
+import { triggerStreakRepairSignal } from '@/components/StreakCapsule';
 
 const QUESTION_COUNTS = [10, 20, 30];
 const TIMER_OPTIONS = [
@@ -263,6 +264,7 @@ export default function CustomPracticeClient({
         setSecondsValue((prev) => {
           if (prev <= 1) {
             window.clearInterval(id);
+            triggerStreakRepairSignal();
             setPhase('summary');
             return 0;
           }
@@ -276,6 +278,35 @@ export default function CustomPracticeClient({
   }, [phase, timerMinutes]);
 
   const currentQuestion = questions[currentIndex] || null;
+  const sentRescueRef = useRef(false);
+
+  useEffect(() => {
+    if (phase !== 'summary') {
+      sentRescueRef.current = false;
+      return;
+    }
+    if (sentRescueRef.current) return;
+    sentRescueRef.current = true;
+
+    const wrongIds = questions
+      .filter((q) => {
+        const sel = answers[q.id];
+        return (
+          sel !== undefined &&
+          sel !== null &&
+          Number(sel) !== Number(q.correct_option)
+        );
+      })
+      .map((q) => q.id);
+
+    if (wrongIds.length === 0) return;
+
+    fetch('/api/memory-rescue', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ action: 'enqueue', questionIds: wrongIds }),
+    }).catch(() => {});
+  }, [phase, questions, answers]);
 
   const summaryStats = useMemo(() => {
     let correct = 0;
@@ -691,7 +722,10 @@ export default function CustomPracticeClient({
         }
         timerUrgent={timerMinutes > 0 && secondsValue <= 60}
         submitLabel="Submit Test"
-        onSubmit={() => setPhase('summary')}
+        onSubmit={() => {
+          triggerStreakRepairSignal();
+          setPhase('summary');
+        }}
         extraHeaderActions={
           !initialSharedTest ? (
             <button
@@ -901,7 +935,10 @@ export default function CustomPracticeClient({
             ) : (
               <button
                 type="button"
-                onClick={() => setPhase('summary')}
+                onClick={() => {
+                  triggerStreakRepairSignal();
+                  setPhase('summary');
+                }}
                 className="inline-flex items-center gap-1 rounded-xl bg-emerald-600 px-4 py-2 text-xs font-bold text-white hover:bg-emerald-700"
               >
                 Submit &amp; View Scorecard

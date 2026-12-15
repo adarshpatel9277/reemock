@@ -28,6 +28,7 @@ import {
 } from 'lucide-react';
 import { createClient } from '@/lib/supabase/client';
 import FullscreenExamShell from '@/components/FullscreenExamShell';
+import { triggerStreakRepairSignal } from '@/components/StreakCapsule';
 
 const DRAFT_MAX_AGE_MS = 24 * 60 * 60 * 1000;
 
@@ -373,6 +374,7 @@ export default function CbtTestEngine({
       }
 
       clearDraft();
+      triggerStreakRepairSignal();
       if (typeof document !== 'undefined' && document.fullscreenElement) {
         document.exitFullscreen?.().catch(() => {});
       }

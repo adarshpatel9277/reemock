@@ -47,7 +47,7 @@ export default function AuthExperience({ initialMode = 'signin' }) {
   const googleLoginEnabled = settings.feature_flags?.google_login_enabled !== false;
   const rawNext = searchParams.get('next');
   const nextPath =
-    rawNext && rawNext.startsWith('/') && !rawNext.startsWith('//')
+    rawNext && rawNext.startsWith('/') && !rawNext.startsWith('//') && rawNext !== '/'
       ? rawNext
       : '/dashboard';
 
