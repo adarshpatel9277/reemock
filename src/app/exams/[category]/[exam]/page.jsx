@@ -4,11 +4,11 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import ExplorerBreadcrumb from '@/components/ExplorerBreadcrumb';
 import ExplorerModeView from '@/components/ExplorerModeView';
-import { createClient } from '@/lib/supabase/server';
-import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
+import { createPublicClient } from '@/lib/supabase/public';
 import { getExamPatternPills } from '@/lib/catalogData';
 import {
   buildPyqCards,
+  decodeSlug,
   getCompetitiveExplorerData,
   toSlug,
 } from '@/lib/explorerData';
@@ -16,13 +16,15 @@ import {
 export const dynamic = 'force-dynamic';
 
 export default async function ExamDetailExplorerPage({ params, searchParams }) {
-  const [{ category, exam }, resolvedSearch, supabase] = await Promise.all([
+  const [{ category, exam }, resolvedSearch] = await Promise.all([
     params,
     searchParams,
-    createClient(),
   ]);
 
-  const db = hasServiceRoleKey() ? createAdminClient() : supabase;
+  const cleanCategory = decodeSlug(category);
+  const cleanExam = decodeSlug(exam);
+
+  const db = createPublicClient();
   const {
     categories,
     exams,
@@ -34,9 +36,13 @@ export default async function ExamDetailExplorerPage({ params, searchParams }) {
     slotsIndex,
   } = await getCompetitiveExplorerData(db);
 
-  const catRow = categories.find((c) => c.slug === category);
+  const catRow = categories.find(
+    (c) => decodeSlug(c.slug) === cleanCategory || toSlug(c.name) === cleanCategory
+  );
   const examRow = exams.find(
-    (e) => e.slug === exam && (!catRow || e.category_id === catRow.id)
+    (e) =>
+      (decodeSlug(e.slug) === cleanExam || toSlug(e.name) === cleanExam) &&
+      (!catRow || e.category_id === catRow.id)
   );
   if (!catRow || !examRow) {
     notFound();
@@ -64,7 +70,7 @@ export default async function ExamDetailExplorerPage({ params, searchParams }) {
     .filter((m) => m.exam_id === examRow.id)
     .map((m) => ({
       ...m,
-      questionCount: questionCountMap.get(m.id) ?? 0,
+      questionCount: Number(m.questionCount ?? questionCountMap.get(m.id) ?? 0),
     }))
     .sort((a, b) => Number(b.questionCount || 0) - Number(a.questionCount || 0));
 
@@ -137,7 +143,7 @@ export default async function ExamDetailExplorerPage({ params, searchParams }) {
           pyqCards={pyqCards}
           subjects={examSubjects}
           subjectHrefBase={`/exams/${catRow.slug}/${examRow.slug}`}
-          practiceHref={`/practice?exam=${encodeURIComponent(examRow.slug)}`}
+          practiceHref={`/practice?exam=${encodeURIComponent(examRow.id)}`}
           emptyMocksHint={`Explore ${examSubjects.length} subjects with 50 unlocked practice slots each or switch to Year-Wise PYQs.`}
         />
       </main>

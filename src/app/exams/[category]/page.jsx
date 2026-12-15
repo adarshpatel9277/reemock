@@ -4,20 +4,23 @@ import { ArrowRight, BookOpen, Layers } from 'lucide-react';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import ExplorerBreadcrumb from '@/components/ExplorerBreadcrumb';
-import { createClient } from '@/lib/supabase/server';
-import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
-import { getCompetitiveExplorerData } from '@/lib/explorerData';
+import { createPublicClient } from '@/lib/supabase/public';
+import { decodeSlug, getCompetitiveExplorerData, toSlug } from '@/lib/explorerData';
 
 export const dynamic = 'force-dynamic';
 
 export default async function ExamCategoryPage({ params }) {
-  const [{ category }, supabase] = await Promise.all([params, createClient()]);
-  const db = hasServiceRoleKey() ? createAdminClient() : supabase;
+  const { category } = await params;
+  const cleanCategory = decodeSlug(category);
+
+  const db = createPublicClient();
   const { categories, exams, subjects, mocks } = await getCompetitiveExplorerData(db);
 
-  const catRow = categories.find((c) => c.slug === category);
+  const catRow = categories.find(
+    (c) => decodeSlug(c.slug) === cleanCategory || toSlug(c.name) === cleanCategory
+  );
   if (!catRow) {
-    const legacyExam = exams.find((e) => e.slug === category);
+    const legacyExam = exams.find((e) => decodeSlug(e.slug) === cleanCategory);
     if (legacyExam) {
       const parentCat = categories.find((c) => c.id === legacyExam.category_id);
       if (parentCat?.slug) {

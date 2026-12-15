@@ -4,24 +4,32 @@ import { Play } from 'lucide-react';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import ExplorerBreadcrumb from '@/components/ExplorerBreadcrumb';
-import { createClient } from '@/lib/supabase/server';
-import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
-import { getCompetitiveExplorerData, toSlug } from '@/lib/explorerData';
+import { createPublicClient } from '@/lib/supabase/public';
+import {
+  decodeSlug,
+  getCompetitiveExplorerData,
+  toSlug,
+} from '@/lib/explorerData';
 
 export const dynamic = 'force-dynamic';
 
 export default async function ExamSubjectSlotsPage({ params }) {
-  const [{ category, exam, subject }, supabase] = await Promise.all([
-    params,
-    createClient(),
-  ]);
-  const db = hasServiceRoleKey() ? createAdminClient() : supabase;
+  const { category, exam, subject } = await params;
+  const cleanCategory = decodeSlug(category);
+  const cleanExam = decodeSlug(exam);
+  const cleanSubject = decodeSlug(subject);
+
+  const db = createPublicClient();
   const { categories, exams, subjects, slotsIndex } =
     await getCompetitiveExplorerData(db);
 
-  const catRow = categories.find((c) => c.slug === category);
+  const catRow = categories.find(
+    (c) => decodeSlug(c.slug) === cleanCategory || toSlug(c.name) === cleanCategory
+  );
   const examRow = exams.find(
-    (e) => e.slug === exam && (!catRow || e.category_id === catRow.id)
+    (e) =>
+      (decodeSlug(e.slug) === cleanExam || toSlug(e.name) === cleanExam) &&
+      (!catRow || e.category_id === catRow.id)
   );
   if (!catRow || !examRow) {
     notFound();
@@ -30,7 +38,7 @@ export default async function ExamSubjectSlotsPage({ params }) {
   const subjectRow = subjects.find(
     (s) =>
       s.exam_id === examRow.id &&
-      (s.slug === subject || toSlug(s.name) === subject)
+      (decodeSlug(s.slug) === cleanSubject || toSlug(s.name) === cleanSubject)
   );
   if (!subjectRow) {
     notFound();
@@ -76,7 +84,7 @@ export default async function ExamSubjectSlotsPage({ params }) {
           {slots.map(({ slotNum, code, test }) => {
             const href = test
               ? `/test/${test.id}`
-              : `/practice?exam=${encodeURIComponent(examRow.slug)}&subject=${encodeURIComponent(subjectRow.name)}&slot=${slotNum}`;
+              : `/practice?exam=${encodeURIComponent(examRow.id)}&section=${encodeURIComponent(subjectRow.name)}`;
             return (
               <Link
                 key={slotNum}

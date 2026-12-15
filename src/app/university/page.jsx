@@ -1,12 +1,8 @@
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import UniversityExplorerClient from '@/components/UniversityExplorerClient';
-import { createClient } from '@/lib/supabase/server';
-import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
-import {
-  buildUniversitySlotsIndex,
-  getQuestionCountsByTestId,
-} from '@/lib/catalogData';
+import { createPublicClient } from '@/lib/supabase/public';
+import { getUniversityExplorerData } from '@/lib/explorerData';
 
 export const dynamic = 'force-dynamic';
 
@@ -17,57 +13,27 @@ export const metadata = {
 };
 
 export default async function UniversityExplorerPage({ searchParams }) {
-  const [resolvedSearch, supabase] = await Promise.all([
+  const [resolvedSearch, explorerData] = await Promise.all([
     searchParams,
-    createClient(),
-  ]);
-  const db = hasServiceRoleKey() ? createAdminClient() : supabase;
-
-  const [courseRes, semRes, subjRes, theoryRes, mocksRes] = await Promise.all([
-    db
-      .from('university_courses')
-      .select('id, name, slug, short_code, duration_years, total_semesters, sort_order, is_active')
-      .eq('is_active', true)
-      .order('sort_order', { ascending: true }),
-    db
-      .from('university_semesters')
-      .select('id, course_id, semester_number, exam_mode, title')
-      .order('semester_number', { ascending: true }),
-    db
-      .from('university_subjects')
-      .select('id, semester_id, name, slug, sort_order')
-      .order('sort_order', { ascending: true }),
-    db
-      .from('university_theory_questions')
-      .select('*')
-      .order('sort_order', { ascending: true }),
-    db
-      .from('mock_tests')
-      .select(
-        'id, university_subject_id, slot_number, title, test_type, duration_minutes, positive_marks, negative_marks, is_free, is_published'
-      )
-      .eq('is_published', true)
-      .not('university_subject_id', 'is', null),
+    getUniversityExplorerData(createPublicClient()),
   ]);
 
-  const rawCourses = courseRes.data ?? [];
-  const rawSemesters = semRes.data ?? [];
-  const rawSubjects = subjRes.data ?? [];
-  const rawTheory = theoryRes.data ?? [];
-  const rawMocks = mocksRes.data ?? [];
-
-  const questionCountMap = await getQuestionCountsByTestId(
-    db,
-    rawMocks.map((m) => m.id)
-  );
-  const slotsIndex = buildUniversitySlotsIndex(rawMocks, questionCountMap);
+  const {
+    courses: rawCourses,
+    semesters: rawSemesters,
+    subjects: rawSubjects,
+    theoryQuestions: rawTheory,
+    slotsIndex,
+  } = explorerData;
 
   const theoryBySubjectId = {};
   rawTheory.forEach((tq) => {
-    if (!theoryBySubjectId[tq.university_subject_id]) {
-      theoryBySubjectId[tq.university_subject_id] = [];
+    const subjId = tq.university_subject_id || tq.subject_id;
+    if (!subjId) return;
+    if (!theoryBySubjectId[subjId]) {
+      theoryBySubjectId[subjId] = [];
     }
-    theoryBySubjectId[tq.university_subject_id].push(tq);
+    theoryBySubjectId[subjId].push(tq);
   });
 
   const subjectsBySemId = new Map();

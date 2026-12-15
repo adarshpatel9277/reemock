@@ -1,12 +1,8 @@
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import ExamExplorerClient from '@/components/ExamExplorerClient';
-import { createClient } from '@/lib/supabase/server';
-import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
-import {
-  buildCompetitiveSlotsIndex,
-  getQuestionCountsByTestId,
-} from '@/lib/catalogData';
+import { createPublicClient } from '@/lib/supabase/public';
+import { getCompetitiveExplorerData } from '@/lib/explorerData';
 
 export const dynamic = 'force-dynamic';
 
@@ -17,50 +13,10 @@ export const metadata = {
 };
 
 export default async function ExamsExplorerPage({ searchParams }) {
-  const [resolvedSearch, supabase] = await Promise.all([
-    searchParams,
-    createClient(),
-  ]);
-  const db = hasServiceRoleKey() ? createAdminClient() : supabase;
-
-  const [catRes, examRes, subjRes, mocksRes] = await Promise.all([
-    db
-      .from('exam_categories')
-      .select('id, name, slug, display_order')
-      .order('display_order', { ascending: true }),
-    db
-      .from('exams')
-      .select(
-        'id, category_id, name, slug, description, is_active, official_source_url, stages_json, pattern_json'
-      )
-      .eq('is_active', true)
-      .order('name', { ascending: true }),
-    db
-      .from('exam_subjects')
-      .select('id, exam_id, name, slug, question_count, max_marks, sort_order')
-      .order('sort_order', { ascending: true }),
-    db
-      .from('mock_tests')
-      .select(
-        'id, exam_id, exam_subject_id, university_subject_id, slot_number, title, test_type, subject_name, duration_minutes, positive_marks, negative_marks, is_free, is_published'
-      )
-      .eq('is_published', true)
-      .is('university_subject_id', null)
-      .not('exam_id', 'is', null),
-  ]);
-
-  const rawCategories = catRes.data ?? [];
-  const rawExams = examRes.data ?? [];
-  const rawSubjects = subjRes.data ?? [];
-  const rawMocks = mocksRes.data ?? [];
-
-  const testIds = rawMocks.map((m) => m.id);
-  const questionCountMap = await getQuestionCountsByTestId(db, testIds);
-  const slotsIndex = buildCompetitiveSlotsIndex(
-    rawMocks,
-    rawSubjects,
-    questionCountMap
-  );
+  const resolvedSearch = (await searchParams) || {};
+  const db = createPublicClient();
+  const { categories: rawCategories, exams: rawExams, subjects: rawSubjects, slotsIndex } =
+    await getCompetitiveExplorerData(db);
 
   const subjectsByExamId = new Map();
   rawSubjects.forEach((s) => {

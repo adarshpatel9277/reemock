@@ -4,18 +4,28 @@ import { ArrowRight, BookOpenCheck, FileText } from 'lucide-react';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import ExplorerBreadcrumb from '@/components/ExplorerBreadcrumb';
-import { createClient } from '@/lib/supabase/server';
-import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
-import { getUniversityExplorerData } from '@/lib/explorerData';
+import { createPublicClient } from '@/lib/supabase/public';
+import {
+  decodeSlug,
+  getUniversityExplorerData,
+  toSlug,
+} from '@/lib/explorerData';
 
 export const dynamic = 'force-dynamic';
 
 export default async function UniversityCoursePage({ params }) {
-  const [{ course }, supabase] = await Promise.all([params, createClient()]);
-  const db = hasServiceRoleKey() ? createAdminClient() : supabase;
+  const { course } = await params;
+  const cleanCourse = decodeSlug(course);
+
+  const db = createPublicClient();
   const { courses, semesters, subjects } = await getUniversityExplorerData(db);
 
-  const courseRow = courses.find((c) => c.slug === course);
+  const courseRow = courses.find(
+    (c) =>
+      decodeSlug(c.slug) === cleanCourse ||
+      toSlug(c.short_code) === cleanCourse ||
+      toSlug(c.name) === cleanCourse
+  );
   if (!courseRow) {
     notFound();
   }

@@ -4,25 +4,35 @@ import { Play } from 'lucide-react';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import ExplorerBreadcrumb from '@/components/ExplorerBreadcrumb';
-import { createClient } from '@/lib/supabase/server';
-import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
-import { getUniversityExplorerData, toSlug } from '@/lib/explorerData';
+import { createPublicClient } from '@/lib/supabase/public';
+import {
+  decodeSlug,
+  getUniversityExplorerData,
+  toSlug,
+} from '@/lib/explorerData';
 
 export const dynamic = 'force-dynamic';
 
 export default async function UniversitySubjectPage({ params }) {
-  const [{ course, semester, subject }, supabase] = await Promise.all([
-    params,
-    createClient(),
-  ]);
-  const db = hasServiceRoleKey() ? createAdminClient() : supabase;
+  const { course, semester, subject } = await params;
+  const cleanCourse = decodeSlug(course);
+  const cleanSemester = decodeSlug(semester);
+  const cleanSubject = decodeSlug(subject);
+
+  const db = createPublicClient();
   const { courses, semesters, subjects, theoryQuestions, slotsIndex } =
     await getUniversityExplorerData(db);
 
-  const courseRow = courses.find((c) => c.slug === course);
+  const courseRow = courses.find(
+    (c) =>
+      decodeSlug(c.slug) === cleanCourse ||
+      toSlug(c.short_code) === cleanCourse ||
+      toSlug(c.name) === cleanCourse
+  );
   if (!courseRow) notFound();
 
-  const semNum = Number(String(semester).replace(/^semester-/, ''));
+  const semNum = Number(cleanSemester.replace(/^semester-/i, ''));
+  if (!Number.isFinite(semNum) || semNum <= 0) notFound();
   const semRow = semesters.find(
     (s) => s.course_id === courseRow.id && s.semester_number === semNum
   );
@@ -31,13 +41,15 @@ export default async function UniversitySubjectPage({ params }) {
   const subjRow = subjects.find(
     (s) =>
       s.semester_id === semRow.id &&
-      (s.slug === subject || toSlug(s.name) === subject)
+      (decodeSlug(s.slug) === cleanSubject || toSlug(s.name) === cleanSubject)
   );
   if (!subjRow) notFound();
 
   const isEven = semRow.semester_number % 2 === 0 || semRow.exam_mode === 'mcq';
   const slotsBucket = slotsIndex?.[subjRow.id] || {};
-  const subjectTheory = theoryQuestions.filter((q) => q.subject_id === subjRow.id);
+  const subjectTheory = theoryQuestions.filter(
+    (q) => (q.university_subject_id || q.subject_id) === subjRow.id
+  );
 
   return (
     <div className="min-h-screen bg-[#FFFFFF] text-[#0E1324]">
@@ -129,7 +141,7 @@ export default async function UniversitySubjectPage({ params }) {
               ))
             ) : (
               <div className="rounded-2xl border border-dashed border-[#E2E8F0] bg-[#F8FAFC] p-8 text-center text-sm text-slate-600">
-                Theory questions for {subjRow.name} are being added soon.
+                Expected theory questions and model answers for {subjRow.name} will appear here once published.
               </div>
             )}
           </div>

@@ -4,10 +4,10 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import ExplorerBreadcrumb from '@/components/ExplorerBreadcrumb';
 import ExplorerModeView from '@/components/ExplorerModeView';
-import { createClient } from '@/lib/supabase/server';
-import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
+import { createPublicClient } from '@/lib/supabase/public';
 import {
   buildPyqCards,
+  decodeSlug,
   getUniversityExplorerData,
   matchUniversityMaterialsForSemester,
   toSlug,
@@ -16,13 +16,14 @@ import {
 export const dynamic = 'force-dynamic';
 
 export default async function UniversitySemesterPage({ params, searchParams }) {
-  const [{ course, semester }, resolvedSearch, supabase] = await Promise.all([
+  const [{ course, semester }, resolvedSearch] = await Promise.all([
     params,
     searchParams,
-    createClient(),
   ]);
+  const cleanCourse = decodeSlug(course);
+  const cleanSemester = decodeSlug(semester);
 
-  const db = hasServiceRoleKey() ? createAdminClient() : supabase;
+  const db = createPublicClient();
   const {
     courses,
     semesters,
@@ -35,10 +36,16 @@ export default async function UniversitySemesterPage({ params, searchParams }) {
     slotsIndex,
   } = await getUniversityExplorerData(db);
 
-  const courseRow = courses.find((c) => c.slug === course);
+  const courseRow = courses.find(
+    (c) =>
+      decodeSlug(c.slug) === cleanCourse ||
+      toSlug(c.short_code) === cleanCourse ||
+      toSlug(c.name) === cleanCourse
+  );
   if (!courseRow) notFound();
 
-  const semNum = Number(String(semester).replace(/^semester-/, ''));
+  const semNum = Number(cleanSemester.replace(/^semester-/i, ''));
+  if (!Number.isFinite(semNum) || semNum <= 0) notFound();
   const semRow = semesters.find(
     (s) => s.course_id === courseRow.id && s.semester_number === semNum
   );
@@ -69,12 +76,14 @@ export default async function UniversitySemesterPage({ params, searchParams }) {
     .filter((m) => semSubjectIdSet.has(m.university_subject_id))
     .map((m) => ({
       ...m,
-      questionCount: questionCountMap.get(m.id) ?? 0,
+      questionCount: m.questionCount ?? questionCountMap.get(m.id) ?? 0,
     }))
     .sort((a, b) => Number(b.questionCount || 0) - Number(a.questionCount || 0));
 
   const semTheory = !isEven
-    ? theoryQuestions.filter((q) => semSubjectIdSet.has(q.subject_id))
+    ? theoryQuestions.filter((q) =>
+        semSubjectIdSet.has(q.university_subject_id || q.subject_id)
+      )
     : [];
 
   const semPyqMocks = pyqMocks.filter((m) =>
