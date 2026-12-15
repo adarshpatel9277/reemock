@@ -36,10 +36,10 @@ export default async function ExamSubjectSlotsPage({ params }) {
     notFound();
   }
 
-  const slotsMap = slotsIndex.get(subjectRow.id) || new Map();
+  const slotsBucket = slotsIndex?.[examRow.id]?.[subjectRow.id] || {};
   const slots = Array.from({ length: 50 }, (_, idx) => {
     const slotNum = idx + 1;
-    const matched = slotsMap.get(slotNum) || null;
+    const matched = slotsBucket[slotNum] || null;
     return {
       slotNum,
       code: `#${String(slotNum).padStart(3, '0')}`,

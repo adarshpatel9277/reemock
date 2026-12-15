@@ -1,0 +1,1702 @@
+[
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — C Programming",
+    "topic_name": "Pointer Dereferencing Operator",
+    "difficulty": "easy",
+    "question_en": "In C programming, which unary operator accesses the stored value at the memory address held by a pointer variable?",
+    "question_hi": "C प्रोग्रामिंग में पॉइंटर वेरिएबल द्वारा संग्रहीत मेमोरी पते पर मौजूद मान को प्राप्त करने के लिए किस ऑपरेटर का उपयोग होता है?",
+    "options_en": [
+      "Address-of operator (&)",
+      "Arrow operator (->)",
+      "Bitwise XOR (^)",
+      "Indirection / Dereference operator (*)"
+    ],
+    "options_hi": [
+      "एड्रेस ऑपरेटर (&)",
+      "एरो ऑपरेटर (->)",
+      "बिटवाइज XOR (^)",
+      "डीरेफरेंस ऑपरेटर (*)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "\"&\" obtains a variable's memory address, while \"*\" dereferences a pointer to read or write the value at that address.",
+    "explanation_hi": "\"&\" मेमोरी पता देता है और \"*\" उस पते पर संग्रहीत मान प्राप्त करता है।",
+    "shortcut_en": "Key Concept: Indirection / Dereference operator (*).",
+    "shortcut_hi": "मुख्य बिंदु: डीरेफरेंस ऑपरेटर (*)।",
+    "formula_text": "B.C.A. — C Programming — Pointer Dereferencing Operator",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — C Programming",
+    "topic_name": "Loop Exit Guarantee Do-While",
+    "difficulty": "easy",
+    "question_en": "Which C looping construct is an exit-controlled loop guaranteed to execute its body AT LEAST ONCE even if the condition is initially false?",
+    "question_hi": "C भाषा में कौन सा लूप एग्जिट-कंट्रोल्ड (Exit-controlled) है जो शर्त गलत होने पर भी कम से कम एक बार अवश्य निष्पादित होता है?",
+    "options_en": [
+      "while loop",
+      "do-while loop",
+      "for loop",
+      "if-else block"
+    ],
+    "options_hi": [
+      "while लूप",
+      "do-while लूप",
+      "for लूप",
+      "if-else ब्लॉक"
+    ],
+    "correct_option": 1,
+    "explanation_en": "while and for test their condition before entry (entry-controlled), whereas do-while checks after the first iteration.",
+    "explanation_hi": "do-while लूप पहले एक बार ब्लॉक चलाता है और अंत में शर्त जाँचता है।",
+    "shortcut_en": "Key Concept: do-while loop.",
+    "shortcut_hi": "मुख्य बिंदु: do-while लूप।",
+    "formula_text": "B.C.A. — C Programming — Loop Exit Guarantee Do-While",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — C Programming",
+    "topic_name": "Sizeof Compile-Time Operator",
+    "difficulty": "easy",
+    "question_en": "Which C keyword acts as a compile-time operator returning the memory size (in bytes) of any data type or variable?",
+    "question_hi": "C में किसी डेटा प्रकार या वेरिएबल का आकार बाइट्स में ज्ञात करने वाला कंपाइल-टाइम कीवर्ड कौन सा है?",
+    "options_en": [
+      "sizeof()",
+      "strlen()",
+      "typeof()",
+      "alloc()"
+    ],
+    "options_hi": [
+      "sizeof()",
+      "strlen()",
+      "typeof()",
+      "alloc()"
+    ],
+    "correct_option": 0,
+    "explanation_en": "sizeof returns size_t in bytes (e.g. sizeof(char) is always 1 byte in C); strlen() computes string length up to \\0.",
+    "explanation_hi": "sizeof() बाइट्स में मेमोरी आकार बताता है, जबकि strlen() स्ट्रिंग के अक्षरों की संख्या गिनता है।",
+    "shortcut_en": "Key Concept: sizeof().",
+    "shortcut_hi": "मुख्य बिंदु: sizeof()।",
+    "formula_text": "B.C.A. — C Programming — Sizeof Compile-Time Operator",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — C++ & OOP",
+    "topic_name": "Encapsulation Data Hiding",
+    "difficulty": "easy",
+    "question_en": "Wrapping data members (private) and member functions cleanly together inside a single C++ class unit to protect state from unauthorized access is:",
+    "question_hi": "C++ में डेटा सदस्यों (private) और मेथड्स को एक क्लास इकाई के भीतर सुरक्षित रखने की OOP अवधारणा क्या कहलाती है?",
+    "options_en": [
+      "Polymorphism",
+      "Multiple Inheritance",
+      "Operator Overloading",
+      "Encapsulation"
+    ],
+    "options_hi": [
+      "पॉलीमॉर्फिज्म",
+      "मल्टीपल इनहेरिटेंस",
+      "ऑपरेटर ओवरलोडिंग",
+      "एनकैप्सुलेशन (Encapsulation)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Encapsulation binds data & methods together inside a class using private/protected access specifiers.",
+    "explanation_hi": "डेटा व फ़ंक्शंस को एक वर्ग में समेटकर डेटा सुरक्षा प्रदान करना एनकैप्सुलेशन कहलाता है।",
+    "shortcut_en": "Key Concept: Encapsulation.",
+    "shortcut_hi": "मुख्य बिंदु: एनकैप्सुलेशन (Encapsulation)।",
+    "formula_text": "B.C.A. — C++ & OOP — Encapsulation Data Hiding",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — C++ & OOP",
+    "topic_name": "Destructor Syntax C++",
+    "difficulty": "easy",
+    "question_en": "How is a Destructor function uniquely named inside a C++ class named \"Student\" to release resources automatically when an object goes out of scope?",
+    "question_hi": "C++ की \"Student\" क्लास में ऑब्जेक्ट समाप्त होने पर संसाधन मुक्त करने वाले डिस्ट्रक्टर (Destructor) का सही सिंटैक्स नाम क्या है?",
+    "options_en": [
+      "Student::~()",
+      "~Student()",
+      "delete Student()",
+      "destroy Student()"
+    ],
+    "options_hi": [
+      "Student::~()",
+      "~Student()",
+      "delete Student()",
+      "destroy Student()"
+    ],
+    "correct_option": 1,
+    "explanation_en": "A destructor carries a tilde (~) before the class name, takes zero parameters, and cannot be overloaded.",
+    "explanation_hi": "डिस्ट्रक्टर का नाम क्लास के नाम से पहले टिल्ड (~) चिह्न लगाकर लिखा जाता है: ~Student()।",
+    "shortcut_en": "Key Concept: ~Student().",
+    "shortcut_hi": "मुख्य बिंदु: ~Student()।",
+    "formula_text": "B.C.A. — C++ & OOP — Destructor Syntax C++",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "Stack LIFO Principle",
+    "difficulty": "easy",
+    "question_en": "Which linear data structure operates strictly on the Last-In-First-Out (LIFO) discipline for function calls and expression evaluation?",
+    "question_hi": "फंक्शन कॉल व व्यंजक मूल्यांकन के लिए कौन सा रेखीय डेटा स्ट्रक्चर LIFO (अंतिम प्रविष्ट पहले बाहर) सिद्धांत पर कार्य करता है?",
+    "options_en": [
+      "Queue (FIFO)",
+      "Binary Search Tree",
+      "Stack",
+      "Adjacency Matrix"
+    ],
+    "options_hi": [
+      "क्यू (FIFO)",
+      "बाइनरी सर्च ट्री",
+      "स्टैक (Stack)",
+      "एडजेसेंसी मैट्रिक्स"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Push and Pop both happen at the Top of a Stack (LIFO); Enqueue/Dequeue happen at Rear/Front of a Queue (FIFO).",
+    "explanation_hi": "स्टैक LIFO (पुश व पॉप शीर्ष से) तथा क्यू FIFO सिद्धांत पर काम करती है।",
+    "shortcut_en": "Key Concept: Stack.",
+    "shortcut_hi": "मुख्य बिंदु: स्टैक (Stack)।",
+    "formula_text": "B.C.A. — Data Structures — Stack LIFO Principle",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "Queue FIFO Principle",
+    "difficulty": "easy",
+    "question_en": "In CPU job scheduling and printer spoolers, which data structure preserves exact First-In-First-Out (FIFO) arrival order?",
+    "question_hi": "प्रिंटर स्पूलिंग और CPU जॉब शेड्यूलिंग में कौन सा डेटा स्ट्रक्चर FIFO (प्रथम प्रविष्ट प्रथम बाहर) क्रम का पालन करता है?",
+    "options_en": [
+      "Queue",
+      "Stack",
+      "Min-Heap",
+      "Graph Trie"
+    ],
+    "options_hi": [
+      "क्यू (Queue)",
+      "स्टैक",
+      "मिन-हीप",
+      "ट्राई"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Elements enter at Rear (enqueue) and leave from Front (dequeue) in strict FIFO order.",
+    "explanation_hi": "क्यू में तत्व Rear से जुड़ते हैं और Front से FIFO क्रम में बाहर निकलते हैं।",
+    "shortcut_en": "Key Concept: Queue.",
+    "shortcut_hi": "मुख्य बिंदु: क्यू (Queue)।",
+    "formula_text": "B.C.A. — Data Structures — Queue FIFO Principle",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "Array Constant Time Access",
+    "difficulty": "easy",
+    "question_en": "Because arrays store homogeneous elements in contiguous memory locations, what is the Big-O time complexity to read `arr[k]` by index?",
+    "question_hi": "एरे (Array) में सन्निहित मेमोरी स्थानों के कारण इंडेक्स `arr[k]` द्वारा किसी तत्व को सीधे पढ़ने की समय जटिलता क्या होती है?",
+    "options_en": [
+      "O(log n)",
+      "O(n)",
+      "O(1) — Constant Time",
+      "O(n²)"
+    ],
+    "options_hi": [
+      "O(log n)",
+      "O(n)",
+      "O(1) — नियत समय",
+      "O(n²)"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Address calculation `base + k * element_size` takes direct arithmetic time independent of array size N.",
+    "explanation_hi": "एरे में इंडेक्स से एड्रेस गणना एक चरण में होती है, अतः एक्सेस समय सदैव O(1) रहता है।",
+    "shortcut_en": "Key Concept: O(1) — Constant Time.",
+    "shortcut_hi": "मुख्य बिंदु: O(1) — नियत समय।",
+    "formula_text": "B.C.A. — Data Structures — Array Constant Time Access",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — C Programming",
+    "topic_name": "Null Character String End",
+    "difficulty": "easy",
+    "question_en": "In standard C strings (`char s[] = \"MCA\";`), which sentinel byte automatically marks the end of the character array in memory?",
+    "question_hi": "मानक C स्ट्रिंग (`char s[] = \"MCA\";`) में मेमोरी के भीतर स्ट्रिंग की समाप्ति दर्शाने वाला अंतिम वर्ण क्या होता है?",
+    "options_en": [
+      "Newline ('\\n')",
+      "Space (' ')",
+      "Null terminator ('\\0')",
+      "EOF (-1)"
+    ],
+    "options_hi": [
+      "न्यूलाइन ('\\n')",
+      "स्पेस",
+      "नल कैरेक्टर ('\\0')",
+      "EOF"
+    ],
+    "correct_option": 2,
+    "explanation_en": "\"MCA\" occupies 4 bytes in memory: 'M', 'C', 'A', and '\\0'.",
+    "explanation_hi": "प्रत्येक C स्ट्रिंग के अंत में स्वतः शून्य टर्मिनेटर '\\0' जुड़ता है।",
+    "shortcut_en": "Key Concept: Null terminator ('\\0').",
+    "shortcut_hi": "मुख्य बिंदु: नल कैरेक्टर ('\\0')।",
+    "formula_text": "B.C.A. — C Programming — Null Character String End",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "Binary Tree Max Children",
+    "difficulty": "easy",
+    "question_en": "In a general Binary Tree data structure, what is the maximum number of child nodes any parent node can possess?",
+    "question_hi": "एक सामान्य बाइनरी ट्री (Binary Tree) में किसी भी पेरेंट नोड के अधिकतम कितने चाइल्ड नोड हो सकते हैं?",
+    "options_en": [
+      "At most 2 (Left and Right)",
+      "Exactly 2 always",
+      "At most 3",
+      "Unlimited children"
+    ],
+    "options_hi": [
+      "अधिकतम 2 (बायाँ एवं दायाँ)",
+      "सदैव ठीक 2",
+      "अधिकतम 3",
+      "असीमित"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Every node in a binary tree has degree 0, 1, or 2; a \"Full/Strict Binary Tree\" restricts nodes to 0 or 2.",
+    "explanation_hi": "बाइनरी ट्री के प्रत्येक नोड की अधिकतम दो संतान (0, 1, या 2) हो सकती हैं।",
+    "shortcut_en": "Key Concept: At most 2 (Left and Right).",
+    "shortcut_hi": "मुख्य बिंदु: अधिकतम 2 (बायाँ एवं दायाँ)।",
+    "formula_text": "B.C.A. — Data Structures — Binary Tree Max Children",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — C Programming",
+    "topic_name": "Dynamic Malloc Function Header",
+    "difficulty": "easy",
+    "question_en": "Which C standard header file declares `malloc()`, `calloc()`, `realloc()`, and `free()` for heap memory management?",
+    "question_hi": "C भाषा में हीप मेमोरी प्रबंधन वाले फंक्शन `malloc()`, `calloc()`, `realloc()` और `free()` किस हेडर फाइल में घोषित होते हैं?",
+    "options_en": [
+      "<stdio.h>",
+      "<stdlib.h>",
+      "<string.h>",
+      "<math.h>"
+    ],
+    "options_hi": [
+      "<stdio.h>",
+      "<stdlib.h>",
+      "<string.h>",
+      "<math.h>"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Dynamic allocation functions live in `<stdlib.h>`, whereas I/O lives in `<stdio.h>` and string utilities in `<string.h>`.",
+    "explanation_hi": "डायनेमिक मेमोरी आवंटन के सभी फंक्शन `<stdlib.h>` हेडर में होते हैं।",
+    "shortcut_en": "Key Concept: <stdlib.h>.",
+    "shortcut_hi": "मुख्य बिंदु: <stdlib.h>।",
+    "formula_text": "B.C.A. — C Programming — Dynamic Malloc Function Header",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — C++ & OOP",
+    "topic_name": "Scope Resolution Operator",
+    "difficulty": "easy",
+    "question_en": "Which operator in C++ defines a member function outside its class body OR accesses a global variable hidden by a local variable?",
+    "question_hi": "C++ में क्लास के बाहर मेथड परिभाषित करने या लोकल वेरिएबल से छिपे ग्लोबल वेरिएबल को एक्सेस करने वाला ऑपरेटर कौन सा है?",
+    "options_en": [
+      "-> (Member pointer access)",
+      ". (Dot access)",
+      "& (Reference)",
+      ":: (Scope Resolution Operator)"
+    ],
+    "options_hi": [
+      "-> ऑपरेटर",
+      ". ऑपरेटर",
+      "& ऑपरेटर",
+      ":: (स्कोप रेजोल्यूशन ऑपरेटर)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "`ClassName::methodName()` binds out-of-line member definitions cleanly.",
+    "explanation_hi": "`::` को स्कोप रेजोल्यूशन ऑपरेटर कहा जाता है।",
+    "shortcut_en": "Key Concept: :: (Scope Resolution Operator).",
+    "shortcut_hi": "मुख्य बिंदु: :: (स्कोप रेजोल्यूशन ऑपरेटर)।",
+    "formula_text": "B.C.A. — C++ & OOP — Scope Resolution Operator",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "Binary Search Prerequisite",
+    "difficulty": "easy",
+    "question_en": "Before Binary Search O(log n) can locate a target element inside an array, what essential structural requirement must the array satisfy?",
+    "question_hi": "किसी एरे में O(log n) समय वाली बाइनरी सर्च (Binary Search) लगाने से पूर्व एरे किस अवस्था में होना अनिवार्य है?",
+    "options_en": [
+      "Zero duplicate elements strictly",
+      "Prime length strictly",
+      "Sorted order (ascending or descending)",
+      "Stored inside a singly linked list only"
+    ],
+    "options_hi": [
+      "कोई डुप्लीकेट न हो",
+      "अभाज्य लंबाई हो",
+      "क्रमबद्ध अवस्था (आरोही या अवरोही Sorted order)",
+      "लिंक्ड लिस्ट में हो"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Binary search halves the search interval per step relying strictly on monotonic sorted order plus random access.",
+    "explanation_hi": "बाइनरी सर्च केवल क्रमबद्ध (Sorted) एरे में ही मध्य मान की तुलना करके खोज कर सकती है।",
+    "shortcut_en": "Key Concept: Sorted order (ascending or descending).",
+    "shortcut_hi": "मुख्य बिंदु: क्रमबद्ध अवस्था (आरोही या अवरोही Sorted order)।",
+    "formula_text": "B.C.A. — Data Structures — Binary Search Prerequisite",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — C Programming",
+    "topic_name": "Switch Fallthrough Break",
+    "difficulty": "easy",
+    "question_en": "In a C `switch-case` block, what happens if a programmer omits the `break;` statement at the end of a matched `case`?",
+    "question_hi": "C भाषा के `switch-case` में यदि मैच हुए `case` के अंत में `break;` छोड़ दिया जाए, तो क्या परिणाम होता है?",
+    "options_en": [
+      "Compile-time syntax error fails build",
+      "Fall-through execution runs into subsequent cases until a break or closing brace",
+      "Infinite loop hangs CPU",
+      "Program prints default case twice"
+    ],
+    "options_hi": [
+      "कंपाइल त्रुटि आती है",
+      "निष्पादन अगले `case` में भी तब तक चलता जाता है जब तक `break` न मिले (Fall-through)",
+      "अनंत लूप लगता है",
+      "default दो बार छपता है"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Control cascades straight through following `case` statements (\"switch fall-through\") unless stopped by `break` or `return`.",
+    "explanation_hi": "`break` न होने पर कंट्रोल नीचे के `case` ब्लॉक्स को भी बिना शर्त निष्पादित करता चला जाता है।",
+    "shortcut_en": "Key Concept: Fall-through execution runs into subsequent cases until a break or closing brace.",
+    "shortcut_hi": "मुख्य बिंदु: निष्पादन अगले `case` में भी तब तक चलता जाता है जब तक `break` न मिले (Fall-through)।",
+    "formula_text": "B.C.A. — C Programming — Switch Fallthrough Break",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — C++ & OOP",
+    "topic_name": "Function Overloading Compile Time",
+    "difficulty": "easy",
+    "question_en": "Having multiple functions with the SAME name inside one scope differing strictly in parameter count or parameter types demonstrates:",
+    "question_hi": "एक ही स्कोप में समान नाम लेकिन भिन्न पैरामीटर संख्या या प्रकार वाले अनेक फंक्शन परिभाषित करना क्या कहलाता है?",
+    "options_en": [
+      "Function Overriding (Runtime Inheritance)",
+      "Abstract Encapsulation",
+      "Friend Conversion",
+      "Function Overloading (Compile-time Polymorphism)"
+    ],
+    "options_hi": [
+      "फंक्शन ओवरराइडिंग",
+      "एब्स्ट्रैक्ट एनकैप्सुलेशन",
+      "फ्रेंड रूपांतरण",
+      "फंक्शन ओवरलोडिंग (कंपाइल-टाइम पॉलीमॉर्फिज्म)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Overloading resolves at compile time by parameter signature (note: return type alone cannot overload a C++ function).",
+    "explanation_hi": "समान नाम व भिन्न पैरामीटर सूची को फंक्शन ओवरलोडिंग (स्थिर पॉलीमॉर्फिज्म) कहते हैं।",
+    "shortcut_en": "Key Concept: Function Overloading (Compile-time Polymorphism).",
+    "shortcut_hi": "मुख्य बिंदु: फंक्शन ओवरलोडिंग (कंपाइल-टाइम पॉलीमॉर्फिज्म)।",
+    "formula_text": "B.C.A. — C++ & OOP — Function Overloading Compile Time",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "BST Inorder Sorted Output",
+    "difficulty": "moderate",
+    "question_en": "Which depth-first traversal of a valid Binary Search Tree (BST) always visits all keys in strictly ascending sorted order?",
+    "question_hi": "एक मान्य बाइनरी सर्च ट्री (BST) का कौन सा ट्रावर्सल सदैव सभी कुंजियों को बढ़ते क्रम (Ascending Sorted Order) में प्रिंट करता है?",
+    "options_en": [
+      "Inorder Traversal (Left → Root → Right)",
+      "Preorder (Root → Left → Right)",
+      "Postorder (Left → Right → Root)",
+      "Breadth-First Level Order"
+    ],
+    "options_hi": [
+      "इनऑर्डर ट्रावर्सल (Left → Root → Right)",
+      "प्रीऑर्डर",
+      "पोस्टऑर्डर",
+      "लेवल ऑर्डर"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Because Left subtree < Root < Right subtree in BSTs, Left→Root→Right yields sorted keys.",
+    "explanation_hi": "BST में Left < Root < Right नियम के कारण Inorder ट्रावर्सल क्रमबद्ध आउटपुट देता है।",
+    "shortcut_en": "Key Concept: Inorder Traversal (Left → Root → Right).",
+    "shortcut_hi": "मुख्य बिंदु: इनऑर्डर ट्रावर्सल (Left → Root → Right)।",
+    "formula_text": "B.C.A. — Data Structures — BST Inorder Sorted Output",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "Infix to Postfix Operator Precedence",
+    "difficulty": "moderate",
+    "question_en": "Convert the infix arithmetic expression `A + B * C - D` into its equivalent Postfix (Reverse Polish Notation) expression:",
+    "question_hi": "इनफिक्स व्यंजक `A + B * C - D` का सही पोस्टफिक्स (Postfix) रूप कौन सा होगा?",
+    "options_en": [
+      "A B + C * D -",
+      "A B C * + D -",
+      "A B C + * D -",
+      "+ A * B C - D"
+    ],
+    "options_hi": [
+      "A B + C * D -",
+      "A B C * + D -",
+      "A B C + * D -",
+      "+ A * B C - D"
+    ],
+    "correct_option": 1,
+    "explanation_en": "`*` has higher precedence than `+` and `-` (left-associative): first `(B C *)`, then `A (B C *) +`, then subtract `D` -> `A B C * + D -`.",
+    "explanation_hi": "पहले `*` (`B C *`), फिर बाएँ से `+` (`A B C * +`), और अंत में `- D` लगाने से `A B C * + D -` बनता है।",
+    "shortcut_en": "Key Concept: A B C * + D -.",
+    "shortcut_hi": "मुख्य बिंदु: A B C * + D -।",
+    "formula_text": "B.C.A. — Data Structures — Infix to Postfix Operator Precedence",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — C Programming",
+    "topic_name": "Malloc vs Calloc Difference",
+    "difficulty": "moderate",
+    "question_en": "How does `calloc(n, size)` differ crucially from `malloc(n * size)` when allocating heap memory in C?",
+    "question_hi": "C में डायनेमिक मेमोरी आवंटित करते समय `calloc(n, size)`, `malloc(n * size)` से मुख्य रूप से किस प्रकार भिन्न है?",
+    "options_en": [
+      "`calloc` allocates inside CPU stack instead of heap",
+      "`malloc` returns void while `calloc` frees memory automatically",
+      "`calloc` cannot resize via `realloc`",
+      "`calloc` initializes all allocated memory bytes to ZERO, whereas `malloc` leaves uninitialized garbage values"
+    ],
+    "options_hi": [
+      "`calloc` स्टैक में बनता है",
+      "`malloc` स्वतः फ्री होता है",
+      "`calloc` रीसाइज नहीं होता",
+      "`calloc` सभी आवंटित बाइट्स को शून्य (0) से आरंभ करता है, जबकि `malloc` में अपरिभाषित गारबेज मान रहता है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "calloc takes 2 arguments (count, element_size) and zero-initializes the block; malloc takes 1 total byte argument leaving old contents intact.",
+    "explanation_hi": "`calloc` मेमोरी को शून्य (0) से इनिशियलाइज़ करता है और 2 तर्क लेता है, जबकि `malloc` में गारबेज मान रहता है।",
+    "shortcut_en": "Key Concept: `calloc` initializes all allocated memory bytes to ZERO, whereas `malloc` leaves uninitialized garbage values.",
+    "shortcut_hi": "मुख्य बिंदु: `calloc` सभी आवंटित बाइट्स को शून्य (0) से आरंभ करता है, जबकि `malloc` में अपरिभाषित गारबेज मान रहता है।",
+    "formula_text": "B.C.A. — C Programming — Malloc vs Calloc Difference",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — C Programming",
+    "topic_name": "Static Local Variable Persistence",
+    "difficulty": "moderate",
+    "question_en": "When a variable inside a C function is declared `static int count = 0;`, what lifetime and scope rules apply?",
+    "question_hi": "C फंक्शन के भीतर `static int count = 0;` घोषित करने पर उस वेरिएबल का जीवनकाल (Lifetime) और स्कोप कैसा होता है?",
+    "options_en": [
+      "Block-local scope inside the function, but persistent lifetime retaining value across function calls",
+      "Global scope visible across all C files",
+      "Reset cleanly to 0 on every call",
+      "Stored inside read-only ROM forever"
+    ],
+    "options_hi": [
+      "स्कोप केवल फंक्शन के भीतर सीमित, किंतु जीवनकाल पूरे प्रोग्राम भर (मान कॉल्स के बीच सुरक्षित रहता है)",
+      "सभी फाइलों में ग्लोबल स्कोप",
+      "हर कॉल पर 0 होता है",
+      "ROM में स्थिर"
+    ],
+    "correct_option": 0,
+    "explanation_en": "A local static variable lives in the Data/BSS segment across the program's entire execution while remaining accessible only inside its declaring function.",
+    "explanation_hi": "स्टैटिक लोकल वेरिएबल का मान फंक्शन समाप्त होने पर नष्ट नहीं होता और अगली कॉल में पिछला मान सुरक्षित रहता है।",
+    "shortcut_en": "Key Concept: Block-local scope inside the function, but persistent lifetime retaining value across function calls.",
+    "shortcut_hi": "मुख्य बिंदु: स्कोप केवल फंक्शन के भीतर सीमित, किंतु जीवनकाल पूरे प्रोग्राम भर (मान कॉल्स के बीच सुरक्षित रहता है)।",
+    "formula_text": "B.C.A. — C Programming — Static Local Variable Persistence",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "Circular Queue Full Condition",
+    "difficulty": "moderate",
+    "question_en": "In a fixed array circular queue of capacity `N` holding `front` and `rear` indices (leaving one sentinel slot empty), which test detects Queue Overflow (Full)?",
+    "question_hi": "आकार `N` वाले सरणी-आधारित सर्कुलर क्यू (Circular Queue) में ओवरफ्लो (Queue Full) जाँचने की मानक शर्त क्या है?",
+    "options_en": [
+      "rear == N - 1",
+      "(rear + 1) % N == front",
+      "front == rear",
+      "(front + 1) % N == rear"
+    ],
+    "options_hi": [
+      "rear == N - 1",
+      "(rear + 1) % N == front",
+      "front == rear",
+      "(front + 1) % N == rear"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Modulo arithmetic wraps rear back to 0 cleanly; Queue Empty is `front == -1` (or `front == rear`), Queue Full is `(rear + 1) % N == front`.",
+    "explanation_hi": "मॉड्यूलो अंकगणित में `(rear + 1) % N == front` सर्कुलर क्यू के पूर्ण भर जाने की शर्त है।",
+    "shortcut_en": "Key Concept: (rear + 1) % N == front.",
+    "shortcut_hi": "मुख्य बिंदु: (rear + 1) % N == front।",
+    "formula_text": "B.C.A. — Data Structures — Circular Queue Full Condition",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "QuickSort Average vs Worst Case",
+    "difficulty": "moderate",
+    "question_en": "What are the Average-case and Worst-case (already sorted array with naive last-element pivot) time complexities of QuickSort?",
+    "question_hi": "क्विकसॉर्ट (QuickSort) की औसत समय जटिलता तथा सबसे खराब (Worst-case: जब एरे पहले से सॉर्टेड हो) समय जटिलता क्रमशः क्या हैं?",
+    "options_en": [
+      "Average O(n²) and Worst O(n log n)",
+      "Both strictly O(n log n) (like MergeSort)",
+      "Average O(n log n) and Worst O(n²)",
+      "Average O(n) and Worst O(n log n)"
+    ],
+    "options_hi": [
+      "औसत O(n²) और वर्स्ट O(n log n)",
+      "दोनों O(n log n)",
+      "औसत O(n log n) और वर्स्ट-केस O(n²)",
+      "औसत O(n) और वर्स्ट O(n log n)"
+    ],
+    "correct_option": 2,
+    "explanation_en": "QuickSort excels in practice (in-place O(n log n) avg), hitting O(n²) only on unbalanced partitions; MergeSort guarantees O(n log n) worst-case using O(n) extra space.",
+    "explanation_hi": "QuickSort का औसत समय O(n log n) व वर्स्ट-केस O(n²) है (जबकि MergeSort हर स्थिति में O(n log n) रहता है)।",
+    "shortcut_en": "Key Concept: Average O(n log n) and Worst O(n²).",
+    "shortcut_hi": "मुख्य बिंदु: औसत O(n log n) और वर्स्ट-केस O(n²)।",
+    "formula_text": "B.C.A. — Data Structures — QuickSort Average vs Worst Case",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "BFS vs DFS Graph Structures",
+    "difficulty": "moderate",
+    "question_en": "Which auxiliary data structures drive Breadth-First Search (BFS) and Depth-First Search (DFS) on graphs respectively?",
+    "question_hi": "ग्राफ पर Breadth-First Search (BFS) तथा Depth-First Search (DFS) चलाने के लिए क्रमशः कौन से डेटा स्ट्रक्चर प्रयुक्त होते हैं?",
+    "options_en": [
+      "BFS uses Stack; DFS uses Queue",
+      "Both use Max-Heap exclusively",
+      "BFS uses Trie; DFS uses Hash Set only",
+      "BFS uses Queue; DFS uses Stack (or Recursion)"
+    ],
+    "options_hi": [
+      "BFS में स्टैक; DFS में क्यू",
+      "दोनों में मैक्स-हीप",
+      "ट्राई व हैश",
+      "BFS में क्यू (Queue); DFS में स्टैक (Stack / Recursion)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "BFS explores neighbor layers using a FIFO Queue (ideal for unweighted shortest path); DFS dives deep via LIFO Stack.",
+    "explanation_hi": "BFS स्तर-दर-स्तर खोज के लिए Queue और DFS गहराई में जाने हेतु Stack (या रिकर्शन) का प्रयोग करता है।",
+    "shortcut_en": "Key Concept: BFS uses Queue; DFS uses Stack (or Recursion).",
+    "shortcut_hi": "मुख्य बिंदु: BFS में क्यू (Queue); DFS में स्टैक (Stack / Recursion)।",
+    "formula_text": "B.C.A. — Data Structures — BFS vs DFS Graph Structures",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — C++ & OOP",
+    "topic_name": "Virtual Function Runtime Polymorphism",
+    "difficulty": "moderate",
+    "question_en": "Why is the `virtual` keyword placed before a base-class method declaration in C++?",
+    "question_hi": "C++ में बेस क्लास के मेथड के आगे `virtual` कीवर्ड क्यों लगाया जाता है?",
+    "options_en": [
+      "To force compile-time macro substitution",
+      "To enable Dynamic / Runtime Polymorphism so a base pointer invokes the derived class's overridden version",
+      "To make variables constant globally",
+      "To eliminate object destructors completely"
+    ],
+    "options_hi": [
+      "कंपाइल-टाइम मैक्रो हेतु",
+      "डायनेमिक/रनटाइम पॉलीमॉर्फिज्म हेतु, ताकि बेस पॉइंटर से व्युत्पन्न (Derived) क्लास का ओवरराइड मेथड चल सके",
+      "ग्लोबल स्थिरांक हेतु",
+      "डिस्ट्रक्टर हटाने हेतु"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Without `virtual`, C++ uses static early binding (calling base version); `virtual` triggers vtable/vptr late binding.",
+    "explanation_hi": "`virtual` कीवर्ड वर्चुअल टेबल (vtable) के माध्यम से रनटाइम पर सही Derived क्लास मेथड कॉल सुनिश्चित करता है।",
+    "shortcut_en": "Key Concept: To enable Dynamic / Runtime Polymorphism so a base pointer invokes the derived class's overridden version.",
+    "shortcut_hi": "मुख्य बिंदु: डायनेमिक/रनटाइम पॉलीमॉर्फिज्म हेतु, ताकि बेस पॉइंटर से व्युत्पन्न (Derived) क्लास का ओवरराइड मेथड चल सके।",
+    "formula_text": "B.C.A. — C++ & OOP — Virtual Function Runtime Polymorphism",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — C++ & OOP",
+    "topic_name": "Friend Function Access Rule",
+    "difficulty": "moderate",
+    "question_en": "Which statement accurately characterizes a C++ `friend` function declared inside a class?",
+    "question_hi": "C++ क्लास के भीतर घोषित `friend` फंक्शन के विषय में कौन सा कथन पूर्णतः सत्य है?",
+    "options_en": [
+      "It is a non-member function granted privileged access to private and protected members of that class",
+      "It is inherited automatically by every child subclass",
+      "It must be invoked strictly via the `this` pointer",
+      "Friendship is always mutual automatically between two classes"
+    ],
+    "options_hi": [
+      "यह क्लास का सदस्य न होते हुए भी क्लास के private और protected डेटा को एक्सेस कर सकता है",
+      "सभी चाइल्ड क्लास में इनहेरिट होता है",
+      "`this` पॉइंटर से चलता है",
+      "दोस्ती स्वतः दोनों ओर होती है"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Friendship is NOT inherited, NOT transitive, NOT reciprocal, and a friend function receives no implicit `this` pointer.",
+    "explanation_hi": "friend फंक्शन गैर-सदस्य होता है, इसमें `this` पॉइंटर नहीं होता, और यह इनहेरिट या पारस्परिक नहीं होता।",
+    "shortcut_en": "Key Concept: It is a non-member function granted privileged access to private and protected members of that class.",
+    "shortcut_hi": "मुख्य बिंदु: यह क्लास का सदस्य न होते हुए भी क्लास के private और protected डेटा को एक्सेस कर सकता है।",
+    "formula_text": "B.C.A. — C++ & OOP — Friend Function Access Rule",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "AVL Tree Balance Factor",
+    "difficulty": "moderate",
+    "question_en": "In a self-balancing AVL Binary Search Tree, the Balance Factor (`height(Left) − height(Right)`) of EVERY node must remain inside:",
+    "question_hi": "स्व-संतुलित AVL ट्री के प्रत्येक नोड का बैलेंस फैक्टर (`height(Left) − height(Right)`) किन मानों के बीच रहना अनिवार्य है?",
+    "options_en": [
+      "{0, 1, 2}",
+      "{-2, 0, +2}",
+      "{-Infinity, 0}",
+      "{-1, 0, +1}"
+    ],
+    "options_hi": [
+      "{0, 1, 2}",
+      "{-2, 0, +2}",
+      "{-Infinity, 0}",
+      "{-1, 0, +1}"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Whenever insertion/deletion pushes |BF| to 2, LL/RR/LR/RL tree rotations restore O(log n) height balance.",
+    "explanation_hi": "AVL ट्री में हर नोड का बैलेंस फैक्टर -1, 0 या +1 होना आवश्यक है; असंतुलन होने पर रोटेशन (LL, RR, LR, RL) किया जाता है।",
+    "shortcut_en": "Key Concept: {-1, 0, +1}.",
+    "shortcut_hi": "मुख्य बिंदु: {-1, 0, +1}।",
+    "formula_text": "B.C.A. — Data Structures — AVL Tree Balance Factor",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "Linked List Insertion Complexity",
+    "difficulty": "moderate",
+    "question_en": "Given a direct pointer to the `head` node of a Singly Linked List, inserting a new element right at the BEGINNING takes:",
+    "question_hi": "सिंगली लिंक्ड लिस्ट (Singly Linked List) के `head` पॉइंटर के ठीक आरंभ (Beginning) में नया नोड जोड़ने में कितना समय लगता है?",
+    "options_en": [
+      "O(n) traversal required",
+      "O(log n)",
+      "O(1) — Constant Time",
+      "O(n²)"
+    ],
+    "options_hi": [
+      "O(n)",
+      "O(log n)",
+      "O(1) — नियत समय",
+      "O(n²)"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Allocating node, pointing `newNode->next = head`, and updating `head = newNode` executes in O(1) without shifting elements like an array.",
+    "explanation_hi": "केवल दो पॉइंटर अपडेट करके लिंक्ड लिस्ट की शुरुआत में O(1) समय में नोड जुड़ जाता है (एरे में O(n) लगता है)।",
+    "shortcut_en": "Key Concept: O(1) — Constant Time.",
+    "shortcut_hi": "मुख्य बिंदु: O(1) — नियत समय।",
+    "formula_text": "B.C.A. — Data Structures — Linked List Insertion Complexity",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — C Programming",
+    "topic_name": "Dangling vs Memory Leak Pointer",
+    "difficulty": "moderate",
+    "question_en": "Calling `free(ptr);` in C without immediately setting `ptr = NULL;` leaves `ptr` still pointing at deallocated heap memory — creating a dangerous:",
+    "question_hi": "C में `free(ptr);` करने के बाद `ptr = NULL;` न करने पर वह मुक्त हो चुकी मेमोरी को दर्शाता रहता है — इसे क्या कहते हैं?",
+    "options_en": [
+      "Dangling Pointer",
+      "Void Generic Pointer",
+      "Null Reference Exception",
+      "Wild Macro Directive"
+    ],
+    "options_hi": [
+      "डैंगलिंग पॉइंटर (Dangling Pointer)",
+      "वॉयड पॉइंटर",
+      "नल अपवाद",
+      "वाइल्ड मैक्रो"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Freeing memory leaves a Dangling Pointer; losing the pointer reference BEFORE calling `free()` causes a Memory Leak.",
+    "explanation_hi": "मुक्त की गई मेमोरी की ओर संकेत करने वाला पॉइंटर डैंगलिंग पॉइंटर कहलाता है (जबकि मेमोरी फ्री किए बिना पॉइंटर खो देना मेमोरी लीक है)।",
+    "shortcut_en": "Key Concept: Dangling Pointer.",
+    "shortcut_hi": "मुख्य बिंदु: डैंगलिंग पॉइंटर (Dangling Pointer)।",
+    "formula_text": "B.C.A. — C Programming — Dangling vs Memory Leak Pointer",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "Dijkstra Algorithm Shortest Path",
+    "difficulty": "moderate",
+    "question_en": "Which classic graph algorithm computes single-source shortest paths using a greedy priority-queue strategy (valid when all edge weights are NON-NEGATIVE)?",
+    "question_hi": "सभी किनारे (Edge weights) गैर-ऋणात्मक होने पर एकल स्रोत से सबसे छोटा पथ खोजने वाला प्रसिद्ध लालची (Greedy) एल्गोरिद्म कौन सा है?",
+    "options_en": [
+      "Kruskal's MST Algorithm (Spanning Tree)",
+      "Dijkstra's Algorithm",
+      "Floyd-Warshall exclusively for unweighted",
+      "Bellman-Ford ONLY positive"
+    ],
+    "options_hi": [
+      "क्रुस्कल (MST)",
+      "डाइकस्ट्रा का एल्गोरिद्म (Dijkstra's Algorithm)",
+      "फ्लॉयड-वॉर्शल",
+      "बेलमैन-फोर्ड"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Dijkstra handles non-negative weights via Min-Heap; Bellman-Ford detects negative-weight cycles.",
+    "explanation_hi": "डाइकस्ट्रा एल्गोरिद्म गैर-ऋणात्मक भार वाले ग्राफ में सिंगल-सोर्स शॉर्टेस्ट पाथ निकालता है।",
+    "shortcut_en": "Key Concept: Dijkstra's Algorithm.",
+    "shortcut_hi": "मुख्य बिंदु: डाइकस्ट्रा का एल्गोरिद्म (Dijkstra's Algorithm)।",
+    "formula_text": "B.C.A. — Data Structures — Dijkstra Algorithm Shortest Path",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — C Programming",
+    "topic_name": "Union vs Struct Memory Size",
+    "difficulty": "moderate",
+    "question_en": "If a `struct` holds `char a; int b; double c;` (1, 4, 8 bytes) vs an identical `union`, how is the total memory size of the `union` determined?",
+    "question_hi": "C में `struct` के विपरीत एक `union` वेरिएबल को आवंटित की जाने वाली कुल मेमोरी का आकार किस प्रकार तय होता है?",
+    "options_en": [
+      "Sum of all members plus padding",
+      "Equal to the size of its LARGEST member (here 8 bytes for double), shared across all fields",
+      "Always 1 byte minimum",
+      "Double the sum of members"
+    ],
+    "options_hi": [
+      "सभी सदस्यों का योग",
+      "अपने सबसे बड़े सदस्य के आकार (यहाँ double = 8 बाइट्स) के बराबर, जिसे सभी सदस्य साझा करते हैं",
+      "सदैव 1 बाइट",
+      "योग का दोगुना"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Struct allocates separate memory per member (sum + alignment padding), whereas Union overlays all members starting at byte 0.",
+    "explanation_hi": "स्ट्रक्चर में हर सदस्य को अलग जगह मिलती है, जबकि यूनियन में सभी सदस्य सबसे बड़े सदस्य की साझा मेमोरी का उपयोग करते हैं।",
+    "shortcut_en": "Key Concept: Equal to the size of its LARGEST member (here 8 bytes for double), shared across all fields.",
+    "shortcut_hi": "मुख्य बिंदु: अपने सबसे बड़े सदस्य के आकार (यहाँ double = 8 बाइट्स) के बराबर, जिसे सभी सदस्य साझा करते हैं।",
+    "formula_text": "B.C.A. — C Programming — Union vs Struct Memory Size",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "Min-Heap Top Root Property",
+    "difficulty": "moderate",
+    "question_en": "In an array-backed Complete Binary Min-Heap with 0-based index `i`, where is the smallest element ALWAYS located and how are children indexed?",
+    "question_hi": "0-आधारित इंडेक्सिंग वाले मिन-हीप (Min-Heap) में सबसे छोटा तत्व सदैव कहाँ रहता है और इंडेक्स `i` के दोनों चाइल्ड इंडेक्स क्या होते हैं?",
+    "options_en": [
+      "Last leaf `arr[n-1]`; children at `i+1` and `i+2`",
+      "Root `arr[0]`; children at `i/2` only",
+      "Middle index `arr[n/2]`",
+      "Root `arr[0]`; children at `2i + 1` and `2i + 2`"
+    ],
+    "options_hi": [
+      "अंतिम पत्ती पर",
+      "केवल i/2 पर",
+      "मध्य इंडेक्स पर",
+      "रूट `arr[0]` पर; संतान `2i + 1` और `2i + 2` पर"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Min-Heap invariant keeps `parent <= children` everywhere, guaranteeing O(1) `findMin` at root and O(log n) `extractMin`.",
+    "explanation_hi": "Min-Heap में सबसे छोटा तत्व रूट `arr[0]` पर रहता है तथा `i` की संतानें `2i+1` व `2i+2` पर होती हैं।",
+    "shortcut_en": "Key Concept: Root `arr[0]`; children at `2i + 1` and `2i + 2`.",
+    "shortcut_hi": "मुख्य बिंदु: रूट `arr[0]` पर; संतान `2i + 1` और `2i + 2` पर।",
+    "formula_text": "B.C.A. — Data Structures — Min-Heap Top Root Property",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — C++ & OOP",
+    "topic_name": "Constructor Inheritance Order",
+    "difficulty": "moderate",
+    "question_en": "When creating an object of a `Derived` class inheriting from `Base` in C++, in which strict order are constructors and destructors invoked?",
+    "question_hi": "C++ में इनहेरिटेंस के अंतर्गत `Derived` क्लास का ऑब्जेक्ट बनाते व नष्ट करते समय कंस्ट्रक्टर व डिस्ट्रक्टर किस क्रम में चलते हैं?",
+    "options_en": [
+      "Constructors: Base then Derived; Destructors: Derived then Base (reverse)",
+      "Constructors: Derived then Base; Destructors: Derived then Base",
+      "Constructors: Base then Derived; Destructors: Base then Derived",
+      "Only Derived executes unless forced"
+    ],
+    "options_hi": [
+      "कंस्ट्रक्टर: पहले Base फिर Derived; डिस्ट्रक्टर: पहले Derived फिर Base (उल्टे क्रम में)",
+      "पहले Derived फिर Base",
+      "दोनों में समान क्रम",
+      "केवल Derived चलता है"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Foundation builds bottom-up (Base first -> Derived) and tears down cleanly top-down (Derived -> Base).",
+    "explanation_hi": "निर्माण (Constructor) आधार क्लास से शुरू होकर उप-क्लास तक होता है, और विनाश (Destructor) ठीक उल्टे क्रम में होता है।",
+    "shortcut_en": "Key Concept: Constructors: Base then Derived; Destructors: Derived then Base (reverse).",
+    "shortcut_hi": "मुख्य बिंदु: कंस्ट्रक्टर: पहले Base फिर Derived; डिस्ट्रक्टर: पहले Derived फिर Base (उल्टे क्रम में)।",
+    "formula_text": "B.C.A. — C++ & OOP — Constructor Inheritance Order",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "Hash Table Open Addressing Collision",
+    "difficulty": "moderate",
+    "question_en": "When two distinct keys hash to the exact same bucket index in a Hash Table, which technique resolves collisions inside the same array via `h(k, i) = (h(k) + i) mod m`?",
+    "question_hi": "हैश टेबल में दो कुंजियों का हैश इंडेक्स समान आने (Collision) पर `h(k, i) = (h(k) + i) mod m` सूत्र से अगले खाली स्थान की तलाश करने की विधि क्या कहलाती है?",
+    "options_en": [
+      "Separate Chaining Linked Lists",
+      "Radix Bucket Sorting",
+      "Linear Probing (Open Addressing)",
+      "Huffman Binary Coding"
+    ],
+    "options_hi": [
+      "सेपरेट चेनिंग",
+      "रेडिक्स सॉर्ट",
+      "लीनियर प्रोबिंग (Linear Probing)",
+      "हफमैन कोडिंग"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Linear probing inspects consecutive slots (+1, +2, ...) cleanly, though it can suffer primary clustering (addressed by quadratic probing or double hashing).",
+    "explanation_hi": "समान हैश इंडेक्स आने पर क्रमशः अगले खाली स्लॉट की जांच लीनियर प्रोबिंग कहलाती है।",
+    "shortcut_en": "Key Concept: Linear Probing (Open Addressing).",
+    "shortcut_hi": "मुख्य बिंदु: लीनियर प्रोबिंग (Linear Probing)।",
+    "formula_text": "B.C.A. — Data Structures — Hash Table Open Addressing Collision",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — C Programming",
+    "topic_name": "Macro Inline Side Effect Square",
+    "difficulty": "moderate",
+    "question_en": "Given `#define SQ(x) x * x`, what unexpected integer result does `SQ(2 + 3)` evaluate to in C preprocessor expansion?",
+    "question_hi": "C में `#define SQ(x) x * x` मैक्रो होने पर `SQ(2 + 3)` का मूल्यांकन करने पर अप्रत्याशित रूप से क्या मान प्राप्त होगा?",
+    "options_en": [
+      "25",
+      "11 (because 2 + 3 * 2 + 3 = 2 + 6 + 3)",
+      "10",
+      "36"
+    ],
+    "options_hi": [
+      "25",
+      "11 (क्योंकि टेक्स्ट प्रतिस्थापन से 2 + 3 * 2 + 3 बनेगा)",
+      "10",
+      "36"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Textual macro substitution without parentheses yields `2 + 3 * 2 + 3 = 11`, proving why safe macros wrap arguments: `#define SQ(x) ((x) * (x))`.",
+    "explanation_hi": "प्रीप्रोसेसर बिना कोष्ठक लगाए `2 + 3 * 2 + 3` विस्तार करता है, जिससे गुणन पहले होकर `2 + 6 + 3 = 11` मिलता है।",
+    "shortcut_en": "Key Concept: 11 (because 2 + 3 * 2 + 3 = 2 + 6 + 3).",
+    "shortcut_hi": "मुख्य बिंदु: 11 (क्योंकि टेक्स्ट प्रतिस्थापन से 2 + 3 * 2 + 3 बनेगा)।",
+    "formula_text": "B.C.A. — C Programming — Macro Inline Side Effect Square",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "Postorder Iterative / Tree Deletion",
+    "difficulty": "moderate",
+    "question_en": "Why must freeing all dynamically allocated nodes of a Binary Tree happen during Postorder Traversal rather than Preorder?",
+    "question_hi": "डायनेमिक बाइनरी ट्री के सभी नोड्स को मेमोरी से मुक्त (`free`) करने के लिए प्रीऑर्डर के बजाय पोस्टऑर्डर ट्रावर्सल का उपयोग क्यों किया जाता है?",
+    "options_en": [
+      "Postorder deletes the root first saving stack memory",
+      "Preorder runs infinitely on leaves",
+      "Children must be visited and freed BEFORE deleting the parent node that holds pointers to them",
+      "Postorder avoids visiting leaf nodes"
+    ],
+    "options_hi": [
+      "रूट पहले डिलीट होता है",
+      "प्रीऑर्डर अनंत चलता है",
+      "पेरेंट नोड (जिसमें चाइल्ड के पॉइंटर हैं) को नष्ट करने से पहले उसके दोनों चाइल्ड नोड सुरक्षित मुक्त हो जाते हैं",
+      "लीफ छोड़ देता है"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Deleting Left and Right subtrees first leaves the parent safely releasable without losing child pointers.",
+    "explanation_hi": "Left → Right → Root क्रम में पहले संतान नोड मुक्त होते हैं, फिर अंत में पेरेंट नोड सुरक्षित डिलीट होता है।",
+    "shortcut_en": "Key Concept: Children must be visited and freed BEFORE deleting the parent node that holds pointers to them.",
+    "shortcut_hi": "मुख्य बिंदु: पेरेंट नोड (जिसमें चाइल्ड के पॉइंटर हैं) को नष्ट करने से पहले उसके दोनों चाइल्ड नोड सुरक्षित मुक्त हो जाते हैं।",
+    "formula_text": "B.C.A. — Data Structures — Postorder Iterative / Tree Deletion",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — C++ & OOP",
+    "topic_name": "Abstract Class Pure Virtual",
+    "difficulty": "moderate",
+    "question_en": "What syntax inside a C++ class declares a Pure Virtual Function, turning the class into an Abstract Class that cannot be directly instantiated?",
+    "question_hi": "C++ में किस सिंटैक्स द्वारा किसी मेथड को Pure Virtual Function घोषित कर क्लास को Abstract बनाया जाता है?",
+    "options_en": [
+      "virtual void draw() = 0;",
+      "abstract void draw();",
+      "virtual void draw() = NULL;",
+      "void draw() override;"
+    ],
+    "options_hi": [
+      "virtual void draw() = 0;",
+      "abstract void draw();",
+      "virtual void draw() = NULL;",
+      "void draw() override;"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Appending `= 0;` makes a virtual function pure virtual; every concrete subclass must override it before instantiation.",
+    "explanation_hi": "`= 0;` लगाकर Pure Virtual Function घोषित करने से क्लास Abstract बन जाती है जिसका ऑब्जेक्ट नहीं बन सकता।",
+    "shortcut_en": "Key Concept: virtual void draw() = 0;.",
+    "shortcut_hi": "मुख्य बिंदु: virtual void draw() = 0;।",
+    "formula_text": "B.C.A. — C++ & OOP — Abstract Class Pure Virtual",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "Spanning Tree Edges Count",
+    "difficulty": "moderate",
+    "question_en": "Any valid Spanning Tree connecting a connected undirected graph with `V` vertices and `E` edges contains how many total edges without cycles?",
+    "question_hi": "`V` शीर्षों (Vertices) और `E` किनारों वाले किसी जुड़े हुए ग्राफ के प्रत्येक स्पैनिंग ट्री (Spanning Tree) में ठीक कितने किनारे होते हैं?",
+    "options_en": [
+      "V edges",
+      "E − V edges",
+      "V(V − 1)/2 edges",
+      "V − 1 edges"
+    ],
+    "options_hi": [
+      "V किनारे",
+      "E − V",
+      "V(V − 1)/2",
+      "V − 1 किनारे"
+    ],
+    "correct_option": 3,
+    "explanation_en": "A tree connecting N vertices minimally with zero cycles ALWAYS contains exactly V − 1 edges.",
+    "explanation_hi": "N नोड्स को बिना किसी चक्र (Cycle) के जोड़ने वाले स्पैनिंग ट्री में सदैव V − 1 किनारे होते हैं।",
+    "shortcut_en": "Key Concept: V − 1 edges.",
+    "shortcut_hi": "मुख्य बिंदु: V − 1 किनारे।",
+    "formula_text": "B.C.A. — Data Structures — Spanning Tree Edges Count",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — C Programming",
+    "topic_name": "Pass by Value vs Pointer Swap",
+    "difficulty": "moderate",
+    "question_en": "Why does `void swap(int a, int b)` fail to swap the caller's variables in C, whereas `void swap(int *a, int *b)` succeeds?",
+    "question_hi": "C में `void swap(int a, int b)` कॉल करने वाले के मूल वेरिएबल्स को क्यों नहीं बदल पाता जबकि `void swap(int *a, int *b)` बदल देता है?",
+    "options_en": [
+      "Local variables live inside read-only heap",
+      "C integers are strictly immutable constants",
+      "C uses Pass-by-Value (copying values into local parameters); passing pointers lets `*a`/`*b` mutate original memory addresses",
+      "Functions cannot return two values using pointers either"
+    ],
+    "options_hi": [
+      "लोकल रीड-ओनली होते हैं",
+      "int अपरिवर्तनीय है",
+      "C कॉल-बाय-वैल्यू का उपयोग करता है; पॉइंटर भेजने पर मूल मेमोरी पते के मान बदले जा सकते हैं",
+      "पॉइंटर भी नहीं बदलते"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Call-by-reference simulation via pointers passes memory addresses directly into the callee.",
+    "explanation_hi": "सामान्य तर्क में मान की प्रति (Copy) जाती है, जबकि पॉइंटर में मूल पता जाने से वास्तविक मान बदल जाता है।",
+    "shortcut_en": "Key Concept: C uses Pass-by-Value (copying values into local parameters); passing pointers lets `*a`/`*b` mutate original memory addresses.",
+    "shortcut_hi": "मुख्य बिंदु: C कॉल-बाय-वैल्यू का उपयोग करता है; पॉइंटर भेजने पर मूल मेमोरी पते के मान बदले जा सकते हैं।",
+    "formula_text": "B.C.A. — C Programming — Pass by Value vs Pointer Swap",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — C++ & OOP",
+    "topic_name": "Copy Constructor Reference Requirement",
+    "difficulty": "moderate",
+    "question_en": "Why MUST a user-defined C++ Copy Constructor take its parameter by reference (`MyClass(const MyClass &obj)`) instead of by value?",
+    "question_hi": "C++ में कॉपी कंस्ट्रक्टर का पैरामीटर वैल्यू की बजाय रेफरेंस (`const MyClass &obj`) के रूप में लेना क्यों अनिवार्य है?",
+    "options_en": [
+      "Passing by value would itself invoke the Copy Constructor recursively leading to infinite recursion / compiler error",
+      "References store integers inside GPU memory",
+      "Value parameters are banned in all C++ constructors",
+      "`const &` doubles runtime speed exclusively"
+    ],
+    "options_hi": [
+      "बाय-वैल्यू पास करने से कॉपी बनाते समय पुनः कॉपी कंस्ट्रक्टर कॉल होकर अनंत रिकर्शन बन जाएगा",
+      "रेफरेंस GPU में होता है",
+      "वैल्यू पैरामीटर प्रतिबंधित है",
+      "केवल गति दोगुनी होती है"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Pass-by-value copies the argument via the copy constructor itself, causing non-terminating calls.",
+    "explanation_hi": "पैरामीटर को बाय-वैल्यू पास करने पर कॉपी बनाते समय बार-बार वही कॉपी कंस्ट्रक्टर कॉल होता रहेगा।",
+    "shortcut_en": "Key Concept: Passing by value would itself invoke the Copy Constructor recursively leading to infinite recursion / compiler error.",
+    "shortcut_hi": "मुख्य बिंदु: बाय-वैल्यू पास करने से कॉपी बनाते समय पुनः कॉपी कंस्ट्रक्टर कॉल होकर अनंत रिकर्शन बन जाएगा।",
+    "formula_text": "B.C.A. — C++ & OOP — Copy Constructor Reference Requirement",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "Stable Sorting Algorithm Meaning",
+    "difficulty": "moderate",
+    "question_en": "In sorting records by a key (e.g., sorting students by Grade while preserving alphabetical sub-order), which classic O(n log n) algorithm is inherently STABLE?",
+    "question_hi": "यदि समान कुंजी वाले तत्वों का मूल सापेक्ष क्रम बना रहे (Stable Sort), तो कौन सा O(n log n) एल्गोरिद्म स्वाभाविक रूप से स्थिर (Stable) है?",
+    "options_en": [
+      "Heap Sort (Unstable)",
+      "Standard QuickSort (Unstable)",
+      "Selection Sort (Unstable in standard swap)",
+      "Merge Sort (Insertion & Bubble are also stable)"
+    ],
+    "options_hi": [
+      "हीप सॉर्ट (अस्थिर)",
+      "क्विकसॉर्ट (अस्थिर)",
+      "सिलेक्शन सॉर्ट",
+      "मर्ज सॉर्ट (Merge Sort)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Merge Sort breaks ties during merge via `left[i] <= right[j]` preserving original relative positions of equal keys.",
+    "explanation_hi": "मर्ज सॉर्ट समान कुंजियों के मूल क्रम को सुरक्षित रखता है, जबकि मानक QuickSort और HeapSort अस्थिर होते हैं।",
+    "shortcut_en": "Key Concept: Merge Sort (Insertion & Bubble are also stable).",
+    "shortcut_hi": "मुख्य बिंदु: मर्ज सॉर्ट (Merge Sort)।",
+    "formula_text": "B.C.A. — Data Structures — Stable Sorting Algorithm Meaning",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — C Programming",
+    "topic_name": "Operator Precedence Dereference Increment",
+    "difficulty": "moderate",
+    "question_en": "In C expression `*p++` where `p` is an `int*` pointer, how do postfix `++` and dereference `*` associate?",
+    "question_hi": "C व्यंजक `*p++` (जहाँ `p` एक `int*` पॉइंटर है) में पोस्टफिक्स `++` तथा `*` किस क्रम में कार्य करते हैं?",
+    "options_en": [
+      "Increments the pointed integer `*p` by 1 immediately",
+      "Evaluates as `*(p++)`: reads value at current `p`, then increments pointer `p` to the next int",
+      "Causes compile error because `*` outranks `++`",
+      "Subtracts 4 bytes from pointer address"
+    ],
+    "options_hi": [
+      "मान `*p` को 1 बढ़ाता है",
+      "`*(p++)` की भाँति: पहले वर्तमान `*p` मान पढ़ता है, फिर पॉइंटर `p` को अगले पते पर बढ़ाता है",
+      "कंपाइल त्रुटि देता है",
+      "पता 4 बाइट घटाता है"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Postfix `++` has higher precedence than unary `*`, returning the old address of `p` to `*` before incrementing `p`. To increment the pointed value, write `(*p)++`.",
+    "explanation_hi": "पोस्टफिक्स `++` की प्राथमिकता `*` से अधिक है, अतः पुराना पता डीरेफरेंस होता है और पॉइंटर `p` आगे बढ़ता है।",
+    "shortcut_en": "Key Concept: Evaluates as `*(p++)`: reads value at current `p`, then increments pointer `p` to the next int.",
+    "shortcut_hi": "मुख्य बिंदु: `*(p++)` की भाँति: पहले वर्तमान `*p` मान पढ़ता है, फिर पॉइंटर `p` को अगले पते पर बढ़ाता है।",
+    "formula_text": "B.C.A. — C Programming — Operator Precedence Dereference Increment",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "Recurrence Master Theorem Divide",
+    "difficulty": "hard",
+    "question_en": "Solving the Merge Sort divide-and-conquer recurrence `T(n) = 2T(n/2) + Θ(n)` via Case 2 of the Master Theorem yields:",
+    "question_hi": "मर्ज सॉर्ट के रिकरेंस समीकरण `T(n) = 2T(n/2) + Θ(n)` को मास्टर प्रमेय (Case 2) से हल करने पर क्या जटिलता आती है?",
+    "options_en": [
+      "Θ(n)",
+      "Θ(n²)",
+      "Θ(n log n)",
+      "Θ(log n)"
+    ],
+    "options_hi": [
+      "Θ(n)",
+      "Θ(n²)",
+      "Θ(n log n)",
+      "Θ(log n)"
+    ],
+    "correct_option": 2,
+    "explanation_en": "With a=2, b=2 -> `n^(log_2 2) = n^1 = n`, matching work f(n) = Θ(n) (Case 2) => Θ(n log n).",
+    "explanation_hi": "a=2, b=2 से n^(log₂2) = n आता है; f(n) से मेल खाने पर केस-2 द्वारा Θ(n log n) प्राप्त होता है।",
+    "shortcut_en": "Key Concept: Θ(n log n).",
+    "shortcut_hi": "मुख्य बिंदु: Θ(n log n)।",
+    "formula_text": "B.C.A. — Data Structures — Recurrence Master Theorem Divide",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "Kruskal vs Prim Union Find",
+    "difficulty": "hard",
+    "question_en": "To detect cycles cleanly in near-O(α(V)) time while adding sorted edges to a Minimum Spanning Tree, Kruskal's algorithm relies on which data structure?",
+    "question_hi": "न्यूनतम स्पैनिंग ट्री (MST) बनाते समय चक्र (Cycle) बनने से रोकने हेतु क्रुस्कल एल्गोरिद्म किस डेटा स्ट्रक्चर का उपयोग करता है?",
+    "options_en": [
+      "Disjoint Set Union (Union-Find with Path Compression & Union by Rank)",
+      "AVL Red-Black Tree",
+      "Suffix Automaton",
+      "Circular Doubly Queue"
+    ],
+    "options_hi": [
+      "डिसजॉइंट सेट यूनियन (Union-Find)",
+      "AVL ट्री",
+      "सफिक्स ऑटोमेटन",
+      "सर्कुलर क्यू"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Kruskal sorts E edges in O(E log E) and uses Find/Union to merge connected components safely in almost constant amortized time.",
+    "explanation_hi": "क्रुस्कल एल्गोरिद्म किनारों को सॉर्ट कर Union-Find द्वारा तेज़ी से घटकों को जोड़ता और चक्र रोकता है।",
+    "shortcut_en": "Key Concept: Disjoint Set Union (Union-Find with Path Compression & Union by Rank).",
+    "shortcut_hi": "मुख्य बिंदु: डिसजॉइंट सेट यूनियन (Union-Find)।",
+    "formula_text": "B.C.A. — Data Structures — Kruskal vs Prim Union Find",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "B-Tree Multiway Disk Indexing",
+    "difficulty": "hard",
+    "question_en": "Why do relational databases (MySQL/PostgreSQL) use B-Trees / B+-Trees rather than binary AVL/Red-Black trees for on-disk table indexes?",
+    "question_hi": "डेटाबेस इंडेक्सिंग (MySQL/PostgreSQL) के लिए बाइनरी AVL ट्री की बजाय B-Tree / B+-Tree का उपयोग क्यों किया जाता है?",
+    "options_en": [
+      "Binary trees cannot store sorted integers",
+      "B-Trees bypass RAM entirely executing inside SSD chips",
+      "B-Trees never require tree splits during inserts",
+      "High branching factor packs hundreds of keys per disk block/page, drastically shrinking tree height and slow Disk I/O seeks"
+    ],
+    "options_hi": [
+      "बाइनरी ट्री पूर्णांक नहीं रखता",
+      "RAM की जरूरत नहीं",
+      "स्प्लिट नहीं होता",
+      "उच्च ब्रांचिंग गुणक एक ही डिस्क ब्लॉक में सैकड़ों कुंजियाँ रखकर ट्री की ऊँचाई व धीमे डिस्क I/O को न्यूनतम कर देता है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Minimizing disk block reads (height ~3–4 for millions of rows) beats binary O(log₂ N) tree depth (~20–30 disk hops).",
+    "explanation_hi": "डिस्क पेज आकार के अनुरूप उच्च फैन-आउट रखने से ट्री की ऊँचाई केवल 3–4 स्तर रहती है जिससे डिस्क रीड तेज़ हो जाते हैं।",
+    "shortcut_en": "Key Concept: High branching factor packs hundreds of keys per disk block/page, drastically shrinking tree height and slow Disk I/O seeks.",
+    "shortcut_hi": "मुख्य बिंदु: उच्च ब्रांचिंग गुणक एक ही डिस्क ब्लॉक में सैकड़ों कुंजियाँ रखकर ट्री की ऊँचाई व धीमे डिस्क I/O को न्यूनतम कर देता है।",
+    "formula_text": "B.C.A. — Data Structures — B-Tree Multiway Disk Indexing",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — C Programming",
+    "topic_name": "Volatile Keyword Embedded Systems",
+    "difficulty": "hard",
+    "question_en": "In C/C++ hardware driver and embedded code, why is a memory-mapped register pointer declared with the `volatile` qualifier?",
+    "question_hi": "C/C++ एम्बेडेड सिस्टम व डिवाइस ड्राइवर कोड में हार्डवेयर रजिस्टर वेरिएबल के साथ `volatile` कीवर्ड क्यों लगाया जाता है?",
+    "options_en": [
+      "It stops compiler optimization from caching the variable in a CPU register, forcing a fresh memory read/write every access",
+      "It prevents multi-thread race conditions atomically like a mutex",
+      "It compresses integers to 4-bit nibbles",
+      "It encrypts stack pointers automatically"
+    ],
+    "options_hi": [
+      "यह कंपाइलर ऑप्टिमाइजेशन को मान कैश करने से रोकता है ताकि हर बार वास्तविक मेमोरी से ताजा मान पढ़ा/लिखा जाए",
+      "यह म्युटेक्स की तरह थ्रेड लॉक करता है",
+      "4-बिट में संपीड़ित करता है",
+      "पॉइंटर एन्क्रिप्ट करता है"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Hardware registers or ISR flags change asynchronously outside normal C control flow; `volatile` prevents dead-load optimization (note: it is NOT an atomic thread lock).",
+    "explanation_hi": "`volatile` कंपाइलर को बताता है कि वेरिएबल बाहर से बदल सकता है, अतः उसे ऑप्टिमाइज़ न करें (परंतु यह थ्रेड लॉक नहीं है)।",
+    "shortcut_en": "Key Concept: It stops compiler optimization from caching the variable in a CPU register, forcing a fresh memory read/write every access.",
+    "shortcut_hi": "मुख्य बिंदु: यह कंपाइलर ऑप्टिमाइजेशन को मान कैश करने से रोकता है ताकि हर बार वास्तविक मेमोरी से ताजा मान पढ़ा/लिखा जाए।",
+    "formula_text": "B.C.A. — C Programming — Volatile Keyword Embedded Systems",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — C++ & OOP",
+    "topic_name": "Diamond Problem Virtual Inheritance",
+    "difficulty": "hard",
+    "question_en": "When class D inherits from both B and C, and both B and C inherit from A (\"Diamond Problem\"), how does C++ avoid two duplicate copies of A inside D?",
+    "question_hi": "C++ मल्टीपल इनहेरिटेंस में \"डायमंड समस्या\" (एक ही आधार क्लास A की दो प्रतियाँ बनना) को किस कीवर्ड से हल किया जाता है?",
+    "options_en": [
+      "Static Inheritance (`static public A`)",
+      "Virtual Inheritance (`class B : virtual public A`)",
+      "Mutable Overriding",
+      "Explicit Namespace Aliasing"
+    ],
+    "options_hi": [
+      "स्टैटिक इनहेरिटेंस",
+      "वर्चुअल इनहेरिटेंस (`virtual public A`)",
+      "म्यूटेबल ओवरराइड",
+      "नेमस्पेस एलियस"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Virtual base inheritance guarantees only ONE shared subobject of A exists inside D, eliminating ambiguous member access.",
+    "explanation_hi": "B और C द्वारा A को `virtual public` रूप से इनहेरिट करने पर D में A की केवल एक साझा प्रति बनती है।",
+    "shortcut_en": "Key Concept: Virtual Inheritance (`class B : virtual public A`).",
+    "shortcut_hi": "मुख्य बिंदु: वर्चुअल इनहेरिटेंस (`virtual public A`)।",
+    "formula_text": "B.C.A. — C++ & OOP — Diamond Problem Virtual Inheritance",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "Topological Sort DAG Condition",
+    "difficulty": "hard",
+    "question_en": "A linear ordering of vertices (\"Topological Sort\") for scheduling prerequisite tasks exists for a directed graph IF AND ONLY IF the graph is:",
+    "question_hi": "कार्यों की निर्भरता (Prerequisites) क्रमबद्ध करने हेतु किसी निर्देशित ग्राफ का \"टोपोलॉजिकल सॉर्ट\" कब संभव होता है?",
+    "options_en": [
+      "An Undirected Complete Clique",
+      "A Bipartite Graph with negative weights",
+      "A Directed Acyclic Graph (DAG — zero directed cycles)",
+      "Any Eulerian Cycle graph"
+    ],
+    "options_hi": [
+      "पूर्ण अदिश ग्राफ",
+      "ऋणात्मक भार वाला",
+      "जब ग्राफ एक Directed Acyclic Graph (DAG — चक्र-रहित निर्देशित ग्राफ) हो",
+      "यूलर चक्र ग्राफ"
+    ],
+    "correct_option": 2,
+    "explanation_en": "If u→v→u forms a cycle, neither task can come first; Kahn's (in-degree 0 queue) or DFS detects cycles cleanly.",
+    "explanation_hi": "केवल चक्र-रहित निर्देशित ग्राफ (DAG) का ही टोपोलॉजिकल क्रम निकाला जा सकता है।",
+    "shortcut_en": "Key Concept: A Directed Acyclic Graph (DAG — zero directed cycles).",
+    "shortcut_hi": "मुख्य बिंदु: जब ग्राफ एक Directed Acyclic Graph (DAG — चक्र-रहित निर्देशित ग्राफ) हो।",
+    "formula_text": "B.C.A. — Data Structures — Topological Sort DAG Condition",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "Catalan Number Distinct BSTs",
+    "difficulty": "hard",
+    "question_en": "Given `n = 4` distinct ordered keys (`1, 2, 3, 4`), how many structurally distinct Binary Search Trees (Catalan number `C_4 = (2n)! / ((n+1)! n!)`) can be formed?",
+    "question_hi": "`n = 4` विभिन्न कुंजियों से संरचनात्मक रूप से कितने अलग-अलग बाइनरी सर्च ट्री (Catalan संख्या `C₄`) बनाए जा सकते हैं?",
+    "options_en": [
+      "5 distinct BSTs (`C_3`)",
+      "42 distinct BSTs (`C_5`)",
+      "24 distinct BSTs (`4!`)",
+      "14 distinct BSTs"
+    ],
+    "options_hi": [
+      "5 (`C₃`)",
+      "42 (`C₅`)",
+      "24 (`4!`)",
+      "14 भिन्न BST"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Catalan sequence: C_0=1, C_1=1, C_2=2, C_3=5, C_4 = 8! / (5! × 4!) = 40320 / (120 × 24) = 14.",
+    "explanation_hi": "कैटलन संख्या C₄ = (2×4)! / (5! × 4!) = 14 भिन्न बाइनरी सर्च ट्री बनते हैं।",
+    "shortcut_en": "Key Concept: 14 distinct BSTs.",
+    "shortcut_hi": "मुख्य बिंदु: 14 भिन्न BST।",
+    "formula_text": "B.C.A. — Data Structures — Catalan Number Distinct BSTs",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — C++ & OOP",
+    "topic_name": "Virtual Destructor Polymorphic Delete",
+    "difficulty": "hard",
+    "question_en": "Why is declaring a `virtual` Destructor critical in a C++ polymorphic base class whenever derived objects are deleted through a `Base*` pointer (`delete basePtr;`)?",
+    "question_hi": "C++ पॉलीमॉर्फिक बेस क्लास में `Base*` पॉइंटर के माध्यम से ऑब्जेक्ट डिलीट (`delete`) करते समय बेस क्लास में `virtual` डिस्ट्रक्टर क्यों आवश्यक है?",
+    "options_en": [
+      "Virtual destructors turn stack variables into heap automatically",
+      "Without a virtual destructor, `delete basePtr` invokes ONLY ~Base(), leaking resources held in Derived (~Derived never runs)",
+      "C++ fails compilation on any inheritance lacking virtual destructor",
+      "It allows constructors to be virtual too"
+    ],
+    "options_hi": [
+      "स्टैक को हीप बनाता है",
+      "बिना वर्चुअल डिस्ट्रक्टर के केवल ~Base() चलता है और ~Derived() न चलने से मेमोरी लीक / अपरिभाषित व्यवहार होता है",
+      "कंपाइल रोकता है",
+      "कंस्ट्रक्टर वर्चुअल बनता है"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Making `virtual ~Base() = default;` ensures dynamic dispatch triggers `~Derived()` first, followed cleanly by `~Base()`.",
+    "explanation_hi": "वर्चुअल डिस्ट्रक्टर सुनिश्चित करता है कि पहले उप-क्लास का `~Derived()` और फिर `~Base()` क्रमबद्ध ढंग से चले।",
+    "shortcut_en": "Key Concept: Without a virtual destructor, `delete basePtr` invokes ONLY ~Base(), leaking resources held in Derived (~Derived never runs).",
+    "shortcut_hi": "मुख्य बिंदु: बिना वर्चुअल डिस्ट्रक्टर के केवल ~Base() चलता है और ~Derived() न चलने से मेमोरी लीक / अपरिभाषित व्यवहार होता है।",
+    "formula_text": "B.C.A. — C++ & OOP — Virtual Destructor Polymorphic Delete",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "Floyd-Warshall All-Pairs Path",
+    "difficulty": "hard",
+    "question_en": "Which Dynamic Programming algorithm computes shortest paths between ALL pairs of vertices in a weighted graph (handling negative edges without negative cycles) in `O(V³)` time?",
+    "question_hi": "भारित ग्राफ में सभी शीर्ष-युग्मों (All-Pairs) के बीच सबसे छोटा पथ `O(V³)` समय में निकालने वाला डायनेमिक प्रोग्रामिंग एल्गोरिद्म कौन सा है?",
+    "options_en": [
+      "Floyd-Warshall Algorithm",
+      "Prim's Greedy Algorithm",
+      "Kahn's Indegree Algorithm",
+      "Rabin-Karp Rolling Hash"
+    ],
+    "options_hi": [
+      "फ्लॉयड-वॉर्शल एल्गोरिद्म (Floyd-Warshall)",
+      "प्रिम एल्गोरिद्म",
+      "काह्न एल्गोरिद्म",
+      "राबिन-कार्प"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Floyd-Warshall iteratively tests intermediate vertex `k` via `dist[i][j] = min(dist[i][j], dist[i][k] + dist[k][j])` in O(V³).",
+    "explanation_hi": "फ्लॉयड-वॉर्शल एल्गोरिद्म मध्यवर्ती नोड `k` के माध्यम से `O(V³)` में All-Pairs शॉर्टेस्ट पाथ निकालता है।",
+    "shortcut_en": "Key Concept: Floyd-Warshall Algorithm.",
+    "shortcut_hi": "मुख्य बिंदु: फ्लॉयड-वॉर्शल एल्गोरिद्म (Floyd-Warshall)।",
+    "formula_text": "B.C.A. — Data Structures — Floyd-Warshall All-Pairs Path",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — C Programming",
+    "topic_name": "Little Endian Byte Order Memory",
+    "difficulty": "hard",
+    "question_en": "When 32-bit hex integer `0x12345678` is stored on a typical x86 Little-Endian machine at base address `0x100`, which byte sits at the lowest address `0x100`?",
+    "question_hi": "सामान्य x86 लिटिल-एंडियन (Little-Endian) कंप्यूटर में 32-बिट संख्या `0x12345678` को पते `0x100` पर रखने पर सबसे छोटे पते `0x100` पर कौन सा बाइट संग्रहीत होगा?",
+    "options_en": [
+      "0x12 (Big-Endian: MSB first)",
+      "0x34",
+      "0x78 (Least Significant Byte first)",
+      "0x56"
+    ],
+    "options_hi": [
+      "0x12 (बिट-एंडियन में)",
+      "0x34",
+      "0x78 (सबसे कम महत्वपूर्ण बाइट पहले)",
+      "0x56"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Little-Endian places LSB (`0x78`) at lowest memory byte `0x100`, ascending to MSB (`0x12`) at `0x103`; Big-Endian (Network Byte Order) reverses it.",
+    "explanation_hi": "लिटिल-एंडियन प्रणाली में सबसे निचला बाइट (LSB = 0x78) सबसे छोटे मेमोरी पते पर रखा जाता है।",
+    "shortcut_en": "Key Concept: 0x78 (Least Significant Byte first).",
+    "shortcut_hi": "मुख्य बिंदु: 0x78 (सबसे कम महत्वपूर्ण बाइट पहले)।",
+    "formula_text": "B.C.A. — C Programming — Little Endian Byte Order Memory",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-cgl"
+    ]
+  }
+]

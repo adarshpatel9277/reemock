@@ -1,0 +1,1752 @@
+[
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number Series",
+    "topic_name": "Increasing Square Differences",
+    "difficulty": "easy",
+    "question_en": "Find the missing term in the series: 14, 15, 19, 28, 44, ?",
+    "question_hi": "निम्नलिखित श्रृंखला में प्रश्नचिह्न (?) के स्थान पर क्या आएगा: 14, 15, 19, 28, 44, ?",
+    "options_en": [
+      "69",
+      "60",
+      "72",
+      "64"
+    ],
+    "options_hi": [
+      "69",
+      "60",
+      "72",
+      "64"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Differences are consecutive squares: +1², +2², +3², +4² => next +5² = 44 + 25 = 69.",
+    "explanation_hi": "अंतर क्रमिक वर्ग हैं: +1, +4, +9, +16 => अगला +25 => 44 + 25 = 69।",
+    "shortcut_en": "Bank Quant: 69.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 69।",
+    "formula_text": "Number Series — Increasing Square Differences",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Approximation",
+    "topic_name": "Banking Simplification Expression",
+    "difficulty": "easy",
+    "question_en": "Evaluate the approximate value: 24.98% of 480 + (15.02)² = ?",
+    "question_hi": "लगभग मान ज्ञात कीजिए: 480 का 24.98% + (15.02)² = ?",
+    "options_en": [
+      "320",
+      "345",
+      "365",
+      "315"
+    ],
+    "options_hi": [
+      "320",
+      "345",
+      "365",
+      "315"
+    ],
+    "correct_option": 1,
+    "explanation_en": "25% of 480 + 15² = 120 + 225 = 345.",
+    "explanation_hi": "480 का 25% = 120; 15² = 225; योग = 345।",
+    "shortcut_en": "Bank Quant: 345.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 345।",
+    "formula_text": "Approximation — Banking Simplification Expression",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Quadratic Comparison",
+    "topic_name": "Roots Sign Trick Positive Neg",
+    "difficulty": "easy",
+    "question_en": "Compare Equations: I) x² - 9x + 20 = 0  and  II) y² - 6y + 8 = 0. Which relation holds between x and y?",
+    "question_hi": "समीकरण I) x² - 9x + 20 = 0 और II) y² - 6y + 8 = 0 में x और y के बीच क्या संबंध है?",
+    "options_en": [
+      "x > y",
+      "x < y",
+      "No relation can be established",
+      "x >= y"
+    ],
+    "options_hi": [
+      "x > y",
+      "x < y",
+      "कोई संबंध स्थापित नहीं किया जा सकता",
+      "x >= y"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Roots of I: x ∈ {4, 5}. Roots of II: y ∈ {2, 4}. Since 5 > 4, 2 and 4 = 4 > 2, x >= y holds universally.",
+    "explanation_hi": "x के मूल (4, 5) तथा y के मूल (2, 4) हैं; अतः प्रत्येक स्थिति में x >= y।",
+    "shortcut_en": "Bank Quant: x >= y.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: x >= y।",
+    "formula_text": "Quadratic Comparison — Roots Sign Trick Positive Neg",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Quadratic Comparison",
+    "topic_name": "Opposite Constant Sign Rule",
+    "difficulty": "easy",
+    "question_en": "Solve quickly: I) x² - 3x - 28 = 0  and  II) y² - 5y - 24 = 0. What relation holds between x and y?",
+    "question_hi": "तुलना करें: I) x² - 3x - 28 = 0 और II) y² - 5y - 24 = 0। x और y के बीच क्या संबंध है?",
+    "options_en": [
+      "No relation (x > y and x < y overlap)",
+      "x > y strictly",
+      "x < y strictly",
+      "x = y"
+    ],
+    "options_hi": [
+      "कोई संबंध नहीं (अनिश्चित)",
+      "x > y",
+      "x < y",
+      "x = y"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Constant terms are BOTH negative (-28, -24), guaranteeing one positive and one negative root in both equations (7,-4 vs 8,-3) => No relation!",
+    "explanation_hi": "जब दोनों द्विघात समीकरणों का अचर पद ऋणात्मक हो, तो दोनों में एक धनात्मक व एक ऋणात्मक मूल मिलता है — अतः सीधा उत्तर \"कोई संबंध नहीं\"!",
+    "shortcut_en": "Bank Quant: No relation (x > y and x < y overlap).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: कोई संबंध नहीं (अनिश्चित)।",
+    "formula_text": "Quadratic Comparison — Opposite Constant Sign Rule",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Average Speed",
+    "topic_name": "Equal Distance Harmonic Mean",
+    "difficulty": "easy",
+    "question_en": "A train covers a 120 km distance at 40 km/h and returns the same 120 km track at 60 km/h. Find the average speed for the entire round trip.",
+    "question_hi": "एक ट्रेन 120 km की दूरी 40 km/h से तय करती है और वही 120 km 60 km/h से वापस आती है। पूरी यात्रा की औसत चाल क्या है?",
+    "options_en": [
+      "50 km/h",
+      "48 km/h",
+      "45 km/h",
+      "52 km/h"
+    ],
+    "options_hi": [
+      "50 km/h",
+      "48 km/h",
+      "45 km/h",
+      "52 km/h"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Harmonic mean for equal legs: (2 × 40 × 60)/(40 + 60) = 4800 / 100 = 48 km/h.",
+    "explanation_hi": "समान दूरी के लिए औसत चाल = 2xy/(x+y) = (2×40×60)/100 = 48 km/h।",
+    "shortcut_en": "Bank Quant: 48 km/h.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 48 km/h।",
+    "formula_text": "Average Speed — Equal Distance Harmonic Mean",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Partnership",
+    "topic_name": "Time-Weighted Capital Profit Split",
+    "difficulty": "easy",
+    "question_en": "Aman invests ₹40,000 for 12 months and Rohan invests ₹60,000 for 6 months in a startup yielding ₹21,000 annual profit. Find Rohan's profit share.",
+    "question_hi": "अमन ने 12 महीने के लिए ₹40,000 तथा रोहन ने 6 महीने के लिए ₹60,000 निवेश किए। ₹21,000 के वार्षिक लाभ में रोहन का हिस्सा कितना होगा?",
+    "options_en": [
+      "₹12,000",
+      "₹10,500",
+      "₹9,000",
+      "₹7,000"
+    ],
+    "options_hi": [
+      "₹12,000",
+      "₹10,500",
+      "₹9,000",
+      "₹7,000"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Ratio = (40,000 × 12) : (60,000 × 6) = 48 : 36 = 4 : 3. Rohan's share = (3/7) × 21,000 = ₹9,000.",
+    "explanation_hi": "निवेश अनुपात = 48 : 36 = 4 : 3; रोहन = (3/7) × 21,000 = ₹9,000।",
+    "shortcut_en": "Bank Quant: ₹9,000.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: ₹9,000।",
+    "formula_text": "Partnership — Time-Weighted Capital Profit Split",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Percentage & Ratio",
+    "topic_name": "Election Two Candidates Margin",
+    "difficulty": "easy",
+    "question_en": "In a two-candidate union election where 100% of 8,000 votes are valid, the winner receives 57% of votes. By how many votes did the winner defeat the loser?",
+    "question_hi": "8,000 वैध मतों वाले चुनाव में विजेता को 57% मत मिले। उसने प्रतिद्वंद्वी को कितने मतों से हराया?",
+    "options_en": [
+      "1,200 votes",
+      "960 votes",
+      "4,560 votes",
+      "1,120 votes"
+    ],
+    "options_hi": [
+      "1,200 मत",
+      "960 मत",
+      "4,560 मत",
+      "1,120 मत"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Winner = 57%, Loser = 43% => Margin = 14% of 8,000 = 1,120 votes.",
+    "explanation_hi": "जीत का अंतर = (57% - 43%) = 8,000 का 14% = 1,120 मत।",
+    "shortcut_en": "Bank Quant: 1,120 votes.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 1,120 मत।",
+    "formula_text": "Percentage & Ratio — Election Two Candidates Margin",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Boats & Streams",
+    "topic_name": "Speed from Upstream Downstream",
+    "difficulty": "easy",
+    "question_en": "A motorboat rows 42 km downstream in 3 hours and 24 km upstream in 4 hours. Find the speed of the boat in still water.",
+    "question_hi": "एक नाव धारा के अनुकूल 42 km 3 घंटे में और धारा के प्रतिकूल 24 km 4 घंटे में जाती है। शांत जल में नाव की चाल ज्ञात करें।",
+    "options_en": [
+      "14 km/h",
+      "10 km/h",
+      "8 km/h",
+      "4 km/h"
+    ],
+    "options_hi": [
+      "14 km/h",
+      "10 km/h",
+      "8 km/h",
+      "4 km/h"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Downstream D = 42/3 = 14 km/h; Upstream U = 24/4 = 6 km/h. Still-water speed B = (14 + 6)/2 = 10 km/h.",
+    "explanation_hi": "अनुकूल = 14, प्रतिकूल = 6 => शांत जल में नाव = (14+6)/2 = 10 km/h।",
+    "shortcut_en": "Bank Quant: 10 km/h.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 10 km/h।",
+    "formula_text": "Boats & Streams — Speed from Upstream Downstream",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Ages",
+    "topic_name": "Sum & Ratio Five Years Later",
+    "difficulty": "easy",
+    "question_en": "Present ages of Priya and Kabir are in the ratio 4 : 5. Five years from now, the sum of their ages will be 55 years. What is Priya's present age?",
+    "question_hi": "प्रिया और कबीर की वर्तमान आयु का अनुपात 4 : 5 है। 5 वर्ष बाद उनकी आयु का योग 55 वर्ष होगा। प्रिया की वर्तमान आयु क्या है?",
+    "options_en": [
+      "20 years",
+      "25 years",
+      "16 years",
+      "24 years"
+    ],
+    "options_hi": [
+      "20 वर्ष",
+      "25 वर्ष",
+      "16 वर्ष",
+      "24 वर्ष"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Sum 5 yrs later = 55 => Present sum = 55 - 10 = 45 yrs. 9x = 45 => x = 5 => Priya = 4 × 5 = 20 years.",
+    "explanation_hi": "वर्तमान योग = 55 - 10 = 45; 9 भाग = 45 => प्रिया (4 भाग) = 20 वर्ष।",
+    "shortcut_en": "Bank Quant: 20 years.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 20 वर्ष।",
+    "formula_text": "Ages — Sum & Ratio Five Years Later",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration",
+    "topic_name": "Square Area from Diagonal",
+    "difficulty": "easy",
+    "question_en": "If the diagonal of a square garden measures 18√2 m, what is its total area?",
+    "question_hi": "यदि एक वर्गाकार बगीचे के विकर्ण की लंबाई 18√2 m है, तो उसका क्षेत्रफल क्या होगा?",
+    "options_en": [
+      "648 m²",
+      "162 m²",
+      "256 m²",
+      "324 m²"
+    ],
+    "options_hi": [
+      "648 m²",
+      "162 m²",
+      "256 m²",
+      "324 m²"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Area = d² / 2 = (18√2)² / 2 = (324 × 2) / 2 = 324 m² (side = 18 m).",
+    "explanation_hi": "वर्ग का क्षेत्रफल = d²/2 = (18√2)²/2 = 324 m²।",
+    "shortcut_en": "Bank Quant: 324 m².",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 324 m²।",
+    "formula_text": "Mensuration — Square Area from Diagonal",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Pipes & Cisterns",
+    "topic_name": "Two Inlet One Leak Fill Time",
+    "difficulty": "easy",
+    "question_en": "Pipe A fills a tank in 12 hours, Pipe B fills it in 15 hours, while an outlet drain C empties the full tank in 20 hours. If all three open together, how long does filling take?",
+    "question_hi": "पाइप A टंकी को 12 घंटे में, B 15 घंटे में भरता है और निकासी पाइप C 20 घंटे में खाली करता है। तीनों एक साथ खुलने पर टंकी कितने घंटे में भरेगी?",
+    "options_en": [
+      "12 hours",
+      "8 hours",
+      "10 hours",
+      "15 hours"
+    ],
+    "options_hi": [
+      "12 घंटे",
+      "8 घंटे",
+      "10 घंटे",
+      "15 घंटे"
+    ],
+    "correct_option": 2,
+    "explanation_en": "LCM capacity = 60 units. Rates: A(+5) + B(+4) - C(3) = +6 units/hr => Time = 60 / 6 = 10 hours.",
+    "explanation_hi": "कुल धारिता 60 मानने पर क्षमता = +5 + 4 - 3 = 6 इकाई/घंटा => समय = 60/6 = 10 घंटे।",
+    "shortcut_en": "Bank Quant: 10 hours.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 10 घंटे।",
+    "formula_text": "Pipes & Cisterns — Two Inlet One Leak Fill Time",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number Series",
+    "topic_name": "Multiplier Plus Constant Pattern",
+    "difficulty": "easy",
+    "question_en": "Find the missing number: 5, 11, 24, 51, 106, ?",
+    "question_hi": "लुप्त संख्या ज्ञात करें: 5, 11, 24, 51, 106, ?",
+    "options_en": [
+      "217",
+      "215",
+      "212",
+      "221"
+    ],
+    "options_hi": [
+      "217",
+      "215",
+      "212",
+      "221"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Rule: ×2 + 1, ×2 + 2, ×2 + 3, ×2 + 4 => next: 106 × 2 + 5 = 212 + 5 = 217.",
+    "explanation_hi": "पैटर्न: ×2+1, ×2+2, ×2+3, ×2+4 => 106×2 + 5 = 217।",
+    "shortcut_en": "Bank Quant: 217.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 217।",
+    "formula_text": "Number Series — Multiplier Plus Constant Pattern",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Simplification",
+    "topic_name": "Cube Root & Fraction BODMAS",
+    "difficulty": "easy",
+    "question_en": "Simplify: ∛1728 × √225 ÷ 18 = ?",
+    "question_hi": "सरल कीजिए: ∛1728 × √225 ÷ 18 = ?",
+    "options_en": [
+      "12",
+      "10",
+      "15",
+      "8"
+    ],
+    "options_hi": [
+      "12",
+      "10",
+      "15",
+      "8"
+    ],
+    "correct_option": 1,
+    "explanation_en": "∛1728 = 12, √225 = 15. Result = (12 × 15) / 18 = 180 / 18 = 10.",
+    "explanation_hi": "12 × 15 / 18 = 180 / 18 = 10।",
+    "shortcut_en": "Bank Quant: 10.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 10।",
+    "formula_text": "Simplification — Cube Root & Fraction BODMAS",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Ratio Mixing",
+    "topic_name": "Milk Water Dilution Addition",
+    "difficulty": "easy",
+    "question_en": "A 60-litre mixture has milk and water in the ratio 3 : 2. How many litres of pure water must be added to reverse the ratio to 2 : 3?",
+    "question_hi": "60 लीटर मिश्रण में दूध और पानी का अनुपात 3 : 2 है। इस अनुपात को उलटकर 2 : 3 करने के लिए कितना लीटर पानी मिलाना होगा?",
+    "options_en": [
+      "24 litres",
+      "30 litres",
+      "36 litres",
+      "18 litres"
+    ],
+    "options_hi": [
+      "24 लीटर",
+      "30 लीटर",
+      "36 लीटर",
+      "18 लीटर"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Initially Milk = 36 L, Water = 24 L. Milk stays 36 L (representing 2 parts => 1 part = 18 L). New Water = 3 × 18 = 54 L => Added = 54 - 24 = 30 L.",
+    "explanation_hi": "दूध = 36 L, पानी = 24 L; नए अनुपात 2:3 में 2 भाग = 36 => नया पानी (3 भाग) = 54 L => मिलाया गया पानी = 30 लीटर।",
+    "shortcut_en": "Bank Quant: 30 litres.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 30 लीटर।",
+    "formula_text": "Ratio Mixing — Milk Water Dilution Addition",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Profit & Loss",
+    "topic_name": "Marked Price Successive Discounts",
+    "difficulty": "easy",
+    "question_en": "An item is marked at ₹2,000 and sold after two successive discounts of 20% and 10%. Find its final selling price.",
+    "question_hi": "₹2,000 अंकित मूल्य वाली वस्तु को 20% और 10% की दो क्रमिक छूट के बाद बेचा गया। अंतिम विक्रय मूल्य ज्ञात कीजिए।",
+    "options_en": [
+      "₹1,400",
+      "₹1,500",
+      "₹1,360",
+      "₹1,440"
+    ],
+    "options_hi": [
+      "₹1,400",
+      "₹1,500",
+      "₹1,360",
+      "₹1,440"
+    ],
+    "correct_option": 3,
+    "explanation_en": "SP = 2,000 × 0.80 × 0.90 = 2,000 × 0.72 = ₹1,440.",
+    "explanation_hi": "विक्रय मूल्य = 2000 × 0.8 × 0.9 = ₹1,440।",
+    "shortcut_en": "Bank Quant: ₹1,440.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: ₹1,440।",
+    "formula_text": "Profit & Loss — Marked Price Successive Discounts",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Wrong Number Series",
+    "topic_name": "Banking PO Wrong Term Detection",
+    "difficulty": "moderate",
+    "question_en": "Find the WRONG number in the series: 8, 12, 21, 37, 63, 98, 147",
+    "question_hi": "निम्नलिखित श्रृंखला में गलत संख्या खोजिए: 8, 12, 21, 37, 63, 98, 147",
+    "options_en": [
+      "63",
+      "37",
+      "98",
+      "21"
+    ],
+    "options_hi": [
+      "63",
+      "37",
+      "98",
+      "21"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Differences should be squares: +4 (+2²), +9 (+3²), +16 (+4²), +25 (+5²) => 37 + 25 = 62 (NOT 63!), then 62 + 36 = 98, 98 + 49 = 147.",
+    "explanation_hi": "अंतर +4, +9, +16, +25, +36, +49 होने चाहिए; अतः 37 + 25 = 62 होना चाहिए था, न कि 63।",
+    "shortcut_en": "Bank Quant: 63.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 63।",
+    "formula_text": "Wrong Number Series — Banking PO Wrong Term Detection",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Wrong Number Series",
+    "topic_name": "Alternating Half-Step Multiplier",
+    "difficulty": "moderate",
+    "question_en": "Spot the WRONG number in the series: 12, 6, 6, 9, 18, 48, 135",
+    "question_hi": "श्रृंखला में गलत पद पहचानिए: 12, 6, 6, 9, 18, 48, 135",
+    "options_en": [
+      "18",
+      "9",
+      "48",
+      "135"
+    ],
+    "options_hi": [
+      "18",
+      "9",
+      "48",
+      "135"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Multipliers are ×0.5, ×1.0, ×1.5, ×2.0, ×2.5, ×3.0: 18 × 2.5 = 45 (NOT 48!), and 45 × 3 = 135.",
+    "explanation_hi": "गुणक क्रमशः ×0.5, ×1, ×1.5, ×2, ×2.5, ×3 हैं; 18 × 2.5 = 45 होना चाहिए था, 48 गलत है।",
+    "shortcut_en": "Bank Quant: 48.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 48।",
+    "formula_text": "Wrong Number Series — Alternating Half-Step Multiplier",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Quadratic Comparison",
+    "topic_name": "Scaled Leading Coefficient Roots",
+    "difficulty": "moderate",
+    "question_en": "Compare: I) 2x² - 11x + 15 = 0  and  II) 3y² - 13y + 12 = 0. Find the exact relation between x and y.",
+    "question_hi": "तुलना करें: I) 2x² - 11x + 15 = 0 और II) 3y² - 13y + 12 = 0। x और y के बीच क्या संबंध है?",
+    "options_en": [
+      "x >= y",
+      "No relation (x > y and x < y overlap)",
+      "x <= y",
+      "x > y"
+    ],
+    "options_hi": [
+      "x >= y",
+      "कोई संबंध नहीं",
+      "x <= y",
+      "x > y"
+    ],
+    "correct_option": 1,
+    "explanation_en": "I: 2x² - 6x - 5x + 15 = 0 => x ∈ {2.5, 3}. II: 3y² - 9y - 4y + 12 = 0 => y ∈ {4/3 ≈ 1.33, 3}? Wait check cleanly: 2.5 < 3 so wait: 2.5 > 1.33 yet 2.5 < 3! Overlap => No relation!",
+    "explanation_hi": "x के मूल {2.5, 3} और y के मूल {1.33, 3} हैं; चूँकि 2.5 < 3 तथा 3 > 1.33 है, अतः कोई संबंध नहीं।",
+    "shortcut_en": "Bank Quant: No relation (x > y and x < y overlap).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: कोई संबंध नहीं।",
+    "formula_text": "Quadratic Comparison — Scaled Leading Coefficient Roots",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Compound Interest",
+    "topic_name": "Three-Year CI SI Difference",
+    "difficulty": "moderate",
+    "question_en": "The difference between Compound Interest (compounded annually) and Simple Interest on a certain sum at 10% p.a. for 3 years is ₹279. Find the Principal.",
+    "question_hi": "10% वार्षिक ब्याज दर पर 3 वर्षों के लिए चक्रवृद्धि ब्याज (CI) और साधारण ब्याज (SI) का अंतर ₹279 है। मूलधन ज्ञात करें।",
+    "options_en": [
+      "₹10,000",
+      "₹8,500",
+      "₹9,000",
+      "₹9,500"
+    ],
+    "options_hi": [
+      "₹10,000",
+      "₹8,500",
+      "₹9,000",
+      "₹9,500"
+    ],
+    "correct_option": 2,
+    "explanation_en": "3-yr diff = P (r/100)² (3 + r/100) = P × (0.01) × (3.1) = 0.031 P = 279 => P = 279 / 0.031 = ₹9,000.",
+    "explanation_hi": "3 वर्ष अंतर = P(0.1)²(3 + 0.1) = 0.031 P = 279 => P = ₹9,000।",
+    "shortcut_en": "Bank Quant: ₹9,000.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: ₹9,000।",
+    "formula_text": "Compound Interest — Three-Year CI SI Difference",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mixture Replacement",
+    "topic_name": "Successive Draw Milk Replacement",
+    "difficulty": "moderate",
+    "question_en": "A vessel holds 80 litres of pure milk. 8 litres are drawn out and replaced with water, and this exact process is repeated ONCE more (2 operations total). How much milk remains?",
+    "question_hi": "एक बर्तन में 80 लीटर शुद्ध दूध है। 8 लीटर निकालकर पानी मिलाया जाता है और यह प्रक्रिया एक बार और दोहराई जाती है। अब बर्तन में कितना दूध बचा है?",
+    "options_en": [
+      "64.8 litres",
+      "64 litres",
+      "65.6 litres",
+      "60.4 litres"
+    ],
+    "options_hi": [
+      "64.8 लीटर",
+      "64 लीटर",
+      "65.6 लीटर",
+      "60.4 लीटर"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Milk left = 80 × (1 - 8/80)² = 80 × (0.9)² = 80 × 0.81 = 64.8 litres.",
+    "explanation_hi": "शेष दूध = 80 × (1 - 8/80)² = 80 × 0.81 = 64.8 लीटर।",
+    "shortcut_en": "Bank Quant: 64.8 litres.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 64.8 लीटर।",
+    "formula_text": "Mixture Replacement — Successive Draw Milk Replacement",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Alligation Profit",
+    "topic_name": "Weighted Average Selling Price Mix",
+    "difficulty": "moderate",
+    "question_en": "A grocer mixes rice costing ₹42/kg with rice costing ₹54/kg in the ratio 3 : 1 and sells the whole blend for ₹48/kg. What is his overall profit percentage?",
+    "question_hi": "एक दुकानदार ₹42/kg और ₹54/kg वाले चावल को 3 : 1 अनुपात में मिलाकर पूरे मिश्रण को ₹48/kg में बेचता है। कुल लाभ प्रतिशत ज्ञात करें।",
+    "options_en": [
+      "8.33%",
+      "5.00%",
+      "10.00%",
+      "6.67%"
+    ],
+    "options_hi": [
+      "8.33%",
+      "5.00%",
+      "10.00%",
+      "6.67%"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Weighted Cost CP = (42×3 + 54×1)/4 = 180/4 = ₹45/kg. Profit = (48 - 45)/45 × 100 = 3/45 × 100 = 6.67%.",
+    "explanation_hi": "मिश्रण का क्रय मूल्य = (126+54)/4 = ₹45/kg; लाभ = (3/45)×100 = 6.67%।",
+    "shortcut_en": "Bank Quant: 6.67%.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 6.67%।",
+    "formula_text": "Alligation Profit — Weighted Average Selling Price Mix",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Time & Work",
+    "topic_name": "Men Days Hours Chain Rule",
+    "difficulty": "moderate",
+    "question_en": "15 workers working 8 hours a day build a boundary wall in 18 days. How many days will 20 workers working 6 hours a day take to build a wall of the SAME size?",
+    "question_hi": "15 मजदूर प्रतिदिन 8 घंटे काम करके 18 दिन में एक दीवार बनाते हैं। 20 मजदूर प्रतिदिन 6 घंटे काम करके उसी आकार की दीवार कितने दिनों में बनाएंगे?",
+    "options_en": [
+      "15 days",
+      "24 days",
+      "18 days",
+      "20 days"
+    ],
+    "options_hi": [
+      "15 दिन",
+      "24 दिन",
+      "18 दिन",
+      "20 दिन"
+    ],
+    "correct_option": 2,
+    "explanation_en": "M1 D1 H1 = M2 D2 H2 => 15 × 18 × 8 = 20 × D2 × 6 => 2160 = 120 D2 => D2 = 18 days.",
+    "explanation_hi": "M1 D1 H1 = M2 D2 H2 से (15×18×8)/(20×6) = 18 दिन।",
+    "shortcut_en": "Bank Quant: 18 days.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 18 दिन।",
+    "formula_text": "Time & Work — Men Days Hours Chain Rule",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Trains & Relative Motion",
+    "topic_name": "Two Trains Crossing Opposite",
+    "difficulty": "moderate",
+    "question_en": "Train A (length 180 m, speed 54 km/h) and Train B (length 220 m, speed 36 km/h) travel on parallel tracks in OPPOSITE directions. In how many seconds do they completely cross each other?",
+    "question_hi": "180 m लंबी ट्रेन A (54 km/h) और 220 m लंबी ट्रेन B (36 km/h) समानांतर पटरियों पर विपरीत दिशाओं में चल रही हैं। वे एक-दूसरे को कितने सेकंड में पार करेंगी?",
+    "options_en": [
+      "16 seconds",
+      "20 seconds",
+      "12 seconds",
+      "24 seconds"
+    ],
+    "options_hi": [
+      "16 सेकंड",
+      "20 सेकंड",
+      "12 सेकंड",
+      "24 सेकंड"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Total length = 180 + 220 = 400 m. Relative speed = (54 + 36) × (5/18) = 25 m/s. Time = 400 / 25 = 16 seconds.",
+    "explanation_hi": "कुल दूरी = 400 m; सापेक्ष चाल = (54+36)×5/18 = 25 m/s => समय = 400/25 = 16 सेकंड।",
+    "shortcut_en": "Bank Quant: 16 seconds.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 16 सेकंड।",
+    "formula_text": "Trains & Relative Motion — Two Trains Crossing Opposite",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Permutation",
+    "topic_name": "Vowels Always Together Arrangement",
+    "difficulty": "moderate",
+    "question_en": "In how many distinct ways can the letters of the word \"BANKER\" be arranged so that all vowels always stay together as one unit?",
+    "question_hi": "शब्द \"BANKER\" के अक्षरों को कितने तरीकों से व्यवस्थित किया जा सकता है ताकि सभी स्वर (Vowels) हमेशा एक साथ रहें?",
+    "options_en": [
+      "720 ways",
+      "120 ways",
+      "480 ways",
+      "240 ways"
+    ],
+    "options_hi": [
+      "720 तरीके",
+      "120 तरीके",
+      "480 तरीके",
+      "240 तरीके"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Vowels = {A, E} (2 letters treated as 1 block) + 4 consonants {B, N, K, R} = 5 units -> 5! × 2! = 120 × 2 = 240.",
+    "explanation_hi": "2 स्वर (AE) को 1 इकाई मानने पर कुल 5 इकाइयाँ: 5! × 2! = 120 × 2 = 240 तरीके।",
+    "shortcut_en": "Bank Quant: 240 ways.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 240 तरीके।",
+    "formula_text": "Permutation — Vowels Always Together Arrangement",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Probability",
+    "topic_name": "Sum of Two Dice Prime",
+    "difficulty": "moderate",
+    "question_en": "Two fair six-sided dice are rolled simultaneously. What is the probability that the sum of the two top faces is 9?",
+    "question_hi": "दो निष्पक्ष पासे एक साथ फेंके जाते हैं। दोनों के ऊपरी फलकों का योग 9 आने की प्रायिकता क्या होगी?",
+    "options_en": [
+      "1/6",
+      "1/9",
+      "1/12",
+      "5/36"
+    ],
+    "options_hi": [
+      "1/6",
+      "1/9",
+      "1/12",
+      "5/36"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Total outcomes = 36. Favourable pairs summing to 9: (3,6), (4,5), (5,4), (6,3) = 4 outcomes => 4/36 = 1/9.",
+    "explanation_hi": "कुल परिणाम 36; योग 9 के अनुकूल युग्म (3,6),(4,5),(5,4),(6,3) = 4 => प्रायिकता = 4/36 = 1/9।",
+    "shortcut_en": "Bank Quant: 1/9.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 1/9।",
+    "formula_text": "Probability — Sum of Two Dice Prime",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Profit & Loss",
+    "topic_name": "Dishonest Dealer False Weight",
+    "difficulty": "moderate",
+    "question_en": "A shopkeeper promises to sell pulses at Cost Price yet uses an 800 g false weight instead of 1,000 g. Calculate his true percentage gain.",
+    "question_hi": "एक दुकानदार क्रय मूल्य पर दाल बेचने का दावा करता है किंतु 1,000 ग्राम के स्थान पर 800 ग्राम के नकली बाट का उपयोग करता है। उसका वास्तविक लाभ प्रतिशत क्या है?",
+    "options_en": [
+      "20%",
+      "16.67%",
+      "25%",
+      "30%"
+    ],
+    "options_hi": [
+      "20%",
+      "16.67%",
+      "25%",
+      "30%"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Profit = 200 g earned on actual 800 g delivered => (200 / 800) × 100 = 25%.",
+    "explanation_hi": "वास्तव में 800 ग्राम देकर 200 ग्राम बचाता है => लाभ % = (200/800) × 100 = 25%।",
+    "shortcut_en": "Bank Quant: 25%.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 25%।",
+    "formula_text": "Profit & Loss — Dishonest Dealer False Weight",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Data Sufficiency",
+    "topic_name": "Two Statements Circle Area Check",
+    "difficulty": "moderate",
+    "question_en": "Data Sufficiency — Question: What is the area of circle C? Statement I: Perimeter (circumference) of circle C is 44 cm. Statement II: Longest chord of circle C measures 14 cm.",
+    "question_hi": "डेटा पर्याप्तता — प्रश्न: वृत्त C का क्षेत्रफल क्या है? कथन I: वृत्त की परिधि 44 cm है। कथन II: वृत्त की सबसे लंबी जीवा 14 cm है।",
+    "options_en": [
+      "Either Statement I alone OR Statement II alone is sufficient",
+      "Statement I alone is sufficient, II is not",
+      "Both I and II together are needed",
+      "Even together both statements are insufficient"
+    ],
+    "options_hi": [
+      "या तो अकेला कथन I या अकेला कथन II पर्याप्त है",
+      "केवल कथन I पर्याप्त है",
+      "I और II दोनों एक साथ आवश्यक हैं",
+      "दोनों मिलाकर भी अपर्याप्त हैं"
+    ],
+    "correct_option": 0,
+    "explanation_en": "From I: 2πr = 44 gives r = 7 cm -> area known. From II: Longest chord = diameter = 14 gives r = 7 cm -> area known. Either alone suffices!",
+    "explanation_hi": "कथन I से परिधि द्वारा और कथन II से व्यास द्वारा त्रिज्या r = 7 cm स्वतंत्र रूप से निकलती है, अतः दोनों में से कोई एक पर्याप्त है।",
+    "shortcut_en": "Bank Quant: Either Statement I alone OR Statement II alone is sufficient.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: या तो अकेला कथन I या अकेला कथन II पर्याप्त है।",
+    "formula_text": "Data Sufficiency — Two Statements Circle Area Check",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Time & Work",
+    "topic_name": "Alternate Day Working Completion",
+    "difficulty": "moderate",
+    "question_en": "A can finish a task in 12 days and B in 18 days. They work on ALTERNATE days starting with A on Day 1. In how many days will the whole work finish?",
+    "question_hi": "A एक कार्य 12 दिन में और B 18 दिन में करता है। वे A से प्रारंभ करके बारी-बारी (Alternate days) काम करते हैं। पूरा कार्य कितने दिनों में समाप्त होगा?",
+    "options_en": [
+      "15 days",
+      "14½ days",
+      "13⅔ days",
+      "14⅓ days"
+    ],
+    "options_hi": [
+      "15 दिन",
+      "14½ दिन",
+      "13⅔ दिन",
+      "14⅓ दिन"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Total work = 36 units (A = 3/day, B = 2/day). 2-day cycle = 5 units. After 7 cycles (14 days) = 35 units done. Day 15 is A's turn for remaining 1 unit => 1/3 day. Total = 14⅓ days.",
+    "explanation_hi": "कुल कार्य 36; 2 दिन में 5 इकाई => 14 दिन में 35 इकाई। 15वें दिन A शेष 1 इकाई 1/3 दिन में करेगा => 14⅓ दिन।",
+    "shortcut_en": "Bank Quant: 14⅓ days.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 14⅓ दिन।",
+    "formula_text": "Time & Work — Alternate Day Working Completion",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Installments",
+    "topic_name": "Simple Annual Installment Due",
+    "difficulty": "moderate",
+    "question_en": "What equal annual installment will discharge a total debt of ₹3,240 due 3 years hence at 8% p.a. simple interest?",
+    "question_hi": "8% वार्षिक साधारण ब्याज की दर से 3 वर्ष बाद देय ₹3,240 के ऋण को चुकाने के लिए समान वार्षिक किस्त कितनी होगी?",
+    "options_en": [
+      "₹1,000",
+      "₹1,080",
+      "₹960",
+      "₹1,120"
+    ],
+    "options_hi": [
+      "₹1,000",
+      "₹1,080",
+      "₹960",
+      "₹1,120"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Let installment = ₹100. Payments yield: Year 1 earns 2 yrs SI (116) + Year 2 earns 1 yr SI (108) + Year 3 (100) = ₹324. Since 324 -> 3,240, installment = ₹1,000.",
+    "explanation_hi": "मान लें किस्त 100: (100+16) + (100+8) + 100 = 324 भाग = ₹3,240 => 100 भाग = ₹1,000।",
+    "shortcut_en": "Bank Quant: ₹1,000.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: ₹1,000।",
+    "formula_text": "Installments — Simple Annual Installment Due",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Average Age",
+    "topic_name": "Teacher Inclusion Shift Average",
+    "difficulty": "moderate",
+    "question_en": "Average age of 24 students is 15 years. When the class teacher's age is included, the average rises cleanly to 16 years. Find the teacher's age.",
+    "question_hi": "24 छात्रों की औसत आयु 15 वर्ष है। शिक्षक की आयु शामिल करने पर नया औसत 16 वर्ष हो जाता है। शिक्षक की आयु क्या है?",
+    "options_en": [
+      "39 years",
+      "40 years",
+      "38 years",
+      "42 years"
+    ],
+    "options_hi": [
+      "39 वर्ष",
+      "40 वर्ष",
+      "38 वर्ष",
+      "42 वर्ष"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Teacher brings new average (16) PLUS +1 yr boost for all 24 prior students: 16 + 24 = 40 years.",
+    "explanation_hi": "शिक्षक की आयु = नया औसत (16) + 24 छात्रों की 1-1 वर्ष वृद्धि = 40 वर्ष।",
+    "shortcut_en": "Bank Quant: 40 years.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 40 वर्ष।",
+    "formula_text": "Average Age — Teacher Inclusion Shift Average",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Geometry Mensuration",
+    "topic_name": "Circular Path Ring Area",
+    "difficulty": "moderate",
+    "question_en": "A circular fountain of radius 7 m is surrounded externally by a uniform stone walkway 7 m wide. Taking π = 22/7, find the area of the stone walkway alone.",
+    "question_hi": "7 m त्रिज्या वाले एक वृत्ताकार फव्वारे के चारों ओर बाहर 7 m चौड़ा पत्थर का रास्ता है। रास्ते का क्षेत्रफल (π = 22/7) ज्ञात करें।",
+    "options_en": [
+      "616 m²",
+      "308 m²",
+      "462 m²",
+      "154 m²"
+    ],
+    "options_hi": [
+      "616 m²",
+      "308 m²",
+      "462 m²",
+      "154 m²"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Outer R = 14 m, Inner r = 7 m. Area = (22/7)(14² - 7²) = (22/7)(196 - 49) = (22/7)(147) = 22 × 21 = 462 m².",
+    "explanation_hi": "रास्ते का क्षेत्रफल = π(R² - r²) = (22/7)(196 - 49) = 22 × 21 = 462 m²।",
+    "shortcut_en": "Bank Quant: 462 m².",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 462 m²।",
+    "formula_text": "Geometry Mensuration — Circular Path Ring Area",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Speed Math",
+    "topic_name": "Two Cars Meeting Midpoint Ratio",
+    "difficulty": "moderate",
+    "question_en": "Two stations P and Q are 450 km apart. Car X leaves P at 8:00 AM at 50 km/h and Car Y leaves Q at 9:00 AM at 70 km/h toward P. At what distance from P do they meet?",
+    "question_hi": "स्टेशन P और Q 450 km दूर हैं। कार X सुबह 8 बजे P से 50 km/h से और कार Y सुबह 9 बजे Q से 70 km/h से एक-दूसरे की ओर चलती हैं। वे P से कितनी दूरी पर मिलेंगी?",
+    "options_en": [
+      "250.00 km",
+      "233.33 km",
+      "187.50 km",
+      "216.67 km"
+    ],
+    "options_hi": [
+      "250.00 km",
+      "233.33 km",
+      "187.50 km",
+      "216.67 km"
+    ],
+    "correct_option": 3,
+    "explanation_en": "From 8 to 9 AM, X covers 50 km -> remaining 400 km. Relative speed = 120 km/h -> time = 400/120 = 10/3 hr. X extra = 50×(10/3) = 166.67 km => total from P = 50 + 166.67 = 216.67 km.",
+    "explanation_hi": "8 से 9 बजे तक X 50 km चलती है; शेष 400 km 120 km/h से 10/3 घंटे में तय होते हैं => P से कुल दूरी = 50 + 166.67 = 216.67 km।",
+    "shortcut_en": "Bank Quant: 216.67 km.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 216.67 km।",
+    "formula_text": "Speed Math — Two Cars Meeting Midpoint Ratio",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Data Interpretation Ratio",
+    "topic_name": "Income Expenditure Savings Shift",
+    "difficulty": "moderate",
+    "question_en": "Monthly incomes of A and B are in ratio 5 : 4 and expenditures in ratio 3 : 2. If each saves ₹8,000 monthly, find A's monthly income.",
+    "question_hi": "A और B की मासिक आय का अनुपात 5 : 4 और व्यय का अनुपात 3 : 2 है। यदि प्रत्येक प्रति माह ₹8,000 बचाता है, तो A की मासिक आय क्या है?",
+    "options_en": [
+      "₹16,000",
+      "₹20,000",
+      "₹24,000",
+      "₹25,000"
+    ],
+    "options_hi": [
+      "₹16,000",
+      "₹20,000",
+      "₹24,000",
+      "₹25,000"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Equal gap: 5 - 3 = 2 units and 4 - 2 = 2 units = ₹8,000 => 1 unit = ₹4,000 => A's income (5 units) = ₹20,000.",
+    "explanation_hi": "आय और व्यय के बीच अंतर समान 2 इकाई = ₹8,000 => 1 इकाई = ₹4,000 => A की आय (5 इकाई) = ₹20,000।",
+    "shortcut_en": "Bank Quant: ₹20,000.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: ₹20,000।",
+    "formula_text": "Data Interpretation Ratio — Income Expenditure Savings Shift",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Unit Digit Large Power Sum",
+    "difficulty": "moderate",
+    "question_en": "Find the units digit of the expression: 17²⁵ + 24¹⁹ + 36⁴⁰.",
+    "question_hi": "व्यंजक 17²⁵ + 24¹⁹ + 36⁴⁰ का इकाई अंक (Unit digit) ज्ञात कीजिए।",
+    "options_en": [
+      "7",
+      "5",
+      "9",
+      "3"
+    ],
+    "options_hi": [
+      "7",
+      "5",
+      "9",
+      "3"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Unit digits: 7^(25 mod 4 = 1) -> 7; 4^(odd 19) -> 4; 6^(any +int) -> 6. Sum = 7 + 4 + 6 = 17 -> units digit 7.",
+    "explanation_hi": "इकाई अंक: 7¹=7, 4^विषम=4, 6^n=6; योग = 7+4+6 = 17 => इकाई अंक 7।",
+    "shortcut_en": "Bank Quant: 7.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 7।",
+    "formula_text": "Number System — Unit Digit Large Power Sum",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Percentage & Discount",
+    "topic_name": "Successive Population Growth-Drop",
+    "difficulty": "moderate",
+    "question_en": "A town's population grew by 20% in Year 1 and then declined by 15% in Year 2. If initial population was 50,000, what is it after 2 years?",
+    "question_hi": "एक कस्बे की जनसंख्या पहले वर्ष 20% बढ़ी और दूसरे वर्ष 15% घट गई। यदि प्रारंभिक जनसंख्या 50,000 थी, तो 2 वर्ष बाद जनसंख्या कितनी होगी?",
+    "options_en": [
+      "52,500",
+      "49,500",
+      "51,000",
+      "50,500"
+    ],
+    "options_hi": [
+      "52,500",
+      "49,500",
+      "51,000",
+      "50,500"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Net factor = 1.20 × 0.85 = 1.02 (+2% net). 50,000 × 1.02 = 51,000.",
+    "explanation_hi": "50,000 × 1.20 × 0.85 = 50,000 × 1.02 = 51,000।",
+    "shortcut_en": "Bank Quant: 51,000.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 51,000।",
+    "formula_text": "Percentage & Discount — Successive Population Growth-Drop",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Quadratic Comparison",
+    "topic_name": "Decimal Root Comparison",
+    "difficulty": "moderate",
+    "question_en": "Solve both equations: I) x² = 196  and  II) y = √196. What relation holds between x and y?",
+    "question_hi": "तुलना करें: I) x² = 196 और II) y = √196। x और y के बीच क्या संबंध है?",
+    "options_en": [
+      "x = y strictly",
+      "x >= y",
+      "No relation",
+      "x <= y"
+    ],
+    "options_hi": [
+      "x = y",
+      "x >= y",
+      "कोई संबंध नहीं",
+      "x <= y"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Watch the classic Banking trap! x² = 196 gives TWO roots: +14 and -14. Meanwhile √196 denotes only principal positive +14. Hence x <= y!",
+    "explanation_hi": "बैंकिंग परीक्षा का प्रसिद्ध जाल: x² = 196 से x = +14 और -14 दोनों मिलते हैं, जबकि y = √196 केवल धनात्मक +14 होता है। अतः x <= y!",
+    "shortcut_en": "Bank Quant: x <= y.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: x <= y।",
+    "formula_text": "Quadratic Comparison — Decimal Root Comparison",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Partnership",
+    "topic_name": "Working Partner Salary Cut",
+    "difficulty": "moderate",
+    "question_en": "Karan and Arjun invest ₹30,000 and ₹50,000 respectively. Being an active manager, Karan receives 20% of the total profit of ₹40,000 before dividing the remainder in capital ratio. Find Karan's total receipt.",
+    "question_hi": "करण ₹30,000 और अर्जुन ₹50,000 लगाते हैं। सक्रिय भागीदार होने से ₹40,000 के कुल लाभ का 20% पहले करण को मिलता है और शेष पूंजी अनुपात में बंटता है। करण को कुल कितना मिलेगा?",
+    "options_en": [
+      "₹15,000",
+      "₹20,000",
+      "₹12,000",
+      "₹22,000"
+    ],
+    "options_hi": [
+      "₹15,000",
+      "₹20,000",
+      "₹12,000",
+      "₹22,000"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Manager fee = 20% of 40,000 = ₹8,000. Remaining ₹32,000 splits 3:5 -> Karan gets (3/8)×32,000 = ₹12,000. Total = 8,000 + 12,000 = ₹20,000.",
+    "explanation_hi": "प्रबंधन शुल्क = ₹8,000; शेष ₹32,000 का 3/8 हिस्सा = ₹12,000; कुल = ₹20,000।",
+    "shortcut_en": "Bank Quant: ₹20,000.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: ₹20,000।",
+    "formula_text": "Partnership — Working Partner Salary Cut",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Data Sufficiency",
+    "topic_name": "Two-Digit Number Reversal",
+    "difficulty": "moderate",
+    "question_en": "Data Sufficiency — Question: What is the two-digit positive integer N? Statement I: Sum of its two digits is 9. Statement II: Reversing the digits decreases the number by 27.",
+    "question_hi": "डेटा पर्याप्तता — प्रश्न: दो अंकों की संख्या N क्या है? कथन I: अंकों का योग 9 है। कथन II: अंक पलटने पर संख्या 27 कम हो जाती है।",
+    "options_en": [
+      "BOTH Statements I and II together are necessary and sufficient",
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Even both together cannot determine N uniquely"
+    ],
+    "options_hi": [
+      "कथन I और II दोनों एक साथ आवश्यक एवं पर्याप्त हैं",
+      "केवल कथन I पर्याप्त है",
+      "केवल कथन II पर्याप्त है",
+      "दोनों मिलाकर भी अपर्याप्त हैं"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Let N = 10a + b. From I: a + b = 9. From II: (10a + b) - (10b + a) = 27 => a - b = 3. Together a = 6, b = 3 => N = 63!",
+    "explanation_hi": "I से a+b = 9 तथा II से a-b = 3 मिलता है; दोनों को हल करने पर ही अद्वितीय संख्या N = 63 प्राप्त होती है।",
+    "shortcut_en": "Bank Quant: BOTH Statements I and II together are necessary and sufficient.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: कथन I और II दोनों एक साथ आवश्यक एवं पर्याप्त हैं।",
+    "formula_text": "Data Sufficiency — Two-Digit Number Reversal",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Compound Interest",
+    "topic_name": "Half-Yearly Compounding One Year",
+    "difficulty": "moderate",
+    "question_en": "Find the Compound Interest earned on ₹16,000 invested for 1 year at 10% p.a. compounded HALF-YEARLY.",
+    "question_hi": "₹16,000 पर 10% वार्षिक ब्याज दर से 1 वर्ष का छमाही (Half-yearly) संयोजित चक्रवृद्धि ब्याज क्या होगा?",
+    "options_en": [
+      "₹1,600",
+      "₹1,680",
+      "₹1,540",
+      "₹1,640"
+    ],
+    "options_hi": [
+      "₹1,600",
+      "₹1,680",
+      "₹1,540",
+      "₹1,640"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Rate per 6 months = 5%, n = 2 periods. Effective rate = 5 + 5 + (5×5)/100 = 10.25%. CI = 16,000 × 0.1025 = ₹1,640.",
+    "explanation_hi": "छमाही दर = 5%, 2 छमाही हेतु प्रभावी दर = 10.25% => ब्याज = 16,000 × 10.25% = ₹1,640।",
+    "shortcut_en": "Bank Quant: ₹1,640.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: ₹1,640।",
+    "formula_text": "Compound Interest — Half-Yearly Compounding One Year",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Probability",
+    "topic_name": "At Least One Defective Bulb",
+    "difficulty": "moderate",
+    "question_en": "A carton holds 8 good LED bulbs and 4 defective bulbs. If 2 bulbs are picked randomly without replacement, what is the probability that AT LEAST ONE is defective?",
+    "question_hi": "एक डिब्बे में 8 सही और 4 खराब LED बल्ब हैं। बिना प्रतिस्थापन के यादृच्छिक 2 बल्ब निकालने पर कम से कम एक खराब होने की प्रायिकता क्या है?",
+    "options_en": [
+      "14/33",
+      "19/33",
+      "11/33",
+      "2/3"
+    ],
+    "options_hi": [
+      "14/33",
+      "19/33",
+      "11/33",
+      "2/3"
+    ],
+    "correct_option": 1,
+    "explanation_en": "P(at least 1 bad) = 1 - P(both good) = 1 - C(8,2)/C(12,2) = 1 - 28/66 = 1 - 14/33 = 19/33.",
+    "explanation_hi": "प्रायिकता = 1 - C(8,2)/C(12,2) = 1 - 28/66 = 19/33।",
+    "shortcut_en": "Bank Quant: 19/33.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 19/33।",
+    "formula_text": "Probability — At Least One Defective Bulb",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Variable Series",
+    "topic_name": "Double-Layer Cube Plus One",
+    "difficulty": "hard",
+    "question_en": "Find the missing term in the PO Mains series: 11, 20, 48, 113, 239, ?",
+    "question_hi": "PO Mains स्तर की इस श्रृंखला में अगला पद ज्ञात कीजिए: 11, 20, 48, 113, 239, ?",
+    "options_en": [
+      "442",
+      "468",
+      "456",
+      "425"
+    ],
+    "options_hi": [
+      "442",
+      "468",
+      "456",
+      "425"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Differences: +9 (2³+1), +28 (3³+1), +65 (4³+1), +126 (5³+1) => next +(6³ + 1) = 239 + 217 = 456.",
+    "explanation_hi": "अंतर (n³ + 1) हैं: +9, +28, +65, +126 => अगला +(6³+1) = +217 => 239 + 217 = 456।",
+    "shortcut_en": "Bank Quant: 456.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 456।",
+    "formula_text": "Variable Series — Double-Layer Cube Plus One",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Profit & Loss",
+    "topic_name": "Cost Shift Counterfactual Profit",
+    "difficulty": "hard",
+    "question_en": "A merchant sells a watch at 15% profit. Had he bought it for 10% LESS and sold it for ₹44 MORE, he would have gained 40%. Find the original Cost Price.",
+    "question_hi": "एक व्यापारी घड़ी को 15% लाभ पर बेचता है। यदि उसने इसे 10% कम में खरीदा होता और ₹44 अधिक में बेचा होता, तो उसे 40% लाभ होता। मूल क्रय मूल्य ज्ञात करें।",
+    "options_en": [
+      "₹400",
+      "₹350",
+      "₹500",
+      "₹450"
+    ],
+    "options_hi": [
+      "₹400",
+      "₹350",
+      "₹500",
+      "₹450"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Let original CP = 100x -> SP1 = 115x. New CP2 = 90x -> 40% profit gives SP2 = 90x × 1.4 = 126x. Gap 126x - 115x = 11x = ₹44 => x = 4 => CP = ₹400.",
+    "explanation_hi": "माना मूल CP = 100x, SP1 = 115x; नया CP = 90x पर 40% लाभ से SP2 = 126x; अंतर 11x = 44 => x = 4 => CP = ₹400।",
+    "shortcut_en": "Bank Quant: ₹400.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: ₹400।",
+    "formula_text": "Profit & Loss — Cost Shift Counterfactual Profit",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Time Work Efficiency",
+    "topic_name": "Leaving Before Completion Shift",
+    "difficulty": "hard",
+    "question_en": "P, Q, and R alone complete a project in 18, 24, and 36 days respectively. All three start together, P leaves after 4 days, and Q leaves 3 days BEFORE completion. Total days taken:",
+    "question_hi": "P, Q और R किसी कार्य को क्रमशः 18, 24 और 36 दिन में पूरा करते हैं। तीनों साथ शुरू करते हैं; P 4 दिन बाद और Q काम खत्म होने से 3 दिन पहले छोड़ देता है। कुल कितने दिन लगे?",
+    "options_en": [
+      "10 days",
+      "14 days",
+      "13 days",
+      "11 days"
+    ],
+    "options_hi": [
+      "10 दिन",
+      "14 दिन",
+      "13 दिन",
+      "11 दिन"
+    ],
+    "correct_option": 2,
+    "explanation_en": "LCM work = 72 units (rates P=4, Q=3, R=2). Let total days = T: 4(4) + 3(T - 3) + 2T = 72 => 16 + 3T - 9 + 2T = 72 => 5T = 65 => T = 13 days.",
+    "explanation_hi": "कुल कार्य 72 (P=4, Q=3, R=2): 4×4 + 3(T-3) + 2T = 72 => 5T = 65 => T = 13 दिन।",
+    "shortcut_en": "Bank Quant: 13 days.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 13 दिन।",
+    "formula_text": "Time Work Efficiency — Leaving Before Completion Shift",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Time Speed Distance",
+    "topic_name": "Escalator Walking Steps Count",
+    "difficulty": "hard",
+    "question_en": "A man rows 30 km upstream and 44 km downstream in 10 hours; he also rows 40 km upstream and 55 km downstream in 13 hours. Find the speed of the boat in still water.",
+    "question_hi": "एक व्यक्ति 30 km प्रतिकूल तथा 44 km अनुकूल 10 घंटे में तय करता है; तथा 40 km प्रतिकूल और 55 km अनुकूल 13 घंटे में। शांत जल में नाव की चाल क्या है?",
+    "options_en": [
+      "6 km/h",
+      "11 km/h",
+      "8 km/h",
+      "5 km/h"
+    ],
+    "options_hi": [
+      "6 km/h",
+      "11 km/h",
+      "8 km/h",
+      "5 km/h"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Using common factors: Downstream D = 11 km/h (44/11=4, 55/11=5) and Upstream U = 5 km/h (30/5=6, 40/5=8): 6+4=10 hr, 8+5=13 hr! Boat = (11+5)/2 = 8 km/h.",
+    "explanation_hi": "D = 11 km/h और U = 5 km/h रखने पर 30/5 + 44/11 = 10 व 40/5 + 55/11 = 13 सटीक संतुलित हैं; अतः शांत जल चाल = (11+5)/2 = 8 km/h।",
+    "shortcut_en": "Bank Quant: 8 km/h.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 8 km/h।",
+    "formula_text": "Time Speed Distance — Escalator Walking Steps Count",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Quadratic Higher Order",
+    "topic_name": "Cubic vs Square Root Inequality",
+    "difficulty": "hard",
+    "question_en": "Solve Equations: I) x³ = 1,728  and  II) y² - 23y + 132 = 0. Identify the exact relation between x and y.",
+    "question_hi": "समीकरण I) x³ = 1,728 और II) y² - 23y + 132 = 0 के मूलों की तुलना करें।",
+    "options_en": [
+      "x >= y",
+      "x > y",
+      "x <= y",
+      "No relation"
+    ],
+    "options_hi": [
+      "x >= y",
+      "x > y",
+      "x <= y",
+      "कोई संबंध नहीं"
+    ],
+    "correct_option": 0,
+    "explanation_en": "x³ = 1728 gives unique real root x = 12 (odd power!). Factoring II: (y - 11)(y - 12) = 0 => y ∈ {11, 12}. Thus x >= y!",
+    "explanation_hi": "विषम घात होने से x = +12 (केवल धनात्मक), जबकि y के मूल 11 व 12 हैं; अतः x >= y।",
+    "shortcut_en": "Bank Quant: x >= y.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: x >= y।",
+    "formula_text": "Quadratic Higher Order — Cubic vs Square Root Inequality",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Combinatorics",
+    "topic_name": "Committee with At Least 2 Women",
+    "difficulty": "hard",
+    "question_en": "From a pool of 6 men and 4 women, a 4-member banking task force must be formed containing AT LEAST 2 women. How many distinct committees are possible?",
+    "question_hi": "6 पुरुषों और 4 महिलाओं में से 4 सदस्यों की एक समिति बनानी है जिसमें कम से कम 2 महिलाएं अवश्य हों। ऐसी कितनी समितियाँ बन सकती हैं?",
+    "options_en": [
+      "90 committees",
+      "115 committees",
+      "120 committees",
+      "135 committees"
+    ],
+    "options_hi": [
+      "90 समितियाँ",
+      "115 समितियाँ",
+      "120 समितियाँ",
+      "135 समितियाँ"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Cases (W,M): (2W,2M) = C(4,2)×C(6,2) = 6×15 = 90; (3W,1M) = 4×6 = 24; (4W,0M) = 1. Total = 90 + 24 + 1 = 115.",
+    "explanation_hi": "संभावनाएं: (2W,2M)=6×15=90, (3W,1M)=4×6=24, (4W,0M)=1; कुल = 115।",
+    "shortcut_en": "Bank Quant: 115 committees.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 115 समितियाँ।",
+    "formula_text": "Combinatorics — Committee with At Least 2 Women",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Compound Interest Ratio",
+    "topic_name": "Installment Equal Two Years CI",
+    "difficulty": "hard",
+    "question_en": "A loan of ₹6,800 is repaid in two equal annual installments at 12.5% p.a. compound interest. Find the value of each annual installment.",
+    "question_hi": "₹6,800 का ऋण 12.5% वार्षिक चक्रवृद्धि ब्याज दर पर दो समान वार्षिक किस्तों में चुकाया जाता है। प्रत्येक किस्त कितनी होगी?",
+    "options_en": [
+      "₹4,000",
+      "₹4,200",
+      "₹3,950",
+      "₹4,050"
+    ],
+    "options_hi": [
+      "₹4,000",
+      "₹4,200",
+      "₹3,950",
+      "₹4,050"
+    ],
+    "correct_option": 3,
+    "explanation_en": "12.5% = 1/8 => Year 1: 8->9 (scale ×9 => 72->81); Year 2: 64->81. Total Principal parts = 72 + 64 = 136 parts = ₹6,800 => 1 part = ₹50 => Installment (81 parts) = 81 × 50 = ₹4,050.",
+    "explanation_hi": "12.5% = 1/8 => 72:81 और 64:81; कुल मूलधन 136 भाग = ₹6,800 (1 भाग = ₹50) => किस्त (81 भाग) = ₹4,050।",
+    "shortcut_en": "Bank Quant: ₹4,050.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: ₹4,050।",
+    "formula_text": "Compound Interest Ratio — Installment Equal Two Years CI",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Hollow Spherical Shell Volume",
+    "difficulty": "hard",
+    "question_en": "A hollow hemispherical copper bowl has inner radius 3 cm and thickness 3 cm (outer radius 6 cm). Taking π = 22/7, find the volume of copper used (nearest integer cm³? Let us express cleanly in π!). What is the metal volume in terms of π?",
+    "question_hi": "3 cm आंतरिक त्रिज्या और 6 cm बाहरी त्रिज्या वाले एक खोखले अर्धगोलाकार कटोरे में प्रयुक्त धातु का आयतन π के पदों में ज्ञात कीजिए।",
+    "options_en": [
+      "252π cm³",
+      "144π cm³",
+      "126π cm³",
+      "108π cm³"
+    ],
+    "options_hi": [
+      "252π cm³",
+      "144π cm³",
+      "126π cm³",
+      "108π cm³"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Hemisphere Shell Volume = (2/3)π(R³ - r³) = (2/3)π(216 - 27) = (2/3)π(189) = 126π cm³.",
+    "explanation_hi": "अर्धगोलाकार खोल का आयतन = (2/3)π(6³ - 3³) = (2/3)π(189) = 126π cm³।",
+    "shortcut_en": "Bank Quant: 126π cm³.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 126π cm³।",
+    "formula_text": "Mensuration 3D — Hollow Spherical Shell Volume",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Weighted Mixture",
+    "topic_name": "Pure Wine Alcohol Replacement Percent",
+    "difficulty": "hard",
+    "question_en": "Vessel A contains 40 L milk+water (75% milk), and Vessel B contains 60 L milk+water (50% milk). Both are poured into Vessel C along with 20 L pure water. Find final milk percentage in Vessel C.",
+    "question_hi": "बर्तन A में 40 L मिश्रण (75% दूध) और बर्तन B में 60 L मिश्रण (50% दूध) है। दोनों को बर्तन C में 20 L शुद्ध पानी के साथ मिलाया जाता है। अंतिम मिश्रण में दूध का प्रतिशत कितना होगा?",
+    "options_en": [
+      "55%",
+      "50%",
+      "45%",
+      "60%"
+    ],
+    "options_hi": [
+      "55%",
+      "50%",
+      "45%",
+      "60%"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Milk = 0.75(40) + 0.50(60) = 30 + 30 = 60 L. Total Volume = 40 + 60 + 20 = 120 L => Milk % = (60/120)×100 = 50%.",
+    "explanation_hi": "कुल दूध = 30 + 30 = 60 L; कुल आयतन = 40+60+20 = 120 L => दूध % = 50%।",
+    "shortcut_en": "Bank Quant: 50%.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 50%।",
+    "formula_text": "Weighted Mixture — Pure Wine Alcohol Replacement Percent",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Banking Quant & Speed Math",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Data Sufficiency 3-Statement",
+    "topic_name": "Cost Price Three-Statement Check",
+    "difficulty": "hard",
+    "question_en": "What is the Cost Price of a laptop? Statement I: Marked 40% above CP. Statement II: Sold at 20% discount for ₹44,800. Which minimal combination suffices?",
+    "question_hi": "लैपटॉप का क्रय मूल्य क्या है? कथन I: क्रय मूल्य से 40% अधिक अंकित। कथन II: 20% छूट के बाद ₹44,800 में बेचा गया। न्यूनतम क्या आवश्यक है?",
+    "options_en": [
+      "Statement II alone is sufficient",
+      "Statement I alone is sufficient",
+      "Even together CP cannot be determined",
+      "BOTH Statements I and II together are required"
+    ],
+    "options_hi": [
+      "केवल कथन II पर्याप्त है",
+      "केवल कथन I पर्याप्त है",
+      "दोनों मिलाकर भी असंभव है",
+      "कथन I और II दोनों एक साथ आवश्यक हैं"
+    ],
+    "correct_option": 3,
+    "explanation_en": "From II: MP = 44,800 / 0.8 = ₹56,000. From I: CP = 56,000 / 1.4 = ₹40,000. Together they determine CP uniquely!",
+    "explanation_hi": "II से अंकित मूल्य ₹56,000 और I से क्रय मूल्य ₹40,000 ज्ञात होता है — अतः दोनों कथन अनिवार्य हैं।",
+    "shortcut_en": "Bank Quant: BOTH Statements I and II together are required.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: कथन I और II दोनों एक साथ आवश्यक हैं।",
+    "formula_text": "Data Sufficiency 3-Statement — Cost Price Three-Statement Check",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  }
+]

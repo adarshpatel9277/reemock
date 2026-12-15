@@ -1,0 +1,1702 @@
+[
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Cell Biology",
+    "topic_name": "Eukaryotic Ribosome Subunits",
+    "difficulty": "easy",
+    "question_en": "Eukaryotic 80S cytoplasmic ribosomes dissociate into which two unequal subunits during protein synthesis?",
+    "question_hi": "यूकैरियोटिक कोशिकाओं में 80S राइबोसोम प्रोटीन संश्लेषण के दौरान किन दो उप-इकाइयों में विभाजित होते हैं?",
+    "options_en": [
+      "50S and 30S",
+      "60S and 40S",
+      "60S and 20S",
+      "70S and 10S"
+    ],
+    "options_hi": [
+      "50S और 30S",
+      "60S और 40S",
+      "60S और 20S",
+      "70S और 10S"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Svedberg (S) sedimentation coefficients are not additive because they reflect shape and density; 80S = 60S + 40S (prokaryotic 70S = 50S + 30S).",
+    "explanation_hi": "यूकैरियोटिक 80S राइबोसोम 60S व 40S से बनते हैं (जबकि प्रोकैरियोटिक 70S राइबोसोम 50S व 30S से बनते हैं)।",
+    "shortcut_en": "Bio Principle: 60S and 40S.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 60S और 40S।",
+    "formula_text": "Cell Biology — Eukaryotic Ribosome Subunits",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Cell Cycle",
+    "topic_name": "DNA Replication Phase",
+    "difficulty": "easy",
+    "question_en": "During the eukaryotic cell cycle interphase, DNA content doubles cleanly from 2C to 4C while chromosome number remains constant in the:",
+    "question_hi": "कोशिका चक्र की अंतरावस्था (Interphase) के किस चरण में DNA की मात्रा 2C से दोगुनी होकर 4C हो जाती है, जबकि गुणसूत्र संख्या अपरिवर्तित रहती है?",
+    "options_en": [
+      "G1 phase",
+      "G2 phase",
+      "M phase (Anaphase)",
+      "S phase (Synthesis phase)"
+    ],
+    "options_hi": [
+      "G1 प्रावस्था",
+      "G2 प्रावस्था",
+      "M प्रावस्था (एनाफेज)",
+      "S प्रावस्था (संश्लेषण प्रावस्था)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "DNA replication and centriole duplication (in animal cells) take place in S phase; proteins/tubulin synthesize in G2.",
+    "explanation_hi": "S प्रावस्था में DNA प्रतिकृति तथा जंतु कोशिका में तारककाय का द्विगुणन होता है।",
+    "shortcut_en": "Bio Principle: S phase (Synthesis phase).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: S प्रावस्था (संश्लेषण प्रावस्था)।",
+    "formula_text": "Cell Cycle — DNA Replication Phase",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Genetics",
+    "topic_name": "Chargaff Base Pairing Calculation",
+    "difficulty": "easy",
+    "question_en": "If a double-stranded DNA molecule contains 22% Adenine (A) by molar base composition, what percentage of Cytosine (C) will it contain?",
+    "question_hi": "यदि एक द्वि-रज्जुकीय DNA अणु में 22% एडेनिन (A) है, तो उसमें साइटोसिन (C) का प्रतिशत कितना होगा?",
+    "options_en": [
+      "28%",
+      "22%",
+      "56%",
+      "34%"
+    ],
+    "options_hi": [
+      "28%",
+      "22%",
+      "56%",
+      "34%"
+    ],
+    "correct_option": 0,
+    "explanation_en": "By Chargaff's rule: A = T = 22% -> A + T = 44%. Thus G + C = 56%, and G = C => C = 56%/2 = 28%.",
+    "explanation_hi": "चारगाफ नियम से A = T = 22% (कुल 44%); शेष 56% में C = G = 28% होगा।",
+    "shortcut_en": "Bio Principle: 28%.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 28%।",
+    "formula_text": "Genetics — Chargaff Base Pairing Calculation",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Reproduction",
+    "topic_name": "Angiosperm Ploidy Pollen & Endosperm",
+    "difficulty": "easy",
+    "question_en": "A diploid flowering plant has 2n = 24 chromosomes in its leaf cells. How many chromosomes are found in its pollen grain and endosperm respectively?",
+    "question_hi": "एक द्विगुणित आवृतबीजी पौधे की पत्ती में 2n = 24 गुणसूत्र हैं। इसके परागकण और भ्रूणपोष (Endosperm) में क्रमशः कितने गुणसूत्र होंगे?",
+    "options_en": [
+      "24 and 12",
+      "12 and 36",
+      "12 and 24",
+      "6 and 36"
+    ],
+    "options_hi": [
+      "24 और 12",
+      "12 और 36",
+      "12 और 24",
+      "6 और 36"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Pollen grain is haploid (n = 12); angiosperm Primary Endosperm Nucleus formed via triple fusion is triploid (3n = 36).",
+    "explanation_hi": "परागकण अगुणित (n = 12) तथा त्रिसंलयन से बना भ्रूणपोष त्रिगुणित (3n = 36) होता है।",
+    "shortcut_en": "Bio Principle: 12 and 36.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 12 और 36।",
+    "formula_text": "Reproduction — Angiosperm Ploidy Pollen & Endosperm",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Ecology",
+    "topic_name": "Net Primary Productivity Formula",
+    "difficulty": "easy",
+    "question_en": "A tropical forest fixes Gross Primary Productivity (GPP) = 1,800 kcal/m²/yr and plants lose 700 kcal/m²/yr in respiration (R). Find Net Primary Productivity (NPP).",
+    "question_hi": "एक वन पारिस्थितिकी तंत्र में सकल प्राथमिक उत्पादकता (GPP) = 1,800 kcal/m²/yr और श्वसन हानि (R) = 700 kcal/m²/yr है। शुद्ध प्राथमिक उत्पादकता (NPP) ज्ञात करें।",
+    "options_en": [
+      "2,500 kcal/m²/yr",
+      "900 kcal/m²/yr",
+      "700 kcal/m²/yr",
+      "1,100 kcal/m²/yr"
+    ],
+    "options_hi": [
+      "2,500 kcal/m²/yr",
+      "900 kcal/m²/yr",
+      "700 kcal/m²/yr",
+      "1,100 kcal/m²/yr"
+    ],
+    "correct_option": 3,
+    "explanation_en": "NPP = GPP - R = 1,800 - 700 = 1,100 kcal/m²/yr (available biomass for heterotrophs).",
+    "explanation_hi": "NPP = GPP - R = 1,800 - 700 = 1,100 kcal/m²/yr।",
+    "shortcut_en": "Bio Principle: 1,100 kcal/m²/yr.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 1,100 kcal/m²/yr।",
+    "formula_text": "Ecology — Net Primary Productivity Formula",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Human Health",
+    "topic_name": "Colostrum Passive Antibody IgA",
+    "difficulty": "easy",
+    "question_en": "Yellowish milk secreted by mother during initial lactation days (colostrum) confers passive immunity to the newborn primarily through which antibody class?",
+    "question_hi": "प्रसव के प्रारंभिक दिनों में माँ के दूध (कोलोस्ट्रम) में मौजूद कौन सा एंटीबॉडी नवजात शिशु को निष्क्रिय प्रतिरक्षा प्रदान करता है?",
+    "options_en": [
+      "IgA",
+      "IgE",
+      "IgM",
+      "IgD"
+    ],
+    "options_hi": [
+      "IgA",
+      "IgE",
+      "IgM",
+      "IgD"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Colostrum is rich in secretory IgA antibodies; IgG crosses the placenta during fetal life; IgE mediates allergic responses.",
+    "explanation_hi": "कोलोस्ट्रम में IgA प्रचुर होता है; IgG प्लेसेंटा पार करता है और IgE एलर्जी प्रतिक्रिया से जुड़ा है।",
+    "shortcut_en": "Bio Principle: IgA.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: IgA।",
+    "formula_text": "Human Health — Colostrum Passive Antibody IgA",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Human Physiology",
+    "topic_name": "Bile Juice Enzyme Absence",
+    "difficulty": "easy",
+    "question_en": "Which statement accurately describes the digestive role of human bile secreted by hepatocytes?",
+    "question_hi": "यकृत कोशिकाओं द्वारा स्रावित पित्त रस (Bile) के पाचन कार्य के संबंध में कौन सा कथन सही है?",
+    "options_en": [
+      "Rich in pepsin and trypsin proteases",
+      "Contains NO digestive enzymes, yet emulsifies fats and activates lipases using bile salts",
+      "Contains salivary amylase for starch digestion",
+      "Hydrolyzes nucleic acids into nucleotides directly"
+    ],
+    "options_hi": [
+      "पेप्सिन और ट्रिप्सिन से भरपूर होता है",
+      "इसमें कोई पाचक एंजाइम नहीं होता, किंतु पित्त लवण वसा का पायसीकरण और लाइपेज को सक्रिय करते हैं",
+      "स्टार्च पाचन हेतु एमाइलेज रखता है",
+      "न्यूक्लिक अम्ल को सीधे तोड़ता है"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Bile contains bilirubin/biliverdin, bile salts, cholesterol, and phospholipids—zero enzymes—yet is vital for micelle fat absorption.",
+    "explanation_hi": "पित्त में कोई एंजाइम नहीं होता; यह बड़ी वसा बूंदों को छोटी मिसेल में तोड़कर (Emulsification) लाइपेज की क्रिया सुगम बनाता है।",
+    "shortcut_en": "Bio Principle: Contains NO digestive enzymes, yet emulsifies fats and activates lipases using bile salts.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: इसमें कोई पाचक एंजाइम नहीं होता, किंतु पित्त लवण वसा का पायसीकरण और लाइपेज को सक्रिय करते हैं।",
+    "formula_text": "Human Physiology — Bile Juice Enzyme Absence",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Biotechnology",
+    "topic_name": "Taq Polymerase Thermostability",
+    "difficulty": "easy",
+    "question_en": "Why is DNA polymerase isolated from bacterium Thermus aquaticus (Taq polymerase) indispensable in Polymerase Chain Reaction (PCR)?",
+    "question_hi": "पीसीआर (PCR) तकनीक में थर्मस एक्वाटिकस जीवाणु से प्राप्त टैग पॉलीमरेज (Taq polymerase) एंजाइम क्यों अनिवार्य है?",
+    "options_en": [
+      "Needs no template primers to initiate DNA synthesis",
+      "Synthesizes double-stranded RNA instead of DNA",
+      "Remains active during repeated high-temperature denaturation (~94°C) steps without denaturing",
+      "Operates strictly below 10°C"
+    ],
+    "options_hi": [
+      "बिना प्राइमर के ही DNA संश्लेषण करता है",
+      "DNA की जगह डबल-स्ट्रैंड RNA बनाता है",
+      "उच्च तापमान (~94°C) पर विकृतीकरण चरण के दौरान भी सक्रिय बना रहता है",
+      "केवल 10°C से कम तापमान पर कार्य करता है"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Hot-spring origin makes Taq thermostable across 30+ thermal cycles, eliminating manual enzyme replenishment every cycle.",
+    "explanation_hi": "तापीय झरनों के जीवाणु से प्राप्त होने के कारण Taq पॉलीमरेज 94°C पर भी नष्ट नहीं होता।",
+    "shortcut_en": "Bio Principle: Remains active during repeated high-temperature denaturation (~94°C) steps without denaturing.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: उच्च तापमान (~94°C) पर विकृतीकरण चरण के दौरान भी सक्रिय बना रहता है।",
+    "formula_text": "Biotechnology — Taq Polymerase Thermostability",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Plant Kingdom",
+    "topic_name": "Bryophytes Amphibians Label",
+    "difficulty": "easy",
+    "question_en": "Why are Bryophytes (mosses and liverworts) classically called the \"amphibians of the plant kingdom\"?",
+    "question_hi": "ब्रायोफाइट्स (मॉस और लिवरवर्ट) को पादप जगत का \"उभयचर\" (Amphibians of plant kingdom) क्यों कहा जाता है?",
+    "options_en": [
+      "They bear true lignified xylem vessels and seeds",
+      "They spend winter underground as dormant frogs",
+      "They carry out photosynthesis exclusively underwater",
+      "They live on damp soil yet depend strictly on external water for flagellated sperm swimming during sexual reproduction"
+    ],
+    "options_hi": [
+      "इनमें वास्तविक जाइलम वाहिकाएं और बीज होते हैं",
+      "ये शीत ऋतु में भूमिगत रहते हैं",
+      "केवल पानी के अंदर प्रकाश संश्लेषण करते हैं",
+      "ये नम भूमि पर उगते हैं किंतु लैंगिक जनन में निषेचन हेतु बाह्य जल पर निर्भर होते हैं"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Antherozoids must swim in a thin water film to reach the archegonium egg; bryophytes lack true roots, stems, or vascular tissue.",
+    "explanation_hi": "इनके पुमणु (Antherozoids) को अंड तक तैरकर पहुँचने के लिए पानी की आवश्यकता होती है।",
+    "shortcut_en": "Bio Principle: They live on damp soil yet depend strictly on external water for flagellated sperm swimming during sexual reproduction.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: ये नम भूमि पर उगते हैं किंतु लैंगिक जनन में निषेचन हेतु बाह्य जल पर निर्भर होते हैं।",
+    "formula_text": "Plant Kingdom — Bryophytes Amphibians Label",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Human Physiology",
+    "topic_name": "Pacemaker SA Node Location",
+    "difficulty": "easy",
+    "question_en": "Where is the Sino-Atrial Node (SAN) — the natural pacemaker generating ~70–75 action potentials per minute — situated in the human heart?",
+    "question_hi": "मानव हृदय का प्राकृतिक पेसमेकर \"सिनो-एट्रियल नोड\" (SAN) कहाँ स्थित होता है?",
+    "options_en": [
+      "Lower left corner of Left Ventricle",
+      "Right upper corner of the Right Atrium",
+      "Interventricular septum apex",
+      "Left pulmonary vein valve"
+    ],
+    "options_hi": [
+      "बाएं निलय के निचले कोने में",
+      "दाएं अलिंद (Right Atrium) के ऊपरी दाएं कोने में",
+      "अंतर-निलय पट के शीर्ष पर",
+      "बाएं फुफ्फुसीय शिरा वाल्व में"
+    ],
+    "correct_option": 1,
+    "explanation_en": "SAN is auto-excitable nodal tissue generating the highest depolarization rate, setting normal sinus cardiac rhythm.",
+    "explanation_hi": "SAN दाएं अलिंद के ऊपरी दाएं कोने में स्थित होकर हृदय की सामान्य लय (70–75 बार/मिनट) प्रारंभ करता है।",
+    "shortcut_en": "Bio Principle: Right upper corner of the Right Atrium.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: दाएं अलिंद (Right Atrium) के ऊपरी दाएं कोने में।",
+    "formula_text": "Human Physiology — Pacemaker SA Node Location",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Microbes in Welfare",
+    "topic_name": "Statins Cholesterol Lowering",
+    "difficulty": "easy",
+    "question_en": "Blood-cholesterol lowering bioactive molecules known as Statins are commercially produced by which yeast?",
+    "question_hi": "रक्त-कोलेस्ट्रॉल कम करने वाले जैव-सक्रिय अणु \"स्टैटिन्स\" (Statins) व्यावसायिक रूप से किस यीस्ट से प्राप्त किए जाते हैं?",
+    "options_en": [
+      "Monascus purpureus",
+      "Trichoderma polysporum (Cyclosporin A)",
+      "Penicillium notatum",
+      "Streptococcus bacteria (Streptokinase)"
+    ],
+    "options_hi": [
+      "मोनास्कस परप्यूरियस (Monascus purpureus)",
+      "ट्राइकोडर्मा पॉलीस्पोरम (साइक्लोस्पोरिन A)",
+      "पेनिसिलियम नोटेटम",
+      "स्ट्रेप्टोकोकस जीवाणु"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Statins competitively inhibit HMG-CoA reductase enzyme essential for cholesterol synthesis; Trichoderma yields immunosuppressant Cyclosporin A.",
+    "explanation_hi": "स्टैटिन्स मोनास्कस परप्यूरियस से प्राप्त होते हैं और कोलेस्ट्रॉल संश्लेषण एंजाइम को प्रतिस्पर्धी रूप से रोकते हैं।",
+    "shortcut_en": "Bio Principle: Monascus purpureus.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: मोनास्कस परप्यूरियस (Monascus purpureus)।",
+    "formula_text": "Microbes in Welfare — Statins Cholesterol Lowering",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Molecular Genetics",
+    "topic_name": "Meselson Stahl Semiconservative Proof",
+    "difficulty": "easy",
+    "question_en": "Matthew Meselson and Franklin Stahl proved semiconservative DNA replication in E. coli using heavy isotope:",
+    "question_hi": "मैथ्यू मेसल्सन और फ्रैंकलिन स्टाल ने E. coli में DNA की अर्ध-संरक्षी प्रतिकृति किस भारी समस्थानिक से सिद्ध की?",
+    "options_en": [
+      "³⁵S sulfur only",
+      "³²P phosphorus in yeast",
+      "¹⁴C atmospheric CO2",
+      "¹⁵N (heavy nitrogen, separated by CsCl density gradient)"
+    ],
+    "options_hi": [
+      "केवल ³⁵S सल्फर",
+      "यीस्ट में ³²P फॉस्फोरस",
+      "¹⁴C कार्बन डाइऑक्साइड",
+      "¹⁵N (भारी नाइट्रोजन, CsCl घनत्व प्रवणता अपकेंद्रण द्वारा)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "After growing E. coli in ¹⁵NH4Cl and shifting to ¹⁴NH4Cl, generation 1 yielded a hybrid intermediate ¹⁵N-¹⁴N DNA band.",
+    "explanation_hi": "¹⁵NH4Cl से ¹⁴NH4Cl माध्यम में स्थानांतरित करने पर पहली पीढ़ी में संकर (Hybrid) घनत्व वाला DNA प्राप्त हुआ।",
+    "shortcut_en": "Bio Principle: ¹⁵N (heavy nitrogen, separated by CsCl density gradient).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: ¹⁵N (भारी नाइट्रोजन, CsCl घनत्व प्रवणता अपकेंद्रण द्वारा)।",
+    "formula_text": "Molecular Genetics — Meselson Stahl Semiconservative Proof",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Plant Physiology",
+    "topic_name": "Water Photolysis Essential Minerals",
+    "difficulty": "easy",
+    "question_en": "In Photosystem II, which essential mineral ions catalyze the splitting (photolysis) of water releasing O2?",
+    "question_hi": "फोटोसिस्टम II में जल के प्रकाश-अपघटन (Photolysis) द्वारा ऑक्सीजन मुक्त करने के लिए कौन से खनिज आयन अनिवार्य हैं?",
+    "options_en": [
+      "Iron (Fe³⁺) and Copper (Cu²⁺)",
+      "Boron (B) and Silicon (Si)",
+      "Manganese (Mn²⁺) and Chloride (Cl⁻)",
+      "Sodium (Na⁺) and Potassium (K⁺)"
+    ],
+    "options_hi": [
+      "लौह (Fe³⁺) और तांबा (Cu²⁺)",
+      "बोरॉन (B) और सिलिकॉन (Si)",
+      "मैंगनीज (Mn²⁺) और क्लोराइड (Cl⁻)",
+      "सोडियम (Na⁺) और पोटैशियम (K⁺)"
+    ],
+    "correct_option": 2,
+    "explanation_en": "The oxygen-evolving complex on the inner thylakoid membrane requires a Mn4CaO5 cluster alongside Cl⁻ cofactors.",
+    "explanation_hi": "थायलाकोइड झिल्ली की आंतरिक सतह पर जल के विघटन में Mn²⁺ और Cl⁻ मुख्य उत्प्रेरक सह-कारक हैं।",
+    "shortcut_en": "Bio Principle: Manganese (Mn²⁺) and Chloride (Cl⁻).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: मैंगनीज (Mn²⁺) और क्लोराइड (Cl⁻)।",
+    "formula_text": "Plant Physiology — Water Photolysis Essential Minerals",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Human Health",
+    "topic_name": "Typhoid Diagnostic Widal Test",
+    "difficulty": "easy",
+    "question_en": "Which bacterium causes Enteric Typhoid Fever, classically diagnosed using the agglutination Widal Test?",
+    "question_hi": "आंत्र ज्वर (टाइफाइड) किस जीवाणु से होता है, जिसकी पहचान सामान्यतः विडाल परीक्षण (Widal Test) से की जाती है?",
+    "options_en": [
+      "Salmonella typhi",
+      "Streptococcus pneumoniae",
+      "Haemophilus influenzae",
+      "Plasmodium falciparum"
+    ],
+    "options_hi": [
+      "साल्मोनेला टाइफी (Salmonella typhi)",
+      "स्ट्रेप्टोकोकस न्यूमोनिया",
+      "हीमोफिलस इन्फ्लुएंजा",
+      "प्लाज्मोडियम फाल्सीपेरम"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Salmonella typhi spreads via contaminated food/water, targets the small intestine, and causes sustained fever (39–40°C).",
+    "explanation_hi": "साल्मोनेला टाइफी दूषित भोजन-पानी से फैलता है और छोटी आंत को संक्रमित करता है।",
+    "shortcut_en": "Bio Principle: Salmonella typhi.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: साल्मोनेला टाइफी (Salmonella typhi)।",
+    "formula_text": "Human Health — Typhoid Diagnostic Widal Test",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Biomolecules",
+    "topic_name": "Zwitterion Amino Acid Form",
+    "difficulty": "easy",
+    "question_en": "In an aqueous solution at its isoelectric pH, an amino acid carries equal positive (NH3⁺) and negative (COO⁻) charges simultaneously. This dipolar ion is termed:",
+    "question_hi": "समविभव pH पर जलीय विलयन में जब किसी अमीनो अम्ल पर धनावेश (NH3⁺) और ऋणावेश (COO⁻) दोनों एक साथ हों, तो इस द्विध्रुवी आयन को क्या कहते हैं?",
+    "options_en": [
+      "Coenzyme",
+      "Zwitterion",
+      "Apoenzyme",
+      "Isomer"
+    ],
+    "options_hi": [
+      "सह-एंजाइम",
+      "ज़्विटरआयन (Zwitterion)",
+      "एपोएंजाइम",
+      "समावयवी (Isomer)"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Amino acids are amphoteric ionizable molecules switching across cationic, zwitterionic, and anionic states with changing pH.",
+    "explanation_hi": "अमीनो अम्ल pH परिवर्तन के अनुसार आयनित होकर समविभव बिंदु पर ज़्विटरआयन (कुल आवेश शून्य) बनाते हैं।",
+    "shortcut_en": "Bio Principle: Zwitterion.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: ज़्विटरआयन (Zwitterion)।",
+    "formula_text": "Biomolecules — Zwitterion Amino Acid Form",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Human Physiology",
+    "topic_name": "Cardiac Output Numerical Calculation",
+    "difficulty": "moderate",
+    "question_en": "A runner has a heart rate of 80 beats/min and a ventricular stroke volume of 75 mL per beat. Calculate her Cardiac Output.",
+    "question_hi": "एक धाविका की हृदय गति 80 धड़कन/मिनट तथा स्ट्रोक आयतन 75 mL प्रति धड़कन है। उसका कार्डियक आउटपुट ज्ञात कीजिए।",
+    "options_en": [
+      "5 L/min",
+      "6 L/min",
+      "4.8 L/min",
+      "7.2 L/min"
+    ],
+    "options_hi": [
+      "5 L/min",
+      "6 L/min",
+      "4.8 L/min",
+      "7.2 L/min"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Cardiac Output = Stroke Volume × Heart Rate = 75 mL × 80/min = 6,000 mL/min = 6 L/min.",
+    "explanation_hi": "कार्डियक आउटपुट = 75 mL × 80 = 6,000 mL/min = 6 L/min।",
+    "shortcut_en": "Bio Principle: 6 L/min.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 6 L/min।",
+    "formula_text": "Human Physiology — Cardiac Output Numerical Calculation",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Human Physiology",
+    "topic_name": "Spirometry Vital Capacity Value",
+    "difficulty": "moderate",
+    "question_en": "Given Tidal Volume = 500 mL, Inspiratory Reserve Volume (IRV) = 2,500 mL, and Expiratory Reserve Volume (ERV) = 1,000 mL, find Vital Capacity (VC).",
+    "question_hi": "यदि ज्वारीय आयतन (TV) = 500 mL, IRV = 2,500 mL और ERV = 1,000 mL हो, तो जैविक क्षमता (Vital Capacity) ज्ञात करें।",
+    "options_en": [
+      "3,000 mL",
+      "3,500 mL",
+      "5,200 mL",
+      "4,000 mL"
+    ],
+    "options_hi": [
+      "3,000 mL",
+      "3,500 mL",
+      "5,200 mL",
+      "4,000 mL"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Vital Capacity = TV + IRV + ERV = 500 + 2500 + 1000 = 4,000 mL (Total Lung Capacity adds Residual Volume).",
+    "explanation_hi": "VC = TV + IRV + ERV = 500 + 2500 + 1000 = 4,000 mL।",
+    "shortcut_en": "Bio Principle: 4,000 mL.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 4,000 mL।",
+    "formula_text": "Human Physiology — Spirometry Vital Capacity Value",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Ecology",
+    "topic_name": "Ten Percent Law Trophic Reverse",
+    "difficulty": "moderate",
+    "question_en": "Using Lindeman's strict 10% energy transfer law, if a hawk (4th trophic level / tertiary consumer) obtains 15 J of energy, how much energy existed at the 1st trophic level (producers)?",
+    "question_hi": "लिंडमैन के 10% ऊर्जा नियम के अनुसार, यदि चतुर्थ पोषी स्तर (बाज) को 15 J ऊर्जा मिलती है, तो प्रथम पोषी स्तर (उत्पादक) पर कितनी ऊर्जा रही होगी?",
+    "options_en": [
+      "15,000 J",
+      "1,500 J",
+      "150,000 J",
+      "150 J"
+    ],
+    "options_hi": [
+      "15,000 J",
+      "1,500 J",
+      "150,000 J",
+      "150 J"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Three trophic transfers upward from producers: T3 = 150 J -> T2 = 1,500 J -> T1 (Producers) = 15,000 J.",
+    "explanation_hi": "तीन चरण पीछे जाने पर: T3 = 150 J -> T2 = 1,500 J -> T1 (उत्पादक) = 15,000 J।",
+    "shortcut_en": "Bio Principle: 15,000 J.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 15,000 J।",
+    "formula_text": "Ecology — Ten Percent Law Trophic Reverse",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Plant Physiology",
+    "topic_name": "C4 Kranz Anatomy Double Fixation",
+    "difficulty": "moderate",
+    "question_en": "In C4 plants (maize, sugarcane, sorghum), primary CO2 fixation occurs via PEPcase in mesophyll cells to form OAA, while the Calvin Cycle (RuBisCO) runs inside:",
+    "question_hi": "C4 पौधों (मक्का, गन्ना) में प्राथमिक CO2 स्थिरीकरण पर्णमध्योतक में PEPcase द्वारा होता है, जबकि केल्विन चक्र (RuBisCO) किन कोशिकाओं में चलता है?",
+    "options_en": [
+      "Guard cells only",
+      "Root cortical parenchyma",
+      "Thick-walled Bundle Sheath cells (Kranz anatomy, preventing photorespiration)",
+      "Spongy xylem tracheids"
+    ],
+    "options_hi": [
+      "केवल रक्षक कोशिकाओं में",
+      "जड़ की वल्कुट कोशिकाओं में",
+      "मोटी भित्ति वाली पूल-आच्छद (Bundle Sheath) कोशिकाओं में (क्रैंज शारीरिकी)",
+      "स्पंजी जाइलम वाहिनिकाओं में"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Concentrating CO2 inside gas-tight bundle sheath cells around RuBisCO virtually eliminates wasteful C2 photorespiration.",
+    "explanation_hi": "बंडल शीथ कोशिकाओं में उच्च CO2 सांद्रता के कारण प्रकाश-श्वसन (Photorespiration) रुक जाता है और उत्पादकता बढ़ती है।",
+    "shortcut_en": "Bio Principle: Thick-walled Bundle Sheath cells (Kranz anatomy, preventing photorespiration).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: मोटी भित्ति वाली पूल-आच्छद (Bundle Sheath) कोशिकाओं में (क्रैंज शारीरिकी)।",
+    "formula_text": "Plant Physiology — C4 Kranz Anatomy Double Fixation",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Cell Division",
+    "topic_name": "Meiosis Prophase I Pachytene Crossing Over",
+    "difficulty": "moderate",
+    "question_en": "During which specific substage of Meiosis Prophase I does Recombinase-mediated Crossing Over take place between non-sister chromatids of homologous chromosomes?",
+    "question_hi": "अर्धसूत्री विभाजन की प्रोफेज़-I की किस उप-अवस्था में समजात गुणसूत्रों के नॉन-सिस्टर क्रोमैटिड्स के बीच जीन-विनिमय (Crossing Over) होता है?",
+    "options_en": [
+      "Leptotene",
+      "Pachytene",
+      "Zygotene (Synapsis only)",
+      "Diakinesis (Terminalization)"
+    ],
+    "options_hi": [
+      "लेप्टोटीन",
+      "पैकीटीन (Pachytene)",
+      "जाइगोटीन (केवल सिनैप्सिस)",
+      "डायकाइनेसिस (उपांतीभवन)"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Sequence: Leptotene (condensation) -> Zygotene (synapsis/bivalent) -> Pachytene (crossing over nodules) -> Diplotene (chiasmata) -> Diakinesis.",
+    "explanation_hi": "पैकीटीन में रीकॉम्बिनेज एंजाइम द्वारा जीन-विनिमय होता है; जाइगोटीन में युग्मन और डिप्लोटीन में काएज्मेटा दिखते हैं।",
+    "shortcut_en": "Bio Principle: Pachytene.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: पैकीटीन (Pachytene)।",
+    "formula_text": "Cell Division — Meiosis Prophase I Pachytene Crossing Over",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Human Physiology",
+    "topic_name": "Nephron Henle Loop Counter-Current",
+    "difficulty": "moderate",
+    "question_en": "Which structural arrangement in the mammalian kidney medulla creates the steep osmotic gradient (300 to 1,200 mOsmol/L) necessary to produce hypertonic concentrated urine?",
+    "question_hi": "स्तनधारी वृक्क के मध्यांश में अतिपरासरी (सांद्र) मूत्र निर्माण हेतु 300 से 1,200 mOsmol/L परासरण प्रवणता किस प्रणाली से बनती है?",
+    "options_en": [
+      "Ultrafiltration pressure in Bowman's capsule alone",
+      "Active glucose reabsorption in distal tubule",
+      "Counter-current mechanism between Henle's Loop limbs and Vasa Recta capillaries",
+      "Mucus secretion inside ureters"
+    ],
+    "options_hi": [
+      "केवल बोमन संपुट के निस्यंदन दाब से",
+      "दूरस्थ नलिका में ग्लूकोज अवशोषण से",
+      "हेनले के लूप और वासा रेक्टा के बीच प्रति-धारा (Counter-current) तंत्र द्वारा",
+      "मूत्रवाहिनी में श्लेष्मा स्राव से"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Opposing flows in ascending/descending Henle's loop and vasa recta concentrate NaCl and urea deep in the inner medulla.",
+    "explanation_hi": "हेनले के लूप की अवरोही/आरोही भुजाओं और वासा रेक्टा में विपरीत प्रवाह से मेडुला में उच्च परासरणी प्रवणता बनती है।",
+    "shortcut_en": "Bio Principle: Counter-current mechanism between Henle's Loop limbs and Vasa Recta capillaries.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: हेनले के लूप और वासा रेक्टा के बीच प्रति-धारा (Counter-current) तंत्र द्वारा।",
+    "formula_text": "Human Physiology — Nephron Henle Loop Counter-Current",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Human Physiology",
+    "topic_name": "Oxygen Dissociation Bohr Shift",
+    "difficulty": "moderate",
+    "question_en": "Which metabolic conditions in actively contracting skeletal muscles shift the Oxygen-Haemoglobin dissociation curve to the RIGHT (promoting O2 unloading)?",
+    "question_hi": "सक्रिय मांसपेशियों में कौन सी उपापचयी स्थितियाँ ऑक्सीजन-हीमोग्लोबिन वियोजन वक्र को दाईं ओर (Right shift) खिसकाकर O2 मुक्ति को बढ़ाती हैं?",
+    "options_en": [
+      "High pCO2, high H⁺ (low pH), and elevated temperature (Bohr effect)",
+      "Low pCO2, high pH (alkaline), and hypothermia",
+      "High pO2 and low 2,3-BPG",
+      "Total absence of cellular respiration"
+    ],
+    "options_hi": [
+      "उच्च pCO2, उच्च H⁺ (कम pH) और बढ़ा हुआ तापमान (बोर प्रभाव)",
+      "कम pCO2, उच्च pH और कम तापमान",
+      "उच्च pO2 और कम 2,3-BPG",
+      "कोशिकीय श्वसन का पूर्ण अभाव"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Tissues with high CO2, acidity (lactic acid), and heat lower Hb affinity for O2 so oxygen unloads rapidly where needed.",
+    "explanation_hi": "ऊतकों में अधिक CO2, अम्लता और तापमान से ऑक्सीहीमोग्लोबिन आसानी से वियोजित होकर O2 मुक्त करता है (बोर प्रभाव)।",
+    "shortcut_en": "Bio Principle: High pCO2, high H⁺ (low pH), and elevated temperature (Bohr effect).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: उच्च pCO2, उच्च H⁺ (कम pH) और बढ़ा हुआ तापमान (बोर प्रभाव)।",
+    "formula_text": "Human Physiology — Oxygen Dissociation Bohr Shift",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Molecular Genetics",
+    "topic_name": "Lac Operon Inducer Mechanism",
+    "difficulty": "moderate",
+    "question_en": "In the E. coli Lac Operon model (Jacob & Monod), allolactose acts as an inducer by binding directly to:",
+    "question_hi": "E. coli के लैक ऑपेरॉन (Lac Operon) मॉडल में एलोलैक्टोज़ किससे जुड़कर प्रेरक (Inducer) का कार्य करता है?",
+    "options_en": [
+      "The β-galactosidase catalytic active site",
+      "The promoter TATA box directly without repressor involvement",
+      "Ribosomal 30S RNA",
+      "The repressor protein (encoded by lacI), freeing the operator for RNA polymerase transcription"
+    ],
+    "options_hi": [
+      "β-गैलेक्टोसिडेज के सक्रिय स्थल से",
+      "प्रमोटर से सीधे",
+      "राइबोसोमल 30S RNA से",
+      "लैक-I जीन द्वारा निर्मित दमनकारी प्रोटीन (Repressor) से जुड़कर उसे निष्क्रिय करता है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Lac operon is a negative inducible system: absent lactose lets active repressor block operator; lactose binds repressor so lacZ/lacY/lacA transcribe.",
+    "explanation_hi": "लैक्टोज़ दमनकारी प्रोटीन का आकार बदलकर उसे ऑपरेटर से बंधने से रोकता है, जिससे RNA पॉलीमरेज संरचनात्मक जीन पढ़ पाता है।",
+    "shortcut_en": "Bio Principle: The repressor protein (encoded by lacI), freeing the operator for RNA polymerase transcription.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: लैक-I जीन द्वारा निर्मित दमनकारी प्रोटीन (Repressor) से जुड़कर उसे निष्क्रिय करता है।",
+    "formula_text": "Molecular Genetics — Lac Operon Inducer Mechanism",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Biotechnology",
+    "topic_name": "pBR322 Antibiotic Selection Insert",
+    "difficulty": "moderate",
+    "question_en": "In cloning plasmid pBR322, inserting a foreign DNA fragment at the BamHI restriction site disrupts which selectable marker gene (Insertional Inactivation)?",
+    "question_hi": "क्लोनिंग वेक्टर pBR322 में BamHI प्रतिबंध स्थल पर विदेशी DNA जोड़ने से कौन सा प्रतिजैविक प्रतिरोधी जीन निष्क्रिय (Insertional inactivation) हो जाता है?",
+    "options_en": [
+      "Ampicillin resistance gene (amp^R)",
+      "Origin of replication (ori)",
+      "Tetracycline resistance gene (tet^R)",
+      "rop replication regulator"
+    ],
+    "options_hi": [
+      "एम्पिसिलिन प्रतिरोधी जीन (amp^R)",
+      "प्रतिकृति उद्गम (ori)",
+      "टेट्रासाइक्लिन प्रतिरोधी जीन (tet^R)",
+      "rop जीन"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Recombinants cloned into BamHI (inside tet^R) grow on ampicillin medium yet fail to grow on tetracycline medium; PstI/PvuI disrupt amp^R.",
+    "explanation_hi": "pBR322 में BamHI/SalI स्थल tet^R जीन में होते हैं (जबकि PstI/PvuI amp^R में); अतः पुनर्योगज टेट्रासाइक्लिन पर नहीं उगते।",
+    "shortcut_en": "Bio Principle: Tetracycline resistance gene (tet^R).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: टेट्रासाइक्लिन प्रतिरोधी जीन (tet^R)।",
+    "formula_text": "Biotechnology — pBR322 Antibiotic Selection Insert",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Human Physiology",
+    "topic_name": "Muscle Contraction Sliding Filament Zone",
+    "difficulty": "moderate",
+    "question_en": "During maximal skeletal muscle contraction according to Huxley's Sliding Filament Theory, which sarcomere regions shorten versus remain constant in length?",
+    "question_hi": "हक्सले के स्लाइडिंग फिलामेंट सिद्धांत के अनुसार पेशी संकुचन के दौरान सार्कोमियर का कौन सा क्षेत्र घटता है और कौन सा अपरिवर्तित रहता है?",
+    "options_en": [
+      "I-band and H-zone shorten (Z-lines pull closer); A-band length remains unchanged",
+      "A-band contracts to half while I-band widens",
+      "Myosin thick filaments physically shrink in half",
+      "H-zone doubles in width during contraction"
+    ],
+    "options_hi": [
+      "I-बैंड और H-ज़ोन छोटे होते हैं (Z-रेखाएं पास आती हैं); A-बैंड की लंबाई अपरिवर्तित रहती है",
+      "A-बैंड आधा हो जाता है और I-बैंड चौड़ा",
+      "मायोसिन तंतु स्वयं सिकुड़ जाते हैं",
+      "H-ज़ोन दोगुना हो जाता है"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Actin filaments slide inward over stationary myosin thick filaments: A-band equals myosin length so stays constant.",
+    "explanation_hi": "मायोसिन तंतुओं की लंबाई स्थिर रहने से A-बैंड अपरिवर्तित रहता है, जबकि एक्टिन अंदर खिसकने से I-बैंड व H-ज़ोन घटते हैं।",
+    "shortcut_en": "Bio Principle: I-band and H-zone shorten (Z-lines pull closer); A-band length remains unchanged.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: I-बैंड और H-ज़ोन छोटे होते हैं (Z-रेखाएं पास आती हैं); A-बैंड की लंबाई अपरिवर्तित रहती है।",
+    "formula_text": "Human Physiology — Muscle Contraction Sliding Filament Zone",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Neuron Physiology",
+    "topic_name": "Resting Axonal Membrane Potential",
+    "difficulty": "moderate",
+    "question_en": "At resting state (~ -70 mV), an unstimulated mammalian neuron axon membrane is polarized primarily because:",
+    "question_hi": "विश्राम अवस्था (~ -70 mV) में तंत्रिका अक्षतंतु (Axon) की झिल्ली ध्रुवित क्यों रहती है?",
+    "options_en": [
+      "Voltage-gated Na⁺ channels remain permanently wide open",
+      "Inside axoplasm contains high positive Ca²⁺ concentration",
+      "Myelin prevents any ion gradients across nodes of Ranvier",
+      "It is far more permeable to K⁺ outflow (plus ATP-driven Na⁺/K⁺ pump exports 3 Na⁺ for every 2 K⁺ imported)"
+    ],
+    "options_hi": [
+      "वोल्टेज-गेटेड Na⁺ चैनल हमेशा खुले रहते हैं",
+      "अंदर धनात्मक Ca²⁺ की अधिकता होती है",
+      "माइलिन किसी भी आयन प्रवणता को रोकता है",
+      "यह K⁺ बहिर्प्रवाह के लिए अधिक पारगम्य है तथा Na⁺/K⁺ पंप प्रति 2 K⁺ अंदर लाने पर 3 Na⁺ बाहर भेजता है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Resting axonal cytoplasm holds high K⁺ and negatively charged proteins, while interstitial fluid holds high Na⁺; leak K⁺ channels dominate resting permeability.",
+    "explanation_hi": "विश्राम झिल्ली K⁺ हेतु अधिक पारगम्य होती है और सोडियम-पोटैशियम पंप 3 Na⁺ बाहर व 2 K⁺ अंदर पंप करके -70 mV बनाए रखता है।",
+    "shortcut_en": "Bio Principle: It is far more permeable to K⁺ outflow (plus ATP-driven Na⁺/K⁺ pump exports 3 Na⁺ for every 2 K⁺ imported).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: यह K⁺ बहिर्प्रवाह के लिए अधिक पारगम्य है तथा Na⁺/K⁺ पंप प्रति 2 K⁺ अंदर लाने पर 3 Na⁺ बाहर भेजता है।",
+    "formula_text": "Neuron Physiology — Resting Axonal Membrane Potential",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Endocrine System",
+    "topic_name": "Anterior vs Posterior Pituitary",
+    "difficulty": "moderate",
+    "question_en": "Which two hormones are synthesized inside hypothalamic neurosecretory nuclei (supraoptic & paraventricular) and merely stored/released by the Posterior Pituitary (Neurohypophysis)?",
+    "question_hi": "कौन से दो हार्मोन हाइपोथैलेमस में संश्लेषित होकर केवल पश्च पीयूष ग्रंथि (Posterior Pituitary) द्वारा संग्रहीत व मुक्त किए जाते हैं?",
+    "options_en": [
+      "Growth Hormone and Prolactin",
+      "Oxytocin and Vasopressin (ADH)",
+      "TSH and ACTH",
+      "FSH and Luteinizing Hormone"
+    ],
+    "options_hi": [
+      "वृद्धि हार्मोन और प्रोलैक्टिन",
+      "ऑक्सीटोसिन और वैसोप्रेसिन (ADH)",
+      "TSH और ACTH",
+      "FSH और LH"
+    ],
+    "correct_option": 1,
+    "explanation_en": "ADH regulates renal collecting duct water reabsorption (deficiency causes Diabetes Insipidus); Oxytocin drives uterine contractions & milk ejection.",
+    "explanation_hi": "ऑक्सीटोसिन और ADH हाइपोथैलेमस के न्यूरॉन्स में बनते हैं और एक्सॉन द्वारा पश्च पीयूष ग्रंथि से स्रावित होते हैं।",
+    "shortcut_en": "Bio Principle: Oxytocin and Vasopressin (ADH).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: ऑक्सीटोसिन और वैसोप्रेसिन (ADH)।",
+    "formula_text": "Endocrine System — Anterior vs Posterior Pituitary",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Plant Physiology",
+    "topic_name": "Abscisic Acid Stress Hormone",
+    "difficulty": "moderate",
+    "question_en": "Which plant growth regulator triggers rapid stomatal closure under drought stress, inhibits seed germination, and acts largely antagonistic to Gibberellins?",
+    "question_hi": "कौन सा पादप हार्मोन सूखे के तनाव में रंध्रों (Stomata) को तेजी से बंद करता है, बीज अंकुरण रोकता है और मुख्यतः जिबरेलिन के विपरीत कार्य करता है?",
+    "options_en": [
+      "Indole-3-acetic acid (Auxin)",
+      "Kinetin (Cytokinin)",
+      "Abscisic Acid (ABA — Stress hormone)",
+      "Gibberellic acid (GA3)"
+    ],
+    "options_hi": [
+      "ऑक्सिन (IAA)",
+      "काइनेटिन (साइटोकाइनिन)",
+      "एब्सिसिक अम्ल (ABA — तनाव हार्मोन)",
+      "जिबरेलिक अम्ल (GA3)"
+    ],
+    "correct_option": 2,
+    "explanation_en": "ABA enhances plant tolerance to desiccation and induces bud/seed dormancy.",
+    "explanation_hi": "ABA को पादप तनाव हार्मोन कहते हैं क्योंकि यह जल-संकट में रंध्र बंद कर वाष्पोत्सर्जन रोकता है।",
+    "shortcut_en": "Bio Principle: Abscisic Acid (ABA — Stress hormone).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: एब्सिसिक अम्ल (ABA — तनाव हार्मोन)।",
+    "formula_text": "Plant Physiology — Abscisic Acid Stress Hormone",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Biodiversity",
+    "topic_name": "In-Situ vs Ex-Situ Conservation",
+    "difficulty": "moderate",
+    "question_en": "Protecting endangered medicinal plants inside cryogenic seed banks (-196°C liquid nitrogen) or botanical gardens exemplifies:",
+    "question_hi": "संकटग्रस्त पादप प्रजातियों को तरल नाइट्रोजन (-196°C) में क्रायोप्रीज़र्वेशन या वनस्पति उद्यानों में संरक्षित करना किस श्रेणी का संरक्षण है?",
+    "options_en": [
+      "Ex-situ (off-site) conservation",
+      "In-situ sacred grove protection",
+      "Biosphere reserve core preservation",
+      "National Park habitat conservation"
+    ],
+    "options_hi": [
+      "बाह्य-स्थाने (Ex-situ) संरक्षण",
+      "स्व-स्थाने पवित्र उपवन संरक्षण",
+      "जैवमंडल आरक्षित क्षेत्र",
+      "राष्ट्रीय उद्यान संरक्षण"
+    ],
+    "correct_option": 0,
+    "explanation_en": "In-situ conserves species within natural ecosystems (National Parks, Sacred Groves, Hotspots); Ex-situ removes endangered germplasm to labs/zoos/seed banks.",
+    "explanation_hi": "प्राकृतिक आवास से बाहर प्रयोगशाला, जीन बैंक या वनस्पति उद्यान में संरक्षण बाह्य-स्थाने (Ex-situ) कहलाता है।",
+    "shortcut_en": "Bio Principle: Ex-situ (off-site) conservation.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: बाह्य-स्थाने (Ex-situ) संरक्षण।",
+    "formula_text": "Biodiversity — In-Situ vs Ex-Situ Conservation",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Genetics",
+    "topic_name": "Turner vs Klinefelter Karyotype",
+    "difficulty": "moderate",
+    "question_en": "How do the sex chromosome complements of Turner's Syndrome and Klinefelter's Syndrome differ in humans?",
+    "question_hi": "मनुष्यों में टर्नर सिंड्रोम और क्लाइनफेल्टर सिंड्रोम के लिंग गुणसूत्र संयोजन में क्या अंतर है?",
+    "options_en": [
+      "Turner is trisomy 21; Klinefelter is 44+XYY",
+      "Turner is 44+XXY; Klinefelter is 44+X0",
+      "Both result from single-point sickle-cell mutation",
+      "Turner is 44+X0 (45, sterile female); Klinefelter is 44+XXY (47, sterile male with gynecomastia)"
+    ],
+    "options_hi": [
+      "टर्नर ट्राइसोमी 21 है; क्लाइनफेल्टर XYY है",
+      "टर्नर XXY और क्लाइनफेल्टर X0 है",
+      "दोनों एकल बिंदु उत्परिवर्तन हैं",
+      "टर्नर सिंड्रोम 44+X0 (45, बाँझ स्त्री); क्लाइनफेल्टर 44+XXY (47, स्त्रीवत लक्षण युक्त बाँझ पुरुष)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Aneuploidy from meiotic nondisjunction: 45,X0 causes rudimentary ovaries/short stature; 47,XXY causes tall stature and gynecomastia.",
+    "explanation_hi": "टर्नर में एक X गुणसूत्र की कमी (मोनोसोमी X0 = 45) तथा क्लाइनफेल्टर में अतिरिक्त X गुणसूत्र (XXY = 47) होता है।",
+    "shortcut_en": "Bio Principle: Turner is 44+X0 (45, sterile female); Klinefelter is 44+XXY (47, sterile male with gynecomastia).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: टर्नर सिंड्रोम 44+X0 (45, बाँझ स्त्री); क्लाइनफेल्टर 44+XXY (47, स्त्रीवत लक्षण युक्त बाँझ पुरुष)।",
+    "formula_text": "Genetics — Turner vs Klinefelter Karyotype",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Plant Anatomy",
+    "topic_name": "Root Endodermis Casparian Strips",
+    "difficulty": "moderate",
+    "question_en": "Casparian strips made of waxy suberin in the radial and tangential walls of dicot root Endodermis force water moving through the cell-wall apoplast to enter:",
+    "question_hi": "द्विबीजपत्री जड़ की अंतस्त्वचा (Endodermis) में सुबेरिन युक्त कैस्पेरियन पट्टियाँ जल के एपोप्लास्ट मार्ग को रोककर उसे किस मार्ग से जाने के लिए बाध्य करती हैं?",
+    "options_en": [
+      "The Symplast (crossing the selectively permeable plasma membrane)",
+      "Directly into root hair cuticles",
+      "Outward back into soil pores",
+      "Through cork cambium lenticels"
+    ],
+    "options_hi": [
+      "सिम्प्लास्ट मार्ग (चयनित पारगम्य प्लाज्मा झिल्ली से होकर)",
+      "सीधे मूलरोम उपचर्म में",
+      "वापस मिट्टी में बाहर",
+      "कॉर्क कैंबियम वातरंध्रों में"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Suberin blocks passive apoplastic flow at the endodermis, giving plants metabolic control over mineral ion entry into xylem.",
+    "explanation_hi": "सुबेरिन जल-अभेद्य होने से अंतस्त्वचा के पास जल को कोशिका झिल्ली (सिम्प्लास्ट) पार करनी पड़ती है, जिससे खनिज नियंत्रण होता है।",
+    "shortcut_en": "Bio Principle: The Symplast (crossing the selectively permeable plasma membrane).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: सिम्प्लास्ट मार्ग (चयनित पारगम्य प्लाज्मा झिल्ली से होकर)।",
+    "formula_text": "Plant Anatomy — Root Endodermis Casparian Strips",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Microbes & Biotech",
+    "topic_name": "RNA Interference Pest Control",
+    "difficulty": "moderate",
+    "question_en": "How were transgenic tobacco plants engineered using RNA interference (RNAi) to resist the root-knot nematode Meloidogyne incognita?",
+    "question_hi": "RNA अंतरक्षेप (RNAi) तकनीक द्वारा तंबाकू के पौधों को सूत्रकृमि Meloidogyne incognita से प्रतिरोधी कैसे बनाया गया?",
+    "options_en": [
+      "Spraying crystalline Bt δ-endotoxin spray externally weekly",
+      "Expressing nematode-specific dsRNA (via Agrobacterium) that triggers silencing of essential parasite mRNA upon ingestion",
+      "Replacing host chlorophyll with bacterial heme",
+      "Heat-sterilizing all field roots at 80°C"
+    ],
+    "options_hi": [
+      "बाहर से Bt विष का छिड़काव करके",
+      "एग्रोबैक्टीरियम द्वारा परजीवी-विशिष्ट dsRNA उत्पन्न कर जो सूत्रकृमि के आवश्यक mRNA को निष्क्रिय (Silence) कर देता है",
+      "पौधे के क्लोरोफिल को बदलकर",
+      "जड़ों को 80°C पर गर्म करके"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Both sense and antisense RNA strands form dsRNA inside the transgenic plant, triggering Dicer/RISC silencing of complementary nematode mRNA.",
+    "explanation_hi": "पौधे में बने dsRNA के प्रवेश करते ही परजीवी के भीतर RNAi तंत्र सक्रिय होकर उसके जीवन-आवश्यक mRNA को नष्ट कर देता है।",
+    "shortcut_en": "Bio Principle: Expressing nematode-specific dsRNA (via Agrobacterium) that triggers silencing of essential parasite mRNA upon ingestion.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: एग्रोबैक्टीरियम द्वारा परजीवी-विशिष्ट dsRNA उत्पन्न कर जो सूत्रकृमि के आवश्यक mRNA को निष्क्रिय (Silence) कर देता है।",
+    "formula_text": "Microbes & Biotech — RNA Interference Pest Control",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Human Physiology",
+    "topic_name": "HCl Parietal Oxyntic Cells",
+    "difficulty": "moderate",
+    "question_en": "Which gastric gland cells secrete Hydrochloric Acid (HCl, pH ~1.8) AND Castle's Intrinsic Factor required for Vitamin B12 absorption?",
+    "question_hi": "आमाशय की जठर ग्रंथियों की कौन सी कोशिकाएं हाइड्रोक्लोरिक अम्ल (HCl) तथा विटामिन B12 अवशोषण हेतु कैसल का आंतरिक कारक (Intrinsic factor) स्रावित करती हैं?",
+    "options_en": [
+      "Peptic (Chief) cells (Pepsinogen)",
+      "Mucus neck cells",
+      "Parietal (Oxyntic) cells",
+      "Kupffer hepatic macrophages"
+    ],
+    "options_hi": [
+      "पेप्टिक / मुख्य कोशिकाएं (पेप्सिनोजन)",
+      "श्लेष्म ग्रीवा कोशिकाएं",
+      "भित्तीय / ऑक्सिन्टिक कोशिकाएं (Parietal / Oxyntic cells)",
+      "कुपफर कोशिकाएं"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Chief cells secrete proenzyme pepsinogen; parietal cells make HCl (which converts pepsinogen -> pepsin) and Intrinsic Factor.",
+    "explanation_hi": "ऑक्सिन्टिक कोशिकाएं HCl और इंट्रिंसिक फैक्टर बनाती हैं, जबकि चीफ कोशिकाएं पेप्सिनोजन स्रावित करती हैं।",
+    "shortcut_en": "Bio Principle: Parietal (Oxyntic) cells.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: भित्तीय / ऑक्सिन्टिक कोशिकाएं (Parietal / Oxyntic cells)।",
+    "formula_text": "Human Physiology — HCl Parietal Oxyntic Cells",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Evolution",
+    "topic_name": "Convergent Analogous Wings",
+    "difficulty": "moderate",
+    "question_en": "Wings of a butterfly (chitinous insect exoskeleton) and wings of a pigeon (feathered vertebrate forelimb) share flight function yet lack common anatomical origin. They represent:",
+    "question_hi": "तितली के पंख और कबूतर के पंख समान उड़ान कार्य करते हैं किंतु उनकी शारीरिक उत्पत्ति भिन्न है। वे किस विकास के उदाहरण हैं?",
+    "options_en": [
+      "Homologous structures from Divergent Evolution",
+      "Vestigial degenerate rudiments",
+      "Atavistic embryonic reversions",
+      "Analogous structures resulting from Convergent Evolution"
+    ],
+    "options_hi": [
+      "समजात अंग — अपसारी विकास",
+      "अवशेषी अंग",
+      "पूर्वजता प्रत्यावर्तन",
+      "समवृत्ति अंग (Analogous) — अभिसारी विकास (Convergent Evolution) का परिणाम"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Similar ecological selection pressures sculpt distinct ancestors into similar functions (Convergence -> Analogy); shared ancestry gives Homology (Divergence).",
+    "explanation_hi": "समान कार्य किंतु भिन्न संरचनात्मक उत्पत्ति समवृत्ति अंग (अभिसारी विकास) दर्शाती है।",
+    "shortcut_en": "Bio Principle: Analogous structures resulting from Convergent Evolution.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: समवृत्ति अंग (Analogous) — अभिसारी विकास (Convergent Evolution) का परिणाम।",
+    "formula_text": "Evolution — Convergent Analogous Wings",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Human Physiology",
+    "topic_name": "ABO Codominance & Multiple Alleles",
+    "difficulty": "moderate",
+    "question_en": "Human ABO blood group inheritance (alleles I^A, I^B, i across a population, with AB heterozygote expressing both antigens) simultaneously demonstrates:",
+    "question_hi": "मानव ABO रक्त समूह वंशागति (I^A, I^B, i एलील तथा AB व्यक्ति में दोनों प्रतिजन) एक साथ किन दो आनुवंशिक सिद्धांतों को दर्शाती है?",
+    "options_en": [
+      "Incomplete dominance and sex-linkage",
+      "Multiple allelism (3 alleles in population) and Codominance (I^A & I^B both expressed in AB)",
+      "Polygenic epistasis and lethal genes",
+      "Cytoplasmic mitochondrial inheritance only"
+    ],
+    "options_hi": [
+      "अपूर्ण प्रभाविता और लिंग-सहलग्नता",
+      "बहु-विकल्पता (Multiple allelism) और सह-प्रभाविता (Codominance)",
+      "बहुजीनी प्रबलता",
+      "केवल माइटोकॉन्ड्रियल वंशागति"
+    ],
+    "correct_option": 1,
+    "explanation_en": "An individual diploid human holds at most 2 alleles, while the population gene pool carries 3 (6 genotypes, 4 phenotypes).",
+    "explanation_hi": "जनसंख्या में 3 एलील होना बहु-विकल्पता है और I^A I^B का एक साथ अभिव्यक्त होना सह-प्रभाविता दर्शाता है।",
+    "shortcut_en": "Bio Principle: Multiple allelism (3 alleles in population) and Codominance (I^A & I^B both expressed in AB).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: बहु-विकल्पता (Multiple allelism) और सह-प्रभाविता (Codominance)।",
+    "formula_text": "Human Physiology — ABO Codominance & Multiple Alleles",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Botany Taxonomy",
+    "topic_name": "Gymnosperm Naked Seeds & Archegonia",
+    "difficulty": "moderate",
+    "question_en": "Which trait definitively distinguishes Gymnosperms (Cycas, Pinus, Cedrus) from Angiosperms?",
+    "question_hi": "निम्नलिखित में से कौन सा लक्षण अनावृतबीजी (जिम्नोस्पर्म जैसे साइकस, पाइनस) को आवृतबीजी (एंजियोस्पर्म) से स्पष्ट रूप से अलग करता है?",
+    "options_en": [
+      "Ovules are NOT enclosed inside any ovary wall, producing naked seeds without fruits or double fertilization",
+      "Absence of vascular xylem and phloem",
+      "Dominant haploid gametophyte generation",
+      "Possession of double fertilization with triploid 3n endosperm"
+    ],
+    "options_hi": [
+      "बीजांड किसी अंडाशय भित्ति से ढके नहीं होते, अतः फल रहित नग्न बीज बनते हैं और दोहरा निषेचन अनुपस्थित होता है",
+      "संवहन ऊतक का अभाव",
+      "प्रमुख अगुणित युग्मकोद्भिद अवस्था",
+      "त्रिगुणित 3n भ्रूणपोष के साथ दोहरा निषेचन"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Gymnosperm endosperm is haploid (n) formed pre-fertilization, whereas angiosperm endosperm is post-fertilization triploid (3n).",
+    "explanation_hi": "जिम्नोस्पर्म में अंडाशय न होने से नग्न बीज बनते हैं और भ्रूणपोष निषेचन से पहले ही अगुणित (n) बनता है।",
+    "shortcut_en": "Bio Principle: Ovules are NOT enclosed inside any ovary wall, producing naked seeds without fruits or double fertilization.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: बीजांड किसी अंडाशय भित्ति से ढके नहीं होते, अतः फल रहित नग्न बीज बनते हैं और दोहरा निषेचन अनुपस्थित होता है।",
+    "formula_text": "Botany Taxonomy — Gymnosperm Naked Seeds & Archegonia",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Biotechnology",
+    "topic_name": "Gel Electrophoresis DNA Banding",
+    "difficulty": "moderate",
+    "question_en": "In agarose gel electrophoresis, cleaved DNA fragments migrate toward the positive anode when electric current flows because:",
+    "question_hi": "एगारोज़ जेल वैद्युतकणसंचलन (Gel Electrophoresis) में DNA के टुकड़े विद्युत धारा प्रवाहित होने पर धनात्मक एनोड की ओर क्यों बढ़ते हैं?",
+    "options_en": [
+      "Histone proteins pull DNA toward cathode",
+      "Purine bases hold +2 positive charge at neutral pH",
+      "DNA carries a net negative charge on its sugar-phosphate backbone, and smaller fragments sieve faster toward the anode",
+      "Larger fragments outrun tiny ones through pores"
+    ],
+    "options_hi": [
+      "हिस्टोन प्रोटीन DNA को कैथोड खींचते हैं",
+      "प्यूरीन पर +2 धनावेश होता है",
+      "फॉस्फेट समूह के कारण DNA ऋणावेशित होता है और छोटे टुकड़े जेल के छिद्रों से तेजी से एनोड की ओर जाते हैं",
+      "बड़े टुकड़े तेजी से आगे भागते हैं"
+    ],
+    "correct_option": 2,
+    "explanation_en": "DNA bands are subsequently stained with Ethidium Bromide and visualized as bright orange bands under UV light.",
+    "explanation_hi": "ऋणावेशित DNA आकार के अनुसार अलग होता है (छोटे सबसे दूर एनोड के पास); इथिडियम ब्रोमाइड और UV प्रकाश से नारंगी बैंड दिखते हैं।",
+    "shortcut_en": "Bio Principle: DNA carries a net negative charge on its sugar-phosphate backbone, and smaller fragments sieve faster toward the anode.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: फॉस्फेट समूह के कारण DNA ऋणावेशित होता है और छोटे टुकड़े जेल के छिद्रों से तेजी से एनोड की ओर जाते हैं।",
+    "formula_text": "Biotechnology — Gel Electrophoresis DNA Banding",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Immunology",
+    "topic_name": "HIV Retrovirus Reverse Transcriptase",
+    "difficulty": "moderate",
+    "question_en": "Upon infecting human helper T-lymphocytes (CD4⁺) and macrophages, HIV uses which unique viral enzyme to copy its single-stranded RNA genome into double-stranded viral DNA?",
+    "question_hi": "मानव हेल्पर T-कोशिकाओं (CD4⁺) को संक्रमित करने के बाद HIV अपने ssRNA जीनोम से वायरल DNA बनाने के लिए किस एंजाइम का उपयोग करता है?",
+    "options_en": [
+      "RNA Replicase alone without host integration",
+      "Taq Restriction Endonuclease",
+      "DNA Helicase",
+      "Reverse Transcriptase"
+    ],
+    "options_hi": [
+      "बिना एकीकरण केवल RNA रेप्लिकेज",
+      "Taq एंडोन्यूक्लिऐज़",
+      "DNA हेलिकेज",
+      "रिवर्स ट्रांसक्रिप्टेज़ (Reverse Transcriptase)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Viral DNA integrates into the host genome via integrase, turning infected macrophages into persistent HIV factories while depleting helper T-cells.",
+    "explanation_hi": "रिवर्स ट्रांसक्रिप्टेज़ RNA से DNA बनाता है, जो मेजबान कोशिका के जीनोम में समाहित होकर लगातार नए वायरस बनाता है।",
+    "shortcut_en": "Bio Principle: Reverse Transcriptase.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: रिवर्स ट्रांसक्रिप्टेज़ (Reverse Transcriptase)।",
+    "formula_text": "Immunology — HIV Retrovirus Reverse Transcriptase",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Biochemistry",
+    "topic_name": "Competitive Enzyme Inhibition Vmax Km",
+    "difficulty": "moderate",
+    "question_en": "During competitive enzyme inhibition (such as malonate competing with succinate for succinate dehydrogenase), how do Km and Vmax change?",
+    "question_hi": "प्रतिस्पर्धी एंजाइम संदमन (जैसे सक्सिनेट डिहाइड्रोजनेज पर मैलोनेट द्वारा) में Km और Vmax किस प्रकार बदलते हैं?",
+    "options_en": [
+      "Both Vmax and Km decrease proportionally",
+      "Apparent Km INCREASES (lower apparent affinity), while Vmax remains UNCHANGED (overcome by excess substrate)",
+      "Km decreases while Vmax drops to zero",
+      "Vmax doubles while Km turns zero"
+    ],
+    "options_hi": [
+      "Km और Vmax दोनों समानुपाती घटते हैं",
+      "आभासी Km बढ़ता है, जबकि Vmax अपरिवर्तित रहता है (अधिक सबस्ट्रेट से इसे दूर किया जा सकता है)",
+      "Km घटता है और Vmax शून्य",
+      "Vmax दोगुना हो जाता है"
+    ],
+    "correct_option": 1,
+    "explanation_en": "High substrate outcompetes the inhibitor at the active site so maximal velocity Vmax stays achievable, though more substrate (higher Km) is needed.",
+    "explanation_hi": "सबस्ट्रेट की सांद्रता बढ़ाकर संदमन को रोका जा सकता है, इसलिए Vmax वही रहता है पर Km बढ़ जाता है।",
+    "shortcut_en": "Bio Principle: Apparent Km INCREASES (lower apparent affinity), while Vmax remains UNCHANGED (overcome by excess substrate).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: आभासी Km बढ़ता है, जबकि Vmax अपरिवर्तित रहता है (अधिक सबस्ट्रेट से इसे दूर किया जा सकता है)।",
+    "formula_text": "Biochemistry — Competitive Enzyme Inhibition Vmax Km",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Respiration",
+    "topic_name": "Krebs Cycle Substrate-Level Step",
+    "difficulty": "moderate",
+    "question_en": "In the Citric Acid (Krebs) Cycle occurring in the mitochondrial matrix, conversion of Succinyl-CoA to Succinate directly yields one molecule of:",
+    "question_hi": "माइटोकॉन्ड्रियल मैट्रिक्स में होने वाले क्रेब्स चक्र में सक्सिनाइल-CoA से सक्सिनेट बनने के चरण में सीधे किस उच्च-ऊर्जा अणु का निर्माण होता है?",
+    "options_en": [
+      "GTP (equivalent to 1 ATP via substrate-level phosphorylation)",
+      "FADH2",
+      "Acetyl-CoA",
+      "Pyruvate"
+    ],
+    "options_hi": [
+      "GTP (सबस्ट्रेट-स्तरीय फॉस्फोरिलीकरण द्वारा 1 ATP के समतुल्य)",
+      "FADH2",
+      "एसिटाइल-CoA",
+      "पायरुवेट"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Per acetyl-CoA turn, Krebs produces 3 NADH, 1 FADH2, 1 GTP, and 2 CO2 molecules (doubled per glucose).",
+    "explanation_hi": "प्रति क्रेब्स चक्र 3 NADH, 1 FADH2, 1 GTP व 2 CO2 बनते हैं; केवल सक्सिनाइल-CoA -> सक्सिनेट चरण में सीधा GTP (ATP) बनता है।",
+    "shortcut_en": "Bio Principle: GTP (equivalent to 1 ATP via substrate-level phosphorylation).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: GTP (सबस्ट्रेट-स्तरीय फॉस्फोरिलीकरण द्वारा 1 ATP के समतुल्य)।",
+    "formula_text": "Respiration — Krebs Cycle Substrate-Level Step",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Population Genetics",
+    "topic_name": "Hardy-Weinberg Carrier Frequency",
+    "difficulty": "hard",
+    "question_en": "In a large randomly mating population under Hardy-Weinberg equilibrium, 9% of individuals express an autosomal recessive trait (aa). What percentage of the population are unaffected heterozygous carriers (Aa)?",
+    "question_hi": "हार्डी-वीनबर्ग साम्यावस्था वाली एक बड़ी जनसंख्या में 9% व्यक्ति अप्रभावी लक्षण (aa) दर्शाते हैं। जनसंख्या का कितना प्रतिशत विषमयुग्मजी वाहक (Aa) होगा?",
+    "options_en": [
+      "21%",
+      "49%",
+      "30%",
+      "42%"
+    ],
+    "options_hi": [
+      "21%",
+      "49%",
+      "30%",
+      "42%"
+    ],
+    "correct_option": 3,
+    "explanation_en": "q² = 0.09 => q = 0.30. Since p + q = 1, p = 0.70. Heterozygote frequency 2pq = 2 × 0.70 × 0.30 = 0.42 = 42%.",
+    "explanation_hi": "q² = 0.09 => q = 0.3, p = 0.7; वाहक आवृत्ति 2pq = 2 × 0.7 × 0.3 = 0.42 = 42%।",
+    "shortcut_en": "Bio Principle: 42%.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 42%।",
+    "formula_text": "Population Genetics — Hardy-Weinberg Carrier Frequency",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Molecular Biology",
+    "topic_name": "Translation Aminoacyl-tRNA Wobble",
+    "difficulty": "hard",
+    "question_en": "Out of 64 triplet codons in the universal Genetic Code, how many encode amino acids versus act as Stop (nonsense) signals?",
+    "question_hi": "सार्वभौमिक आनुवंशिक कूट (Genetic Code) के 64 त्रिक कोडॉन में से कितने अमीनो अम्लों को कोड करते हैं और कितने स्टॉप (समापन) सिग्नल हैं?",
+    "options_en": [
+      "60 sense codons and 4 stop codons",
+      "61 sense codons encode 20 amino acids; 3 codons (UAA, UAG, UGA) are Stop codons",
+      "62 sense codons and 2 stop codons",
+      "20 sense codons and 44 spacer codons"
+    ],
+    "options_hi": [
+      "60 सेंस और 4 स्टॉप",
+      "61 सेंस कोडॉन (20 अमीनो अम्ल हेतु); 3 स्टॉप कोडॉन (UAA, UAG, UGA)",
+      "62 सेंस और 2 स्टॉप",
+      "20 सेंस और 44 स्पेसर"
+    ],
+    "correct_option": 1,
+    "explanation_en": "AUG serves dual roles: Methionine coding and translation start. UAA (ochre), UAG (amber), and UGA (opal) recruit release factors.",
+    "explanation_hi": "61 कोडॉन अमीनो अम्ल बनाते हैं (AUG प्रारंभ व मेथियोनीन दोनों हेतु) तथा UAA, UAG, UGA समापन कोडॉन हैं।",
+    "shortcut_en": "Bio Principle: 61 sense codons encode 20 amino acids; 3 codons (UAA, UAG, UGA) are Stop codons.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 61 सेंस कोडॉन (20 अमीनो अम्ल हेतु); 3 स्टॉप कोडॉन (UAA, UAG, UGA)।",
+    "formula_text": "Molecular Biology — Translation Aminoacyl-tRNA Wobble",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Ecology",
+    "topic_name": "Verhulst-Pearl Logistic Growth Point",
+    "difficulty": "hard",
+    "question_en": "In the Verhulst-Pearl logistic population growth equation dN/dt = rN((K - N)/K), population growth rate reaches ZERO and INFLECTION MAXIMUM respectively when N equals:",
+    "question_hi": "वर्हुल्स्ट-पर्ल लॉजिस्टिक जनसंख्या वृद्धि समीकरण dN/dt = rN((K-N)/K) में वृद्धि दर क्रमशः कब शून्य और कब अधिकतम होती है?",
+    "options_en": [
+      "Zero at N = K/2; Maximum at N = K",
+      "Zero at N = 0; Maximum at N = 2K",
+      "Zero growth at N = K (carrying capacity); Maximum growth at N = K/2",
+      "Constant linear growth regardless of K"
+    ],
+    "options_hi": [
+      "शून्य N = K/2 पर; अधिकतम K पर",
+      "शून्य 0 पर; अधिकतम 2K पर",
+      "शून्य वृद्धि N = K (वहन क्षमता) पर; अधिकतम वृद्धि दर N = K/2 पर",
+      "K से स्वतंत्र रैखिक वृद्धि"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Setting dN/dt = 0 gives N = K; differentiating rN(1 - N/K) w.r.t. N gives maximum slope at N = K/2 (the sigmoid S-curve midpoint).",
+    "explanation_hi": "N = K पर dN/dt = 0 (असिम्प्टोट) तथा S-वक्र के मध्य बिंदु N = K/2 पर वृद्धि दर सर्वाधिक होती है।",
+    "shortcut_en": "Bio Principle: Zero growth at N = K (carrying capacity); Maximum growth at N = K/2.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: शून्य वृद्धि N = K (वहन क्षमता) पर; अधिकतम वृद्धि दर N = K/2 पर।",
+    "formula_text": "Ecology — Verhulst-Pearl Logistic Growth Point",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Linkage Mapping",
+    "topic_name": "Three-Point Crossover Gene Order",
+    "difficulty": "hard",
+    "question_en": "On a chromosome, recombination frequencies are: A–B = 14%, B–C = 6%, and A–C = 20%. Identify the exact linear order of genes and distance A–C in centiMorgans.",
+    "question_hi": "एक गुणसूत्र पर जीनों के बीच पुनर्संयोजन आवृत्तियाँ हैं: A–B = 14%, B–C = 6%, A–C = 20%। जीनों का सही रैखिक क्रम और A–C दूरी (cM में) बताइए।",
+    "options_en": [
+      "Order A – B – C; distance = 20 cM",
+      "Order A – C – B; distance = 8 cM",
+      "Order B – A – C; distance = 20 cM",
+      "Order C – A – B; distance = 6 cM"
+    ],
+    "options_hi": [
+      "क्रम A – B – C; दूरी = 20 cM",
+      "क्रम A – C – B; 8 cM",
+      "क्रम B – A – C; 20 cM",
+      "क्रम C – A – B; 6 cM"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Since 14% + 6% = 20%, B must sit between outer loci A and C; 1% recombination = 1 map unit (1 cM).",
+    "explanation_hi": "14% + 6% = 20% होने से B अवश्य ही A और C के मध्य स्थित है (1% पुनर्संयोजन = 1 cM)।",
+    "shortcut_en": "Bio Principle: Order A – B – C; distance = 20 cM.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: क्रम A – B – C; दूरी = 20 cM।",
+    "formula_text": "Linkage Mapping — Three-Point Crossover Gene Order",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Transcription",
+    "topic_name": "Prokaryotic vs Eukaryotic Splicing",
+    "difficulty": "hard",
+    "question_en": "Which post-transcriptional modifications convert Eukaryotic primary transcript (hnRNA) into mature exportable mRNA inside the nucleus?",
+    "question_hi": "यूकैरियोट्स में प्राथमिक अनुलेख (hnRNA) को केंद्रक में परिपक्व mRNA में बदलने के लिए कौन से तीन प्रसंस्करण चरण होते हैं?",
+    "options_en": [
+      "Methylation of exons and deletion of 5' AUG codon",
+      "Direct coupling with ribosomes during transcription",
+      "5' m7G capping, 3' poly-A tailing, and spliceosome removal of non-coding introns (joining exons)",
+      "Conversion of uracil back into thymine in cytoplasm"
+    ],
+    "options_hi": [
+      "एक्सॉन का मेथिलीकरण",
+      "अनुलेखन के साथ ही राइबोसोम जुड़ाव",
+      "5' सिर पर m7G कैपिंग, 3' पर पॉली-A टेलिंग तथा स्प्लाइसियोसोम द्वारा इंट्रॉन हटाकर एक्सॉन जोड़ना (Splicing)",
+      "यूरैसिल का थायमीन में परिवर्तन"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Split-gene architecture with exons/introns is a hallmark of eukaryotes; prokaryotes lack introns and couple transcription-translation.",
+    "explanation_hi": "यूकैरियोटिक जीन खंडित होते हैं; अतः कैपिंग, टेलिंग और स्प्लाइसिंग द्वारा इंट्रॉन हटाए जाते हैं।",
+    "shortcut_en": "Bio Principle: 5' m7G capping, 3' poly-A tailing, and spliceosome removal of non-coding introns (joining exons).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 5' सिर पर m7G कैपिंग, 3' पर पॉली-A टेलिंग तथा स्प्लाइसियोसोम द्वारा इंट्रॉन हटाकर एक्सॉन जोड़ना (Splicing)।",
+    "formula_text": "Transcription — Prokaryotic vs Eukaryotic Splicing",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Human Physiology",
+    "topic_name": "RAAS Kidney Blood Pressure Cascade",
+    "difficulty": "hard",
+    "question_en": "When glomerular blood flow/GFR falls, Juxtaglomerular (JG) cells secrete Renin, triggering the RAAS cascade whose direct final vasoconstrictor and adrenal hormone are:",
+    "question_hi": "जब ग्लोमेरुलर रक्त प्रवाह (GFR) कम होता है, तो JG कोशिकाएं रेनिन स्रावित करती हैं; RAAS श्रृंखला में प्रत्यक्ष वाहिकासंकीर्णक और एड्रेनल हार्मोन क्रमशः कौन से हैं?",
+    "options_en": [
+      "ANF (vasoconstrictor) and Insulin",
+      "Erythropoietin and Calcitonin",
+      "Angiotensin II (vasoconstrictor) and Aldosterone (distal Na⁺/water reabsorption)",
+      "Cholecystokinin and Gastrin"
+    ],
+    "options_hi": [
+      "ANF और इंसुलिन",
+      "एरिथ्रोपोइटिन और कैल्सिटोनिन",
+      "एंजियोटेंसिन II (वाहिकासंकीर्णक) और एल्डोस्टेरोन (Na⁺ व जल पुनरावशोषण)",
+      "कोलेसिस्टोकाइनिन और गैस्ट्रिन"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Renin turns liver Angiotensinogen -> Angiotensin I -> ACE converts to Angiotensin II -> raises BP and triggers adrenal cortex Aldosterone (ANF opposes RAAS).",
+    "explanation_hi": "एंजियोटेंसिन II रक्तदाब बढ़ाता है व एड्रेनल कॉर्टेक्स से एल्डोस्टेरोन स्रावित करवाता है; ANF इसके विपरीत रक्तदाब घटाता है।",
+    "shortcut_en": "Bio Principle: Angiotensin II (vasoconstrictor) and Aldosterone (distal Na⁺/water reabsorption).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: एंजियोटेंसिन II (वाहिकासंकीर्णक) और एल्डोस्टेरोन (Na⁺ व जल पुनरावशोषण)।",
+    "formula_text": "Human Physiology — RAAS Kidney Blood Pressure Cascade",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Plant Physiology",
+    "topic_name": "Chemiosmotic Thylakoid Proton Gradient",
+    "difficulty": "hard",
+    "question_en": "According to Peter Mitchell's Chemiosmotic Hypothesis during light reactions of photosynthesis, protons (H⁺) accumulate inside which compartment to drive ATP synthase (CF0-CF1)?",
+    "question_hi": "प्रकाश संश्लेषण की प्रकाश अभिक्रिया में पीटर मिशेल की केमिओस्मोटिक परिकल्पना के अनुसार ATP संश्लेषण हेतु प्रोटॉन (H⁺) कहाँ एकत्रित होते हैं?",
+    "options_en": [
+      "Inside the Thylakoid Lumen (flowing outward into Stroma via CF0-CF1 to make ATP)",
+      "Inside the outer chloroplast envelope intermembrane space only",
+      "Into cytoplasmic vacuoles",
+      "In the Stroma while lumen turns strongly alkaline"
+    ],
+    "options_hi": [
+      "थायलाकोइड ल्यूमेन के भीतर (और बाहर स्ट्रोमा में CF0-CF1 से निकलते समय ATP बनाते हैं)",
+      "केवल क्लोरोप्लास्ट की बाहरी झिल्लियों के बीच",
+      "कोशिका रिक्तिका में",
+      "स्ट्रोमा में (जबकि ल्यूमेन क्षारीय होता है)"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Notice the topological contrast: Mitochondria pump H⁺ into the intermembrane space, whereas chloroplasts accumulate H⁺ inside the thylakoid lumen.",
+    "explanation_hi": "माइटोकॉन्ड्रिया के विपरीत क्लोरोप्लास्ट में प्रोटॉन (H⁺) थायलाकोइड ल्यूमेन के अंदर जमा होते हैं और स्ट्रोमा में लौटते समय ATP बनता है।",
+    "shortcut_en": "Bio Principle: Inside the Thylakoid Lumen (flowing outward into Stroma via CF0-CF1 to make ATP).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: थायलाकोइड ल्यूमेन के भीतर (और बाहर स्ट्रोमा में CF0-CF1 से निकलते समय ATP बनाते हैं)।",
+    "formula_text": "Plant Physiology — Chemiosmotic Thylakoid Proton Gradient",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Human Physiology",
+    "topic_name": "ABO Mother-Fetus Rh Incompatibility",
+    "difficulty": "hard",
+    "question_en": "Erythroblastosis foetalis occurs dangerously in a second pregnancy when an Rh⁻ mother carries an Rh⁺ fetus after prior sensitization. How is it prevented immediately after the first Rh⁺ delivery?",
+    "question_hi": "Rh⁻ माता और Rh⁺ शिशु के बीच द्वितीय गर्भावस्था में एरिथ्रोब्लास्टोसिस फीटैलिस से बचाव के लिए प्रथम प्रसव के तुरंत बाद माँ को क्या दिया जाता है?",
+    "options_en": [
+      "Transfusion of AB+ blood to mother monthly",
+      "Injection of Anti-Rh (RhoGAM) antibodies to mother immediately after first delivery",
+      "Complete suppression of mother's bone marrow indefinitely",
+      "Oral Vitamin K tablets to fetus at week 6"
+    ],
+    "options_hi": [
+      "माँ को मासिक AB+ रक्त आधान",
+      "प्रथम प्रसव के तुरंत बाद माँ को एंटी-Rh (Anti-D / RhoGAM) एंटीबॉडी का इंजेक्शन",
+      "अस्थिमज्जा का पूर्ण दमन",
+      "भ्रूण को विटामिन K की गोलियाँ"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Anti-Rh antibodies neutralize any fetal Rh⁺ RBCs entering maternal circulation before maternal B-memory cells sensitize.",
+    "explanation_hi": "एंटी-Rh इंजेक्शन शिशु की Rh⁺ लाल कणिकाओं को नष्ट कर देता है ताकि माँ के शरीर में स्थायी एंटीबॉडी न बनें।",
+    "shortcut_en": "Bio Principle: Injection of Anti-Rh (RhoGAM) antibodies to mother immediately after first delivery.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: प्रथम प्रसव के तुरंत बाद माँ को एंटी-Rh (Anti-D / RhoGAM) एंटीबॉडी का इंजेक्शन।",
+    "formula_text": "Human Physiology — ABO Mother-Fetus Rh Incompatibility",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Molecular Genetics",
+    "topic_name": "Okazaki Fragments Discontinuous Synthesis",
+    "difficulty": "hard",
+    "question_en": "Why must DNA Polymerase III synthesize one daughter strand discontinuously as Okazaki fragments during DNA replication?",
+    "question_hi": "DNA प्रतिकृति के दौरान DNA पॉलीमरेज III एक रज्जुक को ओकाज़ाकी खंडों (Okazaki fragments) के रूप में असतत क्यों संश्लेषित करता है?",
+    "options_en": [
+      "The enzyme lacks ligase activity on leading strands",
+      "Okazaki RNA primers refuse to bind 3'->5' templates",
+      "Helix unwinds only every third base pair",
+      "DNA polymerase catalyzes nucleotide polymerization strictly in the 5' -> 3' direction on antiparallel duplex strands"
+    ],
+    "options_hi": [
+      "अग्रणी रज्जुक पर लाइगेज की कमी होती है",
+      "प्राइमर 3'->5' टेम्पलेट से नहीं जुड़ते",
+      "हेलिक्स हर तीसरे क्षारक पर ही खुलता है",
+      "DNA पॉलीमरेज केवल 5' -> 3' दिशा में ही बहुलीकरण कर सकता है और DNA के दोनों रज्जुक प्रतिसमानांतर हैं"
+    ],
+    "correct_option": 3,
+    "explanation_en": "On the 3'->5' template, 5'->3' synthesis proceeds continuously toward the fork; on the 5'->3' template, it must move away in short fragments later joined by DNA Ligase.",
+    "explanation_hi": "दोनों स्ट्रैंड प्रतिसमानांतर हैं और पॉलीमरेज केवल 5'->3' दिशा में जुड़ता है; अतः लैगिंग स्ट्रैंड खंडों में बनता है जिन्हें DNA लाइगेज जोड़ता है।",
+    "shortcut_en": "Bio Principle: DNA polymerase catalyzes nucleotide polymerization strictly in the 5' -> 3' direction on antiparallel duplex strands.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: DNA पॉलीमरेज केवल 5' -> 3' दिशा में ही बहुलीकरण कर सकता है और DNA के दोनों रज्जुक प्रतिसमानांतर हैं।",
+    "formula_text": "Molecular Genetics — Okazaki Fragments Discontinuous Synthesis",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "NEET Biology & Medical Science",
+    "subject_name": "Biology",
+    "chapter_name": "Biodiversity",
+    "topic_name": "Species-Area Log Slope Z Value",
+    "difficulty": "hard",
+    "question_en": "In Alexander von Humboldt's Species-Area relationship log S = log C + Z log A, ecologists find Z typically falls in 0.1–0.2 for regional taxa, whereas across entire continents (frugivorous birds/mammals) Z rises steeply to:",
+    "question_hi": "अलेक्जेंडर वॉन हम्बोल्ट के प्रजाति-क्षेत्र संबंध log S = log C + Z log A में सामान्य क्षेत्रों के लिए Z = 0.1–0.2 होता है, लेकिन पूरे महाद्वीपों (फलभक्षी पक्षियों/स्तनधारियों) के लिए ढलान Z कितना बढ़ जाता है?",
+    "options_en": [
+      "0.01 to 0.05",
+      "Negative -0.5",
+      "0.6 to 1.2 (specifically ~1.15)",
+      "10.0 to 12.0"
+    ],
+    "options_hi": [
+      "0.01 से 0.05",
+      "ऋणात्मक -0.5",
+      "0.6 से 1.2 (विशेषतः लगभग 1.15)",
+      "10.0 से 12.0"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Larger continental geographic areas encompass multiple diverse biomes and speciation zones, making species richness rise much more steeply (Z ~ 1.15).",
+    "explanation_hi": "विशाल महाद्वीपीय क्षेत्रों में कई पारिस्थितिकी तंत्र होने से ढलान (Z) काफी तीव्र होकर 0.6–1.2 (लगभग 1.15) हो जाता है।",
+    "shortcut_en": "Bio Principle: 0.6 to 1.2 (specifically ~1.15).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 0.6 से 1.2 (विशेषतः लगभग 1.15)।",
+    "formula_text": "Biodiversity — Species-Area Log Slope Z Value",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug",
+      "rrb-ntpc"
+    ]
+  }
+]

@@ -5,10 +5,16 @@ export function formatSlotCode(slotNumber) {
 }
 
 export function getExamPatternPills(exam) {
-  const p =
-    exam?.pattern_json && typeof exam.pattern_json === 'object'
-      ? exam.pattern_json
-      : {};
+  let p = exam?.pattern_json;
+  if (typeof p === 'string') {
+    try {
+      p = JSON.parse(p);
+    } catch {
+      return p.trim() ? [p.trim()] : [];
+    }
+  }
+  if (!p || typeof p !== 'object') return [];
+
   const pills = [];
   if (p.questions) pills.push(`${p.questions} Qs`);
   if (p.marks) pills.push(`${p.marks} Marks`);
@@ -33,47 +39,100 @@ export function getExamPatternPills(exam) {
 }
 
 /**
- * Counts questions per mock_tests.id across both `questions.test_id` and `mock_test_questions`.
+ * Extracts question counts from embedded `mock_test_questions(count)` / `questions(count)`
+ * on `mock_tests` rows without scanning huge junction tables.
+ */
+export function buildCountMapFromEmbeddedMocks(mocks = []) {
+  const countMap = new Map();
+  (mocks ?? []).forEach((m) => {
+    if (!m?.id) return;
+    const junctionCount = Array.isArray(m.mock_test_questions)
+      ? Number(m.mock_test_questions[0]?.count ?? 0)
+      : 0;
+    const directCount = Array.isArray(m.questions)
+      ? Number(m.questions[0]?.count ?? 0)
+      : 0;
+    countMap.set(m.id, Math.max(junctionCount, directCount));
+  });
+  return countMap;
+}
+
+/**
+ * Counts questions per mock_tests.id safely in small chunks via Promise.allSettled.
  */
 export async function getQuestionCountsByTestId(db, testIds = null) {
   const countMap = new Map();
-  if (Array.isArray(testIds) && testIds.length === 0) {
+  if (!db || (Array.isArray(testIds) && testIds.length === 0)) {
     return countMap;
   }
 
-  let qDirect = db.from('questions').select('id, test_id').not('test_id', 'is', null);
-  let qJunction = db.from('mock_test_questions').select('question_id, test_id');
+  try {
+    const seenPerTest = new Map();
+    const track = (testId, qId) => {
+      if (!testId || !qId) return;
+      if (!seenPerTest.has(testId)) seenPerTest.set(testId, new Set());
+      seenPerTest.get(testId).add(qId);
+    };
 
-  if (Array.isArray(testIds) && testIds.length > 0 && testIds.length <= 200) {
-    qDirect = qDirect.in('test_id', testIds);
-    qJunction = qJunction.in('test_id', testIds);
-  } else {
-    qDirect = qDirect.limit(10000);
-    qJunction = qJunction.limit(10000);
+    if (Array.isArray(testIds) && testIds.length > 0) {
+      const chunks = [];
+      for (let i = 0; i < testIds.length; i += 40) {
+        chunks.push(testIds.slice(i, i + 40));
+      }
+
+      const settled = await Promise.allSettled(
+        chunks.flatMap((chunk) => [
+          db
+            .from('mock_test_questions')
+            .select('question_id, test_id')
+            .in('test_id', chunk),
+          db
+            .from('questions')
+            .select('id, test_id')
+            .in('test_id', chunk),
+        ])
+      );
+
+      settled.forEach((res) => {
+        if (res.status === 'fulfilled' && !res.value?.error) {
+          (res.value.data ?? []).forEach((row) => {
+            track(row.test_id, row.question_id || row.id);
+          });
+        }
+      });
+    } else {
+      const [directRes, junctionRes] = await Promise.allSettled([
+        db.from('questions').select('id, test_id').not('test_id', 'is', null).limit(1000),
+        db.from('mock_test_questions').select('question_id, test_id').limit(1000),
+      ]);
+
+      if (directRes.status === 'fulfilled' && !directRes.value?.error) {
+        (directRes.value.data ?? []).forEach((row) => track(row.test_id, row.id));
+      }
+      if (junctionRes.status === 'fulfilled' && !junctionRes.value?.error) {
+        (junctionRes.value.data ?? []).forEach((row) =>
+          track(row.test_id, row.question_id)
+        );
+      }
+    }
+
+    seenPerTest.forEach((set, testId) => {
+      countMap.set(testId, set.size);
+    });
+  } catch {
+    return countMap;
   }
 
-  const [directRes, junctionRes] = await Promise.allSettled([qDirect, qJunction]);
-
-  const seenPerTest = new Map();
-  const track = (testId, qId) => {
-    if (!testId || !qId) return;
-    if (!seenPerTest.has(testId)) seenPerTest.set(testId, new Set());
-    seenPerTest.get(testId).add(qId);
-  };
-
-  if (directRes.status === 'fulfilled' && !directRes.value?.error) {
-    (directRes.value.data ?? []).forEach((row) => track(row.test_id, row.id));
-  }
-  if (junctionRes.status === 'fulfilled' && !junctionRes.value?.error) {
-    (junctionRes.value.data ?? []).forEach((row) =>
-      track(row.test_id, row.question_id)
-    );
-  }
-
-  seenPerTest.forEach((set, testId) => {
-    countMap.set(testId, set.size);
-  });
   return countMap;
+}
+
+function stripEmbeddedCountFields(m) {
+  const {
+    mock_test_questions: _mtq,
+    questions: _qs,
+    ...plain
+  } = m;
+  return plain;
 }
 
 /**
@@ -94,8 +153,11 @@ export function buildCompetitiveSlotsIndex(mocks, examSubjects, questionCountMap
   };
 
   const withCount = (m) => ({
-    ...m,
-    questionCount: questionCountMap.get(m.id) ?? 0,
+    ...stripEmbeddedCountFields(m),
+    questionCount:
+      typeof m.questionCount === 'number'
+        ? m.questionCount
+        : questionCountMap?.get(m.id) ?? 0,
   });
 
   // 1. Place explicit slot_number tests first
@@ -111,7 +173,10 @@ export function buildCompetitiveSlotsIndex(mocks, examSubjects, questionCountMap
   // 2. Map legacy published tests without slot_number into open slots if they have questions
   (mocks ?? []).forEach((m) => {
     if (!m.exam_id || m.university_subject_id || m.slot_number) return;
-    const qCount = questionCountMap.get(m.id) ?? 0;
+    const qCount =
+      typeof m.questionCount === 'number'
+        ? m.questionCount
+        : questionCountMap?.get(m.id) ?? 0;
     if (qCount === 0) return;
 
     let bucketKey = 'full';
@@ -155,8 +220,11 @@ export function buildUniversitySlotsIndex(mocks, questionCountMap) {
     if (slotNum >= 1 && slotNum <= TOTAL_MOCK_SLOTS) {
       if (!index[m.university_subject_id]) index[m.university_subject_id] = {};
       index[m.university_subject_id][slotNum] = {
-        ...m,
-        questionCount: questionCountMap.get(m.id) ?? 0,
+        ...stripEmbeddedCountFields(m),
+        questionCount:
+          typeof m.questionCount === 'number'
+            ? m.questionCount
+            : questionCountMap?.get(m.id) ?? 0,
       };
     }
   });

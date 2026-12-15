@@ -1,0 +1,1802 @@
+[
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coded Inequalities",
+    "topic_name": "Chain Inequality Deduction",
+    "difficulty": "easy",
+    "question_en": "Statement: P > Q ≥ R = S < T. Conclusions: (I) P > S  (II) T > R. Identify which conclusion definitely holds true.",
+    "question_hi": "कथन: P > Q ≥ R = S < T। निष्कर्ष: (I) P > S  (II) T > R। कौन सा निष्कर्ष निश्चित रूप से सत्य है?",
+    "options_en": [
+      "Only I follows",
+      "Both I and II follow",
+      "Only II follows",
+      "Neither I nor II follows"
+    ],
+    "options_hi": [
+      "केवल I अनुसरण करता है",
+      "I और II दोनों अनुसरण करते हैं",
+      "केवल II अनुसरण करता है",
+      "न तो I और न ही II अनुसरण करता है"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Tracing operator priority (> beats ≥ beats =) across uninterrupted signs in \"P > Q ≥ R = S < T\" proves \"Both I and II follow\".",
+    "explanation_hi": "\"P > Q ≥ R = S < T\" में चिह्नों के क्रम (>, ≥, =) की जाँच करने पर \"Both I and II follow\" निश्चित सत्य सिद्ध होता है।",
+    "shortcut_en": "Opposite signs between two terms immediately block any definite relation.",
+    "shortcut_hi": "विपरीत चिह्न आते ही दोनों पदों के बीच कोई निश्चित निष्कर्ष नहीं बनता।",
+    "formula_text": "Priority: > / < overrides ≥ / ≤ overrides =",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coded Inequalities",
+    "topic_name": "Chain Inequality Deduction",
+    "difficulty": "easy",
+    "question_en": "Statement: A ≥ B > C = D ≤ E. Conclusions: (I) A > D  (II) E ≥ C. Identify which conclusion definitely holds true.",
+    "question_hi": "कथन: A ≥ B > C = D ≤ E। निष्कर्ष: (I) A > D  (II) E ≥ C। कौन सा निष्कर्ष निश्चित रूप से सत्य है?",
+    "options_en": [
+      "Only I follows",
+      "Only II follows",
+      "Both I and II follow",
+      "Neither I nor II follows"
+    ],
+    "options_hi": [
+      "केवल I अनुसरण करता है",
+      "केवल II अनुसरण करता है",
+      "I और II दोनों अनुसरण करते हैं",
+      "न तो I और न ही II अनुसरण करता है"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Tracing operator priority (> beats ≥ beats =) across uninterrupted signs in \"A ≥ B > C = D ≤ E\" proves \"Both I and II follow\".",
+    "explanation_hi": "\"A ≥ B > C = D ≤ E\" में चिह्नों के क्रम (>, ≥, =) की जाँच करने पर \"Both I and II follow\" निश्चित सत्य सिद्ध होता है।",
+    "shortcut_en": "Opposite signs between two terms immediately block any definite relation.",
+    "shortcut_hi": "विपरीत चिह्न आते ही दोनों पदों के बीच कोई निश्चित निष्कर्ष नहीं बनता।",
+    "formula_text": "Priority: > / < overrides ≥ / ≤ overrides =",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coded Inequalities",
+    "topic_name": "Chain Inequality Deduction",
+    "difficulty": "easy",
+    "question_en": "Statement: K < L ≤ M = N < O. Conclusions: (I) K < M  (II) O > L. Identify which conclusion definitely holds true.",
+    "question_hi": "कथन: K < L ≤ M = N < O। निष्कर्ष: (I) K < M  (II) O > L। कौन सा निष्कर्ष निश्चित रूप से सत्य है?",
+    "options_en": [
+      "Both I and II follow",
+      "Only I follows",
+      "Only II follows",
+      "Neither I nor II follows"
+    ],
+    "options_hi": [
+      "I और II दोनों अनुसरण करते हैं",
+      "केवल I अनुसरण करता है",
+      "केवल II अनुसरण करता है",
+      "न तो I और न ही II अनुसरण करता है"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Tracing operator priority (> beats ≥ beats =) across uninterrupted signs in \"K < L ≤ M = N < O\" proves \"Both I and II follow\".",
+    "explanation_hi": "\"K < L ≤ M = N < O\" में चिह्नों के क्रम (>, ≥, =) की जाँच करने पर \"Both I and II follow\" निश्चित सत्य सिद्ध होता है।",
+    "shortcut_en": "Opposite signs between two terms immediately block any definite relation.",
+    "shortcut_hi": "विपरीत चिह्न आते ही दोनों पदों के बीच कोई निश्चित निष्कर्ष नहीं बनता।",
+    "formula_text": "Priority: > / < overrides ≥ / ≤ overrides =",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coded Inequalities",
+    "topic_name": "Chain Inequality Deduction",
+    "difficulty": "easy",
+    "question_en": "Statement: X = Y ≥ Z > W ≤ V. Conclusions: (I) X ≥ W  (II) Y > V. Identify which conclusion definitely holds true.",
+    "question_hi": "कथन: X = Y ≥ Z > W ≤ V। निष्कर्ष: (I) X ≥ W  (II) Y > V। कौन सा निष्कर्ष निश्चित रूप से सत्य है?",
+    "options_en": [
+      "Only I follows",
+      "Only II follows",
+      "Both I and II follow",
+      "Neither I nor II follows"
+    ],
+    "options_hi": [
+      "केवल I अनुसरण करता है",
+      "केवल II अनुसरण करता है",
+      "I और II दोनों अनुसरण करते हैं",
+      "न तो I और न ही II अनुसरण करता है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Tracing operator priority (> beats ≥ beats =) across uninterrupted signs in \"X = Y ≥ Z > W ≤ V\" proves \"Neither I nor II follows\".",
+    "explanation_hi": "\"X = Y ≥ Z > W ≤ V\" में चिह्नों के क्रम (>, ≥, =) की जाँच करने पर \"Neither I nor II follows\" निश्चित सत्य सिद्ध होता है।",
+    "shortcut_en": "Opposite signs between two terms immediately block any definite relation.",
+    "shortcut_hi": "विपरीत चिह्न आते ही दोनों पदों के बीच कोई निश्चित निष्कर्ष नहीं बनता।",
+    "formula_text": "Priority: > / < overrides ≥ / ≤ overrides =",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coded Inequalities",
+    "topic_name": "Chain Inequality Deduction",
+    "difficulty": "easy",
+    "question_en": "Statement: M > N = O ≥ P > Q. Conclusions: (I) M > P  (II) N < Q. Identify which conclusion definitely holds true.",
+    "question_hi": "कथन: M > N = O ≥ P > Q। निष्कर्ष: (I) M > P  (II) N < Q। कौन सा निष्कर्ष निश्चित रूप से सत्य है?",
+    "options_en": [
+      "Only I follows",
+      "Only II follows",
+      "Both I and II follow",
+      "Neither I nor II follows"
+    ],
+    "options_hi": [
+      "केवल I अनुसरण करता है",
+      "केवल II अनुसरण करता है",
+      "I और II दोनों अनुसरण करते हैं",
+      "न तो I और न ही II अनुसरण करता है"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Tracing operator priority (> beats ≥ beats =) across uninterrupted signs in \"M > N = O ≥ P > Q\" proves \"Only I follows\".",
+    "explanation_hi": "\"M > N = O ≥ P > Q\" में चिह्नों के क्रम (>, ≥, =) की जाँच करने पर \"Only I follows\" निश्चित सत्य सिद्ध होता है।",
+    "shortcut_en": "Opposite signs between two terms immediately block any definite relation.",
+    "shortcut_hi": "विपरीत चिह्न आते ही दोनों पदों के बीच कोई निश्चित निष्कर्ष नहीं बनता।",
+    "formula_text": "Priority: > / < overrides ≥ / ≤ overrides =",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coded Inequalities",
+    "topic_name": "Chain Inequality Deduction",
+    "difficulty": "easy",
+    "question_en": "Statement: R ≤ S < T = U ≥ V. Conclusions: (I) R < U  (II) V > T. Identify which conclusion definitely holds true.",
+    "question_hi": "कथन: R ≤ S < T = U ≥ V। निष्कर्ष: (I) R < U  (II) V > T। कौन सा निष्कर्ष निश्चित रूप से सत्य है?",
+    "options_en": [
+      "Only II follows",
+      "Only I follows",
+      "Both I and II follow",
+      "Neither I nor II follows"
+    ],
+    "options_hi": [
+      "केवल II अनुसरण करता है",
+      "केवल I अनुसरण करता है",
+      "I और II दोनों अनुसरण करते हैं",
+      "न तो I और न ही II अनुसरण करता है"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Tracing operator priority (> beats ≥ beats =) across uninterrupted signs in \"R ≤ S < T = U ≥ V\" proves \"Only I follows\".",
+    "explanation_hi": "\"R ≤ S < T = U ≥ V\" में चिह्नों के क्रम (>, ≥, =) की जाँच करने पर \"Only I follows\" निश्चित सत्य सिद्ध होता है।",
+    "shortcut_en": "Opposite signs between two terms immediately block any definite relation.",
+    "shortcut_hi": "विपरीत चिह्न आते ही दोनों पदों के बीच कोई निश्चित निष्कर्ष नहीं बनता।",
+    "formula_text": "Priority: > / < overrides ≥ / ≤ overrides =",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coded Inequalities",
+    "topic_name": "Chain Inequality Deduction",
+    "difficulty": "easy",
+    "question_en": "Statement: D ≥ E = F > G ≥ H. Conclusions: (I) D > G  (II) F ≥ H. Identify which conclusion definitely holds true.",
+    "question_hi": "कथन: D ≥ E = F > G ≥ H। निष्कर्ष: (I) D > G  (II) F ≥ H। कौन सा निष्कर्ष निश्चित रूप से सत्य है?",
+    "options_en": [
+      "Only II follows",
+      "Both I and II follow",
+      "Only I follows",
+      "Neither I nor II follows"
+    ],
+    "options_hi": [
+      "केवल II अनुसरण करता है",
+      "I और II दोनों अनुसरण करते हैं",
+      "केवल I अनुसरण करता है",
+      "न तो I और न ही II अनुसरण करता है"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Tracing operator priority (> beats ≥ beats =) across uninterrupted signs in \"D ≥ E = F > G ≥ H\" proves \"Only I follows\".",
+    "explanation_hi": "\"D ≥ E = F > G ≥ H\" में चिह्नों के क्रम (>, ≥, =) की जाँच करने पर \"Only I follows\" निश्चित सत्य सिद्ध होता है।",
+    "shortcut_en": "Opposite signs between two terms immediately block any definite relation.",
+    "shortcut_hi": "विपरीत चिह्न आते ही दोनों पदों के बीच कोई निश्चित निष्कर्ष नहीं बनता।",
+    "formula_text": "Priority: > / < overrides ≥ / ≤ overrides =",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coded Inequalities",
+    "topic_name": "Chain Inequality Deduction",
+    "difficulty": "easy",
+    "question_en": "Statement: J > K = L ≥ M < N. Conclusions: (I) J > M  (II) L ≤ N. Identify which conclusion definitely holds true.",
+    "question_hi": "कथन: J > K = L ≥ M < N। निष्कर्ष: (I) J > M  (II) L ≤ N। कौन सा निष्कर्ष निश्चित रूप से सत्य है?",
+    "options_en": [
+      "Only II follows",
+      "Both I and II follow",
+      "Neither I nor II follows",
+      "Only I follows"
+    ],
+    "options_hi": [
+      "केवल II अनुसरण करता है",
+      "I और II दोनों अनुसरण करते हैं",
+      "न तो I और न ही II अनुसरण करता है",
+      "केवल I अनुसरण करता है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Tracing operator priority (> beats ≥ beats =) across uninterrupted signs in \"J > K = L ≥ M < N\" proves \"Only I follows\".",
+    "explanation_hi": "\"J > K = L ≥ M < N\" में चिह्नों के क्रम (>, ≥, =) की जाँच करने पर \"Only I follows\" निश्चित सत्य सिद्ध होता है।",
+    "shortcut_en": "Opposite signs between two terms immediately block any definite relation.",
+    "shortcut_hi": "विपरीत चिह्न आते ही दोनों पदों के बीच कोई निश्चित निष्कर्ष नहीं बनता।",
+    "formula_text": "Priority: > / < overrides ≥ / ≤ overrides =",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coded Inequalities",
+    "topic_name": "Chain Inequality Deduction",
+    "difficulty": "moderate",
+    "question_en": "Statement: B < C < D = E ≥ F. Conclusions: (I) B < E  (II) C ≥ F. Identify which conclusion definitely holds true.",
+    "question_hi": "कथन: B < C < D = E ≥ F। निष्कर्ष: (I) B < E  (II) C ≥ F। कौन सा निष्कर्ष निश्चित रूप से सत्य है?",
+    "options_en": [
+      "Only II follows",
+      "Only I follows",
+      "Both I and II follow",
+      "Neither I nor II follows"
+    ],
+    "options_hi": [
+      "केवल II अनुसरण करता है",
+      "केवल I अनुसरण करता है",
+      "I और II दोनों अनुसरण करते हैं",
+      "न तो I और न ही II अनुसरण करता है"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Tracing operator priority (> beats ≥ beats =) across uninterrupted signs in \"B < C < D = E ≥ F\" proves \"Only I follows\".",
+    "explanation_hi": "\"B < C < D = E ≥ F\" में चिह्नों के क्रम (>, ≥, =) की जाँच करने पर \"Only I follows\" निश्चित सत्य सिद्ध होता है।",
+    "shortcut_en": "Opposite signs between two terms immediately block any definite relation.",
+    "shortcut_hi": "विपरीत चिह्न आते ही दोनों पदों के बीच कोई निश्चित निष्कर्ष नहीं बनता।",
+    "formula_text": "Priority: > / < overrides ≥ / ≤ overrides =",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coded Inequalities",
+    "topic_name": "Chain Inequality Deduction",
+    "difficulty": "moderate",
+    "question_en": "Statement: W ≥ X ≥ Y = Z. Conclusions: (I) W ≥ Z  (II) W > Z. Identify which conclusion definitely holds true.",
+    "question_hi": "कथन: W ≥ X ≥ Y = Z। निष्कर्ष: (I) W ≥ Z  (II) W > Z। कौन सा निष्कर्ष निश्चित रूप से सत्य है?",
+    "options_en": [
+      "Only I follows",
+      "Only II follows",
+      "Both I and II follow",
+      "Either I or II follows"
+    ],
+    "options_hi": [
+      "केवल I अनुसरण करता है",
+      "केवल II अनुसरण करता है",
+      "I और II दोनों अनुसरण करते हैं",
+      "या तो I या II अनुसरण करता है"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Tracing operator priority (> beats ≥ beats =) across uninterrupted signs in \"W ≥ X ≥ Y = Z\" proves \"Only I follows\".",
+    "explanation_hi": "\"W ≥ X ≥ Y = Z\" में चिह्नों के क्रम (>, ≥, =) की जाँच करने पर \"Only I follows\" निश्चित सत्य सिद्ध होता है।",
+    "shortcut_en": "Opposite signs between two terms immediately block any definite relation.",
+    "shortcut_hi": "विपरीत चिह्न आते ही दोनों पदों के बीच कोई निश्चित निष्कर्ष नहीं बनता।",
+    "formula_text": "Priority: > / < overrides ≥ / ≤ overrides =",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coded Inequalities",
+    "topic_name": "Chain Inequality Deduction",
+    "difficulty": "moderate",
+    "question_en": "Statement: G = H > I ≥ J = K. Conclusions: (I) G > J  (II) H > K. Identify which conclusion definitely holds true.",
+    "question_hi": "कथन: G = H > I ≥ J = K। निष्कर्ष: (I) G > J  (II) H > K। कौन सा निष्कर्ष निश्चित रूप से सत्य है?",
+    "options_en": [
+      "Only I follows",
+      "Only II follows",
+      "Both I and II follow",
+      "Neither I nor II follows"
+    ],
+    "options_hi": [
+      "केवल I अनुसरण करता है",
+      "केवल II अनुसरण करता है",
+      "I और II दोनों अनुसरण करते हैं",
+      "न तो I और न ही II अनुसरण करता है"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Tracing operator priority (> beats ≥ beats =) across uninterrupted signs in \"G = H > I ≥ J = K\" proves \"Both I and II follow\".",
+    "explanation_hi": "\"G = H > I ≥ J = K\" में चिह्नों के क्रम (>, ≥, =) की जाँच करने पर \"Both I and II follow\" निश्चित सत्य सिद्ध होता है।",
+    "shortcut_en": "Opposite signs between two terms immediately block any definite relation.",
+    "shortcut_hi": "विपरीत चिह्न आते ही दोनों पदों के बीच कोई निश्चित निष्कर्ष नहीं बनता।",
+    "formula_text": "Priority: > / < overrides ≥ / ≤ overrides =",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coded Inequalities",
+    "topic_name": "Chain Inequality Deduction",
+    "difficulty": "moderate",
+    "question_en": "Statement: T ≤ U ≤ V = W < X. Conclusions: (I) X > T  (II) V ≥ T. Identify which conclusion definitely holds true.",
+    "question_hi": "कथन: T ≤ U ≤ V = W < X। निष्कर्ष: (I) X > T  (II) V ≥ T। कौन सा निष्कर्ष निश्चित रूप से सत्य है?",
+    "options_en": [
+      "Only I follows",
+      "Only II follows",
+      "Neither I nor II follows",
+      "Both I and II follow"
+    ],
+    "options_hi": [
+      "केवल I अनुसरण करता है",
+      "केवल II अनुसरण करता है",
+      "न तो I और न ही II अनुसरण करता है",
+      "I और II दोनों अनुसरण करते हैं"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Tracing operator priority (> beats ≥ beats =) across uninterrupted signs in \"T ≤ U ≤ V = W < X\" proves \"Both I and II follow\".",
+    "explanation_hi": "\"T ≤ U ≤ V = W < X\" में चिह्नों के क्रम (>, ≥, =) की जाँच करने पर \"Both I and II follow\" निश्चित सत्य सिद्ध होता है।",
+    "shortcut_en": "Opposite signs between two terms immediately block any definite relation.",
+    "shortcut_hi": "विपरीत चिह्न आते ही दोनों पदों के बीच कोई निश्चित निष्कर्ष नहीं बनता।",
+    "formula_text": "Priority: > / < overrides ≥ / ≤ overrides =",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coded Inequalities",
+    "topic_name": "Chain Inequality Deduction",
+    "difficulty": "moderate",
+    "question_en": "Statement: A > B < C = D ≤ E. Conclusions: (I) A > D  (II) C ≤ E. Identify which conclusion definitely holds true.",
+    "question_hi": "कथन: A > B < C = D ≤ E। निष्कर्ष: (I) A > D  (II) C ≤ E। कौन सा निष्कर्ष निश्चित रूप से सत्य है?",
+    "options_en": [
+      "Only I follows",
+      "Only II follows",
+      "Both I and II follow",
+      "Neither I nor II follows"
+    ],
+    "options_hi": [
+      "केवल I अनुसरण करता है",
+      "केवल II अनुसरण करता है",
+      "I और II दोनों अनुसरण करते हैं",
+      "न तो I और न ही II अनुसरण करता है"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Tracing operator priority (> beats ≥ beats =) across uninterrupted signs in \"A > B < C = D ≤ E\" proves \"Only II follows\".",
+    "explanation_hi": "\"A > B < C = D ≤ E\" में चिह्नों के क्रम (>, ≥, =) की जाँच करने पर \"Only II follows\" निश्चित सत्य सिद्ध होता है।",
+    "shortcut_en": "Opposite signs between two terms immediately block any definite relation.",
+    "shortcut_hi": "विपरीत चिह्न आते ही दोनों पदों के बीच कोई निश्चित निष्कर्ष नहीं बनता।",
+    "formula_text": "Priority: > / < overrides ≥ / ≤ overrides =",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coded Inequalities",
+    "topic_name": "Chain Inequality Deduction",
+    "difficulty": "moderate",
+    "question_en": "Statement: P = Q < R ≤ S > T. Conclusions: (I) S > P  (II) R > T. Identify which conclusion definitely holds true.",
+    "question_hi": "कथन: P = Q < R ≤ S > T। निष्कर्ष: (I) S > P  (II) R > T। कौन सा निष्कर्ष निश्चित रूप से सत्य है?",
+    "options_en": [
+      "Only I follows",
+      "Only II follows",
+      "Both I and II follow",
+      "Neither I nor II follows"
+    ],
+    "options_hi": [
+      "केवल I अनुसरण करता है",
+      "केवल II अनुसरण करता है",
+      "I और II दोनों अनुसरण करते हैं",
+      "न तो I और न ही II अनुसरण करता है"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Tracing operator priority (> beats ≥ beats =) across uninterrupted signs in \"P = Q < R ≤ S > T\" proves \"Only I follows\".",
+    "explanation_hi": "\"P = Q < R ≤ S > T\" में चिह्नों के क्रम (>, ≥, =) की जाँच करने पर \"Only I follows\" निश्चित सत्य सिद्ध होता है।",
+    "shortcut_en": "Opposite signs between two terms immediately block any definite relation.",
+    "shortcut_hi": "विपरीत चिह्न आते ही दोनों पदों के बीच कोई निश्चित निष्कर्ष नहीं बनता।",
+    "formula_text": "Priority: > / < overrides ≥ / ≤ overrides =",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coded Inequalities",
+    "topic_name": "Chain Inequality Deduction",
+    "difficulty": "moderate",
+    "question_en": "Statement: K ≥ L = M > N ≤ O. Conclusions: (I) K > N  (II) O ≥ M. Identify which conclusion definitely holds true.",
+    "question_hi": "कथन: K ≥ L = M > N ≤ O। निष्कर्ष: (I) K > N  (II) O ≥ M। कौन सा निष्कर्ष निश्चित रूप से सत्य है?",
+    "options_en": [
+      "Only II follows",
+      "Both I and II follow",
+      "Neither I nor II follows",
+      "Only I follows"
+    ],
+    "options_hi": [
+      "केवल II अनुसरण करता है",
+      "I और II दोनों अनुसरण करते हैं",
+      "न तो I और न ही II अनुसरण करता है",
+      "केवल I अनुसरण करता है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Tracing operator priority (> beats ≥ beats =) across uninterrupted signs in \"K ≥ L = M > N ≤ O\" proves \"Only I follows\".",
+    "explanation_hi": "\"K ≥ L = M > N ≤ O\" में चिह्नों के क्रम (>, ≥, =) की जाँच करने पर \"Only I follows\" निश्चित सत्य सिद्ध होता है।",
+    "shortcut_en": "Opposite signs between two terms immediately block any definite relation.",
+    "shortcut_hi": "विपरीत चिह्न आते ही दोनों पदों के बीच कोई निश्चित निष्कर्ष नहीं बनता।",
+    "formula_text": "Priority: > / < overrides ≥ / ≤ overrides =",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coded Inequalities",
+    "topic_name": "Chain Inequality Deduction",
+    "difficulty": "moderate",
+    "question_en": "Statement: U < V = W ≤ X = Y. Conclusions: (I) Y > U  (II) W ≤ Y. Identify which conclusion definitely holds true.",
+    "question_hi": "कथन: U < V = W ≤ X = Y। निष्कर्ष: (I) Y > U  (II) W ≤ Y। कौन सा निष्कर्ष निश्चित रूप से सत्य है?",
+    "options_en": [
+      "Only I follows",
+      "Both I and II follow",
+      "Only II follows",
+      "Neither I nor II follows"
+    ],
+    "options_hi": [
+      "केवल I अनुसरण करता है",
+      "I और II दोनों अनुसरण करते हैं",
+      "केवल II अनुसरण करता है",
+      "न तो I और न ही II अनुसरण करता है"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Tracing operator priority (> beats ≥ beats =) across uninterrupted signs in \"U < V = W ≤ X = Y\" proves \"Both I and II follow\".",
+    "explanation_hi": "\"U < V = W ≤ X = Y\" में चिह्नों के क्रम (>, ≥, =) की जाँच करने पर \"Both I and II follow\" निश्चित सत्य सिद्ध होता है।",
+    "shortcut_en": "Opposite signs between two terms immediately block any definite relation.",
+    "shortcut_hi": "विपरीत चिह्न आते ही दोनों पदों के बीच कोई निश्चित निष्कर्ष नहीं बनता।",
+    "formula_text": "Priority: > / < overrides ≥ / ≤ overrides =",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coded Inequalities",
+    "topic_name": "Chain Inequality Deduction",
+    "difficulty": "moderate",
+    "question_en": "Statement: C ≥ D > E = F < G. Conclusions: (I) C > F  (II) G > D. Identify which conclusion definitely holds true.",
+    "question_hi": "कथन: C ≥ D > E = F < G। निष्कर्ष: (I) C > F  (II) G > D। कौन सा निष्कर्ष निश्चित रूप से सत्य है?",
+    "options_en": [
+      "Only II follows",
+      "Both I and II follow",
+      "Only I follows",
+      "Neither I nor II follows"
+    ],
+    "options_hi": [
+      "केवल II अनुसरण करता है",
+      "I और II दोनों अनुसरण करते हैं",
+      "केवल I अनुसरण करता है",
+      "न तो I और न ही II अनुसरण करता है"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Tracing operator priority (> beats ≥ beats =) across uninterrupted signs in \"C ≥ D > E = F < G\" proves \"Only I follows\".",
+    "explanation_hi": "\"C ≥ D > E = F < G\" में चिह्नों के क्रम (>, ≥, =) की जाँच करने पर \"Only I follows\" निश्चित सत्य सिद्ध होता है।",
+    "shortcut_en": "Opposite signs between two terms immediately block any definite relation.",
+    "shortcut_hi": "विपरीत चिह्न आते ही दोनों पदों के बीच कोई निश्चित निष्कर्ष नहीं बनता।",
+    "formula_text": "Priority: > / < overrides ≥ / ≤ overrides =",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coded Inequalities",
+    "topic_name": "Chain Inequality Deduction",
+    "difficulty": "moderate",
+    "question_en": "Statement: H ≤ I = J < K = L. Conclusions: (I) L > H  (II) J < L. Identify which conclusion definitely holds true.",
+    "question_hi": "कथन: H ≤ I = J < K = L। निष्कर्ष: (I) L > H  (II) J < L। कौन सा निष्कर्ष निश्चित रूप से सत्य है?",
+    "options_en": [
+      "Both I and II follow",
+      "Only I follows",
+      "Only II follows",
+      "Neither I nor II follows"
+    ],
+    "options_hi": [
+      "I और II दोनों अनुसरण करते हैं",
+      "केवल I अनुसरण करता है",
+      "केवल II अनुसरण करता है",
+      "न तो I और न ही II अनुसरण करता है"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Tracing operator priority (> beats ≥ beats =) across uninterrupted signs in \"H ≤ I = J < K = L\" proves \"Both I and II follow\".",
+    "explanation_hi": "\"H ≤ I = J < K = L\" में चिह्नों के क्रम (>, ≥, =) की जाँच करने पर \"Both I and II follow\" निश्चित सत्य सिद्ध होता है।",
+    "shortcut_en": "Opposite signs between two terms immediately block any definite relation.",
+    "shortcut_hi": "विपरीत चिह्न आते ही दोनों पदों के बीच कोई निश्चित निष्कर्ष नहीं बनता।",
+    "formula_text": "Priority: > / < overrides ≥ / ≤ overrides =",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coded Inequalities",
+    "topic_name": "Chain Inequality Deduction",
+    "difficulty": "moderate",
+    "question_en": "Statement: M < N ≤ O = P < Q. Conclusions: (I) Q > M  (II) O > M. Identify which conclusion definitely holds true.",
+    "question_hi": "कथन: M < N ≤ O = P < Q। निष्कर्ष: (I) Q > M  (II) O > M। कौन सा निष्कर्ष निश्चित रूप से सत्य है?",
+    "options_en": [
+      "Only I follows",
+      "Only II follows",
+      "Both I and II follow",
+      "Neither I nor II follows"
+    ],
+    "options_hi": [
+      "केवल I अनुसरण करता है",
+      "केवल II अनुसरण करता है",
+      "I और II दोनों अनुसरण करते हैं",
+      "न तो I और न ही II अनुसरण करता है"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Tracing operator priority (> beats ≥ beats =) across uninterrupted signs in \"M < N ≤ O = P < Q\" proves \"Both I and II follow\".",
+    "explanation_hi": "\"M < N ≤ O = P < Q\" में चिह्नों के क्रम (>, ≥, =) की जाँच करने पर \"Both I and II follow\" निश्चित सत्य सिद्ध होता है।",
+    "shortcut_en": "Opposite signs between two terms immediately block any definite relation.",
+    "shortcut_hi": "विपरीत चिह्न आते ही दोनों पदों के बीच कोई निश्चित निष्कर्ष नहीं बनता।",
+    "formula_text": "Priority: > / < overrides ≥ / ≤ overrides =",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coded Inequalities",
+    "topic_name": "Chain Inequality Deduction",
+    "difficulty": "moderate",
+    "question_en": "Statement: S > T ≥ U = V < W. Conclusions: (I) S > V  (II) W > T. Identify which conclusion definitely holds true.",
+    "question_hi": "कथन: S > T ≥ U = V < W। निष्कर्ष: (I) S > V  (II) W > T। कौन सा निष्कर्ष निश्चित रूप से सत्य है?",
+    "options_en": [
+      "Only II follows",
+      "Both I and II follow",
+      "Only I follows",
+      "Neither I nor II follows"
+    ],
+    "options_hi": [
+      "केवल II अनुसरण करता है",
+      "I और II दोनों अनुसरण करते हैं",
+      "केवल I अनुसरण करता है",
+      "न तो I और न ही II अनुसरण करता है"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Tracing operator priority (> beats ≥ beats =) across uninterrupted signs in \"S > T ≥ U = V < W\" proves \"Only I follows\".",
+    "explanation_hi": "\"S > T ≥ U = V < W\" में चिह्नों के क्रम (>, ≥, =) की जाँच करने पर \"Only I follows\" निश्चित सत्य सिद्ध होता है।",
+    "shortcut_en": "Opposite signs between two terms immediately block any definite relation.",
+    "shortcut_hi": "विपरीत चिह्न आते ही दोनों पदों के बीच कोई निश्चित निष्कर्ष नहीं बनता।",
+    "formula_text": "Priority: > / < overrides ≥ / ≤ overrides =",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coded Inequalities",
+    "topic_name": "Chain Inequality Deduction",
+    "difficulty": "hard",
+    "question_en": "Statement: A ≤ B < C = D < E. Conclusions: (I) E > A  (II) B < D. Identify which conclusion definitely holds true.",
+    "question_hi": "कथन: A ≤ B < C = D < E। निष्कर्ष: (I) E > A  (II) B < D। कौन सा निष्कर्ष निश्चित रूप से सत्य है?",
+    "options_en": [
+      "Both I and II follow",
+      "Only I follows",
+      "Only II follows",
+      "Neither I nor II follows"
+    ],
+    "options_hi": [
+      "I और II दोनों अनुसरण करते हैं",
+      "केवल I अनुसरण करता है",
+      "केवल II अनुसरण करता है",
+      "न तो I और न ही II अनुसरण करता है"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Tracing operator priority (> beats ≥ beats =) across uninterrupted signs in \"A ≤ B < C = D < E\" proves \"Both I and II follow\".",
+    "explanation_hi": "\"A ≤ B < C = D < E\" में चिह्नों के क्रम (>, ≥, =) की जाँच करने पर \"Both I and II follow\" निश्चित सत्य सिद्ध होता है।",
+    "shortcut_en": "Opposite signs between two terms immediately block any definite relation.",
+    "shortcut_hi": "विपरीत चिह्न आते ही दोनों पदों के बीच कोई निश्चित निष्कर्ष नहीं बनता।",
+    "formula_text": "Priority: > / < overrides ≥ / ≤ overrides =",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coded Inequalities",
+    "topic_name": "Chain Inequality Deduction",
+    "difficulty": "hard",
+    "question_en": "Statement: X > Y = Z < W = V. Conclusions: (I) X > Z  (II) V > Z. Identify which conclusion definitely holds true.",
+    "question_hi": "कथन: X > Y = Z < W = V। निष्कर्ष: (I) X > Z  (II) V > Z। कौन सा निष्कर्ष निश्चित रूप से सत्य है?",
+    "options_en": [
+      "Only I follows",
+      "Both I and II follow",
+      "Only II follows",
+      "Neither I nor II follows"
+    ],
+    "options_hi": [
+      "केवल I अनुसरण करता है",
+      "I और II दोनों अनुसरण करते हैं",
+      "केवल II अनुसरण करता है",
+      "न तो I और न ही II अनुसरण करता है"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Tracing operator priority (> beats ≥ beats =) across uninterrupted signs in \"X > Y = Z < W = V\" proves \"Both I and II follow\".",
+    "explanation_hi": "\"X > Y = Z < W = V\" में चिह्नों के क्रम (>, ≥, =) की जाँच करने पर \"Both I and II follow\" निश्चित सत्य सिद्ध होता है।",
+    "shortcut_en": "Opposite signs between two terms immediately block any definite relation.",
+    "shortcut_hi": "विपरीत चिह्न आते ही दोनों पदों के बीच कोई निश्चित निष्कर्ष नहीं बनता।",
+    "formula_text": "Priority: > / < overrides ≥ / ≤ overrides =",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coded Inequalities",
+    "topic_name": "Chain Inequality Deduction",
+    "difficulty": "hard",
+    "question_en": "Statement: P ≥ Q = R ≤ S = T. Conclusions: (I) T ≥ Q  (II) P > S. Identify which conclusion definitely holds true.",
+    "question_hi": "कथन: P ≥ Q = R ≤ S = T। निष्कर्ष: (I) T ≥ Q  (II) P > S। कौन सा निष्कर्ष निश्चित रूप से सत्य है?",
+    "options_en": [
+      "Only II follows",
+      "Both I and II follow",
+      "Neither I nor II follows",
+      "Only I follows"
+    ],
+    "options_hi": [
+      "केवल II अनुसरण करता है",
+      "I और II दोनों अनुसरण करते हैं",
+      "न तो I और न ही II अनुसरण करता है",
+      "केवल I अनुसरण करता है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Tracing operator priority (> beats ≥ beats =) across uninterrupted signs in \"P ≥ Q = R ≤ S = T\" proves \"Only I follows\".",
+    "explanation_hi": "\"P ≥ Q = R ≤ S = T\" में चिह्नों के क्रम (>, ≥, =) की जाँच करने पर \"Only I follows\" निश्चित सत्य सिद्ध होता है।",
+    "shortcut_en": "Opposite signs between two terms immediately block any definite relation.",
+    "shortcut_hi": "विपरीत चिह्न आते ही दोनों पदों के बीच कोई निश्चित निष्कर्ष नहीं बनता।",
+    "formula_text": "Priority: > / < overrides ≥ / ≤ overrides =",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coded Inequalities",
+    "topic_name": "Chain Inequality Deduction",
+    "difficulty": "hard",
+    "question_en": "Statement: E > F ≥ G = H ≤ I. Conclusions: (I) E > H  (II) I ≥ G. Identify which conclusion definitely holds true.",
+    "question_hi": "कथन: E > F ≥ G = H ≤ I। निष्कर्ष: (I) E > H  (II) I ≥ G। कौन सा निष्कर्ष निश्चित रूप से सत्य है?",
+    "options_en": [
+      "Only I follows",
+      "Only II follows",
+      "Both I and II follow",
+      "Neither I nor II follows"
+    ],
+    "options_hi": [
+      "केवल I अनुसरण करता है",
+      "केवल II अनुसरण करता है",
+      "I और II दोनों अनुसरण करते हैं",
+      "न तो I और न ही II अनुसरण करता है"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Tracing operator priority (> beats ≥ beats =) across uninterrupted signs in \"E > F ≥ G = H ≤ I\" proves \"Both I and II follow\".",
+    "explanation_hi": "\"E > F ≥ G = H ≤ I\" में चिह्नों के क्रम (>, ≥, =) की जाँच करने पर \"Both I and II follow\" निश्चित सत्य सिद्ध होता है।",
+    "shortcut_en": "Opposite signs between two terms immediately block any definite relation.",
+    "shortcut_hi": "विपरीत चिह्न आते ही दोनों पदों के बीच कोई निश्चित निष्कर्ष नहीं बनता।",
+    "formula_text": "Priority: > / < overrides ≥ / ≤ overrides =",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coded Inequalities",
+    "topic_name": "Chain Inequality Deduction",
+    "difficulty": "hard",
+    "question_en": "Statement: L < M = N ≥ O > P. Conclusions: (I) N > P  (II) M > P. Identify which conclusion definitely holds true.",
+    "question_hi": "कथन: L < M = N ≥ O > P। निष्कर्ष: (I) N > P  (II) M > P। कौन सा निष्कर्ष निश्चित रूप से सत्य है?",
+    "options_en": [
+      "Only I follows",
+      "Both I and II follow",
+      "Only II follows",
+      "Neither I nor II follows"
+    ],
+    "options_hi": [
+      "केवल I अनुसरण करता है",
+      "I और II दोनों अनुसरण करते हैं",
+      "केवल II अनुसरण करता है",
+      "न तो I और न ही II अनुसरण करता है"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Tracing operator priority (> beats ≥ beats =) across uninterrupted signs in \"L < M = N ≥ O > P\" proves \"Both I and II follow\".",
+    "explanation_hi": "\"L < M = N ≥ O > P\" में चिह्नों के क्रम (>, ≥, =) की जाँच करने पर \"Both I and II follow\" निश्चित सत्य सिद्ध होता है।",
+    "shortcut_en": "Opposite signs between two terms immediately block any definite relation.",
+    "shortcut_hi": "विपरीत चिह्न आते ही दोनों पदों के बीच कोई निश्चित निष्कर्ष नहीं बनता।",
+    "formula_text": "Priority: > / < overrides ≥ / ≤ overrides =",
+    "est_time_sec": 25,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Data Sufficiency",
+    "topic_name": "Two-Statement Sufficiency Check",
+    "difficulty": "easy",
+    "question_en": "Question: What is the exact area of rectangle PQRS? Statements: (I. Perimeter of PQRS is 36 cm.) (II. Length of PQRS exceeds breadth by 4 cm.) Which option correctly evaluates sufficiency?",
+    "question_hi": "प्रश्न: What is the exact area of rectangle PQRS? कथन: (I. Perimeter of PQRS is 36 cm.) (II. Length of PQRS exceeds breadth by 4 cm.) कौन सा विकल्प पर्याप्तता का सही मूल्यांकन करता है?",
+    "options_en": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Neither I nor II is sufficient",
+      "Both I and II together are necessary"
+    ],
+    "options_hi": [
+      "केवल कथन I पर्याप्त है",
+      "केवल कथन II पर्याप्त है",
+      "दोनों कथन मिलाकर भी पर्याप्त नहीं हैं",
+      "कथन I और II दोनों मिलकर आवश्यक हैं"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Testing Statement I alone, Statement II alone, and their combination proves: Both I and II together are necessary.",
+    "explanation_hi": "कथन I, कथन II और दोनों को मिलाकर जाँचने पर सही उत्तर: Both I and II together are necessary।",
+    "shortcut_en": "Check uniqueness of solution for I alone -> II alone -> I+II.",
+    "shortcut_hi": "पहले I अकेला, फिर II अकेला, और अंत में I+II दोनों को मिलाकर अद्वितीय मान जाँचें।",
+    "formula_text": "I alone vs II alone vs Both vs Neither",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Data Sufficiency",
+    "topic_name": "Two-Statement Sufficiency Check",
+    "difficulty": "easy",
+    "question_en": "Question: Find the two-digit positive integer N. Statements: (I. Sum of its digits is 9.) (II. Reversing its digits increases N by 27.) Which option correctly evaluates sufficiency?",
+    "question_hi": "प्रश्न: Find the two-digit positive integer N. कथन: (I. Sum of its digits is 9.) (II. Reversing its digits increases N by 27.) कौन सा विकल्प पर्याप्तता का सही मूल्यांकन करता है?",
+    "options_en": [
+      "Both I and II together are necessary",
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Even together both are not sufficient"
+    ],
+    "options_hi": [
+      "कथन I और II दोनों मिलकर आवश्यक हैं",
+      "केवल कथन I पर्याप्त है",
+      "केवल कथन II पर्याप्त है",
+      "दोनों कथन मिलाकर भी पर्याप्त नहीं हैं"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Testing Statement I alone, Statement II alone, and their combination proves: Both I and II together are necessary.",
+    "explanation_hi": "कथन I, कथन II और दोनों को मिलाकर जाँचने पर सही उत्तर: Both I and II together are necessary।",
+    "shortcut_en": "Check uniqueness of solution for I alone -> II alone -> I+II.",
+    "shortcut_hi": "पहले I अकेला, फिर II अकेला, और अंत में I+II दोनों को मिलाकर अद्वितीय मान जाँचें।",
+    "formula_text": "I alone vs II alone vs Both vs Neither",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Data Sufficiency",
+    "topic_name": "Two-Statement Sufficiency Check",
+    "difficulty": "easy",
+    "question_en": "Question: Who among A, B, C, D is the tallest? Statements: (I. A is taller than B and C.) (II. D is taller than A.) Which option correctly evaluates sufficiency?",
+    "question_hi": "प्रश्न: Who among A, B, C, D is the tallest? कथन: (I. A is taller than B and C.) (II. D is taller than A.) कौन सा विकल्प पर्याप्तता का सही मूल्यांकन करता है?",
+    "options_en": [
+      "Statement I alone is sufficient",
+      "Both I and II together are necessary",
+      "Statement II alone is sufficient",
+      "Even together both are not sufficient"
+    ],
+    "options_hi": [
+      "केवल कथन I पर्याप्त है",
+      "कथन I और II दोनों मिलकर आवश्यक हैं",
+      "केवल कथन II पर्याप्त है",
+      "दोनों कथन मिलाकर भी पर्याप्त नहीं हैं"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Testing Statement I alone, Statement II alone, and their combination proves: Both I and II together are necessary.",
+    "explanation_hi": "कथन I, कथन II और दोनों को मिलाकर जाँचने पर सही उत्तर: Both I and II together are necessary।",
+    "shortcut_en": "Check uniqueness of solution for I alone -> II alone -> I+II.",
+    "shortcut_hi": "पहले I अकेला, फिर II अकेला, और अंत में I+II दोनों को मिलाकर अद्वितीय मान जाँचें।",
+    "formula_text": "I alone vs II alone vs Both vs Neither",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Data Sufficiency",
+    "topic_name": "Two-Statement Sufficiency Check",
+    "difficulty": "easy",
+    "question_en": "Question: What is Rohan's present age? Statements: (I. Five years ago Rohan was 18 years old.) (II. Rohan's brother is 4 years older than Rohan.) Which option correctly evaluates sufficiency?",
+    "question_hi": "प्रश्न: What is Rohan's present age? कथन: (I. Five years ago Rohan was 18 years old.) (II. Rohan's brother is 4 years older than Rohan.) कौन सा विकल्प पर्याप्तता का सही मूल्यांकन करता है?",
+    "options_en": [
+      "Statement II alone is sufficient",
+      "Both I and II together are necessary",
+      "Even together both are not sufficient",
+      "Statement I alone is sufficient"
+    ],
+    "options_hi": [
+      "केवल कथन II पर्याप्त है",
+      "कथन I और II दोनों मिलकर आवश्यक हैं",
+      "दोनों कथन मिलाकर भी पर्याप्त नहीं हैं",
+      "केवल कथन I पर्याप्त है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Testing Statement I alone, Statement II alone, and their combination proves: Statement I alone is sufficient.",
+    "explanation_hi": "कथन I, कथन II और दोनों को मिलाकर जाँचने पर सही उत्तर: Statement I alone is sufficient।",
+    "shortcut_en": "Check uniqueness of solution for I alone -> II alone -> I+II.",
+    "shortcut_hi": "पहले I अकेला, फिर II अकेला, और अंत में I+II दोनों को मिलाकर अद्वितीय मान जाँचें।",
+    "formula_text": "I alone vs II alone vs Both vs Neither",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Data Sufficiency",
+    "topic_name": "Two-Statement Sufficiency Check",
+    "difficulty": "easy",
+    "question_en": "Question: On which day of the week is Neha's birthday this month? Statements: (I. The month starts on Monday.) (II. Her birthday falls 10 days after the 5th of the month.) Which option correctly evaluates sufficiency?",
+    "question_hi": "प्रश्न: On which day of the week is Neha's birthday this month? कथन: (I. The month starts on Monday.) (II. Her birthday falls 10 days after the 5th of the month.) कौन सा विकल्प पर्याप्तता का सही मूल्यांकन करता है?",
+    "options_en": [
+      "Both I and II together are necessary",
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Even together both are not sufficient"
+    ],
+    "options_hi": [
+      "कथन I और II दोनों मिलकर आवश्यक हैं",
+      "केवल कथन I पर्याप्त है",
+      "केवल कथन II पर्याप्त है",
+      "दोनों कथन मिलाकर भी पर्याप्त नहीं हैं"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Testing Statement I alone, Statement II alone, and their combination proves: Both I and II together are necessary.",
+    "explanation_hi": "कथन I, कथन II और दोनों को मिलाकर जाँचने पर सही उत्तर: Both I and II together are necessary।",
+    "shortcut_en": "Check uniqueness of solution for I alone -> II alone -> I+II.",
+    "shortcut_hi": "पहले I अकेला, फिर II अकेला, और अंत में I+II दोनों को मिलाकर अद्वितीय मान जाँचें।",
+    "formula_text": "I alone vs II alone vs Both vs Neither",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Data Sufficiency",
+    "topic_name": "Two-Statement Sufficiency Check",
+    "difficulty": "easy",
+    "question_en": "Question: What is the selling price of the watch? Statements: (I. Cost price is ₹1,500.) (II. Profit earned is 20%.) Which option correctly evaluates sufficiency?",
+    "question_hi": "प्रश्न: What is the selling price of the watch? कथन: (I. Cost price is ₹1,500.) (II. Profit earned is 20%.) कौन सा विकल्प पर्याप्तता का सही मूल्यांकन करता है?",
+    "options_en": [
+      "Statement I alone is sufficient",
+      "Both I and II together are necessary",
+      "Statement II alone is sufficient",
+      "Even together both are not sufficient"
+    ],
+    "options_hi": [
+      "केवल कथन I पर्याप्त है",
+      "कथन I और II दोनों मिलकर आवश्यक हैं",
+      "केवल कथन II पर्याप्त है",
+      "दोनों कथन मिलाकर भी पर्याप्त नहीं हैं"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Testing Statement I alone, Statement II alone, and their combination proves: Both I and II together are necessary.",
+    "explanation_hi": "कथन I, कथन II और दोनों को मिलाकर जाँचने पर सही उत्तर: Both I and II together are necessary।",
+    "shortcut_en": "Check uniqueness of solution for I alone -> II alone -> I+II.",
+    "shortcut_hi": "पहले I अकेला, फिर II अकेला, और अंत में I+II दोनों को मिलाकर अद्वितीय मान जाँचें।",
+    "formula_text": "I alone vs II alone vs Both vs Neither",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Data Sufficiency",
+    "topic_name": "Two-Statement Sufficiency Check",
+    "difficulty": "easy",
+    "question_en": "Question: Is integer X an even number? Statements: (I. X + 3 is an odd integer.) (II. 2X is an even integer.) Which option correctly evaluates sufficiency?",
+    "question_hi": "प्रश्न: Is integer X an even number? कथन: (I. X + 3 is an odd integer.) (II. 2X is an even integer.) कौन सा विकल्प पर्याप्तता का सही मूल्यांकन करता है?",
+    "options_en": [
+      "Statement II alone is sufficient",
+      "Both I and II together are necessary",
+      "Statement I alone is sufficient",
+      "Even together both are not sufficient"
+    ],
+    "options_hi": [
+      "केवल कथन II पर्याप्त है",
+      "कथन I और II दोनों मिलकर आवश्यक हैं",
+      "केवल कथन I पर्याप्त है",
+      "दोनों कथन मिलाकर भी पर्याप्त नहीं हैं"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Testing Statement I alone, Statement II alone, and their combination proves: Statement I alone is sufficient.",
+    "explanation_hi": "कथन I, कथन II और दोनों को मिलाकर जाँचने पर सही उत्तर: Statement I alone is sufficient।",
+    "shortcut_en": "Check uniqueness of solution for I alone -> II alone -> I+II.",
+    "shortcut_hi": "पहले I अकेला, फिर II अकेला, और अंत में I+II दोनों को मिलाकर अद्वितीय मान जाँचें।",
+    "formula_text": "I alone vs II alone vs Both vs Neither",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Data Sufficiency",
+    "topic_name": "Two-Statement Sufficiency Check",
+    "difficulty": "moderate",
+    "question_en": "Question: What is the speed of the train in km/h? Statements: (I. The train crosses a 150 m platform in 20 seconds.) (II. The train crosses a signal pole in 8 seconds.) Which option correctly evaluates sufficiency?",
+    "question_hi": "प्रश्न: What is the speed of the train in km/h? कथन: (I. The train crosses a 150 m platform in 20 seconds.) (II. The train crosses a signal pole in 8 seconds.) कौन सा विकल्प पर्याप्तता का सही मूल्यांकन करता है?",
+    "options_en": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Even together both are not sufficient",
+      "Both I and II together are necessary"
+    ],
+    "options_hi": [
+      "केवल कथन I पर्याप्त है",
+      "केवल कथन II पर्याप्त है",
+      "दोनों कथन मिलाकर भी पर्याप्त नहीं हैं",
+      "कथन I और II दोनों मिलकर आवश्यक हैं"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Testing Statement I alone, Statement II alone, and their combination proves: Both I and II together are necessary.",
+    "explanation_hi": "कथन I, कथन II और दोनों को मिलाकर जाँचने पर सही उत्तर: Both I and II together are necessary।",
+    "shortcut_en": "Check uniqueness of solution for I alone -> II alone -> I+II.",
+    "shortcut_hi": "पहले I अकेला, फिर II अकेला, और अंत में I+II दोनों को मिलाकर अद्वितीय मान जाँचें।",
+    "formula_text": "I alone vs II alone vs Both vs Neither",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Data Sufficiency",
+    "topic_name": "Two-Statement Sufficiency Check",
+    "difficulty": "moderate",
+    "question_en": "Question: How is P related to Q? Statements: (I. P is the father of R, who is the only sibling of Q.) (II. Q is a female.) Which option correctly evaluates sufficiency?",
+    "question_hi": "प्रश्न: How is P related to Q? कथन: (I. P is the father of R, who is the only sibling of Q.) (II. Q is a female.) कौन सा विकल्प पर्याप्तता का सही मूल्यांकन करता है?",
+    "options_en": [
+      "Statement II alone is sufficient",
+      "Statement I alone is sufficient",
+      "Both I and II together are necessary",
+      "Even together both are not sufficient"
+    ],
+    "options_hi": [
+      "केवल कथन II पर्याप्त है",
+      "केवल कथन I पर्याप्त है",
+      "कथन I और II दोनों मिलकर आवश्यक हैं",
+      "दोनों कथन मिलाकर भी पर्याप्त नहीं हैं"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Testing Statement I alone, Statement II alone, and their combination proves: Statement I alone is sufficient.",
+    "explanation_hi": "कथन I, कथन II और दोनों को मिलाकर जाँचने पर सही उत्तर: Statement I alone is sufficient।",
+    "shortcut_en": "Check uniqueness of solution for I alone -> II alone -> I+II.",
+    "shortcut_hi": "पहले I अकेला, फिर II अकेला, और अंत में I+II दोनों को मिलाकर अद्वितीय मान जाँचें।",
+    "formula_text": "I alone vs II alone vs Both vs Neither",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Data Sufficiency",
+    "topic_name": "Two-Statement Sufficiency Check",
+    "difficulty": "moderate",
+    "question_en": "Question: Find the value of (a + b). Statements: (I. a² − b² = 35.) (II. a − b = 5.) Which option correctly evaluates sufficiency?",
+    "question_hi": "प्रश्न: Find the value of (a + b). कथन: (I. a² − b² = 35.) (II. a − b = 5.) कौन सा विकल्प पर्याप्तता का सही मूल्यांकन करता है?",
+    "options_en": [
+      "Both I and II together are necessary",
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Even together both are not sufficient"
+    ],
+    "options_hi": [
+      "कथन I और II दोनों मिलकर आवश्यक हैं",
+      "केवल कथन I पर्याप्त है",
+      "केवल कथन II पर्याप्त है",
+      "दोनों कथन मिलाकर भी पर्याप्त नहीं हैं"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Testing Statement I alone, Statement II alone, and their combination proves: Both I and II together are necessary.",
+    "explanation_hi": "कथन I, कथन II और दोनों को मिलाकर जाँचने पर सही उत्तर: Both I and II together are necessary।",
+    "shortcut_en": "Check uniqueness of solution for I alone -> II alone -> I+II.",
+    "shortcut_hi": "पहले I अकेला, फिर II अकेला, और अंत में I+II दोनों को मिलाकर अद्वितीय मान जाँचें।",
+    "formula_text": "I alone vs II alone vs Both vs Neither",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Data Sufficiency",
+    "topic_name": "Two-Statement Sufficiency Check",
+    "difficulty": "moderate",
+    "question_en": "Question: What is the circumference of circle C? Statements: (I. Area of circle C is 154 sq cm.) (II. Diameter of circle C is 14 cm.) Which option correctly evaluates sufficiency?",
+    "question_hi": "प्रश्न: What is the circumference of circle C? कथन: (I. Area of circle C is 154 sq cm.) (II. Diameter of circle C is 14 cm.) कौन सा विकल्प पर्याप्तता का सही मूल्यांकन करता है?",
+    "options_en": [
+      "Only I alone is sufficient",
+      "Both I and II together are necessary",
+      "Even together both are not sufficient",
+      "Either I alone or II alone is sufficient"
+    ],
+    "options_hi": [
+      "केवल कथन I ही पर्याप्त है",
+      "कथन I और II दोनों मिलकर आवश्यक हैं",
+      "दोनों कथन मिलाकर भी पर्याप्त नहीं हैं",
+      "या तो केवल I या केवल II पर्याप्त है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Testing Statement I alone, Statement II alone, and their combination proves: Either I alone or II alone is sufficient.",
+    "explanation_hi": "कथन I, कथन II और दोनों को मिलाकर जाँचने पर सही उत्तर: Either I alone or II alone is sufficient।",
+    "shortcut_en": "Check uniqueness of solution for I alone -> II alone -> I+II.",
+    "shortcut_hi": "पहले I अकेला, फिर II अकेला, और अंत में I+II दोनों को मिलाकर अद्वितीय मान जाँचें।",
+    "formula_text": "I alone vs II alone vs Both vs Neither",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Data Sufficiency",
+    "topic_name": "Two-Statement Sufficiency Check",
+    "difficulty": "moderate",
+    "question_en": "Question: How many students are sitting in the single straight row? Statements: (I. Meera is 12th from left.) (II. Meera is 9th from right.) Which option correctly evaluates sufficiency?",
+    "question_hi": "प्रश्न: How many students are sitting in the single straight row? कथन: (I. Meera is 12th from left.) (II. Meera is 9th from right.) कौन सा विकल्प पर्याप्तता का सही मूल्यांकन करता है?",
+    "options_en": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Both I and II together are necessary",
+      "Even together both are not sufficient"
+    ],
+    "options_hi": [
+      "केवल कथन I पर्याप्त है",
+      "केवल कथन II पर्याप्त है",
+      "कथन I और II दोनों मिलकर आवश्यक हैं",
+      "दोनों कथन मिलाकर भी पर्याप्त नहीं हैं"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Testing Statement I alone, Statement II alone, and their combination proves: Both I and II together are necessary.",
+    "explanation_hi": "कथन I, कथन II और दोनों को मिलाकर जाँचने पर सही उत्तर: Both I and II together are necessary।",
+    "shortcut_en": "Check uniqueness of solution for I alone -> II alone -> I+II.",
+    "shortcut_hi": "पहले I अकेला, फिर II अकेला, और अंत में I+II दोनों को मिलाकर अद्वितीय मान जाँचें।",
+    "formula_text": "I alone vs II alone vs Both vs Neither",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Data Sufficiency",
+    "topic_name": "Two-Statement Sufficiency Check",
+    "difficulty": "moderate",
+    "question_en": "Question: What is the simple interest on ₹8,000 for 3 years? Statements: (I. Rate of interest is 7.5% per annum.) (II. Amount after 2 years is ₹9,200.) Which option correctly evaluates sufficiency?",
+    "question_hi": "प्रश्न: What is the simple interest on ₹8,000 for 3 years? कथन: (I. Rate of interest is 7.5% per annum.) (II. Amount after 2 years is ₹9,200.) कौन सा विकल्प पर्याप्तता का सही मूल्यांकन करता है?",
+    "options_en": [
+      "Either I alone or II alone is sufficient",
+      "Only I alone is sufficient",
+      "Both I and II together are necessary",
+      "Neither I nor II is sufficient"
+    ],
+    "options_hi": [
+      "या तो केवल I या केवल II पर्याप्त है",
+      "केवल कथन I ही पर्याप्त है",
+      "कथन I और II दोनों मिलकर आवश्यक हैं",
+      "दोनों कथन मिलाकर भी पर्याप्त नहीं हैं"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Testing Statement I alone, Statement II alone, and their combination proves: Either I alone or II alone is sufficient.",
+    "explanation_hi": "कथन I, कथन II और दोनों को मिलाकर जाँचने पर सही उत्तर: Either I alone or II alone is sufficient।",
+    "shortcut_en": "Check uniqueness of solution for I alone -> II alone -> I+II.",
+    "shortcut_hi": "पहले I अकेला, फिर II अकेला, और अंत में I+II दोनों को मिलाकर अद्वितीय मान जाँचें।",
+    "formula_text": "I alone vs II alone vs Both vs Neither",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Data Sufficiency",
+    "topic_name": "Two-Statement Sufficiency Check",
+    "difficulty": "moderate",
+    "question_en": "Question: Find the ratio of milk to water in vessel V. Statements: (I. Total mixture volume is 60 litres.) (II. Milk is 15 litres more than water in the mixture.) Which option correctly evaluates sufficiency?",
+    "question_hi": "प्रश्न: Find the ratio of milk to water in vessel V. कथन: (I. Total mixture volume is 60 litres.) (II. Milk is 15 litres more than water in the mixture.) कौन सा विकल्प पर्याप्तता का सही मूल्यांकन करता है?",
+    "options_en": [
+      "Statement I alone is sufficient",
+      "Both I and II together are necessary",
+      "Statement II alone is sufficient",
+      "Even together both are not sufficient"
+    ],
+    "options_hi": [
+      "केवल कथन I पर्याप्त है",
+      "कथन I और II दोनों मिलकर आवश्यक हैं",
+      "केवल कथन II पर्याप्त है",
+      "दोनों कथन मिलाकर भी पर्याप्त नहीं हैं"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Testing Statement I alone, Statement II alone, and their combination proves: Both I and II together are necessary.",
+    "explanation_hi": "कथन I, कथन II और दोनों को मिलाकर जाँचने पर सही उत्तर: Both I and II together are necessary।",
+    "shortcut_en": "Check uniqueness of solution for I alone -> II alone -> I+II.",
+    "shortcut_hi": "पहले I अकेला, फिर II अकेला, और अंत में I+II दोनों को मिलाकर अद्वितीय मान जाँचें।",
+    "formula_text": "I alone vs II alone vs Both vs Neither",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Data Sufficiency",
+    "topic_name": "Two-Statement Sufficiency Check",
+    "difficulty": "moderate",
+    "question_en": "Question: How many days will Pipe A alone take to fill tank T? Statements: (I. Pipe A and B together fill it in 12 hours.) (II. Pipe B alone fills it in 20 hours.) Which option correctly evaluates sufficiency?",
+    "question_hi": "प्रश्न: How many days will Pipe A alone take to fill tank T? कथन: (I. Pipe A and B together fill it in 12 hours.) (II. Pipe B alone fills it in 20 hours.) कौन सा विकल्प पर्याप्तता का सही मूल्यांकन करता है?",
+    "options_en": [
+      "Statement I alone is sufficient",
+      "Both I and II together are necessary",
+      "Statement II alone is sufficient",
+      "Even together both are not sufficient"
+    ],
+    "options_hi": [
+      "केवल कथन I पर्याप्त है",
+      "कथन I और II दोनों मिलकर आवश्यक हैं",
+      "केवल कथन II पर्याप्त है",
+      "दोनों कथन मिलाकर भी पर्याप्त नहीं हैं"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Testing Statement I alone, Statement II alone, and their combination proves: Both I and II together are necessary.",
+    "explanation_hi": "कथन I, कथन II और दोनों को मिलाकर जाँचने पर सही उत्तर: Both I and II together are necessary।",
+    "shortcut_en": "Check uniqueness of solution for I alone -> II alone -> I+II.",
+    "shortcut_hi": "पहले I अकेला, फिर II अकेला, और अंत में I+II दोनों को मिलाकर अद्वितीय मान जाँचें।",
+    "formula_text": "I alone vs II alone vs Both vs Neither",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Data Sufficiency",
+    "topic_name": "Two-Statement Sufficiency Check",
+    "difficulty": "moderate",
+    "question_en": "Question: What is the average of three consecutive odd integers x, y, z? Statements: (I. x + z = 34.) (II. y = 17.) Which option correctly evaluates sufficiency?",
+    "question_hi": "प्रश्न: What is the average of three consecutive odd integers x, y, z? कथन: (I. x + z = 34.) (II. y = 17.) कौन सा विकल्प पर्याप्तता का सही मूल्यांकन करता है?",
+    "options_en": [
+      "Only II alone is sufficient",
+      "Both I and II together are necessary",
+      "Even together both are not sufficient",
+      "Either I alone or II alone is sufficient"
+    ],
+    "options_hi": [
+      "केवल कथन II पर्याप्त है",
+      "कथन I और II दोनों मिलकर आवश्यक हैं",
+      "दोनों कथन मिलाकर भी पर्याप्त नहीं हैं",
+      "या तो केवल I या केवल II पर्याप्त है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Testing Statement I alone, Statement II alone, and their combination proves: Either I alone or II alone is sufficient.",
+    "explanation_hi": "कथन I, कथन II और दोनों को मिलाकर जाँचने पर सही उत्तर: Either I alone or II alone is sufficient।",
+    "shortcut_en": "Check uniqueness of solution for I alone -> II alone -> I+II.",
+    "shortcut_hi": "पहले I अकेला, फिर II अकेला, और अंत में I+II दोनों को मिलाकर अद्वितीय मान जाँचें।",
+    "formula_text": "I alone vs II alone vs Both vs Neither",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Data Sufficiency",
+    "topic_name": "Two-Statement Sufficiency Check",
+    "difficulty": "moderate",
+    "question_en": "Question: Find the code for \"sky\" in a symbol language. Statements: (I. \"blue sky clear\" is coded as \"ka pa ma\".) (II. \"clear bright sun\" is coded as \"ma ta la\".) Which option correctly evaluates sufficiency?",
+    "question_hi": "प्रश्न: Find the code for \"sky\" in a symbol language. कथन: (I. \"blue sky clear\" is coded as \"ka pa ma\".) (II. \"clear bright sun\" is coded as \"ma ta la\".) कौन सा विकल्प पर्याप्तता का सही मूल्यांकन करता है?",
+    "options_en": [
+      "Even together both are not sufficient",
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Both I and II together are necessary"
+    ],
+    "options_hi": [
+      "दोनों कथन मिलाकर भी पर्याप्त नहीं हैं",
+      "केवल कथन I पर्याप्त है",
+      "केवल कथन II पर्याप्त है",
+      "कथन I और II दोनों मिलकर आवश्यक हैं"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Testing Statement I alone, Statement II alone, and their combination proves: Even together both are not sufficient.",
+    "explanation_hi": "कथन I, कथन II और दोनों को मिलाकर जाँचने पर सही उत्तर: Even together both are not sufficient।",
+    "shortcut_en": "Check uniqueness of solution for I alone -> II alone -> I+II.",
+    "shortcut_hi": "पहले I अकेला, फिर II अकेला, और अंत में I+II दोनों को मिलाकर अद्वितीय मान जाँचें।",
+    "formula_text": "I alone vs II alone vs Both vs Neither",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Data Sufficiency",
+    "topic_name": "Two-Statement Sufficiency Check",
+    "difficulty": "moderate",
+    "question_en": "Question: What is the volume of a cube? Statements: (I. Total surface area of the cube is 150 sq cm.) (II. Diagonal of each face is 5√2 cm.) Which option correctly evaluates sufficiency?",
+    "question_hi": "प्रश्न: What is the volume of a cube? कथन: (I. Total surface area of the cube is 150 sq cm.) (II. Diagonal of each face is 5√2 cm.) कौन सा विकल्प पर्याप्तता का सही मूल्यांकन करता है?",
+    "options_en": [
+      "Only I alone is sufficient",
+      "Both I and II together are necessary",
+      "Either I alone or II alone is sufficient",
+      "Even together both are not sufficient"
+    ],
+    "options_hi": [
+      "केवल कथन I ही पर्याप्त है",
+      "कथन I और II दोनों मिलकर आवश्यक हैं",
+      "या तो केवल I या केवल II पर्याप्त है",
+      "दोनों कथन मिलाकर भी पर्याप्त नहीं हैं"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Testing Statement I alone, Statement II alone, and their combination proves: Either I alone or II alone is sufficient.",
+    "explanation_hi": "कथन I, कथन II और दोनों को मिलाकर जाँचने पर सही उत्तर: Either I alone or II alone is sufficient।",
+    "shortcut_en": "Check uniqueness of solution for I alone -> II alone -> I+II.",
+    "shortcut_hi": "पहले I अकेला, फिर II अकेला, और अंत में I+II दोनों को मिलाकर अद्वितीय मान जाँचें।",
+    "formula_text": "I alone vs II alone vs Both vs Neither",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Data Sufficiency",
+    "topic_name": "Two-Statement Sufficiency Check",
+    "difficulty": "moderate",
+    "question_en": "Question: In which year was Kunal born? Statements: (I. Kunal is 6 years younger than his brother Aman.) (II. Aman was born in 1998.) Which option correctly evaluates sufficiency?",
+    "question_hi": "प्रश्न: In which year was Kunal born? कथन: (I. Kunal is 6 years younger than his brother Aman.) (II. Aman was born in 1998.) कौन सा विकल्प पर्याप्तता का सही मूल्यांकन करता है?",
+    "options_en": [
+      "Statement I alone is sufficient",
+      "Both I and II together are necessary",
+      "Statement II alone is sufficient",
+      "Even together both are not sufficient"
+    ],
+    "options_hi": [
+      "केवल कथन I पर्याप्त है",
+      "कथन I और II दोनों मिलकर आवश्यक हैं",
+      "केवल कथन II पर्याप्त है",
+      "दोनों कथन मिलाकर भी पर्याप्त नहीं हैं"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Testing Statement I alone, Statement II alone, and their combination proves: Both I and II together are necessary.",
+    "explanation_hi": "कथन I, कथन II और दोनों को मिलाकर जाँचने पर सही उत्तर: Both I and II together are necessary।",
+    "shortcut_en": "Check uniqueness of solution for I alone -> II alone -> I+II.",
+    "shortcut_hi": "पहले I अकेला, फिर II अकेला, और अंत में I+II दोनों को मिलाकर अद्वितीय मान जाँचें।",
+    "formula_text": "I alone vs II alone vs Both vs Neither",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Data Sufficiency",
+    "topic_name": "Two-Statement Sufficiency Check",
+    "difficulty": "moderate",
+    "question_en": "Question: What is the diagonal of square S? Statements: (I. Perimeter of square S is 40 cm.) (II. Area of square S is 100 sq cm.) Which option correctly evaluates sufficiency?",
+    "question_hi": "प्रश्न: What is the diagonal of square S? कथन: (I. Perimeter of square S is 40 cm.) (II. Area of square S is 100 sq cm.) कौन सा विकल्प पर्याप्तता का सही मूल्यांकन करता है?",
+    "options_en": [
+      "Only I alone is sufficient",
+      "Both I and II together are necessary",
+      "Either I alone or II alone is sufficient",
+      "Even together both are not sufficient"
+    ],
+    "options_hi": [
+      "केवल कथन I ही पर्याप्त है",
+      "कथन I और II दोनों मिलकर आवश्यक हैं",
+      "या तो केवल I या केवल II पर्याप्त है",
+      "दोनों कथन मिलाकर भी पर्याप्त नहीं हैं"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Testing Statement I alone, Statement II alone, and their combination proves: Either I alone or II alone is sufficient.",
+    "explanation_hi": "कथन I, कथन II और दोनों को मिलाकर जाँचने पर सही उत्तर: Either I alone or II alone is sufficient।",
+    "shortcut_en": "Check uniqueness of solution for I alone -> II alone -> I+II.",
+    "shortcut_hi": "पहले I अकेला, फिर II अकेला, और अंत में I+II दोनों को मिलाकर अद्वितीय मान जाँचें।",
+    "formula_text": "I alone vs II alone vs Both vs Neither",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Data Sufficiency",
+    "topic_name": "Two-Statement Sufficiency Check",
+    "difficulty": "hard",
+    "question_en": "Question: What is the profit % earned on selling a bag? Statements: (I. Marked price is 25% above cost price.) (II. A discount of 10% is offered on marked price.) Which option correctly evaluates sufficiency?",
+    "question_hi": "प्रश्न: What is the profit % earned on selling a bag? कथन: (I. Marked price is 25% above cost price.) (II. A discount of 10% is offered on marked price.) कौन सा विकल्प पर्याप्तता का सही मूल्यांकन करता है?",
+    "options_en": [
+      "Both I and II together are necessary",
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Even together both are not sufficient"
+    ],
+    "options_hi": [
+      "कथन I और II दोनों मिलकर आवश्यक हैं",
+      "केवल कथन I पर्याप्त है",
+      "केवल कथन II पर्याप्त है",
+      "दोनों कथन मिलाकर भी पर्याप्त नहीं हैं"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Testing Statement I alone, Statement II alone, and their combination proves: Both I and II together are necessary.",
+    "explanation_hi": "कथन I, कथन II और दोनों को मिलाकर जाँचने पर सही उत्तर: Both I and II together are necessary।",
+    "shortcut_en": "Check uniqueness of solution for I alone -> II alone -> I+II.",
+    "shortcut_hi": "पहले I अकेला, फिर II अकेला, और अंत में I+II दोनों को मिलाकर अद्वितीय मान जाँचें।",
+    "formula_text": "I alone vs II alone vs Both vs Neither",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Data Sufficiency",
+    "topic_name": "Two-Statement Sufficiency Check",
+    "difficulty": "hard",
+    "question_en": "Question: How much distance did car C travel? Statements: (I. Speed of car C was 60 km/h.) (II. It took 3 hours less than car D traveling at 45 km/h on the same route.) Which option correctly evaluates sufficiency?",
+    "question_hi": "प्रश्न: How much distance did car C travel? कथन: (I. Speed of car C was 60 km/h.) (II. It took 3 hours less than car D traveling at 45 km/h on the same route.) कौन सा विकल्प पर्याप्तता का सही मूल्यांकन करता है?",
+    "options_en": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Even together both are not sufficient",
+      "Both I and II together are necessary"
+    ],
+    "options_hi": [
+      "केवल कथन I पर्याप्त है",
+      "केवल कथन II पर्याप्त है",
+      "दोनों कथन मिलाकर भी पर्याप्त नहीं हैं",
+      "कथन I और II दोनों मिलकर आवश्यक हैं"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Testing Statement I alone, Statement II alone, and their combination proves: Both I and II together are necessary.",
+    "explanation_hi": "कथन I, कथन II और दोनों को मिलाकर जाँचने पर सही उत्तर: Both I and II together are necessary।",
+    "shortcut_en": "Check uniqueness of solution for I alone -> II alone -> I+II.",
+    "shortcut_hi": "पहले I अकेला, फिर II अकेला, और अंत में I+II दोनों को मिलाकर अद्वितीय मान जाँचें।",
+    "formula_text": "I alone vs II alone vs Both vs Neither",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Data Sufficiency",
+    "topic_name": "Two-Statement Sufficiency Check",
+    "difficulty": "hard",
+    "question_en": "Question: Find positive prime number p. Statements: (I. 10 < p < 20.) (II. p mod 4 = 3.) Which option correctly evaluates sufficiency?",
+    "question_hi": "प्रश्न: Find positive prime number p. कथन: (I. 10 < p < 20.) (II. p mod 4 = 3.) कौन सा विकल्प पर्याप्तता का सही मूल्यांकन करता है?",
+    "options_en": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Even together both are not sufficient",
+      "Both I and II together are necessary"
+    ],
+    "options_hi": [
+      "केवल कथन I पर्याप्त है",
+      "केवल कथन II पर्याप्त है",
+      "दोनों कथन मिलाकर भी पर्याप्त नहीं हैं",
+      "कथन I और II दोनों मिलकर आवश्यक हैं"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Testing Statement I alone, Statement II alone, and their combination proves: Even together both are not sufficient.",
+    "explanation_hi": "कथन I, कथन II और दोनों को मिलाकर जाँचने पर सही उत्तर: Even together both are not sufficient।",
+    "shortcut_en": "Check uniqueness of solution for I alone -> II alone -> I+II.",
+    "shortcut_hi": "पहले I अकेला, फिर II अकेला, और अंत में I+II दोनों को मिलाकर अद्वितीय मान जाँचें।",
+    "formula_text": "I alone vs II alone vs Both vs Neither",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Data Sufficiency",
+    "topic_name": "Two-Statement Sufficiency Check",
+    "difficulty": "hard",
+    "question_en": "Question: What is the height of cylinder Z? Statements: (I. Curved surface area is 440 sq cm and radius is 7 cm.) (II. Volume is 1540 cu cm and radius is 7 cm.) Which option correctly evaluates sufficiency?",
+    "question_hi": "प्रश्न: What is the height of cylinder Z? कथन: (I. Curved surface area is 440 sq cm and radius is 7 cm.) (II. Volume is 1540 cu cm and radius is 7 cm.) कौन सा विकल्प पर्याप्तता का सही मूल्यांकन करता है?",
+    "options_en": [
+      "Either I alone or II alone is sufficient",
+      "Only I alone is sufficient",
+      "Both I and II together are necessary",
+      "Even together both are not sufficient"
+    ],
+    "options_hi": [
+      "या तो केवल I या केवल II पर्याप्त है",
+      "केवल कथन I ही पर्याप्त है",
+      "कथन I और II दोनों मिलकर आवश्यक हैं",
+      "दोनों कथन मिलाकर भी पर्याप्त नहीं हैं"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Testing Statement I alone, Statement II alone, and their combination proves: Either I alone or II alone is sufficient.",
+    "explanation_hi": "कथन I, कथन II और दोनों को मिलाकर जाँचने पर सही उत्तर: Either I alone or II alone is sufficient।",
+    "shortcut_en": "Check uniqueness of solution for I alone -> II alone -> I+II.",
+    "shortcut_hi": "पहले I अकेला, फिर II अकेला, और अंत में I+II दोनों को मिलाकर अद्वितीय मान जाँचें।",
+    "formula_text": "I alone vs II alone vs Both vs Neither",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Data Sufficiency",
+    "topic_name": "Two-Statement Sufficiency Check",
+    "difficulty": "hard",
+    "question_en": "Question: What is the price of 1 pen? Statements: (I. 3 pens and 2 pencils cost ₹40.) (II. 6 pens and 4 pencils cost ₹80.) Which option correctly evaluates sufficiency?",
+    "question_hi": "प्रश्न: What is the price of 1 pen? कथन: (I. 3 pens and 2 pencils cost ₹40.) (II. 6 pens and 4 pencils cost ₹80.) कौन सा विकल्प पर्याप्तता का सही मूल्यांकन करता है?",
+    "options_en": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Both I and II together are necessary",
+      "Even together both are not sufficient"
+    ],
+    "options_hi": [
+      "केवल कथन I पर्याप्त है",
+      "केवल कथन II पर्याप्त है",
+      "कथन I और II दोनों मिलकर आवश्यक हैं",
+      "दोनों कथन मिलाकर भी पर्याप्त नहीं हैं"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Testing Statement I alone, Statement II alone, and their combination proves: Even together both are not sufficient.",
+    "explanation_hi": "कथन I, कथन II और दोनों को मिलाकर जाँचने पर सही उत्तर: Even together both are not sufficient।",
+    "shortcut_en": "Check uniqueness of solution for I alone -> II alone -> I+II.",
+    "shortcut_hi": "पहले I अकेला, फिर II अकेला, और अंत में I+II दोनों को मिलाकर अद्वितीय मान जाँचें।",
+    "formula_text": "I alone vs II alone vs Both vs Neither",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "up-police-si",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  }
+]

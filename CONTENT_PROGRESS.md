@@ -24,6 +24,19 @@
 - [x] **Batches #031 – #035** (`+250` Qs: Statistics/Coordinate Geometry/AP, Mirror Clocks/Venn/Series, UPSC/PCS Constitutional Doctrines & History, Defence/Security & Quant, Markup/Power/Series/Speed)
 - [x] **Batches #036 – #041** (`+300` Qs: Weighted Averages/GP/Half-Yearly CI, Indian Railways/Transport & Science, CS/Commerce NEP-2020 Part 2, Biology/Chemistry/Physics NCERT Revision, Hindi Patra Lekhan/Viram Chinh & UP GK, Grand Master Digital India & Aptitude Finale)
 
+## PART 1 COMPLETE — In-Context PYQ Year Switcher & PYQ / Current Affairs Seeding
+- [x] **Phase A** — DONE: `ExplorerModeView.jsx` + `explorerData.js` + `/exams/[category]/[exam]` + `/university/[course]/[semester]` upgraded with URL-synced `Mock Tests | PYQ (Year-Wise) | Subjects` mode tabs, curated mock limits (`6/6/4` + `View More`), and One-Tap Year Pills (`All | 2025 | 2024 | 2023 | 2022 | 2021`); fixed plain-object slot indexing bug in `[subject]/page.jsx`.
+- [x] **Phase B** — DONE: `scripts/seed-pyq-and-ca.mjs` executed twice cleanly (100% idempotent): `31` Year-Wise PYQ CBT papers + `31` protected PDFs uploaded to `pyq-pdfs` bucket (`17` Competitive across `SSC CGL`, `SSC CHSL`, `UP Police SI`, `UP Police Constable`, `RRB NTPC`, `UPSSSC PET`; `14` University NEP-2020 across `BCA Sem 2/4`, `B.Sc. Sem 2`, `B.A. Sem 2`, `B.Com. Sem 2`, `B.B.A. Sem 2`), `3` playable Daily Current Affairs Mini Quizzes, and `16` Current Affairs capsules (`daily`/`weekly`/`monthly`).
+- [x] **Phase C** — DONE (`TS_FILES_FOUND=0`, `npx eslint src scripts/seed-pyq-and-ca.mjs` = `0` errors, `npm run build` = `0` errors). **PART 1 COMPLETE**
+
+## Milestone 2E Expansion (Batches #042 – #091: +2,500 Qs -> 5,042+ Target)
+- [x] **Wave 1 (Batches #042 – #051)** — DONE: Quantitative Aptitude (`+500` inserted, `0` invalid, `0` dupes, `2,500` exam mappings -> `3,042` total)
+- [x] **Wave 2 (Batches #052 – #061)** — DONE: Reasoning & Data Sufficiency (`+500` inserted, `0` invalid, `0` dupes, `2,500` exam mappings -> `3,542` total)
+- [x] **Wave 3 (Batches #062 – #071)** — DONE: Polity, History, Geo, Economy, Physics/Chem/Bio, UP GK, General Hindi 1 & 2, English (`+500` inserted, `0` invalid, `0` dupes, `2,500` exam mappings -> `4,042` total)
+- [x] **Wave 4 (Batches #072 – #081)** — DONE: University NEP-2020 Core — BCA/CS, B.Sc., B.Com., B.B.A., B.A. (`+500` inserted, `0` invalid, `0` dupes, `1,500` exam mappings -> `4,542` total)
+- [x] **Wave 5 (Batches #082 – #091)** — DONE: Teaching/CTET, JEE/GATE Physics, GATE CS, NEET Bio, Defence/CDS, Banking Quant & Awareness, Computer/Cyber, UPPSC/UPSC GS, Grand Master Revision (`+500` inserted, `0` invalid, `0` dupes, `1,900` exam mappings -> `5,042+` total)
+- [x] **Milestone 2E Target (5,000+ Questions)** — **ACHIEVED (`5,042` published unique bilingual EN + HI MCQs in Supabase across Batches `#001..#091`; `22,729` `question_exam_map` mappings across all `22` active exams; `733` published tests across Full Mocks, Sectional Tests, Topic-Wise Tests, Year-Wise PYQ Mocks & Daily Current Affairs Quizzes; `31` PYQ PDFs; `16` Current Affairs capsules; `9` Hindi topic test UI labels normalized cleanly to English)**
+
 ## Verified Batch Import Log
 | Timestamp (UTC) | Batch File | Mode | Total | Valid | Invalid | Duplicates Skipped | Inserted | Mapped Exams |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
@@ -86,3 +99,53 @@
 | 2026-12-14T17:56:17.858Z | `content/batches/batch-039.json` | `published` | 50 | 50 | 0 | 0 | 50 | 300 links (`neet-ug`, `rrb-group-d`, `rrb-ntpc`, `ssc-cgl`, `up-police`, `upsssc-pet`) |
 | 2026-12-14T17:58:06.844Z | `content/batches/batch-040.json` | `published` | 50 | 50 | 0 | 0 | 50 | 250 links (`up-police`, `up-police-si`, `uppsc-ro-aro`, `upsssc-lekhpal`, `upsssc-pet`) |
 | 2026-12-14T17:59:14.657Z | `content/batches/batch-041.json` | `published` | 50 | 50 | 0 | 0 | 50 | 300 links (`rrb-ntpc`, `ssc-cgl`, `ssc-chsl`, `ssc-gd`, `up-police`, `upsssc-pet`) |
+| 2026-12-15T13:16:00.903Z | `content/batches/batch-042.json` | `published` | 50 | 50 | 0 | 0 | 50 | 250 links (`rrb-ntpc`, `ssc-cgl`, `ssc-chsl`, `up-police`, `upsssc-pet`) |
+| 2026-12-15T13:16:07.024Z | `content/batches/batch-043.json` | `published` | 50 | 50 | 0 | 0 | 50 | 250 links (`ibps-po-prelims`, `rrb-ntpc`, `ssc-cgl`, `ssc-chsl`, `up-police`) |
+| 2026-12-15T13:16:12.465Z | `content/batches/batch-044.json` | `published` | 50 | 50 | 0 | 0 | 50 | 250 links (`ibps-po-prelims`, `rrb-ntpc`, `sbi-po-prelims`, `ssc-cgl`, `ssc-chsl`) |
+| 2026-12-15T13:16:18.704Z | `content/batches/batch-045.json` | `published` | 50 | 50 | 0 | 0 | 50 | 250 links (`rrb-ntpc`, `ssc-cgl`, `ssc-chsl`, `up-police`, `upsssc-pet`) |
+| 2026-12-15T13:16:25.743Z | `content/batches/batch-046.json` | `published` | 50 | 50 | 0 | 0 | 50 | 250 links (`rrb-ntpc`, `ssc-cgl`, `ssc-chsl`, `ssc-gd`, `up-police`) |
+| 2026-12-15T13:16:32.472Z | `content/batches/batch-047.json` | `published` | 50 | 50 | 0 | 0 | 50 | 250 links (`rrb-ntpc`, `ssc-cgl`, `ssc-chsl`, `ssc-gd`, `up-police-si`) |
+| 2026-12-15T13:16:37.424Z | `content/batches/batch-048.json` | `published` | 50 | 50 | 0 | 0 | 50 | 250 links (`cuet-ug`, `rrb-ntpc`, `ssc-cgl`, `ssc-chsl`, `upsssc-pet`) |
+| 2026-12-15T13:16:43.656Z | `content/batches/batch-049.json` | `published` | 50 | 50 | 0 | 0 | 50 | 250 links (`cuet-ug`, `gate-2026`, `rrb-ntpc`, `ssc-cgl`, `ssc-chsl`) |
+| 2026-12-15T13:16:49.106Z | `content/batches/batch-050.json` | `published` | 50 | 50 | 0 | 0 | 50 | 250 links (`rrb-ntpc`, `ssc-cgl`, `ssc-chsl`, `ssc-cpo`, `upsc-cds`) |
+| 2026-12-15T13:16:54.382Z | `content/batches/batch-051.json` | `published` | 50 | 50 | 0 | 0 | 50 | 250 links (`rrb-ntpc`, `ssc-cgl`, `ssc-chsl`, `upsc-cds`, `upsssc-pet`) |
+| 2026-12-15T13:22:53.601Z | `content/batches/batch-052.json` | `published` | 50 | 50 | 0 | 0 | 50 | 250 links (`ibps-po-prelims`, `rrb-ntpc`, `ssc-cgl`, `ssc-chsl`, `up-police`) |
+| 2026-12-15T13:23:01.124Z | `content/batches/batch-053.json` | `published` | 50 | 50 | 0 | 0 | 50 | 250 links (`rrb-ntpc`, `ssc-cgl`, `ssc-chsl`, `ssc-gd`, `up-police`) |
+| 2026-12-15T13:23:08.173Z | `content/batches/batch-054.json` | `published` | 50 | 50 | 0 | 0 | 50 | 250 links (`ibps-po-prelims`, `rrb-ntpc`, `ssc-cgl`, `ssc-chsl`, `up-police-si`) |
+| 2026-12-15T13:23:16.486Z | `content/batches/batch-055.json` | `published` | 50 | 50 | 0 | 0 | 50 | 250 links (`ibps-po-prelims`, `rrb-ntpc`, `sbi-po-prelims`, `ssc-cgl`, `up-police-si`) |
+| 2026-12-15T13:23:24.173Z | `content/batches/batch-056.json` | `published` | 50 | 50 | 0 | 0 | 50 | 250 links (`ibps-po-prelims`, `ssc-cgl`, `ssc-chsl`, `up-police`, `upsssc-pet`) |
+| 2026-12-15T13:23:31.691Z | `content/batches/batch-057.json` | `published` | 50 | 50 | 0 | 0 | 50 | 250 links (`rrb-ntpc`, `ssc-cgl`, `ssc-chsl`, `up-police-si`, `upsssc-pet`) |
+| 2026-12-15T13:23:39.582Z | `content/batches/batch-058.json` | `published` | 50 | 50 | 0 | 0 | 50 | 250 links (`rrb-ntpc`, `ssc-cgl`, `ssc-chsl`, `ssc-gd`, `up-police`) |
+| 2026-12-15T13:23:45.932Z | `content/batches/batch-059.json` | `published` | 50 | 50 | 0 | 0 | 50 | 250 links (`ibps-po-prelims`, `rrb-ntpc`, `sbi-po-prelims`, `ssc-cgl`, `up-police-si`) |
+| 2026-12-15T13:23:52.804Z | `content/batches/batch-060.json` | `published` | 50 | 50 | 0 | 0 | 50 | 250 links (`rrb-group-d`, `rrb-ntpc`, `ssc-cgl`, `ssc-chsl`, `up-police`) |
+| 2026-12-15T13:24:01.607Z | `content/batches/batch-061.json` | `published` | 50 | 50 | 0 | 0 | 50 | 250 links (`ibps-po-prelims`, `sbi-po-prelims`, `ssc-cgl`, `up-police-si`, `upsssc-pet`) |
+| 2026-12-15T13:27:45.619Z | `content/batches/batch-062.json` | `published` | 50 | 50 | 0 | 0 | 50 | 250 links (`ssc-cgl`, `ssc-chsl`, `up-police-si`, `uppsc-pcs`, `upsc-cds`) |
+| 2026-12-15T13:27:53.787Z | `content/batches/batch-063.json` | `published` | 50 | 50 | 0 | 0 | 50 | 250 links (`rrb-ntpc`, `ssc-cgl`, `ssc-chsl`, `uppsc-pcs`, `upsssc-pet`) |
+| 2026-12-15T13:28:03.062Z | `content/batches/batch-064.json` | `published` | 50 | 50 | 0 | 0 | 50 | 250 links (`rrb-ntpc`, `ssc-cgl`, `ssc-chsl`, `uppsc-ro-aro`, `upsssc-pet`) |
+| 2026-12-15T13:28:10.220Z | `content/batches/batch-065.json` | `published` | 50 | 50 | 0 | 0 | 50 | 250 links (`ibps-po-prelims`, `sbi-po-prelims`, `ssc-cgl`, `uppsc-pcs`, `upsssc-pet`) |
+| 2026-12-15T13:28:18.737Z | `content/batches/batch-066.json` | `published` | 50 | 50 | 0 | 0 | 50 | 250 links (`rrb-group-d`, `rrb-ntpc`, `ssc-cgl`, `up-police`, `upsc-cds`) |
+| 2026-12-15T13:28:24.977Z | `content/batches/batch-067.json` | `published` | 50 | 50 | 0 | 0 | 50 | 250 links (`neet-ug`, `rrb-group-d`, `rrb-ntpc`, `ssc-cgl`, `upsssc-pet`) |
+| 2026-12-15T13:28:31.065Z | `content/batches/batch-068.json` | `published` | 50 | 50 | 0 | 0 | 50 | 250 links (`up-police`, `up-police-si`, `uppsc-ro-aro`, `upsssc-lekhpal`, `upsssc-pet`) |
+| 2026-12-15T13:28:38.611Z | `content/batches/batch-069.json` | `published` | 50 | 50 | 0 | 0 | 50 | 250 links (`up-police`, `up-police-si`, `uppsc-ro-aro`, `upsssc-lekhpal`, `upsssc-pet`) |
+| 2026-12-15T13:28:46.419Z | `content/batches/batch-070.json` | `published` | 50 | 50 | 0 | 0 | 50 | 250 links (`ctet`, `up-police`, `up-police-si`, `uppsc-ro-aro`, `upsssc-lekhpal`) |
+| 2026-12-15T13:28:54.426Z | `content/batches/batch-071.json` | `published` | 50 | 50 | 0 | 0 | 50 | 250 links (`ibps-po-prelims`, `ssc-cgl`, `ssc-chsl`, `ssc-cpo`, `upsc-cds`) |
+| 2026-12-15T13:55:26.726Z | `content/batches/batch-072.json` | `published` | 50 | 50 | 0 | 0 | 50 | 150 links (`cuet-ug`, `gate-2026`, `ssc-cgl`) |
+| 2026-12-15T13:55:34.252Z | `content/batches/batch-073.json` | `published` | 50 | 50 | 0 | 0 | 50 | 150 links (`cuet-ug`, `gate-2026`, `ibps-po-prelims`) |
+| 2026-12-15T13:55:41.477Z | `content/batches/batch-074.json` | `published` | 50 | 50 | 0 | 0 | 50 | 150 links (`cuet-ug`, `gate-2026`, `ssc-chsl`) |
+| 2026-12-15T13:55:48.261Z | `content/batches/batch-075.json` | `published` | 50 | 50 | 0 | 0 | 50 | 150 links (`cuet-ug`, `gate-2026`, `jee-main`) |
+| 2026-12-15T13:55:57.740Z | `content/batches/batch-076.json` | `published` | 50 | 50 | 0 | 0 | 50 | 150 links (`cuet-ug`, `jee-main`, `neet-ug`) |
+| 2026-12-15T13:56:07.269Z | `content/batches/batch-077.json` | `published` | 50 | 50 | 0 | 0 | 50 | 150 links (`cuet-ug`, `jee-main`, `neet-ug`) |
+| 2026-12-15T13:56:23.754Z | `content/batches/batch-078.json` | `published` | 50 | 50 | 0 | 0 | 50 | 150 links (`cuet-ug`, `ibps-po-prelims`, `sbi-po-prelims`) |
+| 2026-12-15T13:56:32.859Z | `content/batches/batch-079.json` | `published` | 50 | 50 | 0 | 0 | 50 | 150 links (`cuet-ug`, `ibps-po-prelims`, `ssc-cgl`) |
+| 2026-12-15T13:56:39.517Z | `content/batches/batch-080.json` | `published` | 50 | 50 | 0 | 0 | 50 | 150 links (`cuet-ug`, `uppsc-pcs`, `upsc-cse-prelims`) |
+| 2026-12-15T13:56:46.894Z | `content/batches/batch-081.json` | `published` | 50 | 50 | 0 | 0 | 50 | 150 links (`cuet-ug`, `uppsc-ro-aro`, `upsssc-pet`) |
+| 2026-12-15T14:13:14.185Z | `content/batches/batch-082.json` | `published` | 50 | 50 | 0 | 0 | 50 | 150 links (`ctet`, `cuet-ug`, `up-tgt-pgt`) |
+| 2026-12-15T14:13:23.508Z | `content/batches/batch-083.json` | `published` | 50 | 50 | 0 | 0 | 50 | 150 links (`cuet-ug`, `gate-2026`, `jee-main`) |
+| 2026-12-15T14:13:35.561Z | `content/batches/batch-084.json` | `published` | 50 | 50 | 0 | 0 | 50 | 150 links (`cuet-ug`, `gate-2026`, `ssc-cgl`) |
+| 2026-12-15T14:13:45.372Z | `content/batches/batch-085.json` | `published` | 50 | 50 | 0 | 0 | 50 | 150 links (`cuet-ug`, `neet-ug`, `rrb-ntpc`) |
+| 2026-12-15T14:13:54.918Z | `content/batches/batch-086.json` | `published` | 50 | 50 | 0 | 0 | 50 | 150 links (`up-police-si`, `upsc-cds`, `upsc-cse-prelims`) |
+| 2026-12-15T14:14:06.441Z | `content/batches/batch-087.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`ibps-po-prelims`, `rrb-ntpc`, `sbi-po-prelims`, `ssc-cgl`) |
+| 2026-12-15T14:14:19.644Z | `content/batches/batch-088.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`ibps-po-prelims`, `sbi-po-prelims`, `uppsc-pcs`, `upsssc-pet`) |
+| 2026-12-15T14:14:26.761Z | `content/batches/batch-089.json` | `published` | 50 | 50 | 0 | 0 | 50 | 250 links (`ibps-po-prelims`, `rrb-ntpc`, `sbi-po-prelims`, `ssc-cgl`, `ssc-chsl`) |
+| 2026-12-15T14:14:32.965Z | `content/batches/batch-090.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`uppsc-pcs`, `uppsc-ro-aro`, `upsc-cse-prelims`, `upsssc-lekhpal`) |
+| 2026-12-15T14:14:39.885Z | `content/batches/batch-091.json` | `published` | 50 | 50 | 0 | 0 | 50 | 300 links (`rrb-ntpc`, `ssc-cgl`, `ssc-chsl`, `ssc-gd`, `up-police`, `upsssc-pet`) |

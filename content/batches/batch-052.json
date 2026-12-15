@@ -1,0 +1,1802 @@
+[
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Second-Order Difference Series",
+    "difficulty": "easy",
+    "question_en": "Find the missing next number in the series: 4, 9, 17, 28, 42, ?",
+    "question_hi": "दी गई श्रृंखला में प्रश्नचिह्न (?) के स्थान पर आने वाली अगली संख्या ज्ञात कीजिए: 4, 9, 17, 28, 42, ?",
+    "options_en": [
+      "59",
+      "62",
+      "56",
+      "66"
+    ],
+    "options_hi": [
+      "59",
+      "62",
+      "56",
+      "66"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Successive differences start at 5 and grow by +3 each step (5, 8, 11, 14, 17). Adding 17 to 42 yields 59.",
+    "explanation_hi": "क्रमिक अंतर 5 से शुरू होकर प्रत्येक पद में +3 बढ़ता है। अंतिम पद 42 में 17 जोड़ने पर 59 प्राप्त होता है।",
+    "shortcut_en": "Compute two levels of differences to spot constant increment +3.",
+    "shortcut_hi": "दो स्तरों पर अंतर निकालकर +3 की नियमित वृद्धि देखें।",
+    "formula_text": "Δ(n) = d0 + n·step",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Second-Order Difference Series",
+    "difficulty": "easy",
+    "question_en": "Find the missing next number in the series: 7, 13, 23, 37, 55, ?",
+    "question_hi": "दी गई श्रृंखला में प्रश्नचिह्न (?) के स्थान पर आने वाली अगली संख्या ज्ञात कीजिए: 7, 13, 23, 37, 55, ?",
+    "options_en": [
+      "81",
+      "73",
+      "77",
+      "86"
+    ],
+    "options_hi": [
+      "81",
+      "73",
+      "77",
+      "86"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Successive differences start at 6 and grow by +4 each step (6, 10, 14, 18, 22). Adding 22 to 55 yields 77.",
+    "explanation_hi": "क्रमिक अंतर 6 से शुरू होकर प्रत्येक पद में +4 बढ़ता है। अंतिम पद 55 में 22 जोड़ने पर 77 प्राप्त होता है।",
+    "shortcut_en": "Compute two levels of differences to spot constant increment +4.",
+    "shortcut_hi": "दो स्तरों पर अंतर निकालकर +4 की नियमित वृद्धि देखें।",
+    "formula_text": "Δ(n) = d0 + n·step",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Second-Order Difference Series",
+    "difficulty": "easy",
+    "question_en": "Find the missing next number in the series: 10, 17, 29, 46, 68, ?",
+    "question_hi": "दी गई श्रृंखला में प्रश्नचिह्न (?) के स्थान पर आने वाली अगली संख्या ज्ञात कीजिए: 10, 17, 29, 46, 68, ?",
+    "options_en": [
+      "100",
+      "95",
+      "90",
+      "106"
+    ],
+    "options_hi": [
+      "100",
+      "95",
+      "90",
+      "106"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Successive differences start at 7 and grow by +5 each step (7, 12, 17, 22, 27). Adding 27 to 68 yields 95.",
+    "explanation_hi": "क्रमिक अंतर 7 से शुरू होकर प्रत्येक पद में +5 बढ़ता है। अंतिम पद 68 में 27 जोड़ने पर 95 प्राप्त होता है।",
+    "shortcut_en": "Compute two levels of differences to spot constant increment +5.",
+    "shortcut_hi": "दो स्तरों पर अंतर निकालकर +5 की नियमित वृद्धि देखें।",
+    "formula_text": "Δ(n) = d0 + n·step",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Second-Order Difference Series",
+    "difficulty": "easy",
+    "question_en": "Find the missing next number in the series: 13, 21, 35, 55, 81, ?",
+    "question_hi": "दी गई श्रृंखला में प्रश्नचिह्न (?) के स्थान पर आने वाली अगली संख्या ज्ञात कीजिए: 13, 21, 35, 55, 81, ?",
+    "options_en": [
+      "119",
+      "107",
+      "113",
+      "126"
+    ],
+    "options_hi": [
+      "119",
+      "107",
+      "113",
+      "126"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Successive differences start at 8 and grow by +6 each step (8, 14, 20, 26, 32). Adding 32 to 81 yields 113.",
+    "explanation_hi": "क्रमिक अंतर 8 से शुरू होकर प्रत्येक पद में +6 बढ़ता है। अंतिम पद 81 में 32 जोड़ने पर 113 प्राप्त होता है।",
+    "shortcut_en": "Compute two levels of differences to spot constant increment +6.",
+    "shortcut_hi": "दो स्तरों पर अंतर निकालकर +6 की नियमित वृद्धि देखें।",
+    "formula_text": "Δ(n) = d0 + n·step",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Second-Order Difference Series",
+    "difficulty": "easy",
+    "question_en": "Find the missing next number in the series: 16, 25, 37, 52, 70, ?",
+    "question_hi": "दी गई श्रृंखला में प्रश्नचिह्न (?) के स्थान पर आने वाली अगली संख्या ज्ञात कीजिए: 16, 25, 37, 52, 70, ?",
+    "options_en": [
+      "91",
+      "94",
+      "88",
+      "98"
+    ],
+    "options_hi": [
+      "91",
+      "94",
+      "88",
+      "98"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Successive differences start at 9 and grow by +3 each step (9, 12, 15, 18, 21). Adding 21 to 70 yields 91.",
+    "explanation_hi": "क्रमिक अंतर 9 से शुरू होकर प्रत्येक पद में +3 बढ़ता है। अंतिम पद 70 में 21 जोड़ने पर 91 प्राप्त होता है।",
+    "shortcut_en": "Compute two levels of differences to spot constant increment +3.",
+    "shortcut_hi": "दो स्तरों पर अंतर निकालकर +3 की नियमित वृद्धि देखें।",
+    "formula_text": "Δ(n) = d0 + n·step",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Second-Order Difference Series",
+    "difficulty": "moderate",
+    "question_en": "Find the missing next number in the series: 19, 29, 43, 61, 83, ?",
+    "question_hi": "दी गई श्रृंखला में प्रश्नचिह्न (?) के स्थान पर आने वाली अगली संख्या ज्ञात कीजिए: 19, 29, 43, 61, 83, ?",
+    "options_en": [
+      "113",
+      "105",
+      "118",
+      "109"
+    ],
+    "options_hi": [
+      "113",
+      "105",
+      "118",
+      "109"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Successive differences start at 10 and grow by +4 each step (10, 14, 18, 22, 26). Adding 26 to 83 yields 109.",
+    "explanation_hi": "क्रमिक अंतर 10 से शुरू होकर प्रत्येक पद में +4 बढ़ता है। अंतिम पद 83 में 26 जोड़ने पर 109 प्राप्त होता है।",
+    "shortcut_en": "Compute two levels of differences to spot constant increment +4.",
+    "shortcut_hi": "दो स्तरों पर अंतर निकालकर +4 की नियमित वृद्धि देखें।",
+    "formula_text": "Δ(n) = d0 + n·step",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Second-Order Difference Series",
+    "difficulty": "moderate",
+    "question_en": "Find the missing next number in the series: 22, 33, 49, 70, 96, ?",
+    "question_hi": "दी गई श्रृंखला में प्रश्नचिह्न (?) के स्थान पर आने वाली अगली संख्या ज्ञात कीजिए: 22, 33, 49, 70, 96, ?",
+    "options_en": [
+      "132",
+      "122",
+      "127",
+      "138"
+    ],
+    "options_hi": [
+      "132",
+      "122",
+      "127",
+      "138"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Successive differences start at 11 and grow by +5 each step (11, 16, 21, 26, 31). Adding 31 to 96 yields 127.",
+    "explanation_hi": "क्रमिक अंतर 11 से शुरू होकर प्रत्येक पद में +5 बढ़ता है। अंतिम पद 96 में 31 जोड़ने पर 127 प्राप्त होता है।",
+    "shortcut_en": "Compute two levels of differences to spot constant increment +5.",
+    "shortcut_hi": "दो स्तरों पर अंतर निकालकर +5 की नियमित वृद्धि देखें।",
+    "formula_text": "Δ(n) = d0 + n·step",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Second-Order Difference Series",
+    "difficulty": "moderate",
+    "question_en": "Find the missing next number in the series: 25, 37, 55, 79, 109, ?",
+    "question_hi": "दी गई श्रृंखला में प्रश्नचिह्न (?) के स्थान पर आने वाली अगली संख्या ज्ञात कीजिए: 25, 37, 55, 79, 109, ?",
+    "options_en": [
+      "145",
+      "151",
+      "139",
+      "158"
+    ],
+    "options_hi": [
+      "145",
+      "151",
+      "139",
+      "158"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Successive differences start at 12 and grow by +6 each step (12, 18, 24, 30, 36). Adding 36 to 109 yields 145.",
+    "explanation_hi": "क्रमिक अंतर 12 से शुरू होकर प्रत्येक पद में +6 बढ़ता है। अंतिम पद 109 में 36 जोड़ने पर 145 प्राप्त होता है।",
+    "shortcut_en": "Compute two levels of differences to spot constant increment +6.",
+    "shortcut_hi": "दो स्तरों पर अंतर निकालकर +6 की नियमित वृद्धि देखें।",
+    "formula_text": "Δ(n) = d0 + n·step",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Second-Order Difference Series",
+    "difficulty": "moderate",
+    "question_en": "Find the missing next number in the series: 28, 41, 57, 76, 98, ?",
+    "question_hi": "दी गई श्रृंखला में प्रश्नचिह्न (?) के स्थान पर आने वाली अगली संख्या ज्ञात कीजिए: 28, 41, 57, 76, 98, ?",
+    "options_en": [
+      "126",
+      "120",
+      "130",
+      "123"
+    ],
+    "options_hi": [
+      "126",
+      "120",
+      "130",
+      "123"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Successive differences start at 13 and grow by +3 each step (13, 16, 19, 22, 25). Adding 25 to 98 yields 123.",
+    "explanation_hi": "क्रमिक अंतर 13 से शुरू होकर प्रत्येक पद में +3 बढ़ता है। अंतिम पद 98 में 25 जोड़ने पर 123 प्राप्त होता है।",
+    "shortcut_en": "Compute two levels of differences to spot constant increment +3.",
+    "shortcut_hi": "दो स्तरों पर अंतर निकालकर +3 की नियमित वृद्धि देखें।",
+    "formula_text": "Δ(n) = d0 + n·step",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Second-Order Difference Series",
+    "difficulty": "moderate",
+    "question_en": "Find the missing next number in the series: 31, 45, 63, 85, 111, ?",
+    "question_hi": "दी गई श्रृंखला में प्रश्नचिह्न (?) के स्थान पर आने वाली अगली संख्या ज्ञात कीजिए: 31, 45, 63, 85, 111, ?",
+    "options_en": [
+      "145",
+      "141",
+      "137",
+      "150"
+    ],
+    "options_hi": [
+      "145",
+      "141",
+      "137",
+      "150"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Successive differences start at 14 and grow by +4 each step (14, 18, 22, 26, 30). Adding 30 to 111 yields 141.",
+    "explanation_hi": "क्रमिक अंतर 14 से शुरू होकर प्रत्येक पद में +4 बढ़ता है। अंतिम पद 111 में 30 जोड़ने पर 141 प्राप्त होता है।",
+    "shortcut_en": "Compute two levels of differences to spot constant increment +4.",
+    "shortcut_hi": "दो स्तरों पर अंतर निकालकर +4 की नियमित वृद्धि देखें।",
+    "formula_text": "Δ(n) = d0 + n·step",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Second-Order Difference Series",
+    "difficulty": "moderate",
+    "question_en": "Find the missing next number in the series: 34, 49, 69, 94, 124, ?",
+    "question_hi": "दी गई श्रृंखला में प्रश्नचिह्न (?) के स्थान पर आने वाली अगली संख्या ज्ञात कीजिए: 34, 49, 69, 94, 124, ?",
+    "options_en": [
+      "164",
+      "154",
+      "159",
+      "170"
+    ],
+    "options_hi": [
+      "164",
+      "154",
+      "159",
+      "170"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Successive differences start at 15 and grow by +5 each step (15, 20, 25, 30, 35). Adding 35 to 124 yields 159.",
+    "explanation_hi": "क्रमिक अंतर 15 से शुरू होकर प्रत्येक पद में +5 बढ़ता है। अंतिम पद 124 में 35 जोड़ने पर 159 प्राप्त होता है।",
+    "shortcut_en": "Compute two levels of differences to spot constant increment +5.",
+    "shortcut_hi": "दो स्तरों पर अंतर निकालकर +5 की नियमित वृद्धि देखें।",
+    "formula_text": "Δ(n) = d0 + n·step",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Second-Order Difference Series",
+    "difficulty": "moderate",
+    "question_en": "Find the missing next number in the series: 37, 53, 75, 103, 137, ?",
+    "question_hi": "दी गई श्रृंखला में प्रश्नचिह्न (?) के स्थान पर आने वाली अगली संख्या ज्ञात कीजिए: 37, 53, 75, 103, 137, ?",
+    "options_en": [
+      "177",
+      "183",
+      "171",
+      "190"
+    ],
+    "options_hi": [
+      "177",
+      "183",
+      "171",
+      "190"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Successive differences start at 16 and grow by +6 each step (16, 22, 28, 34, 40). Adding 40 to 137 yields 177.",
+    "explanation_hi": "क्रमिक अंतर 16 से शुरू होकर प्रत्येक पद में +6 बढ़ता है। अंतिम पद 137 में 40 जोड़ने पर 177 प्राप्त होता है।",
+    "shortcut_en": "Compute two levels of differences to spot constant increment +6.",
+    "shortcut_hi": "दो स्तरों पर अंतर निकालकर +6 की नियमित वृद्धि देखें।",
+    "formula_text": "Δ(n) = d0 + n·step",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Second-Order Difference Series",
+    "difficulty": "hard",
+    "question_en": "Find the missing next number in the series: 40, 57, 77, 100, 126, ?",
+    "question_hi": "दी गई श्रृंखला में प्रश्नचिह्न (?) के स्थान पर आने वाली अगली संख्या ज्ञात कीजिए: 40, 57, 77, 100, 126, ?",
+    "options_en": [
+      "158",
+      "152",
+      "162",
+      "155"
+    ],
+    "options_hi": [
+      "158",
+      "152",
+      "162",
+      "155"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Successive differences start at 17 and grow by +3 each step (17, 20, 23, 26, 29). Adding 29 to 126 yields 155.",
+    "explanation_hi": "क्रमिक अंतर 17 से शुरू होकर प्रत्येक पद में +3 बढ़ता है। अंतिम पद 126 में 29 जोड़ने पर 155 प्राप्त होता है।",
+    "shortcut_en": "Compute two levels of differences to spot constant increment +3.",
+    "shortcut_hi": "दो स्तरों पर अंतर निकालकर +3 की नियमित वृद्धि देखें।",
+    "formula_text": "Δ(n) = d0 + n·step",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Second-Order Difference Series",
+    "difficulty": "hard",
+    "question_en": "Find the missing next number in the series: 43, 61, 83, 109, 139, ?",
+    "question_hi": "दी गई श्रृंखला में प्रश्नचिह्न (?) के स्थान पर आने वाली अगली संख्या ज्ञात कीजिए: 43, 61, 83, 109, 139, ?",
+    "options_en": [
+      "173",
+      "177",
+      "169",
+      "182"
+    ],
+    "options_hi": [
+      "173",
+      "177",
+      "169",
+      "182"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Successive differences start at 18 and grow by +4 each step (18, 22, 26, 30, 34). Adding 34 to 139 yields 173.",
+    "explanation_hi": "क्रमिक अंतर 18 से शुरू होकर प्रत्येक पद में +4 बढ़ता है। अंतिम पद 139 में 34 जोड़ने पर 173 प्राप्त होता है।",
+    "shortcut_en": "Compute two levels of differences to spot constant increment +4.",
+    "shortcut_hi": "दो स्तरों पर अंतर निकालकर +4 की नियमित वृद्धि देखें।",
+    "formula_text": "Δ(n) = d0 + n·step",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Second-Order Difference Series",
+    "difficulty": "hard",
+    "question_en": "Find the missing next number in the series: 46, 65, 89, 118, 152, ?",
+    "question_hi": "दी गई श्रृंखला में प्रश्नचिह्न (?) के स्थान पर आने वाली अगली संख्या ज्ञात कीजिए: 46, 65, 89, 118, 152, ?",
+    "options_en": [
+      "196",
+      "191",
+      "186",
+      "202"
+    ],
+    "options_hi": [
+      "196",
+      "191",
+      "186",
+      "202"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Successive differences start at 19 and grow by +5 each step (19, 24, 29, 34, 39). Adding 39 to 152 yields 191.",
+    "explanation_hi": "क्रमिक अंतर 19 से शुरू होकर प्रत्येक पद में +5 बढ़ता है। अंतिम पद 152 में 39 जोड़ने पर 191 प्राप्त होता है।",
+    "shortcut_en": "Compute two levels of differences to spot constant increment +5.",
+    "shortcut_hi": "दो स्तरों पर अंतर निकालकर +5 की नियमित वृद्धि देखें।",
+    "formula_text": "Δ(n) = d0 + n·step",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Geometric Multiplier-Offset Series",
+    "difficulty": "easy",
+    "question_en": "What should come in place of '?' in the following sequence? 2, 5, 11, 23, 47, ?",
+    "question_hi": "निम्नलिखित अनुक्रम में '?' के स्थान पर कौन सी संख्या आनी चाहिए? 2, 5, 11, 23, 47, ?",
+    "options_en": [
+      "97",
+      "92",
+      "95",
+      "102"
+    ],
+    "options_hi": [
+      "97",
+      "92",
+      "95",
+      "102"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Pattern is ×2 + 1 at every step. Applying 47 × 2 + 1 = 95.",
+    "explanation_hi": "प्रत्येक चरण का नियम ×2 + 1 है। अतः 47 × 2 + 1 = 95।",
+    "shortcut_en": "Check ratio between the last two known terms (~2).",
+    "shortcut_hi": "अंतिम दो ज्ञात पदों के बीच लगभग ×2 गुणज जाँचें।",
+    "formula_text": "T(n+1) = 2·T(n) + 1",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Geometric Multiplier-Offset Series",
+    "difficulty": "easy",
+    "question_en": "What should come in place of '?' in the following sequence? 3, 11, 35, 107, 323, ?",
+    "question_hi": "निम्नलिखित अनुक्रम में '?' के स्थान पर कौन सी संख्या आनी चाहिए? 3, 11, 35, 107, 323, ?",
+    "options_en": [
+      "974",
+      "967",
+      "981",
+      "971"
+    ],
+    "options_hi": [
+      "974",
+      "967",
+      "981",
+      "971"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Pattern is ×3 + 2 at every step. Applying 323 × 3 + 2 = 971.",
+    "explanation_hi": "प्रत्येक चरण का नियम ×3 + 2 है। अतः 323 × 3 + 2 = 971।",
+    "shortcut_en": "Check ratio between the last two known terms (~3).",
+    "shortcut_hi": "अंतिम दो ज्ञात पदों के बीच लगभग ×3 गुणज जाँचें।",
+    "formula_text": "T(n+1) = 3·T(n) + 2",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Geometric Multiplier-Offset Series",
+    "difficulty": "easy",
+    "question_en": "What should come in place of '?' in the following sequence? 4, 11, 25, 53, 109, ?",
+    "question_hi": "निम्नलिखित अनुक्रम में '?' के स्थान पर कौन सी संख्या आनी चाहिए? 4, 11, 25, 53, 109, ?",
+    "options_en": [
+      "223",
+      "221",
+      "216",
+      "228"
+    ],
+    "options_hi": [
+      "223",
+      "221",
+      "216",
+      "228"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Pattern is ×2 + 3 at every step. Applying 109 × 2 + 3 = 221.",
+    "explanation_hi": "प्रत्येक चरण का नियम ×2 + 3 है। अतः 109 × 2 + 3 = 221।",
+    "shortcut_en": "Check ratio between the last two known terms (~2).",
+    "shortcut_hi": "अंतिम दो ज्ञात पदों के बीच लगभग ×2 गुणज जाँचें।",
+    "formula_text": "T(n+1) = 2·T(n) + 3",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Geometric Multiplier-Offset Series",
+    "difficulty": "easy",
+    "question_en": "What should come in place of '?' in the following sequence? 5, 19, 61, 187, 565, ?",
+    "question_hi": "निम्नलिखित अनुक्रम में '?' के स्थान पर कौन सी संख्या आनी चाहिए? 5, 19, 61, 187, 565, ?",
+    "options_en": [
+      "1699",
+      "1702",
+      "1693",
+      "1709"
+    ],
+    "options_hi": [
+      "1699",
+      "1702",
+      "1693",
+      "1709"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Pattern is ×3 + 4 at every step. Applying 565 × 3 + 4 = 1699.",
+    "explanation_hi": "प्रत्येक चरण का नियम ×3 + 4 है। अतः 565 × 3 + 4 = 1699।",
+    "shortcut_en": "Check ratio between the last two known terms (~3).",
+    "shortcut_hi": "अंतिम दो ज्ञात पदों के बीच लगभग ×3 गुणज जाँचें।",
+    "formula_text": "T(n+1) = 3·T(n) + 4",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Geometric Multiplier-Offset Series",
+    "difficulty": "easy",
+    "question_en": "What should come in place of '?' in the following sequence? 6, 17, 39, 83, 171, ?",
+    "question_hi": "निम्नलिखित अनुक्रम में '?' के स्थान पर कौन सी संख्या आनी चाहिए? 6, 17, 39, 83, 171, ?",
+    "options_en": [
+      "349",
+      "340",
+      "347",
+      "354"
+    ],
+    "options_hi": [
+      "349",
+      "340",
+      "347",
+      "354"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Pattern is ×2 + 5 at every step. Applying 171 × 2 + 5 = 347.",
+    "explanation_hi": "प्रत्येक चरण का नियम ×2 + 5 है। अतः 171 × 2 + 5 = 347।",
+    "shortcut_en": "Check ratio between the last two known terms (~2).",
+    "shortcut_hi": "अंतिम दो ज्ञात पदों के बीच लगभग ×2 गुणज जाँचें।",
+    "formula_text": "T(n+1) = 2·T(n) + 5",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Geometric Multiplier-Offset Series",
+    "difficulty": "moderate",
+    "question_en": "What should come in place of '?' in the following sequence? 2, 12, 42, 132, 402, ?",
+    "question_hi": "निम्नलिखित अनुक्रम में '?' के स्थान पर कौन सी संख्या आनी चाहिए? 2, 12, 42, 132, 402, ?",
+    "options_en": [
+      "1215",
+      "1204",
+      "1222",
+      "1212"
+    ],
+    "options_hi": [
+      "1215",
+      "1204",
+      "1222",
+      "1212"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Pattern is ×3 + 6 at every step. Applying 402 × 3 + 6 = 1212.",
+    "explanation_hi": "प्रत्येक चरण का नियम ×3 + 6 है। अतः 402 × 3 + 6 = 1212।",
+    "shortcut_en": "Check ratio between the last two known terms (~3).",
+    "shortcut_hi": "अंतिम दो ज्ञात पदों के बीच लगभग ×3 गुणज जाँचें।",
+    "formula_text": "T(n+1) = 3·T(n) + 6",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Geometric Multiplier-Offset Series",
+    "difficulty": "moderate",
+    "question_en": "What should come in place of '?' in the following sequence? 3, 7, 15, 31, 63, ?",
+    "question_hi": "निम्नलिखित अनुक्रम में '?' के स्थान पर कौन सी संख्या आनी चाहिए? 3, 7, 15, 31, 63, ?",
+    "options_en": [
+      "129",
+      "127",
+      "124",
+      "134"
+    ],
+    "options_hi": [
+      "129",
+      "127",
+      "124",
+      "134"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Pattern is ×2 + 1 at every step. Applying 63 × 2 + 1 = 127.",
+    "explanation_hi": "प्रत्येक चरण का नियम ×2 + 1 है। अतः 63 × 2 + 1 = 127।",
+    "shortcut_en": "Check ratio between the last two known terms (~2).",
+    "shortcut_hi": "अंतिम दो ज्ञात पदों के बीच लगभग ×2 गुणज जाँचें।",
+    "formula_text": "T(n+1) = 2·T(n) + 1",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Geometric Multiplier-Offset Series",
+    "difficulty": "moderate",
+    "question_en": "What should come in place of '?' in the following sequence? 4, 14, 44, 134, 404, ?",
+    "question_hi": "निम्नलिखित अनुक्रम में '?' के स्थान पर कौन सी संख्या आनी चाहिए? 4, 14, 44, 134, 404, ?",
+    "options_en": [
+      "1214",
+      "1217",
+      "1210",
+      "1224"
+    ],
+    "options_hi": [
+      "1214",
+      "1217",
+      "1210",
+      "1224"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Pattern is ×3 + 2 at every step. Applying 404 × 3 + 2 = 1214.",
+    "explanation_hi": "प्रत्येक चरण का नियम ×3 + 2 है। अतः 404 × 3 + 2 = 1214।",
+    "shortcut_en": "Check ratio between the last two known terms (~3).",
+    "shortcut_hi": "अंतिम दो ज्ञात पदों के बीच लगभग ×3 गुणज जाँचें।",
+    "formula_text": "T(n+1) = 3·T(n) + 2",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Geometric Multiplier-Offset Series",
+    "difficulty": "moderate",
+    "question_en": "What should come in place of '?' in the following sequence? 5, 13, 29, 61, 125, ?",
+    "question_hi": "निम्नलिखित अनुक्रम में '?' के स्थान पर कौन सी संख्या आनी चाहिए? 5, 13, 29, 61, 125, ?",
+    "options_en": [
+      "255",
+      "248",
+      "260",
+      "253"
+    ],
+    "options_hi": [
+      "255",
+      "248",
+      "260",
+      "253"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Pattern is ×2 + 3 at every step. Applying 125 × 2 + 3 = 253.",
+    "explanation_hi": "प्रत्येक चरण का नियम ×2 + 3 है। अतः 125 × 2 + 3 = 253।",
+    "shortcut_en": "Check ratio between the last two known terms (~2).",
+    "shortcut_hi": "अंतिम दो ज्ञात पदों के बीच लगभग ×2 गुणज जाँचें।",
+    "formula_text": "T(n+1) = 2·T(n) + 3",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Geometric Multiplier-Offset Series",
+    "difficulty": "moderate",
+    "question_en": "What should come in place of '?' in the following sequence? 6, 22, 70, 214, 646, ?",
+    "question_hi": "निम्नलिखित अनुक्रम में '?' के स्थान पर कौन सी संख्या आनी चाहिए? 6, 22, 70, 214, 646, ?",
+    "options_en": [
+      "1945",
+      "1942",
+      "1936",
+      "1952"
+    ],
+    "options_hi": [
+      "1945",
+      "1942",
+      "1936",
+      "1952"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Pattern is ×3 + 4 at every step. Applying 646 × 3 + 4 = 1942.",
+    "explanation_hi": "प्रत्येक चरण का नियम ×3 + 4 है। अतः 646 × 3 + 4 = 1942।",
+    "shortcut_en": "Check ratio between the last two known terms (~3).",
+    "shortcut_hi": "अंतिम दो ज्ञात पदों के बीच लगभग ×3 गुणज जाँचें।",
+    "formula_text": "T(n+1) = 3·T(n) + 4",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Geometric Multiplier-Offset Series",
+    "difficulty": "moderate",
+    "question_en": "What should come in place of '?' in the following sequence? 2, 9, 23, 51, 107, ?",
+    "question_hi": "निम्नलिखित अनुक्रम में '?' के स्थान पर कौन सी संख्या आनी चाहिए? 2, 9, 23, 51, 107, ?",
+    "options_en": [
+      "221",
+      "212",
+      "219",
+      "226"
+    ],
+    "options_hi": [
+      "221",
+      "212",
+      "219",
+      "226"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Pattern is ×2 + 5 at every step. Applying 107 × 2 + 5 = 219.",
+    "explanation_hi": "प्रत्येक चरण का नियम ×2 + 5 है। अतः 107 × 2 + 5 = 219।",
+    "shortcut_en": "Check ratio between the last two known terms (~2).",
+    "shortcut_hi": "अंतिम दो ज्ञात पदों के बीच लगभग ×2 गुणज जाँचें।",
+    "formula_text": "T(n+1) = 2·T(n) + 5",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Geometric Multiplier-Offset Series",
+    "difficulty": "moderate",
+    "question_en": "What should come in place of '?' in the following sequence? 3, 15, 51, 159, 483, ?",
+    "question_hi": "निम्नलिखित अनुक्रम में '?' के स्थान पर कौन सी संख्या आनी चाहिए? 3, 15, 51, 159, 483, ?",
+    "options_en": [
+      "1455",
+      "1458",
+      "1447",
+      "1465"
+    ],
+    "options_hi": [
+      "1455",
+      "1458",
+      "1447",
+      "1465"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Pattern is ×3 + 6 at every step. Applying 483 × 3 + 6 = 1455.",
+    "explanation_hi": "प्रत्येक चरण का नियम ×3 + 6 है। अतः 483 × 3 + 6 = 1455।",
+    "shortcut_en": "Check ratio between the last two known terms (~3).",
+    "shortcut_hi": "अंतिम दो ज्ञात पदों के बीच लगभग ×3 गुणज जाँचें।",
+    "formula_text": "T(n+1) = 3·T(n) + 6",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Geometric Multiplier-Offset Series",
+    "difficulty": "hard",
+    "question_en": "What should come in place of '?' in the following sequence? 4, 9, 19, 39, 79, ?",
+    "question_hi": "निम्नलिखित अनुक्रम में '?' के स्थान पर कौन सी संख्या आनी चाहिए? 4, 9, 19, 39, 79, ?",
+    "options_en": [
+      "161",
+      "156",
+      "159",
+      "166"
+    ],
+    "options_hi": [
+      "161",
+      "156",
+      "159",
+      "166"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Pattern is ×2 + 1 at every step. Applying 79 × 2 + 1 = 159.",
+    "explanation_hi": "प्रत्येक चरण का नियम ×2 + 1 है। अतः 79 × 2 + 1 = 159।",
+    "shortcut_en": "Check ratio between the last two known terms (~2).",
+    "shortcut_hi": "अंतिम दो ज्ञात पदों के बीच लगभग ×2 गुणज जाँचें।",
+    "formula_text": "T(n+1) = 2·T(n) + 1",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Geometric Multiplier-Offset Series",
+    "difficulty": "hard",
+    "question_en": "What should come in place of '?' in the following sequence? 5, 17, 53, 161, 485, ?",
+    "question_hi": "निम्नलिखित अनुक्रम में '?' के स्थान पर कौन सी संख्या आनी चाहिए? 5, 17, 53, 161, 485, ?",
+    "options_en": [
+      "1460",
+      "1453",
+      "1457",
+      "1467"
+    ],
+    "options_hi": [
+      "1460",
+      "1453",
+      "1457",
+      "1467"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Pattern is ×3 + 2 at every step. Applying 485 × 3 + 2 = 1457.",
+    "explanation_hi": "प्रत्येक चरण का नियम ×3 + 2 है। अतः 485 × 3 + 2 = 1457।",
+    "shortcut_en": "Check ratio between the last two known terms (~3).",
+    "shortcut_hi": "अंतिम दो ज्ञात पदों के बीच लगभग ×3 गुणज जाँचें।",
+    "formula_text": "T(n+1) = 3·T(n) + 2",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Geometric Multiplier-Offset Series",
+    "difficulty": "hard",
+    "question_en": "What should come in place of '?' in the following sequence? 6, 15, 33, 69, 141, ?",
+    "question_hi": "निम्नलिखित अनुक्रम में '?' के स्थान पर कौन सी संख्या आनी चाहिए? 6, 15, 33, 69, 141, ?",
+    "options_en": [
+      "285",
+      "287",
+      "280",
+      "292"
+    ],
+    "options_hi": [
+      "285",
+      "287",
+      "280",
+      "292"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Pattern is ×2 + 3 at every step. Applying 141 × 2 + 3 = 285.",
+    "explanation_hi": "प्रत्येक चरण का नियम ×2 + 3 है। अतः 141 × 2 + 3 = 285।",
+    "shortcut_en": "Check ratio between the last two known terms (~2).",
+    "shortcut_hi": "अंतिम दो ज्ञात पदों के बीच लगभग ×2 गुणज जाँचें।",
+    "formula_text": "T(n+1) = 2·T(n) + 3",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Wrong Term Identification",
+    "difficulty": "easy",
+    "question_en": "Identify the ONE wrong number in the given sequence: 10, 16, 27, 28, 34, 40",
+    "question_hi": "दी गई श्रृंखला में गलत संख्या की पहचान कीजिए: 10, 16, 27, 28, 34, 40",
+    "options_en": [
+      "10",
+      "27",
+      "16",
+      "40"
+    ],
+    "options_hi": [
+      "10",
+      "27",
+      "16",
+      "40"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Each step should increase steadily by +6. At position 3, 22 was replaced by 27.",
+    "explanation_hi": "प्रत्येक पद में +6 की समान वृद्धि होनी चाहिए। स्थान 3 पर 22 के स्थान पर 27 गलत है।",
+    "shortcut_en": "Find common difference (6) from adjacent untouched pairs.",
+    "shortcut_hi": "लगातार सही पदों से समान अंतर (+6) पहचानें।",
+    "formula_text": "T(n) = 10 + n·6",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Wrong Term Identification",
+    "difficulty": "easy",
+    "question_en": "Identify the ONE wrong number in the given sequence: 15, 23, 31, 35, 47, 55",
+    "question_hi": "दी गई श्रृंखला में गलत संख्या की पहचान कीजिए: 15, 23, 31, 35, 47, 55",
+    "options_en": [
+      "15",
+      "23",
+      "55",
+      "35"
+    ],
+    "options_hi": [
+      "15",
+      "23",
+      "55",
+      "35"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Each step should increase steadily by +8. At position 4, 39 was replaced by 35.",
+    "explanation_hi": "प्रत्येक पद में +8 की समान वृद्धि होनी चाहिए। स्थान 4 पर 39 के स्थान पर 35 गलत है।",
+    "shortcut_en": "Find common difference (8) from adjacent untouched pairs.",
+    "shortcut_hi": "लगातार सही पदों से समान अंतर (+8) पहचानें।",
+    "formula_text": "T(n) = 15 + n·8",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Wrong Term Identification",
+    "difficulty": "easy",
+    "question_en": "Identify the ONE wrong number in the given sequence: 20, 30, 40, 50, 65, 70",
+    "question_hi": "दी गई श्रृंखला में गलत संख्या की पहचान कीजिए: 20, 30, 40, 50, 65, 70",
+    "options_en": [
+      "20",
+      "30",
+      "65",
+      "70"
+    ],
+    "options_hi": [
+      "20",
+      "30",
+      "65",
+      "70"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Each step should increase steadily by +10. At position 5, 60 was replaced by 65.",
+    "explanation_hi": "प्रत्येक पद में +10 की समान वृद्धि होनी चाहिए। स्थान 5 पर 60 के स्थान पर 65 गलत है।",
+    "shortcut_en": "Find common difference (10) from adjacent untouched pairs.",
+    "shortcut_hi": "लगातार सही पदों से समान अंतर (+10) पहचानें।",
+    "formula_text": "T(n) = 20 + n·10",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Wrong Term Identification",
+    "difficulty": "moderate",
+    "question_en": "Identify the ONE wrong number in the given sequence: 25, 37, 45, 61, 73, 85",
+    "question_hi": "दी गई श्रृंखला में गलत संख्या की पहचान कीजिए: 25, 37, 45, 61, 73, 85",
+    "options_en": [
+      "25",
+      "45",
+      "37",
+      "85"
+    ],
+    "options_hi": [
+      "25",
+      "45",
+      "37",
+      "85"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Each step should increase steadily by +12. At position 3, 49 was replaced by 45.",
+    "explanation_hi": "प्रत्येक पद में +12 की समान वृद्धि होनी चाहिए। स्थान 3 पर 49 के स्थान पर 45 गलत है।",
+    "shortcut_en": "Find common difference (12) from adjacent untouched pairs.",
+    "shortcut_hi": "लगातार सही पदों से समान अंतर (+12) पहचानें।",
+    "formula_text": "T(n) = 25 + n·12",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Wrong Term Identification",
+    "difficulty": "moderate",
+    "question_en": "Identify the ONE wrong number in the given sequence: 30, 44, 58, 77, 86, 100",
+    "question_hi": "दी गई श्रृंखला में गलत संख्या की पहचान कीजिए: 30, 44, 58, 77, 86, 100",
+    "options_en": [
+      "30",
+      "44",
+      "100",
+      "77"
+    ],
+    "options_hi": [
+      "30",
+      "44",
+      "100",
+      "77"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Each step should increase steadily by +14. At position 4, 72 was replaced by 77.",
+    "explanation_hi": "प्रत्येक पद में +14 की समान वृद्धि होनी चाहिए। स्थान 4 पर 72 के स्थान पर 77 गलत है।",
+    "shortcut_en": "Find common difference (14) from adjacent untouched pairs.",
+    "shortcut_hi": "लगातार सही पदों से समान अंतर (+14) पहचानें।",
+    "formula_text": "T(n) = 30 + n·14",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Wrong Term Identification",
+    "difficulty": "moderate",
+    "question_en": "Identify the ONE wrong number in the given sequence: 35, 51, 67, 83, 95, 115",
+    "question_hi": "दी गई श्रृंखला में गलत संख्या की पहचान कीजिए: 35, 51, 67, 83, 95, 115",
+    "options_en": [
+      "95",
+      "35",
+      "51",
+      "115"
+    ],
+    "options_hi": [
+      "95",
+      "35",
+      "51",
+      "115"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Each step should increase steadily by +16. At position 5, 99 was replaced by 95.",
+    "explanation_hi": "प्रत्येक पद में +16 की समान वृद्धि होनी चाहिए। स्थान 5 पर 99 के स्थान पर 95 गलत है।",
+    "shortcut_en": "Find common difference (16) from adjacent untouched pairs.",
+    "shortcut_hi": "लगातार सही पदों से समान अंतर (+16) पहचानें।",
+    "formula_text": "T(n) = 35 + n·16",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Wrong Term Identification",
+    "difficulty": "moderate",
+    "question_en": "Identify the ONE wrong number in the given sequence: 40, 58, 81, 94, 112, 130",
+    "question_hi": "दी गई श्रृंखला में गलत संख्या की पहचान कीजिए: 40, 58, 81, 94, 112, 130",
+    "options_en": [
+      "40",
+      "81",
+      "58",
+      "130"
+    ],
+    "options_hi": [
+      "40",
+      "81",
+      "58",
+      "130"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Each step should increase steadily by +18. At position 3, 76 was replaced by 81.",
+    "explanation_hi": "प्रत्येक पद में +18 की समान वृद्धि होनी चाहिए। स्थान 3 पर 76 के स्थान पर 81 गलत है।",
+    "shortcut_en": "Find common difference (18) from adjacent untouched pairs.",
+    "shortcut_hi": "लगातार सही पदों से समान अंतर (+18) पहचानें।",
+    "formula_text": "T(n) = 40 + n·18",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Wrong Term Identification",
+    "difficulty": "moderate",
+    "question_en": "Identify the ONE wrong number in the given sequence: 45, 65, 85, 101, 125, 145",
+    "question_hi": "दी गई श्रृंखला में गलत संख्या की पहचान कीजिए: 45, 65, 85, 101, 125, 145",
+    "options_en": [
+      "45",
+      "65",
+      "145",
+      "101"
+    ],
+    "options_hi": [
+      "45",
+      "65",
+      "145",
+      "101"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Each step should increase steadily by +20. At position 4, 105 was replaced by 101.",
+    "explanation_hi": "प्रत्येक पद में +20 की समान वृद्धि होनी चाहिए। स्थान 4 पर 105 के स्थान पर 101 गलत है।",
+    "shortcut_en": "Find common difference (20) from adjacent untouched pairs.",
+    "shortcut_hi": "लगातार सही पदों से समान अंतर (+20) पहचानें।",
+    "formula_text": "T(n) = 45 + n·20",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Wrong Term Identification",
+    "difficulty": "hard",
+    "question_en": "Identify the ONE wrong number in the given sequence: 50, 72, 94, 116, 143, 160",
+    "question_hi": "दी गई श्रृंखला में गलत संख्या की पहचान कीजिए: 50, 72, 94, 116, 143, 160",
+    "options_en": [
+      "143",
+      "50",
+      "72",
+      "160"
+    ],
+    "options_hi": [
+      "143",
+      "50",
+      "72",
+      "160"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Each step should increase steadily by +22. At position 5, 138 was replaced by 143.",
+    "explanation_hi": "प्रत्येक पद में +22 की समान वृद्धि होनी चाहिए। स्थान 5 पर 138 के स्थान पर 143 गलत है।",
+    "shortcut_en": "Find common difference (22) from adjacent untouched pairs.",
+    "shortcut_hi": "लगातार सही पदों से समान अंतर (+22) पहचानें।",
+    "formula_text": "T(n) = 50 + n·22",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Wrong Term Identification",
+    "difficulty": "hard",
+    "question_en": "Identify the ONE wrong number in the given sequence: 55, 79, 99, 127, 151, 175",
+    "question_hi": "दी गई श्रृंखला में गलत संख्या की पहचान कीजिए: 55, 79, 99, 127, 151, 175",
+    "options_en": [
+      "55",
+      "99",
+      "79",
+      "175"
+    ],
+    "options_hi": [
+      "55",
+      "99",
+      "79",
+      "175"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Each step should increase steadily by +24. At position 3, 103 was replaced by 99.",
+    "explanation_hi": "प्रत्येक पद में +24 की समान वृद्धि होनी चाहिए। स्थान 3 पर 103 के स्थान पर 99 गलत है।",
+    "shortcut_en": "Find common difference (24) from adjacent untouched pairs.",
+    "shortcut_hi": "लगातार सही पदों से समान अंतर (+24) पहचानें।",
+    "formula_text": "T(n) = 55 + n·24",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Cubic Offset Series",
+    "difficulty": "easy",
+    "question_en": "Complete the cubic number pattern: 5, 24, 61, 122, 213, ?",
+    "question_hi": "घन संख्या पैटर्न को पूरा कीजिए: 5, 24, 61, 122, 213, ?",
+    "options_en": [
+      "346",
+      "334",
+      "340",
+      "352"
+    ],
+    "options_hi": [
+      "346",
+      "334",
+      "340",
+      "352"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Terms equal n³ − 3 for n = 2..6. Next is 7³ − 3 = 340.",
+    "explanation_hi": "प्रत्येक पद n³ − 3 रूप में है। अगला पद 7³ − 3 = 340।",
+    "shortcut_en": "Compare each term with nearby cubes (8, 27, 64, 125, 216, 343, 512).",
+    "shortcut_hi": "निकटतम घन संख्याओं (8, 27, 64, 125, 216, 343) से तुलना करें।",
+    "formula_text": "T(n) = n³ − 3",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Cubic Offset Series",
+    "difficulty": "easy",
+    "question_en": "Complete the cubic number pattern: 25, 62, 123, 214, 341, ?",
+    "question_hi": "घन संख्या पैटर्न को पूरा कीजिए: 25, 62, 123, 214, 341, ?",
+    "options_en": [
+      "516",
+      "504",
+      "522",
+      "510"
+    ],
+    "options_hi": [
+      "516",
+      "504",
+      "522",
+      "510"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Terms equal n³ − 2 for n = 3..7. Next is 8³ − 2 = 510.",
+    "explanation_hi": "प्रत्येक पद n³ − 2 रूप में है। अगला पद 8³ − 2 = 510।",
+    "shortcut_en": "Compare each term with nearby cubes (8, 27, 64, 125, 216, 343, 512).",
+    "shortcut_hi": "निकटतम घन संख्याओं (8, 27, 64, 125, 216, 343) से तुलना करें।",
+    "formula_text": "T(n) = n³ − 2",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Cubic Offset Series",
+    "difficulty": "moderate",
+    "question_en": "Complete the cubic number pattern: 63, 124, 215, 342, 511, ?",
+    "question_hi": "घन संख्या पैटर्न को पूरा कीजिए: 63, 124, 215, 342, 511, ?",
+    "options_en": [
+      "734",
+      "728",
+      "722",
+      "740"
+    ],
+    "options_hi": [
+      "734",
+      "728",
+      "722",
+      "740"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Terms equal n³ − 1 for n = 4..8. Next is 9³ − 1 = 728.",
+    "explanation_hi": "प्रत्येक पद n³ − 1 रूप में है। अगला पद 9³ − 1 = 728।",
+    "shortcut_en": "Compare each term with nearby cubes (8, 27, 64, 125, 216, 343, 512).",
+    "shortcut_hi": "निकटतम घन संख्याओं (8, 27, 64, 125, 216, 343) से तुलना करें।",
+    "formula_text": "T(n) = n³ − 1",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Cubic Offset Series",
+    "difficulty": "moderate",
+    "question_en": "Complete the cubic number pattern: 8, 27, 64, 125, 216, ?",
+    "question_hi": "घन संख्या पैटर्न को पूरा कीजिए: 8, 27, 64, 125, 216, ?",
+    "options_en": [
+      "343",
+      "349",
+      "337",
+      "355"
+    ],
+    "options_hi": [
+      "343",
+      "349",
+      "337",
+      "355"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Terms equal n³ + 0 for n = 2..6. Next is 7³ + 0 = 343.",
+    "explanation_hi": "प्रत्येक पद n³ + 0 रूप में है। अगला पद 7³ + 0 = 343।",
+    "shortcut_en": "Compare each term with nearby cubes (8, 27, 64, 125, 216, 343, 512).",
+    "shortcut_hi": "निकटतम घन संख्याओं (8, 27, 64, 125, 216, 343) से तुलना करें।",
+    "formula_text": "T(n) = n³ + 0",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Cubic Offset Series",
+    "difficulty": "moderate",
+    "question_en": "Complete the cubic number pattern: 28, 65, 126, 217, 344, ?",
+    "question_hi": "घन संख्या पैटर्न को पूरा कीजिए: 28, 65, 126, 217, 344, ?",
+    "options_en": [
+      "519",
+      "507",
+      "525",
+      "513"
+    ],
+    "options_hi": [
+      "519",
+      "507",
+      "525",
+      "513"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Terms equal n³ + 1 for n = 3..7. Next is 8³ + 1 = 513.",
+    "explanation_hi": "प्रत्येक पद n³ + 1 रूप में है। अगला पद 8³ + 1 = 513।",
+    "shortcut_en": "Compare each term with nearby cubes (8, 27, 64, 125, 216, 343, 512).",
+    "shortcut_hi": "निकटतम घन संख्याओं (8, 27, 64, 125, 216, 343) से तुलना करें।",
+    "formula_text": "T(n) = n³ + 1",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Cubic Offset Series",
+    "difficulty": "moderate",
+    "question_en": "Complete the cubic number pattern: 66, 127, 218, 345, 514, ?",
+    "question_hi": "घन संख्या पैटर्न को पूरा कीजिए: 66, 127, 218, 345, 514, ?",
+    "options_en": [
+      "737",
+      "725",
+      "731",
+      "743"
+    ],
+    "options_hi": [
+      "737",
+      "725",
+      "731",
+      "743"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Terms equal n³ + 2 for n = 4..8. Next is 9³ + 2 = 731.",
+    "explanation_hi": "प्रत्येक पद n³ + 2 रूप में है। अगला पद 9³ + 2 = 731।",
+    "shortcut_en": "Compare each term with nearby cubes (8, 27, 64, 125, 216, 343, 512).",
+    "shortcut_hi": "निकटतम घन संख्याओं (8, 27, 64, 125, 216, 343) से तुलना करें।",
+    "formula_text": "T(n) = n³ + 2",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Cubic Offset Series",
+    "difficulty": "moderate",
+    "question_en": "Complete the cubic number pattern: 11, 30, 67, 128, 219, ?",
+    "question_hi": "घन संख्या पैटर्न को पूरा कीजिए: 11, 30, 67, 128, 219, ?",
+    "options_en": [
+      "346",
+      "352",
+      "340",
+      "358"
+    ],
+    "options_hi": [
+      "346",
+      "352",
+      "340",
+      "358"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Terms equal n³ + 3 for n = 2..6. Next is 7³ + 3 = 346.",
+    "explanation_hi": "प्रत्येक पद n³ + 3 रूप में है। अगला पद 7³ + 3 = 346।",
+    "shortcut_en": "Compare each term with nearby cubes (8, 27, 64, 125, 216, 343, 512).",
+    "shortcut_hi": "निकटतम घन संख्याओं (8, 27, 64, 125, 216, 343) से तुलना करें।",
+    "formula_text": "T(n) = n³ + 3",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Cubic Offset Series",
+    "difficulty": "moderate",
+    "question_en": "Complete the cubic number pattern: 31, 68, 129, 220, 347, ?",
+    "question_hi": "घन संख्या पैटर्न को पूरा कीजिए: 31, 68, 129, 220, 347, ?",
+    "options_en": [
+      "522",
+      "516",
+      "510",
+      "528"
+    ],
+    "options_hi": [
+      "522",
+      "516",
+      "510",
+      "528"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Terms equal n³ + 4 for n = 3..7. Next is 8³ + 4 = 516.",
+    "explanation_hi": "प्रत्येक पद n³ + 4 रूप में है। अगला पद 8³ + 4 = 516।",
+    "shortcut_en": "Compare each term with nearby cubes (8, 27, 64, 125, 216, 343, 512).",
+    "shortcut_hi": "निकटतम घन संख्याओं (8, 27, 64, 125, 216, 343) से तुलना करें।",
+    "formula_text": "T(n) = n³ + 4",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Cubic Offset Series",
+    "difficulty": "hard",
+    "question_en": "Complete the cubic number pattern: 69, 130, 221, 348, 517, ?",
+    "question_hi": "घन संख्या पैटर्न को पूरा कीजिए: 69, 130, 221, 348, 517, ?",
+    "options_en": [
+      "740",
+      "734",
+      "728",
+      "746"
+    ],
+    "options_hi": [
+      "740",
+      "734",
+      "728",
+      "746"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Terms equal n³ + 5 for n = 4..8. Next is 9³ + 5 = 734.",
+    "explanation_hi": "प्रत्येक पद n³ + 5 रूप में है। अगला पद 9³ + 5 = 734।",
+    "shortcut_en": "Compare each term with nearby cubes (8, 27, 64, 125, 216, 343, 512).",
+    "shortcut_hi": "निकटतम घन संख्याओं (8, 27, 64, 125, 216, 343) से तुलना करें।",
+    "formula_text": "T(n) = n³ + 5",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Number Series",
+    "topic_name": "Cubic Offset Series",
+    "difficulty": "hard",
+    "question_en": "Complete the cubic number pattern: 14, 33, 70, 131, 222, ?",
+    "question_hi": "घन संख्या पैटर्न को पूरा कीजिए: 14, 33, 70, 131, 222, ?",
+    "options_en": [
+      "355",
+      "343",
+      "361",
+      "349"
+    ],
+    "options_hi": [
+      "355",
+      "343",
+      "361",
+      "349"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Terms equal n³ + 6 for n = 2..6. Next is 7³ + 6 = 349.",
+    "explanation_hi": "प्रत्येक पद n³ + 6 रूप में है। अगला पद 7³ + 6 = 349।",
+    "shortcut_en": "Compare each term with nearby cubes (8, 27, 64, 125, 216, 343, 512).",
+    "shortcut_hi": "निकटतम घन संख्याओं (8, 27, 64, 125, 216, 343) से तुलना करें।",
+    "formula_text": "T(n) = n³ + 6",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "ibps-po-prelims",
+      "up-police"
+    ]
+  }
+]

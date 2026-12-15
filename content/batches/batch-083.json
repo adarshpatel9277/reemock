@@ -1,0 +1,1702 @@
+[
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "Kinematics",
+    "topic_name": "Projectile Maximum Height",
+    "difficulty": "easy",
+    "question_en": "A ball is projected at 20 m/s making an angle of 30° above the horizontal (g = 10 m/s²). What maximum height does it attain?",
+    "question_hi": "एक गेंद को क्षैतिज से 30° कोण पर 20 m/s की चाल से प्रक्षेपित किया जाता है (g = 10 m/s²)। इसकी अधिकतम ऊँचाई क्या होगी?",
+    "options_en": [
+      "10 m",
+      "20 m",
+      "2.5 m",
+      "5 m"
+    ],
+    "options_hi": [
+      "10 m",
+      "20 m",
+      "2.5 m",
+      "5 m"
+    ],
+    "correct_option": 3,
+    "explanation_en": "H = (u² sin²θ)/(2g) = (400 × (0.5)²)/(2 × 10) = 100 / 20 = 5 m.",
+    "explanation_hi": "H = (u² sin²θ)/(2g) = (400 × 0.25)/20 = 5 m।",
+    "shortcut_en": "Physics Law: 5 m.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 5 m।",
+    "formula_text": "Kinematics — Projectile Maximum Height",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "Kinematics",
+    "topic_name": "Free Fall Distance",
+    "difficulty": "easy",
+    "question_en": "A stone dropped from rest falls freely under gravity (g = 10 m/s²) for 4 seconds. Calculate the vertical distance covered.",
+    "question_hi": "विराम अवस्था से गिराया गया एक पत्थर गुरुत्वाकर्षण के अधीन 4 सेकंड तक स्वतंत्र रूप से गिरता है (g = 10 m/s²)। तय की गई ऊर्ध्वाधर दूरी क्या है?",
+    "options_en": [
+      "40 m",
+      "160 m",
+      "80 m",
+      "20 m"
+    ],
+    "options_hi": [
+      "40 m",
+      "160 m",
+      "80 m",
+      "20 m"
+    ],
+    "correct_option": 2,
+    "explanation_en": "s = ut + ½gt² = 0 + ½ × 10 × 4² = 5 × 16 = 80 m.",
+    "explanation_hi": "s = ½gt² = 0.5 × 10 × 16 = 80 m।",
+    "shortcut_en": "Physics Law: 80 m.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 80 m।",
+    "formula_text": "Kinematics — Free Fall Distance",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "Current Electricity",
+    "topic_name": "Three Resistors Parallel",
+    "difficulty": "easy",
+    "question_en": "Three resistors of 4 Ω, 6 Ω, and 12 Ω are connected in parallel. What is their equivalent resistance?",
+    "question_hi": "4 Ω, 6 Ω और 12 Ω के तीन प्रतिरोधक समानांतर क्रम में जुड़े हैं। उनका तुल्य प्रतिरोध क्या होगा?",
+    "options_en": [
+      "22 Ω",
+      "2 Ω",
+      "3 Ω",
+      "1.5 Ω"
+    ],
+    "options_hi": [
+      "22 Ω",
+      "2 Ω",
+      "3 Ω",
+      "1.5 Ω"
+    ],
+    "correct_option": 1,
+    "explanation_en": "1/Req = 1/4 + 1/6 + 1/12 = (3 + 2 + 1)/12 = 6/12 = 1/2 => Req = 2 Ω.",
+    "explanation_hi": "1/Req = 1/4 + 1/6 + 1/12 = 6/12 => Req = 2 Ω।",
+    "shortcut_en": "Physics Law: 2 Ω.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 2 Ω।",
+    "formula_text": "Current Electricity — Three Resistors Parallel",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "Electrostatics",
+    "topic_name": "Series Capacitors Equivalent",
+    "difficulty": "easy",
+    "question_en": "Two capacitors of 3 μF and 6 μF are connected in series. Find the equivalent capacitance of the combination.",
+    "question_hi": "3 μF और 6 μF के दो संधारित्र श्रेणीक्रम में जुड़े हैं। संयोजन की तुल्य धारिता ज्ञात कीजिए।",
+    "options_en": [
+      "9 μF",
+      "4.5 μF",
+      "1.5 μF",
+      "2 μF"
+    ],
+    "options_hi": [
+      "9 μF",
+      "4.5 μF",
+      "1.5 μF",
+      "2 μF"
+    ],
+    "correct_option": 3,
+    "explanation_en": "In series: Ceq = (C1 × C2)/(C1 + C2) = (3 × 6)/(3 + 6) = 18/9 = 2 μF.",
+    "explanation_hi": "श्रेणीक्रम में Ceq = (3 × 6)/(3 + 6) = 2 μF।",
+    "shortcut_en": "Physics Law: 2 μF.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 2 μF।",
+    "formula_text": "Electrostatics — Series Capacitors Equivalent",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "Ray Optics",
+    "topic_name": "Concave Mirror at Center of Curvature",
+    "difficulty": "easy",
+    "question_en": "An object is placed 30 cm in front of a concave mirror of focal length 15 cm. At what distance from the mirror is the real image formed?",
+    "question_hi": "15 cm फोकस दूरी वाले अवतल दर्पण के सामने 30 cm दूर एक वस्तु रखी है। दर्पण से कितनी दूरी पर वास्तविक प्रतिबिंब बनेगा?",
+    "options_en": [
+      "30 cm",
+      "15 cm",
+      "10 cm",
+      "45 cm"
+    ],
+    "options_hi": [
+      "30 cm",
+      "15 cm",
+      "10 cm",
+      "45 cm"
+    ],
+    "correct_option": 0,
+    "explanation_en": "1/v = 1/f - 1/u = -1/15 - (-1/30) = -1/30 => v = -30 cm (distance 30 cm, at center of curvature C).",
+    "explanation_hi": "वस्तु वक्रता केंद्र (2f = 30 cm) पर है, अतः प्रतिबिंब भी 30 cm पर बनता है।",
+    "shortcut_en": "Physics Law: 30 cm.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 30 cm।",
+    "formula_text": "Ray Optics — Concave Mirror at Center of Curvature",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "Laws of Motion",
+    "topic_name": "Constant Force Velocity",
+    "difficulty": "easy",
+    "question_en": "A constant net force of 24 N acts on a 6 kg block initially at rest on a smooth floor for 5 seconds. What speed does the block reach?",
+    "question_hi": "चिकनी सतह पर विराम में स्थित 6 kg के गुटके पर 5 सेकंड तक 24 N का नियत बल लगता है। गुटके की अंतिम चाल क्या होगी?",
+    "options_en": [
+      "15 m/s",
+      "20 m/s",
+      "120 m/s",
+      "4 m/s"
+    ],
+    "options_hi": [
+      "15 m/s",
+      "20 m/s",
+      "120 m/s",
+      "4 m/s"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Acceleration a = F/m = 24/6 = 4 m/s². Final velocity v = u + at = 0 + 4 × 5 = 20 m/s.",
+    "explanation_hi": "त्वरण a = 24/6 = 4 m/s² तथा चाल v = 0 + 4 × 5 = 20 m/s।",
+    "shortcut_en": "Physics Law: 20 m/s.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 20 m/s।",
+    "formula_text": "Laws of Motion — Constant Force Velocity",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "Work Energy Power",
+    "topic_name": "Translational Kinetic Energy",
+    "difficulty": "easy",
+    "question_en": "Calculate the kinetic energy of a 4 kg trolley moving along a track at 5 m/s.",
+    "question_hi": "5 m/s की चाल से चलती हुई 4 kg की ट्रॉली की गतिज ऊर्जा ज्ञात कीजिए।",
+    "options_en": [
+      "20 J",
+      "100 J",
+      "25 J",
+      "50 J"
+    ],
+    "options_hi": [
+      "20 J",
+      "100 J",
+      "25 J",
+      "50 J"
+    ],
+    "correct_option": 3,
+    "explanation_en": "KE = ½mv² = 0.5 × 4 × 5² = 2 × 25 = 50 J.",
+    "explanation_hi": "KE = ½mv² = 0.5 × 4 × 25 = 50 J।",
+    "shortcut_en": "Physics Law: 50 J.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 50 J।",
+    "formula_text": "Work Energy Power — Translational Kinetic Energy",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "Current Electricity",
+    "topic_name": "Commercial Energy kWh",
+    "difficulty": "easy",
+    "question_en": "A 100 W electric bulb stays switched on continuously for 10 hours. How many commercial electrical units (kWh) does it consume?",
+    "question_hi": "100 W का एक विद्युत बल्ब लगातार 10 घंटे तक जलता है। यह कितनी विद्युत ऊर्जा यूनिट (kWh) की खपत करेगा?",
+    "options_en": [
+      "1 kWh",
+      "10 kWh",
+      "0.1 kWh",
+      "1000 kWh"
+    ],
+    "options_hi": [
+      "1 kWh",
+      "10 kWh",
+      "0.1 kWh",
+      "1000 kWh"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Energy = (Power in W × hours)/1000 = (100 × 10)/1000 = 1 kWh.",
+    "explanation_hi": "खपत यूनिट = (100 × 10)/1000 = 1 kWh।",
+    "shortcut_en": "Physics Law: 1 kWh.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 1 kWh।",
+    "formula_text": "Current Electricity — Commercial Energy kWh",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "Waves & Sound",
+    "topic_name": "Wave Speed Relation",
+    "difficulty": "easy",
+    "question_en": "A sound wave of frequency 500 Hz travels with a wavelength of 0.68 m in air. What is the speed of the sound wave?",
+    "question_hi": "500 Hz आवृत्ति और 0.68 m तरंगदैर्ध्य वाली ध्वनि तरंग की हवा में चाल क्या है?",
+    "options_en": [
+      "170 m/s",
+      "340 m/s",
+      "680 m/s",
+      "332 m/s"
+    ],
+    "options_hi": [
+      "170 m/s",
+      "340 m/s",
+      "680 m/s",
+      "332 m/s"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Wave speed v = f × λ = 500 × 0.68 = 340 m/s.",
+    "explanation_hi": "तरंग की चाल v = fλ = 500 × 0.68 = 340 m/s।",
+    "shortcut_en": "Physics Law: 340 m/s.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 340 m/s।",
+    "formula_text": "Waves & Sound — Wave Speed Relation",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "Current Electricity",
+    "topic_name": "Steady Current Definition",
+    "difficulty": "easy",
+    "question_en": "If 120 Coulombs of electric charge pass cleanly through a wire cross-section in 40 seconds, find the steady electric current.",
+    "question_hi": "यदि किसी तार के अनुप्रस्थ काट से 40 सेकंड में 120 कूलॉम आवेश प्रवाहित होता है, तो विद्युत धारा ज्ञात करें।",
+    "options_en": [
+      "0.33 A",
+      "4800 A",
+      "3 A",
+      "6 A"
+    ],
+    "options_hi": [
+      "0.33 A",
+      "4800 A",
+      "3 A",
+      "6 A"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Current I = Q / t = 120 / 40 = 3 Amperes.",
+    "explanation_hi": "धारा I = Q/t = 120/40 = 3 A।",
+    "shortcut_en": "Physics Law: 3 A.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 3 A।",
+    "formula_text": "Current Electricity — Steady Current Definition",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "Ray Optics",
+    "topic_name": "Power of Convex Lens",
+    "difficulty": "easy",
+    "question_en": "What is the optical power of a converging convex lens having a focal length of +25 cm?",
+    "question_hi": "+25 cm फोकस दूरी वाले उत्तल लेंस की प्रकाशीय क्षमता (Power) क्या होगी?",
+    "options_en": [
+      "+0.25 D",
+      "+2.5 D",
+      "-4 D",
+      "+4 D"
+    ],
+    "options_hi": [
+      "+0.25 D",
+      "+2.5 D",
+      "-4 D",
+      "+4 D"
+    ],
+    "correct_option": 3,
+    "explanation_en": "P = 1 / f(in meters) = 1 / 0.25 = +4 Dioptres.",
+    "explanation_hi": "क्षमता P = 100 / f(cm) = 100 / 25 = +4 D।",
+    "shortcut_en": "Physics Law: +4 D.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: +4 D।",
+    "formula_text": "Ray Optics — Power of Convex Lens",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "Electrostatics",
+    "topic_name": "Work Moving Charge Across PD",
+    "difficulty": "easy",
+    "question_en": "How much electrical work is performed in moving a +5 C charge across two points having a potential difference of 12 V?",
+    "question_hi": "12 V विभवांतर वाले दो बिंदुओं के बीच +5 C आवेश को ले जाने में कितना कार्य करना होगा?",
+    "options_en": [
+      "2.4 J",
+      "60 J",
+      "17 J",
+      "120 J"
+    ],
+    "options_hi": [
+      "2.4 J",
+      "60 J",
+      "17 J",
+      "120 J"
+    ],
+    "correct_option": 1,
+    "explanation_en": "W = q × ΔV = 5 × 12 = 60 Joules.",
+    "explanation_hi": "कार्य W = qΔV = 5 × 12 = 60 J।",
+    "shortcut_en": "Physics Law: 60 J.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 60 J।",
+    "formula_text": "Electrostatics — Work Moving Charge Across PD",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "Laws of Motion",
+    "topic_name": "Linear Momentum Value",
+    "difficulty": "easy",
+    "question_en": "A stone of mass 2.5 kg is thrown horizontally at 8 m/s. Find the magnitude of its linear momentum.",
+    "question_hi": "2.5 kg द्रव्यमान का पत्थर 8 m/s से क्षैतिज रूप से फेंका जाता है। इसके रेखीय संवेग का परिमाण ज्ञात करें।",
+    "options_en": [
+      "20 kg·m/s",
+      "10.5 kg·m/s",
+      "16 kg·m/s",
+      "80 kg·m/s"
+    ],
+    "options_hi": [
+      "20 kg·m/s",
+      "10.5 kg·m/s",
+      "16 kg·m/s",
+      "80 kg·m/s"
+    ],
+    "correct_option": 0,
+    "explanation_en": "p = m × v = 2.5 × 8 = 20 kg·m/s.",
+    "explanation_hi": "संवेग p = mv = 2.5 × 8 = 20 kg·m/s।",
+    "shortcut_en": "Physics Law: 20 kg·m/s.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 20 kg·m/s।",
+    "formula_text": "Laws of Motion — Linear Momentum Value",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "Oscillations",
+    "topic_name": "Simple Pendulum Length Quadrupled",
+    "difficulty": "easy",
+    "question_en": "A simple pendulum has a time period of 2 s. If its effective length is increased to 4 times the original length, what is its new time period?",
+    "question_hi": "एक सरल लोलक का आवर्तकाल 2 s है। यदि इसकी प्रभावी लंबाई को 4 गुना कर दिया जाए, तो नया आवर्तकाल क्या होगा?",
+    "options_en": [
+      "8 s",
+      "1 s",
+      "16 s",
+      "4 s"
+    ],
+    "options_hi": [
+      "8 s",
+      "1 s",
+      "16 s",
+      "4 s"
+    ],
+    "correct_option": 3,
+    "explanation_en": "T = 2π√(L/g) => T ∝ √L. Multiplying L by 4 multiplies T by √4 = 2 => 2 × 2 = 4 s.",
+    "explanation_hi": "T ∝ √L होने से लंबाई 4 गुना करने पर आवर्तकाल 2 गुना अर्थात् 4 s हो जाता है।",
+    "shortcut_en": "Physics Law: 4 s.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 4 s।",
+    "formula_text": "Oscillations — Simple Pendulum Length Quadrupled",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "EMI & AC",
+    "topic_name": "Ideal Step-Up Transformer Output",
+    "difficulty": "easy",
+    "question_en": "An ideal transformer has 200 turns in the primary coil and 1,000 turns in the secondary coil. If primary RMS voltage is 220 V, find secondary RMS voltage.",
+    "question_hi": "एक आदर्श ट्रांसफार्मर की प्राथमिक कुंडली में 200 और द्वितीयक में 1,000 फेरे हैं। यदि प्राथमिक वोल्टेज 220 V है, तो द्वितीयक वोल्टेज क्या होगा?",
+    "options_en": [
+      "44 V",
+      "440 V",
+      "1100 V",
+      "2200 V"
+    ],
+    "options_hi": [
+      "44 V",
+      "440 V",
+      "1100 V",
+      "2200 V"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Vs/Vp = Ns/Np => Vs = 220 × (1000/200) = 220 × 5 = 1100 V.",
+    "explanation_hi": "Vs = Vp × (Ns/Np) = 220 × 5 = 1100 V।",
+    "shortcut_en": "Physics Law: 1100 V.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 1100 V।",
+    "formula_text": "EMI & AC — Ideal Step-Up Transformer Output",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "Electrostatics",
+    "topic_name": "Coulomb Force Point Charges",
+    "difficulty": "moderate",
+    "question_en": "Two small spheres carrying +4 μC each are placed 2 m apart in vacuum (k = 9 × 10⁹ N·m²/C²). Find the electrostatic force in millinewtons (mN).",
+    "question_hi": "निर्वात में 2 m की दूरी पर रखे प्रत्येक +4 μC आवेश वाले दो छोटे गोलों के बीच स्थिरवैद्युत बल (mN में) ज्ञात कीजिए।",
+    "options_en": [
+      "36 mN",
+      "18 mN",
+      "72 mN",
+      "9 mN"
+    ],
+    "options_hi": [
+      "36 mN",
+      "18 mN",
+      "72 mN",
+      "9 mN"
+    ],
+    "correct_option": 0,
+    "explanation_en": "F = k q1 q2 / r² = (9×10⁹ × 16×10⁻¹²) / 4 = 36 × 10⁻³ N = 36 mN.",
+    "explanation_hi": "F = (9×10⁹ × 4×10⁻⁶ × 4×10⁻⁶) / 4 = 0.036 N = 36 mN।",
+    "shortcut_en": "Physics Law: 36 mN.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 36 mN।",
+    "formula_text": "Electrostatics — Coulomb Force Point Charges",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "Rotational Motion",
+    "topic_name": "Solid Sphere Moment of Inertia",
+    "difficulty": "moderate",
+    "question_en": "Find the moment of inertia of a uniform solid sphere of mass 5 kg and radius 0.4 m about an axis passing along its diameter.",
+    "question_hi": "5 kg द्रव्यमान और 0.4 m त्रिज्या वाले एकसमान ठोस गोले का उसके व्यास के परितः जड़त्व आघूर्ण (Moment of Inertia) ज्ञात कीजिए।",
+    "options_en": [
+      "0.80 kg·m²",
+      "0.32 kg·m²",
+      "0.40 kg·m²",
+      "0.16 kg·m²"
+    ],
+    "options_hi": [
+      "0.80 kg·m²",
+      "0.32 kg·m²",
+      "0.40 kg·m²",
+      "0.16 kg·m²"
+    ],
+    "correct_option": 1,
+    "explanation_en": "I_sphere = (2/5)MR² = 0.4 × 5 × (0.4)² = 2 × 0.16 = 0.32 kg·m².",
+    "explanation_hi": "ठोस गोले के व्यास के परितः I = (2/5)MR² = 0.4 × 5 × 0.16 = 0.32 kg·m²।",
+    "shortcut_en": "Physics Law: 0.32 kg·m².",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 0.32 kg·m²।",
+    "formula_text": "Rotational Motion — Solid Sphere Moment of Inertia",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "Thermodynamics",
+    "topic_name": "Carnot Engine Work Output",
+    "difficulty": "moderate",
+    "question_en": "A Carnot engine absorbs 900 J of heat from a hot reservoir at 627°C and rejects heat to a sink at 27°C. Calculate the net mechanical work output per cycle.",
+    "question_hi": "एक कार्नो इंजन 627°C पर स्रोत से 900 J ऊष्मा अवशोषित कर 27°C सिंक को त्यागता है। प्रति चक्र प्राप्त कुल यांत्रिक कार्य क्या होगा?",
+    "options_en": [
+      "300 J",
+      "600 J",
+      "450 J",
+      "861 J"
+    ],
+    "options_hi": [
+      "300 J",
+      "600 J",
+      "450 J",
+      "861 J"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Convert to Kelvin: T1 = 900 K, T2 = 300 K. Efficiency η = 1 - 300/900 = 2/3. Work W = 900 × (2/3) = 600 J.",
+    "explanation_hi": "T1 = 900 K, T2 = 300 K => दक्षता η = 1 - 300/900 = 2/3 => कार्य = 900 × 2/3 = 600 J।",
+    "shortcut_en": "Physics Law: 600 J.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 600 J।",
+    "formula_text": "Thermodynamics — Carnot Engine Work Output",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "Kinematics",
+    "topic_name": "Projectile Range at 15 Degrees",
+    "difficulty": "moderate",
+    "question_en": "A shell is fired with speed 30 m/s at an angle of 15° with the horizontal (g = 10 m/s²). What horizontal range does it cover?",
+    "question_hi": "एक गोले को क्षैतिज से 15° कोण पर 30 m/s की चाल से दागा जाता है (g = 10 m/s²)। इसकी क्षैतिज परास (Range) क्या होगी?",
+    "options_en": [
+      "90 m",
+      "22.5 m",
+      "67.5 m",
+      "45 m"
+    ],
+    "options_hi": [
+      "90 m",
+      "22.5 m",
+      "67.5 m",
+      "45 m"
+    ],
+    "correct_option": 3,
+    "explanation_en": "R = u² sin(2θ)/g = (900 × sin 30°)/10 = 90 × 0.5 = 45 m.",
+    "explanation_hi": "R = u² sin(2×15°)/g = 900 × 0.5 / 10 = 45 m।",
+    "shortcut_en": "Physics Law: 45 m.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 45 m।",
+    "formula_text": "Kinematics — Projectile Range at 15 Degrees",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "Current Electricity",
+    "topic_name": "Balanced Wheatstone Bridge Arm",
+    "difficulty": "moderate",
+    "question_en": "In a balanced Wheatstone bridge with zero galvanometer deflection, resistors P = 10 Ω, Q = 20 Ω, and R = 15 Ω. What is the resistance S of the fourth arm?",
+    "question_hi": "संतुलित व्हीटस्टोन सेतु में P = 10 Ω, Q = 20 Ω और R = 15 Ω हैं। चौथी भुजा S का प्रतिरोध क्या होगा?",
+    "options_en": [
+      "30 Ω",
+      "7.5 Ω",
+      "25 Ω",
+      "45 Ω"
+    ],
+    "options_hi": [
+      "30 Ω",
+      "7.5 Ω",
+      "25 Ω",
+      "45 Ω"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Balance condition: P/Q = R/S => 10/20 = 15/S => S = 30 Ω.",
+    "explanation_hi": "संतुलन शर्त P/Q = R/S से S = (20/10)×15 = 30 Ω।",
+    "shortcut_en": "Physics Law: 30 Ω.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 30 Ω।",
+    "formula_text": "Current Electricity — Balanced Wheatstone Bridge Arm",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "Dual Nature of Matter",
+    "topic_name": "Electron de Broglie Wavelength",
+    "difficulty": "moderate",
+    "question_en": "An electron is accelerated from rest through a potential difference of 100 V. Its approximate de Broglie wavelength is:",
+    "question_hi": "एक इलेक्ट्रॉन को विराम से 100 V विभवांतर से त्वरित किया जाता है। इसकी लगभग डी-ब्रोग्ली तरंगदैर्ध्य कितनी होगी?",
+    "options_en": [
+      "12.27 Å",
+      "0.1227 Å",
+      "1.227 Å",
+      "2.454 Å"
+    ],
+    "options_hi": [
+      "12.27 Å",
+      "0.1227 Å",
+      "1.227 Å",
+      "2.454 Å"
+    ],
+    "correct_option": 2,
+    "explanation_en": "For an electron, λ ≈ 12.27 / √V Å = 12.27 / √100 = 1.227 Å.",
+    "explanation_hi": "इलेक्ट्रॉन के लिए λ ≈ 12.27 / √V = 12.27 / 10 = 1.227 Å।",
+    "shortcut_en": "Physics Law: 1.227 Å.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 1.227 Å।",
+    "formula_text": "Dual Nature of Matter — Electron de Broglie Wavelength",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "Nuclear Physics",
+    "topic_name": "Radioactive Decay Four Half-Lives",
+    "difficulty": "moderate",
+    "question_en": "A radioactive isotope has a half-life of 15 days. What percentage of the initial nuclei remains undecayed after 60 days?",
+    "question_hi": "एक रेडियोधर्मी समस्थानिक की अर्ध-आयु 15 दिन है। 60 दिनों के बाद प्रारंभिक नाभिकों का कितना प्रतिशत भाग अक्षुण्ण शेष बचेगा?",
+    "options_en": [
+      "12.5%",
+      "6.25%",
+      "3.125%",
+      "25%"
+    ],
+    "options_hi": [
+      "12.5%",
+      "6.25%",
+      "3.125%",
+      "25%"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Number of half-lives n = 60/15 = 4. Remaining fraction = (1/2)⁴ = 1/16 = 6.25%.",
+    "explanation_hi": "अर्ध-आयुओं की संख्या n = 60/15 = 4; शेष अंश = (1/2)⁴ = 1/16 = 6.25%।",
+    "shortcut_en": "Physics Law: 6.25%.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 6.25%।",
+    "formula_text": "Nuclear Physics — Radioactive Decay Four Half-Lives",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "EMI & AC",
+    "topic_name": "Series LCR Resonant Angular Frequency",
+    "difficulty": "moderate",
+    "question_en": "A series LCR circuit has L = 0.4 H and C = 10 μF. Find the resonant angular frequency ω0 (in rad/s).",
+    "question_hi": "एक श्रेणी LCR परिपथ में L = 0.4 H और C = 10 μF है। अनुनादी कोणीय आवृत्ति ω0 (rad/s में) ज्ञात करें।",
+    "options_en": [
+      "250 rad/s",
+      "1000 rad/s",
+      "500 rad/s",
+      "50 rad/s"
+    ],
+    "options_hi": [
+      "250 rad/s",
+      "1000 rad/s",
+      "500 rad/s",
+      "50 rad/s"
+    ],
+    "correct_option": 2,
+    "explanation_en": "ω0 = 1 / √(LC) = 1 / √(0.4 × 10×10⁻⁶) = 1 / √(4×10⁻⁶) = 1 / (2×10⁻³) = 500 rad/s.",
+    "explanation_hi": "ω0 = 1/√(LC) = 1/√(4×10⁻⁶) = 500 rad/s।",
+    "shortcut_en": "Physics Law: 500 rad/s.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 500 rad/s।",
+    "formula_text": "EMI & AC — Series LCR Resonant Angular Frequency",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "Gravitation",
+    "topic_name": "Planet Escape Velocity Ratio",
+    "difficulty": "moderate",
+    "question_en": "Escape velocity from Earth is 11.2 km/s. What is the escape velocity from a planet having 8 times Earth's mass and 2 times Earth's radius?",
+    "question_hi": "पृथ्वी से पलायन वेग 11.2 km/s है। पृथ्वी के 8 गुना द्रव्यमान और 2 गुना त्रिज्या वाले ग्रह से पलायन वेग क्या होगा?",
+    "options_en": [
+      "22.4 km/s",
+      "44.8 km/s",
+      "11.2 km/s",
+      "5.6 km/s"
+    ],
+    "options_hi": [
+      "22.4 km/s",
+      "44.8 km/s",
+      "11.2 km/s",
+      "5.6 km/s"
+    ],
+    "correct_option": 0,
+    "explanation_en": "ve = √(2GM/R). Scaling factor = √(8/2) = √4 = 2 => ve' = 2 × 11.2 = 22.4 km/s.",
+    "explanation_hi": "ve ∝ √(M/R); गुणक = √(8/2) = 2 => नया पलायन वेग = 22.4 km/s।",
+    "shortcut_en": "Physics Law: 22.4 km/s.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 22.4 km/s।",
+    "formula_text": "Gravitation — Planet Escape Velocity Ratio",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "Current Electricity",
+    "topic_name": "Stretched Wire Resistance",
+    "difficulty": "moderate",
+    "question_en": "A uniform copper wire of resistance 5 Ω is stretched evenly until its length becomes double (volume constant). What is its new resistance?",
+    "question_hi": "5 Ω प्रतिरोध वाले एकसमान तांबे के तार को समान रूप से खींचकर दोगुना लंबा किया जाता है (आयतन नियत)। नया प्रतिरोध क्या होगा?",
+    "options_en": [
+      "10 Ω",
+      "2.5 Ω",
+      "40 Ω",
+      "20 Ω"
+    ],
+    "options_hi": [
+      "10 Ω",
+      "2.5 Ω",
+      "40 Ω",
+      "20 Ω"
+    ],
+    "correct_option": 3,
+    "explanation_en": "At constant volume, R ∝ L². Doubling length multiplies resistance by 2² = 4 => 5 × 4 = 20 Ω.",
+    "explanation_hi": "आयतन नियत होने पर R ∝ L²; लंबाई दोगुनी होने पर प्रतिरोध 4 गुना अर्थात् 20 Ω हो जाता है।",
+    "shortcut_en": "Physics Law: 20 Ω.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 20 Ω।",
+    "formula_text": "Current Electricity — Stretched Wire Resistance",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "Laws of Motion",
+    "topic_name": "Two Blocks String Tension",
+    "difficulty": "moderate",
+    "question_en": "Blocks of mass 3 kg and 2 kg connected by a light string sit on a frictionless surface. A 25 N force pulls the 3 kg block forward. Find tension in the connecting string.",
+    "question_hi": "घर्षणरहित सतह पर हल्की डोरी से जुड़े 3 kg और 2 kg के गुटकों में 3 kg को 25 N से आगे खींचा जाता है। डोरी में तनाव ज्ञात करें।",
+    "options_en": [
+      "15 N",
+      "25 N",
+      "10 N",
+      "5 N"
+    ],
+    "options_hi": [
+      "15 N",
+      "25 N",
+      "10 N",
+      "5 N"
+    ],
+    "correct_option": 2,
+    "explanation_en": "System acceleration a = 25 / (3 + 2) = 5 m/s². String pulls only the 2 kg block: T = 2 × 5 = 10 N.",
+    "explanation_hi": "त्वरण a = 25/5 = 5 m/s² तथा 2 kg पर तनाव T = 2 × 5 = 10 N।",
+    "shortcut_en": "Physics Law: 10 N.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 10 N।",
+    "formula_text": "Laws of Motion — Two Blocks String Tension",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "Electrostatics",
+    "topic_name": "Capacitor Energy Stored",
+    "difficulty": "moderate",
+    "question_en": "A 10 μF capacitor is charged to a potential of 200 V. Calculate the electrostatic energy stored in it.",
+    "question_hi": "10 μF के संधारित्र को 200 V विभव तक आवेशित किया जाता है। इसमें संचित ऊर्जा ज्ञात करें।",
+    "options_en": [
+      "0.2 J",
+      "2 J",
+      "0.4 J",
+      "0.02 J"
+    ],
+    "options_hi": [
+      "0.2 J",
+      "2 J",
+      "0.4 J",
+      "0.02 J"
+    ],
+    "correct_option": 0,
+    "explanation_en": "U = ½CV² = 0.5 × 10×10⁻⁶ × (200)² = 5×10⁻⁶ × 40,000 = 0.2 J.",
+    "explanation_hi": "U = ½CV² = 0.5 × 10×10⁻⁶ × 40000 = 0.2 J।",
+    "shortcut_en": "Physics Law: 0.2 J.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 0.2 J।",
+    "formula_text": "Electrostatics — Capacitor Energy Stored",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "EMI & AC",
+    "topic_name": "Alternating Current Frequency",
+    "difficulty": "moderate",
+    "question_en": "An alternating current is described by I(t) = 10 sin(200πt) Amperes. What is the frequency of this AC source?",
+    "question_hi": "एक प्रत्यावर्ती धारा का समीकरण I(t) = 10 sin(200πt) A है। इस AC स्रोत की आवृत्ति क्या है?",
+    "options_en": [
+      "200 Hz",
+      "50 Hz",
+      "628 Hz",
+      "100 Hz"
+    ],
+    "options_hi": [
+      "200 Hz",
+      "50 Hz",
+      "628 Hz",
+      "100 Hz"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Compare with I = I0 sin(2πft): 2πf = 200π => f = 100 Hz.",
+    "explanation_hi": "2πf = 200π से तुलना करने पर f = 100 Hz।",
+    "shortcut_en": "Physics Law: 100 Hz.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 100 Hz।",
+    "formula_text": "EMI & AC — Alternating Current Frequency",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "Wave Optics",
+    "topic_name": "YDSE Fringe Width",
+    "difficulty": "moderate",
+    "question_en": "In Young's double-slit experiment, slit separation d = 1 mm, screen distance D = 2 m, and wavelength λ = 500 nm. Calculate fringe width β.",
+    "question_hi": "यंग के द्वि-झिरी प्रयोग में झिरी अंतराल d = 1 mm, पर्दे की दूरी D = 2 m और तरंगदैर्ध्य λ = 500 nm है। फ्रिंज चौड़ाई β ज्ञात कीजिए।",
+    "options_en": [
+      "0.5 mm",
+      "1 mm",
+      "2 mm",
+      "0.25 mm"
+    ],
+    "options_hi": [
+      "0.5 mm",
+      "1 mm",
+      "2 mm",
+      "0.25 mm"
+    ],
+    "correct_option": 1,
+    "explanation_en": "β = λD/d = (500×10⁻⁹ × 2) / 10⁻³ = 10⁻³ m = 1 mm.",
+    "explanation_hi": "β = λD/d = (500×10⁻⁹ × 2)/10⁻³ = 1 mm।",
+    "shortcut_en": "Physics Law: 1 mm.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 1 mm।",
+    "formula_text": "Wave Optics — YDSE Fringe Width",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "Magnetism",
+    "topic_name": "Circular Coil Magnetic Field",
+    "difficulty": "moderate",
+    "question_en": "A circular coil of 50 turns and radius 0.1 m carries a current of 2 A. Using μ0 = 4π × 10⁻⁷ T·m/A, find magnetic field B at the center.",
+    "question_hi": "0.1 m त्रिज्या और 50 फेरों वाली वृत्ताकार कुंडली में 2 A धारा प्रवाहित हो रही है। केंद्र पर चुंबकीय क्षेत्र B ज्ञात करें (μ0 = 4π × 10⁻⁷)।",
+    "options_en": [
+      "4π × 10⁻⁴ T",
+      "π × 10⁻⁴ T",
+      "2π × 10⁻⁴ T",
+      "2π × 10⁻³ T"
+    ],
+    "options_hi": [
+      "4π × 10⁻⁴ T",
+      "π × 10⁻⁴ T",
+      "2π × 10⁻⁴ T",
+      "2π × 10⁻³ T"
+    ],
+    "correct_option": 2,
+    "explanation_en": "B = μ0 N I / (2R) = (4π×10⁻⁷ × 50 × 2) / (2 × 0.1) = 400π×10⁻⁷ / 0.2 = 2π × 10⁻⁴ T.",
+    "explanation_hi": "B = μ0NI/(2R) = (4π×10⁻⁷ × 50 × 2)/0.2 = 2π × 10⁻⁴ T।",
+    "shortcut_en": "Physics Law: 2π × 10⁻⁴ T.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 2π × 10⁻⁴ T।",
+    "formula_text": "Magnetism — Circular Coil Magnetic Field",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "Ray Optics",
+    "topic_name": "Prism Minimum Deviation Index",
+    "difficulty": "moderate",
+    "question_en": "An equilateral glass prism (A = 60°) produces a minimum angle of deviation δm = 30°. What is the refractive index of the glass?",
+    "question_hi": "एक समबाहु कांच का प्रिज्म (A = 60°) न्यूनतम विचलन कोण δm = 30° उत्पन्न करता है। कांच का अपवर्तनांक क्या है?",
+    "options_en": [
+      "1.414 (√2)",
+      "1.732 (√3)",
+      "1.500",
+      "1.333"
+    ],
+    "options_hi": [
+      "1.414 (√2)",
+      "1.732 (√3)",
+      "1.500",
+      "1.333"
+    ],
+    "correct_option": 0,
+    "explanation_en": "μ = sin((A + δm)/2) / sin(A/2) = sin(45°) / sin(30°) = (1/√2) / (1/2) = √2 ≈ 1.414.",
+    "explanation_hi": "μ = sin(45°)/sin(30°) = √2 ≈ 1.414।",
+    "shortcut_en": "Physics Law: 1.414 (√2).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 1.414 (√2)।",
+    "formula_text": "Ray Optics — Prism Minimum Deviation Index",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "Dual Nature of Matter",
+    "topic_name": "Photoelectric Stopping Potential",
+    "difficulty": "moderate",
+    "question_en": "Light of photon energy 5.4 eV falls on a metal cathode of work function 2.2 eV. Find the stopping potential required to halt the fastest photoelectrons.",
+    "question_hi": "2.2 eV कार्यफलन वाली धातु पर 5.4 eV ऊर्जा के फोटॉन आपतित होते हैं। अधिकतम गतिज ऊर्जा वाले इलेक्ट्रॉनों को रोकने हेतु निरोधी विभव क्या होगा?",
+    "options_en": [
+      "7.6 V",
+      "2.2 V",
+      "5.4 V",
+      "3.2 V"
+    ],
+    "options_hi": [
+      "7.6 V",
+      "2.2 V",
+      "5.4 V",
+      "3.2 V"
+    ],
+    "correct_option": 3,
+    "explanation_en": "eVs = hν - Φ0 = 5.4 - 2.2 = 3.2 eV => Vs = 3.2 Volts.",
+    "explanation_hi": "eVs = E - Φ = 5.4 - 2.2 = 3.2 eV => Vs = 3.2 V।",
+    "shortcut_en": "Physics Law: 3.2 V.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 3.2 V।",
+    "formula_text": "Dual Nature of Matter — Photoelectric Stopping Potential",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "Atoms",
+    "topic_name": "Bohr Second Orbit Total Energy",
+    "difficulty": "moderate",
+    "question_en": "Taking ground state energy of hydrogen atom as -13.6 eV, what is the total energy of the electron in its first excited state (n = 2)?",
+    "question_hi": "हाइड्रोजन परमाणु की मूल अवस्था ऊर्जा -13.6 eV मानकर प्रथम उत्तेजित अवस्था (n = 2) में इलेक्ट्रॉन की कुल ऊर्जा क्या होगी?",
+    "options_en": [
+      "-3.4 eV",
+      "-6.8 eV",
+      "-1.51 eV",
+      "-27.2 eV"
+    ],
+    "options_hi": [
+      "-3.4 eV",
+      "-6.8 eV",
+      "-1.51 eV",
+      "-27.2 eV"
+    ],
+    "correct_option": 0,
+    "explanation_en": "En = -13.6 / n² eV. For n = 2: E2 = -13.6 / 4 = -3.4 eV.",
+    "explanation_hi": "E2 = -13.6 / 2² = -3.4 eV।",
+    "shortcut_en": "Physics Law: -3.4 eV.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: -3.4 eV।",
+    "formula_text": "Atoms — Bohr Second Orbit Total Energy",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "Wave Optics",
+    "topic_name": "Interference Max Min Intensity Ratio",
+    "difficulty": "moderate",
+    "question_en": "Two coherent light waves of intensities in the ratio 16 : 9 interfere. Find the ratio I_max : I_min in the resulting pattern.",
+    "question_hi": "16 : 9 तीव्रता अनुपात वाली दो कला-संबद्ध प्रकाश तरंगें व्यतिकरण करती हैं। परिणामी पैटर्न में I_max : I_min का अनुपात क्या होगा?",
+    "options_en": [
+      "25 : 7",
+      "49 : 1",
+      "7 : 1",
+      "25 : 1"
+    ],
+    "options_hi": [
+      "25 : 7",
+      "49 : 1",
+      "7 : 1",
+      "25 : 1"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Amplitude ratio a1/a2 = √(16/9) = 4/3. Imax/Imin = (4+3)²/(4-3)² = 49/1.",
+    "explanation_hi": "आयाम अनुपात 4:3 => Imax/Imin = (4+3)²/(4-3)² = 49 : 1।",
+    "shortcut_en": "Physics Law: 49 : 1.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 49 : 1।",
+    "formula_text": "Wave Optics — Interference Max Min Intensity Ratio",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "Fluid Mechanics",
+    "topic_name": "Capillary Rise Halved Radius",
+    "difficulty": "moderate",
+    "question_en": "Water rises to a height of 6 cm in a glass capillary tube. If another capillary of the same glass has half the radius, how high will water rise?",
+    "question_hi": "एक कांच की केशनली में पानी 6 cm ऊपर चढ़ता है। यदि समान कांच की आधी त्रिज्या वाली दूसरी केशनली हो, तो पानी कितनी ऊँचाई तक चढ़ेगा?",
+    "options_en": [
+      "3 cm",
+      "24 cm",
+      "12 cm",
+      "6 cm"
+    ],
+    "options_hi": [
+      "3 cm",
+      "24 cm",
+      "12 cm",
+      "6 cm"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Jurin's Law: h = 2T cosθ / (rρg) => h ∝ 1/r. Halving r doubles h to 12 cm.",
+    "explanation_hi": "ह्यूरेन नियम h ∝ 1/r; त्रिज्या आधी होने पर ऊँचाई दोगुनी अर्थात् 12 cm हो जाती है।",
+    "shortcut_en": "Physics Law: 12 cm.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 12 cm।",
+    "formula_text": "Fluid Mechanics — Capillary Rise Halved Radius",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "Thermodynamics",
+    "topic_name": "Monoatomic Gas Isochoric Internal Energy",
+    "difficulty": "moderate",
+    "question_en": "3 moles of an ideal monoatomic gas are heated at constant volume from 300 K to 400 K. Find the change in internal energy ΔU in terms of R.",
+    "question_hi": "3 मोल आदर्श एकपरमाण्विक गैस को स्थिर आयतन पर 300 K से 400 K तक गर्म किया जाता है। आंतरिक ऊर्जा परिवर्तन ΔU (R के पदों में) ज्ञात करें।",
+    "options_en": [
+      "300 R",
+      "750 R",
+      "150 R",
+      "450 R"
+    ],
+    "options_hi": [
+      "300 R",
+      "750 R",
+      "150 R",
+      "450 R"
+    ],
+    "correct_option": 3,
+    "explanation_en": "For monoatomic gas, Cv = (3/2)R. ΔU = n Cv ΔT = 3 × 1.5R × (400 - 300) = 450 R.",
+    "explanation_hi": "एकपरमाण्विक गैस हेतु Cv = 1.5R; ΔU = nCvΔT = 3 × 1.5R × 100 = 450 R।",
+    "shortcut_en": "Physics Law: 450 R.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 450 R।",
+    "formula_text": "Thermodynamics — Monoatomic Gas Isochoric Internal Energy",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "Fluid Mechanics",
+    "topic_name": "Stokes Law Terminal Velocity",
+    "difficulty": "moderate",
+    "question_en": "A tiny steel ball falls through glycerine with terminal velocity 4 cm/s. What would be the terminal velocity of an identical-density steel ball of double the radius?",
+    "question_hi": "ग्लिसरीन में गिरती एक छोटी स्टील की गेंद का सीमांत वेग 4 cm/s है। समान घनत्व किंतु दोगुनी त्रिज्या वाली गेंद का सीमांत वेग क्या होगा?",
+    "options_en": [
+      "8 cm/s",
+      "16 cm/s",
+      "2 cm/s",
+      "32 cm/s"
+    ],
+    "options_hi": [
+      "8 cm/s",
+      "16 cm/s",
+      "2 cm/s",
+      "32 cm/s"
+    ],
+    "correct_option": 1,
+    "explanation_en": "By Stokes' Law, terminal speed vt ∝ r². Doubling r multiplies vt by 2² = 4 => 4 × 4 = 16 cm/s.",
+    "explanation_hi": "स्टोक्स नियम से सीमांत वेग vt ∝ r²; त्रिज्या दोगुनी होने पर वेग 4 गुना अर्थात् 16 cm/s होगा।",
+    "shortcut_en": "Physics Law: 16 cm/s.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 16 cm/s।",
+    "formula_text": "Fluid Mechanics — Stokes Law Terminal Velocity",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "Rotational Motion",
+    "topic_name": "Particle Angular Momentum About Origin",
+    "difficulty": "moderate",
+    "question_en": "A 2 kg particle moves with constant velocity 5 m/s parallel to the x-axis along the line y = 3 m. Find the magnitude of its angular momentum about the origin.",
+    "question_hi": "2 kg का कण y = 3 m रेखा के अनुदिश x-अक्ष के समानांतर 5 m/s के नियत वेग से चलता है। मूल बिंदु के परितः इसका कोणीय संवेग क्या होगा?",
+    "options_en": [
+      "30 kg·m²/s",
+      "10 kg·m²/s",
+      "15 kg·m²/s",
+      "0 kg·m²/s"
+    ],
+    "options_hi": [
+      "30 kg·m²/s",
+      "10 kg·m²/s",
+      "15 kg·m²/s",
+      "0 kg·m²/s"
+    ],
+    "correct_option": 0,
+    "explanation_en": "L = m v r_perp = 2 × 5 × 3 = 30 kg·m²/s.",
+    "explanation_hi": "L = m × v × लंबवत दूरी = 2 × 5 × 3 = 30 kg·m²/s।",
+    "shortcut_en": "Physics Law: 30 kg·m²/s.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 30 kg·m²/s।",
+    "formula_text": "Rotational Motion — Particle Angular Momentum About Origin",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "Ray Optics",
+    "topic_name": "Equiconvex Glass Lens Focal Length",
+    "difficulty": "moderate",
+    "question_en": "An equiconvex lens made of glass (μ = 1.5) has radii of curvature of 20 cm each. Find its focal length in air.",
+    "question_hi": "कांच (μ = 1.5) से बने उभयोत्तल लेंस की दोनों वक्रता त्रिज्याएं 20 cm हैं। वायु में इसकी फोकस दूरी ज्ञात कीजिए।",
+    "options_en": [
+      "10 cm",
+      "40 cm",
+      "20 cm",
+      "15 cm"
+    ],
+    "options_hi": [
+      "10 cm",
+      "40 cm",
+      "20 cm",
+      "15 cm"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Lens maker formula: 1/f = (1.5 - 1)(1/20 - (-1/20)) = 0.5 × (2/20) = 1/20 => f = 20 cm.",
+    "explanation_hi": "लेंस निर्माता सूत्र से 1/f = 0.5 × (2/20) => f = 20 cm।",
+    "shortcut_en": "Physics Law: 20 cm.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 20 cm।",
+    "formula_text": "Ray Optics — Equiconvex Glass Lens Focal Length",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "Rotational Motion",
+    "topic_name": "Solid Sphere Rolling Acceleration",
+    "difficulty": "moderate",
+    "question_en": "A solid sphere rolls without slipping down an inclined plane making 30° with the horizontal (g = 10 m/s²). Its linear acceleration down the incline is:",
+    "question_hi": "एक ठोस गोला क्षैतिज से 30° झुके आनत तल पर बिना फिसले नीचे लुढ़कता है (g = 10 m/s²)। इसका रेखीय त्वरण क्या होगा?",
+    "options_en": [
+      "5 m/s²",
+      "10/3 m/s²",
+      "5/2 m/s²",
+      "25/7 m/s²"
+    ],
+    "options_hi": [
+      "5 m/s²",
+      "10/3 m/s²",
+      "5/2 m/s²",
+      "25/7 m/s²"
+    ],
+    "correct_option": 3,
+    "explanation_en": "a = g sinθ / (1 + k²/R²) = (10 × 0.5) / (1 + 2/5) = 5 / (7/5) = 25/7 m/s².",
+    "explanation_hi": "a = g sin30° / (1 + 2/5) = 5 / (7/5) = 25/7 m/s²।",
+    "shortcut_en": "Physics Law: 25/7 m/s².",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 25/7 m/s²।",
+    "formula_text": "Rotational Motion — Solid Sphere Rolling Acceleration",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "Electrostatics",
+    "topic_name": "Capacitor Redistribution Energy Loss",
+    "difficulty": "hard",
+    "question_en": "A 6 μF capacitor charged to 100 V is isolated and connected in parallel to an uncharged 4 μF capacitor. How much electrostatic energy is lost as heat/sparks?",
+    "question_hi": "100 V तक आवेशित 6 μF संधारित्र को अलग कर एक अनावेशित 4 μF संधारित्र के समानांतर जोड़ा जाता है। इस प्रक्रिया में कितनी ऊर्जा की हानि होगी?",
+    "options_en": [
+      "30 mJ",
+      "12 mJ",
+      "18 mJ",
+      "6 mJ"
+    ],
+    "options_hi": [
+      "30 mJ",
+      "12 mJ",
+      "18 mJ",
+      "6 mJ"
+    ],
+    "correct_option": 1,
+    "explanation_en": "ΔU = ½ [C1 C2 / (C1 + C2)] (V1 - V2)² = 0.5 × (24/10)×10⁻⁶ × 100² = 1.2×10⁻⁶ × 10000 = 0.012 J = 12 mJ.",
+    "explanation_hi": "ऊर्जा हानि ΔU = ½[C1C2/(C1+C2)](V1-V2)² = 12 mJ।",
+    "shortcut_en": "Physics Law: 12 mJ.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 12 mJ।",
+    "formula_text": "Electrostatics — Capacitor Redistribution Energy Loss",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "Oscillations",
+    "topic_name": "SHM Equal Kinetic and Potential Energy",
+    "difficulty": "hard",
+    "question_en": "A particle executes SHM with amplitude A = 10 cm. At what displacement from the mean position is its kinetic energy equal to its potential energy?",
+    "question_hi": "एक कण A = 10 cm आयाम से सरल आवर्त गति कर रहा है। माध्य स्थिति से किस विस्थापन पर इसकी गतिज ऊर्जा स्थितिज ऊर्जा के बराबर होगी?",
+    "options_en": [
+      "5√2 cm",
+      "5 cm",
+      "2.5 cm",
+      "5√3 cm"
+    ],
+    "options_hi": [
+      "5√2 cm",
+      "5 cm",
+      "2.5 cm",
+      "5√3 cm"
+    ],
+    "correct_option": 0,
+    "explanation_en": "½k(A² - x²) = ½kx² => A² = 2x² => x = A/√2 = 10/√2 = 5√2 cm.",
+    "explanation_hi": "KE = PE पर x = A/√2 = 10/√2 = 5√2 cm।",
+    "shortcut_en": "Physics Law: 5√2 cm.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 5√2 cm।",
+    "formula_text": "Oscillations — SHM Equal Kinetic and Potential Energy",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "Current Electricity",
+    "topic_name": "Identical Cells Parallel Load Current",
+    "difficulty": "hard",
+    "question_en": "Two identical cells each of EMF 2 V and internal resistance 1 Ω are connected in parallel across an external 3.5 Ω resistor. Find the current through the external resistor.",
+    "question_hi": "प्रत्येक 2 V EMF और 1 Ω आंतरिक प्रतिरोध वाले दो समान सेल समानांतर क्रम में 3.5 Ω बाह्य प्रतिरोध से जुड़े हैं। बाह्य प्रतिरोध में धारा ज्ञात करें।",
+    "options_en": [
+      "1.0 A",
+      "0.8 A",
+      "2.0 A",
+      "0.5 A"
+    ],
+    "options_hi": [
+      "1.0 A",
+      "0.8 A",
+      "2.0 A",
+      "0.5 A"
+    ],
+    "correct_option": 3,
+    "explanation_en": "In parallel: Eeq = 2 V, req = 1/2 = 0.5 Ω. I = Eeq / (R + req) = 2 / (3.5 + 0.5) = 0.5 A.",
+    "explanation_hi": "समानांतर संयोजन में Eeq = 2 V व req = 0.5 Ω => धारा I = 2/(3.5+0.5) = 0.5 A।",
+    "shortcut_en": "Physics Law: 0.5 A.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 0.5 A।",
+    "formula_text": "Current Electricity — Identical Cells Parallel Load Current",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "Collisions",
+    "topic_name": "Elastic Head-On Collision Speed",
+    "difficulty": "hard",
+    "question_en": "A 2 kg sphere moving at 6 m/s collides elastically head-on with a stationary 1 kg sphere. What is the velocity of the 1 kg sphere immediately after collision?",
+    "question_hi": "6 m/s से चलता 2 kg का गोला स्थिर 1 kg के गोले से पूर्णतः प्रत्यास्थ सीधी टक्कर करता है। टक्कर के बाद 1 kg के गोले का वेग क्या होगा?",
+    "options_en": [
+      "4 m/s",
+      "8 m/s",
+      "6 m/s",
+      "2 m/s"
+    ],
+    "options_hi": [
+      "4 m/s",
+      "8 m/s",
+      "6 m/s",
+      "2 m/s"
+    ],
+    "correct_option": 1,
+    "explanation_en": "v2 = [2 m1 / (m1 + m2)] u1 = [4 / 3] × 6 = 8 m/s.",
+    "explanation_hi": "v2 = [2m1/(m1+m2)]u1 = (4/3)×6 = 8 m/s।",
+    "shortcut_en": "Physics Law: 8 m/s.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 8 m/s।",
+    "formula_text": "Collisions — Elastic Head-On Collision Speed",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "Magnetism",
+    "topic_name": "Cyclotron Radius Specific Charge",
+    "difficulty": "hard",
+    "question_en": "A particle having specific charge q/m = 10⁸ C/kg enters perpendicular to a uniform 0.15 T magnetic field at 3 × 10⁶ m/s. Find the circular orbit radius.",
+    "question_hi": "विशिष्ट आवेश q/m = 10⁸ C/kg वाला कण 0.15 T चुंबकीय क्षेत्र के लंबवत 3 × 10⁶ m/s से प्रवेश करता है। वृत्ताकार पथ की त्रिज्या क्या होगी?",
+    "options_en": [
+      "2 cm",
+      "15 cm",
+      "20 cm",
+      "45 cm"
+    ],
+    "options_hi": [
+      "2 cm",
+      "15 cm",
+      "20 cm",
+      "45 cm"
+    ],
+    "correct_option": 2,
+    "explanation_en": "r = v / [(q/m) B] = 3×10⁶ / (10⁸ × 0.15) = 3×10⁶ / 1.5×10⁷ = 0.2 m = 20 cm.",
+    "explanation_hi": "r = v / [(q/m)B] = 0.2 m = 20 cm।",
+    "shortcut_en": "Physics Law: 20 cm.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 20 cm।",
+    "formula_text": "Magnetism — Cyclotron Radius Specific Charge",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "Fluid Mechanics",
+    "topic_name": "Soap Bubble Excess Pressure",
+    "difficulty": "hard",
+    "question_en": "Calculate the excess pressure inside a soap bubble of radius 2 cm if the surface tension of the soap solution is 0.03 N/m.",
+    "question_hi": "0.03 N/m पृष्ठ तनाव वाले साबुन के घोल के 2 cm त्रिज्या के बुलबुले के अंदर आधिक्य दाब (Excess pressure) ज्ञात करें।",
+    "options_en": [
+      "6 Pa",
+      "3 Pa",
+      "12 Pa",
+      "1.5 Pa"
+    ],
+    "options_hi": [
+      "6 Pa",
+      "3 Pa",
+      "12 Pa",
+      "1.5 Pa"
+    ],
+    "correct_option": 0,
+    "explanation_en": "A soap bubble has TWO free surfaces: ΔP = 4T/r = (4 × 0.03) / 0.02 = 0.12 / 0.02 = 6 Pa.",
+    "explanation_hi": "साबुन के बुलबुले में दो स्वतंत्र पृष्ठ होते हैं: ΔP = 4T/r = (4×0.03)/0.02 = 6 Pa।",
+    "shortcut_en": "Physics Law: 6 Pa.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 6 Pa।",
+    "formula_text": "Fluid Mechanics — Soap Bubble Excess Pressure",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "EMI & AC",
+    "topic_name": "Self-Induced EMF Magnitude",
+    "difficulty": "hard",
+    "question_en": "Current through a 2 H inductor coil decreases steadily from 5 A to 1 A in 0.2 s. What is the magnitude of self-induced EMF in the coil?",
+    "question_hi": "2 H स्व-प्रेरकत्व वाली कुंडली में धारा 0.2 s में 5 A से घटकर 1 A हो जाती है। कुंडली में प्रेरित विद्युत वाहक बल का परिमाण क्या होगा?",
+    "options_en": [
+      "20 V",
+      "10 V",
+      "40 V",
+      "50 V"
+    ],
+    "options_hi": [
+      "20 V",
+      "10 V",
+      "40 V",
+      "50 V"
+    ],
+    "correct_option": 2,
+    "explanation_en": "|e| = L |ΔI / Δt| = 2 × (4 / 0.2) = 2 × 20 = 40 V.",
+    "explanation_hi": "|e| = L × (5-1)/0.2 = 2 × 20 = 40 V।",
+    "shortcut_en": "Physics Law: 40 V.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 40 V।",
+    "formula_text": "EMI & AC — Self-Induced EMF Magnitude",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "Semiconductors",
+    "topic_name": "CE Transistor Emitter Current",
+    "difficulty": "hard",
+    "question_en": "In a common-emitter (CE) NPN transistor amplifier with current gain β = 99, the base current is 20 μA. Calculate the emitter current Ie.",
+    "question_hi": "β = 99 धारा लब्धि वाले उभयनिष्ठ उत्सर्जक (CE) ट्रांजिस्टर में आधार धारा 20 μA है। उत्सर्जक धारा Ie ज्ञात कीजिए।",
+    "options_en": [
+      "1.98 mA",
+      "0.2 mA",
+      "2 mA",
+      "4 mA"
+    ],
+    "options_hi": [
+      "1.98 mA",
+      "0.2 mA",
+      "2 mA",
+      "4 mA"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Ie = Ib + Ic = (1 + β) Ib = 100 × 20 μA = 2000 μA = 2 mA.",
+    "explanation_hi": "Ie = (1 + β)Ib = 100 × 20 μA = 2 mA।",
+    "shortcut_en": "Physics Law: 2 mA.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 2 mA।",
+    "formula_text": "Semiconductors — CE Transistor Emitter Current",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "EMI & AC",
+    "topic_name": "Rotating Conducting Rod EMF",
+    "difficulty": "hard",
+    "question_en": "A 1 m long metallic rod rotates at 10 rad/s in a plane perpendicular to a uniform 0.4 T magnetic field about one end. Find the induced EMF between its ends.",
+    "question_hi": "1 m लंबी धातु की छड़ 0.4 T के लंबवत चुंबकीय क्षेत्र में अपने एक सिरे के परितः 10 rad/s से घूमती है। सिरों के बीच प्रेरित विभव क्या होगा?",
+    "options_en": [
+      "2 V",
+      "4 V",
+      "1 V",
+      "8 V"
+    ],
+    "options_hi": [
+      "2 V",
+      "4 V",
+      "1 V",
+      "8 V"
+    ],
+    "correct_option": 0,
+    "explanation_en": "ε = ½ B ω L² = 0.5 × 0.4 × 10 × 1² = 2 V.",
+    "explanation_hi": "ε = ½BωL² = 0.5 × 0.4 × 10 × 1 = 2 V।",
+    "shortcut_en": "Physics Law: 2 V.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 2 V।",
+    "formula_text": "EMI & AC — Rotating Conducting Rod EMF",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics Numericals & Concepts",
+    "subject_name": "Physics",
+    "chapter_name": "Wave Optics",
+    "topic_name": "Interference at 120 Degree Phase",
+    "difficulty": "hard",
+    "question_en": "Two identical coherent waves each of intensity I0 produce maximum intensity 4I0. What will be the resultant intensity at a point where phase difference is 2π/3 (120°)?",
+    "question_hi": "समान तीव्रता I0 की दो कला-संबद्ध तरंगें अधिकतम 4I0 तीव्रता देती हैं। जहाँ कलांतर 2π/3 (120°) हो, वहाँ परिणामी तीव्रता क्या होगी?",
+    "options_en": [
+      "2I0",
+      "I0",
+      "3I0",
+      "Zero"
+    ],
+    "options_hi": [
+      "2I0",
+      "I0",
+      "3I0",
+      "शून्य"
+    ],
+    "correct_option": 1,
+    "explanation_en": "I = 4 I0 cos²(φ/2) = 4 I0 cos²(60°) = 4 I0 × (1/4) = I0.",
+    "explanation_hi": "I = 4I0 cos²(60°) = 4I0 × ¼ = I0।",
+    "shortcut_en": "Physics Law: I0.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: I0।",
+    "formula_text": "Wave Optics — Interference at 120 Degree Phase",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "gate-2026",
+      "cuet-ug"
+    ]
+  }
+]

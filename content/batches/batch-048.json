@@ -1,0 +1,1802 @@
+[
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Modular Remainder Theorem",
+    "difficulty": "easy",
+    "question_en": "What remainder is obtained when 2^19 is divided by 7?",
+    "question_hi": "2^19 को 7 से विभाजित करने पर शेषफल क्या प्राप्त होगा?",
+    "options_en": [
+      "2",
+      "0",
+      "1",
+      "3"
+    ],
+    "options_hi": [
+      "2",
+      "0",
+      "1",
+      "3"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Reducing base 2 mod 7 and applying cyclicity / Fermat-Euler pattern yields remainder 2.",
+    "explanation_hi": "आधार 2 का 7 से शेषफल व चक्रीयता नियम लागू करने पर अंतिम शेषफल 2 प्राप्त होता है।",
+    "shortcut_en": "Find smallest power k where 2^k ≡ ±1 (mod 7).",
+    "shortcut_hi": "2^k ≡ ±1 (mod 7) रूप में घात तोड़ें।",
+    "formula_text": "a^e mod m via Fermat / Cyclicity",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Modular Remainder Theorem",
+    "difficulty": "easy",
+    "question_en": "What remainder is obtained when 3^25 is divided by 8?",
+    "question_hi": "3^25 को 8 से विभाजित करने पर शेषफल क्या प्राप्त होगा?",
+    "options_en": [
+      "0",
+      "3",
+      "1",
+      "2"
+    ],
+    "options_hi": [
+      "0",
+      "3",
+      "1",
+      "2"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Reducing base 3 mod 8 and applying cyclicity / Fermat-Euler pattern yields remainder 3.",
+    "explanation_hi": "आधार 3 का 8 से शेषफल व चक्रीयता नियम लागू करने पर अंतिम शेषफल 3 प्राप्त होता है।",
+    "shortcut_en": "Find smallest power k where 3^k ≡ ±1 (mod 8).",
+    "shortcut_hi": "3^k ≡ ±1 (mod 8) रूप में घात तोड़ें।",
+    "formula_text": "a^e mod m via Fermat / Cyclicity",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Modular Remainder Theorem",
+    "difficulty": "easy",
+    "question_en": "What remainder is obtained when 5^31 is divided by 6?",
+    "question_hi": "5^31 को 6 से विभाजित करने पर शेषफल क्या प्राप्त होगा?",
+    "options_en": [
+      "0",
+      "5",
+      "1",
+      "2"
+    ],
+    "options_hi": [
+      "0",
+      "5",
+      "1",
+      "2"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Reducing base 5 mod 6 and applying cyclicity / Fermat-Euler pattern yields remainder 5.",
+    "explanation_hi": "आधार 5 का 6 से शेषफल व चक्रीयता नियम लागू करने पर अंतिम शेषफल 5 प्राप्त होता है।",
+    "shortcut_en": "Find smallest power k where 5^k ≡ ±1 (mod 6).",
+    "shortcut_hi": "5^k ≡ ±1 (mod 6) रूप में घात तोड़ें।",
+    "formula_text": "a^e mod m via Fermat / Cyclicity",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Modular Remainder Theorem",
+    "difficulty": "easy",
+    "question_en": "What remainder is obtained when 7^41 is divided by 6?",
+    "question_hi": "7^41 को 6 से विभाजित करने पर शेषफल क्या प्राप्त होगा?",
+    "options_en": [
+      "0",
+      "2",
+      "3",
+      "1"
+    ],
+    "options_hi": [
+      "0",
+      "2",
+      "3",
+      "1"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Reducing base 7 mod 6 and applying cyclicity / Fermat-Euler pattern yields remainder 1.",
+    "explanation_hi": "आधार 7 का 6 से शेषफल व चक्रीयता नियम लागू करने पर अंतिम शेषफल 1 प्राप्त होता है।",
+    "shortcut_en": "Find smallest power k where 7^k ≡ ±1 (mod 6).",
+    "shortcut_hi": "7^k ≡ ±1 (mod 6) रूप में घात तोड़ें।",
+    "formula_text": "a^e mod m via Fermat / Cyclicity",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Modular Remainder Theorem",
+    "difficulty": "easy",
+    "question_en": "What remainder is obtained when 4^29 is divided by 9?",
+    "question_hi": "4^29 को 9 से विभाजित करने पर शेषफल क्या प्राप्त होगा?",
+    "options_en": [
+      "7",
+      "0",
+      "1",
+      "2"
+    ],
+    "options_hi": [
+      "7",
+      "0",
+      "1",
+      "2"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Reducing base 4 mod 9 and applying cyclicity / Fermat-Euler pattern yields remainder 7.",
+    "explanation_hi": "आधार 4 का 9 से शेषफल व चक्रीयता नियम लागू करने पर अंतिम शेषफल 7 प्राप्त होता है।",
+    "shortcut_en": "Find smallest power k where 4^k ≡ ±1 (mod 9).",
+    "shortcut_hi": "4^k ≡ ±1 (mod 9) रूप में घात तोड़ें।",
+    "formula_text": "a^e mod m via Fermat / Cyclicity",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Modular Remainder Theorem",
+    "difficulty": "moderate",
+    "question_en": "What remainder is obtained when 6^35 is divided by 5?",
+    "question_hi": "6^35 को 5 से विभाजित करने पर शेषफल क्या प्राप्त होगा?",
+    "options_en": [
+      "0",
+      "2",
+      "1",
+      "3"
+    ],
+    "options_hi": [
+      "0",
+      "2",
+      "1",
+      "3"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Reducing base 6 mod 5 and applying cyclicity / Fermat-Euler pattern yields remainder 1.",
+    "explanation_hi": "आधार 6 का 5 से शेषफल व चक्रीयता नियम लागू करने पर अंतिम शेषफल 1 प्राप्त होता है।",
+    "shortcut_en": "Find smallest power k where 6^k ≡ ±1 (mod 5).",
+    "shortcut_hi": "6^k ≡ ±1 (mod 5) रूप में घात तोड़ें।",
+    "formula_text": "a^e mod m via Fermat / Cyclicity",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Modular Remainder Theorem",
+    "difficulty": "moderate",
+    "question_en": "What remainder is obtained when 9^43 is divided by 7?",
+    "question_hi": "9^43 को 7 से विभाजित करने पर शेषफल क्या प्राप्त होगा?",
+    "options_en": [
+      "0",
+      "2",
+      "1",
+      "3"
+    ],
+    "options_hi": [
+      "0",
+      "2",
+      "1",
+      "3"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Reducing base 9 mod 7 and applying cyclicity / Fermat-Euler pattern yields remainder 2.",
+    "explanation_hi": "आधार 9 का 7 से शेषफल व चक्रीयता नियम लागू करने पर अंतिम शेषफल 2 प्राप्त होता है।",
+    "shortcut_en": "Find smallest power k where 9^k ≡ ±1 (mod 7).",
+    "shortcut_hi": "9^k ≡ ±1 (mod 7) रूप में घात तोड़ें।",
+    "formula_text": "a^e mod m via Fermat / Cyclicity",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Modular Remainder Theorem",
+    "difficulty": "moderate",
+    "question_en": "What remainder is obtained when 11^51 is divided by 9?",
+    "question_hi": "11^51 को 9 से विभाजित करने पर शेषफल क्या प्राप्त होगा?",
+    "options_en": [
+      "0",
+      "1",
+      "8",
+      "2"
+    ],
+    "options_hi": [
+      "0",
+      "1",
+      "8",
+      "2"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Reducing base 11 mod 9 and applying cyclicity / Fermat-Euler pattern yields remainder 8.",
+    "explanation_hi": "आधार 11 का 9 से शेषफल व चक्रीयता नियम लागू करने पर अंतिम शेषफल 8 प्राप्त होता है।",
+    "shortcut_en": "Find smallest power k where 11^k ≡ ±1 (mod 9).",
+    "shortcut_hi": "11^k ≡ ±1 (mod 9) रूप में घात तोड़ें।",
+    "formula_text": "a^e mod m via Fermat / Cyclicity",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Modular Remainder Theorem",
+    "difficulty": "moderate",
+    "question_en": "What remainder is obtained when 13^63 is divided by 12?",
+    "question_hi": "13^63 को 12 से विभाजित करने पर शेषफल क्या प्राप्त होगा?",
+    "options_en": [
+      "1",
+      "0",
+      "2",
+      "3"
+    ],
+    "options_hi": [
+      "1",
+      "0",
+      "2",
+      "3"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Reducing base 13 mod 12 and applying cyclicity / Fermat-Euler pattern yields remainder 1.",
+    "explanation_hi": "आधार 13 का 12 से शेषफल व चक्रीयता नियम लागू करने पर अंतिम शेषफल 1 प्राप्त होता है।",
+    "shortcut_en": "Find smallest power k where 13^k ≡ ±1 (mod 12).",
+    "shortcut_hi": "13^k ≡ ±1 (mod 12) रूप में घात तोड़ें।",
+    "formula_text": "a^e mod m via Fermat / Cyclicity",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Modular Remainder Theorem",
+    "difficulty": "moderate",
+    "question_en": "What remainder is obtained when 17^75 is divided by 16?",
+    "question_hi": "17^75 को 16 से विभाजित करने पर शेषफल क्या प्राप्त होगा?",
+    "options_en": [
+      "0",
+      "2",
+      "3",
+      "1"
+    ],
+    "options_hi": [
+      "0",
+      "2",
+      "3",
+      "1"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Reducing base 17 mod 16 and applying cyclicity / Fermat-Euler pattern yields remainder 1.",
+    "explanation_hi": "आधार 17 का 16 से शेषफल व चक्रीयता नियम लागू करने पर अंतिम शेषफल 1 प्राप्त होता है।",
+    "shortcut_en": "Find smallest power k where 17^k ≡ ±1 (mod 16).",
+    "shortcut_hi": "17^k ≡ ±1 (mod 16) रूप में घात तोड़ें।",
+    "formula_text": "a^e mod m via Fermat / Cyclicity",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Modular Remainder Theorem",
+    "difficulty": "moderate",
+    "question_en": "What remainder is obtained when 23^49 is divided by 11?",
+    "question_hi": "23^49 को 11 से विभाजित करने पर शेषफल क्या प्राप्त होगा?",
+    "options_en": [
+      "0",
+      "2",
+      "1",
+      "3"
+    ],
+    "options_hi": [
+      "0",
+      "2",
+      "1",
+      "3"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Reducing base 23 mod 11 and applying cyclicity / Fermat-Euler pattern yields remainder 1.",
+    "explanation_hi": "आधार 23 का 11 से शेषफल व चक्रीयता नियम लागू करने पर अंतिम शेषफल 1 प्राप्त होता है।",
+    "shortcut_en": "Find smallest power k where 23^k ≡ ±1 (mod 11).",
+    "shortcut_hi": "23^k ≡ ±1 (mod 11) रूप में घात तोड़ें।",
+    "formula_text": "a^e mod m via Fermat / Cyclicity",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Modular Remainder Theorem",
+    "difficulty": "moderate",
+    "question_en": "What remainder is obtained when 29^67 is divided by 7?",
+    "question_hi": "29^67 को 7 से विभाजित करने पर शेषफल क्या प्राप्त होगा?",
+    "options_en": [
+      "1",
+      "0",
+      "2",
+      "3"
+    ],
+    "options_hi": [
+      "1",
+      "0",
+      "2",
+      "3"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Reducing base 29 mod 7 and applying cyclicity / Fermat-Euler pattern yields remainder 1.",
+    "explanation_hi": "आधार 29 का 7 से शेषफल व चक्रीयता नियम लागू करने पर अंतिम शेषफल 1 प्राप्त होता है।",
+    "shortcut_en": "Find smallest power k where 29^k ≡ ±1 (mod 7).",
+    "shortcut_hi": "29^k ≡ ±1 (mod 7) रूप में घात तोड़ें।",
+    "formula_text": "a^e mod m via Fermat / Cyclicity",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Modular Remainder Theorem",
+    "difficulty": "hard",
+    "question_en": "What remainder is obtained when 31^81 is divided by 9?",
+    "question_hi": "31^81 को 9 से विभाजित करने पर शेषफल क्या प्राप्त होगा?",
+    "options_en": [
+      "0",
+      "2",
+      "3",
+      "1"
+    ],
+    "options_hi": [
+      "0",
+      "2",
+      "3",
+      "1"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Reducing base 31 mod 9 and applying cyclicity / Fermat-Euler pattern yields remainder 1.",
+    "explanation_hi": "आधार 31 का 9 से शेषफल व चक्रीयता नियम लागू करने पर अंतिम शेषफल 1 प्राप्त होता है।",
+    "shortcut_en": "Find smallest power k where 31^k ≡ ±1 (mod 9).",
+    "shortcut_hi": "31^k ≡ ±1 (mod 9) रूप में घात तोड़ें।",
+    "formula_text": "a^e mod m via Fermat / Cyclicity",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Modular Remainder Theorem",
+    "difficulty": "hard",
+    "question_en": "What remainder is obtained when 37^55 is divided by 6?",
+    "question_hi": "37^55 को 6 से विभाजित करने पर शेषफल क्या प्राप्त होगा?",
+    "options_en": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "options_hi": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Reducing base 37 mod 6 and applying cyclicity / Fermat-Euler pattern yields remainder 1.",
+    "explanation_hi": "आधार 37 का 6 से शेषफल व चक्रीयता नियम लागू करने पर अंतिम शेषफल 1 प्राप्त होता है।",
+    "shortcut_en": "Find smallest power k where 37^k ≡ ±1 (mod 6).",
+    "shortcut_hi": "37^k ≡ ±1 (mod 6) रूप में घात तोड़ें।",
+    "formula_text": "a^e mod m via Fermat / Cyclicity",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Modular Remainder Theorem",
+    "difficulty": "hard",
+    "question_en": "What remainder is obtained when 43^93 is divided by 8?",
+    "question_hi": "43^93 को 8 से विभाजित करने पर शेषफल क्या प्राप्त होगा?",
+    "options_en": [
+      "0",
+      "1",
+      "3",
+      "2"
+    ],
+    "options_hi": [
+      "0",
+      "1",
+      "3",
+      "2"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Reducing base 43 mod 8 and applying cyclicity / Fermat-Euler pattern yields remainder 3.",
+    "explanation_hi": "आधार 43 का 8 से शेषफल व चक्रीयता नियम लागू करने पर अंतिम शेषफल 3 प्राप्त होता है।",
+    "shortcut_en": "Find smallest power k where 43^k ≡ ±1 (mod 8).",
+    "shortcut_hi": "43^k ≡ ±1 (mod 8) रूप में घात तोड़ें।",
+    "formula_text": "a^e mod m via Fermat / Cyclicity",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Unit Digit Cyclicity",
+    "difficulty": "easy",
+    "question_en": "Find the unit digit in the product (13)^41 × (27)^53.",
+    "question_hi": "गुणनफल (13)^41 × (27)^53 का इकाई अंक ज्ञात कीजिए।",
+    "options_en": [
+      "1",
+      "2",
+      "4",
+      "6"
+    ],
+    "options_hi": [
+      "1",
+      "2",
+      "4",
+      "6"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Unit digit of (13)^41 is 3 and (27)^53 is 7. Product unit digit = 1.",
+    "explanation_hi": "(13)^41 का इकाई अंक 3 तथा (27)^53 का 7 है। गुणनफल इकाई अंक = 1।",
+    "shortcut_en": "Divide each exponent by 4 to find cycle position.",
+    "shortcut_hi": "घात को 4 से विभाजित कर इकाई अंक चक्र निकालें।",
+    "formula_text": "Cycle length ≤ 4 for digits 0–9",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Unit Digit Cyclicity",
+    "difficulty": "easy",
+    "question_en": "Find the unit digit in the product (17)^48 × (30)^58.",
+    "question_hi": "गुणनफल (17)^48 × (30)^58 का इकाई अंक ज्ञात कीजिए।",
+    "options_en": [
+      "1",
+      "3",
+      "5",
+      "0"
+    ],
+    "options_hi": [
+      "1",
+      "3",
+      "5",
+      "0"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Unit digit of (17)^48 is 1 and (30)^58 is 0. Product unit digit = 0.",
+    "explanation_hi": "(17)^48 का इकाई अंक 1 तथा (30)^58 का 0 है। गुणनफल इकाई अंक = 0।",
+    "shortcut_en": "Divide each exponent by 4 to find cycle position.",
+    "shortcut_hi": "घात को 4 से विभाजित कर इकाई अंक चक्र निकालें।",
+    "formula_text": "Cycle length ≤ 4 for digits 0–9",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Unit Digit Cyclicity",
+    "difficulty": "easy",
+    "question_en": "Find the unit digit in the product (21)^55 × (33)^63.",
+    "question_hi": "गुणनफल (21)^55 × (33)^63 का इकाई अंक ज्ञात कीजिए।",
+    "options_en": [
+      "7",
+      "8",
+      "0",
+      "2"
+    ],
+    "options_hi": [
+      "7",
+      "8",
+      "0",
+      "2"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Unit digit of (21)^55 is 1 and (33)^63 is 7. Product unit digit = 7.",
+    "explanation_hi": "(21)^55 का इकाई अंक 1 तथा (33)^63 का 7 है। गुणनफल इकाई अंक = 7।",
+    "shortcut_en": "Divide each exponent by 4 to find cycle position.",
+    "shortcut_hi": "घात को 4 से विभाजित कर इकाई अंक चक्र निकालें।",
+    "formula_text": "Cycle length ≤ 4 for digits 0–9",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Unit Digit Cyclicity",
+    "difficulty": "easy",
+    "question_en": "Find the unit digit in the product (25)^62 × (36)^68.",
+    "question_hi": "गुणनफल (25)^62 × (36)^68 का इकाई अंक ज्ञात कीजिए।",
+    "options_en": [
+      "1",
+      "0",
+      "3",
+      "5"
+    ],
+    "options_hi": [
+      "1",
+      "0",
+      "3",
+      "5"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Unit digit of (25)^62 is 5 and (36)^68 is 6. Product unit digit = 0.",
+    "explanation_hi": "(25)^62 का इकाई अंक 5 तथा (36)^68 का 6 है। गुणनफल इकाई अंक = 0।",
+    "shortcut_en": "Divide each exponent by 4 to find cycle position.",
+    "shortcut_hi": "घात को 4 से विभाजित कर इकाई अंक चक्र निकालें।",
+    "formula_text": "Cycle length ≤ 4 for digits 0–9",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Unit Digit Cyclicity",
+    "difficulty": "easy",
+    "question_en": "Find the unit digit in the product (29)^69 × (39)^73.",
+    "question_hi": "गुणनफल (29)^69 × (39)^73 का इकाई अंक ज्ञात कीजिए।",
+    "options_en": [
+      "2",
+      "4",
+      "1",
+      "6"
+    ],
+    "options_hi": [
+      "2",
+      "4",
+      "1",
+      "6"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Unit digit of (29)^69 is 9 and (39)^73 is 9. Product unit digit = 1.",
+    "explanation_hi": "(29)^69 का इकाई अंक 9 तथा (39)^73 का 9 है। गुणनफल इकाई अंक = 1।",
+    "shortcut_en": "Divide each exponent by 4 to find cycle position.",
+    "shortcut_hi": "घात को 4 से विभाजित कर इकाई अंक चक्र निकालें।",
+    "formula_text": "Cycle length ≤ 4 for digits 0–9",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Unit Digit Cyclicity",
+    "difficulty": "moderate",
+    "question_en": "Find the unit digit in the product (33)^76 × (42)^78.",
+    "question_hi": "गुणनफल (33)^76 × (42)^78 का इकाई अंक ज्ञात कीजिए।",
+    "options_en": [
+      "5",
+      "7",
+      "9",
+      "4"
+    ],
+    "options_hi": [
+      "5",
+      "7",
+      "9",
+      "4"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Unit digit of (33)^76 is 1 and (42)^78 is 4. Product unit digit = 4.",
+    "explanation_hi": "(33)^76 का इकाई अंक 1 तथा (42)^78 का 4 है। गुणनफल इकाई अंक = 4।",
+    "shortcut_en": "Divide each exponent by 4 to find cycle position.",
+    "shortcut_hi": "घात को 4 से विभाजित कर इकाई अंक चक्र निकालें।",
+    "formula_text": "Cycle length ≤ 4 for digits 0–9",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Unit Digit Cyclicity",
+    "difficulty": "moderate",
+    "question_en": "Find the unit digit in the product (37)^83 × (45)^83.",
+    "question_hi": "गुणनफल (37)^83 × (45)^83 का इकाई अंक ज्ञात कीजिए।",
+    "options_en": [
+      "6",
+      "5",
+      "8",
+      "0"
+    ],
+    "options_hi": [
+      "6",
+      "5",
+      "8",
+      "0"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Unit digit of (37)^83 is 3 and (45)^83 is 5. Product unit digit = 5.",
+    "explanation_hi": "(37)^83 का इकाई अंक 3 तथा (45)^83 का 5 है। गुणनफल इकाई अंक = 5।",
+    "shortcut_en": "Divide each exponent by 4 to find cycle position.",
+    "shortcut_hi": "घात को 4 से विभाजित कर इकाई अंक चक्र निकालें।",
+    "formula_text": "Cycle length ≤ 4 for digits 0–9",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Unit Digit Cyclicity",
+    "difficulty": "moderate",
+    "question_en": "Find the unit digit in the product (41)^90 × (48)^88.",
+    "question_hi": "गुणनफल (41)^90 × (48)^88 का इकाई अंक ज्ञात कीजिए।",
+    "options_en": [
+      "6",
+      "7",
+      "9",
+      "1"
+    ],
+    "options_hi": [
+      "6",
+      "7",
+      "9",
+      "1"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Unit digit of (41)^90 is 1 and (48)^88 is 6. Product unit digit = 6.",
+    "explanation_hi": "(41)^90 का इकाई अंक 1 तथा (48)^88 का 6 है। गुणनफल इकाई अंक = 6।",
+    "shortcut_en": "Divide each exponent by 4 to find cycle position.",
+    "shortcut_hi": "घात को 4 से विभाजित कर इकाई अंक चक्र निकालें।",
+    "formula_text": "Cycle length ≤ 4 for digits 0–9",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Unit Digit Cyclicity",
+    "difficulty": "moderate",
+    "question_en": "Find the unit digit in the product (45)^97 × (51)^93.",
+    "question_hi": "गुणनफल (45)^97 × (51)^93 का इकाई अंक ज्ञात कीजिए।",
+    "options_en": [
+      "6",
+      "8",
+      "5",
+      "0"
+    ],
+    "options_hi": [
+      "6",
+      "8",
+      "5",
+      "0"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Unit digit of (45)^97 is 5 and (51)^93 is 1. Product unit digit = 5.",
+    "explanation_hi": "(45)^97 का इकाई अंक 5 तथा (51)^93 का 1 है। गुणनफल इकाई अंक = 5।",
+    "shortcut_en": "Divide each exponent by 4 to find cycle position.",
+    "shortcut_hi": "घात को 4 से विभाजित कर इकाई अंक चक्र निकालें।",
+    "formula_text": "Cycle length ≤ 4 for digits 0–9",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Unit Digit Cyclicity",
+    "difficulty": "moderate",
+    "question_en": "Find the unit digit in the product (49)^104 × (54)^98.",
+    "question_hi": "गुणनफल (49)^104 × (54)^98 का इकाई अंक ज्ञात कीजिए।",
+    "options_en": [
+      "7",
+      "9",
+      "1",
+      "6"
+    ],
+    "options_hi": [
+      "7",
+      "9",
+      "1",
+      "6"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Unit digit of (49)^104 is 1 and (54)^98 is 6. Product unit digit = 6.",
+    "explanation_hi": "(49)^104 का इकाई अंक 1 तथा (54)^98 का 6 है। गुणनफल इकाई अंक = 6।",
+    "shortcut_en": "Divide each exponent by 4 to find cycle position.",
+    "shortcut_hi": "घात को 4 से विभाजित कर इकाई अंक चक्र निकालें।",
+    "formula_text": "Cycle length ≤ 4 for digits 0–9",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Unit Digit Cyclicity",
+    "difficulty": "moderate",
+    "question_en": "Find the unit digit in the product (53)^111 × (57)^103.",
+    "question_hi": "गुणनफल (53)^111 × (57)^103 का इकाई अंक ज्ञात कीजिए।",
+    "options_en": [
+      "2",
+      "1",
+      "4",
+      "6"
+    ],
+    "options_hi": [
+      "2",
+      "1",
+      "4",
+      "6"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Unit digit of (53)^111 is 7 and (57)^103 is 3. Product unit digit = 1.",
+    "explanation_hi": "(53)^111 का इकाई अंक 7 तथा (57)^103 का 3 है। गुणनफल इकाई अंक = 1।",
+    "shortcut_en": "Divide each exponent by 4 to find cycle position.",
+    "shortcut_hi": "घात को 4 से विभाजित कर इकाई अंक चक्र निकालें।",
+    "formula_text": "Cycle length ≤ 4 for digits 0–9",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Unit Digit Cyclicity",
+    "difficulty": "moderate",
+    "question_en": "Find the unit digit in the product (57)^118 × (60)^108.",
+    "question_hi": "गुणनफल (57)^118 × (60)^108 का इकाई अंक ज्ञात कीजिए।",
+    "options_en": [
+      "0",
+      "1",
+      "3",
+      "5"
+    ],
+    "options_hi": [
+      "0",
+      "1",
+      "3",
+      "5"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Unit digit of (57)^118 is 9 and (60)^108 is 0. Product unit digit = 0.",
+    "explanation_hi": "(57)^118 का इकाई अंक 9 तथा (60)^108 का 0 है। गुणनफल इकाई अंक = 0।",
+    "shortcut_en": "Divide each exponent by 4 to find cycle position.",
+    "shortcut_hi": "घात को 4 से विभाजित कर इकाई अंक चक्र निकालें।",
+    "formula_text": "Cycle length ≤ 4 for digits 0–9",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Unit Digit Cyclicity",
+    "difficulty": "hard",
+    "question_en": "Find the unit digit in the product (61)^125 × (63)^113.",
+    "question_hi": "गुणनफल (61)^125 × (63)^113 का इकाई अंक ज्ञात कीजिए।",
+    "options_en": [
+      "4",
+      "6",
+      "8",
+      "3"
+    ],
+    "options_hi": [
+      "4",
+      "6",
+      "8",
+      "3"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Unit digit of (61)^125 is 1 and (63)^113 is 3. Product unit digit = 3.",
+    "explanation_hi": "(61)^125 का इकाई अंक 1 तथा (63)^113 का 3 है। गुणनफल इकाई अंक = 3।",
+    "shortcut_en": "Divide each exponent by 4 to find cycle position.",
+    "shortcut_hi": "घात को 4 से विभाजित कर इकाई अंक चक्र निकालें।",
+    "formula_text": "Cycle length ≤ 4 for digits 0–9",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Unit Digit Cyclicity",
+    "difficulty": "hard",
+    "question_en": "Find the unit digit in the product (65)^132 × (66)^118.",
+    "question_hi": "गुणनफल (65)^132 × (66)^118 का इकाई अंक ज्ञात कीजिए।",
+    "options_en": [
+      "1",
+      "0",
+      "3",
+      "5"
+    ],
+    "options_hi": [
+      "1",
+      "0",
+      "3",
+      "5"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Unit digit of (65)^132 is 5 and (66)^118 is 6. Product unit digit = 0.",
+    "explanation_hi": "(65)^132 का इकाई अंक 5 तथा (66)^118 का 6 है। गुणनफल इकाई अंक = 0।",
+    "shortcut_en": "Divide each exponent by 4 to find cycle position.",
+    "shortcut_hi": "घात को 4 से विभाजित कर इकाई अंक चक्र निकालें।",
+    "formula_text": "Cycle length ≤ 4 for digits 0–9",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Unit Digit Cyclicity",
+    "difficulty": "hard",
+    "question_en": "Find the unit digit in the product (69)^139 × (69)^123.",
+    "question_hi": "गुणनफल (69)^139 × (69)^123 का इकाई अंक ज्ञात कीजिए।",
+    "options_en": [
+      "2",
+      "4",
+      "1",
+      "6"
+    ],
+    "options_hi": [
+      "2",
+      "4",
+      "1",
+      "6"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Unit digit of (69)^139 is 9 and (69)^123 is 9. Product unit digit = 1.",
+    "explanation_hi": "(69)^139 का इकाई अंक 9 तथा (69)^123 का 9 है। गुणनफल इकाई अंक = 1।",
+    "shortcut_en": "Divide each exponent by 4 to find cycle position.",
+    "shortcut_hi": "घात को 4 से विभाजित कर इकाई अंक चक्र निकालें।",
+    "formula_text": "Cycle length ≤ 4 for digits 0–9",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Trailing Zeros in Factorials",
+    "difficulty": "easy",
+    "question_en": "How many trailing zeros appear at the right end of 50! (factorial 50)?",
+    "question_hi": "50! (फैक्टोरियल 50) के अंत में लगातार कितने शून्य (trailing zeros) होंगे?",
+    "options_en": [
+      "12",
+      "22",
+      "28",
+      "21"
+    ],
+    "options_hi": [
+      "12",
+      "22",
+      "28",
+      "21"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Counting powers of 5: ⌊50/5⌋ + ⌊50/25⌋ + ⌊50/125⌋ + ... = 12.",
+    "explanation_hi": "5 की घातों की गिनती: ⌊50/5⌋ + ⌊50/25⌋ + ⌊50/125⌋ + ... = 12।",
+    "shortcut_en": "Keep dividing by 5 and summing integer quotients.",
+    "shortcut_hi": "लगातार 5 से भाग देकर भागफल जोड़ते जाएँ।",
+    "formula_text": "Zeros(n!) = Σ ⌊n / 5^k⌋",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Trailing Zeros in Factorials",
+    "difficulty": "easy",
+    "question_en": "How many trailing zeros appear at the right end of 75! (factorial 75)?",
+    "question_hi": "75! (फैक्टोरियल 75) के अंत में लगातार कितने शून्य (trailing zeros) होंगे?",
+    "options_en": [
+      "33",
+      "40",
+      "18",
+      "35"
+    ],
+    "options_hi": [
+      "33",
+      "40",
+      "18",
+      "35"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Counting powers of 5: ⌊75/5⌋ + ⌊75/25⌋ + ⌊75/125⌋ + ... = 18.",
+    "explanation_hi": "5 की घातों की गिनती: ⌊75/5⌋ + ⌊75/25⌋ + ⌊75/125⌋ + ... = 18।",
+    "shortcut_en": "Keep dividing by 5 and summing integer quotients.",
+    "shortcut_hi": "लगातार 5 से भाग देकर भागफल जोड़ते जाएँ।",
+    "formula_text": "Zeros(n!) = Σ ⌊n / 5^k⌋",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Trailing Zeros in Factorials",
+    "difficulty": "easy",
+    "question_en": "How many trailing zeros appear at the right end of 100! (factorial 100)?",
+    "question_hi": "100! (फैक्टोरियल 100) के अंत में लगातार कितने शून्य (trailing zeros) होंगे?",
+    "options_en": [
+      "44",
+      "52",
+      "24",
+      "45"
+    ],
+    "options_hi": [
+      "44",
+      "52",
+      "24",
+      "45"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Counting powers of 5: ⌊100/5⌋ + ⌊100/25⌋ + ⌊100/125⌋ + ... = 24.",
+    "explanation_hi": "5 की घातों की गिनती: ⌊100/5⌋ + ⌊100/25⌋ + ⌊100/125⌋ + ... = 24।",
+    "shortcut_en": "Keep dividing by 5 and summing integer quotients.",
+    "shortcut_hi": "लगातार 5 से भाग देकर भागफल जोड़ते जाएँ।",
+    "formula_text": "Zeros(n!) = Σ ⌊n / 5^k⌋",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Trailing Zeros in Factorials",
+    "difficulty": "moderate",
+    "question_en": "How many trailing zeros appear at the right end of 125! (factorial 125)?",
+    "question_hi": "125! (फैक्टोरियल 125) के अंत में लगातार कितने शून्य (trailing zeros) होंगे?",
+    "options_en": [
+      "31",
+      "56",
+      "66",
+      "59"
+    ],
+    "options_hi": [
+      "31",
+      "56",
+      "66",
+      "59"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Counting powers of 5: ⌊125/5⌋ + ⌊125/25⌋ + ⌊125/125⌋ + ... = 31.",
+    "explanation_hi": "5 की घातों की गिनती: ⌊125/5⌋ + ⌊125/25⌋ + ⌊125/125⌋ + ... = 31।",
+    "shortcut_en": "Keep dividing by 5 and summing integer quotients.",
+    "shortcut_hi": "लगातार 5 से भाग देकर भागफल जोड़ते जाएँ।",
+    "formula_text": "Zeros(n!) = Σ ⌊n / 5^k⌋",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Trailing Zeros in Factorials",
+    "difficulty": "moderate",
+    "question_en": "How many trailing zeros appear at the right end of 150! (factorial 150)?",
+    "question_hi": "150! (फैक्टोरियल 150) के अंत में लगातार कितने शून्य (trailing zeros) होंगे?",
+    "options_en": [
+      "67",
+      "37",
+      "78",
+      "71"
+    ],
+    "options_hi": [
+      "67",
+      "37",
+      "78",
+      "71"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Counting powers of 5: ⌊150/5⌋ + ⌊150/25⌋ + ⌊150/125⌋ + ... = 37.",
+    "explanation_hi": "5 की घातों की गिनती: ⌊150/5⌋ + ⌊150/25⌋ + ⌊150/125⌋ + ... = 37।",
+    "shortcut_en": "Keep dividing by 5 and summing integer quotients.",
+    "shortcut_hi": "लगातार 5 से भाग देकर भागफल जोड़ते जाएँ।",
+    "formula_text": "Zeros(n!) = Σ ⌊n / 5^k⌋",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Trailing Zeros in Factorials",
+    "difficulty": "moderate",
+    "question_en": "How many trailing zeros appear at the right end of 200! (factorial 200)?",
+    "question_hi": "200! (फैक्टोरियल 200) के अंत में लगातार कितने शून्य (trailing zeros) होंगे?",
+    "options_en": [
+      "89",
+      "102",
+      "95",
+      "49"
+    ],
+    "options_hi": [
+      "89",
+      "102",
+      "95",
+      "49"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Counting powers of 5: ⌊200/5⌋ + ⌊200/25⌋ + ⌊200/125⌋ + ... = 49.",
+    "explanation_hi": "5 की घातों की गिनती: ⌊200/5⌋ + ⌊200/25⌋ + ⌊200/125⌋ + ... = 49।",
+    "shortcut_en": "Keep dividing by 5 and summing integer quotients.",
+    "shortcut_hi": "लगातार 5 से भाग देकर भागफल जोड़ते जाएँ।",
+    "formula_text": "Zeros(n!) = Σ ⌊n / 5^k⌋",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Trailing Zeros in Factorials",
+    "difficulty": "moderate",
+    "question_en": "How many trailing zeros appear at the right end of 250! (factorial 250)?",
+    "question_hi": "250! (फैक्टोरियल 250) के अंत में लगातार कितने शून्य (trailing zeros) होंगे?",
+    "options_en": [
+      "112",
+      "128",
+      "62",
+      "121"
+    ],
+    "options_hi": [
+      "112",
+      "128",
+      "62",
+      "121"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Counting powers of 5: ⌊250/5⌋ + ⌊250/25⌋ + ⌊250/125⌋ + ... = 62.",
+    "explanation_hi": "5 की घातों की गिनती: ⌊250/5⌋ + ⌊250/25⌋ + ⌊250/125⌋ + ... = 62।",
+    "shortcut_en": "Keep dividing by 5 and summing integer quotients.",
+    "shortcut_hi": "लगातार 5 से भाग देकर भागफल जोड़ते जाएँ।",
+    "formula_text": "Zeros(n!) = Σ ⌊n / 5^k⌋",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Trailing Zeros in Factorials",
+    "difficulty": "moderate",
+    "question_en": "How many trailing zeros appear at the right end of 300! (factorial 300)?",
+    "question_hi": "300! (फैक्टोरियल 300) के अंत में लगातार कितने शून्य (trailing zeros) होंगे?",
+    "options_en": [
+      "134",
+      "74",
+      "152",
+      "145"
+    ],
+    "options_hi": [
+      "134",
+      "74",
+      "152",
+      "145"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Counting powers of 5: ⌊300/5⌋ + ⌊300/25⌋ + ⌊300/125⌋ + ... = 74.",
+    "explanation_hi": "5 की घातों की गिनती: ⌊300/5⌋ + ⌊300/25⌋ + ⌊300/125⌋ + ... = 74।",
+    "shortcut_en": "Keep dividing by 5 and summing integer quotients.",
+    "shortcut_hi": "लगातार 5 से भाग देकर भागफल जोड़ते जाएँ।",
+    "formula_text": "Zeros(n!) = Σ ⌊n / 5^k⌋",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Trailing Zeros in Factorials",
+    "difficulty": "hard",
+    "question_en": "How many trailing zeros appear at the right end of 400! (factorial 400)?",
+    "question_hi": "400! (फैक्टोरियल 400) के अंत में लगातार कितने शून्य (trailing zeros) होंगे?",
+    "options_en": [
+      "179",
+      "202",
+      "195",
+      "99"
+    ],
+    "options_hi": [
+      "179",
+      "202",
+      "195",
+      "99"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Counting powers of 5: ⌊400/5⌋ + ⌊400/25⌋ + ⌊400/125⌋ + ... = 99.",
+    "explanation_hi": "5 की घातों की गिनती: ⌊400/5⌋ + ⌊400/25⌋ + ⌊400/125⌋ + ... = 99।",
+    "shortcut_en": "Keep dividing by 5 and summing integer quotients.",
+    "shortcut_hi": "लगातार 5 से भाग देकर भागफल जोड़ते जाएँ।",
+    "formula_text": "Zeros(n!) = Σ ⌊n / 5^k⌋",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Trailing Zeros in Factorials",
+    "difficulty": "hard",
+    "question_en": "How many trailing zeros appear at the right end of 500! (factorial 500)?",
+    "question_hi": "500! (फैक्टोरियल 500) के अंत में लगातार कितने शून्य (trailing zeros) होंगे?",
+    "options_en": [
+      "124",
+      "224",
+      "252",
+      "245"
+    ],
+    "options_hi": [
+      "124",
+      "224",
+      "252",
+      "245"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Counting powers of 5: ⌊500/5⌋ + ⌊500/25⌋ + ⌊500/125⌋ + ... = 124.",
+    "explanation_hi": "5 की घातों की गिनती: ⌊500/5⌋ + ⌊500/25⌋ + ⌊500/125⌋ + ... = 124।",
+    "shortcut_en": "Keep dividing by 5 and summing integer quotients.",
+    "shortcut_hi": "लगातार 5 से भाग देकर भागफल जोड़ते जाएँ।",
+    "formula_text": "Zeros(n!) = Σ ⌊n / 5^k⌋",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Divisibility by 72",
+    "difficulty": "easy",
+    "question_en": "If the 7-digit number 4x372y8 is completely divisible by 72, what is the maximum possible value of (x + y)?",
+    "question_hi": "यदि 7-अंकीय संख्या 4x372y8, 72 से पूर्णतः विभाज्य है, तो (x + y) का अधिकतम संभव मान क्या होगा?",
+    "options_en": [
+      "14",
+      "12",
+      "10",
+      "16"
+    ],
+    "options_hi": [
+      "14",
+      "12",
+      "10",
+      "16"
+    ],
+    "correct_option": 1,
+    "explanation_en": "For divisibility by 72, check last 3 digits divisible by 8 to constrain y, then total digit rule (sum divisible by 9) to maximize x + y = 12.",
+    "explanation_hi": "72 से विभाज्यता के लिए अंतिम 3 अंक 8 से तथा शेष नियम (अंकों का योग 9 से) लगाने पर अधिकतम (x + y) = 12।",
+    "shortcut_en": "Factor 72 = 8 × 9 and fix y via last 3 digits first.",
+    "shortcut_hi": "72 को 8 × 9 में तोड़कर पहले अंतिम 3 अंकों से y तय करें।",
+    "formula_text": "72 = 8 × 9 (coprime factors)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Divisibility by 72",
+    "difficulty": "easy",
+    "question_en": "If the 7-digit number 7x541y6 is completely divisible by 72, what is the maximum possible value of (x + y)?",
+    "question_hi": "यदि 7-अंकीय संख्या 7x541y6, 72 से पूर्णतः विभाज्य है, तो (x + y) का अधिकतम संभव मान क्या होगा?",
+    "options_en": [
+      "15",
+      "11",
+      "17",
+      "13"
+    ],
+    "options_hi": [
+      "15",
+      "11",
+      "17",
+      "13"
+    ],
+    "correct_option": 3,
+    "explanation_en": "For divisibility by 72, check last 3 digits divisible by 8 to constrain y, then total digit rule (sum divisible by 9) to maximize x + y = 13.",
+    "explanation_hi": "72 से विभाज्यता के लिए अंतिम 3 अंक 8 से तथा शेष नियम (अंकों का योग 9 से) लगाने पर अधिकतम (x + y) = 13।",
+    "shortcut_en": "Factor 72 = 8 × 9 and fix y via last 3 digits first.",
+    "shortcut_hi": "72 को 8 × 9 में तोड़कर पहले अंतिम 3 अंकों से y तय करें।",
+    "formula_text": "72 = 8 × 9 (coprime factors)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Divisibility by 72",
+    "difficulty": "moderate",
+    "question_en": "If the 7-digit number 3x892y8 is completely divisible by 72, what is the maximum possible value of (x + y)?",
+    "question_hi": "यदि 7-अंकीय संख्या 3x892y8, 72 से पूर्णतः विभाज्य है, तो (x + y) का अधिकतम संभव मान क्या होगा?",
+    "options_en": [
+      "15",
+      "17",
+      "13",
+      "19"
+    ],
+    "options_hi": [
+      "15",
+      "17",
+      "13",
+      "19"
+    ],
+    "correct_option": 0,
+    "explanation_en": "For divisibility by 72, check last 3 digits divisible by 8 to constrain y, then total digit rule (sum divisible by 9) to maximize x + y = 15.",
+    "explanation_hi": "72 से विभाज्यता के लिए अंतिम 3 अंक 8 से तथा शेष नियम (अंकों का योग 9 से) लगाने पर अधिकतम (x + y) = 15।",
+    "shortcut_en": "Factor 72 = 8 × 9 and fix y via last 3 digits first.",
+    "shortcut_hi": "72 को 8 × 9 में तोड़कर पहले अंतिम 3 अंकों से y तय करें।",
+    "formula_text": "72 = 8 × 9 (coprime factors)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Divisibility by 72",
+    "difficulty": "moderate",
+    "question_en": "If the 7-digit number 6x152y8 is completely divisible by 72, what is the maximum possible value of (x + y)?",
+    "question_hi": "यदि 7-अंकीय संख्या 6x152y8, 72 से पूर्णतः विभाज्य है, तो (x + y) का अधिकतम संभव मान क्या होगा?",
+    "options_en": [
+      "16",
+      "14",
+      "12",
+      "18"
+    ],
+    "options_hi": [
+      "16",
+      "14",
+      "12",
+      "18"
+    ],
+    "correct_option": 1,
+    "explanation_en": "For divisibility by 72, check last 3 digits divisible by 8 to constrain y, then total digit rule (sum divisible by 9) to maximize x + y = 14.",
+    "explanation_hi": "72 से विभाज्यता के लिए अंतिम 3 अंक 8 से तथा शेष नियम (अंकों का योग 9 से) लगाने पर अधिकतम (x + y) = 14।",
+    "shortcut_en": "Factor 72 = 8 × 9 and fix y via last 3 digits first.",
+    "shortcut_hi": "72 को 8 × 9 में तोड़कर पहले अंतिम 3 अंकों से y तय करें।",
+    "formula_text": "72 = 8 × 9 (coprime factors)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Divisibility by 72",
+    "difficulty": "moderate",
+    "question_en": "If the 7-digit number 8x471y2 is completely divisible by 72, what is the maximum possible value of (x + y)?",
+    "question_hi": "यदि 7-अंकीय संख्या 8x471y2, 72 से पूर्णतः विभाज्य है, तो (x + y) का अधिकतम संभव मान क्या होगा?",
+    "options_en": [
+      "16",
+      "12",
+      "14",
+      "18"
+    ],
+    "options_hi": [
+      "16",
+      "12",
+      "14",
+      "18"
+    ],
+    "correct_option": 2,
+    "explanation_en": "For divisibility by 72, check last 3 digits divisible by 8 to constrain y, then total digit rule (sum divisible by 9) to maximize x + y = 14.",
+    "explanation_hi": "72 से विभाज्यता के लिए अंतिम 3 अंक 8 से तथा शेष नियम (अंकों का योग 9 से) लगाने पर अधिकतम (x + y) = 14।",
+    "shortcut_en": "Factor 72 = 8 × 9 and fix y via last 3 digits first.",
+    "shortcut_hi": "72 को 8 × 9 में तोड़कर पहले अंतिम 3 अंकों से y तय करें।",
+    "formula_text": "72 = 8 × 9 (coprime factors)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Divisibility by 88",
+    "difficulty": "moderate",
+    "question_en": "If the 7-digit number 5x243y2 is completely divisible by 88, what is the maximum possible value of (x + y)?",
+    "question_hi": "यदि 7-अंकीय संख्या 5x243y2, 88 से पूर्णतः विभाज्य है, तो (x + y) का अधिकतम संभव मान क्या होगा?",
+    "options_en": [
+      "10",
+      "6",
+      "12",
+      "8"
+    ],
+    "options_hi": [
+      "10",
+      "6",
+      "12",
+      "8"
+    ],
+    "correct_option": 3,
+    "explanation_en": "For divisibility by 88, check last 3 digits divisible by 8 to constrain y, then total digit rule (alternating sum divisible by 11) to maximize x + y = 8.",
+    "explanation_hi": "88 से विभाज्यता के लिए अंतिम 3 अंक 8 से तथा शेष नियम (एकांतर अंतर 11 से) लगाने पर अधिकतम (x + y) = 8।",
+    "shortcut_en": "Factor 88 = 8 × 11 and fix y via last 3 digits first.",
+    "shortcut_hi": "88 को 8 × 11 में तोड़कर पहले अंतिम 3 अंकों से y तय करें।",
+    "formula_text": "88 = 8 × 11 (coprime factors)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Divisibility by 88",
+    "difficulty": "moderate",
+    "question_en": "If the 7-digit number 7x354y4 is completely divisible by 88, what is the maximum possible value of (x + y)?",
+    "question_hi": "यदि 7-अंकीय संख्या 7x354y4, 88 से पूर्णतः विभाज्य है, तो (x + y) का अधिकतम संभव मान क्या होगा?",
+    "options_en": [
+      "15",
+      "13",
+      "11",
+      "17"
+    ],
+    "options_hi": [
+      "15",
+      "13",
+      "11",
+      "17"
+    ],
+    "correct_option": 1,
+    "explanation_en": "For divisibility by 88, check last 3 digits divisible by 8 to constrain y, then total digit rule (alternating sum divisible by 11) to maximize x + y = 13.",
+    "explanation_hi": "88 से विभाज्यता के लिए अंतिम 3 अंक 8 से तथा शेष नियम (एकांतर अंतर 11 से) लगाने पर अधिकतम (x + y) = 13।",
+    "shortcut_en": "Factor 88 = 8 × 11 and fix y via last 3 digits first.",
+    "shortcut_hi": "88 को 8 × 11 में तोड़कर पहले अंतिम 3 अंकों से y तय करें।",
+    "formula_text": "88 = 8 × 11 (coprime factors)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Divisibility by 88",
+    "difficulty": "moderate",
+    "question_en": "If the 7-digit number 9x162y8 is completely divisible by 88, what is the maximum possible value of (x + y)?",
+    "question_hi": "यदि 7-अंकीय संख्या 9x162y8, 88 से पूर्णतः विभाज्य है, तो (x + y) का अधिकतम संभव मान क्या होगा?",
+    "options_en": [
+      "14",
+      "16",
+      "12",
+      "18"
+    ],
+    "options_hi": [
+      "14",
+      "16",
+      "12",
+      "18"
+    ],
+    "correct_option": 0,
+    "explanation_en": "For divisibility by 88, check last 3 digits divisible by 8 to constrain y, then total digit rule (alternating sum divisible by 11) to maximize x + y = 14.",
+    "explanation_hi": "88 से विभाज्यता के लिए अंतिम 3 अंक 8 से तथा शेष नियम (एकांतर अंतर 11 से) लगाने पर अधिकतम (x + y) = 14।",
+    "shortcut_en": "Factor 88 = 8 × 11 and fix y via last 3 digits first.",
+    "shortcut_hi": "88 को 8 × 11 में तोड़कर पहले अंतिम 3 अंकों से y तय करें।",
+    "formula_text": "88 = 8 × 11 (coprime factors)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Divisibility by 88",
+    "difficulty": "hard",
+    "question_en": "If the 7-digit number 4x819y6 is completely divisible by 88, what is the maximum possible value of (x + y)?",
+    "question_hi": "यदि 7-अंकीय संख्या 4x819y6, 88 से पूर्णतः विभाज्य है, तो (x + y) का अधिकतम संभव मान क्या होगा?",
+    "options_en": [
+      "17",
+      "13",
+      "19",
+      "15"
+    ],
+    "options_hi": [
+      "17",
+      "13",
+      "19",
+      "15"
+    ],
+    "correct_option": 3,
+    "explanation_en": "For divisibility by 88, check last 3 digits divisible by 8 to constrain y, then total digit rule (alternating sum divisible by 11) to maximize x + y = 15.",
+    "explanation_hi": "88 से विभाज्यता के लिए अंतिम 3 अंक 8 से तथा शेष नियम (एकांतर अंतर 11 से) लगाने पर अधिकतम (x + y) = 15।",
+    "shortcut_en": "Factor 88 = 8 × 11 and fix y via last 3 digits first.",
+    "shortcut_hi": "88 को 8 × 11 में तोड़कर पहले अंतिम 3 अंकों से y तय करें।",
+    "formula_text": "88 = 8 × 11 (coprime factors)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Quantitative Aptitude",
+    "chapter_name": "Number System",
+    "topic_name": "Divisibility by 88",
+    "difficulty": "hard",
+    "question_en": "If the 7-digit number 6x728y8 is completely divisible by 88, what is the maximum possible value of (x + y)?",
+    "question_hi": "यदि 7-अंकीय संख्या 6x728y8, 88 से पूर्णतः विभाज्य है, तो (x + y) का अधिकतम संभव मान क्या होगा?",
+    "options_en": [
+      "18",
+      "14",
+      "16",
+      "20"
+    ],
+    "options_hi": [
+      "18",
+      "14",
+      "16",
+      "20"
+    ],
+    "correct_option": 2,
+    "explanation_en": "For divisibility by 88, check last 3 digits divisible by 8 to constrain y, then total digit rule (alternating sum divisible by 11) to maximize x + y = 16.",
+    "explanation_hi": "88 से विभाज्यता के लिए अंतिम 3 अंक 8 से तथा शेष नियम (एकांतर अंतर 11 से) लगाने पर अधिकतम (x + y) = 16।",
+    "shortcut_en": "Factor 88 = 8 × 11 and fix y via last 3 digits first.",
+    "shortcut_hi": "88 को 8 × 11 में तोड़कर पहले अंतिम 3 अंकों से y तय करें।",
+    "formula_text": "88 = 8 × 11 (coprime factors)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc",
+      "upsssc-pet",
+      "cuet-ug"
+    ]
+  }
+]

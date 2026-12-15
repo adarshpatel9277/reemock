@@ -36,7 +36,7 @@ export default async function UniversitySubjectPage({ params }) {
   if (!subjRow) notFound();
 
   const isEven = semRow.semester_number % 2 === 0 || semRow.exam_mode === 'mcq';
-  const slotsMap = slotsIndex.get(subjRow.id) || new Map();
+  const slotsBucket = slotsIndex?.[subjRow.id] || {};
   const subjectTheory = theoryQuestions.filter((q) => q.subject_id === subjRow.id);
 
   return (
@@ -71,7 +71,7 @@ export default async function UniversitySubjectPage({ params }) {
             {Array.from({ length: 50 }, (_, idx) => {
               const slotNum = idx + 1;
               const code = `#${String(slotNum).padStart(3, '0')}`;
-              const test = slotsMap.get(slotNum) || null;
+              const test = slotsBucket[slotNum] || null;
               const href = test
                 ? `/test/${test.id}`
                 : `/practice?subject=${encodeURIComponent(subjRow.name)}&slot=${slotNum}`;
@@ -117,14 +117,14 @@ export default async function UniversitySubjectPage({ params }) {
                   <p className="text-xs font-bold uppercase tracking-wide text-[#FF6B00]">
                     Expected Question #{idx + 1}
                   </p>
-                  <h2 className="mt-1.5 text-base font-bold text-[#0E1324]">
-                    {q.question_text || q.question}
-                  </h2>
-                  {(q.answer_text || q.answer) && (
-                    <p className="mt-3 whitespace-pre-line rounded-xl bg-[#F8FAFC] p-4 text-sm leading-relaxed text-slate-700">
-                      {q.answer_text || q.answer}
-                    </p>
-                  )}
+                    <h2 className="mt-1.5 text-base font-bold text-[#0E1324]">
+                      {q.question_en || q.question_text || q.question}
+                    </h2>
+                    {(q.model_answer_en || q.answer_text || q.answer) && (
+                      <p className="mt-3 whitespace-pre-line rounded-xl bg-[#F8FAFC] p-4 text-sm leading-relaxed text-slate-700">
+                        {q.model_answer_en || q.answer_text || q.answer}
+                      </p>
+                    )}
                 </div>
               ))
             ) : (

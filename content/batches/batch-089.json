@@ -1,0 +1,1802 @@
+[
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Computer Architecture",
+    "topic_name": "RAM vs ROM Volatility",
+    "difficulty": "easy",
+    "question_en": "Which fundamental trait distinguishes Primary RAM (DRAM/SRAM) from non-volatile ROM/EEPROM firmware chips?",
+    "question_hi": "प्राइमरी RAM को गैर-वाष्पशील ROM/EEPROM से अलग करने वाली मुख्य विशेषता क्या है?",
+    "options_en": [
+      "RAM cannot be overwritten during program execution",
+      "ROM holds faster CPU clock speed than L1 SRAM",
+      "RAM stores only permanent BIOS bootloaders forever",
+      "RAM is volatile (loses stored contents immediately when electrical power turns off)"
+    ],
+    "options_hi": [
+      "RAM को प्रोग्राम चलते समय लिखा नहीं जा सकता",
+      "ROM L1 कैश से तेज है",
+      "RAM केवल स्थायी BIOS रखती है",
+      "RAM वाष्पशील (Volatile) होती है — बिजली बंद होते ही इसका डेटा मिट जाता है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "DRAM stores bits in leaky tiny capacitors needing constant refresh; SRAM uses flip-flops for fast CPU caches.",
+    "explanation_hi": "RAM एक अस्थायी (वाष्पशील) मेमोरी है जो पावर बंद होने पर डेटा खो देती है, जबकि ROM स्थायी निर्देश (BIOS/UEFI) रखती है।",
+    "shortcut_en": "IT/Cyber Key: RAM is volatile (loses stored contents immediately when electrical power turns off).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: RAM वाष्पशील (Volatile) होती है — बिजली बंद होते ही इसका डेटा मिट जाता है।",
+    "formula_text": "Computer Architecture — RAM vs ROM Volatility",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Storage Hierarchy",
+    "topic_name": "Fastest On-Chip Memory Level",
+    "difficulty": "easy",
+    "question_en": "Arrange computer storage tiers from FASTEST access latency (top of CPU hierarchy) to slowest:",
+    "question_hi": "कंप्यूटर मेमोरी पदानुक्रम को सबसे तेज (न्यूनतम एक्सेस समय) से धीमे के सही क्रम में सजाइए:",
+    "options_en": [
+      "CPU Registers -> L1/L2/L3 Cache -> Main RAM -> NVMe SSD -> Magnetic HDD",
+      "Main RAM -> CPU Registers -> Cache -> SSD -> HDD",
+      "SSD -> Cache -> Registers -> RAM -> Optical DVD",
+      "HDD -> RAM -> Cache -> Registers"
+    ],
+    "options_hi": [
+      "CPU रजिस्टर -> कैश (L1/L2/L3) -> मुख्य RAM -> NVMe SSD -> मैग्नेटिक HDD",
+      "RAM -> रजिस्टर -> कैश -> SSD",
+      "SSD -> कैश -> रजिस्टर -> RAM",
+      "HDD -> RAM -> कैश -> रजिस्टर"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Registers sit directly inside the ALU/CU operating at sub-nanosecond single clock speeds; L1 SRAM cache bridges registers and main DRAM.",
+    "explanation_hi": "सबसे तेज ऑन-चिप CPU रजिस्टर होते हैं, फिर कैश मेमोरी, उसके बाद मुख्य RAM और फिर सेकेंडरी स्टोरेज (SSD/HDD)।",
+    "shortcut_en": "IT/Cyber Key: CPU Registers -> L1/L2/L3 Cache -> Main RAM -> NVMe SSD -> Magnetic HDD.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: CPU रजिस्टर -> कैश (L1/L2/L3) -> मुख्य RAM -> NVMe SSD -> मैग्नेटिक HDD।",
+    "formula_text": "Storage Hierarchy — Fastest On-Chip Memory Level",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "MS Excel Shortcuts",
+    "topic_name": "Absolute Cell Reference Dollar Sign",
+    "difficulty": "easy",
+    "question_en": "In Microsoft Excel or LibreOffice Calc, which key or symbol fixes BOTH the row and column (creating an absolute reference like `$B$4`) while copying formulas across cells?",
+    "question_hi": "MS Excel में फॉर्मूला कॉपी करते समय पंक्ति और स्तंभ दोनों को स्थिर (Absolute reference जैसे `$B$4`) करने के लिए किस शॉर्टकट कुंजी/चिह्न का उपयोग होता है?",
+    "options_en": [
+      "F2 key (edits active cell)",
+      "F4 key (inserts $ before column and row)",
+      "Ctrl + H (Find & Replace)",
+      "Alt + Enter (line break inside cell)"
+    ],
+    "options_hi": [
+      "F2 कुंजी (सेल एडिट)",
+      "F4 कुंजी (कॉलम और रो दोनों से पहले $ चिह्न लगाती है)",
+      "Ctrl + H",
+      "Alt + Enter"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Pressing F4 toggles cleanly through `$B$4` (absolute) -> `B$4` (row locked) -> `$B4` (col locked) -> `B4` (relative).",
+    "explanation_hi": "Excel फॉर्मूला बार में F4 दबाने से `$B$4` (निरपेक्ष संदर्भ) बनता है जो फॉर्मूला ड्रैग करने पर सेल एड्रेस को नहीं बदलने देता।",
+    "shortcut_en": "IT/Cyber Key: F4 key (inserts $ before column and row).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: F4 कुंजी (कॉलम और रो दोनों से पहले $ चिह्न लगाती है)।",
+    "formula_text": "MS Excel Shortcuts — Absolute Cell Reference Dollar Sign",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Networking Ports",
+    "topic_name": "HTTPS Standard Encrypted Port",
+    "difficulty": "easy",
+    "question_en": "While plain HTTP listens by default on TCP port 80, which TCP port number is the standard default for TLS-encrypted HTTPS web traffic?",
+    "question_hi": "जहाँ साधारण HTTP डिफ़ॉल्ट रूप से पोर्ट 80 पर चलता है, वहीं एन्क्रिप्टेड HTTPS वेब ट्रैफिक का मानक डिफ़ॉल्ट TCP पोर्ट नंबर क्या है?",
+    "options_en": [
+      "Port 21 (FTP)",
+      "Port 25 (SMTP)",
+      "Port 443",
+      "Port 53 (DNS)"
+    ],
+    "options_hi": [
+      "पोर्ट 21 (FTP)",
+      "पोर्ट 25 (SMTP)",
+      "पोर्ट 443",
+      "पोर्ट 53 (DNS)"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Common well-known ports: FTP (20/21), SSH (22), Telnet (23), SMTP (25), DNS (53), HTTP (80), POP3 (110), IMAP (143), HTTPS (443).",
+    "explanation_hi": "मानक पोर्ट: HTTPS (443), HTTP (80), SSH (22), SMTP (25), DNS (53), FTP (21)।",
+    "shortcut_en": "IT/Cyber Key: Port 443.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: पोर्ट 443।",
+    "formula_text": "Networking Ports — HTTPS Standard Encrypted Port",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Cybersecurity",
+    "topic_name": "Phishing vs Ransomware Attack",
+    "difficulty": "easy",
+    "question_en": "What distinguishes a \"Ransomware\" cyberattack from \"Phishing\"?",
+    "question_hi": "\"रैंसमवेयर\" (Ransomware) साइबर हमले और \"फ़िशिंग\" (Phishing) के बीच मुख्य अंतर क्या है?",
+    "options_en": [
+      "Ransomware repairs slow RAM chips automatically",
+      "Phishing only targets unplugged printers",
+      "Both are protective antivirus firewalls",
+      "Ransomware encrypts victim files locking systems until ransom is paid; Phishing tricks victims via fake emails/sites into revealing passwords/OTPs"
+    ],
+    "options_hi": [
+      "रैंसमवेयर RAM तेज करता है",
+      "फ़िशिंग केवल प्रिंटर पर होती है",
+      "दोनों एंटीवायरस फायरवॉल हैं",
+      "रैंसमवेयर पीड़ित की फाइलों को एन्क्रिप्ट कर फिरौती मांगता है; फ़िशिंग नकली ईमेल/लिंक द्वारा पासवर्ड व OTP चुराने का धोखा है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Famous ransomware includes WannaCry; Spear-phishing uses personalized deceit to steal credentials.",
+    "explanation_hi": "रैंसमवेयर (जैसे WannaCry) डेटा लॉक कर फिरौती मांगता है, जबकि फ़िशिंग फर्जी बैंक/लॉगिन लिंक भेजकर गोपनीय जानकारी ठगती है।",
+    "shortcut_en": "IT/Cyber Key: Ransomware encrypts victim files locking systems until ransom is paid; Phishing tricks victims via fake emails/sites into revealing passwords/OTPs.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: रैंसमवेयर पीड़ित की फाइलों को एन्क्रिप्ट कर फिरौती मांगता है; फ़िशिंग नकली ईमेल/लिंक द्वारा पासवर्ड व OTP चुराने का धोखा है।",
+    "formula_text": "Cybersecurity — Phishing vs Ransomware Attack",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Shortcuts",
+    "topic_name": "MS Word Redo vs Paste",
+    "difficulty": "easy",
+    "question_en": "In Windows Office applications (Word, PowerPoint, Chrome), what do the universal keyboard combinations `Ctrl + Y` and `Ctrl + Shift + V` typically perform?",
+    "question_hi": "Windows एप्लिकेशन में शॉर्टकट `Ctrl + Y` और `Ctrl + Shift + V` सामान्यतः क्रमशः क्या कार्य करते हैं?",
+    "options_en": [
+      "Delete file permanently and Save As",
+      "Redo last undone action (`Ctrl+Y`) and Paste plain unformatted text (`Ctrl+Shift+V`)",
+      "Open Task Manager and Print",
+      "Shut down system and Zoom out"
+    ],
+    "options_hi": [
+      "फ़ाइल स्थायी हटाना व Save As",
+      "पिछले Undo को फिर से दोहराना / Redo (`Ctrl+Y`) और बिना फॉर्मेटिंग सादा टेक्स्ट पेस्ट करना (`Ctrl+Shift+V`)",
+      "टास्क मैनेजर खोलना व प्रिंट",
+      "सिस्टम बंद करना"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Note: Ctrl + Z = Undo, Ctrl + Y = Redo, Ctrl + X/C/V = Cut/Copy/Paste, Ctrl + K = Insert Hyperlink.",
+    "explanation_hi": "`Ctrl+Z` (Undo), `Ctrl+Y` (Redo), `Ctrl+K` (हाइपरलिंक जोड़ना), तथा `Ctrl+Shift+V` (बिना फॉर्मेटिंग पेस्ट)।",
+    "shortcut_en": "IT/Cyber Key: Redo last undone action (`Ctrl+Y`) and Paste plain unformatted text (`Ctrl+Shift+V`).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: पिछले Undo को फिर से दोहराना / Redo (`Ctrl+Y`) और बिना फॉर्मेटिंग सादा टेक्स्ट पेस्ट करना (`Ctrl+Shift+V`)।",
+    "formula_text": "Shortcuts — MS Word Redo vs Paste",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Binary Conversion",
+    "topic_name": "One Kilobyte IEC vs Decimal",
+    "difficulty": "easy",
+    "question_en": "In traditional computer memory addressing (powers of 2), 1 Megabyte (MiB) equals exactly how many Kilobytes (KiB) or bytes?",
+    "question_hi": "पारंपरिक बाइनरी कंप्यूटर मेमोरी मापन (2 की घात) में 1 मेगाबाइट (1 MiB) कितने किलोबाइट (KiB) के बराबर होता है?",
+    "options_en": [
+      "1,024 Kilobytes (= 1,048,576 bytes = 2²⁰ bytes)",
+      "1,000 Kilobytes (= 10⁶ bytes)",
+      "512 Kilobytes",
+      "2,048 Kilobytes"
+    ],
+    "options_hi": [
+      "1,024 किलोबाइट (= 2²⁰ बाइट्स)",
+      "1,000 किलोबाइट",
+      "512 किलोबाइट",
+      "2,048 किलोबाइट"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Binary units: 1 KB = 2¹⁰ = 1024 B; 1 MB = 1024 KB = 2²⁰ B; 1 GB = 1024 MB = 2³⁰ B; 1 TB = 1024 GB = 2⁴⁰ B.",
+    "explanation_hi": "बाइनरी प्रणाली में 1 KB = 1024 बाइट्स और 1 MB = 1024 KB (2²⁰ बाइट्स) होता है।",
+    "shortcut_en": "IT/Cyber Key: 1,024 Kilobytes (= 1,048,576 bytes = 2²⁰ bytes).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 1,024 किलोबाइट (= 2²⁰ बाइट्स)।",
+    "formula_text": "Binary Conversion — One Kilobyte IEC vs Decimal",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Web Basics",
+    "topic_name": "Cookie Browser Purpose",
+    "difficulty": "easy",
+    "question_en": "What is an HTTP \"Cookie\" stored locally by a web browser?",
+    "question_hi": "वेब ब्राउज़र द्वारा उपयोगकर्ता के डिवाइस पर स्थानीय रूप से संग्रहीत की जाने वाली HTTP \"कुकी\" (Cookie) क्या होती है?",
+    "options_en": [
+      "A hardware cooling fan controller",
+      "A virus that destroys BIOS boot sectors",
+      "An optical fiber glass cable",
+      "A tiny key-value text data file sent by a website server to maintain login sessions, cart items, and preferences"
+    ],
+    "options_hi": [
+      "हार्डवेयर कूलिंग पंखा",
+      "BIOS नष्ट करने वाला वायरस",
+      "ऑप्टिकल फाइबर केबल",
+      "वेबसाइट द्वारा लॉगिन सत्र, शॉपिंग कार्ट और प्राथमिकताएं याद रखने के लिए भेजी गई छोटी टेक्स्ट फ़ाइल"
+    ],
+    "correct_option": 3,
+    "explanation_en": "HttpOnly and Secure flags protect session cookies against XSS theft and plaintext network sniffing.",
+    "explanation_hi": "कुकीज़ छोटी टेक्स्ट फाइलें होती हैं जो वेबसाइटों को उपयोगकर्ता का लॉगिन सत्र और प्राथमिकताएं याद रखने में मदद करती हैं।",
+    "shortcut_en": "IT/Cyber Key: A tiny key-value text data file sent by a website server to maintain login sessions, cart items, and preferences.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: वेबसाइट द्वारा लॉगिन सत्र, शॉपिंग कार्ट और प्राथमिकताएं याद रखने के लिए भेजी गई छोटी टेक्स्ट फ़ाइल।",
+    "formula_text": "Web Basics — Cookie Browser Purpose",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Boot Process",
+    "topic_name": "POST BIOS Initial Hardware Check",
+    "difficulty": "easy",
+    "question_en": "Immediately upon pressing a computer's power button, what diagnostic routine stored inside motherboard firmware checks RAM, keyboard, and display hardware before booting the OS?",
+    "question_hi": "कंप्यूटर का पावर बटन दबाते ही ऑपरेटिंग सिस्टम लोड होने से पहले मदरबोर्ड फर्मवेयर द्वारा चलाया जाने वाला हार्डवेयर जांच कार्यक्रम क्या कहलाता है?",
+    "options_en": [
+      "SMTP Mail Relay",
+      "CMOS Defragmenter",
+      "POST (Power-On Self-Test)",
+      "Spooling Buffer Queue"
+    ],
+    "options_hi": [
+      "SMTP मेल रिले",
+      "CMOS डीफ़्रैग्मेंटर",
+      "POST (पावर-ऑन सेल्फ-टेस्ट)",
+      "स्पूलिंग बफर"
+    ],
+    "correct_option": 2,
+    "explanation_en": "BIOS/UEFI runs POST first; failure emits beep diagnostic codes, whereas success hands control to the bootloader (GRUB/Windows Boot Manager).",
+    "explanation_hi": "पावर ऑन होने पर BIOS/UEFI पहले POST चलाकर RAM, कीबोर्ड व डिस्प्ले की जांच करता है और फिर OS बूट करता है।",
+    "shortcut_en": "IT/Cyber Key: POST (Power-On Self-Test).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: POST (पावर-ऑन सेल्फ-टेस्ट)।",
+    "formula_text": "Boot Process — POST BIOS Initial Hardware Check",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "File Formats",
+    "topic_name": "Lossless vs Lossy Compression",
+    "difficulty": "easy",
+    "question_en": "Which image/archive format uses LOSSLESS data compression, preserving every original pixel/byte identically upon decompression?",
+    "question_hi": "निम्नलिखित में से कौन सा प्रारूप दोषरहित (Lossless) डेटा संपीड़न का उपयोग करता है, जिससे मूल डेटा का एक भी पिक्सेल/बिट नष्ट नहीं होता?",
+    "options_en": [
+      "PNG (and ZIP archives / FLAC audio)",
+      "JPEG photographs",
+      "MP3 audio streams",
+      "MP4 H.264 video"
+    ],
+    "options_hi": [
+      "PNG (तथा ZIP आर्काइव / FLAC ऑडियो)",
+      "JPEG फ़ोटो",
+      "MP3 ऑडियो",
+      "MP4 वीडियो"
+    ],
+    "correct_option": 0,
+    "explanation_en": "JPEG, MP3, and H.264 achieve compact file sizes via lossy perceptual compression discarding subtle frequencies/details; PNG/ZIP/FLAC lose zero bits.",
+    "explanation_hi": "PNG और ZIP दोषरहित (Lossless) संपीड़न हैं, जबकि JPEG और MP3 हानिपूर्ण (Lossy) संपीड़न से फाइल का आकार बहुत कम करते हैं।",
+    "shortcut_en": "IT/Cyber Key: PNG (and ZIP archives / FLAC audio).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: PNG (तथा ZIP आर्काइव / FLAC ऑडियो)।",
+    "formula_text": "File Formats — Lossless vs Lossy Compression",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Networking Devices",
+    "topic_name": "Router vs Switch Layer Difference",
+    "difficulty": "easy",
+    "question_en": "Which network hardware device connects DIFFERENT IP networks/subnets (Layer 3) and determines the optimal routing path across the Internet?",
+    "question_hi": "कौन सा नेटवर्क उपकरण विभिन्न IP नेटवर्क/सबनेट (लेयर 3) को आपस में जोड़ता है और इंटरनेट पर डेटा पैकेट का सर्वोत्तम मार्ग तय करता है?",
+    "options_en": [
+      "Ethernet Hub (Layer 1 dumb repeater)",
+      "Router",
+      "Layer-2 MAC Switch alone",
+      "RJ-45 Crimper"
+    ],
+    "options_hi": [
+      "ईथरनेट हब (लेयर 1)",
+      "राउटर (Router)",
+      "लेयर-2 MAC स्विच",
+      "RJ-45 क्रिम्पर"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Hub (Layer 1 broadcasts to all ports), Switch (Layer 2 forwards by MAC inside one LAN), Router (Layer 3 forwards by IP across networks).",
+    "explanation_hi": "हब (लेयर 1), स्विच (लेयर 2 — MAC पते द्वारा एक LAN में) और राउटर (लेयर 3 — IP पते द्वारा अलग-अलग नेटवर्कों के बीच) कार्य करता है।",
+    "shortcut_en": "IT/Cyber Key: Router.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: राउटर (Router)।",
+    "formula_text": "Networking Devices — Router vs Switch Layer Difference",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Operating Systems",
+    "topic_name": "Spooling Print Queue Full Form",
+    "difficulty": "easy",
+    "question_en": "When multiple documents are sent rapidly to a slow printer and buffered sequentially on disk so the CPU stays free for other tasks, the OS uses:",
+    "question_hi": "जब धीमे प्रिंटर को भेजे गए कई दस्तावेजों को डिस्क बफर में कतारबद्ध किया जाता है ताकि CPU अन्य कार्यों के लिए मुक्त रहे, तो इसे क्या कहते हैं?",
+    "options_en": [
+      "Thrashing",
+      "Spooling (Simultaneous Peripheral Operations On-Line)",
+      "Overclocking",
+      "Pipelining"
+    ],
+    "options_hi": [
+      "थ्रैशिंग",
+      "स्पूलिंग (Spooling)",
+      "ओवरक्लॉकिंग",
+      "पाइपलाइनिंग"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Print Spooler decouples ultra-fast CPU execution from slow mechanical I/O devices.",
+    "explanation_hi": "स्पूलिंग तेज CPU और धीमे I/O उपकरण (जैसे प्रिंटर) के बीच बफरिंग द्वारा समानांतर कार्य निष्पादन सुनिश्चित करती है।",
+    "shortcut_en": "IT/Cyber Key: Spooling (Simultaneous Peripheral Operations On-Line).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: स्पूलिंग (Spooling)।",
+    "formula_text": "Operating Systems — Spooling Print Queue Full Form",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Database Keys",
+    "topic_name": "Foreign Key Referential Integrity",
+    "difficulty": "easy",
+    "question_en": "In a relational table, which key enforces Referential Integrity by requiring every non-null value in one table to match an existing Primary Key value in another parent table?",
+    "question_hi": "रिलेशनल डेटाबेस में दो तालिकाओं के बीच संदर्भ अखंडता (Referential Integrity) लागू करने के लिए किस कुंजी का उपयोग किया जाता है?",
+    "options_en": [
+      "Alternate Key",
+      "Transient Temporary Cache",
+      "Surrogate Unlinked Hash",
+      "Foreign Key"
+    ],
+    "options_hi": [
+      "ऑल्टरनेट की",
+      "अस्थायी कैश",
+      "असंबद्ध हैश",
+      "फॉरेन की (Foreign Key)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Foreign keys prevent orphan child records (e.g., an order referencing a non-existent customer_id).",
+    "explanation_hi": "फॉरेन की सुनिश्चित करती है कि चाइल्ड टेबल का मान पैरेंट टेबल की प्राइमरी की से मेल खाए, जिससे अनाथ रिकॉर्ड न बनें।",
+    "shortcut_en": "IT/Cyber Key: Foreign Key.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: फॉरेन की (Foreign Key)।",
+    "formula_text": "Database Keys — Foreign Key Referential Integrity",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "India IT Milestones",
+    "topic_name": "PARAM 8000 Supercomputer Maker",
+    "difficulty": "easy",
+    "question_en": "Developed in 1991 under Dr. Vijay P. Bhatkar after US supercomputer export sanctions, India's first indigenous supercomputer \"PARAM 8000\" was built by:",
+    "question_hi": "1991 में डॉ. विजय पी. भटकर के नेतृत्व में निर्मित भारत का पहला स्वदेशी सुपरकंप्यूटर \"परम 8000\" (PARAM 8000) किस संस्था ने बनाया था?",
+    "options_en": [
+      "C-DAC (Centre for Development of Advanced Computing), Pune",
+      "ISRO SHAR Sriharikota",
+      "DRDO Pokhran Test Range",
+      "IIT Madras alone"
+    ],
+    "options_hi": [
+      "C-DAC (उन्नत संगणन विकास केंद्र), पुणे",
+      "इसरो श्रीहरिकोटा",
+      "DRDO पोखरण",
+      "केवल IIT मद्रास"
+    ],
+    "correct_option": 0,
+    "explanation_en": "C-DAC later deployed PARAM Siddhi-AI and AIRAWAT (ranked among global AI supercomputers under National Supercomputing Mission).",
+    "explanation_hi": "पुणे स्थित C-DAC ने 1991 में परम 8000 का निर्माण किया (डॉ. विजय भटकर को भारतीय सुपरकंप्यूटिंग का जनक कहा जाता है)।",
+    "shortcut_en": "IT/Cyber Key: C-DAC (Centre for Development of Advanced Computing), Pune.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: C-DAC (उन्नत संगणन विकास केंद्र), पुणे।",
+    "formula_text": "India IT Milestones — PARAM 8000 Supercomputer Maker",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Cyber Law India",
+    "topic_name": "CERT-In National Cyber Agency",
+    "difficulty": "easy",
+    "question_en": "Under Section 70B of the Information Technology Act, 2000, which national agency serves as India's nodal authority for cyber incident response and security advisories?",
+    "question_hi": "सूचना प्रौद्योगिकी अधिनियम, 2000 की धारा 70B के अंतर्गत भारत की राष्ट्रीय साइबर सुरक्षा आपातकालीन प्रतिक्रिया नोडल एजेंसी कौन सी है?",
+    "options_en": [
+      "UIDAI",
+      "NITI Aayog",
+      "CERT-In (Indian Computer Emergency Response Team)",
+      "CBFC"
+    ],
+    "options_hi": [
+      "UIDAI",
+      "नीति आयोग",
+      "CERT-In (भारतीय कंप्यूटर आपातकालीन प्रतिक्रिया दल)",
+      "CBFC"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Organizations must report major cybersecurity incidents to CERT-In within 6 hours under its 2022 directives.",
+    "explanation_hi": "MeitY के अधीन CERT-In देश में साइबर हमलों की चेतावनी, विश्लेषण और आपातकालीन प्रतिक्रिया की राष्ट्रीय नोडल एजेंसी है।",
+    "shortcut_en": "IT/Cyber Key: CERT-In (Indian Computer Emergency Response Team).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: CERT-In (भारतीय कंप्यूटर आपातकालीन प्रतिक्रिया दल)।",
+    "formula_text": "Cyber Law India — CERT-In National Cyber Agency",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Cloud Computing",
+    "topic_name": "IaaS vs PaaS vs SaaS Examples",
+    "difficulty": "moderate",
+    "question_en": "Which clean real-world mapping matches Infrastructure-as-a-Service (IaaS), Platform-as-a-Service (PaaS), and Software-as-a-Service (SaaS) respectively?",
+    "question_hi": "निम्नलिखित में से कौन सा युग्म IaaS, PaaS और SaaS क्लाउड सेवाओं का क्रमशः सटीक उदाहरण है?",
+    "options_en": [
+      "IaaS: Gmail; PaaS: Microsoft Word; SaaS: Raw Intel CPU hardware",
+      "IaaS: AWS EC2 / Azure VMs; PaaS: Google App Engine / Vercel; SaaS: Gmail / Google Docs",
+      "IaaS: Chrome browser; PaaS: WhatsApp; SaaS: Linux Kernel BIOS",
+      "All three terms denote identical bare-metal rack colocation"
+    ],
+    "options_hi": [
+      "IaaS: जीमेल; PaaS: वर्ड",
+      "IaaS: AWS EC2; PaaS: Google App Engine / Vercel; SaaS: Gmail / Google Docs",
+      "IaaS: क्रोम; PaaS: व्हाट्सएप",
+      "तीनों एक ही हार्डवेयर हैं"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Control gradient: On-Premises -> IaaS (you manage OS/runtime) -> PaaS (you manage only your app code & data) -> SaaS (vendor manages everything).",
+    "explanation_hi": "IaaS वर्चुअल सर्वर देता है, PaaS ऐप डिप्लॉय करने का मंच देता है, और SaaS सीधे उपयोग के लिए तैयार सॉफ्टवेयर (जैसे Gmail) देता है।",
+    "shortcut_en": "IT/Cyber Key: IaaS: AWS EC2 / Azure VMs; PaaS: Google App Engine / Vercel; SaaS: Gmail / Google Docs.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: IaaS: AWS EC2; PaaS: Google App Engine / Vercel; SaaS: Gmail / Google Docs।",
+    "formula_text": "Cloud Computing — IaaS vs PaaS vs SaaS Examples",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Encryption & Security",
+    "topic_name": "Symmetric vs Asymmetric Public Key",
+    "difficulty": "moderate",
+    "question_en": "How does Asymmetric (Public-Key) cryptography (RSA, ECC) solve the key-distribution challenge faced by Symmetric cryptography (AES, DES)?",
+    "question_hi": "असममित (Public-Key) क्रिप्टोग्राफी (जैसे RSA) सममित (Symmetric — जैसे AES) क्रिप्टोग्राफी की गुप्त कुंजी वितरण समस्या को कैसे हल करती है?",
+    "options_en": [
+      "Eliminates all cryptographic keys permanently",
+      "Uses identical 128-bit password broadcast openly on HTTP",
+      "Uses TWO mathematically linked keys: anyone can encrypt using the openly shared Public Key, while ONLY the receiver's secret Private Key decrypts it",
+      "Forces sender and receiver to meet physically beforehand"
+    ],
+    "options_hi": [
+      "सभी कुंजियाँ समाप्त कर देती है",
+      "एक ही पासवर्ड सार्वजनिक प्रसारित करती है",
+      "इसमें दो कुंजियाँ होती हैं: कोई भी व्यक्ति साझा की गई पब्लिक की से एन्क्रिप्ट कर सकता है, किंतु केवल प्राप्तकर्ता की निजी (Private) की से ही डिक्रिप्ट होगा",
+      "भौतिक मुलाकात अनिवार्य करती है"
+    ],
+    "correct_option": 2,
+    "explanation_en": "In TLS/HTTPS handshakes, asymmetric keys securely verify server identity and exchange a fast symmetric AES session key.",
+    "explanation_hi": "HTTPS में पहचान व सेशन कुंजी आदान-प्रदान पब्लिक-प्राइवेट (असममित) कुंजियों से और भारी डेटा का तेज एन्क्रिप्शन सममित (AES) कुंजी से होता है।",
+    "shortcut_en": "IT/Cyber Key: Uses TWO mathematically linked keys: anyone can encrypt using the openly shared Public Key, while ONLY the receiver's secret Private Key decrypts it.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: इसमें दो कुंजियाँ होती हैं: कोई भी व्यक्ति साझा की गई पब्लिक की से एन्क्रिप्ट कर सकता है, किंतु केवल प्राप्तकर्ता की निजी (Private) की से ही डिक्रिप्ट होगा।",
+    "formula_text": "Encryption & Security — Symmetric vs Asymmetric Public Key",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "MS Office Formulas",
+    "topic_name": "Excel VLOOKUP vs XLOOKUP & COUNTIF",
+    "difficulty": "moderate",
+    "question_en": "In an Excel marksheet (`A2:A50` names, `B2:B50` scores), which exact Excel formula counts how many students scored STRICTLY GREATER than 75 marks?",
+    "question_hi": "Excel मार्कशीट में (`B2:B50` में अंक होने पर) यह गिनने का सटीक सूत्र क्या है कि कितने छात्रों ने 75 से अधिक (Strictly > 75) अंक प्राप्त किए?",
+    "options_en": [
+      "=COUNTIF(B2:B50, \">75\")",
+      "=SUMIF(B2:B50, \">75\")",
+      "=COUNT(B2:B50 > 75)",
+      "=MAXIF(B2:B50, \">75\")"
+    ],
+    "options_hi": [
+      "=COUNTIF(B2:B50, \">75\")",
+      "=SUMIF(B2:B50, \">75\")",
+      "=COUNT(B2:B50 > 75)",
+      "=MAXIF(B2:B50, \">75\")"
+    ],
+    "correct_option": 0,
+    "explanation_en": "COUNTIF counts cells matching criteria (`\">75\"`), whereas SUMIF sums the numeric values inside those qualifying cells.",
+    "explanation_hi": "COUNTIF शर्त पूरी करने वाले सेलों की संख्या गिनता है, जबकि SUMIF उनके मानों का योग करता है।",
+    "shortcut_en": "IT/Cyber Key: =COUNTIF(B2:B50, \">75\").",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: =COUNTIF(B2:B50, \">75\")।",
+    "formula_text": "MS Office Formulas — Excel VLOOKUP vs XLOOKUP & COUNTIF",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Networking Protocols",
+    "topic_name": "DHCP DORA Four-Step Handshake",
+    "difficulty": "moderate",
+    "question_en": "When a laptop plugs into a Wi-Fi/Ethernet LAN and automatically obtains a dynamic IPv4 address via DHCP, what are the 4 UDP broadcast/unicast steps (DORA)?",
+    "question_hi": "जब कोई लैपटॉप Wi-Fi/LAN से जुड़कर DHCP द्वारा स्वचालित रूप से IP पता प्राप्त करता है, तो चार-चरणीय DORA प्रक्रिया का सही क्रम क्या है?",
+    "options_en": [
+      "Dial -> Open -> Route -> Abort",
+      "Decode -> Optimize -> Read -> Archive",
+      "DNS -> ARP -> Ping -> Connect",
+      "Discover -> Offer -> Request -> Acknowledge"
+    ],
+    "options_hi": [
+      "डायल -> ओपन -> रूट -> अबॉर्ट",
+      "डिकोड -> ऑप्टिमाइज -> रीड",
+      "DNS -> ARP -> पिंग",
+      "Discover (खोज) -> Offer (प्रस्ताव) -> Request (अनुरोध) -> Acknowledge (पुष्टि)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Client broadcasts DHCP Discover; Server replies Offer; Client requests offered IP (Request); Server binds lease (ACK).",
+    "explanation_hi": "DHCP DORA क्रम: ग्राहक द्वारा Discover -> सर्वर का Offer -> ग्राहक की Request -> सर्वर की Acknowledge पुष्टि।",
+    "shortcut_en": "IT/Cyber Key: Discover -> Offer -> Request -> Acknowledge.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: Discover (खोज) -> Offer (प्रस्ताव) -> Request (अनुरोध) -> Acknowledge (पुष्टि)।",
+    "formula_text": "Networking Protocols — DHCP DORA Four-Step Handshake",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Memory & Addressing",
+    "topic_name": "IPv4 vs IPv6 Bit Widths",
+    "difficulty": "moderate",
+    "question_en": "Why was 128-bit IPv6 introduced to succeed 32-bit IPv4 (2³² ≈ 4.3 billion addresses), and in what notation are IPv6 addresses written?",
+    "question_hi": "32-बिट IPv4 (~4.3 अरब पते) के बाद 128-बिट IPv6 क्यों लाया गया और इसे किस संकेतन (Notation) में लिखा जाता है?",
+    "options_en": [
+      "IPv6 uses 32 decimal dots",
+      "IPv4 had 2¹²⁸ addresses which proved too bulky",
+      "Exhaustion of IPv4 space due to billions of IoT/mobile devices; IPv6 uses 8 colon-separated 16-bit Hexadecimal groups",
+      "IPv6 eliminates MAC hardware addresses permanently"
+    ],
+    "options_hi": [
+      "IPv6 में 32 दशमलव बिंदु होते हैं",
+      "IPv4 में 2¹²⁸ पते थे",
+      "अरबों मोबाइल/IoT उपकरणों के कारण IPv4 पते समाप्त होने लगे; IPv6 को कोलन (:) से अलग 8 हेक्साडेसिमल समूहों में लिखा जाता है",
+      "IPv6 MAC एड्रेस हटा देता है"
+    ],
+    "correct_option": 2,
+    "explanation_en": "IPv4: 4 dotted-decimal octets (e.g., 192.168.1.1). IPv6: 128 bits = 3.4 × 10³⁸ addresses (e.g., 2001:0db8::1).",
+    "explanation_hi": "IPv4 32-बिट दशमलव डॉट प्रारूप में और IPv6 128-बिट हेक्साडेसिमल कोलन प्रारूप में होता है (2¹²⁸ विशाल एड्रेस स्पेस)।",
+    "shortcut_en": "IT/Cyber Key: Exhaustion of IPv4 space due to billions of IoT/mobile devices; IPv6 uses 8 colon-separated 16-bit Hexadecimal groups.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: अरबों मोबाइल/IoT उपकरणों के कारण IPv4 पते समाप्त होने लगे; IPv6 को कोलन (:) से अलग 8 हेक्साडेसिमल समूहों में लिखा जाता है।",
+    "formula_text": "Memory & Addressing — IPv4 vs IPv6 Bit Widths",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Web Security",
+    "topic_name": "SQL Injection vs XSS Prevention",
+    "difficulty": "moderate",
+    "question_en": "How do modern backend web applications cleanly prevent SQL Injection (SQLi) vulnerabilities in login and search queries?",
+    "question_hi": "आधुनिक वेब बैकएंड एप्लिकेशन लॉगिन और सर्च क्वेरी में \"SQL इंजेक्शन\" (SQL Injection) हमले को पूरी तरह रोकने के लिए कौन सा मानक उपाय अपनाते हैं?",
+    "options_en": [
+      "Using Parameterized Queries / Prepared Statements (separating SQL code from untrusted user data)",
+      "Hiding HTML <input> boxes using CSS display:none",
+      "Storing passwords in plain uppercase ASCII text",
+      "Disabling HTTPS TLS certificates"
+    ],
+    "options_hi": [
+      "पैरामीटराइज्ड क्वेरी / प्रीपेयर्ड स्टेटमेंट्स का उपयोग (SQL कोड को उपयोगकर्ता डेटा से अलग रखकर)",
+      "HTML इनपुट छिपाकर",
+      "सादे टेक्स्ट में पासवर्ड रखकर",
+      "HTTPS बंद करके"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Prepared statements ensure `' OR 1=1 --` is treated strictly as literal string data rather than executable SQL syntax.",
+    "explanation_hi": "प्रीपेयर्ड स्टेटमेंट उपयोगकर्ता इनपुट को डेटा के रूप में बाइंड करते हैं, न कि निष्पादन योग्य SQL कमांड के रूप में।",
+    "shortcut_en": "IT/Cyber Key: Using Parameterized Queries / Prepared Statements (separating SQL code from untrusted user data).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: पैरामीटराइज्ड क्वेरी / प्रीपेयर्ड स्टेटमेंट्स का उपयोग (SQL कोड को उपयोगकर्ता डेटा से अलग रखकर)।",
+    "formula_text": "Web Security — SQL Injection vs XSS Prevention",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Operating Systems",
+    "topic_name": "Kernel Space vs User Space Trap",
+    "difficulty": "moderate",
+    "question_en": "How does an ordinary user application running in unprivileged \"User Mode\" request privileged disk I/O or network socket operations safely from the OS Kernel?",
+    "question_hi": "कम-विशेषाधिकार वाले \"यूज़र मोड\" में चलने वाला सामान्य प्रोग्राम सुरक्षित रूप से OS कर्नेल से डिस्क I/O या नेटवर्क सेवा कैसे मांगता है?",
+    "options_en": [
+      "By physically unplugging CPU cache chips",
+      "By directly overwriting page tables from JavaScript",
+      "By ignoring hardware memory protection (MMU)",
+      "Via a controlled System Call (software trap switching CPU privilege ring to Kernel Mode)"
+    ],
+    "options_hi": [
+      "CPU कैश निकालकर",
+      "जावास्क्रिप्ट से सीधे पेज टेबल बदलकर",
+      "MMU सुरक्षा अनदेखी कर",
+      "नियंत्रित सिस्टम कॉल (System Call / सॉफ्टवेयर ट्रैप जो CPU को कर्नेल मोड में स्विच करता है) द्वारा"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Dual-mode hardware (User Bit = 1 vs Kernel Bit = 0) prevents buggy user apps from crashing hardware or reading other processes' RAM.",
+    "explanation_hi": "सिस्टम कॉल सुरक्षित गेटवे है जो अस्थायी रूप से कर्नेल मोड में जाकर संवेदनशील I/O या मेमोरी कार्य पूरा करता है।",
+    "shortcut_en": "IT/Cyber Key: Via a controlled System Call (software trap switching CPU privilege ring to Kernel Mode).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: नियंत्रित सिस्टम कॉल (System Call / सॉफ्टवेयर ट्रैप जो CPU को कर्नेल मोड में स्विच करता है) द्वारा।",
+    "formula_text": "Operating Systems — Kernel Space vs User Space Trap",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Excel & Data",
+    "topic_name": "Pivot Table Analytical Role",
+    "difficulty": "moderate",
+    "question_en": "Which interactive spreadsheet tool in Excel lets analysts rapidly group, cross-tabulate, sum, and slice thousands of raw sales rows without writing complex manual formulas?",
+    "question_hi": "MS Excel में कौन सा इंटरैक्टिव टूल बिना जटिल मैनुअल फॉर्मूले लिखे हजारों कच्चे बिक्री रिकॉर्ड का तुरंत सारांश, समूहीकरण और क्रॉस-विश्लेषण करने देता है?",
+    "options_en": [
+      "Macro Recorder only",
+      "PivotTable (and PivotChart)",
+      "Spell Check F7",
+      "WordArt Header"
+    ],
+    "options_hi": [
+      "केवल मैक्रो रिकॉर्डर",
+      "पिवट टेबल (PivotTable)",
+      "स्पेल चेक F7",
+      "वर्डआर्ट हेडर"
+    ],
+    "correct_option": 1,
+    "explanation_en": "PivotTables reorganize flat transaction tables into multi-dimensional summaries by Rows, Columns, Filters, and Values.",
+    "explanation_hi": "पिवट टेबल विशाल डेटासेट को ड्रैग-एंड-ड्रॉप द्वारा श्रेणीवार सारांश व रिपोर्ट में बदलने का सबसे तेज Excel उपकरण है।",
+    "shortcut_en": "IT/Cyber Key: PivotTable (and PivotChart).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: पिवट टेबल (PivotTable)।",
+    "formula_text": "Excel & Data — Pivot Table Analytical Role",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Logic Number Base",
+    "topic_name": "Hexadecimal to Decimal Conversion",
+    "difficulty": "moderate",
+    "question_en": "Convert the Hexadecimal memory offset `2F` (base 16) cleanly into its Decimal (base 10) equivalent.",
+    "question_hi": "हेक्साडेसिमल संख्या `2F` (आधार 16) को इसके दशमलव (आधार 10) समतुल्य में परिवर्तित कीजिए।",
+    "options_en": [
+      "35",
+      "57",
+      "47",
+      "41"
+    ],
+    "options_hi": [
+      "35",
+      "57",
+      "47",
+      "41"
+    ],
+    "correct_option": 2,
+    "explanation_en": "2 × 16¹ + F(15) × 16⁰ = 32 + 15 = 47.",
+    "explanation_hi": "2 × 16¹ + 15 × 16⁰ = 32 + 15 = 47।",
+    "shortcut_en": "IT/Cyber Key: 47.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 47।",
+    "formula_text": "Logic Number Base — Hexadecimal to Decimal Conversion",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Email Protocols",
+    "topic_name": "SMTP vs IMAP Synchronization",
+    "difficulty": "moderate",
+    "question_en": "While SMTP sends outgoing email, why do modern mobile/desktop mail clients (Outlook, Thunderbird) prefer IMAP over POP3 for receiving mail?",
+    "question_hi": "जहाँ SMTP ईमेल भेजने हेतु उपयोग होता है, वहीं आधुनिक ईमेल क्लाइंट ईमेल प्राप्त करने हेतु POP3 के बजाय IMAP को क्यों प्राथमिकता देते हैं?",
+    "options_en": [
+      "IMAP syncs folders, read status, and messages across multiple devices keeping originals on the server (POP3 downloads & often deletes from server)",
+      "IMAP works without any internet or IP address",
+      "POP3 supports 100 GB video streaming natively",
+      "IMAP encrypts postal paper envelopes"
+    ],
+    "options_hi": [
+      "IMAP संदेशों, फ़ोल्डरों और पठित स्थिति को कई उपकरणों में सर्वर पर सुरक्षित रखकर सिंक करता है (POP3 मुख्यतः एक डिवाइस पर डाउनलोड करता है)",
+      "IMAP बिना इंटरनेट काम करता है",
+      "POP3 वीडियो स्ट्रीमिंग करता है",
+      "IMAP कागजी लिफाफे एन्क्रिप्ट करता है"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Two-way server sync is why reading an email on your phone via IMAP immediately shows it read on your laptop.",
+    "explanation_hi": "IMAP सर्वर के साथ द्वि-दिशात्मक सिंक बनाए रखता है, जिससे फोन और लैपटॉप दोनों पर एक जैसा इनबॉक्स दिखता है।",
+    "shortcut_en": "IT/Cyber Key: IMAP syncs folders, read status, and messages across multiple devices keeping originals on the server (POP3 downloads & often deletes from server).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: IMAP संदेशों, फ़ोल्डरों और पठित स्थिति को कई उपकरणों में सर्वर पर सुरक्षित रखकर सिंक करता है (POP3 मुख्यतः एक डिवाइस पर डाउनलोड करता है)।",
+    "formula_text": "Email Protocols — SMTP vs IMAP Synchronization",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Cyber Hygiene",
+    "topic_name": "Two-Factor MFA Authentication",
+    "difficulty": "moderate",
+    "question_en": "Multi-Factor Authentication (MFA / 2FA) significantly hardens login security because it combines credentials from AT LEAST TWO independent categories among:",
+    "question_hi": "मल्टी-फैक्टर प्रमाणीकरण (MFA / 2FA) लॉगिन सुरक्षा को अत्यधिक मजबूत कैसे बनाता है?",
+    "options_en": [
+      "Asking the user's exact password twice in two boxes",
+      "Changing browser zoom to 200%",
+      "Saving passwords in browser bookmarks",
+      "Something you KNOW (password), something you HAVE (phone OTP/hardware key), and something you ARE (biometrics)"
+    ],
+    "options_hi": [
+      "एक ही पासवर्ड दो बार पूछकर",
+      "ब्राउज़र ज़ूम बढ़ाकर",
+      "बुकमार्क में पासवर्ड सहेजकर",
+      "जो आप जानते हैं (पासवर्ड), जो आपके पास है (फ़ोन OTP/टोकन) और जो आप स्वयं हैं (बायोमेट्रिक) — इनमें से कम से कम दो अलग श्रेणियों को मिलाकर"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Even if a phishing leak compromises a password (\"know\"), attackers still lack the physical authenticator token or fingerprint (\"have/are\").",
+    "explanation_hi": "पासवर्ड चोरी होने पर भी हमलावर के पास भौतिक टोकन/OTP या बायोमेट्रिक न होने से खाता सुरक्षित रहता है।",
+    "shortcut_en": "IT/Cyber Key: Something you KNOW (password), something you HAVE (phone OTP/hardware key), and something you ARE (biometrics).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: जो आप जानते हैं (पासवर्ड), जो आपके पास है (फ़ोन OTP/टोकन) और जो आप स्वयं हैं (बायोमेट्रिक) — इनमें से कम से कम दो अलग श्रेणियों को मिलाकर।",
+    "formula_text": "Cyber Hygiene — Two-Factor MFA Authentication",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "HTML & Web Tech",
+    "topic_name": "DNS Resolution Root to TLD",
+    "difficulty": "moderate",
+    "question_en": "What is the core function of the Domain Name System (DNS) — often called the Internet's phonebook?",
+    "question_hi": "इंटरनेट की \"फ़ोनबुक\" कहे जाने वाले डोमेन नेम सिस्टम (DNS) का मुख्य कार्य क्या है?",
+    "options_en": [
+      "Translates human-readable domain names (like reemock.in) into machine-routable IP addresses",
+      "Compresses PNG photos inside web browsers",
+      "Provides free Wi-Fi bandwidth via satellites",
+      "Generates CSS Flexbox grid layouts"
+    ],
+    "options_hi": [
+      "मनुष्य द्वारा पठनीय डोमेन नाम (जैसे reemock.in) का मशीन-योग्य IP पते में अनुवाद करना",
+      "PNG फ़ोटो संपीड़ित करना",
+      "उपग्रह से मुफ्त Wi-Fi देना",
+      "CSS लेआउट बनाना"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Recursive DNS resolvers query Root (.) -> Top-Level Domain (.in/.com) -> Authoritative nameserver and cache TTL records.",
+    "explanation_hi": "DNS पदानुक्रमित ढंग से डोमेन नाम को IP पते में बदलता है ताकि ब्राउज़र सही वेब सर्वर से जुड़ सके।",
+    "shortcut_en": "IT/Cyber Key: Translates human-readable domain names (like reemock.in) into machine-routable IP addresses.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: मनुष्य द्वारा पठनीय डोमेन नाम (जैसे reemock.in) का मशीन-योग्य IP पते में अनुवाद करना।",
+    "formula_text": "HTML & Web Tech — DNS Resolution Root to TLD",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "AI Fundamentals",
+    "topic_name": "LLM Hallucination & RAG Fix",
+    "difficulty": "moderate",
+    "question_en": "In Generative AI Large Language Models (LLMs), what does \"Hallucination\" refer to, and how does RAG (Retrieval-Augmented Generation) mitigate it?",
+    "question_hi": "जनरेटिव AI (LLMs) में \"हैलुसिनेशन\" (Hallucination) क्या है और RAG (Retrieval-Augmented Generation) इसे कैसे कम करता है?",
+    "options_en": [
+      "Hallucination improves CPU clock speed by 50%",
+      "Hallucination is fluent yet factually fabricated output; RAG grounds responses in retrieved verified documents before answering",
+      "RAG wipes all database indexes clean",
+      "LLMs hallucinate only during GPU sleep mode"
+    ],
+    "options_hi": [
+      "हैलुसिनेशन CPU गति बढ़ाता है",
+      "हैलुसिनेशन आत्मविश्वास के साथ गलत/काल्पनिक तथ्य बनाना है; RAG उत्तर देने से पहले सत्यापित दस्तावेजों से संदर्भ तथ्य जोड़ता है",
+      "RAG सभी इंडेक्स मिटा देता है",
+      "केवल स्लीप मोड में होता है"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Next-token probabilistic models optimize linguistic fluency without built-in truth lookup unless anchored via RAG citations.",
+    "explanation_hi": "LLM संभाव्य अगले शब्द का अनुमान लगाते हैं जिससे कभी-कभी भ्रामक तथ्य बन जाते हैं; RAG वास्तविक दस्तावेज़ खोजकर सटीकता सुनिश्चित करता है।",
+    "shortcut_en": "IT/Cyber Key: Hallucination is fluent yet factually fabricated output; RAG grounds responses in retrieved verified documents before answering.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: हैलुसिनेशन आत्मविश्वास के साथ गलत/काल्पनिक तथ्य बनाना है; RAG उत्तर देने से पहले सत्यापित दस्तावेजों से संदर्भ तथ्य जोड़ता है।",
+    "formula_text": "AI Fundamentals — LLM Hallucination & RAG Fix",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "OS Deadlock",
+    "topic_name": "Coffman Four Deadlock Conditions",
+    "difficulty": "moderate",
+    "question_en": "Which four simultaneous Coffman conditions MUST all hold for a resource deadlock to arise inside an Operating System?",
+    "question_hi": "किसी ऑपरेटिंग सिस्टम में डेडलॉक (Deadlock) उत्पन्न होने के लिए किन चार कॉफमैन (Coffman) शर्तों का एक साथ सत्य होना आवश्यक है?",
+    "options_en": [
+      "Starvation, Paging, Spooling, and Pipelining",
+      "Booting, Hashing, Compiling, and Swapping",
+      "Mutual Exclusion, Hold and Wait, No Preemption, and Circular Wait",
+      "FIFO, LRU, Optimal, and Belady"
+    ],
+    "options_hi": [
+      "स्टार्वेशन, पेजिंग, स्पूलिंग, पाइपलाइनिंग",
+      "बूटिंग, हैशिंग, कंपाइलिंग",
+      "परस्पर अपवर्जन (Mutual Exclusion), होल्ड एंड वेट, नो प्रिएम्प्शन और सर्कुलर वेट",
+      "FIFO, LRU, ऑप्टिमल"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Breaking even ONE of these four necessary conditions (commonly ordering resources linearly to break Circular Wait) guarantees deadlock prevention.",
+    "explanation_hi": "इन चार में से किसी एक शर्त को भी तोड़ देने से (जैसे संसाधनों का क्रमिक आवंटन कर सर्कुलर वेट रोकना) डेडलॉक नहीं हो सकता।",
+    "shortcut_en": "IT/Cyber Key: Mutual Exclusion, Hold and Wait, No Preemption, and Circular Wait.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: परस्पर अपवर्जन (Mutual Exclusion), होल्ड एंड वेट, नो प्रिएम्प्शन और सर्कुलर वेट।",
+    "formula_text": "OS Deadlock — Coffman Four Deadlock Conditions",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Excel Functions",
+    "topic_name": "Logical IF Nested Formula",
+    "difficulty": "moderate",
+    "question_en": "What value does the Excel formula `=IF(AND(45>=40, 82<80), \"Pass\", \"Review\")` evaluate to cleanly?",
+    "question_hi": "Excel सूत्र `=IF(AND(45>=40, 82<80), \"Pass\", \"Review\")` का परिणाम क्या होगा?",
+    "options_en": [
+      "Pass",
+      "#VALUE! error",
+      "TRUE",
+      "Review"
+    ],
+    "options_hi": [
+      "Pass",
+      "#VALUE! त्रुटि",
+      "TRUE",
+      "Review"
+    ],
+    "correct_option": 3,
+    "explanation_en": "45>=40 is TRUE, while 82<80 is FALSE. AND(TRUE, FALSE) evaluates to FALSE -> IF returns the false branch \"Review\".",
+    "explanation_hi": "AND(TRUE, FALSE) का मान FALSE होता है, अतः IF सूत्र दूसरा विकल्प \"Review\" लौटाता है।",
+    "shortcut_en": "IT/Cyber Key: Review.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: Review।",
+    "formula_text": "Excel Functions — Logical IF Nested Formula",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Network Topologies",
+    "topic_name": "Full Mesh Cable Formula",
+    "difficulty": "moderate",
+    "question_en": "How many physical duplex point-to-point cable links are required to connect 10 servers in a FULL Mesh network topology?",
+    "question_hi": "10 सर्वरों को पूर्ण मेश (Full Mesh) नेटवर्क टोपोलॉजी में जोड़ने के लिए कितने डुप्लेक्स पॉइंट-टू-पॉइंट केबल लिंक की आवश्यकता होगी?",
+    "options_en": [
+      "10 links",
+      "45 links",
+      "90 links",
+      "20 links"
+    ],
+    "options_hi": [
+      "10 लिंक",
+      "45 लिंक",
+      "90 लिंक",
+      "20 लिंक"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Full mesh links = n(n - 1)/2 = (10 × 9)/2 = 45 links (fault-tolerant yet expensive to wire).",
+    "explanation_hi": "पूर्ण मेश में लिंक = n(n-1)/2 = (10 × 9)/2 = 45 लिंक।",
+    "shortcut_en": "IT/Cyber Key: 45 links.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 45 लिंक।",
+    "formula_text": "Network Topologies — Full Mesh Cable Formula",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Malware Types",
+    "topic_name": "Zero-Day Vulnerability Meaning",
+    "difficulty": "moderate",
+    "question_en": "In cybersecurity incident briefings, what precisely defines a \"Zero-Day Vulnerability\"?",
+    "question_hi": "साइबर सुरक्षा में \"ज़ीरो-डे भेद्यता\" (Zero-Day Vulnerability) किसे कहा जाता है?",
+    "options_en": [
+      "A newly discovered software flaw unknown to the vendor for which ZERO official patch exists yet when exploited",
+      "A virus released strictly on Jan 1 midnight",
+      "A harmless bug fixed 10 years ago",
+      "Deleting backup folders on Day 0"
+    ],
+    "options_hi": [
+      "एक ऐसा नया सॉफ्टवेयर दोष जिसकी जानकारी अभी विक्रेता को भी नहीं है और जिसके लिए कोई आधिकारिक पैच (Patch) उपलब्ध नहीं है",
+      "1 जनवरी की रात को बना वायरस",
+      "10 साल पहले ठीक की गई त्रुटि",
+      "बैकअप डिलीट करना"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Hackers racing ahead of software vendors give defenders \"zero days\" of advance patch protection.",
+    "explanation_hi": "विक्रेता के पास सुधार पैच जारी करने के लिए \"शून्य दिन\" उपलब्ध होने के कारण इसे ज़ीरो-डे भेद्यता कहते हैं।",
+    "shortcut_en": "IT/Cyber Key: A newly discovered software flaw unknown to the vendor for which ZERO official patch exists yet when exploited.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: एक ऐसा नया सॉफ्टवेयर दोष जिसकी जानकारी अभी विक्रेता को भी नहीं है और जिसके लिए कोई आधिकारिक पैच (Patch) उपलब्ध नहीं है।",
+    "formula_text": "Malware Types — Zero-Day Vulnerability Meaning",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Unix/Linux",
+    "topic_name": "Chmod 755 Octal Permissions",
+    "difficulty": "moderate",
+    "question_en": "In Linux/UNIX file security, executing `chmod 755 script.sh` assigns which exact permissions to Owner, Group, and Others?",
+    "question_hi": "Linux/UNIX में कमांड `chmod 755 script.sh` स्वामी (Owner), समूह (Group) और अन्य (Others) को क्रमशः कौन से अधिकार देती है?",
+    "options_en": [
+      "Owner: Read only; Group: Full control; Others: Write only",
+      "All users get Full Read+Write+Execute",
+      "Owner: Read+Write+Execute (rwx); Group: Read+Execute (r-x); Others: Read+Execute (r-x)",
+      "Locks the file completely (000)"
+    ],
+    "options_hi": [
+      "स्वामी केवल पढ़े; समूह पूरा नियंत्रण",
+      "सभी को rwx",
+      "स्वामी: rwx (7); समूह: r-x (5); अन्य: r-x (5)",
+      "फाइल पूर्णतः लॉक"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Bit values: Read=4, Write=2, Execute=1. Hence 7 = 4+2+1 (rwx) and 5 = 4+0+1 (r-x).",
+    "explanation_hi": "बाइनरी मान: Read=4, Write=2, Execute=1 => 7 (rwx) और 5 (r-x)।",
+    "shortcut_en": "IT/Cyber Key: Owner: Read+Write+Execute (rwx); Group: Read+Execute (r-x); Others: Read+Execute (r-x).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: स्वामी: rwx (7); समूह: r-x (5); अन्य: r-x (5)।",
+    "formula_text": "Unix/Linux — Chmod 755 Octal Permissions",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Printers & Peripherals",
+    "topic_name": "Laser vs Inkjet Technology",
+    "difficulty": "moderate",
+    "question_en": "What key consumable imaging difference distinguishes an office Laser Printer from an Inkjet Printer?",
+    "question_hi": "कार्यालयीन लेज़र प्रिंटर और इंकजेट प्रिंटर की छपाई तकनीक में मुख्य अंतर क्या है?",
+    "options_en": [
+      "Laser punches holes in thermal carbon ribbons",
+      "Inkjet melts solid metal wire",
+      "Laser cannot print black-and-white text",
+      "Laser uses electrostatic charge on a drum, dry toner powder, and heated fuser rollers; Inkjet sprays liquid ink micro-droplets"
+    ],
+    "options_hi": [
+      "लेज़र कार्बन रिबन छेदता है",
+      "इंकजेट धातु पिघलाता है",
+      "लेज़र काला-सफेद नहीं छाप सकता",
+      "लेज़र प्रिंटर ड्रम पर स्थैतिक आवेश, सूखे टोनर पाउडर व फ्यूज़र का उपयोग करता है; इंकजेट तरल स्याही की सूक्ष्म बूंदें छिड़कता है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Laser printers excel at crisp, water-resistant, low cost-per-page office text; inkjet excels at vivid photo gradients.",
+    "explanation_hi": "लेज़र प्रिंटर में सूखा टोनर (Dry toner) ताप से कागज पर चिपकाया जाता है, जिससे तेज और पानी-प्रतिरोधी टेक्स्ट छपता है।",
+    "shortcut_en": "IT/Cyber Key: Laser uses electrostatic charge on a drum, dry toner powder, and heated fuser rollers; Inkjet sprays liquid ink micro-droplets.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: लेज़र प्रिंटर ड्रम पर स्थैतिक आवेश, सूखे टोनर पाउडर व फ्यूज़र का उपयोग करता है; इंकजेट तरल स्याही की सूक्ष्म बूंदें छिड़कता है।",
+    "formula_text": "Printers & Peripherals — Laser vs Inkjet Technology",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Quantum Basics",
+    "topic_name": "Qubit Superposition vs Classical Bit",
+    "difficulty": "moderate",
+    "question_en": "How does a quantum computer's \"Qubit\" fundamentally differ in state representation from a classical transistor bit (0 or 1)?",
+    "question_hi": "क्वांटम कंप्यूटर का \"क्यूबिट\" (Qubit) पारंपरिक बाइनरी बिट (0 या 1) से किस मूल गुण के कारण भिन्न होता है?",
+    "options_en": [
+      "A qubit operates strictly on 5V AC wall mains",
+      "A qubit exists in a coherent linear Superposition of |0> and |1> states simultaneously until measured",
+      "Qubits store data exclusively on magnetic cassette tape",
+      "Superposition means storing only integer 2"
+    ],
+    "options_hi": [
+      "5V AC बिजली पर चलता है",
+      "मापन किए जाने तक क्यूबिट सुपरपोज़िशन के कारण एक साथ |0> और |1> दोनों अवस्थाओं के रैखिक संयोजन में रह सकता है",
+      "मैग्नेटिक टेप पर डेटा रखता है",
+      "केवल पूर्णांक 2 रखता है"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Combined with quantum entanglement, n entangled qubits represent 2^n state amplitudes concurrently (India launched National Quantum Mission in 2023).",
+    "explanation_hi": "सुपरपोज़िशन और एंटैंगलमेंट के कारण n क्यूबिट 2^n अवस्थाओं का समानांतर मूल्यांकन करने में सक्षम होते हैं।",
+    "shortcut_en": "IT/Cyber Key: A qubit exists in a coherent linear Superposition of |0> and |1> states simultaneously until measured.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: मापन किए जाने तक क्यूबिट सुपरपोज़िशन के कारण एक साथ |0> और |1> दोनों अवस्थाओं के रैखिक संयोजन में रह सकता है।",
+    "formula_text": "Quantum Basics — Qubit Superposition vs Classical Bit",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Word Processing",
+    "topic_name": "Mail Merge Data Source Purpose",
+    "difficulty": "moderate",
+    "question_en": "Which Microsoft Word feature combines one standard template letter/admit-card with a structured Excel/CSV recipient list to automatically generate hundreds of personalized documents?",
+    "question_hi": "MS Word की कौन सी सुविधा एक मुख्य टेम्पलेट पत्र/एडमिट कार्ड को Excel/CSV सूची से जोड़कर सैकड़ों व्यक्तिगत दस्तावेज एक साथ बना देती है?",
+    "options_en": [
+      "Mail Merge",
+      "Track Changes",
+      "Thesaurus Lookup",
+      "Drop Cap"
+    ],
+    "options_hi": [
+      "मेल मर्ज (Mail Merge)",
+      "ट्रैक चेंजेस",
+      "थिसॉरस",
+      "ड्रॉप कैप"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Mail Merge binds Two files: Main Document (layout + merge fields) and Data Source (rows of names/roll numbers).",
+    "explanation_hi": "मेल मर्ज मुख्य दस्तावेज़ (टेम्पलेट) और डेटा स्रोत (Excel तालिका) को मिलाकर व्यक्तिगत पत्र/प्रमाणपत्र तुरंत तैयार करता है।",
+    "shortcut_en": "IT/Cyber Key: Mail Merge.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: मेल मर्ज (Mail Merge)।",
+    "formula_text": "Word Processing — Mail Merge Data Source Purpose",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Character Encoding",
+    "topic_name": "ASCII 7-Bit vs UTF-8 Hindi Support",
+    "difficulty": "moderate",
+    "question_en": "Why does the modern Web and SQL databases default to UTF-8 Unicode encoding rather than legacy 7-bit ASCII?",
+    "question_hi": "आधुनिक वेबसाइटें और डेटाबेस पुराने 7-बिट ASCII के बजाय UTF-8 यूनिकोड एन्कोडिंग को डिफ़ॉल्ट रूप से क्यों अपनाते हैं?",
+    "options_en": [
+      "UTF-8 compresses MP3 songs automatically inside text",
+      "ASCII requires 64 bytes per letter",
+      "UTF-8 blocks all punctuation symbols",
+      "ASCII encodes only 128 English/control chars, whereas UTF-8 covers every world script (Devanagari/Hindi, Tamil, emojis) backward-compatibly with ASCII"
+    ],
+    "options_hi": [
+      "UTF-8 टेक्स्ट में MP3 जोड़ता है",
+      "ASCII 64 बाइट लेता है",
+      "UTF-8 विराम चिह्न रोकता है",
+      "ASCII केवल 128 अंग्रेजी वर्ण समेटता है, जबकि UTF-8 हिंदी (देवनागरी), सभी वैश्विक लिपियों व इमोजी को ASCII-अनुकूल ढंग से सहेजता है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "UTF-8 uses 1 byte for English ASCII (preserving compact payload) and 2–4 bytes for Devanagari (U+0900–U+097F), Arabic, CJK, and emojis.",
+    "explanation_hi": "UTF-8 में अंग्रेजी 1 बाइट में और देवनागरी हिंदी जैसे वैश्विक अक्षर 3 बाइट्स में बिना किसी त्रुटि के प्रदर्शित होते हैं।",
+    "shortcut_en": "IT/Cyber Key: ASCII encodes only 128 English/control chars, whereas UTF-8 covers every world script (Devanagari/Hindi, Tamil, emojis) backward-compatibly with ASCII.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: ASCII केवल 128 अंग्रेजी वर्ण समेटता है, जबकि UTF-8 हिंदी (देवनागरी), सभी वैश्विक लिपियों व इमोजी को ASCII-अनुकूल ढंग से सहेजता है।",
+    "formula_text": "Character Encoding — ASCII 7-Bit vs UTF-8 Hindi Support",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Virtualization",
+    "topic_name": "Container Docker vs Virtual Machine",
+    "difficulty": "moderate",
+    "question_en": "Why do application containers (like Docker) boot in milliseconds and consume much less RAM than full Hypervisor Virtual Machines (VMs)?",
+    "question_hi": "हल्के एप्लिकेशन कंटेनर (जैसे Docker) पूर्ण वर्चुअल मशीन (VM) की तुलना में मिलीसेकंड में क्यों चालू हो जाते हैं और बहुत कम RAM लेते हैं?",
+    "options_en": [
+      "Containers contain zero CPU instructions",
+      "Containers share the host machine's OS Kernel (isolating processes via namespaces/cgroups), whereas each VM boots an entire separate guest OS",
+      "VMs cannot run Linux software",
+      "Docker installs extra physical RAM chips remotely"
+    ],
+    "options_hi": [
+      "कंटेनर में CPU निर्देश नहीं होते",
+      "कंटेनर मेजबान (Host) OS कर्नेल को साझा करते हैं, जबकि प्रत्येक VM को अपना अलग संपूर्ण गेस्ट ऑपरेटिंग सिस्टम बूट करना पड़ता है",
+      "VM Linux नहीं चला सकता",
+      "Docker अतिरिक्त भौतिक RAM जोड़ता है"
+    ],
+    "correct_option": 1,
+    "explanation_en": "OS-level virtualization (cgroups + namespaces) eliminates heavy guest OS duplication while maintaining clean deployment isolation.",
+    "explanation_hi": "कंटेनर होस्ट कर्नेल साझा करते हुए प्रक्रियाओं को अलग रखते हैं, इसलिए अतिरिक्त OS कर्नेल और वर्चुअल हार्डवेयर का बोझ नहीं रहता।",
+    "shortcut_en": "IT/Cyber Key: Containers share the host machine's OS Kernel (isolating processes via namespaces/cgroups), whereas each VM boots an entire separate guest OS.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: कंटेनर मेजबान (Host) OS कर्नेल को साझा करते हैं, जबकि प्रत्येक VM को अपना अलग संपूर्ण गेस्ट ऑपरेटिंग सिस्टम बूट करना पड़ता है।",
+    "formula_text": "Virtualization — Container Docker vs Virtual Machine",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Search & SEO",
+    "topic_name": "Web Crawler vs Search Index",
+    "difficulty": "moderate",
+    "question_en": "In search engine architecture (Google/Bing), what happens during the \"Crawling\" stage prior to \"Indexing\" and \"Ranking\"?",
+    "question_hi": "सर्च इंजन (जैसे Google) की कार्यप्रणाली में \"इंडेक्सिंग\" और \"रैंकिंग\" से पहले \"क्रॉलिंग\" (Crawling) चरण में क्या होता है?",
+    "options_en": [
+      "Users manually mail hard disks to data centers",
+      "Servers delete older URLs every midnight",
+      "Automated bot spiders follow hyperlinks (respecting robots.txt & sitemaps) to fetch updated HTML page content",
+      "Browser cookies generate paid ads"
+    ],
+    "options_hi": [
+      "उपयोगकर्ता हार्ड डिस्क भेजते हैं",
+      "सर्वर पुराने URL मिटाते हैं",
+      "स्वचालित वेब बॉट (स्पाइडर) हाइपरलिंक का अनुसरण करते हुए नई व अपडेटेड वेबपेज सामग्री प्राप्त करते हैं",
+      "ब्राउज़र कुकी विज्ञापन बनाती है"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Order: Crawl (discover & fetch) -> Parse & Index (inverted keyword store) -> Query Rank (relevance, authority, Core Web Vitals).",
+    "explanation_hi": "सर्च इंजन क्रम: क्रॉलिंग (बॉट द्वारा पेज खोजना) -> इंडेक्सिंग (डेटाबेस में व्यवस्थित करना) -> रैंकिंग (उपयोगी उत्तर दिखाना)।",
+    "shortcut_en": "IT/Cyber Key: Automated bot spiders follow hyperlinks (respecting robots.txt & sitemaps) to fetch updated HTML page content.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: स्वचालित वेब बॉट (स्पाइडर) हाइपरलिंक का अनुसरण करते हुए नई व अपडेटेड वेबपेज सामग्री प्राप्त करते हैं।",
+    "formula_text": "Search & SEO — Web Crawler vs Search Index",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Git & Dev Basics",
+    "topic_name": "Version Control Git Commit vs Push",
+    "difficulty": "moderate",
+    "question_en": "In distributed version control (Git), what is the practical difference between running `git commit` versus `git push`?",
+    "question_hi": "डिस्ट्रीब्यूटेड वर्जन कंट्रोल सिस्टम (Git) में `git commit` और `git push` के बीच क्या व्यावहारिक अंतर है?",
+    "options_en": [
+      "`git commit` records staged snapshot permanently in your LOCAL repository; `git push` uploads local commits to a REMOTE server (GitHub/GitLab)",
+      "`git commit` deletes GitHub account permanently",
+      "Both perform identical cloud deletion",
+      "`git push` formats the hard drive partition"
+    ],
+    "options_hi": [
+      "`git commit` बदलावों को केवल आपकी स्थानीय (Local) रिपॉजिटरी में सहेजता है; `git push` उन्हें रिमोट सर्वर (GitHub) पर भेजता है",
+      "`git commit` GitHub खाता हटाता है",
+      "दोनों समान हैं",
+      "`git push` डिस्क फॉर्मेट करता है"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Because Git is distributed, developers commit offline reliably and push/pull commits over HTTPS/SSH when synced.",
+    "explanation_hi": "Git एक वितरित प्रणाली है: `commit` स्थानीय इतिहास बनाता है और `push` इसे साझा रिमोट रिपॉजिटरी में भेजता है।",
+    "shortcut_en": "IT/Cyber Key: `git commit` records staged snapshot permanently in your LOCAL repository; `git push` uploads local commits to a REMOTE server (GitHub/GitLab).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: `git commit` बदलावों को केवल आपकी स्थानीय (Local) रिपॉजिटरी में सहेजता है; `git push` उन्हें रिमोट सर्वर (GitHub) पर भेजता है।",
+    "formula_text": "Git & Dev Basics — Version Control Git Commit vs Push",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Network Math",
+    "topic_name": "Ethernet Minimum Frame & CSMA/CD",
+    "difficulty": "hard",
+    "question_en": "In classic IEEE 802.3 Ethernet CSMA/CD networks with round-trip propagation delay 2·Tp = 51.2 μs at 10 Mbps bandwidth, why is the minimum Ethernet frame size set at 64 bytes (512 bits)?",
+    "question_hi": "10 Mbps क्लासिक IEEE 802.3 ईथरनेट (CSMA/CD) में यदि राउंड-ट्रिप प्रसार समय 51.2 μs हो, तो न्यूनतम ईथरनेट फ्रेम आकार 64 बाइट्स (512 बिट्स) क्यों रखा गया है?",
+    "options_en": [
+      "Because 64 ASCII bytes fit a floppy disk sector",
+      "To force every email below 64 letters",
+      "So transmission time Tt (>= 2·Tp = 512 bits / 10 Mbps = 51.2 μs) ensures the sender is STILL transmitting if a worst-case collision signal returns",
+      "Because TCP ports end at 64"
+    ],
+    "options_hi": [
+      "64 बाइट्स फ्लॉपी सेक्टर के बराबर हैं",
+      "हर ईमेल 64 अक्षर से छोटा रखने हेतु",
+      "ताकि प्रेषक का प्रसारण समय (Tt >= 2·Tp = 51.2 μs) इतना लंबा रहे कि सबसे दूर की टक्कर (Collision) की सूचना फ्रेम खत्म होने से पहले वापस मिल जाए",
+      "TCP पोर्ट 64 पर समाप्त होते हैं"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Minimum frame size = Bandwidth × 2·Tp = 10⁷ bps × 51.2×10⁻⁶ s = 512 bits = 64 bytes.",
+    "explanation_hi": "न्यूनतम फ्रेम लंबाई = बैंडविड्थ × RTT = 10 Mbps × 51.2 μs = 512 बिट्स = 64 बाइट्स; इससे टकराव की सटीक पहचान संभव होती है।",
+    "shortcut_en": "IT/Cyber Key: So transmission time Tt (>= 2·Tp = 512 bits / 10 Mbps = 51.2 μs) ensures the sender is STILL transmitting if a worst-case collision signal returns.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: ताकि प्रेषक का प्रसारण समय (Tt >= 2·Tp = 51.2 μs) इतना लंबा रहे कि सबसे दूर की टक्कर (Collision) की सूचना फ्रेम खत्म होने से पहले वापस मिल जाए।",
+    "formula_text": "Network Math — Ethernet Minimum Frame & CSMA/CD",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Digital Signatures",
+    "topic_name": "Hash + Sender Private Key Signing",
+    "difficulty": "hard",
+    "question_en": "Under India's IT Act 2000 & PKI standards, how does a sender create a legally verifiable Digital Signature on an electronic PDF contract?",
+    "question_hi": "IT अधिनियम 2000 और PKI मानकों के तहत कोई प्रेषक किसी इलेक्ट्रॉनिक PDF दस्तावेज पर सत्यापन योग्य \"डिजिटल हस्ताक्षर\" (Digital Signature) कैसे बनाता है?",
+    "options_en": [
+      "Scans a handwritten pen ink JPEG onto page 1",
+      "Encrypts the entire 50 MB PDF with receiver's public key alone without hashing",
+      "Computes a cryptographic Hash (e.g., SHA-256) of the document and encrypts that digest using the SENDER's Private Key",
+      "Sends plain password inside document footer"
+    ],
+    "options_hi": [
+      "पेन के हस्ताक्षर का JPEG चिपकाकर",
+      "बिना हैशिंग पूरे PDF को रिसीवर की पब्लिक की से लॉक कर",
+      "दस्तावेज का क्रिप्टोग्राफिक हैश (SHA-256) निकालकर उसे प्रेषक की अपनी प्राइवेट की (Private Key) से साइन/एन्क्रिप्ट करके",
+      "फुटर में पासवर्ड लिखकर"
+    ],
+    "correct_option": 2,
+    "explanation_en": "The recipient verifies Integrity & Non-Repudiation by decrypting the signature with the Sender's Public Key and matching it against their freshly computed SHA-256 hash.",
+    "explanation_hi": "प्राप्तकर्ता प्रेषक की पब्लिक की से हैश निकालकर दस्तावेज के नए हैश से मिलान करता है — इससे पहचान, अखंडता और अस्वीकार न करने की गारंटी मिलती है।",
+    "shortcut_en": "IT/Cyber Key: Computes a cryptographic Hash (e.g., SHA-256) of the document and encrypts that digest using the SENDER's Private Key.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: दस्तावेज का क्रिप्टोग्राफिक हैश (SHA-256) निकालकर उसे प्रेषक की अपनी प्राइवेट की (Private Key) से साइन/एन्क्रिप्ट करके।",
+    "formula_text": "Digital Signatures — Hash + Sender Private Key Signing",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Firewall & NAT",
+    "topic_name": "Stateful Inspection vs Stateless Packet",
+    "difficulty": "hard",
+    "question_en": "How does a modern Stateful Inspection Firewall offer substantially stronger protection than an older Stateless Packet Filter?",
+    "question_hi": "एक आधुनिक \"स्टेटफुल इंस्पेक्शन फ़ायरवॉल\" (Stateful Firewall) पुराने स्टेटलेस पैकेट फ़िल्टर की तुलना में अधिक सुरक्षित क्यों होता है?",
+    "options_en": [
+      "Maintains a dynamic connection state table tracking active TCP handshakes/sessions and drops unsolicited incoming packets not tied to valid sessions",
+      "Reads only Ethernet MAC vendor prefixes without IP rules",
+      "Forces all websites onto port 23 Telnet",
+      "Replaces TLS certificates with plaintext HTML"
+    ],
+    "options_hi": [
+      "यह सक्रिय कनेक्शनों और TCP सत्रों की स्टेट टेबल रखता है तथा बिना वैध प्रारंभिक सत्र के आने वाले अनचाहे बाहरी पैकेटों को तुरंत रोकता है",
+      "केवल MAC उपसर्ग पढ़ता है",
+      "सभी वेबसाइटों को पोर्ट 23 पर लाता है",
+      "TLS हटाकर प्लेनटेक्स्ट लगाता है"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Stateless filters inspect isolated headers packet-by-packet blindly; stateful firewalls understand connection lifecycle context.",
+    "explanation_hi": "स्टेटफुल फ़ायरवॉल पूरे TCP सत्र की स्थिति को ट्रैक करता है, जबकि स्टेटलेस फ़ायरवॉल केवल हर पैकेट के हेडर को अलग-अलग देखता है।",
+    "shortcut_en": "IT/Cyber Key: Maintains a dynamic connection state table tracking active TCP handshakes/sessions and drops unsolicited incoming packets not tied to valid sessions.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: यह सक्रिय कनेक्शनों और TCP सत्रों की स्टेट टेबल रखता है तथा बिना वैध प्रारंभिक सत्र के आने वाले अनचाहे बाहरी पैकेटों को तुरंत रोकता है।",
+    "formula_text": "Firewall & NAT — Stateful Inspection vs Stateless Packet",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "RAID Storage",
+    "topic_name": "RAID 5 Parity Overhead Formula",
+    "difficulty": "hard",
+    "question_en": "In an enterprise storage server configured with 5 identical 2 TB hard drives under RAID 5 (Distributed Block-Level Striping with Single Parity), what is the net usable storage capacity and fault tolerance?",
+    "question_hi": "2 TB की 5 समान हार्ड ड्राइव से बने RAID 5 (वितरित समता/Parity सहित स्ट्राइपिंग) सर्वर में कुल उपयोग योग्य भंडारण क्षमता और सहनशीलता कितनी होगी?",
+    "options_en": [
+      "10 TB usable; survives 2 drives failing",
+      "8 TB usable capacity; survives ANY 1 single drive failure",
+      "5 TB usable (mirroring); survives 3 failures",
+      "2 TB usable; zero fault tolerance"
+    ],
+    "options_hi": [
+      "10 TB क्षमता; 2 विफलता",
+      "8 TB उपयोग योग्य क्षमता; किसी भी 1 ड्राइव की विफलता को सहन कर सकता है",
+      "5 TB क्षमता",
+      "2 TB क्षमता; कोई सुरक्षा नहीं"
+    ],
+    "correct_option": 1,
+    "explanation_en": "RAID 5 reserves equivalent capacity of 1 drive across all N disks for parity: Usable = (N - 1) × Disk Size = (5 - 1) × 2 TB = 8 TB.",
+    "explanation_hi": "RAID 5 में (N - 1) ड्राइव की क्षमता डेटा हेतु और 1 ड्राइव के बराबर क्षमता वितरित समता (Parity) हेतु लगती है => (5-1)×2 = 8 TB।",
+    "shortcut_en": "IT/Cyber Key: 8 TB usable capacity; survives ANY 1 single drive failure.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 8 TB उपयोग योग्य क्षमता; किसी भी 1 ड्राइव की विफलता को सहन कर सकता है।",
+    "formula_text": "RAID Storage — RAID 5 Parity Overhead Formula",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "DNS & BGP Security",
+    "topic_name": "DNSSEC vs BGP Hijack Role",
+    "difficulty": "hard",
+    "question_en": "What distinct Internet-infrastructure threat does DNSSEC protect against that standard unauthenticated UDP DNS queries remain vulnerable to?",
+    "question_hi": "इंटरनेट अवसंरचना में DNSSEC (DNS Security Extensions) किस बड़े खतरे से सुरक्षा प्रदान करता है जिसके प्रति सामान्य UDP DNS क्वेरी असुरक्षित रहती हैं?",
+    "options_en": [
+      "Zero-day hardware RAM overheating",
+      "Phishing SMS text typos visually",
+      "Local Wi-Fi router battery drain",
+      "DNS Cache Poisoning / Spoofed DNS responses (cryptographically signing DNS records so forged IP answers fail validation)"
+    ],
+    "options_hi": [
+      "RAM ओवरहीटिंग",
+      "SMS वर्तनी त्रुटि",
+      "राउटर बैटरी खपत",
+      "DNS कैश पॉइज़निंग / नकली DNS उत्तर (DNS रिकॉर्ड पर क्रिप्टोग्राफिक हस्ताक्षर कर जाली IP उत्तरों को अस्वीकार करता है)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Remember: DNSSEC authenticates DNS lookup integrity (stopping redirects to bogus IPs), while TLS/HTTPS encrypts data once connected.",
+    "explanation_hi": "DNSSEC क्रिप्टोग्राफिक हस्ताक्षर से सुनिश्चित करता है कि डोमेन नाम के बदले आपको सही आधिकारिक IP पता ही मिले (कैश पॉइज़निंग से बचाव)।",
+    "shortcut_en": "IT/Cyber Key: DNS Cache Poisoning / Spoofed DNS responses (cryptographically signing DNS records so forged IP answers fail validation).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: DNS कैश पॉइज़निंग / नकली DNS उत्तर (DNS रिकॉर्ड पर क्रिप्टोग्राफिक हस्ताक्षर कर जाली IP उत्तरों को अस्वीकार करता है)।",
+    "formula_text": "DNS & BGP Security — DNSSEC vs BGP Hijack Role",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "CPU Architecture",
+    "topic_name": "CISC vs RISC Pipeline Advantage",
+    "difficulty": "hard",
+    "question_en": "Why do modern mobile/server ARM & RISC-V processors (RISC philosophy) achieve superior power efficiency and simpler deep pipelining compared to legacy CISC x86 instructions?",
+    "question_hi": "आधुनिक मोबाइल/सर्वर ARM और RISC-V (RISC) प्रोसेसर पारंपरिक जटिल CISC निर्देशों की तुलना में बेहतर ऊर्जा दक्षता और सरल पाइपलाइनिंग कैसे प्राप्त करते हैं?",
+    "options_en": [
+      "RISC requires millions of microcode ROM cycles per ADD instruction",
+      "RISC has zero general-purpose CPU registers",
+      "Fixed-length simple instructions with uniform Load/Store memory architecture keep control hardware compact and pipeline stages deterministic",
+      "RISC computes in ternary base-3 physics"
+    ],
+    "options_hi": [
+      "हर जोड़ पर लाखों माइक्रोकोड चक्र लगते हैं",
+      "कोई रजिस्टर नहीं होता",
+      "समान लंबाई के सरल निर्देश और Load/Store आर्किटेक्चर नियंत्रण लॉजिक को छोटा और पाइपलाइन चरणों को सटीक बनाए रखते हैं",
+      "आधार-3 पर गणना करता है"
+    ],
+    "correct_option": 2,
+    "explanation_en": "RISC emphasizes abundant general registers, single-cycle simple ops, and hardware decode uniformity, letting modern translators convert CISC macro-ops to RISC micro-ops internally too.",
+    "explanation_hi": "RISC में निश्चित आकार के सरल निर्देश व अधिक रजिस्टर होते हैं जिससे कम बिजली खपत और तेज पाइपलाइनिंग मिलती है।",
+    "shortcut_en": "IT/Cyber Key: Fixed-length simple instructions with uniform Load/Store memory architecture keep control hardware compact and pipeline stages deterministic.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: समान लंबाई के सरल निर्देश और Load/Store आर्किटेक्चर नियंत्रण लॉजिक को छोटा और पाइपलाइन चरणों को सटीक बनाए रखते हैं।",
+    "formula_text": "CPU Architecture — CISC vs RISC Pipeline Advantage",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Networking Subnetting",
+    "topic_name": "VLSM Two Subnets IP Conservation",
+    "difficulty": "hard",
+    "question_en": "You are allocated `192.168.10.0/24`. You split it into two equal halves (`/25`) for Dept A and Dept B. What is the valid Broadcast IP address of the FIRST `/25` subnet (`192.168.10.0/25`)?",
+    "question_hi": "`192.168.10.0/24` नेटवर्क को दो समान भागों (`/25`) में बांटने पर पहले सबनेट (`192.168.10.0/25`) का वैध ब्रॉडकास्ट (Broadcast) IP पता क्या होगा?",
+    "options_en": [
+      "192.168.10.128",
+      "192.168.10.127",
+      "192.168.10.255",
+      "192.168.10.126"
+    ],
+    "options_hi": [
+      "192.168.10.128",
+      "192.168.10.127",
+      "192.168.10.255",
+      "192.168.10.126"
+    ],
+    "correct_option": 1,
+    "explanation_en": "First `/25` block covers `.0` to `.127` (Network `.0`, Usable hosts `.1`–`.126`, Broadcast `.127`). Second `/25` starts at Network `.128`.",
+    "explanation_hi": "पहला `/25` ब्लॉक 0 से 127 तक चलता है (नेटवर्क .0, होस्ट्स .1–.126, अंतिम ब्रॉडकास्ट .127)।",
+    "shortcut_en": "IT/Cyber Key: 192.168.10.127.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 192.168.10.127।",
+    "formula_text": "Networking Subnetting — VLSM Two Subnets IP Conservation",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "AI & Data Compression",
+    "topic_name": "Entropy & Lossless Compression Limit",
+    "difficulty": "hard",
+    "question_en": "According to Claude Shannon's Source Coding Theorem (1948), what sets the absolute theoretical lower bound on the average bits per symbol achievable by any LOSSLESS data compressor?",
+    "question_hi": "क्लॉड शैनन के सोर्स कोडिंग प्रमेय (1948) के अनुसार, किसी भी दोषरहित (Lossless) डेटा संपीड़न की अधिकतम सैद्धांतिक सीमा कौन निर्धारित करता है?",
+    "options_en": [
+      "Nyquist Sampling Frequency (2 f_max)",
+      "Moore's Transistor Doubling Law",
+      "Ohm's Resistance Law",
+      "Shannon Entropy H(X) of the information source"
+    ],
+    "options_hi": [
+      "नाइक्विस्ट सैंपलिंग आवृत्ति",
+      "मूर का नियम",
+      "ओम का नियम",
+      "सूचना स्रोत की शैनन एन्ट्रॉपी H(X)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "You cannot compress truly uniform random encrypted/noise bytes losslessly because Shannon Entropy is already maximal (1 bit per random binary digit).",
+    "explanation_hi": "शैनन एन्ट्रॉपी (H) बताती है कि सूचना में कितनी वास्तविक अनिश्चितता है — उससे नीचे बिना डेटा खोए संपीड़न असंभव है।",
+    "shortcut_en": "IT/Cyber Key: Shannon Entropy H(X) of the information source.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: सूचना स्रोत की शैनन एन्ट्रॉपी H(X)।",
+    "formula_text": "AI & Data Compression — Entropy & Lossless Compression Limit",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Browser Security",
+    "topic_name": "CORS Origin Security Policy",
+    "difficulty": "hard",
+    "question_en": "Why do modern browsers enforce the Same-Origin Policy (SOP) and Cross-Origin Resource Sharing (CORS) headers between `https://app.reemock.in` and external APIs?",
+    "question_hi": "आधुनिक वेब ब्राउज़र `https://app.reemock.in` और किसी बाहरी API के बीच Same-Origin Policy (SOP) और CORS हेडर क्यों लागू करते हैं?",
+    "options_en": [
+      "Prevents malicious scripts on an untrusted website tab from silently reading authenticated user responses/cookies from another banking/exam origin",
+      "To slow down PNG logo rendering by 2 seconds",
+      "To force every HTML site into ASCII uppercase",
+      "To disable server TCP ports above 8000"
+    ],
+    "options_hi": [
+      "किसी अविश्वसनीय वेबसाइट पर चल रही स्क्रिप्ट को उपयोगकर्ता के लॉग-इन सत्र से किसी दूसरे बैंक/पोर्टल का संवेदनशील डेटा चुपचाप पढ़ने से रोकने हेतु",
+      "PNG छवि धीमी करने हेतु",
+      "अंग्रेजी बड़े अक्षर अनिवार्य करने हेतु",
+      "पोर्ट 8000 बंद करने हेतु"
+    ],
+    "correct_option": 0,
+    "explanation_en": "CORS (`Access-Control-Allow-Origin`) lets an API explicitly declare which frontend origins are permitted to inspect cross-origin responses.",
+    "explanation_hi": "SOP/CORS सुनिश्चित करते हैं कि कोई दुर्भावनापूर्ण वेबपेज ब्राउज़र में उपयोगकर्ता के खुले दूसरे पोर्टल से गोपनीय API डेटा न पढ़ सके।",
+    "shortcut_en": "IT/Cyber Key: Prevents malicious scripts on an untrusted website tab from silently reading authenticated user responses/cookies from another banking/exam origin.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: किसी अविश्वसनीय वेबसाइट पर चल रही स्क्रिप्ट को उपयोगकर्ता के लॉग-इन सत्र से किसी दूसरे बैंक/पोर्टल का संवेदनशील डेटा चुपचाप पढ़ने से रोकने हेतु।",
+    "formula_text": "Browser Security — CORS Origin Security Policy",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Computer & Cyber Awareness",
+    "subject_name": "Computer Knowledge",
+    "chapter_name": "Distributed Systems",
+    "topic_name": "CAP Theorem Three Guarantees",
+    "difficulty": "hard",
+    "question_en": "In distributed cloud databases, Eric Brewer's CAP Theorem proves that during a Network Partition (P), a distributed data store MUST sacrifice/trade off between:",
+    "question_hi": "वितरित क्लाउड डेटाबेस में एरिक ब्रूअर के CAP प्रमेय के अनुसार नेटवर्क विभाजन (Network Partition — P) होने पर सिस्टम को किन दो गुणों के बीच एक को चुनना ही पड़ता है?",
+    "options_en": [
+      "CPU Clock Speed OR Hard Drive Color",
+      "Strong Consistency (C — every read gets latest write) OR High Availability (A — every request returns a non-error response)",
+      "ACID Encryption OR IPv6 Routing",
+      "RAM Size OR Screen Resolution"
+    ],
+    "options_hi": [
+      "CPU क्लॉक गति या डिस्क रंग",
+      "प्रबल संगतता (Consistency — C) अथवा उच्च उपलब्धता (Availability — A)",
+      "ACID एन्क्रिप्शन या IPv6",
+      "RAM या स्क्रीन रिज़ॉल्यूशन"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Since physical network partitions (P) are unavoidable in real distributed clouds, systems choose either CP (e.g., banking ledgers favoring accuracy) or AP (e.g., feeds favoring always-up availability with eventual consistency).",
+    "explanation_hi": "वास्तविक नेटवर्क विभाजन (P) की स्थिति में वितरित डेटाबेस या तो CP (संगतता प्राथमिकता — बैंकिंग) चुनता है या AP (उपलब्धता प्राथमिकता)।",
+    "shortcut_en": "IT/Cyber Key: Strong Consistency (C — every read gets latest write) OR High Availability (A — every request returns a non-error response).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: प्रबल संगतता (Consistency — C) अथवा उच्च उपलब्धता (Availability — A)।",
+    "formula_text": "Distributed Systems — CAP Theorem Three Guarantees",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "ssc-chsl",
+      "rrb-ntpc"
+    ]
+  }
+]

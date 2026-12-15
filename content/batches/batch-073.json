@@ -1,0 +1,1702 @@
+[
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — DBMS",
+    "topic_name": "Primary Key Uniqueness",
+    "difficulty": "easy",
+    "question_en": "In a Relational Database (RDBMS), which constraint uniquely identifies every tuple (row) in a table and strictly forbids NULL values?",
+    "question_hi": "रिलेशनल डेटाबेस (RDBMS) में किसी टेबल की प्रत्येक पंक्ति (Tuple) की अद्वितीय पहचान करने वाली कुंजी, जो NULL मान स्वीकार नहीं करती, क्या कहलाती है?",
+    "options_en": [
+      "Foreign Key",
+      "Primary Key",
+      "Non-Unique Index",
+      "Superfluous Attribute"
+    ],
+    "options_hi": [
+      "फॉरेन की",
+      "प्राइमरी की (Primary Key)",
+      "गैर-अद्वितीय इंडेक्स",
+      "अतिरिक्त गुण"
+    ],
+    "correct_option": 1,
+    "explanation_en": "A table can have multiple Candidate Keys, from which ONE is designated Primary Key (Unique + NOT NULL).",
+    "explanation_hi": "प्राइमरी की अद्वितीय (Unique) और गैर-शून्य (NOT NULL) होती है तथा हर रिकॉर्ड की अलग पहचान करती है।",
+    "shortcut_en": "Key Concept: Primary Key.",
+    "shortcut_hi": "मुख्य बिंदु: प्राइमरी की (Primary Key)।",
+    "formula_text": "B.C.A. — DBMS — Primary Key Uniqueness",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — DBMS",
+    "topic_name": "SQL Filter Where vs Having",
+    "difficulty": "easy",
+    "question_en": "Which SQL clause filters individual rows BEFORE any `GROUP BY` aggregation takes place?",
+    "question_hi": "SQL क्वेरी में `GROUP BY` समूहन होने से पहले व्यक्तिगत पंक्तियों को फ़िल्टर करने के लिए किस क्लॉज़ का उपयोग होता है?",
+    "options_en": [
+      "WHERE clause",
+      "HAVING clause (filters groups after GROUP BY)",
+      "ORDER BY clause",
+      "DISTINCT clause"
+    ],
+    "options_hi": [
+      "WHERE क्लॉज़",
+      "HAVING क्लॉज़ (समूह फ़िल्टर)",
+      "ORDER BY क्लॉज़",
+      "DISTINCT क्लॉज़"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Logical SQL execution filters base rows via `WHERE`, groups them via `GROUP BY`, then filters aggregate groups via `HAVING`.",
+    "explanation_hi": "`WHERE` व्यक्तिगत पंक्तियों को समूह बनने से पहले फ़िल्टर करता है, जबकि `HAVING` समूहन के बाद समग्र मानों को फ़िल्टर करता है।",
+    "shortcut_en": "Key Concept: WHERE clause.",
+    "shortcut_hi": "मुख्य बिंदु: WHERE क्लॉज़।",
+    "formula_text": "B.C.A. — DBMS — SQL Filter Where vs Having",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Operating Systems",
+    "topic_name": "Deadlock Necessary Conditions",
+    "difficulty": "easy",
+    "question_en": "Coffman identified four conditions that must hold simultaneously for a resource Deadlock to occur in an OS: Mutual Exclusion, Hold & Wait, No Preemption, and:",
+    "question_hi": "ऑपरेटिंग सिस्टम में डेडलॉक (Deadlock) उत्पन्न होने के लिए कॉफमैन की चार आवश्यक शर्तों में पारस्परिक अपवर्जन, होल्ड एंड वेट, नो प्रीएम्पशन के साथ चौथी शर्त क्या है?",
+    "options_en": [
+      "Priority Scheduling",
+      "Round Robin Time Slicing",
+      "Virtual Paging",
+      "Circular Wait"
+    ],
+    "options_hi": [
+      "प्राथमिकता शेड्यूलिंग",
+      "राउंड रॉबिन",
+      "वर्चुअल पेजिंग",
+      "सर्कुलर वेट (Circular Wait)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Breaking ANY one of the 4 Coffman conditions prevents deadlock cleanly.",
+    "explanation_hi": "डेडलॉक की चार आवश्यक शर्तें: Mutual Exclusion, Hold & Wait, No Preemption और Circular Wait हैं।",
+    "shortcut_en": "Key Concept: Circular Wait.",
+    "shortcut_hi": "मुख्य बिंदु: सर्कुलर वेट (Circular Wait)।",
+    "formula_text": "B.C.A. — Operating Systems — Deadlock Necessary Conditions",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Operating Systems",
+    "topic_name": "Virtual Memory Paging Benefit",
+    "difficulty": "easy",
+    "question_en": "What allows an Operating System to execute programs larger than installed physical RAM using hard disk/SSD swap space seamlessly?",
+    "question_hi": "ऑपरेटिंग सिस्टम में वह कौन सी तकनीक है जो प्रोग्राम के भौतिक RAM से बड़े होने पर भी सेकेंडरी स्टोरेज की मदद से उसे चलाने की सुविधा देती है?",
+    "options_en": [
+      "BIOS ROM Firmware",
+      "Virtual Memory (Demand Paging)",
+      "Interrupt Vector Polling",
+      "ALU Pipelining"
+    ],
+    "options_hi": [
+      "BIOS ROM",
+      "वर्चुअल मेमोरी (डिमांड पेजिंग)",
+      "इंटरप्ट पोलिंग",
+      "ALU पाइपलाइनिंग"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Memory Management Unit (MMU) translates virtual page addresses into physical frames via Page Tables on demand.",
+    "explanation_hi": "वर्चुअल मेमोरी (डिमांड पेजिंग) प्रोग्राम के सक्रिय भागों को RAM में लाकर बड़े एप्लिकेशन चलाना संभव बनाती है।",
+    "shortcut_en": "Key Concept: Virtual Memory (Demand Paging).",
+    "shortcut_hi": "मुख्य बिंदु: वर्चुअल मेमोरी (डिमांड पेजिंग)।",
+    "formula_text": "B.C.A. — Operating Systems — Virtual Memory Paging Benefit",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Software Engineering",
+    "topic_name": "SDLC Waterfall Linear",
+    "difficulty": "easy",
+    "question_en": "Which classical Software Development Life Cycle (SDLC) model executes phases sequentially downward (Requirements → Design → Implementation → Testing → Maintenance) without overlapping?",
+    "question_hi": "कौन सा पारंपरिक SDLC मॉडल चरणबद्ध रूप से ऊपर से नीचे (आवश्यकताएँ → डिज़ाइन → कोडिंग → परीक्षण → रखरखाव) रैखिक क्रम में चलता है?",
+    "options_en": [
+      "Agile Scrum Sprint",
+      "Spiral Iterative Risk Model",
+      "Waterfall Model",
+      "DevOps CI/CD Loop"
+    ],
+    "options_hi": [
+      "एजाइल स्क्रम",
+      "स्पाइरल मॉडल",
+      "वॉटरफॉल मॉडल (Waterfall Model)",
+      "DevOps लूप"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Best suited for stable, well-understood requirements; changes late in Waterfall prove expensive.",
+    "explanation_hi": "वॉटरफॉल मॉडल स्पष्ट व स्थिर आवश्यकताओं वाले प्रोजेक्ट्स हेतु क्रमिक रैखिक मॉडल है।",
+    "shortcut_en": "Key Concept: Waterfall Model.",
+    "shortcut_hi": "मुख्य बिंदु: वॉटरफॉल मॉडल (Waterfall Model)।",
+    "formula_text": "B.C.A. — Software Engineering — SDLC Waterfall Linear",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — DBMS",
+    "topic_name": "ACID Atomicity Transaction",
+    "difficulty": "easy",
+    "question_en": "In DBMS transaction management (ACID), which property enforces the \"All-or-Nothing\" rule so partial failed bank transfers roll back completely?",
+    "question_hi": "DBMS लेनदेन प्रबंधन (ACID) में कौन सा गुण \"या तो पूर्ण या कुछ नहीं\" (All-or-Nothing) नियम सुनिश्चित कर आंशिक असफल लेनदेन को रोलबैक करता है?",
+    "options_en": [
+      "Atomicity",
+      "Isolation",
+      "Durability",
+      "Normalization"
+    ],
+    "options_hi": [
+      "एटॉमिकिटी (परमाणुता / Atomicity)",
+      "आइसोलेशन",
+      "ड्यूरेबिलिटी",
+      "नॉर्मलाइजेशन"
+    ],
+    "correct_option": 0,
+    "explanation_en": "ACID = Atomicity (all/nothing), Consistency (valid state), Isolation (concurrent safety), Durability (committed changes survive crashes).",
+    "explanation_hi": "ACID का \"A\" (Atomicity) सुनिश्चित करता है कि लेनदेन या तो पूरा सफल हो अन्यथा पूर्णतः रद्द (Rollback) हो जाए।",
+    "shortcut_en": "Key Concept: Atomicity.",
+    "shortcut_hi": "मुख्य बिंदु: एटॉमिकिटी (परमाणुता / Atomicity)।",
+    "formula_text": "B.C.A. — DBMS — ACID Atomicity Transaction",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — DBMS",
+    "topic_name": "Delete vs Truncate Rollback",
+    "difficulty": "easy",
+    "question_en": "How does SQL `TRUNCATE TABLE` (DDL) differ cleanly from `DELETE FROM table` (DML) without a WHERE clause?",
+    "question_hi": "SQL में `TRUNCATE TABLE` (DDL) तथा बिना WHERE वाले `DELETE FROM` (DML) कमांड के बीच मुख्य अंतर क्या है?",
+    "options_en": [
+      "`TRUNCATE` permanently drops the table structure like `DROP`",
+      "`DELETE` resets Auto-Increment counters faster than `TRUNCATE`",
+      "`TRUNCATE` deallocates entire data pages rapidly without logging individual row deletes (cannot filter via WHERE); `DELETE` is row-by-row DML",
+      "Both execute as identical DCL statements"
+    ],
+    "options_hi": [
+      "`TRUNCATE` टेबल संरचना भी मिटाता है",
+      "`DELETE` तेज़ है",
+      "`TRUNCATE` तेज़ी से पूरे डेटा पेज मुक्त कर सभी पंक्तियाँ हटाता है (WHERE नहीं लगता); `DELETE` पंक्ति-दर-पंक्ति DML है",
+      "दोनों DCL हैं"
+    ],
+    "correct_option": 2,
+    "explanation_en": "`DROP` removes structure + data; `TRUNCATE` empties all rows keeping table columns intact; `DELETE` supports `WHERE` conditions.",
+    "explanation_hi": "`TRUNCATE` टेबल ढांचा सुरक्षित रखकर सभी पंक्तियाँ एक साथ साफ करता है, जबकि `DELETE` में `WHERE` से चुनिंदा पंक्तियाँ हटाई जाती हैं।",
+    "shortcut_en": "Key Concept: `TRUNCATE` deallocates entire data pages rapidly without logging individual row deletes (cannot filter via WHERE); `DELETE` is row-by-row DML.",
+    "shortcut_hi": "मुख्य बिंदु: `TRUNCATE` तेज़ी से पूरे डेटा पेज मुक्त कर सभी पंक्तियाँ हटाता है (WHERE नहीं लगता); `DELETE` पंक्ति-दर-पंक्ति DML है।",
+    "formula_text": "B.C.A. — DBMS — Delete vs Truncate Rollback",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Operating Systems",
+    "topic_name": "Kernel Core Role OS",
+    "difficulty": "easy",
+    "question_en": "Which foundational central component of an Operating System remains resident in RAM continuously to schedule processes, handle interrupts, and manage hardware?",
+    "question_hi": "ऑपरेटिंग सिस्टम का कौन सा मुख्य भाग सदैव RAM में रहकर प्रोसेस शेड्यूलिंग, मेमोरी तथा हार्डवेयर इंटरप्ट का प्रबंधन करता है?",
+    "options_en": [
+      "Shell Command Interpreter",
+      "Compiler Linker",
+      "Kernel",
+      "Browser Engine"
+    ],
+    "options_hi": [
+      "शेल कमांड दुभाषिया",
+      "कंपाइलर लिंकर",
+      "कर्नेल (Kernel)",
+      "ब्राउजर इंजन"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Kernel acts as core bridge between applications and physical hardware; Shell is the outer user interface.",
+    "explanation_hi": "कर्नेल OS का मुख्य आंतरिक भाग है जो एप्लिकेशन और हार्डवेयर के बीच प्रत्यक्ष मध्यस्थता करता है।",
+    "shortcut_en": "Key Concept: Kernel.",
+    "shortcut_hi": "मुख्य बिंदु: कर्नेल (Kernel)।",
+    "formula_text": "B.C.A. — Operating Systems — Kernel Core Role OS",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Operating Systems",
+    "topic_name": "Round Robin Starvation Free",
+    "difficulty": "easy",
+    "question_en": "Which CPU scheduling algorithm assigns every ready process a fixed cyclic \"Time Quantum\" (q), guaranteeing zero starvation in interactive time-sharing systems?",
+    "question_hi": "टाइम-शेयरिंग सिस्टम में प्रत्येक रेडी प्रोसेस को एक समान समय क्वांटम (Time Quantum) आवंटित कर स्टार्वेशन से बचाने वाली एल्गोरिद्म कौन सी है?",
+    "options_en": [
+      "Round Robin Scheduling",
+      "Shortest Job First (SJF — can starve long jobs)",
+      "First-Come-First-Served (Convoy effect)",
+      "Static Strict Priority"
+    ],
+    "options_hi": [
+      "राउंड रॉबिन शेड्यूलिंग (Round Robin)",
+      "SJF (बड़े कार्य भूखे रह सकते हैं)",
+      "FCFS",
+      "कठोर प्राथमिकता"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Round Robin cycles processes every q milliseconds using a FIFO ready queue, giving responsive fair turns.",
+    "explanation_hi": "राउंड रॉबिन प्रत्येक प्रोसेस को चक्रीय क्रम में एक निश्चित समय-अंश देता है जिससे कोई प्रोसेस अनंत काल तक प्रतीक्षा नहीं करती।",
+    "shortcut_en": "Key Concept: Round Robin Scheduling.",
+    "shortcut_hi": "मुख्य बिंदु: राउंड रॉबिन शेड्यूलिंग (Round Robin)।",
+    "formula_text": "B.C.A. — Operating Systems — Round Robin Starvation Free",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Software Engineering",
+    "topic_name": "Black Box Testing Meaning",
+    "difficulty": "easy",
+    "question_en": "Validating software output purely against functional specifications WITHOUT examining internal source code or logic branches is called:",
+    "question_hi": "आंतरिक सोर्स कोड देखे बिना केवल इनपुट-आउटपुट व्यवहार व कार्यक्षमता का परीक्षण करना क्या कहलाता है?",
+    "options_en": [
+      "White-Box Testing (Code path coverage)",
+      "Black-Box Testing",
+      "Static Code Linting",
+      "Mutation Compilation"
+    ],
+    "options_hi": [
+      "व्हाइट-बॉक्स टेस्टिंग",
+      "ब्लैक-बॉक्स टेस्टिंग (Black-Box Testing)",
+      "स्टैटिक लिंटिंग",
+      "म्यूटेशन"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Black-Box = Equivalence Partitioning & Boundary Value Analysis (user behavior); White-Box = statement/branch code paths.",
+    "explanation_hi": "कोड जाने बिना कार्यक्षमता जाँच को ब्लैक-बॉक्स टेस्टिंग और आंतरिक कोड लॉजिक जाँच को व्हाइट-बॉक्स टेस्टिंग कहते हैं।",
+    "shortcut_en": "Key Concept: Black-Box Testing.",
+    "shortcut_hi": "मुख्य बिंदु: ब्लैक-बॉक्स टेस्टिंग (Black-Box Testing)।",
+    "formula_text": "B.C.A. — Software Engineering — Black Box Testing Meaning",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — DBMS",
+    "topic_name": "Natural Join Common Column",
+    "difficulty": "easy",
+    "question_en": "In relational algebra and SQL, which JOIN automatically matches tuples having identical values in ALL identically named columns between two tables?",
+    "question_hi": "दो टेबलों के बीच समान नाम वाले सभी कॉलमों के बराबर मानों के आधार पर स्वतः जुड़ने वाला JOIN कौन सा है?",
+    "options_en": [
+      "CROSS JOIN (Cartesian Product)",
+      "SELF JOIN",
+      "OUTER NON-EQUI JOIN",
+      "NATURAL JOIN"
+    ],
+    "options_hi": [
+      "क्रॉस जॉइन",
+      "सेल्फ जॉइन",
+      "नॉन-इक्वी जॉइन",
+      "नेचुरल जॉइन (NATURAL JOIN)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "NATURAL JOIN joins on matching column names and outputs only one copy of the common column.",
+    "explanation_hi": "NATURAL JOIN दोनों टेबलों के समान नाम वाले कॉलमों का मिलान कर डुप्लीकेट कॉलम हटाता है।",
+    "shortcut_en": "Key Concept: NATURAL JOIN.",
+    "shortcut_hi": "मुख्य बिंदु: नेचुरल जॉइन (NATURAL JOIN)।",
+    "formula_text": "B.C.A. — DBMS — Natural Join Common Column",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Software Engineering",
+    "topic_name": "Spiral Model Risk Boehm",
+    "difficulty": "easy",
+    "question_en": "Proposed by Barry Boehm, which iterative SDLC process model explicitly places systematic \"Risk Analysis\" inside every evolutionary loop?",
+    "question_hi": "बैरी बोहम द्वारा प्रतिपादित कौन सा SDLC मॉडल प्रत्येक आवर्ती चक्र में व्यवस्थित \"जोखिम विश्लेषण\" (Risk Analysis) को प्रमुखता देता है?",
+    "options_en": [
+      "Waterfall Model",
+      "V-Model",
+      "Spiral Model",
+      "RAD Rapid Assembly"
+    ],
+    "options_hi": [
+      "वॉटरफॉल मॉडल",
+      "वी-मॉडल",
+      "स्पाइरल मॉडल (Spiral Model)",
+      "RAD मॉडल"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Boehm's Spiral Model spans 4 quadrants per cycle: Objectives -> Risk Identification/Prototyping -> Engineering/Test -> Review/Next Plan.",
+    "explanation_hi": "बैरी बोहम का स्पाइरल मॉडल बड़े व जोखिम भरे प्रोजेक्ट्स में जोखिम विश्लेषण व प्रोटोटाइपिंग के लिए उपयुक्त है।",
+    "shortcut_en": "Key Concept: Spiral Model.",
+    "shortcut_hi": "मुख्य बिंदु: स्पाइरल मॉडल (Spiral Model)।",
+    "formula_text": "B.C.A. — Software Engineering — Spiral Model Risk Boehm",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Operating Systems",
+    "topic_name": "PCB Process Control Block",
+    "difficulty": "easy",
+    "question_en": "What data structure does an Operating System maintain per active process storing its PID, Process State, Program Counter, and CPU Registers for context switching?",
+    "question_hi": "ऑपरेटिंग सिस्टम प्रत्येक सक्रिय प्रोसेस के PID, अवस्था, प्रोग्राम काउंटर व रजिस्टर मान सुरक्षित रखने हेतु कौन सा डेटा स्ट्रक्चर बनाता है?",
+    "options_en": [
+      "FAT File Table",
+      "Process Control Block (PCB)",
+      "Interrupt Descriptor Heap",
+      "DHCP Lease Cache"
+    ],
+    "options_hi": [
+      "FAT फाइल टेबल",
+      "प्रोसेस कंट्रोल ब्लॉक (PCB)",
+      "इंटरप्ट हीप",
+      "DHCP कैश"
+    ],
+    "correct_option": 1,
+    "explanation_en": "During a Context Switch, the OS saves the outgoing process's CPU state into its PCB and restores the next process's PCB.",
+    "explanation_hi": "प्रोसेस स्विचिंग (Context Switch) के दौरान OS प्रोसेस की समस्त जानकारी उसके PCB में सुरक्षित रखता है।",
+    "shortcut_en": "Key Concept: Process Control Block (PCB).",
+    "shortcut_hi": "मुख्य बिंदु: प्रोसेस कंट्रोल ब्लॉक (PCB)।",
+    "formula_text": "B.C.A. — Operating Systems — PCB Process Control Block",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — DBMS",
+    "topic_name": "Foreign Key Referential Integrity",
+    "difficulty": "easy",
+    "question_en": "Which relational constraint ensures a child table's Foreign Key value must ALWAYS match an existing Primary/Candidate Key in the parent table (or be NULL)?",
+    "question_hi": "कौन सा डेटाबेस नियम सुनिश्चित करता है कि चाइल्ड टेबल की फॉरेन की का मान सदैव पेरेंट टेबल की मौजूदा प्राइमरी की से मेल खाए?",
+    "options_en": [
+      "Entity Atomicity",
+      "Domain Precision Limit",
+      "Normalization Transitivity",
+      "Referential Integrity Constraint"
+    ],
+    "options_hi": [
+      "एंटिटी एटॉमिकिटी",
+      "डोमेन सीमा",
+      "संक्रामकता",
+      "रेफरेंशियल इंटीग्रिटी (Referential Integrity)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Referential Integrity prevents orphan foreign references using ON DELETE CASCADE / RESTRICT.",
+    "explanation_hi": "रेफरेंशियल इंटीग्रिटी पैरेंट-चाइल्ड टेबलों के बीच संबंधों की वैधता बनाए रखती है।",
+    "shortcut_en": "Key Concept: Referential Integrity Constraint.",
+    "shortcut_hi": "मुख्य बिंदु: रेफरेंशियल इंटीग्रिटी (Referential Integrity)।",
+    "formula_text": "B.C.A. — DBMS — Foreign Key Referential Integrity",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Software Engineering",
+    "topic_name": "Unit vs Integration Testing Order",
+    "difficulty": "easy",
+    "question_en": "In the standard Software Testing pyramid/sequence, which four test stages execute in strict bottom-up order?",
+    "question_hi": "सॉफ्टवेयर परीक्षण प्रक्रिया के मानक चार चरण नीचे से ऊपर (सूक्ष्म से समग्र) किस सही क्रम में चलते हैं?",
+    "options_en": [
+      "Unit Testing → Integration Testing → System Testing → Acceptance Testing",
+      "Acceptance → System → Integration → Unit",
+      "System → Unit → Acceptance → Integration",
+      "Integration → Acceptance → Unit → System"
+    ],
+    "options_hi": [
+      "यूनिट → इंटीग्रेशन → सिस्टम → एक्सेप्टेंस टेस्टिंग",
+      "एक्सेप्टेंस → सिस्टम → यूनिट",
+      "सिस्टम → यूनिट → एक्सेप्टेंस",
+      "इंटीग्रेशन → एक्सेप्टेंस → यूनिट"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Isolated functions test first (Unit), followed by module interfaces (Integration), full system (System), and end-user signoff (UAT).",
+    "explanation_hi": "सॉफ्टवेयर टेस्टिंग पहले एकल फ़ंक्शन (Unit), फिर मॉड्यूल संयोजन (Integration), पूरा सिस्टम (System) और अंत में उपयोगकर्ता स्वीकृति (Acceptance) स्तर पर होती है।",
+    "shortcut_en": "Key Concept: Unit Testing → Integration Testing → System Testing → Acceptance Testing.",
+    "shortcut_hi": "मुख्य बिंदु: यूनिट → इंटीग्रेशन → सिस्टम → एक्सेप्टेंस टेस्टिंग।",
+    "formula_text": "B.C.A. — Software Engineering — Unit vs Integration Testing Order",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — DBMS",
+    "topic_name": "First to Third Normal Form",
+    "difficulty": "moderate",
+    "question_en": "In database normalization, eliminating repeating groups to make every attribute atomic puts a relation into 1NF; removing \"Partial Functional Dependencies\" on composite keys puts it into:",
+    "question_hi": "डेटाबेस नॉर्मलाइजेशन में दोहराए गए समूह हटाकर 1NF बनता है; संयुक्त कुंजी पर \"आंशिक निर्भरता\" (Partial Dependency) हटाने पर कौन सा नॉर्मल फॉर्म प्राप्त होता है?",
+    "options_en": [
+      "Third Normal Form (3NF — removes Transitive Dependency)",
+      "Second Normal Form (2NF)",
+      "BCNF",
+      "Fourth Normal Form (Multivalued)"
+    ],
+    "options_hi": [
+      "तृतीय नॉर्मल फॉर्म (3NF — संक्रामक निर्भरता)",
+      "द्वितीय नॉर्मल फॉर्म (2NF)",
+      "BCNF",
+      "4NF"
+    ],
+    "correct_option": 1,
+    "explanation_en": "1NF = atomic columns; 2NF = 1NF + no partial dependency; 3NF = 2NF + no transitive dependency (non-key -> non-key).",
+    "explanation_hi": "1NF: परमाणु मान; 2NF: आंशिक निर्भरता समाप्त; 3NF: संक्रामक (Transitive) निर्भरता समाप्त।",
+    "shortcut_en": "Key Concept: Second Normal Form (2NF).",
+    "shortcut_hi": "मुख्य बिंदु: द्वितीय नॉर्मल फॉर्म (2NF)।",
+    "formula_text": "B.C.A. — DBMS — First to Third Normal Form",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — DBMS",
+    "topic_name": "BCNF Boyce-Codd Normal Form",
+    "difficulty": "moderate",
+    "question_en": "How does Boyce-Codd Normal Form (BCNF) tighten Third Normal Form (3NF) for EVERY non-trivial functional dependency X → Y?",
+    "question_hi": "BCNF (बॉइस-कोड नॉर्मल फॉर्म) किस कठोर शर्त द्वारा 3NF को और अधिक सुदृढ़ बनाता है?",
+    "options_en": [
+      "Every non-prime column may depend on another non-prime column",
+      "Duplicate rows must exist per table",
+      "Tables cannot carry composite keys",
+      "For every non-trivial dependency X → Y, determinant X MUST be a Superkey"
+    ],
+    "options_hi": [
+      "गैर-प्रमुख कॉलम एक-दूसरे पर निर्भर रहें",
+      "डुप्लीकेट पंक्तियाँ हों",
+      "संयुक्त कुंजी न हो",
+      "प्रत्येक गैर-तुच्छ निर्भरता X → Y के लिए बायाँ पक्ष X अनिवार्य रूप से एक सुपरकी (Superkey) होना चाहिए"
+    ],
+    "correct_option": 3,
+    "explanation_en": "3NF allows X → Y if Y is a prime attribute even when X isn't a superkey; BCNF strictly requires X to be a superkey.",
+    "explanation_hi": "BCNF में हर X → Y निर्भरता का निर्धारक X एक Superkey होना अनिवार्य है।",
+    "shortcut_en": "Key Concept: For every non-trivial dependency X → Y, determinant X MUST be a Superkey.",
+    "shortcut_hi": "मुख्य बिंदु: प्रत्येक गैर-तुच्छ निर्भरता X → Y के लिए बायाँ पक्ष X अनिवार्य रूप से एक सुपरकी (Superkey) होना चाहिए।",
+    "formula_text": "B.C.A. — DBMS — BCNF Boyce-Codd Normal Form",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Operating Systems",
+    "topic_name": "Thrashing Excessive Paging",
+    "difficulty": "moderate",
+    "question_en": "What severe performance breakdown occurs in an OS when overcommitted processes lack enough physical RAM frames and spend more CPU time swapping pages in/out than executing code?",
+    "question_hi": "जब अत्यधिक प्रोसेस के कारण RAM फ्रेम कम पड़ जाएँ और ऑपरेटिंग सिस्टम वास्तविक कार्य करने के बजाय डिस्क से पेज स्वैपिंग में ही व्यस्त रहे, तो इस स्थिति को क्या कहते हैं?",
+    "options_en": [
+      "Thrashing",
+      "Spooling",
+      "Fragmentation Compaction",
+      "Interrupt Pipelining"
+    ],
+    "options_hi": [
+      "थ्रैशिंग (Thrashing)",
+      "स्पूलिंग",
+      "विखंडन संहनन",
+      "इंटरप्ट पाइपलाइन"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Thrashing collapses CPU utilization; remedied via Working Set allocation or lowering multiprogramming degree.",
+    "explanation_hi": "कम RAM फ्रेम के कारण बार-बार Page Fault और डिस्क स्वैपिंग से CPU क्षमता गिर जाना थ्रैशिंग कहलाता है।",
+    "shortcut_en": "Key Concept: Thrashing.",
+    "shortcut_hi": "मुख्य बिंदु: थ्रैशिंग (Thrashing)।",
+    "formula_text": "B.C.A. — Operating Systems — Thrashing Excessive Paging",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Operating Systems",
+    "topic_name": "Banker Algorithm Deadlock Avoidance",
+    "difficulty": "moderate",
+    "question_en": "Edsger Dijkstra's famous \"Banker's Algorithm\" executes before granting a process's resource request specifically to enforce:",
+    "question_hi": "एड्सगर डाइकस्ट्रा द्वारा विकसित प्रसिद्ध \"बैंकर एल्गोरिद्म\" (Banker's Algorithm) ऑपरेटिंग सिस्टम में किस कार्य हेतु प्रयुक्त होता है?",
+    "options_en": [
+      "Disk Arm Seek Scheduling",
+      "Deadlock Avoidance (checking Safe State sequence)",
+      "CPU Thermal Throttling",
+      "Cache Coherency Snooping"
+    ],
+    "options_hi": [
+      "डिस्क आर्म शेड्यूलिंग",
+      "डेडलॉक से बचाव (Deadlock Avoidance — सुरक्षित अनुक्रम जाँच)",
+      "थर्मल नियंत्रण",
+      "कैश सामंजस्य"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Banker's algorithm simulates allocation to ensure at least one safe completion sequence exists for all active processes.",
+    "explanation_hi": "बैंकर एल्गोरिद्म संसाधन आवंटित करने से पूर्व जाँचता है कि सिस्टम Safe State में रहेगा या नहीं (Deadlock Avoidance)।",
+    "shortcut_en": "Key Concept: Deadlock Avoidance (checking Safe State sequence).",
+    "shortcut_hi": "मुख्य बिंदु: डेडलॉक से बचाव (Deadlock Avoidance — सुरक्षित अनुक्रम जाँच)।",
+    "formula_text": "B.C.A. — Operating Systems — Banker Algorithm Deadlock Avoidance",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Operating Systems",
+    "topic_name": "Semaphore Wait Signal Operations",
+    "difficulty": "moderate",
+    "question_en": "Which two atomic synchronization operations (`P` and `V`) modify a counting or binary Semaphore to protect Critical Sections without race conditions?",
+    "question_hi": "क्रिटिकल सेक्शन की सुरक्षा हेतु सेमाफोर (Semaphore) पर निष्पादित होने वाले दो परमाणु संचालन `P()` और `V()` क्रमशः क्या करते हैं?",
+    "options_en": [
+      "Fork and Exec",
+      "Push and Peek",
+      "Wait (P decrements) and Signal (V increments)",
+      "Read and Flush"
+    ],
+    "options_hi": [
+      "फोर्क और एक्ज़ेक",
+      "पुश और पीक",
+      "Wait (`P` घटाता है) और Signal (`V` बढ़ाता है)",
+      "रीड और फ्लश"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Wait (P: Proberen/test) decrements S and blocks if S < 0; Signal (V: Verhogen/increment) increments S waking one waiting process.",
+    "explanation_hi": "`P` (Wait) मान घटाकर लॉक लेता है और `V` (Signal) मान बढ़ाकर लॉक मुक्त करता है।",
+    "shortcut_en": "Key Concept: Wait (P decrements) and Signal (V increments).",
+    "shortcut_hi": "मुख्य बिंदु: Wait (`P` घटाता है) और Signal (`V` बढ़ाता है)।",
+    "formula_text": "B.C.A. — Operating Systems — Semaphore Wait Signal Operations",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Operating Systems",
+    "topic_name": "Belady Anomaly FIFO Page Replacement",
+    "difficulty": "moderate",
+    "question_en": "Counter-intuitively causing MORE Page Faults when MORE physical RAM frames are allotted characterizes \"Belady's Anomaly\" under which replacement policy?",
+    "question_hi": "अतिरिक्त RAM फ्रेम आवंटित करने पर भी पेज फॉल्ट की संख्या बढ़ जाने वाली विचित्र स्थिति \"बेलेडी विसंगति\" (Belady's Anomaly) किस एल्गोरिद्म में दिखती है?",
+    "options_en": [
+      "LRU (Least Recently Used — Stack property prevents it)",
+      "Optimal Page Replacement",
+      "LFU",
+      "FIFO (First-In-First-Out)"
+    ],
+    "options_hi": [
+      "LRU (न्यूनतम हाल में प्रयुक्त)",
+      "ऑप्टिमल प्रतिस्थापन",
+      "LFU",
+      "FIFO पेज प्रतिस्थापन एल्गोरिद्म"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Stack-based replacement algorithms (LRU, Optimal) never suffer Belady's Anomaly, whereas FIFO lacks the inclusion property.",
+    "explanation_hi": "बेलेडी की विसंगति FIFO में होती है, जबकि LRU और Optimal (Stack-based) इससे मुक्त रहते हैं।",
+    "shortcut_en": "Key Concept: FIFO (First-In-First-Out).",
+    "shortcut_hi": "मुख्य बिंदु: FIFO पेज प्रतिस्थापन एल्गोरिद्म।",
+    "formula_text": "B.C.A. — Operating Systems — Belady Anomaly FIFO Page Replacement",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — DBMS",
+    "topic_name": "Aggregate Functions Ignore NULL",
+    "difficulty": "moderate",
+    "question_en": "In standard SQL (`COUNT`, `SUM`, `AVG`, `MIN`, `MAX`), which specific behavior applies when counting NULL cells inside `SELECT COUNT(salary)` vs `SELECT COUNT(*)`?",
+    "question_hi": "SQL क्वेरी में `COUNT(salary)` बनाम `COUNT(*)` चलाने पर `NULL` मानों के प्रति क्या व्यवहार होता है?",
+    "options_en": [
+      "Both return NULL whenever one cell is NULL",
+      "`COUNT(salary)` skips NULL rows, while `COUNT(*)` counts ALL rows including NULLs",
+      "`COUNT(*)` ignores NULL rows too",
+      "`SUM(salary)` turns total result into 0 or crash"
+    ],
+    "options_hi": [
+      "दोनों NULL लौटाते हैं",
+      "`COUNT(salary)` केवल गैर-NULL मान गिनता है, जबकि `COUNT(*)` सभी पंक्तियाँ (NULL सहित) गिनता है",
+      "`COUNT(*)` भी NULL छोड़ता है",
+      "`SUM` क्रैश होता है"
+    ],
+    "correct_option": 1,
+    "explanation_en": "All SQL column aggregates ignore NULLs (except `COUNT(*)` which counts tuples).",
+    "explanation_hi": "SQL के एग्रीगेट फंक्शन (जैसे `SUM`, `AVG`, `COUNT(col)`) `NULL` मानों को छोड़ देते हैं, केवल `COUNT(*)` हर पंक्ति गिनता है।",
+    "shortcut_en": "Key Concept: `COUNT(salary)` skips NULL rows, while `COUNT(*)` counts ALL rows including NULLs.",
+    "shortcut_hi": "मुख्य बिंदु: `COUNT(salary)` केवल गैर-NULL मान गिनता है, जबकि `COUNT(*)` सभी पंक्तियाँ (NULL सहित) गिनता है।",
+    "formula_text": "B.C.A. — DBMS — Aggregate Functions Ignore NULL",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Operating Systems",
+    "topic_name": "External vs Internal Fragmentation",
+    "difficulty": "moderate",
+    "question_en": "How do Paging and Variable-Partition Segmentation differ cleanly regarding memory Fragmentation?",
+    "question_hi": "मेमोरी प्रबंधन में पेजिंग (Paging) और वेरिएबल सेगमेंटेशन (Segmentation) में किस प्रकार का विखंडन (Fragmentation) पाया जाता है?",
+    "options_en": [
+      "Paging suffers Internal Fragmentation (in last fixed frame); Dynamic Segmentation suffers External Fragmentation",
+      "Paging creates severe External Fragmentation only",
+      "Segmentation never leaves External holes",
+      "Neither paging nor segmentation uses address translation"
+    ],
+    "options_hi": [
+      "पेजिंग में आंतरिक विखंडन (अंतिम पेज में) तथा सेगमेंटेशन में बाह्य विखंडन होता है",
+      "पेजिंग में बाह्य विखंडन होता है",
+      "सेगमेंटेशन में कोई छेद नहीं",
+      "पता अनुवाद नहीं होता"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Fixed-size pages eliminate external fragmentation while risking half a page internal waste; variable segments leave scattered non-contiguous holes.",
+    "explanation_hi": "पेजिंग बाह्य विखंडन समाप्त करती है किंतु अंतिम फ्रेम में आंतरिक विखंडन हो सकता है; डायनेमिक सेगमेंटेशन में बाह्य विखंडन होता है।",
+    "shortcut_en": "Key Concept: Paging suffers Internal Fragmentation (in last fixed frame); Dynamic Segmentation suffers External Fragmentation.",
+    "shortcut_hi": "मुख्य बिंदु: पेजिंग में आंतरिक विखंडन (अंतिम पेज में) तथा सेगमेंटेशन में बाह्य विखंडन होता है।",
+    "formula_text": "B.C.A. — Operating Systems — External vs Internal Fragmentation",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Software Engineering",
+    "topic_name": "Cyclomatic Complexity McCabe Formula",
+    "difficulty": "moderate",
+    "question_en": "Thomas McCabe's Cyclomatic Complexity `V(G)` quantifying independent execution paths in a Control Flow Graph (`E` edges, `N` nodes, `P` components = 1) equals:",
+    "question_hi": "मैककेब (McCabe) की साइक्लोमैटिक जटिलता `V(G)` (नियंत्रण प्रवाह ग्राफ में `E` किनारे, `N` नोड्स, 1 घटक हेतु) किस सूत्र से निकलती है?",
+    "options_en": [
+      "N − E + 2",
+      "E × N / 2",
+      "2N + E − 1",
+      "E − N + 2P (with P=1: E − N + 2)"
+    ],
+    "options_hi": [
+      "N − E + 2",
+      "E × N / 2",
+      "2N + E − 1",
+      "E − N + 2P (अर्थात् E − N + 2)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Also equals `number of predicate decision nodes + 1`, giving exact minimum test cases needed for Branch Coverage.",
+    "explanation_hi": "V(G) = E − N + 2 (या निर्णय नोड्स + 1) कोड में आवश्यक न्यूनतम टेस्ट केस की संख्या बताता है।",
+    "shortcut_en": "Key Concept: E − N + 2P (with P=1: E − N + 2).",
+    "shortcut_hi": "मुख्य बिंदु: E − N + 2P (अर्थात् E − N + 2)।",
+    "formula_text": "B.C.A. — Software Engineering — Cyclomatic Complexity McCabe Formula",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Software Engineering",
+    "topic_name": "Cohesion vs Coupling Ideal Design",
+    "difficulty": "moderate",
+    "question_en": "In clean modular Software Architecture, what combination of Module Cohesion and Inter-Module Coupling is universally desired?",
+    "question_hi": "उत्कृष्ट मॉड्यूलर सॉफ्टवेयर डिज़ाइन के लिए आंतरिक संसंजन (Cohesion) और मॉड्यूलों के बीच युग्मन (Coupling) कैसा होना चाहिए?",
+    "options_en": [
+      "Low Cohesion and High (Tight) Coupling",
+      "Zero Cohesion and Infinite Coupling",
+      "High Cohesion and Low (Loose) Coupling",
+      "Identical High Cohesion and High Coupling"
+    ],
+    "options_hi": [
+      "निम्न संसंजन व उच्च युग्मन",
+      "शून्य संसंजन",
+      "उच्च संसंजन (High Cohesion) और निम्न युग्मन (Low Coupling)",
+      "दोनों उच्च"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Single-focused modules (High Cohesion) interacting through slim clean interfaces (Low Coupling) stay maintainable and bug-resistant.",
+    "explanation_hi": "प्रत्येक मॉड्यूल का कार्य केंद्रित (High Cohesion) और दूसरे मॉड्यूलों पर निर्भरता न्यूनतम (Low Coupling) होनी चाहिए।",
+    "shortcut_en": "Key Concept: High Cohesion and Low (Loose) Coupling.",
+    "shortcut_hi": "मुख्य बिंदु: उच्च संसंजन (High Cohesion) और निम्न युग्मन (Low Coupling)।",
+    "formula_text": "B.C.A. — Software Engineering — Cohesion vs Coupling Ideal Design",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — DBMS",
+    "topic_name": "Two-Phase Locking 2PL Serializability",
+    "difficulty": "moderate",
+    "question_en": "In DBMS Concurrency Control, how do the two phases of Strict Two-Phase Locking (2PL) ensure Conflict Serializability?",
+    "question_hi": "DBMS समवर्ती नियंत्रण में टू-फेज लॉकिंग (2PL) प्रोटोकॉल के दोनों चरण क्रमबद्धता (Serializability) कैसे सुनिश्चित करते हैं?",
+    "options_en": [
+      "Growing Phase acquires locks (none released); Shrinking Phase releases locks (none acquired afterward)",
+      "Locks are released midway then re-acquired randomly",
+      "All tables drop indexes during writes",
+      "Only one query runs globally per hour"
+    ],
+    "options_hi": [
+      "ग्रोइंग चरण में केवल लॉक प्राप्त होते हैं और श्रिंकिंग चरण में केवल मुक्त किए जाते हैं (दोबारा लॉक नहीं लिए जाते)",
+      "बीच में लॉक छोड़कर पुनः लें",
+      "इंडेक्स डिलीट करें",
+      "एक समय में एक क्वेरी"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Strictly separating Growing (acquire only) and Shrinking (release only) phases prevents non-serializable cyclic schedules (Strict 2PL holds exclusive locks until Commit/Abort preventing Cascading Rollbacks).",
+    "explanation_hi": "पहले केवल लॉक लेने और एक बार छोड़ने के बाद नया लॉक न लेने की 2PL नीति Conflict Serializability सिद्ध करती है।",
+    "shortcut_en": "Key Concept: Growing Phase acquires locks (none released); Shrinking Phase releases locks (none acquired afterward).",
+    "shortcut_hi": "मुख्य बिंदु: ग्रोइंग चरण में केवल लॉक प्राप्त होते हैं और श्रिंकिंग चरण में केवल मुक्त किए जाते हैं (दोबारा लॉक नहीं लिए जाते)।",
+    "formula_text": "B.C.A. — DBMS — Two-Phase Locking 2PL Serializability",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — DBMS",
+    "topic_name": "Candidate Key vs Superkey Subset",
+    "difficulty": "moderate",
+    "question_en": "In relational schema theory, what defines a \"Candidate Key\" in relation to a \"Superkey\"?",
+    "question_hi": "रिलेशनल डेटाबेस सिद्धांत में \"सुपरकी\" (Superkey) और \"कैंडिडेट की\" (Candidate Key) के बीच क्या सटीक संबंध है?",
+    "options_en": [
+      "Every Superkey is automatically a Candidate Key",
+      "A Candidate Key is a MINIMAL Superkey (no proper subset remains a superkey)",
+      "Candidate Keys may contain NULL values freely",
+      "Superkeys cannot include Primary Key attributes"
+    ],
+    "options_hi": [
+      "हर सुपरकी कैंडिडेट की है",
+      "कैंडिडेट की एक न्यूनतम सुपरकी (Minimal Superkey) होती है जिसका कोई उचित उपसमुच्चय सुपरकी न हो",
+      "कैंडिडेट की में NULL चलती है",
+      "प्राइमरी की शामिल नहीं"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Candidate Keys form the minimal subset of Superkeys; one chosen Candidate Key becomes the Primary Key.",
+    "explanation_hi": "सभी न्यूनतम सुपरकी कैंडिडेट की कहलाती हैं, और उनमें से चुनी गई एक मुख्य कुंजी प्राइमरी की बनती है।",
+    "shortcut_en": "Key Concept: A Candidate Key is a MINIMAL Superkey (no proper subset remains a superkey).",
+    "shortcut_hi": "मुख्य बिंदु: कैंडिडेट की एक न्यूनतम सुपरकी (Minimal Superkey) होती है जिसका कोई उचित उपसमुच्चय सुपरकी न हो।",
+    "formula_text": "B.C.A. — DBMS — Candidate Key vs Superkey Subset",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Operating Systems",
+    "topic_name": "Thread Shared vs Private Resources",
+    "difficulty": "moderate",
+    "question_en": "Multiple User/Kernel Threads inside the SAME heavy Process share Heap, Code, Global data, and Open files, yet each thread maintains its OWN private:",
+    "question_hi": "एक ही प्रोसेस के अंतर्गत चलने वाले विभिन्न थ्रेड्स (Threads) कोड, हीप व डेटा साझा करते हैं, लेकिन प्रत्येक थ्रेड अपना क्या अलग रखता है?",
+    "options_en": [
+      "Separate Virtual Address Page Table",
+      "Program Counter (PC), CPU Registers, and Thread Call Stack",
+      "Separate Network Socket Table",
+      "Independent Disk Partition"
+    ],
+    "options_hi": [
+      "अलग पेज टेबल",
+      "प्रोग्राम काउंटर (PC), CPU रजिस्टर और स्वयं का स्टैक (Stack)",
+      "अलग सॉकेट टेबल",
+      "अलग डिस्क विभाजन"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Private Stack and Registers/PC make thread context switching much lighter than switching full Process memory maps.",
+    "explanation_hi": "थ्रेड्स मेमोरी स्पेस साझा करते हैं, पर हर थ्रेड का अपना अलग Stack, Registers व Program Counter होता है।",
+    "shortcut_en": "Key Concept: Program Counter (PC), CPU Registers, and Thread Call Stack.",
+    "shortcut_hi": "मुख्य बिंदु: प्रोग्राम काउंटर (PC), CPU रजिस्टर और स्वयं का स्टैक (Stack)।",
+    "formula_text": "B.C.A. — Operating Systems — Thread Shared vs Private Resources",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Operating Systems",
+    "topic_name": "fork() System Call Return Value",
+    "difficulty": "moderate",
+    "question_en": "In Unix/Linux C programming, when `pid_t p = fork();` executes successfully, what distinct values does `fork()` return to the Child vs Parent process?",
+    "question_hi": "Unix/Linux में `fork()` सिस्टम कॉल सफल होने पर चाइल्ड प्रोसेस और पेरेंट प्रोसेस को क्रमशः क्या मान लौटाता है?",
+    "options_en": [
+      "Parent PID to both processes",
+      "-1 to the Child and 0 to the Parent",
+      "Random port numbers",
+      "0 to the Child process; Child's positive PID to the Parent process"
+    ],
+    "options_hi": [
+      "दोनों को पेरेंट PID",
+      "चाइल्ड को -1 व पेरेंट को 0",
+      "यादृच्छिक पोर्ट",
+      "चाइल्ड प्रोसेस को 0; पेरेंट प्रोसेस को चाइल्ड का धनात्मक PID"
+    ],
+    "correct_option": 3,
+    "explanation_en": "A single `fork()` creates a clone process and returns twice (0 in child, >0 child PID in parent, -1 on failure).",
+    "explanation_hi": "`fork()` दो बार लौटता है: नए चाइल्ड में 0, पेरेंट में चाइल्ड का PID, तथा विफल होने पर -1।",
+    "shortcut_en": "Key Concept: 0 to the Child process; Child's positive PID to the Parent process.",
+    "shortcut_hi": "मुख्य बिंदु: चाइल्ड प्रोसेस को 0; पेरेंट प्रोसेस को चाइल्ड का धनात्मक PID।",
+    "formula_text": "B.C.A. — Operating Systems — fork() System Call Return Value",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Software Engineering",
+    "topic_name": "Regression Testing Purpose",
+    "difficulty": "moderate",
+    "question_en": "Whenever developers push a bugfix or add a new feature to existing production software, which test suite reruns existing tests to ensure previously working features didn't break?",
+    "question_hi": "सॉफ्टवेयर में नए बदलाव या बग-फिक्स जोड़ने के बाद पहले से सही चल रही कार्यक्षमता खराब न हुई हो, यह जाँचने वाला परीक्षण क्या कहलाता है?",
+    "options_en": [
+      "Regression Testing",
+      "Alpha Acceptance Testing",
+      "Stress Fuzzing",
+      "Monkey Load Testing"
+    ],
+    "options_hi": [
+      "रिग्रेशन टेस्टिंग (Regression Testing)",
+      "अल्फा टेस्टिंग",
+      "स्ट्रेस फज़िंग",
+      "मंकी लोड टेस्टिंग"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Automated CI/CD Regression suites catch unintended side effects across interconnected modules.",
+    "explanation_hi": "कोड अपडेट करने के बाद पुराने फीचर्स के सही काम करने की पुनः पुष्टि करना रिग्रेशन टेस्टिंग है।",
+    "shortcut_en": "Key Concept: Regression Testing.",
+    "shortcut_hi": "मुख्य बिंदु: रिग्रेशन टेस्टिंग (Regression Testing)।",
+    "formula_text": "B.C.A. — Software Engineering — Regression Testing Purpose",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Software Engineering",
+    "topic_name": "Agile Manifesto Working Software",
+    "difficulty": "moderate",
+    "question_en": "Under the Agile Manifesto and Scrum framework, which role owns prioritizing the Product Backlog based on business & stakeholder value?",
+    "question_hi": "एजाइल स्क्रम (Agile Scrum) फ्रेमवर्क में व्यावसायिक मूल्य के आधार पर \"प्रोडक्ट बैकलॉग\" को प्राथमिकता देने की जिम्मेदारी किसकी होती है?",
+    "options_en": [
+      "Scrum Master (Facilitates process & removes impediments)",
+      "QA Intern",
+      "Product Owner",
+      "Database Auditor"
+    ],
+    "options_hi": [
+      "स्क्रम मास्टर (प्रक्रिया सहायक)",
+      "QA प्रशिक्षु",
+      "प्रोडक्ट ओनर (Product Owner)",
+      "डेटाबेस ऑडिटर"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Scrum defines three core roles: Product Owner (what/why backlog), Scrum Master (how/agile servant leader), Developers (build increment in 1–4 week Sprints).",
+    "explanation_hi": "स्क्रम में Product Owner बैकलॉग प्राथमिकता तय करता है और Scrum Master टीम की बाधाएँ दूर करता है।",
+    "shortcut_en": "Key Concept: Product Owner.",
+    "shortcut_hi": "मुख्य बिंदु: प्रोडक्ट ओनर (Product Owner)।",
+    "formula_text": "B.C.A. — Software Engineering — Agile Manifesto Working Software",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — DBMS",
+    "topic_name": "ER Diagram Weak Entity Double",
+    "difficulty": "moderate",
+    "question_en": "In Entity-Relationship (ER) modeling, an entity lacking its own standalone primary key (depending on an identifying owner entity, e.g. `Loan_Installment`) is drawn as:",
+    "question_hi": "ER आरेख में ऐसी इकाई (Entity) जिसकी स्वयं की प्राइमरी की न हो और वह दूसरी मुख्य इकाई पर निर्भर हो (जैसे कर्मचारी पर आश्रित), उसे कैसे दर्शाते हैं?",
+    "options_en": [
+      "Multivalued Oval",
+      "Weak Entity Set (Double-bordered rectangle)",
+      "Derived Dashed Ellipse",
+      "Ternary Diamond Only"
+    ],
+    "options_hi": [
+      "द्वि-मान अंडाकार",
+      "वीक एंटिटी (दोहरी रेखा वाला आयत / Double Rectangle)",
+      "डैश दीर्घवृत्त",
+      "केवल त्रिसंबंधी हीरा"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Weak entity has a double rectangle, identifying relationship has a double diamond, and partial key (discriminator) gets a dashed underline.",
+    "explanation_hi": "दुर्बल इकाई (Weak Entity) को दोहरे आयत से और उसकी पहचान करने वाले संबंध को दोहरे डायमंड से दर्शाया जाता है।",
+    "shortcut_en": "Key Concept: Weak Entity Set (Double-bordered rectangle).",
+    "shortcut_hi": "मुख्य बिंदु: वीक एंटिटी (दोहरी रेखा वाला आयत / Double Rectangle)।",
+    "formula_text": "B.C.A. — DBMS — ER Diagram Weak Entity Double",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — DBMS",
+    "topic_name": "SQL Wildcard LIKE Pattern",
+    "difficulty": "moderate",
+    "question_en": "In SQL `WHERE name LIKE 'A_%'`, what exact match constraint do `_` (underscore) and `%` (percent) enforce?",
+    "question_hi": "SQL शर्त `WHERE name LIKE 'A_%'` में `_` (अंडरस्कोर) तथा `%` (प्रतिशत) चिह्न क्रमशः क्या दर्शाते हैं?",
+    "options_en": [
+      "Both match strictly 1 integer digit",
+      "`%` matches exactly one letter while `_` matches everything",
+      "`_` matches exactly ONE single character; `%` matches ZERO or MORE characters (starts with A, length >= 2)",
+      "Matches strings ending strictly with A"
+    ],
+    "options_hi": [
+      "दोनों केवल 1 अंक दर्शाते हैं",
+      "`%` 1 अक्षर व `_` सब कुछ",
+      "`_` ठीक एक वर्ण दर्शाता है; `%` शून्य या अधिक वर्ण (A से शुरू, कम से कम 2 अक्षर का नाम)",
+      "केवल A से समाप्त नाम"
+    ],
+    "correct_option": 2,
+    "explanation_en": "`_` = single char wildcard; `%` = multi/zero char wildcard.",
+    "explanation_hi": "SQL में `_` एकल अक्षर (exactly 1 character) और `%` शून्य या अनेक अक्षरों का वाइल्डकार्ड है।",
+    "shortcut_en": "Key Concept: `_` matches exactly ONE single character; `%` matches ZERO or MORE characters (starts with A, length >= 2).",
+    "shortcut_hi": "मुख्य बिंदु: `_` ठीक एक वर्ण दर्शाता है; `%` शून्य या अधिक वर्ण (A से शुरू, कम से कम 2 अक्षर का नाम)।",
+    "formula_text": "B.C.A. — DBMS — SQL Wildcard LIKE Pattern",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Operating Systems",
+    "topic_name": "Optimal Disk Scheduling LOOK",
+    "difficulty": "moderate",
+    "question_en": "Among Disk Scheduling algorithms (FCFS, SSTF, SCAN, C-SCAN), why does C-SCAN (\"Circular SCAN\" / Elevator) avoid favoring middle cylinders?",
+    "question_hi": "डिस्क शेड्यूलिंग में SCAN (Elevator) की तुलना में C-SCAN (Circular SCAN) एल्गोरिद्म मध्य ट्रैक को अनावश्यक प्राथमिकता देने से कैसे बचता है?",
+    "options_en": [
+      "Disk arm services requests in ONE sweep direction up to the end, then jumps quickly back to start without servicing on the return trip",
+      "It picks shortest seek time forever ignoring outer sectors",
+      "It randomizes sectors every rotation",
+      "It stops spinning platters during seeks"
+    ],
+    "options_hi": [
+      "डिस्क हेड एक दिशा में सेवा देकर अंत से सीधे प्रारंभ पर लौटता है (वापसी में सेवा नहीं देता), जिससे सभी ट्रैक को समान प्रतीक्षा समय मिलता है",
+      "हमेशा निकटतम चुनता है",
+      "रैंडम सेक्टर चुनता है",
+      "प्लेटर रोकता है"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Uniform one-way sweeps make C-SCAN waiting times far more uniform across inner and outer tracks than bi-directional SCAN.",
+    "explanation_hi": "C-SCAN एक दिशा में सेवा देकर प्रारंभ बिंदु से पुनः शुरू करता है जिससे प्रतीक्षा समय एकसमान रहता है।",
+    "shortcut_en": "Key Concept: Disk arm services requests in ONE sweep direction up to the end, then jumps quickly back to start without servicing on the return trip.",
+    "shortcut_hi": "मुख्य बिंदु: डिस्क हेड एक दिशा में सेवा देकर अंत से सीधे प्रारंभ पर लौटता है (वापसी में सेवा नहीं देता), जिससे सभी ट्रैक को समान प्रतीक्षा समय मिलता है।",
+    "formula_text": "B.C.A. — Operating Systems — Optimal Disk Scheduling LOOK",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Software Engineering",
+    "topic_name": "V-Model Verification Validation",
+    "difficulty": "moderate",
+    "question_en": "Distinguishing Verification vs Validation in Software QA: which question captures \"Validation\" (e.g. Acceptance/System testing)?",
+    "question_hi": "सॉफ्टवेयर गुणवत्ता आश्वासन (QA) में Verification (\"Are we building the product right?\") की तुलना में \"Validation\" क्या जाँचता है?",
+    "options_en": [
+      "\"Are lines indented neatly?\"",
+      "\"Did we pass static syntax parse?\"",
+      "\"Is RAM consumption exactly 4 KB?\"",
+      "\"Are we building the RIGHT product?\" (Checking actual user needs at dynamic execution)"
+    ],
+    "options_hi": [
+      "\"क्या इंडेंटेशन ठीक है?\"",
+      "\"क्या सिंटैक्स सही है?\"",
+      "\"क्या RAM 4 KB है?\"",
+      "\"क्या हम सही उत्पाद बना रहे हैं?\" (वास्तविक उपयोगकर्ता अपेक्षाओं से मिलान)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Verification checks specs/reviews statically (\"building the product right\"); Validation tests executed behavior against stakeholder needs (\"building the right product\").",
+    "explanation_hi": "Verification दस्तावेज/मानक निर्माण विधि जाँचता है और Validation उपयोगकर्ता की वास्तविक जरूरत के अनुरूप उत्पाद की पुष्टि करता है।",
+    "shortcut_en": "Key Concept: \"Are we building the RIGHT product?\" (Checking actual user needs at dynamic execution).",
+    "shortcut_hi": "मुख्य बिंदु: \"क्या हम सही उत्पाद बना रहे हैं?\" (वास्तविक उपयोगकर्ता अपेक्षाओं से मिलान)।",
+    "formula_text": "B.C.A. — Software Engineering — V-Model Verification Validation",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — DBMS",
+    "topic_name": "NoSQL Document vs Key-Value",
+    "difficulty": "moderate",
+    "question_en": "MongoDB and CouchDB store schema-flexible JSON/BSON records cleanly nested inside collections — classifying them under which NoSQL database category?",
+    "question_hi": "MongoDB तथा CouchDB जैसे डेटाबेस, जो संग्रहों (Collections) में लचीले JSON/BSON दस्तावेज़ संग्रहीत करते हैं, NoSQL के किस प्रकार में आते हैं?",
+    "options_en": [
+      "Key-Value Cache (Redis)",
+      "Column-Family Store (Cassandra)",
+      "Document-Oriented NoSQL Store",
+      "Graph Database (Neo4j)"
+    ],
+    "options_hi": [
+      "की-वैल्यू (Redis)",
+      "कॉलम-फैमिली (Cassandra)",
+      "डॉक्यूमेंट-आधारित NoSQL डेटाबेस",
+      "ग्राफ डेटाबेस (Neo4j)"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Four primary NoSQL paradigms: Document (MongoDB), Key-Value (Redis/DynamoDB), Wide-Column (Cassandra/HBase), Graph (Neo4j).",
+    "explanation_hi": "MongoDB डॉक्यूमेंट-आधारित, Redis की-वैल्यू, Cassandra कॉलम-फैमिली और Neo4j ग्राफ डेटाबेस है।",
+    "shortcut_en": "Key Concept: Document-Oriented NoSQL Store.",
+    "shortcut_hi": "मुख्य बिंदु: डॉक्यूमेंट-आधारित NoSQL डेटाबेस।",
+    "formula_text": "B.C.A. — DBMS — NoSQL Document vs Key-Value",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Operating Systems",
+    "topic_name": "Dirty Bit Page Table Writeback",
+    "difficulty": "moderate",
+    "question_en": "Why does a Page Table Entry include a \"Dirty Bit\" (Modified Bit) alongside the Valid/Invalid bit?",
+    "question_hi": "ऑपरेटिंग सिस्टम की पेज टेबल एंट्री में \"डर्टी बिट\" (Dirty / Modified Bit) क्यों रखा जाता है?",
+    "options_en": [
+      "To avoid writing unmodified read-only RAM pages back out to slow disk when evicting a frame",
+      "To mark malware files permanently",
+      "To detect ECC memory bit errors only",
+      "To track keyboard keystrokes"
+    ],
+    "options_hi": [
+      "यदि फ्रेम बदलने तक पेज में कोई लेखन बदलाव नहीं हुआ है (Dirty=0), तो उसे धीमी डिस्क पर दोबारा लिखने से बचने हेतु",
+      "मैलवेयर चिह्नित करने हेतु",
+      "ECC त्रुटि जाँचने",
+      "कीस्ट्रोक गिनने"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Only modified pages (Dirty = 1) must be written back to swap/backing store upon eviction, halving disk swap I/O.",
+    "explanation_hi": "Dirty Bit = 0 होने पर पेज को डिस्क पर सेव किए बिना सीधे खाली किया जा सकता है जिससे डिस्क I/O समय बचता है।",
+    "shortcut_en": "Key Concept: To avoid writing unmodified read-only RAM pages back out to slow disk when evicting a frame.",
+    "shortcut_hi": "मुख्य बिंदु: यदि फ्रेम बदलने तक पेज में कोई लेखन बदलाव नहीं हुआ है (Dirty=0), तो उसे धीमी डिस्क पर दोबारा लिखने से बचने हेतु।",
+    "formula_text": "B.C.A. — Operating Systems — Dirty Bit Page Table Writeback",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — DBMS",
+    "topic_name": "B+ Tree vs B-Tree Difference",
+    "difficulty": "moderate",
+    "question_en": "In modern database engines, why do B+-Trees generally outperform classic B-Trees for range SQL queries (`WHERE age BETWEEN 20 AND 30`)?",
+    "question_hi": "रेंज SQL क्वेरी (`WHERE age BETWEEN 20 AND 30`) के लिए आधुनिक डेटाबेस में B-Tree की तुलना में B+-Tree बेहतर प्रदर्शन क्यों करता है?",
+    "options_en": [
+      "B+-Tree deletes internal root keys randomly",
+      "B-Trees forbid duplicate searches",
+      "B+-Tree works only for single-row unsorted heaps",
+      "B+-Tree stores ALL record pointers exclusively in doubly-linked Leaf Nodes, making sequential range scans super fast while increasing internal fan-out"
+    ],
+    "options_hi": [
+      "रूट कुंजी मिटाता है",
+      "खोज रोकता है",
+      "असॉर्टेड हीप है",
+      "B+-Tree में सभी डेटा पॉइंटर केवल परस्पर जुड़ी लीफ नोड्स (Linked Leaves) में रहते हैं जिससे आंतरिक फैन-आउट और रेंज स्कैन तेज होते हैं"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Keeping actual record payloads solely in linked leaves keeps internal navigation nodes ultra-compact and allows direct linear leaf scans.",
+    "explanation_hi": "लीफ नोड्स आपस में जुड़े होने और डेटा पॉइंटर केवल पत्तियों पर रहने से B+-Tree में रेंज स्कैन अत्यंत तीव्र होता है।",
+    "shortcut_en": "Key Concept: B+-Tree stores ALL record pointers exclusively in doubly-linked Leaf Nodes, making sequential range scans super fast while increasing internal fan-out.",
+    "shortcut_hi": "मुख्य बिंदु: B+-Tree में सभी डेटा पॉइंटर केवल परस्पर जुड़ी लीफ नोड्स (Linked Leaves) में रहते हैं जिससे आंतरिक फैन-आउट और रेंज स्कैन तेज होते हैं।",
+    "formula_text": "B.C.A. — DBMS — B+ Tree vs B-Tree Difference",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Software Engineering",
+    "topic_name": "Black Box Boundary Value Analysis",
+    "difficulty": "moderate",
+    "question_en": "To test an age field accepting valid inputs `18..60`, selecting test values `{17, 18, 19, 39, 59, 60, 61}` represents which systematic testing technique?",
+    "question_hi": "`18..60` आयु सीमा की जाँच हेतु `{17, 18, 19, 39, 59, 60, 61}` परीक्षण मान चुनना किस ब्लैक-बॉक्स तकनीक का उदाहरण है?",
+    "options_en": [
+      "Branch Statement Path Profiling",
+      "Boundary Value Analysis (BVA)",
+      "Alpha Canary Stressing",
+      "Mutation Code Injection"
+    ],
+    "options_hi": [
+      "ब्रांच प्रोफाइलिंग",
+      "बाउंड्री वैल्यू विश्लेषण (BVA)",
+      "अल्फा स्ट्रेस",
+      "म्यूटेशन इंजेक्शन"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Most off-by-one bugs (`<` vs `<=`) cluster precisely around min, min±1, nominal, max±1 boundaries.",
+    "explanation_hi": "न्यूनतम व अधिकतम सीमा बिंदुओं के ठीक पहले व बाद के मानों पर परीक्षण करना Boundary Value Analysis कहलाता है।",
+    "shortcut_en": "Key Concept: Boundary Value Analysis (BVA).",
+    "shortcut_hi": "मुख्य बिंदु: बाउंड्री वैल्यू विश्लेषण (BVA)।",
+    "formula_text": "B.C.A. — Software Engineering — Black Box Boundary Value Analysis",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Operating Systems",
+    "topic_name": "SMP vs Asymmetric Multiprocessing",
+    "difficulty": "moderate",
+    "question_en": "Inside modern desktop/server Symmetric Multiprocessing (SMP) systems, how is OS scheduling distributed across physical CPU cores?",
+    "question_hi": "आधुनिक सिमेट्रिक मल्टीप्रोसेसिंग (SMP) सिस्टम में सभी CPU कोर के बीच OS कार्य विभाजन किस प्रकार होता है?",
+    "options_en": [
+      "One Master core bans all other cores from accessing RAM",
+      "Each core runs an isolated Windows/Linux OS independently without hardware locks",
+      "All cores act as peers sharing unified main memory under one shared OS kernel scheduler",
+      "Secondary cores handle mouse clicks exclusively"
+    ],
+    "options_hi": [
+      "केवल मास्टर कोर RAM छूता है",
+      "हर कोर पर अलग OS",
+      "सभी CPU कोर एक ही साझा मुख्य मेमोरी और साझा OS कर्नेल के अंतर्गत समान स्तर पर कार्य करते हैं",
+      "माउस क्लिक हेतु अलग कोर"
+    ],
+    "correct_option": 2,
+    "explanation_en": "SMP treats all CPUs equally under a common shared-memory OS image with synchronization locks/spinlocks.",
+    "explanation_hi": "SMP में प्रत्येक प्रोसेसर समान अधिकार से मुख्य मेमोरी साझा करता है और एक ही OS सभी कोर पर कार्य बाँटता है।",
+    "shortcut_en": "Key Concept: All cores act as peers sharing unified main memory under one shared OS kernel scheduler.",
+    "shortcut_hi": "मुख्य बिंदु: सभी CPU कोर एक ही साझा मुख्य मेमोरी और साझा OS कर्नेल के अंतर्गत समान स्तर पर कार्य करते हैं।",
+    "formula_text": "B.C.A. — Operating Systems — SMP vs Asymmetric Multiprocessing",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — DBMS",
+    "topic_name": "Dirty Read Phantom Read Isolation",
+    "difficulty": "hard",
+    "question_en": "Under SQL ANSI Isolation Levels, which concurrency anomaly occurs when Transaction T1 reads uncommitted data modified by T2 that subsequently rolls back?",
+    "question_hi": "SQL आइसोलेशन स्तरों में जब ट्रांजेक्शन T1 किसी अन्य T2 द्वारा किए गए अपुष्ट (Uncommitted) बदलाव को पढ़ ले और बाद में T2 रोलबैक हो जाए, तो यह विसंगति क्या कहलाती है?",
+    "options_en": [
+      "Dirty Read (Prevented starting at READ COMMITTED)",
+      "Phantom Read (New matching rows inserted; needs SERIALIZABLE / MVCC gap locks)",
+      "Lost Update Override",
+      "Deadlock Starvation"
+    ],
+    "options_hi": [
+      "डर्टी रीड (Dirty Read — READ COMMITTED द्वारा रोका जाता है)",
+      "फैंटम रीड",
+      "लॉस्ट अपडेट",
+      "डेडलॉक"
+    ],
+    "correct_option": 0,
+    "explanation_en": "ANSI anomalies hierarchy: Dirty Read -> Non-Repeatable Read (Repeatable Read blocks) -> Phantom Read (Serializable blocks).",
+    "explanation_hi": "बिना Commit हुए डेटा को पढ़ लेना Dirty Read कहलाता है (इसे READ COMMITTED आइसोलेशन स्तर रोकता है)।",
+    "shortcut_en": "Key Concept: Dirty Read (Prevented starting at READ COMMITTED).",
+    "shortcut_hi": "मुख्य बिंदु: डर्टी रीड (Dirty Read — READ COMMITTED द्वारा रोका जाता है)।",
+    "formula_text": "B.C.A. — DBMS — Dirty Read Phantom Read Isolation",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — DBMS",
+    "topic_name": "Lossless Join Decomposition Test",
+    "difficulty": "hard",
+    "question_en": "When decomposing relation `R(A, B, C)` into `R1` and `R2`, what formal condition guarantees a \"Lossless Join Decomposition\" (zero spurious rows when joining back)?",
+    "question_hi": "टेबल `R` को `R1` और `R2` में तोड़ने पर लॉसलेस-जॉइन विघटन (Lossless Join Decomposition) सुनिश्चित होने की अनिवार्य शर्त क्या है?",
+    "options_en": [
+      "`R1 ∩ R2` must be completely empty (disjoint)",
+      "Both tables must drop Foreign Keys first",
+      "`R1` must double total attributes",
+      "The common intersection `(R1 ∩ R2)` MUST form a Superkey of either `R1` OR `R2`"
+    ],
+    "options_hi": [
+      "उभयनिष्ठ भाग रिक्त हो",
+      "फॉरेन की हटे",
+      "गुण दोगुने हों",
+      "दोनों का उभयनिष्ठ भाग `(R1 ∩ R2)` कम से कम `R1` या `R2` में से किसी एक की सुपरकी (Superkey) होना चाहिए"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Specifically: `(R1 ∩ R2) -> R1` OR `(R1 ∩ R2) -> R2` must hold in `F+` so natural join never fabricates spurious tuples.",
+    "explanation_hi": "यदि `R1 ∩ R2` या तो `R1` का निर्धारक हो या `R2` का, तभी Natural Join करने पर मूल डेटा बिना झूठी पंक्तियों के वापस मिलता है।",
+    "shortcut_en": "Key Concept: The common intersection `(R1 ∩ R2)` MUST form a Superkey of either `R1` OR `R2`.",
+    "shortcut_hi": "मुख्य बिंदु: दोनों का उभयनिष्ठ भाग `(R1 ∩ R2)` कम से कम `R1` या `R2` में से किसी एक की सुपरकी (Superkey) होना चाहिए।",
+    "formula_text": "B.C.A. — DBMS — Lossless Join Decomposition Test",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Operating Systems",
+    "topic_name": "Translation Lookaside Buffer TLB EAT",
+    "difficulty": "hard",
+    "question_en": "With TLB hit ratio `h = 90%`, TLB lookup `10 ns`, and main RAM access `100 ns` (single-level page table), compute the Effective Access Time (EAT):",
+    "question_hi": "यदि TLB हिट दर `90%`, TLB खोज समय `10 ns` और मुख्य RAM पहुँच समय `100 ns` (1-स्तरीय पेज टेबल) है, तो प्रभावी एक्सेस समय (EAT) क्या होगा?",
+    "options_en": [
+      "120 ns (`0.9 × (10+100) + 0.1 × (10+100+100)`)",
+      "100 ns",
+      "210 ns",
+      "150 ns"
+    ],
+    "options_hi": [
+      "120 ns",
+      "100 ns",
+      "210 ns",
+      "150 ns"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Hit: `10 + 100 = 110 ns` (`0.9 × 110 = 99`); Miss: `10 + 100(page table) + 100(data) = 210 ns` (`0.1 × 210 = 21`); Total EAT = `99 + 21 = 120 ns`.",
+    "explanation_hi": "हिट पर `110 ns` (`0.9×110 = 99`) और मिस पर पेज टेबल सहित `210 ns` (`0.1×210 = 21`), कुल `120 ns`।",
+    "shortcut_en": "Key Concept: 120 ns (`0.9 × (10+100) + 0.1 × (10+100+100)`).",
+    "shortcut_hi": "मुख्य बिंदु: 120 ns।",
+    "formula_text": "B.C.A. — Operating Systems — Translation Lookaside Buffer TLB EAT",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Operating Systems",
+    "topic_name": "Dining Philosophers Deadlock Fix",
+    "difficulty": "hard",
+    "question_en": "In Dijkstra's classic \"Dining Philosophers\" concurrency problem with 5 philosophers and 5 forks, how does asymmetric fork picking prevent circular deadlock cleanly?",
+    "question_hi": "5 दार्शनिकों की \"डाइनिंग फिलॉसफर्स\" (Dining Philosophers) समस्या में सर्कुलर डेडलॉक को रोकने का एक सरल व प्रभावी उपाय क्या है?",
+    "options_en": [
+      "Allow all 5 to grab Left fork simultaneously forever",
+      "Make at most 4 sit at once, OR require odd/even (or one) philosopher to pick Right fork first instead of Left",
+      "Remove all forks completely",
+      "Disable CPU interrupts permanently"
+    ],
+    "options_hi": [
+      "पाँचों एक साथ बायाँ उठाएँ",
+      "अधिकतम 4 को बैठने दें, अथवा किसी एक दार्शनिक से बाएँ के बजाय पहले दायाँ कांटा उठवाएँ (सर्कुलर चक्र तोड़ना)",
+      "कांटे हटा दें",
+      "इंटरप्ट बंद करें"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Reversing fork acquisition order for even one philosopher breaks the Circular Wait symmetry cleanly.",
+    "explanation_hi": "कम से कम एक दार्शनिक का कांटा उठाने का क्रम पलटने (अथवा 4 को ही बैठने देने) से सर्कुलर वेट समाप्त हो जाता है।",
+    "shortcut_en": "Key Concept: Make at most 4 sit at once, OR require odd/even (or one) philosopher to pick Right fork first instead of Left.",
+    "shortcut_hi": "मुख्य बिंदु: अधिकतम 4 को बैठने दें, अथवा किसी एक दार्शनिक से बाएँ के बजाय पहले दायाँ कांटा उठवाएँ (सर्कुलर चक्र तोड़ना)।",
+    "formula_text": "B.C.A. — Operating Systems — Dining Philosophers Deadlock Fix",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — DBMS",
+    "topic_name": "B+ Tree Order Max Pointers Calculation",
+    "difficulty": "hard",
+    "question_en": "In a B+-Tree leaf node, why do internal index nodes have a HIGHER maximum key capacity (order `p`) than leaf nodes when each record pointer takes 12 bytes, block pointer 8 bytes, and key 10 bytes inside a 1024-byte page?",
+    "question_hi": "B+-Tree में आंतरिक नोड्स (Internal Nodes) लीफ नोड्स की तुलना में भिन्न क्रम (Order) क्यों रखते हैं?",
+    "options_en": [
+      "Internal nodes store unindexed images directly",
+      "Leaf nodes store zero keys",
+      "Internal nodes omit data record pointers/rows (holding only search keys + child block pointers), whereas leaf nodes hold data record pointers + next-leaf sibling link",
+      "Disk blocks dynamically shrink for roots"
+    ],
+    "options_hi": [
+      "आंतरिक नोड में इमेज होती है",
+      "लीफ में कुंजी नहीं",
+      "आंतरिक नोड्स केवल खोज कुंजी व ब्लॉक पॉइंटर रखते हैं, जबकि लीफ नोड्स में डेटा रिकॉर्ड पॉइंटर और अगले लीफ का लिंक होता है",
+      "रूट ब्लॉक सिकुड़ते हैं"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Because internal nodes pack only keys + block pointers (omitting full data/record pointers), internal branching factor `p` is much larger.",
+    "explanation_hi": "आंतरिक नोड्स में वास्तविक डेटा रिकॉर्ड पॉइंटर न होने से प्रत्येक ब्लॉक में अधिक ब्रांचिंग पॉइंटर समाहित हो पाते हैं।",
+    "shortcut_en": "Key Concept: Internal nodes omit data record pointers/rows (holding only search keys + child block pointers), whereas leaf nodes hold data record pointers + next-leaf sibling link.",
+    "shortcut_hi": "मुख्य बिंदु: आंतरिक नोड्स केवल खोज कुंजी व ब्लॉक पॉइंटर रखते हैं, जबकि लीफ नोड्स में डेटा रिकॉर्ड पॉइंटर और अगले लीफ का लिंक होता है।",
+    "formula_text": "B.C.A. — DBMS — B+ Tree Order Max Pointers Calculation",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Software Engineering",
+    "topic_name": "COCOMO Basic Effort Equation",
+    "difficulty": "hard",
+    "question_en": "In Barry Boehm's Basic COCOMO cost estimation model, software development effort (in Person-Months) scales non-linearly with KLOC (`K` thousands of delivered source lines) via:",
+    "question_hi": "बैरी बोहम के बेसिक COCOMO लागत आकलन मॉडल में सॉफ्टवेयर निर्माण प्रयास (Person-Months) KLOC के साथ किस समीकरण से मापा जाता है?",
+    "options_en": [
+      "Effort = a + b · log(KLOC)",
+      "Effort = KLOC / (a · b)",
+      "Effort = 2^(KLOC)",
+      "Effort = a · (KLOC)^b"
+    ],
+    "options_hi": [
+      "a + b·log(KLOC)",
+      "KLOC / ab",
+      "2^KLOC",
+      "Effort = a · (KLOC)^b"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Organic, Semi-detached, and Embedded project modes adjust `(a, b)` constants in `Effort = a * (KLOC)^b`.",
+    "explanation_hi": "ऑर्गेनिक, सेमी-डिटैच्ड व एम्बेडेड परियोजनाओं के लिए गुणांक `(a, b)` सहित `Effort = a · (KLOC)^b` प्रयुक्त होता है।",
+    "shortcut_en": "Key Concept: Effort = a · (KLOC)^b.",
+    "shortcut_hi": "मुख्य बिंदु: Effort = a · (KLOC)^b।",
+    "formula_text": "B.C.A. — Software Engineering — COCOMO Basic Effort Equation",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Operating Systems",
+    "topic_name": "Inode Unix File Metadata",
+    "difficulty": "hard",
+    "question_en": "In a Linux/Unix `ext4` filesystem, where are a file's permissions, owner UID, size, timestamps, and data-block pointers stored — notably EXCLUDING the filename itself?",
+    "question_hi": "Linux/Unix फाइल सिस्टम में फाइल का आकार, अनुमतियाँ, स्वामी व डेटा ब्लॉक पॉइंटर कहाँ संग्रहीत होते हैं (जिसमें फाइल का नाम नहीं होता)?",
+    "options_en": [
+      "Master Boot Record (MBR Sector 0)",
+      "Inode (Index Node; directory entries map filenames → inode numbers)",
+      "Swap Partition Page",
+      "ARP Cache Table"
+    ],
+    "options_hi": [
+      "MBR सेक्टर",
+      "आइनोड (Inode — डायरेक्टरी केवल नाम को इनोड नंबर से जोड़ती है)",
+      "स्वैप विभाजन",
+      "ARP कैश"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Directory files store `(filename, inode_number)` mappings, enabling hard links where two names point to one shared Inode.",
+    "explanation_hi": "फाइल का नाम डायरेक्टरी में रहता है जो आइनोड संख्या की ओर संकेत करता है, जबकि शेष समस्त मेटाडेटा आइनोड में होता है।",
+    "shortcut_en": "Key Concept: Inode (Index Node; directory entries map filenames → inode numbers).",
+    "shortcut_hi": "मुख्य बिंदु: आइनोड (Inode — डायरेक्टरी केवल नाम को इनोड नंबर से जोड़ती है)।",
+    "formula_text": "B.C.A. — Operating Systems — Inode Unix File Metadata",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — DBMS",
+    "topic_name": "Conflict Serializable Precedence Graph",
+    "difficulty": "hard",
+    "question_en": "Given a concurrent database schedule of transactions `T1, T2, ..., Tn`, how do we algorithmically determine whether it is Conflict Serializable?",
+    "question_hi": "डेटाबेस में समवर्ती शेड्यूल के \"कॉनफ्लिक्ट सीरियलाइजेबल\" (Conflict Serializable) होने की गणितीय जाँच कैसे की जाती है?",
+    "options_en": [
+      "Construct the Precedence (Serialization) Graph over conflicting R-W / W-R / W-W operations: serializable IF AND ONLY IF it contains ZERO cycles",
+      "Count total SELECT queries modulo 2",
+      "Confirm all timestamps match clock microseconds",
+      "Ensure deadlocks happen twice cleanly"
+    ],
+    "options_hi": [
+      "विरोधी संचालन (R-W/W-R/W-W) से Precedence Graph बनाएँ — यदि ग्राफ में कोई चक्र (Cycle) नहीं है, तो शेड्यूल सीरियलाइजेबल है",
+      "SELECT गिनें",
+      "माइक्रोसेकंड मिलाएँ",
+      "दो डेडलॉक हों"
+    ],
+    "correct_option": 0,
+    "explanation_en": "An acyclic Precedence Graph yields an equivalent topological serial schedule cleanly.",
+    "explanation_hi": "यदि प्रेसीडेंस ग्राफ चक्रीय-रहित (Acyclic) हो, तो टोपोलॉजिकल क्रम द्वारा समतुल्य क्रमिक शेड्यूल प्राप्त होता है।",
+    "shortcut_en": "Key Concept: Construct the Precedence (Serialization) Graph over conflicting R-W / W-R / W-W operations: serializable IF AND ONLY IF it contains ZERO cycles.",
+    "shortcut_hi": "मुख्य बिंदु: विरोधी संचालन (R-W/W-R/W-W) से Precedence Graph बनाएँ — यदि ग्राफ में कोई चक्र (Cycle) नहीं है, तो शेड्यूल सीरियलाइजेबल है।",
+    "formula_text": "B.C.A. — DBMS — Conflict Serializable Precedence Graph",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Software Engineering",
+    "topic_name": "Alpha vs Beta Testing Locations",
+    "difficulty": "hard",
+    "question_en": "Distinguish Alpha Testing from Beta Testing accurately during pre-release software Acceptance Validation:",
+    "question_hi": "सॉफ्टवेयर रिलीज़ से पूर्व \"अल्फा टेस्टिंग\" (Alpha) और \"बीटा टेस्टिंग\" (Beta) के बीच मुख्य अंतर क्या है?",
+    "options_en": [
+      "Alpha skips bug reporting; Beta tests hardware silicon",
+      "Beta occurs strictly before Unit coding starts",
+      "Alpha runs at the developer's controlled site/lab before external release; Beta runs at actual end-users' real environments before commercial launch",
+      "Alpha is always open to millions of external customers"
+    ],
+    "options_hi": [
+      "अल्फा में बग रिपोर्ट नहीं",
+      "बीटा कोडिंग से पहले",
+      "अल्फा टेस्टिंग डेवलपर के नियंत्रित परिसर में होती है, जबकि बीटा टेस्टिंग वास्तविक अंतिम उपयोगकर्ताओं के वातावरण में की जाती है",
+      "अल्फा करोड़ों बाहरी ग्राहकों पर"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Alpha combines White/Black-Box in-house QA; Beta validates real-world customer workloads externally.",
+    "explanation_hi": "अल्फा आंतरिक टीम द्वारा डेवलपर साइट पर और बीटा सीमित वास्तविक ग्राहकों द्वारा बाहरी वास्तविक वातावरण में की जाती है।",
+    "shortcut_en": "Key Concept: Alpha runs at the developer's controlled site/lab before external release; Beta runs at actual end-users' real environments before commercial launch.",
+    "shortcut_hi": "मुख्य बिंदु: अल्फा टेस्टिंग डेवलपर के नियंत्रित परिसर में होती है, जबकि बीटा टेस्टिंग वास्तविक अंतिम उपयोगकर्ताओं के वातावरण में की जाती है।",
+    "formula_text": "B.C.A. — Software Engineering — Alpha vs Beta Testing Locations",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Operating Systems",
+    "topic_name": "Multi-Level Feedback Queue Aging",
+    "difficulty": "hard",
+    "question_en": "How does a Multi-Level Feedback Queue (MLFQ) scheduler dynamically prevent CPU-bound low-priority processes from starving indefinitely?",
+    "question_hi": "मल्टी-लेवल फीडबैक क्यू (MLFQ) शेड्यूलर निम्न-प्राथमिकता वाले प्रोसेस को अनंत प्रतीक्षा (Starvation) से बचाने हेतु किस तकनीक का प्रयोग करता है?",
+    "options_en": [
+      "Permanent static queue locking",
+      "Terminating any job older than 5 seconds",
+      "Switching off preemptive interrupts",
+      "Priority Aging (gradually boosting priority of jobs waiting too long in lower queues)"
+    ],
+    "options_hi": [
+      "स्थायी कतार लॉकिंग",
+      "5 सेकंड बाद समाप्त करना",
+      "इंटरप्ट बंद करना",
+      "एजिंग (Aging — लंबे समय से प्रतीक्षारत प्रोसेस की प्राथमिकता धीरे-धीरे बढ़ाना)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Priority Aging balances responsive I/O interactivity (top queues) with guaranteed forward progress for long CPU tasks.",
+    "explanation_hi": "एजिंग तकनीक समय बीतने के साथ प्रतीक्षारत कार्यों को उच्च कतार में पदोन्नत कर स्टार्वेशन समाप्त करती है।",
+    "shortcut_en": "Key Concept: Priority Aging (gradually boosting priority of jobs waiting too long in lower queues).",
+    "shortcut_hi": "मुख्य बिंदु: एजिंग (Aging — लंबे समय से प्रतीक्षारत प्रोसेस की प्राथमिकता धीरे-धीरे बढ़ाना)।",
+    "formula_text": "B.C.A. — Operating Systems — Multi-Level Feedback Queue Aging",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims"
+    ]
+  }
+]

@@ -1,0 +1,1702 @@
+[
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "Number Systems",
+    "topic_name": "Two-s Complement Negative Representation",
+    "difficulty": "easy",
+    "question_en": "What is the 8-bit two's complement binary representation of decimal -18?",
+    "question_hi": "दशमलव संख्या -18 का 8-बिट 2's कॉम्प्लीमेंट (Two's complement) बाइनरी निरूपण क्या है?",
+    "options_en": [
+      "10010010",
+      "11101101",
+      "11101110",
+      "00010010"
+    ],
+    "options_hi": [
+      "10010010",
+      "11101101",
+      "11101110",
+      "00010010"
+    ],
+    "correct_option": 2,
+    "explanation_en": "+18 = 00010010; 1's complement = 11101101; adding 1 yields 11101110.",
+    "explanation_hi": "+18 (00010010) का 1's कॉम्प्लीमेंट 11101101 है; +1 जोड़ने पर 11101110 प्राप्त होता है।",
+    "shortcut_en": "CS/GATE Principle: 11101110.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 11101110।",
+    "formula_text": "Number Systems — Two-s Complement Negative Representation",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "Digital Logic",
+    "topic_name": "Minimum NAND Gates for XOR",
+    "difficulty": "easy",
+    "question_en": "How many minimum 2-input NAND gates are required to implement a 2-input XOR gate (A ⊕ B)?",
+    "question_hi": "2-इनपुट XOR गेट (A ⊕ B) को बनाने के लिए न्यूनतम कितने 2-इनपुट NAND गेट की आवश्यकता होती है?",
+    "options_en": [
+      "2 NAND gates",
+      "4 NAND gates",
+      "3 NAND gates",
+      "5 NAND gates"
+    ],
+    "options_hi": [
+      "2 NAND गेट",
+      "4 NAND गेट",
+      "3 NAND गेट",
+      "5 NAND गेट"
+    ],
+    "correct_option": 1,
+    "explanation_en": "XOR needs 4 NAND gates (and XNOR takes 5 NAND gates; conversely XNOR takes 4 NOR gates).",
+    "explanation_hi": "2-इनपुट XOR गेट के लिए न्यूनतम 4 NAND गेट लगते हैं।",
+    "shortcut_en": "CS/GATE Principle: 4 NAND gates.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 4 NAND गेट।",
+    "formula_text": "Digital Logic — Minimum NAND Gates for XOR",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "Digital Logic",
+    "topic_name": "4-to-1 Multiplexer Select Lines",
+    "difficulty": "easy",
+    "question_en": "How many select lines are required for a 16-to-1 Multiplexer (MUX)?",
+    "question_hi": "16-टू-1 मल्टीप्लेक्सर (MUX) के लिए कितनी सेलेक्ट लाइनों (Select lines) की आवश्यकता होती है?",
+    "options_en": [
+      "2 select lines",
+      "8 select lines",
+      "16 select lines",
+      "4 select lines"
+    ],
+    "options_hi": [
+      "2 सेलेक्ट लाइनें",
+      "8 सेलेक्ट लाइनें",
+      "16 सेलेक्ट लाइनें",
+      "4 सेलेक्ट लाइनें"
+    ],
+    "correct_option": 3,
+    "explanation_en": "For 2^n inputs to 1 output, n select lines are needed: 16 = 2⁴ => 4 select lines.",
+    "explanation_hi": "2^n इनपुट हेतु n सेलेक्ट लाइन लगती हैं; 16 = 2⁴ अतः 4 सेलेक्ट लाइन।",
+    "shortcut_en": "CS/GATE Principle: 4 select lines.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 4 सेलेक्ट लाइनें।",
+    "formula_text": "Digital Logic — 4-to-1 Multiplexer Select Lines",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "Algorithms",
+    "topic_name": "Worst-Case Quicksort Comparison",
+    "difficulty": "easy",
+    "question_en": "What is the worst-case time complexity of standard randomized-less Quicksort on an already sorted array when picking the last element as pivot?",
+    "question_hi": "पहले से सॉर्ट किए गए ऐरे में अंतिम तत्व को पिवट चुनने पर क्विकसॉर्ट (Quicksort) की सबसे खराब समय जटिलता (Worst-case) क्या होती है?",
+    "options_en": [
+      "O(n²)",
+      "O(n log n)",
+      "O(log n)",
+      "O(n)"
+    ],
+    "options_hi": [
+      "O(n²)",
+      "O(n log n)",
+      "O(log n)",
+      "O(n)"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Unbalanced partitions of size 0 and (n-1) recur across n levels, yielding n(n-1)/2 = O(n²).",
+    "explanation_hi": "असंतुलित विभाजन के कारण वर्स्ट-केस जटिलता O(n²) हो जाती है (औसत केस O(n log n))।",
+    "shortcut_en": "CS/GATE Principle: O(n²).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: O(n²)।",
+    "formula_text": "Algorithms — Worst-Case Quicksort Comparison",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "Data Structures",
+    "topic_name": "Min-Heap Build Time",
+    "difficulty": "easy",
+    "question_en": "Building a binary Min-Heap from an unsorted array of n elements using the bottom-up Floyd's heapify method takes:",
+    "question_hi": "n तत्वों के अव्यवस्थित ऐरे से बॉटम-अप हीपिफाई विधि द्वारा बाइनरी मिन-हीप (Min-Heap) बनाने में कितना समय लगता है?",
+    "options_en": [
+      "O(n log n)",
+      "O(n)",
+      "O(log n)",
+      "O(n²)"
+    ],
+    "options_hi": [
+      "O(n log n)",
+      "O(n)",
+      "O(log n)",
+      "O(n²)"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Leaves require 0 swaps and height sums Σ (n / 2^(h+1)) × h converge to linear O(n).",
+    "explanation_hi": "बॉटम-अप Build-Heap में अधिकांश नोड्स नीचे की ओर कम गहराई पर होते हैं, अतः कुल समय O(n) आता है।",
+    "shortcut_en": "CS/GATE Principle: O(n).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: O(n)।",
+    "formula_text": "Data Structures — Min-Heap Build Time",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "Operating Systems",
+    "topic_name": "CPU Thrashing Cause",
+    "difficulty": "easy",
+    "question_en": "In virtual memory operating systems, \"Thrashing\" occurs primarily when:",
+    "question_hi": "वर्चुअल मेमोरी ऑपरेटिंग सिस्टम में \"थ्रैशिंग\" (Thrashing) मुख्यतः कब होती है?",
+    "options_en": [
+      "CPU cache hits 100% simultaneously",
+      "A single thread executes entirely inside L1 registers",
+      "Interrupt vectors disable hardware timers permanently",
+      "Processes spend more time swapping pages between RAM and disk than executing actual instructions"
+    ],
+    "options_hi": [
+      "CPU कैश एक साथ 100% हिट हो जाए",
+      "केवल एक थ्रेड L1 रजिस्टर में चले",
+      "इंटरप्ट वेक्टर स्थायी रूप से बंद हो जाएं",
+      "प्रोसेस वास्तविक निर्देश चलाने के बजाय RAM और डिस्क के बीच पेज स्वैप करने में अधिक समय बिताते हैं"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Over-multiprogramming causes working sets to exceed physical RAM, triggering continuous page faults.",
+    "explanation_hi": "आवश्यक फ्रेम न मिलने पर अत्यधिक पेज-फॉल्ट होते हैं और CPU उपयोग गिर जाता है।",
+    "shortcut_en": "CS/GATE Principle: Processes spend more time swapping pages between RAM and disk than executing actual instructions.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: प्रोसेस वास्तविक निर्देश चलाने के बजाय RAM और डिस्क के बीच पेज स्वैप करने में अधिक समय बिताते हैं।",
+    "formula_text": "Operating Systems — CPU Thrashing Cause",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "DBMS",
+    "topic_name": "ACID Atomicity Meaning",
+    "difficulty": "easy",
+    "question_en": "In relational database transactions, which ACID property guarantees an \"all-or-nothing\" commit or rollback outcome?",
+    "question_hi": "रिलेशनल डेटाबेस में ACID गुणों में से कौन सा गुण \"सब कुछ या कुछ नहीं\" (All-or-nothing) की गारंटी देता है?",
+    "options_en": [
+      "Atomicity",
+      "Isolation",
+      "Durability",
+      "Consistency"
+    ],
+    "options_hi": [
+      "परमाणुकता (Atomicity)",
+      "पृथक्करण (Isolation)",
+      "स्थायित्व (Durability)",
+      "संगतता (Consistency)"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Atomicity ensures partial crashes roll back cleanly so a transfer never debits one account without crediting the other.",
+    "explanation_hi": "Atomicity सुनिश्चित करती है कि या तो पूरा लेनदेन सफल हो या पूरी तरह रोलबैक हो जाए।",
+    "shortcut_en": "CS/GATE Principle: Atomicity.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: परमाणुकता (Atomicity)।",
+    "formula_text": "DBMS — ACID Atomicity Meaning",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "Computer Networks",
+    "topic_name": "OSI Transport Layer Unit",
+    "difficulty": "easy",
+    "question_en": "What is the Protocol Data Unit (PDU) name at the Transport Layer (Layer 4) of the OSI model for TCP?",
+    "question_hi": "OSI मॉडल की ट्रांसपोर्ट लेयर (लेयर 4) पर TCP की प्रोटोकॉल डेटा इकाई (PDU) को क्या कहा जाता है?",
+    "options_en": [
+      "Frame (Data Link)",
+      "Segment",
+      "Packet (Network)",
+      "Bit Stream (Physical)"
+    ],
+    "options_hi": [
+      "फ्रेम (डेटा लिंक)",
+      "सेगमेंट (Segment)",
+      "पैकेट (नेटवर्क)",
+      "बिट स्ट्रीम (फिजिकल)"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Layer 1: Bit, Layer 2: Frame, Layer 3: Packet, Layer 4: Segment (TCP) / Datagram (UDP).",
+    "explanation_hi": "डेटा लिंक पर Frame, नेटवर्क पर Packet और ट्रांसपोर्ट लेयर पर TCP Segment कहा जाता है।",
+    "shortcut_en": "CS/GATE Principle: Segment.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: सेगमेंट (Segment)।",
+    "formula_text": "Computer Networks — OSI Transport Layer Unit",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "Discrete Math",
+    "topic_name": "Euler Planar Formula",
+    "difficulty": "easy",
+    "question_en": "For any connected planar graph drawn without crossing edges having V = 6 vertices and E = 9 edges, how many faces (F, including outer infinite region) exist?",
+    "question_hi": "बिना कटी भुजाओं वाले जुड़े समतलीय ग्राफ (Planar graph) में V = 6 शीर्ष और E = 9 भुजाएं हैं। इसमें कितने फलक (Faces, बाहरी सहित) होंगे?",
+    "options_en": [
+      "4 faces",
+      "6 faces",
+      "5 faces",
+      "3 faces"
+    ],
+    "options_hi": [
+      "4 फलक",
+      "6 फलक",
+      "5 फलक",
+      "3 फलक"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Euler's Planar Formula: V - E + F = 2 => F = 2 - 6 + 9 = 5.",
+    "explanation_hi": "ऑयलर सूत्र V - E + F = 2 से F = 2 - 6 + 9 = 5।",
+    "shortcut_en": "CS/GATE Principle: 5 faces.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 5 फलक।",
+    "formula_text": "Discrete Math — Euler Planar Formula",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "Computer Organization",
+    "topic_name": "Harvard vs Von Neumann Architecture",
+    "difficulty": "easy",
+    "question_en": "The key distinction of Harvard computer architecture compared to Von Neumann architecture is:",
+    "question_hi": "वॉन न्यूमैन आर्किटेक्चर की तुलना में हार्वर्ड कंप्यूटर आर्किटेक्चर की मुख्य विशेषता क्या है?",
+    "options_en": [
+      "Complete absence of an ALU",
+      "Executing strictly decimal arithmetic instead of binary",
+      "Storing OS kernels inside mechanical punch cards",
+      "Physically separate memory storage and buses for instructions and data"
+    ],
+    "options_hi": [
+      "ALU का पूर्ण अभाव",
+      "बाइनरी के स्थान पर केवल दशमलव गणना",
+      "पंच कार्ड में कर्नेल संग्रहण",
+      "निर्देशों और डेटा के लिए अलग-अलग मेमोरी और अलग बसें होना"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Separate instruction and data buses avoid the Von Neumann fetch bottleneck and allow simultaneous access.",
+    "explanation_hi": "हार्वर्ड आर्किटेक्चर में निर्देश और डेटा साथ-साथ अलग बसों से एक्सेस किए जा सकते हैं।",
+    "shortcut_en": "CS/GATE Principle: Physically separate memory storage and buses for instructions and data.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: निर्देशों और डेटा के लिए अलग-अलग मेमोरी और अलग बसें होना।",
+    "formula_text": "Computer Organization — Harvard vs Von Neumann Architecture",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "Theory of Computation",
+    "topic_name": "DFA Deterministic Transition",
+    "difficulty": "easy",
+    "question_en": "Which formal language class is recognized identically by Deterministic Finite Automata (DFA), NFA, and Regular Expressions?",
+    "question_hi": "DFA, NFA और रेगुलर एक्सप्रेशन द्वारा समान रूप से कौन सी औपचारिक भाषा श्रेणी पहचानी जाती है?",
+    "options_en": [
+      "Context-Free Languages (Type-2)",
+      "Regular Languages (Type-3)",
+      "Context-Sensitive Languages (Type-1)",
+      "Recursively Enumerable Languages (Type-0)"
+    ],
+    "options_hi": [
+      "प्रसंग-मुक्त भाषाएँ (Type-2)",
+      "नियमित भाषाएँ (Regular Languages — Type-3)",
+      "प्रसंग-संवेदनशील भाषाएँ (Type-1)",
+      "पुनरावर्ती गणनीय भाषाएँ (Type-0)"
+    ],
+    "correct_option": 1,
+    "explanation_en": "In Chomsky Hierarchy: Type-3 Regular = Finite Automata; Type-2 Context-Free = Pushdown Automata.",
+    "explanation_hi": "चॉम्स्की पदानुक्रम में नियमित भाषाओं की पहचान परिमित ऑटोमेटा (DFA/NFA) से होती है।",
+    "shortcut_en": "CS/GATE Principle: Regular Languages (Type-3).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: नियमित भाषाएँ (Regular Languages — Type-3)।",
+    "formula_text": "Theory of Computation — DFA Deterministic Transition",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "Compiler Design",
+    "topic_name": "Lexical Analyzer Output Unit",
+    "difficulty": "easy",
+    "question_en": "The very first phase of a compiler (Lexical Analyzer / Scanner) reads raw source characters and outputs a stream of:",
+    "question_hi": "कंपाइलर का पहला चरण (लेक्सिकल एनालाइजर / स्कैनर) सोर्स कोड के अक्षरों को पढ़कर किसकी श्रृंखला आउटपुट करता है?",
+    "options_en": [
+      "Tokens",
+      "Parse Trees",
+      "Three-Address Code",
+      "Relocatable Machine Object Files"
+    ],
+    "options_hi": [
+      "टोकन्स (Tokens)",
+      "पार्स ट्री",
+      "थ्री-एड्रेस कोड",
+      "रीलोकेटेबल ऑब्जेक्ट फाइल"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Scanner strips comments/whitespace and groups lexemes into tokens like <id, 1>, <keyword, while> for the Syntax Parser.",
+    "explanation_hi": "लेक्सिकल एनालाइजर वाइटस्पेस हटाकर कोड को सिंटैक्स एनालाइजर के लिए टोकन्स में विभाजित करता है।",
+    "shortcut_en": "CS/GATE Principle: Tokens.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: टोकन्स (Tokens)।",
+    "formula_text": "Compiler Design — Lexical Analyzer Output Unit",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "Digital Logic",
+    "topic_name": "JK Flip-Flop Toggle Condition",
+    "difficulty": "easy",
+    "question_en": "In a clocked JK Flip-Flop, when both inputs J = 1 and K = 1 simultaneously, the next output state Q(next) exhibits:",
+    "question_hi": "क्लॉक्ड JK फ्लिप-फ्लॉप में जब दोनों इनपुट J = 1 और K = 1 हों, तो अगला आउटपुट Q(next) क्या प्रदर्शित करता है?",
+    "options_en": [
+      "Hold / No change (Q)",
+      "Forced Reset (0)",
+      "Invalid Forbidden Race Undefined",
+      "Toggle (Complement of present state Q')"
+    ],
+    "options_hi": [
+      "अपरिवर्तित अवस्था (Q)",
+      "अनिवार्य रीसेट (0)",
+      "अमान्य प्रतिबंधित अवस्था",
+      "टॉगल (वर्तमान अवस्था का विपरीत Q')"
+    ],
+    "correct_option": 3,
+    "explanation_en": "JK resolves SR's S=R=1 invalid state cleanly into Toggling: J=0,K=0 Hold; 0,1 Reset; 1,0 Set; 1,1 Toggle.",
+    "explanation_hi": "J=1, K=1 पर JK फ्लिप-फ्लॉप अपनी अवस्था बदलता (Toggle) है।",
+    "shortcut_en": "CS/GATE Principle: Toggle (Complement of present state Q').",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: टॉगल (वर्तमान अवस्था का विपरीत Q')।",
+    "formula_text": "Digital Logic — JK Flip-Flop Toggle Condition",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "Data Structures",
+    "topic_name": "Strict Binary Tree Leaf Count",
+    "difficulty": "easy",
+    "question_en": "A full (strict) binary tree where every internal node has exact 2 children contains 15 internal nodes. How many leaf nodes does it have?",
+    "question_hi": "एक पूर्ण (Strict) बाइनरी ट्री जिसमें प्रत्येक आंतरिक नोड के ठीक 2 संतान हैं, उसमें 15 आंतरिक नोड हैं। इसमें कितनी पत्तियाँ (Leaf nodes) होंगी?",
+    "options_en": [
+      "14 leaves",
+      "15 leaves",
+      "16 leaves",
+      "30 leaves"
+    ],
+    "options_hi": [
+      "14 पत्तियाँ",
+      "15 पत्तियाँ",
+      "16 पत्तियाँ",
+      "30 पत्तियाँ"
+    ],
+    "correct_option": 2,
+    "explanation_en": "In any strict binary tree, number of leaves L = I + 1 = 15 + 1 = 16.",
+    "explanation_hi": "स्ट्रिक्ट बाइनरी ट्री में पत्तियाँ L = आंतरिक नोड + 1 = 16 होती हैं।",
+    "shortcut_en": "CS/GATE Principle: 16 leaves.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 16 पत्तियाँ।",
+    "formula_text": "Data Structures — Strict Binary Tree Leaf Count",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "Computer Networks",
+    "topic_name": "IPv4 Classless CIDR Usable Hosts",
+    "difficulty": "easy",
+    "question_en": "How many usable host IPv4 addresses are available inside a /26 subnet mask (excluding network & broadcast addresses)?",
+    "question_hi": "/26 सबनेट मास्क (IPv4) के भीतर उपयोग योग्य होस्ट पतों की संख्या (नेटवर्क व ब्रॉडकास्ट छोड़कर) कितनी होती है?",
+    "options_en": [
+      "62 hosts",
+      "64 hosts",
+      "30 hosts",
+      "126 hosts"
+    ],
+    "options_hi": [
+      "62 होस्ट",
+      "64 होस्ट",
+      "30 होस्ट",
+      "126 होस्ट"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Host bits = 32 - 26 = 6. Usable hosts = 2⁶ - 2 = 64 - 2 = 62.",
+    "explanation_hi": "होस्ट बिट्स = 32 - 26 = 6 => उपयोग योग्य होस्ट = 2⁶ - 2 = 62।",
+    "shortcut_en": "CS/GATE Principle: 62 hosts.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 62 होस्ट।",
+    "formula_text": "Computer Networks — IPv4 Classless CIDR Usable Hosts",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "Computer Organization",
+    "topic_name": "Direct-Mapped Cache Tag Bits",
+    "difficulty": "moderate",
+    "question_en": "A CPU has a 32-bit byte-addressable physical memory and a 64 KB direct-mapped cache with 64-byte blocks. How many bits are in the Tag field?",
+    "question_hi": "32-बिट बाइट-एड्रेसेबल मेमोरी वाले CPU में 64 KB डायरेक्ट-मैप्ड कैश और 64-बाइट ब्लॉक हैं। टैग (Tag) फील्ड में कितने बिट्स होंगे?",
+    "options_en": [
+      "10 bits",
+      "16 bits",
+      "20 bits",
+      "14 bits"
+    ],
+    "options_hi": [
+      "10 बिट्स",
+      "16 बिट्स",
+      "20 बिट्स",
+      "14 बिट्स"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Block offset = log2(64) = 6 bits. Number of cache lines = 64 KB / 64 B = 1024 = 2¹⁰ => Index = 10 bits. Tag = 32 - 10 - 6 = 16 bits.",
+    "explanation_hi": "ऑफसेट = 6 बिट्स, कैश लाइन्स = 1024 => इंडेक्स = 10 बिट्स => टैग = 32 - 16 = 16 बिट्स।",
+    "shortcut_en": "CS/GATE Principle: 16 bits.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 16 बिट्स।",
+    "formula_text": "Computer Organization — Direct-Mapped Cache Tag Bits",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "Computer Organization",
+    "topic_name": "Pipeline Speedup Five Stages",
+    "difficulty": "moderate",
+    "question_en": "An unpipelined processor takes 10 ns per instruction. A 5-stage pipeline has 2 ns stage delay (plus 0.5 ns latch overhead => 2.5 ns clock cycle). What is ideal steady-state speedup?",
+    "question_hi": "बिना पाइपलाइन वाला प्रोसेसर प्रति निर्देश 10 ns लेता है। 5-स्टेज पाइपलाइन का क्लॉक चक्र 2.5 ns है। आदर्श स्थिति में स्पीडअप कितना होगा?",
+    "options_en": [
+      "5x",
+      "4x",
+      "2.5x",
+      "2x"
+    ],
+    "options_hi": [
+      "5 गुना",
+      "4 गुना",
+      "2.5 गुना",
+      "2 गुना"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Ideal speedup = T_nonpipe / T_pipe_cycle = 10 ns / 2.5 ns = 4.",
+    "explanation_hi": "स्पीडअप = 10 / 2.5 = 4 गुना।",
+    "shortcut_en": "CS/GATE Principle: 4x.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 4 गुना।",
+    "formula_text": "Computer Organization — Pipeline Speedup Five Stages",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "Operating Systems",
+    "topic_name": "Effective Memory Access Time with TLB",
+    "difficulty": "moderate",
+    "question_en": "A paging system has a TLB hit ratio of 90%. TLB lookup takes 10 ns and main memory access takes 100 ns (single-level page table). Calculate Effective Access Time (EAT).",
+    "question_hi": "एक पेजिंग सिस्टम में TLB हिट अनुपात 90% है। TLB लुकअप समय 10 ns और मुख्य मेमोरी एक्सेस 100 ns है। प्रभावी एक्सेस समय (EAT) ज्ञात करें।",
+    "options_en": [
+      "110 ns",
+      "200 ns",
+      "130 ns",
+      "120 ns"
+    ],
+    "options_hi": [
+      "110 ns",
+      "200 ns",
+      "130 ns",
+      "120 ns"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Hit: 10 + 100 = 110 ns (prob 0.9). Miss: 10 + 100 (page table) + 100 (data) = 210 ns (prob 0.1). EAT = 0.9×110 + 0.1×210 = 99 + 21 = 120 ns.",
+    "explanation_hi": "हिट: 110 ns (0.9) + मिस: 210 ns (0.1) = 99 + 21 = 120 ns।",
+    "shortcut_en": "CS/GATE Principle: 120 ns.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 120 ns।",
+    "formula_text": "Operating Systems — Effective Memory Access Time with TLB",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "Operating Systems",
+    "topic_name": "SRTF Preemptive Average Waiting Time",
+    "difficulty": "moderate",
+    "question_en": "Processes P1(Arrival 0, Burst 6 ms), P2(Arrival 2, Burst 2 ms), and P3(Arrival 3, Burst 1 ms) run under Shortest Remaining Time First (SRTF). Find average waiting time.",
+    "question_hi": "P1(आगमन 0, बर्स्ट 6), P2(2, 2) और P3(3, 1) SRTF शेड्यूलिंग से चलते हैं। औसत प्रतीक्षा समय (ms में) ज्ञात कीजिए।",
+    "options_en": [
+      "1.33 ms",
+      "3.00 ms",
+      "2.00 ms",
+      "0.67 ms"
+    ],
+    "options_hi": [
+      "1.33 ms",
+      "3.00 ms",
+      "2.00 ms",
+      "0.67 ms"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Gantt: 0-2 P1(rem 4); 2-4 P2 completes at 4 (wait 0); 4-5 P3 completes at 5 (wait 1); 5-9 P1 finishes at 9 (wait 9-6=3). Total wait = 0+1+3 = 4 ms => avg = 4/3 ≈ 1.33 ms.",
+    "explanation_hi": "कुल प्रतीक्षा = P1(3) + P2(0) + P3(1) = 4 ms; औसत = 4/3 = 1.33 ms।",
+    "shortcut_en": "CS/GATE Principle: 1.33 ms.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 1.33 ms।",
+    "formula_text": "Operating Systems — SRTF Preemptive Average Waiting Time",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "Computer Networks",
+    "topic_name": "Stop-and-Wait Channel Efficiency",
+    "difficulty": "moderate",
+    "question_en": "A sender transmits 1,000-byte frames over a 1 Mbps link with one-way propagation delay Tp = 12 ms. Find Stop-and-Wait link efficiency (neglecting ACK transmission time).",
+    "question_hi": "1 Mbps लिंक पर 1,000-बाइट फ्रेम भेजे जाते हैं जहाँ एक-तरफा प्रसार विलंब Tp = 12 ms है। स्टॉप-एंड-वेट दक्षता ज्ञात कीजिए।",
+    "options_en": [
+      "50%",
+      "12.5%",
+      "25%",
+      "33.3%"
+    ],
+    "options_hi": [
+      "50%",
+      "12.5%",
+      "25%",
+      "33.3%"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Tt = (1000 × 8 bits) / 10⁶ bps = 8 ms. Parameter a = Tp / Tt = 12 / 8 = 1.5. Efficiency = 1 / (1 + 2a) = 1 / 4 = 25%.",
+    "explanation_hi": "Tt = 8 ms, a = 12/8 = 1.5; दक्षता = 1/(1+2a) = 1/4 = 25%।",
+    "shortcut_en": "CS/GATE Principle: 25%.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 25%।",
+    "formula_text": "Computer Networks — Stop-and-Wait Channel Efficiency",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "Algorithms",
+    "topic_name": "Master Theorem Recurrence Solution",
+    "difficulty": "moderate",
+    "question_en": "Solve the recurrence T(n) = 4T(n/2) + n² using the Master Theorem.",
+    "question_hi": "मास्टर प्रमेय (Master Theorem) द्वारा पुनरावृत्ति संबंध T(n) = 4T(n/2) + n² का हल क्या होगा?",
+    "options_en": [
+      "Θ(n²)",
+      "Θ(n² log n)",
+      "Θ(n³)",
+      "Θ(n log n)"
+    ],
+    "options_hi": [
+      "Θ(n²)",
+      "Θ(n² log n)",
+      "Θ(n³)",
+      "Θ(n log n)"
+    ],
+    "correct_option": 1,
+    "explanation_en": "a = 4, b = 2 => n^(log_b a) = n^(log2 4) = n². Since f(n) = n² matches Case 2 (k = 0), T(n) = Θ(n² log n).",
+    "explanation_hi": "n^(log2 4) = n² और f(n) = n² बराबर होने से केस 2 लागू होता है: Θ(n² log n)।",
+    "shortcut_en": "CS/GATE Principle: Θ(n² log n).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: Θ(n² log n)।",
+    "formula_text": "Algorithms — Master Theorem Recurrence Solution",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "Algorithms",
+    "topic_name": "Dijkstra Shortest Path Restriction",
+    "difficulty": "moderate",
+    "question_en": "Standard Dijkstra's greedy single-source shortest path algorithm can fail to produce correct shortest paths when a graph contains:",
+    "question_hi": "मानक डायक्स्ट्रा (Dijkstra) एल्गोरिदम किस प्रकार के ग्राफ में गलत न्यूनतम पथ परिणाम दे सकता है?",
+    "options_en": [
+      "Cycles of strictly positive edges",
+      "Disconnected components with zero edges",
+      "Negative-weight edges",
+      "Directed Acyclic Graphs with all edges equal to 5"
+    ],
+    "options_hi": [
+      "केवल धनात्मक भार वाले चक्र",
+      "असंबद्ध घटक",
+      "ऋणात्मक भार (Negative-weight) वाली भुजाएं",
+      "समान धनात्मक भार वाले DAG"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Once Dijkstra marks a vertex finalized, a later negative edge could shrink its distance; Bellman-Ford handles negative edges safely.",
+    "explanation_hi": "ऋणात्मक भुजाओं पर ग्रीडी चयन असफल हो सकता है; इसके लिए बेलमैन-फोर्ड का उपयोग होता है।",
+    "shortcut_en": "CS/GATE Principle: Negative-weight edges.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: ऋणात्मक भार (Negative-weight) वाली भुजाएं।",
+    "formula_text": "Algorithms — Dijkstra Shortest Path Restriction",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "DBMS",
+    "topic_name": "BCNF Strict Determinant Condition",
+    "difficulty": "moderate",
+    "question_en": "A relational table R is in Boyce-Codd Normal Form (BCNF) if and only if for every non-trivial functional dependency X -> Y holding on R:",
+    "question_hi": "कोई रिलेशन R बॉयस-कॉड नॉर्मल फॉर्म (BCNF) में तब होता है जब प्रत्येक गैर-तुच्छ निर्भरता X -> Y के लिए:",
+    "options_en": [
+      "X is a superkey of R",
+      "Y is a non-prime attribute only",
+      "X is a proper subset of a candidate key",
+      "Every attribute is atomic (1NF only)"
+    ],
+    "options_hi": [
+      "X, R की एक सुपरकी (Superkey) हो",
+      "Y केवल गैर-प्राइम एट्रिब्यूट हो",
+      "X कैंडिडेट की का उचित उपसमुच्चय हो",
+      "प्रत्येक मान परमाण्विक हो (1NF)"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Unlike 3NF (which also allows Y prime), BCNF strictly insists every determinant X of non-trivial X -> Y be a superkey.",
+    "explanation_hi": "BCNF में प्रत्येक गैर-तुच्छ कार्यात्मक निर्भरता X -> Y का बायां पक्ष X अनिवार्यतः सुपरकी होना चाहिए।",
+    "shortcut_en": "CS/GATE Principle: X is a superkey of R.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: X, R की एक सुपरकी (Superkey) हो।",
+    "formula_text": "DBMS — BCNF Strict Determinant Condition",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "DBMS",
+    "topic_name": "Conflict Serializability Precedence Graph",
+    "difficulty": "moderate",
+    "question_en": "How do you test whether a concurrent database transaction schedule S is conflict-serializable?",
+    "question_hi": "किसी समवर्ती डेटाबेस शेड्यूल S की कॉन्फ्लिक्ट सीरियलाइजेबिलिटी (Conflict serializability) कैसे जांची जाती है?",
+    "options_en": [
+      "Count total read operations only",
+      "Check that transactions arrive in alphabetical order",
+      "Ensure zero SELECT queries run on primary keys",
+      "Construct its precedence (dependency) graph and check that it contains ZERO directed cycles (is a DAG)"
+    ],
+    "options_hi": [
+      "केवल कुल रीड ऑपरेशनों की गिनती करना",
+      "वर्णानुक्रम आगमन जांचना",
+      "प्राइमरी की पर क्वेरी रोकना",
+      "प्रेसीडेंस (निर्भरता) ग्राफ बनाकर जांचना कि उसमें कोई चक्र (Cycle) न हो"
+    ],
+    "correct_option": 3,
+    "explanation_en": "An acyclic precedence graph permits a topological sort giving an equivalent serial schedule order.",
+    "explanation_hi": "यदि प्रेसीडेंस ग्राफ चक्रीय-रहित (Acyclic) हो, तो शेड्यूल कॉन्फ्लिक्ट सीरियलाइजेबल होता है।",
+    "shortcut_en": "CS/GATE Principle: Construct its precedence (dependency) graph and check that it contains ZERO directed cycles (is a DAG).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: प्रेसीडेंस (निर्भरता) ग्राफ बनाकर जांचना कि उसमें कोई चक्र (Cycle) न हो।",
+    "formula_text": "DBMS — Conflict Serializability Precedence Graph",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "Digital Logic",
+    "topic_name": "4-Variable K-Map Octet Reduction",
+    "difficulty": "moderate",
+    "question_en": "In a 4-variable Karnaugh Map (A, B, C, D), simplifying a single valid group of 8 adjacent 1s (an octet) eliminates how many literals?",
+    "question_hi": "4-वेरिएबल कार्नॉफ मैप (K-Map) में 8 आसन्न 1 के समूह (ऑक्टेट) को सरल करने पर एक उत्पाद पद से कितने वेरिएबल/लिटरल समाप्त हो जाते हैं?",
+    "options_en": [
+      "1 variable",
+      "2 variables",
+      "3 variables (leaving 1 literal)",
+      "4 variables"
+    ],
+    "options_hi": [
+      "1 वेरिएबल",
+      "2 वेरिएबल",
+      "3 वेरिएबल (केवल 1 लिटरल शेष)",
+      "4 वेरिएबल"
+    ],
+    "correct_option": 2,
+    "explanation_en": "A group of 2^k cells eliminates k literals. Here 8 = 2³, so 3 literals drop out, leaving 4 - 3 = 1 literal.",
+    "explanation_hi": "2^k का समूह k लिटरल हटाता है; 8 = 2³ अतः 3 वेरिएबल हटते हैं और 1 शेष रहता है।",
+    "shortcut_en": "CS/GATE Principle: 3 variables (leaving 1 literal).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 3 वेरिएबल (केवल 1 लिटरल शेष)।",
+    "formula_text": "Digital Logic — 4-Variable K-Map Octet Reduction",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "Data Structures",
+    "topic_name": "Hashing Open Addressing Secondary Clustering",
+    "difficulty": "moderate",
+    "question_en": "Which collision resolution strategy in open-addressed hash tables eliminates primary clustering while still suffering from mild secondary clustering (keys hashing to the same slot follow identical probe sequences)?",
+    "question_hi": "ओपन-एड्रेसिंग हैश टेबल में कौन सी विधि प्राइमरी क्लस्टरिंग को दूर करती है लेकिन समान हैश स्लॉट वाली कुंजियों के कारण हल्की सेकेंडरी क्लस्टरिंग दर्शाती है?",
+    "options_en": [
+      "Quadratic probing",
+      "Linear probing",
+      "Separate chaining with linked lists",
+      "Double hashing"
+    ],
+    "options_hi": [
+      "क्वाड्रेटिक प्रोबिंग (Quadratic probing)",
+      "लीनियर प्रोबिंग",
+      "लिंक्ड लिस्ट चेनिंग",
+      "डबल हैशिंग"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Linear probing causes primary clustering; quadratic probing fixes primary but has secondary clustering; double hashing avoids both.",
+    "explanation_hi": "लीनियर प्रोबिंग में प्राइमरी, क्वाड्रेटिक में सेकेंडरी क्लस्टरिंग होती है, जबकि डबल हैशिंग दोनों से बचती है।",
+    "shortcut_en": "CS/GATE Principle: Quadratic probing.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: क्वाड्रेटिक प्रोबिंग (Quadratic probing)।",
+    "formula_text": "Data Structures — Hashing Open Addressing Secondary Clustering",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "Discrete Math",
+    "topic_name": "Complete Graph Edge Count K9",
+    "difficulty": "moderate",
+    "question_en": "How many edges exist in a simple undirected complete graph K9 with 9 vertices?",
+    "question_hi": "9 शीर्षों वाले एक सरल अप्रत्यक्ष पूर्ण ग्राफ (K9) में कितनी भुजाएं (Edges) होती हैं?",
+    "options_en": [
+      "45 edges",
+      "72 edges",
+      "18 edges",
+      "36 edges"
+    ],
+    "options_hi": [
+      "45 भुजाएं",
+      "72 भुजाएं",
+      "18 भुजाएं",
+      "36 भुजाएं"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Edges in Kn = n(n - 1)/2 = (9 × 8)/2 = 36.",
+    "explanation_hi": "पूर्ण ग्राफ Kn में भुजाएं = n(n-1)/2 = (9×8)/2 = 36।",
+    "shortcut_en": "CS/GATE Principle: 36 edges.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 36 भुजाएं।",
+    "formula_text": "Discrete Math — Complete Graph Edge Count K9",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "Discrete Math",
+    "topic_name": "Pigeonhole Principle Guarantee",
+    "difficulty": "moderate",
+    "question_en": "What is the minimum number of students needed in a hall to guarantee that at least 4 students were born in the same calendar month?",
+    "question_hi": "एक हॉल में न्यूनतम कितने छात्र होने चाहिए ताकि यह सुनिश्चित हो सके कि कम से कम 4 छात्रों का जन्म एक ही कैलेंडर महीने में हुआ है?",
+    "options_en": [
+      "36 students",
+      "37 students",
+      "48 students",
+      "16 students"
+    ],
+    "options_hi": [
+      "36 छात्र",
+      "37 छात्र",
+      "48 छात्र",
+      "16 छात्र"
+    ],
+    "correct_option": 1,
+    "explanation_en": "By Generalized Pigeonhole Principle: 12 months × (4 - 1) + 1 = 36 + 1 = 37 students.",
+    "explanation_hi": "पिजनहोल सिद्धांत से: 12 × (4 - 1) + 1 = 37 छात्र।",
+    "shortcut_en": "CS/GATE Principle: 37 students.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 37 छात्र।",
+    "formula_text": "Discrete Math — Pigeonhole Principle Guarantee",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "Operating Systems",
+    "topic_name": "Banker Safety Deadlock Avoidance",
+    "difficulty": "moderate",
+    "question_en": "Edsger Dijkstra's Banker's Algorithm belongs to which deadlock handling category?",
+    "question_hi": "एड्सगर डायक्स्ट्रा का बैंकर एल्गोरिदम (Banker's Algorithm) डेडलॉक प्रबंधन की किस श्रेणी में आता है?",
+    "options_en": [
+      "Deadlock Prevention (breaking Hold & Wait)",
+      "Deadlock Ignorance (Ostrich algorithm)",
+      "Deadlock Avoidance",
+      "Process Starvation Scheduling"
+    ],
+    "options_hi": [
+      "डेडलॉक निवारण (Hold & Wait तोड़ना)",
+      "डेडलॉक अनदेखी (Ostrich)",
+      "डेडलॉक परिहार (Deadlock Avoidance)",
+      "स्टार्वेशन शेड्यूलिंग"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Banker's algorithm tests each allocation request for a \"safe sequence\" using Max, Allocation, and Available matrices.",
+    "explanation_hi": "बैंकर एल्गोरिदम संसाधन आवंटन से पहले सुरक्षित अनुक्रम (Safe sequence) जांचकर डेडलॉक टालता है।",
+    "shortcut_en": "CS/GATE Principle: Deadlock Avoidance.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: डेडलॉक परिहार (Deadlock Avoidance)।",
+    "formula_text": "Operating Systems — Banker Safety Deadlock Avoidance",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "Computer Organization",
+    "topic_name": "Virtual Address Space Translation",
+    "difficulty": "moderate",
+    "question_en": "A system uses 32-bit virtual addresses with a 4 KB page size and 4-byte Page Table Entries (PTEs). What is the size of a single-level page table per process?",
+    "question_hi": "32-बिट वर्चुअल एड्रेस, 4 KB पेज आकार और 4-बाइट PTE वाले सिस्टम में प्रति प्रोसेस सिंगल-लेवल पेज टेबल का आकार क्या होगा?",
+    "options_en": [
+      "4 MB",
+      "1 MB",
+      "16 MB",
+      "512 KB"
+    ],
+    "options_hi": [
+      "4 MB",
+      "1 MB",
+      "16 MB",
+      "512 KB"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Virtual pages = 2³² / 2¹² = 2²⁰ (1M pages). Table size = 2²⁰ × 4 bytes = 4 MB.",
+    "explanation_hi": "वर्चुअल पेज = 2²⁰; टेबल आकार = 2²⁰ × 4 बाइट्स = 4 MB।",
+    "shortcut_en": "CS/GATE Principle: 4 MB.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 4 MB।",
+    "formula_text": "Computer Organization — Virtual Address Space Translation",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "Computer Networks",
+    "topic_name": "TCP Congestion Slow Start Growth",
+    "difficulty": "moderate",
+    "question_en": "During TCP Slow Start (prior to reaching ssthresh), how does the congestion window (cwnd) grow for every entire Round-Trip Time (RTT) when all ACKs arrive cleanly?",
+    "question_hi": "TCP स्लो स्टार्ट चरण में (ssthresh से पहले), प्रत्येक पूर्ण RTT में सभी ACK मिलने पर कंजेशन विंडो (cwnd) कैसे बढ़ती है?",
+    "options_en": [
+      "Linearly by +1 MSS per RTT",
+      "Halves every RTT",
+      "Stays frozen at 1 MSS until FIN",
+      "Exponentially (roughly doubles every RTT)"
+    ],
+    "options_hi": [
+      "प्रत्येक RTT में रैखिक +1 MSS",
+      "प्रत्येक RTT में आधी हो जाती है",
+      "अंत तक 1 MSS पर स्थिर रहती है",
+      "चरघातांकी रूप से (लगभग प्रत्येक RTT में दोगुनी)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Increasing cwnd by 1 MSS per ACK received effectively doubles cwnd per RTT until Congestion Avoidance switches to linear (+1 MSS/RTT).",
+    "explanation_hi": "स्लो स्टार्ट में प्रति ACK +1 होने से प्रत्येक RTT में विंडो दोगुनी (चरघातांकी) होती है, और कंजेशन अवॉइडेंस में रैखिक।",
+    "shortcut_en": "CS/GATE Principle: Exponentially (roughly doubles every RTT).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: चरघातांकी रूप से (लगभग प्रत्येक RTT में दोगुनी)।",
+    "formula_text": "Computer Networks — TCP Congestion Slow Start Growth",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "DBMS",
+    "topic_name": "B+ Tree vs B-Tree Benefit",
+    "difficulty": "moderate",
+    "question_en": "Why do relational database engines (MySQL InnoDB, PostgreSQL) prefer B+ Trees over standard B-Trees for disk-backed table indexes?",
+    "question_hi": "रिलेशनल डेटाबेस इंजन (InnoDB, PostgreSQL) डिस्क इंडेक्सिंग के लिए मानक B-Tree की तुलना में B+ Tree को क्यों प्राथमिकता देते हैं?",
+    "options_en": [
+      "Internal nodes hold keys only (higher branching fanout -> shallower height) and leaves form a linked list for fast range scans",
+      "B+ Trees require zero balanced splitting on inserts",
+      "B+ Trees consume O(1) RAM regardless of row count",
+      "B-Trees cannot store integer keys"
+    ],
+    "options_hi": [
+      "आंतरिक नोड्स केवल कुंजियाँ रखते हैं (अधिक फैनआउट, कम ऊँचाई) और पत्तियाँ रेंज स्कैन हेतु लिंक्ड लिस्ट बनाती हैं",
+      "B+ Tree को इन्सर्ट पर विभाजन की आवश्यकता नहीं होती",
+      "पंक्तियों से स्वतंत्र O(1) मेमोरी लगती है",
+      "B-Tree में पूर्णांक कुंजी नहीं रखी जा सकती"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Omitting record pointers from internal nodes packs many more keys per 8KB/16KB disk page, cutting disk I/Os.",
+    "explanation_hi": "आंतरिक नोड्स में डेटा पॉइंटर न होने से फैनआउट बढ़ता है और पत्तियों की लिंक्ड लिस्ट तेज़ BETWEEN रेंज क्वेरी संभव बनाती है।",
+    "shortcut_en": "CS/GATE Principle: Internal nodes hold keys only (higher branching fanout -> shallower height) and leaves form a linked list for fast range scans.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: आंतरिक नोड्स केवल कुंजियाँ रखते हैं (अधिक फैनआउट, कम ऊँचाई) और पत्तियाँ रेंज स्कैन हेतु लिंक्ड लिस्ट बनाती हैं।",
+    "formula_text": "DBMS — B+ Tree vs B-Tree Benefit",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "Theory of Computation",
+    "topic_name": "Halting Problem Decidability",
+    "difficulty": "moderate",
+    "question_en": "Which statement accurately classifies the Halting Problem (determining whether an arbitrary Turing Machine halts on input w)?",
+    "question_hi": "हॉल्टिंग समस्या (यह तय करना कि कोई यादृच्छिक ट्यूरिंग मशीन दिए गए इनपुट पर रुकेगी या नहीं) किस वर्ग में आती है?",
+    "options_en": [
+      "Decidable in polynomial time P",
+      "Undecidable, though Recursively Enumerable (Semi-decidable)",
+      "Recognizable by a Pushdown Automaton",
+      "Not even Recursively Enumerable"
+    ],
+    "options_hi": [
+      "बहुपद समय P में निर्णनीय",
+      "अनिर्णनीय (Undecidable), यद्यपि पुनरावर्ती गणनीय (RE / अर्ध-निर्णनीय)",
+      "पुशडाउन ऑटोमेटा द्वारा हल",
+      "पुनरावर्ती गणनीय भी नहीं"
+    ],
+    "correct_option": 1,
+    "explanation_en": "We can simulate TM and accept if it halts (making HALT_TM RE), but no algorithm always halts saying NO for infinite loops.",
+    "explanation_hi": "यदि मशीन रुकती है तो सिमुलेशन हाँ कह सकता है (RE), पर अनंत लूप पर नहीं कहने की कोई सार्वभौम विधि नहीं है (Undecidable)।",
+    "shortcut_en": "CS/GATE Principle: Undecidable, though Recursively Enumerable (Semi-decidable).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: अनिर्णनीय (Undecidable), यद्यपि पुनरावर्ती गणनीय (RE / अर्ध-निर्णनीय)।",
+    "formula_text": "Theory of Computation — Halting Problem Decidability",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "Digital Logic",
+    "topic_name": "Ripple Carry Adder Propagation Delay",
+    "difficulty": "moderate",
+    "question_en": "In an n-bit Ripple Carry Adder where each full adder takes T_carry to compute its carry-out and T_sum for sum (with T_carry = 20 ns), a 16-bit addition worst-case delay is roughly:",
+    "question_hi": "एक n-बिट रिपल कैरी एडर में प्रत्येक फुल एडर का कैरी विलंब 20 ns है। 16-बिट योग का वर्स्ट-केस कुल विलंब लगभग कितना होगा?",
+    "options_en": [
+      "20 ns",
+      "80 ns",
+      "320 ns",
+      "160 ns"
+    ],
+    "options_hi": [
+      "20 ns",
+      "80 ns",
+      "320 ns",
+      "160 ns"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Each stage awaits the prior carry linearly: 16 × 20 ns = 320 ns (Carry Lookahead Adder reduces this logarithmically).",
+    "explanation_hi": "16 चरणों में क्रमिक कैरी प्रसार के कारण 16 × 20 = 320 ns विलंब लगता है।",
+    "shortcut_en": "CS/GATE Principle: 320 ns.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 320 ns।",
+    "formula_text": "Digital Logic — Ripple Carry Adder Propagation Delay",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "Algorithms",
+    "topic_name": "Topological Sort Graph Requirement",
+    "difficulty": "moderate",
+    "question_en": "A valid topological ordering of vertices exists for a directed graph G if and only if G is:",
+    "question_hi": "किसी दिष्ट ग्राफ G के शीर्षों का वैध टोपोलॉजिकल क्रम (Topological sort) तभी संभव है जब G:",
+    "options_en": [
+      "A complete undirected bipartite graph",
+      "Any disconnected cyclic graph",
+      "An Eulerian circuit only",
+      "A Directed Acyclic Graph (DAG)"
+    ],
+    "options_hi": [
+      "पूर्ण द्विदलीय अप्रत्यक्ष ग्राफ",
+      "कोई भी चक्रीय ग्राफ",
+      "केवल ऑयलेरियन परिपथ",
+      "एक चक्रीय-रहित दिष्ट ग्राफ (DAG) हो"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Kahn's algorithm (indegree-0 queue) or DFS finishing times produce topological order only when zero directed cycles exist.",
+    "explanation_hi": "यदि दिष्ट ग्राफ में कोई चक्र हो तो टोपोलॉजिकल क्रम संभव नहीं होता; अतः DAG होना आवश्यक है।",
+    "shortcut_en": "CS/GATE Principle: A Directed Acyclic Graph (DAG).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: एक चक्रीय-रहित दिष्ट ग्राफ (DAG) हो।",
+    "formula_text": "Algorithms — Topological Sort Graph Requirement",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "Computer Networks",
+    "topic_name": "CRC Generator Remainder Size",
+    "difficulty": "moderate",
+    "question_en": "Using Cyclic Redundancy Check (CRC) with generator polynomial G(x) = x⁴ + x + 1, how many zero bits are appended to the data frame before modulo-2 division?",
+    "question_hi": "CRC त्रुटि जांच में जनरेटर बहुपद G(x) = x⁴ + x + 1 उपयोग करने पर मॉड्यूलो-2 विभाजन से पहले डेटा के अंत में कितने शून्य (0) जोड़े जाते हैं?",
+    "options_en": [
+      "5 zero bits",
+      "4 zero bits (degree of generator)",
+      "3 zero bits",
+      "1 zero bit"
+    ],
+    "options_hi": [
+      "5 शून्य बिट्स",
+      "4 शून्य बिट्स (बहुपद की घात के बराबर)",
+      "3 शून्य बिट्स",
+      "1 शून्य बिट"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Generator degree r = 4 (5-bit divisor 10011) produces an r-bit (4-bit) CRC remainder.",
+    "explanation_hi": "बहुपद की उच्चतम घात r = 4 होने से डेटा के अंत में 4 शून्य जोड़े जाते हैं।",
+    "shortcut_en": "CS/GATE Principle: 4 zero bits (degree of generator).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 4 शून्य बिट्स (बहुपद की घात के बराबर)।",
+    "formula_text": "Computer Networks — CRC Generator Remainder Size",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "Discrete Math",
+    "topic_name": "Symmetric Relation Matrix Check",
+    "difficulty": "moderate",
+    "question_en": "On a set of n = 4 elements, how many binary relations are BOTH reflexive AND symmetric?",
+    "question_hi": "n = 4 तत्वों वाले समुच्चय पर ऐसे कितने द्विआधारी संबंध (Binary relations) संभव हैं जो स्वतुल्य (Reflexive) और सममित (Symmetric) दोनों हों?",
+    "options_en": [
+      "64 relations (2⁶)",
+      "16 relations (2⁴)",
+      "256 relations (2⁸)",
+      "1024 relations (2¹⁰)"
+    ],
+    "options_hi": [
+      "64 संबंध (2⁶)",
+      "16 संबंध (2⁴)",
+      "256 संबंध (2⁸)",
+      "1024 संबंध (2¹⁰)"
+    ],
+    "correct_option": 0,
+    "explanation_en": "4 diagonal entries are forced to 1 (reflexive). The remaining n(n-1)/2 = 6 upper-triangle pairs determine their symmetric mirrors freely: 2⁶ = 64.",
+    "explanation_hi": "विकर्ण के 4 मान 1 पर स्थिर रहते हैं; शेष 4×3/2 = 6 युग्म स्वतंत्र हैं, अतः 2⁶ = 64।",
+    "shortcut_en": "CS/GATE Principle: 64 relations (2⁶).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 64 संबंध (2⁶)।",
+    "formula_text": "Discrete Math — Symmetric Relation Matrix Check",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "Data Structures",
+    "topic_name": "AVL Tree Max Height Bounds",
+    "difficulty": "moderate",
+    "question_en": "In an AVL height-balanced binary search tree of height h (root at height 0 with single node), the minimum number of nodes N(h) follows N(h) = N(h-1) + N(h-2) + 1. For height h = 3, minimum nodes =",
+    "question_hi": "ऊँचाई h वाले AVL संतुलित बाइनरी ट्री में (एकल नोड ऊँचाई 0 पर) न्यूनतम नोड्स N(h) = N(h-1)+N(h-2)+1 से मिलते हैं। h = 3 पर न्यूनतम नोड्स कितने होंगे?",
+    "options_en": [
+      "4 nodes",
+      "8 nodes",
+      "7 nodes",
+      "15 nodes"
+    ],
+    "options_hi": [
+      "4 नोड्स",
+      "8 नोड्स",
+      "7 नोड्स",
+      "15 नोड्स"
+    ],
+    "correct_option": 2,
+    "explanation_en": "N(0)=1, N(1)=2, N(2)=2+1+1=4, N(3)=4+2+1=7 nodes.",
+    "explanation_hi": "N(0)=1, N(1)=2, N(2)=4 और N(3) = 4+2+1 = 7 नोड्स।",
+    "shortcut_en": "CS/GATE Principle: 7 nodes.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 7 नोड्स।",
+    "formula_text": "Data Structures — AVL Tree Max Height Bounds",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "Compiler Design",
+    "topic_name": "LL(1) Grammar Left Recursion",
+    "difficulty": "moderate",
+    "question_en": "A top-down LL(1) predictive parser CANNOT directly parse a Context-Free Grammar without transformation if the grammar contains:",
+    "question_hi": "एक टॉप-डाउन LL(1) प्रेडिक्टिव पार्सर किस गुण वाली व्याकरण को बिना रूपांतरण के सीधे पार्स नहीं कर सकता?",
+    "options_en": [
+      "Right recursion (A -> aA | ε)",
+      "Single-character terminal rules",
+      "Chomsky Normal Form without recursion",
+      "Left recursion or common left prefixes"
+    ],
+    "options_hi": [
+      "दायां पुनरावर्तन",
+      "एकल टर्मिनल नियम",
+      "पुनरावर्तन-रहित नियम",
+      "बायां पुनरावर्तन (Left recursion) या समान बायां उपसर्ग"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Left recursion (A -> Aα) loops infinitely on recursive descent; left-factoring removes ambiguous FIRST/FIRST overlaps.",
+    "explanation_hi": "लेफ्ट रिकर्शन अनंत लूप बनाता है और लेफ्ट फैक्टरिंग से FIRST सेट की अस्पष्टता दूर करनी पड़ती है।",
+    "shortcut_en": "CS/GATE Principle: Left recursion or common left prefixes.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: बायां पुनरावर्तन (Left recursion) या समान बायां उपसर्ग।",
+    "formula_text": "Compiler Design — LL(1) Grammar Left Recursion",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "Discrete Math",
+    "topic_name": "Euler Circuit Vertex Degree Rule",
+    "difficulty": "moderate",
+    "question_en": "A connected undirected multigraph possesses an Eulerian circuit (closed walk traversing every edge exactly once) if and only if:",
+    "question_hi": "किसी जुड़े अप्रत्यक्ष मल्टीग्राफ में ऑयलेरियन परिपथ (Eulerian circuit — प्रत्येक भुजा से ठीक एक बार गुजरने वाला बंद पथ) तभी होता है जब:",
+    "options_en": [
+      "Exactly two vertices have odd degree",
+      "Every vertex has an even degree",
+      "Every vertex has odd degree >= 3",
+      "The graph is a bipartite tree"
+    ],
+    "options_hi": [
+      "ठीक दो शीर्षों की डिग्री विषम हो",
+      "प्रत्येक शीर्ष की डिग्री सम (Even) हो",
+      "प्रत्येक शीर्ष की डिग्री विषम हो",
+      "ग्राफ एक वृक्ष (Tree) हो"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Euler circuit needs all vertices even degree; Euler open trail allows exactly 2 odd-degree endpoints.",
+    "explanation_hi": "प्रत्येक शीर्ष की डिग्री सम होने पर ऑयलेरियन परिपथ बनता है; ठीक 2 विषम शीर्ष होने पर केवल खुला ऑयलेरियन पथ बनता है।",
+    "shortcut_en": "CS/GATE Principle: Every vertex has an even degree.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: प्रत्येक शीर्ष की डिग्री सम (Even) हो।",
+    "formula_text": "Discrete Math — Euler Circuit Vertex Degree Rule",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "Operating Systems",
+    "topic_name": "Multi-Level Inverted File Index Blocks",
+    "difficulty": "hard",
+    "question_en": "A UNIX inode uses 12 direct block pointers, 1 single-indirect, 1 double-indirect, and 1 triple-indirect pointer. With 4 KB disk blocks and 4-byte block addresses, find the max blocks addressable via single + double indirect ONLY.",
+    "question_hi": "एक UNIX inode में 4 KB ब्लॉक और 4-बाइट ब्लॉक एड्रेस हैं (प्रत्येक ब्लॉक में 1,024 पते)। केवल 1 सिंगल-इनडायरेक्ट + 1 डबल-इनडायरेक्ट पॉइंटर से कुल कितने डेटा ब्लॉक एक्सेस किए जा सकते हैं?",
+    "options_en": [
+      "1,049,600 blocks",
+      "1,048,576 blocks",
+      "262,144 blocks",
+      "2,048 blocks"
+    ],
+    "options_hi": [
+      "1,049,600 ब्लॉक",
+      "1,048,576 ब्लॉक",
+      "262,144 ब्लॉक",
+      "2,048 ब्लॉक"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Pointers per block = 4096 / 4 = 1024. Single indirect = 1024; Double indirect = 1024 × 1024 = 1,048,576. Sum = 1,049,600 blocks.",
+    "explanation_hi": "प्रति ब्लॉक पते = 1024; सिंगल = 1024, डबल = 1024² = 1,048,576; योग = 1,049,600 ब्लॉक।",
+    "shortcut_en": "CS/GATE Principle: 1,049,600 blocks.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 1,049,600 ब्लॉक।",
+    "formula_text": "Operating Systems — Multi-Level Inverted File Index Blocks",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "Computer Networks",
+    "topic_name": "TCP Sequence Number Wrap Time",
+    "difficulty": "hard",
+    "question_en": "A 1 Gbps Ethernet link continuously carries TCP segments (1 byte = 1 sequence number). Approximately how fast does TCP's 32-bit sequence space (2³² bytes) wrap around?",
+    "question_hi": "1 Gbps (10⁹ bits/sec) लिंक पर TCP का 32-बिट सीक्वेंस नंबर स्पेस (2³² बाइट्स) लगभग कितने सेकंड में दोहराव (Wrap around) कर लेता है?",
+    "options_en": [
+      "4.29 seconds",
+      "275 seconds",
+      "17.2 seconds",
+      "34.4 seconds"
+    ],
+    "options_hi": [
+      "4.29 सेकंड",
+      "275 सेकंड",
+      "17.2 सेकंड",
+      "34.4 सेकंड"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Byte rate = 10⁹ bits/s / 8 = 1.25×10⁸ B/s. Time = 2³² / 1.25×10⁸ = 4,294,967,296 / 125,000,000 ≈ 34.36 ≈ 34.4 s.",
+    "explanation_hi": "बाइट दर = 1.25×10⁸ B/s; समय = 2³² / (1.25×10⁸) ≈ 34.4 सेकंड (इसलिए PAWS टाइमस्टैम्प उपयोग होता है)।",
+    "shortcut_en": "CS/GATE Principle: 34.4 seconds.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 34.4 सेकंड।",
+    "formula_text": "Computer Networks — TCP Sequence Number Wrap Time",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "Digital Logic",
+    "topic_name": "Floating Point IEEE 754 Bias Value",
+    "difficulty": "hard",
+    "question_en": "In standard IEEE 754 Single-Precision (32-bit: 1 sign, 8 exponent, 23 mantissa), what decimal value is represented by `0 10000001 10100000000000000000000`?",
+    "question_hi": "IEEE 754 सिंगल-प्रिसीजन (32-बिट) फॉर्मेट में `0 10000001 10100000000000000000000` का दशमलव मान क्या होगा?",
+    "options_en": [
+      "13.0",
+      "6.5",
+      "3.25",
+      "-6.5"
+    ],
+    "options_hi": [
+      "13.0",
+      "6.5",
+      "3.25",
+      "-6.5"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Sign = 0 (+). Exponent = 129 -> true E = 129 - 127 = 2. Mantissa = 1.101₂ = 1 + 0.5 + 0.125 = 1.625. Value = 1.625 × 2² = 6.5.",
+    "explanation_hi": "E = 129 - 127 = 2; मैंटिसा 1.101₂ = 1.625; मान = 1.625 × 4 = 6.5।",
+    "shortcut_en": "CS/GATE Principle: 6.5.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 6.5।",
+    "formula_text": "Digital Logic — Floating Point IEEE 754 Bias Value",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "Algorithms",
+    "topic_name": "Huffman Prefix Code Weighted Length",
+    "difficulty": "hard",
+    "question_en": "Symbols A, B, C, D, E have frequencies 5, 9, 12, 13, 16 respectively. Using an optimal Huffman tree, what is the total weighted encoding cost Σ(freq × depth)?",
+    "question_hi": "प्रतीकों A, B, C, D, E की आवृत्तियाँ क्रमशः 5, 9, 12, 13, 16 हैं। इष्टतम हफमैन कोड (Huffman tree) की कुल भारित लंबाई Σ(freq × depth) क्या होगी?",
+    "options_en": [
+      "110 bits",
+      "136 bits",
+      "124 bits",
+      "145 bits"
+    ],
+    "options_hi": [
+      "110 बिट्स",
+      "136 बिट्स",
+      "124 बिट्स",
+      "145 बिट्स"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Merge 5+9=14; next smallest 12+13=25; merge 14+16=30; merge 25+30=55. Sum of internal node totals = 14 + 25 + 30 + 55 = 124 bits.",
+    "explanation_hi": "आंतरिक नोड्स का योग = (5+9) + (12+13) + (14+16) + (25+30) = 14 + 25 + 30 + 55 = 124 बिट्स।",
+    "shortcut_en": "CS/GATE Principle: 124 bits.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 124 बिट्स।",
+    "formula_text": "Algorithms — Huffman Prefix Code Weighted Length",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "Theory of Computation",
+    "topic_name": "Non-Deterministic vs Deterministic PDA",
+    "difficulty": "hard",
+    "question_en": "Which classic Context-Free Language can be accepted by a Non-Deterministic Pushdown Automaton (NPDA) yet CANNOT be accepted by ANY Deterministic PDA (DPDA)?",
+    "question_hi": "निम्नलिखित में से कौन सी प्रसंग-मुक्त भाषा NPDA द्वारा स्वीकृत होती है, किंतु किसी भी नियतात्मक DPDA द्वारा स्वीकृत नहीं की जा सकती?",
+    "options_en": [
+      "Even-length palindromes { w w^R | w ∈ {a,b}* }",
+      "Balanced parentheses { ( ) }*",
+      "{ a^n b^n | n >= 0 }",
+      "{ w c w^R | w ∈ {a,b}* } with center marker c"
+    ],
+    "options_hi": [
+      "सम-लंबाई पैलिंड्रोम { w w^R | w ∈ {a,b}* }",
+      "संतुलित कोष्ठक",
+      "{ a^n b^n | n >= 0 }",
+      "केंद्र चिह्न c सहित { w c w^R }"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Without a center delimiter c, a PDA cannot deterministically know when the midpoint of w w^R occurs without guessing (non-determinism).",
+    "explanation_hi": "मध्य विभाजक c के बिना {w w^R} के मध्य बिंदु का पूर्वानुमान DPDA द्वारा संभव नहीं, अतः केवल NPDA इसे पहचानता है।",
+    "shortcut_en": "CS/GATE Principle: Even-length palindromes { w w^R | w ∈ {a,b}* }.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: सम-लंबाई पैलिंड्रोम { w w^R | w ∈ {a,b}* }।",
+    "formula_text": "Theory of Computation — Non-Deterministic vs Deterministic PDA",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "Operating Systems",
+    "topic_name": "Fork Process Creation Tree Count",
+    "difficulty": "hard",
+    "question_en": "A C program executes `fork(); fork(); fork();` sequentially without any failure or conditional branching. How many TOTAL processes (including the original parent) exist afterward, and how many NEW children were created?",
+    "question_hi": "एक C प्रोग्राम में बिना किसी शर्त के लगातार तीन बार `fork(); fork(); fork();` चलाया जाता है। कुल कितने प्रोसेस और कितने नए चाइल्ड प्रोसेस बनेंगे?",
+    "options_en": [
+      "6 total processes (5 new children)",
+      "3 total processes (2 new children)",
+      "8 total processes (7 new children)",
+      "9 total processes (8 new children)"
+    ],
+    "options_hi": [
+      "कुल 6 प्रोसेस (5 नए)",
+      "कुल 3 प्रोसेस (2 नए)",
+      "कुल 8 प्रोसेस (7 नए चाइल्ड)",
+      "कुल 9 प्रोसेस (8 नए)"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Each fork() doubles existing processes: n = 3 calls => 2³ = 8 total processes, of which 2³ - 1 = 7 are newly spawned children.",
+    "explanation_hi": "प्रत्येक fork() प्रोसेस संख्या दोगुनी करता है; 3 बार से 2³ = 8 कुल प्रोसेस (7 नए चाइल्ड)।",
+    "shortcut_en": "CS/GATE Principle: 8 total processes (7 new children).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: कुल 8 प्रोसेस (7 नए चाइल्ड)।",
+    "formula_text": "Operating Systems — Fork Process Creation Tree Count",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "Computer Organization",
+    "topic_name": "2-Way Set Associative Cache Index",
+    "difficulty": "hard",
+    "question_en": "A 128 KB 4-way set-associative cache uses 64-byte blocks with 32-bit addresses. How many bits are required for the Set Index and Tag fields respectively?",
+    "question_hi": "32-बिट एड्रेस और 64-बाइट ब्लॉक वाले 128 KB 4-वे सेट-एसोसिएटिव कैश में सेट इंडेक्स और टैग क्रमशः कितने बिट्स के होंगे?",
+    "options_en": [
+      "11 Index bits and 15 Tag bits",
+      "10 Index bits and 16 Tag bits",
+      "9 Index bits and 17 Tag bits",
+      "8 Index bits and 18 Tag bits"
+    ],
+    "options_hi": [
+      "11 इंडेक्स और 15 टैग बिट्स",
+      "10 इंडेक्स और 16 टैग बिट्स",
+      "9 इंडेक्स बिट्स और 17 टैग बिट्स",
+      "8 इंडेक्स और 18 टैग बिट्स"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Total lines = 128 KB / 64 B = 2048. Sets = 2048 / 4 = 512 = 2⁹ => Index = 9 bits, Offset = 6 bits, Tag = 32 - 9 - 6 = 17 bits.",
+    "explanation_hi": "लाइन्स = 2048, सेट्स = 2048/4 = 512 => इंडेक्स 9, ऑफसेट 6, टैग = 32-15 = 17 बिट्स।",
+    "shortcut_en": "CS/GATE Principle: 9 Index bits and 17 Tag bits.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 9 इंडेक्स बिट्स और 17 टैग बिट्स।",
+    "formula_text": "Computer Organization — 2-Way Set Associative Cache Index",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "DBMS",
+    "topic_name": "Relational Algebra Division Operator",
+    "difficulty": "hard",
+    "question_en": "In Relational Algebra, finding \"students who have enrolled in EVERY mandatory course listed in table RequiredCourses\" is modeled cleanly by which operator?",
+    "question_hi": "रिलेशनल बीजगणित (Relational Algebra) में \"ऐसे छात्र खोजें जिन्होंने तालिका के सभी अनिवार्य पाठ्यक्रमों में नामांकन लिया है\" किस ऑपरेटर से दर्शाया जाता है?",
+    "options_en": [
+      "Division (÷)",
+      "Natural Join (⋈)",
+      "Cartesian Product (×)",
+      "Set Difference (−) alone"
+    ],
+    "options_hi": [
+      "डिवीजन ऑपरेटर (÷)",
+      "नेचुरल जॉइन (⋈)",
+      "कार्तीय गुणन (×)",
+      "केवल समुच्चय अंतर (−)"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Division R(A,B) ÷ S(B) returns all A values paired with every B in S — expressing universal quantification (\"for all\").",
+    "explanation_hi": "डिवीजन (÷) ऑपरेटर \"सभी के लिए\" (Universal quantification) वाली क्वेरी के लिए प्रयुक्त होता है।",
+    "shortcut_en": "CS/GATE Principle: Division (÷).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: डिवीजन ऑपरेटर (÷)।",
+    "formula_text": "DBMS — Relational Algebra Division Operator",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "Discrete Math",
+    "topic_name": "Derangements of 4 Envelopes",
+    "difficulty": "hard",
+    "question_en": "In how many ways can 4 distinct letters be placed into 4 addressed envelopes such that NO letter enters its correct matching envelope (Derangement D4)?",
+    "question_hi": "4 अलग-अलग पत्रों को उनके पते लिखे 4 लिफाफों में कितने तरीकों से रखा जा सकता है ताकि कोई भी पत्र अपने सही लिफाफे में न जाए (D4)?",
+    "options_en": [
+      "15 ways",
+      "9 ways",
+      "24 ways",
+      "8 ways"
+    ],
+    "options_hi": [
+      "15 तरीके",
+      "9 तरीके",
+      "24 तरीके",
+      "8 तरीके"
+    ],
+    "correct_option": 1,
+    "explanation_en": "D_n = n! Σ (-1)^k / k! => D4 = 24(1 - 1 + 1/2 - 1/6 + 1/24) = 12 - 4 + 1 = 9.",
+    "explanation_hi": "डीअरेंजमेंट D4 = 24(1/2 - 1/6 + 1/24) = 12 - 4 + 1 = 9।",
+    "shortcut_en": "CS/GATE Principle: 9 ways.",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: 9 तरीके।",
+    "formula_text": "Discrete Math — Derangements of 4 Envelopes",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "GATE Computer Science",
+    "subject_name": "Computer Science",
+    "chapter_name": "Computer Networks",
+    "topic_name": "ARP vs RARP vs DHCP",
+    "difficulty": "hard",
+    "question_en": "Suppose Host A knows the destination's local IPv4 address (on the same LAN) and needs its 48-bit Ethernet MAC address before encapsulating the Layer-2 frame. Which protocol resolves this dynamically?",
+    "question_hi": "यदि होस्ट A को एक ही LAN पर गंतव्य का IPv4 पता ज्ञात है और फ्रेम भेजने से पहले 48-बिट MAC पता चाहिए, तो कौन सा प्रोटोकॉल यह अनुवाद करता है?",
+    "options_en": [
+      "DNS (Domain Name System)",
+      "ICMP Ping",
+      "BGP (Border Gateway Protocol)",
+      "ARP (Address Resolution Protocol, broadcast request -> unicast reply)"
+    ],
+    "options_hi": [
+      "DNS (डोमेन नेम सिस्टम)",
+      "ICMP पिंग",
+      "BGP (बॉर्डर गेटवे प्रोटोकॉल)",
+      "ARP (एड्रेस रेजोल्यूशन प्रोटोकॉल — ब्रॉडकास्ट अनुरोध)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "ARP maps 32-bit IP -> 48-bit MAC on a LAN broadcast domain; DNS maps human hostnames -> IPs.",
+    "explanation_hi": "ARP स्थानीय नेटवर्क पर ब्रॉडकास्ट द्वारा IP से MAC एड्रेस ज्ञात करता है।",
+    "shortcut_en": "CS/GATE Principle: ARP (Address Resolution Protocol, broadcast request -> unicast reply).",
+    "shortcut_hi": "मुख्य सूत्र/तथ्य: ARP (एड्रेस रेजोल्यूशन प्रोटोकॉल — ब्रॉडकास्ट अनुरोध)।",
+    "formula_text": "Computer Networks — ARP vs RARP vs DHCP",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug",
+      "ssc-cgl"
+    ]
+  }
+]

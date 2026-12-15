@@ -1,0 +1,1702 @@
+[
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Digital Electronics",
+    "topic_name": "Universal Logic Gates NAND NOR",
+    "difficulty": "easy",
+    "question_en": "Which pair of digital logic gates are termed \"Universal Gates\" because ANY Boolean function (AND, OR, NOT, XOR) can be constructed solely from either one?",
+    "question_hi": "डिजिटल इलेक्ट्रॉनिक्स में किन दो लॉजिक गेट्स को \"यूनिवर्सल गेट\" (Universal Gates) कहा जाता है जिनसे कोई भी अन्य गेट बनाया जा सकता है?",
+    "options_en": [
+      "NAND and NOR gates",
+      "AND and OR gates",
+      "XOR and XNOR gates",
+      "NOT and Buffer gates"
+    ],
+    "options_hi": [
+      "NAND और NOR गेट",
+      "AND और OR",
+      "XOR और XNOR",
+      "NOT और बफर"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Both NAND and NOR alone satisfy functional completeness for implementing all combinational & sequential logic.",
+    "explanation_hi": "केवल NAND या केवल NOR गेट्स की सहायता से सभी बुनियादी व जटिल लॉजिक सर्किट बनाए जा सकते हैं।",
+    "shortcut_en": "Key Concept: NAND and NOR gates.",
+    "shortcut_hi": "मुख्य बिंदु: NAND और NOR गेट।",
+    "formula_text": "B.C.A. — Digital Electronics — Universal Logic Gates NAND NOR",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Digital Electronics",
+    "topic_name": "Two Complement Representation",
+    "difficulty": "easy",
+    "question_en": "How do modern CPUs represent negative signed binary integers cleanly so binary subtraction reduces simply to addition hardware?",
+    "question_hi": "आधुनिक कंप्यूटर ऋणात्मक बाइनरी पूर्णांकों को किस रूप में संग्रहीत करते हैं ताकि घटाना भी सीधे जोड़ने वाले परिपथ (Adder) से हो सके?",
+    "options_en": [
+      "Unsigned BCD Code",
+      "Gray Reflective Code",
+      "Excess-3 ASCII",
+      "Two's Complement (2's Complement)"
+    ],
+    "options_hi": [
+      "BCD कोड",
+      "ग्रे कोड",
+      "ASCII कोड",
+      "टूज़ कॉम्प्लिमेंट (2's Complement)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Flip all bits (1's complement) and add 1 -> unique zero representation and unified adder/subtractor ALU.",
+    "explanation_hi": "2's Complement में शून्य का केवल एक रूप होता है और घटाने की क्रिया भी एडर द्वारा आसानी से हो जाती है।",
+    "shortcut_en": "Key Concept: Two's Complement (2's Complement).",
+    "shortcut_hi": "मुख्य बिंदु: टूज़ कॉम्प्लिमेंट (2's Complement)।",
+    "formula_text": "B.C.A. — Digital Electronics — Two Complement Representation",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Computer Networks",
+    "topic_name": "OSI Model Seven Layers",
+    "difficulty": "easy",
+    "question_en": "In the 7-layer ISO-OSI reference architecture, which layer handles IP logical addressing and best-path packet routing across interconnected networks?",
+    "question_hi": "7-परत वाले OSI मॉडल की कौन सी परत लॉजिकल IP एड्रेसिंग और विभिन्न नेटवर्कों के बीच पैकेट रूटिंग (Routing) करती है?",
+    "options_en": [
+      "Data Link Layer (Layer 2 — MAC Frames)",
+      "Network Layer (Layer 3)",
+      "Transport Layer (Layer 4 — TCP/UDP Ports)",
+      "Physical Layer (Layer 1 — Bits/Signals)"
+    ],
+    "options_hi": [
+      "डेटा लिंक लेयर (MAC)",
+      "नेटवर्क लेयर (परत 3)",
+      "ट्रांसपोर्ट लेयर (TCP/UDP)",
+      "फिजिकल लेयर"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Layer 1 Bits -> Layer 2 MAC Frames -> Layer 3 IP Packets -> Layer 4 TCP/UDP Segments -> Layer 5/6/7 Session/Presentation/Application.",
+    "explanation_hi": "OSI की परत 3 (नेटवर्क लेयर) पर IP पता व राउटर रूटिंग कार्य करते हैं (जबकि परत 2 पर MAC एड्रेस व स्विच काम करते हैं)।",
+    "shortcut_en": "Key Concept: Network Layer (Layer 3).",
+    "shortcut_hi": "मुख्य बिंदु: नेटवर्क लेयर (परत 3)।",
+    "formula_text": "B.C.A. — Computer Networks — OSI Model Seven Layers",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Computer Networks",
+    "topic_name": "HTTP Default Secure HTTPS Port",
+    "difficulty": "easy",
+    "question_en": "What standard TCP port numbers are assigned respectively to plaintext HTTP and TLS-encrypted HTTPS web traffic?",
+    "question_hi": "वेब ट्रैफिक में सामान्य HTTP तथा एन्क्रिप्टेड HTTPS सेवाओं के लिए मानक डिफ़ॉल्ट TCP पोर्ट संख्या क्रमशः क्या हैं?",
+    "options_en": [
+      "Port 21 (FTP) and Port 22 (SSH)",
+      "Port 25 (SMTP) and Port 53 (DNS)",
+      "Port 80 (HTTP) and Port 443 (HTTPS)",
+      "Port 110 (POP3) and Port 3306 (MySQL)"
+    ],
+    "options_hi": [
+      "पोर्ट 21 व 22",
+      "पोर्ट 25 व 53",
+      "पोर्ट 80 (HTTP) और पोर्ट 443 (HTTPS)",
+      "पोर्ट 110 व 3306"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Core ports: 20/21 FTP, 22 SSH, 25 SMTP, 53 DNS, 80 HTTP, 443 HTTPS.",
+    "explanation_hi": "HTTP डिफ़ॉल्ट पोर्ट 80 पर और सुरक्षित HTTPS पोर्ट 443 पर कार्य करता है।",
+    "shortcut_en": "Key Concept: Port 80 (HTTP) and Port 443 (HTTPS).",
+    "shortcut_hi": "मुख्य बिंदु: पोर्ट 80 (HTTP) और पोर्ट 443 (HTTPS)।",
+    "formula_text": "B.C.A. — Computer Networks — HTTP Default Secure HTTPS Port",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Java / OOP",
+    "topic_name": "JVM Bytecode Platform Independence",
+    "difficulty": "easy",
+    "question_en": "Why does Java compile `.java` source code into intermediate `.class` Bytecode instead of directly into native CPU machine code (\"Write Once, Run Anywhere\")?",
+    "question_hi": "Java में सोर्स कोड को सीधे मशीन कोड के बजाय `.class` बाइटकोड (Bytecode) में क्यों संकलित किया जाता है?",
+    "options_en": [
+      "Platform-independent Bytecode runs identically on any OS equipped with a Java Virtual Machine (JVM)",
+      "Bytecode disables Garbage Collection completely",
+      "Java programs execute strictly inside CSS stylesheets",
+      "Native processors execute ASCII text natively"
+    ],
+    "options_hi": [
+      "प्लेटफॉर्म-स्वतंत्र बाइटकोड किसी भी OS पर मौजूद JVM के माध्यम से समान रूप से चल सकता है",
+      "गारबेज कलेक्शन रोकने हेतु",
+      "CSS में चलाने हेतु",
+      "ASCII चलाने हेतु"
+    ],
+    "correct_option": 0,
+    "explanation_en": "`javac` emits `.class` bytecode executed/JIT-compiled by host-specific JVM.",
+    "explanation_hi": "Java का बाइटकोड OS-स्वतंत्र होता है जिसे Windows, Linux या macOS का संबंधित JVM निष्पादित करता है।",
+    "shortcut_en": "Key Concept: Platform-independent Bytecode runs identically on any OS equipped with a Java Virtual Machine (JVM).",
+    "shortcut_hi": "मुख्य बिंदु: प्लेटफॉर्म-स्वतंत्र बाइटकोड किसी भी OS पर मौजूद JVM के माध्यम से समान रूप से चल सकता है।",
+    "formula_text": "B.C.A. — Java / OOP — JVM Bytecode Platform Independence",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Java / OOP",
+    "topic_name": "Java String Immutability",
+    "difficulty": "easy",
+    "question_en": "In Java, modifying a `java.lang.String` variable like `s = s + \"!\";` creates a brand-new String object in the String Constant Pool because `String` objects are:",
+    "question_hi": "Java में `String` ऑब्जेक्ट पर संशोधन करने पर नया ऑब्जेक्ट बनता है क्योंकि `java.lang.String` क्लास कैसी होती है?",
+    "options_en": [
+      "Abstract Uninstantiable Interfaces",
+      "Volatile Primitives",
+      "Immutable (Thread-safe & pooled; use `StringBuilder` for mutable edits)",
+      "Allocated solely inside Stack frames"
+    ],
+    "options_hi": [
+      "एब्स्ट्रैक्ट इंटरफेस",
+      "वोलेटाइल प्रिमिटिव",
+      "अपरिवर्तनीय / इम्यूटेबल (Immutable)",
+      "केवल स्टैक में"
+    ],
+    "correct_option": 2,
+    "explanation_en": "String immutability enables secure String Constant Pool caching, hashcode caching, and thread safety.",
+    "explanation_hi": "Java में `String` अपरिवर्तनीय (Immutable) है; बार-बार बदलाव हेतु `StringBuilder` प्रयोग होता है।",
+    "shortcut_en": "Key Concept: Immutable (Thread-safe & pooled; use `StringBuilder` for mutable edits).",
+    "shortcut_hi": "मुख्य बिंदु: अपरिवर्तनीय / इम्यूटेबल (Immutable)।",
+    "formula_text": "B.C.A. — Java / OOP — Java String Immutability",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Web Technologies",
+    "topic_name": "Semantic HTML5 Nav Article",
+    "difficulty": "easy",
+    "question_en": "In modern HTML5 markup, tags like `<header>`, `<nav>`, `<main>`, `<article>`, and `<footer>` are preferred over generic `<div>` tags because they provide:",
+    "question_hi": "आधुनिक HTML5 में सामान्य `<div>` के स्थान पर `<header>`, `<nav>`, `<main>` और `<article>` जैसे टैग का प्रयोग क्यों किया जाता है?",
+    "options_en": [
+      "Built-in SQL database connectivity automatically",
+      "Free TLS encryption certificates",
+      "Clear Semantic Meaning improving Search Engine SEO and Screen Reader Accessibility",
+      "Direct C++ compilation in browser"
+    ],
+    "options_hi": [
+      "स्वतः SQL जुड़ाव",
+      "मुफ्त TLS प्रमाणपत्र",
+      "स्पष्ट अर्थपूर्ण संरचना (Semantic Meaning) जिससे SEO और स्क्रीन रीडर सुगम्यता बेहतर होती है",
+      "C++ संकलन"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Semantic HTML tags cleanly communicate structural role to browsers, crawlers, and assistive tools.",
+    "explanation_hi": "सिमैंटिक टैग पृष्ठ के हिस्सों का स्पष्ट उद्देश्य दर्शाकर SEO व Accessibility सुधारते हैं।",
+    "shortcut_en": "Key Concept: Clear Semantic Meaning improving Search Engine SEO and Screen Reader Accessibility.",
+    "shortcut_hi": "मुख्य बिंदु: स्पष्ट अर्थपूर्ण संरचना (Semantic Meaning) जिससे SEO और स्क्रीन रीडर सुगम्यता बेहतर होती है।",
+    "formula_text": "B.C.A. — Web Technologies — Semantic HTML5 Nav Article",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Web Technologies",
+    "topic_name": "CSS Box Model Layers Order",
+    "difficulty": "easy",
+    "question_en": "From innermost to outermost, what is the exact concentric order of the standard CSS Box Model around HTML content?",
+    "question_hi": "CSS बॉक्स मॉडल में HTML कंटेंट के चारों ओर अंदर से बाहर तक परतों का सही क्रम क्या है?",
+    "options_en": [
+      "Content → Padding → Border → Margin",
+      "Content → Margin → Border → Padding",
+      "Border → Padding → Content → Margin",
+      "Margin → Content → Border → Padding"
+    ],
+    "options_hi": [
+      "Content → Padding → Border → Margin",
+      "Content → Margin → Border → Padding",
+      "Border → Padding → Content",
+      "Margin → Content → Border"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Padding cushions inside the border (taking background color); Margin separates outer transparent space between sibling elements.",
+    "explanation_hi": "अंदर से बाहर क्रम: Content → Padding → Border → Margin।",
+    "shortcut_en": "Key Concept: Content → Padding → Border → Margin.",
+    "shortcut_hi": "मुख्य बिंदु: Content → Padding → Border → Margin।",
+    "formula_text": "B.C.A. — Web Technologies — CSS Box Model Layers Order",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Digital Electronics",
+    "topic_name": "Binary to Hexadecimal Grouping",
+    "difficulty": "easy",
+    "question_en": "Converting binary `11011010` cleanly into Hexadecimal (base-16) by grouping 4-bit nibbles from right to left yields:",
+    "question_hi": "बाइनरी संख्या `11011010` को दाएँ से 4-बिट समूह बनाकर हेक्साडेसिमल (आधार 16) में बदलने पर क्या मान प्राप्त होगा?",
+    "options_en": [
+      "C8₁₆",
+      "DA₁₆",
+      "B6₁₆",
+      "E9₁₆"
+    ],
+    "options_hi": [
+      "C8₁₆",
+      "DA₁₆",
+      "B6₁₆",
+      "E9₁₆"
+    ],
+    "correct_option": 1,
+    "explanation_en": "`1101` = 8+4+1 = 13 (`D`), `1010` = 8+2 = 10 (`A`) -> `DA`.",
+    "explanation_hi": "`1101` = 13 (D) और `1010` = 10 (A), अतः `DA₁₆`।",
+    "shortcut_en": "Key Concept: DA₁₆.",
+    "shortcut_hi": "मुख्य बिंदु: DA₁₆।",
+    "formula_text": "B.C.A. — Digital Electronics — Binary to Hexadecimal Grouping",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Computer Networks",
+    "topic_name": "DNS Name Resolution Role",
+    "difficulty": "easy",
+    "question_en": "Acting as the internet's distributed phonebook, what exact translation does the Domain Name System (DNS) perform on UDP/TCP port 53?",
+    "question_hi": "इंटरनेट की फोनबुक की तरह कार्य करते हुए DNS (Domain Name System) पोर्ट 53 पर क्या रूपांतरण करता है?",
+    "options_en": [
+      "Encrypts credit card CVVs inside HTTPS packets",
+      "Converts MAC hardware addresses into domain text",
+      "Compresses PNG images during download",
+      "Translates human-readable domain names (like `reemock.com`) into numerical IP addresses"
+    ],
+    "options_hi": [
+      "क्रेडिट कार्ड एन्क्रिप्शन",
+      "MAC से डोमेन नाम",
+      "इमेज संपीड़न",
+      "मनुष्य-पठनीय डोमेन नाम (जैसे `reemock.com`) को संख्यात्मक IP पते में बदलता है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "DNS resolves FQDNs to IPv4/IPv6 addresses (whereas ARP resolves IP to MAC inside a LAN).",
+    "explanation_hi": "DNS डोमेन नाम को IP एड्रेस में बदलता है (जबकि LAN में ARP प्रोटोकॉल IP को MAC एड्रेस में बदलता है)।",
+    "shortcut_en": "Key Concept: Translates human-readable domain names (like `reemock.com`) into numerical IP addresses.",
+    "shortcut_hi": "मुख्य बिंदु: मनुष्य-पठनीय डोमेन नाम (जैसे `reemock.com`) को संख्यात्मक IP पते में बदलता है।",
+    "formula_text": "B.C.A. — Computer Networks — DNS Name Resolution Role",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Java / OOP",
+    "topic_name": "Interface vs Class Multiple Inheritance",
+    "difficulty": "easy",
+    "question_en": "How does Java safely support multiple inheritance of type without running into the C++ Diamond implementation problem?",
+    "question_hi": "Java क्लास स्तर पर मल्टीपल इनहेरिटेंस न देकर टाइप स्तर पर इसे सुरक्षित रूप से किसके माध्यम से संभव बनाता है?",
+    "options_en": [
+      "Using `extends A, B` on concrete classes",
+      "Removing constructors completely",
+      "Implementing multiple `interface` contracts (`class X implements A, B`)",
+      "Using C header `#include` macros"
+    ],
+    "options_hi": [
+      "कॉन्क्रीट क्लास में `extends A, B` से",
+      "कंस्ट्रक्टर हटाकर",
+      "एक से अधिक `interface` को लागू (`implements A, B`) करके",
+      "`#include` मैक्रो से"
+    ],
+    "correct_option": 2,
+    "explanation_en": "A Java class extends at most ONE superclass while implementing arbitrarily many `interface` types.",
+    "explanation_hi": "Java में एक क्लास केवल एक क्लास को `extends` कर सकती है, पर अनेक `interface` को `implements` कर सकती है।",
+    "shortcut_en": "Key Concept: Implementing multiple `interface` contracts (`class X implements A, B`).",
+    "shortcut_hi": "मुख्य बिंदु: एक से अधिक `interface` को लागू (`implements A, B`) करके।",
+    "formula_text": "B.C.A. — Java / OOP — Interface vs Class Multiple Inheritance",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Web Technologies",
+    "topic_name": "JavaScript === Strict Equality",
+    "difficulty": "easy",
+    "question_en": "In browser JavaScript, why does `5 === \"5\"` evaluate to `false` whereas `5 == \"5\"` returns `true`?",
+    "question_hi": "जावास्क्रिप्ट में `5 == \"5\"` सत्य (`true`) जबकि `5 === \"5\"` असत्य (`false`) क्यों देता है?",
+    "options_en": [
+      "`===` multiplies both sides first",
+      "`===` checks BOTH value AND exact data type without type coercion; `==` coerces strings to numbers",
+      "`==` compares strictly memory pointers only",
+      "JavaScript treats all numbers as arrays"
+    ],
+    "options_hi": [
+      "`===` गुणा करता है",
+      "`===` (Strict Equality) बिना प्रकार परिवर्तन के मान और डेटा प्रकार दोनों जाँचता है",
+      "`==` मेमोरी पता जाँचता है",
+      "सब एरे हैं"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Strict equality (`===`) prevents accidental bugs caused by implicit JavaScript type coercion.",
+    "explanation_hi": "`===` (Strict equality) प्रकार रूपांतरण नहीं करता; `5` (number) और `\"5\"` (string) अलग प्रकार होने से `false` आता है।",
+    "shortcut_en": "Key Concept: `===` checks BOTH value AND exact data type without type coercion; `==` coerces strings to numbers.",
+    "shortcut_hi": "मुख्य बिंदु: `===` (Strict Equality) बिना प्रकार परिवर्तन के मान और डेटा प्रकार दोनों जाँचता है।",
+    "formula_text": "B.C.A. — Web Technologies — JavaScript === Strict Equality",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Digital Electronics",
+    "topic_name": "Multiplexer Data Selector",
+    "difficulty": "easy",
+    "question_en": "A combinational `8:1` Multiplexer (MUX) accepts 8 data input lines onto 1 shared output line. How many binary Select (`S`) control pins does it require?",
+    "question_hi": "8 इनपुट लाइनों को 1 साझा आउटपुट पर भेजने वाले `8:1` मल्टीप्लेक्सर (MUX) में कितनी बाइनरी सिलेक्ट (Select) कंट्रोल लाइनें होती हैं?",
+    "options_en": [
+      "2 select lines",
+      "4 select lines",
+      "8 select lines",
+      "3 select lines (since 2³ = 8)"
+    ],
+    "options_hi": [
+      "2 सिलेक्ट लाइनें",
+      "4 सिलेक्ट लाइनें",
+      "8 सिलेक्ट लाइनें",
+      "3 सिलेक्ट लाइनें (चूँकि 2³ = 8)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "For 2^n data inputs, a Multiplexer uses n select pins (`log2(8) = 3`).",
+    "explanation_hi": "`2^n : 1` मल्टीप्लेक्सर में `n` सिलेक्ट लाइनें होती हैं (8 = 2³ → 3 लाइनें)।",
+    "shortcut_en": "Key Concept: 3 select lines (since 2³ = 8).",
+    "shortcut_hi": "मुख्य बिंदु: 3 सिलेक्ट लाइनें (चूँकि 2³ = 8)।",
+    "formula_text": "B.C.A. — Digital Electronics — Multiplexer Data Selector",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Computer Networks",
+    "topic_name": "TCP vs UDP Reliability",
+    "difficulty": "easy",
+    "question_en": "Why do live video calls, online multiplayer FPS games, and DNS lookups commonly use UDP instead of TCP?",
+    "question_hi": "लाइव वीडियो कॉल, ऑनलाइन गेमिंग और DNS क्वेरी में मुख्यतः TCP की बजाय UDP का उपयोग क्यों किया जाता है?",
+    "options_en": [
+      "UDP is connectionless and ultra-low-latency without 3-way handshake or retransmission stalls",
+      "UDP guarantees 100% zero packet drop in order",
+      "TCP cannot carry binary bytes over fibre",
+      "UDP uses 1024-byte MAC addresses"
+    ],
+    "options_hi": [
+      "UDP कनेक्शन-रहित है और हैंडशेक व पुनःप्रेषण प्रतीक्षा न होने से अत्यंत कम लेटेंसी देता है",
+      "UDP 100% पैकेट क्रम गारंटी देता है",
+      "TCP बाइनरी नहीं भेजता",
+      "1024-बिट MAC"
+    ],
+    "correct_option": 0,
+    "explanation_en": "TCP ensures reliable ordered delivery (web/email/file transfer); UDP prioritizes real-time speed over packet recovery.",
+    "explanation_hi": "जहाँ त्रुटि-मुक्त क्रम जरूरी हो (HTTP/SMTP) वहाँ TCP, तथा जहाँ न्यूनतम विलंब व तेज गति चाहिए वहाँ UDP उपयुक्त है।",
+    "shortcut_en": "Key Concept: UDP is connectionless and ultra-low-latency without 3-way handshake or retransmission stalls.",
+    "shortcut_hi": "मुख्य बिंदु: UDP कनेक्शन-रहित है और हैंडशेक व पुनःप्रेषण प्रतीक्षा न होने से अत्यंत कम लेटेंसी देता है।",
+    "formula_text": "B.C.A. — Computer Networks — TCP vs UDP Reliability",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Web Technologies",
+    "topic_name": "DOM Document Object Model",
+    "difficulty": "easy",
+    "question_en": "When a browser parses an HTML page, it builds an interactive live tree representation accessible via JavaScript (`document.getElementById`, etc.) known as:",
+    "question_hi": "ब्राउज़र द्वारा HTML पृष्ठ को पार्स कर बनाया जाने वाला ट्री-ढाँचा (जिसे JavaScript `document` के जरिए बदलता है) क्या कहलाता है?",
+    "options_en": [
+      "SMTP Relay Tree",
+      "DOM (Document Object Model)",
+      "SQL Schema Buffer",
+      "ARP Neighbor Graph"
+    ],
+    "options_hi": [
+      "SMTP ट्री",
+      "DOM (डॉक्यूमेंट ऑब्जेक्ट मॉडल)",
+      "SQL बफर",
+      "ARP ग्राफ"
+    ],
+    "correct_option": 1,
+    "explanation_en": "DOM maps every HTML element, attribute, and text node into scriptable JS nodes.",
+    "explanation_hi": "DOM HTML दस्तावेज़ का ट्री ऑब्जेक्ट मॉडल है जिससे JS पेज को डायनेमिक रूप से अपडेट करता है।",
+    "shortcut_en": "Key Concept: DOM (Document Object Model).",
+    "shortcut_hi": "मुख्य बिंदु: DOM (डॉक्यूमेंट ऑब्जेक्ट मॉडल)।",
+    "formula_text": "B.C.A. — Web Technologies — DOM Document Object Model",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Digital Electronics",
+    "topic_name": "Half Adder vs Full Adder Carry",
+    "difficulty": "moderate",
+    "question_en": "In digital arithmetic circuits, how does a Full Adder differ cleanly from a Half Adder?",
+    "question_hi": "डिजिटल अंकगणित परिपथों में \"फुल एडर\" (Full Adder) और \"हाफ एडर\" (Half Adder) के बीच मुख्य अंतर क्या है?",
+    "options_en": [
+      "Full Adder performs division solely using clocks",
+      "Half Adder outputs Sum = A·B exclusively",
+      "Full Adder works without XOR gates",
+      "Half Adder adds 2 bits (A, B) producing Sum & Carry; Full Adder adds 3 bits (A, B, and Carry-In `Cin`)"
+    ],
+    "options_hi": [
+      "फुल एडर भाग करता है",
+      "हाफ एडर A·B सम देता है",
+      "XOR के बिना चलता है",
+      "हाफ एडर 2 बिट्स (A, B) जोड़ता है, जबकि फुल एडर पिछली Carry-In सहित 3 बिट्स (A, B, Cin) जोड़ता है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Half Adder: `Sum = A ⊕ B`, `Carry = A·B`. Full Adder chains two Half Adders + OR gate to ripple carries across multi-bit adders.",
+    "explanation_hi": "हाफ एडर में 2 इनपुट (Sum = A⊕B, Carry = AB) तथा फुल एडर में Carry-In सहित 3 इनपुट होते हैं।",
+    "shortcut_en": "Key Concept: Half Adder adds 2 bits (A, B) producing Sum & Carry; Full Adder adds 3 bits (A, B, and Carry-In `Cin`).",
+    "shortcut_hi": "मुख्य बिंदु: हाफ एडर 2 बिट्स (A, B) जोड़ता है, जबकि फुल एडर पिछली Carry-In सहित 3 बिट्स (A, B, Cin) जोड़ता है।",
+    "formula_text": "B.C.A. — Digital Electronics — Half Adder vs Full Adder Carry",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Digital Electronics",
+    "topic_name": "De Morgan Theorem Inversion",
+    "difficulty": "moderate",
+    "question_en": "According to Augustus De Morgan's two fundamental Boolean algebra laws, simplifying `(A + B)'` (complement of A OR B) yields:",
+    "question_hi": "डी मॉर्गन के बूलियन प्रमेय के अनुसार `(A + B)'` (A OR B का पूरक) को सरल करने पर क्या प्राप्त होता है?",
+    "options_en": [
+      "A' · B' (NOT A AND NOT B)",
+      "A' + B'",
+      "A · B",
+      "A ⊕ B"
+    ],
+    "options_hi": [
+      "A' · B'",
+      "A' + B'",
+      "A · B",
+      "A ⊕ B"
+    ],
+    "correct_option": 0,
+    "explanation_en": "De Morgan's laws: `(A + B)' = A' · B'` and `(A · B)' = A' + B'` (\"Break the line, change the sign\").",
+    "explanation_hi": "डी मॉर्गन नियम (\"लाइन तोड़ें, चिह्न बदलें\"): `(A + B)' = A'·B'` तथा `(A·B)' = A' + B'`।",
+    "shortcut_en": "Key Concept: A' · B' (NOT A AND NOT B).",
+    "shortcut_hi": "मुख्य बिंदु: A' · B'।",
+    "formula_text": "B.C.A. — Digital Electronics — De Morgan Theorem Inversion",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Digital Electronics",
+    "topic_name": "JK Flip Flop Race Around Fix",
+    "difficulty": "moderate",
+    "question_en": "In a clocked JK Flip-Flop (`J=1, K=1`), what happens if a positive level clock pulse stays active longer than propagation delay — and how does Master-Slave JK solve it?",
+    "question_hi": "JK फ्लिप-फ्लॉप (`J=1, K=1`) में क्लॉक पल्स लंबी होने पर बार-बार टॉगल होने की \"रेस-अराउंड समस्या\" को कैसे हल किया जाता है?",
+    "options_en": [
+      "Ground both J and K permanently",
+      "Use Edge-Triggering OR a Master-Slave JK Flip-Flop configuration",
+      "Replace J with SR invalid `1,1` state",
+      "Remove feedback completely"
+    ],
+    "options_hi": [
+      "दोनों इनपुट ग्राउंड कर दें",
+      "एज-ट्रिगरिंग (Edge-triggering) या मास्टर-स्लेव JK फ्लिप-फ्लॉप का उपयोग करके",
+      "SR 1,1 लगाएँ",
+      "फीडबैक हटाएँ"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Master-Slave isolates Master (sampled on rising edge/high) from Slave (updated on falling edge), permitting strictly ONE toggle per clock cycle.",
+    "explanation_hi": "मास्टर-स्लेव विन्यास या एज-ट्रिगरिंग एक क्लॉक पल्स में केवल एक सुरक्षित टॉगल सुनिश्चित करती है।",
+    "shortcut_en": "Key Concept: Use Edge-Triggering OR a Master-Slave JK Flip-Flop configuration.",
+    "shortcut_hi": "मुख्य बिंदु: एज-ट्रिगरिंग (Edge-triggering) या मास्टर-स्लेव JK फ्लिप-फ्लॉप का उपयोग करके।",
+    "formula_text": "B.C.A. — Digital Electronics — JK Flip Flop Race Around Fix",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Digital Electronics",
+    "topic_name": "Gray Code Unit Distance Property",
+    "difficulty": "moderate",
+    "question_en": "Why is Gray Code (reflected binary code) used in shaft encoders and Karnaugh Maps (K-Maps) instead of standard binary?",
+    "question_hi": "कर्णॉफ मैप (K-Map) और शाफ्ट एनकोडर में मानक बाइनरी के बजाय \"ग्रे कोड\" (Gray Code) का उपयोग क्यों किया जाता है?",
+    "options_en": [
+      "Gray Code requires half as many wires for 8-bit values",
+      "Gray Code adds base-10 decimals faster",
+      "Successive Gray Code values differ in strictly ONE single bit position (minimizing glitch errors)",
+      "It executes floating point division directly"
+    ],
+    "options_hi": [
+      "आधे तार लगते हैं",
+      "दशमलव जोड़ तेज है",
+      "किन्हीं दो क्रमागत ग्रे कोड संख्याओं में केवल 1 बिट का अंतर होता है जिससे ट्रांजिशन त्रुटि नहीं होती",
+      "फ्लोटिंग भाग होता है"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Single-bit adjacency guarantees asynchronous transitions never hit bogus intermediate values and powers K-Map minterm grouping.",
+    "explanation_hi": "दो क्रमिक मानों के बीच ठीक 1 बिट परिवर्तन से स्विचिंग ग्लिच रुकते हैं और K-Map के बगल के सेल समूहित हो पाते हैं।",
+    "shortcut_en": "Key Concept: Successive Gray Code values differ in strictly ONE single bit position (minimizing glitch errors).",
+    "shortcut_hi": "मुख्य बिंदु: किन्हीं दो क्रमागत ग्रे कोड संख्याओं में केवल 1 बिट का अंतर होता है जिससे ट्रांजिशन त्रुटि नहीं होती।",
+    "formula_text": "B.C.A. — Digital Electronics — Gray Code Unit Distance Property",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Computer Networks",
+    "topic_name": "TCP Three-Way Handshake",
+    "difficulty": "moderate",
+    "question_en": "Which exact sequence of control flags establishes a reliable TCP connection between Client and Server before sending HTTP data?",
+    "question_hi": "डेटा भेजने से पूर्व क्लाइंट और सर्वर के बीच विश्वसनीय TCP कनेक्शन स्थापित करने वाला \"थ्री-वे हैंडशेक\" क्रम क्या है?",
+    "options_en": [
+      "FIN → ACK → SYN",
+      "GET → 200 OK → RST",
+      "ACK → SYN → NACK",
+      "SYN → SYN-ACK → ACK"
+    ],
+    "options_hi": [
+      "FIN → ACK → SYN",
+      "GET → OK → RST",
+      "ACK → SYN → NACK",
+      "SYN → SYN-ACK → ACK"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Client sends `SYN`, Server replies `SYN-ACK`, Client confirms `ACK` — connection open; teardown uses `FIN/ACK`.",
+    "explanation_hi": "क्लाइंट `SYN` भेजता है, सर्वर `SYN-ACK` लौटाता है, और क्लाइंट `ACK` से कनेक्शन पक्का करता है।",
+    "shortcut_en": "Key Concept: SYN → SYN-ACK → ACK.",
+    "shortcut_hi": "मुख्य बिंदु: SYN → SYN-ACK → ACK।",
+    "formula_text": "B.C.A. — Computer Networks — TCP Three-Way Handshake",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Computer Networks",
+    "topic_name": "Class C Subnet Mask Hosts",
+    "difficulty": "moderate",
+    "question_en": "In IPv4 networking with a `/24` subnet mask (`255.255.255.0`), how many USABLE host IP addresses remain per subnet after excluding Network and Broadcast addresses?",
+    "question_hi": "IPv4 `/24` सबनेट मास्क (`255.255.255.0`) में नेटवर्क और ब्रॉडकास्ट पते हटाने के बाद कितने उपयोग योग्य (Usable) होस्ट IP पते बचते हैं?",
+    "options_en": [
+      "256 usable IPs",
+      "254 usable host IPs (`2⁸ − 2`)",
+      "255 usable IPs",
+      "126 usable IPs"
+    ],
+    "options_hi": [
+      "256",
+      "254 उपयोगी होस्ट IP (`2⁸ − 2`)",
+      "255",
+      "126"
+    ],
+    "correct_option": 1,
+    "explanation_en": "With 8 host bits, `2⁸ = 256` total addresses; subtracting the `.0` network ID and `.255` broadcast address leaves 254 usable hosts.",
+    "explanation_hi": "8 होस्ट बिट्स से 256 पते बनते हैं, जिनमें 2 पते (नेटवर्क .0 व ब्रॉडकास्ट .255) घटाने पर 254 उपयोगी पते बचते हैं।",
+    "shortcut_en": "Key Concept: 254 usable host IPs (`2⁸ − 2`).",
+    "shortcut_hi": "मुख्य बिंदु: 254 उपयोगी होस्ट IP (`2⁸ − 2`)।",
+    "formula_text": "B.C.A. — Computer Networks — Class C Subnet Mask Hosts",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Computer Networks",
+    "topic_name": "ARP Protocol IP to MAC",
+    "difficulty": "moderate",
+    "question_en": "When a computer inside a LAN knows the destination IP address inside its local subnet and needs its physical Ethernet NIC address, which protocol broadcasts a query?",
+    "question_hi": "लोकल एरिया नेटवर्क (LAN) में गंतव्य के IP पते से उसका भौतिक MAC एड्रेस (48-बिट) पता करने वाला प्रोटोकॉल कौन सा है?",
+    "options_en": [
+      "ARP (Address Resolution Protocol)",
+      "DHCP (Assigns dynamic IPs)",
+      "ICMP (Ping error diagnostics)",
+      "BGP (Inter-AS internet routing)"
+    ],
+    "options_hi": [
+      "ARP (Address Resolution Protocol)",
+      "DHCP",
+      "ICMP",
+      "BGP"
+    ],
+    "correct_option": 0,
+    "explanation_en": "ARP maps Layer-3 IP -> Layer-2 48-bit MAC locally; DHCP auto-configures IP/subnet/gateway/DNS.",
+    "explanation_hi": "ARP प्रोटोकॉल IP एड्रेस के आधार पर नेटवर्क कार्ड का भौतिक MAC एड्रेस प्राप्त करता है।",
+    "shortcut_en": "Key Concept: ARP (Address Resolution Protocol).",
+    "shortcut_hi": "मुख्य बिंदु: ARP (Address Resolution Protocol)।",
+    "formula_text": "B.C.A. — Computer Networks — ARP Protocol IP to MAC",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Computer Networks",
+    "topic_name": "Router vs Switch Collision Broadcast",
+    "difficulty": "moderate",
+    "question_en": "Comparing a Layer-2 Ethernet Switch vs a Layer-3 Router: how do they manage Collision Domains and Broadcast Domains?",
+    "question_hi": "लेयर-2 स्विच तथा लेयर-3 राउटर नेटवर्क में कोलिजन डोमेन (Collision Domain) व ब्रॉडकास्ट डोमेन को कैसे संभालते हैं?",
+    "options_en": [
+      "Hub separates both domains per wire",
+      "Switch forwards packets strictly across global BGP ISPs",
+      "Router floods all ports blindly like a repeater",
+      "Switch separates Collision Domains per port (shares one Broadcast Domain); Router separates BOTH Collision and Broadcast Domains"
+    ],
+    "options_hi": [
+      "हब दोनों अलग करता है",
+      "स्विच BGP चलाता है",
+      "राउटर हर पोर्ट पर फ्लड करता है",
+      "स्विच हर पोर्ट पर कोलिजन डोमेन अलग करता है पर ब्रॉडकास्ट एक रखता है; राउटर कोलिजन व ब्रॉडकास्ट दोनों डोमेन विभाजित करता है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Hub = 1 collision & 1 broadcast domain; Switch = N collision & 1 broadcast domain (unless VLANs); Router = breaks broadcast boundaries.",
+    "explanation_hi": "हब में 1 कोलिजन व 1 ब्रॉडकास्ट डोमेन होता है, स्विच में प्रत्येक पोर्ट अलग कोलिजन डोमेन बनाता है, और राउटर ब्रॉडकास्ट डोमेन भी अलग करता है।",
+    "shortcut_en": "Key Concept: Switch separates Collision Domains per port (shares one Broadcast Domain); Router separates BOTH Collision and Broadcast Domains.",
+    "shortcut_hi": "मुख्य बिंदु: स्विच हर पोर्ट पर कोलिजन डोमेन अलग करता है पर ब्रॉडकास्ट एक रखता है; राउटर कोलिजन व ब्रॉडकास्ट दोनों डोमेन विभाजित करता है।",
+    "formula_text": "B.C.A. — Computer Networks — Router vs Switch Collision Broadcast",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Computer Networks",
+    "topic_name": "CSMA/CD vs CSMA/CA Media Access",
+    "difficulty": "moderate",
+    "question_en": "Classic wired IEEE 802.3 Ethernet uses CSMA/CD (Collision Detection), whereas wireless IEEE 802.11 Wi-Fi uses CSMA/CA (Collision Avoidance) primarily because:",
+    "question_hi": "वायर्ड ईथरनेट में CSMA/CD के बजाय वायरलेस Wi-Fi (802.11) में CSMA/CA (टकराव से बचाव) क्यों अपनाया जाता है?",
+    "options_en": [
+      "Wi-Fi runs exclusively over fibre-optic glass",
+      "Wireless signals cannot lose packets",
+      "Wireless radios suffer the Hidden Terminal Problem and cannot listen for collisions reliably while simultaneously transmitting",
+      "Wi-Fi ports lack MAC addresses completely"
+    ],
+    "options_hi": [
+      "Wi-Fi फाइबर पर चलता है",
+      "पैकेट नहीं खोते",
+      "वायरलेस रेडियो एक साथ सिग्नल भेजते समय टकराव नहीं सुन सकते और हिडन टर्मिनल समस्या का सामना करते हैं",
+      "MAC नहीं होता"
+    ],
+    "correct_option": 2,
+    "explanation_en": "RTS/CTS handshake + random backoff timers in CSMA/CA prevent hidden-node wireless collisions before sending.",
+    "explanation_hi": "रेडियो ट्रांसमिट करते समय मजबूत स्थानीय सिग्नल दूसरे के टकराव को छिपा देता है (Hidden Terminal), इसलिए Wi-Fi में पहले से बचाव (CA) होता है।",
+    "shortcut_en": "Key Concept: Wireless radios suffer the Hidden Terminal Problem and cannot listen for collisions reliably while simultaneously transmitting.",
+    "shortcut_hi": "मुख्य बिंदु: वायरलेस रेडियो एक साथ सिग्नल भेजते समय टकराव नहीं सुन सकते और हिडन टर्मिनल समस्या का सामना करते हैं।",
+    "formula_text": "B.C.A. — Computer Networks — CSMA/CD vs CSMA/CA Media Access",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Java / OOP",
+    "topic_name": "Exception Finally Guaranteed Execution",
+    "difficulty": "moderate",
+    "question_en": "In Java `try-catch-finally` exception handling, when does the `finally` block fail to execute (barring `System.exit(0)` / JVM crash)?",
+    "question_hi": "Java में `try-catch-finally` ब्लॉक के अंतर्गत `finally` ब्लॉक कब निष्पादित होता है?",
+    "options_en": [
+      "It ALWAYS executes whether an exception is thrown, caught, uncaught, or `return` occurs in try/catch (except `System.exit(0)`)",
+      "Only when catch catches a RuntimeException",
+      "Never runs if `return` sits in `try`",
+      "Skips execution whenever `finally` precedes catch"
+    ],
+    "options_hi": [
+      "यह अपवाद आने, पकड़े जाने या `return` होने पर भी सदैव चलता है (केवल `System.exit(0)` या क्रैश को छोड़कर)",
+      "केवल RuntimeException में",
+      "`return` होने पर नहीं चलता",
+      "हमेशा छूटता है"
+    ],
+    "correct_option": 0,
+    "explanation_en": "`finally` cleanly closes open JDBC connections, files, and locks deterministically.",
+    "explanation_hi": "`finally` संसाधनों (फाइल/कनेक्शन) को सुरक्षित बंद करने हेतु अपवाद के बावजूद सदैव चलता है।",
+    "shortcut_en": "Key Concept: It ALWAYS executes whether an exception is thrown, caught, uncaught, or `return` occurs in try/catch (except `System.exit(0)`).",
+    "shortcut_hi": "मुख्य बिंदु: यह अपवाद आने, पकड़े जाने या `return` होने पर भी सदैव चलता है (केवल `System.exit(0)` या क्रैश को छोड़कर)।",
+    "formula_text": "B.C.A. — Java / OOP — Exception Finally Guaranteed Execution",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Java / OOP",
+    "topic_name": "Static Method Cannot Override Polymorph",
+    "difficulty": "moderate",
+    "question_en": "If a Java subclass defines a `static` method with the exact same signature as a `static` method in its superclass, what behavior occurs (\"Method Hiding\")?",
+    "question_hi": "यदि Java सब-क्लास अपनी पेरेंट क्लास के समान सिग्नेचर वाला `static` मेथड बना दे, तो यह ओवरराइडिंग क्यों नहीं कहलाता?",
+    "options_en": [
+      "Compile error forbids identical static names anywhere",
+      "Static methods bind at compile time by reference type (Method Hiding), NOT by runtime object polymorphism",
+      "JVM spawns two extra threads automatically",
+      "Garbage collector deletes superclass method"
+    ],
+    "options_hi": [
+      "कंपाइल त्रुटि आती है",
+      "स्टैटिक मेथड ऑब्जेक्ट की बजाय क्लास संदर्भ प्रकार से कंपाइल टाइम पर जुड़ते हैं (Method Hiding)",
+      "दो थ्रेड बनते हैं",
+      "सुपर मेथड हटता है"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Only instance (non-static, non-final, non-private) methods participate in dynamic runtime polymorphism in Java.",
+    "explanation_hi": "स्टैटिक मेथड क्लास से बंधे होते हैं, इसलिए वे रनटाइम पॉलीमॉर्फिज्म (ओवरराइडिंग) के बजाय मेथड हाइडिंग करते हैं।",
+    "shortcut_en": "Key Concept: Static methods bind at compile time by reference type (Method Hiding), NOT by runtime object polymorphism.",
+    "shortcut_hi": "मुख्य बिंदु: स्टैटिक मेथड ऑब्जेक्ट की बजाय क्लास संदर्भ प्रकार से कंपाइल टाइम पर जुड़ते हैं (Method Hiding)।",
+    "formula_text": "B.C.A. — Java / OOP — Static Method Cannot Override Polymorph",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Java / OOP",
+    "topic_name": "ArrayList vs LinkedList Java Access",
+    "difficulty": "moderate",
+    "question_en": "In the Java Collections Framework, why does `ArrayList.get(index)` outperform `LinkedList.get(index)` dramatically on large read-heavy lists?",
+    "question_hi": "Java कलेक्शन फ्रेमवर्क में बड़े डेटा के रैंडम रीड (`get(index)`) में `ArrayList`, `LinkedList` की तुलना में अत्यंत तेज क्यों है?",
+    "options_en": [
+      "`LinkedList` sorts elements on every `get()`",
+      "`ArrayList` uses an internal resizing array achieving O(1) index access, while `LinkedList` traverses nodes linearly in O(n)",
+      "`ArrayList` stores elements directly inside CPU L1 cache forever",
+      "`LinkedList` cannot store Strings"
+    ],
+    "options_hi": [
+      "हर `get()` पर सॉर्ट करता है",
+      "`ArrayList` आंतरिक एरे पर O(1) समय में सीधा इंडेक्स पढ़ता है, जबकि `LinkedList` को O(n) में नोड्स पार करने पड़ते हैं",
+      "L1 कैश में रहता है",
+      "String नहीं रखता"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Choose `ArrayList` as default for fast indexed reads; `ArrayDeque` for queues/stacks; `HashMap` for O(1) key lookups.",
+    "explanation_hi": "`ArrayList` रैंडम एक्सेस O(1) देता है और `LinkedList` में किसी मध्य इंडेक्स पर जाने हेतु O(n) समय लगता है।",
+    "shortcut_en": "Key Concept: `ArrayList` uses an internal resizing array achieving O(1) index access, while `LinkedList` traverses nodes linearly in O(n).",
+    "shortcut_hi": "मुख्य बिंदु: `ArrayList` आंतरिक एरे पर O(1) समय में सीधा इंडेक्स पढ़ता है, जबकि `LinkedList` को O(n) में नोड्स पार करने पड़ते हैं।",
+    "formula_text": "B.C.A. — Java / OOP — ArrayList vs LinkedList Java Access",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Java / OOP",
+    "topic_name": "HashMap Equals HashCode Contract",
+    "difficulty": "moderate",
+    "question_en": "In Java, if you override `equals()` on a custom `Student` key used in a `HashMap`, why is it mandatory to also override `hashCode()`?",
+    "question_hi": "Java में `HashMap` कुंजी के रूप में प्रयुक्त क्लास में `equals()` को ओवरराइड करने पर `hashCode()` को भी ओवरराइड करना क्यों अनिवार्य है?",
+    "options_en": [
+      "Without `hashCode()`, Java rejects primitive `int` fields",
+      "`equals()` throws OutOfMemoryError on integers",
+      "Java threads lock infinitely without matching package names",
+      "Two equal objects (`a.equals(b) == true`) MUST return identical hash codes to land in the exact same hash bucket"
+    ],
+    "options_hi": [
+      "प्रिमिटिव `int` अस्वीकार होगा",
+      "OutOfMemoryError आएगा",
+      "थ्रेड लॉक होगा",
+      "दो समान ऑब्जेक्ट्स का हैश कोड एकसमान न होने पर वे अलग-अलग बकेट में चले जाएँगे और `HashMap` कुंजी खोजने में विफल रहेगा"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Equal objects must share equal `hashCode()`; unequal objects may collide occasionally (handled inside bucket chains/red-black trees).",
+    "explanation_hi": "यदि `a.equals(b)` सत्य है, तो `a.hashCode() == b.hashCode()` होना अनिवार्य अनुबंध है ताकि दोनों एक ही हैश बकेट में मिलें।",
+    "shortcut_en": "Key Concept: Two equal objects (`a.equals(b) == true`) MUST return identical hash codes to land in the exact same hash bucket.",
+    "shortcut_hi": "मुख्य बिंदु: दो समान ऑब्जेक्ट्स का हैश कोड एकसमान न होने पर वे अलग-अलग बकेट में चले जाएँगे और `HashMap` कुंजी खोजने में विफल रहेगा।",
+    "formula_text": "B.C.A. — Java / OOP — HashMap Equals HashCode Contract",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Web Technologies",
+    "topic_name": "REST API Idempotent HTTP Methods",
+    "difficulty": "moderate",
+    "question_en": "In RESTful HTTP API design, which HTTP verbs are defined as \"Idempotent\" (sending the identical request multiple times produces the same server resource state)?",
+    "question_hi": "RESTful वेब API डिज़ाइन में कौन से HTTP मेथड \"आइडेम्पोटेंट\" (Idempotent — एक ही अनुरोध बार-बार भेजने पर सर्वर पर समान अंतिम परिणाम) होते हैं?",
+    "options_en": [
+      "GET, PUT, and DELETE (whereas POST typically creates a new record each call)",
+      "POST and PATCH exclusively",
+      "POST only",
+      "CONNECT and POST"
+    ],
+    "options_hi": [
+      "GET, PUT और DELETE (जबकि POST हर बार नया संसाधन बना सकता है)",
+      "केवल POST व PATCH",
+      "केवल POST",
+      "CONNECT व POST"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Multiple identical `PUT /users/5` or `DELETE /users/5` leave state unchanged after the 1st execution; `POST /orders` creates new orders repeatedly.",
+    "explanation_hi": "GET, PUT और DELETE को दोहराने पर सर्वर की अंतिम स्थिति नहीं बदलती, जबकि POST गैर-आइडेम्पोटेंट है।",
+    "shortcut_en": "Key Concept: GET, PUT, and DELETE (whereas POST typically creates a new record each call).",
+    "shortcut_hi": "मुख्य बिंदु: GET, PUT और DELETE (जबकि POST हर बार नया संसाधन बना सकता है)।",
+    "formula_text": "B.C.A. — Web Technologies — REST API Idempotent HTTP Methods",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Web Technologies",
+    "topic_name": "CORS Same Origin Policy Browser",
+    "difficulty": "moderate",
+    "question_en": "Why do web browsers block frontend JavaScript on `https://app.reemock.com` from reading responses from `https://api.other.com` unless `Access-Control-Allow-Origin` headers permit it?",
+    "question_hi": "ब्राउज़र किसी एक डोमेन पर चल रहे JavaScript को दूसरे भिन्न डोमेन के API से डेटा पढ़ने से तब तक क्यों रोकता है जब तक सर्वर CORS हेडर न दे?",
+    "options_en": [
+      "HTTP servers cannot read JSON from external URLs",
+      "Port 443 supports strictly 1 tab per machine",
+      "Browser Same-Origin Policy (SOP) prevents malicious third-party sites from reading authenticated user data silently",
+      "HTML5 bans cross-domain CSS stylesheets completely"
+    ],
+    "options_hi": [
+      "JSON पढ़ा नहीं जा सकता",
+      "पोर्ट 443 की सीमा",
+      "सेम-ओरिजिन पॉलिसी (SOP) की सुरक्षा व्यवस्था ताकि कोई अनधिकृत वेबसाइट उपयोगकर्ता का संवेदनशील डेटा चुपके से न पढ़ सके",
+      "CSS भी अवरुद्ध"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Same-Origin compares exact `(scheme, host, port)`; CORS headers opt-in trusted origins explicitly.",
+    "explanation_hi": "Same-Origin Policy एक जैसे प्रोटोकॉल, डोमेन व पोर्ट की जाँच करती है; सर्वर CORS हेडर से सुरक्षित क्रॉस-ओरिजिन अनुमति देता है।",
+    "shortcut_en": "Key Concept: Browser Same-Origin Policy (SOP) prevents malicious third-party sites from reading authenticated user data silently.",
+    "shortcut_hi": "मुख्य बिंदु: सेम-ओरिजिन पॉलिसी (SOP) की सुरक्षा व्यवस्था ताकि कोई अनधिकृत वेबसाइट उपयोगकर्ता का संवेदनशील डेटा चुपके से न पढ़ सके।",
+    "formula_text": "B.C.A. — Web Technologies — CORS Same Origin Policy Browser",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Web Technologies",
+    "topic_name": "Event Bubbling Propagation JS",
+    "difficulty": "moderate",
+    "question_en": "When clicking a `<button>` nested inside a `<div onClick={...}>`, DOM events naturally travel from the innermost target element upward to parent ancestors via:",
+    "question_hi": "`<div>` के अंदर स्थित `<button>` पर क्लिक करने पर DOM इवेंट का अंदर से बाहर पैरेंट तत्वों तक क्रमशः प्रवाहित होना क्या कहलाता है?",
+    "options_en": [
+      "Event Hoisting",
+      "Event Bubbling (stopped via `e.stopPropagation()`)",
+      "Shadow DOM Compilation",
+      "Stack Memoization"
+    ],
+    "options_hi": [
+      "इवेंट होइस्टिंग",
+      "इवेंट बबलिंग (Event Bubbling — `e.stopPropagation()` से रुकता है)",
+      "शैडो DOM",
+      "मेमोइजेशन"
+    ],
+    "correct_option": 1,
+    "explanation_en": "DOM event flow has 3 phases: Capturing (root -> target), Target, and Bubbling (target -> root); `preventDefault()` halts browser default behavior while `stopPropagation()` stops bubbling.",
+    "explanation_hi": "क्लिक लक्ष्य से ऊपर के पैरेंट नोड्स तक इवेंट का चढ़ना Event Bubbling कहलाता है।",
+    "shortcut_en": "Key Concept: Event Bubbling (stopped via `e.stopPropagation()`).",
+    "shortcut_hi": "मुख्य बिंदु: इवेंट बबलिंग (Event Bubbling — `e.stopPropagation()` से रुकता है)।",
+    "formula_text": "B.C.A. — Web Technologies — Event Bubbling Propagation JS",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Web Technologies",
+    "topic_name": "LocalStorage vs SessionStorage vs Cookie",
+    "difficulty": "moderate",
+    "question_en": "Among browser storage mechanisms, which persists across browser restarts WITHOUT automatically transmitting its payload in every HTTP request header?",
+    "question_hi": "ब्राउज़र स्टोरेज विकल्पों में से कौन सा स्टोरेज ब्राउज़र बंद होने के बाद भी डेटा सुरक्षित रखता है और हर HTTP अनुरोध के साथ सर्वर को नहीं भेजा जाता?",
+    "options_en": [
+      "sessionStorage (clears on tab close)",
+      "HTTP Cookies (sent on matching HTTP requests)",
+      "localStorage",
+      "RAM JavaScript variable"
+    ],
+    "options_hi": [
+      "sessionStorage (टैब बंद होने पर मिटता है)",
+      "HTTP कुकीज़ (हर रिक्वेस्ट में जाती हैं)",
+      "localStorage",
+      "RAM वेरिएबल"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Cookies (~4 KB) ride automatically inside HTTP headers (HttpOnly cookies add XSS defense); `localStorage` (~5–10 MB) stays local across sessions.",
+    "explanation_hi": "कुकीज़ हर HTTP रिक्वेस्ट में सर्वर पर जाती हैं और `sessionStorage` टैब बंद होते ही मिट जाता है, जबकि `localStorage` स्थायी स्थानीय रहता है।",
+    "shortcut_en": "Key Concept: localStorage.",
+    "shortcut_hi": "मुख्य बिंदु: localStorage।",
+    "formula_text": "B.C.A. — Web Technologies — LocalStorage vs SessionStorage vs Cookie",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Digital Electronics",
+    "topic_name": "Boolean Simplification Absorption",
+    "difficulty": "moderate",
+    "question_en": "Applying Boolean Algebra laws cleanly, simplify the expression `A + A·B` to its minimal equivalent:",
+    "question_hi": "बूलियन बीजगणित के अवशोषण नियम (Absorption Law) से व्यंजक `A + A·B` को सरल करने पर क्या प्राप्त होगा?",
+    "options_en": [
+      "A",
+      "A + B",
+      "B",
+      "A · B"
+    ],
+    "options_hi": [
+      "A",
+      "A + B",
+      "B",
+      "A · B"
+    ],
+    "correct_option": 0,
+    "explanation_en": "`A + A·B = A·(1 + B) = A·1 = A` (Absorption Law).",
+    "explanation_hi": "`A(1 + B) = A·1 = A` (चूँकि `1 + B = 1`)।",
+    "shortcut_en": "Key Concept: A.",
+    "shortcut_hi": "मुख्य बिंदु: A।",
+    "formula_text": "B.C.A. — Digital Electronics — Boolean Simplification Absorption",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Digital Electronics",
+    "topic_name": "Decoder 3 to 8 Outputs",
+    "difficulty": "moderate",
+    "question_en": "A binary `3-to-8` Line Decoder reads 3 binary address inputs and drives 8 mutually exclusive output lines. At any stable input code (with Enable active), how many outputs turn HIGH simultaneously?",
+    "question_hi": "`3-to-8` बाइनरी डिकोडर में 3 इनपुट देने पर किसी भी सक्रिय क्षण में 8 आउटपुट लाइनों में से कितनी लाइनें HIGH (सक्रिय) होती हैं?",
+    "options_en": [
+      "All 8 output lines",
+      "3 output lines always",
+      "0 output lines",
+      "Exactly 1 output line (corresponding to the input minterm)"
+    ],
+    "options_hi": [
+      "सभी 8 लाइनें",
+      "सदैव 3 लाइनें",
+      "कोई नहीं",
+      "ठीक 1 आउटपुट लाइन (सक्रिय मीनटर्म के अनुरूप)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "An `n-to-2^n` decoder activates strictly one unique minterm output line matching the binary input value.",
+    "explanation_hi": "`n-to-2^n` डिकोडर इनपुट बाइनरी मान के अनुरूप ठीक 1 अद्वितीय आउटपुट लाइन सक्रिय करता है।",
+    "shortcut_en": "Key Concept: Exactly 1 output line (corresponding to the input minterm).",
+    "shortcut_hi": "मुख्य बिंदु: ठीक 1 आउटपुट लाइन (सक्रिय मीनटर्म के अनुरूप)।",
+    "formula_text": "B.C.A. — Digital Electronics — Decoder 3 to 8 Outputs",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Computer Networks",
+    "topic_name": "NAT Network Address Translation",
+    "difficulty": "moderate",
+    "question_en": "How can dozens of home/office laptops assigned private IPv4 addresses (`192.168.x.x` / `10.x.x.x`) simultaneously browse the public internet behind ONE single ISP public IP?",
+    "question_hi": "एक ही ISP पब्लिक IP के पीछे अनेक डिवाइस निजी IP (`192.168.x.x` / `10.x.x.x`) का उपयोग कर एक साथ इंटरनेट कैसे चला पाते हैं?",
+    "options_en": [
+      "MAC Spoofing over ARP",
+      "IPv6 Tunneling by default",
+      "NAT / PAT (Network/Port Address Translation on the router)",
+      "Public DNS Round-Robin"
+    ],
+    "options_hi": [
+      "MAC स्पूफिंग",
+      "IPv6 टनल",
+      "NAT / PAT (नेटवर्क/पोर्ट एड्रेस ट्रांसलेशन द्वारा)",
+      "DNS राउंड-रॉबिन"
+    ],
+    "correct_option": 2,
+    "explanation_en": "PAT rewrites private `(srcIP, srcPort)` tuples dynamically onto unique ephemeral ports of the router's public IPv4 address.",
+    "explanation_hi": "राउटर पर चलने वाला NAT/PAT प्रोटोकॉल निजी (Private) IP और पोर्ट को पब्लिक IP व अद्वितीय पोर्ट में मैप कर देता है।",
+    "shortcut_en": "Key Concept: NAT / PAT (Network/Port Address Translation on the router).",
+    "shortcut_hi": "मुख्य बिंदु: NAT / PAT (नेटवर्क/पोर्ट एड्रेस ट्रांसलेशन द्वारा)।",
+    "formula_text": "B.C.A. — Computer Networks — NAT Network Address Translation",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Java / OOP",
+    "topic_name": "Interface Default Method Java 8",
+    "difficulty": "moderate",
+    "question_en": "Introduced in Java 8 so standard library interfaces like `Collection` could evolve without breaking existing classes, which keyword permits concrete method bodies directly inside an `interface`?",
+    "question_hi": "Java 8 में पुराने कोड को तोड़े बिना `interface` के भीतर सीधे मेथड बॉडी लिखने हेतु किस कीवर्ड की सुविधा जोड़ी गई?",
+    "options_en": [
+      "default (alongside static methods inside interfaces)",
+      "virtual",
+      "friend",
+      "concrete"
+    ],
+    "options_hi": [
+      "default (तथा static मेथड्स)",
+      "virtual",
+      "friend",
+      "concrete"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Java 8 `default` methods inside interfaces preserve backward compatibility (e.g. `List.sort()`, `Collection.stream()`).",
+    "explanation_hi": "Java 8 में `default` कीवर्ड से इंटरफेस में भी कार्यान्वित मेथड बॉडी दी जा सकती है।",
+    "shortcut_en": "Key Concept: default (alongside static methods inside interfaces).",
+    "shortcut_hi": "मुख्य बिंदु: default (तथा static मेथड्स)।",
+    "formula_text": "B.C.A. — Java / OOP — Interface Default Method Java 8",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Web Technologies",
+    "topic_name": "Closure Lexical Scope JS",
+    "difficulty": "moderate",
+    "question_en": "In JavaScript, an inner function returned from an outer function continues remembering and updating variables from the outer function's local scope even after the outer function finished returning. This core mechanism is called:",
+    "question_hi": "JavaScript में जब कोई आंतरिक फंक्शन बाहरी फंक्शन के निष्पादन समाप्त होने के बाद भी उसके लोकल वेरिएबल्स को याद रखता व एक्सेस कर पाता है, तो इस सिद्धांत को क्या कहते हैं?",
+    "options_en": [
+      "Prototype Delegation",
+      "Callback Hell",
+      "DOM Reflow",
+      "Closure"
+    ],
+    "options_hi": [
+      "प्रोटोटाइप डेलिगेशन",
+      "कॉलबैक हेल",
+      "DOM रिफ्लो",
+      "क्लोजर (Closure)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Lexical closures power data privacy, currying, memoization, and React hooks internals cleanly.",
+    "explanation_hi": "क्लोजर में इनर फंक्शन अपने लेक्सिकल एनवायरनमेंट (बाहरी स्कोप के वेरिएबल्स) का संदर्भ सुरक्षित रखता है।",
+    "shortcut_en": "Key Concept: Closure.",
+    "shortcut_hi": "मुख्य बिंदु: क्लोजर (Closure)।",
+    "formula_text": "B.C.A. — Web Technologies — Closure Lexical Scope JS",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Computer Networks",
+    "topic_name": "TCP Window Flow Control",
+    "difficulty": "moderate",
+    "question_en": "Which protocol inside TCP prevents a high-speed sender from overwhelming a slower receiver's limited buffer memory?",
+    "question_hi": "TCP प्रोटोकॉल में तेज गति वाला प्रेषक (Sender) धीमे प्राप्तकर्ता (Receiver) के बफर को ओवरफ्लो न करे, यह किस तंत्र से नियंत्रित होता है?",
+    "options_en": [
+      "TTL Hop Decrement exclusively",
+      "Flow Control via Receiver's Advertised Sliding Window (`rwnd`)",
+      "ARP Spoof Filtering",
+      "DNS Zone Transfer"
+    ],
+    "options_hi": [
+      "केवल TTL घटाना",
+      "स्लाइडिंग विंडो (Advertised Window `rwnd`) आधारित फ्लो कंट्रोल",
+      "ARP फिल्टर",
+      "DNS ज़ोन"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Flow control protects the receiver (`rwnd`), whereas Congestion Control (`cwnd` via Slow Start / AIMD) protects intermediate network routers.",
+    "explanation_hi": "फ्लो कंट्रोल `rwnd` से रिसीवर के बफर की रक्षा करता है, जबकि कंजेशन कंट्रोल (`cwnd`) नेटवर्क ट्रैफिक जाम को रोकता है।",
+    "shortcut_en": "Key Concept: Flow Control via Receiver's Advertised Sliding Window (`rwnd`).",
+    "shortcut_hi": "मुख्य बिंदु: स्लाइडिंग विंडो (Advertised Window `rwnd`) आधारित फ्लो कंट्रोल।",
+    "formula_text": "B.C.A. — Computer Networks — TCP Window Flow Control",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Digital Electronics",
+    "topic_name": "Shift Register SISO Cycles",
+    "difficulty": "moderate",
+    "question_en": "How many clock pulses are required to serially shift a 4-bit binary word (`1011`) completely IN and then serially OUT (`SISO` 4-bit shift register)?",
+    "question_hi": "4-बिट Serial-In Serial-Out (SISO) शिफ्ट रजिस्टर में 4-बिट डेटा पूरी तरह लोड करने में न्यूनतम कितनी क्लॉक पल्स लगती हैं (एवं अंतिम बिट तक कुल आउटपुट हेतु)?",
+    "options_en": [
+      "1 clock pulse total",
+      "16 clock pulses",
+      "4 clock pulses to load completely (3 more pulses to read all 4 out serially = 7 total)",
+      "2 clock pulses"
+    ],
+    "options_hi": [
+      "कुल 1 पल्स",
+      "16 पल्स",
+      "लोड करने में 4 क्लॉक पल्स (और पूरा सीरियल आउट होने तक कुल `2n−1 = 7` पल्स)",
+      "2 पल्स"
+    ],
+    "correct_option": 2,
+    "explanation_en": "SISO takes `N` clocks to load; reading all N bits serially finishes at clock `2N − 1 = 7`, whereas Parallel-In Parallel-Out (PIPO) takes 1 clock.",
+    "explanation_hi": "N-बिट SISO रजिस्टर में इनपुट लोड होने में `N` (4) और अंतिम बिट बाहर आने तक कुल `2N − 1 = 7` क्लॉक पल्स लगती हैं।",
+    "shortcut_en": "Key Concept: 4 clock pulses to load completely (3 more pulses to read all 4 out serially = 7 total).",
+    "shortcut_hi": "मुख्य बिंदु: लोड करने में 4 क्लॉक पल्स (और पूरा सीरियल आउट होने तक कुल `2n−1 = 7` पल्स)।",
+    "formula_text": "B.C.A. — Digital Electronics — Shift Register SISO Cycles",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Web Technologies",
+    "topic_name": "Async Await Microtask Event Loop",
+    "difficulty": "moderate",
+    "question_en": "Inside the single-threaded JavaScript browser Event Loop, which queue runs with HIGHER priority immediately after the Call Stack empties: `Promise.then()` callbacks or `setTimeout(..., 0)` callbacks?",
+    "question_hi": "सिंगल-थ्रेडेड JavaScript इवेंट लूप में कॉल स्टैक खाली होने के तुरंत बाद किस कतार को उच्च प्राथमिकता मिलती है: `Promise.then()` या `setTimeout(..., 0)`?",
+    "options_en": [
+      "`Promise.then()` callbacks (Microtask Queue executes BEFORE the Macrotask/Task Queue)",
+      "`setTimeout(..., 0)` executes first strictly",
+      "Both execute alphabetically by function name",
+      "Promises pause until user mouse clicks"
+    ],
+    "options_hi": [
+      "`Promise.then()` (माइक्रोटास्क क्यू सदैव `setTimeout` मैक्रोटास्क क्यू से पहले चलता है)",
+      "`setTimeout` पहले चलता है",
+      "वर्णमाला क्रम से",
+      "माउस क्लिक पर"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Event Loop drains the entire Microtask Queue (`Promise`, `queueMicrotask`) before pulling the next Macrotask (`setTimeout`, DOM I/O).",
+    "explanation_hi": "इवेंट लूप अगली `setTimeout` (Macrotask) लेने से पूर्व संपूर्ण माइक्रोटास्क कतार (`Promise.then` / `await`) को पहले समाप्त करता है।",
+    "shortcut_en": "Key Concept: `Promise.then()` callbacks (Microtask Queue executes BEFORE the Macrotask/Task Queue).",
+    "shortcut_hi": "मुख्य बिंदु: `Promise.then()` (माइक्रोटास्क क्यू सदैव `setTimeout` मैक्रोटास्क क्यू से पहले चलता है)।",
+    "formula_text": "B.C.A. — Web Technologies — Async Await Microtask Event Loop",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Computer Networks",
+    "topic_name": "Hamming Distance Single Error Fix",
+    "difficulty": "hard",
+    "question_en": "In Error-Correcting Codes, what minimum Hamming Distance `d_min` between valid codewords is mathematically required to GUARANTEED DETECT up to `t` errors and CORRECT up to `k` bit errors?",
+    "question_hi": "डेटा संचार की त्रुटि-सुधार (Error Correction) कोडिंग में `k` बिट त्रुटियों को सुधारने (Correct) हेतु न्यूनतम हैमिंग दूरी `d_min` कितनी होनी आवश्यक है?",
+    "options_en": [
+      "`k` exactly",
+      "`k² + 1`",
+      "`log₂(k)`",
+      "`2k + 1` to correct `k` errors (and `t + 1` to detect `t` errors)"
+    ],
+    "options_hi": [
+      "ठीक `k`",
+      "`k² + 1`",
+      "`log₂(k)`",
+      "`k` त्रुटियाँ सुधारने हेतु `2k + 1` (और `t` त्रुटियाँ पहचानने हेतु `t + 1`)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "To detect 1-bit error needs `d_min = 2`; to correct 1-bit error (SECDED Hamming) needs `d_min = 2(1) + 1 = 3`.",
+    "explanation_hi": "1-बिट त्रुटि पहचानने के लिए `d_min >= 2` और 1-बिट त्रुटि ठीक करने के लिए `d_min >= 3` (`2k+1`) होना चाहिए।",
+    "shortcut_en": "Key Concept: `2k + 1` to correct `k` errors (and `t + 1` to detect `t` errors).",
+    "shortcut_hi": "मुख्य बिंदु: `k` त्रुटियाँ सुधारने हेतु `2k + 1` (और `t` त्रुटियाँ पहचानने हेतु `t + 1`)।",
+    "formula_text": "B.C.A. — Computer Networks — Hamming Distance Single Error Fix",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Computer Networks",
+    "topic_name": "Shannon Capacity Noisy Channel",
+    "difficulty": "hard",
+    "question_en": "Claude Shannon's noisy-channel capacity theorem defines the theoretical maximum error-free bit rate `C` (bps) over bandwidth `B` Hz and Signal-to-Noise power ratio `SNR` as:",
+    "question_hi": "क्लॉड शैनन के प्रमेय (Shannon Capacity Theorem) के अनुसार बैंडविड्थ `B` हर्ट्ज और सिग्नल-टू-नॉइज़ अनुपात `SNR` वाले शोरयुक्त चैनल की अधिकतम क्षमता `C` क्या होती है?",
+    "options_en": [
+      "C = B · log₂(1 + SNR)",
+      "C = 2B · log₂(M) (Nyquist noiseless bound)",
+      "C = B / (1 + SNR)",
+      "C = SNR · √B"
+    ],
+    "options_hi": [
+      "C = B · log₂(1 + SNR)",
+      "2B · log₂(M) (नाइक्विस्ट शोर-रहित)",
+      "B / (1 + SNR)",
+      "SNR · √B"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Nyquist gives noiseless capacity (`2B log₂ L`), while Shannon bounds noisy real channels (`B log₂(1 + S/N)`).",
+    "explanation_hi": "शोरयुक्त चैनल की अधिकतम बिट दर शैनन सूत्र `C = B · log₂(1 + S/N)` से सीमित होती है।",
+    "shortcut_en": "Key Concept: C = B · log₂(1 + SNR).",
+    "shortcut_hi": "मुख्य बिंदु: C = B · log₂(1 + SNR)।",
+    "formula_text": "B.C.A. — Computer Networks — Shannon Capacity Noisy Channel",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Digital Electronics",
+    "topic_name": "CMOS Inverter Static Power Zero",
+    "difficulty": "hard",
+    "question_en": "Why do CMOS (Complementary MOS: PMOS + NMOS) logic gates dominate modern VLSI CPUs over older TTL / NMOS designs?",
+    "question_hi": "आधुनिक VLSI माइक्रोप्रोसेसर चिप्स में TTL या केवल NMOS की अपेक्षा CMOS तकनीक का वर्चस्व क्यों है?",
+    "options_en": [
+      "CMOS operates strictly at 220V AC directly",
+      "In steady static HIGH/LOW logic states, either PMOS or NMOS is OFF so virtually ZERO static leakage power flows",
+      "CMOS transistors carry zero switching delay ever",
+      "CMOS requires zero silicon wafers"
+    ],
+    "options_hi": [
+      "220V AC पर चलता है",
+      "स्थिर HIGH या LOW अवस्था में एक ट्रांजिस्टर बंद रहने से स्टैटिक (Static) बिजली की खपत लगभग शून्य होती है",
+      "शून्य विलंब",
+      "सिलिकॉन नहीं लगता"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Negligible static standby dissipation lets billions of CMOS transistors pack tightly onto a single chip (power burns chiefly during 0↔1 dynamic switching: `CV²f`).",
+    "explanation_hi": "PMOS व NMOS के पूरक युग्म में एक साथ दोनों ऑन न होने से स्थिर अवस्था में करंट नहीं बहता और अत्यधिक कम ऊष्मा उत्पन्न होती है।",
+    "shortcut_en": "Key Concept: In steady static HIGH/LOW logic states, either PMOS or NMOS is OFF so virtually ZERO static leakage power flows.",
+    "shortcut_hi": "मुख्य बिंदु: स्थिर HIGH या LOW अवस्था में एक ट्रांजिस्टर बंद रहने से स्टैटिक (Static) बिजली की खपत लगभग शून्य होती है।",
+    "formula_text": "B.C.A. — Digital Electronics — CMOS Inverter Static Power Zero",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Digital Electronics",
+    "topic_name": "Setup vs Hold Time Timing Closure",
+    "difficulty": "hard",
+    "question_en": "In synchronous digital flip-flops, what do \"Setup Time (`t_su`)\" and \"Hold Time (`t_h`)\" strictly require around the active clock edge?",
+    "question_hi": "सिंक्रोनस फ्लिप-फ्लॉप सर्किट में क्लॉक एज के आसपास \"सेटअप टाइम\" (`t_su`) और \"होल्ड टाइम\" (`t_h`) क्या सुनिश्चित करते हैं?",
+    "options_en": [
+      "Both happen purely after output stabilizes",
+      "Power supply voltage must drop to zero",
+      "Data input `D` must stay stable BEFORE the clock edge (`t_su`) and remain unchanged AFTER the clock edge (`t_h`) to avoid metastability",
+      "Reset pin must pulse twice per cycle"
+    ],
+    "options_hi": [
+      "दोनों आउटपुट के बाद आते हैं",
+      "वोल्टेज शून्य होना",
+      "मेटास्टेबिलिटी से बचने हेतु डेटा `D` को क्लॉक एज से पहले (`t_su`) और बाद में (`t_h`) स्थिर रखना अनिवार्य है",
+      "रीसेट दो बार दबे"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Violating setup or hold windows risks latching a metastable half-voltage state corrupting state machines.",
+    "explanation_hi": "सेटअप या होल्ड समय भंग होने पर फ्लिप-फ्लॉप गलत मान पकड़ सकता है या मेटास्टेबल अवस्था में जा सकता है।",
+    "shortcut_en": "Key Concept: Data input `D` must stay stable BEFORE the clock edge (`t_su`) and remain unchanged AFTER the clock edge (`t_h`) to avoid metastability.",
+    "shortcut_hi": "मुख्य बिंदु: मेटास्टेबिलिटी से बचने हेतु डेटा `D` को क्लॉक एज से पहले (`t_su`) और बाद में (`t_h`) स्थिर रखना अनिवार्य है।",
+    "formula_text": "B.C.A. — Digital Electronics — Setup vs Hold Time Timing Closure",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Java / OOP",
+    "topic_name": "ConcurrentHashMap vs Synchronized Map",
+    "difficulty": "hard",
+    "question_en": "In multi-threaded enterprise Java backends, why does `ConcurrentHashMap` deliver dramatically higher read/write throughput than `Collections.synchronizedMap()`?",
+    "question_hi": "मल्टी-थ्रेडेड Java सर्वर में `Collections.synchronizedMap()` की बजाय `ConcurrentHashMap` अधिक थ्रूपुट क्यों देता है?",
+    "options_en": [
+      "It disables hash collisions by dropping keys",
+      "It allocates one separate JVM per entry",
+      "It skips thread memory visibility fences",
+      "`ConcurrentHashMap` permits lock-free volatile reads and fine-grained per-bucket/CAS locking instead of locking the entire table per access"
+    ],
+    "options_hi": [
+      "कुंजियाँ छोड़ देता है",
+      "हर एंट्री पर नया JVM",
+      "मेमोरी दृश्यता छोड़ता है",
+      "`ConcurrentHashMap` पूरे मैप को लॉक करने के बजाय बकेट-स्तरीय फाइन-ग्रेन्ड लॉक व लॉक-फ्री रीड प्रदान करता है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "In Java 8+, `ConcurrentHashMap` combines CAS on empty buckets and per-bin `synchronized` heads, enabling true concurrent reads & writes.",
+    "explanation_hi": "Java 8+ का `ConcurrentHashMap` CAS व केवल संबंधित बकेट-बिन लॉकिंग अपनाता है, जिससे अनेक थ्रेड एक साथ रीड/राइट कर पाते हैं।",
+    "shortcut_en": "Key Concept: `ConcurrentHashMap` permits lock-free volatile reads and fine-grained per-bucket/CAS locking instead of locking the entire table per access.",
+    "shortcut_hi": "मुख्य बिंदु: `ConcurrentHashMap` पूरे मैप को लॉक करने के बजाय बकेट-स्तरीय फाइन-ग्रेन्ड लॉक व लॉक-फ्री रीड प्रदान करता है।",
+    "formula_text": "B.C.A. — Java / OOP — ConcurrentHashMap vs Synchronized Map",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Java / OOP",
+    "topic_name": "Volatile vs AtomicInteger Java Memory",
+    "difficulty": "hard",
+    "question_en": "Inside a multi-threaded Java counter, why does `volatile int count = 0; count++;` STILL lose increments under concurrent thread races, whereas `AtomicInteger.incrementAndGet()` succeeds?",
+    "question_hi": "Java मल्टी-थ्रेडिंग में `volatile int count` पर `count++` करने से भी मान क्यों खो जाते हैं जबकि `AtomicInteger` सुरक्षित रहता है?",
+    "options_en": [
+      "`volatile` writes strictly to disk files",
+      "`count++` is non-atomic (Read-Modify-Write = 3 steps) so two threads read the same value; `AtomicInteger` uses hardware CPU CAS (Compare-And-Swap)",
+      "`AtomicInteger` forces single-core CPU mode forever",
+      "`volatile` makes variables constant `final`"
+    ],
+    "options_hi": [
+      "डिस्क में लिखता है",
+      "`count++` एक तीन-चरणीय संचालन (Read-Modify-Write) है जहाँ `volatile` एटॉमिकिटी नहीं देता, जबकि `AtomicInteger` हार्डवेयर CAS का उपयोग करता है",
+      "सिंगल-कोर चलाता है",
+      "वेरिएबल `final` बनता है"
+    ],
+    "correct_option": 1,
+    "explanation_en": "`volatile` ensures visibility/happens-before, NOT mutual exclusion on compound Read-Modify-Write operations like `++`.",
+    "explanation_hi": "`volatile` केवल मेमोरी दृश्यता सुनिश्चित करता है, `count++` के तीन चरणों को परमाणु (Atomic) नहीं बनाता; `AtomicInteger` CAS से यह सुनिश्चित करता है।",
+    "shortcut_en": "Key Concept: `count++` is non-atomic (Read-Modify-Write = 3 steps) so two threads read the same value; `AtomicInteger` uses hardware CPU CAS (Compare-And-Swap).",
+    "shortcut_hi": "मुख्य बिंदु: `count++` एक तीन-चरणीय संचालन (Read-Modify-Write) है जहाँ `volatile` एटॉमिकिटी नहीं देता, जबकि `AtomicInteger` हार्डवेयर CAS का उपयोग करता है।",
+    "formula_text": "B.C.A. — Java / OOP — Volatile vs AtomicInteger Java Memory",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Computer Networks",
+    "topic_name": "TCP Congestion Slow Start AIMD",
+    "difficulty": "hard",
+    "question_en": "During TCP's initial \"Slow Start\" congestion phase, how does the sender's Congestion Window (`cwnd`) grow per RTT upon receiving ACKs until hitting `ssthresh`?",
+    "question_hi": "TCP कंजेशन नियंत्रण के प्रारंभिक \"स्लो स्टार्ट\" (Slow Start) चरण में `ssthresh` तक पहुँचने से पहले प्रत्येक RTT में विंडो (`cwnd`) कैसे बढ़ती है?",
+    "options_en": [
+      "Exponentially (doubling `cwnd` every RTT: +1 MSS per ACK)",
+      "Strictly linearly (+1 byte per hour)",
+      "Drops immediately to zero upon any ACK",
+      "Remains locked permanently at 1 KB"
+    ],
+    "options_hi": [
+      "चरघातांकी रूप से (Exponentially — प्रत्येक ACK पर +1 MSS जोड़कर प्रति RTT दोगुनी होती है)",
+      "रेखीय रूप से",
+      "शून्य हो जाती है",
+      "1 KB स्थिर"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Once `cwnd >= ssthresh`, TCP shifts to Congestion Avoidance (linear +1 MSS per RTT additive increase).",
+    "explanation_hi": "धीमे नाम के बावजूद Slow Start में `cwnd` हर RTT में दोगुनी (Exponentially) बढ़ती है, और `ssthresh` पार करते ही रेखीय (+1 MSS/RTT) हो जाती है।",
+    "shortcut_en": "Key Concept: Exponentially (doubling `cwnd` every RTT: +1 MSS per ACK).",
+    "shortcut_hi": "मुख्य बिंदु: चरघातांकी रूप से (Exponentially — प्रत्येक ACK पर +1 MSS जोड़कर प्रति RTT दोगुनी होती है)।",
+    "formula_text": "B.C.A. — Computer Networks — TCP Congestion Slow Start AIMD",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Web Technologies",
+    "topic_name": "XSS vs CSRF Security Prevention",
+    "difficulty": "hard",
+    "question_en": "Comparing two OWASP Top web attacks: how do Cross-Site Scripting (XSS) and Cross-Site Request Forgery (CSRF) fundamentally differ?",
+    "question_hi": "वेब सुरक्षा में XSS (Cross-Site Scripting) और CSRF (Cross-Site Request Forgery) हमलों के बीच मूलभूत अंतर क्या है?",
+    "options_en": [
+      "Both attack strictly raw BIOS firmware chips",
+      "HTTPS TLS locks out all XSS bugs automatically",
+      "XSS injects malicious JavaScript into trusted sites (defeated via HTML escaping & CSP); CSRF tricks an authenticated browser into issuing unwanted requests (defeated via SameSite cookies & anti-CSRF tokens)",
+      "CORS headers execute SQL injections"
+    ],
+    "options_hi": [
+      "दोनों BIOS पर हमला करते हैं",
+      "HTTPS से XSS स्वतः मिटता है",
+      "XSS विश्वसनीय साइट में दुर्भावनापूर्ण JS इंजेक्ट करता है; CSRF लॉग-इन ब्राउज़र का फायदा उठाकर अनचाहा अनुरोध भेजता है",
+      "CORS से SQL इंजेक्शन होता है"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Sanitize/encode untrusted output + Content-Security-Policy (CSP) stops XSS; `SameSite=Lax/Strict` + unpredictable CSRF tokens block CSRF.",
+    "explanation_hi": "XSS को आउटपुट एस्केपिंग व CSP से, तथा CSRF को SameSite कुकीज़ व गुप्त CSRF टोकन से रोका जाता है।",
+    "shortcut_en": "Key Concept: XSS injects malicious JavaScript into trusted sites (defeated via HTML escaping & CSP); CSRF tricks an authenticated browser into issuing unwanted requests (defeated via SameSite cookies & anti-CSRF tokens).",
+    "shortcut_hi": "मुख्य बिंदु: XSS विश्वसनीय साइट में दुर्भावनापूर्ण JS इंजेक्ट करता है; CSRF लॉग-इन ब्राउज़र का फायदा उठाकर अनचाहा अनुरोध भेजता है।",
+    "formula_text": "B.C.A. — Web Technologies — XSS vs CSRF Security Prevention",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Digital Electronics",
+    "topic_name": "Moore vs Mealy Finite State Machine",
+    "difficulty": "hard",
+    "question_en": "What architectural distinction separates a Moore Finite State Machine from a Mealy Machine?",
+    "question_hi": "डिजिटल सीक्वेंशियल सर्किट में मूर (Moore) तथा मिली (Mealy) स्टेट मशीनों के बीच क्या सटीक अंतर है?",
+    "options_en": [
+      "Mealy cannot use D flip-flops",
+      "Moore executes 10x slower regardless of clock",
+      "Mealy machines have infinite memory tapes like Turing machines",
+      "Moore outputs depend SOLELY on present flip-flop state; Mealy outputs depend on BOTH present state AND current inputs"
+    ],
+    "options_hi": [
+      "मिली D फ्लिप-फ्लॉप नहीं लेती",
+      "मूर 10x धीमी है",
+      "मिली ट्यूरिंग टेप जैसी है",
+      "मूर मशीन का आउटपुट केवल वर्तमान अवस्था (State) पर निर्भर करता है, जबकि मिली मशीन का आउटपुट अवस्था व वर्तमान इनपुट दोनों पर निर्भर करता है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Because Mealy reacts directly to input transitions, it often requires fewer states than an equivalent Moore machine, while Moore gives glitch-free synchronized outputs.",
+    "explanation_hi": "Moore आउटपुट केवल वर्तमान स्टेट से तय होता है (अतः ग्लिच-मुक्त), जबकि Mealy आउटपुट स्टेट + इनपुट दोनों पर निर्भर होकर कम स्टेट लेता है।",
+    "shortcut_en": "Key Concept: Moore outputs depend SOLELY on present flip-flop state; Mealy outputs depend on BOTH present state AND current inputs.",
+    "shortcut_hi": "मुख्य बिंदु: मूर मशीन का आउटपुट केवल वर्तमान अवस्था (State) पर निर्भर करता है, जबकि मिली मशीन का आउटपुट अवस्था व वर्तमान इनपुट दोनों पर निर्भर करता है।",
+    "formula_text": "B.C.A. — Digital Electronics — Moore vs Mealy Finite State Machine",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. — Web Technologies",
+    "topic_name": "TLS 1.3 Asymmetric Symmetric Session",
+    "difficulty": "hard",
+    "question_en": "During an HTTPS TLS handshake, why does the browser use RSA/ECDH Asymmetric cryptography initially and then switch cleanly to AES/ChaCha20 Symmetric encryption for actual webpage data?",
+    "question_hi": "HTTPS TLS हैंडशेक की शुरुआत में असममित (Asymmetric - ECDH/RSA) क्रिप्टोग्राफी उपयोग करके बाद में वास्तविक डेटा ट्रांसफर हेतु सममित (AES) एन्क्रिप्शन पर क्यों स्विच किया जाता है?",
+    "options_en": [
+      "AES cannot encrypt text strings directly",
+      "Asymmetric key exchange securely agrees on a shared secret over open networks, while Symmetric AES encrypts gigabytes ~1000x faster",
+      "Asymmetric keys expire every 2 milliseconds automatically",
+      "HTTP/2 forbids public certificates after packet #1"
+    ],
+    "options_hi": [
+      "AES टेक्स्ट नहीं एन्क्रिप्ट करता",
+      "असममित कुंजी विनिमय खुले नेटवर्क पर सुरक्षित गुप्त कुंजी तय करता है, और सममित AES भारी डेटा को लगभग 1000 गुना तेजी से एन्क्रिप्ट करता है",
+      "2 मिलीसेकंड में समाप्त",
+      "HTTP/2 रोकता है"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Hybrid TLS combines asymmetric authentication/Forward-Secrecy ECDHE key negotiation with blazing-fast symmetric AEAD bulk ciphers.",
+    "explanation_hi": "हाइब्रिड TLS शुरुआत में ECDHE से सुरक्षित साझा सत्र कुंजी तय करता है और फिर तीव्र AES-GCM से पूरा वेब डेटा एन्क्रिप्ट करता है।",
+    "shortcut_en": "Key Concept: Asymmetric key exchange securely agrees on a shared secret over open networks, while Symmetric AES encrypts gigabytes ~1000x faster.",
+    "shortcut_hi": "मुख्य बिंदु: असममित कुंजी विनिमय खुले नेटवर्क पर सुरक्षित गुप्त कुंजी तय करता है, और सममित AES भारी डेटा को लगभग 1000 गुना तेजी से एन्क्रिप्ट करता है।",
+    "formula_text": "B.C.A. — Web Technologies — TLS 1.3 Asymmetric Symmetric Session",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ssc-chsl"
+    ]
+  }
+]

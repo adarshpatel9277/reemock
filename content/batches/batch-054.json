@@ -1,0 +1,1802 @@
+[
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Constant Forward Shift Encoding",
+    "difficulty": "easy",
+    "question_en": "In a certain code language, 'BRAIN' is written as 'CSBJO'. How will 'HEART' be coded in the same language?",
+    "question_hi": "एक निश्चित कूट भाषा में 'BRAIN' को 'CSBJO' लिखा जाता है। उसी भाषा में 'HEART' को कैसे लिखा जाएगा?",
+    "options_en": [
+      "IFBSW",
+      "IFBSU",
+      "JFBSU",
+      "IFESU"
+    ],
+    "options_hi": [
+      "IFBSW",
+      "IFBSU",
+      "JFBSU",
+      "IFESU"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Each letter shifts forward by +1. Shifting every letter of 'HEART' by +1 gives 'IFBSU'.",
+    "explanation_hi": "प्रत्येक अक्षर को +1 आगे बढ़ाया गया है। 'HEART' पर +1 लागू करने पर 'IFBSU' प्राप्त होता है।",
+    "shortcut_en": "Verify shift (+1) on first and last letters.",
+    "shortcut_hi": "पहले और अंतिम अक्षर से +1 का नियम तुरंत जांचें।",
+    "formula_text": "Code(char) = char + 1",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Constant Forward Shift Encoding",
+    "difficulty": "easy",
+    "question_en": "In a certain code language, 'PLANT' is written as 'RNCPV'. How will 'FRUIT' be coded in the same language?",
+    "question_hi": "एक निश्चित कूट भाषा में 'PLANT' को 'RNCPV' लिखा जाता है। उसी भाषा में 'FRUIT' को कैसे लिखा जाएगा?",
+    "options_en": [
+      "HTWKX",
+      "ITWKV",
+      "HTWKV",
+      "HTZKV"
+    ],
+    "options_hi": [
+      "HTWKX",
+      "ITWKV",
+      "HTWKV",
+      "HTZKV"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Each letter shifts forward by +2. Shifting every letter of 'FRUIT' by +2 gives 'HTWKV'.",
+    "explanation_hi": "प्रत्येक अक्षर को +2 आगे बढ़ाया गया है। 'FRUIT' पर +2 लागू करने पर 'HTWKV' प्राप्त होता है।",
+    "shortcut_en": "Verify shift (+2) on first and last letters.",
+    "shortcut_hi": "पहले और अंतिम अक्षर से +2 का नियम तुरंत जांचें।",
+    "formula_text": "Code(char) = char + 2",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Constant Forward Shift Encoding",
+    "difficulty": "easy",
+    "question_en": "In a certain code language, 'LIGHT' is written as 'OLJKW'. How will 'NIGHT' be coded in the same language?",
+    "question_hi": "एक निश्चित कूट भाषा में 'LIGHT' को 'OLJKW' लिखा जाता है। उसी भाषा में 'NIGHT' को कैसे लिखा जाएगा?",
+    "options_en": [
+      "QLJKW",
+      "QLJKY",
+      "RLJKW",
+      "QLMKW"
+    ],
+    "options_hi": [
+      "QLJKW",
+      "QLJKY",
+      "RLJKW",
+      "QLMKW"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Each letter shifts forward by +3. Shifting every letter of 'NIGHT' by +3 gives 'QLJKW'.",
+    "explanation_hi": "प्रत्येक अक्षर को +3 आगे बढ़ाया गया है। 'NIGHT' पर +3 लागू करने पर 'QLJKW' प्राप्त होता है।",
+    "shortcut_en": "Verify shift (+3) on first and last letters.",
+    "shortcut_hi": "पहले और अंतिम अक्षर से +3 का नियम तुरंत जांचें।",
+    "formula_text": "Code(char) = char + 3",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Constant Forward Shift Encoding",
+    "difficulty": "easy",
+    "question_en": "In a certain code language, 'SOUND' is written as 'WSYRH'. How will 'VOICE' be coded in the same language?",
+    "question_hi": "एक निश्चित कूट भाषा में 'SOUND' को 'WSYRH' लिखा जाता है। उसी भाषा में 'VOICE' को कैसे लिखा जाएगा?",
+    "options_en": [
+      "ZSMGK",
+      "ASMGI",
+      "ZSPGI",
+      "ZSMGI"
+    ],
+    "options_hi": [
+      "ZSMGK",
+      "ASMGI",
+      "ZSPGI",
+      "ZSMGI"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Each letter shifts forward by +4. Shifting every letter of 'VOICE' by +4 gives 'ZSMGI'.",
+    "explanation_hi": "प्रत्येक अक्षर को +4 आगे बढ़ाया गया है। 'VOICE' पर +4 लागू करने पर 'ZSMGI' प्राप्त होता है।",
+    "shortcut_en": "Verify shift (+4) on first and last letters.",
+    "shortcut_hi": "पहले और अंतिम अक्षर से +4 का नियम तुरंत जांचें।",
+    "formula_text": "Code(char) = char + 4",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Constant Forward Shift Encoding",
+    "difficulty": "easy",
+    "question_en": "In a certain code language, 'TRAIN' is written as 'YWFNS'. How will 'PLANE' be coded in the same language?",
+    "question_hi": "एक निश्चित कूट भाषा में 'TRAIN' को 'YWFNS' लिखा जाता है। उसी भाषा में 'PLANE' को कैसे लिखा जाएगा?",
+    "options_en": [
+      "UQFSL",
+      "VQFSJ",
+      "UQFSJ",
+      "UQISJ"
+    ],
+    "options_hi": [
+      "UQFSL",
+      "VQFSJ",
+      "UQFSJ",
+      "UQISJ"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Each letter shifts forward by +5. Shifting every letter of 'PLANE' by +5 gives 'UQFSJ'.",
+    "explanation_hi": "प्रत्येक अक्षर को +5 आगे बढ़ाया गया है। 'PLANE' पर +5 लागू करने पर 'UQFSJ' प्राप्त होता है।",
+    "shortcut_en": "Verify shift (+5) on first and last letters.",
+    "shortcut_hi": "पहले और अंतिम अक्षर से +5 का नियम तुरंत जांचें।",
+    "formula_text": "Code(char) = char + 5",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Constant Forward Shift Encoding",
+    "difficulty": "easy",
+    "question_en": "In a certain code language, 'CLOCK' is written as 'DMPDL'. How will 'WATCH' be coded in the same language?",
+    "question_hi": "एक निश्चित कूट भाषा में 'CLOCK' को 'DMPDL' लिखा जाता है। उसी भाषा में 'WATCH' को कैसे लिखा जाएगा?",
+    "options_en": [
+      "XBUDI",
+      "XBUDK",
+      "YBUDI",
+      "XBXDI"
+    ],
+    "options_hi": [
+      "XBUDI",
+      "XBUDK",
+      "YBUDI",
+      "XBXDI"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Each letter shifts forward by +1. Shifting every letter of 'WATCH' by +1 gives 'XBUDI'.",
+    "explanation_hi": "प्रत्येक अक्षर को +1 आगे बढ़ाया गया है। 'WATCH' पर +1 लागू करने पर 'XBUDI' प्राप्त होता है।",
+    "shortcut_en": "Verify shift (+1) on first and last letters.",
+    "shortcut_hi": "पहले और अंतिम अक्षर से +1 का नियम तुरंत जांचें।",
+    "formula_text": "Code(char) = char + 1",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Constant Forward Shift Encoding",
+    "difficulty": "moderate",
+    "question_en": "In a certain code language, 'SPARK' is written as 'URCTM'. How will 'FLAME' be coded in the same language?",
+    "question_hi": "एक निश्चित कूट भाषा में 'SPARK' को 'URCTM' लिखा जाता है। उसी भाषा में 'FLAME' को कैसे लिखा जाएगा?",
+    "options_en": [
+      "HNCOI",
+      "INCOG",
+      "HNFOG",
+      "HNCOG"
+    ],
+    "options_hi": [
+      "HNCOI",
+      "INCOG",
+      "HNFOG",
+      "HNCOG"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Each letter shifts forward by +2. Shifting every letter of 'FLAME' by +2 gives 'HNCOG'.",
+    "explanation_hi": "प्रत्येक अक्षर को +2 आगे बढ़ाया गया है। 'FLAME' पर +2 लागू करने पर 'HNCOG' प्राप्त होता है।",
+    "shortcut_en": "Verify shift (+2) on first and last letters.",
+    "shortcut_hi": "पहले और अंतिम अक्षर से +2 का नियम तुरंत जांचें।",
+    "formula_text": "Code(char) = char + 2",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Constant Forward Shift Encoding",
+    "difficulty": "moderate",
+    "question_en": "In a certain code language, 'DRIVE' is written as 'GULYH'. How will 'PILOT' be coded in the same language?",
+    "question_hi": "एक निश्चित कूट भाषा में 'DRIVE' को 'GULYH' लिखा जाता है। उसी भाषा में 'PILOT' को कैसे लिखा जाएगा?",
+    "options_en": [
+      "SLORY",
+      "SLORW",
+      "TLORW",
+      "SLRRW"
+    ],
+    "options_hi": [
+      "SLORY",
+      "SLORW",
+      "TLORW",
+      "SLRRW"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Each letter shifts forward by +3. Shifting every letter of 'PILOT' by +3 gives 'SLORW'.",
+    "explanation_hi": "प्रत्येक अक्षर को +3 आगे बढ़ाया गया है। 'PILOT' पर +3 लागू करने पर 'SLORW' प्राप्त होता है।",
+    "shortcut_en": "Verify shift (+3) on first and last letters.",
+    "shortcut_hi": "पहले और अंतिम अक्षर से +3 का नियम तुरंत जांचें।",
+    "formula_text": "Code(char) = char + 3",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Constant Forward Shift Encoding",
+    "difficulty": "moderate",
+    "question_en": "In a certain code language, 'SMART' is written as 'WQEVX'. How will 'SHARP' be coded in the same language?",
+    "question_hi": "एक निश्चित कूट भाषा में 'SMART' को 'WQEVX' लिखा जाता है। उसी भाषा में 'SHARP' को कैसे लिखा जाएगा?",
+    "options_en": [
+      "WLEVV",
+      "XLEVT",
+      "WLEVT",
+      "WLHVT"
+    ],
+    "options_hi": [
+      "WLEVV",
+      "XLEVT",
+      "WLEVT",
+      "WLHVT"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Each letter shifts forward by +4. Shifting every letter of 'SHARP' by +4 gives 'WLEVT'.",
+    "explanation_hi": "प्रत्येक अक्षर को +4 आगे बढ़ाया गया है। 'SHARP' पर +4 लागू करने पर 'WLEVT' प्राप्त होता है।",
+    "shortcut_en": "Verify shift (+4) on first and last letters.",
+    "shortcut_hi": "पहले और अंतिम अक्षर से +4 का नियम तुरंत जांचें।",
+    "formula_text": "Code(char) = char + 4",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Constant Forward Shift Encoding",
+    "difficulty": "moderate",
+    "question_en": "In a certain code language, 'FRAME' is written as 'KWFRJ'. How will 'CRAFT' be coded in the same language?",
+    "question_hi": "एक निश्चित कूट भाषा में 'FRAME' को 'KWFRJ' लिखा जाता है। उसी भाषा में 'CRAFT' को कैसे लिखा जाएगा?",
+    "options_en": [
+      "HWFKY",
+      "HWFKA",
+      "IWFKY",
+      "HWIKY"
+    ],
+    "options_hi": [
+      "HWFKY",
+      "HWFKA",
+      "IWFKY",
+      "HWIKY"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Each letter shifts forward by +5. Shifting every letter of 'CRAFT' by +5 gives 'HWFKY'.",
+    "explanation_hi": "प्रत्येक अक्षर को +5 आगे बढ़ाया गया है। 'CRAFT' पर +5 लागू करने पर 'HWFKY' प्राप्त होता है।",
+    "shortcut_en": "Verify shift (+5) on first and last letters.",
+    "shortcut_hi": "पहले और अंतिम अक्षर से +5 का नियम तुरंत जांचें।",
+    "formula_text": "Code(char) = char + 5",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Constant Forward Shift Encoding",
+    "difficulty": "moderate",
+    "question_en": "In a certain code language, 'WORLD' is written as 'XPSME'. How will 'PEACE' be coded in the same language?",
+    "question_hi": "एक निश्चित कूट भाषा में 'WORLD' को 'XPSME' लिखा जाता है। उसी भाषा में 'PEACE' को कैसे लिखा जाएगा?",
+    "options_en": [
+      "QFBDH",
+      "RFBDF",
+      "QFEDF",
+      "QFBDF"
+    ],
+    "options_hi": [
+      "QFBDH",
+      "RFBDF",
+      "QFEDF",
+      "QFBDF"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Each letter shifts forward by +1. Shifting every letter of 'PEACE' by +1 gives 'QFBDF'.",
+    "explanation_hi": "प्रत्येक अक्षर को +1 आगे बढ़ाया गया है। 'PEACE' पर +1 लागू करने पर 'QFBDF' प्राप्त होता है।",
+    "shortcut_en": "Verify shift (+1) on first and last letters.",
+    "shortcut_hi": "पहले और अंतिम अक्षर से +1 का नियम तुरंत जांचें।",
+    "formula_text": "Code(char) = char + 1",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Constant Forward Shift Encoding",
+    "difficulty": "moderate",
+    "question_en": "In a certain code language, 'WATER' is written as 'YCVGT'. How will 'CLOUD' be coded in the same language?",
+    "question_hi": "एक निश्चित कूट भाषा में 'WATER' को 'YCVGT' लिखा जाता है। उसी भाषा में 'CLOUD' को कैसे लिखा जाएगा?",
+    "options_en": [
+      "ENQWF",
+      "ENQWH",
+      "FNQWF",
+      "ENTWF"
+    ],
+    "options_hi": [
+      "ENQWF",
+      "ENQWH",
+      "FNQWF",
+      "ENTWF"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Each letter shifts forward by +2. Shifting every letter of 'CLOUD' by +2 gives 'ENQWF'.",
+    "explanation_hi": "प्रत्येक अक्षर को +2 आगे बढ़ाया गया है। 'CLOUD' पर +2 लागू करने पर 'ENQWF' प्राप्त होता है।",
+    "shortcut_en": "Verify shift (+2) on first and last letters.",
+    "shortcut_hi": "पहले और अंतिम अक्षर से +2 का नियम तुरंत जांचें।",
+    "formula_text": "Code(char) = char + 2",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Constant Forward Shift Encoding",
+    "difficulty": "moderate",
+    "question_en": "In a certain code language, 'EARTH' is written as 'HDUWK'. How will 'ORBIT' be coded in the same language?",
+    "question_hi": "एक निश्चित कूट भाषा में 'EARTH' को 'HDUWK' लिखा जाता है। उसी भाषा में 'ORBIT' को कैसे लिखा जाएगा?",
+    "options_en": [
+      "RUELY",
+      "RUELW",
+      "SUELW",
+      "RUHLW"
+    ],
+    "options_hi": [
+      "RUELY",
+      "RUELW",
+      "SUELW",
+      "RUHLW"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Each letter shifts forward by +3. Shifting every letter of 'ORBIT' by +3 gives 'RUELW'.",
+    "explanation_hi": "प्रत्येक अक्षर को +3 आगे बढ़ाया गया है। 'ORBIT' पर +3 लागू करने पर 'RUELW' प्राप्त होता है।",
+    "shortcut_en": "Verify shift (+3) on first and last letters.",
+    "shortcut_hi": "पहले और अंतिम अक्षर से +3 का नियम तुरंत जांचें।",
+    "formula_text": "Code(char) = char + 3",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Constant Forward Shift Encoding",
+    "difficulty": "moderate",
+    "question_en": "In a certain code language, 'SPACE' is written as 'WTEGI'. How will 'SOLAR' be coded in the same language?",
+    "question_hi": "एक निश्चित कूट भाषा में 'SPACE' को 'WTEGI' लिखा जाता है। उसी भाषा में 'SOLAR' को कैसे लिखा जाएगा?",
+    "options_en": [
+      "WSPEX",
+      "XSPEV",
+      "WSPEV",
+      "WSSEV"
+    ],
+    "options_hi": [
+      "WSPEX",
+      "XSPEV",
+      "WSPEV",
+      "WSSEV"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Each letter shifts forward by +4. Shifting every letter of 'SOLAR' by +4 gives 'WSPEV'.",
+    "explanation_hi": "प्रत्येक अक्षर को +4 आगे बढ़ाया गया है। 'SOLAR' पर +4 लागू करने पर 'WSPEV' प्राप्त होता है।",
+    "shortcut_en": "Verify shift (+4) on first and last letters.",
+    "shortcut_hi": "पहले और अंतिम अक्षर से +4 का नियम तुरंत जांचें।",
+    "formula_text": "Code(char) = char + 4",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Constant Forward Shift Encoding",
+    "difficulty": "moderate",
+    "question_en": "In a certain code language, 'OCEAN' is written as 'THJFS'. How will 'DELTA' be coded in the same language?",
+    "question_hi": "एक निश्चित कूट भाषा में 'OCEAN' को 'THJFS' लिखा जाता है। उसी भाषा में 'DELTA' को कैसे लिखा जाएगा?",
+    "options_en": [
+      "IJQYH",
+      "JJQYF",
+      "IJTYF",
+      "IJQYF"
+    ],
+    "options_hi": [
+      "IJQYH",
+      "JJQYF",
+      "IJTYF",
+      "IJQYF"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Each letter shifts forward by +5. Shifting every letter of 'DELTA' by +5 gives 'IJQYF'.",
+    "explanation_hi": "प्रत्येक अक्षर को +5 आगे बढ़ाया गया है। 'DELTA' पर +5 लागू करने पर 'IJQYF' प्राप्त होता है।",
+    "shortcut_en": "Verify shift (+5) on first and last letters.",
+    "shortcut_hi": "पहले और अंतिम अक्षर से +5 का नियम तुरंत जांचें।",
+    "formula_text": "Code(char) = char + 5",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Constant Forward Shift Encoding",
+    "difficulty": "moderate",
+    "question_en": "In a certain code language, 'RIVER' is written as 'SJWFS'. How will 'STONE' be coded in the same language?",
+    "question_hi": "एक निश्चित कूट भाषा में 'RIVER' को 'SJWFS' लिखा जाता है। उसी भाषा में 'STONE' को कैसे लिखा जाएगा?",
+    "options_en": [
+      "TUPOH",
+      "TUPOF",
+      "UUPOF",
+      "TUSOF"
+    ],
+    "options_hi": [
+      "TUPOH",
+      "TUPOF",
+      "UUPOF",
+      "TUSOF"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Each letter shifts forward by +1. Shifting every letter of 'STONE' by +1 gives 'TUPOF'.",
+    "explanation_hi": "प्रत्येक अक्षर को +1 आगे बढ़ाया गया है। 'STONE' पर +1 लागू करने पर 'TUPOF' प्राप्त होता है।",
+    "shortcut_en": "Verify shift (+1) on first and last letters.",
+    "shortcut_hi": "पहले और अंतिम अक्षर से +1 का नियम तुरंत जांचें।",
+    "formula_text": "Code(char) = char + 1",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Constant Forward Shift Encoding",
+    "difficulty": "hard",
+    "question_en": "In a certain code language, 'MOUNT' is written as 'OQWPV'. How will 'CROWN' be coded in the same language?",
+    "question_hi": "एक निश्चित कूट भाषा में 'MOUNT' को 'OQWPV' लिखा जाता है। उसी भाषा में 'CROWN' को कैसे लिखा जाएगा?",
+    "options_en": [
+      "ETQYP",
+      "ETQYR",
+      "FTQYP",
+      "ETTYP"
+    ],
+    "options_hi": [
+      "ETQYP",
+      "ETQYR",
+      "FTQYP",
+      "ETTYP"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Each letter shifts forward by +2. Shifting every letter of 'CROWN' by +2 gives 'ETQYP'.",
+    "explanation_hi": "प्रत्येक अक्षर को +2 आगे बढ़ाया गया है। 'CROWN' पर +2 लागू करने पर 'ETQYP' प्राप्त होता है।",
+    "shortcut_en": "Verify shift (+2) on first and last letters.",
+    "shortcut_hi": "पहले और अंतिम अक्षर से +2 का नियम तुरंत जांचें।",
+    "formula_text": "Code(char) = char + 2",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Constant Forward Shift Encoding",
+    "difficulty": "hard",
+    "question_en": "In a certain code language, 'STEEL' is written as 'VWHHO'. How will 'METAL' be coded in the same language?",
+    "question_hi": "एक निश्चित कूट भाषा में 'STEEL' को 'VWHHO' लिखा जाता है। उसी भाषा में 'METAL' को कैसे लिखा जाएगा?",
+    "options_en": [
+      "PHWDQ",
+      "QHWDO",
+      "PHWDO",
+      "PHZDO"
+    ],
+    "options_hi": [
+      "PHWDQ",
+      "QHWDO",
+      "PHWDO",
+      "PHZDO"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Each letter shifts forward by +3. Shifting every letter of 'METAL' by +3 gives 'PHWDO'.",
+    "explanation_hi": "प्रत्येक अक्षर को +3 आगे बढ़ाया गया है। 'METAL' पर +3 लागू करने पर 'PHWDO' प्राप्त होता है।",
+    "shortcut_en": "Verify shift (+3) on first and last letters.",
+    "shortcut_hi": "पहले और अंतिम अक्षर से +3 का नियम तुरंत जांचें।",
+    "formula_text": "Code(char) = char + 3",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Constant Forward Shift Encoding",
+    "difficulty": "hard",
+    "question_en": "In a certain code language, 'POWER' is written as 'TSAIV'. How will 'FORCE' be coded in the same language?",
+    "question_hi": "एक निश्चित कूट भाषा में 'POWER' को 'TSAIV' लिखा जाता है। उसी भाषा में 'FORCE' को कैसे लिखा जाएगा?",
+    "options_en": [
+      "JSVGK",
+      "KSVGI",
+      "JSYGI",
+      "JSVGI"
+    ],
+    "options_hi": [
+      "JSVGK",
+      "KSVGI",
+      "JSYGI",
+      "JSVGI"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Each letter shifts forward by +4. Shifting every letter of 'FORCE' by +4 gives 'JSVGI'.",
+    "explanation_hi": "प्रत्येक अक्षर को +4 आगे बढ़ाया गया है। 'FORCE' पर +4 लागू करने पर 'JSVGI' प्राप्त होता है।",
+    "shortcut_en": "Verify shift (+4) on first and last letters.",
+    "shortcut_hi": "पहले और अंतिम अक्षर से +4 का नियम तुरंत जांचें।",
+    "formula_text": "Code(char) = char + 4",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Constant Forward Shift Encoding",
+    "difficulty": "hard",
+    "question_en": "In a certain code language, 'TRUST' is written as 'YWZXY'. How will 'HONOR' be coded in the same language?",
+    "question_hi": "एक निश्चित कूट भाषा में 'TRUST' को 'YWZXY' लिखा जाता है। उसी भाषा में 'HONOR' को कैसे लिखा जाएगा?",
+    "options_en": [
+      "MTSTY",
+      "MTSTW",
+      "NTSTW",
+      "MTVTW"
+    ],
+    "options_hi": [
+      "MTSTY",
+      "MTSTW",
+      "NTSTW",
+      "MTVTW"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Each letter shifts forward by +5. Shifting every letter of 'HONOR' by +5 gives 'MTSTW'.",
+    "explanation_hi": "प्रत्येक अक्षर को +5 आगे बढ़ाया गया है। 'HONOR' पर +5 लागू करने पर 'MTSTW' प्राप्त होता है।",
+    "shortcut_en": "Verify shift (+5) on first and last letters.",
+    "shortcut_hi": "पहले और अंतिम अक्षर से +5 का नियम तुरंत जांचें।",
+    "formula_text": "Code(char) = char + 5",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Positional Alphabet Sum",
+    "difficulty": "easy",
+    "question_en": "If in a numeric code, CAT = 24, what numeric code represents MAT?",
+    "question_hi": "यदि किसी संख्यात्मक कूट में CAT = 24 है, तो MAT का कूट क्या होगा?",
+    "options_en": [
+      "34",
+      "36",
+      "31",
+      "39"
+    ],
+    "options_hi": [
+      "34",
+      "36",
+      "31",
+      "39"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Sum of alphabet positions (A=1..Z=26) × 1. For CAT: sum×1=24. For MAT: sum×1=34.",
+    "explanation_hi": "अक्षर स्थानों (A=1..Z=26) का योग × 1 नियम है। MAT के लिए मान = 34।",
+    "shortcut_en": "Add A=1..Z=26 values, check multiplier factor (here ×1).",
+    "shortcut_hi": "अक्षरों का योग निकालकर गुणक (×1) से गुणा करें।",
+    "formula_text": "Code = (Σ pos) × 1",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Positional Alphabet Sum",
+    "difficulty": "easy",
+    "question_en": "If in a numeric code, DOG = 52, what numeric code represents RUN?",
+    "question_hi": "यदि किसी संख्यात्मक कूट में DOG = 52 है, तो RUN का कूट क्या होगा?",
+    "options_en": [
+      "110",
+      "100",
+      "116",
+      "106"
+    ],
+    "options_hi": [
+      "110",
+      "100",
+      "116",
+      "106"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Sum of alphabet positions (A=1..Z=26) × 2. For DOG: sum×2=52. For RUN: sum×2=106.",
+    "explanation_hi": "अक्षर स्थानों (A=1..Z=26) का योग × 2 नियम है। RUN के लिए मान = 106।",
+    "shortcut_en": "Add A=1..Z=26 values, check multiplier factor (here ×2).",
+    "shortcut_hi": "अक्षरों का योग निकालकर गुणक (×2) से गुणा करें।",
+    "formula_text": "Code = (Σ pos) × 2",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Positional Alphabet Sum",
+    "difficulty": "easy",
+    "question_en": "If in a numeric code, PEN = 105, what numeric code represents INK?",
+    "question_hi": "यदि किसी संख्यात्मक कूट में PEN = 105 है, तो INK का कूट क्या होगा?",
+    "options_en": [
+      "108",
+      "102",
+      "93",
+      "117"
+    ],
+    "options_hi": [
+      "108",
+      "102",
+      "93",
+      "117"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Sum of alphabet positions (A=1..Z=26) × 3. For PEN: sum×3=105. For INK: sum×3=102.",
+    "explanation_hi": "अक्षर स्थानों (A=1..Z=26) का योग × 3 नियम है। INK के लिए मान = 102।",
+    "shortcut_en": "Add A=1..Z=26 values, check multiplier factor (here ×3).",
+    "shortcut_hi": "अक्षरों का योग निकालकर गुणक (×3) से गुणा करें।",
+    "formula_text": "Code = (Σ pos) × 3",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Positional Alphabet Sum",
+    "difficulty": "easy",
+    "question_en": "If in a numeric code, SUN = 54, what numeric code represents DAY?",
+    "question_hi": "यदि किसी संख्यात्मक कूट में SUN = 54 है, तो DAY का कूट क्या होगा?",
+    "options_en": [
+      "32",
+      "27",
+      "30",
+      "35"
+    ],
+    "options_hi": [
+      "32",
+      "27",
+      "30",
+      "35"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Sum of alphabet positions (A=1..Z=26) × 1. For SUN: sum×1=54. For DAY: sum×1=30.",
+    "explanation_hi": "अक्षर स्थानों (A=1..Z=26) का योग × 1 नियम है। DAY के लिए मान = 30।",
+    "shortcut_en": "Add A=1..Z=26 values, check multiplier factor (here ×1).",
+    "shortcut_hi": "अक्षरों का योग निकालकर गुणक (×1) से गुणा करें।",
+    "formula_text": "Code = (Σ pos) × 1",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Positional Alphabet Sum",
+    "difficulty": "easy",
+    "question_en": "If in a numeric code, CUP = 80, what numeric code represents MUG?",
+    "question_hi": "यदि किसी संख्यात्मक कूट में CUP = 80 है, तो MUG का कूट क्या होगा?",
+    "options_en": [
+      "82",
+      "86",
+      "76",
+      "92"
+    ],
+    "options_hi": [
+      "82",
+      "86",
+      "76",
+      "92"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Sum of alphabet positions (A=1..Z=26) × 2. For CUP: sum×2=80. For MUG: sum×2=82.",
+    "explanation_hi": "अक्षर स्थानों (A=1..Z=26) का योग × 2 नियम है। MUG के लिए मान = 82।",
+    "shortcut_en": "Add A=1..Z=26 values, check multiplier factor (here ×2).",
+    "shortcut_hi": "अक्षरों का योग निकालकर गुणक (×2) से गुणा करें।",
+    "formula_text": "Code = (Σ pos) × 2",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Positional Alphabet Sum",
+    "difficulty": "moderate",
+    "question_en": "If in a numeric code, HAT = 87, what numeric code represents CAP?",
+    "question_hi": "यदि किसी संख्यात्मक कूट में HAT = 87 है, तो CAP का कूट क्या होगा?",
+    "options_en": [
+      "66",
+      "51",
+      "60",
+      "75"
+    ],
+    "options_hi": [
+      "66",
+      "51",
+      "60",
+      "75"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Sum of alphabet positions (A=1..Z=26) × 3. For HAT: sum×3=87. For CAP: sum×3=60.",
+    "explanation_hi": "अक्षर स्थानों (A=1..Z=26) का योग × 3 नियम है। CAP के लिए मान = 60।",
+    "shortcut_en": "Add A=1..Z=26 values, check multiplier factor (here ×3).",
+    "shortcut_hi": "अक्षरों का योग निकालकर गुणक (×3) से गुणा करें।",
+    "formula_text": "Code = (Σ pos) × 3",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Positional Alphabet Sum",
+    "difficulty": "moderate",
+    "question_en": "If in a numeric code, BOX = 41, what numeric code represents BAG?",
+    "question_hi": "यदि किसी संख्यात्मक कूट में BOX = 41 है, तो BAG का कूट क्या होगा?",
+    "options_en": [
+      "12",
+      "7",
+      "10",
+      "15"
+    ],
+    "options_hi": [
+      "12",
+      "7",
+      "10",
+      "15"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Sum of alphabet positions (A=1..Z=26) × 1. For BOX: sum×1=41. For BAG: sum×1=10.",
+    "explanation_hi": "अक्षर स्थानों (A=1..Z=26) का योग × 1 नियम है। BAG के लिए मान = 10।",
+    "shortcut_en": "Add A=1..Z=26 values, check multiplier factor (here ×1).",
+    "shortcut_hi": "अक्षरों का योग निकालकर गुणक (×1) से गुणा करें।",
+    "formula_text": "Code = (Σ pos) × 1",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Positional Alphabet Sum",
+    "difficulty": "moderate",
+    "question_en": "If in a numeric code, MAP = 60, what numeric code represents TOP?",
+    "question_hi": "यदि किसी संख्यात्मक कूट में MAP = 60 है, तो TOP का कूट क्या होगा?",
+    "options_en": [
+      "102",
+      "106",
+      "96",
+      "112"
+    ],
+    "options_hi": [
+      "102",
+      "106",
+      "96",
+      "112"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Sum of alphabet positions (A=1..Z=26) × 2. For MAP: sum×2=60. For TOP: sum×2=102.",
+    "explanation_hi": "अक्षर स्थानों (A=1..Z=26) का योग × 2 नियम है। TOP के लिए मान = 102।",
+    "shortcut_en": "Add A=1..Z=26 values, check multiplier factor (here ×2).",
+    "shortcut_hi": "अक्षरों का योग निकालकर गुणक (×2) से गुणा करें।",
+    "formula_text": "Code = (Σ pos) × 2",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Positional Alphabet Sum",
+    "difficulty": "moderate",
+    "question_en": "If in a numeric code, KEY = 123, what numeric code represents PIN?",
+    "question_hi": "यदि किसी संख्यात्मक कूट में KEY = 123 है, तो PIN का कूट क्या होगा?",
+    "options_en": [
+      "123",
+      "117",
+      "108",
+      "132"
+    ],
+    "options_hi": [
+      "123",
+      "117",
+      "108",
+      "132"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Sum of alphabet positions (A=1..Z=26) × 3. For KEY: sum×3=123. For PIN: sum×3=117.",
+    "explanation_hi": "अक्षर स्थानों (A=1..Z=26) का योग × 3 नियम है। PIN के लिए मान = 117।",
+    "shortcut_en": "Add A=1..Z=26 values, check multiplier factor (here ×3).",
+    "shortcut_hi": "अक्षरों का योग निकालकर गुणक (×3) से गुणा करें।",
+    "formula_text": "Code = (Σ pos) × 3",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Positional Alphabet Sum",
+    "difficulty": "moderate",
+    "question_en": "If in a numeric code, GEM = 25, what numeric code represents RUB?",
+    "question_hi": "यदि किसी संख्यात्मक कूट में GEM = 25 है, तो RUB का कूट क्या होगा?",
+    "options_en": [
+      "43",
+      "38",
+      "46",
+      "41"
+    ],
+    "options_hi": [
+      "43",
+      "38",
+      "46",
+      "41"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Sum of alphabet positions (A=1..Z=26) × 1. For GEM: sum×1=25. For RUB: sum×1=41.",
+    "explanation_hi": "अक्षर स्थानों (A=1..Z=26) का योग × 1 नियम है। RUB के लिए मान = 41।",
+    "shortcut_en": "Add A=1..Z=26 values, check multiplier factor (here ×1).",
+    "shortcut_hi": "अक्षरों का योग निकालकर गुणक (×1) से गुणा करें।",
+    "formula_text": "Code = (Σ pos) × 1",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Positional Alphabet Sum",
+    "difficulty": "moderate",
+    "question_en": "If in a numeric code, JAR = 58, what numeric code represents CAN?",
+    "question_hi": "यदि किसी संख्यात्मक कूट में JAR = 58 है, तो CAN का कूट क्या होगा?",
+    "options_en": [
+      "40",
+      "30",
+      "36",
+      "46"
+    ],
+    "options_hi": [
+      "40",
+      "30",
+      "36",
+      "46"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Sum of alphabet positions (A=1..Z=26) × 2. For JAR: sum×2=58. For CAN: sum×2=36.",
+    "explanation_hi": "अक्षर स्थानों (A=1..Z=26) का योग × 2 नियम है। CAN के लिए मान = 36।",
+    "shortcut_en": "Add A=1..Z=26 values, check multiplier factor (here ×2).",
+    "shortcut_hi": "अक्षरों का योग निकालकर गुणक (×2) से गुणा करें।",
+    "formula_text": "Code = (Σ pos) × 2",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Positional Alphabet Sum",
+    "difficulty": "moderate",
+    "question_en": "If in a numeric code, OWL = 150, what numeric code represents BAT?",
+    "question_hi": "यदि किसी संख्यात्मक कूट में OWL = 150 है, तो BAT का कूट क्या होगा?",
+    "options_en": [
+      "75",
+      "69",
+      "60",
+      "84"
+    ],
+    "options_hi": [
+      "75",
+      "69",
+      "60",
+      "84"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Sum of alphabet positions (A=1..Z=26) × 3. For OWL: sum×3=150. For BAT: sum×3=69.",
+    "explanation_hi": "अक्षर स्थानों (A=1..Z=26) का योग × 3 नियम है। BAT के लिए मान = 69।",
+    "shortcut_en": "Add A=1..Z=26 values, check multiplier factor (here ×3).",
+    "shortcut_hi": "अक्षरों का योग निकालकर गुणक (×3) से गुणा करें।",
+    "formula_text": "Code = (Σ pos) × 3",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Positional Alphabet Sum",
+    "difficulty": "hard",
+    "question_en": "If in a numeric code, FOX = 45, what numeric code represents DEER?",
+    "question_hi": "यदि किसी संख्यात्मक कूट में FOX = 45 है, तो DEER का कूट क्या होगा?",
+    "options_en": [
+      "34",
+      "29",
+      "37",
+      "32"
+    ],
+    "options_hi": [
+      "34",
+      "29",
+      "37",
+      "32"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Sum of alphabet positions (A=1..Z=26) × 1. For FOX: sum×1=45. For DEER: sum×1=32.",
+    "explanation_hi": "अक्षर स्थानों (A=1..Z=26) का योग × 1 नियम है। DEER के लिए मान = 32।",
+    "shortcut_en": "Add A=1..Z=26 values, check multiplier factor (here ×1).",
+    "shortcut_hi": "अक्षरों का योग निकालकर गुणक (×1) से गुणा करें।",
+    "formula_text": "Code = (Σ pos) × 1",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Positional Alphabet Sum",
+    "difficulty": "hard",
+    "question_en": "If in a numeric code, ANT = 70, what numeric code represents WASP?",
+    "question_hi": "यदि किसी संख्यात्मक कूट में ANT = 70 है, तो WASP का कूट क्या होगा?",
+    "options_en": [
+      "118",
+      "122",
+      "112",
+      "128"
+    ],
+    "options_hi": [
+      "118",
+      "122",
+      "112",
+      "128"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Sum of alphabet positions (A=1..Z=26) × 2. For ANT: sum×2=70. For WASP: sum×2=118.",
+    "explanation_hi": "अक्षर स्थानों (A=1..Z=26) का योग × 2 नियम है। WASP के लिए मान = 118।",
+    "shortcut_en": "Add A=1..Z=26 values, check multiplier factor (here ×2).",
+    "shortcut_hi": "अक्षरों का योग निकालकर गुणक (×2) से गुणा करें।",
+    "formula_text": "Code = (Σ pos) × 2",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Positional Alphabet Sum",
+    "difficulty": "hard",
+    "question_en": "If in a numeric code, BEE = 36, what numeric code represents MOTH?",
+    "question_hi": "यदि किसी संख्यात्मक कूट में BEE = 36 है, तो MOTH का कूट क्या होगा?",
+    "options_en": [
+      "174",
+      "168",
+      "159",
+      "183"
+    ],
+    "options_hi": [
+      "174",
+      "168",
+      "159",
+      "183"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Sum of alphabet positions (A=1..Z=26) × 3. For BEE: sum×3=36. For MOTH: sum×3=168.",
+    "explanation_hi": "अक्षर स्थानों (A=1..Z=26) का योग × 3 नियम है। MOTH के लिए मान = 168।",
+    "shortcut_en": "Add A=1..Z=26 values, check multiplier factor (here ×3).",
+    "shortcut_hi": "अक्षरों का योग निकालकर गुणक (×3) से गुणा करें।",
+    "formula_text": "Code = (Σ pos) × 3",
+    "est_time_sec": 40,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Opposite Letter Pair Cipher",
+    "difficulty": "easy",
+    "question_en": "In an opposite-pair cipher, 'KING' is encoded as 'PRMT'. Encode 'RING' using the exact same rule.",
+    "question_hi": "विपरीत-अक्षर कूट में 'KING' को 'PRMT' लिखा जाता है। इसी नियम से 'RING' का कूट क्या होगा?",
+    "options_en": [
+      "JRMT",
+      "IRMV",
+      "TMRI",
+      "IRMT"
+    ],
+    "options_hi": [
+      "JRMT",
+      "IRMV",
+      "TMRI",
+      "IRMT"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Each letter maps to its reverse alphabet complement (pos + opp = 27: A↔Z, B↔Y). Hence 'RING' → 'IRMT'.",
+    "explanation_hi": "प्रत्येक अक्षर अपने विपरीत अक्षर (योग = 27) से बदला गया है। अतः 'RING' → 'IRMT'।",
+    "shortcut_en": "Use ASCII complement: 27 − position.",
+    "shortcut_hi": "विपरीत अक्षर = 27 − अक्षर क्रमांक।",
+    "formula_text": "pos + opposite = 27",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Opposite Letter Pair Cipher",
+    "difficulty": "easy",
+    "question_en": "In an opposite-pair cipher, 'GOLD' is encoded as 'TLOW'. Encode 'SILVER' using the exact same rule.",
+    "question_hi": "विपरीत-अक्षर कूट में 'GOLD' को 'TLOW' लिखा जाता है। इसी नियम से 'SILVER' का कूट क्या होगा?",
+    "options_en": [
+      "HROEVI",
+      "IROEVI",
+      "HROEVK",
+      "IVEORH"
+    ],
+    "options_hi": [
+      "HROEVI",
+      "IROEVI",
+      "HROEVK",
+      "IVEORH"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Each letter maps to its reverse alphabet complement (pos + opp = 27: A↔Z, B↔Y). Hence 'SILVER' → 'HROEVI'.",
+    "explanation_hi": "प्रत्येक अक्षर अपने विपरीत अक्षर (योग = 27) से बदला गया है। अतः 'SILVER' → 'HROEVI'।",
+    "shortcut_en": "Use ASCII complement: 27 − position.",
+    "shortcut_hi": "विपरीत अक्षर = 27 − अक्षर क्रमांक।",
+    "formula_text": "pos + opposite = 27",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Opposite Letter Pair Cipher",
+    "difficulty": "easy",
+    "question_en": "In an opposite-pair cipher, 'STAR' is encoded as 'HGZI'. Encode 'MOON' using the exact same rule.",
+    "question_hi": "विपरीत-अक्षर कूट में 'STAR' को 'HGZI' लिखा जाता है। इसी नियम से 'MOON' का कूट क्या होगा?",
+    "options_en": [
+      "OLLM",
+      "NLLM",
+      "NLLO",
+      "MLLN"
+    ],
+    "options_hi": [
+      "OLLM",
+      "NLLM",
+      "NLLO",
+      "MLLN"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Each letter maps to its reverse alphabet complement (pos + opp = 27: A↔Z, B↔Y). Hence 'MOON' → 'NLLM'.",
+    "explanation_hi": "प्रत्येक अक्षर अपने विपरीत अक्षर (योग = 27) से बदला गया है। अतः 'MOON' → 'NLLM'।",
+    "shortcut_en": "Use ASCII complement: 27 − position.",
+    "shortcut_hi": "विपरीत अक्षर = 27 − अक्षर क्रमांक।",
+    "formula_text": "pos + opposite = 27",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Opposite Letter Pair Cipher",
+    "difficulty": "easy",
+    "question_en": "In an opposite-pair cipher, 'WORK' is encoded as 'DLIP'. Encode 'REST' using the exact same rule.",
+    "question_hi": "विपरीत-अक्षर कूट में 'WORK' को 'DLIP' लिखा जाता है। इसी नियम से 'REST' का कूट क्या होगा?",
+    "options_en": [
+      "JVHG",
+      "IVHI",
+      "IVHG",
+      "GHVI"
+    ],
+    "options_hi": [
+      "JVHG",
+      "IVHI",
+      "IVHG",
+      "GHVI"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Each letter maps to its reverse alphabet complement (pos + opp = 27: A↔Z, B↔Y). Hence 'REST' → 'IVHG'.",
+    "explanation_hi": "प्रत्येक अक्षर अपने विपरीत अक्षर (योग = 27) से बदला गया है। अतः 'REST' → 'IVHG'।",
+    "shortcut_en": "Use ASCII complement: 27 − position.",
+    "shortcut_hi": "विपरीत अक्षर = 27 − अक्षर क्रमांक।",
+    "formula_text": "pos + opposite = 27",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Opposite Letter Pair Cipher",
+    "difficulty": "moderate",
+    "question_en": "In an opposite-pair cipher, 'BOOK' is encoded as 'YLLP'. Encode 'PAGE' using the exact same rule.",
+    "question_hi": "विपरीत-अक्षर कूट में 'BOOK' को 'YLLP' लिखा जाता है। इसी नियम से 'PAGE' का कूट क्या होगा?",
+    "options_en": [
+      "LZTV",
+      "KZTX",
+      "VTZK",
+      "KZTV"
+    ],
+    "options_hi": [
+      "LZTV",
+      "KZTX",
+      "VTZK",
+      "KZTV"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Each letter maps to its reverse alphabet complement (pos + opp = 27: A↔Z, B↔Y). Hence 'PAGE' → 'KZTV'.",
+    "explanation_hi": "प्रत्येक अक्षर अपने विपरीत अक्षर (योग = 27) से बदला गया है। अतः 'PAGE' → 'KZTV'।",
+    "shortcut_en": "Use ASCII complement: 27 − position.",
+    "shortcut_hi": "विपरीत अक्षर = 27 − अक्षर क्रमांक।",
+    "formula_text": "pos + opposite = 27",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Opposite Letter Pair Cipher",
+    "difficulty": "moderate",
+    "question_en": "In an opposite-pair cipher, 'DESK' is encoded as 'WVHP'. Encode 'LAMP' using the exact same rule.",
+    "question_hi": "विपरीत-अक्षर कूट में 'DESK' को 'WVHP' लिखा जाता है। इसी नियम से 'LAMP' का कूट क्या होगा?",
+    "options_en": [
+      "PZNK",
+      "OZNK",
+      "OZNM",
+      "KNZO"
+    ],
+    "options_hi": [
+      "PZNK",
+      "OZNK",
+      "OZNM",
+      "KNZO"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Each letter maps to its reverse alphabet complement (pos + opp = 27: A↔Z, B↔Y). Hence 'LAMP' → 'OZNK'.",
+    "explanation_hi": "प्रत्येक अक्षर अपने विपरीत अक्षर (योग = 27) से बदला गया है। अतः 'LAMP' → 'OZNK'।",
+    "shortcut_en": "Use ASCII complement: 27 − position.",
+    "shortcut_hi": "विपरीत अक्षर = 27 − अक्षर क्रमांक।",
+    "formula_text": "pos + opposite = 27",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Opposite Letter Pair Cipher",
+    "difficulty": "moderate",
+    "question_en": "In an opposite-pair cipher, 'HAND' is encoded as 'SZMW'. Encode 'FOOT' using the exact same rule.",
+    "question_hi": "विपरीत-अक्षर कूट में 'HAND' को 'SZMW' लिखा जाता है। इसी नियम से 'FOOT' का कूट क्या होगा?",
+    "options_en": [
+      "ULLG",
+      "VLLG",
+      "ULLI",
+      "GLLU"
+    ],
+    "options_hi": [
+      "ULLG",
+      "VLLG",
+      "ULLI",
+      "GLLU"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Each letter maps to its reverse alphabet complement (pos + opp = 27: A↔Z, B↔Y). Hence 'FOOT' → 'ULLG'.",
+    "explanation_hi": "प्रत्येक अक्षर अपने विपरीत अक्षर (योग = 27) से बदला गया है। अतः 'FOOT' → 'ULLG'।",
+    "shortcut_en": "Use ASCII complement: 27 − position.",
+    "shortcut_hi": "विपरीत अक्षर = 27 − अक्षर क्रमांक।",
+    "formula_text": "pos + opposite = 27",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Opposite Letter Pair Cipher",
+    "difficulty": "moderate",
+    "question_en": "In an opposite-pair cipher, 'PARK' is encoded as 'KZIP'. Encode 'LAKE' using the exact same rule.",
+    "question_hi": "विपरीत-अक्षर कूट में 'PARK' को 'KZIP' लिखा जाता है। इसी नियम से 'LAKE' का कूट क्या होगा?",
+    "options_en": [
+      "PZPV",
+      "OZPX",
+      "VPZO",
+      "OZPV"
+    ],
+    "options_hi": [
+      "PZPV",
+      "OZPX",
+      "VPZO",
+      "OZPV"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Each letter maps to its reverse alphabet complement (pos + opp = 27: A↔Z, B↔Y). Hence 'LAKE' → 'OZPV'.",
+    "explanation_hi": "प्रत्येक अक्षर अपने विपरीत अक्षर (योग = 27) से बदला गया है। अतः 'LAKE' → 'OZPV'।",
+    "shortcut_en": "Use ASCII complement: 27 − position.",
+    "shortcut_hi": "विपरीत अक्षर = 27 − अक्षर क्रमांक।",
+    "formula_text": "pos + opposite = 27",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Opposite Letter Pair Cipher",
+    "difficulty": "moderate",
+    "question_en": "In an opposite-pair cipher, 'ROAD' is encoded as 'ILZW'. Encode 'PATH' using the exact same rule.",
+    "question_hi": "विपरीत-अक्षर कूट में 'ROAD' को 'ILZW' लिखा जाता है। इसी नियम से 'PATH' का कूट क्या होगा?",
+    "options_en": [
+      "LZGS",
+      "KZGU",
+      "KZGS",
+      "SGZK"
+    ],
+    "options_hi": [
+      "LZGS",
+      "KZGU",
+      "KZGS",
+      "SGZK"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Each letter maps to its reverse alphabet complement (pos + opp = 27: A↔Z, B↔Y). Hence 'PATH' → 'KZGS'.",
+    "explanation_hi": "प्रत्येक अक्षर अपने विपरीत अक्षर (योग = 27) से बदला गया है। अतः 'PATH' → 'KZGS'।",
+    "shortcut_en": "Use ASCII complement: 27 − position.",
+    "shortcut_hi": "विपरीत अक्षर = 27 − अक्षर क्रमांक।",
+    "formula_text": "pos + opposite = 27",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Opposite Letter Pair Cipher",
+    "difficulty": "moderate",
+    "question_en": "In an opposite-pair cipher, 'RAIN' is encoded as 'IZRM'. Encode 'SNOW' using the exact same rule.",
+    "question_hi": "विपरीत-अक्षर कूट में 'RAIN' को 'IZRM' लिखा जाता है। इसी नियम से 'SNOW' का कूट क्या होगा?",
+    "options_en": [
+      "HMLD",
+      "IMLD",
+      "HMLF",
+      "DLMH"
+    ],
+    "options_hi": [
+      "HMLD",
+      "IMLD",
+      "HMLF",
+      "DLMH"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Each letter maps to its reverse alphabet complement (pos + opp = 27: A↔Z, B↔Y). Hence 'SNOW' → 'HMLD'.",
+    "explanation_hi": "प्रत्येक अक्षर अपने विपरीत अक्षर (योग = 27) से बदला गया है। अतः 'SNOW' → 'HMLD'।",
+    "shortcut_en": "Use ASCII complement: 27 − position.",
+    "shortcut_hi": "विपरीत अक्षर = 27 − अक्षर क्रमांक।",
+    "formula_text": "pos + opposite = 27",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Opposite Letter Pair Cipher",
+    "difficulty": "moderate",
+    "question_en": "In an opposite-pair cipher, 'MILK' is encoded as 'NROP'. Encode 'CURD' using the exact same rule.",
+    "question_hi": "विपरीत-अक्षर कूट में 'MILK' को 'NROP' लिखा जाता है। इसी नियम से 'CURD' का कूट क्या होगा?",
+    "options_en": [
+      "YFIW",
+      "XFIW",
+      "XFIY",
+      "WIFX"
+    ],
+    "options_hi": [
+      "YFIW",
+      "XFIW",
+      "XFIY",
+      "WIFX"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Each letter maps to its reverse alphabet complement (pos + opp = 27: A↔Z, B↔Y). Hence 'CURD' → 'XFIW'.",
+    "explanation_hi": "प्रत्येक अक्षर अपने विपरीत अक्षर (योग = 27) से बदला गया है। अतः 'CURD' → 'XFIW'।",
+    "shortcut_en": "Use ASCII complement: 27 − position.",
+    "shortcut_hi": "विपरीत अक्षर = 27 − अक्षर क्रमांक।",
+    "formula_text": "pos + opposite = 27",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Opposite Letter Pair Cipher",
+    "difficulty": "moderate",
+    "question_en": "In an opposite-pair cipher, 'TREE' is encoded as 'GIVV'. Encode 'LEAF' using the exact same rule.",
+    "question_hi": "विपरीत-अक्षर कूट में 'TREE' को 'GIVV' लिखा जाता है। इसी नियम से 'LEAF' का कूट क्या होगा?",
+    "options_en": [
+      "PVZU",
+      "OVZU",
+      "OVZW",
+      "UZVO"
+    ],
+    "options_hi": [
+      "PVZU",
+      "OVZU",
+      "OVZW",
+      "UZVO"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Each letter maps to its reverse alphabet complement (pos + opp = 27: A↔Z, B↔Y). Hence 'LEAF' → 'OVZU'.",
+    "explanation_hi": "प्रत्येक अक्षर अपने विपरीत अक्षर (योग = 27) से बदला गया है। अतः 'LEAF' → 'OVZU'।",
+    "shortcut_en": "Use ASCII complement: 27 − position.",
+    "shortcut_hi": "विपरीत अक्षर = 27 − अक्षर क्रमांक।",
+    "formula_text": "pos + opposite = 27",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Opposite Letter Pair Cipher",
+    "difficulty": "hard",
+    "question_en": "In an opposite-pair cipher, 'BIRD' is encoded as 'YRIW'. Encode 'WING' using the exact same rule.",
+    "question_hi": "विपरीत-अक्षर कूट में 'BIRD' को 'YRIW' लिखा जाता है। इसी नियम से 'WING' का कूट क्या होगा?",
+    "options_en": [
+      "ERMT",
+      "DRMV",
+      "TMRD",
+      "DRMT"
+    ],
+    "options_hi": [
+      "ERMT",
+      "DRMV",
+      "TMRD",
+      "DRMT"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Each letter maps to its reverse alphabet complement (pos + opp = 27: A↔Z, B↔Y). Hence 'WING' → 'DRMT'.",
+    "explanation_hi": "प्रत्येक अक्षर अपने विपरीत अक्षर (योग = 27) से बदला गया है। अतः 'WING' → 'DRMT'।",
+    "shortcut_en": "Use ASCII complement: 27 − position.",
+    "shortcut_hi": "विपरीत अक्षर = 27 − अक्षर क्रमांक।",
+    "formula_text": "pos + opposite = 27",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Opposite Letter Pair Cipher",
+    "difficulty": "hard",
+    "question_en": "In an opposite-pair cipher, 'LION' is encoded as 'ORLM'. Encode 'WOLF' using the exact same rule.",
+    "question_hi": "विपरीत-अक्षर कूट में 'LION' को 'ORLM' लिखा जाता है। इसी नियम से 'WOLF' का कूट क्या होगा?",
+    "options_en": [
+      "DLOU",
+      "ELOU",
+      "DLOW",
+      "UOLD"
+    ],
+    "options_hi": [
+      "DLOU",
+      "ELOU",
+      "DLOW",
+      "UOLD"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Each letter maps to its reverse alphabet complement (pos + opp = 27: A↔Z, B↔Y). Hence 'WOLF' → 'DLOU'.",
+    "explanation_hi": "प्रत्येक अक्षर अपने विपरीत अक्षर (योग = 27) से बदला गया है। अतः 'WOLF' → 'DLOU'।",
+    "shortcut_en": "Use ASCII complement: 27 − position.",
+    "shortcut_hi": "विपरीत अक्षर = 27 − अक्षर क्रमांक।",
+    "formula_text": "pos + opposite = 27",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning Ability",
+    "subject_name": "Reasoning Ability",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Opposite Letter Pair Cipher",
+    "difficulty": "hard",
+    "question_en": "In an opposite-pair cipher, 'WIND' is encoded as 'DRMW'. Encode 'GALE' using the exact same rule.",
+    "question_hi": "विपरीत-अक्षर कूट में 'WIND' को 'DRMW' लिखा जाता है। इसी नियम से 'GALE' का कूट क्या होगा?",
+    "options_en": [
+      "UZOV",
+      "TZOX",
+      "TZOV",
+      "VOZT"
+    ],
+    "options_hi": [
+      "UZOV",
+      "TZOX",
+      "TZOV",
+      "VOZT"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Each letter maps to its reverse alphabet complement (pos + opp = 27: A↔Z, B↔Y). Hence 'GALE' → 'TZOV'.",
+    "explanation_hi": "प्रत्येक अक्षर अपने विपरीत अक्षर (योग = 27) से बदला गया है। अतः 'GALE' → 'TZOV'।",
+    "shortcut_en": "Use ASCII complement: 27 − position.",
+    "shortcut_hi": "विपरीत अक्षर = 27 − अक्षर क्रमांक।",
+    "formula_text": "pos + opposite = 27",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ssc-cgl",
+      "ssc-chsl",
+      "ibps-po-prelims",
+      "up-police-si",
+      "rrb-ntpc"
+    ]
+  }
+]

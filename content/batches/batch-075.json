@@ -1,0 +1,1702 @@
+[
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Calculus & Math",
+    "topic_name": "Derivative of ln(x)",
+    "difficulty": "easy",
+    "question_en": "For real `x > 0`, what is the first derivative `d/dx [ln(x)]` (natural logarithm)?",
+    "question_hi": "`x > 0` के लिए प्राकृतिक लघुगणक `ln(x)` का प्रथम अवकलज `d/dx [ln(x)]` क्या होता है?",
+    "options_en": [
+      "e^x",
+      "x · ln(x)",
+      "-1 / x²",
+      "1 / x"
+    ],
+    "options_hi": [
+      "e^x",
+      "x · ln(x)",
+      "-1 / x²",
+      "1 / x"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Standard differentiation: `d/dx(ln x) = 1/x`, and inversely `∫(1/x) dx = ln|x| + C`.",
+    "explanation_hi": "`ln(x)` का अवकलज `1/x` होता है।",
+    "shortcut_en": "Key Concept: 1 / x.",
+    "shortcut_hi": "मुख्य बिंदु: 1 / x।",
+    "formula_text": "B.Sc. — Calculus & Math — Derivative of ln(x)",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Calculus & Math",
+    "topic_name": "Standard Limit sin(x)/x",
+    "difficulty": "easy",
+    "question_en": "Evaluate the fundamental trigonometric limit as `x` approaches `0` (in radians): `lim_{x→0} (sin x / x)`.",
+    "question_hi": "रेडियन माप में मौलिक सीमा `lim_{x→0} (sin x / x)` का मान ज्ञात कीजिए:",
+    "options_en": [
+      "0",
+      "1",
+      "Infinity (∞)",
+      "π"
+    ],
+    "options_hi": [
+      "0",
+      "1",
+      "अनंत (∞)",
+      "π"
+    ],
+    "correct_option": 1,
+    "explanation_en": "By squeeze theorem or Taylor expansion `sin x = x − x³/6 + ...`, the ratio converges to 1.",
+    "explanation_hi": "`x → 0` पर `sin x / x` का मान `1` होता है।",
+    "shortcut_en": "Key Concept: 1.",
+    "shortcut_hi": "मुख्य बिंदु: 1।",
+    "formula_text": "B.Sc. — Calculus & Math — Standard Limit sin(x)/x",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Linear Algebra",
+    "topic_name": "Trace of Square Matrix",
+    "difficulty": "easy",
+    "question_en": "What is the Trace `tr(A)` of a `3×3` square matrix `A = [[4, 2, -1], [0, 7, 5], [3, -2, 9]]`?",
+    "question_hi": "`3×3` आव्यूह `A = [[4, 2, -1], [0, 7, 5], [3, -2, 9]]` का ट्रेस `tr(A)` क्या होगा?",
+    "options_en": [
+      "18",
+      "16",
+      "20 (Sum of main diagonal entries: 4 + 7 + 9)",
+      "252"
+    ],
+    "options_hi": [
+      "18",
+      "16",
+      "20 (मुख्य विकर्ण का योग: 4 + 7 + 9)",
+      "252"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Trace of any square matrix equals the sum of its principal diagonal elements (also equal to the sum of all eigenvalues).",
+    "explanation_hi": "आव्यूह का ट्रेस उसके मुख्य विकर्ण के अवयवों के योग (4 + 7 + 9 = 20) के बराबर होता है।",
+    "shortcut_en": "Key Concept: 20 (Sum of main diagonal entries: 4 + 7 + 9).",
+    "shortcut_hi": "मुख्य बिंदु: 20 (मुख्य विकर्ण का योग: 4 + 7 + 9)।",
+    "formula_text": "B.Sc. — Linear Algebra — Trace of Square Matrix",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Linear Algebra",
+    "topic_name": "Inverse Condition Determinant Nonzero",
+    "difficulty": "easy",
+    "question_en": "A square matrix `A` is invertible (non-singular, possessing unique `A⁻¹`) IF AND ONLY IF its determinant satisfies:",
+    "question_hi": "एक वर्ग आव्यूह `A` व्युत्क्रमणीय (Invertible — अद्वितीय `A⁻¹` अस्तित्व में हो) कब होता है?",
+    "options_en": [
+      "|A| ≠ 0 (det(A) is non-zero)",
+      "|A| = 0 strictly",
+      "tr(A) = 0",
+      "All entries are prime integers"
+    ],
+    "options_hi": [
+      "|A| ≠ 0 (सारणिक शून्य के बराबर न हो)",
+      "|A| = 0 हो",
+      "tr(A) = 0 हो",
+      "सभी अवयव अभाज्य हों"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Since `A⁻¹ = adj(A) / det(A)`, dividing by zero is undefined when `|A| = 0` (singular matrix).",
+    "explanation_hi": "`A⁻¹ = adj(A)/|A|` होने से आव्यूह के व्युत्क्रमणीय होने के लिए `|A| ≠ 0` (गैर-अव्युत्क्रमणीय) अनिवार्य है।",
+    "shortcut_en": "Key Concept: |A| ≠ 0 (det(A) is non-zero).",
+    "shortcut_hi": "मुख्य बिंदु: |A| ≠ 0 (सारणिक शून्य के बराबर न हो)।",
+    "formula_text": "B.Sc. — Linear Algebra — Inverse Condition Determinant Nonzero",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Calculus & Math",
+    "topic_name": "Euler Number Limit Definition",
+    "difficulty": "easy",
+    "question_en": "Which famous mathematical constant is defined by the limit `lim_{n→∞} (1 + 1/n)^n`?",
+    "question_hi": "सीमा `lim_{n→∞} (1 + 1/n)^n` किस प्रसिद्ध गणितीय स्थिरांक को परिभाषित करती है?",
+    "options_en": [
+      "π (≈ 3.14159)",
+      "Golden Ratio φ (≈ 1.618)",
+      "e (Euler's number ≈ 2.71828)",
+      "1"
+    ],
+    "options_hi": [
+      "π",
+      "φ (गोल्डन रेशियो)",
+      "e (ऑयलर स्थिरांक ≈ 2.71828)",
+      "1"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Natural exponential base `e ≈ 2.71828` emerges from continuous compounding limit `(1 + 1/n)^n`.",
+    "explanation_hi": "`(1 + 1/n)^n` की `n→∞` सीमा से प्राकृतिक चरघातांकी आधार `e ≈ 2.718` प्राप्त होता है।",
+    "shortcut_en": "Key Concept: e (Euler's number ≈ 2.71828).",
+    "shortcut_hi": "मुख्य बिंदु: e (ऑयलर स्थिरांक ≈ 2.71828)।",
+    "formula_text": "B.Sc. — Calculus & Math — Euler Number Limit Definition",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Calculus & Math",
+    "topic_name": "Integration of e^(kx)",
+    "difficulty": "easy",
+    "question_en": "Evaluate the indefinite integral `∫ e^(5x) dx`:",
+    "question_hi": "अनिश्चित समाकल `∫ e^(5x) dx` का मान ज्ञात कीजिए:",
+    "options_en": [
+      "5 e^(5x) + C",
+      "e^(5x) + C",
+      "(1/5) e^(5x) + C",
+      "(1/x) e^(5x) + C"
+    ],
+    "options_hi": [
+      "5 e^(5x) + C",
+      "e^(5x) + C",
+      "(1/5) e^(5x) + C",
+      "(1/x) e^(5x) + C"
+    ],
+    "correct_option": 2,
+    "explanation_en": "By linear substitution `u = 5x`, `du = 5 dx` -> dividing by the inner coefficient 5 gives `(1/5)e^(5x) + C`.",
+    "explanation_hi": "अंदर के गुणांक 5 से भाग देने पर `∫ e^(5x) dx = (1/5) e^(5x) + C` प्राप्त होता है।",
+    "shortcut_en": "Key Concept: (1/5) e^(5x) + C.",
+    "shortcut_hi": "मुख्य बिंदु: (1/5) e^(5x) + C।",
+    "formula_text": "B.Sc. — Calculus & Math — Integration of e^(kx)",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Calculus & Math",
+    "topic_name": "Degree vs Order Differential Eqn",
+    "difficulty": "easy",
+    "question_en": "What are the Order and Degree of the ordinary differential equation `(d²y/dx²)³ + 4(dy/dx)⁵ + 7y = 0`?",
+    "question_hi": "अवकल समीकरण `(d²y/dx²)³ + 4(dy/dx)⁵ + 7y = 0` की कोटि (Order) तथा घात (Degree) क्रमशः क्या हैं?",
+    "options_en": [
+      "Order = 2, Degree = 3",
+      "Order = 3, Degree = 5",
+      "Order = 2, Degree = 5",
+      "Order = 5, Degree = 3"
+    ],
+    "options_hi": [
+      "कोटि = 2, घात = 3",
+      "कोटि = 3, घात = 5",
+      "कोटि = 2, घात = 5",
+      "कोटि = 5, घात = 3"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Order equals highest derivative present (`d²y/dx²` -> 2); Degree equals the exponent of that highest-order derivative (`3`).",
+    "explanation_hi": "उच्चतम अवकलज `d²y/dx²` होने से कोटि = 2, और उसकी घात 3 होने से घात = 3 है।",
+    "shortcut_en": "Key Concept: Order = 2, Degree = 3.",
+    "shortcut_hi": "मुख्य बिंदु: कोटि = 2, घात = 3।",
+    "formula_text": "B.Sc. — Calculus & Math — Degree vs Order Differential Eqn",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Linear Algebra",
+    "topic_name": "Matrix Transpose Product Rule",
+    "difficulty": "easy",
+    "question_en": "For two conformable matrices `A` and `B`, what is the correct transpose identity `(AB)^T`?",
+    "question_hi": "दो गुणन-योग्य आव्यूहों `A` और `B` के गुणनफल का परिवर्त (Transpose) `(AB)^T` किसके बराबर होता है?",
+    "options_en": [
+      "A^T B^T",
+      "B^T A^T (Reversal Law)",
+      "(A + B)^T",
+      "AB"
+    ],
+    "options_hi": [
+      "A^T B^T",
+      "B^T A^T (उल्टा क्रम)",
+      "(A+B)^T",
+      "AB"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Both transpose `(AB)^T = B^T A^T` and inverse `(AB)⁻¹ = B⁻¹ A⁻¹` reverse multiplication order.",
+    "explanation_hi": "परिवर्त व व्युत्क्रम दोनों में क्रम पलट जाता है: `(AB)^T = B^T A^T`।",
+    "shortcut_en": "Key Concept: B^T A^T (Reversal Law).",
+    "shortcut_hi": "मुख्य बिंदु: B^T A^T (उल्टा क्रम)।",
+    "formula_text": "B.Sc. — Linear Algebra — Matrix Transpose Product Rule",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Calculus & Math",
+    "topic_name": "Odd Function Definite Integral",
+    "difficulty": "easy",
+    "question_en": "If `f(x)` is a continuous Odd function (`f(-x) = -f(x)`, such as `sin x` or `x³`), what is the exact value of `∫_{-a}^{a} f(x) dx`?",
+    "question_hi": "यदि `f(x)` एक सतत विषम फलन (`f(-x) = -f(x)`) है, तो निश्चित समाकल `∫_{-a}^{a} f(x) dx` का मान सदैव कितना होता है?",
+    "options_en": [
+      "2 ∫_{0}^{a} f(x) dx (True for EVEN functions)",
+      "2a · f(a)",
+      "f(a)²",
+      "0"
+    ],
+    "options_hi": [
+      "2 ∫₀ᵃ f(x) dx (सम फलन हेतु)",
+      "2a·f(a)",
+      "f(a)²",
+      "0"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Positive area on `[0, a]` exactly cancels negative area on `[-a, 0]`, making symmetric limits zero.",
+    "explanation_hi": "विषम फलन का `-a` से `+a` तक का समाकल धनात्मक व ऋणात्मक क्षेत्रफल कटने से सदैव शून्य (0) होता है।",
+    "shortcut_en": "Key Concept: 0.",
+    "shortcut_hi": "मुख्य बिंदु: 0।",
+    "formula_text": "B.Sc. — Calculus & Math — Odd Function Definite Integral",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Linear Algebra",
+    "topic_name": "Orthogonal Vector Dot Product",
+    "difficulty": "easy",
+    "question_en": "Two non-zero Euclidean vectors `u` and `v` are mutually orthogonal (perpendicular) IF AND ONLY IF their inner dot product `u · v` equals:",
+    "question_hi": "दो गैर-शून्य सदिश `u` और `v` परस्पर लंबवत (Orthogonal) कब होते हैं?",
+    "options_en": [
+      "1",
+      "||u|| · ||v||",
+      "0 (Zero)",
+      "-1"
+    ],
+    "options_hi": [
+      "1",
+      "||u||·||v||",
+      "0 (शून्य)",
+      "-1"
+    ],
+    "correct_option": 2,
+    "explanation_en": "`u · v = ||u|| ||v|| cos 90° = 0`.",
+    "explanation_hi": "`cos 90° = 0` होने से दो लंबवत सदिशों का अदिश गुणनफल `u·v = 0` होता है।",
+    "shortcut_en": "Key Concept: 0 (Zero).",
+    "shortcut_hi": "मुख्य बिंदु: 0 (शून्य)।",
+    "formula_text": "B.Sc. — Linear Algebra — Orthogonal Vector Dot Product",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Calculus & Math",
+    "topic_name": "Derivative of tan(x)",
+    "difficulty": "easy",
+    "question_en": "What is the standard derivative `d/dx [tan(x)]`?",
+    "question_hi": "त्रिकोणमितीय फलन `tan(x)` का अवकलज `d/dx [tan(x)]` क्या होता है?",
+    "options_en": [
+      "cot(x)",
+      "sec²(x)",
+      "-cosec²(x)",
+      "sec(x) tan(x)"
+    ],
+    "options_hi": [
+      "cot(x)",
+      "sec²(x)",
+      "-cosec²(x)",
+      "sec(x) tan(x)"
+    ],
+    "correct_option": 1,
+    "explanation_en": "`d/dx(tan x) = sec²x`; `d/dx(sec x) = sec x tan x`; `d/dx(cot x) = -cosec²x`.",
+    "explanation_hi": "`tan(x)` का अवकलज `sec²(x)` होता है।",
+    "shortcut_en": "Key Concept: sec²(x).",
+    "shortcut_hi": "मुख्य बिंदु: sec²(x)।",
+    "formula_text": "B.Sc. — Calculus & Math — Derivative of tan(x)",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Linear Algebra",
+    "topic_name": "Identity Matrix Eigenvalues",
+    "difficulty": "easy",
+    "question_en": "What are all eigenvalues of the `n×n` Identity Matrix `I_n`?",
+    "question_hi": "`n×n` तत्समक आव्यूह (Identity Matrix `I_n`) के सभी आइगेन मान (Eigenvalues) क्या होते हैं?",
+    "options_en": [
+      "0 and 1 alternating",
+      "All equal to n",
+      "Complex ±i",
+      "All equal to 1 (multiplicity n)"
+    ],
+    "options_hi": [
+      "0 व 1",
+      "सभी n",
+      "±i",
+      "सभी 1 होते हैं"
+    ],
+    "correct_option": 3,
+    "explanation_en": "`I_n v = 1·v` holds for every nonzero vector `v`, so every eigenvalue is `λ = 1`.",
+    "explanation_hi": "`I_n v = 1·v` होने से तत्समक आव्यूह के सभी आइगेन मान 1 होते हैं।",
+    "shortcut_en": "Key Concept: All equal to 1 (multiplicity n).",
+    "shortcut_hi": "मुख्य बिंदु: सभी 1 होते हैं।",
+    "formula_text": "B.Sc. — Linear Algebra — Identity Matrix Eigenvalues",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Calculus & Math",
+    "topic_name": "Maclaurin Exponential Series",
+    "difficulty": "easy",
+    "question_en": "In infinite Taylor / Maclaurin power series, which function expands cleanly as `1 + x + x²/2! + x³/3! + x⁴/4! + ...` for all real `x`?",
+    "question_hi": "अनंत श्रेणी `1 + x + x²/2! + x³/3! + ...` किस फलन का मैकलॉरिन विस्तार है?",
+    "options_en": [
+      "e^x",
+      "sin(x) (odd powers alternating)",
+      "cos(x) (even powers alternating)",
+      "ln(1 + x)"
+    ],
+    "options_hi": [
+      "e^x",
+      "sin(x)",
+      "cos(x)",
+      "ln(1+x)"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Note `e^x` carries every power `x^n / n!` with positive signs and radius of convergence `∞`.",
+    "explanation_hi": "`1 + x + x²/2! + ...` फलन `e^x` का मैकलॉरिन श्रेणी विस्तार है।",
+    "shortcut_en": "Key Concept: e^x.",
+    "shortcut_hi": "मुख्य बिंदु: e^x।",
+    "formula_text": "B.Sc. — Calculus & Math — Maclaurin Exponential Series",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.C.A. / B.Sc. — Calculus & Math",
+    "topic_name": "Skew Symmetric Diagonal Zero",
+    "difficulty": "easy",
+    "question_en": "If a real matrix `A` is Skew-Symmetric (`A^T = -A`), what MUST every entry along its main diagonal equal?",
+    "question_hi": "यदि कोई वास्तविक वर्ग आव्यूह `A` विषम-सममित (`A^T = -A`) है, तो उसके मुख्य विकर्ण के सभी अवयव क्या होने चाहिए?",
+    "options_en": [
+      "1",
+      "0 (Zero)",
+      "-1",
+      "Any odd integer"
+    ],
+    "options_hi": [
+      "1",
+      "0 (शून्य)",
+      "-1",
+      "कोई भी विषम संख्या"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Because `a_{ii} = -a_{ii}`, `2 a_{ii} = 0 => a_{ii} = 0` strictly on every main diagonal entry.",
+    "explanation_hi": "विकर्ण पर `a_{ii} = -a_{ii}` होने से सभी विकर्ण अवयव सदैव शून्य होते हैं।",
+    "shortcut_en": "Key Concept: 0 (Zero).",
+    "shortcut_hi": "मुख्य बिंदु: 0 (शून्य)।",
+    "formula_text": "B.C.A. / B.Sc. — Calculus & Math — Skew Symmetric Diagonal Zero",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Calculus & Math",
+    "topic_name": "Chain Rule Composite sin(x²)",
+    "difficulty": "easy",
+    "question_en": "Compute the derivative `d/dx [sin(x²)]` using the Chain Rule:",
+    "question_hi": "श्रृंखला नियम (Chain Rule) से `sin(x²)` का अवकलज `d/dx [sin(x²)]` ज्ञात कीजिए:",
+    "options_en": [
+      "cos(x²)",
+      "cos(2x)",
+      "x² cos(x²)",
+      "2x · cos(x²)"
+    ],
+    "options_hi": [
+      "cos(x²)",
+      "cos(2x)",
+      "x² cos(x²)",
+      "2x · cos(x²)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Derivative of outer `sin(u)` is `cos(u)` multiplied by inner `d/dx(x²) = 2x`.",
+    "explanation_hi": "बाहरी `sin` का `cos(x²)` और भीतरी `x²` का अवकलज `2x` गुणा करने पर `2x cos(x²)` आता है।",
+    "shortcut_en": "Key Concept: 2x · cos(x²).",
+    "shortcut_hi": "मुख्य बिंदु: 2x · cos(x²)।",
+    "formula_text": "B.Sc. — Calculus & Math — Chain Rule Composite sin(x²)",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Linear Algebra",
+    "topic_name": "Eigenvalue Product Determinant",
+    "difficulty": "moderate",
+    "question_en": "For ANY `n×n` matrix `A` with eigenvalues `λ₁, λ₂, ..., λ_n` (counting algebraic multiplicity), what do their Sum and Product equal respectively?",
+    "question_hi": "किसी `n×n` आव्यूह के सभी आइगेन मानों (`λ₁, ..., λ_n`) का योग और गुणनफल क्रमशः किसके बराबर होता है?",
+    "options_en": [
+      "Sum = Trace(A) and Product = Determinant det(A)",
+      "Sum = det(A) and Product = Trace(A)",
+      "Sum = Rank(A) and Product = Nullity(A)",
+      "Both always equal 0"
+    ],
+    "options_hi": [
+      "योग = Trace(A) और गुणनफल = सारणिक det(A)",
+      "योग = det(A)",
+      "योग = Rank(A)",
+      "दोनों 0"
+    ],
+    "correct_option": 0,
+    "explanation_en": "From characteristic polynomial `det(A − λI) = 0`, constant term gives `Πλ_i = det(A)` and second coefficient gives `Σλ_i = tr(A)`.",
+    "explanation_hi": "आइगेन मानों का योग आव्यूह के ट्रेस के तथा गुणनफल सारणिक `det(A)` के बराबर होता है।",
+    "shortcut_en": "Key Concept: Sum = Trace(A) and Product = Determinant det(A).",
+    "shortcut_hi": "मुख्य बिंदु: योग = Trace(A) और गुणनफल = सारणिक det(A)।",
+    "formula_text": "B.Sc. — Linear Algebra — Eigenvalue Product Determinant",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Calculus & Math",
+    "topic_name": "Rolle Theorem Conditions",
+    "difficulty": "moderate",
+    "question_en": "Rolle's Theorem guarantees at least one `c ∈ (a, b)` where `f'(c) = 0` when `f` is continuous on `[a, b]`, differentiable on `(a, b)`, and:",
+    "question_hi": "रोल प्रमेय (Rolle's Theorem) लागू होने के लिए बंद अंतराल `[a, b]` पर सातत्य और `(a, b)` पर अवकलनीयता के साथ तीसरी अनिवार्य शर्त क्या है?",
+    "options_en": [
+      "f'(a) = f'(b) = 0 strictly",
+      "f(a) = f(b)",
+      "f(a) + f(b) = 1",
+      "f(x) > 0 everywhere"
+    ],
+    "options_hi": [
+      "f'(a) = 0",
+      "f(a) = f(b)",
+      "f(a)+f(b)=1",
+      "f(x)>0"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Equal endpoint values guarantee a horizontal tangent (max/min or flat inflection) somewhere strictly inside `(a, b)`.",
+    "explanation_hi": "दोनों सिरों पर मान समान `f(a) = f(b)` होने पर बीच में कम से कम एक बिंदु `c` ऐसा मिलता है जहाँ `f'(c) = 0` होता है।",
+    "shortcut_en": "Key Concept: f(a) = f(b).",
+    "shortcut_hi": "मुख्य बिंदु: f(a) = f(b)।",
+    "formula_text": "B.Sc. — Calculus & Math — Rolle Theorem Conditions",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Linear Algebra",
+    "topic_name": "Rank Nullity Theorem Vector Space",
+    "difficulty": "moderate",
+    "question_en": "Under the Rank–Nullity Theorem for a linear transformation `T : ℝ⁵ → ℝ³` having `rank(T) = 3`, what is the dimension of the Kernel / Null Space `nullity(T)`?",
+    "question_hi": "रैंक-नलिटी प्रमेय (`Rank + Nullity = dim(Domain)`) के अनुसार `T : ℝ⁵ → ℝ³` के लिए यदि `rank(T) = 3` हो, तो `nullity(T)` क्या होगी?",
+    "options_en": [
+      "0",
+      "3",
+      "2 (since 5 − 3 = 2)",
+      "8"
+    ],
+    "options_hi": [
+      "0",
+      "3",
+      "2 (चूँकि 5 − 3 = 2)",
+      "8"
+    ],
+    "correct_option": 2,
+    "explanation_en": "`rank(T) + nullity(T) = dim(Domain) = 5`, hence `nullity(T) = 5 − 3 = 2`.",
+    "explanation_hi": "डोमेन की विमा 5 में से रैंक 3 घटाने पर नलिटी `5 − 3 = 2` प्राप्त होती है।",
+    "shortcut_en": "Key Concept: 2 (since 5 − 3 = 2).",
+    "shortcut_hi": "मुख्य बिंदु: 2 (चूँकि 5 − 3 = 2)।",
+    "formula_text": "B.Sc. — Linear Algebra — Rank Nullity Theorem Vector Space",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Calculus & Math",
+    "topic_name": "Euler Homogeneous Partial Derivative",
+    "difficulty": "moderate",
+    "question_en": "If `f(x, y)` is a smooth homogeneous function of degree `n = 4` (e.g. `x⁴ + y⁴ + 2x²y²`), by Euler's Theorem, `x(∂f/∂x) + y(∂f/∂y)` equals:",
+    "question_hi": "यदि `f(x, y)` घात `n = 4` का समघाती फलन है, तो ऑयलर प्रमेय से `x(∂f/∂x) + y(∂f/∂y)` किसके बराबर होगा?",
+    "options_en": [
+      "f(x, y)",
+      "16 f(x, y)",
+      "0",
+      "4 f(x, y)"
+    ],
+    "options_hi": [
+      "f(x,y)",
+      "16 f(x,y)",
+      "0",
+      "4 f(x, y)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Euler's Homogeneous Function Theorem proves `x ∂f/∂x + y ∂f/∂y = n · f(x, y)`.",
+    "explanation_hi": "समघाती फलनों हेतु ऑयलर प्रमेय से `x ∂f/∂x + y ∂f/∂y = n · f` (= `4f`) होता है।",
+    "shortcut_en": "Key Concept: 4 f(x, y).",
+    "shortcut_hi": "मुख्य बिंदु: 4 f(x, y)।",
+    "formula_text": "B.Sc. — Calculus & Math — Euler Homogeneous Partial Derivative",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Calculus & Math",
+    "topic_name": "L Hospital Indeterminate Forms",
+    "difficulty": "moderate",
+    "question_en": "Directly applying L'Hôpital's Rule (`0/0` form), evaluate `lim_{x→0} [(1 − cos x) / x²]`:",
+    "question_hi": "`0/0` अनिर्धारित रूप पर एल-हॉस्पिटल नियम लगाकर `lim_{x→0} [(1 − cos x) / x²]` का मान ज्ञात कीजिए:",
+    "options_en": [
+      "0",
+      "1/2 (0.5)",
+      "1",
+      "2"
+    ],
+    "options_hi": [
+      "0",
+      "1/2 (0.5)",
+      "1",
+      "2"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Differentiating top & bottom once gives `sin x / (2x)`; at `x→0`, `sin x / x → 1`, leaving `1/2`.",
+    "explanation_hi": "एक बार अवकलन करने पर `sin x / (2x)` मिलता है जिसका `x→0` पर मान `1/2` होता है।",
+    "shortcut_en": "Key Concept: 1/2 (0.5).",
+    "shortcut_hi": "मुख्य बिंदु: 1/2 (0.5)।",
+    "formula_text": "B.Sc. — Calculus & Math — L Hospital Indeterminate Forms",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Calculus & Math",
+    "topic_name": "Gamma Function Factorial Shift",
+    "difficulty": "moderate",
+    "question_en": "Compute the value of the standard Gamma integral `Γ(5)` (for positive integer `n`, `Γ(n) = ∫₀^∞ t^(n−1) e^(-t) dt`):",
+    "question_hi": "गामा फलन `Γ(5)` का सटीक मान ज्ञात कीजिए:",
+    "options_en": [
+      "24 (`(5 − 1)! = 4!`)",
+      "120 (`5!`)",
+      "6 (`3!`)",
+      "720"
+    ],
+    "options_hi": [
+      "24 (`4! = 24`)",
+      "120 (`5!`)",
+      "6",
+      "720"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Notice the classic shift `Γ(n) = (n − 1)!` for integer `n >= 1`, and `Γ(1/2) = √π`.",
+    "explanation_hi": "धनात्मक पूर्णांक के लिए `Γ(n) = (n − 1)!` होता है, अतः `Γ(5) = 4! = 24`।",
+    "shortcut_en": "Key Concept: 24 (`(5 − 1)! = 4!`).",
+    "shortcut_hi": "मुख्य बिंदु: 24 (`4! = 24`)।",
+    "formula_text": "B.Sc. — Calculus & Math — Gamma Function Factorial Shift",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Calculus & Math",
+    "topic_name": "Integration by Parts Definite King",
+    "difficulty": "moderate",
+    "question_en": "Using King's symmetric integration property `∫_0^a f(x) dx = ∫_0^a f(a − x) dx`, evaluate `∫_{0}^{π/2} [sin(x) / (sin(x) + cos(x))] dx`:",
+    "question_hi": "निश्चित समाकल गुणधर्म से `I = ∫_{0}^{π/2} [sin(x) / (sin(x) + cos(x))] dx` का मान ज्ञात कीजिए:",
+    "options_en": [
+      "π / 2",
+      "π",
+      "1",
+      "π / 4"
+    ],
+    "options_hi": [
+      "π / 2",
+      "π",
+      "1",
+      "π / 4"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Replacing `x` with `π/2 − x` swaps `sin` to `cos`, yielding `2I = ∫_{0}^{π/2} 1 dx = π/2 => I = π/4`.",
+    "explanation_hi": "`I` और `x → π/2 − x` वाला रूप जोड़ने पर `2I = π/2`, अतः `I = π/4` प्राप्त होता है।",
+    "shortcut_en": "Key Concept: π / 4.",
+    "shortcut_hi": "मुख्य बिंदु: π / 4।",
+    "formula_text": "B.Sc. — Calculus & Math — Integration by Parts Definite King",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Linear Algebra",
+    "topic_name": "Cayley-Hamilton Matrix Self Poly",
+    "difficulty": "moderate",
+    "question_en": "What does the celebrated Cayley–Hamilton Theorem state about ANY square matrix `A` over a field?",
+    "question_hi": "प्रसिद्ध कैले-हैमिल्टन प्रमेय (Cayley–Hamilton Theorem) किसी भी वर्ग आव्यूह `A` के बारे में क्या कहता है?",
+    "options_en": [
+      "Every matrix has distinct real eigenvalues only",
+      "Every matrix commutes with all others (`AB = BA`)",
+      "Every square matrix satisfies its OWN characteristic polynomial equation `p(A) = 0`",
+      "Determinant always equals Trace"
+    ],
+    "options_hi": [
+      "केवल वास्तविक आइगेन मान",
+      "सदैव क्रमविनिमेय",
+      "प्रत्येक वर्ग आव्यूह स्वयं के अभिलाक्षणिक बहुपद समीकरण `p(A) = 0` को संतुष्ट करता है",
+      "सारणिक = ट्रेस"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Cayley-Hamilton lets us express `A⁻¹` and high powers `A^k` cleanly as lower-degree matrix polynomials.",
+    "explanation_hi": "कैले-हैमिल्टन प्रमेय के अनुसार प्रत्येक आव्यूह अपने स्वयं के characteristic equation को संतुष्ट करता है।",
+    "shortcut_en": "Key Concept: Every square matrix satisfies its OWN characteristic polynomial equation `p(A) = 0`.",
+    "shortcut_hi": "मुख्य बिंदु: प्रत्येक वर्ग आव्यूह स्वयं के अभिलाक्षणिक बहुपद समीकरण `p(A) = 0` को संतुष्ट करता है।",
+    "formula_text": "B.Sc. — Linear Algebra — Cayley-Hamilton Matrix Self Poly",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Calculus & Math",
+    "topic_name": "Exact First-Order Differential Test",
+    "difficulty": "moderate",
+    "question_en": "A first-order differential equation written as `M(x, y) dx + N(x, y) dy = 0` (on a simply connected domain) is classified as \"EXACT\" when:",
+    "question_hi": "प्रथम कोटि का अवकल समीकरण `M(x, y) dx + N(x, y) dy = 0` \"यथार्थ\" (Exact) कब कहलाता है?",
+    "options_en": [
+      "∂M / ∂y = ∂N / ∂x",
+      "∂M / ∂x = ∂N / ∂y",
+      "M + N = 0",
+      "∂M / ∂y + ∂N / ∂x = 1"
+    ],
+    "options_hi": [
+      "∂M / ∂y = ∂N / ∂x",
+      "∂M/∂x = ∂N/∂y",
+      "M + N = 0",
+      "योग = 1"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Mixed partial equality ensures `M dx + N dy` is the total differential `dF` of some potential `F(x, y)`.",
+    "explanation_hi": "`∂M/∂y = ∂N/∂x` होने पर समीकरण यथार्थ अवकल समीकरण होता है।",
+    "shortcut_en": "Key Concept: ∂M / ∂y = ∂N / ∂x.",
+    "shortcut_hi": "मुख्य बिंदु: ∂M / ∂y = ∂N / ∂x।",
+    "formula_text": "B.Sc. — Calculus & Math — Exact First-Order Differential Test",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Calculus & Math",
+    "topic_name": "Integrating Factor Linear ODE",
+    "difficulty": "moderate",
+    "question_en": "What is the Integrating Factor (IF) for solving the standard first-order linear ODE `dy/dx + P(x)y = Q(x)`?",
+    "question_hi": "प्रथम कोटि रैखिक अवकल समीकरण `dy/dx + P(x)y = Q(x)` को हल करने के लिए समाकलन गुणक (Integrating Factor) क्या होता है?",
+    "options_en": [
+      "e^(∫ Q(x) dx)",
+      "e^(∫ P(x) dx)",
+      "ln(∫ P(x) dx)",
+      "1 / ∫ P(x) dx"
+    ],
+    "options_hi": [
+      "e^(∫ Q(x) dx)",
+      "e^(∫ P(x) dx)",
+      "ln(∫ P(x) dx)",
+      "1 / ∫ P dx"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Multiplying both sides by `IF = exp(∫ P dx)` converts the left-hand side cleanly into `d/dx(y · IF)`.",
+    "explanation_hi": "दोनों पक्षों में `e^(∫ P dx)` से गुणा करने पर बायाँ पक्ष `d/dx(y · IF)` बन जाता है।",
+    "shortcut_en": "Key Concept: e^(∫ P(x) dx).",
+    "shortcut_hi": "मुख्य बिंदु: e^(∫ P(x) dx)।",
+    "formula_text": "B.Sc. — Calculus & Math — Integrating Factor Linear ODE",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Linear Algebra",
+    "topic_name": "Orthogonal Matrix Inverse Transpose",
+    "difficulty": "moderate",
+    "question_en": "A real square matrix `Q` is termed an \"Orthogonal Matrix\" (`Q^T Q = I`) when its columns form orthonormal unit vectors. Hence `Q⁻¹` equals:",
+    "question_hi": "जब किसी वास्तविक आव्यूह `Q` के स्तंभ परस्पर लंब इकाई सदिश हों (`Q^T Q = I` — लांबिक आव्यूह), तो `Q⁻¹` सीधे किसके बराबर होता है?",
+    "options_en": [
+      "-Q",
+      "Q^T (its Transpose)",
+      "Q²",
+      "0"
+    ],
+    "options_hi": [
+      "-Q",
+      "Q^T (उसका परिवर्त आव्यूह)",
+      "Q²",
+      "0"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Orthogonal rotations preserve vector lengths and angles, with trivial inverse `Q⁻¹ = Q^T` and `det(Q) = ±1`.",
+    "explanation_hi": "लांबिक आव्यूह (Orthogonal Matrix) में व्युत्क्रम `Q⁻¹` उसके परिवर्त `Q^T` के बराबर होता है (`|Q| = ±1`)।",
+    "shortcut_en": "Key Concept: Q^T (its Transpose).",
+    "shortcut_hi": "मुख्य बिंदु: Q^T (उसका परिवर्त आव्यूह)।",
+    "formula_text": "B.Sc. — Linear Algebra — Orthogonal Matrix Inverse Transpose",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Calculus & Math",
+    "topic_name": "Second-Order ODE Auxiliary Roots",
+    "difficulty": "moderate",
+    "question_en": "Solve the homogeneous linear ODE `y'' − 5y' + 6y = 0` cleanly via auxiliary roots `r² − 5r + 6 = 0`:",
+    "question_hi": "अवकल समीकरण `y'' − 5y' + 6y = 0` का व्यापक हल सहायक समीकरण `r² − 5r + 6 = 0` से क्या प्राप्त होगा?",
+    "options_en": [
+      "y(x) = C₁ e^(-2x) + C₂ e^(-3x)",
+      "y(x) = (C₁ + C₂x) e^(5x)",
+      "y(x) = C₁ cos(2x) + C₂ sin(3x)",
+      "y(x) = C₁ e^(2x) + C₂ e^(3x)"
+    ],
+    "options_hi": [
+      "C₁ e^(-2x) + C₂ e^(-3x)",
+      "(C₁ + C₂x) e^(5x)",
+      "cos(2x) + sin(3x)",
+      "y(x) = C₁ e^(2x) + C₂ e^(3x)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Factoring `(r − 2)(r − 3) = 0` gives distinct real roots `r = 2, 3`, yielding linear combination of `e^(2x)` and `e^(3x)`.",
+    "explanation_hi": "सहायक समीकरण के मूल `r = 2, 3` होने से हल `C₁ e^(2x) + C₂ e^(3x)` बनता है।",
+    "shortcut_en": "Key Concept: y(x) = C₁ e^(2x) + C₂ e^(3x).",
+    "shortcut_hi": "मुख्य बिंदु: y(x) = C₁ e^(2x) + C₂ e^(3x)।",
+    "formula_text": "B.Sc. — Calculus & Math — Second-Order ODE Auxiliary Roots",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Calculus & Math",
+    "topic_name": "Taylor Point Maxima Inflection",
+    "difficulty": "moderate",
+    "question_en": "At a critical point `x₀` where `f'(x₀) = 0`, if the second derivative satisfies `f''(x₀) < 0` (negative), what geometric feature occurs at `x₀`?",
+    "question_hi": "क्रांतिक बिंदु `x₀` (`f'(x₀) = 0`) पर यदि द्वितीय अवकलज `f''(x₀) < 0` (ऋणात्मक) हो, तो वहाँ फलन का मान कैसा होता है?",
+    "options_en": [
+      "Local Maximum (Concave downward peak)",
+      "Local Minimum",
+      "Vertical Asymptote",
+      "Guaranteed Non-differentiable Cusp"
+    ],
+    "options_hi": [
+      "स्थानीय उच्चिष्ठ (Local Maximum)",
+      "स्थानीय निम्निष्ठ",
+      "ऊर्ध्वाधर अनंतस्पर्शी",
+      "अवकलनीय नहीं"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Concave-down curvature (`f'' < 0`) indicates a peak (Local Maximum); `f'' > 0` indicates a valley (Local Minimum).",
+    "explanation_hi": "`f''(x₀) < 0` होने पर वक्र नीचे की ओर अवतल होकर शिखर (Local Maximum) बनाता है।",
+    "shortcut_en": "Key Concept: Local Maximum (Concave downward peak).",
+    "shortcut_hi": "मुख्य बिंदु: स्थानीय उच्चिष्ठ (Local Maximum)।",
+    "formula_text": "B.Sc. — Calculus & Math — Taylor Point Maxima Inflection",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Linear Algebra",
+    "topic_name": "Symmetric Matrix Real Eigenvalues",
+    "difficulty": "moderate",
+    "question_en": "Which fundamental spectral property is ALWAYS guaranteed for every Real Symmetric Matrix (`A^T = A`)?",
+    "question_hi": "किसी भी वास्तविक सममित आव्यूह (`A^T = A`) के आइगेन मानों (Eigenvalues) का कौन सा गुण सदैव सत्य होता है?",
+    "options_en": [
+      "All eigenvalues are strictly purely imaginary",
+      "All eigenvalues must be strictly zero",
+      "All eigenvalues are purely REAL numbers (and eigenvectors of distinct eigenvalues are mutually orthogonal)",
+      "Determinant is always negative"
+    ],
+    "options_hi": [
+      "सदैव शुद्ध काल्पनिक",
+      "सदैव शून्य",
+      "सभी आइगेन मान सदैव वास्तविक (Real) होते हैं तथा भिन्न मानों के आइगेन सदिश परस्पर लंबवत होते हैं",
+      "सारणिक ऋणात्मक"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Spectral Theorem ensures real symmetric (and complex Hermitian) matrices possess purely real spectra and orthogonal eigenbases.",
+    "explanation_hi": "स्पेक्ट्रल प्रमेय के अनुसार वास्तविक सममित आव्यूह के सभी आइगेन मान सदैव वास्तविक होते हैं।",
+    "shortcut_en": "Key Concept: All eigenvalues are purely REAL numbers (and eigenvectors of distinct eigenvalues are mutually orthogonal).",
+    "shortcut_hi": "मुख्य बिंदु: सभी आइगेन मान सदैव वास्तविक (Real) होते हैं तथा भिन्न मानों के आइगेन सदिश परस्पर लंबवत होते हैं।",
+    "formula_text": "B.Sc. — Linear Algebra — Symmetric Matrix Real Eigenvalues",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Calculus & Math",
+    "topic_name": "Wronskian Linear Independence",
+    "difficulty": "moderate",
+    "question_en": "If two smooth functions `y₁(x) = e^(2x)` and `y₂(x) = e^(-2x)` are solutions to a 2nd-order linear ODE, what does a NON-ZERO Wronskian `W(y₁, y₂) ≠ 0` prove?",
+    "question_hi": "यदि द्वितीय कोटि के अवकल समीकरण के दो हल `y₁, y₂` का रॉन्स्कियन (Wronskian) अशून्य `W(y₁, y₂) ≠ 0` आता है, तो यह क्या सिद्ध करता है?",
+    "options_en": [
+      "Both functions equal identically zero",
+      "`y₁` and `y₂` are Linearly Independent (forming a valid Fundamental Solution Set)",
+      "The ODE has no particular integral",
+      "Linear dependence everywhere"
+    ],
+    "options_hi": [
+      "दोनों शून्य हैं",
+      "`y₁` और `y₂` रैखिकतः स्वतंत्र (Linearly Independent) हल हैं",
+      "विशेष समाकल नहीं",
+      "रैखिकतः आश्रित"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Here `W = e^(2x)(-2e^(-2x)) − e^(-2x)(2e^(2x)) = -4 ≠ 0`, confirming linear independence.",
+    "explanation_hi": "रॉन्स्कियन अशून्य (`W ≠ 0`) आने का अर्थ है कि दोनों हल रैखिकतः स्वतंत्र हैं और व्यापक हल का आधार बनाते हैं।",
+    "shortcut_en": "Key Concept: `y₁` and `y₂` are Linearly Independent (forming a valid Fundamental Solution Set).",
+    "shortcut_hi": "मुख्य बिंदु: `y₁` और `y₂` रैखिकतः स्वतंत्र (Linearly Independent) हल हैं।",
+    "formula_text": "B.Sc. — Calculus & Math — Wronskian Linear Independence",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Calculus & Math",
+    "topic_name": "Laplace Transform of 1 and e^(at)",
+    "difficulty": "moderate",
+    "question_en": "Using the standard bilateral/unilateral Laplace definition `L{f(t)} = ∫₀^∞ e^(-st) f(t) dt`, what is `L{e^(3t)}` for `s > 3`?",
+    "question_hi": "`s > 3` के लिए चरघातांकी फलन `e^(3t)` का लाप्लास रूपांतरण (Laplace Transform `L{e^(3t)}`) क्या होगा?",
+    "options_en": [
+      "1 / (s + 3)",
+      "3 / s²",
+      "1 / (s − 3)",
+      "s / (s² + 9)"
+    ],
+    "options_hi": [
+      "1 / (s + 3)",
+      "3 / s²",
+      "1 / (s − 3)",
+      "s / (s² + 9)"
+    ],
+    "correct_option": 2,
+    "explanation_en": "`∫₀^∞ e^(-(s-3)t) dt = 1 / (s − 3)` provided `s > 3`.",
+    "explanation_hi": "मानक सूत्र `L{e^(at)} = 1 / (s − a)` से `L{e^(3t)} = 1 / (s − 3)` प्राप्त होता है।",
+    "shortcut_en": "Key Concept: 1 / (s − 3).",
+    "shortcut_hi": "मुख्य बिंदु: 1 / (s − 3)।",
+    "formula_text": "B.Sc. — Calculus & Math — Laplace Transform of 1 and e^(at)",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Calculus & Math",
+    "topic_name": "Partial Fractions Definite Integrals",
+    "difficulty": "moderate",
+    "question_en": "Evaluate the definite improper integral `∫_{0}^{∞} e^(-2x) dx`:",
+    "question_hi": "अनंत सीमा समाकल `∫_{0}^{∞} e^(-2x) dx` का मान ज्ञात कीजिए:",
+    "options_en": [
+      "1 / 2 (0.5)",
+      "2",
+      "0",
+      "Divergent (∞)"
+    ],
+    "options_hi": [
+      "1 / 2 (0.5)",
+      "2",
+      "0",
+      "अपसारी (∞)"
+    ],
+    "correct_option": 0,
+    "explanation_en": "`[-½ e^(-2x)]₀^∞ = 0 − (-½) = 1/2`.",
+    "explanation_hi": "`[-½ e^(-2x)]₀^∞ = 0 + 1/2 = 1/2`।",
+    "shortcut_en": "Key Concept: 1 / 2 (0.5).",
+    "shortcut_hi": "मुख्य बिंदु: 1 / 2 (0.5)।",
+    "formula_text": "B.Sc. — Calculus & Math — Partial Fractions Definite Integrals",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Linear Algebra",
+    "topic_name": "System Ax=b Consistent Rank",
+    "difficulty": "moderate",
+    "question_en": "By the Rouché–Capelli Theorem, a system of linear equations `Ax = b` has AT LEAST ONE solution (Consistent) IF AND ONLY IF:",
+    "question_hi": "रौश-कैपेली प्रमेय (Rouché–Capelli Theorem) के अनुसार रैखिक समीकरण निकाय `Ax = b` संगत (Consistent — कम से कम एक हल) कब होता है?",
+    "options_en": [
+      "rank(A) < rank([A | b])",
+      "det(A) = 0 strictly",
+      "b = 0 strictly",
+      "rank(A) = rank([A | b]) (Coefficient rank equals Augmented matrix rank)"
+    ],
+    "options_hi": [
+      "rank(A) < rank([A|b])",
+      "det(A) = 0",
+      "b = 0 अनिवार्य",
+      "rank(A) = rank([A | b]) (गुणांक आव्यूह और संवर्धित आव्यूह की रैंक बराबर हो)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "If `rank(A) == rank([A|b]) == n` (variables), unique solution; if `< n`, infinitely many solutions.",
+    "explanation_hi": "जब `rank(A) = rank([A|b])` हो तब निकाय संगत होता है; `rank(A) < rank([A|b])` होने पर कोई हल नहीं मिलता।",
+    "shortcut_en": "Key Concept: rank(A) = rank([A | b]) (Coefficient rank equals Augmented matrix rank).",
+    "shortcut_hi": "मुख्य बिंदु: rank(A) = rank([A | b]) (गुणांक आव्यूह और संवर्धित आव्यूह की रैंक बराबर हो)।",
+    "formula_text": "B.Sc. — Linear Algebra — System Ax=b Consistent Rank",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Calculus & Math",
+    "topic_name": "Divergence vs Curl Gradient Zero",
+    "difficulty": "moderate",
+    "question_en": "For ANY smooth twice-differentiable scalar field `φ(x, y, z)`, what does the vector calculus identity `curl(grad φ) = ∇ × (∇φ)` always equal?",
+    "question_hi": "किसी भी सुचारु अदिश क्षेत्र `φ` के प्रवणता सदिश का कर्ल `∇ × (∇φ)` सदैव किसके बराबर होता है?",
+    "options_en": [
+      "∇²φ (Laplacian)",
+      "1",
+      "0 (Zero vector — every conservative gradient field is irrotational)",
+      "2φ"
+    ],
+    "options_hi": [
+      "∇²φ",
+      "1",
+      "0 (शून्य सदिश — प्रत्येक ग्रेडिएंट क्षेत्र अघूर्णी होता है)",
+      "2φ"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Two classic null identities: `curl(grad φ) ≡ 0` and `div(curl F) ≡ 0`.",
+    "explanation_hi": "किसी अदिश क्षेत्र के ग्रेडिएंट का कर्ल सदैव शून्य सदिश (`∇ × ∇φ = 0`) होता है।",
+    "shortcut_en": "Key Concept: 0 (Zero vector — every conservative gradient field is irrotational).",
+    "shortcut_hi": "मुख्य बिंदु: 0 (शून्य सदिश — प्रत्येक ग्रेडिएंट क्षेत्र अघूर्णी होता है)।",
+    "formula_text": "B.Sc. — Calculus & Math — Divergence vs Curl Gradient Zero",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Linear Algebra",
+    "topic_name": "Cauchy-Schwarz Dot Product Bound",
+    "difficulty": "moderate",
+    "question_en": "In any real inner-product space `ℝⁿ`, what fundamental inequality bounds `|u · v|` cleanly in terms of norms `||u||` and `||v||`?",
+    "question_hi": "वास्तविक सदिश समष्टि `ℝⁿ` में `|u · v|` को सदिश मानकों `||u||` व `||v||` से बाँधने वाली प्रसिद्ध असमिका कौन सी है?",
+    "options_en": [
+      "Cauchy–Schwarz Inequality (`|u · v| <= ||u|| · ||v||`)",
+      "Triangle Equality (`|u·v| = ||u|| + ||v||`)",
+      "Fermat Little Inequality",
+      "Chebyshev Matrix Bound"
+    ],
+    "options_hi": [
+      "कॉशी-श्वार्ज़ असमिका (`|u · v| <= ||u|| · ||v||`)",
+      "त्रिभुज समता",
+      "फर्मा असमिका",
+      "चेबीशेव बंध"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Equality holds strictly when `u` and `v` are linearly dependent (parallel).",
+    "explanation_hi": "कॉशी-श्वार्ज़ असमिका `|u·v| <= ||u|| ||v||` सदिश कोण की परिभाषा `|cos θ| <= 1` सुनिश्चित करती है।",
+    "shortcut_en": "Key Concept: Cauchy–Schwarz Inequality (`|u · v| <= ||u|| · ||v||`).",
+    "shortcut_hi": "मुख्य बिंदु: कॉशी-श्वार्ज़ असमिका (`|u · v| <= ||u|| · ||v||`)।",
+    "formula_text": "B.Sc. — Linear Algebra — Cauchy-Schwarz Dot Product Bound",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Calculus & Math",
+    "topic_name": "Green Theorem Plane Integral",
+    "difficulty": "moderate",
+    "question_en": "In planar vector calculus, Green's Theorem converts a counterclockwise closed Line Integral `∮_C (P dx + Q dy)` into which Double Integral over enclosed region `D`?",
+    "question_hi": "समतल सदिश कलन में ग्रीन का प्रमेय बंद वक्र `C` के अनुदिश रेखा समाकल `∮_C (P dx + Q dy)` को क्षेत्र `D` पर किस द्वि-समाकल में बदलता है?",
+    "options_en": [
+      "∬_D (∂P/∂x + ∂Q/∂y) dA",
+      "∬_D (P · Q) dA",
+      "∬_D (∂P/∂y − ∂Q/∂x) dA",
+      "∬_D (∂Q/∂x − ∂P/∂y) dA"
+    ],
+    "options_hi": [
+      "∬ (∂P/∂x + ∂Q/∂y)",
+      "∬ P·Q",
+      "चिह्न उल्टा",
+      "∬_D (∂Q/∂x − ∂P/∂y) dA"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Green's Theorem is the 2D planar specialization of Stokes' Theorem relating circulation along boundary `C` to curl density inside `D`.",
+    "explanation_hi": "ग्रीन प्रमेय 2D में स्टोक प्रमेय का विशेष रूप है: `∮ (P dx + Q dy) = ∬ (∂Q/∂x − ∂P/∂y) dA`।",
+    "shortcut_en": "Key Concept: ∬_D (∂Q/∂x − ∂P/∂y) dA.",
+    "shortcut_hi": "मुख्य बिंदु: ∬_D (∂Q/∂x − ∂P/∂y) dA।",
+    "formula_text": "B.Sc. — Calculus & Math — Green Theorem Plane Integral",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Calculus & Math",
+    "topic_name": "Beta Gamma Relation Euler",
+    "difficulty": "moderate",
+    "question_en": "How does Euler's Beta Function `B(m, n) = ∫₀¹ x^(m-1)(1-x)^(n-1) dx` express directly in terms of Gamma functions?",
+    "question_hi": "ऑयलर के बीटा फलन `B(m, n)` और गामा फलन `Γ` के बीच सटीक मानक संबंध क्या है?",
+    "options_en": [
+      "B(m, n) = Γ(m + n) / (Γ(m) Γ(n))",
+      "B(m, n) = Γ(m) Γ(n) / Γ(m + n)",
+      "B(m, n) = Γ(m) · Γ(n)",
+      "B(m, n) = Γ(m − n)"
+    ],
+    "options_hi": [
+      "व्युत्क्रम सूत्र",
+      "B(m, n) = Γ(m) Γ(n) / Γ(m + n)",
+      "Γ(m)·Γ(n)",
+      "Γ(m−n)"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Substituting `m=1/2, n=1/2` gives `B(1/2, 1/2) = π = Γ(1/2)² / Γ(1)` => proving `Γ(1/2) = √π`.",
+    "explanation_hi": "`B(m, n) = Γ(m)Γ(n)/Γ(m+n)` से `m=n=1/2` रखने पर `Γ(1/2) = √π` सिद्ध होता है।",
+    "shortcut_en": "Key Concept: B(m, n) = Γ(m) Γ(n) / Γ(m + n).",
+    "shortcut_hi": "मुख्य बिंदु: B(m, n) = Γ(m) Γ(n) / Γ(m + n)।",
+    "formula_text": "B.Sc. — Calculus & Math — Beta Gamma Relation Euler",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Linear Algebra",
+    "topic_name": "Row Operations Determinant Sign",
+    "difficulty": "moderate",
+    "question_en": "In computing determinants via Gaussian elimination, swapping TWO rows of a matrix `A` alters `det(A)` by:",
+    "question_hi": "सारणिक निकालते समय आव्यूह की किन्हीं दो पंक्तियों को आपस में बदलने (Row Swap) पर सारणिक के मान में क्या परिवर्तन होता है?",
+    "options_en": [
+      "Zero change whatsoever",
+      "Doubles the determinant value",
+      "Multiplying the determinant by -1 (flips sign)",
+      "Turns determinant into 0 always"
+    ],
+    "options_hi": [
+      "कोई बदलाव नहीं",
+      "दोगुना हो जाता है",
+      "सारणिक का चिह्न पलट (-1 से गुणा) जाता है",
+      "शून्य हो जाता है"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Row swaps flip sign `×(-1)`, scaling one row by `k` scales `det` by `k`, and adding `c × Row_i` to `Row_j` leaves `det` unchanged.",
+    "explanation_hi": "दो पंक्तियाँ आपस में बदलने पर सारणिक का चिह्न बदल जाता है, जबकि एक पंक्ति का गुणज दूसरी में जोड़ने पर मान अपरिवर्तित रहता है।",
+    "shortcut_en": "Key Concept: Multiplying the determinant by -1 (flips sign).",
+    "shortcut_hi": "मुख्य बिंदु: सारणिक का चिह्न पलट (-1 से गुणा) जाता है।",
+    "formula_text": "B.Sc. — Linear Algebra — Row Operations Determinant Sign",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Calculus & Math",
+    "topic_name": "Directional Derivative Gradient Max",
+    "difficulty": "moderate",
+    "question_en": "At any point `(x, y, z)` on a differentiable temperature field `T(x, y, z)`, in which direction does `T` increase MOST rapidly?",
+    "question_hi": "किसी अवकलनीय अदिश क्षेत्र `T(x, y, z)` में किस दिशा में बढ़ने पर तापमान में वृद्धि की दर अधिकतम (Maximum directional derivative) होती है?",
+    "options_en": [
+      "Along the Gradient Vector `∇T` (at maximum rate `||∇T||`)",
+      "Perpendicular to `∇T` along contour level surfaces",
+      "Opposite `-∇T` (steepest descent)",
+      "Strict x-axis direction always"
+    ],
+    "options_hi": [
+      "ग्रेडिएंट सदिश `∇T` की दिशा में (अधिकतम दर `||∇T||`)",
+      "`∇T` के लंबवत",
+      "`-∇T` दिशा में",
+      "केवल x-अक्ष"
+    ],
+    "correct_option": 0,
+    "explanation_en": "`D_u T = ∇T · u = ||∇T|| cos θ` peaks when `θ = 0°` (aligned with `∇T`).",
+    "explanation_hi": "ग्रेडिएंट `∇T` की दिशा में `cos θ = 1` होने से परिवर्तन की दर अधिकतम `||∇T||` होती है।",
+    "shortcut_en": "Key Concept: Along the Gradient Vector `∇T` (at maximum rate `||∇T||`).",
+    "shortcut_hi": "मुख्य बिंदु: ग्रेडिएंट सदिश `∇T` की दिशा में (अधिकतम दर `||∇T||`)।",
+    "formula_text": "B.Sc. — Calculus & Math — Directional Derivative Gradient Max",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Calculus & Math",
+    "topic_name": "Taylor Convergence Alternating Series",
+    "difficulty": "moderate",
+    "question_en": "By the Leibniz Alternating Series Test, does the infinite Alternating Harmonic Series `1 − 1/2 + 1/3 − 1/4 + ...` converge or diverge (unlike positive `Σ 1/n`)?",
+    "question_hi": "लाइबनिज़ एकांतर श्रेणी परीक्षण के अनुसार अनंत एकांतर हरात्मक श्रेणी `1 − 1/2 + 1/3 − 1/4 + ...` अभिसारी है या अपसारी?",
+    "options_en": [
+      "Diverges to +Infinity (like positive Harmonic series)",
+      "Oscillates wildly between +1 and -1",
+      "Converges strictly to 0",
+      "Conditionally Convergent (converges precisely to `ln 2`)"
+    ],
+    "options_hi": [
+      "+∞ पर अपसारी",
+      "+1 व -1 में दोलन",
+      "0 पर अभिसारी",
+      "सशर्त अभिसारी (Conditionally Convergent — इसका योग `ln 2` होता है)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Terms decrease monotonically (`1/n >= 1/(n+1)`) and tend to 0, converging conditionally to `ln 2` even though `Σ|a_n|` diverges.",
+    "explanation_hi": "एकांतर चिह्न व घटते पदों के 0 की ओर जाने से यह श्रेणी `ln 2` पर अभिसारी होती है, यद्यपि निरपेक्ष मानों की श्रेणी अपसारी है।",
+    "shortcut_en": "Key Concept: Conditionally Convergent (converges precisely to `ln 2`).",
+    "shortcut_hi": "मुख्य बिंदु: सशर्त अभिसारी (Conditionally Convergent — इसका योग `ln 2` होता है)।",
+    "formula_text": "B.Sc. — Calculus & Math — Taylor Convergence Alternating Series",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Calculus & Math",
+    "topic_name": "Gauss Divergence Surface Flux",
+    "difficulty": "hard",
+    "question_en": "Gauss's Divergence Theorem relates the outward surface flux `∬_S F · dS` across a closed smooth boundary `S` of solid volume `V` to:",
+    "question_hi": "गॉस का डाइवर्जेंस प्रमेय बंद पृष्ठ `S` से गुजरने वाले कुल सदिश फ्लक्स `∬_S F · dS` को आयतन `V` के किस त्रि-समाकल से जोड़ता है?",
+    "options_en": [
+      "∭_V (∇ · F) dV (Triple Volume Integral of Divergence)",
+      "∭_V (∇ × F) dV",
+      "∮_C F · dr",
+      "0 always unless F is constant"
+    ],
+    "options_hi": [
+      "∭_V (∇ · F) dV (डाइवर्जेंस का आयतन समाकल)",
+      "कर्ल का आयतन समाकल",
+      "रेखा समाकल",
+      "सदैव 0"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Outward net flux through closed boundary `S` equals sum of microscopic sources/sinks (`∇ · F`) inside volume `V`.",
+    "explanation_hi": "गॉस प्रमेय बंद सतह से निकलने वाले कुल फ्लक्स को भीतर के आयतन डाइवर्जेंस के त्रि-समाकल के बराबर सिद्ध करता है।",
+    "shortcut_en": "Key Concept: ∭_V (∇ · F) dV (Triple Volume Integral of Divergence).",
+    "shortcut_hi": "मुख्य बिंदु: ∭_V (∇ · F) dV (डाइवर्जेंस का आयतन समाकल)।",
+    "formula_text": "B.Sc. — Calculus & Math — Gauss Divergence Surface Flux",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Linear Algebra",
+    "topic_name": "Gram-Schmidt Orthonormal Process",
+    "difficulty": "hard",
+    "question_en": "Given any linearly independent basis `{v₁, v₂, ..., v_k}` spanning a subspace, what systematic algorithm transforms it into an Orthonormal basis `{q₁, q₂, ..., q_k}` (enabling `A = QR` factorization)?",
+    "question_hi": "किसी रैखिकतः स्वतंत्र आधार समुच्चय को क्रमशः लंब-इकाई (Orthonormal) आधार में बदलने (तथा `A = QR` गुणनखंडन हेतु) कौन सी मानक विधि प्रयुक्त होती है?",
+    "options_en": [
+      "Cramer Determinant Division",
+      "Gram–Schmidt Orthogonalization Process",
+      "Gauss–Seidel Iterative Relaxation",
+      "Runge–Kutta RK4 Stepping"
+    ],
+    "options_hi": [
+      "क्रैमर नियम",
+      "ग्राम-श्मिट लांबिकरण प्रक्रिया (Gram–Schmidt Process)",
+      "गॉस-सीडल विधि",
+      "रंगे-कुट्टा विधि"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Each `u_k` subtracts its orthogonal projections onto previous `u₁..u_{k-1}`, then normalizes to length 1 (`q_k = u_k / ||u_k||`).",
+    "explanation_hi": "ग्राम-श्मिट प्रक्रिया पिछले सदिशों पर प्रक्षेप (Projection) घटाकर लंब-इकाई आधार (QR अपघटन का आधार) बनाती है।",
+    "shortcut_en": "Key Concept: Gram–Schmidt Orthogonalization Process.",
+    "shortcut_hi": "मुख्य बिंदु: ग्राम-श्मिट लांबिकरण प्रक्रिया (Gram–Schmidt Process)।",
+    "formula_text": "B.Sc. — Linear Algebra — Gram-Schmidt Orthonormal Process",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Calculus & Math",
+    "topic_name": "Fourier Half Range Cosine Series",
+    "difficulty": "hard",
+    "question_en": "Extending an arbitrary function on `[0, L]` as an EVEN periodic function across `[-L, L]` creates a Half-Range Fourier Cosine Series retaining ONLY:",
+    "question_hi": "`[0, L]` अंतराल पर किसी फलन के सम आवर्ती विस्तार से बनी अर्ध-परास फूरिये कोज्या श्रेणी (Half-Range Cosine Series) में कौन से गुणांक शेष रहते हैं?",
+    "options_en": [
+      "Only `b_n sin(nπx/L)` terms",
+      "Strictly odd `n` powers exclusively",
+      "`a₀` and `a_n cos(nπx/L)` terms (ALL sine coefficients `b_n = 0`)",
+      "Imaginary hyperbolic `sinh` terms only"
+    ],
+    "options_hi": [
+      "केवल `b_n sin(...)` पद",
+      "केवल विषम n",
+      "केवल `a₀` और `a_n cos(nπx/L)` पद (सभी ज्या गुणांक `b_n = 0`)",
+      "केवल `sinh`"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Even extensions preserve cosine symmetry so products with odd `sin(nπx/L)` integrate symmetrically to `b_n = 0`.",
+    "explanation_hi": "सम फलन विस्तार में विषम साइन पदों का गुणनफल सममित अंतराल पर समाकलित होकर `b_n = 0` बना देता है।",
+    "shortcut_en": "Key Concept: `a₀` and `a_n cos(nπx/L)` terms (ALL sine coefficients `b_n = 0`).",
+    "shortcut_hi": "मुख्य बिंदु: केवल `a₀` और `a_n cos(nπx/L)` पद (सभी ज्या गुणांक `b_n = 0`)।",
+    "formula_text": "B.Sc. — Calculus & Math — Fourier Half Range Cosine Series",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Linear Algebra",
+    "topic_name": "Symmetric Positive Definite Criterion",
+    "difficulty": "hard",
+    "question_en": "Under Sylvester's Criterion, a real symmetric `n×n` matrix `A` is strictly Positive Definite (`x^T A x > 0` for all `x ≠ 0`) IF AND ONLY IF:",
+    "question_hi": "सिल्वेस्टर कसौटी (Sylvester's Criterion) के अनुसार एक वास्तविक सममित आव्यूह `A` धनात्मक निश्चित (Positive Definite) कब होता है?",
+    "options_en": [
+      "Its trace equals 0",
+      "At least one eigenvalue is negative",
+      "Every entry outside diagonal equals 0 strictly",
+      "ALL leading principal minors (`Δ₁, Δ₂, ..., Δ_n`) are strictly positive (`> 0`)"
+    ],
+    "options_hi": [
+      "ट्रेस 0 हो",
+      "एक आइगेन मान ऋणात्मक हो",
+      "विकर्ण से बाहर 0 हो",
+      "सभी अग्रणी मुख्य उप-सारणिक (`Δ₁, Δ₂, ..., Δ_n`) कड़ाई से धनात्मक (`> 0`) हों"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Equivalently, every eigenvalue `λ_i > 0`, crucial in multivariable Hessian minimum tests and Cholesky decomposition `A = L L^T`.",
+    "explanation_hi": "सभी अग्रणी मुख्य उप-सारणिक `> 0` होने (या सभी आइगेन मान `> 0`) पर आव्यूह Positive Definite कहलाता है।",
+    "shortcut_en": "Key Concept: ALL leading principal minors (`Δ₁, Δ₂, ..., Δ_n`) are strictly positive (`> 0`).",
+    "shortcut_hi": "मुख्य बिंदु: सभी अग्रणी मुख्य उप-सारणिक (`Δ₁, Δ₂, ..., Δ_n`) कड़ाई से धनात्मक (`> 0`) हों।",
+    "formula_text": "B.Sc. — Linear Algebra — Symmetric Positive Definite Criterion",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Calculus & Math",
+    "topic_name": "Cauchy-Riemann Analytic Conditions",
+    "difficulty": "hard",
+    "question_en": "In complex analysis, a differentiable complex function `f(z) = u(x, y) + i v(x, y)` satisfies the Cauchy–Riemann (C-R) equations on a domain `D` when:",
+    "question_hi": "सम्मिश्र विश्लेषण (Complex Analysis) में फलन `f(z) = u + iv` के वैश्लेषिक (Analytic) होने हेतु कॉशी-रीमान (Cauchy-Riemann) समीकरण क्या हैं?",
+    "options_en": [
+      "∂u/∂x = −∂v/∂y and ∂u/∂y = ∂v/∂x",
+      "∂u/∂x = ∂v/∂y  and  ∂u/∂y = −∂v/∂x",
+      "∂u/∂x = ∂u/∂y and ∂v/∂x = ∂v/∂y",
+      "u² + v² = 1 everywhere"
+    ],
+    "options_hi": [
+      "∂u/∂x = −∂v/∂y",
+      "∂u/∂x = ∂v/∂y  तथा  ∂u/∂y = −∂v/∂x",
+      "∂u/∂x = ∂u/∂y",
+      "u² + v² = 1"
+    ],
+    "correct_option": 1,
+    "explanation_en": "C-R equations ensure directional complex limits agree identically along real & imaginary axes (and imply both `u` and `v` are harmonic: `∇²u = 0`).",
+    "explanation_hi": "`u_x = v_y` तथा `u_y = −v_x` कॉशी-रीमान समीकरण हैं जो सम्मिश्र अवकलनीयता की मूल शर्त हैं।",
+    "shortcut_en": "Key Concept: ∂u/∂x = ∂v/∂y  and  ∂u/∂y = −∂v/∂x.",
+    "shortcut_hi": "मुख्य बिंदु: ∂u/∂x = ∂v/∂y  तथा  ∂u/∂y = −∂v/∂x।",
+    "formula_text": "B.Sc. — Calculus & Math — Cauchy-Riemann Analytic Conditions",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Calculus & Math",
+    "topic_name": "Lagrange Multipliers Gradient Parallel",
+    "difficulty": "hard",
+    "question_en": "Using the Method of Lagrange Multipliers to maximize/minimize `f(x, y, z)` subject to equality constraint `g(x, y, z) = c`, optimality requires:",
+    "question_hi": "लैग्रेंज गुणक (Lagrange Multipliers) विधि द्वारा प्रतिबंध `g(x, y, z) = c` के अंतर्गत `f(x, y, z)` का चरम मान ज्ञात करने की शर्त क्या है?",
+    "options_en": [
+      "∇f = λ ∇g (Gradients must be parallel at critical points)",
+      "∇f · ∇g = 0 strictly",
+      "∇²f = g always",
+      "λ = 0 necessarily"
+    ],
+    "options_hi": [
+      "∇f = λ ∇g (ग्रेडिएंट सदिश समानांतर होने चाहिए)",
+      "∇f · ∇g = 0",
+      "∇²f = g",
+      "λ = 0 अनिवार्य"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Tangent contour surface of `f` cannot drop/climb along `g = c` only when their normal gradient vectors align (`∇f = λ∇g`).",
+    "explanation_hi": "समतल `g = c` पर `f` का चरम बिंदु वहीं मिलता है जहाँ दोनों के ग्रेडिएंट सदिश समानांतर (`∇f = λ∇g`) हों।",
+    "shortcut_en": "Key Concept: ∇f = λ ∇g (Gradients must be parallel at critical points).",
+    "shortcut_hi": "मुख्य बिंदु: ∇f = λ ∇g (ग्रेडिएंट सदिश समानांतर होने चाहिए)।",
+    "formula_text": "B.Sc. — Calculus & Math — Lagrange Multipliers Gradient Parallel",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Linear Algebra",
+    "topic_name": "SVD Singular Value Matrix Size",
+    "difficulty": "hard",
+    "question_en": "What makes Singular Value Decomposition (`A = U Σ V^T`) far more general than Diagonalization (`A = P D P⁻¹`) in numerical linear algebra?",
+    "question_hi": "संख्यात्मक रैखिक बीजगणित में सिंगुलर वैल्यू अपघटन (SVD `A = U Σ V^T`) सामान्य विकर्णीकरण से अधिक व्यापक क्यों है?",
+    "options_en": [
+      "SVD executes solely over prime square matrices",
+      "Diagonalization applies to rectangular arrays directly",
+      "SVD exists for EVERY real/complex matrix `A` (even rectangular `m×n` and singular matrices), whereas only square matrices with full eigenbases diagonalize",
+      "SVD ignores orthogonal vectors completely"
+    ],
+    "options_hi": [
+      "केवल अभाज्य वर्ग आव्यूह पर",
+      "विकर्णीकरण आयताकार पर भी",
+      "SVD किसी भी `m×n` आयताकार या अव्युत्क्रमणीय आव्यूह के लिए भी सदैव अस्तित्व में रहता है",
+      "लांबिक सदिश छोड़ता है"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Right/left singular vectors in `V` & `U` are orthonormal, and non-zero singular values `σ_i` equal `√(eigenvalues of A^T A)`.",
+    "explanation_hi": "SVD किसी भी आकार के आव्यूह पर लागू होता है और `U, V` लांबिक आव्यूह तथा `σ_i = √λ(A^T A)` वास्तविक धनात्मक सिंगुलर मान होते हैं।",
+    "shortcut_en": "Key Concept: SVD exists for EVERY real/complex matrix `A` (even rectangular `m×n` and singular matrices), whereas only square matrices with full eigenbases diagonalize.",
+    "shortcut_hi": "मुख्य बिंदु: SVD किसी भी `m×n` आयताकार या अव्युत्क्रमणीय आव्यूह के लिए भी सदैव अस्तित्व में रहता है।",
+    "formula_text": "B.Sc. — Linear Algebra — SVD Singular Value Matrix Size",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Calculus & Math",
+    "topic_name": "Residue Theorem Contour Integral",
+    "difficulty": "hard",
+    "question_en": "By Cauchy's Residue Theorem, if `f(z)` is analytic inside and on a positively oriented simple closed curve `C` except for isolated poles inside `C`, then `∮_C f(z) dz` equals:",
+    "question_hi": "कॉशी के अवशेष प्रमेय (Cauchy's Residue Theorem) के अनुसार बंद वक्र `C` के भीतर स्थित पृथक ध्रुवों (Poles) पर `∮_C f(z) dz` का मान क्या होता है?",
+    "options_en": [
+      "0 always regardless of poles",
+      "π × Product of all poles",
+      "2π × Residue outside C",
+      "2πi × (Sum of Residues of f at poles strictly inside C)"
+    ],
+    "options_hi": [
+      "सदैव 0",
+      "π × ध्रुव गुणनफल",
+      "बाहर के ध्रुव",
+      "2πi × (`C` के भीतर स्थित सभी ध्रुवों के अवशेषों का योग)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Residue theorem reduces intricate real improper & trigonometric integrals cleanly to computing coefficients of `(z − z₀)⁻¹`.",
+    "explanation_hi": "अवशेष प्रमेय से बंद मार्ग `C` के भीतर मौजूद सभी सिंगुलैरिटीज़ के `Res(z_k)` के योग में `2πi` से गुणा करके समाकल निकलता है।",
+    "shortcut_en": "Key Concept: 2πi × (Sum of Residues of f at poles strictly inside C).",
+    "shortcut_hi": "मुख्य बिंदु: 2πi × (`C` के भीतर स्थित सभी ध्रुवों के अवशेषों का योग)।",
+    "formula_text": "B.Sc. — Calculus & Math — Residue Theorem Contour Integral",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Calculus & Math",
+    "topic_name": "Dirac Delta Sifting Property",
+    "difficulty": "hard",
+    "question_en": "In mathematical physics and signal processing, what is the integral result of the Dirac Delta \"Sifting Property\" `∫_{-∞}^{∞} f(t) δ(t − t₀) dt` for continuous `f`?",
+    "question_hi": "गणितीय भौतिकी व सिग्नल प्रोसेसिंग में डिराक डेल्टा फलन के सिफ्टिंग गुण `∫_{-∞}^{∞} f(t) δ(t − t₀) dt` का मान क्या होता है?",
+    "options_en": [
+      "0",
+      "f(t₀)",
+      "f'(t₀)",
+      "∫ f(t) dt"
+    ],
+    "options_hi": [
+      "0",
+      "f(t₀)",
+      "f'(t₀)",
+      "∫ f(t) dt"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Since `δ(t − t₀)` concentrates unit area 1 solely at `t = t₀`, integrating extracts the exact point sample `f(t₀)`.",
+    "explanation_hi": "डिराक डेल्टा केवल `t = t₀` बिंदु पर इकाई आवेग रखता है, अतः समाकलन सीधे उस बिंदु का मान `f(t₀)` निकाल देता है।",
+    "shortcut_en": "Key Concept: f(t₀).",
+    "shortcut_hi": "मुख्य बिंदु: f(t₀)।",
+    "formula_text": "B.Sc. — Calculus & Math — Dirac Delta Sifting Property",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core",
+    "subject_name": "University NEP-2020 Core",
+    "chapter_name": "B.Sc. — Linear Algebra",
+    "topic_name": "Spectral Radius Convergence Iterative",
+    "difficulty": "hard",
+    "question_en": "In solving `x^(k+1) = T x^(k) + c` via Jacobi or Gauss–Seidel iteration, the scheme converges for ANY initial guess `x^(0)` IF AND ONLY IF the Spectral Radius `ρ(T)` (largest `|λ_i|`) satisfies:",
+    "question_hi": "रैखिक समीकरण हल करने की जैकोबी या गॉस-सीडल पुनरावृत्ति विधि `x^(k+1) = T x^(k) + c` किसी भी प्रारंभिक अनुमान के लिए तभी अभिसरित (Converge) होती है जब आव्यूह `T` की स्पेक्ट्रल त्रिज्या `ρ(T)` हो:",
+    "options_en": [
+      "ρ(T) < 1 (Strictly less than 1)",
+      "ρ(T) > 1 strictly",
+      "ρ(T) = 2",
+      "det(T) = 1"
+    ],
+    "options_hi": [
+      "ρ(T) < 1 (कड़ाई से 1 से कम)",
+      "ρ(T) > 1",
+      "ρ(T) = 2",
+      "det(T) = 1"
+    ],
+    "correct_option": 0,
+    "explanation_en": "As `k → ∞`, `T^k → 0` iff all eigenvalues of iteration matrix `T` lie strictly inside the unit disk (`|λ| < 1`).",
+    "explanation_hi": "`T^k → 0` होने की आवश्यक व पर्याप्त शर्त है कि अधिकतम निरपेक्ष आइगेन मान `ρ(T) < 1` हो।",
+    "shortcut_en": "Key Concept: ρ(T) < 1 (Strictly less than 1).",
+    "shortcut_hi": "मुख्य बिंदु: ρ(T) < 1 (कड़ाई से 1 से कम)।",
+    "formula_text": "B.Sc. — Linear Algebra — Spectral Radius Convergence Iterative",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "jee-main",
+      "gate-2026"
+    ]
+  }
+]
