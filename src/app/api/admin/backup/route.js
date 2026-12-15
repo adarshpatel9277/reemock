@@ -67,14 +67,6 @@ export async function GET(request) {
       output.mock_tests = testsRes.data ?? [];
     }
 
-    if (dataset === 'materials' || dataset === 'all') {
-      const matRes = await db
-        .from('pyq_materials')
-        .select('*')
-        .order('created_at', { ascending: false });
-      output.pyq_materials = matRes.data ?? [];
-    }
-
     await logAdminAction(db, {
       actorId: auth.user.id,
       actorRole: auth.normalizedRole,
@@ -89,9 +81,7 @@ export async function GET(request) {
           ? output.exams
           : dataset === 'questions'
             ? output.questions
-            : dataset === 'tests'
-              ? output.mock_tests
-              : output.pyq_materials;
+            : output.mock_tests;
 
       const csvBody = toCsv(targetArray);
       return new NextResponse(csvBody, {

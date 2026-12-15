@@ -3,7 +3,6 @@ import {
   BookOpen,
   Database,
   Download,
-  FileText,
   FolderTree,
 } from 'lucide-react';
 import { createClient, getCachedUserProfile } from '@/lib/supabase/server';
@@ -20,11 +19,10 @@ export default async function AdminBackupPage() {
   const supabase = await createClient();
   const db = hasServiceRoleKey() ? createAdminClient() : supabase;
 
-  const [exRes, qRes, tRes, mRes] = await Promise.all([
+  const [exRes, qRes, tRes] = await Promise.all([
     db.from('exams').select('id', { count: 'exact', head: true }),
     db.from('questions').select('id', { count: 'exact', head: true }),
     db.from('mock_tests').select('id', { count: 'exact', head: true }),
-    db.from('pyq_materials').select('id', { count: 'exact', head: true }),
   ]);
 
   const cards = [
@@ -46,18 +44,10 @@ export default async function AdminBackupPage() {
     },
     {
       dataset: 'tests',
-      title: 'Mock Tests Configuration',
+      title: 'Mock Tests & PYQ Papers',
       count: tRes.count ?? 0,
-      desc: 'Published & draft test settings, marking schemes, cutoffs & schedules.',
+      desc: 'Published & draft tests, PYQ papers, marking schemes, cutoffs & schedules.',
       Icon: BookOpen,
-      supportsCsv: true,
-    },
-    {
-      dataset: 'materials',
-      title: 'PYQs & Study Materials',
-      count: mRes.count ?? 0,
-      desc: 'Uploaded PYQ PDFs, formula sheets, revision notes & metadata.',
-      Icon: FileText,
       supportsCsv: true,
     },
   ];
@@ -72,7 +62,7 @@ export default async function AdminBackupPage() {
           </h1>
           <p className="mt-1 text-sm text-slate-600">
             Download full snapshots of Exams, Questions with multi-exam
-            mappings, Tests, and Study Materials in JSON or CSV format.
+            mappings, and Tests in JSON or CSV format.
           </p>
         </div>
 

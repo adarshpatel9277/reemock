@@ -396,14 +396,14 @@ export default function ExplorerModeView({
                 Previous Year Question Papers
               </h2>
               <p className="text-xs text-slate-600">
-                Tap a year below to attempt official PYQs in Fullscreen CBT mode or view protected PDFs.
+                Tap a year below to attempt official Previous Year Question Papers directly in Fullscreen CBT mode.
               </p>
             </div>
             <Link
               href="/pyq"
               className="inline-flex items-center gap-1.5 text-xs font-bold text-[#FF6B00] hover:underline"
             >
-              <span>Full PYQ &amp; Formula Library</span>
+              <span>Full PYQ Library</span>
               <ArrowRight className="h-3.5 w-3.5" />
             </Link>
           </div>
@@ -500,25 +500,13 @@ export default function ExplorerModeView({
                   </div>
 
                   <div className="mt-4 flex flex-col gap-2">
-                    {card.mockId && (
-                      <Link
-                        href={`/test/${card.mockId}`}
-                        className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#FF6B00] px-4 py-2.5 text-xs font-bold text-white transition hover:bg-[#EA580C]"
-                      >
-                        <Play className="h-3.5 w-3.5" />
-                        <span>Attempt as CBT Mock →</span>
-                      </Link>
-                    )}
-
-                    {card.pdfMaterialId && (
-                      <Link
-                        href={`/pyq/view/${card.pdfMaterialId}`}
-                        className="inline-flex items-center justify-center gap-2 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-4 py-2 text-xs font-bold text-[#0E1324] transition hover:border-[#0E1324] hover:bg-white"
-                      >
-                        <FileText className="h-3.5 w-3.5 text-[#FF6B00]" />
-                        <span>View Protected PDF</span>
-                      </Link>
-                    )}
+                    <Link
+                      href={card.mockId ? `/test/${card.mockId}` : practiceHref}
+                      className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#FF6B00] px-4 py-2.5 text-xs font-bold text-white transition hover:bg-[#EA580C]"
+                    >
+                      <Play className="h-3.5 w-3.5" />
+                      <span>Attempt as CBT Mock →</span>
+                    </Link>
                   </div>
                 </div>
               ))}

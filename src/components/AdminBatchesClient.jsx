@@ -35,7 +35,7 @@ function getDefaultFeaturesInput(list) {
   }
   return [
     'Full-length bilingual mock tests (EN & HI)',
-    'All chapter-wise PYQ PDFs & formula sheets',
+    'All year-wise question-based PYQ CBT papers',
     'All-India rank, percentile & weak-section analytics',
   ];
 }

@@ -230,9 +230,9 @@ export default async function AdminOverviewPage({ searchParams }) {
     },
     {
       href: '/admin/pyqs',
-      title: 'PYQs & Study Notes',
-      desc: 'Upload verified official PYQs, formula sheets, and revision PDFs with stage filters.',
-      iconName: 'FileUp',
+      title: 'Question-Based PYQs',
+      desc: 'Tag and manage Year-Wise Previous Year Question CBT papers.',
+      iconName: 'FileText',
       accent: 'text-blue-600',
     },
     {

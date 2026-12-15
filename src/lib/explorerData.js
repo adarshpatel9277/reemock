@@ -36,7 +36,6 @@ function emptyCompetitiveData() {
     subjects: [],
     mocks: [],
     pyqMocks: [],
-    pyqMaterials: [],
     questionCountMap: new Map(),
     slotsIndex: {},
   };
@@ -50,7 +49,6 @@ function emptyUniversityData() {
     theoryQuestions: [],
     mocks: [],
     pyqMocks: [],
-    pyqMaterials: [],
     questionCountMap: new Map(),
     slotsIndex: {},
   };
@@ -101,7 +99,7 @@ export async function getCompetitiveExplorerData(passedDb = null) {
   if (!db) return emptyCompetitiveData();
 
   try {
-    const [catSettled, examSettled, subjSettled, mocksSettled, pyqSettled] =
+    const [catSettled, examSettled, subjSettled, mocksSettled] =
       await Promise.allSettled([
         withTimeout(
           db
@@ -131,17 +129,6 @@ export async function getCompetitiveExplorerData(passedDb = null) {
           { data: [], error: null }
         ),
         fetchMocksSafely(db, { isUniversity: false }),
-        withTimeout(
-          db
-            .from('pyq_materials')
-            .select(
-              'id, exam_id, batch_id, title, year, shift, subject, pdf_url, is_free, chapter_name, material_type, stage, authenticity'
-            )
-            .eq('material_type', 'pyq')
-            .order('year', { ascending: false }),
-          8000,
-          { data: [], error: null }
-        ),
       ]);
 
     const categories =
@@ -159,10 +146,6 @@ export async function getCompetitiveExplorerData(passedDb = null) {
     const allMocks =
       mocksSettled.status === 'fulfilled' && Array.isArray(mocksSettled.value)
         ? mocksSettled.value
-        : [];
-    const pyqMaterials =
-      pyqSettled.status === 'fulfilled' && !pyqSettled.value?.error
-        ? pyqSettled.value?.data ?? []
         : [];
 
     const questionCountMap = buildCountMapFromEmbeddedMocks(allMocks);
@@ -188,7 +171,6 @@ export async function getCompetitiveExplorerData(passedDb = null) {
       subjects,
       mocks,
       pyqMocks,
-      pyqMaterials,
       questionCountMap,
       slotsIndex,
     };
@@ -208,7 +190,6 @@ export async function getUniversityExplorerData(passedDb = null) {
       subjSettled,
       theorySettled,
       mocksSettled,
-      pyqSettled,
     ] = await Promise.allSettled([
       withTimeout(
         db
@@ -246,17 +227,6 @@ export async function getUniversityExplorerData(passedDb = null) {
         { data: [], error: null }
       ),
       fetchMocksSafely(db, { isUniversity: true }),
-      withTimeout(
-        db
-          .from('pyq_materials')
-          .select(
-            'id, exam_id, batch_id, title, year, shift, subject, pdf_url, is_free, chapter_name, material_type, stage, authenticity'
-          )
-          .eq('material_type', 'pyq')
-          .order('year', { ascending: false }),
-        8000,
-        { data: [], error: null }
-      ),
     ]);
 
     const courses =
@@ -279,10 +249,6 @@ export async function getUniversityExplorerData(passedDb = null) {
       mocksSettled.status === 'fulfilled' && Array.isArray(mocksSettled.value)
         ? mocksSettled.value
         : [];
-    const pyqMaterials =
-      pyqSettled.status === 'fulfilled' && !pyqSettled.value?.error
-        ? pyqSettled.value?.data ?? []
-        : [];
 
     const questionCountMap = buildCountMapFromEmbeddedMocks(allMocks);
     const enrichedMocks = allMocks.map((m) => {
@@ -304,7 +270,6 @@ export async function getUniversityExplorerData(passedDb = null) {
       theoryQuestions,
       mocks,
       pyqMocks,
-      pyqMaterials,
       questionCountMap,
       slotsIndex,
     };
@@ -314,122 +279,34 @@ export async function getUniversityExplorerData(passedDb = null) {
 }
 
 /**
- * Matches university semester PYQ materials via normalized stage prefix (e.g. "BCA Sem 2").
- */
-export function matchUniversityMaterialsForSemester(
-  pyqMaterials = [],
-  courseRow = null,
-  semRow = null
-) {
-  if (!courseRow || !semRow) return [];
-  const courseCode = String(courseRow.short_code || courseRow.slug || '')
-    .replace(/[^a-z0-9]/gi, '')
-    .toUpperCase();
-  const targetPrefix = `${courseCode} SEM ${semRow.semester_number}`;
-  return (pyqMaterials ?? []).filter((m) => {
-    const normalizedStage = String(m.stage || '')
-      .replace(/[^a-z0-9 ]/gi, '')
-      .replace(/\s+/g, ' ')
-      .trim()
-      .toUpperCase();
-    return normalizedStage.includes(targetPrefix);
-  });
-}
-
-/**
- * Pairs playable PYQ CBT mocks with matching PYQ PDF materials into unified cards.
+ * Converts question-based PYQ mock tests into unified year-wise CBT cards.
  */
 export function buildPyqCards({
   pyqMocks = [],
-  pyqMaterials = [],
   questionCountMap = new Map(),
   fallbackSubjectLabel = '',
 }) {
-  const usedMaterialIds = new Set();
-  const cards = [];
+  return (pyqMocks ?? [])
+    .map((mock) => {
+      const qCount =
+        typeof mock.questionCount === 'number'
+          ? mock.questionCount
+          : questionCountMap.get(mock.id) ?? 0;
 
-  const norm = (val) =>
-    String(val || '')
-      .toLowerCase()
-      .replace(/[^a-z0-9 ]/g, ' ')
-      .replace(/\s+/g, ' ')
-      .trim();
-
-  for (const mock of pyqMocks) {
-    const mockYear = Number(mock.year) || null;
-    const mockShiftNorm = norm(mock.shift);
-    const mockSubjNorm = norm(mock.subject_name);
-    const mockTitleNorm = norm(mock.title);
-
-    const matchedMat = (pyqMaterials ?? []).find((mat) => {
-      if (usedMaterialIds.has(mat.id)) return false;
-      const matYear = Number(mat.year) || null;
-      if (mockYear && matYear && mockYear !== matYear) return false;
-      const matShiftNorm = norm(mat.shift);
-      const matSubjNorm = norm(mat.subject);
-      const matTitleNorm = norm(mat.title);
-      if (mockShiftNorm && matShiftNorm && mockShiftNorm === matShiftNorm) {
-        return true;
-      }
-      if (
-        mockSubjNorm &&
-        matSubjNorm &&
-        (matSubjNorm.includes(mockSubjNorm) || mockSubjNorm.includes(matSubjNorm))
-      ) {
-        return true;
-      }
-      return Boolean(matTitleNorm && mockTitleNorm && matTitleNorm === mockTitleNorm);
-    });
-
-    if (matchedMat) usedMaterialIds.add(matchedMat.id);
-
-    const qCount =
-      typeof mock.questionCount === 'number'
-        ? mock.questionCount
-        : questionCountMap.get(mock.id) ?? 0;
-    const hasPdf = Boolean(matchedMat?.pdf_url && String(matchedMat.pdf_url).trim());
-
-    cards.push({
-      key: `mock-${mock.id}`,
-      title: mock.title || matchedMat?.title || 'Previous Year Question Paper',
-      year: mockYear || Number(matchedMat?.year) || null,
-      shiftOrSubject:
-        mock.shift ||
-        mock.subject_name ||
-        matchedMat?.shift ||
-        matchedMat?.subject ||
-        fallbackSubjectLabel,
-      stageOrTag: matchedMat?.stage || 'Official PYQ Paper',
-      questionCount: qCount,
-      durationMinutes: Number(mock.duration_minutes) || 60,
-      positiveMarks: Number(mock.positive_marks ?? 1),
-      negativeMarks: Number(mock.negative_marks ?? 0),
-      mockId: mock.id,
-      pdfMaterialId: hasPdf ? matchedMat.id : null,
-      isFree: mock.is_free !== false,
-    });
-  }
-
-  for (const mat of pyqMaterials ?? []) {
-    if (usedMaterialIds.has(mat.id)) continue;
-    const hasPdf = Boolean(mat.pdf_url && String(mat.pdf_url).trim());
-    if (!hasPdf) continue;
-
-    cards.push({
-      key: `mat-${mat.id}`,
-      title: mat.title || 'Previous Year Paper PDF',
-      year: Number(mat.year) || null,
-      shiftOrSubject: mat.shift || mat.subject || fallbackSubjectLabel,
-      stageOrTag: mat.stage || 'Official PYQ PDF',
-      questionCount: 0,
-      durationMinutes: null,
-      positiveMarks: null,
-      negativeMarks: null,
-      mockId: null,
-      pdfMaterialId: mat.id,
-      isFree: mat.is_free !== false,
-    });
-  }
-
-  return cards.sort((a, b) => Number(b.year || 0) - Number(a.year || 0));
+      return {
+        key: `mock-${mock.id}`,
+        title: mock.title || 'Previous Year Question Paper',
+        year: Number(mock.year) || null,
+        shiftOrSubject:
+          mock.shift || mock.subject_name || fallbackSubjectLabel,
+        stageOrTag: 'Question-Based PYQ',
+        questionCount: qCount,
+        durationMinutes: Number(mock.duration_minutes) || 60,
+        positiveMarks: Number(mock.positive_marks ?? 1),
+        negativeMarks: Number(mock.negative_marks ?? 0),
+        mockId: mock.id,
+        isFree: mock.is_free !== false,
+      };
+    })
+    .sort((a, b) => Number(b.year || 0) - Number(a.year || 0));
 }

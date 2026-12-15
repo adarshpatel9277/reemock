@@ -51,8 +51,8 @@ const FEATURE_TOGGLES = [
   },
   {
     key: 'pyq_library_enabled',
-    label: 'PYQ & Study Notes Library',
-    desc: 'Show /pyq PDF papers, formula sheets & chapter-wise practice.',
+    label: 'Question-Only PYQ Library',
+    desc: 'Show /pyq year-wise previous question papers in CBT mode.',
   },
   {
     key: 'google_login_enabled',

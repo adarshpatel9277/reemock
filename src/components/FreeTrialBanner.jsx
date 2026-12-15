@@ -48,8 +48,7 @@ export default function FreeTrialBanner({ userLoggedIn = true }) {
             Unlock 24-Hour Free All-Access Trial
           </h2>
           <p className="text-xs text-slate-600">
-            Test every paid batch, premium mock test, PYQ PDF, formula sheet,
-            and revision note free for 24 hours — no card required.
+            Test every paid batch, premium mock test, and year-wise PYQ paper free for 24 hours — no card required.
           </p>
         </div>
 

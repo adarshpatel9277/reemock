@@ -2,11 +2,12 @@ import { NextResponse } from 'next/server';
 import { revalidatePath } from 'next/cache';
 import { requireAdminApi } from '@/lib/adminAuth';
 import { logAdminAction } from '@/lib/auditLog';
-import { runWithColumnFallback } from '@/lib/dbSafe';
 
 function revalidatePyqRoutes() {
   revalidatePath('/pyq');
   revalidatePath('/admin/pyqs');
+  revalidatePath('/exams');
+  revalidatePath('/university');
 }
 
 export async function POST(request) {
@@ -15,16 +16,37 @@ export async function POST(request) {
     if (auth.error) return auth.error;
 
     const body = await request.json();
-    const rawPayload = body?.payload || {};
-    const { data, error } = await runWithColumnFallback(
-      rawPayload,
-      (safePayload) =>
-        auth.db
-          .from('pyq_materials')
-          .insert(safePayload)
-          .select('*, exams(name)')
-          .single()
-    );
+    const mockId = body?.id ? String(body.id).trim() : '';
+    if (!mockId) {
+      return NextResponse.json(
+        { error: 'Please select an existing mock test to tag as a PYQ paper.' },
+        { status: 400 }
+      );
+    }
+
+    const updatePayload = {
+      test_type: 'pyq_mock',
+      year: body?.year ? Number(body.year) : new Date().getFullYear(),
+      shift: body?.shift ? String(body.shift).trim() : null,
+    };
+    if (body?.title && String(body.title).trim()) {
+      updatePayload.title = String(body.title).trim();
+    }
+    if (typeof body?.is_free === 'boolean') {
+      updatePayload.is_free = body.is_free;
+    }
+    if (typeof body?.is_published === 'boolean') {
+      updatePayload.is_published = body.is_published;
+    }
+
+    const { data, error } = await auth.db
+      .from('mock_tests')
+      .update(updatePayload)
+      .eq('id', mockId)
+      .select(
+        'id, exam_id, university_subject_id, title, test_type, year, shift, duration_minutes, is_free, is_published, exams(name), mock_test_questions(count)'
+      )
+      .single();
 
     if (error) {
       return NextResponse.json({ error: error.message }, { status: 500 });
@@ -33,17 +55,17 @@ export async function POST(request) {
     await logAdminAction(auth.db, {
       actorId: auth.user.id,
       actorRole: auth.role,
-      action: 'create_pyq_material',
-      entityType: 'pyq_material',
+      action: 'tag_pyq_mock',
+      entityType: 'mock_test',
       entityId: data?.id,
-      summary: `Uploaded ${rawPayload.material_type || 'pyq'}: "${data?.title || rawPayload.title}"`,
+      summary: `Tagged PYQ CBT paper (${updatePayload.year}): "${data?.title}"`,
     });
 
     revalidatePyqRoutes();
-    return NextResponse.json({ material: data }, { status: 201 });
+    return NextResponse.json({ paper: data }, { status: 200 });
   } catch {
     return NextResponse.json(
-      { error: 'Failed to create study material.' },
+      { error: 'Failed to tag PYQ paper.' },
       { status: 500 }
     );
   }
@@ -55,21 +77,33 @@ export async function PATCH(request) {
     if (auth.error) return auth.error;
 
     const body = await request.json();
-    if (!body?.id) {
+    const mockId = body?.id ? String(body.id).trim() : '';
+    if (!mockId) {
       return NextResponse.json({ error: 'id is required.' }, { status: 400 });
     }
 
-    const rawPayload = body?.payload || {};
-    const { data, error } = await runWithColumnFallback(
-      rawPayload,
-      (safePayload) =>
-        auth.db
-          .from('pyq_materials')
-          .update(safePayload)
-          .eq('id', body.id)
-          .select('*, exams(name)')
-          .single()
-    );
+    const raw = body?.payload || {};
+    const updatePayload = {};
+    if (raw.title !== undefined) updatePayload.title = String(raw.title).trim();
+    if (raw.year !== undefined) {
+      updatePayload.year = raw.year ? Number(raw.year) : null;
+    }
+    if (raw.shift !== undefined) {
+      updatePayload.shift = raw.shift ? String(raw.shift).trim() : null;
+    }
+    if (typeof raw.is_free === 'boolean') updatePayload.is_free = raw.is_free;
+    if (typeof raw.is_published === 'boolean') {
+      updatePayload.is_published = raw.is_published;
+    }
+
+    const { data, error } = await auth.db
+      .from('mock_tests')
+      .update(updatePayload)
+      .eq('id', mockId)
+      .select(
+        'id, exam_id, university_subject_id, title, test_type, year, shift, duration_minutes, is_free, is_published, exams(name), mock_test_questions(count)'
+      )
+      .single();
 
     if (error) {
       return NextResponse.json({ error: error.message }, { status: 500 });
@@ -78,17 +112,17 @@ export async function PATCH(request) {
     await logAdminAction(auth.db, {
       actorId: auth.user.id,
       actorRole: auth.role,
-      action: 'update_pyq_material',
-      entityType: 'pyq_material',
-      entityId: body.id,
-      summary: `Updated study material: "${data?.title || rawPayload.title}"`,
+      action: 'update_pyq_mock',
+      entityType: 'mock_test',
+      entityId: mockId,
+      summary: `Updated PYQ CBT paper: "${data?.title}"`,
     });
 
     revalidatePyqRoutes();
-    return NextResponse.json({ material: data });
+    return NextResponse.json({ paper: data });
   } catch {
     return NextResponse.json(
-      { error: 'Failed to update study material.' },
+      { error: 'Failed to update PYQ paper.' },
       { status: 500 }
     );
   }
@@ -114,7 +148,12 @@ export async function DELETE(request) {
       return NextResponse.json({ error: 'id is required.' }, { status: 400 });
     }
 
-    const { error } = await auth.db.from('pyq_materials').delete().eq('id', id);
+    // Untags from PYQ library cleanly without deleting the mock test or its questions
+    const { error } = await auth.db
+      .from('mock_tests')
+      .update({ test_type: 'mock', year: null })
+      .eq('id', id);
+
     if (error) {
       return NextResponse.json({ error: error.message }, { status: 500 });
     }
@@ -122,17 +161,17 @@ export async function DELETE(request) {
     await logAdminAction(auth.db, {
       actorId: auth.user.id,
       actorRole: auth.role,
-      action: 'delete_pyq_material',
-      entityType: 'pyq_material',
+      action: 'untag_pyq_mock',
+      entityType: 'mock_test',
       entityId: id,
-      summary: `Deleted study material (${id})`,
+      summary: `Removed PYQ tag from mock test (${id})`,
     });
 
     revalidatePyqRoutes();
-    return NextResponse.json({ deleted: true });
+    return NextResponse.json({ untagged: true });
   } catch {
     return NextResponse.json(
-      { error: 'Failed to delete study material.' },
+      { error: 'Failed to untag PYQ paper.' },
       { status: 500 }
     );
   }

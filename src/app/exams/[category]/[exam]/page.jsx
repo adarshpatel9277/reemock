@@ -31,7 +31,6 @@ export default async function ExamDetailExplorerPage({ params, searchParams }) {
     subjects,
     mocks,
     pyqMocks,
-    pyqMaterials,
     questionCountMap,
     slotsIndex,
   } = await getCompetitiveExplorerData(db);
@@ -75,10 +74,8 @@ export default async function ExamDetailExplorerPage({ params, searchParams }) {
     .sort((a, b) => Number(b.questionCount || 0) - Number(a.questionCount || 0));
 
   const examPyqMocks = pyqMocks.filter((m) => m.exam_id === examRow.id);
-  const examPyqMaterials = pyqMaterials.filter((m) => m.exam_id === examRow.id);
   const pyqCards = buildPyqCards({
     pyqMocks: examPyqMocks,
-    pyqMaterials: examPyqMaterials,
     questionCountMap,
     fallbackSubjectLabel: examRow.name,
   });

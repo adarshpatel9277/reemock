@@ -9,7 +9,6 @@ import {
   buildPyqCards,
   decodeSlug,
   getUniversityExplorerData,
-  matchUniversityMaterialsForSemester,
   toSlug,
 } from '@/lib/explorerData';
 
@@ -31,7 +30,6 @@ export default async function UniversitySemesterPage({ params, searchParams }) {
     theoryQuestions,
     mocks,
     pyqMocks,
-    pyqMaterials,
     questionCountMap,
     slotsIndex,
   } = await getUniversityExplorerData(db);
@@ -89,14 +87,8 @@ export default async function UniversitySemesterPage({ params, searchParams }) {
   const semPyqMocks = pyqMocks.filter((m) =>
     semSubjectIdSet.has(m.university_subject_id)
   );
-  const semPyqMaterials = matchUniversityMaterialsForSemester(
-    pyqMaterials,
-    courseRow,
-    semRow
-  );
   const pyqCards = buildPyqCards({
     pyqMocks: semPyqMocks,
-    pyqMaterials: semPyqMaterials,
     questionCountMap,
     fallbackSubjectLabel: `${courseRow.short_code || courseRow.name} Sem ${semRow.semester_number}`,
   });
@@ -140,7 +132,7 @@ export default async function UniversitySemesterPage({ params, searchParams }) {
               <p className="mt-1.5 text-sm text-slate-600">
                 {isEven
                   ? 'Practice semester mock tests, attempt Year-Wise Previous Question Papers in Fullscreen CBT mode, or open 50 unlocked slots per subject.'
-                  : 'Study Expected Theory Q&A, attempt model papers, or download/view Year-Wise University PYQs.'}
+                  : 'Study Expected Theory Q&A, attempt model papers, or practice Year-Wise University PYQ papers in CBT mode.'}
               </p>
             </div>
 
