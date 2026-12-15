@@ -1,0 +1,1752 @@
+[
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Missing Number Series",
+    "topic_name": "Difference AP +4n Series",
+    "difficulty": "easy",
+    "question_en": "Find the missing number in the series: `12, 16, 24, 36, 52, ?`.",
+    "question_hi": "श्रेणी `12, 16, 24, 36, 52, ?` में लुप्त संख्या ज्ञात कीजिए।",
+    "options_en": [
+      "68",
+      "76",
+      "72",
+      "70"
+    ],
+    "options_hi": [
+      "68",
+      "76",
+      "72",
+      "70"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Differences: +4, +8, +12, +16, +20 -> 52 + 20 = 72.",
+    "explanation_hi": "अंतर +4, +8, +12, +16, +20 हैं => 52 + 20 = 72।",
+    "shortcut_en": "Differences: +4, +8, +12, +16, +20 -> 52 + 20 = 72.",
+    "shortcut_hi": "अंतर +4, +8, +12, +16, +20 हैं => 52 + 20 = 72।",
+    "formula_text": "+4 increment differences",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Missing Number Series",
+    "topic_name": "Alternating Add & Subtract Series",
+    "difficulty": "easy",
+    "question_en": "Find the missing term: `45, 52, 41, 56, 37, ?`.",
+    "question_hi": "लुप्त पद ज्ञात कीजिए: `45, 52, 41, 56, 37, ?`।",
+    "options_en": [
+      "33",
+      "58",
+      "60",
+      "62"
+    ],
+    "options_hi": [
+      "33",
+      "58",
+      "60",
+      "62"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Odd positions: 45, 41, 37 (-4). Even positions: 52, 56, 60 (+4).",
+    "explanation_hi": "दो एकांतर श्रेणियाँ: 45->41->37 (-4) तथा 52->56->60 (+4)।",
+    "shortcut_en": "Odd positions: 45, 41, 37 (-4). Even positions: 52, 56, 60 (+4).",
+    "shortcut_hi": "दो एकांतर श्रेणियाँ: 45->41->37 (-4) तथा 52->56->60 (+4)।",
+    "formula_text": "Alternating interleaved +4 / -4",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Wrong Number Series",
+    "topic_name": "Cube Sequence Error Check",
+    "difficulty": "easy",
+    "question_en": "Find the WRONG number in the series: `8, 27, 64, 125, 220, 343`.",
+    "question_hi": "श्रेणी `8, 27, 64, 125, 220, 343` में गलत संख्या पहचानिए।",
+    "options_en": [
+      "220",
+      "125",
+      "64",
+      "343"
+    ],
+    "options_hi": [
+      "220",
+      "125",
+      "64",
+      "343"
+    ],
+    "correct_option": 0,
+    "explanation_en": "2³, 3³, 4³, 5³, 6³=216 (not 220!), 7³.",
+    "explanation_hi": "6³ = 216 होना चाहिए, न कि 220।",
+    "shortcut_en": "2³, 3³, 4³, 5³, 6³=216 (not 220!), 7³.",
+    "shortcut_hi": "6³ = 216 होना चाहिए, न कि 220।",
+    "formula_text": "Perfect cubes n³",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Quadratic Equations",
+    "topic_name": "Compare Simple Positive vs Negative Roots",
+    "difficulty": "easy",
+    "question_en": "Solve both equations and choose the exact relationship between `x` and `y`: I. `x² - 9x + 20 = 0` | II. `y² - 5y + 6 = 0`.",
+    "question_hi": "दोनों समीकरण हल कर `x` और `y` के बीच संबंध चुनिए: I. `x² - 9x + 20 = 0` | II. `y² - 5y + 6 = 0`।",
+    "options_en": [
+      "x < y",
+      "x > y",
+      "x ≥ y",
+      "x = y or No relation"
+    ],
+    "options_hi": [
+      "x < y",
+      "x > y",
+      "x ≥ y",
+      "संबंध नहीं"
+    ],
+    "correct_option": 1,
+    "explanation_en": "x = {4, 5}; y = {2, 3}. Every root of x exceeds every root of y -> x > y.",
+    "explanation_hi": "x = 4, 5 तथा y = 2, 3 => x > y।",
+    "shortcut_en": "x = {4, 5}; y = {2, 3}. Every root of x exceeds every root of y -> x > y.",
+    "shortcut_hi": "x = 4, 5 तथा y = 2, 3 => x > y।",
+    "formula_text": "Compare min(x) vs max(y)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Quadratic Equations",
+    "topic_name": "Opposite Sign Roots Comparison",
+    "difficulty": "easy",
+    "question_en": "Compare `x` and `y`: I. `x² + 7x + 12 = 0` | II. `y² - 7y + 12 = 0`.",
+    "question_hi": "`x` और `y` की तुलना कीजिए: I. `x² + 7x + 12 = 0` | II. `y² - 7y + 12 = 0`।",
+    "options_en": [
+      "x > y",
+      "x ≤ y",
+      "No relation",
+      "x < y"
+    ],
+    "options_hi": [
+      "x > y",
+      "x ≤ y",
+      "संबंध नहीं",
+      "x < y"
+    ],
+    "correct_option": 3,
+    "explanation_en": "x = {-3, -4}; y = {+3, +4} -> x < y.",
+    "explanation_hi": "x = -3, -4 व y = +3, +4 => x < y।",
+    "shortcut_en": "x = {-3, -4}; y = {+3, +4} -> x < y.",
+    "shortcut_hi": "x = -3, -4 व y = +3, +4 => x < y।",
+    "formula_text": "Sign rule shortcut",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Quadratic Equations",
+    "topic_name": "Both Constant Negative No Relation Shortcut",
+    "difficulty": "easy",
+    "question_en": "Compare `x` and `y`: I. `x² - 2x - 15 = 0` | II. `y² + 3y - 10 = 0`.",
+    "question_hi": "`x` और `y` के बीच संबंध बताइए: I. `x² - 2x - 15 = 0` | II. `y² + 3y - 10 = 0`।",
+    "options_en": [
+      "x > y",
+      "x < y",
+      "x = y or Relationship cannot be established",
+      "x ≥ y"
+    ],
+    "options_hi": [
+      "x > y",
+      "x < y",
+      "x = y या कोई संबंध स्थापित नहीं हो सकता",
+      "x ≥ y"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Whenever BOTH quadratic equations have negative constant terms (`c < 0`), each has one positive and one negative root -> ALWAYS \"No relation\" without even solving!",
+    "explanation_hi": "जब दोनों द्विघात समीकरणों का अचर पद (`c`) ऋणात्मक हो, तो दोनों में एक धनात्मक व एक ऋणात्मक मूल आने से सदैव कोई संबंध स्थापित नहीं होता।",
+    "shortcut_en": "Whenever BOTH quadratic equations have negative constant terms (`c < 0`), each has one positive and one negative root -> ALWAYS \"No relation",
+    "shortcut_hi": "जब दोनों द्विघात समीकरणों का अचर पद (`c`) ऋणात्मक हो, तो दोनों में एक धनात्मक व एक ऋणात्मक मूल आने से सदैव कोई संबंध स्थापित नहीं होता।",
+    "formula_text": "Both c < 0 -> No relation",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Approximation",
+    "topic_name": "Square Root & Percentage Approx",
+    "difficulty": "easy",
+    "question_en": "Find the approximate value of `?`: `24.98% of 399.92 + √624.8 = ?`.",
+    "question_hi": "लगभग मान (`?`) ज्ञात कीजिए: `399.92 का 24.98% + √624.8 = ?`।",
+    "options_en": [
+      "115",
+      "125",
+      "135",
+      "140"
+    ],
+    "options_hi": [
+      "115",
+      "125",
+      "135",
+      "140"
+    ],
+    "correct_option": 1,
+    "explanation_en": "25% of 400 + √625 = 100 + 25 = 125.",
+    "explanation_hi": "100 + 25 = 125।",
+    "shortcut_en": "25% of 400 + √625 = 100 + 25 = 125.",
+    "shortcut_hi": "100 + 25 = 125।",
+    "formula_text": "Round cleanly to integers",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Approximation",
+    "topic_name": "Division & Product Approx",
+    "difficulty": "easy",
+    "question_en": "Approximate `?`: `18.02 × 14.95 - 539.9 ÷ 8.99 = ?`.",
+    "question_hi": "लगभग मान ज्ञात कीजिए: `18.02 × 14.95 - 539.9 ÷ 8.99 = ?`।",
+    "options_en": [
+      "200",
+      "220",
+      "190",
+      "210"
+    ],
+    "options_hi": [
+      "200",
+      "220",
+      "190",
+      "210"
+    ],
+    "correct_option": 3,
+    "explanation_en": "18 × 15 - 540 / 9 = 270 - 60 = 210.",
+    "explanation_hi": "270 - 60 = 210।",
+    "shortcut_en": "18 × 15 - 540 / 9 = 270 - 60 = 210.",
+    "shortcut_hi": "270 - 60 = 210।",
+    "formula_text": "BODMAS after rounding",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Simplification",
+    "topic_name": "Percent & Fraction Quick Bank Drill",
+    "difficulty": "easy",
+    "question_en": "Evaluate: `37.5% of 640 + 16.67% of 360 = ?` (taking `37.5% = 3/8` and `16.67% = 1/6`).",
+    "question_hi": "मान ज्ञात कीजिए: `640 का 37.5% + 360 का 16.67% = ?` (`3/8` व `1/6`)।",
+    "options_en": [
+      "300",
+      "280",
+      "320",
+      "260"
+    ],
+    "options_hi": [
+      "300",
+      "280",
+      "320",
+      "260"
+    ],
+    "correct_option": 0,
+    "explanation_en": "(3/8)×640 + (1/6)×360 = 240 + 60 = 300.",
+    "explanation_hi": "240 + 60 = 300।",
+    "shortcut_en": "(3/8)×640 + (1/6)×360 = 240 + 60 = 300.",
+    "shortcut_hi": "240 + 60 = 300।",
+    "formula_text": "Fraction percent equivalents",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Missing Number Series",
+    "topic_name": "Multiply by 2 Plus 1 Series",
+    "difficulty": "easy",
+    "question_en": "Find the missing term: `7, 15, 31, 63, 127, ?`.",
+    "question_hi": "लुप्त संख्या चुनिए: `7, 15, 31, 63, 127, ?`।",
+    "options_en": [
+      "254",
+      "255",
+      "253",
+      "256"
+    ],
+    "options_hi": [
+      "254",
+      "255",
+      "253",
+      "256"
+    ],
+    "correct_option": 1,
+    "explanation_en": "×2 + 1 -> 127 × 2 + 1 = 255.",
+    "explanation_hi": "127 × 2 + 1 = 255।",
+    "shortcut_en": "×2 + 1 -> 127 × 2 + 1 = 255.",
+    "shortcut_hi": "127 × 2 + 1 = 255।",
+    "formula_text": "×2 + 1",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Quadratic Equations",
+    "topic_name": "Boundary Touch Equal Roots x ≥ y",
+    "difficulty": "easy",
+    "question_en": "Compare `x` and `y`: I. `x² - 10x + 25 = 0` | II. `y² - 8y + 15 = 0`.",
+    "question_hi": "तुलना कीजिए: I. `x² - 10x + 25 = 0` | II. `y² - 8y + 15 = 0`।",
+    "options_en": [
+      "x > y",
+      "x ≤ y",
+      "No relation",
+      "x ≥ y"
+    ],
+    "options_hi": [
+      "x > y",
+      "x ≤ y",
+      "संबंध नहीं",
+      "x ≥ y"
+    ],
+    "correct_option": 3,
+    "explanation_en": "x = {5, 5}; y = {3, 5}. Since 5 = 5 and 5 > 3 -> x ≥ y.",
+    "explanation_hi": "x = 5 व y = 3, 5 => x ≥ y।",
+    "shortcut_en": "x = {5, 5}; y = {3, 5}. Since 5 = 5 and 5 > 3 -> x ≥ y.",
+    "shortcut_hi": "x = 5 व y = 3, 5 => x ≥ y।",
+    "formula_text": "Overlap only at endpoint",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Approximation",
+    "topic_name": "Cube & Square Approximation",
+    "difficulty": "easy",
+    "question_en": "Approximate `?`: `11.98² + 4.99³ - √168.9 = ?`.",
+    "question_hi": "लगभग मान ज्ञात कीजिए: `11.98² + 4.99³ - √168.9 = ?`।",
+    "options_en": [
+      "256",
+      "246",
+      "266",
+      "250"
+    ],
+    "options_hi": [
+      "256",
+      "246",
+      "266",
+      "250"
+    ],
+    "correct_option": 0,
+    "explanation_en": "12² + 5³ - √169 = 144 + 125 - 13 = 256.",
+    "explanation_hi": "144 + 125 - 13 = 256।",
+    "shortcut_en": "12² + 5³ - √169 = 144 + 125 - 13 = 256.",
+    "shortcut_hi": "144 + 125 - 13 = 256।",
+    "formula_text": "Powers before add/subtract",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Missing Number Series",
+    "topic_name": "Decreasing Halving Series",
+    "difficulty": "easy",
+    "question_en": "Find the missing term: `960, 480, 240, 120, 60, ?`.",
+    "question_hi": "लुप्त पद ज्ञात कीजिए: `960, 480, 240, 120, 60, ?`।",
+    "options_en": [
+      "20",
+      "30",
+      "40",
+      "15"
+    ],
+    "options_hi": [
+      "20",
+      "30",
+      "40",
+      "15"
+    ],
+    "correct_option": 1,
+    "explanation_en": "÷2 at each step -> 60 / 2 = 30.",
+    "explanation_hi": "60 ÷ 2 = 30।",
+    "shortcut_en": "÷2 at each step -> 60 / 2 = 30.",
+    "shortcut_hi": "60 ÷ 2 = 30।",
+    "formula_text": "×0.5 each step",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Quadratic Equations",
+    "topic_name": "Leading Coefficient 2 Compare",
+    "difficulty": "easy",
+    "question_en": "Compare `x` and `y`: I. `2x² - 7x + 6 = 0` | II. `y² - 7y + 12 = 0`.",
+    "question_hi": "तुलना कीजिए: I. `2x² - 7x + 6 = 0` | II. `y² - 7y + 12 = 0`।",
+    "options_en": [
+      "x ≤ y",
+      "x > y",
+      "x < y",
+      "No relation"
+    ],
+    "options_hi": [
+      "x ≤ y",
+      "x > y",
+      "x < y",
+      "संबंध नहीं"
+    ],
+    "correct_option": 2,
+    "explanation_en": "I: 2x² - 4x - 3x + 6 = 0 -> x = {1.5, 2}. II: y = {3, 4}. Thus x < y.",
+    "explanation_hi": "x = 1.5, 2 व y = 3, 4 => x < y।",
+    "shortcut_en": "I: 2x² - 4x - 3x + 6 = 0 -> x = {1.5, 2}. II: y = {3, 4}. Thus x < y.",
+    "shortcut_hi": "x = 1.5, 2 व y = 3, 4 => x < y।",
+    "formula_text": "Divide roots by leading coeff",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Simplification",
+    "topic_name": "Power Base 4 Exponent Question",
+    "difficulty": "easy",
+    "question_en": "Solve for `?`: `4^3 × 4^5 ÷ 4^6 = 2^?`.",
+    "question_hi": "मान ज्ञात कीजिए: `4^3 × 4^5 ÷ 4^6 = 2^?`।",
+    "options_en": [
+      "2",
+      "8",
+      "6",
+      "4"
+    ],
+    "options_hi": [
+      "2",
+      "8",
+      "6",
+      "4"
+    ],
+    "correct_option": 3,
+    "explanation_en": "4^(3 + 5 - 6) = 4^2 = (2^2)^2 = 2^4 -> ? = 4.",
+    "explanation_hi": "4^2 = 2^4 => ? = 4।",
+    "shortcut_en": "4^(3 + 5 - 6) = 4^2 = (2^2)^2 = 2^4 -> ? = 4.",
+    "shortcut_hi": "4^2 = 2^4 => ? = 4।",
+    "formula_text": "Convert base 4 to 2²",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Wrong Number Series",
+    "topic_name": "Point-Five Multiplier Growth Series",
+    "difficulty": "moderate",
+    "question_en": "Find the WRONG number in the series: `16, 8, 8, 12, 24, 58, 180`.",
+    "question_hi": "श्रेणी `16, 8, 8, 12, 24, 58, 180` में गलत संख्या पहचानिए।",
+    "options_en": [
+      "12",
+      "58",
+      "24",
+      "180"
+    ],
+    "options_hi": [
+      "12",
+      "58",
+      "24",
+      "180"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Multipliers: ×0.5, ×1, ×1.5, ×2, ×2.5, ×3 -> 24 × 2.5 = 60 (not 58!), and 60 × 3 = 180.",
+    "explanation_hi": "24 × 2.5 = 60 होना चाहिए (58 गलत है), और 60 × 3 = 180।",
+    "shortcut_en": "Multipliers: ×0.5, ×1, ×1.5, ×2, ×2.5, ×3 -> 24 × 2.5 = 60 (not 58!), and 60 × 3 = 180.",
+    "shortcut_hi": "24 × 2.5 = 60 होना चाहिए (58 गलत है), और 60 × 3 = 180।",
+    "formula_text": "×0.5, ×1, ×1.5, ×2, ×2.5, ×3",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Missing Number Series",
+    "topic_name": "Double Difference Cube Series",
+    "difficulty": "moderate",
+    "question_en": "Find the missing term: `5, 7, 16, 44, 109, ?`.",
+    "question_hi": "श्रेणी `5, 7, 16, 44, 109, ?` में अगला पद ज्ञात कीजिए।",
+    "options_en": [
+      "235",
+      "225",
+      "231",
+      "243"
+    ],
+    "options_hi": [
+      "235",
+      "225",
+      "231",
+      "243"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Differences: +2 (1³+1), +9 (2³+1), +28 (3³+1), +65 (4³+1), +126 (5³+1) -> 109 + 126 = 235.",
+    "explanation_hi": "अंतर (n³ + 1): +2, +9, +28, +65, +126 => 109 + 126 = 235।",
+    "shortcut_en": "Differences: +2 (1³+1), +9 (2³+1), +28 (3³+1), +65 (4³+1), +126 (5³+1) -> 109 + 126 = 235.",
+    "shortcut_hi": "अंतर (n³ + 1): +2, +9, +28, +65, +126 => 109 + 126 = 235।",
+    "formula_text": "Add n³ + 1",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Wrong Number Series",
+    "topic_name": "Decimal ×1.5 + 1.5 Pattern",
+    "difficulty": "moderate",
+    "question_en": "Find the WRONG number in the series: `6, 10, 17, 29, 46.75`.",
+    "question_hi": "गलत संख्या चुनिए: `6, 10, 17, 29, 46.75`।",
+    "options_en": [
+      "10",
+      "17",
+      "46.75",
+      "29"
+    ],
+    "options_hi": [
+      "10",
+      "17",
+      "46.75",
+      "29"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Rule: ×1.5 + 1 = 10; ×1.5 + 2 = 17; ×1.5 + 3 = 28.5 (not 29!); ×1.5 + 4 = 46.75.",
+    "explanation_hi": "नियम: ×1.5 + 1, ×1.5 + 2, ×1.5 + 3, ×1.5 + 4 => 17×1.5 + 3 = 28.5 (29 गलत है)।",
+    "shortcut_en": "Rule: ×1.5 + 1 = 10; ×1.5 + 2 = 17; ×1.5 + 3 = 28.5 (not 29!); ×1.5 + 4 = 46.75.",
+    "shortcut_hi": "नियम: ×1.5 + 1, ×1.5 + 2, ×1.5 + 3, ×1.5 + 4 => 17×1.5 + 3 = 28.5 (29 गलत है)।",
+    "formula_text": "×1.5 + n step",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Missing Number Series",
+    "topic_name": "Square Minus Prime Series",
+    "difficulty": "moderate",
+    "question_en": "Find the missing term: `11, 20, 45, 94, 175, ?`.",
+    "question_hi": "लुप्त संख्या चुनिए: `11, 20, 45, 94, 175, ?`।",
+    "options_en": [
+      "286",
+      "300",
+      "296",
+      "276"
+    ],
+    "options_hi": [
+      "286",
+      "300",
+      "296",
+      "276"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Differences are odd squares: +9 (3²), +25 (5²), +49 (7²), +81 (9²), +121 (11²) -> 175 + 121 = 296.",
+    "explanation_hi": "विषम वर्ग अंतर (+9, +25, +49, +81, +121) => 175 + 121 = 296।",
+    "shortcut_en": "Differences are odd squares: +9 (3²), +25 (5²), +49 (7²), +81 (9²), +121 (11²) -> 175 + 121 = 296.",
+    "shortcut_hi": "विषम वर्ग अंतर (+9, +25, +49, +81, +121) => 175 + 121 = 296।",
+    "formula_text": "+(2k+1)²",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Quadratic Equations",
+    "topic_name": "Large Constant Factorization",
+    "difficulty": "moderate",
+    "question_en": "Compare `x` and `y`: I. `x² - 23x + 132 = 0` | II. `y² - 27y + 182 = 0`.",
+    "question_hi": "तुलना कीजिए: I. `x² - 23x + 132 = 0` | II. `y² - 27y + 182 = 0`।",
+    "options_en": [
+      "x < y",
+      "x ≤ y",
+      "x > y",
+      "No relation"
+    ],
+    "options_hi": [
+      "x < y",
+      "x ≤ y",
+      "x > y",
+      "संबंध नहीं"
+    ],
+    "correct_option": 0,
+    "explanation_en": "132 = 11 × 12 -> x = {11, 12}. 182 = 13 × 14 -> y = {13, 14}. Thus x < y.",
+    "explanation_hi": "x = 11, 12 व y = 13, 14 => x < y।",
+    "shortcut_en": "132 = 11 × 12 -> x = {11, 12}. 182 = 13 × 14 -> y = {13, 14}. Thus x < y.",
+    "shortcut_hi": "x = 11, 12 व y = 13, 14 => x < y।",
+    "formula_text": "Consecutive integer factor pairs",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Quadratic Equations",
+    "topic_name": "Co-efficient Scaling Shortcut",
+    "difficulty": "moderate",
+    "question_en": "Compare `x` and `y`: I. `3x² - 14x + 15 = 0` | II. `2y² - 13y + 21 = 0`.",
+    "question_hi": "तुलना कीजिए: I. `3x² - 14x + 15 = 0` | II. `2y² - 13y + 21 = 0`।",
+    "options_en": [
+      "x < y",
+      "x ≤ y",
+      "x ≥ y",
+      "No relation"
+    ],
+    "options_hi": [
+      "x < y",
+      "x ≤ y",
+      "x ≥ y",
+      "संबंध नहीं"
+    ],
+    "correct_option": 1,
+    "explanation_en": "I: 3x² - 9x - 5x + 15 = 0 -> x = {3, 5/3 = 1.67}. II: 2y² - 6y - 7y + 21 = 0 -> y = {3, 3.5}. Comparing: x = {1.67, 3} vs y = {3, 3.5} -> x ≤ y.",
+    "explanation_hi": "x = 1.67, 3 व y = 3, 3.5 => x ≤ y।",
+    "shortcut_en": "I: 3x² - 9x - 5x + 15 = 0 -> x = {3, 5/3 = 1.67}. II: 2y² - 6y - 7y + 21 = 0 -> y = {3, 3.5}. Comparing: x = {1.67, 3} vs y = {3, 3.5} -> x ",
+    "shortcut_hi": "x = 1.67, 3 व y = 3, 3.5 => x ≤ y।",
+    "formula_text": "Compare roots after dividing by leading coeffs",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Quadratic Equations",
+    "topic_name": "Square Root Surd Coefficients",
+    "difficulty": "moderate",
+    "question_en": "Compare `x` and `y`: I. `x² - 5√3 x + 18 = 0` | II. `y² - 4√3 y + 9 = 0`.",
+    "question_hi": "तुलना कीजिए: I. `x² - 5√3 x + 18 = 0` | II. `y² - 4√3 y + 9 = 0`।",
+    "options_en": [
+      "x > y",
+      "x = y or Relationship cannot be established",
+      "x < y",
+      "x ≥ y"
+    ],
+    "options_hi": [
+      "x > y",
+      "x = y या कोई संबंध नहीं",
+      "x < y",
+      "x ≥ y"
+    ],
+    "correct_option": 1,
+    "explanation_en": "I: 18/3 = 6 = 2×3 -> x = {2√3, 3√3}. II: 9/3 = 3 = 1×3 -> y = {√3, 3√3}. Since 2√3 lies between √3 and 3√3 -> No relation!",
+    "explanation_hi": "x = {2√3, 3√3} तथा y = {√3, 3√3} -> मान परस्पर काटते हैं, अतः कोई संबंध नहीं।",
+    "shortcut_en": "I: 18/3 = 6 = 2×3 -> x = {2√3, 3√3}. II: 9/3 = 3 = 1×3 -> y = {√3, 3√3}. Since 2√3 lies between √3 and 3√3 -> No relation!",
+    "shortcut_hi": "x = {2√3, 3√3} तथा y = {√3, 3√3} -> मान परस्पर काटते हैं, अतः कोई संबंध नहीं।",
+    "formula_text": "Divide c by radical factor 3",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Quadratic Equations",
+    "topic_name": "Single Square Root vs Squared Equation",
+    "difficulty": "moderate",
+    "question_en": "Compare `x` and `y`: I. `x² = 196` | II. `y = √196` (principal square root).",
+    "question_hi": "तुलना कीजिए: I. `x² = 196` | II. `y = √196`।",
+    "options_en": [
+      "x = y",
+      "x ≥ y",
+      "No relation",
+      "x ≤ y"
+    ],
+    "options_hi": [
+      "x = y",
+      "x ≥ y",
+      "संबंध नहीं",
+      "x ≤ y"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Classic bank trap: `x² = 196` yields TWO roots `{+14, -14}`, whereas `y = √196` yields ONLY the positive principal root `{+14}`! Thus x ≤ y.",
+    "explanation_hi": "`x² = 196` के दो मूल `+14, -14` होते हैं जबकि `y = √196` केवल `+14` होता है => x ≤ y।",
+    "shortcut_en": "Classic bank trap: `x² = 196` yields TWO roots `{+14, -14}`, whereas `y = √196` yields ONLY the positive principal root `{+14}`! Thus x ≤ y.",
+    "shortcut_hi": "`x² = 196` के दो मूल `+14, -14` होते हैं जबकि `y = √196` केवल `+14` होता है => x ≤ y।",
+    "formula_text": "Quadratic gives ± vs linear √ gives + only",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Approximation",
+    "topic_name": "Percent + Cube Root Bank Mix",
+    "difficulty": "moderate",
+    "question_en": "Find the approximate value of `?`: `64.02% of 250 + ∛1727.9 = ?`.",
+    "question_hi": "लगभग मान ज्ञात कीजिए: `250 का 64.02% + ∛1727.9 = ?`।",
+    "options_en": [
+      "172",
+      "162",
+      "182",
+      "176"
+    ],
+    "options_hi": [
+      "172",
+      "162",
+      "182",
+      "176"
+    ],
+    "correct_option": 0,
+    "explanation_en": "64% of 250 = 250% of 64 = 160; ∛1728 = 12 -> 160 + 12 = 172.",
+    "explanation_hi": "160 + 12 = 172।",
+    "shortcut_en": "64% of 250 = 250% of 64 = 160; ∛1728 = 12 -> 160 + 12 = 172.",
+    "shortcut_hi": "160 + 12 = 172।",
+    "formula_text": "a% of b === b% of a",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Approximation",
+    "topic_name": "Decimal Division & Square Approx",
+    "difficulty": "moderate",
+    "question_en": "Find approximate `?`: `19.97² ÷ 4.98 + 14.99 × 6.02 - 25.05 = ?`.",
+    "question_hi": "लगभग मान ज्ञात कीजिए: `19.97² ÷ 4.98 + 14.99 × 6.02 - 25.05 = ?`।",
+    "options_en": [
+      "135",
+      "155",
+      "145",
+      "125"
+    ],
+    "options_hi": [
+      "135",
+      "155",
+      "145",
+      "125"
+    ],
+    "correct_option": 2,
+    "explanation_en": "400/5 + 15×6 - 25 = 80 + 90 - 25 = 145.",
+    "explanation_hi": "80 + 90 - 25 = 145।",
+    "shortcut_en": "400/5 + 15×6 - 25 = 80 + 90 - 25 = 145.",
+    "shortcut_hi": "80 + 90 - 25 = 145।",
+    "formula_text": "Round neatly then BODMAS",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Missing Number Series",
+    "topic_name": "Alternating Multiply 2 Sub 3 Add 4",
+    "difficulty": "moderate",
+    "question_en": "Find the missing term: `5, 11, 21, 43, 85, ?`.",
+    "question_hi": "लुप्त पद ज्ञात कीजिए: `5, 11, 21, 43, 85, ?`।",
+    "options_en": [
+      "169",
+      "171",
+      "170",
+      "173"
+    ],
+    "options_hi": [
+      "169",
+      "171",
+      "170",
+      "173"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Rule: ×2+1, ×2-1, ×2+1, ×2-1, ×2+1 -> 85 × 2 + 1 = 171.",
+    "explanation_hi": "नियम: ×2+1, ×2-1 एकांतर => 85 × 2 + 1 = 171।",
+    "shortcut_en": "Rule: ×2+1, ×2-1, ×2+1, ×2-1, ×2+1 -> 85 × 2 + 1 = 171.",
+    "shortcut_hi": "नियम: ×2+1, ×2-1 एकांतर => 85 × 2 + 1 = 171।",
+    "formula_text": "Alternating ×2 ± 1",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Wrong Number Series",
+    "topic_name": "Two-Level Difference Progression",
+    "difficulty": "moderate",
+    "question_en": "Find the WRONG number: `12, 18, 30, 50, 82, 122`.",
+    "question_hi": "गलत संख्या चुनिए: `12, 18, 30, 50, 82, 122`।",
+    "options_en": [
+      "30",
+      "50",
+      "82",
+      "122"
+    ],
+    "options_hi": [
+      "30",
+      "50",
+      "82",
+      "122"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Differences: +6, +12, +20, +30, +42 (n(n+1) where n=2,3,4,5,6 -> second diffs +6,+8,+10,+12). So 50 + 30 = 80 (not 82!), and 80 + 42 = 122!",
+    "explanation_hi": "अंतर +6, +12, +20, +30, +42 होना चाहिए => 50 + 30 = 80 (82 गलत है)।",
+    "shortcut_en": "Differences: +6, +12, +20, +30, +42 (n(n+1) where n=2,3,4,5,6 -> second diffs +6,+8,+10,+12). So 50 + 30 = 80 (not 82!), and 80 + 42 = 122!",
+    "shortcut_hi": "अंतर +6, +12, +20, +30, +42 होना चाहिए => 50 + 30 = 80 (82 गलत है)।",
+    "formula_text": "Second-order difference +2",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Wrong Number Series",
+    "topic_name": "Prime Number Addition Error",
+    "difficulty": "moderate",
+    "question_en": "Identify the WRONG number in the series: `19, 21, 24, 29, 36, 48, 60`.",
+    "question_hi": "गलत संख्या चुनिए: `19, 21, 24, 29, 36, 48, 60`।",
+    "options_en": [
+      "48",
+      "36",
+      "29",
+      "60"
+    ],
+    "options_hi": [
+      "48",
+      "36",
+      "29",
+      "60"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Consecutive prime additions: +2, +3, +5, +7, +11, +13 -> 36 + 11 = 47 (not 48!), and 47 + 13 = 60!",
+    "explanation_hi": "अभाज्य संख्याओं (+2, +3, +5, +7, +11, +13) का योग => 36 + 11 = 47 (48 गलत है)।",
+    "shortcut_en": "Consecutive prime additions: +2, +3, +5, +7, +11, +13 -> 36 + 11 = 47 (not 48!), and 47 + 13 = 60!",
+    "shortcut_hi": "अभाज्य संख्याओं (+2, +3, +5, +7, +11, +13) का योग => 36 + 11 = 47 (48 गलत है)।",
+    "formula_text": "Consecutive prime increments",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Quadratic Equations",
+    "topic_name": "System Eliminating Linear Terms",
+    "difficulty": "moderate",
+    "question_en": "Solve the simultaneous linear pair and compare `x` and `y`: I. `3x + 2y = 19` | II. `2x + 3y = 16`.",
+    "question_hi": "रैखिक समीकरण युग्म हल कर `x` और `y` की तुलना कीजिए: I. `3x + 2y = 19` | II. `2x + 3y = 16`।",
+    "options_en": [
+      "x < y",
+      "x = y",
+      "No relation",
+      "x > y"
+    ],
+    "options_hi": [
+      "x < y",
+      "x = y",
+      "संबंध नहीं",
+      "x > y"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Subtracting II from I gives `x - y = 3 > 0` immediately -> x > y (specifically x = 5, y = 2)!",
+    "explanation_hi": "I में से II घटाने पर सीधे `x - y = 3 > 0` (x=5, y=2) => x > y।",
+    "shortcut_en": "Subtracting II from I gives `x - y = 3 > 0` immediately -> x > y (specifically x = 5, y = 2)!",
+    "shortcut_hi": "I में से II घटाने पर सीधे `x - y = 3 > 0` (x=5, y=2) => x > y।",
+    "formula_text": "Subtract symmetric equations directly",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Quadratic Equations",
+    "topic_name": "High Coefficient 6x2 and 4y2",
+    "difficulty": "moderate",
+    "question_en": "Compare `x` and `y`: I. `6x² - 13x + 6 = 0` | II. `4y² - 11y + 6 = 0`.",
+    "question_hi": "तुलना कीजिए: I. `6x² - 13x + 6 = 0` | II. `4y² - 11y + 6 = 0`।",
+    "options_en": [
+      "x > y",
+      "x < y",
+      "x = y or Relationship cannot be established",
+      "x ≤ y"
+    ],
+    "options_hi": [
+      "x > y",
+      "x < y",
+      "x = y या कोई संबंध नहीं",
+      "x ≤ y"
+    ],
+    "correct_option": 2,
+    "explanation_en": "I: (3x-2)(2x-3)=0 -> x = {2/3, 1.5}. II: (4y-3)(y-2)=0 -> y = {0.75, 2}. Since 0.67 < 0.75 < 1.5 < 2 -> No relation!",
+    "explanation_hi": "x = {0.67, 1.5} व y = {0.75, 2}; मान परस्पर काटते हैं => कोई संबंध नहीं।",
+    "shortcut_en": "I: (3x-2)(2x-3)=0 -> x = {2/3, 1.5}. II: (4y-3)(y-2)=0 -> y = {0.75, 2}. Since 0.67 < 0.75 < 1.5 < 2 -> No relation!",
+    "shortcut_hi": "x = {0.67, 1.5} व y = {0.75, 2}; मान परस्पर काटते हैं => कोई संबंध नहीं।",
+    "formula_text": "Interleaved fractions -> No relation",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Simplification",
+    "topic_name": "Percent Swap + Fraction Equivalence",
+    "difficulty": "moderate",
+    "question_en": "Evaluate: `56.25% of 320 + 44.44% of 270` (`56.25% = 9/16`, `44.44% = 4/9`).",
+    "question_hi": "मान ज्ञात कीजिए: `320 का 56.25% + 270 का 44.44%` (`9/16` व `4/9`)।",
+    "options_en": [
+      "300",
+      "280",
+      "310",
+      "320"
+    ],
+    "options_hi": [
+      "300",
+      "280",
+      "310",
+      "320"
+    ],
+    "correct_option": 0,
+    "explanation_en": "(9/16)×320 + (4/9)×270 = 180 + 120 = 300.",
+    "explanation_hi": "180 + 120 = 300।",
+    "shortcut_en": "(9/16)×320 + (4/9)×270 = 180 + 120 = 300.",
+    "shortcut_hi": "180 + 120 = 300।",
+    "formula_text": "Use 9/16 and 4/9",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Missing Number Series",
+    "topic_name": "Division Alternating Factor Series",
+    "difficulty": "moderate",
+    "question_en": "Find the missing term: `720, 720, 360, 120, 30, ?`.",
+    "question_hi": "लुप्त संख्या चुनिए: `720, 720, 360, 120, 30, ?`।",
+    "options_en": [
+      "5",
+      "10",
+      "15",
+      "6"
+    ],
+    "options_hi": [
+      "5",
+      "10",
+      "15",
+      "6"
+    ],
+    "correct_option": 3,
+    "explanation_en": "÷1, ÷2, ÷3, ÷4, ÷5 -> 30 / 5 = 6.",
+    "explanation_hi": "30 ÷ 5 = 6।",
+    "shortcut_en": "÷1, ÷2, ÷3, ÷4, ÷5 -> 30 / 5 = 6.",
+    "shortcut_hi": "30 ÷ 5 = 6।",
+    "formula_text": "Sequential division ÷1,2,3,4,5",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Approximation",
+    "topic_name": "Banking Ratio & Root Approx",
+    "difficulty": "moderate",
+    "question_en": "Approximate `?`: `(15.98 × 12.01) + (23.95² ÷ 11.98) - 40.02% of 150 = ?`.",
+    "question_hi": "लगभग मान ज्ञात कीजिए: `(15.98 × 12.01) + (23.95² ÷ 11.98) - 150 का 40.02% = ?`।",
+    "options_en": [
+      "170",
+      "180",
+      "190",
+      "200"
+    ],
+    "options_hi": [
+      "170",
+      "180",
+      "190",
+      "200"
+    ],
+    "correct_option": 1,
+    "explanation_en": "16×12 + 576/12 - 60 = 192 + 48 - 60 = 180.",
+    "explanation_hi": "192 + 48 - 60 = 180।",
+    "shortcut_en": "16×12 + 576/12 - 60 = 192 + 48 - 60 = 180.",
+    "shortcut_hi": "192 + 48 - 60 = 180।",
+    "formula_text": "Round all decimals cleanly",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Wrong Number Series",
+    "topic_name": "Multiplication ×1,×2,×3 Plus Constant",
+    "difficulty": "moderate",
+    "question_en": "Find the WRONG number in the series: `4, 6, 14, 44, 182, 892`.",
+    "question_hi": "गलत संख्या चुनिए: `4, 6, 14, 44, 182, 892`।",
+    "options_en": [
+      "14",
+      "44",
+      "182",
+      "892"
+    ],
+    "options_hi": [
+      "14",
+      "44",
+      "182",
+      "892"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Rule: ×1+2=6, ×2+2=14, ×3+2=44, ×4+2 = 178 (not 182!), ×5+2 = 892.",
+    "explanation_hi": "44×4 + 2 = 178 होना चाहिए (182 गलत है); 178×5 + 2 = 892।",
+    "shortcut_en": "Rule: ×1+2=6, ×2+2=14, ×3+2=44, ×4+2 = 178 (not 182!), ×5+2 = 892.",
+    "shortcut_hi": "44×4 + 2 = 178 होना चाहिए (182 गलत है); 178×5 + 2 = 892।",
+    "formula_text": "×n + 2 pattern",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Missing Number Series",
+    "topic_name": "Square Plus Alternating Even",
+    "difficulty": "moderate",
+    "question_en": "Find the missing term: `2, 5, 10, 17, 26, 37, ?`.",
+    "question_hi": "लुप्त संख्या चुनिए: `2, 5, 10, 17, 26, 37, ?`।",
+    "options_en": [
+      "50",
+      "48",
+      "52",
+      "49"
+    ],
+    "options_hi": [
+      "50",
+      "48",
+      "52",
+      "49"
+    ],
+    "correct_option": 0,
+    "explanation_en": "n² + 1 for n = 1..7 -> 7² + 1 = 50.",
+    "explanation_hi": "7² + 1 = 50।",
+    "shortcut_en": "n² + 1 for n = 1..7 -> 7² + 1 = 50.",
+    "shortcut_hi": "7² + 1 = 50।",
+    "formula_text": "n² + 1",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Quadratic Equations",
+    "topic_name": "Decimal Coefficient Quadratic",
+    "difficulty": "moderate",
+    "question_en": "Compare `x` and `y`: I. `x² - 4.5x + 5 = 0` | II. `y² - 7.5y + 14 = 0`.",
+    "question_hi": "तुलना कीजिए: I. `x² - 4.5x + 5 = 0` | II. `y² - 7.5y + 14 = 0`।",
+    "options_en": [
+      "x ≤ y",
+      "x > y",
+      "No relation",
+      "x < y"
+    ],
+    "options_hi": [
+      "x ≤ y",
+      "x > y",
+      "संबंध नहीं",
+      "x < y"
+    ],
+    "correct_option": 3,
+    "explanation_en": "I: 2x² - 9x + 10 = 0 -> x = {2, 2.5}. II: 2y² - 15y + 28 = 0 -> y = {3.5, 4}. Clearly x < y.",
+    "explanation_hi": "x = 2, 2.5 तथा y = 3.5, 4 => x < y।",
+    "shortcut_en": "I: 2x² - 9x + 10 = 0 -> x = {2, 2.5}. II: 2y² - 15y + 28 = 0 -> y = {3.5, 4}. Clearly x < y.",
+    "shortcut_hi": "x = 2, 2.5 तथा y = 3.5, 4 => x < y।",
+    "formula_text": "Multiply through by 2",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Missing Number Series",
+    "topic_name": "Alternating Fractional Dual Step",
+    "difficulty": "moderate",
+    "question_en": "Find the missing term: `120, 60, 180, 90, 270, ?`.",
+    "question_hi": "लुप्त संख्या चुनिए: `120, 60, 180, 90, 270, ?`।",
+    "options_en": [
+      "135",
+      "540",
+      "810",
+      "90"
+    ],
+    "options_hi": [
+      "135",
+      "540",
+      "810",
+      "90"
+    ],
+    "correct_option": 0,
+    "explanation_en": "÷2, ×3, ÷2, ×3, ÷2 -> 270 / 2 = 135.",
+    "explanation_hi": "270 ÷ 2 = 135।",
+    "shortcut_en": "÷2, ×3, ÷2, ×3, ÷2 -> 270 / 2 = 135.",
+    "shortcut_hi": "270 ÷ 2 = 135।",
+    "formula_text": "Alternating ÷2, ×3",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Approximation",
+    "topic_name": "Mixed Bank Fraction Cube Approx",
+    "difficulty": "moderate",
+    "question_en": "Approximate `?`: `37.49% of 800 + 20.02² - √399.9 = ?`.",
+    "question_hi": "लगभग मान ज्ञात कीजिए: `800 का 37.49% + 20.02² - √399.9 = ?`।",
+    "options_en": [
+      "660",
+      "680",
+      "700",
+      "690"
+    ],
+    "options_hi": [
+      "660",
+      "680",
+      "700",
+      "690"
+    ],
+    "correct_option": 1,
+    "explanation_en": "300 + 400 - 20 = 680.",
+    "explanation_hi": "300 + 400 - 20 = 680।",
+    "shortcut_en": "300 + 400 - 20 = 680.",
+    "shortcut_hi": "300 + 400 - 20 = 680।",
+    "formula_text": "37.5% = 3/8",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Wrong Number Series",
+    "topic_name": "Fibonacci Sum Sequence Error",
+    "difficulty": "moderate",
+    "question_en": "Find the WRONG number in the additive series: `3, 5, 8, 13, 21, 35, 55`.",
+    "question_hi": "गलत संख्या चुनिए: `3, 5, 8, 13, 21, 35, 55`।",
+    "options_en": [
+      "21",
+      "13",
+      "35",
+      "55"
+    ],
+    "options_hi": [
+      "21",
+      "13",
+      "35",
+      "55"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Sum of previous two terms: 13 + 21 = 34 (not 35!), and 21 + 34 = 55.",
+    "explanation_hi": "पिछले दो पदों का योग: 13 + 21 = 34 होना चाहिए (35 गलत है); 21 + 34 = 55।",
+    "shortcut_en": "Sum of previous two terms: 13 + 21 = 34 (not 35!), and 21 + 34 = 55.",
+    "shortcut_hi": "पिछले दो पदों का योग: 13 + 21 = 34 होना चाहिए (35 गलत है); 21 + 34 = 55।",
+    "formula_text": "T_n = T_(n-1) + T_(n-2)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Quadratic Equations",
+    "topic_name": "Fraction Reciprocal Quadratic Compare",
+    "difficulty": "moderate",
+    "question_en": "Compare `x` and `y`: I. `x + 6/x = 5` | II. `y + 12/y = 7`.",
+    "question_hi": "तुलना कीजिए: I. `x + 6/x = 5` | II. `y + 12/y = 7`।",
+    "options_en": [
+      "x < y",
+      "x > y",
+      "No relation",
+      "x ≤ y"
+    ],
+    "options_hi": [
+      "x < y",
+      "x > y",
+      "संबंध नहीं",
+      "x ≤ y"
+    ],
+    "correct_option": 3,
+    "explanation_en": "I: x² - 5x + 6 = 0 -> x = {2, 3}. II: y² - 7y + 12 = 0 -> y = {3, 4}. Comparing gives x ≤ y.",
+    "explanation_hi": "x = 2, 3 व y = 3, 4 => x ≤ y।",
+    "shortcut_en": "I: x² - 5x + 6 = 0 -> x = {2, 3}. II: y² - 7y + 12 = 0 -> y = {3, 4}. Comparing gives x ≤ y.",
+    "shortcut_hi": "x = 2, 3 व y = 3, 4 => x ≤ y।",
+    "formula_text": "Multiply by x and y",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Missing Number Series",
+    "topic_name": "PO Mains Double Operation ×N - N^2",
+    "difficulty": "hard",
+    "question_en": "Find the missing term in the PO Mains series: `10, 14, 23, 39, 64, ?`.",
+    "question_hi": "PO मेन्स श्रेणी `10, 14, 23, 39, 64, ?` में अगला पद ज्ञात कीजिए।",
+    "options_en": [
+      "96",
+      "100",
+      "104",
+      "98"
+    ],
+    "options_hi": [
+      "96",
+      "100",
+      "104",
+      "98"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Differences: +4(2²), +9(3²), +16(4²), +25(5²), +36(6²) -> 64 + 36 = 100.",
+    "explanation_hi": "64 + 36 = 100।",
+    "shortcut_en": "Differences: +4(2²), +9(3²), +16(4²), +25(5²), +36(6²) -> 64 + 36 = 100.",
+    "shortcut_hi": "64 + 36 = 100।",
+    "formula_text": "+n² increments",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Wrong Number Series",
+    "topic_name": "PO Mains Fractional ×0.5 + 1.5 Chain",
+    "difficulty": "hard",
+    "question_en": "Find the WRONG number: `12, 7, 9, 21, 88, 711`.",
+    "question_hi": "गलत संख्या पहचानिए: `12, 7, 9, 21, 88, 711`।",
+    "options_en": [
+      "711",
+      "21",
+      "88",
+      "9"
+    ],
+    "options_hi": [
+      "711",
+      "21",
+      "88",
+      "9"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Multipliers double (`×0.5, ×1, ×2, ×4, ×8`): 12×0.5+1=7, 7×1+2=9, 9×2+3=21, 21×4+4=88, 88×8+5 = 709 (not 711!).",
+    "explanation_hi": "88×8 + 5 = 709 होना चाहिए (711 गलत है)।",
+    "shortcut_en": "Multipliers double (`×0.5, ×1, ×2, ×4, ×8`): 12×0.5+1=7, 7×1+2=9, 9×2+3=21, 21×4+4=88, 88×8+5 = 709 (not 711!).",
+    "shortcut_hi": "88×8 + 5 = 709 होना चाहिए (711 गलत है)।",
+    "formula_text": "×(2^k/2) + (k+1)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Missing Number Series",
+    "topic_name": "PO Mains Prime Square Minus Constant",
+    "difficulty": "hard",
+    "question_en": "Find the missing term: `2, 7, 23, 47, 119, ?`.",
+    "question_hi": "लुप्त संख्या चुनिए: `2, 7, 23, 47, 119, ?`।",
+    "options_en": [
+      "169",
+      "165",
+      "167",
+      "171"
+    ],
+    "options_hi": [
+      "169",
+      "165",
+      "167",
+      "171"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Prime squares minus 2 (`p² - 2`): 2²-2=2, 3²-2=7, 5²-2=23, 7²-2=47, 11²-2=119, 13²-2 = 169 - 2 = 167!",
+    "explanation_hi": "अभाज्य वर्ग घटाव 2 (`p² - 2`): 13² - 2 = 167।",
+    "shortcut_en": "Prime squares minus 2 (`p² - 2`): 2²-2=2, 3²-2=7, 5²-2=23, 7²-2=47, 11²-2=119, 13²-2 = 169 - 2 = 167!",
+    "shortcut_hi": "अभाज्य वर्ग घटाव 2 (`p² - 2`): 13² - 2 = 167।",
+    "formula_text": "Prime² - 2",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Quadratic Equations",
+    "topic_name": "Large 3-Digit Product Quadratic IBPS PO",
+    "difficulty": "hard",
+    "question_en": "Compare `x` and `y`: I. `x² - 47x + 546 = 0` | II. `y² - 43y + 462 = 0`.",
+    "question_hi": "तुलना कीजिए: I. `x² - 47x + 546 = 0` | II. `y² - 43y + 462 = 0`।",
+    "options_en": [
+      "x > y",
+      "x < y",
+      "x ≥ y",
+      "x = y or Relationship cannot be established"
+    ],
+    "options_hi": [
+      "x > y",
+      "x < y",
+      "x ≥ y",
+      "x = y या कोई संबंध नहीं"
+    ],
+    "correct_option": 3,
+    "explanation_en": "546 = 21 × 26 -> x = {21, 26}. 462 = 21 × 22 -> y = {21, 22}. Since 21 < 22 and 26 > 22, no definite relation holds.",
+    "explanation_hi": "x = {21, 26} और y = {21, 22} => 21 < 22 व 26 > 22 होने से कोई निश्चित संबंध नहीं।",
+    "shortcut_en": "546 = 21 × 26 -> x = {21, 26}. 462 = 21 × 22 -> y = {21, 22}. Since 21 < 22 and 26 > 22, no definite relation holds.",
+    "shortcut_hi": "x = {21, 26} और y = {21, 22} => 21 < 22 व 26 > 22 होने से कोई निश्चित संबंध नहीं।",
+    "formula_text": "Cross comparison fails when min(x) < max(y) & max(x) > min(y)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Quadratic Equations",
+    "topic_name": "High Coefficient 15x2 vs 12y2",
+    "difficulty": "hard",
+    "question_en": "Compare `x` and `y`: I. `15x² + 11x - 12 = 0` | II. `12y² - 25y + 12 = 0`.",
+    "question_hi": "तुलना कीजिए: I. `15x² + 11x - 12 = 0` | II. `12y² - 25y + 12 = 0`।",
+    "options_en": [
+      "x > y",
+      "x < y",
+      "x ≤ y",
+      "No relation"
+    ],
+    "options_hi": [
+      "x > y",
+      "x < y",
+      "x ≤ y",
+      "संबंध नहीं"
+    ],
+    "correct_option": 1,
+    "explanation_en": "I: 15x² + 20x - 9x - 12 = 0 -> x = {-4/3, +3/5 = 0.60}. II: 12y² - 16y - 9y + 12 = 0 -> y = {3/4 = 0.75, 4/3 = 1.33}. Max(x) = 0.60 < Min(y) = 0.75 -> x < y!",
+    "explanation_hi": "x = {-1.33, 0.60} तथा y = {0.75, 1.33} => x < y।",
+    "shortcut_en": "I: 15x² + 20x - 9x - 12 = 0 -> x = {-4/3, +3/5 = 0.60}. II: 12y² - 16y - 9y + 12 = 0 -> y = {3/4 = 0.75, 4/3 = 1.33}. Max(x) = 0.60 < Min(y)",
+    "shortcut_hi": "x = {-1.33, 0.60} तथा y = {0.75, 1.33} => x < y।",
+    "formula_text": "Factor middle terms cleanly",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Missing Number Series",
+    "topic_name": "Cumulative Product Minus Previous Term",
+    "difficulty": "hard",
+    "question_en": "Find the missing term: `3, 4, 10, 33, 136, ?`.",
+    "question_hi": "लुप्त संख्या चुनिए: `3, 4, 10, 33, 136, ?`।",
+    "options_en": [
+      "685",
+      "680",
+      "690",
+      "675"
+    ],
+    "options_hi": [
+      "685",
+      "680",
+      "690",
+      "675"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Rule: ×1+1=4; ×2+2=10; ×3+3=33; ×4+4=136; ×5+5 = 680 + 5 = 685.",
+    "explanation_hi": "136 × 5 + 5 = 685।",
+    "shortcut_en": "Rule: ×1+1=4; ×2+2=10; ×3+3=33; ×4+4=136; ×5+5 = 680 + 5 = 685.",
+    "shortcut_hi": "136 × 5 + 5 = 685।",
+    "formula_text": "T_n = n·T_(n-1) + n",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Wrong Number Series",
+    "topic_name": "Two-Stage Alternating Multiply & Divide",
+    "difficulty": "hard",
+    "question_en": "Find the WRONG number in the series: `640, 160, 480, 120, 360, 95, 270`.",
+    "question_hi": "गलत संख्या चुनिए: `640, 160, 480, 120, 360, 95, 270`।",
+    "options_en": [
+      "120",
+      "360",
+      "270",
+      "95"
+    ],
+    "options_hi": [
+      "120",
+      "360",
+      "270",
+      "95"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Rule: ÷4, ×3 alternating -> 360 / 4 = 90 (not 95!), and 90 × 3 = 270.",
+    "explanation_hi": "नियम ÷4, ×3 एकांतर => 360 / 4 = 90 होना चाहिए (95 गलत है)।",
+    "shortcut_en": "Rule: ÷4, ×3 alternating -> 360 / 4 = 90 (not 95!), and 90 × 3 = 270.",
+    "shortcut_hi": "नियम ÷4, ×3 एकांतर => 360 / 4 = 90 होना चाहिए (95 गलत है)।",
+    "formula_text": "Alternating ÷4, ×3",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Approximation",
+    "topic_name": "Complex Fraction Power & Percent Approx",
+    "difficulty": "hard",
+    "question_en": "Approximate `?`: `(29.98% of 450 + 44.97% of 600) ÷ √16.04 × 2.02 = ?`.",
+    "question_hi": "लगभग मान ज्ञात कीजिए: `(450 का 29.98% + 600 का 44.97%) ÷ √16.04 × 2.02 = ?`।",
+    "options_en": [
+      "180",
+      "202.5",
+      "225",
+      "195"
+    ],
+    "options_hi": [
+      "180",
+      "202.5",
+      "225",
+      "195"
+    ],
+    "correct_option": 1,
+    "explanation_en": "(135 + 270) / 4 × 2 = 405 / 2 = 202.5.",
+    "explanation_hi": "(135 + 270) ÷ 4 × 2 = 202.5।",
+    "shortcut_en": "(135 + 270) / 4 × 2 = 405 / 2 = 202.5.",
+    "shortcut_hi": "(135 + 270) ÷ 4 × 2 = 202.5।",
+    "formula_text": "Left-to-right ÷ then ×",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Quadratic Equations",
+    "topic_name": "Quantity I vs Quantity II Comparison",
+    "difficulty": "hard",
+    "question_en": "Quantity I: Value of `x` from `x² - 16x + 64 = 0`. Quantity II: Simple Interest earned on ₹200 for 2 years at 20% p.a. Compare Quantity I and Quantity II.",
+    "question_hi": "मात्रा I: `x² - 16x + 64 = 0` से `x` का मान। मात्रा II: ₹200 पर 20% दर से 2 वर्षों का साधारण ब्याज। दोनों मात्राओं की तुलना कीजिए।",
+    "options_en": [
+      "Quantity I > Quantity II",
+      "Quantity I = Quantity II",
+      "Quantity I < Quantity II",
+      "Cannot be determined"
+    ],
+    "options_hi": [
+      "मात्रा I > मात्रा II",
+      "मात्रा I = मात्रा II",
+      "मात्रा I < मात्रा II",
+      "निर्धारित नहीं"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Qty I: (x - 8)² = 0 -> x = 8. Qty II: SI = (200 × 20 × 2) / 100 = 80. Clearly Qty I < Qty II.",
+    "explanation_hi": "मात्रा I = 8, मात्रा II = 80 => मात्रा I < मात्रा II।",
+    "shortcut_en": "Qty I: (x - 8)² = 0 -> x = 8. Qty II: SI = (200 × 20 × 2) / 100 = 80. Clearly Qty I < Qty II.",
+    "shortcut_hi": "मात्रा I = 8, मात्रा II = 80 => मात्रा I < मात्रा II।",
+    "formula_text": "Compute both scalar values",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Series, Quadratic & Approx",
+    "chapter_name": "Missing Number Series",
+    "topic_name": "Two-Series Ratio Hybrid Progression",
+    "difficulty": "hard",
+    "question_en": "Find the missing term: `2, 6, 30, 210, 2310, ?` (Primorial multiplication sequence!).",
+    "question_hi": "श्रेणी `2, 6, 30, 210, 2310, ?` में अगला पद ज्ञात कीजिए।",
+    "options_en": [
+      "30,030",
+      "25,410",
+      "27,720",
+      "32,340"
+    ],
+    "options_hi": [
+      "30,030",
+      "25,410",
+      "27,720",
+      "32,340"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Multiply by consecutive prime numbers: ×3(6), ×5(30), ×7(210), ×11(2310), ×13 = 30,030.",
+    "explanation_hi": "क्रमागत अभाज्य संख्याओं (×3, ×5, ×7, ×11, ×13) से गुणा करने पर 2310 × 13 = 30,030।",
+    "shortcut_en": "Multiply by consecutive prime numbers: ×3(6), ×5(30), ×7(210), ×11(2310), ×13 = 30,030.",
+    "shortcut_hi": "क्रमागत अभाज्य संख्याओं (×3, ×5, ×7, ×11, ×13) से गुणा करने पर 2310 × 13 = 30,030।",
+    "formula_text": "Consecutive prime multipliers",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "upsssc-pet"
+    ]
+  }
+]

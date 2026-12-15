@@ -211,3 +211,16 @@
 - **Milestone 2F — Checkpoint 3 COMPLETE (`Batches #119–#128`, `+500` Qs -> `6,892` Live Unique Questions)**:
   - Covered Railways RRB NTPC & Group D NCERT Physics, Chemistry & Biology (Class 9–10), Railway Arithmetic & DI, Railway Reasoning & Puzzles, Indian Railways & Rail Tech, Static GK (Culture, Awards & Orgs), Geography & Ecology, and History & Economy.
   - Added `+2,000` `#17 question_exam_map` rows (`31,693` total) and ran `build-tests-from-bank.mjs` (`rrb-ntpc`, `rrb-group-d`). Verified `TS_FILES_FOUND=0` and `npx eslint src` clean. Live `mock_tests`: `909`.
+| 2026-12-15T21:54:10.437Z | `content/batches/batch-129.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`ibps-po-prelims`, `sbi-po-prelims`, `ssc-cgl`, `upsssc-pet`) |
+| 2026-12-15T21:54:18.043Z | `content/batches/batch-130.json` | `published` | 50 | 50 | 0 | 0 | 50 | 150 links (`ibps-po-prelims`, `sbi-po-prelims`, `ssc-cgl`) |
+| 2026-12-15T21:54:28.560Z | `content/batches/batch-131.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`ibps-po-prelims`, `rrb-ntpc`, `sbi-po-prelims`, `ssc-cgl`) |
+| 2026-12-15T21:54:42.248Z | `content/batches/batch-132.json` | `published` | 50 | 50 | 0 | 0 | 50 | 150 links (`ibps-po-prelims`, `sbi-po-prelims`, `upsssc-pet`) |
+| 2026-12-15T21:54:50.485Z | `content/batches/batch-133.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`ibps-po-prelims`, `rrb-ntpc`, `sbi-po-prelims`, `ssc-cgl`) |
+| 2026-12-15T21:55:00.466Z | `content/batches/batch-134.json` | `published` | 50 | 50 | 0 | 0 | 50 | 150 links (`ibps-po-prelims`, `sbi-po-prelims`, `ssc-cgl`) |
+| 2026-12-15T21:55:09.749Z | `content/batches/batch-135.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`ibps-po-prelims`, `sbi-po-prelims`, `uppsc-ro-aro`, `upsc-cse-prelims`) |
+| 2026-12-15T21:55:20.978Z | `content/batches/batch-136.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`ibps-po-prelims`, `sbi-po-prelims`, `ssc-cgl`, `upsssc-pet`) |
+| 2026-12-15T21:55:30.539Z | `content/batches/batch-137.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`ibps-po-prelims`, `sbi-po-prelims`, `ssc-cgl`, `ssc-chsl`) |
+| 2026-12-15T21:55:40.745Z | `content/batches/batch-138.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`ibps-po-prelims`, `sbi-po-prelims`, `ssc-cgl`, `ssc-chsl`) |
+- **Milestone 2F — Checkpoint 4 COMPLETE (`Batches #129–#138`, `+500` Qs -> `7,392` Live Unique Questions)**:
+  - Covered IBPS / SBI PO & Banking Prelims/Mains: Number Series, Quadratic Equations & Approximation, Caselet/Tabular/Bar DI, Banking Arithmetic & Probability, Floor/Flat-Floor/Box/Scheduling Puzzles, Syllogism (`Only a few`), Inequalities & Alphanumeric, Machine Input-Output/Coding/Critical Reasoning, RBI/Monetary Policy/NPCI/Basel III, Financial Markets/IRDAI/Economy, and Banking English Error Spotting/Word Swap/Cloze/Para-Jumbles.
+  - Added `+1,850` `#17 question_exam_map` rows (`33,543` total) and ran `build-tests-from-bank.mjs` (`ibps-po-prelims`, `sbi-po-prelims`). Verified `TS_FILES_FOUND=0` and `npx eslint src` clean. Live `mock_tests`: `935`.

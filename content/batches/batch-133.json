@@ -1,0 +1,1752 @@
+[
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Syllogism",
+    "topic_name": "All A are B Some B are C Basic",
+    "difficulty": "easy",
+    "question_en": "Statements: All Pens are Books. Some Books are Pencils. Conclusions: (I) Some Pencils are Books. (II) All Pens are Pencils.",
+    "question_hi": "कथन: सभी पेन किताबें हैं। कुछ किताबें पेंसिल हैं। निष्कर्ष: (I) कुछ पेंसिल किताबें हैं। (II) सभी पेन पेंसिल हैं।",
+    "options_en": [
+      "Only Conclusion II follows",
+      "Both I and II follow",
+      "Neither I nor II follows",
+      "Only Conclusion I follows"
+    ],
+    "options_hi": [
+      "केवल निष्कर्ष II अनुसरण करता है",
+      "I और II दोनों अनुसरण करते हैं",
+      "न तो I न ही II अनुसरण करता है",
+      "केवल निष्कर्ष I अनुसरण करता है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Some Books are Pencils directly implies Some Pencils are Books (I follows). No definite link exists between Pens and Pencils (II does not follow).",
+    "explanation_hi": "कुछ किताबें पेंसिल हैं से निष्कर्ष I निश्चित रूप से सत्य है। पेन व पेंसिल में कोई निश्चित संबंध नहीं है।",
+    "shortcut_en": "Some Books are Pencils directly implies Some Pencils are Books (I follows). No definite link exists between Pens and Pencils (II does not fo",
+    "shortcut_hi": "कुछ किताबें पेंसिल हैं से निष्कर्ष I निश्चित रूप से सत्य है। पेन व पेंसिल में कोई निश्चित संबंध नहीं है।",
+    "formula_text": "Direct conversion + non-linked rejection",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Syllogism",
+    "topic_name": "No A is B All C are A Conclusion",
+    "difficulty": "easy",
+    "question_en": "Statements: No Lion is Deer. All Cubs are Lions. Conclusions: (I) No Cub is Deer. (II) Some Lions are Cubs.",
+    "question_hi": "कथन: कोई शेर हिरण नहीं है। सभी शावक शेर हैं। निष्कर्ष: (I) कोई शावक हिरण नहीं है। (II) कुछ शेर शावक हैं।",
+    "options_en": [
+      "Only Conclusion I follows",
+      "Only Conclusion II follows",
+      "Both I and II follow",
+      "Neither I nor II follows"
+    ],
+    "options_hi": [
+      "केवल निष्कर्ष I",
+      "केवल निष्कर्ष II",
+      "I और II दोनों अनुसरण करते हैं",
+      "न तो I न ही II"
+    ],
+    "correct_option": 2,
+    "explanation_en": "All Cubs lie inside Lions and Lions are disjoint from Deer, so No Cub is Deer (I). All Cubs are Lions implies Some Lions are Cubs (II).",
+    "explanation_hi": "सभी शावक शेर के भीतर हैं और शेर हिरण से अलग हैं, अतः दोनों निष्कर्ष I व II सत्य हैं।",
+    "shortcut_en": "All Cubs lie inside Lions and Lions are disjoint from Deer, so No Cub is Deer (I). All Cubs are Lions implies Some Lions are Cubs (II).",
+    "shortcut_hi": "सभी शावक शेर के भीतर हैं और शेर हिरण से अलग हैं, अतः दोनों निष्कर्ष I व II सत्य हैं।",
+    "formula_text": "Universal negative propagation",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Syllogism",
+    "topic_name": "Either Or Complementary Pair Rule",
+    "difficulty": "easy",
+    "question_en": "Statements: Some Cups are Plates. Some Plates are Spoons. Conclusions: (I) Some Cups are Spoons. (II) No Cup is Spoon.",
+    "question_hi": "कथन: कुछ कप प्लेट हैं। कुछ प्लेट चम्मच हैं। निष्कर्ष: (I) कुछ कप चम्मच हैं। (II) कोई कप चम्मच नहीं है।",
+    "options_en": [
+      "Neither I nor II follows",
+      "Either I or II follows",
+      "Only I follows",
+      "Both I and II follow"
+    ],
+    "options_hi": [
+      "न तो I न ही II",
+      "या तो I या II अनुसरण करता है",
+      "केवल I",
+      "दोनों I व II"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Both conclusions individually fail, share identical subject-predicate (Cup, Spoon), and form a Some + No complementary pair -> Either I or II.",
+    "explanation_hi": "दोनों निष्कर्ष व्यक्तिगत रूप से अनिश्चित हैं और कुछ + कोई नहीं का पूरक युग्म बनाते हैं -> या तो I या II।",
+    "shortcut_en": "Both conclusions individually fail, share identical subject-predicate (Cup, Spoon), and form a Some + No complementary pair -> Either I or I",
+    "shortcut_hi": "दोनों निष्कर्ष व्यक्तिगत रूप से अनिश्चित हैं और कुछ + कोई नहीं का पूरक युग्म बनाते हैं -> या तो I या II।",
+    "formula_text": "Some + No complementary rule",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Inequality",
+    "topic_name": "Direct Chain Greater Than Check",
+    "difficulty": "easy",
+    "question_en": "Statement: A > B ≥ C = D > E. Which conclusion is DEFINITELY TRUE?",
+    "question_hi": "कथन: A > B ≥ C = D > E। कौन सा निष्कर्ष निश्चित रूप से सत्य है?",
+    "options_en": [
+      "B > D",
+      "C > A",
+      "D ≥ B",
+      "A > D"
+    ],
+    "options_hi": [
+      "B > D",
+      "C > A",
+      "D ≥ B",
+      "A > D"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Path A > B ≥ C = D contains at least one strict `>`, so A > D definitely holds; B ≥ D (so strict B > D is doubtful).",
+    "explanation_hi": "A > B ≥ C = D में कम से कम एक `>` चिह्न होने से A > D निश्चित सत्य है।",
+    "shortcut_en": "Path A > B ≥ C = D contains at least one strict `>`, so A > D definitely holds; B ≥ D (so strict B > D is doubtful).",
+    "shortcut_hi": "A > B ≥ C = D में कम से कम एक `>` चिह्न होने से A > D निश्चित सत्य है।",
+    "formula_text": "Priority: > over ≥",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Inequality",
+    "topic_name": "Strict Less Than Chain Evaluation",
+    "difficulty": "easy",
+    "question_en": "Statement: P ≤ Q < R = S ≤ T. Determine which relation definitely follows.",
+    "question_hi": "कथन: P ≤ Q < R = S ≤ T। निश्चित रूप से सत्य संबंध चुनिए।",
+    "options_en": [
+      "P < S",
+      "Q = S",
+      "R > T",
+      "P = R"
+    ],
+    "options_hi": [
+      "P < S",
+      "Q = S",
+      "R > T",
+      "P = R"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Path P ≤ Q < R = S yields strict P < S regardless of whether P = Q.",
+    "explanation_hi": "P ≤ Q < R = S से निश्चित रूप से P < S प्राप्त होता है।",
+    "shortcut_en": "Path P ≤ Q < R = S yields strict P < S regardless of whether P = Q.",
+    "shortcut_hi": "P ≤ Q < R = S से निश्चित रूप से P < S प्राप्त होता है।",
+    "formula_text": "Strict inequality dominates ≤",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Inequality",
+    "topic_name": "Opposite Symbols No Definite Relation",
+    "difficulty": "easy",
+    "question_en": "Statement: K > L ≥ M < N = P. Conclusions: (I) K > N (II) K ≤ N. Which holds?",
+    "question_hi": "कथन: K > L ≥ M < N = P। निष्कर्ष: (I) K > N (II) K ≤ N। क्या अनुसरण करता है?",
+    "options_en": [
+      "Only I follows",
+      "Either I or II follows",
+      "Only II follows",
+      "Neither I nor II follows"
+    ],
+    "options_hi": [
+      "केवल I",
+      "या तो I या II अनुसरण करता है",
+      "केवल II",
+      "न तो I न ही II"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Opposite signs (`≥` and `<`) between K and N prevent any single relation, so all three cases (>, <, =) cover K and N -> Either I or II.",
+    "explanation_hi": "K और N के बीच विपरीत चिह्न हैं, अतः >, <, = तीनों संभावनाएँ मिलकर या तो I या II बनाती हैं।",
+    "shortcut_en": "Opposite signs (`≥` and `<`) between K and N prevent any single relation, so all three cases (>, <, =) cover K and N -> Either I or II.",
+    "shortcut_hi": "K और N के बीच विपरीत चिह्न हैं, अतः >, <, = तीनों संभावनाएँ मिलकर या तो I या II बनाती हैं।",
+    "formula_text": "Three-sign complementary check",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Alphanumeric",
+    "topic_name": "Letter Position From Left After Dropping Digits",
+    "difficulty": "easy",
+    "question_en": "In the series `A 4 K % 9 M 2 @ R 7 P # 5 D`, if ALL digits are dropped, which element is 6th from the LEFT end?",
+    "question_hi": "श्रेणी `A 4 K % 9 M 2 @ R 7 P # 5 D` से सभी अंक हटाने पर बाएं से छठा तत्व कौन सा होगा?",
+    "options_en": [
+      "@",
+      "M",
+      "P",
+      "R"
+    ],
+    "options_hi": [
+      "@",
+      "M",
+      "P",
+      "R"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Without digits: A(1), K(2), %(3), M(4), @(5), R(6) -> 6th from LEFT is `R`! Update question: which element is 6th from the LEFT end?",
+    "explanation_hi": "अंक हटाने पर श्रेणी: A, K, %, M, @, R, P, #, D -> बाएं से छठा तत्व R है।",
+    "shortcut_en": "Without digits: A(1), K(2), %(3), M(4), @(5), R(6) -> 6th from LEFT is `R`! Update question: which element is 6th from the LEFT end?",
+    "shortcut_hi": "अंक हटाने पर श्रेणी: A, K, %, M, @, R, P, #, D -> बाएं से छठा तत्व R है।",
+    "formula_text": "Filter non-digits and index cleanly",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Alphanumeric",
+    "topic_name": "Numbers Immediately Preceded by Symbol",
+    "difficulty": "easy",
+    "question_en": "How many numbers in `3 # 8 A @ 5 M $ 2 9 K % 4 L * 7` are immediately preceded by a SYMBOL and immediately followed by a LETTER?",
+    "question_hi": "श्रेणी `3 # 8 A @ 5 M $ 2 9 K % 4 L * 7` में कितने अंकों के ठीक पहले एक प्रतीक (Symbol) और ठीक बाद एक अक्षर (Letter) है?",
+    "options_en": [
+      "3",
+      "2",
+      "4",
+      "1"
+    ],
+    "options_hi": [
+      "3",
+      "2",
+      "4",
+      "1"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Check pattern Symbol-Digit-Letter: `# 8 A` (1), `@ 5 M` (2), `% 4 L` (3). Total = 3 (`$ 2 9` fails since 9 is digit; `* 7` has no follower).",
+    "explanation_hi": "`#8A`, `@5M`, `%4L` कुल 3 ऐसे अंक हैं जिनके ठीक पहले प्रतीक और बाद में अक्षर है।",
+    "shortcut_en": "Check pattern Symbol-Digit-Letter: `# 8 A` (1), `@ 5 M` (2), `% 4 L` (3). Total = 3 (`$ 2 9` fails since 9 is digit; `* 7` has no follower).",
+    "shortcut_hi": "`#8A`, `@5M`, `%4L` कुल 3 ऐसे अंक हैं जिनके ठीक पहले प्रतीक और बाद में अक्षर है।",
+    "formula_text": "Scan Symbol-Digit-Letter triplets",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Order & Ranking",
+    "topic_name": "Total Students Single Person Rank Sum",
+    "difficulty": "easy",
+    "question_en": "In a row of boys facing North, Aman is 14th from the left end and 19th from the right end. How many boys are in the row?",
+    "question_hi": "लड़कों की एक पंक्ति में अमन बाएं से 14वें तथा दाएं से 19वें स्थान पर है। पंक्ति में कुल कितने लड़के हैं?",
+    "options_en": [
+      "33",
+      "32",
+      "31",
+      "34"
+    ],
+    "options_hi": [
+      "33",
+      "32",
+      "31",
+      "34"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Total = Left + Right - 1 = 14 + 19 - 1 = 32.",
+    "explanation_hi": "कुल = 14 + 19 - 1 = 32।",
+    "shortcut_en": "Total = Left + Right - 1 = 14 + 19 - 1 = 32.",
+    "shortcut_hi": "कुल = 14 + 19 - 1 = 32।",
+    "formula_text": "T = L + R - 1",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Order & Ranking",
+    "topic_name": "Number of Persons Strictly Between Two",
+    "difficulty": "easy",
+    "question_en": "In a class of 45 students, Priya ranks 12th from the top and Rohit ranks 18th from the bottom. How many students rank STRICTLY between Priya and Rohit?",
+    "question_hi": "45 छात्रों की कक्षा में प्रिया ऊपर से 12वीं और रोहित नीचे से 18वां है। प्रिया और रोहित के ठीक बीच कितने छात्र हैं?",
+    "options_en": [
+      "14",
+      "16",
+      "15",
+      "17"
+    ],
+    "options_hi": [
+      "14",
+      "16",
+      "15",
+      "17"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Since Top + Bottom = 12 + 18 = 30 < 45 (non-overlapping), Between = 45 - (12 + 18) = 15.",
+    "explanation_hi": "12 + 18 = 30 < 45 => बीच के छात्र = 45 - 30 = 15।",
+    "shortcut_en": "Since Top + Bottom = 12 + 18 = 30 < 45 (non-overlapping), Between = 45 - (12 + 18) = 15.",
+    "shortcut_hi": "12 + 18 = 30 < 45 => बीच के छात्र = 45 - 30 = 15।",
+    "formula_text": "N - (Top + Bottom) when non-overlapping",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Word Pairing",
+    "topic_name": "Number Pair Digits Count Forward Backward",
+    "difficulty": "easy",
+    "question_en": "How many pairs of letters in `\"BANK\"` have the SAME number of letters between them in the word as in the English alphabet (both forward & backward)?",
+    "question_hi": "शब्द `\"BANK\"` में अक्षरों के ऐसे कितने युग्म हैं जिनके बीच शब्द में उतने ही अक्षर हैं जितने अंग्रेजी वर्णमाला में (आगे व पीछे दोनों दिशाओं में)?",
+    "options_en": [
+      "0",
+      "2",
+      "3",
+      "1"
+    ],
+    "options_hi": [
+      "0",
+      "2",
+      "3",
+      "1"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Positions: B(2), A(1), N(14), K(11). Pair B(2)–A(1) has 0 letters between them both in word and alphabet -> 1 pair (N-K gap is 0 vs 2).",
+    "explanation_hi": "B(2) व A(1) के बीच 0 अक्षर हैं (शब्द व वर्णमाला दोनों में) => कुल 1 युग्म।",
+    "shortcut_en": "Positions: B(2), A(1), N(14), K(11). Pair B(2)–A(1) has 0 letters between them both in word and alphabet -> 1 pair (N-K gap is 0 vs 2).",
+    "shortcut_hi": "B(2) व A(1) के बीच 0 अक्षर हैं (शब्द व वर्णमाला दोनों में) => कुल 1 युग्म।",
+    "formula_text": "|pos_i - pos_j| === j - i",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Syllogism",
+    "topic_name": "Only A Few One-Way Restriction Basics",
+    "difficulty": "easy",
+    "question_en": "Statements: Only a few Apples are Red. All Red are Sweet. Conclusions: (I) Some Apples are NOT Red. (II) Some Sweet are Apples.",
+    "question_hi": "कथन: केवल कुछ ही सेब लाल हैं। सभी लाल मीठे हैं। निष्कर्ष: (I) कुछ सेब लाल नहीं हैं। (II) कुछ मीठे सेब हैं।",
+    "options_en": [
+      "Only I follows",
+      "Both I and II follow",
+      "Only II follows",
+      "Neither I nor II follows"
+    ],
+    "options_hi": [
+      "केवल I",
+      "I और II दोनों अनुसरण करते हैं",
+      "केवल II",
+      "न तो I न ही II"
+    ],
+    "correct_option": 1,
+    "explanation_en": "\"Only a few Apples are Red\" means BOTH Some Apples are Red AND Some Apples are NOT Red (so I follows). Since All Red are Sweet, those Red Apples are Sweet (II follows).",
+    "explanation_hi": "\"केवल कुछ सेब लाल हैं\" का अर्थ है कुछ लाल हैं व कुछ लाल नहीं हैं (I सत्य) और सभी लाल मीठे होने से कुछ मीठे सेब हैं (II सत्य)।",
+    "shortcut_en": "\"Only a few Apples are Red\" means BOTH Some Apples are Red AND Some Apples are NOT Red (so I follows). Since All Red are Sweet, those Red Ap",
+    "shortcut_hi": "\"केवल कुछ सेब लाल हैं\" का अर्थ है कुछ लाल हैं व कुछ लाल नहीं हैं (I सत्य) और सभी लाल मीठे होने से कुछ मीठे सेब हैं (II सत्य)।",
+    "formula_text": "Only a few = Some + Some Not",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Inequality",
+    "topic_name": "Three-Statement Joining Link",
+    "difficulty": "easy",
+    "question_en": "Statements: M > N ≥ O; P < O = Q. Which conclusion definitely holds TRUE?",
+    "question_hi": "कथन: M > N ≥ O; P < O = Q। कौन सा निष्कर्ष निश्चित सत्य है?",
+    "options_en": [
+      "M > P",
+      "N < Q",
+      "Q > M",
+      "N = P"
+    ],
+    "options_hi": [
+      "M > P",
+      "N < Q",
+      "Q > M",
+      "N = P"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Merged chain: M > N ≥ O (= Q) > P -> M > P is definitely true.",
+    "explanation_hi": "संयुक्त श्रृंखला M > N ≥ O > P से M > P निश्चित सत्य है।",
+    "shortcut_en": "Merged chain: M > N ≥ O (= Q) > P -> M > P is definitely true.",
+    "shortcut_hi": "संयुक्त श्रृंखला M > N ≥ O > P से M > P निश्चित सत्य है।",
+    "formula_text": "Bridge common node O",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "3-Digit Numbers",
+    "topic_name": "Digit Reversal Second Highest Number",
+    "difficulty": "easy",
+    "question_en": "Given 5 numbers: `428, 735, 619, 584, 392`. If the 1st and 3rd digits of EACH number are interchanged, which original number yields the SECOND HIGHEST new number?",
+    "question_hi": "संख्याएँ `428, 735, 619, 584, 392`: प्रत्येक के पहले और तीसरे अंक को आपस में बदलने पर किस मूल संख्या से दूसरी सबसे बड़ी नई संख्या बनेगी?",
+    "options_en": [
+      "619",
+      "735",
+      "584",
+      "428"
+    ],
+    "options_hi": [
+      "619",
+      "735",
+      "584",
+      "428"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Reversed numbers: 824 (from 428), 537 (735), 916 (619), 485 (584), 293 (392). Highest is 916, second highest is 824 (original 428).",
+    "explanation_hi": "अंक बदलने पर क्रम: 916(619), 824(428), 537(735), 485(584), 293(392) => दूसरी सबसे बड़ी 824 (मूल 428) है।",
+    "shortcut_en": "Reversed numbers: 824 (from 428), 537 (735), 916 (619), 485 (584), 293 (392). Highest is 916, second highest is 824 (original 428).",
+    "shortcut_hi": "अंक बदलने पर क्रम: 916(619), 824(428), 537(735), 485(584), 293(392) => दूसरी सबसे बड़ी 824 (मूल 428) है।",
+    "formula_text": "Compare last digits for 1st-3rd swap",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Word Transformation",
+    "topic_name": "Vowel +1 Consonant -1 Repeat Count",
+    "difficulty": "easy",
+    "question_en": "In the word `\"SYSTEM\"`, replace every vowel with the NEXT English letter and every consonant with the PREVIOUS letter. How many letters appear MORE than once in the new word?",
+    "question_hi": "शब्द `\"SYSTEM\"` में प्रत्येक स्वर को अगले अक्षर से और प्रत्येक व्यंजन को पिछले अक्षर से बदलने पर नए शब्द में कितने अक्षर एक से अधिक बार आएंगे?",
+    "options_en": [
+      "0",
+      "2",
+      "1 (letter R appears twice)",
+      "3"
+    ],
+    "options_hi": [
+      "0",
+      "2",
+      "1 (अक्षर R दो बार)",
+      "3"
+    ],
+    "correct_option": 2,
+    "explanation_en": "S->R, Y->X, S->R, T->S, E->F, M->L -> New string `RXRSFL`. Only `R` repeats (2 times).",
+    "explanation_hi": "नया शब्द `RXRSFL` बनता है, जिसमें केवल `R` दो बार आता है।",
+    "shortcut_en": "S->R, Y->X, S->R, T->S, E->F, M->L -> New string `RXRSFL`. Only `R` repeats (2 times).",
+    "shortcut_hi": "नया शब्द `RXRSFL` बनता है, जिसमें केवल `R` दो बार आता है।",
+    "formula_text": "Transform per char then frequency count",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Syllogism",
+    "topic_name": "Only Concept Exclusive Membership Rule",
+    "difficulty": "moderate",
+    "question_en": "Statements: Only Dogs are Pets (all Pets belong solely to Dogs). Some Dogs are Loyal. Conclusions: (I) Some Pets are Loyal is a possibility. (II) No Cat is Pet.",
+    "question_hi": "कथन: केवल कुत्ते पालतू हैं। कुछ कुत्ते वफादार हैं। निष्कर्ष: (I) कुछ पालतू के वफादार होने की संभावना है। (II) कोई बिल्ली पालतू नहीं है।",
+    "options_en": [
+      "Only Conclusion II follows",
+      "Only Conclusion I follows",
+      "Both I and II follow",
+      "Neither I nor II follows"
+    ],
+    "options_hi": [
+      "केवल निष्कर्ष II अनुसरण करता है",
+      "केवल I",
+      "I व II दोनों",
+      "न तो I न ही II"
+    ],
+    "correct_option": 0,
+    "explanation_en": "\"Only A are B\" means All B are A AND B cannot relate positively to ANY other element outside A! So Pets cannot be Loyal (I impossible) and No outside element like Cat can be Pet (II follows)!",
+    "explanation_hi": "\"केवल A, B हैं\" का अर्थ है सभी B, A हैं तथा B का अन्य किसी तत्व से सकारात्मक संबंध नहीं हो सकता। अतः केवल II सत्य है।",
+    "shortcut_en": "\"Only A are B\" means All B are A AND B cannot relate positively to ANY other element outside A! So Pets cannot be Loyal (I impossible) and N",
+    "shortcut_hi": "\"केवल A, B हैं\" का अर्थ है सभी B, A हैं तथा B का अन्य किसी तत्व से सकारात्मक संबंध नहीं हो सकता। अतः केवल II सत्य है।",
+    "formula_text": "Only A are B restricts B completely",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Syllogism",
+    "topic_name": "Only A Few + Possibility Check",
+    "difficulty": "moderate",
+    "question_en": "Statements: Only a few Banks are Digital. No Digital is Slow. Conclusions: (I) All Banks can never be Slow. (II) Some Banks are NOT Slow.",
+    "question_hi": "कथन: केवल कुछ ही बैंक डिजिटल हैं। कोई डिजिटल धीमा नहीं है। निष्कर्ष: (I) सभी बैंक कभी धीमे नहीं हो सकते। (II) कुछ बैंक धीमे नहीं हैं।",
+    "options_en": [
+      "Only I follows",
+      "Both I and II follow",
+      "Only II follows",
+      "Neither I nor II follows"
+    ],
+    "options_hi": [
+      "केवल I",
+      "I और II दोनों अनुसरण करते हैं",
+      "केवल II",
+      "न तो I न ही II"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Since some Banks are definitely Digital and No Digital is Slow, those Banks can never be Slow -> Some Banks are NOT Slow (II follows) and All Banks being Slow is impossible (I follows).",
+    "explanation_hi": "जो बैंक डिजिटल हैं वे कभी धीमे नहीं हो सकते, अतः दोनों I व II निश्चित रूप से सत्य हैं।",
+    "shortcut_en": "Since some Banks are definitely Digital and No Digital is Slow, those Banks can never be Slow -> Some Banks are NOT Slow (II follows) and Al",
+    "shortcut_hi": "जो बैंक डिजिटल हैं वे कभी धीमे नहीं हो सकते, अतः दोनों I व II निश्चित रूप से सत्य हैं।",
+    "formula_text": "Intersection inside No-zone blocks All possibility",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Syllogism",
+    "topic_name": "Three-Statement Only A Few + No + All",
+    "difficulty": "moderate",
+    "question_en": "Statements: Only a few Rivers are Lakes. All Lakes are Clean. No Clean is Dirty. Conclusions: (I) Some Rivers are NOT Dirty. (II) Some Clean are NOT Rivers.",
+    "question_hi": "कथन: केवल कुछ नदियाँ झील हैं। सभी झील स्वच्छ हैं। कोई स्वच्छ गंदा नहीं है। निष्कर्ष: (I) कुछ नदियाँ गंदी नहीं हैं। (II) कुछ स्वच्छ नदियाँ नहीं हैं।",
+    "options_en": [
+      "Only Conclusion II follows",
+      "Only Conclusion I follows",
+      "Both I and II follow",
+      "Neither I nor II follows"
+    ],
+    "options_hi": [
+      "केवल II",
+      "केवल निष्कर्ष I अनुसरण करता है",
+      "दोनों I व II",
+      "न तो I न ही II"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Part of Rivers is Lakes -> Clean -> disjoint from Dirty -> Some Rivers are NOT Dirty (I follows). Meanwhile Clean can reside entirely inside Rivers (or include all Rivers/Lakes), so Some Clean are NOT Rivers is uncertain (II does not follow).",
+    "explanation_hi": "नदियों का जो भाग झील है वह स्वच्छ है और गंदा नहीं हो सकता (I सत्य); पर सभी स्वच्छ नदियाँ हो सकती हैं (II असत्य)।",
+    "shortcut_en": "Part of Rivers is Lakes -> Clean -> disjoint from Dirty -> Some Rivers are NOT Dirty (I follows). Meanwhile Clean can reside entirely inside",
+    "shortcut_hi": "नदियों का जो भाग झील है वह स्वच्छ है और गंदा नहीं हो सकता (I सत्य); पर सभी स्वच्छ नदियाँ हो सकती हैं (II असत्य)।",
+    "formula_text": "Directional asymmetry of Only a few",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Inequality",
+    "topic_name": "Multi-Branch Missing Symbol Completion",
+    "difficulty": "moderate",
+    "question_en": "Which symbols placed in order in `P _ Q _ R _ S` make BOTH `P > R` and `S ≤ Q` DEFINITELY TRUE?",
+    "question_hi": "व्यंजक `P _ Q _ R _ S` में रिक्त स्थानों पर कौन से चिह्न रखने से `P > R` व `S ≤ Q` दोनों निश्चित सत्य होंगे?",
+    "options_en": [
+      "< , ≥ , =",
+      "= , > , ≤",
+      "≥ , ≤ , >",
+      "> , ≥ , ≥"
+    ],
+    "options_hi": [
+      "< , ≥ , =",
+      "= , > , ≤",
+      "≥ , ≤ , >",
+      "> , ≥ , ≥"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Substituting `>, ≥, ≥` yields `P > Q ≥ R ≥ S`, which guarantees both `P > R` and `S ≤ Q` (`Q ≥ S`).",
+    "explanation_hi": "`P > Q ≥ R ≥ S` रखने पर दोनों शर्तें `P > R` व `S ≤ Q` पूर्ण होती हैं।",
+    "shortcut_en": "Substituting `>, ≥, ≥` yields `P > Q ≥ R ≥ S`, which guarantees both `P > R` and `S ≤ Q` (`Q ≥ S`).",
+    "shortcut_hi": "`P > Q ≥ R ≥ S` रखने पर दोनों शर्तें `P > R` व `S ≤ Q` पूर्ण होती हैं।",
+    "formula_text": "Align signs strictly in one direction",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Inequality",
+    "topic_name": "Not Equal & Greater-Less Four Conclusions",
+    "difficulty": "moderate",
+    "question_en": "Statements: X ≥ Y = Z; W < Z ≤ V; U > W. Which relation CANNOT be derived with certainty?",
+    "question_hi": "कथन: X ≥ Y = Z; W < Z ≤ V; U > W। इनमें से कौन सा संबंध निश्चित रूप से सिद्ध नहीं किया जा सकता?",
+    "options_en": [
+      "U ≥ Y",
+      "X ≥ Z",
+      "W < Y",
+      "V > W"
+    ],
+    "options_hi": [
+      "U ≥ Y",
+      "X ≥ Z",
+      "W < Y",
+      "V > W"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Since W < Z and W < U, both Z and U sit above W, breaking chain continuity between U and Z/Y -> U ≥ Y is uncertain (while X ≥ Z, W < Y, V > W all hold).",
+    "explanation_hi": "W दोनों U व Z से छोटा है, अतः U और Y के बीच कोई निश्चित संबंध नहीं निकलता।",
+    "shortcut_en": "Since W < Z and W < U, both Z and U sit above W, breaking chain continuity between U and Z/Y -> U ≥ Y is uncertain (while X ≥ Z, W < Y, V > ",
+    "shortcut_hi": "W दोनों U व Z से छोटा है, अतः U और Y के बीच कोई निश्चित संबंध नहीं निकलता।",
+    "formula_text": "Common lesser node breaks upper comparison",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Coded Inequality",
+    "topic_name": "Dollar Percent Hash Symbol Decode",
+    "difficulty": "moderate",
+    "question_en": "Decode: `A @ B` = `A ≤ B`; `A # B` = `A > B`; `A $ B` = `A = B`. Given `P # Q @ R $ S`, is `P # S` (`P > S`) definitely true?",
+    "question_hi": "कूट: `@` = `≤`, `#` = `>`, `$` = `=`। दिया है: `P # Q @ R $ S`। क्या `P # S` (`P > S`) निश्चित रूप से सत्य है?",
+    "options_en": [
+      "Definitely True",
+      "Definitely False",
+      "Cannot be determined (Possibly True)",
+      "Always Equal"
+    ],
+    "options_hi": [
+      "निश्चित सत्य",
+      "निश्चित असत्य",
+      "निश्चित नहीं (संदिग्ध)",
+      "सदैव बराबर"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Decoded: `P > Q ≤ R = S`. Opposite signs `>` and `≤` meet at Q, so P vs S cannot be determined.",
+    "explanation_hi": "कूट खोलने पर `P > Q ≤ R = S` मिलता है; विपरीत चिह्नों के कारण P व S में निश्चित संबंध नहीं बन सकता।",
+    "shortcut_en": "Decoded: `P > Q ≤ R = S`. Opposite signs `>` and `≤` meet at Q, so P vs S cannot be determined.",
+    "shortcut_hi": "कूट खोलने पर `P > Q ≤ R = S` मिलता है; विपरीत चिह्नों के कारण P व S में निश्चित संबंध नहीं बन सकता।",
+    "formula_text": "Decode operators then check opposing arrows",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Order & Ranking",
+    "topic_name": "Rank Interchange Two Students Total Check",
+    "difficulty": "moderate",
+    "question_en": "In a row of students facing North, Rahul is 11th from left and Deepa is 15th from right. After interchanging positions, Rahul becomes 19th from left. What is Deepa's NEW rank from the right end?",
+    "question_hi": "एक पंक्ति में राहुल बाएं से 11वां और दीपा दाएं से 15वीं है। स्थान बदलने पर राहुल बाएं से 19वां हो जाता है। दाएं छोर से दीपा का नया स्थान क्या होगा?",
+    "options_en": [
+      "22nd",
+      "23rd",
+      "24th",
+      "19th"
+    ],
+    "options_hi": [
+      "22वां",
+      "23वां",
+      "24वां",
+      "19वां"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Shift in Rahul's left rank = +8 (`11 -> 19`), so Deepa's right rank also shifts by +8 (`15 + 8 = 23rd`). Total = 19 + 15 - 1 = 33 -> 33 - 11 + 1 = 23.",
+    "explanation_hi": "राहुल का बायां स्थान +8 बढ़ा (11 -> 19), अतः दीपा का दायां स्थान भी +8 बढ़कर 15 + 8 = 23वां होगा।",
+    "shortcut_en": "Shift in Rahul's left rank = +8 (`11 -> 19`), so Deepa's right rank also shifts by +8 (`15 + 8 = 23rd`). Total = 19 + 15 - 1 = 33 -> 33 - 11",
+    "shortcut_hi": "राहुल का बायां स्थान +8 बढ़ा (11 -> 19), अतः दीपा का दायां स्थान भी +8 बढ़कर 15 + 8 = 23वां होगा।",
+    "formula_text": "Symmetric position shift invariant",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Alphanumeric",
+    "topic_name": "Element Counting After Removing Vowels & Symbols",
+    "difficulty": "moderate",
+    "question_en": "In `B 3 # E 7 K $ A 9 M % I 4 R @ U 6 T`, if ALL vowels and symbols are deleted, what is the SUM of the 2nd element from left and 2nd element from the RIGHT?",
+    "question_hi": "श्रेणी `B 3 # E 7 K $ A 9 M % I 4 R @ U 6 T` से सभी स्वर (Vowels) और प्रतीक हटाने पर बाएं से दूसरे और दाएं से दूसरे तत्व का योग क्या होगा?",
+    "options_en": [
+      "10",
+      "7",
+      "9",
+      "12"
+    ],
+    "options_hi": [
+      "10",
+      "7",
+      "9",
+      "12"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Remaining (Consonants + Digits): B, 3, 7, K, 9, M, 4, R, 6, T. 2nd from left = 3; 2nd from right = 6 -> sum = 3 + 6 = 9.",
+    "explanation_hi": "स्वर व प्रतीक हटाने पर: B, 3, 7, K, 9, M, 4, R, 6, T। बाएं से 2रा = 3 तथा दाएं से 2रा = 6 => योग = 9।",
+    "shortcut_en": "Remaining (Consonants + Digits): B, 3, 7, K, 9, M, 4, R, 6, T. 2nd from left = 3; 2nd from right = 6 -> sum = 3 + 6 = 9.",
+    "shortcut_hi": "स्वर व प्रतीक हटाने पर: B, 3, 7, K, 9, M, 4, R, 6, T। बाएं से 2रा = 3 तथा दाएं से 2रा = 6 => योग = 9।",
+    "formula_text": "Verify both indices resolve to digits",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Syllogism",
+    "topic_name": "Reverse Syllogism Identifying Statements",
+    "difficulty": "moderate",
+    "question_en": "Which set of statements GUARANTEES BOTH conclusions: `(I) All Cars can be Bikes` and `(II) Some Buses are NOT Cycles`?",
+    "question_hi": "कथनों का कौन सा समूह इन दोनों निष्कर्षों की गारंटी देता है: `(I) सभी कारें बाइक हो सकती हैं` तथा `(II) कुछ बसें साइकिल नहीं हैं`?",
+    "options_en": [
+      "All Cars are Buses; No Bus is Cycle; Some Buses are Bikes",
+      "No Car is Bike; All Buses are Cycles",
+      "All Cars are Cycles; No Cycle is Bike; Some Buses are Cars",
+      "Some Cars are Cycles; No Cycle is Bus"
+    ],
+    "options_hi": [
+      "सभी कारें बस हैं; कोई बस साइकिल नहीं है; कुछ बसें बाइक हैं",
+      "कोई कार बाइक नहीं है; सभी बसें साइकिल हैं",
+      "सभी कारें साइकिल हैं; कोई साइकिल बाइक नहीं है",
+      "कुछ कारें साइकिल हैं; कोई साइकिल बस नहीं है"
+    ],
+    "correct_option": 0,
+    "explanation_en": "With \"All Cars are Buses; No Bus is Cycle; Some Buses are Bikes\", Cars and Bikes have no negative barrier (so All Cars can be Bikes holds) and No Bus is Cycle guarantees Some Buses are NOT Cycles.",
+    "explanation_hi": "सभी कारें बस व कोई बस साइकिल नहीं होने से दोनों निष्कर्ष निश्चित सिद्ध होते हैं।",
+    "shortcut_en": "With \"All Cars are Buses; No Bus is Cycle; Some Buses are Bikes\", Cars and Bikes have no negative barrier (so All Cars can be Bikes holds) a",
+    "shortcut_hi": "सभी कारें बस व कोई बस साइकिल नहीं होने से दोनों निष्कर्ष निश्चित सिद्ध होते हैं।",
+    "formula_text": "Check negative barrier absence + negative subset",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Alphabet Series",
+    "topic_name": "3-Letter Words Alphabetical Reversal",
+    "difficulty": "moderate",
+    "question_en": "Words: `CAT, DOG, BAT, PEN, HUT`. If every word is written in REVERSE order (`TAC, GOD, ...`) and arranged alphabetically from left to right, which original word stands 3rd from the left?",
+    "question_hi": "शब्द `CAT, DOG, BAT, PEN, HUT`: प्रत्येक को उल्टा लिखकर वर्णमाला क्रम में सजाने पर बाएं से तीसरे स्थान पर कौन सा मूल शब्द आएगा?",
+    "options_en": [
+      "DOG (GOD)",
+      "HUT (TUH)",
+      "PEN (NEP)",
+      "BAT (TAB)"
+    ],
+    "options_hi": [
+      "DOG (GOD)",
+      "HUT (TUH)",
+      "PEN (NEP)",
+      "BAT (TAB)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Reversed: `TAC, GOD, TAB, NEP, TUH`. Sorted alphabetically: `GOD(DOG), NEP(PEN), TAB(BAT), TAC(CAT), TUH(HUT)`. 3rd from left = TAB (`BAT`).",
+    "explanation_hi": "उल्टे शब्द: GOD(1), NEP(2), TAB(3), TAC(4), TUH(5) => 3रा शब्द TAB (मूल BAT) है।",
+    "shortcut_en": "Reversed: `TAC, GOD, TAB, NEP, TUH`. Sorted alphabetically: `GOD(DOG), NEP(PEN), TAB(BAT), TAC(CAT), TUH(HUT)`. 3rd from left = TAB (`BAT`).",
+    "shortcut_hi": "उल्टे शब्द: GOD(1), NEP(2), TAB(3), TAC(4), TUH(5) => 3रा शब्द TAB (मूल BAT) है।",
+    "formula_text": "Sort reversed strings cleanly",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Data Sufficiency",
+    "topic_name": "Rank Comparison Five Friends Weight DS",
+    "difficulty": "moderate",
+    "question_en": "Among five friends A, B, C, D, E, who is the heaviest? (I) A is heavier than B & C, and lighter than E. (II) D is lighter than only E.",
+    "question_hi": "पाँच मित्रों A, B, C, D, E में सबसे भारी कौन है? (I) A, B व C से भारी और E से हल्का है। (II) D केवल E से हल्का है।",
+    "options_en": [
+      "Statement I alone is sufficient",
+      "Both I and II together are needed",
+      "Statement II alone is sufficient",
+      "Either I alone or II alone is sufficient"
+    ],
+    "options_hi": [
+      "केवल कथन I पर्याप्त है",
+      "I व II दोनों आवश्यक हैं",
+      "केवल कथन II पर्याप्त है",
+      "या तो I या II पर्याप्त है"
+    ],
+    "correct_option": 2,
+    "explanation_en": "From Statement II alone, \"D is lighter than ONLY E\" proves E is heavier than D and everyone else -> E is heaviest!",
+    "explanation_hi": "केवल कथन II (\"D केवल E से हल्का है\") से स्पष्ट है कि E सबसे भारी है।",
+    "shortcut_en": "From Statement II alone, \"D is lighter than ONLY E\" proves E is heavier than D and everyone else -> E is heaviest!",
+    "shortcut_hi": "केवल कथन II (\"D केवल E से हल्का है\") से स्पष्ट है कि E सबसे भारी है।",
+    "formula_text": "Word \"only\" fixes maximum cleanly",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Syllogism",
+    "topic_name": "A Few vs Few vs 100 Percent Mapping",
+    "difficulty": "moderate",
+    "question_en": "Statements: `100%` of Gold is Silver. `0%` of Silver is Copper. `40%` of Copper is Iron. Which conclusion DEFINITELY follows?",
+    "question_hi": "कथन: `100%` सोना चाँदी है। `0%` चाँदी ताँबा है। `40%` ताँबा लोहा है। कौन सा निष्कर्ष निश्चित रूप से अनुसरण करता है?",
+    "options_en": [
+      "Some Iron are NOT Gold",
+      "All Iron are Silver",
+      "Some Gold are Copper",
+      "No Iron is Silver"
+    ],
+    "options_hi": [
+      "कुछ लोहा सोना नहीं है",
+      "सभी लोहा चाँदी है",
+      "कुछ सोना ताँबा है",
+      "कोई लोहा चाँदी नहीं है"
+    ],
+    "correct_option": 0,
+    "explanation_en": "`100%` = All (`Gold ⊂ Silver`), `0%` = No (`Silver ∩ Copper = ∅`), `40%` = Some (`Iron ∩ Copper ≠ ∅`). Thus Iron shared with Copper can NEVER be Gold -> Some Iron are NOT Gold.",
+    "explanation_hi": "लोहे का वह 40% भाग जो ताँबा है, चाँदी/सोना नहीं हो सकता => कुछ लोहा सोना नहीं है।",
+    "shortcut_en": "`100%` = All (`Gold ⊂ Silver`), `0%` = No (`Silver ∩ Copper = ∅`), `40%` = Some (`Iron ∩ Copper ≠ ∅`). Thus Iron shared with Copper can NEVE",
+    "shortcut_hi": "लोहे का वह 40% भाग जो ताँबा है, चाँदी/सोना नहीं हो सकता => कुछ लोहा सोना नहीं है।",
+    "formula_text": "Translate 100%=All, 0%=No, k%=Some",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Inequality",
+    "topic_name": "Reverse Inequality Choice Check",
+    "difficulty": "moderate",
+    "question_en": "If `A = B < C ≤ D` is DEFINITELY TRUE, which relation MUST be DEFINITELY FALSE?",
+    "question_hi": "यदि `A = B < C ≤ D` निश्चित रूप से सत्य है, तो निम्न में से कौन सा संबंध निश्चित रूप से असत्य होगा?",
+    "options_en": [
+      "C > A",
+      "B < D",
+      "D ≥ C",
+      "A ≥ D"
+    ],
+    "options_hi": [
+      "C > A",
+      "B < D",
+      "D ≥ C",
+      "A ≥ D"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Since `A < D` holds strictly, `A ≥ D` contradicts it and is definitely false.",
+    "explanation_hi": "`A < D` निश्चित सत्य है, इसलिए `A ≥ D` निश्चित रूप से असत्य होगा।",
+    "shortcut_en": "Since `A < D` holds strictly, `A ≥ D` contradicts it and is definitely false.",
+    "shortcut_hi": "`A < D` निश्चित सत्य है, इसलिए `A ≥ D` निश्चित रूप से असत्य होगा।",
+    "formula_text": "Negate proven strict inequality",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Number Sequence",
+    "topic_name": "Even After Odd Counting Left-Right",
+    "difficulty": "moderate",
+    "question_en": "In `4 7 2 5 8 9 6 3 2 1 8 4 7 6`, how many EVEN digits are immediately preceded by an ODD digit AND immediately followed by an ODD digit?",
+    "question_hi": "अंक-श्रेणी `4 7 2 5 8 9 6 3 2 1 8 4 7 6` में ऐसे कितने सम अंक (Even) हैं जिनके ठीक पहले तथा ठीक बाद विषम अंक (Odd) हैं?",
+    "options_en": [
+      "3",
+      "4",
+      "5",
+      "2"
+    ],
+    "options_hi": [
+      "3",
+      "4",
+      "5",
+      "2"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Check Odd-Even-Odd triples: `7 2 5`, `5 8 9`, `9 6 3`, `3 2 1` -> total 4 (`1 8 4` fails, `7 6` ends at edge).",
+    "explanation_hi": "`725, 589, 963, 321` कुल 4 सम अंक दोनों ओर विषम अंकों से घिरे हैं।",
+    "shortcut_en": "Check Odd-Even-Odd triples: `7 2 5`, `5 8 9`, `9 6 3`, `3 2 1` -> total 4 (`1 8 4` fails, `7 6` ends at edge).",
+    "shortcut_hi": "`725, 589, 963, 321` कुल 4 सम अंक दोनों ओर विषम अंकों से घिरे हैं।",
+    "formula_text": "Scan Odd-Even-Odd window",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Order & Ranking",
+    "topic_name": "Overlap Case Minimum Strength Row",
+    "difficulty": "moderate",
+    "question_en": "In a row of students facing North, Karan is 16th from the left and Meera is 14th from the right. If there are 4 students between them, what is the MINIMUM possible number of students in the row?",
+    "question_hi": "एक पंक्ति में करण बाएं से 16वां व मीरा दाएं से 14वीं है और उनके बीच 4 छात्र हैं। पंक्ति में छात्रों की न्यूनतम संभव संख्या क्या होगी?",
+    "options_en": [
+      "34",
+      "25",
+      "24",
+      "26"
+    ],
+    "options_hi": [
+      "34",
+      "25",
+      "24",
+      "26"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Minimum occurs in overlapping position: Min = L + R - Between - 2 = 16 + 14 - 4 - 2 = 24.",
+    "explanation_hi": "अतिव्यापन (Overlap) स्थिति में न्यूनतम = 16 + 14 - 4 - 2 = 24।",
+    "shortcut_en": "Minimum occurs in overlapping position: Min = L + R - Between - 2 = 16 + 14 - 4 - 2 = 24.",
+    "shortcut_hi": "अतिव्यापन (Overlap) स्थिति में न्यूनतम = 16 + 14 - 4 - 2 = 24।",
+    "formula_text": "Min = L + R - B - 2",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Syllogism",
+    "topic_name": "Only A Few Chain Double Possibility",
+    "difficulty": "moderate",
+    "question_en": "Statements: Only a few Mobiles are Laptops. Only a few Laptops are Tablets. Conclusions: (I) All Mobiles can be Tablets. (II) All Tablets can be Mobiles.",
+    "question_hi": "कथन: केवल कुछ मोबाइल लैपटॉप हैं। केवल कुछ लैपटॉप टैबलेट हैं। निष्कर्ष: (I) सभी मोबाइल टैबलेट हो सकते हैं। (II) सभी टैबलेट मोबाइल हो सकते हैं।",
+    "options_en": [
+      "Both I and II follow",
+      "Only I follows",
+      "Only II follows",
+      "Neither I nor II follows"
+    ],
+    "options_hi": [
+      "I और II दोनों अनुसरण करते हैं",
+      "केवल I",
+      "केवल II",
+      "न तो I न ही II"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Since there is NO negative restriction directly between Mobile and Tablet, either set can fit completely inside the other (`All M can be T` and `All T can be M` both hold).",
+    "explanation_hi": "मोबाइल व टैबलेट के मध्य कोई सीधा नकारात्मक प्रतिबंध न होने से दोनों संभावनाएँ सत्य हैं।",
+    "shortcut_en": "Since there is NO negative restriction directly between Mobile and Tablet, either set can fit completely inside the other (`All M can be T` ",
+    "shortcut_hi": "मोबाइल व टैबलेट के मध्य कोई सीधा नकारात्मक प्रतिबंध न होने से दोनों संभावनाएँ सत्य हैं।",
+    "formula_text": "Indirectly connected Only-a-few leaves outer possibilities open",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Inequality",
+    "topic_name": "Three Equations Combined Four Checks",
+    "difficulty": "moderate",
+    "question_en": "Given `A > B = C`, `D ≤ C < E`, `F ≥ E`, which of the following is FALSE?",
+    "question_hi": "दिया है: `A > B = C`, `D ≤ C < E`, `F ≥ E`। निम्न में से कौन सा कथन असत्य (या अनिश्चित) है?",
+    "options_en": [
+      "B ≥ D",
+      "F > C",
+      "A > D",
+      "A < F"
+    ],
+    "options_hi": [
+      "B ≥ D",
+      "F > C",
+      "A > D",
+      "A < F"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Here `A > B = C < E ≤ F` reverses direction at `C`, so `A < F` is NOT definitely true (while B ≥ D, F > C, A > D are all definitely true).",
+    "explanation_hi": "A व F के बीच C पर चिह्न पलट जाते हैं (`>` और `<`), अतः `A < F` निश्चित नहीं है।",
+    "shortcut_en": "Here `A > B = C < E ≤ F` reverses direction at `C`, so `A < F` is NOT definitely true (while B ≥ D, F > C, A > D are all definitely true).",
+    "shortcut_hi": "A व F के बीच C पर चिह्न पलट जाते हैं (`>` और `<`), अतः `A < F` निश्चित नहीं है।",
+    "formula_text": "Detect pivot vertex direction change",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Alphabet Gap",
+    "topic_name": "Word CORPORATE Forward Backward Pairs",
+    "difficulty": "moderate",
+    "question_en": "How many letter pairs in `\"CORPORATE\"` have the same gap between them as in the English alphabet (count both forward and backward)?",
+    "question_hi": "शब्द `\"CORPORATE\"` में अक्षरों के ऐसे कितने युग्म हैं जिनके बीच उतने ही अक्षर हैं जितने अंग्रेजी वर्णमाला में (आगे व पीछे दोनों)?",
+    "options_en": [
+      "4",
+      "1",
+      "2",
+      "3"
+    ],
+    "options_hi": [
+      "4",
+      "1",
+      "2",
+      "3"
+    ],
+    "correct_option": 0,
+    "explanation_en": "In `\"CORPORATE\"` (`forward & backward`), matching pairs are `(P, R)`, `(R, T)`, `(P, T)`, and backward adjacent `(P, O)` -> total 4 pairs.",
+    "explanation_hi": "CORPORATE में `(P, R), (R, T), (P, T)` तथा उल्टे क्रम में `(P, O)` सहित कुल 4 अक्षर युग्म हैं।",
+    "shortcut_en": "In `\"CORPORATE\"` (`forward & backward`), matching pairs are `(P, R)`, `(R, T)`, `(P, T)`, and backward adjacent `(P, O)` -> total 4 pairs.",
+    "shortcut_hi": "CORPORATE में `(P, R), (R, T), (P, T)` तथा उल्टे क्रम में `(P, O)` सहित कुल 4 अक्षर युग्म हैं।",
+    "formula_text": "Verify |char(i)-char(j)| === j-i",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Syllogism",
+    "topic_name": "Some Not vs All Possibility Check",
+    "difficulty": "moderate",
+    "question_en": "Statements: Some Doctors are Teachers. All Teachers are Honest. No Honest is Lazy. Conclusions: (I) Some Doctors are NOT Lazy. (II) All Teachers being Doctors is a possibility.",
+    "question_hi": "कथन: कुछ डॉक्टर शिक्षक हैं। सभी शिक्षक ईमानदार हैं। कोई ईमानदार आलसी नहीं है। निष्कर्ष: (I) कुछ डॉक्टर आलसी नहीं हैं। (II) सभी शिक्षकों के डॉक्टर होने की संभावना है।",
+    "options_en": [
+      "Only I follows",
+      "Both I and II follow",
+      "Only II follows",
+      "Neither I nor II follows"
+    ],
+    "options_hi": [
+      "केवल I",
+      "I और II दोनों अनुसरण करते हैं",
+      "केवल II",
+      "न तो I न ही II"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Doctors overlapping Teachers are Honest and thus NOT Lazy (I follows). From Some Doctors are Teachers, All Teachers can sit inside Doctors (II follows).",
+    "explanation_hi": "शिक्षक वाले डॉक्टर ईमानदार हैं अतः आलसी नहीं हैं (I सत्य); कुछ से सभी की संभावना भी सत्य है (II सत्य)।",
+    "shortcut_en": "Doctors overlapping Teachers are Honest and thus NOT Lazy (I follows). From Some Doctors are Teachers, All Teachers can sit inside Doctors (",
+    "shortcut_hi": "शिक्षक वाले डॉक्टर ईमानदार हैं अतः आलसी नहीं हैं (I सत्य); कुछ से सभी की संभावना भी सत्य है (II सत्य)।",
+    "formula_text": "Some -> All other-way possibility",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Alphanumeric",
+    "topic_name": "Shift-5 Element From Current Anchor",
+    "difficulty": "moderate",
+    "question_en": "In `H 2 $ M 9 K % 4 R @ 7 L # 8 P * 5`, which element is 6th to the LEFT of the 4th element from the RIGHT end?",
+    "question_hi": "श्रेणी `H 2 $ M 9 K % 4 R @ 7 L # 8 P * 5` में दाएं से 4थे तत्व के बाएं 6ठा तत्व कौन सा होगा?",
+    "options_en": [
+      "%",
+      "R",
+      "4",
+      "@"
+    ],
+    "options_hi": [
+      "%",
+      "R",
+      "4",
+      "@"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Opposite directions (Left of Right) add up: 4 + 6 = 10th from RIGHT end. Counting from right: 5(1), *(2), P(3), 8(4), #(5), L(6), 7(7), @(8), R(9), 4(10) -> `4`.",
+    "explanation_hi": "दाएं से 4 + 6 = 10वां तत्व = `4`।",
+    "shortcut_en": "Opposite directions (Left of Right) add up: 4 + 6 = 10th from RIGHT end. Counting from right: 5(1), *(2), P(3), 8(4), #(5), L(6), 7(7), @(8)",
+    "shortcut_hi": "दाएं से 4 + 6 = 10वां तत्व = `4`।",
+    "formula_text": "Left of Right -> Add from Right",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Order & Ranking",
+    "topic_name": "Score Comparison Distinct Marks Puzzle",
+    "difficulty": "moderate",
+    "question_en": "In an exam among P, Q, R, S, T: Q scored higher than S and T; P scored lower than only R; T scored more than S. Who scored the SECOND HIGHEST?",
+    "question_hi": "पाँच मित्रों P, Q, R, S, T के अंकों में: Q ने S व T से अधिक अंक पाए; P केवल R से कम है; T ने S से अधिक अंक पाए। दूसरा सबसे अधिक अंक किसने प्राप्त किया?",
+    "options_en": [
+      "R",
+      "Q",
+      "T",
+      "P"
+    ],
+    "options_hi": [
+      "R",
+      "Q",
+      "T",
+      "P"
+    ],
+    "correct_option": 3,
+    "explanation_en": "\"P scored lower than ONLY R\" fixes Rank 1 = R and Rank 2 = P directly.",
+    "explanation_hi": "\"P केवल R से कम है\" से R प्रथम और P द्वितीय स्थान पर निश्चित होता है।",
+    "shortcut_en": "\"P scored lower than ONLY R\" fixes Rank 1 = R and Rank 2 = P directly.",
+    "shortcut_hi": "\"P केवल R से कम है\" से R प्रथम और P द्वितीय स्थान पर निश्चित होता है।",
+    "formula_text": "\"Lower than ONLY X\" = Rank 2",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Word Formation",
+    "topic_name": "Meaningful Words From Specific Letters",
+    "difficulty": "moderate",
+    "question_en": "Using the 2nd, 3rd, 5th, and 6th letters of `\"BREADTH\"` (from left) once each, how many meaningful English words can be formed?",
+    "question_hi": "शब्द `\"BREADTH\"` के बाएं से 2रे, 3रे, 5वें व 6ठे अक्षरों से एक-एक बार प्रयोग कर कितने सार्थक अंग्रेजी शब्द बन सकते हैं?",
+    "options_en": [
+      "One",
+      "More than two (DEAR, READ, DARE)",
+      "Two",
+      "None"
+    ],
+    "options_hi": [
+      "एक",
+      "दो से अधिक (DEAR, READ, DARE)",
+      "दो",
+      "कोई नहीं"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Letters from `\"BREADTH\"` (2nd=R, 3rd=E, 5th=A, 6th=D) form `DEAR`, `READ`, `DARE` -> More than two.",
+    "explanation_hi": "BREADTH से अक्षर R, E, A, D लेने पर DEAR, READ, DARE (दो से अधिक सार्थक शब्द) बनते हैं।",
+    "shortcut_en": "Letters from `\"BREADTH\"` (2nd=R, 3rd=E, 5th=A, 6th=D) form `DEAR`, `READ`, `DARE` -> More than two.",
+    "shortcut_hi": "BREADTH से अक्षर R, E, A, D लेने पर DEAR, READ, DARE (दो से अधिक सार्थक शब्द) बनते हैं।",
+    "formula_text": "Check all valid anagram forms",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Coded Inequality",
+    "topic_name": "Reverse True Statement Condition Selection",
+    "difficulty": "moderate",
+    "question_en": "Which of the following expressions guarantees BOTH `A > D` AND `F < C`?",
+    "question_hi": "निम्न में से किस व्यंजक से `A > D` और `F < C` दोनों निश्चित सत्य सिद्ध होते हैं?",
+    "options_en": [
+      "A ≥ B > C > D = F",
+      "A = B > C ≥ D ≥ F",
+      "A > B = C ≤ D > F",
+      "A < B ≤ C > D = F"
+    ],
+    "options_hi": [
+      "A ≥ B > C > D = F",
+      "A = B > C ≥ D ≥ F",
+      "A > B = C ≤ D > F",
+      "A < B ≤ C > D = F"
+    ],
+    "correct_option": 0,
+    "explanation_en": "In `A ≥ B > C > D = F`, strict signs ensure `A > D` and `C > F` (`F < C`) unconditionally.",
+    "explanation_hi": "`A ≥ B > C > D = F` में `A > D` (बीच में `>` होने से) और `F < C` (`C > D = F` से) दोनों निश्चित सत्य हैं।",
+    "shortcut_en": "In `A ≥ B > C > D = F`, strict signs ensure `A > D` and `C > F` (`F < C`) unconditionally.",
+    "shortcut_hi": "`A ≥ B > C > D = F` में `A > D` (बीच में `>` होने से) और `F < C` (`C > D = F` से) दोनों निश्चित सत्य हैं।",
+    "formula_text": "Verify strict inequality holds even at equality bounds",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Syllogism",
+    "topic_name": "Only A Few + No + All Cannot Be Possibility",
+    "difficulty": "moderate",
+    "question_en": "Statements: Only a few Clouds are Rain. No Rain is Dry. All Dry are Warm. Conclusions: (I) Some Clouds can never be Dry. (II) All Rain can be Warm.",
+    "question_hi": "कथन: केवल कुछ बादल वर्षा हैं। कोई वर्षा शुष्क नहीं है। सभी शुष्क गर्म हैं। निष्कर्ष: (I) कुछ बादल कभी शुष्क नहीं हो सकते। (II) सभी वर्षा गर्म हो सकती हैं।",
+    "options_en": [
+      "Only I follows",
+      "Only II follows",
+      "Both I and II follow",
+      "Neither I nor II follows"
+    ],
+    "options_hi": [
+      "केवल I",
+      "केवल II",
+      "I और II दोनों अनुसरण करते हैं",
+      "न तो I न ही II"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Clouds that are Rain cannot be Dry (I follows). Rain only avoids Dry, so Rain can easily sit completely inside the outer Warm circle (II follows).",
+    "explanation_hi": "जो बादल वर्षा हैं वे शुष्क नहीं हो सकते (I), और वर्षा शुष्क से बचते हुए पूरे गर्म वृत्त में आ सकती है (II)।",
+    "shortcut_en": "Clouds that are Rain cannot be Dry (I follows). Rain only avoids Dry, so Rain can easily sit completely inside the outer Warm circle (II fol",
+    "shortcut_hi": "जो बादल वर्षा हैं वे शुष्क नहीं हो सकते (I), और वर्षा शुष्क से बचते हुए पूरे गर्म वृत्त में आ सकती है (II)।",
+    "formula_text": "All Dry in Warm does not block Rain in Warm",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Alphanumeric",
+    "topic_name": "Count Letters Between Two Symbols",
+    "difficulty": "moderate",
+    "question_en": "In `P @ 4 R # K 8 M $ 2 T % 7 V & L 5`, how many elements sit strictly between `#` and the symbol immediately preceding `L`?",
+    "question_hi": "श्रेणी `P @ 4 R # K 8 M $ 2 T % 7 V & L 5` में `#` और `L` के ठीक पहले वाले प्रतीक (`&`) के ठीक बीच कुल कितने तत्व हैं?",
+    "options_en": [
+      "8",
+      "10",
+      "7",
+      "9"
+    ],
+    "options_hi": [
+      "8",
+      "10",
+      "7",
+      "9"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Index of `#` = 4; symbol immediately before `L` is `&` at index 14 -> elements strictly between 4 and 14 = 14 - 4 - 1 = 9 (`K, 8, M, $, 2, T, %, 7, V`).",
+    "explanation_hi": "`#` और `&` के बीच `K, 8, M, $, 2, T, %, 7, V` कुल 9 तत्व हैं।",
+    "shortcut_en": "Index of `#` = 4; symbol immediately before `L` is `&` at index 14 -> elements strictly between 4 and 14 = 14 - 4 - 1 = 9 (`K, 8, M, $, 2, T",
+    "shortcut_hi": "`#` और `&` के बीच `K, 8, M, $, 2, T, %, 7, V` कुल 9 तत्व हैं।",
+    "formula_text": "Index difference - 1",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Syllogism",
+    "topic_name": "Four-Statement PO Mains Nested Only-A-Few",
+    "difficulty": "hard",
+    "question_en": "Statements: Only a few Codes are Java. All Java are Python. No Python is C++. Only C++ are Rust. Conclusions: (I) Some Rust can be Java. (II) Some Codes are NOT C++.",
+    "question_hi": "कथन: केवल कुछ कोड जावा हैं। सभी जावा पायथन हैं। कोई पायथन C++ नहीं है। केवल C++ रस्ट हैं। निष्कर्ष: (I) कुछ रस्ट जावा हो सकते हैं। (II) कुछ कोड C++ नहीं हैं।",
+    "options_en": [
+      "Only Conclusion I follows",
+      "Only Conclusion II follows",
+      "Both I and II follow",
+      "Neither I nor II follows"
+    ],
+    "options_hi": [
+      "केवल I",
+      "केवल निष्कर्ष II अनुसरण करता है",
+      "I व II दोनों",
+      "न तो I न ही II"
+    ],
+    "correct_option": 1,
+    "explanation_en": "\"Only C++ are Rust\" locks Rust exclusively inside C++, and Python is disjoint from C++, so Rust can NEVER touch Java/Python (I false). Part of Codes in Java/Python can never be C++ (II follows).",
+    "explanation_hi": "केवल C++ रस्ट होने से रस्ट जावा नहीं हो सकता (I असत्य); कोड का जावा भाग C++ नहीं हो सकता (II सत्य)।",
+    "shortcut_en": "\"Only C++ are Rust\" locks Rust exclusively inside C++, and Python is disjoint from C++, so Rust can NEVER touch Java/Python (I false). Part ",
+    "shortcut_hi": "केवल C++ रस्ट होने से रस्ट जावा नहीं हो सकता (I असत्य); कोड का जावा भाग C++ नहीं हो सकता (II सत्य)।",
+    "formula_text": "Only exclusivity + subset exclusion",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Coded Inequality",
+    "topic_name": "Five-Symbol Coded Branching PO Mains",
+    "difficulty": "hard",
+    "question_en": "Symbols: `©` means `≥`, `@` means `>`, `%` means `=`, `#` means `≤`, `&` means `<`. Given: `M # N % P @ Q; R © Q; S & R`. Which conclusion DEFINITELY holds?",
+    "question_hi": "कूट: `©`=`≥`, `@`=`>`, `%`=`=`, `#`=`≤`, `&`=`<`। कथन: `M # N % P @ Q; R © Q; S & R`। कौन सा निष्कर्ष निश्चित सत्य है?",
+    "options_en": [
+      "N @ Q (N > Q)",
+      "M © Q",
+      "R @ P",
+      "S # Q"
+    ],
+    "options_hi": [
+      "N @ Q (N > Q)",
+      "M © Q",
+      "R @ P",
+      "S # Q"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Decode: `M ≤ N = P > Q ≤ R > S`. Here `N = P > Q` proves `N > Q` (`N @ Q`) definitely (`M` vs `Q` opposes `≤` and `>`).",
+    "explanation_hi": "`M ≤ N = P > Q ≤ R > S` से केवल `N > Q` (`N @ Q`) निश्चित सिद्ध होता है।",
+    "shortcut_en": "Decode: `M ≤ N = P > Q ≤ R > S`. Here `N = P > Q` proves `N > Q` (`N @ Q`) definitely (`M` vs `Q` opposes `≤` and `>`).",
+    "shortcut_hi": "`M ≤ N = P > Q ≤ R > S` से केवल `N > Q` (`N @ Q`) निश्चित सिद्ध होता है।",
+    "formula_text": "Multi-branch inequality decoding",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Syllogism",
+    "topic_name": "Definite vs Possibility 4-Statement Filter",
+    "difficulty": "hard",
+    "question_en": "Statements: Some Gold are Platinum. Only a few Platinum are Diamond. All Diamond are Gems. No Gem is Stone. Which of these is DEFINITELY FALSE?",
+    "question_hi": "कथन: कुछ सोना प्लैटिनम हैं। केवल कुछ प्लैटिनम हीरे हैं। सभी हीरे रत्न हैं। कोई रत्न पत्थर नहीं है। निम्न में से कौन निश्चित रूप से असत्य (Impossible) है?",
+    "options_en": [
+      "All Gold can be Stones",
+      "Some Gold are Diamonds is a possibility",
+      "All Platinum can be Gold",
+      "All Diamonds being Stones is DEFINITELY FALSE"
+    ],
+    "options_hi": [
+      "सभी सोना पत्थर हो सकते हैं",
+      "कुछ सोने के हीरे होने की संभावना है",
+      "सभी प्लैटिनम सोने हो सकते हैं",
+      "सभी हीरों का पत्थर होना निश्चित असत्य है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Since All Diamond ⊂ Gem and No Gem is Stone, No Diamond can ever be Stone — making \"All Diamonds are Stones\" definitely false.",
+    "explanation_hi": "सभी हीरे रत्न हैं और कोई रत्न पत्थर नहीं है, अतः हीरा कभी पत्थर नहीं हो सकता।",
+    "shortcut_en": "Since All Diamond ⊂ Gem and No Gem is Stone, No Diamond can ever be Stone — making \"All Diamonds are Stones\" definitely false.",
+    "shortcut_hi": "सभी हीरे रत्न हैं और कोई रत्न पत्थर नहीं है, अतः हीरा कभी पत्थर नहीं हो सकता।",
+    "formula_text": "Direct negative chain contradiction",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Order & Ranking",
+    "topic_name": "Minimum & Maximum Overlap With 3 Anchors",
+    "difficulty": "hard",
+    "question_en": "In a queue facing North, A is 18th from front, B is 13th from back, and C sits EXACTLY midway between A and B. If total people in the queue are 26, what is C's rank from the FRONT?",
+    "question_hi": "26 व्यक्तियों की कतार में A आगे से 18वां तथा B पीछे से 13वां है। C ठीक A और B के मध्य में बैठा है। आगे से C का स्थान क्या होगा?",
+    "options_en": [
+      "17th from front",
+      "16th from front",
+      "15th from front",
+      "18th from front"
+    ],
+    "options_hi": [
+      "आगे से 17वां",
+      "आगे से 16वां",
+      "आगे से 15वां",
+      "आगे से 18वां"
+    ],
+    "correct_option": 1,
+    "explanation_en": "B from front = 26 - 13 + 1 = 14th. Midway between 14th and 18th = (14 + 18)/2 = 16th from front.",
+    "explanation_hi": "B आगे से 26 - 13 + 1 = 14वां व A = 18वां => ठीक मध्य = (14 + 18)/2 = 16वां।",
+    "shortcut_en": "B from front = 26 - 13 + 1 = 14th. Midway between 14th and 18th = (14 + 18)/2 = 16th from front.",
+    "shortcut_hi": "B आगे से 26 - 13 + 1 = 14वां व A = 18वां => ठीक मध्य = (14 + 18)/2 = 16वां।",
+    "formula_text": "Convert both ranks to same end then average",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Coded Ineq Filler",
+    "topic_name": "Ensure Definite True & Definitely False",
+    "difficulty": "hard",
+    "question_en": "What should replace `?` and `$` respectively in `K > L ? M = N $ P` so that BOTH `K > N` is DEFINITELY TRUE and `L ≤ P` is DEFINITELY FALSE?",
+    "question_hi": "व्यंजक `K > L ? M = N $ P` में `?` व `$` के स्थान पर क्रमशः क्या रखें ताकि `K > N` निश्चित सत्य और `L ≤ P` निश्चित असत्य हो?",
+    "options_en": [
+      "< and =",
+      "≤ and >",
+      "≥ and >",
+      "≥ and <"
+    ],
+    "options_hi": [
+      "< और =",
+      "≤ और >",
+      "≥ और >",
+      "≥ और <"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Putting `? = ≥` and `$ = >` yields `K > L ≥ M = N > P`, giving `K > N` (True) and `L > P` (making `L ≤ P` Definitely False!).",
+    "explanation_hi": "`K > L ≥ M = N > P` रखने से `K > N` सत्य और `L > P` होने से `L ≤ P` निश्चित असत्य होता है।",
+    "shortcut_en": "Putting `? = ≥` and `$ = >` yields `K > L ≥ M = N > P`, giving `K > N` (True) and `L > P` (making `L ≤ P` Definitely False!).",
+    "shortcut_hi": "`K > L ≥ M = N > P` रखने से `K > N` सत्य और `L > P` होने से `L ≤ P` निश्चित असत्य होता है।",
+    "formula_text": "Verify strict chain for falsifying opposite relation",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Syllogism",
+    "topic_name": "Only A Few + Unless/Never Conditional Check",
+    "difficulty": "hard",
+    "question_en": "Statements: All Waters are Pure. Only a few Pure are Cold. No Cold is Hot. Conclusions: (I) All Cold being Water is a possibility. (II) All Pure can NEVER be Hot.",
+    "question_hi": "कथन: सभी पानी शुद्ध हैं। केवल कुछ शुद्ध ठंडे हैं। कोई ठंडा गर्म नहीं है। निष्कर्ष: (I) सभी ठंडे के पानी होने की संभावना है। (II) सभी शुद्ध कभी गर्म नहीं हो सकते।",
+    "options_en": [
+      "Both I and II follow",
+      "Only I follows",
+      "Only II follows",
+      "Neither I nor II follows"
+    ],
+    "options_hi": [
+      "I और II दोनों अनुसरण करते हैं",
+      "केवल I",
+      "केवल II",
+      "न तो I न ही II"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Since Water is inside Pure and Cold overlaps Pure (with some Cold possibly inside Water), All Cold can sit inside Water (I holds). Some Pure are Cold and No Cold is Hot, so All Pure can NEVER be Hot (II holds).",
+    "explanation_hi": "सभी ठंडे पानी के भीतर आ सकते हैं (I) तथा शुद्ध का ठंडा भाग कभी गर्म नहीं हो सकता (II)।",
+    "shortcut_en": "Since Water is inside Pure and Cold overlaps Pure (with some Cold possibly inside Water), All Cold can sit inside Water (I holds). Some Pure",
+    "shortcut_hi": "सभी ठंडे पानी के भीतर आ सकते हैं (I) तथा शुद्ध का ठंडा भाग कभी गर्म नहीं हो सकता (II)।",
+    "formula_text": "Check nested subset vs partial overlap",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Alphanumeric Stepwise",
+    "topic_name": "Two-Rule Rearrangement Alphanumeric Chain",
+    "difficulty": "hard",
+    "question_en": "Step-1 on `5 K % 8 B @ 3 D 6 # T 9`: Drop all symbols. Step-2: Move all numbers (preserving their relative order) BEFORE all letters (in original order). In the final list, what is the 4th element from the RIGHT?",
+    "question_hi": "चरण-1 (`5 K % 8 B @ 3 D 6 # T 9`): सभी प्रतीक हटाएँ। चरण-2: सभी अंकों को (उसी क्रम में) सभी अक्षरों से पहले रखें। अंतिम क्रम में दाएं से 4था तत्व कौन सा होगा?",
+    "options_en": [
+      "B",
+      "D",
+      "K",
+      "9"
+    ],
+    "options_hi": [
+      "B",
+      "D",
+      "K",
+      "9"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Drop symbols: `5 K 8 B 3 D 6 T 9`. Digits before letters: `5 8 3 6 9 K B D T`. Counting from right: 1:T, 2:D, 3:B, 4:K -> `K`.",
+    "explanation_hi": "नया क्रम: `5 8 3 6 9 K B D T` => दाएं से 4था अक्षर K है।",
+    "shortcut_en": "Drop symbols: `5 K 8 B 3 D 6 T 9`. Digits before letters: `5 8 3 6 9 K B D T`. Counting from right: 1:T, 2:D, 3:B, 4:K -> `K`.",
+    "shortcut_hi": "नया क्रम: `5 8 3 6 9 K B D T` => दाएं से 4था अक्षर K है।",
+    "formula_text": "Simulate two-stage array filter",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Digit-Word Operations",
+    "topic_name": "Odd+1 Even-2 Distinct Sum Check",
+    "difficulty": "hard",
+    "question_en": "In the number `6385472`, add `1` to each ODD digit and subtract `2` from each EVEN digit. What is the sum of the 2nd digit from left and 3rd digit from right in the new number?",
+    "question_hi": "संख्या `6385472` में प्रत्येक विषम अंक में `1` जोड़ें व प्रत्येक सम अंक से `2` घटाएँ। प्राप्त नई संख्या के बाएं से दूसरे और दाएं से तीसरे अंक का योग क्या होगा?",
+    "options_en": [
+      "8",
+      "10",
+      "6",
+      "4"
+    ],
+    "options_hi": [
+      "8",
+      "10",
+      "6",
+      "4"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Digits `6,3,8,5,4,7,2` become `4, 4, 6, 6, 2, 8, 0`. 2nd from left = 4; 3rd from right = 2 -> sum = 4 + 2 = 6.",
+    "explanation_hi": "नए अंक `4, 4, 6, 6, 2, 8, 0`: बाएं से 2रा = 4, दाएं से 3रा = 2 => योग = 6।",
+    "shortcut_en": "Digits `6,3,8,5,4,7,2` become `4, 4, 6, 6, 2, 8, 0`. 2nd from left = 4; 3rd from right = 2 -> sum = 4 + 2 = 6.",
+    "shortcut_hi": "नए अंक `4, 4, 6, 6, 2, 8, 0`: बाएं से 2रा = 4, दाएं से 3रा = 2 => योग = 6।",
+    "formula_text": "Even-2 Odd+1 without overflow",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Syllogism",
+    "topic_name": "Three-Option Possibility Denial Verification",
+    "difficulty": "hard",
+    "question_en": "Statements: Only a few Trains are Express. Only Express are Fast. No Express is Slow. Which conclusion is DEFINITELY FALSE?",
+    "question_hi": "कथन: केवल कुछ ट्रेन एक्सप्रेस हैं। केवल एक्सप्रेस तेज (Fast) हैं। कोई एक्सप्रेस धीमी नहीं है। निम्न में से कौन निश्चित असत्य है?",
+    "options_en": [
+      "Some Trains are Fast",
+      "Some Trains are NOT Express",
+      "Some Trains are Slow is a possibility",
+      "No Fast is Slow"
+    ],
+    "options_hi": [
+      "कुछ ट्रेन तेज (Fast) हैं",
+      "कुछ ट्रेन एक्सप्रेस नहीं हैं",
+      "कुछ ट्रेनों के धीमे होने की संभावना है",
+      "कोई तेज धीमा नहीं है"
+    ],
+    "correct_option": 0,
+    "explanation_en": "\"Only Express are Fast\" restricts Fast EXCLUSIVELY to Express — no other category like Trains can overlap Fast! Hence \"Some Trains are Fast\" is definitely false.",
+    "explanation_hi": "\"केवल एक्सप्रेस तेज हैं\" के कारण कोई भी ट्रेन तेज (Fast) नहीं हो सकती, अतः यह निश्चित असत्य है।",
+    "shortcut_en": "\"Only Express are Fast\" restricts Fast EXCLUSIVELY to Express — no other category like Trains can overlap Fast! Hence \"Some Trains are Fast\"",
+    "shortcut_hi": "\"केवल एक्सप्रेस तेज हैं\" के कारण कोई भी ट्रेन तेज (Fast) नहीं हो सकती, अतः यह निश्चित असत्य है।",
+    "formula_text": "\"Only A are B\" forbids B overlapping third sets",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Syllogism, Inequalities & Alphanumeric",
+    "chapter_name": "Inequality",
+    "topic_name": "Conditional Reverse Assumption Deduction",
+    "difficulty": "hard",
+    "question_en": "In order to make `P > S` DEFINITELY FALSE (`P ≤ S`), which relation MUST hold along with `P ≤ Q ≤ R`?",
+    "question_hi": "`P > S` को निश्चित रूप से असत्य बनाने के लिए `P ≤ Q ≤ R` के साथ कौन सा कथन जुड़ा होना आवश्यक है?",
+    "options_en": [
+      "S < R",
+      "R ≤ S",
+      "Q > S",
+      "R > S"
+    ],
+    "options_hi": [
+      "S < R",
+      "R ≤ S",
+      "Q > S",
+      "R > S"
+    ],
+    "correct_option": 1,
+    "explanation_en": "With `P ≤ Q ≤ R ≤ S`, we get `P ≤ S`, which makes `P > S` definitely false.",
+    "explanation_hi": "`P ≤ Q ≤ R ≤ S` से `P ≤ S` सिद्ध होता है, जो `P > S` को निश्चित असत्य बनाता है।",
+    "shortcut_en": "With `P ≤ Q ≤ R ≤ S`, we get `P ≤ S`, which makes `P > S` definitely false.",
+    "shortcut_hi": "`P ≤ Q ≤ R ≤ S` से `P ≤ S` सिद्ध होता है, जो `P > S` को निश्चित असत्य बनाता है।",
+    "formula_text": "Maintain ≤ chain to falsify >",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl",
+      "rrb-ntpc"
+    ]
+  }
+]

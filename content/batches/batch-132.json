@@ -1,0 +1,1702 @@
+[
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "Floor Puzzle Basic",
+    "topic_name": "5-Floor Building Anchor Inference",
+    "difficulty": "easy",
+    "question_en": "Five executives A, B, C, D, E live on floors 1 to 5 (1 bottom, 5 top). C lives on floor 3. A lives immediately above C. E lives on the bottommost floor (1). D lives immediately above E. On which floor does B live?",
+    "question_hi": "पाँच अधिकारी A, B, C, D, E 1 से 5 मंजिलों पर रहते हैं। C=3, A ठीक C के ऊपर (4), E=1, D ठीक E के ऊपर (2) है। B किस मंजिल पर रहता है?",
+    "options_en": [
+      "Floor 2",
+      "Floor 5 (Top)",
+      "Floor 4",
+      "Floor 1"
+    ],
+    "options_hi": [
+      "मंजिल 2",
+      "मंजिल 5 (शीर्ष)",
+      "मंजिल 4",
+      "मंजिल 1"
+    ],
+    "correct_option": 1,
+    "explanation_en": "1=E, 2=D, 3=C, 4=A -> remaining Floor 5 = B.",
+    "explanation_hi": "1=E, 2=D, 3=C, 4=A => शेष मंजिल 5 = B।",
+    "shortcut_en": "1=E, 2=D, 3=C, 4=A -> remaining Floor 5 = B.",
+    "shortcut_hi": "1=E, 2=D, 3=C, 4=A => शेष मंजिल 5 = B।",
+    "formula_text": "Slot elimination",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "Day Puzzle Basic",
+    "topic_name": "Mon-Fri Bank Desk Schedule",
+    "difficulty": "easy",
+    "question_en": "Five seminars (P, Q, R, S, T) run Mon to Fri (1/day). Q is on Tuesday. S is immediately after Q. T is on Friday. P is NOT on Monday. Which seminar is on Monday?",
+    "question_hi": "पाँच सेमिनार P, Q, R, S, T सोम से शुक्र हैं। Q मंगलवार, S ठीक Q के बाद (बुध), T शुक्रवार, व P सोमवार को नहीं है। सोमवार को कौन सा सेमिनार है?",
+    "options_en": [
+      "P",
+      "S",
+      "Q",
+      "R"
+    ],
+    "options_hi": [
+      "P",
+      "S",
+      "Q",
+      "R"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Tue=Q, Wed=S, Fri=T. Left: Mon & Thu for P, R. P not Monday -> Mon=R, Thu=P.",
+    "explanation_hi": "मंगल=Q, बुध=S, शुक्र=T; P सोम को नहीं => सोम=R, गुरु=P।",
+    "shortcut_en": "Tue=Q, Wed=S, Fri=T. Left: Mon & Thu for P, R. P not Monday -> Mon=R, Thu=P.",
+    "shortcut_hi": "मंगल=Q, बुध=S, शुक्र=T; P सोम को नहीं => सोम=R, गुरु=P।",
+    "formula_text": "Negative elimination",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "Box Puzzle Basic",
+    "topic_name": "5-Box Vertical Stack Check",
+    "difficulty": "easy",
+    "question_en": "Five colour boxes Red, Blue, Green, Yellow, White are stacked vertically (top to bottom 5 to 1). Blue is at the bottom (1). Green is immediately above Yellow. White is at the very top (5). Only Red sits between White and Green. Which box is on position 3?",
+    "question_hi": "पाँच डिब्बे (ऊपर 5 से नीचे 1): नीला=1, सफेद=5, सफेद व हरा के बीच केवल लाल है, व हरा ठीक पीले के ऊपर है। स्थान 3 पर कौन सा डिब्बा है?",
+    "options_en": [
+      "Red",
+      "Yellow",
+      "Green",
+      "Blue"
+    ],
+    "options_hi": [
+      "लाल",
+      "पीला",
+      "हरा (Green)",
+      "नीला"
+    ],
+    "correct_option": 2,
+    "explanation_en": "5=White, 4=Red, 3=Green, 2=Yellow, 1=Blue.",
+    "explanation_hi": "5=सफेद, 4=लाल, 3=हरा, 2=पीला, 1=नीला।",
+    "shortcut_en": "5=White, 4=Red, 3=Green, 2=Yellow, 1=Blue.",
+    "shortcut_hi": "5=सफेद, 4=लाल, 3=हरा, 2=पीला, 1=नीला।",
+    "formula_text": "Top-down placement",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "Comparison Puzzle",
+    "topic_name": "Weight Ranking 5 Managers",
+    "difficulty": "easy",
+    "question_en": "Among 5 managers M, N, O, P, Q: O is heavier than M and P. N is lighter than ONLY Q among all five! Which manager is the SECOND HEAVIEST?",
+    "question_hi": "पाँच प्रबंधकों M, N, O, P, Q में: O, M व P से भारी है; तथा N सभी पाँच में से केवल Q से हल्का है! दूसरा सबसे भारी कौन है?",
+    "options_en": [
+      "Q (heaviest)",
+      "N",
+      "O",
+      "M"
+    ],
+    "options_hi": [
+      "Q",
+      "N",
+      "O",
+      "M"
+    ],
+    "correct_option": 1,
+    "explanation_en": "\"N is lighter than ONLY Q\" directly locks 1st = Q, 2nd = N.",
+    "explanation_hi": "\"N केवल Q से हल्का है\" => सबसे भारी Q व दूसरा सबसे भारी N।",
+    "shortcut_en": "\"N is lighter than ONLY Q\" directly locks 1st = Q, 2nd = N.",
+    "shortcut_hi": "\"N केवल Q से हल्का है\" => सबसे भारी Q व दूसरा सबसे भारी N।",
+    "formula_text": "Read \"ONLY\" quantifier carefully",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "Designation Puzzle",
+    "topic_name": "Bank Hierarchy Order Clerk to GM",
+    "difficulty": "easy",
+    "question_en": "In strict seniority (GM > DGM > AGM > Manager > Clerk), B is senior to C and D. A is immediately junior to GM (E). D is the juniormost (Clerk). Who holds the AGM position?",
+    "question_hi": "वरिष्ठता क्रम (GM > DGM > AGM > Manager > Clerk): E=GM, A ठीक E से कनिष्ठ (DGM), D=Clerk, तथा B, C से वरिष्ठ है। AGM पद पर कौन है?",
+    "options_en": [
+      "A (DGM)",
+      "C (Manager)",
+      "E (GM)",
+      "B"
+    ],
+    "options_hi": [
+      "A",
+      "C",
+      "E",
+      "B"
+    ],
+    "correct_option": 3,
+    "explanation_en": "1=GM(E), 2=DGM(A), 5=Clerk(D). Since B > C -> 3=AGM(B), 4=Manager(C).",
+    "explanation_hi": "1=E, 2=A, 3=B, 4=C, 5=D => AGM = B।",
+    "shortcut_en": "1=GM(E), 2=DGM(A), 5=Clerk(D). Since B > C -> 3=AGM(B), 4=Manager(C).",
+    "shortcut_hi": "1=E, 2=A, 3=B, 4=C, 5=D => AGM = B।",
+    "formula_text": "Fixed top/bottom anchors",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "Month Puzzle Basic",
+    "topic_name": "Four Months March April May June",
+    "difficulty": "easy",
+    "question_en": "Four audits occur in Mar, Apr, May, Jun (1/month): P is in a 30-day month. Q is immediately after P. R is in March. Which month holds S?",
+    "question_hi": "चार ऑडिट मार्च (31), अप्रैल (30), मई (31), जून (30) में हैं: R=मार्च; P 30-दिन के महीने में है और Q ठीक P के बाद है। S किस महीने में है?",
+    "options_en": [
+      "June (30 days)",
+      "April",
+      "May",
+      "March"
+    ],
+    "options_hi": [
+      "जून (30 दिन)",
+      "अप्रैल",
+      "मई",
+      "मार्च"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Wait: 30-day months are April and June! If P=June, Q cannot be immediately after P! So P=April, Q=May -> remaining June = S!",
+    "explanation_hi": "P=अप्रैल (क्योंकि जून के बाद कोई माह नहीं), Q=मई, R=मार्च => शेष जून = S।",
+    "shortcut_en": "Wait: 30-day months are April and June! If P=June, Q cannot be immediately after P! So P=April, Q=May -> remaining June = S!",
+    "shortcut_hi": "P=अप्रैल (क्योंकि जून के बाद कोई माह नहीं), Q=मई, R=मार्च => शेष जून = S।",
+    "formula_text": "30-day constraint",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "Age Puzzle Basic",
+    "topic_name": "Birth Years 5 Friends Simple Order",
+    "difficulty": "easy",
+    "question_en": "Five candidates have distinct birth years: 1995, 1998, 2000, 2001, 2003. A was born in a leap year. B is 3 years younger than C (`C=1998 -> B=2001`). D is the oldest. In which year was E born?",
+    "question_hi": "पाँच मित्रों के जन्म वर्ष 1995, 1998, 2000, 2001, 2003 हैं। A का जन्म लीप वर्ष में हुआ; B, C से 3 वर्ष छोटा है; D सबसे बड़ा (1995) है। E किस वर्ष जन्मा?",
+    "options_en": [
+      "2000 (A)",
+      "2003",
+      "2001 (B)",
+      "1998 (C)"
+    ],
+    "options_hi": [
+      "2000",
+      "2003",
+      "2001",
+      "1998"
+    ],
+    "correct_option": 1,
+    "explanation_en": "D=1995, A=2000 (leap year), C=1998 & B=2001 (3-yr gap -> only 1998/2001 fits!) -> remaining 2003 = E.",
+    "explanation_hi": "D=1995, A=2000, C=1998, B=2001 => E = 2003।",
+    "shortcut_en": "D=1995, A=2000 (leap year), C=1998 & B=2001 (3-yr gap -> only 1998/2001 fits!) -> remaining 2003 = E.",
+    "shortcut_hi": "D=1995, A=2000, C=1998, B=2001 => E = 2003।",
+    "formula_text": "Exact arithmetic gap check",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "Linear Row Basic",
+    "topic_name": "Six Friends North Left-Right Shift",
+    "difficulty": "easy",
+    "question_en": "Five people P, Q, R, S, T face North in a row. R is at the exact center. P is immediate left of R. S is at the extreme right end. T is NOT a neighbour of S. Who sits immediate RIGHT of R?",
+    "question_hi": "पाँच व्यक्ति P, Q, R, S, T उत्तर की ओर बैठे हैं: R ठीक मध्य में, P ठीक R के बाएं, S दाएं छोर पर, तथा T, S का पड़ोसी नहीं है। R के ठीक दाएं कौन बैठा है?",
+    "options_en": [
+      "T",
+      "P",
+      "S",
+      "Q"
+    ],
+    "options_hi": [
+      "T",
+      "P",
+      "S",
+      "Q"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Center 3=R, 2=P, 5=S -> T not next to S(5) -> T=1 -> remaining 4 = Q (immediate right of R).",
+    "explanation_hi": "क्रम: T(1), P(2), R(3), Q(4), S(5) => R के ठीक दाएं Q बैठा है।",
+    "shortcut_en": "Center 3=R, 2=P, 5=S -> T not next to S(5) -> T=1 -> remaining 4 = Q (immediate right of R).",
+    "shortcut_hi": "क्रम: T(1), P(2), R(3), Q(4), S(5) => R के ठीक दाएं Q बैठा है।",
+    "formula_text": "Eliminate neighbour constraint",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "Order Puzzle Basic",
+    "topic_name": "Height & Marks Dual Ordering",
+    "difficulty": "easy",
+    "question_en": "Among 4 clerks K, L, M, N: M scored more than K and L. N scored MORE than M. Who got the LOWEST or second-highest? Specifically, who scored HIGHEST?",
+    "question_hi": "चार क्लर्कों K, L, M, N में M ने K व L से अधिक और N ने M से अधिक अंक प्राप्त किए। सर्वाधिक अंक किसने प्राप्त किए?",
+    "options_en": [
+      "N",
+      "M",
+      "K",
+      "L"
+    ],
+    "options_hi": [
+      "N",
+      "M",
+      "K",
+      "L"
+    ],
+    "correct_option": 0,
+    "explanation_en": "N > M > (K, L) -> N is highest.",
+    "explanation_hi": "N > M > (K, L) => N सर्वोच्च है।",
+    "shortcut_en": "N > M > (K, L) -> N is highest.",
+    "shortcut_hi": "N > M > (K, L) => N सर्वोच्च है।",
+    "formula_text": "Chain top",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "Floor Puzzle Basic",
+    "topic_name": "Two Floors Vacant Concept Intro",
+    "difficulty": "easy",
+    "question_en": "A 6-storey building (1–6) houses 5 people P, Q, R, S, T with ONE VACANT floor. P=Floor 6, T=Floor 1, R=Floor 3, S=Floor 4, Q lives immediately below R. Which floor is VACANT?",
+    "question_hi": "6-मंजिला इमारत (1–6) में 5 व्यक्ति रहते हैं और 1 मंजिल खाली है: P=6, T=1, R=3, S=4, Q ठीक R के नीचे (2) है। कौन सी मंजिल खाली है?",
+    "options_en": [
+      "Floor 2",
+      "Floor 5",
+      "Floor 4",
+      "Floor 3"
+    ],
+    "options_hi": [
+      "मंजिल 2",
+      "मंजिल 5",
+      "मंजिल 4",
+      "मंजिल 3"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Occupied: 1(T), 2(Q), 3(R), 4(S), 6(P) -> Floor 5 is vacant.",
+    "explanation_hi": "मंजिल 5 रिक्त है।",
+    "shortcut_en": "Occupied: 1(T), 2(Q), 3(R), 4(S), 6(P) -> Floor 5 is vacant.",
+    "shortcut_hi": "मंजिल 5 रिक्त है।",
+    "formula_text": "Count missing slot",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "Circular Basic",
+    "topic_name": "6 Officers Center Facing Neighbor Check",
+    "difficulty": "easy",
+    "question_en": "Six friends A, B, C, D, E, F sit around a round table facing center in anti-clockwise order (A, B, C, D, E, F): A faces D, F sits immediate left of A, C sits immediate right of B, and E sits between D and F. Who sits immediate RIGHT of A?",
+    "question_hi": "छह मित्र A, B, C, D, E, F केंद्र की ओर गोल मेज पर वामावर्त (A, B, C, D, E, F) बैठे हैं: A, D के सामने है; F ठीक A के बाएं है; C ठीक B के दाएं है; E, D व F के बीच है। A के ठीक दाएं कौन बैठा है?",
+    "options_en": [
+      "F",
+      "D",
+      "B",
+      "C"
+    ],
+    "options_hi": [
+      "F",
+      "D",
+      "B",
+      "C"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Anti-clockwise order (Right when facing center): A(0) -> B(1) -> C(2) -> D(3) -> E(4) -> F(5). Immediate right of A is B.",
+    "explanation_hi": "केंद्रोन्मुख वामावर्त क्रम A(0), B(1), C(2), D(3), E(4), F(5) => A के ठीक दाएं B बैठा है।",
+    "shortcut_en": "Anti-clockwise order (Right when facing center): A(0) -> B(1) -> C(2) -> D(3) -> E(4) -> F(5). Immediate right of A is B.",
+    "shortcut_hi": "केंद्रोन्मुख वामावर्त क्रम A(0), B(1), C(2), D(3), E(4), F(5) => A के ठीक दाएं B बैठा है।",
+    "formula_text": "Trace ACW=Right circle",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "Box Stack",
+    "topic_name": "Even Gap Two Boxes Between Count",
+    "difficulty": "easy",
+    "question_en": "Seven boxes A–G sit in a stack (1–7). Box D is at position 4 (middle). Two boxes lie between D and A (with A above D). B sits immediately below A. Which position is B at?",
+    "question_hi": "7 डिब्बों में D मध्य (4) पर है; D व A के बीच 2 डिब्बे हैं (A ऊपर है); B ठीक A के नीचे है। B किस स्थान पर है?",
+    "options_en": [
+      "Position 7",
+      "Position 5",
+      "Position 2",
+      "Position 6"
+    ],
+    "options_hi": [
+      "स्थान 7",
+      "स्थान 5",
+      "स्थान 2",
+      "स्थान 6"
+    ],
+    "correct_option": 3,
+    "explanation_en": "D=4, two above D leaves 5, 6 as gap -> A=7 -> B immediately below A = 6.",
+    "explanation_hi": "D=4 => A=7 => B=6।",
+    "shortcut_en": "D=4, two above D leaves 5, 6 as gap -> A=7 -> B immediately below A = 6.",
+    "shortcut_hi": "D=4 => A=7 => B=6।",
+    "formula_text": "Gap count = difference - 1",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "Month-Year Basic",
+    "topic_name": "Age Calculation Base Year 2026",
+    "difficulty": "easy",
+    "question_en": "Taking 2026 as base year, if Ravi was born in 1998 and his sister is 6 years YOUNGER than him, how old is his sister in 2026?",
+    "question_hi": "2026 को आधार वर्ष मानते हुए यदि रवि का जन्म 1998 में हुआ और उसकी बहन उससे 6 वर्ष छोटी है, तो 2026 में बहन की आयु क्या है?",
+    "options_en": [
+      "34 years",
+      "22 years",
+      "28 years",
+      "24 years"
+    ],
+    "options_hi": [
+      "34 वर्ष",
+      "22 वर्ष",
+      "28 वर्ष",
+      "24 वर्ष"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Ravi age = 2026 - 1998 = 28 -> Sister (6 yrs younger) = 28 - 6 = 22 years.",
+    "explanation_hi": "रवि = 28 वर्ष => बहन = 22 वर्ष।",
+    "shortcut_en": "Ravi age = 2026 - 1998 = 28 -> Sister (6 yrs younger) = 28 - 6 = 22 years.",
+    "shortcut_hi": "रवि = 28 वर्ष => बहन = 22 वर्ष।",
+    "formula_text": "Younger means later birth year -> subtract from age",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "Linear Direction",
+    "topic_name": "Facing South Left-Right Reversal Rule",
+    "difficulty": "easy",
+    "question_en": "Five persons sit in a row facing SOUTH. If P sits 2nd from the LEFT end (from viewer's perspective) and Q sits immediate RIGHT of P (from P's own South-facing perspective!), which viewer position from the left end does Q occupy?",
+    "question_hi": "पाँच व्यक्ति दक्षिण (South) की ओर मुख कर बैठे हैं। दर्शक की ओर से P बाएं से दूसरे स्थान पर है। P की स्वयं की दृष्टि से उसके ठीक दाएं बैठा Q दर्शक के बाएं से किस स्थान पर होगा?",
+    "options_en": [
+      "1st from viewer's left",
+      "3rd from viewer's left",
+      "4th from viewer's left",
+      "2nd from viewer's left"
+    ],
+    "options_hi": [
+      "दर्शक के बाएं से 1ला स्थान",
+      "तीसरा स्थान",
+      "चौथा स्थान",
+      "दूसरा स्थान"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Facing South reverses left/right: South-facer's RIGHT is viewer's LEFT (`pos 2 - 1 = 1st`)!",
+    "explanation_hi": "दक्षिणमुखी व्यक्ति का दायाँ दर्शक का बायाँ होता है => 2 - 1 = 1ला स्थान।",
+    "shortcut_en": "Facing South reverses left/right: South-facer's RIGHT is viewer's LEFT (`pos 2 - 1 = 1st`)!",
+    "shortcut_hi": "दक्षिणमुखी व्यक्ति का दायाँ दर्शक का बायाँ होता है => 2 - 1 = 1ला स्थान।",
+    "formula_text": "South facing right = viewer left",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "Schedule Basic",
+    "topic_name": "Bank 6-Day Week Mon-Sat Off Day",
+    "difficulty": "easy",
+    "question_en": "Six activities P, Q, R, S, T, U span Mon–Sat (1/day). R is on Wednesday. P is immediately before R. U is on Saturday. T is neither Mon nor Thu (hence Friday). Q is immediately before T. Which day is S?",
+    "question_hi": "सोम से शनि छह गतिविधियाँ हैं: बुध=R, मंगल=P (ठीक R से पहले), शनि=U, T न सोम न गुरु को है, व Q ठीक T से पहले है। S किस दिन होगा?",
+    "options_en": [
+      "Thursday",
+      "Friday",
+      "Tuesday",
+      "Monday"
+    ],
+    "options_hi": [
+      "गुरुवार",
+      "शुक्रवार",
+      "मंगलवार",
+      "सोमवार"
+    ],
+    "correct_option": 3,
+    "explanation_en": "T=Friday, Q=Thursday -> remaining Monday = S.",
+    "explanation_hi": "मंगल=P, बुध=R, शनि=U, शुक्र=T, गुरु=Q => शेष सोमवार = S।",
+    "shortcut_en": "T=Friday, Q=Thursday -> remaining Monday = S.",
+    "shortcut_hi": "मंगल=P, बुध=R, शनि=U, शुक्र=T, गुरु=Q => शेष सोमवार = S।",
+    "formula_text": "Anchor-first elimination",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "Floor Puzzle 7-Storey",
+    "topic_name": "7-Floor 2-Gap Parity Elimination",
+    "difficulty": "moderate",
+    "question_en": "Seven people A, B, C, D, E, F, G live on floors 1 to 7 (bottom 1, top 7). C lives on an EVEN floor above floor 3. Two people live between C and E. G lives immediately below E. B lives immediately above C. F lives on an ODD floor above floor 4. A lives above D. Who lives on Floor 4?",
+    "question_hi": "सात व्यक्ति A–G मंजिल 1–7 पर रहते हैं: B ठीक C के ऊपर है, C 3 से ऊपर सम मंजिल पर है, C व E के बीच 2 व्यक्ति हैं, G ठीक E के नीचे है, F 4 से ऊपर विषम मंजिल पर है, और A, D से ऊपर रहता है। मंजिल 4 पर कौन रहता है?",
+    "options_en": [
+      "F",
+      "C",
+      "A",
+      "D"
+    ],
+    "options_hi": [
+      "F",
+      "C",
+      "A",
+      "D"
+    ],
+    "correct_option": 2,
+    "explanation_en": "C even >3 can be 4 or 6. If C=4 -> E=1 (no floor below for G!). So C=6 -> B=7, E=3, G=2! Odd >4 left is F=5 -> remaining 4 & 1 go to A(4) above D(1)! So Floor 4 = A.",
+    "explanation_hi": "7=B, 6=C, 5=F, 4=A, 3=E, 2=G, 1=D => मंजिल 4 पर A रहता है।",
+    "shortcut_en": "C even >3 can be 4 or 6. If C=4 -> E=1 (no floor below for G!). So C=6 -> B=7, E=3, G=2! Odd >4 left is F=5 -> remaining 4 & 1 go to A(4) ab",
+    "shortcut_hi": "7=B, 6=C, 5=F, 4=A, 3=E, 2=G, 1=D => मंजिल 4 पर A रहता है।",
+    "formula_text": "Verify edge-floor rejection for G below E",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "Flat & Floor 4x2",
+    "topic_name": "4 Floors 2 Flats X and Y West-East",
+    "difficulty": "moderate",
+    "question_en": "Eight people P, Q, R, S, T, U, V, W live in a 4-floor building (1–4) with 2 flats each: Flat X (West) and Flat Y (East). T lives on 4Y and V on 3Y. P and R live in Flat X with 2 floors between them (P below R). S lives East of P, Q lives West of V, W lives at 2Y, and U lives West of W. Who lives at 2X?",
+    "question_hi": "4 मंजिलों (1–4) के 2 फ्लैट X (पश्चिम) व Y (पूर्व) में 8 लोग रहते हैं: T=4Y, V ठीक T के नीचे समान फ्लैट (3Y) में, P व R फ्लैट X में हैं व दोनों के बीच 2 मंजिल हैं (P, R से नीचे है), S, P के पूर्व (1Y) में है, Q, V के पश्चिम (3X) में है, व W, U के पूर्व (2Y) में है। मंजिल 2 फ्लैट X पर कौन रहता है?",
+    "options_en": [
+      "U",
+      "Q",
+      "W",
+      "P"
+    ],
+    "options_hi": [
+      "U",
+      "Q",
+      "W",
+      "P"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Row 4: R(X), T(Y). Row 3: Q(X), V(Y). Row 2: U(X), W(Y). Row 1: P(X), S(Y) -> 2X = U.",
+    "explanation_hi": "मंजिल 4: R-T | 3: Q-V | 2: U-W | 1: P-S => 2X में U रहता है।",
+    "shortcut_en": "Row 4: R(X), T(Y). Row 3: Q(X), V(Y). Row 2: U(X), W(Y). Row 1: P(X), S(Y) -> 2X = U.",
+    "shortcut_hi": "मंजिल 4: R-T | 3: Q-V | 2: U-W | 1: P-S => 2X में U रहता है।",
+    "formula_text": "2D Floor-Flat grid mapping",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "Box Puzzle 8-Stack",
+    "topic_name": "8 Boxes Two Unknown Gap Case",
+    "difficulty": "moderate",
+    "question_en": "Eight boxes J, K, L, M, N, O, P, Q sit 1–8 (bottom-top). M is at 4. Two boxes lie between M and P (P above M). K is immediately below P. Three boxes lie between K and L. J is immediately above M. N is at top (8) and O immediately below L. Which box is at Position 3?",
+    "question_hi": "8 डिब्बे (1–8): M=4, M व P के बीच 2 डिब्बे (P, M से ऊपर), K ठीक P के नीचे, K व L के बीच 3 डिब्बे, J ठीक M के ऊपर, N शीर्ष (8) पर, व O ठीक L के नीचे है। स्थान 3 पर कौन सा डिब्बा है?",
+    "options_en": [
+      "J",
+      "Q",
+      "L",
+      "O"
+    ],
+    "options_hi": [
+      "J",
+      "Q",
+      "L",
+      "O"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Stack: 8=N, 7=P, 6=K, 5=J, 4=M, 3=Q, 2=L, 1=O -> Position 3 = Q.",
+    "explanation_hi": "क्रम (8 से 1): N, P, K, J, M, Q, L, O => स्थान 3 पर Q है।",
+    "shortcut_en": "Stack: 8=N, 7=P, 6=K, 5=J, 4=M, 3=Q, 2=L, 1=O -> Position 3 = Q.",
+    "shortcut_hi": "क्रम (8 से 1): N, P, K, J, M, Q, L, O => स्थान 3 पर Q है।",
+    "formula_text": "Verify gaps cleanly: |6-2|-1 = 3",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "Month-Date Puzzle",
+    "topic_name": "4 Months × 2 Dates (7th and 14th)",
+    "difficulty": "moderate",
+    "question_en": "Eight interviews occur on the 7th and 14th of Jan, Feb, Mar, Apr: D is on Jan 7, F on Jan 14, A on Feb 7, C on Feb 14. Three persons lie between A and E, B is immediately after E, and G is in March before H. Who interviews on March 7?",
+    "question_hi": "आठ साक्षात्कार जन, फर, मार, अप्र की 7 व 14 तारीख को हैं: A=7 फर, A व E के बीच 3 व्यक्ति (E ऊपर से नीचे बाद में), B ठीक E के बाद (14 अप्र), C 28-दिन के माह में, D=7 जन, F=14 जन, तथा G मार्च में H से पहले है। 7 मार्च को किसका साक्षात्कार है?",
+    "options_en": [
+      "H",
+      "G",
+      "C",
+      "E"
+    ],
+    "options_hi": [
+      "H",
+      "G",
+      "C",
+      "E"
+    ],
+    "correct_option": 1,
+    "explanation_en": "1:Jan7(D), 2:Jan14(F), 3:Feb7(A), 4:Feb14(C), 5:Mar7(G), 6:Mar14(H), 7:Apr7(E), 8:Apr14(B). March 7 = G.",
+    "explanation_hi": "क्रम: D(7 जन), F(14 जन), A(7 फर), C(14 फर), G(7 मार), H(14 मार), E(7 अप्र), B(14 अप्र) => 7 मार्च = G।",
+    "shortcut_en": "1:Jan7(D), 2:Jan14(F), 3:Feb7(A), 4:Feb14(C), 5:Mar7(G), 6:Mar14(H), 7:Apr7(E), 8:Apr14(B). March 7 = G.",
+    "shortcut_hi": "क्रम: D(7 जन), F(14 जन), A(7 फर), C(14 फर), G(7 मार), H(14 मार), E(7 अप्र), B(14 अप्र) => 7 मार्च = G।",
+    "formula_text": "Index 1..8 slot grid",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "Designation Puzzle 7",
+    "topic_name": "MD to Clerk 7 Ranks SBI PO",
+    "difficulty": "moderate",
+    "question_en": "Seven bank staff P, Q, R, S, T, U, V hold 7 ranks descending (MD > ED > CGM > GM > DGM > AGM > Manager). R is GM; two ranks lie between R and P (P is senior); T is Manager; U is immediately senior to V with more than 3 seniors above U; Q is neither ED nor Manager. Who is the ED?",
+    "question_hi": "7 बैंक पद अवरोही क्रम में (MD > ED > CGM > GM > DGM > AGM > Manager): R=GM; R व P के बीच 2 पद (P वरिष्ठ -> MD); T सबसे कनिष्ठ (Manager); U ठीक V से वरिष्ठ (DGM व AGM) व Q न ED है न Manager। ED पद पर कौन है?",
+    "options_en": [
+      "Q",
+      "P",
+      "U",
+      "S"
+    ],
+    "options_hi": [
+      "Q",
+      "P",
+      "U",
+      "S"
+    ],
+    "correct_option": 3,
+    "explanation_en": "1:MD(P), 2:ED(S), 3:CGM(Q), 4:GM(R), 5:DGM(U), 6:AGM(V), 7:Manager(T). Because more than 3 are senior to U, U=DGM (5), leaving S=ED uniquely.",
+    "explanation_hi": "1:MD(P), 2:ED(S), 3:CGM(Q), 4:GM(R), 5:DGM(U), 6:AGM(V), 7:Manager(T) => ED = S।",
+    "shortcut_en": "1:MD(P), 2:ED(S), 3:CGM(Q), 4:GM(R), 5:DGM(U), 6:AGM(V), 7:Manager(T). Because more than 3 are senior to U, U=DGM (5), leaving S=ED uniquely",
+    "shortcut_hi": "1:MD(P), 2:ED(S), 3:CGM(Q), 4:GM(R), 5:DGM(U), 6:AGM(V), 7:Manager(T) => ED = S।",
+    "formula_text": "Lock rank via count-above clue",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "Circular In-Out 8",
+    "topic_name": "Square Table 4 Corners Out 4 Middle In",
+    "difficulty": "moderate",
+    "question_en": "Around a square table, 4 corners face OUT and 4 middles face IN. Moving clockwise around slots 0..7: A(0,OUT), E(1,IN), B(2,OUT), F(3,IN), C(4,OUT), G(5,IN), D(6,OUT), H(7,IN). Who sits directly opposite E?",
+    "question_hi": "वर्गाकार मेज पर 4 कोने बाहर (OUT) व 4 भुजा-मध्य अंदर (IN) देख रहे हैं। घड़ी की दिशा (CW) में क्रमांक 0 से 7 (सम=कोना OUT, विषम=मध्य IN): A=0(OUT), E=1(IN), B=2(OUT), F=3(IN), C=4(OUT), G=5(IN), D=6(OUT), H=7(IN)। E के ठीक विपरीत कौन बैठा है?",
+    "options_en": [
+      "G",
+      "H",
+      "F",
+      "C"
+    ],
+    "options_hi": [
+      "G",
+      "H",
+      "F",
+      "C"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Positions opposite add +4 mod 8: `1(E)` is opposite `5(G)`.",
+    "explanation_hi": "8-स्थान की मेज में +4 स्थान वाला विपरीत होता है: 1(E) के सामने 5(G)।",
+    "shortcut_en": "Positions opposite add +4 mod 8: `1(E)` is opposite `5(G)`.",
+    "shortcut_hi": "8-स्थान की मेज में +4 स्थान वाला विपरीत होता है: 1(E) के सामने 5(G)।",
+    "formula_text": "Opposite slot = (i + 4) mod 8",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "Day + Colour Puzzle",
+    "topic_name": "Mon-Sun 7 Days 7 Colours",
+    "difficulty": "moderate",
+    "question_en": "Seven plays occur Mon to Sun (1/day): White is on Thursday. Two plays occur between White and Blue (Blue before White -> `Monday`). Red is immediately after Blue (`Tuesday`). Yellow is on Sunday. Three plays occur between Red and Black (`Wed, Thu, Fri -> Saturday = Black`). Remaining Green & Orange: Green is before Orange (`Wed=Green, Fri=Orange`). Which play occurs on Friday?",
+    "question_hi": "सोम से रवि 7 नाटक हैं: गुरु=सफेद; सफेद व नीले के बीच 2 नाटक (नीला पहले=सोम); लाल ठीक नीले के बाद (मंगल); पीला=रवि; लाल व काले के बीच 3 नाटक (शनि=काला); हरा, नारंगी से पहले है। शुक्रवार को कौन सा नाटक होगा?",
+    "options_en": [
+      "Green",
+      "Black",
+      "Orange",
+      "White"
+    ],
+    "options_hi": [
+      "हरा",
+      "काला",
+      "नारंगी (Orange)",
+      "सफेद"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Mon:Blue, Tue:Red, Wed:Green, Thu:White, Fri:Orange, Sat:Black, Sun:Yellow.",
+    "explanation_hi": "सोम:नीला, मंगल:लाल, बुध:हरा, गुरु:सफेद, शुक्र:नारंगी, शनि:काला, रवि:पीला।",
+    "shortcut_en": "Mon:Blue, Tue:Red, Wed:Green, Thu:White, Fri:Orange, Sat:Black, Sun:Yellow.",
+    "shortcut_hi": "सोम:नीला, मंगल:लाल, बुध:हरा, गुरु:सफेद, शुक्र:नारंगी, शनि:काला, रवि:पीला।",
+    "formula_text": "Chain 3-gap & immediate links",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "Uncertain Linear Row",
+    "topic_name": "Count Total Unknown Persons Facing North",
+    "difficulty": "moderate",
+    "question_en": "In a straight line facing North (unknown total people): R sits 5th from the extreme LEFT end. Only 3 people sit between R and M (M is right of R -> `M = 9th`). K sits 3rd to the right of M (`K = 12th`). If K sits 4th from the extreme RIGHT end, how many TOTAL people sit in the row?",
+    "question_hi": "उत्तर की ओर एक पंक्ति में (कुल अज्ञात): R बाएं से 5वें पर है; R व M के बीच केवल 3 व्यक्ति हैं (M, R के दाएं है); K, M के दाएं तीसरे स्थान पर है; यदि K दाएं छोर से चौथे स्थान पर हो, तो पंक्ति में कुल कितने व्यक्ति हैं?",
+    "options_en": [
+      "16",
+      "15",
+      "14",
+      "17"
+    ],
+    "options_hi": [
+      "16",
+      "15",
+      "14",
+      "17"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Left ranks: R=5, M=5+4=9, K=9+3=12 from left. K is 4th from right -> Total = 12 + 4 - 1 = 15.",
+    "explanation_hi": "बाएं से K = 5 + 4 + 3 = 12वां, दाएं से 4था => कुल = 12 + 4 - 1 = 15।",
+    "shortcut_en": "Left ranks: R=5, M=5+4=9, K=9+3=12 from left. K is 4th from right -> Total = 12 + 4 - 1 = 15.",
+    "shortcut_hi": "बाएं से K = 5 + 4 + 3 = 12वां, दाएं से 4था => कुल = 12 + 4 - 1 = 15।",
+    "formula_text": "Build left rank then L+R-1",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "Floor + City Dual",
+    "topic_name": "5 Floors 5 Persons 5 Cities",
+    "difficulty": "moderate",
+    "question_en": "Five people P–T live on floors 1–5 and hail from Delhi, Pune, Agra, Goa, Surat. R(Delhi) is on floor 3. T(Goa) is on floor 1. P is immediately above R (`4`) and hails from Surat. Q is from Agra and lives on floor 2. Which city does the Floor-5 resident belong to?",
+    "question_hi": "मंजिल 1–5 में P–T पांच शहरों से हैं: T(गोवा)=1, Q(आगरा)=2, R(दिल्ली)=3, P(सूरत)=4। मंजिल 5 पर रहने वाले व्यक्ति (`S`) का शहर कौन सा है?",
+    "options_en": [
+      "Agra",
+      "Delhi",
+      "Pune",
+      "Goa"
+    ],
+    "options_hi": [
+      "आगरा",
+      "दिल्ली",
+      "पुणे",
+      "गोवा"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Remaining city Pune maps to Floor 5 (`S`).",
+    "explanation_hi": "शेष शहर पुणे मंजिल 5 के निवासी S का होगा।",
+    "shortcut_en": "Remaining city Pune maps to Floor 5 (`S`).",
+    "shortcut_hi": "शेष शहर पुणे मंजिल 5 के निवासी S का होगा।",
+    "formula_text": "2-attribute matching",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "Parallel Row Seating",
+    "topic_name": "10 People Facing North-South Pairs",
+    "difficulty": "moderate",
+    "question_en": "Ten people sit in 2 parallel rows of 5 each: Row 1 (A, B, C, D, E facing South) and Row 2 (P, Q, R, S, T facing North). Viewed left-to-right: `A` sits at extreme left end facing `P`; `C` sits right in the middle (`pos 3`) facing `R`; `E` sits at extreme right end facing `T`; `B` sits between `A` & `C` facing `Q`; `D` sits between `C` & `E` facing `S`. Who sits 2nd to the LEFT of `S` (remember Row 2 faces NORTH)?",
+    "question_hi": "पंक्ति-1 (A, B, C, D, E दक्षिण) व पंक्ति-2 (P, Q, R, S, T उत्तर) बाएं-से-दाएं क्रमशः आमने-सामने बैठे हैं (A-P, B-Q, C-R, D-S, E-T)। `S` के बाएं दूसरे स्थान पर कौन बैठा है?",
+    "options_en": [
+      "Q",
+      "P",
+      "T",
+      "R"
+    ],
+    "options_hi": [
+      "Q",
+      "P",
+      "T",
+      "R"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Row 2 (North): P(1), Q(2), R(3), S(4), T(5). 2nd to the LEFT of S(4) = 4 - 2 = 2 -> Q.",
+    "explanation_hi": "उत्तरमुखी पंक्ति में S(4) के बाएं दूसरा = Q(2)।",
+    "shortcut_en": "Row 2 (North): P(1), Q(2), R(3), S(4), T(5). 2nd to the LEFT of S(4) = 4 - 2 = 2 -> Q.",
+    "shortcut_hi": "उत्तरमुखी पंक्ति में S(4) के बाएं दूसरा = Q(2)।",
+    "formula_text": "North-facing left moves down index",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "Box Weight Comparison",
+    "topic_name": "Order 6 Products Price Comparison",
+    "difficulty": "moderate",
+    "question_en": "Six items A–F have distinct prices: F > E, D is costlier than ONLY two items (F & E), B is costlier than D but cheaper than A, and C is costlier than B but NOT the costliest. Which item is the 3rd COSTLIEST?",
+    "question_hi": "छह वस्तुओं A–F के मूल्य भिन्न हैं: D केवल 2 वस्तुओं (F व E, जहाँ F>E) से महंगा है; A सबसे महंगा नहीं? नहीं — B, D से महंगा पर A से सस्ता है; C, B से महंगा है पर सबसे महंगा नहीं है। तीसरी सबसे महंगी वस्तु कौन सी है?",
+    "options_en": [
+      "C",
+      "A",
+      "D",
+      "B"
+    ],
+    "options_hi": [
+      "C",
+      "A",
+      "D",
+      "B"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Rank 1=A, 2=C, 3=B, 4=D, 5=F, 6=E -> 3rd costliest = B.",
+    "explanation_hi": "क्रम: A > C > B > D > F > E => तीसरी सबसे महंगी वस्तु B है।",
+    "shortcut_en": "Rank 1=A, 2=C, 3=B, 4=D, 5=F, 6=E -> 3rd costliest = B.",
+    "shortcut_hi": "क्रम: A > C > B > D > F > E => तीसरी सबसे महंगी वस्तु B है।",
+    "formula_text": "Count-below lock",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "Age Year Puzzle 7",
+    "topic_name": "7 Persons Birth Years 1980-2002",
+    "difficulty": "moderate",
+    "question_en": "Age in 2025 calculated for birth years `{1985, 1990, 1994, 1999, 2003}`: P is 40 years old (`1985`). Q's age is a multiple of 7 (`2025 - 1990 = 35`). R is 5 years older than S (`S=1999 -> 26, R=1994 -> 31`). Find the age of T in 2025.",
+    "question_hi": "2025 को आधार वर्ष मानते हुए जन्म वर्ष `{1985, 1990, 1994, 1999, 2003}` में: P=40 वर्ष, Q की आयु 7 का गुणज है, तथा R, S से 5 वर्ष बड़ा है। 2025 में T की आयु कितनी होगी?",
+    "options_en": [
+      "26 years",
+      "31 years",
+      "22 years",
+      "35 years"
+    ],
+    "options_hi": [
+      "26 वर्ष",
+      "31 वर्ष",
+      "22 वर्ष",
+      "35 वर्ष"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Ages in 2025: 40(P), 35(Q), 31(R), 26(S), 22(T).",
+    "explanation_hi": "2025 में आयु: P=40, Q=35, R=31, S=26 => शेष T = 22 वर्ष।",
+    "shortcut_en": "Ages in 2025: 40(P), 35(Q), 31(R), 26(S), 22(T).",
+    "shortcut_hi": "2025 में आयु: P=40, Q=35, R=31, S=26 => शेष T = 22 वर्ष।",
+    "formula_text": "Map birth years to ages first",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "Floor Puzzle Vacant",
+    "topic_name": "7-Floor Building Vacant Floor Detection",
+    "difficulty": "moderate",
+    "question_en": "Six friends sit across floors 1–7 with ONE vacant floor: P lives on floor 2, S on floor 6, Q immediately above P (`3`), T at top (`7`), U immediately below S (`5`), R at bottom (`1`). Which floor is VACANT?",
+    "question_hi": "1–7 मंजिलों में 6 मित्र रहते हैं (1 खाली): R=1, P=2, Q=3, U=5, S=6, T=7। कौन सी मंजिल खाली है?",
+    "options_en": [
+      "Floor 4",
+      "Floor 3",
+      "Floor 5",
+      "Floor 1"
+    ],
+    "options_hi": [
+      "मंजिल 4",
+      "मंजिल 3",
+      "मंजिल 5",
+      "मंजिल 1"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Occupied = 1, 2, 3, 5, 6, 7 -> Vacant = Floor 4.",
+    "explanation_hi": "मंजिल 4 रिक्त है।",
+    "shortcut_en": "Occupied = 1, 2, 3, 5, 6, 7 -> Vacant = Floor 4.",
+    "shortcut_hi": "मंजिल 4 रिक्त है।",
+    "formula_text": "Set difference {1..7} - occupied",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "Circular Facing Out",
+    "topic_name": "All 6 Facing Outward Opposite Left/Right",
+    "difficulty": "moderate",
+    "question_en": "Six friends A, B, C, D, E, F sit around a circular table facing AWAY from the center (Outward). Looking around clockwise: A, B, C, D, E, F. Remember: facing OUTWARD makes Right = Anti-clockwise (`-1` CW), Left = Clockwise (`+1` CW)! Who sits 2nd to the LEFT of B?",
+    "question_hi": "छह मित्र A, B, C, D, E, F केंद्र से बाहर की ओर (Outward) मुँह करके गोल मेज पर घड़ी की दिशा (CW) में A, B, C, D, E, F क्रम में बैठे हैं। B के बाएं दूसरे स्थान पर कौन बैठा है?",
+    "options_en": [
+      "F",
+      "C",
+      "E",
+      "D"
+    ],
+    "options_hi": [
+      "F",
+      "C",
+      "E",
+      "D"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Outward facing Left = Clockwise -> 1st left = C, 2nd left = D.",
+    "explanation_hi": "बाहर देखने पर बायाँ = घड़ी की दिशा (CW): B से 1ला C, 2रा D।",
+    "shortcut_en": "Outward facing Left = Clockwise -> 1st left = C, 2nd left = D.",
+    "shortcut_hi": "बाहर देखने पर बायाँ = घड़ी की दिशा (CW): B से 1ला C, 2रा D।",
+    "formula_text": "Outward Left = Clockwise",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "Schedule Double Variable",
+    "topic_name": "5 Days 5 Lectures 5 Halls",
+    "difficulty": "moderate",
+    "question_en": "Mon–Fri schedule: Quant is on Monday in Hall-1. English is on Wednesday. Reasoning is immediately before English (`Tuesday`) in Hall-3. GK is on Thursday (`Hall-2`) and Computer is in Hall-5 (`Friday`). If English is NOT in Hall-4? No: remaining halls are 2, 4 -> GK is in Hall-2, so English MUST be in Hall-4! Question: Which subject runs in Hall-4?",
+    "question_hi": "सोम–शुक्र: सोम=गणित (हॉल-1), बुध=अंग्रेजी, मंगल=रीजनिंग (हॉल-3), गुरु=GK (हॉल-2), शुक्र=कंप्यूटर (हॉल-5)। हॉल-4 में कौन सा विषय पढ़ाया जाता है?",
+    "options_en": [
+      "GK",
+      "English",
+      "Reasoning",
+      "Computer"
+    ],
+    "options_hi": [
+      "GK",
+      "अंग्रेजी (English)",
+      "रीजनिंग",
+      "कंप्यूटर"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Halls 1,3,2,5 assigned to Quant, Reasoning, GK, Computer -> remaining Hall-4 hosts Wednesday's English.",
+    "explanation_hi": "हॉल-4 में बुधवार को अंग्रेजी विषय है।",
+    "shortcut_en": "Halls 1,3,2,5 assigned to Quant, Reasoning, GK, Computer -> remaining Hall-4 hosts Wednesday's English.",
+    "shortcut_hi": "हॉल-4 में बुधवार को अंग्रेजी विषय है।",
+    "formula_text": "Direct table pairing",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "Stack Puzzle Colors",
+    "topic_name": "Even Numbered Position Constraint",
+    "difficulty": "moderate",
+    "question_en": "Six parcels P, Q, R, S, T, U sit 1–6 (bottom–top). U sits at an EVEN position above 3 (`4 or 6`). Only 1 box sits between U and S (`if U=6 -> S=4`). P sits immediately below S (`3`). T is at the top (`6`! That forces `U=4`, `S=2`, `P=1`!). If R sits above Q, which box is at Position 5?",
+    "question_hi": "6 पार्सल P–U (1 से 6): T शीर्ष (6) पर है, U 3 से ऊपर सम स्थान पर है (`4`), U व S के बीच केवल 1 पार्सल है, P ठीक S के नीचे है (`1`), व R, Q से ऊपर है। स्थान 5 पर कौन सा पार्सल है?",
+    "options_en": [
+      "Q",
+      "U",
+      "R",
+      "S"
+    ],
+    "options_hi": [
+      "Q",
+      "U",
+      "R",
+      "S"
+    ],
+    "correct_option": 2,
+    "explanation_en": "T=6 -> U=4 (even >3) -> 1 gap -> S=2 -> P=1 -> remaining 5 & 3 go to R(5) above Q(3)!",
+    "explanation_hi": "6=T, 5=R, 4=U, 3=Q, 2=S, 1=P => स्थान 5 पर R है।",
+    "shortcut_en": "T=6 -> U=4 (even >3) -> 1 gap -> S=2 -> P=1 -> remaining 5 & 3 go to R(5) above Q(3)!",
+    "shortcut_hi": "6=T, 5=R, 4=U, 3=Q, 2=S, 1=P => स्थान 5 पर R है।",
+    "formula_text": "Top lock forces U=4",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "Linear Both Ends",
+    "topic_name": "7 Persons Fixed Gaps Left Right",
+    "difficulty": "moderate",
+    "question_en": "Seven clerks A–G face North (left-to-right). D sits at exact middle (4). A sits 2nd to left of D. Three people sit between A and F. C sits immediate right of F. B sits left of A. E is NOT a neighbour of C. Where does G sit?",
+    "question_hi": "सात क्लर्क A–G उत्तर की ओर बैठे हैं: D=4 (मध्य), A=2, A व F के बीच 3 व्यक्ति (F=6), C=7, B=1, तथा E, C का पड़ोसी नहीं है (E=3)। G किस स्थान पर बैठा है?",
+    "options_en": [
+      "5th from left (between D and F)",
+      "3rd from left",
+      "1st from left",
+      "7th from left"
+    ],
+    "options_hi": [
+      "बाएं से 5वें स्थान पर (D व F के बीच)",
+      "तीसरे स्थान पर",
+      "प्रथम स्थान पर",
+      "7वें स्थान पर"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Row: B(1), A(2), E(3), D(4), G(5), F(6), C(7).",
+    "explanation_hi": "क्रम: B, A, E, D, G, F, C => G बाएं से 5वें स्थान पर है।",
+    "shortcut_en": "Row: B(1), A(2), E(3), D(4), G(5), F(6), C(7).",
+    "shortcut_hi": "क्रम: B, A, E, D, G, F, C => G बाएं से 5वें स्थान पर है।",
+    "formula_text": "Fixed slot map",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "Triangular Seating",
+    "topic_name": "6 People 3 Corners In 3 Sides Out",
+    "difficulty": "moderate",
+    "question_en": "Six friends sit around a triangle: 3 at corners facing IN, 3 at middle of sides facing OUT. P sits at a corner (IN). Q sits immediate right of P (`side mid` facing OUT). Moving anti-clockwise around the triangle, the order is P(corner,IN), Q(side,OUT), R(corner,IN), S(side,OUT), T(corner,IN), U(side,OUT). Who sits 2nd to the RIGHT of S (remember S faces OUT)?",
+    "question_hi": "त्रिभुजाकार मेज पर 3 कोने अंदर व 3 भुजा-मध्य बाहर देख रहे हैं। वामावर्त क्रम: P(कोना, अंदर), Q(मध्य, बाहर), R(कोना, अंदर), S(मध्य, बाहर), T(कोना, अंदर), U(मध्य, बाहर)। S के दाएं दूसरे स्थान पर कौन बैठा है?",
+    "options_en": [
+      "U",
+      "P",
+      "T",
+      "Q"
+    ],
+    "options_hi": [
+      "U",
+      "P",
+      "T",
+      "Q"
+    ],
+    "correct_option": 3,
+    "explanation_en": "S faces OUT, so S's Right moves Clockwise (opposite to ACW order): 1st right = R, 2nd right = Q!",
+    "explanation_hi": "बाहर देखने पर दायाँ = घड़ी की दिशा (CW): S -> R -> Q।",
+    "shortcut_en": "S faces OUT, so S's Right moves Clockwise (opposite to ACW order): 1st right = R, 2nd right = Q!",
+    "shortcut_hi": "बाहर देखने पर दायाँ = घड़ी की दिशा (CW): S -> R -> Q।",
+    "formula_text": "Outward Right = Clockwise",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "Department Puzzle",
+    "topic_name": "8 Staff Across 3 Bank Branches SBI PNB BOB",
+    "difficulty": "moderate",
+    "question_en": "Seven staff A–G work across SBI, PNB, BOB (at least 2 per branch). A works ONLY with B in PNB. D, E, and F work together in BOB. C and G share the remaining branch. Which branch does C work in?",
+    "question_hi": "सात कर्मचारी A–G तीन शाखाओं SBI, PNB, BOB में (प्रत्येक में कम से कम 2) काम करते हैं। A केवल B के साथ PNB में है; D, E, F तीनों BOB में हैं। C किस शाखा में कार्य करता है?",
+    "options_en": [
+      "SBI",
+      "PNB",
+      "BOB",
+      "Cannot be determined"
+    ],
+    "options_hi": [
+      "SBI",
+      "PNB",
+      "BOB",
+      "अनिर्धार्य"
+    ],
+    "correct_option": 0,
+    "explanation_en": "PNB={A,B} (closed due to \"ONLY\"), BOB={D,E,F} -> remaining C & G form SBI={C,G}.",
+    "explanation_hi": "PNB={A,B}, BOB={D,E,F} => शेष C व G SBI में होंगे।",
+    "shortcut_en": "PNB={A,B} (closed due to \"ONLY\"), BOB={D,E,F} -> remaining C & G form SBI={C,G}.",
+    "shortcut_hi": "PNB={A,B}, BOB={D,E,F} => शेष C व G SBI में होंगे।",
+    "formula_text": "Minimum 2 per branch + closed pair",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "Post Office Sorting",
+    "topic_name": "6 Days 6 Parcel Weights Check",
+    "difficulty": "moderate",
+    "question_en": "Six parcels (Weights 10, 15, 20, 25, 30, 35 kg) arrive Mon–Sat: 35 kg arrives Thursday; 20 kg is immediately before 35 kg (`Wed`); 10 kg is on Monday; 30 kg is on Saturday; 25 kg arrives BEFORE 15 kg (`Tue=25, Fri=15`). Find the weight on Friday.",
+    "question_hi": "सोम–शनि 6 पार्सल (10,15,20,25,30,35 किग्रा): सोम=10, गुरु=35, बुध=20, शनि=30, तथा 25 किग्रा 15 किग्रा से पहले आता है। शुक्रवार को कितने किग्रा का पार्सल आएगा?",
+    "options_en": [
+      "25 kg",
+      "15 kg",
+      "20 kg",
+      "30 kg"
+    ],
+    "options_hi": [
+      "25 किग्रा",
+      "15 किग्रा",
+      "20 किग्रा",
+      "30 किग्रा"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Mon=10, Tue=25, Wed=20, Thu=35, Fri=15, Sat=30.",
+    "explanation_hi": "मंगल=25, शुक्र=15 किग्रा।",
+    "shortcut_en": "Mon=10, Tue=25, Wed=20, Thu=35, Fri=15, Sat=30.",
+    "shortcut_hi": "मंगल=25, शुक्र=15 किग्रा।",
+    "formula_text": "Chronological placement",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "Circular 8 Alternating",
+    "topic_name": "Mixed In-Out Facing Direction Inference",
+    "difficulty": "moderate",
+    "question_en": "Around an 8-seat circle in anti-clockwise order (P, Q, R, S, T, U, V, W), ONLY P & T face OUT while all other 6 face IN. Who sits 2nd to the LEFT of P and 2nd to the RIGHT of V respectively?",
+    "question_hi": "8-सीट वृत्ताकार मेज में वामावर्त क्रम P, Q, R, S, T, U, V, W है। केवल P व T बाहर (OUT) देख रहे हैं और शेष 6 अंदर (IN) देख रहे हैं। P के बाएं दूसरा तथा V के दाएं दूसरा व्यक्ति क्रमशः कौन हैं?",
+    "options_en": [
+      "R and T",
+      "W and T",
+      "V (2nd left of P) and P (2nd right of V)",
+      "R and P"
+    ],
+    "options_hi": [
+      "R व T",
+      "W व T",
+      "V (P के बाएं 2रा) और P (V के दाएं 2रा)",
+      "R व P"
+    ],
+    "correct_option": 2,
+    "explanation_en": "P(0, OUT) Left = CW -> 7(W) is 1st, 6(V) is 2nd. V(6, IN) Right = ACW -> 7(W) is 1st, 0(P) is 2nd -> V and P.",
+    "explanation_hi": "P(0, बाहर) के बाएं (CW) 2रा = V(6); तथा V(6, अंदर) के दाएं (ACW) 2रा = P(0)।",
+    "shortcut_en": "P(0, OUT) Left = CW -> 7(W) is 1st, 6(V) is 2nd. V(6, IN) Right = ACW -> 7(W) is 1st, 0(P) is 2nd -> V and P.",
+    "shortcut_hi": "P(0, बाहर) के बाएं (CW) 2रा = V(6); तथा V(6, अंदर) के दाएं (ACW) 2रा = P(0)।",
+    "formula_text": "Verify CW/ACW steps carefully",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "Uncertain Linear",
+    "topic_name": "Two Overlap Clauses Total Persons",
+    "difficulty": "moderate",
+    "question_en": "Facing North in a single line: P sits 4th from left; 6 sit between P and Q (Q right of P -> `Q=11`); R sits immediate left of Q (`10`); 4 sit between R and S (`S = 15` if right of R); S sits 3rd from the extreme right end! How many TOTAL people sit in the row?",
+    "question_hi": "उत्तरमुखी पंक्ति में: P बाएं से 4था है; P व Q के बीच 6 व्यक्ति हैं (Q दाएं है); R ठीक Q के बाएं है; R व S के बीच 4 व्यक्ति हैं (S दाएं है); यदि S दाएं छोर से 3रा हो, तो कुल कितने व्यक्ति हैं?",
+    "options_en": [
+      "16",
+      "18",
+      "15",
+      "17"
+    ],
+    "options_hi": [
+      "16",
+      "18",
+      "15",
+      "17"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Left ranks: P=4, Q=4+7=11, R=10, S=10+5=15 from left. S is 3rd from right -> 15 + 3 - 1 = 17.",
+    "explanation_hi": "बाएं से S = 15वां, दाएं से 3रा => कुल = 15 + 3 - 1 = 17।",
+    "shortcut_en": "Left ranks: P=4, Q=4+7=11, R=10, S=10+5=15 from left. S is 3rd from right -> 15 + 3 - 1 = 17.",
+    "shortcut_hi": "बाएं से S = 15वां, दाएं से 3रा => कुल = 15 + 3 - 1 = 17।",
+    "formula_text": "Step-by-step index addition",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "Flat-Floor 3x3",
+    "topic_name": "3 Floors × 3 Flats A B C Grid",
+    "difficulty": "moderate",
+    "question_en": "A 3-floor (1–3) apartment has 3 flats West-to-East: A, B, C. `P` is at Floor 3 Flat A (`3A`). `Q` lives immediate East of `P` (`3B`). `R` lives immediate South of `Q` (`2B`). `S` lives immediate West of `R` (`2A`). `T` lives immediate South of `S` (`1A`). `U` lives at `1C`, `V` at `2C`, `W` at `3C`, and `X` at `1B`. Who sits directly South-East of `S`?",
+    "question_hi": "3×3 फ्लैट ग्रिड (मंजिल 1–3, पश्चिम-पूर्व A, B, C): `3A=P, 3B=Q, 3C=W | 2A=S, 2B=R, 2C=V | 1A=T, 1B=X, 1C=U`। `S` के ठीक दक्षिण-पूर्व (South-East) में कौन रहता है?",
+    "options_en": [
+      "R (2B)",
+      "X (at 1B)",
+      "T (1A)",
+      "U (1C)"
+    ],
+    "options_hi": [
+      "R",
+      "X (1B में)",
+      "T",
+      "U"
+    ],
+    "correct_option": 1,
+    "explanation_en": "From `S(2A)`, South goes to Floor 1 (`1_`) and East goes to Flat B (`_B`) -> `1B = X`.",
+    "explanation_hi": "S(2A) से दक्षिण (मंजिल 1) और पूर्व (फ्लैट B) जाने पर 1B में X मिलता है।",
+    "shortcut_en": "From `S(2A)`, South goes to Floor 1 (`1_`) and East goes to Flat B (`_B`) -> `1B = X`.",
+    "shortcut_hi": "S(2A) से दक्षिण (मंजिल 1) और पूर्व (फ्लैट B) जाने पर 1B में X मिलता है।",
+    "formula_text": "Row - 1, Col + 1",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "Blood + Seating Combo",
+    "topic_name": "6 Family Members Sitting North",
+    "difficulty": "moderate",
+    "question_en": "Six family members A, B, C, D, E, F face North: `A` (father) sits extreme left (`1`); his wife `B` sits immediate right of `A` (`2`); their daughter `C` sits at extreme right (`6`); `C`'s brother `D` sits 2nd left of `C` (`4`); `D`'s son `E` sits between `B` and `D` (`3`); `E`'s sister `F` sits between `D` and `C` (`5`). How is the person at 3rd from RIGHT end (`D`) related to `B`?",
+    "question_hi": "पंक्ति क्रम `A(1), B(2), E(3), D(4), F(5), C(6)` में परिवार के सदस्य हैं: A पिता, B उनकी पत्नी, C व D उनकी संतानें, तथा E व F, D की संतानें हैं। दाएं छोर से तीसरे स्थान पर बैठे व्यक्ति (`D`) का `B` से क्या संबंध है?",
+    "options_en": [
+      "Son",
+      "Husband",
+      "Grandson",
+      "Daughter"
+    ],
+    "options_hi": [
+      "पुत्र (Son)",
+      "पति",
+      "पोता",
+      "पुत्री"
+    ],
+    "correct_option": 0,
+    "explanation_en": "3rd from right is position 4 (`D`), and D is B's son.",
+    "explanation_hi": "दाएं से 3रा स्थान = D (जो B का पुत्र है)।",
+    "shortcut_en": "3rd from right is position 4 (`D`), and D is B's son.",
+    "shortcut_hi": "दाएं से 3रा स्थान = D (जो B का पुत्र है)।",
+    "formula_text": "Combine rank lookup + tree",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "Multi-City Tour",
+    "topic_name": "9 Flights Across 3 Months",
+    "difficulty": "moderate",
+    "question_en": "Nine seminars occur in May, Jun, Jul on dates 5, 12, 19. Only 1 per slot (`1..9`). `P` is on May 5 (`1`). `Q` is 4 slots after `P` (`5 = Jun 12`). `R` is on Jul 19 (`9`). `S` is immediately before `R` (`8 = Jul 12`). `T` is in May on an even date (`May 12 = 2`). `U` is immediately after `Q` (`6 = Jun 19`). `V` is on Jul 5 (`7`). `W` is on May 19 (`3`). Where is `X`?",
+    "question_hi": "मई, जून, जुलाई की 5, 12, 19 तारीखों पर 9 सेमिनार: 1:May5(P), 2:May12(T), 3:May19(W), 5:Jun12(Q), 6:Jun19(U), 7:Jul5(V), 8:Jul12(S), 9:Jul19(R)। `X` किस तिथि को होगा?",
+    "options_en": [
+      "June 12",
+      "May 19",
+      "June 5",
+      "July 5"
+    ],
+    "options_hi": [
+      "12 जून",
+      "19 मई",
+      "5 जून",
+      "5 जुलाई"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Only slot 4 (`June 5`) remains unoccupied -> X = June 5.",
+    "explanation_hi": "केवल 5 जून (स्लॉट 4) शेष है => X = 5 जून।",
+    "shortcut_en": "Only slot 4 (`June 5`) remains unoccupied -> X = June 5.",
+    "shortcut_hi": "केवल 5 जून (स्लॉट 4) शेष है => X = 5 जून।",
+    "formula_text": "9-slot timeline elimination",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "PO Mains Floor-Flat",
+    "topic_name": "5-Floor 2-Flat Vacant Two Slots Hard",
+    "difficulty": "hard",
+    "question_en": "A 5-floor (1–5) × 2-flat (P=West, Q=East) complex houses 8 people (A–H) and 2 VACANT flats on different floors and different flat types: 5P=F, 5Q=A, 4P=B, 3P=E, 3Q=D, 2Q=H, 1P=C, 1Q=G. Which TWO flats are VACANT?",
+    "question_hi": "5 मंजिलों (1–5) के 2 फ्लैट P (पश्चिम) व Q (पूर्व) में 8 लोग (A–H) और 2 खाली फ्लैट (अलग मंजिल व अलग फ्लैट प्रकार में) हैं: 5P=F, 5Q=A, 4P=B, 3P=E, 3Q=D, 2Q=H, 1P=C, 1Q=G। कौन से दो फ्लैट खाली हैं?",
+    "options_en": [
+      "4P and 2Q",
+      "3Q and 1P",
+      "5Q and 1Q",
+      "4Q and 2P"
+    ],
+    "options_hi": [
+      "4P और 2Q",
+      "3Q और 1P",
+      "5Q और 1Q",
+      "4Q और 2P"
+    ],
+    "correct_option": 3,
+    "explanation_en": "4Q and 2P satisfy different floors (4 & 2) and different flat columns (Q & P) cleanly.",
+    "explanation_hi": "4Q और 2P दो भिन्न मंजिलों (4 व 2) व भिन्न कॉलमों (Q व P) में रिक्त फ्लैट हैं।",
+    "shortcut_en": "4Q and 2P satisfy different floors (4 & 2) and different flat columns (Q & P) cleanly.",
+    "shortcut_hi": "4Q और 2P दो भिन्न मंजिलों (4 व 2) व भिन्न कॉलमों (Q व P) में रिक्त फ्लैट हैं।",
+    "formula_text": "Dual-constraint vacant check",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "PO Mains Linear-Age",
+    "topic_name": "8 Persons Dual Age + Facing North/South",
+    "difficulty": "hard",
+    "question_en": "Eight friends A–H sit in a linear row (left-to-right `1..8`): 4 face North, 4 face South (no 3 adjacent face same direction). `1(A,N)`, `2(B,S)`, `3(C,S)`, `4(D,N)`, `5(E,N)`, `6(F,S)`, `7(G,S)`, `8(H,N)`. Who sits 3rd to the RIGHT of `D(4)` and 3rd to the RIGHT of `F(6)` respectively?",
+    "question_hi": "पंक्ति 1–8 क्रम `A(N), B(S), C(S), D(N), E(N), F(S), G(S), H(N)` में (N=उत्तर, S=दक्षिण) `D(4)` के दाएं 3रा और `F(6)` के दाएं 3रा कौन बैठा है?",
+    "options_en": [
+      "G and H",
+      "G and C",
+      "A and C",
+      "E and B"
+    ],
+    "options_hi": [
+      "G और H",
+      "G और C",
+      "A और C",
+      "E और B"
+    ],
+    "correct_option": 1,
+    "explanation_en": "D(4, North) 3rd right = 4 + 3 = 7(G). F(6, South) 3rd right = 6 - 3 = 3(C).",
+    "explanation_hi": "D (उत्तर) के दाएं 3रा = G(7); F (दक्षिण) के दाएं 3रा = C(3)।",
+    "shortcut_en": "D(4, North) 3rd right = 4 + 3 = 7(G). F(6, South) 3rd right = 6 - 3 = 3(C).",
+    "shortcut_hi": "D (उत्तर) के दाएं 3रा = G(7); F (दक्षिण) के दाएं 3रा = C(3)।",
+    "formula_text": "North right = +k; South right = -k",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "Circular + Profession",
+    "topic_name": "8-Person 4-In 4-Out + Blood Relation",
+    "difficulty": "hard",
+    "question_en": "Around an 8-seat circle (`0..7` ACW): alternating In/Out directions (`even=IN, odd=OUT`). Order: `0:P(IN)`, `1:Q(OUT)`, `2:R(IN)`, `3:S(OUT)`, `4:T(IN)`, `5:U(OUT)`, `6:V(IN)`, `7:W(OUT)`. If `Q` is the wife of `T`, and `V` is the brother of `Q`, who sits immediate RIGHT of `Q's husband` (`T`) and immediate RIGHT of `Q's brother` (`V`)?",
+    "question_hi": "8-सीट गोल मेज में वामावर्त `0:P(अंदर), 1:Q(बाहर), 2:R(अंदर), 3:S(बाहर), 4:T(अंदर), 5:U(बाहर), 6:V(अंदर), 7:W(बाहर)` बैठे हैं। यदि Q, T की पत्नी और V, Q का भाई है, तो Q के पति (`T`) के ठीक दाएं व Q के भाई (`V`) के ठीक दाएं क्रमशः कौन बैठे हैं?",
+    "options_en": [
+      "U (right of T) and W (right of V)",
+      "S and U",
+      "R and W",
+      "S and P"
+    ],
+    "options_hi": [
+      "U (T के दाएं) और W (V के दाएं)",
+      "S व U",
+      "R व W",
+      "S व P"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Both `T(4)` and `V(6)` face INWARD -> right moves ACW (+1): `T(4)->U(5)`, `V(6)->W(7)`.",
+    "explanation_hi": "T व V दोनों अंदर की ओर हैं, अतः ठीक दायाँ (+1 वामावर्त) क्रमशः U और W होगा।",
+    "shortcut_en": "Both `T(4)` and `V(6)` face INWARD -> right moves ACW (+1): `T(4)->U(5)`, `V(6)->W(7)`.",
+    "shortcut_hi": "T व V दोनों अंदर की ओर हैं, अतः ठीक दायाँ (+1 वामावर्त) क्रमशः U और W होगा।",
+    "formula_text": "ACW +1 for inward",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "Month-Year PO Mains",
+    "topic_name": "7 Persons 7 Birth Years Age Diff Prime",
+    "difficulty": "hard",
+    "question_en": "Base year `2026`. Seven candidates were born in `1989, 1993, 1997, 2001, 2004, 2007, 2010` -> Ages: `37, 33, 29, 25, 22, 19, 16`. `A` is youngest (`16`). `B` is 4 years older than `C` (`33` and `29`). `D`'s age is a perfect square above 16 (`25`). `E` is `18` years younger than `F` (`19` and `37`), leaving `G` (`22`). What is the sum of ages of `E` and `G` in 2026?",
+    "question_hi": "आधार वर्ष `2026` में जन्म वर्षों `{1989, 1993, 1997, 2001, 2004, 2007, 2010}` से आयु क्रमशः `37, 33, 29, 25, 22, 19, 16` हैं। A सबसे छोटा (16) है; D की आयु 16 से बड़ी एक पूर्ण वर्ग संख्या (25) है; B, C से 4 वर्ष बड़ा है (33 व 29); तथा E, F से 18 वर्ष छोटा है (19 व 37)। `E` व `G` की आयु का योग क्या होगा?",
+    "options_en": [
+      "44 years",
+      "47 years",
+      "38 years",
+      "41 years"
+    ],
+    "options_hi": [
+      "44 वर्ष",
+      "47 वर्ष",
+      "38 वर्ष",
+      "41 वर्ष"
+    ],
+    "correct_option": 3,
+    "explanation_en": "E=19, remaining G=22 -> E + G = 19 + 22 = 41 years.",
+    "explanation_hi": "E = 19 तथा शेष G = 22 => 19 + 22 = 41 वर्ष।",
+    "shortcut_en": "E=19, remaining G=22 -> E + G = 19 + 22 = 41 years.",
+    "shortcut_hi": "E = 19 तथा शेष G = 22 => 19 + 22 = 41 वर्ष।",
+    "formula_text": "Match birth years -> solve differences",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "Concentric Square",
+    "topic_name": "Inner Square + Outer Square Facing Relation",
+    "difficulty": "hard",
+    "question_en": "Four friends A, B, C, D sit at the 4 corners of an INNER square facing OUTWARD toward 4 friends P, Q, R, S sitting at the 4 corners of an OUTER square facing INWARD (opposite pairs facing eye-to-eye: `A<->P` at Top-Left, `B<->Q` at Top-Right, `C<->R` at Bottom-Right, `D<->S` at Bottom-Left). Who sits immediate RIGHT of the person facing `B`?",
+    "question_hi": "आंतरिक वर्ग के कोनों पर बाहर की ओर A(TL), B(TR), C(BR), D(BL) तथा बाहरी वर्ग के कोनों पर अंदर की ओर उनके ठीक सामने क्रमशः P, Q, R, S बैठे हैं। जो व्यक्ति `B` के सामने बैठा है (`Q`), उसके ठीक दाएं कौन बैठा है?",
+    "options_en": [
+      "R",
+      "P",
+      "A",
+      "S"
+    ],
+    "options_hi": [
+      "R",
+      "P",
+      "A",
+      "S"
+    ],
+    "correct_option": 1,
+    "explanation_en": "B faces `Q` (Top-Right corner, facing INWARD toward center). From Top-Right facing center, Q's immediate right goes anti-clockwise to Top-Left = `P`!",
+    "explanation_hi": "B के सामने Q (ऊपरी-दायाँ कोना, केंद्र की ओर मुख) बैठा है; केंद्रोन्मुख Q के ठीक दाएं (वामावर्त) P बैठा है।",
+    "shortcut_en": "B faces `Q` (Top-Right corner, facing INWARD toward center). From Top-Right facing center, Q's immediate right goes anti-clockwise to Top-Le",
+    "shortcut_hi": "B के सामने Q (ऊपरी-दायाँ कोना, केंद्र की ओर मुख) बैठा है; केंद्रोन्मुख Q के ठीक दाएं (वामावर्त) P बैठा है।",
+    "formula_text": "Inward facing right = ACW",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "Coded Floor Movement",
+    "topic_name": "Two-Dice Roll Floor Shift Puzzle",
+    "difficulty": "hard",
+    "question_en": "Eight staff live on floors 1–8 (`1=P, 2=Q, 3=R, 4=S, 5=T, 6=U, 7=V, 8=W`). Each throws a die: if odd (`1,3,5`), move UP that many floors (stay put if >8); if even (`2,4,6`), move DOWN that many floors (stay put if <1). `R` rolls `3` (moves `3+3 = 6`), `W` rolls `4` (`8-4 = 4`), `Q` rolls `6` (stays `2`), `S` rolls `2` (`4-2 = 2`). Which floor is NOT occupied after these 4 moves (ignoring collisions)?",
+    "question_hi": "मंजिल 1–8 पर स्थित `R(3)` को पासे में `3` (विषम -> +3 ऊपर), `W(8)` को `4` (सम -> -4 नीचे), `Q(2)` को `6` (<1 होने पर अपरिवर्तित), व `S(4)` को `2` (-2 नीचे) मिलता है। इनमें से किन मंजिलों पर ये चारों पहुँचेंगे?",
+    "options_en": [
+      "5, 4, 2, 1",
+      "6, 4, 3, 1",
+      "6, 4, 2, and 2 (Floors 1, 3, 5, 7, 8 remain unoccupied by these 4)",
+      "6, 5, 2, 2"
+    ],
+    "options_hi": [
+      "5,4,2,1",
+      "6,4,3,1",
+      "6, 4, 2 और 2 (1, 3, 5, 7, 8 शेष)",
+      "6,5,2,2"
+    ],
+    "correct_option": 2,
+    "explanation_en": "New floors: R=3+3=6, W=8-4=4, Q stays 2, S=4-2=2 -> 6, 4, 2, 2.",
+    "explanation_hi": "नए तल: R=6, W=4, Q=2, S=2।",
+    "shortcut_en": "New floors: R=3+3=6, W=8-4=4, Q stays 2, S=4-2=2 -> 6, 4, 2, 2.",
+    "shortcut_hi": "नए तल: R=6, W=4, Q=2, S=2।",
+    "formula_text": "Conditional state transitions",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "3-Category Table",
+    "topic_name": "9 Friends 3 Departments 3 Cities Constraints",
+    "difficulty": "hard",
+    "question_en": "Seven candidates A–G work in 3 departments (`IT, HR, Fin`) across `2` or `3` each: `A` & `D` work ONLY in `HR` (`HR={A, D}`). `B` works in `Fin` with `E`, while `F` does NOT work in `IT` (`Fin={B, E, F}`!). Remaining `C` & `G` must share `IT` (`IT={C, G}`). Which department does `G` belong to?",
+    "question_hi": "सात अभ्यर्थी A–G तीन विभागों (`IT, HR, Fin`, प्रत्येक में न्यूनतम 2) में कार्य करते हैं: `A` व `D` केवल `HR` में हैं; `B` व `E` के साथ `F` (जो `IT` में नहीं है) `Fin` में हैं। `G` किस विभाग में कार्य करता है?",
+    "options_en": [
+      "IT",
+      "HR",
+      "Fin",
+      "None"
+    ],
+    "options_hi": [
+      "IT",
+      "HR",
+      "Fin",
+      "कोई नहीं"
+    ],
+    "correct_option": 0,
+    "explanation_en": "HR={A,D} (2), Fin={B,E,F} (3) -> remaining C & G MUST be in IT (2).",
+    "explanation_hi": "HR={A,D} व Fin={B,E,F} => शेष C व G का विभाग IT होगा।",
+    "shortcut_en": "HR={A,D} (2), Fin={B,E,F} (3) -> remaining C & G MUST be in IT (2).",
+    "shortcut_hi": "HR={A,D} व Fin={B,E,F} => शेष C व G का विभाग IT होगा।",
+    "formula_text": "Closed subset deduction",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "Linear Variable Pair",
+    "topic_name": "8 People Ages + Facing North Row",
+    "difficulty": "hard",
+    "question_en": "Eight persons sit North (`1..8`). `A` (`age 20`) sits 3rd from left (`3`). Two sit between `A` and the `35-year-old` `E` (`6`). `B` sits immediate left of `E` (`5`). Three sit between `B(5)` and `C` (`1`). `D` (`age 50`) sits extreme right (`8`), and `F` sits strictly between `C(1)` and `A(3)`. Which position is `F` at?",
+    "question_hi": "8 व्यक्ति उत्तर की ओर बैठे हैं: A(`3`) बाएं से तीसरे पर है; A व 35-वर्षीय (`E=6`) के बीच 2 लोग हैं; B ठीक E के बाएं (`5`) है; B व C के बीच 3 लोग हैं (`C=1`); D दाएं छोर (`8`) पर है; तथा F ठीक C व A के बीच है। F किस स्थान पर है?",
+    "options_en": [
+      "4th from left",
+      "7th from left",
+      "2nd from left",
+      "5th from left"
+    ],
+    "options_hi": [
+      "4था स्थान",
+      "7वां स्थान",
+      "बाएं से 2रा स्थान",
+      "5वां स्थान"
+    ],
+    "correct_option": 2,
+    "explanation_en": "C(1), F(2), A(3), _(4), B(5), E(6), _(7), D(8) -> F sits 2nd from left.",
+    "explanation_hi": "क्रम: C(1), F(2), A(3), _, B(5), E(6), _, D(8) => F 2रे स्थान पर है।",
+    "shortcut_en": "C(1), F(2), A(3), _(4), B(5), E(6), _(7), D(8) -> F sits 2nd from left.",
+    "shortcut_hi": "क्रम: C(1), F(2), A(3), _, B(5), E(6), _, D(8) => F 2रे स्थान पर है।",
+    "formula_text": "Between pos 1 and 3 = pos 2",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "Schedule Year-Month-Day",
+    "topic_name": "Century Leap Check + Birthday Ordering",
+    "difficulty": "hard",
+    "question_en": "Four friends P, Q, R, S share the SAME month/date birthday across four distinct years: `1996 (Leap), 2000 (Leap), 2001, 2002`. P is oldest (`1996`). Q's birth year is divisible by `400` (`2000`). If R's birth year is ODD (`2001`), what is S's age in `2026`?",
+    "question_hi": "चार मित्रों के जन्म वर्ष `1996, 2000, 2001, 2002` हैं: P सबसे बड़ा है (`1996`); Q का जन्म वर्ष 400 से विभाज्य है (`2000`); यदि R का जन्म वर्ष विषम (`2001`) है, तो वर्ष `2026` में S की आयु कितनी होगी?",
+    "options_en": [
+      "25 years",
+      "26 years",
+      "24 years",
+      "30 years"
+    ],
+    "options_hi": [
+      "25 वर्ष",
+      "26 वर्ष",
+      "24 वर्ष",
+      "30 वर्ष"
+    ],
+    "correct_option": 2,
+    "explanation_en": "P=1996, Q=2000, R=2001 -> S=2002 -> 2026 - 2002 = 24 years.",
+    "explanation_hi": "S = 2002 => 2026 - 2002 = 24 वर्ष।",
+    "shortcut_en": "P=1996, Q=2000, R=2001 -> S=2002 -> 2026 - 2002 = 24 years.",
+    "shortcut_hi": "S = 2002 => 2026 - 2002 = 24 वर्ष।",
+    "formula_text": "Century year 400 check + subtraction",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Banking Floor, Box & Scheduling Puzzles",
+    "chapter_name": "Box Puzzle Unknown Gap",
+    "topic_name": "9-Box Stack With Middle Anchor",
+    "difficulty": "hard",
+    "question_en": "Nine boxes A–I sit 1–9 (bottom–top). `E` sits at exact middle (`5`). Three boxes sit between `E` and `A` (`A` sits above `E` -> `9`). Four boxes sit between `A` and `D` (`4`). `B` sits immediately below `D` (`3`). Two boxes sit between `B` and `G` (`6`). `C` sits immediately above `G` (`7`). `F` sits at bottom (`1`), and `I` sits above `H`. How many boxes lie between `I` and `B`?",
+    "question_hi": "9 डिब्बों (1–9 नीचे से ऊपर): E=5 (मध्य), E व A के बीच 3 डिब्बे (A ऊपर=9), A व D के बीच 4 डिब्बे (D=4), B ठीक D के नीचे (3), B व G के बीच 2 डिब्बे (G=6), C ठीक G के ऊपर (7), F तल (1) पर, व I, H से ऊपर (`I=8, H=2`)। I और B के बीच कितने डिब्बे हैं?",
+    "options_en": [
+      "4 boxes",
+      "3 boxes",
+      "5 boxes",
+      "2 boxes"
+    ],
+    "options_hi": [
+      "4 डिब्बे",
+      "3 डिब्बे",
+      "5 डिब्बे",
+      "2 डिब्बे"
+    ],
+    "correct_option": 0,
+    "explanation_en": "I=8 and B=3 -> boxes strictly between 8 and 3 are {7(C), 6(G), 5(E), 4(D)} -> 4 boxes.",
+    "explanation_hi": "8(I) व 3(B) के बीच 7, 6, 5, 4 = 4 डिब्बे हैं।",
+    "shortcut_en": "I=8 and B=3 -> boxes strictly between 8 and 3 are {7(C), 6(G), 5(E), 4(D)} -> 4 boxes.",
+    "shortcut_hi": "8(I) व 3(B) के बीच 7, 6, 5, 4 = 4 डिब्बे हैं।",
+    "formula_text": "|pos_I - pos_B| - 1",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "upsssc-pet"
+    ]
+  }
+]

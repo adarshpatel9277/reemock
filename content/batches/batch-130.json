@@ -1,0 +1,1702 @@
+[
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Tabular DI — Branches",
+    "topic_name": "Bank Savings vs Current Accounts Sum",
+    "difficulty": "easy",
+    "question_en": "Branch X has `1,240` Savings accounts and `360` Current accounts; Branch Y has `980` Savings and `420` Current accounts. Find the total number of Savings accounts across both branches.",
+    "question_hi": "शाखा X में `1,240` बचत व `360` चालू खाते हैं; शाखा Y में `980` बचत व `420` चालू खाते हैं। दोनों शाखाओं में कुल बचत खातों की संख्या कितनी है?",
+    "options_en": [
+      "2,120",
+      "2,320",
+      "2,220",
+      "3,000"
+    ],
+    "options_hi": [
+      "2,120",
+      "2,320",
+      "2,220",
+      "3,000"
+    ],
+    "correct_option": 2,
+    "explanation_en": "1,240 + 980 = 2,220.",
+    "explanation_hi": "1,240 + 980 = 2,220।",
+    "shortcut_en": "1,240 + 980 = 2,220.",
+    "shortcut_hi": "1,240 + 980 = 2,220।",
+    "formula_text": "Direct table column sum",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Tabular DI — Branches",
+    "topic_name": "Difference Between Male & Female Employees",
+    "difficulty": "easy",
+    "question_en": "In a Bank table, Department A has `84` male and `66` female officers, while Department B has `96` male and `54` female officers. Find the difference between TOTAL male and TOTAL female officers.",
+    "question_hi": "बैंक विभाग A में `84` पुरुष व `66` महिला अधिकारी हैं तथा विभाग B में `96` पुरुष व `54` महिला अधिकारी हैं। कुल पुरुष और कुल महिला अधिकारियों का अंतर क्या है?",
+    "options_en": [
+      "60",
+      "50",
+      "70",
+      "40"
+    ],
+    "options_hi": [
+      "60",
+      "50",
+      "70",
+      "40"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Total Males = 84 + 96 = 180; Females = 66 + 54 = 120 -> Diff = 180 - 120 = 60.",
+    "explanation_hi": "कुल पुरुष 180 व महिला 120 => अंतर = 60।",
+    "shortcut_en": "Total Males = 84 + 96 = 180; Females = 66 + 54 = 120 -> Diff = 180 - 120 = 60.",
+    "shortcut_hi": "कुल पुरुष 180 व महिला 120 => अंतर = 60।",
+    "formula_text": "ΣM - ΣF",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Pie Chart DI",
+    "topic_name": "Pie Budget Percentage to Rupee Conversion",
+    "difficulty": "easy",
+    "question_en": "A bank allocates its ₹400 Cr CSR budget in a pie chart: Education `35%`, Rural Healthcare `25%`, Skill Training `20%`, Sanitation `20%`. How much money goes to Education?",
+    "question_hi": "₹400 करोड़ के CSR बजट पाई चार्ट में शिक्षा पर `35%` आवंटित है। शिक्षा पर खर्च राशि कितनी है?",
+    "options_en": [
+      "₹120 Cr",
+      "₹140 Cr",
+      "₹160 Cr",
+      "₹100 Cr"
+    ],
+    "options_hi": [
+      "₹120 करोड़",
+      "₹140 करोड़",
+      "₹160 करोड़",
+      "₹100 करोड़"
+    ],
+    "correct_option": 1,
+    "explanation_en": "35% of ₹400 Cr = ₹140 Cr.",
+    "explanation_hi": "400 × 0.35 = ₹140 करोड़।",
+    "shortcut_en": "35% of ₹400 Cr = ₹140 Cr.",
+    "shortcut_hi": "400 × 0.35 = ₹140 करोड़।",
+    "formula_text": "Percent × Total",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Bar Graph DI",
+    "topic_name": "Ratio of Loans Disbursed Q1 to Q4",
+    "difficulty": "easy",
+    "question_en": "Home loans disbursed (in ₹ Cr): Q1 = `450`, Q2 = `550`, Q3 = `600`, Q4 = `750`. Find the ratio of loans in Q1 to Q4.",
+    "question_hi": "गृह ऋण वितरण (₹ करोड़): Q1 = `450`, Q2 = `550`, Q3 = `600`, Q4 = `750`। Q1 से Q4 का अनुपात क्या है?",
+    "options_en": [
+      "5 : 3",
+      "2 : 3",
+      "9 : 14",
+      "3 : 5"
+    ],
+    "options_hi": [
+      "5 : 3",
+      "2 : 3",
+      "9 : 14",
+      "3 : 5"
+    ],
+    "correct_option": 3,
+    "explanation_en": "450 : 750 = 3 : 5.",
+    "explanation_hi": "450 : 750 = 3 : 5।",
+    "shortcut_en": "450 : 750 = 3 : 5.",
+    "shortcut_hi": "450 : 750 = 3 : 5।",
+    "formula_text": "Divide both by 150",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Line Graph DI",
+    "topic_name": "Percentage Growth Year-over-Year ATM Count",
+    "difficulty": "easy",
+    "question_en": "A bank had `800` ATMs in 2023 and `1,000` ATMs in 2024. Find the percentage increase from 2023 to 2024.",
+    "question_hi": "2023 में एक बैंक के पास `800` ATM थे और 2024 में `1,000` हो गए। कितने प्रतिशत की वृद्धि हुई?",
+    "options_en": [
+      "20%",
+      "30%",
+      "25%",
+      "22.5%"
+    ],
+    "options_hi": [
+      "20%",
+      "30%",
+      "25%",
+      "22.5%"
+    ],
+    "correct_option": 2,
+    "explanation_en": "(200 / 800) × 100 = 25%.",
+    "explanation_hi": "(200 / 800) × 100 = 25%।",
+    "shortcut_en": "(200 / 800) × 100 = 25%.",
+    "shortcut_hi": "(200 / 800) × 100 = 25%।",
+    "formula_text": "(New-Old)/Old × 100",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Caselet DI — Basic",
+    "topic_name": "Company Employees Split Dept Ratio",
+    "difficulty": "easy",
+    "question_en": "Caselet: An IT firm has `600` employees in HR and Tech combined. HR accounts for `30%` of total employees. In Tech, Male:Female = `4 : 3`. How many FEMALE employees work in Tech?",
+    "question_hi": "एक कंपनी के HR व Tech में कुल `600` कर्मचारी हैं। HR में `30%` हैं। Tech में पुरुष व महिला का अनुपात `4 : 3` है। Tech में कितनी महिलाएँ हैं?",
+    "options_en": [
+      "240",
+      "180",
+      "140",
+      "210"
+    ],
+    "options_hi": [
+      "240",
+      "180",
+      "140",
+      "210"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Tech = 70% of 600 = 420 -> Tech females = (3/7) × 420 = 180.",
+    "explanation_hi": "Tech = 420 => महिला = (3/7) × 420 = 180।",
+    "shortcut_en": "Tech = 70% of 600 = 420 -> Tech females = (3/7) × 420 = 180.",
+    "shortcut_hi": "Tech = 420 => महिला = (3/7) × 420 = 180।",
+    "formula_text": "Total -> Sub-group -> Split",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Data Sufficiency",
+    "topic_name": "Single Variable Discount Profit Check",
+    "difficulty": "easy",
+    "question_en": "Question: What is the Cost Price of the watch? Statement I: Marked Price is ₹1,200. Statement II: After allowing 10% discount on MP, profit earned is ₹80.",
+    "question_hi": "प्रश्न: घड़ी का क्रय मूल्य क्या है? कथन I: अंकित मूल्य ₹1,200 है। कथन II: अंकित मूल्य पर 10% छूट के बाद ₹80 लाभ होता है।",
+    "options_en": [
+      "Statement I alone",
+      "Statement II alone",
+      "Neither is sufficient",
+      "Both Statements I and II together are necessary"
+    ],
+    "options_hi": [
+      "केवल I",
+      "केवल II",
+      "दोनों अपर्याप्त",
+      "कथन I और II दोनों एक साथ आवश्यक हैं"
+    ],
+    "correct_option": 3,
+    "explanation_en": "I gives MP = 1200; II gives SP = 0.9×1200 = 1080 and CP = 1080 - 80 = ₹1,000 -> Both required.",
+    "explanation_hi": "दोनों कथनों से SP = ₹1080 व CP = ₹1000 निकलता है।",
+    "shortcut_en": "I gives MP = 1200; II gives SP = 0.9×1200 = 1080 and CP = 1080 - 80 = ₹1,000 -> Both required.",
+    "shortcut_hi": "दोनों कथनों से SP = ₹1080 व CP = ₹1000 निकलता है।",
+    "formula_text": "Check uniqueness across I & II",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Tabular DI — Sales",
+    "topic_name": "Average Monthly Digital Transactions",
+    "difficulty": "easy",
+    "question_en": "UPI transactions processed (in lakhs): Jan = 42, Feb = 48, Mar = 54, Apr = 56. Find the average monthly UPI volume.",
+    "question_hi": "UPI लेनदेन (लाख में): जन=42, फर=48, मार=54, अप्र=56। औसत मासिक लेनदेन क्या है?",
+    "options_en": [
+      "50 lakhs",
+      "48 lakhs",
+      "52 lakhs",
+      "49 lakhs"
+    ],
+    "options_hi": [
+      "50 लाख",
+      "48 लाख",
+      "52 लाख",
+      "49 लाख"
+    ],
+    "correct_option": 0,
+    "explanation_en": "(42 + 48 + 54 + 56) / 4 = 200 / 4 = 50 lakhs.",
+    "explanation_hi": "200 / 4 = 50 लाख।",
+    "shortcut_en": "(42 + 48 + 54 + 56) / 4 = 200 / 4 = 50 lakhs.",
+    "shortcut_hi": "200 / 4 = 50 लाख।",
+    "formula_text": "Sum / 4",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Pie Chart DI",
+    "topic_name": "Degree Conversion 15 Percent Segment",
+    "difficulty": "easy",
+    "question_en": "If Bank B accounts for `15%` of total agricultural credit in a pie diagram, what central angle does Bank B subtend?",
+    "question_hi": "यदि पाई चार्ट में बैंक B कृषि ऋण का `15%` हिस्सा दर्शाता है, तो उसका केंद्रीय कोण कितने डिग्री होगा?",
+    "options_en": [
+      "45°",
+      "54°",
+      "60°",
+      "72°"
+    ],
+    "options_hi": [
+      "45°",
+      "54°",
+      "60°",
+      "72°"
+    ],
+    "correct_option": 1,
+    "explanation_en": "15 × 3.6° = 54°.",
+    "explanation_hi": "15 × 3.6° = 54°।",
+    "shortcut_en": "15 × 3.6° = 54°.",
+    "shortcut_hi": "15 × 3.6° = 54°।",
+    "formula_text": "Percent × 3.6",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Caselet DI — Basic",
+    "topic_name": "Two Bookshops Hardcover vs Paperback",
+    "difficulty": "easy",
+    "question_en": "Store P sold `350` books of which `40%` were paperbacks and the rest hardcovers; Store Q sold `250` books of which `100` were paperbacks. Find total HARDCOVERS sold by P & Q together.",
+    "question_hi": "स्टोर P ने `350` किताबें बेचीं जिनमें `40%` पेपरबैक व शेष हार्डकवर थीं; स्टोर Q ने `250` में से `100` पेपरबैक बेचीं। दोनों ने मिलकर कुल कितनी हार्डकवर किताबें बेचीं?",
+    "options_en": [
+      "340",
+      "210",
+      "380",
+      "360"
+    ],
+    "options_hi": [
+      "340",
+      "210",
+      "380",
+      "360"
+    ],
+    "correct_option": 3,
+    "explanation_en": "P hardcover = 60% of 350 = 210; Q hardcover = 250 - 100 = 150 -> Total = 210 + 150 = 360.",
+    "explanation_hi": "210 + 150 = 360।",
+    "shortcut_en": "P hardcover = 60% of 350 = 210; Q hardcover = 250 - 100 = 150 -> Total = 210 + 150 = 360.",
+    "shortcut_hi": "210 + 150 = 360।",
+    "formula_text": "Sum complementary groups",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Data Sufficiency",
+    "topic_name": "Radius of Circle Check",
+    "difficulty": "easy",
+    "question_en": "Question: What is the circumference of a circle? Statement I: Area of the circle is `154 cm²`. Statement II: Perimeter of a square is `44 cm`.",
+    "question_hi": "प्रश्न: वृत्त की परिधि क्या है? कथन I: वृत्त का क्षेत्रफल `154 वर्ग सेमी` है। कथन II: एक वर्ग का परिमाप `44 सेमी` है।",
+    "options_en": [
+      "Statement I ALONE is sufficient while Statement II is not",
+      "Both together necessary",
+      "Statement II alone sufficient",
+      "Either I or II alone"
+    ],
+    "options_hi": [
+      "केवल कथन I अकेला पर्याप्त है जबकि II नहीं",
+      "दोनों आवश्यक",
+      "केवल II",
+      "कोई भी एक"
+    ],
+    "correct_option": 0,
+    "explanation_en": "From I: πr² = 154 -> r = 7 -> 2πr = 44 cm. Statement II relates to an unrelated square.",
+    "explanation_hi": "केवल कथन I से r=7 सेमी व परिधि=44 सेमी निकल जाती है।",
+    "shortcut_en": "From I: πr² = 154 -> r = 7 -> 2πr = 44 cm. Statement II relates to an unrelated square.",
+    "shortcut_hi": "केवल कथन I से r=7 सेमी व परिधि=44 सेमी निकल जाती है।",
+    "formula_text": "Check direct solvability",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Tabular DI",
+    "topic_name": "Percent Share Out of Total Deposits",
+    "difficulty": "easy",
+    "question_en": "Branch Deposits (₹ Cr): Metro = 500, Urban = 300, Semi-Urban = 200. What percentage of total deposits (`₹1,000 Cr`) comes from Urban + Semi-Urban combined?",
+    "question_hi": "जमा (₹ करोड़): मेट्रो=500, शहरी=300, अर्द्ध-शहरी=200। कुल जमा (₹1,000 करोड़) में शहरी व अर्द्ध-शहरी का संयुक्त प्रतिशत क्या है?",
+    "options_en": [
+      "30%",
+      "50%",
+      "40%",
+      "60%"
+    ],
+    "options_hi": [
+      "30%",
+      "50%",
+      "40%",
+      "60%"
+    ],
+    "correct_option": 1,
+    "explanation_en": "(300 + 200)/1000 × 100 = 50%.",
+    "explanation_hi": "500 / 1000 × 100 = 50%।",
+    "shortcut_en": "(300 + 200)/1000 × 100 = 50%.",
+    "shortcut_hi": "500 / 1000 × 100 = 50%।",
+    "formula_text": "(U+SU)/Total × 100",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Bar Graph DI",
+    "topic_name": "Maximum Gap Between Exports and Imports",
+    "difficulty": "easy",
+    "question_en": "Exports vs Imports (₹ Cr): 2022 (`120 vs 100`), 2023 (`180 vs 130`), 2024 (`210 vs 170`). In which year was the trade surplus (`Exports - Imports`) HIGHEST?",
+    "question_hi": "निर्यात बनाम आयात (₹ करोड़): 2022 (`120 vs 100`), 2023 (`180 vs 130`), 2024 (`210 vs 170`)। किस वर्ष व्यापार अधिशेष सर्वाधिक था?",
+    "options_en": [
+      "2022 (₹20 Cr)",
+      "2024 (₹40 Cr)",
+      "2023 (₹50 Cr surplus)",
+      "Equal in all years"
+    ],
+    "options_hi": [
+      "2022",
+      "2024",
+      "2023 (₹50 करोड़)",
+      "सभी में समान"
+    ],
+    "correct_option": 2,
+    "explanation_en": "2022: 20, 2023: 50, 2024: 40 -> 2023 highest.",
+    "explanation_hi": "2023 में 180 - 130 = ₹50 करोड़ सर्वाधिक रहा।",
+    "shortcut_en": "2022: 20, 2023: 50, 2024: 40 -> 2023 highest.",
+    "shortcut_hi": "2023 में 180 - 130 = ₹50 करोड़ सर्वाधिक रहा।",
+    "formula_text": "Max(E_i - I_i)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Caselet DI — Basic",
+    "topic_name": "Students Appeared vs Cleared Prelims",
+    "difficulty": "easy",
+    "question_en": "Out of `1,200` candidates in District A, `75%` appeared and `20%` of those who appeared cleared Prelims. How many candidates cleared Prelims?",
+    "question_hi": "जिला A के `1,200` आवेदकों में से `75%` परीक्षा में बैठे तथा बैठने वालों में से `20%` प्रीलिम्स पास हुए। कितने पास हुए?",
+    "options_en": [
+      "240",
+      "150",
+      "200",
+      "180"
+    ],
+    "options_hi": [
+      "240",
+      "150",
+      "200",
+      "180"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Appeared = 0.75 × 1200 = 900 -> Cleared = 20% of 900 = 180.",
+    "explanation_hi": "उपस्थित = 900 => पास = 900 का 20% = 180।",
+    "shortcut_en": "Appeared = 0.75 × 1200 = 900 -> Cleared = 20% of 900 = 180.",
+    "shortcut_hi": "उपस्थित = 900 => पास = 900 का 20% = 180।",
+    "formula_text": "Sequential percentage chain",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Data Sufficiency",
+    "topic_name": "Two-Digit Number Unique Value",
+    "difficulty": "easy",
+    "question_en": "Question: What is the two-digit number `10a + b`? Statement I: Sum of its digits `a + b = 8`. Statement II: Reversing digits leaves the number UNCHANGED.",
+    "question_hi": "प्रश्न: दो अंकों की संख्या क्या है? कथन I: अंकों का योग `8` है। कथन II: अंक पलटने पर संख्या अपरिवर्तित रहती है।",
+    "options_en": [
+      "Statement I alone",
+      "Both Statements I and II together are necessary",
+      "Statement II alone",
+      "Even together not sufficient"
+    ],
+    "options_hi": [
+      "केवल I",
+      "कथन I और II दोनों एक साथ आवश्यक हैं",
+      "केवल II",
+      "दोनों अपर्याप्त"
+    ],
+    "correct_option": 1,
+    "explanation_en": "From I: a + b = 8; From II: a = b -> 2a = 8 -> 44 uniquely!",
+    "explanation_hi": "अंक समान (a=b) व योग 8 होने से केवल 44 संभव है => दोनों कथन आवश्यक हैं।",
+    "shortcut_en": "From I: a + b = 8; From II: a = b -> 2a = 8 -> 44 uniquely!",
+    "shortcut_hi": "अंक समान (a=b) व योग 8 होने से केवल 44 संभव है => दोनों कथन आवश्यक हैं।",
+    "formula_text": "a=b & a+b=8 -> 44",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Caselet DI — Banking",
+    "topic_name": "Three Departments Male/Female Ratio Chain",
+    "difficulty": "moderate",
+    "question_en": "Caselet: A bank HQ has `1,000` staff across Operations, Credit, and Treasury. Operations has `45%` of total staff. Ratio of staff in Credit to Treasury is `6 : 5`. In Operations, Male:Female = `5 : 4`; in Credit `3 : 2`; and in Treasury `13 : 12`. Find TOTAL Female staff across all three departments.",
+    "question_hi": "केसलेट: बैंक मुख्यालय के `1,000` कर्मचारियों में `45%` Operations में हैं, तथा Credit व Treasury में अनुपात `6 : 5` है। इनमें पुरुष:महिला अनुपात क्रमशः `5:4`, `3:2` व `13:12` हैं। कुल महिला कर्मचारियों की संख्या ज्ञात कीजिए।",
+    "options_en": [
+      "440",
+      "420",
+      "460",
+      "450"
+    ],
+    "options_hi": [
+      "440",
+      "420",
+      "460",
+      "450"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Ops = 450 -> Females = (4/9)×450 = 200. Credit+Treasury = 550 (split 6:5 -> Credit=300, Treasury=250). Credit Females = (2/5)×300 = 120. Treasury Females = (12/25)×250 = 120. Total Females = 200 + 120 + 120 = 440.",
+    "explanation_hi": "Ops महिला = 200, Credit = 120, Treasury = 120 => कुल महिलाएँ = 440।",
+    "shortcut_en": "Ops = 450 -> Females = (4/9)×450 = 200. Credit+Treasury = 550 (split 6:5 -> Credit=300, Treasury=250). Credit Females = (2/5)×300 = 120. Tre",
+    "shortcut_hi": "Ops महिला = 200, Credit = 120, Treasury = 120 => कुल महिलाएँ = 440।",
+    "formula_text": "Compute department counts then female shares",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Caselet DI — Sales",
+    "topic_name": "Online vs Offline Orders Multi-Day Caselet",
+    "difficulty": "moderate",
+    "question_en": "Caselet: Over Mon, Tue, Wed a store got `1,500` total orders. Mon got `400` orders; Tue got `25%` more orders than Mon; remaining orders came on Wed. On Mon `30%` were Offline; on Tue Online:Offline = `3 : 2`; on Wed `60%` were Online. Find total ONLINE orders over all 3 days.",
+    "question_hi": "केसलेट: सोम, मंगल, बुध को कुल `1,500` ऑर्डर मिले। सोम = `400`, मंगल = सोम से `25%` अधिक (`500`), शेष बुध (`600`)। सोम `30%` ऑफलाइन; मंगल को ऑनलाइन:ऑफलाइन = `3:2`; बुध को `60%` ऑनलाइन। तीनों दिनों में कुल ऑनलाइन ऑर्डर कितने हैं?",
+    "options_en": [
+      "920",
+      "960",
+      "880",
+      "940"
+    ],
+    "options_hi": [
+      "920",
+      "960",
+      "880",
+      "940"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Mon=400 (Online 70%=280). Tue=500 (Online 3/5=300). Wed=1500-900=600 (Online 60%=360). Total Online = 280 + 300 + 360 = 940.",
+    "explanation_hi": "सोम (280) + मंगल (300) + बुध (360) = 940 ऑनलाइन ऑर्डर।",
+    "shortcut_en": "Mon=400 (Online 70%=280). Tue=500 (Online 3/5=300). Wed=1500-900=600 (Online 60%=360). Total Online = 280 + 300 + 360 = 940.",
+    "shortcut_hi": "सोम (280) + मंगल (300) + बुध (360) = 940 ऑनलाइन ऑर्डर।",
+    "formula_text": "Day-wise complementary percentages",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Tabular DI — Missing Table",
+    "topic_name": "Missing Percentage Students Scholarship",
+    "difficulty": "moderate",
+    "question_en": "In a college table: Arts (`800` students, `25%` girls), Commerce (`500` students, `___%` girls), Science (`700` students, `40%` girls). Total girls across all 3 streams = `630`. Find the missing `%` of girls in Commerce.",
+    "question_hi": "सारणी: कला (`800` छात्र, `25%` लड़कियाँ), वाणिज्य (`500` छात्र, `?%`), विज्ञान (`700`, `40%`)। कुल लड़कियाँ = `630`। वाणिज्य में लड़कियों का % ज्ञात कीजिए।",
+    "options_en": [
+      "35%",
+      "25%",
+      "30%",
+      "32%"
+    ],
+    "options_hi": [
+      "35%",
+      "25%",
+      "30%",
+      "32%"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Arts girls = 200; Science girls = 280 -> Commerce girls = 630 - 480 = 150 -> (150/500)×100 = 30%.",
+    "explanation_hi": "वाणिज्य में लड़कियाँ = 630 - (200+280) = 150 => 150/500 × 100 = 30%।",
+    "shortcut_en": "Arts girls = 200; Science girls = 280 -> Commerce girls = 630 - 480 = 150 -> (150/500)×100 = 30%.",
+    "shortcut_hi": "वाणिज्य में लड़कियाँ = 630 - (200+280) = 150 => 150/500 × 100 = 30%।",
+    "formula_text": "Subtract known streams from grand total",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Pie + Ratio DI",
+    "topic_name": "Two Pie Charts Population & Graduates",
+    "difficulty": "moderate",
+    "question_en": "Chart 1 shows `2,400` total voters in Town (`Ward A = 25%`, `Ward B = 35%`). Chart 2 shows `1,500` Graduate voters (`Ward A = 20%`, `Ward B = 40%`). Find the ratio of NON-Graduate voters in Ward A to NON-Graduate voters in Ward B.",
+    "question_hi": "टाउन में कुल `2,400` मतदाता (वार्ड A=`25%`, B=`35%`) व कुल `1,500` स्नातक मतदाता (A=`20%`, B=`40%`) हैं। वार्ड A और B में गैर-स्नातक मतदाताओं का अनुपात क्या है?",
+    "options_en": [
+      "5 : 4",
+      "4 : 5",
+      "3 : 2",
+      "5 : 3"
+    ],
+    "options_hi": [
+      "5 : 4",
+      "4 : 5",
+      "3 : 2",
+      "5 : 3"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Ward A: Total = 600, Grad = 300 -> Non-Grad = 300. Ward B: Total = 840, Grad = 600 -> Non-Grad = 240. Ratio = 300 : 240 = 5 : 4.",
+    "explanation_hi": "वार्ड A गैर-स्नातक = 600-300 = 300; वार्ड B = 840-600 = 240 => अनुपात 5 : 4।",
+    "shortcut_en": "Ward A: Total = 600, Grad = 300 -> Non-Grad = 300. Ward B: Total = 840, Grad = 600 -> Non-Grad = 240. Ratio = 300 : 240 = 5 : 4.",
+    "shortcut_hi": "वार्ड A गैर-स्नातक = 600-300 = 300; वार्ड B = 840-600 = 240 => अनुपात 5 : 4।",
+    "formula_text": "Total_i - Grad_i",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Line + Bar DI",
+    "topic_name": "Discount Profit Table Shopkeeper",
+    "difficulty": "moderate",
+    "question_en": "Product X has `CP = ₹400`, `Markup% = 50%`, `Discount = 20%`. Product Y has `CP = ₹600`, `Markup% = 25%`, `Discount = 10%`. Find the difference between Selling Prices of Y and X.",
+    "question_hi": "वस्तु X: `CP=₹400`, अंकन `50%` अधिक, छूट `20%`। वस्तु Y: `CP=₹600`, अंकन `25%` अधिक, छूट `10%`। Y व X के विक्रय मूल्यों का अंतर ज्ञात कीजिए।",
+    "options_en": [
+      "₹185",
+      "₹195",
+      "₹205",
+      "₹175"
+    ],
+    "options_hi": [
+      "₹185",
+      "₹195",
+      "₹205",
+      "₹175"
+    ],
+    "correct_option": 1,
+    "explanation_en": "SP_X = 400 × 1.5 × 0.8 = ₹480. SP_Y = 600 × 1.25 × 0.9 = ₹675. Diff = 675 - 480 = ₹195.",
+    "explanation_hi": "SP_Y (₹675) - SP_X (₹480) = ₹195।",
+    "shortcut_en": "SP_X = 400 × 1.5 × 0.8 = ₹480. SP_Y = 600 × 1.25 × 0.9 = ₹675. Diff = 675 - 480 = ₹195.",
+    "shortcut_hi": "SP_Y (₹675) - SP_X (₹480) = ₹195।",
+    "formula_text": "CP × (1+m) × (1-d)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Data Sufficiency",
+    "topic_name": "Time Taken By Boat Upstream",
+    "difficulty": "moderate",
+    "question_en": "Question: Find the speed of the boat in STILL water. Statement I: The boat covers `48 km` downstream in `3 hours`. Statement II: Upstream speed is `8 km/h` LESS than downstream speed.",
+    "question_hi": "प्रश्न: शांत जल में नाव की चाल क्या है? कथन I: नाव धारा के अनुकूल `48 किमी` `3 घंटे` में जाती है। कथन II: प्रतिकूल चाल, अनुकूल चाल से `8 किमी/घंटा` कम है।",
+    "options_en": [
+      "Statement I alone",
+      "Both Statements I and II together are necessary",
+      "Statement II alone",
+      "Even together not sufficient"
+    ],
+    "options_hi": [
+      "केवल I",
+      "कथन I और II दोनों एक साथ आवश्यक हैं",
+      "केवल II",
+      "दोनों अपर्याप्त"
+    ],
+    "correct_option": 1,
+    "explanation_en": "I gives u = 16 km/h; II gives u - v = 8 -> v = 8 km/h -> Boat = (16+8)/2 = 12 km/h! Both required.",
+    "explanation_hi": "I से u=16, II से v=8 => शांत जल चाल = 12 किमी/घंटा (दोनों आवश्यक)।",
+    "shortcut_en": "I gives u = 16 km/h; II gives u - v = 8 -> v = 8 km/h -> Boat = (16+8)/2 = 12 km/h! Both required.",
+    "shortcut_hi": "I से u=16, II से v=8 => शांत जल चाल = 12 किमी/घंटा (दोनों आवश्यक)।",
+    "formula_text": "(u+v)/2 requires both",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Data Sufficiency",
+    "topic_name": "Average Weight Added Student",
+    "difficulty": "moderate",
+    "question_en": "Question: Find the weight of the Teacher. Statement I: Average weight of 24 students is `35 kg`. Statement II: Including the Teacher raises the average weight by `400 g` (`0.4 kg`).",
+    "question_hi": "प्रश्न: शिक्षक का वजन क्या है? कथन I: 24 छात्रों का औसत वजन `35 किग्रा` है। कथन II: शिक्षक को शामिल करने पर औसत `400 ग्राम` बढ़ जाता है।",
+    "options_en": [
+      "Statement I alone",
+      "Statement II alone",
+      "Neither sufficient",
+      "Both Statements I and II together are necessary"
+    ],
+    "options_hi": [
+      "केवल I",
+      "केवल II",
+      "कोई नहीं",
+      "कथन I और II दोनों एक साथ आवश्यक हैं"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Teacher = 35 + 25 × 0.4 = 35 + 10 = 45 kg -> requires both I (35 & N=24) and II (rise).",
+    "explanation_hi": "शिक्षक = 35 + 25×0.4 = 45 किग्रा => दोनों कथन आवश्यक हैं।",
+    "shortcut_en": "Teacher = 35 + 25 × 0.4 = 35 + 10 = 45 kg -> requires both I (35 & N=24) and II (rise).",
+    "shortcut_hi": "शिक्षक = 35 + 25×0.4 = 45 किग्रा => दोनों कथन आवश्यक हैं।",
+    "formula_text": "Old Avg + (N+1)·Δ",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Caselet DI — Finance",
+    "topic_name": "Mutual Fund SIP vs Lump Sum Return",
+    "difficulty": "moderate",
+    "question_en": "Caselet: Investor A puts ₹20,000 at `10%` Simple Interest for 3 years; Investor B puts ₹20,000 at `10%` Compound Interest compounded annually for 3 years. Find how much MORE interest B earns than A.",
+    "question_hi": "केसलेट: निवेशक A ₹20,000 `10%` साधारण ब्याज पर व B ₹20,000 `10%` चक्रवृद्धि ब्याज पर 3 वर्षों के लिए निवेश करता है। B को A से कितना अधिक ब्याज मिलेगा?",
+    "options_en": [
+      "₹620",
+      "₹600",
+      "₹640",
+      "₹580"
+    ],
+    "options_hi": [
+      "₹620",
+      "₹600",
+      "₹640",
+      "₹580"
+    ],
+    "correct_option": 0,
+    "explanation_en": "3-yr CI - SI% at 10% = 33.1% - 30% = 3.1%. Diff = 20,000 × 0.031 = ₹620.",
+    "explanation_hi": "20,000 × 3.1% = ₹620।",
+    "shortcut_en": "3-yr CI - SI% at 10% = 33.1% - 30% = 3.1%. Diff = 20,000 × 0.031 = ₹620.",
+    "shortcut_hi": "20,000 × 3.1% = ₹620।",
+    "formula_text": "P × 3.1%",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Tabular DI — Production",
+    "topic_name": "Car Export Reject Defect Rate",
+    "difficulty": "moderate",
+    "question_en": "Factory P produces `1,200` units with `5%` defective; Factory Q produces `800` units with `10%` defective. What percentage of COMBINED output (`2,000` units) is DEFECTIVE?",
+    "question_hi": "फैक्ट्री P `1,200` इकाइयाँ (`5%` दोषपूर्ण) तथा Q `800` इकाइयाँ (`10%` दोषपूर्ण) बनाती है। कुल `2,000` इकाइयों का कितने प्रतिशत दोषपूर्ण है?",
+    "options_en": [
+      "7.5%",
+      "6.5%",
+      "7%",
+      "8%"
+    ],
+    "options_hi": [
+      "7.5%",
+      "6.5%",
+      "7%",
+      "8%"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Defectives = 60 + 80 = 140 out of 2,000 -> 140/2000 × 100 = 7%.",
+    "explanation_hi": "कुल खराब = 60 + 80 = 140 / 2000 = 7%।",
+    "shortcut_en": "Defectives = 60 + 80 = 140 out of 2,000 -> 140/2000 × 100 = 7%.",
+    "shortcut_hi": "कुल खराब = 60 + 80 = 140 / 2000 = 7%।",
+    "formula_text": "Weighted average defect %",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Quantity Comparison",
+    "topic_name": "Perimeter Area Square vs Circle",
+    "difficulty": "moderate",
+    "question_en": "Quantity I: Side of a square of area `196 cm²`. Quantity II: Radius of a circle of area `616 cm²` (`π = 22/7`). Compare Quantity I and II.",
+    "question_hi": "मात्रा I: `196 वर्ग सेमी` क्षेत्रफल वाले वर्ग की भुजा। मात्रा II: `616 वर्ग सेमी` क्षेत्रफल वाले वृत्त की त्रिज्या। दोनों की तुलना कीजिए।",
+    "options_en": [
+      "Quantity I > Quantity II",
+      "Quantity I = Quantity II",
+      "Quantity I < Quantity II",
+      "Cannot be determined"
+    ],
+    "options_hi": [
+      "I > II",
+      "मात्रा I = मात्रा II",
+      "I < II",
+      "निर्धारित नहीं"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Qty I: √196 = 14 cm. Qty II: (22/7)r² = 616 -> r² = 196 -> r = 14 cm. Equal!",
+    "explanation_hi": "मात्रा I = 14 सेमी, मात्रा II = 14 सेमी => दोनों बराबर हैं।",
+    "shortcut_en": "Qty I: √196 = 14 cm. Qty II: (22/7)r² = 616 -> r² = 196 -> r = 14 cm. Equal!",
+    "shortcut_hi": "मात्रा I = 14 सेमी, मात्रा II = 14 सेमी => दोनों बराबर हैं।",
+    "formula_text": "Side = Radius = 14",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Caselet DI — Trains",
+    "topic_name": "Two Trains Ticket Fare Sleeper AC",
+    "difficulty": "moderate",
+    "question_en": "Caselet: Train Express has `800` total seats (`45%` Sleeper, `35%` 3AC, remaining `2AC`). Occupancy on Sunday was `100%` in Sleeper, `80%` in 3AC, and `75%` in 2AC. Find total vacant seats on Sunday.",
+    "question_hi": "केसलेट: एक ट्रेन में `800` सीटें (`45%` स्लीपर, `35%` 3AC, शेष `2AC`) हैं। रविवार को स्लीपर `100%`, 3AC `80%`, व 2AC `75%` भरी रहीं। कुल कितनी सीटें खाली रहीं?",
+    "options_en": [
+      "84",
+      "104",
+      "96",
+      "76"
+    ],
+    "options_hi": [
+      "84",
+      "104",
+      "96",
+      "76"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Seats: Sleeper=360 (0 vacant), 3AC=280 (20% vacant = 56), 2AC = 20% of 800 = 160 (25% vacant = 40). Total vacant = 56 + 40 = 96.",
+    "explanation_hi": "खाली सीटें: 3AC (280 का 20% = 56) + 2AC (160 का 25% = 40) = 96।",
+    "shortcut_en": "Seats: Sleeper=360 (0 vacant), 3AC=280 (20% vacant = 56), 2AC = 20% of 800 = 160 (25% vacant = 40). Total vacant = 56 + 40 = 96.",
+    "shortcut_hi": "खाली सीटें: 3AC (280 का 20% = 56) + 2AC (160 का 25% = 40) = 96।",
+    "formula_text": "Sum category vacancies",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Tabular DI — Banking",
+    "topic_name": "NPA Percentage Across 3 Quarters",
+    "difficulty": "moderate",
+    "question_en": "A bank's Gross Loans vs Gross NPAs (₹ Cr): FY23 (`10,000 vs 500`), FY24 (`12,000 vs 480`), FY25 (`15,000 vs 450`). By how many percentage points did the Gross NPA ratio drop from FY23 to FY25?",
+    "question_hi": "बैंक के कुल ऋण व NPA (₹ करोड़): FY23 (`10,000 vs 500`), FY24 (`12,000 vs 480`), FY25 (`15,000 vs 450`)। FY23 से FY25 तक NPA अनुपात कितने प्रतिशत अंक (Percentage Points) घटा?",
+    "options_en": [
+      "2 percentage points (5% down to 3%)",
+      "1 percentage point",
+      "3 percentage points",
+      "2.5 percentage points"
+    ],
+    "options_hi": [
+      "2 प्रतिशत अंक (5% से घटकर 3%)",
+      "1 अंक",
+      "3 अंक",
+      "2.5 अंक"
+    ],
+    "correct_option": 0,
+    "explanation_en": "FY23 = 500/10000 = 5%; FY25 = 450/15000 = 3% -> drop = 5 - 3 = 2 percentage points.",
+    "explanation_hi": "5% - 3% = 2 प्रतिशत अंक की कमी।",
+    "shortcut_en": "FY23 = 500/10000 = 5%; FY25 = 450/15000 = 3% -> drop = 5 - 3 = 2 percentage points.",
+    "shortcut_hi": "5% - 3% = 2 प्रतिशत अंक की कमी।",
+    "formula_text": "NPA% diff",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Bar Graph DI",
+    "topic_name": "Ratio of Average Male to Female Readers",
+    "difficulty": "moderate",
+    "question_en": "Library visitors: Mon (M 120, F 80), Tue (M 150, F 110), Wed (M 130, F 110). Find the ratio of Total Male visitors to Total Female visitors across all 3 days.",
+    "question_hi": "पुस्तकालय आगंतुक: सोम (M 120, F 80), मंगल (M 150, F 110), बुध (M 130, F 110)। तीनों दिनों में कुल पुरुष व कुल महिला आगंतुकों का अनुपात क्या है?",
+    "options_en": [
+      "3 : 4",
+      "5 : 4",
+      "5 : 3",
+      "4 : 3"
+    ],
+    "options_hi": [
+      "3 : 4",
+      "5 : 4",
+      "5 : 3",
+      "4 : 3"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Total M = 400; Total F = 300 -> 400 : 300 = 4 : 3.",
+    "explanation_hi": "400 : 300 = 4 : 3।",
+    "shortcut_en": "Total M = 400; Total F = 300 -> 400 : 300 = 4 : 3.",
+    "shortcut_hi": "400 : 300 = 4 : 3।",
+    "formula_text": "ΣM : ΣF",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Data Sufficiency",
+    "topic_name": "Time & Work Days Two Workers",
+    "difficulty": "moderate",
+    "question_en": "Question: In how many days can B ALONE finish the job? Statement I: A and B together finish it in `12 days`. Statement II: A's efficiency is `50%` MORE than B's efficiency.",
+    "question_hi": "प्रश्न: B अकेले कार्य कितने दिनों में पूरा करेगा? कथन I: A व B मिलकर `12 दिनों` में करते हैं। कथन II: A की कार्यक्षमता B से `50%` अधिक है।",
+    "options_en": [
+      "Statement I alone",
+      "Statement II alone",
+      "Both Statements I and II together are necessary",
+      "Cannot be answered"
+    ],
+    "options_hi": [
+      "केवल I",
+      "केवल II",
+      "कथन I और II दोनों एक साथ आवश्यक हैं",
+      "अनिर्धार्य"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Ratio A:B = 3:2 (combined 5 units/day). Total work = 12 × 5 = 60 -> B alone = 60 / 2 = 30 days. Both required.",
+    "explanation_hi": "दक्षता A:B = 3:2 => कुल काम = 12×5 = 60 => B = 60/2 = 30 दिन (दोनों आवश्यक)।",
+    "shortcut_en": "Ratio A:B = 3:2 (combined 5 units/day). Total work = 12 × 5 = 60 -> B alone = 60 / 2 = 30 days. Both required.",
+    "shortcut_hi": "दक्षता A:B = 3:2 => कुल काम = 12×5 = 60 => B = 60/2 = 30 दिन (दोनों आवश्यक)।",
+    "formula_text": "Time = TotalWork / Rate_B",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Caselet DI — Retail",
+    "topic_name": "Festival Bundle Discount Margin",
+    "difficulty": "moderate",
+    "question_en": "Caselet: A store sells 2 items P (`CP = ₹500`) and Q (`CP = ₹700`). P is sold at `20%` profit; overall profit on P + Q together is `15%`. Find the Selling Price of Q.",
+    "question_hi": "केसलेट: दुकानदार दो वस्तुएँ P (`CP=₹500`) और Q (`CP=₹700`) बेचता है। P पर `20%` लाभ होता है और दोनों पर मिलाकर कुल `15%` लाभ होता है। Q का विक्रय मूल्य क्या है?",
+    "options_en": [
+      "₹780",
+      "₹770",
+      "₹805",
+      "₹760"
+    ],
+    "options_hi": [
+      "₹780",
+      "₹770",
+      "₹805",
+      "₹760"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Total CP = 1,200 -> Overall 15% profit = ₹180 -> Total SP = 1,380. SP_P = 500 × 1.2 = ₹600 -> SP_Q = 1,380 - 600 = ₹780.",
+    "explanation_hi": "कुल SP = 1200×1.15 = ₹1380; SP_P = ₹600 => SP_Q = ₹780।",
+    "shortcut_en": "Total CP = 1,200 -> Overall 15% profit = ₹180 -> Total SP = 1,380. SP_P = 500 × 1.2 = ₹600 -> SP_Q = 1,380 - 600 = ₹780.",
+    "shortcut_hi": "कुल SP = 1200×1.15 = ₹1380; SP_P = ₹600 => SP_Q = ₹780।",
+    "formula_text": "Total SP - SP_P",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Pie + Bar DI",
+    "topic_name": "Expenditure Savings Income Ratio DI",
+    "difficulty": "moderate",
+    "question_en": "In a monthly pie chart (`Income = ₹80,000`), Savings = `18%`, Rent = `22%`, Food = `25%`, Misc = `35%`. Find how much MORE is spent on Food than Savings.",
+    "question_hi": "₹80,000 मासिक आय वाले पाई चार्ट में बचत `18%` और भोजन `25%` है। भोजन पर व्यय, बचत से कितना अधिक है?",
+    "options_en": [
+      "₹4,800",
+      "₹6,400",
+      "₹5,200",
+      "₹5,600"
+    ],
+    "options_hi": [
+      "₹4,800",
+      "₹6,400",
+      "₹5,200",
+      "₹5,600"
+    ],
+    "correct_option": 3,
+    "explanation_en": "(25% - 18%) of 80,000 = 7% × 80,000 = ₹5,600.",
+    "explanation_hi": "80,000 का 7% = ₹5,600।",
+    "shortcut_en": "(25% - 18%) of 80,000 = 7% × 80,000 = ₹5,600.",
+    "shortcut_hi": "80,000 का 7% = ₹5,600।",
+    "formula_text": "Δ% × Income",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Data Sufficiency",
+    "topic_name": "Triangle Area Check Three Sides",
+    "difficulty": "moderate",
+    "question_en": "Question: What is the area of right-angled triangle `ABC` (right-angled at `B`)? Statement I: Hypotenuse `AC = 13 cm`. Statement II: Perimeter of triangle `ABC` is `30 cm`.",
+    "question_hi": "प्रश्न: समकोण त्रिभुज `ABC` (`∠B = 90°`) का क्षेत्रफल क्या है? कथन I: कर्ण `AC = 13 सेमी` है। कथन II: त्रिभुज `ABC` का परिमाप `30 सेमी` है।",
+    "options_en": [
+      "Statement I alone",
+      "Both Statements I and II together are necessary",
+      "Statement II alone",
+      "Even together not sufficient"
+    ],
+    "options_hi": [
+      "केवल I",
+      "कथन I और II दोनों एक साथ आवश्यक हैं",
+      "केवल II",
+      "दोनों अपर्याप्त"
+    ],
+    "correct_option": 1,
+    "explanation_en": "a + b = 30 - 13 = 17 and a² + b² = 169 -> 2ab = 17² - 169 = 120 -> Area = ½ab = 30 cm²! Uniquely solvable using BOTH statements!",
+    "explanation_hi": "a+b=17 व a²+b²=169 से ab = 60 => क्षेत्रफल = ½ab = 30 वर्ग सेमी (दोनों आवश्यक)।",
+    "shortcut_en": "a + b = 30 - 13 = 17 and a² + b² = 169 -> 2ab = 17² - 169 = 120 -> Area = ½ab = 30 cm²! Uniquely solvable using BOTH statements!",
+    "shortcut_hi": "a+b=17 व a²+b²=169 से ab = 60 => क्षेत्रफल = ½ab = 30 वर्ग सेमी (दोनों आवश्यक)।",
+    "formula_text": "ab = ((a+b)² - c²)/2",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Tabular DI — Banking",
+    "topic_name": "Compound Bar Ratio Growth Check",
+    "difficulty": "moderate",
+    "question_en": "Bank P disbursed `400`, `500`, `650` loans across Q1, Q2, Q3; Bank Q disbursed `350`, `450`, `550`. By what percentage is Bank P's 3-quarter total MORE than Bank Q's 3-quarter total?",
+    "question_hi": "बैंक P ने Q1-Q3 में `400, 500, 650` ऋण दिए व बैंक Q ने `350, 450, 550` दिए। बैंक P का कुल ऋण, बैंक Q से कितने प्रतिशत अधिक है?",
+    "options_en": [
+      "12.90%",
+      "16.67%",
+      "14.81%",
+      "15.20%"
+    ],
+    "options_hi": [
+      "12.90%",
+      "16.67%",
+      "14.81%",
+      "15.20%"
+    ],
+    "correct_option": 2,
+    "explanation_en": "P = 1,550, Q = 1,350 -> Excess = (200 / 1,350) × 100 = 14.81%.",
+    "explanation_hi": "(200 / 1350) × 100 = 14.81%।",
+    "shortcut_en": "P = 1,550, Q = 1,350 -> Excess = (200 / 1,350) × 100 = 14.81%.",
+    "shortcut_hi": "(200 / 1350) × 100 = 14.81%।",
+    "formula_text": "(P - Q)/Q × 100",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Caselet DI — Probability",
+    "topic_name": "Red Green Blue Balls Bag Caselet",
+    "difficulty": "moderate",
+    "question_en": "Caselet: A bag holds `20` balls in Red, Blue, and Green colours. Probability of drawing a Blue ball is `0.25`. Ratio of Red to Green balls is `2 : 3`. Find the number of GREEN balls.",
+    "question_hi": "केसलेट: एक थैले में `20` गेंदें (लाल, नीली, हरी) हैं। नीली गेंद निकलने की प्रायिकता `0.25` है तथा लाल व हरी गेंदों का अनुपात `2 : 3` है। हरी गेंदों की संख्या ज्ञात कीजिए।",
+    "options_en": [
+      "9",
+      "6",
+      "5",
+      "12"
+    ],
+    "options_hi": [
+      "9",
+      "6",
+      "5",
+      "12"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Blue = 0.25 × 20 = 5. Remaining Red+Green = 15 (split 2:3 -> Green = (3/5)×15 = 9).",
+    "explanation_hi": "नीली = 5 => शेष 15 में हरी = (3/5)×15 = 9।",
+    "shortcut_en": "Blue = 0.25 × 20 = 5. Remaining Red+Green = 15 (split 2:3 -> Green = (3/5)×15 = 9).",
+    "shortcut_hi": "नीली = 5 => शेष 15 में हरी = (3/5)×15 = 9।",
+    "formula_text": "Complement probability + ratio split",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Quantity Comparison",
+    "topic_name": "Upstream Time vs Downstream Ratio",
+    "difficulty": "moderate",
+    "question_en": "Quantity I: Time (hrs) to row `60 km` downstream when boat still speed = `12 km/h` and stream = `3 km/h`. Quantity II: Time (hrs) to cover `45 km` at `10 km/h`. Compare Quantity I and Quantity II.",
+    "question_hi": "मात्रा I: शांत चाल 12 व धारा 3 किमी/घंटा से `60 किमी` अनुकूल जाने का समय। मात्रा II: `10 किमी/घंटा` से `45 किमी` तय करने का समय। तुलना कीजिए।",
+    "options_en": [
+      "Quantity I > Quantity II",
+      "Quantity I = Quantity II",
+      "Cannot be determined",
+      "Quantity I < Quantity II"
+    ],
+    "options_hi": [
+      "I > II",
+      "I < II",
+      "निर्धारित नहीं",
+      "मात्रा I < मात्रा II"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Qty I = 60 / 15 = 4 hrs. Qty II = 45 / 10 = 4.5 hrs -> Qty I < Qty II.",
+    "explanation_hi": "मात्रा I = 4 घंटे, मात्रा II = 4.5 घंटे => I < II।",
+    "shortcut_en": "Qty I = 60 / 15 = 4 hrs. Qty II = 45 / 10 = 4.5 hrs -> Qty I < Qty II.",
+    "shortcut_hi": "मात्रा I = 4 घंटे, मात्रा II = 4.5 घंटे => I < II।",
+    "formula_text": "4 vs 4.5",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Caselet DI — Workforce",
+    "topic_name": "IT Project Efficiency Male Female",
+    "difficulty": "moderate",
+    "question_en": "Caselet: `12` men finish a task in `10` days. `15` women finish the SAME task in `12` days. How many days will `6` men and `9` women together take to finish it?",
+    "question_hi": "केसलेट: `12` पुरुष एक कार्य `10` दिन में और `15` महिलाएँ वही कार्य `12` दिन में करती हैं। `6` पुरुष व `9` महिलाएँ मिलकर इसे कितने दिनों में करेंगे?",
+    "options_en": [
+      "10 days",
+      "12 days",
+      "8 days",
+      "9 days"
+    ],
+    "options_hi": [
+      "10 दिन",
+      "12 दिन",
+      "8 दिन",
+      "9 दिन"
+    ],
+    "correct_option": 0,
+    "explanation_en": "120 M-days = 180 W-days -> 2M = 3W -> 9W = 6M. So 6M + 9W = 12M -> takes 10 days!",
+    "explanation_hi": "12M×10 = 15W×12 => 2M = 3W => 6M + 9W = 12M => 10 दिन।",
+    "shortcut_en": "120 M-days = 180 W-days -> 2M = 3W -> 9W = 6M. So 6M + 9W = 12M -> takes 10 days!",
+    "shortcut_hi": "12M×10 = 15W×12 => 2M = 3W => 6M + 9W = 12M => 10 दिन।",
+    "formula_text": "Convert women to men equivalent",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Tabular DI — Income",
+    "topic_name": "Cumulative Tax Bracket Tier Calculation",
+    "difficulty": "moderate",
+    "question_en": "Bank slab fee: ₹0 for first ₹2L, `5%` on ₹2L–₹5L slab, `10%` on amount above ₹5L. Find total fee on ₹7,00,000.",
+    "question_hi": "शुल्क स्लैब: ₹2 लाख तक शून्य, ₹2L–₹5L पर `5%`, ₹5L से ऊपर पर `10%`। ₹7,00,000 पर कुल शुल्क ज्ञात कीजिए।",
+    "options_en": [
+      "₹70,000",
+      "₹35,000",
+      "₹25,000",
+      "₹45,000"
+    ],
+    "options_hi": [
+      "₹70,000",
+      "₹35,000",
+      "₹25,000",
+      "₹45,000"
+    ],
+    "correct_option": 1,
+    "explanation_en": "0 + 5% of 3,00,000 (15,000) + 10% of 2,00,000 (20,000) = ₹35,000.",
+    "explanation_hi": "15,000 + 20,000 = ₹35,000।",
+    "shortcut_en": "0 + 5% of 3,00,000 (15,000) + 10% of 2,00,000 (20,000) = ₹35,000.",
+    "shortcut_hi": "15,000 + 20,000 = ₹35,000।",
+    "formula_text": "Piecewise slab sum",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Data Sufficiency",
+    "topic_name": "Two-Train Crossing Length Requirement",
+    "difficulty": "moderate",
+    "question_en": "Question: How long will Train A take to cross a `250 m` platform? Statement I: Train A crosses a signal pole in `12 seconds`. Statement II: Train A runs at `72 km/h`.",
+    "question_hi": "प्रश्न: ट्रेन A `250 मी` लंबे प्लेटफॉर्म को कितने सेकंड में पार करेगी? कथन I: ट्रेन A एक खंभे को `12 सेकंड` में पार करती है। कथन II: ट्रेन A की चाल `72 किमी/घंटा` है।",
+    "options_en": [
+      "Statement I alone",
+      "Statement II alone",
+      "Both Statements I and II together are necessary",
+      "Cannot be determined"
+    ],
+    "options_hi": [
+      "केवल I",
+      "केवल II",
+      "कथन I और II दोनों एक साथ आवश्यक हैं",
+      "अनिर्धार्य"
+    ],
+    "correct_option": 2,
+    "explanation_en": "II gives Speed = 20 m/s; I + II gives Length = 20×12 = 240 m -> Platform cross = (240 + 250)/20 = 24.5 sec -> Both needed.",
+    "explanation_hi": "दोनों कथनों से चाल 20 मी/से व लंबाई 240 मी निकलती है => कुल समय 24.5 सेकंड (दोनों आवश्यक)।",
+    "shortcut_en": "II gives Speed = 20 m/s; I + II gives Length = 20×12 = 240 m -> Platform cross = (240 + 250)/20 = 24.5 sec -> Both needed.",
+    "shortcut_hi": "दोनों कथनों से चाल 20 मी/से व लंबाई 240 मी निकलती है => कुल समय 24.5 सेकंड (दोनों आवश्यक)।",
+    "formula_text": "Need both Speed and Train Length",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Caselet DI — Ratio",
+    "topic_name": "School Boys Girls Scholarship Split",
+    "difficulty": "moderate",
+    "question_en": "Caselet: A school has `800` students with Boys:Girls = `5 : 3`. `40%` of Boys and `60%` of Girls hold merit cards. Find what % of ALL students hold merit cards.",
+    "question_hi": "केसलेट: `800` छात्रों में लड़के:लड़कियाँ = `5 : 3` हैं। `40%` लड़कों व `60%` लड़कियों के पास मेरिट कार्ड हैं। कुल छात्रों का कितना % मेरिट कार्ड धारक है?",
+    "options_en": [
+      "50%",
+      "45%",
+      "48%",
+      "47.5%"
+    ],
+    "options_hi": [
+      "50%",
+      "45%",
+      "48%",
+      "47.5%"
+    ],
+    "correct_option": 3,
+    "explanation_en": "(5×40 + 3×60) / (5 + 3) = (200 + 180) / 8 = 380 / 8 = 47.5%.",
+    "explanation_hi": "(200 + 180)/8 = 47.5%।",
+    "shortcut_en": "(5×40 + 3×60) / (5 + 3) = (200 + 180) / 8 = 380 / 8 = 47.5%.",
+    "shortcut_hi": "(200 + 180)/8 = 47.5%।",
+    "formula_text": "Weighted average by ratio weights",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Pie Chart DI",
+    "topic_name": "Missing Percent Variable x Value",
+    "difficulty": "moderate",
+    "question_en": "A pie chart sums to 100% across 4 sectors: `2x%`, `3x%`, `25%`, and `15%`. Find the exact central angle corresponding to the `2x%` sector.",
+    "question_hi": "एक पाई चार्ट के 4 भाग `2x%`, `3x%`, `25%` व `15%` हैं। `2x%` भाग का केंद्रीय कोण ज्ञात कीजिए।",
+    "options_en": [
+      "72°",
+      "86.4°",
+      "129.6°",
+      "90°"
+    ],
+    "options_hi": [
+      "72°",
+      "86.4°",
+      "129.6°",
+      "90°"
+    ],
+    "correct_option": 1,
+    "explanation_en": "5x + 40 = 100 -> 5x = 60 -> x = 12 -> 2x = 24% -> 24 × 3.6° = 86.4°.",
+    "explanation_hi": "x = 12 => 2x = 24% => 24 × 3.6° = 86.4°।",
+    "shortcut_en": "5x + 40 = 100 -> 5x = 60 -> x = 12 -> 2x = 24% -> 24 × 3.6° = 86.4°.",
+    "shortcut_hi": "x = 12 => 2x = 24% => 24 × 3.6° = 86.4°।",
+    "formula_text": "Solve sum=100% then ×3.6°",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Caselet DI — PO Mains",
+    "topic_name": "Time Work Efficiency Unknown Capacity",
+    "difficulty": "hard",
+    "question_en": "Caselet: Three pipes P, Q, R fill a tank. P alone takes `20 hrs`, Q takes `30 hrs`, and R is an emptying pipe. All three opened together fill the empty tank in `15 hrs`. After P and Q run together for `6 hrs`, P is shut off and R is opened alongside Q. How many MORE hours are needed to fill the remaining tank?",
+    "question_hi": "केसलेट: P `20 घं` व Q `30 घं` में टंकी भरते हैं तथा R खाली करता है; तीनों मिलकर टंकी `15 घं` में भरते हैं। यदि P व Q को `6 घंटे` चलाने के बाद P को बंद कर Q के साथ R खोल दिया जाए, तो शेष टंकी भरने में और कितने घंटे लगेंगे?",
+    "options_en": [
+      "30 hours",
+      "24 hours",
+      "15 hours",
+      "20 hours"
+    ],
+    "options_hi": [
+      "30 घंटे",
+      "24 घंटे",
+      "15 घंटे",
+      "20 घंटे"
+    ],
+    "correct_option": 0,
+    "explanation_en": "LCM=60 (P=+3, Q=+2). P+Q+R = +4 -> R = -1/hr! In first 6 hrs, P+Q fill 6×(3+2) = 30 units (remaining = 30 units). Now Q+R rate = 2 - 1 = +1 unit/hr -> remaining 30 units take 30 / 1 = 30 hours!",
+    "explanation_hi": "LCM=60 => P=3, Q=2, R=-1। पहले 6 घंटे में 6×5=30 भरी (शेष 30)। अब Q+R दर = 2-1 = +1/घंटा => 30/1 = 30 घंटे और लगेंगे।",
+    "shortcut_en": "LCM=60 (P=+3, Q=+2). P+Q+R = +4 -> R = -1/hr! In first 6 hrs, P+Q fill 6×(3+2) = 30 units (remaining = 30 units). Now Q+R rate = 2 - 1 = +1 ",
+    "shortcut_hi": "LCM=60 => P=3, Q=2, R=-1। पहले 6 घंटे में 6×5=30 भरी (शेष 30)। अब Q+R दर = 2-1 = +1/घंटा => 30/1 = 30 घंटे और लगेंगे।",
+    "formula_text": "Remaining / (Rate_Q + Rate_R)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Caselet DI — PO Mains",
+    "topic_name": "Venn 3-Bank Customer Usage Caselet",
+    "difficulty": "hard",
+    "question_en": "Caselet: Among `300` bank customers using UPI, Cards, or NetBanking: `160` use UPI, `140` use Cards, `120` use NetBanking; `50` use UPI & Cards, `40` use Cards & NetBanking, `45` use UPI & NetBanking, and ALL `300` customers use at least one mode. How many customers use ALL THREE modes?",
+    "question_hi": "केसलेट: सभी `300` ग्राहक कम से कम 1 सेवा उपयोग करते हैं: `160` UPI, `140` कार्ड, `120` नेटबैंकिंग; `50` UPI+कार्ड, `40` कार्ड+नेट, `45` UPI+नेट। तीनों सेवाएँ उपयोग करने वाले कितने ग्राहक हैं?",
+    "options_en": [
+      "20",
+      "10",
+      "15",
+      "25"
+    ],
+    "options_hi": [
+      "20",
+      "10",
+      "15",
+      "25"
+    ],
+    "correct_option": 2,
+    "explanation_en": "300 = 160 + 140 + 120 - (50 + 40 + 45) + x -> 300 = 420 - 135 + x = 285 + x -> x = 15.",
+    "explanation_hi": "300 = 420 - 135 + x => x = 15।",
+    "shortcut_en": "300 = 160 + 140 + 120 - (50 + 40 + 45) + x -> 300 = 420 - 135 + x = 285 + x -> x = 15.",
+    "shortcut_hi": "300 = 420 - 135 + x => x = 15।",
+    "formula_text": "n(A∪B∪C) - ΣA + ΣAB",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Tabular DI — PO Mains",
+    "topic_name": "Ratio of Marked Price Discount Cost Chain",
+    "difficulty": "hard",
+    "question_en": "Table: Merchant marks Item M `x%` above CP (`₹800`) and allows `20%` discount to earn `12%` profit. Item N (`CP = ₹1,000`) is marked `(x + 10)%` above CP and sold at `20%` discount. Find the profit % on Item N.",
+    "question_hi": "तालिका: व्यापारी M (`CP=₹800`) को `x%` अधिक अंकित कर `20%` छूट देकर `12%` लाभ कमाता है। वस्तु N (`CP=₹1,000`) को `(x + 10)%` अधिक अंकित कर `20%` छूट पर बेचा जाए, तो N पर लाभ % क्या होगा?",
+    "options_en": [
+      "18%",
+      "25%",
+      "22%",
+      "20%"
+    ],
+    "options_hi": [
+      "18%",
+      "25%",
+      "22%",
+      "20%"
+    ],
+    "correct_option": 3,
+    "explanation_en": "For M: (1 + x/100) × 0.8 = 1.12 -> 1 + x/100 = 1.40 -> x = 40%! For N: Markup = 50% -> 1.50 × 0.80 = 1.20 -> 20% profit!",
+    "explanation_hi": "M से x = 40% => N पर अंकन 50% व छूट 20% => 1.5 × 0.8 = 1.20 => 20% लाभ।",
+    "shortcut_en": "For M: (1 + x/100) × 0.8 = 1.12 -> 1 + x/100 = 1.40 -> x = 40%! For N: Markup = 50% -> 1.50 × 0.80 = 1.20 -> 20% profit!",
+    "shortcut_hi": "M से x = 40% => N पर अंकन 50% व छूट 20% => 1.5 × 0.8 = 1.20 => 20% लाभ।",
+    "formula_text": "Solve markup x first then apply",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Quantity Comparison",
+    "topic_name": "Probability Cards vs Mixture Ratio",
+    "difficulty": "hard",
+    "question_en": "Quantity I: Numerical coefficient of `√3` in the area of an equilateral triangle of side `12 cm`. Quantity II: Value of `x` if `20 L` of 30% alcohol is mixed with `30 L` of `x%` alcohol to yield a `42%` mixture. Compare Quantity I and Quantity II.",
+    "question_hi": "मात्रा I: किसी समबाहु त्रिभुज (`भुजा 12 सेमी`) का क्षेत्रफल (`√3` को छोड़कर संख्यात्मक गुणांक)। मात्रा II: `20 लीटर` (30% अल्कोहल) व `30 लीटर` (`x%` अल्कोहल) को मिलाकर `42%` मिश्रण बनाने पर `x` का मान। दोनों की तुलना कीजिए।",
+    "options_en": [
+      "Quantity I > Quantity II",
+      "Quantity I < Quantity II",
+      "Quantity I = Quantity II",
+      "Cannot be determined"
+    ],
+    "options_hi": [
+      "I > II",
+      "मात्रा I < मात्रा II",
+      "I < II",
+      "निर्धारित नहीं"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Qty I: Area = (√3/4)×144 = 36√3 -> coefficient = 36. Qty II: (600 + 30x)/50 = 42 -> 30x = 1500 -> x = 50 -> 36 < 50!",
+    "explanation_hi": "मात्रा I = 36, मात्रा II = 50 => मात्रा I < मात्रा II।",
+    "shortcut_en": "Qty I: Area = (√3/4)×144 = 36√3 -> coefficient = 36. Qty II: (600 + 30x)/50 = 42 -> 30x = 1500 -> x = 50 -> 36 < 50!",
+    "shortcut_hi": "मात्रा I = 36, मात्रा II = 50 => मात्रा I < मात्रा II।",
+    "formula_text": "36 vs 50",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Data Sufficiency",
+    "topic_name": "Three-Statement DS Age & Ratio PO Mains",
+    "difficulty": "hard",
+    "question_en": "Question: What is the PRESENT age of Sohan? Statement I: Ratio of ages of Rohan and Sohan 5 years ago was `3 : 4`. Statement II: Present average age of Rohan, Sohan, and Mohan is `25 years`. Statement III: Mohan is `5 years` older than Sohan.",
+    "question_hi": "प्रश्न: सोहन की वर्तमान आयु क्या है? कथन I: 5 वर्ष पूर्व रोहन व सोहन की आयु `3 : 4` थी। II: रोहन, सोहन व मोहन की वर्तमान औसत आयु `25 वर्ष` है। III: मोहन, सोहन से `5 वर्ष` बड़ा है।",
+    "options_en": [
+      "ALL THREE Statements I, II, and III together are required",
+      "Only I and II",
+      "Only II and III",
+      "Not sufficient even with all three"
+    ],
+    "options_hi": [
+      "तीनों कथन I, II और III एक साथ आवश्यक हैं",
+      "केवल I व II",
+      "केवल II व III",
+      "तीनों मिलाकर अपर्याप्त"
+    ],
+    "correct_option": 0,
+    "explanation_en": "3 unknowns require all 3 equations: R = 3k+5, S = 4k+5, M = 4k+10 -> 11k + 20 = 75 -> k = 5 -> Sohan = 25 years.",
+    "explanation_hi": "3 अज्ञात राशियों के लिए तीनों समीकरण आवश्यक हैं (हल: R=20, S=25, M=30)।",
+    "shortcut_en": "3 unknowns require all 3 equations: R = 3k+5, S = 4k+5, M = 4k+10 -> 11k + 20 = 75 -> k = 5 -> Sohan = 25 years.",
+    "shortcut_hi": "3 अज्ञात राशियों के लिए तीनों समीकरण आवश्यक हैं (हल: R=20, S=25, M=30)।",
+    "formula_text": "Count unknowns vs equations",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Missing Table DI",
+    "topic_name": "Investment Interest Compound Rate Unknown",
+    "difficulty": "hard",
+    "question_en": "Caselet Table: For a certain Principal `P`, 2-year Simple Interest is ₹4,000 and 2-year Compound Interest at the same annual rate is ₹4,200. Find the Compound Interest earned ONLY during the 3rd year.",
+    "question_hi": "किसी मूलधन `P` पर 2 वर्ष का साधारण ब्याज `₹4,000` और चक्रवृद्धि ब्याज `₹4,200` है। उसी मूलधन पर केवल तीसरे वर्ष का चक्रवृद्धि ब्याज क्या होगा?",
+    "options_en": [
+      "₹2,200",
+      "₹2,400",
+      "₹2,620",
+      "₹2,420"
+    ],
+    "options_hi": [
+      "₹2,200",
+      "₹2,400",
+      "₹2,620",
+      "₹2,420"
+    ],
+    "correct_option": 3,
+    "explanation_en": "1st yr SI = 2,000; 2nd yr CI = 2,200 (diff ₹200 = 10% of 2,000 -> r = 10%!). 3rd yr CI = 2,200 × 1.10 = ₹2,420.",
+    "explanation_hi": "दर = (200/2000)×100 = 10%; दूसरे वर्ष का ब्याज ₹2,200 => तीसरे वर्ष का ब्याज = 2200 × 1.1 = ₹2,420।",
+    "shortcut_en": "1st yr SI = 2,000; 2nd yr CI = 2,200 (diff ₹200 = 10% of 2,000 -> r = 10%!). 3rd yr CI = 2,200 × 1.10 = ₹2,420.",
+    "shortcut_hi": "दर = (200/2000)×100 = 10%; दूसरे वर्ष का ब्याज ₹2,200 => तीसरे वर्ष का ब्याज = 2200 × 1.1 = ₹2,420।",
+    "formula_text": "Annual CI grows by ×(1+r)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Bar + Line DI",
+    "topic_name": "Cumulative Growth 3 Years Compounded",
+    "difficulty": "hard",
+    "question_en": "A fintech company's active user base grew by `20%` in 2023, `25%` in 2024, and `10%` in 2025. If active users at end of 2025 reached `33,000`, what was the user base at start of 2023?",
+    "question_hi": "एक फिनटेक कंपनी के सक्रिय उपयोगकर्ता 2023 में `20%`, 2024 में `25%` और 2025 में `10%` बढ़े। 2025 के अंत में `33,000` उपयोगकर्ता थे, तो 2023 की शुरुआत में कितने थे?",
+    "options_en": [
+      "22,000",
+      "20,000",
+      "18,000",
+      "25,000"
+    ],
+    "options_hi": [
+      "22,000",
+      "20,000",
+      "18,000",
+      "25,000"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Initial × 1.20 × 1.25 × 1.10 = Initial × 1.65 = 33,000 -> Initial = 33,000 / 1.65 = 20,000.",
+    "explanation_hi": "प्रारंभिक × 1.65 = 33,000 => प्रारंभिक = 20,000।",
+    "shortcut_en": "Initial × 1.20 × 1.25 × 1.10 = Initial × 1.65 = 33,000 -> Initial = 33,000 / 1.65 = 20,000.",
+    "shortcut_hi": "प्रारंभिक × 1.65 = 33,000 => प्रारंभिक = 20,000।",
+    "formula_text": "Divide by product of multipliers",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Caselet DI — Partnership",
+    "topic_name": "Dynamic Quarterly Addition Withdrawal",
+    "difficulty": "hard",
+    "question_en": "Caselet: A and B start a fund with ₹40,000 and ₹60,000. After 6 months A doubles his capital and B withdraws half of his capital. At year-end total profit is ₹77,000. Find A's profit share.",
+    "question_hi": "केसलेट: A व B क्रमशः ₹40,000 व ₹60,000 से व्यवसाय शुरू करते हैं। 6 माह बाद A अपनी पूंजी दोगुनी करता है और B अपनी आधी पूंजी निकाल लेता है। ₹77,000 के वार्षिक लाभ में A का हिस्सा क्या होगा?",
+    "options_en": [
+      "₹33,000",
+      "₹49,500",
+      "₹44,000",
+      "₹42,000"
+    ],
+    "options_hi": [
+      "₹33,000",
+      "₹49,500",
+      "₹44,000",
+      "₹42,000"
+    ],
+    "correct_option": 2,
+    "explanation_en": "In thousands: A = 40×6 + 80×6 = 720; B = 60×6 + 30×6 = 540 -> Ratio = 4 : 3 -> A = (4/7) × 77,000 = ₹44,000.",
+    "explanation_hi": "पूंजी अनुपात 720 : 540 = 4 : 3 => A = (4/7) × 77,000 = ₹44,000।",
+    "shortcut_en": "In thousands: A = 40×6 + 80×6 = 720; B = 60×6 + 30×6 = 540 -> Ratio = 4 : 3 -> A = (4/7) × 77,000 = ₹44,000.",
+    "shortcut_hi": "पूंजी अनुपात 720 : 540 = 4 : 3 => A = (4/7) × 77,000 = ₹44,000।",
+    "formula_text": "Ratio of effective capital-months",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Probability DS",
+    "topic_name": "Balls Drawn Without Replacement Check",
+    "difficulty": "hard",
+    "question_en": "Question: What is the probability of drawing 2 RED balls consecutively WITHOUT replacement from a bag containing Red and Black balls? Statement I: Total balls = 10. Statement II: Probability of 1st ball being Red is `0.4`.",
+    "question_hi": "प्रश्न: बिना प्रतिस्थापन के लगातार 2 लाल गेंदें निकलने की प्रायिकता क्या है? कथन I: कुल गेंदें = 10। कथन II: पहली गेंद लाल होने की प्रायिकता `0.4` है।",
+    "options_en": [
+      "Both Statements I and II together are necessary",
+      "Statement I alone",
+      "Statement II alone",
+      "Cannot be determined"
+    ],
+    "options_hi": [
+      "कथन I और II दोनों एक साथ आवश्यक हैं",
+      "केवल I",
+      "केवल II",
+      "अनिर्धार्य"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Without replacement needs EXACT count of total balls (`N = 10` from I) AND Red balls (`R = 0.4×10 = 4` from II) -> P = (4/10)×(3/9) = 2/15.",
+    "explanation_hi": "बिना प्रतिस्थापन के लिए कुल संख्या (I) व लाल गेंदों का अनुपात (II) दोनों आवश्यक हैं (`P = 2/15`)।",
+    "shortcut_en": "Without replacement needs EXACT count of total balls (`N = 10` from I) AND Red balls (`R = 0.4×10 = 4` from II) -> P = (4/10)×(3/9) = 2/15.",
+    "shortcut_hi": "बिना प्रतिस्थापन के लिए कुल संख्या (I) व लाल गेंदों का अनुपात (II) दोनों आवश्यक हैं (`P = 2/15`)।",
+    "formula_text": "Without replacement depends on absolute N",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Quantitative Aptitude",
+    "subject_name": "Banking Caselet DI & Data Sufficiency",
+    "chapter_name": "Caselet DI — Speed",
+    "topic_name": "Boat Circular Ferry Multi-Leg Caselet",
+    "difficulty": "hard",
+    "question_en": "Caselet: River current is `2 km/h`. Boat X (still speed `10 km/h`) goes downstream from Port A to Port B (`48 km`) and returns immediately to A. Boat Y (still speed `14 km/h`) starts at the same time from A to B (`48 km`) and returns to A. Find the difference in total round-trip time (in HOURS) between Boat X and Boat Y.",
+    "question_hi": "केसलेट: धारा `2 किमी/घंटा` है। नाव X (`10 किमी/घंटा`) व नाव Y (`14 किमी/घंटा`) दोनों बंदरगाह A से B (`48 किमी`) जाकर वापस लौटती हैं। दोनों के कुल आने-जाने के समय में कितने घंटे का अंतर है?",
+    "options_en": [
+      "2 hours",
+      "2.5 hours",
+      "3 hours",
+      "4 hours"
+    ],
+    "options_hi": [
+      "2 घंटे",
+      "2.5 घंटे",
+      "3 घंटे",
+      "4 घंटे"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Boat X: 48/12 + 48/8 = 4 + 6 = 10 hrs. Boat Y: 48/16 + 48/12 = 3 + 4 = 7 hrs -> Diff = 10 - 7 = 3 hours.",
+    "explanation_hi": "नाव X = 4+6 = 10 घंटे; नाव Y = 3+4 = 7 घंटे => अंतर = 3 घंटे।",
+    "shortcut_en": "Boat X: 48/12 + 48/8 = 4 + 6 = 10 hrs. Boat Y: 48/16 + 48/12 = 3 + 4 = 7 hrs -> Diff = 10 - 7 = 3 hours.",
+    "shortcut_hi": "नाव X = 4+6 = 10 घंटे; नाव Y = 3+4 = 7 घंटे => अंतर = 3 घंटे।",
+    "formula_text": "Round-trip sum difference",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  }
+]

@@ -1,0 +1,1702 @@
+[
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "Chinese Coding",
+    "topic_name": "Common Word Code Elimination 1",
+    "difficulty": "easy",
+    "question_en": "In a code language: `\"bank exam tough\"` = `\"la ki po\"`; `\"tough paper pass\"` = `\"po nu za\"`. What is the code for `\"tough\"`?",
+    "question_hi": "कूट भाषा में `\"bank exam tough\"` = `\"la ki po\"` तथा `\"tough paper pass\"` = `\"po nu za\"` है। `\"tough\"` का कूट क्या होगा?",
+    "options_en": [
+      "la",
+      "ki",
+      "po",
+      "nu"
+    ],
+    "options_hi": [
+      "la",
+      "ki",
+      "po",
+      "nu"
+    ],
+    "correct_option": 2,
+    "explanation_en": "The only common word in both sentences is `\"tough\"` and the common code is `\"po\"`.",
+    "explanation_hi": "दोनों वाक्यों में उभयनिष्ठ शब्द `\"tough\"` तथा उभयनिष्ठ कूट `\"po\"` है।",
+    "shortcut_en": "The only common word in both sentences is `\"tough\"` and the common code is `\"po\"`.",
+    "shortcut_hi": "दोनों वाक्यों में उभयनिष्ठ शब्द `\"tough\"` तथा उभयनिष्ठ कूट `\"po\"` है।",
+    "formula_text": "Set intersection of words and codes",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "Chinese Coding",
+    "topic_name": "Pair Code Deduction Three Lines",
+    "difficulty": "easy",
+    "question_en": "Given: `\"good morning all\"` = `\"12 34 56\"`, `\"all students read\"` = `\"56 78 90\"`, `\"read good book\"` = `\"90 12 44\"`. What is the code for `\"morning\"`?",
+    "question_hi": "कूट: `\"good morning all\"` = `\"12 34 56\"`, `\"all students read\"` = `\"56 78 90\"`, `\"read good book\"` = `\"90 12 44\"`। `\"morning\"` का कूट क्या है?",
+    "options_en": [
+      "12",
+      "34",
+      "56",
+      "78"
+    ],
+    "options_hi": [
+      "12",
+      "34",
+      "56",
+      "78"
+    ],
+    "correct_option": 1,
+    "explanation_en": "`all` = `56` (lines 1&2), `good` = `12` (lines 1&3) -> remaining `morning` = `34`.",
+    "explanation_hi": "`all` = 56 व `good` = 12 => शेष `morning` = 34।",
+    "shortcut_en": "`all` = `56` (lines 1&2), `good` = `12` (lines 1&3) -> remaining `morning` = `34`.",
+    "shortcut_hi": "`all` = 56 व `good` = 12 => शेष `morning` = 34।",
+    "formula_text": "Eliminate paired tokens",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "Letter Shift Coding",
+    "topic_name": "Alternating +2 -1 Pattern",
+    "difficulty": "easy",
+    "question_en": "If `\"CASH\"` is coded as `\"EZUG\"` (alternating `+2, -1`), how is `\"BANK\"` coded?",
+    "question_hi": "यदि किसी कूट में `\"CASH\"` को `\"EZUG\"` (`+2, -1, +2, -1`) लिखा जाता है, तो `\"BANK\"` को क्या लिखा जाएगा?",
+    "options_en": [
+      "DZPI",
+      "CZPJ",
+      "DYPK",
+      "DZPJ"
+    ],
+    "options_hi": [
+      "DZPI",
+      "CZPJ",
+      "DYPK",
+      "DZPJ"
+    ],
+    "correct_option": 3,
+    "explanation_en": "B(+2)=D, A(-1)=Z, N(+2)=P, K(-1)=J -> `DZPJ`.",
+    "explanation_hi": "B+2=D, A-1=Z, N+2=P, K-1=J => DZPJ।",
+    "shortcut_en": "B(+2)=D, A(-1)=Z, N(+2)=P, K(-1)=J -> `DZPJ`.",
+    "shortcut_hi": "B+2=D, A-1=Z, N+2=P, K-1=J => DZPJ।",
+    "formula_text": "Alternating +2, -1 cyclic",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "Blood Relation",
+    "topic_name": "Three-Generation Family Tree Basics",
+    "difficulty": "easy",
+    "question_en": "A is the father of B. C is the sister of A. D is the mother of C. How is D related to B?",
+    "question_hi": "A, B का पिता है। C, A की बहन है। D, C की माता है। D का B से क्या संबंध है?",
+    "options_en": [
+      "Paternal Grandmother",
+      "Mother",
+      "Aunt",
+      "Maternal Grandmother"
+    ],
+    "options_hi": [
+      "दादी (Paternal Grandmother)",
+      "माता",
+      "बुआ",
+      "नानी"
+    ],
+    "correct_option": 0,
+    "explanation_en": "D is mother of C & A (A is B's father), so D is B's father's mother (Paternal Grandmother).",
+    "explanation_hi": "D, A की माता और A, B के पिता हैं, अतः D, B की दादी हैं।",
+    "shortcut_en": "D is mother of C & A (A is B's father), so D is B's father's mother (Paternal Grandmother).",
+    "shortcut_hi": "D, A की माता और A, B के पिता हैं, अतः D, B की दादी हैं।",
+    "formula_text": "Trace parent of parent",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "Blood Relation",
+    "topic_name": "Brother-in-Law Spouse Sibling Chain",
+    "difficulty": "easy",
+    "question_en": "P is the husband of Q. R is the ONLY brother of Q. S is the mother of R. How is P related to S?",
+    "question_hi": "P, Q का पति है। R, Q का एकमात्र भाई है। S, R की माता है। P का S से क्या संबंध है?",
+    "options_en": [
+      "Son",
+      "Son-in-law",
+      "Brother",
+      "Nephew"
+    ],
+    "options_hi": [
+      "पुत्र",
+      "दामाद (Son-in-law)",
+      "भाई",
+      "भतीजा"
+    ],
+    "correct_option": 1,
+    "explanation_en": "S is mother of Q & R; P is Q's husband -> P is S's Son-in-law.",
+    "explanation_hi": "S, Q की माता हैं और P, Q का पति है => P, S का दामाद है।",
+    "shortcut_en": "S is mother of Q & R; P is Q's husband -> P is S's Son-in-law.",
+    "shortcut_hi": "S, Q की माता हैं और P, Q का पति है => P, S का दामाद है।",
+    "formula_text": "Daughter's husband = Son-in-law",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "Direction Sense",
+    "topic_name": "Right Turn Net Displacement Distance",
+    "difficulty": "easy",
+    "question_en": "Ankita walks 8 km North, turns right and walks 6 km, then stops. How far is she from her starting point?",
+    "question_hi": "अंकिता 8 किमी उत्तर चलती है, फिर दाएं मुड़कर 6 किमी चलती है और रुक जाती है। प्रारंभिक बिंदु से वह कितनी दूरी पर है?",
+    "options_en": [
+      "14 km",
+      "12 km",
+      "√28 km",
+      "10 km"
+    ],
+    "options_hi": [
+      "14 किमी",
+      "12 किमी",
+      "√28 किमी",
+      "10 किमी"
+    ],
+    "correct_option": 3,
+    "explanation_en": "North 8 and East 6 form a right triangle -> distance = √(8² + 6²) = √100 = 10 km.",
+    "explanation_hi": "8 व 6 समकोण त्रिभुज बनाते हैं => दूरी = √(64+36) = 10 किमी।",
+    "shortcut_en": "North 8 and East 6 form a right triangle -> distance = √(8² + 6²) = √100 = 10 km.",
+    "shortcut_hi": "8 व 6 समकोण त्रिभुज बनाते हैं => दूरी = √(64+36) = 10 किमी।",
+    "formula_text": "Pythagorean triplet (6,8,10)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "Direction Sense",
+    "topic_name": "Sunset Shadow Facing Inference",
+    "difficulty": "easy",
+    "question_en": "One evening before sunset, Rohan and Mohit were talking face-to-face. If Mohit's shadow fell exactly to Mohit's RIGHT, which direction was Rohan facing?",
+    "question_hi": "शाम को सूर्यास्त से पूर्व रोहन व मोहित आमने-सामने बात कर रहे थे। यदि मोहित की परछाई ठीक मोहित के दाएं पड़ रही थी, तो रोहन का मुख किस दिशा में था?",
+    "options_en": [
+      "South",
+      "North",
+      "East",
+      "West"
+    ],
+    "options_hi": [
+      "दक्षिण (South)",
+      "उत्तर",
+      "पूर्व",
+      "पश्चिम"
+    ],
+    "correct_option": 0,
+    "explanation_en": "At sunset, Sun is in West so shadows fall EAST. Mohit's RIGHT is East -> Mohit faces NORTH! Since they talk face-to-face, Rohan faces SOUTH.",
+    "explanation_hi": "सूर्यास्त पर परछाई पूर्व में पड़ती है; मोहित का दायाँ पूर्व है अर्थात् वह उत्तर देख रहा है => सामने खड़ा रोहन दक्षिण देखेगा।",
+    "shortcut_en": "At sunset, Sun is in West so shadows fall EAST. Mohit's RIGHT is East -> Mohit faces NORTH! Since they talk face-to-face, Rohan faces SOUTH.",
+    "shortcut_hi": "सूर्यास्त पर परछाई पूर्व में पड़ती है; मोहित का दायाँ पूर्व है अर्थात् वह उत्तर देख रहा है => सामने खड़ा रोहन दक्षिण देखेगा।",
+    "formula_text": "Shadow East + Right=East -> faces North",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "Input-Output Easy",
+    "topic_name": "Alphabetical Word Rearrangement Step Count",
+    "difficulty": "easy",
+    "question_en": "Machine Rule: Arranges words in alphabetical order from left to right, one smallest remaining word per step at the front. Input: `zebra apple mango cat`. How many TOTAL steps are needed to complete the sorting?",
+    "question_hi": "मशीन नियम: प्रत्येक चरण में शेष सबसे छोटा शब्द बाईं ओर आता है। इनपुट: `zebra apple mango cat`। पूरा क्रम तैयार होने में कुल कितने चरण लगेंगे?",
+    "options_en": [
+      "4 steps",
+      "3 steps",
+      "2 steps",
+      "1 step"
+    ],
+    "options_hi": [
+      "4 चरण",
+      "3 चरण",
+      "2 चरण",
+      "1 चरण"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Step 1: `apple` zebra mango cat. Step 2: `apple cat` zebra mango. Step 3: `apple cat mango` zebra (already sorted!). Total = 3 steps.",
+    "explanation_hi": "Step 1: apple..., Step 2: apple cat..., Step 3: apple cat mango zebra => कुल 3 चरण।",
+    "shortcut_en": "Step 1: `apple` zebra mango cat. Step 2: `apple cat` zebra mango. Step 3: `apple cat mango` zebra (already sorted!). Total = 3 steps.",
+    "shortcut_hi": "Step 1: apple..., Step 2: apple cat..., Step 3: apple cat mango zebra => कुल 3 चरण।",
+    "formula_text": "Simulate left-shift insertion step by step",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "Input-Output Easy",
+    "topic_name": "Descending Number Sort Final Step Check",
+    "difficulty": "easy",
+    "question_en": "Machine moves the LARGEST remaining number to the far left in each step. Input: `24 78 45 19 63`. What is Step 2?",
+    "question_hi": "प्रत्येक चरण में सबसे बड़ी शेष संख्या सबसे बाएं आती है। इनपुट `24 78 45 19 63` का चरण 2 (Step 2) क्या होगा?",
+    "options_en": [
+      "78 45 63 24 19",
+      "78 63 45 24 19",
+      "78 63 24 45 19",
+      "63 78 24 45 19"
+    ],
+    "options_hi": [
+      "78 45 63 24 19",
+      "78 63 45 24 19",
+      "78 63 24 45 19",
+      "63 78 24 45 19"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Step 1: `78` 24 45 19 63. Step 2 moves next largest (`63`) next to 78 -> `78 63 24 45 19`.",
+    "explanation_hi": "Step 1: 78 24 45 19 63; Step 2: 78 63 24 45 19।",
+    "shortcut_en": "Step 1: `78` 24 45 19 63. Step 2 moves next largest (`63`) next to 78 -> `78 63 24 45 19`.",
+    "shortcut_hi": "Step 1: 78 24 45 19 63; Step 2: 78 63 24 45 19।",
+    "formula_text": "Track single-move shifting",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "Critical Reasoning",
+    "topic_name": "Implicit Assumption Advertisement Claim",
+    "difficulty": "easy",
+    "question_en": "Statement: \"Use Brand X toothpaste for stronger teeth and fresh breath\" — an advertisement. Which assumption is IMPLICIT?",
+    "question_hi": "कथन: \"मजबूत दाँतों व ताजा सांस के लिए ब्रांड X टूथपेस्ट उपयोग करें\" — विज्ञापन। कौन सी पूर्वधारणा अंतर्निहित है?",
+    "options_en": [
+      "Brand X is the only toothpaste available",
+      "No one uses toothpaste currently",
+      "Brand X is the cheapest brand",
+      "People want stronger teeth and fresh breath"
+    ],
+    "options_hi": [
+      "ब्रांड X एकमात्र उपलब्ध पेस्ट है",
+      "कोई भी पेस्ट उपयोग नहीं करता",
+      "ब्रांड X सबसे सस्ता है",
+      "लोग मजबूत दाँत और ताजा सांस चाहते हैं"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Advertisers appeal to benefits consumers value; assuming people desire stronger teeth & fresh breath is implicit (superlatives like \"only\" or \"cheapest\" are unwarranted).",
+    "explanation_hi": "विज्ञापन तभी प्रभावी होते हैं जब उपभोक्ता उस लाभ की इच्छा रखते हों। \"एकमात्र\" या \"सबसे सस्ता\" अतिशयोक्ति है।",
+    "shortcut_en": "Advertisers appeal to benefits consumers value; assuming people desire stronger teeth & fresh breath is implicit (superlatives like \"only\" o",
+    "shortcut_hi": "विज्ञापन तभी प्रभावी होते हैं जब उपभोक्ता उस लाभ की इच्छा रखते हों। \"एकमात्र\" या \"सबसे सस्ता\" अतिशयोक्ति है।",
+    "formula_text": "Implicit positive consumer motivation",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "Critical Reasoning",
+    "topic_name": "Course of Action Traffic Jam City",
+    "difficulty": "easy",
+    "question_en": "Problem: Severe traffic congestion occurs outside City College every morning at 9 AM due to illegal roadside parking. What is the best Course of Action?",
+    "question_hi": "समस्या: प्रतिदिन सुबह 9 बजे सिटी कॉलेज के बाहर अवैध पार्किंग से भारी जाम लगता है। उपयुक्त कार्यवाही क्या होगी?",
+    "options_en": [
+      "Shut down City College permanently",
+      "Deploy traffic police to penalize illegal parking and designate a proper parking zone",
+      "Ban all students from travelling at 9 AM",
+      "Ignore the issue as morning rush is normal"
+    ],
+    "options_hi": [
+      "कॉलेज को स्थायी रूप से बंद कर दें",
+      "अवैध पार्किंग पर जुर्माना लगाने हेतु ट्रैफिक पुलिस तैनात करें व उचित पार्किंग क्षेत्र बनाएँ",
+      "सुबह 9 बजे छात्रों की आवाजाही रोक दें",
+      "समस्या को अनदेखा करें"
+    ],
+    "correct_option": 1,
+    "explanation_en": "A practical, balanced Course of Action enforces rules and provides an alternative parking zone without extreme disruptions.",
+    "explanation_hi": "व्यावहारिक कार्यवाही नियम लागू करने व वैकल्पिक पार्किंग व्यवस्था करने पर केंद्रित होती है।",
+    "shortcut_en": "A practical, balanced Course of Action enforces rules and provides an alternative parking zone without extreme disruptions.",
+    "shortcut_hi": "व्यावहारिक कार्यवाही नियम लागू करने व वैकल्पिक पार्किंग व्यवस्था करने पर केंद्रित होती है।",
+    "formula_text": "Practical proportional remedy",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "Number Coding",
+    "topic_name": "Letter Sum Positional Addition",
+    "difficulty": "easy",
+    "question_en": "If `CAT = 24` (`3+1+20`) and `DOG = 26` (`4+15+7`), what is `BAT`?",
+    "question_hi": "यदि `CAT = 24` तथा `DOG = 26` हो, तो `BAT` का मान क्या होगा?",
+    "options_en": [
+      "23",
+      "21",
+      "24",
+      "25"
+    ],
+    "options_hi": [
+      "23",
+      "21",
+      "24",
+      "25"
+    ],
+    "correct_option": 0,
+    "explanation_en": "B(2) + A(1) + T(20) = 23.",
+    "explanation_hi": "B(2) + A(1) + T(20) = 23।",
+    "shortcut_en": "B(2) + A(1) + T(20) = 23.",
+    "shortcut_hi": "B(2) + A(1) + T(20) = 23।",
+    "formula_text": "A=1..Z=26 sum",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "Reverse Pair Coding",
+    "topic_name": "Opposite Letter Pairs A-Z B-Y",
+    "difficulty": "easy",
+    "question_en": "If `\"LOCK\"` is coded using opposite English alphabet pairs (`A<->Z, B<->Y, ...`) as `\"OLXP\"`, how is `\"BANK\"` coded?",
+    "question_hi": "यदि `\"LOCK\"` को विपरीत अक्षर युग्म (`A<->Z`) से `\"OLXP\"` कूटित किया गया है, तो `\"BANK\"` का कूट क्या होगा?",
+    "options_en": [
+      "YZNP",
+      "XZMP",
+      "YAMP",
+      "YZMP"
+    ],
+    "options_hi": [
+      "YZNP",
+      "XZMP",
+      "YAMP",
+      "YZMP"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Sum of opposite indices = 27: B(2)->Y(25), A(1)->Z(26), N(14)->M(13), K(11)->P(16) -> `YZMP`.",
+    "explanation_hi": "27 से घटाने पर B->Y, A->Z, N->M, K->P => `YZMP`।",
+    "shortcut_en": "Sum of opposite indices = 27: B(2)->Y(25), A(1)->Z(26), N(14)->M(13), K(11)->P(16) -> `YZMP`.",
+    "shortcut_hi": "27 से घटाने पर B->Y, A->Z, N->M, K->P => `YZMP`।",
+    "formula_text": "charCode = 155 - code",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "Blood Relation",
+    "topic_name": "Pointing To Photo Single Child Trick",
+    "difficulty": "easy",
+    "question_en": "Pointing to a man in a photograph, Asha said, \"His mother is the ONLY daughter of my mother.\" How is Asha related to the man?",
+    "question_hi": "एक तस्वीर में पुरुष की ओर इशारा कर आशा ने कहा, \"उसकी माँ मेरी माँ की एकमात्र पुत्री है।\" आशा उस पुरुष से कैसे संबंधित है?",
+    "options_en": [
+      "Sister",
+      "Aunt",
+      "Mother",
+      "Grandmother"
+    ],
+    "options_hi": [
+      "बहन",
+      "मौसी",
+      "माता (Mother)",
+      "नानी"
+    ],
+    "correct_option": 2,
+    "explanation_en": "\"The ONLY daughter of my mother\" (spoken by female Asha) refers to Asha herself -> Asha is the man's Mother.",
+    "explanation_hi": "आशा की माँ की एकमात्र पुत्री स्वयं आशा है => आशा उस पुरुष की माता है।",
+    "shortcut_en": "\"The ONLY daughter of my mother\" (spoken by female Asha) refers to Asha herself -> Asha is the man's Mother.",
+    "shortcut_hi": "आशा की माँ की एकमात्र पुत्री स्वयं आशा है => आशा उस पुरुष की माता है।",
+    "formula_text": "Resolve \"only daughter of my mother\" = speaker",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "Direction Sense",
+    "topic_name": "Compass Rotation Clockwise 135 Deg",
+    "difficulty": "easy",
+    "question_en": "Raj faces NORTH-EAST. He turns `90°` Clockwise, then `135°` Anti-Clockwise. Which direction does he face now?",
+    "question_hi": "राज उत्तर-पूर्व (NE) देख रहा है। वह पहले `90°` दक्षिणावर्त (CW) और फिर `135°` वामावर्त (ACW) घूमता है। अब वह किस दिशा में देख रहा है?",
+    "options_en": [
+      "North",
+      "West",
+      "North-West",
+      "East"
+    ],
+    "options_hi": [
+      "उत्तर (North)",
+      "पश्चिम",
+      "उत्तर-पश्चिम",
+      "पूर्व"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Net turn = 135° ACW - 90° CW = 45° ACW from North-East -> North.",
+    "explanation_hi": "नेट मोड़ = 45° वामावर्त; उत्तर-पूर्व से 45° वामावर्त = उत्तर।",
+    "shortcut_en": "Net turn = 135° ACW - 90° CW = 45° ACW from North-East -> North.",
+    "shortcut_hi": "नेट मोड़ = 45° वामावर्त; उत्तर-पूर्व से 45° वामावर्त = उत्तर।",
+    "formula_text": "Sum signed angles",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "New-Pattern Coding",
+    "topic_name": "Symbol Number Letter Word Coding 1",
+    "difficulty": "moderate",
+    "question_en": "Rule: First element = Symbol (`#` if even letters, `@` if odd); Middle = Total letters × 2; Last = Last letter shifted `+1` (`Z->A`). Following this, find the code for `\"LOAN\"`.",
+    "question_hi": "नियम: प्रथम = प्रतीक (`#` सम अक्षर हेतु, `@` विषम हेतु); मध्य = कुल अक्षर × 2; अंतिम = अंतिम अक्षर + 1। नियम से `\"LOAN\"` का कूट क्या होगा?",
+    "options_en": [
+      "@8O",
+      "#8O",
+      "#8M",
+      "#6O"
+    ],
+    "options_hi": [
+      "@8O",
+      "#8O",
+      "#8M",
+      "#6O"
+    ],
+    "correct_option": 1,
+    "explanation_en": "`LOAN` has 4 letters (even -> `#`), length × 2 = 8, last letter `N + 1 = O` -> `#8O`.",
+    "explanation_hi": "`LOAN` में 4 अक्षर (सम -> #), 4×2=8, व अंतिम अक्षर N+1=O => `#8O`।",
+    "shortcut_en": "`LOAN` has 4 letters (even -> `#`), length × 2 = 8, last letter `N + 1 = O` -> `#8O`.",
+    "shortcut_hi": "`LOAN` में 4 अक्षर (सम -> #), 4×2=8, व अंतिम अक्षर N+1=O => `#8O`।",
+    "formula_text": "Parse symbol + count + tail-letter rule",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "New-Pattern Coding",
+    "topic_name": "First Vowel Condition Coding Table",
+    "difficulty": "moderate",
+    "question_en": "Rule for word encoding: Code = `[2nd letter opposite][Total vowels + Total letters]`. Example: `\"STAR\"` -> 2nd `T` opp `G`, vowels(1)+letters(4)=5 -> `\"G5\"`. Code `\"BANKING\"`.",
+    "question_hi": "नियम: `[दूसरा अक्षर का विपरीत][कुल स्वर + कुल अक्षर]` (जैसे `STAR` -> `G5`)। `\"BANKING\"` का कूट क्या होगा?",
+    "options_en": [
+      "Z7",
+      "Z9",
+      "Y9",
+      "B9"
+    ],
+    "options_hi": [
+      "Z7",
+      "Z9",
+      "Y9",
+      "B9"
+    ],
+    "correct_option": 1,
+    "explanation_en": "2nd letter = A -> opposite Z; vowels (`A, I` = 2) + total letters (7) = 9 -> `Z9`.",
+    "explanation_hi": "दूसरा अक्षर A (विपरीत Z); स्वर(2) + अक्षर(7) = 9 => `Z9`।",
+    "shortcut_en": "2nd letter = A -> opposite Z; vowels (`A, I` = 2) + total letters (7) = 9 -> `Z9`.",
+    "shortcut_hi": "दूसरा अक्षर A (विपरीत Z); स्वर(2) + अक्षर(7) = 9 => `Z9`।",
+    "formula_text": "Opposite 2nd char + vowel+len",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "Input-Output Mod",
+    "topic_name": "Words Alphabetical + Numbers Ascending Alternate",
+    "difficulty": "moderate",
+    "question_en": "Machine Rule: Left side places words alphabetically (1 per step at the inner end) and Right side places numbers ascending (1 per step at the outer end). Example Input: `42 kite 15 apple 29 boat` -> Step 1: `apple 42 kite 29 boat 15` -> Step 2: `apple boat 42 kite 15 29`. Apply this exact rule to Input `38 pen 12 cup 25 owl`. What is Step 2?",
+    "question_hi": "मशीन नियम: बाईं ओर शब्द वर्णक्रम में तथा दाईं ओर संख्याएँ बढ़ते क्रम में (प्रत्येक चरण में 1 शब्द + 1 संख्या दोनों सिरों पर बाहर से जुड़ती हैं)। उदाहरण `42 kite 15 apple 29 boat` -> Step 1: `apple 42 kite 29 boat 15` -> Step 2: `apple boat 42 kite 15 29`। अब इनपुट `38 pen 12 cup 25 owl` का Step 2 क्या होगा?",
+    "options_en": [
+      "cup owl pen 38 12 25",
+      "owl cup 38 pen 25 12",
+      "cup 38 pen owl 25 12",
+      "cup owl 38 pen 12 25"
+    ],
+    "options_hi": [
+      "cup owl pen 38 12 25",
+      "owl cup 38 pen 25 12",
+      "cup 38 pen owl 25 12",
+      "cup owl 38 pen 12 25"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Step 1 moves `cup` left and `12` right -> `cup 38 pen 25 owl 12`. Step 2 moves next word `owl` right of `cup` and next num `25` outside `12` -> `cup owl 38 pen 12 25`.",
+    "explanation_hi": "Step 1: `cup 38 pen 25 owl 12`; Step 2: `cup owl 38 pen 12 25`।",
+    "shortcut_en": "Step 1 moves `cup` left and `12` right -> `cup 38 pen 25 owl 12`. Step 2 moves next word `owl` right of `cup` and next num `25` outside `12`",
+    "shortcut_hi": "Step 1: `cup 38 pen 25 owl 12`; Step 2: `cup owl 38 pen 12 25`।",
+    "formula_text": "Verify inward vs outward append",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "Input-Output Mod",
+    "topic_name": "Word-Number Pairing Stepwise Trace",
+    "difficulty": "moderate",
+    "question_en": "In a number-only machine, highest remaining number moves to the inner LEFT and lowest remaining number to the inner RIGHT per step: Input `34 11 89 45 27 62` -> Step 1: `89 34 45 27 62 11`. What is the position of `45` from the LEFT in Step 2?",
+    "question_hi": "नियम: प्रत्येक चरण में सबसे बड़ी शेष संख्या बाईं ओर व सबसे छोटी दाईं ओर (अंदर की ओर) रखी जाती है: Step 1 (`34 11 89 45 27 62`) = `89 34 45 27 62 11`। Step 2 के बाद `45` बाएं से किस स्थान पर होगा?",
+    "options_en": [
+      "4th from left",
+      "3rd from left",
+      "5th from left",
+      "2nd from left"
+    ],
+    "options_hi": [
+      "बाएं से 4था",
+      "3रा स्थान",
+      "5वां स्थान",
+      "2रा स्थान"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Step 2 picks next max `62` (after `89`) and next min `27` (before `11`): `89 62 34 45 27 11` -> `45` is 4th from left.",
+    "explanation_hi": "Step 2: `89 62 34 45 27 11` => `45` बाएं से 4थे स्थान पर है।",
+    "shortcut_en": "Step 2 picks next max `62` (after `89`) and next min `27` (before `11`): `89 62 34 45 27 11` -> `45` is 4th from left.",
+    "shortcut_hi": "Step 2: `89 62 34 45 27 11` => `45` बाएं से 4थे स्थान पर है।",
+    "formula_text": "Inward placement state tracking",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "Coded Blood Relation",
+    "topic_name": "A+B A*B Expression Chain",
+    "difficulty": "moderate",
+    "question_en": "Symbols: `P @ Q` = P is father of Q; `P # Q` = P is mother of Q; `P $ Q` = P is sister of Q. How is `M` related to `K` in `M $ N @ K`?",
+    "question_hi": "कूट: `@` = पिता, `#` = माता, `$` = बहन। व्यंजक `M $ N @ K` में `M` का `K` से क्या संबंध है?",
+    "options_en": [
+      "Mother",
+      "Sister",
+      "Paternal Aunt (Bua)",
+      "Grandmother"
+    ],
+    "options_hi": [
+      "माता",
+      "बहन",
+      "बुआ (Paternal Aunt)",
+      "दादी"
+    ],
+    "correct_option": 2,
+    "explanation_en": "M is sister of N, and N is father of K -> M is K's father's sister (Paternal Aunt).",
+    "explanation_hi": "M, N की बहन है व N, K के पिता हैं => M, K की बुआ है।",
+    "shortcut_en": "M is sister of N, and N is father of K -> M is K's father's sister (Paternal Aunt).",
+    "shortcut_hi": "M, N की बहन है व N, K के पिता हैं => M, K की बुआ है।",
+    "formula_text": "Sibling of parent = Aunt/Uncle",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "Coded Blood Relation",
+    "topic_name": "Gender Guaranteed From Suffix Node",
+    "difficulty": "moderate",
+    "question_en": "Given `A + B` = A is son of B; `A - B` = A is wife of B; `A × B` = A is brother of B. Which expression proves `P` is the DAUGHTER-IN-LAW of `R`?",
+    "question_hi": "`A + B` = A, B का पुत्र; `A - B` = A, B की पत्नी; `A × B` = A, B का भाई। कौन सा व्यंजक सिद्ध करता है कि `P`, `R` की पुत्रवधू है?",
+    "options_en": [
+      "P + Q - R",
+      "P - Q + R",
+      "Q - P + R",
+      "R + Q - P"
+    ],
+    "options_hi": [
+      "P + Q - R",
+      "P - Q + R",
+      "Q - P + R",
+      "R + Q - P"
+    ],
+    "correct_option": 1,
+    "explanation_en": "`P - Q` = P is wife of Q; `Q + R` = Q is son of R -> P is wife of R's son (Daughter-in-law).",
+    "explanation_hi": "`P - Q + R`: P, Q की पत्नी है व Q, R का पुत्र है => P, R की पुत्रवधू है।",
+    "shortcut_en": "`P - Q` = P is wife of Q; `Q + R` = Q is son of R -> P is wife of R's son (Daughter-in-law).",
+    "shortcut_hi": "`P - Q + R`: P, Q की पत्नी है व Q, R का पुत्र है => P, R की पुत्रवधू है।",
+    "formula_text": "Verify both gender of P and generation step",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "Direction Grid",
+    "topic_name": "Two-Person Relative Final Bearing",
+    "difficulty": "moderate",
+    "question_en": "Point B is 6 m East of A. Point C is 8 m North of B. Point D is 12 m West of C. Point E is 8 m South of D. How far and in which direction is Point A from Point E?",
+    "question_hi": "बिंदु B, A से 6 मी पूर्व में है; C, B से 8 मी उत्तर में; D, C से 12 मी पश्चिम में; तथा E, D से 8 मी दक्षिण में है। बिंदु E से बिंदु A किस दिशा और कितनी दूरी पर है?",
+    "options_en": [
+      "6 m West",
+      "12 m East",
+      "6 m East",
+      "8 m North"
+    ],
+    "options_hi": [
+      "6 मी पश्चिम",
+      "12 मी पूर्व",
+      "6 मी पूर्व",
+      "8 मी उत्तर"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Coordinates (`A=(0,0)`): B=(6,0), C=(6,8), D=(-6,8), E=(-6,0). From E(-6,0) to A(0,0) = +6 East.",
+    "explanation_hi": "निर्देशांक: A(0,0), E(-6,0) => E से A, 6 मीटर पूर्व में है।",
+    "shortcut_en": "Coordinates (`A=(0,0)`): B=(6,0), C=(6,8), D=(-6,8), E=(-6,0). From E(-6,0) to A(0,0) = +6 East.",
+    "shortcut_hi": "निर्देशांक: A(0,0), E(-6,0) => E से A, 6 मीटर पूर्व में है।",
+    "formula_text": "2D Cartesian vector check",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "Critical Reasoning",
+    "topic_name": "Cause and Effect Two Urban Events",
+    "difficulty": "moderate",
+    "question_en": "Events: (I) Prices of petrol and diesel in the domestic market increased sharply by 12% this month. (II) Local bus and cab fares rose by 15% across the city. Identify Cause and Effect.",
+    "question_hi": "घटनाएँ: (I) इस माह पेट्रोल व डीजल के दाम 12% बढ़े। (II) शहर में बस व कैब किराए में 15% वृद्धि हुई। कारण व प्रभाव पहचानें।",
+    "options_en": [
+      "Event I is the cause and Event II is its effect",
+      "Event II is the cause and Event I is its effect",
+      "Both I and II are independent causes",
+      "Both are effects of an independent cause"
+    ],
+    "options_hi": [
+      "घटना I कारण और II उसका प्रभाव है",
+      "II कारण व I प्रभाव",
+      "दोनों स्वतंत्र कारण",
+      "दोनों एक ही कारण के प्रभाव"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Rising fuel prices directly raise operating costs for transport operators, triggering cab/bus fare hikes.",
+    "explanation_hi": "ईंधन मूल्य बढ़ने से परिवहन लागत बढ़ती है, जिसके फलस्वरूप बस/कैब किराया बढ़ता है।",
+    "shortcut_en": "Rising fuel prices directly raise operating costs for transport operators, triggering cab/bus fare hikes.",
+    "shortcut_hi": "ईंधन मूल्य बढ़ने से परिवहन लागत बढ़ती है, जिसके फलस्वरूप बस/कैब किराया बढ़ता है।",
+    "formula_text": "Direct causal mechanism fuel -> fares",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "Critical Reasoning",
+    "topic_name": "Strong vs Weak Argument Public Policy",
+    "difficulty": "moderate",
+    "question_en": "Question: Should single-use plastic bags be completely banned in India? Argument I: Yes, plastic clogs drainage and harms soil/marine ecosystems for centuries. Argument II: No, shopkeepers will face minor inconvenience packing small items.",
+    "question_hi": "प्रश्न: क्या भारत में सिंगल-यूज प्लास्टिक थैलियों पर पूर्ण प्रतिबंध लगना चाहिए? तर्क I: हाँ, प्लास्टिक नालियों को जाम कर पारिस्थितिकी को दीर्घकालिक नुकसान पहुँचाता है। तर्क II: नहीं, दुकानदारों को छोटी वस्तुएँ पैक करने में असुविधा होगी।",
+    "options_en": [
+      "Only Argument II is strong",
+      "Both I and II are strong",
+      "Neither I nor II is strong",
+      "Only Argument I is strong"
+    ],
+    "options_hi": [
+      "केवल II प्रबल",
+      "दोनों प्रबल",
+      "कोई प्रबल नहीं",
+      "केवल तर्क I प्रबल है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Argument I presents a substantive environmental/civic fact. Argument II cites trivial convenience over grave ecological harm (weak unless backed by viable lack of alternatives).",
+    "explanation_hi": "तर्क I गंभीर पर्यावरणीय प्रमाण देता है, जबकि II केवल मामूली असुविधा का कमजोर तर्क है।",
+    "shortcut_en": "Argument I presents a substantive environmental/civic fact. Argument II cites trivial convenience over grave ecological harm (weak unless ba",
+    "shortcut_hi": "तर्क I गंभीर पर्यावरणीय प्रमाण देता है, जबकि II केवल मामूली असुविधा का कमजोर तर्क है।",
+    "formula_text": "Substantive public impact vs trivial inconvenience",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "Critical Reasoning",
+    "topic_name": "Inference From Bank NPA Report",
+    "difficulty": "moderate",
+    "question_en": "Passage: \"After implementing automated early-warning credit alerts in 2024, Bank Z's fresh slippages dropped from ₹900 Cr to ₹540 Cr within four quarters.\" Which inference is MOST VALID?",
+    "question_hi": "गद्यांश: \"2024 में स्वचालित प्रारंभिक चेतावनी अलर्ट लागू करने के बाद, बैंक Z के नए एनपीए (Slippages) चार तिमाहियों में ₹900 करोड़ से घटकर ₹540 करोड़ हो गए।\" कौन सा अनुमान सर्वाधिक मान्य है?",
+    "options_en": [
+      "All other banks have zero slippages now",
+      "Bank Z closed all rural branches in 2024",
+      "Early-warning credit monitoring is associated with a 40% reduction in fresh slippages at Bank Z",
+      "Bank Z no longer needs human credit officers"
+    ],
+    "options_hi": [
+      "अन्य सभी बैंकों का एनपीए शून्य हो गया है",
+      "बैंक ने सभी ग्रामीण शाखाएँ बंद कीं",
+      "प्रारंभिक चेतावनी निगरानी के बाद बैंक Z के नए स्लिपेज में 40% की कमी देखी गई",
+      "मानव अधिकारियों की आवश्यकता समाप्त हो गई"
+    ],
+    "correct_option": 2,
+    "explanation_en": "`(900 - 540)/900 = 40%`. Directly supported without overgeneralizing beyond Bank Z.",
+    "explanation_hi": "₹900 से ₹540 करोड़ = 40% की कमी गद्यांश से सीधे प्रमाणित है।",
+    "shortcut_en": "`(900 - 540)/900 = 40%`. Directly supported without overgeneralizing beyond Bank Z.",
+    "shortcut_hi": "₹900 से ₹540 करोड़ = 40% की कमी गद्यांश से सीधे प्रमाणित है।",
+    "formula_text": "Stay strictly within passage bounds",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "Chinese Coding",
+    "topic_name": "Four-Statement Ambiguity Check",
+    "difficulty": "moderate",
+    "question_en": "Given: `\"red blue green\"` = `\"ka pi mo\"`, `\"green yellow white\"` = `\"mo su ta\"`, `\"blue black red\"` = `\"pi ro ka\"`. What could be the code for `\"red black\"`?",
+    "question_hi": "दिया है: `\"red blue green\"` = `\"ka pi mo\"`, `\"green yellow white\"` = `\"mo su ta\"`, `\"blue black red\"` = `\"pi ro ka\"`। `\"red black\"` का संभावित कूट क्या होगा?",
+    "options_en": [
+      "Either `ka ro` or `pi ro`",
+      "Definitely `ka ro`",
+      "Definitely `mo ta`",
+      "Only `su pi`"
+    ],
+    "options_hi": [
+      "या तो `ka ro` या `pi ro`",
+      "निश्चित `ka ro`",
+      "निश्चित `mo ta`",
+      "केवल `su pi`"
+    ],
+    "correct_option": 0,
+    "explanation_en": "`green` = `mo`, leaving `red/blue` paired with `ka/pi` (`cannot separate ka & pi`), and in line 3 `black` = `ro` -> `\"red black\"` is either `ka ro` or `pi ro`.",
+    "explanation_hi": "`black = ro` निश्चित है, जबकि `red/blue` के लिए `ka/pi` में अनिश्चितता है => `ka ro` या `pi ro`।",
+    "shortcut_en": "`green` = `mo`, leaving `red/blue` paired with `ka/pi` (`cannot separate ka & pi`), and in line 3 `black` = `ro` -> `\"red black\"` is either ",
+    "shortcut_hi": "`black = ro` निश्चित है, जबकि `red/blue` के लिए `ka/pi` में अनिश्चितता है => `ka ro` या `pi ro`।",
+    "formula_text": "Track unresolved 2-to-2 tie cleanly",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "Direction Sense",
+    "topic_name": "Rectangle Perimeter + Corner Turn Trace",
+    "difficulty": "moderate",
+    "question_en": "A person walks 10 m East from P to Q, turns left and walks 15 m to R, turns left and walks 18 m to S, then turns left and walks 15 m to T. What is the shortest distance between P and T?",
+    "question_hi": "एक व्यक्ति P से 10 मी पूर्व Q तक, फिर बाएं 15 मी R तक, बाएं 18 मी S तक, और पुनः बाएं 15 मी T तक चलता है। P और T के बीच न्यूनतम दूरी क्या है?",
+    "options_en": [
+      "10 m",
+      "18 m",
+      "28 m",
+      "8 m (T is 8 m West of P)"
+    ],
+    "options_hi": [
+      "10 मी",
+      "18 मी",
+      "28 मी",
+      "8 मी (P से पश्चिम)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Y coordinates return to 0 (`+15 North - 15 South = 0`); X moves `+10 East - 18 West = -8` -> 8 m West of P.",
+    "explanation_hi": "उत्तर 15 व दक्षिण 15 निरस्त हो जाते हैं; पूर्व 10 - पश्चिम 18 = 8 मी पश्चिम।",
+    "shortcut_en": "Y coordinates return to 0 (`+15 North - 15 South = 0`); X moves `+10 East - 18 West = -8` -> 8 m West of P.",
+    "shortcut_hi": "उत्तर 15 व दक्षिण 15 निरस्त हो जाते हैं; पूर्व 10 - पश्चिम 18 = 8 मी पश्चिम।",
+    "formula_text": "Sum Δx and Δy independently",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "Blood Relation",
+    "topic_name": "Equal Male-Female Two Married Couples",
+    "difficulty": "moderate",
+    "question_en": "A family of 6 (`P, Q, R, S, T, U`) has 2 married couples. `P` is the grandfather of `T`. `R` is the mother of `T`. `Q` is married to `P`. `S` is the father of `T` and brother of `U`. If `U` is unmarried female, how is `Q` related to `U`?",
+    "question_hi": "6 सदस्यों में 2 विवाहित जोड़े हैं: P, T का दादा है; Q, P से विवाहित है; R, T की माता है; S, T का पिता व U का भाई है; U अविवाहित महिला है। Q, U से कैसे संबंधित है?",
+    "options_en": [
+      "Grandmother",
+      "Mother",
+      "Sister",
+      "Sister-in-law"
+    ],
+    "options_hi": [
+      "दादी",
+      "माता (Mother)",
+      "बहन",
+      "भाभी"
+    ],
+    "correct_option": 1,
+    "explanation_en": "S is father of T -> S is son of P & Q (since P is T's grandfather). U is S's sister -> Q is U's Mother.",
+    "explanation_hi": "P व Q दंपती हैं जिनके संतान S व U हैं => Q, U की माता हैं।",
+    "shortcut_en": "S is father of T -> S is son of P & Q (since P is T's grandfather). U is S's sister -> Q is U's Mother.",
+    "shortcut_hi": "P व Q दंपती हैं जिनके संतान S व U हैं => Q, U की माता हैं।",
+    "formula_text": "Assign generation tiers cleanly",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "Number-Word Input",
+    "topic_name": "Alternating Odd-1 Even+1 Numeric Machine",
+    "difficulty": "moderate",
+    "question_en": "In a single-step number transformation machine: ODD numbers are halved? No keep integer: ODD numbers are multiplied by `2`, and EVEN numbers are divided by `2`. Input: `15 24 9 18 35`. What is the sum of the HIGHEST and LOWEST outputs?",
+    "question_hi": "नियम: विषम संख्या को `2` से गुणा करें तथा सम संख्या को `2` से भाग दें। इनपुट `15 24 9 18 35` से प्राप्त सबसे बड़ी और सबसे छोटी संख्या का योग क्या होगा?",
+    "options_en": [
+      "82",
+      "70",
+      "79",
+      "64"
+    ],
+    "options_hi": [
+      "82",
+      "70",
+      "79",
+      "64"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Transform: `15×2=30`, `24/2=12`, `9×2=18`, `18/2=9`, `35×2=70`. Highest = 70, Lowest = 9 -> sum = 79.",
+    "explanation_hi": "परिवर्तित मान: `30, 12, 18, 9, 70` => 70 + 9 = 79।",
+    "shortcut_en": "Transform: `15×2=30`, `24/2=12`, `9×2=18`, `18/2=9`, `35×2=70`. Highest = 70, Lowest = 9 -> sum = 79.",
+    "shortcut_hi": "परिवर्तित मान: `30, 12, 18, 9, 70` => 70 + 9 = 79।",
+    "formula_text": "Check parity per element",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "Critical Reasoning",
+    "topic_name": "Evaluating Statement Feasibility Policy",
+    "difficulty": "moderate",
+    "question_en": "Decision: A state metro authority removes paper tokens and switches 100% to QR/Smart Card tickets. Which fact WEAKENS the immediate success of this transition?",
+    "question_hi": "निर्णय: एक मेट्रो प्राधिकरण कागजी टोकन बंद कर 100% QR/स्मार्ट कार्ड प्रणाली अपनाता है। कौन सा तथ्य इस बदलाव की तत्काल सफलता को कमजोर (Weaken) करता है?",
+    "options_en": [
+      "Nearly 45% of daily metro commuters are casual visitors without smartphones or digital wallets",
+      "Smart cards reduce queue waiting time at counters",
+      "Metro ridership grew 8% last year",
+      "Paper tokens cost ₹2 each to print"
+    ],
+    "options_hi": [
+      "लगभग 45% दैनिक यात्री बिना स्मार्टफोन वाले आकस्मिक यात्री हैं",
+      "स्मार्ट कार्ड से कतार कम होती है",
+      "पिछले वर्ष यात्रियों की संख्या 8% बढ़ी",
+      "टोकन छपाई लागत अधिक थी"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Revealing that 45% of riders lack smartphones/wallets directly undermines feasibility of an immediate 100% paperless ban.",
+    "explanation_hi": "45% यात्रियों के पास स्मार्टफोन न होना तत्काल 100% डिजिटल बदलाव के विरुद्ध मुख्य बाधा है।",
+    "shortcut_en": "Revealing that 45% of riders lack smartphones/wallets directly undermines feasibility of an immediate 100% paperless ban.",
+    "shortcut_hi": "45% यात्रियों के पास स्मार्टफोन न होना तत्काल 100% डिजिटल बदलाव के विरुद्ध मुख्य बाधा है।",
+    "formula_text": "Identify direct operational bottleneck",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "Letter-Position Coding",
+    "topic_name": "Reverse Alphabet Indexing Z=1 A=26",
+    "difficulty": "moderate",
+    "question_en": "If `Z = 1, Y = 2, ..., A = 26`, and `\"BAT\"` is coded as `25-26-7`, what is the sum of numeric codes of `\"CAT\"`?",
+    "question_hi": "यदि उल्टी वर्णमाला (`Z = 1, Y = 2, ..., A = 26`) में मान लिए जाएं, तो `\"CAT\"` के अक्षर मानों का योग कितना होगा?",
+    "options_en": [
+      "24",
+      "54",
+      "60",
+      "57"
+    ],
+    "options_hi": [
+      "24",
+      "54",
+      "60",
+      "57"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Reverse rank = 27 - forward: C(27-3=24) + A(27-1=26) + T(27-20=7) = 24 + 26 + 7 = 57.",
+    "explanation_hi": "C=24, A=26, T=7 => योग = 57।",
+    "shortcut_en": "Reverse rank = 27 - forward: C(27-3=24) + A(27-1=26) + T(27-20=7) = 24 + 26 + 7 = 57.",
+    "shortcut_hi": "C=24, A=26, T=7 => योग = 57।",
+    "formula_text": "27 - forward_pos",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "Word Matrix Coding",
+    "topic_name": "Row-Column Digraph Decoding",
+    "difficulty": "moderate",
+    "question_en": "In a 2-digit code (`Row-Col` 0..4), `A=01, R=12, T=24, E=31, S=40`. Using the exact same mapping, decode `40 - 24 - 01 - 12` (with `+0` look-up) into a word.",
+    "question_hi": "एक 2-अंकीय तालिका में `A=01, R=12, T=24, E=31, S=40` हो, तो `40 - 24 - 01 - 12` से कौन सा शब्द बनेगा?",
+    "options_en": [
+      "STAR",
+      "RATE",
+      "ARTS",
+      "TEAR"
+    ],
+    "options_hi": [
+      "STAR",
+      "RATE",
+      "ARTS",
+      "TEAR"
+    ],
+    "correct_option": 0,
+    "explanation_en": "40=S, 24=T, 01=A, 12=R -> `STAR`.",
+    "explanation_hi": "40=S, 24=T, 01=A, 12=R => `STAR`।",
+    "shortcut_en": "40=S, 24=T, 01=A, 12=R -> `STAR`.",
+    "shortcut_hi": "40=S, 24=T, 01=A, 12=R => `STAR`।",
+    "formula_text": "Direct digraph lookup",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "Data Sufficiency",
+    "topic_name": "Point C Direction Relative To Point A",
+    "difficulty": "moderate",
+    "question_en": "In which direction is Point C with respect to Point A? (I) B is 5 m East of A. (II) C is 4 m South of B.",
+    "question_hi": "बिंदु A के सापेक्ष बिंदु C किस दिशा में है? (I) B, A से 5 मी पूर्व में है। (II) C, B से 4 मी दक्षिण में है।",
+    "options_en": [
+      "Only Statement I is sufficient",
+      "Both Statements I and II together are required",
+      "Only Statement II is sufficient",
+      "Even both together are insufficient"
+    ],
+    "options_hi": [
+      "केवल I पर्याप्त",
+      "कथन I और II दोनों मिलकर पर्याप्त हैं",
+      "केवल II पर्याप्त",
+      "दोनों से भी संभव नहीं"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Combining East (+x) and South (-y) uniquely places C in the South-East of A.",
+    "explanation_hi": "दोनों कथनों को जोड़ने पर C निश्चित रूप से A के दक्षिण-पूर्व में आता है।",
+    "shortcut_en": "Combining East (+x) and South (-y) uniquely places C in the South-East of A.",
+    "shortcut_hi": "दोनों कथनों को जोड़ने पर C निश्चित रूप से A के दक्षिण-पूर्व में आता है।",
+    "formula_text": "Requires both x and y offsets",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "Clock & Direction",
+    "topic_name": "Watch Hands 4:30 East-West Shift",
+    "difficulty": "moderate",
+    "question_en": "A clock shows `3:00` with the Hour hand pointing SOUTH (instead of East). In which direction will the Minute hand point at `6:15` (same orientation)?",
+    "question_hi": "एक घड़ी में `3:00` बजे घंटे की सुई दक्षिण दिशा दिखाती है। इसी स्थिति में `6:15` बजे मिनट की सुई किस दिशा की ओर संकेत करेगी?",
+    "options_en": [
+      "North",
+      "East",
+      "South",
+      "West"
+    ],
+    "options_hi": [
+      "उत्तर",
+      "पूर्व",
+      "दक्षिण (South)",
+      "पश्चिम"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Normally 3 o'clock points East; here it points South (`+90° CW` rotation). At `6:15`, minute hand is at `3` (`East` normally) -> rotated `+90° CW` = South.",
+    "explanation_hi": "सामान्य पूर्व से सुई 90° CW (दक्षिण) घूमी है; `6:15` पर मिनट की सुई 3 पर होती है, जो घूमकर दक्षिण दिखाएगी।",
+    "shortcut_en": "Normally 3 o'clock points East; here it points South (`+90° CW` rotation). At `6:15`, minute hand is at `3` (`East` normally) -> rotated `+9",
+    "shortcut_hi": "सामान्य पूर्व से सुई 90° CW (दक्षिण) घूमी है; `6:15` पर मिनट की सुई 3 पर होती है, जो घूमकर दक्षिण दिखाएगी।",
+    "formula_text": "Apply identical clock rotation offset",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "Critical Reasoning",
+    "topic_name": "Data Interpretation Inference Savings Rate",
+    "difficulty": "moderate",
+    "question_en": "Fact: Household savings in Country X dropped from 22% to 16% of GDP while consumer loan defaults rose by 28%. Which conclusion is BEST supported?",
+    "question_hi": "तथ्य: देश X में घरेलू बचत 22% से गिरकर 16% हो गई जबकि उपभोक्ता ऋण चूक 28% बढ़ गई। सर्वाधिक उचित निष्कर्ष चुनिए।",
+    "options_en": [
+      "Every family in Country X has defaulted on a loan",
+      "Savings fell solely because banks lowered interest rates",
+      "Country X should abolish all consumer credit immediately",
+      "Reduced household savings buffers may limit households' capacity to absorb debt shocks"
+    ],
+    "options_hi": [
+      "देश के हर परिवार ने डिफॉल्ट किया है",
+      "ब्याज दर घटने से ही बचत गिरी",
+      "सभी उपभोक्ता ऋण तुरंत बंद कर देने चाहिए",
+      "घटी घरेलू बचत परिवारों की ऋण चुकाने की क्षमता को प्रभावित कर सकती है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Measured hedge (\"may limit\") accurately links the co-movement of lower savings and higher loan defaults without inventing extreme/absolute claims.",
+    "explanation_hi": "बचत कम होने व डिफॉल्ट बढ़ने का संतुलित संबंध तार्किक रूप से समर्थित है।",
+    "shortcut_en": "Measured hedge (\"may limit\") accurately links the co-movement of lower savings and higher loan defaults without inventing extreme/absolute c",
+    "shortcut_hi": "बचत कम होने व डिफॉल्ट बढ़ने का संतुलित संबंध तार्किक रूप से समर्थित है।",
+    "formula_text": "Prefer calibrated hedged inference",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "Input-Output Mod",
+    "topic_name": "Word Length Sort Tie-Break Alphabetical",
+    "difficulty": "moderate",
+    "question_en": "Rule: Rearrange words by SHORTEST length first (if equal length, reverse alphabetical). Input: `cat tiger dog apple lion`. What is the FINAL rearranged sequence?",
+    "question_hi": "नियम: सबसे कम अक्षर वाला शब्द पहले आए (समान लंबाई पर उल्टा वर्णक्रम)। इनपुट: `cat tiger dog apple lion` का अंतिम क्रम क्या होगा?",
+    "options_en": [
+      "cat dog lion apple tiger",
+      "dog cat lion tiger apple",
+      "dog cat lion apple tiger",
+      "apple tiger lion dog cat"
+    ],
+    "options_hi": [
+      "cat dog lion apple tiger",
+      "dog cat lion tiger apple",
+      "dog cat lion apple tiger",
+      "apple tiger lion dog cat"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Len 3: `dog` > `cat` (rev alpha); Len 4: `lion`; Len 5: `tiger` > `apple` (rev alpha) -> `dog cat lion tiger apple`.",
+    "explanation_hi": "लंबाई 3 (dog > cat), 4 (lion), 5 (tiger > apple) => `dog cat lion tiger apple`।",
+    "shortcut_en": "Len 3: `dog` > `cat` (rev alpha); Len 4: `lion`; Len 5: `tiger` > `apple` (rev alpha) -> `dog cat lion tiger apple`.",
+    "shortcut_hi": "लंबाई 3 (dog > cat), 4 (lion), 5 (tiger > apple) => `dog cat lion tiger apple`।",
+    "formula_text": "Sort length asc then Z->A",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "Chinese Coding",
+    "topic_name": "Four-Word Sentence Deduction With Helper",
+    "difficulty": "moderate",
+    "question_en": "Codes: `\"fast train arrives\"` = `\"mk lp qt\"`, `\"train late today\"` = `\"qt rz bw\"`, `\"today fast service\"` = `\"bw mk vn\"`. Find the code for `\"arrives late\"`.",
+    "question_hi": "कूट: `\"fast train arrives\"`=`\"mk lp qt\"`, `\"train late today\"`=`\"qt rz bw\"`, `\"today fast service\"`=`\"bw mk vn\"`। `\"arrives late\"` का कूट क्या है?",
+    "options_en": [
+      "lp rz",
+      "qt rz",
+      "lp bw",
+      "mk vn"
+    ],
+    "options_hi": [
+      "lp rz",
+      "qt rz",
+      "lp bw",
+      "mk vn"
+    ],
+    "correct_option": 0,
+    "explanation_en": "`train`=`qt` (1&2), `fast`=`mk` (1&3), `today`=`bw` (2&3) -> in line 1 `arrives`=`lp`, in line 2 `late`=`rz` -> `lp rz`.",
+    "explanation_hi": "`arrives = lp` तथा `late = rz` => `lp rz`।",
+    "shortcut_en": "`train`=`qt` (1&2), `fast`=`mk` (1&3), `today`=`bw` (2&3) -> in line 1 `arrives`=`lp`, in line 2 `late`=`rz` -> `lp rz`.",
+    "shortcut_hi": "`arrives = lp` तथा `late = rz` => `lp rz`।",
+    "formula_text": "Solve 3 pairwise intersections",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "Blood Relation",
+    "topic_name": "Coded Dual Direction Minus Check",
+    "difficulty": "moderate",
+    "question_en": "`A * B` = A is mother of B; `A / B` = A is father of B; `A + B` = A is son of B. In `P / Q + R * S`, how is `P` related to `R`?",
+    "question_hi": "`*` = माता, `/` = पिता, `+` = पुत्र। `P / Q + R * S` में `P` का `R` से क्या संबंध है?",
+    "options_en": [
+      "Brother",
+      "Father-in-law",
+      "Husband",
+      "Son"
+    ],
+    "options_hi": [
+      "भाई",
+      "ससुर",
+      "पति (Husband)",
+      "पुत्र"
+    ],
+    "correct_option": 2,
+    "explanation_en": "P is father of Q, and Q is son of R -> P and R are parents of Q, and since P is father (male), P is R's Husband (`R` is mother of `S`).",
+    "explanation_hi": "P, Q के पिता हैं तथा Q, R का पुत्र है और R, S की माता है => P व R पति-पत्नी हैं (P, R का पति है)।",
+    "shortcut_en": "P is father of Q, and Q is son of R -> P and R are parents of Q, and since P is father (male), P is R's Husband (`R` is mother of `S`).",
+    "shortcut_hi": "P, Q के पिता हैं तथा Q, R का पुत्र है और R, S की माता है => P व R पति-पत्नी हैं (P, R का पति है)।",
+    "formula_text": "Same child + opposite biological roles = spouse",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "Coded Direction",
+    "topic_name": "Conditional Distances Plus Turns",
+    "difficulty": "moderate",
+    "question_en": "Symbols (`distances fixed +5m`): `A # B` = A is 5 m North of B; `A @ B` = A is 5 m East of B. Given `P @ Q # R`, where is `P` relative to `R`?",
+    "question_hi": "कूट: `A # B` = A, B के 5 मी उत्तर में; `A @ B` = A, B के 5 मी पूर्व में। `P @ Q # R` में `P`, `R` के सापेक्ष किस दिशा व दूरी पर है?",
+    "options_en": [
+      "10 m North-East",
+      "5√2 m South-West",
+      "5 m North",
+      "5√2 m North-East"
+    ],
+    "options_hi": [
+      "10 मी उत्तर-पूर्व",
+      "5√2 मी दक्षिण-पश्चिम",
+      "5 मी उत्तर",
+      "5√2 मी उत्तर-पूर्व"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Q is 5 m North of R (`(0,5)`); P is 5 m East of Q (`(5,5)`). Distance PR = √(5²+5²) = 5√2 m North-East.",
+    "explanation_hi": "Q, R के 5 मी उत्तर व P, Q के 5 मी पूर्व में है => दूरी = 5√2 मी उत्तर-पूर्व।",
+    "shortcut_en": "Q is 5 m North of R (`(0,5)`); P is 5 m East of Q (`(5,5)`). Distance PR = √(5²+5²) = 5√2 m North-East.",
+    "shortcut_hi": "Q, R के 5 मी उत्तर व P, Q के 5 मी पूर्व में है => दूरी = 5√2 मी उत्तर-पूर्व।",
+    "formula_text": "Right triangle 5-5-5√2",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "Alphabet Number Cipher",
+    "topic_name": "Vowel Position +2 Consonant -2 Code",
+    "difficulty": "moderate",
+    "question_en": "Rule: Code every vowel as `alphabetical position + 2`, and every consonant as `alphabetical position - 2`. What is the sum of numbers in the code for `\"BANK\"`?",
+    "question_hi": "नियम: प्रत्येक स्वर को `वर्ण-क्रम + 2` तथा व्यंजन को `वर्ण-क्रम - 2` से कूटित करें। `\"BANK\"` के कूट की संख्याओं का योग क्या होगा?",
+    "options_en": [
+      "28",
+      "24",
+      "20",
+      "32"
+    ],
+    "options_hi": [
+      "28",
+      "24",
+      "20",
+      "32"
+    ],
+    "correct_option": 1,
+    "explanation_en": "B(2-2=0) + A(1+2=3) + N(14-2=12) + K(11-2=9) -> 0 + 3 + 12 + 9 = 24.",
+    "explanation_hi": "B(0) + A(3) + N(12) + K(9) = 24।",
+    "shortcut_en": "B(2-2=0) + A(1+2=3) + N(14-2=12) + K(11-2=9) -> 0 + 3 + 12 + 9 = 24.",
+    "shortcut_hi": "B(0) + A(3) + N(12) + K(9) = 24।",
+    "formula_text": "Track vowel vs consonant shift offsets",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "PO Mains Machine IO",
+    "topic_name": "Digit-Product & Sum Box Machine",
+    "difficulty": "hard",
+    "question_en": "Box Input-Output: Input has 3 two-digit pairs: `(42) (63) (58)`. Step 1 outputs the DIGIT SUM of each pair (`6, 9, 13`). Step 2 multiplies adjacent pairs (`Step1[0]×Step1[1]`, `Step1[1]×Step1[2]`). Step 3 adds all Step 2 numbers. Find the final Step 3 output for `(35) (72) (49)`.",
+    "question_hi": "बॉक्स मशीन: Step 1 में प्रत्येक संख्या के अंकों का योग होता है; Step 2 में क्रमागत जोड़ों का गुणा (`S1[0]×S1[1], S1[1]×S1[2]`); Step 3 में दोनों का योग होता है। इनपुट `(35) (72) (49)` का अंतिम Step 3 मान क्या होगा?",
+    "options_en": [
+      "189",
+      "171",
+      "204",
+      "156"
+    ],
+    "options_hi": [
+      "189",
+      "171",
+      "204",
+      "156"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Step 1: `3+5=8`, `7+2=9`, `4+9=13`. Step 2: `8×9=72` and `9×13=117`. Step 3: `72 + 117 = 189`.",
+    "explanation_hi": "Step 1: 8, 9, 13; Step 2: 72 व 117; Step 3: 72 + 117 = 189।",
+    "shortcut_en": "Step 1: `3+5=8`, `7+2=9`, `4+9=13`. Step 2: `8×9=72` and `9×13=117`. Step 3: `72 + 117 = 189`.",
+    "shortcut_hi": "Step 1: 8, 9, 13; Step 2: 72 व 117; Step 3: 72 + 117 = 189।",
+    "formula_text": "Flowchart multi-step arithmetic",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "PO Mains Coding",
+    "topic_name": "4-Tier Word Length Parity Symbol Code",
+    "difficulty": "hard",
+    "question_en": "Coding Rule: (1) Number = Count of consonants × 3; (2) Symbol = `#` if word starts with vowel else `%`; (3) Letter = 2nd last letter shifted `+2`. Find the code for `\"ECONOMY\"`.",
+    "question_hi": "नियम: (1) संख्या = व्यंजनों की संख्या × 3; (2) प्रतीक = स्वर से शुरू होने पर `#` अन्यथा `%`; (3) अक्षर = अंत से दूसरा अक्षर + 2। `\"ECONOMY\"` का कूट क्या होगा?",
+    "options_en": [
+      "12%O",
+      "9#O",
+      "12#N",
+      "12#O"
+    ],
+    "options_hi": [
+      "12%O",
+      "9#O",
+      "12#N",
+      "12#O"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Word `\"ECONOMY\"`: Vowels = E, O, O (3); Consonants = C, N, M, Y (4) -> 4 × 3 = 12; Starts with Vowel E -> `#`; 2nd last letter = `M` (+2) = `O` -> `12#O`.",
+    "explanation_hi": "व्यंजन (C,N,M,Y)=4 -> 4×3=12; प्रारंभ E (स्वर) -> #; अंत से दूसरा M+2=O => `12#O`।",
+    "shortcut_en": "Word `\"ECONOMY\"`: Vowels = E, O, O (3); Consonants = C, N, M, Y (4) -> 4 × 3 = 12; Starts with Vowel E -> `#`; 2nd last letter = `M` (+2) = ",
+    "shortcut_hi": "व्यंजन (C,N,M,Y)=4 -> 4×3=12; प्रारंभ E (स्वर) -> #; अंत से दूसरा M+2=O => `12#O`।",
+    "formula_text": "Apply all 3 conditional slots",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "PO Mains Machine IO",
+    "topic_name": "Mixed Word-Number Dual End Alternating",
+    "difficulty": "hard",
+    "question_en": "Input: `74 zone 19 calm 52 pure 31 ball`. Rule: Each step places ONE lowest remaining number at the inner LEFT and alphabetically highest word at the inner RIGHT (Step 1: `19 74 calm 52 pure 31 ball zone`). What is the element 4th from the RIGHT in Step 3?",
+    "question_hi": "नियम: प्रत्येक चरण में सबसे छोटी शेष संख्या बाएं (अंदर की ओर) और वर्णानुक्रम में सबसे बड़ा शेष शब्द दाएं (अंदर की ओर) आता है। इनपुट `74 zone 19 calm 52 pure 31 ball` के Step 3 में दाएं से 4था तत्व कौन सा होगा?",
+    "options_en": [
+      "74",
+      "ball",
+      "calm",
+      "52"
+    ],
+    "options_hi": [
+      "74",
+      "ball",
+      "calm",
+      "52"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Step 1: `19 74 calm 52 pure 31 ball zone`. Step 2: `19 31 74 calm 52 ball pure zone`. Step 3: `19 31 52 74 ball calm pure zone`. 4th from right in Step 3 = `ball`.",
+    "explanation_hi": "Step 3: `19 31 52 74 ball calm pure zone` => दाएं से 4था तत्व `ball` है।",
+    "shortcut_en": "Step 1: `19 74 calm 52 pure 31 ball zone`. Step 2: `19 31 74 calm 52 ball pure zone`. Step 3: `19 31 52 74 ball calm pure zone`. 4th from ri",
+    "shortcut_hi": "Step 3: `19 31 52 74 ball calm pure zone` => दाएं से 4था तत्व `ball` है।",
+    "formula_text": "Simulate full array index",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "Critical Reasoning",
+    "topic_name": "Evaluate Assumption Digital Credit Underwriting",
+    "difficulty": "hard",
+    "question_en": "Statement: A FinTech startup announces, \"We approve MSME working-capital loans within 20 minutes purely using GST cash-flow APIs without physical property collateral.\" Which assumption is MOST essential?",
+    "question_hi": "कथन: एक फिनटेक कंपनी कहती है, \"हम बिना किसी भौतिक संपत्ति गिरवी के केवल GST कैश-फ्लो API द्वारा 20 मिनट में MSME ऋण स्वीकृत करते हैं।\" कौन सी पूर्वधारणा सर्वाधिक आवश्यक है?",
+    "options_en": [
+      "Physical collateral is illegal for MSME loans in India",
+      "All MSMEs turn a profit every single month",
+      "GST cash-flow data provides a sufficiently reliable indicator of MSME repayment capacity",
+      "Traditional banks approve loans in 10 minutes"
+    ],
+    "options_hi": [
+      "भारत में गिरवी रखना अवैध है",
+      "सभी MSME को हर माह लाभ होता है",
+      "GST कैश-फ्लो डेटा MSME की ऋण चुकाने की क्षमता का पर्याप्त विश्वसनीय संकेतक है",
+      "पारंपरिक बैंक 10 मिनट में ऋण देते हैं"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Relying \"purely\" on GST cash-flow APIs without collateral critically assumes GST cash-flow reliably signals creditworthiness/repayment capacity.",
+    "explanation_hi": "बिना गिरवी के केवल GST डेटा पर ऋण देने के लिए उसका भुगतान क्षमता का विश्वसनीय संकेतक होना आवश्यक है।",
+    "shortcut_en": "Relying \"purely\" on GST cash-flow APIs without collateral critically assumes GST cash-flow reliably signals creditworthiness/repayment capac",
+    "shortcut_hi": "बिना गिरवी के केवल GST डेटा पर ऋण देने के लिए उसका भुगतान क्षमता का विश्वसनीय संकेतक होना आवश्यक है।",
+    "formula_text": "Necessary premise bridging evidence -> action",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "Blood Relation DS",
+    "topic_name": "Two-Statement Gender Gap Check",
+    "difficulty": "hard",
+    "question_en": "How is `X` related to `Y`? (I) `Y` is the only son of `Z`, and `Z` is married to `X`. (II) `M` is the sister of `Y`, and `X` is the father of `M`.",
+    "question_hi": "`X` का `Y` से क्या संबंध है? (I) `Y`, `Z` का एकमात्र पुत्र है और `Z` का विवाह `X` से हुआ है। (II) `M`, `Y` की बहन है और `X`, `M` का पिता है।",
+    "options_en": [
+      "Statement II alone is sufficient (I alone leaves X's gender unknown)",
+      "Statement I alone is sufficient",
+      "Both I and II are needed",
+      "Even both together cannot answer"
+    ],
+    "options_hi": [
+      "केवल कथन II पर्याप्त है (I में X का लिंग अज्ञात है)",
+      "केवल I पर्याप्त है",
+      "I व II दोनों आवश्यक हैं",
+      "दोनों से उत्तर संभव नहीं"
+    ],
+    "correct_option": 0,
+    "explanation_en": "From Statement I, `X` could be Mother OR Father (`gender unknown`). Statement II states `X is father of M` (and `M` is `Y's sister`) -> `X is Father of Y` uniquely!",
+    "explanation_hi": "कथन I से X माता या पिता दोनों हो सकते हैं; केवल कथन II (`X, M का पिता है`) निश्चित संबंध देता है।",
+    "shortcut_en": "From Statement I, `X` could be Mother OR Father (`gender unknown`). Statement II states `X is father of M` (and `M` is `Y's sister`) -> `X i",
+    "shortcut_hi": "कथन I से X माता या पिता दोनों हो सकते हैं; केवल कथन II (`X, M का पिता है`) निश्चित संबंध देता है।",
+    "formula_text": "Never assume gender in I",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "Coded Direction Mains",
+    "topic_name": "Compound Distance With Turn Angle",
+    "difficulty": "hard",
+    "question_en": "Coded Rules (`k` meter modifier): `A %6 B` = A is `6m` West of B; `A $8 B` = A is `8m` North of B; `A #4 B` = A is `4m` East of B; `A @2 B` = A is `2m` South of B. Given `P %6 Q`, `Q $8 R`, `S #4 R`, find the shortest distance `PS`.",
+    "question_hi": "कूट: `%k`=पश्चिम, `$k`=उत्तर, `#k`=पूर्व, `@k`=दक्षिण। दिया है: `P %6 Q`, `Q $8 R`, `S #4 R`। `P` और `S` के बीच न्यूनतम दूरी क्या है?",
+    "options_en": [
+      "10 m",
+      "18 m",
+      "√164 m (2√41 m)",
+      "√100 m"
+    ],
+    "options_hi": [
+      "10 मी",
+      "18 मी",
+      "√164 मी (2√41 मी)",
+      "√100 मी"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Put `R=(0,0)`. `Q$8R -> Q=(0,8)`. `P%6Q -> P=(-6,8)`. `S#4R -> S=(4,0)`. Vector PS = `(4 - (-6), 0 - 8) = (10, -8)` -> √(10² + (-8)²) = √164 = 2√41 m.",
+    "explanation_hi": "R(0,0), Q(0,8), P(-6,8), S(4,0) => दूरी PS = √(10² + 8²) = √164 = 2√41 मी।",
+    "shortcut_en": "Put `R=(0,0)`. `Q$8R -> Q=(0,8)`. `P%6Q -> P=(-6,8)`. `S#4R -> S=(4,0)`. Vector PS = `(4 - (-6), 0 - 8) = (10, -8)` -> √(10² + (-8)²) = √164",
+    "shortcut_hi": "R(0,0), Q(0,8), P(-6,8), S(4,0) => दूरी PS = √(10² + 8²) = √164 = 2√41 मी।",
+    "formula_text": "Exact vector difference √(Δx²+Δy²)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "Critical Reasoning",
+    "topic_name": "Strengthen Policy Hypothesis RBI Pilot",
+    "difficulty": "hard",
+    "question_en": "Claim: Expanding offline CBDC (e-Rupee) capability to feature phones will double digital retail adoption in Tier-3/4 towns within 18 months. Which evidence STRENGTHENS this claim?",
+    "question_hi": "दावा: फीचर फोन में ऑफलाइन CBDC (e-Rupee) सुविधा जोड़ने से 18 माह में छोटे शहरों में डिजिटल खुदरा उपयोग दोगुना हो जाएगा। कौन सा तथ्य इसे मजबूत (Strengthen) करता है?",
+    "options_en": [
+      "Most Tier-1 city shoppers already use credit cards",
+      "Printing paper currency notes requires specialized security ink",
+      "In a 6-month rural pilot, offline feature-phone wallets achieved 2.3× higher transaction frequency than QR smartphone apps in low-connectivity zones",
+      "Smartphones prices fell 5% globally last quarter"
+    ],
+    "options_hi": [
+      "टियर-1 शहर के लोग क्रेडिट कार्ड प्रयोग करते हैं",
+      "कागजी नोट की छपाई में विशेष स्याही लगती है",
+      "6 माह के ग्रामीण पायलट में कम नेटवर्क क्षेत्रों में ऑफलाइन फीचर-फोन वॉलेट ने 2.3× अधिक लेनदेन दर्ज किए",
+      "स्मार्टफोन के दाम 5% गिरे"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Empirical pilot data showing 2.3× real transaction lift in low-connectivity zones directly supports the projected expansion claim.",
+    "explanation_hi": "कम नेटवर्क वाले क्षेत्रों में 2.3× वृद्धि का वास्तविक पायलट प्रमाण इस दावे को सीधे मजबूत करता है।",
+    "shortcut_en": "Empirical pilot data showing 2.3× real transaction lift in low-connectivity zones directly supports the projected expansion claim.",
+    "shortcut_hi": "कम नेटवर्क वाले क्षेत्रों में 2.3× वृद्धि का वास्तविक पायलट प्रमाण इस दावे को सीधे मजबूत करता है।",
+    "formula_text": "Empirical pilot evidence",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "Binary Coding",
+    "topic_name": "Binary Coded Decimal Symbol Substitution",
+    "difficulty": "hard",
+    "question_en": "In a binary code, `0` is written as `#` and `1` is written as `*`. Thus `2` (`10₂`) = `*#`, `5` (`101₂`) = `*#*`. What is the value of `(**#* + #*#*)` (`sum in decimal`)?",
+    "question_hi": "बाइनरी कूट में `0 = #` व `1 = *` है (जैसे 5 = `*#*`)। व्यंजक `(**#* + #*#*)` का दशमलव मान क्या होगा?",
+    "options_en": [
+      "18",
+      "15",
+      "20",
+      "16"
+    ],
+    "options_hi": [
+      "18",
+      "15",
+      "20",
+      "16"
+    ],
+    "correct_option": 0,
+    "explanation_en": "`**#*` = `1101₂` = 8 + 4 + 1 = 13; `#*#*` = `0101₂` = 4 + 1 = 5 -> 13 + 5 = 18.",
+    "explanation_hi": "1101₂ (13) + 0101₂ (5) = 18।",
+    "shortcut_en": "`**#*` = `1101₂` = 8 + 4 + 1 = 13; `#*#*` = `0101₂` = 4 + 1 = 5 -> 13 + 5 = 18.",
+    "shortcut_hi": "1101₂ (13) + 0101₂ (5) = 18।",
+    "formula_text": "Convert #->0, *->1 then parseInt(..., 2)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "Machine IO Complex",
+    "topic_name": "Two-Stage Word-Digit Transformation",
+    "difficulty": "hard",
+    "question_en": "Rule Step 1: Arrange all numbers in ASCENDING order and multiply each ODD number by `2` in Step 2 (even numbers divided by `2`). Input: `18 7 32 11 26`. What is the 3rd number from LEFT in Step 2?",
+    "question_hi": "नियम Step 1: संख्याओं को बढ़ते क्रम में रखें; Step 2: प्रत्येक विषम संख्या को `2` से गुणा व सम को `2` से भाग दें। इनपुट `18 7 32 11 26` के Step 2 में बाएं से 3री संख्या क्या होगी?",
+    "options_en": [
+      "14",
+      "9",
+      "22",
+      "13"
+    ],
+    "options_hi": [
+      "14",
+      "9",
+      "22",
+      "13"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Step 1 (asc): `7, 11, 18, 26, 32`. Step 2 (no re-sort): `14, 22, 9, 13, 16`. 3rd from left = 9.",
+    "explanation_hi": "Step 1: 7, 11, 18, 26, 32 -> Step 2: 14, 22, 9, 13, 16 => बाएं से 3री संख्या = 9।",
+    "shortcut_en": "Step 1 (asc): `7, 11, 18, 26, 32`. Step 2 (no re-sort): `14, 22, 9, 13, 16`. 3rd from left = 9.",
+    "shortcut_hi": "Step 1: 7, 11, 18, 26, 32 -> Step 2: 14, 22, 9, 13, 16 => बाएं से 3री संख्या = 9।",
+    "formula_text": "Apply sort first, transform second without resorting",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Input-Output, Coding & Critical Reasoning",
+    "chapter_name": "Critical Reasoning",
+    "topic_name": "Paradox Resolution Loan Approval vs Profit",
+    "difficulty": "hard",
+    "question_en": "Paradox: Bank M approved 30% MORE retail loans in FY25 than FY24, yet its total net interest income from retail loans FELL by 6%. Which statement BEST explains this paradox?",
+    "question_hi": "विरोधाभास: बैंक M ने FY25 में FY24 की तुलना में 30% अधिक खुदरा ऋण स्वीकृत किए, फिर भी शुद्ध ब्याज आय 6% घट गई। इसे कौन सा कथन सबसे अच्छी तरह समझाता है?",
+    "options_en": [
+      "The bank hired 200 new branch tellers in Mumbai",
+      "Borrowers submitted digital KYC instead of paper copies",
+      "The bank opened two new ATM kiosks at railway stations",
+      "A sharp shift toward smaller-ticket promotional zero-cost loans and compressed net interest spreads lowered average yield per loan"
+    ],
+    "options_hi": [
+      "बैंक ने मुंबई में 200 नए टेलर भर्ती किए",
+      "उधारकर्ताओं ने डिजिटल KYC जमा किया",
+      "बैंक ने रेलवे स्टेशनों पर दो नए ATM खोले",
+      "छोटे आकार के सस्ते/प्रोमोशनल ऋणों व कम ब्याज अंतर (Spread) के कारण प्रति ऋण औसत आय घट गई"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Count (volume +30%) can rise while total revenue (-6%) drops if average ticket size or net interest spread drops sharply.",
+    "explanation_hi": "ऋणों की संख्या बढ़ने पर भी यदि ऋण राशि छोटी व ब्याज मार्जिन कम हो, तो कुल ब्याज आय घट सकती है।",
+    "shortcut_en": "Count (volume +30%) can rise while total revenue (-6%) drops if average ticket size or net interest spread drops sharply.",
+    "shortcut_hi": "ऋणों की संख्या बढ़ने पर भी यदि ऋण राशि छोटी व ब्याज मार्जिन कम हो, तो कुल ब्याज आय घट सकती है।",
+    "formula_text": "Volume up + price/spread down resolves revenue drop",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ibps-po-prelims",
+      "sbi-po-prelims",
+      "ssc-cgl"
+    ]
+  }
+]
