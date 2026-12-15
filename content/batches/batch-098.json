@@ -1,0 +1,1752 @@
+[
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.C.A. — Artificial Intelligence",
+    "topic_name": "A-Star Heuristic Admissibility",
+    "difficulty": "easy",
+    "question_en": "In Artificial Intelligence informed graph search, the classic A* algorithm chooses the next node minimizing `f(n) = g(n) + h(n)`. When is A* guaranteed to find the OPTIMAL shortest path on a tree/graph?",
+    "question_hi": "कृत्रिम बुद्धिमत्ता (AI) के A* खोज एल्गोरिदम `f(n) = g(n) + h(n)` में इष्टतम न्यूनतम पथ की गारंटी किस ह्यूरिस्टिक शर्त पर मिलती है?",
+    "options_en": [
+      "When `h(n)` is Admissible (never overestimates the true minimum cost to reach the goal)",
+      "When `h(n) = infinity` everywhere",
+      "When `h(n)` picks purely random paths ignoring `g(n)`",
+      "When `g(n)` is always negative"
+    ],
+    "options_hi": [
+      "जब ह्यूरिस्टिक फलन `h(n)` स्वीकार्य (Admissible — वास्तविक शेष लागत से कभी अधिक अनुमान न लगाए) हो",
+      "जब `h(n) = अनंत` हो",
+      "यादृच्छिक पथ चुनने पर",
+      "ऋणात्मक लागत पर"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Notice when `h(n) = 0` everywhere, A* reduces cleanly to Dijkstra / Uniform-Cost Search.",
+    "explanation_hi": "स्वीकार्य ह्यूरिस्टिक (`h(n) <= h*(n)`) होने पर A* सदैव सर्वोत्तम (इष्टतम) समाधान खोजता है।",
+    "shortcut_en": "NEP Core: When `h(n)` is Admissible (never overestimates the true minimum cost to reach the goal).",
+    "shortcut_hi": "मुख्य बिंदु: जब ह्यूरिस्टिक फलन `h(n)` स्वीकार्य (Admissible — वास्तविक शेष लागत से कभी अधिक अनुमान न लगाए) हो।",
+    "formula_text": "B.C.A. — Artificial Intelligence — A-Star Heuristic Admissibility",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.C.A. — Artificial Intelligence",
+    "topic_name": "Turing Test Imitation Game 1950",
+    "difficulty": "easy",
+    "question_en": "Proposed by Alan Turing in his 1950 paper \"Computing Machinery and Intelligence\", what criterion does the Turing Test (Imitation Game) evaluate?",
+    "question_hi": "1950 में एलन ट्यूरिंग द्वारा प्रस्तावित \"ट्यूरिंग टेस्ट\" (Imitation Game) किसी मशीन में किस क्षमता का परीक्षण करता है?",
+    "options_en": [
+      "Whether a computer solves square roots faster than an abacus",
+      "Whether an unseen machine's natural-language responses are indistinguishable from a real human respondent by an interrogator",
+      "CPU silicon wafer melting temperature",
+      "Battery charging efficiency"
+    ],
+    "options_hi": [
+      "वर्गमूल गणना गति",
+      "क्या कोई मशीन पाठ-आधारित संवाद में मानव जैसी बुद्धिमानी दिखाकर परीक्षक को यह भ्रम दे सकती है कि वह मनुष्य से बात कर रहा है",
+      "सिलिकॉन गलनांक",
+      "बैटरी चार्जिंग दक्षता"
+    ],
+    "correct_option": 1,
+    "explanation_en": "While LLMs pass conversational Turing style checks easily, debates like John Searle's \"Chinese Room\" challenge genuine conscious understanding.",
+    "explanation_hi": "ट्यूरिंग टेस्ट भाषा-संवाद में मशीन के मानव-समान बुद्धिमान व्यवहार का मूल्यांकन करता है।",
+    "shortcut_en": "NEP Core: Whether an unseen machine's natural-language responses are indistinguishable from a real human respondent by an interrogator.",
+    "shortcut_hi": "मुख्य बिंदु: क्या कोई मशीन पाठ-आधारित संवाद में मानव जैसी बुद्धिमानी दिखाकर परीक्षक को यह भ्रम दे सकती है कि वह मनुष्य से बात कर रहा है।",
+    "formula_text": "B.C.A. — Artificial Intelligence — Turing Test Imitation Game 1950",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.C.A. — Data Mining",
+    "topic_name": "Supervised vs Unsupervised K-Means",
+    "difficulty": "easy",
+    "question_en": "Grouping 10,000 unlabelled e-commerce shoppers into 5 natural customer segments based solely on purchase similarity using `K-Means Clustering` exemplifies:",
+    "question_hi": "बिना किसी पूर्व-निर्धारित लेबल के केवल खरीद समानता के आधार पर 10,000 ग्राहकों को `K-Means क्लस्टरिंग` द्वारा 5 समूहों में बांटना किस श्रेणी की मशीन लर्निंग है?",
+    "options_en": [
+      "Supervised Classification (Decision Trees / SVM)",
+      "Unsupervised Learning",
+      "Reinforcement Q-Learning strictly",
+      "Manual SQL backup"
+    ],
+    "options_hi": [
+      "पर्यवेक्षित वर्गीकरण",
+      "अपर्यवेक्षित अधिगम (Unsupervised Learning)",
+      "रीइन्फोर्समेंट लर्निंग",
+      "मैनुअल SQL बैकअप"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Labeled training targets (`y`) = Supervised (Classification/Regression); unlabeled pattern discovery (Clustering/Apriori Association) = Unsupervised.",
+    "explanation_hi": "बिना लेबल वाले डेटा में छिपे पैटर्न या क्लस्टर (जैसे K-Means, Apriori) खोजना Unsupervised Learning कहलाता है।",
+    "shortcut_en": "NEP Core: Unsupervised Learning.",
+    "shortcut_hi": "मुख्य बिंदु: अपर्यवेक्षित अधिगम (Unsupervised Learning)।",
+    "formula_text": "B.C.A. — Data Mining — Supervised vs Unsupervised K-Means",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.C.A. — Data Warehousing",
+    "topic_name": "OLTP vs OLAP Warehouse Purpose",
+    "difficulty": "easy",
+    "question_en": "Compare an operational relational `OLTP` banking database versus a historical enterprise Data Warehouse `OLAP` system:",
+    "question_hi": "परिचालन संबंधी लेनदेन डेटाबेस `OLTP` और ऐतिहासिक डेटा वेयरहाउस विश्लेषण प्रणाली `OLAP` के बीच मुख्य अंतर क्या है?",
+    "options_en": [
+      "OLTP forbids adding new customer rows forever",
+      "OLAP crashes whenever a SELECT query runs",
+      "Both execute only on local calculator ROMs",
+      "OLTP handles fast daily read/write normalized transactions (ATM/UPI); OLAP runs complex multi-dimensional analytical queries over historical star/snowflake schemas"
+    ],
+    "options_hi": [
+      "OLTP में नया डेटा नहीं जुड़ता",
+      "OLAP SELECT रोकता है",
+      "दोनों कैलकुलेटर में चलते हैं",
+      "OLTP तेज़ दैनिक लेनदेन (ATM/UPI — INSERT/UPDATE) संभालता है; OLAP ऐतिहासिक विशाल डेटा पर जटिल बहु-आयामी विश्लेषणात्मक (SELECT) क्वेरी चलाता है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Bill Inmon defined a Data Warehouse as Subject-oriented, Integrated, Time-variant, and Non-volatile.",
+    "explanation_hi": "OLTP दैनिक तीव्र लेनदेन (सामान्यीकृत तालिकाएं) और OLAP ऐतिहासिक डेटा विश्लेषण (स्टार/स्नोफ्लेक स्कीमा) के लिए प्रयुक्त होता है।",
+    "shortcut_en": "NEP Core: OLTP handles fast daily read/write normalized transactions (ATM/UPI); OLAP runs complex multi-dimensional analytical queries over historical star/snowflake schemas.",
+    "shortcut_hi": "मुख्य बिंदु: OLTP तेज़ दैनिक लेनदेन (ATM/UPI — INSERT/UPDATE) संभालता है; OLAP ऐतिहासिक विशाल डेटा पर जटिल बहु-आयामी विश्लेषणात्मक (SELECT) क्वेरी चलाता है।",
+    "formula_text": "B.C.A. — Data Warehousing — OLTP vs OLAP Warehouse Purpose",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.C.A. — Cloud Computing",
+    "topic_name": "NIST Five Cloud Characteristics Elasticity",
+    "difficulty": "easy",
+    "question_en": "When a mock-exam web platform automatically spins up 20 extra cloud servers during Sunday 10 AM Live Test traffic and gracefully scales back down at noon (\"pay-as-you-go\"), which core NIST Cloud trait is acting?",
+    "question_hi": "जब कोई परीक्षा पोर्टल रविवार सुबह लाइव टेस्ट के भारी ट्रैफिक में स्वतः 20 अतिरिक्त क्लाउड सर्वर जोड़ लेता है और दोपहर में कम कर देता है, तो क्लाउड का यह प्रमुख गुण क्या कहलाता है?",
+    "options_en": [
+      "Rapid Elasticity (Auto-scaling) and Measured Service",
+      "Manual Hard-Drive Shipping",
+      "Rigid Single-Rack Stagnation",
+      "Offline Tape Archiving"
+    ],
+    "options_hi": [
+      "त्वरित लोचशीलता (Rapid Elasticity) और मापित सेवा (Measured Service)",
+      "हार्ड-ड्राइव डाक से भेजना",
+      "कठोर एकल-सर्वर स्थिरता",
+      "ऑफलाइन टेप संग्रह"
+    ],
+    "correct_option": 0,
+    "explanation_en": "NIST 5 essential cloud characteristics: On-demand self-service, Broad network access, Resource pooling, Rapid elasticity, Measured service.",
+    "explanation_hi": "आवश्यकतानुसार संसाधनों को तुरंत बढ़ाना या घटाना क्लाउड की \"त्वरित लोचशीलता\" (Rapid Elasticity) कहलाता है।",
+    "shortcut_en": "NEP Core: Rapid Elasticity (Auto-scaling) and Measured Service.",
+    "shortcut_hi": "मुख्य बिंदु: त्वरित लोचशीलता (Rapid Elasticity) और मापित सेवा (Measured Service)।",
+    "formula_text": "B.C.A. — Cloud Computing — NIST Five Cloud Characteristics Elasticity",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.C.A. — MIS",
+    "topic_name": "TPS vs MIS vs DSS Management Pyramid",
+    "difficulty": "easy",
+    "question_en": "Across the organizational management pyramid (Operational -> Middle Management -> Top Strategic), match TPS, MIS, and DSS cleanly:",
+    "question_hi": "प्रबंधन सूचना प्रणाली (MIS) पदानुक्रम में TPS, MIS और DSS क्रमशः किस प्रबंधन स्तर की सहायता करते हैं?",
+    "options_en": [
+      "TPS only makes CEO 10-year vision speeches",
+      "DSS replaces keyboard hardware drivers",
+      "TPS: Daily Operational transactions; MIS: Middle-manager structured weekly/monthly summary reports; DSS: Semi-structured analytical \"What-if\" strategic decisions",
+      "MIS handles strictly coffee machine maintenance"
+    ],
+    "options_hi": [
+      "TPS केवल CEO भाषण बनाता है",
+      "DSS कीबोर्ड ड्राइवर है",
+      "TPS: दैनिक परिचालन लेनदेन; MIS: मध्य-प्रबंधन हेतु नियमित सारांश रिपोर्ट; DSS: अर्ध-संरचित रणनीतिक \"What-if\" निर्णय सहायता",
+      "MIS कॉफी मशीन देखता है"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Executive Support Systems (ESS) sit right at the apex aggregating external market trends and dashboards for C-suite executives.",
+    "explanation_hi": "TPS दैनिक कार्य, MIS मध्य-स्तरीय नियमित रिपोर्टिंग और DSS/ESS उच्च प्रबंधन के जटिल निर्णयों को आधार देते हैं।",
+    "shortcut_en": "NEP Core: TPS: Daily Operational transactions; MIS: Middle-manager structured weekly/monthly summary reports; DSS: Semi-structured analytical \"What-if\" strategic decisions.",
+    "shortcut_hi": "मुख्य बिंदु: TPS: दैनिक परिचालन लेनदेन; MIS: मध्य-प्रबंधन हेतु नियमित सारांश रिपोर्ट; DSS: अर्ध-संरचित रणनीतिक \"What-if\" निर्णय सहायता।",
+    "formula_text": "B.C.A. — MIS — TPS vs MIS vs DSS Management Pyramid",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.Com. — Income Tax",
+    "topic_name": "Five Heads of Income Tax Act 1961",
+    "difficulty": "easy",
+    "question_en": "Under Section 14 of the Indian Income Tax Act, 1961, EVERY taxable earning is classified cleanly under which FIVE statutory Heads of Income?",
+    "question_hi": "भारतीय आयकर अधिनियम, 1961 की धारा 14 के अंतर्गत किसी व्यक्ति की संपूर्ण कर-योग्य आय को किन पाँच वैधानिक शीर्षकों में वर्गीकृत किया जाता है?",
+    "options_en": [
+      "Wages, Pocket Money, Gifts Only, Lottery Only, Loans",
+      "Salaries, House Property, Profits/Gains of Business or Profession (PGBP), Capital Gains, and Other Sources",
+      "GST, Excise, Customs, Stamp Duty, Road Tax",
+      "Shares, Crypto, Gold, Silver, Coins"
+    ],
+    "options_hi": [
+      "मजदूरी व पॉकेट मनी",
+      "वेतन (Salaries), गृह संपत्ति से आय, व्यापार/पेशा से लाभ (PGBP), पूंजीगत लाभ (Capital Gains), और अन्य स्रोतों से आय",
+      "GST व सीमा शुल्क",
+      "केवल शेयर व सोना"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Note carefully: Agricultural income (`Sec 10(1)`) is generally exempt from central tax (integrated partially solely for rate slab above ₹5,000 when non-agri income exceeds exemption).",
+    "explanation_hi": "आयकर की धारा 14 के 5 शीर्षक: वेतन, गृह संपत्ति, व्यापार/पेशा, पूंजीगत लाभ और अन्य स्रोत (ब्याज, लाभांश आदि)।",
+    "shortcut_en": "NEP Core: Salaries, House Property, Profits/Gains of Business or Profession (PGBP), Capital Gains, and Other Sources.",
+    "shortcut_hi": "मुख्य बिंदु: वेतन (Salaries), गृह संपत्ति से आय, व्यापार/पेशा से लाभ (PGBP), पूंजीगत लाभ (Capital Gains), और अन्य स्रोतों से आय।",
+    "formula_text": "B.Com. — Income Tax — Five Heads of Income Tax Act 1961",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.Com. — Income Tax",
+    "topic_name": "Assessment Year vs Previous Year Sec 2-3",
+    "difficulty": "easy",
+    "question_en": "Under the Income Tax Act, 1961, income earned during Financial Year `1 April 2025 – 31 March 2026` is termed the **Previous Year**, and gets assessed and taxed in which **Assessment Year**?",
+    "question_hi": "आयकर अधिनियम, 1961 के अनुसार वित्तीय वर्ष `1 अप्रैल 2025 – 31 मार्च 2026` में अर्जित आय किस वर्ष का \"गत वर्ष\" (Previous Year) मानी जाती है तथा इसका \"निर्धारण वर्ष\" (Assessment Year) क्या होगा?",
+    "options_en": [
+      "Previous Year 2024–25; Assessment Year 2025–26",
+      "Assessment Year 2025–26 simultaneously",
+      "Previous Year 2025–26; Assessment Year 2026–27",
+      "Previous Year 2026–27; Assessment Year 2025–26"
+    ],
+    "options_hi": [
+      "2024–25 और 2025–26",
+      "दोनों 2025–26",
+      "गत वर्ष 2025–26; कर निर्धारण वर्ष 2026–27",
+      "उल्टा 2026–27 और 2025–26"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Tax is calculated in the Assessment Year immediately following the Previous Year when the income was actually earned (exception: leaving India / shipping non-residents).",
+    "explanation_hi": "जिस वित्तीय वर्ष में आय कमाई जाती है वह \"गत वर्ष\" (PY) और ठीक अगले 12 महीने जब कर का आकलन होता है वह \"निर्धारण वर्ष\" (AY) कहलाता है।",
+    "shortcut_en": "NEP Core: Previous Year 2025–26; Assessment Year 2026–27.",
+    "shortcut_hi": "मुख्य बिंदु: गत वर्ष 2025–26; कर निर्धारण वर्ष 2026–27।",
+    "formula_text": "B.Com. — Income Tax — Assessment Year vs Previous Year Sec 2-3",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.Com. — Digital Marketing",
+    "topic_name": "SEO Organic vs PPC Paid SEM Search",
+    "difficulty": "easy",
+    "question_en": "In modern Digital Marketing, what separates Search Engine Optimization (`SEO`) from Pay-Per-Click (`PPC`) Search Advertising?",
+    "question_hi": "डिजिटल मार्केटिंग में सर्च इंजन ऑप्टिमाइजेशन (`SEO`) और पे-पर-क्लिक (`PPC`) विज्ञापन के बीच मुख्य अंतर क्या है?",
+    "options_en": [
+      "SEO earns FREE organic Google rankings via quality content/links/speed; PPC pays advertisers a bid fee ONLY each time a user clicks the sponsored ad",
+      "SEO charges ₹500 per mouse hover automatically",
+      "PPC deletes website pages permanently after 1 click",
+      "Both work strictly offline on paper newspapers"
+    ],
+    "options_hi": [
+      "SEO उच्च गुणवत्ता सामग्री व तकनीकी सुधार से निःशुल्क जैविक (Organic) रैंकिंग दिलाता है; PPC में विज्ञापन पर हर क्लिक के लिए भुगतान होता है",
+      "SEO प्रति माउस होवर ₹500 लेता है",
+      "PPC पेज मिटाता है",
+      "दोनों कागज पर चलते हैं"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Conversion Rate Optimization (CRO), Email funnels, and Content Marketing work synergistically alongside SEO/SEM.",
+    "explanation_hi": "SEO दीर्घकालिक निःशुल्क ऑर्गेनिक ट्रैफिक लाता है, जबकि PPC/Google Ads में प्रति क्लिक बोली (Bid) पर तुरंत शीर्ष विज्ञापन दिखता है।",
+    "shortcut_en": "NEP Core: SEO earns FREE organic Google rankings via quality content/links/speed; PPC pays advertisers a bid fee ONLY each time a user clicks the sponsored ad.",
+    "shortcut_hi": "मुख्य बिंदु: SEO उच्च गुणवत्ता सामग्री व तकनीकी सुधार से निःशुल्क जैविक (Organic) रैंकिंग दिलाता है; PPC में विज्ञापन पर हर क्लिक के लिए भुगतान होता है।",
+    "formula_text": "B.Com. — Digital Marketing — SEO Organic vs PPC Paid SEM Search",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.Com. — Auditing",
+    "topic_name": "Vouching Is Backbone of Auditing",
+    "difficulty": "easy",
+    "question_en": "Often called the \"Backbone of Auditing\", what does \"Vouching\" require a Chartered Accountant Auditor to perform?",
+    "question_hi": "\"अंकेक्षण की रीढ़\" (Backbone of Auditing) कहे जाने वाले \"प्रमाणन\" (Vouching) में लेखा परीक्षक मुख्यतः क्या जांचता है?",
+    "options_en": [
+      "Repainting office furniture before AGM",
+      "Verifying ONLY factory machinery physically (which is Verification!)",
+      "Copying ledger balances blindly without bills",
+      "Examining original documentary evidence (invoices, cash receipts, bank statements, vouchers) supporting every accounting journal entry"
+    ],
+    "options_hi": [
+      "कार्यालय रंगवाना",
+      "केवल मशीन का भौतिक सत्यापन (जो Verification है)",
+      "बिना बिल नकल",
+      "लेखा पुस्तकों में दर्ज प्रत्येक प्रविष्टि की सत्यता, प्रामाणिकता व प्राधिकार की पुष्टि मूल दस्तावेजों (बिल, रसीद, वाउचर) से करना"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Key Audit contrast: **Vouching** tests transaction authenticity/authorization (cash/revenue); **Verification** confirms physical existence, ownership & valuation of Balance Sheet Assets/Liabilities.",
+    "explanation_hi": "प्रमाणन (Vouching) वाउचरों द्वारा प्रविष्टियों की जांच है, जबकि सत्यापन (Verification) बैलेंस शीट की संपत्तियों के अस्तित्व व स्वामित्व की जांच है।",
+    "shortcut_en": "NEP Core: Examining original documentary evidence (invoices, cash receipts, bank statements, vouchers) supporting every accounting journal entry.",
+    "shortcut_hi": "मुख्य बिंदु: लेखा पुस्तकों में दर्ज प्रत्येक प्रविष्टि की सत्यता, प्रामाणिकता व प्राधिकार की पुष्टि मूल दस्तावेजों (बिल, रसीद, वाउचर) से करना।",
+    "formula_text": "B.Com. — Auditing — Vouching Is Backbone of Auditing",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.B.A. — Consumer Behaviour",
+    "topic_name": "Maslow Hierarchy Needs Order",
+    "difficulty": "easy",
+    "question_en": "Widely applied in both Organizational Behaviour (OB) and Consumer Motivation, arrange Abraham Maslow's 5-tier Hierarchy of Human Needs from lowest base to apex:",
+    "question_hi": "संगठनात्मक व्यवहार (OB) व उपभोक्ता अभिप्रेरणा में प्रयुक्त अब्राहम मैस्लो के आवश्यकता पदानुक्रम के 5 स्तरों को आधार से शीर्ष के सही क्रम में सजाइए:",
+    "options_en": [
+      "Self-Actualization -> Safety -> Physiological -> Esteem -> Social",
+      "Esteem -> Social -> Self-Actualization -> Safety -> Physiological",
+      "Physiological -> Safety -> Social/Belonging -> Esteem -> Self-Actualization",
+      "Safety -> Physiological -> Esteem -> Social -> Wealth"
+    ],
+    "options_hi": [
+      "आत्म-सिद्धि से शुरू",
+      "सम्मान से शुरू",
+      "शारीरिक (Physiological) -> सुरक्षा (Safety) -> सामाजिक (Social) -> सम्मान (Esteem) -> आत्म-सिद्धि (Self-Actualization)",
+      "सुरक्षा से शुरू"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Lower-order deficiency needs (Physiological, Safety) precede growth needs peaking at Self-Actualization.",
+    "explanation_hi": "मैस्लो का क्रम: 1. शारीरिक, 2. सुरक्षा, 3. सामाजिक (स्नेह/जुड़ाव), 4. आत्म-सम्मान, 5. आत्म-सिद्धि।",
+    "shortcut_en": "NEP Core: Physiological -> Safety -> Social/Belonging -> Esteem -> Self-Actualization.",
+    "shortcut_hi": "मुख्य बिंदु: शारीरिक (Physiological) -> सुरक्षा (Safety) -> सामाजिक (Social) -> सम्मान (Esteem) -> आत्म-सिद्धि (Self-Actualization)।",
+    "formula_text": "B.B.A. — Consumer Behaviour — Maslow Hierarchy Needs Order",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.B.A. — Business Communication",
+    "topic_name": "Grapevine Informal Communication Speed",
+    "difficulty": "easy",
+    "question_en": "Within corporate organizations, informal social networks transmitting rapid rumors, sentiments, and unscheduled updates across departments without rigid hierarchy lines are called:",
+    "question_hi": "किसी संगठन में औपचारिक पदानुक्रम की रेखाओं के बिना कर्मचारियों के बीच तेजी से सूचना व अफवाहें फैलाने वाले अनौपचारिक नेटवर्क को क्या कहा जाता है?",
+    "options_en": [
+      "Grapevine communication",
+      "Downward statutory memorandum",
+      "Written legal affidavit",
+      "Vertical audit notice"
+    ],
+    "options_hi": [
+      "अंगूरलता / ग्रेपवाइन संचार (Grapevine)",
+      "ऊपर से नीचे वैधानिक आदेश",
+      "लिखित हलफनामा",
+      "ऑडिट नोटिस"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Keith Davis identified 4 Grapevine chains: Single Strand, Gossip, Probability, and Cluster (most common in offices).",
+    "explanation_hi": "ग्रेपवाइन अनौपचारिक संचार बहुत तेज व लचीला होता है (क्लस्टर व गॉसिप शृंखला प्रमुख हैं), हालांकि इसमें अफवाहों की संभावना रहती है।",
+    "shortcut_en": "NEP Core: Grapevine communication.",
+    "shortcut_hi": "मुख्य बिंदु: अंगूरलता / ग्रेपवाइन संचार (Grapevine)।",
+    "formula_text": "B.B.A. — Business Communication — Grapevine Informal Communication Speed",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.B.A. — Project Management",
+    "topic_name": "Gantt Chart Horizontal Bar Timeline",
+    "difficulty": "easy",
+    "question_en": "Invented around 1910s by Henry Gantt and embedded inside Jira/MS Project, a \"Gantt Chart\" visually displays project execution using:",
+    "question_hi": "हेनरी गैंट द्वारा विकसित प्रसिद्ध \"गैंट चार्ट\" (Gantt Chart) किसी परियोजना की समय-सारणी को किस रूप में प्रदर्शित करता है?",
+    "options_en": [
+      "Pie slices showing bank tax rates",
+      "Random scattered 3D spheres",
+      "Only raw SQL tables with zero timeline",
+      "Horizontal bars along a calendar timeline showing each task's start date, duration, end date, and overlaps"
+    ],
+    "options_hi": [
+      "कर दरों का पाई चार्ट",
+      "3D गोले",
+      "केवल SQL सारणी",
+      "कैलेंडर समय-रेखा के अनुदिश क्षैतिज पट्टियाँ (Bars) जो प्रत्येक कार्य के प्रारंभ, अवधि, समापन और समकालिकता को दर्शाती हैं"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Gantt charts complement PERT/CPM network diagrams when tracking real schedule milestones.",
+    "explanation_hi": "गैंट चार्ट समय अक्ष के सामने क्षैतिज बार द्वारा परियोजना के कार्यों की प्रगति व अवधि का सरल दृश्य दिखाता है।",
+    "shortcut_en": "NEP Core: Horizontal bars along a calendar timeline showing each task's start date, duration, end date, and overlaps.",
+    "shortcut_hi": "मुख्य बिंदु: कैलेंडर समय-रेखा के अनुदिश क्षैतिज पट्टियाँ (Bars) जो प्रत्येक कार्य के प्रारंभ, अवधि, समापन और समकालिकता को दर्शाती हैं।",
+    "formula_text": "B.B.A. — Project Management — Gantt Chart Horizontal Bar Timeline",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.B.A. — Corporate Governance",
+    "topic_name": "Independent Directors Board Watchdog",
+    "difficulty": "easy",
+    "question_en": "Under Section 149 of the Companies Act, 2013 & SEBI LODR norms, why are \"Independent Directors\" mandated on listed company Boards?",
+    "question_hi": "कंपनी अधिनियम, 2013 की धारा 149 व SEBI मानकों के अंतर्गत सूचीबद्ध कंपनियों के निदेशक मंडल में \"स्वतंत्र निदेशकों\" (Independent Directors) की अनिवार्य नियुक्ति क्यों की जाती है?",
+    "options_en": [
+      "To hold 90% controlling promoter shares privately",
+      "To bring unbiased, conflict-free oversight protecting minority shareholders, audit integrity, and ethical corporate governance against promoter dominance",
+      "To eliminate Audit Committees permanently",
+      "To guarantee stock price rises 500% yearly"
+    ],
+    "options_hi": [
+      "90% प्रवर्तक शेयर रखने हेतु",
+      "अल्पसंख्यक शेयरधारकों के हितों की रक्षा, निष्पक्ष ऑडिट निगरानी और प्रवर्तकों के मनमाने फैसलों पर पारदर्शी नैतिक अंकुश लगाने हेतु",
+      "ऑडिट समिति समाप्त करने हेतु",
+      "शेयर गारंटी हेतु"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Listed companies must maintain at least 1/3rd Independent Directors (and 1/2 if Chairperson is an Executive Promoter).",
+    "explanation_hi": "स्वतंत्र निदेशकों का कंपनी या प्रवर्तकों से कोई आर्थिक हित नहीं जुड़ा होता, जिससे वे बोर्ड में निष्पक्ष व पारदर्शी निगरानी सुनिश्चित करते हैं।",
+    "shortcut_en": "NEP Core: To bring unbiased, conflict-free oversight protecting minority shareholders, audit integrity, and ethical corporate governance against promoter dominance.",
+    "shortcut_hi": "मुख्य बिंदु: अल्पसंख्यक शेयरधारकों के हितों की रक्षा, निष्पक्ष ऑडिट निगरानी और प्रवर्तकों के मनमाने फैसलों पर पारदर्शी नैतिक अंकुश लगाने हेतु।",
+    "formula_text": "B.B.A. — Corporate Governance — Independent Directors Board Watchdog",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.B.A. — Research Methodology",
+    "topic_name": "Primary vs Secondary Research Data",
+    "difficulty": "easy",
+    "question_en": "Collecting fresh shopper opinions firsthand via an original questionnaire survey versus analyzing published RBI Annual Reports / Census 2011 tables exemplify respectively:",
+    "question_hi": "मूल प्रश्नावली सर्वेक्षण द्वारा ग्राहकों से पहली बार ताज़ा राय एकत्र करना बनाम पहले से प्रकाशित RBI वार्षिक रिपोर्ट/जनगणना आंकड़ों का विश्लेषण करना क्रमशः क्या हैं?",
+    "options_en": [
+      "Qualitative Prose and Binary Bitstream",
+      "Biased Rumor and Null Variance",
+      "Primary Data and Secondary Data",
+      "Tertiary Index and Predictive Error"
+    ],
+    "options_hi": [
+      "केवल गद्य व बाइनरी",
+      "पक्षपाती अफवाह",
+      "प्राथमिक डेटा (Primary) और द्वितीयक डेटा (Secondary)",
+      "तृतीयक त्रुटि"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Primary data matches exact research hypotheses directly (slower/costlier); secondary data speeds exploratory baseline framing.",
+    "explanation_hi": "पहली बार शोधकर्ता द्वारा स्वयं एकत्र मूल डेटा = प्राथमिक डेटा; पहले से संकलित-प्रकाशित स्रोतों का उपयोग = द्वितीयक डेटा।",
+    "shortcut_en": "NEP Core: Primary Data and Secondary Data.",
+    "shortcut_hi": "मुख्य बिंदु: प्राथमिक डेटा (Primary) और द्वितीयक डेटा (Secondary)।",
+    "formula_text": "B.B.A. — Research Methodology — Primary vs Secondary Research Data",
+    "est_time_sec": 30,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.C.A. — Data Mining",
+    "topic_name": "Association Rule Support & Confidence",
+    "difficulty": "moderate",
+    "question_en": "In Market Basket Apriori mining across `1,000` grocery bills: `Bread` appears in `400` bills, `Butter` in `300` bills, and BOTH `{Bread, Butter}` appear together in `200` bills. Calculate exact `Support` and `Confidence` for rule `{Bread} -> {Butter}`.",
+    "question_hi": "1,000 किराना बिलों के मार्केट बास्केट विश्लेषण में `Bread` 400 बिलों में व `Bread और Butter` दोनों एक साथ 200 बिलों में हैं। नियम `{Bread} -> {Butter}` का `Support` और `Confidence` क्रमशः क्या होगा?",
+    "options_en": [
+      "Support = 20%; Confidence = 50%",
+      "Support = 50%; Confidence = 20%",
+      "Support = 40%; Confidence = 30%",
+      "Support = 20%; Confidence = 66.7%"
+    ],
+    "options_hi": [
+      "सपोर्ट = 20%; कॉन्फिडेंस = 50%",
+      "50% और 20%",
+      "40% और 30%",
+      "20% और 66.7%"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Support(Bread ∪ Butter) = 200/1,000 = 20%. Confidence(Bread -> Butter) = 200 / SupportCount(Bread = 400) = 200/400 = 50%!",
+    "explanation_hi": "Support = 200/1000 = 20%; Confidence = P(Butter|Bread) = 200/400 = 50%।",
+    "shortcut_en": "NEP Core: Support = 20%; Confidence = 50%.",
+    "shortcut_hi": "मुख्य बिंदु: सपोर्ट = 20%; कॉन्फिडेंस = 50%।",
+    "formula_text": "B.C.A. — Data Mining — Association Rule Support & Confidence",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.C.A. — Machine Learning",
+    "topic_name": "Confusion Matrix Precision & Recall",
+    "difficulty": "moderate",
+    "question_en": "A spam classifier evaluates 100 emails giving `TP = 40` (spam caught), `FP = 10` (normal marked spam), `FN = 10` (spam missed), and `TN = 40`. Calculate exact `Precision` and `Accuracy`.",
+    "question_hi": "एक स्पैम मॉडल पर `TP = 40`, `FP = 10`, `FN = 10`, `TN = 40` प्राप्त हुए। मॉडल की `Precision` और `Accuracy` क्रमशः ज्ञात कीजिए।",
+    "options_en": [
+      "Precision = 90%; Accuracy = 75%",
+      "Precision = 50%; Accuracy = 80%",
+      "Precision = 80%; Accuracy = 90%",
+      "Precision = 80%; Accuracy = 80%"
+    ],
+    "options_hi": [
+      "90% और 75%",
+      "50% और 80%",
+      "80% और 90%",
+      "प्रिसिजन = 80%; एक्यूरेसी = 80%"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Precision = TP/(TP+FP) = 40/(40+10) = 40/50 = 80%. Accuracy = (TP+TN)/100 = (40+40)/100 = 80%.",
+    "explanation_hi": "Precision = 40/(40+10) = 80%; Accuracy = (40+40)/100 = 80%।",
+    "shortcut_en": "NEP Core: Precision = 80%; Accuracy = 80%.",
+    "shortcut_hi": "मुख्य बिंदु: प्रिसिजन = 80%; एक्यूरेसी = 80%।",
+    "formula_text": "B.C.A. — Machine Learning — Confusion Matrix Precision & Recall",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.C.A. — Cloud Computing",
+    "topic_name": "SaaS Multi-Tenant Database Isolation",
+    "difficulty": "moderate",
+    "question_en": "Why do cloud SaaS vendors (Salesforce, ReeMock institutional tenants) build Multi-Tenant Cloud Architecture rather than provisioning dedicated separate servers per small school?",
+    "question_hi": "क्लाउड SaaS प्रदाता प्रत्येक छोटे ग्राहक के लिए अलग भौतिक सर्वर लगाने के बजाय \"मल्टी-टेनेंट आर्किटेक्चर\" (Multi-Tenant Architecture) क्यों अपनाते हैं?",
+    "options_en": [
+      "Shares compute/app infrastructure efficiently across tenants with logical data isolation (`tenant_id`), slashing unit cost and pushing instant single-version updates",
+      "Allows every customer to read everyone else's private bank passwords openly",
+      "Forces buying 1,000 idle bare-metal CPUs per customer",
+      "Prohibits TLS login tokens"
+    ],
+    "options_hi": [
+      "साझा कंप्यूट व सिंगल-कोड अवसंरचना पर तार्किक डेटा अलगाव (`tenant_id`) के साथ कई ग्राहकों को सेवा देकर लागत बहुत कम और अपडेट तुरंत हो जाते हैं",
+      "सभी एक-दूसरे का डेटा पढ़ सकते हैं",
+      "प्रति ग्राहक 1000 खाली CPU",
+      "TLS लॉगिन पर रोक"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Multi-tenancy maximizes hardware resource pooling (NIST trait) while enforcing tenant isolation at database Row-Level Security.",
+    "explanation_hi": "मल्टी-टेनेंसी साझा संसाधनों पर सुरक्षित डेटा पृथक्करण (`RLS`) द्वारा कम लागत और आसान स्केलेबिलिटी देती है।",
+    "shortcut_en": "NEP Core: Shares compute/app infrastructure efficiently across tenants with logical data isolation (`tenant_id`), slashing unit cost and pushing instant single-version updates.",
+    "shortcut_hi": "मुख्य बिंदु: साझा कंप्यूट व सिंगल-कोड अवसंरचना पर तार्किक डेटा अलगाव (`tenant_id`) के साथ कई ग्राहकों को सेवा देकर लागत बहुत कम और अपडेट तुरंत हो जाते हैं।",
+    "formula_text": "B.C.A. — Cloud Computing — SaaS Multi-Tenant Database Isolation",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.C.A. — Artificial Intelligence",
+    "topic_name": "Minimax Alpha-Beta Pruning Role",
+    "difficulty": "moderate",
+    "question_en": "In two-player adversarial game trees (Chess/Tic-Tac-Toe), what exact optimization does `Alpha-Beta Pruning` achieve when added on top of standard Minimax search?",
+    "question_hi": "शतरंज जैसे दो-खिलाड़ी प्रतिकूल गेम-ट्री में मानक मिनिमैक्स (Minimax) खोज के ऊपर `अल्फा-बीटा प्रूनिंग` (Alpha-Beta Pruning) क्या सटीक लाभ प्रदान करती है?",
+    "options_en": [
+      "Randomly flips coins to save time at the cost of optimal play",
+      "Prunes branches guaranteed not to affect the final Minimax choice, cutting search depth time sharply while returning the EXACT SAME optimal move",
+      "Doubles memory consumption exponentially",
+      "Works only in single-player Sudoku"
+    ],
+    "options_hi": [
+      "सिक्का उछालकर गलत चाल चलता है",
+      "अनावश्यक शाखाओं की छंटाई कर देती है जो अंतिम निर्णय को प्रभावित नहीं कर सकतीं — बिना सटीकता खोए ठीक वही इष्टतम चाल बहुत तेजी से खोजती है",
+      "मेमोरी दोगुनी करता है",
+      "केवल एकल सुडोकु में चलता है"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Optimal move ordering boosts Alpha-Beta pruning effectiveness from `O(b^d)` toward `O(b^(d/2))`, letting engines search nearly twice as deep.",
+    "explanation_hi": "अल्फा-बीटा प्रूनिंग बिना अंतिम उत्तर बदले अप्रासंगिक उप-वृक्षों को काटकर लगभग दोगुनी गहराई तक खोज संभव बनाती है।",
+    "shortcut_en": "NEP Core: Prunes branches guaranteed not to affect the final Minimax choice, cutting search depth time sharply while returning the EXACT SAME optimal move.",
+    "shortcut_hi": "मुख्य बिंदु: अनावश्यक शाखाओं की छंटाई कर देती है जो अंतिम निर्णय को प्रभावित नहीं कर सकतीं — बिना सटीकता खोए ठीक वही इष्टतम चाल बहुत तेजी से खोजती है।",
+    "formula_text": "B.C.A. — Artificial Intelligence — Minimax Alpha-Beta Pruning Role",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.Com. — Income Tax",
+    "topic_name": "Salary Standard Deduction Sec 16(ia)",
+    "difficulty": "moderate",
+    "question_en": "Following the Union Budget 2024–25 upgrade under India's **Default New Tax Regime (Sec 115BAC)**, what Standard Deduction is available under Section 16(ia) to Salaried Individuals and Pensioners?",
+    "question_hi": "केंद्रीय बजट 2024–25 के बाद भारत की **नई कर व्यवस्था (New Tax Regime — धारा 115BAC)** के अंतर्गत वेतनभोगी कर्मचारियों को धारा 16(ia) में कितनी मानक कटौती (Standard Deduction) मिलती है?",
+    "options_en": [
+      "₹20,000",
+      "₹1,50,000 (that was Sec 80C limit in Old Regime!)",
+      "₹75,000 (increased from ₹50,000)",
+      "Zero standard deduction in New Regime"
+    ],
+    "options_hi": [
+      "₹20,000",
+      "₹1,50,000 (पुरानी 80C सीमा)",
+      "₹75,000 (₹50,000 से बढ़ाकर)",
+      "नई व्यवस्था में शून्य"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Under Old Regime standard deduction remains ₹50,000; under updated New Regime (115BAC), Standard Deduction jumped to ₹75,000 (and family pension deduction to ₹25,000).",
+    "explanation_hi": "नई कर व्यवस्था (115BAC) में मानक कटौती ₹50,000 से बढ़ाकर ₹75,000 कर दी गई है (पुरानी व्यवस्था में ₹50,000 जारी)।",
+    "shortcut_en": "NEP Core: ₹75,000 (increased from ₹50,000).",
+    "shortcut_hi": "मुख्य बिंदु: ₹75,000 (₹50,000 से बढ़ाकर)।",
+    "formula_text": "B.Com. — Income Tax — Salary Standard Deduction Sec 16(ia)",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.Com. — Income Tax",
+    "topic_name": "Section 80C Old Regime Deduction Cap",
+    "difficulty": "moderate",
+    "question_en": "For an individual opting into the **Old Tax Regime**, what is the combined maximum aggregate deduction permitted under Sections `80C + 80CCC + 80CCD(1)` (PPF, ELSS, LIC, Tuition Fee, EPF) via Section 80CCE?",
+    "question_hi": "पुरानी कर व्यवस्था चुनने वाले करदाता को धारा 80CCE के अंतर्गत धारा `80C + 80CCC + 80CCD(1)` (PPF, LIC, ELSS आदि) में अधिकतम कुल कितनी कटौती मिलती है?",
+    "options_en": [
+      "₹5,00,000",
+      "₹50,000 total maximum",
+      "Unlimited deduction",
+      "₹1,50,000 (with an additional ₹50,000 exclusive NPS tier-I bonus under Sec 80CCD(1B))"
+    ],
+    "options_hi": [
+      "₹5,00,000",
+      "अधिकतम ₹50,000",
+      "असीमित कटौती",
+      "₹1,50,000 (तथा धारा 80CCD(1B) के तहत NPS में अलग से ₹50,000 अतिरिक्त)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Remember `80CCD(1B)` adds ₹50,000 strictly OVER AND ABOVE the ₹1.50 lakh 80CCE ceiling!",
+    "explanation_hi": "धारा 80C की ₹1.50 लाख सीमा से अतिरिक्त ₹50,000 NPS निवेश पर धारा 80CCD(1B) के तहत अलग से कर छूट मिलती है।",
+    "shortcut_en": "NEP Core: ₹1,50,000 (with an additional ₹50,000 exclusive NPS tier-I bonus under Sec 80CCD(1B)).",
+    "shortcut_hi": "मुख्य बिंदु: ₹1,50,000 (तथा धारा 80CCD(1B) के तहत NPS में अलग से ₹50,000 अतिरिक्त)।",
+    "formula_text": "B.Com. — Income Tax — Section 80C Old Regime Deduction Cap",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.Com. — Financial Management",
+    "topic_name": "Current Ratio Working Capital Liquidity",
+    "difficulty": "moderate",
+    "question_en": "A trading firm holds Current Assets = `₹4,50,000` (including Inventory `₹1,50,000`) and Current Liabilities = `₹2,00,000`. Compute BOTH its Current Ratio and Quick (Acid-Test) Ratio respectively:",
+    "question_hi": "एक कंपनी की चालू संपत्तियाँ `₹4,50,000` (जिसमें स्टॉक `₹1,50,000` शामिल है) और चालू दायित्व `₹2,00,000` हैं। इसका चालू अनुपात (Current Ratio) और त्वरित अनुपात (Quick Ratio) क्रमशः ज्ञात करें:",
+    "options_en": [
+      "Current Ratio = 1.50 : 1; Quick Ratio = 2.25 : 1",
+      "Current Ratio = 2.25 : 1; Quick Ratio = 1.50 : 1",
+      "Current Ratio = 3.00 : 1; Quick Ratio = 1.00 : 1",
+      "Current Ratio = 2.00 : 1; Quick Ratio = 2.00 : 1"
+    ],
+    "options_hi": [
+      "1.50 और 2.25",
+      "चालू अनुपात = 2.25 : 1; त्वरित अनुपात = 1.50 : 1",
+      "3.00 और 1.00",
+      "2.00 और 2.00"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Current Ratio = 4,50,000 / 2,00,000 = 2.25. Quick Assets = 4,50,000 - 1,50,000 (inventory) = 3,00,000 => Quick Ratio = 3,00,000 / 2,00,000 = 1.50.",
+    "explanation_hi": "Current = 4.5L/2L = 2.25:1; स्टॉक हटाकर Quick Assets = 3L => Quick Ratio = 3L/2L = 1.50:1।",
+    "shortcut_en": "NEP Core: Current Ratio = 2.25 : 1; Quick Ratio = 1.50 : 1.",
+    "shortcut_hi": "मुख्य बिंदु: चालू अनुपात = 2.25 : 1; त्वरित अनुपात = 1.50 : 1।",
+    "formula_text": "B.Com. — Financial Management — Current Ratio Working Capital Liquidity",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.Com. — Financial Management",
+    "topic_name": "Capital Budgeting Payback Period Equal",
+    "difficulty": "moderate",
+    "question_en": "A new packaging machine costs `₹6,00,000` upfront and generates uniform annual net cash inflows after tax of `₹1,50,000` per year for 6 years. What is its Payback Period?",
+    "question_hi": "एक मशीन की प्रारंभिक लागत `₹6,00,000` है और यह 6 वर्षों तक प्रतिवर्ष `₹1,50,000` का समान शुद्ध नकद अंतर्प्रवाह देती है। इसकी भुगतान वापसी अवधि (Payback Period) क्या होगी?",
+    "options_en": [
+      "4 years",
+      "3 years",
+      "5 years",
+      "6 years"
+    ],
+    "options_hi": [
+      "4 वर्ष",
+      "3 वर्ष",
+      "5 वर्ष",
+      "6 वर्ष"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Payback Period = Initial Outlay / Annual Cash Inflow = 6,00,000 / 1,50,000 = 4 years.",
+    "explanation_hi": "पेबैक अवधि = प्रारंभिक निवेश / वार्षिक नकद प्रवाह = 6,00,000 / 1,50,000 = 4 वर्ष।",
+    "shortcut_en": "NEP Core: 4 years.",
+    "shortcut_hi": "मुख्य बिंदु: 4 वर्ष।",
+    "formula_text": "B.Com. — Financial Management — Capital Budgeting Payback Period Equal",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.B.A. — Marketing",
+    "topic_name": "Consumer Decision Five-Step Process",
+    "difficulty": "moderate",
+    "question_en": "According to Philip Kotler's Consumer Behaviour model, arrange the FIVE sequential stages a buyer passes through for high-involvement purchases (like buying a laptop):",
+    "question_hi": "फिलिप कोटलर के उपभोक्ता व्यवहार मॉडल के अनुसार उच्च-सहभागिता खरीद निर्णय के पाँच क्रमिक चरण क्या हैं?",
+    "options_en": [
+      "Purchase Decision -> Problem Recognition -> Throwing Away -> Search",
+      "Advertising -> Factory Production -> Audit -> Warranty",
+      "Problem Recognition -> Information Search -> Evaluation of Alternatives -> Purchase Decision -> Post-Purchase Behaviour",
+      "Post-Purchase -> Information Search -> Budget Cut -> Sleep"
+    ],
+    "options_hi": [
+      "क्रय निर्णय पहले",
+      "विज्ञापन से शुरू",
+      "समस्या पहचान -> सूचना खोज -> विकल्पों का मूल्यांकन -> क्रय निर्णय -> क्रयोत्तर व्यवहार",
+      "क्रयोत्तर पहले"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Post-purchase cognitive dissonance (buyer's remorse) makes after-sales follow-up and reassurance critical.",
+    "explanation_hi": "क्रय के बाद असंतोष/संदेह (Cognitive Dissonance) दूर करने हेतु क्रयोत्तर व्यवहार चरण महत्वपूर्ण होता है।",
+    "shortcut_en": "NEP Core: Problem Recognition -> Information Search -> Evaluation of Alternatives -> Purchase Decision -> Post-Purchase Behaviour.",
+    "shortcut_hi": "मुख्य बिंदु: समस्या पहचान -> सूचना खोज -> विकल्पों का मूल्यांकन -> क्रय निर्णय -> क्रयोत्तर व्यवहार।",
+    "formula_text": "B.B.A. — Marketing — Consumer Decision Five-Step Process",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.B.A. — Research Methodology",
+    "topic_name": "Probability Sampling Stratified vs Cluster",
+    "difficulty": "moderate",
+    "question_en": "How does Stratified Random Sampling differ cleanly from Cluster Sampling in Business & Social Research?",
+    "question_hi": "व्यावसायिक व सामाजिक अनुसंधान में \"स्तरीकृत यादृच्छिक प्रतिचयन\" (Stratified Sampling) और \"समूह/क्लस्टर प्रतिचयन\" (Cluster Sampling) के बीच क्या अंतर है?",
+    "options_en": [
+      "Stratified asks ONLY one billionaire friend (Convenience sampling)",
+      "Cluster picks solely alphabetical first names",
+      "Both are non-probability subjective guessing",
+      "Stratified divides population into homogeneous strata (e.g., Freshers/Seniors) and samples INSIDE EVERY stratum; Cluster picks a few whole geographic groups/schools randomly and surveys all inside them"
+    ],
+    "options_hi": [
+      "केवल एक मित्र से पूछना",
+      "केवल वर्णमाला प्रथम नाम",
+      "दोनों गैर-संभाव्य",
+      "स्तरीकृत में समरूप वर्ग (Strata) बनाकर हर वर्ग से नमूना लिया जाता है; क्लस्टर में पूरे प्राकृतिक समूहों/जिलों में से कुछ क्लस्टर चुनकर उनके भीतर सर्वेक्षण होता है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Memory rule: **Strata = heterogeneous between strata, homogeneous within -> take SOME from ALL**; **Clusters = naturally mixed within -> take ALL from SOME**!",
+    "explanation_hi": "याद रखें: स्तरीकृत = सभी वर्गों में से कुछ-कुछ लेना; क्लस्टर = कुछ पूरे समूह चुनकर उनमें से सभी को लेना।",
+    "shortcut_en": "NEP Core: Stratified divides population into homogeneous strata (e.g., Freshers/Seniors) and samples INSIDE EVERY stratum; Cluster picks a few whole geographic groups/schools randomly and surveys all inside them.",
+    "shortcut_hi": "मुख्य बिंदु: स्तरीकृत में समरूप वर्ग (Strata) बनाकर हर वर्ग से नमूना लिया जाता है; क्लस्टर में पूरे प्राकृतिक समूहों/जिलों में से कुछ क्लस्टर चुनकर उनके भीतर सर्वेक्षण होता है।",
+    "formula_text": "B.B.A. — Research Methodology — Probability Sampling Stratified vs Cluster",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.B.A. — Entrepreneurship",
+    "topic_name": "Break-Even Point Contribution Margin",
+    "difficulty": "moderate",
+    "question_en": "A startup sells digital exam guides at `₹250` per unit with Variable Cost `₹150` per unit and monthly Fixed Cost `₹50,000`. How many units must it sell monthly to reach Break-Even (zero profit, zero loss)?",
+    "question_hi": "एक स्टार्टअप ₹250 प्रति इकाई पर उत्पाद बेचता है; परिवर्तनीय लागत ₹150 प्रति इकाई और मासिक स्थिर लागत ₹50,000 है। सम-विच्छेद बिंदु (Break-Even Point) पर पहुँचने हेतु मासिक कितनी इकाइयाँ बेचनी होंगी?",
+    "options_en": [
+      "200 units",
+      "500 units",
+      "333 units",
+      "1,000 units"
+    ],
+    "options_hi": [
+      "200 इकाइयाँ",
+      "500 इकाइयाँ",
+      "333 इकाइयाँ",
+      "1,000 इकाइयाँ"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Contribution per unit = Price - Variable = 250 - 150 = ₹100. Break-Even units = Fixed Cost / Contribution = 50,000 / 100 = 500 units.",
+    "explanation_hi": "प्रति इकाई योगदान = 250 - 150 = ₹100; BEP इकाइयाँ = 50,000 / 100 = 500 इकाइयाँ।",
+    "shortcut_en": "NEP Core: 500 units.",
+    "shortcut_hi": "मुख्य बिंदु: 500 इकाइयाँ।",
+    "formula_text": "B.B.A. — Entrepreneurship — Break-Even Point Contribution Margin",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.Com. — E-Commerce",
+    "topic_name": "B2B vs B2C vs C2C Business Models",
+    "difficulty": "moderate",
+    "question_en": "Match these famous digital platforms accurately to E-Commerce archetypes (`B2B`, `B2C`, `C2C`): IndiaMART wholesale sourcing, Amazon retail store selling to shoppers, and OLX used-item listing between individuals:",
+    "question_hi": "ई-कॉमर्स के तीन मॉडलों (`B2B`, `B2C`, `C2C`) से इंडियामार्ट (थोक व्यापार), अमेज़न (खुदरा ग्राहक बिक्री) और OLX (व्यक्तियों के बीच पुरानी वस्तु खरीद-बिक्री) को सुमेलित करें:",
+    "options_en": [
+      "IndiaMART = B2B; Amazon = B2C; OLX = C2C",
+      "IndiaMART = C2C; OLX = B2B; Amazon = G2G",
+      "All three are strictly G2E internal govt payroll",
+      "OLX = B2B; Amazon = C2G"
+    ],
+    "options_hi": [
+      "इंडियामार्ट = B2B; अमेज़न = B2C; OLX = C2C",
+      "उल्टा क्रम",
+      "सभी सरकारी G2E",
+      "OLX = B2B"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Also remember India's ONDC (Open Network for Digital Commerce) democratizing interoperable e-commerce beyond closed silos.",
+    "explanation_hi": "व्यापार-से-व्यापार (B2B = IndiaMART), व्यापार-से-उपभोक्ता (B2C = Amazon), तथा उपभोक्ता-से-उपभोक्ता (C2C = OLX)।",
+    "shortcut_en": "NEP Core: IndiaMART = B2B; Amazon = B2C; OLX = C2C.",
+    "shortcut_hi": "मुख्य बिंदु: इंडियामार्ट = B2B; अमेज़न = B2C; OLX = C2C।",
+    "formula_text": "B.Com. — E-Commerce — B2B vs B2C vs C2C Business Models",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.B.A. — Digital Marketing",
+    "topic_name": "ROI & Cost Per Click Metrics",
+    "difficulty": "moderate",
+    "question_en": "An edtech firm spends `₹40,000` on an ad campaign generating `8,000` clicks (`160` paid course signups). Compute its Cost Per Click (`CPC`) and Click-to-Signup Conversion Rate.",
+    "question_hi": "एक कंपनी विज्ञापन पर `₹40,000` खर्च कर `8,000` क्लिक व `160` साइनअप प्राप्त करती है। इसकी प्रति-क्लिक लागत (`CPC`) और रूपांतरण दर (Conversion Rate) क्या होगी?",
+    "options_en": [
+      "CPC = ₹2.00; Conversion Rate = 5.0%",
+      "CPC = ₹250.00; Conversion Rate = 20.0%",
+      "CPC = ₹8.00; Conversion Rate = 1.6%",
+      "CPC = ₹5.00; Conversion Rate = 2.0%"
+    ],
+    "options_hi": [
+      "₹2.00 और 5.0%",
+      "₹250.00 और 20.0%",
+      "₹8.00 और 1.6%",
+      "CPC = ₹5.00; रूपांतरण दर = 2.0%"
+    ],
+    "correct_option": 3,
+    "explanation_en": "CPC = Spend / Clicks = 40,000 / 8,000 = ₹5.00. Conversion Rate = (160 / 8,000) × 100 = 2.0%.",
+    "explanation_hi": "CPC = 40,000 / 8,000 = ₹5.00; रूपांतरण दर = (160 / 8,000) × 100 = 2.0%।",
+    "shortcut_en": "NEP Core: CPC = ₹5.00; Conversion Rate = 2.0%.",
+    "shortcut_hi": "मुख्य बिंदु: CPC = ₹5.00; रूपांतरण दर = 2.0%।",
+    "formula_text": "B.B.A. — Digital Marketing — ROI & Cost Per Click Metrics",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.Com. — Auditing",
+    "topic_name": "Internal Check vs Internal Audit",
+    "difficulty": "moderate",
+    "question_en": "In corporate accounting governance, how does an automated \"Internal Check\" system differ structurally from an \"Internal Audit\"?",
+    "question_hi": "कॉर्पोरेट लेखांकन नियंत्रण में \"आंतरिक निरीक्षण\" (Internal Check) और \"आंतरिक अंकेक्षण\" (Internal Audit) के बीच संरचनात्मक अंतर क्या है?",
+    "options_en": [
+      "Internal Check happens only once every 10 years externally",
+      "Internal Check embeds cross-verification automatically into daily division of staff duties (A's work checked automatically by B); Internal Audit is periodic independent appraisal by an internal team",
+      "Internal Audit is strictly done by customers on checkout",
+      "Both are illegal under Companies Act 2013"
+    ],
+    "options_hi": [
+      "10 वर्ष में एक बार बाहरी",
+      "आंतरिक निरीक्षण दैनिक कार्य-विभाजन में स्वचालित रूप से बुना होता है (एक कर्मी का काम दूसरे से स्वतः जांचना); आंतरिक अंकेक्षण एक स्वतंत्र टीम द्वारा आवधिक समीक्षा है",
+      "ग्राहकों द्वारा चेकआउट पर",
+      "अधिनियम में अवैध"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Good internal check stops fraud in real time while making statutory external audit sampling cleaner and faster.",
+    "explanation_hi": "आंतरिक निरीक्षण (Internal Check) काम के दौरान स्वतः त्रुटियाँ रोकता है, जबकि आंतरिक अंकेक्षण (Internal Audit) बाद में नीतियों व खातों की स्वतंत्र समीक्षा करता है।",
+    "shortcut_en": "NEP Core: Internal Check embeds cross-verification automatically into daily division of staff duties (A's work checked automatically by B); Internal Audit is periodic independent appraisal by an internal team.",
+    "shortcut_hi": "मुख्य बिंदु: आंतरिक निरीक्षण दैनिक कार्य-विभाजन में स्वचालित रूप से बुना होता है (एक कर्मी का काम दूसरे से स्वतः जांचना); आंतरिक अंकेक्षण एक स्वतंत्र टीम द्वारा आवधिक समीक्षा है।",
+    "formula_text": "B.Com. — Auditing — Internal Check vs Internal Audit",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.Com. — Financial Markets",
+    "topic_name": "Primary IPO vs Secondary Stock Exchange",
+    "difficulty": "moderate",
+    "question_en": "What is the core capital-formation difference between the Primary Market (IPO/FPO) and the Secondary Market (NSE/BSE stock trading)?",
+    "question_hi": "पूंजी बाजार में प्राथमिक बाजार (Primary Market — IPO/FPO) और द्वितीयक बाजार (Secondary Market — NSE/BSE ट्रेडिंग) के बीच मुख्य अंतर क्या है?",
+    "options_en": [
+      "Company receives fresh capital every second on NSE trades between retail buyers",
+      "Primary Market only trades gold coins",
+      "Primary Market channels fresh capital directly from investors TO THE ISSUING COMPANY; Secondary Market transfers existing securities BETWEEN INVESTORS providing liquidity",
+      "SEBI regulates only Secondary Market, not IPOs"
+    ],
+    "options_hi": [
+      "NSE ट्रेड से कंपनी को रोज़ पैसा मिलता है",
+      "प्राथमिक में केवल सोना",
+      "प्राथमिक बाजार में निवेशकों से नई पूंजी सीधे जारीकर्ता कंपनी के पास जाती है; द्वितीयक बाजार में मौजूदा शेयरों की निवेशकों के बीच खरीद-बिक्री होकर तरलता मिलती है",
+      "SEBI IPO नहीं देखता"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Secondary market liquidity encourages primary IPO investors since buyers know they can exit later easily.",
+    "explanation_hi": "IPO में नई पूंजी कंपनी जुटाती है, जबकि शेयर बाजार (BSE/NSE) में पुराने शेयर निवेशकों के बीच ही खरीदे-बेचे जाते हैं।",
+    "shortcut_en": "NEP Core: Primary Market channels fresh capital directly from investors TO THE ISSUING COMPANY; Secondary Market transfers existing securities BETWEEN INVESTORS providing liquidity.",
+    "shortcut_hi": "मुख्य बिंदु: प्राथमिक बाजार में निवेशकों से नई पूंजी सीधे जारीकर्ता कंपनी के पास जाती है; द्वितीयक बाजार में मौजूदा शेयरों की निवेशकों के बीच खरीद-बिक्री होकर तरलता मिलती है।",
+    "formula_text": "B.Com. — Financial Markets — Primary IPO vs Secondary Stock Exchange",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.C.A. — Software / MIS",
+    "topic_name": "SDLC Waterfall vs Agile Sprint Iteration",
+    "difficulty": "moderate",
+    "question_en": "Why do modern cloud software teams replace rigid Waterfall models with Agile Scrum iterative Sprints (2–4 week timeboxed increments) when customer requirements evolve dynamically?",
+    "question_hi": "जब ग्राहक की आवश्यकताएं लगातार बदल रही हों, तो आधुनिक सॉफ्टवेयर टीमें कठोर वॉटरफॉल मॉडल के बजाय \"एजाइल स्क्रम\" (Agile Scrum) 2–4 सप्ताह की स्प्रिंट क्यों अपनाती हैं?",
+    "options_en": [
+      "Delivers working tested software early in frequent increments, welcoming requirement feedback rapidly rather than discovering defects at month 12",
+      "Eliminates ALL testing and documentation forever",
+      "Requires zero developer communication",
+      "Works only when requirements never change"
+    ],
+    "options_hi": [
+      "यह हर 2–4 सप्ताह में कार्यशील सॉफ्टवेयर और ग्राहक फीडबैक को त्वरित रूप से शामिल करता है, जिससे 12वें माह में अंतिम विफलता का जोखिम टलता है",
+      "सभी टेस्टिंग समाप्त करता है",
+      "टीम संवाद रोकता है",
+      "अपरिवर्तनशील आवश्यकताओं हेतु"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Agile Manifesto values working software, individuals & interactions, customer collaboration, and responding to change.",
+    "explanation_hi": "एजाइल मॉडल में छोटे-छोटे स्प्रिंट चक्रों में लगातार डिलीवरी और ग्राहक फीडबैक के आधार पर त्वरित सुधार संभव होता है।",
+    "shortcut_en": "NEP Core: Delivers working tested software early in frequent increments, welcoming requirement feedback rapidly rather than discovering defects at month 12.",
+    "shortcut_hi": "मुख्य बिंदु: यह हर 2–4 सप्ताह में कार्यशील सॉफ्टवेयर और ग्राहक फीडबैक को त्वरित रूप से शामिल करता है, जिससे 12वें माह में अंतिम विफलता का जोखिम टलता है।",
+    "formula_text": "B.C.A. — Software / MIS — SDLC Waterfall vs Agile Sprint Iteration",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.B.A. — Corporate Ethics",
+    "topic_name": "CSR Section 135 Threshold 2% Rule",
+    "difficulty": "moderate",
+    "question_en": "Under Section 135 of India's Companies Act, 2013, qualifying profitable companies (Net worth >= ₹500 Cr, OR Turnover >= ₹1,000 Cr, OR Net profit >= ₹5 Cr) must spend at least what % of average 3-year Net Profits on CSR?",
+    "question_hi": "भारतीय कंपनी अधिनियम, 2013 की धारा 135 के अनुसार पात्र बड़ी कंपनियों को अपने पिछले 3 वर्षों के औसत शुद्ध लाभ का न्यूनतम कितना प्रतिशत CSR (कॉर्पोरेट सामाजिक उत्तरदायित्व) पर खर्च करना अनिवार्य है?",
+    "options_en": [
+      "10% mandatory minimum",
+      "0.5% voluntary",
+      "At least 2%",
+      "25% of revenue turnover"
+    ],
+    "options_hi": [
+      "10% न्यूनतम",
+      "0.5% स्वैच्छिक",
+      "कम से कम 2%",
+      "राजस्व का 25%"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Schedule VII prescribes permitted CSR focus domains including education, healthcare, hunger eradication, gender equity, and environment.",
+    "explanation_hi": "धारा 135 के तहत पात्र कंपनियों को पिछले 3 वर्षों के औसत शुद्ध लाभ का कम से कम 2% अनुसूची VII के सामाजिक कार्यों पर खर्च करना अनिवार्य है।",
+    "shortcut_en": "NEP Core: At least 2%.",
+    "shortcut_hi": "मुख्य बिंदु: कम से कम 2%।",
+    "formula_text": "B.B.A. — Corporate Ethics — CSR Section 135 Threshold 2% Rule",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.B.A. — Business Environment",
+    "topic_name": "PESTLE Macro Scanning Dimensions",
+    "difficulty": "moderate",
+    "question_en": "In strategic management, managers scan uncontrollable external Macro-Environment forces systematically using the **PESTLE** framework. What six dimensions does PESTLE represent?",
+    "question_hi": "रणनीतिक प्रबंधन में बाहरी व्यापक व्यावसायिक वातावरण (Macro-Environment) का विश्लेषण करने वाले **PESTLE** ढांचे के छह अक्षर किन छह आयामों को दर्शाते हैं?",
+    "options_en": [
+      "Price, Equity, Stock, Tax, Loan, Export",
+      "People, Energy, Speed, Time, Logistics, Ethics",
+      "Political, Economic, Social, Technological, Legal, and Environmental",
+      "Product, Promotion, Place, Price, Profit, People"
+    ],
+    "options_hi": [
+      "कीमत, इक्विटी, स्टॉक",
+      "ऊर्जा व गति",
+      "राजनीतिक (Political), आर्थिक (Economic), सामाजिक (Social), तकनीकी (Tech), कानूनी (Legal) और पर्यावरणीय (Environmental)",
+      "4P मार्केटिंग"
+    ],
+    "correct_option": 2,
+    "explanation_en": "PESTLE scans the external macro world complementing internal Strengths/Weaknesses inside SWOT.",
+    "explanation_hi": "PESTLE किसी कंपनी के नियंत्रण से बाहर के 6 बाहरी कारकों (Political, Economic, Social, Technological, Legal, Environmental) की जांच करता है।",
+    "shortcut_en": "NEP Core: Political, Economic, Social, Technological, Legal, and Environmental.",
+    "shortcut_hi": "मुख्य बिंदु: राजनीतिक (Political), आर्थिक (Economic), सामाजिक (Social), तकनीकी (Tech), कानूनी (Legal) और पर्यावरणीय (Environmental)।",
+    "formula_text": "B.B.A. — Business Environment — PESTLE Macro Scanning Dimensions",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.Com. — Accounting",
+    "topic_name": "Variance Direct Material Price vs Usage",
+    "difficulty": "moderate",
+    "question_en": "In Cost Accounting Standard Costing: Standard price = `₹10/kg`, Standard qty = `100 kg`. Actual price paid = `₹11/kg` for Actual qty used = `90 kg`. Calculate Direct Material Cost Variance (Total).",
+    "question_hi": "लागत लेखांकन (Standard Costing): मानक लागत = `100 kg × ₹10 = ₹1,000`; वास्तविक लागत = `90 kg × ₹11 = ₹990`। कुल प्रत्यक्ष सामग्री लागत विचरण (Material Cost Variance) क्या होगा?",
+    "options_en": [
+      "₹10 Favourable (F)",
+      "₹100 Adverse (A)",
+      "₹90 Favourable (F)",
+      "₹110 Adverse (A)"
+    ],
+    "options_hi": [
+      "₹10 अनुकूल (Favourable)",
+      "₹100 प्रतिकूल",
+      "₹90 अनुकूल",
+      "₹110 प्रतिकूल"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Material Cost Variance = Standard Cost for actual output - Actual Cost = (100 × 10) - (90 × 11) = 1,000 - 990 = +₹10 (Favourable!).",
+    "explanation_hi": "सामग्री लागत विचरण = मानक लागत (1,000) - वास्तविक लागत (990) = ₹10 अनुकूल (Favourable)।",
+    "shortcut_en": "NEP Core: ₹10 Favourable (F).",
+    "shortcut_hi": "मुख्य बिंदु: ₹10 अनुकूल (Favourable)।",
+    "formula_text": "B.Com. — Accounting — Variance Direct Material Price vs Usage",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.B.A. — E-Business",
+    "topic_name": "Dropshipping vs Inventory Fulfillment",
+    "difficulty": "moderate",
+    "question_en": "In modern E-Business Supply Chain models, what defines \"Dropshipping\"?",
+    "question_hi": "आधुनिक ई-बिज़नेस आपूर्ति शृंखला मॉडल में \"ड्रॉपशिपिंग\" (Dropshipping) किसे कहा जाता है?",
+    "options_en": [
+      "Dropping damaged cartons intentionally off delivery trucks",
+      "An online storefront sells products WITHOUT holding physical inventory in its own warehouse — forwarding orders directly to a third-party manufacturer/wholesaler who ships straight to the buyer",
+      "Shutting down checkout servers every night",
+      "Storing 5 years of stock strictly in gold vaults"
+    ],
+    "options_hi": [
+      "क्षतिग्रस्त पैकेट गिराना",
+      "ऑनलाइन विक्रेता अपने गोदाम में भौतिक स्टॉक रखे बिना ऑर्डर सीधे निर्माता/थोक विक्रेता को भेजता है जो उत्पाद सीधे ग्राहक के पते पर पहुँचाता है",
+      "सर्वर बंद करना",
+      "5 साल का स्टॉक रखना"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Dropshipping lowers upfront working capital and warehouse risk, though margin & delivery quality depend tightly on supplier reliability.",
+    "explanation_hi": "ड्रॉपशिपिंग में ऑनलाइन स्टोर को स्वयं गोदाम/इन्वेंटरी खर्च नहीं उठाना पड़ता; आपूर्तिकर्ता सीधे अंतिम ग्राहक को शिपमेंट भेजता है।",
+    "shortcut_en": "NEP Core: An online storefront sells products WITHOUT holding physical inventory in its own warehouse — forwarding orders directly to a third-party manufacturer/wholesaler who ships straight to the buyer.",
+    "shortcut_hi": "मुख्य बिंदु: ऑनलाइन विक्रेता अपने गोदाम में भौतिक स्टॉक रखे बिना ऑर्डर सीधे निर्माता/थोक विक्रेता को भेजता है जो उत्पाद सीधे ग्राहक के पते पर पहुँचाता है।",
+    "formula_text": "B.B.A. — E-Business — Dropshipping vs Inventory Fulfillment",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.C.A. — AI & Neural Nets",
+    "topic_name": "ReLU Activation Vanishing Gradient",
+    "difficulty": "moderate",
+    "question_en": "Why did modern Deep Neural Networks overwhelmingly adopt the `ReLU` (`max(0, x)`) activation function over older Sigmoid (`1 / (1 + e^-x)`) in hidden layers?",
+    "question_hi": "आधुनिक डीप न्यूरल नेटवर्कों की छिपी परतों में पुराने सिग्मॉइड (Sigmoid) फलन के स्थान पर `ReLU` (`max(0, x)`) सक्रियण फलन को व्यापक रूप से क्यों अपनाया गया?",
+    "options_en": [
+      "Sigmoid outputs strictly integers 1 to 100",
+      "ReLU prevents computers from ever learning features",
+      "ReLU converts neural networks into SQL indexes",
+      "Constant derivative = 1 for positive inputs mitigates the Vanishing Gradient problem and computes super-fast without exponentials"
+    ],
+    "options_hi": [
+      "सिग्मॉइड 1 से 100 देता है",
+      "ReLU सीखना रोकता है",
+      "SQL इंडेक्स बनाता है",
+      "धनात्मक मानों हेतु स्थिर अवकलज `1` रहने से \"वैनिशिंग ग्रेडिएंट\" (Vanishing Gradient) समस्या कम होती है और गणना अत्यंत तेज होती है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Sigmoid saturates near 0 and 1 (derivative <= 0.25 -> shrinking exponentially across 10+ layers), stalling early-layer weight updates.",
+    "explanation_hi": "गहरे नेटवर्कों में सिग्मॉइड का अवकलज (<0.25) गुणा होकर शून्य के करीब पहुँच जाता था; ReLU (slope = 1 for x>0) तेज़ व प्रभावी बैकप्रोपेगेशन संभव बनाता है।",
+    "shortcut_en": "NEP Core: Constant derivative = 1 for positive inputs mitigates the Vanishing Gradient problem and computes super-fast without exponentials.",
+    "shortcut_hi": "मुख्य बिंदु: धनात्मक मानों हेतु स्थिर अवकलज `1` रहने से \"वैनिशिंग ग्रेडिएंट\" (Vanishing Gradient) समस्या कम होती है और गणना अत्यंत तेज होती है।",
+    "formula_text": "B.C.A. — AI & Neural Nets — ReLU Activation Vanishing Gradient",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.C.A. — Cloud Virtualization",
+    "topic_name": "Type 1 Bare-Metal vs Type 2 Hypervisor",
+    "difficulty": "moderate",
+    "question_en": "How does a Data-Center Enterprise **Type-1 (Bare-Metal) Hypervisor** (VMware ESXi, KVM, Microsoft Hyper-V) differ from a laptop **Type-2 (Hosted) Hypervisor** (VirtualBox on Windows)?",
+    "question_hi": "डेटा-सेंटर में प्रयुक्त एंटरप्राइज **Type-1 (Bare-Metal) हाइपरवाइज़र** (जैसे ESXi, KVM) और लैपटॉप पर चलने वाले **Type-2 (Hosted) हाइपरवाइज़र** (जैसे VirtualBox) में क्या अंतर है?",
+    "options_en": [
+      "Type-2 forbids internet connectivity permanently",
+      "Type-1 works only inside web browsers without RAM",
+      "Type-1 runs directly on physical server hardware with near-native performance; Type-2 installs as an application ON TOP OF an existing host OS",
+      "Both delete host BIOS immediately"
+    ],
+    "options_hi": [
+      "Type-2 इंटरनेट रोकता है",
+      "Type-1 केवल ब्राउज़र में",
+      "Type-1 सीधे भौतिक हार्डवेयर पर चलकर उच्च प्रदर्शन देता है; Type-2 पहले से मौजूद होस्ट ऑपरेटिंग सिस्टम (Windows/macOS) के ऊपर एक ऐप के रूप में चलता है",
+      "दोनों BIOS मिटाते हैं"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Bare-metal Type-1 hypervisors power almost all AWS, Azure, and GCP multi-tenant compute hyper-clusters.",
+    "explanation_hi": "Type-1 हाइपरवाइज़र बिना किसी मध्यवर्ती होस्ट OS के सीधे हार्डवेयर पर चलते हैं जिससे क्लाउड सर्वर को अधिकतम सुरक्षा व गति मिलती है।",
+    "shortcut_en": "NEP Core: Type-1 runs directly on physical server hardware with near-native performance; Type-2 installs as an application ON TOP OF an existing host OS.",
+    "shortcut_hi": "मुख्य बिंदु: Type-1 सीधे भौतिक हार्डवेयर पर चलकर उच्च प्रदर्शन देता है; Type-2 पहले से मौजूद होस्ट ऑपरेटिंग सिस्टम (Windows/macOS) के ऊपर एक ऐप के रूप में चलता है।",
+    "formula_text": "B.C.A. — Cloud Virtualization — Type 1 Bare-Metal vs Type 2 Hypervisor",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.Com. — Statistics Research",
+    "topic_name": "Coefficient of Variation Variability",
+    "difficulty": "moderate",
+    "question_en": "Two manufacturing batches have identical Mean lifespan `μ = 500 hours`, with Standard Deviation `σ_A = 25` for Factory A and `σ_B = 50` for Factory B. Find the Coefficient of Variation (`CV`) of Factory A and identify the more consistent batch.",
+    "question_hi": "दो कारखानों के बल्बों की औसत आयु समान `μ = 500 घंटे` है और मानक विचलन `σ_A = 25` तथा `σ_B = 50` है। फैक्ट्री A का विचरण गुणांक (`CV`) क्या होगा और कौन अधिक संगत/स्थिर है?",
+    "options_en": [
+      "CV_A = 20%; Factory B is more consistent",
+      "CV_A = 5%; Factory A is more consistent",
+      "CV_A = 5%; Factory B is more consistent",
+      "CV_A = 10%; Equal consistency"
+    ],
+    "options_hi": [
+      "20% और B स्थिर",
+      "CV_A = 5%; फैक्ट्री A अधिक संगत/स्थिर है",
+      "5% और B स्थिर",
+      "10% और समान"
+    ],
+    "correct_option": 1,
+    "explanation_en": "CV = (σ / Mean) × 100 = (25/500)×100 = 5% (vs CV_B = 10%). Lower CV signifies lower relative dispersion -> greater consistency!",
+    "explanation_hi": "विचरण गुणांक CV = (σ / माध्य) × 100 = (25/500)×100 = 5%; कम CV (फैक्ट्री A) अधिक एकरूपता व विश्वसनीयता दर्शाता है।",
+    "shortcut_en": "NEP Core: CV_A = 5%; Factory A is more consistent.",
+    "shortcut_hi": "मुख्य बिंदु: CV_A = 5%; फैक्ट्री A अधिक संगत/स्थिर है।",
+    "formula_text": "B.Com. — Statistics Research — Coefficient of Variation Variability",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.B.A. — HRM",
+    "topic_name": "360-Degree Performance Appraisal Scope",
+    "difficulty": "moderate",
+    "question_en": "In modern Human Resource Management, why is a \"360-Degree Performance Appraisal\" valued for leadership roles over traditional single-supervisor annual ratings?",
+    "question_hi": "आधुनिक मानव संसाधन प्रबंधन (HRM) में नेतृत्व भूमिकाओं के लिए पारंपरिक एकल-पर्यवेक्षक मूल्यांकन के बजाय \"360-डिग्री प्रदर्शन मूल्यांकन\" को क्यों अधिक महत्व दिया जाता है?",
+    "options_en": [
+      "Evaluates ONLY employee height in centimeters once at hiring",
+      "Allows every worker to print their own bonus check unchecked",
+      "Asks exclusively retired competitors",
+      "Collects structured multi-perspective feedback from Superiors, Peers, Subordinates (direct reports), Clients/Customers, AND Self-assessment"
+    ],
+    "options_hi": [
+      "केवल कद मापता है",
+      "स्वयं बोनस चेक बनाना",
+      "केवल पूर्व प्रतिस्पर्धियों से पूछना",
+      "यह वरिष्ठ अधिकारियों, सहकर्मियों, अधीनस्थों, ग्राहकों तथा स्वयं कर्मचारी से चौतरफा (Multi-source) संतुलित फीडबैक एकत्र करता है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Mitigates single-rater halo/horn bias and illuminates team leadership, empathy, and cross-functional collaboration blind spots.",
+    "explanation_hi": "360-डिग्री मूल्यांकन एक व्यक्ति के पूर्वाग्रह (Halo/Horn effect) को कम करके सहकर्मियों व अधीनस्थों के दृष्टिकोण से नेतृत्व गुणवत्ता सामने लाता है।",
+    "shortcut_en": "NEP Core: Collects structured multi-perspective feedback from Superiors, Peers, Subordinates (direct reports), Clients/Customers, AND Self-assessment.",
+    "shortcut_hi": "मुख्य बिंदु: यह वरिष्ठ अधिकारियों, सहकर्मियों, अधीनस्थों, ग्राहकों तथा स्वयं कर्मचारी से चौतरफा (Multi-source) संतुलित फीडबैक एकत्र करता है।",
+    "formula_text": "B.B.A. — HRM — 360-Degree Performance Appraisal Scope",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.C.A. — Data Mining",
+    "topic_name": "Decision Tree Gini vs Entropy Split",
+    "difficulty": "moderate",
+    "question_en": "During Decision Tree induction (ID3 / C4.5 vs CART), what measures how cleanly a candidate attribute split separates mixed training classes into pure homogeneous leaf subsets?",
+    "question_hi": "निर्णय वृक्ष (Decision Tree — ID3/CART) निर्माण में कोई एट्रिब्यूट मिश्रित डेटा को कितनी शुद्धता (Purity) से विभाजित करता है, इसे मापने हेतु किन मानकों का उपयोग होता है?",
+    "options_en": [
+      "Information Gain (Entropy reduction) in ID3/C4.5 and Gini Impurity in CART",
+      "SQL Foreign Key Join Delay",
+      "TCP Sequence Wraparound",
+      "RGB Screen Brightness Ratio"
+    ],
+    "options_hi": [
+      "ID3/C4.5 में सूचना लाभ (Information Gain / Entropy) तथा CART में गिनी अशुद्धता (Gini Impurity)",
+      "SQL फॉरेन की देरी",
+      "TCP रैपअराउंड",
+      "RGB स्क्रीन चमक"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Pure node (100% one class) hits Entropy = 0 and Gini Impurity = 0.",
+    "explanation_hi": "जब किसी नोड में सभी उदाहरण एक ही वर्ग के हों (पूर्ण शुद्धता), तो एन्ट्रॉपी और गिनी अशुद्धता दोनों शून्य (0) हो जाते हैं।",
+    "shortcut_en": "NEP Core: Information Gain (Entropy reduction) in ID3/C4.5 and Gini Impurity in CART.",
+    "shortcut_hi": "मुख्य बिंदु: ID3/C4.5 में सूचना लाभ (Information Gain / Entropy) तथा CART में गिनी अशुद्धता (Gini Impurity)।",
+    "formula_text": "B.C.A. — Data Mining — Decision Tree Gini vs Entropy Split",
+    "est_time_sec": 45,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.Com. — Financial Management",
+    "topic_name": "WACC Weighted Average Cost Capital",
+    "difficulty": "hard",
+    "question_en": "A corporation raises capital from two sources: `60%` Equity costing `Ke = 15%`, and `40%` After-Tax Debt costing `Kd = 10%`. Calculate the firm's exact Weighted Average Cost of Capital (`WACC`).",
+    "question_hi": "एक कंपनी अपनी पूंजी दो स्रोतों से जुटाती है: `60%` समता पूंजी जिसकी लागत `Ke = 15%` तथा `40%` कर-पश्चात ऋण जिसकी लागत `Kd = 10%` है। कंपनी की भारित औसत पूंजी लागत (`WACC`) ज्ञात करें।",
+    "options_en": [
+      "12.5%",
+      "13.0%",
+      "14.0%",
+      "25.0%"
+    ],
+    "options_hi": [
+      "12.5%",
+      "13.0%",
+      "14.0%",
+      "25.0%"
+    ],
+    "correct_option": 1,
+    "explanation_en": "WACC = (w_e × Ke) + (w_d × Kd) = (0.60 × 15%) + (0.40 × 10%) = 9.0% + 4.0% = 13.0%.",
+    "explanation_hi": "WACC = (0.60 × 15%) + (0.40 × 10%) = 9% + 4% = 13.0%।",
+    "shortcut_en": "NEP Core: 13.0%.",
+    "shortcut_hi": "मुख्य बिंदु: 13.0%।",
+    "formula_text": "B.Com. — Financial Management — WACC Weighted Average Cost Capital",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.Com. — Accounting",
+    "topic_name": "Earnings Per Share EPS Diluted Check",
+    "difficulty": "hard",
+    "question_en": "A company earns Net Profit After Tax = `₹12,00,000`, pays fixed Preference Dividend = `₹2,00,000`, and has `2,00,000` Equity Shares outstanding (`₹10` face value). Find its Basic Earnings Per Share (`EPS`).",
+    "question_hi": "एक कंपनी का कर-पश्चात शुद्ध लाभ `₹12,00,000` है; पूर्वाधिकार लाभांश `₹2,00,000` चुकाया गया और `2,00,000` समता अंश जारी हैं। इसकी मूल प्रति शेयर आय (`EPS`) क्या होगी?",
+    "options_en": [
+      "₹6.00 per share",
+      "₹7.00 per share",
+      "₹10.00 per share",
+      "₹5.00 per share"
+    ],
+    "options_hi": [
+      "₹6.00 प्रति शेयर",
+      "₹7.00 प्रति शेयर",
+      "₹10.00 प्रति शेयर",
+      "₹5.00 प्रति शेयर"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Earnings available strictly to Equity holders = PAT - Preference Dividend = 12,00,000 - 2,00,000 = ₹10,00,000. Basic EPS = 10,00,000 / 2,00,000 = ₹5.00.",
+    "explanation_hi": "समता अंशधारकों हेतु उपलब्ध आय = 12,00,000 - 2,00,000 = ₹10,00,000 => EPS = 10,00,000 / 2,00,000 = ₹5.00 प्रति शेयर।",
+    "shortcut_en": "NEP Core: ₹5.00 per share.",
+    "shortcut_hi": "मुख्य बिंदु: ₹5.00 प्रति शेयर।",
+    "formula_text": "B.Com. — Accounting — Earnings Per Share EPS Diluted Check",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.C.A. — Data Warehousing",
+    "topic_name": "OLAP Slice Dice Drill-Down Roll-Up",
+    "difficulty": "hard",
+    "question_en": "Inside an OLAP 3D Sales Cube (`Time × Product × Region`), what analytical operation navigates downward from `Year 2025 -> Q1 -> January -> Day 15` versus aggregating upward across hierarchy?",
+    "question_hi": "OLAP 3D डेटा क्यूब (`समय × उत्पाद × क्षेत्र`) में `वर्ष 2025 -> तिमाही 1 -> जनवरी -> 15 जनवरी` की ओर विस्तृत स्तर पर नीचे जाना बनाम ऊपर की ओर सारांश करना क्रमशः क्या कहलाता है?",
+    "options_en": [
+      "Drill-Down (granular detail) and Roll-Up / Drill-Up (aggregation)",
+      "Slice and Dice strictly mean upward aggregation",
+      "Pivot rotates axes upward into SQL triggers only",
+      "Drill-Down deletes older years from disk"
+    ],
+    "options_hi": [
+      "ड्रिल-डाउन (Drill-Down — सूक्ष्म विवरण) और रोल-अप (Roll-Up — उच्च सारांश)",
+      "स्लाइस व डाइस सारांश हैं",
+      "पिवट डेटा मिटाता है",
+      "ड्रिल-डाउन वर्ष हटाता है"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Slice picks 1 value of 1 dimension (sub-cube); Dice subsets >=2 dimensions; Pivot rotates display axes; Roll-up climbs & Drill-down descends hierarchy.",
+    "explanation_hi": "ड्रिल-डाउन विस्तृत स्तर (वर्ष->माह->दिन) में जाता है; रोल-अप सारांश स्तर (दिन->माह->वर्ष) पर; स्लाइस एक आयाम स्थिर कर उप-क्यूब काटता है।",
+    "shortcut_en": "NEP Core: Drill-Down (granular detail) and Roll-Up / Drill-Up (aggregation).",
+    "shortcut_hi": "मुख्य बिंदु: ड्रिल-डाउन (Drill-Down — सूक्ष्म विवरण) और रोल-अप (Roll-Up — उच्च सारांश)।",
+    "formula_text": "B.C.A. — Data Warehousing — OLAP Slice Dice Drill-Down Roll-Up",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.C.A. — AI Ethics & Neural",
+    "topic_name": "Bias-Variance Overfitting Regularization",
+    "difficulty": "hard",
+    "question_en": "A complex 20-layer Deep Neural Network scores `99.8%` training accuracy yet drops sharply to `64.0%` validation accuracy on unseen test students. Diagnose this state and pick standard fixes:",
+    "question_hi": "एक जटिल डीप न्यूरल नेटवर्क प्रशिक्षण डेटा पर `99.8%` सटीकता दिखाता है किंतु नए अनदेखे परीक्षण डेटा पर गिरकर `64.0%` रह जाता है। इस समस्या का निदान और मानक उपचार क्या हैं?",
+    "options_en": [
+      "High Bias / Underfitting — fixed by removing all hidden layers until accuracy drops to 10%",
+      "High Variance / Overfitting (memorizing training noise) — fixed by Dropout, L1/L2 Regularization, Early Stopping, and More Diverse Data",
+      "Model has achieved infinite perfection on real exam data",
+      "Increase polynomial degree from 2 to 500 on 10 rows"
+    ],
+    "options_hi": [
+      "अंडरफिटिंग (अधिक परतें हटाकर)",
+      "उच्च प्रसरण / ओवरफिटिंग (प्रशिक्षण डेटा के शोर को रट लेना) — उपचार: ड्रॉपआउट (Dropout), L1/L2 रेगुलराइजेशन, अर्ली स्टॉपिंग और अधिक डेटा",
+      "पूर्ण सटीकता मिल गई",
+      "10 पंक्तियों पर घात 500 करना"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Generalization gap (Train >> Val) screams Overfitting; both Train & Val low signals Underfitting (High Bias).",
+    "explanation_hi": "ट्रेनिंग सटीकता बहुत ऊँची और टेस्ट सटीकता काफी कम होना ओवरफिटिंग (उच्च Variance) है, जिसे Dropout, L2 वेट डिके व अर्ली स्टॉपिंग से रोकते हैं।",
+    "shortcut_en": "NEP Core: High Variance / Overfitting (memorizing training noise) — fixed by Dropout, L1/L2 Regularization, Early Stopping, and More Diverse Data.",
+    "shortcut_hi": "मुख्य बिंदु: उच्च प्रसरण / ओवरफिटिंग (प्रशिक्षण डेटा के शोर को रट लेना) — उपचार: ड्रॉपआउट (Dropout), L1/L2 रेगुलराइजेशन, अर्ली स्टॉपिंग और अधिक डेटा।",
+    "formula_text": "B.C.A. — AI Ethics & Neural — Bias-Variance Overfitting Regularization",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.B.A. — Research Methodology",
+    "topic_name": "Type I Alpha vs Type II Beta Hypothesis Error",
+    "difficulty": "hard",
+    "question_en": "In statistical Hypothesis Testing (`H0`: Null Hypothesis that a new drug has no effect), which error occurs when a researcher REJECTS a TRUE Null Hypothesis (`False Positive`), controlled directly by significance level `α = 0.05`?",
+    "question_hi": "सांख्यिकीय परिकल्पना परीक्षण (`H0`: शून्य परिकल्पना) में जब कोई शोधकर्ता वास्तव में सत्य शून्य परिकल्पना (`True H0`) को गलती से अस्वीकार कर देता है (`False Positive`), तो यह कौन सी त्रुटि होती है?",
+    "options_en": [
+      "Type II Error (`β` — failing to reject a false H0)",
+      "Zero Sampling Error",
+      "Type I Error (`α` — False Positive)",
+      "Standard Error of Mean"
+    ],
+    "options_hi": [
+      "द्वितीय प्रकार की त्रुटि (`β` — असत्य को न नकारना)",
+      "शून्य प्रतिचयन त्रुटि",
+      "प्रथम प्रकार की त्रुटि / Type I Error (`α` — असत्य धनात्मक)",
+      "माध्य मानक त्रुटि"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Power of Test = `1 - β` (probability of correctly rejecting a genuinely false H0); lowering α too aggressively without raising sample size N inflates Type II error β.",
+    "explanation_hi": "सत्य H0 को अस्वीकार करना Type I त्रुटि (`α`, महत्व स्तर) है, जबकि असत्य H0 को स्वीकार कर लेना Type II त्रुटि (`β`) है।",
+    "shortcut_en": "NEP Core: Type I Error (`α` — False Positive).",
+    "shortcut_hi": "मुख्य बिंदु: प्रथम प्रकार की त्रुटि / Type I Error (`α` — असत्य धनात्मक)।",
+    "formula_text": "B.B.A. — Research Methodology — Type I Alpha vs Type II Beta Hypothesis Error",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.B.A. — Financial Management",
+    "topic_name": "Capital Project NPV Positive Rule",
+    "difficulty": "hard",
+    "question_en": "An expansion project needs `₹5,00,000` upfront at `t = 0` and promises Present Value (`PV`) of future discounted cash inflows equal to `₹6,25,000` (at 12% discount rate). Calculate Net Present Value (`NPV`) and Profitability Index (`PI`).",
+    "question_hi": "एक परियोजना में `t = 0` पर `₹5,00,000` निवेश पर भविष्य के नकद प्रवाह का वर्तमान मूल्य (`PV`) `₹6,25,000` प्राप्त होता है। शुद्ध वर्तमान मूल्य (`NPV`) और लाभप्रदता सूचकांक (`PI`) ज्ञात कीजिए।",
+    "options_en": [
+      "NPV = -₹1,25,000 (Reject); PI = 0.80",
+      "NPV = +₹6,25,000; PI = 5.00",
+      "NPV = +₹1,00,000; PI = 1.20",
+      "NPV = +₹1,25,000 (Accept); PI = 1.25"
+    ],
+    "options_hi": [
+      "-₹1,25,000 और 0.80",
+      "+₹6,25,000 और 5.00",
+      "+₹1,00,000 और 1.20",
+      "NPV = +₹1,25,000 (स्वीकार्य); PI = 1.25"
+    ],
+    "correct_option": 3,
+    "explanation_en": "NPV = PV(Inflows) - Outlay = 6,25,000 - 5,00,000 = +₹1,25,000 (>0 -> Accept). Profitability Index PI = 6,25,000 / 5,00,000 = 1.25 (>1 -> Accept).",
+    "explanation_hi": "NPV = 6,25,000 - 5,00,000 = +₹1,25,000 (धनात्मक -> स्वीकार्य); लाभप्रदता सूचकांक PI = PV / प्रारंभिक लागत = 6.25/5 = 1.25।",
+    "shortcut_en": "NEP Core: NPV = +₹1,25,000 (Accept); PI = 1.25.",
+    "shortcut_hi": "मुख्य बिंदु: NPV = +₹1,25,000 (स्वीकार्य); PI = 1.25।",
+    "formula_text": "B.B.A. — Financial Management — Capital Project NPV Positive Rule",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.B.A. — Project Management",
+    "topic_name": "CPM Critical Path Zero Float Rule",
+    "difficulty": "hard",
+    "question_en": "In Critical Path Method (CPM) project network scheduling, what exact mathematical characteristic defines the \"Critical Path\" determining the minimum total completion duration of the project?",
+    "question_hi": "परियोजना प्रबंधन की क्रिटिकल पाथ मेथड (CPM) में उस \"क्रिटिकल पाथ\" (Critical Path) की क्या गणितीय पहचान होती है जो परियोजना पूर्ण होने की न्यूनतम अवधि निर्धारित करता है?",
+    "options_en": [
+      "Shortest 1-day path having 100 days spare slack",
+      "Longest time path through the network where EVERY activity has ZERO Total Float / Slack (`LST − EST = 0`)",
+      "Any path containing purely dummy dashed arrows with zero hours",
+      "Randomly selected budget audit row"
+    ],
+    "options_hi": [
+      "100 दिन अतिरिक्त स्लैक वाला सबसे छोटा पथ",
+      "नेटवर्क का सबसे लंबा समय-पथ जिसमें प्रत्येक गतिविधि का स्लैक / फ्लोट शून्य (`Slack = 0`) होता है",
+      "केवल शून्य-अवधि डमी तीर",
+      "यादृच्छिक बजट पंक्ति"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Any 1-day delay on a critical-path task pushes the ENTIRE project deadline back by 1 day!",
+    "explanation_hi": "क्रिटिकल पाथ नेटवर्क का सबसे लंबा (न्यूनतम परियोजना समय तय करने वाला) पथ है जिसके किसी भी कार्य में 1 दिन की देरी पूरे प्रोजेक्ट में देरी कर देती है (शून्य फ्लोट)।",
+    "shortcut_en": "NEP Core: Longest time path through the network where EVERY activity has ZERO Total Float / Slack (`LST − EST = 0`).",
+    "shortcut_hi": "मुख्य बिंदु: नेटवर्क का सबसे लंबा समय-पथ जिसमें प्रत्येक गतिविधि का स्लैक / फ्लोट शून्य (`Slack = 0`) होता है।",
+    "formula_text": "B.B.A. — Project Management — CPM Critical Path Zero Float Rule",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.C.A. — Cloud & Security",
+    "topic_name": "Shared Responsibility IaaS vs SaaS",
+    "difficulty": "hard",
+    "question_en": "Under the Cloud Security \"Shared Responsibility Model\", when an enterprise hosts an ERP on `AWS EC2` (**IaaS**) versus using `Google Workspace` (**SaaS**), who is primarily responsible for OS kernel security patching inside `AWS EC2`?",
+    "question_hi": "क्लाउड सुरक्षा के \"साझा उत्तरदायित्व मॉडल\" (Shared Responsibility Model) में `AWS EC2` (**IaaS**) पर चल रहे सर्वर के ऑपरेटिंग सिस्टम (OS) कर्नेल की सुरक्षा पैचिंग की मुख्य जिम्मेदारी किसकी होती है?",
+    "options_en": [
+      "The Customer (Cloud provider secures underlying physical hardware/hypervisor; Customer secures guest OS patches, firewall, IAM & app data)",
+      "AWS engineers automatically rewrite customer SQL app bugs free daily",
+      "Nobody — firewalls are illegal on cloud VMs",
+      "Strictly ICANN domain registrars"
+    ],
+    "options_hi": [
+      "ग्राहक (Customer) की — क्लाउड प्रदाता भौतिक सर्वर व हाइपरवाइजर संभालता है, जबकि ग्राहक गेस्ट OS पैच, फ़ायरवॉल व डेटा की सुरक्षा करता है",
+      "AWS ग्राहक का ऐप कोड ठीक करता है",
+      "कोई नहीं — फ़ायरवॉल वर्जित हैं",
+      "ICANN डोमेन पंजीयक"
+    ],
+    "correct_option": 0,
+    "explanation_en": "In SaaS, vendor covers physical through app patches leaving customer responsible mainly for data governance, access MFA, and endpoints.",
+    "explanation_hi": "IaaS (EC2) में गेस्ट OS अपडेट, पोर्ट नियम व डेटा की सुरक्षा ग्राहक के जिम्मे रहती है, जबकि SaaS में विक्रेता ऐप व OS दोनों संभालता है।",
+    "shortcut_en": "NEP Core: The Customer (Cloud provider secures underlying physical hardware/hypervisor; Customer secures guest OS patches, firewall, IAM & app data).",
+    "shortcut_hi": "मुख्य बिंदु: ग्राहक (Customer) की — क्लाउड प्रदाता भौतिक सर्वर व हाइपरवाइजर संभालता है, जबकि ग्राहक गेस्ट OS पैच, फ़ायरवॉल व डेटा की सुरक्षा करता है।",
+    "formula_text": "B.C.A. — Cloud & Security — Shared Responsibility IaaS vs SaaS",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.Com. — Income Tax",
+    "topic_name": "Capital Gains Short vs Long Holding",
+    "difficulty": "hard",
+    "question_en": "Following the Finance (No. 2) Act, 2024 uniform simplification of Capital Gains holding periods (effective July 23, 2024), what TWO standardized holding period cutoffs now separate Long-Term Capital Assets (`LTCG`) from Short-Term (`STCG`) across ALL asset classes?",
+    "question_hi": "वित्त (सं. 2) अधिनियम, 2024 के सरलीकरण (23 जुलाई 2024 से प्रभावी) के बाद सभी पूंजीगत संपत्तियों के दीर्घकालिक (LTCG) वर्गीकरण हेतु किन दो मानक होल्डिंग अवधि सीमाओं को लागू किया गया है?",
+    "options_en": [
+      "6 months and 60 months respectively",
+      "36 months exclusively for everything",
+      "120 months for equity shares",
+      "12 months for ALL Listed Securities (equity, listed units/bonds) and 24 months for ALL Unlisted Securities, Real Estate/Immovable Property & Physical Gold/Other Assets"
+    ],
+    "options_hi": [
+      "6 व 60 माह",
+      "सभी के लिए 36 माह",
+      "शेयरों हेतु 120 माह",
+      "सभी सूचीबद्ध प्रतिभूतियों (Listed Securities) हेतु 12 महीने तथा अन्य सभी संपत्तियों (रियल एस्टेट, असूचीबद्ध शेयर, सोना) हेतु 24 महीने (36 माह सीमा समाप्त)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Note also 2024 rate updates: Listed equity/MF STCG Sec 111A raised 15%->20%, LTCG Sec 112A raised 10%->12.5% (with annual exemption hiked ₹1L->₹1.25L), and general LTCG unified at 12.5%.",
+    "explanation_hi": "जुलाई 2024 से पुरानी 36-माह की श्रेणी हटाकर केवल 2 होल्डिंग सीमाएं रखी गईं: 12 माह (सूचीबद्ध शेयर/यूनिट) और 24 माह (अचल संपत्ति, सोना, अनलिस्टेड)।",
+    "shortcut_en": "NEP Core: 12 months for ALL Listed Securities (equity, listed units/bonds) and 24 months for ALL Unlisted Securities, Real Estate/Immovable Property & Physical Gold/Other Assets.",
+    "shortcut_hi": "मुख्य बिंदु: सभी सूचीबद्ध प्रतिभूतियों (Listed Securities) हेतु 12 महीने तथा अन्य सभी संपत्तियों (रियल एस्टेट, असूचीबद्ध शेयर, सोना) हेतु 24 महीने (36 माह सीमा समाप्त)।",
+    "formula_text": "B.Com. — Income Tax — Capital Gains Short vs Long Holding",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Commerce & Tech",
+    "subject_name": "University NEP-2020 Core II",
+    "chapter_name": "B.Com. — Corporate Law",
+    "topic_name": "Private vs Public Co Limit & AGM",
+    "difficulty": "hard",
+    "question_en": "Under Section 2(68) and Section 96 of the Companies Act, 2013, what is the maximum member ceiling for a Private Limited Company (excluding present/past employee-members) and the maximum allowable gap between two consecutive Annual General Meetings (AGMs)?",
+    "question_hi": "कंपनी अधिनियम, 2013 की धारा 2(68) व धारा 96 के अनुसार एक प्राइवेट लिमिटेड कंपनी में (कर्मचारियों को छोड़कर) अधिकतम सदस्य सीमा तथा दो लगातार वार्षिक आम बैठकों (AGMs) के बीच अधिकतम अंतराल कितना हो सकता है?",
+    "options_en": [
+      "Max 50 members; max 36 months gap between AGMs",
+      "Max 500 members; max 6 months gap",
+      "Max 200 members; max 15 months between two AGMs (and within 6 months of financial year end)",
+      "Max 7 members; 24 months gap"
+    ],
+    "options_hi": [
+      "50 सदस्य व 36 माह",
+      "500 सदस्य व 6 माह",
+      "अधिकतम 200 सदस्य; दो AGMs के बीच अधिकतम 15 महीने का अंतराल (तथा वित्त वर्ष समाप्ति के 6 माह के भीतर)",
+      "7 सदस्य व 24 माह"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Recall Companies Act 1956 capped Private Co at 50 members; Companies Act 2013 expanded that cleanly to **200 members** (minimum 2; Public Co needs minimum 7 with no max ceiling).",
+    "explanation_hi": "कंपनी अधिनियम 2013 ने प्राइवेट कंपनी की सदस्य सीमा 50 से बढ़ाकर **200** की; और हर कैलेंडर वर्ष (अधिकतम 15 माह अंतराल) में AGM अनिवार्य है।",
+    "shortcut_en": "NEP Core: Max 200 members; max 15 months between two AGMs (and within 6 months of financial year end).",
+    "shortcut_hi": "मुख्य बिंदु: अधिकतम 200 सदस्य; दो AGMs के बीच अधिकतम 15 महीने का अंतराल (तथा वित्त वर्ष समाप्ति के 6 माह के भीतर)।",
+    "formula_text": "B.Com. — Corporate Law — Private vs Public Co Limit & AGM",
+    "est_time_sec": 60,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "gate-2026",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  }
+]

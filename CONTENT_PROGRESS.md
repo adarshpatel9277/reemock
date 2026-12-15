@@ -149,3 +149,26 @@
 | 2026-12-15T14:14:26.761Z | `content/batches/batch-089.json` | `published` | 50 | 50 | 0 | 0 | 50 | 250 links (`ibps-po-prelims`, `rrb-ntpc`, `sbi-po-prelims`, `ssc-cgl`, `ssc-chsl`) |
 | 2026-12-15T14:14:32.965Z | `content/batches/batch-090.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`uppsc-pcs`, `uppsc-ro-aro`, `upsc-cse-prelims`, `upsssc-lekhpal`) |
 | 2026-12-15T14:14:39.885Z | `content/batches/batch-091.json` | `published` | 50 | 50 | 0 | 0 | 50 | 300 links (`rrb-ntpc`, `ssc-cgl`, `ssc-chsl`, `ssc-gd`, `up-police`, `upsssc-pet`) |
+| 2026-12-15T15:55:41.800Z | `content/batches/batch-092.json` | `published` | 50 | 50 | 0 | 0 | 50 | 150 links (`up-police`, `up-police-si`, `upsssc-pet`) |
+| 2026-12-15T15:55:56.351Z | `content/batches/batch-093.json` | `published` | 50 | 50 | 0 | 0 | 50 | 150 links (`up-police-si`, `upsssc-lekhpal`, `upsssc-pet`) |
+| 2026-12-15T15:56:10.185Z | `content/batches/batch-094.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`cuet-ug`, `gate-2026`, `jee-main`, `neet-ug`) |
+| 2026-12-15T15:56:17.550Z | `content/batches/batch-095.json` | `published` | 50 | 50 | 0 | 0 | 50 | 150 links (`cuet-ug`, `neet-ug`, `ssc-cgl`) |
+| 2026-12-15T15:56:25.384Z | `content/batches/batch-096.json` | `published` | 50 | 50 | 0 | 0 | 50 | 150 links (`ctet`, `cuet-ug`, `up-tgt-pgt`) |
+| 2026-12-15T15:56:32.903Z | `content/batches/batch-097.json` | `published` | 50 | 50 | 0 | 0 | 50 | 150 links (`cuet-ug`, `uppsc-pcs`, `upsc-cse-prelims`) |
+| 2026-12-15T15:56:40.812Z | `content/batches/batch-098.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`cuet-ug`, `gate-2026`, `ibps-po-prelims`, `sbi-po-prelims`) |
+
+## 2026 Official Pattern Alignment & University NEP-2020 Even-Semester Rollout
+
+- **Targeted Question Expansion (Batches `#092`–`#098`, +350 Qs -> `5,392` published unique bilingual Qs)**:
+  - `#092` (`50` Qs): UP Police SI / Daroga 2026 (BNS / BNSS / BSA / Moolvidhi) -> `up-police-si`, `up-police`, `upsssc-pet`
+  - `#093` (`50` Qs): UPSSSC Lekhpal Revised 2026 (Land Units, DI, Rural Dev) -> `upsssc-lekhpal`, `upsssc-pet`, `up-police-si`
+  - `#094` (`50` Qs): JEE / NEET Chemistry Booster -> `neet-ug`, `jee-main`, `cuet-ug`, `gate-2026`
+  - `#095` (`50` Qs): NEET NCERT Biology Booster -> `neet-ug`, `cuet-ug`, `ssc-cgl`
+  - `#096` (`50` Qs): CTET Paper I & II 2026 (EVS, Math Pedagogy, Language Pedagogy) -> `ctet`, `up-tgt-pgt`, `cuet-ug`
+  - `#097` (`50` Qs): University B.A. NEP-2020 Core (Sociology, Geography, English Lit, Hindi Lit) -> `cuet-ug`, `uppsc-pcs`, `upsc-cse-prelims`
+  - `#098` (`50` Qs): University B.C.A. / B.Com. / B.B.A. NEP-2020 Core II (AI, Cloud, Data Mining, MIS, Income Tax, Auditing, Research Methodology, Financial Management) -> `cuet-ug`, `gate-2026`, `ibps-po-prelims`, `sbi-po-prelims`
+- **Cross-Exam Shared Pool Sync (`scripts/cross-map-pools.mjs`)**: Added `2,345` `#17 question_exam_map` cross-mappings (bringing total `question_exam_map` rows to `25,943`) without duplicating question rows.
+- **2026 Competitive & NEP-2020 University Test Assembly (`scripts/align-2026-mocks-and-university.mjs`)**:
+  - Updated `22` existing unattempted mocks and created `6` new Tier-2 / Paper-II / 2026 Full Mocks (`28` aligned Full Mocks + synced `exams.pattern_json` across all 22 exams while keeping the 4 attempted legacy mocks untouched).
+  - Created `124` playable Even-Semester (`Sem 2, 4, 6`, `+2 / 0 neg`, `30 min`) bilingual MCQ slot tests (`Slot #001` across **75/75** University Even-Semester subjects + `Slot #002` across `49` high-pool subjects).
+  - Live verified totals: `5,392` published unique questions | `25,943` `question_exam_map` rows | `863` total `mock_tests` (`725` competitive + `138` university) | `0` empty tests | `0` Hindi characters in `mock_tests.title`/`topic_name`.
