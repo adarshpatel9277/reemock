@@ -12,6 +12,7 @@ import {
   Lock,
   Play,
   Sparkles,
+  Swords,
   TrendingUp,
   Trophy,
   Zap,
@@ -394,6 +395,13 @@ export default async function DashboardPage({ searchParams }) {
               PYQ Library
             </Link>
           )}
+          <Link
+            href="/battle"
+            className="inline-flex items-center gap-1.5 rounded-xl border border-orange-200 bg-[#FFF7ED] px-4 py-2 text-xs font-bold text-[#FF6B00] transition hover:border-[#FF6B00] sm:text-sm"
+          >
+            <Swords className="h-3.5 w-3.5" />
+            <span>Challenge a Friend</span>
+          </Link>
           <Link
             href="/batches"
             className="inline-flex items-center gap-1.5 rounded-xl bg-[#0E1324] px-4 py-2 text-xs font-semibold text-white transition hover:bg-slate-800 sm:text-sm"

@@ -17,6 +17,7 @@ import {
   Newspaper,
   Radio,
   SlidersHorizontal,
+  Swords,
   Trophy,
   User,
   Zap,
@@ -95,6 +96,12 @@ export default function StudentNavSidebar({
       href: '/speed-maths',
       label: 'Speed Maths',
       Icon: Calculator,
+      show: true,
+    },
+    {
+      href: '/battle',
+      label: 'Battle Room',
+      Icon: Swords,
       show: true,
     },
     {
