@@ -11,6 +11,7 @@ import {
   Crown,
   FileText,
   Gift,
+  Keyboard,
   LayoutDashboard,
   Newspaper,
   Radio,
@@ -81,6 +82,12 @@ export default function StudentNavSidebar({
       label: 'Memory Rescue',
       Icon: Brain,
       badge: memoryRescueDueCount > 0 ? `${memoryRescueDueCount} due` : null,
+      show: true,
+    },
+    {
+      href: '/typing-test',
+      label: 'Typing Test',
+      Icon: Keyboard,
       show: true,
     },
     {
