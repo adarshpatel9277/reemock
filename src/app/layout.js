@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { Inter, Noto_Sans_Devanagari, Geist_Mono } from 'next/font/google';
 import { Megaphone } from 'lucide-react';
-import TopProgressBar from '@/components/TopProgressBar';
+import TopNavProgress from '@/components/TopNavProgress';
 import PwaInstallPrompt from '@/components/PwaInstallPrompt';
 import SiteSettingsProvider from '@/components/SiteSettingsContext';
 import { getSiteSettings } from '@/lib/siteSettings';
@@ -72,7 +72,7 @@ export default async function RootLayout({ children }) {
       className={`${inter.variable} ${devanagari.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full bg-white font-sans text-[#0E1324] antialiased">
-        <TopProgressBar />
+        <TopNavProgress />
         {settings.announcement_enabled && settings.announcement_text && (
           <div
             style={{ backgroundColor: settings.brand_primary }}
