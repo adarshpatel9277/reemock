@@ -1,0 +1,1752 @@
+[
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Number Series",
+    "topic_name": "Square Difference Alternating",
+    "difficulty": "easy",
+    "question_en": "Find the missing term in the series: `3, 7, 16, 32, 57, ?`.",
+    "question_hi": "श्रेणी `3, 7, 16, 32, 57, ?` में अगला पद ज्ञात कीजिए।",
+    "options_en": [
+      "93",
+      "89",
+      "95",
+      "91"
+    ],
+    "options_hi": [
+      "93",
+      "89",
+      "95",
+      "91"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Differences: +4(2²), +9(3²), +16(4²), +25(5²), +36(6²) -> 57 + 36 = 93.",
+    "explanation_hi": "57 + 36 = 93।",
+    "shortcut_en": "Differences: +4(2²), +9(3²), +16(4²), +25(5²), +36(6²) -> 57 + 36 = 93.",
+    "shortcut_hi": "57 + 36 = 93।",
+    "formula_text": "+n² increments",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Letter Series",
+    "topic_name": "Reverse Alphabet Step -3",
+    "difficulty": "easy",
+    "question_en": "Complete the letter series: `Z, W, T, Q, N, ?`.",
+    "question_hi": "अक्षर श्रेणी `Z, W, T, Q, N, ?` को पूर्ण कीजिए।",
+    "options_en": [
+      "L",
+      "J",
+      "M",
+      "K"
+    ],
+    "options_hi": [
+      "L",
+      "J",
+      "M",
+      "K"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Each letter decreases by -3: N(14) - 3 = K(11).",
+    "explanation_hi": "प्रत्येक में -3 करने पर N - 3 = K प्राप्त होगा।",
+    "shortcut_en": "Each letter decreases by -3: N(14) - 3 = K(11).",
+    "shortcut_hi": "प्रत्येक में -3 करने पर N - 3 = K प्राप्त होगा।",
+    "formula_text": "-3 step",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Word Analogy",
+    "topic_name": "Railway Equipment Speed vs Pressure",
+    "difficulty": "easy",
+    "question_en": "Odometer : Distance :: Speedometer : ?",
+    "question_hi": "ओडोमीटर : दूरी :: स्पीडोमीटर : ?",
+    "options_en": [
+      "Temperature",
+      "Speed",
+      "Altitude",
+      "Weight"
+    ],
+    "options_hi": [
+      "तापमान",
+      "चाल / गति",
+      "ऊँचाई",
+      "भार"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Odometer measures distance; Speedometer measures instantaneous speed.",
+    "explanation_hi": "ओडोमीटर दूरी तथा स्पीडोमीटर चाल मापता है।",
+    "shortcut_en": "Odometer measures distance; Speedometer measures instantaneous speed.",
+    "shortcut_hi": "ओडोमीटर दूरी तथा स्पीडोमीटर चाल मापता है।",
+    "formula_text": "Instrument-quantity relation",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Alphabet Reverse Value Sum",
+    "difficulty": "easy",
+    "question_en": "If `A = 1`, `B = 2`, ..., `Z = 26`, and `\"PEN\"` = `35`, what does `\"RAIL\"` equal?",
+    "question_hi": "यदि `A=1...Z=26` तथा `\"PEN\" = 35` हो, तो `\"RAIL\"` का मान क्या होगा?",
+    "options_en": [
+      "38",
+      "42",
+      "40",
+      "44"
+    ],
+    "options_hi": [
+      "38",
+      "42",
+      "40",
+      "44"
+    ],
+    "correct_option": 2,
+    "explanation_en": "R(18) + A(1) + I(9) + L(12) = 40.",
+    "explanation_hi": "18 + 1 + 9 + 12 = 40।",
+    "shortcut_en": "R(18) + A(1) + I(9) + L(12) = 40.",
+    "shortcut_hi": "18 + 1 + 9 + 12 = 40।",
+    "formula_text": "Sum of letter ranks",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Odd One Out",
+    "topic_name": "Prime Cube vs Non-Cube",
+    "difficulty": "easy",
+    "question_en": "Identify the odd number out: `27, 64, 125, 196, 343`.",
+    "question_hi": "असंगत संख्या चुनिए: `27, 64, 125, 196, 343`।",
+    "options_en": [
+      "196",
+      "27",
+      "125",
+      "343"
+    ],
+    "options_hi": [
+      "196",
+      "27",
+      "125",
+      "343"
+    ],
+    "correct_option": 0,
+    "explanation_en": "27(3³), 64(4³), 125(5³), 343(7³) are perfect cubes, while 196 = 14² is only a square.",
+    "explanation_hi": "196 (14²) को छोड़कर अन्य सभी पूर्ण घन हैं।",
+    "shortcut_en": "27(3³), 64(4³), 125(5³), 343(7³) are perfect cubes, while 196 = 14² is only a square.",
+    "shortcut_hi": "196 (14²) को छोड़कर अन्य सभी पूर्ण घन हैं।",
+    "formula_text": "Cubes vs square",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Direction Sense",
+    "topic_name": "West Turn Left Then Right",
+    "difficulty": "easy",
+    "question_en": "A loco pilot walks 100 m West from the cabin, turns left and walks 50 m, then turns right and walks 20 m. Which direction is he facing now?",
+    "question_hi": "एक लोको पायलट केबिन से 100 मी पश्चिम जाकर बाएं मुड़ता है व 50 मी चलता है, फिर दाएं मुड़कर 20 मी चलता है। अब वह किस दिशा की ओर उन्मुख है?",
+    "options_en": [
+      "South",
+      "East",
+      "West",
+      "North"
+    ],
+    "options_hi": [
+      "दक्षिण",
+      "पूर्व",
+      "पश्चिम",
+      "उत्तर"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Left turn + Right turn cancel out -> still facing original West direction.",
+    "explanation_hi": "बायाँ + दायाँ मुड़ना निरस्त होने पर प्रारंभिक पश्चिम दिशा ही रहेगी।",
+    "shortcut_en": "Left turn + Right turn cancel out -> still facing original West direction.",
+    "shortcut_hi": "बायाँ + दायाँ मुड़ना निरस्त होने पर प्रारंभिक पश्चिम दिशा ही रहेगी।",
+    "formula_text": "L + R cancels",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Blood Relations",
+    "topic_name": "Mother Sister Husband Relation",
+    "difficulty": "easy",
+    "question_en": "Pointing to a boy, Neha said, \"He is the son of my mother's only brother.\" How is that boy related to Neha?",
+    "question_hi": "एक लड़के की ओर इशारा कर नेहा ने कहा, \"वह मेरी माता के इकलौते भाई का पुत्र है।\" वह लड़का नेहा का कौन है?",
+    "options_en": [
+      "Brother",
+      "Nephew",
+      "Maternal Cousin (ममेरा भाई)",
+      "Uncle"
+    ],
+    "options_hi": [
+      "सगा भाई",
+      "भतीजा",
+      "ममेरा भाई (Cousin)",
+      "चाचा"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Mother's brother = Mama; Mama's son = Maternal Cousin.",
+    "explanation_hi": "मामा का पुत्र = ममेरा भाई।",
+    "shortcut_en": "Mother's brother = Mama; Mama's son = Maternal Cousin.",
+    "shortcut_hi": "मामा का पुत्र = ममेरा भाई।",
+    "formula_text": "Mother's brother's son",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Mathematical Operations",
+    "topic_name": "BODMAS Sign Replace Simple",
+    "difficulty": "easy",
+    "question_en": "If `P` means `÷`, `Q` means `×`, `R` means `+`, and `S` means `-`, evaluate `36 P 6 Q 4 R 8 S 5`.",
+    "question_hi": "यदि `P` का अर्थ `÷`, `Q` का `×`, `R` का `+` तथा `S` का `-` हो, तो `36 P 6 Q 4 R 8 S 5` का मान ज्ञात कीजिए।",
+    "options_en": [
+      "27",
+      "25",
+      "29",
+      "24"
+    ],
+    "options_hi": [
+      "27",
+      "25",
+      "29",
+      "24"
+    ],
+    "correct_option": 0,
+    "explanation_en": "36 ÷ 6 × 4 + 8 - 5 = 24 + 8 - 5 = 27.",
+    "explanation_hi": "6 × 4 + 8 - 5 = 27।",
+    "shortcut_en": "36 ÷ 6 × 4 + 8 - 5 = 24 + 8 - 5 = 27.",
+    "shortcut_hi": "6 × 4 + 8 - 5 = 27।",
+    "formula_text": "Substitute then BODMAS",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Venn Diagram",
+    "topic_name": "Gold Metals Matter Diagram",
+    "difficulty": "easy",
+    "question_en": "Which Venn diagram correctly connects: \"Gold\", \"Metals\", \"Elements\"?",
+    "question_hi": "\"सोना (Gold)\", \"धातु (Metals)\" और \"तत्व (Elements)\" के बीच सही संबंध कौन सा है?",
+    "options_en": [
+      "Three disjoint circles",
+      "Three strictly concentric circles (Gold inside Metals inside Elements)",
+      "Metals inside Gold",
+      "Elements partially intersecting Gold"
+    ],
+    "options_hi": [
+      "तीन अलग वृत्त",
+      "तीन संकेंद्री वृत्त (सोना ⊂ धातु ⊂ तत्व)",
+      "सोने में धातु",
+      "आंशिक कटाव"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Gold is a Metal, and every pure Metal is an Element.",
+    "explanation_hi": "सोना धातु है और सभी शुद्ध धातु तत्व होते हैं।",
+    "shortcut_en": "Gold is a Metal, and every pure Metal is an Element.",
+    "shortcut_hi": "सोना धातु है और सभी शुद्ध धातु तत्व होते हैं।",
+    "formula_text": "Subset chain",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Order & Ranking",
+    "topic_name": "Class Rank Top & Bottom",
+    "difficulty": "easy",
+    "question_en": "Ramesh ranks 9th from the top and 38th from the bottom in a class merit list. How many students are in the class?",
+    "question_hi": "एक कक्षा सूची में रमेश ऊपर से 9वें व नीचे से 38वें स्थान पर है। कक्षा में कुल कितने छात्र हैं?",
+    "options_en": [
+      "47",
+      "45",
+      "48",
+      "46"
+    ],
+    "options_hi": [
+      "47",
+      "45",
+      "48",
+      "46"
+    ],
+    "correct_option": 3,
+    "explanation_en": "9 + 38 - 1 = 46.",
+    "explanation_hi": "9 + 38 - 1 = 46।",
+    "shortcut_en": "9 + 38 - 1 = 46.",
+    "shortcut_hi": "9 + 38 - 1 = 46।",
+    "formula_text": "T + B - 1",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Mirror Image",
+    "topic_name": "Word AMBULANCE Horizontal Check",
+    "difficulty": "easy",
+    "question_en": "Among the capital English letters `A, H, I, M, N, O, T, U, V, W, X`, which letter does NOT look identical to itself in a vertical mirror?",
+    "question_hi": "बड़े अक्षरों `A, H, I, M, N, O, T, U, V, W, X` में कौन सा अक्षर ऊर्ध्वाधर दर्पण में स्वयं जैसा नहीं दिखता?",
+    "options_en": [
+      "H",
+      "M",
+      "N",
+      "W"
+    ],
+    "options_hi": [
+      "H",
+      "M",
+      "N",
+      "W"
+    ],
+    "correct_option": 2,
+    "explanation_en": "11 symmetric capital letters (`A, H, I, M, O, T, U, V, W, X, Y`) are mirror-invariant; `N` flips horizontally.",
+    "explanation_hi": "केवल `N` दर्पण में पलट जाता है; A, H, I, M, O, T, U, V, W, X, Y अपरिवर्तित रहते हैं।",
+    "shortcut_en": "11 symmetric capital letters (`A, H, I, M, O, T, U, V, W, X, Y`) are mirror-invariant; `N` flips horizontally.",
+    "shortcut_hi": "केवल `N` दर्पण में पलट जाता है; A, H, I, M, O, T, U, V, W, X, Y अपरिवर्तित रहते हैं।",
+    "formula_text": "Vertical bilateral symmetry",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Number Analogy",
+    "topic_name": "Double Plus Two Analogy",
+    "difficulty": "easy",
+    "question_en": "14 : 30 :: 23 : ?",
+    "question_hi": "14 : 30 :: 23 : ?",
+    "options_en": [
+      "46",
+      "48",
+      "50",
+      "45"
+    ],
+    "options_hi": [
+      "46",
+      "48",
+      "50",
+      "45"
+    ],
+    "correct_option": 1,
+    "explanation_en": "14 × 2 + 2 = 30 -> 23 × 2 + 2 = 48.",
+    "explanation_hi": "23 × 2 + 2 = 48।",
+    "shortcut_en": "14 × 2 + 2 = 30 -> 23 × 2 + 2 = 48.",
+    "shortcut_hi": "23 × 2 + 2 = 48।",
+    "formula_text": "2n + 2",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Letter Analogy",
+    "topic_name": "Reverse Pair A-Z M-N",
+    "difficulty": "easy",
+    "question_en": "AZ : BY :: CX : ?",
+    "question_hi": "AZ : BY :: CX : ?",
+    "options_en": [
+      "EV",
+      "DX",
+      "DV",
+      "DW"
+    ],
+    "options_hi": [
+      "EV",
+      "DX",
+      "DV",
+      "DW"
+    ],
+    "correct_option": 3,
+    "explanation_en": "First letter goes +1 (A->B->C->D), second goes -1 (Z->Y->X->W) -> DW.",
+    "explanation_hi": "पहला +1, दूसरा -1 => DW।",
+    "shortcut_en": "First letter goes +1 (A->B->C->D), second goes -1 (Z->Y->X->W) -> DW.",
+    "shortcut_hi": "पहला +1, दूसरा -1 => DW।",
+    "formula_text": "Opposite alphabet pairs advancing",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Calendars",
+    "topic_name": "Month Days Same Day Check",
+    "difficulty": "easy",
+    "question_en": "If the 3rd of a month is a Monday, which day of the week falls on the 24th of the SAME month?",
+    "question_hi": "यदि किसी माह की 3 तारीख को सोमवार है, तो उसी माह की 24 तारीख को कौन सा दिन होगा?",
+    "options_en": [
+      "Monday",
+      "Tuesday",
+      "Sunday",
+      "Saturday"
+    ],
+    "options_hi": [
+      "सोमवार",
+      "मंगलवार",
+      "रविवार",
+      "शनिवार"
+    ],
+    "correct_option": 0,
+    "explanation_en": "24 - 3 = 21 days = 3 exact weeks (0 odd days) -> Monday.",
+    "explanation_hi": "24 - 3 = 21 दिन (0 विषम दिन) => सोमवार।",
+    "shortcut_en": "24 - 3 = 21 days = 3 exact weeks (0 odd days) -> Monday.",
+    "shortcut_hi": "24 - 3 = 21 दिन (0 विषम दिन) => सोमवार।",
+    "formula_text": "Multiples of 7 repeat day",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Logical Sequence",
+    "topic_name": "Railway Journey Order",
+    "difficulty": "easy",
+    "question_en": "Arrange logically: 1. Board Train, 2. Book Ticket, 3. Reach Destination, 4. Platform Arrival, 5. Deboard.",
+    "question_hi": "सही क्रम चुनिए: 1. ट्रेन में चढ़ना, 2. टिकट बुक करना, 3. गंतव्य पहुँचना, 4. प्लेटफॉर्म पर आना, 5. ट्रेन से उतरना।",
+    "options_en": [
+      "2, 1, 4, 3, 5",
+      "2, 4, 1, 3, 5",
+      "4, 2, 1, 3, 5",
+      "2, 4, 1, 5, 3"
+    ],
+    "options_hi": [
+      "2, 1, 4, 3, 5",
+      "2, 4, 1, 3, 5",
+      "4, 2, 1, 3, 5",
+      "2, 4, 1, 5, 3"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Book Ticket (2) -> Reach Platform (4) -> Board Train (1) -> Reach Destination (3) -> Deboard (5).",
+    "explanation_hi": "टिकट बुकिंग -> प्लेटफॉर्म -> चढ़ना -> गंतव्य -> उतरना (2, 4, 1, 3, 5)।",
+    "shortcut_en": "Book Ticket (2) -> Reach Platform (4) -> Board Train (1) -> Reach Destination (3) -> Deboard (5).",
+    "shortcut_hi": "टिकट बुकिंग -> प्लेटफॉर्म -> चढ़ना -> गंतव्य -> उतरना (2, 4, 1, 3, 5)।",
+    "formula_text": "Chronological order",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Linear Puzzle",
+    "topic_name": "Seven Trains Seven Platforms",
+    "difficulty": "moderate",
+    "question_en": "Seven trains P, Q, R, S, T, U, V arrive on 7 consecutive platforms 1 to 7 (north-to-south). R is at Platform 4. P is immediately above R. T is at Platform 7. Q is strictly between R and V, and V is immediately above T. U is at Platform 1. Which platform is S on?",
+    "question_hi": "सात ट्रेनें P, Q, R, S, T, U, V प्लेटफॉर्म 1 से 7 पर हैं। R=4, P ठीक R के ऊपर (3), T=7, V ठीक T के ऊपर (6), Q ठीक R व V के बीच, और U=1 है। S किस प्लेटफॉर्म पर है?",
+    "options_en": [
+      "Platform 5",
+      "Platform 3",
+      "Platform 6",
+      "Platform 2"
+    ],
+    "options_hi": [
+      "प्लेटफॉर्म 5",
+      "प्लेटफॉर्म 3",
+      "प्लेटफॉर्म 6",
+      "प्लेटफॉर्म 2"
+    ],
+    "correct_option": 3,
+    "explanation_en": "U=1, P=3, R=4, Q=5 (between 4 & 6), V=6, T=7 -> remaining Platform 2 belongs to S.",
+    "explanation_hi": "U=1, S=2, P=3, R=4, Q=5, V=6, T=7 => S प्लेटफॉर्म 2 पर है।",
+    "shortcut_en": "U=1, P=3, R=4, Q=5 (between 4 & 6), V=6, T=7 -> remaining Platform 2 belongs to S.",
+    "shortcut_hi": "U=1, S=2, P=3, R=4, Q=5, V=6, T=7 => S प्लेटफॉर्म 2 पर है।",
+    "formula_text": "Slot elimination",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Circular Puzzle",
+    "topic_name": "8 People Center Facing Opposite Check",
+    "difficulty": "moderate",
+    "question_en": "Eight friends A through H sit evenly around a circle facing center in anti-clockwise (Right) order: A, B, C, D, E, F, G, H (with A opposite E, and F strictly between E and G). Who sits immediate RIGHT of F?",
+    "question_hi": "आठ मित्र A, B, C, D, E, F, G, H केंद्र की ओर गोल मेज पर बैठे हैं। वामावर्त (दाएं) क्रम में A, B, C, D, E, F, G, H हैं (A, E के सामने है; F, E व G के बीच है)। F के ठीक दाएं कौन बैठा है?",
+    "options_en": [
+      "G",
+      "E",
+      "H",
+      "D"
+    ],
+    "options_hi": [
+      "G",
+      "E",
+      "H",
+      "D"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Moving right (anti-clockwise) from F goes directly to G.",
+    "explanation_hi": "वामावर्त (दाएं) क्रम में F के ठीक बाद G बैठा है।",
+    "shortcut_en": "Moving right (anti-clockwise) from F goes directly to G.",
+    "shortcut_hi": "वामावर्त (दाएं) क्रम में F के ठीक बाद G बैठा है।",
+    "formula_text": "ACW = Right",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Syllogism",
+    "topic_name": "Three Statements Railway Doubt Check",
+    "difficulty": "moderate",
+    "question_en": "Statements: All stations are tracks. Some tracks are bridges. No bridge is a tunnel. Conclusions: I. Some tracks are NOT tunnels. II. No station is a tunnel.",
+    "question_hi": "कथन: सभी स्टेशन ट्रैक हैं। कुछ ट्रैक पुल हैं। कोई पुल सुरंग नहीं है। निष्कर्ष I: कुछ ट्रैक सुरंग नहीं हैं। II: कोई स्टेशन सुरंग नहीं है।",
+    "options_en": [
+      "Only Conclusion II follows",
+      "Only Conclusion I follows",
+      "Both I and II follow",
+      "Neither follows"
+    ],
+    "options_hi": [
+      "केवल II",
+      "केवल निष्कर्ष I अनुसरण करता है",
+      "दोनों I व II",
+      "कोई नहीं"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Tracks overlapping bridges cannot be tunnels (I follows); Station has no direct exclusion with tunnel (II doubtful).",
+    "explanation_hi": "पुल के अंतर्गत आने वाले कुछ ट्रैक सुरंग नहीं हैं => केवल निष्कर्ष I सत्य है।",
+    "shortcut_en": "Tracks overlapping bridges cannot be tunnels (I follows); Station has no direct exclusion with tunnel (II doubtful).",
+    "shortcut_hi": "पुल के अंतर्गत आने वाले कुछ ट्रैक सुरंग नहीं हैं => केवल निष्कर्ष I सत्य है।",
+    "formula_text": "Some A are B + No B is C -> Some A not C",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Statement & Conclusion",
+    "topic_name": "Urban Metro Decongestion Logic",
+    "difficulty": "moderate",
+    "question_en": "Statement: \"Since the Metro Rail Phase-2 opened along the East-West corridor, private car traffic volume along that road dropped by 28%.\" Which Conclusion follows logically?",
+    "question_hi": "कथन: \"पूर्व-पश्चिम कॉरिडोर पर मेट्रो रेल फेज-2 शुरू होने के बाद उस मार्ग पर निजी कार यातायात में 28% की कमी आई है।\" कौन सा निष्कर्ष निकलता है?",
+    "options_en": [
+      "Private cars are banned by law citywide",
+      "All buses stopped running permanently",
+      "Many commuters shifted from private cars to the new Metro corridor",
+      "Fuel prices fell by 28%"
+    ],
+    "options_hi": [
+      "निजी कारें कानूनन बंद हैं",
+      "सभी बसें बंद हो गईं",
+      "कई यात्रियों ने निजी कारों के बजाय नई मेट्रो सेवा का उपयोग शुरू कर दिया",
+      "ईंधन 28% सस्ता हुआ"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Reduced car congestion right after Metro Phase-2 launch supports commuter shift to Metro.",
+    "explanation_hi": "मेट्रो शुरू होते ही निजी कार यातायात घटने का तार्किक निष्कर्ष यात्रियों का मेट्रो की ओर शिफ्ट होना है।",
+    "shortcut_en": "Reduced car congestion right after Metro Phase-2 launch supports commuter shift to Metro.",
+    "shortcut_hi": "मेट्रो शुरू होते ही निजी कार यातायात घटने का तार्किक निष्कर्ष यात्रियों का मेट्रो की ओर शिफ्ट होना है।",
+    "formula_text": "Direct causal inference",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Row Matrix Word Code",
+    "difficulty": "moderate",
+    "question_en": "In a code: \"fast metro train\" = \"ki ma po\", \"train reaches station\" = \"po ru ta\", \"metro station clean\" = \"ma ru zi\". Find the code for \"clean\".",
+    "question_hi": "कूट: \"fast metro train\" = \"ki ma po\", \"train reaches station\" = \"po ru ta\", \"metro station clean\" = \"ma ru zi\" में \"clean\" का कूट क्या होगा?",
+    "options_en": [
+      "ma",
+      "ru",
+      "po",
+      "zi"
+    ],
+    "options_hi": [
+      "ma",
+      "ru",
+      "po",
+      "zi"
+    ],
+    "correct_option": 3,
+    "explanation_en": "metro = ma (1 & 3), station = ru (2 & 3) -> remaining in 3rd sentence \"clean\" = zi.",
+    "explanation_hi": "metro = ma और station = ru => शेष \"clean\" = zi।",
+    "shortcut_en": "metro = ma (1 & 3), station = ru (2 & 3) -> remaining in 3rd sentence \"clean\" = zi.",
+    "shortcut_hi": "metro = ma और station = ru => शेष \"clean\" = zi।",
+    "formula_text": "Eliminate common pairs",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Number Series",
+    "topic_name": "Mixed Square + Prime Step Series",
+    "difficulty": "moderate",
+    "question_en": "Find the wrong term in the series: `6, 11, 21, 36, 55, 81`.",
+    "question_hi": "श्रेणी `6, 11, 21, 36, 55, 81` में गलत संख्या कौन सी है?",
+    "options_en": [
+      "36",
+      "55",
+      "21",
+      "81"
+    ],
+    "options_hi": [
+      "36",
+      "55",
+      "21",
+      "81"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Differences: +5, +10, +15, +20, +25 -> 36 + 20 = 56 (instead of 55), and 56 + 25 = 81!",
+    "explanation_hi": "अंतर +5, +10, +15, +20, +25 होना चाहिए => 36 + 20 = 56 (55 गलत है)।",
+    "shortcut_en": "Differences: +5, +10, +15, +20, +25 -> 36 + 20 = 56 (instead of 55), and 56 + 25 = 81!",
+    "shortcut_hi": "अंतर +5, +10, +15, +20, +25 होना चाहिए => 36 + 20 = 56 (55 गलत है)।",
+    "formula_text": "Differences +5,+10,+15,+20,+25",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Inequalities",
+    "topic_name": "Double Split Inequality Verification",
+    "difficulty": "moderate",
+    "question_en": "Statements: `K > L ≥ M = N; P ≤ N < Q`. Which conclusion is DEFINITELY TRUE?",
+    "question_hi": "कथन: `K > L ≥ M = N; P ≤ N < Q` में कौन सा निष्कर्ष निश्चित रूप से सत्य है?",
+    "options_en": [
+      "K > P",
+      "Q > K",
+      "L < P",
+      "M > Q"
+    ],
+    "options_hi": [
+      "K > P",
+      "Q > K",
+      "L < P",
+      "M > Q"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Connecting at N: `K > L ≥ M = N ≥ P` -> strict `>` dominates -> `K > P` is 100% true!",
+    "explanation_hi": "N पर जोड़ने पर K > L ≥ M = N ≥ P => K > P निश्चित रूप से सत्य है।",
+    "shortcut_en": "Connecting at N: `K > L ≥ M = N ≥ P` -> strict `>` dominates -> `K > P` is 100% true!",
+    "shortcut_hi": "N पर जोड़ने पर K > L ≥ M = N ≥ P => K > P निश्चित रूप से सत्य है।",
+    "formula_text": "Bridge common variable N",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Data Sufficiency",
+    "topic_name": "Time To Meet From Opposite Towns",
+    "difficulty": "moderate",
+    "question_en": "Question: On what DAY did Aman reach Delhi? Statement I: Aman left Mumbai at 10:00 AM on Tuesday. Statement II: His train journey took 18 hours.",
+    "question_hi": "प्रश्न: अमन किस दिन दिल्ली पहुँचा? कथन I: अमन मंगलवार सुबह 10:00 बजे मुंबई से चला। कथन II: ट्रेन यात्रा में 18 घंटे लगे।",
+    "options_en": [
+      "Statement I alone",
+      "Statement II alone",
+      "Even together not sufficient",
+      "Both Statements I and II together are necessary"
+    ],
+    "options_hi": [
+      "केवल I",
+      "केवल II",
+      "दोनों अपर्याप्त",
+      "कथन I और II दोनों एक साथ आवश्यक हैं"
+    ],
+    "correct_option": 3,
+    "explanation_en": "10:00 AM Tuesday + 18 hours = 04:00 AM Wednesday unambiguously -> Both statements I and II together are necessary.",
+    "explanation_hi": "मंगलवार सुबह 10:00 बजे + 18 घंटे = बुधवार प्रातः 04:00 बजे -> दोनों कथन आवश्यक हैं।",
+    "shortcut_en": "10:00 AM Tuesday + 18 hours = 04:00 AM Wednesday unambiguously -> Both statements I and II together are necessary.",
+    "shortcut_hi": "मंगलवार सुबह 10:00 बजे + 18 घंटे = बुधवार प्रातः 04:00 बजे -> दोनों कथन आवश्यक हैं।",
+    "formula_text": "Exact timestamp avoids edge ambiguity",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Box Puzzle",
+    "topic_name": "Six Boxes Stacked Top Bottom",
+    "difficulty": "moderate",
+    "question_en": "Six parcel boxes A, B, C, D, E, F are stacked vertically (1 bottom to 6 top). Only 2 boxes sit between A and F (F is above A). C is immediately below A at position 1, E is at the top (6), and B sits immediately above D. Which box sits immediately between B and A?",
+    "question_hi": "छह डिब्बे नीचे से ऊपर (1 से 6) रखे हैं: A व F के बीच 2 डिब्बे हैं (F, A से ऊपर है), C ठीक A के नीचे (तल 1 पर) है, E शीर्ष (6) पर है और B ठीक D के ऊपर है। B और A के ठीक बीच कौन सा डिब्बा है?",
+    "options_en": [
+      "F",
+      "C",
+      "D",
+      "E"
+    ],
+    "options_hi": [
+      "F",
+      "C",
+      "D",
+      "E"
+    ],
+    "correct_option": 2,
+    "explanation_en": "C=1, A=2, D=3, B=4, F=5, E=6 -> D lies between B(4) and A(2).",
+    "explanation_hi": "क्रम नीचे से ऊपर: C(1), A(2), D(3), B(4), F(5), E(6) => B व A के बीच D है।",
+    "shortcut_en": "C=1, A=2, D=3, B=4, F=5, E=6 -> D lies between B(4) and A(2).",
+    "shortcut_hi": "क्रम नीचे से ऊपर: C(1), A(2), D(3), B(4), F(5), E(6) => B व A के बीच D है।",
+    "formula_text": "Fix anchor C=1, A=2, F=5",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Clocks",
+    "topic_name": "Hands Coincide 0° Between 4 and 5",
+    "difficulty": "moderate",
+    "question_en": "At what exact time between `4:00` and `5:00` do the hour and minute hands of a clock COINCIDE (0° angle)?",
+    "question_hi": "`4:00` से `5:00` के बीच किस ठीक समय पर घड़ी की दोनों सुइयाँ संपाती (0° पर एक साथ) होंगी?",
+    "options_en": [
+      "21 9/11 min past 4",
+      "20 min past 4",
+      "22 2/11 min past 4",
+      "24 min past 4"
+    ],
+    "options_hi": [
+      "4 बजकर 21 9/11 मिनट",
+      "4:20",
+      "4:22 2/11",
+      "4:24"
+    ],
+    "correct_option": 0,
+    "explanation_en": "M = (60/11) × H = (60/11) × 4 = 240/11 = 21 9/11 minutes past 4.",
+    "explanation_hi": "(60/11) × 4 = 240/11 = 21 9/11 मिनट।",
+    "shortcut_en": "M = (60/11) × H = (60/11) × 4 = 240/11 = 21 9/11 minutes past 4.",
+    "shortcut_hi": "(60/11) × 4 = 240/11 = 21 9/11 मिनट।",
+    "formula_text": "Coincide M = (60/11)·H",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Counting Figures",
+    "topic_name": "4x4 Square Grid Total Squares",
+    "difficulty": "moderate",
+    "question_en": "How many TOTAL squares (of all sizes `1×1` through `4×4`) exist in a `4 × 4` symmetric chessboard-style square grid?",
+    "question_hi": "एक `4 × 4` वर्गाकार ग्रिड में (सभी आकारों के) कुल कितने वर्ग होते हैं?",
+    "options_en": [
+      "16",
+      "30",
+      "25",
+      "32"
+    ],
+    "options_hi": [
+      "16",
+      "30",
+      "25",
+      "32"
+    ],
+    "correct_option": 1,
+    "explanation_en": "1² + 2² + 3² + 4² = 1 + 4 + 9 + 16 = 30.",
+    "explanation_hi": "1² + 2² + 3² + 4² = 30 वर्ग।",
+    "shortcut_en": "1² + 2² + 3² + 4² = 1 + 4 + 9 + 16 = 30.",
+    "shortcut_hi": "1² + 2² + 3² + 4² = 30 वर्ग।",
+    "formula_text": "Σk²",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Venn Quantitative",
+    "topic_name": "Three Circle Tea Coffee Milk Survey",
+    "difficulty": "moderate",
+    "question_en": "In a survey of 100 passengers: 60 drink Tea, 50 drink Coffee, and 20 drink BOTH Tea and Coffee. How many drink NEITHER Tea nor Coffee?",
+    "question_hi": "100 यात्रियों में 60 चाय, 50 कॉफी तथा 20 दोनों पीते हैं। कितने यात्री न चाय न कॉफी पीते हैं?",
+    "options_en": [
+      "20",
+      "10",
+      "15",
+      "0"
+    ],
+    "options_hi": [
+      "20",
+      "10",
+      "15",
+      "0"
+    ],
+    "correct_option": 1,
+    "explanation_en": "60 + 50 - 20 = 90 drink at least one -> 100 - 90 = 10 neither.",
+    "explanation_hi": "100 - (60 + 50 - 20) = 10।",
+    "shortcut_en": "60 + 50 - 20 = 90 drink at least one -> 100 - 90 = 10 neither.",
+    "shortcut_hi": "100 - (60 + 50 - 20) = 10।",
+    "formula_text": "Total - (A + B - A∩B)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Missing Number",
+    "topic_name": "Circle Quadrant Opposite Difference Square",
+    "difficulty": "moderate",
+    "question_en": "In a 2×2 grid logic series: `[4, 7 -> 33]`, `[5, 9 -> 56]`, `[6, 11 -> ?]`. Find `?`.",
+    "question_hi": "तर्क पैटर्न: `[4, 7 -> 33]`, `[5, 9 -> 56]`, `[6, 11 -> ?]` में `?` ज्ञात कीजिए।",
+    "options_en": [
+      "72",
+      "91",
+      "77",
+      "85"
+    ],
+    "options_hi": [
+      "72",
+      "91",
+      "77",
+      "85"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Rule: B² - A² -> 7² - 4² = 33; 9² - 5² = 56; 11² - 6² = 121 - 36 = 85.",
+    "explanation_hi": "11² - 6² = 121 - 36 = 85।",
+    "shortcut_en": "Rule: B² - A² -> 7² - 4² = 33; 9² - 5² = 56; 11² - 6² = 121 - 36 = 85.",
+    "shortcut_hi": "11² - 6² = 121 - 36 = 85।",
+    "formula_text": "b² - a²",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Mirror & Water Image",
+    "topic_name": "Water Reflection of Number 8351",
+    "difficulty": "moderate",
+    "question_en": "Which digit among `0, 1, 3, 5, 8` changes shape Noticeably in a HORIZONTAL Water Image vs staying nearly symmetric?",
+    "question_hi": "अंकों `0, 1, 3, 5, 8` में से कौन सा अंक क्षैतिज जल प्रतिबिंब (Water Image) में स्पष्ट रूप से पलट जाता है (सममित नहीं रहता)?",
+    "options_en": [
+      "5",
+      "0",
+      "3",
+      "8"
+    ],
+    "options_hi": [
+      "5",
+      "0",
+      "3",
+      "8"
+    ],
+    "correct_option": 0,
+    "explanation_en": "0, 1, 3, 8 possess approximate horizontal mirror symmetry; `5` flips into a reversed S/2-like glyph.",
+    "explanation_hi": "`5` में क्षैतिज सममिति नहीं होने से यह जल प्रतिबिंब में पूरी तरह बदल जाता है।",
+    "shortcut_en": "0, 1, 3, 8 possess approximate horizontal mirror symmetry; `5` flips into a reversed S/2-like glyph.",
+    "shortcut_hi": "`5` में क्षैतिज सममिति नहीं होने से यह जल प्रतिबिंब में पूरी तरह बदल जाता है।",
+    "formula_text": "Horizontal axis symmetry check",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Direction Sense",
+    "topic_name": "Sunset Shadow Facing Check",
+    "difficulty": "moderate",
+    "question_en": "At 5:45 PM (just before sunset), Amit and Sumit stand facing each other talking. If Sumit's shadow falls directly BEHIND Amit, which direction is SUMIT facing?",
+    "question_hi": "शाम 5:45 बजे (सूर्यास्त से पहले) अमित व सुमित आमने-सामने बात कर रहे हैं। यदि सुमित की परछाई ठीक अमित के पीछे पड़ती है, तो सुमित किस दिशा में मुँह करके खड़ा है?",
+    "options_en": [
+      "West",
+      "North",
+      "East",
+      "South"
+    ],
+    "options_hi": [
+      "पश्चिम",
+      "उत्तर",
+      "पूर्व",
+      "दक्षिण"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Evening sun is in West -> shadows fall East! Shadow falls behind Amit -> East is behind Amit -> Amit faces West, so Sumit (facing Amit) faces EAST!",
+    "explanation_hi": "शाम को परछाई पूर्व में बनती है; सुमित की परछाई अमित के पीछे (पूर्व में) है => अमित पश्चिम देख रहा है व सुमित पूर्व (East) की ओर देख रहा है।",
+    "shortcut_en": "Evening sun is in West -> shadows fall East! Shadow falls behind Amit -> East is behind Amit -> Amit faces West, so Sumit (facing Amit) face",
+    "shortcut_hi": "शाम को परछाई पूर्व में बनती है; सुमित की परछाई अमित के पीछे (पूर्व में) है => अमित पश्चिम देख रहा है व सुमित पूर्व (East) की ओर देख रहा है।",
+    "formula_text": "Evening shadow falls East",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Double Alphabet Position Letter Sum",
+    "difficulty": "moderate",
+    "question_en": "If `GO = 32` and `SHE = 49` (using REVERSE alphabet values `Z=1, Y=2, ..., A=26`), find the value of `SOME`.",
+    "question_hi": "यदि विपरीत वर्णमाला मान (`Z=1, Y=2...A=26`) से `GO = 32` तथा `SHE = 49` हो, तो `SOME` का मान क्या होगा?",
+    "options_en": [
+      "52",
+      "56",
+      "58",
+      "60"
+    ],
+    "options_hi": [
+      "52",
+      "56",
+      "58",
+      "60"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Reverse value = 27 - rank: G(20)+O(12)=32; S(8)+H(19)+E(22)=49 -> S(8)+O(12)+M(14)+E(22) = 56.",
+    "explanation_hi": "विपरीत मान (27 - क्रमांक): S(8)+O(12)+M(14)+E(22) = 56।",
+    "shortcut_en": "Reverse value = 27 - rank: G(20)+O(12)=32; S(8)+H(19)+E(22)=49 -> S(8)+O(12)+M(14)+E(22) = 56.",
+    "shortcut_hi": "विपरीत मान (27 - क्रमांक): S(8)+O(12)+M(14)+E(22) = 56।",
+    "formula_text": "27 - AlphabetRank",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Odd Triad",
+    "topic_name": "Arithmetic Progression vs Geometric Gap",
+    "difficulty": "moderate",
+    "question_en": "Find the odd number triad: `(4, 16, 64)`, `(3, 9, 27)`, `(5, 25, 125)`, `(6, 36, 210)`.",
+    "question_hi": "असंगत त्रिक चुनिए: `(4, 16, 64)`, `(3, 9, 27)`, `(5, 25, 125)`, `(6, 36, 210)`।",
+    "options_en": [
+      "(4, 16, 64)",
+      "(3, 9, 27)",
+      "(6, 36, 210)",
+      "(5, 25, 125)"
+    ],
+    "options_hi": [
+      "(4, 16, 64)",
+      "(3, 9, 27)",
+      "(6, 36, 210)",
+      "(5, 25, 125)"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Pattern `(n, n², n³)` -> 6³ = 216 ≠ 210.",
+    "explanation_hi": "6³ = 216 होना चाहिए, न कि 210।",
+    "shortcut_en": "Pattern `(n, n², n³)` -> 6³ = 216 ≠ 210.",
+    "shortcut_hi": "6³ = 216 होना चाहिए, न कि 210।",
+    "formula_text": "(n, n², n³)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Order & Ranking",
+    "topic_name": "Position From Right After Shift",
+    "difficulty": "moderate",
+    "question_en": "In a row of 36 passengers, Suman was shifted 4 places to her RIGHT, putting her 19th from the LEFT end. What was her EARLIER position from the RIGHT end?",
+    "question_hi": "36 यात्रियों की पंक्ति में सुमन को उसके दाएं 4 स्थान खिसकाने पर वह बाएं से 19वें स्थान पर आ जाती है। दाएं छोर से उसका प्रारंभिक स्थान क्या था?",
+    "options_en": [
+      "22nd",
+      "18th",
+      "21st",
+      "23rd"
+    ],
+    "options_hi": [
+      "22वां",
+      "18वां",
+      "21वां",
+      "23वां"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Old position from Left = 19 - 4 = 15th. Old position from Right = 36 - 15 + 1 = 22nd.",
+    "explanation_hi": "बाएं से पुराना स्थान = 19 - 4 = 15वां => दाएं से = 36 - 15 + 1 = 22वां।",
+    "shortcut_en": "Old position from Left = 19 - 4 = 15th. Old position from Right = 36 - 15 + 1 = 22nd.",
+    "shortcut_hi": "बाएं से पुराना स्थान = 19 - 4 = 15वां => दाएं से = 36 - 15 + 1 = 22वां।",
+    "formula_text": "N - OldL + 1",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Dice & Cubes",
+    "topic_name": "3-Face Unpainted Inner Volume",
+    "difficulty": "moderate",
+    "question_en": "A `4 × 4 × 4` wooden cube is painted green on ALL faces and cut into `64` small cubes. How many small cubes have EXACTLY TWO faces painted green?",
+    "question_hi": "`4 × 4 × 4` के घन को सभी फलकों पर हरा रंग कर `64` छोटे घनों में काटा गया। ठीक 2 रंगे फलक वाले कुल कितने छोटे घन होंगे?",
+    "options_en": [
+      "8",
+      "12",
+      "16",
+      "24"
+    ],
+    "options_hi": [
+      "8",
+      "12",
+      "16",
+      "24"
+    ],
+    "correct_option": 3,
+    "explanation_en": "12(n - 2) = 12 × 2 = 24.",
+    "explanation_hi": "12(4 - 2) = 24।",
+    "shortcut_en": "12(n - 2) = 12 × 2 = 24.",
+    "shortcut_hi": "12(4 - 2) = 24।",
+    "formula_text": "12(n - 2)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Syllogism",
+    "topic_name": "All A are B No B is C",
+    "difficulty": "moderate",
+    "question_en": "Statements: All engines are coaches. No coach is a wagon. Conclusions: I. No engine is a wagon. II. Some coaches are engines.",
+    "question_hi": "कथन: सभी इंजन डिब्बे (Coaches) हैं। कोई डिब्बा माल-डिब्बा (Wagon) नहीं है। निष्कर्ष I: कोई इंजन माल-डिब्बा नहीं है। II: कुछ डिब्बे इंजन हैं।",
+    "options_en": [
+      "Only I follows",
+      "Only II follows",
+      "Both Conclusions I and II follow",
+      "Neither follows"
+    ],
+    "options_hi": [
+      "केवल I",
+      "केवल II",
+      "निष्कर्ष I और II दोनों अनुसरण करते हैं",
+      "कोई नहीं"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Engines inside Coaches cannot be Wagons (I), and All E are C converts validly to Some C are E (II).",
+    "explanation_hi": "दोनों निष्कर्ष I व II तार्किक रूप से अनुसरण करते हैं।",
+    "shortcut_en": "Engines inside Coaches cannot be Wagons (I), and All E are C converts validly to Some C are E (II).",
+    "shortcut_hi": "दोनों निष्कर्ष I व II तार्किक रूप से अनुसरण करते हैं।",
+    "formula_text": "Universal negative containment",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Letter Series",
+    "topic_name": "Reverse Gap Cluster Series",
+    "difficulty": "moderate",
+    "question_en": "Complete the letter cluster series: `DFH, HJL, LNP, PRT, ?`.",
+    "question_hi": "अक्षर समूह श्रेणी `DFH, HJL, LNP, PRT, ?` में अगला पद चुनिए।",
+    "options_en": [
+      "TVX",
+      "TUX",
+      "SUW",
+      "TVY"
+    ],
+    "options_hi": [
+      "TVX",
+      "TUX",
+      "SUW",
+      "TVY"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Each position adds +4: P+4=T, R+4=V, T+4=X -> TVX.",
+    "explanation_hi": "प्रत्येक अक्षर में +4 जोड़ने पर TVX प्राप्त होता है।",
+    "shortcut_en": "Each position adds +4: P+4=T, R+4=V, T+4=X -> TVX.",
+    "shortcut_hi": "प्रत्येक अक्षर में +4 जोड़ने पर TVX प्राप्त होता है।",
+    "formula_text": "+4 per column",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Statement & Course",
+    "topic_name": "Railway Unmanned Crossing Accidents",
+    "difficulty": "moderate",
+    "question_en": "Statement: \"Four accidents occurred this quarter at unmanned level crossings in Rural Sector-B.\" Which Course of Action is MOST effective?",
+    "question_hi": "कथन: \"ग्रामीण सेक्टर-B में मानव-रहित रेलवे क्रॉसिंग पर इस तिमाही में 4 दुर्घटनाएँ हुईं।\" सबसे प्रभावी कार्यवाही कौन सी है?",
+    "options_en": [
+      "Ban trains from blowing horns",
+      "Dismantle railway lines completely",
+      "Close all rural schools permanently",
+      "Prioritize elimination/interlocking of unmanned crossings (building RUB/ROB/barriers) and run safety awareness drives"
+    ],
+    "options_hi": [
+      "हॉर्न बजाना बंद करना",
+      "रेलवे लाइन उखाड़ना",
+      "ग्रामीण स्कूल बंद करना",
+      "मानव-रहित क्रॉसिंग समाप्त कर ओवरब्रिज/अंडरपास/गेट बनाना और सुरक्षा जागरूकता अभियान चलाना"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Engineering elimination (RUB/ROB/manned gates) + awareness solves unmanned level crossing crashes.",
+    "explanation_hi": "अंडरपास/ओवरब्रिज निर्माण व जागरूकता ही स्थायी समाधान है।",
+    "shortcut_en": "Engineering elimination (RUB/ROB/manned gates) + awareness solves unmanned level crossing crashes.",
+    "shortcut_hi": "अंडरपास/ओवरब्रिज निर्माण व जागरूकता ही स्थायी समाधान है।",
+    "formula_text": "Permanent hazard elimination",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Blood Relations",
+    "topic_name": "Coded Relations Three Links",
+    "difficulty": "moderate",
+    "question_en": "If `A + B` means A is daughter of B, `A - B` means A is husband of B, `A × B` means A is brother of B. What does `P × Q + R - S` mean regarding P and S?",
+    "question_hi": "यदि `A+B` = A, B की पुत्री; `A-B` = A, B का पति; `A×B` = A, B का भाई हो, तो `P × Q + R - S` में P का S से क्या संबंध है?",
+    "options_en": [
+      "P is Father of S",
+      "P is the Son of S",
+      "P is Husband of S",
+      "P is Nephew of S"
+    ],
+    "options_hi": [
+      "पिता",
+      "P, S का पुत्र है",
+      "पति",
+      "भतीजा"
+    ],
+    "correct_option": 1,
+    "explanation_en": "R is husband of S (so R & S are parents); Q is daughter of R (hence daughter of S); P is brother of Q -> P is SON of S!",
+    "explanation_hi": "R व S माता-पिता हैं, Q उनकी पुत्री व P, Q का भाई => P, S का पुत्र है।",
+    "shortcut_en": "R is husband of S (so R & S are parents); Q is daughter of R (hence daughter of S); P is brother of Q -> P is SON of S!",
+    "shortcut_hi": "R व S माता-पिता हैं, Q उनकी पुत्री व P, Q का भाई => P, S का पुत्र है।",
+    "formula_text": "Parse right-to-left",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Calendars",
+    "topic_name": "Leap Year Birthday Feb 29 1896 Next",
+    "difficulty": "moderate",
+    "question_en": "A railway engineer was born on `29 February 1896`. After how many years did he celebrate his VERY FIRST true 29th February birthday?",
+    "question_hi": "एक व्यक्ति का जन्म `29 फरवरी 1896` को हुआ। वह अपना पहला वास्तविक 29 फरवरी वाला जन्मदिन कितने वर्षों बाद मना सका?",
+    "options_en": [
+      "4 years (in 1900)",
+      "12 years (in 1908)",
+      "8 years (in 1904)",
+      "2 years"
+    ],
+    "options_hi": [
+      "4 वर्ष बाद",
+      "12 वर्ष बाद",
+      "8 वर्ष बाद (1904 में)",
+      "2 वर्ष बाद"
+    ],
+    "correct_option": 2,
+    "explanation_en": "1900 was a century year NOT divisible by 400 (ordinary year, NO Feb 29!), so next leap year was 1904 (8 years later).",
+    "explanation_hi": "1900 शताब्दी वर्ष 400 से विभाज्य न होने के कारण सामान्य वर्ष था; अतः अगला लीप वर्ष 8 वर्ष बाद 1904 में आया।",
+    "shortcut_en": "1900 was a century year NOT divisible by 400 (ordinary year, NO Feb 29!), so next leap year was 1904 (8 years later).",
+    "shortcut_hi": "1900 शताब्दी वर्ष 400 से विभाज्य न होने के कारण सामान्य वर्ष था; अतः अगला लीप वर्ष 8 वर्ष बाद 1904 में आया।",
+    "formula_text": "Century year divisibility by 400",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Counting Triangles",
+    "topic_name": "Star Five-Pointed vs Six-Pointed",
+    "difficulty": "moderate",
+    "question_en": "How many total triangles are formed inside a classic regular 6-pointed star (Hexagram / Star of David formed by two overlapping equilateral triangles)?",
+    "question_hi": "दो समबाहु त्रिभुजों को उल्टा जोड़कर बनाए गए नियमित 6-कोणीय तारे (Star of David) में कुल कितने त्रिभुज होते हैं?",
+    "options_en": [
+      "8",
+      "6",
+      "10",
+      "12"
+    ],
+    "options_hi": [
+      "8",
+      "6",
+      "10",
+      "12"
+    ],
+    "correct_option": 0,
+    "explanation_en": "6 small outer corner triangles + 2 large original overlapping triangles = 8 triangles total (whereas a 5-pointed star has 10!).",
+    "explanation_hi": "6 छोटे बाहरी त्रिभुज + 2 बड़े मुख्य त्रिभुज = कुल 8 त्रिभुज (जबकि 5-कोणीय तारे में 10 त्रिभुज होते हैं)।",
+    "shortcut_en": "6 small outer corner triangles + 2 large original overlapping triangles = 8 triangles total (whereas a 5-pointed star has 10!).",
+    "shortcut_hi": "6 छोटे बाहरी त्रिभुज + 2 बड़े मुख्य त्रिभुज = कुल 8 त्रिभुज (जबकि 5-कोणीय तारे में 10 त्रिभुज होते हैं)।",
+    "formula_text": "6 outer + 2 large = 8",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Puzzles",
+    "topic_name": "Four Friends Professions & Trains Matrix",
+    "difficulty": "hard",
+    "question_en": "Four friends Ankit, Bala, Chetan, and Divya travel by 4 distinct trains (Rajdhani, Shatabdi, Duronto, Vande Bharat) to 4 cities (Delhi, Mumbai, Pune, Patna). Ankit goes to Patna, NOT by Shatabdi or Vande Bharat. Bala travels by Shatabdi, NOT to Mumbai. The one going to Mumbai uses Vande Bharat. Chetan goes to Delhi by Duronto. Which train does Divya take and to which city?",
+    "question_hi": "अंकित, बाला, चेतन व दिव्या अलग-अलग ट्रेनों से अलग-अलग शहरों को जाते हैं: अंकित पटना जाता है (शताब्दी/वंदे भारत से नहीं)। बाला शताब्दी से जाता है (मुंबई नहीं)। मुंबई जाने वाला वंदे भारत लेता है। चेतन दुरंतो से दिल्ली जाता है। दिव्या किस ट्रेन से किस शहर जाती है?",
+    "options_en": [
+      "Rajdhani to Patna",
+      "Shatabdi to Pune",
+      "Duronto to Mumbai",
+      "Vande Bharat to Mumbai"
+    ],
+    "options_hi": [
+      "राजधानी से पटना",
+      "शताब्दी से पुणे",
+      "दुरंतो से मुंबई",
+      "वंदे भारत से मुंबई"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Chetan = Delhi (Duronto). Bala = Shatabdi -> only Pune left for Bala (since Mumbai is Vande Bharat & Patna is Ankit)! Ankit = Patna (Rajdhani left). Thus Divya MUST be Mumbai by Vande Bharat!",
+    "explanation_hi": "चेतन = दिल्ली (दुरंतो); बाला = पुणे (शताब्दी); अंकित = पटना (राजधानी) => दिव्या वंदे भारत से मुंबई जाती है।",
+    "shortcut_en": "Chetan = Delhi (Duronto). Bala = Shatabdi -> only Pune left for Bala (since Mumbai is Vande Bharat & Patna is Ankit)! Ankit = Patna (Rajdhan",
+    "shortcut_hi": "चेतन = दिल्ली (दुरंतो); बाला = पुणे (शताब्दी); अंकित = पटना (राजधानी) => दिव्या वंदे भारत से मुंबई जाती है।",
+    "formula_text": "3-attribute elimination matrix",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Input-Output",
+    "topic_name": "Number Double Digit Alternating Swap Machine",
+    "difficulty": "hard",
+    "question_en": "A ticket machine transforms Input Line Step I->IV. For Input `48 15 92 23 64`, Step I places the HIGHEST number far left and SMALLEST number far right in ONE step: `92 48 23 64 15`. Applying the same dual-end selection (next highest 2nd from left, next lowest 2nd from right), what is Step II?",
+    "question_hi": "एक मशीन प्रत्येक चरण में सबसे बड़ी शेष संख्या को बाएं से आगे और सबसे छोटी शेष संख्या को दाएं से अंत में रखती है। इनपुट `48 15 92 23 64` का चरण-1 `92 48 23 64 15` है। चरण-2 क्या होगा?",
+    "options_en": [
+      "92 64 48 23 15",
+      "92 48 64 23 15",
+      "92 64 23 48 15",
+      "64 92 48 23 15"
+    ],
+    "options_hi": [
+      "92 64 48 23 15",
+      "92 48 64 23 15",
+      "92 64 23 48 15",
+      "64 92 48 23 15"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Remaining middle `[48 23 64]` -> highest `64` shifts inside-left after 92, lowest `23` shifts inside-right before 15 -> `92 64 48 23 15`.",
+    "explanation_hi": "मध्य शेष `[48 23 64]` में 64 बाएं ओर (92 के बाद) व 23 दाएं ओर (15 से पहले) जाएगा => `92 64 48 23 15`।",
+    "shortcut_en": "Remaining middle `[48 23 64]` -> highest `64` shifts inside-left after 92, lowest `23` shifts inside-right before 15 -> `92 64 48 23 15`.",
+    "shortcut_hi": "मध्य शेष `[48 23 64]` में 64 बाएं ओर (92 के बाद) व 23 दाएं ओर (15 से पहले) जाएगा => `92 64 48 23 15`।",
+    "formula_text": "Inward converging dual sort",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Clocks",
+    "topic_name": "Clock Losing 3 Minutes Per Hour True Noon",
+    "difficulty": "hard",
+    "question_en": "A station clock loses `6 minutes` every hour. It is set right at `06:00 AM` on Tuesday. What true correct time is it when the slow clock reads `03:00 PM` on the SAME Tuesday?",
+    "question_hi": "एक घड़ी प्रति घंटे `6 मिनट` धीमी हो जाती है। मंगलवार सुबह `06:00 बजे` इसे सही मिलाया गया। उसी दिन जब यह धीमी घड़ी दोपहर `03:00 बजे` दिखाएगी, तब वास्तविक सही समय क्या होगा?",
+    "options_en": [
+      "03:54 PM",
+      "04:00 PM",
+      "04:06 PM",
+      "03:00 PM"
+    ],
+    "options_hi": [
+      "03:54 PM",
+      "04:00 PM",
+      "04:06 PM",
+      "03:00 PM"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Slow clock ticks 54 min per 60 true minutes (9/10 speed). 9 faulty hours (6 AM to 3 PM) = 9 × (10/9) = 10 true hours -> 6 AM + 10 h = 04:00 PM.",
+    "explanation_hi": "धीमी घड़ी (54 मिनट/घंटा चाल) के 9 घंटे = वास्तविक 9 × (60/54) = 10 घंटे => 6 AM + 10 घंटे = 04:00 PM।",
+    "shortcut_en": "Slow clock ticks 54 min per 60 true minutes (9/10 speed). 9 faulty hours (6 AM to 3 PM) = 9 × (10/9) = 10 true hours -> 6 AM + 10 h = 04:00 ",
+    "shortcut_hi": "धीमी घड़ी (54 मिनट/घंटा चाल) के 9 घंटे = वास्तविक 9 × (60/54) = 10 घंटे => 6 AM + 10 घंटे = 04:00 PM।",
+    "formula_text": "True = Faulty × 60 / (60 - loss)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Number Series",
+    "topic_name": "Cube Plus Alternating Subtract Squares",
+    "difficulty": "hard",
+    "question_en": "Find the missing number in the series: `4, 10, 28, 82, 244, ?`.",
+    "question_hi": "श्रेणी `4, 10, 28, 82, 244, ?` में अगला पद ज्ञात कीजिए।",
+    "options_en": [
+      "728",
+      "732",
+      "730",
+      "726"
+    ],
+    "options_hi": [
+      "728",
+      "732",
+      "730",
+      "726"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Rule: 3^n + 1 -> 3¹+1=4, 3²+1=10, 3³+1=28, 3⁴+1=82, 3⁵+1=244, 3⁶+1 = 729 + 1 = 730 (or ×3 - 2).",
+    "explanation_hi": "3⁶ + 1 = 729 + 1 = 730 (या ×3 - 2)।",
+    "shortcut_en": "Rule: 3^n + 1 -> 3¹+1=4, 3²+1=10, 3³+1=28, 3⁴+1=82, 3⁵+1=244, 3⁶+1 = 729 + 1 = 730 (or ×3 - 2).",
+    "shortcut_hi": "3⁶ + 1 = 729 + 1 = 730 (या ×3 - 2)।",
+    "formula_text": "3^n + 1",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Seating Arrangement",
+    "topic_name": "Two Parallel Rows Facing Each Other 10 People",
+    "difficulty": "hard",
+    "question_en": "Six people sit in two opposite parallel rows of 3 each: Row 1 (P, Q, R) faces South and Row 2 (A, B, C) faces North. Viewed from left to right, P sits at the left end facing A, R sits at the right end facing C, and Q sits in the middle facing B. Who sits DIAGONALLY opposite to R?",
+    "question_hi": "दो समांतर पंक्तियों में 6 व्यक्ति आमने-सामने बैठे हैं: पंक्ति-1 (P, Q, R — दक्षिणमुखी) व पंक्ति-2 (A, B, C — उत्तरमुखी)। P छोर पर A के ठीक सामने है, R दूसरे छोर पर C के सामने है, तथा Q मध्य में B के सामने है। R के तिरछे विपरीत (Diagonally Opposite) कोने पर कौन बैठा है?",
+    "options_en": [
+      "C",
+      "B",
+      "P",
+      "A"
+    ],
+    "options_hi": [
+      "C",
+      "B",
+      "P",
+      "A"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Row 1 corners: P, R; Row 2 corners: A (opposite P), C (opposite R). Thus diagonally opposite to R is corner A.",
+    "explanation_hi": "P-A एक छोर पर व R-C दूसरे छोर पर हैं, अतः R के तिरछे विपरीत कोने पर A बैठा है।",
+    "shortcut_en": "Row 1 corners: P, R; Row 2 corners: A (opposite P), C (opposite R). Thus diagonally opposite to R is corner A.",
+    "shortcut_hi": "P-A एक छोर पर व R-C दूसरे छोर पर हैं, अतः R के तिरछे विपरीत कोने पर A बैठा है।",
+    "formula_text": "Opposite end corners",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Data Sufficiency",
+    "topic_name": "Circle Radius From Chord & Triangle Area",
+    "difficulty": "hard",
+    "question_en": "Question: What is the area of circle `C`? Statement I: The largest chord of circle `C` measures `14 cm`. Statement II: The perimeter of a square inscribed inside another square has side 5 cm.",
+    "question_hi": "प्रश्न: वृत्त `C` का क्षेत्रफल क्या है? कथन I: वृत्त `C` की सबसे बड़ी जीवा `14 सेमी` की है। कथन II: एक अन्य वर्ग की भुजा 5 सेमी है।",
+    "options_en": [
+      "Statement II alone is sufficient",
+      "Statement I ALONE is sufficient while Statement II is not",
+      "Both I and II together required",
+      "Neither is sufficient"
+    ],
+    "options_hi": [
+      "केवल II",
+      "केवल कथन I अकेला पर्याप्त है जबकि II नहीं",
+      "दोनों आवश्यक",
+      "दोनों अपर्याप्त"
+    ],
+    "correct_option": 1,
+    "explanation_en": "The largest chord of ANY circle is its Diameter (`2r = 14 -> r = 7 cm -> Area = 154 cm²`), so Statement I alone suffices.",
+    "explanation_hi": "वृत्त की सबसे बड़ी जीवा ही उसका व्यास (14 सेमी) होती है, अतः अकेले कथन I से त्रिज्या 7 सेमी व क्षेत्रफल 154 वर्ग सेमी निकल आता है।",
+    "shortcut_en": "The largest chord of ANY circle is its Diameter (`2r = 14 -> r = 7 cm -> Area = 154 cm²`), so Statement I alone suffices.",
+    "shortcut_hi": "वृत्त की सबसे बड़ी जीवा ही उसका व्यास (14 सेमी) होती है, अतः अकेले कथन I से त्रिज्या 7 सेमी व क्षेत्रफल 154 वर्ग सेमी निकल आता है।",
+    "formula_text": "Largest chord === Diameter",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Logical Puzzles",
+    "topic_name": "Honest vs Liar Knight-Knave Two Guards",
+    "difficulty": "hard",
+    "question_en": "At a fork, Guard X ALWAYS tells the truth and Guard Y ALWAYS lies (you don't know which is which). You ask ONE guard: \"What would the OTHER guard say if I asked him which road leads to Safety?\" If the guard replies \"Left road\", which road ACTUALLY leads to Safety?",
+    "question_hi": "दो पहरेदारों में से एक हमेशा सच बोलता है और दूसरा हमेशा झूठ (पहचान अज्ञात)। किसी भी एक पहरेदार से पूछने पर — \"यदि मैं दूसरे पहरेदार से पूछूँ कि सुरक्षित रास्ता कौन सा है, तो वह क्या कहेगा?\" — उत्तर \"बायाँ रास्ता\" मिलता है। वास्तव में सुरक्षित रास्ता कौन सा है?",
+    "options_en": [
+      "Right road (opposite of whatever they say)",
+      "Left road",
+      "Impossible to tell",
+      "Both roads fail"
+    ],
+    "options_hi": [
+      "दायाँ रास्ता (बताए गए रास्ते के ठीक विपरीत)",
+      "बायाँ रास्ता",
+      "निर्धारित नहीं हो सकता",
+      "दोनों गलत"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Asking either guard what the OTHER would say composes Truth(Lie) = Lie, and Lie(Truth) = Lie — BOTH lie and point to the WRONG road! So take the opposite (Right road).",
+    "explanation_hi": "सत्यवादी झूठे का झूठ बताएगा व झूठा सत्यवादी की बात को झूठा कर देगा — दोनों स्थितियों में गलत रास्ता (बायाँ) ही बताया जाएगा, अतः सही रास्ता \"दायाँ\" होगा।",
+    "shortcut_en": "Asking either guard what the OTHER would say composes Truth(Lie) = Lie, and Lie(Truth) = Lie — BOTH lie and point to the WRONG road! So take",
+    "shortcut_hi": "सत्यवादी झूठे का झूठ बताएगा व झूठा सत्यवादी की बात को झूठा कर देगा — दोनों स्थितियों में गलत रास्ता (बायाँ) ही बताया जाएगा, अतः सही रास्ता \"",
+    "formula_text": "T(L) = L and L(T) = L",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Venn Quantitative",
+    "topic_name": "At Most / Exactly Two Languages",
+    "difficulty": "hard",
+    "question_en": "In a group of `100` travellers: `42` speak Hindi, `48` speak English, `38` speak Tamil; `12` speak Hindi & English, `10` speak English & Tamil, `8` speak Hindi & Tamil, and `4` speak ALL THREE. How many speak EXACTLY TWO languages?",
+    "question_hi": "`100` यात्रियों के समूह में `42` हिंदी, `48` अंग्रेजी, `38` तमिल बोलते हैं; `12` हिंदी+अंग्रेजी, `10` अंग्रेजी+तमिल, `8` हिंदी+तमिल व `4` तीनों भाषाएँ बोलते हैं। ठीक 2 भाषाएँ बोलने वाले कितने यात्री हैं?",
+    "options_en": [
+      "30",
+      "22",
+      "18",
+      "26"
+    ],
+    "options_hi": [
+      "30",
+      "22",
+      "18",
+      "26"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Exactly two = (12 - 4) + (10 - 4) + (8 - 4) = 8 + 6 + 4 = 18.",
+    "explanation_hi": "ठीक दो = (12-4) + (10-4) + (8-4) = 8 + 6 + 4 = 18।",
+    "shortcut_en": "Exactly two = (12 - 4) + (10 - 4) + (8 - 4) = 8 + 6 + 4 = 18.",
+    "shortcut_hi": "ठीक दो = (12-4) + (10-4) + (8-4) = 8 + 6 + 4 = 18।",
+    "formula_text": "Σ(A∩B) - 3·(A∩B∩C)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Syllogism",
+    "topic_name": "Four Statement Chain Possibility Trap",
+    "difficulty": "hard",
+    "question_en": "Statements: Some trains are buses. All buses are cars. Some cars are scooters. No scooter is a cycle. Which conclusion DEFINITELY follows?",
+    "question_hi": "कथन: कुछ ट्रेनें बस हैं। सभी बसें कार हैं। कुछ कारें स्कूटर हैं। कोई स्कूटर साइकिल नहीं है। कौन सा निष्कर्ष निश्चित रूप से सत्य है?",
+    "options_en": [
+      "All trains are cars",
+      "No bus is a cycle",
+      "Some scooters are trains necessarily",
+      "Some trains are cars AND Some cars are NOT cycles"
+    ],
+    "options_hi": [
+      "सभी ट्रेनें कार हैं",
+      "कोई बस साइकिल नहीं है",
+      "कुछ स्कूटर निश्चित ट्रेन हैं",
+      "कुछ ट्रेनें कार हैं और कुछ कारें साइकिल नहीं हैं"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Train∩Bus ⊂ Car -> Some trains are cars; Car∩Scooter excluded from Cycle -> Some cars are NOT cycles.",
+    "explanation_hi": "कुछ ट्रेनें कार के भीतर हैं तथा स्कूटर वाले कार भाग साइकिल नहीं हो सकते।",
+    "shortcut_en": "Train∩Bus ⊂ Car -> Some trains are cars; Car∩Scooter excluded from Cycle -> Some cars are NOT cycles.",
+    "shortcut_hi": "कुछ ट्रेनें कार के भीतर हैं तथा स्कूटर वाले कार भाग साइकिल नहीं हो सकते।",
+    "formula_text": "Transitive overlap + negative cut",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Reasoning",
+    "subject_name": "Railway Reasoning & Puzzles",
+    "chapter_name": "Coding-Decoding",
+    "topic_name": "Position Shift Alternating +2 -3",
+    "difficulty": "hard",
+    "question_en": "In a cipher, odd-positioned letters (1st, 3rd, 5th) shift `+2`, and even-positioned letters (2nd, 4th, 6th) shift `-3`. How is `\"SIGNAL\"` coded?",
+    "question_hi": "एक कूट भाषा में विषम स्थान (1, 3, 5) के अक्षर `+2` तथा सम स्थान (2, 4, 6) के अक्षर `-3` से बदलते हैं। `\"SIGNAL\"` का कूट क्या होगा?",
+    "options_en": [
+      "UFIPCI",
+      "UFIKCI",
+      "UFJLCJ",
+      "TFHKCI"
+    ],
+    "options_hi": [
+      "UFIPCI",
+      "UFIKCI",
+      "UFJLCJ",
+      "TFHKCI"
+    ],
+    "correct_option": 1,
+    "explanation_en": "S(+2)=U, I(-3)=F, G(+2)=I, N(-3)=K, A(+2)=C, L(-3)=I -> UFIKCI.",
+    "explanation_hi": "S(+2)=U, I(-3)=F, G(+2)=I, N(-3)=K, A(+2)=C, L(-3)=I => UFIKCI।",
+    "shortcut_en": "S(+2)=U, I(-3)=F, G(+2)=I, N(-3)=K, A(+2)=C, L(-3)=I -> UFIKCI.",
+    "shortcut_hi": "S(+2)=U, I(-3)=F, G(+2)=I, N(-3)=K, A(+2)=C, L(-3)=I => UFIKCI।",
+    "formula_text": "+2 odd / -3 even",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-gd"
+    ]
+  }
+]

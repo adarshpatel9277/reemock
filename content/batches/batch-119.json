@@ -1,0 +1,1752 @@
+[
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "SI Units",
+    "topic_name": "Force and Pressure SI Units",
+    "difficulty": "easy",
+    "question_en": "What are the SI units of Force and Pressure respectively?",
+    "question_hi": "बल (Force) और दाब (Pressure) के SI मात्रक क्रमशः क्या हैं?",
+    "options_en": [
+      "Joule and Watt",
+      "Newton (N) and Pascal (Pa)",
+      "Newton and Watt",
+      "Dyne and Bar"
+    ],
+    "options_hi": [
+      "जूल और वाट",
+      "न्यूटन (N) और पास्कल (Pa)",
+      "न्यूटन और वाट",
+      "डाइन और बार"
+    ],
+    "correct_option": 1,
+    "explanation_en": "SI unit of Force is Newton (kg·m/s²) and Pressure (Force/Area) is Pascal (N/m²).",
+    "explanation_hi": "बल का SI मात्रक न्यूटन (N) तथा दाब का मात्रक पास्कल (Pa = N/m²) होता है।",
+    "shortcut_en": "SI unit of Force is Newton (kg·m/s²) and Pressure (Force/Area) is Pascal (N/m²).",
+    "shortcut_hi": "बल का SI मात्रक न्यूटन (N) तथा दाब का मात्रक पास्कल (Pa = N/m²) होता है।",
+    "formula_text": "SI Units — Force and Pressure SI Units",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Motion",
+    "topic_name": "Distance Displacement Equal Condition",
+    "difficulty": "easy",
+    "question_en": "A cyclist completes 2 full rounds of a circular track of radius 70 m. What is the net DISPLACEMENT of the cyclist?",
+    "question_hi": "एक साइकिल चालक 70 मीटर त्रिज्या वाले वृत्ताकार ट्रैक के ठीक 2 पूरे चक्कर लगाता है। उसका कुल विस्थापन (Displacement) कितना होगा?",
+    "options_en": [
+      "0 m",
+      "880 m",
+      "440 m",
+      "140 m"
+    ],
+    "options_hi": [
+      "0 मीटर",
+      "880 मीटर",
+      "440 मीटर",
+      "140 मीटर"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Returning to the exact starting point makes net displacement zero regardless of circular distance covered.",
+    "explanation_hi": "प्रारंभिक बिंदु पर वापस लौटने से कुल विस्थापन शून्य (0 मीटर) हो जाता है।",
+    "shortcut_en": "Returning to the exact starting point makes net displacement zero regardless of circular distance covered.",
+    "shortcut_hi": "प्रारंभिक बिंदु पर वापस लौटने से कुल विस्थापन शून्य (0 मीटर) हो जाता है।",
+    "formula_text": "Start === End -> displacement 0",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Force & Laws",
+    "topic_name": "Newton Second Law F=ma Calculation",
+    "difficulty": "easy",
+    "question_en": "A constant force acts on a `4 kg` block initially at rest, giving it an acceleration of `3 m/s²`. Find the magnitude of the force.",
+    "question_hi": "`4 किग्रा` के एक पिंड में `3 मी/से²` का त्वरण उत्पन्न करने के लिए आवश्यक बल का मान क्या होगा?",
+    "options_en": [
+      "7 N",
+      "1.33 N",
+      "12 N",
+      "24 N"
+    ],
+    "options_hi": [
+      "7 न्यूटन",
+      "1.33 न्यूटन",
+      "12 न्यूटन",
+      "24 न्यूटन"
+    ],
+    "correct_option": 2,
+    "explanation_en": "F = m × a = 4 × 3 = 12 N.",
+    "explanation_hi": "F = m × a = 4 × 3 = 12 न्यूटन।",
+    "shortcut_en": "F = m × a = 4 × 3 = 12 N.",
+    "shortcut_hi": "F = m × a = 4 × 3 = 12 न्यूटन।",
+    "formula_text": "F = m·a",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Gravitation",
+    "topic_name": "Mass vs Weight on the Moon",
+    "difficulty": "easy",
+    "question_en": "An object has a mass of `60 kg` on Earth. What will be its MASS on the surface of the Moon (where lunar gravity is 1/6th of Earth)?",
+    "question_hi": "किसी वस्तु का पृथ्वी पर द्रव्यमान `60 किग्रा` है। चंद्रमा की सतह पर (जहाँ गुरुत्व पृथ्वी का 1/6 है) उसका द्रव्यमान कितना होगा?",
+    "options_en": [
+      "10 kg",
+      "360 kg",
+      "6 kg",
+      "60 kg"
+    ],
+    "options_hi": [
+      "10 किग्रा",
+      "360 किग्रा",
+      "6 किग्रा",
+      "60 किग्रा"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Weight changes to 1/6th on the Moon, whereas MASS is invariant everywhere in the universe (60 kg).",
+    "explanation_hi": "भार 1/6 हो जाता है, किंतु द्रव्यमान (Mass) पूरे ब्रह्मांड में सदैव अपरिवर्तित (60 किग्रा) रहता है।",
+    "shortcut_en": "Weight changes to 1/6th on the Moon, whereas MASS is invariant everywhere in the universe (60 kg).",
+    "shortcut_hi": "भार 1/6 हो जाता है, किंतु द्रव्यमान (Mass) पूरे ब्रह्मांड में सदैव अपरिवर्तित (60 किग्रा) रहता है।",
+    "formula_text": "Mass is invariant; Weight changes",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Optics",
+    "topic_name": "Plane Mirror Image Characteristics",
+    "difficulty": "easy",
+    "question_en": "What type of image is ALWAYS formed by an ordinary plane mirror of a real object?",
+    "question_hi": "सामान्य समतल दर्पण द्वारा किसी वास्तविक वस्तु का सदैव किस प्रकार का प्रतिबिंब बनता है?",
+    "options_en": [
+      "Real, inverted, and magnified",
+      "Virtual, erect, same size, and laterally inverted",
+      "Real, erect, and diminished",
+      "Virtual and diminished"
+    ],
+    "options_hi": [
+      "वास्तविक, उल्टा व बड़ा",
+      "आभासी, सीधा, वस्तु के समान आकार का एवं पार्श्व परिवर्तित",
+      "वास्तविक व छोटा",
+      "आभासी व छोटा"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Plane mirrors always produce virtual, upright, equal-height, laterally inverted images.",
+    "explanation_hi": "समतल दर्पण सदैव आभासी, सीधा, बराबर आकार का और पार्श्व उल्टा प्रतिबिंब बनाता है।",
+    "shortcut_en": "Plane mirrors always produce virtual, upright, equal-height, laterally inverted images.",
+    "shortcut_hi": "समतल दर्पण सदैव आभासी, सीधा, बराबर आकार का और पार्श्व उल्टा प्रतिबिंब बनाता है।",
+    "formula_text": "Optics — Plane Mirror Image Characteristics",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Optics",
+    "topic_name": "Concave Mirror Rearview vs Headlight",
+    "difficulty": "easy",
+    "question_en": "Which type of spherical mirror is used as a rear-view (side) mirror in automobiles because it provides a wider field of view and always forms an erect diminished image?",
+    "question_hi": "वाहनों में पीछे का दृश्य देखने वाले (Side Mirror) दर्पण के रूप में किस गोलीय दर्पण का उपयोग होता है क्योंकि यह विस्तृत क्षेत्र दिखाता है?",
+    "options_en": [
+      "Convex mirror",
+      "Concave mirror",
+      "Plane mirror only",
+      "Parabolic mirror"
+    ],
+    "options_hi": [
+      "उत्तल दर्पण (Convex)",
+      "अवतल दर्पण",
+      "केवल समतल दर्पण",
+      "परवलयाकार दर्पण"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Convex mirrors always give upright, diminished images over a wide field; concave mirrors are used in headlights, torches, and dentists' mirrors.",
+    "explanation_hi": "उत्तल दर्पण सदैव सीधा व छोटा प्रतिबिंब बड़े दृश्य क्षेत्र के साथ दिखाता है; हेडलाइट व दंत चिकित्सक अवतल दर्पण उपयोग करते हैं।",
+    "shortcut_en": "Convex mirrors always give upright, diminished images over a wide field; concave mirrors are used in headlights, torches, and dentists' mirr",
+    "shortcut_hi": "उत्तल दर्पण सदैव सीधा व छोटा प्रतिबिंब बड़े दृश्य क्षेत्र के साथ दिखाता है; हेडलाइट व दंत चिकित्सक अवतल दर्पण उपयोग करते हैं।",
+    "formula_text": "Optics — Concave Mirror Rearview vs Headlight",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Electricity",
+    "topic_name": "Ohm Law Current Calculation",
+    "difficulty": "easy",
+    "question_en": "A `24 V` battery is connected across a `6 Ω` resistor. What steady electric current flows through the resistor?",
+    "question_hi": "`6 Ω` प्रतिरोध वाले परिपथ के सिरों पर `24 V` का विभवांतर लगाने पर उसमें कितनी विद्युत धारा प्रवाहित होगी?",
+    "options_en": [
+      "144 A",
+      "0.25 A",
+      "18 A",
+      "4 A"
+    ],
+    "options_hi": [
+      "144 एम्पियर",
+      "0.25 एम्पियर",
+      "18 एम्पियर",
+      "4 एम्पियर"
+    ],
+    "correct_option": 3,
+    "explanation_en": "By Ohm's Law, I = V / R = 24 / 6 = 4 A.",
+    "explanation_hi": "ओम के नियम I = V / R से 24 / 6 = 4 A।",
+    "shortcut_en": "By Ohm's Law, I = V / R = 24 / 6 = 4 A.",
+    "shortcut_hi": "ओम के नियम I = V / R से 24 / 6 = 4 A।",
+    "formula_text": "V = I·R",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Electricity",
+    "topic_name": "Fuse Wire Melting Characteristics",
+    "difficulty": "easy",
+    "question_en": "An electric safety fuse wire placed in series with household live mains must possess:",
+    "question_hi": "घरेलू परिपथ में सुरक्षा के लिए श्रेणीक्रम (Series) में लगाए जाने वाले फ्यूज तार में कौन से दो गुण होने चाहिए?",
+    "options_en": [
+      "Low resistance and very high melting point",
+      "High resistivity (or resistance) and LOW melting point",
+      "Zero resistance and infinite melting point",
+      "Only plastic insulation"
+    ],
+    "options_hi": [
+      "निम्न प्रतिरोध व उच्च गलनांक",
+      "उच्च प्रतिरोधकता तथा निम्न गलनांक (Low Melting Point)",
+      "शून्य प्रतिरोध",
+      "केवल प्लास्टिक आवरण"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Fuse alloy (tin-lead) heats quickly (I²Rt) due to high resistance and melts promptly at low melting point during overcurrent.",
+    "explanation_hi": "फ्यूज तार का प्रतिरोध अधिक और गलनांक कम होने से अधिक धारा आने पर यह तुरंत पिघलकर परिपथ सुरक्षित करता है।",
+    "shortcut_en": "Fuse alloy (tin-lead) heats quickly (I²Rt) due to high resistance and melts promptly at low melting point during overcurrent.",
+    "shortcut_hi": "फ्यूज तार का प्रतिरोध अधिक और गलनांक कम होने से अधिक धारा आने पर यह तुरंत पिघलकर परिपथ सुरक्षित करता है।",
+    "formula_text": "Electricity — Fuse Wire Melting Characteristics",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Sound",
+    "topic_name": "Audible Human Frequency Range",
+    "difficulty": "easy",
+    "question_en": "What is the normal audible frequency range of sound waves for a healthy human ear?",
+    "question_hi": "एक स्वस्थ मानव कान के लिए ध्वनि तरंगों की सामान्य श्रव्य (Audible) आवृत्ति सीमा क्या होती है?",
+    "options_en": [
+      "0 Hz to 20 Hz",
+      "20,000 Hz to 200 kHz",
+      "20 Hz to 20,000 Hz (20 kHz)",
+      "1 Hz to 100 Hz"
+    ],
+    "options_hi": [
+      "0 से 20 Hz",
+      "20,000 से 200 kHz",
+      "20 Hz से 20,000 Hz",
+      "1 से 100 Hz"
+    ],
+    "correct_option": 2,
+    "explanation_en": "< 20 Hz = Infrasonic; 20 Hz–20 kHz = Audible; > 20 kHz = Ultrasonic.",
+    "explanation_hi": "20 Hz से कम अवश्रव्य (Infrasonic), 20 Hz से 20 kHz श्रव्य, और 20 kHz से अधिक पराश्रव्य (Ultrasonic) ध्वनि कहलाती है।",
+    "shortcut_en": "< 20 Hz = Infrasonic; 20 Hz–20 kHz = Audible; > 20 kHz = Ultrasonic.",
+    "shortcut_hi": "20 Hz से कम अवश्रव्य (Infrasonic), 20 Hz से 20 kHz श्रव्य, और 20 kHz से अधिक पराश्रव्य (Ultrasonic) ध्वनि कहलाती है।",
+    "formula_text": "Sound — Audible Human Frequency Range",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Sound",
+    "topic_name": "Speed of Sound Maximum Medium",
+    "difficulty": "easy",
+    "question_en": "In which medium does sound travel FASTEST at room temperature: Air, Water, Steel, or Vacuum?",
+    "question_hi": "कमरे के तापमान पर निम्नलिखित में से किस माध्यम में ध्वनि की चाल सर्वाधिक होती है?",
+    "options_en": [
+      "Steel (Solids)",
+      "Water (Liquids)",
+      "Air (Gases)",
+      "Vacuum"
+    ],
+    "options_hi": [
+      "इस्पात / स्टील (ठोस)",
+      "जल (द्रव)",
+      "वायु (गैस)",
+      "निर्वात"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Sound is a mechanical longitudinal wave; speed increases with elasticity/density order Solids > Liquids > Gases, and it CANNOT travel in Vacuum (0 m/s).",
+    "explanation_hi": "ध्वनि अनुदैर्ध्य यांत्रिक तरंग है जिसकी चाल ठोस > द्रव > गैस क्रम में घटती है तथा निर्वात में शून्य होती है।",
+    "shortcut_en": "Sound is a mechanical longitudinal wave; speed increases with elasticity/density order Solids > Liquids > Gases, and it CANNOT travel in Vac",
+    "shortcut_hi": "ध्वनि अनुदैर्ध्य यांत्रिक तरंग है जिसकी चाल ठोस > द्रव > गैस क्रम में घटती है तथा निर्वात में शून्य होती है।",
+    "formula_text": "Sound — Speed of Sound Maximum Medium",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Work & Energy",
+    "topic_name": "1 kWh Unit in Joules",
+    "difficulty": "easy",
+    "question_en": "One commercial unit of electrical energy (`1 kilowatt-hour / 1 kWh`) equals how many Joules?",
+    "question_hi": "विद्युत ऊर्जा की 1 वाणिज्यिक इकाई (`1 किलोवाट-घंटा / 1 kWh`) कितने जूल के बराबर होती है?",
+    "options_en": [
+      "3.6 × 10^5 Joules",
+      "3.6 × 10^4 Joules",
+      "3.6 × 10^6 Joules",
+      "1,000 Joules"
+    ],
+    "options_hi": [
+      "3.6 × 10^5 जूल",
+      "3.6 × 10^4 जूल",
+      "3.6 × 10^6 जूल",
+      "1,000 जूल"
+    ],
+    "correct_option": 2,
+    "explanation_en": "1 kWh = 1,000 W × 3,600 s = 3,600,000 J = 3.6 × 10^6 J.",
+    "explanation_hi": "1 kWh = 1000 जूल/से × 3600 से = 3.6 × 10^6 जूल।",
+    "shortcut_en": "1 kWh = 1,000 W × 3,600 s = 3,600,000 J = 3.6 × 10^6 J.",
+    "shortcut_hi": "1 kWh = 1000 जूल/से × 3600 से = 3.6 × 10^6 जूल।",
+    "formula_text": "1000 W × 3600 s",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Light & Vision",
+    "topic_name": "Myopia Correction Lens",
+    "difficulty": "easy",
+    "question_en": "Which spectacle lens is prescribed to correct \"Myopia (Near-sightedness / निकट दृष्टि दोष)\" where distant objects appear blurred?",
+    "question_hi": "\"निकट दृष्टि दोष (Myopia)\" के निवारण हेतु चश्मे में किस लेंस का उपयोग किया जाता है?",
+    "options_en": [
+      "Convex lens",
+      "Cylindrical lens",
+      "Concave lens",
+      "Bifocal only"
+    ],
+    "options_hi": [
+      "उत्तल लेंस",
+      "बेलनाकार लेंस",
+      "अवतल लेंस (Concave)",
+      "केवल बाइफोकल"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Myopia (image forms BEFORE retina) -> diverging Concave lens; Hypermetropia (forms BEHIND retina) -> converging Convex lens; Astigmatism -> Cylindrical lens.",
+    "explanation_hi": "निकट दृष्टि दोष (Myopia) में अवतल लेंस तथा दूर दृष्टि दोष (Hypermetropia) में उत्तल लेंस प्रयोग होता है।",
+    "shortcut_en": "Myopia (image forms BEFORE retina) -> diverging Concave lens; Hypermetropia (forms BEHIND retina) -> converging Convex lens; Astigmatism -> ",
+    "shortcut_hi": "निकट दृष्टि दोष (Myopia) में अवतल लेंस तथा दूर दृष्टि दोष (Hypermetropia) में उत्तल लेंस प्रयोग होता है।",
+    "formula_text": "Light & Vision — Myopia Correction Lens",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Heat & Temperature",
+    "topic_name": "Normal Body Temperature Kelvin Conversion",
+    "difficulty": "easy",
+    "question_en": "The normal human body temperature is `98.6°F` (`37°C`). What is this exact temperature on the absolute Kelvin scale (`K = °C + 273.15`)?",
+    "question_hi": "एक स्वस्थ मानव शरीर का सामान्य तापमान `98.6°F` (`37°C`) होता है। केल्विन पैमाने (`K = °C + 273.15`) पर यह लगभग कितने केल्विन होगा?",
+    "options_en": [
+      "310.15 K",
+      "298.15 K",
+      "300.15 K",
+      "373.15 K"
+    ],
+    "options_hi": [
+      "310.15 K",
+      "298.15 K",
+      "300.15 K",
+      "373.15 K"
+    ],
+    "correct_option": 0,
+    "explanation_en": "K = 37 + 273.15 = 310.15 K (approx. 310 K).",
+    "explanation_hi": "37 + 273.15 = 310.15 केल्विन (लगभग 310 K)।",
+    "shortcut_en": "K = 37 + 273.15 = 310.15 K (approx. 310 K).",
+    "shortcut_hi": "37 + 273.15 = 310.15 केल्विन (लगभग 310 K)।",
+    "formula_text": "K = °C + 273.15",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Light Phenomena",
+    "topic_name": "Blue Sky & Sunset Red Reason",
+    "difficulty": "easy",
+    "question_en": "Why does a clear sky appear blue during midday and the Sun appear reddish at sunrise/sunset?",
+    "question_hi": "दोपहर में स्वच्छ आकाश का रंग नीला तथा सूर्योदय/सूर्यास्त के समय सूर्य का लाल दिखना प्रकाश की किस परिघटना के कारण होता है?",
+    "options_en": [
+      "Total internal reflection",
+      "Scattering of light (Rayleigh scattering)",
+      "Refraction only",
+      "Diffraction"
+    ],
+    "options_hi": [
+      "पूर्ण आंतरिक परावर्तन",
+      "प्रकाश का प्रकीर्णन (Scattering of Light)",
+      "केवल अपवर्तन",
+      "विवर्तन"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Shorter blue wavelengths scatter strongly in atmosphere (sky blue), leaving longer red wavelengths to penetrate long horizon paths at sunset.",
+    "explanation_hi": "कम तरंगदैर्ध्य वाले नीले प्रकाश का प्रकीर्णन सर्वाधिक होने से आकाश नीला दिखता है, और क्षितिज पर लाल रंग ही आँखों तक पहुँचता है।",
+    "shortcut_en": "Shorter blue wavelengths scatter strongly in atmosphere (sky blue), leaving longer red wavelengths to penetrate long horizon paths at sunset",
+    "shortcut_hi": "कम तरंगदैर्ध्य वाले नीले प्रकाश का प्रकीर्णन सर्वाधिक होने से आकाश नीला दिखता है, और क्षितिज पर लाल रंग ही आँखों तक पहुँचता है।",
+    "formula_text": "Light Phenomena — Blue Sky & Sunset Red Reason",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Magnetism",
+    "topic_name": "SI Unit of Magnetic Flux Density",
+    "difficulty": "easy",
+    "question_en": "What is the SI unit of Magnetic Field Strength (Magnetic Flux Density `B`)?",
+    "question_hi": "चुंबकीय क्षेत्र की तीव्रता (Magnetic Flux Density) का SI मात्रक क्या होता है?",
+    "options_en": [
+      "Weber",
+      "Henry",
+      "Coulomb",
+      "Tesla (Wb/m²)"
+    ],
+    "options_hi": [
+      "वेबर",
+      "हेनरी",
+      "कूलॉम",
+      "टेस्ला (Tesla)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Magnetic Flux Density = Tesla; Magnetic Flux = Weber; Inductance = Henry; Electric Charge = Coulomb.",
+    "explanation_hi": "चुंबकीय क्षेत्र का मात्रक टेस्ला (वेबर/मी²), चुंबकीय फ्लक्स का वेबर, तथा प्रेरकत्व का हेनरी है।",
+    "shortcut_en": "Magnetic Flux Density = Tesla; Magnetic Flux = Weber; Inductance = Henry; Electric Charge = Coulomb.",
+    "shortcut_hi": "चुंबकीय क्षेत्र का मात्रक टेस्ला (वेबर/मी²), चुंबकीय फ्लक्स का वेबर, तथा प्रेरकत्व का हेनरी है।",
+    "formula_text": "Magnetism — SI Unit of Magnetic Flux Density",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Motion Equations",
+    "topic_name": "Braking Retardation Stopping Distance",
+    "difficulty": "moderate",
+    "question_en": "A train running at `20 m/s` applies brakes producing a uniform retardation of `2 m/s²`. How far does the train travel before coming to a complete stop?",
+    "question_hi": "`20 मी/से` की चाल से चलती रेलगाड़ी पर ब्रेक लगाने से `2 मी/से²` का एकसमान मंदन उत्पन्न होता है। रुकने से पहले रेलगाड़ी कितनी दूरी तय करेगी?",
+    "options_en": [
+      "200 m",
+      "50 m",
+      "100 m",
+      "400 m"
+    ],
+    "options_hi": [
+      "200 मीटर",
+      "50 मीटर",
+      "100 मीटर",
+      "400 मीटर"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Using v² = u² - 2as -> 0 = 20² - 2(2)s -> 4s = 400 -> s = 100 m.",
+    "explanation_hi": "v² = u² - 2as से 0 = 400 - 4s => s = 100 मीटर।",
+    "shortcut_en": "Using v² = u² - 2as -> 0 = 20² - 2(2)s -> 4s = 400 -> s = 100 m.",
+    "shortcut_hi": "v² = u² - 2as से 0 = 400 - 4s => s = 100 मीटर।",
+    "formula_text": "s = u² / (2a)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Work & Energy",
+    "topic_name": "Kinetic Energy Double Momentum Effect",
+    "difficulty": "moderate",
+    "question_en": "If the linear momentum (`p`) of a moving body is INCREASED by `50%`, by what percentage does its Kinetic Energy (`K`) increase?",
+    "question_hi": "यदि किसी गतिमान पिंड के रैखिक संवेग (`p`) में `50%` की वृद्धि कर दी जाए, तो उसकी गतिज ऊर्जा (`K`) में कितने प्रतिशत की वृद्धि होगी?",
+    "options_en": [
+      "50%",
+      "125%",
+      "100%",
+      "225%"
+    ],
+    "options_hi": [
+      "50%",
+      "125%",
+      "100%",
+      "225%"
+    ],
+    "correct_option": 1,
+    "explanation_en": "K = p² / (2m) -> K ∝ p². Factor = 1.5² = 2.25 -> +125% increase.",
+    "explanation_hi": "K ∝ p² => (1.5)² = 2.25 => 125% की वृद्धि।",
+    "shortcut_en": "K = p² / (2m) -> K ∝ p². Factor = 1.5² = 2.25 -> +125% increase.",
+    "shortcut_hi": "K ∝ p² => (1.5)² = 2.25 => 125% की वृद्धि।",
+    "formula_text": "K = p² / 2m",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Gravitation",
+    "topic_name": "Potential Energy at Height H Calculation",
+    "difficulty": "moderate",
+    "question_en": "Calculate the work done in lifting a `15 kg` water tank vertically to a roof `8 m` high (`g = 10 m/s²`).",
+    "question_hi": "`15 किग्रा` की एक टंकी को `8 मीटर` ऊँची छत पर उठाने में किया गया कार्य कितना होगा (`g = 10 मी/से²`)?",
+    "options_en": [
+      "120 J",
+      "600 J",
+      "2,400 J",
+      "1,200 J"
+    ],
+    "options_hi": [
+      "120 जूल",
+      "600 जूल",
+      "2,400 जूल",
+      "1,200 जूल"
+    ],
+    "correct_option": 3,
+    "explanation_en": "W = m·g·h = 15 × 10 × 8 = 1,200 J.",
+    "explanation_hi": "W = mgh = 15 × 10 × 8 = 1,200 जूल।",
+    "shortcut_en": "W = m·g·h = 15 × 10 × 8 = 1,200 J.",
+    "shortcut_hi": "W = mgh = 15 × 10 × 8 = 1,200 जूल।",
+    "formula_text": "ΔU = mgh",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Electricity",
+    "topic_name": "Resistors in Parallel Equivalent R",
+    "difficulty": "moderate",
+    "question_en": "Two resistors of `6 Ω` and `3 Ω` are connected in PARALLEL across a battery. Find their equivalent resistance.",
+    "question_hi": "`6 Ω` और `3 Ω` के दो प्रतिरोध समांतर क्रम (Parallel) में जुड़े हैं। उनका समतुल्य प्रतिरोध ज्ञात कीजिए।",
+    "options_en": [
+      "2 Ω",
+      "9 Ω",
+      "4.5 Ω",
+      "1.5 Ω"
+    ],
+    "options_hi": [
+      "2 Ω",
+      "9 Ω",
+      "4.5 Ω",
+      "1.5 Ω"
+    ],
+    "correct_option": 0,
+    "explanation_en": "R_eq = (R1 × R2)/(R1 + R2) = (6 × 3)/(6 + 3) = 18 / 9 = 2 Ω.",
+    "explanation_hi": "R_eq = (6×3)/(6+3) = 2 Ω।",
+    "shortcut_en": "R_eq = (R1 × R2)/(R1 + R2) = (6 × 3)/(6 + 3) = 18 / 9 = 2 Ω.",
+    "shortcut_hi": "R_eq = (6×3)/(6+3) = 2 Ω।",
+    "formula_text": "Product / Sum",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Electricity",
+    "topic_name": "Power Rating Bulb Resistance at 220V",
+    "difficulty": "moderate",
+    "question_en": "An electric bulb is rated `220 V, 100 W`. What is the resistance of its glowing tungsten filament?",
+    "question_hi": "एक विद्युत बल्ब पर `220 V, 100 W` अंकित है। इसके तंतु का प्रतिरोध क्या होगा?",
+    "options_en": [
+      "220 Ω",
+      "484 Ω",
+      "2.2 Ω",
+      "440 Ω"
+    ],
+    "options_hi": [
+      "220 Ω",
+      "484 Ω",
+      "2.2 Ω",
+      "440 Ω"
+    ],
+    "correct_option": 1,
+    "explanation_en": "P = V² / R -> R = 220² / 100 = 48,400 / 100 = 484 Ω.",
+    "explanation_hi": "R = V² / P = (220×220)/100 = 484 Ω।",
+    "shortcut_en": "P = V² / R -> R = 220² / 100 = 48,400 / 100 = 484 Ω.",
+    "shortcut_hi": "R = V² / P = (220×220)/100 = 484 Ω।",
+    "formula_text": "R = V² / P",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Electricity",
+    "topic_name": "Daily KWh Electricity Bill Calculation",
+    "difficulty": "moderate",
+    "question_en": "An electric iron rated `1,000 W` is used for `2 hours` daily. How many commercial units (kWh) of electrical energy does it consume in `30 days`?",
+    "question_hi": "`1,000 W` की एक विद्युत स्त्री (Iron) प्रतिदिन `2 घंटे` चलाई जाती है। `30 दिनों` में वह कुल कितनी यूनिट (kWh) बिजली खपत करेगी?",
+    "options_en": [
+      "30 units",
+      "600 units",
+      "120 units",
+      "60 units"
+    ],
+    "options_hi": [
+      "30 यूनिट",
+      "600 यूनिट",
+      "120 यूनिट",
+      "60 यूनिट"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Units = (1000 × 2 × 30) / 1000 = 60 kWh.",
+    "explanation_hi": "यूनिट = (1000 × 2 × 30) / 1000 = 60 यूनिट।",
+    "shortcut_en": "Units = (1000 × 2 × 30) / 1000 = 60 kWh.",
+    "shortcut_hi": "यूनिट = (1000 × 2 × 30) / 1000 = 60 यूनिट।",
+    "formula_text": "(Watt × Hours × Days) / 1000",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Optics",
+    "topic_name": "Lens Power Dioptre Focal Length",
+    "difficulty": "moderate",
+    "question_en": "A doctor prescribes a corrective lens of power `+2.5 D`. What is the focal length and nature of this lens?",
+    "question_hi": "एक डॉक्टर `+2.5 D` क्षमता का लेंस निर्धारित करता है। इस लेंस की फोकस दूरी एवं प्रकृति क्या होगी?",
+    "options_en": [
+      "+40 cm, Convex lens",
+      "-40 cm, Concave lens",
+      "+25 cm, Convex lens",
+      "+4 m, Convex lens"
+    ],
+    "options_hi": [
+      "+40 सेमी, उत्तल लेंस",
+      "-40 सेमी, अवतल लेंस",
+      "+25 सेमी, उत्तल लेंस",
+      "+4 मी, उत्तल लेंस"
+    ],
+    "correct_option": 0,
+    "explanation_en": "f (in metres) = 1 / P = 1 / 2.5 = +0.4 m = +40 cm. Positive power indicates converging Convex lens.",
+    "explanation_hi": "f = 1/2.5 = +0.4 मी = +40 सेमी; धनात्मक क्षमता उत्तल लेंस दर्शाती है।",
+    "shortcut_en": "f (in metres) = 1 / P = 1 / 2.5 = +0.4 m = +40 cm. Positive power indicates converging Convex lens.",
+    "shortcut_hi": "f = 1/2.5 = +0.4 मी = +40 सेमी; धनात्मक क्षमता उत्तल लेंस दर्शाती है।",
+    "formula_text": "P (D) = 100 / f (cm)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Optics",
+    "topic_name": "Concave Mirror Object Beyond C Magnification",
+    "difficulty": "moderate",
+    "question_en": "When an object is placed at the Center of Curvature (`C`) of a concave mirror, where is the image formed and what is its size?",
+    "question_hi": "अवतल दर्पण के वक्रता केंद्र (`C`) पर रखी वस्तु का प्रतिबिंब कहाँ और किस आकार का बनता है?",
+    "options_en": [
+      "At Focus F; Diminished",
+      "At C itself; Real, Inverted, and Same Size",
+      "Behind mirror; Virtual",
+      "At Infinity; Enlarged"
+    ],
+    "options_hi": [
+      "फोकस F पर छोटा",
+      "वक्रता केंद्र `C` पर ही; वास्तविक, उल्टा एवं वस्तु के बराबर आकार का",
+      "दर्पण के पीछे आभासी",
+      "अनंत पर बड़ा"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Object at C (`u = -2f`) produces a real, inverted, same-size image right at C (`v = -2f`).",
+    "explanation_hi": "अवतल दर्पण के C पर वस्तु रखने पर प्रतिबिंब C पर ही वास्तविक, उल्टा और समान आकार का बनता है।",
+    "shortcut_en": "Object at C (`u = -2f`) produces a real, inverted, same-size image right at C (`v = -2f`).",
+    "shortcut_hi": "अवतल दर्पण के C पर वस्तु रखने पर प्रतिबिंब C पर ही वास्तविक, उल्टा और समान आकार का बनता है।",
+    "formula_text": "Optics — Concave Mirror Object Beyond C Magnification",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Optics",
+    "topic_name": "Refractive Index Speed of Light",
+    "difficulty": "moderate",
+    "question_en": "If the refractive index of glass is `1.5` and the speed of light in vacuum is `3 × 10^8 m/s`, calculate the speed of light inside the glass.",
+    "question_hi": "यदि काँच का अपवर्तनांक `1.5` है तथा निर्वात में प्रकाश की चाल `3 × 10^8 मी/से` है, तो काँच में प्रकाश की चाल क्या होगी?",
+    "options_en": [
+      "4.5 × 10^8 m/s",
+      "1.5 × 10^8 m/s",
+      "2 × 10^8 m/s",
+      "2.5 × 10^8 m/s"
+    ],
+    "options_hi": [
+      "4.5 × 10^8 मी/से",
+      "1.5 × 10^8 मी/से",
+      "2 × 10^8 मी/से",
+      "2.5 × 10^8 मी/से"
+    ],
+    "correct_option": 2,
+    "explanation_en": "v = c / n = (3 × 10^8) / 1.5 = 2 × 10^8 m/s.",
+    "explanation_hi": "v = c / n = 3 / 1.5 = 2 × 10^8 मी/से।",
+    "shortcut_en": "v = c / n = (3 × 10^8) / 1.5 = 2 × 10^8 m/s.",
+    "shortcut_hi": "v = c / n = 3 / 1.5 = 2 × 10^8 मी/से।",
+    "formula_text": "n = c / v",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Sound Waves",
+    "topic_name": "Echo Minimum Distance Reflection",
+    "difficulty": "moderate",
+    "question_en": "Taking the speed of sound in air as `344 m/s` and persistence of hearing as `0.1 s`, what is the minimum distance required from a cliff to hear a distinct ECHO?",
+    "question_hi": "यदि वायु में ध्वनि की चाल `344 मी/से` तथा श्रवण दृढ़ता `0.1 सेकंड` है, तो स्पष्ट प्रतिध्वनि (Echo) सुनने के लिए परावर्तक सतह की न्यूनतम दूरी कितनी होनी चाहिए?",
+    "options_en": [
+      "34.4 m",
+      "16.5 m",
+      "8.6 m",
+      "17.2 m"
+    ],
+    "options_hi": [
+      "34.4 मीटर",
+      "16.5 मीटर",
+      "8.6 मीटर",
+      "17.2 मीटर"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Total round-trip distance = 344 × 0.1 = 34.4 m -> One-way distance = 34.4 / 2 = 17.2 m.",
+    "explanation_hi": "कुल दूरी 2d = 344 × 0.1 = 34.4 मी => न्यूनतम एकतरफा दूरी d = 17.2 मीटर।",
+    "shortcut_en": "Total round-trip distance = 344 × 0.1 = 34.4 m -> One-way distance = 34.4 / 2 = 17.2 m.",
+    "shortcut_hi": "कुल दूरी 2d = 344 × 0.1 = 34.4 मी => न्यूनतम एकतरफा दूरी d = 17.2 मीटर।",
+    "formula_text": "d = v·t / 2",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Sound Waves",
+    "topic_name": "SONAR Ocean Depth Calculation",
+    "difficulty": "moderate",
+    "question_en": "A ship sends an ultrasonic pulse down via SONAR and receives the seabed echo after `4 seconds`. If speed of sound in seawater is `1,500 m/s`, find the ocean depth.",
+    "question_hi": "एक जहाज SONAR से अल्ट्रासोनिक तरंग भेजता है और `4 सेकंड` बाद प्रतिध्वनि प्राप्त करता है। समुद्री जल में ध्वनि की चाल `1,500 मी/से` होने पर समुद्र की गहराई क्या होगी?",
+    "options_en": [
+      "6,000 m",
+      "3,000 m (3 km)",
+      "1,500 m",
+      "750 m"
+    ],
+    "options_hi": [
+      "6,000 मीटर",
+      "3,000 मीटर (3 किमी)",
+      "1,500 मीटर",
+      "750 मीटर"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Depth d = (v × t) / 2 = (1500 × 4) / 2 = 3,000 m.",
+    "explanation_hi": "गहराई = (1500 × 4) / 2 = 3,000 मीटर।",
+    "shortcut_en": "Depth d = (v × t) / 2 = (1500 × 4) / 2 = 3,000 m.",
+    "shortcut_hi": "गहराई = (1500 × 4) / 2 = 3,000 मीटर।",
+    "formula_text": "d = v·t / 2",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Electricity",
+    "topic_name": "Joule Heating Formula Calculation",
+    "difficulty": "moderate",
+    "question_en": "How much heat is produced in a `10 Ω` resistor carrying a steady current of `2 A` for `5 seconds`?",
+    "question_hi": "`10 Ω` के प्रतिरोधक में `2 A` की धारा `5 सेकंड` तक प्रवाहित होने पर कितनी ऊष्मा उत्पन्न होगी?",
+    "options_en": [
+      "200 J",
+      "100 J",
+      "400 J",
+      "500 J"
+    ],
+    "options_hi": [
+      "200 जूल",
+      "100 जूल",
+      "400 जूल",
+      "500 जूल"
+    ],
+    "correct_option": 0,
+    "explanation_en": "By Joule's Law of Heating, H = I²·R·t = 2² × 10 × 5 = 4 × 50 = 200 J.",
+    "explanation_hi": "जूल के नियम से H = I²Rt = 4 × 10 × 5 = 200 जूल।",
+    "shortcut_en": "By Joule's Law of Heating, H = I²·R·t = 2² × 10 × 5 = 4 × 50 = 200 J.",
+    "shortcut_hi": "जूल के नियम से H = I²Rt = 4 × 10 × 5 = 200 जूल।",
+    "formula_text": "H = I²Rt",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Electricity",
+    "topic_name": "Wire Stretched Double Resistance Change",
+    "difficulty": "moderate",
+    "question_en": "A metallic wire of resistance `5 Ω` is stretched uniformly so that its length becomes DOUBLE (`2L`, volume constant). Find the NEW resistance.",
+    "question_hi": "`5 Ω` प्रतिरोध वाले एक तार को खींचकर उसकी लंबाई दोगुनी (`2L`) कर दी जाती है (आयतन नियत)। नया प्रतिरोध क्या होगा?",
+    "options_en": [
+      "10 Ω",
+      "2.5 Ω",
+      "40 Ω",
+      "20 Ω"
+    ],
+    "options_hi": [
+      "10 Ω",
+      "2.5 Ω",
+      "40 Ω",
+      "20 Ω"
+    ],
+    "correct_option": 3,
+    "explanation_en": "When stretched n times at constant volume, A drops to A/n so R_new = n²·R = 2² × 5 = 20 Ω.",
+    "explanation_hi": "आयतन नियत रखकर लंबाई n गुनी खींचने पर नया प्रतिरोध n²·R = 4 × 5 = 20 Ω होता है।",
+    "shortcut_en": "When stretched n times at constant volume, A drops to A/n so R_new = n²·R = 2² × 5 = 20 Ω.",
+    "shortcut_hi": "आयतन नियत रखकर लंबाई n गुनी खींचने पर नया प्रतिरोध n²·R = 4 × 5 = 20 Ω होता है।",
+    "formula_text": "R_new = n²·R_old",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Momentum & Impulse",
+    "topic_name": "Recoil Velocity of Rifle Conservation",
+    "difficulty": "moderate",
+    "question_en": "A `20 g` bullet is fired horizontally at `150 m/s` from a `3 kg` rifle initially at rest. Find the magnitude of the recoil velocity of the rifle.",
+    "question_hi": "`3 किग्रा` की बंदूक से `20 ग्राम` की गोली `150 मी/से` के वेग से दागी जाती है। बंदूक के प्रतिक्षिप्त वेग (Recoil Velocity) का मान क्या होगा?",
+    "options_en": [
+      "3 m/s",
+      "0.5 m/s",
+      "1 m/s",
+      "2 m/s"
+    ],
+    "options_hi": [
+      "3 मी/से",
+      "0.5 मी/से",
+      "1 मी/से",
+      "2 मी/से"
+    ],
+    "correct_option": 2,
+    "explanation_en": "By conservation of momentum: M·V = m·v -> 3 × V = 0.020 × 150 = 3 -> V = 1 m/s.",
+    "explanation_hi": "संवेग संरक्षण से 3×V = 0.02×150 = 3 => V = 1 मी/से।",
+    "shortcut_en": "By conservation of momentum: M·V = m·v -> 3 × V = 0.020 × 150 = 3 -> V = 1 m/s.",
+    "shortcut_hi": "संवेग संरक्षण से 3×V = 0.02×150 = 3 => V = 1 मी/से।",
+    "formula_text": "M·V = m·v",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Fluids & Buoyancy",
+    "topic_name": "Archimedes Principle Relative Density",
+    "difficulty": "moderate",
+    "question_en": "Relative density of silver is `10.8`. Given density of water is `1,000 kg/m³`, what is the absolute density of silver in SI units?",
+    "question_hi": "चाँदी का आपेक्षिक घनत्व `10.8` है और पानी का घनत्व `1,000 किग्रा/मी³` है। SI मात्रक में चाँदी का घनत्व क्या होगा?",
+    "options_en": [
+      "10,800 kg/m³",
+      "1,080 kg/m³",
+      "108 kg/m³",
+      "10.8 kg/m³"
+    ],
+    "options_hi": [
+      "10,800 किग्रा/मी³",
+      "1,080 किग्रा/मी³",
+      "108 किग्रा/मी³",
+      "10.8 किग्रा/मी³"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Density = Relative Density × Density of water = 10.8 × 1000 = 10,800 kg/m³.",
+    "explanation_hi": "घनत्व = 10.8 × 1000 = 10,800 किग्रा/मी³।",
+    "shortcut_en": "Density = Relative Density × Density of water = 10.8 × 1000 = 10,800 kg/m³.",
+    "shortcut_hi": "घनत्व = 10.8 × 1000 = 10,800 किग्रा/मी³।",
+    "formula_text": "ρ = RD × ρ_water",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Light Phenomena",
+    "topic_name": "Total Internal Reflection Diamond Optical Fiber",
+    "difficulty": "moderate",
+    "question_en": "Which optical phenomenon is directly responsible for the working of Optical Fibres, sparkling of cut diamonds, and desert mirages?",
+    "question_hi": "ऑप्टिकल फाइबर (प्रकाशिक तंतु), हीरे की चमक तथा रेगिस्तान में मरीचिका (Mirage) बनने के पीछे प्रकाश की कौन सी परिघटना कार्य करती है?",
+    "options_en": [
+      "Polarization",
+      "Total Internal Reflection (TIR)",
+      "Interference",
+      "Photoelectric effect"
+    ],
+    "options_hi": [
+      "ध्रुवण",
+      "पूर्ण आंतरिक परावर्तन (Total Internal Reflection)",
+      "व्यतिकरण",
+      "प्रकाश विद्युत प्रभाव"
+    ],
+    "correct_option": 1,
+    "explanation_en": "TIR occurs when light travels from denser to rarer medium at incidence angle > critical angle.",
+    "explanation_hi": "पूर्ण आंतरिक परावर्तन (जब प्रकाश सघन से विरल माध्यम में क्रांतिक कोण से अधिक कोण पर आपतित हो) इसका कारण है।",
+    "shortcut_en": "TIR occurs when light travels from denser to rarer medium at incidence angle > critical angle.",
+    "shortcut_hi": "पूर्ण आंतरिक परावर्तन (जब प्रकाश सघन से विरल माध्यम में क्रांतिक कोण से अधिक कोण पर आपतित हो) इसका कारण है।",
+    "formula_text": "Light Phenomena — Total Internal Reflection Diamond Optical Fiber",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Electromagnetism",
+    "topic_name": "Fleming Left Hand vs Right Hand Rule",
+    "difficulty": "moderate",
+    "question_en": "Which rule gives the direction of FORCE acting on a current-carrying conductor placed inside a magnetic field (used in Electric Motors)?",
+    "question_hi": "चुंबकीय क्षेत्र में रखे धारावाही चालक पर लगने वाले बल की दिशा (विद्युत मोटर सिद्धांत) किस नियम से ज्ञात की जाती है?",
+    "options_en": [
+      "Fleming's Right-Hand Rule (Generators)",
+      "Fleming's Left-Hand Rule",
+      "Lenz's Law only",
+      "Snell's Law"
+    ],
+    "options_hi": [
+      "फ्लेमिंग का दायाँ हाथ नियम",
+      "फ्लेमिंग का बायाँ हाथ नियम (Left-Hand Rule)",
+      "लेंज़ का नियम",
+      "स्नेल का नियम"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Left-Hand = Motor (Force on current); Right-Hand = Generator (Induced current from motion).",
+    "explanation_hi": "बायाँ हाथ नियम मोटर (बल) हेतु तथा दायाँ हाथ नियम जनरेटर (प्रेरित धारा) हेतु उपयोग होता है।",
+    "shortcut_en": "Left-Hand = Motor (Force on current); Right-Hand = Generator (Induced current from motion).",
+    "shortcut_hi": "बायाँ हाथ नियम मोटर (बल) हेतु तथा दायाँ हाथ नियम जनरेटर (प्रेरित धारा) हेतु उपयोग होता है।",
+    "formula_text": "Electromagnetism — Fleming Left Hand vs Right Hand Rule",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Power & Energy",
+    "topic_name": "Horsepower to Watts Conversion",
+    "difficulty": "moderate",
+    "question_en": "One Mechanical Horsepower (`1 HP`), widely used to rate water pumps and motors, equals how many Watts?",
+    "question_hi": "मोटर व पंपों की शक्ति मापने वाली इकाई `1 हॉर्सपावर (1 HP)` कितने वाट के बराबर होती है?",
+    "options_en": [
+      "1,000 Watts",
+      "550 Watts",
+      "647 Watts",
+      "746 Watts"
+    ],
+    "options_hi": [
+      "1,000 वाट",
+      "550 वाट",
+      "647 वाट",
+      "746 वाट"
+    ],
+    "correct_option": 3,
+    "explanation_en": "1 HP = 746 W = 746 J/s.",
+    "explanation_hi": "1 अश्वशक्ति (HP) = 746 वाट।",
+    "shortcut_en": "1 HP = 746 W = 746 J/s.",
+    "shortcut_hi": "1 अश्वशक्ति (HP) = 746 वाट।",
+    "formula_text": "1 HP = 746 W",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Human Eye",
+    "topic_name": "Presbyopia Near Point Distance",
+    "difficulty": "moderate",
+    "question_en": "What is the standard \"Least Distance of Distinct Vision\" (`Near Point`) for a normal healthy young human eye?",
+    "question_hi": "सामान्य स्वस्थ मानव नेत्र के लिए \"स्पष्ट दृष्टि की न्यूनतम दूरी (Near Point)\" कितनी होती है?",
+    "options_en": [
+      "25 cm (Far point = Infinity)",
+      "15 cm",
+      "50 cm",
+      "1 m"
+    ],
+    "options_hi": [
+      "25 सेमी (दूर बिंदु = अनंत)",
+      "15 सेमी",
+      "50 सेमी",
+      "1 मी"
+    ],
+    "correct_option": 0,
+    "explanation_en": "For a normal human eye: Near point = 25 cm, Far point = Infinity (∞).",
+    "explanation_hi": "स्वस्थ आँख का निकट बिंदु 25 सेमी तथा दूर बिंदु अनंत होता है।",
+    "shortcut_en": "For a normal human eye: Near point = 25 cm, Far point = Infinity (∞).",
+    "shortcut_hi": "स्वस्थ आँख का निकट बिंदु 25 सेमी तथा दूर बिंदु अनंत होता है।",
+    "formula_text": "Human eye range 25 cm to ∞",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Gravitation",
+    "topic_name": "Value of Universal Gravitational Constant G",
+    "difficulty": "moderate",
+    "question_en": "Who experimentally determined the numerical value of the Universal Gravitational Constant `G` (`6.67 × 10^-11 N·m²/kg²`) using a torsion balance?",
+    "question_hi": "सार्वत्रिक गुरुत्वाकर्षण नियतांक `G` (`6.67 × 10^-11 N·m²/kg²`) का मान सर्वप्रथम प्रयोगशाला में किसने ज्ञात किया था?",
+    "options_en": [
+      "Isaac Newton",
+      "Johannes Kepler",
+      "Henry Cavendish",
+      "Galileo Galilei"
+    ],
+    "options_hi": [
+      "आइजैक न्यूटन",
+      "केप्लर",
+      "हेनरी कैवेंडिश",
+      "गैलीलियो"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Newton formulated F = G·m1·m2/r², and Henry Cavendish measured G experimentally in 1798.",
+    "explanation_hi": "न्यूटन ने नियम दिया जबकि हेनरी कैवेंडिश ने 1798 में G का मान प्रयोग द्वारा ज्ञात किया।",
+    "shortcut_en": "Newton formulated F = G·m1·m2/r², and Henry Cavendish measured G experimentally in 1798.",
+    "shortcut_hi": "न्यूटन ने नियम दिया जबकि हेनरी कैवेंडिश ने 1798 में G का मान प्रयोग द्वारा ज्ञात किया।",
+    "formula_text": "Gravitation — Value of Universal Gravitational Constant G",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Wave Physics",
+    "topic_name": "Frequency Period Wave Speed Relation",
+    "difficulty": "moderate",
+    "question_en": "A sound wave has a frequency of `500 Hz` and a wavelength of `0.68 m`. Calculate the speed of this wave.",
+    "question_hi": "एक ध्वनि तरंग की आवृत्ति `500 Hz` तथा तरंगदैर्ध्य `0.68 मीटर` है। तरंग की चाल ज्ञात कीजिए।",
+    "options_en": [
+      "735 m/s",
+      "340 m/s",
+      "170 m/s",
+      "680 m/s"
+    ],
+    "options_hi": [
+      "735 मी/से",
+      "340 मी/से",
+      "170 मी/से",
+      "680 मी/से"
+    ],
+    "correct_option": 1,
+    "explanation_en": "v = f × λ = 500 × 0.68 = 340 m/s.",
+    "explanation_hi": "v = f × λ = 500 × 0.68 = 340 मी/से।",
+    "shortcut_en": "v = f × λ = 500 × 0.68 = 340 m/s.",
+    "shortcut_hi": "v = f × λ = 500 × 0.68 = 340 मी/से।",
+    "formula_text": "v = f·λ",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Pressure & Thrust",
+    "topic_name": "Buoyant Force Density Volume Weight",
+    "difficulty": "moderate",
+    "question_en": "A block of metal weighs `50 N` in air and `42 N` when completely submerged in water. What is the Buoyant Force (Upthrust) exerted by water on the block?",
+    "question_hi": "एक धातु के टुकड़े का वायु में भार `50 N` है तथा पानी में पूरी तरह डूबने पर भार `42 N` प्रतीत होता है। पानी द्वारा लगाया गया उत्प्लावन बल (Buoyant Force) कितना है?",
+    "options_en": [
+      "92 N",
+      "42 N",
+      "8 N",
+      "4 N"
+    ],
+    "options_hi": [
+      "92 न्यूटन",
+      "42 न्यूटन",
+      "8 न्यूटन",
+      "4 न्यूटन"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Upthrust = Loss in apparent weight = 50 - 42 = 8 N.",
+    "explanation_hi": "उत्प्लावन बल = भार में कमी = 50 - 42 = 8 न्यूटन।",
+    "shortcut_en": "Upthrust = Loss in apparent weight = 50 - 42 = 8 N.",
+    "shortcut_hi": "उत्प्लावन बल = भार में कमी = 50 - 42 = 8 न्यूटन।",
+    "formula_text": "U = W_air - W_liquid",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Electricity",
+    "topic_name": "Domestic AC Supply Frequency India",
+    "difficulty": "moderate",
+    "question_en": "What are the standard RMS voltage and alternating frequency of domestic household AC mains supply in India?",
+    "question_hi": "भारत में घरेलू प्रत्यावर्ती धारा (AC) विद्युत आपूर्ति का मानक वोल्टेज व आवृत्ति कितनी होती है?",
+    "options_en": [
+      "220 V, 50 Hz",
+      "110 V, 60 Hz (USA)",
+      "220 V, 100 Hz",
+      "440 V, 0 Hz"
+    ],
+    "options_hi": [
+      "220 V, 50 Hz",
+      "110 V, 60 Hz",
+      "220 V, 100 Hz",
+      "440 V, 0 Hz"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Indian domestic single-phase AC supply operates at 220 V RMS and 50 Hz frequency (reverses direction 100 times/sec).",
+    "explanation_hi": "भारत में घरेलू AC सप्लाई 220 V व 50 Hz आवृत्ति पर होती है (जो प्रति सेकंड 100 बार दिशा बदलती है)।",
+    "shortcut_en": "Indian domestic single-phase AC supply operates at 220 V RMS and 50 Hz frequency (reverses direction 100 times/sec).",
+    "shortcut_hi": "भारत में घरेलू AC सप्लाई 220 V व 50 Hz आवृत्ति पर होती है (जो प्रति सेकंड 100 बार दिशा बदलती है)।",
+    "formula_text": "Electricity — Domestic AC Supply Frequency India",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Motion",
+    "topic_name": "Average Speed Half-Half Equal Distance",
+    "difficulty": "moderate",
+    "question_en": "A scooter goes from Town A to Town B at `30 km/h` and returns from B to A along the same route at `20 km/h`. What is its average speed and average velocity for the round trip?",
+    "question_hi": "एक स्कूटर A से B तक `30 किमी/घंटा` की चाल से जाता है और `20 किमी/घंटा` की चाल से वापस A पर लौटता है। पूरी यात्रा की औसत चाल व औसत वेग क्रमशः क्या हैं?",
+    "options_en": [
+      "25 km/h and 25 km/h",
+      "24 km/h and 24 km/h",
+      "25 km/h and 0 km/h",
+      "24 km/h average speed and 0 km/h average velocity"
+    ],
+    "options_hi": [
+      "25 और 25",
+      "24 और 24",
+      "25 और 0",
+      "24 किमी/घंटा औसत चाल और 0 औसत वेग"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Avg speed = 2·v1·v2 / (v1 + v2) = (2×30×20)/(30+20) = 24 km/h. Net displacement = 0 -> Avg velocity = 0.",
+    "explanation_hi": "औसत चाल = (2×30×20)/50 = 24 किमी/घंटा; विस्थापन शून्य होने से औसत वेग = 0।",
+    "shortcut_en": "Avg speed = 2·v1·v2 / (v1 + v2) = (2×30×20)/(30+20) = 24 km/h. Net displacement = 0 -> Avg velocity = 0.",
+    "shortcut_hi": "औसत चाल = (2×30×20)/50 = 24 किमी/घंटा; विस्थापन शून्य होने से औसत वेग = 0।",
+    "formula_text": "Harmonic mean vs 0 displacement",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Optics",
+    "topic_name": "Spectrum Seven Colours Prism Order",
+    "difficulty": "moderate",
+    "question_en": "When white sunlight passes through a glass prism, which colour bends (deviates) the LEAST and which bends the MOST?",
+    "question_hi": "श्वेत प्रकाश जब काँच के प्रिज्म से गुजरता है, तो किस रंग का विचलन सबसे कम और किस रंग का सबसे अधिक होता है?",
+    "options_en": [
+      "Violet bends LEAST; Red bends MOST",
+      "Green bends LEAST; Yellow bends MOST",
+      "Red bends LEAST; Violet bends MOST",
+      "Blue bends LEAST; Orange bends MOST"
+    ],
+    "options_hi": [
+      "बैंगनी कम, लाल अधिक",
+      "हरा कम, पीला अधिक",
+      "लाल रंग का विचलन सबसे कम और बैंगनी का सबसे अधिक",
+      "नीला कम, नारंगी अधिक"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Red has longest wavelength (highest speed in glass -> least refractive bending); Violet has shortest wavelength -> maximum bending.",
+    "explanation_hi": "लाल रंग की तरंगदैर्ध्य सर्वाधिक होने से विचलन न्यूनतम और बैंगनी का विचलन अधिकतम होता है।",
+    "shortcut_en": "Red has longest wavelength (highest speed in glass -> least refractive bending); Violet has shortest wavelength -> maximum bending.",
+    "shortcut_hi": "लाल रंग की तरंगदैर्ध्य सर्वाधिक होने से विचलन न्यूनतम और बैंगनी का विचलन अधिकतम होता है।",
+    "formula_text": "Optics — Spectrum Seven Colours Prism Order",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Optics",
+    "topic_name": "Concave Mirror Formula Numerical Image Position",
+    "difficulty": "hard",
+    "question_en": "An object is placed `30 cm` in front of a CONCAVE mirror of focal length `20 cm`. Find the image distance `v` using the mirror formula (`1/f = 1/v + 1/u`, sign convention: `u = -30 cm, f = -20 cm`).",
+    "question_hi": "`20 सेमी` फोकस दूरी वाले अवतल दर्पण के सामने `30 सेमी` की दूरी पर रखी वस्तु का प्रतिबिंब दर्पण से कितनी दूर (व किस ओर) बनेगा?",
+    "options_en": [
+      "-60 cm (60 cm in front of mirror, real & inverted)",
+      "-12 cm",
+      "+60 cm",
+      "-15 cm"
+    ],
+    "options_hi": [
+      "-60 सेमी (दर्पण के सामने 60 सेमी पर, वास्तविक व उल्टा)",
+      "-12 सेमी",
+      "+60 सेमी",
+      "-15 सेमी"
+    ],
+    "correct_option": 0,
+    "explanation_en": "1/v = 1/f - 1/u = -1/20 - (-1/30) = (-3 + 2)/60 = -1/60 -> v = -60 cm.",
+    "explanation_hi": "1/v = 1/(-20) - 1/(-30) = -1/60 => v = -60 सेमी (वास्तविक व उल्टा)।",
+    "shortcut_en": "1/v = 1/f - 1/u = -1/20 - (-1/30) = (-3 + 2)/60 = -1/60 -> v = -60 cm.",
+    "shortcut_hi": "1/v = 1/(-20) - 1/(-30) = -1/60 => v = -60 सेमी (वास्तविक व उल्टा)।",
+    "formula_text": "1/f = 1/v + 1/u",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Optics",
+    "topic_name": "Convex Lens Image Formation Numerical",
+    "difficulty": "hard",
+    "question_en": "An object is placed `15 cm` in front of a CONVEX lens of focal length `+10 cm`. Find the image distance `v` (`1/f = 1/v - 1/u`, `u = -15 cm`).",
+    "question_hi": "`+10 सेमी` फोकस दूरी वाले उत्तल लेंस के सामने `15 सेमी` दूरी पर रखी वस्तु का प्रतिबिंब कहाँ बनेगा?",
+    "options_en": [
+      "-30 cm",
+      "+6 cm",
+      "+15 cm",
+      "+30 cm (30 cm on other side of lens, real & enlarged)"
+    ],
+    "options_hi": [
+      "-30 सेमी",
+      "+6 सेमी",
+      "+15 सेमी",
+      "+30 सेमी (लेंस के दूसरी ओर 30 सेमी पर, वास्तविक व आवर्धित)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "1/v = 1/f + 1/u = 1/10 + (-1/15) = (3 - 2)/30 = +1/30 -> v = +30 cm.",
+    "explanation_hi": "1/v = 1/10 - 1/15 = +1/30 => v = +30 सेमी।",
+    "shortcut_en": "1/v = 1/f + 1/u = 1/10 + (-1/15) = (3 - 2)/30 = +1/30 -> v = +30 cm.",
+    "shortcut_hi": "1/v = 1/10 - 1/15 = +1/30 => v = +30 सेमी।",
+    "formula_text": "1/f = 1/v - 1/u",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Gravitation",
+    "topic_name": "Acceleration Due to Gravity Planet Mass Radius",
+    "difficulty": "hard",
+    "question_en": "If a hypothetical planet has TWICE the mass of Earth (`2M`) and TWICE the radius of Earth (`2R`), what is the acceleration due to gravity `g_planet` on its surface (taking Earth `g = 9.8 m/s²`)?",
+    "question_hi": "यदि किसी काल्पनिक ग्रह का द्रव्यमान पृथ्वी का दोगुना (`2M`) तथा त्रिज्या भी पृथ्वी की दोगुनी (`2R`) हो, तो उसकी सतह पर गुरुत्वीय त्वरण `g` कितना होगा (`g_earth = 9.8 मी/से²`)?",
+    "options_en": [
+      "19.6 m/s² (2g)",
+      "4.9 m/s² (g / 2)",
+      "9.8 m/s² (g)",
+      "2.45 m/s² (g / 4)"
+    ],
+    "options_hi": [
+      "19.6 मी/से²",
+      "4.9 मी/से² (g / 2)",
+      "9.8 मी/से²",
+      "2.45 मी/से²"
+    ],
+    "correct_option": 1,
+    "explanation_en": "g = GM / R² -> factor = 2 / 2² = 2 / 4 = 1/2 -> 9.8 / 2 = 4.9 m/s².",
+    "explanation_hi": "g ∝ M/R² => 2 / 2² = 1/2 => 9.8 / 2 = 4.9 मी/से²।",
+    "shortcut_en": "g = GM / R² -> factor = 2 / 2² = 2 / 4 = 1/2 -> 9.8 / 2 = 4.9 m/s².",
+    "shortcut_hi": "g ∝ M/R² => 2 / 2² = 1/2 => 9.8 / 2 = 4.9 मी/से²।",
+    "formula_text": "g ∝ M / R²",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Electricity",
+    "topic_name": "Series vs Parallel Power Ratio Same Two Bulbs",
+    "difficulty": "hard",
+    "question_en": "Two identical resistors of `12 Ω` each are connected first in SERIES and then in PARALLEL across the SAME `12 V` battery. Find the ratio of total power dissipated in Series to Parallel (`P_series : P_parallel`).",
+    "question_hi": "`12 Ω` के दो समान प्रतिरोधकों को एक ही `12 V` बैटरी से पहले श्रेणीक्रम व फिर समांतर क्रम में जोड़ा जाता है। दोनों स्थितियों में व्यय शक्तियों का अनुपात (`P_series : P_parallel`) क्या होगा?",
+    "options_en": [
+      "4 : 1",
+      "1 : 2",
+      "1 : 4",
+      "2 : 1"
+    ],
+    "options_hi": [
+      "4 : 1",
+      "1 : 2",
+      "1 : 4",
+      "2 : 1"
+    ],
+    "correct_option": 2,
+    "explanation_en": "R_s = 24 Ω -> P_s = 144/24 = 6 W. R_p = 6 Ω -> P_p = 144/6 = 24 W -> Ratio = 6 : 24 = 1 : 4.",
+    "explanation_hi": "P_s = V²/2R तथा P_p = V²/(R/2) => अनुपात = 1 : 4।",
+    "shortcut_en": "R_s = 24 Ω -> P_s = 144/24 = 6 W. R_p = 6 Ω -> P_p = 144/6 = 24 W -> Ratio = 6 : 24 = 1 : 4.",
+    "shortcut_hi": "P_s = V²/2R तथा P_p = V²/(R/2) => अनुपात = 1 : 4।",
+    "formula_text": "P = V²/R -> P_s/P_p = R_p/R_s = 1:4",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Motion Free Fall",
+    "topic_name": "Ball Thrown Vertically Up Maximum Height & Time",
+    "difficulty": "hard",
+    "question_en": "A stone is thrown vertically upward at `30 m/s` (`g = 10 m/s²`). Find the MAXIMUM height reached AND total time taken to return to the thrower's hand.",
+    "question_hi": "एक पत्थर को `30 मी/से` के वेग से ऊर्ध्वाधर ऊपर फेंका जाता है (`g = 10 मी/से²`)। प्राप्त अधिकतम ऊँचाई तथा हाथ में वापस लौटने का कुल समय ज्ञात कीजिए।",
+    "options_en": [
+      "45 m and 6 seconds",
+      "90 m and 3 seconds",
+      "45 m and 3 seconds",
+      "30 m and 6 seconds"
+    ],
+    "options_hi": [
+      "45 मीटर और 6 सेकंड",
+      "90 मी व 3 से",
+      "45 मी व 3 से",
+      "30 मी व 6 से"
+    ],
+    "correct_option": 0,
+    "explanation_en": "H_max = u²/(2g) = 900/20 = 45 m. Time of flight = 2u/g = 60/10 = 6 seconds.",
+    "explanation_hi": "H = u²/2g = 45 मीटर; कुल उड्डयन काल = 2u/g = 6 सेकंड।",
+    "shortcut_en": "H_max = u²/(2g) = 900/20 = 45 m. Time of flight = 2u/g = 60/10 = 6 seconds.",
+    "shortcut_hi": "H = u²/2g = 45 मीटर; कुल उड्डयन काल = 2u/g = 6 सेकंड।",
+    "formula_text": "H = u²/2g, T = 2u/g",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Radioactivity & Nuclear",
+    "topic_name": "Nuclear Fission vs Fusion Moderator Coolant",
+    "difficulty": "hard",
+    "question_en": "In a nuclear fission power reactor using U-235, what is the specific role of \"Heavy Water (D₂O) or Graphite\" versus \"Cadmium / Boron rods\"?",
+    "question_hi": "नाभिकीय विखंडन रिएक्टर में \"भारी जल (D₂O) / ग्रेफाइट\" और \"कैडमियम / बोरॉन छड़ों\" की भूमिका क्रमशः क्या होती है?",
+    "options_en": [
+      "Both generate electricity directly without turbines",
+      "D₂O absorbs neutrons; Cadmium speeds them up",
+      "Both act solely as outer concrete shields",
+      "D₂O slows down fast neutrons (Moderator); Cadmium absorbs excess neutrons (Control Rods)"
+    ],
+    "options_hi": [
+      "दोनों टरबाइन के बिना बिजली बनाते हैं",
+      "D₂O सोखता है व कैडमियम तेज करता है",
+      "केवल कंक्रीट ढाल हैं",
+      "D₂O न्यूट्रॉन को धीमा करता है (मंदक) व कैडमियम अतिरिक्त न्यूट्रॉन सोखता है (नियंत्रक छड़)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Moderators (D₂O/Graphite) thermalize fast neutrons; Control Rods (Cadmium/Boron) absorb neutrons to regulate fission chain rate.",
+    "explanation_hi": "मंदक (D₂O/ग्रेफाइट) तीव्र न्यूट्रॉन को मंद करते हैं तथा नियंत्रक छड़ें (कैडमियम/बोरॉन) न्यूट्रॉन अवशोषित कर अभिक्रिया नियंत्रित करती हैं।",
+    "shortcut_en": "Moderators (D₂O/Graphite) thermalize fast neutrons; Control Rods (Cadmium/Boron) absorb neutrons to regulate fission chain rate.",
+    "shortcut_hi": "मंदक (D₂O/ग्रेफाइट) तीव्र न्यूट्रॉन को मंद करते हैं तथा नियंत्रक छड़ें (कैडमियम/बोरॉन) न्यूट्रॉन अवशोषित कर अभिक्रिया नियंत्रित करती हैं।",
+    "formula_text": "Radioactivity & Nuclear — Nuclear Fission vs Fusion Moderator Coolant",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Fluid Mechanics",
+    "topic_name": "Terminal Velocity & Bernoulli Flight Principle",
+    "difficulty": "hard",
+    "question_en": "Which fundamental fluid physics law explains why roofs blow off in cyclones and how airplane wings generate upward lift?",
+    "question_hi": "तेज आँधी में टिन की छतों का उड़ना तथा हवाई जहाज के पंखों द्वारा ऊपर की ओर उत्थापन बल (Lift) उत्पन्न होना भौतिकी के किस सिद्धांत पर आधारित है?",
+    "options_en": [
+      "Bernoulli's Principle (faster air speed creates lower static pressure)",
+      "Pascal's Hydraulic Law",
+      "Stefan-Boltzmann Radiation Law",
+      "Kepler's Third Law"
+    ],
+    "options_hi": [
+      "बरनौली का प्रमेय (अधिक वेग पर कम दाब)",
+      "पास्कल का नियम",
+      "स्टीफन का नियम",
+      "केप्लर का नियम"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Bernoulli's theorem (`P + ½ρv² + ρgh = const`) explains higher velocity above curved wings/roofs producing lower pressure and net upward lift.",
+    "explanation_hi": "बरनौली के प्रमेय के अनुसार तरल/वायु की चाल बढ़ने पर दाब घट जाता है, जिससे ऊपर की ओर लिफ्ट उत्पन्न होती है।",
+    "shortcut_en": "Bernoulli's theorem (`P + ½ρv² + ρgh = const`) explains higher velocity above curved wings/roofs producing lower pressure and net upward lif",
+    "shortcut_hi": "बरनौली के प्रमेय के अनुसार तरल/वायु की चाल बढ़ने पर दाब घट जाता है, जिससे ऊपर की ओर लिफ्ट उत्पन्न होती है।",
+    "formula_text": "Fluid Mechanics — Terminal Velocity & Bernoulli Flight Principle",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Electricity",
+    "topic_name": "Transformer Operating Principle AC Only",
+    "difficulty": "hard",
+    "question_en": "Why can an electrical step-up/step-down Transformer ONLY work with Alternating Current (AC) and NOT with steady Direct Current (DC)?",
+    "question_hi": "विद्युत ट्रांसफार्मर केवल प्रत्यावर्ती धारा (AC) पर ही कार्य क्यों करता है, दिष्ट धारा (DC) पर क्यों नहीं?",
+    "options_en": [
+      "DC wires melt copper instantly at 1 V",
+      "Transformers rely on Mutual Induction, which requires a continuously changing magnetic flux (`dΦ/dt ≠ 0`) that steady DC cannot produce",
+      "Transformers invert magnetic poles manually",
+      "DC has higher frequency than infinity"
+    ],
+    "options_hi": [
+      "1 V पर तांबा पिघलता है",
+      "ट्रांसफार्मर अन्योन्य प्रेरण (Mutual Induction) पर आधारित है जिसके लिए निरंतर बदलता चुंबकीय फ्लक्स आवश्यक है, जो स्थिर DC से नहीं बनता",
+      "ध्रुव हाथ से बदलते हैं",
+      "DC आवृत्ति अनंत है"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Faraday's Law requires changing magnetic flux (`ε = -N dΦ/dt`); connecting steady DC to a transformer primary causes zero back-EMF and burns the coil.",
+    "explanation_hi": "फैराडे के विद्युत चुंबकीय प्रेरण नियम के तहत फ्लक्स में परिवर्तन जरूरी है; स्थिर DC देने पर प्रेरण नहीं होता और कुंडली जल सकती है।",
+    "shortcut_en": "Faraday's Law requires changing magnetic flux (`ε = -N dΦ/dt`); connecting steady DC to a transformer primary causes zero back-EMF and burns",
+    "shortcut_hi": "फैराडे के विद्युत चुंबकीय प्रेरण नियम के तहत फ्लक्स में परिवर्तन जरूरी है; स्थिर DC देने पर प्रेरण नहीं होता और कुंडली जल सकती है।",
+    "formula_text": "Electricity — Transformer Operating Principle AC Only",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Simple Harmonic Motion",
+    "topic_name": "Pendulum Time Period Gravity & Length Change",
+    "difficulty": "hard",
+    "question_en": "If the effective length (`L`) of a simple pendulum is made FOUR times longer (`4L`), how does its time period (`T`) change?",
+    "question_hi": "यदि किसी सरल लोलक (Simple Pendulum) की प्रभावी लंबाई चार गुनी (`4L`) कर दी जाए, तो उसका आवर्तकाल (`T`) कितना हो जाएगा?",
+    "options_en": [
+      "Four times (`4T`)",
+      "Halves (`T/2`)",
+      "Doubles (`2T`)",
+      "Remains unchanged"
+    ],
+    "options_hi": [
+      "चार गुना (`4T`)",
+      "आधा (`T/2`)",
+      "दोगुना (`2T`)",
+      "अपरिवर्तित"
+    ],
+    "correct_option": 2,
+    "explanation_en": "T = 2π√(L/g) -> T ∝ √L -> √4 = 2 times.",
+    "explanation_hi": "T ∝ √L => लंबाई 4 गुनी करने पर आवर्तकाल √4 = 2 गुना हो जाएगा।",
+    "shortcut_en": "T = 2π√(L/g) -> T ∝ √L -> √4 = 2 times.",
+    "shortcut_hi": "T ∝ √L => लंबाई 4 गुनी करने पर आवर्तकाल √4 = 2 गुना हो जाएगा।",
+    "formula_text": "T = 2π√(L/g)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  },
+  {
+    "section": "General Science",
+    "subject_name": "NCERT Physics (Class 9-10)",
+    "chapter_name": "Heat & Thermodynamics",
+    "topic_name": "Latent Heat Ice Melting Zero Celsius",
+    "difficulty": "hard",
+    "question_en": "How much heat energy is required to convert `50 g` of ice at `0°C` completely into liquid water at `0°C` (Specific Latent Heat of fusion of ice `= 80 cal/g`)?",
+    "question_hi": "`0°C` वाली `50 ग्राम` बर्फ को ठीक `0°C` के जल में पूर्णतः पिघलाने के लिए कितनी ऊष्मा की आवश्यकता होगी (बर्फ की गुप्त ऊष्मा `= 80 cal/g`)?",
+    "options_en": [
+      "400 calories",
+      "500 calories",
+      "8,000 calories",
+      "4,000 calories"
+    ],
+    "options_hi": [
+      "400 कैलोरी",
+      "500 कैलोरी",
+      "8,000 कैलोरी",
+      "4,000 कैलोरी"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Q = m · L = 50 × 80 = 4,000 cal.",
+    "explanation_hi": "Q = m × L = 50 × 80 = 4,000 कैलोरी।",
+    "shortcut_en": "Q = m · L = 50 × 80 = 4,000 cal.",
+    "shortcut_hi": "Q = m × L = 50 × 80 = 4,000 कैलोरी।",
+    "formula_text": "Q = m·L",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-cgl",
+      "ssc-chsl"
+    ]
+  }
+]

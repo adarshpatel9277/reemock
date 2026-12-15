@@ -198,3 +198,16 @@
 - **Milestone 2F — Checkpoint 2 COMPLETE (`Batches #109–#118`, `+500` Qs -> `6,392` Live Unique Questions)**:
   - Covered UP Police SI / Constable Moolvidhi (BNS/BNSS/BSA 2023, IT Act, Traffic, POCSO, RTI, SC/ST, Human Rights), Indian Constitution & Polity, General Hindi Grammar/Poetics/Vocabulary/Literature, UP Police Numerical & Mental Aptitude/Policing Logic, Reasoning, and UP GK/ODOP.
   - Added `+1,750` `#17 question_exam_map` rows (`29,693` total) and ran `build-tests-from-bank.mjs` (`up-police-si`, `up-police`). Verified `TS_FILES_FOUND=0` and `npx eslint src` clean. Live `mock_tests`: `887`.
+| 2026-12-15T21:21:46.966Z | `content/batches/batch-119.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`rrb-group-d`, `rrb-ntpc`, `ssc-cgl`, `ssc-chsl`) |
+| 2026-12-15T21:21:54.989Z | `content/batches/batch-120.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`rrb-group-d`, `rrb-ntpc`, `ssc-cgl`, `ssc-chsl`) |
+| 2026-12-15T21:22:09.285Z | `content/batches/batch-121.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`rrb-group-d`, `rrb-ntpc`, `ssc-cgl`, `ssc-gd`) |
+| 2026-12-15T21:22:19.758Z | `content/batches/batch-122.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`rrb-group-d`, `rrb-ntpc`, `ssc-chsl`, `ssc-gd`) |
+| 2026-12-15T21:22:29.763Z | `content/batches/batch-123.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`rrb-group-d`, `rrb-ntpc`, `ssc-cgl`, `ssc-chsl`) |
+| 2026-12-15T21:22:38.975Z | `content/batches/batch-124.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`rrb-group-d`, `rrb-ntpc`, `ssc-cgl`, `ssc-gd`) |
+| 2026-12-15T21:22:47.467Z | `content/batches/batch-125.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`rrb-group-d`, `rrb-ntpc`, `ssc-chsl`, `ssc-gd`) |
+| 2026-12-15T21:22:57.720Z | `content/batches/batch-126.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`rrb-group-d`, `rrb-ntpc`, `ssc-cgl`, `ssc-chsl`) |
+| 2026-12-15T21:23:07.902Z | `content/batches/batch-127.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`rrb-group-d`, `rrb-ntpc`, `ssc-cgl`, `ssc-gd`) |
+| 2026-12-15T21:23:17.787Z | `content/batches/batch-128.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`rrb-group-d`, `rrb-ntpc`, `ssc-cgl`, `ssc-chsl`) |
+- **Milestone 2F — Checkpoint 3 COMPLETE (`Batches #119–#128`, `+500` Qs -> `6,892` Live Unique Questions)**:
+  - Covered Railways RRB NTPC & Group D NCERT Physics, Chemistry & Biology (Class 9–10), Railway Arithmetic & DI, Railway Reasoning & Puzzles, Indian Railways & Rail Tech, Static GK (Culture, Awards & Orgs), Geography & Ecology, and History & Economy.
+  - Added `+2,000` `#17 question_exam_map` rows (`31,693` total) and ran `build-tests-from-bank.mjs` (`rrb-ntpc`, `rrb-group-d`). Verified `TS_FILES_FOUND=0` and `npx eslint src` clean. Live `mock_tests`: `909`.

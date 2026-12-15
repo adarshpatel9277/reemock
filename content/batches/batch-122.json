@@ -1,0 +1,1752 @@
+[
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "BODMAS",
+    "topic_name": "Bracket Simplification Order",
+    "difficulty": "easy",
+    "question_en": "Evaluate: `36 ÷ 4 × 3 + 18 ÷ (9 - 3)`.",
+    "question_hi": "सरल कीजिए: `36 ÷ 4 × 3 + 18 ÷ (9 - 3)`।",
+    "options_en": [
+      "6",
+      "27",
+      "33",
+      "30"
+    ],
+    "options_hi": [
+      "6",
+      "27",
+      "33",
+      "30"
+    ],
+    "correct_option": 3,
+    "explanation_en": "36÷4 = 9 -> 9×3 = 27. 18÷6 = 3 -> 27 + 3 = 30.",
+    "explanation_hi": "9×3 + 18÷6 = 27 + 3 = 30।",
+    "shortcut_en": "36÷4 = 9 -> 9×3 = 27. 18÷6 = 3 -> 27 + 3 = 30.",
+    "shortcut_hi": "9×3 + 18÷6 = 27 + 3 = 30।",
+    "formula_text": "Brackets -> ÷/× -> +",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "Number System",
+    "topic_name": "Prime Numbers Between 1 and 30 Count",
+    "difficulty": "easy",
+    "question_en": "How many PRIME numbers lie between `1` and `30`?",
+    "question_hi": "`1` से `30` के बीच कुल कितनी अभाज्य संख्याएँ (Prime Numbers) हैं?",
+    "options_en": [
+      "9",
+      "10",
+      "11",
+      "8"
+    ],
+    "options_hi": [
+      "9",
+      "10",
+      "11",
+      "8"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Primes ≤ 30: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29 -> total 10 primes.",
+    "explanation_hi": "2, 3, 5, 7, 11, 13, 17, 19, 23, 29 = कुल 10 अभाज्य संख्याएँ।",
+    "shortcut_en": "Primes ≤ 30: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29 -> total 10 primes.",
+    "shortcut_hi": "2, 3, 5, 7, 11, 13, 17, 19, 23, 29 = कुल 10 अभाज्य संख्याएँ।",
+    "formula_text": "1 is neither prime nor composite",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "Percentage",
+    "topic_name": "Increase Value by 15 Percent",
+    "difficulty": "easy",
+    "question_en": "A railway monthly pass costing ₹600 is increased by 15%. Find the new ticket price.",
+    "question_hi": "₹600 वाले रेलवे मासिक पास के मूल्य में 15% की वृद्धि होने पर नया मूल्य क्या होगा?",
+    "options_en": [
+      "₹690",
+      "₹615",
+      "₹700",
+      "₹685"
+    ],
+    "options_hi": [
+      "₹690",
+      "₹615",
+      "₹700",
+      "₹685"
+    ],
+    "correct_option": 0,
+    "explanation_en": "600 × 1.15 = ₹690.",
+    "explanation_hi": "600 + 90 = ₹690।",
+    "shortcut_en": "600 × 1.15 = ₹690.",
+    "shortcut_hi": "600 + 90 = ₹690।",
+    "formula_text": "P × (1 + r/100)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "Profit & Loss",
+    "topic_name": "Simple Loss Percentage",
+    "difficulty": "easy",
+    "question_en": "A fan bought for ₹1,600 is sold for ₹1,360. Find the loss percentage.",
+    "question_hi": "₹1,600 में खरीदा गया एक पंखा ₹1,360 में बेचा गया। हानि प्रतिशत ज्ञात कीजिए।",
+    "options_en": [
+      "12%",
+      "18%",
+      "20%",
+      "15%"
+    ],
+    "options_hi": [
+      "12%",
+      "18%",
+      "20%",
+      "15%"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Loss = 1600 - 1360 = 240. Loss% = (240 / 1600) × 100 = 15%.",
+    "explanation_hi": "हानि = 240 => (240 / 1600) × 100 = 15%।",
+    "shortcut_en": "Loss = 1600 - 1360 = 240. Loss% = (240 / 1600) × 100 = 15%.",
+    "shortcut_hi": "हानि = 240 => (240 / 1600) × 100 = 15%।",
+    "formula_text": "(CP - SP)/CP × 100",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "Simple Interest",
+    "topic_name": "5 Years Principal Doubling Rate",
+    "difficulty": "easy",
+    "question_en": "At what annual rate of Simple Interest will a sum of money DOUBLE itself in 10 years?",
+    "question_hi": "किस वार्षिक साधारण ब्याज दर पर कोई धनराशि 10 वर्षों में दोगुनी हो जाएगी?",
+    "options_en": [
+      "5%",
+      "10%",
+      "12%",
+      "20%"
+    ],
+    "options_hi": [
+      "5%",
+      "10%",
+      "12%",
+      "20%"
+    ],
+    "correct_option": 1,
+    "explanation_en": "SI = P -> 100 = (1 × R × 10) -> R = 10% p.a.",
+    "explanation_hi": "R = 100 / 10 = 10% वार्षिक।",
+    "shortcut_en": "SI = P -> 100 = (1 × R × 10) -> R = 10% p.a.",
+    "shortcut_hi": "R = 100 / 10 = 10% वार्षिक।",
+    "formula_text": "R = 100(n-1)/T",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "HCF & LCM",
+    "topic_name": "HCF of Fractions 2/3, 4/9, 8/15",
+    "difficulty": "easy",
+    "question_en": "Find the HCF of the fractions: `2/3`, `4/9`, and `8/15`.",
+    "question_hi": "भिन्नों `2/3`, `4/9` और `8/15` का महत्तम समापवर्तक (HCF) ज्ञात कीजिए।",
+    "options_en": [
+      "8/45",
+      "2/3",
+      "2/45",
+      "4/45"
+    ],
+    "options_hi": [
+      "8/45",
+      "2/3",
+      "2/45",
+      "4/45"
+    ],
+    "correct_option": 2,
+    "explanation_en": "HCF(fractions) = HCF(numerators) / LCM(denominators) = HCF(2,4,8) / LCM(3,9,15) = 2 / 45.",
+    "explanation_hi": "भिन्नों का HCF = अंशों का HCF / हरों का LCM = 2 / 45।",
+    "shortcut_en": "HCF(fractions) = HCF(numerators) / LCM(denominators) = HCF(2,4,8) / LCM(3,9,15) = 2 / 45.",
+    "shortcut_hi": "भिन्नों का HCF = अंशों का HCF / हरों का LCM = 2 / 45।",
+    "formula_text": "HCF(num)/LCM(den)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "Squares & Cubes",
+    "topic_name": "Difference of Consecutive Squares",
+    "difficulty": "easy",
+    "question_en": "Evaluate cleanly: `76² - 74²`.",
+    "question_hi": "मान ज्ञात कीजिए: `76² - 74²`।",
+    "options_en": [
+      "300",
+      "150",
+      "4",
+      "304"
+    ],
+    "options_hi": [
+      "300",
+      "150",
+      "4",
+      "304"
+    ],
+    "correct_option": 0,
+    "explanation_en": "a² - b² = (76 + 74)(76 - 74) = 150 × 2 = 300.",
+    "explanation_hi": "(76+74)(76-74) = 150 × 2 = 300।",
+    "shortcut_en": "a² - b² = (76 + 74)(76 - 74) = 150 × 2 = 300.",
+    "shortcut_hi": "(76+74)(76-74) = 150 × 2 = 300।",
+    "formula_text": "(a+b)(a-b)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "Decimals",
+    "topic_name": "Decimal Multiplication Shift",
+    "difficulty": "easy",
+    "question_en": "Evaluate: `0.04 × 0.05 × 50`.",
+    "question_hi": "मान ज्ञात कीजिए: `0.04 × 0.05 × 50`।",
+    "options_en": [
+      "0.01",
+      "1",
+      "0.1",
+      "0.2"
+    ],
+    "options_hi": [
+      "0.01",
+      "1",
+      "0.1",
+      "0.2"
+    ],
+    "correct_option": 2,
+    "explanation_en": "4 × 5 × 50 = 1000, with 4 decimal places -> 0.1000 = 0.1.",
+    "explanation_hi": "4×5×50 = 1000; चार अंक दशमलव => 0.1।",
+    "shortcut_en": "4 × 5 × 50 = 1000, with 4 decimal places -> 0.1000 = 0.1.",
+    "shortcut_hi": "4×5×50 = 1000; चार अंक दशमलव => 0.1।",
+    "formula_text": "Count decimal places",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "Discount",
+    "topic_name": "Selling Price After 25% Discount",
+    "difficulty": "easy",
+    "question_en": "A jacket marked at ₹2,400 is sold at a flat 25% seasonal discount. Find its Selling Price.",
+    "question_hi": "₹2,400 अंकित मूल्य वाली एक जैकेट पर 25% की छूट दी जाती है। उसका विक्रय मूल्य क्या होगा?",
+    "options_en": [
+      "₹1,900",
+      "₹1,750",
+      "₹1,800",
+      "₹1,600"
+    ],
+    "options_hi": [
+      "₹1,900",
+      "₹1,750",
+      "₹1,800",
+      "₹1,600"
+    ],
+    "correct_option": 2,
+    "explanation_en": "SP = 2400 × 0.75 = ₹1,800.",
+    "explanation_hi": "SP = 2400 × 75/100 = ₹1,800।",
+    "shortcut_en": "SP = 2400 × 0.75 = ₹1,800.",
+    "shortcut_hi": "SP = 2400 × 75/100 = ₹1,800।",
+    "formula_text": "MP × (1 - D/100)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "Number System",
+    "topic_name": "Unit Digit of Product",
+    "difficulty": "easy",
+    "question_en": "Find the unit digit in the product: `312 × 417 × 529 × 614`.",
+    "question_hi": "गुणनफल `312 × 417 × 529 × 614` का इकाई अंक क्या होगा?",
+    "options_en": [
+      "4",
+      "6",
+      "2",
+      "8"
+    ],
+    "options_hi": [
+      "4",
+      "6",
+      "2",
+      "8"
+    ],
+    "correct_option": 0,
+    "explanation_en": "2 × 7 = 14 (4) -> 4 × 9 = 36 (6) -> 6 × 4 = 24 -> Unit digit = 4.",
+    "explanation_hi": "2×7=14 (4), 4×9=36 (6), 6×4=24 => इकाई अंक 4।",
+    "shortcut_en": "2 × 7 = 14 (4) -> 4 × 9 = 36 (6) -> 6 × 4 = 24 -> Unit digit = 4.",
+    "shortcut_hi": "2×7=14 (4), 4×9=36 (6), 6×4=24 => इकाई अंक 4।",
+    "formula_text": "Multiply unit digits mod 10",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "Compound Interest",
+    "topic_name": "Difference CI SI on 10000 10% 2Yr",
+    "difficulty": "easy",
+    "question_en": "Find the difference between CI and SI on ₹10,000 for 2 years at 10% per annum.",
+    "question_hi": "₹10,000 पर 10% वार्षिक दर से 2 वर्षों के चक्रवृद्धि ब्याज और साधारण ब्याज का अंतर क्या होगा?",
+    "options_en": [
+      "₹200",
+      "₹100",
+      "₹50",
+      "₹110"
+    ],
+    "options_hi": [
+      "₹200",
+      "₹100",
+      "₹50",
+      "₹110"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Diff = P(r/100)² = 10,000 × (1/100) = ₹100.",
+    "explanation_hi": "अंतर = 10,000 × (10/100)² = ₹100।",
+    "shortcut_en": "Diff = P(r/100)² = 10,000 × (1/100) = ₹100.",
+    "shortcut_hi": "अंतर = 10,000 × (10/100)² = ₹100।",
+    "formula_text": "P(r/100)²",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "Average",
+    "topic_name": "First 10 Natural Squares Average",
+    "difficulty": "easy",
+    "question_en": "Find the average of the squares of the first 5 natural numbers (`1², 2², 3², 4², 5²`).",
+    "question_hi": "प्रथम 5 प्राकृत संख्याओं के वर्गों (`1², 2², 3², 4², 5²`) का औसत क्या होगा?",
+    "options_en": [
+      "10",
+      "12",
+      "15",
+      "11"
+    ],
+    "options_hi": [
+      "10",
+      "12",
+      "15",
+      "11"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Sum = 1 + 4 + 9 + 16 + 25 = 55 -> Avg = 55 / 5 = 11.",
+    "explanation_hi": "योग = 55 => औसत = 55/5 = 11।",
+    "shortcut_en": "Sum = 1 + 4 + 9 + 16 + 25 = 55 -> Avg = 55 / 5 = 11.",
+    "shortcut_hi": "योग = 55 => औसत = 55/5 = 11।",
+    "formula_text": "(n+1)(2n+1)/6",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "Fractions",
+    "topic_name": "Fraction Between 2/5 and 3/4",
+    "difficulty": "easy",
+    "question_en": "Which of the following fractions lies strictly between `2/5` (0.40) and `3/4` (0.75)?",
+    "question_hi": "निम्नलिखित में से कौन सी भिन्न `2/5` और `3/4` के बीच स्थित है?",
+    "options_en": [
+      "1/3",
+      "4/5",
+      "3/5",
+      "1/4"
+    ],
+    "options_hi": [
+      "1/3",
+      "4/5",
+      "3/5",
+      "1/4"
+    ],
+    "correct_option": 2,
+    "explanation_en": "3/5 = 0.60 lies strictly between 0.40 and 0.75 (1/3≈0.33, 4/5=0.80, 1/4=0.25).",
+    "explanation_hi": "3/5 = 0.60 ठीक 0.40 और 0.75 के बीच आता है।",
+    "shortcut_en": "3/5 = 0.60 lies strictly between 0.40 and 0.75 (1/3≈0.33, 4/5=0.80, 1/4=0.25).",
+    "shortcut_hi": "3/5 = 0.60 ठीक 0.40 और 0.75 के बीच आता है।",
+    "formula_text": "Convert to decimals",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "Divisibility",
+    "topic_name": "Smallest Number Added to Make Divisible",
+    "difficulty": "easy",
+    "question_en": "What LEAST positive integer must be ADDED to `1,056` so that the sum is completely divisible by `23`?",
+    "question_hi": "`1,056` में कौन सी सबसे छोटी धनात्मक संख्या जोड़ी जाए कि योगफल `23` से पूर्णतः विभाजित हो जाए?",
+    "options_en": [
+      "3",
+      "2",
+      "21",
+      "18"
+    ],
+    "options_hi": [
+      "3",
+      "2",
+      "21",
+      "18"
+    ],
+    "correct_option": 1,
+    "explanation_en": "1056 = 23 × 45 + 21 -> remainder is 21 -> add 23 - 21 = 2 (giving 1058 = 23 × 46).",
+    "explanation_hi": "1056 में 23 से भाग देने पर शेषफल 21 बचता है => 23 - 21 = 2 जोड़ना होगा।",
+    "shortcut_en": "1056 = 23 × 45 + 21 -> remainder is 21 -> add 23 - 21 = 2 (giving 1058 = 23 × 46).",
+    "shortcut_hi": "1056 में 23 से भाग देने पर शेषफल 21 बचता है => 23 - 21 = 2 जोड़ना होगा।",
+    "formula_text": "Divisor - Remainder",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "Percentage",
+    "topic_name": "Reverse Percentage Price Reduction",
+    "difficulty": "easy",
+    "question_en": "After a 20% price cut, a ticket costs ₹360. Find its original price before the cut.",
+    "question_hi": "20% मूल्य कटौती के बाद एक टिकट की कीमत ₹360 है। कटौती से पहले उसका मूल मूल्य क्या था?",
+    "options_en": [
+      "₹432",
+      "₹400",
+      "₹480",
+      "₹450"
+    ],
+    "options_hi": [
+      "₹432",
+      "₹400",
+      "₹480",
+      "₹450"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Original = 360 / 0.80 = ₹450.",
+    "explanation_hi": "मूल मूल्य = 360 × 100/80 = ₹450।",
+    "shortcut_en": "Original = 360 / 0.80 = ₹450.",
+    "shortcut_hi": "मूल मूल्य = 360 × 100/80 = ₹450।",
+    "formula_text": "SP / (1 - d/100)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "Number System",
+    "topic_name": "Factorials Highest Power of 5 in 240!",
+    "difficulty": "moderate",
+    "question_en": "Find the highest power of `5` (which also gives total trailing zeroes) dividing `240!` completely.",
+    "question_hi": "`240!` को पूर्णतः विभाजित करने वाली `5` की अधिकतम घात (या अंत में शून्यों की संख्या) क्या होगी?",
+    "options_en": [
+      "58",
+      "48",
+      "57",
+      "60"
+    ],
+    "options_hi": [
+      "58",
+      "48",
+      "57",
+      "60"
+    ],
+    "correct_option": 0,
+    "explanation_en": "⌊240/5⌋ + ⌊240/25⌋ + ⌊240/125⌋ = 48 + 9 + 1 = 58.",
+    "explanation_hi": "48 + 9 + 1 = 58।",
+    "shortcut_en": "⌊240/5⌋ + ⌊240/25⌋ + ⌊240/125⌋ = 48 + 9 + 1 = 58.",
+    "shortcut_hi": "48 + 9 + 1 = 58।",
+    "formula_text": "Legendre formula",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "Number System",
+    "topic_name": "Remainder of Sum of Consecutive Powers 4^61",
+    "difficulty": "moderate",
+    "question_en": "`(4^61 + 4^62 + 4^63 + 4^64)` is ALWAYS completely divisible by which of the following divisors?",
+    "question_hi": "`(4^61 + 4^62 + 4^63 + 4^64)` निम्नलिखित में से किस संख्या से सदैव पूर्णतः विभाजित होगा?",
+    "options_en": [
+      "11",
+      "17",
+      "13",
+      "19"
+    ],
+    "options_hi": [
+      "11",
+      "17",
+      "13",
+      "19"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Factor out 4^61 -> 4^61 × (1 + 4 + 16 + 64) = 4^61 × 85 = 4^61 × (5 × 17) -> divisible by 17 (and 10, 34, 85)!",
+    "explanation_hi": "4^61 कॉमन लेने पर 4^61 × (1+4+16+64) = 4^61 × 85 => 17 से पूर्णतः विभाज्य।",
+    "shortcut_en": "Factor out 4^61 -> 4^61 × (1 + 4 + 16 + 64) = 4^61 × 85 = 4^61 × (5 × 17) -> divisible by 17 (and 10, 34, 85)!",
+    "shortcut_hi": "4^61 कॉमन लेने पर 4^61 × (1+4+16+64) = 4^61 × 85 => 17 से पूर्णतः विभाज्य।",
+    "formula_text": "Factor lowest power out",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "HCF & LCM",
+    "topic_name": "Two Numbers Sum 216 HCF 27 Pairs",
+    "difficulty": "moderate",
+    "question_en": "The sum of two positive integers is `216` and their HCF is `27`. How many distinct unordered pairs of such numbers exist?",
+    "question_hi": "दो धनात्मक संख्याओं का योग `216` और उनका HCF `27` है। ऐसी संख्याओं के कितने संभावित जोड़े बन सकते हैं?",
+    "options_en": [
+      "4 pairs",
+      "1 pair",
+      "3 pairs",
+      "2 pairs"
+    ],
+    "options_hi": [
+      "4 जोड़े",
+      "1 जोड़ा",
+      "3 जोड़े",
+      "2 जोड़े"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Let numbers = 27a, 27b with gcd(a,b)=1. a + b = 216/27 = 8. Co-prime positive pairs summing to 8: (1, 7) and (3, 5) -> 2 pairs!",
+    "explanation_hi": "a+b = 216/27 = 8; सह-अभाज्य युग्म केवल (1,7) व (3,5) = 2 जोड़े।",
+    "shortcut_en": "Let numbers = 27a, 27b with gcd(a,b)=1. a + b = 216/27 = 8. Co-prime positive pairs summing to 8: (1, 7) and (3, 5) -> 2 pairs!",
+    "shortcut_hi": "a+b = 216/27 = 8; सह-अभाज्य युग्म केवल (1,7) व (3,5) = 2 जोड़े।",
+    "formula_text": "Count coprime pairs summing to S/H",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "Percentage",
+    "topic_name": "Salary Food Rent Remaining Progressive",
+    "difficulty": "moderate",
+    "question_en": "Amit spends 20% of his monthly income on rent, 25% of the REMAINING on groceries, and 10% of the rest on transport, leaving ₹10,800. Find his total monthly income.",
+    "question_hi": "अमित अपनी मासिक आय का 20% किराए पर, शेष का 25% किराने पर व बचे हुए का 10% यातायात पर खर्च कर ₹10,800 बचाता है। उसकी कुल मासिक आय क्या है?",
+    "options_en": [
+      "₹20,000",
+      "₹22,500",
+      "₹18,000",
+      "₹24,000"
+    ],
+    "options_hi": [
+      "₹20,000",
+      "₹22,500",
+      "₹18,000",
+      "₹24,000"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Income × 0.80 × 0.75 × 0.90 = Income × 0.54 = 10,800 -> Income = 10,800 / 0.54 = ₹20,000.",
+    "explanation_hi": "कुल आय × 0.8 × 0.75 × 0.9 = 10,800 => आय = 10,800 / 0.54 = ₹20,000।",
+    "shortcut_en": "Income × 0.80 × 0.75 × 0.90 = Income × 0.54 = 10,800 -> Income = 10,800 / 0.54 = ₹20,000.",
+    "shortcut_hi": "कुल आय × 0.8 × 0.75 × 0.9 = 10,800 => आय = 10,800 / 0.54 = ₹20,000।",
+    "formula_text": "Multiply remaining fractions",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "Profit & Loss",
+    "topic_name": "Two Successive Profit Chain A to B to C",
+    "difficulty": "moderate",
+    "question_en": "A sells a bicycle to B at 20% profit; B sells it to C at 25% profit. If C pays ₹2,250, what did A originally pay for it?",
+    "question_hi": "A एक साइकिल B को 20% लाभ पर तथा B उसे C को 25% लाभ पर बेचता है। यदि C ने ₹2,250 चुकाए, तो A ने उसे कितने में खरीदा था?",
+    "options_en": [
+      "₹1,600",
+      "₹1,500",
+      "₹1,400",
+      "₹1,450"
+    ],
+    "options_hi": [
+      "₹1,600",
+      "₹1,500",
+      "₹1,400",
+      "₹1,450"
+    ],
+    "correct_option": 1,
+    "explanation_en": "A × 1.20 × 1.25 = A × 1.50 = 2,250 -> A = 2,250 / 1.5 = ₹1,500.",
+    "explanation_hi": "A × 1.2 × 1.25 = 2,250 => A = ₹1,500।",
+    "shortcut_en": "A × 1.20 × 1.25 = A × 1.50 = 2,250 -> A = 2,250 / 1.5 = ₹1,500.",
+    "shortcut_hi": "A × 1.2 × 1.25 = 2,250 => A = ₹1,500।",
+    "formula_text": "Reverse chain multipliers",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "Profit & Loss",
+    "topic_name": "CP of 25 Articles Equals SP of 20",
+    "difficulty": "moderate",
+    "question_en": "If the Cost Price of `25` notebooks equals the Selling Price of `20` notebooks, find the percentage profit or loss.",
+    "question_hi": "यदि `25` कॉपियों का क्रय मूल्य `20` कॉपियों के विक्रय मूल्य के बराबर है, तो लाभ या हानि % क्या होगा?",
+    "options_en": [
+      "20% Profit",
+      "25% Loss",
+      "25% Profit",
+      "20% Loss"
+    ],
+    "options_hi": [
+      "20% लाभ",
+      "25% हानि",
+      "25% लाभ",
+      "20% हानि"
+    ],
+    "correct_option": 2,
+    "explanation_en": "25·CP = 20·SP -> SP/CP = 5/4 = 1.25 -> 25% Profit.",
+    "explanation_hi": "(25 - 20)/20 × 100 = 25% लाभ।",
+    "shortcut_en": "25·CP = 20·SP -> SP/CP = 5/4 = 1.25 -> 25% Profit.",
+    "shortcut_hi": "(25 - 20)/20 × 100 = 25% लाभ।",
+    "formula_text": "(x - y)/y × 100",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "Simple Interest",
+    "topic_name": "SI Principal Plus Interest 3Yr vs 5Yr",
+    "difficulty": "moderate",
+    "question_en": "A sum lent at Simple Interest amounts to ₹5,750 in 3 years and ₹6,250 in 5 years. Find the Principal and annual rate %.",
+    "question_hi": "साधारण ब्याज पर कोई धनराशि 3 वर्ष में ₹5,750 और 5 वर्ष में ₹6,250 हो जाती है। मूलधन व वार्षिक ब्याज दर ज्ञात कीजिए।",
+    "options_en": [
+      "₹4,500 at 6% p.a.",
+      "₹5,250 at 4% p.a.",
+      "₹4,800 at 5% p.a.",
+      "₹5,000 at 5% p.a."
+    ],
+    "options_hi": [
+      "₹4,500 व 6%",
+      "₹5,250 व 4%",
+      "₹4,800 व 5%",
+      "₹5,000 व 5% वार्षिक"
+    ],
+    "correct_option": 3,
+    "explanation_en": "2 yrs SI = 6250 - 5750 = ₹500 -> 1 yr SI = ₹250 -> 3 yrs SI = ₹750 -> P = 5750 - 750 = ₹5,000 -> R = (250/5000)×100 = 5%.",
+    "explanation_hi": "1 वर्ष का ब्याज = ₹250 => 3 वर्ष = ₹750 => मूलधन = ₹5,000; दर = (250/5000)×100 = 5%।",
+    "shortcut_en": "2 yrs SI = 6250 - 5750 = ₹500 -> 1 yr SI = ₹250 -> 3 yrs SI = ₹750 -> P = 5750 - 750 = ₹5,000 -> R = (250/5000)×100 = 5%.",
+    "shortcut_hi": "1 वर्ष का ब्याज = ₹250 => 3 वर्ष = ₹750 => मूलधन = ₹5,000; दर = (250/5000)×100 = 5%।",
+    "formula_text": "ΔAmount / ΔYears = 1-yr SI",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "Compound Interest",
+    "topic_name": "Quarterly Compounding 9 Months 16000",
+    "difficulty": "moderate",
+    "question_en": "Find the Compound Interest on ₹16,000 for `9 months` at `20%` per annum compounded QUARTERLY.",
+    "question_hi": "₹16,000 पर `20%` वार्षिक दर से `9 माह` का चक्रवृद्धि ब्याज ज्ञात कीजिए यदि ब्याज त्रैमासिक (Quarterly) संयोजित हो।",
+    "options_en": [
+      "₹2,400",
+      "₹2,522",
+      "₹2,600",
+      "₹2,482"
+    ],
+    "options_hi": [
+      "₹2,400",
+      "₹2,522",
+      "₹2,600",
+      "₹2,482"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Quarterly rate = 20/4 = 5%; 9 months = 3 quarters -> A = 16,000 × (1.05)³ = 16,000 × 9261/8000 = ₹18,522 -> CI = ₹2,522.",
+    "explanation_hi": "त्रैमासिक दर = 5%, समय = 3 तिमाही => 16000×(1.05³ - 1) = ₹2,522।",
+    "shortcut_en": "Quarterly rate = 20/4 = 5%; 9 months = 3 quarters -> A = 16,000 × (1.05)³ = 16,000 × 9261/8000 = ₹18,522 -> CI = ₹2,522.",
+    "shortcut_hi": "त्रैमासिक दर = 5%, समय = 3 तिमाही => 16000×(1.05³ - 1) = ₹2,522।",
+    "formula_text": "r/4 for 4t periods",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "Surds & Indices",
+    "topic_name": "Simplify Algebraic Power Base 2",
+    "difficulty": "moderate",
+    "question_en": "Find the value of `x` if `2^(x - 1) + 2^(x + 1) = 320`.",
+    "question_hi": "यदि `2^(x - 1) + 2^(x + 1) = 320` है, तो `x` का मान ज्ञात कीजिए।",
+    "options_en": [
+      "7",
+      "6",
+      "8",
+      "5"
+    ],
+    "options_hi": [
+      "7",
+      "6",
+      "8",
+      "5"
+    ],
+    "correct_option": 0,
+    "explanation_en": "2^(x - 1) × (1 + 2²) = 320 -> 2^(x - 1) × 5 = 320 -> 2^(x - 1) = 64 = 2^6 -> x - 1 = 6 -> x = 7.",
+    "explanation_hi": "2^(x-1)×5 = 320 => 2^(x-1) = 64 => x = 7।",
+    "shortcut_en": "2^(x - 1) × (1 + 2²) = 320 -> 2^(x - 1) × 5 = 320 -> 2^(x - 1) = 64 = 2^6 -> x - 1 = 6 -> x = 7.",
+    "shortcut_hi": "2^(x-1)×5 = 320 => 2^(x-1) = 64 => x = 7।",
+    "formula_text": "Factor lowest exponent",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "Discount",
+    "topic_name": "Third Successive Discount Finding Missing %",
+    "difficulty": "moderate",
+    "question_en": "An item listed at ₹1,000 is sold for ₹684 after two successive discounts: first 10%, and second `x%`. Find `x`.",
+    "question_hi": "₹1,000 अंकित मूल्य की वस्तु 10% व `x%` की दो क्रमिक छूटों के बाद ₹684 में बेची गई। `x` का मान ज्ञात कीजिए।",
+    "options_en": [
+      "20%",
+      "22%",
+      "25%",
+      "24%"
+    ],
+    "options_hi": [
+      "20%",
+      "22%",
+      "25%",
+      "24%"
+    ],
+    "correct_option": 3,
+    "explanation_en": "After 10%: 1000 × 0.90 = ₹900. Second discount = 900 - 684 = 216 -> x = (216 / 900) × 100 = 24%.",
+    "explanation_hi": "10% के बाद मूल्य = ₹900; दूसरी छूट = 216/900 × 100 = 24%।",
+    "shortcut_en": "After 10%: 1000 × 0.90 = ₹900. Second discount = 900 - 684 = 216 -> x = (216 / 900) × 100 = 24%.",
+    "shortcut_hi": "10% के बाद मूल्य = ₹900; दूसरी छूट = 216/900 × 100 = 24%।",
+    "formula_text": "Apply known discounts then divide",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "Number System",
+    "topic_name": "Decimal Sum & Product Square Difference",
+    "difficulty": "moderate",
+    "question_en": "Given `a + b = 14` and `a² + b² = 100`, find the value of the product `ab`.",
+    "question_hi": "यदि `a + b = 14` तथा `a² + b² = 100` है, तो `ab` का मान ज्ञात कीजिए।",
+    "options_en": [
+      "49",
+      "42",
+      "48",
+      "56"
+    ],
+    "options_hi": [
+      "49",
+      "42",
+      "48",
+      "56"
+    ],
+    "correct_option": 2,
+    "explanation_en": "2ab = (a+b)² - (a²+b²) = 196 - 100 = 96 -> ab = 48.",
+    "explanation_hi": "ab = (14² - 100)/2 = 96/2 = 48।",
+    "shortcut_en": "2ab = (a+b)² - (a²+b²) = 196 - 100 = 96 -> ab = 48.",
+    "shortcut_hi": "ab = (14² - 100)/2 = 96/2 = 48।",
+    "formula_text": "(a+b)² = a² + 2ab + b²",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "Divisibility",
+    "topic_name": "Divisible by 88 (8 and 11 Both)",
+    "difficulty": "moderate",
+    "question_en": "If the 8-digit number `5x32465y` is divisible by `88`, find the value of `(2x + 3y)` (for valid digits `x, y`).",
+    "question_hi": "यदि 8-अंकीय संख्या `5x32465y` संख्या `88` से पूर्णतः विभाज्य है, तो `(2x + 3y)` का मान क्या होगा?",
+    "options_en": [
+      "24",
+      "18",
+      "22",
+      "20"
+    ],
+    "options_hi": [
+      "24",
+      "18",
+      "22",
+      "20"
+    ],
+    "correct_option": 0,
+    "explanation_en": "88 = 8 × 11. For divisibility by 8: 65y is divisible by 8 when y = 6 (656 / 8 = 82). For divisibility by 11: |(6+6+2+x) - (5+4+3+5)| = |x - 3| = 0 -> x = 3. Thus 2x + 3y = 2(3) + 3(6) = 24.",
+    "explanation_hi": "8 से भाज्यता: 656 => y=6; 11 से भाज्यता: (6+6+2+x) - (5+4+3+5) = x-3 = 0 => x=3; अतः 2(3) + 3(6) = 24।",
+    "shortcut_en": "88 = 8 × 11. For divisibility by 8: 65y is divisible by 8 when y = 6 (656 / 8 = 82). For divisibility by 11: |(6+6+2+x) - (5+4+3+5)| = |x - ",
+    "shortcut_hi": "8 से भाज्यता: 656 => y=6; 11 से भाज्यता: (6+6+2+x) - (5+4+3+5) = x-3 = 0 => x=3; अतः 2(3) + 3(6) = 24।",
+    "formula_text": "Factor 88 = 8 × 11",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "Percentage",
+    "topic_name": "Fresh Price Consumption Total Expenditure Rise",
+    "difficulty": "moderate",
+    "question_en": "When the price of coffee drops by 10%, a buyer can purchase 2 kg MORE for ₹1,800. Find the NEW reduced price per kg.",
+    "question_hi": "कॉफी के मूल्य में 10% की कमी होने पर एक ग्राहक ₹1,800 में 2 किग्रा अधिक कॉफी खरीद पाता है। कॉफी का नया घटा हुआ मूल्य प्रति किग्रा ज्ञात कीजिए।",
+    "options_en": [
+      "₹100/kg",
+      "₹90/kg",
+      "₹80/kg",
+      "₹110/kg"
+    ],
+    "options_hi": [
+      "₹100/किग्रा",
+      "₹90/किग्रा",
+      "₹80/किग्रा",
+      "₹110/किग्रा"
+    ],
+    "correct_option": 1,
+    "explanation_en": "10% saved on ₹1,800 = ₹180 buys 2 extra kg -> New price = 180 / 2 = ₹90/kg (Old = ₹100/kg).",
+    "explanation_hi": "₹1800 की 10% बचत = ₹180 में 2 किग्रा अतिरिक्त => नया मूल्य = 180/2 = ₹90/किग्रा।",
+    "shortcut_en": "10% saved on ₹1,800 = ₹180 buys 2 extra kg -> New price = 180 / 2 = ₹90/kg (Old = ₹100/kg).",
+    "shortcut_hi": "₹1800 की 10% बचत = ₹180 में 2 किग्रा अतिरिक्त => नया मूल्य = 180/2 = ₹90/किग्रा।",
+    "formula_text": "New Price = (r% of Budget)/Extra qty",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "Simple Interest",
+    "topic_name": "SI Rate Increased by 3% Extra Yield",
+    "difficulty": "moderate",
+    "question_en": "A sum was put at Simple Interest at a certain rate for 4 years. Had it been put at 3% HIGHER annual rate, it would have fetched ₹720 more. Find the Principal.",
+    "question_hi": "किसी धनराशि को 4 वर्ष के लिए साधारण ब्याज पर रखा गया। यदि दर 3% अधिक होती तो ₹720 अधिक ब्याज मिलता। मूलधन ज्ञात कीजिए।",
+    "options_en": [
+      "₹5,000",
+      "₹6,000",
+      "₹8,000",
+      "₹7,200"
+    ],
+    "options_hi": [
+      "₹5,000",
+      "₹6,000",
+      "₹8,000",
+      "₹7,200"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Extra % = 4 × 3% = 12% = ₹720 -> 100% = (720/12) × 100 = ₹6,000.",
+    "explanation_hi": "12% = ₹720 => मूलधन = ₹6,000।",
+    "shortcut_en": "Extra % = 4 × 3% = 12% = ₹720 -> 100% = (720/12) × 100 = ₹6,000.",
+    "shortcut_hi": "12% = ₹720 => मूलधन = ₹6,000।",
+    "formula_text": "ΔSI = P·ΔR·T / 100",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "Compound Interest",
+    "topic_name": "CI Ratio Consecutive Years Principal Finding",
+    "difficulty": "moderate",
+    "question_en": "A sum of money at Compound Interest amounts to ₹6,000 in 2 years and ₹7,200 in 4 years. Find the original Principal.",
+    "question_hi": "चक्रवृद्धि ब्याज पर कोई धनराशि 2 वर्ष में ₹6,000 तथा 4 वर्ष में ₹7,200 हो जाती है। मूलधन ज्ञात कीजिए।",
+    "options_en": [
+      "₹4,800",
+      "₹5,200",
+      "₹4,500",
+      "₹5,000"
+    ],
+    "options_hi": [
+      "₹4,800",
+      "₹5,200",
+      "₹4,500",
+      "₹5,000"
+    ],
+    "correct_option": 3,
+    "explanation_en": "For equal time gaps (0->2->4 yrs), P / 6000 = 6000 / 7200 -> P = 36,000,000 / 7,200 = ₹5,000.",
+    "explanation_hi": "समान समय अंतराल हेतु P = A1² / A2 = (6000×6000)/7200 = ₹5,000।",
+    "shortcut_en": "For equal time gaps (0->2->4 yrs), P / 6000 = 6000 / 7200 -> P = 36,000,000 / 7,200 = ₹5,000.",
+    "shortcut_hi": "समान समय अंतराल हेतु P = A1² / A2 = (6000×6000)/7200 = ₹5,000।",
+    "formula_text": "P = A1² / A2 for T and 2T",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "Profit & Loss",
+    "topic_name": "Article Sold 15% Loss vs 10% Profit Gap",
+    "difficulty": "moderate",
+    "question_en": "A shopkeeper sells a radio at a 10% loss. Had he sold it for ₹450 more, he would have gained 5%. Find the Cost Price.",
+    "question_hi": "एक दुकानदार रेडियो को 10% हानि पर बेचता है। यदि वह इसे ₹450 अधिक में बेचता, तो उसे 5% का लाभ होता। क्रय मूल्य क्या है?",
+    "options_en": [
+      "₹3,000",
+      "₹2,500",
+      "₹3,500",
+      "₹4,500"
+    ],
+    "options_hi": [
+      "₹3,000",
+      "₹2,500",
+      "₹3,500",
+      "₹4,500"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Gap from -10% to +5% = 15% of CP = ₹450 -> CP = 450 / 0.15 = ₹3,000.",
+    "explanation_hi": "15% का अंतर = ₹450 => क्रय मूल्य = ₹3,000।",
+    "shortcut_en": "Gap from -10% to +5% = 15% of CP = ₹450 -> CP = 450 / 0.15 = ₹3,000.",
+    "shortcut_hi": "15% का अंतर = ₹450 => क्रय मूल्य = ₹3,000।",
+    "formula_text": "Δ% = Loss% + Gain%",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "HCF & LCM",
+    "topic_name": "Four Runners Circular Track First Reunion",
+    "difficulty": "moderate",
+    "question_en": "Three athletes take `12`, `16`, and `18` minutes respectively to complete one lap of a stadium track starting together. After how many hours will they ALL meet at the starting line again?",
+    "question_hi": "तीन धावक एक स्टेडियम के एक चक्कर में क्रमशः `12`, `16` और `18` मिनट लेते हैं। साथ दौड़ना शुरू करने पर वे सभी पुनः प्रारंभिक रेखा पर कितने घंटे बाद मिलेंगे?",
+    "options_en": [
+      "1.8 hours",
+      "3.0 hours",
+      "2.4 hours (2 hr 24 min)",
+      "2.0 hours"
+    ],
+    "options_hi": [
+      "1.8 घंटे",
+      "3.0 घंटे",
+      "2.4 घंटे (2 घंटे 24 मिनट)",
+      "2.0 घंटे"
+    ],
+    "correct_option": 2,
+    "explanation_en": "LCM(12, 16, 18) = 144 minutes = 2 hours 24 minutes = 2.4 hours.",
+    "explanation_hi": "LCM(12,16,18) = 144 मिनट = 2 घंटे 24 मिनट = 2.4 घंटे।",
+    "shortcut_en": "LCM(12, 16, 18) = 144 minutes = 2 hours 24 minutes = 2.4 hours.",
+    "shortcut_hi": "LCM(12,16,18) = 144 मिनट = 2 घंटे 24 मिनट = 2.4 घंटे।",
+    "formula_text": "LCM in minutes -> hours",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "BODMAS Fractions",
+    "topic_name": "Continued Fraction Ladder Evaluation",
+    "difficulty": "moderate",
+    "question_en": "Evaluate the continued fraction: `1 + 1 / (1 + 1 / (1 + 2/3))`.",
+    "question_hi": "सतत भिन्न का मान ज्ञात कीजिए: `1 + 1 / (1 + 1 / (1 + 2/3))`।",
+    "options_en": [
+      "8/5",
+      "13/8",
+      "11/8",
+      "5/3"
+    ],
+    "options_hi": [
+      "8/5",
+      "13/8",
+      "11/8",
+      "5/3"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Bottom up: 1 + 2/3 = 5/3 -> 1 + 3/5 = 8/5 -> 1 + 5/8 = 13/8.",
+    "explanation_hi": "नीचे से ऊपर: 5/3 -> 8/5 -> 13/8।",
+    "shortcut_en": "Bottom up: 1 + 2/3 = 5/3 -> 1 + 3/5 = 8/5 -> 1 + 5/8 = 13/8.",
+    "shortcut_hi": "नीचे से ऊपर: 5/3 -> 8/5 -> 13/8।",
+    "formula_text": "Bottom-up fraction inversion",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "Number System",
+    "topic_name": "Recurring Decimal Addition",
+    "difficulty": "moderate",
+    "question_en": "Evaluate cleanly as a fraction: `0.4̅ + 0.7̅`.",
+    "question_hi": "सरल भिन्न में मान ज्ञात कीजिए: `0.4̅ + 0.7̅`।",
+    "options_en": [
+      "11/10",
+      "10/9",
+      "11/9",
+      "12/9"
+    ],
+    "options_hi": [
+      "11/10",
+      "10/9",
+      "11/9",
+      "12/9"
+    ],
+    "correct_option": 2,
+    "explanation_en": "4/9 + 7/9 = 11/9.",
+    "explanation_hi": "4/9 + 7/9 = 11/9।",
+    "shortcut_en": "4/9 + 7/9 = 11/9.",
+    "shortcut_hi": "4/9 + 7/9 = 11/9।",
+    "formula_text": "p̅ = p/9",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "Percentage",
+    "topic_name": "Student Exam Fail Grace Subject Intersection",
+    "difficulty": "moderate",
+    "question_en": "In a railway recruitment pre-test, 65% passed Maths, 55% passed Science, and 40% passed BOTH. What percentage of candidates FAILED in BOTH subjects?",
+    "question_hi": "रेलवे परीक्षा में 65% गणित में, 55% विज्ञान में और 40% दोनों विषयों में उत्तीर्ण हुए। दोनों विषयों में कितने प्रतिशत अभ्यर्थी अनुत्तीर्ण (Failed) हुए?",
+    "options_en": [
+      "20%",
+      "15%",
+      "25%",
+      "10%"
+    ],
+    "options_hi": [
+      "20%",
+      "15%",
+      "25%",
+      "10%"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Passed at least one = 65 + 55 - 40 = 80%. Failed both = 100 - 80 = 20%.",
+    "explanation_hi": "कम से कम एक में उत्तीर्ण = 65+55-40 = 80% => दोनों में अनुत्तीर्ण = 20%।",
+    "shortcut_en": "Passed at least one = 65 + 55 - 40 = 80%. Failed both = 100 - 80 = 20%.",
+    "shortcut_hi": "कम से कम एक में उत्तीर्ण = 65+55-40 = 80% => दोनों में अनुत्तीर्ण = 20%।",
+    "formula_text": "100 - (A + B - A∩B)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "Squares & Roots",
+    "topic_name": "Smallest Multiplier to Make Perfect Square",
+    "difficulty": "moderate",
+    "question_en": "By what LEAST positive integer should `1,470` be multiplied so that the resulting product becomes a PERFECT SQUARE?",
+    "question_hi": "`1,470` को किस सबसे छोटी धनात्मक संख्या से गुणा किया जाए कि गुणनफल एक पूर्ण वर्ग (Perfect Square) बन जाए?",
+    "options_en": [
+      "15",
+      "6",
+      "10",
+      "30"
+    ],
+    "options_hi": [
+      "15",
+      "6",
+      "10",
+      "30"
+    ],
+    "correct_option": 3,
+    "explanation_en": "1470 = 2 × 3 × 5 × 7² -> unpaired primes are 2, 3, 5 -> multiply by 2 × 3 × 5 = 30.",
+    "explanation_hi": "1470 = 2×3×5×7² => जोड़े बनाने हेतु 2×3×5 = 30 से गुणा करना होगा।",
+    "shortcut_en": "1470 = 2 × 3 × 5 × 7² -> unpaired primes are 2, 3, 5 -> multiply by 2 × 3 × 5 = 30.",
+    "shortcut_hi": "1470 = 2×3×5×7² => जोड़े बनाने हेतु 2×3×5 = 30 से गुणा करना होगा।",
+    "formula_text": "Pair unpaired prime factors",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "Simple Interest",
+    "topic_name": "Equal Money Rate Doubled Half Time",
+    "difficulty": "moderate",
+    "question_en": "₹8,000 becomes ₹9,200 in 3 years at Simple Interest. If the rate of interest is INCREASED by 3% per annum, how much will ₹8,000 amount to in the same 3 years?",
+    "question_hi": "₹8,000 की राशि 3 वर्षों में साधारण ब्याज से ₹9,200 हो जाती है। यदि ब्याज दर 3% वार्षिक बढ़ा दी जाए, तो 3 वर्ष बाद कुल मिश्रधन कितना होगा?",
+    "options_en": [
+      "₹9,640",
+      "₹10,120",
+      "₹9,920",
+      "₹9,440"
+    ],
+    "options_hi": [
+      "₹9,640",
+      "₹10,120",
+      "₹9,920",
+      "₹9,440"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Extra interest = 8000 × 3% × 3 = ₹720 -> New amount = 9200 + 720 = ₹9,920.",
+    "explanation_hi": "अतिरिक्त ब्याज = 8000 × 9% = ₹720 => नया मिश्रधन = 9200 + 720 = ₹9,920।",
+    "shortcut_en": "Extra interest = 8000 × 3% × 3 = ₹720 -> New amount = 9200 + 720 = ₹9,920.",
+    "shortcut_hi": "अतिरिक्त ब्याज = 8000 × 9% = ₹720 => नया मिश्रधन = 9200 + 720 = ₹9,920।",
+    "formula_text": "Old Amount + P·ΔR·T/100",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "Profit & Loss",
+    "topic_name": "Markup Percent Over Cost Allowing Discount",
+    "difficulty": "moderate",
+    "question_en": "What percentage ABOVE Cost Price must a trader mark his goods so that after allowing a 20% discount he earns a 20% profit?",
+    "question_hi": "एक व्यापारी अपने माल पर क्रय मूल्य से कितने प्रतिशत अधिक अंकित करे कि 20% छूट देने के बाद भी 20% का लाभ हो?",
+    "options_en": [
+      "50%",
+      "40%",
+      "45%",
+      "60%"
+    ],
+    "options_hi": [
+      "50%",
+      "40%",
+      "45%",
+      "60%"
+    ],
+    "correct_option": 0,
+    "explanation_en": "MP/CP = 120 / 80 = 1.5 -> 50% above CP.",
+    "explanation_hi": "MP/CP = 120/80 = 1.5 => 50% अधिक अंकित।",
+    "shortcut_en": "MP/CP = 120 / 80 = 1.5 -> 50% above CP.",
+    "shortcut_hi": "MP/CP = 120/80 = 1.5 => 50% अधिक अंकित।",
+    "formula_text": "MP/CP = (100+P)/(100-D)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "Compound Interest",
+    "topic_name": "Time for 1000 to 1331 at 10% CI",
+    "difficulty": "moderate",
+    "question_en": "In how many years will ₹2,000 grow to ₹2,662 at 10% per annum Compound Interest compounded annually?",
+    "question_hi": "₹2,000 की राशि 10% वार्षिक चक्रवृद्धि ब्याज पर कितने वर्षों में ₹2,662 हो जाएगी?",
+    "options_en": [
+      "2 years",
+      "4 years",
+      "2.5 years",
+      "3 years"
+    ],
+    "options_hi": [
+      "2 वर्ष",
+      "4 वर्ष",
+      "2.5 वर्ष",
+      "3 वर्ष"
+    ],
+    "correct_option": 3,
+    "explanation_en": "2662 / 2000 = 1331 / 1000 = (11/10)³ -> t = 3 years.",
+    "explanation_hi": "(11/10)^t = 1331/1000 = (11/10)³ => 3 वर्ष।",
+    "shortcut_en": "2662 / 2000 = 1331 / 1000 = (11/10)³ -> t = 3 years.",
+    "shortcut_hi": "(11/10)^t = 1331/1000 = (11/10)³ => 3 वर्ष।",
+    "formula_text": "Match (1 + r/100)^t",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "Number System",
+    "topic_name": "Two-Digit Number Digit Reversal Difference",
+    "difficulty": "moderate",
+    "question_en": "The difference between a two-digit number and the number obtained by interchanging its two digits is `45`. What is the difference between the two digits of the number?",
+    "question_hi": "दो अंकों की किसी संख्या और उसके अंकों को पलटने से बनी संख्या का अंतर `45` है। संख्या के दोनों अंकों के बीच अंतर क्या होगा?",
+    "options_en": [
+      "4",
+      "5",
+      "6",
+      "9"
+    ],
+    "options_hi": [
+      "4",
+      "5",
+      "6",
+      "9"
+    ],
+    "correct_option": 1,
+    "explanation_en": "|(10a + b) - (10b + a)| = 9|a - b| = 45 -> |a - b| = 5.",
+    "explanation_hi": "अंकों का अंतर = 45 / 9 = 5।",
+    "shortcut_en": "|(10a + b) - (10b + a)| = 9|a - b| = 45 -> |a - b| = 5.",
+    "shortcut_hi": "अंकों का अंतर = 45 / 9 = 5।",
+    "formula_text": "|N - N_rev| / 9",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "Number System",
+    "topic_name": "Remainder 2^99 Divided by 33",
+    "difficulty": "hard",
+    "question_en": "Find the remainder when `2^99` is divided by `33`.",
+    "question_hi": "`2^99` को `33` से विभाजित करने पर शेषफल क्या बचेगा?",
+    "options_en": [
+      "16",
+      "1",
+      "17",
+      "32"
+    ],
+    "options_hi": [
+      "16",
+      "1",
+      "17",
+      "32"
+    ],
+    "correct_option": 2,
+    "explanation_en": "2⁵ = 32 ≡ -1 (mod 33). Therefore 2^99 = (2⁵)^19 × 2⁴ ≡ (-1)^19 × 16 = -16 ≡ 17 (mod 33).",
+    "explanation_hi": "2⁵ = 32 ≡ -1 (mod 33) => (2⁵)^19 × 2⁴ ≡ -1 × 16 ≡ -16 ≡ 17 (mod 33)।",
+    "shortcut_en": "2⁵ = 32 ≡ -1 (mod 33). Therefore 2^99 = (2⁵)^19 × 2⁴ ≡ (-1)^19 × 16 = -16 ≡ 17 (mod 33).",
+    "shortcut_hi": "2⁵ = 32 ≡ -1 (mod 33) => (2⁵)^19 × 2⁴ ≡ -1 × 16 ≡ -16 ≡ 17 (mod 33)।",
+    "formula_text": "2^5 ≡ -1 mod 33",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "Compound Interest",
+    "topic_name": "CI Difference Between 2nd Yr and 3rd Yr Only",
+    "difficulty": "hard",
+    "question_en": "The Compound Interest earned ONLY during the 2nd year on a sum is ₹440, and ONLY during the 3rd year is ₹484. Find the annual rate of interest AND the Principal.",
+    "question_hi": "किसी राशि पर केवल दूसरे वर्ष का चक्रवृद्धि ब्याज ₹440 तथा केवल तीसरे वर्ष का चक्रवृद्धि ब्याज ₹484 है। वार्षिक दर एवं मूलधन ज्ञात कीजिए।",
+    "options_en": [
+      "10% p.a. and ₹4,000",
+      "10% and ₹4,400",
+      "12% and ₹4,000",
+      "8% and ₹5,000"
+    ],
+    "options_hi": [
+      "10% वार्षिक और ₹4,000",
+      "10% व ₹4,400",
+      "12% व ₹4,000",
+      "8% व ₹5,000"
+    ],
+    "correct_option": 0,
+    "explanation_en": "r = (484 - 440)/440 × 100 = 10%. Since 2nd yr CI = 11% of P = 440 -> P = 440 / 0.11 = ₹4,000.",
+    "explanation_hi": "दर = 44/440 × 100 = 10%; दूसरे वर्ष का ब्याज = मूलधन का 11% = 440 => मूलधन = ₹4,000।",
+    "shortcut_en": "r = (484 - 440)/440 × 100 = 10%. Since 2nd yr CI = 11% of P = 440 -> P = 440 / 0.11 = ₹4,000.",
+    "shortcut_hi": "दर = 44/440 × 100 = 10%; दूसरे वर्ष का ब्याज = मूलधन का 11% = 440 => मूलधन = ₹4,000।",
+    "formula_text": "ΔCI_year / CI_prev",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "Profit & Loss",
+    "topic_name": "Batch Discount Plus Free Article Dual Profit",
+    "difficulty": "hard",
+    "question_en": "A publisher gives 1 book free on purchase of 14 books (15 given) AND additionally allows a 10% cash discount, still earning a 26% profit. By what percentage is Marked Price above Cost Price?",
+    "question_hi": "एक प्रकाशक 14 किताबें खरीदने पर 1 किताब मुफ्त देता है और 10% नकद छूट भी देता है, फिर भी उसे 26% लाभ होता है। अंकित मूल्य क्रय मूल्य से कितने प्रतिशत अधिक है?",
+    "options_en": [
+      "40%",
+      "60%",
+      "45%",
+      "50%"
+    ],
+    "options_hi": [
+      "40%",
+      "60%",
+      "45%",
+      "50%"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Effective MP realization = (14/15) × 0.90 = 0.84·MP = 1.26·CP -> MP/CP = 1.26 / 0.84 = 1.50 -> 50% markup.",
+    "explanation_hi": "14×(15 में से 1 मुफ्त) व 10% छूट गुणक = (14/15)×0.9 = 0.84; 26% लाभ => MP/CP = 1.26/0.84 = 1.5 => 50% अधिक।",
+    "shortcut_en": "Effective MP realization = (14/15) × 0.90 = 0.84·MP = 1.26·CP -> MP/CP = 1.26 / 0.84 = 1.50 -> 50% markup.",
+    "shortcut_hi": "14×(15 में से 1 मुफ्त) व 10% छूट गुणक = (14/15)×0.9 = 0.84; 26% लाभ => MP/CP = 1.26/0.84 = 1.5 => 50% अधिक।",
+    "formula_text": "MP × (Paid/Given) × (1-d) = CP × (1+p)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "Number System",
+    "topic_name": "Sum of Squares of First N Natural Cube Check",
+    "difficulty": "hard",
+    "question_en": "Evaluate: `1³ + 2³ + 3³ + ... + 10³` MINUS `(1 + 2 + 3 + ... + 10)²`.",
+    "question_hi": "मान ज्ञात कीजिए: `(1³ + 2³ + 3³ + ... + 10³) - (1 + 2 + 3 + ... + 10)²`।",
+    "options_en": [
+      "0",
+      "55",
+      "3,025",
+      "110"
+    ],
+    "options_hi": [
+      "0",
+      "55",
+      "3,025",
+      "110"
+    ],
+    "correct_option": 0,
+    "explanation_en": "By Nicomachus's theorem, Σk³ = (Σk)² identically -> 3,025 - 3,025 = 0.",
+    "explanation_hi": "प्रथम n घनों का योग सदैव उनके योग के वर्ग `(Σn)²` के बराबर होता है => 3025 - 3025 = 0।",
+    "shortcut_en": "By Nicomachus's theorem, Σk³ = (Σk)² identically -> 3,025 - 3,025 = 0.",
+    "shortcut_hi": "प्रथम n घनों का योग सदैव उनके योग के वर्ग `(Σn)²` के बराबर होता है => 3025 - 3025 = 0।",
+    "formula_text": "Σk³ ≡ (Σk)²",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "HCF & LCM",
+    "topic_name": "Square Tiles Minimum Floor Paving",
+    "difficulty": "hard",
+    "question_en": "A rectangular railway waiting hall measures `15 m 17 cm` long and `9 m 02 cm` wide. What is the MINIMUM number of identical SQUARE marble tiles required to pave it completely?",
+    "question_hi": "`15 मीटर 17 सेमी` लंबे और `9 मीटर 02 सेमी` चौड़े आयताकार हॉल के फर्श को पूरी तरह ढकने हेतु समान आकार के न्यूनतम कितने वर्गाकार टाइल्स की आवश्यकता होगी?",
+    "options_en": [
+      "41",
+      "814",
+      "784",
+      "841"
+    ],
+    "options_hi": [
+      "41",
+      "814",
+      "784",
+      "841"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Dimensions: 1517 cm and 902 cm. HCF(1517, 902) = 41 cm (tile side). Count = (1517 × 902) / (41 × 41) = 37 × 22 = 814.",
+    "explanation_hi": "HCF(1517, 902) = 41 सेमी => टाइल्स = (1517/41)×(902/41) = 37 × 22 = 814।",
+    "shortcut_en": "Dimensions: 1517 cm and 902 cm. HCF(1517, 902) = 41 cm (tile side). Count = (1517 × 902) / (41 × 41) = 37 × 22 = 814.",
+    "shortcut_hi": "HCF(1517, 902) = 41 सेमी => टाइल्स = (1517/41)×(902/41) = 37 × 22 = 814।",
+    "formula_text": "Min tiles = L·B / HCF²",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "Percentage",
+    "topic_name": "Venn Diagram Three Exam Subject Pass",
+    "difficulty": "hard",
+    "question_en": "In a test of 225 students: 120 pass Quant, 110 pass Reasoning, 90 pass GK; 50 pass Quant & Reasoning, 40 pass Reasoning & GK, 35 pass Quant & GK, and 15 pass ALL three. How many fail ALL three?",
+    "question_hi": "225 छात्रों में 120 गणित, 110 रीजनिंग, 90 GK में पास हुए; 50 गणित+रीजनिंग, 40 रीजनिंग+GK, 35 गणित+GK व 15 तीनों में पास हुए। कितने तीनों में फेल हुए?",
+    "options_en": [
+      "10",
+      "20",
+      "15",
+      "25"
+    ],
+    "options_hi": [
+      "10",
+      "20",
+      "15",
+      "25"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Pass at least one = 120 + 110 + 90 - (50 + 40 + 35) + 15 = 210 -> Failed all three = 225 - 210 = 15.",
+    "explanation_hi": "कुल पास = 120+110+90 - (50+40+35) + 15 = 210 => सभी में फेल = 225 - 210 = 15।",
+    "shortcut_en": "Pass at least one = 120 + 110 + 90 - (50 + 40 + 35) + 15 = 210 -> Failed all three = 225 - 210 = 15.",
+    "shortcut_hi": "कुल पास = 120+110+90 - (50+40+35) + 15 = 210 => सभी में फेल = 225 - 210 = 15।",
+    "formula_text": "Inclusion-Exclusion 3 sets",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "Simple & Compound",
+    "topic_name": "Two Years Same Principal SI 400 CI 416 Rate",
+    "difficulty": "hard",
+    "question_en": "On a certain Principal, Simple Interest for 2 years is ₹400 and Compound Interest for 2 years at the SAME rate is ₹416. Find the rate of interest AND the Principal.",
+    "question_hi": "किसी मूलधन पर 2 वर्षों का साधारण ब्याज ₹400 और उसी दर पर 2 वर्षों का चक्रवृद्धि ब्याज ₹416 है। वार्षिक दर तथा मूलधन ज्ञात कीजिए।",
+    "options_en": [
+      "8% and ₹2,000",
+      "10% and ₹2,500",
+      "6% and ₹3,000",
+      "8% p.a. and ₹2,500"
+    ],
+    "options_hi": [
+      "8% व ₹2,000",
+      "10% व ₹2,500",
+      "6% व ₹3,000",
+      "8% वार्षिक और ₹2,500"
+    ],
+    "correct_option": 3,
+    "explanation_en": "1 yr SI = ₹200. Extra ₹16 in CI comes from interest on 1st year's ₹200 -> Rate = (16/200)×100 = 8%. Then P = 200 / 0.08 = ₹2,500.",
+    "explanation_hi": "1 वर्ष का SI = ₹200; अतिरिक्त ₹16, ₹200 पर ब्याज है => दर = 16/200×100 = 8% तथा मूलधन = ₹2,500।",
+    "shortcut_en": "1 yr SI = ₹200. Extra ₹16 in CI comes from interest on 1st year's ₹200 -> Rate = (16/200)×100 = 8%. Then P = 200 / 0.08 = ₹2,500.",
+    "shortcut_hi": "1 वर्ष का SI = ₹200; अतिरिक्त ₹16, ₹200 पर ब्याज है => दर = 16/200×100 = 8% तथा मूलधन = ₹2,500।",
+    "formula_text": "Rate = (CI-SI)/(0.5·SI) × 100",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "Number System",
+    "topic_name": "Euler Product Divisors Sum or Factors of 360",
+    "difficulty": "hard",
+    "question_en": "Find the number of EVEN factors (divisors) of `360`.",
+    "question_hi": "`360` के कुल सम गुणनखंडों (Even Factors) की संख्या कितनी है?",
+    "options_en": [
+      "24",
+      "18",
+      "12",
+      "16"
+    ],
+    "options_hi": [
+      "24",
+      "18",
+      "12",
+      "16"
+    ],
+    "correct_option": 1,
+    "explanation_en": "360 = 2³ × 3² × 5¹. To guarantee even, include at least one `2` (3 choices for 2: 2¹, 2², 2³) -> 3 × (2+1) × (1+1) = 3 × 3 × 2 = 18.",
+    "explanation_hi": "360 = 2³ × 3² × 5¹ => सम गुणनखंड = 3 × (2+1) × (1+1) = 18।",
+    "shortcut_en": "360 = 2³ × 3² × 5¹. To guarantee even, include at least one `2` (3 choices for 2: 2¹, 2², 2³) -> 3 × (2+1) × (1+1) = 3 × 3 × 2 = 18.",
+    "shortcut_hi": "360 = 2³ × 3² × 5¹ => सम गुणनखंड = 3 × (2+1) × (1+1) = 18।",
+    "formula_text": "p1 × (p2+1)(p3+1)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "Surds & Indices",
+    "topic_name": "Nested Infinite Product Cube Root",
+    "difficulty": "hard",
+    "question_en": "If `x = √(7 √(7 √(7 ... ∞)))`, what is the exact value of `x`?",
+    "question_hi": "यदि `x = √(7 √(7 √(7 ... ∞)))` है, तो `x` का मान क्या होगा?",
+    "options_en": [
+      "7",
+      "49",
+      "√7",
+      "14"
+    ],
+    "options_hi": [
+      "7",
+      "49",
+      "√7",
+      "14"
+    ],
+    "correct_option": 0,
+    "explanation_en": "x² = 7x -> since x > 0, x = 7.",
+    "explanation_hi": "x² = 7x => x = 7।",
+    "shortcut_en": "x² = 7x -> since x > 0, x = 7.",
+    "shortcut_hi": "x² = 7x => x = 7।",
+    "formula_text": "Infinite radical product √(a√(a...)) = a",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Railway Arithmetic Part 1",
+    "chapter_name": "Profit & Loss",
+    "topic_name": "Article Marked Selling at Two Stages",
+    "difficulty": "hard",
+    "question_en": "A laptop dealer allows 12% discount on Marked Price and still earns 10% profit. If his profit amount on a laptop is ₹4,000, find the Marked Price.",
+    "question_hi": "एक लैपटॉप विक्रेता अंकित मूल्य पर 12% छूट देकर भी 10% लाभ कमाता है। यदि उसका लाभ ₹4,000 हो, तो अंकित मूल्य ज्ञात कीजिए।",
+    "options_en": [
+      "₹44,000",
+      "₹40,000",
+      "₹50,000",
+      "₹48,000"
+    ],
+    "options_hi": [
+      "₹44,000",
+      "₹40,000",
+      "₹50,000",
+      "₹48,000"
+    ],
+    "correct_option": 2,
+    "explanation_en": "10% of CP = 4,000 -> CP = ₹40,000 -> SP = ₹44,000. SP = 88% of MP -> MP = 44,000 / 0.88 = ₹50,000.",
+    "explanation_hi": "CP = ₹40,000, SP = ₹44,000 (जो MP का 88% है) => MP = 44,000 / 0.88 = ₹50,000।",
+    "shortcut_en": "10% of CP = 4,000 -> CP = ₹40,000 -> SP = ₹44,000. SP = 88% of MP -> MP = 44,000 / 0.88 = ₹50,000.",
+    "shortcut_hi": "CP = ₹40,000, SP = ₹44,000 (जो MP का 88% है) => MP = 44,000 / 0.88 = ₹50,000।",
+    "formula_text": "CP -> SP -> MP",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-ntpc",
+      "rrb-group-d",
+      "ssc-chsl",
+      "ssc-gd"
+    ]
+  }
+]
