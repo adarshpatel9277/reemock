@@ -7,6 +7,7 @@ import {
   BookX,
   Bookmark,
   Brain,
+  Calculator,
   ClipboardList,
   Crown,
   FileText,
@@ -88,6 +89,12 @@ export default function StudentNavSidebar({
       href: '/typing-test',
       label: 'Typing Test',
       Icon: Keyboard,
+      show: true,
+    },
+    {
+      href: '/speed-maths',
+      label: 'Speed Maths',
+      Icon: Calculator,
       show: true,
     },
     {
