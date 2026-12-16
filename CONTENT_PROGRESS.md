@@ -224,3 +224,17 @@
 - **Milestone 2F — Checkpoint 4 COMPLETE (`Batches #129–#138`, `+500` Qs -> `7,392` Live Unique Questions)**:
   - Covered IBPS / SBI PO & Banking Prelims/Mains: Number Series, Quadratic Equations & Approximation, Caselet/Tabular/Bar DI, Banking Arithmetic & Probability, Floor/Flat-Floor/Box/Scheduling Puzzles, Syllogism (`Only a few`), Inequalities & Alphanumeric, Machine Input-Output/Coding/Critical Reasoning, RBI/Monetary Policy/NPCI/Basel III, Financial Markets/IRDAI/Economy, and Banking English Error Spotting/Word Swap/Cloze/Para-Jumbles.
   - Added `+1,850` `#17 question_exam_map` rows (`33,543` total) and ran `build-tests-from-bank.mjs` (`ibps-po-prelims`, `sbi-po-prelims`). Verified `TS_FILES_FOUND=0` and `npx eslint src` clean. Live `mock_tests`: `935`.
+| 2026-12-16T03:28:24.615Z | `content/batches/batch-139.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`uppsc-pcs`, `uppsc-ro-aro`, `upsc-cse-prelims`, `upsssc-pet`) |
+| 2026-12-16T03:28:33.417Z | `content/batches/batch-140.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`uppsc-pcs`, `uppsc-ro-aro`, `upsc-cse-prelims`, `upsssc-pet`) |
+| 2026-12-16T03:28:41.195Z | `content/batches/batch-141.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`uppsc-pcs`, `uppsc-ro-aro`, `upsc-cds`, `upsc-cse-prelims`) |
+| 2026-12-16T03:28:52.011Z | `content/batches/batch-142.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`uppsc-pcs`, `upsc-cse-prelims`, `upsssc-lekhpal`, `upsssc-pet`) |
+| 2026-12-16T03:29:05.670Z | `content/batches/batch-143.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`uppsc-pcs`, `uppsc-ro-aro`, `upsc-cds`, `upsc-cse-prelims`) |
+| 2026-12-16T03:29:20.542Z | `content/batches/batch-144.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`uppsc-pcs`, `uppsc-ro-aro`, `upsc-cse-prelims`, `upsssc-pet`) |
+| 2026-12-16T03:29:32.365Z | `content/batches/batch-145.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`up-police-si`, `uppsc-ro-aro`, `upsssc-lekhpal`, `upsssc-pet`) |
+| 2026-12-16T03:29:43.940Z | `content/batches/batch-146.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`uppsc-pcs`, `uppsc-ro-aro`, `upsssc-lekhpal`, `upsssc-pet`) |
+| 2026-12-16T03:29:53.502Z | `content/batches/batch-147.json` | `published` | 50 | 50 | 0 | 0 | 50 | 150 links (`uppsc-pcs`, `upsc-cse-prelims`, `upsssc-pet`) |
+| 2026-12-16T03:30:03.216Z | `content/batches/batch-148.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`uppsc-pcs`, `uppsc-ro-aro`, `upsc-cse-prelims`, `upsssc-lekhpal`) |
+- **Milestone 2F — Checkpoint 5 COMPLETE (`Batches #139–#148`, `+500` Qs -> `7,892` Live Unique Questions)**:
+  - Covered UPSC CSE Prelims, UPPSC PCS, UPPSC RO/ARO & UPSSSC Lekhpal/PET: Indian Polity & Constitution, Modern History & Freedom Struggle, Physical/Indian Geography & Ecology, Economy/Budget & Schemes, Ancient/Medieval/Art & Culture, Space/Biotech/Defence/AI, UPPSC RO/ARO Hindi Vocabulary & Usage, UPSSSC Lekhpal UP GK/Rural Dev/IT, UPSC CSAT Comprehension/Quant/Logic, and National Policies & Governance.
+  - Added `+1,950` `#17 question_exam_map` rows (`35,493` total) and ran `build-tests-from-bank.mjs` (`upsc-cse-prelims`, `uppsc-pcs`, `uppsc-ro-aro`, `upsssc-lekhpal`). Verified `TS_FILES_FOUND=0` and `npx eslint src` clean. Live `mock_tests`: `985`.
+

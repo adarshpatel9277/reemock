@@ -1,0 +1,1702 @@
+[
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Inference",
+    "topic_name": "Sustainable Water Conservation Passage",
+    "difficulty": "easy",
+    "question_en": "Passage: `\"Decentralized check-dams and farm ponds recharge shallow aquifers directly where rain falls, reducing evaporative losses seen in massive open reservoirs.\"` What is the MOST logical corollary of this passage?",
+    "question_hi": "गद्यांश: `\"विकेंद्रीकृत चेक-डैम व खेत तालाब वर्षा जल को वहीं भूजल में रिचार्ज करते हैं, जिससे बड़े खुले जलाशयों जैसा वाष्पीकरण नुकसान घटता है।\"` सर्वाधिक तार्किक निष्कर्ष क्या है?",
+    "options_en": [
+      "Large dams never store a single litre of water",
+      "Rain falls exclusively on cities",
+      "Local micro-watershed harvesting can improve groundwater retention more efficiently than large exposed dams in certain contexts",
+      "Evaporation cools down underground coal seams"
+    ],
+    "options_hi": [
+      "बड़े बांध पानी नहीं रोकते",
+      "वर्षा केवल शहरों में होती है",
+      "स्थानीय सूक्ष्म जल-संग्रहण कई परिस्थितियों में भूजल संवर्धन में बड़े खुले बांधों की अपेक्षा अधिक कुशल हो सकता है",
+      "वाष्पीकरण कोयला ठंडा करता है"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Direct inference highlighting micro-watershed efficiency without extreme generalizations (`never`, `exclusively`).",
+    "explanation_hi": "अतिशयोक्ति के बिना स्थानीय जल संरक्षण की दक्षता का सीधा निष्कर्ष सबसे तार्किक है।",
+    "shortcut_en": "Direct inference highlighting micro-watershed efficiency without extreme generalizations (`never`, `exclusively`).",
+    "shortcut_hi": "अतिशयोक्ति के बिना स्थानीय जल संरक्षण की दक्षता का सीधा निष्कर्ष सबसे तार्किक है।",
+    "formula_text": "Stay strictly calibrated to passage facts",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Remainder",
+    "topic_name": "Powers Remainder Modulo 7 Cyclicity",
+    "difficulty": "easy",
+    "question_en": "What is the remainder when `2^20` (`2²⁰`) is divided by `7`?",
+    "question_hi": "`2^20` (`2 की घात 20`) को `7` से विभाजित करने पर शेषफल क्या बचेगा?",
+    "options_en": [
+      "4",
+      "1",
+      "2",
+      "6"
+    ],
+    "options_hi": [
+      "4",
+      "1",
+      "2",
+      "6"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Since `2³ = 8 ≡ 1 (mod 7)`, write `2²⁰ = (2³)⁶ × 2² ≡ 1⁶ × 4 = 4 (mod 7)`.",
+    "explanation_hi": "`2³ = 8` को 7 से भाग देने पर शेष 1 बचता है => `2²⁰ = (2³)⁶ × 2² => 1 × 4 = 4`।",
+    "shortcut_en": "Since `2³ = 8 ≡ 1 (mod 7)`, write `2²⁰ = (2³)⁶ × 2² ≡ 1⁶ × 4 = 4 (mod 7)`.",
+    "shortcut_hi": "`2³ = 8` को 7 से भाग देने पर शेष 1 बचता है => `2²⁰ = (2³)⁶ × 2² => 1 × 4 = 4`।",
+    "formula_text": "Fermat/cyclicity mod 7: 2³ ≡ 1",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Digits",
+    "topic_name": "Unit Digit Power Product Calculation",
+    "difficulty": "easy",
+    "question_en": "Find the units digit of `(37)^45 × (42)^31`.",
+    "question_hi": "`(37)^45 × (42)^31` के गुणनफल का इकाई का अंक क्या होगा?",
+    "options_en": [
+      "4",
+      "6",
+      "2",
+      "8"
+    ],
+    "options_hi": [
+      "4",
+      "6",
+      "2",
+      "8"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Cyclicity of 7 is 4 (`45 mod 4 = 1 -> 7¹ = 7`). Cyclicity of 2 is 4 (`31 mod 4 = 3 -> 2³ = 8`). Product `7 × 8 = 56` -> units digit `6`.",
+    "explanation_hi": "7 की घात 45 (शेष 1 -> 7) व 2 की घात 31 (शेष 3 -> 8) => `7 × 8 = 56` (इकाई अंक `6`)।",
+    "shortcut_en": "Cyclicity of 7 is 4 (`45 mod 4 = 1 -> 7¹ = 7`). Cyclicity of 2 is 4 (`31 mod 4 = 3 -> 2³ = 8`). Product `7 × 8 = 56` -> units digit `6`.",
+    "shortcut_hi": "7 की घात 45 (शेष 1 -> 7) व 2 की घात 31 (शेष 3 -> 8) => `7 × 8 = 56` (इकाई अंक `6`)।",
+    "formula_text": "Cyclic base-4 last-digit reduction",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Permutations",
+    "topic_name": "Distinct Ways Word LETTERS Arrange",
+    "difficulty": "easy",
+    "question_en": "In how many distinct ways can the letters of the word `\"BANANA\"` be arranged?",
+    "question_hi": "शब्द `\"BANANA\"` के अक्षरों को कुल कितने विभिन्न तरीकों से व्यवस्थित किया जा सकता है?",
+    "options_en": [
+      "120",
+      "60",
+      "720",
+      "30"
+    ],
+    "options_hi": [
+      "120",
+      "60",
+      "720",
+      "30"
+    ],
+    "correct_option": 1,
+    "explanation_en": "6 letters with `A`×3 and `N`×2 -> `6! / (3! × 2!) = 720 / (6 × 2) = 60`.",
+    "explanation_hi": "`6! / (3! × 2!) = 720 / 12 = 60`।",
+    "shortcut_en": "6 letters with `A`×3 and `N`×2 -> `6! / (3! × 2!) = 720 / (6 × 2) = 60`.",
+    "shortcut_hi": "`6! / (3! × 2!) = 720 / 12 = 60`।",
+    "formula_text": "n! / (r1! r2!)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Ratio",
+    "topic_name": "Salary Ratio Increments Cross Check",
+    "difficulty": "easy",
+    "question_en": "Two numbers are in the ratio `3 : 5`. If `9` is subtracted from each, the new numbers stand in the ratio `12 : 23`. Find the SMALLER original number.",
+    "question_hi": "दो संख्याएँ `3 : 5` के अनुपात में हैं। प्रत्येक से `9` घटाने पर नया अनुपात `12 : 23` हो जाता है। छोटी मूल संख्या ज्ञात कीजिए।",
+    "options_en": [
+      "55",
+      "27",
+      "36",
+      "33"
+    ],
+    "options_hi": [
+      "55",
+      "27",
+      "36",
+      "33"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Cross multiply: `(3x - 9)/(5x - 9) = 12/23` -> `69x - 207 = 60x - 108` -> `9x = 99` -> `x = 11` -> Smaller = `3 × 11 = 33`.",
+    "explanation_hi": "`(3x-9)/(5x-9) = 12/23 => 9x = 99 => x = 11 => 3×11 = 33`।",
+    "shortcut_en": "Cross multiply: `(3x - 9)/(5x - 9) = 12/23` -> `69x - 207 = 60x - 108` -> `9x = 99` -> `x = 11` -> Smaller = `3 × 11 = 33`.",
+    "shortcut_hi": "`(3x-9)/(5x-9) = 12/23 => 9x = 99 => x = 11 => 3×11 = 33`।",
+    "formula_text": "Linear cross-product",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Clock",
+    "topic_name": "Minute-Hour Coincidence Between 3 and 4",
+    "difficulty": "easy",
+    "question_en": "At what exact time between `3` o'clock and `4` o'clock do the hands of a clock coincide (`0°` overlap)?",
+    "question_hi": "`3` बजे और `4` बजे के बीच किस सटीक समय पर घड़ी की दोनों सुइयाँ एक साथ (`0°` कोण पर) होंगी?",
+    "options_en": [
+      "3:16 4/11 min past 3 (`180/11 min`)",
+      "3:15 exactly",
+      "3:17 2/11 min",
+      "3:18 min"
+    ],
+    "options_hi": [
+      "3 बजकर `16 4/11` मिनट",
+      "3:15",
+      "3:17 2/11",
+      "3:18"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Formula `M = (60/11) × H` -> `(60/11) × 3 = 180/11 = 16 4/11` minutes past 3.",
+    "explanation_hi": "सूत्र `(60/11) × H` से `(60/11) × 3 = 180/11 = 16 4/11` मिनट।",
+    "shortcut_en": "Formula `M = (60/11) × H` -> `(60/11) × 3 = 180/11 = 16 4/11` minutes past 3.",
+    "shortcut_hi": "सूत्र `(60/11) × H` से `(60/11) × 3 = 180/11 = 16 4/11` मिनट।",
+    "formula_text": "Coincide at (60/11)×H",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Calendar",
+    "topic_name": "Odd Days Leap Century Year Check",
+    "difficulty": "easy",
+    "question_en": "Which of the following is NOT a leap year?",
+    "question_hi": "निम्नलिखित में से कौन सा वर्ष लीप वर्ष (अधिवर्ष) **नहीं** है?",
+    "options_en": [
+      "2000",
+      "2024",
+      "1900",
+      "1600"
+    ],
+    "options_hi": [
+      "2000",
+      "2024",
+      "1900",
+      "1600"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Century years (`ending in 00`) must be divisible by `400` to be leap years (`1900 / 400` leaves remainder, whereas `1600` & `2000` are divisible by `400`).",
+    "explanation_hi": "शताब्दी वर्ष केवल `400` से विभाज्य होने पर लीप वर्ष होते हैं; अतः `1900` लीप वर्ष नहीं है।",
+    "shortcut_en": "Century years (`ending in 00`) must be divisible by `400` to be leap years (`1900 / 400` leaves remainder, whereas `1600` & `2000` are divis",
+    "shortcut_hi": "शताब्दी वर्ष केवल `400` से विभाज्य होने पर लीप वर्ष होते हैं; अतः `1900` लीप वर्ष नहीं है।",
+    "formula_text": "Century year div by 400 check",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Venn Diagram",
+    "topic_name": "Sports Play Both Union Intersection",
+    "difficulty": "easy",
+    "question_en": "In a hostel of `80` students, `50` play Cricket, `40` play Football, and `10` play NEITHER. How many play BOTH Cricket and Football?",
+    "question_hi": "`80` छात्रों के छात्रावास में `50` क्रिकेट, `40` फुटबॉल व `10` कोई खेल नहीं खेलते। दोनों खेल खेलने वाले छात्र कितने हैं?",
+    "options_en": [
+      "10",
+      "20",
+      "30",
+      "15"
+    ],
+    "options_hi": [
+      "10",
+      "20",
+      "30",
+      "15"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Players playing at least one = `80 - 10 = 70`. Both = `50 + 40 - 70 = 20`.",
+    "explanation_hi": "`50 + 40 - (80 - 10) = 20`।",
+    "shortcut_en": "Players playing at least one = `80 - 10 = 70`. Both = `50 + 40 - 70 = 20`.",
+    "shortcut_hi": "`50 + 40 - (80 - 10) = 20`।",
+    "formula_text": "|A∩B| = |A|+|B|-|A∪B|",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Average",
+    "topic_name": "Average of First 25 Even Natural Numbers",
+    "difficulty": "easy",
+    "question_en": "What is the average of the first `25` positive even integers (`2, 4, 6, ..., 50`)?",
+    "question_hi": "प्रथम `25` धनात्मक सम पूर्णांकों (`2, 4, 6, ..., 50`) का औसत कितना होगा?",
+    "options_en": [
+      "25",
+      "27",
+      "26",
+      "52"
+    ],
+    "options_hi": [
+      "25",
+      "27",
+      "26",
+      "52"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Average of first `n` positive even numbers = `n + 1 = 25 + 1 = 26` (`(2 + 50)/2 = 26`).",
+    "explanation_hi": "प्रथम `n` सम संख्याओं का औसत `n + 1 = 26` होता है।",
+    "shortcut_en": "Average of first `n` positive even numbers = `n + 1 = 25 + 1 = 26` (`(2 + 50)/2 = 26`).",
+    "shortcut_hi": "प्रथम `n` सम संख्याओं का औसत `n + 1 = 26` होता है।",
+    "formula_text": "AP mean (first + last)/2",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Cube Cut",
+    "topic_name": "Painted Cube 3x3x3 One-Face Count",
+    "difficulty": "easy",
+    "question_en": "A `3 cm × 3 cm × 3 cm` painted cube is sliced into `27` unit cubes (`1 cm³`). How many unit cubes have **ONLY ONE face** painted?",
+    "question_hi": "एक `3 × 3 × 3 सेमी` रंगे हुए घन को `27` छोटे घनों में काटने पर कितने घनों की **केवल एक सतह** रंगी होगी?",
+    "options_en": [
+      "6",
+      "8",
+      "12",
+      "1"
+    ],
+    "options_hi": [
+      "6",
+      "8",
+      "12",
+      "1"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Formula `6(n - 2)²` for `n = 3`: `6 × (3 - 2)² = 6` (`the 6 face centers; 8 corners = 3 faces, 12 edges = 2 faces, 1 inner = 0 faces`).",
+    "explanation_hi": "सूत्र `6(n - 2)²` से `6 × (3 - 2)² = 6` केंद्र घन।",
+    "shortcut_en": "Formula `6(n - 2)²` for `n = 3`: `6 × (3 - 2)² = 6` (`the 6 face centers; 8 corners = 3 faces, 12 edges = 2 faces, 1 inner = 0 faces`).",
+    "shortcut_hi": "सूत्र `6(n - 2)²` से `6 × (3 - 2)² = 6` केंद्र घन।",
+    "formula_text": "6(n-2)² for n=3",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Coding",
+    "topic_name": "Letter Sum Alphabet Pattern Inference",
+    "difficulty": "easy",
+    "question_en": "If in a certain code `FIRE = 38` (`6+9+18+5`), what is the numeric code for `WATER`?",
+    "question_hi": "यदि किसी कूट में `FIRE = 38` (`6+9+18+5`) लिखा जाए, तो `WATER` का मान क्या होगा?",
+    "options_en": [
+      "64",
+      "70",
+      "62",
+      "67"
+    ],
+    "options_hi": [
+      "64",
+      "70",
+      "62",
+      "67"
+    ],
+    "correct_option": 3,
+    "explanation_en": "W(23) + A(1) + T(20) + E(5) + R(18) = 67.",
+    "explanation_hi": "23 + 1 + 20 + 5 + 18 = 67।",
+    "shortcut_en": "W(23) + A(1) + T(20) + E(5) + R(18) = 67.",
+    "shortcut_hi": "23 + 1 + 20 + 5 + 18 = 67।",
+    "formula_text": "Direct A=1..Z=26 letter sum",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Passage",
+    "topic_name": "Scientific Skepticism Critical Tone",
+    "difficulty": "easy",
+    "question_en": "Passage: `\"True science welcomes disproof; an untestable hypothesis that explains away every contrary observation ceases to be science and becomes dogma.\"` Which statement reflects the author's view?",
+    "question_hi": "गद्यांश का मुख्य संदेश क्या है: `\"सच्चा विज्ञान खंडन का स्वागत करता है; जो अपरीक्षणीय परिकल्पना हर विपरीत प्रमाण से बच निकलती है, वह विज्ञान नहीं बल्कि हठधर्मिता है।\"`",
+    "options_en": [
+      "Real scientists never abandon any hypothesis regardless of evidence",
+      "Dogma relies heavily on laboratory falsification experiments",
+      "Falsifiability through observation distinguishes scientific inquiry from unchallengeable dogma",
+      "Science forbids testing contradictory facts"
+    ],
+    "options_hi": [
+      "वैज्ञानिक प्रमाण नहीं देखते",
+      "हठधर्मिता परीक्षण करती है",
+      "अवलोकन द्वारा गलत सिद्ध होने की संभावना (Falsifiability) विज्ञान को हठधर्मिता से अलग करती है",
+      "विज्ञान परीक्षण रोकता है"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Popperian falsifiability criterion summarized directly.",
+    "explanation_hi": "कार्ल पॉपर के परीक्षण-योग्यता सिद्धांत के अनुरूप विज्ञान और हठधर्मिता का अंतर दर्शाया गया है।",
+    "shortcut_en": "Popperian falsifiability criterion summarized directly.",
+    "shortcut_hi": "कार्ल पॉपर के परीक्षण-योग्यता सिद्धांत के अनुरूप विज्ञान और हठधर्मिता का अंतर दर्शाया गया है।",
+    "formula_text": "Falsifiability = core scientific test",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Percentage",
+    "topic_name": "Consecutive 20% Up & 20% Down Net Change",
+    "difficulty": "easy",
+    "question_en": "A commodity price rises by `20%` and subsequently drops by `20%`. Find the NET percentage change from original price.",
+    "question_hi": "किसी वस्तु का मूल्य `20%` बढ़ता है और फिर `20%` घटता है। मूल मूल्य में कुल कितना प्रतिशत परिवर्तन हुआ?",
+    "options_en": [
+      "4% decrease",
+      "0% no change",
+      "4% increase",
+      "2% decrease"
+    ],
+    "options_hi": [
+      "4% की कमी",
+      "कोई बदलाव नहीं",
+      "4% वृद्धि",
+      "2% कमी"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Net = `+20 - 20 - (20 × 20)/100 = -4%` (always `-x²/100 %` decrease).",
+    "explanation_hi": "`-(20²/100) = -4%` अर्थात् 4% की कमी।",
+    "shortcut_en": "Net = `+20 - 20 - (20 × 20)/100 = -4%` (always `-x²/100 %` decrease).",
+    "shortcut_hi": "`-(20²/100) = -4%` अर्थात् 4% की कमी।",
+    "formula_text": "x% up + x% down = -x²/100%",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Counting",
+    "topic_name": "Handshakes Party 12 Delegates Formula",
+    "difficulty": "easy",
+    "question_en": "At an international summit with `12` delegates, every delegate shakes hands with every other delegate ONCE. Find total handshakes.",
+    "question_hi": "एक सम्मेलन में `12` प्रतिनिधि एक-दूसरे से एक-एक बार हाथ मिलाते हैं। कुल कितनी बार हाथ मिलाए गए?",
+    "options_en": [
+      "132",
+      "144",
+      "78",
+      "66"
+    ],
+    "options_hi": [
+      "132",
+      "144",
+      "78",
+      "66"
+    ],
+    "correct_option": 3,
+    "explanation_en": "C(12, 2) = (12 × 11) / 2 = 66.",
+    "explanation_hi": "`12 × 11 / 2 = 66`।",
+    "shortcut_en": "C(12, 2) = (12 × 11) / 2 = 66.",
+    "shortcut_hi": "`12 × 11 / 2 = 66`।",
+    "formula_text": "n(n-1)/2",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Speed",
+    "topic_name": "Average Speed Two Equal Distances",
+    "difficulty": "easy",
+    "question_en": "A car drives uphill from town A to B at `40 km/h` and returns downhill along the same road at `60 km/h`. Find its overall average speed.",
+    "question_hi": "एक कार A से B तक `40 किमी/घंटा` से जाती है व समान मार्ग से `60 किमी/घंटा` से लौटती है। संपूर्ण यात्रा की औसत चाल ज्ञात करें।",
+    "options_en": [
+      "50 km/h",
+      "48 km/h",
+      "45 km/h",
+      "52 km/h"
+    ],
+    "options_hi": [
+      "50 किमी/घंटा",
+      "48 किमी/घंटा",
+      "45 किमी/घंटा",
+      "52 किमी/घंटा"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Harmonic mean for equal distances = `2 × 40 × 60 / (40 + 60) = 4800 / 100 = 48 km/h`.",
+    "explanation_hi": "`2×40×60 / (40+60) = 48 किमी/घंटा`।",
+    "shortcut_en": "Harmonic mean for equal distances = `2 × 40 × 60 / (40 + 60) = 4800 / 100 = 48 km/h`.",
+    "shortcut_hi": "`2×40×60 / (40+60) = 48 किमी/घंटा`।",
+    "formula_text": "2uv/(u+v)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Comprehension",
+    "topic_name": "Urban Heat Island Policy Assumption",
+    "difficulty": "moderate",
+    "question_en": "Passage: `\"Replacing dark asphalt pavements and concrete roofs with reflective cool-roof coatings and urban tree canopies can cut afternoon ambient street temperatures by 2°C–3°C, sharply curbing peak summer AC electricity surges.\"` Which assumption is MOST crucial to this policy recommendation?",
+    "question_hi": "गद्यांश के नीतिगत सुझाव के पीछे सबसे प्रमुख पूर्वधारणा कौन सी है?",
+    "options_en": [
+      "Trees absorb solar electricity directly into power grids",
+      "Cool roofs permanently eliminate winter seasons",
+      "Peak summer electricity spikes are driven significantly by cooling demand induced by elevated urban temperatures",
+      "Dark asphalt reflects 100% sunlight"
+    ],
+    "options_hi": [
+      "पेड़ ग्रिड को बिजली देते हैं",
+      "सर्दियाँ समाप्त हो जाती हैं",
+      "ग्रीष्मकालीन बिजली मांग में उछाल मुख्यतः बढ़े शहरी तापमान के कारण होने वाली एसी/कूलिंग खपत से जुड़ा है",
+      "काला डामर 100% परावर्तन करता है"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Lowering temperature by 2–3°C only reduces peak AC demand if urban heat drives AC consumption.",
+    "explanation_hi": "तापमान घटने से AC बिजली खपत तभी घटेगी जब शहरी गर्मी बिजली के पीक लोड को प्रेरित कर रही हो।",
+    "shortcut_en": "Lowering temperature by 2–3°C only reduces peak AC demand if urban heat drives AC consumption.",
+    "shortcut_hi": "तापमान घटने से AC बिजली खपत तभी घटेगी जब शहरी गर्मी बिजली के पीक लोड को प्रेरित कर रही हो।",
+    "formula_text": "Bridge temperature drop -> AC load drop",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Number Theory",
+    "topic_name": "Highest Power of 5 Dividing 125 Factorial",
+    "difficulty": "moderate",
+    "question_en": "Find the number of trailing zeros at the end of `125!` (`Legendre's formula for highest power of 5 dividing 125!`).",
+    "question_hi": "`125!` (`125 फैक्टोरियल`) के अंत में शून्यों की कुल संख्या (`trailing zeros`) कितनी होगी?",
+    "options_en": [
+      "31",
+      "25",
+      "30",
+      "28"
+    ],
+    "options_hi": [
+      "31",
+      "25",
+      "30",
+      "28"
+    ],
+    "correct_option": 0,
+    "explanation_en": "`⌊125/5⌋ + ⌊125/25⌋ + ⌊125/125⌋ = 25 + 5 + 1 = 31`.",
+    "explanation_hi": "`25 + 5 + 1 = 31`।",
+    "shortcut_en": "`⌊125/5⌋ + ⌊125/25⌋ + ⌊125/125⌋ = 25 + 5 + 1 = 31`.",
+    "shortcut_hi": "`25 + 5 + 1 = 31`।",
+    "formula_text": "Legendre floor(n/5^k)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Data Sufficiency",
+    "topic_name": "Is Integer N Divisible By 6 DS",
+    "difficulty": "moderate",
+    "question_en": "Question: Is positive integer `N` divisible by `6`? Statement 1: `N` is divisible by `3`. Statement 2: `N + 1` is an ODD integer.",
+    "question_hi": "क्या धनात्मक पूर्णांक `N`, `6` से विभाज्य है? कथन 1: `N`, `3` से विभाज्य है। कथन 2: `N + 1` एक विषम पूर्णांक है।",
+    "options_en": [
+      "Statement 1 alone is sufficient",
+      "Statement 2 alone is sufficient",
+      "Even both together cannot answer",
+      "Both Statements 1 and 2 together are sufficient (neither alone suffices)"
+    ],
+    "options_hi": [
+      "केवल 1 पर्याप्त",
+      "केवल 2 पर्याप्त",
+      "दोनों से उत्तर संभव नहीं",
+      "कथन 1 व 2 दोनों मिलकर पर्याप्त हैं (अकेले कोई भी पर्याप्त नहीं)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Stmt 1 gives `3|N` (`9 fails, 6 passes`). Stmt 2 says `N + 1` is odd -> `N` is EVEN (`2|N`, `4 fails`). Combined: `2|N` and `3|N` -> `6|N` always!",
+    "explanation_hi": "कथन 1 से N, 3 का गुणज है व कथन 2 से N सम संख्या (`N+1` विषम) है => दोनों से `6|N` निश्चित सिद्ध होता है।",
+    "shortcut_en": "Stmt 1 gives `3|N` (`9 fails, 6 passes`). Stmt 2 says `N + 1` is odd -> `N` is EVEN (`2|N`, `4 fails`). Combined: `2|N` and `3|N` -> `6|N` a",
+    "shortcut_hi": "कथन 1 से N, 3 का गुणज है व कथन 2 से N सम संख्या (`N+1` विषम) है => दोनों से `6|N` निश्चित सिद्ध होता है।",
+    "formula_text": "Divisible by 2 and 3 => div by 6",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Divisibility",
+    "topic_name": "3-Digit Repeating ABCABC Number 1001",
+    "difficulty": "moderate",
+    "question_en": "Any 6-digit number formed by repeating a 3-digit block `XYZXYZ` (`like 427427`) is ALWAYS divisible by:",
+    "question_hi": "तीन अंकों की संख्या को दोहराकर बनी 6-अंकीय संख्या `XYZXYZ` (जैसे `427427`) सदैव किससे पूर्णतः विभाज्य होती है?",
+    "options_en": [
+      "1001 (`7 × 11 × 13`)",
+      "101",
+      "10001",
+      "999 only"
+    ],
+    "options_hi": [
+      "1001 (`7 × 11 × 13`)",
+      "101",
+      "10001",
+      "केवल 999"
+    ],
+    "correct_option": 0,
+    "explanation_en": "`XYZXYZ = XYZ × 1000 + XYZ = XYZ × 1001`, and `1001 = 7 × 11 × 13` (`every XYZXYZ is divisible by 7, 11, 13, and 1001`).",
+    "explanation_hi": "`XYZXYZ = XYZ × 1001` तथा `1001 = 7 × 11 × 13`, अतः यह सदा 7, 11, 13 व 1001 से विभाज्य होती है।",
+    "shortcut_en": "`XYZXYZ = XYZ × 1000 + XYZ = XYZ × 1001`, and `1001 = 7 × 11 × 13` (`every XYZXYZ is divisible by 7, 11, 13, and 1001`).",
+    "shortcut_hi": "`XYZXYZ = XYZ × 1001` तथा `1001 = 7 × 11 × 13`, अतः यह सदा 7, 11, 13 व 1001 से विभाज्य होती है।",
+    "formula_text": "XYZXYZ = XYZ × 1001",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Combinatorics",
+    "topic_name": "Committee Selection At Least 2 Women",
+    "difficulty": "moderate",
+    "question_en": "From `5` Men and `4` Women, in how many ways can a `4`-member committee be formed having **AT LEAST `2` Women**?",
+    "question_hi": "`5` पुरुषों व `4` महिलाओं में से `4` सदस्यों की ऐसी समिति कितने तरीकों से बनाई जा सकती है जिसमें **कम से कम `2` महिलाएँ** हों?",
+    "options_en": [
+      "60",
+      "81",
+      "66",
+      "75"
+    ],
+    "options_hi": [
+      "60",
+      "81",
+      "66",
+      "75"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Cases `(2W,2M) + (3W,1M) + (4W,0M) = C(4,2)C(5,2) + C(4,3)C(5,1) + C(4,4) = (6×10) + (4×5) + 1 = 60 + 20 + 1 = 81`.",
+    "explanation_hi": "`6×10 + 4×5 + 1 = 81`।",
+    "shortcut_en": "Cases `(2W,2M) + (3W,1M) + (4W,0M) = C(4,2)C(5,2) + C(4,3)C(5,1) + C(4,4) = (6×10) + (4×5) + 1 = 60 + 20 + 1 = 81`.",
+    "shortcut_hi": "`6×10 + 4×5 + 1 = 81`।",
+    "formula_text": "Sum valid (W,M) combinations",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Arithmetic",
+    "topic_name": "Three-Way Mixture Allegation Concentration",
+    "difficulty": "moderate",
+    "question_en": "From a `60-litre` cask of pure milk, `6 litres` are drawn out and replaced by water; this operation (`6 L replaced with water`) is performed ONE MORE time (`total 2 times`). How much pure milk remains?",
+    "question_hi": "`60 लीटर` शुद्ध दूध के बर्तन से `6 लीटर` दूध निकालकर उतना ही पानी मिलाया जाता है, और यह प्रक्रिया एक बार फिर दोहराई जाती है (`कुल 2 बार`)। अंत में कितना शुद्ध दूध शेष बचेगा?",
+    "options_en": [
+      "48.0 litres",
+      "49.2 litres",
+      "48.6 litres",
+      "46.8 litres"
+    ],
+    "options_hi": [
+      "48.0 लीटर",
+      "49.2 लीटर",
+      "48.6 लीटर",
+      "46.8 लीटर"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Milk left = `60 × (1 - 6/60)² = 60 × 0.9² = 60 × 0.81 = 48.6 litres`.",
+    "explanation_hi": "`60 × (1 - 1/10)² = 60 × 0.81 = 48.6 लीटर`।",
+    "shortcut_en": "Milk left = `60 × (1 - 6/60)² = 60 × 0.9² = 60 × 0.81 = 48.6 litres`.",
+    "shortcut_hi": "`60 × (1 - 1/10)² = 60 × 0.81 = 48.6 लीटर`।",
+    "formula_text": "V·(1 - x/V)^n",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Number System",
+    "topic_name": "Total Factors Sum & Odd Factors Count",
+    "difficulty": "moderate",
+    "question_en": "How many **ODD positive divisors (factors)** does the number `720` (`= 2⁴ × 3² × 5¹`) have?",
+    "question_hi": "संख्या `720` (`= 2⁴ × 3² × 5¹`) के कुल कितने **विषम धनात्मक गुणनखंड (`Odd factors`)** हैं?",
+    "options_en": [
+      "30",
+      "24",
+      "12",
+      "6"
+    ],
+    "options_hi": [
+      "30",
+      "24",
+      "12",
+      "6"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Ignore the power of `2` completely (`so factor is odd`) -> `(2 + 1)(1 + 1) = 3 × 2 = 6` (`namely 1, 3, 5, 9, 15, 45`).",
+    "explanation_hi": "सम घात `2⁴` को छोड़कर शेष विषम घातों `(2+1)(1+1) = 6`।",
+    "shortcut_en": "Ignore the power of `2` completely (`so factor is odd`) -> `(2 + 1)(1 + 1) = 3 × 2 = 6` (`namely 1, 3, 5, 9, 15, 45`).",
+    "shortcut_hi": "सम घात `2⁴` को छोड़कर शेष विषम घातों `(2+1)(1+1) = 6`।",
+    "formula_text": "Drop factor 2 exponent",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Clock Angle",
+    "topic_name": "Angle Between Hands at 7:20 Exact",
+    "difficulty": "moderate",
+    "question_en": "Calculate the acute/smaller angle between the Hour hand and Minute hand of an analog clock at `7:20`.",
+    "question_hi": "घड़ी में `7:20` बजे घंटे व मिनट की सुइयों के बीच न्यूनतम कोण कितना होगा?",
+    "options_en": [
+      "120°",
+      "100°",
+      "90°",
+      "110°"
+    ],
+    "options_hi": [
+      "120°",
+      "100°",
+      "90°",
+      "110°"
+    ],
+    "correct_option": 1,
+    "explanation_en": "`|30H - 5.5M| = |30(7) - 5.5(20)| = |210 - 110| = 100°`.",
+    "explanation_hi": "`|30×7 - 5.5×20| = |210 - 110| = 100°`।",
+    "shortcut_en": "`|30H - 5.5M| = |30(7) - 5.5(20)| = |210 - 110| = 100°`.",
+    "shortcut_hi": "`|30×7 - 5.5×20| = |210 - 110| = 100°`।",
+    "formula_text": "|30H - 5.5M|",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Probability",
+    "topic_name": "At Least One Defective Two Draws",
+    "difficulty": "moderate",
+    "question_en": "A box contains `6` good pens and `4` defective pens. If `2` pens are drawn together at random without replacement, find the probability that **AT LEAST ONE** is defective.",
+    "question_hi": "एक डिब्बे में `6` अच्छी और `4` खराब कलम हैं। बिना वापस रखे यादृच्छिक `2` कलम निकालने पर **कम से कम एक** कलम खराब होने की प्रायिकता क्या होगी?",
+    "options_en": [
+      "2/3",
+      "1/3",
+      "3/5",
+      "7/15"
+    ],
+    "options_hi": [
+      "2/3",
+      "1/3",
+      "3/5",
+      "7/15"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Complement: `P(both good) = C(6,2) / C(10,2) = 15 / 45 = 1/3` -> `P(at least 1 defective) = 1 - 1/3 = 2/3`.",
+    "explanation_hi": "`1 - C(6,2)/C(10,2) = 1 - 15/45 = 1 - 1/3 = 2/3`।",
+    "shortcut_en": "Complement: `P(both good) = C(6,2) / C(10,2) = 15 / 45 = 1/3` -> `P(at least 1 defective) = 1 - 1/3 = 2/3`.",
+    "shortcut_hi": "`1 - C(6,2)/C(10,2) = 1 - 15/45 = 1 - 1/3 = 2/3`।",
+    "formula_text": "1 - C(6,2)/C(10,2)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Mensuration",
+    "topic_name": "Cube Volume Increase When Side +50%",
+    "difficulty": "moderate",
+    "question_en": "If every edge of a solid cube is increased by `50%`, by what percentage does its **Surface Area** increase (`distinct from Volume`)?",
+    "question_hi": "यदि एक घन की प्रत्येक भुजा `50%` बढ़ा दी जाए, तो उसके **संपूर्ण पृष्ठीय क्षेत्रफल (`Surface Area`)** में कितने प्रतिशत की वृद्धि होगी?",
+    "options_en": [
+      "237.5%",
+      "100%",
+      "125%",
+      "150%"
+    ],
+    "options_hi": [
+      "237.5%",
+      "100%",
+      "125%",
+      "150%"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Surface Area scales as `s²` -> `1.5² = 2.25` -> `+125%` (`whereas Volume scales as 1.5³ = 3.375 -> +237.5%`).",
+    "explanation_hi": "क्षेत्रफल भुजा² पर निर्भर करता है => `(1.5² - 1)×100 = 125%` (`आयतन 237.5% बढ़ेगा`)।",
+    "shortcut_en": "Surface Area scales as `s²` -> `1.5² = 2.25` -> `+125%` (`whereas Volume scales as 1.5³ = 3.375 -> +237.5%`).",
+    "shortcut_hi": "क्षेत्रफल भुजा² पर निर्भर करता है => `(1.5² - 1)×100 = 125%` (`आयतन 237.5% बढ़ेगा`)।",
+    "formula_text": "(1+r)^2 - 1",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Comprehension",
+    "topic_name": "Public Health Sanitation Inference",
+    "difficulty": "moderate",
+    "question_en": "Passage: `\"Expanding tertiary ICU beds without strengthening primary rural clinics, safe drinking water, and maternal nutrition treats symptoms rather than root epidemiology, inflating national healthcare expenditure without lifting life expectancy proportionately.\"` What is the author's central thesis?",
+    "question_hi": "गद्यांश का मुख्य केंद्रीय विचार (Central Thesis) क्या है?",
+    "options_en": [
+      "Tertiary ICU hospitals should be closed immediately",
+      "Nutrition has zero link to human immunity",
+      "Life expectancy depends exclusively on hospital bed counts",
+      "Preventive primary care, clean water, and nutrition yield greater population health gains per rupee than over-relying solely on expensive acute ICU care"
+    ],
+    "options_hi": [
+      "ICU बंद कर देने चाहिए",
+      "पोषण का कोई असर नहीं",
+      "जीवन प्रत्याशा केवल बिस्तर से",
+      "सस्ता निवारक प्राथमिक स्वास्थ्य, स्वच्छ जल व पोषण केवल महंगे ICU विस्तार की तुलना में जन-स्वास्थ्य पर अधिक प्रभावी लाभ देते हैं"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Advocates prioritizing preventive/primary pillars alongside tertiary beds for cost-effective health outcomes.",
+    "explanation_hi": "लेखक निवारक प्राथमिक देखभाल व स्वच्छता के माध्यम से रोगों की जड़ पर कार्य करने को प्राथमिकता देता है।",
+    "shortcut_en": "Advocates prioritizing preventive/primary pillars alongside tertiary beds for cost-effective health outcomes.",
+    "shortcut_hi": "लेखक निवारक प्राथमिक देखभाल व स्वच्छता के माध्यम से रोगों की जड़ पर कार्य करने को प्राथमिकता देता है।",
+    "formula_text": "Preventive primary > reactive tertiary alone",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Ratio Digits",
+    "topic_name": "3-Digit Divisible Count Multiple of 7",
+    "difficulty": "moderate",
+    "question_en": "How many **3-digit positive integers** (`100` to `999`) are divisible by `7`?",
+    "question_hi": "`100` से `999` तक कुल कितनी **3-अंकीय संख्याएँ** `7` से पूर्णतः विभाज्य हैं?",
+    "options_en": [
+      "127",
+      "128",
+      "129",
+      "142"
+    ],
+    "options_hi": [
+      "127",
+      "128",
+      "129",
+      "142"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Smallest 3-digit multiple = `105 (7×15)`; largest = `994 (7×142)`. Count = `142 - 15 + 1 = 128` (`or ⌊999/7⌋ - ⌊99/7⌋ = 142 - 14 = 128`).",
+    "explanation_hi": "`⌊999/7⌋ - ⌊99/7⌋ = 142 - 14 = 128`।",
+    "shortcut_en": "Smallest 3-digit multiple = `105 (7×15)`; largest = `994 (7×142)`. Count = `142 - 15 + 1 = 128` (`or ⌊999/7⌋ - ⌊99/7⌋ = 142 - 14 = 128`).",
+    "shortcut_hi": "`⌊999/7⌋ - ⌊99/7⌋ = 142 - 14 = 128`।",
+    "formula_text": "floor(999/7) - floor(99/7)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Logic",
+    "topic_name": "Truth-Teller Liar Three Statements Puzzle",
+    "difficulty": "moderate",
+    "question_en": "Three candidates Arun, Binu, and Charan speak: Arun: `\"Binu stole the key.\"` Binu: `\"Charan is lying.\"` Charan: `\"Binu stole the key? No — I did NOT steal the key; Arun is lying.\"` If **ONLY ONE** person tells the truth and ONLY ONE stole the key, who is the thief?",
+    "question_hi": "तीन व्यक्ति कहते हैं: अरुण: `\"बिनु ने चाबी चुराई है।\"` बिनु: `\"अरुण झूठ बोल रहा है।\"` चरण: `\"मैंने चाबी नहीं चुराई है।\"` यदि केवल **एक** व्यक्ति सच बोलता है व केवल एक चोर है, तो चोर कौन है (`अरुण व बिनु के विरोधाभास पर ध्यान दें`)?",
+    "options_en": [
+      "Charan (`If Arun & Binu contradict each other, ONE of them MUST be the sole truth-teller -> Charan MUST be LYING -> Charan stole it!`)",
+      "Arun",
+      "Binu",
+      "Both Arun and Binu"
+    ],
+    "options_hi": [
+      "चरण (`अरुण व बिनु परस्पर विरोधी हैं अतः सच उन्हीं में से एक होगा -> चरण निश्चित झूठ बोल रहा है -> चोर चरण है!`)",
+      "अरुण",
+      "बिनु",
+      "दोनों"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Since Arun (`\"Binu did it\"`) and Binu (`\"Arun is lying\"`) directly contradict, one of `{Arun, Binu}` is the single truth-teller, forcing Charan (`\"I did NOT steal it\"`) to be FALSE -> Charan stole the key (`making Binu true and Arun false`)!",
+    "explanation_hi": "अरुण और बिनु परस्पर विरोधाभासी हैं, इसलिए एकमात्र सच इन दोनों में से एक है => चरण का कथन (\"मैंने नहीं चुराई\") निश्चित रूप से असत्य है => चोर चरण है।",
+    "shortcut_en": "Since Arun (`\"Binu did it\"`) and Binu (`\"Arun is lying\"`) directly contradict, one of `{Arun, Binu}` is the single truth-teller, forcing Cha",
+    "shortcut_hi": "अरुण और बिनु परस्पर विरोधाभासी हैं, इसलिए एकमात्र सच इन दोनों में से एक है => चरण का कथन (\"मैंने नहीं चुराई\") निश्चित रूप से असत्य है => चोर",
+    "formula_text": "Contradiction pair holds the lone truth",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Time Work",
+    "topic_name": "Men Women Efficiency Pipe Ratio Solve",
+    "difficulty": "moderate",
+    "question_en": "A tap fills a cistern in `8 hours`. After the cistern is half-full (`4 hours`), `3` more identical taps are opened (`total 4 taps running`). What is the TOTAL time taken to fill the cistern completely?",
+    "question_hi": "एक नल `8 घंटे` में टंकी भरता है। आधी टंकी भरने (`4 घंटे`) के बाद ऐसे ही `3` और समान नल (`कुल 4 नल`) खोल दिए जाते हैं। टंकी पूरी भरने में कुल कितना समय लगेगा?",
+    "options_en": [
+      "4 hours 30 min",
+      "5 hours 20 min",
+      "6 hours",
+      "5 hours"
+    ],
+    "options_hi": [
+      "4 घंटे 30 मिनट",
+      "5 घंटे 20 मिनट",
+      "6 घंटे",
+      "5 घंटे"
+    ],
+    "correct_option": 3,
+    "explanation_en": "First half takes `4 hours` (1 tap). Remaining half (`4 tap-hours` of work) divided among `4` taps takes `4 / 4 = 1 hour` -> Total = `4 + 1 = 5 hours`.",
+    "explanation_hi": "पहली आधी टंकी = 4 घंटे; शेष आधा काम (4 घंटे का 1 नल द्वारा) 4 नलों से `4/4 = 1 घंटा` में => कुल `5 घंटे`।",
+    "shortcut_en": "First half takes `4 hours` (1 tap). Remaining half (`4 tap-hours` of work) divided among `4` taps takes `4 / 4 = 1 hour` -> Total = `4 + 1 =",
+    "shortcut_hi": "पहली आधी टंकी = 4 घंटे; शेष आधा काम (4 घंटे का 1 नल द्वारा) 4 नलों से `4/4 = 1 घंटा` में => कुल `5 घंटे`।",
+    "formula_text": "4 hr + (4 hr / 4 taps)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Inequalities",
+    "topic_name": "CSAT Number Line Range Product Sign",
+    "difficulty": "moderate",
+    "question_en": "If `x` and `y` are integers such that `-4 ≤ x ≤ 3` and `-2 ≤ y ≤ 5`, what is the MINIMUM possible value of `(x × y)`?",
+    "question_hi": "यदि पूर्णांक `x` व `y` इस प्रकार हैं कि `-4 ≤ x ≤ 3` तथा `-2 ≤ y ≤ 5`, तो `(x × y)` का न्यूनतम संभावित मान क्या होगा?",
+    "options_en": [
+      "-15",
+      "-20",
+      "-8",
+      "-6"
+    ],
+    "options_hi": [
+      "-15",
+      "-20",
+      "-8",
+      "-6"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Compare boundary corners (`-4×5 = -20`, `-4×-2 = +8`, `3×-2 = -6`, `3×5 = 15`) -> minimum product = `-20` (`at x = -4, y = 5`).",
+    "explanation_hi": "सीमा मानों पर `-4 × 5 = -20` न्यूनतम मान है।",
+    "shortcut_en": "Compare boundary corners (`-4×5 = -20`, `-4×-2 = +8`, `3×-2 = -6`, `3×5 = 15`) -> minimum product = `-20` (`at x = -4, y = 5`).",
+    "shortcut_hi": "सीमा मानों पर `-4 × 5 = -20` न्यूनतम मान है।",
+    "formula_text": "Check all 4 corner products",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Statements",
+    "topic_name": "Logical Syllogism Only Some Deduction",
+    "difficulty": "moderate",
+    "question_en": "Given: `All civil servants are graduates. Some graduates are engineers. No engineer is lazy.` Which conclusion NECESSARILY follows?",
+    "question_hi": "दिया है: `सभी सिविल सेवक स्नातक हैं। कुछ स्नातक इंजीनियर हैं। कोई इंजीनियर आलसी नहीं है।` कौन सा निष्कर्ष निश्चित सत्य है?",
+    "options_en": [
+      "No civil servant is lazy",
+      "All engineers are civil servants",
+      "Some graduates are NOT lazy",
+      "Some civil servants are engineers"
+    ],
+    "options_hi": [
+      "कोई सिविल सेवक आलसी नहीं है",
+      "सभी इंजीनियर सिविल सेवक हैं",
+      "कुछ स्नातक आलसी नहीं हैं",
+      "कुछ सिविल सेवक इंजीनियर हैं"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Graduates overlapping Engineers cannot be Lazy -> Some graduates are NOT lazy necessarily follows (`CS & Engineers need not overlap`).",
+    "explanation_hi": "जो स्नातक इंजीनियर हैं वे आलसी नहीं हो सकते => कुछ स्नातक आलसी नहीं हैं।",
+    "shortcut_en": "Graduates overlapping Engineers cannot be Lazy -> Some graduates are NOT lazy necessarily follows (`CS & Engineers need not overlap`).",
+    "shortcut_hi": "जो स्नातक इंजीनियर हैं वे आलसी नहीं हो सकते => कुछ स्नातक आलसी नहीं हैं।",
+    "formula_text": "Overlap graduates∩engineers disjoint from lazy",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Data Table",
+    "topic_name": "Weighted Literacy Combined Village Rate",
+    "difficulty": "moderate",
+    "question_en": "Town A (`population 12,000`) has `75%` literacy; Town B (`population 8,000`) has `60%` literacy. What is the combined literacy percentage of both towns together?",
+    "question_hi": "कस्बा A (`जनसंख्या 12,000`) की साक्षरता `75%` व कस्बा B (`जनसंख्या 8,000`) की `60%` है। दोनों की संयुक्त साक्षरता % कितनी होगी?",
+    "options_en": [
+      "69%",
+      "67.5%",
+      "70%",
+      "68%"
+    ],
+    "options_hi": [
+      "69%",
+      "67.5%",
+      "70%",
+      "68%"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Literates = `9,000 + 4,800 = 13,800` out of `20,000` -> `13,800 / 20,000 × 100 = 69%`.",
+    "explanation_hi": "`(9000 + 4800) / 20000 × 100 = 69%`।",
+    "shortcut_en": "Literates = `9,000 + 4,800 = 13,800` out of `20,000` -> `13,800 / 20,000 × 100 = 69%`.",
+    "shortcut_hi": "`(9000 + 4800) / 20000 × 100 = 69%`।",
+    "formula_text": "Weighted mean (pop ratio 3:2)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Calendar",
+    "topic_name": "Same Annual Calendar Repeat Year Rule",
+    "difficulty": "moderate",
+    "question_en": "The calendar for the year `2025` will be identical (`day-to-day match across all 365 days`) to which upcoming year?",
+    "question_hi": "वर्ष `2025` का पूरा कैलेंडर आगामी किस वर्ष के कैलेंडर के हूबहू समान होगा?",
+    "options_en": [
+      "2030",
+      "2036",
+      "2031",
+      "2029"
+    ],
+    "options_hi": [
+      "2030",
+      "2036",
+      "2031",
+      "2029"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Years immediately following a leap year (`Leap + 1`, like `2025 = 2024 + 1`) repeat after **+6 years** -> `2025 + 6 = 2031` (`2025(1)+2026(1)+2027(1)+2028(2)+2029(1)+2030(1) = 7 ≡ 0 mod 7`).",
+    "explanation_hi": "लीप वर्ष के ठीक अगले वर्ष (`Leap + 1`) का कैलेंडर `6` वर्ष बाद दोहराता है => `2025 + 6 = 2031`।",
+    "shortcut_en": "Years immediately following a leap year (`Leap + 1`, like `2025 = 2024 + 1`) repeat after **+6 years** -> `2025 + 6 = 2031` (`2025(1)+2026(1",
+    "shortcut_hi": "लीप वर्ष के ठीक अगले वर्ष (`Leap + 1`) का कैलेंडर `6` वर्ष बाद दोहराता है => `2025 + 6 = 2031`।",
+    "formula_text": "Leap+1 calendar repeats +6 yrs",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Algebra",
+    "topic_name": "Sum of Squares + Linear Diophantine Check",
+    "difficulty": "moderate",
+    "question_en": "For how many pairs of positive integers `(x, y)` does `3x + 5y = 45` hold (`x >= 1, y >= 1`)?",
+    "question_hi": "धनात्मक पूर्णांकों `(x, y >= 1)` के कितने जोड़ों के लिए समीकरण `3x + 5y = 45` सत्य है?",
+    "options_en": [
+      "3 pairs",
+      "4 pairs",
+      "2 pairs (`(10, 3)` and `(5, 6)`)",
+      "1 pair"
+    ],
+    "options_hi": [
+      "3 जोड़े",
+      "4 जोड़े",
+      "2 जोड़े (`(10, 3)` और `(5, 6)`)",
+      "1 जोड़ा"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Since `5y = 45 - 3x`, `x` must be a positive multiple of `5` with `3x < 45` -> `x = 5 (y=6)` and `x = 10 (y=3)` -> `2` pairs (`x=15 gives y=0`).",
+    "explanation_hi": "`3x < 45` व `x`, `5` का गुणज होना चाहिए => `x = 5 (y=6)` व `x = 10 (y=3)` केवल 2 जोड़े।",
+    "shortcut_en": "Since `5y = 45 - 3x`, `x` must be a positive multiple of `5` with `3x < 45` -> `x = 5 (y=6)` and `x = 10 (y=3)` -> `2` pairs (`x=15 gives y=",
+    "shortcut_hi": "`3x < 45` व `x`, `5` का गुणज होना चाहिए => `x = 5 (y=6)` व `x = 10 (y=3)` केवल 2 जोड़े।",
+    "formula_text": "Positive integer Diophantine scan",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Comprehension",
+    "topic_name": "Monetary Sovereignty Fiscal Discipline Inference",
+    "difficulty": "moderate",
+    "question_en": "Passage: `\"Printing domestic currency freely without corresponding growth in real goods output merely shifts prices upward, acting as an invisible inflation tax on fixed-wage workers.\"` What key economic truth does the passage affirm?",
+    "question_hi": "गद्यांश किस प्रमुख आर्थिक सत्य की पुष्टि करता है?",
+    "options_en": [
+      "Expansion of nominal money supply unmatched by real productivity erodes fixed-income purchasing power via inflation",
+      "Printing money raises real wheat harvests automatically",
+      "Fixed-wage workers always benefit fastest from runaway inflation",
+      "Money supply has zero relationship to prices"
+    ],
+    "options_hi": [
+      "वास्तविक वस्तु उत्पादन में वृद्धि के बिना मुद्रा आपूर्ति बढ़ाने से महंगाई बढ़ती है, जो निश्चित वेतनभोगियों की क्रय शक्ति घटाती है",
+      "नोट छापने से गेहूँ बढ़ता है",
+      "वेतनभोगियों को लाभ होता है",
+      "कोई संबंध नहीं"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Quantity theory linkage between unbacked monetary expansion and real wage erosion.",
+    "explanation_hi": "उत्पादन रहित मुद्रा प्रसार से उत्पन्न मुद्रास्फीति निश्चित आय वालों पर छिपे कर की तरह भार डालती है।",
+    "shortcut_en": "Quantity theory linkage between unbacked monetary expansion and real wage erosion.",
+    "shortcut_hi": "उत्पादन रहित मुद्रा प्रसार से उत्पन्न मुद्रास्फीति निश्चित आय वालों पर छिपे कर की तरह भार डालती है।",
+    "formula_text": "Real output backs money value",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Directions",
+    "topic_name": "Cube Face Opposite Dice Unfolded Check",
+    "difficulty": "moderate",
+    "question_en": "On a standard die (`opposite faces sum to 7`), if `1` is on TOP and `2` faces YOU (`Front`) with `3` on RIGHT, what sits on the **LEFT** and **BOTTOM** faces respectively?",
+    "question_hi": "एक मानक पासे (`विपरीत फलकों का योग 7`) में यदि शीर्ष पर `1` है, तो **बाएं (`3` के विपरीत)** व **नीचे (`1` के विपरीत)** फलकों पर क्रमशः कौन से अंक होंगे?",
+    "options_en": [
+      "6 (Left) and 4 (Bottom)",
+      "4 (Left) and 6 (Bottom)",
+      "5 (Left) and 6 (Bottom)",
+      "4 (Left) and 5 (Bottom)"
+    ],
+    "options_hi": [
+      "6 व 4",
+      "4 (बाएं) और 6 (नीचे)",
+      "5 व 6",
+      "4 व 5"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Opposite to Right(`3`) is Left = `7 - 3 = 4`. Opposite to Top(`1`) is Bottom = `7 - 1 = 6`.",
+    "explanation_hi": "3 के विपरीत बायाँ = `7-3 = 4` तथा 1 के विपरीत निचला = `7-1 = 6`।",
+    "shortcut_en": "Opposite to Right(`3`) is Left = `7 - 3 = 4`. Opposite to Top(`1`) is Bottom = `7 - 1 = 6`.",
+    "shortcut_hi": "3 के विपरीत बायाँ = `7-3 = 4` तथा 1 के विपरीत निचला = `7-1 = 6`।",
+    "formula_text": "Standard die opposite sum = 7",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Counting",
+    "topic_name": "Squares in 4x4 Grid Chessboard Sum",
+    "difficulty": "moderate",
+    "question_en": "How many **TOTAL squares** (`1×1, 2×2, 3×3, 4×4`) exist on a `4 × 4` square grid?",
+    "question_hi": "एक `4 × 4` ग्रिड में कुल कितने **वर्ग (`Squares`)** मौजूद होते हैं?",
+    "options_en": [
+      "16",
+      "20",
+      "36",
+      "30"
+    ],
+    "options_hi": [
+      "16",
+      "20",
+      "36",
+      "30"
+    ],
+    "correct_option": 3,
+    "explanation_en": "`1² + 2² + 3² + 4² = 1 + 4 + 9 + 16 = 30`.",
+    "explanation_hi": "`1² + 2² + 3² + 4² = 30`।",
+    "shortcut_en": "`1² + 2² + 3² + 4² = 1 + 4 + 9 + 16 = 30`.",
+    "shortcut_hi": "`1² + 2² + 3² + 4² = 30`।",
+    "formula_text": "Sum of k² for n×n grid",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Logarithms",
+    "topic_name": "Base Change Arithmetic Power Comparison",
+    "difficulty": "moderate",
+    "question_en": "Arrange `2^30`, `3^20`, and `5^10` (`or 4^15`) in STRICTLY ASCENDING order (`smallest to largest`).",
+    "question_hi": "`2^30`, `3^20` और `5^10` को बढ़ते क्रम (छोटे से बड़े) में सजाएँ।",
+    "options_en": [
+      "2^30 < 3^20 < 5^10",
+      "3^20 < 2^30 < 5^10",
+      "5^10 < 2^30 < 3^20",
+      "5^10 < 3^20 < 2^30"
+    ],
+    "options_hi": [
+      "2^30 < 3^20 < 5^10",
+      "3^20 < 2^30 < 5^10",
+      "5^10 < 2^30 < 3^20",
+      "5^10 < 3^20 < 2^30"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Reduce exponents via GCD `10`: `(2³)^10 = 8^10`, `(3²)^10 = 9^10`, `(5)^10 = 5^10` -> `5 < 8 < 9` -> `5^10 < 2^30 < 3^20`.",
+    "explanation_hi": "घात 10 करने पर `5^10`, `8^10`, `9^10` => `5^10 < 2^30 < 3^20`।",
+    "shortcut_en": "Reduce exponents via GCD `10`: `(2³)^10 = 8^10`, `(3²)^10 = 9^10`, `(5)^10 = 5^10` -> `5 < 8 < 9` -> `5^10 < 2^30 < 3^20`.",
+    "shortcut_hi": "घात 10 करने पर `5^10`, `8^10`, `9^10` => `5^10 < 2^30 < 3^20`।",
+    "formula_text": "Common power GCD reduction",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Series",
+    "topic_name": "Sum of Missing Digits Multiplication Cryptarithm",
+    "difficulty": "moderate",
+    "question_en": "If non-zero digits `P` and `Q` (`1..9`) satisfy `PP + QQ + PQ = 126`, find the value of `P + Q`.",
+    "question_hi": "यदि शून्येतर अंकों `P` व `Q` (`1 से 9`) के लिए `PP + QQ + PQ = 126` (जैसे `22 + 77 + 27 = 126`? नहीं केवल समीकरण: `PP + QQ + PQ = 126`) सत्य है, तो `P + Q` का मान क्या होगा?",
+    "options_en": [
+      "11",
+      "9",
+      "8",
+      "10"
+    ],
+    "options_hi": [
+      "11",
+      "9",
+      "8",
+      "10"
+    ],
+    "correct_option": 1,
+    "explanation_en": "`11P + 11Q + (10P + Q) = 21P + 12Q = 126` -> divide by 3 -> `7P + 4Q = 42`. Since `P, Q` are non-zero digits (`1..9`), `7P < 42` forces `P = 2` -> `14 + 4Q = 42 -> Q = 7` -> `P + Q = 2 + 7 = 9`!",
+    "explanation_hi": "`21P + 12Q = 126 => 7P + 4Q = 42` में शून्येतर अंक रखने पर `P=2, Q=7` => `2 + 7 = 9`।",
+    "shortcut_en": "`11P + 11Q + (10P + Q) = 21P + 12Q = 126` -> divide by 3 -> `7P + 4Q = 42`. Since `P, Q` are non-zero digits (`1..9`), `7P < 42` forces `P =",
+    "shortcut_hi": "`21P + 12Q = 126 => 7P + 4Q = 42` में शून्येतर अंक रखने पर `P=2, Q=7` => `2 + 7 = 9`।",
+    "formula_text": "Place-value expansion 21P + 12Q = 126",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Syllogism Passage",
+    "topic_name": "Necessarily False Conclusion Check",
+    "difficulty": "moderate",
+    "question_en": "Passage: `\"Whenever rainfall exceeds 200 mm in a single day across hilly watersheds without forest cover, landslides disrupt highway traffic.\"` Assuming this statement is strictly TRUE, if **highway traffic is flowing smoothly today**, which conclusion follows?",
+    "question_hi": "कथन: `\"जब भी वनरहित पहाड़ी क्षेत्रों में एक दिन में 200 मिमी से अधिक वर्षा होती है, तो भूस्खलन से राजमार्ग यातायात बाधित होता है।\"` यदि आज राजमार्ग यातायात सुचारू है, तो क्या निष्कर्ष सत्य है?",
+    "options_en": [
+      "Zero rain drops fell anywhere in India today",
+      "Highways never experience landslides even in floods",
+      "Forests cause traffic jams",
+      "Either rainfall did NOT exceed 200 mm today OR the watershed has forest cover (both conditions did NOT hold simultaneously)"
+    ],
+    "options_hi": [
+      "बिल्कुल वर्षा नहीं हुई",
+      "बाढ़ में भी भूस्खलन नहीं",
+      "वन जाम लगाते हैं",
+      "या तो आज वर्षा 200 मिमी से अधिक नहीं हुई या क्षेत्र वनरहित नहीं है (दोनों शर्तें एक साथ घटित नहीं हुईं)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Contrapositive of `(P ∧ Q) -> R` is `¬R -> (¬P ∨ ¬Q)`: no traffic disruption (`¬R`) implies at least one condition (`>200mm` OR `without forest`) failed!",
+    "explanation_hi": "यदि `A और B => C`, तो `C नहीं` होने पर निश्चित रूप से `A या B` में से कम से कम एक असत्य है (Contrapositive नियम)।",
+    "shortcut_en": "Contrapositive of `(P ∧ Q) -> R` is `¬R -> (¬P ∨ ¬Q)`: no traffic disruption (`¬R`) implies at least one condition (`>200mm` OR `without for",
+    "shortcut_hi": "यदि `A और B => C`, तो `C नहीं` होने पर निश्चित रूप से `A या B` में से कम से कम एक असत्य है (Contrapositive नियम)।",
+    "formula_text": "Contrapositive: ¬R -> (¬P ∨ ¬Q)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Hard Quant",
+    "topic_name": "Remainders & Chinese Remainder Style N",
+    "difficulty": "hard",
+    "question_en": "What is the **least positive integer `N`** (`greater than 10`) which leaves remainder `3` when divided by `5`, remainder `4` when divided by `6`, and remainder `5` when divided by `7`?",
+    "question_hi": "वह **सबसे छोटा धनात्मक पूर्णांक `N`** ज्ञात करें जो `5`, `6` और `7` से भाग देने पर क्रमशः `3`, `4` और `5` शेषफल देता है?",
+    "options_en": [
+      "208",
+      "212",
+      "210",
+      "198"
+    ],
+    "options_hi": [
+      "208",
+      "212",
+      "210",
+      "198"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Notice constant negative remainder `5 - 3 = 6 - 4 = 7 - 5 = 2` -> `N = LCM(5, 6, 7) - 2 = 210 - 2 = 208`!",
+    "explanation_hi": "समान अंतर `5-3 = 6-4 = 7-5 = 2` => `N = LCM(5,6,7) - 2 = 210 - 2 = 208`।",
+    "shortcut_en": "Notice constant negative remainder `5 - 3 = 6 - 4 = 7 - 5 = 2` -> `N = LCM(5, 6, 7) - 2 = 210 - 2 = 208`!",
+    "shortcut_hi": "समान अंतर `5-3 = 6-4 = 7-5 = 2` => `N = LCM(5,6,7) - 2 = 210 - 2 = 208`।",
+    "formula_text": "LCM(divisors) - constant gap",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Hard Passage",
+    "topic_name": "AI Governance & Accountability Assumption",
+    "difficulty": "hard",
+    "question_en": "Passage: `\"Delegating judicial sentencing or medical triage entirely to opaque black-box algorithms risks automating historical prejudices encoded in training records while shielding decision-makers from constitutional due-process accountability.\"` Which policy measure MOST directly aligns with the author's concern?",
+    "question_hi": "गद्यांश में उठाई गई मुख्य चिंता के अनुरूप कौन सा नीतिगत कदम सर्वाधिक संगत है?",
+    "options_en": [
+      "Deleting all hospital patient records to avoid bias",
+      "Requiring algorithmic explainability, bias audits, and human-in-the-loop legal accountability before high-stakes deployment",
+      "Replacing constitutional judges completely with closed proprietary software",
+      "Prohibiting every scientific computer worldwide"
+    ],
+    "options_hi": [
+      "अस्पताल रिकॉर्ड मिटाना",
+      "उच्च-जोखिम निर्णयों में एल्गोरिदम की व्याख्यात्मकता (Explainability), पूर्वाग्रह ऑडिट और मानवीय कानूनी जवाबदेही अनिवार्य करना",
+      "न्यायाधीश हटाना",
+      "सभी कंप्यूटर बंद करना"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Addresses BOTH `\"opaque black-box\"` (explainability/audits) and `\"shielding from accountability\"` (human-in-the-loop oversight).",
+    "explanation_hi": "यह अपारदर्शिता (Explainability) व उत्तरदायित्व (Human accountability) दोनों चिंताओं का सीधा समाधान देता है।",
+    "shortcut_en": "Addresses BOTH `\"opaque black-box\"` (explainability/audits) and `\"shielding from accountability\"` (human-in-the-loop oversight).",
+    "shortcut_hi": "यह अपारदर्शिता (Explainability) व उत्तरदायित्व (Human accountability) दोनों चिंताओं का सीधा समाधान देता है।",
+    "formula_text": "Targets opacity + accountability",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Hard Permutations",
+    "topic_name": "Integer Solutions x+y+z=12 Non-Negative vs Positive",
+    "difficulty": "hard",
+    "question_en": "How many **POSITIVE integer** triplets `(x, y, z >= 1)` satisfy `x + y + z = 10` (`Stars and Bars`)?",
+    "question_hi": "समीकरण `x + y + z = 10` को संतुष्ट करने वाले **धनात्मक पूर्णांक (`x, y, z >= 1`)** त्रिकों `(x, y, z)` की कुल संख्या कितनी है?",
+    "options_en": [
+      "66",
+      "45",
+      "28",
+      "36"
+    ],
+    "options_hi": [
+      "66",
+      "45",
+      "28",
+      "36"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Positive solutions to `x + y + z = n` = `C(n - 1, k - 1) = C(10 - 1, 3 - 1) = C(9, 2) = (9 × 8) / 2 = 36` (`if non-negative >=0 allowed, C(12, 2) = 66`).",
+    "explanation_hi": "धनात्मक हल हेतु `C(n-1, r-1) = C(9, 2) = 36` (`यदि 0 मान्य होता तो C(12,2)=66 होता`)।",
+    "shortcut_en": "Positive solutions to `x + y + z = n` = `C(n - 1, k - 1) = C(10 - 1, 3 - 1) = C(9, 2) = (9 × 8) / 2 = 36` (`if non-negative >=0 allowed, C(1",
+    "shortcut_hi": "धनात्मक हल हेतु `C(n-1, r-1) = C(9, 2) = 36` (`यदि 0 मान्य होता तो C(12,2)=66 होता`)।",
+    "formula_text": "C(n-1, k-1) = C(9, 2)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Hard Geometry",
+    "topic_name": "Sphere Melted Into Cylindrical Wire",
+    "difficulty": "hard",
+    "question_en": "A solid sphere of radius `6 cm` is melted and drawn into a uniform cylindrical wire of diameter `0.4 cm` (`radius = 0.2 cm`). Find the **length of the wire** in meters.",
+    "question_hi": "`6 सेमी` त्रिज्या वाले एक ठोस गोले को पिघलाकर `0.4 सेमी` व्यास (`त्रिज्या = 0.2 सेमी`) का समान बेलनाकार तार बनाया गया है। तार की लंबाई **मीटर** में कितनी होगी?",
+    "options_en": [
+      "72 meters",
+      "7.2 meters",
+      "3.6 meters",
+      "14.4 meters"
+    ],
+    "options_hi": [
+      "72 मीटर",
+      "7.2 मीटर",
+      "3.6 मीटर",
+      "14.4 मीटर"
+    ],
+    "correct_option": 0,
+    "explanation_en": "`(4/3)π(6³) = π(0.2)² × L` ⇒ `288 = 0.04L` ⇒ `L = 7,200 cm = 72 meters`.",
+    "explanation_hi": "`(4/3)π(6³) = π(0.2)²L => 288 = 0.04 L => L = 7,200 सेमी = 72 मीटर`।",
+    "shortcut_en": "`(4/3)π(6³) = π(0.2)² × L` ⇒ `288 = 0.04L` ⇒ `L = 7,200 cm = 72 meters`.",
+    "shortcut_hi": "`(4/3)π(6³) = π(0.2)²L => 288 = 0.04 L => L = 7,200 सेमी = 72 मीटर`।",
+    "formula_text": "Convert cm -> m accurately (÷100)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Hard Logic",
+    "topic_name": "Minimum Worst-Case Pigeonhole Socks Draw",
+    "difficulty": "hard",
+    "question_en": "A drawer contains in the dark: `10` Red socks, `8` Blue socks, and `6` Green socks. What is the MINIMUM number of socks you must pull out blindly to **GUARANTEE** getting **at least ONE matching pair of the SAME colour** (`any colour`) AND how many to guarantee at least one **RED** pair?",
+    "question_hi": "अंधेरे दराज में `10` लाल, `8` नीले व `6` हरे मोजे हैं। (i) **किसी भी एक ही रंग का एक जोड़ा** सुनिश्चित करने हेतु व (ii) **एक लाल रंग का जोड़ा** सुनिश्चित करने हेतु न्यूनतम कितने मोजे निकालने होंगे?",
+    "options_en": [
+      "3 socks and 12 socks",
+      "4 socks (any matching pair); 16 socks (guaranteed RED pair)",
+      "5 socks and 14 socks",
+      "4 socks and 12 socks"
+    ],
+    "options_hi": [
+      "3 और 12",
+      "4 मोजे (कोई भी समान जोड़ा); 16 मोजे (सुनिश्चित लाल जोड़ा)",
+      "5 और 14",
+      "4 और 12"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Pigeonhole Principle: Any matching pair across 3 colours = `3 + 1 = 4` socks. Worst-case RED pair: pick ALL non-red (`8 Blue + 6 Green = 14`) first + `2` Red = `16` socks!",
+    "explanation_hi": "पिजनहोल सिद्धांत: किसी भी जोड़े हेतु `3 + 1 = 4`; लाल जोड़े हेतु गैर-लाल `(8+6=14) + 2 = 16`।",
+    "shortcut_en": "Pigeonhole Principle: Any matching pair across 3 colours = `3 + 1 = 4` socks. Worst-case RED pair: pick ALL non-red (`8 Blue + 6 Green = 14`",
+    "shortcut_hi": "पिजनहोल सिद्धांत: किसी भी जोड़े हेतु `3 + 1 = 4`; लाल जोड़े हेतु गैर-लाल `(8+6=14) + 2 = 16`।",
+    "formula_text": "Pigeonhole worst-case bound",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Hard Clocks",
+    "topic_name": "Faulty Clock Fast Slow Overlap Interval",
+    "difficulty": "hard",
+    "question_en": "In a normal analog clock, the hands coincide every `65 5/11` minutes (`720/11 min`). If a faulty clock's hands coincide every `64` minutes, how much does the clock GAIN or LOSE in `24` hours?",
+    "question_hi": "एक सामान्य घड़ी में सुइयाँ `65 5/11` मिनट बाद मिलती हैं। यदि एक दोषपूर्ण घड़ी की सुइयाँ हर `64` मिनट में मिलती हैं, तो वह `24` घंटे में कितना समय तेज (Gain) या सुस्त (Lose) होगी?",
+    "options_en": [
+      "Loses `32 8/11` minutes",
+      "Gains `16 4/11` minutes",
+      "Gains `32 8/11` minutes in 24 hours",
+      "Loses `24` minutes"
+    ],
+    "options_hi": [
+      "32 8/11 सुस्त",
+      "16 4/11 तेज",
+      "`24` घंटे में `32 8/11` मिनट तेज (Gain)",
+      "24 मिनट सुस्त"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Since it coincides EARLIER (`64 < 65 5/11`), it runs FAST (gains). In `64` min of faulty clock, true time elapsed gain = `720/11 - 64 = 16/11` min. Over `24×60 = 1440` min -> `1440 × (16/11) / 64 = 360 / 11 = 32 8/11` minutes!",
+    "explanation_hi": "कम समय (`64 < 65 5/11`) में मिलने से घड़ी तेज है; लाभ = `[(720/11 - 64)/64] × 1440 = 360/11 = 32 8/11` मिनट।",
+    "shortcut_en": "Since it coincides EARLIER (`64 < 65 5/11`), it runs FAST (gains). In `64` min of faulty clock, true time elapsed gain = `720/11 - 64 = 16/1",
+    "shortcut_hi": "कम समय (`64 < 65 5/11`) में मिलने से घड़ी तेज है; लाभ = `[(720/11 - 64)/64] × 1440 = 360/11 = 32 8/11` मिनट।",
+    "formula_text": "Gain/hr × 24 = ((720/11 - 64)/64)×1440",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Hard Statements",
+    "topic_name": "Three Statements Necessary Condition Check",
+    "difficulty": "hard",
+    "question_en": "Passage: `\"All honest public officials publish assets annually. Some officials are neither honest nor published. No corrupt official publishes assets transparently.\"` Which statement MUST be FALSE if the premises hold?",
+    "question_hi": "कथन: `\"सभी ईमानदार लोक सेवक वार्षिक संपत्ति घोषित करते हैं। कोई भी भ्रष्ट अधिकारी पारदर्शी रूप से संपत्ति घोषित नहीं करता।\"` कौन सा कथन निश्चित रूप से **असत्य** है?",
+    "options_en": [
+      "An official who publishes assets is always honest",
+      "Some honest officials work in finance",
+      "Not everyone publishing assets is corrupt",
+      "A corrupt official who is ALSO honest exists (`or: Some honest officials are corrupt`)"
+    ],
+    "options_hi": [
+      "संपत्ति घोषित करने वाला सदा ईमानदार",
+      "कुछ ईमानदार वित्त में हैं",
+      "हर घोषित करने वाला भ्रष्ट नहीं",
+      "कोई भ्रष्ट अधिकारी ईमानदार भी हो सकता है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Every honest official publishes (`H ⊂ P`) while NO corrupt official publishes (`C ∩ P = ∅`) -> Honest and Corrupt are strictly disjoint (`H ∩ C = ∅`), making any overlap impossible!",
+    "explanation_hi": "सभी ईमानदार संपत्ति घोषित करते हैं और कोई भी भ्रष्ट घोषित नहीं करता => कोई भी व्यक्ति एक साथ ईमानदार और भ्रष्ट नहीं हो सकता।",
+    "shortcut_en": "Every honest official publishes (`H ⊂ P`) while NO corrupt official publishes (`C ∩ P = ∅`) -> Honest and Corrupt are strictly disjoint (`H ",
+    "shortcut_hi": "सभी ईमानदार संपत्ति घोषित करते हैं और कोई भी भ्रष्ट घोषित नहीं करता => कोई भी व्यक्ति एक साथ ईमानदार और भ्रष्ट नहीं हो सकता।",
+    "formula_text": "Disjoint H⊂P & C∩P=∅ => H∩C=∅",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Hard Probability",
+    "topic_name": "Biased Die or Two Coins Given Condition",
+    "difficulty": "hard",
+    "question_en": "Two fair six-sided dice are rolled simultaneously. Given that the **SUM is `8`**, what is the conditional probability that **BOTH dice show the SAME number** (`a doublet`)?",
+    "question_hi": "दो निष्पक्ष पासे एक साथ फेंके जाते हैं। यह ज्ञात होने पर कि **योग `8` है**, **दोनों पासों पर समान अंक (`Doublet`)** आने की सप्रतिबंध प्रायिकता क्या होगी?",
+    "options_en": [
+      "1/6",
+      "1/5",
+      "1/36",
+      "2/5"
+    ],
+    "options_hi": [
+      "1/6",
+      "1/5",
+      "1/36",
+      "2/5"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Outcomes summing to `8` = `{(2,6), (3,5), (4,4), (5,3), (6,2)}` (`5` equally likely outcomes). Only `(4,4)` is a doublet -> `1/5`.",
+    "explanation_hi": "योग 8 वाले कुल 5 परिणाम `{(2,6),(3,5),(4,4),(5,3),(6,2)}` में से केवल `(4,4)` समान युग्म है => `1/5`।",
+    "shortcut_en": "Outcomes summing to `8` = `{(2,6), (3,5), (4,4), (5,3), (6,2)}` (`5` equally likely outcomes). Only `(4,4)` is a doublet -> `1/5`.",
+    "shortcut_hi": "योग 8 वाले कुल 5 परिणाम `{(2,6),(3,5),(4,4),(5,3),(6,2)}` में से केवल `(4,4)` समान युग्म है => `1/5`।",
+    "formula_text": "Restricted sample space = 5 outcomes",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Hard Number Theory",
+    "topic_name": "Count Twin Squares Difference Odd Check",
+    "difficulty": "hard",
+    "question_en": "Find the greatest integer that ALWAYS divides `n(n² - 1)` for EVERY integer `n >= 2`.",
+    "question_hi": "प्रत्येक पूर्णांक `n >= 2` के लिए व्यंजक `n(n² - 1)` को सदैव विभाजित करने वाला सबसे बड़ा पूर्णांक कौन सा है?",
+    "options_en": [
+      "6",
+      "12",
+      "24",
+      "2"
+    ],
+    "options_hi": [
+      "6",
+      "12",
+      "24",
+      "2"
+    ],
+    "correct_option": 0,
+    "explanation_en": "`n(n² - 1) = (n - 1)n(n + 1)`, the product of three consecutive integers, which is ALWAYS divisible by `3! = 6` (`check n=2 -> 2×3 = 6`, so nothing larger than 6 works for all `n`).",
+    "explanation_hi": "`n(n² - 1) = (n-1)n(n+1)` तीन क्रमागत पूर्णांकों का गुणनफल है जो सदैव `3! = 6` से विभाज्य होता है (`n=2` पर मान `6`)।",
+    "shortcut_en": "`n(n² - 1) = (n - 1)n(n + 1)`, the product of three consecutive integers, which is ALWAYS divisible by `3! = 6` (`check n=2 -> 2×3 = 6`, so ",
+    "shortcut_hi": "`n(n² - 1) = (n-1)n(n+1)` तीन क्रमागत पूर्णांकों का गुणनफल है जो सदैव `3! = 6` से विभाज्य होता है (`n=2` पर मान `6`)।",
+    "formula_text": "Product of k consecutive ints div by k!",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  },
+  {
+    "section": "CSAT Aptitude",
+    "subject_name": "CSAT Comprehension, Quant & Data Reasoning",
+    "chapter_name": "CSAT Hard Data Case",
+    "topic_name": "Mixture Ratio Milk-Water Double Transfer",
+    "difficulty": "hard",
+    "question_en": "Vessel A contains Milk & Water in ratio `4 : 1`; Vessel B contains Milk & Water in ratio `3 : 2`. In what ratio should liquids from A and B be mixed to obtain a new mixture containing `70%` Milk (`7 : 3`)?",
+    "question_hi": "बर्तन A में दूध व पानी `4 : 1` (`80%`) और बर्तन B में `3 : 2` (`60%`) है। दोनों को किस अनुपात में मिलाएँ ताकि नए मिश्रण में `70%` दूध हो?",
+    "options_en": [
+      "2 : 1",
+      "3 : 2",
+      "1 : 2",
+      "1 : 1"
+    ],
+    "options_hi": [
+      "2 : 1",
+      "3 : 2",
+      "1 : 2",
+      "1 : 1"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Alligation on Milk %: Vessel A = `80%`, Vessel B = `60%`, Mean = `70%` -> `(70 - 60) : (80 - 70) = 10 : 10 = 1 : 1`.",
+    "explanation_hi": "पृथ्थीकरण (Alligation): `|70-60| : |80-70| = 10 : 10 = 1 : 1`।",
+    "shortcut_en": "Alligation on Milk %: Vessel A = `80%`, Vessel B = `60%`, Mean = `70%` -> `(70 - 60) : (80 - 70) = 10 : 10 = 1 : 1`.",
+    "shortcut_hi": "पृथ्थीकरण (Alligation): `|70-60| : |80-70| = 10 : 10 = 1 : 1`।",
+    "formula_text": "Alligation on 80% & 60% -> 70%",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cse-prelims",
+      "uppsc-pcs",
+      "upsssc-pet"
+    ]
+  }
+]
