@@ -1,0 +1,1702 @@
+[
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — Cost Accounting",
+    "topic_name": "Prime Cost Definition",
+    "difficulty": "easy",
+    "question_en": "In a Cost Sheet, what three direct cost elements sum up to form Prime Cost?",
+    "question_hi": "लागत पत्र (Cost Sheet) में कौन-से तीन प्रत्यक्ष लागत तत्व जुड़कर मूल लागत (Prime Cost) बनाते हैं?",
+    "options_en": [
+      "Factory Overheads + Office Overheads",
+      "Fixed Cost + Selling Overheads",
+      "Direct Material + Direct Labour + Direct Expenses",
+      "Direct Material + Depreciation only"
+    ],
+    "options_hi": [
+      "कारखाना उपरिब्यय + कार्यालय उपरिब्यय",
+      "स्थायी + विक्रय व्यय",
+      "प्रत्यक्ष सामग्री + प्रत्यक्ष श्रम + प्रत्यक्ष व्यय",
+      "केवल सामग्री + मूल्यह्रास"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Prime Cost = all direct costs; adding Factory/Works Overheads yields Works/Factory Cost.",
+    "explanation_hi": "सभी प्रत्यक्ष लागतों (सामग्री + श्रम + व्यय) का योग मूल लागत (Prime Cost) कहलाता है।",
+    "shortcut_en": "Prime Cost = all direct costs; adding Factory/Works Overheads yields Works/Factory Cost.",
+    "shortcut_hi": "सभी प्रत्यक्ष लागतों (सामग्री + श्रम + व्यय) का योग मूल लागत (Prime Cost) कहलाता है।",
+    "formula_text": "Prime Cost = Direct (Material + Labour + Expenses)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — Cost Accounting",
+    "topic_name": "Fixed vs Variable Cost Behavior",
+    "difficulty": "easy",
+    "question_en": "Within the relevant production range, how do Total Fixed Cost and Fixed Cost PER UNIT behave as output volume increases?",
+    "question_hi": "उत्पादन की प्रासंगिक सीमा के भीतर उत्पादन मात्रा बढ़ने पर कुल स्थायी लागत (Total Fixed Cost) और प्रति-इकाई स्थायी लागत कैसे बदलती हैं?",
+    "options_en": [
+      "Total Fixed Cost remains constant; Fixed Cost PER UNIT decreases",
+      "Both Total and Per-Unit Fixed Cost stay constant",
+      "Total Fixed Cost increases proportionally while Per-Unit stays flat",
+      "Both increase with output"
+    ],
+    "options_hi": [
+      "कुल स्थायी लागत स्थिर रहती है; प्रति-इकाई स्थायी लागत घटती जाती है",
+      "दोनों स्थिर रहती हैं",
+      "कुल बढ़ती है, प्रति-इकाई स्थिर",
+      "दोनों बढ़ती हैं"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Spreading unchanged fixed rent/salaries over more units lowers per-unit fixed cost (economies of scale), while Variable Cost stays constant per unit.",
+    "explanation_hi": "अधिक इकाइयों के उत्पादन से स्थिर किराया/वेतन अधिक इकाइयों में बंटता है, अतः प्रति-इकाई स्थायी लागत कम होती है (जबकि परिवर्ती लागत प्रति-इकाई स्थिर रहती है)।",
+    "shortcut_en": "Spreading unchanged fixed rent/salaries over more units lowers per-unit fixed cost (economies of scale), while Variable Cost stays constant ",
+    "shortcut_hi": "अधिक इकाइयों के उत्पादन से स्थिर किराया/वेतन अधिक इकाइयों में बंटता है, अतः प्रति-इकाई स्थायी लागत कम होती है (जबकि परिवर्ती लागत प्रति-इकाई",
+    "formula_text": "Fixed: Total constant, Per-unit falls | Variable: Per-unit constant, Total rises",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — Cost Accounting",
+    "topic_name": "LIFO vs FIFO Inflation Effect",
+    "difficulty": "easy",
+    "question_en": "During a period of rising material prices (inflation), which inventory pricing method charges the MOST RECENT higher costs to production, resulting in lower closing stock valuation?",
+    "question_hi": "सामग्री की कीमतों में वृद्धि (मुद्रास्फीति) के दौरान कौन-सी इन्वेंट्री मूल्यांकन विधि उत्पादन में नवीनतम उच्च कीमतें लगाती है जिससे अंतिम स्टॉक का मूल्य कम दिखता है?",
+    "options_en": [
+      "FIFO (First-In, First-Out)",
+      "LIFO (Last-In, First-Out)",
+      "Highest-In, First-Out (HIFO)",
+      "Standard Replacement Price"
+    ],
+    "options_hi": [
+      "FIFO (फर्स्ट-इन, फर्स्ट-आउट)",
+      "LIFO (लास्ट-इन, फर्स्ट-आउट)",
+      "HIFO",
+      "मानक प्रतिस्थापन मूल्य"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Under inflation, FIFO leaves high recent costs in Closing Stock (higher profit); LIFO issues recent high prices to COGS (lower closing stock).",
+    "explanation_hi": "महंगाई में LIFO सबसे नई ऊँची लागत को निर्गमन में दिखाता है जिससे बचा अंतिम स्टॉक पुरानी कम लागत पर रहता है।",
+    "shortcut_en": "Under inflation, FIFO leaves high recent costs in Closing Stock (higher profit); LIFO issues recent high prices to COGS (lower closing stock",
+    "shortcut_hi": "महंगाई में LIFO सबसे नई ऊँची लागत को निर्गमन में दिखाता है जिससे बचा अंतिम स्टॉक पुरानी कम लागत पर रहता है।",
+    "formula_text": "Inflation: FIFO -> High Ending Stock | LIFO -> Low Ending Stock",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — Financial Markets",
+    "topic_name": "SEBI Establishment & Role",
+    "difficulty": "easy",
+    "question_en": "In which year was SEBI (Securities and Exchange Board of India) granted statutory regulatory powers via the SEBI Act?",
+    "question_hi": "सेबी अधिनियम द्वारा भारतीय प्रतिभूति और विनिमय बोर्ड (SEBI) को किस वर्ष वैधानिक नियामक शक्तियाँ प्रदान की गईं?",
+    "options_en": [
+      "1982",
+      "1999",
+      "1935",
+      "1992 (established non-statutorily in 1988, statutory Act in 1992)"
+    ],
+    "options_hi": [
+      "1982",
+      "1999",
+      "1935",
+      "1992 (1988 में गैर-वैधानिक स्थापना, 1992 में वैधानिक अधिनियम)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "SEBI was initially constituted in April 1988 and received statutory status on 30 Jan 1992 to protect investors and regulate securities markets.",
+    "explanation_hi": "SEBI की स्थापना 1988 में हुई तथा 1992 के सेबी अधिनियम द्वारा इसे वैधानिक दर्जा मिला।",
+    "shortcut_en": "SEBI was initially constituted in April 1988 and received statutory status on 30 Jan 1992 to protect investors and regulate securities marke",
+    "shortcut_hi": "SEBI की स्थापना 1988 में हुई तथा 1992 के सेबी अधिनियम द्वारा इसे वैधानिक दर्जा मिला।",
+    "formula_text": "SEBI: 1988 setup -> 1992 Statutory Act",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — Financial Markets",
+    "topic_name": "Primary vs Secondary Market",
+    "difficulty": "easy",
+    "question_en": "When a company raises fresh long-term equity capital directly from investors for the first time via an IPO (Initial Public Offering), which segment of the capital market operates?",
+    "question_hi": "जब कोई कंपनी पहली बार IPO (प्रारंभिक सार्वजनिक निर्गम) के माध्यम से निवेशकों से सीधे नई पूंजी जुटाती है, तो पूंजी बाजार का कौन-सा खंड कार्य करता है?",
+    "options_en": [
+      "Secondary Market (Stock Exchange)",
+      "Money Market",
+      "Primary Market (New Issue Market)",
+      "Foreign Exchange Spot Market"
+    ],
+    "options_hi": [
+      "द्वितीयक बाजार",
+      "मुद्रा बाजार",
+      "प्राथमिक बाजार (Primary / New Issue Market)",
+      "विदेशी मुद्रा बाजार"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Primary Market issues new securities directly from company to investors; Secondary Market (NSE/BSE) provides liquidity trading existing shares between investors.",
+    "explanation_hi": "IPO से नई पूंजी जुटाना प्राथमिक बाजार में होता है; जबकि निवेशकों के बीच पुराने शेयरों का क्रय-विक्रय द्वितीयक बाजार (NSE/BSE) में होता है।",
+    "shortcut_en": "Primary Market issues new securities directly from company to investors; Secondary Market (NSE/BSE) provides liquidity trading existing shar",
+    "shortcut_hi": "IPO से नई पूंजी जुटाना प्राथमिक बाजार में होता है; जबकि निवेशकों के बीच पुराने शेयरों का क्रय-विक्रय द्वितीयक बाजार (NSE/BSE) में होता है।",
+    "formula_text": "IPO = Primary Market | NSE/BSE trading = Secondary Market",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — Financial Markets",
+    "topic_name": "Money Market T-Bills & Call Money",
+    "difficulty": "easy",
+    "question_en": "What is the maximum original maturity tenure of Money Market instruments (like Treasury Bills, Commercial Paper, and Certificates of Deposit)?",
+    "question_hi": "मुद्रा बाजार (Money Market) प्रपत्रों (जैसे ट्रेजरी बिल, वाणिज्यिक पत्र, जमा प्रमाणपत्र) की अधिकतम मूल परिपक्वता अवधि क्या होती है?",
+    "options_en": [
+      "5 to 10 years",
+      "Up to 1 year (364 days)",
+      "Minimum 3 years",
+      "20 to 30 years"
+    ],
+    "options_hi": [
+      "5 से 10 वर्ष",
+      "1 वर्ष (364 दिन) तक",
+      "न्यूनतम 3 वर्ष",
+      "20 से 30 वर्ष"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Money market deals in short-term debt <= 1 year; Capital market deals in medium/long-term debt & equity > 1 year.",
+    "explanation_hi": "मुद्रा बाजार 1 वर्ष तक की अल्पकालिक निधि के लिए जबकि पूंजी बाजार 1 वर्ष से अधिक की दीर्घकालिक पूंजी के लिए होता है।",
+    "shortcut_en": "Money market deals in short-term debt <= 1 year; Capital market deals in medium/long-term debt & equity > 1 year.",
+    "shortcut_hi": "मुद्रा बाजार 1 वर्ष तक की अल्पकालिक निधि के लिए जबकि पूंजी बाजार 1 वर्ष से अधिक की दीर्घकालिक पूंजी के लिए होता है।",
+    "formula_text": "Money Market <= 1 year | Capital Market > 1 year",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — Business Law",
+    "topic_name": "Indian Contract Act Essentials",
+    "difficulty": "easy",
+    "question_en": "Under Section 2(h) of the Indian Contract Act, 1872, what is the concise definition of a Contract?",
+    "question_hi": "भारतीय संविदा अधिनियम 1872 की धारा 2(h) के अंतर्गत संविदा (Contract) की संक्षिप्त परिभाषा क्या है?",
+    "options_en": [
+      "Any informal social dinner invitation",
+      "A gratuitous promise without consideration always",
+      "An illegal wagering agreement",
+      "An agreement enforceable by law"
+    ],
+    "options_hi": [
+      "कोई भी सामाजिक निमंत्रण",
+      "बिना प्रतिफल का वचन",
+      "सट्टेबाजी का करार",
+      "विधि द्वारा प्रवर्तनीय करार (An agreement enforceable by law)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Offer + Acceptance = Promise/Agreement (Sec 2(e)); Agreement + Legal Enforceability = Contract (Sec 2(h)).",
+    "explanation_hi": "विधि द्वारा प्रवर्तनीय प्रत्येक करार एक संविदा (Contract) कहलाता है (प्रस्ताव + स्वीकृति + वैध प्रवर्तनीयता)।",
+    "shortcut_en": "Offer + Acceptance = Promise/Agreement (Sec 2(e)); Agreement + Legal Enforceability = Contract (Sec 2(h)).",
+    "shortcut_hi": "विधि द्वारा प्रवर्तनीय प्रत्येक करार एक संविदा (Contract) कहलाता है (प्रस्ताव + स्वीकृति + वैध प्रवर्तनीयता)।",
+    "formula_text": "Contract = Agreement + Enforceability by Law (Sec 2(h))",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — Business Law",
+    "topic_name": "Bailment vs Pledge Parties",
+    "difficulty": "easy",
+    "question_en": "When goods are delivered as security for repayment of a loan or performance of a promise under Section 172 of the Indian Contract Act, what is that special bailment called?",
+    "question_hi": "भारतीय संविदा अधिनियम की धारा 172 के अंतर्गत जब ऋण के भुगतान या वचन के निष्पादन की प्रतिभूति के रूप में माल सुपुर्द किया जाता है, तो इस विशेष उपनिधान को क्या कहते हैं?",
+    "options_en": [
+      "Pledge (Pawn) — between Pawnor and Pawnee",
+      "Indemnity",
+      "Agency",
+      "Quasi-Contract"
+    ],
+    "options_hi": [
+      "गिरवी / आड़ (Pledge) — गिरवीकर्ता व गिरवीग्राही के बीच",
+      "क्षतिपूर्ति",
+      "अभिकरण",
+      "अर्ध-संविदा"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Bailment for security of a debt = Pledge (Pawnor = pledger, Pawnee = pledgee).",
+    "explanation_hi": "ऋण की जमानत के रूप में चल संपत्ति सौंपना गिरवी (Pledge) कहलाता है।",
+    "shortcut_en": "Bailment for security of a debt = Pledge (Pawnor = pledger, Pawnee = pledgee).",
+    "shortcut_hi": "ऋण की जमानत के रूप में चल संपत्ति सौंपना गिरवी (Pledge) कहलाता है।",
+    "formula_text": "Bailment as debt security = Pledge (Sec 172)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — Business Law",
+    "topic_name": "Negotiable Instruments Crossing",
+    "difficulty": "easy",
+    "question_en": "Under the Negotiable Instruments Act, 1881, what is the effect of drawing two parallel transverse lines across the face of a cheque (\"General Crossing\")?",
+    "question_hi": "परक्राम्य लिखत अधिनियम 1881 के अंतर्गत चेक के मुख पृष्ठ पर दो समानांतर तिरछी रेखाएं खींचने (\"सामान्य रेखांकन\") का क्या प्रभाव होता है?",
+    "options_en": [
+      "The cheque immediately becomes void and dishonoured",
+      "Cash payment across the bank counter is prohibited; proceeds can ONLY be collected through a bank account",
+      "Only SBI branches can encash it in cash",
+      "The cheque becomes payable to bearer in cash at any ATM"
+    ],
+    "options_hi": [
+      "चेक रद्द हो जाता है",
+      "बैंक काउंटर पर नकद भुगतान वर्जित हो जाता है; राशि केवल बैंक खाते के माध्यम से ही जमा हो सकती है",
+      "केवल SBI में नकद",
+      "किसी भी ATM पर नकद"
+    ],
+    "correct_option": 1,
+    "explanation_en": "General crossing increases security by creating a bank-account audit trail for funds.",
+    "explanation_hi": "रेखांकित चेक का भुगतान काउंटर पर नकद नहीं हो सकता, वह केवल खाते (Account) में ही जमा होता है।",
+    "shortcut_en": "General crossing increases security by creating a bank-account audit trail for funds.",
+    "shortcut_hi": "रेखांकित चेक का भुगतान काउंटर पर नकद नहीं हो सकता, वह केवल खाते (Account) में ही जमा होता है।",
+    "formula_text": "Crossed Cheque -> Account collection only (no counter cash)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — GST & Indirect Tax",
+    "topic_name": "GST Constitutional & Council",
+    "difficulty": "easy",
+    "question_en": "Under which Constitutional Amendment Act was India unified Goods and Services Tax (GST) introduced from 1 July 2017?",
+    "question_hi": "भारत में 1 जुलाई 2017 से एकीकृत वस्तु एवं सेवा कर (GST) किस संवैधानिक संशोधन अधिनियम के अंतर्गत लागू किया गया?",
+    "options_en": [
+      "100th Constitutional Amendment Act",
+      "86th Constitutional Amendment Act",
+      "103rd Constitutional Amendment Act",
+      "101st Constitutional Amendment Act"
+    ],
+    "options_hi": [
+      "100वाँ संशोधन",
+      "86वाँ संशोधन",
+      "103वाँ संशोधन",
+      "101वाँ संवैधानिक संशोधन अधिनियम"
+    ],
+    "correct_option": 3,
+    "explanation_en": "101st Amendment (2016) added Article 246A (concurrent GST power) and Article 279A (GST Council chaired by Union Finance Minister).",
+    "explanation_hi": "101वें संवैधानिक संशोधन द्वारा अनुच्छेद 246A व 279A (GST परिषद) जोड़कर 1 जुलाई 2017 को GST लागू किया गया।",
+    "shortcut_en": "101st Amendment (2016) added Article 246A (concurrent GST power) and Article 279A (GST Council chaired by Union Finance Minister).",
+    "shortcut_hi": "101वें संवैधानिक संशोधन द्वारा अनुच्छेद 246A व 279A (GST परिषद) जोड़कर 1 जुलाई 2017 को GST लागू किया गया।",
+    "formula_text": "GST = 101st Amendment (1 July 2017) | GST Council = Art 279A",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — GST & Indirect Tax",
+    "topic_name": "CGST+SGST vs IGST Supply",
+    "difficulty": "easy",
+    "question_en": "When a supplier in Lucknow (Uttar Pradesh) sells goods to a buyer in Kanpur (Uttar Pradesh), which GST components apply?",
+    "question_hi": "जब लखनऊ (उत्तर प्रदेश) का कोई आपूर्तिकर्ता कानपुर (उत्तर प्रदेश) के क्रेता को माल बेचता है, तो कौन-से GST घटक लागू होते हैं?",
+    "options_en": [
+      "CGST + SGST (Intra-State supply)",
+      "IGST only",
+      "UTGST only",
+      "Custom Duty + IGST"
+    ],
+    "options_hi": [
+      "CGST + SGST (राज्य के भीतर आपूर्ति)",
+      "केवल IGST",
+      "केवल UTGST",
+      "सीमा शुल्क"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Intra-state supply (same state) attracts equal CGST + SGST; Inter-state supply (e.g., UP to Maharashtra) attracts IGST.",
+    "explanation_hi": "एक ही राज्य के भीतर आपूर्ति पर CGST और SGST बराबर लगते हैं; दो राज्यों के बीच आपूर्ति पर IGST लगता है।",
+    "shortcut_en": "Intra-state supply (same state) attracts equal CGST + SGST; Inter-state supply (e.g., UP to Maharashtra) attracts IGST.",
+    "shortcut_hi": "एक ही राज्य के भीतर आपूर्ति पर CGST और SGST बराबर लगते हैं; दो राज्यों के बीच आपूर्ति पर IGST लगता है।",
+    "formula_text": "Same State = CGST + SGST | Inter-State = IGST",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — Banking & Insurance",
+    "topic_name": "RBI Repo vs Reverse Repo",
+    "difficulty": "easy",
+    "question_en": "At what policy interest rate does the Reserve Bank of India lend short-term liquidity to commercial banks against approved government securities?",
+    "question_hi": "भारतीय रिजर्व बैंक किस नीतिगत ब्याज दर पर वाणिज्यिक बैंकों को अनुमोदित सरकारी प्रतिभूतियों के बदले अल्पकालिक तरलता उधार देता है?",
+    "options_en": [
+      "Reverse Repo Rate",
+      "Repo Rate",
+      "Cash Reserve Ratio (CRR)",
+      "Statutory Liquidity Ratio (SLR)"
+    ],
+    "options_hi": [
+      "रिवर्स रेपो दर",
+      "रेपो दर (Repo Rate)",
+      "CRR",
+      "SLR"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Repo = Repurchase Option rate at which RBI injects liquidity (banks borrow); SDF/Reverse Repo absorbs surplus liquidity from banks.",
+    "explanation_hi": "रेपो दर वह दर है जिस पर वाणिज्यिक बैंक प्रतिभूतियां रखकर RBI से अल्पकालिक ऋण लेते हैं।",
+    "shortcut_en": "Repo = Repurchase Option rate at which RBI injects liquidity (banks borrow); SDF/Reverse Repo absorbs surplus liquidity from banks.",
+    "shortcut_hi": "रेपो दर वह दर है जिस पर वाणिज्यिक बैंक प्रतिभूतियां रखकर RBI से अल्पकालिक ऋण लेते हैं।",
+    "formula_text": "RBI lends to banks = Repo Rate",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — Banking & Insurance",
+    "topic_name": "Insurance Utmost Good Faith",
+    "difficulty": "easy",
+    "question_en": "Which foundational legal principle of Insurance contracts requires both proposer and insurer to truthfully disclose ALL material facts (Uberrimae Fidei)?",
+    "question_hi": "बीमा अनुबंधों का कौन-सा आधारभूत कानूनी सिद्धांत प्रस्तावक और बीमाकर्ता दोनों से सभी महत्वपूर्ण तथ्यों को सत्यतापूर्वक प्रकट करने की अपेक्षा करता है?",
+    "options_en": [
+      "Principle of Subrogation",
+      "Principle of Contribution",
+      "Principle of Utmost Good Faith (Uberrimae Fidei)",
+      "Caveat Emptor"
+    ],
+    "options_hi": [
+      "स्थानापन्नता का सिद्धांत",
+      "अंशदान का सिद्धांत",
+      "परम सद्भाव का सिद्धांत (Utmost Good Faith)",
+      "क्रेता सावधान"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Hiding pre-existing chronic illness in life/health insurance breaches Utmost Good Faith, rendering the policy voidable.",
+    "explanation_hi": "बीमा लेते समय स्वास्थ्य या जोखिम संबंधी महत्वपूर्ण तथ्य छिपाना परम सद्भाव (Uberrimae Fidei) का उल्लंघन है।",
+    "shortcut_en": "Hiding pre-existing chronic illness in life/health insurance breaches Utmost Good Faith, rendering the policy voidable.",
+    "shortcut_hi": "बीमा लेते समय स्वास्थ्य या जोखिम संबंधी महत्वपूर्ण तथ्य छिपाना परम सद्भाव (Uberrimae Fidei) का उल्लंघन है।",
+    "formula_text": "Uberrimae Fidei = Utmost Good Faith",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — Cost Accounting",
+    "topic_name": "Sunk Cost Irrelevance",
+    "difficulty": "easy",
+    "question_en": "In managerial decision-making (such as Keep vs Replace old equipment), why is historical acquisition cost already spent in the past ignored?",
+    "question_hi": "प्रबंधकीय निर्णय-निर्माण (जैसे पुरानी मशीन रखने बनाम बदलने) में अतीत में पहले ही खर्च की जा चुकी ऐतिहासिक लागत की उपेक्षा क्यों की जाती है?",
+    "options_en": [
+      "Because it is an Opportunity Cost",
+      "Because it represents future cash inflow",
+      "Because all past costs are illegal to record",
+      "Because it is a Sunk Cost that cannot be altered or recovered by any future decision"
+    ],
+    "options_hi": [
+      "अवसर लागत है",
+      "भावी नकद अंतर्वाह है",
+      "गैरकानूनी है",
+      "क्योंकि यह एक डूबी हुई लागत (Sunk Cost) है जिसे भविष्य के किसी निर्णय से बदला या वापस नहीं पाया जा सकता"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Only Incremental Future Differential Costs and Opportunity Costs are relevant to short-term decisions.",
+    "explanation_hi": "अतीत में खर्च हो चुकी अपरिवर्तनीय लागत को डूबी लागत (Sunk Cost) कहते हैं जो भावी निर्णयों के लिए अप्रासंगिक होती है।",
+    "shortcut_en": "Only Incremental Future Differential Costs and Opportunity Costs are relevant to short-term decisions.",
+    "shortcut_hi": "अतीत में खर्च हो चुकी अपरिवर्तनीय लागत को डूबी लागत (Sunk Cost) कहते हैं जो भावी निर्णयों के लिए अप्रासंगिक होती है।",
+    "formula_text": "Sunk Cost = Past irreversible cost -> Irrelevant to decisions",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — Business Law",
+    "topic_name": "Caveat Emptor vs Exceptions",
+    "difficulty": "easy",
+    "question_en": "In the Sale of Goods Act, 1930, what does the Latin maxim \"Caveat Emptor\" mean?",
+    "question_hi": "माल विक्रय अधिनियम 1930 में लैटिन सूत्र \"केविएट एम्प्टर\" (Caveat Emptor) का क्या अर्थ है?",
+    "options_en": [
+      "Seller guarantees lifetime warranty unconditionally",
+      "Let the Buyer Beware (buyer bears risk of checking quality/suitability unless implied conditions/fraud apply)",
+      "Buyer can return any item for no reason forever",
+      "Government fixes all retail prices"
+    ],
+    "options_hi": [
+      "विक्रेता आजीवन गारंटी देता है",
+      "क्रेता सावधान रहे (दोषरहित या कपट के अपवादों को छोड़कर वस्तु की उपयुक्तता जांचना क्रेता की जिम्मेदारी है)",
+      "कभी भी वापस करें",
+      "सरकार मूल्य तय करे"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Exceptions protect buyers where seller makes false representations, hides latent defects by fraud, or buyer relies on seller skill for fitness of purpose (Sec 16).",
+    "explanation_hi": "केविएट एम्प्टर अर्थात \"क्रेता सावधान रहे\", किंतु क्रेता द्वारा उद्देश्य बताने व विक्रेता के कौशल पर भरोसा करने या कपट की दशा में इसके अपवाद लागू होते हैं।",
+    "shortcut_en": "Exceptions protect buyers where seller makes false representations, hides latent defects by fraud, or buyer relies on seller skill for fitne",
+    "shortcut_hi": "केविएट एम्प्टर अर्थात \"क्रेता सावधान रहे\", किंतु क्रेता द्वारा उद्देश्य बताने व विक्रेता के कौशल पर भरोसा करने या कपट की दशा में इसके अपवाद ",
+    "formula_text": "Caveat Emptor = Let the Buyer Beware",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — Cost Accounting",
+    "topic_name": "Economic Order Quantity EOQ",
+    "difficulty": "moderate",
+    "question_en": "Annual demand D = 5,000 units, Ordering Cost O = Rs. 200 per order, and Holding (Carrying) Cost C = Rs. 8 per unit per year. Calculate the Economic Order Quantity (EOQ).",
+    "question_hi": "वार्षिक मांग D = 5,000 इकाइयाँ, आदेश लागत O = ₹200 प्रति आदेश और भंडारण लागत C = ₹8 प्रति इकाई प्रति वर्ष है। मितव्ययी आदेश मात्रा (EOQ) ज्ञात कीजिए।",
+    "options_en": [
+      "500 units",
+      "400 units",
+      "250 units",
+      "1,000 units"
+    ],
+    "options_hi": [
+      "500 इकाइयाँ",
+      "400 इकाइयाँ",
+      "250 इकाइयाँ",
+      "1,000 इकाइयाँ"
+    ],
+    "correct_option": 0,
+    "explanation_en": "EOQ = sqrt(2 * D * O / C) = sqrt(2 * 5,000 * 200 / 8) = sqrt(2,50,000) = 500 units.",
+    "explanation_hi": "EOQ = sqrt(2*D*O / C) = sqrt(2 * 5000 * 200 / 8) = sqrt(2,50,000) = 500 इकाइयाँ।",
+    "shortcut_en": "EOQ = sqrt(2 * D * O / C) = sqrt(2 * 5,000 * 200 / 8) = sqrt(2,50,000) = 500 units.",
+    "shortcut_hi": "EOQ = sqrt(2*D*O / C) = sqrt(2 * 5000 * 200 / 8) = sqrt(2,50,000) = 500 इकाइयाँ।",
+    "formula_text": "EOQ = sqrt(2 D O / C)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — Cost Accounting",
+    "topic_name": "Break-Even Point & P/V Ratio",
+    "difficulty": "moderate",
+    "question_en": "A product sells for Rs. 50 per unit, has Variable Cost of Rs. 30 per unit, and Fixed Costs total Rs. 1,20,000. Calculate the P/V Ratio and Break-Even Sales in Rupees.",
+    "question_hi": "एक उत्पाद ₹50 प्रति इकाई पर बिकता है, परिवर्ती लागत ₹30 प्रति इकाई तथा कुल स्थायी लागत ₹1,20,000 है। P/V अनुपात और सम-विच्छेद बिक्री (रुपये में) ज्ञात कीजिए।",
+    "options_en": [
+      "P/V Ratio = 60%, BEP Sales = Rs. 2,00,000",
+      "P/V Ratio = 40%, BEP Sales = Rs. 2,40,000",
+      "P/V Ratio = 30%, BEP Sales = Rs. 4,00,000",
+      "P/V Ratio = 40%, BEP Sales = Rs. 3,00,000"
+    ],
+    "options_hi": [
+      "60%, ₹2,00,000",
+      "40%, ₹2,40,000",
+      "30%, ₹4,00,000",
+      "P/V अनुपात = 40%, सम-विच्छेद बिक्री = ₹3,00,000"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Contribution per unit = 50 - 30 = Rs. 20. P/V Ratio = 20 / 50 = 40%. BEP (Rs.) = Fixed Cost / (P/V Ratio) = 1,20,000 / 0.40 = Rs. 3,00,000 (6,000 units).",
+    "explanation_hi": "अंशदान = 50 - 30 = ₹20। P/V अनुपात = 20/50 = 40%। सम-विच्छेद बिक्री = 1,20,000 / 0.40 = ₹3,00,000।",
+    "shortcut_en": "Contribution per unit = 50 - 30 = Rs. 20. P/V Ratio = 20 / 50 = 40%. BEP (Rs.) = Fixed Cost / (P/V Ratio) = 1,20,000 / 0.40 = Rs. 3,00,000 (",
+    "shortcut_hi": "अंशदान = 50 - 30 = ₹20। P/V अनुपात = 20/50 = 40%। सम-विच्छेद बिक्री = 1,20,000 / 0.40 = ₹3,00,000।",
+    "formula_text": "P/V = Contrib/Sales | BEP(Rs) = Fixed Cost / (P/V)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — Cost Accounting",
+    "topic_name": "Margin of Safety",
+    "difficulty": "moderate",
+    "question_en": "If Actual Sales = Rs. 5,00,000, Break-Even Sales = Rs. 3,50,000, and P/V Ratio = 30%, calculate the Margin of Safety (MOS %) and Net Profit.",
+    "question_hi": "यदि वास्तविक बिक्री = ₹5,00,000, सम-विच्छेद बिक्री = ₹3,50,000 तथा P/V अनुपात = 30% है, तो सुरक्षा सीमा प्रतिशत (MOS %) और शुद्ध लाभ ज्ञात कीजिए।",
+    "options_en": [
+      "MOS = 70%, Profit = Rs. 1,05,000",
+      "MOS = 30%, Profit = Rs. 1,50,000",
+      "MOS = 30%, Profit = Rs. 45,000",
+      "MOS = 25%, Profit = Rs. 37,500"
+    ],
+    "options_hi": [
+      "70%, ₹1,05,000",
+      "30%, ₹1,50,000",
+      "MOS = 30%, लाभ = ₹45,000",
+      "25%, ₹37,500"
+    ],
+    "correct_option": 2,
+    "explanation_en": "MOS (Rs.) = 5,00,000 - 3,50,000 = Rs. 1,50,000. MOS % = 1,50,000 / 5,00,000 = 30%. Profit = MOS * P/V Ratio = 1,50,000 * 0.30 = Rs. 45,000.",
+    "explanation_hi": "सुरक्षा सीमा = 5,00,000 - 3,50,000 = ₹1,50,000 (30%)। शुद्ध लाभ = सुरक्षा सीमा * P/V अनुपात = 1,50,000 * 30% = ₹45,000।",
+    "shortcut_en": "MOS (Rs.) = 5,00,000 - 3,50,000 = Rs. 1,50,000. MOS % = 1,50,000 / 5,00,000 = 30%. Profit = MOS * P/V Ratio = 1,50,000 * 0.30 = Rs. 45,000.",
+    "shortcut_hi": "सुरक्षा सीमा = 5,00,000 - 3,50,000 = ₹1,50,000 (30%)। शुद्ध लाभ = सुरक्षा सीमा * P/V अनुपात = 1,50,000 * 30% = ₹45,000।",
+    "formula_text": "Profit = Margin of Safety * P/V Ratio",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — Cost Accounting",
+    "topic_name": "Process Costing Abnormal Gain",
+    "difficulty": "moderate",
+    "question_en": "In Process I, 1,000 units are introduced with expected normal loss of 10% (100 units). Actual output transferred to Process II is 920 units. Classify the 20-unit discrepancy.",
+    "question_hi": "प्रक्रिया-I में 1,000 इकाइयाँ डाली गईं और 10% सामान्य हानि (100 इकाइयाँ) अपेक्षित थी। प्रक्रिया-II में स्थानांतरित वास्तविक उत्पादन 920 इकाइयाँ हैं। 20 इकाइयों के अंतर को क्या कहेंगे?",
+    "options_en": [
+      "Abnormal Gain of 20 units (actual loss 80 < expected normal loss 100)",
+      "Abnormal Loss of 20 units",
+      "Normal Loss of 80 units only",
+      "Closing Work-in-Progress"
+    ],
+    "options_hi": [
+      "20 इकाइयों का असामान्य लाभ (वास्तविक हानि 80 < अपेक्षित हानि 100)",
+      "20 इकाइयों की असामान्य हानि",
+      "केवल 80 सामान्य हानि",
+      "अंतिम अर्ध-निर्मित कार्य"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Expected output = 1000 - 100 = 900 units; actual output is 920 -> 20 extra units = Abnormal Gain (valued at normal cost per unit).",
+    "explanation_hi": "अपेक्षित उत्पादन 900 इकाइयों के मुकाबले वास्तविक उत्पादन 920 इकाइयाँ होने से 20 इकाइयों का असामान्य लाभ (Abnormal Gain) हुआ है।",
+    "shortcut_en": "Expected output = 1000 - 100 = 900 units; actual output is 920 -> 20 extra units = Abnormal Gain (valued at normal cost per unit).",
+    "shortcut_hi": "अपेक्षित उत्पादन 900 इकाइयों के मुकाबले वास्तविक उत्पादन 920 इकाइयाँ होने से 20 इकाइयों का असामान्य लाभ (Abnormal Gain) हुआ है।",
+    "formula_text": "Actual Output > Expected Output => Abnormal Gain",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — Cost Accounting",
+    "topic_name": "Standard Costing Material Variances",
+    "difficulty": "moderate",
+    "question_en": "Standard: 4 kg of Material X @ Rs. 10/kg per output unit (= Rs. 40). Actual: 4.5 kg used @ Rs. 9/kg per output unit (= Rs. 40.50). Calculate Material Price Variance (MPV) and Material Usage Variance (MUV).",
+    "question_hi": "मानक: 4 किग्रा @ ₹10/किग्रा; वास्तविक: 4.5 किग्रा @ ₹9/किग्रा। सामग्री मूल्य विचरण (MPV) और सामग्री उपयोग विचरण (MUV) ज्ञात कीजिए।",
+    "options_en": [
+      "MPV = Rs. 4.50 Adverse; MUV = Rs. 5.00 Favourable",
+      "MPV = Rs. 4.50 Favourable; MUV = Rs. 5.00 Adverse (Net Cost Variance = Rs. 0.50 Adverse)",
+      "Both Favourable totaling Rs. 9.50",
+      "MPV = Rs. 4.00 Favourable; MUV = Rs. 4.50 Adverse"
+    ],
+    "options_hi": [
+      "MPV प्रतिकूल, MUV अनुकूल",
+      "MPV = ₹4.50 अनुकूल; MUV = ₹5.00 प्रतिकूल (शुद्ध लागत विचरण = ₹0.50 प्रतिकूल)",
+      "दोनों अनुकूल",
+      "4 और 4.5"
+    ],
+    "correct_option": 1,
+    "explanation_en": "MPV = AQ * (SP - AP) = 4.5 * (10 - 9) = +4.50 (F). MUV = SP * (SQ - AQ) = 10 * (4 - 4.5) = -5.00 (A). Check: +4.50 - 5.00 = -0.50 (A) = (40 - 40.50)!",
+    "explanation_hi": "MPV = AQ*(SP-AP) = 4.5*(10-9) = ₹4.50 अनुकूल। MUV = SP*(SQ-AQ) = 10*(4-4.5) = ₹5.00 प्रतिकूल।",
+    "shortcut_en": "MPV = AQ * (SP - AP) = 4.5 * (10 - 9) = +4.50 (F). MUV = SP * (SQ - AQ) = 10 * (4 - 4.5) = -5.00 (A). Check: +4.50 - 5.00 = -0.50 (A) = (40 ",
+    "shortcut_hi": "MPV = AQ*(SP-AP) = 4.5*(10-9) = ₹4.50 अनुकूल। MUV = SP*(SQ-AQ) = 10*(4-4.5) = ₹5.00 प्रतिकूल।",
+    "formula_text": "MPV = AQ(SP-AP) | MUV = SP(SQ-AQ)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — Cost Accounting",
+    "topic_name": "Halsey vs Rowan Incentive Plan",
+    "difficulty": "moderate",
+    "question_en": "Standard time allowed = 10 hours, hourly wage rate = Rs. 60/hr, and worker completes job in 8 hours (saving 2 hours). Under the Halsey 50% Premium Plan, calculate Total Earnings.",
+    "question_hi": "मानक समय = 10 घंटे, प्रति घंटा दर = ₹60, और श्रमिक कार्य 8 घंटे में पूरा करता है (2 घंटे की बचत)। हल्से की 50% प्रीमियम योजना में कुल मजदूरी ज्ञात कीजिए।",
+    "options_en": [
+      "Rs. 480",
+      "Rs. 540",
+      "Rs. 600",
+      "Rs. 576"
+    ],
+    "options_hi": [
+      "₹480",
+      "₹540",
+      "₹600",
+      "₹576"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Time Wages = 8 * 60 = Rs. 480. Halsey Bonus = 50% * Time Saved * Rate = 0.50 * 2 * 60 = Rs. 60. Total = 480 + 60 = Rs. 540 (Note: Rowan = 480 + (2/10)*480 = Rs. 576!).",
+    "explanation_hi": "समय मजदूरी = 8*60 = ₹480। हल्से बोनस = 50% * 2 * 60 = ₹60। कुल = ₹540 (जबकि रोवन में 480 + (2/10)*480 = ₹576 होता)।",
+    "shortcut_en": "Time Wages = 8 * 60 = Rs. 480. Halsey Bonus = 50% * Time Saved * Rate = 0.50 * 2 * 60 = Rs. 60. Total = 480 + 60 = Rs. 540 (Note: Rowan = 48",
+    "shortcut_hi": "समय मजदूरी = 8*60 = ₹480। हल्से बोनस = 50% * 2 * 60 = ₹60। कुल = ₹540 (जबकि रोवन में 480 + (2/10)*480 = ₹576 होता)।",
+    "formula_text": "Halsey = T*R + 0.5*(S - T)*R | Rowan = T*R + (Saved/Std)*T*R",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — Cost Accounting",
+    "topic_name": "Activity-Based Costing Cost Driver",
+    "difficulty": "moderate",
+    "question_en": "In Activity-Based Costing (ABC), what is an appropriate Cost Driver for allocating Machine Setup Overheads vs Material Inspection Overheads?",
+    "question_hi": "गतिविधि-आधारित लागत निर्धारण (ABC) में मशीन सेटअप उपरिब्यय और सामग्री निरीक्षण उपरिब्यय आवंटित करने के लिए उपयुक्त लागत चालक (Cost Drivers) क्रमशः क्या हैं?",
+    "options_en": [
+      "Direct Labour Hours strictly for every activity",
+      "Factory floor square footage for setups",
+      "Units sold regardless of batch size",
+      "Number of Production Setup Runs for Machine Setups; Number of Receiving Inspections for Inspection Overheads"
+    ],
+    "options_hi": [
+      "दोनों हेतु प्रत्यक्ष श्रम घंटे",
+      "क्षेत्रफल",
+      "बिकी इकाइयाँ",
+      "मशीन सेटअप हेतु सेटअप रनों की संख्या; निरीक्षण हेतु प्राप्त निरीक्षणों की संख्या"
+    ],
+    "correct_option": 3,
+    "explanation_en": "ABC assigns overhead pools accurately via cause-and-effect Cost Drivers rather than distorted single volume-based labour-hour rates.",
+    "explanation_hi": "ABC में प्रत्येक गतिविधि के वास्तविक कारण (जैसे सेटअप संख्या, आदेश संख्या, निरीक्षण संख्या) को आधार बनाकर लागत आवंटित की जाती है।",
+    "shortcut_en": "ABC assigns overhead pools accurately via cause-and-effect Cost Drivers rather than distorted single volume-based labour-hour rates.",
+    "shortcut_hi": "ABC में प्रत्येक गतिविधि के वास्तविक कारण (जैसे सेटअप संख्या, आदेश संख्या, निरीक्षण संख्या) को आधार बनाकर लागत आवंटित की जाती है।",
+    "formula_text": "ABC uses causal Cost Drivers (setups, orders, inspections)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — Financial Markets",
+    "topic_name": "ASBA IPO Application & T+1",
+    "difficulty": "moderate",
+    "question_en": "What does ASBA mean in Indian IPO share applications, and what equity settlement cycle is standard on NSE/BSE?",
+    "question_hi": "भारतीय IPO आवेदनों में ASBA का क्या अर्थ है, और NSE/BSE पर मानक इक्विटी निपटान चक्र (Settlement Cycle) क्या है?",
+    "options_en": [
+      "Application Supported by Blocked Amount; standard equity settlement is T+1",
+      "Automated Stock Brokerage Account; T+5 settlement",
+      "All Share Buyback Act; T+7 settlement",
+      "Assets Securitized By Banks; T+3 settlement"
+    ],
+    "options_hi": [
+      "एप्लिकेशन सपोर्टेड बाय ब्लॉक्ड अमाउंट (ASBA); मानक निपटान चक्र T+1 है",
+      "स्वचालित ब्रोकरेज; T+5",
+      "बायबैक एक्ट; T+7",
+      "एसेट्स सिक्योरिटाइज्ड; T+3"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Under ASBA, IPO funds stay blocked in the investor bank account earning interest until allotment; India moved to T+1 settlement across equities in Jan 2023 (and optional T+0 beta).",
+    "explanation_hi": "ASBA में आवंटन तक धनराशि आवेदक के बैंक खाते में ही ब्लॉक रहती है (ब्याज मिलता रहता है), और भारतीय शेयर बाजार में T+1 निपटान लागू है।",
+    "shortcut_en": "Under ASBA, IPO funds stay blocked in the investor bank account earning interest until allotment; India moved to T+1 settlement across equit",
+    "shortcut_hi": "ASBA में आवंटन तक धनराशि आवेदक के बैंक खाते में ही ब्लॉक रहती है (ब्याज मिलता रहता है), और भारतीय शेयर बाजार में T+1 निपटान लागू है।",
+    "formula_text": "ASBA = Blocked in bank till allotment | Settlement = T+1",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — Financial Markets",
+    "topic_name": "Mutual Funds NAV & Expense Ratio",
+    "difficulty": "moderate",
+    "question_en": "A Mutual Fund scheme holds securities worth Rs. 550 Crore, cash Rs. 10 Crore, accrued liabilities Rs. 20 Crore, and has 27 Crore outstanding units. Compute its Net Asset Value (NAV) per unit.",
+    "question_hi": "एक म्यूचुअल फंड योजना के पास ₹550 करोड़ की प्रतिभूतियाँ, ₹10 करोड़ नकदी, ₹20 करोड़ दायित्व और 27 करोड़ इकाइयाँ हैं। प्रति इकाई शुद्ध परिसंपत्ति मूल्य (NAV) ज्ञात कीजिए।",
+    "options_en": [
+      "Rs. 20.74",
+      "Rs. 21.48",
+      "Rs. 20.00",
+      "Rs. 19.63"
+    ],
+    "options_hi": [
+      "₹20.74",
+      "₹21.48",
+      "₹20.00",
+      "₹19.63"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Net Assets = (550 + 10 - 20) = Rs. 540 Crore. NAV = 540 / 27 = Rs. 20.00 per unit.",
+    "explanation_hi": "शुद्ध परिसंपत्तियाँ = 550 + 10 - 20 = ₹540 करोड़। NAV = 540 / 27 = ₹20.00 प्रति इकाई।",
+    "shortcut_en": "Net Assets = (550 + 10 - 20) = Rs. 540 Crore. NAV = 540 / 27 = Rs. 20.00 per unit.",
+    "shortcut_hi": "शुद्ध परिसंपत्तियाँ = 550 + 10 - 20 = ₹540 करोड़। NAV = 540 / 27 = ₹20.00 प्रति इकाई।",
+    "formula_text": "NAV = (Market Value Assets + Cash - Liabilities) / Units",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — Financial Markets",
+    "topic_name": "Derivatives Call vs Put Option",
+    "difficulty": "moderate",
+    "question_en": "Differentiate the rights and obligations of a Call Option BUYER vs a Call Option SELLER (Writer):",
+    "question_hi": "कॉल ऑप्शन क्रेता (Buyer) बनाम कॉल ऑप्शन विक्रेता (Seller/Writer) के अधिकार और दायित्व में अंतर स्पष्ट कीजिए:",
+    "options_en": [
+      "Both buyer and seller have symmetric obligation to transact regardless of price",
+      "Call Buyer has the RIGHT (no obligation) to buy the underlying at Strike Price; Call Seller has the OBLIGATION to sell if exercised",
+      "Call Buyer must deliver shares at expiry even at a loss",
+      "Put Buyer has the obligation to buy shares at strike price"
+    ],
+    "options_hi": [
+      "दोनों पर बाध्यता है",
+      "कॉल क्रेता के पास स्ट्राइक मूल्य पर खरीदने का अधिकार है (बाध्यता नहीं); कॉल विक्रेता के पास एक्सरसाइज होने पर बेचने का दायित्व (Obligation) है",
+      "क्रेता को घाटे में खरीदना अनिवार्य",
+      "पुट क्रेता पर दायित्व"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Option buyers pay an upfront premium for unlimited upside / capped loss; option writers collect premium and bear exercise obligation.",
+    "explanation_hi": "ऑप्शन क्रेता प्रीमियम चुकाकर केवल अधिकार प्राप्त करता है (अधिकतम हानि प्रीमियम तक सीमित), जबकि विक्रेता/राइटर दायित्व निभाने को बाध्य होता है।",
+    "shortcut_en": "Option buyers pay an upfront premium for unlimited upside / capped loss; option writers collect premium and bear exercise obligation.",
+    "shortcut_hi": "ऑप्शन क्रेता प्रीमियम चुकाकर केवल अधिकार प्राप्त करता है (अधिकतम हानि प्रीमियम तक सीमित), जबकि विक्रेता/राइटर दायित्व निभाने को बाध्य होता ह",
+    "formula_text": "Option Buyer = Right | Option Writer/Seller = Obligation",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — Financial Markets",
+    "topic_name": "Futures Margin Mark-to-Market",
+    "difficulty": "moderate",
+    "question_en": "Why do derivatives exchanges perform daily Mark-to-Market (MTM) settlement on Futures contracts?",
+    "question_hi": "डेरिवेटिव एक्सचेंज फ्यूचर्स अनुबंधों पर दैनिक मार्क-टू-मार्केट (MTM) निपटान क्यों करते हैं?",
+    "options_en": [
+      "To convert futures contracts into equity shares daily",
+      "To bypass SEBI margin norms",
+      "To settle daily profit/loss cash flows against margin balances each trading day, virtually eliminating cumulative counterparty default risk",
+      "To double brokerage fees weekly"
+    ],
+    "options_hi": [
+      "इक्विटी में बदलने हेतु",
+      "SEBI नियम टालने हेतु",
+      "प्रतिदिन लाभ/हानि को मार्जिन खातों में समायोजित करने हेतु, जिससे संचयी डिफ़ॉल्ट जोखिम लगभग समाप्त हो जाता है",
+      "ब्रोकरेज दोगुना करने हेतु"
+    ],
+    "correct_option": 2,
+    "explanation_en": "MTM resets futures gains/losses at daily closing settlement prices, ensuring maintenance margin stays intact.",
+    "explanation_hi": "दैनिक MTM निपटान से घाटे में चल रहे पक्ष से प्रतिदिन वेरिएशन मार्जिन वसूला जाता है, जिससे क्लियरिंग कॉर्पोरेशन सुरक्षित रहता है।",
+    "shortcut_en": "MTM resets futures gains/losses at daily closing settlement prices, ensuring maintenance margin stays intact.",
+    "shortcut_hi": "दैनिक MTM निपटान से घाटे में चल रहे पक्ष से प्रतिदिन वेरिएशन मार्जिन वसूला जाता है, जिससे क्लियरिंग कॉर्पोरेशन सुरक्षित रहता है।",
+    "formula_text": "Daily MTM -> Mitigates counterparty default risk",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — Business Law",
+    "topic_name": "Offer vs Invitation to Offer",
+    "difficulty": "moderate",
+    "question_en": "Under the Indian Contract Act, how are price-tagged goods displayed in a supermarket shelf or an auction notice legally classified (Pharmaceutical Society of GB vs Boots Cash Chemists)?",
+    "question_hi": "भारतीय संविदा अधिनियम के अंतर्गत सुपरमार्केट शेल्फ पर मूल्य-पर्ची सहित प्रदर्शित वस्तुएं या नीलामी सूचना कानूनी रूप से किस श्रेणी में आती हैं?",
+    "options_en": [
+      "Invitation to Offer (Invitation to Treat) — the customer makes the Offer at the billing counter",
+      "Binding final Offer accepted instantly by picking the item off the shelf",
+      "Completed bilateral Contract before entering the store",
+      "Void wagering contract"
+    ],
+    "options_hi": [
+      "प्रस्ताव के लिए आमंत्रण (Invitation to Offer) — ग्राहक काउंटर पर जाकर प्रस्ताव रखता है",
+      "तुरंत बाध्यकारी प्रस्ताव",
+      "पूर्ण संविदा",
+      "व्यर्थ करार"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Display of goods/menus/tenders invites customers to make an offer, which the shopkeeper may accept or decline at checkout.",
+    "explanation_hi": "दुकान में मूल्य सहित सजाया गया सामान, मेनू कार्ड या टेंडर विज्ञापन \"प्रस्ताव का आमंत्रण\" हैं; वास्तविक प्रस्ताव ग्राहक काउंटर पर करता है।",
+    "shortcut_en": "Display of goods/menus/tenders invites customers to make an offer, which the shopkeeper may accept or decline at checkout.",
+    "shortcut_hi": "दुकान में मूल्य सहित सजाया गया सामान, मेनू कार्ड या टेंडर विज्ञापन \"प्रस्ताव का आमंत्रण\" हैं; वास्तविक प्रस्ताव ग्राहक काउंटर पर करता है।",
+    "formula_text": "Price tag display / Menu / Tender = Invitation to Offer",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — Business Law",
+    "topic_name": "Void Agreement vs Voidable Contract",
+    "difficulty": "moderate",
+    "question_en": "Contrast a Void Agreement (Section 2(g)) vs a Voidable Contract (Section 2(i)) — such as an agreement coerced by undue influence:",
+    "question_hi": "शून्य करार (धारा 2(g)) बनाम शून्यकरणीय संविदा (धारा 2(i) — जैसे अनुचित प्रभाव से की गई संविदा) में मुख्य अंतर क्या है?",
+    "options_en": [
+      "Voidable contracts can never be enforced by anyone ever",
+      "Minor contracts are voidable at the option of the adult seller",
+      "Coercion makes a contract void ab initio automatically",
+      "Void Agreement is unenforceable ab initio from inception (e.g., agreement with a minor); Voidable Contract remains legally valid UNTIL rescinded at the option of the aggrieved party"
+    ],
+    "options_hi": [
+      "शून्यकरणीय कभी वैध नहीं होती",
+      "अवयस्क की संविदा शून्यकरणीय",
+      "प्रपीड़न से प्रारंभ से शून्य",
+      "शून्य करार प्रारंभ से ही अप्रवर्तनीय होता है (जैसे अवयस्क से करार); शून्यकरणीय संविदा तब तक वैध रहती है जब तक पीड़ित पक्ष उसे रद्द न कर दे"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Mohori Bibee vs Dharmodas Ghose: Minor agreement is void ab initio. Coercion/Fraud/Undue Influence/Misrepresentation render consent unfree -> Voidable at aggrieved party option.",
+    "explanation_hi": "अवयस्क के साथ करार प्रारंभ से शून्य (Void ab initio) होता है; जबकि कपट, प्रपीड़न या अनुचित प्रभाव वाली संविदा पीड़ित पक्ष की इच्छा पर शून्यकरणीय होती है।",
+    "shortcut_en": "Mohori Bibee vs Dharmodas Ghose: Minor agreement is void ab initio. Coercion/Fraud/Undue Influence/Misrepresentation render consent unfree -",
+    "shortcut_hi": "अवयस्क के साथ करार प्रारंभ से शून्य (Void ab initio) होता है; जबकि कपट, प्रपीड़न या अनुचित प्रभाव वाली संविदा पीड़ित पक्ष की इच्छा पर शून्यक",
+    "formula_text": "Minor = Void ab initio | Fraud/Coercion/Undue Inf = Voidable",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — Business Law",
+    "topic_name": "Quasi-Contracts Sec 68-72",
+    "difficulty": "moderate",
+    "question_en": "A bystander rescues and pays urgent hospital bills for a minor without family nearby, or a courier mistakenly delivers groceries to the wrong neighbour who consumes them. Which legal principle entitles reimbursement under Sections 68-72 of the Contract Act?",
+    "question_hi": "यदि कोई व्यक्ति असहाय अवयस्क की आवश्यक चिकित्सा पर खर्च करता है या कोई पड़ोसी गलती से अपने घर आए सामान का उपभोग कर लेता है, तो धारा 68-72 के अंतर्गत किस कानूनी सिद्धांत से क्षतिपूर्ति मिलती है?",
+    "options_en": [
+      "Doctrine of Privity of Contract",
+      "Quantum Meruit strictly only on express deeds",
+      "Quasi-Contracts (founded on preventing Unjust Enrichment)",
+      "Doctrine of Ultra Vires"
+    ],
+    "options_hi": [
+      "संविदा की निजता",
+      "केवल लिखित विलेख",
+      "अर्ध-संविदा (Quasi-Contracts — अनुचित संवृद्धि रोकने के सिद्धांत पर आधारित)",
+      "अधिकार बाह्य सिद्धांत"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Law imposes quasi-contractual obligations even without prior mutual agreement so nobody enriches unfairly at another expense (Sec 68 necessaries to minor estate, Sec 72 money paid by mistake).",
+    "explanation_hi": "बिना पूर्व करार के भी किसी के अनुचित लाभ को रोकने हेतु कानून द्वारा थोपे गए दायित्व अर्ध-संविदा (धारा 68-72) कहलाते हैं।",
+    "shortcut_en": "Law imposes quasi-contractual obligations even without prior mutual agreement so nobody enriches unfairly at another expense (Sec 68 necessa",
+    "shortcut_hi": "बिना पूर्व करार के भी किसी के अनुचित लाभ को रोकने हेतु कानून द्वारा थोपे गए दायित्व अर्ध-संविदा (धारा 68-72) कहलाते हैं।",
+    "formula_text": "Sec 68-72 = Quasi-Contracts (Prevent Unjust Enrichment)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — Business Law",
+    "topic_name": "LLP Act 2008 Features",
+    "difficulty": "moderate",
+    "question_en": "How does a Limited Liability Partnership (LLP Act, 2008) combine the best features of a Partnership and a Company?",
+    "question_hi": "सीमित देयता भागीदारी अधिनियम 2008 (LLP) साझेदारी और कंपनी के सर्वश्रेष्ठ गुणों का संयोजन कैसे करता है?",
+    "options_en": [
+      "Separate legal entity + perpetual succession + limited liability of partners (no liability for another partner independent misconduct) + flexible internal partnership agreement",
+      "Partners retain unlimited personal liability like 1932 partnerships",
+      "LLP shares are listed directly on NSE/BSE IPOs",
+      "LLP ceases automatically upon death of any single partner"
+    ],
+    "options_hi": [
+      "पृथक वैधानिक अस्तित्व + शाश्वत उत्तराधिकार + साझेदारों का सीमित दायित्व + आंतरिक संचालन में लचीलापन",
+      "असीमित व्यक्तिगत दायित्व",
+      "IPO ला सकती है",
+      "मृत्यु पर स्वतः समाप्त"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Unlike general partnership (1932), LLP is a body corporate with minimum 2 Designated Partners (at least 1 resident in India) and no maximum partner limit.",
+    "explanation_hi": "LLP में साझेदार का दायित्व सीमित होता है, एक साझेदार की गलती से दूसरे की निजी संपत्ति नहीं जाती और इसका पृथक वैधानिक अस्तित्व होता है।",
+    "shortcut_en": "Unlike general partnership (1932), LLP is a body corporate with minimum 2 Designated Partners (at least 1 resident in India) and no maximum ",
+    "shortcut_hi": "LLP में साझेदार का दायित्व सीमित होता है, एक साझेदार की गलती से दूसरे की निजी संपत्ति नहीं जाती और इसका पृथक वैधानिक अस्तित्व होता है।",
+    "formula_text": "LLP = Body corporate + Limited liability + Flexible agreement",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — Business Law",
+    "topic_name": "RTI & Consumer Rights / Ultra Vires",
+    "difficulty": "moderate",
+    "question_en": "In Company Law (Ashbury Railway Carriage vs Riche), what does the Doctrine of Ultra Vires render any contract entered into by a company BEYOND the scope of its Memorandum of Association Objects Clause?",
+    "question_hi": "कंपनी विधि में अल्ट्रा वायर्स का सिद्धांत (Doctrine of Ultra Vires) कंपनी के पार्षद सीमा नियम (MOA) के उद्देश्य खंड से बाहर किए गए किसी भी अनुबंध को क्या घोषित करता है?",
+    "options_en": [
+      "Voidable only at the option of creditors",
+      "Automatically valid once signed by Managing Director",
+      "Valid after paying Rs. 500 stamp duty",
+      "Completely VOID and incapable of ratification even by unanimous vote of all shareholders"
+    ],
+    "options_hi": [
+      "लेनदारों की इच्छा पर शून्यकरणीय",
+      "MD के हस्ताक्षर से वैध",
+      "स्टाम्प शुल्क से वैध",
+      "पूर्णतः शून्य (Void) और सभी शेयरधारकों के सर्वसम्मत मत से भी पुष्टिकरण के अयोग्य"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Acts ultra vires the Company (beyond MOA objects) are strictly void; acts merely ultra vires the Directors (within MOA) may be ratified by shareholders.",
+    "explanation_hi": "कंपनी के MOA उद्देश्य खंड से बाहर का कार्य (Ultra Vires) प्रारंभ से शून्य होता है और शेयरधारकों की सहमति से भी वैध नहीं हो सकता।",
+    "shortcut_en": "Acts ultra vires the Company (beyond MOA objects) are strictly void; acts merely ultra vires the Directors (within MOA) may be ratified by s",
+    "shortcut_hi": "कंपनी के MOA उद्देश्य खंड से बाहर का कार्य (Ultra Vires) प्रारंभ से शून्य होता है और शेयरधारकों की सहमति से भी वैध नहीं हो सकता।",
+    "formula_text": "Ultra Vires MOA = Strictly Void (even unanimous vote cannot ratify)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — GST & Indirect Tax",
+    "topic_name": "Input Tax Credit Blocked Sec 17(5)",
+    "difficulty": "moderate",
+    "question_en": "Under Section 17(5) of the CGST Act, 2017 (\"Blocked Credits\"), for which of the following business purchases is Input Tax Credit (ITC) ordinarily DISALLOWED?",
+    "question_hi": "CGST अधिनियम 2017 की धारा 17(5) (\"अवरुद्ध क्रेडिट / Blocked Credits\") के अंतर्गत सामान्य व्यवसाय में निम्नलिखित में से किस खरीद पर इनपुट टैक्स क्रेडिट (ITC) वर्जित होता है?",
+    "options_en": [
+      "Raw materials purchased strictly for manufacturing taxable finished goods",
+      "Motor vehicles <= 13 seating capacity (for general staff/personal travel), employee food/beverages/club memberships, and works-contract construction of own immovable property",
+      "Machinery installed in factory for taxable production",
+      "Audit fees paid to Chartered Accountants"
+    ],
+    "options_hi": [
+      "कच्चा माल",
+      "13 या कम सीटों वाले यात्री वाहन (सामान्य उपयोग), कर्मचारियों के भोजन/क्लब सदस्यता, और स्वयं की अचल संपत्ति निर्माण की वस्तुएं व सेवाएं",
+      "कारखाने की मशीनरी",
+      "अंकेक्षण शुल्क"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Section 17(5) blocks ITC on passenger vehicles (<=13 seats unless used for reselling/driving school/passenger transport), personal consumption, and immovable construction.",
+    "explanation_hi": "धारा 17(5) व्यक्तिगत/कर्मचारी उपयोग की कारों (<=13 सीट), भोजन-खानपान, व अचल भवन निर्माण पर ITC को अवरुद्ध (Blocked) करती है।",
+    "shortcut_en": "Section 17(5) blocks ITC on passenger vehicles (<=13 seats unless used for reselling/driving school/passenger transport), personal consumpti",
+    "shortcut_hi": "धारा 17(5) व्यक्तिगत/कर्मचारी उपयोग की कारों (<=13 सीट), भोजन-खानपान, व अचल भवन निर्माण पर ITC को अवरुद्ध (Blocked) करती है।",
+    "formula_text": "Sec 17(5) Blocked ITC: Cars(<=13), Food/Club, Immovable Construction",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — GST & Indirect Tax",
+    "topic_name": "Composition Scheme Eligibility",
+    "difficulty": "moderate",
+    "question_en": "Under Section 10 of the CGST Act, what restrictions apply to a small trader/manufacturer who opts for the GST Composition Scheme (turnover up to Rs. 1.5 Crore in most states)?",
+    "question_hi": "CGST अधिनियम की धारा 10 के अंतर्गत GST कंपोजीशन योजना (₹1.5 करोड़ तक टर्नओवर) चुनने वाले छोटे व्यापारी/निर्माता पर कौन-सी प्रमुख पाबंदियाँ लागू होती हैं?",
+    "options_en": [
+      "Must file monthly GSTR-1 and GSTR-3B plus claim 100% ITC",
+      "Pays 18% GST on all sales and exports tax-free",
+      "Cannot collect GST separately from customers on Tax Invoice, CANNOT claim Input Tax Credit (ITC), and cannot make inter-state outward supplies of goods",
+      "Eligible for e-commerce operators selling nationwide"
+    ],
+    "options_hi": [
+      "मासिक रिटर्न व 100% ITC",
+      "18% कर",
+      "ग्राहक से बिल पर अलग से GST वसूल नहीं कर सकता, इनपुट टैक्स क्रेडिट (ITC) का दावा नहीं कर सकता, और अंतर-राज्यीय बिक्री नहीं कर सकता",
+      "ई-कॉमर्स राष्ट्रव्यापी बिक्री"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Composition dealers pay low flat tax (1% trader/manufacturer, 5% restaurant) quarterly via CMP-08 using a Bill of Supply instead of Tax Invoice.",
+    "explanation_hi": "कंपोजीशन डीलर बहुत कम दर (1%/5%) से त्रैमासिक कर चुकाता है, किंतु न तो ITC ले सकता है न ही बिल ऑफ सप्लाई पर अलग से GST जोड़ सकता है।",
+    "shortcut_en": "Composition dealers pay low flat tax (1% trader/manufacturer, 5% restaurant) quarterly via CMP-08 using a Bill of Supply instead of Tax Invo",
+    "shortcut_hi": "कंपोजीशन डीलर बहुत कम दर (1%/5%) से त्रैमासिक कर चुकाता है, किंतु न तो ITC ले सकता है न ही बिल ऑफ सप्लाई पर अलग से GST जोड़ सकता है।",
+    "formula_text": "Composition Sec 10: Low flat tax, NO ITC, NO tax invoice, NO inter-state outward",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — GST & Indirect Tax",
+    "topic_name": "Reverse Charge Mechanism RCM",
+    "difficulty": "moderate",
+    "question_en": "What does Reverse Charge Mechanism (RCM) mean under GST?",
+    "question_hi": "GST के अंतर्गत रिवर्स चार्ज मैकेनिज़्म (RCM) का क्या अर्थ होता है?",
+    "options_en": [
+      "The RECIPIENT of goods or services (instead of the supplier) is legally liable to pay GST directly to the government",
+      "The government refunds 100% of GST to consumers directly",
+      "Only exporters pay GST in foreign currency",
+      "GST is charged in reverse chronological order across years"
+    ],
+    "options_hi": [
+      "आपूर्तिकर्ता के बजाय माल या सेवा का प्राप्तकर्ता (Recipient) सीधे सरकार को GST जमा करने के लिए उत्तरदायी होता है",
+      "सरकार 100% रिफंड करती है",
+      "निर्यातक विदेशी मुद्रा में देते हैं",
+      "पिछले वर्षों से कर"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Examples: Goods Transport Agency (GTA) services, legal advocacy services from an Advocate to a business entity, and imports of services.",
+    "explanation_hi": "RCM (जैसे वकील की सेवाएं या GTA माल ढुलाई) में कर जमा करने का दायित्व विक्रेता से पलटकर व्यावसायिक क्रेता/प्राप्तकर्ता पर आ जाता है।",
+    "shortcut_en": "Examples: Goods Transport Agency (GTA) services, legal advocacy services from an Advocate to a business entity, and imports of services.",
+    "shortcut_hi": "RCM (जैसे वकील की सेवाएं या GTA माल ढुलाई) में कर जमा करने का दायित्व विक्रेता से पलटकर व्यावसायिक क्रेता/प्राप्तकर्ता पर आ जाता है।",
+    "formula_text": "RCM = Recipient pays GST directly to Govt (e.g., GTA, Legal Advocate)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — GST & Indirect Tax",
+    "topic_name": "Time & Place of Supply Invoice",
+    "difficulty": "moderate",
+    "question_en": "Under Section 31/12 of the CGST Act, when must a registered supplier of taxable GOODS issue a Tax Invoice (in case movement of goods is involved)?",
+    "question_hi": "CGST अधिनियम के अंतर्गत करयोग्य माल की आपूर्ति में जब माल का परिवहन शामिल हो, तो पंजीकृत आपूर्तिकर्ता को टैक्स चालान (Tax Invoice) कब जारी करना अनिवार्य है?",
+    "options_en": [
+      "Within 30 days AFTER delivery of goods",
+      "At the end of the financial year on 31 March",
+      "Only after payment is received in bank",
+      "Before or at the time of removal of goods for supply to the recipient"
+    ],
+    "options_hi": [
+      "डिलीवरी के 30 दिन बाद",
+      "31 मार्च को",
+      "भुगतान के बाद",
+      "प्राप्तकर्ता को आपूर्ति के लिए माल हटाने (Removal) से पहले या उसके समय पर"
+    ],
+    "correct_option": 3,
+    "explanation_en": "For Goods involving movement: before/at removal (for services: within 30 days of supply, 45 days for banks/insurers).",
+    "explanation_hi": "माल परिवहन होने पर माल हटाने के समय या उससे पहले चालान जारी होना अनिवार्य है (सेवाओं हेतु 30 दिन, बैंकों हेतु 45 दिन)।",
+    "shortcut_en": "For Goods involving movement: before/at removal (for services: within 30 days of supply, 45 days for banks/insurers).",
+    "shortcut_hi": "माल परिवहन होने पर माल हटाने के समय या उससे पहले चालान जारी होना अनिवार्य है (सेवाओं हेतु 30 दिन, बैंकों हेतु 45 दिन)।",
+    "formula_text": "Goods Invoice: Before/at removal | Services: Within 30 days",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — Banking & Insurance",
+    "topic_name": "Basel III Capital Adequacy CAR",
+    "difficulty": "moderate",
+    "question_en": "Under RBI Basel III prudential norms in India, what is the Capital Adequacy Ratio (CRAR) formula designed to safeguard bank solvency?",
+    "question_hi": "भारत में RBI बेसल-III मानदंडों के अंतर्गत बैंक की शोधन क्षमता सुरक्षित रखने हेतु पूंजी पर्याप्तता अनुपात (CAR / CRAR) का सूत्र क्या है?",
+    "options_en": [
+      "(Tier 1 Capital + Tier 2 Capital) / Risk-Weighted Assets (RWA)",
+      "Total Deposits / Total Branches",
+      "Net Profit / Total Loans",
+      "Cash in Vault / Demand Liabilities"
+    ],
+    "options_hi": [
+      "(टियर-1 पूंजी + टियर-2 पूंजी) / जोखिम-भारित परिसंपत्तियाँ (RWA)",
+      "कुल जमा / शाखाएं",
+      "शुद्ध लाभ / ऋण",
+      "नकदी / मांग दायित्व"
+    ],
+    "correct_option": 0,
+    "explanation_en": "RBI mandates minimum 9% CRAR (plus 2.5% Capital Conservation Buffer = 11.5%) so banks absorb credit/market/operational shocks.",
+    "explanation_hi": "CRAR = (टियर-1 + टियर-2 पूंजी) / जोखिम-भारित परिसंपत्तियाँ; RBI के अनुसार भारत में न्यूनतम CRAR 9% (+2.5% CCB = 11.5%) आवश्यक है।",
+    "shortcut_en": "RBI mandates minimum 9% CRAR (plus 2.5% Capital Conservation Buffer = 11.5%) so banks absorb credit/market/operational shocks.",
+    "shortcut_hi": "CRAR = (टियर-1 + टियर-2 पूंजी) / जोखिम-भारित परिसंपत्तियाँ; RBI के अनुसार भारत में न्यूनतम CRAR 9% (+2.5% CCB = 11.5%) आवश्यक है।",
+    "formula_text": "CRAR = (Tier 1 + Tier 2 Cap) / Risk-Weighted Assets (Min 9% RBI)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — Banking & Insurance",
+    "topic_name": "Priority Sector Lending PSL",
+    "difficulty": "moderate",
+    "question_en": "Under RBI Priority Sector Lending (PSL) guidelines, what percentage of Adjusted Net Bank Credit (ANBC) must domestic scheduled commercial banks lend to Priority Sectors (and specifically to Agriculture)?",
+    "question_hi": "RBI के प्राथमिकता क्षेत्र ऋण (PSL) दिशानिर्देशों के अंतर्गत घरेलू अनुसूचित वाणिज्यिक बैंकों को अपनी समायोजित शुद्ध बैंक साख (ANBC) का कितना प्रतिशत प्राथमिकता क्षेत्रों (और विशेषतः कृषि) को देना होता है?",
+    "options_en": [
+      "25% total (5% Agriculture)",
+      "40% total Priority Sector (of which 18% to Agriculture)",
+      "50% total (25% Agriculture)",
+      "75% total for all private universal banks"
+    ],
+    "options_hi": [
+      "कुल 25%",
+      "कुल 40% प्राथमिकता क्षेत्र (जिसमें से 18% कृषि के लिए)",
+      "कुल 50%",
+      "सभी निजी बैंकों हेतु 75%"
+    ],
+    "correct_option": 1,
+    "explanation_en": "40% for domestic SCBs & foreign banks (>=20 branches), with sub-targets: 18% Agriculture (10% small/marginal farmers), 7.5% Micro Enterprises, 12% Weaker Sections; RRBs/SFBs have 75%.",
+    "explanation_hi": "घरेलू वाणिज्यिक बैंकों के लिए कुल 40% ANBC प्राथमिकता क्षेत्र (कृषि 18%, सूक्ष्म उद्यम 7.5%, कमजोर वर्ग 12%) अनिवार्य है (क्षेत्रीय ग्रामीण व लघु वित्त बैंकों हेतु 75%)।",
+    "shortcut_en": "40% for domestic SCBs & foreign banks (>=20 branches), with sub-targets: 18% Agriculture (10% small/marginal farmers), 7.5% Micro Enterprise",
+    "shortcut_hi": "घरेलू वाणिज्यिक बैंकों के लिए कुल 40% ANBC प्राथमिकता क्षेत्र (कृषि 18%, सूक्ष्म उद्यम 7.5%, कमजोर वर्ग 12%) अनिवार्य है (क्षेत्रीय ग्रामीण ",
+    "formula_text": "Domestic SCB PSL = 40% ANBC (Agri 18% | Weaker 12% | Micro 7.5%)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — Banking & Insurance",
+    "topic_name": "NPA Asset Classification Days",
+    "difficulty": "moderate",
+    "question_en": "Under RBI Income Recognition & Asset Classification (IRAC) norms, after how many days of continuous overdue principal or interest does a standard term loan turn into a Non-Performing Asset (NPA)?",
+    "question_hi": "RBI मानदंडों के अंतर्गत मूलधन या ब्याज के लगातार कितने दिनों तक अतिदेय (Overdue) रहने पर एक मानक सावधि ऋण गैर-निष्पादित परिसंपत्ति (NPA) बन जाता है?",
+    "options_en": [
+      "30 days",
+      "60 days",
+      "More than 90 days overdue",
+      "365 days"
+    ],
+    "options_hi": [
+      "30 दिन",
+      "60 दिन",
+      "90 दिनों से अधिक अतिदेय रहने पर",
+      "365 दिन"
+    ],
+    "correct_option": 2,
+    "explanation_en": "SMA-0 (1-30d), SMA-1 (31-60d), SMA-2 (61-90d) -> >90 days becomes Sub-standard NPA -> >12 months Sub-standard becomes Doubtful -> Loss.",
+    "explanation_hi": "90 दिनों से अधिक बकाया रहने पर ऋण NPA (Sub-standard) बन जाता है, फिर 12 माह बाद संदिग्ध (Doubtful) श्रेणी में जाता है।",
+    "shortcut_en": "SMA-0 (1-30d), SMA-1 (31-60d), SMA-2 (61-90d) -> >90 days becomes Sub-standard NPA -> >12 months Sub-standard becomes Doubtful -> Loss.",
+    "shortcut_hi": "90 दिनों से अधिक बकाया रहने पर ऋण NPA (Sub-standard) बन जाता है, फिर 12 माह बाद संदिग्ध (Doubtful) श्रेणी में जाता है।",
+    "formula_text": "NPA threshold = >90 days overdue",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — Banking & Insurance",
+    "topic_name": "Cheque Holder in Due Course",
+    "difficulty": "moderate",
+    "question_en": "Under Section 9 of the Negotiable Instruments Act, 1881, what three strict conditions make a transferee a \"Holder in Due Course\" (receiving stronger defect-free title)?",
+    "question_hi": "परक्राम्य लिखत अधिनियम 1881 की धारा 9 के अंतर्गत किसी धारक को \"यथाविधि धारक\" (Holder in Due Course) बनने हेतु किन तीन कठोर शर्तों को पूरा करना होता है?",
+    "options_en": [
+      "Received as a free gift after maturity date",
+      "Obtained with full knowledge of theft in cash",
+      "Signed solely by a witness",
+      "Obtained for valuable consideration, BEFORE maturity, and in GOOD FAITH without notice of any title defect"
+    ],
+    "options_hi": [
+      "मुफ्त उपहार के रूप में",
+      "चोरी जानते हुए",
+      "केवल गवाह हस्ताक्षर",
+      "मूल्यवान प्रतिफल के बदले, परिपक्वता तिथि से पहले, और सद्भावनापूर्वक (बिना किसी दोष की जानकारी के) प्राप्त किया हो"
+    ],
+    "correct_option": 3,
+    "explanation_en": "A Holder in Due Course gets title free from prior defects (except forgery of drawer/endorser signature, which conveys zero title!).",
+    "explanation_hi": "मूल्यवान प्रतिफल + परिपक्वता से पूर्व + सद्भावना (Good Faith) इन तीनों के होने पर यथाविधि धारक को पूर्व दोषों से मुक्त श्रेष्ठ स्वामित्व मिलता है।",
+    "shortcut_en": "A Holder in Due Course gets title free from prior defects (except forgery of drawer/endorser signature, which conveys zero title!).",
+    "shortcut_hi": "मूल्यवान प्रतिफल + परिपक्वता से पूर्व + सद्भावना (Good Faith) इन तीनों के होने पर यथाविधि धारक को पूर्व दोषों से मुक्त श्रेष्ठ स्वामित्व मिल",
+    "formula_text": "HDC (Sec 9) = Consideration + Before Maturity + Good Faith",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — Cost Accounting",
+    "topic_name": "Make vs Buy Differential Costing",
+    "difficulty": "moderate",
+    "question_en": "A firm manufactures Component K at Direct Material Rs. 12, Direct Labour Rs. 8, Variable Overhead Rs. 5, and Allocated Fixed Overhead Rs. 10 (total Rs. 35/unit). Fixed overhead remains UNCHANGED even if outsourced. An outside vendor offers Component K at Rs. 23/unit. Should the firm Make or Buy?",
+    "question_hi": "एक कंपनी पुर्जा K ₹12 सामग्री, ₹8 श्रम, ₹5 परिवर्ती उपरिब्यय तथा ₹10 आवंटित स्थायी उपरिब्यय (कुल ₹35) पर बनाती है। आउटसोर्स करने पर भी स्थायी उपरिब्यय अपरिवर्तित रहता है। बाहरी आपूर्तिकर्ता ₹23/इकाई पर देने को तैयार है। फर्म को बनाना चाहिए या खरीदना?",
+    "options_en": [
+      "MAKE in-house (saves Rs. 12/unit)",
+      "BUY from outside vendor (saves Rs. 2 per unit, because in-house relevant marginal cost is Rs. 25 > Rs. 23)",
+      "Indifferent because 35 vs 23 includes sunk rent",
+      "MAKE in-house only if price is below Rs. 10"
+    ],
+    "options_hi": [
+      "अंदर बनाएं (₹12 बचत)",
+      "बाहर से खरीदें (प्रति इकाई ₹2 की बचत, क्योंकि आंतरिक प्रासंगिक परिवर्ती लागत ₹25 > ₹23 है)",
+      "कोई अंतर नहीं",
+      "₹10 से कम पर खरीदें"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Unavoidable Fixed Overhead (Rs. 10) continues either way (irrelevant!). Relevant in-house Marginal Cost = 12 + 8 + 5 = Rs. 25 vs External Purchase Rs. 23 => Buying saves Rs. 2/unit!",
+    "explanation_hi": "अपरिवर्तनीय स्थायी व्यय (₹10) दोनों स्थितियों में लगेगा, अतः तुलना केवल परिवर्ती लागत (12+8+5 = ₹25) बनाम क्रय मूल्य (₹23) से होगी। बाहर से खरीदने पर ₹2 प्रति इकाई की बचत होगी।",
+    "shortcut_en": "Unavoidable Fixed Overhead (Rs. 10) continues either way (irrelevant!). Relevant in-house Marginal Cost = 12 + 8 + 5 = Rs. 25 vs External Pu",
+    "shortcut_hi": "अपरिवर्तनीय स्थायी व्यय (₹10) दोनों स्थितियों में लगेगा, अतः तुलना केवल परिवर्ती लागत (12+8+5 = ₹25) बनाम क्रय मूल्य (₹23) से होगी। बाहर से ",
+    "formula_text": "Compare Relevant Marginal Cost vs Supplier Price",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — Cost Accounting",
+    "topic_name": "EOQ Exact Calculation & Ordering Freq",
+    "difficulty": "hard",
+    "question_en": "A manufacturer requires 3,600 units annually. Ordering cost is Rs. 150 per order and annual carrying cost is Rs. 12 per unit. Compute (i) Economic Order Quantity (EOQ) and (ii) Optimal Number of Orders per year.",
+    "question_hi": "एक निर्माता को वार्षिक 3,600 इकाइयों की आवश्यकता है। आदेश लागत ₹150 प्रति आदेश और वार्षिक भंडारण लागत ₹12 प्रति इकाई है। (i) EOQ और (ii) प्रति वर्ष इष्टतम आदेश संख्या ज्ञात कीजिए।",
+    "options_en": [
+      "EOQ = 300 units; Optimal Orders = 12 orders/year",
+      "EOQ = 150 units; Optimal Orders = 24 orders/year",
+      "EOQ = 600 units; Optimal Orders = 6 orders/year",
+      "EOQ = 450 units; Optimal Orders = 8 orders/year"
+    ],
+    "options_hi": [
+      "EOQ = 300 इकाइयाँ; इष्टतम आदेश = 12 आदेश/वर्ष",
+      "150 व 24",
+      "600 व 6",
+      "450 व 8"
+    ],
+    "correct_option": 0,
+    "explanation_en": "EOQ = sqrt(2 * 3,600 * 150 / 12) = sqrt(90,000) = 300 units. Number of orders = D / EOQ = 3,600 / 300 = 12 orders/year (Total ordering cost = 12*150 = Rs. 1,800 == Total carrying cost = 150*12 = Rs. 1,800!).",
+    "explanation_hi": "EOQ = sqrt(2*3600*150/12) = sqrt(90,000) = 300 इकाइयाँ। आदेश संख्या = 3600/300 = 12 आदेश/वर्ष।",
+    "shortcut_en": "EOQ = sqrt(2 * 3,600 * 150 / 12) = sqrt(90,000) = 300 units. Number of orders = D / EOQ = 3,600 / 300 = 12 orders/year (Total ordering cost ",
+    "shortcut_hi": "EOQ = sqrt(2*3600*150/12) = sqrt(90,000) = 300 इकाइयाँ। आदेश संख्या = 3600/300 = 12 आदेश/वर्ष।",
+    "formula_text": "At EOQ: Annual Ordering Cost == Annual Holding Cost",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — Cost Accounting",
+    "topic_name": "Key Limiting Factor Contribution Mix",
+    "difficulty": "hard",
+    "question_en": "A factory has limited Machine Hours (max capacity). Product X: Contribution = Rs. 40/unit, requires 2 machine hrs/unit. Product Y: Contribution = Rs. 45/unit, requires 3 machine hrs/unit. Which product gets FIRST production priority to maximize profit?",
+    "question_hi": "एक कारखाने में मशीन घंटे सीमित संसाधन हैं। उत्पाद X: अंशदान ₹40/इकाई (2 मशीन घंटे लेता है); उत्पाद Y: अंशदान ₹45/इकाई (3 मशीन घंटे लेता है)। लाभ अधिकतम करने हेतु पहले किस उत्पाद को प्राथमिकता मिलेगी?",
+    "options_en": [
+      "Product Y (because contribution per unit Rs. 45 > Rs. 40)",
+      "Produce both equally regardless of machine hours",
+      "Product X (Contribution per Machine Hour = Rs. 20/hr > Product Y Rs. 15/hr)",
+      "Product with higher Selling Price per unit"
+    ],
+    "options_hi": [
+      "उत्पाद Y (₹45 > ₹40)",
+      "दोनों बराबर",
+      "उत्पाद X (प्रति मशीन घंटा अंशदान = ₹20/घंटा > उत्पाद Y ₹15/घंटा)",
+      "अधिक विक्रय मूल्य वाला"
+    ],
+    "correct_option": 2,
+    "explanation_en": "When a Key Limiting Factor (machine hours, skilled labour, raw material kg) constrains production, ALWAYS rank products by Contribution PER UNIT OF KEY FACTOR!",
+    "explanation_hi": "जब कोई संसाधन सीमित हो, तो प्रति-इकाई अंशदान नहीं बल्कि \"प्रति सीमित संसाधन इकाई अंशदान\" (X: 40/2 = ₹20/घंटा बनाम Y: 45/3 = ₹15/घंटा) देखकर प्राथमिकता तय की जाती है।",
+    "shortcut_en": "When a Key Limiting Factor (machine hours, skilled labour, raw material kg) constrains production, ALWAYS rank products by Contribution PER ",
+    "shortcut_hi": "जब कोई संसाधन सीमित हो, तो प्रति-इकाई अंशदान नहीं बल्कि \"प्रति सीमित संसाधन इकाई अंशदान\" (X: 40/2 = ₹20/घंटा बनाम Y: 45/3 = ₹15/घंटा) देखकर ",
+    "formula_text": "Rank by Contribution per Key Limiting Factor unit",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — Cost Accounting",
+    "topic_name": "Equivalent Production FIFO Process",
+    "difficulty": "hard",
+    "question_en": "In Process Costing with Work-in-Progress (WIP): Opening WIP = 200 units (100% complete in Material, 40% complete in Labour/OH); Units started = 1,000; Closing WIP = 300 units (100% Material, 60% Labour/OH); Completed & transferred = 900 units (zero loss). Under FIFO Equivalent Production, find Equivalent Units for Labour/Overhead.",
+    "question_hi": "प्रक्रिया लागत में: प्रारंभिक WIP = 200 इकाइयाँ (श्रम में 40% पूर्ण); नई डाली गई = 1,000; अंतिम WIP = 300 इकाइयाँ (श्रम में 60% पूर्ण); पूर्ण उत्पादित = 900 इकाइयाँ। FIFO समतुल्य उत्पादन विधि से श्रम हेतु समतुल्य इकाइयाँ ज्ञात कीजिए।",
+    "options_en": [
+      "1,080 equivalent units (Weighted Average)",
+      "900 equivalent units",
+      "980 equivalent units",
+      "1,000 equivalent units"
+    ],
+    "options_hi": [
+      "1,080 (भारित औसत)",
+      "900",
+      "980",
+      "1,000 समतुल्य इकाइयाँ"
+    ],
+    "correct_option": 3,
+    "explanation_en": "FIFO measures work done ONLY in the current period: Remaining on Opening WIP = 200 * (100% - 40%) = 120; Started & Completed = 900 - 200 = 700 (100% = 700); Closing WIP = 300 * 60% = 180. Total = 120 + 700 + 180 = 1,000 equivalent units!",
+    "explanation_hi": "FIFO में इस अवधि का कार्य: प्रारंभिक WIP का शेष 60% (200*0.6 = 120) + इस माह शुरू व पूर्ण (700) + अंतिम WIP का 60% (180) = 1,000 समतुल्य इकाइयाँ।",
+    "shortcut_en": "FIFO measures work done ONLY in the current period: Remaining on Opening WIP = 200 * (100% - 40%) = 120; Started & Completed = 900 - 200 = 7",
+    "shortcut_hi": "FIFO में इस अवधि का कार्य: प्रारंभिक WIP का शेष 60% (200*0.6 = 120) + इस माह शुरू व पूर्ण (700) + अंतिम WIP का 60% (180) = 1,000 समतुल्य इका",
+    "formula_text": "FIFO Eq Units = OpenWIP*(1-d_op) + Started&Comp + CloseWIP*d_cl",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — Financial Markets",
+    "topic_name": "Put-Call Parity Pricing Formula",
+    "difficulty": "hard",
+    "question_en": "Under European Options Put-Call Parity (assuming zero dividends): C + PV(K) = P + S_0. If Stock S_0 = Rs. 500, Strike PV(K) = Rs. 480, and Put P = Rs. 15, find the arbitrage-free European Call price C.",
+    "question_hi": "लाभांश-रहित यूरोपीय विकल्पों के पुट-कॉल समता नियम C + PV(K) = P + S_0 के अनुसार, यदि शेयर S_0 = ₹500, स्ट्राइक का वर्तमान मूल्य PV(K) = ₹480 तथा पुट मूल्य P = ₹15 है, तो कॉल मूल्य C क्या होगा?",
+    "options_en": [
+      "Rs. 20",
+      "Rs. 35",
+      "Rs. 45",
+      "Rs. 5"
+    ],
+    "options_hi": [
+      "₹20",
+      "₹35",
+      "₹45",
+      "₹5"
+    ],
+    "correct_option": 1,
+    "explanation_en": "C = P + S_0 - PV(K) = 15 + 500 - 480 = Rs. 35.",
+    "explanation_hi": "पुट-कॉल समता से C = P + S_0 - PV(K) = 15 + 500 - 480 = ₹35।",
+    "shortcut_en": "C = P + S_0 - PV(K) = 15 + 500 - 480 = Rs. 35.",
+    "shortcut_hi": "पुट-कॉल समता से C = P + S_0 - PV(K) = 15 + 500 - 480 = ₹35।",
+    "formula_text": "Put-Call Parity: C + K e^(-rT) = P + S_0",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — Financial Markets",
+    "topic_name": "Bond Yield Duration Interest Risk",
+    "difficulty": "hard",
+    "question_en": "Between two default-free government bonds both yielding 7% YTM: Bond A matures in 3 years (10% coupon), while Bond B is a 15-year Zero-Coupon bond. Which bond suffers LARGER percentage price drop if market interest rates jump by +1%?",
+    "question_hi": "दो जोखिम-रहित सरकारी बॉन्ड दोनों 7% YTM देते हैं: बॉन्ड A 3 वर्ष में परिपक्व (10% कूपन), और बॉन्ड B 15-वर्षीय शून्य-कूपन बॉन्ड है। ब्याज दर 1% बढ़ने पर किस बॉन्ड की कीमत में अधिक प्रतिशत गिरावट आएगी?",
+    "options_en": [
+      "Bond B (15-year Zero-Coupon bond, because Macaulay Duration is maximum = 15 years)",
+      "Bond A (3-year high coupon)",
+      "Both fall by exactly 1%",
+      "Bond prices rise when market interest rates rise"
+    ],
+    "options_hi": [
+      "बॉन्ड B (15-वर्षीय शून्य-कूपन बॉन्ड, क्योंकि इसकी अवधि 15 वर्ष अधिकतम है)",
+      "बॉन्ड A",
+      "दोनों ठीक 1% गिरेंगे",
+      "ब्याज बढ़ने पर बॉन्ड कीमत बढ़ती है"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Bond price varies inversely with yield; longer maturity and lower/zero coupon both sharply increase Modified Duration (interest-rate sensitivity).",
+    "explanation_hi": "ब्याज दर बढ़ने पर बॉन्ड मूल्य घटता है; अधिक परिपक्वता अवधि व कम कूपन होने से शून्य-कूपन दीर्घ बॉन्ड की कीमत संवेदनशीलता सर्वाधिक होती है।",
+    "shortcut_en": "Bond price varies inversely with yield; longer maturity and lower/zero coupon both sharply increase Modified Duration (interest-rate sensiti",
+    "shortcut_hi": "ब्याज दर बढ़ने पर बॉन्ड मूल्य घटता है; अधिक परिपक्वता अवधि व कम कूपन होने से शून्य-कूपन दीर्घ बॉन्ड की कीमत संवेदनशीलता सर्वाधिक होती है।",
+    "formula_text": "Longer maturity + Lower coupon => Higher Duration => Higher rate risk",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — Business Law",
+    "topic_name": "Contract Breach Hadley vs Baxendale",
+    "difficulty": "hard",
+    "question_en": "Under Section 73 of the Indian Contract Act (codifying Hadley vs Baxendale), when are Special (Consequential) Damages recoverable upon breach of contract?",
+    "question_hi": "भारतीय संविदा अधिनियम की धारा 73 (हैडली बनाम बैक्सेंडेल नियम) के अंतर्गत संविदा भंग होने पर विशेष (परिणामी) हर्जाना कब वसूला जा सकता है?",
+    "options_en": [
+      "Remote indirect losses are always recoverable even without notice",
+      "Punitive exemplary damages are standard for every commercial delay",
+      "Zero damages apply unless criminal fraud is proven",
+      "ONLY if the defaulting party had explicit prior notice of those special circumstances at the time of entering the contract (while ordinary natural damages are always recoverable)"
+    ],
+    "options_hi": [
+      "बिना सूचना के भी दूरस्थ हानि देय",
+      "सदैव दंडात्मक हर्जाना",
+      "अपराध सिद्ध होने पर ही",
+      "केवल तभी जब संविदा करते समय ही भंग करने वाले पक्ष को उन विशेष परिस्थितियों की पूर्व सूचना दे दी गई हो (जबकि सामान्य हर्जाना सदैव देय है)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Sec 73 awards ordinary damages arising naturally in the usual course, plus foreseeable special damages communicated when contracting — never remote/indirect damages.",
+    "explanation_hi": "धारा 73 के तहत स्वाभाविक सामान्य क्षति सदैव देय है, किंतु विशेष क्षति तभी मिलती है जब अनुबंध के समय उसकी विशेष जानकारी दी गई हो।",
+    "shortcut_en": "Sec 73 awards ordinary damages arising naturally in the usual course, plus foreseeable special damages communicated when contracting — never",
+    "shortcut_hi": "धारा 73 के तहत स्वाभाविक सामान्य क्षति सदैव देय है, किंतु विशेष क्षति तभी मिलती है जब अनुबंध के समय उसकी विशेष जानकारी दी गई हो।",
+    "formula_text": "Sec 73: Ordinary always | Special only if known at contract time",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — GST & Indirect Tax",
+    "topic_name": "GST Output Liability & ITC Offset Order",
+    "difficulty": "hard",
+    "question_en": "Under amended Section 49(5) / Rule 88A of CGST Act, if a taxpayer has Rs. 20,000 IGST Input Tax Credit, Rs. 8,000 CGST ITC, and Rs. 8,000 SGST ITC, which liability MUST IGST Credit be exhausted against FIRST before CGST/SGST ITC can be used?",
+    "question_hi": "संशोधित CGST नियम 88A / धारा 49(5) के अंतर्गत यदि किसी करदाता के पास ₹20,000 IGST ITC, ₹8,000 CGST ITC व ₹8,000 SGST ITC है, तो CGST/SGST क्रेडिट उपयोग करने से पहले IGST ITC का समायोजन सबसे पहले किस कर के विरुद्ध करना अनिवार्य है?",
+    "options_en": [
+      "Must pay CGST using SGST ITC cross-credit first",
+      "IGST Output liability FIRST (and remaining IGST ITC can then offset CGST or SGST in any order, BEFORE utilizing CGST/SGST ITC)",
+      "CGST ITC must be exhausted against SGST output before IGST",
+      "IGST ITC cannot be adjusted against SGST liability"
+    ],
+    "options_hi": [
+      "SGST ITC से CGST भरें",
+      "सबसे पहले IGST दायित्व के विरुद्ध (और शेष IGST क्रेडिट को CGST या SGST में किसी भी क्रम में उपयोग करने के बाद ही CGST/SGST ITC प्रयोग होगा)",
+      "CGST से SGST भरें",
+      "IGST को SGST में नहीं घटा सकते"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Crucial GST rule: IGST credit must be fully exhausted first (IGST -> IGST, then CGST/SGST in any proportion); also CGST ITC and SGST ITC can NEVER cross-offset each other!",
+    "explanation_hi": "नियम 88A: पहले IGST ITC को पूरा समाप्त करें (पहले IGST फिर CGST/SGST किसी भी क्रम में); ध्यान रहे CGST और SGST का ITC आपस में कभी समायोजित नहीं होता!",
+    "shortcut_en": "Crucial GST rule: IGST credit must be fully exhausted first (IGST -> IGST, then CGST/SGST in any proportion); also CGST ITC and SGST ITC can",
+    "shortcut_hi": "नियम 88A: पहले IGST ITC को पूरा समाप्त करें (पहले IGST फिर CGST/SGST किसी भी क्रम में); ध्यान रहे CGST और SGST का ITC आपस में कभी समायोजित न",
+    "formula_text": "Rule 88A: Exhaust IGST ITC first | CGST <-> SGST cross-setoff forbidden",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — Banking & Insurance",
+    "topic_name": "SLR & CRR Liquidity Multiplier",
+    "difficulty": "hard",
+    "question_en": "How do CRR (Cash Reserve Ratio) and SLR (Statutory Liquidity Ratio) differ operationally for Indian commercial banks?",
+    "question_hi": "भारतीय वाणिज्यिक बैंकों के लिए नकद आरक्षित अनुपात (CRR) और सांविधिक तरलता अनुपात (SLR) संचालन की दृष्टि से कैसे भिन्न हैं?",
+    "options_en": [
+      "Banks earn 7% interest from RBI on CRR balances",
+      "SLR consists strictly of real estate and factory machinery",
+      "CRR is maintained strictly in CASH with RBI (earning zero interest); SLR is maintained by the bank itself in liquid assets (Cash, Gold, approved Govt Securities earning return)",
+      "Both CRR and SLR must be held as physical gold bars inside RBI"
+    ],
+    "options_hi": [
+      "CRR पर 7% ब्याज मिलता है",
+      "SLR में अचल संपत्ति होती है",
+      "CRR केवल नकदी के रूप में RBI के पास रखा जाता है (शून्य ब्याज); SLR बैंक स्वयं तरल संपत्तियों (नकदी, सोना, सरकारी प्रतिभूतियों) के रूप में रखता है जिस पर ब्याज मिलता है",
+      "दोनों सोना के रूप में"
+    ],
+    "correct_option": 2,
+    "explanation_en": "CRR is governed by RBI Act 1934 (Sec 42); SLR is governed by Banking Regulation Act 1949 (Sec 24).",
+    "explanation_hi": "CRR RBI अधिनियम 1934 की धारा 42 (नकद RBI के पास, कोई ब्याज नहीं) और SLR बैंकिंग विनियमन अधिनियम 1949 की धारा 24 (बैंक के पास सरकारी प्रतिभूति/सोना/नकद) के तहत है।",
+    "shortcut_en": "CRR is governed by RBI Act 1934 (Sec 42); SLR is governed by Banking Regulation Act 1949 (Sec 24).",
+    "shortcut_hi": "CRR RBI अधिनियम 1934 की धारा 42 (नकद RBI के पास, कोई ब्याज नहीं) और SLR बैंकिंग विनियमन अधिनियम 1949 की धारा 24 (बैंक के पास सरकारी प्रतिभूत",
+    "formula_text": "CRR=Cash@RBI (Sec 42 RBI Act) | SLR=Liquid G-Secs/Gold/Cash@Bank (Sec 24 BR Act)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — Cost Accounting",
+    "topic_name": "Flexible Budget Semi-Variable Split",
+    "difficulty": "hard",
+    "question_en": "At 60% capacity (6,000 units), total maintenance cost is Rs. 48,000. At 90% capacity (9,000 units), total maintenance cost is Rs. 60,000. Using the High-Low Method, find Variable Cost per unit and Total Fixed Cost component.",
+    "question_hi": "60% क्षमता (6,000 इकाइयाँ) पर कुल रखरखाव लागत ₹48,000 तथा 90% क्षमता (9,000 इकाइयाँ) पर कुल लागत ₹60,000 है। उच्च-निम्न विधि से प्रति इकाई परिवर्ती लागत और कुल स्थायी लागत ज्ञात कीजिए।",
+    "options_en": [
+      "Variable = Rs. 4/unit; Fixed Cost = Rs. 24,000",
+      "Variable = Rs. 8/unit; Fixed Cost = Rs. 0",
+      "Variable = Rs. 5/unit; Fixed Cost = Rs. 18,000",
+      "Variable = Rs. 4/unit; Fixed Cost = Rs. 36,000"
+    ],
+    "options_hi": [
+      "परिवर्ती = ₹4/इकाई; स्थायी लागत = ₹24,000",
+      "₹8 व ₹0",
+      "₹5 व ₹18,000",
+      "₹4 व ₹36,000"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Variable per unit = (60,000 - 48,000) / (9,000 - 6,000) = 12,000 / 3,000 = Rs. 4/unit. Fixed = Total(6000) - 6000*4 = 48,000 - 24,000 = Rs. 24,000!",
+    "explanation_hi": "प्रति इकाई परिवर्ती लागत = (60,000 - 48,000)/(9,000 - 6,000) = ₹4/इकाई। स्थायी लागत = 48,000 - 6,000*4 = ₹24,000।",
+    "shortcut_en": "Variable per unit = (60,000 - 48,000) / (9,000 - 6,000) = 12,000 / 3,000 = Rs. 4/unit. Fixed = Total(6000) - 6000*4 = 48,000 - 24,000 = Rs. ",
+    "shortcut_hi": "प्रति इकाई परिवर्ती लागत = (60,000 - 48,000)/(9,000 - 6,000) = ₹4/इकाई। स्थायी लागत = 48,000 - 6,000*4 = ₹24,000।",
+    "formula_text": "High-Low: V = (C2-C1)/(U2-U1), F = C - V*U",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce, Costing & Tax",
+    "chapter_name": "B.Com. — Banking & Insurance",
+    "topic_name": "Insurance Subrogation vs Contribution",
+    "difficulty": "hard",
+    "question_en": "A warehouse insured with Insurer A (Rs. 60 Lakh) and Insurer B (Rs. 40 Lakh) suffers fire damage of Rs. 30 Lakh due to a third-party electric contractor negligence. Explain how Contribution and Subrogation apply:",
+    "question_hi": "एक गोदाम का बीमा कंपनी A से ₹60 लाख और कंपनी B से ₹40 लाख का है। तीसरे पक्ष की लापरवाही से ₹30 लाख की आग क्षति होती है। यहाँ अंशदान (Contribution) और स्थानापन्नता (Subrogation) कैसे लागू होंगे?",
+    "options_en": [
+      "Owner collects Rs. 30L separately from both A and B (total Rs. 60L profit)",
+      "Owner sues third party AND retains Rs. 30L from insurers simultaneously",
+      "Contribution: Insurers A & B pay proportionally in 60:40 ratio (Rs. 18L & Rs. 12L, total capped at Rs. 30L); Subrogation: After paying, A & B step into owner shoes to sue the negligent third party",
+      "Neither insurer contributes when two policies exist"
+    ],
+    "options_hi": [
+      "मालिक दोनों से ₹30-30 लाख (कुल ₹60L) लेगा",
+      "तीसरे पक्ष व बीमा दोनों से दोगुना लेगा",
+      "अंशदान: A व B 60:40 के अनुपात में मिलकर ₹30 लाख (₹18L व ₹12L) चुकाएंगे; स्थानापन्नता: भुगतान के बाद वे मालिक के स्थान पर लापरवाह तीसरे पक्ष से वसूली का अधिकार प्राप्त करेंगे",
+      "कोई भुगतान नहीं"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Property/Fire insurance obeys Indemnity (no profit from loss): Contribution prevents double recovery; Subrogation transfers third-party recovery rights to insurers post-settlement.",
+    "explanation_hi": "क्षतिपूर्ति सिद्धांत के तहत दो बीमा होने पर अंशदान (60:40 अनुपात में ₹18L व ₹12L) और तीसरे पक्ष की गलती होने पर स्थानापन्नता (Subrogation) लागू होती है।",
+    "shortcut_en": "Property/Fire insurance obeys Indemnity (no profit from loss): Contribution prevents double recovery; Subrogation transfers third-party reco",
+    "shortcut_hi": "क्षतिपूर्ति सिद्धांत के तहत दो बीमा होने पर अंशदान (60:40 अनुपात में ₹18L व ₹12L) और तीसरे पक्ष की गलती होने पर स्थानापन्नता (Subrogation) ल",
+    "formula_text": "Contribution = Pro-rata sharing | Subrogation = Insurer assumes recovery rights",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  }
+]

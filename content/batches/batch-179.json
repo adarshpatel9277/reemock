@@ -1,0 +1,1702 @@
+[
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Financial Accounting",
+    "topic_name": "Accounting Concepts GAAP",
+    "difficulty": "easy",
+    "question_en": "Which accounting concept treats a business enterprise as completely separate and distinct from its owners for recording transactions?",
+    "question_hi": "कौन-सी लेखांकन अवधारणा लेनदेन दर्ज करने के लिए किसी व्यावसायिक उद्यम को उसके स्वामियों से पूर्णतः पृथक मानती है?",
+    "options_en": [
+      "Going Concern Concept",
+      "Money Measurement Concept",
+      "Business Entity Concept",
+      "Accrual Concept"
+    ],
+    "options_hi": [
+      "चालू व्यवसाय अवधारणा",
+      "मुद्रा मापन अवधारणा",
+      "व्यावसायिक इकाई अवधारणा (Business Entity Concept)",
+      "उपार्जन अवधारणा"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Under Business Entity Concept, owner capital invested is recorded as an internal liability of the firm.",
+    "explanation_hi": "व्यावसायिक इकाई अवधारणा के अनुसार स्वामी की पूंजी व्यवसाय के लिए एक देयता मानी जाती है।",
+    "shortcut_en": "Under Business Entity Concept, owner capital invested is recorded as an internal liability of the firm.",
+    "shortcut_hi": "व्यावसायिक इकाई अवधारणा के अनुसार स्वामी की पूंजी व्यवसाय के लिए एक देयता मानी जाती है।",
+    "formula_text": "Business != Owner -> Business Entity Concept",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Financial Accounting",
+    "topic_name": "Accounting Conventions",
+    "difficulty": "easy",
+    "question_en": "Under which accounting convention is closing inventory valued at \"Cost or Net Realizable Value (NRV), whichever is LOWER\"?",
+    "question_hi": "किस लेखांकन परंपरा के अंतर्गत अंतिम रहतिया (Closing Stock) का मूल्यांकन \"लागत या शुद्ध वसूली योग्य मूल्य, जो भी कम हो\" पर किया जाता है?",
+    "options_en": [
+      "Materiality Convention",
+      "Consistency Convention",
+      "Conservatism (Prudence) Convention",
+      "Full Disclosure Convention"
+    ],
+    "options_hi": [
+      "सारता परंपरा",
+      "एकरूपता परंपरा",
+      "रूढ़िवादिता / सतर्कता परंपरा (Conservatism)",
+      "पूर्ण प्रकटीकरण परंपरा"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Prudence mandates anticipating no unrealized profits while providing for all known possible losses.",
+    "explanation_hi": "रूढ़िवादिता परंपरा संभावित हानियों का प्रावधान करती है किंतु अनार्जित लाभों को शामिल नहीं करती।",
+    "shortcut_en": "Prudence mandates anticipating no unrealized profits while providing for all known possible losses.",
+    "shortcut_hi": "रूढ़िवादिता परंपरा संभावित हानियों का प्रावधान करती है किंतु अनार्जित लाभों को शामिल नहीं करती।",
+    "formula_text": "Anticipate no profit, provide for all losses = Conservatism",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Financial Accounting",
+    "topic_name": "Golden Rules of Accounting",
+    "difficulty": "easy",
+    "question_en": "In Double-Entry Bookkeeping, what is the golden rule for a Nominal Account (expenses, losses, incomes, gains)?",
+    "question_hi": "दोहरा लेखा प्रणाली में नाममात्र खाते (व्यय, हानि, आय, लाभ) के लिए स्वर्णिम नियम क्या है?",
+    "options_en": [
+      "Debit all expenses and losses; Credit all incomes and gains",
+      "Debit what comes in; Credit what goes out",
+      "Debit the receiver; Credit the giver",
+      "Credit all assets; Debit all liabilities"
+    ],
+    "options_hi": [
+      "सभी व्यय व हानियों को डेबिट करें; सभी आय व लाभों को क्रेडिट करें",
+      "जो आए उसे डेबिट",
+      "पाने वाले को डेबिट",
+      "संपत्ति क्रेडिट"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Personal = Receiver Dr / Giver Cr; Real = Comes in Dr / Goes out Cr; Nominal = Expenses/Losses Dr / Incomes/Gains Cr.",
+    "explanation_hi": "व्यक्तिगत = पाने वाला Dr / देने वाला Cr; वास्तविक = आए Dr / जाए Cr; नाममात्र = व्यय Dr / आय Cr।",
+    "shortcut_en": "Personal = Receiver Dr / Giver Cr; Real = Comes in Dr / Goes out Cr; Nominal = Expenses/Losses Dr / Incomes/Gains Cr.",
+    "shortcut_hi": "व्यक्तिगत = पाने वाला Dr / देने वाला Cr; वास्तविक = आए Dr / जाए Cr; नाममात्र = व्यय Dr / आय Cr।",
+    "formula_text": "Nominal: Dr Expenses/Losses, Cr Incomes/Gains",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Financial Accounting",
+    "topic_name": "Depreciation Methods",
+    "difficulty": "easy",
+    "question_en": "In the Straight-Line Method (SLM) of depreciation, what is the annual depreciation on a machine costing Rs. 1,20,000 with scrap value Rs. 20,000 and useful life 5 years?",
+    "question_hi": "मूल्यह्रास की सीधी रेखा विधि (SLM) में ₹1,20,000 लागत वाली मशीन जिसका अवशिष्ट मूल्य ₹20,000 और उपयोगी जीवन 5 वर्ष है, का वार्षिक मूल्यह्रास क्या होगा?",
+    "options_en": [
+      "Rs. 24,000 per year",
+      "Rs. 20,000 per year",
+      "Rs. 16,000 per year",
+      "Rs. 28,000 per year"
+    ],
+    "options_hi": [
+      "₹24,000 प्रति वर्ष",
+      "₹20,000 प्रति वर्ष",
+      "₹16,000 प्रति वर्ष",
+      "₹28,000 प्रति वर्ष"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Annual Depreciation = (Cost - Salvage) / Useful Life = (1,20,000 - 20,000) / 5 = Rs. 20,000.",
+    "explanation_hi": "वार्षिक मूल्यह्रास = (लागत - अवशिष्ट मूल्य) / जीवन = (1,20,000 - 20,000) / 5 = ₹20,000।",
+    "shortcut_en": "Annual Depreciation = (Cost - Salvage) / Useful Life = (1,20,000 - 20,000) / 5 = Rs. 20,000.",
+    "shortcut_hi": "वार्षिक मूल्यह्रास = (लागत - अवशिष्ट मूल्य) / जीवन = (1,20,000 - 20,000) / 5 = ₹20,000।",
+    "formula_text": "SLM Dep = (Cost - Scrap) / Life",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Financial Accounting",
+    "topic_name": "Trial Balance Errors",
+    "difficulty": "easy",
+    "question_en": "Which type of accounting error does a Trial Balance FAIL to detect automatically because both debit and credit totals remain equal?",
+    "question_hi": "तलपट (Trial Balance) किस प्रकार की लेखांकन त्रुटि को स्वतः पकड़ने में असफल रहता है क्योंकि डेबिट और क्रेडिट का योग बराबर बना रहता है?",
+    "options_en": [
+      "Wrong totaling of Purchase Book only",
+      "Posting only debit side of a cash receipt without credit",
+      "Casting error on one ledger column",
+      "Error of Omission (completely omitting a transaction from journal) and Compensating Errors"
+    ],
+    "options_hi": [
+      "केवल क्रय बही जोड़ गलती",
+      "केवल डेबिट प्रविष्टि",
+      "एक कॉलम योग त्रुटि",
+      "भूल की अशुद्धि (संपूर्ण लेनदेन दर्ज न करना) और क्षतिपूरक अशुद्धियाँ"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Two-sided errors (complete omission, error of principle, compensating errors) leave Trial Balance totals agreeing.",
+    "explanation_hi": "द्वि-पक्षीय अशुद्धियाँ (पूर्ण भूल, सैद्धांतिक त्रुटि, क्षतिपूरक त्रुटि) तलपट के मिलान को प्रभावित नहीं करतीं।",
+    "shortcut_en": "Two-sided errors (complete omission, error of principle, compensating errors) leave Trial Balance totals agreeing.",
+    "shortcut_hi": "द्वि-पक्षीय अशुद्धियाँ (पूर्ण भूल, सैद्धांतिक त्रुटि, क्षतिपूरक त्रुटि) तलपट के मिलान को प्रभावित नहीं करतीं।",
+    "formula_text": "Not revealed by Trial Balance: Complete omission, Principle, Compensating",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Corporate Accounting",
+    "topic_name": "Schedule III Balance Sheet",
+    "difficulty": "easy",
+    "question_en": "Under Schedule III of the Companies Act, 2013, under which major equity/liability heading is \"Securities Premium Reserve\" shown?",
+    "question_hi": "कंपनी अधिनियम 2013 की अनुसूची III के अंतर्गत \"प्रतिभूति प्रीमियम संचय\" को किस प्रमुख शीर्षक के अंतर्गत दिखाया जाता है?",
+    "options_en": [
+      "Non-Current Liabilities",
+      "Current Liabilities",
+      "Shareholders Funds -> Reserves and Surplus",
+      "Share Capital directly"
+    ],
+    "options_hi": [
+      "गैर-चालू दायित्व",
+      "चालू दायित्व",
+      "शेयरधारक निधि -> संचय एवं आधिक्य (Reserves and Surplus)",
+      "सीधे अंश पूंजी"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Securities Premium, Capital Reserve, General Reserve, and Statement of P&L surplus appear under Reserves and Surplus.",
+    "explanation_hi": "प्रतिभूति प्रीमियम, पूंजी संचय व सामान्य संचय \"संचय एवं आधिक्य\" उप-शीर्षक में आते हैं।",
+    "shortcut_en": "Securities Premium, Capital Reserve, General Reserve, and Statement of P&L surplus appear under Reserves and Surplus.",
+    "shortcut_hi": "प्रतिभूति प्रीमियम, पूंजी संचय व सामान्य संचय \"संचय एवं आधिक्य\" उप-शीर्षक में आते हैं।",
+    "formula_text": "Schedule III: Securities Premium -> Reserves and Surplus",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Corporate Accounting",
+    "topic_name": "Buyback & Bonus Shares",
+    "difficulty": "easy",
+    "question_en": "From which reserves can fully paid-up Bonus Shares legally be issued by a company under Section 63 of the Companies Act, 2013?",
+    "question_hi": "कंपनी अधिनियम 2013 की धारा 63 के अंतर्गत एक कंपनी किन संचयों में से पूर्णतः चुकता बोनस अंश निर्गमित कर सकती है?",
+    "options_en": [
+      "Revaluation Reserve created from fixed asset upward revaluation",
+      "Free Reserves, Securities Premium Account, and Capital Redemption Reserve (CRR)",
+      "Unclaimed Dividends Account only",
+      "Bank Overdraft limits"
+    ],
+    "options_hi": [
+      "पुनर्मूल्यांकन संचय से",
+      "मुक्त संचय, प्रतिभूति प्रीमियम खाता और पूंजी शोधन संचय (CRR)",
+      "अदावी लाभांश से",
+      "बैंक ओवरड्राफ्ट से"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Section 63 strictly prohibits using Revaluation Reserve for issuing bonus shares.",
+    "explanation_hi": "धारा 63 के अनुसार बोनस अंश मुक्त संचय, प्रतिभूति प्रीमियम या CRR से दिए जा सकते हैं, किंतु पुनर्मूल्यांकन संचय (Revaluation Reserve) से नहीं।",
+    "shortcut_en": "Section 63 strictly prohibits using Revaluation Reserve for issuing bonus shares.",
+    "shortcut_hi": "धारा 63 के अनुसार बोनस अंश मुक्त संचय, प्रतिभूति प्रीमियम या CRR से दिए जा सकते हैं, किंतु पुनर्मूल्यांकन संचय (Revaluation Reserve) से नहीं",
+    "formula_text": "Bonus Shares permitted: Free Reserves + Sec Prem + CRR (NO Revaluation Res!)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Auditing",
+    "topic_name": "Auditing Objectives & Vouching",
+    "difficulty": "easy",
+    "question_en": "Which audit technique involves examining original documentary evidence (invoices, receipts, bank slips) supporting accounting entries, often called the \"backbone of auditing\"?",
+    "question_hi": "कौन-सी अंकेक्षण तकनीक लेखांकन प्रविष्टियों के समर्थन में मूल प्रलेखीय साक्ष्यों (बिल, रसीद आदि) की जांच करती है जिसे अक्सर \"अंकेक्षण की रीढ़\" कहा जाता है?",
+    "options_en": [
+      "Window Dressing",
+      "Arbitrage",
+      "Ledger Casting",
+      "Vouching"
+    ],
+    "options_hi": [
+      "विंडो ड्रेसिंग",
+      "आर्बिट्राज",
+      "खाता योग",
+      "प्रमाणन (Vouching)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Vouching checks transaction authenticity/authority; Verification confirms physical existence, ownership, and valuation of assets/liabilities.",
+    "explanation_hi": "लेनदेन की सत्यता हेतु प्रलेखों की जांच \"प्रमाणन\" (Vouching) और संपत्तियों के अस्तित्व/मूल्य की जांच \"सत्यापन\" (Verification) कहलाती है।",
+    "shortcut_en": "Vouching checks transaction authenticity/authority; Verification confirms physical existence, ownership, and valuation of assets/liabilities",
+    "shortcut_hi": "लेनदेन की सत्यता हेतु प्रलेखों की जांच \"प्रमाणन\" (Vouching) और संपत्तियों के अस्तित्व/मूल्य की जांच \"सत्यापन\" (Verification) कहलाती है।",
+    "formula_text": "Vouching = Backbone of Auditing (Transactions) | Verification = Assets/Liab",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Auditing",
+    "topic_name": "Statutory Auditor Appointment",
+    "difficulty": "easy",
+    "question_en": "Under Section 139 of the Companies Act, 2013, who appoints the FIRST auditor of a non-government company within 30 days of incorporation?",
+    "question_hi": "कंपनी अधिनियम 2013 की धारा 139 के अंतर्गत एक गैर-सरकारी कंपनी के निगमन के 30 दिनों के भीतर प्रथम अंकेक्षक (First Auditor) की नियुक्ति कौन करता है?",
+    "options_en": [
+      "Board of Directors",
+      "Registrar of Companies (RoC)",
+      "CAG of India directly",
+      "Preference Shareholders at EGM only"
+    ],
+    "options_hi": [
+      "निदेशक मंडल (Board of Directors)",
+      "कंपनी रजिस्ट्रार",
+      "भारत के CAG",
+      "पूर्वाधिकार शेयरधारक"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Board appoints within 30 days (failing which members appoint in an EGM within 90 days). For Govt companies, CAG appoints first auditor within 60 days.",
+    "explanation_hi": "गैर-सरकारी कंपनी में प्रथम अंकेक्षक 30 दिनों में निदेशक मंडल नियुक्त करता है; सरकारी कंपनी में 60 दिनों में CAG नियुक्त करता है।",
+    "shortcut_en": "Board appoints within 30 days (failing which members appoint in an EGM within 90 days). For Govt companies, CAG appoints first auditor withi",
+    "shortcut_hi": "गैर-सरकारी कंपनी में प्रथम अंकेक्षक 30 दिनों में निदेशक मंडल नियुक्त करता है; सरकारी कंपनी में 60 दिनों में CAG नियुक्त करता है।",
+    "formula_text": "Non-Govt 1st Auditor = Board (30d) | Govt = CAG (60d)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Income Tax",
+    "topic_name": "Assessment Year vs Previous Year",
+    "difficulty": "easy",
+    "question_en": "Under the Indian Income Tax Act, 1961, in which year is income earned during Financial Year 2025-26 normally assessed and taxed?",
+    "question_hi": "भारतीय आयकर अधिनियम 1961 के अंतर्गत वित्तीय वर्ष 2025-26 के दौरान अर्जित आय का कर-निर्धारण सामान्यतः किस वर्ष में किया जाता है?",
+    "options_en": [
+      "Assessment Year 2025-26",
+      "Assessment Year 2026-27",
+      "Assessment Year 2024-25",
+      "Calendar Year 2025"
+    ],
+    "options_hi": [
+      "AY 2025-26",
+      "कर-निर्धारण वर्ष (Assessment Year) 2026-27",
+      "AY 2024-25",
+      "कैलेंडर वर्ष 2025"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Income earned in Previous Year (PY) is taxed in the immediately succeeding 12-month Assessment Year (AY) starting 1 April.",
+    "explanation_hi": "गत वर्ष (PY 2025-26) में कमाई गई आय पर ठीक अगले वर्ष (AY 2026-27) में कर लगाया जाता है।",
+    "shortcut_en": "Income earned in Previous Year (PY) is taxed in the immediately succeeding 12-month Assessment Year (AY) starting 1 April.",
+    "shortcut_hi": "गत वर्ष (PY 2025-26) में कमाई गई आय पर ठीक अगले वर्ष (AY 2026-27) में कर लगाया जाता है।",
+    "formula_text": "Income earned in PY -> Taxed in AY",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Income Tax",
+    "topic_name": "Five Heads of Income",
+    "difficulty": "easy",
+    "question_en": "Under Section 14 of the Income Tax Act, salary received by an MP/MLA (Member of Parliament or State Legislature) is taxable under which head?",
+    "question_hi": "आयकर अधिनियम की धारा 14 के अंतर्गत एक सांसद (MP) या विधायक (MLA) को प्राप्त वेतन किस शीर्षक के अंतर्गत करयोग्य होता है?",
+    "options_en": [
+      "Income from Salaries",
+      "Profits and Gains of Business or Profession",
+      "Capital Gains",
+      "Income from Other Sources"
+    ],
+    "options_hi": [
+      "वेतन से आय",
+      "व्यापार व पेशे से लाभ",
+      "पूंजीगत लाभ",
+      "अन्य स्रोतों से आय (Income from Other Sources)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Because there is NO employer-employee relationship between the Government and MPs/MLAs, their salary is taxed under Income from Other Sources.",
+    "explanation_hi": "सरकार व सांसद/विधायक के बीच नियोक्ता-कर्मचारी संबंध न होने के कारण इनका वेतन \"अन्य स्रोतों से आय\" में करयोग्य होता है।",
+    "shortcut_en": "Because there is NO employer-employee relationship between the Government and MPs/MLAs, their salary is taxed under Income from Other Source",
+    "shortcut_hi": "सरकार व सांसद/विधायक के बीच नियोक्ता-कर्मचारी संबंध न होने के कारण इनका वेतन \"अन्य स्रोतों से आय\" में करयोग्य होता है।",
+    "formula_text": "MP/MLA Salary -> Income from Other Sources (no employer-employee link)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Income Tax",
+    "topic_name": "Agricultural Income Exemption",
+    "difficulty": "easy",
+    "question_en": "Under which section of the Income Tax Act, 1961 is genuine Agricultural Income in India exempt from central income tax?",
+    "question_hi": "आयकर अधिनियम 1961 की किस धारा के अंतर्गत भारत में वास्तविक कृषि आय को केंद्रीय आयकर से छूट प्राप्त है?",
+    "options_en": [
+      "Section 10(1)",
+      "Section 80C",
+      "Section 44AD",
+      "Section 24(b)"
+    ],
+    "options_hi": [
+      "धारा 10(1)",
+      "धारा 80C",
+      "धारा 44AD",
+      "धारा 24(b)"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Section 10(1) exempts agricultural income from central income tax (though partially integrated for slab-rate calculation when exceeding Rs. 5,000 alongside taxable income).",
+    "explanation_hi": "धारा 10(1) के अंतर्गत भारत में कृषि आय करमुक्त है।",
+    "shortcut_en": "Section 10(1) exempts agricultural income from central income tax (though partially integrated for slab-rate calculation when exceeding Rs. ",
+    "shortcut_hi": "धारा 10(1) के अंतर्गत भारत में कृषि आय करमुक्त है।",
+    "formula_text": "Agricultural Income Exemption = Section 10(1)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Financial Accounting",
+    "topic_name": "Accounting Equation",
+    "difficulty": "easy",
+    "question_en": "If Total Assets of a sole proprietorship equal Rs. 8,50,000 and External Liabilities equal Rs. 3,10,000, what is the Owner Equity (Capital)?",
+    "question_hi": "यदि एक एकल स्वामित्व की कुल संपत्तियाँ ₹8,50,000 और बाह्य दायित्व ₹3,10,000 हैं, तो स्वामी की पूंजी (Equity) कितनी होगी?",
+    "options_en": [
+      "Rs. 11,60,000",
+      "Rs. 5,40,000",
+      "Rs. 4,40,000",
+      "Rs. 5,10,000"
+    ],
+    "options_hi": [
+      "₹11,60,000",
+      "₹5,40,000",
+      "₹4,40,000",
+      "₹5,10,000"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Capital = Assets - Liabilities = 8,50,000 - 3,10,000 = Rs. 5,40,000.",
+    "explanation_hi": "पूंजी = संपत्तियाँ - दायित्व = 8,50,000 - 3,10,000 = ₹5,40,000।",
+    "shortcut_en": "Capital = Assets - Liabilities = 8,50,000 - 3,10,000 = Rs. 5,40,000.",
+    "shortcut_hi": "पूंजी = संपत्तियाँ - दायित्व = 8,50,000 - 3,10,000 = ₹5,40,000।",
+    "formula_text": "Assets = Liabilities + Capital",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Auditing",
+    "topic_name": "CARO Applicability & Internal Check",
+    "difficulty": "easy",
+    "question_en": "How does Internal Check differ from Internal Audit in corporate governance?",
+    "question_hi": "कॉर्पोरेट प्रशासन में आंतरिक जांच (Internal Check) आंतरिक अंकेक्षण (Internal Audit) से किस प्रकार भिन्न है?",
+    "options_en": [
+      "Internal Audit is performed strictly by external government tax officers",
+      "Internal Check is conducted only once every 5 years",
+      "Internal Check is a continuous workflow division where one employee work is automatically verified by another; Internal Audit is an independent periodic appraisal of controls",
+      "Internal Check allows one cashier to record, collect, and reconcile all cash alone"
+    ],
+    "options_hi": [
+      "बाहरी कर अधिकारी करते हैं",
+      "5 वर्ष में एक बार",
+      "आंतरिक जांच दैनिक कार्य-विभाजन व्यवस्था है जहाँ एक कर्मचारी का कार्य दूसरे द्वारा स्वतः जांचा जाता है; आंतरिक अंकेक्षण स्वतंत्र आवधिक समीक्षा है",
+      "एक ही व्यक्ति सब करता है"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Segregation of duties forms the core of Internal Check to prevent fraud automatically during routine operations.",
+    "explanation_hi": "आंतरिक जांच में कार्य को कई लोगों में बांटकर दैनिक त्रुटियों व धोखाधड़ी को रोका जाता है।",
+    "shortcut_en": "Segregation of duties forms the core of Internal Check to prevent fraud automatically during routine operations.",
+    "shortcut_hi": "आंतरिक जांच में कार्य को कई लोगों में बांटकर दैनिक त्रुटियों व धोखाधड़ी को रोका जाता है।",
+    "formula_text": "Internal Check = Built-in workflow division | Internal Audit = Appraisal",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Corporate Accounting",
+    "topic_name": "Debenture Discount Write-off",
+    "difficulty": "easy",
+    "question_en": "Under Ind AS / Accounting Standards (Companies Act 2013), in which year should Discount or Loss on Issue of Debentures be written off?",
+    "question_hi": "संशोधित लेखांकन मानकों के अंतर्गत ऋणपत्र निर्गमन पर बट्टे या हानि को किस वर्ष अपलिखित (Write off) किया जाना चाहिए?",
+    "options_en": [
+      "Amortized strictly over 50 years",
+      "Shown forever as a fixed tangible asset",
+      "Written off only upon maturity after 10 years",
+      "In the VERY FIRST year of issue (from Securities Premium A/c or Statement of Profit & Loss)"
+    ],
+    "options_hi": [
+      "50 वर्षों में",
+      "स्थायी संपत्ति के रूप में",
+      "10 वर्ष बाद शोधन पर",
+      "निर्गमन के प्रथम वर्ष में ही (प्रतिभूति प्रीमियम या लाभ-हानि विवरण से)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Current AS-16/Ind AS/Schedule III guidance requires writing off discount/loss on issue in the year of issue from Securities Premium or P&L.",
+    "explanation_hi": "नए नियमों के अनुसार ऋणपत्र निर्गमन पर बट्टे/हानि को निर्गमन के पहले ही वर्ष में प्रतिभूति प्रीमियम या लाभ-हानि विवरण से अपलिखित कर दिया जाता है।",
+    "shortcut_en": "Current AS-16/Ind AS/Schedule III guidance requires writing off discount/loss on issue in the year of issue from Securities Premium or P&L.",
+    "shortcut_hi": "नए नियमों के अनुसार ऋणपत्र निर्गमन पर बट्टे/हानि को निर्गमन के पहले ही वर्ष में प्रतिभूति प्रीमियम या लाभ-हानि विवरण से अपलिखित कर दिया जाता",
+    "formula_text": "Write off Debenture Issue Loss in Year 1 (Sec Prem -> P&L)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Financial Accounting",
+    "topic_name": "Hire Purchase Interest Calculation",
+    "difficulty": "moderate",
+    "question_en": "A buyer acquires machinery on Hire Purchase: Cash Price = Rs. 1,00,000, Down Payment = Rs. 20,000, and balance in 4 annual instalments of Rs. 25,000 each. How much total Hire Purchase Interest is paid?",
+    "question_hi": "एक क्रेता किराया क्रय पद्धति पर मशीन खरीदता है: नकद मूल्य = ₹1,00,000, डाउन पेमेंट = ₹20,000, तथा शेष ₹25,000 की 4 वार्षिक किश्तों में देय है। कुल कितना ब्याज चुकाया गया?",
+    "options_en": [
+      "Rs. 1,20,000",
+      "Rs. 20,000",
+      "Rs. 25,000",
+      "Rs. 15,000"
+    ],
+    "options_hi": [
+      "₹1,20,000",
+      "₹20,000",
+      "₹25,000",
+      "₹15,000"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Total Hire Purchase Price = 20,000 + (4 * 25,000) = Rs. 1,20,000. Total Interest = HP Price - Cash Price = 1,20,000 - 1,00,000 = Rs. 20,000.",
+    "explanation_hi": "कुल किराया क्रय मूल्य = 20,000 + 1,00,000 = ₹1,20,000। कुल ब्याज = 1,20,000 - 1,00,000 = ₹20,000।",
+    "shortcut_en": "Total Hire Purchase Price = 20,000 + (4 * 25,000) = Rs. 1,20,000. Total Interest = HP Price - Cash Price = 1,20,000 - 1,00,000 = Rs. 20,000.",
+    "shortcut_hi": "कुल किराया क्रय मूल्य = 20,000 + 1,00,000 = ₹1,20,000। कुल ब्याज = 1,20,000 - 1,00,000 = ₹20,000।",
+    "formula_text": "Total HP Interest = Total Paid - Cash Price",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Financial Accounting",
+    "topic_name": "Royalty Minimum Rent Shortworkings",
+    "difficulty": "moderate",
+    "question_en": "In Royalty Accounts, if Royalty Earned in Year 1 is Rs. 18,000 and Minimum Rent (Dead Rent) is Rs. 25,000, how much is Shortworkings and what cash amount is paid to the Landlord?",
+    "question_hi": "अधिकार शुल्क (Royalty) खातों में यदि प्रथम वर्ष में अर्जित रॉयल्टी ₹18,000 और न्यूनतम किराया ₹25,000 है, तो लघुकर्म (Shortworkings) और भूस्वामी को देय नकद राशि क्रमशः कितनी होगी?",
+    "options_en": [
+      "Shortworkings = Rs. 7,000; Cash Paid = Rs. 25,000",
+      "Shortworkings = Rs. 7,000; Cash Paid = Rs. 18,000",
+      "Surplus = Rs. 7,000; Cash Paid = Rs. 32,000",
+      "Shortworkings = Rs. 0; Cash Paid = Rs. 18,000"
+    ],
+    "options_hi": [
+      "लघुकर्म = ₹7,000; भुगतान = ₹25,000",
+      "लघुकर्म ₹7,000; भुगतान ₹18,000",
+      "आधिक्य ₹7,000",
+      "लघुकर्म 0"
+    ],
+    "correct_option": 0,
+    "explanation_en": "When Minimum Rent > Actual Royalty, Shortworkings = 25,000 - 18,000 = Rs. 7,000, and the lessee must pay the full Minimum Rent Rs. 25,000.",
+    "explanation_hi": "जब न्यूनतम किराया वास्तविक रॉयल्टी से अधिक हो, तो अंतर (₹7,000) लघुकर्म कहलाता है और भूस्वामी को न्यूनतम किराया ₹25,000 चुकाना पड़ता है।",
+    "shortcut_en": "When Minimum Rent > Actual Royalty, Shortworkings = 25,000 - 18,000 = Rs. 7,000, and the lessee must pay the full Minimum Rent Rs. 25,000.",
+    "shortcut_hi": "जब न्यूनतम किराया वास्तविक रॉयल्टी से अधिक हो, तो अंतर (₹7,000) लघुकर्म कहलाता है और भूस्वामी को न्यूनतम किराया ₹25,000 चुकाना पड़ता है।",
+    "formula_text": "Shortworkings = Min Rent - Royalty",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Financial Accounting",
+    "topic_name": "Branch Accounting Stock & Debtors",
+    "difficulty": "moderate",
+    "question_en": "When a Head Office invoices goods to a Dependent Branch at Cost + 25% (\"Loaded Price\"), what fraction of the Invoice Price represents the unrealized Profit Loading?",
+    "question_hi": "जब प्रधान कार्यालय एक आश्रित शाखा को लागत + 25% (\"बीजक मूल्य\") पर माल भेजता है, तो बीजक मूल्य का कौन-सा अंश अप्राप्त लाभ लोडिंग को दर्शाता है?",
+    "options_en": [
+      "1/4 (25% of Invoice Price)",
+      "1/3 (33.3%)",
+      "1/6 (16.7%)",
+      "1/5 (20% of Invoice Price)"
+    ],
+    "options_hi": [
+      "1/4 (25%)",
+      "1/3 (33.3%)",
+      "1/6",
+      "1/5 (बीजक मूल्य का 20%)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Cost = 100, Loading = 25, Invoice Price = 125. Loading fraction on Invoice Price = 25 / 125 = 1/5 = 20%.",
+    "explanation_hi": "लागत = 100, लाभ = 25, बीजक मूल्य = 125। अतः बीजक मूल्य पर लोडिंग = 25/125 = 1/5 (20%)।",
+    "shortcut_en": "Cost = 100, Loading = 25, Invoice Price = 125. Loading fraction on Invoice Price = 25 / 125 = 1/5 = 20%.",
+    "shortcut_hi": "लागत = 100, लाभ = 25, बीजक मूल्य = 125। अतः बीजक मूल्य पर लोडिंग = 25/125 = 1/5 (20%)।",
+    "formula_text": "r/(100+r) fraction of Invoice Price",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Financial Accounting",
+    "topic_name": "Consignment Abnormal vs Normal Loss",
+    "difficulty": "moderate",
+    "question_en": "How are Normal Loss (evaporation/leakage) and Abnormal Loss (fire/theft in transit) treated when valuing unsold closing stock in Consignment Accounting?",
+    "question_hi": "प्रेषण (Consignment) खातों में अनबिके अंतिम स्टॉक का मूल्यांकन करते समय सामान्य हानि बनाम असामान्य हानि का व्यवहार कैसे किया जाता है?",
+    "options_en": [
+      "Both Normal and Abnormal losses are ignored in stock valuation",
+      "Abnormal loss inflates closing stock value per unit",
+      "Normal Loss is absorbed across good remaining units (inflating unit cost); Abnormal Loss is valued at cost + proportionate direct expenses up to accident point and debited to P&L",
+      "Normal loss is claimed fully from Consignee personal account"
+    ],
+    "options_hi": [
+      "दोनों की उपेक्षा की जाती है",
+      "असामान्य हानि इकाई लागत बढ़ाती है",
+      "सामान्य हानि का भार शेष अच्छी इकाइयों पर बांट दिया जाता है; असामान्य हानि का मूल्यांकन लागत व आनुपातिक व्ययों पर कर लाभ-हानि खाते में डाला जाता है",
+      "सामान्य हानि प्रेषणी से वसूली"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Normal loss increases cost per good unit = Total Cost / Good Units; Abnormal loss is isolated BEFORE computing closing stock rate.",
+    "explanation_hi": "सामान्य हानि बची हुई अच्छी इकाइयों की प्रति-इकाई लागत बढ़ाती है, जबकि असामान्य हानि को अलग मूल्यांकित कर P&L में ले जाया जाता है।",
+    "shortcut_en": "Normal loss increases cost per good unit = Total Cost / Good Units; Abnormal loss is isolated BEFORE computing closing stock rate.",
+    "shortcut_hi": "सामान्य हानि बची हुई अच्छी इकाइयों की प्रति-इकाई लागत बढ़ाती है, जबकि असामान्य हानि को अलग मूल्यांकित कर P&L में ले जाया जाता है।",
+    "formula_text": "Normal Loss -> Absorbed in good units | Abnormal -> Separate P&L",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Financial Accounting",
+    "topic_name": "Departmental Accounting Inter-Transfer",
+    "difficulty": "moderate",
+    "question_en": "When Department A transfers goods to Department B at a profit margin above cost, and part of those goods remains unsold with Department B at year-end, what adjustment must be passed?",
+    "question_hi": "जब विभाग A, विभाग B को लागत से अधिक लाभ मूल्य पर माल हस्तांतरित करता है और वर्षांत में उसका कुछ भाग B के पास अनबिका रह जाता है, तो कौन-सा समायोजन किया जाता है?",
+    "options_en": [
+      "Create a Stock Reserve in General P&L Account eliminating unrealized profit on the closing inter-departmental stock",
+      "Add extra 10% profit to Closing Stock",
+      "Record it as cash sale in Balance Sheet",
+      "No adjustment is needed"
+    ],
+    "options_hi": [
+      "सामान्य लाभ-हानि खाते में स्टॉक रिज़र्व बनाकर अनबिके अंतर्विभागीय स्टॉक पर अप्राप्त लाभ को समाप्त किया जाता है",
+      "10% अतिरिक्त लाभ जोड़ते हैं",
+      "नकद बिक्री मानते हैं",
+      "कोई समायोजन नहीं"
+    ],
+    "correct_option": 0,
+    "explanation_en": "To respect Realisation & Conservatism principles for the firm as a whole, unrealized intra-company profit must be eliminated via Stock Reserve.",
+    "explanation_hi": "संपूर्ण फर्म अपने आप से लाभ नहीं कमा सकती, अतः अनबिके माल में शामिल अप्राप्त लाभ के लिए जनरल P&L से स्टॉक रिज़र्व बनाया जाता है।",
+    "shortcut_en": "To respect Realisation & Conservatism principles for the firm as a whole, unrealized intra-company profit must be eliminated via Stock Reser",
+    "shortcut_hi": "संपूर्ण फर्म अपने आप से लाभ नहीं कमा सकती, अतः अनबिके माल में शामिल अप्राप्त लाभ के लिए जनरल P&L से स्टॉक रिज़र्व बनाया जाता है।",
+    "formula_text": "Inter-dept unsold stock -> Stock Reserve in General P&L",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Corporate Accounting",
+    "topic_name": "Redemption of Preference Shares CRR",
+    "difficulty": "moderate",
+    "question_en": "A company redeems Rs. 5,00,000 of 10% Preference Shares at par by issuing Rs. 2,00,000 of fresh Equity Shares at par and utilizing General Reserve for the balance. What amount must be transferred to Capital Redemption Reserve (CRR)?",
+    "question_hi": "एक कंपनी ₹5,00,000 के पूर्वाधिकार अंशों का सममूल्य पर शोधन ₹2,00,000 के नए समता अंश निर्गमित कर तथा शेष सामान्य संचय से करती है। पूंजी शोधन संचय (CRR) में कितनी राशि हस्तांतरित होगी?",
+    "options_en": [
+      "Rs. 5,00,000",
+      "Rs. 3,00,000",
+      "Rs. 2,00,000",
+      "Rs. 1,00,000"
+    ],
+    "options_hi": [
+      "₹5,00,000",
+      "₹3,00,000",
+      "₹2,00,000",
+      "₹1,00,000"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Under Section 55, CRR = Nominal Value of Preference Shares Redeemed - Proceeds of Fresh Issue = 5,00,000 - 2,00,000 = Rs. 3,00,000.",
+    "explanation_hi": "धारा 55 के अनुसार CRR = शोधित अंशों का अंकित मूल्य - नए निर्गमन से प्राप्त पूंजी = 5,00,000 - 2,00,000 = ₹3,00,000।",
+    "shortcut_en": "Under Section 55, CRR = Nominal Value of Preference Shares Redeemed - Proceeds of Fresh Issue = 5,00,000 - 2,00,000 = Rs. 3,00,000.",
+    "shortcut_hi": "धारा 55 के अनुसार CRR = शोधित अंशों का अंकित मूल्य - नए निर्गमन से प्राप्त पूंजी = 5,00,000 - 2,00,000 = ₹3,00,000।",
+    "formula_text": "CRR = Redeemed Face Value - Fresh Issue Face Value",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Corporate Accounting",
+    "topic_name": "Amalgamation AS-14 Merger vs Purchase",
+    "difficulty": "moderate",
+    "question_en": "Under AS-14 (Accounting for Amalgamations), which two methods exist for accounting an amalgamation, and when is the \"Pooling of Interests Method\" mandatory?",
+    "question_hi": "AS-14 (एकीकरण के लिए लेखांकन) के अंतर्गत एकीकरण की दो विधियाँ कौन-सी हैं और \"हितों का संयोजन विधि\" (Pooling of Interests) कब अनिवार्य होती है?",
+    "options_en": [
+      "LIFO Method and FIFO Method",
+      "Pooling of Interests Method (for Amalgamation in the nature of Merger) and Purchase Method (for Purchase)",
+      "Pooling of Interests applies to every cash-only buyout",
+      "Purchase Method never records Goodwill or Capital Reserve"
+    ],
+    "options_hi": [
+      "LIFO व FIFO",
+      "हितों का संयोजन विधि (विलय प्रकृति के एकीकरण हेतु) और क्रय विधि (क्रय प्रकृति हेतु)",
+      "नकद क्रय में पुलिंग",
+      "गुडविल नहीं लिखते"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Merger requires all 5 AS-14 conditions (all assets/liabilities taken over, >=90% shareholders agree via equity shares, same business carried on, book values preserved).",
+    "explanation_hi": "विलय (Merger) की सभी 5 शर्तें पूरी होने पर हितों का संयोजन विधि प्रयुक्त होती है, अन्यथा क्रय विधि।",
+    "shortcut_en": "Merger requires all 5 AS-14 conditions (all assets/liabilities taken over, >=90% shareholders agree via equity shares, same business carried",
+    "shortcut_hi": "विलय (Merger) की सभी 5 शर्तें पूरी होने पर हितों का संयोजन विधि प्रयुक्त होती है, अन्यथा क्रय विधि।",
+    "formula_text": "AS-14: Merger = Pooling of Interests | Purchase = Purchase Method",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Corporate Accounting",
+    "topic_name": "Internal Reconstruction Capital Reduction",
+    "difficulty": "moderate",
+    "question_en": "When a sick company undergoes Internal Reconstruction (without liquidation) under Section 66, where are asset write-downs, fictitious asset write-offs, and liability sacrifices routed?",
+    "question_hi": "जब कोई रुग्ण कंपनी धारा 66 के अंतर्गत आंतरिक पुनर्निर्माण (बिना समापन के) करती है, तो संपत्तियों में कमी और दायित्वों में त्याग का समायोजन किस खाते के माध्यम से किया जाता है?",
+    "options_en": [
+      "Realisation Account",
+      "Securities Premium Reserve only",
+      "Cash Flow Operating Account",
+      "Capital Reduction (Reconstruction) Account"
+    ],
+    "options_hi": [
+      "वसूली खाता",
+      "केवल प्रतिभूति प्रीमियम",
+      "रोकड़ प्रवाह खाता",
+      "पूंजी कटौती (पुनर्निर्माण / Capital Reduction) खाता"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Any net credit balance remaining in Capital Reduction A/c after writing off accumulated losses/goodwill is transferred to Capital Reserve.",
+    "explanation_hi": "आंतरिक पुनर्निर्माण में सभी कटौतियाँ व हानियाँ Capital Reduction A/c से समायोजित होती हैं और शेष क्रेडिट राशि Capital Reserve में जाती है।",
+    "shortcut_en": "Any net credit balance remaining in Capital Reduction A/c after writing off accumulated losses/goodwill is transferred to Capital Reserve.",
+    "shortcut_hi": "आंतरिक पुनर्निर्माण में सभी कटौतियाँ व हानियाँ Capital Reduction A/c से समायोजित होती हैं और शेष क्रेडिट राशि Capital Reserve में जाती है।",
+    "formula_text": "Internal Reconstruction -> Capital Reduction A/c -> leftover to Cap Reserve",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Corporate Accounting",
+    "topic_name": "Holding Company Minority Interest",
+    "difficulty": "moderate",
+    "question_en": "P Ltd. acquires 80% equity shares of S Ltd. having Share Capital Rs. 10,00,000, Pre-acquisition General Reserve Rs. 2,00,000, and Post-acquisition Profit Rs. 1,50,000. Calculate Non-Controlling (Minority) Interest.",
+    "question_hi": "P लि. ने S लि. के 80% अंश खरीदे जिसकी अंश पूंजी ₹10,00,000, अधिग्रहण-पूर्व सामान्य संचय ₹2,00,000 व अधिग्रहण-पश्चात लाभ ₹1,50,000 है। अल्पमत हित (Minority Interest) ज्ञात कीजिए।",
+    "options_en": [
+      "Rs. 2,70,000",
+      "Rs. 2,00,000",
+      "Rs. 2,40,000",
+      "Rs. 10,80,000"
+    ],
+    "options_hi": [
+      "₹2,70,000",
+      "₹2,00,000",
+      "₹2,40,000",
+      "₹10,80,000"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Minority holds 20% of ALL net equity (capital + pre + post profits): 0.20 * (10,00,000 + 2,00,000 + 1,50,000) = 0.20 * 13,50,000 = Rs. 2,70,000.",
+    "explanation_hi": "अल्पमत (20%) को पूंजी + अधिग्रहण-पूर्व + अधिग्रहण-पश्चात तीनों में हिस्सा मिलता है: 0.20 * 13,50,000 = ₹2,70,000।",
+    "shortcut_en": "Minority holds 20% of ALL net equity (capital + pre + post profits): 0.20 * (10,00,000 + 2,00,000 + 1,50,000) = 0.20 * 13,50,000 = Rs. 2,70,",
+    "shortcut_hi": "अल्पमत (20%) को पूंजी + अधिग्रहण-पूर्व + अधिग्रहण-पश्चात तीनों में हिस्सा मिलता है: 0.20 * 13,50,000 = ₹2,70,000।",
+    "formula_text": "Minority Interest = %Share * (Cap + Pre-Acq + Post-Acq)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Corporate Accounting",
+    "topic_name": "Banking Companies Rebate on Bills",
+    "difficulty": "moderate",
+    "question_en": "In Bank Final Accounts, what does \"Rebate on Bills Discounted\" represent on the Balance Sheet date?",
+    "question_hi": "बैंक के अंतिम खातों में आर्थिक चिट्ठे की तिथि पर \"भुनाए गए बिलों पर छूट\" (Rebate on Bills Discounted) क्या दर्शाती है?",
+    "options_en": [
+      "A fixed tangible asset of the bank",
+      "Bad debts written off permanently",
+      "Unexpired (unearned) discount received in advance relating to the period AFTER the Balance Sheet date (Current Liability / Other Liabilities)",
+      "Cash reserve deposited with RBI"
+    ],
+    "options_hi": [
+      "स्थायी संपत्ति",
+      "डूबंत ऋण",
+      "आर्थिक चिट्ठे की तिथि के बाद की अवधि से संबंधित अनार्जित छूट / अग्रिम प्राप्त आय (अन्य दायित्व)",
+      "RBI नकद आरक्षित"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Discount for days falling into the next financial year is deducted from Interest/Discount Earned in P&L and carried as a liability.",
+    "explanation_hi": "अगले वित्तीय वर्ष से संबंधित अग्रिम भुनाई छूट अनार्जित आय है, अतः P&L में घटाकर दायित्व पक्ष में दिखाई जाती है।",
+    "shortcut_en": "Discount for days falling into the next financial year is deducted from Interest/Discount Earned in P&L and carried as a liability.",
+    "shortcut_hi": "अगले वित्तीय वर्ष से संबंधित अग्रिम भुनाई छूट अनार्जित आय है, अतः P&L में घटाकर दायित्व पक्ष में दिखाई जाती है।",
+    "formula_text": "Rebate on Bills Discounted = Unearned Discount -> Other Liabilities",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Auditing",
+    "topic_name": "Qualified vs Adverse vs Disclaimer",
+    "difficulty": "moderate",
+    "question_en": "When an independent statutory auditor finds pervasive, material misstatements throughout the financial statements (making them misleading as a whole), which type of Audit Report opinion must be issued?",
+    "question_hi": "जब वैधानिक अंकेक्षक पाता है कि वित्तीय विवरणों में व्यापक व सारभूत गलत बयानी है (जिससे संपूर्ण विवरण भ्रामक हो जाते हैं), तो उसे किस प्रकार की अंकेक्षण राय (Audit Opinion) देनी चाहिए?",
+    "options_en": [
+      "Unmodified (Clean) Opinion",
+      "Adverse Opinion",
+      "Qualified Opinion (minor/non-pervasive only)",
+      "Disclaimer of Opinion (for lack of evidence)"
+    ],
+    "options_hi": [
+      "स्वच्छ राय",
+      "प्रतिकूल राय (Adverse Opinion)",
+      "सशर्त राय",
+      "राय देने से अस्वीकार"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Material & NOT pervasive = Qualified (\"Except for...\"); Material & Pervasive misstatement = Adverse; Insufficient audit evidence & Pervasive = Disclaimer.",
+    "explanation_hi": "सारभूत पर सीमित त्रुटि -> सशर्त (Qualified); सारभूत व व्यापक गलत बयानी -> प्रतिकूल (Adverse); अपर्याप्त साक्ष्य व व्यापक अनिश्चितता -> अस्वीकरण (Disclaimer)।",
+    "shortcut_en": "Material & NOT pervasive = Qualified (\"Except for...\"); Material & Pervasive misstatement = Adverse; Insufficient audit evidence & Pervasive",
+    "shortcut_hi": "सारभूत पर सीमित त्रुटि -> सशर्त (Qualified); सारभूत व व्यापक गलत बयानी -> प्रतिकूल (Adverse); अपर्याप्त साक्ष्य व व्यापक अनिश्चितता -> अस्वी",
+    "formula_text": "Misstatement (Pervasive)=Adverse | Scope limit (Pervasive)=Disclaimer",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Auditing",
+    "topic_name": "Audit Sampling & Test Checking",
+    "difficulty": "moderate",
+    "question_en": "Which items should NEVER be skipped via routine Test Checking (sampling) during a statutory audit?",
+    "question_hi": "वैधानिक अंकेक्षण के दौरान सामान्य नमूना जांच (Test Checking) से किन मदों को कभी नहीं छोड़ना चाहिए?",
+    "options_en": [
+      "Low-value petty stationary receipts",
+      "High-volume identical bus tickets",
+      "Bank Reconciliation Statements, Opening/Closing balances, Exceptional/Related-Party transactions, and Statutory Payroll/Tax compliance",
+      "Routine small postage stamps"
+    ],
+    "options_hi": [
+      "छोटी स्टेशनरी रसीदें",
+      "दैनिक छोटे टिकट",
+      "बैंक समाधान विवरण, प्रारंभिक/अंतिम शेष, असाधारण व संबंधित-पक्ष लेनदेन, और वैधानिक कर/वेतन अनुपालन",
+      "डाक टिकट"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Test checking applies to voluminous homogeneous routine entries, never to bank reconciliations, statutory dues, or high-risk non-routine entries.",
+    "explanation_hi": "बैंक समाधान, संबंधित-पक्ष सौदे व प्रारंभिक/अंतिम शेषों की शत-प्रतिशत जांच अनिवार्य होती है।",
+    "shortcut_en": "Test checking applies to voluminous homogeneous routine entries, never to bank reconciliations, statutory dues, or high-risk non-routine ent",
+    "shortcut_hi": "बैंक समाधान, संबंधित-पक्ष सौदे व प्रारंभिक/अंतिम शेषों की शत-प्रतिशत जांच अनिवार्य होती है।",
+    "formula_text": "Never test-check: BRS, Statutory dues, Related-party/Non-routine",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Auditing",
+    "topic_name": "Auditor Removal & Cooling-Off Sec 139",
+    "difficulty": "moderate",
+    "question_en": "Under Section 139(2) of the Companies Act, 2013 (Auditor Rotation rules for listed/specified companies), what is the maximum consecutive term for an Individual Auditor vs an Audit Firm?",
+    "question_hi": "कंपनी अधिनियम 2013 की धारा 139(2) (अंकेक्षक चक्रीकरण नियम) के अंतर्गत एक व्यक्तिगत अंकेक्षक बनाम एक अंकेक्षक फर्म के लिए अधिकतम निरंतर कार्यकाल क्रमशः क्या है?",
+    "options_en": [
+      "1 term of 5 consecutive years for Individual; 2 terms of 5 consecutive years (10 years) for Audit Firm, with 5-year cooling-off",
+      "3 years for Individual; 6 years for Firm",
+      "Unlimited lifetime tenure without rotation",
+      "10 years for Individual; 5 years for Firm"
+    ],
+    "options_hi": [
+      "व्यक्तिगत हेतु 5 वर्ष का 1 कार्यकाल; फर्म हेतु 5-5 वर्ष के 2 कार्यकाल (10 वर्ष), तत्पश्चात 5 वर्ष का कूलिंग-ऑफ",
+      "3 व 6 वर्ष",
+      "असीमित कार्यकाल",
+      "व्यक्तिगत 10, फर्म 5"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Mandatory rotation strengthens auditor independence against familiarity threats.",
+    "explanation_hi": "स्वतंत्रता बनाए रखने हेतु सूचीबद्ध व बड़ी कंपनियों में व्यक्तिगत अंकेक्षक 5 वर्ष तथा फर्म 10 वर्ष बाद 5 वर्ष के कूलिंग-ऑफ पर जाते हैं।",
+    "shortcut_en": "Mandatory rotation strengthens auditor independence against familiarity threats.",
+    "shortcut_hi": "स्वतंत्रता बनाए रखने हेतु सूचीबद्ध व बड़ी कंपनियों में व्यक्तिगत अंकेक्षक 5 वर्ष तथा फर्म 10 वर्ष बाद 5 वर्ष के कूलिंग-ऑफ पर जाते हैं।",
+    "formula_text": "Rotation Sec 139(2): Individual = 1x5yr | Firm = 2x5yr | Cool-off = 5yr",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Auditing",
+    "topic_name": "Contingent Liabilities & Cut-Off",
+    "difficulty": "moderate",
+    "question_en": "Why does an auditor perform \"Cut-Off Testing\" on sales invoices and goods-dispatched notes around 31 March?",
+    "question_hi": "एक अंकेक्षक 31 मार्च के आसपास बिक्री बिलों और माल प्रेषण पर्चियों पर \"कट-ऑफ परीक्षण\" (Cut-Off Testing) क्यों करता है?",
+    "options_en": [
+      "To calculate GST refund percentages",
+      "To verify fixed asset depreciation rates",
+      "To count petty cash coins",
+      "To verify transactions are recorded in the CORRECT accounting period (preventing pre-booking next-year sales or hiding current-year purchases)"
+    ],
+    "options_hi": [
+      "GST रिफंड हेतु",
+      "मूल्यह्रास दर हेतु",
+      "नकदी गिनने हेतु",
+      "यह सुनिश्चित करने के लिए कि लेनदेन सही लेखांकन अवधि में ही दर्ज हों (अर्थात अगले वर्ष की बिक्री को चालू वर्ष में न जोड़ा जाए)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Cut-off assertions ensure period-end revenue, inventory, and purchases strictly match physical dispatch/receipt before midnight 31 March.",
+    "explanation_hi": "कट-ऑफ परीक्षण यह सुनिश्चित करता है कि वर्ष के अंतिम दिनों के क्रय-विक्रय व स्टॉक सही वित्तीय वर्ष में ही दर्ज किए गए हैं।",
+    "shortcut_en": "Cut-off assertions ensure period-end revenue, inventory, and purchases strictly match physical dispatch/receipt before midnight 31 March.",
+    "shortcut_hi": "कट-ऑफ परीक्षण यह सुनिश्चित करता है कि वर्ष के अंतिम दिनों के क्रय-विक्रय व स्टॉक सही वित्तीय वर्ष में ही दर्ज किए गए हैं।",
+    "formula_text": "Cut-off testing = Proper accounting period assertion",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Income Tax",
+    "topic_name": "Residential Status RNOR Criteria",
+    "difficulty": "moderate",
+    "question_en": "Under Section 6 of the Income Tax Act, what is the taxability scope of \"Foreign Income received and accrued outside India from a business controlled OUTSIDE India\" for a Resident but Not Ordinarily Resident (RNOR) individual?",
+    "question_hi": "आयकर अधिनियम की धारा 6 के अनुसार \"भारत के बाहर स्थित व बाहर से ही नियंत्रित व्यवसाय से भारत के बाहर प्राप्त व उपार्जित विदेशी आय\" एक RNOR (निवासी परंतु सामान्यतः अनिवासी) व्यक्ति के लिए करयोग्य है या नहीं?",
+    "options_en": [
+      "Fully taxable for Non-Residents (NR) too",
+      "Taxable for RNOR at flat 30%",
+      "NOT taxable in India for RNOR (taxable ONLY for Resident and Ordinarily Resident — ROR)",
+      "Exempt even for ROR individuals"
+    ],
+    "options_hi": [
+      "अनिवासी के लिए करयोग्य",
+      "RNOR पर 30% कर",
+      "RNOR के लिए भारत में करयोग्य नहीं है (केवल सामान्य निवासी ROR के लिए करयोग्य है)",
+      "ROR के लिए भी करमुक्त"
+    ],
+    "correct_option": 2,
+    "explanation_en": "RNOR is taxed on Indian income + foreign income from business controlled/profession set up IN India; pure foreign passive/outside business income is tax-free for RNOR & NR.",
+    "explanation_hi": "RNOR पर केवल भारतीय आय और भारत से नियंत्रित विदेशी व्यवसाय की आय पर कर लगता है; पूरी तरह बाहर की आय करमुक्त रहती है।",
+    "shortcut_en": "RNOR is taxed on Indian income + foreign income from business controlled/profession set up IN India; pure foreign passive/outside business i",
+    "shortcut_hi": "RNOR पर केवल भारतीय आय और भारत से नियंत्रित विदेशी व्यवसाय की आय पर कर लगता है; पूरी तरह बाहर की आय करमुक्त रहती है।",
+    "formula_text": "Foreign income (controlled outside) -> Taxable ONLY for ROR",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Income Tax",
+    "topic_name": "House Property Standard Deduction",
+    "difficulty": "moderate",
+    "question_en": "Under Section 24(a) of the Income Tax Act, what flat Standard Deduction is allowed from Net Annual Value (NAV) of a let-out house property regardless of actual repair expenses?",
+    "question_hi": "आयकर अधिनियम की धारा 24(a) के अंतर्गत किराए पर उठाए गए मकान के शुद्ध वार्षिक मूल्य (NAV) में से वास्तविक मरम्मत व्यय की परवाह किए बिना कितनी मानक कटौती (Standard Deduction) मिलती है?",
+    "options_en": [
+      "30% of Net Annual Value (NAV)",
+      "20% of Gross Annual Value",
+      "Flat Rs. 50,000",
+      "Actual repair bills only"
+    ],
+    "options_hi": [
+      "शुद्ध वार्षिक मूल्य (NAV) का 30%",
+      "सकल मूल्य का 20%",
+      "₹50,000 निश्चित",
+      "केवल वास्तविक बिल"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Section 24(a) grants automatic 30% of NAV deduction for repairs/collection on let-out/deemed let-out property (0% for self-occupied since NAV = Nil).",
+    "explanation_hi": "धारा 24(a) के अंतर्गत किराए के मकान के NAV का 30% मानक कटौती के रूप में स्वतः घटाया जाता है।",
+    "shortcut_en": "Section 24(a) grants automatic 30% of NAV deduction for repairs/collection on let-out/deemed let-out property (0% for self-occupied since NA",
+    "shortcut_hi": "धारा 24(a) के अंतर्गत किराए के मकान के NAV का 30% मानक कटौती के रूप में स्वतः घटाया जाता है।",
+    "formula_text": "Sec 24(a) House Property Std Ded = 30% of NAV",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Income Tax",
+    "topic_name": "Salary Gratuity & Sec 16(ia)",
+    "difficulty": "moderate",
+    "question_en": "Under Section 16(ia) (Old Tax Regime vs New Regime Sec 115BAC(1A) updated limits), what is the Standard Deduction from Gross Salary for salaried employees under Old Regime vs Finance Act 2024 New Regime?",
+    "question_hi": "वेतनभोगी कर्मचारियों के लिए धारा 16(ia) के अंतर्गत पुरानी कर व्यवस्था बनाम वित्त अधिनियम 2024 की नई कर व्यवस्था (115BAC) में मानक कटौती कितनी है?",
+    "options_en": [
+      "Rs. 40,000 in both regimes",
+      "Rs. 1,50,000 under Old Regime",
+      "Zero standard deduction in New Regime",
+      "Rs. 50,000 under Old Regime; Rs. 75,000 under New Tax Regime (115BAC)"
+    ],
+    "options_hi": [
+      "दोनों में ₹40,000",
+      "₹1,50,000",
+      "नई में शून्य",
+      "पुरानी व्यवस्था में ₹50,000; नई व्यवस्था में ₹75,000"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Budget 2024 raised standard deduction under default New Tax Regime Section 115BAC(1A) from Rs. 50,000 to Rs. 75,000 (while Old Regime remains Rs. 50,000).",
+    "explanation_hi": "वित्त अधिनियम 2024 ने नई कर व्यवस्था में वेतनभोगियों की मानक कटौती बढ़ाकर ₹75,000 कर दी (पुरानी में ₹50,000)।",
+    "shortcut_en": "Budget 2024 raised standard deduction under default New Tax Regime Section 115BAC(1A) from Rs. 50,000 to Rs. 75,000 (while Old Regime remain",
+    "shortcut_hi": "वित्त अधिनियम 2024 ने नई कर व्यवस्था में वेतनभोगियों की मानक कटौती बढ़ाकर ₹75,000 कर दी (पुरानी में ₹50,000)।",
+    "formula_text": "Std Ded Salary Sec 16(ia): Old = 50k | New (FY24-25+) = 75k",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Income Tax",
+    "topic_name": "Deductions 80C, 80D, 80G",
+    "difficulty": "moderate",
+    "question_en": "Under Section 80C (Old Tax Regime), what is the maximum combined deduction ceiling for investments in PPF, ELSS, LIC, NSC, and tuition fees?",
+    "question_hi": "पुरानी कर व्यवस्था में धारा 80C के अंतर्गत PPF, ELSS, LIC, NSC और ट्यूशन फीस के निवेश पर अधिकतम संयुक्त कटौती सीमा कितनी है?",
+    "options_en": [
+      "Rs. 50,000",
+      "Rs. 1,50,000 per financial year",
+      "Rs. 2,50,000",
+      "Rs. 1,00,000"
+    ],
+    "options_hi": [
+      "₹50,000",
+      "₹1,50,000 प्रति वित्तीय वर्ष",
+      "₹2,50,000",
+      "₹1,00,000"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Combined ceiling across Sections 80C + 80CCC + 80CCD(1) under Section 80CCE is Rs. 1,50,000 (with an additional Rs. 50,000 allowed under 80CCD(1B) for NPS!).",
+    "explanation_hi": "धारा 80CCE के अंतर्गत 80C + 80CCC + 80CCD(1) की कुल सीमा ₹1,50,000 है (NPS हेतु 80CCD(1B) में अतिरिक्त ₹50,000 मिलते हैं)।",
+    "shortcut_en": "Combined ceiling across Sections 80C + 80CCC + 80CCD(1) under Section 80CCE is Rs. 1,50,000 (with an additional Rs. 50,000 allowed under 80C",
+    "shortcut_hi": "धारा 80CCE के अंतर्गत 80C + 80CCC + 80CCD(1) की कुल सीमा ₹1,50,000 है (NPS हेतु 80CCD(1B) में अतिरिक्त ₹50,000 मिलते हैं)।",
+    "formula_text": "80C max = Rs. 1,50,000 | +50k NPS under 80CCD(1B)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Income Tax",
+    "topic_name": "Capital Gains Short vs Long Term",
+    "difficulty": "moderate",
+    "question_en": "Following the Union Budget 2024 simplification of Capital Gains holding periods in India, what are the ONLY two holding-period thresholds across all assets?",
+    "question_hi": "केंद्रीय बजट 2024 द्वारा भारत में पूंजीगत लाभ (Capital Gains) धारण अवधि के सरलीकरण के बाद सभी परिसंपत्तियों के लिए केवल कौन-सी दो अवधि सीमाएं लागू हैं?",
+    "options_en": [
+      "36 months for real estate and 6 months for listed shares",
+      "12 months for gold and 48 months for land",
+      "12 months for ALL listed securities (equity/listed bonds/units); 24 months for ALL unlisted shares & immovable/other assets",
+      "60 months across all financial assets"
+    ],
+    "options_hi": [
+      "रियल एस्टेट 36 माह",
+      "सोना 12 माह",
+      "सभी सूचीबद्ध प्रतिभूतियों के लिए 12 माह; सभी गैर-सूचीबद्ध शेयरों व अचल संपत्ति सहित अन्य परिसंपत्तियों के लिए 24 माह",
+      "सभी 60 माह"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Budget 2024 scrapped the 36-month slab: listed securities = >12m LTCG, everything else (property, gold, unlisted) = >24m LTCG (with STCG on equity @20% u/s 111A, LTCG @12.5% u/s 112A above Rs. 1.25L!).",
+    "explanation_hi": "बजट 2024 में 36 माह की श्रेणी समाप्त कर केवल 12 माह (सूचीबद्ध) और 24 माह (गैर-सूचीबद्ध/अचल संपत्ति) रखा गया; 112A छूट ₹1.25 लाख व दर 12.5% की गई।",
+    "shortcut_en": "Budget 2024 scrapped the 36-month slab: listed securities = >12m LTCG, everything else (property, gold, unlisted) = >24m LTCG (with STCG on ",
+    "shortcut_hi": "बजट 2024 में 36 माह की श्रेणी समाप्त कर केवल 12 माह (सूचीबद्ध) और 24 माह (गैर-सूचीबद्ध/अचल संपत्ति) रखा गया; 112A छूट ₹1.25 लाख व दर 12.5% क",
+    "formula_text": "2024 Capital Gains Holding: 12m (Listed) | 24m (All Other)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Income Tax",
+    "topic_name": "TDS Sec 194C & 194J Basics",
+    "difficulty": "moderate",
+    "question_en": "Under Section 194J of the Income Tax Act, what is the normal TDS rate on Fees for Professional Services (e.g., Audit/Legal/Medical/Consultancy fees exceeding threshold)?",
+    "question_hi": "आयकर अधिनियम की धारा 194J के अंतर्गत व्यावसायिक सेवाओं (जैसे ऑडिट, कानूनी या परामर्श शुल्क) पर सामान्य TDS दर क्या है?",
+    "options_en": [
+      "10% (whereas Technical Services / Call Centres attract 2%)",
+      "1%",
+      "20%",
+      "30%"
+    ],
+    "options_hi": [
+      "10% (जबकि तकनीकी सेवा/कॉल सेंटर पर 2%)",
+      "1%",
+      "20%",
+      "30%"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Sec 194J charges 10% on Professional fees and 2% on Fees for Technical Services; Sec 194C contractors charge 1% (ind/HUF) or 2% (others).",
+    "explanation_hi": "धारा 194J में पेशेवर शुल्क पर 10% (तकनीकी सेवा पर 2%) TDS कटता है, जबकि धारा 194C में 1% या 2% कटता है।",
+    "shortcut_en": "Sec 194J charges 10% on Professional fees and 2% on Fees for Technical Services; Sec 194C contractors charge 1% (ind/HUF) or 2% (others).",
+    "shortcut_hi": "धारा 194J में पेशेवर शुल्क पर 10% (तकनीकी सेवा पर 2%) TDS कटता है, जबकि धारा 194C में 1% या 2% कटता है।",
+    "formula_text": "194J Professional=10% | 194J Tech=2% | 194C=1%/2%",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Corporate Accounting",
+    "topic_name": "Cash Flow Operating Indirect Start",
+    "difficulty": "moderate",
+    "question_en": "Under Indirect Method of Cash Flow from Operating Activities (AS-3 / Ind AS-7), how are Depreciation expense and Decrease in Trade Receivables treated when adjusting Net Profit Before Tax?",
+    "question_hi": "संचालन गतिविधियों से रोकड़ प्रवाह (अप्रत्यक्ष विधि, AS-3) में कर-पूर्व शुद्ध लाभ का समायोजन करते समय मूल्यह्रास व्यय और देनदारों (Trade Receivables) में कमी को कैसे जोड़ा/घटाया जाता है?",
+    "options_en": [
+      "Depreciation is deducted and Decrease in Receivables is deducted",
+      "Depreciation is added back; Decrease in Receivables is deducted",
+      "Both are ignored in Operating Cash Flow",
+      "BOTH Depreciation (non-cash expense) and Decrease in Trade Receivables (cash collected) are ADDED back"
+    ],
+    "options_hi": [
+      "दोनों घटाए जाते हैं",
+      "देनदार कमी घटाई जाती है",
+      "दोनों की उपेक्षा",
+      "मूल्यह्रास (गैर-नकद व्यय) और देनदारों में कमी (नकद वसूली) दोनों को जोड़ा (ADD) जाता है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Rule for working capital in Indirect CFO: Decrease in Current Assets / Increase in Current Liabilities = ADD; Increase in CA / Decrease in CL = DEDUCT.",
+    "explanation_hi": "अप्रत्यक्ष विधि नियम: गैर-नकद व्यय (मूल्यह्रास) और चालू संपत्ति में कमी (नकद वसूली) दोनों लाभ में वापस जोड़े जाते हैं।",
+    "shortcut_en": "Rule for working capital in Indirect CFO: Decrease in Current Assets / Increase in Current Liabilities = ADD; Increase in CA / Decrease in C",
+    "shortcut_hi": "अप्रत्यक्ष विधि नियम: गैर-नकद व्यय (मूल्यह्रास) और चालू संपत्ति में कमी (नकद वसूली) दोनों लाभ में वापस जोड़े जाते हैं।",
+    "formula_text": "Add: Non-cash expenses + Dec in CA + Inc in CL",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Financial Accounting",
+    "topic_name": "Not-For-Profit Subscription Calc",
+    "difficulty": "moderate",
+    "question_en": "A sports club received Rs. 1,20,000 as Subscriptions during 2025-26. Subscriptions outstanding at the BEGINNING (1 Apr 2025) were Rs. 15,000 and at the END (31 Mar 2026) were Rs. 22,000. Compute Subscription Income credited to Income & Expenditure A/c.",
+    "question_hi": "एक स्पोर्ट्स क्लब को 2025-26 में चंदा (Subscriptions) ₹1,20,000 प्राप्त हुआ। वर्ष के प्रारंभ में बकाया ₹15,000 तथा अंत में बकाया ₹22,000 था। आय-व्यय खाते में कितनी चंदा आय क्रेडिट होगी?",
+    "options_en": [
+      "Rs. 1,27,000",
+      "Rs. 1,13,000",
+      "Rs. 1,20,000",
+      "Rs. 1,42,000"
+    ],
+    "options_hi": [
+      "₹1,27,000",
+      "₹1,13,000",
+      "₹1,20,000",
+      "₹1,42,000"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Income = Received + Closing Outstanding - Opening Outstanding = 1,20,000 + 22,000 - 15,000 = Rs. 1,27,000.",
+    "explanation_hi": "शुद्ध आय = प्राप्त चंदा + अंतिम बकाया - प्रारंभिक बकाया = 1,20,000 + 22,000 - 15,000 = ₹1,27,000।",
+    "shortcut_en": "Income = Received + Closing Outstanding - Opening Outstanding = 1,20,000 + 22,000 - 15,000 = Rs. 1,27,000.",
+    "shortcut_hi": "शुद्ध आय = प्राप्त चंदा + अंतिम बकाया - प्रारंभिक बकाया = 1,20,000 + 22,000 - 15,000 = ₹1,27,000।",
+    "formula_text": "Sub Income = Cash + Closing Out - Opening Out + Op Adv - Cl Adv",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Financial Accounting",
+    "topic_name": "Incomplete Records Single Entry Profit",
+    "difficulty": "moderate",
+    "question_en": "Under Statement of Affairs (Single Entry) method: Opening Capital = Rs. 2,00,000, Closing Capital = Rs. 3,10,000, Drawings = Rs. 40,000, and Fresh Capital introduced = Rs. 50,000. Find Net Profit for the year.",
+    "question_hi": "अपूर्ण अभिलेख (एकल प्रविष्टि) विधि में: प्रारंभिक पूंजी = ₹2,00,000, अंतिम पूंजी = ₹3,10,000, आहरण = ₹40,000 और अतिरिक्त नई पूंजी = ₹50,000 है। वर्ष का शुद्ध लाभ ज्ञात कीजिए।",
+    "options_en": [
+      "Rs. 1,20,000",
+      "Rs. 1,00,000",
+      "Rs. 1,10,000",
+      "Rs. 90,000"
+    ],
+    "options_hi": [
+      "₹1,20,000",
+      "₹1,00,000",
+      "₹1,10,000",
+      "₹90,000"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Profit = Closing Cap + Drawings - Fresh Cap - Opening Cap = 3,10,000 + 40,000 - 50,000 - 2,00,000 = Rs. 1,00,000.",
+    "explanation_hi": "शुद्ध लाभ = अंतिम पूंजी + आहरण - अतिरिक्त पूंजी - प्रारंभिक पूंजी = 3,10,000 + 40,000 - 50,000 - 2,00,000 = ₹1,00,000।",
+    "shortcut_en": "Profit = Closing Cap + Drawings - Fresh Cap - Opening Cap = 3,10,000 + 40,000 - 50,000 - 2,00,000 = Rs. 1,00,000.",
+    "shortcut_hi": "शुद्ध लाभ = अंतिम पूंजी + आहरण - अतिरिक्त पूंजी - प्रारंभिक पूंजी = 3,10,000 + 40,000 - 50,000 - 2,00,000 = ₹1,00,000।",
+    "formula_text": "Profit = Close Cap + Drawings - Fresh Cap - Open Cap",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Income Tax",
+    "topic_name": "Set-Off & Carry Forward Losses",
+    "difficulty": "moderate",
+    "question_en": "Under the Income Tax Act, against which heads can a Speculation Business Loss and a Long-Term Capital Loss (LTCL) be set off respectively?",
+    "question_hi": "आयकर अधिनियम के अंतर्गत सट्टा व्यवसाय हानि (Speculation Loss) और दीर्घकालिक पूंजीगत हानि (LTCL) की पूर्ति (Set-off) क्रमशः किनसे की जा सकती है?",
+    "options_en": [
+      "Both can be set off against Salary income freely",
+      "LTCL can be set off against Short-Term Capital Gains",
+      "Speculation loss ONLY against Speculation profits; LTCL ONLY against Long-Term Capital Gains (LTCG)",
+      "Speculation loss can offset House Property income"
+    ],
+    "options_hi": [
+      "दोनों वेतन से समायोजित होते हैं",
+      "LTCL STCG से समायोजित हो सकता है",
+      "सट्टा हानि केवल सट्टा लाभ से; दीर्घकालिक पूंजीगत हानि केवल दीर्घकालिक पूंजीगत लाभ (LTCG) से",
+      "सट्टा हानि गृह संपत्ति से"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Also remember: Business loss can NEVER be set off against Salary income; House Property loss inter-head cap is Rs. 2,00,000 (Old Regime).",
+    "explanation_hi": "सट्टा हानि केवल सट्टा लाभ से और LTCL केवल LTCG से ही समायोजित हो सकता है (व्यापार हानि कभी वेतन से समायोजित नहीं होती)।",
+    "shortcut_en": "Also remember: Business loss can NEVER be set off against Salary income; House Property loss inter-head cap is Rs. 2,00,000 (Old Regime).",
+    "shortcut_hi": "सट्टा हानि केवल सट्टा लाभ से और LTCL केवल LTCG से ही समायोजित हो सकता है (व्यापार हानि कभी वेतन से समायोजित नहीं होती)।",
+    "formula_text": "Speculation->Speculation | LTCL->LTCG | STCL->STCG/LTCG | Biz != Salary",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Corporate Accounting",
+    "topic_name": "Pro-Rata Allotment & Forfeiture",
+    "difficulty": "moderate",
+    "question_en": "When shares originally issued at a PREMIUM (where the Securities Premium was ALREADY RECEIVED) are later forfeited due to non-payment of Final Call, how is Securities Premium treated in the forfeiture journal entry?",
+    "question_hi": "जब प्रीमियम पर निर्गमित अंश (जिन पर प्रतिभूति प्रीमियम पहले ही प्राप्त हो चुका हो) अंतिम याचना न मिलने के कारण जब्त किए जाते हैं, तो जब्ती प्रविष्टि में प्रतिभूति प्रीमियम का क्या किया जाता है?",
+    "options_en": [
+      "Securities Premium must always be reversed and credited to Share Forfeiture",
+      "Half of Securities Premium is refunded to the defaulting shareholder",
+      "Capital Reserve is debited for the premium amount",
+      "Securities Premium is NOT debited (cannot be cancelled once collected, per Section 52)"
+    ],
+    "options_hi": [
+      "प्रीमियम सदैव उलट दिया जाता है",
+      "आधा वापस किया जाता है",
+      "पूंजी संचय डेबिट होता है",
+      "प्रतिभूति प्रीमियम को डेबिट नहीं किया जाता (एक बार प्राप्त होने पर धारा 52 के तहत इसे रद्द नहीं किया जा सकता)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Debit Securities Premium Reserve on forfeiture ONLY if the premium itself remained UNPAID by the defaulter!",
+    "explanation_hi": "यदि प्रीमियम प्राप्त हो चुका है तो जब्ती के समय उसे बिल्कुल नहीं छेड़ा जाता; केवल अप्राप्त प्रीमियम होने पर ही उसे डेबिट कर रद्द करते हैं।",
+    "shortcut_en": "Debit Securities Premium Reserve on forfeiture ONLY if the premium itself remained UNPAID by the defaulter!",
+    "shortcut_hi": "यदि प्रीमियम प्राप्त हो चुका है तो जब्ती के समय उसे बिल्कुल नहीं छेड़ा जाता; केवल अप्राप्त प्रीमियम होने पर ही उसे डेबिट कर रद्द करते हैं।",
+    "formula_text": "Premium already received -> IGNORE on forfeiture | Unpaid -> DEBIT on forfeiture",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Corporate Accounting",
+    "topic_name": "Share Forfeiture Partial Reissue Cap Res",
+    "difficulty": "hard",
+    "question_en": "Z Ltd. forfeits 600 shares of Rs. 10 each (Rs. 10 called up) on which Rs. 6 per share had been paid (Rs. 4 final call unpaid). Out of these, ONLY 400 shares are reissued at Rs. 8 per share as fully paid. Calculate Capital Reserve transfer.",
+    "question_hi": "Z लि. ₹10 वाले 600 अंश जब्त करती है जिन पर ₹6 प्रति अंश प्राप्त हो चुके थे (₹4 अंतिम याचना बकाया)। इनमें से केवल 400 अंश ₹8 प्रति अंश पर पूर्ण चुकता कर पुनः निर्गमित किए गए। पूंजी संचय में कितनी राशि जाएगी?",
+    "options_en": [
+      "Rs. 2,800",
+      "Rs. 1,600",
+      "Rs. 2,400",
+      "Rs. 800"
+    ],
+    "options_hi": [
+      "₹2,800",
+      "₹1,600",
+      "₹2,400",
+      "₹800"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Calculate proportionally for the 400 REISSUED shares only! Credit on 400 shares = 400 * 6 = Rs. 2,400. Reissue discount on 400 shares = 400 * (10 - 8) = Rs. 800. Capital Reserve = 2,400 - 800 = Rs. 1,600 (remaining Rs. 1,200 stays in Share Forfeiture A/c for the 200 un-reissued shares).",
+    "explanation_hi": "केवल पुनः निर्गमित 400 अंशों पर गणना करें! 400 अंशों की जब्त राशि = 400*6 = ₹2,400। बट्टा = 400*(10-8) = ₹800। पूंजी संचय = 2,400 - 800 = ₹1,600।",
+    "shortcut_en": "Calculate proportionally for the 400 REISSUED shares only! Credit on 400 shares = 400 * 6 = Rs. 2,400. Reissue discount on 400 shares = 400 ",
+    "shortcut_hi": "केवल पुनः निर्गमित 400 अंशों पर गणना करें! 400 अंशों की जब्त राशि = 400*6 = ₹2,400। बट्टा = 400*(10-8) = ₹800। पूंजी संचय = 2,400 - 800 = ₹1",
+    "formula_text": "Partial Reissue Cap Res = (Forfeited on Reissued Qty) - Reissue Discount",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Financial Accounting",
+    "topic_name": "Average Due Date Calculation",
+    "difficulty": "hard",
+    "question_en": "Two bills of equal value Rs. 10,000 each fall due on March 10 and March 30 respectively (non-leap year 2025). Using March 10 as Base Date (zero date), what is the Average Due Date for settling both together without interest loss?",
+    "question_hi": "₹10,000 प्रत्येक की दो हुंडियाँ क्रमशः 10 मार्च और 30 मार्च (सामान्य वर्ष) को देय हैं। 10 मार्च को आधार तिथि मानकर बिना ब्याज हानि के एक साथ भुगतान हेतु औसत देय तिथि क्या होगी?",
+    "options_en": [
+      "March 20",
+      "March 25",
+      "March 15",
+      "March 18"
+    ],
+    "options_hi": [
+      "20 मार्च",
+      "25 मार्च",
+      "15 मार्च",
+      "18 मार्च"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Days from Base Date (Mar 10): 0 and 20. Weighted Avg Days = (10,000*0 + 10,000*20) / 20,000 = 10 days. Mar 10 + 10 = March 20.",
+    "explanation_hi": "आधार तिथि 10 मार्च से दिन क्रमशः 0 व 20। भारित औसत दिन = 10 दिन। 10 मार्च + 10 दिन = 20 मार्च।",
+    "shortcut_en": "Days from Base Date (Mar 10): 0 and 20. Weighted Avg Days = (10,000*0 + 10,000*20) / 20,000 = 10 days. Mar 10 + 10 = March 20.",
+    "shortcut_hi": "आधार तिथि 10 मार्च से दिन क्रमशः 0 व 20। भारित औसत दिन = 10 दिन। 10 मार्च + 10 दिन = 20 मार्च।",
+    "formula_text": "ADD = Base Date + sum(Amount * Days) / sum(Amount)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Financial Accounting",
+    "topic_name": "WDV Depreciation Switch & Profit Sale",
+    "difficulty": "hard",
+    "question_en": "A machine purchased on 1 April 2023 for Rs. 1,00,000 is depreciated at 20% p.a. under Written Down Value (WDV) method. On 31 March 2025 (after 2 full years of depreciation), it is sold for Rs. 70,000. Find Profit or Loss on sale.",
+    "question_hi": "1 अप्रैल 2023 को ₹1,00,000 में खरीदी गई मशीन पर क्रमागत ह्रास पद्धति (WDV) से 20% वार्षिक मूल्यह्रास लगाया जाता है। 31 मार्च 2025 को (2 पूर्ण वर्षों बाद) इसे ₹70,000 में बेचने पर लाभ या हानि ज्ञात कीजिए।",
+    "options_en": [
+      "Loss of Rs. 6,000",
+      "Profit of Rs. 10,000",
+      "Profit of Rs. 6,000",
+      "Loss of Rs. 10,000"
+    ],
+    "options_hi": [
+      "₹6,000 की हानि",
+      "₹10,000 का लाभ",
+      "₹6,000 का लाभ",
+      "₹10,000 की हानि"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Book Value after Yr 1 = 1,00,000 * 0.80 = 80,000. After Yr 2 = 80,000 * 0.80 = Rs. 64,000. Sale Price (70,000) - Book Value (64,000) = +Rs. 6,000 Profit.",
+    "explanation_hi": "प्रथम वर्ष बाद मूल्य = ₹80,000; द्वितीय वर्ष बाद पुस्तक मूल्य = ₹64,000। विक्रय मूल्य ₹70,000 - ₹64,000 = ₹6,000 का लाभ।",
+    "shortcut_en": "Book Value after Yr 1 = 1,00,000 * 0.80 = 80,000. After Yr 2 = 80,000 * 0.80 = Rs. 64,000. Sale Price (70,000) - Book Value (64,000) = +Rs. ",
+    "shortcut_hi": "प्रथम वर्ष बाद मूल्य = ₹80,000; द्वितीय वर्ष बाद पुस्तक मूल्य = ₹64,000। विक्रय मूल्य ₹70,000 - ₹64,000 = ₹6,000 का लाभ।",
+    "formula_text": "WDV BV_n = Cost * (1 - r)^n",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Corporate Accounting",
+    "topic_name": "Internal Reconstruction Preference Arrears",
+    "difficulty": "hard",
+    "question_en": "During Internal Reconstruction, Cumulative Preference Shareholders waive 3 years of unrecorded preference dividend arrears (contingency shown as footnote). What journal entry records waiving unrecorded arrears?",
+    "question_hi": "आंतरिक पुनर्निर्माण के दौरान संचयी पूर्वाधिकार शेयरधारक 3 वर्षों के अनभिलिखित बकाया लाभांश (जो केवल फुटनोट में था) को माफ कर देते हैं। इस त्याग की क्या रोजनामचा प्रविष्टि होगी?",
+    "options_en": [
+      "Preference Dividend A/c Dr. To Capital Reduction A/c",
+      "Capital Reduction A/c Dr. To Bank A/c",
+      "Share Capital A/c Dr. To Goodwill A/c",
+      "NO Journal Entry is passed (since unrecorded contingent arrears do not sit in ledger books)"
+    ],
+    "options_hi": [
+      "लाभांश खाता Dr. To पूंजी कटौती",
+      "पूंजी कटौती Dr. To बैंक",
+      "अंश पूंजी Dr. To ख्याति",
+      "कोई प्रविष्टि नहीं की जाएगी (क्योंकि अनभिलिखित आकस्मिक दायित्व खाते की पुस्तकों में दर्ज नहीं था)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Only recorded liabilities create a gain credit in Capital Reduction A/c upon sacrifice; unrecorded contingent liabilities need no entry upon waiver (if partly paid/settled, debit Capital Reduction A/c!).",
+    "explanation_hi": "अनभिलिखित आकस्मिक दायित्व के त्याग पर कोई प्रविष्टि नहीं होती (केवल यदि किसी आंशिक राशि का भुगतान तय हो तो Capital Reduction A/c डेबिट करते हैं)।",
+    "shortcut_en": "Only recorded liabilities create a gain credit in Capital Reduction A/c upon sacrifice; unrecorded contingent liabilities need no entry upon",
+    "shortcut_hi": "अनभिलिखित आकस्मिक दायित्व के त्याग पर कोई प्रविष्टि नहीं होती (केवल यदि किसी आंशिक राशि का भुगतान तय हो तो Capital Reduction A/c डेबिट करते ",
+    "formula_text": "Waiver of unrecorded contingent dividend arrears -> NO entry",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Auditing",
+    "topic_name": "True and Fair View & Fraud Sec 143(12)",
+    "difficulty": "hard",
+    "question_en": "Under Section 143(12) of the Companies Act, 2013, if a Statutory Auditor discovers fraud involving an amount of Rs. 1 Crore or MORE being committed against the company by its officers/employees, to whom must it be reported after Board reply?",
+    "question_hi": "कंपनी अधिनियम 2013 की धारा 143(12) के अंतर्गत यदि वैधानिक अंकेक्षक को अधिकारियों/कर्मचारियों द्वारा कंपनी के विरुद्ध ₹1 करोड़ या अधिक की धोखाधड़ी का पता चलता है, तो बोर्ड से जवाब के बाद इसकी रिपोर्ट किसे करनी होती है?",
+    "options_en": [
+      "SEBI only in private companies",
+      "Central Government (Ministry of Corporate Affairs, within prescribed timeline via Form ADT-4)",
+      "Only the local Police Station without informing Board",
+      "Reserve Bank of India only for manufacturing firms"
+    ],
+    "options_hi": [
+      "केवल SEBI को",
+      "केंद्र सरकार (कॉर्पोरेट कार्य मंत्रालय को निर्धारित समय सीमा में फॉर्म ADT-4 द्वारा)",
+      "केवल स्थानीय पुलिस को",
+      "केवल RBI को"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Auditor notifies Board/Audit Committee within 2 days, waits 45 days for reply, then forwards report + reply within 15 days to Central Government via ADT-4.",
+    "explanation_hi": "₹1 करोड़ या अधिक की धोखाधड़ी पर अंकेक्षक 2 दिन में बोर्ड को सूचित कर 45 दिन में उत्तर लेता है और फिर 15 दिन में केंद्र सरकार (MCA, ADT-4) को रिपोर्ट भेजता है।",
+    "shortcut_en": "Auditor notifies Board/Audit Committee within 2 days, waits 45 days for reply, then forwards report + reply within 15 days to Central Govern",
+    "shortcut_hi": "₹1 करोड़ या अधिक की धोखाधड़ी पर अंकेक्षक 2 दिन में बोर्ड को सूचित कर 45 दिन में उत्तर लेता है और फिर 15 दिन में केंद्र सरकार (MCA, ADT-4) को",
+    "formula_text": "Sec 143(12) Fraud >= 1 Cr -> Report to Central Govt (ADT-4)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Income Tax",
+    "topic_name": "House Property Municipal Tax & Interest",
+    "difficulty": "hard",
+    "question_en": "For a let-out residential property: Fair Rent = Rs. 3,00,000, Municipal Value = Rs. 2,80,000, Standard Rent (Rent Control Act) = Rs. 2,60,000, and Actual Rent Received = Rs. 2,70,000. Municipal Taxes actually paid by Owner = Rs. 20,000. Compute Net Annual Value (NAV).",
+    "question_hi": "किराए की संपत्ति हेतु: उचित किराया = ₹3,00,000, नगरपालिका मूल्य = ₹2,80,000, मानक किराया = ₹2,60,000 और वास्तविक प्राप्त किराया = ₹2,70,000 है। मालिक द्वारा चुकाया गया नगरपालिका कर = ₹20,000। शुद्ध वार्षिक मूल्य (NAV) ज्ञात कीजिए।",
+    "options_en": [
+      "Rs. 2,50,000",
+      "Rs. 2,80,000",
+      "Rs. 2,40,000",
+      "Rs. 2,60,000"
+    ],
+    "options_hi": [
+      "₹2,50,000",
+      "₹2,80,000",
+      "₹2,40,000",
+      "₹2,60,000"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Step 1: Higher(MV 2.8L, FR 3.0L) = 3.0L. Step 2: Expected Rent = Lower(3.0L, Std Rent 2.6L) = 2.6L. Step 3: GAV = Higher(ER 2.6L, Actual 2.7L) = 2.7L. Step 4: NAV = GAV - Municipal Tax Paid = 2,70,000 - 20,000 = Rs. 2,50,000.",
+    "explanation_hi": "चरण 1: अपेक्षित किराया = min(max(2.8L, 3.0L), मानक 2.6L) = ₹2,60,000। GAV = max(2.6L, वास्तविक 2.7L) = ₹2,70,000। NAV = 2,70,000 - 20,000 = ₹2,50,000।",
+    "shortcut_en": "Step 1: Higher(MV 2.8L, FR 3.0L) = 3.0L. Step 2: Expected Rent = Lower(3.0L, Std Rent 2.6L) = 2.6L. Step 3: GAV = Higher(ER 2.6L, Actual 2.7",
+    "shortcut_hi": "चरण 1: अपेक्षित किराया = min(max(2.8L, 3.0L), मानक 2.6L) = ₹2,60,000। GAV = max(2.6L, वास्तविक 2.7L) = ₹2,70,000। NAV = 2,70,000 - 20,000 = ",
+    "formula_text": "ER = min(max(MV, FR), SR) | GAV = max(ER, AR) | NAV = GAV - MunTax",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Income Tax",
+    "topic_name": "Indexation & Budget 2024 12.5% Option",
+    "difficulty": "hard",
+    "question_en": "Under Finance (No. 2) Act, 2024 for resident individuals selling immovable property (land/building) acquired BEFORE 23 July 2024, what special grandfathering choice exists for Long-Term Capital Gains tax?",
+    "question_hi": "वित्त (सं. 2) अधिनियम 2024 के अंतर्गत 23 जुलाई 2024 से पहले खरीदी गई अचल संपत्ति बेचने वाले निवासी व्यक्तियों को दीर्घकालिक पूंजीगत लाभ कर हेतु कौन-सा विशेष विकल्प प्राप्त है?",
+    "options_en": [
+      "Pay 30% with double indexation only",
+      "Indexation is banned even on pre-2024 resident homes without exception",
+      "100% exempt from tax on all properties",
+      "Pay the LOWER tax between 12.5% WITHOUT indexation OR 20% WITH indexation"
+    ],
+    "options_hi": [
+      "30% कर",
+      "कोई छूट नहीं",
+      "100% करमुक्त",
+      "बिना इंडेक्सेशन के 12.5% कर या इंडेक्सेशन के साथ 20% कर — दोनों में से जो कम हो उसे चुनने का विकल्प"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Resident individuals/HUFs selling pre-23 July 2024 property are protected by the lower-of-two rule (12.5% no indexation vs 20% with CII indexation).",
+    "explanation_hi": "23 जुलाई 2024 से पहले की अचल संपत्ति बेचने वाले निवासी भारतीय/HUF 12.5% (बिना इंडेक्सेशन) और 20% (इंडेक्सेशन सहित) में से कम कर चुन सकते हैं।",
+    "shortcut_en": "Resident individuals/HUFs selling pre-23 July 2024 property are protected by the lower-of-two rule (12.5% no indexation vs 20% with CII inde",
+    "shortcut_hi": "23 जुलाई 2024 से पहले की अचल संपत्ति बेचने वाले निवासी भारतीय/HUF 12.5% (बिना इंडेक्सेशन) और 20% (इंडेक्सेशन सहित) में से कम कर चुन सकते हैं",
+    "formula_text": "Pre-Jul 23 2024 property (Resident): Lower of 12.5% (no CII) or 20% (with CII)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Corporate Accounting",
+    "topic_name": "AS-2 Inventory Valuation & Overhead",
+    "difficulty": "hard",
+    "question_en": "Under Accounting Standard 2 (Valuation of Inventories), how are Fixed Production Overheads allocated to inventory cost when actual production is abnormally LOW vs abnormally HIGH?",
+    "question_hi": "लेखांकन मानक 2 (AS-2) के अंतर्गत जब वास्तविक उत्पादन असामान्य रूप से कम बनाम असामान्य रूप से अधिक हो, तो स्थिर उत्पादन उपरिब्यय (Fixed Production Overheads) को इन्वेंट्री लागत में कैसे आवंटित किया जाता है?",
+    "options_en": [
+      "Always divide total fixed overhead by 1 unit if only 1 unit is made",
+      "When production is abnormally LOW, allocate using NORMAL capacity (expensing unallocated fixed overhead); when abnormally HIGH, use ACTUAL production so inventory is not valued above cost",
+      "Ignore variable costs completely under AS-2",
+      "Use LIFO method permitted under AS-2"
+    ],
+    "options_hi": [
+      "कम उत्पादन पर भी पूरा भाग जोड़ें",
+      "कम उत्पादन पर सामान्य क्षमता से आवंटन (शेष को व्यय मानें); अत्यधिक उत्पादन पर वास्तविक उत्पादन से आवंटन ताकि लागत से अधिक मूल्यांकन न हो",
+      "परिवर्ती लागत छोड़ें",
+      "LIFO लागू करें"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Note also: AS-2 and Ind AS-2 explicitly PROHIBIT LIFO and only permit FIFO or Weighted Average cost formulas.",
+    "explanation_hi": "AS-2 के अंतर्गत कम उत्पादन में सामान्य क्षमता से (ताकि अक्षमता स्टॉक में न जुड़े) व अधिक उत्पादन में वास्तविक इकाइयों से आवंटन होता है; साथ ही AS-2 में LIFO वर्जित है।",
+    "shortcut_en": "Note also: AS-2 and Ind AS-2 explicitly PROHIBIT LIFO and only permit FIFO or Weighted Average cost formulas.",
+    "shortcut_hi": "AS-2 के अंतर्गत कम उत्पादन में सामान्य क्षमता से (ताकि अक्षमता स्टॉक में न जुड़े) व अधिक उत्पादन में वास्तविक इकाइयों से आवंटन होता है; साथ ",
+    "formula_text": "AS-2: Low prod -> Normal cap | High prod -> Actual | LIFO prohibited",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Income Tax",
+    "topic_name": "Presumptive Tax 44AD & 44ADA",
+    "difficulty": "hard",
+    "question_en": "Under Section 44ADA of the Income Tax Act (updated Budget limits), what percentage of gross receipts is deemed presumptive taxable profit for eligible professionals (doctors, CAs, engineers, lawyers), and what is the normal turnover ceiling?",
+    "question_hi": "आयकर अधिनियम की धारा 44ADA के अंतर्गत पात्र पेशेवरों (डॉक्टर, CA, वकील, इंजीनियर) के लिए सकल प्राप्तियों का कितना प्रतिशत अनुमानित लाभ माना जाता है, और सामान्य सीमा क्या है?",
+    "options_en": [
+      "8% of gross receipts up to Rs. 2 crore",
+      "6% of gross receipts up to Rs. 10 crore",
+      "50% of gross receipts; ceiling Rs. 50 lakh (raised to Rs. 75 lakh if cash receipts <= 5%)",
+      "25% of net profit only"
+    ],
+    "options_hi": [
+      "8% (₹2 करोड़)",
+      "6% (₹10 करोड़)",
+      "सकल प्राप्तियों का 50%; सीमा ₹50 लाख (नकद प्राप्तियाँ <= 5% होने पर ₹75 लाख)",
+      "25%"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Sec 44AD applies to small businesses (8% / 6% digital, Rs. 2 Cr / Rs. 3 Cr if cash <= 5%); Sec 44ADA applies to specified professionals (50%, Rs. 50L / Rs. 75L).",
+    "explanation_hi": "धारा 44ADA पेशेवरों के लिए 50% अनुमानित आय मानती है जिसकी सीमा ₹50 लाख (95%+ डिजिटल पर ₹75 लाख) है; व्यापार हेतु 44AD (8%/6%) लागू है।",
+    "shortcut_en": "Sec 44AD applies to small businesses (8% / 6% digital, Rs. 2 Cr / Rs. 3 Cr if cash <= 5%); Sec 44ADA applies to specified professionals (50%",
+    "shortcut_hi": "धारा 44ADA पेशेवरों के लिए 50% अनुमानित आय मानती है जिसकी सीमा ₹50 लाख (95%+ डिजिटल पर ₹75 लाख) है; व्यापार हेतु 44AD (8%/6%) लागू है।",
+    "formula_text": "44AD Biz: 8%/6% (2Cr/3Cr) | 44ADA Prof: 50% (50L/75L)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Com.",
+    "subject_name": "Commerce & Accounting",
+    "chapter_name": "B.Com. — Financial Accounting",
+    "topic_name": "AS-10 / Ind AS 16 Revaluation Reserve",
+    "difficulty": "hard",
+    "question_en": "A company revalues its Land from carrying cost Rs. 10,00,000 upward to Rs. 15,00,000 (crediting Rs. 5,00,000 to Revaluation Reserve). Two years later, a market slump drops the Land fair value down to Rs. 8,00,000. How is the Rs. 7,00,000 downward revaluation accounted for?",
+    "question_hi": "एक कंपनी अपनी भूमि का मूल्य ₹10 लाख से बढ़ाकर ₹15 लाख करती है (₹5 लाख पुनर्मूल्यांकन संचय में जमा)। दो वर्ष बाद मूल्य गिरकर ₹8 लाख रह जाता है। इस ₹7 लाख की गिरावट का लेखांकन कैसे होगा?",
+    "options_en": [
+      "First debit Rs. 5,00,000 against existing Revaluation Reserve (OCI) to exhaust it, and debit remaining Rs. 2,00,000 to Statement of Profit & Loss",
+      "Debit entire Rs. 7,00,000 to Revaluation Reserve leaving a negative reserve balance",
+      "Debit entire Rs. 7,00,000 to Statement of P&L leaving Rs. 5,00,000 untouched",
+      "Ignore downward asset revaluations under historical cost"
+    ],
+    "options_hi": [
+      "पहले ₹5,00,000 मौजूदा पुनर्मूल्यांकन संचय (OCI) से घटाएं और शेष ₹2,00,000 को लाभ-हानि विवरण (P&L) में डेबिट करें",
+      "पूरा ₹7 लाख संचय से",
+      "पूरा ₹7 लाख P&L में",
+      "गिरावट अनदेखी करें"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Under AS-10 / Ind AS 16, downward revaluation reverses prior revaluation surplus for that same asset first, then hits P&L.",
+    "explanation_hi": "AS-10 / Ind AS 16 के अनुसार मूल्य घटने पर पहले उसी संपत्ति से संबंधित संचय (₹5 लाख) समाप्त होता है और अतिरिक्त हानि (₹2 लाख) P&L में जाती है।",
+    "shortcut_en": "Under AS-10 / Ind AS 16, downward revaluation reverses prior revaluation surplus for that same asset first, then hits P&L.",
+    "shortcut_hi": "AS-10 / Ind AS 16 के अनुसार मूल्य घटने पर पहले उसी संपत्ति से संबंधित संचय (₹5 लाख) समाप्त होता है और अतिरिक्त हानि (₹2 लाख) P&L में जाती है",
+    "formula_text": "Downward rev: Reverse same-asset Reserve first, excess to P&L",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "ibps-po-prelims",
+      "sbi-po-prelims"
+    ]
+  }
+]

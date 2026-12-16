@@ -280,3 +280,22 @@
 - **Milestone 2F Checkpoint 8 (`batch-169.json` through `batch-178.json`, +500 new questions → 9,392 live total)**:
   - Covered University NEP-2020 Core across `B.C.A.` (C/OOP, Digital Electronics, OS/DBMS, Data Structures, Computer Networks, Java/Web Tech, Software Engg, AI/Cloud/Data Mining) and `B.Sc.` (Calculus, Linear Algebra, Mechanics, Optics, Electromagnetism, Quantum, Organic/Physical/Inorganic Chemistry, Botany, Zoology), cross-mapped to `gate-2026`, `jee-main`, `neet-ug`, and `cuet-ug`.
   - `#17 question_exam_map`: `+1,050` links (`38,393` total mappings); ran `align-2026-mocks-and-university.mjs` + `build-tests-from-bank.mjs` (`1,058` total `mock_tests`; `bca` expanded from `21` to `26` mocks across `24` subjects). Verified `TS_FILES_FOUND=0`.
+| 2026-12-16T14:17:15.124Z | `content/batches/batch-179.json` | `published` | 50 | 50 | 0 | 0 | 50 | 150 links (`cuet-ug`, `ibps-po-prelims`, `sbi-po-prelims`) |
+| 2026-12-16T14:17:27.358Z | `content/batches/batch-180.json` | `published` | 50 | 50 | 0 | 0 | 50 | 150 links (`cuet-ug`, `ibps-po-prelims`, `sbi-po-prelims`) |
+| 2026-12-16T14:17:41.868Z | `content/batches/batch-181.json` | `published` | 50 | 50 | 0 | 0 | 50 | 100 links (`cuet-ug`, `ibps-po-prelims`) |
+| 2026-12-16T14:17:56.494Z | `content/batches/batch-182.json` | `published` | 50 | 50 | 0 | 0 | 50 | 100 links (`cuet-ug`, `sbi-po-prelims`) |
+| 2026-12-16T14:18:11.993Z | `content/batches/batch-183.json` | `published` | 50 | 50 | 0 | 0 | 50 | 150 links (`cuet-ug`, `uppsc-pcs`, `upsc-cse-prelims`) |
+| 2026-12-16T14:18:25.268Z | `content/batches/batch-184.json` | `published` | 50 | 50 | 0 | 0 | 50 | 150 links (`cuet-ug`, `up-tgt-pgt`, `uppsc-ro-aro`) |
+| 2026-12-16T14:18:38.864Z | `content/batches/batch-185.json` | `published` | 50 | 50 | 0 | 0 | 50 | 100 links (`ctet`, `up-tgt-pgt`) |
+| 2026-12-16T14:18:49.126Z | `content/batches/batch-186.json` | `published` | 50 | 50 | 0 | 0 | 50 | 150 links (`ctet`, `up-tgt-pgt`, `upsssc-lekhpal`) |
+| 2026-12-16T14:19:01.089Z | `content/batches/batch-187.json` | `published` | 50 | 50 | 0 | 0 | 50 | 150 links (`rrb-group-d`, `rrb-ntpc`, `upsc-cds`) |
+| 2026-12-16T14:19:18.588Z | `content/batches/batch-188.json` | `published` | 50 | 50 | 0 | 0 | 50 | 150 links (`ssc-cgl`, `ssc-cpo`, `upsc-cds`) |
+| 2026-12-16T14:19:33.164Z | `content/batches/batch-189.json` | `published` | 50 | 50 | 0 | 0 | 50 | 100 links (`jee-main`, `neet-ug`) |
+| 2026-12-16T14:19:48.726Z | `content/batches/batch-190.json` | `published` | 50 | 50 | 0 | 0 | 50 | 150 links (`uppsc-pcs`, `uppsc-ro-aro`, `upsc-cse-prelims`) |
+| 2026-12-16T14:20:04.518Z | `content/batches/batch-191.json` | `published` | 50 | 50 | 0 | 0 | 50 | 200 links (`up-police`, `up-police-si`, `upsssc-lekhpal`, `upsssc-pet`) |
+
+- **Milestone 2F Checkpoint 9 (`batch-179.json` through `batch-191.json`, +650 new questions → 10,042 live total — MILESTONE 2F TARGET ACHIEVED)**:
+  - Covered University NEP-2020 `B.Com.` (`batch-179..180`), `B.B.A.` (`batch-181..182`), `B.A.` (`batch-183..184`), Teaching/Pedagogy & SST (`batch-185..186`), RRB Group D/NTPC Science & Defence/CDS/CPO (`batch-187..188`), JEE/NEET Physics-Chem & UPSC/UPPSC GS/UP-Special (`batch-189..190`), and UPSSSC Lekhpal/PET + UP Police SI BNS/Hindi (`batch-191`).
+  - `#17 question_exam_map`: `+1,800` links (**`40,193`** total mappings across `10,042 / 10,042` published unique questions with `0` duplicates).
+  - Ran `align-2026-mocks-and-university.mjs` + `build-tests-from-bank.mjs` across `up-tgt-pgt`, `ctet`, `rrb-group-d`, `upsc-cds`, `ssc-cpo`, `upsssc-lekhpal`, `upsc-cse-prelims`, `uppsc-ro-aro` (**`1,090`** total `mock_tests`; University mocks: `bsc` 38, `bca` 28, `ba` 44, `bcom` 26, `bba` 25).
+  - Final verification: `TS_FILES_FOUND=0`, ESLint on `src` exited `0`, and `npm run build` (Next.js 16.5.1 Turbopack) exited `0` (`BUILD_EXIT=0`).

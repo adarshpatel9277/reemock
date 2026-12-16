@@ -1,0 +1,1702 @@
+[
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "NCERT Physics",
+    "topic_name": "Atmospheric Pressure Unit & Barometer",
+    "difficulty": "easy",
+    "question_en": "Which instrument is specifically used to measure atmospheric pressure, and what liquid is traditionally used inside Torricelli standard instrument?",
+    "question_hi": "वायुमंडलीय दाब मापने के लिए किस यंत्र का उपयोग किया जाता है तथा टॉरिसेली के मानक यंत्र में पारंपरिक रूप से कौन-सा द्रव भरा जाता है?",
+    "options_en": [
+      "Mercury Barometer (760 mm Hg = 1 atm)",
+      "Anemometer using water",
+      "Hygrometer using alcohol",
+      "Lactometer using glycerol"
+    ],
+    "options_hi": [
+      "पारा बैरोमीटर (Mercury Barometer, 760 mm Hg = 1 atm)",
+      "एनीमोमीटर (जल)",
+      "हाइग्रोमीटर (अल्कोहल)",
+      "लैक्टोमीटर"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Mercury has high density (13.6 g/cm^3), so 1 atm requires only a 76 cm column instead of ~10.3 metres of water, and it does not wet glass.",
+    "explanation_hi": "पारे का घनत्व उच्च (13.6 g/cm^3) होता है जिससे केवल 76 cm स्तंभ पर्याप्त होता है और यह कांच से नहीं चिपकता।",
+    "shortcut_en": "Mercury has high density (13.6 g/cm^3), so 1 atm requires only a 76 cm column instead of ~10.3 metres of water, and it does not wet glass.",
+    "shortcut_hi": "पारे का घनत्व उच्च (13.6 g/cm^3) होता है जिससे केवल 76 cm स्तंभ पर्याप्त होता है और यह कांच से नहीं चिपकता।",
+    "formula_text": "Barometer = Pressure (76 cm Hg = 1.013 x 10^5 Pa)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "NCERT Physics",
+    "topic_name": "Speed of Sound in Different Media",
+    "difficulty": "easy",
+    "question_en": "Arrange the speed of sound at 25°C from FASTEST to SLOWEST across Steel, Distilled Water, and Air:",
+    "question_hi": "25°C पर ध्वनि की चाल को स्टील, आसुत जल और वायु में सबसे तेज से सबसे धीमे क्रम में व्यवस्थित कीजिए:",
+    "options_en": [
+      "Air > Water > Steel",
+      "Steel (~5960 m/s) > Water (~1498 m/s) > Air (~346 m/s)",
+      "Water > Steel > Air",
+      "All have identical 330 m/s speed"
+    ],
+    "options_hi": [
+      "वायु > जल > स्टील",
+      "स्टील (~5960 m/s) > जल (~1498 m/s) > वायु (~346 m/s)",
+      "जल > स्टील > वायु",
+      "तीनों में समान 330 m/s"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Sound is a mechanical longitudinal wave requiring elasticity/stiffness; solids have far higher bulk/Young modulus than liquids and gases.",
+    "explanation_hi": "ध्वनि यांत्रिक अनुदैर्ध्य तरंग है; ठोसों में प्रत्यास्थता सर्वाधिक होने से ध्वनि की चाल ठोस > द्रव > गैस क्रम में होती है।",
+    "shortcut_en": "Sound is a mechanical longitudinal wave requiring elasticity/stiffness; solids have far higher bulk/Young modulus than liquids and gases.",
+    "shortcut_hi": "ध्वनि यांत्रिक अनुदैर्ध्य तरंग है; ठोसों में प्रत्यास्थता सर्वाधिक होने से ध्वनि की चाल ठोस > द्रव > गैस क्रम में होती है।",
+    "formula_text": "Speed of sound: Solids > Liquids > Gases",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "NCERT Chemistry",
+    "topic_name": "Calamine & Baking Soda Reaction",
+    "difficulty": "easy",
+    "question_en": "Why is moist baking soda (sodium hydrogen carbonate) or calamine solution (zinc carbonate) rubbed onto the skin after an ant sting?",
+    "question_hi": "चींटी के डंक के बाद त्वचा पर गीला बेकिंग सोडा (NaHCO3) या कैलामाइन विलयन (ZnCO3) क्यों रगड़ा जाता है?",
+    "options_en": [
+      "To oxidize chitin proteins with chlorine",
+      "To precipitate potassium chloride crystals",
+      "To raise skin acidity to pH 1",
+      "To neutralize injected formic (methanoic) acid using a mild base"
+    ],
+    "options_hi": [
+      "क्लोरीन से ऑक्सीकरण हेतु",
+      "KCl अवक्षेपण हेतु",
+      "अम्लता pH 1 करने हेतु",
+      "डंक द्वारा छोड़े गए फॉर्मिक (मेथेनॉइक) अम्ल को दुर्बल क्षार से उदासीन करने हेतु"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Ant stings inject methanoic acid (HCOOH); mild bases NaHCO3 or ZnCO3 neutralize irritation without burning sensitive skin.",
+    "explanation_hi": "चींटी का डंक मेथेनॉइक अम्ल (HCOOH) छोड़ता है; बेकिंग सोडा/कैलामाइन दुर्बल क्षारक हैं जो अम्ल को सुरक्षित रूप से उदासीन कर देते हैं।",
+    "shortcut_en": "Ant stings inject methanoic acid (HCOOH); mild bases NaHCO3 or ZnCO3 neutralize irritation without burning sensitive skin.",
+    "shortcut_hi": "चींटी का डंक मेथेनॉइक अम्ल (HCOOH) छोड़ता है; बेकिंग सोडा/कैलामाइन दुर्बल क्षारक हैं जो अम्ल को सुरक्षित रूप से उदासीन कर देते हैं।",
+    "formula_text": "Ant sting = Methanoic Acid (HCOOH) | Remedy = Mild Base NaHCO3",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "NCERT Chemistry",
+    "topic_name": "Amalgam Alloy Definition",
+    "difficulty": "easy",
+    "question_en": "In chemistry and metallurgy, an \"amalgam\" is specifically an alloy in which at least one essential constituent metal is always:",
+    "question_hi": "रसायन विज्ञान व धातुकर्म में \"अमलगम\" (Amalgam) वह मिश्रधातु है जिसमें कम से कम एक आवश्यक घटक धातु सदैव कौन-सी होती है?",
+    "options_en": [
+      "Mercury (Hg)",
+      "Gallium (Ga)",
+      "Tungsten (W)",
+      "Magnesium (Mg)"
+    ],
+    "options_hi": [
+      "पारा / मरकरी (Mercury — Hg)",
+      "गैलियम (Ga)",
+      "टंगस्टन (W)",
+      "मैग्नीशियम (Mg)"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Mercury alloys with silver/tin for dental fillings (Silver amalgam) and sodium/zinc in reductions. Iron and platinum notably resist forming amalgams.",
+    "explanation_hi": "पारा अन्य धातुओं (जैसे चांदी, सोडियम, जस्ता) के साथ अमलगम बनाता है। लोहा और प्लैटिनम सामान्यतः अमलगम नहीं बनाते।",
+    "shortcut_en": "Mercury alloys with silver/tin for dental fillings (Silver amalgam) and sodium/zinc in reductions. Iron and platinum notably resist forming ",
+    "shortcut_hi": "पारा अन्य धातुओं (जैसे चांदी, सोडियम, जस्ता) के साथ अमलगम बनाता है। लोहा और प्लैटिनम सामान्यतः अमलगम नहीं बनाते।",
+    "formula_text": "Amalgam = Metal + Mercury (Hg)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "NCERT Biology",
+    "topic_name": "Double Circulation Heart Valves",
+    "difficulty": "easy",
+    "question_en": "Which human heart valve guards the opening between the LEFT ATRIUM and the LEFT VENTRICLE to prevent backflow of oxygenated blood?",
+    "question_hi": "मानव हृदय में बाएँ आलिंद और बाएँ निलय के बीच स्थित कौन-सा कपाट ऑक्सीजनयुक्त रक्त को वापस बहने से रोकता है?",
+    "options_en": [
+      "Tricuspid Valve",
+      "Bicuspid / Mitral Valve",
+      "Pulmonary Semilunar Valve",
+      "Sinoatrial Pacemaker Node"
+    ],
+    "options_hi": [
+      "त्रिवलनी कपाट",
+      "द्विवलनी / माइट्रल कपाट (Bicuspid / Mitral Valve)",
+      "फुफ्फुसीय अर्धचंद्राकार कपाट",
+      "SA नोड"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Left side has Bicuspid (Mitral, 2 cusps); Right side (Right Atrium to Right Ventricle) has Tricuspid (3 cusps). LAB = Left Atrium-Bicuspid.",
+    "explanation_hi": "बाएँ भाग में द्विवलनी (Mitral/Bicuspid) कपाट तथा दाएँ भाग (दायाँ आलिंद-निलय) में त्रिवलनी (Tricuspid) कपाट होता है।",
+    "shortcut_en": "Left side has Bicuspid (Mitral, 2 cusps); Right side (Right Atrium to Right Ventricle) has Tricuspid (3 cusps). LAB = Left Atrium-Bicuspid.",
+    "shortcut_hi": "बाएँ भाग में द्विवलनी (Mitral/Bicuspid) कपाट तथा दाएँ भाग (दायाँ आलिंद-निलय) में त्रिवलनी (Tricuspid) कपाट होता है।",
+    "formula_text": "Left = Bicuspid (Mitral) | Right = Tricuspid",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "NCERT Biology",
+    "topic_name": "Auxin Phototropism Hormone",
+    "difficulty": "easy",
+    "question_en": "When a growing potted shoot bends toward a sunlit window, which plant hormone accumulates on the SHADED side causing cells there to elongate faster?",
+    "question_hi": "जब गमले में लगा प्ररोह खिड़की से आने वाले सूर्य के प्रकाश की ओर मुड़ता है, तो छाया वाले हिस्से में कौन-सा पादप हॉर्मोन इकट्ठा होकर कोशिकाओं को तेजी से लंबा करता है?",
+    "options_en": [
+      "Abscisic Acid (ABA)",
+      "Ethylene",
+      "Auxin",
+      "Glucagon"
+    ],
+    "options_hi": [
+      "एब्सिसिक अम्ल (ABA)",
+      "एथिलीन",
+      "ऑक्सिन (Auxin)",
+      "ग्लूकागॉन"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Auxin diffuses away from light to the shaded side of the stem, stimulating differential cell elongation and bending the shoot toward light (positive phototropism).",
+    "explanation_hi": "ऑक्सिन प्रकाश से दूर छाया वाली दिशा में एकत्र होकर कोशिकाओं की लंबाई बढ़ाता है, जिससे तना प्रकाश की ओर झुक जाता है (धनात्मक प्रकाशानुवर्तन)।",
+    "shortcut_en": "Auxin diffuses away from light to the shaded side of the stem, stimulating differential cell elongation and bending the shoot toward light (",
+    "shortcut_hi": "ऑक्सिन प्रकाश से दूर छाया वाली दिशा में एकत्र होकर कोशिकाओं की लंबाई बढ़ाता है, जिससे तना प्रकाश की ओर झुक जाता है (धनात्मक प्रकाशानुवर्तन)।",
+    "formula_text": "Phototropism = Auxin on shaded side; Fruit ripening = Ethylene; Dormancy = ABA",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "Indian Railways GK",
+    "topic_name": "Indian Railways Broad Gauge Width",
+    "difficulty": "easy",
+    "question_en": "What is the standard track gauge width (inner distance between two rail heads) of Indian Railways BROAD GAUGE (BG) network?",
+    "question_hi": "भारतीय रेलवे के ब्रॉड गेज (Broad Gauge — बड़ी लाइन) नेटवर्क में दो पटरियों के भीतरी सिरों के बीच की मानक दूरी कितनी होती है?",
+    "options_en": [
+      "1,000 mm (Metre Gauge)",
+      "1,435 mm (Standard Gauge)",
+      "762 mm (Narrow Gauge)",
+      "1,676 mm (5 ft 6 in)"
+    ],
+    "options_hi": [
+      "1,000 मिमी (मीटर गेज)",
+      "1,435 मिमी (मानक गेज)",
+      "762 मिमी (नैरो गेज)",
+      "1,676 मिमी (5 फीट 6 इंच)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "India uses 1,676 mm Broad Gauge (>99% of IR mainline after Project Unigauge), 1,435 mm Standard Gauge for urban Metros/DFCC/Bullet Rail, and 762/610 mm Narrow Gauge for heritage mountain lines.",
+    "explanation_hi": "भारतीय रेलवे की बड़ी लाइन (Broad Gauge) 1,676 mm की है, जबकि मेट्रो व बुलेट ट्रेन में 1,435 mm मानक गेज प्रयुक्त होता है।",
+    "shortcut_en": "India uses 1,676 mm Broad Gauge (>99% of IR mainline after Project Unigauge), 1,435 mm Standard Gauge for urban Metros/DFCC/Bullet Rail, and",
+    "shortcut_hi": "भारतीय रेलवे की बड़ी लाइन (Broad Gauge) 1,676 mm की है, जबकि मेट्रो व बुलेट ट्रेन में 1,435 mm मानक गेज प्रयुक्त होता है।",
+    "formula_text": "Broad Gauge = 1,676 mm | Standard Gauge (Metro) = 1,435 mm | Metre = 1,000 mm",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "Indian Railways GK",
+    "topic_name": "Longest Railway Platform World",
+    "difficulty": "easy",
+    "question_en": "Which railway station holds the Guinness World Record for the longest railway platform in the world (~1,507 metres)?",
+    "question_hi": "विश्व के सबसे लंबे रेलवे प्लेटफॉर्म (~1,507 मीटर) का गिनीज वर्ल्ड रिकॉर्ड किस भारतीय रेलवे स्टेशन के नाम है?",
+    "options_en": [
+      "Gorakhpur Junction (1,366 m)",
+      "Shree Siddharoodha Swamiji Hubballi Junction (Karnataka)",
+      "Kollam Junction (1,180 m)",
+      "Kharagpur Junction (1,072 m)"
+    ],
+    "options_hi": [
+      "गोरखपुर जंक्शन",
+      "श्री सिद्धारूढ़ स्वामीजी हुब्बल्ली जंक्शन (कर्नाटक)",
+      "कोल्लम जंक्शन",
+      "खड़गपुर जंक्शन"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Inaugurated in March 2023 under South Western Railway, Hubballi (SSS Hubballi) Platform No. 8 (~1,507 m) surpassed Gorakhpur Junction (1,366.33 m).",
+    "explanation_hi": "दक्षिण पश्चिम रेलवे के अंतर्गत श्री सिद्धारूढ़ स्वामीजी हुब्बल्ली जंक्शन का प्लेटफॉर्म 1,507 मीटर लंबा होकर विश्व में प्रथम है (गोरखपुर 1,366.33 m दूसरे स्थान पर)।",
+    "shortcut_en": "Inaugurated in March 2023 under South Western Railway, Hubballi (SSS Hubballi) Platform No. 8 (~1,507 m) surpassed Gorakhpur Junction (1,366",
+    "shortcut_hi": "दक्षिण पश्चिम रेलवे के अंतर्गत श्री सिद्धारूढ़ स्वामीजी हुब्बल्ली जंक्शन का प्लेटफॉर्म 1,507 मीटर लंबा होकर विश्व में प्रथम है (गोरखपुर 1,36",
+    "formula_text": "Longest Platform: SSS Hubballi (1,507 m) > Gorakhpur (1,366 m)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "NCERT Physics",
+    "topic_name": "Fuse Wire Melting & Resistance",
+    "difficulty": "easy",
+    "question_en": "An ideal electric safety fuse wire connected in SERIES with household live wire must possess which combination of physical properties?",
+    "question_hi": "घरेलू लाइव तार के साथ श्रेणीक्रम (Series) में जुड़े आदर्श विद्युत फ्यूज तार में कौन-से भौतिक गुण होने चाहिए?",
+    "options_en": [
+      "Low melting point and high resistivity (e.g., Tin-Lead alloy)",
+      "High melting point and zero resistance",
+      "Low melting point and super-conductivity",
+      "Infinite resistance at room temperature"
+    ],
+    "options_hi": [
+      "कम गलनांक तथा उच्च प्रतिरोधकता (जैसे टिन-सीसा मिश्रधातु)",
+      "उच्च गलनांक व शून्य प्रतिरोध",
+      "कम गलनांक व अतिचालकता",
+      "अनंत प्रतिरोध"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Under overload/short circuit, I^2 R t heat rapidly melts the low-melting-point Tin-Lead alloy fuse and breaks the circuit before appliance wiring catches fire.",
+    "explanation_hi": "अतिभारण या शॉर्ट सर्किट में I^2 R t ऊष्मा से कम गलनांक वाला टिन-सीसा फ्यूज तुरंत पिघलकर परिपथ तोड़ देता है।",
+    "shortcut_en": "Under overload/short circuit, I^2 R t heat rapidly melts the low-melting-point Tin-Lead alloy fuse and breaks the circuit before appliance w",
+    "shortcut_hi": "अतिभारण या शॉर्ट सर्किट में I^2 R t ऊष्मा से कम गलनांक वाला टिन-सीसा फ्यूज तुरंत पिघलकर परिपथ तोड़ देता है।",
+    "formula_text": "Fuse = Series with Live wire | Low Melting Point + High Resistivity",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "NCERT Chemistry",
+    "topic_name": "Bleaching Powder Preparation Formula",
+    "difficulty": "easy",
+    "question_en": "Passing dry chlorine gas over dry slaked lime [Ca(OH)2] produces bleaching powder. What is its chemical formula?",
+    "question_hi": "शुष्क बुझे हुए चूने [Ca(OH)2] पर क्लोरीन गैस प्रवाहित करने पर विरंजक चूर्ण प्राप्त होता है। इसका रासायनिक सूत्र क्या है?",
+    "options_en": [
+      "CaCO3",
+      "CaSO4.2H2O",
+      "NaClO3",
+      "CaOCl2 (Calcium oxychloride)"
+    ],
+    "options_hi": [
+      "CaCO3",
+      "CaSO4.2H2O (जिप्सम)",
+      "NaClO3",
+      "CaOCl2 (कैल्शियम ऑक्सीक्लोराइड)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Reaction: Ca(OH)2 + Cl2 -> CaOCl2 + H2O. Used for disinfecting drinking water, textile/paper bleaching, and as an oxidizing agent.",
+    "explanation_hi": "अभिक्रिया: Ca(OH)2 + Cl2 -> CaOCl2 + H2O। यह पेयजल को जीवाणुरहित करने और वस्त्र उद्योग में विरंजन हेतु प्रयुक्त होता है।",
+    "shortcut_en": "Reaction: Ca(OH)2 + Cl2 -> CaOCl2 + H2O. Used for disinfecting drinking water, textile/paper bleaching, and as an oxidizing agent.",
+    "shortcut_hi": "अभिक्रिया: Ca(OH)2 + Cl2 -> CaOCl2 + H2O। यह पेयजल को जीवाणुरहित करने और वस्त्र उद्योग में विरंजन हेतु प्रयुक्त होता है।",
+    "formula_text": "Ca(OH)2 + Cl2 -> CaOCl2 + H2O",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "NCERT Biology",
+    "topic_name": "Mendel Contrasting Pea Traits",
+    "difficulty": "easy",
+    "question_en": "How many pairs of contrasting characters in garden pea (Pisum sativum) did Gregor Mendel study in his classic inheritance experiments?",
+    "question_hi": "ग्रेगर जॉन मेंडल ने उद्यान मटर (Pisum sativum) के अपने प्रसिद्ध आनुवंशिक प्रयोगों में विपरीत लक्षणों के कितने जोड़ों का अध्ययन किया था?",
+    "options_en": [
+      "3 pairs",
+      "14 pairs",
+      "7 pairs",
+      "23 pairs"
+    ],
+    "options_hi": [
+      "3 जोड़े",
+      "14 जोड़े",
+      "7 जोड़े (7 pairs)",
+      "23 जोड़े"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Mendel studied 7 distinct pairs (height, flower colour, flower position, pod shape, pod colour, seed shape, seed colour) on 7 chromosomes/loci.",
+    "explanation_hi": "मेंडल ने मटर के 7 विपरीत लक्षण-जोड़ों (लम्बाई, पुष्प रंग/स्थिति, फली आकार/रंग, बीज आकार/रंग) का अध्ययन किया।",
+    "shortcut_en": "Mendel studied 7 distinct pairs (height, flower colour, flower position, pod shape, pod colour, seed shape, seed colour) on 7 chromosomes/lo",
+    "shortcut_hi": "मेंडल ने मटर के 7 विपरीत लक्षण-जोड़ों (लम्बाई, पुष्प रंग/स्थिति, फली आकार/रंग, बीज आकार/रंग) का अध्ययन किया।",
+    "formula_text": "Mendel Pisum sativum traits = 7 pairs",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "Indian Railways GK",
+    "topic_name": "Chittaranjan & Banaras Locomotive Works",
+    "difficulty": "easy",
+    "question_en": "Match Railway Manufacturing Units: Integral Coach Factory (ICF) and Rail Wheel Factory (RWF) to their exact locations:",
+    "question_hi": "रेलवे निर्माण इकाइयों इंटीग्रल कोच फैक्ट्री (ICF) और रेल व्हील फैक्ट्री (RWF) का उनके सही स्थानों से मिलान कीजिए:",
+    "options_en": [
+      "ICF = Perambur (Chennai, Tamil Nadu); RWF = Yelahanka (Bengaluru, Karnataka)",
+      "ICF = Kapurthala; RWF = Varanasi",
+      "ICF = Rae Bareli; RWF = Chittaranjan",
+      "ICF = Secunderabad; RWF = Patna"
+    ],
+    "options_hi": [
+      "ICF = पेरंबूर (चेन्नई, तमिलनाडु); RWF = येलहंका (बेंगलुरु, कर्नाटक)",
+      "ICF कपूरथला; RWF वाराणसी",
+      "ICF रायबरेली; RWF चितरंजन",
+      "ICF सिकंदराबाद; RWF पटना"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Key IR plants: ICF Perambur (Vande Bharat coaches), RCF Kapurthala, MCF Rae Bareli, CLW Chittaranjan (electric locos), BLW Varanasi (formerly DLW), PLW Patiala, RWF Yelahanka & Bela.",
+    "explanation_hi": "ICF पेरंबूर (चेन्नई — वंदे भारत कोच), RCF कपूरथला, MCF रायबरेली, CLW चितरंजन, BLW वाराणसी और रेल व्हील फैक्ट्री येलहंका (बेंगलुरु) में हैं।",
+    "shortcut_en": "Key IR plants: ICF Perambur (Vande Bharat coaches), RCF Kapurthala, MCF Rae Bareli, CLW Chittaranjan (electric locos), BLW Varanasi (formerl",
+    "shortcut_hi": "ICF पेरंबूर (चेन्नई — वंदे भारत कोच), RCF कपूरथला, MCF रायबरेली, CLW चितरंजन, BLW वाराणसी और रेल व्हील फैक्ट्री येलहंका (बेंगलुरु) में हैं।",
+    "formula_text": "ICF = Chennai | RCF = Kapurthala | CLW = Chittaranjan | RWF = Bengaluru",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "NCERT Physics",
+    "topic_name": "Convex Mirror Rear-View Reason",
+    "difficulty": "easy",
+    "question_en": "Why do automobiles use a CONVEX mirror as the side rear-view mirror instead of a plane or concave mirror?",
+    "question_hi": "वाहनों में साइड रियर-व्यू दर्पण के रूप में समतल या अवतल के बजाय उत्तल दर्पण (Convex Mirror) का उपयोग क्यों किया जाता है?",
+    "options_en": [
+      "It produces a highly magnified inverted image",
+      "It always forms an erect, diminished image giving a much wider field of view",
+      "It focuses sunlight on the rear vehicle",
+      "Its focal length is zero for all distances"
+    ],
+    "options_hi": [
+      "आवर्धित उल्टा प्रतिबिंब",
+      "यह सदैव सीधा व छोटा प्रतिबिंब बनाता है जिससे बहुत बड़ा दृष्टि-क्षेत्र (Wide field of view) दिखता है",
+      "सूर्य प्रकाश फोकस करता है",
+      "फोकस दूरी शून्य"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Convex mirrors diverge rays outward so curved edges cover blind lanes while always keeping vehicles upright (though appearing smaller/farther).",
+    "explanation_hi": "उत्तल दर्पण बाहर की ओर मुड़ा होने से बहुत बड़ा दृष्टि-क्षेत्र प्रदान करता है और सदैव सीधा व छोटा आभासी प्रतिबिंब बनाता है।",
+    "shortcut_en": "Convex mirrors diverge rays outward so curved edges cover blind lanes while always keeping vehicles upright (though appearing smaller/farthe",
+    "shortcut_hi": "उत्तल दर्पण बाहर की ओर मुड़ा होने से बहुत बड़ा दृष्टि-क्षेत्र प्रदान करता है और सदैव सीधा व छोटा आभासी प्रतिबिंब बनाता है।",
+    "formula_text": "Rear-view = Convex (Erect + Wide FOV); Headlight reflector = Concave",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "NCERT Chemistry",
+    "topic_name": "Catenation Carbon Property",
+    "difficulty": "easy",
+    "question_en": "Which carbon property allows it to link covalently with other carbon atoms into long straight chains, branched chains, and stable rings?",
+    "question_hi": "कार्बन का वह कौन-सा विशिष्ट गुण है जिसके कारण वह अन्य कार्बन परमाणुओं से सहसंयोजक बंध द्वारा जुड़कर लंबी, शाखित व वलय श्रृंखलाएँ बनाता है?",
+    "options_en": [
+      "Sublimation",
+      "Catenation",
+      "Effervescence",
+      "Saponification"
+    ],
+    "options_hi": [
+      "ऊर्ध्वपातन",
+      "शृंखलन (Catenation)",
+      "बुदबुदाहट",
+      "साबुनीकरण"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Combined with tetravalency and small atomic radius (strong C-C bond energy ~348 kJ/mol), catenation makes carbon uniquely versatile in organic chemistry.",
+    "explanation_hi": "चतुःसंयोजकता व छोटे परमाणु आकार के साथ शृंखलन (Catenation) कार्बन को करोड़ों कार्बनिक यौगिक बनाने की क्षमता देता है।",
+    "shortcut_en": "Combined with tetravalency and small atomic radius (strong C-C bond energy ~348 kJ/mol), catenation makes carbon uniquely versatile in organ",
+    "shortcut_hi": "चतुःसंयोजकता व छोटे परमाणु आकार के साथ शृंखलन (Catenation) कार्बन को करोड़ों कार्बनिक यौगिक बनाने की क्षमता देता है।",
+    "formula_text": "Self-linking of Carbon atoms = Catenation",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "NCERT Biology",
+    "topic_name": "Rhizobium Root Nodules Symbiosis",
+    "difficulty": "easy",
+    "question_en": "Which symbiotic bacterium lives inside the root nodules of leguminous plants (peas, grams, pulses) and converts atmospheric N2 into usable nitrates?",
+    "question_hi": "फलीदार पौधों (मटर, चना, दालों) की जड़ों की ग्रंथिकाओं में रहने वाला कौन-सा सहजीवी जीवाणु वायुमंडलीय नाइट्रोजन को उपयोगी नाइट्रेट में बदलता है?",
+    "options_en": [
+      "Plasmodium",
+      "Lactobacillus",
+      "Amoeba",
+      "Rhizobium"
+    ],
+    "options_hi": [
+      "प्लाज्मोडियम",
+      "लैक्टोबैसिलस",
+      "अमीबा",
+      "राइजोबियम (Rhizobium)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Rhizobium fixes N2 via nitrogenase enzyme (protected by pink leghemoglobin) in exchange for host plant carbohydrates — classic mutualism.",
+    "explanation_hi": "राइजोबियम दलहनी जड़ों की गांठों में सहजीवन कर नाइट्रोजिनेज एंजाइम द्वारा वायुमंडलीय नाइट्रोजन का स्थिरीकरण करता है।",
+    "shortcut_en": "Rhizobium fixes N2 via nitrogenase enzyme (protected by pink leghemoglobin) in exchange for host plant carbohydrates — classic mutualism.",
+    "shortcut_hi": "राइजोबियम दलहनी जड़ों की गांठों में सहजीवन कर नाइट्रोजिनेज एंजाइम द्वारा वायुमंडलीय नाइट्रोजन का स्थिरीकरण करता है।",
+    "formula_text": "Legume Root Nodules N2-fixer = Rhizobium (pink pigment: Leghemoglobin)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "NCERT Physics",
+    "topic_name": "Series Resistors Equivalent & Current Numerical",
+    "difficulty": "moderate",
+    "question_en": "Three resistors of 4 ohm, 6 ohm, and 10 ohm are connected in SERIES across a 40 V battery. Calculate the current flowing through the 6 ohm resistor and the potential drop across it:",
+    "question_hi": "4 ओम, 6 ओम और 10 ओम के तीन प्रतिरोध 40 V की बैटरी के साथ श्रेणीक्रम में जुड़े हैं। 6 ओम के प्रतिरोध में प्रवाहित धारा और उसके सिरों के बीच विभवांतर ज्ञात कीजिए:",
+    "options_en": [
+      "2 A and 12 V",
+      "4 A and 24 V",
+      "2 A and 20 V",
+      "1.5 A and 9 V"
+    ],
+    "options_hi": [
+      "2 A तथा 12 V",
+      "4 A तथा 24 V",
+      "2 A तथा 20 V",
+      "1.5 A तथा 9 V"
+    ],
+    "correct_option": 0,
+    "explanation_en": "In series, R_eq = 4 + 6 + 10 = 20 ohm. Same current I = V / R_eq = 40 / 20 = 2 A flows through all resistors. Voltage across 6 ohm = I * R = 2 * 6 = 12 V.",
+    "explanation_hi": "श्रेणीक्रम में कुल प्रतिरोध R = 4 + 6 + 10 = 20 ओम। धारा I = 40/20 = 2 A (सभी में समान)। अतः 6 ओम पर विभवांतर V = 2 × 6 = 12 V।",
+    "shortcut_en": "In series, R_eq = 4 + 6 + 10 = 20 ohm. Same current I = V / R_eq = 40 / 20 = 2 A flows through all resistors. Voltage across 6 ohm = I * R =",
+    "shortcut_hi": "श्रेणीक्रम में कुल प्रतिरोध R = 4 + 6 + 10 = 20 ओम। धारा I = 40/20 = 2 A (सभी में समान)। अतः 6 ओम पर विभवांतर V = 2 × 6 = 12 V।",
+    "formula_text": "Series: R_eq = Sum(R), I constant, V = I*R",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "NCERT Physics",
+    "topic_name": "Parallel Combination Equivalent Resistance",
+    "difficulty": "moderate",
+    "question_en": "Two resistors of 12 ohm and 24 ohm are connected in PARALLEL across a 16 V source. What is the total current drawn from the battery?",
+    "question_hi": "12 ओम और 24 ओम के दो प्रतिरोध 16 V स्रोत के साथ समानांतर क्रम (Parallel) में जुड़े हैं। बैटरी से ली गई कुल धारा कितनी है?",
+    "options_en": [
+      "1 A (R_eq = 16 ohm)",
+      "0.44 A (R_eq = 36 ohm)",
+      "2 A (R_eq = 8 ohm)",
+      "4 A (R_eq = 4 ohm)"
+    ],
+    "options_hi": [
+      "1 A",
+      "0.44 A",
+      "2 A (तुल्य प्रतिरोध R_eq = 8 ओम)",
+      "4 A"
+    ],
+    "correct_option": 2,
+    "explanation_en": "1/R_eq = 1/12 + 1/24 = (2 + 1)/24 = 3/24 = 1/8 => R_eq = 8 ohm. Total current I = 16 / 8 = 2 A.",
+    "explanation_hi": "समानांतर क्रम: R_eq = (12×24)/(12+24) = 288/36 = 8 ओम। कुल धारा I = 16/8 = 2 A।",
+    "shortcut_en": "1/R_eq = 1/12 + 1/24 = (2 + 1)/24 = 3/24 = 1/8 => R_eq = 8 ohm. Total current I = 16 / 8 = 2 A.",
+    "shortcut_hi": "समानांतर क्रम: R_eq = (12×24)/(12+24) = 288/36 = 8 ओम। कुल धारा I = 16/8 = 2 A।",
+    "formula_text": "Two parallel R: R_eq = R1*R2 / (R1 + R2)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "NCERT Physics",
+    "topic_name": "Electric Heater Power & Units Consumed",
+    "difficulty": "moderate",
+    "question_en": "An electric geyser rated 1,500 W runs for 2 hours every day during a 30-day month. How many commercial units (kWh) of electrical energy does it consume, and what is the bill at Rs. 6 per unit?",
+    "question_hi": "1,500 W का एक इलेक्ट्रिक गीजर 30 दिन के महीने में प्रतिदिन 2 घंटे चलता है। यह कितने व्यावसायिक यूनिट (kWh) बिजली खपत करेगा और Rs. 6/यूनिट की दर से बिल कितना होगा?",
+    "options_en": [
+      "45 units; Rs. 270",
+      "90 units; Rs. 540",
+      "900 units; Rs. 5,400",
+      "60 units; Rs. 360"
+    ],
+    "options_hi": [
+      "45 यूनिट; Rs. 270",
+      "90 यूनिट; Rs. 540",
+      "900 यूनिट",
+      "60 यूनिट; Rs. 360"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Power = 1500 W = 1.5 kW. Daily energy = 1.5 * 2 = 3 kWh. In 30 days = 3 * 30 = 90 kWh (units). Cost = 90 * 6 = Rs. 540.",
+    "explanation_hi": "1,500 W = 1.5 kW। कुल ऊर्जा = 1.5 kW × 2 घंटे × 30 दिन = 90 kWh (यूनिट)। कुल बिल = 90 × 6 = Rs. 540।",
+    "shortcut_en": "Power = 1500 W = 1.5 kW. Daily energy = 1.5 * 2 = 3 kWh. In 30 days = 3 * 30 = 90 kWh (units). Cost = 90 * 6 = Rs. 540.",
+    "shortcut_hi": "1,500 W = 1.5 kW। कुल ऊर्जा = 1.5 kW × 2 घंटे × 30 दिन = 90 kWh (यूनिट)। कुल बिल = 90 × 6 = Rs. 540।",
+    "formula_text": "1 Unit = 1 kWh = (Watts * Hours * Days) / 1000",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "NCERT Physics",
+    "topic_name": "Kinetic Energy Mass & Velocity Change",
+    "difficulty": "moderate",
+    "question_en": "An object of mass 4 kg moves with a constant velocity of 5 m/s. If its velocity is DOUBLED while mass remains 4 kg, what is the NEW kinetic energy?",
+    "question_hi": "4 किग्रा द्रव्यमान की एक वस्तु 5 m/s के नियत वेग से गतिशील है। यदि द्रव्यमान 4 किग्रा रखकर वेग दोगुना कर दिया जाए, तो नई गतिज ऊर्जा कितनी होगी?",
+    "options_en": [
+      "100 J",
+      "50 J",
+      "200 J",
+      "400 J"
+    ],
+    "options_hi": [
+      "100 J",
+      "50 J",
+      "200 जूल (200 J)",
+      "400 J"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Initial KE = 0.5 * 4 * 5^2 = 50 J. When v doubles to 10 m/s, KE = 0.5 * 4 * 10^2 = 200 J (becomes 4 times initial KE).",
+    "explanation_hi": "प्रारंभिक KE = 0.5 × 4 × 5^2 = 50 J। वेग दोगुना (10 m/s) करने पर KE = 0.5 × 4 × 10^2 = 200 J (4 गुनी हो जाती है)।",
+    "shortcut_en": "Initial KE = 0.5 * 4 * 5^2 = 50 J. When v doubles to 10 m/s, KE = 0.5 * 4 * 10^2 = 200 J (becomes 4 times initial KE).",
+    "shortcut_hi": "प्रारंभिक KE = 0.5 × 4 × 5^2 = 50 J। वेग दोगुना (10 m/s) करने पर KE = 0.5 × 4 × 10^2 = 200 J (4 गुनी हो जाती है)।",
+    "formula_text": "KE = (1/2)mv^2 -> doubling v quadruples KE",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "NCERT Physics",
+    "topic_name": "Concave Mirror Focal Length & Magnification",
+    "difficulty": "moderate",
+    "question_en": "An object is placed at 30 cm in front of a concave mirror of focal length 20 cm. Find the image distance and nature (New Cartesian sign convention):",
+    "question_hi": "20 सेमी फोकस दूरी वाले अवतल दर्पण के सामने 30 सेमी दूरी पर एक वस्तु रखी है। नई कार्तीय चिह्न परिपाटी से प्रतिबिंब की दूरी व प्रकृति बताइए:",
+    "options_en": [
+      "-60 cm (Real, Inverted, Magnified 2x)",
+      "+60 cm (Virtual, Erect)",
+      "-12 cm (Diminished)",
+      "-60 cm (Diminished 0.5x)"
+    ],
+    "options_hi": [
+      "-60 सेमी (वास्तविक, उल्टा, 2 गुना बड़ा)",
+      "+60 सेमी (आभासी)",
+      "-12 सेमी",
+      "-60 सेमी (छोटा)"
+    ],
+    "correct_option": 0,
+    "explanation_en": "u = -30 cm, f = -20 cm. Mirror formula: 1/v = 1/f - 1/u = -1/20 - (-1/30) = -1/60 => v = -60 cm. Magnification m = -v/u = -(-60)/(-30) = -2 (real, inverted, 2x).",
+    "explanation_hi": "u = -30, f = -20; 1/v = -1/20 + 1/30 = -1/60 => v = -60 सेमी। आवर्धन m = -v/u = -2 (वास्तविक, उल्टा, दोगुना)।",
+    "shortcut_en": "u = -30 cm, f = -20 cm. Mirror formula: 1/v = 1/f - 1/u = -1/20 - (-1/30) = -1/60 => v = -60 cm. Magnification m = -v/u = -(-60)/(-30) = -2 ",
+    "shortcut_hi": "u = -30, f = -20; 1/v = -1/20 + 1/30 = -1/60 => v = -60 सेमी। आवर्धन m = -v/u = -2 (वास्तविक, उल्टा, दोगुना)।",
+    "formula_text": "1/f = 1/v + 1/u | Object between F & C -> Image beyond C (Real, Inverted, Enlarged)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "NCERT Physics",
+    "topic_name": "Lens Power Dioptre Focal Length",
+    "difficulty": "moderate",
+    "question_en": "A corrective spectacle lens has a power of -2.5 Dioptres (D). What type of lens is it, what is its focal length, and which eye defect does it correct?",
+    "question_hi": "एक चश्मे के लेंस की क्षमता -2.5 डायोप्टर (D) है। यह किस प्रकार का लेंस है, इसकी फोकस दूरी क्या है और यह किस दृष्टि दोष को ठीक करता है?",
+    "options_en": [
+      "Convex lens, f = +40 cm, corrects Hypermetropia",
+      "Concave lens, f = -25 cm, corrects Presbyopia",
+      "Cylindrical lens, f = +2.5 m, corrects Cataract",
+      "Concave lens, f = -40 cm (-0.4 m), corrects Myopia (short-sightedness)"
+    ],
+    "options_hi": [
+      "उत्तल लेंस f=+40 cm",
+      "अवतल लेंस f=-25 cm",
+      "बेलनाकार लेंस",
+      "अवतल लेंस (Concave), f = -40 सेमी (-0.4 m), निकट दृष्टि दोष (Myopia) ठीक करता है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "P = 1 / f(m) => f = 1 / (-2.5) = -0.4 m = -40 cm. Negative power denotes a diverging concave lens used when the far point shifts closer than infinity (Myopia).",
+    "explanation_hi": "P = 1/f(m) => f = 1/(-2.5) = -0.4 मीटर = -40 सेमी। ऋणात्मक क्षमता अवतल लेंस दर्शाती है जो निकट दृष्टि दोष (मायोपिया) में प्रयुक्त होता है।",
+    "shortcut_en": "P = 1 / f(m) => f = 1 / (-2.5) = -0.4 m = -40 cm. Negative power denotes a diverging concave lens used when the far point shifts closer than",
+    "shortcut_hi": "P = 1/f(m) => f = 1/(-2.5) = -0.4 मीटर = -40 सेमी। ऋणात्मक क्षमता अवतल लेंस दर्शाती है जो निकट दृष्टि दोष (मायोपिया) में प्रयुक्त होता है।",
+    "formula_text": "P (D) = 1/f(m) = 100/f(cm) | Minus = Concave = Myopia",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "NCERT Physics",
+    "topic_name": "Echo Minimum Distance Sound Calculation",
+    "difficulty": "moderate",
+    "question_en": "Taking the speed of sound in air as 344 m/s and human persistence of hearing as 0.1 second, what is the minimum distance to a reflecting wall required to hear a distinct echo?",
+    "question_hi": "वायु में ध्वनि की चाल 344 m/s तथा मानव कान की ध्वनि संवेदनशीलता 0.1 सेकंड मानते हुए स्पष्ट प्रतिध्वनि (Echo) सुनने के लिए परावर्तक दीवार की न्यूनतम दूरी कितनी होनी चाहिए?",
+    "options_en": [
+      "34.4 m",
+      "8.6 m",
+      "17.2 m",
+      "68.8 m"
+    ],
+    "options_hi": [
+      "34.4 मीटर",
+      "8.6 मीटर",
+      "17.2 मीटर",
+      "68.8 मीटर"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Total round-trip distance = v * t = 344 * 0.1 = 34.4 m. Therefore one-way minimum wall distance = 34.4 / 2 = 17.2 m.",
+    "explanation_hi": "ध्वनि के जाने और लौटने की कुल दूरी = 344 × 0.1 = 34.4 मीटर। अतः दीवार की न्यूनतम दूरी = 34.4 / 2 = 17.2 मीटर।",
+    "shortcut_en": "Total round-trip distance = v * t = 344 * 0.1 = 34.4 m. Therefore one-way minimum wall distance = 34.4 / 2 = 17.2 m.",
+    "shortcut_hi": "ध्वनि के जाने और लौटने की कुल दूरी = 344 × 0.1 = 34.4 मीटर। अतः दीवार की न्यूनतम दूरी = 34.4 / 2 = 17.2 मीटर।",
+    "formula_text": "Echo min distance = (v * 0.1) / 2 = 17.2 m at 22°C",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "NCERT Physics",
+    "topic_name": "Refractive Index & Speed of Light in Diamond",
+    "difficulty": "moderate",
+    "question_en": "Light travels in vacuum at 3 × 10^8 m/s. If the absolute refractive index of diamond is 2.40, what is the speed of light inside diamond?",
+    "question_hi": "निर्वात में प्रकाश की चाल 3 × 10^8 m/s है। यदि हीरे का निरपेक्ष अपवर्तनांक 2.40 है, तो हीरे में प्रकाश की चाल कितनी होगी?",
+    "options_en": [
+      "1.25 × 10^8 m/s",
+      "7.20 × 10^8 m/s",
+      "2.00 × 10^8 m/s",
+      "0.80 × 10^8 m/s"
+    ],
+    "options_hi": [
+      "1.25 × 10^8 m/s",
+      "7.20 × 10^8 m/s",
+      "2.00 × 10^8 m/s",
+      "0.80 × 10^8 m/s"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Refractive index n = c / v => v = (3 / 2.40) × 10^8 = 1.25 × 10^8 m/s. Diamond has highest natural n (~2.42) causing strong total internal reflection brilliance.",
+    "explanation_hi": "n = c / v => v = (3 × 10^8) / 2.40 = 1.25 × 10^8 m/s। उच्च अपवर्तनांक के कारण हीरे में पूर्ण आंतरिक परावर्तन चमक पैदा करता है।",
+    "shortcut_en": "Refractive index n = c / v => v = (3 / 2.40) × 10^8 = 1.25 × 10^8 m/s. Diamond has highest natural n (~2.42) causing strong total internal r",
+    "shortcut_hi": "n = c / v => v = (3 × 10^8) / 2.40 = 1.25 × 10^8 m/s। उच्च अपवर्तनांक के कारण हीरे में पूर्ण आंतरिक परावर्तन चमक पैदा करता है।",
+    "formula_text": "v_medium = c / n",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "NCERT Chemistry",
+    "topic_name": "Number of Moles in 90 g Water",
+    "difficulty": "moderate",
+    "question_en": "Calculate the exact number of moles and number of molecules present in 90 g of pure water (H2O; molar mass = 18 g/mol, Avogadro constant N_A = 6.022 × 10^23):",
+    "question_hi": "90 ग्राम शुद्ध जल (H2O; मोलर द्रव्यमान = 18 g/mol, N_A = 6.022 × 10^23) में मोलों की संख्या तथा अणुओं की सटीक संख्या ज्ञात कीजिए:",
+    "options_en": [
+      "0.2 moles; 1.204 × 10^23 molecules",
+      "5 moles; 6.022 × 10^23 molecules",
+      "18 moles; 1.084 × 10^25 molecules",
+      "5 moles; 3.011 × 10^24 molecules"
+    ],
+    "options_hi": [
+      "0.2 मोल",
+      "5 मोल; 6.022×10^23",
+      "18 मोल",
+      "5 मोल; 3.011 × 10^24 अणु"
+    ],
+    "correct_option": 3,
+    "explanation_en": "n = Mass / Molar mass = 90 / 18 = 5 moles. Molecules = 5 × 6.022 × 10^23 = 30.11 × 10^23 = 3.011 × 10^24.",
+    "explanation_hi": "मोल n = 90 / 18 = 5 मोल। अणुओं की संख्या = 5 × 6.022 × 10^23 = 3.011 × 10^24 अणु।",
+    "shortcut_en": "n = Mass / Molar mass = 90 / 18 = 5 moles. Molecules = 5 × 6.022 × 10^23 = 30.11 × 10^23 = 3.011 × 10^24.",
+    "shortcut_hi": "मोल n = 90 / 18 = 5 मोल। अणुओं की संख्या = 5 × 6.022 × 10^23 = 3.011 × 10^24 अणु।",
+    "formula_text": "Moles = Given Mass / Molar Mass; Particles = n * N_A",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "NCERT Chemistry",
+    "topic_name": "Plaster of Paris Heating Gypsum Temp",
+    "difficulty": "moderate",
+    "question_en": "Heating gypsum (CaSO4.2H2O) carefully at 373 K (100°C) produces Plaster of Paris (POP). What happens if gypsum is overheated above 473 K?",
+    "question_hi": "जिप्सम (CaSO4.2H2O) को 373 K (100°C) पर सावधानीपूर्वक गर्म करने से प्लास्टर ऑफ पेरिस बनता है। यदि इसे 473 K से अधिक गर्म कर दिया जाए तो क्या बनता है?",
+    "options_en": [
+      "It converts into pure Limestone (CaCO3)",
+      "All water of crystallization is lost leaving anhydrous CaSO4 (\"Dead Burnt Plaster\") that fails to set",
+      "It turns into liquid Gypsum hydride",
+      "It spontaneously forms Portland cement clinker"
+    ],
+    "options_hi": [
+      "शुद्ध चूना पत्थर CaCO3",
+      "सारा क्रिस्टलन जल निकल जाने से निर्जल CaSO4 (\"डेड बर्न्ट प्लास्टर\") बनता है जो पानी मिलाने पर जमता नहीं है",
+      "द्रव जिप्सम",
+      "सीमेंट क्लिंकर"
+    ],
+    "correct_option": 1,
+    "explanation_en": "At 373 K, gypsum loses 1.5 H2O to give hemihydrate CaSO4.(1/2)H2O (POP). Above 473 K all water escapes, leaving anhydrous CaSO4 without setting property.",
+    "explanation_hi": "373 K पर CaSO4·½H2O (POP) बनता है, परंतु 473 K से अधिक ताप पर सारा जल निकलने से निर्जल CaSO4 (मृत तापित प्लास्टर) बनता है जो जमता नहीं।",
+    "shortcut_en": "At 373 K, gypsum loses 1.5 H2O to give hemihydrate CaSO4.(1/2)H2O (POP). Above 473 K all water escapes, leaving anhydrous CaSO4 without sett",
+    "shortcut_hi": "373 K पर CaSO4·½H2O (POP) बनता है, परंतु 473 K से अधिक ताप पर सारा जल निकलने से निर्जल CaSO4 (मृत तापित प्लास्टर) बनता है जो जमता नहीं।",
+    "formula_text": "Gypsum --373K--> POP (CaSO4.0.5H2O) --above 473K--> Dead Burnt Plaster (CaSO4)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "NCERT Chemistry",
+    "topic_name": "Homologous Series General Formula Alkynes",
+    "difficulty": "moderate",
+    "question_en": "Which general molecular formula represents open-chain ALKYNES (containing one carbon-carbon triple bond), and what is the mass difference between two successive homologous members?",
+    "question_hi": "एक कार्बन-कार्बन त्रि-आबंध वाले विवृत-शृंखला एल्काइन (Alkynes) का सामान्य सूत्र क्या है और दो क्रमागत सजातीय सदस्यों के बीच द्रव्यमान का अंतर कितना होता है?",
+    "options_en": [
+      "CnH(2n+2); difference = 12 u",
+      "CnH(2n); difference = 28 u",
+      "CnH(2n-2); consecutive difference = CH2 (14 u)",
+      "CnH(2n-4); difference = 16 u"
+    ],
+    "options_hi": [
+      "CnH(2n+2); 12 u",
+      "CnH(2n); 28 u",
+      "CnH(2n-2); क्रमागत अंतर = CH2 (14 u)",
+      "CnH(2n-4); 16 u"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Alkanes = CnH(2n+2), Alkenes = CnH(2n), Alkynes = CnH(2n-2) (starting at ethyne C2H2). Every homologous series steps by one -CH2- unit (12 + 2×1 = 14 u).",
+    "explanation_hi": "एल्केन CnH(2n+2), एल्कीन CnH(2n) और एल्काइन CnH(2n-2) (प्रथम सदस्य एथाइन C2H2)। प्रत्येक सजातीय श्रेणी में क्रमागत अंतर -CH2- (14 u) होता है।",
+    "shortcut_en": "Alkanes = CnH(2n+2), Alkenes = CnH(2n), Alkynes = CnH(2n-2) (starting at ethyne C2H2). Every homologous series steps by one -CH2- unit (12 +",
+    "shortcut_hi": "एल्केन CnH(2n+2), एल्कीन CnH(2n) और एल्काइन CnH(2n-2) (प्रथम सदस्य एथाइन C2H2)। प्रत्येक सजातीय श्रेणी में क्रमागत अंतर -CH2- (14 u) होता है",
+    "formula_text": "Alkanes +2 | Alkenes 0 | Alkynes -2; Step = -CH2- (14 u)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "NCERT Chemistry",
+    "topic_name": "Thermite Reaction Welding Railway Tracks",
+    "difficulty": "moderate",
+    "question_en": "In the Thermite process famously used by Indian Railways to weld cracked steel railway tracks on-site, which reactants react exothermically to yield molten iron?",
+    "question_hi": "भारतीय रेलवे द्वारा पटरी की दरारों की ऑन-साइट वेल्डिंग में प्रयुक्त थर्मिट अभिक्रिया (Thermite Reaction) में पिघला हुआ लोहा प्राप्त करने हेतु किन अभिकारकों की ऊष्माक्षेपी क्रिया होती है?",
+    "options_en": [
+      "Iron(III) oxide (Fe2O3) reduced by Aluminium powder (Al)",
+      "Ferric oxide and Copper filings",
+      "Zinc oxide and Carbon monoxide",
+      "Magnesium carbonate and Quicklime"
+    ],
+    "options_hi": [
+      "फेरिक ऑक्साइड (Fe2O3) और एल्यूमीनियम चूर्ण (Al)",
+      "Fe2O3 व तांबा चूर्ण",
+      "ZnO व CO",
+      "MgCO3 व CaO"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Reaction: Fe2O3(s) + 2Al(s) -> 2Fe(l) + Al2O3(s) + Intense Heat (~2500°C). Because Al is more reactive than Fe, it displaces molten iron straight into the rail joint.",
+    "explanation_hi": "अभिक्रिया: Fe2O3(s) + 2Al(s) -> 2Fe(l) + Al2O3(s) + अत्यधिक ऊष्मा। एल्यूमीनियम लोहे से अधिक अभिक्रियाशील होने के कारण उसे अपचयित कर पिघले रूप में मुक्त करता है।",
+    "shortcut_en": "Reaction: Fe2O3(s) + 2Al(s) -> 2Fe(l) + Al2O3(s) + Intense Heat (~2500°C). Because Al is more reactive than Fe, it displaces molten iron str",
+    "shortcut_hi": "अभिक्रिया: Fe2O3(s) + 2Al(s) -> 2Fe(l) + Al2O3(s) + अत्यधिक ऊष्मा। एल्यूमीनियम लोहे से अधिक अभिक्रियाशील होने के कारण उसे अपचयित कर पिघले रू",
+    "formula_text": "Thermite: Fe2O3 + 2Al -> 2Fe(l) + Al2O3 + Heat",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "NCERT Chemistry",
+    "topic_name": "Roasting vs Calcination Ore Heating",
+    "difficulty": "moderate",
+    "question_en": "In metallurgy, how does ROASTING of sulphide ores differ fundamentally from CALCINATION of carbonate ores?",
+    "question_hi": "धातुकर्म में सल्फाइड अयस्कों का भर्जन (Roasting), कार्बोनेट अयस्कों के निस्तापन (Calcination) से किस प्रकार मौलिक रूप से भिन्न है?",
+    "options_en": [
+      "Roasting works only in vacuum; Calcination requires excess O2",
+      "Both are cold electrolysis processes in brine",
+      "Calcination adds sulphur to oxide ores",
+      "Roasting heats strongly in EXCESS air (releasing SO2); Calcination heats in LIMITED/NO air (releasing CO2)"
+    ],
+    "options_hi": [
+      "भर्जन निर्वात में; निस्तापन अधिक O2 में",
+      "दोनों शीत विद्युत-अपघटन हैं",
+      "निस्तापन में सल्फर मिलाते हैं",
+      "भर्जन वायु की अधिकता में गर्म करने की क्रिया है (SO2 मुक्त); निस्तापन सीमित/अनुपस्थित वायु में होता है (CO2 मुक्त)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Zinc blende (ZnS) is roasted: 2ZnS + 3O2 -> 2ZnO + 2SO2. Calamine (ZnCO3) is calcined: ZnCO3 -> ZnO + CO2. Both convert ores into reducible metal oxides.",
+    "explanation_hi": "भर्जन (Roasting): 2ZnS + 3O2 -> 2ZnO + 2SO2 (वायु अधिकता में)। निस्तापन (Calcination): ZnCO3 -> ZnO + CO2 (वायु की अनुपस्थिति/सीमित मात्रा में)।",
+    "shortcut_en": "Zinc blende (ZnS) is roasted: 2ZnS + 3O2 -> 2ZnO + 2SO2. Calamine (ZnCO3) is calcined: ZnCO3 -> ZnO + CO2. Both convert ores into reducible ",
+    "shortcut_hi": "भर्जन (Roasting): 2ZnS + 3O2 -> 2ZnO + 2SO2 (वायु अधिकता में)। निस्तापन (Calcination): ZnCO3 -> ZnO + CO2 (वायु की अनुपस्थिति/सीमित मात्रा म",
+    "formula_text": "Roasting = Sulphides + Excess O2 | Calcination = Carbonates + Limited/No Air",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "NCERT Chemistry",
+    "topic_name": "Isotopes Isobars Atomic Mass",
+    "difficulty": "moderate",
+    "question_en": "Carbon-14 (6 protons, 8 neutrons) and Nitrogen-14 (7 protons, 7 neutrons) share mass number 14 despite different atomic numbers. What pair type are they?",
+    "question_hi": "कार्बन-14 (6 प्रोटॉन, 8 न्यूट्रॉन) और नाइट्रोजन-14 (7 प्रोटॉन, 7 न्यूट्रॉन) की द्रव्यमान संख्या समान (14) परंतु परमाणु क्रमांक भिन्न हैं। ये किस प्रकार के युग्म हैं?",
+    "options_en": [
+      "Isobars",
+      "Isotopes",
+      "Isotones",
+      "Allotropes"
+    ],
+    "options_hi": [
+      "समभारिक (Isobars)",
+      "समस्थानिक (Isotopes)",
+      "समन्यूट्रॉनिक (Isotones)",
+      "अपररूप (Allotropes)"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Isobars = Same mass number A, different atomic number Z (e.g., 40Ar & 40Ca, 14C & 14N). Isotopes = Same Z, different A. Isotones = Same neutron count (A-Z).",
+    "explanation_hi": "समभारिक (Isobars): समान द्रव्यमान संख्या (A), भिन्न परमाणु क्रमांक (Z)। समस्थानिक: समान Z। समन्यूट्रॉनिक: समान न्यूट्रॉन संख्या।",
+    "shortcut_en": "Isobars = Same mass number A, different atomic number Z (e.g., 40Ar & 40Ca, 14C & 14N). Isotopes = Same Z, different A. Isotones = Same neut",
+    "shortcut_hi": "समभारिक (Isobars): समान द्रव्यमान संख्या (A), भिन्न परमाणु क्रमांक (Z)। समस्थानिक: समान Z। समन्यूट्रॉनिक: समान न्यूट्रॉन संख्या।",
+    "formula_text": "Iso-Topes (same P = Protons) | Iso-Bars (same Mass/Bar) | Iso-Tones (same N = Neutrons)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "NCERT Biology",
+    "topic_name": "Nephron Bowman Capsule Glomerular Filtration",
+    "difficulty": "moderate",
+    "question_en": "In the human kidney nephron, which blood vessel network enclosed within Bowman capsule carries out pressure-driven ultrafiltration of blood plasma?",
+    "question_hi": "मानव वृक्क के नेफ्रॉन में बोमन संपुट (Bowman Capsule) के भीतर स्थित कौन-सा केशिका गुच्छ उच्च दाब द्वारा रक्त प्लाज्मा का परानिस्यंदन (Ultrafiltration) करता है?",
+    "options_en": [
+      "Loop of Henle",
+      "Glomerulus",
+      "Collecting Duct",
+      "Alveolar Sac"
+    ],
+    "options_hi": [
+      "हेनले का लूप",
+      "केशिका-गुच्छ / ग्लोमेरुलस (Glomerulus)",
+      "संग्राहक नलिका",
+      "कूपिका (Alveoli)"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Efferent arteriole is narrower than afferent arteriole, building high hydrostatic pressure inside the Glomerulus to filter water, glucose, urea, and salts into Bowman capsule.",
+    "explanation_hi": "अभिवाही धमनी के चौड़े व अपवाही धमनी के संकरे होने से ग्लोमेरुलस में उच्च दाब बनता है जिससे जल, यूरिया, ग्लूकोज आदि बोमन संपुट में छन जाते हैं।",
+    "shortcut_en": "Efferent arteriole is narrower than afferent arteriole, building high hydrostatic pressure inside the Glomerulus to filter water, glucose, u",
+    "shortcut_hi": "अभिवाही धमनी के चौड़े व अपवाही धमनी के संकरे होने से ग्लोमेरुलस में उच्च दाब बनता है जिससे जल, यूरिया, ग्लूकोज आदि बोमन संपुट में छन जाते है",
+    "formula_text": "Kidney unit = Nephron | Filtration tuft = Glomerulus inside Bowman Capsule",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "NCERT Biology",
+    "topic_name": "Aerobic vs Anaerobic Muscle Cramps Lactic Acid",
+    "difficulty": "moderate",
+    "question_en": "During sudden intense sprinting, skeletal muscle cells temporarily switch to anaerobic breakdown of pyruvate, forming which 3-carbon molecule that causes muscle fatigue/cramps?",
+    "question_hi": "अचानक तेज दौड़ते समय कंकाल पेशी कोशिकाएँ ऑक्सीजन की कमी में पायरुवेट के अवायवीय विखंडन से किस 3-कार्बन अणु का निर्माण करती हैं जिससे मांसपेशियों में ऐंठन होती है?",
+    "options_en": [
+      "Ethanol (2-carbon) + CO2",
+      "Uric Acid (5-carbon)",
+      "Lactic Acid (3-carbon)",
+      "Citric Acid (6-carbon)"
+    ],
+    "options_hi": [
+      "एथेनॉल + CO2 (यीस्ट में)",
+      "यूरिक अम्ल",
+      "लैक्टिक अम्ल (Lactic Acid — 3 कार्बन)",
+      "सिट्रिक अम्ल"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Yeast fermentation yields Ethanol + CO2 (2C), whereas oxygen-starved mammalian muscles convert 3C Pyruvate directly into 3C Lactic Acid (no CO2 released).",
+    "explanation_hi": "यीस्ट में किण्वन से एथेनॉल + CO2 (2C) बनता है, जबकि ऑक्सीजन की कमी में मानव पेशियों में पायरुवेट सीधे 3-कार्बन लैक्टिक अम्ल में बदलता है (CO2 नहीं निकलती)।",
+    "shortcut_en": "Yeast fermentation yields Ethanol + CO2 (2C), whereas oxygen-starved mammalian muscles convert 3C Pyruvate directly into 3C Lactic Acid (no ",
+    "shortcut_hi": "यीस्ट में किण्वन से एथेनॉल + CO2 (2C) बनता है, जबकि ऑक्सीजन की कमी में मानव पेशियों में पायरुवेट सीधे 3-कार्बन लैक्टिक अम्ल में बदलता है (CO",
+    "formula_text": "Muscle lack of O2 -> Pyruvate (3C) -> Lactic Acid (3C)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "NCERT Biology",
+    "topic_name": "Mitosis vs Meiosis Chromosome Reduction",
+    "difficulty": "moderate",
+    "question_en": "If a diploid somatic cell in an organism has 46 chromosomes (2n = 46), how many chromosomes and daughter cells are produced at the end of one complete MEIOSIS cycle?",
+    "question_hi": "यदि किसी जीव की द्विगुणित कायिक कोशिका में 46 गुणसूत्र (2n = 46) हैं, तो एक पूर्ण अर्धसूत्री विभाजन (Meiosis) के अंत में कितनी संतति कोशिकाएँ और प्रत्येक में कितने गुणसूत्र बनेंगे?",
+    "options_en": [
+      "2 diploid daughter cells with 46 chromosomes each",
+      "4 diploid cells with 46 chromosomes each",
+      "2 haploid cells with 12 chromosomes each",
+      "4 haploid daughter cells, each with 23 chromosomes (n = 23)"
+    ],
+    "options_hi": [
+      "2 द्विगुणित कोशिकाएँ (46 प्रत्येक)",
+      "4 द्विगुणित कोशिकाएँ",
+      "2 कोशिकाएँ (12 प्रत्येक)",
+      "4 अगुणित संतति कोशिकाएँ, प्रत्येक में 23 गुणसूत्र (n = 23)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Meiosis consists of Meiosis I (reductional division halving 2n -> n) followed by Meiosis II (equational), yielding 4 genetically distinct haploid gametes for sexual reproduction.",
+    "explanation_hi": "अर्धसूत्री विभाजन (Meiosis) में युग्मक निर्माण हेतु एक द्विगुणित (2n=46) कोशिका से 4 अगुणित (n=23) संतति कोशिकाएँ बनती हैं (माइटोसिस में 2 समान द्विगुणित कोशिकाएँ)।",
+    "shortcut_en": "Meiosis consists of Meiosis I (reductional division halving 2n -> n) followed by Meiosis II (equational), yielding 4 genetically distinct ha",
+    "shortcut_hi": "अर्धसूत्री विभाजन (Meiosis) में युग्मक निर्माण हेतु एक द्विगुणित (2n=46) कोशिका से 4 अगुणित (n=23) संतति कोशिकाएँ बनती हैं (माइटोसिस में 2 स",
+    "formula_text": "Mitosis: 1(2n) -> 2(2n) | Meiosis: 1(2n) -> 4(n)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "NCERT Biology",
+    "topic_name": "Xylem vs Phloem Translocation Direction",
+    "difficulty": "moderate",
+    "question_en": "Contrast water transport in Xylem versus sugar translocation in Phloem inside vascular plants:",
+    "question_hi": "संवहनी पौधों में जाइलम द्वारा जल परिवहन और फ्लोएम द्वारा शर्करा स्थानांतरण की दिशा व ऊर्जा आवश्यकता में सही अंतर बताइए:",
+    "options_en": [
+      "Phloem moves water only downward from leaves to soil",
+      "Xylem moves water/minerals UPWARD passively (no ATP); Phloem translocates sucrose BIDIRECTIONALLY using ATP energy",
+      "Xylem requires active ATP pumping by tracheids",
+      "Both Xylem and Phloem transport strictly downward"
+    ],
+    "options_hi": [
+      "फ्लोएम केवल नीचे जल ले जाता है",
+      "जाइलम जल/खनिज केवल ऊपर की ओर निष्क्रिय रूप से ले जाता है; फ्लोएम सुक्रोज का द्वि-दिशीय (ऊपर व नीचे) परिवहन ATP ऊर्जा से करता है",
+      "जाइलम ATP उपयोग करता है",
+      "दोनों केवल नीचे की ओर"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Transpiration pull + root pressure drive passive unidirectional upward xylem flow through dead vessels/tracheids; living phloem sieve tubes + companion cells actively move sucrose to growing buds or roots.",
+    "explanation_hi": "जाइलम मृत वाहिकाओं द्वारा वाष्पोत्सर्जन खिंचाव से केवल ऊपर जल ले जाता है (बिना ऊर्जा), जबकि जीवित फ्लोएम ATP द्वारा प्रकाश संश्लेषण उत्पाद (सुक्रोज) को ऊपर-नीचे दोनों ओर पहुंचाता है।",
+    "shortcut_en": "Transpiration pull + root pressure drive passive unidirectional upward xylem flow through dead vessels/tracheids; living phloem sieve tubes ",
+    "shortcut_hi": "जाइलम मृत वाहिकाओं द्वारा वाष्पोत्सर्जन खिंचाव से केवल ऊपर जल ले जाता है (बिना ऊर्जा), जबकि जीवित फ्लोएम ATP द्वारा प्रकाश संश्लेषण उत्पाद (",
+    "formula_text": "Xylem = Water, Unidirectional (Up), Passive | Phloem = Food/Sucrose, Bidirectional, ATP",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "NCERT Biology",
+    "topic_name": "Thyroid Thyroxine Iodine Goitre",
+    "difficulty": "moderate",
+    "question_en": "Why is iodised salt recommended in daily diet to prevent simple goitre?",
+    "question_hi": "साधारण घेघा (Goitre) रोग की रोकथाम के लिए दैनिक आहार में आयोडीनयुक्त नमक की सलाह क्यों दी जाती है?",
+    "options_en": [
+      "Iodine is essential for the thyroid gland to synthesize Thyroxine hormone regulating BMR",
+      "Iodine replaces haemoglobin inside red blood cells",
+      "Iodine stimulates adrenal glands to secrete insulin",
+      "Iodine dissolves calcium stones in the trachea"
+    ],
+    "options_hi": [
+      "थायरॉइड ग्रंथि को उपापचय नियंत्रित करने वाला थायरॉक्सिन हॉर्मोन बनाने के लिए आयोडीन आवश्यक है",
+      "हीमोग्लोबिन का स्थान लेता है",
+      "इंसुलिन स्राव बढ़ाता है",
+      "कैल्शियम पथरी घोलता है"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Thyroxine (T4) contains iodine atoms; deficiency lowers blood thyroxine, triggering pituitary TSH over-stimulation that swells the thyroid gland (simple goitre).",
+    "explanation_hi": "थायरॉक्सिन (T4) के संश्लेषण हेतु आयोडीन अनिवार्य है; इसकी कमी से थायरॉइड ग्रंथि फूलकर घेघा (Goitre) का रूप ले लेती है।",
+    "shortcut_en": "Thyroxine (T4) contains iodine atoms; deficiency lowers blood thyroxine, triggering pituitary TSH over-stimulation that swells the thyroid g",
+    "shortcut_hi": "थायरॉक्सिन (T4) के संश्लेषण हेतु आयोडीन अनिवार्य है; इसकी कमी से थायरॉइड ग्रंथि फूलकर घेघा (Goitre) का रूप ले लेती है।",
+    "formula_text": "Iodine -> Thyroxine (Thyroid) -> Carbs/Protein/Fat metabolism; Deficiency -> Goitre",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "NCERT Physics",
+    "topic_name": "Uniform Circular Motion Centripetal Acceleration",
+    "difficulty": "moderate",
+    "question_en": "An athlete runs along a circular track of radius 70 m at a constant speed of 11 m/s. Which statement correctly describes her velocity and acceleration?",
+    "question_hi": "एक धावक 70 मीटर त्रिज्या के वृत्ताकार पथ पर 11 m/s की नियत चाल से दौड़ रहा है। उसके वेग और त्वरण के संबंध में कौन-सा कथन सही है?",
+    "options_en": [
+      "Acceleration is zero because speed is constant",
+      "Velocity and acceleration are both zero",
+      "Velocity changes continuously (tangent direction), so motion is accelerated toward the centre (Centripetal)",
+      "Net force acts radially outward away from the centre"
+    ],
+    "options_hi": [
+      "त्वरण शून्य है क्योंकि चाल नियत है",
+      "वेग व त्वरण दोनों शून्य",
+      "दिशा निरंतर बदलने से वेग बदलता रहता है, अतः यह केंद्र की ओर त्वरित (अभिकेंद्रीय त्वरण) गति है",
+      "बल केंद्र से बाहर की ओर"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Velocity is a vector; changing direction around a circle produces continuous centripetal acceleration a_c = v^2 / r directed toward the centre.",
+    "explanation_hi": "नियत चाल होने पर भी दिशा लगातार बदलने से वेग परिवर्ती रहता है, इसलिए एकसमान वृत्तीय गति एक त्वरित गति है जिसमें त्वरण (v^2/r) केंद्र की ओर होता है।",
+    "shortcut_en": "Velocity is a vector; changing direction around a circle produces continuous centripetal acceleration a_c = v^2 / r directed toward the cent",
+    "shortcut_hi": "नियत चाल होने पर भी दिशा लगातार बदलने से वेग परिवर्ती रहता है, इसलिए एकसमान वृत्तीय गति एक त्वरित गति है जिसमें त्वरण (v^2/r) केंद्र की ओर ह",
+    "formula_text": "Uniform Circular Motion = Constant Speed, Changing Velocity, Centripetal Acceleration (v^2/r)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "NCERT Physics",
+    "topic_name": "Right-Hand Thumb & Fleming Left-Hand Rule",
+    "difficulty": "moderate",
+    "question_en": "Which rule gives the direction of FORCE acting on a current-carrying conductor placed perpendicular to an external magnetic field (principle of an electric motor)?",
+    "question_hi": "बाहरी चुंबकीय क्षेत्र के लंबवत रखे धारावाही चालक पर लगने वाले बल की दिशा (विद्युत मोटर का सिद्धांत) किस नियम से ज्ञात की जाती है?",
+    "options_en": [
+      "Fleming Right-Hand Rule (used for Generator induced current)",
+      "Newton Law of Cooling",
+      "Avogadro Gas Law",
+      "Fleming Left-Hand Rule"
+    ],
+    "options_hi": [
+      "फ्लेमिंग का दायाँ हाथ नियम (जनित्र हेतु)",
+      "न्यूटन का शीतलन नियम",
+      "आवोगाद्रो नियम",
+      "फ्लेमिंग का बायाँ हाथ नियम (Fleming Left-Hand Rule)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Fleming Left-Hand Rule (FBI: Thumb = Force/Motion, Forefinger = Magnetic Field B, Centre finger = Current I) applies to motors. Fleming Right-Hand Rule applies to generators (induced current).",
+    "explanation_hi": "मोटर (बल की दिशा) के लिए फ्लेमिंग का बायाँ हाथ नियम (अंगूठा=बल, तर्जनी=चुंबकीय क्षेत्र, मध्यमा=धारा), जबकि जनित्र (प्रेरित धारा) के लिए दायाँ हाथ नियम प्रयुक्त होता है।",
+    "shortcut_en": "Fleming Left-Hand Rule (FBI: Thumb = Force/Motion, Forefinger = Magnetic Field B, Centre finger = Current I) applies to motors. Fleming Righ",
+    "shortcut_hi": "मोटर (बल की दिशा) के लिए फ्लेमिंग का बायाँ हाथ नियम (अंगूठा=बल, तर्जनी=चुंबकीय क्षेत्र, मध्यमा=धारा), जबकि जनित्र (प्रेरित धारा) के लिए दाया",
+    "formula_text": "Motor = Left-Hand Rule (Force); Generator = Right-Hand Rule (Induced Current)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "Indian Railways GK",
+    "topic_name": "Indian Railways Zones & Headquarters Pairs",
+    "difficulty": "moderate",
+    "question_en": "Which pairing of Indian Railway Zone and its Headquarters is INCORRECT?",
+    "question_hi": "भारतीय रेलवे जोन और उसके मुख्यालय का निम्नलिखित में से कौन-सा युग्म गलत (असुमेलित) है?",
+    "options_en": [
+      "East Coast Railway — Bhubaneswar",
+      "South Central Railway — Nagpur",
+      "North Central Railway — Prayagraj",
+      "South East Central Railway — Bilaspur"
+    ],
+    "options_hi": [
+      "पूर्व तट रेलवे — भुवनेश्वर",
+      "दक्षिण मध्य रेलवे — नागपुर",
+      "उत्तर मध्य रेलवे — प्रयागराज",
+      "दक्षिण पूर्व मध्य रेलवे — बिलासपुर"
+    ],
+    "correct_option": 1,
+    "explanation_en": "South Central Railway (SCR) is headquartered at Secunderabad (Telangana), NOT Nagpur! ECoR = Bhubaneswar, NCR = Prayagraj, SECR = Bilaspur, South Coast Railway = Visakhapatnam.",
+    "explanation_hi": "दक्षिण मध्य रेलवे (SCR) का मुख्यालय सिकंदराबाद (तेलंगाना) में है, न कि नागपुर में। भुवनेश्वर (ECoR), प्रयागराज (NCR) और बिलासपुर (SECR) सही हैं।",
+    "shortcut_en": "South Central Railway (SCR) is headquartered at Secunderabad (Telangana), NOT Nagpur! ECoR = Bhubaneswar, NCR = Prayagraj, SECR = Bilaspur, ",
+    "shortcut_hi": "दक्षिण मध्य रेलवे (SCR) का मुख्यालय सिकंदराबाद (तेलंगाना) में है, न कि नागपुर में। भुवनेश्वर (ECoR), प्रयागराज (NCR) और बिलासपुर (SECR) सही ",
+    "formula_text": "SCR HQ = Secunderabad (not Nagpur); Newest Zone = South Coast (Visakhapatnam)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "Indian Railways GK",
+    "topic_name": "Kavach Indigenous Train Collision Avoidance",
+    "difficulty": "moderate",
+    "question_en": "Developed by RDSO with Indian industry, what is \"Kavach\" on Indian Railways?",
+    "question_hi": "RDSO और भारतीय उद्योग द्वारा विकसित भारतीय रेलवे की प्रणाली \"कवच\" (Kavach) क्या है?",
+    "options_en": [
+      "Indigenous SIL-4 Automatic Train Protection (ATP) system preventing SPAD & head-on collisions",
+      "A robotic coach-washing tunnel",
+      "High-speed overhead OHE copper alloy",
+      "Solar rooftop panel fitted on Vande Bharat"
+    ],
+    "options_hi": [
+      "सिग्नल ओवरशूट (SPAD) व आमने-सामने की टक्कर रोकने वाली स्वदेशी SIL-4 ऑटोमैटिक ट्रेन प्रोटेक्शन (ATP) प्रणाली",
+      "कोच धुलाई सुरंग",
+      "ओवरहेड तांबा तार",
+      "सोलर रूफटॉप पैनल"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Kavach automatically applies emergency brakes if a loco pilot fails to control speed near a red signal (SPAD) or another train occupies the same track section, and relays cab-signalling in dense fog.",
+    "explanation_hi": "कवच विश्व की सबसे किफायती SIL-4 प्रमाणित स्वदेशी ATP प्रणाली है जो लाल सिग्नल पार होने या एक ही ट्रैक पर दूसरी ट्रेन होने पर स्वतः ब्रेक लगाकर दुर्घटना रोकती है।",
+    "shortcut_en": "Kavach automatically applies emergency brakes if a loco pilot fails to control speed near a red signal (SPAD) or another train occupies the ",
+    "shortcut_hi": "कवच विश्व की सबसे किफायती SIL-4 प्रमाणित स्वदेशी ATP प्रणाली है जो लाल सिग्नल पार होने या एक ही ट्रैक पर दूसरी ट्रेन होने पर स्वतः ब्रेक लगा",
+    "formula_text": "Kavach = Indigenous SIL-4 Automatic Train Protection (ATP) by RDSO",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "NCERT Chemistry",
+    "topic_name": "Corrosion Rusting Preventative Sacrificial Zinc",
+    "difficulty": "moderate",
+    "question_en": "In galvanization, iron pipes or sheets are coated with a thin layer of Zinc. Why does galvanized iron still resist rusting even if the zinc coat gets scratched slightly?",
+    "question_hi": "गैल्वनीकरण में लोहे के पाइपों पर जस्ते (Zinc) की परत चढ़ाई जाती है। परत पर हल्की खरोंच आने पर भी लोहा जंग लगने से कैसे बचा रहता है?",
+    "options_en": [
+      "Zinc is completely unreactive like gold",
+      "Zinc forms solid diamond carbide on scratches",
+      "Zinc converts moisture into liquid hydrogen peroxide",
+      "Zinc is more reactive than iron and undergoes preferential sacrificial oxidation in place of iron"
+    ],
+    "options_hi": [
+      "जस्ता सोने जैसा अक्रिय है",
+      "डायमंड कार्बाइड बनाता है",
+      "H2O2 बनाता है",
+      "जस्ता लोहे से अधिक अभिक्रियाशील होने के कारण स्वयं ऑक्सीकृत होकर (बलिदानी एनोड) लोहे को जंग से बचाता है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Standard electrode potential of Zn (-0.76 V) < Fe (-0.44 V); zinc acts as a sacrificial anode protecting exposed iron from oxidation.",
+    "explanation_hi": "विद्युत-रासायनिक श्रेणी में Zn लोहे से अधिक क्रियाशील है, अतः खरोंच के स्थान पर भी पहले Zn ऑक्सीकृत होता है और लोहा सुरक्षित रहता है।",
+    "shortcut_en": "Standard electrode potential of Zn (-0.76 V) < Fe (-0.44 V); zinc acts as a sacrificial anode protecting exposed iron from oxidation.",
+    "shortcut_hi": "विद्युत-रासायनिक श्रेणी में Zn लोहे से अधिक क्रियाशील है, अतः खरोंच के स्थान पर भी पहले Zn ऑक्सीकृत होता है और लोहा सुरक्षित रहता है।",
+    "formula_text": "Galvanization = Zinc coat; Zn more reactive than Fe -> Sacrificial protection",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "NCERT Chemistry",
+    "topic_name": "Hard Water Soap Scum vs Detergents",
+    "difficulty": "moderate",
+    "question_en": "Why do synthetic detergents clean clothes effectively even in HARD water whereas soaps form insoluble sticky scum?",
+    "question_hi": "कठोर जल (Hard Water) में भी संश्लेषित अपमार्जक (Detergents) प्रभावी सफाई क्यों करते हैं जबकि साबुन अघुलनशील झागहीन अवक्षेप (Scum) बना लेते हैं?",
+    "options_en": [
+      "Detergents boil the water inside washing tubs",
+      "Detergents are ammonium/sulphonate salts whose Ca2+ and Mg2+ compounds remain water-soluble",
+      "Soaps have zero hydrophobic hydrocarbon tail",
+      "Hard water contains high sodium chloride that precipitates detergents"
+    ],
+    "options_hi": [
+      "अपमार्जक पानी उबालते हैं",
+      "अपमार्जक अमोनियम या सल्फोनेट लवण होते हैं जिनके Ca2+ व Mg2+ लवण जल में घुलनशील रहते हैं (अवक्षेप नहीं बनाते)",
+      "साबुन में जलविरोधी सिरा नहीं होता",
+      "NaCl अवक्षेप बनाता है"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Soap (sodium stearate) precipitates with hard-water Ca2+/Mg2+ ions as insoluble calcium/magnesium stearate scum; detergent sulphonates stay soluble and keep lathering.",
+    "explanation_hi": "साबुन (सोडियम स्टीयरेट) कठोर जल के Ca2+/Mg2+ आयनों से अघुलनशील स्कम बनाता है, जबकि डिटर्जेंट के कैल्शियम/मैग्नीशियम सल्फोनेट जल में घुलनशील रहते हैं।",
+    "shortcut_en": "Soap (sodium stearate) precipitates with hard-water Ca2+/Mg2+ ions as insoluble calcium/magnesium stearate scum; detergent sulphonates stay ",
+    "shortcut_hi": "साबुन (सोडियम स्टीयरेट) कठोर जल के Ca2+/Mg2+ आयनों से अघुलनशील स्कम बनाता है, जबकि डिटर्जेंट के कैल्शियम/मैग्नीशियम सल्फोनेट जल में घुलनशील ",
+    "formula_text": "Hard water (Ca2+/Mg2+) precipitates Soap (Scum), NOT Detergent sulphonates",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "NCERT Physics",
+    "topic_name": "Buoyancy Archimedes Principle Relative Density",
+    "difficulty": "hard",
+    "question_en": "A solid metallic block weighs 50 N in air and 38 N when completely submerged in fresh water (density 1,000 kg/m^3; g = 10 m/s^2). Calculate its volume and relative density:",
+    "question_hi": "एक ठोस धातु ब्लॉक का भार वायु में 50 N तथा शुद्ध जल (घनत्व 1,000 kg/m^3; g = 10 m/s^2) में पूर्णतः डूबे रहने पर 38 N है। ब्लॉक का आयतन और आपेक्षिक घनत्व ज्ञात कीजिए:",
+    "options_en": [
+      "Volume = 3.8 × 10^-3 m^3; Relative Density = 1.32",
+      "Volume = 5.0 × 10^-3 m^3; Relative Density = 0.76",
+      "Volume = 1.2 × 10^-3 m^3 (1.2 L); Relative Density = 4.17",
+      "Volume = 1.2 × 10^-3 m^3; Relative Density = 3.17"
+    ],
+    "options_hi": [
+      "आयतन 3.8 L; RD 1.32",
+      "आयतन 5 L; RD 0.76",
+      "आयतन = 1.2 × 10^-3 m^3 (1.2 L); आपेक्षिक घनत्व = 4.17",
+      "आयतन 1.2 L; RD 3.17"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Buoyant force = Apparent weight loss = 50 - 38 = 12 N = rho * V * g => V = 12 / (1000 * 10) = 1.2 × 10^-3 m^3. Relative Density = Weight in air / Weight loss in water = 50 / 12 = 4.166... = 4.17.",
+    "explanation_hi": "उत्प्लावन बल = भार में कमी = 50 - 38 = 12 N => V = 12 / (1000×10) = 1.2 × 10^-3 m^3। आपेक्षिक घनत्व = वायु में भार / जल में भार हानि = 50 / 12 = 4.17।",
+    "shortcut_en": "Buoyant force = Apparent weight loss = 50 - 38 = 12 N = rho * V * g => V = 12 / (1000 * 10) = 1.2 × 10^-3 m^3. Relative Density = Weight in ",
+    "shortcut_hi": "उत्प्लावन बल = भार में कमी = 50 - 38 = 12 N => V = 12 / (1000×10) = 1.2 × 10^-3 m^3। आपेक्षिक घनत्व = वायु में भार / जल में भार हानि = 50 / ",
+    "formula_text": "RD = W_air / (W_air - W_water); F_b = rho_w * V * g",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "NCERT Physics",
+    "topic_name": "Ohms Law Resistance Wire Stretching 3x",
+    "difficulty": "hard",
+    "question_en": "A uniform copper wire of resistance 8 ohm is stretched uniformly so that its length becomes 3 times its original length (volume unchanged). What is its NEW resistance?",
+    "question_hi": "8 ओम प्रतिरोध के एक समान तांबे के तार को समान रूप से खींचकर उसकी लंबाई मूल लंबाई की 3 गुनी कर दी जाती है (आयतन अपरिवर्तित)। तार का नया प्रतिरोध कितना होगा?",
+    "options_en": [
+      "72 ohm",
+      "24 ohm",
+      "2.67 ohm",
+      "64 ohm"
+    ],
+    "options_hi": [
+      "72 ओम",
+      "24 ओम",
+      "2.67 ओम",
+      "64 ओम"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Since volume V = A*L is constant, when L becomes 3L, area A shrinks to A/3. New R = rho * (3L) / (A/3) = 9 * R_old = 9 * 8 = 72 ohm (R scales as n^2 on stretching!).",
+    "explanation_hi": "आयतन (A×L) नियत रहने पर लंबाई 3 गुनी होने से अनुप्रस्थ काट A/3 हो जाता है। नया प्रतिरोध R = n^2 × R_old = 3^2 × 8 = 9 × 8 = 72 ओम।",
+    "shortcut_en": "Since volume V = A*L is constant, when L becomes 3L, area A shrinks to A/3. New R = rho * (3L) / (A/3) = 9 * R_old = 9 * 8 = 72 ohm (R scale",
+    "shortcut_hi": "आयतन (A×L) नियत रहने पर लंबाई 3 गुनी होने से अनुप्रस्थ काट A/3 हो जाता है। नया प्रतिरोध R = n^2 × R_old = 3^2 × 8 = 9 × 8 = 72 ओम।",
+    "formula_text": "Constant-volume wire stretched n times -> R_new = n^2 * R_old",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "NCERT Physics",
+    "topic_name": "Free Fall Two Balls Meeting Height",
+    "difficulty": "hard",
+    "question_en": "A stone is dropped from the top of an 80 m tall tower (u = 0, g = 10 m/s^2). At the SAME instant, another stone is thrown vertically upward from the ground at 40 m/s. After how many seconds and at what height above the ground do they meet?",
+    "question_hi": "80 मीटर ऊँची मीनार के शीर्ष से एक पत्थर गिराया जाता है (u = 0, g = 10 m/s^2)। उसी क्षण जमीन से दूसरा पत्थर 40 m/s वेग से ऊपर फेंका जाता है। दोनों कितने समय बाद व जमीन से कितनी ऊँचाई पर मिलेंगे?",
+    "options_en": [
+      "2 s; 20 m above ground",
+      "4 s; 40 m above ground",
+      "2 s; 60 m above ground",
+      "1 s; 75 m above ground"
+    ],
+    "options_hi": [
+      "2 सेकंड; 20 मी ऊपर",
+      "4 सेकंड; 40 मी",
+      "2 सेकंड; जमीन से 60 मीटर ऊपर",
+      "1 सेकंड; 75 मी"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Relative initial velocity = 40 m/s, relative acceleration = g - g = 0. Time to meet t = 80 / 40 = 2 s. Distance fallen by top stone = 0.5 * 10 * 2^2 = 20 m => Height above ground = 80 - 20 = 60 m.",
+    "explanation_hi": "सापेक्ष वेग = 40 m/s (सापेक्ष त्वरण शून्य)। मिलने का समय t = 80/40 = 2 सेकंड। ऊपर वाले पत्थर द्वारा तय दूरी = 0.5×10×4 = 20 m => जमीन से ऊँचाई = 80 - 20 = 60 मीटर।",
+    "shortcut_en": "Relative initial velocity = 40 m/s, relative acceleration = g - g = 0. Time to meet t = 80 / 40 = 2 s. Distance fallen by top stone = 0.5 * ",
+    "shortcut_hi": "सापेक्ष वेग = 40 m/s (सापेक्ष त्वरण शून्य)। मिलने का समय t = 80/40 = 2 सेकंड। ऊपर वाले पत्थर द्वारा तय दूरी = 0.5×10×4 = 20 m => जमीन से ऊँच",
+    "formula_text": "t_meet = H / u_rel (since g cancels in relative motion); h = H - (1/2)gt^2",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "NCERT Physics",
+    "topic_name": "Magnetic Field Solenoid & Electromagnetic Induction",
+    "difficulty": "hard",
+    "question_en": "Evaluate the following statements about a current-carrying long solenoid and Faraday electromagnetic induction:\nI. Inside a long solenoid, magnetic field lines are parallel and nearly uniform.\nII. Reversing the current reverses the North and South magnetic poles of the solenoid.\nIII. Induced current in a closed coil stops when a bar magnet is held completely stationary inside it.",
+    "question_hi": "धारावाही लंबी परिनालिका (Solenoid) तथा फैराडे के विद्युत-चुंबकीय प्रेरण के संदर्भ में कथनों का मूल्यांकन कीजिए:\nI. लंबी परिनालिका के भीतर चुंबकीय क्षेत्र रेखाएँ समानांतर व लगभग एकसमान होती हैं।\nII. धारा की दिशा उलटने पर परिनालिका के उत्तरी व दक्षिणी ध्रुव पलट जाते हैं।\nIII. किसी बंद कुंडली के भीतर छड़ चुंबक को पूर्णतः स्थिर रखने पर प्रेरित धारा शून्य हो जाती है।",
+    "options_en": [
+      "Only I and II are true",
+      "Only II and III are true",
+      "All three statements I, II, and III are true",
+      "Only I is true"
+    ],
+    "options_hi": [
+      "केवल I और II",
+      "केवल II और III",
+      "तीनों कथन I, II तथा III सत्य हैं",
+      "केवल I"
+    ],
+    "correct_option": 2,
+    "explanation_en": "A solenoid acts like a bar magnet whose polarity obeys the clock-face rule; stationary magnets produce constant flux (dPhi/dt = 0) so no EMF or current is induced.",
+    "explanation_hi": "परिनालिका के भीतर क्षेत्र एकसमान रहता है, धारा पलटने पर ध्रुव बदलते हैं, और चुंबकीय फ्लक्स में परिवर्तन न होने (स्थिर चुंबक) पर प्रेरित धारा शून्य होती है।",
+    "shortcut_en": "A solenoid acts like a bar magnet whose polarity obeys the clock-face rule; stationary magnets produce constant flux (dPhi/dt = 0) so no EMF",
+    "shortcut_hi": "परिनालिका के भीतर क्षेत्र एकसमान रहता है, धारा पलटने पर ध्रुव बदलते हैं, और चुंबकीय फ्लक्स में परिवर्तन न होने (स्थिर चुंबक) पर प्रेरित धारा",
+    "formula_text": "Induce EMF only when dPhi/dt != 0 (relative motion or changing current)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "NCERT Chemistry",
+    "topic_name": "Ionic Equation Stoichiometry pH Mixing",
+    "difficulty": "hard",
+    "question_en": "Suppose 50 mL of 0.1 M HCl is completely neutralized by adding 50 mL of 0.1 M NaOH at 25°C. What will be the colour of phenolphthalein indicator and the pH of the resulting solution?",
+    "question_hi": "25°C पर 50 mL (0.1 M HCl) को 50 mL (0.1 M NaOH) मिलाकर पूर्णतः उदासीन किया जाता है। परिणामी विलयन का pH मान और फिनॉल्फ्थेलीन सूचक का रंग क्या होगा?",
+    "options_en": [
+      "pH = 7 (neutral NaCl solution); Colourless",
+      "pH = 7; Deep Pink",
+      "pH = 1; Red",
+      "pH = 11; Pink"
+    ],
+    "options_hi": [
+      "pH = 7 (उदासीन NaCl विलयन); रंगहीन (Colourless)",
+      "pH = 7; गहरा गुलाबी",
+      "pH = 1; लाल",
+      "pH = 11; गुलाबी"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Equal moles (5 mmol) of strong acid HCl and strong base NaOH yield neutral aqueous NaCl (pH = 7.0 at 25°C). Phenolphthalein stays colourless below pH ~8.2 and turns pink only in basic solutions.",
+    "explanation_hi": "प्रबल अम्ल HCl और प्रबल क्षार NaOH के समान मोल मिलकर उदासीन लवण NaCl (pH = 7) बनाते हैं। फिनॉल्फ्थेलीन pH 8.2 से कम (अम्लीय व उदासीन दोनों) में रंगहीन रहता है।",
+    "shortcut_en": "Equal moles (5 mmol) of strong acid HCl and strong base NaOH yield neutral aqueous NaCl (pH = 7.0 at 25°C). Phenolphthalein stays colourless",
+    "shortcut_hi": "प्रबल अम्ल HCl और प्रबल क्षार NaOH के समान मोल मिलकर उदासीन लवण NaCl (pH = 7) बनाते हैं। फिनॉल्फ्थेलीन pH 8.2 से कम (अम्लीय व उदासीन दोनों) ",
+    "formula_text": "Phenolphthalein: Colourless (<8.2) | Pink (>8.2 in Base)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "NCERT Chemistry",
+    "topic_name": "Esterification & Saponification Functional Groups",
+    "difficulty": "hard",
+    "question_en": "Ethanoic acid (CH3COOH) reacts with absolute Ethanol (CH3CH2OH) in the presence of concentrated H2SO4 catalyst to produce a sweet-smelling liquid used in perfumes. Identify the product and the catalyst role:",
+    "question_hi": "सांद्र H2SO4 उत्प्रेरक की उपस्थिति में एथेनॉइक अम्ल (CH3COOH) शुद्ध एथेनॉल (CH3CH2OH) से क्रिया कर इत्र में प्रयुक्त मीठी गंध वाला द्रव बनाता है। उत्पाद व H2SO4 की भूमिका बताइए:",
+    "options_en": [
+      "Sodium ethoxide; H2SO4 oxidizes ethanol to methane",
+      "Ethyl ethanoate (ester); Conc. H2SO4 acts as catalyst and dehydrating agent shifting equilibrium forward",
+      "Diethyl ether; H2SO4 precipitates solid soap",
+      "Acetaldehyde; H2SO4 donates sodium ions"
+    ],
+    "options_hi": [
+      "सोडियम एथॉक्साइड",
+      "एथिल एथेनोएट (एस्टर); सांद्र H2SO4 उत्प्रेरक व निर्जलीकारक के रूप में जल हटाकर अभिक्रिया को अग्र दिशा में बढ़ाता है",
+      "डाइएथिल ईथर",
+      "एसीटैल्डिहाइड"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Esterification is reversible: CH3COOH + C2H5OH <-> CH3COOC2H5 + H2O. Conc. H2SO4 absorbs H2O to improve ester yield; reverse alkaline hydrolysis of esters with NaOH is Saponification.",
+    "explanation_hi": "एस्टरीकरण: CH3COOH + C2H5OH <-> CH3COOC2H5 (एथिल एथेनोएट) + H2O। सांद्र H2SO4 निर्जलीकारक बन जल सोखता है; NaOH द्वारा एस्टर का क्षारीय जल-अपघटन साबुनीकरण कहलाता है।",
+    "shortcut_en": "Esterification is reversible: CH3COOH + C2H5OH <-> CH3COOC2H5 + H2O. Conc. H2SO4 absorbs H2O to improve ester yield; reverse alkaline hydrol",
+    "shortcut_hi": "एस्टरीकरण: CH3COOH + C2H5OH <-> CH3COOC2H5 (एथिल एथेनोएट) + H2O। सांद्र H2SO4 निर्जलीकारक बन जल सोखता है; NaOH द्वारा एस्टर का क्षारीय जल-अप",
+    "formula_text": "Acid + Alcohol --Conc. H2SO4--> Ester + H2O (Sweet smell)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "NCERT Chemistry",
+    "topic_name": "Periodic Trends Ionization & Metallic Character",
+    "difficulty": "hard",
+    "question_en": "Across Period 3 of the Modern Periodic Table moving LEFT to RIGHT from Sodium (Z=11) to Chlorine (Z=17), which trend statement is INCORRECT?",
+    "question_hi": "आधुनिक आवर्त सारणी के आवर्त 3 में बाएँ से दाएँ सोडियम (Z=11) से क्लोरीन (Z=17) की ओर जाने पर निम्नलिखित में से कौन-सी प्रवृत्ति गलत है?",
+    "options_en": [
+      "Metallic character decreases and non-metallic character increases",
+      "Oxides shift from strongly basic (Na2O) to amphoteric (Al2O3) to acidic (Cl2O7)",
+      "Valency with respect to oxygen rises from 1 (Na2O) to 7 (Cl2O7)",
+      "Atomic radius increases steadily from Na to Cl"
+    ],
+    "options_hi": [
+      "धात्विक गुण घटता है",
+      "ऑक्साइड क्षारीय -> उभयधर्मी -> अम्लीय",
+      "ऑक्सीजन के सापेक्ष संयोजकता 1 से 7",
+      "परमाणु त्रिज्या Na से Cl की ओर लगातार बढ़ती है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Adding electrons to the SAME shell (n=3) while nuclear charge Z increases pulls the electron cloud tighter, so atomic radius DECREASES across a period (Na > Mg > Al > Si > P > S > Cl)!",
+    "explanation_hi": "एक ही कोश (n=3) में इलेक्ट्रॉन जुड़ने और नाभिकीय आवेश बढ़ने से आकर्षण बढ़ता है, अतः आवर्त में बाएँ से दाएँ परमाणु त्रिज्या घटती है (बढ़ती नहीं)!",
+    "shortcut_en": "Adding electrons to the SAME shell (n=3) while nuclear charge Z increases pulls the electron cloud tighter, so atomic radius DECREASES acros",
+    "shortcut_hi": "एक ही कोश (n=3) में इलेक्ट्रॉन जुड़ने और नाभिकीय आवेश बढ़ने से आकर्षण बढ़ता है, अतः आवर्त में बाएँ से दाएँ परमाणु त्रिज्या घटती है (बढ़ती नह",
+    "formula_text": "Across Period (L->R): Radius DECREASES, Non-metallic & Acidic oxide character INCREASES",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "NCERT Biology",
+    "topic_name": "Mendel Dihybrid Cross Phenotypic Ratio",
+    "difficulty": "hard",
+    "question_en": "In a classic Mendelian dihybrid cross between pure-breeding Round-Yellow (RRYY) and Wrinkled-Green (rryy) pea plants, if 320 F2 seeds are harvested, approximately how many seeds will be BOTH Wrinkled AND Yellow (recombinants)?",
+    "question_hi": "मेंडल के द्विसंकर क्रॉस में शुद्ध गोल-पीले (RRYY) व झुर्रीदार-हरे (rryy) मटर के पौधों के संकरण से प्राप्त F2 पीढ़ी में यदि कुल 320 बीज प्राप्त होते हैं, तो उनमें लगभग कितने बीज \"झुर्रीदार व पीले\" (पुनर्योगज) होंगे?",
+    "options_en": [
+      "180 seeds (9/16)",
+      "20 seeds (1/16)",
+      "60 seeds (3/16 of 320)",
+      "160 seeds (8/16)"
+    ],
+    "options_hi": [
+      "180 बीज (9/16)",
+      "20 बीज (1/16)",
+      "60 बीज (320 का 3/16 भाग)",
+      "160 बीज (8/16)"
+    ],
+    "correct_option": 2,
+    "explanation_en": "F2 dihybrid phenotypic ratio = 9 (Round-Yellow) : 3 (Round-Green) : 3 (Wrinkled-Yellow) : 1 (Wrinkled-Green). Total parts = 16 => Wrinkled-Yellow = (3/16) * 320 = 60 seeds.",
+    "explanation_hi": "F2 द्विसंकर लक्षणप्ररूप अनुपात 9:3:3:1 होता है। झुर्रीदार-पीले बीज कुल 16 भागों में से 3 भाग हैं: (3/16) × 320 = 60 बीज।",
+    "shortcut_en": "F2 dihybrid phenotypic ratio = 9 (Round-Yellow) : 3 (Round-Green) : 3 (Wrinkled-Yellow) : 1 (Wrinkled-Green). Total parts = 16 => Wrinkled-Y",
+    "shortcut_hi": "F2 द्विसंकर लक्षणप्ररूप अनुपात 9:3:3:1 होता है। झुर्रीदार-पीले बीज कुल 16 भागों में से 3 भाग हैं: (3/16) × 320 = 60 बीज।",
+    "formula_text": "Dihybrid F2 = 9:3:3:1 -> Recombinants = 3/16 each",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "NCERT Biology",
+    "topic_name": "Human Brain Cerebellum Medulla Hypothalamus",
+    "difficulty": "hard",
+    "question_en": "Match four brain regions correctly to their primary physiological control in humans:\n1. Cerebellum | 2. Medulla oblongata | 3. Hypothalamus | 4. Cerebrum",
+    "question_hi": "मानव मस्तिष्क के चार भागों को उनके मुख्य नियंत्रण कार्यों से सही सुमेलित कीजिए:\n1. अनुमस्तिष्क (Cerebellum) | 2. मेडुला ऑब्लांगेटा | 3. हाइपोथैलेमस | 4. प्रमस्तिष्क (Cerebrum)",
+    "options_en": [
+      "1=Memory & speech; 4=Breathing & heartbeat",
+      "1=Posture & balance; 2=Involuntary breathing/BP/vomiting; 3=Body temperature & hunger; 4=Voluntary reasoning & memory",
+      "2=Posture balance; 3=Vision only",
+      "3=Involuntary vomiting; 1=Thermoregulation"
+    ],
+    "options_hi": [
+      "1=स्मृति; 4=श्वसन",
+      "1=संतुलन व मुद्रा; 2=अनैच्छिक श्वसन/रक्तदाब/वमन; 3=शरीर का तापमान व भूख; 4=चिंतन, स्मृति व ऐच्छिक क्रियाएँ",
+      "2=संतुलन; 3=दृष्टि",
+      "3=वमन; 1=ताप"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Hindbrain has Cerebellum (precision balance, alcohol impairs it), Pons, and Medulla (vital involuntary centres). Forebrain has Cerebrum (intelligence/memory) and Hypothalamus (thermostat, pituitary master).",
+    "explanation_hi": "अनुमस्तिष्क शरीर संतुलन, मेडुला अनैच्छिक श्वसन/हृदय/रक्तदाब, हाइपोथैलेमस ताप व भूख-प्यास नियंत्रण तथा प्रमस्तिष्क (Cerebrum) बुद्धि व स्मृति का केंद्र है।",
+    "shortcut_en": "Hindbrain has Cerebellum (precision balance, alcohol impairs it), Pons, and Medulla (vital involuntary centres). Forebrain has Cerebrum (int",
+    "shortcut_hi": "अनुमस्तिष्क शरीर संतुलन, मेडुला अनैच्छिक श्वसन/हृदय/रक्तदाब, हाइपोथैलेमस ताप व भूख-प्यास नियंत्रण तथा प्रमस्तिष्क (Cerebrum) बुद्धि व स्मृति",
+    "formula_text": "Cerebellum=Balance | Medulla=Vital involuntary | Hypothalamus=Temp/Hunger | Cerebrum=Thinking",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "General Science & Railways",
+    "subject_name": "NCERT Class 9-10 Science & Railway GK",
+    "chapter_name": "Indian Railways GK",
+    "topic_name": "Dedicated Freight Corridors & Rail Gauges",
+    "difficulty": "hard",
+    "question_en": "Examine statements on India railway infrastructure (2025-26):\nI. Both Eastern DFC (Sahnewal-Sonnagar) and Western DFC (Dadri-JNPT) operate primarily as electrified double-line Broad Gauge corridors for high-axle-load freight.\nII. The Mumbai-Ahmedabad High-Speed Rail (Bullet Train) uses 1,435 mm Standard Gauge (Shinkansen technology).\nIII. Konkan Railway runs along the western coast connecting Roha (Maharashtra) to Thokur (Karnataka).",
+    "question_hi": "भारत की रेल अवसंरचना (2025-26) के कथनों की जाँच कीजिए:\nI. पूर्वी व पश्चिमी डेडिकेटेड फ्रेट कॉरिडोर (DFC) मुख्यतः विद्युतीकृत ब्रॉड गेज उच्च-भार माल ढुलाई कॉरिडोर हैं।\nII. मुंबई-अहमदाबाद हाई-स्पीड रेल (बुलेट ट्रेन) 1,435 mm मानक गेज पर आधारित है।\nIII. कोंकण रेलवे रोहा (महाराष्ट्र) को ठोकुर (कर्नाटक) से जोड़ती है।",
+    "options_en": [
+      "Only I and II are true",
+      "Only II and III are true",
+      "Only I and III are true",
+      "All three statements I, II, and III are true"
+    ],
+    "options_hi": [
+      "केवल I और II",
+      "केवल II और III",
+      "केवल I और III",
+      "तीनों कथन I, II तथा III सत्य हैं"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Western DFC supports double-stack container trains using high-reach pantographs; Konkan Railway spans ~741 km across rugged Western Ghats from Roha to Thokur (near Mangaluru).",
+    "explanation_hi": "DFC ब्रॉड गेज विद्युतीकृत माल कॉरिडोर हैं, मुंबई-अहमदाबाद बुलेट ट्रेन 1,435 mm मानक गेज पर शिंकानसेन तकनीक की है और कोंकण रेलवे रोहा से ठोकुर तक चलती है।",
+    "shortcut_en": "Western DFC supports double-stack container trains using high-reach pantographs; Konkan Railway spans ~741 km across rugged Western Ghats fr",
+    "shortcut_hi": "DFC ब्रॉड गेज विद्युतीकृत माल कॉरिडोर हैं, मुंबई-अहमदाबाद बुलेट ट्रेन 1,435 mm मानक गेज पर शिंकानसेन तकनीक की है और कोंकण रेलवे रोहा से ठोकु",
+    "formula_text": "DFC = Electrified BG Freight | MAHSR Bullet = 1,435 mm Standard | Konkan = Roha-Thokur",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "rrb-group-d",
+      "rrb-ntpc",
+      "upsc-cds"
+    ]
+  }
+]

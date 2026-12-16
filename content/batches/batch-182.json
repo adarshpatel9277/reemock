@@ -1,0 +1,1652 @@
+[
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — Financial Management",
+    "topic_name": "Wealth Maximization Objective",
+    "difficulty": "easy",
+    "question_en": "What is universally accepted in modern Corporate Finance as the primary normative goal of Financial Management?",
+    "question_hi": "आधुनिक कॉर्पोरेट वित्त में वित्तीय प्रबंधन का प्राथमिक आदर्श लक्ष्य सार्वभौमिक रूप से क्या माना जाता है?",
+    "options_en": [
+      "Short-term Profit Maximization ignoring risk and time value of money",
+      "Shareholder Wealth Maximization (maximizing Net Present Value / Market Value of Equity)",
+      "Maximizing total employee headcount regardless of cash flow",
+      "Minimizing total revenue to save income tax"
+    ],
+    "options_hi": [
+      "जोखिम अनदेखा कर अल्पकालिक लाभ",
+      "शेयरधारक संपत्ति अधिकतमीकरण (इक्विटी का बाजार मूल्य / NPV अधिकतम करना)",
+      "बिना रोकड़ प्रवाह के कर्मचारी बढ़ाना",
+      "कर बचाने को राजस्व घटाना"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Unlike narrow Profit Maximization, Wealth Maximization explicitly accounts for Timing (TVM), Cash Flows (not just accounting profit), and Risk.",
+    "explanation_hi": "संपत्ति अधिकतमीकरण में मुद्रा का समय मूल्य (TVM), वास्तविक रोकड़ प्रवाह और जोखिम तीनों का ध्यान रखा जाता है।",
+    "shortcut_en": "Unlike narrow Profit Maximization, Wealth Maximization explicitly accounts for Timing (TVM), Cash Flows (not just accounting profit), and Ri",
+    "shortcut_hi": "संपत्ति अधिकतमीकरण में मुद्रा का समय मूल्य (TVM), वास्तविक रोकड़ प्रवाह और जोखिम तीनों का ध्यान रखा जाता है।",
+    "formula_text": "Primary FM Goal = Shareholder Wealth Maximization (TVM + Cash Flow + Risk)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — Financial Management",
+    "topic_name": "Time Value of Money Compounding",
+    "difficulty": "easy",
+    "question_en": "If Rs. 10,000 is invested at 10% p.a. compounded annually, what is its Future Value after 2 years?",
+    "question_hi": "यदि ₹10,000 को 10% वार्षिक चक्रवृद्धि ब्याज दर पर निवेश किया जाए, तो 2 वर्ष बाद इसका भविष्य मूल्य (Future Value) कितना होगा?",
+    "options_en": [
+      "Rs. 12,000",
+      "Rs. 11,000",
+      "Rs. 12,200",
+      "Rs. 12,100"
+    ],
+    "options_hi": [
+      "₹12,000",
+      "₹11,000",
+      "₹12,200",
+      "₹12,100"
+    ],
+    "correct_option": 3,
+    "explanation_en": "FV = PV * (1 + r)^n = 10,000 * (1.10)^2 = 10,000 * 1.21 = Rs. 12,100.",
+    "explanation_hi": "भविष्य मूल्य = 10,000 * (1.10)^2 = 10,000 * 1.21 = ₹12,100।",
+    "shortcut_en": "FV = PV * (1 + r)^n = 10,000 * (1.10)^2 = 10,000 * 1.21 = Rs. 12,100.",
+    "shortcut_hi": "भविष्य मूल्य = 10,000 * (1.10)^2 = 10,000 * 1.21 = ₹12,100।",
+    "formula_text": "FV = PV (1 + r)^n",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — Financial Management",
+    "topic_name": "NPV Decision Rule",
+    "difficulty": "easy",
+    "question_en": "According to the Net Present Value (NPV) capital budgeting rule, when should a mutually independent investment project be ACCEPTED?",
+    "question_hi": "शुद्ध वर्तमान मूल्य (NPV) पूंजी बजट नियम के अनुसार किसी स्वतंत्र निवेश परियोजना को कब स्वीकार (Accept) किया जाना चाहिए?",
+    "options_en": [
+      "Only when NPV < 0",
+      "Whenever Payback Period exceeds 10 years",
+      "Whenever NPV >= 0 (PV of cash inflows exceeds or equals initial investment)",
+      "Whenever IRR is strictly below WACC Cost of Capital"
+    ],
+    "options_hi": [
+      "केवल जब NPV < 0 हो",
+      "पेबैक 10 वर्ष से अधिक हो",
+      "जब भी NPV >= 0 हो (नकद अंतर्वाह का वर्तमान मूल्य प्रारंभिक लागत से अधिक या बराबर हो)",
+      "जब IRR < WACC हो"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Positive NPV directly adds net wealth to shareholders above the required Cost of Capital hurdle.",
+    "explanation_hi": "धनात्मक NPV का अर्थ है कि परियोजना पूंजी की लागत पूरी करने के बाद भी शेयरधारकों की संपत्ति में शुद्ध वृद्धि करेगी।",
+    "shortcut_en": "Positive NPV directly adds net wealth to shareholders above the required Cost of Capital hurdle.",
+    "shortcut_hi": "धनात्मक NPV का अर्थ है कि परियोजना पूंजी की लागत पूरी करने के बाद भी शेयरधारकों की संपत्ति में शुद्ध वृद्धि करेगी।",
+    "formula_text": "Accept if NPV > 0 (equiv IRR > WACC)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — Project Management",
+    "topic_name": "PERT vs CPM Probabilistic",
+    "difficulty": "easy",
+    "question_en": "How do PERT (Program Evaluation & Review Technique) and CPM (Critical Path Method) differ regarding activity duration estimates?",
+    "question_hi": "गतिविधि समय अनुमानों के संबंध में PERT और CPM किस प्रकार भिन्न हैं?",
+    "options_en": [
+      "CPM uses 3 probabilistic times while PERT uses deterministic single time",
+      "PERT is probabilistic (uses 3 time estimates: Optimistic, Most Likely, Pessimistic for uncertain R&D); CPM is deterministic (single known time estimate)",
+      "Both ignore project dependencies completely",
+      "PERT is strictly for routine daily bricklaying without uncertainty"
+    ],
+    "options_hi": [
+      "CPM में 3 समय अनुमान हैं",
+      "PERT संभाव्य (तीन समय अनुमान: आशावादी, सर्वाधिक संभावित, निराशावादी — अनिश्चित R&D हेतु) है; CPM नियतात्मक (एकल निश्चित समय) है",
+      "दोनों निर्भरता अनदेखी करते हैं",
+      "PERT अनिश्चितता रहित है"
+    ],
+    "correct_option": 1,
+    "explanation_en": "PERT calculates Expected Time t_e = (t_o + 4 t_m + t_p) / 6; CPM adds time-cost crashing tradeoffs.",
+    "explanation_hi": "PERT अनिश्चित अनुसंधान परियोजनाओं हेतु तीन समय अनुमान लेकर t_e = (t_o + 4 t_m + t_p)/6 निकालता है, जबकि CPM ज्ञात समय वाली परियोजनाओं हेतु है।",
+    "shortcut_en": "PERT calculates Expected Time t_e = (t_o + 4 t_m + t_p) / 6; CPM adds time-cost crashing tradeoffs.",
+    "shortcut_hi": "PERT अनिश्चित अनुसंधान परियोजनाओं हेतु तीन समय अनुमान लेकर t_e = (t_o + 4 t_m + t_p)/6 निकालता है, जबकि CPM ज्ञात समय वाली परियोजनाओं हेतु ह",
+    "formula_text": "PERT = Probabilistic (3 estimates, R&D) | CPM = Deterministic",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — Project Management",
+    "topic_name": "Gantt Chart Purpose",
+    "difficulty": "easy",
+    "question_en": "What does a Gantt Chart visually display in Project Management?",
+    "question_hi": "परियोजना प्रबंधन में गैंट चार्ट (Gantt Chart) दृश्य रूप से क्या प्रदर्शित करता है?",
+    "options_en": [
+      "Stock market candlestick prices",
+      "Company statutory balance sheet ratios",
+      "Customer satisfaction NPS histograms",
+      "Horizontal timeline bars showing task start/end dates, durations, overlaps, and progress milestones"
+    ],
+    "options_hi": [
+      "शेयर बाजार मूल्य",
+      "बैलेंस शीट अनुपात",
+      "ग्राहक NPS हिस्टोग्राम",
+      "क्षैतिज समयरेखा बार के रूप में कार्यों की प्रारंभ/समाप्ति तिथियाँ, अवधि और प्रगति"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Developed by Henry Gantt, horizontal bar charts remain ubiquitous in scheduling.",
+    "explanation_hi": "हेनरी गैंट द्वारा विकसित गैंट चार्ट समयरेखा पर कार्य अवधि व समानांतर अनुसूची दिखाने वाला मानक क्षैतिज बार चार्ट है।",
+    "shortcut_en": "Developed by Henry Gantt, horizontal bar charts remain ubiquitous in scheduling.",
+    "shortcut_hi": "हेनरी गैंट द्वारा विकसित गैंट चार्ट समयरेखा पर कार्य अवधि व समानांतर अनुसूची दिखाने वाला मानक क्षैतिज बार चार्ट है।",
+    "formula_text": "Gantt Chart = Horizontal timeline bars for schedule tracking",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — Business Environment",
+    "topic_name": "SWOT Analysis Components",
+    "difficulty": "easy",
+    "question_en": "In Strategic Management SWOT Analysis, which two dimensions analyze INTERNAL company factors vs EXTERNAL environment factors?",
+    "question_hi": "रणनीतिक प्रबंधन के SWOT विश्लेषण में कौन-से दो घटक कंपनी के आंतरिक कारकों बनाम बाह्य वातावरण कारकों का विश्लेषण करते हैं?",
+    "options_en": [
+      "Internal = Strengths & Weaknesses; External = Opportunities & Threats",
+      "Internal = Opportunities & Threats; External = Strengths & Weaknesses",
+      "Internal = Political & Legal; External = Cash & Inventory",
+      "All four analyze strictly internal HR factors"
+    ],
+    "options_hi": [
+      "आंतरिक = शक्तियाँ व कमजोरियाँ (Strengths & Weaknesses); बाह्य = अवसर व खतरे (Opportunities & Threats)",
+      "आंतरिक अवसर-खतरे",
+      "राजनीतिक-कानूनी",
+      "सभी आंतरिक HR"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Management can directly reshape internal S/W, while adapting strategy to exploit external O and defend against external T.",
+    "explanation_hi": "शक्तियाँ व कमजोरियाँ (S, W) संगठन के आंतरिक नियंत्रण में होती हैं जबकि अवसर व खतरे (O, T) बाह्य बाजार वातावरण से आते हैं।",
+    "shortcut_en": "Management can directly reshape internal S/W, while adapting strategy to exploit external O and defend against external T.",
+    "shortcut_hi": "शक्तियाँ व कमजोरियाँ (S, W) संगठन के आंतरिक नियंत्रण में होती हैं जबकि अवसर व खतरे (O, T) बाह्य बाजार वातावरण से आते हैं।",
+    "formula_text": "SWOT: Internal (S, W) | External (O, T)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — Business Environment",
+    "topic_name": "PESTLE Macro Analysis",
+    "difficulty": "easy",
+    "question_en": "What six macro-environmental forces does the acronym PESTLE stand for?",
+    "question_hi": "वृहद व्यावसायिक वातावरण विश्लेषण में संक्षिप्त रूप PESTLE किन छह शक्तियों का प्रतीक है?",
+    "options_en": [
+      "Product, Equity, Sales, Tax, Labour, Export",
+      "Political, Economic, Social, Technological, Legal, and Environmental",
+      "Planning, Execution, Staffing, Training, Leadership, Evaluation",
+      "Price, Elasticity, Supply, Trade, Logistics, Energy"
+    ],
+    "options_hi": [
+      "उत्पाद, इक्विटी, बिक्री...",
+      "राजनीतिक, आर्थिक, सामाजिक, तकनीकी, विधिक (Legal) और पर्यावरणीय",
+      "नियोजन, निष्पादन...",
+      "मूल्य, लोच, आपूर्ति..."
+    ],
+    "correct_option": 1,
+    "explanation_en": "PESTLE scans macro uncontrollable forces external to the firm.",
+    "explanation_hi": "PESTLE किसी उद्योग पर प्रभाव डालने वाले छह बाह्य अनियंत्रित वृहद कारकों का विश्लेषण ढांचा है।",
+    "shortcut_en": "PESTLE scans macro uncontrollable forces external to the firm.",
+    "shortcut_hi": "PESTLE किसी उद्योग पर प्रभाव डालने वाले छह बाह्य अनियंत्रित वृहद कारकों का विश्लेषण ढांचा है।",
+    "formula_text": "PESTLE = Political, Economic, Social, Tech, Legal, Env",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — E-Commerce",
+    "topic_name": "B2B vs B2C vs C2C Models",
+    "difficulty": "easy",
+    "question_en": "Which E-Commerce business model describes an online marketplace (such as OLX or eBay auctions) where individual consumers sell directly to other consumers?",
+    "question_hi": "कौन-सा ई-कॉमर्स मॉडल OLX या eBay जैसे ऑनलाइन बाज़ार को दर्शाता है जहाँ व्यक्तिगत उपभोक्ता सीधे अन्य उपभोक्ताओं को सामान बेचते हैं?",
+    "options_en": [
+      "B2B (Business-to-Business)",
+      "B2G (Business-to-Government)",
+      "G2C (Government-to-Citizen)",
+      "C2C (Consumer-to-Consumer)"
+    ],
+    "options_hi": [
+      "B2B",
+      "B2G",
+      "G2C",
+      "C2C (उपभोक्ता-से-उपभोक्ता)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Amazon/Flipkart retail = B2C; IndiaMART/Alibaba wholesale = B2B; OLX/Quikr = C2C; GeM portal = B2G/G2B.",
+    "explanation_hi": "व्यक्तिगत उपयोगकर्ताओं के बीच सीधी खरीद-बिक्री (जैसे OLX) C2C मॉडल कहलाती है।",
+    "shortcut_en": "Amazon/Flipkart retail = B2C; IndiaMART/Alibaba wholesale = B2B; OLX/Quikr = C2C; GeM portal = B2G/G2B.",
+    "shortcut_hi": "व्यक्तिगत उपयोगकर्ताओं के बीच सीधी खरीद-बिक्री (जैसे OLX) C2C मॉडल कहलाती है।",
+    "formula_text": "OLX = C2C | IndiaMART = B2B | Amazon Retail = B2C",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — E-Commerce",
+    "topic_name": "Digital Marketing SEO vs SEM",
+    "difficulty": "easy",
+    "question_en": "How does SEO (Search Engine Optimization) differ from SEM / PPC (Paid Search Advertising)?",
+    "question_hi": "डिजिटल मार्केटिंग में SEO (सर्च इंजन ऑप्टिमाइजेशन) SEM / PPC (पेड सर्च विज्ञापन) से किस प्रकार भिन्न है?",
+    "options_en": [
+      "SEO earns FREE organic search rankings via content/technical optimization over time; SEM/PPC pays per click/impression for immediate sponsored ad placement",
+      "SEO pays Google per click while SEM is always free",
+      "SEM alters webpage HTML speed while SEO buys billboards",
+      "Both require paying per search impression"
+    ],
+    "options_hi": [
+      "SEO सामग्री व तकनीकी सुधार से निःशुल्क ऑर्गेनिक रैंकिंग दिलाता है; SEM/PPC तुरंत प्रायोजित विज्ञापन स्थान के लिए प्रति क्लिक भुगतान करता है",
+      "SEO में प्रति क्लिक भुगतान",
+      "SEM बिलबोर्ड खरीदता है",
+      "दोनों पेड हैं"
+    ],
+    "correct_option": 0,
+    "explanation_en": "SEO builds compounding long-term organic authority; PPC delivers instant testable top-of-page visibility.",
+    "explanation_hi": "SEO दीर्घकालिक निःशुल्क ऑर्गेनिक ट्रैफिक बनाता है जबकि PPC/SEM भुगतान कर तुरंत शीर्ष प्रायोजित परिणाम दिखाता है।",
+    "shortcut_en": "SEO builds compounding long-term organic authority; PPC delivers instant testable top-of-page visibility.",
+    "shortcut_hi": "SEO दीर्घकालिक निःशुल्क ऑर्गेनिक ट्रैफिक बनाता है जबकि PPC/SEM भुगतान कर तुरंत शीर्ष प्रायोजित परिणाम दिखाता है।",
+    "formula_text": "SEO = Organic free traffic | SEM/PPC = Paid sponsored ads",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — Corporate Governance",
+    "topic_name": "CSR Mandatory Threshold Sec 135",
+    "difficulty": "easy",
+    "question_en": "Under Section 135 of the Indian Companies Act, 2013, what minimum percentage of Average Net Profits of the preceding 3 financial years must qualifying large companies spend annually on CSR (Corporate Social Responsibility)?",
+    "question_hi": "भारतीय कंपनी अधिनियम 2013 की धारा 135 के अंतर्गत पात्र बड़ी कंपनियों को पिछले 3 वित्तीय वर्षों के औसत शुद्ध लाभ का कम से कम कितना प्रतिशत प्रति वर्ष CSR पर खर्च करना अनिवार्य है?",
+    "options_en": [
+      "At least 1%",
+      "At least 2%",
+      "At least 5%",
+      "At least 10%"
+    ],
+    "options_hi": [
+      "कम से कम 1%",
+      "कम से कम 2%",
+      "कम से कम 5%",
+      "कम से कम 10%"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Applies if Net Worth >= Rs. 500 Cr OR Turnover >= Rs. 1,000 Cr OR Net Profit >= Rs. 5 Cr in preceding FY (India pioneered mandatory statutory CSR in 2013!).",
+    "explanation_hi": "धारा 135 (Net Worth >= 500 Cr, या Turnover >= 1000 Cr, या Net Profit >= 5 Cr) वाली कंपनियों को 3 साल के औसत लाभ का कम से कम 2% CSR पर व्यय करना होता है।",
+    "shortcut_en": "Applies if Net Worth >= Rs. 500 Cr OR Turnover >= Rs. 1,000 Cr OR Net Profit >= Rs. 5 Cr in preceding FY (India pioneered mandatory statutor",
+    "shortcut_hi": "धारा 135 (Net Worth >= 500 Cr, या Turnover >= 1000 Cr, या Net Profit >= 5 Cr) वाली कंपनियों को 3 साल के औसत लाभ का कम से कम 2% CSR पर व्यय क",
+    "formula_text": "CSR Sec 135 = >= 2% of 3-yr avg net profit",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — Corporate Governance",
+    "topic_name": "Whistleblower Vigil Mechanism",
+    "difficulty": "easy",
+    "question_en": "Under Section 177(9) of the Companies Act, 2013 and SEBI LODR norms, what is the primary purpose of a Vigil Mechanism (Whistleblower Policy)?",
+    "question_hi": "कंपनी अधिनियम 2013 की धारा 177(9) व SEBI नियमों के अंतर्गत सतर्कता तंत्र (Whistleblower Policy) का मुख्य उद्देश्य क्या है?",
+    "options_en": [
+      "Publicly shame junior interns for minor typos",
+      "Monitor private personal social media chats",
+      "Provide a safe, protected, confidential channel for directors and employees to report genuine unethical conduct, fraud, or policy violations without retaliation",
+      "Replace statutory financial audits"
+    ],
+    "options_hi": [
+      "जूनियर को शर्मिंदा करना",
+      "निजी चैट पढ़ना",
+      "निदेशकों व कर्मचारियों को बिना प्रतिशोध के अनैतिक आचरण, धोखाधड़ी या उल्लंघन की गोपनीय शिकायत करने हेतु सुरक्षित मंच प्रदान करना",
+      "ऑडिट हटाना"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Requires direct access to the Chairperson of the Audit Committee in exceptional cases.",
+    "explanation_hi": "व्हिस्लब्लोअर नीति कर्मचारियों को प्रतिशोध से बचाते हुए सीधे ऑडिट समिति अध्यक्ष तक अनियमितता की रिपोर्ट करने का अधिकार देती है।",
+    "shortcut_en": "Requires direct access to the Chairperson of the Audit Committee in exceptional cases.",
+    "shortcut_hi": "व्हिस्लब्लोअर नीति कर्मचारियों को प्रतिशोध से बचाते हुए सीधे ऑडिट समिति अध्यक्ष तक अनियमितता की रिपोर्ट करने का अधिकार देती है।",
+    "formula_text": "Whistleblower Policy -> Safe reporting of fraud/ethics breaches",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — Financial Management",
+    "topic_name": "Working Capital Gross vs Net",
+    "difficulty": "easy",
+    "question_en": "What is the standard formula for Net Working Capital (NWC) of a business?",
+    "question_hi": "किसी व्यवसाय की शुद्ध कार्यशील पूंजी (Net Working Capital - NWC) का मानक सूत्र क्या है?",
+    "options_en": [
+      "Total Assets plus Total Debt",
+      "Fixed Assets minus Long-Term Equity",
+      "Current Assets plus Current Liabilities (Gross Working Capital)",
+      "Current Assets minus Current Liabilities (CA - CL)"
+    ],
+    "options_hi": [
+      "कुल संपत्ति + ऋण",
+      "स्थायी संपत्ति - पूंजी",
+      "CA + CL",
+      "चालू संपत्तियाँ ऋण चालू दायित्व (CA - CL)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Gross Working Capital = Total Current Assets; Net Working Capital = CA - CL.",
+    "explanation_hi": "सकल कार्यशील पूंजी कुल चालू संपत्तियाँ होती हैं, जबकि शुद्ध कार्यशील पूंजी NWC = चालू संपत्तियाँ - चालू दायित्व होती है।",
+    "shortcut_en": "Gross Working Capital = Total Current Assets; Net Working Capital = CA - CL.",
+    "shortcut_hi": "सकल कार्यशील पूंजी कुल चालू संपत्तियाँ होती हैं, जबकि शुद्ध कार्यशील पूंजी NWC = चालू संपत्तियाँ - चालू दायित्व होती है।",
+    "formula_text": "Gross WC = CA | Net WC = CA - CL",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — Business Environment",
+    "topic_name": "FEMA 1999 vs FERA 1973",
+    "difficulty": "easy",
+    "question_en": "Which 1999 statute replaced the stringent criminal FERA (1973) in India to facilitate external trade and orderly development of the foreign exchange market?",
+    "question_hi": "विदेशी व्यापार को सुगम बनाने और विदेशी मुद्रा बाजार के व्यवस्थित विकास हेतु 1999 में किस अधिनियम ने कठोर आपराधिक FERA (1973) का स्थान लिया?",
+    "options_en": [
+      "SEBI Act, 1992",
+      "FEMA (Foreign Exchange Management Act, 1999)",
+      "MRTP Act, 1969",
+      "RERA Act, 2016"
+    ],
+    "options_hi": [
+      "सेबी अधिनियम 1992",
+      "फेमा (विदेशी मुद्रा प्रबंधन अधिनियम — FEMA, 1999)",
+      "एमआरटीपी 1969",
+      "रेरा 2016"
+    ],
+    "correct_option": 1,
+    "explanation_en": "FERA treated forex violations as criminal offenses (\"presumed guilty\"); FEMA treats violations as civil offenses focused on management.",
+    "explanation_hi": "FERA में उल्लंघन आपराधिक था; FEMA (1999) ने इसे दीवानी (Civil) प्रबंधन कानून बना दिया।",
+    "shortcut_en": "FERA treated forex violations as criminal offenses (\"presumed guilty\"); FEMA treats violations as civil offenses focused on management.",
+    "shortcut_hi": "FERA में उल्लंघन आपराधिक था; FEMA (1999) ने इसे दीवानी (Civil) प्रबंधन कानून बना दिया।",
+    "formula_text": "FERA (1973 criminal) -> FEMA (1999 civil management)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — E-Commerce",
+    "topic_name": "SSL/TLS Padlock & Digital Cert",
+    "difficulty": "easy",
+    "question_en": "When shopping on an e-commerce site showing \"https://\" with a TLS padlock, what does the server SSL/TLS Digital Certificate (issued by a trusted CA) confirm?",
+    "question_hi": "\"https://\" और TLS पैडलॉक दिखाने वाली ई-कॉमर्स साइट पर विश्वसनीय CA द्वारा जारी SSL/TLS डिजिटल प्रमाणपत्र क्या पुष्टि करता है?",
+    "options_en": [
+      "Verified authenticity of the merchant domain identity AND encrypted confidential communication in transit",
+      "That every item sold is 100% free of manufacturing defects",
+      "That the user bank balance is unlimited",
+      "That no local browser cookies exist"
+    ],
+    "options_hi": [
+      "व्यापारी के डोमेन की सत्यापित पहचान और ट्रांजिट के दौरान एन्क्रिप्टेड गोपनीय संचार की पुष्टि",
+      "उत्पाद दोषमुक्त है",
+      "बैंक बैलेंस असीमित है",
+      "कुकी नहीं है"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Certificate Authorities (CAs) cryptographically verify domain ownership and bind the server public key for TLS encryption.",
+    "explanation_hi": "डिजिटल प्रमाणपत्र सुनिश्चित करता है कि आप असली वेबसाइट से जुड़े हैं और आपके कार्ड/पासवर्ड डेटा का संचरण एन्क्रिप्टेड है।",
+    "shortcut_en": "Certificate Authorities (CAs) cryptographically verify domain ownership and bind the server public key for TLS encryption.",
+    "shortcut_hi": "डिजिटल प्रमाणपत्र सुनिश्चित करता है कि आप असली वेबसाइट से जुड़े हैं और आपके कार्ड/पासवर्ड डेटा का संचरण एन्क्रिप्टेड है।",
+    "formula_text": "HTTPS/TLS = CA-verified identity + Encrypted transit",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — Entrepreneurship",
+    "topic_name": "Angel Investor vs Venture Capital",
+    "difficulty": "easy",
+    "question_en": "How does an Angel Investor typically differ from a formal Venture Capital (VC) Fund?",
+    "question_hi": "एक एंजेल निवेशक (Angel Investor) औपचारिक वेंचर कैपिटल (VC) फंड से सामान्यतः किस प्रकार भिन्न होता है?",
+    "options_en": [
+      "VCs never take equity shares in startups",
+      "Angels lend strictly at 24% monthly bank overdraft",
+      "VCs only fund pre-revenue school projects below Rs. 50,000",
+      "An Angel invests their OWN personal wealth at very early seed/idea stage; a VC invests pooled institutional LP money at higher amounts during growth/scale stages"
+    ],
+    "options_hi": [
+      "VC इक्विटी नहीं लेते",
+      "एंजेल बैंक ओवरड्राफ्ट देते हैं",
+      "केवल 50k से कम",
+      "एंजेल निवेशक बिल्कुल शुरुआती विचार चरण में अपना स्वयं का निजी धन निवेश करता है; VC वृद्धि चरण में संस्थागत निवेशकों का एकत्रित कोष बड़ी मात्रा में लगाता है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Funding ladder: Bootstrapping -> Friends/Family -> Angel Investors/Seed -> Venture Capital (Series A/B/C) -> Private Equity / IPO.",
+    "explanation_hi": "एंजेल निवेशक शुरुआती सीड स्तर पर निजी पूंजी व मेंटरशिप देते हैं जबकि VC संस्थागत फंड से विस्तार चरण में बड़ा निवेश करते हैं।",
+    "shortcut_en": "Funding ladder: Bootstrapping -> Friends/Family -> Angel Investors/Seed -> Venture Capital (Series A/B/C) -> Private Equity / IPO.",
+    "shortcut_hi": "एंजेल निवेशक शुरुआती सीड स्तर पर निजी पूंजी व मेंटरशिप देते हैं जबकि VC संस्थागत फंड से विस्तार चरण में बड़ा निवेश करते हैं।",
+    "formula_text": "Angel = Personal money (Seed) | VC = Pooled institutional fund (Growth)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — Financial Management",
+    "topic_name": "Operating & Financial Leverage",
+    "difficulty": "moderate",
+    "question_en": "A company has Sales = Rs. 10,00,000, Variable Cost = Rs. 4,00,000 (Contribution = Rs. 6,00,000), Fixed Operating Cost = Rs. 2,00,000 (EBIT = Rs. 4,00,000), and Interest Expense = Rs. 1,00,000 (EBT = Rs. 3,00,000). Calculate DOL, DFL, and Combined Leverage (DCL).",
+    "question_hi": "एक कंपनी में: अंशदान (Contribution) = ₹6,00,000, EBIT = ₹4,00,000 और EBT = ₹3,00,000 है। संचालन लीवरेज (DOL), वित्तीय लीवरेज (DFL) तथा संयुक्त लीवरेज (DCL) ज्ञात कीजिए।",
+    "options_en": [
+      "DOL = 2.00, DFL = 1.50, DCL = 3.00",
+      "DOL = 1.33, DFL = 1.50, DCL = 2.00",
+      "DOL = 1.50, DFL = 1.33, DCL = 2.00",
+      "DOL = 0.67, DFL = 0.75, DCL = 0.50"
+    ],
+    "options_hi": [
+      "2.00, 1.50, 3.00",
+      "1.33, 1.50, 2.00",
+      "DOL = 1.50, DFL = 1.33, DCL = 2.00",
+      "0.67, 0.75, 0.50"
+    ],
+    "correct_option": 2,
+    "explanation_en": "DOL = Contribution / EBIT = 6L / 4L = 1.50. DFL = EBIT / EBT = 4L / 3L = 1.33. DCL = DOL * DFL = Contribution / EBT = 6L / 3L = 2.00 (1% sales rise -> 2% EPS rise!).",
+    "explanation_hi": "DOL = अंशदान/EBIT = 6/4 = 1.50। DFL = EBIT/EBT = 4/3 = 1.33। DCL = अंशदान/EBT = 6/3 = 2.00।",
+    "shortcut_en": "DOL = Contribution / EBIT = 6L / 4L = 1.50. DFL = EBIT / EBT = 4L / 3L = 1.33. DCL = DOL * DFL = Contribution / EBT = 6L / 3L = 2.00 (1% sal",
+    "shortcut_hi": "DOL = अंशदान/EBIT = 6/4 = 1.50। DFL = EBIT/EBT = 4/3 = 1.33। DCL = अंशदान/EBT = 6/3 = 2.00।",
+    "formula_text": "DOL=Contrib/EBIT | DFL=EBIT/EBT | DCL=Contrib/EBT",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — Financial Management",
+    "topic_name": "WACC Weighted Cost of Capital",
+    "difficulty": "moderate",
+    "question_en": "A firm capital structure consists of 60% Equity (after-tax cost K_e = 15%) and 40% Debt (after-tax cost K_d = 7.5%). Compute its Weighted Average Cost of Capital (WACC).",
+    "question_hi": "एक फर्म की पूंजी संरचना में 60% समता (लागत K_e = 15%) और 40% ऋण (कर-पश्चात लागत K_d = 7.5%) है। इसकी भारित औसत पूंजी लागत (WACC) ज्ञात कीजिए।",
+    "options_en": [
+      "12.0%",
+      "11.25%",
+      "10.50%",
+      "13.50%"
+    ],
+    "options_hi": [
+      "12.0%",
+      "11.25%",
+      "10.50%",
+      "13.50%"
+    ],
+    "correct_option": 0,
+    "explanation_en": "WACC = w_e * K_e + w_d * K_d = 0.60 * 15% + 0.40 * 7.5% = 9.0% + 3.0% = 12.0%.",
+    "explanation_hi": "WACC = 0.60 * 15% + 0.40 * 7.5% = 9.0% + 3.0% = 12.0%।",
+    "shortcut_en": "WACC = w_e * K_e + w_d * K_d = 0.60 * 15% + 0.40 * 7.5% = 9.0% + 3.0% = 12.0%.",
+    "shortcut_hi": "WACC = 0.60 * 15% + 0.40 * 7.5% = 9.0% + 3.0% = 12.0%।",
+    "formula_text": "WACC = sum(w_i * k_i)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — Financial Management",
+    "topic_name": "CAPM Expected Equity Return",
+    "difficulty": "moderate",
+    "question_en": "If the Risk-Free Rate R_f = 6%, Market Portfolio Expected Return E(R_m) = 14%, and a stock Beta = 1.25, compute its Cost of Equity K_e using CAPM.",
+    "question_hi": "यदि जोखिम-मुक्त दर R_f = 6%, बाजार प्रतिफल E(R_m) = 14% और किसी शेयर का बीटा = 1.25 है, तो CAPM मॉडल से समता की लागत K_e ज्ञात कीजिए।",
+    "options_en": [
+      "17.5%",
+      "16.0%",
+      "14.0%",
+      "23.5%"
+    ],
+    "options_hi": [
+      "17.5%",
+      "16.0%",
+      "14.0%",
+      "23.5%"
+    ],
+    "correct_option": 1,
+    "explanation_en": "CAPM: K_e = R_f + Beta * (R_m - R_f) = 6% + 1.25 * (14% - 6%) = 6% + 1.25 * 8% = 6% + 10% = 16.0%.",
+    "explanation_hi": "CAPM सूत्र: K_e = R_f + Beta * (R_m - R_f) = 6% + 1.25 * (14% - 6%) = 6% + 10% = 16.0%।",
+    "shortcut_en": "CAPM: K_e = R_f + Beta * (R_m - R_f) = 6% + 1.25 * (14% - 6%) = 6% + 1.25 * 8% = 6% + 10% = 16.0%.",
+    "shortcut_hi": "CAPM सूत्र: K_e = R_f + Beta * (R_m - R_f) = 6% + 1.25 * (14% - 6%) = 6% + 10% = 16.0%।",
+    "formula_text": "CAPM: Ke = Rf + Beta*(Rm - Rf)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — Financial Management",
+    "topic_name": "Dividend Models Gordon & Walter",
+    "difficulty": "moderate",
+    "question_en": "Under James E. Walter Dividend Relevance Model (P = [D + (r/k)(E - D)] / k), if a Growth Firm has Return on Investment r = 18% > Cost of Capital k = 12%, what is the optimum Dividend Payout Ratio?",
+    "question_hi": "जेम्स ई. वाल्टर लाभांश मॉडल के अनुसार यदि किसी विकासशील फर्म का निवेश प्रतिफल r = 18% > पूंजी लागत k = 12% है, तो इष्टतम लाभांश भुगतान अनुपात (Optimum Payout Ratio) क्या होना चाहिए?",
+    "options_en": [
+      "100% payout (distribute all earnings immediately)",
+      "0% payout (retain 100% of earnings to reinvest at superior r > k)",
+      "50% payout mandatory",
+      "Dividend policy never affects share price under Walter"
+    ],
+    "options_hi": [
+      "100% भुगतान",
+      "0% भुगतान (संपूर्ण 100% आय को 18% पर पुनर्निवेश हेतु रोकें)",
+      "50% अनिवार्य",
+      "कोई प्रभाव नहीं"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Walter Model: r > k (Growth) -> 0% payout; r < k (Declining) -> 100% payout; r = k (Normal) -> payout irrelevant (matches Modigliani-Miller irrelevance intuition!).",
+    "explanation_hi": "वाल्टर मॉडल: r > k होने पर 0% भुगतान (100% प्रतिधारण); r < k होने पर 100% लाभांश वितरण करना शेयर मूल्य अधिकतम करता है।",
+    "shortcut_en": "Walter Model: r > k (Growth) -> 0% payout; r < k (Declining) -> 100% payout; r = k (Normal) -> payout irrelevant (matches Modigliani-Miller ",
+    "shortcut_hi": "वाल्टर मॉडल: r > k होने पर 0% भुगतान (100% प्रतिधारण); r < k होने पर 100% लाभांश वितरण करना शेयर मूल्य अधिकतम करता है।",
+    "formula_text": "Walter: r > k => 0% payout | r < k => 100% payout",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — Financial Management",
+    "topic_name": "Operating Cycle Working Capital",
+    "difficulty": "moderate",
+    "question_en": "A trading/manufacturing firm has Raw Material storage = 30 days, WIP period = 15 days, Finished Goods period = 25 days, Debtors collection = 40 days, and Creditors payment deferral = 35 days. Calculate the Net Cash Conversion (Operating) Cycle.",
+    "question_hi": "एक फर्म की कच्चा माल अवधि = 30 दिन, WIP = 15 दिन, निर्मित माल = 25 दिन, देनदार वसूली = 40 दिन और लेनदार भुगतान अवधि = 35 दिन है। शुद्ध नकद रूपांतरण (संचालन) चक्र ज्ञात कीजिए।",
+    "options_en": [
+      "110 days (Gross Operating Cycle)",
+      "145 days",
+      "65 days",
+      "75 days"
+    ],
+    "options_hi": [
+      "110 दिन (सकल चक्र)",
+      "145 दिन",
+      "65 दिन",
+      "75 दिन"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Gross Operating Cycle = 30 + 15 + 25 + 40 = 110 days. Net Cash Cycle = Gross Cycle - Payable Deferral = 110 - 35 = 75 days.",
+    "explanation_hi": "सकल संचालन चक्र = 30+15+25+40 = 110 दिन। शुद्ध नकद चक्र = 110 - 35 (लेनदार अवधि) = 75 दिन।",
+    "shortcut_en": "Gross Operating Cycle = 30 + 15 + 25 + 40 = 110 days. Net Cash Cycle = Gross Cycle - Payable Deferral = 110 - 35 = 75 days.",
+    "shortcut_hi": "सकल संचालन चक्र = 30+15+25+40 = 110 दिन। शुद्ध नकद चक्र = 110 - 35 (लेनदार अवधि) = 75 दिन।",
+    "formula_text": "Cash Cycle = DIO(RM+WIP+FG) + DSO - DPO",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — Financial Management",
+    "topic_name": "Modigliani-Miller MM Theorem",
+    "difficulty": "moderate",
+    "question_en": "In a frictionless ideal capital market (zero taxes, zero bankruptcy costs, symmetric info), what does Modigliani-Miller Proposition I assert about capital structure?",
+    "question_hi": "कर-रहित और घर्षण-रहित आदर्श पूंजी बाजार में मोदीग्लियानी-मिलर प्रस्ताव-I (MM Proposition I) पूंजी संरचना के बारे में क्या कहता है?",
+    "options_en": [
+      "Total market value of a firm is completely INDEPENDENT of its Debt-to-Equity leverage ratio (determined solely by earning power and asset risk)",
+      "Higher debt always increases firm value exponentially even with zero tax shield",
+      "100% equity firms always go bankrupt",
+      "MM Proposition I applies only when corporate tax rate is 50%"
+    ],
+    "options_hi": [
+      "फर्म का कुल बाजार मूल्य उसके ऋण-समता अनुपात से पूर्णतः स्वतंत्र होता है (केवल अर्जन क्षमता व संपत्ति जोखिम पर निर्भर)",
+      "ऋण सदैव मूल्य बढ़ाता है",
+      "100% समता दिवालिया",
+      "50% कर पर लागू"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Once Corporate Tax Interest Shield is added (MM 1963), V_levered = V_unlevered + (Tax Rate * Debt), until Financial Distress costs offset it (Trade-off Theory).",
+    "explanation_hi": "कर-रहित MM प्रमेय में ऋण-समता अनुपात से फर्म का मूल्य नहीं बदलता; बाद में कॉर्पोरेट कर छूट व दिवालियापन लागत जोड़कर ट्रेड-ऑफ सिद्धांत बना।",
+    "shortcut_en": "Once Corporate Tax Interest Shield is added (MM 1963), V_levered = V_unlevered + (Tax Rate * Debt), until Financial Distress costs offset it",
+    "shortcut_hi": "कर-रहित MM प्रमेय में ऋण-समता अनुपात से फर्म का मूल्य नहीं बदलता; बाद में कॉर्पोरेट कर छूट व दिवालियापन लागत जोड़कर ट्रेड-ऑफ सिद्धांत बना।",
+    "formula_text": "MM No-Tax: V_L = V_U | MM With-Tax: V_L = V_U + t_c * D",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — Operations & Project Mgmt",
+    "topic_name": "Critical Path & Total Float",
+    "difficulty": "moderate",
+    "question_en": "In a CPM project network, what defines the Critical Path, and what is the Total Float (Slack) of every activity lying on it?",
+    "question_hi": "CPM परियोजना नेटवर्क में क्रिटिकल पाथ (Critical Path) क्या दर्शाता है, और उस पर स्थित प्रत्येक गतिविधि का कुल फ्लोट (Total Float/Slack) कितना होता है?",
+    "options_en": [
+      "Shortest-duration path; activities have maximum slack",
+      "Path with fewest nodes regardless of durations",
+      "Longest-duration path from start to finish determining minimum project completion time; activities on it have ZERO Total Float (Slack = 0)",
+      "Every critical activity can be delayed 5 days without delaying finish"
+    ],
+    "options_hi": [
+      "सबसे छोटा पथ",
+      "सबसे कम नोड पथ",
+      "प्रारंभ से अंत तक का सबसे लंबा समय पथ जो न्यूनतम परियोजना पूर्णता अवधि तय करता है; इसकी गतिविधियों का कुल फ्लोट शून्य (0) होता है",
+      "5 दिन देरी संभव"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Any delay on ANY Critical Path activity delays the entire project one-for-one (Total Float = LS - ES = LF - EF = 0).",
+    "explanation_hi": "क्रिटिकल पाथ नेटवर्क का सबसे लंबा पथ है; इस पर किसी भी गतिविधि में 1 दिन की देरी पूरे प्रोजेक्ट को 1 दिन विलंबित कर देगी (स्लैक = 0)।",
+    "shortcut_en": "Any delay on ANY Critical Path activity delays the entire project one-for-one (Total Float = LS - ES = LF - EF = 0).",
+    "shortcut_hi": "क्रिटिकल पाथ नेटवर्क का सबसे लंबा पथ है; इस पर किसी भी गतिविधि में 1 दिन की देरी पूरे प्रोजेक्ट को 1 दिन विलंबित कर देगी (स्लैक = 0)।",
+    "formula_text": "Critical Path = Longest path | Float = 0",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — Operations & Project Mgmt",
+    "topic_name": "CPM Project Crashing Rule",
+    "difficulty": "moderate",
+    "question_en": "When reducing total project duration (\"Crashing\") in CPM, which activity should be crashed first at each step?",
+    "question_hi": "CPM में कुल परियोजना अवधि कम करने (\"Crashing\") के समय प्रत्येक चरण में सबसे पहले किस गतिविधि को क्रैश किया जाना चाहिए?",
+    "options_en": [
+      "Any non-critical activity with large slack",
+      "The Critical Path activity with the LOWEST Crash Cost Slope (extra cost per day saved)",
+      "The Critical Path activity with the highest crash cost",
+      "Always the very first node in alphabetical order"
+    ],
+    "options_hi": [
+      "गैर-क्रिटिकल गतिविधि",
+      "क्रिटिकल पाथ पर स्थित वह गतिविधि जिसकी क्रैश लागत ढलान (प्रति दिन बचत की अतिरिक्त लागत) सबसे कम हो",
+      "सर्वाधिक लागत वाली गतिविधि",
+      "अक्षर क्रम वाली"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Crashing a non-critical activity wastes money without shortening project duration; always pick the cheapest slope on all active critical paths.",
+    "explanation_hi": "केवल क्रिटिकल पाथ की गतिविधियों को क्रैश करने से ही प्रोजेक्ट अवधि घटती है, अतः हमेशा सबसे कम प्रति-दिन क्रैश लागत वाली क्रिटिकल गतिविधि चुनते हैं।",
+    "shortcut_en": "Crashing a non-critical activity wastes money without shortening project duration; always pick the cheapest slope on all active critical pat",
+    "shortcut_hi": "केवल क्रिटिकल पाथ की गतिविधियों को क्रैश करने से ही प्रोजेक्ट अवधि घटती है, अतः हमेशा सबसे कम प्रति-दिन क्रैश लागत वाली क्रिटिकल गतिविधि चुन",
+    "formula_text": "Crash cheapest-slope activity on Critical Path(s)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — Operations & Project Mgmt",
+    "topic_name": "Six Sigma DMAIC & 3.4 DPMO",
+    "difficulty": "moderate",
+    "question_en": "What do the letters DMAIC stand for in Six Sigma process improvement, and what defect rate does Six Sigma quality target?",
+    "question_hi": "सिक्स सिग्मा (Six Sigma) प्रक्रिया सुधार में DMAIC का पूर्ण रूप क्या है, और सिक्स सिग्मा गुणवत्ता कितने दोष स्तर का लक्ष्य रखती है?",
+    "options_en": [
+      "Design, Manufacture, Assemble, Inspect, Certify; 500 DPMO",
+      "Divide, Multiply, Add, Integrate, Calculate; 340 DPMO",
+      "Define, Measure, Analyze, Improve, Control; targets <= 3.4 defects per million opportunities (DPMO)",
+      "Plan, Do, Check, Act only; 10,000 DPMO"
+    ],
+    "options_hi": [
+      "डिज़ाइन, निर्माण...",
+      "विभाजन, गुणा...",
+      "डिफाइन, मेज़र, एनालाइज़, इम्प्रूव, कंट्रोल; लक्ष्य <= 3.4 दोष प्रति दस लाख अवसर (DPMO)",
+      "PDCA, 10000 DPMO"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Six Sigma cuts variation to achieve 99.99966% defect-free execution (PDCA is Deming/Shewhart Cycle; DMADV is Design for Six Sigma).",
+    "explanation_hi": "DMAIC (परिभाषित, माप, विश्लेषण, सुधार, नियंत्रण) के माध्यम से सिक्स सिग्मा प्रति मिलियन मात्र 3.4 त्रुटियों (99.99966% सटीकता) का लक्ष्य रखता है।",
+    "shortcut_en": "Six Sigma cuts variation to achieve 99.99966% defect-free execution (PDCA is Deming/Shewhart Cycle; DMADV is Design for Six Sigma).",
+    "shortcut_hi": "DMAIC (परिभाषित, माप, विश्लेषण, सुधार, नियंत्रण) के माध्यम से सिक्स सिग्मा प्रति मिलियन मात्र 3.4 त्रुटियों (99.99966% सटीकता) का लक्ष्य रखत",
+    "formula_text": "DMAIC = Define-Measure-Analyze-Improve-Control | <= 3.4 DPMO",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — Operations & Project Mgmt",
+    "topic_name": "Lean / JIT Muda Waste",
+    "difficulty": "moderate",
+    "question_en": "In Toyota Production System (Lean / Just-in-Time), what does the Japanese term \"JIT\" fundamentally eliminate, and what does \"Kanban\" act as?",
+    "question_hi": "टोयोटा उत्पादन प्रणाली (Lean / JIT) में \"Just-in-Time\" मूल रूप से क्या समाप्त करता है, और \"कानबैन\" (Kanban) किस रूप में कार्य करता है?",
+    "options_en": [
+      "JIT eliminates excess Work-in-Progress / carrying inventory waste; Kanban acts as a visual \"pull\" signal card triggering replenishment only when downstream consumes stock",
+      "JIT maximizes warehouse pile-up for 2 years ahead",
+      "Kanban pushes excess inventory blindly without customer orders",
+      "JIT eliminates final product quality inspection"
+    ],
+    "options_hi": [
+      "JIT अतिरिक्त इन्वेंट्री भंडारण व बर्बादी (Muda) समाप्त करता है; कानबैन एक दृश्य \"पुल\" (Pull) सिग्नल कार्ड है जो खपत होने पर ही उत्पादन/आपूर्ति शुरू कराता है",
+      "2 साल का स्टॉक भरता है",
+      "अंधाधुंध पुश सिस्टम",
+      "गुणवत्ता जांच हटाता है"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Lean targets 7 wastes (TIMWOOD: Transport, Inventory, Motion, Waiting, Overproduction, Overprocessing, Defects) using Pull-based Kanban.",
+    "explanation_hi": "JIT इन्वेंट्री की बर्बादी मिटाकर मांग-आधारित \"Pull\" प्रणाली चलाता है, जिसमें कानबैन कार्ड वास्तविक खपत के अनुसार ही अगला बैच मंगवाते हैं।",
+    "shortcut_en": "Lean targets 7 wastes (TIMWOOD: Transport, Inventory, Motion, Waiting, Overproduction, Overprocessing, Defects) using Pull-based Kanban.",
+    "shortcut_hi": "JIT इन्वेंट्री की बर्बादी मिटाकर मांग-आधारित \"Pull\" प्रणाली चलाता है, जिसमें कानबैन कार्ड वास्तविक खपत के अनुसार ही अगला बैच मंगवाते हैं।",
+    "formula_text": "JIT = Zero excess inventory | Kanban = Visual Pull signal",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — Business Environment",
+    "topic_name": "Monetary Policy MPC & CRR/Repo",
+    "difficulty": "moderate",
+    "question_en": "How many members serve on India Monetary Policy Committee (MPC) chaired by the RBI Governor, and what is the primary inflation target mandate?",
+    "question_hi": "RBI गवर्नर की अध्यक्षता वाली भारत की मौद्रिक नीति समिति (MPC) में कुल कितने सदस्य होते हैं, और इसका प्राथमिक मुद्रास्फीति लक्ष्य क्या है?",
+    "options_en": [
+      "10 members; target WPI 0%",
+      "4 members; target GDP growth 15%",
+      "5 members; target CPI 10%",
+      "6 members (3 RBI + 3 Government-nominated); target CPI inflation 4% (+/- 2% band: 2% to 6%)"
+    ],
+    "options_hi": [
+      "10 सदस्य, WPI 0%",
+      "4 सदस्य",
+      "5 सदस्य, 10%",
+      "6 सदस्य (3 RBI + 3 सरकार द्वारा नामित); CPI मुद्रास्फीति लक्ष्य 4% (+/- 2% अर्थात 2% से 6%)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Constituted under amended RBI Act 1934 (Sec 45ZB) in 2016; RBI Governor holds a second/casting vote in case of a 3-3 tie.",
+    "explanation_hi": "MPC में 6 सदस्य (3 RBI, 3 सरकार) होते हैं (बराबरी पर गवर्नर के पास निर्णायक मत), और इसका लक्ष्य CPI मुद्रास्फीति को 4% +- 2% (2-6%) में रखना है।",
+    "shortcut_en": "Constituted under amended RBI Act 1934 (Sec 45ZB) in 2016; RBI Governor holds a second/casting vote in case of a 3-3 tie.",
+    "shortcut_hi": "MPC में 6 सदस्य (3 RBI, 3 सरकार) होते हैं (बराबरी पर गवर्नर के पास निर्णायक मत), और इसका लक्ष्य CPI मुद्रास्फीति को 4% +- 2% (2-6%) में रखना",
+    "formula_text": "MPC = 6 members (3+3) | CPI Target = 4% +- 2%",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — Business Environment",
+    "topic_name": "Competition Act 2002 vs MRTP",
+    "difficulty": "moderate",
+    "question_en": "Which regulatory commission replaced the old MRTP Commission under the Competition Act, 2002 to curb anti-competitive cartels and abuse of dominant market position?",
+    "question_hi": "प्रतिस्पर्धा-विरोधी कार्टेल और प्रमुख बाजार स्थिति के दुरुपयोग को रोकने के लिए प्रतिस्पर्धा अधिनियम 2002 के तहत पुराने MRTP आयोग का स्थान किस नियामक ने लिया?",
+    "options_en": [
+      "National Company Law Tribunal (NCLT)",
+      "Enforcement Directorate (ED)",
+      "Competition Commission of India (CCI)",
+      "TRAI"
+    ],
+    "options_hi": [
+      "NCLT",
+      "प्रवर्तन निदेशालय",
+      "भारतीय प्रतिस्पर्धा आयोग (CCI)",
+      "TRAI"
+    ],
+    "correct_option": 2,
+    "explanation_en": "While MRTP focused on curbing sheer size (\"monopolies\"), CCI promotes fair market competition and reviews large mergers/combinations.",
+    "explanation_hi": "MRTP (1969) आकार को रोकता था, जबकि 2002 में बना CCI कार्टेल, मूल्य मिलीभगत व प्रभुत्व के दुरुपयोग को रोककर स्वस्थ प्रतिस्पर्धा को बढ़ावा देता है।",
+    "shortcut_en": "While MRTP focused on curbing sheer size (\"monopolies\"), CCI promotes fair market competition and reviews large mergers/combinations.",
+    "shortcut_hi": "MRTP (1969) आकार को रोकता था, जबकि 2002 में बना CCI कार्टेल, मूल्य मिलीभगत व प्रभुत्व के दुरुपयोग को रोककर स्वस्थ प्रतिस्पर्धा को बढ़ावा देत",
+    "formula_text": "MRTP (1969) -> Competition Act (2002) -> CCI",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — Business Environment",
+    "topic_name": "Fiscal Policy Expansionary vs Contraction",
+    "difficulty": "moderate",
+    "question_en": "During an economic recession with rising unemployment and deficient aggregate demand, what mix of Fiscal Policy tools should the government deploy?",
+    "question_hi": "बढ़ती बेरोजगारी और कम समग्र मांग वाली आर्थिक मंदी के दौरान सरकार को राजकोषीय नीति के किन उपकरणों का उपयोग करना चाहिए?",
+    "options_en": [
+      "Expansionary Fiscal Policy: Increase public infrastructure spending and cut tax rates (boosting disposable income & aggregate demand)",
+      "Contractionary Fiscal Policy: Slash public spending and hike GST/Income tax sharply",
+      "Freeze all central bank liquidity immediately",
+      "Raise Repo Rate by 400 bps simultaneously"
+    ],
+    "options_hi": [
+      "विस्तारवादी राजकोषीय नीति: सार्वजनिक बुनियादी ढांचे पर सरकारी खर्च बढ़ाना और कर दरों में कटौती करना",
+      "संकुचनकारी नीति (खर्च घटाना, कर बढ़ाना)",
+      "तरलता जमाना",
+      "रेपो दर 4% बढ़ाना"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Keynesian counter-cyclical policy stimulates recessions via deficit spending/tax cuts, while cooling overheated inflation via spending cuts/tax hikes.",
+    "explanation_hi": "मंदी में सरकारी व्यय बढ़ाकर व कर घटाकर (विस्तारवादी राजकोषीय नीति) समग्र मांग व रोजगार को पुनर्जीवित किया जाता है।",
+    "shortcut_en": "Keynesian counter-cyclical policy stimulates recessions via deficit spending/tax cuts, while cooling overheated inflation via spending cuts/",
+    "shortcut_hi": "मंदी में सरकारी व्यय बढ़ाकर व कर घटाकर (विस्तारवादी राजकोषीय नीति) समग्र मांग व रोजगार को पुनर्जीवित किया जाता है।",
+    "formula_text": "Recession -> Expansionary Fiscal (More G, Lower Tax)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — E-Commerce",
+    "topic_name": "Digital Marketing CPC CTR Conversion",
+    "difficulty": "moderate",
+    "question_en": "An online course ad receives 50,000 Impressions, 1,500 Clicks, and 60 paid enrollments, costing Rs. 15,000 total ad spend. Calculate CTR (Click-Through Rate) and Cost Per Click (CPC).",
+    "question_hi": "एक ऑनलाइन कोर्स विज्ञापन को 50,000 इम्प्रेशन, 1,500 क्लिक व 60 नामांकन मिले और कुल विज्ञापन खर्च ₹15,000 हुआ। CTR और प्रति क्लिक लागत (CPC) ज्ञात कीजिए।",
+    "options_en": [
+      "CTR = 4.0%, CPC = Rs. 250.00",
+      "CTR = 0.3%, CPC = Rs. 15.00",
+      "CTR = 3.0%, CPC = Rs. 25.00",
+      "CTR = 3.0%, CPC = Rs. 10.00"
+    ],
+    "options_hi": [
+      "CTR 4%, CPC ₹250",
+      "CTR 0.3%, CPC ₹15",
+      "CTR 3%, CPC ₹25",
+      "CTR = 3.0%, CPC = ₹10.00"
+    ],
+    "correct_option": 3,
+    "explanation_en": "CTR = (Clicks / Impressions) * 100 = (1,500 / 50,000) * 100 = 3.0%. CPC = Ad Spend / Clicks = 15,000 / 1,500 = Rs. 10.00 (CAC = 15,000 / 60 = Rs. 250).",
+    "explanation_hi": "CTR = (1500/50000)*100 = 3.0%। CPC = 15000 / 1500 = ₹10.00 प्रति क्लिक।",
+    "shortcut_en": "CTR = (Clicks / Impressions) * 100 = (1,500 / 50,000) * 100 = 3.0%. CPC = Ad Spend / Clicks = 15,000 / 1,500 = Rs. 10.00 (CAC = 15,000 / 60 ",
+    "shortcut_hi": "CTR = (1500/50000)*100 = 3.0%। CPC = 15000 / 1500 = ₹10.00 प्रति क्लिक।",
+    "formula_text": "CTR = Clicks/Impr | CPC = Spend/Clicks",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — E-Commerce",
+    "topic_name": "Omni-Channel vs Multi-Channel",
+    "difficulty": "moderate",
+    "question_en": "How does Omnichannel Retail differ strategically from traditional Multichannel Retail?",
+    "question_hi": "ओमनीचैनल रिटेल (Omnichannel Retail) पारंपरिक मल्टीचैनल रिटेल से रणनीतिक रूप से किस प्रकार भिन्न है?",
+    "options_en": [
+      "Omnichannel bans physical retail stores completely",
+      "Omnichannel seamlessly integrates inventory, loyalty, cart, and returns across web, app, and physical stores around ONE unified customer journey (e.g., Buy Online Pick Up In Store); Multichannel runs separate isolated silos",
+      "Multichannel unifies all customer data better than Omnichannel",
+      "Omnichannel uses exclusively cash-on-delivery mail orders"
+    ],
+    "options_hi": [
+      "ओमनीचैनल स्टोर बंद करता है",
+      "ओमनीचैनल वेब, ऐप और भौतिक स्टोर पर एकीकृत इन्वेंट्री, लॉयल्टी और रिटर्न जोड़कर एक निर्बाध ग्राहक अनुभव देता है; मल्टीचैनल में सभी चैनल अलग-थलग रहते हैं",
+      "मल्टीचैनल अधिक एकीकृत है",
+      "केवल नकद डाक"
+    ],
+    "correct_option": 1,
+    "explanation_en": "BOPIS (Buy Online Pick-up In Store) and unified CRM history across store + app exemplify Omnichannel execution.",
+    "explanation_hi": "ऑनलाइन खरीदकर स्टोर से लेना या स्टोर से ऑनलाइन रिटर्न करना — सभी टचपॉइंट्स का साझा एकीकृत अनुभव ओमनीचैनल की पहचान है।",
+    "shortcut_en": "BOPIS (Buy Online Pick-up In Store) and unified CRM history across store + app exemplify Omnichannel execution.",
+    "shortcut_hi": "ऑनलाइन खरीदकर स्टोर से लेना या स्टोर से ऑनलाइन रिटर्न करना — सभी टचपॉइंट्स का साझा एकीकृत अनुभव ओमनीचैनल की पहचान है।",
+    "formula_text": "Multichannel = Separate silos | Omnichannel = Unified seamless customer journey",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — E-Commerce",
+    "topic_name": "EDI & B2B Supply Chain",
+    "difficulty": "moderate",
+    "question_en": "In B2B Supply Chain E-Commerce, what does EDI (Electronic Data Interchange) automate between manufacturers and suppliers?",
+    "question_hi": "B2B सप्लाई चेन ई-कॉमर्स में EDI (इलेक्ट्रॉनिक डेटा इंटरचेंज) निर्माताओं और आपूर्तिकर्ताओं के बीच किस प्रक्रिया को स्वचालित करता है?",
+    "options_en": [
+      "Consumer social media video streaming",
+      "Cash withdrawal at retail ATMs",
+      "Standardized computer-to-computer exchange of structured business documents (Purchase Orders, Invoices, Advance Shipping Notices) without manual paper re-entry",
+      "Printing paper brochures"
+    ],
+    "options_hi": [
+      "सोशल मीडिया वीडियो",
+      "ATM नकद निकासी",
+      "बिना मानवीय कागजी प्रविष्टि के क्रय आदेश, चालान व शिपिंग सूचनाओं जैसे संरचित व्यावसायिक दस्तावेजों का मानकीकृत कंप्यूटर-से-कंप्यूटर आदान-प्रदान",
+      "ब्रोशर छपाई"
+    ],
+    "correct_option": 2,
+    "explanation_en": "EDI standards (EDIFACT / ANSI X12 / XML) slash order cycle errors and automate JIT inventory replenishment.",
+    "explanation_hi": "EDI मानकीकृत प्रारूप में सीधे एक कंपनी के ERP से दूसरी कंपनी के ERP तक PO व चालान भेजकर त्रुटियाँ व समय घटाता है।",
+    "shortcut_en": "EDI standards (EDIFACT / ANSI X12 / XML) slash order cycle errors and automate JIT inventory replenishment.",
+    "shortcut_hi": "EDI मानकीकृत प्रारूप में सीधे एक कंपनी के ERP से दूसरी कंपनी के ERP तक PO व चालान भेजकर त्रुटियाँ व समय घटाता है।",
+    "formula_text": "EDI = Standardized B2B computer-to-computer PO/Invoice exchange",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — Corporate Governance",
+    "topic_name": "Independent Directors SEBI LODR",
+    "difficulty": "moderate",
+    "question_en": "Under Section 149 of the Companies Act, 2013 & SEBI LODR norms, why are Independent Directors mandated on listed company Boards?",
+    "question_hi": "कंपनी अधिनियम 2013 की धारा 149 और SEBI LODR मानदंडों के अंतर्गत सूचीबद्ध कंपनियों के बोर्ड में स्वतंत्र निदेशकों (Independent Directors) को अनिवार्य क्यों किया गया है?",
+    "options_en": [
+      "To provide objective, unbiased oversight free of promoter/pecuniary dependence, safeguarding minority shareholders and Audit/Nomination committees",
+      "To run daily factory shifts as salaried full-time plant supervisors",
+      "To hold >51% promoter voting shares",
+      "To approve loans exclusively to promoter relatives"
+    ],
+    "options_hi": [
+      "प्रमोटरों व वित्तीय स्वार्थ से मुक्त निष्पक्ष निगरानी प्रदान कर अल्पसंख्यक शेयरधारकों व ऑडिट/नामांकन समितियों की रक्षा करने हेतु",
+      "दैनिक प्लांट चलाने हेतु",
+      ">51% शेयर रखने हेतु",
+      "रिश्तेदारों को ऋण देने हेतु"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Every listed public company must have at least 1/3rd (or 50% if Chairperson is executive/promoter-linked under SEBI LODR) Independent Directors serving max 2 consecutive 5-year terms.",
+    "explanation_hi": "सूचीबद्ध कंपनियों में कम से कम 1/3 (कुछ मामलों में 1/2) स्वतंत्र निदेशक आवश्यक हैं जो प्रमोटर नियंत्रण से मुक्त रहकर अल्पसंख्यक हितों की रक्षा करते हैं।",
+    "shortcut_en": "Every listed public company must have at least 1/3rd (or 50% if Chairperson is executive/promoter-linked under SEBI LODR) Independent Direct",
+    "shortcut_hi": "सूचीबद्ध कंपनियों में कम से कम 1/3 (कुछ मामलों में 1/2) स्वतंत्र निदेशक आवश्यक हैं जो प्रमोटर नियंत्रण से मुक्त रहकर अल्पसंख्यक हितों की रक्",
+    "formula_text": "Independent Directors -> Objective oversight + Protect minority investors",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — Corporate Governance",
+    "topic_name": "Agency Problem Theory Berle Means",
+    "difficulty": "moderate",
+    "question_en": "In Corporate Governance, what constitutes the classic \"Principal-Agent Problem\" (Agency Theory by Jensen & Meckling)?",
+    "question_hi": "कॉर्पोरेट प्रशासन में क्लासिक \"प्रिंसिपल-एजेंट समस्या\" (एजेंसी थ्योरी — जेनसन व मेकलिंग) क्या है?",
+    "options_en": [
+      "Dispute between two delivery trucks on a highway",
+      "Customers bargaining for a Rs. 50 discount at retail stores",
+      "Workers striking over canteen tea quality only",
+      "Conflict of interest when hired professional Managers (Agents) pursue personal perks/empire-building instead of maximizing wealth for dispersed Shareholders (Principals)"
+    ],
+    "options_hi": [
+      "ट्रक विवाद",
+      "₹50 छूट सौदेबाजी",
+      "चाय हड़ताल",
+      "हितों का टकराव जब नियुक्त पेशेवर प्रबंधक (एजेंट) बिखरे हुए शेयरधारकों (प्रिंसिपल) की संपत्ति बढ़ाने के बजाय अपने निजी लाभ/साम्राज्य-विस्तार को प्राथमिकता देते हैं"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Governance mechanisms reducing agency costs include performance-linked ESOPs, Independent Boards, Audit Committees, and transparent disclosures.",
+    "explanation_hi": "स्वामित्व (शेयरधारक) और नियंत्रण (प्रबंधक) अलग होने पर उत्पन्न हित-टकराव एजेंसी समस्या है; इसे ESOPs व स्वतंत्र बोर्ड द्वारा कम किया जाता है।",
+    "shortcut_en": "Governance mechanisms reducing agency costs include performance-linked ESOPs, Independent Boards, Audit Committees, and transparent disclosu",
+    "shortcut_hi": "स्वामित्व (शेयरधारक) और नियंत्रण (प्रबंधक) अलग होने पर उत्पन्न हित-टकराव एजेंसी समस्या है; इसे ESOPs व स्वतंत्र बोर्ड द्वारा कम किया जाता है",
+    "formula_text": "Agency Conflict = Managers(Agents) vs Owners/Shareholders(Principals)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — Entrepreneurship",
+    "topic_name": "Lean Startup MVP & Pivot",
+    "difficulty": "moderate",
+    "question_en": "In Eric Ries Lean Startup methodology, what are an \"MVP (Minimum Viable Product)\" and a \"Pivot\"?",
+    "question_hi": "एरिक रीस की लीन स्टार्टअप पद्धति में \"MVP (न्यूनतम व्यवहार्य उत्पाद)\" और \"पिवट (Pivot)\" क्या हैं?",
+    "options_en": [
+      "MVP = simplest testable build delivering core value to validate real customer demand cheaply; Pivot = structured course correction keeping one foot in learning while changing product/market strategy",
+      "MVP = Final 100%-polished flagship version taking 5 years before launch; Pivot = bankruptcy shutdown",
+      "MVP = Most Valuable Employee award",
+      "Pivot = Microsoft Excel sum table only"
+    ],
+    "options_hi": [
+      "MVP = ग्राहक प्रतिक्रिया जांचने हेतु न्यूनतम सुविधाओं वाला प्रारंभिक उत्पाद; पिवट = प्रारंभिक सीख के आधार पर उत्पाद या बाजार रणनीति में सुनियोजित दिशा परिवर्तन",
+      "5 साल बाद पूर्ण उत्पाद; दिवालिया",
+      "कर्मचारी पुरस्कार",
+      "केवल Excel तालिका"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Build-Measure-Learn loops let startups verify Problem-Solution Fit before burning capital scaling the wrong product.",
+    "explanation_hi": "MVP कम खर्च में बाजार की वास्तविक मांग जांचता है, और यदि डेटा गलत दिशा दिखाए तो पिवट द्वारा रणनीति में स्मार्ट मोड़ लिया जाता है।",
+    "shortcut_en": "Build-Measure-Learn loops let startups verify Problem-Solution Fit before burning capital scaling the wrong product.",
+    "shortcut_hi": "MVP कम खर्च में बाजार की वास्तविक मांग जांचता है, और यदि डेटा गलत दिशा दिखाए तो पिवट द्वारा रणनीति में स्मार्ट मोड़ लिया जाता है।",
+    "formula_text": "Lean Startup: Build-Measure-Learn -> MVP + Pivot",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — Business Environment",
+    "topic_name": "Balance of Trade vs Current Account",
+    "difficulty": "moderate",
+    "question_en": "Why has India consistently run a Merchandise Trade Deficit in Balance of Payments while offsetting much of it through Invisibles?",
+    "question_hi": "भारत के भुगतान संतुलन में माल व्यापार (Merchandise) में लगातार घाटा रहने के बावजूद \"अदृश्यों\" (Invisibles) के माध्यम से इसकी काफी भरपाई कैसे हो जाती है?",
+    "options_en": [
+      "India imports zero crude oil or gold",
+      "India imports heavy crude oil/gold/electronics (goods deficit) yet enjoys massive surpluses in IT/Software Services exports and NRI Remittances (invisibles surplus)",
+      "Software exports are recorded under Capital Account FDI",
+      "NRI remittances are treated as foreign government debt"
+    ],
+    "options_hi": [
+      "तेल आयात शून्य है",
+      "भारत कच्चा तेल/सोना/इलेक्ट्रॉनिक्स आयात करता है (वस्तु व्यापार घाटा), परंतु IT/सॉफ्टवेयर सेवा निर्यात और प्रवासी भारतीयों के विप्रेषण (अदृश्य अधिशेष) में बड़ा सरप्लस अर्जित करता है",
+      "सॉफ्टवेयर FDI में आता है",
+      "विप्रेषण विदेशी ऋण है"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Current Account = Balance of Trade (Goods) + Net Invisibles (Services + Primary Income + Transfers/Remittances).",
+    "explanation_hi": "IT सेवा निर्यात और प्रवासी विप्रेषण (Remittances) चालू खाते के अदृश्य भाग में बड़ा अधिशेष लाकर माल व्यापार घाटे की काफी भरपाई करते हैं।",
+    "shortcut_en": "Current Account = Balance of Trade (Goods) + Net Invisibles (Services + Primary Income + Transfers/Remittances).",
+    "shortcut_hi": "IT सेवा निर्यात और प्रवासी विप्रेषण (Remittances) चालू खाते के अदृश्य भाग में बड़ा अधिशेष लाकर माल व्यापार घाटे की काफी भरपाई करते हैं।",
+    "formula_text": "Current Account = Goods Trade + Invisibles (IT Services + Remittances)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — Financial Management",
+    "topic_name": "Capital Rationing Profitability Index",
+    "difficulty": "moderate",
+    "question_en": "When a firm faces Capital Rationing (a fixed investment budget ceiling) across indivisible projects of unequal sizes, which capital budgeting metric correctly ranks projects to maximize total NPV per rupee invested?",
+    "question_hi": "जब किसी फर्म के पास सीमित निवेश बजट (Capital Rationing) हो और परियोजनाएं भिन्न आकार की हों, तो प्रति रुपया निवेश पर अधिकतम कुल NPV पाने हेतु किस मापदंड से रैंकिंग की जाती है?",
+    "options_en": [
+      "Simple Accounting Rate of Return (ARR)",
+      "Payback Period ignoring post-payback cash flows",
+      "Profitability Index (PI = PV of Inflows / Initial Investment)",
+      "Nominal Undiscounted Cash Sum"
+    ],
+    "options_hi": [
+      "सरल ARR",
+      "पेबैक अवधि",
+      "लाभप्रदता सूचकांक (Profitability Index = अंतर्वाह का PV / प्रारंभिक निवेश)",
+      "बिना छूट नकदी योग"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Under budget constraint (Capital Rationing), selecting highest PI (>1) combinations maximizes total NPV per limited rupee (for indivisible projects, test combinations).",
+    "explanation_hi": "सीमित बजट (पूंजी राशनिंग) में केवल NPV बड़ा होना काफी नहीं, बल्कि प्रति रुपये निवेश रिटर्न (Profitability Index) से रैंकिंग की जाती है।",
+    "shortcut_en": "Under budget constraint (Capital Rationing), selecting highest PI (>1) combinations maximizes total NPV per limited rupee (for indivisible p",
+    "shortcut_hi": "सीमित बजट (पूंजी राशनिंग) में केवल NPV बड़ा होना काफी नहीं, बल्कि प्रति रुपये निवेश रिटर्न (Profitability Index) से रैंकिंग की जाती है।",
+    "formula_text": "Capital Rationing ranking = Profitability Index (PV / Cost)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — Operations & Project Mgmt",
+    "topic_name": "Queuing Theory M/M/1 Utilization",
+    "difficulty": "moderate",
+    "question_en": "In a single-server bank teller queue (M/M/1 Poisson arrival, Exponential service), customers arrive at lambda = 12/hour and are served at mu = 15/hour. Compute Traffic Intensity (Server Utilization rho) and Expected Customers in System L_s.",
+    "question_hi": "एक एकल-काउंटर बैंक कतार (M/M/1) में ग्राहक lambda = 12/घंटा की दर से आते हैं और सेवा दर mu = 15/घंटा है। सर्वर उपयोग (rho) और सिस्टम में ग्राहकों की औसत संख्या L_s ज्ञात कीजिए।",
+    "options_en": [
+      "rho = 1.25, L_s = 5 customers",
+      "rho = 0.80, L_s = 3.2 customers (L_q)",
+      "rho = 0.20, L_s = 0.25 customers",
+      "rho = 0.80 (80%), L_s = 4 customers"
+    ],
+    "options_hi": [
+      "1.25 व 5",
+      "0.80 व 3.2",
+      "0.20 व 0.25",
+      "rho = 0.80 (80%), L_s = 4 ग्राहक"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Utilization rho = lambda / mu = 12 / 15 = 0.80. Mean in system L_s = lambda / (mu - lambda) = 12 / (15 - 12) = 12 / 3 = 4 customers (while L_q in queue = rho * L_s = 3.2!).",
+    "explanation_hi": "उपयोग rho = 12/15 = 0.80 (80%)। सिस्टम में औसत ग्राहक L_s = lambda / (mu - lambda) = 12 / (15 - 12) = 4 ग्राहक।",
+    "shortcut_en": "Utilization rho = lambda / mu = 12 / 15 = 0.80. Mean in system L_s = lambda / (mu - lambda) = 12 / (15 - 12) = 12 / 3 = 4 customers (while L",
+    "shortcut_hi": "उपयोग rho = 12/15 = 0.80 (80%)। सिस्टम में औसत ग्राहक L_s = lambda / (mu - lambda) = 12 / (15 - 12) = 4 ग्राहक।",
+    "formula_text": "M/M/1: rho = lam/mu | Ls = lam/(mu - lam)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — Financial Management",
+    "topic_name": "Factoring vs Forfaiting Trade Fin",
+    "difficulty": "moderate",
+    "question_en": "How does Factoring differ from Forfaiting in business working-capital and export trade finance?",
+    "question_hi": "व्यावसायिक कार्यशील पूंजी और निर्यात वित्त में फैक्टरिंग (Factoring), फॉरफेटिंग (Forfaiting) से किस प्रकार भिन्न है?",
+    "options_en": [
+      "Forfaiting gives only 50% advance with full recourse against exporter",
+      "Factoring funds short-term domestic/export receivables (up to ~80-85% advance, may be with or without recourse); Forfaiting provides 100% NON-RECOURSE discounting of medium/long-term international export bills",
+      "Factoring applies strictly to 10-year capital machinery exports",
+      "Both terms strictly forbid financing export invoices"
+    ],
+    "options_hi": [
+      "फॉरफेटिंग 50% रिकोर्स है",
+      "फैक्टरिंग अल्पकालिक घरेलू/निर्यात प्राप्तियों का वित्तपोषण (~80-85% अग्रिम) करता है; फॉरफेटिंग मध्यम/दीर्घकालिक अंतर्राष्ट्रीय निर्यात बिलों का 100% नॉन-रिकोर्स (बिना वापसी अधिकार) वित्तपोषण है",
+      "फैक्टरिंग 10-वर्षीय मशीन हेतु",
+      "दोनों निर्यात वर्जित"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Forfaiting frees exporters completely from overseas buyer political/commercial credit risk (100% non-recourse, usually backed by bank Aval/LC).",
+    "explanation_hi": "फॉरफेटिंग अंतर्राष्ट्रीय निर्यात में क्रेता के डिफ़ॉल्ट जोखिम को पूरी तरह हटाकर 100% नॉन-रिकोर्स वित्त देता है, जबकि फैक्टरिंग अल्पकालिक प्राप्तियों हेतु है।",
+    "shortcut_en": "Forfaiting frees exporters completely from overseas buyer political/commercial credit risk (100% non-recourse, usually backed by bank Aval/L",
+    "shortcut_hi": "फॉरफेटिंग अंतर्राष्ट्रीय निर्यात में क्रेता के डिफ़ॉल्ट जोखिम को पूरी तरह हटाकर 100% नॉन-रिकोर्स वित्त देता है, जबकि फैक्टरिंग अल्पकालिक प्र",
+    "formula_text": "Factoring = Short-term ~80% | Forfaiting = Medium/Long Export 100% Non-recourse",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — Corporate Governance",
+    "topic_name": "Insolvency Code IBC 2016 CIRP",
+    "difficulty": "moderate",
+    "question_en": "Under India Insolvency and Bankruptcy Code (IBC), 2016, who controls key resolution plan voting during the Corporate Insolvency Resolution Process (CIRP), and what is the outer completion deadline (including litigation extensions)?",
+    "question_hi": "भारत के दिवाला और शोधन अक्षमता संहिता (IBC) 2016 के अंतर्गत CIRP के दौरान समाधान योजना पर मतदान का नियंत्रण किसके पास होता है और अधिकतम पूर्णता सीमा क्या है?",
+    "options_en": [
+      "Committee of Creditors (CoC — primarily Financial Creditors voting by >= 66% share); max outer limit 330 days (180 + 90 + legal grace)",
+      "Erstwhile defaulting promoters retain 100% voting veto",
+      "Reserve Bank Governor decides every resolution personally",
+      "Minimum resolution timeline is 10 years"
+    ],
+    "options_hi": [
+      "लेनदारों की समिति (CoC — वित्तीय लेनदार >= 66% मत से); अधिकतम सीमा 330 दिन (180 + 90 + विधिक अवधि)",
+      "डिफ़ॉल्टर प्रमोटर का वीटो",
+      "RBI गवर्नर निर्णय लेते हैं",
+      "न्यूनतम 10 वर्ष"
+    ],
+    "correct_option": 0,
+    "explanation_en": "IBC shifted control from \"Debtor-in-possession\" to \"Creditor-in-control\" via Resolution Professional overseen by NCLT.",
+    "explanation_hi": "IBC 2016 ने प्रमोटर के बजाय वित्तीय लेनदारों की समिति (CoC, 66% बहुमत) को नियंत्रण दिया तथा 330 दिनों की समय-सीमा तय की।",
+    "shortcut_en": "IBC shifted control from \"Debtor-in-possession\" to \"Creditor-in-control\" via Resolution Professional overseen by NCLT.",
+    "shortcut_hi": "IBC 2016 ने प्रमोटर के बजाय वित्तीय लेनदारों की समिति (CoC, 66% बहुमत) को नियंत्रण दिया तथा 330 दिनों की समय-सीमा तय की।",
+    "formula_text": "IBC 2016: CoC (>=66% Financial Creditors) | Max 330 days | NCLT",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — Business Environment",
+    "topic_name": "Gini Coefficient Inequality",
+    "difficulty": "moderate",
+    "question_en": "In Development Economics, what do Gini Coefficient values of 0 vs 1 represent on a Lorenz Curve of income distribution?",
+    "question_hi": "विकास अर्थशास्त्र में आय वितरण के लोरेंज़ वक्र (Lorenz Curve) पर गिनी गुणांक (Gini Coefficient) के मान 0 बनाम 1 क्या दर्शाते हैं?",
+    "options_en": [
+      "0 = Maximum Inequality; 1 = Perfect Equality",
+      "Gini > 5 means high GDP growth",
+      "0 = Perfect Equality (everyone earns identical income); 1 = Maximum Inequality (one person holds 100% of total income)",
+      "Gini measures solely annual consumer price inflation"
+    ],
+    "options_hi": [
+      "0 पूर्ण असमानता, 1 समानता",
+      "गिनी > 5 GDP वृद्धि",
+      "0 = पूर्ण समानता (सभी की आय बराबर); 1 = पूर्ण असमानता (संपूर्ण आय केवल एक व्यक्ति के पास)",
+      "मुद्रास्फीति मापता है"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Gini = Area between Line of Equality (45 deg) and Lorenz Curve / Total Triangle Area beneath Line of Equality.",
+    "explanation_hi": "लोरेंज़ वक्र पर 45° पूर्ण समता रेखा से विचलन द्वारा गिनी गुणांक (0 से 1) आर्थिक असमानता मापता है: 0 = पूर्ण समानता, 1 = पूर्ण असमानता।",
+    "shortcut_en": "Gini = Area between Line of Equality (45 deg) and Lorenz Curve / Total Triangle Area beneath Line of Equality.",
+    "shortcut_hi": "लोरेंज़ वक्र पर 45° पूर्ण समता रेखा से विचलन द्वारा गिनी गुणांक (0 से 1) आर्थिक असमानता मापता है: 0 = पूर्ण समानता, 1 = पूर्ण असमानता।",
+    "formula_text": "Gini = 0 (Perfect Equality) to 1 (Extreme Inequality)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — Financial Management",
+    "topic_name": "NPV vs IRR Conflict Cross-Over",
+    "difficulty": "hard",
+    "question_en": "When evaluating two MUTUALLY EXCLUSIVE capital projects of different scale or timing (Project A and Project B), NPV prefers A while IRR ranks B higher. Which criterion MUST management follow to maximize shareholder wealth, and why?",
+    "question_hi": "भिन्न आकार या नकद प्रवाह समय वाली दो परस्पर अपवर्जी (Mutually Exclusive) परियोजनाओं A और B में NPV को A पसंद है जबकि IRR में B आगे है। शेयरधारक संपत्ति अधिकतम करने हेतु प्रबंधक को किसे चुनना चाहिए और क्यों?",
+    "options_en": [
+      "Always follow IRR because percentage rates beat absolute rupees",
+      "Reject both projects immediately whenever NPV and IRR disagree",
+      "Choose whichever project has shorter Payback only",
+      "Follow NPV (accept Project A), because NPV measures absolute rupee wealth added and assumes realistic reinvestment at WACC Cost of Capital (whereas IRR unrealistically assumes reinvestment at its own high IRR)"
+    ],
+    "options_hi": [
+      "सदैव IRR चुनें",
+      "दोनों अस्वीकार करें",
+      "कम पेबैक चुनें",
+      "NPV का पालन करें (प्रोजेक्ट A चुनें), क्योंकि NPV वास्तविक रुपया संपत्ति वृद्धि मापता है और WACC पर तार्किक पुनर्निवेश मानता है (जबकि IRR अपनी उच्च दर पर पुनर्निवेश मान लेता है)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Additionally, unconventional cash flows changing sign more than once can produce multiple mathematical IRRs, whereas NPV always remains unambiguous!",
+    "explanation_hi": "परस्पर अपवर्जी परियोजनाओं में आकार/समय भिन्नता या बहु-IRR त्रुटि से बचने हेतु सदैव NPV को सर्वोच्च माना जाता है क्योंकि यह WACC पर पुनर्निवेश की सही मान्यता रखता है।",
+    "shortcut_en": "Additionally, unconventional cash flows changing sign more than once can produce multiple mathematical IRRs, whereas NPV always remains unam",
+    "shortcut_hi": "परस्पर अपवर्जी परियोजनाओं में आकार/समय भिन्नता या बहु-IRR त्रुटि से बचने हेतु सदैव NPV को सर्वोच्च माना जाता है क्योंकि यह WACC पर पुनर्निवे",
+    "formula_text": "Mutually Exclusive NPV vs IRR conflict -> ALWAYS choose higher NPV",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — Financial Management",
+    "topic_name": "Working Capital Baumol Optimal Cash",
+    "difficulty": "hard",
+    "question_en": "Using William Baumol EOQ-style Cash Management Model: Annual cash disbursement T = Rs. 16,20,000, Fixed transaction cost per security conversion b = Rs. 100, and annual short-term interest opportunity rate i = 9% (0.09). Compute Optimal Cash Withdrawal Lot Size C*.",
+    "question_hi": "विलियम बाउमोल नकद प्रबंधन मॉडल से: वार्षिक नकद आवश्यकता T = ₹16,20,000, प्रति लेनदेन स्थिर लागत b = ₹100 तथा वार्षिक ब्याज अवसर लागत i = 9% (0.09) है। इष्टतम नकद निकासी आकार C* ज्ञात कीजिए।",
+    "options_en": [
+      "Rs. 40,000",
+      "Rs. 60,000",
+      "Rs. 80,000",
+      "Rs. 1,20,000"
+    ],
+    "options_hi": [
+      "₹40,000",
+      "₹60,000",
+      "₹80,000",
+      "₹1,20,000"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Baumol optimal cash lot C* = sqrt(2 * b * T / i) = sqrt(2 * 100 * 16,20,000 / 0.09) = sqrt(3,60,00,00,000) = Rs. 60,000.",
+    "explanation_hi": "बाउमोल मॉडल: C* = sqrt(2 * b * T / i) = ₹60,000।",
+    "shortcut_en": "Baumol optimal cash lot C* = sqrt(2 * b * T / i) = sqrt(2 * 100 * 16,20,000 / 0.09) = sqrt(3,60,00,00,000) = Rs. 60,000.",
+    "shortcut_hi": "बाउमोल मॉडल: C* = sqrt(2 * b * T / i) = ₹60,000।",
+    "formula_text": "Baumol Optimal Cash C* = sqrt(2 * b * T / i)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — Financial Management",
+    "topic_name": "Indifference EBIT Point Debt vs Eq",
+    "difficulty": "hard",
+    "question_en": "A firm needs Rs. 20 Lakh fresh expansion capital. Plan A: 100% Equity (20,000 shares @ Rs. 100); Plan B: Rs. 10 Lakh Equity (10,000 shares @ Rs. 100) + Rs. 10 Lakh 10% Debt (Interest = Rs. 1,00,000). Assuming zero preference dividend and 30% tax, find the Indifference EBIT where both plans give IDENTICAL EPS.",
+    "question_hi": "एक कंपनी को ₹20 लाख चाहिए। योजना A: 20,000 समता शेयर; योजना B: 10,000 शेयर + ₹10 लाख 10% ऋण (ब्याज ₹1,00,000)। 30% कर दर पर वह उदासीनता EBIT ज्ञात करें जहाँ दोनों योजनाओं में EPS समान हो।",
+    "options_en": [
+      "Rs. 2,00,000",
+      "Rs. 1,00,000",
+      "Rs. 3,00,000",
+      "Rs. 4,00,000"
+    ],
+    "options_hi": [
+      "₹2,00,000",
+      "₹1,00,000",
+      "₹3,00,000",
+      "₹4,00,000"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Set (EBIT*(1-t))/20,000 = ((EBIT - 1,00,000)*(1-t))/10,000. Cancel (1-t) and 10,000: EBIT / 2 = EBIT - 1,00,000 => EBIT / 2 = 1,00,000 => EBIT = Rs. 2,00,000 (which equals 10% ROCE on Rs. 20L)!",
+    "explanation_hi": "EPS बराबर रखने पर: EBIT/20,000 = (EBIT - 1,00,000)/10,000 => EBIT = ₹2,00,000 (कर दर 30% दोनों पक्षों से कट जाती है)।",
+    "shortcut_en": "Set (EBIT*(1-t))/20,000 = ((EBIT - 1,00,000)*(1-t))/10,000. Cancel (1-t) and 10,000: EBIT / 2 = EBIT - 1,00,000 => EBIT / 2 = 1,00,000 => EB",
+    "shortcut_hi": "EPS बराबर रखने पर: EBIT/20,000 = (EBIT - 1,00,000)/10,000 => EBIT = ₹2,00,000 (कर दर 30% दोनों पक्षों से कट जाती है)।",
+    "formula_text": "Indifference EBIT: (EBIT - I1)(1-t)/N1 = (EBIT - I2)(1-t)/N2",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — Project Management",
+    "topic_name": "Earned Value Mgmt CPI & SPI",
+    "difficulty": "hard",
+    "question_en": "In Project Earned Value Management (EVM): Planned Value PV = Rs. 10,00,000, Earned Value EV = Rs. 8,00,000, and Actual Cost AC = Rs. 10,00,000. Calculate CPI and SPI and diagnose project health.",
+    "question_hi": "अर्जित मूल्य प्रबंधन (EVM) में: नियोजित मूल्य PV = ₹10 लाख, अर्जित मूल्य EV = ₹8 लाख और वास्तविक लागत AC = ₹10 लाख है। CPI व SPI की गणना कर स्थिति बताइए।",
+    "options_en": [
+      "CPI = 1.25, SPI = 1.25 -> Under Budget & Ahead of Schedule",
+      "CPI = 1.00, SPI = 0.80 -> On Budget, Behind Schedule",
+      "CPI = 0.80, SPI = 1.00 -> Over Budget, On Schedule",
+      "CPI = 0.80, SPI = 0.80 -> BOTH Over Budget AND Behind Schedule!"
+    ],
+    "options_hi": [
+      "1.25 व 1.25 (अच्छा)",
+      "1.00 व 0.80",
+      "0.80 व 1.00",
+      "CPI = 0.80, SPI = 0.80 -> बजट से अधिक खर्च और समय से पीछे दोनों!"
+    ],
+    "correct_option": 3,
+    "explanation_en": "CPI = EV / AC = 8L / 10L = 0.80 (< 1 => over budget!). SPI = EV / PV = 8L / 10L = 0.80 (< 1 => behind schedule!).",
+    "explanation_hi": "CPI = EV/AC = 8/10 = 0.80 (<1 अर्थात अधिक खर्च)। SPI = EV/PV = 8/10 = 0.80 (<1 अर्थात समय से पिछड़ा)।",
+    "shortcut_en": "CPI = EV / AC = 8L / 10L = 0.80 (< 1 => over budget!). SPI = EV / PV = 8L / 10L = 0.80 (< 1 => behind schedule!).",
+    "shortcut_hi": "CPI = EV/AC = 8/10 = 0.80 (<1 अर्थात अधिक खर्च)। SPI = EV/PV = 8/10 = 0.80 (<1 अर्थात समय से पिछड़ा)।",
+    "formula_text": "CPI = EV/AC (<1 bad) | SPI = EV/PV (<1 behind)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — Project Management",
+    "topic_name": "Inventory ABC-VED Matrix",
+    "difficulty": "hard",
+    "question_en": "How does ABC (Always Better Control) inventory analysis combine with VED (Vital, Essential, Desirable) analysis in hospital/manufacturing stores management?",
+    "question_hi": "अस्पताल/विनिर्माण भंडार प्रबंधन में ABC विश्लेषण और VED (अति-आवश्यक, आवश्यक, वांछनीय) विश्लेषण एक साथ कैसे उपयोग होते हैं?",
+    "options_en": [
+      "ABC classifies strictly by alphabetical part names A to Z",
+      "ABC classifies by annual rupee consumption value (Pareto 70-80% value in ~10-20% A items); VED classifies by operational criticality; Category I (AV, AE, AD, BV, CV) gets strictest tight control",
+      "VED applies only to finished luxury consumer cars",
+      "C-Desirable items receive tighter executive audit than A-Vital"
+    ],
+    "options_hi": [
+      "अक्षर क्रम से",
+      "ABC वार्षिक मुद्रा खपत मूल्य (परेटो नियम) पर और VED परिचालन अनिवार्यता पर वर्गीकरण करता है; श्रेणी-I (AV, AE, BV, CV आदि) पर सर्वाधिक सख्त नियंत्रण रखा जाता है",
+      "केवल लक्जरी कारों पर",
+      "CD मदों पर सख्त नियंत्रण"
+    ],
+    "correct_option": 1,
+    "explanation_en": "A low-rupee spare fuse (Class C) that halts the whole factory or ICU ventilator (Vital) must NEVER stock out — ABC-VED catches CV items!",
+    "explanation_hi": "यदि कोई सस्ती वस्तु (C) जीवन-रक्षक या उत्पादन हेतु अति-आवश्यक (V) हो तो उसकी कमी खतरनाक होती है; अतः ABC-VED मैट्रिक्स दोनों का संतुलन रखता है।",
+    "shortcut_en": "A low-rupee spare fuse (Class C) that halts the whole factory or ICU ventilator (Vital) must NEVER stock out — ABC-VED catches CV items!",
+    "shortcut_hi": "यदि कोई सस्ती वस्तु (C) जीवन-रक्षक या उत्पादन हेतु अति-आवश्यक (V) हो तो उसकी कमी खतरनाक होती है; अतः ABC-VED मैट्रिक्स दोनों का संतुलन रखता ",
+    "formula_text": "ABC = Annual Rupee Value (Pareto) | VED = Operational Criticality",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — Business Environment",
+    "topic_name": "Balance Sheet Currency Depreciation J-Curve",
+    "difficulty": "hard",
+    "question_en": "In International Trade Economics, why does a steep currency depreciation (e.g., Rupee falling) often WORSEN the trade deficit initially in the short run before improving it later — known as the \"J-Curve Effect\"?",
+    "question_hi": "अंतर्राष्ट्रीय व्यापार अर्थशास्त्र में मुद्रा के तीव्र अवमूल्यन से व्यापार घाटा दीर्घकाल में सुधरने से पहले अल्पकाल में और अधिक क्यों बिगड़ जाता है जिसे \"J-वक्र प्रभाव\" (J-Curve Effect) कहते हैं?",
+    "options_en": [
+      "Because domestic exports instantly double within 24 hours",
+      "Because foreign countries immediately stop buying cheaper goods forever",
+      "Because in the short run import/export contracts are rigid (inelastic volumes): import bills jump instantly in domestic currency while export volumes take months to expand (until Marshall-Lerner condition |PED_x + PED_m| > 1 holds)",
+      "Because central bank printing automatically reverses GDP to negative"
+    ],
+    "options_hi": [
+      "निर्यात 24 घंटे में दोगुने",
+      "विदेशी खरीद स्थायी बंद",
+      "क्योंकि अल्पकाल में पुराने अनुबंध व मात्राएं बेलोचदार रहती हैं जिससे आयात बिल तुरंत बढ़ जाते हैं, और निर्यात मात्रा बढ़ने में समय लगता है (जब तक मार्शल-लर्नर शर्त > 1 न हो)",
+      "GDP शून्य"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Marshall-Lerner Condition: Devaluation improves trade balance in the medium/long run only if sum of export & import price elasticities exceeds 1.",
+    "explanation_hi": "अल्पकाल में मात्राएं तुरंत न बदलने से मूल्य प्रभाव हावी रहता है (घाटा बढ़ता है), फिर धीरे-धीरे लोच बढ़ने पर निर्यात बढ़कर सुधार लाता है — यही J-आकार का वक्र है।",
+    "shortcut_en": "Marshall-Lerner Condition: Devaluation improves trade balance in the medium/long run only if sum of export & import price elasticities excee",
+    "shortcut_hi": "अल्पकाल में मात्राएं तुरंत न बदलने से मूल्य प्रभाव हावी रहता है (घाटा बढ़ता है), फिर धीरे-धीरे लोच बढ़ने पर निर्यात बढ़कर सुधार लाता है — यह",
+    "formula_text": "J-Curve: Short-run Price effect worsens deficit -> Long-run Volume (Marshall-Lerner > 1) improves",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — Corporate Governance",
+    "topic_name": "Insider Trading UPSI SEBI PIT",
+    "difficulty": "hard",
+    "question_en": "Under SEBI (Prohibition of Insider Trading) Regulations, 2015, what is \"UPSI\" and when does a Trading Window closure apply to Designated Persons?",
+    "question_hi": "SEBI (इनसाइडर ट्रेडिंग निषेध) विनियम 2015 के अंतर्गत \"UPSI\" क्या है और नामित व्यक्तियों (Designated Persons) के लिए ट्रेडिंग विंडो कब बंद रहती है?",
+    "options_en": [
+      "Unpublished Price Sensitive Information (financial results, dividends, M&A); Trading Window closes from end of every quarter until 48 hours after public declaration of financial results",
+      "Any public newspaper article already posted on BSE; closes for 2 hours",
+      "CEO personal vacation schedule; never closes",
+      "Historical 5-year old annual report; closes every Monday"
+    ],
+    "options_hi": [
+      "अप्रकाशित मूल्य संवेदनशील सूचना (वित्तीय परिणाम, लाभांश, विलय); प्रत्येक तिमाही के अंत से वित्तीय परिणाम सार्वजनिक होने के 48 घंटे बाद तक ट्रेडिंग विंडो बंद रहती है",
+      "सार्वजनिक समाचार",
+      "CEO छुट्टी",
+      "5 साल पुरानी रिपोर्ट"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Designated persons and immediate relatives are barred from trading shares while in possession of UPSI or during mandatory blackout windows.",
+    "explanation_hi": "वित्तीय परिणाम/विलय जैसी अप्रकाशित मूल्य संवेदनशील जानकारी (UPSI) के आधार पर शेयर खरीदना-बेचना गैरकानूनी है; तिमाही अंत से परिणाम के 48 घंटे बाद तक ट्रेडिंग बंद रहती है।",
+    "shortcut_en": "Designated persons and immediate relatives are barred from trading shares while in possession of UPSI or during mandatory blackout windows.",
+    "shortcut_hi": "वित्तीय परिणाम/विलय जैसी अप्रकाशित मूल्य संवेदनशील जानकारी (UPSI) के आधार पर शेयर खरीदना-बेचना गैरकानूनी है; तिमाही अंत से परिणाम के 48 घंटे",
+    "formula_text": "UPSI = Unpublished Price Sensitive Info | Window opens 48h post results",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — E-Commerce",
+    "topic_name": "Attribution Models First vs Last Click",
+    "difficulty": "hard",
+    "question_en": "A customer discovers a brand via an Instagram Reel (Day 1), reads a Google Search blog review (Day 3), and finally buys after clicking an Email Promo Code (Day 5). Compare Last-Click Attribution vs Linear Multi-Touch Attribution:",
+    "question_hi": "एक ग्राहक दिन 1 को Instagram Reel से ब्रांड देखता है, दिन 3 को Google ब्लॉग पढ़ता है, और दिन 5 को Email प्रोमो क्लिक से खरीदता है। लास्ट-क्लिक बनाम लीनियर मल्टी-टच एट्रिब्यूशन की तुलना कीजिए:",
+    "options_en": [
+      "First-Click gives 100% credit to Email Promo Code",
+      "Last-Click splits credit equally across all 3 ads",
+      "Last-Click gives 100% credit solely to Email (ignoring top-of-funnel Instagram/Blog); Linear splits credit equally (33.3% each) across all three touchpoints",
+      "Multi-Touch Attribution only counts offline TV commercials"
+    ],
+    "options_hi": [
+      "फर्स्ट-क्लिक ईमेल को 100% देता है",
+      "लास्ट-क्लिक बराबर बांटता है",
+      "लास्ट-क्लिक पूरा 100% श्रेय केवल ईमेल को देता है (ऊपरी चैनलों की अनदेखी); लीनियर तीनों स्पर्श-बिंदुओं को बराबर 33.3% श्रेय बांटता है",
+      "केवल ऑफलाइन TV"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Data-driven and Time-Decay/Position-Based attribution prevent managers from mistakenly slashing Instagram awareness budgets!",
+    "explanation_hi": "केवल लास्ट-क्लिक देखने से ब्रांड जागरूकता वाले चैनलों (Instagram/Blog) का बजट गलती से कट सकता है, इसलिए मल्टी-टच एट्रिब्यूशन अधिक यथार्थवादी है।",
+    "shortcut_en": "Data-driven and Time-Decay/Position-Based attribution prevent managers from mistakenly slashing Instagram awareness budgets!",
+    "shortcut_hi": "केवल लास्ट-क्लिक देखने से ब्रांड जागरूकता वाले चैनलों (Instagram/Blog) का बजट गलती से कट सकता है, इसलिए मल्टी-टच एट्रिब्यूशन अधिक यथार्थवादी",
+    "formula_text": "Last-Click=100% final step | Linear=Equal across all touchpoints",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — Financial Management",
+    "topic_name": "Options Intrinsic vs Time Value",
+    "difficulty": "hard",
+    "question_en": "Nifty 50 spot index trades at 24,500. A European Call option with Strike Price 24,200 trades at a market premium of Rs. 420. Split this Rs. 420 premium into Intrinsic Value and Time Value.",
+    "question_hi": "निफ्टी 50 स्पॉट 24,500 पर है। स्ट्राइक 24,200 वाला एक कॉल ऑप्शन ₹420 के प्रीमियम पर ट्रेड कर रहा है। इस ₹420 को आंतरिक मूल्य (Intrinsic Value) और समय मूल्य (Time Value) में विभाजित कीजिए।",
+    "options_en": [
+      "Intrinsic Value = Rs. 420; Time Value = Rs. 0",
+      "Intrinsic Value = Rs. 0; Time Value = Rs. 420",
+      "Intrinsic Value = Rs. 300; Time Value = Rs. 120",
+      "Intrinsic Value = Rs. 200; Time Value = Rs. 220"
+    ],
+    "options_hi": [
+      "420 व 0",
+      "0 व 420",
+      "आंतरिक मूल्य = ₹300; समय मूल्य = ₹120",
+      "200 व 220"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Call Intrinsic Value = max(0, Spot - Strike) = max(0, 24,500 - 24,200) = Rs. 300 (In-the-Money). Time Value = Premium - Intrinsic = 420 - 300 = Rs. 120.",
+    "explanation_hi": "कॉल का आंतरिक मूल्य = max(0, 24500 - 24200) = ₹300। समय मूल्य = कुल प्रीमियम (420) - आंतरिक मूल्य (300) = ₹120।",
+    "shortcut_en": "Call Intrinsic Value = max(0, Spot - Strike) = max(0, 24,500 - 24,200) = Rs. 300 (In-the-Money). Time Value = Premium - Intrinsic = 420 - 30",
+    "shortcut_hi": "कॉल का आंतरिक मूल्य = max(0, 24500 - 24200) = ₹300। समय मूल्य = कुल प्रीमियम (420) - आंतरिक मूल्य (300) = ₹120।",
+    "formula_text": "Call IV = max(0, S - K) | Time Value = Premium - IV",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.B.A.",
+    "subject_name": "Finance, Ops & Strategy",
+    "chapter_name": "B.B.A. — Operations & Project Mgmt",
+    "topic_name": "Linear Programming Shadow Price",
+    "difficulty": "hard",
+    "question_en": "In Linear Programming sensitivity analysis, a manufacturing firm faces a scarce labour constraint of 100 hours, whose Dual (Shadow) Price is Rs. 45/hour. What does this Shadow Price indicate economically?",
+    "question_hi": "लीनियर प्रोग्रामिंग संवेदनशीलता विश्लेषण में किसी कंपनी के 100 श्रम घंटे के अवरोध का शैडो प्राइस (Shadow Price) ₹45/घंटा है। यह आर्थिक रूप से क्या दर्शाता है?",
+    "options_en": [
+      "Adding 1 extra labour hour (within allowable basis range) increases maximum total profit by Rs. 45 (so overtime is worthwhile up to Rs. 45/hr premium)",
+      "All 100 labour hours are currently sitting idle unused",
+      "Each extra hour REDUCES profit by Rs. 45",
+      "Original selling price of every product is Rs. 45"
+    ],
+    "options_hi": [
+      "प्रत्येक 1 अतिरिक्त श्रम घंटा मिलने पर (अनुमेय सीमा के भीतर) अधिकतम कुल लाभ ₹45 बढ़ेगा",
+      "श्रम घंटे बेकार पड़े हैं",
+      "लाभ ₹45 घटेगा",
+      "विक्रय मूल्य ₹45"
+    ],
+    "correct_option": 0,
+    "explanation_en": "By Complementary Slackness: a binding (0-slack) constraint has a positive Shadow Price, whereas any non-binding resource with positive slack MUST have Shadow Price = 0!",
+    "explanation_hi": "बाध्यकारी संसाधन (जिसमें कोई अतिरिक्त स्लैक न हो) का शैडो प्राइस बताता है कि उस संसाधन की 1 और इकाई मिलने पर कुल उद्देश्य लाभ कितना बढ़ेगा (गैर-बाध्यकारी संसाधन का शैडो प्राइस 0 होता है)।",
+    "shortcut_en": "By Complementary Slackness: a binding (0-slack) constraint has a positive Shadow Price, whereas any non-binding resource with positive slack",
+    "shortcut_hi": "बाध्यकारी संसाधन (जिसमें कोई अतिरिक्त स्लैक न हो) का शैडो प्राइस बताता है कि उस संसाधन की 1 और इकाई मिलने पर कुल उद्देश्य लाभ कितना बढ़ेगा (",
+    "formula_text": "Shadow Price = Marginal Profit gain per +1 unit of binding constraint",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "cuet-ug",
+      "sbi-po-prelims"
+    ]
+  }
+]
