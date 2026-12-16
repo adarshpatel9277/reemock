@@ -1,0 +1,1702 @@
+[
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "Mole Concept",
+    "topic_name": "Molarity Dilution Formula M1V1 = M2V2",
+    "difficulty": "easy",
+    "question_en": "How much **water (`in mL`)** must be added to **`200 mL` of `0.5 M HCl`** to dilute it precisely to a **`0.1 M HCl`** solution?",
+    "question_hi": "**`0.5 M HCl` के `200 mL`** विलयन को तनु करके **`0.1 M`** बनाने के लिए उसमें **कितना जल (`mL` में)** मिलाना होगा?",
+    "options_en": [
+      "1,000 mL",
+      "200 mL",
+      "400 mL",
+      "800 mL"
+    ],
+    "options_hi": [
+      "1,000 mL",
+      "200 mL",
+      "400 mL",
+      "800 mL"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Dilution law `M₁ V₁ = M₂ V₂` => `0.5 × 200 = 0.1 × V₂` => `V₂ = 1,000 mL`. Watch the exact wording: **Volume of water ADDED** `= V₂ - V₁ = 1,000 - 200 = 800 mL`!",
+    "explanation_hi": "`M₁V₁ = M₂V₂` => `V₂ = 1,000 mL`। मिलाए जाने वाले जल का आयतन `= 1,000 - 200 = 800 mL`।",
+    "shortcut_en": "Dilution law `M₁ V₁ = M₂ V₂` => `0.5 × 200 = 0.1 × V₂` => `V₂ = 1,000 mL`. Watch the exact wording: **Volume of water ADDED** `= V₂ - V₁ = 1",
+    "shortcut_hi": "`M₁V₁ = M₂V₂` => `V₂ = 1,000 mL`। मिलाए जाने वाले जल का आयतन `= 1,000 - 200 = 800 mL`।",
+    "formula_text": "Water added = V2 - V1 = 800 mL",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "Atomic Structure",
+    "topic_name": "Quantum Numbers Valid Set Orbital 3d vs 2d",
+    "difficulty": "easy",
+    "question_en": "Which set of four quantum numbers **`(n, l, m_l, m_s)`** is **IMPOSSIBLE / INVALID** for an electron inside an atom?",
+    "question_hi": "निम्नलिखित में से क्वांटम संख्याओं **`(n, l, m_l, m_s)`** का कौन-सा समुच्चय किसी इलेक्ट्रॉन के लिए **असंभव / अमान्य** है?",
+    "options_en": [
+      "n = 3, l = 2, m_l = -2, m_s = -1/2",
+      "n = 3, l = 3, m_l = -2, m_s = +1/2 (`since l cannot equal n; max l = n - 1`)",
+      "n = 4, l = 0, m_l = 0, m_s = +1/2",
+      "n = 2, l = 1, m_l = +1, m_s = -1/2"
+    ],
+    "options_hi": [
+      "n = 3, l = 2, m = -2",
+      "n = 3, l = 3, m_l = -2, m_s = +1/2 (`l का मान सदैव 0 से n-1 के मध्य होता है, l = n असंभव है`)",
+      "n = 4, l = 0, m = 0",
+      "n = 2, l = 1, m = +1"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Quantum rules: `l ∈ {0, 1, ..., n - 1}`, `m_l ∈ {-l, ..., +l}`, `m_s ∈ {+1/2, -1/2}`. Hence `3f` (`n=3, l=3`) and `2d` (`n=2, l=2`) orbitals do NOT exist!",
+    "explanation_hi": "दिगंशी क्वांटम संख्या `l` सदैव `0` से `n - 1` तक होती है, अतः `n = 3, l = 3` (`3f` कक्षक) असंभव है।",
+    "shortcut_en": "Quantum rules: `l ∈ {0, 1, ..., n - 1}`, `m_l ∈ {-l, ..., +l}`, `m_s ∈ {+1/2, -1/2}`. Hence `3f` (`n=3, l=3`) and `2d` (`n=2, l=2`) orbitals",
+    "shortcut_hi": "दिगंशी क्वांटम संख्या `l` सदैव `0` से `n - 1` तक होती है, अतः `n = 3, l = 3` (`3f` कक्षक) असंभव है।",
+    "formula_text": "0 ≤ l ≤ n - 1",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "Chemical Bonding",
+    "topic_name": "Bond Order O2, O2+, O2- Molecular Orbital Theory",
+    "difficulty": "easy",
+    "question_en": "According to **Molecular Orbital Theory (`MOT`)**, arrange **`O₂`**, **`O₂⁺`**, and **`O₂⁻`** in ascending order of **Bond Order (`and Bond Stability`)**:",
+    "question_hi": "**आण्विक कक्षक सिद्धांत (`MOT`)** के अनुसार **`O₂`**, **`O₂⁺`**, और **`O₂⁻`** को **बंध कोटि (`Bond Order`) के बढ़ते क्रम (`आरोही`)** में व्यवस्थित करें:",
+    "options_en": [
+      "O2+ (1.5) < O2 (2.0) < O2- (2.5)",
+      "O2 (2.0) < O2- (2.5) < O2+ (3.0)",
+      "**O₂⁻ (`1.5`) < O₂ (`2.0`) < O₂⁺ (`2.5`)**",
+      "O2- < O2+ < O2"
+    ],
+    "options_hi": [
+      "O2+ < O2 < O2-",
+      "O2 < O2- < O2+",
+      "**O₂⁻ (`1.5`) < O₂ (`2.0`) < O₂⁺ (`2.5`)**",
+      "O2- < O2+ < O2"
+    ],
+    "correct_option": 2,
+    "explanation_en": "In `O₂` (`16 e⁻`, **Paramagnetic** due to 2 unpaired `π*` e⁻), removing one antibonding `π*` e⁻ raises Bond Order to `2.5` (`O₂⁺`); adding one drops it to `1.5` (`O₂⁻`; `O₂²⁻` is `1.0` & Diamagnetic!).",
+    "explanation_hi": "`O₂` (16 e⁻) की बंध कोटि `2.0`; `π*` प्रतिबंधी कक्षक से इलेक्ट्रॉन निकलने पर `O₂⁺` (`2.5`) व जुड़ने पर `O₂⁻` (`1.5`) होती है।",
+    "shortcut_en": "In `O₂` (`16 e⁻`, **Paramagnetic** due to 2 unpaired `π*` e⁻), removing one antibonding `π*` e⁻ raises Bond Order to `2.5` (`O₂⁺`); adding o",
+    "shortcut_hi": "`O₂` (16 e⁻) की बंध कोटि `2.0`; `π*` प्रतिबंधी कक्षक से इलेक्ट्रॉन निकलने पर `O₂⁺` (`2.5`) व जुड़ने पर `O₂⁻` (`1.5`) होती है।",
+    "formula_text": "BO: O2-(1.5) < O2(2.0) < O2+(2.5)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "Thermodynamics",
+    "topic_name": "Spontaneity Gibbs Free Energy ΔG = ΔH - TΔS Signs",
+    "difficulty": "easy",
+    "question_en": "A chemical reaction has **`ΔH > 0` (`endothermic`)** and **`ΔS > 0` (`entropy increases`)**. Under what temperature condition will this reaction become **spontaneous (`ΔG < 0`)**?",
+    "question_hi": "एक रासायनिक अभिक्रिया के लिए **`ΔH > 0` (`ऊष्माशोषी`)** व **`ΔS > 0` (`एन्ट्रॉपी बढ़ती है`)** है। यह अभिक्रिया किस तापमान की स्थिति में **स्वतःप्रवर्तित (`Spontaneous: ΔG < 0`)** होगी?",
+    "options_en": [
+      "Spontaneous **ONLY at HIGH temperatures** (`when TΔS > ΔH`)",
+      "Spontaneous at ALL temperatures from 0 K to infinity",
+      "Spontaneous ONLY at very LOW temperatures near 0 K",
+      "Never spontaneous at any temperature"
+    ],
+    "options_hi": [
+      "केवल **उच्च तापमान पर स्वतःप्रवर्तित** (`जब TΔS > ΔH हो`)",
+      "सभी तापमानों पर",
+      "केवल निम्न तापमान पर",
+      "कभी स्वतः नहीं"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Gibbs equation: `ΔG = ΔH - TΔS`. Summary table: `(-ΔH, +ΔS)` = always spontaneous; `(+ΔH, -ΔS)` = never spontaneous; `(-ΔH, -ΔS)` = low T; **`(+ΔH, +ΔS)` = HIGH T (`when T > ΔH/ΔS`)**!",
+    "explanation_hi": "`ΔG = ΔH - TΔS` में जब `ΔH > 0` व `ΔS > 0`, तो केवल उच्च तापमान (`TΔS > ΔH`) पर `ΔG < 0` (स्वतः) होता है।",
+    "shortcut_en": "Gibbs equation: `ΔG = ΔH - TΔS`. Summary table: `(-ΔH, +ΔS)` = always spontaneous; `(+ΔH, -ΔS)` = never spontaneous; `(-ΔH, -ΔS)` = low T; *",
+    "shortcut_hi": "`ΔG = ΔH - TΔS` में जब `ΔH > 0` व `ΔS > 0`, तो केवल उच्च तापमान (`TΔS > ΔH`) पर `ΔG < 0` (स्वतः) होता है।",
+    "formula_text": "+ΔH & +ΔS -> Spontaneous at High T",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "Ionic Equilibrium",
+    "topic_name": "Lewis Acid Base vs Bronsted Lowry Conjugate Pair NH3 BF3",
+    "difficulty": "easy",
+    "question_en": "Which species is the **Conjugate Acid** of **`NH₃`** and the **Conjugate Base** of **`H₂PO₄⁻`** respectively (`Brønsted–Lowry concept`)?",
+    "question_hi": "ब्रॉन्स्टेड-लॉरी सिद्धांत के अनुसार क्रमशः **`NH₃` का संयुग्मी अम्ल** और **`H₂PO₄⁻` का संयुग्मी क्षार** कौन-से हैं?",
+    "options_en": [
+      "NH2- and H3PO4",
+      "NH4+ and H3PO4",
+      "NH2- and PO4^3-",
+      "**NH₄⁺** (`add H⁺ to NH₃`) and **HPO₄²⁻** (`remove H⁺ from H₂PO₄⁻`)"
+    ],
+    "options_hi": [
+      "NH2- व H3PO4",
+      "NH4+ व H3PO4",
+      "NH2- व PO4^3-",
+      "**NH₄⁺** (`NH₃ + H⁺`) और **HPO₄²⁻** (`H₂PO₄⁻ - H⁺`)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Rule: **Conjugate Acid** = Base `+ H⁺`; **Conjugate Base** = Acid `- H⁺`! (Notice `H₂O`, `HCO₃⁻`, `H₂PO₄⁻` are **Amphoteric** — can both donate and accept `H⁺`).",
+    "explanation_hi": "संयुग्मी अम्ल = `क्षार + H⁺` (`NH₄⁺`); संयुग्मी क्षार = `अम्ल - H⁺` (`HPO₄²⁻`)।",
+    "shortcut_en": "Rule: **Conjugate Acid** = Base `+ H⁺`; **Conjugate Base** = Acid `- H⁺`! (Notice `H₂O`, `HCO₃⁻`, `H₂PO₄⁻` are **Amphoteric** — can both don",
+    "shortcut_hi": "संयुग्मी अम्ल = `क्षार + H⁺` (`NH₄⁺`); संयुग्मी क्षार = `अम्ल - H⁺` (`HPO₄²⁻`)।",
+    "formula_text": "Conj Acid = +H+ | Conj Base = -H+",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "Redox",
+    "topic_name": "Oxidation State of Cr in CrO5 Butterfly Peroxide Structure",
+    "difficulty": "easy",
+    "question_en": "What is the exact **oxidation number of Chromium (`Cr`)** in **Chromium Pentoxide (`CrO₅`)**, which possesses a \"butterfly\" peroxide structure?",
+    "question_hi": "तितली (`Butterfly`) जैसी परॉक्साइड संरचना वाले **क्रोमियम पेंटॉक्साइड (`CrO₅`)** में **क्रोमियम (`Cr`) की वास्तविक ऑक्सीकरण संख्या** कितनी है?",
+    "options_en": [
+      "+6",
+      "+10",
+      "+5",
+      "+4"
+    ],
+    "options_hi": [
+      "+6",
+      "+10",
+      "+5",
+      "+4"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Cr has max valence `+6` (`group 6`)! In `CrO₅`, **4 oxygens are in two peroxide (`-O-O-`) linkages (`oxidation state -1 each`)** and **1 is normal oxo (`=O`, `-2`)**: `x + 4(-1) + 1(-2) = 0` => **`x = +6`**! (`Same +6 applies to H₂SO₅ Caro's acid for S!`).",
+    "explanation_hi": "`CrO₅` में `4` परॉक्साइड ऑक्सीजन (`-1`) व `1` ऑक्सो (`-2`) होते हैं, अतः `x - 4 - 2 = 0 => Cr = +6` (न कि `+10`)।",
+    "shortcut_en": "Cr has max valence `+6` (`group 6`)! In `CrO₅`, **4 oxygens are in two peroxide (`-O-O-`) linkages (`oxidation state -1 each`)** and **1 is ",
+    "shortcut_hi": "`CrO₅` में `4` परॉक्साइड ऑक्सीजन (`-1`) व `1` ऑक्सो (`-2`) होते हैं, अतः `x - 4 - 2 = 0 => Cr = +6` (न कि `+10`)।",
+    "formula_text": "4 peroxide(-1) + 1 oxo(-2) -> Cr = +6",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "GOC Organic",
+    "topic_name": "Carbocation Stability Order 3° > 2° > 1° Benzyl Allyl",
+    "difficulty": "easy",
+    "question_en": "Arrange the following carbocations in **DECREASING order of stability** (`Most Stable to Least Stable`): *(i) `(CH₃)₃C⁺` (`3°`)*, *(ii) `(CH₃)₂CH⁺` (`2°`)*, *(iii) `CH₃CH₂⁺` (`1°`)*, *(iv) `CH₃⁺`*",
+    "question_hi": "निम्नलिखित कार्बधनायनों को **स्थिरता के घटते क्रम (`सबसे अधिक से कम`)** में व्यवस्थित करें: `(CH₃)₃C⁺`, `(CH₃)₂CH⁺`, `CH₃CH₂⁺`, `CH₃⁺`:",
+    "options_en": [
+      "CH3+ > CH3CH2+ > (CH3)2CH+ > (CH3)3C+",
+      "**`(CH₃)₃C⁺ (9 α-H) > (CH₃)₂CH⁺ (6 α-H) > CH₃CH₂⁺ (3 α-H) > CH₃⁺ (0 α-H)`**",
+      "(CH3)2CH+ > (CH3)3C+ > CH3+ > CH3CH2+",
+      "CH3CH2+ > (CH3)3C+ > CH3+"
+    ],
+    "options_hi": [
+      "CH3+ सबसे स्थायी",
+      "**`(CH₃)₃C⁺ (9 α-H) > (CH₃)₂CH⁺ (6 α-H) > CH₃CH₂⁺ (3 α-H) > CH₃⁺ (0 α-H)`**",
+      "2° > 3° > CH3+",
+      "1° > 3°"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Both **Hyperconjugation (`number of α-hydrogens: 9 > 6 > 3 > 0`)** and **`+I` inductive effect** stabilize `3° > 2° > 1° > methyl` carbocations! (`Carbanions reverse: CH₃⁻ > 1° > 2° > 3°!`).",
+    "explanation_hi": "अतिसंयुग्मन (`α-H संख्या: 9 > 6 > 3 > 0`) व `+I` प्रभाव से कार्बधनायन स्थिरता `3° > 2° > 1° > CH₃⁺` होती है।",
+    "shortcut_en": "Both **Hyperconjugation (`number of α-hydrogens: 9 > 6 > 3 > 0`)** and **`+I` inductive effect** stabilize `3° > 2° > 1° > methyl` carbocati",
+    "shortcut_hi": "अतिसंयुग्मन (`α-H संख्या: 9 > 6 > 3 > 0`) व `+I` प्रभाव से कार्बधनायन स्थिरता `3° > 2° > 1° > CH₃⁺` होती है।",
+    "formula_text": "Carbocation: 3° > 2° > 1° > Methyl",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "s-p-d-f Block",
+    "topic_name": "Lanthanide Contraction Cause & Zr-Hf Similar Radii",
+    "difficulty": "easy",
+    "question_en": "Why do **Zirconium (`Zr`, 4d)** and **Hafnium (`Hf`, 5d)** exhibit almost **identical atomic radii (`160 pm vs 159 pm`)** and nearly identical chemical properties?",
+    "question_hi": "**ज़िरकोनियम (`Zr`, 4d श्रेणी)** और **हैफ्नियम (`Hf`, 5d श्रेणी)** की **परमाण्विक त्रिज्याएँ लगभग समान (`160 pm` व `159 pm`)** व रासायनिक गुण अत्यधिक समान क्यों होते हैं?",
+    "options_en": [
+      "Inert Pair Effect of 6s orbitals in alkali metals",
+      "Hydrogen bonding in transition metals",
+      "**Lanthanoid Contraction** (`poor shielding of nuclear charge by the 14 inner 4f electrons`)",
+      "Sublimation of Argon"
+    ],
+    "options_hi": [
+      "अक्रिय युग्म प्रभाव",
+      "हाइड्रोजन बंधन",
+      "**लैंथेनॉइड संकुचन (`Lanthanoid Contraction`)** — `14 आंतरिक 4f इलेक्ट्रॉनों का अत्यंत दुर्बल परिरक्षण प्रभाव`",
+      "आर्गन ऊर्ध्वपातन"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Shielding power order: **`s > p > d > f`**. Since `4f` electrons shield poorly, effective nuclear charge climbs steadily across La -> Lu, shrinking `Hf` right back down to `Zr` size!",
+    "explanation_hi": "`4f` इलेक्ट्रॉनों का परिरक्षण प्रभाव (`Shielding`) अत्यंत कमजोर होने से प्रभावी नाभिकीय आवेश बढ़ता है और **लैंथेनॉइड संकुचन** के कारण `Zr` व `Hf` की त्रिज्या समान हो जाती है।",
+    "shortcut_en": "Shielding power order: **`s > p > d > f`**. Since `4f` electrons shield poorly, effective nuclear charge climbs steadily across La -> Lu, sh",
+    "shortcut_hi": "`4f` इलेक्ट्रॉनों का परिरक्षण प्रभाव (`Shielding`) अत्यंत कमजोर होने से प्रभावी नाभिकीय आवेश बढ़ता है और **लैंथेनॉइड संकुचन** के कारण `Zr` व",
+    "formula_text": "4f poor shielding -> Zr ≈ Hf",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "Chemical Kinetics",
+    "topic_name": "Zero Order vs First Order Half-Life Concentration Dependence",
+    "difficulty": "easy",
+    "question_en": "How does the **half-life (`t₁/₂`)** depend on the **initial reactant concentration (`[R]₀`)** for a **Zero-Order** vs a **First-Order** reaction?",
+    "question_hi": "**शून्य कोटि (`Zero-Order`)** और **प्रथम कोटि (`First-Order`)** अभिक्रियाओं की **अर्ध-आयु (`t₁/₂`)** अभिकारक की **प्रारंभिक सांद्रता (`[R]₀`)** पर कैसे निर्भर करती है?",
+    "options_en": [
+      "Zero-Order is independent of [R]0; First-Order is directly proportional to [R]0",
+      "First-Order half-life is proportional to 1/[R]0",
+      "Both are proportional to [R]0²",
+      "**Zero-Order**: **`t₁/₂ ∝ [R]₀¹`** (`= [R]₀ / 2k`); **First-Order**: **`t₁/₂` is completely independent of `[R]₀`** (`= 0.693 / k`)"
+    ],
+    "options_hi": [
+      "शून्य स्वतंत्र व प्रथम समानुपाती",
+      "प्रथम व्युत्क्रमानुपाती",
+      "दोनों [R]0² के समानुपाती",
+      "**शून्य कोटि**: **`t₁/₂ ∝ [R]₀`** (`[R]₀ / 2k`); **प्रथम कोटि**: **`t₁/₂`, `[R]₀` से पूर्णतः स्वतंत्र** (`0.693 / k`)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "General rule for `n`-th order reaction (`n ≠ 1`): **`t₁/₂ ∝ [R]₀^(1 - n)`**! Verify: `n=0` -> `[R]₀¹`; `n=1` -> `[R]₀⁰` (`independent!`); `n=2` -> `1/[R]₀`.",
+    "explanation_hi": "`n`-वीं कोटि हेतु सूत्र: `t₁/₂ ∝ [R]₀^(1-n)`। शून्य कोटि में `[R]₀` के समानुपाती व प्रथम कोटि में `[R]₀` से स्वतंत्र।",
+    "shortcut_en": "General rule for `n`-th order reaction (`n ≠ 1`): **`t₁/₂ ∝ [R]₀^(1 - n)`**! Verify: `n=0` -> `[R]₀¹`; `n=1` -> `[R]₀⁰` (`independent!`); `n",
+    "shortcut_hi": "`n`-वीं कोटि हेतु सूत्र: `t₁/₂ ∝ [R]₀^(1-n)`। शून्य कोटि में `[R]₀` के समानुपाती व प्रथम कोटि में `[R]₀` से स्वतंत्र।",
+    "formula_text": "t1/2 ∝ [R]0^(1-n)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "Solutions",
+    "topic_name": "Henry Law Gas Solubility Temperature & Scuba Bends",
+    "difficulty": "easy",
+    "question_en": "Why do **aquatic species stay more comfortable in cold water** than warm water, and why do scuba divers carry **Helium-diluted (`11.7% He + 56.2% N₂ + 32.1% O₂`) cylinders** (`Henry's Law`)?",
+    "question_hi": "**जलीय जीव ठंडे पानी में अधिक आराम से क्यों रहते हैं**, तथा गोताखोर **हीलियम-मिश्रित ऑक्सीजन टैंक** क्यों ले जाते हैं (`हेनरी का नियम`)?",
+    "options_en": [
+      "Warm water dissolves 5 times more O2 because KH drops at high temperature",
+      "Cold water gives lower **Henry's constant `K_H`** -> **higher dissolved O₂**; adding low-solubility **Helium** prevents painful nitrogen bubbles (**Bends / decompression sickness**) during ascent",
+      "Helium dissolves explosively into blood vessels making nitrogen bubbles larger",
+      "Henry's constant KH is strictly independent of gas identity"
+    ],
+    "options_hi": [
+      "गर्म जल में 5 गुना अधिक O2",
+      "ठंडे जल में `K_H` कम होने से **अधिक O₂ घुलती है**; **हीलियम** (`कम घुलनशील`) मिलाने से सतह पर लौटते समय रक्त में नाइट्रोजन बुलबुलों (`बेंड्स`) से बचाव होता है",
+      "हीलियम बुलबुले बढ़ाता है",
+      "KH गैस से स्वतंत्र है"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Henry's Law: `p = K_H · x`. **Higher `K_H` => LOWER solubility**! Raising temperature raises `K_H` -> lowers dissolved gas (`O₂`).",
+    "explanation_hi": "`p = K_H · x` में उच्च `K_H` का अर्थ **कम घुलनशीलता** है। ताप घटने पर `K_H` घटता है और जल में अधिक O₂ घुलती है।",
+    "shortcut_en": "Henry's Law: `p = K_H · x`. **Higher `K_H` => LOWER solubility**! Raising temperature raises `K_H` -> lowers dissolved gas (`O₂`).",
+    "shortcut_hi": "`p = K_H · x` में उच्च `K_H` का अर्थ **कम घुलनशीलता** है। ताप घटने पर `K_H` घटता है और जल में अधिक O₂ घुलती है।",
+    "formula_text": "Lower KH -> Higher solubility",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "Electrochemistry",
+    "topic_name": "Standard Hydrogen Electrode SHE EMF 0.00 V & Electrochemical Series",
+    "difficulty": "easy",
+    "question_en": "Which metal pair below will **DISPLACE `H₂` gas from dilute `HCl`**, given standard reduction potentials: `E°(Zn²⁺/Zn) = -0.76 V`, `E°(Fe²⁺/Fe) = -0.44 V`, `E°(Cu²⁺/Cu) = +0.34 V`, `E°(Ag⁺/Ag) = +0.80 V`?",
+    "question_hi": "मानक अपचयन विभव (`Zn = -0.76 V, Fe = -0.44 V, Cu = +0.34 V, Ag = +0.80 V`) के आधार पर कौन-सा धातु युग्म **तनु `HCl` से `H₂` गैस विस्थापित करेगा**?",
+    "options_en": [
+      "**Zinc (`Zn`) and Iron (`Fe`)** (`negative E° — stronger reducing agents than H₂`)",
+      "Copper (Cu) and Silver (Ag)",
+      "Silver (Ag) and Gold (Au)",
+      "Copper (Cu) and Zinc (Zn)"
+    ],
+    "options_hi": [
+      "**जिंक (`Zn`) तथा आयरन (`Fe`)** (`ऋणात्मक E° — हाइड्रोजन से प्रबल अपचायक`)",
+      "तांबा (Cu) व चांदी (Ag)",
+      "चांदी (Ag) व सोना (Au)",
+      "तांबा (Cu) व जिंक (Zn)"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Metals with **`E° < 0` (`above H₂` in reactivity series)** reduce `H⁺` to `H₂(g)` cleanly in dilute non-oxidizing acids; `Cu, Ag, Au` (`E° > 0`) do NOT displace `H₂` from dilute HCl!",
+    "explanation_hi": "जिन धातुओं का मानक अपचयन विभव `E° < 0` (`Zn, Fe`) है, वे तनु अम्लों से `H₂` विस्थापित करती हैं; `Cu, Ag, Au` (`E° > 0`) नहीं करतीं।",
+    "shortcut_en": "Metals with **`E° < 0` (`above H₂` in reactivity series)** reduce `H⁺` to `H₂(g)` cleanly in dilute non-oxidizing acids; `Cu, Ag, Au` (`E° >",
+    "shortcut_hi": "जिन धातुओं का मानक अपचयन विभव `E° < 0` (`Zn, Fe`) है, वे तनु अम्लों से `H₂` विस्थापित करती हैं; `Cu, Ag, Au` (`E° > 0`) नहीं करतीं।",
+    "formula_text": "E° < 0 -> displaces H2 from dil. acid",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "p-Block Elements",
+    "topic_name": "NH3 vs PH3 vs SbH3 Boiling Point & Basicity Hydrides Group 15",
+    "difficulty": "easy",
+    "question_en": "Among Group 15 Hydrides (**`NH₃, PH₃, AsH₃, SbH₃, BiH₃`**), identify the **HIGHEST Boiling Point** vs **STRONGEST Reducing Agent** vs **STRONGEST Base**:",
+    "question_hi": "वर्ग 15 के हाइड्राइडों (**`NH₃, PH₃, AsH₃, SbH₃, BiH₃`**) में क्रमशः **सर्वाधिक क्वथनांक**, **प्रबलतम अपचायक**, और **प्रबलतम क्षार** कौन-से हैं?",
+    "options_en": [
+      "NH3 is the strongest reducing agent and weakest base",
+      "PH3 has a higher boiling point than NH3 and BiH3 both",
+      "Highest Boiling Point: **`BiH₃ > SbH₃ > NH₃ > AsH₃ > PH₃`** (`NH₃ beats PH₃/AsH₃ via H-bonding!`); Strongest Reducing Agent: **`BiH₃`**; Strongest Base: **`NH₃`**",
+      "Basic strength increases from NH3 to BiH3"
+    ],
+    "options_hi": [
+      "NH3 प्रबलतम अपचायक",
+      "PH3 का क्वथनांक सर्वाधिक",
+      "सर्वाधिक क्वथनांक: **`BiH₃`** (`तथा NH₃ > PH₃, AsH₃ हाइड्रोजन बंध के कारण`); प्रबलतम अपचायक: **`BiH₃`**; प्रबलतम क्षार: **`NH₃`**",
+      "क्षारीयता नीचे बढ़ती है"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Watch NCERT Group 15-16-17 boiling point nuance: In Group 16 (`H₂O` wins all!) & Group 17 (`HF` wins `HCl/HBr/HI`!), whereas in Group 15 **`SbH₃` & `BiH₃` beat `NH₃`** (`huge molar mass van der Waals > NH₃ H-bonding`) — still `NH₃ >> PH₃`!",
+    "explanation_hi": "वर्ग 15 में `NH₃` प्रबलतम क्षार है पर `BiH₃` प्रबलतम अपचायक; क्वथनांक क्रम `PH₃ < AsH₃ < NH₃ < SbH₃ < BiH₃` है।",
+    "shortcut_en": "Watch NCERT Group 15-16-17 boiling point nuance: In Group 16 (`H₂O` wins all!) & Group 17 (`HF` wins `HCl/HBr/HI`!), whereas in Group 15 **`",
+    "shortcut_hi": "वर्ग 15 में `NH₃` प्रबलतम क्षार है पर `BiH₃` प्रबलतम अपचायक; क्वथनांक क्रम `PH₃ < AsH₃ < NH₃ < SbH₃ < BiH₃` है।",
+    "formula_text": "G15: Base=NH3 | Red=BiH3 | BP: BiH3>SbH3>NH3",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "Organic Functional",
+    "topic_name": "Markovnikov Rule vs Kharasch Peroxide Effect HBr Only",
+    "difficulty": "easy",
+    "question_en": "Propene (`CH₃-CH=CH₂`) reacts with **`HBr` in the PRESENCE of Organic Peroxide (`(C₆H₅COO)₂`)** to give **1-Bromopropane** (`Anti-Markovnikov` via free-radical mechanism). Why does this **Peroxide / Kharasch Effect** work ONLY with **`HBr`** and NOT `HCl` or `HI`?",
+    "question_hi": "प्रोपीन (`CH₃-CH=CH₂`) पेरॉक्साइड की उपस्थिति में **`HBr`** से अभिक्रिया कर **1-ब्रोमोप्रोपेन (`एंटी-मार्कोवनिकॉफ`)** देता है। यह **खराश / पेरॉक्साइड प्रभाव** केवल **`HBr`** के साथ ही क्यों होता है (`HCl` या `HI` के साथ नहीं)?",
+    "options_en": [
+      "Because HBr is ionic while HCl and HI are non-polar gases",
+      "Because peroxides neutralize Chlorine and Iodine protons instantly",
+      "Because Bromine has higher electronegativity than Fluorine",
+      "Only with `HBr` are **BOTH free-radical propagation steps exothermic** (`H-Cl` bond is too strong to break endothermically; `I•` radicals combine into `I₂` instead of adding endothermically to alkene)"
+    ],
+    "options_hi": [
+      "HBr आयनिक है",
+      "पेरॉक्साइड Cl-I को उदासीन करता है",
+      "ब्रोमीन की विद्युत ऋणात्मकता > F",
+      "केवल `HBr` में मुक्त-मूलक संचरण के **दोनों पद ऊष्माक्षेपी (`Exothermic`)** होते हैं (`H-Cl` बंध बहुत मजबूत है और `I•` आपस में जुड़कर `I₂` बना लेते हैं)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Classic NCERT Class 12 Haloalkanes mechanism question! Without peroxide, `HBr` adds Markovnikov (`2-Bromopropane` via `2° carbocation`).",
+    "explanation_hi": "केवल `HBr` के साथ मुक्त-मूलक क्रियाविधि के दोनों संचरण पद ऊष्माक्षेपी होने से पेरॉक्साइड प्रभाव कार्य करता है।",
+    "shortcut_en": "Classic NCERT Class 12 Haloalkanes mechanism question! Without peroxide, `HBr` adds Markovnikov (`2-Bromopropane` via `2° carbocation`).",
+    "shortcut_hi": "केवल `HBr` के साथ मुक्त-मूलक क्रियाविधि के दोनों संचरण पद ऊष्माक्षेपी होने से पेरॉक्साइड प्रभाव कार्य करता है।",
+    "formula_text": "Kharasch Effect = HBr only (both propagation steps exothermic)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "Polymers & Biomolecules",
+    "topic_name": "Essential vs Non-Essential Amino Acids Zwitterion Isoelectric",
+    "difficulty": "easy",
+    "question_en": "At the **Isoelectric Point (`pI`)**, an α-amino acid (`like Glycine or Alanine`) exists predominantly in neutral aqueous solution as a **dipolar ion (`⁺H₃N–CH(R)–COO⁻`)** called a:",
+    "question_hi": "**समविभव बिंदु (`Isoelectric Point`)** पर उदासीन जलीय विलयन में α-अमीनो अम्ल (`⁺H₃N–CH(R)–COO⁻` द्विध्रुवी आयन के रूप में) क्या कहलाता है?",
+    "options_en": [
+      "Free Radical Carbene",
+      "Zwitterion (`उभयाविष्ट आयन` — net formal charge = 0, exhibits zero migration in electric field)",
+      "Anhydrous Micelle",
+      "Carbocation Ester"
+    ],
+    "options_hi": [
+      "मुक्त मूलक कार्बीन",
+      "ज़्विटरआयन (`Zwitterion / उभयाविष्ट आयन`, कुल आवेश = 0)",
+      "मिसेल",
+      "एस्टर"
+    ],
+    "correct_option": 1,
+    "explanation_en": "All 20 natural amino acids EXCEPT **Glycine (`H₂N-CH₂-COOH`)** are **optically active (`chiral α-C`)** and belong to the **L-configuration**!",
+    "explanation_hi": "समविभव बिंदु (pI) पर अमीनो अम्ल द्विध्रुवी **ज़्विटरआयन** रूप में रहता है; ग्लाइसिन को छोड़कर शेष सभी α-अमीनो अम्ल प्रकाशिक सक्रिय (Chiral, L-विन्यास) होते हैं।",
+    "shortcut_en": "All 20 natural amino acids EXCEPT **Glycine (`H₂N-CH₂-COOH`)** are **optically active (`chiral α-C`)** and belong to the **L-configuration**",
+    "shortcut_hi": "समविभव बिंदु (pI) पर अमीनो अम्ल द्विध्रुवी **ज़्विटरआयन** रूप में रहता है; ग्लाइसिन को छोड़कर शेष सभी α-अमीनो अम्ल प्रकाशिक सक्रिय (Chiral, ",
+    "formula_text": "Dipolar amino acid = Zwitterion",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "d & f Block",
+    "topic_name": "Potassium Permanganate KMnO4 Equivalents Acidic Neutral Basic",
+    "difficulty": "easy",
+    "question_en": "Verify the exact **n-factor (`electrons gained per MnO₄⁻`)** and final Mn product when **KMnO₄ (`Mn = +7`)** acts as an oxidizing agent in **(a) Strongly Acidic**, **(b) Neutral / Faintly Alkaline**, and **(c) Strongly Alkaline** media:",
+    "question_hi": "जब **KMnO₄ (`Mn = +7`)** ऑक्सीकारक के रूप में क्रमशः **(a) अम्लीय**, **(b) उदासीन/हल्के क्षारीय**, व **(c) प्रबल क्षारीय** माध्यम में कार्य करता है, तो **n-कारक (`ग्रहण किए गए इलेक्ट्रॉन`)** व अंतिम Mn उत्पाद क्या बनते हैं?",
+    "options_en": [
+      "(a) Acidic: **`n = 5` -> `Mn²⁺`**; (b) Neutral/Faintly Alkaline: **`n = 3` -> `MnO₂`**; (c) Strongly Alkaline: **`n = 1` -> `MnO₄²⁻` (`Manganate green`)**",
+      "Acidic: n = 1; Neutral: n = 5; Alkaline: n = 7",
+      "Acidic produces MnO2 (`+4`); Neutral produces Mn2+ (`+2`)",
+      "n-factor is constant at 3 in all pH conditions"
+    ],
+    "options_hi": [
+      "(a) अम्लीय: **`n = 5` -> `Mn²⁺`**; (b) उदासीन: **`n = 3` -> `MnO₂`**; (c) प्रबल क्षारीय: **`n = 1` -> `MnO₄²⁻` (`हरा मैंगनेट`)**",
+      "अम्लीय n=1, उदासीन n=5",
+      "अम्लीय में MnO2 बनता है",
+      "सदैव n = 3 नियत"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Easy **5–3–1** KMnO₄ mnemonic (`Acidic -> Neutral -> Strongly Basic`): oxidation state drops `+7 -> +2` (`5 e⁻`), `+7 -> +4` (`3 e⁻`), `+7 -> +6` (`1 e⁻`)! Meanwhile **K₂Cr₂O₇** in acidic medium gives `n = 6` (`2 × (+6 -> +3)` Cr³⁺ green!).",
+    "explanation_hi": "KMnO₄ का n-फैक्टर **5–3–1** (अम्लीय `Mn²⁺`, उदासीन `MnO₂`, प्रबल क्षारीय `MnO₄²⁻`); जबकि अम्लीय `K₂Cr₂O₇` का `n = 6` होता है।",
+    "shortcut_en": "Easy **5–3–1** KMnO₄ mnemonic (`Acidic -> Neutral -> Strongly Basic`): oxidation state drops `+7 -> +2` (`5 e⁻`), `+7 -> +4` (`3 e⁻`), `+7 -",
+    "shortcut_hi": "KMnO₄ का n-फैक्टर **5–3–1** (अम्लीय `Mn²⁺`, उदासीन `MnO₂`, प्रबल क्षारीय `MnO₄²⁻`); जबकि अम्लीय `K₂Cr₂O₇` का `n = 6` होता है।",
+    "formula_text": "KMnO4 n-factor: Acid=5, Neutral=3, Base=1",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "Mole & Stoichiometry",
+    "topic_name": "Limiting Reagent Ammonia Haber N2 + 3H2 -> 2NH3 Mass",
+    "difficulty": "moderate",
+    "question_en": "**`56 g` of Nitrogen gas (`N₂`, M = 28)** reacts completely with **`18 g` of Hydrogen gas (`H₂`, M = 2)** to form Ammonia (`N₂ + 3H₂ -> 2NH₃`). Identify the **Limiting Reagent** and the **maximum mass of `NH₃` (`M = 17`) produced**:",
+    "question_hi": "**`56 ग्राम` नाइट्रोजन (`N₂`)** की अभिक्रिया **`18 ग्राम` हाइड्रोजन (`H₂`)** से कराकर अमोनिया (`N₂ + 3H₂ -> 2NH₃`) बनाई जाती है। **सीमांत अभिकर्मक (`Limiting Reagent`)** व प्राप्त **अमोनिया (`NH₃`) की अधिकतम मात्रा** ज्ञात कीजिए:",
+    "options_en": [
+      "H₂ is Limiting; 102 g NH₃",
+      "N₂ is Limiting; 34 g NH₃",
+      "Neither is limiting; 74 g NH₃",
+      "N₂ is Limiting; 68 g NH₃"
+    ],
+    "options_hi": [
+      "H₂ सीमांत; 102 ग्राम NH₃",
+      "N₂ सीमांत; 34 ग्राम NH₃",
+      "74 ग्राम NH₃",
+      "N₂ सीमांत; 68 ग्राम NH₃"
+    ],
+    "correct_option": 3,
+    "explanation_en": "`n(N₂) = 56/28 = 2 mol` (`requires 3 × 2 = 6 mol H₂`); available `n(H₂) = 18/2 = 9 mol` (`excess`). Thus **`N₂` limits** -> `2 × 2 = 4 mol NH₃` = `4 × 17 = 68 g`.",
+    "explanation_hi": "`n(N₂) = 2 मोल` (आवश्यक `H₂ = 6 मोल`, उपलब्ध `9 मोल`)। अतः **`N₂` सीमांत अभिकर्मक** है => `4 मोल NH₃ = 4 × 17 = 68 ग्राम`।",
+    "shortcut_en": "`n(N₂) = 56/28 = 2 mol` (`requires 3 × 2 = 6 mol H₂`); available `n(H₂) = 18/2 = 9 mol` (`excess`). Thus **`N₂` limits** -> `2 × 2 = 4 mol N",
+    "shortcut_hi": "`n(N₂) = 2 मोल` (आवश्यक `H₂ = 6 मोल`, उपलब्ध `9 मोल`)। अतः **`N₂` सीमांत अभिकर्मक** है => `4 मोल NH₃ = 4 × 17 = 68 ग्राम`।",
+    "formula_text": "min(nN2, nH2/3) × 2 × 17",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "Atomic Structure",
+    "topic_name": "Heisenberg Uncertainty Principle & de Broglie Electron Wavelength",
+    "difficulty": "moderate",
+    "question_en": "In a hydrogen atom, what is the **ratio of the kinetic energy** of an electron in the `n = 1` Bohr orbit (`E₁ = -13.6 eV`) to its **potential energy**, AND how many **radial nodes** exist in a **`4p`** orbital?",
+    "question_hi": "हाइड्रोजन परमाणु की पहली बोहर कक्षा में इलेक्ट्रॉन की **गतिज ऊर्जा (`K`)** व **स्थितिज ऊर्जा (`U`)** का अनुपात क्या है, तथा **`4p`** कक्षक में **कितने त्रिज्यीय नोड (`Radial Nodes`)** होते हैं?",
+    "options_en": [
+      "K : U = +1 : 2; Radial Nodes = 3",
+      "K : U = -1 : 2 (`K = +13.6 eV, U = -27.2 eV`); Radial Nodes in 4p = 2",
+      "K : U = -2 : 1; Radial Nodes = 1",
+      "K : U = +1 : 1; Radial Nodes = 4"
+    ],
+    "options_hi": [
+      "K:U = +1:2; नोड = 3",
+      "K : U = -1 : 2 (`K = +13.6 eV, U = -27.2 eV`); 4p में त्रिज्यीय नोड = 2",
+      "K:U = -2:1; नोड = 1",
+      "K:U = +1:1; नोड = 4"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Bohr Virial relations: `E = -K = U/2` => `K / U = -1/2 = -1 : 2`. Node formulas: **Radial nodes = `n - l - 1`** (`4p: 4 - 1 - 1 = 2`); **Angular nodes = `l`** (`1`); Total nodes = `n - 1` (`3`)!",
+    "explanation_hi": "`E = -K = U/2` से `K:U = -1:2`। त्रिज्यीय नोड `= n - l - 1 = 4 - 1 - 1 = 2`।",
+    "shortcut_en": "Bohr Virial relations: `E = -K = U/2` => `K / U = -1/2 = -1 : 2`. Node formulas: **Radial nodes = `n - l - 1`** (`4p: 4 - 1 - 1 = 2`); **Ang",
+    "shortcut_hi": "`E = -K = U/2` से `K:U = -1:2`। त्रिज्यीय नोड `= n - l - 1 = 4 - 1 - 1 = 2`।",
+    "formula_text": "E = -K = U/2 | Radial = n - l - 1",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "Chemical Bonding",
+    "topic_name": "Dipole Moment BF3 vs NF3 vs NH3 vs CO2 Zero Dipole",
+    "difficulty": "moderate",
+    "question_en": "Which set contains ONLY molecules with **STRICTLY ZERO net dipole moment (`μ = 0` — Non-Polar)** despite having polar covalent bonds?",
+    "question_hi": "निम्नलिखित में से किस समूह के **सभी अणुओं का परिणामी द्विध्रुव आघूर्ण शून्य (`μ = 0`, अध्रुवीय)** होता है?",
+    "options_en": [
+      "NH3, NF3, H2O, SO2",
+      "BF3, NH3, CHCl3, HCl",
+      "**BF₃, CO₂, CH₄, BeF₂, CCl₄, PCl₅** (`symmetrical geometry cancels individual bond dipoles`)",
+      "CO2, H2O, SF4, ClF3"
+    ],
+    "options_hi": [
+      "NH3, NF3, H2O, SO2",
+      "BF3, NH3, CHCl3, HCl",
+      "**BF₃, CO₂, CH₄, BeF₂, CCl₄, PCl₅** (`सममित ज्यामिति के कारण व्यक्तिगत द्विध्रुव परस्पर निरस्त हो जाते हैं`)",
+      "CO2, H2O, SF4, ClF3"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Also remember classic NCERT/JEE comparison: **`NH₃` (`μ = 1.47 D`) >> `NF₃` (`μ = 0.23 D`)** because in `NH₃`, N–H bond dipoles **reinforce** the lone-pair orbital dipole, whereas in `NF₃`, three `N->F` dipoles **oppose** the lone-pair dipole!",
+    "explanation_hi": "`BF₃` (त्रिकोणीय समतलीय), `CO₂` (रेखीय), `CH₄/CCl₄` (चतुष्फलकीय) में `μ = 0` होता है; जबकि `NH₃` का `μ`, `NF₃` से बहुत अधिक होता है।",
+    "shortcut_en": "Also remember classic NCERT/JEE comparison: **`NH₃` (`μ = 1.47 D`) >> `NF₃` (`μ = 0.23 D`)** because in `NH₃`, N–H bond dipoles **reinforce*",
+    "shortcut_hi": "`BF₃` (त्रिकोणीय समतलीय), `CO₂` (रेखीय), `CH₄/CCl₄` (चतुष्फलकीय) में `μ = 0` होता है; जबकि `NH₃` का `μ`, `NF₃` से बहुत अधिक होता है।",
+    "formula_text": "Symmetric cancel -> μ = 0",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "Chemical Bonding",
+    "topic_name": "Fajans Rules Covalent Character Polarizing Power LiI AlCl3",
+    "difficulty": "moderate",
+    "question_en": "According to **Fajans' Rules**, arrange the anhydrous chlorides **`NaCl, MgCl₂, AlCl₃`** in INCREASING order of **Covalent Character** (`Lowest to Highest Covalent Character`):",
+    "question_hi": "**फायान्स के नियम (`Fajans' Rules`)** के अनुसार निर्जल क्लोराइडों **`NaCl, MgCl₂, AlCl₃`** को **सहसंयोजक लक्षण (`Covalent Character`) के बढ़ते क्रम (`आरोही`)** में लगाइए:",
+    "options_en": [
+      "**`NaCl < MgCl₂ < AlCl₃`** (`higher cation charge +1 < +2 < +3 and smaller cation radius strongly polarize Cl⁻ electron cloud`)",
+      "AlCl3 < MgCl2 < NaCl",
+      "MgCl2 < NaCl < AlCl3",
+      "AlCl3 < NaCl < MgCl2"
+    ],
+    "options_hi": [
+      "**`NaCl < MgCl₂ < AlCl₃`** (`धनायन पर उच्च आवेश व छोटे आकार से ध्रुवण क्षमता बढ़ती है`)",
+      "AlCl3 < MgCl2 < NaCl",
+      "MgCl2 < NaCl < AlCl3",
+      "AlCl3 < NaCl < MgCl2"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Fajans' rules favour covalent character with: **(1) Small, high-charge Cation** (`high polarizing power`), **(2) Large, high-charge Anion** (`high polarizability`, e.g., `I⁻ > Br⁻ > Cl⁻ > F⁻`), and **(3) Pseudo-noble gas `(18 e⁻)` cation** (`Cu⁺ > Na⁺` -> `CuCl` more covalent than `NaCl`!).",
+    "explanation_hi": "छोटा/उच्च-आवेशित धनायन व बड़ा ऋणायन होने पर सहसंयोजक गुण बढ़ता है; इसी कारण `AlCl₃` में `NaCl` से अधिक सहसंयोजक लक्षण होते हैं।",
+    "shortcut_en": "Fajans' rules favour covalent character with: **(1) Small, high-charge Cation** (`high polarizing power`), **(2) Large, high-charge Anion** ",
+    "shortcut_hi": "छोटा/उच्च-आवेशित धनायन व बड़ा ऋणायन होने पर सहसंयोजक गुण बढ़ता है; इसी कारण `AlCl₃` में `NaCl` से अधिक सहसंयोजक लक्षण होते हैं।",
+    "formula_text": "Higher charge & smaller cation -> more covalent",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "Thermodynamics",
+    "topic_name": "Kirchhoff / Hess Law Enthalpy of Combustion Formation Bond Energy",
+    "difficulty": "moderate",
+    "question_en": "Given `C(graphite) + O₂(g) -> CO₂(g)` (`ΔH = -393 kJ`), `H₂(g) + ½O₂(g) -> H₂O(l)` (`ΔH = -286 kJ`), and `CH₄(g) + 2O₂(g) -> CO₂(g) + 2H₂O(l)` (`ΔH = -890 kJ`), calculate the **Standard Enthalpy of Formation of Methane `Δ_f H°(CH₄)`**:",
+    "question_hi": "दिए गए आँकड़ों (`C + O₂ -> CO₂: -393 kJ`, `H₂ + ½O₂ -> H₂O: -286 kJ`, `CH₄ दहन: -890 kJ`) से **मेथेन की मानक संभवन एन्थैल्पी `Δ_f H°(CH₄)`** ज्ञात कीजिए:",
+    "options_en": [
+      "-1,855 kJ/mol",
+      "+75 kJ/mol",
+      "-75 kJ/mol",
+      "-211 kJ/mol"
+    ],
+    "options_hi": [
+      "-1,855 kJ/mol",
+      "+75 kJ/mol",
+      "-75 kJ/mol",
+      "-211 kJ/mol"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Target: `C + 2H₂ -> CH₄`. By Hess's Law: `Δ_f H° = ΔH₁ + 2ΔH₂ - ΔH₃ = -393 + 2(-286) - (-890) = -965 + 890 = -75 kJ/mol`.",
+    "explanation_hi": "हेस के नियम से `Δ_f H° = -393 + 2(-286) - (-890) = -965 + 890 = -75 kJ/mol`।",
+    "shortcut_en": "Target: `C + 2H₂ -> CH₄`. By Hess's Law: `Δ_f H° = ΔH₁ + 2ΔH₂ - ΔH₃ = -393 + 2(-286) - (-890) = -965 + 890 = -75 kJ/mol`.",
+    "shortcut_hi": "हेस के नियम से `Δ_f H° = -393 + 2(-286) - (-890) = -965 + 890 = -75 kJ/mol`।",
+    "formula_text": "Hess: ΔH1 + 2ΔH2 - ΔH3 = -75 kJ/mol",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "Chemical Equilibrium",
+    "topic_name": "Kp vs Kc Relation Δn_g = n_p - n_r RT",
+    "difficulty": "moderate",
+    "question_en": "For the gas-phase equilibrium **`N₂(g) + 3H₂(g) ⇌ 2NH₃(g)`**, which exact mathematical equation relates **`K_p`** and **`K_c`**?",
+    "question_hi": "गैसीय साम्यावस्था **`N₂(g) + 3H₂(g) ⇌ 2NH₃(g)`** के लिए **`K_p`** और **`K_c`** के मध्य सही गणितीय संबंध क्या है?",
+    "options_en": [
+      "K_p = K_c (RT)^+2",
+      "K_p = K_c (RT)^-1",
+      "**`K_p = K_c (RT)⁻²`** (`since Δn_g = 2 - (1 + 3) = -2`)",
+      "K_p = K_c"
+    ],
+    "options_hi": [
+      "K_p = K_c (RT)^+2",
+      "K_p = K_c (RT)^-1",
+      "**`K_p = K_c (RT)⁻²`** (`क्योंकि Δn_g = 2 - 4 = -2`)",
+      "K_p = K_c"
+    ],
+    "correct_option": 2,
+    "explanation_en": "`K_p = K_c (RT)^(Δn_g)`, where `Δn_g = gaseous product moles - gaseous reactant moles = 2 - 4 = -2`. Thus **`K_p = K_c (RT)⁻²`** (`K_p < K_c` when `RT > 1`).",
+    "explanation_hi": "`Δn_g = 2 - (1+3) = -2` होने से `K_p = K_c (RT)⁻²` प्राप्त होता है।",
+    "shortcut_en": "`K_p = K_c (RT)^(Δn_g)`, where `Δn_g = gaseous product moles - gaseous reactant moles = 2 - 4 = -2`. Thus **`K_p = K_c (RT)⁻²`** (`K_p < K_c",
+    "shortcut_hi": "`Δn_g = 2 - (1+3) = -2` होने से `K_p = K_c (RT)⁻²` प्राप्त होता है।",
+    "formula_text": "Δng = 2 - 4 = -2 -> Kp = Kc(RT)^-2",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "Chemical Equilibrium",
+    "topic_name": "Le Chatelier Principle Exothermic Pressure Catalyst Effect",
+    "difficulty": "moderate",
+    "question_en": "In the Haber process (`N₂(g) + 3H₂(g) ⇌ 2NH₃(g), ΔH = -92.4 kJ`), according to **Le Chatelier's Principle**, which conditions favour **HIGHER equilibrium yield of `NH₃`**, and what does adding **Iron (`Fe`) catalyst** do to the equilibrium constant `K_p`?",
+    "question_hi": "हैबर प्रक्रम (`N₂ + 3H₂ ⇌ 2NH₃, ΔH = -92.4 kJ`) में **ला-शातेलिए सिद्धांत** के अनुसार **अधिक अमोनिया उत्पाद (`NH₃`)** किस स्थिति में बनेगा, और **आयरन (`Fe`) उत्प्रेरक** `K_p` को कैसे प्रभावित करता है?",
+    "options_en": [
+      "**High Pressure & Low Temperature** favour forward `NH₃` formation (`4 gas moles -> 2`, exothermic); catalyst **speeds up attainment of equilibrium equally in both directions leaving `K_p` UNCHANGED**",
+      "Low Pressure & High Temperature boost NH3; Catalyst doubles Kp",
+      "Adding Helium at constant volume shifts equilibrium strictly toward N2",
+      "Equilibrium constant Kp increases linearly with total pressure"
+    ],
+    "options_hi": [
+      "**उच्च दाब व निम्न ताप** अमोनिया उत्पादन बढ़ाते हैं (`4 मोल -> 2 मोल, ऊष्माक्षेपी`); उत्प्रेरक **`K_p` को अपरिवर्तित रखते हुए** केवल साम्यावस्था शीघ्र लाता है",
+      "निम्न दाब व उच्च ताप; उत्प्रेरक Kp दोगुना करता है",
+      "नियत आयतन पर He साम्य खिसकाती है",
+      "दाब से Kp बढ़ता है"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Vital rule: Equilibrium constants (`K_p, K_c`) depend **ONLY on Temperature** (`never on pressure, concentration, or catalyst`)! And adding inert gas at **constant volume** causes **ZERO shift**.",
+    "explanation_hi": "साम्यावस्था स्थिरांक `K` **केवल तापमान** पर निर्भर करता है (दाब व उत्प्रेरक से अपरिवर्तित); उच्च दाब व निम्न ताप `NH₃` लब्धि बढ़ाते हैं।",
+    "shortcut_en": "Vital rule: Equilibrium constants (`K_p, K_c`) depend **ONLY on Temperature** (`never on pressure, concentration, or catalyst`)! And adding ",
+    "shortcut_hi": "साम्यावस्था स्थिरांक `K` **केवल तापमान** पर निर्भर करता है (दाब व उत्प्रेरक से अपरिवर्तित); उच्च दाब व निम्न ताप `NH₃` लब्धि बढ़ाते हैं।",
+    "formula_text": "High P, Low T favour NH3 | Catalyst keeps K constant",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "Ionic Equilibrium",
+    "topic_name": "Solubility Product Ksp Common Ion Effect CaF2",
+    "difficulty": "moderate",
+    "question_en": "If the **molar solubility** of sparingly soluble **`CaF₂`** (`K_sp = 4 s³`) in pure water is **`s`**, what is its **`K_sp`** when **`s = 2 × 10⁻⁴ mol/L`**?",
+    "question_hi": "यदि अल्प-विलेय लवण **`CaF₂`** (`K_sp = 4s³`) की शुद्ध जल में **मोलर विलेयता `s = 2 × 10⁻⁴ mol/L`** हो, तो इसका **विलेयता गुणनफल (`K_sp`)** कितना होगा?",
+    "options_en": [
+      "4.0 × 10⁻⁸",
+      "3.2 × 10⁻¹¹",
+      "8.0 × 10⁻¹²",
+      "1.6 × 10⁻¹¹"
+    ],
+    "options_hi": [
+      "4.0 × 10⁻⁸",
+      "3.2 × 10⁻¹¹",
+      "8.0 × 10⁻¹²",
+      "1.6 × 10⁻¹¹"
+    ],
+    "correct_option": 1,
+    "explanation_en": "`CaF₂(s) ⇌ Ca²⁺(s) + 2F⁻(2s)` => `K_sp = [Ca²⁺][F⁻]² = (s)(2s)² = 4s³ = 4 × (2 × 10⁻⁴)³ = 4 × 8 × 10⁻¹² = 32 × 10⁻¹² = 3.2 × 10⁻¹¹`.",
+    "explanation_hi": "`K_sp = s(2s)² = 4s³ = 4 × (2×10⁻⁴)³ = 32 × 10⁻¹² = 3.2 × 10⁻¹¹`।",
+    "shortcut_en": "`CaF₂(s) ⇌ Ca²⁺(s) + 2F⁻(2s)` => `K_sp = [Ca²⁺][F⁻]² = (s)(2s)² = 4s³ = 4 × (2 × 10⁻⁴)³ = 4 × 8 × 10⁻¹² = 32 × 10⁻¹² = 3.2 × 10⁻¹¹`.",
+    "shortcut_hi": "`K_sp = s(2s)² = 4s³ = 4 × (2×10⁻⁴)³ = 32 × 10⁻¹² = 3.2 × 10⁻¹¹`।",
+    "formula_text": "Ksp(AB2) = 4s³",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "Electrochemistry",
+    "topic_name": "Standard Cell EMF Daniell Cell ΔG° = -nFE°",
+    "difficulty": "moderate",
+    "question_en": "Given `E°(Cu²⁺/Cu) = +0.34 V` and `E°(Zn²⁺/Zn) = -0.76 V`, compute the **Standard Cell EMF (`E°_cell`)** and **Standard Gibbs Free Energy change (`ΔG°`, in kJ/mol)** for `Zn(s) + Cu²⁺(aq) -> Zn²⁺(aq) + Cu(s)` (`F = 96,500 C/mol`):",
+    "question_hi": "`Zn(s) + Cu²⁺(aq) -> Zn²⁺(aq) + Cu(s)` सेल के लिए (`E°_Cu = +0.34 V`, `E°_Zn = -0.76 V`, `F = 96,500 C`), **मानक सेल विभव (`E°_cell`)** और **`ΔG°` (`kJ/mol` में)** ज्ञात कीजिए:",
+    "options_en": [
+      "E° = -0.42 V, ΔG° = +81.1 kJ/mol",
+      "E° = +1.10 V, ΔG° = -106.2 kJ/mol",
+      "E° = +0.42 V, ΔG° = -212.3 kJ/mol",
+      "E° = +1.1 V, ΔG° = -212.3 kJ/mol"
+    ],
+    "options_hi": [
+      "-0.42 V, +81.1 kJ",
+      "+1.10 V, -106.2 kJ",
+      "+0.42 V, -212.3 kJ",
+      "E° = +1.1 V, ΔG° = -212.3 kJ/mol"
+    ],
+    "correct_option": 3,
+    "explanation_en": "`E°_cell = E°_cathode - E°_anode = 0.34 - (-0.76) = +1.10 V`. With `n = 2` electrons transferred: `ΔG° = -n F E° = -2 × 96,500 × 1.10 = -212,300 J = -212.3 kJ/mol`!",
+    "explanation_hi": "`E°_cell = 0.34 - (-0.76) = +1.10 V`। चूँकि `n = 2`, अतः `ΔG° = -2 × 96.5 × 1.10 = -212.3 kJ/mol`।",
+    "shortcut_en": "`E°_cell = E°_cathode - E°_anode = 0.34 - (-0.76) = +1.10 V`. With `n = 2` electrons transferred: `ΔG° = -n F E° = -2 × 96,500 × 1.10 = -212",
+    "shortcut_hi": "`E°_cell = 0.34 - (-0.76) = +1.10 V`। चूँकि `n = 2`, अतः `ΔG° = -2 × 96.5 × 1.10 = -212.3 kJ/mol`।",
+    "formula_text": "ΔG° = -nFE°",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "Chemical Kinetics",
+    "topic_name": "Rate Law Order Calculation Doubling Concentration Table",
+    "difficulty": "moderate",
+    "question_en": "For `A + B -> Products`, doubling `[A]` while keeping `[B]` constant increases the initial rate **4 times**; doubling BOTH `[A]` and `[B]` increases the rate **8 times**. What is the **overall order of reaction**?",
+    "question_hi": "अभिक्रिया `A + B -> उत्पाद` में `[B]` स्थिर रखकर `[A]` को दोगुना करने पर दर **`4` गुना** हो जाती है, तथा `[A]` व `[B]` दोनों को दोगुना करने पर दर **`8` गुना** हो जाती है। अभिक्रिया की **कुल कोटि (`Overall Order`)** क्या होगी?",
+    "options_en": [
+      "2",
+      "4",
+      "3",
+      "1.5"
+    ],
+    "options_hi": [
+      "2",
+      "4",
+      "3",
+      "1.5"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Doubling `[A]` quadruples rate (`2^x = 4 => order wrt A is x = 2`). Doubling both gives `2^x · 2^y = 8` => `4 · 2^y = 8 => 2^y = 2 => y = 1`. Overall order `= 2 + 1 = 3` (`Rate = k[A]²[B]¹`).",
+    "explanation_hi": "`[A]` दोगुना -> दर `4` गुना (`x = 2`)। दोनों दोगुना -> `4 × 2^y = 8 => y = 1`। कुल कोटि `= 2 + 1 = 3`।",
+    "shortcut_en": "Doubling `[A]` quadruples rate (`2^x = 4 => order wrt A is x = 2`). Doubling both gives `2^x · 2^y = 8` => `4 · 2^y = 8 => 2^y = 2 => y = 1`",
+    "shortcut_hi": "`[A]` दोगुना -> दर `4` गुना (`x = 2`)। दोनों दोगुना -> `4 × 2^y = 8 => y = 1`। कुल कोटि `= 2 + 1 = 3`।",
+    "formula_text": "Rate = k[A]^2 [B]^1 -> Order = 3",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "Chemical Kinetics",
+    "topic_name": "Arrhenius Equation Activation Energy Catalyst & Ea Forward Backward",
+    "difficulty": "moderate",
+    "question_en": "For an endothermic reaction **`ΔH = +25 kJ/mol`**, the activation energy of the **forward reaction (`E_a(f)`) is `65 kJ/mol`**. What is the activation energy of the **backward (reverse) reaction (`E_a(b)`)**?",
+    "question_hi": "एक ऊष्माशोषी अभिक्रिया के लिए **`ΔH = +25 kJ/mol`** और **अग्र अभिक्रिया की सक्रियण ऊर्जा `E_a(f) = 65 kJ/mol`** है। **पश्च (विपरीत) अभिक्रिया की सक्रियण ऊर्जा `E_a(b)`** कितनी होगी?",
+    "options_en": [
+      "90 kJ/mol",
+      "40 kJ/mol",
+      "25 kJ/mol",
+      "65 kJ/mol"
+    ],
+    "options_hi": [
+      "90 kJ/mol",
+      "40 kJ/mol",
+      "25 kJ/mol",
+      "65 kJ/mol"
+    ],
+    "correct_option": 1,
+    "explanation_en": "`ΔH = E_a(f) - E_a(b)` => `+25 = 65 - E_a(b)` => **`E_a(b) = 40 kJ/mol`**. (`And a catalyst lowers BOTH E_a(f) and E_a(b) by the exact same amount leaving ΔH unchanged!`).",
+    "explanation_hi": "`ΔH = E_a(f) - E_a(b) => E_a(b) = 65 - 25 = 40 kJ/mol`।",
+    "shortcut_en": "`ΔH = E_a(f) - E_a(b)` => `+25 = 65 - E_a(b)` => **`E_a(b) = 40 kJ/mol`**. (`And a catalyst lowers BOTH E_a(f) and E_a(b) by the exact same ",
+    "shortcut_hi": "`ΔH = E_a(f) - E_a(b) => E_a(b) = 65 - 25 = 40 kJ/mol`।",
+    "formula_text": "ΔH = Eaf - Eab",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "Solutions",
+    "topic_name": "Osmotic Pressure Reverse Osmosis & Molar Mass Biomolecules",
+    "difficulty": "moderate",
+    "question_en": "An aqueous solution containing **`15 g` of an unknown non-electrolyte polymer (`in 500 mL`)** exerts an osmotic pressure of **`0.0821 atm` at `300 K`** (`take R = 0.0821 L·atm/K·mol`). Calculate the **molar mass (`M`) of the polymer**:",
+    "question_hi": "**`300 K`** पर **`500 mL`** जलीय विलयन में **`15 ग्राम` अज्ञात बहुलक** घुला है और इसका परासरण दाब **`0.0821 atm`** है (`R = 0.0821 L·atm/K·mol`)। बहुलक का **मोलर द्रव्यमान (`g/mol`)** क्या होगा?",
+    "options_en": [
+      "4,500 g/mol",
+      "18,000 g/mol",
+      "3,000 g/mol",
+      "9000 g/mol"
+    ],
+    "options_hi": [
+      "4,500 g/mol",
+      "18,000 g/mol",
+      "3,000 g/mol",
+      "9000 g/mol"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Formula `π = (w / M V) R T` (`V = 0.5 L`): `0.0821 = [15 / (M × 0.5)] × 0.0821 × 300` => `M = (15 × 300) / 0.5 = 9,000 g/mol`! (`Osmotic pressure is best for macromolecules as it gives readable pressure at room temp without heat/freezing degradation!`).",
+    "explanation_hi": "`π = (w RT)/(M V)` (`V = 0.5 L`): `0.0821` दोनों ओर कट जाता है, अतः `M = (15 × 300)/0.5 = 9,000 g/mol`।",
+    "shortcut_en": "Formula `π = (w / M V) R T` (`V = 0.5 L`): `0.0821 = [15 / (M × 0.5)] × 0.0821 × 300` => `M = (15 × 300) / 0.5 = 9,000 g/mol`! (`Osmotic pre",
+    "shortcut_hi": "`π = (w RT)/(M V)` (`V = 0.5 L`): `0.0821` दोनों ओर कट जाता है, अतः `M = (15 × 300)/0.5 = 9,000 g/mol`।",
+    "formula_text": "M = wRT / (πV)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "p-Block Elements",
+    "topic_name": "Interhalogen Compounds XeF2 XeF4 XeF6 Geometry VSEPR",
+    "difficulty": "moderate",
+    "question_en": "Match three Xenon fluorides (**`XeF₂`, `XeF₄`, `XeF₆`**) from Group 18 (`Noble Gases`, synthesized by Neil Bartlett's breakthrough!) to their exact **hybridization & molecular shapes**:",
+    "question_hi": "उत्कृष्ट गैस यौगिकों (**`XeF₂, XeF₄, XeF₆`**) का उनके **संकरण व आण्विक ज्यामिति** से सही मिलान चुनिए:",
+    "options_en": [
+      "**`XeF₂`** (`sp³d, 3 LPs -> Linear`); **`XeF₄`** (`sp³d², 2 LPs -> Square Planar`); **`XeF₆`** (`sp³d³, 1 LP -> Distorted Octahedral`)",
+      "XeF2 is bent 104°; XeF4 is tetrahedral 109.5°; XeF6 is linear",
+      "XeF4 has 0 lone pairs on Xenon and is trigonal planar",
+      "XeF2 is sp hybridized with double bonds"
+    ],
+    "options_hi": [
+      "**`XeF₂`** (`sp³d, 3 एकाकी युग्म -> रेखीय`); **`XeF₄`** (`sp³d², 2 एकाकी युग्म -> वर्ग समतलीय`); **`XeF₆`** (`sp³d³, 1 एकाकी युग्म -> विकृत अष्टफलकीय`)",
+      "XeF2 कोणीय व XeF4 चतुष्फलकीय",
+      "XeF4 में 0 एकाकी युग्म",
+      "XeF2 sp संकरित"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Steric numbers on Xe (`8 valence e⁻`): `XeF₂` (`2 + 3 LP = 5 -> Linear`); `XeF₄` (`4 + 2 LP = 6 -> Square Planar`); `XeF₆` (`6 + 1 LP = 7 -> Distorted Octahedral`); `XeO₃` (`sp³, Trigonal Pyramidal`); `XeOF₄` (`sp³d², Square Pyramidal`).",
+    "explanation_hi": "`XeF₂` = `sp³d` रेखीय (`3 LP`), `XeF₄` = `sp³d²` वर्ग समतलीय (`2 LP`), `XeF₆` = `sp³d³` विकृत अष्टफलकीय (`1 LP`)।",
+    "shortcut_en": "Steric numbers on Xe (`8 valence e⁻`): `XeF₂` (`2 + 3 LP = 5 -> Linear`); `XeF₄` (`4 + 2 LP = 6 -> Square Planar`); `XeF₆` (`6 + 1 LP = 7 ->",
+    "shortcut_hi": "`XeF₂` = `sp³d` रेखीय (`3 LP`), `XeF₄` = `sp³d²` वर्ग समतलीय (`2 LP`), `XeF₆` = `sp³d³` विकृत अष्टफलकीय (`1 LP`)।",
+    "formula_text": "XeF2=Linear | XeF4=SqPlanar | XeF6=DistOct",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "p-Block Elements",
+    "topic_name": "Oxoacids of Phosphorus Reducing Nature H3PO2 H3PO3 H3PO4",
+    "difficulty": "moderate",
+    "question_en": "Compare the **Basicity (ionizable `P-OH` protons)** and **Reducing strength** of the three Phosphorus oxoacids: **`H₃PO₂`**, **`H₃PO₃`**, and **`H₃PO₄`**:",
+    "question_hi": "फॉस्फोरस के तीन ऑक्सो-अम्लों — **`H₃PO₂` (हाइपोफॉस्फोरस)**, **`H₃PO₃` (ऑर्थोफॉस्फोरस)**, व **`H₃PO₄` (ऑर्थोफॉस्फोरिक)** — की **क्षारकता (`Basicity`)** व **अपचायक गुण (`P-H` बंध)** का सही मिलान चुनिए:",
+    "options_en": [
+      "H3PO2, H3PO3, and H3PO4 are all Tribasic (`3 H+` donated by all three)",
+      "**`H₃PO₂`** = **Monobasic (`1 OH, 2 P-H bonds` — STRONGEST Reducing agent)**; **`H₃PO₃`** = **Dibasic (`2 OH, 1 P-H`)**; **`H₃PO₄`** = **Tribasic (`3 OH, 0 P-H` — non-reducing)**",
+      "H3PO4 has three direct P-H bonds making it the strongest reducing agent",
+      "H3PO3 is monobasic with zero P=O double bond"
+    ],
+    "options_hi": [
+      "तीनों त्रिक्षारकीय हैं",
+      "**`H₃PO₂`** = **एकलक्षारकीय (`1 P-OH, 2 P-H बंध` — प्रबलतम अपचायक)**; **`H₃PO₃`** = **द्विक्षारकीय (`2 P-OH, 1 P-H`)**; **`H₃PO₄`** = **त्रिक्षारकीय (`3 P-OH, 0 P-H`)**",
+      "H3PO4 में 3 P-H बंध हैं",
+      "H3PO3 एकलक्षारकीय है"
+    ],
+    "correct_option": 1,
+    "explanation_en": "GOLDEN NCERT INORGANIC RULE: **Every Phosphorus oxoacid has AT LEAST one `P=O` bond**! Only **`O-H` hydrogens are acidic** (`Basicity = 1, 2, 3`), while **direct `P-H` hydrogens make it Reducing** (`reduces AgNO₃ -> Ag`)!",
+    "explanation_hi": "प्रत्येक फॉस्फोरस ऑक्सो-अम्ल में कम से कम एक `P=O` होता है; केवल `P-OH` का H अम्लीय (`क्षारकता: H₃PO₂=1, H₃PO₃=2, H₃PO₄=3`), और `P-H` बंध अपचायक गुण (`H₃PO₂` सर्वाधिक) देता है!",
+    "shortcut_en": "GOLDEN NCERT INORGANIC RULE: **Every Phosphorus oxoacid has AT LEAST one `P=O` bond**! Only **`O-H` hydrogens are acidic** (`Basicity = 1, 2",
+    "shortcut_hi": "प्रत्येक फॉस्फोरस ऑक्सो-अम्ल में कम से कम एक `P=O` होता है; केवल `P-OH` का H अम्लीय (`क्षारकता: H₃PO₂=1, H₃PO₃=2, H₃PO₄=3`), और `P-H` बंध अप",
+    "formula_text": "Basicity: H3PO2=1, H3PO3=2, H3PO4=3",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "d & f Block",
+    "topic_name": "Spin-Only Magnetic Moment μ = √(n(n+2)) BM Cr3+ Fe3+ Mn2+",
+    "difficulty": "moderate",
+    "question_en": "Calculate the **Spin-only Magnetic Moment (`μ` in Bohr Magnetons — BM)** of **`Mn²⁺` (`Z = 25`)** and **`Fe²⁺` (`Z = 26`)** aqueous ions:",
+    "question_hi": "जलीय आयनों **`Mn²⁺` (`Z = 25`)** और **`Fe²⁺` (`Z = 26`)** का **चक्रण-मात्र चुंबकीय आघूर्ण (`Spin-only Magnetic Moment: μ`)** क्रमशः क्या होगा?",
+    "options_en": [
+      "Mn2+ = 4.90 BM; Fe2+ = 5.92 BM",
+      "Mn2+ = 1.73 BM; Fe2+ = 0.00 BM",
+      "Mn2+ = 3.87 BM; Fe2+ = 2.84 BM",
+      "**Mn²⁺** (`d⁵, n = 5`): **`√35 = 5.92 BM`**; **Fe²⁺** (`d⁶, n = 4`): **`√24 = 4.90 BM`**"
+    ],
+    "options_hi": [
+      "Mn2+ = 4.90 BM; Fe2+ = 5.92 BM",
+      "1.73 BM; 0 BM",
+      "3.87 BM; 2.84 BM",
+      "**Mn²⁺** (`d⁵, 5 अयुग्मित e⁻`): **`5.92 BM`**; **Fe²⁺** (`d⁶, 4 अयुग्मित e⁻`): **`4.90 BM`**"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Instant formula `μ = √[n(n + 2)] BM` (integer part equals `n`!): `n=1 -> 1.73`, `n=2 -> 2.84`, `n=3 -> 3.87`, `n=4 -> 4.90`, `n=5 -> 5.92 BM`! (`Mn²⁺` & `Fe³⁺` both have `3d⁵` -> max `5.92 BM`!).",
+    "explanation_hi": "`μ = √[n(n+2)]`: Mn²⁺ (`3d⁵, n=5`) = `√35 ≈ 5.92 BM`; Fe²⁺ (`3d⁶, n=4`) = `√24 ≈ 4.90 BM`।",
+    "shortcut_en": "Instant formula `μ = √[n(n + 2)] BM` (integer part equals `n`!): `n=1 -> 1.73`, `n=2 -> 2.84`, `n=3 -> 3.87`, `n=4 -> 4.90`, `n=5 -> 5.92 BM",
+    "shortcut_hi": "`μ = √[n(n+2)]`: Mn²⁺ (`3d⁵, n=5`) = `√35 ≈ 5.92 BM`; Fe²⁺ (`3d⁶, n=4`) = `√24 ≈ 4.90 BM`।",
+    "formula_text": "μ = √(n(n+2)): n=5->5.92, n=4->4.90",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "Coordination",
+    "topic_name": "Crystal Field Splitting Octahedral Δo & Geometrical Isomerism",
+    "difficulty": "moderate",
+    "question_en": "Which complex ion exhibits **Geometrical (`cis-trans`) Isomerism** AND how many unpaired electrons exist in **`[Fe(CN)₆]⁴⁻`** vs **`[Fe(H₂O)₆]²⁺`** (`Fe²⁺ = 3d⁶`)?",
+    "question_hi": "निम्न में से कौन-सा संकुल **ज्यामितीय (`cis-trans`) समावयवता** दर्शाता है, तथा **`[Fe(CN)₆]⁴⁻`** बनाम **`[Fe(H₂O)₆]²⁺`** (`Fe²⁺ = 3d⁶`) में अयुग्मित इलेक्ट्रॉनों की संख्या क्रमशः कितनी है?",
+    "options_en": [
+      "**`[Pt(NH₃)₂Cl₂]`** & **`[Co(NH₃)₄Cl₂]⁺`** (`MA₂B₂` sq planar / `MA₄B₂` octahedral show cis-trans); **`[Fe(CN)₆]⁴⁻` = `0` unpaired (`t₂g⁶ e_g⁰`, Diamagnetic)** vs **`[Fe(H₂O)₆]²⁺` = `4` unpaired (`t₂g⁴ e_g²`, Paramagnetic)**",
+      "Tetrahedral [Pt(NH3)2Cl2] shows cis-trans isomerism; [Fe(CN)6]4- has 4 unpaired e-",
+      "[Fe(H2O)6]2+ has 0 unpaired electrons because H2O is stronger than CO",
+      "[Co(NH3)5Cl]2+ shows optical d/l isomerism"
+    ],
+    "options_hi": [
+      "**`[Pt(NH₃)₂Cl₂]` (`Cisplatin`)** व **`[Co(NH₃)₄Cl₂]⁺`** ज्यामितीय समावयवता दिखाते हैं; **`[Fe(CN)₆]⁴⁻`** में **`0`** (`प्रतिचुंबकीय`) और **`[Fe(H₂O)₆]²⁺`** में **`4` अयुग्मित इलेक्ट्रॉन** हैं",
+      "चतुष्फलकीय में cis-trans",
+      "H2O CO से प्रबल",
+      "[Co(NH3)5Cl]2+ प्रकाशिक सक्रिय"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Crucial rule: **Tetrahedral (`MA₂B₂` or `MA₄`) complexes NEVER show geometrical (`cis-trans`) isomerism** because all four positions are adjacent (`109.5°`). Cisplatin (`cis-[Pt(NH₃)₂Cl₂]`) treats cancer!",
+    "explanation_hi": "चतुष्फलकीय संकुल कभी ज्यामितीय (cis-trans) समावयवता नहीं दर्शाते; वर्ग समतलीय `[Pt(NH₃)₂Cl₂]` व अष्टफलकीय `[Co(NH₃)₄Cl₂]⁺` दर्शाते हैं। `CN⁻` प्रबल क्षेत्र से `d⁶` को युग्मित (`0` अयुग्मित) करता है।",
+    "shortcut_en": "Crucial rule: **Tetrahedral (`MA₂B₂` or `MA₄`) complexes NEVER show geometrical (`cis-trans`) isomerism** because all four positions are adj",
+    "shortcut_hi": "चतुष्फलकीय संकुल कभी ज्यामितीय (cis-trans) समावयवता नहीं दर्शाते; वर्ग समतलीय `[Pt(NH₃)₂Cl₂]` व अष्टफलकीय `[Co(NH₃)₄Cl₂]⁺` दर्शाते हैं। `CN⁻",
+    "formula_text": "Cisplatin=SqPlanar cis-trans | CN- pairs d6 -> 0 unpaired",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "GOC Organic",
+    "topic_name": "Acidic Strength Phenol vs o-Nitrophenol Alcohol Carboxylic Acid",
+    "difficulty": "moderate",
+    "question_en": "Arrange the following four compounds in **INCREASING order of Acidic Strength (`Weakest to Strongest`)**: *Ethanol (`CH₃CH₂OH`), Phenol (`C₆H₅OH`), p-Nitrophenol (`O₂N-C₆H₄-OH`), Acetic Acid (`CH₃COOH`)*:",
+    "question_hi": "निम्न चार यौगिकों को **अम्लीय प्रबलता के बढ़ते क्रम (`दुर्बलतम से प्रबलतम`)** में व्यवस्थित करें: *एथेनॉल, फीनॉल, p-नाइट्रोफीनॉल, एसिटिक अम्ल*:",
+    "options_en": [
+      "Acetic Acid < Ethanol < Phenol < p-Nitrophenol",
+      "**Ethanol (`pKa ~16`) < Phenol (`pKa ~10`) < p-Nitrophenol (`pKa ~7.1`) < Acetic Acid (`pKa ~4.76`)**",
+      "Phenol < Ethanol < p-Nitrophenol < Acetic Acid",
+      "p-Nitrophenol < Acetic Acid < Phenol < Ethanol"
+    ],
+    "options_hi": [
+      "एसिटिक < एथेनॉल < फीनॉल",
+      "**एथेनॉल (`~16`) < फीनॉल (`~10`) < p-नाइट्रोफीनॉल (`~7.1`) < एसिटिक अम्ल (`~4.76`)**",
+      "फीनॉल < एथेनॉल",
+      "p-नाइट्रोफीनॉल सबसे दुर्बल"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Resonance-stabilized **Carboxylate ion (`two equivalent O⁻ structures`)** beats **Phenoxide (`charge spread over less-EN carbons`)**, which vastly beats localized **Alkoxide (`C₂H₅O⁻`)**! Note **`2,4,6-Trinitrophenol` (`Picric Acid`)** becomes EVEN stronger than acetic acid (`pKa ~0.38`)!",
+    "explanation_hi": "समतुल्य अनुनाद के कारण एसिटिक अम्ल फीनॉल से प्रबल है; `-NO₂` (`-M, -I`) p-नाइट्रोफीनॉल की अम्लता फीनॉल से बढ़ाता है; एथेनॉल सबसे दुर्बल है।",
+    "shortcut_en": "Resonance-stabilized **Carboxylate ion (`two equivalent O⁻ structures`)** beats **Phenoxide (`charge spread over less-EN carbons`)**, which ",
+    "shortcut_hi": "समतुल्य अनुनाद के कारण एसिटिक अम्ल फीनॉल से प्रबल है; `-NO₂` (`-M, -I`) p-नाइट्रोफीनॉल की अम्लता फीनॉल से बढ़ाता है; एथेनॉल सबसे दुर्बल है।",
+    "formula_text": "EtOH < Phenol < p-NO2-Phenol < AcOH",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "GOC Organic",
+    "topic_name": "Basicity Order Aniline vs Aliphatic Amines Aqueous Phase",
+    "difficulty": "moderate",
+    "question_en": "In **aqueous solution (`NCERT Class 12 Amines`)**, arrange **Ammonia (`NH₃`)**, **Methylamine (`CH₃NH₂`)**, **Dimethylamine (`(CH₃)₂NH`)**, **Trimethylamine (`(CH₃)₃N`)**, and **Aniline (`C₆H₅NH₂`)** from **STRONGEST to WEAKEST base**:",
+    "question_hi": "**जलीय विलयन (`NCERT कक्षा 12`)** में क्षारीयता का **प्रबलतम से दुर्बलतम (`अवरोही`)** सही क्रम चुनिए: *`NH₃`, `CH₃NH₂ (1°)`, `(CH₃)₂NH (2°)`, `(CH₃)₃N (3°)`, ऐनिलीन (`C₆H₅NH₂`)*:",
+    "options_en": [
+      "(CH3)3N > (CH3)2NH > CH3NH2 > C6H5NH2 > NH3",
+      "C6H5NH2 > NH3 > CH3NH2 > (CH3)2NH > (CH3)3N",
+      "**`(CH₃)₂NH (2°) > CH₃NH₂ (1°) > (CH₃)₃N (3°) > NH₃ > C₆H₅NH₂ (Aniline)`**",
+      "(CH3)2NH > (CH3)3N > CH3NH2 > NH3 > C6H5NH2"
+    ],
+    "options_hi": [
+      "3° > 2° > 1° > ऐनिलीन",
+      "ऐनिलीन सबसे प्रबल",
+      "**`(CH₃)₂NH (2°) > CH₃NH₂ (1°) > (CH₃)₃N (3°) > NH₃ > ऐनिलीन`**",
+      "2° > 3° > 1° (यह एथिल में होता है)"
+    ],
+    "correct_option": 2,
+    "explanation_en": "NEVER mix Methyl vs Ethyl aqueous basicity (`classic NEET/JEE trap!`): **Methyl (`2° > 1° > 3°`)** (`remember \"2-1-3\" for tiny methyl where solvation wins`), **Ethyl (`2° > 3° > 1°`)** (`remember \"2-3-1\" for ethyl where +I wins 3° over 1°`), **Gas phase (`3° > 2° > 1° > NH₃`)**, and **Aniline** is weakest (`lone pair delocalized into benzene ring!`).",
+    "explanation_hi": "जलीय विलयन में मेथिल एमीन क्रम **`2° > 1° > 3° > NH₃`** (`213`), एथिल एमीन क्रम **`2° > 3° > 1° > NH₃`** (`231`), व गैस प्रावस्था में `3° > 2° > 1°`। ऐनिलीन अनुनाद के कारण सबसे दुर्बल है।",
+    "shortcut_en": "NEVER mix Methyl vs Ethyl aqueous basicity (`classic NEET/JEE trap!`): **Methyl (`2° > 1° > 3°`)** (`remember \"2-1-3\" for tiny methyl where ",
+    "shortcut_hi": "जलीय विलयन में मेथिल एमीन क्रम **`2° > 1° > 3° > NH₃`** (`213`), एथिल एमीन क्रम **`2° > 3° > 1° > NH₃`** (`231`), व गैस प्रावस्था में `3° > ",
+    "formula_text": "Aqueous Methyl: 2° > 1° > 3° > NH3 > Aniline",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "Organic Tests",
+    "topic_name": "Lucas Test 1° 2° 3° Alcohols & Iodoform Test Methyl Ketones",
+    "difficulty": "moderate",
+    "question_en": "Match two classic NCERT **Organic Distinction Tests**: **(A) Lucas Reagent (`conc. HCl + anhydrous ZnCl₂`)** and **(B) Positive Iodoform Test (`I₂ + NaOH`, yellow ppt `CHI₃`)**:",
+    "question_hi": "दो प्रमुख **कार्बनिक पहचान परीक्षणों** — **(A) ल्यूकास अभिकर्मक (`सांद्र HCl + निर्जल ZnCl₂`)** व **(B) आयोडोफॉर्म परीक्षण (`I₂ + NaOH`, पीला अवक्षेप `CHI₃`)** — के सही परिणाम चुनिए:",
+    "options_en": [
+      "Lucas test makes 1° alcohols turn instantly cloudy in 1 second",
+      "Methanol (CH3OH) and Formaldehyde (HCHO) give strong yellow CHI3 precipitate",
+      "3-Pentanone (CH3CH2-CO-CH2CH3) gives positive iodoform test",
+      "**Lucas**: **`3°` alcohol gives immediate turbidity**, `2°` in `~5 min`, `1°` no turbidity at room temp; **Iodoform**: positive for **`CH₃-CO-` methyl ketones, acetaldehyde (`CH₃CHO`), ethanol (`CH₃CH₂OH`), & `2-alkanols` (`CH₃-CH(OH)-`)** (`negative for Methanol & 1-Propanol`)"
+    ],
+    "options_hi": [
+      "1° तुरंत धुंधलापन देता है",
+      "मेथेनॉल पीला आयोडोफॉर्म देता है",
+      "3-पेंटेनोन धनात्मक है",
+      "**ल्यूकास**: **`3°` अल्कोहल तुरंत धुंधलापन (`Turbidity`)**, `2°` ~5 मिनट में, `1°` कक्ष ताप पर नहीं; **आयोडोफॉर्म**: **`CH₃-CO-` समूह, एथेनॉल (`CH₃CH₂OH`), `CH₃CHO` व `2-ओल`** धनात्मक (`मेथेनॉल व बेंजल्डिहाइड ऋणात्मक`)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Iodoform check: Look strictly for **`CH₃-C(=O)-`** or **`CH₃-CH(OH)-`**! Thus **Ethanol (`yes`)**, **2-Propanol (`yes`)**, **Acetone (`yes`)**, **2-Pentanone (`yes`)**, while **Methanol (`no`)**, **3-Pentanone (`no`)**!",
+    "explanation_hi": "ल्यूकास: 3° तुरंत > 2° (5 मिनट) > 1°। आयोडोफॉर्म केवल `CH₃CO-` या `CH₃CH(OH)-` युक्त यौगिक (एथेनॉल, एसीटोन, एसीटेल्डिहाइड, 2-प्रोपेनॉल) देते हैं।",
+    "shortcut_en": "Iodoform check: Look strictly for **`CH₃-C(=O)-`** or **`CH₃-CH(OH)-`**! Thus **Ethanol (`yes`)**, **2-Propanol (`yes`)**, **Acetone (`yes`)",
+    "shortcut_hi": "ल्यूकास: 3° तुरंत > 2° (5 मिनट) > 1°। आयोडोफॉर्म केवल `CH₃CO-` या `CH₃CH(OH)-` युक्त यौगिक (एथेनॉल, एसीटोन, एसीटेल्डिहाइड, 2-प्रोपेनॉल) देते",
+    "formula_text": "Lucas: 3° instant | Iodoform: CH3CO- / CH3CH(OH)-",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "Organic Reactions",
+    "topic_name": "Aldehydes Ketones Tollens Fehling Wolff Kishner Clemmensen",
+    "difficulty": "moderate",
+    "question_en": "Which reagent distinction & reduction pair accurately represents **NCERT Aldehydes & Ketones**?",
+    "question_hi": "**एल्डिहाइड व कीटोन** के मध्य विभेदक परीक्षण (`टॉलेन / फेहलिंग`) तथा अपचयन (`क्लीमेंसन / वोल्फ-किश्नर`) का सही कथन चुनिए:",
+    "options_en": [
+      "Fehling's solution turns brick-red rapidly with Acetone and Benzaldehyde",
+      "**Tollens' (`[Ag(NH₃)₂]⁺`)** gives Silver Mirror with **BOTH aliphatic & aromatic aldehydes (`e.g., Benzaldehyde`)**, while **Fehling's (`Cu²⁺`)** oxidizes **aliphatic aldehydes ONLY (`NOT Benzaldehyde or Ketones`)**; **Clemmensen (`Zn-Hg/HCl`)** & **Wolff-Kishner (`NH₂NH₂/KOH, glycol`)** reduce **`>C=O -> >CH₂`** (`acid-sensitive vs base-sensitive substrates respectively`)",
+      "Tollens' reagent selectively oxidizes Ketones while ignoring Glucose",
+      "Wolff-Kishner reduction uses concentrated boiling H2SO4 destroying esters"
+    ],
+    "options_hi": [
+      "फेहलिंग एसीटोन से लाल अवक्षेप देता है",
+      "**टॉलेन अभिकर्मक** एलिफैटिक व **बेंज़ल्डिहाइड दोनों** से रजत दर्पण देता है, जबकि **फेहलिंग विलयन** केवल **एलिफैटिक एल्डिहाइड** को ऑक्सीकृत करता है (`बेंज़ल्डिहाइड को नहीं`); **क्लीमेंसन (`Zn-Hg/HCl`)** व **वोल्फ-किश्नर (`N₂H₄/KOH`)** दोनों `>C=O` को `>CH₂` में बदलते हैं",
+      "टॉलेन केवल कीटोन हेतु",
+      "वोल्फ-किश्नर सांद्र अम्ल उपयोग करता"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Also remember **Etard Reaction** (`Toluene + CrO₂Cl₂ -> Benzaldehyde`) and **Rosenmund Reduction** (`RCOCl + H₂ / Pd-BaSO₄ -> RCHO`)!",
+    "explanation_hi": "टॉलेन (सभी एल्डिहाइड + ग्लूकोज़ + HCOOH) बनाम फेहलिंग (केवल एलिफैटिक एल्डिहाइड — बेंज़ल्डिहाइड व कीटोन नहीं); क्लीमेंसन (अम्लीय `Zn-Hg/HCl`) व वोल्फ-किश्नर (क्षारीय `N₂H₄/KOH`) `>C=O` को `>CH₂` बनाते हैं।",
+    "shortcut_en": "Also remember **Etard Reaction** (`Toluene + CrO₂Cl₂ -> Benzaldehyde`) and **Rosenmund Reduction** (`RCOCl + H₂ / Pd-BaSO₄ -> RCHO`)!",
+    "shortcut_hi": "टॉलेन (सभी एल्डिहाइड + ग्लूकोज़ + HCOOH) बनाम फेहलिंग (केवल एलिफैटिक एल्डिहाइड — बेंज़ल्डिहाइड व कीटोन नहीं); क्लीमेंसन (अम्लीय `Zn-Hg/HCl`)",
+    "formula_text": "Fehling skips Benzaldehyde & Ketones | C=O -> CH2",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "Organic Reactions",
+    "topic_name": "Gabriel Phthalimide Aniline Limitation & Carbylamine Test",
+    "difficulty": "moderate",
+    "question_en": "Why CANNOT **Aniline (`C₆H₅NH₂`)** be synthesized via **Gabriel Phthalimide Synthesis**, and which reaction detects **ONLY Primary (`1°`) Amines (`aliphatic or aromatic`)** via foul-smelling **Isocyanides**?",
+    "question_hi": "**गैब्रियल थैलिमाइड संश्लेषण** द्वारा **ऐनिलीन (`C₆H₅NH₂`) क्यों नहीं बनाया जा सकता**, तथा केवल **प्राथमिक (`1°`) एमीनों** की पहचान करने वाला दुर्गंधयुक्त आइसोसायनाइड परीक्षण कौन-सा है?",
+    "options_en": [
+      "**Aryl halides (`C₆H₅-X`) do NOT undergo `S_N2` nucleophilic substitution** with potassium phthalimide (`due to C-X partial double bond resonance`); **Carbylamine Test (`CHCl₃ + alc. KOH -> R-NC`)** detects ONLY **`1°` amines**",
+      "Gabriel Phthalimide makes exclusively 3° tertiary amines cleanly",
+      "Carbylamine test gives foul isocyanide gas with 2° and 3° amines exclusively",
+      "Hinsberg reagent (C6H5SO2Cl) fails to distinguish 1°, 2°, 3° amines"
+    ],
+    "options_hi": [
+      "**एरिल हैलाइड (`C₆H₅-X`)** में अनुनाद के कारण `C-X` आंशिक द्विबंध होता है जिससे वे **पोटैशियम थैलिमाइड के साथ `S_N2` नाभिकरागी प्रतिस्थापन नहीं देते**; **कार्बिलऐमीन परीक्षण (`CHCl₃ + KOH -> R-NC`)** केवल **`1°` एमीन** देते हैं",
+      "गैब्रियल 3° एमीन बनाता है",
+      "कार्बिलऐमीन 2° व 3° देते हैं",
+      "हिंसबर्ग अभिकर्मक भेद नहीं करता"
+    ],
+    "correct_option": 0,
+    "explanation_en": "**Hinsberg Test (`Benzenesulphonyl chloride`)**: `1°` forms sulfonamide **soluble in KOH** (`has acidic N-H`), `2°` forms **KOH-insoluble** sulfonamide, `3°` **does NOT react**!",
+    "explanation_hi": "गैब्रियल थैलिमाइड से केवल `1°` एलिफैटिक एमीन बनती है (ऐनिलीन नहीं क्योंकि `Ar-X` में `S_N2` नहीं होता); कार्बिलऐमीन (`CHCl₃+KOH`) केवल `1°` एमीन पहचानता है।",
+    "shortcut_en": "**Hinsberg Test (`Benzenesulphonyl chloride`)**: `1°` forms sulfonamide **soluble in KOH** (`has acidic N-H`), `2°` forms **KOH-insoluble** ",
+    "shortcut_hi": "गैब्रियल थैलिमाइड से केवल `1°` एलिफैटिक एमीन बनती है (ऐनिलीन नहीं क्योंकि `Ar-X` में `S_N2` नहीं होता); कार्बिलऐमीन (`CHCl₃+KOH`) केवल `1°` ",
+    "formula_text": "Gabriel=1° aliphatic only (no Ar-X SN2) | Carbylamine=1° only",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "Aromatic Organic",
+    "topic_name": "Ortho Para vs Meta Directors Benzene Electrophilic Substitution",
+    "difficulty": "moderate",
+    "question_en": "Classify these aromatic ring substituents accurately into **Ortho/Para Activating**, **Ortho/Para Deactivating**, and **Meta Deactivating** groups for Electrophilic Aromatic Substitution:",
+    "question_hi": "बेंजीन पर इलेक्ट्रॉनरागी प्रतिस्थापन (`EAS`) हेतु निम्न समूहों का **ऑर्थो/पैरा सक्रियकारी**, **ऑर्थो/पैरा निष्क्रियकारी**, और **मेटा निष्क्रियकारी** में सही वर्गीकरण चुनिए:",
+    "options_en": [
+      "Halogens (-Cl, -Br) are strongly activating Meta-directing groups",
+      "-NO2 and -COOH strongly activate the benzene ring toward ortho/para attack",
+      "-NH2 and -OH direct incoming electrophiles strictly to the Meta position",
+      "**o/p Activating**: **`-OH, -OCH₃, -NH₂, -CH₃`**; **o/p Deactivating (`unique exception!`)**: **Halogens (`-F, -Cl, -Br, -I`)** (`strong -I deactivates ring yet lone-pair +M directs o/p`); **Meta Deactivating**: **`-NO₂, -CN, -CHO, -COOH, -SO₃H`**"
+    ],
+    "options_hi": [
+      "हैलोजन मेटा सक्रियकारी हैं",
+      "-NO2 ऑर्थो/पैरा सक्रियकारी है",
+      "-NH2 मेटा निर्देशक है",
+      "**o/p सक्रियकारी**: **`-OH, -OCH₃, -NH₂, -CH₃`**; **o/p निष्क्रियकारी (`विशेष अपवाद!`)**: **हैलोजन (`-F, -Cl, -Br, -I`)**; **मेटा निष्क्रियकारी**: **`-NO₂, -CN, -CHO, -COOH, -SO₃H`**"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Important NEET/JEE note: Nitrating **Aniline** directly (`HNO₃/H₂SO₄`) yields **`~47% Meta-nitroaniline`** (`alongside 51% para & 2% ortho`) because strong acid protonates `-NH₂` into Meta-directing **`-NH₃⁺` Anilinium ion**!",
+    "explanation_hi": "हैलोजन (`-Cl, -Br`) प्रबल `-I` प्रभाव से वलय को निष्क्रिय (Deactivating) करते हैं पर `+M` से **ऑर्थो/पैरा निर्देशक** होते हैं। अम्लीय माध्यम में ऐनिलीन `-NH₃⁺` बनकर ~47% मेटा उत्पाद देता है।",
+    "shortcut_en": "Important NEET/JEE note: Nitrating **Aniline** directly (`HNO₃/H₂SO₄`) yields **`~47% Meta-nitroaniline`** (`alongside 51% para & 2% ortho`)",
+    "shortcut_hi": "हैलोजन (`-Cl, -Br`) प्रबल `-I` प्रभाव से वलय को निष्क्रिय (Deactivating) करते हैं पर `+M` से **ऑर्थो/पैरा निर्देशक** होते हैं। अम्लीय माध्यम",
+    "formula_text": "Halogens=o/p Deactivating | -NO2/-COOH=Meta",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "Thermodynamics",
+    "topic_name": "First Law Isochoric Adiabatic Free Expansion Vacuum Work = 0",
+    "difficulty": "moderate",
+    "question_en": "**`2 moles`** of an ideal gas at **`300 K`** expand **freely against ZERO external pressure (`into vacuum`)** from `5 L` to `20 L` in an **insulated (`adiabatic`) rigid container**. What are **`q`, `w`, and `ΔT`**?",
+    "question_hi": "एक **विलगित (`रुद्धोष्म`) पात्र** में **`300 K`** पर **`2 मोल`** आदर्श गैस का `5 L` से `20 L` तक **निर्वात में मुक्त प्रसार (`Free Expansion`, `P_ext = 0`)** होता है। **`q`, `w`, और `ΔT`** के मान क्या होंगे?",
+    "options_en": [
+      "w = -300R ln 4, ΔT = -150 K",
+      "q = +1,500 J, ΔU = +1,500 J",
+      "**`q = 0`, `w = 0`, `ΔU = 0`, `ΔT = 0`** (`for an ideal gas`)",
+      "w = +2,500 J, ΔT = +100 K"
+    ],
+    "options_hi": [
+      "w = -300R ln 4",
+      "q = +1500 J",
+      "**`q = 0`, `w = 0`, `ΔU = 0`, `ΔT = 0`** (`आदर्श गैस के निर्वात मुक्त प्रसार हेतु`)",
+      "w = +2500 J"
+    ],
+    "correct_option": 2,
+    "explanation_en": "In **Free Expansion against vacuum (`P_ext = 0`)**, `w = -P_ext ΔV = 0`. Since container is adiabatic (`q = 0`), by 1st Law `ΔU = q + w = 0`. Since ideal gas internal energy depends ONLY on temperature (`U = f(T)`), **`ΔT = 0`** too!",
+    "explanation_hi": "निर्वात में मुक्त प्रसार (`P_ext = 0`) में किया गया कार्य `w = 0` होता है; रुद्धोष्म होने से `q = 0`, अतः `ΔU = 0` और आदर्श गैस के लिए `ΔT = 0`।",
+    "shortcut_en": "In **Free Expansion against vacuum (`P_ext = 0`)**, `w = -P_ext ΔV = 0`. Since container is adiabatic (`q = 0`), by 1st Law `ΔU = q + w = 0`",
+    "shortcut_hi": "निर्वात में मुक्त प्रसार (`P_ext = 0`) में किया गया कार्य `w = 0` होता है; रुद्धोष्म होने से `q = 0`, अतः `ΔU = 0` और आदर्श गैस के लिए `ΔT =",
+    "formula_text": "Ideal Gas Free Expansion: q=0, w=0, ΔU=0, ΔT=0",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "Atomic Structure",
+    "topic_name": "Rydberg Formula Balmer Series Shortest & Longest Wavelength Ratio",
+    "difficulty": "moderate",
+    "question_en": "In the **Hydrogen Emission Spectrum**, which spectral series lies in the **Visible region**, AND which transition corresponds to the **LONGEST wavelength (`minimum energy`) line** of that series?",
+    "question_hi": "**हाइड्रोजन उत्सर्जन स्पेक्ट्रम** की कौन-सी श्रेणी **दृश्य क्षेत्र (`Visible Region`)** में आती है, तथा इस श्रेणी की **सबसे लंबी तरंगदैर्ध्य (`न्यूनतम ऊर्जा`)** किस संक्रमण से प्राप्त होती है?",
+    "options_en": [
+      "**Balmer Series** (`n₁ = 2`); longest wavelength = **H_α line (`n₂ = 3 -> n₁ = 2`, `656.3 nm` red)**",
+      "Lyman Series (`UV`); longest wavelength = ∞ -> 1",
+      "Paschen Series (`IR`); shortest wavelength = 4 -> 3",
+      "Balmer Series (`Visible`); longest wavelength = ∞ -> 2"
+    ],
+    "options_hi": [
+      "**बामर श्रेणी (`Balmer Series`, `n₁ = 2`)**; सबसे लंबी तरंगदैर्ध्य = **`n₂ = 3 -> n₁ = 2` (`H_α` रेखा)**",
+      "लाइमन (पराबैंगनी)",
+      "पाश्चन (अवरक्त)",
+      "∞ -> 2 सबसे लंबी"
+    ],
+    "correct_option": 0,
+    "explanation_en": "EM Spectrum regions: **Lyman (`n₁=1`)** = `UV`; **Balmer (`n₁=2`)** = `Visible`; **Paschen (`3`), Brackett (`4`), Pfund (`5`)** = `Infrared`! Remember **Longest λ = smallest ΔE (`n₁+1 -> n₁`)**; **Shortest λ (`Series Limit`) = largest ΔE (`∞ -> n₁`)**!",
+    "explanation_hi": "लाइमन = UV, बामर = दृश्य (`Visible`, `n₁=2`), पाश्चन/ब्रैकेट/फुंड = अवरक्त (IR)। सबसे लंबी तरंगदैर्ध्य (`न्यूनतम ऊर्जा अंतर`) `3 -> 2` (`H_α`) से मिलती है।",
+    "shortcut_en": "EM Spectrum regions: **Lyman (`n₁=1`)** = `UV`; **Balmer (`n₁=2`)** = `Visible`; **Paschen (`3`), Brackett (`4`), Pfund (`5`)** = `Infrared`",
+    "shortcut_hi": "लाइमन = UV, बामर = दृश्य (`Visible`, `n₁=2`), पाश्चन/ब्रैकेट/फुंड = अवरक्त (IR)। सबसे लंबी तरंगदैर्ध्य (`न्यूनतम ऊर्जा अंतर`) `3 -> 2` (`H_α",
+    "formula_text": "Visible=Balmer | Longest λ = 3->2",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "Environmental & Metallurgy",
+    "topic_name": "Metallurgy Ellingham Roasting Calcination Cyanide Zone Refining",
+    "difficulty": "moderate",
+    "question_en": "Match four key **Metallurgical Purification & Extraction processes** accurately (`CUET / JEE Inorganic`):",
+    "question_hi": "धातुकर्म की चार प्रमुख प्रक्रियाओं — **भर्जन (`Roasting`), निस्तापन (`Calcination`), मंडल परिष्करण (`Zone Refining`), व वॉन आर्केल (`Van Arkel`)** — का सही मिलान चुनिए:",
+    "options_en": [
+      "Roasting uses carbonate ores without air; Calcination burns pyrites in oxygen",
+      "**Roasting** (`Sulphide ores heated in excess air -> Oxide + SO₂`); **Calcination** (`Carbonate/hydrated ores heated in absent/limited air`); **Zone Refining** (`ultrapure Semiconductors Si, Ge, Ga` — impurities more soluble in melt); **Van Arkel** (`Zr & Ti via volatile iodides`)",
+      "Zone Refining purifies crude cast iron blast furnace pigs directly",
+      "Mond Process refines Titanium using chlorine gas"
+    ],
+    "options_hi": [
+      "भर्जन बिना वायु कार्बोनेट हेतु",
+      "**भर्जन (`Roasting`)** (`सल्फाइड अयस्क वायु की अधिकता में`); **निस्तापन (`Calcination`)** (`कार्बोनेट अयस्क सीमित/अनुपस्थित वायु में`); **मंडल परिष्करण** (`अतिशुद्ध Si, Ge अर्धचालक`); **वॉन आर्केल** (`Zr, Ti वाष्पशील आयोडाइड द्वारा`)",
+      "मंडल परिष्करण ढलवाँ लोहा हेतु",
+      "मोंड प्रक्रम टाइटेनियम हेतु"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Bonus refining process: **Mond Process** = **Nickel (`Ni + 4CO -> Ni(CO)₄ -> Ni + 4CO`)**; **MacArthur-Forrest Cyanide process** = **Gold & Silver (`complex [Au(CN)₂]⁻`)**!",
+    "explanation_hi": "भर्जन (सल्फाइड + हवा), निस्तापन (कार्बोनेट बिना हवा), मंडल परिष्करण (Si/Ge), वॉन आर्केल (Zr/Ti), मोंड प्रक्रम (Ni हेतु `Ni(CO)₄`)।",
+    "shortcut_en": "Bonus refining process: **Mond Process** = **Nickel (`Ni + 4CO -> Ni(CO)₄ -> Ni + 4CO`)**; **MacArthur-Forrest Cyanide process** = **Gold & ",
+    "shortcut_hi": "भर्जन (सल्फाइड + हवा), निस्तापन (कार्बोनेट बिना हवा), मंडल परिष्करण (Si/Ge), वॉन आर्केल (Zr/Ti), मोंड प्रक्रम (Ni हेतु `Ni(CO)₄`)।",
+    "formula_text": "Roast=Sulfide+Air | Calcine=Carb-Air | Zone=Si/Ge | VanArkel=Zr/Ti",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "Ionic Equilibrium",
+    "topic_name": "pH of Weak Acid Ka Dilution & Buffer Mixture JEE",
+    "difficulty": "hard",
+    "question_en": "Compute the **pH** of a **`0.01 M` weak monoprotic acid `HA`** (`dissociation constant K_a = 1.0 × 10⁻⁶`, assuming `α << 1`):",
+    "question_hi": "**`0.01 M` दुर्बल एकलक्षारकीय अम्ल `HA`** (`वियोजन स्थिरांक K_a = 1.0 × 10⁻⁶`, `α << 1`) के विलयन का **`pH`** क्या होगा?",
+    "options_en": [
+      "2",
+      "4",
+      "6",
+      "5"
+    ],
+    "options_hi": [
+      "2",
+      "4",
+      "6",
+      "5"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Ostwald approximation (`α = √(K_a / C) = √(10⁻⁶ / 10⁻²) = 10⁻² << 1`!): **`[H⁺] = √(K_a · C) = √(10⁻⁶ × 10⁻²) = √(10⁻⁸) = 10⁻⁴ M`** => **`pH = -log(10⁻⁴) = 4`**!",
+    "explanation_hi": "`[H⁺] = √(K_a · C) = √(10⁻⁶ × 10⁻²) = 10⁻⁴ M` => **`pH = 4`** (`α = 0.01 << 1 मान्य है`)।",
+    "shortcut_en": "Ostwald approximation (`α = √(K_a / C) = √(10⁻⁶ / 10⁻²) = 10⁻² << 1`!): **`[H⁺] = √(K_a · C) = √(10⁻⁶ × 10⁻²) = √(10⁻⁸) = 10⁻⁴ M`** => **`pH",
+    "shortcut_hi": "`[H⁺] = √(K_a · C) = √(10⁻⁶ × 10⁻²) = 10⁻⁴ M` => **`pH = 4`** (`α = 0.01 << 1 मान्य है`)।",
+    "formula_text": "[H+] = √(Ka·C) = 10^-4 -> pH=4",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "Chemical Kinetics",
+    "topic_name": "First Order Pressure Kinetics Decomposition A(g) -> 2B(g) + C(g)",
+    "difficulty": "hard",
+    "question_en": "For a **First-Order** reaction with **`t₁/₂ = 10 minutes`**, what **percentage of the initial reactant remains UNREACTED** after **`30 minutes`** (`3 half-lives`)?",
+    "question_hi": "**`t₁/₂ = 10 मिनट`** वाली एक **प्रथम कोटि अभिक्रिया** में **`30 मिनट`** पश्चात प्रारंभिक अभिकारक का **कितना प्रतिशत भाग शेष (`अनभिकृत`)** रहेगा?",
+    "options_en": [
+      "87.5%",
+      "25%",
+      "6.25%",
+      "12.5%"
+    ],
+    "options_hi": [
+      "87.5%",
+      "25%",
+      "6.25%",
+      "12.5%"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Half-lives `n = 30 / 10 = 3`. Fraction **remaining** `= (1/2)³ = 1/8 = 12.5%`! (`Whereas 87.5% has reacted/decomposed` — always read \"remaining\" vs \"reacted\" carefully!).",
+    "explanation_hi": "अर्ध-आयु `n = 30/10 = 3`। शेष अभिकारक `= 100 / 2³ = 12.5%` (`87.5%` पूर्ण हो चुका होगा)।",
+    "shortcut_en": "Half-lives `n = 30 / 10 = 3`. Fraction **remaining** `= (1/2)³ = 1/8 = 12.5%`! (`Whereas 87.5% has reacted/decomposed` — always read \"remain",
+    "shortcut_hi": "अर्ध-आयु `n = 30/10 = 3`। शेष अभिकारक `= 100 / 2³ = 12.5%` (`87.5%` पूर्ण हो चुका होगा)।",
+    "formula_text": "Remaining = 100% / 2^n = 12.5%",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "Solutions",
+    "topic_name": "Depression in Freezing Point Non-Electrolyte Molar Mass Calculation",
+    "difficulty": "hard",
+    "question_en": "Dissolving **`6 g` of Urea (`M = 60 g/mol`)** in **`200 g` of water** (`K_f = 1.86 K·kg/mol`, `T_f° = 273.15 K`) lowers the freezing point. Calculate **`ΔT_f`** (`in K`, to 2 decimals):",
+    "question_hi": "**`200 ग्राम` जल** (`K_f = 1.86 K·kg/mol`) में **`6 ग्राम` यूरिया (`M = 60 g/mol`)** घोलने पर **हिमांक में अवनमन (`ΔT_f`)** कितना होगा?",
+    "options_en": [
+      "0.93 K",
+      "0.465 K",
+      "1.86 K",
+      "3.72 K"
+    ],
+    "options_hi": [
+      "0.93 K",
+      "0.465 K",
+      "1.86 K",
+      "3.72 K"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Moles of Urea `= 6 / 60 = 0.1 mol`. Solvent mass `= 200 g = 0.2 kg` -> Molality `m = 0.1 / 0.2 = 0.5 mol/kg`. Since Urea is non-electrolyte (`i = 1`): `ΔT_f = 1 × 1.86 × 0.5 = 0.93 K`!",
+    "explanation_hi": "मोललता `m = (6/60) / 0.2 = 0.5 mol/kg`। चूँकि यूरिया (`i = 1`) अनअपघट्य है, `ΔT_f = 1.86 × 0.5 = 0.93 K`।",
+    "shortcut_en": "Moles of Urea `= 6 / 60 = 0.1 mol`. Solvent mass `= 200 g = 0.2 kg` -> Molality `m = 0.1 / 0.2 = 0.5 mol/kg`. Since Urea is non-electrolyte ",
+    "shortcut_hi": "मोललता `m = (6/60) / 0.2 = 0.5 mol/kg`। चूँकि यूरिया (`i = 1`) अनअपघट्य है, `ΔT_f = 1.86 × 0.5 = 0.93 K`।",
+    "formula_text": "ΔTf = Kf × m = 1.86 × 0.5",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "Electrochemistry",
+    "topic_name": "Nernst Equation Non-Standard Concentration Potential Change",
+    "difficulty": "hard",
+    "question_en": "Consider the half-cell **`Cu²⁺(aq) + 2e⁻ -> Cu(s)`** (`E° = +0.34 V`) at **`298 K`**. If **`[Cu²⁺]` is diluted from `1.0 M` down to `0.01 M`** (`10⁻² M`), by how much does its reduction potential **`E`** change (`ΔE`, using `0.0591 ≈ 0.06` cleanly)?",
+    "question_hi": "**`298 K`** पर अर्ध-सेल **`Cu²⁺ + 2e⁻ -> Cu`** (`E° = +0.34 V`) में यदि **`[Cu²⁺]` सांद्रता `1.0 M` से घटाकर `0.01 M` (`10⁻² M`)** कर दी जाए, तो अपचयन विभव में कितना परिवर्तन होगा (`0.0591 ≈ 0.06` लेते हुए)?",
+    "options_en": [
+      "Increases by 0.06 V (to +0.40 V)",
+      "Decreases by 0.12 V (to +0.22 V)",
+      "Decreases by 0.06 V (to +0.28 V)",
+      "Stays unchanged at +0.34 V"
+    ],
+    "options_hi": [
+      "0.06 V बढ़ता है",
+      "0.12 V घटता है",
+      "0.06 V की कमी (+0.28 V हो जाएगा)",
+      "अपरिवर्तित +0.34 V"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Nernst Equation (`n = 2`): `E = E° - (0.06 / 2) log₁₀(1 / [Cu²⁺]) = 0.34 - 0.03 × log₁₀(100) = 0.34 - 0.06 = +0.28 V` (`drops by 0.06 V`)!",
+    "explanation_hi": "`E = E° - (0.06/2) log(1/0.01) = 0.34 - 0.03 × 2 = +0.28 V` (अर्थात **`0.06 V` की कमी**)।",
+    "shortcut_en": "Nernst Equation (`n = 2`): `E = E° - (0.06 / 2) log₁₀(1 / [Cu²⁺]) = 0.34 - 0.03 × log₁₀(100) = 0.34 - 0.06 = +0.28 V` (`drops by 0.06 V`)!",
+    "shortcut_hi": "`E = E° - (0.06/2) log(1/0.01) = 0.34 - 0.03 × 2 = +0.28 V` (अर्थात **`0.06 V` की कमी**)।",
+    "formula_text": "E = E° - (0.06/2) log(1/10^-2)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "Thermodynamics",
+    "topic_name": "Bomb Calorimeter ΔU vs ΔH = ΔU + Δn_g RT Combustion",
+    "difficulty": "hard",
+    "question_en": "For the combustion of **`1 mole` of liquid Benzene**: `C₆H₆(l) + (15/2)O₂(g) -> 6CO₂(g) + 3H₂O(l)` at `300 K` (`R = 8.314 J/mol·K`), compute **`Δn_g`** AND state the exact relation between **`ΔH`** and **`ΔU`**:",
+    "question_hi": "द्रव बेंजीन के दहन `C₆H₆(l) + (15/2)O₂(g) -> 6CO₂(g) + 3H₂O(l)` (`300 K`) के लिए **`Δn_g`** का मान तथा **`ΔH` और `ΔU`** के मध्य सटीक संबंध ज्ञात कीजिए (`R = 8.314 J/mol·K`):",
+    "options_en": [
+      "Δn_g = +1.5; ΔH = ΔU + 3,741 J/mol",
+      "Δn_g = -1.5; ΔH = ΔU - 3741 J/mol (-3.74 kJ/mol)",
+      "Δn_g = +1.5 (counting H2O liquid); ΔH > ΔU",
+      "Δn_g = -0.5; ΔH = ΔU - 1,247 J/mol"
+    ],
+    "options_hi": [
+      "Δn_g = +1.5; +3,741 J",
+      "Δn_g = -1.5; ΔH = ΔU - 3741 J/mol (-3.74 kJ/mol)",
+      "H2O(l) गिनकर +1.5",
+      "Δn_g = -0.5"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Count ONLY **gaseous** (`(g)`) species! Products gas `= 6` (`ignore liquid H₂O`!), Reactants gas `= 7.5` (`ignore liquid C₆H₆`). `Δn_g = 6 - 7.5 = -1.5`. `ΔH = ΔU + (-1.5)(8.314)(300) = ΔU - 3,741 J/mol`!",
+    "explanation_hi": "केवल **गैसीय (`(g)`)** मोल गिनें: `Δn_g = 6 - 7.5 = -1.5`। अतः `ΔH = ΔU - 1.5 × 8.314 × 300 = ΔU - 3,741 J/mol`।",
+    "shortcut_en": "Count ONLY **gaseous** (`(g)`) species! Products gas `= 6` (`ignore liquid H₂O`!), Reactants gas `= 7.5` (`ignore liquid C₆H₆`). `Δn_g = 6 -",
+    "shortcut_hi": "केवल **गैसीय (`(g)`)** मोल गिनें: `Δn_g = 6 - 7.5 = -1.5`। अतः `ΔH = ΔU - 1.5 × 8.314 × 300 = ΔU - 3,741 J/mol`।",
+    "formula_text": "Count (g) only: 6 - 7.5 = -1.5",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "Organic Mechanism",
+    "topic_name": "SN1 Rearrangement Carbocation 1,2-Hydride Methyl Shift",
+    "difficulty": "hard",
+    "question_en": "When **`3-Methylbutan-2-ol` (`(CH₃)₂CH-CH(OH)-CH₃`)** is heated with concentrated **`HBr` (`S_N1` via Carbocation)**, what is the **MAJOR bromoalkane product** formed?",
+    "question_hi": "जब **`3-मेथिलब्यूटेन-2-ऑल` (`(CH₃)₂CH-CH(OH)-CH₃`)** को सांद्र **`HBr`** के साथ गर्म किया जाता है, तो कार्बधनायन पुनर्विन्यास के पश्चात् **मुख्य ब्रोमोऐल्केन उत्पाद** क्या बनता है?",
+    "options_en": [
+      "2-Bromo-3-methylbutane (without rearrangement)",
+      "1-Bromo-3-methylbutane (via SN2 only)",
+      "**2-Bromo-2-methylbutane** (`via 1,2-Hydride shift converting 2° carbocation to much more stable 3° carbocation`)",
+      "2,2-Dibromobutane"
+    ],
+    "options_hi": [
+      "2-ब्रोमो-3-मेथिलब्यूटेन",
+      "1-ब्रोमो-3-मेथिलब्यूटेन",
+      "**2-ब्रोमो-2-मेथिलब्यूटेन** (`1,2-हाइड्राइड शिफ्ट द्वारा 2° कार्बधनायन के अधिक स्थायी 3° कार्बधनायन में पुनर्विन्यास के कारण`)",
+      "2,2-डाइब्रोमोब्यूटेन"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Initial protonated `-OH₂⁺` leaves forming `2°` carbocation `(CH₃)₂CH-CH⁺-CH₃`. Immediately a **`1,2-Hydride (~H⁻) shift`** forms the far more stable **`3°` carbocation `(CH₃)₂C⁺-CH₂-CH₃`**, which captures `Br⁻` giving **`2-Bromo-2-methylbutane`**!",
+    "explanation_hi": "प्रारंभिक `2°` कार्बधनायन तुरंत **`1,2-हाइड्राइड शिफ्ट`** द्वारा अधिक स्थायी `3°` कार्बधनायन में बदलता है, जिससे मुख्य उत्पाद **2-ब्रोमो-2-मेथिलब्यूटेन** मिलता है।",
+    "shortcut_en": "Initial protonated `-OH₂⁺` leaves forming `2°` carbocation `(CH₃)₂CH-CH⁺-CH₃`. Immediately a **`1,2-Hydride (~H⁻) shift`** forms the far mor",
+    "shortcut_hi": "प्रारंभिक `2°` कार्बधनायन तुरंत **`1,2-हाइड्राइड शिफ्ट`** द्वारा अधिक स्थायी `3°` कार्बधनायन में बदलता है, जिससे मुख्य उत्पाद **2-ब्रोमो-2-म",
+    "formula_text": "2° -> 1,2-H shift -> 3° carbocation",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "Organic Isomerism",
+    "topic_name": "Optical Isomerism Chiral Carbons Meso Tartaric Acid",
+    "difficulty": "hard",
+    "question_en": "Why is **Meso-tartaric acid** (`containing TWO chiral asymmetric carbon centres`) **optically INACTIVE**, and can it be separated into `d`/`l` enantiomers by resolution?",
+    "question_hi": "**मीसो-टार्टरिक अम्ल (`Meso-tartaric acid`)** में **दो किरल (`Chiral`) कार्बन केंद्र** होने के बावजूद यह **प्रकाशिक अक्रिय (`Optically Inactive`)** क्यों होता है, और क्या इसे `d/l` प्रतिबिंब रूपों में पृथक किया जा सकता है?",
+    "options_en": [
+      "It is optically inactive due to **Internal Compensation** (`possesses a **Plane of Symmetry σ** dividing top and bottom halves as mirror images`), and it is **achiral — CANNOT be resolved into `d/l` forms**",
+      "Optically inactive strictly due to External Compensation (`Racemic 50:50 mixture`) resolvable into d/l",
+      "Contains zero planes or centres of symmetry",
+      "Rotates plane-polarized light by +90° in pure crystals"
+    ],
+    "options_hi": [
+      "यह **आंतरिक प्रतिकार (`Internal Compensation` — अणु के मध्य सममिति तल `Plane of Symmetry` होने)** के कारण प्रकाशिक अक्रिय है और इसे **`d/l` रूपों में वियोजित नहीं किया जा सकता**",
+      "बाह्य प्रतिकार (रेसिमिक मिश्रण) के कारण",
+      "सममिति तल अनुपस्थित",
+      "+90° घूर्णन"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Compare cleanly: **Racemic Mixture (`dl` / `±`)** = `50:50` mixture of two chiral enantiomers (**External Compensation**, **CAN be resolved**); **Meso Compound** = single molecule with chiral centres + Plane/Centre of Symmetry (**Internal Compensation**, **CANNOT be resolved**)!",
+    "explanation_hi": "रेसिमिक मिश्रण (`d + l`) = **बाह्य प्रतिकार** (पृथक किया जा सकता है); मीसो यौगिक = **आंतरिक प्रतिकार** (सममिति तल के कारण एकल अणु अक्रिय, पृथक नहीं हो सकता)।",
+    "shortcut_en": "Compare cleanly: **Racemic Mixture (`dl` / `±`)** = `50:50` mixture of two chiral enantiomers (**External Compensation**, **CAN be resolved*",
+    "shortcut_hi": "रेसिमिक मिश्रण (`d + l`) = **बाह्य प्रतिकार** (पृथक किया जा सकता है); मीसो यौगिक = **आंतरिक प्रतिकार** (सममिति तल के कारण एकल अणु अक्रिय, पृ",
+    "formula_text": "Meso = Internal compensation + Plane of Symmetry",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "Coordination",
+    "topic_name": "Coordination Isomerism Chelate Effect & EAN Rule Fe(CO)5",
+    "difficulty": "hard",
+    "question_en": "Calculate the **Effective Atomic Number (`EAN`, Sidgwick rule)** of Iron (`Fe, Z = 26`) in **`[Fe(CO)₅]`** AND Chromium (`Cr, Z = 24`) in **`[Cr(CO)₆]`** (`explaining why both metal carbonyls obey the 18-electron / Krypton 36 stability rule`):",
+    "question_hi": "**`[Fe(CO)₅]` (`Fe, Z = 26`)** तथा **`[Cr(CO)₆]` (`Cr, Z = 24`)** में केंद्रीय धातु की **प्रभावी परमाणु संख्या (`EAN`)** ज्ञात कीजिए (`प्रत्येक CO लिगैंड 2 इलेक्ट्रॉन दान करता है`):",
+    "options_en": [
+      "EAN = 30 for Fe(CO)5 and 30 for Cr(CO)6",
+      "EAN = 38 for Fe(CO)5 and 32 for Cr(CO)6",
+      "EAN = 18 for Fe(CO)5 and 24 for Cr(CO)6",
+      "EAN = 36 for both (= Kr atomic number 36)"
+    ],
+    "options_hi": [
+      "दोनों के लिए 30",
+      "38 व 32",
+      "18 व 24",
+      "दोनों के लिए EAN = 36 (क्रिप्टॉन Kr = 36 के समतुल्य)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "`EAN = Z - oxidation state + 2 × (Coordination Number)`. In neutral carbonyls (`ox. state = 0`): `[Fe(CO)₅]`: `26 - 0 + 2(5) = 36`; `[Cr(CO)₆]`: `24 - 0 + 2(6) = 36`; `[Ni(CO)₄]`: `28 + 2(4) = 36`! All three match **`Kr (36)`** (`18 valence e⁻`!).",
+    "explanation_hi": "`EAN = Z - ऑक्सीकरण अवस्था + 2 × उपसहसंयोजन संख्या`: `[Fe(CO)₅] = 26 + 10 = 36`; `[Cr(CO)₆] = 24 + 12 = 36` (`दोनों क्रिप्टॉन 36 के बराबर`)।",
+    "shortcut_en": "`EAN = Z - oxidation state + 2 × (Coordination Number)`. In neutral carbonyls (`ox. state = 0`): `[Fe(CO)₅]`: `26 - 0 + 2(5) = 36`; `[Cr(CO)",
+    "shortcut_hi": "`EAN = Z - ऑक्सीकरण अवस्था + 2 × उपसहसंयोजन संख्या`: `[Fe(CO)₅] = 26 + 10 = 36`; `[Cr(CO)₆] = 24 + 12 = 36` (`दोनों क्रिप्टॉन 36 के बराबर`)।",
+    "formula_text": "EAN = Z - OS + 2×CN = 36",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "Surface & Solid",
+    "topic_name": "Schottky vs Frenkel vs Metal Excess F-Centres NaCl Yellow",
+    "difficulty": "hard",
+    "question_en": "When **NaCl crystals** are heated in an atmosphere of **Sodium (`Na`) vapour**, the crystal turns **Yellow**. What point defect creates this colour (`NEET/JEE Inorganic`)?",
+    "question_hi": "जब **NaCl क्रिस्टलों** को **सोडियम (`Na`) वाष्प** में गर्म किया जाता है, तो क्रिस्टल **पीले रंग** का हो जाता है। यह रंग किस विशिष्ट क्रिस्टल त्रुटि के कारण उत्पन्न होता है?",
+    "options_en": [
+      "Schottky Vacancy Defect caused by heating in pure Argon",
+      "Frenkel interstitial defect involving excess Magnesium cations",
+      "**Metal Excess Defect due to Anion Vacancies — F-Centres (`Farbe` = colour, unpaired electrons trapped inside Cl⁻ anion sites absorbing visible light)**",
+      "Metal Deficiency Defect due to Fe³⁺ oxidation as in FeO"
+    ],
+    "options_hi": [
+      "शॉट्की दोष",
+      "फ्रेंकल दोष",
+      "**ऋणायन रिक्तिका के कारण धातु आधिक्य दोष — F-केंद्र (`F-Centres` — मुक्त हुई Cl⁻ रिक्ति में फँसा अयुग्मित इलेक्ट्रॉन)**",
+      "धातु न्यूनता दोष"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Remember NCERT classic crystal colour F-centres (`Paramagnetic due to trapped unpaired e⁻`): **`NaCl + Na vapour` -> Yellow**; **`LiCl + Li` -> Pink**; **`KCl + K` -> Violet (Lilac)**!",
+    "explanation_hi": "धातु आधिक्य दोष (ऋणायन रिक्ति में इलेक्ट्रॉन = **F-केंद्र**): `NaCl` (पीला), `LiCl` (गुलाबी), `KCl` (बैंगनी); अयुग्मित इलेक्ट्रॉन के कारण ये अनुचुंबकीय भी होते हैं।",
+    "shortcut_en": "Remember NCERT classic crystal colour F-centres (`Paramagnetic due to trapped unpaired e⁻`): **`NaCl + Na vapour` -> Yellow**; **`LiCl + Li`",
+    "shortcut_hi": "धातु आधिक्य दोष (ऋणायन रिक्ति में इलेक्ट्रॉन = **F-केंद्र**): `NaCl` (पीला), `LiCl` (गुलाबी), `KCl` (बैंगनी); अयुग्मित इलेक्ट्रॉन के कारण ये",
+    "formula_text": "Anion vacancy + trapped e- = F-Centre",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Chemistry",
+    "subject_name": "Physical, Inorganic & Organic Chemistry",
+    "chapter_name": "Periodic & Bonding",
+    "topic_name": "Bent Rule, Back Bonding BF3 vs BCl3 Acid Strength & PCl5 Axial",
+    "difficulty": "hard",
+    "question_en": "Verify two famous NCERT / JEE **Lewis Acidity & Structural Trends**: *(1) Why is **`BBr₃ > BCl₃ > BF₃`** in Lewis Acid strength?* *(2) In trigonal bipyramidal **`PCl₅`**, why are the **2 axial bonds (`240 pm`) longer & weaker** than the **3 equatorial bonds (`202 pm`)**?*",
+    "question_hi": "दो प्रसिद्ध अकार्बनिक प्रवृत्तियों का सही कारण चुनिए: *(1) लुईस अम्लीय प्रबलता क्रम **`BBr₃ > BCl₃ > BF₃`** क्यों है?* *(2) **`PCl₅`** में **2 अक्षीय बंध (`240 pm`), 3 विषुवतीय बंधों (`202 pm`) से लंबे व दुर्बल** क्यों होते हैं?*",
+    "options_en": [
+      "(1) **`pπ–pπ` Back-Bonding (`2p(F) -> 2p(B)`)** is strongest in **`BF₃`** (`filling Boron's empty orbital & weakening acidity`), weakest in **`BBr₃`**; (2) **Axial `P-Cl` bond pairs experience greater `90°` lone-pair/bond-pair repulsion** (`from 3 equatorial bonds`) than equatorial bonds (`120°`, only 2 at `90°`)",
+      "BF3 is the strongest Lewis acid because Fluorine electronegativity pulls electrons to Boron",
+      "Equatorial bonds in PCl5 are longer than axial bonds (`240 pm > 202 pm`)",
+      "BCl3 has stronger pπ-pπ overlap than BF3"
+    ],
+    "options_hi": [
+      "(1) **`BF₃` में `2p(F)–2p(B)` पश्च-बंधन (`Back-Bonding`) सर्वाधिक** होने से बोरॉन की इलेक्ट्रॉन न्यूनता घट जाती है (`अतः BBr₃ प्रबलतम`); (2) **`PCl₅` के अक्षीय बंध 3 विषुवतीय बंधों से `90°` प्रतिकर्षण** झेलते हैं, अतः लंबे व दुर्बल होते हैं",
+      "BF3 प्रबलतम लुईस अम्ल है",
+      "विषुवतीय बंध अक्षीय से लंबे हैं",
+      "BCl3 में पश्च-बंधन अधिक"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Note how Back-Bonding flips naive electronegativity expectations! **Lewis Acidity: `BI₃ > BBr₃ > BCl₃ >> BF₃`**! And because axial bonds in `PCl₅` are longer/weaker, heating `PCl₅` splits off the 2 axial chlorines first (`PCl₅ -> PCl₃ + Cl₂`)!",
+    "explanation_hi": "पश्च-बंधन (`Back Bonding`) के कारण `BF₃` सबसे दुर्बल लुईस अम्ल है (`BI₃ > BBr₃ > BCl₃ > BF₃`); तथा `PCl₅` में `90°` प्रतिकर्षण से अक्षीय बंध लंबे (`240 pm`) व दुर्बल होते हैं।",
+    "shortcut_en": "Note how Back-Bonding flips naive electronegativity expectations! **Lewis Acidity: `BI₃ > BBr₃ > BCl₃ >> BF₃`**! And because axial bonds in ",
+    "shortcut_hi": "पश्च-बंधन (`Back Bonding`) के कारण `BF₃` सबसे दुर्बल लुईस अम्ल है (`BI₃ > BBr₃ > BCl₃ > BF₃`); तथा `PCl₅` में `90°` प्रतिकर्षण से अक्षीय बंध",
+    "formula_text": "Back-bonding lowers BF3 acidity | Axial 90° repulsion -> longer",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  }
+]

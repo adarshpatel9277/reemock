@@ -1,0 +1,1652 @@
+[
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "Limits",
+    "topic_name": "Standard Limit (sin kx)/x & (e^x - 1)/x as x->0",
+    "difficulty": "easy",
+    "question_en": "Evaluate **`lim (x -> 0) [sin(7x) / tan(3x)]`**:",
+    "question_hi": "**`lim (x -> 0) [sin(7x) / tan(3x)]`** की सीमा (`Limit`) ज्ञात कीजिए:",
+    "options_en": [
+      "3/7",
+      "1",
+      "7/3",
+      "0"
+    ],
+    "options_hi": [
+      "3/7",
+      "1",
+      "7/3",
+      "0"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Divide numerator and denominator by `x`: `[7 · (sin 7x)/(7x)] / [3 · (tan 3x)/(3x)] -> 7 / 3`.",
+    "explanation_hi": "`sin(7x)/(7x) -> 1` व `tan(3x)/(3x) -> 1`, अतः सीमा **`7 / 3`** होगी।",
+    "shortcut_en": "Divide numerator and denominator by `x`: `[7 · (sin 7x)/(7x)] / [3 · (tan 3x)/(3x)] -> 7 / 3`.",
+    "shortcut_hi": "`sin(7x)/(7x) -> 1` व `tan(3x)/(3x) -> 1`, अतः सीमा **`7 / 3`** होगी।",
+    "formula_text": "lim sin(ax)/tan(bx) = a/b",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "Derivatives",
+    "topic_name": "Derivative of x^x Logarithmic Differentiation at x = 1",
+    "difficulty": "easy",
+    "question_en": "If **`y = xˣ`** (`x > 0`), find **`dy / dx` at `x = 1`**:",
+    "question_hi": "यदि **`y = xˣ`** (`x > 0`) हो, तो **`x = 1` पर `dy / dx`** का मान क्या होगा?",
+    "options_en": [
+      "1",
+      "0",
+      "e",
+      "2"
+    ],
+    "options_hi": [
+      "1",
+      "0",
+      "e",
+      "2"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Take log: `ln y = x ln x` => `(1/y) y' = 1 + ln x` => **`dy/dx = xˣ (1 + ln x)`**. At `x = 1`: `1¹ (1 + 0) = 1`.",
+    "explanation_hi": "`dy/dx = xˣ(1 + ln x)`। `x = 1` रखने पर `1(1 + 0) = 1`।",
+    "shortcut_en": "Take log: `ln y = x ln x` => `(1/y) y' = 1 + ln x` => **`dy/dx = xˣ (1 + ln x)`**. At `x = 1`: `1¹ (1 + 0) = 1`.",
+    "shortcut_hi": "`dy/dx = xˣ(1 + ln x)`। `x = 1` रखने पर `1(1 + 0) = 1`।",
+    "formula_text": "d/dx(x^x) = x^x (1 + ln x)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "Indefinite Integrals",
+    "topic_name": "Standard Integral e^x [f(x) + f'(x)] dx Formula",
+    "difficulty": "easy",
+    "question_en": "Evaluate the indefinite integral **`∫ eˣ (sin x + cos x) dx`** (`+ C`):",
+    "question_hi": "अनिश्चित समाकलन **`∫ eˣ (sin x + cos x) dx`** का मान ज्ञात कीजिए (`+ C`):",
+    "options_en": [
+      "eˣ cos x + C",
+      "-eˣ sin x + C",
+      "eˣ (sin x - cos x) + C",
+      "eˣ sin x + C"
+    ],
+    "options_hi": [
+      "eˣ cos x + C",
+      "-eˣ sin x + C",
+      "eˣ (sin x - cos x) + C",
+      "eˣ sin x + C"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Standard identity **`∫ eˣ [f(x) + f'(x)] dx = eˣ f(x) + C`**. Let `f(x) = sin x` => `f'(x) = cos x` -> **`eˣ sin x + C`**.",
+    "explanation_hi": "मानक सूत्र `∫ eˣ[f(x) + f'(x)] dx = eˣ f(x) + C` में `f(x) = sin x` लेने पर **`eˣ sin x + C`**।",
+    "shortcut_en": "Standard identity **`∫ eˣ [f(x) + f'(x)] dx = eˣ f(x) + C`**. Let `f(x) = sin x` => `f'(x) = cos x` -> **`eˣ sin x + C`**.",
+    "shortcut_hi": "मानक सूत्र `∫ eˣ[f(x) + f'(x)] dx = eˣ f(x) + C` में `f(x) = sin x` लेने पर **`eˣ sin x + C`**।",
+    "formula_text": "∫e^x(f + f') dx = e^x f + C",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "Definite Integrals",
+    "topic_name": "Property f(a+b-x) King Property ∫[0 to π/2] sin^n / (sin^n + cos^n)",
+    "difficulty": "easy",
+    "question_en": "Evaluate the definite integral **`∫₀^(π/2) [√sin x / (√sin x + √cos x)] dx`**:",
+    "question_hi": "निश्चित समाकलन **`∫₀^(π/2) [√sin x / (√sin x + √cos x)] dx`** का मान क्या होगा?",
+    "options_en": [
+      "π / 4",
+      "π / 2",
+      "1",
+      "π / 8"
+    ],
+    "options_hi": [
+      "π / 4",
+      "π / 2",
+      "1",
+      "π / 8"
+    ],
+    "correct_option": 0,
+    "explanation_en": "By King's Property (`x -> π/2 - x`), adding `I + I = ∫₀^(π/2) 1 dx = π/2` => **`I = π / 4`** (`true for any real exponent!`).",
+    "explanation_hi": "किंग गुणधर्म (`x -> π/2 - x`) से `2I = π/2 => I = π / 4`।",
+    "shortcut_en": "By King's Property (`x -> π/2 - x`), adding `I + I = ∫₀^(π/2) 1 dx = π/2` => **`I = π / 4`** (`true for any real exponent!`).",
+    "shortcut_hi": "किंग गुणधर्म (`x -> π/2 - x`) से `2I = π/2 => I = π / 4`।",
+    "formula_text": "(b - a) / 2 = π/4",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "Differential Equations",
+    "topic_name": "Order and Degree of Differential Equation d2y/dx2",
+    "difficulty": "easy",
+    "question_en": "Find the **Order (`O`)** and **Degree (`D`)** respectively of the differential equation **`(d²y/dx²)³ + (dy/dx)⁴ + sin(x) = 0`**:",
+    "question_hi": "अवकल समीकरण **`(d²y/dx²)³ + (dy/dx)⁴ + sin(x) = 0`** की क्रमशः **कोटि (`Order`)** और **घात (`Degree`)** क्या हैं?",
+    "options_en": [
+      "Order = 4, Degree = 2",
+      "Order = 2, Degree = 3",
+      "Order = 3, Degree = 2",
+      "Order = 2, Degree = Not Defined"
+    ],
+    "options_hi": [
+      "कोटि = 4, घात = 2",
+      "कोटि = 2, घात = 3",
+      "कोटि = 3, घात = 2",
+      "कोटि = 2, अपरिभाषित"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Highest derivative present is `d²y/dx²` (`Order = 2`), and equation is a polynomial in derivatives with exponent `3` on `d²y/dx²` (`Degree = 3`, since `sin(x)` is NOT `sin(dy/dx)`!).",
+    "explanation_hi": "उच्चतम अवकलज `d²y/dx²` है (`कोटि = 2`), और उसकी उच्चतम घात **`3`** है (`Degree = 3`)।",
+    "shortcut_en": "Highest derivative present is `d²y/dx²` (`Order = 2`), and equation is a polynomial in derivatives with exponent `3` on `d²y/dx²` (`Degree =",
+    "shortcut_hi": "उच्चतम अवकलज `d²y/dx²` है (`कोटि = 2`), और उसकी उच्चतम घात **`3`** है (`Degree = 3`)।",
+    "formula_text": "Highest deriv d²y/dx² -> Order 2, Degree 3",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "Straight Lines",
+    "topic_name": "Perpendicular Distance Point to Line ax+by+c=0",
+    "difficulty": "easy",
+    "question_en": "Find the **perpendicular distance** from the point **`(3, -1)`** to the straight line **`3x - 4y + 7 = 0`**:",
+    "question_hi": "बिंदु **`(3, -1)`** से सरल रेखा **`3x - 4y + 7 = 0`** की **लंबवत दूरी** कितनी होगी?",
+    "options_en": [
+      "2 units",
+      "5 units",
+      "4 units",
+      "3 units"
+    ],
+    "options_hi": [
+      "2 इकाई",
+      "5 इकाई",
+      "4 इकाई",
+      "3 इकाई"
+    ],
+    "correct_option": 2,
+    "explanation_en": "`d = |3(3) - 4(-1) + 7| / √(3² + (-4)²) = |9 + 4 + 7| / 5 = 20 / 5 = 4 units`!",
+    "explanation_hi": "`d = |9 + 4 + 7| / √(3² + 4²) = 20 / 5 = 4 इकाई`।",
+    "shortcut_en": "`d = |3(3) - 4(-1) + 7| / √(3² + (-4)²) = |9 + 4 + 7| / 5 = 20 / 5 = 4 units`!",
+    "shortcut_hi": "`d = |9 + 4 + 7| / √(3² + 4²) = 20 / 5 = 4 इकाई`।",
+    "formula_text": "|ax1+by1+c|/√(a²+b²) = 4",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "Circles",
+    "topic_name": "Circle Center & Radius from General Equation x^2+y^2+2gx+2fy+c=0",
+    "difficulty": "easy",
+    "question_en": "Find the **centre** and **radius** of the circle **`x² + y² - 6x + 8y - 11 = 0`**:",
+    "question_hi": "वृत्त **`x² + y² - 6x + 8y - 11 = 0`** का **केंद्र** व **त्रिज्या (`r`)** ज्ञात कीजिए:",
+    "options_en": [
+      "Centre (-3, 4), Radius = 6",
+      "Centre (3, -4), Radius = √14",
+      "Centre (6, -8), Radius = 11",
+      "Centre (3, -4), Radius = 6"
+    ],
+    "options_hi": [
+      "(-3, 4), 6",
+      "(3, -4), √14",
+      "(6, -8), 11",
+      "केंद्र (3, -4), त्रिज्या = 6"
+    ],
+    "correct_option": 3,
+    "explanation_en": "`2g = -6 => g = -3`; `2f = 8 => f = 4`. Centre `(-g, -f) = (3, -4)`. Radius `r = √(g² + f² - c) = √(9 + 16 - (-11)) = √36 = 6`!",
+    "explanation_hi": "केंद्र `(-g, -f) = (3, -4)` तथा त्रिज्या `r = √(3² + (-4)² - (-11)) = √36 = 6`।",
+    "shortcut_en": "`2g = -6 => g = -3`; `2f = 8 => f = 4`. Centre `(-g, -f) = (3, -4)`. Radius `r = √(g² + f² - c) = √(9 + 16 - (-11)) = √36 = 6`!",
+    "shortcut_hi": "केंद्र `(-g, -f) = (3, -4)` तथा त्रिज्या `r = √(3² + (-4)² - (-11)) = √36 = 6`।",
+    "formula_text": "(-g,-f) & √(g²+f²-c)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "Conic Sections",
+    "topic_name": "Eccentricity Values Circle Parabola Ellipse Hyperbola",
+    "difficulty": "easy",
+    "question_en": "Match the four conic sections to their exact **Eccentricity (`e`)** ranges (`Ellipse 9x² + 25y² = 225` included):",
+    "question_hi": "शंकु परिच्छेद की चारों आकृतियों को उनकी **उत्केंद्रता (`Eccentricity: e`)** से सही सुमेलित कीजिए (`साथ ही दीर्घवृत्त 9x² + 25y² = 225 की e बताइए`):",
+    "options_en": [
+      "Parabola e = 0; Circle e = 1; Hyperbola 0 < e < 1",
+      "**Circle (`e = 0`)**, **Parabola (`e = 1`)**, **Ellipse (`0 < e < 1`, here `e = 4/5 = 0.8`)**, **Hyperbola (`e > 1`)** (`Rectangular Hyperbola: e = √2`)",
+      "Ellipse 9x² + 25y² = 225 has e = 5/4 > 1",
+      "Rectangular Hyperbola has e = 1/√2"
+    ],
+    "options_hi": [
+      "परवलय e = 0",
+      "**वृत्त (`e = 0`)**, **परवलय (`e = 1`)**, **दीर्घवृत्त (`0 < e < 1`, यहाँ `e = 4/5`)**, **अतिपरवलय (`e > 1`)** (`आयताकार अतिपरवलय: e = √2`)",
+      "दीर्घवृत्त की e = 5/4",
+      "आयताकार अतिपरवलय e = 1/√2"
+    ],
+    "correct_option": 1,
+    "explanation_en": "`x²/25 + y²/9 = 1` (`a=5, b=3`): `e = √(1 - b²/a²) = √(1 - 9/25) = √(16/25) = 4/5 = 0.8`!",
+    "explanation_hi": "वृत्त (`e=0`), परवलय (`e=1`), दीर्घवृत्त (`0<e<1`, `√(1 - 9/25) = 4/5`), अतिपरवलय (`e>1`)।",
+    "shortcut_en": "`x²/25 + y²/9 = 1` (`a=5, b=3`): `e = √(1 - b²/a²) = √(1 - 9/25) = √(16/25) = 4/5 = 0.8`!",
+    "shortcut_hi": "वृत्त (`e=0`), परवलय (`e=1`), दीर्घवृत्त (`0<e<1`, `√(1 - 9/25) = 4/5`), अतिपरवलय (`e>1`)।",
+    "formula_text": "Circle=0 | Parab=1 | Ellipse<1 | Hyperb>1",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "Vectors",
+    "topic_name": "Dot Product Angle & Scalar Projection Vector a onto b",
+    "difficulty": "easy",
+    "question_en": "Find the **scalar projection** of vector **`a = 2î + 3ĵ + 2k̂`** onto vector **`b = î + 2ĵ + 2k̂`**:",
+    "question_hi": "सदिश **`a = 2î + 3ĵ + 2k̂`** का सदिश **`b = î + 2ĵ + 2k̂`** पर **अदिश प्रक्षेप (`Scalar Projection`)** ज्ञात कीजिए:",
+    "options_en": [
+      "4",
+      "12/17",
+      "3",
+      "12/√17"
+    ],
+    "options_hi": [
+      "4",
+      "12/17",
+      "3",
+      "12/√17"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Projection of `a` on `b` `= (a · b) / |b| = (2 + 6 + 4) / √(1² + 2² + 2²) = 12 / 3 = 4`!",
+    "explanation_hi": "`a` का `b` पर प्रक्षेप `= (a · b)/|b| = (2 + 6 + 4) / √(1+4+4) = 12 / 3 = 4`।",
+    "shortcut_en": "Projection of `a` on `b` `= (a · b) / |b| = (2 + 6 + 4) / √(1² + 2² + 2²) = 12 / 3 = 4`!",
+    "shortcut_hi": "`a` का `b` पर प्रक्षेप `= (a · b)/|b| = (2 + 6 + 4) / √(1+4+4) = 12 / 3 = 4`।",
+    "formula_text": "(a · b) / |b| = 12/3 = 4",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "Vectors",
+    "topic_name": "Cross Product Area of Parallelogram Diagonals vs Adjacent Sides",
+    "difficulty": "easy",
+    "question_en": "Vectors **`a = 3î + 4k̂`** and **`b = 6ĵ`** represent two **adjacent sides** of a triangle. Find the **area of the triangle** (`½ |a × b|`):",
+    "question_hi": "सदिश **`a = 3î + 4k̂`** और **`b = 6ĵ`** किसी त्रिभुज की **दो संलग्न भुजाएँ** हैं। इस **त्रिभुज का क्षेत्रफल (`½ |a × b|`)** ज्ञात कीजिए:",
+    "options_en": [
+      "30 sq units",
+      "12 sq units",
+      "15 sq units",
+      "24 sq units"
+    ],
+    "options_hi": [
+      "30 वर्ग इकाई",
+      "12 वर्ग इकाई",
+      "15 वर्ग इकाई",
+      "24 वर्ग इकाई"
+    ],
+    "correct_option": 2,
+    "explanation_en": "`a × b = -24î + 18k̂` (`orthogonal`). `|a × b| = √(24² + 18²) = 30`. Area of triangle `= ½ |a × b| = ½ × 30 = 15 sq units`.",
+    "explanation_hi": "`a × b = -24î + 18k̂` => `|a × b| = 30`। त्रिभुज का क्षेत्रफल `= ½ × 30 = 15 वर्ग इकाई`।",
+    "shortcut_en": "`a × b = -24î + 18k̂` (`orthogonal`). `|a × b| = √(24² + 18²) = 30`. Area of triangle `= ½ |a × b| = ½ × 30 = 15 sq units`.",
+    "shortcut_hi": "`a × b = -24î + 18k̂` => `|a × b| = 30`। त्रिभुज का क्षेत्रफल `= ½ × 30 = 15 वर्ग इकाई`।",
+    "formula_text": "½ |a × b| = 15",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "3D Geometry",
+    "topic_name": "Direction Cosines Sum of Squares l^2 + m^2 + n^2 = 1",
+    "difficulty": "easy",
+    "question_en": "If a line in 3D space makes angles **`60°`** with the `+x`-axis and **`60°`** with the `+y`-axis, find an **acute angle `γ`** it makes with the `+z`-axis:",
+    "question_hi": "यदि 3D अंतरिक्ष में एक रेखा `+x`-अक्ष व `+y`-अक्ष दोनों से **`60°`** का कोण बनाती है, तो वह `+z`-अक्ष से कितना **न्यून कोण (`γ`)** बनाएगी?",
+    "options_en": [
+      "60°",
+      "30°",
+      "90°",
+      "45°"
+    ],
+    "options_hi": [
+      "60°",
+      "30°",
+      "90°",
+      "45°"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Using `cos²α + cos²β + cos²γ = 1`: `(1/2)² + (1/2)² + cos²γ = 1` => `cos²γ = 1/2` => `cos γ = 1/√2` => **`γ = 45°`**!",
+    "explanation_hi": "`cos²60° + cos²60° + cos²γ = 1 => 1/4 + 1/4 + cos²γ = 1 => cos γ = 1/√2 => γ = 45°`।",
+    "shortcut_en": "Using `cos²α + cos²β + cos²γ = 1`: `(1/2)² + (1/2)² + cos²γ = 1` => `cos²γ = 1/2` => `cos γ = 1/√2` => **`γ = 45°`**!",
+    "shortcut_hi": "`cos²60° + cos²60° + cos²γ = 1 => 1/4 + 1/4 + cos²γ = 1 => cos γ = 1/√2 => γ = 45°`।",
+    "formula_text": "l² + m² + n² = 1 -> γ = 45°",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "Applications of Derivatives",
+    "topic_name": "Rate of Change Area of Circle vs Radius dr/dt",
+    "difficulty": "easy",
+    "question_en": "The radius of a circular ripple increases uniformly at **`2 cm/s`**. Find the **rate at which its area (`A`) is increasing** when the radius is **`7 cm`** (`take π = 22/7`):",
+    "question_hi": "एक वृत्ताकार तरंग की त्रिज्या **`2 सेमी/से`** की एकसमान दर से बढ़ रही है। जब त्रिज्या **`7 सेमी`** हो, तो उसके **क्षेत्रफल में वृद्धि की दर (`dA/dt`)** क्या होगी (`π = 22/7`)?",
+    "options_en": [
+      "44 cm²/s",
+      "88 cm²/s",
+      "154 cm²/s",
+      "22 cm²/s"
+    ],
+    "options_hi": [
+      "44 सेमी²/से",
+      "88 सेमी²/से",
+      "154 सेमी²/से",
+      "22 सेमी²/से"
+    ],
+    "correct_option": 1,
+    "explanation_en": "`dA/dt = 2π r (dr/dt) = 2 × (22/7) × 7 × 2 = 88 cm²/s`!",
+    "explanation_hi": "`dA/dt = 2π r (dr/dt) = 2 × (22/7) × 7 × 2 = 88 सेमी²/से`।",
+    "shortcut_en": "`dA/dt = 2π r (dr/dt) = 2 × (22/7) × 7 × 2 = 88 cm²/s`!",
+    "shortcut_hi": "`dA/dt = 2π r (dr/dt) = 2 × (22/7) × 7 × 2 = 88 सेमी²/से`।",
+    "formula_text": "2πr(dr/dt) = 88",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "Vectors",
+    "topic_name": "Coplanar Vectors Scalar Triple Product Zero [a b c] = 0",
+    "difficulty": "easy",
+    "question_en": "Find **`λ`** so that the three vectors **`a = 2î - ĵ + k̂`**, **`b = î + 2ĵ - 3k̂`**, and **`c = 3î + λĵ + 5k̂`** are **coplanar**:",
+    "question_hi": "**`λ`** का मान ज्ञात कीजिए ताकि तीनों सदिश **`a = 2î - ĵ + k̂`**, **`b = î + 2ĵ - 3k̂`**, तथा **`c = 3î + λĵ + 5k̂`** **समतलीय (`Coplanar`)** हों:",
+    "options_en": [
+      "-4",
+      "4",
+      "-2",
+      "2"
+    ],
+    "options_hi": [
+      "-4",
+      "4",
+      "-2",
+      "2"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Coplanarity `[a b c] = 0`: `2(10 + 3λ) + 1(5 + 9) + 1(λ - 6) = 0` => `20 + 6λ + 14 + λ - 6 = 0` => `7λ + 28 = 0` => **`λ = -4`**!",
+    "explanation_hi": "समतलीय शर्त `[a b c] = 0`: `7λ + 28 = 0 => λ = -4`।",
+    "shortcut_en": "Coplanarity `[a b c] = 0`: `2(10 + 3λ) + 1(5 + 9) + 1(λ - 6) = 0` => `20 + 6λ + 14 + λ - 6 = 0` => `7λ + 28 = 0` => **`λ = -4`**!",
+    "shortcut_hi": "समतलीय शर्त `[a b c] = 0`: `7λ + 28 = 0 => λ = -4`।",
+    "formula_text": "[a b c] = 0 -> λ = -4",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "Conic Sections",
+    "topic_name": "Parabola Focus Directrix Latus Rectum y^2 = 12x",
+    "difficulty": "easy",
+    "question_en": "For the parabola **`y² = 12x`**, identify the **Focus** and **Length of the Latus Rectum** respectively:",
+    "question_hi": "परवलय **`y² = 12x`** की **नाभि (`Focus`)** और **नाभिलंब की लंबाई (`Latus Rectum`)** क्रमशः क्या हैं?",
+    "options_en": [
+      "Focus (0, 3), Latus Rectum = 6",
+      "Focus (12, 0), Latus Rectum = 3",
+      "Focus (-3, 0), Latus Rectum = 12",
+      "Focus (3, 0), Latus Rectum = 12"
+    ],
+    "options_hi": [
+      "(0, 3), 6",
+      "(12, 0), 3",
+      "(-3, 0), 12",
+      "नाभि (3, 0), नाभिलंब = 12"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Compare `y² = 4ax`: `4a = 12 => a = 3`. Focus **`(a, 0) = (3, 0)`**, Latus Rectum **`4a = 12`** (`Directrix: x = -3`).",
+    "explanation_hi": "`4a = 12 => a = 3`। नाभि **`(3, 0)`** तथा नाभिलंब `= 4a = 12`।",
+    "shortcut_en": "Compare `y² = 4ax`: `4a = 12 => a = 3`. Focus **`(a, 0) = (3, 0)`**, Latus Rectum **`4a = 12`** (`Directrix: x = -3`).",
+    "shortcut_hi": "`4a = 12 => a = 3`। नाभि **`(3, 0)`** तथा नाभिलंब `= 4a = 12`।",
+    "formula_text": "4a=12 -> a=3 -> Focus (3,0)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "Definite Integrals",
+    "topic_name": "Odd Function Symmetric Integral [-a, a] Value Zero",
+    "difficulty": "easy",
+    "question_en": "Evaluate **`∫_(-π/2)^(π/2) (x³ cos⁴x + tan⁵x) dx`**:",
+    "question_hi": "निश्चित समाकलन **`∫_(-π/2)^(π/2) (x³ cos⁴x + tan⁵x) dx`** का मान ज्ञात कीजिए:",
+    "options_en": [
+      "π / 2",
+      "0",
+      "2",
+      "π"
+    ],
+    "options_hi": [
+      "π / 2",
+      "0",
+      "2",
+      "π"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Both `x³ cos⁴x` (`odd × even = odd`) and `tan⁵x` (`odd`) are **ODD functions (`f(-x) = -f(x)`)** over the symmetric interval `[-π/2, π/2]`, so the integral equals **`0`**!",
+    "explanation_hi": "सममित अंतराल `[-a, a]` में विषम फलन (`f(-x) = -f(x)`) का समाकलन सदैव **`0`** होता है।",
+    "shortcut_en": "Both `x³ cos⁴x` (`odd × even = odd`) and `tan⁵x` (`odd`) are **ODD functions (`f(-x) = -f(x)`)** over the symmetric interval `[-π/2, π/2]`, ",
+    "shortcut_hi": "सममित अंतराल `[-a, a]` में विषम फलन (`f(-x) = -f(x)`) का समाकलन सदैव **`0`** होता है।",
+    "formula_text": "Odd integrand on [-a, a] -> 0",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "Limits",
+    "topic_name": "1^Infinity Form Limit (1 + a/x)^(bx) = e^(ab) Exponential",
+    "difficulty": "moderate",
+    "question_en": "Evaluate **`lim (x -> ∞) [(x + 5) / (x - 1)]^(2x)`**:",
+    "question_hi": "**`lim (x -> ∞) [(x + 5) / (x - 1)]^(2x)`** का सटीक मान क्या होगा?",
+    "options_en": [
+      "e⁶",
+      "e⁸",
+      "e¹²",
+      "1"
+    ],
+    "options_hi": [
+      "e⁶",
+      "e⁸",
+      "e¹²",
+      "1"
+    ],
+    "correct_option": 2,
+    "explanation_en": "`1^∞` form: `exp( lim (x->∞) [((x+5)/(x-1) - 1) · 2x] ) = exp( lim [6/(x-1) · 2x] ) = e¹²`!",
+    "explanation_hi": "`1^∞` रूप में `e^[lim ((x+5)/(x-1) - 1)·2x] = e^[12x/(x-1)] = e¹²`।",
+    "shortcut_en": "`1^∞` form: `exp( lim (x->∞) [((x+5)/(x-1) - 1) · 2x] ) = exp( lim [6/(x-1) · 2x] ) = e¹²`!",
+    "shortcut_hi": "`1^∞` रूप में `e^[lim ((x+5)/(x-1) - 1)·2x] = e^[12x/(x-1)] = e¹²`।",
+    "formula_text": "exp(6 × 2) = e^12",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "Continuity",
+    "topic_name": "Continuity Piecewise Function at x = 0 Find k",
+    "difficulty": "moderate",
+    "question_en": "If **`f(x) = [1 - cos(4x)] / x²`** for `x ≠ 0`, and `f(0) = k`, what value of **`k`** makes `f(x)` **continuous at `x = 0`**?",
+    "question_hi": "यदि `x ≠ 0` के लिए **`f(x) = [1 - cos(4x)] / x²`** तथा `f(0) = k` हो, तो `x = 0` पर `f(x)` को **संतत (`Continuous`)** बनाने हेतु **`k`** का मान क्या होगा?",
+    "options_en": [
+      "8",
+      "4",
+      "2",
+      "16"
+    ],
+    "options_hi": [
+      "8",
+      "4",
+      "2",
+      "16"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Using `1 - cos(4x) = 2 sin²(2x)`: `lim (x->0) 2 [sin(2x)/x]² = 2 × 2² = 8` (`shortcut: lim (1 - cos ax)/x² = a²/2 = 16/2 = 8!`).",
+    "explanation_hi": "`lim (1 - cos 4x)/x² = 4² / 2 = 16 / 2 = 8`।",
+    "shortcut_en": "Using `1 - cos(4x) = 2 sin²(2x)`: `lim (x->0) 2 [sin(2x)/x]² = 2 × 2² = 8` (`shortcut: lim (1 - cos ax)/x² = a²/2 = 16/2 = 8!`).",
+    "shortcut_hi": "`lim (1 - cos 4x)/x² = 4² / 2 = 16 / 2 = 8`।",
+    "formula_text": "a² / 2 = 8",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "Differentiability",
+    "topic_name": "Rolle Theorem / Lagrange Mean Value Theorem Point c",
+    "difficulty": "moderate",
+    "question_en": "Apply **Lagrange's Mean Value Theorem (`LMVT`)** to **`f(x) = x² - 4x + 5`** on **`[1, 5]`** to find the point **`c ∈ (1, 5)`**:",
+    "question_hi": "अंतराल **`[1, 5]`** में फलन **`f(x) = x² - 4x + 5`** के लिए **लाग्रांज माध्यमान प्रमेय (`LMVT`)** द्वारा **`c`** का मान ज्ञात कीजिए:",
+    "options_en": [
+      "2",
+      "4",
+      "3",
+      "2.5"
+    ],
+    "options_hi": [
+      "2",
+      "4",
+      "3",
+      "2.5"
+    ],
+    "correct_option": 2,
+    "explanation_en": "`f'(c) = [f(5) - f(1)] / (5 - 1) = (10 - 2) / 4 = 2`. Setting `2c - 4 = 2` => **`c = 3`** (`Notice: for any quadratic polynomial, LMVT c is always the exact midpoint (a+b)/2 = (1+5)/2 = 3!`).",
+    "explanation_hi": "`2c - 4 = (10 - 2)/4 = 2 => c = 3` (`द्विघात हेतु c सदैव अंतराल का मध्य बिंदु होता है`)।",
+    "shortcut_en": "`f'(c) = [f(5) - f(1)] / (5 - 1) = (10 - 2) / 4 = 2`. Setting `2c - 4 = 2` => **`c = 3`** (`Notice: for any quadratic polynomial, LMVT c is ",
+    "shortcut_hi": "`2c - 4 = (10 - 2)/4 = 2 => c = 3` (`द्विघात हेतु c सदैव अंतराल का मध्य बिंदु होता है`)।",
+    "formula_text": "(1+5)/2 = 3",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "Derivatives",
+    "topic_name": "Implicit & Parametric Derivative dy/dx for Cycloid/Circle",
+    "difficulty": "moderate",
+    "question_en": "For the parametric curve **`x = a t²`** and **`y = 2 a t`**, calculate **`dy / dx` at `t = 2`**:",
+    "question_hi": "प्राचलिक वक्र **`x = at²`** और **`y = 2at`** के लिए **`t = 2` पर `dy / dx`** का मान ज्ञात कीजिए:",
+    "options_en": [
+      "2",
+      "4",
+      "1/2",
+      "1/4"
+    ],
+    "options_hi": [
+      "2",
+      "4",
+      "1/2",
+      "1/4"
+    ],
+    "correct_option": 2,
+    "explanation_en": "`dy/dx = (dy/dt)/(dx/dt) = (2a) / (2at) = 1 / t`. At `t = 2`, **`dy/dx = 1/2`**.",
+    "explanation_hi": "`dy/dx = (2a)/(2at) = 1/t`। `t = 2` रखने पर **`1/2`**।",
+    "shortcut_en": "`dy/dx = (dy/dt)/(dx/dt) = (2a) / (2at) = 1 / t`. At `t = 2`, **`dy/dx = 1/2`**.",
+    "shortcut_hi": "`dy/dx = (2a)/(2at) = 1/t`। `t = 2` रखने पर **`1/2`**।",
+    "formula_text": "1/t = 1/2",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "Applications of Derivatives",
+    "topic_name": "Local Maxima Minima x + 4/x or Inscribed Cylinder",
+    "difficulty": "moderate",
+    "question_en": "Find the **absolute maximum value** of **`f(x) = x³ - 3x + 5`** on the closed interval **`[0, 3]`**:",
+    "question_hi": "बंद अंतराल **`[0, 3]`** में फलन **`f(x) = x³ - 3x + 5`** का **निरपेक्ष उच्चतम मान (`Absolute Maximum`)** क्या होगा?",
+    "options_en": [
+      "23",
+      "5",
+      "7",
+      "3"
+    ],
+    "options_hi": [
+      "23",
+      "5",
+      "7",
+      "3"
+    ],
+    "correct_option": 0,
+    "explanation_en": "`f'(x) = 3x² - 3 = 0 => x = 1` (`in [0, 3]`). Evaluate at endpoints & critical point: `f(0) = 5`, `f(1) = 3`, **`f(3) = 27 - 9 + 5 = 23`**!",
+    "explanation_hi": "`f(0) = 5`, `f(1) = 3`, व **`f(3) = 23`** (उच्चतम मान `= 23`)।",
+    "shortcut_en": "`f'(x) = 3x² - 3 = 0 => x = 1` (`in [0, 3]`). Evaluate at endpoints & critical point: `f(0) = 5`, `f(1) = 3`, **`f(3) = 27 - 9 + 5 = 23`**!",
+    "shortcut_hi": "`f(0) = 5`, `f(1) = 3`, व **`f(3) = 23`** (उच्चतम मान `= 23`)।",
+    "formula_text": "Check endpoints f(0), f(1), f(3)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "Applications of Derivatives",
+    "topic_name": "Increasing Decreasing Interval f(x) = 2x^3 - 9x^2 + 12x",
+    "difficulty": "moderate",
+    "question_en": "On which open interval is **`f(x) = x² - 6x + 11`** **STRICTLY INCREASING**?",
+    "question_hi": "फलन **`f(x) = x² - 6x + 11`** किस खुले अंतराल में **निरंतर वर्धमान (`Strictly Increasing`)** है?",
+    "options_en": [
+      "(-∞, 3)",
+      "(3, ∞)",
+      "(0, 3)",
+      "(-∞, 6)"
+    ],
+    "options_hi": [
+      "(-∞, 3)",
+      "(3, ∞)",
+      "(0, 3)",
+      "(-∞, 6)"
+    ],
+    "correct_option": 1,
+    "explanation_en": "`f'(x) = 2x - 6 > 0` => **`x > 3`**, i.e., `(3, ∞)`.",
+    "explanation_hi": "`f'(x) = 2x - 6 > 0 => x > 3` अर्थात **`(3, ∞)`**।",
+    "shortcut_en": "`f'(x) = 2x - 6 > 0` => **`x > 3`**, i.e., `(3, ∞)`.",
+    "shortcut_hi": "`f'(x) = 2x - 6 > 0 => x > 3` अर्थात **`(3, ∞)`**।",
+    "formula_text": "f'(x) > 0 -> x > 3",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "Indefinite Integrals",
+    "topic_name": "Substitution Integral dx / (e^x + e^-x) & Integration by Parts",
+    "difficulty": "moderate",
+    "question_en": "Evaluate **`∫ [1 / (eˣ + e⁻ˣ)] dx`** (`+ C`):",
+    "question_hi": "समाकलन **`∫ [1 / (eˣ + e⁻ˣ)] dx`** का मान ज्ञात कीजिए (`+ C`):",
+    "options_en": [
+      "ln(eˣ + e⁻ˣ) + C",
+      "sec⁻¹(eˣ) + C",
+      "½ ln(eˣ - 1) + C",
+      "tan⁻¹(eˣ) + C"
+    ],
+    "options_hi": [
+      "ln(eˣ + e⁻ˣ) + C",
+      "sec⁻¹(eˣ) + C",
+      "½ ln(eˣ - 1) + C",
+      "tan⁻¹(eˣ) + C"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Multiply top and bottom by `eˣ`: `∫ eˣ dx / ((eˣ)² + 1)`. Put `u = eˣ => du = eˣ dx` -> `∫ du/(u² + 1) = tan⁻¹(eˣ) + C`!",
+    "explanation_hi": "अंश व हर में `eˣ` से गुणा कर `u = eˣ` प्रतिस्थापित करने पर **`tan⁻¹(eˣ) + C`** प्राप्त होता है।",
+    "shortcut_en": "Multiply top and bottom by `eˣ`: `∫ eˣ dx / ((eˣ)² + 1)`. Put `u = eˣ => du = eˣ dx` -> `∫ du/(u² + 1) = tan⁻¹(eˣ) + C`!",
+    "shortcut_hi": "अंश व हर में `eˣ` से गुणा कर `u = eˣ` प्रतिस्थापित करने पर **`tan⁻¹(eˣ) + C`** प्राप्त होता है।",
+    "formula_text": "u = e^x -> ∫du/(u^2+1)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "Definite Integrals",
+    "topic_name": "Modulus Integral ∫[0 to 4] |x - 2| dx Geometric Area",
+    "difficulty": "moderate",
+    "question_en": "Evaluate **`∫₀⁴ |x - 2| dx`**:",
+    "question_hi": "निश्चित समाकलन **`∫₀⁴ |x - 2| dx`** का मान ज्ञात कीजिए:",
+    "options_en": [
+      "0",
+      "2",
+      "4",
+      "8"
+    ],
+    "options_hi": [
+      "0",
+      "2",
+      "4",
+      "8"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Two symmetric right triangles of base `2` & height `2` on `[0, 2]` and `[2, 4]`: `½(2)(2) + ½(2)(2) = 2 + 2 = 4`.",
+    "explanation_hi": "`[0, 2]` व `[2, 4]` पर बने दो त्रिभुजों का क्षेत्रफल `= 2 + 2 = 4`।",
+    "shortcut_en": "Two symmetric right triangles of base `2` & height `2` on `[0, 2]` and `[2, 4]`: `½(2)(2) + ½(2)(2) = 2 + 2 = 4`.",
+    "shortcut_hi": "`[0, 2]` व `[2, 4]` पर बने दो त्रिभुजों का क्षेत्रफल `= 2 + 2 = 4`।",
+    "formula_text": "Two triangles: 2 + 2 = 4",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "Definite Integrals",
+    "topic_name": "Leibniz Differentiation Under Integral Sign Derivative of ∫_0^(x^2)",
+    "difficulty": "moderate",
+    "question_en": "If **`g(x) = ∫₀^(x²) √(t + 1) dt`**, find **`g'(x)` at `x = √3`** using **Leibniz's Rule**:",
+    "question_hi": "यदि **`g(x) = ∫₀^(x²) √(t + 1) dt`** हो, तो **लाइबनिज़ नियम** से **`x = √3` पर `g'(x)`** ज्ञात कीजिए:",
+    "options_en": [
+      "2",
+      "4√3",
+      "2√3",
+      "8"
+    ],
+    "options_hi": [
+      "2",
+      "4√3",
+      "2√3",
+      "8"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Leibniz rule: `g'(x) = √(x² + 1) · d/dx(x²) = 2x √(x² + 1)`. At `x = √3`: `2√3 × √(3 + 1) = 2√3 × 2 = 4√3`!",
+    "explanation_hi": "`g'(x) = 2x √(x² + 1)`। `x = √3` रखने पर `2√3 × 2 = 4√3`।",
+    "shortcut_en": "Leibniz rule: `g'(x) = √(x² + 1) · d/dx(x²) = 2x √(x² + 1)`. At `x = √3`: `2√3 × √(3 + 1) = 2√3 × 2 = 4√3`!",
+    "shortcut_hi": "`g'(x) = 2x √(x² + 1)`। `x = √3` रखने पर `2√3 × 2 = 4√3`।",
+    "formula_text": "f(u(x)) u'(x) = 2x√(x²+1)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "Area Under Curves",
+    "topic_name": "Area Bounded by Parabola y^2 = 4x and Line y = 2x",
+    "difficulty": "moderate",
+    "question_en": "Find the **area enclosed** between the parabola **`y² = 4x`** and the line **`y = 2x`**:",
+    "question_hi": "परवलय **`y² = 4x`** और सरल रेखा **`y = 2x`** के मध्य घिरे क्षेत्र का **क्षेत्रफल** ज्ञात कीजिए:",
+    "options_en": [
+      "2/3 sq unit",
+      "4/3 sq unit",
+      "1/6 sq unit",
+      "1/3 sq unit"
+    ],
+    "options_hi": [
+      "2/3 वर्ग इकाई",
+      "4/3 वर्ग इकाई",
+      "1/6 वर्ग इकाई",
+      "1/3 वर्ग इकाई"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Formula between `y² = 4ax` (`a = 1`) and `y = mx` (`m = 2`): **`Area = 8 a² / (3 m³) = 8(1)² / (3 × 2³) = 8 / 24 = 1/3 sq unit`**!",
+    "explanation_hi": "सूत्र `8a² / (3m³)` में `a = 1, m = 2` रखने पर `8 / 24 = 1/3 वर्ग इकाई`।",
+    "shortcut_en": "Formula between `y² = 4ax` (`a = 1`) and `y = mx` (`m = 2`): **`Area = 8 a² / (3 m³) = 8(1)² / (3 × 2³) = 8 / 24 = 1/3 sq unit`**!",
+    "shortcut_hi": "सूत्र `8a² / (3m³)` में `a = 1, m = 2` रखने पर `8 / 24 = 1/3 वर्ग इकाई`।",
+    "formula_text": "8a²/(3m³) = 1/3",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "Differential Equations",
+    "topic_name": "Integrating Factor First Order Linear dy/dx + Py = Q",
+    "difficulty": "moderate",
+    "question_en": "Find the **Integrating Factor (`IF`)** of the linear differential equation **`(dy/dx) + y tan x = sec x`** (`-π/2 < x < π/2`):",
+    "question_hi": "रैखिक अवकल समीकरण **`(dy/dx) + y tan x = sec x`** का **समाकलन गुणांक (`Integrating Factor: IF`)** क्या होगा?",
+    "options_en": [
+      "sec x",
+      "cos x",
+      "e^(tan x)",
+      "tan x"
+    ],
+    "options_hi": [
+      "sec x",
+      "cos x",
+      "e^(tan x)",
+      "tan x"
+    ],
+    "correct_option": 0,
+    "explanation_en": "`IF = e^(∫ P dx) = e^(∫ tan x dx) = e^(ln sec x) = sec x`!",
+    "explanation_hi": "`IF = e^(∫ tan x dx) = e^(ln sec x) = sec x`।",
+    "shortcut_en": "`IF = e^(∫ P dx) = e^(∫ tan x dx) = e^(ln sec x) = sec x`!",
+    "shortcut_hi": "`IF = e^(∫ tan x dx) = e^(ln sec x) = sec x`।",
+    "formula_text": "e^(ln sec x) = sec x",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "Differential Equations",
+    "topic_name": "Variable Separable Growth Decay dy/dx = y/x Solution",
+    "difficulty": "moderate",
+    "question_en": "Solve the differential equation **`(dy / dx) = (y² + 1) / (x² + 1)`** (`initial condition: y(0) = 0`):",
+    "question_hi": "अवकल समीकरण **`(dy / dx) = (y² + 1) / (x² + 1)`** का हल ज्ञात कीजिए यदि **`x = 0` पर `y = 0`** हो:",
+    "options_en": [
+      "y = x²",
+      "y = x",
+      "tan⁻¹y + tan⁻¹x = 1",
+      "y = eˣ - 1"
+    ],
+    "options_hi": [
+      "y = x²",
+      "y = x",
+      "tan⁻¹y + tan⁻¹x = 1",
+      "y = eˣ - 1"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Separate variables: `dy/(y²+1) = dx/(x²+1)` => `tan⁻¹y = tan⁻¹x + C`. With `y(0)=0`: `C = 0` => **`y = x`**!",
+    "explanation_hi": "चर पृथक्करण से `tan⁻¹y = tan⁻¹x + C`; `(0,0)` रखने पर `C = 0 => y = x`।",
+    "shortcut_en": "Separate variables: `dy/(y²+1) = dx/(x²+1)` => `tan⁻¹y = tan⁻¹x + C`. With `y(0)=0`: `C = 0` => **`y = x`**!",
+    "shortcut_hi": "चर पृथक्करण से `tan⁻¹y = tan⁻¹x + C`; `(0,0)` रखने पर `C = 0 => y = x`।",
+    "formula_text": "tan^-1(y) = tan^-1(x) -> y=x",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "Straight Lines",
+    "topic_name": "Orthocenter vs Circumcenter Right Triangle Coordinates",
+    "difficulty": "moderate",
+    "question_en": "Find the **Circumcentre (`C`)** and **Orthocentre (`H`)** respectively of the triangle with vertices **`(0, 0)`, `(6, 0)`, and `(0, 8)`**:",
+    "question_hi": "शीर्षों **`(0, 0)`, `(6, 0)`, व `(0, 8)`** वाले त्रिभुज का क्रमशः **परिकेंद्र (`Circumcentre`)** और **लंबकेंद्र (`Orthocentre`)** क्या हैं?",
+    "options_en": [
+      "Circumcentre (0, 0); Orthocentre (3, 4)",
+      "Circumcentre (2, 8/3); Orthocentre (3, 4)",
+      "Circumcentre (6, 8); Orthocentre (0, 0)",
+      "Circumcentre (3, 4); Orthocentre (0, 0)"
+    ],
+    "options_hi": [
+      "(0, 0) व (3, 4)",
+      "(2, 8/3) व (3, 4)",
+      "(6, 8) व (0, 0)",
+      "परिकेंद्र (3, 4); लंबकेंद्र (0, 0)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "The triangle is **right-angled at `(0, 0)`** (`axes`). In ANY right triangle: **Orthocentre = right-angle vertex `(0, 0)`**; **Circumcentre = midpoint of hypotenuse `((6+0)/2, (0+8)/2) = (3, 4)`**!",
+    "explanation_hi": "समकोण त्रिभुज में **लंबकेंद्र समकोण शीर्ष `(0, 0)`** व **परिकेंद्र कर्ण का मध्य बिंदु `(3, 4)`** होता है।",
+    "shortcut_en": "The triangle is **right-angled at `(0, 0)`** (`axes`). In ANY right triangle: **Orthocentre = right-angle vertex `(0, 0)`**; **Circumcentre ",
+    "shortcut_hi": "समकोण त्रिभुज में **लंबकेंद्र समकोण शीर्ष `(0, 0)`** व **परिकेंद्र कर्ण का मध्य बिंदु `(3, 4)`** होता है।",
+    "formula_text": "Right Δ: Ortho=(0,0), Circum=Midpoint Hypotenuse",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "Circles",
+    "topic_name": "Orthogonal Circles Condition 2g1g2 + 2f1f2 = c1 + c2",
+    "difficulty": "moderate",
+    "question_en": "Find **`k`** if the two circles **`x² + y² + 4x - 6y + 4 = 0`** and **`x² + y² - 2x + 8y + k = 0`** intersect **orthogonally (`at 90°`)**:",
+    "question_hi": "यदि दो वृत्त **`x² + y² + 4x - 6y + 4 = 0`** व **`x² + y² - 2x + 8y + k = 0`** परस्पर **समकोण (`Orthogonally`) पर काटते हैं**, तो **`k`** का मान क्या होगा?",
+    "options_en": [
+      "-32",
+      "24",
+      "-20",
+      "-28"
+    ],
+    "options_hi": [
+      "-32",
+      "24",
+      "-20",
+      "-28"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Orthogonality condition: **`2 g₁ g₂ + 2 f₁ f₂ = c₁ + c₂`**. Here `g₁=2, f₁=-3, c₁=4` and `g₂=-1, f₂=4, c₂=k`: `2(2)(-1) + 2(-3)(4) = 4 + k` => `-4 - 24 = 4 + k` => **`k = -32`**!",
+    "explanation_hi": "`2g₁g₂ + 2f₁f₂ = c₁ + c₂ => -4 - 24 = 4 + k => k = -32`।",
+    "shortcut_en": "Orthogonality condition: **`2 g₁ g₂ + 2 f₁ f₂ = c₁ + c₂`**. Here `g₁=2, f₁=-3, c₁=4` and `g₂=-1, f₂=4, c₂=k`: `2(2)(-1) + 2(-3)(4) = 4 + k` ",
+    "shortcut_hi": "`2g₁g₂ + 2f₁f₂ = c₁ + c₂ => -4 - 24 = 4 + k => k = -32`।",
+    "formula_text": "2g1g2 + 2f1f2 = c1 + c2 -> k = -32",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "Conic Sections",
+    "topic_name": "Condition for Line y = mx + c Tangent to Parabola/Ellipse",
+    "difficulty": "moderate",
+    "question_en": "For what value of **`c`** is the straight line **`y = 2x + c`** strictly **tangent** to the parabola **`y² = 16x`**?",
+    "question_hi": "**`c`** के किस मान के लिए रेखा **`y = 2x + c`**, परवलय **`y² = 16x`** की **स्पर्श रेखा (`Tangent`)** होगी?",
+    "options_en": [
+      "4",
+      "2",
+      "8",
+      "1/2"
+    ],
+    "options_hi": [
+      "4",
+      "2",
+      "8",
+      "1/2"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Compare `y² = 4ax`: `4a = 16 => a = 4`. Tangency condition for `y = mx + c`: **`c = a / m = 4 / 2 = 2`**!",
+    "explanation_hi": "`4a = 16 => a = 4`। स्पर्श रेखा शर्त **`c = a / m = 4 / 2 = 2`**।",
+    "shortcut_en": "Compare `y² = 4ax`: `4a = 16 => a = 4`. Tangency condition for `y = mx + c`: **`c = a / m = 4 / 2 = 2`**!",
+    "shortcut_hi": "`4a = 16 => a = 4`। स्पर्श रेखा शर्त **`c = a / m = 4 / 2 = 2`**।",
+    "formula_text": "Tangent to y²=4ax: c = a/m = 2",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "Conic Sections",
+    "topic_name": "Hyperbola Conjugate Axes Length of Transverse & Asymptotes",
+    "difficulty": "moderate",
+    "question_en": "For the standard hyperbola **`(x² / 16) - (y² / 9) = 1`**, find its **Eccentricity (`e`)** and **distance between its two Foci**:",
+    "question_hi": "अतिपरवलय **`(x² / 16) - (y² / 9) = 1`** की **उत्केंद्रता (`e`)** और **दोनों नाभियों के बीच की दूरी** ज्ञात कीजिए:",
+    "options_en": [
+      "e = 3/4, Distance = 6",
+      "e = 5/3, Distance = 20/3",
+      "e = 5/4, Distance between foci = 10",
+      "e = √7/4, Distance = 2√7"
+    ],
+    "options_hi": [
+      "3/4 व 6",
+      "5/3 व 20/3",
+      "e = 5/4, नाभियों के बीच दूरी = 10",
+      "√7/4 व 2√7"
+    ],
+    "correct_option": 2,
+    "explanation_en": "`a = 4, b = 3`. `e = √(1 + b²/a²) = √(1 + 9/16) = 5/4`. Distance between foci `= 2ae = 2 × 4 × (5/4) = 10`!",
+    "explanation_hi": "`e = √(1 + 9/16) = 5/4` तथा नाभियों के मध्य दूरी `= 2ae = 2 × 4 × 5/4 = 10`।",
+    "shortcut_en": "`a = 4, b = 3`. `e = √(1 + b²/a²) = √(1 + 9/16) = 5/4`. Distance between foci `= 2ae = 2 × 4 × (5/4) = 10`!",
+    "shortcut_hi": "`e = √(1 + 9/16) = 5/4` तथा नाभियों के मध्य दूरी `= 2ae = 2 × 4 × 5/4 = 10`।",
+    "formula_text": "e=√(1+b²/a²), Foci=2ae",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "Vectors",
+    "topic_name": "Unit Vector Perpendicular to Both a and b Cross Product",
+    "difficulty": "moderate",
+    "question_en": "Find `|a + b|² + |a - b|²` (`or given |a| = 3, |b| = 4, a ⊥ b`), or evaluate **`|a × b|² + (a · b)²`** when **`|a| = 3`** and **`|b| = 5`** (`Lagrange's Vector Identity`):",
+    "question_hi": "यदि **`|a| = 3`** तथा **`|b| = 5`** हो, तो **लाग्रांज सदिश सर्वसमिका (`|a × b|² + (a · b)²`)** का सटीक मान क्या होगा?",
+    "options_en": [
+      "15",
+      "34",
+      "64",
+      "225"
+    ],
+    "options_hi": [
+      "15",
+      "34",
+      "64",
+      "225"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Lagrange's identity: **`|a × b|² + (a · b)² = |a|² |b|² (sin²θ + cos²θ) = |a|² |b|² = 9 × 25 = 225`** (independent of angle `θ`!).",
+    "explanation_hi": "`|a × b|² + (a · b)² = |a|²|b|² = 3² × 5² = 225`।",
+    "shortcut_en": "Lagrange's identity: **`|a × b|² + (a · b)² = |a|² |b|² (sin²θ + cos²θ) = |a|² |b|² = 9 × 25 = 225`** (independent of angle `θ`!).",
+    "shortcut_hi": "`|a × b|² + (a · b)² = |a|²|b|² = 3² × 5² = 225`।",
+    "formula_text": "|a×b|² + (a·b)² = |a|²|b|²",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "3D Geometry",
+    "topic_name": "Angle Between Two Lines Direction Ratios 3D Space",
+    "difficulty": "moderate",
+    "question_en": "Find the **acute angle (`θ`)** between two lines whose Direction Ratios are **`(1, 2, -1)`** and **`(2, 1, 4)`**:",
+    "question_hi": "जिन दो रेखाओं के दिक-अनुपात **`(1, 2, -1)`** व **`(2, 1, 4)`** हैं, उनके बीच का **कोण (`θ`)** ज्ञात कीजिए:",
+    "options_en": [
+      "60°",
+      "90° (Perpendicular)",
+      "45°",
+      "30°"
+    ],
+    "options_hi": [
+      "60°",
+      "90° (परस्पर लंबवत)",
+      "45°",
+      "30°"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Dot product of DRs: `a₁a₂ + b₁b₂ + c₁c₂ = 1(2) + 2(1) + (-1)(4) = 2 + 2 - 4 = 0`! Zero dot product means the lines are **perpendicular (`90°`)**!",
+    "explanation_hi": "दिक-अनुपातों का गुणनफल `1(2) + 2(1) + (-1)(4) = 0` है, अतः दोनों रेखाएँ **परस्पर लंबवत (`90°`)** हैं।",
+    "shortcut_en": "Dot product of DRs: `a₁a₂ + b₁b₂ + c₁c₂ = 1(2) + 2(1) + (-1)(4) = 2 + 2 - 4 = 0`! Zero dot product means the lines are **perpendicular (`90°",
+    "shortcut_hi": "दिक-अनुपातों का गुणनफल `1(2) + 2(1) + (-1)(4) = 0` है, अतः दोनों रेखाएँ **परस्पर लंबवत (`90°`)** हैं।",
+    "formula_text": "a1a2 + b1b2 + c1c2 = 0 -> 90°",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "3D Geometry",
+    "topic_name": "Image or Foot of Perpendicular from Origin to Plane",
+    "difficulty": "moderate",
+    "question_en": "Find the **perpendicular distance** from the point **`(2, -1, 3)`** to the 3D plane **`2x - 2y + z + 3 = 0`**:",
+    "question_hi": "बिंदु **`(2, -1, 3)`** से समतल **`2x - 2y + z + 3 = 0`** की **लंबवत दूरी** कितनी होगी?",
+    "options_en": [
+      "4 units",
+      "2 units",
+      "6 units",
+      "3 units"
+    ],
+    "options_hi": [
+      "4 इकाई",
+      "2 इकाई",
+      "6 इकाई",
+      "3 इकाई"
+    ],
+    "correct_option": 0,
+    "explanation_en": "`d = |2(2) - 2(-1) + 1(3) + 3| / √(2² + (-2)² + 1²) = |4 + 2 + 3 + 3| / √9 = 12 / 3 = 4 units`!",
+    "explanation_hi": "`d = |4 + 2 + 3 + 3| / √(4+4+1) = 12 / 3 = 4 इकाई`।",
+    "shortcut_en": "`d = |2(2) - 2(-1) + 1(3) + 3| / √(2² + (-2)² + 1²) = |4 + 2 + 3 + 3| / √9 = 12 / 3 = 4 units`!",
+    "shortcut_hi": "`d = |4 + 2 + 3 + 3| / √(4+4+1) = 12 / 3 = 4 इकाई`।",
+    "formula_text": "|Ax+By+Cz+D|/√(A²+B²+C²) = 4",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "Limits",
+    "topic_name": "L Hopital Rule (e^x - 1 - x) / x^2 Limit",
+    "difficulty": "moderate",
+    "question_en": "Evaluate **`lim (x -> 0) [(e^(2x) - 1 - 2x) / x²]`**:",
+    "question_hi": "**`lim (x -> 0) [(e^(2x) - 1 - 2x) / x²]`** की सीमा ज्ञात कीजिए:",
+    "options_en": [
+      "1",
+      "4",
+      "0",
+      "2"
+    ],
+    "options_hi": [
+      "1",
+      "4",
+      "0",
+      "2"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Expand `e^(2x) = 1 + 2x + (2x)²/2! + ...`: numerator becomes `2x² + O(x³)`, dividing by `x²` -> **`2`** (`Or L'Hôpital twice: 4 e^(2x) / 2 -> 2`).",
+    "explanation_hi": "`e^(2x)` के प्रसार से या दो बार L'Hôpital लगाने पर `4 e^(2x) / 2 -> 2`।",
+    "shortcut_en": "Expand `e^(2x) = 1 + 2x + (2x)²/2! + ...`: numerator becomes `2x² + O(x³)`, dividing by `x²` -> **`2`** (`Or L'Hôpital twice: 4 e^(2x) / 2 -",
+    "shortcut_hi": "`e^(2x)` के प्रसार से या दो बार L'Hôpital लगाने पर `4 e^(2x) / 2 -> 2`।",
+    "formula_text": "Series/L'Hopital -> 2",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "Indefinite Integrals",
+    "topic_name": "Standard Algebraic ∫ dx / √(9 - x^2) & dx/(x^2 + 16)",
+    "difficulty": "moderate",
+    "question_en": "Compute the exact value of **`∫₀³ [dx / √(9 - x²)]`** + **`∫₀⁴ [dx / (x² + 16)]`** (`sum of both definite integrals`):",
+    "question_hi": "**`∫₀³ [dx / √(9 - x²)]` + `∫₀⁴ [dx / (x² + 16)]`** का कुल योग ज्ञात कीजिए:",
+    "options_en": [
+      "π / 2",
+      "3π / 4",
+      "9π / 16",
+      "5π / 8"
+    ],
+    "options_hi": [
+      "π / 2",
+      "3π / 4",
+      "9π / 16",
+      "5π / 8"
+    ],
+    "correct_option": 2,
+    "explanation_en": "First integral `= [sin⁻¹(x/3)]₀³ = π/2`. Second integral `= [(1/4) tan⁻¹(x/4)]₀⁴ = (1/4)(π/4) = π/16`. Sum `= π/2 + π/16 = 9π / 16`!",
+    "explanation_hi": "प्रथम `= sin⁻¹(1) = π/2`; द्वितीय `= (1/4)tan⁻¹(1) = π/16`। योग `= 9π/16`।",
+    "shortcut_en": "First integral `= [sin⁻¹(x/3)]₀³ = π/2`. Second integral `= [(1/4) tan⁻¹(x/4)]₀⁴ = (1/4)(π/4) = π/16`. Sum `= π/2 + π/16 = 9π / 16`!",
+    "shortcut_hi": "प्रथम `= sin⁻¹(1) = π/2`; द्वितीय `= (1/4)tan⁻¹(1) = π/16`। योग `= 9π/16`।",
+    "formula_text": "π/2 + π/16 = 9π/16",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "Derivatives",
+    "topic_name": "Tangent Normal Angle Intersection & Slope Curves",
+    "difficulty": "moderate",
+    "question_en": "Find the **equation of the tangent** to the curve **`y = x² - 4x + 7`** at the point where it crosses the **y-axis (`x = 0`)**:",
+    "question_hi": "वक्र **`y = x² - 4x + 7`** के **`y`-अक्ष (`x = 0`) प्रतिच्छेद बिंदु** पर खींची गई **स्पर्श रेखा (`Tangent`) का समीकरण** क्या होगा?",
+    "options_en": [
+      "4x + y = 7",
+      "4x - y = 7",
+      "x - 4y + 28 = 0",
+      "2x + y = 7"
+    ],
+    "options_hi": [
+      "4x + y = 7",
+      "4x - y = 7",
+      "x - 4y + 28 = 0",
+      "2x + y = 7"
+    ],
+    "correct_option": 0,
+    "explanation_en": "At `x = 0`, `y = 7` -> point `(0, 7)`. Slope `dy/dx = 2x - 4` at `x = 0` is `-4`. Line: `y - 7 = -4(x - 0)` => **`4x + y = 7`**!",
+    "explanation_hi": "`x = 0` पर `y = 7` तथा ढाल `dy/dx = -4`। स्पर्श रेखा: `y - 7 = -4x => 4x + y = 7`।",
+    "shortcut_en": "At `x = 0`, `y = 7` -> point `(0, 7)`. Slope `dy/dx = 2x - 4` at `x = 0` is `-4`. Line: `y - 7 = -4(x - 0)` => **`4x + y = 7`**!",
+    "shortcut_hi": "`x = 0` पर `y = 7` तथा ढाल `dy/dx = -4`। स्पर्श रेखा: `y - 7 = -4x => 4x + y = 7`।",
+    "formula_text": "(0, 7) with slope -4",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "Circles",
+    "topic_name": "Length of Tangent From External Point √S1",
+    "difficulty": "moderate",
+    "question_en": "Find the **length of the tangent** drawn from the point **`(5, 1)`** to the circle **`x² + y² + 6x - 4y - 3 = 0`**:",
+    "question_hi": "बिंदु **`(5, 1)`** से वृत्त **`x² + y² + 6x - 4y - 3 = 0`** पर खींची गई **स्पर्श रेखा की लंबाई (`√S₁`)** क्या होगी?",
+    "options_en": [
+      "5 units",
+      "7 units",
+      "8 units",
+      "√55 units"
+    ],
+    "options_hi": [
+      "5 इकाई",
+      "7 इकाई",
+      "8 इकाई",
+      "√55 इकाई"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Length `= √S₁ = √(5² + 1² + 6(5) - 4(1) - 3) = √(25 + 1 + 30 - 4 - 3) = √49 = 7 units`!",
+    "explanation_hi": "`L = √S₁ = √(25 + 1 + 30 - 4 - 3) = √49 = 7 इकाई`।",
+    "shortcut_en": "Length `= √S₁ = √(5² + 1² + 6(5) - 4(1) - 3) = √(25 + 1 + 30 - 4 - 3) = √49 = 7 units`!",
+    "shortcut_hi": "`L = √S₁ = √(25 + 1 + 30 - 4 - 3) = √49 = 7 इकाई`।",
+    "formula_text": "√S1 = √49 = 7",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "Vectors",
+    "topic_name": "Three Vectors Unit Sum |a+b+c| = 0 Dot Product Pairwise",
+    "difficulty": "moderate",
+    "question_en": "If **`a, b, c`** are three **unit vectors** (`|a| = |b| = |c| = 1`) satisfying **`a + b + c = 0`**, find **`a·b + b·c + c·a`**:",
+    "question_hi": "यदि **`a, b, c`** तीन **मात्रक सदिश (`Unit Vectors`)** इस प्रकार हों कि **`a + b + c = 0`**, तो **`a·b + b·c + c·a`** का मान ज्ञात कीजिए:",
+    "options_en": [
+      "3/2",
+      "-3/2",
+      "-3",
+      "0"
+    ],
+    "options_hi": [
+      "3/2",
+      "-3/2",
+      "-3",
+      "0"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Square `|a + b + c|² = 0` => `|a|² + |b|² + |c|² + 2(a·b + b·c + c·a) = 0` => `3 + 2(S) = 0` => **`S = -3/2`**!",
+    "explanation_hi": "`|a+b+c|² = 1 + 1 + 1 + 2(a·b + b·c + c·a) = 0 => a·b + b·c + c·a = -3/2`।",
+    "shortcut_en": "Square `|a + b + c|² = 0` => `|a|² + |b|² + |c|² + 2(a·b + b·c + c·a) = 0` => `3 + 2(S) = 0` => **`S = -3/2`**!",
+    "shortcut_hi": "`|a+b+c|² = 1 + 1 + 1 + 2(a·b + b·c + c·a) = 0 => a·b + b·c + c·a = -3/2`।",
+    "formula_text": "(0 - 3)/2 = -3/2",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "Applications of Integrals",
+    "topic_name": "Area Between Two Curves y = x^2 and y = x JEE",
+    "difficulty": "moderate",
+    "question_en": "Find the **area of the region bounded** between the parabola **`y = x²`** and the straight line **`y = x`**:",
+    "question_hi": "परवलय **`y = x²`** और रेखा **`y = x`** के बीच घिरे क्षेत्र का **क्षेत्रफल** ज्ञात कीजिए:",
+    "options_en": [
+      "1/3 sq unit",
+      "1/2 sq unit",
+      "1/12 sq unit",
+      "1/6 sq unit"
+    ],
+    "options_hi": [
+      "1/3 वर्ग इकाई",
+      "1/2 वर्ग इकाई",
+      "1/12 वर्ग इकाई",
+      "1/6 वर्ग इकाई"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Intersection: `x² = x => x = 0, 1`. Area `= ∫₀¹ (x - x²) dx = [x²/2 - x³/3]₀¹ = 1/2 - 1/3 = 1/6 sq unit`!",
+    "explanation_hi": "प्रतिच्छेद बिंदु `x = 0, 1`। क्षेत्रफल `= ∫₀¹ (x - x²) dx = 1/2 - 1/3 = 1/6 वर्ग इकाई`।",
+    "shortcut_en": "Intersection: `x² = x => x = 0, 1`. Area `= ∫₀¹ (x - x²) dx = [x²/2 - x³/3]₀¹ = 1/2 - 1/3 = 1/6 sq unit`!",
+    "shortcut_hi": "प्रतिच्छेद बिंदु `x = 0, 1`। क्षेत्रफल `= ∫₀¹ (x - x²) dx = 1/2 - 1/3 = 1/6 वर्ग इकाई`।",
+    "formula_text": "1/2 - 1/3 = 1/6",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "Definite Integrals",
+    "topic_name": "King Property Hard ∫_[0 to π/2] sin^2x / (sinx + cosx) or ln(1+tan x)",
+    "difficulty": "hard",
+    "question_en": "Evaluate the famous JEE Main definite integral **`∫₀^(π/4) ln(1 + tan x) dx`**:",
+    "question_hi": "प्रसिद्ध निश्चित समाकलन **`∫₀^(π/4) ln(1 + tan x) dx`** का सटीक मान क्या होगा?",
+    "options_en": [
+      "(π / 8) ln 2",
+      "(π / 4) ln 2",
+      "(π / 2) ln 2",
+      "π / 8"
+    ],
+    "options_hi": [
+      "(π / 8) ln 2",
+      "(π / 4) ln 2",
+      "(π / 2) ln 2",
+      "π / 8"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Apply King's property `x -> π/4 - x`: `tan(π/4 - x) = (1 - tan x)/(1 + tan x)` => `1 + tan(π/4 - x) = 2 / (1 + tan x)`. Adding `I + I = ∫₀^(π/4) ln 2 dx = (π/4) ln 2` => **`I = (π / 8) ln 2`**!",
+    "explanation_hi": "`x -> π/4 - x` रखने पर `2I = ∫₀^(π/4) ln 2 dx = (π/4) ln 2`, अतः **`I = (π/8) ln 2`**।",
+    "shortcut_en": "Apply King's property `x -> π/4 - x`: `tan(π/4 - x) = (1 - tan x)/(1 + tan x)` => `1 + tan(π/4 - x) = 2 / (1 + tan x)`. Adding `I + I = ∫₀^(",
+    "shortcut_hi": "`x -> π/4 - x` रखने पर `2I = ∫₀^(π/4) ln 2 dx = (π/4) ln 2`, अतः **`I = (π/8) ln 2`**।",
+    "formula_text": "2I = (π/4) ln 2 -> (π/8) ln 2",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "3D Geometry",
+    "topic_name": "Shortest Distance Between Two Skew Lines 3D JEE",
+    "difficulty": "hard",
+    "question_en": "Find the **shortest distance (`SD`)** between the two skew lines `r₁ = (î + 2ĵ + k̂) + λ(î - ĵ + k̂)` and `r₂ = (2î - ĵ - k̂) + μ(2î + ĵ + 2k̂)`:",
+    "question_hi": "दो विषम रेखाओं `r₁ = (î + 2ĵ + k̂) + λ(î - ĵ + k̂)` व `r₂ = (2î - ĵ - k̂) + μ(2î + ĵ + 2k̂)` के बीच की **न्यूनतम दूरी (`Shortest Distance`)** ज्ञात कीजिए:",
+    "options_en": [
+      "3 / √29 units",
+      "√2 units",
+      "3√2 / 2 units",
+      "9 / √2 units"
+    ],
+    "options_hi": [
+      "3 / √29 इकाई",
+      "√2 इकाई",
+      "3√2 / 2 इकाई",
+      "9 / √2 इकाई"
+    ],
+    "correct_option": 2,
+    "explanation_en": "`a₂ - a₁ = î - 3ĵ - 2k̂`. `b₁ × b₂ = (-2-1)î - (2-2)ĵ + (1+2)k̂ = -3î + 3k̂`, with `|b₁ × b₂| = √18 = 3√2`. Numerator `|(a₂ - a₁)·(b₁ × b₂)| = |1(-3) + 0 + (-2)(3)| = 9`. `SD = 9 / (3√2) = 3 / √2 = 3√2 / 2`!",
+    "explanation_hi": "`b₁ × b₂ = -3î + 3k̂` (`|b₁×b₂| = 3√2`), तथा `|(a₂-a₁)·(b₁×b₂)| = 9`। न्यूनतम दूरी `= 9 / (3√2) = 3√2 / 2 इकाई`।",
+    "shortcut_en": "`a₂ - a₁ = î - 3ĵ - 2k̂`. `b₁ × b₂ = (-2-1)î - (2-2)ĵ + (1+2)k̂ = -3î + 3k̂`, with `|b₁ × b₂| = √18 = 3√2`. Numerator `|(a₂ - a₁)·(b₁ × b₂)|",
+    "shortcut_hi": "`b₁ × b₂ = -3î + 3k̂` (`|b₁×b₂| = 3√2`), तथा `|(a₂-a₁)·(b₁×b₂)| = 9`। न्यूनतम दूरी `= 9 / (3√2) = 3√2 / 2 इकाई`।",
+    "formula_text": "|(a2-a1)·(b1×b2)| / |b1×b2| = 3/√2",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "Differential Equations",
+    "topic_name": "Homogeneous & Exact Differential Equation Solution Curve",
+    "difficulty": "hard",
+    "question_en": "Find the particular solution passing through **`(1, 1)`** of **`(dy / dx) + (2/x) y = x`** (`x > 0`):",
+    "question_hi": "अवकल समीकरण **`(dy / dx) + (2/x) y = x`** (`x > 0`) का बिंदु **`(1, 1)`** से गुजरने वाला विशिष्ट हल क्या है?",
+    "options_en": [
+      "y = x² / 4 + 3",
+      "4y = x² + 3/x²",
+      "2y = x² + 1/x²",
+      "4y = x² - 3/x²"
+    ],
+    "options_hi": [
+      "y = x²/4 + 3",
+      "4y = x² + 3/x²",
+      "2y = x² + 1/x²",
+      "4y = x² - 3/x²"
+    ],
+    "correct_option": 1,
+    "explanation_en": "`IF = e^(∫ 2/x dx) = x²`. Integrating: `y · x² = ∫ x · x² dx = x⁴/4 + C`. At `(1, 1)`: `1 = 1/4 + C => C = 3/4`. Thus `y x² = x⁴/4 + 3/4` => **`4y = x² + 3/x²`**!",
+    "explanation_hi": "`IF = x²` से `y·x² = x⁴/4 + C`। `(1,1)` पर `C = 3/4`, अतः **`4y = x² + 3/x²`**।",
+    "shortcut_en": "`IF = e^(∫ 2/x dx) = x²`. Integrating: `y · x² = ∫ x · x² dx = x⁴/4 + C`. At `(1, 1)`: `1 = 1/4 + C => C = 3/4`. Thus `y x² = x⁴/4 + 3/4` =>",
+    "shortcut_hi": "`IF = x²` से `y·x² = x⁴/4 + C`। `(1,1)` पर `C = 3/4`, अतः **`4y = x² + 3/x²`**।",
+    "formula_text": "IF=x² -> yx² = x⁴/4 + 3/4",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "Limits",
+    "topic_name": "Continuous Non-Differentiable |x - 1| + |x - 2| Corners JEE",
+    "difficulty": "hard",
+    "question_en": "How many points of **NON-DIFFERENTIABILITY** does **`f(x) = |x - 1| + |x² - 4|`** have across all real numbers `R` (`think carefully about x = 2`!)?",
+    "question_hi": "संपूर्ण वास्तविक संख्या रेखा `R` पर फलन **`f(x) = |x - 1| + |x² - 4|`** **कितने बिंदुओं पर अवकलनीय नहीं (`Non-Differentiable`)** है?",
+    "options_en": [
+      "2",
+      "1",
+      "3",
+      "4"
+    ],
+    "options_hi": [
+      "2",
+      "1",
+      "3",
+      "4"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Corner points occur where absolute-value arguments vanish with odd multiplicity (`simple zeros`): `x - 1 = 0 => x = 1`, and `x² - 4 = (x - 2)(x + 2) = 0 => x = 2, x = -2`. All three (`-2, 1, 2`) are distinct simple roots -> **`3` non-differentiable points** (`yet f is continuous everywhere!`).",
+    "explanation_hi": "मापांक के सरल शून्यक **`x = 1, x = 2, x = -2`** तीनों भिन्न हैं, अतः फलन कुल **`3` बिंदुओं** पर अवकलनीय नहीं है (`जबकि सर्वत्र संतत है`)।",
+    "shortcut_en": "Corner points occur where absolute-value arguments vanish with odd multiplicity (`simple zeros`): `x - 1 = 0 => x = 1`, and `x² - 4 = (x - 2",
+    "shortcut_hi": "मापांक के सरल शून्यक **`x = 1, x = 2, x = -2`** तीनों भिन्न हैं, अतः फलन कुल **`3` बिंदुओं** पर अवकलनीय नहीं है (`जबकि सर्वत्र संतत है`)।",
+    "formula_text": "Simple zeros of |·|: -2, 1, 2 -> 3",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "Conic Sections",
+    "topic_name": "Chord of Contact & Director Circle Circle Radius √2 r",
+    "difficulty": "hard",
+    "question_en": "Find the **equation of the Director Circle** (`locus of intersection of two perpendicular tangents`) to the ellipse **`(x² / 16) + (y² / 9) = 1`**:",
+    "question_hi": "दीर्घवृत्त **`(x² / 16) + (y² / 9) = 1`** के **नियामक वृत्त (`Director Circle` — लंबवत स्पर्श रेखाओं के प्रतिच्छेद का बिंदुपथ)** का समीकरण क्या होगा?",
+    "options_en": [
+      "x² + y² = 25",
+      "x² + y² = 7",
+      "x² + y² = 32",
+      "x² + y² = 12"
+    ],
+    "options_hi": [
+      "x² + y² = 25",
+      "x² + y² = 7",
+      "x² + y² = 32",
+      "x² + y² = 12"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Director Circle formulas: **Circle** (`x²+y² = 2r²`); **Ellipse** (**`x² + y² = a² + b²`** -> `16 + 9 = 25`!); **Hyperbola** (`x² + y² = a² - b²`); **Parabola** (`Directrix line x = -a`).",
+    "explanation_hi": "दीर्घवृत्त का नियामक वृत्त `x² + y² = a² + b² = 16 + 9 = 25` होता है (`अतिपरवलय में a² - b²`)।",
+    "shortcut_en": "Director Circle formulas: **Circle** (`x²+y² = 2r²`); **Ellipse** (**`x² + y² = a² + b²`** -> `16 + 9 = 25`!); **Hyperbola** (`x² + y² = a² ",
+    "shortcut_hi": "दीर्घवृत्त का नियामक वृत्त `x² + y² = a² + b² = 16 + 9 = 25` होता है (`अतिपरवलय में a² - b²`)।",
+    "formula_text": "Director circle of ellipse = a² + b²",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "Definite Integrals",
+    "topic_name": "Wallis Formula ∫_[0 to π/2] sin^4 x cos^2 x dx JEE",
+    "difficulty": "hard",
+    "question_en": "Using **Wallis's Reduction Formula**, compute the exact definite integral **`∫₀^(π/2) sin⁴x cos²x dx`**:",
+    "question_hi": "**वालिस सूत्र (`Wallis Formula`)** से निश्चित समाकलन **`∫₀^(π/2) sin⁴x cos²x dx`** का मान ज्ञात कीजिए:",
+    "options_en": [
+      "π / 16",
+      "3π / 32",
+      "π / 64",
+      "π / 32"
+    ],
+    "options_hi": [
+      "π / 16",
+      "3π / 32",
+      "π / 64",
+      "π / 32"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Wallis formula for `m = 4` (even), `n = 2` (even): `[(3·1) × (1) / (6·4·2)] × (π/2) = [3 / 48] × (π/2) = (1/16)(π/2) = π / 32`!",
+    "explanation_hi": "`[(3·1)·(1) / (6·4·2)] × (π/2) = (3/48) × (π/2) = π / 32`।",
+    "shortcut_en": "Wallis formula for `m = 4` (even), `n = 2` (even): `[(3·1) × (1) / (6·4·2)] × (π/2) = [3 / 48] × (π/2) = (1/16)(π/2) = π / 32`!",
+    "shortcut_hi": "`[(3·1)·(1) / (6·4·2)] × (π/2) = (3/48) × (π/2) = π / 32`।",
+    "formula_text": "Wallis even/even × π/2 -> π/32",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "Applications of Derivatives",
+    "topic_name": "Maxima Minima Volume Cylinder Inscribed in Sphere JEE",
+    "difficulty": "hard",
+    "question_en": "A **right circular cylinder** of maximum volume is inscribed inside a given **sphere of fixed radius `R`**. What is the **height (`h`) of the cylinder** in terms of `R`?",
+    "question_hi": "**`R`** त्रिज्या वाले एक गोले के भीतर **अधिकतम आयतन वाला लम्बवृत्तीय बेलन** अंतर्निहित (`Inscribed`) किया जाता है। इस बेलन की **ऊँचाई (`h`)** `R` के पदों में कितनी होगी?",
+    "options_en": [
+      "R √2",
+      "R / √3",
+      "2R / √3",
+      "4R / 3"
+    ],
+    "options_hi": [
+      "R √2",
+      "R / √3",
+      "2R / √3",
+      "4R / 3"
+    ],
+    "correct_option": 2,
+    "explanation_en": "`r² + (h/2)² = R² => V = π(R² - h²/4)h`. Setting `dV/dh = 0`: `R² - 3h²/4 = 0` => **`h = 2R / √3`** (`and max cylinder V = (4π / 3√3) R³ = 1/√3 × V_sphere!`).",
+    "explanation_hi": "`V = π(R² - h²/4)h` का `h` के सापेक्ष अवकलन शून्य रखने पर `R² - 3h²/4 = 0 => h = 2R / √3`।",
+    "shortcut_en": "`r² + (h/2)² = R² => V = π(R² - h²/4)h`. Setting `dV/dh = 0`: `R² - 3h²/4 = 0` => **`h = 2R / √3`** (`and max cylinder V = (4π / 3√3) R³ = 1",
+    "shortcut_hi": "`V = π(R² - h²/4)h` का `h` के सापेक्ष अवकलन शून्य रखने पर `R² - 3h²/4 = 0 => h = 2R / √3`।",
+    "formula_text": "Max cylinder in sphere: h = 2R/√3",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "Vectors",
+    "topic_name": "Vector Triple Product a × (b × c) Magnitude Angle",
+    "difficulty": "hard",
+    "question_en": "Using the **Vector Triple Product (`BAC - CAB`) identity**, evaluate **`î × (ĵ × k̂) + ĵ × (k̂ × î) + k̂ × (î × ĵ)`** AND **`î × (a × î) + ĵ × (a × ĵ) + k̂ × (a × k̂)`** (`for vector a`):",
+    "question_hi": "**सदिश त्रिक गुणन (`BAC - CAB`)** से **`î × (a × î) + ĵ × (a × ĵ) + k̂ × (a × k̂)`** किसके बराबर होता है?",
+    "options_en": [
+      "2a (`while î×(ĵ×k̂) + ... = 0`)",
+      "3a",
+      "a",
+      "0 vector"
+    ],
+    "options_hi": [
+      "2a (`तथा î×(ĵ×k̂) + ... = 0`)",
+      "3a",
+      "a",
+      "शून्य सदिश"
+    ],
+    "correct_option": 0,
+    "explanation_en": "`î × (a × î) = (î·î)a - (î·a)î = a - a_x î`. Summing across `î, ĵ, k̂`: `3a - (a_x î + a_y ĵ + a_z k̂) = 3a - a = 2a`!",
+    "explanation_hi": "`î × (a × î) = a - a_x î`। तीनों अक्षों का योग `= 3a - a = 2a`।",
+    "shortcut_en": "`î × (a × î) = (î·î)a - (î·a)î = a - a_x î`. Summing across `î, ĵ, k̂`: `3a - (a_x î + a_y ĵ + a_z k̂) = 3a - a = 2a`!",
+    "shortcut_hi": "`î × (a × î) = a - a_x î`। तीनों अक्षों का योग `= 3a - a = 2a`।",
+    "formula_text": "3a - a = 2a",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "Indefinite Integrals",
+    "topic_name": "King & Gamma / Reduction Definite ∫_0^1 x(1-x)^n dx",
+    "difficulty": "hard",
+    "question_en": "Evaluate **`∫₀¹ x (1 - x)¹⁰ dx`** using the substitution/reflection property `∫₀ᵃ f(x)dx = ∫₀ᵃ f(a-x)dx`:",
+    "question_hi": "गुणधर्म `∫₀ᵃ f(x)dx = ∫₀ᵃ f(a-x)dx` से **`∫₀¹ x (1 - x)¹⁰ dx`** का सटीक मान ज्ञात कीजिए:",
+    "options_en": [
+      "1/11",
+      "1/110",
+      "1/12",
+      "1/132"
+    ],
+    "options_hi": [
+      "1/11",
+      "1/110",
+      "1/12",
+      "1/132"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Replace `x -> 1 - x`: `∫₀¹ (1 - x) x¹⁰ dx = ∫₀¹ (x¹⁰ - x¹¹) dx = 1/11 - 1/12 = 1 / 132` (`= 1 / [(n+1)(n+2)]`)!",
+    "explanation_hi": "`x -> 1 - x` रखने पर `∫₀¹ (x¹⁰ - x¹¹) dx = 1/11 - 1/12 = 1 / 132`।",
+    "shortcut_en": "Replace `x -> 1 - x`: `∫₀¹ (1 - x) x¹⁰ dx = ∫₀¹ (x¹⁰ - x¹¹) dx = 1/11 - 1/12 = 1 / 132` (`= 1 / [(n+1)(n+2)]`)!",
+    "shortcut_hi": "`x -> 1 - x` रखने पर `∫₀¹ (x¹⁰ - x¹¹) dx = 1/11 - 1/12 = 1 / 132`।",
+    "formula_text": "1/11 - 1/12 = 1/132",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Calculus, Conic Sections, Vectors & 3D",
+    "chapter_name": "3D Geometry",
+    "topic_name": "Image of Point in a Plane 3D Reflection JEE",
+    "difficulty": "hard",
+    "question_en": "Find the **mirror image (reflection)** of the point **`(1, 3, 4)`** across the 3D plane **`2x - y + z + 3 = 0`**:",
+    "question_hi": "समतल **`2x - y + z + 3 = 0`** में बिंदु **`(1, 3, 4)`** का **दर्पण प्रतिबिंब (`Mirror Image`)** क्या होगा?",
+    "options_en": [
+      "(-1, 4, 3)",
+      "(-3, 5, 2)",
+      "(3, 2, 5)",
+      "(-3, -5, 2)"
+    ],
+    "options_hi": [
+      "(-1, 4, 3)",
+      "(-3, 5, 2)",
+      "(3, 2, 5)",
+      "(-3, -5, 2)"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Image formula: `(x - 1)/2 = (y - 3)/(-1) = (z - 4)/1 = -2(2(1) - 3 + 4 + 3) / (4 + 1 + 1) = -2(6)/6 = -2`. Hence `x = 1 - 4 = -3`, `y = 3 + 2 = 5`, `z = 4 - 2 = 2` -> **`(-3, 5, 2)`**!",
+    "explanation_hi": "प्रतिबिंब सूत्र `= -2(2 - 3 + 4 + 3) / 6 = -2`। अतः `(1 - 4, 3 + 2, 4 - 2) = (-3, 5, 2)`।",
+    "shortcut_en": "Image formula: `(x - 1)/2 = (y - 3)/(-1) = (z - 4)/1 = -2(2(1) - 3 + 4 + 3) / (4 + 1 + 1) = -2(6)/6 = -2`. Hence `x = 1 - 4 = -3`, `y = 3 + ",
+    "shortcut_hi": "प्रतिबिंब सूत्र `= -2(2 - 3 + 4 + 3) / 6 = -2`। अतः `(1 - 4, 3 + 2, 4 - 2) = (-3, 5, 2)`।",
+    "formula_text": "Image = P + k(a,b,c) with k=-2",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  }
+]

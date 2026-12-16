@@ -1,0 +1,1652 @@
+[
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "Complex Numbers",
+    "topic_name": "Modulus & Argument of Complex Number (1+i)/(1-i)",
+    "difficulty": "easy",
+    "question_en": "What is the value of **`[(1 + i) / (1 - i)]⁴`** (`where i = √-1`)?",
+    "question_hi": "**`[(1 + i) / (1 - i)]⁴`** (`जहाँ i = √-1`) का सटीक मान क्या होगा?",
+    "options_en": [
+      "-1",
+      "1",
+      "i",
+      "-i"
+    ],
+    "options_hi": [
+      "-1",
+      "1",
+      "i",
+      "-i"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Rationalizing: `(1 + i)/(1 - i) = (1 + i)² / 2 = 2i / 2 = i`. Therefore `i⁴ = 1`.",
+    "explanation_hi": "परिमेयीकरण करने पर `(1 + i)/(1 - i) = i`। अतः `i⁴ = 1`।",
+    "shortcut_en": "Rationalizing: `(1 + i)/(1 - i) = (1 + i)² / 2 = 2i / 2 = i`. Therefore `i⁴ = 1`.",
+    "shortcut_hi": "परिमेयीकरण करने पर `(1 + i)/(1 - i) = i`। अतः `i⁴ = 1`।",
+    "formula_text": "(1+i)/(1-i) = i -> i^4 = 1",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "Matrices",
+    "topic_name": "Symmetric vs Skew-Symmetric Diagonal Elements Zero",
+    "difficulty": "easy",
+    "question_en": "Every diagonal element **`a_ii`** of a real **Skew-Symmetric Matrix** (`Aᵀ = -A`) must equal:",
+    "question_hi": "किसी वास्तविक **विषम-सममित आव्यूह (`Skew-Symmetric Matrix: Aᵀ = -A`)** के **मुख्य विकर्ण का प्रत्येक अवयव (`a_ii`)** सदैव किसके बराबर होता है?",
+    "options_en": [
+      "1",
+      "-1",
+      "0",
+      "Any real positive integer"
+    ],
+    "options_hi": [
+      "1",
+      "-1",
+      "0",
+      "कोई भी धनात्मक पूर्णांक"
+    ],
+    "correct_option": 2,
+    "explanation_en": "In `Aᵀ = -A`, diagonal entry satisfies `a_ii = -a_ii` => `2 a_ii = 0` => **`a_ii = 0`**!",
+    "explanation_hi": "`a_ii = -a_ii => 2 a_ii = 0 => a_ii = 0`।",
+    "shortcut_en": "In `Aᵀ = -A`, diagonal entry satisfies `a_ii = -a_ii` => `2 a_ii = 0` => **`a_ii = 0`**!",
+    "shortcut_hi": "`a_ii = -a_ii => 2 a_ii = 0 => a_ii = 0`।",
+    "formula_text": "aii = -aii -> 0",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "Determinants",
+    "topic_name": "Scalar Multiplication Determinant |kA| = k^n |A| 3x3",
+    "difficulty": "easy",
+    "question_en": "If `A` is a **`3 × 3` square matrix** with **`|A| = 5`**, calculate **`|3A|`**:",
+    "question_hi": "यदि `A` एक **`3 × 3` वर्ग आव्यूह** है जिसका सारणिक **`|A| = 5`** है, तो **`|3A|`** का मान ज्ञात कीजिए:",
+    "options_en": [
+      "135",
+      "15",
+      "45",
+      "125"
+    ],
+    "options_hi": [
+      "135",
+      "15",
+      "45",
+      "125"
+    ],
+    "correct_option": 0,
+    "explanation_en": "For order `n = 3`: **`|k A| = kⁿ |A| = 3³ × 5 = 27 × 5 = 135`**.",
+    "explanation_hi": "कोटि `n = 3` हेतु `|kA| = k³|A| = 3³ × 5 = 135`।",
+    "shortcut_en": "For order `n = 3`: **`|k A| = kⁿ |A| = 3³ × 5 = 27 × 5 = 135`**.",
+    "shortcut_hi": "कोटि `n = 3` हेतु `|kA| = k³|A| = 3³ × 5 = 135`।",
+    "formula_text": "|kA| = k^n |A|",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "Binomial Theorem",
+    "topic_name": "Number of Terms in Expansion (a + b + c)^n vs (x+y)^10",
+    "difficulty": "easy",
+    "question_en": "Find the **number of distinct terms** in the multinomial expansion of **`(x + y + z)⁸`**:",
+    "question_hi": "**`(x + y + z)⁸`** के प्रसार में **कुल भिन्न पदों की संख्या** कितनी होगी?",
+    "options_en": [
+      "9",
+      "36",
+      "24",
+      "45"
+    ],
+    "options_hi": [
+      "9",
+      "36",
+      "24",
+      "45"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Formula for `(x₁ + x₂ + ... + x_k)ⁿ`: **`^(n + k - 1) C_(k - 1)`**. Here `n = 8, k = 3` => **`¹⁰C₂ = (10 × 9) / 2 = 45`**!",
+    "explanation_hi": "`k = 3` चरों हेतु पदों की संख्या `= ^(n + 2) C₂ = ¹⁰C₂ = 45`।",
+    "shortcut_en": "Formula for `(x₁ + x₂ + ... + x_k)ⁿ`: **`^(n + k - 1) C_(k - 1)`**. Here `n = 8, k = 3` => **`¹⁰C₂ = (10 × 9) / 2 = 45`**!",
+    "shortcut_hi": "`k = 3` चरों हेतु पदों की संख्या `= ^(n + 2) C₂ = ¹⁰C₂ = 45`।",
+    "formula_text": "(n+k-1)C(k-1) = 10C2 = 45",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "P&C",
+    "topic_name": "Handshakes Total C(n,2) vs Polygon Diagonals",
+    "difficulty": "easy",
+    "question_en": "At an engineering symposium of **`15` participants**, every person shakes hands **exactly once** with every other person. How many total handshakes occur?",
+    "question_hi": "**`15` प्रतिभागियों** की एक संगोष्ठी में प्रत्येक व्यक्ति अन्य प्रत्येक से **ठीक एक बार हाथ मिलाता** है। कुल कितनी बार हाथ मिलाए गए?",
+    "options_en": [
+      "105",
+      "210",
+      "120",
+      "90"
+    ],
+    "options_hi": [
+      "105",
+      "210",
+      "120",
+      "90"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Total handshakes `= ¹⁵C₂ = (15 × 14) / 2 = 105`.",
+    "explanation_hi": "कुल हाथ मिलाने की संख्या `= ¹⁵C₂ = (15 × 14) / 2 = 105`।",
+    "shortcut_en": "Total handshakes `= ¹⁵C₂ = (15 × 14) / 2 = 105`.",
+    "shortcut_hi": "कुल हाथ मिलाने की संख्या `= ¹⁵C₂ = (15 × 14) / 2 = 105`।",
+    "formula_text": "15C2 = 105",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "Probability",
+    "topic_name": "Bayes vs Conditional P(A|B) Basic Deck Card Probability",
+    "difficulty": "easy",
+    "question_en": "Two events `A` and `B` satisfy **`P(A) = 0.4`**, **`P(B) = 0.5`**, and **`P(A ∩ B) = 0.25`**. Find the conditional probability **`P(A | B)`**:",
+    "question_hi": "दो घटनाओं `A` व `B` के लिए **`P(A) = 0.4`**, **`P(B) = 0.5`** तथा **`P(A ∩ B) = 0.25`** है। सप्रतिबंध प्रायिकता **`P(A | B)`** क्या होगी?",
+    "options_en": [
+      "0.625",
+      "0.5",
+      "0.25",
+      "0.4"
+    ],
+    "options_hi": [
+      "0.625",
+      "0.5",
+      "0.25",
+      "0.4"
+    ],
+    "correct_option": 1,
+    "explanation_en": "`P(A | B) = P(A ∩ B) / P(B) = 0.25 / 0.50 = 0.5`. (`Note: P(A)·P(B) = 0.20 ≠ 0.25, so A & B are NOT independent`).",
+    "explanation_hi": "`P(A | B) = 0.25 / 0.50 = 0.5`।",
+    "shortcut_en": "`P(A | B) = P(A ∩ B) / P(B) = 0.25 / 0.50 = 0.5`. (`Note: P(A)·P(B) = 0.20 ≠ 0.25, so A & B are NOT independent`).",
+    "shortcut_hi": "`P(A | B) = 0.25 / 0.50 = 0.5`।",
+    "formula_text": "P(A∩B) / P(B)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "Sets & Relations",
+    "topic_name": "Number of Symmetric vs Reflexive Relations on N Elements",
+    "difficulty": "easy",
+    "question_en": "Let set `A = {1, 2, 3}` (`3` elements). How many **reflexive relations** can be defined on `A` (`2^(n² - n)`)?",
+    "question_hi": "यदि समुच्चय `A = {1, 2, 3}` में **`3` अवयव** हों, तो `A` पर परिभाषित किए जा सकने वाले **कुल स्वतुल्य संबंधों (`Reflexive Relations`)** की संख्या कितनी होगी?",
+    "options_en": [
+      "512",
+      "8",
+      "64",
+      "128"
+    ],
+    "options_hi": [
+      "512",
+      "8",
+      "64",
+      "128"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Total pairs `= n² = 9`. The `n = 3` diagonal pairs `(1,1),(2,2),(3,3)` are mandatory; the remaining `n² - n = 6` pairs are free -> **`2⁶ = 64`**!",
+    "explanation_hi": "कुल स्वतुल्य संबंध `= 2^(n² - n) = 2^(9 - 3) = 2⁶ = 64`।",
+    "shortcut_en": "Total pairs `= n² = 9`. The `n = 3` diagonal pairs `(1,1),(2,2),(3,3)` are mandatory; the remaining `n² - n = 6` pairs are free -> **`2⁶ = 6",
+    "shortcut_hi": "कुल स्वतुल्य संबंध `= 2^(n² - n) = 2^(9 - 3) = 2⁶ = 64`।",
+    "formula_text": "2^(n^2 - n) = 64",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "Sequences & Series",
+    "topic_name": "AM GM Relation Two Positive Numbers Minimum Sum",
+    "difficulty": "easy",
+    "question_en": "If the **Arithmetic Mean (`AM`)** of two positive numbers is **`10`** and their **Geometric Mean (`GM`)** is **`8`**, find the **two numbers**:",
+    "question_hi": "यदि दो धनात्मक संख्याओं का **समांतर माध्य (`AM`) `10`** और **गुणोत्तर माध्य (`GM`) `8`** हो, तो वे **दो संख्याएँ** कौन-सी हैं?",
+    "options_en": [
+      "12 and 8",
+      "15 and 5",
+      "18 and 2",
+      "16 and 4"
+    ],
+    "options_hi": [
+      "12 तथा 8",
+      "15 तथा 5",
+      "18 तथा 2",
+      "16 तथा 4"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Sum `a + b = 2 × 10 = 20`; Product `ab = 8² = 64`. Solving `x² - 20x + 64 = 0` -> `(x - 16)(x - 4) = 0` => **`16` and `4`**!",
+    "explanation_hi": "योग `= 20`, गुणनफल `= 64` => समीकरण `x² - 20x + 64 = 0` के मूल **`16` तथा `4`**।",
+    "shortcut_en": "Sum `a + b = 2 × 10 = 20`; Product `ab = 8² = 64`. Solving `x² - 20x + 64 = 0` -> `(x - 16)(x - 4) = 0` => **`16` and `4`**!",
+    "shortcut_hi": "योग `= 20`, गुणनफल `= 64` => समीकरण `x² - 20x + 64 = 0` के मूल **`16` तथा `4`**।",
+    "formula_text": "a+b=20, ab=64",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "Determinants",
+    "topic_name": "Adjoint Matrix Determinant Formula |adj A| = |A|^(n-1)",
+    "difficulty": "easy",
+    "question_en": "If `A` is a non-singular **`3 × 3` matrix** with **`|A| = 4`**, calculate **`|adj(A)|`**:",
+    "question_hi": "यदि `A` एक व्युत्क्रमणीय **`3 × 3` आव्यूह** है जिसका सारणिक **`|A| = 4`** है, तो **`|adj(A)|`** का मान ज्ञात कीजिए:",
+    "options_en": [
+      "4",
+      "16",
+      "64",
+      "12"
+    ],
+    "options_hi": [
+      "4",
+      "16",
+      "64",
+      "12"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Identity for order `n`: **`|adj(A)| = |A|^(n - 1)`**. For `n = 3`: **`4² = 16`**!",
+    "explanation_hi": "`|adj(A)| = |A|^(n-1) = 4^(3-1) = 16`।",
+    "shortcut_en": "Identity for order `n`: **`|adj(A)| = |A|^(n - 1)`**. For `n = 3`: **`4² = 16`**!",
+    "shortcut_hi": "`|adj(A)| = |A|^(n-1) = 4^(3-1) = 16`।",
+    "formula_text": "|adj A| = |A|^(n-1)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "Complex Numbers",
+    "topic_name": "Cube Roots of Unity 1 + ω + ω^2 = 0 Simplification",
+    "difficulty": "easy",
+    "question_en": "If `ω` is a complex non-real **cube root of unity** (`ω³ = 1, 1 + ω + ω² = 0`), evaluate **`(1 + ω - ω²)⁵`**:",
+    "question_hi": "यदि `ω` इकाई का अवास्तविक घनमूल (`ω³ = 1, 1 + ω + ω² = 0`) हो, तो **`(1 + ω - ω²)⁵`** का मान ज्ञात कीजिए:",
+    "options_en": [
+      "(-2ω²)⁵ = -32ω",
+      "32ω²",
+      "32",
+      "-32ω²"
+    ],
+    "options_hi": [
+      "(-2ω²)⁵ = -32ω",
+      "32ω²",
+      "32",
+      "-32ω²"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Using `1 + ω = -ω²`: `(1 + ω - ω²)⁵ = (-ω² - ω²)⁵ = (-2ω²)⁵ = -32 (ω¹⁰) = -32 ω` (`since ω⁹ = 1`)!",
+    "explanation_hi": "`1 + ω = -ω²` रखने पर `(-2ω²)⁵ = -32 ω¹⁰ = -32ω`।",
+    "shortcut_en": "Using `1 + ω = -ω²`: `(1 + ω - ω²)⁵ = (-ω² - ω²)⁵ = (-2ω²)⁵ = -32 (ω¹⁰) = -32 ω` (`since ω⁹ = 1`)!",
+    "shortcut_hi": "`1 + ω = -ω²` रखने पर `(-2ω²)⁵ = -32 ω¹⁰ = -32ω`।",
+    "formula_text": "(-2ω²)^5 = -32ω",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "Matrices",
+    "topic_name": "Matrix Multiplication Order Validity A_mxn B_nxp",
+    "difficulty": "easy",
+    "question_en": "Matrix `A` has order **`3 × 4`**, and matrix `B` is such that **`Aᵀ B`** and **`B Aᵀ`** are BOTH defined. What is the **order of matrix `B`**?",
+    "question_hi": "आव्यूह `A` की कोटि **`3 × 4`** है, और आव्यूह `B` इस प्रकार है कि **`Aᵀ B`** तथा **`B Aᵀ`** दोनों परिभाषित हैं। **आव्यूह `B` की कोटि** क्या होगी?",
+    "options_en": [
+      "4 × 3",
+      "3 × 3",
+      "3 × 4",
+      "4 × 4"
+    ],
+    "options_hi": [
+      "4 × 3",
+      "3 × 3",
+      "3 × 4",
+      "4 × 4"
+    ],
+    "correct_option": 2,
+    "explanation_en": "`Aᵀ` has order **`4 × 3`**. Let `B` be `p × q`. `Aᵀ B` defined => `p = 3`; `B Aᵀ` defined => `q = 4`. Thus **`B` has order `3 × 4`**!",
+    "explanation_hi": "`Aᵀ` की कोटि `4 × 3` है। `AᵀB` हेतु पंक्ति `= 3` और `BAᵀ` हेतु स्तंभ `= 4`, अतः `B` की कोटि **`3 × 4`** होगी।",
+    "shortcut_en": "`Aᵀ` has order **`4 × 3`**. Let `B` be `p × q`. `Aᵀ B` defined => `p = 3`; `B Aᵀ` defined => `q = 4`. Thus **`B` has order `3 × 4`**!",
+    "shortcut_hi": "`Aᵀ` की कोटि `4 × 3` है। `AᵀB` हेतु पंक्ति `= 3` और `BAᵀ` हेतु स्तंभ `= 4`, अतः `B` की कोटि **`3 × 4`** होगी।",
+    "formula_text": "4x3 × 3x4 & 3x4 × 4x3 both valid",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "Linear Programming / Sets",
+    "topic_name": "De Morgan Laws Cardinality Complement Intersection",
+    "difficulty": "easy",
+    "question_en": "Using **De Morgan's Law** in Set Theory, `(A ∪ B)'` equals:",
+    "question_hi": "समुच्चय सिद्धांत में **डी-मॉर्गन के नियम** के अनुसार **`(A ∪ B)'`** किसके बराबर होता है?",
+    "options_en": [
+      "A' ∪ B'",
+      "(A ∩ B)'",
+      "A ∩ B",
+      "A' ∩ B'"
+    ],
+    "options_hi": [
+      "A' ∪ B'",
+      "(A ∩ B)'",
+      "A ∩ B",
+      "A' ∩ B'"
+    ],
+    "correct_option": 3,
+    "explanation_en": "De Morgan's two set identities: **`(A ∪ B)' = A' ∩ B'`** and **`(A ∩ B)' = A' ∪ B'`**. (`Union complements flip to Intersection and vice versa`).",
+    "explanation_hi": "डी-मॉर्गन नियम: `(A ∪ B)' = A' ∩ B'` तथा `(A ∩ B)' = A' ∪ B'`।",
+    "shortcut_en": "De Morgan's two set identities: **`(A ∪ B)' = A' ∩ B'`** and **`(A ∩ B)' = A' ∪ B'`**. (`Union complements flip to Intersection and vice ver",
+    "shortcut_hi": "डी-मॉर्गन नियम: `(A ∪ B)' = A' ∩ B'` तथा `(A ∩ B)' = A' ∪ B'`।",
+    "formula_text": "(A∪B)' = A'∩B'",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "Binomial Theorem",
+    "topic_name": "Sum of All Binomial Coefficients 2^n & Odd Terms Sum",
+    "difficulty": "easy",
+    "question_en": "Compute the sum **`¹⁰C₀ + ¹⁰C₂ + ¹⁰C₄ + ¹⁰C₆ + ¹⁰C₈ + ¹⁰C₁₀`** (`sum of even-indexed binomial coefficients`):",
+    "question_hi": "योगफल **`¹⁰C₀ + ¹⁰C₂ + ¹⁰C₄ + ¹⁰C₆ + ¹⁰C₈ + ¹⁰C₁₀`** का सटीक मान ज्ञात कीजिए:",
+    "options_en": [
+      "1,024",
+      "512",
+      "256",
+      "511"
+    ],
+    "options_hi": [
+      "1,024",
+      "512",
+      "256",
+      "511"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Sum of even binomial coefficients `= Sum of odd binomial coefficients = 2^(n - 1) = 2⁹ = 512`!",
+    "explanation_hi": "सम या विषम द्विपद गुणांकों का योग `= 2^(n - 1) = 2⁹ = 512`।",
+    "shortcut_en": "Sum of even binomial coefficients `= Sum of odd binomial coefficients = 2^(n - 1) = 2⁹ = 512`!",
+    "shortcut_hi": "सम या विषम द्विपद गुणांकों का योग `= 2^(n - 1) = 2⁹ = 512`।",
+    "formula_text": "2^(n-1) = 512",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "Inverse Trig",
+    "topic_name": "Principal Value Domain Range of sin^-1 and cos^-1(-1/2)",
+    "difficulty": "easy",
+    "question_en": "Find the **principal value** of **`cos⁻¹(-1/2) + sin⁻¹(-√3/2)`**:",
+    "question_hi": "**`cos⁻¹(-1/2) + sin⁻¹(-√3/2)`** का **मुख्य मान (`Principal Value`)** ज्ञात कीजिए:",
+    "options_en": [
+      "π/3",
+      "π",
+      "2π/3",
+      "0"
+    ],
+    "options_hi": [
+      "π/3",
+      "π",
+      "2π/3",
+      "0"
+    ],
+    "correct_option": 0,
+    "explanation_en": "`cos⁻¹(-x) = π - cos⁻¹(x)` => `cos⁻¹(-1/2) = π - π/3 = 2π/3`. `sin⁻¹(-x) = -sin⁻¹(x)` => `sin⁻¹(-√3/2) = -π/3`. Sum `= 2π/3 - π/3 = π/3`!",
+    "explanation_hi": "`cos⁻¹(-1/2) = 2π/3` व `sin⁻¹(-√3/2) = -π/3`। योग `= 2π/3 - π/3 = π/3`।",
+    "shortcut_en": "`cos⁻¹(-x) = π - cos⁻¹(x)` => `cos⁻¹(-1/2) = π - π/3 = 2π/3`. `sin⁻¹(-x) = -sin⁻¹(x)` => `sin⁻¹(-√3/2) = -π/3`. Sum `= 2π/3 - π/3 = π/3`!",
+    "shortcut_hi": "`cos⁻¹(-1/2) = 2π/3` व `sin⁻¹(-√3/2) = -π/3`। योग `= 2π/3 - π/3 = π/3`।",
+    "formula_text": "2π/3 - π/3 = π/3",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "Quadratic Equations",
+    "topic_name": "Quadratic Roots Real Symmetric Condition b^2 >= 4ac",
+    "difficulty": "easy",
+    "question_en": "Find the **discriminant** (`Δ`) and determine the **number of real roots** of **`|x|² - 3|x| + 2 = 0`**:",
+    "question_hi": "समीकरण **`|x|² - 3|x| + 2 = 0`** के **वास्तविक मूलों (`Real Roots`) की कुल संख्या** कितनी है?",
+    "options_en": [
+      "2",
+      "1",
+      "0",
+      "4"
+    ],
+    "options_hi": [
+      "2",
+      "1",
+      "0",
+      "4"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Factor: `(|x| - 1)(|x| - 2) = 0` => `|x| = 1` (`x = ±1`) and `|x| = 2` (`x = ±2`). Four distinct real roots: **`-2, -1, 1, 2`**!",
+    "explanation_hi": "`|x| = 1, 2` => `x = ±1, ±2` अर्थात कुल **`4` वास्तविक मूल**।",
+    "shortcut_en": "Factor: `(|x| - 1)(|x| - 2) = 0` => `|x| = 1` (`x = ±1`) and `|x| = 2` (`x = ±2`). Four distinct real roots: **`-2, -1, 1, 2`**!",
+    "shortcut_hi": "`|x| = 1, 2` => `x = ±1, ±2` अर्थात कुल **`4` वास्तविक मूल**।",
+    "formula_text": "|x|=1,2 -> ±1, ±2 (4 roots)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "Complex Numbers",
+    "topic_name": "Argand Plane Locus Circle |z - 3i| = 4 Radius Center",
+    "difficulty": "moderate",
+    "question_en": "What is the **minimum distance** from the origin `z = 0` to any point `z` lying on the circle **`|z - (3 + 4i)| = 2`** in the Argand plane?",
+    "question_hi": "आर्गंड तल में वृत्त **`|z - (3 + 4i)| = 2`** पर स्थित किसी बिंदु `z` की **मूल बिंदु (`z = 0`) से न्यूनतम दूरी (`|z|_min`)** क्या होगी?",
+    "options_en": [
+      "7",
+      "3",
+      "5",
+      "2"
+    ],
+    "options_hi": [
+      "7",
+      "3",
+      "5",
+      "2"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Centre is `c = (3, 4)` (`distance from origin |c| = √(3²+4²) = 5`), radius `r = 2`. Triangle inequality gives `||c| - r| ≤ |z| ≤ |c| + r` => **`|z|_min = 5 - 2 = 3`** (`max = 7`).",
+    "explanation_hi": "केंद्र `(3, 4)` की मूल बिंदु से दूरी `= 5`, त्रिज्या `r = 2`। न्यूनतम दूरी `= |5 - 2| = 3` (`अधिकतम = 7`)।",
+    "shortcut_en": "Centre is `c = (3, 4)` (`distance from origin |c| = √(3²+4²) = 5`), radius `r = 2`. Triangle inequality gives `||c| - r| ≤ |z| ≤ |c| + r` =>",
+    "shortcut_hi": "केंद्र `(3, 4)` की मूल बिंदु से दूरी `= 5`, त्रिज्या `r = 2`। न्यूनतम दूरी `= |5 - 2| = 3` (`अधिकतम = 7`)।",
+    "formula_text": "| |c| - r | = 5 - 2 = 3",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "Matrices & Determinants",
+    "topic_name": "System of Linear Equations Cramer Rule Infinite Solutions",
+    "difficulty": "moderate",
+    "question_en": "For the non-real cube root of unity `ω` (`ω³ = 1, ω ≠ 1`), compute the determinant of **`A = [[1, ω, ω²], [ω, ω², 1], [ω², 1, ω]]`**:",
+    "question_hi": "इकाई के अवास्तविक घनमूल `ω` के लिए आव्यूह **`A = [[1, ω, ω²], [ω, ω², 1], [ω², 1, ω]]`** के **सारणिक (`det A`)** का मान ज्ञात कीजिए:",
+    "options_en": [
+      "3",
+      "1",
+      "0",
+      "-3"
+    ],
+    "options_hi": [
+      "3",
+      "1",
+      "0",
+      "-3"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Apply `R₁ -> R₁ + R₂ + R₃`: every element in Row 1 becomes `1 + ω + ω² = 0`! Since an entire row is zero, **`|A| = 0`**.",
+    "explanation_hi": "पंक्ति संक्रिया `R₁ -> R₁ + R₂ + R₃` से प्रथम पंक्ति के सभी अवयव `1 + ω + ω² = 0` हो जाते हैं, अतः सारणिक का मान **`0`** होगा।",
+    "shortcut_en": "Apply `R₁ -> R₁ + R₂ + R₃`: every element in Row 1 becomes `1 + ω + ω² = 0`! Since an entire row is zero, **`|A| = 0`**.",
+    "shortcut_hi": "पंक्ति संक्रिया `R₁ -> R₁ + R₂ + R₃` से प्रथम पंक्ति के सभी अवयव `1 + ω + ω² = 0` हो जाते हैं, अतः सारणिक का मान **`0`** होगा।",
+    "formula_text": "R1 + R2 + R3 = [0, 0, 0] -> det = 0",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "Binomial Theorem",
+    "topic_name": "Independent Term of x in (x^2 + 1/x)^9 Expansion",
+    "difficulty": "moderate",
+    "question_en": "Find the **term independent of `x`** (`constant term`) in the binomial expansion of **`(2x² - 1/x)⁹`**:",
+    "question_hi": "द्विपद प्रसार **`(2x² - 1/x)⁹`** में **`x` से स्वतंत्र पद (`Constant Term`)** का मान ज्ञात कीजिए:",
+    "options_en": [
+      "672",
+      "-672",
+      "-5376",
+      "2016"
+    ],
+    "options_hi": [
+      "672",
+      "-672",
+      "-5376",
+      "2016"
+    ],
+    "correct_option": 0,
+    "explanation_en": "General term exponent `r = np / (p + q) = (9 × 2) / (2 + 1) = 6` (`7th term`). Value `= ⁹C₆ × 2^(9-6) × (-1)⁶ = 84 × 8 × (+1) = +672`!",
+    "explanation_hi": "`r = (9 × 2)/(2 + 1) = 6`। स्वतंत्र पद `= ⁹C₆ · 2³ · (-1)⁶ = 84 × 8 × 1 = 672`।",
+    "shortcut_en": "General term exponent `r = np / (p + q) = (9 × 2) / (2 + 1) = 6` (`7th term`). Value `= ⁹C₆ × 2^(9-6) × (-1)⁶ = 84 × 8 × (+1) = +672`!",
+    "shortcut_hi": "`r = (9 × 2)/(2 + 1) = 6`। स्वतंत्र पद `= ⁹C₆ · 2³ · (-1)⁶ = 84 × 8 × 1 = 672`।",
+    "formula_text": "9C6 × 2^3 × (-1)^6 = 672",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "P&C",
+    "topic_name": "Rank of Word MOTHER or SACHIN in Dictionary Order",
+    "difficulty": "moderate",
+    "question_en": "If all permutations of the letters of the word **`SACHIN`** are arranged in **alphabetical dictionary order**, what is the exact **rank of the word `SACHIN`**?",
+    "question_hi": "यदि शब्द **`SACHIN`** के अक्षरों से बनने वाले सभी शब्दों को **अंग्रेजी शब्दकोश (`Dictionary`) के क्रम** में व्यवस्थित किया जाए, तो शब्द **`SACHIN`** की **रैंक (`क्रम संख्या`)** क्या होगी?",
+    "options_en": [
+      "600",
+      "602",
+      "601",
+      "481"
+    ],
+    "options_hi": [
+      "600",
+      "602",
+      "601",
+      "481"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Alphabetical letters: `A, C, H, I, N, S`. Words starting before `S` (`A-, C-, H-, I-, N-`): `5 × 5! = 5 × 120 = 600`. Once `S` is fixed, remaining `ACHIN` is ALREADY in perfect alphabetical order -> the very **1st word starting with S** (`600 + 1 = 601`)!",
+    "explanation_hi": "`A, C, H, I, N` से शुरू होने वाले कुल शब्द `= 5 × 5! = 600`। फिर `S` के बाद `ACHIN` स्वयं वर्णानुक्रम में प्रथम शब्द है, अतः रैंक `= 600 + 1 = 601`।",
+    "shortcut_en": "Alphabetical letters: `A, C, H, I, N, S`. Words starting before `S` (`A-, C-, H-, I-, N-`): `5 × 5! = 5 × 120 = 600`. Once `S` is fixed, rem",
+    "shortcut_hi": "`A, C, H, I, N` से शुरू होने वाले कुल शब्द `= 5 × 5! = 600`। फिर `S` के बाद `ACHIN` स्वयं वर्णानुक्रम में प्रथम शब्द है, अतः रैंक `= 600 + 1",
+    "formula_text": "5×5! + 1 = 601",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "P&C",
+    "topic_name": "Circular Permutations & Necklace Bead Symmetry Formula",
+    "difficulty": "moderate",
+    "question_en": "Find the number of ways **`6` gentlemen and `6` ladies** can sit around a round dining table so that **no two ladies sit together** (`alternate seating`):",
+    "question_hi": "**`6` पुरुष व `6` महिलाएँ** एक गोल मेज के चारों ओर कितने तरीकों से बैठ सकते हैं ताकि **कोई भी दो महिलाएँ साथ न बैठें**?",
+    "options_en": [
+      "720 × 720 (6! × 6!)",
+      "3,628,800 (10!)",
+      "86400 (5! × 6!)",
+      "11! / 2"
+    ],
+    "options_hi": [
+      "6! × 6!",
+      "10!",
+      "86400 (5! × 6!)",
+      "11! / 2"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Seat `6` gentlemen first around a circle in `(6 - 1)! = 5! = 120` ways. Now `6` distinct gaps exist between them where `6` ladies sit in **`6! = 720`** ways -> `5! × 6! = 120 × 720 = 86,400`.",
+    "explanation_hi": "पहले `6` पुरुषों को गोल मेज पर `(6-1)! = 5! = 120` प्रकार से बिठाएं, फिर `6` खाली स्थानों में `6` महिलाओं को `6! = 720` प्रकार से => `86,400`।",
+    "shortcut_en": "Seat `6` gentlemen first around a circle in `(6 - 1)! = 5! = 120` ways. Now `6` distinct gaps exist between them where `6` ladies sit in **`",
+    "shortcut_hi": "पहले `6` पुरुषों को गोल मेज पर `(6-1)! = 5! = 120` प्रकार से बिठाएं, फिर `6` खाली स्थानों में `6` महिलाओं को `6! = 720` प्रकार से => `86,400",
+    "formula_text": "(6-1)! × 6! = 86,400",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "Probability",
+    "topic_name": "Bayes Theorem Fair vs Two-Headed Coin Selected",
+    "difficulty": "moderate",
+    "question_en": "Box I holds `3` Red & `2` Blue balls; Box II holds `2` Red & `5` Blue balls. One box is picked at random (`1/2`) and a ball drawn is **Red**. Find the probability (`Bayes' Theorem`) that it came from **Box I**:",
+    "question_hi": "बॉक्स I में `3` लाल व `2` नीली तथा बॉक्स II में `2` लाल व `5` नीली गेंदें हैं। यादृच्छिक रूप से एक बॉक्स चुनकर निकाली गई गेंद **लाल** निकली। इसके **बॉक्स I से होने की प्रायिकता** क्या है?",
+    "options_en": [
+      "21/31",
+      "3/5",
+      "10/31",
+      "21/35"
+    ],
+    "options_hi": [
+      "21/31",
+      "3/5",
+      "10/31",
+      "21/35"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Bayes formula: `P(B₁ | R) = (3/5) / (3/5 + 2/7) = (21/35) / [(21 + 10)/35] = 21 / 31`.",
+    "explanation_hi": "`P(I | R) = (3/5) / (3/5 + 2/7) = 21 / (21 + 10) = 21/31`।",
+    "shortcut_en": "Bayes formula: `P(B₁ | R) = (3/5) / (3/5 + 2/7) = (21/35) / [(21 + 10)/35] = 21 / 31`.",
+    "shortcut_hi": "`P(I | R) = (3/5) / (3/5 + 2/7) = 21 / (21 + 10) = 21/31`।",
+    "formula_text": "(3/5) / (3/5 + 2/7) = 21/31",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "Sequences & Series",
+    "topic_name": "Sum of Squares & Cubes Special Series AGP Formula",
+    "difficulty": "moderate",
+    "question_en": "Calculate the exact sum of the series **`1² + 3² + 5² + ... + 19²`** (`first 10 odd squares`):",
+    "question_hi": "श्रेणी **`1² + 3² + 5² + ... + 19²`** (`प्रथम 10 विषम संख्याओं के वर्गों`) का सटीक योग ज्ञात कीजिए:",
+    "options_en": [
+      "1,540",
+      "1330",
+      "2,870",
+      "1,140"
+    ],
+    "options_hi": [
+      "1,540",
+      "1330",
+      "2,870",
+      "1,140"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Formula for sum of squares of first `n` odd numbers: **`n(4n² - 1) / 3`**. With `n = 10`: `10 × (400 - 1) / 3 = 10 × 133 = 1,330`!",
+    "explanation_hi": "प्रथम `n` विषम संख्याओं के वर्गों का योग `= n(4n² - 1) / 3 = 10 × 399 / 3 = 1,330`।",
+    "shortcut_en": "Formula for sum of squares of first `n` odd numbers: **`n(4n² - 1) / 3`**. With `n = 10`: `10 × (400 - 1) / 3 = 10 × 133 = 1,330`!",
+    "shortcut_hi": "प्रथम `n` विषम संख्याओं के वर्गों का योग `= n(4n² - 1) / 3 = 10 × 399 / 3 = 1,330`।",
+    "formula_text": "10(400-1)/3 = 1330",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "Functions",
+    "topic_name": "One-One Injective Onto Surjective Number of Functions A->B",
+    "difficulty": "moderate",
+    "question_en": "Set `A` has `3` elements and Set `B` has `4` elements. How many **One-One (Injective) functions** exist from **`A` to `B`**?",
+    "question_hi": "यदि समुच्चय `A` में `3` अवयव व `B` में `4` अवयव हैं, तो **`A` से `B` में कुल कितने एकैकी फलन (`One-One / Injective Functions`)** परिभाषित हो सकते हैं?",
+    "options_en": [
+      "64",
+      "81",
+      "4",
+      "24"
+    ],
+    "options_hi": [
+      "64",
+      "81",
+      "4",
+      "24"
+    ],
+    "correct_option": 3,
+    "explanation_en": "For `n(A) = 3 ≤ n(B) = 4`, number of One-One functions `= ⁴P₃ = 4 × 3 × 2 = 24`. (`Total functions = 4³ = 64`; `Onto functions = 0` since codomain `4 > 3`!).",
+    "explanation_hi": "एकैकी फलन `= ⁿ⁽ᴮ⁾P_n(A) = ⁴P₃ = 4 × 3 × 2 = 24` (`कुल फलन = 4³ = 64`)।",
+    "shortcut_en": "For `n(A) = 3 ≤ n(B) = 4`, number of One-One functions `= ⁴P₃ = 4 × 3 × 2 = 24`. (`Total functions = 4³ = 64`; `Onto functions = 0` since co",
+    "shortcut_hi": "एकैकी फलन `= ⁿ⁽ᴮ⁾P_n(A) = ⁴P₃ = 4 × 3 × 2 = 24` (`कुल फलन = 4³ = 64`)।",
+    "formula_text": "4P3 = 24",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "Quadratic Equations",
+    "topic_name": "Quadratic Condition Common Root & Graph Always Positive ax^2+bx+c > 0",
+    "difficulty": "moderate",
+    "question_en": "Find the range of **`k`** for which **`x² + (k - 2)x + 4 > 0`** holds **for ALL real `x ∈ R`**:",
+    "question_hi": "**`k`** का वह अंतराल ज्ञात कीजिए जिसके लिए सभी वास्तविक `x ∈ R` हेतु **`x² + (k - 2)x + 4 > 0`** सत्य हो:",
+    "options_en": [
+      "k < -2 or k > 6",
+      "-4 < k < 4",
+      "-2 < k < 6",
+      "k > 2 only"
+    ],
+    "options_hi": [
+      "k < -2 या k > 6",
+      "-4 < k < 4",
+      "-2 < k < 6",
+      "केवल k > 2"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Upward parabola (`a = 1 > 0`) stays strictly above x-axis iff **Discriminant `D < 0`**: `(k - 2)² - 16 < 0` => `-4 < k - 2 < 4` => **`-2 < k < 6`**!",
+    "explanation_hi": "`a = 1 > 0` होने से सर्वदा धनात्मक होने की शर्त `D < 0`: `(k-2)² - 16 < 0 => -4 < k-2 < 4 => -2 < k < 6`।",
+    "shortcut_en": "Upward parabola (`a = 1 > 0`) stays strictly above x-axis iff **Discriminant `D < 0`**: `(k - 2)² - 16 < 0` => `-4 < k - 2 < 4` => **`-2 < k",
+    "shortcut_hi": "`a = 1 > 0` होने से सर्वदा धनात्मक होने की शर्त `D < 0`: `(k-2)² - 16 < 0 => -4 < k-2 < 4 => -2 < k < 6`।",
+    "formula_text": "a>0 & D<0 -> -2 < k < 6",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "Determinants",
+    "topic_name": "Area of Triangle & Matrix Equation A^2 - 5A + 6I = 0 Inverse",
+    "difficulty": "moderate",
+    "question_en": "If a square matrix `A` satisfies **`A² - 5A + 7I = O`**, express **`A⁻¹`** directly in terms of `A` and `I`:",
+    "question_hi": "यदि एक वर्ग आव्यूह `A` समीकरण **`A² - 5A + 7I = O`** को संतुष्ट करता है, तो `A` व `I` के पदों में **`A⁻¹`** क्या होगा?",
+    "options_en": [
+      "(A - 5I) / 7",
+      "(5I - A) / 7",
+      "(5I + A) / 7",
+      "7A - 5I"
+    ],
+    "options_hi": [
+      "(A - 5I) / 7",
+      "(5I - A) / 7",
+      "(5I + A) / 7",
+      "7A - 5I"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Multiply `A² - 5A + 7I = O` by `A⁻¹`: `A - 5I + 7A⁻¹ = O` => `7A⁻¹ = 5I - A` => **`A⁻¹ = (5I - A) / 7`**!",
+    "explanation_hi": "`A⁻¹` से गुणा करने पर `A - 5I + 7A⁻¹ = O => A⁻¹ = (5I - A) / 7`।",
+    "shortcut_en": "Multiply `A² - 5A + 7I = O` by `A⁻¹`: `A - 5I + 7A⁻¹ = O` => `7A⁻¹ = 5I - A` => **`A⁻¹ = (5I - A) / 7`**!",
+    "shortcut_hi": "`A⁻¹` से गुणा करने पर `A - 5I + 7A⁻¹ = O => A⁻¹ = (5I - A) / 7`।",
+    "formula_text": "Multiply by A^-1 -> (5I - A)/7",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "Trigonometric Equations",
+    "topic_name": "Number of Solutions sin 2x = cos x in [0, 2π]",
+    "difficulty": "moderate",
+    "question_en": "Find the **number of real solutions** of the equation **`sin 2x = cos x`** in the closed interval **`[0, 2π]`**:",
+    "question_hi": "बंद अंतराल **`[0, 2π]`** में समीकरण **`sin 2x = cos x`** के **कुल वास्तविक हलों की संख्या** कितनी है?",
+    "options_en": [
+      "2",
+      "3",
+      "6",
+      "4"
+    ],
+    "options_hi": [
+      "2",
+      "3",
+      "6",
+      "4"
+    ],
+    "correct_option": 3,
+    "explanation_en": "`2 sin x cos x - cos x = 0` => `cos x (2 sin x - 1) = 0`. In `[0, 2π]`: `cos x = 0` gives **`π/2, 3π/2`** (`2 solutions`); `sin x = 1/2` gives **`π/6, 5π/6`** (`2 solutions`). Total **`4` distinct solutions**!",
+    "explanation_hi": "`cos x (2 sin x - 1) = 0` से `[0, 2π]` में `cos x = 0` (`π/2, 3π/2`) तथा `sin x = 1/2` (`π/6, 5π/6`) -> कुल **`4` हल**।",
+    "shortcut_en": "`2 sin x cos x - cos x = 0` => `cos x (2 sin x - 1) = 0`. In `[0, 2π]`: `cos x = 0` gives **`π/2, 3π/2`** (`2 solutions`); `sin x = 1/2` giv",
+    "shortcut_hi": "`cos x (2 sin x - 1) = 0` से `[0, 2π]` में `cos x = 0` (`π/2, 3π/2`) तथा `sin x = 1/2` (`π/6, 5π/6`) -> कुल **`4` हल**।",
+    "formula_text": "cos x = 0 (2) + sin x = 1/2 (2) = 4",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "Binomial Theorem",
+    "topic_name": "Remainder When 5^99 Divided by 13 Using Binomial",
+    "difficulty": "moderate",
+    "question_en": "Using **Binomial expansion**, find the **remainder** when **`5⁹⁹`** is divided by **`13`**:",
+    "question_hi": "**द्विपद प्रमेय** के प्रयोग से बताइए कि **`5⁹⁹`** को **`13`** से भाग देने पर क्या **शेषफल** प्राप्त होगा?",
+    "options_en": [
+      "8",
+      "1",
+      "5",
+      "12"
+    ],
+    "options_hi": [
+      "8",
+      "1",
+      "5",
+      "12"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Group `5² = 25 = 26 - 1 ≡ -1 (mod 13)`! Write `5⁹⁹ = 5 · (5²)⁴⁹ = 5 · (26 - 1)⁴⁹ ≡ 5(-1)⁴⁹ = -5 ≡ 8 (mod 13)`!",
+    "explanation_hi": "`5² = 25 = 26 - 1 ≡ -1 (mod 13)`। `5⁹⁹ = 5 · (5²)⁴⁹ ≡ 5(-1)⁴⁹ = -5 ≡ 13 - 5 = 8 (mod 13)`।",
+    "shortcut_en": "Group `5² = 25 = 26 - 1 ≡ -1 (mod 13)`! Write `5⁹⁹ = 5 · (5²)⁴⁹ = 5 · (26 - 1)⁴⁹ ≡ 5(-1)⁴⁹ = -5 ≡ 8 (mod 13)`!",
+    "shortcut_hi": "`5² = 25 = 26 - 1 ≡ -1 (mod 13)`। `5⁹⁹ = 5 · (5²)⁴⁹ ≡ 5(-1)⁴⁹ = -5 ≡ 13 - 5 = 8 (mod 13)`।",
+    "formula_text": "5·(26-1)^49 ≡ -5 ≡ 8 mod 13",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "Complex Numbers",
+    "topic_name": "De Moivre Theorem Polar Form (-1 + i√3)^6",
+    "difficulty": "moderate",
+    "question_en": "Evaluate **`(-1 + i√3)⁶`** using **De Moivre's Theorem / Polar Form**:",
+    "question_hi": "**डी-मोइवर प्रमेय** का उपयोग करके **`(-1 + i√3)⁶`** का मान ज्ञात कीजिए:",
+    "options_en": [
+      "-64",
+      "64",
+      "64i",
+      "-64√3 i"
+    ],
+    "options_hi": [
+      "-64",
+      "64",
+      "64i",
+      "-64√3 i"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Note `(-1 + i√3) = 2 · ω` (`argument 2π/3 = 120°`)! Raising to power `6`: `(2 ω)⁶ = 2⁶ · (ω³)² = 64 × 1 = 64`!",
+    "explanation_hi": "`-1 + i√3 = 2 ω` (`जहाँ ω³ = 1`)। अतः `(2ω)⁶ = 64 ω⁶ = 64`।",
+    "shortcut_en": "Note `(-1 + i√3) = 2 · ω` (`argument 2π/3 = 120°`)! Raising to power `6`: `(2 ω)⁶ = 2⁶ · (ω³)² = 64 × 1 = 64`!",
+    "shortcut_hi": "`-1 + i√3 = 2 ω` (`जहाँ ω³ = 1`)। अतः `(2ω)⁶ = 64 ω⁶ = 64`।",
+    "formula_text": "2^6 × ω^6 = 64",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "Probability",
+    "topic_name": "Binomial Distribution Mean = 4 Variance = 8/3 Find n",
+    "difficulty": "moderate",
+    "question_en": "A Binomial random variable `X ~ B(n, p)` has **Mean `n p = 4`** and **Variance `n p q = 8 / 3`**. Find the number of trials **`n`** and success probability **`p`**:",
+    "question_hi": "एक द्विपद बंटन में **माध्य `np = 4`** और **प्रसरण `npq = 8/3`** है। परीक्षणों की संख्या **`n`** और सफलता प्रायिकता **`p`** क्या होंगी?",
+    "options_en": [
+      "n = 6, p = 2/3",
+      "n = 12, p = 2/3",
+      "n = 8, p = 1/2",
+      "n = 12, p = 1/3"
+    ],
+    "options_hi": [
+      "n = 6, p = 2/3",
+      "n = 12, p = 2/3",
+      "n = 8, p = 1/2",
+      "n = 12, p = 1/3"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Divide Variance by Mean: `q = (npq)/(np) = (8/3)/4 = 2/3`. Then `p = 1 - q = 1/3`, and `n(1/3) = 4` => **`n = 12`**!",
+    "explanation_hi": "`q = (npq)/(np) = (8/3)/4 = 2/3`, अतः `p = 1 - 2/3 = 1/3`, और `n × (1/3) = 4 => n = 12`।",
+    "shortcut_en": "Divide Variance by Mean: `q = (npq)/(np) = (8/3)/4 = 2/3`. Then `p = 1 - q = 1/3`, and `n(1/3) = 4` => **`n = 12`**!",
+    "shortcut_hi": "`q = (npq)/(np) = (8/3)/4 = 2/3`, अतः `p = 1 - 2/3 = 1/3`, और `n × (1/3) = 4 => n = 12`।",
+    "formula_text": "q=Var/Mean=2/3 -> p=1/3 -> n=12",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "P&C",
+    "topic_name": "Beggar Method Non-Negative Integral Solutions x+y+z+w = 10",
+    "difficulty": "moderate",
+    "question_en": "Find the total number of **non-negative integer solutions (`x, y, z, w ≥ 0`)** to **`x + y + z + w = 10`**:",
+    "question_hi": "समीकरण **`x + y + z + w = 10`** के **अऋणात्मक पूर्णांक हलों (`x, y, z, w ≥ 0`)** की कुल संख्या कितनी है?",
+    "options_en": [
+      "286",
+      "84",
+      "715",
+      "120"
+    ],
+    "options_hi": [
+      "286",
+      "84",
+      "715",
+      "120"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Stars-and-Bars (`Beggar's Method`) for `x₁ + ... + x_r = n` (`≥ 0`): **`^(n + r - 1) C_(r - 1)`**. Here `n = 10, r = 4`: **`¹³C₃ = (13 × 12 × 11) / 6 = 286`**!",
+    "explanation_hi": "अऋणात्मक पूर्णांक हल `= ^(n+r-1)C_(r-1) = ¹³C₃ = (13×12×11)/6 = 286`।",
+    "shortcut_en": "Stars-and-Bars (`Beggar's Method`) for `x₁ + ... + x_r = n` (`≥ 0`): **`^(n + r - 1) C_(r - 1)`**. Here `n = 10, r = 4`: **`¹³C₃ = (13 × 12 ",
+    "shortcut_hi": "अऋणात्मक पूर्णांक हल `= ^(n+r-1)C_(r-1) = ¹³C₃ = (13×12×11)/6 = 286`।",
+    "formula_text": "13C3 = 286",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "Sequences & Series",
+    "topic_name": "Inserting 5 AMs Between 8 and 26 Common Diff",
+    "difficulty": "moderate",
+    "question_en": "If **`5` Arithmetic Means (`A₁, A₂, A₃, A₄, A₅`)** are inserted between **`8`** and **`26`**, find the **`4th` Arithmetic Mean (`A₄`)**:",
+    "question_hi": "यदि **`8`** और **`26`** के बीच **`5` समांतर माध्य (`A₁, A₂, A₃, A₄, A₅`)** रखे जाएँ, तो **चौथा समांतर माध्य (`A₄`)** क्या होगा?",
+    "options_en": [
+      "17",
+      "20",
+      "23",
+      "14"
+    ],
+    "options_hi": [
+      "17",
+      "20",
+      "23",
+      "14"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Common difference `d = (b - a) / (n + 1) = (26 - 8) / (5 + 1) = 18 / 6 = 3`. Then `A₄ = a + 4d = 8 + 4(3) = 20`.",
+    "explanation_hi": "`d = (26 - 8) / (5 + 1) = 3`। अतः `A₄ = 8 + 4(3) = 20`।",
+    "shortcut_en": "Common difference `d = (b - a) / (n + 1) = (26 - 8) / (5 + 1) = 18 / 6 = 3`. Then `A₄ = a + 4d = 8 + 4(3) = 20`.",
+    "shortcut_hi": "`d = (26 - 8) / (5 + 1) = 3`। अतः `A₄ = 8 + 4(3) = 20`।",
+    "formula_text": "d = (b-a)/(n+1) = 3 -> A4 = 20",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "Mathematical Reasoning / Stats",
+    "topic_name": "Variance of First n Natural Numbers n^2 - 1 / 12",
+    "difficulty": "moderate",
+    "question_en": "Compute the **Variance (`σ²`)** of the first **`7` natural numbers (`1, 2, 3, 4, 5, 6, 7`)**:",
+    "question_hi": "प्रथम **`7` प्राकृतिक संख्याओं (`1, 2, 3, 4, 5, 6, 7`)** का **प्रसरण (`Variance: σ²`)** कितना होगा?",
+    "options_en": [
+      "2",
+      "49/12",
+      "4",
+      "16/3"
+    ],
+    "options_hi": [
+      "2",
+      "49/12",
+      "4",
+      "16/3"
+    ],
+    "correct_option": 2,
+    "explanation_en": "JEE Variance formula for `1, 2, ..., n`: **`σ² = (n² - 1) / 12`**. For `n = 7`: `(49 - 1) / 12 = 48 / 12 = 4` (`SD = 2`).",
+    "explanation_hi": "प्रथम `n` प्राकृतिक संख्याओं का प्रसरण `= (n² - 1)/12 = (49 - 1)/12 = 4`।",
+    "shortcut_en": "JEE Variance formula for `1, 2, ..., n`: **`σ² = (n² - 1) / 12`**. For `n = 7`: `(49 - 1) / 12 = 48 / 12 = 4` (`SD = 2`).",
+    "shortcut_hi": "प्रथम `n` प्राकृतिक संख्याओं का प्रसरण `= (n² - 1)/12 = (49 - 1)/12 = 4`।",
+    "formula_text": "(n² - 1)/12 = 4",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "Matrices",
+    "topic_name": "Symmetric Skew Decomposition Any Square Matrix P+Q",
+    "difficulty": "moderate",
+    "question_en": "Given `A = [[4, 6], [2, 8]]`, write `A = P + Q` where `P` is **Symmetric** and `Q` is **Skew-Symmetric**. What is the entry **`P₁₂`** AND **`Q₁₂`**?",
+    "question_hi": "यदि आव्यूह `A = [[4, 6], [2, 8]]` को एक सममित `P` और एक विषम-सममित `Q` के योग `A = P + Q` रूप में लिखा जाए, तो क्रमशः **`P₁₂`** और **`Q₁₂`** के मान क्या होंगे?",
+    "options_en": [
+      "P₁₂ = 2, Q₁₂ = 4",
+      "P₁₂ = 8, Q₁₂ = -4",
+      "P₁₂ = 4, Q₁₂ = -2",
+      "P₁₂ = 4, Q₁₂ = 2"
+    ],
+    "options_hi": [
+      "2 व 4",
+      "8 व -4",
+      "4 व -2",
+      "P₁₂ = 4, Q₁₂ = 2"
+    ],
+    "correct_option": 3,
+    "explanation_en": "`P = ½(A + Aᵀ)` => `P₁₂ = (6 + 2)/2 = 4`; `Q = ½(A - Aᵀ)` => `Q₁₂ = (6 - 2)/2 = 2`. (`Check: 4 + 2 = 6 = A₁₂!`).",
+    "explanation_hi": "`P = ½(A + Aᵀ)` => `P₁₂ = (6+2)/2 = 4`; `Q = ½(A - Aᵀ)` => `Q₁₂ = (6-2)/2 = 2`।",
+    "shortcut_en": "`P = ½(A + Aᵀ)` => `P₁₂ = (6 + 2)/2 = 4`; `Q = ½(A - Aᵀ)` => `Q₁₂ = (6 - 2)/2 = 2`. (`Check: 4 + 2 = 6 = A₁₂!`).",
+    "shortcut_hi": "`P = ½(A + Aᵀ)` => `P₁₂ = (6+2)/2 = 4`; `Q = ½(A - Aᵀ)` => `Q₁₂ = (6-2)/2 = 2`।",
+    "formula_text": "P=½(A+AT), Q=½(A-AT)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "Quadratic Equations",
+    "topic_name": "Nature of Transformed Roots 1/alpha 1/beta",
+    "difficulty": "moderate",
+    "question_en": "If `α, β` are the roots of **`2x² - 7x + 5 = 0`**, find the quadratic equation whose roots are **`1/α`** and **`1/β`**:",
+    "question_hi": "यदि **`2x² - 7x + 5 = 0`** के मूल `α, β` हों, तो **`1/α`** और **`1/β`** मूलों वाला द्विघात समीकरण कौन-सा होगा?",
+    "options_en": [
+      "5x² + 7x + 2 = 0",
+      "5x² - 7x + 2 = 0",
+      "2x² + 7x + 5 = 0",
+      "5x² - 2x + 7 = 0"
+    ],
+    "options_hi": [
+      "5x² + 7x + 2 = 0",
+      "5x² - 7x + 2 = 0",
+      "2x² + 7x + 5 = 0",
+      "5x² - 2x + 7 = 0"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Transform `x -> 1/x` directly (`swaps a and c!`): `a x² + b x + c = 0` becomes **`c x² + b x + a = 0`** => **`5x² - 7x + 2 = 0`**!",
+    "explanation_hi": "व्युत्क्रम मूलों (`1/α, 1/β`) हेतु `a` और `c` आपस में बदल जाते हैं => **`5x² - 7x + 2 = 0`**।",
+    "shortcut_en": "Transform `x -> 1/x` directly (`swaps a and c!`): `a x² + b x + c = 0` becomes **`c x² + b x + a = 0`** => **`5x² - 7x + 2 = 0`**!",
+    "shortcut_hi": "व्युत्क्रम मूलों (`1/α, 1/β`) हेतु `a` और `c` आपस में बदल जाते हैं => **`5x² - 7x + 2 = 0`**।",
+    "formula_text": "Reciprocal roots swap a and c",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "Relations & Functions",
+    "topic_name": "Period of Periodic Function |sin x| + |cos x|",
+    "difficulty": "moderate",
+    "question_en": "What is the **fundamental period** of the real-valued function **`f(x) = |sin x| + |cos x|`**?",
+    "question_hi": "वास्तविक फलन **`f(x) = |sin x| + |cos x|`** का **आवर्तनांक (`Fundamental Period`)** क्या होगा?",
+    "options_en": [
+      "π / 2",
+      "2π",
+      "π",
+      "π / 4"
+    ],
+    "options_hi": [
+      "π / 2",
+      "2π",
+      "π",
+      "π / 4"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Both `|sin x|` and `|cos x|` have individual period `π`. Because replacing `x -> x + π/2` swaps `|sin(x + π/2)| = |cos x|` and `|cos(x + π/2)| = |sin x|` symmetrically leaving the sum identical, the period halves to **`π / 2`**!",
+    "explanation_hi": "`f(x + π/2) = |cos x| + |sin x| = f(x)` होने से इसका मूल आवर्तनांक **`π / 2`** होता है।",
+    "shortcut_en": "Both `|sin x|` and `|cos x|` have individual period `π`. Because replacing `x -> x + π/2` swaps `|sin(x + π/2)| = |cos x|` and `|cos(x + π/2",
+    "shortcut_hi": "`f(x + π/2) = |cos x| + |sin x| = f(x)` होने से इसका मूल आवर्तनांक **`π / 2`** होता है।",
+    "formula_text": "f(x+π/2) = f(x)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "Inverse Trig",
+    "topic_name": "Simplifying tan^-1(1/2) + tan^-1(1/3) = π/4 JEE",
+    "difficulty": "moderate",
+    "question_en": "Evaluate **`tan⁻¹(1/2) + tan⁻¹(1/3)`**:",
+    "question_hi": "**`tan⁻¹(1/2) + tan⁻¹(1/3)`** का सटीक मान ज्ञात कीजिए:",
+    "options_en": [
+      "π / 2",
+      "π / 3",
+      "tan⁻¹(5/6)",
+      "π / 4"
+    ],
+    "options_hi": [
+      "π / 2",
+      "π / 3",
+      "tan⁻¹(5/6)",
+      "π / 4"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Since `(1/2)(1/3) = 1/6 < 1`, apply `tan⁻¹(x) + tan⁻¹(y) = tan⁻¹[(x+y)/(1-xy)] = tan⁻¹[(5/6)/(5/6)] = tan⁻¹(1) = π/4`!",
+    "explanation_hi": "`xy = 1/6 < 1`, अतः `tan⁻¹[(1/2 + 1/3)/(1 - 1/6)] = tan⁻¹(1) = π/4`।",
+    "shortcut_en": "Since `(1/2)(1/3) = 1/6 < 1`, apply `tan⁻¹(x) + tan⁻¹(y) = tan⁻¹[(x+y)/(1-xy)] = tan⁻¹[(5/6)/(5/6)] = tan⁻¹(1) = π/4`!",
+    "shortcut_hi": "`xy = 1/6 < 1`, अतः `tan⁻¹[(1/2 + 1/3)/(1 - 1/6)] = tan⁻¹(1) = π/4`।",
+    "formula_text": "tan^-1(1) = π/4",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "Matrices",
+    "topic_name": "Matrix Power A = [[1, 1], [0, 1]] A^n Formula",
+    "difficulty": "moderate",
+    "question_en": "If `A = [[1, 2], [0, 1]]`, find **`A⁵⁰`** (`50th` power of matrix `A`):",
+    "question_hi": "यदि आव्यूह **`A = [[1, 2], [0, 1]]`** हो, तो **`A⁵⁰`** क्या होगा?",
+    "options_en": [
+      "[[1, 2⁵⁰], [0, 1]]",
+      "[[50, 100], [0, 50]]",
+      "[[1, 100], [0, 1]]",
+      "[[1, 50], [0, 1]]"
+    ],
+    "options_hi": [
+      "[[1, 2⁵⁰], [0, 1]]",
+      "[[50, 100], [0, 50]]",
+      "[[1, 100], [0, 1]]",
+      "[[1, 50], [0, 1]]"
+    ],
+    "correct_option": 2,
+    "explanation_en": "For upper-triangular unipotent `[[1, k], [0, 1]]`, induction gives `Aⁿ = [[1, n·k], [0, 1]]`. With `n = 50, k = 2`: **`[[1, 100], [0, 1]]`**!",
+    "explanation_hi": "`[[1, k], [0, 1]]ⁿ = [[1, nk], [0, 1]]` => `[[1, 50×2], [0, 1]] = [[1, 100], [0, 1]]`।",
+    "shortcut_en": "For upper-triangular unipotent `[[1, k], [0, 1]]`, induction gives `Aⁿ = [[1, n·k], [0, 1]]`. With `n = 50, k = 2`: **`[[1, 100], [0, 1]]`**",
+    "shortcut_hi": "`[[1, k], [0, 1]]ⁿ = [[1, nk], [0, 1]]` => `[[1, 50×2], [0, 1]] = [[1, 100], [0, 1]]`।",
+    "formula_text": "[[1, k],[0,1]]^n = [[1, nk],[0,1]]",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "Determinants",
+    "topic_name": "System Non-Trivial Solution Homogeneous Det = 0",
+    "difficulty": "moderate",
+    "question_en": "For what value of **`k`** does the **homogeneous system** `x + 2y + z = 0`, `2x + ky + z = 0`, `x - y + 2z = 0` possess a **NON-TRIVIAL (`non-zero`) solution**?",
+    "question_hi": "**`k`** के किस मान के लिए समघात समीकरण निकाय `x + 2y + z = 0`, `2x + ky + z = 0`, `x - y + 2z = 0` का एक **अशून्य (`Non-Trivial`) हल** होगा?",
+    "options_en": [
+      "7",
+      "1",
+      "-5",
+      "5"
+    ],
+    "options_hi": [
+      "7",
+      "1",
+      "-5",
+      "5"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Non-trivial solution requires `det(A) = 0`: `1(2k + 1) - 2(4 - 1) + 1(-2 - k) = 2k + 1 - 6 - 2 - k = k - 7 = 0` => **`k = 7`**.",
+    "explanation_hi": "अशून्य हल हेतु `det(A) = 0 => (2k + 1) - 6 + (-2 - k) = k - 7 = 0 => k = 7`।",
+    "shortcut_en": "Non-trivial solution requires `det(A) = 0`: `1(2k + 1) - 2(4 - 1) + 1(-2 - k) = 2k + 1 - 6 - 2 - k = k - 7 = 0` => **`k = 7`**.",
+    "shortcut_hi": "अशून्य हल हेतु `det(A) = 0 => (2k + 1) - 6 + (-2 - k) = k - 7 = 0 => k = 7`।",
+    "formula_text": "det(A) = k - 7 = 0 -> k = 7",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "Binomial Theorem",
+    "topic_name": "Greatest Coefficient Middle Term in (1 + x)^10",
+    "difficulty": "moderate",
+    "question_en": "Find the **middle term** coefficient in the expansion of **`(1 + x)¹⁰`** (`or numeric coefficient of x⁵`):",
+    "question_hi": "द्विपद प्रसार **`(1 + x)¹⁰`** के **मध्य पद (`Middle Term`) का गुणांक** ज्ञात कीजिए:",
+    "options_en": [
+      "210",
+      "252",
+      "120",
+      "256"
+    ],
+    "options_hi": [
+      "210",
+      "252",
+      "120",
+      "256"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Even power `n = 10` has a single middle term `(10/2 + 1) = 6th term` (`r = 5`). Coefficient `= ¹⁰C₅ = 252`.",
+    "explanation_hi": "सम घात `n = 10` के लिए मध्य पद `(10/2 + 1) = 6वाँ` (`r = 5`) है। गुणांक `= ¹⁰C₅ = 252`।",
+    "shortcut_en": "Even power `n = 10` has a single middle term `(10/2 + 1) = 6th term` (`r = 5`). Coefficient `= ¹⁰C₅ = 252`.",
+    "shortcut_hi": "सम घात `n = 10` के लिए मध्य पद `(10/2 + 1) = 6वाँ` (`r = 5`) है। गुणांक `= ¹⁰C₅ = 252`।",
+    "formula_text": "10C5 = 252",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "Complex Numbers",
+    "topic_name": "Square Root of Complex Number 7 + 24i Modulus Method",
+    "difficulty": "moderate",
+    "question_en": "Find the principal **square roots** `±(a + bi)` of **`7 + 24i`**:",
+    "question_hi": "सम्मिश्र संख्या **`7 + 24i`** का **वर्गमूल (`Square Root`)** ज्ञात कीजिए:",
+    "options_en": [
+      "±(3 + 4i)",
+      "±(4 + 3i)",
+      "±(5 + 2i)",
+      "±(4 - 3i)"
+    ],
+    "options_hi": [
+      "±(3 + 4i)",
+      "±(4 + 3i)",
+      "±(5 + 2i)",
+      "±(4 - 3i)"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Compare `(a + bi)² = (a² - b²) + 2abi = 7 + 24i`. Thus `2ab = 24` (`ab = 12`) and `a² - b² = 7` -> **`a = 4, b = 3`** (`16 - 9 = 7`).",
+    "explanation_hi": "`(4 + 3i)² = 16 - 9 + 24i = 7 + 24i`, अतः वर्गमूल **`±(4 + 3i)`** होगा।",
+    "shortcut_en": "Compare `(a + bi)² = (a² - b²) + 2abi = 7 + 24i`. Thus `2ab = 24` (`ab = 12`) and `a² - b² = 7` -> **`a = 4, b = 3`** (`16 - 9 = 7`).",
+    "shortcut_hi": "`(4 + 3i)² = 16 - 9 + 24i = 7 + 24i`, अतः वर्गमूल **`±(4 + 3i)`** होगा।",
+    "formula_text": "a²-b²=7, 2ab=24 -> ±(4+3i)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "P&C",
+    "topic_name": "Derangement Formula 4 Letters Wrong Envelopes D4 = 9",
+    "difficulty": "hard",
+    "question_en": "In how many ways can **`5` distinct letters** be placed into **`5` addressed envelopes** such that **NO letter goes into its own correct envelope (`Derangement D₅`)**?",
+    "question_hi": "**`5` अलग-अलग पत्रों** को **`5` पते लिखे लिफाफों** में कितने तरीकों से डाला जा सकता है ताकि **कोई भी पत्र अपने सही लिफाफे में न जाए (`Derangement D₅`)**?",
+    "options_en": [
+      "45",
+      "40",
+      "9",
+      "44"
+    ],
+    "options_hi": [
+      "45",
+      "40",
+      "9",
+      "44"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Derangement formula: `D_n = n! [1 - 1/1! + 1/2! - 1/3! + 1/4! - 1/5!]`. `D₂=1, D₃=2, D₄=9`, **`D₅ = 120(1/2 - 1/6 + 1/24 - 1/120) = 60 - 20 + 5 - 1 = 44`**!",
+    "explanation_hi": "`D₅ = 5!(1/2! - 1/3! + 1/4! - 1/5!) = 60 - 20 + 5 - 1 = 44`।",
+    "shortcut_en": "Derangement formula: `D_n = n! [1 - 1/1! + 1/2! - 1/3! + 1/4! - 1/5!]`. `D₂=1, D₃=2, D₄=9`, **`D₅ = 120(1/2 - 1/6 + 1/24 - 1/120) = 60 - 20 ",
+    "shortcut_hi": "`D₅ = 5!(1/2! - 1/3! + 1/4! - 1/5!) = 60 - 20 + 5 - 1 = 44`।",
+    "formula_text": "D5 = 44 (D4 = 9)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "Probability",
+    "topic_name": "Sum of Geometric Infinite Coin Toss Winning Probability",
+    "difficulty": "hard",
+    "question_en": "`A` and `B` alternately toss a fair coin starting with **`A`**. The first person to obtain **Heads** wins the game. What is the **probability that `A` wins**?",
+    "question_hi": "`A` और `B` बारी-बारी से एक निष्पक्ष सिक्का उछालते हैं (`शुरुआत A करता है`)। जो पहले **चित (`Head`)** प्राप्त करे वह जीतता है। **`A` के जीतने की प्रायिकता** क्या होगी?",
+    "options_en": [
+      "2/3",
+      "1/2",
+      "3/4",
+      "3/5"
+    ],
+    "options_hi": [
+      "2/3",
+      "1/2",
+      "3/4",
+      "3/5"
+    ],
+    "correct_option": 0,
+    "explanation_en": "`P(A wins) = P(H) + P(TTH) + P(TTTTH) + ... = (1/2) + (1/2)³ + (1/2)⁵ + ...` (`infinite GP with a = 1/2, r = 1/4`) `= (1/2) / (1 - 1/4) = (1/2)/(3/4) = 2/3`!",
+    "explanation_hi": "`A` के जीतने की अनंत गुणोत्तर श्रेणी: `(1/2) + (1/2)³ + (1/2)⁵ + ... = (1/2)/(1 - 1/4) = 2/3`।",
+    "shortcut_en": "`P(A wins) = P(H) + P(TTH) + P(TTTTH) + ... = (1/2) + (1/2)³ + (1/2)⁵ + ...` (`infinite GP with a = 1/2, r = 1/4`) `= (1/2) / (1 - 1/4) = (1",
+    "shortcut_hi": "`A` के जीतने की अनंत गुणोत्तर श्रेणी: `(1/2) + (1/2)³ + (1/2)⁵ + ... = (1/2)/(1 - 1/4) = 2/3`।",
+    "formula_text": "(1/2)/(1 - 1/4) = 2/3",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "Determinants",
+    "topic_name": "Property Symmetric Determinant Vandermonde (b-a)(c-a)(c-b)",
+    "difficulty": "hard",
+    "question_en": "Evaluate the **Vandermonde Determinant** `Δ = det([[1, 1, 1], [a, b, c], [a², b², c²]])` when **`a = 2, b = 5, c = 9`**:",
+    "question_hi": "जब **`a = 2, b = 5, c = 9`** हो, तो सारणिक **`Δ = det([[1, 1, 1], [a, b, c], [a², b², c²]])`** का मान ज्ञात कीजिए:",
+    "options_en": [
+      "42",
+      "126",
+      "84",
+      "56"
+    ],
+    "options_hi": [
+      "42",
+      "126",
+      "84",
+      "56"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Standard Vandermonde factorization: **`Δ = (b - a)(c - b)(c - a)`**. Plugging `(2, 5, 9)`: **`(5 - 2)(9 - 5)(9 - 2) = 3 × 4 × 7 = 84`**!",
+    "explanation_hi": "मानक सूत्र: `Δ = (b - a)(c - b)(c - a) = (5 - 2)(9 - 5)(9 - 2) = 3 × 4 × 7 = 84`।",
+    "shortcut_en": "Standard Vandermonde factorization: **`Δ = (b - a)(c - b)(c - a)`**. Plugging `(2, 5, 9)`: **`(5 - 2)(9 - 5)(9 - 2) = 3 × 4 × 7 = 84`**!",
+    "shortcut_hi": "मानक सूत्र: `Δ = (b - a)(c - b)(c - a) = (5 - 2)(9 - 5)(9 - 2) = 3 × 4 × 7 = 84`।",
+    "formula_text": "(b-a)(c-b)(c-a) = 84",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "Complex Numbers",
+    "topic_name": "Cube Roots Property Sum of Powers ω^2025 + ω^2026 + ω^2027",
+    "difficulty": "hard",
+    "question_en": "If `z + (1/z) = 1`, compute the exact value of **`z²⁰²⁵ + (1 / z²⁰²⁵)`**:",
+    "question_hi": "यदि **`z + (1/z) = 1`** हो, तो **`z²⁰²⁵ + (1 / z²⁰²⁵)`** का मान ज्ञात कीजिए:",
+    "options_en": [
+      "2",
+      "-2",
+      "1",
+      "0"
+    ],
+    "options_hi": [
+      "2",
+      "-2",
+      "1",
+      "0"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Solve `z² - z + 1 = 0`: roots are **`z = -ω` or `-ω²` (`where z³ = -1`, `z⁶ = +1`)**! Since `2025 = 3 × 675` (`odd multiple of 3!`): `z²⁰²⁵ = (z³)⁶⁷⁵ = (-1)⁶⁷⁵ = -1`. Hence `(-1) + 1/(-1) = -2`!",
+    "explanation_hi": "`z² - z + 1 = 0` के मूल `-ω, -ω²` हैं जहाँ `z³ = -1`। `2025 = 3 × 675` (विषम गुणज), अतः `z²⁰²⁵ = -1` और `-1 + (-1) = -2`।",
+    "shortcut_en": "Solve `z² - z + 1 = 0`: roots are **`z = -ω` or `-ω²` (`where z³ = -1`, `z⁶ = +1`)**! Since `2025 = 3 × 675` (`odd multiple of 3!`): `z²⁰²⁵ ",
+    "shortcut_hi": "`z² - z + 1 = 0` के मूल `-ω, -ω²` हैं जहाँ `z³ = -1`। `2025 = 3 × 675` (विषम गुणज), अतः `z²⁰²⁵ = -1` और `-1 + (-1) = -2`।",
+    "formula_text": "z^3 = -1 -> z^2025 = -1 -> -2",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "Quadratic Equations",
+    "topic_name": "Newton Formula S_n Recurrence Relation alpha^n + beta^n",
+    "difficulty": "hard",
+    "question_en": "If `α` and `β` are the roots of **`x² - 6x - 2 = 0`**, and `a_n = αⁿ - βⁿ` (`n ≥ 1`), compute **`(a₁₀ - 2 a₈) / (2 a₉)`** (`Newton's Sums recurrence`):",
+    "question_hi": "यदि **`x² - 6x - 2 = 0`** के मूल `α, β` हैं और `a_n = αⁿ - βⁿ` है, तो **`(a₁₀ - 2a₈) / (2a₉)`** का मान क्या होगा?",
+    "options_en": [
+      "6",
+      "2",
+      "3",
+      "4"
+    ],
+    "options_hi": [
+      "6",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Both `α` & `β` satisfy `x² - 2 = 6x` => multiply by `x⁸`: `x¹⁰ - 2x⁸ = 6x⁹`. Subtracting β from α directly yields **`a₁₀ - 2a₈ = 6a₉`**, so **`(a₁₀ - 2a₈)/(2a₉) = 6 / 2 = 3`**!",
+    "explanation_hi": "समीकरण से `α¹⁰ - 2α⁸ = 6α⁹` व `β¹⁰ - 2β⁸ = 6β⁹`, घटाने पर `a₁₀ - 2a₈ = 6a₉`, अतः `(6a₉)/(2a₉) = 3`।",
+    "shortcut_en": "Both `α` & `β` satisfy `x² - 2 = 6x` => multiply by `x⁸`: `x¹⁰ - 2x⁸ = 6x⁹`. Subtracting β from α directly yields **`a₁₀ - 2a₈ = 6a₉`**, so ",
+    "shortcut_hi": "समीकरण से `α¹⁰ - 2α⁸ = 6α⁹` व `β¹⁰ - 2β⁸ = 6β⁹`, घटाने पर `a₁₀ - 2a₈ = 6a₉`, अतः `(6a₉)/(2a₉) = 3`।",
+    "formula_text": "a10 - 2a8 = 6a9 -> 6/2 = 3",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "Binomial Theorem",
+    "topic_name": "Sum of Series n·C(n,r) Derivative Trick 1·C1 + 2·C2 + ...",
+    "difficulty": "hard",
+    "question_en": "Find the exact sum **`1·⁸C₁ + 2·⁸C₂ + 3·⁸C₃ + ... + 8·⁸C₈`**:",
+    "question_hi": "श्रेणी **`1·⁸C₁ + 2·⁸C₂ + 3·⁸C₃ + ... + 8·⁸C₈`** का योग ज्ञात कीजिए:",
+    "options_en": [
+      "1024",
+      "256",
+      "2,048",
+      "512"
+    ],
+    "options_hi": [
+      "1024",
+      "256",
+      "2,048",
+      "512"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Differentiate `(1 + x)ⁿ = Σ ⁿC_r x^r` and set `x = 1`: **`Σ r · ⁿC_r = n · 2^(n - 1)`**. For `n = 8`: **`8 × 2⁷ = 8 × 128 = 1,024`**!",
+    "explanation_hi": "`Σ r · ⁿC_r = n · 2^(n-1) = 8 × 2⁷ = 8 × 128 = 1,024`।",
+    "shortcut_en": "Differentiate `(1 + x)ⁿ = Σ ⁿC_r x^r` and set `x = 1`: **`Σ r · ⁿC_r = n · 2^(n - 1)`**. For `n = 8`: **`8 × 2⁷ = 8 × 128 = 1,024`**!",
+    "shortcut_hi": "`Σ r · ⁿC_r = n · 2^(n-1) = 8 × 2⁷ = 8 × 128 = 1,024`।",
+    "formula_text": "n · 2^(n-1) = 1024",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "Sequences & Series",
+    "topic_name": "Telescoping Partial Fractions Sum 1/(1·2) + 1/(2·3) + ... + 1/(99·100)",
+    "difficulty": "hard",
+    "question_en": "Evaluate the telescoping series **`1/(1·4) + 1/(4·7) + 1/(7·10) + ... + 1/(97·100)`**:",
+    "question_hi": "श्रेणी **`1/(1·4) + 1/(4·7) + 1/(7·10) + ... + 1/(97·100)`** का सटीक मान ज्ञात कीजिए:",
+    "options_en": [
+      "99/100",
+      "33/97",
+      "1/3",
+      "33/100"
+    ],
+    "options_hi": [
+      "99/100",
+      "33/97",
+      "1/3",
+      "33/100"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Each gap `= 3`, so factor `(1/3)[(1 - 1/4) + (1/4 - 1/7) + ... + (1/97 - 1/100)] = (1/3)(1 - 1/100) = (1/3)(99/100) = 33/100`!",
+    "explanation_hi": "प्रत्येक हर का अंतर `3` है, अतः `(1/3)[1 - 1/100] = (1/3)(99/100) = 33/100`।",
+    "shortcut_en": "Each gap `= 3`, so factor `(1/3)[(1 - 1/4) + (1/4 - 1/7) + ... + (1/97 - 1/100)] = (1/3)(1 - 1/100) = (1/3)(99/100) = 33/100`!",
+    "shortcut_hi": "प्रत्येक हर का अंतर `3` है, अतः `(1/3)[1 - 1/100] = (1/3)(99/100) = 33/100`।",
+    "formula_text": "(1/3)(1 - 1/100) = 33/100",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "P&C",
+    "topic_name": "Number of Triangles From Points with Collinear Exception",
+    "difficulty": "hard",
+    "question_en": "There are **`12` points** in a plane, out of which **`5` points are collinear** (`no other three are collinear`). How many **distinct TRIANGLES** can be formed using these `12` points as vertices?",
+    "question_hi": "एक समतल में **`12` बिंदु** हैं जिनमें से **`5` बिंदु संरेख (`Collinear`)** हैं। इन बिंदुओं से **कुल कितने त्रिभुज (`Triangles`)** बनाए जा सकते हैं?",
+    "options_en": [
+      "220",
+      "200",
+      "210",
+      "215"
+    ],
+    "options_hi": [
+      "220",
+      "200",
+      "210",
+      "215"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Triangles `= ¹²C₃ - ⁵C₃ = 220 - 10 = 210` (`Notice: for straight lines you ADD +1, whereas for triangles you do NOT add +1!`).",
+    "explanation_hi": "त्रिभुजों की संख्या `= ¹²C₃ - ⁵C₃ = 220 - 10 = 210`।",
+    "shortcut_en": "Triangles `= ¹²C₃ - ⁵C₃ = 220 - 10 = 210` (`Notice: for straight lines you ADD +1, whereas for triangles you do NOT add +1!`).",
+    "shortcut_hi": "त्रिभुजों की संख्या `= ¹²C₃ - ⁵C₃ = 220 - 10 = 210`।",
+    "formula_text": "12C3 - 5C3 = 210",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "Matrices",
+    "topic_name": "Cayley Hamilton & Trace Determinant Eigenvalues Sum",
+    "difficulty": "hard",
+    "question_en": "For ANY `2 × 2` matrix `A = [[4, 3], [2, 5]]`, what is the value of **`det(A² - 9A)`** (`hint: Trace = 9, det(A) = 14`, Cayley–Hamilton `A² - (tr A)A + (det A)I = O`)?",
+    "question_hi": "आव्यूह **`A = [[4, 3], [2, 5]]`** के लिए **`det(A² - 9A)`** का मान ज्ञात कीजिए (`संकेत: केली-हैमिल्टन प्रमेय`)?",
+    "options_en": [
+      "196",
+      "14",
+      "-196",
+      "81"
+    ],
+    "options_hi": [
+      "196",
+      "14",
+      "-196",
+      "81"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Trace `tr(A) = 4 + 5 = 9` and `det(A) = 20 - 6 = 14`. By Cayley–Hamilton theorem, `A² - 9A + 14I = O` => `A² - 9A = -14I` (`for 2×2`!). Therefore `det(-14I₂) = (-14)² = +196`!",
+    "explanation_hi": "`tr(A) = 9`, `|A| = 14`। केली-हैमिल्टन प्रमेय से `A² - 9A = -14I`। अतः `det(-14I₂) = (-14)² = 196`।",
+    "shortcut_en": "Trace `tr(A) = 4 + 5 = 9` and `det(A) = 20 - 6 = 14`. By Cayley–Hamilton theorem, `A² - 9A + 14I = O` => `A² - 9A = -14I` (`for 2×2`!). Ther",
+    "shortcut_hi": "`tr(A) = 9`, `|A| = 14`। केली-हैमिल्टन प्रमेय से `A² - 9A = -14I`। अतः `det(-14I₂) = (-14)² = 196`।",
+    "formula_text": "det(-14 I2) = (-14)^2 = 196",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Mathematics",
+    "subject_name": "Algebra, Matrices, Binomial & Probability",
+    "chapter_name": "Probability",
+    "topic_name": "Total Probability Independent Solving A B C Problem Solved",
+    "difficulty": "hard",
+    "question_en": "A math problem is given to three students `A, B, C` whose independent probabilities of solving it are **`1/2`, `1/3`, and `1/4`** respectively. What is the probability that the problem **IS solved** (`by at least one student`)?",
+    "question_hi": "एक गणित प्रश्न तीन छात्रों `A, B, C` को दिया जाता है जिनके हल करने की स्वतंत्र प्रायिकताएँ क्रमशः **`1/2`, `1/3`, और `1/4`** हैं। प्रश्न के **हल हो जाने (`कम से कम एक द्वारा`)** की प्रायिकता क्या होगी?",
+    "options_en": [
+      "1/4",
+      "1/24",
+      "23/24",
+      "3/4"
+    ],
+    "options_hi": [
+      "1/4",
+      "1/24",
+      "23/24",
+      "3/4"
+    ],
+    "correct_option": 3,
+    "explanation_en": "`P(none solves) = (1 - 1/2)(1 - 1/3)(1 - 1/4) = (1/2)(2/3)(3/4) = 1/4`. Therefore `P(solved) = 1 - 1/4 = 3/4`!",
+    "explanation_hi": "कोई न हल कर पाए `= (1/2)(2/3)(3/4) = 1/4`। अतः हल होने की प्रायिकता `= 1 - 1/4 = 3/4`।",
+    "shortcut_en": "`P(none solves) = (1 - 1/2)(1 - 1/3)(1 - 1/4) = (1/2)(2/3)(3/4) = 1/4`. Therefore `P(solved) = 1 - 1/4 = 3/4`!",
+    "shortcut_hi": "कोई न हल कर पाए `= (1/2)(2/3)(3/4) = 1/4`। अतः हल होने की प्रायिकता `= 1 - 1/4 = 3/4`।",
+    "formula_text": "1 - (1/2)(2/3)(3/4) = 3/4",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  }
+]

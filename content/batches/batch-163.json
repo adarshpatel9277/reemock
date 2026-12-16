@@ -1,0 +1,1652 @@
+[
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Cell Biology",
+    "topic_name": "Prokaryotic vs Eukaryotic 70S vs 80S Ribosomes Mesosomes",
+    "difficulty": "easy",
+    "question_en": "Which structural features strictly distinguish a **Prokaryotic cell (`Bacteria`)** from a **Eukaryotic plant/animal cell** (`NCERT Class XI`)?",
+    "question_hi": "**प्रोकैरियोटिक कोशिका (`जीवाणु`)** को **यूकैरियोटिक कोशिका** से अलग करने वाली सटीक संरचनात्मक विशेषता कौन-सी है?",
+    "options_en": [
+      "**70S ribosomes (`50S + 30S`)**, **absence of membrane-bound organelles & nuclear envelope** (`naked circular DNA + plasmids`), and **Mesosomes** (`plasma membrane infoldings`)",
+      "80S ribosomes inside bacterial cytoplasm with mitotic spindle fibres",
+      "True double-membrane mitochondria inside E. coli",
+      "Cellulosic nuclear membrane surrounding histones in bacteria"
+    ],
+    "options_hi": [
+      "**70S राइबोसोम (`50S + 30S`)**, **झिल्ली-बद्ध अंगकों व केंद्रक झिल्ली का अभाव**, तथा **मीज़ोसोम (`Mesosomes`)**",
+      "जीवाणु में 80S राइबोसोम",
+      "E. coli में माइटोकॉन्ड्रिया",
+      "हिस्टोन युक्त केंद्रक झिल्ली"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Important NEET detail: Mitochondria & Chloroplasts inside Eukaryotes ALSO possess **70S ribosomes** and circular DNA (`Endosymbiotic theory`), while cytoplasm has **80S (`60S + 40S`)**!",
+    "explanation_hi": "प्रोकैरियोट में झिल्लीबद्ध कोशिकांग व केंद्रक झिल्ली नहीं होती तथा 70S राइबोसोम और मीज़ोसोम (कोशिका भित्ति निर्माण व श्वसन में सहायक) पाए जाते हैं।",
+    "shortcut_en": "Important NEET detail: Mitochondria & Chloroplasts inside Eukaryotes ALSO possess **70S ribosomes** and circular DNA (`Endosymbiotic theory`",
+    "shortcut_hi": "प्रोकैरियोट में झिल्लीबद्ध कोशिकांग व केंद्रक झिल्ली नहीं होती तथा 70S राइबोसोम और मीज़ोसोम (कोशिका भित्ति निर्माण व श्वसन में सहायक) पाए जा",
+    "formula_text": "Prokaryote = 70S + Mesosome + No nuclear membrane",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Cell Cycle",
+    "topic_name": "S Phase DNA Replication Histone Synthesis Centriole Doubling",
+    "difficulty": "easy",
+    "question_en": "During **Interphase** of the Eukaryotic Cell Cycle, in which exact phase does **DNA content double (`2C -> 4C`)** while the **chromosome number (`2n`) remains unchanged**, alongside centriole duplication in animal cells?",
+    "question_hi": "यूकैरियोटिक कोशिका चक्र के **अंतरावस्था (`Interphase`)** के किस चरण में **DNA की मात्रा दोगुनी (`2C -> 4C`)** व जंतु कोशिका में तारककाय विभाजन होता है, जबकि **गुणसूत्र संख्या (`2n`) समान** रहती है?",
+    "options_en": [
+      "G1 Phase (`Gap 1` before DNA replication)",
+      "G2 Phase (`Tubulin protein prep before mitosis`)",
+      "M Phase (`Cytokinesis`)",
+      "**S Phase (`Synthesis Phase`)**"
+    ],
+    "options_hi": [
+      "G1 प्रावस्था",
+      "G2 प्रावस्था",
+      "M प्रावस्था",
+      "**S प्रावस्था (`संश्लेषण अवस्था / Synthesis Phase`)**"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Classic NEET trap: DNA quantity doubles (`2C -> 4C`) in **S phase**, BUT chromosome count (`number of centromeres = 2n`) does **NOT** double (`remains 2n`!). Tubulin synthesis occurs in **`G₂`**, and quiescent non-dividing heart/neuron cells pause in **`G₀`**!",
+    "explanation_hi": "`S` चरण में DNA `2C -> 4C` दोगुना हो जाता है पर गुणसूत्र संख्या (`2n`) नहीं बढ़ती; `G₂` में ट्यूबुलिन प्रोटीन संश्लेषण तथा `G₀` शांत अवस्था (हृदय कोशिकाएँ) होती है।",
+    "shortcut_en": "Classic NEET trap: DNA quantity doubles (`2C -> 4C`) in **S phase**, BUT chromosome count (`number of centromeres = 2n`) does **NOT** double",
+    "shortcut_hi": "`S` चरण में DNA `2C -> 4C` दोगुना हो जाता है पर गुणसूत्र संख्या (`2n`) नहीं बढ़ती; `G₂` में ट्यूबुलिन प्रोटीन संश्लेषण तथा `G₀` शांत अवस्था ",
+    "formula_text": "S Phase: DNA 2C->4C, Chromosomes stay 2n",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Biomolecules",
+    "topic_name": "DNA vs RNA Bases Chargaff Rule Peptide Phosphodiester Bonds",
+    "difficulty": "easy",
+    "question_en": "Identify the **chemical bond** linking adjacent **nucleotides in DNA**, adjacent **amino acids in proteins**, and adjacent **monosaccharides in polysaccharides** respectively (`NCERT Biomolecules`):",
+    "question_hi": "क्रमशः **DNA में न्यूक्लियोटाइडों**, **प्रोटीन में अमीनो अम्लों**, और **पॉलिसैकेराइड में मोनोसैकेराइडों** को जोड़ने वाले रासायनिक बंध कौन-से हैं?",
+    "options_en": [
+      "**Phosphodiester bond (`3'-5'`)**, **Peptide bond (`-CO-NH-`)**, and **Glycosidic bond**",
+      "Peptide, Ester, Hydrogen bond",
+      "Glycosidic, Phosphodiester, Disulphide",
+      "Ionic, Metallic, Van der Waals"
+    ],
+    "options_hi": [
+      "**फॉस्फोडाइएस्टर बंध** (`DNA`), **पेप्टाइड बंध** (`प्रोटीन`), व **ग्लाइकोसिडिक बंध** (`पॉलिसैकेराइड`)",
+      "पेप्टाइड, एस्टर, हाइड्रोजन",
+      "ग्लाइकोसिडिक, फॉस्फोडाइएस्टर",
+      "आयनिक, धात्विक"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Remember **Chargaff's Rule (`dsDNA` only!)**: `[A] = [T]` (`2 H-bonds`), `[G] = [C]` (`3 H-bonds`), so `(A + G) / (T + C) = 1` (`Purines = Pyrimidines`). Uracil replaces Thymine in RNA!",
+    "explanation_hi": "DNA = फॉस्फोडाइएस्टर बंध; प्रोटीन = पेप्टाइड बंध; कार्बोहाइड्रेट = ग्लाइकोसिडिक बंध। dsDNA में `A=T` (2 H-बंध) व `G≡C` (3 H-बंध) — चारगाफ नियम।",
+    "shortcut_en": "Remember **Chargaff's Rule (`dsDNA` only!)**: `[A] = [T]` (`2 H-bonds`), `[G] = [C]` (`3 H-bonds`), so `(A + G) / (T + C) = 1` (`Purines = P",
+    "shortcut_hi": "DNA = फॉस्फोडाइएस्टर बंध; प्रोटीन = पेप्टाइड बंध; कार्बोहाइड्रेट = ग्लाइकोसिडिक बंध। dsDNA में `A=T` (2 H-बंध) व `G≡C` (3 H-बंध) — चारगाफ नि",
+    "formula_text": "DNA=Phosphodiester | Protein=Peptide | Carb=Glycosidic",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Plant Physiology",
+    "topic_name": "Transpiration Pull Cohesion-Tension Theory Stomata Potassium",
+    "difficulty": "easy",
+    "question_en": "What is the widely accepted mechanism explaining **ascent of sap (`water climbing up >100 m tall Sequoia/Eucalyptus trees`)** (`Dixon & Joly`), and which **mineral ion** drives **stomatal opening & closing**?",
+    "question_hi": "**ऊँचे वृक्षों में रसारोहण (`Ascent of Sap`)** का सर्वाधिक मान्य सिद्धांत क्या है, और **रंध्रों (`Stomata`) के खुलने-बंद होने** में कौन-सा खनिज आयन मुख्य भूमिका निभाता है?",
+    "options_en": [
+      "Root pressure alone pushing 120 m columns at night; Sodium (Na⁺) pump",
+      "**Cohesion–Tension–Transpiration Pull Model**; **`K⁺` (`Potassium`) ion influx/efflux** (`malate hypothesis`)",
+      "Active ATP transport inside dead xylem tracheids; Calcium oxalate crystals",
+      "Capillarity alone lifting 100 m; Magnesium"
+    ],
+    "options_hi": [
+      "केवल मूल दाब व Na+",
+      "**संसंजन-तनाव-वाष्पोत्सर्जन खिंचाव सिद्धांत**; **`K⁺` (`पोटैशियम`) आयन** (`स्टोमेटा खुलने व बंद होने का नियंत्रण`)",
+      "मृत जाइलम में ATP व Ca",
+      "केशिकात्व व Mg"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Transpiration pull generates up to **`15 atm`** negative tension! **Root pressure (`positive`)** drives **Guttation** (`liquid drops via **Hydathodes** at dawn in herbaceous plants`), NOT tall-tree sap ascent.",
+    "explanation_hi": "डिक्सन व जोली का **संसंजन-तनाव-वाष्पोत्सर्जन खिंचाव** ऊँचे वृक्षों में जल ऊपर चढ़ाता है; `K⁺` आयन रंध्र नियंत्रण करता है; बिंदुस्राव (`Guttation`) जलरंध्रों से मूलदाब द्वारा होता है।",
+    "shortcut_en": "Transpiration pull generates up to **`15 atm`** negative tension! **Root pressure (`positive`)** drives **Guttation** (`liquid drops via **H",
+    "shortcut_hi": "डिक्सन व जोली का **संसंजन-तनाव-वाष्पोत्सर्जन खिंचाव** ऊँचे वृक्षों में जल ऊपर चढ़ाता है; `K⁺` आयन रंध्र नियंत्रण करता है; बिंदुस्राव (`Gutta",
+    "formula_text": "Sap=Cohesion-Tension | Stomata=K+ ions",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Photosynthesis",
+    "topic_name": "Light Reaction Z-Scheme ATP NADPH Oxygen Photolysis Mn Cl",
+    "difficulty": "easy",
+    "question_en": "During the **Light Reaction** of Photosynthesis in chloroplast **thylakoid membranes**, which **photocenter** performs **Photolysis of Water (`splitting 2H₂O -> 4H⁺ + O₂ + 4e⁻`)** and which **mineral ions** are essential cofactors?",
+    "question_hi": "हरितलवक के **थायलाकोइड** में प्रकाश अभिक्रिया के दौरान **जल का प्रकाश-अपघटन (`O₂` मुक्ति)** किस फोटोसिस्टम से जुड़ा है और इसके लिए कौन-से खनिज आयन आवश्यक हैं?",
+    "options_en": [
+      "Photosystem I (`P700` exclusively) using Iron and Zinc",
+      "Stroma RuBisCO dark reaction using Sodium",
+      "**Photosystem II (`PS II — P680`, Oxygen-Evolving Complex on lumen side)** requiring **`Mn²⁺` (`Manganese`) and `Cl⁻` (`Chloride`)** (`+ Ca²⁺`)",
+      "Mitochondrial cristae Complex IV using Copper"
+    ],
+    "options_hi": [
+      "PS I (`P700`) व Fe-Zn",
+      "स्ट्रोमा RuBisCO व Na",
+      "**फोटोसिस्टम II (`PS II — P680`)** तथा आवश्यक खनिज आयन **`Mn²⁺` (मैंगनीज़) व `Cl⁻` (क्लोराइड)**",
+      "माइटोकॉन्ड्रिया व Cu"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Compare **Cyclic vs Non-Cyclic Photophosphorylation**: **Non-cyclic (`Z-scheme`: `PS II + PS I`)** yields **ATP + NADPH + O₂**; **Cyclic (`PS I only` in stroma lamellae)** yields **ATP ONLY** (`no NADPH, no O₂`)!",
+    "explanation_hi": "`PS II (P680)` के ऑक्सीजन-उत्सर्जक जटिल में `Mn²⁺` व `Cl⁻` की मदद से जल विघटन द्वारा O₂ मुक्त होती है। चक्रीय (`केवल PS I`) में केवल ATP बनता है।",
+    "shortcut_en": "Compare **Cyclic vs Non-Cyclic Photophosphorylation**: **Non-cyclic (`Z-scheme`: `PS II + PS I`)** yields **ATP + NADPH + O₂**; **Cyclic (`P",
+    "shortcut_hi": "`PS II (P680)` के ऑक्सीजन-उत्सर्जक जटिल में `Mn²⁺` व `Cl⁻` की मदद से जल विघटन द्वारा O₂ मुक्त होती है। चक्रीय (`केवल PS I`) में केवल ATP बनत",
+    "formula_text": "Water splitting = PS II (P680) + Mn2+/Cl-",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Cellular Respiration",
+    "topic_name": "Glycolysis Krebs Cycle ETS Locations & Total ATP Yield",
+    "difficulty": "easy",
+    "question_en": "Match the exact **subcellular locations** of **Glycolysis (`EMP pathway`)**, **Krebs (`TCA`) Cycle**, and **Electron Transport System (`ETS`)** in a Eukaryotic cell:",
+    "question_hi": "यूकैरियोटिक कोशिका में **ग्लाइकोलिसिस**, **क्रेब्स चक्र (`TCA`)**, और **इलेक्ट्रॉन परिवहन तंत्र (`ETS`)** के सटीक कोशिकीय स्थान क्रमशः कौन-से हैं?",
+    "options_en": [
+      "Glycolysis = Matrix; Krebs = Cytoplasm; ETS = Outer Membrane",
+      "All three steps happen exclusively inside Chloroplast stroma",
+      "Krebs Cycle occurs inside Nucleus nucleoplasm",
+      "**Glycolysis** = `Cytoplasm (Cytosol)` (`common to aerobic & anaerobic, 0 O₂ needed`); **Krebs Cycle** = `Mitochondrial Matrix`; **ETS / Oxidative Phosphorylation** = `Inner Mitochondrial Membrane (Cristae)`"
+    ],
+    "options_hi": [
+      "ग्लाइकोलिसिस मैट्रिक्स में",
+      "तीनों क्लोरोप्लास्ट में",
+      "क्रेब्स केंद्रक में",
+      "**ग्लाइकोलिसिस** = `कोशिकाद्रव्य (Cytoplasm)`; **क्रेब्स चक्र** = `माइटोकॉन्ड्रियल मैट्रिक्स`; **ETS** = `आंतरिक माइटोकॉन्ड्रियल झिल्ली (Cristae)`"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Also remember **Link Reaction** (`Pyruvate -> Acetyl-CoA`, mitochondrial matrix, releases CO₂ + NADH) and **Final Electron Acceptor in ETS = Molecular Oxygen (`O₂`)** forming metabolic water!",
+    "explanation_hi": "ग्लाइकोलिसिस = कोशिकाद्रव्य (वायवीय व अवायवीय दोनों में सामान्य); क्रेब्स चक्र = मैट्रिक्स; ETS = आंतरिक झिल्ली (अंतिम e⁻ ग्राही = O₂)।",
+    "shortcut_en": "Also remember **Link Reaction** (`Pyruvate -> Acetyl-CoA`, mitochondrial matrix, releases CO₂ + NADH) and **Final Electron Acceptor in ETS =",
+    "shortcut_hi": "ग्लाइकोलिसिस = कोशिकाद्रव्य (वायवीय व अवायवीय दोनों में सामान्य); क्रेब्स चक्र = मैट्रिक्स; ETS = आंतरिक झिल्ली (अंतिम e⁻ ग्राही = O₂)।",
+    "formula_text": "Glycolysis=Cytosol | Krebs=Matrix | ETS=Inner Membrane",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Genetics",
+    "topic_name": "Mendel Laws Monohybrid Dihybrid Ratios Incomplete Dominance",
+    "difficulty": "easy",
+    "question_en": "Contrast the **F₂ Phenotypic Ratios** of **(a) Mendelian Monohybrid Cross**, **(b) Snapdragon (*Antirrhinum*) Incomplete Dominance**, and **(c) Mendelian Dihybrid Cross (`9:3:3:1`)**:",
+    "question_hi": "क्रमशः **(a) मेंडल एकसंकर संकरण**, **(b) श्वानपुष्प/स्नैपड्रैगन में अपूर्ण प्रभाविता (`Incomplete Dominance`)**, और **(c) द्विसंकर संकरण** के **F₂ लक्षणप्ररूप अनुपात (`Phenotypic Ratio`)** क्या होते हैं?",
+    "options_en": [
+      "(a) 1:2:1, (b) 3:1, (c) 1:1:1:1",
+      "(a) **`3 : 1`**, (b) **`1 : 2 : 1`** (`Red : Pink : White` — matches genotypic ratio!), (c) **`9 : 3 : 3 : 1`**",
+      "(a) 9:3:3:1, (b) 3:1, (c) 1:2:1",
+      "(b) 100% Red flowers in F2 generation"
+    ],
+    "options_hi": [
+      "1:2:1, 3:1, 1:1:1:1",
+      "(a) **`3 : 1`**, (b) **`1 : 2 : 1`** (`जीनप्ररूप व लक्षणप्ररूप दोनों समान`), (c) **`9 : 3 : 3 : 1`**",
+      "9:3:3:1, 3:1, 1:2:1",
+      "F2 में सभी लाल फूल"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Compare **Incomplete Dominance** (`Dog flower / Antirrhinum / Mirabilis jalapa`: F₁ is intermediate Pink, F₂ `1:2:1`) with **Co-dominance** (`ABO Blood group I^A I^B`: BOTH alleles expressed equally in AB!) and **Test Cross** (`F₁ × Homozygous Recessive`: `1:1` monohybrid, `1:1:1:1` dihybrid!).",
+    "explanation_hi": "अपूर्ण प्रभाविता (`स्नैपड्रैगन`): F₁ गुलाबी, F₂ में जीन व लक्षण दोनों अनुपात `1:2:1`। सह-प्रभाविता (`AB रक्त समूह`): दोनों एलील साथ प्रकट। परीक्षण संकरण (`Test Cross`): `1:1` / `1:1:1:1`।",
+    "shortcut_en": "Compare **Incomplete Dominance** (`Dog flower / Antirrhinum / Mirabilis jalapa`: F₁ is intermediate Pink, F₂ `1:2:1`) with **Co-dominance** ",
+    "shortcut_hi": "अपूर्ण प्रभाविता (`स्नैपड्रैगन`): F₁ गुलाबी, F₂ में जीन व लक्षण दोनों अनुपात `1:2:1`। सह-प्रभाविता (`AB रक्त समूह`): दोनों एलील साथ प्रकट। प",
+    "formula_text": "Monohybrid 3:1 | Incomplete 1:2:1 | Dihybrid 9:3:3:1",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Plant Kingdom",
+    "topic_name": "Bryophytes Amphibians Algae Chlorophyll Classes & Agar",
+    "difficulty": "easy",
+    "question_en": "Match the three **Algal Classes (`Chlorophyceae, Phaeophyceae, Rhodophyceae`)** to their signature **reserve food**, **pigments**, and **commercial hydrocolloids** (`NCERT Class XI`):",
+    "question_hi": "शैवाल के तीनों वर्गों (**हरित, भूरे व लाल शैवाल**) का उनके **संचित भोजन, वर्णक, व व्यावसायिक उत्पाद** से सही मिलान चुनिए:",
+    "options_en": [
+      "**Green (`Chlorophyceae`)** = `Chl a,b | Starch`; **Brown (`Phaeophyceae`)** = `Chl a,c + Fucoxanthin | Mannitol & Laminarin | Algin`; **Red (`Rhodophyceae`)** = `Chl a,d + Phycoerythrin | Floridean Starch | Agar (Gelidium/Gracilaria)`",
+      "Red algae have motile biflagellate gametes and store Starch inside chloroplasts exclusively",
+      "Agar-agar is extracted from Brown kelp Laminaria exclusively",
+      "Green algae contain Phycoerythrin and zero Chlorophyll b"
+    ],
+    "options_hi": [
+      "**हरित शैवाल** = `Chl a,b | मंड (Starch)`; **भूरे शैवाल** = `Chl a,c + फ्यूकोज़ैन्थिन | मैनिटॉल-लैमिनेरिन | एल्जिन`; **लाल शैवाल** = `Chl a,d + फाइकोएरिथ्रिन | फ्लोरिडियन स्टार्च | एगार (Gelidium)`",
+      "लाल शैवाल में कशाभिका युग्मक",
+      "एगार भूरे शैवाल से मिलता है",
+      "हरित में फाइकोएरिथ्रिन"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Critical NEET detail: **Rhodophyceae (`Red Algae`)** has **COMPLETELY NON-MOTILE (`0 flagella`)** spores & gametes, while **Bryophytes** (`Liverworts/Mosses`, `dominant gametophyte`) are **\"Amphibians of the Plant Kingdom\"** needing water for antherozoids!",
+    "explanation_hi": "लाल शैवाल में कशाभिका पूर्णतः अनुपस्थित होती है (फ्लोरिडियन स्टार्च + एगार `Gelidium/Gracilaria` से); भूरे शैवाल में फ्यूकोज़ैन्थिन + मैनिटॉल/लैमिनेरिन + एल्जिन।",
+    "shortcut_en": "Critical NEET detail: **Rhodophyceae (`Red Algae`)** has **COMPLETELY NON-MOTILE (`0 flagella`)** spores & gametes, while **Bryophytes** (`L",
+    "shortcut_hi": "लाल शैवाल में कशाभिका पूर्णतः अनुपस्थित होती है (फ्लोरिडियन स्टार्च + एगार `Gelidium/Gracilaria` से); भूरे शैवाल में फ्यूकोज़ैन्थिन + मैनिटॉ",
+    "formula_text": "Green=Starch | Brown=Fucoxanthin/Mannitol | Red=Agar/Floridean",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Plant Morphology",
+    "topic_name": "Placentation Types Marginal Axile Parietal Free-Central Basal",
+    "difficulty": "easy",
+    "question_en": "Match the five **Ovule Placentation Types** (`NCERT Floral Morphology`) to their exact textbook plant examples:",
+    "question_hi": "पुष्प में **बीजांडन्यास (`Placentation`)** के पाँच प्रकारों को उनके सटीक **NCERT उदाहरणों** से सुमेलित कीजिए:",
+    "options_en": [
+      "Basal = Pea; Marginal = Sunflower; Free-central = Lemon",
+      "Parietal = China rose; Axile = Mustard",
+      "**Marginal** (`Pea`), **Axile** (`China rose, Tomato, Lemon`), **Parietal** (`Mustard, Argemone` — false septum **Replum**!), **Free-central** (`Dianthus, Primrose`), **Basal** (`Sunflower, Marigold`)",
+      "Sunflower has multi-ovulate Marginal pods"
+    ],
+    "options_hi": [
+      "आधारी=मटर; सीमांत=सूरजमुखी",
+      "भित्तीय=गुड़हल; स्तंभीय=सरसों",
+      "**सीमांत (`Marginal`)** (`मटर`), **स्तंभीय (`Axile`)** (`गुड़हल, टमाटर, नींबू`), **भित्तीय (`Parietal`)** (`सरसों, आर्जीमोन`), **मुक्त-स्तंभीय (`Free-central`)** (`डाएन्थस, प्रिमरोज़`), **आधारी (`Basal`)** (`सूरजमुखी, गेंदा`)",
+      "सूरजमुखी बहु-बीजांड फली"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Mnemonic: `Ma-P` (`Marginal=Pea`), `Ax-ChToLe` (`Axile=ChinaRose/Tomato/Lemon`), `Par-MA` (`Parietal=Mustard/Argemone`), `Free-DP` (`FreeCentral=Dianthus/Primrose`), `Bas-SM` (`Basal=Sunflower/Marigold`)!",
+    "explanation_hi": "सीमांत (मटर), स्तंभीय (गुड़हल-टमाटर-नींबू), भित्तीय (सरसों-आर्जीमोन में कूटपट रेप्लम), मुक्त-स्तंभीय (डाएन्थस-प्रिमरोज़), आधारी (सूरजमुखी-गेंदा)।",
+    "shortcut_en": "Mnemonic: `Ma-P` (`Marginal=Pea`), `Ax-ChToLe` (`Axile=ChinaRose/Tomato/Lemon`), `Par-MA` (`Parietal=Mustard/Argemone`), `Free-DP` (`FreeCen",
+    "shortcut_hi": "सीमांत (मटर), स्तंभीय (गुड़हल-टमाटर-नींबू), भित्तीय (सरसों-आर्जीमोन में कूटपट रेप्लम), मुक्त-स्तंभीय (डाएन्थस-प्रिमरोज़), आधारी (सूरजमुखी-गे",
+    "formula_text": "Pea=Marginal | Tomato=Axile | Mustard=Parietal | Dianthus=Free | Sunflower=Basal",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Molecular Genetics",
+    "topic_name": "Meselson Stahl Semiconservative DNA Replication Enzymes",
+    "difficulty": "easy",
+    "question_en": "In **Prokaryotic DNA Replication**, identify the exact roles of **Helicase**, **DNA Polymerase III**, **DNA Ligase**, and the **Meselson & Stahl (`1958`)** N¹⁵/N¹⁴ CsCl experiment proof:",
+    "question_hi": "**DNA प्रतिकृति (`Replication`)** में **हेलीकेज़, DNA पॉलीमरेज़ III, व DNA लाइगेज़** के कार्य तथा **मेसेल्सन व स्टाल (`1958`) के प्रयोग** का निष्कर्ष क्या है?",
+    "options_en": [
+      "DNA Polymerase synthesizes both 5'->3' and 3'->5' smoothly without Okazaki fragments",
+      "Helicase seals phosphodiester nicks while Ligase unzips base pairs",
+      "Meselson-Stahl used radioactive Phosphorus-32 to prove Conservative replication",
+      "**Helicase** unwinds H-bonds; **DNA Pol III** polymerizes **`5' -> 3'`** ONLY (`continuous leading strand, Okazaki fragments on lagging strand`); **Ligase** joins Okazaki fragments; **Meselson-Stahl** proved **Semiconservative DNA replication** in *E. coli*"
+    ],
+    "options_hi": [
+      "पॉलीमरेज़ 3'->5' भी जोड़ता है",
+      "हेलीकेज़ खंड जोड़ता है",
+      "पूर्णतः संरक्षी सिद्ध की",
+      "**हेलीकेज़** दो रज्जुकों को खोलता है; **DNA पॉलीमरेज़ III** सदैव **`5' -> 3'`** दिशा में संश्लेषण करता है (`लैगिंग पर ओकाज़ाकी खंड`); **लाइगेज़** खंड जोड़ता है; मेसेल्सन-स्टाल ने **अर्ध-संरक्षी (`Semiconservative`) प्रतिकृति** सिद्ध की"
+    ],
+    "correct_option": 3,
+    "explanation_en": "**Taylor (`1958`)** later used **radioactive Thymidine (`³H`)** in ***Vicia faba* (faba beans)** to prove semiconservative chromosome replication in **Eukaryotes** too!",
+    "explanation_hi": "हेलीकेज़ = विसंवलन, DNA Pol III = 5'->3' बहुलकीकरण, लाइगेज़ = ओकाज़ाकी खंड जोड़ना; मेसेल्सन-स्टाल (`N¹⁵/N¹⁴`) = अर्ध-संरक्षी प्रतिकृति।",
+    "shortcut_en": "**Taylor (`1958`)** later used **radioactive Thymidine (`³H`)** in ***Vicia faba* (faba beans)** to prove semiconservative chromosome replic",
+    "shortcut_hi": "हेलीकेज़ = विसंवलन, DNA Pol III = 5'->3' बहुलकीकरण, लाइगेज़ = ओकाज़ाकी खंड जोड़ना; मेसेल्सन-स्टाल (`N¹⁵/N¹⁴`) = अर्ध-संरक्षी प्रतिकृति।",
+    "formula_text": "DNA Pol=5'->3' | Ligase=Joins Okazaki | MeselsonStahl=Semiconservative",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Biotechnology",
+    "topic_name": "pBR322 Cloning Vector ampR tetR ori rop Insertional Inactivation",
+    "difficulty": "easy",
+    "question_en": "In the classic engineered *E. coli* cloning vector **`pBR322`**, what do **`ori`**, **`rop`**, and **Insertional Inactivation of `lacZ` (`β-galactosidase` with chromogenic substrate X-gal)** achieve?",
+    "question_hi": "क्लोनिंग संवाहक **`pBR322`** में **`ori`**, **`rop`**, तथा **`lacZ` जीन के निवेशन निष्क्रियता (`Insertional Inactivation`)** का क्या उपयोग है?",
+    "options_en": [
+      "ori kills host E. coli cells on antibiotics; Blue colonies indicate successful foreign DNA insertion",
+      "**`ori`** controls initiation & **copy number** of replication; **`rop`** codes proteins for **plasmid replication**; **`lacZ` insertional inactivation** yields **WHITE recombinant colonies** vs **BLUE non-recombinant colonies**",
+      "pBR322 lacks any antibiotic resistance marker genes completely",
+      "rop stands for Restriction Operon Polymerase"
+    ],
+    "options_hi": [
+      "नीली कॉलोनी पुनर्योगज होती है",
+      "**`ori`** प्रतिकृति आरंभ व **प्रतिलिपि संख्या** नियंत्रित करता है; **`rop`** प्लाज्मिड प्रतिकृति प्रोटीन कोड करता है; **`lacZ` निवेशन निष्क्रियता** से **पुनर्योगज (सफेद)** व **अपुनर्योगज (नीली)** कॉलोनियों की सरल पहचान होती है",
+      "प्रतिजैविक मार्कर शून्य",
+      "rop का अर्थ रिस्ट्रिक्शन ऑपेरॉन"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Blue-White Screening trick: **Intact `lacZ`** (`NO insert`) makes functional β-galactosidase -> turns chromogenic substrate **BLUE** (`Non-recombinants!`); **Interrupted `lacZ`** (`HAS foreign gene insert!`) fails -> stays **WHITE** (`Recombinants!`).",
+    "explanation_hi": "क्रोमोजेनिक पदार्थ (X-gal) पर **नीली कॉलोनी = अपुनर्योगज** (`lacZ` सही है), जबकि **सफेद कॉलोनी = पुनर्योगज (`Recombinant`)** क्योंकि बाहरी DNA के प्रवेश से `lacZ` निष्क्रिय हो गया!",
+    "shortcut_en": "Blue-White Screening trick: **Intact `lacZ`** (`NO insert`) makes functional β-galactosidase -> turns chromogenic substrate **BLUE** (`Non-r",
+    "shortcut_hi": "क्रोमोजेनिक पदार्थ (X-gal) पर **नीली कॉलोनी = अपुनर्योगज** (`lacZ` सही है), जबकि **सफेद कॉलोनी = पुनर्योगज (`Recombinant`)** क्योंकि बाहरी D",
+    "formula_text": "White=Recombinant | Blue=Non-recombinant | ori=CopyNo",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Sexual Reproduction Flowering Plants",
+    "topic_name": "Double Fertilization Triple Fusion Endosperm 3n Ploidy",
+    "difficulty": "easy",
+    "question_en": "In Angiosperms (`Flowering Plants`), **Double Fertilization** (discovered by **S. G. Nawaschin**) produces a **`2n` Zygote** and a **`3n` Primary Endosperm Nucleus (`PEN`)** via **Syngamy** and **Triple Fusion**. Which exact nuclei fuse during **Triple Fusion**?",
+    "question_hi": "आवृतबीजियों (`Angiosperms`) में **दोहरा निषेचन (`Double Fertilization`)** के अंतर्गत **त्रिसंलयन (`Triple Fusion`)** में किन केन्द्रकों का संलयन होकर **त्रिगुणित (`3n`) भ्रूणपोष (`PEN`)** बनता है?",
+    "options_en": [
+      "**1 haploid Male Gamete (`n`) + 2 haploid Polar Nuclei (`n + n` inside central cell)** = **`3n` Triploid Primary Endosperm Nucleus**",
+      "1 Male Gamete (`n`) + 1 Egg cell (`n`) -> 3n Endosperm",
+      "2 Antipodal cells (`2n`) + 1 Synergid (`n`) -> Diploid Zygote",
+      "Filiform apparatus + Integuments -> Tetraploid Perisperm"
+    ],
+    "options_hi": [
+      "**एक अगुणित नर युग्मक (`n`) + केंद्रीय कोशिका के दो ध्रुवीय केंद्रक (`n + n`)** = **त्रिगुणित (`3n`) प्राथमिक भ्रूणपोष केंद्रक (`PEN`)**",
+      "नर युग्मक + अंड कोशिका",
+      "प्रतिव्यासांत + सहायक कोशिका",
+      "अध्यावरण से चतुर्गुणित"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Polygonum-type typical Embryo Sac: **7-celled, 8-nucleate** (`3 Antipodals + 2 Synergids + 1 Egg + 1 large Central cell with 2 Polar nuclei`)! Remember **Perisperm** (`persistent nucellus` in **Black pepper & Beet**) is **`2n`**!",
+    "explanation_hi": "आवृतबीजी भ्रूणकोष **7-कोशिकीय, 8-केंद्रकीय** होता है। **सत्य संयुग्मन** (`नर n + अंड n -> युग्मनज 2n`) व **त्रिसंलयन** (`नर n + 2 ध्रुवीय केंद्रक -> PEN 3n`) मिलकर दोहरा निषेचन कहलाते हैं।",
+    "shortcut_en": "Polygonum-type typical Embryo Sac: **7-celled, 8-nucleate** (`3 Antipodals + 2 Synergids + 1 Egg + 1 large Central cell with 2 Polar nuclei`",
+    "shortcut_hi": "आवृतबीजी भ्रूणकोष **7-कोशिकीय, 8-केंद्रकीय** होता है। **सत्य संयुग्मन** (`नर n + अंड n -> युग्मनज 2n`) व **त्रिसंलयन** (`नर n + 2 ध्रुवीय के",
+    "formula_text": "Triple Fusion = Male(n) + 2 Polar Nuclei(n+n) -> 3n PEN",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Cell Cycle",
+    "topic_name": "Mitosis Anaphase Centromere Split vs Meiosis I Homologous Separation",
+    "difficulty": "easy",
+    "question_en": "What is the critical mechanical difference between **Anaphase I of Meiosis I** and **Anaphase of Mitosis / Anaphase II**?",
+    "question_hi": "**अर्धसूत्री विभाजन की पश्चावस्था-I (`Anaphase I`)** और **समसूत्री विभाजन की पश्चावस्था / पश्चावस्था-II** के मध्य मुख्य यांत्रिक अंतर क्या है?",
+    "options_en": [
+      "Centromeres split cleanly during Meiosis I Anaphase I while homologous pairs stay glued",
+      "Homologous chromosomes pair and cross over exclusively in Mitotic Metaphase",
+      "Cytokinesis precedes DNA replication in Anaphase I",
+      "In **Anaphase I**, **homologous chromosomes separate (`centromeres DO NOT split`, chromosome number halves `2n -> n`)**; in **Mitotic Anaphase & Anaphase II**, **centromeres split** and **sister chromatids separate**"
+    ],
+    "options_hi": [
+      "पश्चावस्था-I में सेंट्रोमीयर टूटता है",
+      "समसूत्री मध्यावस्था में विनिमय",
+      "DNA प्रतिकृति से पहले",
+      "**पश्चावस्था-I** में **समजात गुणसूत्र अलग होते हैं (`सेंट्रोमीयर विभाजित नहीं होता` -> गुणसूत्र संख्या आधी)**; जबकि **समसूत्री पश्चावस्था व पश्चावस्था-II** में **सेंट्रोमीयर टूटकर संतति अर्धगुणसूत्र अलग** होते हैं"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Because centromeres stay intact in **Anaphase I**, each pole gets one member (`2 chromatids each`) of every homologous pair — making **Meiosis I the true Reductional Division** and **Meiosis II Equational**!",
+    "explanation_hi": "अर्धसूत्री-I की पश्चावस्था-I में सेंट्रोमीयर विभाजित न होने से केवल समजात गुणसूत्र पृथक होते हैं (`न्यूनकारी विभाजन`); पश्चावस्था-II व समसूत्री में सेंट्रोमीयर विभाजित होता है।",
+    "shortcut_en": "Because centromeres stay intact in **Anaphase I**, each pole gets one member (`2 chromatids each`) of every homologous pair — making **Meios",
+    "shortcut_hi": "अर्धसूत्री-I की पश्चावस्था-I में सेंट्रोमीयर विभाजित न होने से केवल समजात गुणसूत्र पृथक होते हैं (`न्यूनकारी विभाजन`); पश्चावस्था-II व समसूत",
+    "formula_text": "Anaphase I=No centromere split | Mitosis/Ana II=Centromere splits",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Genetics Disorders",
+    "topic_name": "Mendelian vs Chromosomal Disorders Down Klinefelter Turner Sickle",
+    "difficulty": "easy",
+    "question_en": "Match four genetic disorders (**Down's Syndrome, Klinefelter's Syndrome, Turner's Syndrome, Phenylketonuria**) to their exact genetic basis (`NCERT Principles of Inheritance`):",
+    "question_hi": "चार आनुवंशिक विकारों (**डाउन सिंड्रोम, क्लाइनफेल्टर सिंड्रोम, टर्नर सिंड्रोम, फिनाइलकीटोन्यूरिया**) का उनके सटीक आनुवंशिक कारण से मिलान कीजिए:",
+    "options_en": [
+      "Turner's syndrome is 47 XXY male; Klinefelter's is 45 XO female",
+      "**Down's** (`Trisomy 21`, `47` chr); **Klinefelter's** (`44 + XXY = 47`, sterile male with gynaecomastia); **Turner's** (`44 + XO = 45`, sterile female with rudimentary ovaries); **PKU** (`Autosomal recessive` single-gene inborn error — lacks phenylalanine hydroxylase)",
+      "Down's syndrome is X-linked recessive missing clotting factor VIII",
+      "Sickle-cell anaemia substitutes Valine with Glutamic acid at 6th alpha-globin position"
+    ],
+    "options_hi": [
+      "टर्नर 47 XXY पुरुष है",
+      "**डाउन सिंड्रोम** (`गुणसूत्र 21 की एकाधिसूत्रता / Trisomy 21`); **क्लाइनफेल्टर** (`44+XXY = 47`, बंध्य पुरुष); **टर्नर** (`44+XO = 45`, बंध्य महिला); **PKU** (`अलिंग गुणसूत्री अप्रभावी एकल-जीन विकार`)",
+      "डाउन सिंड्रोम X-सहलग्न है",
+      "सिकल सेल में अल्फा-ग्लोबिन"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Note: **6th position of β-globin (`Beta-globin`)** mutates **`GAG -> GUG` (`Glutamic Acid -> Valine`)** in Sickle-cell anaemia, while **Haemophilia + Colour Blindness** are X-linked Recessive.",
+    "explanation_hi": "डाउन (`21 ट्राइसोमी`), क्लाइनफेल्टर (`XXY = 47`), टर्नर (`XO = 45`), PKU (`अलिंग अप्रभावी`), सिकल-सेल (`β-ग्लोबिन की 6वीं स्थिति पर Glu -> Val`, `GAG -> GUG`)।",
+    "shortcut_en": "Note: **6th position of β-globin (`Beta-globin`)** mutates **`GAG -> GUG` (`Glutamic Acid -> Valine`)** in Sickle-cell anaemia, while **Haem",
+    "shortcut_hi": "डाउन (`21 ट्राइसोमी`), क्लाइनफेल्टर (`XXY = 47`), टर्नर (`XO = 45`), PKU (`अलिंग अप्रभावी`), सिकल-सेल (`β-ग्लोबिन की 6वीं स्थिति पर Glu -> V",
+    "formula_text": "Down=Tri21 | Klinefelter=XXY | Turner=XO | PKU=AR",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Plant Anatomy",
+    "topic_name": "Dicot vs Monocot Stem & Root Vascular Bundles Endarch Exarch",
+    "difficulty": "easy",
+    "question_en": "Match the vascular bundle arrangements across **Dicot Stem**, **Monocot Stem**, and **Roots (`Dicot/Monocot`)** (`NCERT Plant Anatomy`):",
+    "question_hi": "**द्विबीजपत्री तने (`Dicot Stem`)**, **एकबीजपत्री तने (`Monocot Stem`)**, और **जड़ों (`Roots`)** में संवहन बंडलों की व्यवस्था का सही मिलान चुनिए:",
+    "options_en": [
+      "Monocot stems have open ring vascular bundles enabling thick woody secondary bark",
+      "Roots have Endarch xylem with protoxylem pointing strictly toward the central pith",
+      "**Dicot Stem** = `Ring, Conjoint, Collateral, **Open** (Cambium present), Endarch`; **Monocot Stem** = `Scattered, Conjoint, **Closed** (No Cambium -> no secondary growth), Endarch`; **Roots** = `Radial, **Exarch** (Protoxylem outward)`",
+      "Dicot leaves lack bulliform cells while Dicot stems show water-containing cavities"
+    ],
+    "options_hi": [
+      "एकबीजपत्री तने में खुला कैंबियम",
+      "जड़ों में Endarch जाइलम",
+      "**द्विबीजपत्री तना** = `वलय में, संयुक्त, **खुला (`कैंबियम युक्त`)**, अंतःआदिदारुक (`Endarch`)`; **एकबीजपत्री तना** = `बिखरे हुए, **बंद (`कैंबियम रहित`)**, Endarch`; **जड़ें** = `अरीय (`Radial`), **बाह्यआदिदारुक (`Exarch`)**`",
+      "द्विबीजपत्री में जल गुहिका"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Quick Anatomy markers: **Bulliform cells** (`upper epidermis of Grasses/Monocot leaves` curling leaf to minimize water loss); **Casparian strips** (`Suberin` in **Endodermis** of roots); **Heartwood (`Duramen`)** = dead dark tannin-filled non-conducting core vs **Sapwood (`Alburnum`)** = light peripheral water-conducting wood!",
+    "explanation_hi": "द्विबीजपत्री तना (खुला कैंबियम, वलय, Endarch), एकबीजपत्री तना (बिखरा, बंद, जल गुहिका युक्त), जड़ (अरीय, Exarch), घास में बुलीफॉर्म कोशिकाएँ।",
+    "shortcut_en": "Quick Anatomy markers: **Bulliform cells** (`upper epidermis of Grasses/Monocot leaves` curling leaf to minimize water loss); **Casparian st",
+    "shortcut_hi": "द्विबीजपत्री तना (खुला कैंबियम, वलय, Endarch), एकबीजपत्री तना (बिखरा, बंद, जल गुहिका युक्त), जड़ (अरीय, Exarch), घास में बुलीफॉर्म कोशिकाएँ।",
+    "formula_text": "DicotStem=Open/Ring/Endarch | Monocot=Closed/Scattered | Root=Radial/Exarch",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Genetics",
+    "topic_name": "Pedigree Analysis Autosomal Recessive vs X-Linked Recessive",
+    "difficulty": "moderate",
+    "question_en": "In a Human **Pedigree Chart**, **two phenotypically normal (unaffected) parents** have an **affected daughter AND an affected son**. Which inheritance pattern is **DEFINITELY** indicated (`and which X-linked option is ruled out`)?",
+    "question_hi": "एक **वंशावली चार्ट (`Pedigree`)** में **दो सामान्य (अप्रभावित) माता-पिता** से एक **रोगग्रस्त पुत्री और एक रोगग्रस्त पुत्र** उत्पन्न होते हैं। यह लक्षण निश्चित रूप से किस वंशागति को दर्शाता है (`और किसे खारिज करता है`)?",
+    "options_en": [
+      "**Autosomal Recessive** (`BOTH parents must be heterozygous carriers Aa × Aa`; **X-linked Recessive is ruled out** because a carrier daughter requires an affected father to express the recessive disease!)",
+      "Autosomal Dominant (`affected child never skips unaffected parents`)",
+      "X-linked Dominant (`father passes directly to 100% daughters only`)",
+      "Y-linked Holandric (`cannot appear in daughters at all`)"
+    ],
+    "options_hi": [
+      "**अलिंग गुणसूत्री अप्रभावी (`Autosomal Recessive`)** — (`दोनों माता-पिता वाहक `Aa × Aa` हैं; **X-सहलग्न अप्रभावी खारिज** क्योंकि प्रभावित पुत्री हेतु पिता का भी प्रभावित होना अनिवार्य है`)",
+      "अलिंग प्रभावी",
+      "X-सहलग्न प्रभावी",
+      "Y-सहलग्न"
+    ],
+    "correct_option": 0,
+    "explanation_en": "4 Golden Pedigree rules: (1) Trait skips generations & two normal parents -> affected child = **Recessive**; (2) Normal father + affected daughter -> **NOT X-linked Recessive** -> hence **Autosomal Recessive**; (3) Affected parents -> normal child = **Dominant**; (4) Father transmits strictly to ALL daughters & NO sons = **X-linked Dominant**!",
+    "explanation_hi": "पीढ़ी छोड़कर आए व सामान्य माता-पिता से रोगग्रस्त संतान = अप्रभावी (`Recessive`); यदि पिता सामान्य पर **पुत्री रोगग्रस्त** तो `X`-सहलग्न अप्रभावी असंभव => **अलिंग गुणसूत्री अप्रभावी**!",
+    "shortcut_en": "4 Golden Pedigree rules: (1) Trait skips generations & two normal parents -> affected child = **Recessive**; (2) Normal father + affected da",
+    "shortcut_hi": "पीढ़ी छोड़कर आए व सामान्य माता-पिता से रोगग्रस्त संतान = अप्रभावी (`Recessive`); यदि पिता सामान्य पर **पुत्री रोगग्रस्त** तो `X`-सहलग्न अप्र",
+    "formula_text": "Normal parents + affected daughter = Autosomal Recessive",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Molecular Genetics",
+    "topic_name": "Transcription Unit Template vs Coding Strand mRNA Sequence",
+    "difficulty": "moderate",
+    "question_en": "If the **Template (`Non-coding / Antisense`) strand** of a dsDNA segment has sequence **`3'-TAC GGA TCA-5'`**, what is the exact sequence of the transcribed **`mRNA` strand**?",
+    "question_hi": "यदि किसी द्वि-रज्जुकीय DNA के **टेम्पलेट रज्जुक (`Template Strand`)** का अनुक्रम **`3'-TAC GGA TCA-5'`** हो, तो इससे अनुलेखित **`mRNA`** रज्जुक का सटीक अनुक्रम क्या होगा?",
+    "options_en": [
+      "5'-TAC GGA TCA-3'",
+      "3'-AUG CCU AGU-5'",
+      "**`5'-AUG CCU AGU-3'`** (`antiparallel & complementary with U replacing T`)",
+      "5'-ATG CCT AGT-3' (that is the Coding DNA strand!)"
+    ],
+    "options_hi": [
+      "5'-TAC GGA TCA-3'",
+      "3'-AUG CCU AGU-5'",
+      "**`5'-AUG CCU AGU-3'`** (`प्रतिसमांतर व पूरक, जहाँ T के स्थान पर U आता है`)",
+      "5'-ATG CCT AGT-3'"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Pro tip (`NCERT shortcut!`): The **mRNA (`5' -> 3'`)** is identical in sequence & polarity to the **Coding DNA strand (`5'-ATG CCT AGT-3'`)** simply replacing **every `T` with `U`** -> **`5'-AUG CCU AGU-3'`**! (`A<->U, T->A, G<->C`).",
+    "explanation_hi": "टेम्पलेट (`3'->5'`) का पूरक व प्रतिसमांतर mRNA (`5'->3'`): `3'-TAC GGA TCA-5'` => **`5'-AUG CCU AGU-3'`** (`कोडिंग DNA रज्जुक में केवल T को U से बदल दें`)।",
+    "shortcut_en": "Pro tip (`NCERT shortcut!`): The **mRNA (`5' -> 3'`)** is identical in sequence & polarity to the **Coding DNA strand (`5'-ATG CCT AGT-3'`)*",
+    "shortcut_hi": "टेम्पलेट (`3'->5'`) का पूरक व प्रतिसमांतर mRNA (`5'->3'`): `3'-TAC GGA TCA-5'` => **`5'-AUG CCU AGU-3'`** (`कोडिंग DNA रज्जुक में केवल T को ",
+    "formula_text": "Template 3'-TAC GGA TCA-5' -> mRNA 5'-AUG CCU AGU-3'",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Biomolecules",
+    "topic_name": "Enzyme Inhibition Competitive Succinate Dehydrogenase Malonate Km Vmax",
+    "difficulty": "moderate",
+    "question_en": "When **Malonate** (`structurally resembling Succinate`) binds reversibly to the active site of **Succinate Dehydrogenase**, what happens to **Michaelis constant `K_m`** and **maximum velocity `V_max`** (`Competitive Inhibition`)?",
+    "question_hi": "जब **मैलोनेट** (`सक्सीनेट के समान संरचना`) प्रतिस्पर्धी रूप से **सक्सीनेट डिहाइड्रोजिनेज़** के सक्रिय स्थल से जुड़ता है (`Competitive Inhibition`), तो **`K_m` व `V_max`** पर क्या प्रभाव पड़ता है?",
+    "options_en": [
+      "Vmax drops by 50% while Km decreases sharply",
+      "Both Km and Vmax drop to zero permanently (`irreversible suicide`)",
+      "**Apparent `K_m` INCREASES** (`lower apparent affinity — needs more substrate to reach ½ V_max`), while **`V_max` stays UNCHANGED** (`excess substrate outcompetes inhibitor`)",
+      "Km stays unchanged while Vmax doubles"
+    ],
+    "options_hi": [
+      "Vmax आधा व Km कम होता है",
+      "दोनों शून्य हो जाते हैं",
+      "**`K_m` बढ़ जाता है** (`अधिक क्रियाधार की आवश्यकता`), जबकि **`V_max` अपरिवर्तित रहता है** (`क्रियाधार बढ़ाने पर अवरोध दूर हो जाता है`)",
+      "Km नियत व Vmax दोगुना"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Contrast inhibition graphs cleanly: **Competitive** (`K_m ↑, V_max same`); **Non-competitive** (`K_m same, V_max ↓`); **Uncompetitive** (`both K_m ↓ and V_max ↓`).",
+    "explanation_hi": "प्रतिस्पर्धी अवरोध (`Competitive Inhibition`, जैसे सल्फा दवाइयाँ / मैलोनेट): **`K_m` बढ़ता है, `V_max` अपरिवर्तित रहता है**।",
+    "shortcut_en": "Contrast inhibition graphs cleanly: **Competitive** (`K_m ↑, V_max same`); **Non-competitive** (`K_m same, V_max ↓`); **Uncompetitive** (`bo",
+    "shortcut_hi": "प्रतिस्पर्धी अवरोध (`Competitive Inhibition`, जैसे सल्फा दवाइयाँ / मैलोनेट): **`K_m` बढ़ता है, `V_max` अपरिवर्तित रहता है**।",
+    "formula_text": "Competitive: Km ↑, Vmax unchanged",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Plant Physiology",
+    "topic_name": "Mineral Nutrition Nitrogenase Symbiotic Rhizobium Leghemoglobin",
+    "difficulty": "moderate",
+    "question_en": "In Biological Nitrogen Fixation (`N₂ + 8e⁻ + 8H⁺ + 16 ATP -> 2NH₃ + H₂ + 16 ADP + 16 P_i`), why do root nodules of leguminous plants (`Rhizobium`) contain pink **Leghemoglobin**, and which metal sits in **Nitrogenase**?",
+    "question_hi": "दलहनी पौधों की जड़ ग्रंथिकाओं (`Rhizobium`) में गुलाबी **लेगहीमोग्लोबिन (`Leghemoglobin`)** क्यों पाया जाता है, तथा **नाइट्रोजिनेज़ एंजाइम** में कौन-सा आवश्यक धातु घटक होता है?",
+    "options_en": [
+      "Leghemoglobin acts as an **Oxygen Scavenger (`creating anaerobic zone because Nitrogenase is irreversibly poisoned by O₂`)**; **Nitrogenase** is a **Mo–Fe (`Molybdenum–Iron`) protein** (`requires 8 ATP per NH₃ = 16 ATP per N₂`)",
+      "Leghemoglobin supplies 100% pure O2 gas directly to destroy Nitrogenase",
+      "Nitrogenase strictly contains Cobalt and Mercury",
+      "Non-legume Alnus forms symbiosis with Rhizobium instead of Frankia"
+    ],
+    "options_hi": [
+      "लेगहीमोग्लोबिन **ऑक्सीजन अपमार्जक (`O₂ Scavenger`)** है क्योंकि नाइट्रोजिनेज़ `O₂` के प्रति अति-संवेदनशील है; नाइट्रोजिनेज़ एक **मॉलिब्डेनम-आयरन (`Mo–Fe`) प्रोटीन** है (`16 ATP प्रति N₂`)",
+      "O2 की सप्लाई बढ़ाने हेतु",
+      "कोबाल्ट-पारा एंजाइम",
+      "Alnus में राइज़ोबियम"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Remember **Free-living N₂-fixers**: Aerobic = *Azotobacter / Beijerinckia*; Anaerobic = *Rhodospirillum*; Cyanobacteria = *Anabaena / Nostoc* (`heterocysts`). Symbiotic non-legume (*Alnus*) = ***Frankia*** (`actinomycete`)!",
+    "explanation_hi": "नाइट्रोजिनेज़ (`Mo–Fe` प्रोटीन, `16 ATP/N₂`) की O₂ से रक्षा गुलाबी **लेगहीमोग्लोबिन (`O₂ scavenger`)** करता है; गैर-दलहनी `Alnus` में सहजीवी `Frankia` होता है।",
+    "shortcut_en": "Remember **Free-living N₂-fixers**: Aerobic = *Azotobacter / Beijerinckia*; Anaerobic = *Rhodospirillum*; Cyanobacteria = *Anabaena / Nostoc",
+    "shortcut_hi": "नाइट्रोजिनेज़ (`Mo–Fe` प्रोटीन, `16 ATP/N₂`) की O₂ से रक्षा गुलाबी **लेगहीमोग्लोबिन (`O₂ scavenger`)** करता है; गैर-दलहनी `Alnus` में सहजीवी",
+    "formula_text": "LegHb=O2 scavenger | Nitrogenase=Mo-Fe + 16 ATP/N2",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Photosynthesis",
+    "topic_name": "ATP NADPH Cost per Glucose Calvin C3 vs C4 Plants",
+    "difficulty": "moderate",
+    "question_en": "How many **ATP** and **NADPH** molecules are consumed by the **Calvin Cycle (`C₃ pathway`)** to synthesize **ONE molecule of Glucose (`C₆H₁₂O₆`, `6 turns`)**, vs in a **C₄ plant** (`like Maize`)?",
+    "question_hi": "**एक ग्लूकोज़ अणु (`C₆H₁₂O₆`)** के संश्लेषण हेतु **C₃ (`कैल्विन चक्र`)** में और **C₄ चक्र** में क्रमशः कितने **ATP व NADPH** खर्च होते हैं?",
+    "options_en": [
+      "C3: 12 ATP + 18 NADPH; C4: 18 ATP + 24 NADPH",
+      "**C₃**: **`18 ATP + 12 NADPH`** (`3 ATP + 2 NADPH per CO₂ × 6`); **C₄**: **`30 ATP + 12 NADPH`** (`extra 2 ATP per CO₂ in PEP regeneration × 6`)",
+      "Both C3 and C4 strictly consume 2 ATP and 2 NADPH total per glucose",
+      "C4 plants consume 30 NADPH + 12 ATP"
+    ],
+    "options_hi": [
+      "12 ATP + 18 NADPH",
+      "**C₃**: **`18 ATP + 12 NADPH`** (`प्रति CO₂: 3 ATP + 2 NADPH`); **C₄**: **`30 ATP + 12 NADPH`** (`प्रति CO₂ 2 अतिरिक्त ATP PEP पुनर्निर्माण हेतु`)",
+      "केवल 2 ATP प्रति ग्लूकोज़",
+      "30 NADPH + 12 ATP"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Count per CO₂ fixed: **C₃** = `3 ATP + 2 NADPH` (`× 6 = 18 ATP + 12 NADPH`); **C₄** = `5 ATP + 2 NADPH` (`× 6 = 30 ATP + 12 NADPH`). C₄ spends extra ATP solely to pump CO₂ into bundle sheath and eliminate costly Photorespiration!",
+    "explanation_hi": "प्रति 1 ग्लूकोज़ (`6 CO₂`): C₃ = `18 ATP + 12 NADPH`; C₄ = `30 ATP + 12 NADPH` (अतिरिक्त `12 ATP` PEP पुनर्निर्माण में लगते हैं)।",
+    "shortcut_en": "Count per CO₂ fixed: **C₃** = `3 ATP + 2 NADPH` (`× 6 = 18 ATP + 12 NADPH`); **C₄** = `5 ATP + 2 NADPH` (`× 6 = 30 ATP + 12 NADPH`). C₄ spen",
+    "shortcut_hi": "प्रति 1 ग्लूकोज़ (`6 CO₂`): C₃ = `18 ATP + 12 NADPH`; C₄ = `30 ATP + 12 NADPH` (अतिरिक्त `12 ATP` PEP पुनर्निर्माण में लगते हैं)।",
+    "formula_text": "Glucose: C3=18ATP+12NADPH | C4=30ATP+12NADPH",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Plant Growth",
+    "topic_name": "Vernalization Photoperiodism Phytochrome Pfr Pr Long Short Day",
+    "difficulty": "moderate",
+    "question_en": "In Photoperiodism (`Plant Growth & Development`), what is the site of **light perception (`photoperiod stimulus`)** in plants, and which form of **Phytochrome** (`P_r` or `P_fr`) promotes flowering in **Short-Day Plants (`SDP`, e.g., Xanthium/Rice)**?",
+    "question_hi": "पादपों में **दीप्तिकालिता (`Photoperiodism`)** में प्रकाश का संवेदन किस अंग द्वारा होता है, तथा **लघु-दिवस पादपों (`SDP`)** में पुष्पन को कौन प्रोत्साहित करता है?",
+    "options_en": [
+      "Shoot apical meristem directly senses photoperiod without leaves",
+      "Interrupting night with Far-Red (730 nm) alone permanently kills Short-Day flowering",
+      "Vernalization refers to exposing seeds to +45°C boiling water",
+      "Site of light perception = **Leaves** (`hypothetical hormone \"Florigen\" migrates to shoot apices`); flowering in **SDPs** is actually governed by **uninterrupted Dark Period (`Critical Dark Period` — high `P_r / low P_fr`)** (`a flash of Red 660 nm light at night blocks flowering, reversed by Far-Red 730 nm`)"
+    ],
+    "options_hi": [
+      "शीर्ष विभज्योतक द्वारा संवेदन",
+      "730 nm पुष्पन नष्ट करता है",
+      "वसंतीकरण +45°C उपचार है",
+      "प्रकाश संवेदन स्थल = **पत्तियाँ (`Leaves`)** (`फ्लोरीजेन हार्मोन कलिका तक जाता है`); **SDP** में **अटूट अंधकार अवधि (`Critical Dark Period`)** आवश्यक होती है (`रात में लाल प्रकाश 660 nm पुष्पन रोकता है, सुदूर-लाल 730 nm इसे उलट देता है`)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "**Vernalization** (`biennials like Cabbage, Carrot, Wheat`) = promotion of flowering by **low-temperature (`cold`) treatment** perceived by embryo/shoot apex!",
+    "explanation_hi": "पत्तियाँ प्रकाश का संवेदन करती हैं; SDP में अखंड रात्रि (अंधकार) मुख्य कारक है (लाल प्रकाश बाधक, सुदूर-लाल पुनर्स्थापक); वसंतीकरण (`Vernalization`) = शीत उपचार से पुष्पन।",
+    "shortcut_en": "**Vernalization** (`biennials like Cabbage, Carrot, Wheat`) = promotion of flowering by **low-temperature (`cold`) treatment** perceived by ",
+    "shortcut_hi": "पत्तियाँ प्रकाश का संवेदन करती हैं; SDP में अखंड रात्रि (अंधकार) मुख्य कारक है (लाल प्रकाश बाधक, सुदूर-लाल पुनर्स्थापक); वसंतीकरण (`Vernaliz",
+    "formula_text": "Leaves sense light | SDP needs unbroken dark period",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Plant Kingdom",
+    "topic_name": "Life Cycle Haplo-diplontic Pteridophytes Gymnosperms Heterospory",
+    "difficulty": "moderate",
+    "question_en": "Compare plant life-cycle patterns (`NCERT Class XI`): **Haplontic**, **Diplontic**, and **Haplo-diplontic**, alongside **Heterospory (`precursor to Seed Habit`)** in Pteridophytes:",
+    "question_hi": "पादप जीवन-चक्रों (**अगुणितक/Haplontic, द्विगुणितक/Diplontic, अगुणित-द्विगुणितक/Haplo-diplontic**) और **विषमबीजाणुता (`Heterospory`)** के सही NCERT उदाहरण चुनिए:",
+    "options_en": [
+      "All algae are strictly Diplontic and all Bryophytes are strictly Haplontic",
+      "Selaginella and Salvinia are unicellular green algae lacking vascular tissue",
+      "**Haplontic** = `Volvox, Spirogyra, Chlamydomonas`; **Diplontic** = `Fucus (Brown alga!) + All Gymnosperms & Angiosperms`; **Haplo-diplontic** = `All Bryophytes & Pteridophytes (+ Ectocarpus, Polysiphonia, Kelps)`; **Heterosporous Pteridophytes** = `Selaginella, Salvinia`",
+      "Polysiphonia is a diploid flowering angiosperm"
+    ],
+    "options_hi": [
+      "सभी शैवाल द्विगुणितक हैं",
+      "सिलेजिनेला एककोशिकीय शैवाल है",
+      "**अगुणितक** = `वॉल्वॉक्स, स्पाइरोगाइरा`; **द्विगुणितक** = `फ्यूकस (भूरा शैवाल!), अनावृतबीजी, आवृतबीजी`; **अगुणित-द्विगुणितक** = `ब्रायोफाइटा, टेरिडोफाइटा, एक्टोकार्पस, केल्प`; **विषमबीजाणु टेरिडोफाइट** = `सिलेजिनेला, साल्वीनिया`",
+      "पॉलिसिफोनिया आवृतबीजी है"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Classic NEET exceptions (`Memorize 100%!`): Most algae are Haplontic, EXCEPT **`Fucus` (`Diplontic`)** and **`Ectocarpus, Polysiphonia, Kelps` (`Haplo-diplontic`)**! **Cycas** has coralloid roots (`N₂-fixing Anabaena`) + pinnate leaves; **Pinus** has **Mycorrhiza (`fungal symbiosis`)** + winged pollen!",
+    "explanation_hi": "अपवाद: सभी शैवाल अगुणितक होते हैं सिवाय **फ्यूकस (द्विगुणितक)** तथा **एक्टोकार्पस/पॉलिसिफोनिया/केल्प (अगुणित-द्विगुणितक)** के! विषमबीजाणु टेरिडोफाइट (`बीज स्वभाव पूर्वगामी`) = **सिलेजिनेला व साल्वीनिया**।",
+    "shortcut_en": "Classic NEET exceptions (`Memorize 100%!`): Most algae are Haplontic, EXCEPT **`Fucus` (`Diplontic`)** and **`Ectocarpus, Polysiphonia, Kelp",
+    "shortcut_hi": "अपवाद: सभी शैवाल अगुणितक होते हैं सिवाय **फ्यूकस (द्विगुणितक)** तथा **एक्टोकार्पस/पॉलिसिफोनिया/केल्प (अगुणित-द्विगुणितक)** के! विषमबीजाणु टे",
+    "formula_text": "Fucus=Diplontic | Kelps=Haplo-diplontic | Selaginella/Salvinia=Heterosporous",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Biological Classification",
+    "topic_name": "Five Kingdom Whittaker Criteria Viruses Viroids Prions Lichens",
+    "difficulty": "moderate",
+    "question_en": "Match four **acellular / symbiotic biological entities (`NCERT Class XI Ch. 2`)** accurately: **Viroids (`T. O. Diener 1971`)**, **Prions**, **Lichens**, and **Mycorrhiza**:",
+    "question_hi": "**वाइरॉयड्स (`Viroids`)**, **प्रिऑन्स (`Prions`)**, **लाइकेन (`Lichens`)**, और **माइकोराइज़ा (`Mycorrhiza`)** का उनके सटीक विवरण से मिलान कीजिए:",
+    "options_en": [
+      "Viroids contain double-stranded DNA enclosed in thick lipid-protein capsids",
+      "**Viroids** = `free infectious **low-MW single-stranded RNA** WITHOUT protein coat` (`causes Potato Spindle Tuber Disease`); **Prions** = `abnormally folded **infectious PROTEINS only** (no nucleic acid — BSE/Mad Cow & CJD)`; **Lichens** = `Algae (Phycobiont) + Fungi (Mycobiont) — **SO₂ air pollution indicators**`; **Mycorrhiza** = `Fungi (Glomus — absorbs P) + Higher plant roots`",
+      "Prions contain exclusively RNA lacking any amino acids",
+      "Lichens thrive rapidly in heavy SO2 coal-smoke industrial air"
+    ],
+    "options_hi": [
+      "वाइरॉयड में dsDNA व कैप्सिड",
+      "**वाइरॉयड्स** = `प्रोटीन आवरण रहित मुक्त संक्रामक निम्न-भार RNA` (`आलू तर्कु कंद रोग`); **प्रिऑन्स** = `केवल असामान्य मुड़े संक्रामक प्रोटीन` (`मैड काऊ/CJD रोग`); **लाइकेन** = `शैवाल + कवक (**SO₂ प्रदूषण सूचक**)`; **माइकोराइज़ा** = `कवक + उच्च पादप जड़ें`",
+      "प्रिऑन्स केवल RNA हैं",
+      "लाइकेन SO2 में फलते-फूलते हैं"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Bonus Class XI Microbes check: **TMV (`Tobacco Mosaic Virus`)** = helical **ssRNA**; **Bacteriophage** usually = **dsDNA**; **Archaebacteria** (`Halophiles, Thermoacidophiles, Methanogens`) survive extreme conditions due to **branched-lipid cell membranes & non-peptidoglycan pseudomurein cell wall**!",
+    "explanation_hi": "वाइरॉयड (टी. ओ. डाइनर, 1971) = बिना प्रोटीन कोट के मुक्त RNA; प्रिऑन = केवल संक्रामक प्रोटीन; लाइकेन = शैवाल+कवक (SO₂ सूचक); आद्यजीवाणु (`Archaebacteria`) की कोशिका भित्ति में पेप्टिडोग्लाइकन नहीं होता।",
+    "shortcut_en": "Bonus Class XI Microbes check: **TMV (`Tobacco Mosaic Virus`)** = helical **ssRNA**; **Bacteriophage** usually = **dsDNA**; **Archaebacteria",
+    "shortcut_hi": "वाइरॉयड (टी. ओ. डाइनर, 1971) = बिना प्रोटीन कोट के मुक्त RNA; प्रिऑन = केवल संक्रामक प्रोटीन; लाइकेन = शैवाल+कवक (SO₂ सूचक); आद्यजीवाणु (`Ar",
+    "formula_text": "Viroid=Free RNA | Prion=Protein only | Lichen=SO2 indicator",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Biotechnology",
+    "topic_name": "Gel Electrophoresis Ethidium Bromide PCR Taq DNA Pol Elution",
+    "difficulty": "moderate",
+    "question_en": "In **Agarose Gel Electrophoresis**, how do DNA fragments separate across the gel, and how are they visualized & extracted?",
+    "question_hi": "**एगारोज़ जेल वैद्युतकणसंचलन (`Gel Electrophoresis`)** में DNA खंड किस प्रकार पृथक होते हैं, तथा उन्हें कैसे देखा व निकाला (`Elution`) जाता है?",
+    "options_en": [
+      "Positively charged DNA fragments migrate toward Cathode (`-`) with largest fragments moving fastest",
+      "DNA bands appear bright invisible green without any staining under visible moonlight",
+      "Taq polymerase acts inside Gel Electrophoresis to liquefy agarose permanently",
+      "**Negatively charged DNA** migrates toward the **Anode (`+`)** through agarose sieve so **SMALLEST fragments move FARTHEST**; stained with **Ethidium Bromide (`EtBr`)** glowing **bright Orange under UV light**, then cut & extracted (**Elution**)"
+    ],
+    "options_hi": [
+      "DNA धनावेशित होकर कैथोड की ओर जाता है",
+      "बड़े खंड सबसे तेज भागते हैं",
+      "बिना अभिरंजन चांदनी में दिखते हैं",
+      "**ऋणावेशित DNA** एगारोज़ जेल में **धनात्मक एनोड (`+`)** की ओर बढ़ता है जिससे **सबसे छोटे खंड सबसे दूर** जाते हैं; **इथिडियम ब्रोमाइड (`EtBr`)** से अभिरंजित कर **UV प्रकाश में चमकीला नारंगी** देखा जाता है (`क्षालन/Elution`)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Also remember **Chilled Ethanol** precipitates purified DNA (`spooling`), and **`Ca²⁺` divalent cations + `42°C` Heat Shock** make bacterial cells **competent** (`alternative: Biolistics / Gene gun using Gold/Tungsten particles coated with DNA for plant cells; Microinjection for animal cells`)!",
+    "explanation_hi": "ऋणावेशित DNA छोटे खंडों के रूप में एनोड (`+`) की ओर तेज चलता है; `EtBr` + `UV` = चमकीला नारंगी बैंड; काटना = एल्यूशन; ठंडा एथेनॉल = DNA अवक्षेपण (Spooling)।",
+    "shortcut_en": "Also remember **Chilled Ethanol** precipitates purified DNA (`spooling`), and **`Ca²⁺` divalent cations + `42°C` Heat Shock** make bacterial",
+    "shortcut_hi": "ऋणावेशित DNA छोटे खंडों के रूप में एनोड (`+`) की ओर तेज चलता है; `EtBr` + `UV` = चमकीला नारंगी बैंड; काटना = एल्यूशन; ठंडा एथेनॉल = DNA अवक्",
+    "formula_text": "DNA(-)->Anode(+) | Smallest farthest | EtBr+UV=Orange",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Biotech Applications",
+    "topic_name": "Bt Cotton Cry1Ac Cry2Ab RNAi Meloidogyne Adenosine Deaminase ADA",
+    "difficulty": "moderate",
+    "question_en": "Match three **NCERT Class 12 Biotechnology Applications** (**Bt Cotton**, **RNA Interference / RNAi**, **ADA Gene Therapy 1990**) accurately:",
+    "question_hi": "जैव-प्रौद्योगिकी के तीन प्रमुख अनुप्रयोगों (**Bt कपास, RNA हस्तक्षेप/RNAi, ADA जीन थेरेपी**) का सटीक मिलान चुनिए:",
+    "options_en": [
+      "**Bt Cotton** (`Cry1Ac & Cry2Ab` control **cotton bollworms** — alkaline insect gut activates protoxin; `Cry1Ab` controls corn borer); **RNAi** (`Agrobacterium` vector silences specific mRNA protecting tobacco roots against nematode ***Meloidogyne incognita***); **1st Clinical Gene Therapy (`1990`)** = `4-yr girl with ADA deficiency` (`retroviral vector into lymphocytes`, permanent cure requires bone-marrow embryonic stage!)",
+      "Bt toxin kills Bacillus thuringiensis bacteria immediately because bacterial cytoplasm is strongly alkaline",
+      "Cry1Ab controls cotton bollworms while Cry1Ac targets exclusively rice fungi",
+      "RNAi uses dsDNA splicing directly inside human liver viruses"
+    ],
+    "options_hi": [
+      "**Bt कपास** (`Cry1Ac व Cry2Ab` कपास बॉलवर्म नियंत्रण — कीट की क्षारीय आंत में विष सक्रिय); **RNAi** (`तम्बाकू जड़ों की सूत्रकृमि *Meloidogyne incognita* से रक्षा हेतु mRNA साइलेंसिंग`); **प्रथम जीन थेरेपी (`1990`)** = `ADA एंजाइम की कमी`",
+      "Bt विष स्वयं जीवाणु को मार देता है",
+      "Cry1Ab बॉलवर्म हेतु",
+      "RNAi केवल मानव यकृत हेतु"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Also remember **Eli Lilly (`1983`) Humulin (`Human Insulin`)**: synthesized A (`21 AA`) & B (`30 AA`) chains separately inside *E. coli* and linked by **Disulphide bonds** (`skipping the C-peptide present in Proinsulin`)!",
+    "explanation_hi": "Bt कपास (`Cry1Ac/2Ab` = बॉलवर्म; `Cry1Ab` = कॉर्न बोरर; कीट की क्षारीय आंत में सक्रिय); RNAi (`Meloidogyne incognita` निरोधक); ADA जीन थेरेपी (`1990`); ह्यूमुलिन (एली लिली 1983, A व B श्रृंखला डाइसल्फाइड बंध द्वारा जुड़ी, C-पेप्टाइड हटाकर)।",
+    "shortcut_en": "Also remember **Eli Lilly (`1983`) Humulin (`Human Insulin`)**: synthesized A (`21 AA`) & B (`30 AA`) chains separately inside *E. coli* and",
+    "shortcut_hi": "Bt कपास (`Cry1Ac/2Ab` = बॉलवर्म; `Cry1Ab` = कॉर्न बोरर; कीट की क्षारीय आंत में सक्रिय); RNAi (`Meloidogyne incognita` निरोधक); ADA जीन थेरेप",
+    "formula_text": "Bt=Cry1Ac/2Ab(Alkaline gut) | RNAi=Meloidogyne | 1990=ADA",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Plant Physiology",
+    "topic_name": "PGRs Auxin Gibberellin Ethylene ABA Seed Dormancy Bolting",
+    "difficulty": "moderate",
+    "question_en": "Verify which statement accurately describes **Plant Growth Regulators (`PGRs`)** in Agriculture (`NCERT Class XI`):",
+    "question_hi": "कृषि में **पादप वृद्धि नियामकों (`PGRs`: ऑक्सिन, जिबरेलिन, एथिलीन, साइटोकाइनिन, ABA)** के उपयोग के संदर्भ में कौन-सा कथन **पूर्णतः सत्य** है?",
+    "options_en": [
+      "ABA stimulates immediate germination of soaked barley seeds in breweries",
+      "**2,4-D** (`synthetic Auxin`) acts as a selective **dicot weedkiller** leaving monocot lawns intact; **Gibberellins (`GA₃`)** boost sugarcane stem length (`+20 tonnes/acre`) & early seed production in juvenile conifers; **Ethephon (`Ethylene source`)** speeds fruit ripening & promotes **female flowers in cucumbers (`boosting yield`)**",
+      "2,4-D kills rice & wheat crops completely while protecting broadleaf weeds",
+      "Ethephon suppresses all female flowering across cucurbits"
+    ],
+    "options_hi": [
+      "ABA अंकुरण बढ़ाता है",
+      "**2,4-D** (`कृत्रिम ऑक्सिन`) एकबीजपत्री लॉन को हानि पहुँचाए बिना **द्विबीजपत्री खरपतवार नष्ट** करता है; **जिबरेलिन (`GA₃`)** गन्ने की लंबाई बढ़ाता है (`+20 टन/एकड़`); **इथेफॉन (`एथिलीन`)** **खीरे में मादा पुष्पों की संख्या बढ़ाता है** व फल पकाता है",
+      "2,4-D धान-गेहूँ मारता है",
+      "इथेफॉन मादा पुष्प रोकता है"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Bonus PGR distinctions: **Auxins** initiate rooting in stem cuttings & trigger **parthenocarpy in Tomatoes**; **Gibberellins** elongate apples & cause **Bolting (`beet, cabbage`)**; **ABA** is general plant growth **Inhibitor (`antagonist to GAs`)** closing stomata during drought!",
+    "explanation_hi": "2,4-D (द्विबीजपत्री खरपतवारनाशी), GA₃ (गन्ना उत्पादन/बोल्टिंग/माल्टिंग), इथेफॉन/एथिलीन (खीरे में मादा पुष्प + अनानास में समकालिक पुष्पन + टमाटर/सेब पकाना), ABA (जिबरेलिन विरोधी व प्रसुप्ति प्रेरक)।",
+    "shortcut_en": "Bonus PGR distinctions: **Auxins** initiate rooting in stem cuttings & trigger **parthenocarpy in Tomatoes**; **Gibberellins** elongate appl",
+    "shortcut_hi": "2,4-D (द्विबीजपत्री खरपतवारनाशी), GA₃ (गन्ना उत्पादन/बोल्टिंग/माल्टिंग), इथेफॉन/एथिलीन (खीरे में मादा पुष्प + अनानास में समकालिक पुष्पन + टम",
+    "formula_text": "2,4-D=Dicot weedicide | GA=Sugarcane/Bolt | Ethylene=Cucumber female",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Sexual Reproduction Plants",
+    "topic_name": "Pollination Agents Cleistogamous Geitonogamy Xenogamy",
+    "difficulty": "moderate",
+    "question_en": "Compare **Autogamy**, **Geitonogamy**, and **Xenogamy** (`NCERT Sexual Reproduction in Flowering Plants`), AND identify the unique advantage of **Cleistogamous flowers** (`e.g., *Viola, Oxalis, Commelina*`):",
+    "question_hi": "पुष्पीय पादपों में **स्वयुग्मन (`Autogamy`)**, **सजातपुष्पी परागण (`Geitonogamy`)**, व **पर-निषेचन (`Xenogamy`)** की तुलना करें तथा **अनुन्मील्य परागणी (`Cleistogamous`)** पुष्पों का मुख्य लाभ बताइए:",
+    "options_en": [
+      "Geitonogamy always brings new foreign genetic alleles across different plants",
+      "Cleistogamous flowers rely heavily on bright butterflies and wind to open petals",
+      "Water hyacinth and Water lily are exclusively water-pollinated (`hydrophilous`)",
+      "**Geitonogamy** (`pollen moves between two flowers on the SAME plant`) is **functionally cross-pollination** (`needs pollinator`) yet **genetically identical to Autogamy**; **Xenogamy** alone brings **genetically different pollen**; **Cleistogamous flowers NEVER open** -> **assured seed-set even without pollinators**"
+    ],
+    "options_hi": [
+      "Geitonogamy नई विविधता लाता है",
+      "Cleistogamous पुष्प कीटों पर निर्भर",
+      "जलकुंभी व जल लिली जल-परागित हैं",
+      "**सजातपुष्पी परागण (`Geitonogamy` — एक ही पौधे के दो भिन्न पुष्प)** **कार्यात्मक रूप से पर-परागण** किंतु **आनुवंशिक रूप से स्वयुग्मन** के समान है; केवल **Xenogamy** आनुवंशिक विविधता लाती है; **Cleistogamous पुष्प कभी नहीं खुलते** अतः परागणकों के बिना भी **निश्चित बीज निर्माण** होता है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Classic NEET trap (`Water plants!`): **Water hyacinth (`Eichhornia`) & Water lily** emerge above water and are pollinated by **Insects or Wind** (`NOT water!`), whereas **Vallisneria (`freshwater`)** and **Zostera (`marine seagrass`)** are truly **water-pollinated (`Hydrophilous`)** with mucilage-coated pollen!",
+    "explanation_hi": "Geitonogamy = कार्यात्मक पर-परागण पर आनुवंशिक स्व-परागण; Cleistogamous (*Viola, Oxalis, Commelina*) कभी नहीं खुलते (निश्चित बीज); जलकुंभी/वॉटर लिली में परागण **कीट/वायु** द्वारा होता है (`वैलिस्नेरिया व ज़ोस्टेरा जल-परागित`)!",
+    "shortcut_en": "Classic NEET trap (`Water plants!`): **Water hyacinth (`Eichhornia`) & Water lily** emerge above water and are pollinated by **Insects or Wi",
+    "shortcut_hi": "Geitonogamy = कार्यात्मक पर-परागण पर आनुवंशिक स्व-परागण; Cleistogamous (*Viola, Oxalis, Commelina*) कभी नहीं खुलते (निश्चित बीज); जलकुंभी/वॉ",
+    "formula_text": "Geitonogamy=Genetically Autogamy | Cleistogamous=Assured seed set",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Cell Biology",
+    "topic_name": "Endomembrane System ER Golgi Lysosomes Vacuoles Tonoplast",
+    "difficulty": "moderate",
+    "question_en": "Which four organelles constitute the coordinated **Endomembrane System** of a Eukaryotic cell (`unlike Mitochondria, Chloroplasts & Peroxisomes`), and what is the primary enzymatic role of **Golgi Apparatus**?",
+    "question_hi": "यूकैरियोटिक कोशिका के **अंतःझिल्लिका तंत्र (`Endomembrane System`)** में कौन-से चार कोशिकांग सम्मिलित होते हैं, तथा **गॉल्जीकाय (`Golgi Apparatus`)** का मुख्य जैव-रासायनिक कार्य क्या है?",
+    "options_en": [
+      "**ER (`Endoplasmic Reticulum`), Golgi Apparatus, Lysosomes, and Vacuoles**; **Golgi** modifies, packages, and is the prime site for synthesizing **Glycoproteins and Glycolipids** (`cis forming face -> trans maturing face`)",
+      "Mitochondria, Chloroplasts, Ribosomes, and Centrosomes form the Endomembrane System",
+      "Golgi Apparatus solely synthesizes ribosomal DNA directly from mRNA",
+      "Tonoplast allows free passive non-selective diffusion out of plant vacuoles"
+    ],
+    "options_hi": [
+      "**अंतर्द्रव्यी जालिका (`ER`), गॉल्जीकाय (`Golgi`), लाइसोसोम, और रसधानी (`Vacuoles`)**; गॉल्जीकाय पैकेजिंग के साथ **ग्लाइकोप्रोटीन व ग्लाइकोलिपिड** निर्माण का प्रमुख स्थल है",
+      "माइटोकॉन्ड्रिया व क्लोरोप्लास्ट",
+      "गॉल्जीकाय rDNA बनाता है",
+      "टोनोप्लास्ट निष्क्रिय विसरण करता"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Note **`RER`** (`80S ribosomes attached -> protein synthesis`) vs **`SER`** (`lipid & steroid hormone synthesis`). Plant **Tonoplast** actively transports ions **AGAINST concentration gradient** into the vacuole (`making vacuolar concentration much higher than cytoplasm!`).",
+    "explanation_hi": "अंतःझिल्लिका तंत्र = ER + गॉल्जीकाय + लाइसोसोम + रसधानी (माइटोकॉन्ड्रिया/हरितलवक/परऑक्सीसोम शामिल नहीं)। गॉल्जीकाय = ग्लाइकोप्रोटीन व ग्लाइकोलिपिड संश्लेषण।",
+    "shortcut_en": "Note **`RER`** (`80S ribosomes attached -> protein synthesis`) vs **`SER`** (`lipid & steroid hormone synthesis`). Plant **Tonoplast** activ",
+    "shortcut_hi": "अंतःझिल्लिका तंत्र = ER + गॉल्जीकाय + लाइसोसोम + रसधानी (माइटोकॉन्ड्रिया/हरितलवक/परऑक्सीसोम शामिल नहीं)। गॉल्जीकाय = ग्लाइकोप्रोटीन व ग्लाइक",
+    "formula_text": "Endomembrane=ER,Golgi,Lyso,Vacuole | Golgi=Glycoproteins/Glycolipids",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Cell Cycle",
+    "topic_name": "Meiosis Pachytene Zygotene Diplotene Chiasmata Metaphase Plate",
+    "difficulty": "moderate",
+    "question_en": "Match four **Prophase I sub-stages of Meiosis I** (`NCERT Cell Cycle`) accurately to their hallmark events:",
+    "question_hi": "**अर्धसूत्री विभाजन की पूर्वावस्था-I (`Prophase I`)** की चार उप-अवस्थाओं को उनकी मुख्य घटना से सुमेलित कीजिए (`ज़ाइगोटीन, पैकीटीन, डिप्लोटीन, डायकाइनेसिस`):",
+    "options_en": [
+      "Crossing over occurs in Leptotene; Chiasmata first form in Telophase II",
+      "**Zygotene** (`Synapsis — homologous pairing forming Synaptonemal complex & Bivalent/Tetrad`); **Pachytene** (`Recombination nodules + Crossing Over by Recombinase`); **Diplotene** (`Synaptonemal dissolution revealing X-shaped **Chiasmata**`); **Diakinesis** (`Terminalization of Chiasmata`)",
+      "Synaptonemal complex dissolves completely during Zygotene before pairing",
+      "Diakinesis builds the nuclear membrane around tetrads"
+    ],
+    "options_hi": [
+      "लेप्टोटीन में क्रॉसिंग ओवर",
+      "**ज़ाइगोटीन** (`समजात युग्मन / सिनैप्सिस — द्विषट्क/टेट्राड`); **पैकीटीन** (`जीन विनिमय / क्रॉसिंग ओवर`); **डिप्लोटीन** (`कायाज्माटा X-आकृति प्रकट होना`); **डायकाइनेसिस** (`कायाज्माटा का उपांतीभवन / Terminalization`)",
+      "ज़ाइगोटीन में संमिश्र विघटन",
+      "डायकाइनेसिस में केंद्रक झिल्ली निर्माण"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Bonus detail: In oocytes of some **vertebrates**, **Diplotene** can remain suspended (`arrested`) for **months or years** (`Dictyotene`)!",
+    "explanation_hi": "ज़ाइगोटीन (सिनैप्सिस), पैकीटीन (रीकॉम्बिनेज़ द्वारा क्रॉसिंग ओवर), डिप्लोटीन (कायाज्माटा X-संरचना — कुछ कशेरुकियों के अंडाणु में महीनों/वर्षों तक ठहराव), डायकाइनेसिस (उपांतीभवन)।",
+    "shortcut_en": "Bonus detail: In oocytes of some **vertebrates**, **Diplotene** can remain suspended (`arrested`) for **months or years** (`Dictyotene`)!",
+    "shortcut_hi": "ज़ाइगोटीन (सिनैप्सिस), पैकीटीन (रीकॉम्बिनेज़ द्वारा क्रॉसिंग ओवर), डिप्लोटीन (कायाज्माटा X-संरचना — कुछ कशेरुकियों के अंडाणु में महीनों/वर्ष",
+    "formula_text": "Zyg=Synapsis | Pach=CrossingOver | Dip=Chiasmata | Diak=Terminalization",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Molecular Genetics",
+    "topic_name": "Post-Transcriptional Processing Capping Tailing Splicing Split Genes",
+    "difficulty": "moderate",
+    "question_en": "In **Eukaryotic Transcription (`RNA Pol II` making `hnRNA`)**, match the three **Post-Transcriptional Processing modifications** converting precursor `hnRNA` into mature `mRNA`:",
+    "question_hi": "यूकैरियोटिक **अनुलेखन** में `RNA पॉलीमरेज़ II` द्वारा निर्मित **hnRNA** को परिपक्व **mRNA** में बदलने वाली तीन प्रक्रियाओं (**कैपिंग, टेलिंग, स्प्लाइसिंग**) का सही मिलान चुनिए:",
+    "options_en": [
+      "Capping adds Poly-A tail at 3'-end; Tailing deletes all Exons permanently",
+      "Introns represent expressed protein-coding sequences retained in mature mRNA",
+      "**Capping** (`adding Methyl Guanosine Triphosphate **m⁷Gppp** at **5'-end**`); **Tailing** (`200–300 Adenylate Poly-A residues added at **3'-end** independently of template`); **Splicing** (`removing non-coding **Introns** & joining coding **Exons**` — Split Gene arrangement)",
+      "RNA Pol I transcribes mRNA while RNA Pol II makes 5S rRNA exclusively"
+    ],
+    "options_hi": [
+      "3'-सिरे पर कैपिंग व एक्सॉन हटाना",
+      "इंट्रॉन प्रोटीन कोड करते हैं",
+      "**कैपिंग** (`5'-सिरे पर मेथिल ग्वानोसिन ट्राइफॉस्फेट जोड़ना`); **टेलिंग** (`3'-सिरे पर 200–300 एडिनाइलेट पॉली-A पुच्छ जोड़ना`); **स्प्लाइसिंग** (`अव्यक्त **इंट्रॉन** हटाकर **एक्सॉन** जोड़ना`)",
+      "RNA Pol I mRNA बनाता है"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Division of labour among 3 Eukaryotic RNA Polymerases (`ultra-common NEET Q!`): **RNA Pol I** = `rRNAs (28S, 18S, 5.8S)`; **RNA Pol II** = `hnRNA (precursor of mRNA)`; **RNA Pol III** = `tRNA, 5S rRNA, snRNAs`!",
+    "explanation_hi": "5'-कैपिंग (`m⁷Gppp`), 3'-टेलिंग (Poly-A), व स्प्लाइसिंग (इंट्रॉन हटाकर एक्सॉन जोड़ना)। एंजाइम: `Pol I` = 28S/18S/5.8S rRNA; `Pol II` = hnRNA/mRNA; `Pol III` = tRNA, 5S rRNA, snRNA।",
+    "shortcut_en": "Division of labour among 3 Eukaryotic RNA Polymerases (`ultra-common NEET Q!`): **RNA Pol I** = `rRNAs (28S, 18S, 5.8S)`; **RNA Pol II** = `",
+    "shortcut_hi": "5'-कैपिंग (`m⁷Gppp`), 3'-टेलिंग (Poly-A), व स्प्लाइसिंग (इंट्रॉन हटाकर एक्सॉन जोड़ना)। एंजाइम: `Pol I` = 28S/18S/5.8S rRNA; `Pol II` = hnRNA",
+    "formula_text": "Cap=5' m7G | Tail=3' Poly-A | Splice=Cut Introns, Join Exons",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Genetics",
+    "topic_name": "Linkage & Recombination Morgan Drosophila % Distance",
+    "difficulty": "moderate",
+    "question_en": "In *Drosophila melanogaster*, **Thomas Hunt Morgan** found **white eye & yellow body** (`closely linked on X-chromosome`) showed only **`1.3%` recombination**, whereas **white eye & miniature wing** showed **`37.2%` recombination**. Which conclusion holds **TRUE**?",
+    "question_hi": "*ड्रोसोफिला* में मॉर्गन ने पाया कि **सफेद आँख व पीले शरीर** में केवल **`1.3%`** पुनर्संयोजन (`Recombination`) हुआ जबकि **सफेद आँख व लघु पंख** में **`37.2%`** पुनर्संयोजन हुआ। इससे क्या सिद्ध होता है?",
+    "options_en": [
+      "Higher recombination % (`37.2%`) indicates tighter linkage and zero distance between genes",
+      "Genetic map distance can exceed 100% routinely in a single two-point cross",
+      "Morgan proved independent assortment (`50%`) occurs for genes 1 cM apart",
+      "White eye & yellow body genes sit **very tightly linked (`1.3 map units / cM` apart)** on the X-chromosome (`high Linkage, low Crossing Over`), whereas miniature wing sits **much farther away** (`Alfred Sturtevant` built first genetic map from recombination frequencies!)"
+    ],
+    "options_hi": [
+      "37.2% प्रबलतम सहलग्नता है",
+      "दो-बिंदु संकरण में 100% पार",
+      "1 cM पर 50% स्वतंत्र अपव्यूहन",
+      "सफेद आँख व पीला शरीर जीन X-गुणसूत्र पर **अत्यंत निकट स्थित (`1.3 cM`, प्रबल सहलग्नता, कम पुनर्संयोजन)** हैं, जबकि लघु पंख जीन **बहुत दूर स्थित (`37.2 cM`)** है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Inverse rule (`1% Recombination = 1 Map Unit = 1 Centimorgan (cM)`): **Tightly linked (close) genes -> LOW recombination (`1.3%`)**; **Loosely linked (far) genes -> HIGH recombination (up to `50%`!)**.",
+    "explanation_hi": "सहलग्नता (Linkage) जीन दूरी के व्युत्क्रमानुपाती है: निकटतम जीन = उच्च सहलग्नता व न्यूनतम पुनर्संयोजन (`1.3% = 1.3 cM`); दूरस्थ जीन = अधिक पुनर्संयोजन (`37.2%`)।",
+    "shortcut_en": "Inverse rule (`1% Recombination = 1 Map Unit = 1 Centimorgan (cM)`): **Tightly linked (close) genes -> LOW recombination (`1.3%`)**; **Loose",
+    "shortcut_hi": "सहलग्नता (Linkage) जीन दूरी के व्युत्क्रमानुपाती है: निकटतम जीन = उच्च सहलग्नता व न्यूनतम पुनर्संयोजन (`1.3% = 1.3 cM`); दूरस्थ जीन = अधिक प",
+    "formula_text": "1% Recomb = 1 cM | Closer = Tighter Linkage, Lower Recomb",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Plant Anatomy",
+    "topic_name": "Secondary Growth Cork Cambium Phellogen Phellem Phelloderm Lenticels",
+    "difficulty": "moderate",
+    "question_en": "In Woody Dicot Stems (`Secondary Growth`), **Periderm** consists of **`Phellogen`**, **`Phellem`**, and **`Phelloderm`**. Match them accurately (`NCERT Plant Anatomy`):",
+    "question_hi": "काष्ठीय द्विबीजपत्री तने की **द्वितीयक वृद्धि** में **परिचर्म (`Periderm`)** बनाने वाले **`फेलोजेन (Phellogen)`**, **`फेलेम (Phellem)`**, और **`फेलोडर्म (Phelloderm)`** का सही मिलान चुनिए:",
+    "options_en": [
+      "Phellem is the inner living cortex while Phelloderm is dead outer cork",
+      "**Phellogen** = `Cork Cambium` (`meristematic layer`); **Phellem** = `Cork` (`outer impervious Suberin-deposited dead cells`); **Phelloderm** = `Secondary Cortex` (`inner living parenchyma`)",
+      "Bark technically includes exclusively dead suberized cork and excludes secondary phloem",
+      "Lenticels close permanently sealing off all stem gas exchange"
+    ],
+    "options_hi": [
+      "फेलेम आंतरिक वल्कुट है",
+      "**फेलोजेन** = `कॉर्क कैंबियम` (`विभज्योतक`); **फेलेम** = `कॉर्क` (`बाह्य सुबेरिन-युक्त अपारगम्य मृत कोशिकाएँ`); **फेलोडर्म** = `द्वितीयक वल्कुट` (`आंतरिक मृदूतक`)",
+      "छाल में द्वितीयक फ्लोएम नहीं",
+      "वातरंध्र गैस विनिमय रोकते हैं"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Bonus NEET check: **Bark (`non-technical term`)** includes **ALL tissues exterior to Vascular Cambium (`Periderm + Secondary Phloem`)**; **Lenticels** (`lens-shaped openings`) permit **gaseous exchange** through impervious cork!",
+    "explanation_hi": "फेलोजेन (कॉर्क कैंबियम) बाहर की ओर **फेलेम (कॉर्क, सुबेरिन युक्त)** व भीतर की ओर **फेलोडर्म (द्वितीयक वल्कुट)** बनाता है; संवहन कैंबियम के बाहर का पूरा भाग (द्वितीयक फ्लोएम सहित) **छाल (`Bark`)** कहलाता है।",
+    "shortcut_en": "Bonus NEET check: **Bark (`non-technical term`)** includes **ALL tissues exterior to Vascular Cambium (`Periderm + Secondary Phloem`)**; **L",
+    "shortcut_hi": "फेलोजेन (कॉर्क कैंबियम) बाहर की ओर **फेलेम (कॉर्क, सुबेरिन युक्त)** व भीतर की ओर **फेलोडर्म (द्वितीयक वल्कुट)** बनाता है; संवहन कैंबियम के ब",
+    "formula_text": "Phellogen=CorkCambium | Phellem=Cork | Phelloderm=SecCortex",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Respiration & Photo",
+    "topic_name": "Respiratory Quotient RQ Carbohydrates Fats Proteins Organic Acids",
+    "difficulty": "moderate",
+    "question_en": "Match the exact **Respiratory Quotient (`RQ = CO₂ evolved / O₂ consumed`)** values for **Carbohydrates**, **Fats (`Tripalmitin`)**, **Proteins**, and **Organic Acids (`Malic / Oxalic acid`)** (`NCERT Respiration`):",
+    "question_hi": "विभिन्न श्वसन क्रियाधारों — **कार्बोहाइड्रेट, वसा (`ट्राइपामिटिन`), प्रोटीन, तथा कार्बनिक अम्ल** — के **श्वसन गुणांक (`RQ = मुक्त CO₂ / प्रयुक्त O₂`)** का सही मिलान चुनिए:",
+    "options_en": [
+      "**Carbohydrates** = **`1.0`**; **Fats (`Tripalmitin`)** = **`~0.7`** (`< 1`); **Proteins** = **`~0.9`** (`< 1`); **Organic Acids** = **`> 1`** (`e.g., Malic acid 1.33, Oxalic acid 4.0`); **Anaerobic respiration** = **`∞`** (`0 O₂ used`)",
+      "Fats have RQ = 1.33 and Carbohydrates have RQ = 0.7",
+      "Succulents (`Opuntia`) at night evolve excess CO2 giving RQ = 4.0",
+      "Proteins always give RQ = 1.0 identically to Glucose"
+    ],
+    "options_hi": [
+      "**कार्बोहाइड्रेट** = **`1.0`**; **वसा (`ट्राइपामिटिन`)** = **`0.7`**; **प्रोटीन** = **`0.9`**; **कार्बनिक अम्ल** = **`> 1`** (`1.33 से 4.0`); **अवायवीय श्वसन** = **`∞`**",
+      "वसा का RQ = 1.33",
+      "नागफनी में रात को RQ = 4.0",
+      "प्रोटीन का भी 1.0"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Fun CAM/Succulent exception: In **Succulents (*Opuntia*) at night**, incomplete oxidation consumes O₂ forming organic acids with **ZERO CO₂ evolved -> `RQ = 0`**!",
+    "explanation_hi": "RQ मान: कार्बोहाइड्रेट = `1.0`, वसा = `0.7`, प्रोटीन = `0.9`, कार्बनिक अम्ल = `> 1`, अवायवीय = `∞`, और मांसलोद्भिद् (`Opuntia`) में रात्रि के समय `0`।",
+    "shortcut_en": "Fun CAM/Succulent exception: In **Succulents (*Opuntia*) at night**, incomplete oxidation consumes O₂ forming organic acids with **ZERO CO₂ ",
+    "shortcut_hi": "RQ मान: कार्बोहाइड्रेट = `1.0`, वसा = `0.7`, प्रोटीन = `0.9`, कार्बनिक अम्ल = `> 1`, अवायवीय = `∞`, और मांसलोद्भिद् (`Opuntia`) में रात्रि क",
+    "formula_text": "RQ: Carb=1 | Fat=0.7 | Prot=0.9 | OrgAcid>1",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Biotechnology",
+    "topic_name": "Recombinant Selection AmpR TetR BamHI SalI pBR322 Antibiotic",
+    "difficulty": "moderate",
+    "question_en": "In vector **`pBR322`**, a foreign DNA fragment is ligated into the **`BamHI` site** located inside the **Tetracycline resistance (`tet^R`) gene** (leaving `amp^R` intact). When transformed *E. coli* are plated first on **Ampicillin** and then replica-plated onto **Tetracycline**, how do **Recombinants** behave?",
+    "question_hi": "संवाहक **`pBR322`** के **`tet^R` जीन (`BamHI` स्थल)** में बाहरी DNA जोड़ा गया है (`amp^R` सुरक्षित है)। रूपांतरित *E. coli* को **एम्पिसिलिन** और **टेट्रासाइक्लिन** माध्यम पर उगाने पर **पुनर्योगज (`Recombinants`)** कैसा व्यवहार दर्शाएंगे?",
+    "options_en": [
+      "Recombinants grow vigorously on BOTH Ampicillin and Tetracycline",
+      "Recombinants die immediately on Ampicillin while surviving exclusively on Tetracycline",
+      "Non-transformants grow abundantly on both antibiotics",
+      "Recombinants **GROW on Ampicillin** (`distinguishing transformants from non-transformants`) yet **DIE on Tetracycline** (`due to insertional inactivation of tet^R`, whereas non-recombinants grow on BOTH)"
+    ],
+    "options_hi": [
+      "दोनों प्रतिजैविकों पर उगेंगे",
+      "एम्पिसिलिन पर मर जाएंगे",
+      "गैर-रूपांतरित दोनों पर उगेंगे",
+      "पुनर्योगज **एम्पिसिलिन पर उगेंगे** (`रूपांतरित की पहचान`) किंतु **`tet^R` निष्क्रिय होने से टेट्रासाइक्लिन पर मर जाएंगे** (जबकि अपुनर्योगज दोनों पर उगेंगे)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Master NCERT **`pBR322` restriction map**: `tet^R` contains **`BamHI` & `SalI`**; `amp^R` contains **`PstI` & `PvuI`**; `rop` contains **`PvuII`**; upstream polylinker holds **`EcoRI, ClaI, HindIII`**!",
+    "explanation_hi": "`pBR322` के `tet^R` में `BamHI` व `SalI` स्थल हैं: निवेशन से `tet^R` नष्ट हो जाता है अतः पुनर्योगज केवल **एम्पिसिलिन पर जीवित** रहते हैं व **टेट्रासाइक्लिन पर नहीं उगते**।",
+    "shortcut_en": "Master NCERT **`pBR322` restriction map**: `tet^R` contains **`BamHI` & `SalI`**; `amp^R` contains **`PstI` & `PvuI`**; `rop` contains **`Pv",
+    "shortcut_hi": "`pBR322` के `tet^R` में `BamHI` व `SalI` स्थल हैं: निवेशन से `tet^R` नष्ट हो जाता है अतः पुनर्योगज केवल **एम्पिसिलिन पर जीवित** रहते हैं व *",
+    "formula_text": "BamHI in tetR -> Amp+ Tet- = Recombinant",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Plant Reproduction",
+    "topic_name": "Apomixis Polyembryony Citrus Parthenium Mango Nucellar",
+    "difficulty": "moderate",
+    "question_en": "How do **Apomixis (`असंगजनन` — seen in *Asteraceae* & grasses)** and **Polyembryony (`बहुभ्रूणता` — seen in *Citrus* & *Mango*)** benefit farmers using hybrid seeds?",
+    "question_hi": "**असंगजनन (`Apomixis`)** और **बहुभ्रूणता (`Polyembryony` — नींबू, आम)** संकर बीज (`Hybrid Seeds`) उगाने वाले किसानों के लिए अत्यंत लाभकारी क्यों हो सकते हैं?",
+    "options_en": [
+      "Apomixis produces seedless triploid fruits devoid of any embryos (`like Parthenocarpy`)",
+      "Apomixis scrambles hybrid traits every generation through crossing over",
+      "**Apomixis** mimics sexual reproduction to **produce seeds WITHOUT meiosis or fertilization** (`clones fixing hybrid vigour indefinitely without annual segregation`); **Nucellar Polyembryony** (`diploid 2n nucellar cells protruding into embryo sac`) forms **multiple genetically identical diploid embryos**",
+      "Polyembryony occurs solely when 10 male gametes fertilize 10 synergids simultaneously"
+    ],
+    "options_hi": [
+      "बीज रहित फल बनते हैं (अनिषेकफलन)",
+      "संकर गुण हर पीढ़ी में बदलते हैं",
+      "**असंगजनन (`Apomixis`)** बिना अर्धसूत्री विभाजन व निषेचन के **बीज बनाता है (`संकर ओज स्थायी रहता है, हर वर्ष नए महंगे बीज नहीं खरीदने पड़ते`)**; **बीजांडकाय बहुभ्रूणता** (*नींबू, आम*) में `2n` बीजांडकाय कोशिकाएँ अनेक समरूप भ्रूण बनाती हैं",
+      "10 नर युग्मकों से निषेचन"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Distinguish **Parthenocarpy** (`fruit without fertilization -> **seedless** e.g. Banana`) vs **Apomixis** (`**seed** without fertilization -> retains seed propagation & hybrid clone traits`)!",
+    "explanation_hi": "अनिषेकफलन (`Parthenocarpy`) = बिना निषेचन **बीज-रहित फल** (केला); असंगजनन (`Apomixis`) = बिना निषेचन **बीज** (*Asteraceae*, घास); बहुभ्रूणता = नींबू, संतरा, आम।",
+    "shortcut_en": "Distinguish **Parthenocarpy** (`fruit without fertilization -> **seedless** e.g. Banana`) vs **Apomixis** (`**seed** without fertilization -",
+    "shortcut_hi": "अनिषेकफलन (`Parthenocarpy`) = बिना निषेचन **बीज-रहित फल** (केला); असंगजनन (`Apomixis`) = बिना निषेचन **बीज** (*Asteraceae*, घास); बहुभ्रूणता",
+    "formula_text": "Apomixis=Seed w/o fert | Parthenocarpy=Seedless fruit",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Plant Taxonomy",
+    "topic_name": "Solanaceae vs Fabaceae vs Liliaceae Floral Formula Characteristics",
+    "difficulty": "moderate",
+    "question_en": "Identify the **Plant Family** characterized by **persistent calyx (`e.g., Brinjal, Tomato, Chilli, Tobacco, Belladonna, Ashwagandha`)**, **bicarpellary obligately placed syncarpous superior ovary with swollen placenta & axile placentation**, and **epipetalous `5` stamens**:",
+    "question_hi": "**चिरलग्न बाह्यदल (`Persistent Calyx`, जैसे बैंगन, टमाटर, मिर्च, अश्वगंधा)**, **तिर्यक द्विअंडपी ऊर्ध्ववर्ती युक्तांडपी अंडाशय (`स्तंभीय बीजांडन्यास व फूला हुआ बीजांडासन`)**, तथा **`5` दललग्न (`Epipetalous`) पुंकेसर** किस कुल की पहचान हैं?",
+    "options_en": [
+      "**Solanaceae (`Potato family`)**",
+      "Fabaceae (`Papilionaceae` — vexillary aestivation, diadelphous 9+1 stamens, marginal pod)",
+      "Liliaceae (`Monocot` — perianth 3+3, epiphyllous stamens, tricarpellary)",
+      "Brassicaceae (`Mustard` — tetradynamous 2+4 stamens, parietal replum)"
+    ],
+    "options_hi": [
+      "**सोलेनेसी कुल (`Solanaceae` — आलू परिवार)**",
+      "फैबेसी (मटर परिवार)",
+      "लिलिएसी (एकबीजपत्री)",
+      "ब्रैसीकेसी (सरसों)"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Compare 3 classic NCERT floral families: **Fabaceae** (`zygomorphic, vexillary, (9)+1 stamens, monocarpellary marginal`); **Solanaceae** (`actinomorphic, ⊕, epipetalous A5, swollen axile placenta, persistent calyx`); **Liliaceae** (`bracteate, P(3+3) epiphyllous, G(3)` tricarpellary)!",
+    "explanation_hi": "सोलेनेसी (आलू, टमाटर, बैंगन, अश्वगंधा) = दललग्न पुंकेसर, तिरछा द्विअंडपी अंडाशय, चिरलग्न बाह्यदल; फैबेसी = ध्वजक पुष्पदल विन्यास, `(9)+1` द्विसंघी; लिलिएसी = परिदलपुंज `3+3` व परिदललग्न।",
+    "shortcut_en": "Compare 3 classic NCERT floral families: **Fabaceae** (`zygomorphic, vexillary, (9)+1 stamens, monocarpellary marginal`); **Solanaceae** (`a",
+    "shortcut_hi": "सोलेनेसी (आलू, टमाटर, बैंगन, अश्वगंधा) = दललग्न पुंकेसर, तिरछा द्विअंडपी अंडाशय, चिरलग्न बाह्यदल; फैबेसी = ध्वजक पुष्पदल विन्यास, `(9)+1` द्",
+    "formula_text": "Swollen axile + Epipetalous + Persistent calyx = Solanaceae",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Genetics",
+    "topic_name": "Sex Determination XX-XY Grasshopper XX-XO Birds ZZ-ZW Honeybee",
+    "difficulty": "moderate",
+    "question_en": "Match four **Chromosomal Sex-Determination systems** (`NCERT Class XII`) to the organisms where **Male vs Female is Heterogametic**:",
+    "question_hi": "जंतुओं में **लिंग निर्धारण (`Sex Determination`)** की चार प्रणालियों का सही उदाहरण व विषमयुग्मकी (`Heterogametic`) लिंग से मिलान चुनिए:",
+    "options_en": [
+      "In Birds (ZZ-ZW), males produce two types of sperm Z and W",
+      "**XX–XY** (`Human, Drosophila` -> **Male heterogametic**); **XX–XO** (`Grasshopper` -> **Male heterogametic**, `1` less chr); **ZZ–ZW** (`Birds, some Reptiles` -> **Female heterogametic**); **Haplodiploidy** (`Honeybee` -> fertile female `2n = 32` from fertilized egg, **Male drone `n = 16` via Parthenogenesis** — NO father, HAS grandfather!)",
+      "Grasshopper females carry XO while males carry XX chromosomes",
+      "Male honeybee drones (`2n = 32`) are always produced by fertilization"
+    ],
+    "options_hi": [
+      "पक्षियों में नर विषमयुग्मकी होता है",
+      "**XX–XY** (`मानव, ड्रोसोफिला — नर विषमयुग्मकी`); **XX–XO** (`टिड्डा — नर विषमयुग्मकी`); **ZZ–ZW** (`पक्षी — **मादा विषमयुग्मकी**`); **अगुणित-द्विगुणितता** (`मधुमक्खी — नर ड्रोन `n=16` अनिषेकजनन से`)",
+      "टिड्डे में मादा XO होती है",
+      "नर मधुमक्खी द्विगुणित (2n) है"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Look closely at Honeybee (`Haplodiploidy`): Male drones (`n = 16`) undergo **Mitosis (`NOT Meiosis!`)** to produce sperms, and therefore **have a Maternal Grandfather yet NO Father and NO Sons**!",
+    "explanation_hi": "पक्षियों (`ZZ-ZW`) में **मादा (`ZW`)** विषमयुग्मकी होती है; टिड्डे (`XX-XO`) में नर के पास एक कम गुणसूत्र होता है; मधुमक्खी में **नर (`n=16`) समसूत्री विभाजन** से शुक्राणु बनाता है।",
+    "shortcut_en": "Look closely at Honeybee (`Haplodiploidy`): Male drones (`n = 16`) undergo **Mitosis (`NOT Meiosis!`)** to produce sperms, and therefore **h",
+    "shortcut_hi": "पक्षियों (`ZZ-ZW`) में **मादा (`ZW`)** विषमयुग्मकी होती है; टिड्डे (`XX-XO`) में नर के पास एक कम गुणसूत्र होता है; मधुमक्खी में **नर (`n=16`",
+    "formula_text": "Birds=Female ZW | Grasshopper=Male XO | Bee Drone=n=16",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Plant Physiology",
+    "topic_name": "ETS Complexes I to IV & Chemiosmotic ATP Synthase F0-F1",
+    "difficulty": "moderate",
+    "question_en": "Match **Mitochondrial ETS Complexes I, II, III, IV, and V** alongside the mobile electron carriers **Ubiquinone** and **Cytochrome `c`** (`NCERT Cellular Respiration`):",
+    "question_hi": "माइटोकॉन्ड्रियल **ETS कॉम्प्लेक्स I से V** तथा गतिशील इलेक्ट्रॉन वाहकों (**यूबिक्विनोन व साइटोक्रोम `c`**) का सही मिलान चुनिए:",
+    "options_en": [
+      "Complex II pumps 4 protons across the membrane directly while FADH2 gives more ATP than NADH",
+      "**Complex I** (`NADH Dehydrogenase`), **II** (`Succinate Dehydrogenase` — does NOT pump H⁺), **III** (`Cytochrome bc₁`), **IV** (`Cytochrome c Oxidase — contains Cytochromes a, a₃ & 2 Copper centres`), **V** (`ATP Synthase F₀–F₁`); **Cytochrome `c`** = small mobile peripheral protein on **outer surface** of inner membrane linking III -> IV",
+      "Complex IV contains Zinc and Manganese exclusively without any Copper",
+      "F0 is the catalytic ATP-synthesizing headpiece protruding into intermembrane space"
+    ],
+    "options_hi": [
+      "कॉम्प्लेक्स II प्रोटॉन पंप करता है",
+      "**कॉम्प्लेक्स I** (`NADH डिहाइड्रोजिनेज़`), **II** (`सक्सीनेट डिहाइड्रोजिनेज़`), **III** (`साइटोक्रोम bc₁`), **IV** (`साइटोक्रोम c ऑक्सीडेज़: a, a₃ व 2 Cu केंद्र`), **V** (`ATP सिंथेज़ F₀–F₁`); **साइटोक्रोम `c`** बाहरी सतह पर III से IV तक मोबाइल वाहक है",
+      "कॉम्प्लेक्स IV में ताँबा नहीं",
+      "F0 सिरा ATP बनाता है"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Contrast `F₀` vs `F₁`: **`F₀`** is the **integral membrane channel** allowing H⁺ down gradient; **`F₁`** (`peripheral headpiece facing matrix`) catalyzes **`ADP + P_i -> ATP`**! (`1 NADH -> 3 ATP` in old NCERT / `~2.5 ATP`, `1 FADH₂ -> 2 ATP`, net **38 ATP** via malate-aspartate!).",
+    "explanation_hi": "कॉम्प्लेक्स IV में `Cytochrome a, a₃` व `2 Copper` केंद्र होते हैं; साइटोक्रोम `c` कॉम्प्लेक्स III से IV के बीच मोबाइल वाहक है; `F₀` झिल्ली चैनल व `F₁` (मैट्रिक्स की ओर) ATP संश्लेषण करता है।",
+    "shortcut_en": "Contrast `F₀` vs `F₁`: **`F₀`** is the **integral membrane channel** allowing H⁺ down gradient; **`F₁`** (`peripheral headpiece facing matri",
+    "shortcut_hi": "कॉम्प्लेक्स IV में `Cytochrome a, a₃` व `2 Copper` केंद्र होते हैं; साइटोक्रोम `c` कॉम्प्लेक्स III से IV के बीच मोबाइल वाहक है; `F₀` झिल्ली ",
+    "formula_text": "IV=a,a3+2Cu | Cyt c=mobile III->IV | F1=ATP site",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Molecular Genetics",
+    "topic_name": "Human Genome Project Salient Features 3 Billion bp & VNTR",
+    "difficulty": "moderate",
+    "question_en": "Verify accurate numbers from the **Human Genome Project (`HGP`, 1990–2003)** and **DNA Fingerprinting (`Alec Jeffreys`)**:",
+    "question_hi": "**मानव जीनोम परियोजना (`HGP`)** और **DNA फिंगरप्रिंटिंग (`एलेक जेफ्रीज़`)** के सटीक तथ्यों का चयन कीजिए:",
+    "options_en": [
+      "Over 50% of the human genome directly codes for enzymes; Chromosome Y holds 3,000 genes",
+      "DNA Fingerprinting solely sequences coding Exons which stay identical across twins",
+      "Dystrophin is the smallest 50-base human gene on Chromosome 21",
+      "Human genome has **`~3.1647 billion (~3 × 10⁹) bp`** and **`~30,000` genes** (`NOT 80,000–1,40,000!`), **`< 2%` codes for proteins**, largest human gene = **Dystrophin (`2.4 million bases`)**, **Chromosome 1** has most genes (`2,968`) & **Chromosome Y** fewest (`231`); DNA Fingerprinting uses **VNTR (`Minisatellite` Satellite DNA)** polymorphism"
+    ],
+    "options_hi": [
+      "50% जीनोम प्रोटीन कोड करता है",
+      "फिंगरप्रिंटिंग एक्सॉन पर आधारित",
+      "डिस्ट्रोफिन सबसे छोटा जीन",
+      "मानव जीनोम में **`~3164.7 मिलियन (~3×10⁹) bp`** व **`~30,000` जीन**, **`< 2%` भाग ही प्रोटीन कोड** करता है, सबसे बड़ा जीन **डिस्ट्रोफिन (`2.4 मिलियन क्षार`)**, सर्वाधिक जीन **गुणसूत्र 1 (`2968`)** व सबसे कम **Y (`231`)**; DNA फिंगरप्रिंटिंग का आधार **VNTR (`मिनीसैटेलाइट`) बहुरूपता** है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Bonus HGP detail: **`99.9%`** of base sequences are **identical** across all humans — only **`~0.1%` (`~3 × 10⁶` bases + `1.4 million` SNPs)** plus **VNTR repeats (`0.1–20 kb`)** distinguish individuals (`identical ONLY in Monozygotic identical twins`)!",
+    "explanation_hi": "मानव जीनोम में ~30,000 जीन, 2% से कम कोडिंग भाग, 99.9% DNA सभी मनुष्यों में समान, सबसे बड़ा जीन डिस्ट्रोफिन (`2.4 Mb`), गुणसूत्र 1 सर्वाधिक (`2968`), Y न्यूनतम (`231`), व फिंगरप्रिंटिंग आधार `VNTR` बहुरूपता है।",
+    "shortcut_en": "Bonus HGP detail: **`99.9%`** of base sequences are **identical** across all humans — only **`~0.1%` (`~3 × 10⁶` bases + `1.4 million` SNPs)",
+    "shortcut_hi": "मानव जीनोम में ~30,000 जीन, 2% से कम कोडिंग भाग, 99.9% DNA सभी मनुष्यों में समान, सबसे बड़ा जीन डिस्ट्रोफिन (`2.4 Mb`), गुणसूत्र 1 सर्वाधिक ",
+    "formula_text": "HGP: ~30k genes, <2% coding, Chr 1 max/Y min, VNTR",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Plant Growth & Regulators",
+    "topic_name": "Phytohormone Bolting & Apical Dominance",
+    "difficulty": "moderate",
+    "question_en": "Which plant growth regulator induces bolting (internode elongation just prior to flowering) in rosette plants such as beet and cabbage?",
+    "question_hi": "चुकंदर और पत्तागोभी जैसे रोसेट पौधों में पुष्पन से ठीक पहले बोल्टिंग (पर्व दीर्घन) किस पादप वृद्धि नियामक द्वारा प्रेरित होता है?",
+    "options_en": [
+      "Gibberellic Acid (GA3)",
+      "Abscisic Acid (ABA)",
+      "Ethylene",
+      "Kinetin"
+    ],
+    "options_hi": [
+      "जिबरेलिक अम्ल (GA3)",
+      "एब्सिसिक अम्ल (ABA)",
+      "एथिलीन",
+      "काइनेटिन"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Gibberellins promote stem and internode elongation (bolting) in rosette plants; Auxin drives apical dominance and ABA promotes stomatal closure.",
+    "explanation_hi": "जिबरेलिन रोसेट पौधों में पर्व दीर्घन (बोल्टिंग) को प्रेरित करता है; ऑक्सिन शीर्ष प्रभाविता व ABA रंध्र बंद करने के लिए उत्तरदायी है।",
+    "shortcut_en": "Gibberellins promote stem and internode elongation (bolting) in rosette plants; Auxin drives apical dominance and ABA promotes stomatal clos",
+    "shortcut_hi": "जिबरेलिन रोसेट पौधों में पर्व दीर्घन (बोल्टिंग) को प्रेरित करता है; ऑक्सिन शीर्ष प्रभाविता व ABA रंध्र बंद करने के लिए उत्तरदायी है।",
+    "formula_text": "Bolting = Gibberellins | Apical dominance = Auxin | Dormancy = ABA",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Cell Cycle",
+    "topic_name": "Numerical DNA Content & Chromosome Count Mitosis vs Meiosis",
+    "difficulty": "hard",
+    "question_en": "A diploid plant root cell (`2n = 16`, `DNA content in G₁ = 20 pg`) undergoes **Meiosis**. What will be the exact **Chromosome Number (`n` or `2n`)** and **Total DNA Content (`pg`) per daughter nucleus** at **(i) Metaphase I**, and **(ii) Telophase II (`end of Meiosis II`)**?",
+    "question_hi": "एक द्विगुणित पादप कोशिका (`2n = 16`, `G₁ अवस्था में DNA = 20 pg`) में **अर्धसूत्री विभाजन (`Meiosis`)** होता है। **(i) मध्यावस्था-I (`Metaphase I`)** की प्रत्येक कोशिका में तथा **(ii) अंत्यावस्था-II (`Telophase II`)** के प्रत्येक संतति केंद्रक में **गुणसूत्र संख्या व DNA मात्रा** क्रमशः क्या होगी?",
+    "options_en": [
+      "(i) 32 chromosomes, 40 pg; (ii) 8 chromosomes, 20 pg",
+      "(i) 16 chromosomes, 20 pg; (ii) 16 chromosomes, 10 pg",
+      "(i) **16 chromosomes, 40 pg**; (ii) **8 chromosomes, 10 pg**",
+      "(i) 8 chromosomes, 40 pg; (ii) 4 chromosomes, 5 pg"
+    ],
+    "options_hi": [
+      "32 गुणसूत्र, 40 pg; 8, 20 pg",
+      "16, 20 pg; 16, 10 pg",
+      "(i) **16 गुणसूत्र, 40 pg**; (ii) **8 गुणसूत्र, 10 pg**",
+      "8, 40 pg; 4, 5 pg"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Track carefully: `G₁` (`16 chr, 20 pg`) -> `S phase` (`16 chr, 40 pg`) -> **`Metaphase I`: `16 chr, 40 pg`** -> `End of Meiosis I` (`2 cells: 8 chr, 20 pg each`) -> **`End of Meiosis II / Telophase II`: `8 chr, 10 pg each` (`half of G₁!`)**!",
+    "explanation_hi": "क्रम: `G₁` (`16 गुणसूत्र, 20 pg`) -> `S` व `मध्यावस्था-I` (`16 गुणसूत्र, 40 pg`) -> `अर्धसूत्री-I अंत` (`8, 20 pg`) -> **`अर्धसूत्री-II अंत` (`8 गुणसूत्र, 10 pg`)**।",
+    "shortcut_en": "Track carefully: `G₁` (`16 chr, 20 pg`) -> `S phase` (`16 chr, 40 pg`) -> **`Metaphase I`: `16 chr, 40 pg`** -> `End of Meiosis I` (`2 cells",
+    "shortcut_hi": "क्रम: `G₁` (`16 गुणसूत्र, 20 pg`) -> `S` व `मध्यावस्था-I` (`16 गुणसूत्र, 40 pg`) -> `अर्धसूत्री-I अंत` (`8, 20 pg`) -> **`अर्धसूत्री-II अंत`",
+    "formula_text": "Meta I=(2n, 4C) | End Meiosis II=(n, C)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Genetics",
+    "topic_name": "Recombination Distance 3-Point Gene Mapping Linear Order",
+    "difficulty": "hard",
+    "question_en": "Three linked genes `A, B, C` on the same chromosome show pairwise crossover recombination frequencies: **`A–B = 18%`**, **`B–C = 7%`**, and **`A–C = 11%`**. What is the exact **linear order of genes** on the chromosome (`and A–B total distance`)?",
+    "question_hi": "एक ही गुणसूत्र पर स्थित तीन सहलग्न जीनों `A, B, C` की पुनर्संयोजन आवृत्तियाँ **`A–B = 18%`**, **`B–C = 7%`**, तथा **`A–C = 11%`** हैं। गुणसूत्र पर इन तीनों जीनों का **सही रेखीय क्रम (`Linear Order`)** क्या है?",
+    "options_en": [
+      "A — B — C (A and C farthest apart at 18%)",
+      "**`A — C — B`** (with `C` lying between `A` (`11 cM`) and `B` (`7 cM`): `11 + 7 = 18 cM`)",
+      "C — A — B (A lying between C and B)",
+      "Impossible because linked genes cannot exceed 5%"
+    ],
+    "options_hi": [
+      "A — B — C",
+      "**`A — C — B`** (`C`, `A` से `11 cM` तथा `B` से `7 cM` दूरी पर मध्य में है: `11 + 7 = 18 cM`)",
+      "C — A — B",
+      "असंभव स्थिति"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Greatest distance **`A–B = 18%`** places `A` and `B` at the outer ends, and since `11 + 7 = 18`, gene **`C`** sits strictly between them -> **`A–C–B`** (`or B–C–A`)!",
+    "explanation_hi": "सबसे बड़ी दूरी (`A–B = 18`) दोनों सिरों को बताती है, व `11 + 7 = 18` से `C` मध्य में आता है -> **`A–C–B`** (या `B–C–A`)।",
+    "shortcut_en": "Greatest distance **`A–B = 18%`** places `A` and `B` at the outer ends, and since `11 + 7 = 18`, gene **`C`** sits strictly between them -> ",
+    "shortcut_hi": "सबसे बड़ी दूरी (`A–B = 18`) दोनों सिरों को बताती है, व `11 + 7 = 18` से `C` मध्य में आता है -> **`A–C–B`** (या `B–C–A`)।",
+    "formula_text": "Largest gap 18 = ends -> A-C-B",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Genetics",
+    "topic_name": "ABO Blood Group Cross Parent Genotypes Possible Offspring",
+    "difficulty": "hard",
+    "question_en": "A **Father with Blood Group `A`** (`heterozygous I^A i`) and a **Mother with Blood Group `B`** (`heterozygous I^B i`) have children. Which **Blood Groups (`Phenotypes`)** are **genetically POSSIBLE** among their children, and what is the probability of getting an **`O` group child**?",
+    "question_hi": "एक **रक्त समूह `A` (`विषमयुग्मजी I^A i`) पिता** और **रक्त समूह `B` (`विषमयुग्मजी I^B i`) माता** की संतानों में **कौन-कौन से रक्त समूह संभव हैं**, तथा **`O` रक्त समूह वाली संतान** की प्रायिकता क्या होगी?",
+    "options_en": [
+      "Only AB blood group (`100%`) is possible",
+      "Only A and B (`50% each`), zero chance of O or AB",
+      "**ALL 4 Blood Groups (`A, B, AB, and O`)** are possible (`25%` each); probability of **`O` group (`ii`) = `25%` (`1/4`)**",
+      "Probability of O group is 75%"
+    ],
+    "options_hi": [
+      "केवल AB संभव",
+      "केवल A और B",
+      "**सभी चारों रक्त समूह (`A, B, AB तथा O`)** संभव हैं (प्रत्येक `25%`); **`O` समूह (`ii`) की प्रायिकता = `25%` (`1/4`)**",
+      "O की प्रायिकता 75%"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Cross `I^A i × I^B i` yields four equally likely genotypes (`1:1:1:1`): **`I^A I^B` (`AB, 25%`)**, **`I^A i` (`A, 25%`)**, **`I^B i` (`B, 25%`)**, and **`ii` (`O, 25%`)** — demonstrating Multiple Allelism (`3 alleles, 6 genotypes, 4 phenotypes`) + Co-dominance (`AB`)!",
+    "explanation_hi": "`I^A i × I^B i` से चार जीनप्ररूप बनते हैं: `I^A I^B` (`AB`), `I^A i` (`A`), `I^B i` (`B`), तथा `ii` (`O`) — अर्थात **सभी 4 रक्त समूह (`प्रत्येक 25%`)** संभव हैं।",
+    "shortcut_en": "Cross `I^A i × I^B i` yields four equally likely genotypes (`1:1:1:1`): **`I^A I^B` (`AB, 25%`)**, **`I^A i` (`A, 25%`)**, **`I^B i` (`B, 25",
+    "shortcut_hi": "`I^A i × I^B i` से चार जीनप्ररूप बनते हैं: `I^A I^B` (`AB`), `I^A i` (`A`), `I^B i` (`B`), तथा `ii` (`O`) — अर्थात **सभी 4 रक्त समूह (`प्रत्",
+    "formula_text": "IA i × IB i -> A, B, AB, O (25% each)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Sexual Reproduction Plants",
+    "topic_name": "Ploidy Math Endosperm Embryo Nucellus Female 4n x Male 2n",
+    "difficulty": "hard",
+    "question_en": "An inter-ploidy cross is performed where the **Female plant is Tetraploid (`4n`)** and the **Male plant is Diploid (`2n`)**. Find the exact ploidy of the **(i) Embryo** and **(ii) Endosperm (`PEN`)** formed after Double Fertilization:",
+    "question_hi": "एक क्रॉस में **मादा पौधा चतुर्गुणित (`4n`)** तथा **नर पौधा द्विगुणित (`2n`)** है। दोहरे निषेचन के पश्चात् बनने वाले **(i) भ्रूण (`Embryo`)** व **(ii) भ्रूणपोष (`Endosperm`)** की गुणित अवस्था (`Ploidy`) क्रमशः क्या होगी?",
+    "options_en": [
+      "(i) **Embryo = 3n**; (ii) **Endosperm = 5n**",
+      "(i) Embryo = 3n; (ii) Endosperm = 4n",
+      "(i) Embryo = 2n; (ii) Endosperm = 3n",
+      "(i) Embryo = 4n; (ii) Endosperm = 6n"
+    ],
+    "options_hi": [
+      "(i) **भ्रूण = 3n**; (ii) **भ्रूणपोष = 5n**",
+      "3n व 4n",
+      "2n व 3n",
+      "4n व 6n"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Always compute **gamete ploidy FIRST**: Female (`4n`) makes **`2n` Egg** and **`2n + 2n` Polar nuclei** (`4n`); Male (`2n`) makes **`1n` Male gametes**. Syngamy: `2n + 1n = 3n` (**Embryo = `3n`**); Triple Fusion: `2n + 2n + 1n = 5n` (**Endosperm = `5n`**)!",
+    "explanation_hi": "युग्मक: मादा (`4n`) -> अंड (`2n`) व `2` ध्रुवीय केंद्रक (`2n + 2n`); नर (`2n`) -> नर युग्मक (`n`)। भ्रूण `= 2n + n = 3n`; भ्रूणपोष `= 2n + 2n + n = 5n`!",
+    "shortcut_en": "Always compute **gamete ploidy FIRST**: Female (`4n`) makes **`2n` Egg** and **`2n + 2n` Polar nuclei** (`4n`); Male (`2n`) makes **`1n` Mal",
+    "shortcut_hi": "युग्मक: मादा (`4n`) -> अंड (`2n`) व `2` ध्रुवीय केंद्रक (`2n + 2n`); नर (`2n`) -> नर युग्मक (`n`)। भ्रूण `= 2n + n = 3n`; भ्रूणपोष `= 2n + 2",
+    "formula_text": "Female 4n -> egg 2n, polar 2n+2n; Male 2n -> n => Emb 3n, Endo 5n",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Molecular Genetics",
+    "topic_name": "Chargaff Quantitative Base Calculation dsDNA A=22% Find G C",
+    "difficulty": "hard",
+    "question_en": "A purified double-stranded **DNA** sample contains **`22%` Adenine (`A`)** by molar base composition. Using **Chargaff's Rules**, what percentage of the sample is **Cytosine (`C`)** (`and total Pyrimidines T + C`)?",
+    "question_hi": "एक शुद्ध द्वि-रज्जुकीय **DNA** नमूने में **`22%` एडेनीन (`A`)** पाया गया। **चारगाफ नियम** के अनुसार इसमें **साइटोसीन (`C`)** और **कुल पिरिमिडीन (`T + C`)** का प्रतिशत क्रमशः क्या होगा?",
+    "options_en": [
+      "C = 22%, Pyrimidines = 44%",
+      "C = 56%, Pyrimidines = 78%",
+      "C = 39%, Pyrimidines = 61%",
+      "C = 28%, Pyrimidines (T+C) = 50%"
+    ],
+    "options_hi": [
+      "22% व 44%",
+      "56% व 78%",
+      "39% व 61%",
+      "C = 28%, पिरिमिडीन (T+C) = 50%"
+    ],
+    "correct_option": 3,
+    "explanation_en": "In `dsDNA`: `T = A = 22%`. Thus `A + T = 44%`, leaving `G + C = 100 - 44 = 56%`. Since `G = C`, **`C = 56 / 2 = 28%`**! And Purines (`A + G = 22 + 28 = 50%`) ALWAYS equal Pyrimidines (`T + C = 22 + 28 = 50%`).",
+    "explanation_hi": "`T = A = 22%` => `G + C = 100 - 44 = 56%` => `C = 28%`। कुल पिरिमिडीन (`T + C`) सदैव `22 + 28 = 50%` होते हैं।",
+    "shortcut_en": "In `dsDNA`: `T = A = 22%`. Thus `A + T = 44%`, leaving `G + C = 100 - 44 = 56%`. Since `G = C`, **`C = 56 / 2 = 28%`**! And Purines (`A + G ",
+    "shortcut_hi": "`T = A = 22%` => `G + C = 100 - 44 = 56%` => `C = 28%`। कुल पिरिमिडीन (`T + C`) सदैव `22 + 28 = 50%` होते हैं।",
+    "formula_text": "C = (100 - 2×22)/2 = 28%",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Photosynthesis",
+    "topic_name": "C3 vs C4 Temperature Optimum & CO2 Compensation Point",
+    "difficulty": "hard",
+    "question_en": "Compare **C₃ (`Wheat/Tomato`)** vs **C₄ (`Maize/Sorghum`)** plants on **(i) `CO₂` Saturation Point** (`NCERT Photosynthesis`), **(ii) Optimum Temperature**, and **(iii) Photorespiration response to `CO₂` enrichment (`Greenhouse effect`)**:",
+    "question_hi": "**C₃ (`टमाटर/गेहूँ`)** व **C₄ (`मक्का/ज्वार`)** पादपों के मध्य **(i) CO₂ संतृप्ति बिंदु**, **(ii) इष्टतम तापमान**, तथा **(iii) ग्रीनहाउस CO₂ वृद्धि पर प्रतिक्रिया** का सटीक अंतर चुनिए:",
+    "options_en": [
+      "C4 plants show massive yield boost at 600 ppm CO2 while C3 crops die above 360 ppm",
+      "C3 plants perform best at 45°C without photorespiration",
+      "**C₄** saturates early at **`~360 µL/L` (`below current ~420 ppm ambient`)** & thrives at **higher temperatures (`30–40°C`)**; **C₃** saturates ONLY beyond **`> 450 µL/L`**, shows **high Photorespiration**, so **Greenhouse `CO₂` fertilization boosts C₃ yield (`Tomato, Bell pepper`)** much more than C₄",
+      "Both C3 and C4 strictly saturate identically at 100 ppm CO2"
+    ],
+    "options_hi": [
+      "C4 को CO2 वृद्धि से अधिक लाभ",
+      "C3 45°C पर श्रेष्ठ",
+      "**C₄** कम सांद्रता **`~360 µL/L`** पर ही संतृप्त हो जाते हैं व उच्च ताप (`30–40°C`) पर श्रेष्ठ काम करते हैं; **C₃** **`> 450 µL/L`** पर संतृप्त होते हैं अतः **CO₂ बढ़ाने (`ग्रीनहाउस टमाटर/शिमला मिर्च`) से C₃ उपज में भारी वृद्धि** होती है",
+      "दोनों 100 ppm पर संतृप्त"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Notice why Bell Pepper & Tomato (`C₃` greenhouse crops!) respond dramatically to `CO₂` enrichment: higher `[CO₂]` shifts **RuBisCO** from wasteful Oxygenation (`Photorespiration`) back to Carboxylation!",
+    "explanation_hi": "C₄ पहले ही (~360 µL/L पर) संतृप्त हो जाते हैं व प्रकाश-श्वसन नहीं करते; C₃ (>450 µL/L) में CO₂ बढ़ाने से RuBisCO की ऑक्सीजनन हानि (प्रकाश-श्वसन) घटती है व उत्पादन बढ़ता है।",
+    "shortcut_en": "Notice why Bell Pepper & Tomato (`C₃` greenhouse crops!) respond dramatically to `CO₂` enrichment: higher `[CO₂]` shifts **RuBisCO** from wa",
+    "shortcut_hi": "C₄ पहले ही (~360 µL/L पर) संतृप्त हो जाते हैं व प्रकाश-श्वसन नहीं करते; C₃ (>450 µL/L) में CO₂ बढ़ाने से RuBisCO की ऑक्सीजनन हानि (प्रकाश-श्",
+    "formula_text": "C4=360µL/L | C3=>450µL/L (Greenhouse boost)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Plant Growth",
+    "topic_name": "Arithmetic vs Geometric Growth Equations Lt = L0+rt vs W1 = W0 e^rt",
+    "difficulty": "hard",
+    "question_en": "Compare the two mathematical curves of **Plant Growth (`NCERT Class XI`)**: **Arithmetic Growth** (`root elongation at constant rate`) vs **Geometric Growth** (`sigmoid S-curve with Lag, Log/Exponential & Stationary phases`):",
+    "question_hi": "पादप वृद्धि की दो गणितीय प्रणालियों — **अंकगणितीय वृद्धि (`Arithmetic`)** और **ज्यामितीय वृद्धि (`Geometric` — सिग्मॉइड वक्र)** — के सटीक समीकरणों का मिलान चुनिए:",
+    "options_en": [
+      "**Arithmetic**: **`L_t = L₀ + r t`** (`linear plot — 1 daughter cell keeps dividing, 1 differentiates`); **Geometric**: **`W₁ = W₀ e^(r t)`** (`exponential log phase — BOTH progeny divide`; **`r`** = Efficiency Index)",
+      "Arithmetic growth obeys W1 = W0 e^(rt) producing an S-shaped curve",
+      "In Geometric growth, only 1 cell divides forever producing a straight line",
+      "Lag phase is the fastest vertical exponential phase of the sigmoid curve"
+    ],
+    "options_hi": [
+      "**अंकगणितीय**: **`L_t = L₀ + r t`** (`रैखिक ग्राफ — केवल एक संतति विभाजन जारी रखती है`); **ज्यामितीय**: **`W₁ = W₀ e^(r t)`** (`सिग्मॉइड लॉग चरण — दोनों संतति कोशिकाएँ विभाजित होती हैं`)",
+      "अंकगणितीय में S-वक्र व e^(rt)",
+      "ज्यामितीय सीधी रेखा है",
+      "लैग चरण सबसे तेज है"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Also distinguish **Absolute Growth Rate (`AGR = ΔArea / Δt`)** vs **Relative Growth Rate (`RGR = ΔArea / (Initial Area × Δt) × 100%`)** (`example: leaf A 5->10 cm² has higher RGR 100% vs leaf B 50->55 cm² 10%, though BOTH have identical AGR = 5 cm²`)!",
+    "explanation_hi": "अंकगणितीय (`L_t = L₀ + rt`) = रैखिक; ज्यामितीय (`W₁ = W₀ e^(rt)`) = S-आकार का सिग्मॉइड वक्र (`लैग -> लॉग/चरघातांकी -> स्थिर`)।",
+    "shortcut_en": "Also distinguish **Absolute Growth Rate (`AGR = ΔArea / Δt`)** vs **Relative Growth Rate (`RGR = ΔArea / (Initial Area × Δt) × 100%`)** (`ex",
+    "shortcut_hi": "अंकगणितीय (`L_t = L₀ + rt`) = रैखिक; ज्यामितीय (`W₁ = W₀ e^(rt)`) = S-आकार का सिग्मॉइड वक्र (`लैग -> लॉग/चरघातांकी -> स्थिर`)।",
+    "formula_text": "Arith: Lt=L0+rt | Geom: W1=W0 e^(rt)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Sexual Reproduction Plants",
+    "topic_name": "Pollen Tube Entry Porogamy Chalazogamy Mesogamy & Gametogenesis",
+    "difficulty": "hard",
+    "question_en": "How many **Meiotic divisions** are strictly required to produce **`100` Wheat grains (`100` functional Pollen grains + `100` functional Eggs)** in an Angiosperm (`classic NEET calculation`)?",
+    "question_hi": "एक आवृतबीजी पौधे (`जैसे गेहूँ`) में **`100` बीज/दाने** उत्पन्न करने के लिए कुल कितने **अर्धसूत्री विभाजनों (`Meiotic Divisions`)** की आवश्यकता होती है?",
+    "options_en": [
+      "200 meiotic divisions",
+      "50 meiotic divisions",
+      "100 meiotic divisions",
+      "125 meiotic divisions"
+    ],
+    "options_hi": [
+      "200 अर्धसूत्री विभाजन",
+      "50 अर्धसूत्री विभाजन",
+      "100 अर्धसूत्री विभाजन",
+      "125 अर्धसूत्री विभाजन"
+    ],
+    "correct_option": 3,
+    "explanation_en": "To get `100` pollen grains: `1` Microspore Mother Cell (`MMC`) undergoes `1` meiosis -> **`4` functional pollen grains** -> `100 / 4 = 25` meioses. To get `100` eggs: `1` Megaspore Mother Cell yields **ONLY `1` functional megaspore** (`3 degenerate!`) -> **`100` meioses**. Total `= 25 + 100 = 125` (`formula: n + n/4 = 5n/4`)!",
+    "explanation_hi": "`100` परागकण = `100/4 = 25` अर्धसूत्री विभाजन; `100` अंड = `100` अर्धसूत्री विभाजन (`3 गुरुबीजाणु नष्ट होते हैं`)। कुल `= 25 + 100 = 125` (`सूत्र: 5n/4`)!",
+    "shortcut_en": "To get `100` pollen grains: `1` Microspore Mother Cell (`MMC`) undergoes `1` meiosis -> **`4` functional pollen grains** -> `100 / 4 = 25` m",
+    "shortcut_hi": "`100` परागकण = `100/4 = 25` अर्धसूत्री विभाजन; `100` अंड = `100` अर्धसूत्री विभाजन (`3 गुरुबीजाणु नष्ट होते हैं`)। कुल `= 25 + 100 = 125` (`",
+    "formula_text": "n + n/4 = 100 + 25 = 125",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Biotechnology",
+    "topic_name": "Restriction Endonuclease Sticky vs Blunt Ends HindII First Discovered",
+    "difficulty": "hard",
+    "question_en": "Verify the **First Restriction Endonuclease discovered** (`1968`, *Haemophilus influenzae* Rd), its recognition length, and the structural difference between **Sticky (`Cohesive`) Ends** vs **Blunt Ends**:",
+    "question_hi": "**प्रथम खोजा गया प्रतिबंधन एंडोन्यूक्लिएज़ एंजाइम (`HindII`)**, इसके पहचान क्षार युग्मों की लंबाई, व **चिपचिपे (`Sticky`) बनाम कुंद (`Blunt`) सिरों** का सटीक तथ्य चुनिए:",
+    "options_en": [
+      "EcoRI was the first restriction enzyme isolated in 1953 by Watson and Crick",
+      "**`HindII`** (`always cut DNA at a specific **6-base-pair** sequence`); **Sticky ends** (`staggered off-centre cuts leaving **single-stranded overhangs**, e.g., **EcoRI** — easily H-bond with complementary cut DNA for **DNA Ligase**`) vs **Blunt ends** (`cut symmetrically right down the centre`, e.g., **SmaI / EcoRV**)",
+      "Restriction enzymes cut ONLY single-stranded RNA genomes randomly anywhere",
+      "HindII recognizes a 2-bp asymmetric random sequence producing 50-bp overhangs"
+    ],
+    "options_hi": [
+      "EcoRI प्रथम एंजाइम था",
+      "**`HindII`** (`प्रथम खोजा गया, सदैव विशिष्ट **6 क्षार-युग्म** अनुक्रम पर काटता है`); **चिपचिपे सिरे (`Sticky Ends`)** केंद्र से थोड़ा हटकर काटने से **एकल-रज्जुक सिरे** छोड़ते हैं (`जैसे EcoRI`, जो लाइगेज़ द्वारा जुड़ने में सुगम हैं) बनाम **ब्लंट सिरे** (`जैसे SmaI`)",
+      "केवल ssRNA काटते हैं",
+      "HindII 2-bp पर काटता है"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Origin of nomenclature: **`E`** (`Escherichia` genus), **`co`** (`coli` species), **`R`** (`RY13` strain), **`I`** (`1st` enzyme isolated from that strain)!",
+    "explanation_hi": "`HindII` प्रथम प्रतिबंधन एंडोन्यूक्लिएज़ था (6-bp पहचान)। नामकरण नियम (`EcoRI`): `E` = वंश (*Escherichia*), `co` = जाति (*coli*), `R` = प्रभेद (Strain RY13), `I` = खोज का क्रम।",
+    "shortcut_en": "Origin of nomenclature: **`E`** (`Escherichia` genus), **`co`** (`coli` species), **`R`** (`RY13` strain), **`I`** (`1st` enzyme isolated fr",
+    "shortcut_hi": "`HindII` प्रथम प्रतिबंधन एंडोन्यूक्लिएज़ था (6-bp पहचान)। नामकरण नियम (`EcoRI`): `E` = वंश (*Escherichia*), `co` = जाति (*coli*), `R` = प्रभ",
+    "formula_text": "1st=HindII (6-bp) | Sticky=EcoRI overhang | Naming=Genus+Sp+Strain+Order",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Biology — Botany & Genetics",
+    "subject_name": "Cell, Plant Physiology & Molecular Genetics",
+    "chapter_name": "Genetics",
+    "topic_name": "Sex-Linked Cross Carrier Female x Normal Male Haemophilia % Sons",
+    "difficulty": "hard",
+    "question_en": "A **carrier woman (`X^H X^h`) for Haemophilia** (`X-linked recessive`) marries a **clinically normal man (`X^H Y`)**. What percentage of their **SONS ONLY** will be **Haemophilic**, and what is the **overall probability across all children** of having a haemophilic child?",
+    "question_hi": "**हीमोफीलिया (`X-सहलग्न अप्रभावी`) की एक वाहक महिला (`X^H X^h`)** का विवाह एक **सामान्य पुरुष (`X^H Y`)** से होता है। उनके **केवल पुत्रों में से कितने प्रतिशत हीमोफीलिक** होंगे, तथा **सभी संतानों में** हीमोफीलिक संतान होने की कुल प्रायिकता क्या है?",
+    "options_en": [
+      "100% of Sons and 50% of Daughters will suffer Haemophilia",
+      "25% of Sons and 50% of overall children will have Haemophilia",
+      "**50% of Sons** will be Haemophilic (`25%` overall among all children; **0% of Daughters** will have disease, `50%` of daughters carriers)",
+      "0% of Sons because mothers never pass X chromosomes to sons"
+    ],
+    "options_hi": [
+      "100% पुत्र व 50% पुत्रियाँ रोगग्रस्त",
+      "25% पुत्र व 50% कुल",
+      "**50% पुत्र** हीमोफीलिक होंगे (`कुल संतानों में 25%`; **0% पुत्रियाँ** रोगग्रस्त किंतु `50%` पुत्रियाँ वाहक)",
+      "0% पुत्र क्योंकि माँ X नहीं देती"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Cross `X^H X^h × X^H Y`: Daughters = `X^H X^H` (50% normal), `X^H X^h` (50% carrier — **0% diseased!**); Sons = `X^H Y` (50% normal), **`X^h Y` (50% Haemophilic!)** -> `1/4 = 25%` of total children! (`Queen Victoria's royal pedigree!`).",
+    "explanation_hi": "संकरण `X^H X^h × X^H Y` -> पुत्र: 50% सामान्य (`X^H Y`), **50% हीमोफीलिक (`X^h Y`)**; पुत्रियाँ: 50% सामान्य, 50% वाहक (कोई पुत्री रोगग्रस्त नहीं); कुल संतानों में `1/4 = 25%`।",
+    "shortcut_en": "Cross `X^H X^h × X^H Y`: Daughters = `X^H X^H` (50% normal), `X^H X^h` (50% carrier — **0% diseased!**); Sons = `X^H Y` (50% normal), **`X^h",
+    "shortcut_hi": "संकरण `X^H X^h × X^H Y` -> पुत्र: 50% सामान्य (`X^H Y`), **50% हीमोफीलिक (`X^h Y`)**; पुत्रियाँ: 50% सामान्य, 50% वाहक (कोई पुत्री रोगग्रस्त",
+    "formula_text": "50% of Sons (25% total) | 0% Daughters diseased",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "neet-ug",
+      "cuet-ug"
+    ]
+  }
+]

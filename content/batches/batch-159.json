@@ -1,0 +1,1702 @@
+[
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "Kinematics",
+    "topic_name": "Projectile Motion Horizontal Range Maximum Angle 45 Deg",
+    "difficulty": "easy",
+    "question_en": "A projectile is fired with an initial speed of **`40 m/s`** at an angle of **`15°`** above the horizontal (`take g = 10 m/s²`). What is its **horizontal range (`R`)**?",
+    "question_hi": "एक प्रक्षेप्य को क्षैतिज से **`15°` के कोण** पर **`40 मी/से`** की प्रारंभिक चाल से प्रक्षेपित किया जाता है (`g = 10 मी/से²`)। इसकी **क्षैतिज परास (`Range`)** कितनी होगी?",
+    "options_en": [
+      "80 m",
+      "160 m",
+      "40 m",
+      "80√3 m"
+    ],
+    "options_hi": [
+      "80 मी",
+      "160 मी",
+      "40 मी",
+      "80√3 मी"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Range `R = (u² sin 2θ) / g = (1600 × sin 30°) / 10 = 160 × 0.5 = 80 m`. Note complementary angles (`15°` & `75°`) give identical range!",
+    "explanation_hi": "क्षैतिज परास `R = (u² sin 2θ)/g = (1600 × sin 30°)/10 = 80 मीटर`।",
+    "shortcut_en": "Range `R = (u² sin 2θ) / g = (1600 × sin 30°) / 10 = 160 × 0.5 = 80 m`. Note complementary angles (`15°` & `75°`) give identical range!",
+    "shortcut_hi": "क्षैतिज परास `R = (u² sin 2θ)/g = (1600 × sin 30°)/10 = 80 मीटर`।",
+    "formula_text": "R = u² sin(2θ) / g",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "Work Energy Power",
+    "topic_name": "Kinetic Energy Momentum Relation p^2 / 2m Percentage",
+    "difficulty": "easy",
+    "question_en": "If the **linear momentum (`p`)** of a body is increased by **`50%`**, by what **percentage** does its **Kinetic Energy (`K`)** increase?",
+    "question_hi": "यदि किसी पिंड का **रेखीय संवेग (`p`) `50%` बढ़ा दिया जाए**, तो उसकी **गतिज ऊर्जा (`K`)** में कितने **प्रतिशत** की वृद्धि होगी?",
+    "options_en": [
+      "50%",
+      "100%",
+      "225%",
+      "125%"
+    ],
+    "options_hi": [
+      "50%",
+      "100%",
+      "225%",
+      "125%"
+    ],
+    "correct_option": 3,
+    "explanation_en": "`K = p² / (2m) ∝ p²`. New `K' = (1.5)² K = 2.25 K` -> **`+125%` increase** (`50 + 50 + (50×50)/100 = 125%`).",
+    "explanation_hi": "`K = p² / 2m`। संवेग `1.5` गुना होने पर `K' = (1.5)² K = 2.25 K` अर्थात **`125%` वृद्धि**।",
+    "shortcut_en": "`K = p² / (2m) ∝ p²`. New `K' = (1.5)² K = 2.25 K` -> **`+125%` increase** (`50 + 50 + (50×50)/100 = 125%`).",
+    "shortcut_hi": "`K = p² / 2m`। संवेग `1.5` गुना होने पर `K' = (1.5)² K = 2.25 K` अर्थात **`125%` वृद्धि**।",
+    "formula_text": "K ∝ p² -> (1.5² - 1)×100 = 125%",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "Gravitation",
+    "topic_name": "Acceleration Due to Gravity Depth vs Altitude Variation",
+    "difficulty": "easy",
+    "question_en": "At what **altitude (`h`) above Earth's surface** does the acceleration due to gravity **`g'`** drop to **`1/4` (`25%`)** of its surface value `g` (`Earth radius = R`)?",
+    "question_hi": "पृथ्वी की सतह से किस **ऊँचाई (`h`)** पर गुरुत्वीय त्वरण **`g'`**, सतह के मान `g` का **`1/4` (`25%`)** रह जाता है (`पृथ्वी की त्रिज्या = R`)?",
+    "options_en": [
+      "h = R/2",
+      "h = R",
+      "h = 2R",
+      "h = 3R"
+    ],
+    "options_hi": [
+      "h = R/2",
+      "h = R",
+      "h = 2R",
+      "h = 3R"
+    ],
+    "correct_option": 1,
+    "explanation_en": "`g' = g [R / (R + h)]² = g / 4` => `R / (R + h) = 1/2` => `R + h = 2R` => **`h = R`** (`center-to-center distance = 2R`).",
+    "explanation_hi": "`g' = g [R/(R+h)]² = g/4 => R+h = 2R => h = R`।",
+    "shortcut_en": "`g' = g [R / (R + h)]² = g / 4` => `R / (R + h) = 1/2` => `R + h = 2R` => **`h = R`** (`center-to-center distance = 2R`).",
+    "shortcut_hi": "`g' = g [R/(R+h)]² = g/4 => R+h = 2R => h = R`।",
+    "formula_text": "g' = g(R/(R+h))²",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "Rotational Motion",
+    "topic_name": "Moment of Inertia Solid Sphere vs Hollow Sphere Ring Disc",
+    "difficulty": "easy",
+    "question_en": "Four identical-mass (`M`), identical-radius (`R`) bodies roll: **Ring**, **Disc**, **Hollow Sphere**, **Solid Sphere**. Arrange their **Moments of Inertia about centroidal symmetry axis (`I = k MR²`)** from **SMALLEST to LARGEST**:",
+    "question_hi": "समान द्रव्यमान (`M`) व त्रिज्या (`R`) वाली चार वस्तुओं — **वलय (`Ring`)**, **चक्ति (`Disc`)**, **खोखला गोला**, **ठोस गोला** — के **जड़त्व आघूर्ण (`I`)** का **न्यूनतम से अधिकतम (`आरोही`)** सही क्रम क्या है?",
+    "options_en": [
+      "Ring < Disc < Solid Sphere < Hollow Sphere",
+      "Disc < Solid Sphere < Ring < Hollow Sphere",
+      "**Solid Sphere (`2/5 = 0.40`) < Disc (`1/2 = 0.50`) < Hollow Sphere (`2/3 ≈ 0.67`) < Ring (`1.00 MR²`)**",
+      "Hollow Sphere < Solid Sphere < Disc < Ring"
+    ],
+    "options_hi": [
+      "वलय < चक्ति < ठोस गोला",
+      "चक्ति < ठोस गोला < वलय",
+      "**ठोस गोला (`2/5 MR²`) < चक्ति (`1/2 MR²`) < खोखला गोला (`2/3 MR²`) < वलय (`MR²`)**",
+      "खोखला < ठोस < चक्ति"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Comparing `k` (`I = k MR²`): Solid Sphere (`0.4`) wins rolling races down an incline (`lowest k -> highest acceleration g sin θ / (1 + k)`), whereas Ring (`k = 1`) arrives last!",
+    "explanation_hi": "जड़त्व आघूर्ण गुणांक `k`: ठोस गोला (`0.4`) < चक्ति (`0.5`) < खोखला गोला (`0.67`) < वलय (`1.0`)। नत तल पर लुढ़कने में ठोस गोला सबसे पहले नीचे पहुँचता है!",
+    "shortcut_en": "Comparing `k` (`I = k MR²`): Solid Sphere (`0.4`) wins rolling races down an incline (`lowest k -> highest acceleration g sin θ / (1 + k)`),",
+    "shortcut_hi": "जड़त्व आघूर्ण गुणांक `k`: ठोस गोला (`0.4`) < चक्ति (`0.5`) < खोखला गोला (`0.67`) < वलय (`1.0`)। नत तल पर लुढ़कने में ठोस गोला सबसे पहले नीचे",
+    "formula_text": "0.4 SolidSph < 0.5 Disc < 0.67 HollowSph < 1 Ring",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "Thermodynamics",
+    "topic_name": "Carnot Engine Ideal Maximum Efficiency Kelvin Formula",
+    "difficulty": "easy",
+    "question_en": "A **Carnot heat engine** operates between a source reservoir at **`327°C`** and a sink at **`27°C`**. Calculate its **maximum theoretical efficiency (`η`)**:",
+    "question_hi": "एक **कार्नो ऊष्मा इंजन (`Carnot Engine`)** **`327°C`** के स्रोत और **`27°C`** के सिंक के मध्य कार्य करता है। इसकी **अधिकतम सैद्धांतिक दक्षता (`η`)** कितनी होगी?",
+    "options_en": [
+      "50%",
+      "91.7%",
+      "25%",
+      "60%"
+    ],
+    "options_hi": [
+      "50%",
+      "91.7%",
+      "25%",
+      "60%"
+    ],
+    "correct_option": 0,
+    "explanation_en": "ALWAYS convert to **Kelvin**: `T₁ = 327 + 273 = 600 K`, `T₂ = 27 + 273 = 300 K`. `η = 1 - T₂/T₁ = 1 - 300/600 = 0.50 = 50%`!",
+    "explanation_hi": "केल्विन में बदलें: `T₁ = 600 K`, `T₂ = 300 K`। दक्षता `η = (1 - 300/600) × 100 = 50%`।",
+    "shortcut_en": "ALWAYS convert to **Kelvin**: `T₁ = 327 + 273 = 600 K`, `T₂ = 27 + 273 = 300 K`. `η = 1 - T₂/T₁ = 1 - 300/600 = 0.50 = 50%`!",
+    "shortcut_hi": "केल्विन में बदलें: `T₁ = 600 K`, `T₂ = 300 K`। दक्षता `η = (1 - 300/600) × 100 = 50%`।",
+    "formula_text": "1 - T2(K)/T1(K)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "SHM & Waves",
+    "topic_name": "Simple Pendulum Time Period Length Quadrupled",
+    "difficulty": "easy",
+    "question_en": "If the effective length of a **Simple Pendulum** is increased to **`9 times`** its original length (`keeping g constant`), its **Time Period (`T`)** becomes:",
+    "question_hi": "यदि एक **सरल लोलक** की प्रभावी लंबाई **`9 गुना`** कर दी जाए (`g` नियत), तो उसका **आवर्तकाल (`T`)** कितने गुना हो जाएगा?",
+    "options_en": [
+      "9 times",
+      "81 times",
+      "1/3 times",
+      "3 times"
+    ],
+    "options_hi": [
+      "9 गुना",
+      "81 गुना",
+      "1/3 गुना",
+      "3 गुना"
+    ],
+    "correct_option": 3,
+    "explanation_en": "`T = 2π√(L/g) ∝ √L`. Thus `T' / T = √9 = 3 times`!",
+    "explanation_hi": "`T ∝ √L`, अतः लंबाई `9` गुना करने पर आवर्तकाल `√9 = 3 गुना` हो जाएगा।",
+    "shortcut_en": "`T = 2π√(L/g) ∝ √L`. Thus `T' / T = √9 = 3 times`!",
+    "shortcut_hi": "`T ∝ √L`, अतः लंबाई `9` गुना करने पर आवर्तकाल `√9 = 3 गुना` हो जाएगा।",
+    "formula_text": "T ∝ √L",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "Electrostatics",
+    "topic_name": "Equipotential Surfaces & Electric Field Angle 90 Deg",
+    "difficulty": "easy",
+    "question_en": "What is the angle between an **Electric Field line (`E`)** and an **Equipotential Surface**, and how much work is done moving a charge `q` between two points on the same equipotential surface?",
+    "question_hi": "**विद्युत क्षेत्र रेखा (`E`)** और **समविभव पृष्ठ (`Equipotential Surface`)** के बीच का कोण कितना होता है, तथा समविभव पृष्ठ पर किसी आवेश `q` को ले जाने में किया गया कार्य कितना होता है?",
+    "options_en": [
+      "**`90°` (`perpendicular`)**; **Work Done = `0 Joules`** (`since W = q·ΔV and ΔV = 0`)",
+      "0° (parallel); Work = qEd",
+      "45°; Work = ½qV²",
+      "180°; Work = infinite"
+    ],
+    "options_hi": [
+      "**`90°` (`लंबवत`)**; **किया गया कार्य = `0 जूल`** (`W = q·ΔV = 0`)",
+      "0°; कार्य = qEd",
+      "45°; कार्य = ½qV²",
+      "180°; अनंत कार्य"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Since `dV = -E·dr = -E dr cos θ = 0` on an equipotential surface, `cos θ = 0 => θ = 90°`, and work done `qΔV = 0`!",
+    "explanation_hi": "समविभव पृष्ठ पर विभवांतर `ΔV = 0` होने से कार्य `W = qΔV = 0` तथा विद्युत क्षेत्र सदैव पृष्ठ के **`90°` लंबवत** होता है।",
+    "shortcut_en": "Since `dV = -E·dr = -E dr cos θ = 0` on an equipotential surface, `cos θ = 0 => θ = 90°`, and work done `qΔV = 0`!",
+    "shortcut_hi": "समविभव पृष्ठ पर विभवांतर `ΔV = 0` होने से कार्य `W = qΔV = 0` तथा विद्युत क्षेत्र सदैव पृष्ठ के **`90°` लंबवत** होता है।",
+    "formula_text": "E ⊥ Equipotential | W = 0",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "Current Electricity",
+    "topic_name": "Wire Stretched to Double Length New Resistance 4R",
+    "difficulty": "easy",
+    "question_en": "A uniform copper wire of resistance **`12 Ω`** is stretched uniformly until its **length becomes doubled (`2L`)** keeping total volume constant. Find its **new resistance (`R'`)**:",
+    "question_hi": "**`12 Ω`** प्रतिरोध वाले एक समान तांबे के तार को खींचकर उसकी **लंबाई दोगुनी (`2L`)** कर दी जाती है (आयतन नियत)। इसका **नया प्रतिरोध (`R'`)** क्या होगा?",
+    "options_en": [
+      "24 Ω",
+      "48 Ω",
+      "6 Ω",
+      "3 Ω"
+    ],
+    "options_hi": [
+      "24 Ω",
+      "48 Ω",
+      "6 Ω",
+      "3 Ω"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Since Volume `V = A·L` is conserved when stretching, doubling `L` halves area `A`. Thus `R' = ρ(2L)/(A/2) = 4R = 4 × 12 = 48 Ω` (`n² R` rule)!",
+    "explanation_hi": "खींचकर लंबाई `n` गुना करने पर (`आयतन नियत`) प्रतिरोध `n²` गुना हो जाता है: `R' = 2² × 12 = 48 Ω`।",
+    "shortcut_en": "Since Volume `V = A·L` is conserved when stretching, doubling `L` halves area `A`. Thus `R' = ρ(2L)/(A/2) = 4R = 4 × 12 = 48 Ω` (`n² R` rule",
+    "shortcut_hi": "खींचकर लंबाई `n` गुना करने पर (`आयतन नियत`) प्रतिरोध `n²` गुना हो जाता है: `R' = 2² × 12 = 48 Ω`।",
+    "formula_text": "Stretch n times -> R' = n²R",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "Magnetism",
+    "topic_name": "Lorentz Force Circular Path Radius mv/qB Cyclotron",
+    "difficulty": "easy",
+    "question_en": "A proton enters a uniform magnetic field `B` perpendicular to `B` with speed `v`. Which expression gives the **radius (`r`)** of its circular path, and how much **work** does the magnetic force perform on the proton?",
+    "question_hi": "एक प्रोटॉन वेग `v` से एकसमान चुंबकीय क्षेत्र `B` के लंबवत प्रवेश करता है। इसके वृत्ताकार पथ की **त्रिज्या (`r`)** और चुंबकीय बल द्वारा किया गया **कार्य (`Work`)** कितना होगा?",
+    "options_en": [
+      "r = qB / (mv); Work = qvBR",
+      "r = mv² / (qB); Work = ½mv²",
+      "**`r = mv / (qB)`**; **Work Done = `0`** (`magnetic Lorentz force q(v×B) is always perpendicular to velocity v`)",
+      "Straight parabolic line; Work = qB"
+    ],
+    "options_hi": [
+      "r = qB/mv; कार्य = qvBR",
+      "r = mv²/qB",
+      "**`r = mv / (qB)`**; **किया गया कार्य = `0`** (`चुंबकीय बल सदैव वेग v के लंबवत होने से गतिज ऊर्जा नहीं बदलता`)",
+      "सीधी रेखा"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Notice a pure **static magnetic field** only deflects direction (`changes momentum direction, NOT speed or KE!`), whereas its **Angular Frequency `ω = qB / m`** is independent of speed!",
+    "explanation_hi": "स्थिर चुंबकीय क्षेत्र केवल दिशा बदलता है (`चाल, गतिज ऊर्जा नियत, कार्य = 0`); त्रिज्या `r = mv/qB` तथा आवृत्ति वेग से स्वतंत्र होती है।",
+    "shortcut_en": "Notice a pure **static magnetic field** only deflects direction (`changes momentum direction, NOT speed or KE!`), whereas its **Angular Freq",
+    "shortcut_hi": "स्थिर चुंबकीय क्षेत्र केवल दिशा बदलता है (`चाल, गतिज ऊर्जा नियत, कार्य = 0`); त्रिज्या `r = mv/qB` तथा आवृत्ति वेग से स्वतंत्र होती है।",
+    "formula_text": "r = mv/qB | Magnetic Work = 0",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "Optics",
+    "topic_name": "Total Internal Reflection Critical Angle Diamond Water",
+    "difficulty": "easy",
+    "question_en": "Which two mandatory conditions are required for **Total Internal Reflection (`TIR`)** (`the principle behind Optical Fibres and Diamond brilliance`)?",
+    "question_hi": "**पूर्ण आंतरिक परावर्तन (`TIR` — ऑप्टिकल फाइबर व हीरे की चमक का सिद्धांत)** के लिए कौन-सी **दो अनिवार्य शर्तें** हैं?",
+    "options_en": [
+      "(1) Rarer to Denser; (2) Angle of incidence = 0°",
+      "(1) Denser to Rarer; (2) Angle of incidence < Critical angle",
+      "TIR works strictly only with ultraviolet X-rays in vacuum",
+      "(1) Light must travel from a **Denser medium to a Rarer medium** (`μ₁ > μ₂`), AND (2) **Angle of incidence `i > Critical angle i_c`** (`where sin i_c = μ₂/μ₁`)"
+    ],
+    "options_hi": [
+      "विरल से सघन व i = 0°",
+      "आपतन कोण < क्रांतिक कोण",
+      "केवल X-रे में",
+      "(1) प्रकाश **सघन माध्यम से विरल माध्यम** में जाए (`μ₁ > μ₂`), और (2) **आपतन कोण `i > क्रांतिक कोण i_c`** (`जहाँ sin i_c = 1/μ`)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Core optical fibre `μ_core > μ_cladding` satisfies condition (1)! Critical angle of Diamond (`μ ≈ 2.42`) is tiny (`~24.4°`), trapping light via multiple TIRs.",
+    "explanation_hi": "TIR शर्तें: सघन -> विरल माध्यम तथा `i > i_c`। ऑप्टिकल फाइबर में कोर का अपवर्तनांक क्लैडिंग से अधिक होता है।",
+    "shortcut_en": "Core optical fibre `μ_core > μ_cladding` satisfies condition (1)! Critical angle of Diamond (`μ ≈ 2.42`) is tiny (`~24.4°`), trapping light ",
+    "shortcut_hi": "TIR शर्तें: सघन -> विरल माध्यम तथा `i > i_c`। ऑप्टिकल फाइबर में कोर का अपवर्तनांक क्लैडिंग से अधिक होता है।",
+    "formula_text": "TIR: Denser->Rarer & i > i_c",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "Modern Physics",
+    "topic_name": "Bohr Hydrogen Atom Radius & Energy Proportionality n^2",
+    "difficulty": "easy",
+    "question_en": "In **Bohr's model of the Hydrogen atom**, how do the **orbit radius (`r_n`)** and **total electron energy (`E_n`)** depend on the principal quantum number **`n`** (`1, 2, 3...`), and what is **`E₂`** (`given E₁ = -13.6 eV`)?",
+    "question_hi": "**बोहर के हाइड्रोजन परमाणु मॉडल** में **`n`वीं कक्षा की त्रिज्या (`r_n`)** व **ऊर्जा (`E_n`)** क्वांटम संख्या `n` पर कैसे निर्भर करती हैं, तथा `E₁ = -13.6 eV` होने पर **`E₂`** का मान क्या होगा?",
+    "options_en": [
+      "r_n ∝ 1/n² and E_n ∝ n²; E2 = -54.4 eV",
+      "**`r_n ∝ n²`** and **`E_n ∝ -1 / n²`**; **`E₂ = -3.4 eV`** (`= -13.6 / 4`)",
+      "r_n ∝ n and E_n ∝ -1/n; E2 = -6.8 eV",
+      "Both radius and energy stay constant for all n"
+    ],
+    "options_hi": [
+      "r ∝ 1/n²; E2 = -54.4 eV",
+      "**`r_n ∝ n²`** और **`E_n ∝ -1 / n²`**; **`E₂ = -3.4 eV`** (`= -13.6 / 2²`)",
+      "r ∝ n; E2 = -6.8 eV",
+      "दोनों नियत"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Bohr Hydrogen handy values: `r_n = 0.529 (n²/Z) Å`; `v_n ∝ Z/n`; `E_n = -13.6 (Z²/n²) eV` (`E₁ = -13.6, E₂ = -3.4, E₃ = -1.51 eV`)!",
+    "explanation_hi": "`r_n ∝ n²`, `v_n ∝ 1/n`, व `E_n = -13.6/n² eV` (`E₂ = -13.6/4 = -3.4 eV`)।",
+    "shortcut_en": "Bohr Hydrogen handy values: `r_n = 0.529 (n²/Z) Å`; `v_n ∝ Z/n`; `E_n = -13.6 (Z²/n²) eV` (`E₁ = -13.6, E₂ = -3.4, E₃ = -1.51 eV`)!",
+    "shortcut_hi": "`r_n ∝ n²`, `v_n ∝ 1/n`, व `E_n = -13.6/n² eV` (`E₂ = -13.6/4 = -3.4 eV`)।",
+    "formula_text": "r∝n² | E=-13.6/n² -> E2=-3.4 eV",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "Units & Dimensions",
+    "topic_name": "Dimensional Formula of Planck Constant vs Angular Momentum",
+    "difficulty": "easy",
+    "question_en": "Which two physical quantities share the **EXACT SAME dimensional formula `[M¹ L² T⁻¹]`**?",
+    "question_hi": "निम्नलिखित में से किन दो भौतिक राशियों का **विमीय सूत्र `[M¹ L² T⁻¹]`** पूर्णतः समान होता है?",
+    "options_en": [
+      "**Planck's Constant (`h`)** and **Angular Momentum (`L = mvr`)**",
+      "Force and Impulse",
+      "Torque and Momentum",
+      "Surface Tension and Pressure"
+    ],
+    "options_hi": [
+      "**प्लांक नियतांक (`h`)** और **कोणीय संवेग (`L = mvr`)**",
+      "बल व आवेग",
+      "बल आघूर्ण व संवेग",
+      "पृष्ठ तनाव व दाब"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Verify: `h = E/ν = [ML²T⁻²] / [T⁻¹] = [ML²T⁻¹]`; `L = mvr = [M][LT⁻¹][L] = [ML²T⁻¹]`! (Notice Bohr quantized `L = n h / 2π` precisely because their dimensions match!). Other famous equal pairs: `Torque & Work/Energy`, `Stress/Pressure/Young's Modulus`, `Impulse & Linear Momentum`.",
+    "explanation_hi": "प्लांक नियतांक `h = E/ν` तथा कोणीय संवेग `L = mvr` दोनों की विमा `[M¹L²T⁻¹]` होती है।",
+    "shortcut_en": "Verify: `h = E/ν = [ML²T⁻²] / [T⁻¹] = [ML²T⁻¹]`; `L = mvr = [M][LT⁻¹][L] = [ML²T⁻¹]`! (Notice Bohr quantized `L = n h / 2π` precisely becaus",
+    "shortcut_hi": "प्लांक नियतांक `h = E/ν` तथा कोणीय संवेग `L = mvr` दोनों की विमा `[M¹L²T⁻¹]` होती है।",
+    "formula_text": "[ML²T⁻¹] = h & Angular Momentum",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "Semiconductors",
+    "topic_name": "p-n Junction Diode Forward vs Reverse Bias Zener Voltage Regulator",
+    "difficulty": "easy",
+    "question_en": "Match a **Zener Diode**, a **Photodiode**, and a **Half-Wave Rectifier (`50 Hz` AC input)** accurately:",
+    "question_hi": "अर्धचालक युक्तियों — **ज़ेनर डायोड (`Zener`)**, **फोटोडायोड**, और **अर्ध-तरंग दिष्टकारी (`50 Hz` इनपुट)** — का सही मिलान चुनिए:",
+    "options_en": [
+      "Zener Diode works exclusively in Forward Bias below 0.1 V",
+      "LED operates in deep Reverse Breakdown emitting photons",
+      "**Zener Diode** works in **Reverse Breakdown (`Voltage Regulator`)**; **Photodiode** operates in **Reverse Bias (`photocurrent ∝ light intensity`)**; Half-Wave Rectifier output ripple frequency = **`50 Hz`** (`Full-Wave = 100 Hz`)",
+      "Full-Wave Rectifier output frequency drops to 25 Hz from 50 Hz mains"
+    ],
+    "options_hi": [
+      "ज़ेनर अग्र अभिनति में",
+      "LED पश्य भंजन में",
+      "**ज़ेनर डायोड** **पश्य अभिनति भंजन (`Reverse Bias` — वोल्टेज नियामक)** में; **फोटोडायोड** **पश्य अभिनति (`Reverse Bias`)** में; अर्ध-तरंग दिष्टकारी की आवृत्ति **`50 Hz`** (`पूर्ण-तरंग = 100 Hz`)",
+      "पूर्ण-तरंग में 25 Hz"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Quick NCERT Class 12 Diode cheat sheet: `LED` & `Solar Cell` (`unbiased photovoltaic`) vs `Photodiode` (**Reverse**) vs `Zener` (**Reverse Breakdown**)!",
+    "explanation_hi": "ज़ेनर (पश्य भंजन - वोल्टेज रेगुलेटर), फोटोडायोड (पश्य अभिनति), LED (अग्र अभिनति); 50 Hz AC पर अर्ध-तरंग आउटपुट = 50 Hz व पूर्ण-तरंग = 100 Hz।",
+    "shortcut_en": "Quick NCERT Class 12 Diode cheat sheet: `LED` & `Solar Cell` (`unbiased photovoltaic`) vs `Photodiode` (**Reverse**) vs `Zener` (**Reverse B",
+    "shortcut_hi": "ज़ेनर (पश्य भंजन - वोल्टेज रेगुलेटर), फोटोडायोड (पश्य अभिनति), LED (अग्र अभिनति); 50 Hz AC पर अर्ध-तरंग आउटपुट = 50 Hz व पूर्ण-तरंग = 100 Hz",
+    "formula_text": "Zener=Rev Voltage Reg | Photo=Rev | LED=Fwd",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "Fluids & Elasticity",
+    "topic_name": "Terminal Velocity Stokes Law Radius Squared Proportionality",
+    "difficulty": "easy",
+    "question_en": "According to **Stokes' Law** in a viscous fluid, if a small spherical raindrop of radius **`r`** attains terminal velocity **`v`**, what will be the **terminal velocity** of a drop of the same material with **radius `2r`**?",
+    "question_hi": "श्यान द्रव में **स्टोक्स नियम** के अनुसार यदि **`r`** त्रिज्या की एक छोटी गोलाकार बूँद का **सीमांत वेग (`Terminal Velocity`) `v`** है, तो **`2r`** त्रिज्या वाली उसी द्रव की बड़ी बूँद का सीमांत वेग क्या होगा?",
+    "options_en": [
+      "2v",
+      "8v",
+      "v/4",
+      "4v"
+    ],
+    "options_hi": [
+      "2v",
+      "8v",
+      "v/4",
+      "4v"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Terminal velocity `v_t = 2 r² (ρ - σ)g / (9η) ∝ r²`. Doubling radius `r -> 2r` quadruples terminal velocity to **`4v`**!",
+    "explanation_hi": "सीमांत वेग `v_t ∝ r²`, अतः त्रिज्या दोगुनी (`2r`) करने पर सीमांत वेग **`2² = 4v`** हो जाएगा।",
+    "shortcut_en": "Terminal velocity `v_t = 2 r² (ρ - σ)g / (9η) ∝ r²`. Doubling radius `r -> 2r` quadruples terminal velocity to **`4v`**!",
+    "shortcut_hi": "सीमांत वेग `v_t ∝ r²`, अतः त्रिज्या दोगुनी (`2r`) करने पर सीमांत वेग **`2² = 4v`** हो जाएगा।",
+    "formula_text": "v_t ∝ r² -> 4v",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "AC & EMI",
+    "topic_name": "Transformer Step-Up Step-Down Turns Ratio Frequency Unchanged",
+    "difficulty": "easy",
+    "question_en": "An ideal **Transformer** steps up **`220 V` AC (`50 Hz`)** to **`1,100 V` AC**. If the primary coil carries **`10 A`**, find the **secondary current (`I_s`)** and **secondary frequency (`f_s`)**:",
+    "question_hi": "एक आदर्श **ट्रांसफार्मर (`50 Hz`)** वोल्टेज को **`220 V`** से बढ़ाकर **`1,100 V`** करता है। यदि प्राथमिक कुंडली में धारा **`10 A`** हो, तो **द्वितीयक धारा (`I_s`)** और **आवृत्ति (`f_s`)** क्या होगी?",
+    "options_en": [
+      "50 A, 250 Hz",
+      "2 A, 50 Hz",
+      "2 A, 250 Hz",
+      "10 A, 10 Hz"
+    ],
+    "options_hi": [
+      "50 A, 250 Hz",
+      "2 A, 50 Hz",
+      "2 A, 250 Hz",
+      "10 A, 10 Hz"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Conservation of Power (`V_p I_p = V_s I_s`): `220 × 10 = 1100 × I_s` => **`I_s = 2 A`**. A transformer **NEVER changes AC frequency** (`stays 50 Hz`) and **does NOT work on steady DC**!",
+    "explanation_hi": "शक्ति संरक्षण (`V_p I_p = V_s I_s`): `220×10 = 1100×I_s => I_s = 2 A`। ट्रांसफार्मर **आवृत्ति (`50 Hz`) नहीं बदलता** और केवल AC पर कार्य करता है।",
+    "shortcut_en": "Conservation of Power (`V_p I_p = V_s I_s`): `220 × 10 = 1100 × I_s` => **`I_s = 2 A`**. A transformer **NEVER changes AC frequency** (`stay",
+    "shortcut_hi": "शक्ति संरक्षण (`V_p I_p = V_s I_s`): `220×10 = 1100×I_s => I_s = 2 A`। ट्रांसफार्मर **आवृत्ति (`50 Hz`) नहीं बदलता** और केवल AC पर कार्य करत",
+    "formula_text": "Vp Ip = Vs Is | f unchanged",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "Laws of Motion",
+    "topic_name": "Two-Block Pulley Atwood Machine Tension & Acceleration",
+    "difficulty": "moderate",
+    "question_en": "Two masses **`m₁ = 6 kg`** and **`m₂ = 4 kg`** hang over a smooth massless frictionless pulley (`Atwood machine`, `g = 10 m/s²`). Calculate the **acceleration (`a`)** of the system and **tension (`T`)** in the string:",
+    "question_hi": "एक चिकनी घर्षणरहित घिरनी पर **`m₁ = 6 किग्रा`** व **`m₂ = 4 किग्रा`** के दो द्रव्यमान लटके हैं (`g = 10 मी/से²`)। निकाय का **त्वरण (`a`)** और डोरी में **तनाव (`T`)** ज्ञात कीजिए:",
+    "options_en": [
+      "a = 2 m/s², T = 48 N",
+      "a = 10 m/s², T = 40 N",
+      "a = 2 m/s², T = 60 N",
+      "a = 5 m/s², T = 50 N"
+    ],
+    "options_hi": [
+      "a = 2 मी/से², T = 48 N",
+      "a = 10 मी/से², T = 40 N",
+      "a = 2 मी/से², T = 60 N",
+      "a = 5 मी/से², T = 50 N"
+    ],
+    "correct_option": 0,
+    "explanation_en": "`a = (m₁ - m₂)g / (m₁ + m₂) = (2 × 10) / 10 = 2 m/s²`. Tension `T = 2m₁m₂g / (m₁ + m₂) = (48 × 10) / 10 = 48 N`. (`Check: 40 < 48 < 60 N!`).",
+    "explanation_hi": "`a = (6-4)×10/(6+4) = 2 मी/से²` तथा `T = 2×6×4×10/(6+4) = 48 N`।",
+    "shortcut_en": "`a = (m₁ - m₂)g / (m₁ + m₂) = (2 × 10) / 10 = 2 m/s²`. Tension `T = 2m₁m₂g / (m₁ + m₂) = (48 × 10) / 10 = 48 N`. (`Check: 40 < 48 < 60 N!`).",
+    "shortcut_hi": "`a = (6-4)×10/(6+4) = 2 मी/से²` तथा `T = 2×6×4×10/(6+4) = 48 N`।",
+    "formula_text": "a=(m1-m2)g/(m1+m2) | T=2m1m2g/(m1+m2)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "Circular Motion",
+    "topic_name": "Banking of Roads Maximum Speed Without Friction",
+    "difficulty": "moderate",
+    "question_en": "A circular highway curve of radius **`100 m`** is banked at angle **`θ` where `tan θ = 0.4`** (`g = 10 m/s²`). What is the **optimum safe speed (`v`)** requiring **zero lateral friction** on the tires?",
+    "question_hi": "**`100 मीटर`** त्रिज्या वाले एक वृत्ताकार मोड़ को कोण **`θ` (`tan θ = 0.4`)** पर बंकित (`Banked`) किया गया है (`g = 10 मी/से²`)। बिना घर्षण के सुरक्षित मुड़ने की **सर्वोत्तम चाल (`v`)** क्या होगी?",
+    "options_en": [
+      "40 m/s",
+      "10 m/s",
+      "25 m/s",
+      "20 m/s"
+    ],
+    "options_hi": [
+      "40 मी/से",
+      "10 मी/से",
+      "25 मी/से",
+      "20 मी/से"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Optimum banking speed (zero friction wear): **`v = √(R g tan θ) = √(100 × 10 × 0.4) = √400 = 20 m/s`** (`72 km/h`).",
+    "explanation_hi": "इष्टतम बंकन चाल: `v = √(R g tan θ) = √(100 × 10 × 0.4) = √400 = 20 मी/से`।",
+    "shortcut_en": "Optimum banking speed (zero friction wear): **`v = √(R g tan θ) = √(100 × 10 × 0.4) = √400 = 20 m/s`** (`72 km/h`).",
+    "shortcut_hi": "इष्टतम बंकन चाल: `v = √(R g tan θ) = √(100 × 10 × 0.4) = √400 = 20 मी/से`।",
+    "formula_text": "v = √(R g tan θ)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "Center of Mass",
+    "topic_name": "Elastic Head-On Collision Equal vs Unequal Masses",
+    "difficulty": "moderate",
+    "question_en": "A `2 kg` ball moving at **`6 m/s`** collides **head-on elastically** with a stationary `4 kg` ball. What is the **final velocity (`v₂`) of the `4 kg` ball** after impact?",
+    "question_hi": "**`6 मी/से`** की चाल से चलता हुआ **`2 किग्रा`** का गोला विराम में स्थित **`4 किग्रा`** के गोले से **सीधी प्रत्यास्थ टक्कर (`Head-on Elastic Collision`)** करता है। टक्कर के बाद **`4 किग्रा` गोले का वेग (`v₂`)** क्या होगा?",
+    "options_en": [
+      "2 m/s",
+      "4 m/s",
+      "6 m/s",
+      "3 m/s"
+    ],
+    "options_hi": [
+      "2 मी/से",
+      "4 मी/से",
+      "6 मी/से",
+      "3 मी/से"
+    ],
+    "correct_option": 1,
+    "explanation_en": "With `u₂ = 0`, elastic collision formula gives **`v₂ = [2 m₁ / (m₁ + m₂)] u₁ = [(2 × 2) / 6] × 6 = 4 m/s`** (`while v₁ = [(m₁-m₂)/(m₁+m₂)]u₁ = -2 m/s rebounds backward!`).",
+    "explanation_hi": "`u₂ = 0` के लिए `v₂ = [2m₁/(m₁+m₂)] u₁ = (4/6) × 6 = 4 मी/से`।",
+    "shortcut_en": "With `u₂ = 0`, elastic collision formula gives **`v₂ = [2 m₁ / (m₁ + m₂)] u₁ = [(2 × 2) / 6] × 6 = 4 m/s`** (`while v₁ = [(m₁-m₂)/(m₁+m₂)]u₁",
+    "shortcut_hi": "`u₂ = 0` के लिए `v₂ = [2m₁/(m₁+m₂)] u₁ = (4/6) × 6 = 4 मी/से`।",
+    "formula_text": "v2 = 2m1 u1 / (m1 + m2)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "Rotational Motion",
+    "topic_name": "Rolling Solid Cylinder Down Incline Acceleration Ratio",
+    "difficulty": "moderate",
+    "question_en": "A **solid cylinder** (`I = ½MR²`) rolls without slipping down an inclined plane making an angle of **`30°`** with the horizontal (`g = 10 m/s²`). Find its **linear acceleration (`a`)** down the incline (`in exact fraction`):",
+    "question_hi": "एक **ठोस बेलन (`I = ½MR²`)** क्षैतिज से **`30°` के नत तल** पर बिना फिसले नीचे की ओर लुढ़कता है (`g = 10 मी/से²`)। इसका **रेखीय त्वरण (`a`)** कितना होगा?",
+    "options_en": [
+      "5 m/s²",
+      "2.5 m/s²",
+      "10/3 m/s²",
+      "5√3 m/s²"
+    ],
+    "options_hi": [
+      "5 मी/से²",
+      "2.5 मी/से²",
+      "10/3 मी/से²",
+      "5√3 मी/से²"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Rolling acceleration `a = g sin θ / (1 + I/(MR²)) = (10 × 0.5) / (1 + 0.5) = 5 / 1.5 = 10/3 m/s²` (`3.33 m/s²`).",
+    "explanation_hi": "लुढ़कने का त्वरण `a = g sin θ / (1 + k²) = 5 / (1 + 1/2) = 10/3 मी/से²`।",
+    "shortcut_en": "Rolling acceleration `a = g sin θ / (1 + I/(MR²)) = (10 × 0.5) / (1 + 0.5) = 5 / 1.5 = 10/3 m/s²` (`3.33 m/s²`).",
+    "shortcut_hi": "लुढ़कने का त्वरण `a = g sin θ / (1 + k²) = 5 / (1 + 1/2) = 10/3 मी/से²`।",
+    "formula_text": "g sinθ / (1 + k²)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "Gravitation",
+    "topic_name": "Kepler Third Law Satellite Orbital Time Period Ratio",
+    "difficulty": "moderate",
+    "question_en": "A geostationary satellite orbits Earth at radius **`R` (`from Earth's center`)** with period `24 hours`. What would be the orbital time period of another satellite orbiting at radius **`R / 4`** (`circular orbit`)?",
+    "question_hi": "एक भू-स्थैतिक उपग्रह पृथ्वी केंद्र से **`R`** दूरी पर **`24 घंटे`** के आवर्तकाल से परिक्रमा करता है। यदि दूसरा उपग्रह **`R / 4`** त्रिज्या की वृत्ताकार कक्षा में परिक्रमा करे, तो उसका **आवर्तकाल** कितना होगा?",
+    "options_en": [
+      "3 hours",
+      "6 hours",
+      "12 hours",
+      "1.5 hours"
+    ],
+    "options_hi": [
+      "3 घंटे",
+      "6 घंटे",
+      "12 घंटे",
+      "1.5 घंटे"
+    ],
+    "correct_option": 0,
+    "explanation_en": "By Kepler's 3rd Law (`T² ∝ r³`), `T₂ / T₁ = (r₂ / r₁)^(3/2) = (1/4)^(3/2) = 1 / 8`. Thus `T₂ = 24 / 8 = 3 hours`.",
+    "explanation_hi": "केपलर के तृतीय नियम (`T² ∝ r³`) से `T₂ = 24 × (1/4)^(3/2) = 24 / 8 = 3 घंटे`।",
+    "shortcut_en": "By Kepler's 3rd Law (`T² ∝ r³`), `T₂ / T₁ = (r₂ / r₁)^(3/2) = (1/4)^(3/2) = 1 / 8`. Thus `T₂ = 24 / 8 = 3 hours`.",
+    "shortcut_hi": "केपलर के तृतीय नियम (`T² ∝ r³`) से `T₂ = 24 × (1/4)^(3/2) = 24 / 8 = 3 घंटे`।",
+    "formula_text": "T ∝ r^(3/2) -> (1/4)^1.5 = 1/8",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "Thermodynamics",
+    "topic_name": "Isobaric Adiabatic Work Molar Heat Capacity Gamma Ratio",
+    "difficulty": "moderate",
+    "question_en": "During an **isobaric** expansion of **`2 moles`** of an ideal monoatomic gas (`γ = 5/3`, `C_p = 2.5R`), its temperature rises by **`40 K`** (`take R = 8.3 J/mol·K`). Calculate the **heat absorbed (`ΔQ`)** (`rounded to nearest integer Joule`):",
+    "question_hi": "एकपरमाणुक आदर्श गैस (`C_p = 5R/2`) के **`2 मोल`** का समदाबी (`Isobaric`) प्रसार होने पर तापमान **`40 K`** बढ़ता है (`R = 8.3 J/mol·K`)। गैस द्वारा **अवशोषित ऊष्मा (`ΔQ`)** लगभग कितनी होगी?",
+    "options_en": [
+      "996 J",
+      "664 J",
+      "1660 J",
+      "3,320 J"
+    ],
+    "options_hi": [
+      "996 J",
+      "664 J",
+      "1660 J",
+      "3,320 J"
+    ],
+    "correct_option": 2,
+    "explanation_en": "At constant pressure (`Isobaric`), **`ΔQ = n C_p ΔT = 2 × (2.5 × 8.3) × 40 = 200 × 8.3 = 1,660 J`**. (`Note ΔU = n C_v ΔT = 996 J; Work W = nRΔT = 664 J; 996 + 664 = 1660 J!`).",
+    "explanation_hi": "समदाबी प्रक्रिया में `ΔQ = n C_p ΔT = 2 × 2.5 × 8.3 × 40 = 1,660 J`।",
+    "shortcut_en": "At constant pressure (`Isobaric`), **`ΔQ = n C_p ΔT = 2 × (2.5 × 8.3) × 40 = 200 × 8.3 = 1,660 J`**. (`Note ΔU = n C_v ΔT = 996 J; Work W = ",
+    "shortcut_hi": "समदाबी प्रक्रिया में `ΔQ = n C_p ΔT = 2 × 2.5 × 8.3 × 40 = 1,660 J`।",
+    "formula_text": "ΔQ = n Cp ΔT",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "Kinetic Theory",
+    "topic_name": "RMS Speed of Oxygen vs Hydrogen Ratio at Different Temp",
+    "difficulty": "moderate",
+    "question_en": "At what temperature (`in °C`) is the **root-mean-square (`v_rms`) speed of Hydrogen (`H₂, M = 2`)** equal to the `v_rms` speed of **Oxygen (`O₂, M = 32`) at `47°C`**?",
+    "question_hi": "किस तापमान (`°C` में) पर **हाइड्रोजन (`H₂`, अणुभार `2`)** के अणुओं का वर्ग-माध्य-मूल वेग (`v_rms`), **`47°C` पर ऑक्सीजन (`O₂`, अणुभार `32`)** के `v_rms` वेग के बराबर होगा?",
+    "options_en": [
+      "20°C",
+      "-233°C",
+      "-253°C",
+      "293°C"
+    ],
+    "options_hi": [
+      "20°C",
+      "-233°C",
+      "-253°C",
+      "293°C"
+    ],
+    "correct_option": 2,
+    "explanation_en": "`v_rms = √(3RT/M)`. Equating: `T_H / 2 = T_O / 32` (`T_O = 47 + 273 = 320 K`) => `T_H = 320 × 2 / 32 = 20 K`. In Celsius: **`20 - 273 = -253°C`**!",
+    "explanation_hi": "`T_H / M_H = T_O / M_O` => `T_H / 2 = (47 + 273) / 32 = 10 => T_H = 20 K = 20 - 273 = -253°C`।",
+    "shortcut_en": "`v_rms = √(3RT/M)`. Equating: `T_H / 2 = T_O / 32` (`T_O = 47 + 273 = 320 K`) => `T_H = 320 × 2 / 32 = 20 K`. In Celsius: **`20 - 273 = -253",
+    "shortcut_hi": "`T_H / M_H = T_O / M_O` => `T_H / 2 = (47 + 273) / 32 = 10 => T_H = 20 K = 20 - 273 = -253°C`।",
+    "formula_text": "T1/M1 = T2/M2 (in Kelvin!)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "SHM & Waves",
+    "topic_name": "Spring Mass Series vs Parallel Time Period Frequency",
+    "difficulty": "moderate",
+    "question_en": "Two identical springs each of spring constant **`k`** are first attached in **parallel** and then in **series** to the same mass `m`. Find the ratio of oscillation **Time Periods (`T_parallel : T_series`)**:",
+    "question_hi": "समान स्प्रिंग नियतांक **`k`** वाली दो समरूप स्प्रिंगों को एक ही द्रव्यमान `m` से पहले **समांतर क्रम** और फिर **श्रेणीक्रम** में जोड़ा जाता है। उनके दोलन **आवर्तकालों का अनुपात (`T_समांतर : T_श्रेणी`)** क्या होगा?",
+    "options_en": [
+      "1 : 2",
+      "1 : 4",
+      "2 : 1",
+      "1 : √2"
+    ],
+    "options_hi": [
+      "1 : 2",
+      "1 : 4",
+      "2 : 1",
+      "1 : √2"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Parallel effective `k_p = 2k`; Series effective `k_s = k/2`. Since `T = 2π√(m/k)`, `T_p / T_s = √(k_s / k_p) = √((k/2)/(2k)) = √(1/4) = 1 : 2`.",
+    "explanation_hi": "`k_p = 2k` व `k_s = k/2`। चूँकि `T ∝ 1/√k`, अतः `T_p / T_s = √(k_s/k_p) = √(1/4) = 1 : 2`।",
+    "shortcut_en": "Parallel effective `k_p = 2k`; Series effective `k_s = k/2`. Since `T = 2π√(m/k)`, `T_p / T_s = √(k_s / k_p) = √((k/2)/(2k)) = √(1/4) = 1 : ",
+    "shortcut_hi": "`k_p = 2k` व `k_s = k/2`। चूँकि `T ∝ 1/√k`, अतः `T_p / T_s = √(k_s/k_p) = √(1/4) = 1 : 2`।",
+    "formula_text": "T ∝ 1/√k -> 1:2",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "SHM & Waves",
+    "topic_name": "Organ Pipe Open vs Closed Fundamental Frequency Ratio",
+    "difficulty": "moderate",
+    "question_en": "An **open organ pipe** (open at both ends) has length `50 cm` and a **closed organ pipe** (closed at one end) has length `25 cm`. What is the **ratio of their fundamental frequencies (`f_open : f_closed`)** at the same sound speed `v`?",
+    "question_hi": "दोनों सिरों पर खुले एक ऑर्गन पाइप की लंबाई `50 सेमी` और एक सिरे पर बंद ऑर्गन पाइप की लंबाई `25 सेमी` है। समान ध्वनि वेग पर इनकी **मूल आवृत्तियों (`f_खुला : f_बंद`)** का अनुपात क्या होगा?",
+    "options_en": [
+      "2 : 1",
+      "1 : 1",
+      "1 : 2",
+      "4 : 1"
+    ],
+    "options_hi": [
+      "2 : 1",
+      "1 : 1",
+      "1 : 2",
+      "4 : 1"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Open pipe `f_open = v / (2 L_open) = v / (2 × 50) = v / 100`. Closed pipe `f_closed = v / (4 L_closed) = v / (4 × 25) = v / 100`. Ratio **`1 : 1`**!",
+    "explanation_hi": "खुला पाइप `f₁ = v/(2×50) = v/100`; बंद पाइप `f₂ = v/(4×25) = v/100`। अतः अनुपात **`1 : 1`**।",
+    "shortcut_en": "Open pipe `f_open = v / (2 L_open) = v / (2 × 50) = v / 100`. Closed pipe `f_closed = v / (4 L_closed) = v / (4 × 25) = v / 100`. Ratio **`1",
+    "shortcut_hi": "खुला पाइप `f₁ = v/(2×50) = v/100`; बंद पाइप `f₂ = v/(4×25) = v/100`। अतः अनुपात **`1 : 1`**।",
+    "formula_text": "Open v/2L vs Closed v/4L",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "Electrostatics",
+    "topic_name": "Gauss Law Flux Through Cube Face Charge at Center or Corner",
+    "difficulty": "moderate",
+    "question_en": "A point charge **`+Q`** is placed **at the exact geometric centre of a hollow cube** of side `a`. What is the **electric flux (`Φ`) passing through ANY ONE face** of the cube?",
+    "question_hi": "**`a`** भुजा वाले एक खोखले घन के **केंद्र पर `+Q` आवेश** रखा गया है। घन के **किसी एक फलक (Face) से गुजरने वाला कुल विद्युत फ्लक्स (`Φ`)** कितना होगा?",
+    "options_en": [
+      "Q / ε₀",
+      "Q / (8ε₀)",
+      "Q / (24ε₀)",
+      "Q / (6ε₀)"
+    ],
+    "options_hi": [
+      "Q / ε₀",
+      "Q / (8ε₀)",
+      "Q / (24ε₀)",
+      "Q / (6ε₀)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Total flux through all 6 symmetric faces `= Q / ε₀` (Gauss's Law). By symmetry, flux through 1 face `= Q / (6ε₀)`. (`Compare: if Q is placed at ONE CORNER, total flux through cube = Q/(8ε₀), flux per non-adjacent face = Q/(24ε₀)!`).",
+    "explanation_hi": "गाउस नियम से पूरे घन (6 फलक) से कुल फ्लक्स `Q/ε₀` है, अतः सममिति से किसी एक फलक से फ्लक्स **`Q / (6ε₀)`** होगा।",
+    "shortcut_en": "Total flux through all 6 symmetric faces `= Q / ε₀` (Gauss's Law). By symmetry, flux through 1 face `= Q / (6ε₀)`. (`Compare: if Q is placed",
+    "shortcut_hi": "गाउस नियम से पूरे घन (6 फलक) से कुल फ्लक्स `Q/ε₀` है, अतः सममिति से किसी एक फलक से फ्लक्स **`Q / (6ε₀)`** होगा।",
+    "formula_text": "6 symmetric faces -> Φ_face = Q/(6ε₀)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "Capacitors",
+    "topic_name": "Dielectric Slab Inserted Battery Disconnected vs Connected",
+    "difficulty": "moderate",
+    "question_en": "A parallel-plate capacitor charged to `V₀` is **DISCONNECTED from the battery**, and a dielectric slab (`K = 4`) is then slid completely inside between its plates. Which statement accurately describes **Charge (`q`), Capacitance (`C`), Voltage (`V`), and Energy (`U`)**?",
+    "question_hi": "एक समांतर पट्टिका संधारित्र को आवेशित करके **बैटरी हटा ली जाती है (`Disconnected`)**, और फिर प्लेटों के बीच परावैद्युत (`K = 4`) भरा जाता है। तब **आवेश (`q`), धारिता (`C`), विभव (`V`) व ऊर्जा (`U`)** पर क्या प्रभाव पड़ेगा?",
+    "options_en": [
+      "V stays constant V₀ while charge q drops to q₀ / 4",
+      "Energy increases 4 times (`4U₀`) automatically",
+      "`q` remains **constant**; `C` becomes **`4C₀`**; `V` drops to **`V₀ / 4`**; stored energy `U` drops to **`U₀ / 4`** (`= ½ q²/C`)",
+      "Capacitance decreases by a factor of 4 (`C₀ / 4`)"
+    ],
+    "options_hi": [
+      "विभव नियत व आवेश कम",
+      "ऊर्जा 4 गुना बढ़ती है",
+      "`आवेश q` **नियत**; `धारिता C` **`4C₀`**; `विभव V` **`V₀ / 4`**; तथा `संरक्षित ऊर्जा U` **`U₀ / 4`** हो जाएगी",
+      "धारिता 1/4 होती है"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Contrast rule: **Battery Disconnected -> `q` constant** (`C -> KC`, `V -> V/K`, `E -> E/K`, `U -> U/K`); **Battery Connected -> `V` constant** (`C -> KC`, `q -> Kq`, `U -> KU`)!",
+    "explanation_hi": "बैटरी हटी होने पर `q` नियत रहता है (`C -> KC`, `V -> V/K`, `U -> U/K`); बैटरी जुड़ी होने पर `V` नियत रहता है (`q -> Kq`, `U -> KU`)।",
+    "shortcut_en": "Contrast rule: **Battery Disconnected -> `q` constant** (`C -> KC`, `V -> V/K`, `E -> E/K`, `U -> U/K`); **Battery Connected -> `V` constant",
+    "shortcut_hi": "बैटरी हटी होने पर `q` नियत रहता है (`C -> KC`, `V -> V/K`, `U -> U/K`); बैटरी जुड़ी होने पर `V` नियत रहता है (`q -> Kq`, `U -> KU`)।",
+    "formula_text": "Disconnected = q constant -> U drops by K",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "Current Electricity",
+    "topic_name": "Wheatstone Bridge Balanced Galvanometer Zero Deflection",
+    "difficulty": "moderate",
+    "question_en": "In a Wheatstone Bridge network, the four arms carry resistors `P = 10 Ω` (top-left), `Q = 20 Ω` (top-right), `R = 15 Ω` (bottom-left), and `S` (bottom-right), with a `100 Ω` galvanometer across the bridge. For **zero deflection in the galvanometer**, find **`S`**:",
+    "question_hi": "एक व्हीटस्टोन सेतु में ऊपरी-बाएँ `P = 10 Ω`, ऊपरी-दाएँ `Q = 20 Ω`, निचले-बाएँ `R = 15 Ω`, तथा निचले-दाएँ `S` प्रतिरोध जुड़े हैं। धारामापी में **शून्य विक्षेप (`Balanced Bridge`)** के लिए **`S`** का मान क्या होगा?",
+    "options_en": [
+      "7.5 Ω",
+      "30 Ω",
+      "25 Ω",
+      "45 Ω"
+    ],
+    "options_hi": [
+      "7.5 Ω",
+      "30 Ω",
+      "25 Ω",
+      "45 Ω"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Balanced Wheatstone condition: `P / Q = R / S` => `10 / 20 = 15 / S` => **`S = 30 Ω`** (regardless of galvanometer `100 Ω` resistance!).",
+    "explanation_hi": "संतुलित सेतु शर्त `P / Q = R / S => 10/20 = 15/S => S = 30 Ω`।",
+    "shortcut_en": "Balanced Wheatstone condition: `P / Q = R / S` => `10 / 20 = 15 / S` => **`S = 30 Ω`** (regardless of galvanometer `100 Ω` resistance!).",
+    "shortcut_hi": "संतुलित सेतु शर्त `P / Q = R / S => 10/20 = 15/S => S = 30 Ω`।",
+    "formula_text": "P/Q = R/S -> S = 30 Ω",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "Current Electricity",
+    "topic_name": "Maximum Power Transfer Theorem Internal Resistance r = R",
+    "difficulty": "moderate",
+    "question_en": "A cell of EMF **`12 V`** and internal resistance **`r = 3 Ω`** is connected to an external variable resistor `R`. At what value of **`R`** is the **power delivered to `R` MAXIMUM**, and what is that **maximum power (`P_max`)**?",
+    "question_hi": "**`12 V`** विद्युत वाहक बल और **`3 Ω`** आंतरिक प्रतिरोध वाले सेल से एक परिवर्ती बाह्य प्रतिरोध `R` जुड़ा है। **`R` के किस मान पर अधिकतम शक्ति स्थानांतरित होगी** और वह **अधिकतम शक्ति (`P_max`)** कितनी होगी?",
+    "options_en": [
+      "R = 6 Ω, P_max = 24 W",
+      "R = 0 Ω, P_max = 48 W",
+      "R = 3 Ω, P_max = 48 W",
+      "R = 3 Ω, P_max = 12 W"
+    ],
+    "options_hi": [
+      "R = 6 Ω, 24 W",
+      "R = 0 Ω, 48 W",
+      "R = 3 Ω, 48 W",
+      "R = 3 Ω, P_max = 12 W"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Maximum Power Transfer occurs when **`R = r = 3 Ω`** (`efficiency 50%`). Then `I = 12/(3+3) = 2 A`, `P_max = I²R = 4 × 3 = 12 W` (`= E² / (4r)`)!",
+    "explanation_hi": "अधिकतम शक्ति के लिए `R = r = 3 Ω`। तब `P_max = E² / (4r) = 144 / 12 = 12 W`।",
+    "shortcut_en": "Maximum Power Transfer occurs when **`R = r = 3 Ω`** (`efficiency 50%`). Then `I = 12/(3+3) = 2 A`, `P_max = I²R = 4 × 3 = 12 W` (`= E² / (4",
+    "shortcut_hi": "अधिकतम शक्ति के लिए `R = r = 3 Ω`। तब `P_max = E² / (4r) = 144 / 12 = 12 W`।",
+    "formula_text": "R = r -> Pmax = E²/(4r)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "Magnetism",
+    "topic_name": "Biot-Savart Law Circular Coil Center vs Straight Wire B",
+    "difficulty": "moderate",
+    "question_en": "A current **`I`** flows through a circular loop of radius `R` producing magnetic field `B₀ = μ₀I / (2R)` at its centre. What is the magnetic field on its **axis at distance `x = √3 R`** from the centre?",
+    "question_hi": "त्रिज्या `R` के एक धारावाही वृत्ताकार लूप के केंद्र पर चुंबकीय क्षेत्र `B₀ = μ₀I/(2R)` है। लूप की अक्ष पर केंद्र से **`x = √3 R`** दूरी पर चुंबकीय क्षेत्र कितना होगा?",
+    "options_en": [
+      "B₀ / 8",
+      "B₀ / 4",
+      "B₀ / 2",
+      "B₀ / 2√2"
+    ],
+    "options_hi": [
+      "B₀ / 8",
+      "B₀ / 4",
+      "B₀ / 2",
+      "B₀ / 2√2"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Axial field `B(x) = μ₀ I R² / [2 (R² + x²)^(3/2)] = B₀ [R² / (R² + 3R²)]^(3/2) = B₀ (1/4)^(3/2) = B₀ / 8`!",
+    "explanation_hi": "अक्षीय क्षेत्र `B(x) = B₀ [R²/(R² + 3R²)]^(3/2) = B₀ (1/4)^(3/2) = B₀ / 8`।",
+    "shortcut_en": "Axial field `B(x) = μ₀ I R² / [2 (R² + x²)^(3/2)] = B₀ [R² / (R² + 3R²)]^(3/2) = B₀ (1/4)^(3/2) = B₀ / 8`!",
+    "shortcut_hi": "अक्षीय क्षेत्र `B(x) = B₀ [R²/(R² + 3R²)]^(3/2) = B₀ (1/4)^(3/2) = B₀ / 8`।",
+    "formula_text": "(R²/(R²+x²))^(3/2) -> 1/8",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "EMI & AC",
+    "topic_name": "RLC Phase Resonance Impedance Current Calculation",
+    "difficulty": "moderate",
+    "question_en": "In a series AC circuit connected to **`200 V` (`rms`)**, **`R = 30 Ω`**, inductive reactance **`X_L = 80 Ω`**, and capacitive reactance **`X_C = 40 Ω`**. Find the **total Impedance (`Z`)** and **rms Current (`I_rms`)**:",
+    "question_hi": "एक श्रेणी AC परिपथ (`200 V rms`) में **`R = 30 Ω`**, **`X_L = 80 Ω`** व **`X_C = 40 Ω`** जुड़े हैं। परिपथ की **कुल प्रतिबाधा (`Z`)** और **`I_rms`** ज्ञात कीजिए:",
+    "options_en": [
+      "Z = 70 Ω, I_rms = 2.86 A",
+      "Z = 50 Ω, I_rms = 4 A",
+      "Z = 150 Ω, I_rms = 1.33 A",
+      "Z = 50 Ω, I_rms = 2 A"
+    ],
+    "options_hi": [
+      "Z = 70 Ω, 2.86 A",
+      "Z = 50 Ω, I_rms = 4 A",
+      "Z = 150 Ω, 1.33 A",
+      "Z = 50 Ω, 2 A"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Impedance `Z = √[R² + (X_L - X_C)²] = √[30² + 40²] = 50 Ω`. Current `I_rms = 200 / 50 = 4 A` (`Power factor cos φ = R/Z = 0.6`).",
+    "explanation_hi": "`Z = √[30² + (80-40)²] = 50 Ω` तथा `I_rms = 200 / 50 = 4 A`।",
+    "shortcut_en": "Impedance `Z = √[R² + (X_L - X_C)²] = √[30² + 40²] = 50 Ω`. Current `I_rms = 200 / 50 = 4 A` (`Power factor cos φ = R/Z = 0.6`).",
+    "shortcut_hi": "`Z = √[30² + (80-40)²] = 50 Ω` तथा `I_rms = 200 / 50 = 4 A`।",
+    "formula_text": "Z=√(R²+(XL-XC)²)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "EMI & AC",
+    "topic_name": "Motional EMF Rod Moving Perpendicular to B Field Blv",
+    "difficulty": "moderate",
+    "question_en": "A metallic rod of length **`1.5 m`** moves horizontally at **`4 m/s`** perpendicular to a uniform vertical magnetic field **`B = 0.2 T`**. What **motional EMF (`ε`)** is induced across its ends?",
+    "question_hi": "**`1.5 मीटर`** लंबी एक धातु की छड़ **`0.2 T`** के ऊर्ध्वाधर चुंबकीय क्षेत्र के लंबवत **`4 मी/से`** वेग से गति कर रही है। इसके सिरों पर उत्पन्न **प्रेरित विद्युत वाहक बल (`ε`)** कितना होगा?",
+    "options_en": [
+      "0.6 V",
+      "3.0 V",
+      "1.8 V",
+      "1.2 V"
+    ],
+    "options_hi": [
+      "0.6 V",
+      "3.0 V",
+      "1.8 V",
+      "1.2 V"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Motional EMF `ε = B l v = 0.2 × 1.5 × 4 = 1.2 V`. (`Note if rotating about one end at angular speed ω: ε = ½ B ω l²`).",
+    "explanation_hi": "गतिक प्रेरित वि.वा.ब. `ε = B l v = 0.2 × 1.5 × 4 = 1.2 V`।",
+    "shortcut_en": "Motional EMF `ε = B l v = 0.2 × 1.5 × 4 = 1.2 V`. (`Note if rotating about one end at angular speed ω: ε = ½ B ω l²`).",
+    "shortcut_hi": "गतिक प्रेरित वि.वा.ब. `ε = B l v = 0.2 × 1.5 × 4 = 1.2 V`।",
+    "formula_text": "ε = B l v",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "EM Waves",
+    "topic_name": "Electromagnetic Spectrum Wavelength Order & E/B = c",
+    "difficulty": "moderate",
+    "question_en": "In a plane **Electromagnetic Wave** propagating along `+x` direction in vacuum, if the electric field amplitude is **`E₀ = 60 V/m`** (`directed along +y`), find the **magnetic field amplitude (`B₀`)** and its **oscillation direction** (`c = 3 × 10⁸ m/s`):",
+    "question_hi": "निर्वात में `+x` दिशा में संचरित समतल **विद्युत-चुंबकीय तरंग** में यदि विद्युत क्षेत्र आयाम **`E₀ = 60 V/m`** (`+y` दिशा में) हो, तो **चुंबकीय क्षेत्र आयाम (`B₀`)** और उसकी **दिशा** क्या होगी?",
+    "options_en": [
+      "2 × 10⁻⁷ T along +z",
+      "2 × 10⁻⁷ T along -x",
+      "1.8 × 10¹⁰ T along +y",
+      "5 × 10⁻⁸ T along +z"
+    ],
+    "options_hi": [
+      "2 × 10⁻⁷ T (+z दिशा)",
+      "2 × 10⁻⁷ T (-x दिशा)",
+      "1.8 × 10¹⁰ T (+y)",
+      "5 × 10⁻⁸ T (+z)"
+    ],
+    "correct_option": 0,
+    "explanation_en": "`B₀ = E₀ / c = 60 / (3 × 10⁸) = 2 × 10⁻⁷ T`. Propagation `E × B` along `+x`: `(+j) × (+k) = +i`, so **B oscillates along `+z`**!",
+    "explanation_hi": "`B₀ = E₀ / c = 60 / (3×10⁸) = 2 × 10⁻⁷ T`। संचरण दिशा `E × B` (`+y × +z = +x`) से B **`+z`** दिशा में होगा।",
+    "shortcut_en": "`B₀ = E₀ / c = 60 / (3 × 10⁸) = 2 × 10⁻⁷ T`. Propagation `E × B` along `+x`: `(+j) × (+k) = +i`, so **B oscillates along `+z`**!",
+    "shortcut_hi": "`B₀ = E₀ / c = 60 / (3×10⁸) = 2 × 10⁻⁷ T`। संचरण दिशा `E × B` (`+y × +z = +x`) से B **`+z`** दिशा में होगा।",
+    "formula_text": "B0 = E0/c & E×B -> direction",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "Ray Optics",
+    "topic_name": "Prism Minimum Deviation Angle & Refractive Index Formula",
+    "difficulty": "moderate",
+    "question_en": "An equilateral glass prism (`prism angle A = 60°`) produces a **minimum deviation angle `δ_m = 30°`**. Find the **refractive index (`μ`)** of the glass (`in exact surd`):",
+    "question_hi": "एक समबाहु कांच प्रिज्म (`A = 60°`) द्वारा उत्पन्न **न्यूनतम विचलन कोण `δ_m = 30°`** है। कांच का **अपवर्तनांक (`μ`)** क्या होगा?",
+    "options_en": [
+      "√3",
+      "√2",
+      "1.5",
+      "2"
+    ],
+    "options_hi": [
+      "√3",
+      "√2",
+      "1.5",
+      "2"
+    ],
+    "correct_option": 1,
+    "explanation_en": "`μ = sin[(A + δ_m)/2] / sin(A/2) = sin[(60° + 30°)/2] / sin(30°) = sin 45° / sin 30° = (1/√2) / (1/2) = 2/√2 = √2` (`≈ 1.414`).",
+    "explanation_hi": "`μ = sin(45°) / sin(30°) = (1/√2) / (1/2) = √2`।",
+    "shortcut_en": "`μ = sin[(A + δ_m)/2] / sin(A/2) = sin[(60° + 30°)/2] / sin(30°) = sin 45° / sin 30° = (1/√2) / (1/2) = 2/√2 = √2` (`≈ 1.414`).",
+    "shortcut_hi": "`μ = sin(45°) / sin(30°) = (1/√2) / (1/2) = √2`।",
+    "formula_text": "sin((A+δm)/2) / sin(A/2)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "Wave Optics",
+    "topic_name": "Brewster Angle Polarization sin vs tan mu",
+    "difficulty": "moderate",
+    "question_en": "Unpolarized light strikes a transparent medium surface (`refractive index μ = √3`) at the **Brewster (Polarizing) Angle `i_p`** so the reflected light is completely linearly polarized. Find **`i_p`** and the **angle between reflected and refracted rays**:",
+    "question_hi": "अध्रुवित प्रकाश `μ = √3` अपवर्तनांक वाली पारदर्शी सतह पर **ब्रूस्टर कोण (`i_p`)** पर आपतित होता है जिससे परावर्तित प्रकाश पूर्णतः समतल ध्रुवित हो जाता है। **`i_p`** तथा **परावर्तित व अपवर्तित किरणों के बीच कोण** क्या होगा?",
+    "options_en": [
+      "i_p = 30°; Angle = 60°",
+      "i_p = 45°; Angle = 180°",
+      "i_p = 60°; Angle between reflected & refracted rays = 90°",
+      "i_p = 60°; Angle = 120°"
+    ],
+    "options_hi": [
+      "30°; 60°",
+      "45°; 180°",
+      "i_p = 60°; परावर्तित व अपवर्तित किरणों के मध्य कोण = 90°",
+      "60°; 120°"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Brewster's Law: **`tan i_p = μ = √3`** => **`i_p = 60°`**. At Brewster angle, reflected & refracted rays are **strictly perpendicular (`90°`)** (`i_p + r = 90°`)!",
+    "explanation_hi": "ब्रूस्टर नियम से `tan i_p = μ = √3 => i_p = 60°` तथा इस स्थिति में परावर्तित व अपवर्तित किरणें परस्पर **`90°`** पर होती हैं।",
+    "shortcut_en": "Brewster's Law: **`tan i_p = μ = √3`** => **`i_p = 60°`**. At Brewster angle, reflected & refracted rays are **strictly perpendicular (`90°`",
+    "shortcut_hi": "ब्रूस्टर नियम से `tan i_p = μ = √3 => i_p = 60°` तथा इस स्थिति में परावर्तित व अपवर्तित किरणें परस्पर **`90°`** पर होती हैं।",
+    "formula_text": "tan(ip) = μ & reflected ⊥ refracted",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "Modern Physics",
+    "topic_name": "de Broglie Wavelength Alpha Particle vs Proton Accelerated V",
+    "difficulty": "moderate",
+    "question_en": "A **Proton (`m, +e`)** and an **Alpha particle (`4m, +2e`)** are accelerated from rest through the **SAME potential difference `V`**. Find the ratio of their **de Broglie wavelengths (`λ_p : λ_α`)**:",
+    "question_hi": "एक **प्रोटॉन (`m, +e`)** और एक **अल्फा कण (`4m, +2e`)** को विराम से **समान विभवांतर `V`** द्वारा त्वरित किया जाता है। उनकी **डी-ब्रोग्ली तरंगदैर्ध्य का अनुपात (`λ_p : λ_α`)** क्या होगा?",
+    "options_en": [
+      "4 : 1",
+      "2 : 1",
+      "1 : 2√2",
+      "2√2 : 1"
+    ],
+    "options_hi": [
+      "4 : 1",
+      "2 : 1",
+      "1 : 2√2",
+      "2√2 : 1"
+    ],
+    "correct_option": 3,
+    "explanation_en": "`λ = h / √(2 m q V)`. So `λ_p / λ_α = √[(m_α q_α) / (m_p q_p)] = √[(4 × 2) / (1 × 1)] = √8 = 2√2 : 1`!",
+    "explanation_hi": "`λ = h / √(2mqV)` से `λ_p / λ_α = √[(4m × 2e)/(m × e)] = √8 = 2√2 : 1`।",
+    "shortcut_en": "`λ = h / √(2 m q V)`. So `λ_p / λ_α = √[(m_α q_α) / (m_p q_p)] = √[(4 × 2) / (1 × 1)] = √8 = 2√2 : 1`!",
+    "shortcut_hi": "`λ = h / √(2mqV)` से `λ_p / λ_α = √[(4m × 2e)/(m × e)] = √8 = 2√2 : 1`।",
+    "formula_text": "λ ∝ 1/√(mqV)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "Nuclear Physics",
+    "topic_name": "Mass Defect Binding Energy per Nucleon Stability",
+    "difficulty": "moderate",
+    "question_en": "If the total binding energies of **Deuteron (`²₁H`)** and **Helium (`⁴₂He`)** are **`2.24 MeV`** and **`28.30 MeV`** respectively (`1.12` vs `7.075 MeV/nucleon`), how much energy (`ΔQ`) is **released** when two Deuterons fuse to form one `⁴₂He` nucleus?",
+    "question_hi": "यदि **ड्यूटीरॉन (`²₁H`)** की कुल बंधन ऊर्जा **`2.24 MeV`** और **हीलियम (`⁴₂He`)** की **`28.30 MeV`** हो, तो दो ड्यूटीरॉन के संलयन से एक `⁴₂He` बनने में कितनी ऊर्जा (`ΔQ`) मुक्त होगी?",
+    "options_en": [
+      "26.06 MeV",
+      "23.82 MeV",
+      "32.78 MeV",
+      "14.15 MeV"
+    ],
+    "options_hi": [
+      "26.06 MeV",
+      "23.82 MeV",
+      "32.78 MeV",
+      "14.15 MeV"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Energy released `Q = Total BE(products) - Total BE(reactants) = 28.30 - 2(2.24) = 28.30 - 4.48 = 23.82 MeV`!",
+    "explanation_hi": "मुक्त ऊर्जा `= उत्पादों की कुल बंधन ऊर्जा - अभिकारकों की कुल बंधन ऊर्जा = 28.30 - 2(2.24) = 23.82 MeV`।",
+    "shortcut_en": "Energy released `Q = Total BE(products) - Total BE(reactants) = 28.30 - 2(2.24) = 28.30 - 4.48 = 23.82 MeV`!",
+    "shortcut_hi": "मुक्त ऊर्जा `= उत्पादों की कुल बंधन ऊर्जा - अभिकारकों की कुल बंधन ऊर्जा = 28.30 - 2(2.24) = 23.82 MeV`।",
+    "formula_text": "BE(products) - BE(reactants)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "Errors & Vernier",
+    "topic_name": "Percentage Error Propagation Z = A^2 B^(1/2) / C^3",
+    "difficulty": "moderate",
+    "question_en": "A physical quantity `Z` is given by **`Z = (A² √B) / C³`**. If the percentage measurement errors in `A, B, C` are **`2%`, `4%`, and `1%`** respectively, find the **maximum percentage error in `Z`**:",
+    "question_hi": "एक भौतिक राशि **`Z = (A² √B) / C³`** द्वारा दी जाती है। यदि `A, B, C` के मापन में प्रतिशत त्रुटियाँ क्रमशः **`2%`, `4%`, व `1%`** हों, तो `Z` में **अधिकतम संभावित प्रतिशत त्रुटि** क्या होगी?",
+    "options_en": [
+      "9%",
+      "5%",
+      "3%",
+      "11%"
+    ],
+    "options_hi": [
+      "9%",
+      "5%",
+      "3%",
+      "11%"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Errors ALWAYS add up cleanly: `(ΔZ/Z)% = 2(ΔA/A)% + ½(ΔB/B)% + 3(ΔC/C)% = 2(2) + 0.5(4) + 3(1) = 4 + 2 + 3 = 9%`!",
+    "explanation_hi": "अधिकतम प्रतिशत त्रुटि सदैव जुड़ती है: `2(2%) + ½(4%) + 3(1%) = 4 + 2 + 3 = 9%`।",
+    "shortcut_en": "Errors ALWAYS add up cleanly: `(ΔZ/Z)% = 2(ΔA/A)% + ½(ΔB/B)% + 3(ΔC/C)% = 2(2) + 0.5(4) + 3(1) = 4 + 2 + 3 = 9%`!",
+    "shortcut_hi": "अधिकतम प्रतिशत त्रुटि सदैव जुड़ती है: `2(2%) + ½(4%) + 3(1%) = 4 + 2 + 3 = 9%`।",
+    "formula_text": "2(2) + 0.5(4) + 3(1) = 9%",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "Current Electricity",
+    "topic_name": "Potentiometer vs Voltmeter Internal Resistance Measurement",
+    "difficulty": "moderate",
+    "question_en": "In a **Potentiometer** experiment (`null-deflection method`), a cell gives a balance length of **`240 cm`** on open circuit and **`180 cm`** when shunted by an external resistor **`R = 6 Ω`**. Find the **internal resistance (`r`) of the cell**:",
+    "question_hi": "एक **विभवमापी (`Potentiometer`)** प्रयोग में एक सेल खुले परिपथ में **`240 सेमी`** पर संतुलन देता है तथा **`R = 6 Ω`** शंट जोड़ने पर संतुलन लंबाई **`180 सेमी`** हो जाती है। सेल का **आंतरिक प्रतिरोध (`r`)** कितना है?",
+    "options_en": [
+      "1.5 Ω",
+      "8 Ω",
+      "4 Ω",
+      "2 Ω"
+    ],
+    "options_hi": [
+      "1.5 Ω",
+      "8 Ω",
+      "4 Ω",
+      "2 Ω"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Internal resistance formula: `r = [(l₁ - l₂) / l₂] × R = [(240 - 180) / 180] × 6 = (1/3) × 6 = 2 Ω`.",
+    "explanation_hi": "सूत्र `r = [(l₁ - l₂)/l₂] × R = (60/180) × 6 = 2 Ω`।",
+    "shortcut_en": "Internal resistance formula: `r = [(l₁ - l₂) / l₂] × R = [(240 - 180) / 180] × 6 = (1/3) × 6 = 2 Ω`.",
+    "shortcut_hi": "सूत्र `r = [(l₁ - l₂)/l₂] × R = (60/180) × 6 = 2 Ω`।",
+    "formula_text": "r = [(l1 - l2)/l2] R",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "Ray Optics",
+    "topic_name": "Silvered Equiconvex Lens Equivalent Focal Length",
+    "difficulty": "moderate",
+    "question_en": "Find the **equivalent focal length (`F`)** when a convex lens (`f₁ = +15 cm`) and a concave lens (`f₂ = -30 cm`) are kept coaxial and separated in air by **`d = 10 cm`**:",
+    "question_hi": "एक उत्तल लेंस (`f₁ = +15 सेमी`) और एक अवतल लेंस (`f₂ = -30 सेमी`) वायु में परस्पर **`d = 10 सेमी`** दूरी पर समाक्षीय रखे हैं। इस युग्म की **तुल्य फोकस दूरी (`F`)** ज्ञात कीजिए:",
+    "options_en": [
+      "+30 cm",
+      "-30 cm",
+      "18 cm",
+      "+90 cm"
+    ],
+    "options_hi": [
+      "+30 सेमी",
+      "-30 सेमी",
+      "18 सेमी",
+      "+90 सेमी"
+    ],
+    "correct_option": 2,
+    "explanation_en": "`1/F = 1/15 + 1/(-30) - 10/(15 × -30) = 1/30 + 1/45 = (3 + 2)/90 = 5/90 = 1/18` => **`F = +18 cm`**!",
+    "explanation_hi": "`1/F = 1/f₁ + 1/f₂ - d/(f₁f₂) = 1/15 - 1/30 + 10/450 = 1/30 + 1/45 = 1/18 => F = +18 सेमी`।",
+    "shortcut_en": "`1/F = 1/15 + 1/(-30) - 10/(15 × -30) = 1/30 + 1/45 = (3 + 2)/90 = 5/90 = 1/18` => **`F = +18 cm`**!",
+    "shortcut_hi": "`1/F = 1/f₁ + 1/f₂ - d/(f₁f₂) = 1/15 - 1/30 + 10/450 = 1/30 + 1/45 = 1/18 => F = +18 सेमी`।",
+    "formula_text": "1/F = 1/f1 + 1/f2 - d/(f1 f2)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "Fluid Mechanics",
+    "topic_name": "Excess Pressure Merging Two Soap Bubbles Isothermal Conservation",
+    "difficulty": "moderate",
+    "question_en": "Two **water droplets** each of radius **`r`** coalesce into a single larger droplet (`surface tension T`). How does the **total surface energy** change, and if **8 identical tiny drops** of radius `r` merge into one big drop (`radius R = 2r`), what is the ratio **`Final Surface Area / Initial Total Surface Area`**?",
+    "question_hi": "समान त्रिज्या `r` की **`8` छोटी जल बूँदें** मिलकर एक बड़ी बूँद (`त्रिज्या R`) बनाती हैं। बड़ी बूँद के **पृष्ठीय क्षेत्रफल (`तथा पृष्ठीय ऊर्जा`)** का `8` छोटी बूँदों के **कुल प्रारंभिक पृष्ठीय क्षेत्रफल** से अनुपात क्या होगा?",
+    "options_en": [
+      "1 : 2",
+      "1 : 4",
+      "1 : 8",
+      "2 : 1"
+    ],
+    "options_hi": [
+      "1 : 2",
+      "1 : 4",
+      "1 : 8",
+      "2 : 1"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Volume conservation: `(4/3)πR³ = 8 × (4/3)πr³` => `R = 2r`. New surface area `4π(2r)² = 16πr²`; initial total area `= 8 × 4πr² = 32πr²`. Ratio `= 16 / 32 = 1 : 2` (`surface energy halves, releasing heat!`).",
+    "explanation_hi": "आयतन संरक्षण से `R = 8^(1/3) r = 2r`। क्षेत्रफल अनुपात `= 4π(2r)² / [8 × 4πr²] = 4 / 8 = 1 : 2`।",
+    "shortcut_en": "Volume conservation: `(4/3)πR³ = 8 × (4/3)πr³` => `R = 2r`. New surface area `4π(2r)² = 16πr²`; initial total area `= 8 × 4πr² = 32πr²`. Rat",
+    "shortcut_hi": "आयतन संरक्षण से `R = 8^(1/3) r = 2r`। क्षेत्रफल अनुपात `= 4π(2r)² / [8 × 4πr²] = 4 / 8 = 1 : 2`।",
+    "formula_text": "N^(2/3) / N = N^(-1/3) = 1/2",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "Rotational Motion",
+    "topic_name": "Angular Momentum Conservation Disc Dropped on Rotating Disc",
+    "difficulty": "hard",
+    "question_en": "A uniform circular disc of moment of inertia **`I = 4 kg·m²`** rotates freely on a vertical frictionless axle at **`15 rad/s`**. A second stationary coaxial disc of moment of inertia **`I₂ = 2 kg·m²`** is dropped gently onto it so both stick and spin together. Find the **loss in rotational kinetic energy (`ΔK`)** (`in Joules`):",
+    "question_hi": "जड़त्व आघूर्ण **`I₁ = 4 kg·m²`** वाली एक चक्ति घर्षणरहित ऊर्ध्वाधर अक्ष पर **`15 rad/s`** से घूम रही है। इस पर **`I₂ = 2 kg·m²`** की एक अन्य स्थिर चक्ति धीरे से रख दी जाती है जिससे दोनों साथ घूमने लगती हैं। **घूर्णन गतिज ऊर्जा में हुई हानि (`ΔK`)** ज्ञात कीजिए:",
+    "options_en": [
+      "450 J",
+      "150 J",
+      "300 J",
+      "75 J"
+    ],
+    "options_hi": [
+      "450 J",
+      "150 J",
+      "300 J",
+      "75 J"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Angular momentum `L = I₁ω₁ = (I₁ + I₂)ω_f` => `ω_f = (4 × 15) / 6 = 10 rad/s`. Energy loss `ΔK = ½ I₁ω₁² - ½ (I₁ + I₂)ω_f² = ½(4)(225) - ½(6)(100) = 450 - 300 = 150 J` (`= ½ [I₁I₂/(I₁+I₂)] ω₁²`).",
+    "explanation_hi": "कोणीय संवेग संरक्षण: `ω_f = (4×15)/(4+2) = 10 rad/s`। ऊर्जा हानि `ΔK = ½(4)(15²) - ½(6)(10²) = 450 - 300 = 150 J`।",
+    "shortcut_en": "Angular momentum `L = I₁ω₁ = (I₁ + I₂)ω_f` => `ω_f = (4 × 15) / 6 = 10 rad/s`. Energy loss `ΔK = ½ I₁ω₁² - ½ (I₁ + I₂)ω_f² = ½(4)(225) - ½(6",
+    "shortcut_hi": "कोणीय संवेग संरक्षण: `ω_f = (4×15)/(4+2) = 10 rad/s`। ऊर्जा हानि `ΔK = ½(4)(15²) - ½(6)(10²) = 450 - 300 = 150 J`।",
+    "formula_text": "½ [I1 I2/(I1+I2)] ω1² = 150 J",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "Electrostatics",
+    "topic_name": "Equilibrium of Three Charges & Electric Field Null Point",
+    "difficulty": "hard",
+    "question_en": "Two point charges **`+q`** and **`+9q`** are fixed **`16 cm`** apart on the x-axis. At what **distance from `+q`** (between the two charges) is the **net Electric Field (`E_net`) strictly ZERO**?",
+    "question_hi": "दो बिंदु आवेश **`+q`** और **`+9q`** परस्पर **`16 सेमी`** दूरी पर स्थित हैं। **`+q` से कितनी दूरी** पर (दोनों के बीच) परिणामी **विद्युत क्षेत्र की तीव्रता शून्य (`0`)** होगी?",
+    "options_en": [
+      "8 cm",
+      "4 cm",
+      "12 cm",
+      "2 cm"
+    ],
+    "options_hi": [
+      "8 सेमी",
+      "4 सेमी",
+      "12 सेमी",
+      "2 सेमी"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Null point between like charges sits closer to the smaller charge: `x = d / (√(q₂/q₁) + 1) = 16 / (√9 + 1) = 16 / 4 = 4 cm` (`Verify: q/4² = 9q/12²`).",
+    "explanation_hi": "समान चिह्न के आवेशों के बीच शून्य क्षेत्र छोटे आवेश के पास: `x = 16 / (√9 + 1) = 4 सेमी` (`1/16 = 9/144`)।",
+    "shortcut_en": "Null point between like charges sits closer to the smaller charge: `x = d / (√(q₂/q₁) + 1) = 16 / (√9 + 1) = 16 / 4 = 4 cm` (`Verify: q/4² =",
+    "shortcut_hi": "समान चिह्न के आवेशों के बीच शून्य क्षेत्र छोटे आवेश के पास: `x = 16 / (√9 + 1) = 4 सेमी` (`1/16 = 9/144`)।",
+    "formula_text": "x = d / (√(q2/q1) + 1)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "Capacitors",
+    "topic_name": "RC Circuit Time Constant Charging Capacitor & Steady State",
+    "difficulty": "hard",
+    "question_en": "In a multi-branch DC circuit at **steady state**, a **`2 µF` capacitor** sits across a **`12 V` voltage drop** (`while zero steady DC passes through the capacitor branch`). What **charge (`µC`)** and **electrostatic energy (`µJ`)** are stored on the capacitor?",
+    "question_hi": "एक बहु-शाखा DC परिपथ में **स्थायी अवस्था (`Steady State`)** पर **`2 µF` संधारित्र** के सिरों पर **`12 V`** विभवांतर है। संधारित्र पर संचित **आवेश (`µC`)** और **ऊर्जा (`µJ`)** कितनी होगी?",
+    "options_en": [
+      "24 µC, 288 µJ",
+      "6 µC, 72 µJ",
+      "12 µC, 144 µJ",
+      "24 µC, 144 µJ"
+    ],
+    "options_hi": [
+      "24 µC, 288 µJ",
+      "6 µC, 72 µJ",
+      "12 µC, 144 µJ",
+      "24 µC, 144 µJ"
+    ],
+    "correct_option": 3,
+    "explanation_en": "At steady state, capacitor acts as an **open circuit**. `Q = C V = 2 × 12 = 24 µC`; Energy `U = ½ C V² = 0.5 × 2 × 144 = 144 µJ`.",
+    "explanation_hi": "स्थायी अवस्था में `Q = CV = 24 µC` तथा संचित ऊर्जा `U = ½CV² = 0.5 × 2 × 144 = 144 µJ`।",
+    "shortcut_en": "At steady state, capacitor acts as an **open circuit**. `Q = C V = 2 × 12 = 24 µC`; Energy `U = ½ C V² = 0.5 × 2 × 144 = 144 µJ`.",
+    "shortcut_hi": "स्थायी अवस्था में `Q = CV = 24 µC` तथा संचित ऊर्जा `U = ½CV² = 0.5 × 2 × 144 = 144 µJ`।",
+    "formula_text": "Q=CV | U=½CV²",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "Optics",
+    "topic_name": "YDSE Fringe Width & Shift Due to Thin Glass Plate Inserted",
+    "difficulty": "hard",
+    "question_en": "In **Young's Double Slit Experiment (`YDSE`)**, green light (`λ = 500 nm`) yields fringe width `β = 1.0 mm`. When a thin transparent mica sheet (`thickness t = 5 µm, μ = 1.5`) is placed in front of ONE slit, **by how many fringes** does the central bright maximum shift (`Δn`)?",
+    "question_hi": "**यंग के द्वि-स्लिट प्रयोग (`YDSE`)** में `λ = 500 nm` प्रकाश के लिए यदि एक स्लिट के सामने **`t = 5 µm` मोटाई और `μ = 1.5`** की अभ्रक पट्टी रख दी जाए, तो **केंद्रीय उच्चिष्ठ कितनी फ्रिंजों (`Δn`)** तक विस्थापित होगा?",
+    "options_en": [
+      "5 fringes",
+      "10 fringes",
+      "2.5 fringes",
+      "1 fringe"
+    ],
+    "options_hi": [
+      "5 फ्रिंजें",
+      "10 फ्रिंजें",
+      "2.5 फ्रिंजें",
+      "1 फ्रिंज"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Optical path difference introduced `= (μ - 1)t = (1.5 - 1) × 5,000 nm = 2,500 nm`. Fringe shift `Δn = [(μ - 1)t] / λ = 2,500 / 500 = 5 fringes` toward that covered slit!",
+    "explanation_hi": "पथांतर `= (μ - 1)t = 0.5 × 5000 nm = 2500 nm`। फ्रिंज विस्थापन `Δn = (μ-1)t / λ = 2500 / 500 = 5 फ्रिंजें`।",
+    "shortcut_en": "Optical path difference introduced `= (μ - 1)t = (1.5 - 1) × 5,000 nm = 2,500 nm`. Fringe shift `Δn = [(μ - 1)t] / λ = 2,500 / 500 = 5 fring",
+    "shortcut_hi": "पथांतर `= (μ - 1)t = 0.5 × 5000 nm = 2500 nm`। फ्रिंज विस्थापन `Δn = (μ-1)t / λ = 2500 / 500 = 5 फ्रिंजें`।",
+    "formula_text": "Δn = (μ - 1)t / λ",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "Modern Physics",
+    "topic_name": "Photoelectric Cut-Off Wavelength & Work Function Numerical",
+    "difficulty": "hard",
+    "question_en": "A metallic surface has a **work function `φ₀ = 2.14 eV`**. Using **`hc = 1,242 eV·nm`**, find the **maximum kinetic energy (`K_max` in eV)** of photoelectrons ejected by light of wavelength **`λ = 300 nm`**:",
+    "question_hi": "किसी धातु सतह का **कार्य-फलन `φ₀ = 2.14 eV`** है। यदि **`hc = 1,242 eV·nm`** लेकर इस पर **`λ = 300 nm`** तरंगदैर्ध्य का प्रकाश डाला जाए, तो उत्सर्जित फोटोइलेक्ट्रॉनों की **अधिकतम गतिज ऊर्जा (`K_max`)** क्या होगी?",
+    "options_en": [
+      "4.14 eV",
+      "6.28 eV",
+      "2 eV",
+      "1.00 eV"
+    ],
+    "options_hi": [
+      "4.14 eV",
+      "6.28 eV",
+      "2 eV",
+      "1.00 eV"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Incident photon energy `E = hc / λ = 1242 / 300 = 4.14 eV`. Therefore `K_max = E - φ₀ = 4.14 - 2.14 = 2 eV` (`stopping potential V₀ = 2 V`).",
+    "explanation_hi": "आपतित फोटॉन ऊर्जा `E = 1242 / 300 = 4.14 eV`। अतः `K_max = 4.14 - 2.14 = 2 eV`।",
+    "shortcut_en": "Incident photon energy `E = hc / λ = 1242 / 300 = 4.14 eV`. Therefore `K_max = E - φ₀ = 4.14 - 2.14 = 2 eV` (`stopping potential V₀ = 2 V`).",
+    "shortcut_hi": "आपतित फोटॉन ऊर्जा `E = 1242 / 300 = 4.14 eV`। अतः `K_max = 4.14 - 2.14 = 2 eV`।",
+    "formula_text": "Kmax = hc/λ - φ0",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "Nuclear Physics",
+    "topic_name": "Q-Value & Simultaneous Radioactive Decay Effective Half-Life",
+    "difficulty": "hard",
+    "question_en": "A radioactive nucleus `X` decays simultaneously via two independent parallel channels (`α` and `β`) with individual half-lives **`T₁ = 12 minutes`** and **`T₂ = 4 minutes`**. Find the **effective half-life (`T_eff`)** of nucleus `X`:",
+    "question_hi": "एक रेडियोसक्रिय नाभिक `X` दो स्वतंत्र समांतर मार्गों (`α` व `β`) से क्रमशः **`T₁ = 12 मिनट`** और **`T₂ = 4 मिनट`** की अर्ध-आयु के साथ विघटित होता है। नाभिक `X` की **प्रभावी अर्ध-आयु (`T_eff`)** कितनी होगी?",
+    "options_en": [
+      "8 minutes",
+      "3 minutes",
+      "16 minutes",
+      "6 minutes"
+    ],
+    "options_hi": [
+      "8 मिनट",
+      "3 मिनट",
+      "16 मिनट",
+      "6 मिनट"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Effective decay constant adds: `λ_eff = λ₁ + λ₂` => `1/T_eff = 1/T₁ + 1/T₂ = 1/12 + 1/4 = 4/12 = 1/3` => **`T_eff = 3 minutes`**!",
+    "explanation_hi": "समांतर क्षय में `1/T_eff = 1/T₁ + 1/T₂ => T_eff = (12×4)/(12+4) = 48/16 = 3 मिनट`।",
+    "shortcut_en": "Effective decay constant adds: `λ_eff = λ₁ + λ₂` => `1/T_eff = 1/T₁ + 1/T₂ = 1/12 + 1/4 = 4/12 = 1/3` => **`T_eff = 3 minutes`**!",
+    "shortcut_hi": "समांतर क्षय में `1/T_eff = 1/T₁ + 1/T₂ => T_eff = (12×4)/(12+4) = 48/16 = 3 मिनट`।",
+    "formula_text": "T_eff = T1 T2 / (T1 + T2)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "Magnetism",
+    "topic_name": "Torque on Magnetic Dipole & Cyclotron Frequency Ratio",
+    "difficulty": "hard",
+    "question_en": "A proton (`charge e, mass m`) and a deuteron (`charge e, mass 2m`) enter a uniform magnetic field `B` perpendicularly with **equal kinetic energy `K`**. Find the ratio of their circular **radii (`r_p : r_d`)**:",
+    "question_hi": "एक प्रोटॉन (`आवेश e, द्रव्यमान m`) व एक ड्यूटीरॉन (`आवेश e, द्रव्यमान 2m`) **समान गतिज ऊर्जा `K`** के साथ एकसमान चुंबकीय क्षेत्र `B` में लंबवत प्रवेश करते हैं। उनकी वृत्ताकार **त्रिज्याओं का अनुपात (`r_p : r_d`)** क्या होगा?",
+    "options_en": [
+      "1 : 2",
+      "2 : 1",
+      "1 : √2",
+      "1 : 1"
+    ],
+    "options_hi": [
+      "1 : 2",
+      "2 : 1",
+      "1 : √2",
+      "1 : 1"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Express radius via kinetic energy `K`: `r = mv/(qB) = √(2mK) / (qB)`. Since `K, q, B` are identical, `r ∝ √m`, giving `r_p / r_d = √(1 / 2) = 1 : √2`!",
+    "explanation_hi": "`r = √(2mK) / (qB)`। `K, q, B` समान होने पर `r ∝ √m`, अतः `r_p : r_d = 1 : √2`।",
+    "shortcut_en": "Express radius via kinetic energy `K`: `r = mv/(qB) = √(2mK) / (qB)`. Since `K, q, B` are identical, `r ∝ √m`, giving `r_p / r_d = √(1 / 2) ",
+    "shortcut_hi": "`r = √(2mK) / (qB)`। `K, q, B` समान होने पर `r ∝ √m`, अतः `r_p : r_d = 1 : √2`।",
+    "formula_text": "r = √(2mK)/(qB) -> √1 : √2",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "Gravitation",
+    "topic_name": "Escape Velocity Planet Different Radius and Density",
+    "difficulty": "hard",
+    "question_en": "A newly discovered exoplanet has **twice Earth's radius (`2R_E`)** and **half Earth's mean density (`ρ_E / 2`)**. If Earth's escape velocity is **`11.2 km/s`**, find the exoplanet's **escape velocity (`v_e'`)**:",
+    "question_hi": "एक खोजे गए ग्रह की **त्रिज्या पृथ्वी की दोगुनी (`2R_E`)** और **औसत घनत्व पृथ्वी का आधा (`ρ_E / 2`)** है। यदि पृथ्वी का पलायन वेग **`11.2 किमी/से`** हो, तो उस ग्रह का **पलायन वेग** कितना होगा?",
+    "options_en": [
+      "15.84 km/s (~15.8 km/s)",
+      "11.2 km/s",
+      "22.4 km/s",
+      "5.6 km/s"
+    ],
+    "options_hi": [
+      "15.84 किमी/से (~15.8 किमी/से)",
+      "11.2 किमी/से",
+      "22.4 किमी/से",
+      "5.6 किमी/से"
+    ],
+    "correct_option": 0,
+    "explanation_en": "In terms of radius & density: `v_e = √(2GM/R) = √[(8/3)πG ρ R²] ∝ R √ρ`. Ratio `= 2 × √(1/2) = √2`. Thus `v_e' = 11.2 × √2 ≈ 15.84 km/s`!",
+    "explanation_hi": "घनत्व के पदों में `v_e ∝ R√ρ`। अतः `v_e' = 11.2 × (2 × √(1/2)) = 11.2√2 ≈ 15.84 किमी/से`।",
+    "shortcut_en": "In terms of radius & density: `v_e = √(2GM/R) = √[(8/3)πG ρ R²] ∝ R √ρ`. Ratio `= 2 × √(1/2) = √2`. Thus `v_e' = 11.2 × √2 ≈ 15.84 km/s`!",
+    "shortcut_hi": "घनत्व के पदों में `v_e ∝ R√ρ`। अतः `v_e' = 11.2 × (2 × √(1/2)) = 11.2√2 ≈ 15.84 किमी/से`।",
+    "formula_text": "ve ∝ R√ρ",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "Thermodynamics",
+    "topic_name": "Adiabatic Relation TV^(gamma-1) Gas Temp Compression",
+    "difficulty": "hard",
+    "question_en": "An ideal **diatomic gas (`γ = 7/5 = 1.4`)** at **`300 K`** is compressed **adiabatically** to **`1/32` of its initial volume** (`V₂ = V₁ / 32`). Find its **final absolute temperature (`T₂`)**:",
+    "question_hi": "एक आदर्श **द्विपरमाणुक गैस (`γ = 7/5 = 1.4`)** को **`300 K`** तापमान पर **रुद्धोष्म (`Adiabatic`)** रूप से उसके प्रारंभिक आयतन के **`1/32` भाग** तक संपीड़ित किया जाता है। गैस का **अंतिम तापमान (`T₂`)** क्या होगा?",
+    "options_en": [
+      "600 K",
+      "9600 K",
+      "75 K",
+      "1200 K"
+    ],
+    "options_hi": [
+      "600 K",
+      "9600 K",
+      "75 K",
+      "1200 K"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Adiabatic law `T₁ V₁^(γ-1) = T₂ V₂^(γ-1)` with `γ - 1 = 7/5 - 1 = 2/5`. Thus `T₂ = 300 × (32)^(2/5) = 300 × (2⁵)^(2/5) = 300 × 4 = 1,200 K`!",
+    "explanation_hi": "रुद्धोष्म सूत्र `T₂ = T₁ (V₁/V₂)^(γ-1)` (`γ-1 = 2/5`): `T₂ = 300 × (32)^(2/5) = 300 × 4 = 1,200 K`।",
+    "shortcut_en": "Adiabatic law `T₁ V₁^(γ-1) = T₂ V₂^(γ-1)` with `γ - 1 = 7/5 - 1 = 2/5`. Thus `T₂ = 300 × (32)^(2/5) = 300 × (2⁵)^(2/5) = 300 × 4 = 1,200 K`!",
+    "shortcut_hi": "रुद्धोष्म सूत्र `T₂ = T₁ (V₁/V₂)^(γ-1)` (`γ-1 = 2/5`): `T₂ = 300 × (32)^(2/5) = 300 × 4 = 1,200 K`।",
+    "formula_text": "300 × 32^(2/5) = 1200 K",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics",
+    "subject_name": "Mechanics, Electromagnetism & Modern Physics",
+    "chapter_name": "Logic Gates & Semiconductors",
+    "topic_name": "BJT Transistor Beta Current Gain Alpha & Power Gain",
+    "difficulty": "hard",
+    "question_en": "In a Common-Emitter (`CE`) BJT amplifier, the **collector current is `I_C = 4.9 mA`** and **emitter current is `I_E = 5.0 mA`**. Calculate the **DC current gains `α` and `β`**:",
+    "question_hi": "एक उभयनिष्ठ-उत्सर्जक (`CE`) ट्रांजिस्टर प्रवर्धक में यदि **संग्राहक धारा `I_C = 4.9 mA`** और **उत्सर्जक धारा `I_E = 5.0 mA`** हो, तो धारा लाभ **`α` और `β`** के मान क्या होंगे?",
+    "options_en": [
+      "α = 0.99, β = 99",
+      "α = 49, β = 0.98",
+      "α = 0.98, β = 49",
+      "α = 0.96, β = 24"
+    ],
+    "options_hi": [
+      "α = 0.99, β = 99",
+      "α = 49, β = 0.98",
+      "α = 0.98, β = 49",
+      "α = 0.96, β = 24"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Base current `I_B = I_E - I_C = 5.0 - 4.9 = 0.1 mA`. `α = I_C / I_E = 4.9 / 5.0 = 0.98`; `β = I_C / I_B = 4.9 / 0.1 = 49` (`Check: β = α/(1-α) = 0.98/0.02 = 49!`).",
+    "explanation_hi": "`I_B = 5.0 - 4.9 = 0.1 mA`। `α = 4.9/5.0 = 0.98`, तथा `β = 4.9/0.1 = 49`।",
+    "shortcut_en": "Base current `I_B = I_E - I_C = 5.0 - 4.9 = 0.1 mA`. `α = I_C / I_E = 4.9 / 5.0 = 0.98`; `β = I_C / I_B = 4.9 / 0.1 = 49` (`Check: β = α/(1-",
+    "shortcut_hi": "`I_B = 5.0 - 4.9 = 0.1 mA`। `α = 4.9/5.0 = 0.98`, तथा `β = 4.9/0.1 = 49`।",
+    "formula_text": "α=IC/IE, β=IC/IB",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  }
+]

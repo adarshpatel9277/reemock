@@ -1,0 +1,1652 @@
+[
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "Linear Algebra",
+    "topic_name": "Eigenvalues & Determinant",
+    "difficulty": "easy",
+    "question_en": "If the eigenvalues of a 2x2 matrix A are 3 and 7, what is the determinant of A?",
+    "question_hi": "यदि किसी 2x2 आव्यूह A के अभिलक्षणिक मान (Eigenvalues) 3 और 7 हैं, तो A का सारणिक (Determinant) क्या होगा?",
+    "options_en": [
+      "21",
+      "10",
+      "4",
+      "49"
+    ],
+    "options_hi": [
+      "21",
+      "10",
+      "4",
+      "49"
+    ],
+    "correct_option": 0,
+    "explanation_en": "The determinant of any square matrix equals the product of its eigenvalues: 3 x 7 = 21.",
+    "explanation_hi": "किसी भी वर्ग आव्यूह का सारणिक उसके अभिलक्षणिक मानों के गुणनफल के बराबर होता है: 3 x 7 = 21।",
+    "shortcut_en": "The determinant of any square matrix equals the product of its eigenvalues: 3 x 7 = 21.",
+    "shortcut_hi": "किसी भी वर्ग आव्यूह का सारणिक उसके अभिलक्षणिक मानों के गुणनफल के बराबर होता है: 3 x 7 = 21।",
+    "formula_text": "det(A) = Product of Eigenvalues | tr(A) = Sum of Eigenvalues",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "Linear Algebra",
+    "topic_name": "Trace of a Matrix",
+    "difficulty": "easy",
+    "question_en": "A 3x3 matrix M has eigenvalues 2, -5, and 9. Find the trace of matrix M.",
+    "question_hi": "एक 3x3 आव्यूह M के अभिलक्षणिक मान 2, -5 और 9 हैं। आव्यूह M का ट्रेस (Trace) ज्ञात कीजिए।",
+    "options_en": [
+      "-90",
+      "6",
+      "16",
+      "4"
+    ],
+    "options_hi": [
+      "-90",
+      "6",
+      "16",
+      "4"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Trace of a matrix equals the sum of its eigenvalues: 2 + (-5) + 9 = 6.",
+    "explanation_hi": "किसी आव्यूह का ट्रेस उसके अभिलक्षणिक मानों के योग के बराबर होता है: 2 + (-5) + 9 = 6।",
+    "shortcut_en": "Trace of a matrix equals the sum of its eigenvalues: 2 + (-5) + 9 = 6.",
+    "shortcut_hi": "किसी आव्यूह का ट्रेस उसके अभिलक्षणिक मानों के योग के बराबर होता है: 2 + (-5) + 9 = 6।",
+    "formula_text": "Trace(M) = Sum of Eigenvalues",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "Linear Algebra",
+    "topic_name": "Matrix Rank",
+    "difficulty": "easy",
+    "question_en": "What is the rank of the 3x3 identity matrix I3?",
+    "question_hi": "3x3 तत्समक आव्यूह (Identity matrix) I3 की कोटि (Rank) क्या है?",
+    "options_en": [
+      "1",
+      "2",
+      "3",
+      "0"
+    ],
+    "options_hi": [
+      "1",
+      "2",
+      "3",
+      "0"
+    ],
+    "correct_option": 2,
+    "explanation_en": "All 3 rows of an identity matrix I3 are linearly independent and det(I3) = 1 != 0, so its rank is 3.",
+    "explanation_hi": "तत्समक आव्यूह I3 की तीनों पंक्तियाँ रैखिकतः स्वतंत्र हैं और इसका सारणिक शून्येतर है, अतः कोटि 3 है।",
+    "shortcut_en": "All 3 rows of an identity matrix I3 are linearly independent and det(I3) = 1 != 0, so its rank is 3.",
+    "shortcut_hi": "तत्समक आव्यूह I3 की तीनों पंक्तियाँ रैखिकतः स्वतंत्र हैं और इसका सारणिक शून्येतर है, अतः कोटि 3 है।",
+    "formula_text": "Rank(In) = n",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "Calculus",
+    "topic_name": "Standard Limits",
+    "difficulty": "easy",
+    "question_en": "Evaluate the limit as x approaches 0 of (sin 5x) / x.",
+    "question_hi": "जब x शून्य की ओर अग्रसर हो, तब (sin 5x) / x की सीमा (Limit) का मान ज्ञात कीजिए।",
+    "options_en": [
+      "1",
+      "0",
+      "1/5",
+      "5"
+    ],
+    "options_hi": [
+      "1",
+      "0",
+      "1/5",
+      "5"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Multiplying and dividing by 5: 5 * lim(x->0) (sin 5x)/(5x) = 5 * 1 = 5.",
+    "explanation_hi": "5 से गुणा व भाग करने पर: 5 * lim(x->0) (sin 5x)/(5x) = 5 * 1 = 5।",
+    "shortcut_en": "Multiplying and dividing by 5: 5 * lim(x->0) (sin 5x)/(5x) = 5 * 1 = 5.",
+    "shortcut_hi": "5 से गुणा व भाग करने पर: 5 * lim(x->0) (sin 5x)/(5x) = 5 * 1 = 5।",
+    "formula_text": "lim(x->0) sin(kx)/x = k",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "Calculus",
+    "topic_name": "Definite Integrals",
+    "difficulty": "easy",
+    "question_en": "What is the value of the definite integral of cos(x) from x = 0 to x = pi/2?",
+    "question_hi": "x = 0 से x = pi/2 तक cos(x) के निश्चित समाकल का मान क्या होगा?",
+    "options_en": [
+      "0",
+      "1",
+      "2",
+      "-1"
+    ],
+    "options_hi": [
+      "0",
+      "1",
+      "2",
+      "-1"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Integral of cos(x) is sin(x). Evaluating from 0 to pi/2 gives sin(pi/2) - sin(0) = 1 - 0 = 1.",
+    "explanation_hi": "cos(x) का समाकलन sin(x) है। सीमा 0 से pi/2 रखने पर sin(pi/2) - sin(0) = 1 - 0 = 1 प्राप्त होता है।",
+    "shortcut_en": "Integral of cos(x) is sin(x). Evaluating from 0 to pi/2 gives sin(pi/2) - sin(0) = 1 - 0 = 1.",
+    "shortcut_hi": "cos(x) का समाकलन sin(x) है। सीमा 0 से pi/2 रखने पर sin(pi/2) - sin(0) = 1 - 0 = 1 प्राप्त होता है।",
+    "formula_text": "Int(0 to pi/2) cos(x) dx = 1",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "Probability & Statistics",
+    "topic_name": "Mean & Variance",
+    "difficulty": "easy",
+    "question_en": "If every observation in a dataset with variance 16 is increased by 10, what is the new variance?",
+    "question_hi": "यदि 16 प्रसरण (Variance) वाले किसी आँकड़ा समुच्चय के प्रत्येक प्रेक्षण में 10 जोड़ दिया जाए, तो नया प्रसरण क्या होगा?",
+    "options_en": [
+      "16",
+      "26",
+      "116",
+      "160"
+    ],
+    "options_hi": [
+      "16",
+      "26",
+      "116",
+      "160"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Variance is independent of change of origin (adding/subtracting a constant), so Var(X + 10) = Var(X) = 16.",
+    "explanation_hi": "प्रसरण मूल बिंदु के परिवर्तन (अचर जोड़ने/घटाने) से स्वतंत्र होता है, अतः नया प्रसरण 16 ही रहेगा।",
+    "shortcut_en": "Variance is independent of change of origin (adding/subtracting a constant), so Var(X + 10) = Var(X) = 16.",
+    "shortcut_hi": "प्रसरण मूल बिंदु के परिवर्तन (अचर जोड़ने/घटाने) से स्वतंत्र होता है, अतः नया प्रसरण 16 ही रहेगा।",
+    "formula_text": "Var(aX + b) = a^2 * Var(X)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "Probability & Statistics",
+    "topic_name": "Independent Events",
+    "difficulty": "easy",
+    "question_en": "Two independent events A and B have P(A) = 0.4 and P(B) = 0.5. Find P(A and B).",
+    "question_hi": "दो स्वतंत्र घटनाओं A और B के लिए P(A) = 0.4 और P(B) = 0.5 है। P(A और B) ज्ञात कीजिए।",
+    "options_en": [
+      "0.90",
+      "0.10",
+      "0.20",
+      "0.45"
+    ],
+    "options_hi": [
+      "0.90",
+      "0.10",
+      "0.20",
+      "0.45"
+    ],
+    "correct_option": 2,
+    "explanation_en": "For independent events, P(A intersect B) = P(A) * P(B) = 0.4 * 0.5 = 0.20.",
+    "explanation_hi": "स्वतंत्र घटनाओं के लिए P(A ∩ B) = P(A) * P(B) = 0.4 * 0.5 = 0.20।",
+    "shortcut_en": "For independent events, P(A intersect B) = P(A) * P(B) = 0.4 * 0.5 = 0.20.",
+    "shortcut_hi": "स्वतंत्र घटनाओं के लिए P(A ∩ B) = P(A) * P(B) = 0.4 * 0.5 = 0.20।",
+    "formula_text": "Independent: P(A and B) = P(A) * P(B)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "Differential Equations",
+    "topic_name": "Order and Degree",
+    "difficulty": "easy",
+    "question_en": "What are the order and degree respectively of the differential equation (d2y/dx2)^3 + (dy/dx)^4 + y = 0?",
+    "question_hi": "अवकल समीकरण (d2y/dx2)^3 + (dy/dx)^4 + y = 0 की कोटि (Order) और घात (Degree) क्रमशः क्या हैं?",
+    "options_en": [
+      "Order 3, Degree 2",
+      "Order 2, Degree 4",
+      "Order 4, Degree 2",
+      "Order 2, Degree 3"
+    ],
+    "options_hi": [
+      "कोटि 3, घात 2",
+      "कोटि 2, घात 4",
+      "कोटि 4, घात 2",
+      "कोटि 2, घात 3"
+    ],
+    "correct_option": 3,
+    "explanation_en": "The highest derivative present is d2y/dx2 (order = 2) and its power is 3 (degree = 3).",
+    "explanation_hi": "उच्चतम अवकलज d2y/dx2 है (कोटि = 2) और उसकी घात 3 है (घात = 3)।",
+    "shortcut_en": "The highest derivative present is d2y/dx2 (order = 2) and its power is 3 (degree = 3).",
+    "shortcut_hi": "उच्चतम अवकलज d2y/dx2 है (कोटि = 2) और उसकी घात 3 है (घात = 3)।",
+    "formula_text": "Order = highest derivative | Degree = power of highest derivative",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "General Aptitude",
+    "topic_name": "Verbal Antonyms",
+    "difficulty": "easy",
+    "question_en": "Choose the word most nearly OPPOSITE in meaning to MITIGATE:",
+    "question_hi": "MITIGATE शब्द का सबसे उपयुक्त विलोम (विपरीतार्थक) शब्द चुनिए:",
+    "options_en": [
+      "Alleviate",
+      "Aggravate",
+      "Pacify",
+      "Appease"
+    ],
+    "options_hi": [
+      "Alleviate",
+      "Aggravate (बढ़ा देना)",
+      "Pacify",
+      "Appease"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Mitigate means to make less severe or painful; its opposite is Aggravate (make worse).",
+    "explanation_hi": "Mitigate का अर्थ कम करना या शांत करना होता है; इसका विलोम Aggravate (अधिक गंभीर करना) है।",
+    "shortcut_en": "Mitigate means to make less severe or painful; its opposite is Aggravate (make worse).",
+    "shortcut_hi": "Mitigate का अर्थ कम करना या शांत करना होता है; इसका विलोम Aggravate (अधिक गंभीर करना) है।",
+    "formula_text": "Mitigate (lessen) <-> Aggravate (worsen)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "General Aptitude",
+    "topic_name": "Verbal Analogy",
+    "difficulty": "easy",
+    "question_en": "Select the pair that expresses the same relationship as: ARCHITECT : BUILDING",
+    "question_hi": "उस युग्म का चयन करें जो ARCHITECT : BUILDING जैसा ही संबंध दर्शाता है:",
+    "options_en": [
+      "Sculptor : Statue",
+      "Painter : Brush",
+      "Librarian : Shelf",
+      "Mason : Brick"
+    ],
+    "options_hi": [
+      "Sculptor : Statue",
+      "Painter : Brush",
+      "Librarian : Shelf",
+      "Mason : Brick"
+    ],
+    "correct_option": 0,
+    "explanation_en": "An architect designs/creates a building; similarly a sculptor creates a statue.",
+    "explanation_hi": "जिस प्रकार वास्तुकार (Architect) इमारत का निर्माण करता है, उसी प्रकार मूर्तिकार (Sculptor) मूर्ति बनाता है।",
+    "shortcut_en": "An architect designs/creates a building; similarly a sculptor creates a statue.",
+    "shortcut_hi": "जिस प्रकार वास्तुकार (Architect) इमारत का निर्माण करता है, उसी प्रकार मूर्तिकार (Sculptor) मूर्ति बनाता है।",
+    "formula_text": "Creator : Creation analogy",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "General Aptitude",
+    "topic_name": "Numerical Percentage",
+    "difficulty": "easy",
+    "question_en": "If the radius of a right circular cylinder is increased by 20% and height is kept constant, by what percentage does its volume increase?",
+    "question_hi": "यदि एक लंब वृत्तीय बेलन की त्रिज्या 20% बढ़ा दी जाए और ऊँचाई स्थिर रखी जाए, तो उसका आयतन कितने प्रतिशत बढ़ जाएगा?",
+    "options_en": [
+      "20%",
+      "40%",
+      "48%",
+      "44%"
+    ],
+    "options_hi": [
+      "20%",
+      "40%",
+      "48%",
+      "44%"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Volume V = pi r^2 h. New factor = (1.2)^2 = 1.44, so volume increases by 44%.",
+    "explanation_hi": "आयतन V = pi r^2 h। नया गुणक = (1.2)^2 = 1.44, अर्थात आयतन में 44% की वृद्धि होती है।",
+    "shortcut_en": "Volume V = pi r^2 h. New factor = (1.2)^2 = 1.44, so volume increases by 44%.",
+    "shortcut_hi": "आयतन V = pi r^2 h। नया गुणक = (1.2)^2 = 1.44, अर्थात आयतन में 44% की वृद्धि होती है।",
+    "formula_text": "V proportional to r^2 -> (1 + 0.2)^2 - 1 = 44%",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "General Aptitude",
+    "topic_name": "Work & Time",
+    "difficulty": "easy",
+    "question_en": "A can complete a coding module in 12 days and B can complete the same module in 24 days. Working together, in how many days will they finish it?",
+    "question_hi": "A एक कोडिंग मॉड्यूल को 12 दिनों में और B उसी मॉड्यूल को 24 दिनों में पूरा कर सकता है। दोनों मिलकर इसे कितने दिनों में पूरा करेंगे?",
+    "options_en": [
+      "6 days",
+      "8 days",
+      "9 days",
+      "10 days"
+    ],
+    "options_hi": [
+      "6 दिन",
+      "8 दिन",
+      "9 दिन",
+      "10 दिन"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Combined rate = 1/12 + 1/24 = 3/24 = 1/8 per day, so together they take 8 days.",
+    "explanation_hi": "संयुक्त कार्य दर = 1/12 + 1/24 = 3/24 = 1/8 प्रति दिन, अतः दोनों मिलकर 8 दिन लेंगे।",
+    "shortcut_en": "Combined rate = 1/12 + 1/24 = 3/24 = 1/8 per day, so together they take 8 days.",
+    "shortcut_hi": "संयुक्त कार्य दर = 1/12 + 1/24 = 3/24 = 1/8 प्रति दिन, अतः दोनों मिलकर 8 दिन लेंगे।",
+    "formula_text": "Combined Time = ab/(a+b)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "General Aptitude",
+    "topic_name": "Ratio & Mixture",
+    "difficulty": "easy",
+    "question_en": "A 60-litre solution of acid and water contains acid and water in the ratio 2:1. How many litres of water must be added to make the ratio 1:2?",
+    "question_hi": "अम्ल और पानी के 60 लीटर विलयन में अम्ल व पानी का अनुपात 2:1 है। अनुपात को 1:2 बनाने के लिए कितना लीटर पानी मिलाना होगा?",
+    "options_en": [
+      "30 litres",
+      "40 litres",
+      "60 litres",
+      "45 litres"
+    ],
+    "options_hi": [
+      "30 लीटर",
+      "40 लीटर",
+      "60 लीटर",
+      "45 लीटर"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Initially acid = 40 L, water = 20 L. To make acid:water = 1:2 while acid remains 40 L, water must be 80 L, so add 80 - 20 = 60 litres.",
+    "explanation_hi": "प्रारंभ में अम्ल = 40 ली, पानी = 20 ली। अनुपात 1:2 करने के लिए पानी 80 ली होना चाहिए, अतः 80 - 20 = 60 लीटर पानी मिलाना होगा।",
+    "shortcut_en": "Initially acid = 40 L, water = 20 L. To make acid:water = 1:2 while acid remains 40 L, water must be 80 L, so add 80 - 20 = 60 litres.",
+    "shortcut_hi": "प्रारंभ में अम्ल = 40 ली, पानी = 20 ली। अनुपात 1:2 करने के लिए पानी 80 ली होना चाहिए, अतः 80 - 20 = 60 लीटर पानी मिलाना होगा।",
+    "formula_text": "Keep constant component (Acid = 40 L) fixed",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "General Aptitude",
+    "topic_name": "Clock Angle",
+    "difficulty": "easy",
+    "question_en": "What is the smaller angle between the hour hand and the minute hand of a clock at 4:20?",
+    "question_hi": "4:20 बजे किसी घड़ी की घंटे की सुई और मिनट की सुई के बीच का छोटा कोण कितना होगा?",
+    "options_en": [
+      "10 degrees",
+      "0 degrees",
+      "20 degrees",
+      "15 degrees"
+    ],
+    "options_hi": [
+      "10 डिग्री",
+      "0 डिग्री",
+      "20 डिग्री",
+      "15 डिग्री"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Angle = |30*H - 5.5*M| = |30*4 - 5.5*20| = |120 - 110| = 10 degrees.",
+    "explanation_hi": "कोण = |30*H - 5.5*M| = |120 - 110| = 10 डिग्री।",
+    "shortcut_en": "Angle = |30*H - 5.5*M| = |30*4 - 5.5*20| = |120 - 110| = 10 degrees.",
+    "shortcut_hi": "कोण = |30*H - 5.5*M| = |120 - 110| = 10 डिग्री।",
+    "formula_text": "Angle = |30H - 5.5M|",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "General Aptitude",
+    "topic_name": "Spatial Folding",
+    "difficulty": "easy",
+    "question_en": "A square sheet of paper is folded twice in half along orthogonal axes and a single circular hole is punched at the center of the folded square. How many holes appear when unfolded?",
+    "question_hi": "एक वर्गाकार कागज को लंबवत अक्षों के अनुदिश दो बार आधा मोड़ा जाता है और मुड़े हुए वर्ग के केंद्र में एक गोल छेद किया जाता है। कागज खोलने पर कितने छेद दिखाई देंगे?",
+    "options_en": [
+      "1 hole",
+      "2 holes",
+      "4 holes",
+      "8 holes"
+    ],
+    "options_hi": [
+      "1 छेद",
+      "2 छेद",
+      "4 छेद",
+      "8 छेद"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Two orthogonal half-folds create 2 x 2 = 4 layers; punching the interior once produces 4 symmetric holes.",
+    "explanation_hi": "दो लंबवत मोड़ों से 2 x 2 = 4 परतें बनती हैं, अतः केंद्र में एक छेद खोलने पर 4 सममित छेद बनाता है।",
+    "shortcut_en": "Two orthogonal half-folds create 2 x 2 = 4 layers; punching the interior once produces 4 symmetric holes.",
+    "shortcut_hi": "दो लंबवत मोड़ों से 2 x 2 = 4 परतें बनती हैं, अतः केंद्र में एक छेद खोलने पर 4 सममित छेद बनाता है।",
+    "formula_text": "2 orthogonal folds -> 4 layers -> 4 holes",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "Linear Algebra",
+    "topic_name": "Inverse & Cayley-Hamilton",
+    "difficulty": "moderate",
+    "question_en": "A 2x2 matrix A satisfies A^2 - 5A + 6I = 0. Which pair represents its eigenvalues?",
+    "question_hi": "एक 2x2 आव्यूह A समीकरण A^2 - 5A + 6I = 0 को संतुष्ट करता है। इसके अभिलक्षणिक मानों (Eigenvalues) का सही युग्म कौन-सा है?",
+    "options_en": [
+      "-2 and -3",
+      "1 and 6",
+      "2 and 3",
+      "5 and 6"
+    ],
+    "options_hi": [
+      "-2 और -3",
+      "1 और 6",
+      "2 और 3",
+      "5 और 6"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Every eigenvalue satisfies the annihilating polynomial lambda^2 - 5*lambda + 6 = 0, giving (lambda - 2)(lambda - 3) = 0 -> 2 and 3.",
+    "explanation_hi": "प्रत्येक अभिलक्षणिक मान lambda^2 - 5*lambda + 6 = 0 को संतुष्ट करता है जिससे 2 और 3 प्राप्त होते हैं।",
+    "shortcut_en": "Every eigenvalue satisfies the annihilating polynomial lambda^2 - 5*lambda + 6 = 0, giving (lambda - 2)(lambda - 3) = 0 -> 2 and 3.",
+    "shortcut_hi": "प्रत्येक अभिलक्षणिक मान lambda^2 - 5*lambda + 6 = 0 को संतुष्ट करता है जिससे 2 और 3 प्राप्त होते हैं।",
+    "formula_text": "Cayley-Hamilton: Eigenvalues are roots of characteristic equation",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "Linear Algebra",
+    "topic_name": "System of Equations",
+    "difficulty": "moderate",
+    "question_en": "For what value of k does the homogeneous system x + 2y = 0 and 3x + ky = 0 have non-trivial solutions?",
+    "question_hi": "k के किस मान के लिए समघात निकाय x + 2y = 0 तथा 3x + ky = 0 के अशून्य (Non-trivial) हल होंगे?",
+    "options_en": [
+      "6",
+      "2",
+      "3",
+      "-6"
+    ],
+    "options_hi": [
+      "6",
+      "2",
+      "3",
+      "-6"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Non-trivial solution exists iff det(A) = 0 -> 1*k - 2*3 = 0 -> k = 6.",
+    "explanation_hi": "अशून्य हल के लिए det(A) = 0 होना चाहिए -> k - 6 = 0 -> k = 6।",
+    "shortcut_en": "Non-trivial solution exists iff det(A) = 0 -> 1*k - 2*3 = 0 -> k = 6.",
+    "shortcut_hi": "अशून्य हल के लिए det(A) = 0 होना चाहिए -> k - 6 = 0 -> k = 6।",
+    "formula_text": "Homogeneous AX = 0 has non-trivial solution iff det(A) = 0",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "Calculus",
+    "topic_name": "Maxima & Minima",
+    "difficulty": "moderate",
+    "question_en": "Find the local minimum value of f(x) = x^3 - 12x + 5 for x > 0.",
+    "question_hi": "x > 0 के लिए फलन f(x) = x^3 - 12x + 5 का स्थानीय निम्नतम मान ज्ञात कीजिए।",
+    "options_en": [
+      "21",
+      "-11",
+      "-16",
+      "5"
+    ],
+    "options_hi": [
+      "21",
+      "-11",
+      "-16",
+      "5"
+    ],
+    "correct_option": 1,
+    "explanation_en": "f prime(x) = 3x^2 - 12 = 0 -> x = 2 (for x > 0). Since f double-prime(2) = 12 > 0, minimum is f(2) = 8 - 24 + 5 = -11.",
+    "explanation_hi": "f prime(x) = 3x^2 - 12 = 0 -> x = 2। चूंकि f double-prime(2) = 12 > 0, निम्नतम मान f(2) = 8 - 24 + 5 = -11।",
+    "shortcut_en": "f prime(x) = 3x^2 - 12 = 0 -> x = 2 (for x > 0). Since f double-prime(2) = 12 > 0, minimum is f(2) = 8 - 24 + 5 = -11.",
+    "shortcut_hi": "f prime(x) = 3x^2 - 12 = 0 -> x = 2। चूंकि f double-prime(2) = 12 > 0, निम्नतम मान f(2) = 8 - 24 + 5 = -11।",
+    "formula_text": "f prime(x) = 0 and f double-prime(x) > 0",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "Calculus",
+    "topic_name": "Partial Derivatives & Euler",
+    "difficulty": "moderate",
+    "question_en": "If u(x, y) = (x^3 + y^3) / (x + y), then by Euler theorem x(du/dx) + y(du/dy) equals:",
+    "question_hi": "यदि u(x, y) = (x^3 + y^3) / (x + y) है, तो ऑयलर प्रमेय द्वारा x(du/dx) + y(du/dy) का मान क्या होगा?",
+    "options_en": [
+      "u",
+      "3u",
+      "0",
+      "2u"
+    ],
+    "options_hi": [
+      "u",
+      "3u",
+      "0",
+      "2u"
+    ],
+    "correct_option": 3,
+    "explanation_en": "u(kx, ky) = k^(3-1) u(x, y) = k^2 u(x, y), so u is homogeneous of degree n = 2. By Euler theorem, x du/dx + y du/dy = 2u.",
+    "explanation_hi": "u घात n = 3 - 1 = 2 का समघात फलन है। ऑयलर प्रमेय से x du/dx + y du/dy = nu = 2u।",
+    "shortcut_en": "u(kx, ky) = k^(3-1) u(x, y) = k^2 u(x, y), so u is homogeneous of degree n = 2. By Euler theorem, x du/dx + y du/dy = 2u.",
+    "shortcut_hi": "u घात n = 3 - 1 = 2 का समघात फलन है। ऑयलर प्रमेय से x du/dx + y du/dy = nu = 2u।",
+    "formula_text": "Euler Theorem: x ux + y uy = n*u (degree n)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "Calculus",
+    "topic_name": "Mean Value Theorem",
+    "difficulty": "moderate",
+    "question_en": "For f(x) = x^2 - 4x + 7 on the closed interval [1, 5], find the value of c guaranteed by Rolle theorem.",
+    "question_hi": "संवृत अंतराल [1, 5] पर f(x) = x^2 - 4x + 7 के लिए रोले के प्रमेय द्वारा प्राप्त c का मान ज्ञात कीजिए।",
+    "options_en": [
+      "2",
+      "4",
+      "3",
+      "2.5"
+    ],
+    "options_hi": [
+      "2",
+      "4",
+      "3",
+      "2.5"
+    ],
+    "correct_option": 2,
+    "explanation_en": "f(1) = 4 and f(5) = 12? Let us check: f(1) = 1 - 4 + 7 = 4; f(5) = 25 - 20 + 7 = 12, so Lagrange MVT applies: f prime(c) = (12 - 4)/(5 - 1) = 2 -> 2c - 4 = 2 -> c = 3.",
+    "explanation_hi": "f(1) = 4 तथा f(5) = 12, अतः लाग्रांज मध्यमान प्रमेय से f prime(c) = (12 - 4)/(5 - 1) = 2 -> 2c - 4 = 2 -> c = 3।",
+    "shortcut_en": "f(1) = 4 and f(5) = 12? Let us check: f(1) = 1 - 4 + 7 = 4; f(5) = 25 - 20 + 7 = 12, so Lagrange MVT applies: f prime(c) = (12 - 4)/(5 - 1) ",
+    "shortcut_hi": "f(1) = 4 तथा f(5) = 12, अतः लाग्रांज मध्यमान प्रमेय से f prime(c) = (12 - 4)/(5 - 1) = 2 -> 2c - 4 = 2 -> c = 3।",
+    "formula_text": "LMVT: f prime(c) = (f(b)-f(a))/(b-a)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "Calculus",
+    "topic_name": "Vector Divergence",
+    "difficulty": "moderate",
+    "question_en": "If vector F = 2x i + 3y j + 4z k, what is the divergence (div F) at any point (x, y, z)?",
+    "question_hi": "यदि सदिश F = 2x i + 3y j + 4z k है, तो किसी बिंदु (x, y, z) पर इसका अपसरण (div F) क्या होगा?",
+    "options_en": [
+      "0",
+      "9",
+      "24",
+      "9x"
+    ],
+    "options_hi": [
+      "0",
+      "9",
+      "24",
+      "9x"
+    ],
+    "correct_option": 1,
+    "explanation_en": "div F = d(2x)/dx + d(3y)/dy + d(4z)/dz = 2 + 3 + 4 = 9.",
+    "explanation_hi": "div F = d(2x)/dx + d(3y)/dy + d(4z)/dz = 2 + 3 + 4 = 9।",
+    "shortcut_en": "div F = d(2x)/dx + d(3y)/dy + d(4z)/dz = 2 + 3 + 4 = 9.",
+    "shortcut_hi": "div F = d(2x)/dx + d(3y)/dy + d(4z)/dz = 2 + 3 + 4 = 9।",
+    "formula_text": "div F = dFx/dx + dFy/dy + dFz/dz",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "Probability & Statistics",
+    "topic_name": "Bayes Theorem",
+    "difficulty": "moderate",
+    "question_en": "Box I has 3 red and 2 blue balls; Box II has 2 red and 3 blue balls. A box is chosen at random and 1 ball drawn is red. What is the probability it came from Box I?",
+    "question_hi": "बॉक्स I में 3 लाल व 2 नीली गेंदें और बॉक्स II में 2 लाल व 3 नीली गेंदें हैं। यादृच्छया एक बॉक्स चुनकर निकाली गई 1 गेंद लाल है। इसके बॉक्स I से होने की प्रायिकता क्या है?",
+    "options_en": [
+      "1/2",
+      "2/5",
+      "3/10",
+      "3/5"
+    ],
+    "options_hi": [
+      "1/2",
+      "2/5",
+      "3/10",
+      "3/5"
+    ],
+    "correct_option": 3,
+    "explanation_en": "By Bayes theorem: P(B1|R) = (0.5 * 3/5) / (0.5 * 3/5 + 0.5 * 2/5) = 3 / (3 + 2) = 3/5.",
+    "explanation_hi": "बेज़ प्रमेय से: P(B1|R) = (3/5) / (3/5 + 2/5) = 3/5।",
+    "shortcut_en": "By Bayes theorem: P(B1|R) = (0.5 * 3/5) / (0.5 * 3/5 + 0.5 * 2/5) = 3 / (3 + 2) = 3/5.",
+    "shortcut_hi": "बेज़ प्रमेय से: P(B1|R) = (3/5) / (3/5 + 2/5) = 3/5।",
+    "formula_text": "Bayes: P(B1|R) = P(R|B1)P(B1) / P(R)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "Probability & Statistics",
+    "topic_name": "Poisson Distribution",
+    "difficulty": "moderate",
+    "question_en": "A Poisson random variable X satisfies P(X = 1) = P(X = 2). Find the mean (lambda) of this distribution (lambda > 0).",
+    "question_hi": "एक पॉइसन यादृच्छिक चर X के लिए P(X = 1) = P(X = 2) है। इस बंटन का माध्य (lambda > 0) ज्ञात कीजिए।",
+    "options_en": [
+      "2",
+      "1",
+      "4",
+      "0.5"
+    ],
+    "options_hi": [
+      "2",
+      "1",
+      "4",
+      "0.5"
+    ],
+    "correct_option": 0,
+    "explanation_en": "e^(-lambda) * lambda^1 / 1! = e^(-lambda) * lambda^2 / 2! -> lambda = lambda^2 / 2 -> lambda = 2 (since lambda > 0).",
+    "explanation_hi": "e^(-lambda)*lambda = e^(-lambda)*lambda^2/2 -> lambda = 2।",
+    "shortcut_en": "e^(-lambda) * lambda^1 / 1! = e^(-lambda) * lambda^2 / 2! -> lambda = lambda^2 / 2 -> lambda = 2 (since lambda > 0).",
+    "shortcut_hi": "e^(-lambda)*lambda = e^(-lambda)*lambda^2/2 -> lambda = 2।",
+    "formula_text": "Poisson: P(X=k) = e^(-L) * L^k / k!",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "Probability & Statistics",
+    "topic_name": "Exponential Distribution",
+    "difficulty": "moderate",
+    "question_en": "For an exponential distribution with rate parameter lambda = 0.25 per hour, what is the expected mean waiting time?",
+    "question_hi": "दर प्राचल lambda = 0.25 प्रति घंटा वाले चरघातांकी बंटन का प्रत्याशित माध्य प्रतीक्षा समय कितना होगा?",
+    "options_en": [
+      "0.25 hours",
+      "4 hours",
+      "2 hours",
+      "16 hours"
+    ],
+    "options_hi": [
+      "0.25 घंटे",
+      "4 घंटे",
+      "2 घंटे",
+      "16 घंटे"
+    ],
+    "correct_option": 1,
+    "explanation_en": "For Exp(lambda), the mean E[X] = 1 / lambda = 1 / 0.25 = 4 hours.",
+    "explanation_hi": "चरघातांकी बंटन में माध्य E[X] = 1 / lambda = 1 / 0.25 = 4 घंटे होता है।",
+    "shortcut_en": "For Exp(lambda), the mean E[X] = 1 / lambda = 1 / 0.25 = 4 hours.",
+    "shortcut_hi": "चरघातांकी बंटन में माध्य E[X] = 1 / lambda = 1 / 0.25 = 4 घंटे होता है।",
+    "formula_text": "Exp(lambda): Mean = 1/lambda | Var = 1/lambda^2",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "Differential Equations",
+    "topic_name": "Integrating Factor",
+    "difficulty": "moderate",
+    "question_en": "What is the integrating factor of the linear first-order differential equation dy/dx + (2/x)y = x^2 (for x > 0)?",
+    "question_hi": "रैखिक प्रथम-कोटि अवकल समीकरण dy/dx + (2/x)y = x^2 (x > 0) का समाकलन गुणक (Integrating Factor) क्या है?",
+    "options_en": [
+      "2x",
+      "e^(2x)",
+      "ln(x)",
+      "x^2"
+    ],
+    "options_hi": [
+      "2x",
+      "e^(2x)",
+      "ln(x)",
+      "x^2"
+    ],
+    "correct_option": 3,
+    "explanation_en": "IF = e^(integral of (2/x) dx) = e^(2 ln x) = e^(ln(x^2)) = x^2.",
+    "explanation_hi": "समाकलन गुणक IF = e^(int (2/x) dx) = e^(2 ln x) = x^2।",
+    "shortcut_en": "IF = e^(integral of (2/x) dx) = e^(2 ln x) = e^(ln(x^2)) = x^2.",
+    "shortcut_hi": "समाकलन गुणक IF = e^(int (2/x) dx) = e^(2 ln x) = x^2।",
+    "formula_text": "IF = exp(int P(x) dx)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "Differential Equations",
+    "topic_name": "Second Order ODE",
+    "difficulty": "moderate",
+    "question_en": "Find the general solution of d2y/dx2 - 5(dy/dx) + 6y = 0.",
+    "question_hi": "d2y/dx2 - 5(dy/dx) + 6y = 0 का व्यापक हल ज्ञात कीजिए।",
+    "options_en": [
+      "y = C1 e^(2x) + C2 e^(3x)",
+      "y = C1 e^(-2x) + C2 e^(-3x)",
+      "y = (C1 + C2 x) e^(2x)",
+      "y = C1 cos(2x) + C2 sin(3x)"
+    ],
+    "options_hi": [
+      "y = C1 e^(2x) + C2 e^(3x)",
+      "y = C1 e^(-2x) + C2 e^(-3x)",
+      "y = (C1 + C2 x) e^(2x)",
+      "y = C1 cos(2x) + C2 sin(3x)"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Auxiliary equation m^2 - 5m + 6 = 0 gives distinct real roots m = 2 and m = 3, yielding C1 e^(2x) + C2 e^(3x).",
+    "explanation_hi": "सहायक समीकरण m^2 - 5m + 6 = 0 के मूल m = 2 और 3 हैं, अतः व्यापक हल C1 e^(2x) + C2 e^(3x) है।",
+    "shortcut_en": "Auxiliary equation m^2 - 5m + 6 = 0 gives distinct real roots m = 2 and m = 3, yielding C1 e^(2x) + C2 e^(3x).",
+    "shortcut_hi": "सहायक समीकरण m^2 - 5m + 6 = 0 के मूल m = 2 और 3 हैं, अतः व्यापक हल C1 e^(2x) + C2 e^(3x) है।",
+    "formula_text": "Distinct real roots m1, m2 -> C1 e^(m1 x) + C2 e^(m2 x)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "Numerical Methods",
+    "topic_name": "Newton-Raphson Convergence",
+    "difficulty": "moderate",
+    "question_en": "What is the order of convergence of the standard Newton-Raphson method for finding a simple root of f(x) = 0?",
+    "question_hi": "f(x) = 0 का एक सरल मूल ज्ञात करने की मानक न्यूटन-रैफसन विधि के अभिसरण की कोटि (Order of convergence) क्या होती है?",
+    "options_en": [
+      "1 (Linear)",
+      "2 (Quadratic)",
+      "1.618 (Superlinear)",
+      "3 (Cubic)"
+    ],
+    "options_hi": [
+      "1 (रैखिक)",
+      "2 (द्विघातीय)",
+      "1.618",
+      "3 (त्रिघातीय)"
+    ],
+    "correct_option": 1,
+    "explanation_en": "For a simple root (f prime(r) != 0), Newton-Raphson exhibits quadratic convergence (order 2).",
+    "explanation_hi": "एक सरल मूल के लिए न्यूटन-रैफसन विधि द्विघातीय अभिसरण (कोटि 2) दर्शाती है।",
+    "shortcut_en": "For a simple root (f prime(r) != 0), Newton-Raphson exhibits quadratic convergence (order 2).",
+    "shortcut_hi": "एक सरल मूल के लिए न्यूटन-रैफसन विधि द्विघातीय अभिसरण (कोटि 2) दर्शाती है।",
+    "formula_text": "Bisection = 1 | Secant = 1.618 | Newton-Raphson = 2",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "Numerical Methods",
+    "topic_name": "Simpson 1/3 Rule",
+    "difficulty": "moderate",
+    "question_en": "Simpson 1/3rd rule for numerical integration requires the number of equal sub-intervals n to be:",
+    "question_hi": "संख्यात्मक समाकलन के लिए सिम्पसन के 1/3 नियम में समान उप-अंतरालों की संख्या n कैसी होनी चाहिए?",
+    "options_en": [
+      "A multiple of 3",
+      "Any positive integer",
+      "A multiple of 2 (Even)",
+      "A prime number"
+    ],
+    "options_hi": [
+      "3 का गुणज",
+      "कोई भी धनात्मक पूर्णांक",
+      "2 का गुणज (सम संख्या)",
+      "एक अभाज्य संख्या"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Simpson 1/3rd rule fits a parabola over pairs of sub-intervals, requiring n to be even (multiple of 2).",
+    "explanation_hi": "सिम्पसन 1/3 नियम दो-दो उप-अंतरालों पर परवलय बनाता है, अतः n सम संख्या (2 का गुणज) होना आवश्यक है।",
+    "shortcut_en": "Simpson 1/3rd rule fits a parabola over pairs of sub-intervals, requiring n to be even (multiple of 2).",
+    "shortcut_hi": "सिम्पसन 1/3 नियम दो-दो उप-अंतरालों पर परवलय बनाता है, अतः n सम संख्या (2 का गुणज) होना आवश्यक है।",
+    "formula_text": "Trapezoidal: any n | Simpson 1/3: even n | Simpson 3/8: multiple of 3",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "Complex Analysis",
+    "topic_name": "Cauchy-Riemann Equations",
+    "difficulty": "moderate",
+    "question_en": "For an analytic function f(z) = u(x,y) + i v(x,y), which pair represents the Cauchy-Riemann equations in Cartesian form?",
+    "question_hi": "एक विश्लेषिक फलन f(z) = u(x,y) + i v(x,y) के लिए कार्तीय रूप में कॉशी-रीमान समीकरणों का सही युग्म कौन-सा है?",
+    "options_en": [
+      "du/dx = -dv/dy and du/dy = dv/dx",
+      "du/dx = dv/dx and du/dy = dv/dy",
+      "du/dx = -du/dy and dv/dx = dv/dy",
+      "du/dx = dv/dy and du/dy = -dv/dx"
+    ],
+    "options_hi": [
+      "du/dx = -dv/dy तथा du/dy = dv/dx",
+      "du/dx = dv/dx तथा du/dy = dv/dy",
+      "du/dx = -du/dy तथा dv/dx = dv/dy",
+      "du/dx = dv/dy तथा du/dy = -dv/dx"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Analyticity requires ux = vy and uy = -vx throughout the domain.",
+    "explanation_hi": "विश्लेषिक होने के लिए प्रांत में ux = vy तथा uy = -vx संतुष्ट होना आवश्यक है।",
+    "shortcut_en": "Analyticity requires ux = vy and uy = -vx throughout the domain.",
+    "shortcut_hi": "विश्लेषिक होने के लिए प्रांत में ux = vy तथा uy = -vx संतुष्ट होना आवश्यक है।",
+    "formula_text": "CR Equations: ux = vy, uy = -vx",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "General Aptitude",
+    "topic_name": "Logarithms & Exponents",
+    "difficulty": "moderate",
+    "question_en": "If log2(x) + log4(x) + log16(x) = 21/4, find the value of x.",
+    "question_hi": "यदि log2(x) + log4(x) + log16(x) = 21/4 है, तो x का मान ज्ञात कीजिए।",
+    "options_en": [
+      "4",
+      "8",
+      "16",
+      "32"
+    ],
+    "options_hi": [
+      "4",
+      "8",
+      "16",
+      "32"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Convert to base 2: log2(x) * (1 + 1/2 + 1/4) = 21/4 -> log2(x) * (7/4) = 21/4 -> log2(x) = 3 -> x = 8.",
+    "explanation_hi": "आधार 2 में बदलने पर: log2(x) * (7/4) = 21/4 -> log2(x) = 3 -> x = 8।",
+    "shortcut_en": "Convert to base 2: log2(x) * (1 + 1/2 + 1/4) = 21/4 -> log2(x) * (7/4) = 21/4 -> log2(x) = 3 -> x = 8.",
+    "shortcut_hi": "आधार 2 में बदलने पर: log2(x) * (7/4) = 21/4 -> log2(x) = 3 -> x = 8।",
+    "formula_text": "log_{a^k}(x) = (1/k) log_a(x)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "General Aptitude",
+    "topic_name": "Remainder Theorem",
+    "difficulty": "moderate",
+    "question_en": "What is the remainder when 7^100 is divided by 5?",
+    "question_hi": "7^100 को 5 से विभाजित करने पर शेषफल क्या बचेगा?",
+    "options_en": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "options_hi": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct_option": 0,
+    "explanation_en": "7^100 = (2)^100 (mod 5) = (2^4)^25 (mod 5) = 16^25 (mod 5) = 1^25 = 1.",
+    "explanation_hi": "7^100 = 2^100 (mod 5) = 16^25 (mod 5) = 1^25 = 1।",
+    "shortcut_en": "7^100 = (2)^100 (mod 5) = (2^4)^25 (mod 5) = 16^25 (mod 5) = 1^25 = 1.",
+    "shortcut_hi": "7^100 = 2^100 (mod 5) = 16^25 (mod 5) = 1^25 = 1।",
+    "formula_text": "Use Euler/Fermat: 7^4 = 1 (mod 5)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "General Aptitude",
+    "topic_name": "Permutation & Combination",
+    "difficulty": "moderate",
+    "question_en": "In how many distinct ways can the letters of the word ENGINEER be arranged?",
+    "question_hi": "ENGINEER शब्द के अक्षरों को कितने भिन्न तरीकों से व्यवस्थित किया जा सकता है?",
+    "options_en": [
+      "40320",
+      "6720",
+      "1680",
+      "3360"
+    ],
+    "options_hi": [
+      "40320",
+      "6720",
+      "1680",
+      "3360"
+    ],
+    "correct_option": 3,
+    "explanation_en": "ENGINEER has 8 letters with E appearing 3 times and N appearing 2 times: 8! / (3! * 2!) = 40320 / 12 = 3360.",
+    "explanation_hi": "ENGINEER में 8 अक्षर हैं जिनमें E 3 बार और N 2 बार है: 8! / (3! * 2!) = 40320 / 12 = 3360।",
+    "shortcut_en": "ENGINEER has 8 letters with E appearing 3 times and N appearing 2 times: 8! / (3! * 2!) = 40320 / 12 = 3360.",
+    "shortcut_hi": "ENGINEER में 8 अक्षर हैं जिनमें E 3 बार और N 2 बार है: 8! / (3! * 2!) = 40320 / 12 = 3360।",
+    "formula_text": "Permutations with repetition: n! / (p! q! ...)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "General Aptitude",
+    "topic_name": "Speed & Relative Motion",
+    "difficulty": "moderate",
+    "question_en": "Two trains 180 m and 220 m long run in opposite directions at 54 km/h and 90 km/h respectively. How many seconds will they take to completely cross each other?",
+    "question_hi": "180 मीटर और 220 मीटर लंबी दो ट्रेनें विपरीत दिशाओं में क्रमशः 54 किमी/घंटा और 90 किमी/घंटा की गति से चल रही हैं। वे एक-दूसरे को पूरी तरह पार करने में कितने सेकंड लेंगी?",
+    "options_en": [
+      "8 seconds",
+      "12 seconds",
+      "10 seconds",
+      "15 seconds"
+    ],
+    "options_hi": [
+      "8 सेकंड",
+      "12 सेकंड",
+      "10 सेकंड",
+      "15 सेकंड"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Total length = 180 + 220 = 400 m. Relative speed = (54 + 90) * 5/18 = 144 * 5/18 = 40 m/s. Time = 400 / 40 = 10 s.",
+    "explanation_hi": "कुल लंबाई = 400 मी। सापेक्ष चाल = (54+90)*5/18 = 40 मी/से। समय = 400/40 = 10 सेकंड।",
+    "shortcut_en": "Total length = 180 + 220 = 400 m. Relative speed = (54 + 90) * 5/18 = 144 * 5/18 = 40 m/s. Time = 400 / 40 = 10 s.",
+    "shortcut_hi": "कुल लंबाई = 400 मी। सापेक्ष चाल = (54+90)*5/18 = 40 मी/से। समय = 400/40 = 10 सेकंड।",
+    "formula_text": "t = (L1 + L2) / (v1 + v2)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "General Aptitude",
+    "topic_name": "Logical Syllogism",
+    "difficulty": "moderate",
+    "question_en": "All sensors are devices. No device is fragile. Which conclusion strictly follows?",
+    "question_hi": "सभी सेंसर उपकरण हैं। कोई भी उपकरण नाजुक नहीं है। कौन-सा निष्कर्ष निश्चित रूप से अनुसरण करता है?",
+    "options_en": [
+      "No sensor is fragile",
+      "Some fragile items are sensors",
+      "All devices are sensors",
+      "Some sensors are fragile"
+    ],
+    "options_hi": [
+      "कोई भी सेंसर नाजुक नहीं है",
+      "कुछ नाजुक वस्तुएं सेंसर हैं",
+      "सभी उपकरण सेंसर हैं",
+      "कुछ सेंसर नाजुक हैं"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Since the set of Sensors lies inside Devices, and Devices is disjoint from Fragile, Sensors and Fragile are completely disjoint.",
+    "explanation_hi": "चूंकि सभी सेंसर उपकरण के भीतर हैं और कोई उपकरण नाजुक नहीं है, अतः कोई भी सेंसर नाजुक नहीं हो सकता।",
+    "shortcut_en": "Since the set of Sensors lies inside Devices, and Devices is disjoint from Fragile, Sensors and Fragile are completely disjoint.",
+    "shortcut_hi": "चूंकि सभी सेंसर उपकरण के भीतर हैं और कोई उपकरण नाजुक नहीं है, अतः कोई भी सेंसर नाजुक नहीं हो सकता।",
+    "formula_text": "Subset of disjoint set is also disjoint",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "General Aptitude",
+    "topic_name": "Conditional Logic",
+    "difficulty": "moderate",
+    "question_en": "Statement: \"If the server load exceeds 90%, auto-scaling is triggered.\" Which statement is logically equivalent (contrapositive)?",
+    "question_hi": "कथन: \"यदि सर्वर लोड 90% से अधिक होता है, तो ऑटो-स्केलिंग सक्रिय होती है।\" तार्किक रूप से समतुल्य (Contrapositive) कथन कौन-सा है?",
+    "options_en": [
+      "If auto-scaling is triggered, the server load exceeded 90%",
+      "If auto-scaling is NOT triggered, the server load did NOT exceed 90%",
+      "If server load is below 90%, auto-scaling is not triggered",
+      "Auto-scaling triggers only if load is 100%"
+    ],
+    "options_hi": [
+      "यदि ऑटो-स्केलिंग सक्रिय हुई, तो लोड 90% से अधिक था",
+      "यदि ऑटो-स्केलिंग सक्रिय नहीं होती है, तो सर्वर लोड 90% से अधिक नहीं हुआ",
+      "यदि लोड 90% से कम है, तो ऑटो-स्केलिंग नहीं होती",
+      "ऑटो-स्केलिंग केवल 100% लोड पर होती है"
+    ],
+    "correct_option": 1,
+    "explanation_en": "The logical equivalent of P -> Q is its contrapositive: (~Q) -> (~P).",
+    "explanation_hi": "P -> Q का तार्किक समतुल्य सदैव उसका प्रतिधनात्मक (~Q) -> (~P) होता है।",
+    "shortcut_en": "The logical equivalent of P -> Q is its contrapositive: (~Q) -> (~P).",
+    "shortcut_hi": "P -> Q का तार्किक समतुल्य सदैव उसका प्रतिधनात्मक (~Q) -> (~P) होता है।",
+    "formula_text": "P -> Q <=> ~Q -> ~P",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "General Aptitude",
+    "topic_name": "Coding-Decoding Pattern",
+    "difficulty": "moderate",
+    "question_en": "In a code language, LOGIC is written as MPHJD. How is GATE written in that code?",
+    "question_hi": "एक कूट भाषा में LOGIC को MPHJD लिखा जाता है। उसी कूट में GATE को कैसे लिखा जाएगा?",
+    "options_en": [
+      "FZSD",
+      "HBUF",
+      "HBVF",
+      "ICVG"
+    ],
+    "options_hi": [
+      "FZSD",
+      "HBUF",
+      "HBVF",
+      "ICVG"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Each letter shifts forward by +1 in the alphabet: G->H, A->B, T->U, E->F => HBUF.",
+    "explanation_hi": "प्रत्येक अक्षर वर्णमाला में +1 आगे बढ़ता है: G->H, A->B, T->U, E->F => HBUF।",
+    "shortcut_en": "Each letter shifts forward by +1 in the alphabet: G->H, A->B, T->U, E->F => HBUF.",
+    "shortcut_hi": "प्रत्येक अक्षर वर्णमाला में +1 आगे बढ़ता है: G->H, A->B, T->U, E->F => HBUF।",
+    "formula_text": "Uniform +1 Caesar shift",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "General Aptitude",
+    "topic_name": "Data Interpretation",
+    "difficulty": "moderate",
+    "question_en": "A lab spent Rs. 40,000 in Q1, Rs. 50,000 in Q2, Rs. 60,000 in Q3, and Rs. 50,000 in Q4. What percentage of the annual expenditure occurred in Q3?",
+    "question_hi": "एक प्रयोगशाला ने Q1 में ₹40,000, Q2 में ₹50,000, Q3 में ₹60,000 और Q4 में ₹50,000 खर्च किए। वार्षिक व्यय का कितना प्रतिशत Q3 में हुआ?",
+    "options_en": [
+      "25%",
+      "35%",
+      "20%",
+      "30%"
+    ],
+    "options_hi": [
+      "25%",
+      "35%",
+      "20%",
+      "30%"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Total annual expenditure = 40k + 50k + 60k + 50k = 200k. Q3 share = (60k / 200k) * 100 = 30%.",
+    "explanation_hi": "कुल वार्षिक व्यय = 200k। Q3 का हिस्सा = (60/200)*100 = 30%।",
+    "shortcut_en": "Total annual expenditure = 40k + 50k + 60k + 50k = 200k. Q3 share = (60k / 200k) * 100 = 30%.",
+    "shortcut_hi": "कुल वार्षिक व्यय = 200k। Q3 का हिस्सा = (60/200)*100 = 30%।",
+    "formula_text": "Share % = (Part / Total) * 100",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "General Aptitude",
+    "topic_name": "Venn Diagram Sets",
+    "difficulty": "moderate",
+    "question_en": "In a survey of 120 students, 70 like Python, 65 like C++, and 25 like both. How many students like NEITHER Python nor C++?",
+    "question_hi": "120 छात्रों के सर्वेक्षण में 70 को Python, 65 को C++ और 25 को दोनों पसंद हैं। कितने छात्रों को न Python और न ही C++ पसंद है?",
+    "options_en": [
+      "10 students",
+      "15 students",
+      "20 students",
+      "5 students"
+    ],
+    "options_hi": [
+      "10 छात्र",
+      "15 छात्र",
+      "20 छात्र",
+      "5 छात्र"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Students liking at least one = 70 + 65 - 25 = 110. Neither = 120 - 110 = 10 students.",
+    "explanation_hi": "कम से कम एक पसंद करने वाले = 70 + 65 - 25 = 110। कोई नहीं = 120 - 110 = 10 छात्र।",
+    "shortcut_en": "Students liking at least one = 70 + 65 - 25 = 110. Neither = 120 - 110 = 10 students.",
+    "shortcut_hi": "कम से कम एक पसंद करने वाले = 70 + 65 - 25 = 110। कोई नहीं = 120 - 110 = 10 छात्र।",
+    "formula_text": "Neither = Total - (A + B - A∩B)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "General Aptitude",
+    "topic_name": "Number Series",
+    "difficulty": "moderate",
+    "question_en": "Find the missing term in the series: 3, 10, 29, 66, 127, ?",
+    "question_hi": "श्रृंखला में लुप्त पद ज्ञात कीजिए: 3, 10, 29, 66, 127, ?",
+    "options_en": [
+      "198",
+      "216",
+      "218",
+      "221"
+    ],
+    "options_hi": [
+      "198",
+      "216",
+      "218",
+      "221"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Pattern is n^3 + 2: 1^3+2=3, 2^3+2=10, 3^3+2=29, 4^3+2=66, 5^3+2=127, 6^3+2 = 218.",
+    "explanation_hi": "पैटर्न n^3 + 2 है: 6^3 + 2 = 216 + 2 = 218।",
+    "shortcut_en": "Pattern is n^3 + 2: 1^3+2=3, 2^3+2=10, 3^3+2=29, 4^3+2=66, 5^3+2=127, 6^3+2 = 218.",
+    "shortcut_hi": "पैटर्न n^3 + 2 है: 6^3 + 2 = 216 + 2 = 218।",
+    "formula_text": "Cube plus constant: n^3 + 2",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "General Aptitude",
+    "topic_name": "Grammar & Prepositions",
+    "difficulty": "moderate",
+    "question_en": "Choose the grammatically correct word to complete the sentence: \"Neither the principal investigator nor the two research fellows _____ present at the briefing.\"",
+    "question_hi": "वाक्य पूरा करने के लिए व्याकरणिक रूप से सही शब्द चुनिए: \"Neither the principal investigator nor the two research fellows _____ present at the briefing.\"",
+    "options_en": [
+      "was",
+      "were",
+      "is",
+      "has"
+    ],
+    "options_hi": [
+      "was",
+      "were",
+      "is",
+      "has"
+    ],
+    "correct_option": 1,
+    "explanation_en": "With \"Neither...nor\", the verb agrees with the nearer subject (\"the two research fellows\", plural), requiring \"were\".",
+    "explanation_hi": "\"Neither...nor\" में क्रिया निकटतम कर्ता (\"the two research fellows\", बहुवचन) के अनुसार होती है, अतः \"were\" सही है।",
+    "shortcut_en": "With \"Neither...nor\", the verb agrees with the nearer subject (\"the two research fellows\", plural), requiring \"were\".",
+    "shortcut_hi": "\"Neither...nor\" में क्रिया निकटतम कर्ता (\"the two research fellows\", बहुवचन) के अनुसार होती है, अतः \"were\" सही है।",
+    "formula_text": "Neither A nor B -> verb agrees with B",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "Linear Algebra",
+    "topic_name": "Rank & Nullity",
+    "difficulty": "hard",
+    "question_en": "A 5x7 matrix M has rank 4. What is the dimension of the null space (nullity) of M?",
+    "question_hi": "एक 5x7 आव्यूह M की कोटि (Rank) 4 है। M के शून्य समष्टि (Null space / Nullity) की विमा क्या होगी?",
+    "options_en": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "options_hi": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct_option": 2,
+    "explanation_en": "By the Rank-Nullity Theorem, Rank(M) + Nullity(M) = number of columns (7). Thus Nullity = 7 - 4 = 3.",
+    "explanation_hi": "कोटि-शून्यता प्रमेय से, कोटि + शून्यता = स्तंभों की संख्या (7)। अतः शून्यता = 7 - 4 = 3।",
+    "shortcut_en": "By the Rank-Nullity Theorem, Rank(M) + Nullity(M) = number of columns (7). Thus Nullity = 7 - 4 = 3.",
+    "shortcut_hi": "कोटि-शून्यता प्रमेय से, कोटि + शून्यता = स्तंभों की संख्या (7)। अतः शून्यता = 7 - 4 = 3।",
+    "formula_text": "Rank + Nullity = Number of Columns",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "Linear Algebra",
+    "topic_name": "Positive Definite Matrix",
+    "difficulty": "hard",
+    "question_en": "A real symmetric matrix A = [[4, k], [k, 9]] is strictly positive definite for all values of k satisfying:",
+    "question_hi": "एक वास्तविक सममित आव्यूह A = [[4, k], [k, 9]] k के किन मानों के लिए धनात्मक निश्चित (Positive definite) होगा?",
+    "options_en": [
+      "-6 < k < 6",
+      "k > 6",
+      "|k| >= 6",
+      "-9 < k < 9"
+    ],
+    "options_hi": [
+      "-6 < k < 6",
+      "k > 6",
+      "|k| >= 6",
+      "-9 < k < 9"
+    ],
+    "correct_option": 0,
+    "explanation_en": "By Sylvester criterion, leading principal minors must be > 0: 4 > 0 and 36 - k^2 > 0 => k^2 < 36 => -6 < k < 6.",
+    "explanation_hi": "सिल्वेस्टर मानदंड से मुख्य उपसारणिक धनात्मक होने चाहिए: 36 - k^2 > 0 => -6 < k < 6।",
+    "shortcut_en": "By Sylvester criterion, leading principal minors must be > 0: 4 > 0 and 36 - k^2 > 0 => k^2 < 36 => -6 < k < 6.",
+    "shortcut_hi": "सिल्वेस्टर मानदंड से मुख्य उपसारणिक धनात्मक होने चाहिए: 36 - k^2 > 0 => -6 < k < 6।",
+    "formula_text": "Symmetric Positive Definite <=> all leading principal minors > 0",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "Calculus",
+    "topic_name": "Improper Integrals & Gamma",
+    "difficulty": "hard",
+    "question_en": "Evaluate the Gaussian integral from 0 to infinity of e^(-x^2) dx.",
+    "question_hi": "0 से अनंत तक गाउसीय समाकल e^(-x^2) dx का मान ज्ञात कीजिए।",
+    "options_en": [
+      "sqrt(pi)",
+      "pi / 2",
+      "1 / 2",
+      "sqrt(pi) / 2"
+    ],
+    "options_hi": [
+      "sqrt(pi)",
+      "pi / 2",
+      "1 / 2",
+      "sqrt(pi) / 2"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Using polar coordinates over the first quadrant, I^2 = pi/4, hence I = sqrt(pi)/2.",
+    "explanation_hi": "प्रथम चतुर्थांश में ध्रुवीय निर्देशांकों द्वारा I^2 = pi/4 प्राप्त होता है, अतः I = sqrt(pi)/2।",
+    "shortcut_en": "Using polar coordinates over the first quadrant, I^2 = pi/4, hence I = sqrt(pi)/2.",
+    "shortcut_hi": "प्रथम चतुर्थांश में ध्रुवीय निर्देशांकों द्वारा I^2 = pi/4 प्राप्त होता है, अतः I = sqrt(pi)/2।",
+    "formula_text": "Int(0 to inf) e^(-x^2) dx = sqrt(pi)/2",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "Calculus",
+    "topic_name": "Stokes & Line Integral",
+    "difficulty": "hard",
+    "question_en": "Evaluate the line integral of F = -y i + x j counterclockwise once around the unit circle x^2 + y^2 = 1 in the xy-plane.",
+    "question_hi": "xy-तल में इकाई वृत्त x^2 + y^2 = 1 के अनुदिश वामावर्त दिशा में सदिश F = -y i + x j का रेखा समाकल ज्ञात कीजिए।",
+    "options_en": [
+      "0",
+      "pi",
+      "2 pi",
+      "4 pi"
+    ],
+    "options_hi": [
+      "0",
+      "pi",
+      "2 pi",
+      "4 pi"
+    ],
+    "correct_option": 2,
+    "explanation_en": "By Green Theorem, curl_z(F) = d(x)/dx - d(-y)/dy = 1 - (-1) = 2. Double integral of 2 over unit disk (area pi) = 2*pi.",
+    "explanation_hi": "ग्रीन प्रमेय से d(x)/dx - d(-y)/dy = 2। इकाई वृत्त (क्षेत्रफल pi) पर समाकल = 2*pi।",
+    "shortcut_en": "By Green Theorem, curl_z(F) = d(x)/dx - d(-y)/dy = 1 - (-1) = 2. Double integral of 2 over unit disk (area pi) = 2*pi.",
+    "shortcut_hi": "ग्रीन प्रमेय से d(x)/dx - d(-y)/dy = 2। इकाई वृत्त (क्षेत्रफल pi) पर समाकल = 2*pi।",
+    "formula_text": "Green Theorem: Int(C) P dx + Q dy = Double Int (Qx - Py) dA",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "Probability & Statistics",
+    "topic_name": "Normal Distribution & 68-95-99.7",
+    "difficulty": "hard",
+    "question_en": "Scores in an exam follow a Normal distribution with mean 60 and standard deviation 10. Approximately what percentage of students score ABOVE 70?",
+    "question_hi": "किसी परीक्षा के अंक माध्य 60 और मानक विचलन 10 के साथ प्रसामान्य (Normal) बंटन का अनुसरण करते हैं। लगभग कितने प्रतिशत छात्रों के अंक 70 से अधिक हैं?",
+    "options_en": [
+      "16%",
+      "34%",
+      "32%",
+      "5%"
+    ],
+    "options_hi": [
+      "16%",
+      "34%",
+      "32%",
+      "5%"
+    ],
+    "correct_option": 0,
+    "explanation_en": "70 is 1 standard deviation above the mean (Z = +1). Since ~68% lie in [50, 70], the remaining 32% split evenly into both tails, leaving ~16% above 70.",
+    "explanation_hi": "70 माध्य से +1 मानक विचलन ऊपर है। 68% मान [50, 70] में आते हैं, अतः शेष 32% का आधा यानी लगभग 16% छात्र 70 से ऊपर होंगे।",
+    "shortcut_en": "70 is 1 standard deviation above the mean (Z = +1). Since ~68% lie in [50, 70], the remaining 32% split evenly into both tails, leaving ~16%",
+    "shortcut_hi": "70 माध्य से +1 मानक विचलन ऊपर है। 68% मान [50, 70] में आते हैं, अतः शेष 32% का आधा यानी लगभग 16% छात्र 70 से ऊपर होंगे।",
+    "formula_text": "Tail > mu + sigma = (100% - 68%)/2 = 16%",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "Probability & Statistics",
+    "topic_name": "Joint Expectation",
+    "difficulty": "hard",
+    "question_en": "A fair 6-sided die is rolled repeatedly until the first 6 appears. What is the expected number of rolls required?",
+    "question_hi": "एक निष्पक्ष 6-फलकीय पासे को पहली बार 6 आने तक बार-बार फेंका जाता है। आवश्यक फेंक (rolls) की प्रत्याशित संख्या क्या है?",
+    "options_en": [
+      "3",
+      "3.5",
+      "12",
+      "6"
+    ],
+    "options_hi": [
+      "3",
+      "3.5",
+      "12",
+      "6"
+    ],
+    "correct_option": 3,
+    "explanation_en": "This follows a Geometric distribution with success probability p = 1/6. Mean E[X] = 1/p = 6.",
+    "explanation_hi": "यह p = 1/6 सफलता प्रायिकता वाले ज्यामितीय बंटन का अनुसरण करता है। माध्य E[X] = 1/p = 6।",
+    "shortcut_en": "This follows a Geometric distribution with success probability p = 1/6. Mean E[X] = 1/p = 6.",
+    "shortcut_hi": "यह p = 1/6 सफलता प्रायिकता वाले ज्यामितीय बंटन का अनुसरण करता है। माध्य E[X] = 1/p = 6।",
+    "formula_text": "Geometric Distribution Mean = 1/p",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "Differential Equations",
+    "topic_name": "Laplace Transform",
+    "difficulty": "hard",
+    "question_en": "Find the Laplace transform L{ t * e^(-3t) } for s > -3.",
+    "question_hi": "s > -3 के लिए t * e^(-3t) का लाप्लास रूपांतरण L{ t * e^(-3t) } ज्ञात कीजिए।",
+    "options_en": [
+      "1 / (s + 3)",
+      "1 / (s + 3)^2",
+      "1 / (s - 3)^2",
+      "s / (s + 3)^2"
+    ],
+    "options_hi": [
+      "1 / (s + 3)",
+      "1 / (s + 3)^2",
+      "1 / (s - 3)^2",
+      "s / (s + 3)^2"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Since L{t} = 1/s^2, by the first shifting theorem replacing s by (s + 3) yields 1/(s + 3)^2.",
+    "explanation_hi": "चूंकि L{t} = 1/s^2 है, प्रथम स्थानांतरण प्रमेय से s को (s + 3) से बदलने पर 1/(s + 3)^2 प्राप्त होता है।",
+    "shortcut_en": "Since L{t} = 1/s^2, by the first shifting theorem replacing s by (s + 3) yields 1/(s + 3)^2.",
+    "shortcut_hi": "चूंकि L{t} = 1/s^2 है, प्रथम स्थानांतरण प्रमेय से s को (s + 3) से बदलने पर 1/(s + 3)^2 प्राप्त होता है।",
+    "formula_text": "L{ t^n e^(-at) } = n! / (s + a)^(n+1)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "Complex Analysis",
+    "topic_name": "Cauchy Residue Theorem",
+    "difficulty": "hard",
+    "question_en": "Evaluate the contour integral of 1 / (z - 2) counterclockwise around the circle |z| = 3.",
+    "question_hi": "वृत्त |z| = 3 के अनुदिश वामावर्त दिशा में 1 / (z - 2) का कंटूर समाकल ज्ञात कीजिए।",
+    "options_en": [
+      "0",
+      "pi i",
+      "2 pi i",
+      "4 pi i"
+    ],
+    "options_hi": [
+      "0",
+      "pi i",
+      "2 pi i",
+      "4 pi i"
+    ],
+    "correct_option": 2,
+    "explanation_en": "The simple pole z = 2 lies strictly inside |z| = 3, with residue 1. By Cauchy Residue Theorem, the integral is 2*pi*i * 1 = 2*pi*i.",
+    "explanation_hi": "सरल अनंतक z = 2 वृत्त |z| = 3 के अंदर स्थित है और इसका अवशेष 1 है। कॉशी अवशेष प्रमेय से मान 2*pi*i होगा।",
+    "shortcut_en": "The simple pole z = 2 lies strictly inside |z| = 3, with residue 1. By Cauchy Residue Theorem, the integral is 2*pi*i * 1 = 2*pi*i.",
+    "shortcut_hi": "सरल अनंतक z = 2 वृत्त |z| = 3 के अंदर स्थित है और इसका अवशेष 1 है। कॉशी अवशेष प्रमेय से मान 2*pi*i होगा।",
+    "formula_text": "Int f(z)/(z - a) dz = 2*pi*i * f(a) if a inside C",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "General Aptitude",
+    "topic_name": "Profit & Successive Markup",
+    "difficulty": "hard",
+    "question_en": "A trader marks his hardware 40% above cost price and allows two successive discounts of 10% and 20%. Find his net profit or loss percentage.",
+    "question_hi": "एक व्यापारी अपने हार्डवेयर का अंकित मूल्य क्रय मूल्य से 40% अधिक रखता है और 10% व 20% की दो क्रमिक छूट देता है। उसका शुद्ध लाभ या हानि प्रतिशत ज्ञात कीजिए।",
+    "options_en": [
+      "0.8% profit",
+      "0.8% loss",
+      "10% profit",
+      "4.2% loss"
+    ],
+    "options_hi": [
+      "0.8% लाभ",
+      "0.8% हानि",
+      "10% लाभ",
+      "4.2% हानि"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Let CP = 100. MP = 140. After 10% and 20% discounts, SP = 140 * 0.9 * 0.8 = 100.8, giving 0.8% profit.",
+    "explanation_hi": "माना CP = 100, MP = 140। छूट के बाद SP = 140 * 0.9 * 0.8 = 100.8, अर्थात 0.8% का लाभ।",
+    "shortcut_en": "Let CP = 100. MP = 140. After 10% and 20% discounts, SP = 140 * 0.9 * 0.8 = 100.8, giving 0.8% profit.",
+    "shortcut_hi": "माना CP = 100, MP = 140। छूट के बाद SP = 140 * 0.9 * 0.8 = 100.8, अर्थात 0.8% का लाभ।",
+    "formula_text": "SP = CP * (1 + m) * (1 - d1) * (1 - d2)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  },
+  {
+    "section": "General Aptitude & Engineering Mathematics",
+    "subject_name": "Engineering Mathematics",
+    "chapter_name": "General Aptitude",
+    "topic_name": "Clock & Calendar Logic",
+    "difficulty": "hard",
+    "question_en": "If 1st January 2024 was a Monday, what day of the week will 1st January 2026 be?",
+    "question_hi": "यदि 1 जनवरी 2024 को सोमवार था, तो 1 जनवरी 2026 को सप्ताह का कौन-सा दिन होगा?",
+    "options_en": [
+      "Wednesday",
+      "Friday",
+      "Tuesday",
+      "Thursday"
+    ],
+    "options_hi": [
+      "बुधवार",
+      "शुक्रवार",
+      "मंगलवार",
+      "गुरुवार"
+    ],
+    "correct_option": 3,
+    "explanation_en": "2024 is a leap year (contributing 2 odd days), and 2025 is an ordinary year (1 odd day). Total shift = +3 days: Monday + 3 = Thursday.",
+    "explanation_hi": "2024 एक अधिवर्ष है (2 विषम दिन) और 2025 सामान्य वर्ष है (1 विषम दिन)। कुल +3 दिन: सोमवार + 3 = गुरुवार।",
+    "shortcut_en": "2024 is a leap year (contributing 2 odd days), and 2025 is an ordinary year (1 odd day). Total shift = +3 days: Monday + 3 = Thursday.",
+    "shortcut_hi": "2024 एक अधिवर्ष है (2 विषम दिन) और 2025 सामान्य वर्ष है (1 विषम दिन)। कुल +3 दिन: सोमवार + 3 = गुरुवार।",
+    "formula_text": "Leap year = +2 odd days | Non-leap = +1 odd day",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "jee-main"
+    ]
+  }
+]

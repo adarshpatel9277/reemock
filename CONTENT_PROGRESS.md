@@ -252,3 +252,17 @@
 - **Milestone 2F Checkpoint 6 (`batch-149.json` through `batch-158.json`, +500 new questions → 8,392 live total)**:
   - Covered CTET 2026 (CDP & Inclusive Education, Mathematics & Science Pedagogy, Social Studies/EVS & Hindi/English Language Pedagogy), UP TGT/PGT 2026 (General Studies, Teaching Aptitude, Hindi Literature/Grammar, Science & Mathematics), and UPSC CDS 2026 (Elementary Mathematics, English Grammar/Vocabulary, Defence Static GK & Science).
   - `#17 question_exam_map`: `+800` links (`36,293` total mappings); `build-tests-from-bank.mjs` assembled sectionals across `up-tgt-pgt`, `ctet`, `upsc-cds` (`1,008` total `mock_tests`). Verified `TS_FILES_FOUND=0` and `npx eslint src` clean.
+| 2026-12-16T05:31:36.942Z | `content/batches/batch-159.json` | `published` | 50 | 50 | 0 | 0 | 50 | 150 links (`cuet-ug`, `jee-main`, `neet-ug`) |
+| 2026-12-16T05:31:44.971Z | `content/batches/batch-160.json` | `published` | 50 | 50 | 0 | 0 | 50 | 150 links (`cuet-ug`, `jee-main`, `neet-ug`) |
+| 2026-12-16T05:31:56.229Z | `content/batches/batch-161.json` | `published` | 50 | 50 | 0 | 0 | 50 | 100 links (`cuet-ug`, `jee-main`) |
+| 2026-12-16T05:32:07.902Z | `content/batches/batch-162.json` | `published` | 50 | 50 | 0 | 0 | 50 | 100 links (`cuet-ug`, `jee-main`) |
+| 2026-12-16T05:32:20.101Z | `content/batches/batch-163.json` | `published` | 50 | 50 | 0 | 0 | 50 | 100 links (`cuet-ug`, `neet-ug`) |
+| 2026-12-16T05:32:33.810Z | `content/batches/batch-164.json` | `published` | 50 | 50 | 0 | 0 | 50 | 100 links (`cuet-ug`, `neet-ug`) |
+| 2026-12-16T05:32:45.670Z | `content/batches/batch-165.json` | `published` | 50 | 50 | 0 | 0 | 50 | 100 links (`gate-2026`, `jee-main`) |
+| 2026-12-16T05:32:57.776Z | `content/batches/batch-166.json` | `published` | 50 | 50 | 0 | 0 | 50 | 50 links (`gate-2026`) |
+| 2026-12-16T05:33:09.853Z | `content/batches/batch-167.json` | `published` | 50 | 50 | 0 | 0 | 50 | 50 links (`cuet-ug`) |
+| 2026-12-16T05:33:22.060Z | `content/batches/batch-168.json` | `published` | 50 | 50 | 0 | 0 | 50 | 150 links (`cuet-ug`, `jee-main`, `neet-ug`) |
+
+- **Milestone 2F Checkpoint 7 (`batch-159.json` through `batch-168.json`, +500 new questions → 8,892 live total)**:
+  - Covered JEE Main & NEET UG Physics/Chemistry/Mathematics/Biology (Botany & Zoology), GATE 2026 General Aptitude, Engineering Math & CS Core, CUET UG Domain (Accountancy, Business Studies, Macroeconomics, Polity, History) & General Test, plus High-Weightage PCM Numericals.
+  - `#17 question_exam_map`: `+1,050` links (`37,343` total mappings); `build-tests-from-bank.mjs` assembled sectionals across `jee-main`, `neet-ug`, `gate-2026`, `cuet-ug` (`1,039` total `mock_tests`). Verified `TS_FILES_FOUND=0` and `npx eslint src` clean.

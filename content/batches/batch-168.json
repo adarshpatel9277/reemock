@@ -1,0 +1,1702 @@
+[
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Modern Physics",
+    "topic_name": "de Broglie Wavelength",
+    "difficulty": "easy",
+    "question_en": "What is the de Broglie wavelength of an electron accelerated from rest through a potential difference of 100 V?",
+    "question_hi": "100 V के विभवांतर से विरामावस्था से त्वरित किए गए एक इलेक्ट्रॉन की डी ब्रॉग्ली तरंगदैर्ध्य कितनी होगी?",
+    "options_en": [
+      "0.1227 Angstrom",
+      "12.27 Angstrom",
+      "2.454 Angstrom",
+      "1.227 Angstrom"
+    ],
+    "options_hi": [
+      "0.1227 एंग्स्ट्रॉम",
+      "12.27 एंग्स्ट्रॉम",
+      "2.454 एंग्स्ट्रॉम",
+      "1.227 एंग्स्ट्रॉम"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Using lambda = 12.27 / sqrt(V) Angstrom for an electron: 12.27 / sqrt(100) = 12.27 / 10 = 1.227 Angstrom.",
+    "explanation_hi": "इलेक्ट्रॉन के लिए lambda = 12.27 / sqrt(V) एंग्स्ट्रॉम: 12.27 / 10 = 1.227 एंग्स्ट्रॉम।",
+    "shortcut_en": "Using lambda = 12.27 / sqrt(V) Angstrom for an electron: 12.27 / sqrt(100) = 12.27 / 10 = 1.227 Angstrom.",
+    "shortcut_hi": "इलेक्ट्रॉन के लिए lambda = 12.27 / sqrt(V) एंग्स्ट्रॉम: 12.27 / 10 = 1.227 एंग्स्ट्रॉम।",
+    "formula_text": "lambda_e = 12.27 / sqrt(V) Angstrom",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Current Electricity",
+    "topic_name": "Power Dissipation",
+    "difficulty": "easy",
+    "question_en": "An electric heater rated 1000 W, 200 V is operated at 200 V. What is the resistance of its heating coil?",
+    "question_hi": "1000 W, 200 V अनुमतांक वाला एक विद्युत हीटर 200 V पर चलाया जाता है। इसकी तापन कुंडली का प्रतिरोध कितना है?",
+    "options_en": [
+      "20 Ohm",
+      "40 Ohm",
+      "100 Ohm",
+      "5 Ohm"
+    ],
+    "options_hi": [
+      "20 ओम",
+      "40 ओम",
+      "100 ओम",
+      "5 ओम"
+    ],
+    "correct_option": 1,
+    "explanation_en": "R = V^2 / P = (200 * 200) / 1000 = 40 Ohm.",
+    "explanation_hi": "R = V^2 / P = (200 * 200) / 1000 = 40 ओम।",
+    "shortcut_en": "R = V^2 / P = (200 * 200) / 1000 = 40 Ohm.",
+    "shortcut_hi": "R = V^2 / P = (200 * 200) / 1000 = 40 ओम।",
+    "formula_text": "R = V^2 / P",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Electrostatics",
+    "topic_name": "Capacitors in Parallel",
+    "difficulty": "easy",
+    "question_en": "Three capacitors of 2 microF, 3 microF, and 5 microF are connected in parallel. What is their equivalent capacitance?",
+    "question_hi": "2 microF, 3 microF और 5 microF के तीन संधारित्र समांतर क्रम में जुड़े हैं। इनकी तुल्य धारिता कितनी होगी?",
+    "options_en": [
+      "10 microF",
+      "0.97 microF",
+      "30 microF",
+      "5 microF"
+    ],
+    "options_hi": [
+      "10 microF",
+      "0.97 microF",
+      "30 microF",
+      "5 microF"
+    ],
+    "correct_option": 0,
+    "explanation_en": "In parallel combination, C_eq = C1 + C2 + C3 = 2 + 3 + 5 = 10 microF.",
+    "explanation_hi": "समांतर संयोजन में C_eq = 2 + 3 + 5 = 10 microF।",
+    "shortcut_en": "In parallel combination, C_eq = C1 + C2 + C3 = 2 + 3 + 5 = 10 microF.",
+    "shortcut_hi": "समांतर संयोजन में C_eq = 2 + 3 + 5 = 10 microF।",
+    "formula_text": "Parallel C_eq = C1 + C2 + C3",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Ray Optics",
+    "topic_name": "Power of a Lens",
+    "difficulty": "easy",
+    "question_en": "A convex lens has a focal length of +25 cm in air. What is its optical power in dioptres (D)?",
+    "question_hi": "वायु में एक उत्तल लेंस की फोकस दूरी +25 सेमी है। डायोप्टर (D) में इसकी क्षमता कितनी होगी?",
+    "options_en": [
+      "+0.04 D",
+      "-4 D",
+      "+4 D",
+      "+2.5 D"
+    ],
+    "options_hi": [
+      "+0.04 D",
+      "-4 D",
+      "+4 D",
+      "+2.5 D"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Power P = 1 / f(in metres) = 100 / 25 = +4 D.",
+    "explanation_hi": "लेंस की क्षमता P = 100 / f(cm) = 100 / 25 = +4 D।",
+    "shortcut_en": "Power P = 1 / f(in metres) = 100 / 25 = +4 D.",
+    "shortcut_hi": "लेंस की क्षमता P = 100 / f(cm) = 100 / 25 = +4 D।",
+    "formula_text": "P(D) = 100 / f(cm)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Gravitation",
+    "topic_name": "Escape Velocity",
+    "difficulty": "easy",
+    "question_en": "If the escape velocity from Earth surface is 11.2 km/s, what is the orbital velocity of a satellite revolving very close to Earth surface?",
+    "question_hi": "यदि पृथ्वी की सतह से पलायन वेग 11.2 किमी/सेकंड है, तो पृथ्वी की सतह के बहुत निकट परिक्रमा करते उपग्रह का कक्षीय वेग लगभग कितना होगा?",
+    "options_en": [
+      "5.60 km/s",
+      "15.84 km/s",
+      "3.96 km/s",
+      "7.92 km/s"
+    ],
+    "options_hi": [
+      "5.60 किमी/सेकंड",
+      "15.84 किमी/सेकंड",
+      "3.96 किमी/सेकंड",
+      "7.92 किमी/सेकंड"
+    ],
+    "correct_option": 3,
+    "explanation_en": "v_escape = sqrt(2) * v_orbital, so v_orbital = 11.2 / 1.414 = 7.92 km/s.",
+    "explanation_hi": "v_escape = sqrt(2) * v_orbital, अतः कक्षीय वेग = 11.2 / 1.414 = 7.92 किमी/सेकंड।",
+    "shortcut_en": "v_escape = sqrt(2) * v_orbital, so v_orbital = 11.2 / 1.414 = 7.92 km/s.",
+    "shortcut_hi": "v_escape = sqrt(2) * v_orbital, अतः कक्षीय वेग = 11.2 / 1.414 = 7.92 किमी/सेकंड।",
+    "formula_text": "v_e = sqrt(2) * v_o",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Semiconductors",
+    "topic_name": "Logic Gates Output",
+    "difficulty": "easy",
+    "question_en": "A two-input NAND gate has inputs A = 1 and B = 1. What is its output Y?",
+    "question_hi": "एक द्वि-इनपुट NAND गेट के इनपुट A = 1 और B = 1 हैं। इसका आउटपुट Y क्या होगा?",
+    "options_en": [
+      "1",
+      "0",
+      "2",
+      "Undefined"
+    ],
+    "options_hi": [
+      "1",
+      "0",
+      "2",
+      "अपरिभाषित"
+    ],
+    "correct_option": 1,
+    "explanation_en": "For NAND gate, Y = NOT(A AND B) = NOT(1 AND 1) = NOT(1) = 0.",
+    "explanation_hi": "NAND गेट के लिए Y = NOT(1 AND 1) = 0।",
+    "shortcut_en": "For NAND gate, Y = NOT(A AND B) = NOT(1 AND 1) = NOT(1) = 0.",
+    "shortcut_hi": "NAND गेट के लिए Y = NOT(1 AND 1) = 0।",
+    "formula_text": "NAND: 0 only when both inputs are 1",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Thermodynamics",
+    "topic_name": "First Law Work & Internal Energy",
+    "difficulty": "easy",
+    "question_en": "A system absorbs 400 J of heat and performs 150 J of external work. What is the change in its internal energy?",
+    "question_hi": "एक निकाय 400 J ऊष्मा अवशोषित करता है और 150 J बाह्य कार्य करता है। इसकी आंतरिक ऊर्जा में कितना परिवर्तन होगा?",
+    "options_en": [
+      "+250 J",
+      "+550 J",
+      "-250 J",
+      "-550 J"
+    ],
+    "options_hi": [
+      "+250 J",
+      "+550 J",
+      "-250 J",
+      "-550 J"
+    ],
+    "correct_option": 0,
+    "explanation_en": "By the First Law (Physics convention dQ = dU + dW): dU = 400 - 150 = +250 J.",
+    "explanation_hi": "ऊष्मागतिकी के प्रथम नियम (dQ = dU + dW) से: dU = 400 - 150 = +250 J।",
+    "shortcut_en": "By the First Law (Physics convention dQ = dU + dW): dU = 400 - 150 = +250 J.",
+    "shortcut_hi": "ऊष्मागतिकी के प्रथम नियम (dQ = dU + dW) से: dU = 400 - 150 = +250 J।",
+    "formula_text": "dU = Q - W",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Mole Concept",
+    "topic_name": "Molarity Calculation",
+    "difficulty": "easy",
+    "question_en": "Calculate the molarity of a solution prepared by dissolving 4 g of NaOH (molar mass = 40 g/mol) in water to make 500 mL of solution.",
+    "question_hi": "4 ग्राम NaOH (मोलर द्रव्यमान = 40 ग्राम/मोल) को जल में घोलकर 500 mL विलयन बनाया गया है। विलयन की मोलरता ज्ञात कीजिए।",
+    "options_en": [
+      "0.1 M",
+      "0.4 M",
+      "2.0 M",
+      "0.2 M"
+    ],
+    "options_hi": [
+      "0.1 M",
+      "0.4 M",
+      "2.0 M",
+      "0.2 M"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Moles = 4 / 40 = 0.1 mol; Volume = 0.5 L. Molarity = 0.1 / 0.5 = 0.2 M.",
+    "explanation_hi": "मोल = 4/40 = 0.1; आयतन = 0.5 लीटर। मोलरता = 0.1 / 0.5 = 0.2 M।",
+    "shortcut_en": "Moles = 4 / 40 = 0.1 mol; Volume = 0.5 L. Molarity = 0.1 / 0.5 = 0.2 M.",
+    "shortcut_hi": "मोल = 4/40 = 0.1; आयतन = 0.5 लीटर। मोलरता = 0.1 / 0.5 = 0.2 M।",
+    "formula_text": "M = moles / V(L)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Ionic Equilibrium",
+    "topic_name": "pH of Strong Acid",
+    "difficulty": "easy",
+    "question_en": "What is the pH of a 0.001 M aqueous HCl solution at 25 deg C (assuming complete dissociation)?",
+    "question_hi": "25°C पर 0.001 M जलीय HCl विलयन का pH कितना होगा (पूर्ण वियोजन मानते हुए)?",
+    "options_en": [
+      "1",
+      "3",
+      "4",
+      "11"
+    ],
+    "options_hi": [
+      "1",
+      "3",
+      "4",
+      "11"
+    ],
+    "correct_option": 1,
+    "explanation_en": "[H+] = 10^-3 M, so pH = -log10(10^-3) = 3.",
+    "explanation_hi": "[H+] = 10^-3 M, अतः pH = -log10(10^-3) = 3।",
+    "shortcut_en": "[H+] = 10^-3 M, so pH = -log10(10^-3) = 3.",
+    "shortcut_hi": "[H+] = 10^-3 M, अतः pH = -log10(10^-3) = 3।",
+    "formula_text": "pH = -log10[H+]",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Chemical Kinetics",
+    "topic_name": "Half-Life First Order",
+    "difficulty": "easy",
+    "question_en": "A first-order reaction has a rate constant k = 0.693 min^-1. Calculate its half-life (t_1/2).",
+    "question_hi": "एक प्रथम कोटि की अभिक्रिया का वेग स्थिरांक k = 0.693 मिनट^-1 है। इसकी अर्ध-आयु (t_1/2) ज्ञात कीजिए।",
+    "options_en": [
+      "0.5 minute",
+      "2 minutes",
+      "1 minute",
+      "0.693 minute"
+    ],
+    "options_hi": [
+      "0.5 मिनट",
+      "2 मिनट",
+      "1 मिनट",
+      "0.693 मिनट"
+    ],
+    "correct_option": 2,
+    "explanation_en": "For a first-order reaction, t_1/2 = 0.693 / k = 0.693 / 0.693 = 1 minute.",
+    "explanation_hi": "प्रथम कोटि अभिक्रिया के लिए t_1/2 = 0.693 / k = 0.693 / 0.693 = 1 मिनट।",
+    "shortcut_en": "For a first-order reaction, t_1/2 = 0.693 / k = 0.693 / 0.693 = 1 minute.",
+    "shortcut_hi": "प्रथम कोटि अभिक्रिया के लिए t_1/2 = 0.693 / k = 0.693 / 0.693 = 1 मिनट।",
+    "formula_text": "t_1/2 = 0.693 / k",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Atomic Structure",
+    "topic_name": "Quantum Numbers",
+    "difficulty": "easy",
+    "question_en": "How many orbitals in total are present in the n = 3 principal shell of a hydrogen-like atom?",
+    "question_hi": "हाइड्रोजन-सदृश परमाणु के मुख्य कोश n = 3 में कुल कितने कक्षक (Orbitals) होते हैं?",
+    "options_en": [
+      "9 orbitals",
+      "3 orbitals",
+      "6 orbitals",
+      "18 orbitals"
+    ],
+    "options_hi": [
+      "9 कक्षक",
+      "3 कक्षक",
+      "6 कक्षक",
+      "18 कक्षक"
+    ],
+    "correct_option": 0,
+    "explanation_en": "The number of orbitals in the n-th shell is n^2 = 3^2 = 9 (one 3s + three 3p + five 3d).",
+    "explanation_hi": "n-वें कोश में कक्षकों की संख्या n^2 = 3^2 = 9 होती है (1s-3 + 3p-3 + 5d-3)।",
+    "shortcut_en": "The number of orbitals in the n-th shell is n^2 = 3^2 = 9 (one 3s + three 3p + five 3d).",
+    "shortcut_hi": "n-वें कोश में कक्षकों की संख्या n^2 = 3^2 = 9 होती है (1s-3 + 3p-3 + 5d-3)।",
+    "formula_text": "Orbitals in shell n = n^2 | Max electrons = 2n^2",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Electrochemistry",
+    "topic_name": "Faraday First Law",
+    "difficulty": "easy",
+    "question_en": "How many Faradays of electricity are required to deposit 1 mole of Cu metal from an aqueous CuSO4 solution?",
+    "question_hi": "जलीय CuSO4 विलयन से 1 मोल Cu धातु निक्षेपित करने के लिए कितने फैराडे विद्युत की आवश्यकता होगी?",
+    "options_en": [
+      "1 F",
+      "3 F",
+      "2 F",
+      "0.5 F"
+    ],
+    "options_hi": [
+      "1 F",
+      "3 F",
+      "2 F",
+      "0.5 F"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Reduction reaction is Cu2+ + 2e- -> Cu, requiring 2 moles of electrons = 2 Faradays.",
+    "explanation_hi": "अपचयन अभिक्रिया Cu2+ + 2e- -> Cu में 2 मोल इलेक्ट्रॉन अर्थात 2 फैराडे आवेश आवश्यक है।",
+    "shortcut_en": "Reduction reaction is Cu2+ + 2e- -> Cu, requiring 2 moles of electrons = 2 Faradays.",
+    "shortcut_hi": "अपचयन अभिक्रिया Cu2+ + 2e- -> Cu में 2 मोल इलेक्ट्रॉन अर्थात 2 फैराडे आवेश आवश्यक है।",
+    "formula_text": "n Faradays deposit 1 mole of M^(n+)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Organic Chemistry",
+    "topic_name": "Hybridization of Carbon",
+    "difficulty": "easy",
+    "question_en": "What is the hybridization of each carbon atom in ethyne (acetylene, HC triple bond CH)?",
+    "question_hi": "एथाइन (एसिटिलीन, HC≡CH) में प्रत्येक कार्बन परमाणु का संकरण क्या होता है?",
+    "options_en": [
+      "sp2",
+      "sp3",
+      "sp",
+      "sp3d"
+    ],
+    "options_hi": [
+      "sp2",
+      "sp3",
+      "sp",
+      "sp3d"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Each carbon forms 2 sigma bonds and 2 pi bonds, corresponding to linear sp hybridization.",
+    "explanation_hi": "प्रत्येक कार्बन 2 सिग्मा व 2 पाई बंध बनाता है, जो रैखिक sp संकरण दर्शाता है।",
+    "shortcut_en": "Each carbon forms 2 sigma bonds and 2 pi bonds, corresponding to linear sp hybridization.",
+    "shortcut_hi": "प्रत्येक कार्बन 2 सिग्मा व 2 पाई बंध बनाता है, जो रैखिक sp संकरण दर्शाता है।",
+    "formula_text": "Single bond: sp3 | Double: sp2 | Triple: sp",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Organic Chemistry",
+    "topic_name": "Functional Group Tests",
+    "difficulty": "easy",
+    "question_en": "Which reagent gives a positive silver mirror test with aldehydes (like ethanal) but NOT with simple ketones (like propanone)?",
+    "question_hi": "कौन-सा अभिकर्मक एल्डिहाइड (जैसे एथेनॉल/एसीटेल्डिहाइड) के साथ सकारात्मक रजत दर्पण परीक्षण देता है किंतु सामान्य कीटोन के साथ नहीं?",
+    "options_en": [
+      "Tollens reagent (ammoniacal AgNO3)",
+      "2,4-DNP reagent",
+      "Grignard reagent",
+      "Lucas reagent"
+    ],
+    "options_hi": [
+      "टॉलेन अभिकर्मक (अमोनियामय AgNO3)",
+      "2,4-DNP अभिकर्मक",
+      "ग्रिग्नार्ड अभिकर्मक",
+      "ल्यूकास अभिकर्मक"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Tollens reagent oxidizes aldehydes to carboxylate ions while reducing Ag+ to metallic silver mirror.",
+    "explanation_hi": "टॉलेन अभिकर्मक एल्डिहाइड को ऑक्सीकृत कर Ag+ को चांदी के दर्पण में अपचयित करता है।",
+    "shortcut_en": "Tollens reagent oxidizes aldehydes to carboxylate ions while reducing Ag+ to metallic silver mirror.",
+    "shortcut_hi": "टॉलेन अभिकर्मक एल्डिहाइड को ऑक्सीकृत कर Ag+ को चांदी के दर्पण में अपचयित करता है।",
+    "formula_text": "Silver mirror = Tollens reagent (Aldehydes + HCOOH)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Coordination Compounds",
+    "topic_name": "Werner & Ligands",
+    "difficulty": "easy",
+    "question_en": "What is the coordination number of Cobalt in the complex [Co(en)2 Cl2]+ (where en = ethane-1,2-diamine)?",
+    "question_hi": "संकुल [Co(en)2 Cl2]+ में कोबाल्ट की उपसहसंयोजन संख्या (Coordination number) क्या है?",
+    "options_en": [
+      "4",
+      "6",
+      "3",
+      "2"
+    ],
+    "options_hi": [
+      "4",
+      "6",
+      "3",
+      "2"
+    ],
+    "correct_option": 1,
+    "explanation_en": "en is a bidentate ligand (2 donor sites each, so 2*2 = 4) plus 2 monodentate Cl- ligands => total = 6.",
+    "explanation_hi": "en एक द्विदंतुर लिगैंड है (2*2 = 4) तथा 2 एकदंतुर Cl- लिगैंड हैं => कुल उपसहसंयोजन संख्या = 6।",
+    "shortcut_en": "en is a bidentate ligand (2 donor sites each, so 2*2 = 4) plus 2 monodentate Cl- ligands => total = 6.",
+    "shortcut_hi": "en एक द्विदंतुर लिगैंड है (2*2 = 4) तथा 2 एकदंतुर Cl- लिगैंड हैं => कुल उपसहसंयोजन संख्या = 6।",
+    "formula_text": "CN = sum of (ligand count * denticity)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Mechanics",
+    "topic_name": "Projectile Motion",
+    "difficulty": "moderate",
+    "question_en": "A ball is projected at 45 degrees with horizontal at speed 20 m/s. Taking g = 10 m/s^2, find its maximum horizontal range.",
+    "question_hi": "एक गेंद क्षैतिज से 45 डिग्री कोण पर 20 मी/से चाल से फेंकी जाती है। g = 10 मी/से^2 मानते हुए इसकी अधिकतम क्षैतिज परास (Range) ज्ञात करें।",
+    "options_en": [
+      "20 m",
+      "80 m",
+      "10 m",
+      "40 m"
+    ],
+    "options_hi": [
+      "20 मी",
+      "80 मी",
+      "10 मी",
+      "40 मी"
+    ],
+    "correct_option": 3,
+    "explanation_en": "R_max = u^2 * sin(90) / g = 400 / 10 = 40 m.",
+    "explanation_hi": "अधिकतम परास R_max = u^2 / g = 400 / 10 = 40 मी।",
+    "shortcut_en": "R_max = u^2 * sin(90) / g = 400 / 10 = 40 m.",
+    "shortcut_hi": "अधिकतम परास R_max = u^2 / g = 400 / 10 = 40 मी।",
+    "formula_text": "R = u^2 sin(2*theta) / g",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Mechanics",
+    "topic_name": "Rotational Inertia",
+    "difficulty": "moderate",
+    "question_en": "A solid sphere of mass M = 5 kg and radius R = 0.2 m rolls without slipping on a level track at v = 3 m/s. Find its total kinetic energy (translational + rotational).",
+    "question_hi": "5 किग्रा द्रव्यमान और 0.2 मी त्रिज्या का एक ठोस गोला 3 मी/से के वेग से बिना फिसले लुढ़क रहा है। इसकी कुल गतिज ऊर्जा (स्थानांतरीय + घूर्णीय) ज्ञात कीजिए।",
+    "options_en": [
+      "22.5 J",
+      "45.0 J",
+      "31.5 J",
+      "15.0 J"
+    ],
+    "options_hi": [
+      "22.5 J",
+      "45.0 J",
+      "31.5 J",
+      "15.0 J"
+    ],
+    "correct_option": 2,
+    "explanation_en": "For solid sphere I = (2/5)MR^2, so total KE = (1/2)Mv^2 * (1 + 2/5) = (7/10) * 5 * 9 = 31.5 J.",
+    "explanation_hi": "ठोस गोले के लिए कुल KE = (7/10) M v^2 = 0.7 * 5 * 9 = 31.5 J।",
+    "shortcut_en": "For solid sphere I = (2/5)MR^2, so total KE = (1/2)Mv^2 * (1 + 2/5) = (7/10) * 5 * 9 = 31.5 J.",
+    "shortcut_hi": "ठोस गोले के लिए कुल KE = (7/10) M v^2 = 0.7 * 5 * 9 = 31.5 J।",
+    "formula_text": "Rolling KE = 0.5 M v^2 (1 + I/(MR^2))",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Mechanics",
+    "topic_name": "SHM Time Period",
+    "difficulty": "moderate",
+    "question_en": "A block of mass 0.5 kg attached to an ideal spring oscillates with a time period of 2 s. If the mass is increased to 2.0 kg on the same spring, what becomes the new time period?",
+    "question_hi": "एक आदर्श स्प्रिंग से जुड़ा 0.5 किग्रा का गुटका 2 सेकंड के आवर्तकाल से दोलन करता है। उसी स्प्रिंग पर द्रव्यमान बढ़ाकर 2.0 किग्रा करने पर नया आवर्तकाल क्या होगा?",
+    "options_en": [
+      "1 s",
+      "4 s",
+      "8 s",
+      "2.83 s"
+    ],
+    "options_hi": [
+      "1 सेकंड",
+      "4 सेकंड",
+      "8 सेकंड",
+      "2.83 सेकंड"
+    ],
+    "correct_option": 1,
+    "explanation_en": "T = 2*pi*sqrt(m/k). When mass increases 4 times (0.5 -> 2.0 kg), T increases by sqrt(4) = 2 times => 2 * 2 = 4 s.",
+    "explanation_hi": "T sqrt(m) के अनुक्रमानुपाती है। द्रव्यमान 4 गुना होने पर आवर्तकाल 2 गुना अर्थात 4 सेकंड हो जाएगा।",
+    "shortcut_en": "T = 2*pi*sqrt(m/k). When mass increases 4 times (0.5 -> 2.0 kg), T increases by sqrt(4) = 2 times => 2 * 2 = 4 s.",
+    "shortcut_hi": "T sqrt(m) के अनुक्रमानुपाती है। द्रव्यमान 4 गुना होने पर आवर्तकाल 2 गुना अर्थात 4 सेकंड हो जाएगा।",
+    "formula_text": "T proportional to sqrt(m)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Electrostatics",
+    "topic_name": "Electric Flux & Gauss Law",
+    "difficulty": "moderate",
+    "question_en": "What is the net electric flux leaving a closed cubical surface that encloses a +4Q charge and a -Q charge inside it?",
+    "question_hi": "एक बंद घनाकार पृष्ठ के भीतर +4Q और -Q आवेश रखे हैं। इस पृष्ठ से बाहर निकलने वाला शुद्ध विद्युत फ्लक्स कितना होगा?",
+    "options_en": [
+      "5Q / epsilon_0",
+      "Q / (6 epsilon_0)",
+      "3Q * epsilon_0",
+      "3Q / epsilon_0"
+    ],
+    "options_hi": [
+      "5Q / epsilon_0",
+      "Q / (6 epsilon_0)",
+      "3Q * epsilon_0",
+      "3Q / epsilon_0"
+    ],
+    "correct_option": 3,
+    "explanation_en": "By Gauss Law, net flux = Q_enclosed / epsilon_0 = (4Q - Q) / epsilon_0 = 3Q / epsilon_0.",
+    "explanation_hi": "गॉस के नियम से कुल फ्लक्स = बंद आवेश / epsilon_0 = 3Q / epsilon_0।",
+    "shortcut_en": "By Gauss Law, net flux = Q_enclosed / epsilon_0 = (4Q - Q) / epsilon_0 = 3Q / epsilon_0.",
+    "shortcut_hi": "गॉस के नियम से कुल फ्लक्स = बंद आवेश / epsilon_0 = 3Q / epsilon_0।",
+    "formula_text": "Phi_net = Q_enclosed / epsilon_0",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Electrostatics",
+    "topic_name": "Energy in Capacitor",
+    "difficulty": "moderate",
+    "question_en": "A 10 microF capacitor is charged to 100 V and then isolated. Its plates are then connected in parallel to an uncharged 10 microF capacitor. Find the energy lost as heat/radiation.",
+    "question_hi": "एक 10 microF संधारित्र को 100 V तक आवेशित कर अलग किया गया और फिर एक अनावेशित 10 microF संधारित्र के साथ समांतर में जोड़ा गया। ऊष्मा के रूप में क्षय ऊर्जा ज्ञात कीजिए।",
+    "options_en": [
+      "25 mJ",
+      "50 mJ",
+      "12.5 mJ",
+      "0 mJ"
+    ],
+    "options_hi": [
+      "25 mJ",
+      "50 mJ",
+      "12.5 mJ",
+      "0 mJ"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Initial energy Ui = 0.5 * 10e-6 * 100^2 = 0.05 J = 50 mJ. Equal sharing splits energy loss in half: Delta U = 0.5 * (C1*C2)/(C1+C2) * (V1 - V2)^2 = 25 mJ.",
+    "explanation_hi": "प्रारंभिक ऊर्जा 50 mJ थी। समान धारिता वाले अनावेशित संधारित्र से जोड़ने पर ठीक आधी ऊर्जा (25 mJ) ऊष्मा में क्षय हो जाती है।",
+    "shortcut_en": "Initial energy Ui = 0.5 * 10e-6 * 100^2 = 0.05 J = 50 mJ. Equal sharing splits energy loss in half: Delta U = 0.5 * (C1*C2)/(C1+C2) * (V1 - ",
+    "shortcut_hi": "प्रारंभिक ऊर्जा 50 mJ थी। समान धारिता वाले अनावेशित संधारित्र से जोड़ने पर ठीक आधी ऊर्जा (25 mJ) ऊष्मा में क्षय हो जाती है।",
+    "formula_text": "Delta U = 0.5 * C1*C2/(C1+C2) * (V1-V2)^2",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Current Electricity",
+    "topic_name": "Wheatstone & Wire Stretching",
+    "difficulty": "moderate",
+    "question_en": "A uniform copper wire of resistance 5 Ohm is stretched uniformly so that its length doubles while volume remains constant. What is its new resistance?",
+    "question_hi": "5 ओम प्रतिरोध वाले एक समान तांबे के तार को आयतन स्थिर रखते हुए समान रूप से खींचकर लंबाई दोगुनी कर दी जाती है। नया प्रतिरोध क्या होगा?",
+    "options_en": [
+      "10 Ohm",
+      "20 Ohm",
+      "40 Ohm",
+      "1.25 Ohm"
+    ],
+    "options_hi": [
+      "10 ओम",
+      "20 ओम",
+      "40 ओम",
+      "1.25 ओम"
+    ],
+    "correct_option": 1,
+    "explanation_en": "When length becomes n = 2 times at constant volume, area halves, so R_new = n^2 * R = 4 * 5 = 20 Ohm.",
+    "explanation_hi": "आयतन स्थिर रहते हुए लंबाई n = 2 गुनी होने पर प्रतिरोध n^2 = 4 गुना अर्थात 20 ओम हो जाता है।",
+    "shortcut_en": "When length becomes n = 2 times at constant volume, area halves, so R_new = n^2 * R = 4 * 5 = 20 Ohm.",
+    "shortcut_hi": "आयतन स्थिर रहते हुए लंबाई n = 2 गुनी होने पर प्रतिरोध n^2 = 4 गुना अर्थात 20 ओम हो जाता है।",
+    "formula_text": "Volume constant => R_new = n^2 * R_old",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Magnetism & EMI",
+    "topic_name": "Lorentz Force & Radius",
+    "difficulty": "moderate",
+    "question_en": "A proton and an alpha particle enter a uniform perpendicular magnetic field with the SAME kinetic energy. What is the ratio of their circular path radii (R_p : R_alpha)?",
+    "question_hi": "एक प्रोटॉन और एक अल्फा कण समान गतिज ऊर्जा के साथ एकसमान लंबवत चुंबकीय क्षेत्र में प्रवेश करते हैं। उनके वृत्ताकार पथों की त्रिज्याओं का अनुपात (R_p : R_alpha) क्या होगा?",
+    "options_en": [
+      "1 : 2",
+      "2 : 1",
+      "1 : 4",
+      "1 : 1"
+    ],
+    "options_hi": [
+      "1 : 2",
+      "2 : 1",
+      "1 : 4",
+      "1 : 1"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Radius R = sqrt(2mK) / (qB). Since m_alpha = 4 m_p and q_alpha = 2 q_p, sqrt(4) / 2 = 2/2 = 1 -> R_p : R_alpha = 1 : 1.",
+    "explanation_hi": "R = sqrt(2mK)/(qB)। चूंकि m_alpha = 4 m_p व q_alpha = 2 q_p, अतः अनुपात sqrt(4)/2 = 1 : 1 होता है।",
+    "shortcut_en": "Radius R = sqrt(2mK) / (qB). Since m_alpha = 4 m_p and q_alpha = 2 q_p, sqrt(4) / 2 = 2/2 = 1 -> R_p : R_alpha = 1 : 1.",
+    "shortcut_hi": "R = sqrt(2mK)/(qB)। चूंकि m_alpha = 4 m_p व q_alpha = 2 q_p, अतः अनुपात sqrt(4)/2 = 1 : 1 होता है।",
+    "formula_text": "R = sqrt(2mK)/(qB)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Alternating Current",
+    "topic_name": "Series LCR Resonance",
+    "difficulty": "moderate",
+    "question_en": "A series LCR circuit has L = 2 H and C = 32 microF with R = 10 Ohm. Calculate its resonant angular frequency omega_r.",
+    "question_hi": "एक श्रेणी LCR परिपथ में L = 2 H, C = 32 microF और R = 10 ओम है। इसकी अनुनादी कोणीय आवृत्ति omega_r ज्ञात कीजिए।",
+    "options_en": [
+      "125 rad/s",
+      "250 rad/s",
+      "62.5 rad/s",
+      "500 rad/s"
+    ],
+    "options_hi": [
+      "125 rad/s",
+      "250 rad/s",
+      "62.5 rad/s",
+      "500 rad/s"
+    ],
+    "correct_option": 0,
+    "explanation_en": "omega_r = 1 / sqrt(LC) = 1 / sqrt(2 * 32e-6) = 1 / sqrt(64e-6) = 1 / (8e-3) = 125 rad/s.",
+    "explanation_hi": "omega_r = 1 / sqrt(2 * 32 * 10^-6) = 1000 / 8 = 125 rad/s।",
+    "shortcut_en": "omega_r = 1 / sqrt(LC) = 1 / sqrt(2 * 32e-6) = 1 / sqrt(64e-6) = 1 / (8e-3) = 125 rad/s.",
+    "shortcut_hi": "omega_r = 1 / sqrt(2 * 32 * 10^-6) = 1000 / 8 = 125 rad/s।",
+    "formula_text": "omega_r = 1 / sqrt(LC)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Wave Optics",
+    "topic_name": "Young Double Slit (YDSE)",
+    "difficulty": "moderate",
+    "question_en": "In a Young Double Slit Experiment, slit separation is 1 mm, screen distance is 1 m, and light wavelength is 500 nm. Calculate the fringe width.",
+    "question_hi": "यंग के द्वि-स्लिट प्रयोग में स्लिटों की दूरी 1 मिमी, पर्दे की दूरी 1 मी तथा प्रकाश तरंगदैर्ध्य 500 nm है। फ्रिंज चौड़ाई (beta) ज्ञात कीजिए।",
+    "options_en": [
+      "0.25 mm",
+      "0.5 mm",
+      "1.0 mm",
+      "5.0 mm"
+    ],
+    "options_hi": [
+      "0.25 मिमी",
+      "0.5 मिमी",
+      "1.0 मिमी",
+      "5.0 मिमी"
+    ],
+    "correct_option": 1,
+    "explanation_en": "beta = lambda * D / d = (500e-9 * 1) / (1e-3) = 5e-4 m = 0.5 mm.",
+    "explanation_hi": "फ्रिंज चौड़ाई beta = lambda * D / d = 0.5 मिमी।",
+    "shortcut_en": "beta = lambda * D / d = (500e-9 * 1) / (1e-3) = 5e-4 m = 0.5 mm.",
+    "shortcut_hi": "फ्रिंज चौड़ाई beta = lambda * D / d = 0.5 मिमी।",
+    "formula_text": "Fringe width beta = lambda D / d",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Modern Physics",
+    "topic_name": "Photoelectric Effect",
+    "difficulty": "moderate",
+    "question_en": "Light of photon energy 5.0 eV strikes a metal surface whose work function is 2.2 eV. What stopping potential V0 is required to halt the fastest photoelectrons?",
+    "question_hi": "5.0 eV फोटॉन ऊर्जा का प्रकाश 2.2 eV कार्य-फलन वाली धातु सतह पर गिरता है। सबसे तेज प्रकाश-इलेक्ट्रॉनों को रोकने के लिए निरोधी विभव V0 कितना होगा?",
+    "options_en": [
+      "7.2 V",
+      "2.2 V",
+      "2.8 V",
+      "1.4 V"
+    ],
+    "options_hi": [
+      "7.2 V",
+      "2.2 V",
+      "2.8 V",
+      "1.4 V"
+    ],
+    "correct_option": 2,
+    "explanation_en": "By Einstein photoelectric equation: K_max = h*nu - phi0 = 5.0 - 2.2 = 2.8 eV, hence stopping potential V0 = 2.8 V.",
+    "explanation_hi": "आइंस्टीन समीकरण से K_max = 5.0 - 2.2 = 2.8 eV, अतः निरोधी विभव V0 = 2.8 V।",
+    "shortcut_en": "By Einstein photoelectric equation: K_max = h*nu - phi0 = 5.0 - 2.2 = 2.8 eV, hence stopping potential V0 = 2.8 V.",
+    "shortcut_hi": "आइंस्टीन समीकरण से K_max = 5.0 - 2.2 = 2.8 eV, अतः निरोधी विभव V0 = 2.8 V।",
+    "formula_text": "e V0 = h*nu - Work Function",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Modern Physics",
+    "topic_name": "Radioactive Decay Law",
+    "difficulty": "moderate",
+    "question_en": "A radioactive sample has a half-life of 10 days. What fraction of its original active nuclei remains undecayed after 30 days?",
+    "question_hi": "एक रेडियोधर्मी नमूने की अर्ध-आयु 10 दिन है। 30 दिनों के पश्चात इसके मूल सक्रिय नाभिकों का कितना अंश अक्षुण्ण (अविघटित) शेष बचेगा?",
+    "options_en": [
+      "1/4",
+      "1/16",
+      "7/8",
+      "1/8"
+    ],
+    "options_hi": [
+      "1/4",
+      "1/16",
+      "7/8",
+      "1/8"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Number of half-lives n = 30 / 10 = 3. Remaining fraction = (1/2)^3 = 1/8.",
+    "explanation_hi": "अर्ध-आयु की संख्या n = 30/10 = 3। शेष अंश = (1/2)^3 = 1/8।",
+    "shortcut_en": "Number of half-lives n = 30 / 10 = 3. Remaining fraction = (1/2)^3 = 1/8.",
+    "shortcut_hi": "अर्ध-आयु की संख्या n = 30/10 = 3। शेष अंश = (1/2)^3 = 1/8।",
+    "formula_text": "N / N0 = (1/2)^n",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Atomic Structure",
+    "topic_name": "Bohr Radius & Energy",
+    "difficulty": "moderate",
+    "question_en": "If the ground state energy of an electron in a hydrogen atom is -13.6 eV, what is the energy of the electron in the 2nd excited state (n = 3)?",
+    "question_hi": "यदि हाइड्रोजन परमाणु की निम्नतम अवस्था (n = 1) में इलेक्ट्रॉन की ऊर्जा -13.6 eV है, तो द्वितीय उत्तेजित अवस्था (n = 3) में इसकी ऊर्जा क्या होगी?",
+    "options_en": [
+      "-3.40 eV",
+      "-1.51 eV",
+      "-6.80 eV",
+      "-0.85 eV"
+    ],
+    "options_hi": [
+      "-3.40 eV",
+      "-1.51 eV",
+      "-6.80 eV",
+      "-0.85 eV"
+    ],
+    "correct_option": 1,
+    "explanation_en": "E_n = -13.6 / n^2 eV. For n = 3 (second excited state), E_3 = -13.6 / 9 = -1.51 eV.",
+    "explanation_hi": "E_n = -13.6 / n^2। n = 3 (द्वितीय उत्तेजित अवस्था) पर E_3 = -13.6 / 9 = -1.51 eV।",
+    "shortcut_en": "E_n = -13.6 / n^2 eV. For n = 3 (second excited state), E_3 = -13.6 / 9 = -1.51 eV.",
+    "shortcut_hi": "E_n = -13.6 / n^2। n = 3 (द्वितीय उत्तेजित अवस्था) पर E_3 = -13.6 / 9 = -1.51 eV।",
+    "formula_text": "E_n = -13.6 * Z^2 / n^2 eV",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Solutions",
+    "topic_name": "Elevation in Boiling Point",
+    "difficulty": "moderate",
+    "question_en": "Calculate the boiling point elevation delta Tb when 0.5 moles of a non-volatile non-electrolyte solute is dissolved in 250 g of water (Kb = 0.52 K kg/mol).",
+    "question_hi": "जब 250 ग्राम जल में 0.5 मोल अवाष्पशील अनअपघट्य विलेय घोला जाता है (Kb = 0.52 K kg/mol), तो क्वथनांक उन्नयन delta Tb ज्ञात कीजिए।",
+    "options_en": [
+      "1.04 K",
+      "0.52 K",
+      "0.26 K",
+      "2.08 K"
+    ],
+    "options_hi": [
+      "1.04 K",
+      "0.52 K",
+      "0.26 K",
+      "2.08 K"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Molality m = 0.5 / 0.25 = 2 mol/kg. Delta Tb = Kb * m = 0.52 * 2 = 1.04 K.",
+    "explanation_hi": "मोललता m = 0.5 / 0.25 = 2। क्वथनांक उन्नयन = 0.52 * 2 = 1.04 K।",
+    "shortcut_en": "Molality m = 0.5 / 0.25 = 2 mol/kg. Delta Tb = Kb * m = 0.52 * 2 = 1.04 K.",
+    "shortcut_hi": "मोललता m = 0.5 / 0.25 = 2। क्वथनांक उन्नयन = 0.52 * 2 = 1.04 K।",
+    "formula_text": "Delta Tb = i * Kb * m",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Solutions",
+    "topic_name": "Vant Hoff Factor",
+    "difficulty": "moderate",
+    "question_en": "Assuming 100% ionization in dilute aqueous solution, what is the ideal vant Hoff factor (i) for K4[Fe(CN)6]?",
+    "question_hi": "तनु जलीय विलयन में 100% आयनन मानते हुए K4[Fe(CN)6] का आदर्श वांट हॉफ गुणांक (i) कितना होगा?",
+    "options_en": [
+      "4",
+      "6",
+      "11",
+      "5"
+    ],
+    "options_hi": [
+      "4",
+      "6",
+      "11",
+      "5"
+    ],
+    "correct_option": 3,
+    "explanation_en": "K4[Fe(CN)6] dissociates into 4 K+ ions + 1 [Fe(CN)6]^4- complex ion = 5 ions total, so i = 5.",
+    "explanation_hi": "K4[Fe(CN)6] 4 K+ आयनों और 1 [Fe(CN)6]^4- आयन में टूटता है, अतः कुल कण i = 5।",
+    "shortcut_en": "K4[Fe(CN)6] dissociates into 4 K+ ions + 1 [Fe(CN)6]^4- complex ion = 5 ions total, so i = 5.",
+    "shortcut_hi": "K4[Fe(CN)6] 4 K+ आयनों और 1 [Fe(CN)6]^4- आयन में टूटता है, अतः कुल कण i = 5।",
+    "formula_text": "Count K+ and intact complex anion",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Thermodynamics (Chem)",
+    "topic_name": "Gibbs Free Energy",
+    "difficulty": "moderate",
+    "question_en": "For a reaction at 300 K, Delta H = -40 kJ/mol and Delta S = -100 J/(mol K). Calculate Delta G and state whether the reaction is spontaneous at 300 K.",
+    "question_hi": "300 K पर एक अभिक्रिया के लिए Delta H = -40 kJ/mol और Delta S = -100 J/(mol K) है। Delta G ज्ञात करें और बताएं कि क्या अभिक्रिया स्वतः प्रवर्तित (Spontaneous) है?",
+    "options_en": [
+      "+10 kJ/mol (Non-spontaneous)",
+      "-70 kJ/mol (Spontaneous)",
+      "-10 kJ/mol (Spontaneous)",
+      "-10,000 kJ/mol (Non-spontaneous)"
+    ],
+    "options_hi": [
+      "+10 kJ/mol (अस्वतः)",
+      "-70 kJ/mol (स्वतः)",
+      "-10 kJ/mol (स्वतः प्रवर्तित)",
+      "-10,000 kJ/mol (अस्वतः)"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Delta G = Delta H - T*Delta S = -40 - 300*(-0.100) = -40 + 30 = -10 kJ/mol (< 0 => spontaneous).",
+    "explanation_hi": "Delta G = -40 - 300*(-0.100) = -10 kJ/mol (< 0 => स्वतः प्रवर्तित)।",
+    "shortcut_en": "Delta G = Delta H - T*Delta S = -40 - 300*(-0.100) = -40 + 30 = -10 kJ/mol (< 0 => spontaneous).",
+    "shortcut_hi": "Delta G = -40 - 300*(-0.100) = -10 kJ/mol (< 0 => स्वतः प्रवर्तित)।",
+    "formula_text": "Delta G = Delta H - T*Delta S (< 0 spontaneous)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Chemical Equilibrium",
+    "topic_name": "Kp and Kc Relation",
+    "difficulty": "moderate",
+    "question_en": "For the gas-phase equilibrium N2(g) + 3H2(g) <=> 2NH3(g), how are Kp and Kc related?",
+    "question_hi": "गैसीय साम्यावस्था N2(g) + 3H2(g) <=> 2NH3(g) के लिए Kp और Kc किस प्रकार संबंधित हैं?",
+    "options_en": [
+      "Kp = Kc * (RT)^(-2)",
+      "Kp = Kc * (RT)^2",
+      "Kp = Kc * (RT)^(-1)",
+      "Kp = Kc"
+    ],
+    "options_hi": [
+      "Kp = Kc * (RT)^(-2)",
+      "Kp = Kc * (RT)^2",
+      "Kp = Kc * (RT)^(-1)",
+      "Kp = Kc"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Delta n_g = n_products(g) - n_reactants(g) = 2 - (1 + 3) = -2. Hence Kp = Kc * (RT)^(-2).",
+    "explanation_hi": "Delta n_g = 2 - 4 = -2, अतः Kp = Kc * (RT)^(-2)।",
+    "shortcut_en": "Delta n_g = n_products(g) - n_reactants(g) = 2 - (1 + 3) = -2. Hence Kp = Kc * (RT)^(-2).",
+    "shortcut_hi": "Delta n_g = 2 - 4 = -2, अतः Kp = Kc * (RT)^(-2)।",
+    "formula_text": "Kp = Kc * (RT)^(Delta n_g)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Chemical Kinetics",
+    "topic_name": "Order from Rate Law Units",
+    "difficulty": "moderate",
+    "question_en": "If the rate constant k of a reaction has units mol^-1 L s^-1, what is the overall order of the reaction?",
+    "question_hi": "यदि किसी अभिक्रिया के वेग स्थिरांक k की इकाई mol^-1 L s^-1 है, तो अभिक्रिया की कुल कोटि क्या होगी?",
+    "options_en": [
+      "Zero Order (n = 0)",
+      "Second Order (n = 2)",
+      "First Order (n = 1)",
+      "Third Order (n = 3)"
+    ],
+    "options_hi": [
+      "शून्य कोटि",
+      "द्वितीय कोटि (n = 2)",
+      "प्रथम कोटि",
+      "तृतीय कोटि"
+    ],
+    "correct_option": 1,
+    "explanation_en": "General unit of k = (mol L^-1)^(1-n) s^-1. Putting n = 2 gives mol^-1 L s^-1.",
+    "explanation_hi": "k की सामान्य इकाई = (mol/L)^(1-n) s^-1। n = 2 रखने पर mol^-1 L s^-1 प्राप्त होता है।",
+    "shortcut_en": "General unit of k = (mol L^-1)^(1-n) s^-1. Putting n = 2 gives mol^-1 L s^-1.",
+    "shortcut_hi": "k की सामान्य इकाई = (mol/L)^(1-n) s^-1। n = 2 रखने पर mol^-1 L s^-1 प्राप्त होता है।",
+    "formula_text": "k units = (mol/L)^(1-n) s^-1",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Electrochemistry",
+    "topic_name": "Nernst Equation",
+    "difficulty": "moderate",
+    "question_en": "For a Daniell cell Zn | Zn2+(0.1 M) || Cu2+(1.0 M) | Cu with E0_cell = 1.10 V at 298 K, compute E_cell using (2.303 RT / F = 0.059 V).",
+    "question_hi": "298 K पर डेनियल सेल Zn | Zn2+(0.1 M) || Cu2+(1.0 M) | Cu के लिए E0_cell = 1.10 V है। (2.303 RT / F = 0.059 V) का उपयोग कर E_cell ज्ञात कीजिए।",
+    "options_en": [
+      "1.0705 V",
+      "1.1295 V",
+      "1.1000 V",
+      "1.1590 V"
+    ],
+    "options_hi": [
+      "1.0705 V",
+      "1.1295 V",
+      "1.1000 V",
+      "1.1590 V"
+    ],
+    "correct_option": 1,
+    "explanation_en": "E_cell = E0 - (0.059 / 2) * log10([Zn2+] / [Cu2+]) = 1.10 - 0.0295 * log10(0.1) = 1.10 + 0.0295 = 1.1295 V.",
+    "explanation_hi": "E_cell = 1.10 - (0.059/2) * log10(0.1/1.0) = 1.10 + 0.0295 = 1.1295 V।",
+    "shortcut_en": "E_cell = E0 - (0.059 / 2) * log10([Zn2+] / [Cu2+]) = 1.10 - 0.0295 * log10(0.1) = 1.10 + 0.0295 = 1.1295 V.",
+    "shortcut_hi": "E_cell = 1.10 - (0.059/2) * log10(0.1/1.0) = 1.10 + 0.0295 = 1.1295 V।",
+    "formula_text": "E = E0 - (0.059/n) log([Anode]/[Cathode])",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Chemical Bonding",
+    "topic_name": "VSEPR Shapes & Lone Pairs",
+    "difficulty": "moderate",
+    "question_en": "According to VSEPR theory, what is the hybridization and molecular geometry of XeF4?",
+    "question_hi": "VSEPR सिद्धांत के अनुसार, XeF4 अणु का संकरण और आणविक ज्यामिति क्या है?",
+    "options_en": [
+      "sp3 hybridization, Tetrahedral",
+      "sp3d hybridization, See-saw",
+      "sp3d2 hybridization, Octahedral",
+      "sp3d2 hybridization, Square Planar"
+    ],
+    "options_hi": [
+      "sp3 संकरण, चतुष्फलकीय",
+      "sp3d संकरण, सी-सॉ",
+      "sp3d2 संकरण, अष्टफलकीय",
+      "sp3d2 संकरण, वर्ग समतलीय (Square Planar)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Xe has 8 valence electrons; 4 form sigma bonds with F and 2 remain as axial lone pairs (4 BP + 2 LP = 6 -> sp3d2, Square Planar shape).",
+    "explanation_hi": "Xe में 4 आबंध युग्म व 2 एकाकी युग्म (कुल 6 -> sp3d2) हैं, अतः अणु की आकृति वर्ग समतलीय होती है।",
+    "shortcut_en": "Xe has 8 valence electrons; 4 form sigma bonds with F and 2 remain as axial lone pairs (4 BP + 2 LP = 6 -> sp3d2, Square Planar shape).",
+    "shortcut_hi": "Xe में 4 आबंध युग्म व 2 एकाकी युग्म (कुल 6 -> sp3d2) हैं, अतः अणु की आकृति वर्ग समतलीय होती है।",
+    "formula_text": "XeF4: 4 BP + 2 LP -> sp3d2 -> Square Planar",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Chemical Bonding",
+    "topic_name": "Molecular Orbital Bond Order",
+    "difficulty": "moderate",
+    "question_en": "Using Molecular Orbital Theory, arrange O2, O2+, and O2- in increasing order of bond length:",
+    "question_hi": "आणविक कक्षक सिद्धांत (MOT) के अनुसार O2, O2+ और O2- को बंध लंबाई (Bond length) के बढ़ते क्रम में व्यवस्थित कीजिए:",
+    "options_en": [
+      "O2+ < O2 < O2-",
+      "O2- < O2 < O2+",
+      "O2 < O2+ < O2-",
+      "O2+ < O2- < O2"
+    ],
+    "options_hi": [
+      "O2+ < O2 < O2-",
+      "O2- < O2 < O2+",
+      "O2 < O2+ < O2-",
+      "O2+ < O2- < O2"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Bond orders: O2+ = 2.5, O2 = 2.0, O2- = 1.5. Higher bond order gives shorter bond length: O2+ < O2 < O2-.",
+    "explanation_hi": "बंध कोटि: O2+ = 2.5, O2 = 2.0, O2- = 1.5। अधिक बंध कोटि से बंध लंबाई कम होती है, अतः O2+ < O2 < O2-।",
+    "shortcut_en": "Bond orders: O2+ = 2.5, O2 = 2.0, O2- = 1.5. Higher bond order gives shorter bond length: O2+ < O2 < O2-.",
+    "shortcut_hi": "बंध कोटि: O2+ = 2.5, O2 = 2.0, O2- = 1.5। अधिक बंध कोटि से बंध लंबाई कम होती है, अतः O2+ < O2 < O2-।",
+    "formula_text": "Bond Length inversely proportional to Bond Order",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "d and f Block",
+    "topic_name": "Spin-Only Magnetic Moment",
+    "difficulty": "moderate",
+    "question_en": "Calculate the spin-only magnetic moment (in BM) of an aqueous Fe2+ ion (Atomic No. of Fe = 26).",
+    "question_hi": "जलीय Fe2+ आयन (Fe का परमाणु क्रमांक = 26) का चक्रण-मात्र चुंबकीय आघूर्ण (BM में) ज्ञात कीजिए।",
+    "options_en": [
+      "5.92 BM",
+      "3.87 BM",
+      "4.90 BM",
+      "2.83 BM"
+    ],
+    "options_hi": [
+      "5.92 BM",
+      "3.87 BM",
+      "4.90 BM",
+      "2.83 BM"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Fe2+ has 3d6 configuration with n = 4 unpaired electrons. mu = sqrt(4*(4+2)) = sqrt(24) = 4.90 BM.",
+    "explanation_hi": "Fe2+ (3d6) में n = 4 अयुग्मित इलेक्ट्रॉन हैं। mu = sqrt(24) = 4.90 BM।",
+    "shortcut_en": "Fe2+ has 3d6 configuration with n = 4 unpaired electrons. mu = sqrt(4*(4+2)) = sqrt(24) = 4.90 BM.",
+    "shortcut_hi": "Fe2+ (3d6) में n = 4 अयुग्मित इलेक्ट्रॉन हैं। mu = sqrt(24) = 4.90 BM।",
+    "formula_text": "mu = sqrt(n(n+2)) BM",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Organic Chemistry",
+    "topic_name": "SN1 Reactivity Order",
+    "difficulty": "moderate",
+    "question_en": "Which alkyl halide undergoes SN1 solvolysis in aqueous ethanol at the FASTEST rate?",
+    "question_hi": "निम्नलिखित में से कौन-सा ऐल्किल हैलाइड जलीय एथेनॉल में SN1 विलायक-अपघटन अभिक्रिया सबसे तीव्र गति से करता है?",
+    "options_en": [
+      "CH3-Br (Methyl bromide)",
+      "(CH3)3C-Br (tert-Butyl bromide)",
+      "CH3CH2-Br (Ethyl bromide)",
+      "(CH3)2CH-Br (Isopropyl bromide)"
+    ],
+    "options_hi": [
+      "मेथिल ब्रोमाइड",
+      "(CH3)3C-Br (तृतीयक-ब्यूटिल ब्रोमाइड)",
+      "एथिल ब्रोमाइड",
+      "आइसोप्रोपिल ब्रोमाइड"
+    ],
+    "correct_option": 1,
+    "explanation_en": "SN1 rate depends on carbocation stability: tertiary (3 deg) > secondary (2 deg) > primary (1 deg) > methyl.",
+    "explanation_hi": "SN1 अभिक्रिया की दर कार्बधनायन के स्थायित्व (3° > 2° > 1°) पर निर्भर करती है।",
+    "shortcut_en": "SN1 rate depends on carbocation stability: tertiary (3 deg) > secondary (2 deg) > primary (1 deg) > methyl.",
+    "shortcut_hi": "SN1 अभिक्रिया की दर कार्बधनायन के स्थायित्व (3° > 2° > 1°) पर निर्भर करती है।",
+    "formula_text": "SN1: 3 deg > 2 deg > 1 deg | SN2: 1 deg > 2 deg > 3 deg",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Organic Chemistry",
+    "topic_name": "Named Reactions",
+    "difficulty": "moderate",
+    "question_en": "Phenol heated with chloroform (CHCl3) and aqueous NaOH followed by acidification yields salicylaldehyde as the major product. Name this reaction.",
+    "question_hi": "फिनॉल को क्लोरोफॉर्म (CHCl3) व जलीय NaOH के साथ गर्म कर अम्लीकरण करने पर मुख्य उत्पाद सैलिसिलेल्डिहाइड बनता है। इस अभिक्रिया का नाम क्या है?",
+    "options_en": [
+      "Kolbe Reaction",
+      "Cannizzaro Reaction",
+      "Reimer-Tiemann Reaction",
+      "Aldol Condensation"
+    ],
+    "options_hi": [
+      "कोल्बे अभिक्रिया",
+      "कैनिज़ारो अभिक्रिया",
+      "राइमर-टीमैन अभिक्रिया",
+      "एल्डॉल संघनन"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Reimer-Tiemann formylates phenol at the ortho position using :CCl2 dichlorocarbene intermediate.",
+    "explanation_hi": "राइमर-टीमैन अभिक्रिया में डाइक्लोरोकार्बीन मध्यवर्ती द्वारा फिनॉल से सैलिसिलेल्डिहाइड बनता है।",
+    "shortcut_en": "Reimer-Tiemann formylates phenol at the ortho position using :CCl2 dichlorocarbene intermediate.",
+    "shortcut_hi": "राइमर-टीमैन अभिक्रिया में डाइक्लोरोकार्बीन मध्यवर्ती द्वारा फिनॉल से सैलिसिलेल्डिहाइड बनता है।",
+    "formula_text": "Phenol + CHCl3 + NaOH -> Salicylaldehyde (Reimer-Tiemann)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Organic Chemistry",
+    "topic_name": "Acidity of Phenols & Acids",
+    "difficulty": "moderate",
+    "question_en": "Arrange Phenol, Ethanol, and p-Nitrophenol in DECREASING order of acidic strength:",
+    "question_hi": "फिनॉल, एथेनॉल और p-नाइट्रोफिनॉल को अम्लीय सामर्थ्य के घटते क्रम में व्यवस्थित कीजिए:",
+    "options_en": [
+      "p-Nitrophenol > Phenol > Ethanol",
+      "Phenol > p-Nitrophenol > Ethanol",
+      "Ethanol > Phenol > p-Nitrophenol",
+      "p-Nitrophenol > Ethanol > Phenol"
+    ],
+    "options_hi": [
+      "p-नाइट्रोफिनॉल > फिनॉल > एथेनॉल",
+      "फिनॉल > p-नाइट्रोफिनॉल > एथेनॉल",
+      "एथेनॉल > फिनॉल > p-नाइट्रोफिनॉल",
+      "p-नाइट्रोफिनॉल > एथेनॉल > फिनॉल"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Electron-withdrawing -NO2 group strongly stabilizes the p-nitrophenoxide ion via -M/-I effects, making p-nitrophenol most acidic; ethoxide has no resonance stabilization.",
+    "explanation_hi": "-NO2 समूह अनुनाद व -I प्रभाव से फिनॉक्साइड आयन को अधिक स्थायी बनाता है, अतः p-नाइट्रोफिनॉल सर्वाधिक अम्लीय है।",
+    "shortcut_en": "Electron-withdrawing -NO2 group strongly stabilizes the p-nitrophenoxide ion via -M/-I effects, making p-nitrophenol most acidic; ethoxide h",
+    "shortcut_hi": "-NO2 समूह अनुनाद व -I प्रभाव से फिनॉक्साइड आयन को अधिक स्थायी बनाता है, अतः p-नाइट्रोफिनॉल सर्वाधिक अम्लीय है।",
+    "formula_text": "EWG (-NO2) increases acidity of phenol | Resonance stabilizes phenoxide",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Biomolecules",
+    "topic_name": "Zwitterion & Essential Amino Acids",
+    "difficulty": "moderate",
+    "question_en": "Which of the following is a NON-reducing sugar (does not reduce Fehling solution or Tollens reagent)?",
+    "question_hi": "निम्नलिखित में से कौन-सी एक अन-अपचायी शर्करा (Non-reducing sugar) है जो फेहलिंग विलयन को अपचयित नहीं करती?",
+    "options_en": [
+      "Maltose",
+      "Lactose",
+      "Glucose",
+      "Sucrose"
+    ],
+    "options_hi": [
+      "माल्टोज़",
+      "लैक्टोज़",
+      "ग्लूकोज़",
+      "सुक्रोज़ (Sucrose)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "In sucrose, the glycosidic bond locks both reducing hemiacetal/hemiketal carbons (C1 of alpha-D-glucose and C2 of beta-D-fructose), leaving no free anomeric carbon.",
+    "explanation_hi": "सुक्रोज़ में ग्लूकोज का C1 और फ्रक्टोज़ का C2 ग्लाइकोसिडिक बंध में व्यस्त रहते हैं, अतः यह अन-अपचायी शर्करा है।",
+    "shortcut_en": "In sucrose, the glycosidic bond locks both reducing hemiacetal/hemiketal carbons (C1 of alpha-D-glucose and C2 of beta-D-fructose), leaving ",
+    "shortcut_hi": "सुक्रोज़ में ग्लूकोज का C1 और फ्रक्टोज़ का C2 ग्लाइकोसिडिक बंध में व्यस्त रहते हैं, अतः यह अन-अपचायी शर्करा है।",
+    "formula_text": "Sucrose = Non-reducing | Glucose, Maltose, Lactose = Reducing",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Mechanics",
+    "topic_name": "Variable Mass / Atwood Dynamics",
+    "difficulty": "hard",
+    "question_en": "Two masses 6 kg and 4 kg hang over a frictionless massless pulley connected by an inextensible light string. Taking g = 10 m/s^2, find the tension in the string.",
+    "question_hi": "6 किग्रा और 4 किग्रा के दो द्रव्यमान एक घर्षणरहित भारहीन घिरनी पर हल्की डोरी से लटके हैं। g = 10 मी/से^2 मानते हुए डोरी में तनाव ज्ञात कीजिए।",
+    "options_en": [
+      "50 N",
+      "20 N",
+      "48 N",
+      "40 N"
+    ],
+    "options_hi": [
+      "50 N",
+      "20 N",
+      "48 N",
+      "40 N"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Acceleration a = (6 - 4)*10 / (6 + 4) = 2 m/s^2. Tension T = 2*m1*m2*g / (m1 + m2) = 2*6*4*10 / 10 = 48 N.",
+    "explanation_hi": "त्वरण a = (6-4)*10/10 = 2 मी/से^2। डोरी में तनाव T = 2*m1*m2*g / (m1+m2) = 48 N।",
+    "shortcut_en": "Acceleration a = (6 - 4)*10 / (6 + 4) = 2 m/s^2. Tension T = 2*m1*m2*g / (m1 + m2) = 2*6*4*10 / 10 = 48 N.",
+    "shortcut_hi": "त्वरण a = (6-4)*10/10 = 2 मी/से^2। डोरी में तनाव T = 2*m1*m2*g / (m1+m2) = 48 N।",
+    "formula_text": "Atwood Tension T = 2 m1 m2 g / (m1 + m2)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Thermodynamics (Phys)",
+    "topic_name": "Carnot Engine Efficiency",
+    "difficulty": "hard",
+    "question_en": "A reversible Carnot engine operates between a source at 627 deg C and a sink at 27 deg C. If it absorbs 900 J of heat per cycle from the source, how much mechanical work does it perform per cycle?",
+    "question_hi": "एक उत्क्रमणीय कार्नोट इंजन 627°C के स्रोत और 27°C के सिंक के बीच कार्य करता है। यदि यह प्रति चक्र स्रोत से 900 J ऊष्मा अवशोषित करता है, तो प्रति चक्र किया गया यांत्रिक कार्य कितना होगा?",
+    "options_en": [
+      "600 J",
+      "300 J",
+      "450 J",
+      "860 J"
+    ],
+    "options_hi": [
+      "600 J",
+      "300 J",
+      "450 J",
+      "860 J"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Convert to Kelvin: T1 = 627 + 273 = 900 K, T2 = 27 + 273 = 300 K. Efficiency eta = 1 - 300/900 = 2/3. Work W = (2/3) * 900 = 600 J.",
+    "explanation_hi": "केल्विन में: T1 = 900 K, T2 = 300 K। दक्षता = 1 - 300/900 = 2/3। कार्य = (2/3) * 900 = 600 J।",
+    "shortcut_en": "Convert to Kelvin: T1 = 627 + 273 = 900 K, T2 = 27 + 273 = 300 K. Efficiency eta = 1 - 300/900 = 2/3. Work W = (2/3) * 900 = 600 J.",
+    "shortcut_hi": "केल्विन में: T1 = 900 K, T2 = 300 K। दक्षता = 1 - 300/900 = 2/3। कार्य = (2/3) * 900 = 600 J।",
+    "formula_text": "eta = 1 - T_sink/T_source (in Kelvin!)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Current Electricity",
+    "topic_name": "RC Circuit Time Constant",
+    "difficulty": "hard",
+    "question_en": "In a circuit with two 10 Ohm resistors in series with a 5 microF capacitor, a 12 V battery charges the capacitor through the series combination. Find the time constant tau of this charging circuit.",
+    "question_hi": "एक परिपथ में 10 ओम के दो प्रतिरोधक 5 microF संधारित्र के साथ श्रेणीक्रम में जुड़े हैं और 12 V बैटरी से आवेशित होते हैं। इस परिपथ का समय स्थिरांक (tau) ज्ञात कीजिए।",
+    "options_en": [
+      "50 microseconds",
+      "20 microseconds",
+      "10 microseconds",
+      "100 microseconds"
+    ],
+    "options_hi": [
+      "50 माइक्रोसेकंड",
+      "20 माइक्रोसेकंड",
+      "10 माइक्रोसेकंड",
+      "100 माइक्रोसेकंड"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Equivalent series resistance R_eq = 10 + 10 = 20 Ohm. Time constant tau = R_eq * C = 20 * 5e-6 = 100e-6 s = 100 microseconds.",
+    "explanation_hi": "तुल्य प्रतिरोध R_eq = 20 ओम। समय स्थिरांक tau = R_eq * C = 20 * 5 = 100 माइक्रोसेकंड।",
+    "shortcut_en": "Equivalent series resistance R_eq = 10 + 10 = 20 Ohm. Time constant tau = R_eq * C = 20 * 5e-6 = 100e-6 s = 100 microseconds.",
+    "shortcut_hi": "तुल्य प्रतिरोध R_eq = 20 ओम। समय स्थिरांक tau = R_eq * C = 20 * 5 = 100 माइक्रोसेकंड।",
+    "formula_text": "tau = R_Thevenin * C",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Magnetism & EMI",
+    "topic_name": "Motional EMF & Faraday",
+    "difficulty": "hard",
+    "question_en": "A conducting rod of length 0.5 m slides at constant velocity 4 m/s perpendicular to a uniform magnetic field B = 0.8 T. If the rod completes a loop of total resistance 0.4 Ohm, find the induced current.",
+    "question_hi": "0.5 मी लंबाई की एक चालक छड़ B = 0.8 T के एकसमान लंबवत चुंबकीय क्षेत्र में 4 मी/से के नियत वेग से फिसल रही है। यदि परिपथ का कुल प्रतिरोध 0.4 ओम है, तो प्रेरित धारा ज्ञात कीजिए।",
+    "options_en": [
+      "1.6 A",
+      "4 A",
+      "2 A",
+      "8 A"
+    ],
+    "options_hi": [
+      "1.6 A",
+      "4 A",
+      "2 A",
+      "8 A"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Induced motional EMF e = B * l * v = 0.8 * 0.5 * 4 = 1.6 V. Induced current I = e / R = 1.6 / 0.4 = 4 A.",
+    "explanation_hi": "प्रेरित वि.वा.ब. e = B*l*v = 0.8 * 0.5 * 4 = 1.6 V। धारा I = 1.6 / 0.4 = 4 A।",
+    "shortcut_en": "Induced motional EMF e = B * l * v = 0.8 * 0.5 * 4 = 1.6 V. Induced current I = e / R = 1.6 / 0.4 = 4 A.",
+    "shortcut_hi": "प्रेरित वि.वा.ब. e = B*l*v = 0.8 * 0.5 * 4 = 1.6 V। धारा I = 1.6 / 0.4 = 4 A।",
+    "formula_text": "EMF = B l v | I = EMF / R",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Ray Optics",
+    "topic_name": "Prism Minimum Deviation",
+    "difficulty": "hard",
+    "question_en": "An equilateral glass prism (prism angle A = 60 deg) produces a minimum deviation of delta_m = 30 deg for monochromatic light. Calculate the refractive index of the glass.",
+    "question_hi": "एक समबाहु कांच का प्रिज्म (प्रिज्म कोण A = 60°) एकवर्णी प्रकाश के लिए 30° का न्यूनतम विचलन उत्पन्न करता है। कांच का अपवर्तनांक ज्ञात कीजिए।",
+    "options_en": [
+      "1.5",
+      "sqrt(3) (~1.732)",
+      "sqrt(2) (~1.414)",
+      "1.33"
+    ],
+    "options_hi": [
+      "1.5",
+      "sqrt(3) (~1.732)",
+      "sqrt(2) (~1.414)",
+      "1.33"
+    ],
+    "correct_option": 2,
+    "explanation_en": "mu = sin((A + delta_m)/2) / sin(A/2) = sin(45 deg) / sin(30 deg) = (1/sqrt(2)) / (1/2) = sqrt(2) ~ 1.414.",
+    "explanation_hi": "mu = sin((60+30)/2) / sin(60/2) = sin(45°)/sin(30°) = sqrt(2) ~ 1.414।",
+    "shortcut_en": "mu = sin((A + delta_m)/2) / sin(A/2) = sin(45 deg) / sin(30 deg) = (1/sqrt(2)) / (1/2) = sqrt(2) ~ 1.414.",
+    "shortcut_hi": "mu = sin((60+30)/2) / sin(60/2) = sin(45°)/sin(30°) = sqrt(2) ~ 1.414।",
+    "formula_text": "Prism formula: mu = sin((A + Dm)/2) / sin(A/2)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Modern Physics",
+    "topic_name": "Nuclear Binding Energy",
+    "difficulty": "hard",
+    "question_en": "A nucleus with mass number A = 240 has binding energy per nucleon = 7.6 MeV. It fissions into two equal fragments (A = 120 each) having binding energy per nucleon = 8.5 MeV. Calculate the total Q-value energy released.",
+    "question_hi": "द्रव्यमान संख्या A = 240 वाले एक नाभिक की प्रति न्यूक्लिऑन बंधन ऊर्जा 7.6 MeV है। यह 8.5 MeV प्रति न्यूक्लिऑन बंधन ऊर्जा वाले दो समान भागों (प्रत्येक A = 120) में टूटता है। मुक्त कुल ऊर्जा (Q-मान) ज्ञात कीजिए।",
+    "options_en": [
+      "216 MeV",
+      "108 MeV",
+      "240 MeV",
+      "180 MeV"
+    ],
+    "options_hi": [
+      "216 MeV",
+      "108 MeV",
+      "240 MeV",
+      "180 MeV"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Q = Total BE(products) - Total BE(reactant) = 240 * (8.5 - 7.6) = 240 * 0.9 = 216 MeV.",
+    "explanation_hi": "Q = 240 * (8.5 - 7.6) = 240 * 0.9 = 216 MeV।",
+    "shortcut_en": "Q = Total BE(products) - Total BE(reactant) = 240 * (8.5 - 7.6) = 240 * 0.9 = 216 MeV.",
+    "shortcut_hi": "Q = 240 * (8.5 - 7.6) = 240 * 0.9 = 216 MeV।",
+    "formula_text": "Q = Delta(BE_per_nucleon) * Total Nucleons",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Ionic Equilibrium",
+    "topic_name": "Buffer Solution Henderson",
+    "difficulty": "hard",
+    "question_en": "Calculate the pH of an acidic buffer prepared by mixing 0.2 M CH3COOH (pKa = 4.76) with an equal volume of 0.2 M CH3COONa at 25 deg C.",
+    "question_hi": "25°C पर 0.2 M CH3COOH (pKa = 4.76) और समान आयतन में 0.2 M CH3COONa को मिलाकर बनाए गए अम्लीय बफर विलयन का pH ज्ञात कीजिए।",
+    "options_en": [
+      "5.76",
+      "3.76",
+      "7.00",
+      "4.76"
+    ],
+    "options_hi": [
+      "5.76",
+      "3.76",
+      "7.00",
+      "4.76"
+    ],
+    "correct_option": 3,
+    "explanation_en": "By Henderson-Hasselbalch equation: pH = pKa + log([Salt]/[Acid]). When [Salt] = [Acid], log(1) = 0, so pH = pKa = 4.76.",
+    "explanation_hi": "हेंडरसन समीकरण से जब [लवण] = [अम्ल] हो, तो log(1) = 0 होने से pH = pKa = 4.76 होता है।",
+    "shortcut_en": "By Henderson-Hasselbalch equation: pH = pKa + log([Salt]/[Acid]). When [Salt] = [Acid], log(1) = 0, so pH = pKa = 4.76.",
+    "shortcut_hi": "हेंडरसन समीकरण से जब [लवण] = [अम्ल] हो, तो log(1) = 0 होने से pH = pKa = 4.76 होता है।",
+    "formula_text": "Buffer pH = pKa + log([Salt]/[Acid])",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Chemical Kinetics",
+    "topic_name": "Arrhenius Activation Energy",
+    "difficulty": "hard",
+    "question_en": "For a reaction whose rate constant doubles when temperature rises from 300 K to 310 K, using ln(2) = 0.693 and R = 8.314 J/(mol K), find the approximate Activation Energy Ea.",
+    "question_hi": "जब तापमान 300 K से 310 K तक बढ़ता है तो एक अभिक्रिया का वेग स्थिरांक दोगुना हो जाता है। ln(2) = 0.693 और R = 8.314 J/(mol K) मानकर सक्रियण ऊर्जा Ea ज्ञात कीजिए।",
+    "options_en": [
+      "53.6 kJ/mol",
+      "26.8 kJ/mol",
+      "107.2 kJ/mol",
+      "12.4 kJ/mol"
+    ],
+    "options_hi": [
+      "53.6 kJ/mol",
+      "26.8 kJ/mol",
+      "107.2 kJ/mol",
+      "12.4 kJ/mol"
+    ],
+    "correct_option": 0,
+    "explanation_en": "ln(k2/k1) = (Ea/R) * (T2 - T1)/(T1*T2) => 0.693 = (Ea / 8.314) * (10 / (300*310)) => Ea = 0.693 * 8.314 * 9300 = 53,583 J/mol ~ 53.6 kJ/mol.",
+    "explanation_hi": "ln(2) = (Ea / 8.314) * (10 / 93000) => Ea ~ 53,583 J/mol = 53.6 kJ/mol।",
+    "shortcut_en": "ln(k2/k1) = (Ea/R) * (T2 - T1)/(T1*T2) => 0.693 = (Ea / 8.314) * (10 / (300*310)) => Ea = 0.693 * 8.314 * 9300 = 53,583 J/mol ~ 53.6 kJ/mol.",
+    "shortcut_hi": "ln(2) = (Ea / 8.314) * (10 / 93000) => Ea ~ 53,583 J/mol = 53.6 kJ/mol।",
+    "formula_text": "ln(k2/k1) = (Ea/R) * (1/T1 - 1/T2)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Coordination Compounds",
+    "topic_name": "Crystal Field Splitting (CFSE)",
+    "difficulty": "hard",
+    "question_en": "Calculate the Crystal Field Stabilization Energy (CFSE in terms of Delta_o, ignoring pairing energy P) for a high-spin d5 octahedral complex [Fe(H2O)6]3+.",
+    "question_hi": "उच्च-चक्रण d5 अष्टफलकीय संकुल [Fe(H2O)6]3+ के लिए क्रिस्टल क्षेत्र स्थायीकरण ऊर्जा (CFSE, युग्मन ऊर्जा P की उपेक्षा करते हुए) कितनी होगी?",
+    "options_en": [
+      "-0.4 Delta_o",
+      "0 Delta_o",
+      "-1.2 Delta_o",
+      "-2.0 Delta_o"
+    ],
+    "options_hi": [
+      "-0.4 Delta_o",
+      "0 Delta_o",
+      "-1.2 Delta_o",
+      "-2.0 Delta_o"
+    ],
+    "correct_option": 1,
+    "explanation_en": "H2O is a weak field ligand here giving high-spin t2g^3 eg^2. CFSE = (-0.4 * 3 + 0.6 * 2) Delta_o = (-1.2 + 1.2) = 0.",
+    "explanation_hi": "उच्च-चक्रण d5 (t2g^3 eg^2) में CFSE = (-0.4*3 + 0.6*2) Delta_o = 0 होती है।",
+    "shortcut_en": "H2O is a weak field ligand here giving high-spin t2g^3 eg^2. CFSE = (-0.4 * 3 + 0.6 * 2) Delta_o = (-1.2 + 1.2) = 0.",
+    "shortcut_hi": "उच्च-चक्रण d5 (t2g^3 eg^2) में CFSE = (-0.4*3 + 0.6*2) Delta_o = 0 होती है।",
+    "formula_text": "CFSE(oct) = (-0.4*n_t2g + 0.6*n_eg) Delta_o",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "Physics & Chemistry — High-Weightage Numericals",
+    "subject_name": "Physics & Chemistry",
+    "chapter_name": "Organic Chemistry",
+    "topic_name": "Ozonolysis Product Identification",
+    "difficulty": "hard",
+    "question_en": "Reductive ozonolysis (O3 followed by Zn/H2O) of an alkene X yields ONLY propanone (CH3COCH3) and ethanal (CH3CHO) in equimolar ratio. Identify alkene X.",
+    "question_hi": "एक ऐल्कीन X के अपचायक ओजोनोअपघटन (O3 तथा Zn/H2O) से केवल प्रोपेनोन (CH3COCH3) और एथेनॉल/एसीटेल्डिहाइड (CH3CHO) सममोलर अनुपात में प्राप्त होते हैं। ऐल्कीन X की पहचान कीजिए।",
+    "options_en": [
+      "2-Methylbut-1-ene",
+      "Pent-2-ene",
+      "2-Methylbut-2-ene",
+      "2,3-Dimethylbut-2-ene"
+    ],
+    "options_hi": [
+      "2-मेथिलब्यूट-1-ईन",
+      "पेंट-2-ईन",
+      "2-मेथिलब्यूट-2-ईन",
+      "2,3-डाइमेथिलब्यूट-2-ईन"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Remove the two carbonyl oxygens and join the double-bonded carbons: (CH3)2C=O + O=CHCH3 -> (CH3)2C=CHCH3, whose IUPAC name is 2-Methylbut-2-ene.",
+    "explanation_hi": "दोनों कार्बोनिल ऑक्सीजन हटाकर द्वि-आबंध जोड़ने पर (CH3)2C=CHCH3 प्राप्त होता है, जिसका IUPAC नाम 2-मेथिलब्यूट-2-ईन है।",
+    "shortcut_en": "Remove the two carbonyl oxygens and join the double-bonded carbons: (CH3)2C=O + O=CHCH3 -> (CH3)2C=CHCH3, whose IUPAC name is 2-Methylbut-2-",
+    "shortcut_hi": "दोनों कार्बोनिल ऑक्सीजन हटाकर द्वि-आबंध जोड़ने पर (CH3)2C=CHCH3 प्राप्त होता है, जिसका IUPAC नाम 2-मेथिलब्यूट-2-ईन है।",
+    "formula_text": "Reverse Ozonolysis: Join C=O + O=C -> C=C",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  }
+]
