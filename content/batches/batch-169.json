@@ -1,0 +1,1652 @@
+[
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — C Programming",
+    "topic_name": "Data Types & Operators",
+    "difficulty": "easy",
+    "question_en": "In C programming (standard 64-bit LP64/LLP64 GCC), what is the result of the integer division expression 17 / 5 in C?",
+    "question_hi": "C प्रोग्रामिंग में पूर्णांक विभाजन व्यंजक 17 / 5 का परिणाम क्या होता है?",
+    "options_en": [
+      "3.4",
+      "3",
+      "4",
+      "2"
+    ],
+    "options_hi": [
+      "3.4",
+      "3",
+      "4",
+      "2"
+    ],
+    "correct_option": 1,
+    "explanation_en": "When both operands of / are integers in C, integer division truncates the fractional part toward zero, yielding 3.",
+    "explanation_hi": "C में जब दोनों संकारक पूर्णांक हों, तो भागफल का दशमलव भाग कट जाता है और परिणाम 3 आता है।",
+    "shortcut_en": "When both operands of / are integers in C, integer division truncates the fractional part toward zero, yielding 3.",
+    "shortcut_hi": "C में जब दोनों संकारक पूर्णांक हों, तो भागफल का दशमलव भाग कट जाता है और परिणाम 3 आता है।",
+    "formula_text": "int / int -> truncated integer",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — C Programming",
+    "topic_name": "Format Specifiers",
+    "difficulty": "easy",
+    "question_en": "Which printf() format specifier is used in C to display a memory address stored inside a pointer variable?",
+    "question_hi": "C में पॉइंटर चर के भीतर संग्रहीत मेमोरी पता प्रिंट करने के लिए किस printf() फॉर्मेट स्पेसिफायर का उपयोग होता है?",
+    "options_en": [
+      "%p",
+      "%d",
+      "%c",
+      "%s"
+    ],
+    "options_hi": [
+      "%p",
+      "%d",
+      "%c",
+      "%s"
+    ],
+    "correct_option": 0,
+    "explanation_en": "The %p specifier prints pointer addresses (usually in hexadecimal); %d prints signed int and %s prints strings.",
+    "explanation_hi": "पॉइंटर का मेमोरी एड्रेस प्रिंट करने के लिए %p स्पेसिफायर का उपयोग किया जाता है।",
+    "shortcut_en": "The %p specifier prints pointer addresses (usually in hexadecimal); %d prints signed int and %s prints strings.",
+    "shortcut_hi": "पॉइंटर का मेमोरी एड्रेस प्रिंट करने के लिए %p स्पेसिफायर का उपयोग किया जाता है।",
+    "formula_text": "%p = pointer | %d = int | %s = string | %c = char",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — C Programming",
+    "topic_name": "Control Loops",
+    "difficulty": "easy",
+    "question_en": "Which loop structure in C is guaranteed to execute its loop body AT LEAST ONCE even if the condition is initially false?",
+    "question_hi": "C में कौन-सी लूप संरचना शर्त के प्रारंभ में असत्य होने पर भी कम से कम एक बार अवश्य निष्पादित होती है?",
+    "options_en": [
+      "while loop",
+      "for loop",
+      "do-while loop",
+      "if-else block"
+    ],
+    "options_hi": [
+      "while लूप",
+      "for लूप",
+      "do-while लूप",
+      "if-else ब्लॉक"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Because do-while is an exit-controlled loop, the condition is evaluated after the first iteration.",
+    "explanation_hi": "do-while एक एग्जिट-नियंत्रित लूप है, अतः शर्त पहली बार बॉडी चलने के बाद जांची जाती है।",
+    "shortcut_en": "Because do-while is an exit-controlled loop, the condition is evaluated after the first iteration.",
+    "shortcut_hi": "do-while एक एग्जिट-नियंत्रित लूप है, अतः शर्त पहली बार बॉडी चलने के बाद जांची जाती है।",
+    "formula_text": "Exit-controlled = do-while | Entry-controlled = for, while",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — C Programming",
+    "topic_name": "Arrays & Indexing",
+    "difficulty": "easy",
+    "question_en": "In C, if an integer array is declared as int arr[6]; what is the valid index range to access its elements?",
+    "question_hi": "C में यदि int arr[6]; के रूप में एक सारणी घोषित की गई है, तो इसके तत्वों तक पहुँचने की वैध इंडेक्स सीमा क्या है?",
+    "options_en": [
+      "1 to 6",
+      "0 to 6",
+      "1 to 5",
+      "0 to 5"
+    ],
+    "options_hi": [
+      "1 से 6 तक",
+      "0 से 6 तक",
+      "1 से 5 तक",
+      "0 से 5 तक"
+    ],
+    "correct_option": 3,
+    "explanation_en": "C uses zero-based indexing, so an array of size N has valid indices from 0 to N - 1 (0 to 5).",
+    "explanation_hi": "C में इंडेक्सिंग 0 से शुरू होती है, अतः N आकार की सारणी के वैध इंडेक्स 0 से N - 1 होते हैं।",
+    "shortcut_en": "C uses zero-based indexing, so an array of size N has valid indices from 0 to N - 1 (0 to 5).",
+    "shortcut_hi": "C में इंडेक्सिंग 0 से शुरू होती है, अतः N आकार की सारणी के वैध इंडेक्स 0 से N - 1 होते हैं।",
+    "formula_text": "0-based indexing: [0 .. N-1]",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — C Programming",
+    "topic_name": "Header Files",
+    "difficulty": "easy",
+    "question_en": "Which standard C header file declares dynamic memory allocation functions malloc(), calloc(), and free()?",
+    "question_hi": "कौन-सी मानक C हेडर फाइल डाइनामिक मेमोरी आवंटन फंक्शन malloc(), calloc() और free() की घोषणा करती है?",
+    "options_en": [
+      "stdio.h",
+      "stdlib.h",
+      "string.h",
+      "math.h"
+    ],
+    "options_hi": [
+      "stdio.h",
+      "stdlib.h",
+      "string.h",
+      "math.h"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Standard library memory management utilities malloc, calloc, realloc, and free are declared in stdlib.h.",
+    "explanation_hi": "malloc, calloc, realloc और free फंक्शन stdlib.h हेडर फाइल में परिभाषित हैं।",
+    "shortcut_en": "Standard library memory management utilities malloc, calloc, realloc, and free are declared in stdlib.h.",
+    "shortcut_hi": "malloc, calloc, realloc और free फंक्शन stdlib.h हेडर फाइल में परिभाषित हैं।",
+    "formula_text": "stdlib.h = malloc, calloc, free, atoi, exit",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — C Programming",
+    "topic_name": "String Functions",
+    "difficulty": "easy",
+    "question_en": "Every standard C-style character string must terminate with which special sentinel character?",
+    "question_hi": "प्रत्येक मानक C-शैली कैरेक्टर स्ट्रिंग किस विशेष अंत सूचक वर्ण (sentinel character) पर समाप्त होती है?",
+    "options_en": [
+      "Null character (backslash-0)",
+      "Newline character",
+      "EOF constant",
+      "Space character"
+    ],
+    "options_hi": [
+      "नल कैरेक्टर (backslash-0)",
+      "न्यूलाइन वर्ण",
+      "EOF स्थिरांक",
+      "स्पेस वर्ण"
+    ],
+    "correct_option": 0,
+    "explanation_en": "C strings are null-terminated char arrays ending with ASCII value 0 (backslash-0) so strlen/printf know where the string ends.",
+    "explanation_hi": "C स्ट्रिंग शून्य ASCII मान वाले नल कैरेक्टर पर समाप्त होती है जिससे strlen को लंबाई ज्ञात होती है।",
+    "shortcut_en": "C strings are null-terminated char arrays ending with ASCII value 0 (backslash-0) so strlen/printf know where the string ends.",
+    "shortcut_hi": "C स्ट्रिंग शून्य ASCII मान वाले नल कैरेक्टर पर समाप्त होती है जिससे strlen को लंबाई ज्ञात होती है।",
+    "formula_text": "C strings terminate with null byte (ASCII 0)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — C Programming",
+    "topic_name": "Storage Classes",
+    "difficulty": "easy",
+    "question_en": "What is the default initial value of an uninitialized local automatic (auto) variable inside a C function?",
+    "question_hi": "C फंक्शन के भीतर बिना प्रारंभिक मान दिए गए स्थानीय स्वचालित (auto) चर का डिफ़ॉल्ट प्रारंभिक मान क्या होता है?",
+    "options_en": [
+      "Zero (0)",
+      "One (1)",
+      "NULL",
+      "Garbage (indeterminate) value"
+    ],
+    "options_hi": [
+      "शून्य (0)",
+      "एक (1)",
+      "NULL",
+      "गारबेज (अनिश्चित) मान"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Local auto variables on the stack hold arbitrary residual memory bits (garbage), whereas static/global variables default to 0.",
+    "explanation_hi": "स्टैक पर स्थित स्थानीय auto चरों में गारबेज मान होता है, जबकि static और global चर 0 से प्रारंभ होते हैं।",
+    "shortcut_en": "Local auto variables on the stack hold arbitrary residual memory bits (garbage), whereas static/global variables default to 0.",
+    "shortcut_hi": "स्टैक पर स्थित स्थानीय auto चरों में गारबेज मान होता है, जबकि static और global चर 0 से प्रारंभ होते हैं।",
+    "formula_text": "auto = Garbage | static/global = 0",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Digital Electronics",
+    "topic_name": "Number Systems",
+    "difficulty": "easy",
+    "question_en": "What is the hexadecimal equivalent of the 8-bit binary number 10110110?",
+    "question_hi": "8-बिट द्विआधारी संख्या 10110110 का हेक्साडेसिमल समतुल्य क्या है?",
+    "options_en": [
+      "A6",
+      "B6",
+      "C6",
+      "B4"
+    ],
+    "options_hi": [
+      "A6",
+      "B6",
+      "C6",
+      "B4"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Group into nibbles from right: 1011 = 11 = B, and 0110 = 6, giving B6 in hexadecimal.",
+    "explanation_hi": "दाएं से 4-बिट समूह बनाने पर: 1011 = 11 (B) और 0110 = 6 => हेक्साडेसिमल में B6।",
+    "shortcut_en": "Group into nibbles from right: 1011 = 11 = B, and 0110 = 6, giving B6 in hexadecimal.",
+    "shortcut_hi": "दाएं से 4-बिट समूह बनाने पर: 1011 = 11 (B) और 0110 = 6 => हेक्साडेसिमल में B6।",
+    "formula_text": "Group binary in 4-bit nibbles -> Hex",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Digital Electronics",
+    "topic_name": "Logic Gates",
+    "difficulty": "easy",
+    "question_en": "Which two logic gates are each individually called Universal Gates because any Boolean function can be built using only one type?",
+    "question_hi": "कौन-से दो लॉजिक गेट्स में से प्रत्येक को सार्वभौमिक गेट (Universal Gate) कहा जाता है क्योंकि अकेले उसी से कोई भी बूलियन फलन बन सकता है?",
+    "options_en": [
+      "AND and OR",
+      "XOR and XNOR",
+      "NAND and NOR",
+      "NOT and AND"
+    ],
+    "options_hi": [
+      "AND और OR",
+      "XOR और XNOR",
+      "NAND और NOR",
+      "NOT और AND"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Either NAND gates alone or NOR gates alone are functionally complete and can synthesize AND, OR, and NOT.",
+    "explanation_hi": "केवल NAND या केवल NOR गेट्स द्वारा AND, OR व NOT सहित सभी तार्किक परिपथ बनाए जा सकते हैं।",
+    "shortcut_en": "Either NAND gates alone or NOR gates alone are functionally complete and can synthesize AND, OR, and NOT.",
+    "shortcut_hi": "केवल NAND या केवल NOR गेट्स द्वारा AND, OR व NOT सहित सभी तार्किक परिपथ बनाए जा सकते हैं।",
+    "formula_text": "Universal Gates = NAND, NOR",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Digital Electronics",
+    "topic_name": "Boolean Algebra",
+    "difficulty": "easy",
+    "question_en": "Simplify the Boolean expression A + A.B using Absorption Law.",
+    "question_hi": "अवशोषण नियम (Absorption Law) का उपयोग करके बूलियन व्यंजक A + A.B को सरल कीजिए।",
+    "options_en": [
+      "A",
+      "B",
+      "A.B",
+      "A + B"
+    ],
+    "options_hi": [
+      "A",
+      "B",
+      "A.B",
+      "A + B"
+    ],
+    "correct_option": 0,
+    "explanation_en": "A + A.B = A.(1 + B) = A.1 = A.",
+    "explanation_hi": "A + A.B = A.(1 + B) = A.1 = A।",
+    "shortcut_en": "A + A.B = A.(1 + B) = A.1 = A.",
+    "shortcut_hi": "A + A.B = A.(1 + B) = A.1 = A।",
+    "formula_text": "Absorption Law: A + A.B = A",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Digital Electronics",
+    "topic_name": "BCD Code",
+    "difficulty": "easy",
+    "question_en": "How many binary bits are used to represent each decimal digit in standard 8421 BCD (Binary Coded Decimal)?",
+    "question_hi": "मानक 8421 BCD (बाइनरी कोडेड डेसिमल) में प्रत्येक दशमलव अंक को दर्शाने के लिए कितने बाइनरी बिट्स का उपयोग किया जाता है?",
+    "options_en": [
+      "3 bits",
+      "8 bits",
+      "4 bits",
+      "7 bits"
+    ],
+    "options_hi": [
+      "3 बिट्स",
+      "8 बिट्स",
+      "4 बिट्स",
+      "7 बिट्स"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Each decimal digit 0..9 is encoded as its 4-bit binary nibble (0000 to 1001).",
+    "explanation_hi": "0 से 9 तक प्रत्येक दशमलव अंक को 4-बिट बाइनरी समूह (0000 से 1001) में लिखा जाता है।",
+    "shortcut_en": "Each decimal digit 0..9 is encoded as its 4-bit binary nibble (0000 to 1001).",
+    "shortcut_hi": "0 से 9 तक प्रत्येक दशमलव अंक को 4-बिट बाइनरी समूह (0000 से 1001) में लिखा जाता है।",
+    "formula_text": "BCD = 4 bits per decimal digit",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Digital Electronics",
+    "topic_name": "Sequential Circuits",
+    "difficulty": "easy",
+    "question_en": "How many bits of memory can a single D flip-flop store?",
+    "question_hi": "एक एकल D फ्लिप-फ्लॉप कितने बिट मेमोरी संग्रहीत कर सकता है?",
+    "options_en": [
+      "2 bits",
+      "4 bits",
+      "1 bit",
+      "8 bits"
+    ],
+    "options_hi": [
+      "2 बिट्स",
+      "4 बिट्स",
+      "1 बिट",
+      "8 बिट्स"
+    ],
+    "correct_option": 2,
+    "explanation_en": "A flip-flop is a bistable multivibrator that stores strictly 1 bit (0 or 1).",
+    "explanation_hi": "एक फ्लिप-फ्लॉप एक द्वि-स्थायी परिपथ है जो ठीक 1 बिट (0 या 1) संग्रहीत करता है।",
+    "shortcut_en": "A flip-flop is a bistable multivibrator that stores strictly 1 bit (0 or 1).",
+    "shortcut_hi": "एक फ्लिप-फ्लॉप एक द्वि-स्थायी परिपथ है जो ठीक 1 बिट (0 या 1) संग्रहीत करता है।",
+    "formula_text": "1 Flip-Flop = 1 bit storage element",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — OOP Foundations",
+    "topic_name": "OOP Pillars",
+    "difficulty": "easy",
+    "question_en": "Which Object-Oriented Programming feature hides internal implementation details and exposes only essential interfaces?",
+    "question_hi": "ऑब्जेक्ट-ओरिएंटेड प्रोग्रामिंग की कौन-सी विशेषता आंतरिक कार्यान्वयन विवरण को छिपाकर केवल आवश्यक इंटरफ़ेस प्रदर्शित करती है?",
+    "options_en": [
+      "Abstraction",
+      "Inheritance",
+      "Operator Overloading",
+      "Recursion"
+    ],
+    "options_hi": [
+      "एब्स्ट्रैक्शन (Abstraction)",
+      "इनहेरिटेंस",
+      "ऑपरेटर ओवरलोडिंग",
+      "रिकर्शन"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Abstraction hides low-level complexity behind clean interfaces; Encapsulation bundles data and methods together with access control.",
+    "explanation_hi": "एब्स्ट्रैक्शन जटिल कार्यान्वयन को छिपाता है और आवश्यक व्यवहार दिखाता है; एनकैप्सुलेशन डेटा व विधियों को एक साथ बांधता है।",
+    "shortcut_en": "Abstraction hides low-level complexity behind clean interfaces; Encapsulation bundles data and methods together with access control.",
+    "shortcut_hi": "एब्स्ट्रैक्शन जटिल कार्यान्वयन को छिपाता है और आवश्यक व्यवहार दिखाता है; एनकैप्सुलेशन डेटा व विधियों को एक साथ बांधता है।",
+    "formula_text": "4 Pillars: Encapsulation, Abstraction, Inheritance, Polymorphism",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — C Programming",
+    "topic_name": "Functions & Recursion",
+    "difficulty": "easy",
+    "question_en": "What is the default parameter passing mechanism for scalar variables in C functions?",
+    "question_hi": "C फंक्शनों में अदिश (scalar) चरों के लिए डिफ़ॉल्ट पैरामीटर पासिंग तंत्र क्या होता है?",
+    "options_en": [
+      "Call by Reference",
+      "Call by Value",
+      "Call by Name",
+      "Macro Substitution"
+    ],
+    "options_hi": [
+      "कॉल बाय रेफरेंस",
+      "कॉल बाय वैल्यू (Call by Value)",
+      "कॉल बाय नेम",
+      "मैक्रो प्रतिस्थापन"
+    ],
+    "correct_option": 1,
+    "explanation_en": "C always passes arguments by value (copying values); pointers simulate call-by-address/reference.",
+    "explanation_hi": "C में सदैव मान की प्रतिलिपि (Call by Value) भेजी जाती है; पता भेजने हेतु पॉइंटर उपयोग होते हैं।",
+    "shortcut_en": "C always passes arguments by value (copying values); pointers simulate call-by-address/reference.",
+    "shortcut_hi": "C में सदैव मान की प्रतिलिपि (Call by Value) भेजी जाती है; पता भेजने हेतु पॉइंटर उपयोग होते हैं।",
+    "formula_text": "C arguments = Call by Value (use pointers to mutate caller data)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Digital Electronics",
+    "topic_name": "Combinational Logic",
+    "difficulty": "easy",
+    "question_en": "A Half Adder circuit adds two single-bit inputs A and B to produce Sum and Carry. What Boolean gates represent Sum and Carry respectively?",
+    "question_hi": "एक हाफ एडर परिपथ दो एकल-बिट इनपुट A और B को जोड़कर Sum और Carry उत्पन्न करता है। क्रमशः Sum और Carry कौन-से बूलियन गेट दर्शाते हैं?",
+    "options_en": [
+      "Sum = A AND B, Carry = A XOR B",
+      "Sum = A OR B, Carry = A AND B",
+      "Sum = A XNOR B, Carry = A OR B",
+      "Sum = A XOR B, Carry = A AND B"
+    ],
+    "options_hi": [
+      "Sum = A AND B, Carry = A XOR B",
+      "Sum = A OR B, Carry = A AND B",
+      "Sum = A XNOR B, Carry = A OR B",
+      "Sum = A XOR B, Carry = A AND B"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Adding two bits gives Sum = A XOR B and Carry = A.B.",
+    "explanation_hi": "दो बिट जोड़ने पर Sum = A XOR B तथा Carry = A AND B प्राप्त होता है।",
+    "shortcut_en": "Adding two bits gives Sum = A XOR B and Carry = A.B.",
+    "shortcut_hi": "दो बिट जोड़ने पर Sum = A XOR B तथा Carry = A AND B प्राप्त होता है।",
+    "formula_text": "Half Adder: Sum = A^B, Carry = A.B",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — C Programming",
+    "topic_name": "Operator Precedence & Associativity",
+    "difficulty": "moderate",
+    "question_en": "Evaluate the value of x in C after executing: int a = 5, b = 2, c = 3; int x = a + b * c - a / b;",
+    "question_hi": "C में निष्पादन के बाद x का मान ज्ञात करें: int a = 5, b = 2, c = 3; int x = a + b * c - a / b;",
+    "options_en": [
+      "19",
+      "8.5",
+      "9",
+      "10"
+    ],
+    "options_hi": [
+      "19",
+      "8.5",
+      "9",
+      "10"
+    ],
+    "correct_option": 2,
+    "explanation_en": "* and / have higher precedence than + and - and evaluate left-to-right: b*c = 6, int(a/b) = 2. Then 5 + 6 - 2 = 9.",
+    "explanation_hi": "* व / की प्राथमिकता अधिक है: 2*3 = 6 और पूर्णांक भाग 5/2 = 2। अतः x = 5 + 6 - 2 = 9।",
+    "shortcut_en": "* and / have higher precedence than + and - and evaluate left-to-right: b*c = 6, int(a/b) = 2. Then 5 + 6 - 2 = 9.",
+    "shortcut_hi": "* व / की प्राथमिकता अधिक है: 2*3 = 6 और पूर्णांक भाग 5/2 = 2। अतः x = 5 + 6 - 2 = 9।",
+    "formula_text": "* / higher than + - | left-to-right",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — C Programming",
+    "topic_name": "Pointers & Address Arithmetic",
+    "difficulty": "moderate",
+    "question_en": "In C, if int arr[] = {10, 20, 30, 40}; and int *p = arr;, what value does *(p + 2) yield?",
+    "question_hi": "C में यदि int arr[] = {10, 20, 30, 40}; और int *p = arr; है, तो *(p + 2) का मान क्या होगा?",
+    "options_en": [
+      "20",
+      "30",
+      "40",
+      "12"
+    ],
+    "options_hi": [
+      "20",
+      "30",
+      "40",
+      "12"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Pointer arithmetic scales by sizeof(int), so p + 2 points to arr[2], whose dereferenced value is 30.",
+    "explanation_hi": "पॉइंटर अंकगणित sizeof(int) के गुणज में बढ़ता है, अतः *(p + 2) का अर्थ arr[2] = 30 है।",
+    "shortcut_en": "Pointer arithmetic scales by sizeof(int), so p + 2 points to arr[2], whose dereferenced value is 30.",
+    "shortcut_hi": "पॉइंटर अंकगणित sizeof(int) के गुणज में बढ़ता है, अतः *(p + 2) का अर्थ arr[2] = 30 है।",
+    "formula_text": "*(p + i) == arr[i]",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — C Programming",
+    "topic_name": "Pre vs Post Increment",
+    "difficulty": "moderate",
+    "question_en": "What is the value of a + b in C after executing: int i = 4; int a = i++; int b = ++i;",
+    "question_hi": "C में int i = 4; int a = i++; int b = ++i; चलाने के बाद a + b का मान क्या होगा?",
+    "options_en": [
+      "8",
+      "9",
+      "11",
+      "10"
+    ],
+    "options_hi": [
+      "8",
+      "9",
+      "11",
+      "10"
+    ],
+    "correct_option": 3,
+    "explanation_en": "a gets 4 then i becomes 5 (post-increment); then i increments to 6 before assigning b = 6 (pre-increment). Sum a + b = 4 + 6 = 10.",
+    "explanation_hi": "पोस्ट-इन्क्रीमेंट से a = 4 और i = 5 होता है; फिर प्री-इन्क्रीमेंट से i = 6 और b = 6। योग = 4 + 6 = 10।",
+    "shortcut_en": "a gets 4 then i becomes 5 (post-increment); then i increments to 6 before assigning b = 6 (pre-increment). Sum a + b = 4 + 6 = 10.",
+    "shortcut_hi": "पोस्ट-इन्क्रीमेंट से a = 4 और i = 5 होता है; फिर प्री-इन्क्रीमेंट से i = 6 और b = 6। योग = 4 + 6 = 10।",
+    "formula_text": "Post-inc returns old, Pre-inc returns new",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — C Programming",
+    "topic_name": "Bitwise Operators",
+    "difficulty": "moderate",
+    "question_en": "What is the decimal output of the bitwise expression (12 & 10) | (5 << 1) in C?",
+    "question_hi": "C में बिटवाइज़ व्यंजक (12 & 10) | (5 << 1) का दशमलव परिणाम क्या होगा?",
+    "options_en": [
+      "10",
+      "8",
+      "14",
+      "2"
+    ],
+    "options_hi": [
+      "10",
+      "8",
+      "14",
+      "2"
+    ],
+    "correct_option": 0,
+    "explanation_en": "12 = 1100, 10 = 1010 -> 12 & 10 = 1000 (8). 5 << 1 = 1010 (10). 8 | 10 = 1000 | 1010 = 1010 = 10.",
+    "explanation_hi": "12 & 10 = 8 (1000) और 5 << 1 = 10 (1010)। 8 | 10 = 1010 अर्थात 10।",
+    "shortcut_en": "12 = 1100, 10 = 1010 -> 12 & 10 = 1000 (8). 5 << 1 = 1010 (10). 8 | 10 = 1000 | 1010 = 1010 = 10.",
+    "shortcut_hi": "12 & 10 = 8 (1000) और 5 << 1 = 10 (1010)। 8 | 10 = 1010 अर्थात 10।",
+    "formula_text": "Bitwise AND, OR, Left Shift",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — C Programming",
+    "topic_name": "Struct vs Union Size",
+    "difficulty": "moderate",
+    "question_en": "On a system where char = 1 byte, int = 4 bytes, and double = 8 bytes, what is sizeof(union Data) where union Data contains char c; int x; double d;?",
+    "question_hi": "किसी सिस्टम पर जहाँ char = 1 बाइट, int = 4 बाइट और double = 8 बाइट है, union Data { char c; int x; double d; }; का sizeof कितना होगा?",
+    "options_en": [
+      "13 bytes",
+      "8 bytes",
+      "16 bytes",
+      "4 bytes"
+    ],
+    "options_hi": [
+      "13 बाइट्स",
+      "8 बाइट्स",
+      "16 बाइट्स",
+      "4 बाइट्स"
+    ],
+    "correct_option": 1,
+    "explanation_en": "All members of a union share the exact same memory block, so sizeof(union) equals the size of its largest member (double = 8 bytes).",
+    "explanation_hi": "यूनियन के सभी सदस्य एक ही मेमोरी स्थान साझा करते हैं, अतः इसका आकार सबसे बड़े सदस्य (double = 8 बाइट्स) के बराबर होता है।",
+    "shortcut_en": "All members of a union share the exact same memory block, so sizeof(union) equals the size of its largest member (double = 8 bytes).",
+    "shortcut_hi": "यूनियन के सभी सदस्य एक ही मेमोरी स्थान साझा करते हैं, अतः इसका आकार सबसे बड़े सदस्य (double = 8 बाइट्स) के बराबर होता है।",
+    "formula_text": "sizeof(union) = max(member sizes) aligned",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — C Programming",
+    "topic_name": "Dynamic Memory Allocation",
+    "difficulty": "moderate",
+    "question_en": "How does calloc(n, size) differ functionally from malloc(n * size) in C?",
+    "question_hi": "C में calloc(n, size) कार्यात्मक रूप से malloc(n * size) से किस प्रकार भिन्न होता है?",
+    "options_en": [
+      "calloc() allocates memory on the stack while malloc() uses heap",
+      "malloc() automatically frees memory at function exit",
+      "calloc() cannot allocate arrays",
+      "calloc() initializes all allocated bytes to zero, whereas malloc() leaves memory uninitialized (garbage)"
+    ],
+    "options_hi": [
+      "calloc() स्टैक मेमोरी लेता है",
+      "malloc() स्वतः मुक्त हो जाता है",
+      "calloc() सारणी नहीं बना सकता",
+      "calloc() आवंटित सभी बाइट्स को शून्य से प्रारंभ करता है, जबकि malloc() मेमोरी को अनारंभित (गारबेज) छोड़ता है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Both allocate from the heap and return void*, but calloc zeroes out the block while malloc does not.",
+    "explanation_hi": "दोनों हीप से मेमोरी लेते हैं, परंतु calloc सभी बिट्स को शून्य कर देता है जबकि malloc गारबेज मान रखता है।",
+    "shortcut_en": "Both allocate from the heap and return void*, but calloc zeroes out the block while malloc does not.",
+    "shortcut_hi": "दोनों हीप से मेमोरी लेते हैं, परंतु calloc सभी बिट्स को शून्य कर देता है जबकि malloc गारबेज मान रखता है।",
+    "formula_text": "malloc = uninitialized heap | calloc = zero-initialized heap",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — C Programming",
+    "topic_name": "Static Variable Persistence",
+    "difficulty": "moderate",
+    "question_en": "Suppose function f() declares static int count = 1; count *= 2; return count;. If main() calls f() three consecutive times, what values are returned in order?",
+    "question_hi": "मान लें फंक्शन f() में static int count = 1; count *= 2; return count; लिखा है। यदि main() तीन बार लगातार f() कॉल करे, तो क्रमशः कौन-से मान लौटेंगे?",
+    "options_en": [
+      "2, 4, 8",
+      "2, 2, 2",
+      "1, 2, 4",
+      "2, 6, 12"
+    ],
+    "options_hi": [
+      "2, 4, 8",
+      "2, 2, 2",
+      "1, 2, 4",
+      "2, 6, 12"
+    ],
+    "correct_option": 0,
+    "explanation_en": "A local static variable is initialized once and preserves its value across multiple function calls: 1*2=2 -> 2*2=4 -> 4*2=8.",
+    "explanation_hi": "स्थानीय static चर केवल एक बार प्रारंभ होता है और फंक्शन कॉल के बीच अपना मान सुरक्षित रखता है: 2, 4, 8।",
+    "shortcut_en": "A local static variable is initialized once and preserves its value across multiple function calls: 1*2=2 -> 2*2=4 -> 4*2=8.",
+    "shortcut_hi": "स्थानीय static चर केवल एक बार प्रारंभ होता है और फंक्शन कॉल के बीच अपना मान सुरक्षित रखता है: 2, 4, 8।",
+    "formula_text": "static local retains value across calls",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — C Programming",
+    "topic_name": "File Handling Modes",
+    "difficulty": "moderate",
+    "question_en": "In C fopen(\"log.txt\", mode), which file mode opens an existing text file for reading AND writing WITHOUT truncating its existing contents, starting at the beginning?",
+    "question_hi": "C में fopen(\"log.txt\", mode) के लिए कौन-सा मोड किसी मौजूदा टेक्स्ट फाइल को उसकी सामग्री नष्ट किए बिना पढ़ने और लिखने दोनों के लिए खोलता है?",
+    "options_en": [
+      "\"w+\"",
+      "\"r+\"",
+      "\"a\"",
+      "\"w\""
+    ],
+    "options_hi": [
+      "\"w+\"",
+      "\"r+\"",
+      "\"a\"",
+      "\"w\""
+    ],
+    "correct_option": 1,
+    "explanation_en": "\"r+\" opens an existing file for update (read/write) preserving contents; \"w+\" truncates the file to zero length first.",
+    "explanation_hi": "\"r+\" मौजूदा फाइल की सामग्री को मिटाए बिना पढ़ने-लिखने के लिए खोलता है, जबकि \"w+\" पुरानी सामग्री मिटा देता है।",
+    "shortcut_en": "\"r+\" opens an existing file for update (read/write) preserving contents; \"w+\" truncates the file to zero length first.",
+    "shortcut_hi": "\"r+\" मौजूदा फाइल की सामग्री को मिटाए बिना पढ़ने-लिखने के लिए खोलता है, जबकि \"w+\" पुरानी सामग्री मिटा देता है।",
+    "formula_text": "\"r+\" preserves | \"w+\" truncates | \"a+\" appends",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — C Programming",
+    "topic_name": "Recursion Trace",
+    "difficulty": "moderate",
+    "question_en": "Consider int fun(int n) { if (n <= 1) return 1; return n + fun(n - 2); }. What does fun(6) return?",
+    "question_hi": "मान लें int fun(int n) { if (n <= 1) return 1; return n + fun(n - 2); }। fun(6) का रिटर्न मान क्या होगा?",
+    "options_en": [
+      "12",
+      "21",
+      "13",
+      "10"
+    ],
+    "options_hi": [
+      "12",
+      "21",
+      "13",
+      "10"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Trace: fun(6) = 6 + fun(4) = 6 + 4 + fun(2) = 6 + 4 + 2 + fun(0) = 6 + 4 + 2 + 1 = 13.",
+    "explanation_hi": "क्रम: fun(6) = 6 + 4 + 2 + fun(0) = 6 + 4 + 2 + 1 = 13।",
+    "shortcut_en": "Trace: fun(6) = 6 + fun(4) = 6 + 4 + fun(2) = 6 + 4 + 2 + fun(0) = 6 + 4 + 2 + 1 = 13.",
+    "shortcut_hi": "क्रम: fun(6) = 6 + 4 + 2 + fun(0) = 6 + 4 + 2 + 1 = 13।",
+    "formula_text": "Trace base case n<=1 carefully",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — C Programming",
+    "topic_name": "Macro Pitfalls",
+    "difficulty": "moderate",
+    "question_en": "Given #define SQ(x) x * x, what value does printf(\"%d\", SQ(3 + 2)) print in C?",
+    "question_hi": "यदि #define SQ(x) x * x परिभाषित है, तो C में SQ(3 + 2) का मान क्या प्रिंट होगा?",
+    "options_en": [
+      "25",
+      "13",
+      "10",
+      "11"
+    ],
+    "options_hi": [
+      "25",
+      "13",
+      "10",
+      "11"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Macros expand textually without parentheses: SQ(3 + 2) becomes 3 + 2 * 3 + 2 = 3 + 6 + 2 = 11!",
+    "explanation_hi": "मैक्रो बिना कोष्ठक के सीधे प्रतिस्थापन करता है: 3 + 2 * 3 + 2 = 3 + 6 + 2 = 11!",
+    "shortcut_en": "Macros expand textually without parentheses: SQ(3 + 2) becomes 3 + 2 * 3 + 2 = 3 + 6 + 2 = 11!",
+    "shortcut_hi": "मैक्रो बिना कोष्ठक के सीधे प्रतिस्थापन करता है: 3 + 2 * 3 + 2 = 3 + 6 + 2 = 11!",
+    "formula_text": "Textual macro expansion lacks implicit parens",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Digital Electronics",
+    "topic_name": "K-Map Minterm Reduction",
+    "difficulty": "moderate",
+    "question_en": "A 3-variable Boolean function F(A, B, C) has minterms sum_m(0, 2, 4, 6). What is its minimal Sum-of-Products (SOP) form?",
+    "question_hi": "3-चर बूलियन फलन F(A, B, C) के न्यूनतम पद sum_m(0, 2, 4, 6) हैं। इसका न्यूनतम SOP रूप क्या होगा?",
+    "options_en": [
+      "A bar",
+      "C bar (NOT C)",
+      "B bar",
+      "A + B"
+    ],
+    "options_hi": [
+      "A bar",
+      "C bar (NOT C)",
+      "B bar",
+      "A + B"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Minterms 0(000), 2(010), 4(100), 6(110) are precisely all 4 even combinations where C = 0, reducing in a 4-cell K-map quad to C bar.",
+    "explanation_hi": "सभी चार सम संख्याएं (0, 2, 4, 6) वे स्थितियाँ हैं जहाँ अंतिम बिट C = 0 है, अतः K-मैप का चार-सेल समूह C bar देता है।",
+    "shortcut_en": "Minterms 0(000), 2(010), 4(100), 6(110) are precisely all 4 even combinations where C = 0, reducing in a 4-cell K-map quad to C bar.",
+    "shortcut_hi": "सभी चार सम संख्याएं (0, 2, 4, 6) वे स्थितियाँ हैं जहाँ अंतिम बिट C = 0 है, अतः K-मैप का चार-सेल समूह C bar देता है।",
+    "formula_text": "Even minterms => LSB is 0 => C bar",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Digital Electronics",
+    "topic_name": "Binary Subtraction & Radix",
+    "difficulty": "moderate",
+    "question_en": "If (132)_b = (42)_10 in some positional number base b, find the radix b.",
+    "question_hi": "यदि किसी संख्या पद्धति आधार b में (132)_b = (42)_10 है, तो आधार (radix) b ज्ञात कीजिए।",
+    "options_en": [
+      "5",
+      "4",
+      "6",
+      "7"
+    ],
+    "options_hi": [
+      "5",
+      "4",
+      "6",
+      "7"
+    ],
+    "correct_option": 0,
+    "explanation_en": "1*b^2 + 3*b + 2 = 42 => b^2 + 3b - 40 = 0 => (b - 5)(b + 8) = 0 => b = 5 (since b > 3).",
+    "explanation_hi": "1*b^2 + 3*b + 2 = 42 => (b - 5)(b + 8) = 0 => आधार b = 5 (क्योंकि b > 3)।",
+    "shortcut_en": "1*b^2 + 3*b + 2 = 42 => b^2 + 3b - 40 = 0 => (b - 5)(b + 8) = 0 => b = 5 (since b > 3).",
+    "shortcut_hi": "1*b^2 + 3*b + 2 = 42 => (b - 5)(b + 8) = 0 => आधार b = 5 (क्योंकि b > 3)।",
+    "formula_text": "Positional expansion: d2*b^2 + d1*b + d0",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Digital Electronics",
+    "topic_name": "Multiplexer Implementation",
+    "difficulty": "moderate",
+    "question_en": "A 4:1 Multiplexer has select lines S1 = A, S0 = B and data inputs I0 = 0, I1 = 1, I2 = 1, I3 = 0. Which Boolean function F(A, B) does the MUX implement?",
+    "question_hi": "एक 4:1 मल्टीप्लेक्सर की चयन रेखाएँ S1 = A, S0 = B और डेटा इनपुट I0 = 0, I1 = 1, I2 = 1, I3 = 0 हैं। यह MUX कौन-सा बूलियन फलन F(A, B) कार्यान्वित करता है?",
+    "options_en": [
+      "A XNOR B",
+      "A AND B",
+      "A OR B",
+      "A XOR B"
+    ],
+    "options_hi": [
+      "A XNOR B",
+      "A AND B",
+      "A OR B",
+      "A XOR B"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Truth table: 00->0, 01->1, 10->1, 11->0, which is the exact definition of A XOR B.",
+    "explanation_hi": "सत्य सारणी (00->0, 01->1, 10->1, 11->0) ठीक A XOR B फलन को दर्शाती है।",
+    "shortcut_en": "Truth table: 00->0, 01->1, 10->1, 11->0, which is the exact definition of A XOR B.",
+    "shortcut_hi": "सत्य सारणी (00->0, 01->1, 10->1, 11->0) ठीक A XOR B फलन को दर्शाती है।",
+    "formula_text": "01 and 10 high -> XOR",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Digital Electronics",
+    "topic_name": "Decoder Active Outputs",
+    "difficulty": "moderate",
+    "question_en": "How many output lines does a standard 3-to-8 binary decoder possess, and how many outputs are active at a time when enabled?",
+    "question_hi": "एक मानक 3-से-8 बाइनरी डिकोडर में कुल कितनी आउटपुट रेखाएँ होती हैं, और सक्षम होने पर एक समय में कितने आउटपुट सक्रिय रहते हैं?",
+    "options_en": [
+      "8 output lines, 3 active",
+      "3 output lines, 1 active",
+      "8 output lines, strictly 1 active",
+      "16 output lines, 2 active"
+    ],
+    "options_hi": [
+      "8 आउटपुट, 3 सक्रिय",
+      "3 आउटपुट, 1 सक्रिय",
+      "8 आउटपुट रेखाएँ, ठीक 1 सक्रिय",
+      "16 आउटपुट, 2 सक्रिय"
+    ],
+    "correct_option": 2,
+    "explanation_en": "An n-to-2^n decoder activates the single minterm output line corresponding to the n-bit input.",
+    "explanation_hi": "एक n-से-2^n डिकोडर में 2^n = 8 आउटपुट होते हैं जिनमें से इनपुट के अनुसार केवल 1 सक्रिय होता है।",
+    "shortcut_en": "An n-to-2^n decoder activates the single minterm output line corresponding to the n-bit input.",
+    "shortcut_hi": "एक n-से-2^n डिकोडर में 2^n = 8 आउटपुट होते हैं जिनमें से इनपुट के अनुसार केवल 1 सक्रिय होता है।",
+    "formula_text": "n-to-2^n Decoder: 1 active line",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Digital Electronics",
+    "topic_name": "JK Flip-Flop Race Around",
+    "difficulty": "moderate",
+    "question_en": "In a level-triggered JK flip-flop with J = 1, K = 1, and clock pulse width t_pw > t_pd (propagation delay), the output toggles uncontrollably multiple times in one clock pulse. What is this called and how is it fixed?",
+    "question_hi": "लेवल-ट्रिगर्ड JK फ्लिप-फ्लॉप में J = 1, K = 1 तथा क्लॉक पल्स चौड़ाई t_pw > t_pd होने पर आउटपुट बार-बार अनियंत्रित रूप से बदलता है। इसे क्या कहते हैं और कैसे ठीक किया जाता है?",
+    "options_en": [
+      "Race-Around Condition; fixed using Master-Slave JK or Edge-Triggering",
+      "Fan-out overload; fixed by lowering Vcc",
+      "Metastability; fixed by SR latch",
+      "Glitch; fixed by adding a NOT gate"
+    ],
+    "options_hi": [
+      "रेस-अराउंड स्थिति; मास्टर-स्लेव JK या एज-ट्रिगरिंग द्वारा ठीक किया जाता है",
+      "फैन-आउट ओवरलोड",
+      "मेटास्टेबिलिटी",
+      "ग्लिच"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Master-Slave configuration or positive/negative edge triggering ensures at most one toggle per clock cycle.",
+    "explanation_hi": "मास्टर-स्लेव या एज-ट्रिगर्ड JK फ्लिप-फ्लॉप प्रति क्लॉक चक्र केवल एक बार टॉगल सुनिश्चित कर रेस-अराउंड को समाप्त करता है।",
+    "shortcut_en": "Master-Slave configuration or positive/negative edge triggering ensures at most one toggle per clock cycle.",
+    "shortcut_hi": "मास्टर-स्लेव या एज-ट्रिगर्ड JK फ्लिप-फ्लॉप प्रति क्लॉक चक्र केवल एक बार टॉगल सुनिश्चित कर रेस-अराउंड को समाप्त करता है।",
+    "formula_text": "Race-around (J=K=1, level) -> Solved by Master-Slave / Edge-trigger",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Digital Electronics",
+    "topic_name": "MOD-N Counter Design",
+    "difficulty": "moderate",
+    "question_en": "What is the MINIMUM number of flip-flops required to construct a synchronous MOD-10 (Decade) counter?",
+    "question_hi": "एक सिंक्रोनस MOD-10 (दशक) काउंटर बनाने के लिए न्यूनतम कितने फ्लिप-फ्लॉप की आवश्यकता होती है?",
+    "options_en": [
+      "3 flip-flops",
+      "4 flip-flops",
+      "5 flip-flops",
+      "10 flip-flops"
+    ],
+    "options_hi": [
+      "3 फ्लिप-फ्लॉप",
+      "4 फ्लिप-फ्लॉप",
+      "5 फ्लिप-फ्लॉप",
+      "10 फ्लिप-फ्लॉप"
+    ],
+    "correct_option": 1,
+    "explanation_en": "We need 2^n >= N. Since 2^3 = 8 < 10 <= 2^4 = 16, n = 4 flip-flops are required.",
+    "explanation_hi": "2^n >= 10 के लिए 2^3 = 8 < 10 <= 2^4 = 16, अतः न्यूनतम 4 फ्लिप-फ्लॉप आवश्यक हैं।",
+    "shortcut_en": "We need 2^n >= N. Since 2^3 = 8 < 10 <= 2^4 = 16, n = 4 flip-flops are required.",
+    "shortcut_hi": "2^n >= 10 के लिए 2^3 = 8 < 10 <= 2^4 = 16, अतः न्यूनतम 4 फ्लिप-फ्लॉप आवश्यक हैं।",
+    "formula_text": "n = ceil(log2(N))",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Digital Electronics",
+    "topic_name": "IEEE 754 Single Precision",
+    "difficulty": "moderate",
+    "question_en": "In IEEE 754 single-precision (32-bit) floating-point representation, how are the 32 bits partitioned into Sign, Exponent, and Mantissa (Fraction) fields?",
+    "question_hi": "IEEE 754 सिंगल-प्रिसिजन (32-बिट) फ्लोटिंग-पॉइंट निरूपण में 32 बिट्स को साइन, एक्सपोनेंट और मैन्टिसा क्षेत्रों में कैसे विभाजित किया जाता है?",
+    "options_en": [
+      "1 Sign + 7 Exponent + 24 Mantissa",
+      "1 Sign + 8 Exponent + 23 Mantissa",
+      "1 Sign + 11 Exponent + 20 Mantissa",
+      "2 Sign + 8 Exponent + 22 Mantissa"
+    ],
+    "options_hi": [
+      "1 साइन + 7 एक्सपोनेंट + 24 मैन्टिसा",
+      "1 साइन + 8 एक्सपोनेंट + 23 मैन्टिसा",
+      "1 साइन + 11 एक्सपोनेंट + 20 मैन्टिसा",
+      "2 साइन + 8 एक्सपोनेंट + 22 मैन्टिसा"
+    ],
+    "correct_option": 1,
+    "explanation_en": "32-bit float: 1 bit sign, 8 bits biased exponent (bias 127), 23 bits fraction.",
+    "explanation_hi": "32-बिट IEEE 754 में 1 साइन, 8 एक्सपोनेंट (बायस 127) और 23 मैन्टिसा बिट्स होते हैं।",
+    "shortcut_en": "32-bit float: 1 bit sign, 8 bits biased exponent (bias 127), 23 bits fraction.",
+    "shortcut_hi": "32-बिट IEEE 754 में 1 साइन, 8 एक्सपोनेंट (बायस 127) और 23 मैन्टिसा बिट्स होते हैं।",
+    "formula_text": "Single=1/8/23 | Double=1/11/52",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Digital Electronics",
+    "topic_name": "Gray Code Conversion",
+    "difficulty": "moderate",
+    "question_en": "Convert the 4-bit binary number 1010 into its equivalent 4-bit Gray Code.",
+    "question_hi": "4-बिट द्विआधारी संख्या 1010 को उसके समतुल्य 4-बिट ग्रे कोड (Gray Code) में परिवर्तित कीजिए।",
+    "options_en": [
+      "1011",
+      "1101",
+      "0101",
+      "1111"
+    ],
+    "options_hi": [
+      "1011",
+      "1101",
+      "0101",
+      "1111"
+    ],
+    "correct_option": 3,
+    "explanation_en": "MSB stays same: G3 = B3 = 1. Then Gi = Bi XOR B(i+1): G2 = 1^0 = 1, G1 = 0^1 = 1, G0 = 1^0 = 1 => 1111.",
+    "explanation_hi": "प्रथम बिट वही रहता है (1), फिर क्रमिक बिट्स का XOR: 1^0=1, 0^1=1, 1^0=1 => 1111।",
+    "shortcut_en": "MSB stays same: G3 = B3 = 1. Then Gi = Bi XOR B(i+1): G2 = 1^0 = 1, G1 = 0^1 = 1, G0 = 1^0 = 1 => 1111.",
+    "shortcut_hi": "प्रथम बिट वही रहता है (1), फिर क्रमिक बिट्स का XOR: 1^0=1, 0^1=1, 1^0=1 => 1111।",
+    "formula_text": "Gray = Binary XOR (Binary >> 1)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — OOP Foundations",
+    "topic_name": "Constructors & Destructors",
+    "difficulty": "moderate",
+    "question_en": "In C++ OOP, in what exact order are Constructors and Destructors invoked for a Derived class inheriting publicly from a Base class?",
+    "question_hi": "C++ OOP में बेस क्लास से व्युत्पन्न (Derived) क्लास के ऑब्जेक्ट के निर्माण और नष्ट होने पर कंस्ट्रक्टर व डिस्ट्रक्टर किस क्रम में चलते हैं?",
+    "options_en": [
+      "Constructor: Base first then Derived; Destructor: Derived first then Base",
+      "Constructor: Derived then Base; Destructor: Base then Derived",
+      "Both Base first then Derived",
+      "Both Derived first then Base"
+    ],
+    "options_hi": [
+      "कंस्ट्रक्टर: पहले Base फिर Derived; डिस्ट्रक्टर: पहले Derived फिर Base",
+      "कंस्ट्रक्टर: पहले Derived; डिस्ट्रक्टर: पहले Base",
+      "दोनों पहले Base",
+      "दोनों पहले Derived"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Base subobject must be constructed before Derived uses it; destruction reverses construction order (LIFO).",
+    "explanation_hi": "ऑब्जेक्ट बनते समय पहले Base फिर Derived कंस्ट्रक्टर चलता है, और नष्ट होते समय विपरीत क्रम में पहले Derived फिर Base डिस्ट्रक्टर चलता है।",
+    "shortcut_en": "Base subobject must be constructed before Derived uses it; destruction reverses construction order (LIFO).",
+    "shortcut_hi": "ऑब्जेक्ट बनते समय पहले Base फिर Derived कंस्ट्रक्टर चलता है, और नष्ट होते समय विपरीत क्रम में पहले Derived फिर Base डिस्ट्रक्टर चलता है।",
+    "formula_text": "Construct Base->Derived | Destroy Derived->Base",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — OOP Foundations",
+    "topic_name": "Compile vs Runtime Polymorphism",
+    "difficulty": "moderate",
+    "question_en": "Which mechanism in C++/OOP enables Runtime Polymorphism (Dynamic Dispatch) through a base-class pointer?",
+    "question_hi": "C++/OOP में कौन-सी तकनीक बेस-क्लास पॉइंटर के माध्यम से रनटाइम पॉलीमॉर्फिज़्म (डाइनामिक डिस्पैच) को सक्षम बनाती है?",
+    "options_en": [
+      "Function Overloading and Templates",
+      "Operator Overloading",
+      "Virtual Functions and Method Overriding",
+      "Inline Static Functions"
+    ],
+    "options_hi": [
+      "फंक्शन ओवरलोडिंग व टेम्पलेट्स",
+      "ऑपरेटर ओवरलोडिंग",
+      "वर्चुअल फंक्शन और मेथड ओवरराइडिंग",
+      "इनलाइन स्टैटिक फंक्शन"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Declaring a member function virtual builds a vtable/vptr lookup at runtime based on the dynamic object type.",
+    "explanation_hi": "वर्चुअल फंक्शन ओवरराइडिंग रनटाइम पर ऑब्जेक्ट के वास्तविक प्रकार के अनुसार vtable द्वारा सही विधि चुनता है।",
+    "shortcut_en": "Declaring a member function virtual builds a vtable/vptr lookup at runtime based on the dynamic object type.",
+    "shortcut_hi": "वर्चुअल फंक्शन ओवरराइडिंग रनटाइम पर ऑब्जेक्ट के वास्तविक प्रकार के अनुसार vtable द्वारा सही विधि चुनता है।",
+    "formula_text": "Compile-time = Overloading | Runtime = Virtual Overriding",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — OOP Foundations",
+    "topic_name": "Friend Functions & Access",
+    "difficulty": "moderate",
+    "question_en": "Can a friend function in C++ access private and protected members of a class without being a member function of that class?",
+    "question_hi": "क्या C++ में एक फ्रेंड फंक्शन (friend function) उस क्लास का सदस्य हुए बिना उसके private और protected सदस्यों तक पहुँच सकता है?",
+    "options_en": [
+      "No, only public members are accessible",
+      "Yes, when explicitly declared inside the class with the friend keyword",
+      "Only static private members are accessible",
+      "Only protected members in derived classes"
+    ],
+    "options_hi": [
+      "नहीं, केवल public सदस्य",
+      "हाँ, जब इसे friend कीवर्ड के साथ क्लास के भीतर स्पष्ट रूप से घोषित किया जाए",
+      "केवल static private",
+      "केवल व्युत्पन्न वर्ग के protected"
+    ],
+    "correct_option": 1,
+    "explanation_en": "A friend function is non-member (called without dot/arrow operator on an object) yet granted privileged access to private/protected members.",
+    "explanation_hi": "फ्रेंड फंक्शन सदस्य नहीं होता, फिर भी क्लास की अनुमति से उसके private व protected डेटा को पढ़ सकता है।",
+    "shortcut_en": "A friend function is non-member (called without dot/arrow operator on an object) yet granted privileged access to private/protected members.",
+    "shortcut_hi": "फ्रेंड फंक्शन सदस्य नहीं होता, फिर भी क्लास की अनुमति से उसके private व protected डेटा को पढ़ सकता है।",
+    "formula_text": "friend grants non-member access to private/protected members",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — C Programming",
+    "topic_name": "2D Array Row-Major Address",
+    "difficulty": "moderate",
+    "question_en": "An array int M[4][5] (each int = 4 bytes) is stored in Row-Major order starting at base address 1000. Find the address of M[2][3].",
+    "question_hi": "एक सारणी int M[4][5] (प्रत्येक int = 4 बाइट) आधार पता 1000 से रो-मेजर (Row-Major) क्रम में संग्रहीत है। M[2][3] का पता ज्ञात कीजिए।",
+    "options_en": [
+      "1044",
+      "1056",
+      "1052",
+      "1032"
+    ],
+    "options_hi": [
+      "1044",
+      "1056",
+      "1052",
+      "1032"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Row-major offset = (i * num_cols + j) * size = (2 * 5 + 3) * 4 = 13 * 4 = 52. Address = 1000 + 52 = 1052.",
+    "explanation_hi": "रो-मेजर पता = 1000 + (2 * 5 + 3) * 4 = 1000 + 52 = 1052।",
+    "shortcut_en": "Row-major offset = (i * num_cols + j) * size = (2 * 5 + 3) * 4 = 13 * 4 = 52. Address = 1000 + 52 = 1052.",
+    "shortcut_hi": "रो-मेजर पता = 1000 + (2 * 5 + 3) * 4 = 1000 + 52 = 1052।",
+    "formula_text": "Row-Major: Base + (i*C + j)*W",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — C Programming",
+    "topic_name": "Bitwise Parity / Power of 2",
+    "difficulty": "moderate",
+    "question_en": "For a positive integer n > 0, what does the bitwise condition (n & (n - 1)) == 0 test in C?",
+    "question_hi": "किसी धनात्मक पूर्णांक n > 0 के लिए C में बिटवाइज़ शर्त (n & (n - 1)) == 0 क्या जांचती है?",
+    "options_en": [
+      "Whether n is an exact power of 2",
+      "Whether n is an even number",
+      "Whether n is a prime number",
+      "Whether n has all bits set to 1"
+    ],
+    "options_hi": [
+      "क्या n, 2 की सटीक घात (Power of 2) है",
+      "क्या n सम संख्या है",
+      "क्या n अभाज्य संख्या है",
+      "क्या n के सभी बिट 1 हैं"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Subtracting 1 flips the rightmost set bit and all trailing zeroes; ANDing with n clears the lowest set bit. It equals 0 iff n has exactly one 1-bit.",
+    "explanation_hi": "n & (n - 1) सबसे दाएं सेट बिट को हटा देता है; यदि केवल एक ही बिट 1 हो (अर्थात 2 की घात), तो परिणाम 0 आता है।",
+    "shortcut_en": "Subtracting 1 flips the rightmost set bit and all trailing zeroes; ANDing with n clears the lowest set bit. It equals 0 iff n has exactly on",
+    "shortcut_hi": "n & (n - 1) सबसे दाएं सेट बिट को हटा देता है; यदि केवल एक ही बिट 1 हो (अर्थात 2 की घात), तो परिणाम 0 आता है।",
+    "formula_text": "n > 0 and (n & (n-1)) == 0 <=> Power of 2",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Digital Electronics",
+    "topic_name": "Shift Register Multiplication",
+    "difficulty": "moderate",
+    "question_en": "Shifting the contents of an unsigned binary register LEFT by 3 bit positions (filling vacated LSBs with 0 without overflow) is equivalent to:",
+    "question_hi": "बिना ओवरफ्लो के एक अनसाइंड बाइनरी रजिस्टर की सामग्री को 3 बिट बाईं ओर (Left Shift) खिसकाना किसके समतुल्य है?",
+    "options_en": [
+      "Multiplying by 3",
+      "Dividing by 8",
+      "Multiplying by 6",
+      "Multiplying the unsigned integer by 8"
+    ],
+    "options_hi": [
+      "3 से गुणा",
+      "8 से भाग",
+      "6 से गुणा",
+      "अचिह्नित पूर्णांक को 8 से गुणा करने के समतुल्य"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Each 1-bit left shift multiplies by 2; shifting left by k = 3 multiplies by 2^3 = 8.",
+    "explanation_hi": "प्रत्येक 1-बिट बायां शिफ्ट 2 से गुणा करता है; 3 बिट बायां शिफ्ट 2^3 = 8 से गुणा करने के बराबर है।",
+    "shortcut_en": "Each 1-bit left shift multiplies by 2; shifting left by k = 3 multiplies by 2^3 = 8.",
+    "shortcut_hi": "प्रत्येक 1-बिट बायां शिफ्ट 2 से गुणा करता है; 3 बिट बायां शिफ्ट 2^3 = 8 से गुणा करने के बराबर है।",
+    "formula_text": "<< k == * 2^k | >> k == / 2^k",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Digital Electronics",
+    "topic_name": "Encoder Priority Resolution",
+    "difficulty": "moderate",
+    "question_en": "How does a Priority Encoder resolve the ambiguity when two or more input lines are HIGH simultaneously?",
+    "question_hi": "जब दो या अधिक इनपुट रेखाएँ एक साथ HIGH हों, तो प्रायोरिटी एनकोडर (Priority Encoder) अस्पष्टता को कैसे हल करता है?",
+    "options_en": [
+      "It takes the bitwise OR of all active input codes",
+      "It sets an error flag and outputs 00",
+      "It outputs the binary code corresponding strictly to the highest-priority active input line",
+      "It alternates between active codes on every clock edge"
+    ],
+    "options_hi": [
+      "यह सभी कोड का OR ले लेता है",
+      "यह त्रुटि ध्वज सेट कर 00 देता है",
+      "यह केवल उच्चतम प्राथमिकता वाली सक्रिय इनपुट रेखा के अनुरूप बाइनरी कोड आउटपुट करता है",
+      "यह हर क्लॉक पर कोड बदलता है"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Standard 8:3 priority encoder (like 74148) encodes only the highest-indexed active input.",
+    "explanation_hi": "प्रायोरिटी एनकोडर एक साथ कई इनपुट सक्रिय होने पर उच्चतम प्राथमिकता वाली लाइन का बाइनरी कोड देता है।",
+    "shortcut_en": "Standard 8:3 priority encoder (like 74148) encodes only the highest-indexed active input.",
+    "shortcut_hi": "प्रायोरिटी एनकोडर एक साथ कई इनपुट सक्रिय होने पर उच्चतम प्राथमिकता वाली लाइन का बाइनरी कोड देता है।",
+    "formula_text": "Priority Encoder outputs code of highest active input",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — C Programming",
+    "topic_name": "Function Pointers & Complex Decl",
+    "difficulty": "hard",
+    "question_en": "In C syntax, what does the declaration int (*fp)(int, char *); represent?",
+    "question_hi": "C सिंटैक्स में घोषणा int (*fp)(int, char *); क्या दर्शाती है?",
+    "options_en": [
+      "fp is a pointer to a function taking (int, char *) and returning int",
+      "fp is a function returning a pointer to int",
+      "fp is an array of integers and character pointers",
+      "fp is a pointer to an integer array"
+    ],
+    "options_hi": [
+      "fp एक ऐसे फंक्शन का पॉइंटर है जो (int, char *) पैरामीटर लेकर int लौटाता है",
+      "fp int* लौटाने वाला फंक्शन है",
+      "fp पूर्णांक व कैरेक्टर पॉइंटर सारणी है",
+      "fp पूर्णांक सारणी का पॉइंटर है"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Parentheses around (*fp) bind * to fp before function (), making fp a function pointer rather than a function returning int*.",
+    "explanation_hi": "(*fp) पर कोष्ठक * को fp से जोड़ते हैं, अतः fp उस फंक्शन का पॉइंटर है जो int लौटाता है।",
+    "shortcut_en": "Parentheses around (*fp) bind * to fp before function (), making fp a function pointer rather than a function returning int*.",
+    "shortcut_hi": "(*fp) पर कोष्ठक * को fp से जोड़ते हैं, अतः fp उस फंक्शन का पॉइंटर है जो int लौटाता है।",
+    "formula_text": "int (*fp)(...) = Function pointer | int *f(...) = Returns int*",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — C Programming",
+    "topic_name": "Dangling vs Wild Pointers",
+    "difficulty": "hard",
+    "question_en": "In C, when free(ptr); is called on dynamically allocated heap memory without immediately setting ptr = NULL;, what hazardous pointer state does ptr enter?",
+    "question_hi": "C में जब डाइनामिक रूप से आवंटित हीप मेमोरी पर free(ptr); चलाया जाता है और तुरंत ptr = NULL; नहीं किया जाता, तो ptr किस खतरनाक अवस्था में चला जाता है?",
+    "options_en": [
+      "Null Pointer",
+      "Void Pointer",
+      "Memory Leak only without pointer hazard",
+      "Dangling Pointer"
+    ],
+    "options_hi": [
+      "नल पॉइंटर",
+      "वॉयड पॉइंटर",
+      "केवल मेमोरी लीक",
+      "डैंगलिंग पॉइंटर (Dangling Pointer)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "A dangling pointer still points to deallocated memory; dereferencing it causes Undefined Behaviour or security vulnerabilities (Use-After-Free).",
+    "explanation_hi": "मुक्त की गई मेमोरी को इंगित करता पॉइंटर डैंगलिंग पॉइंटर कहलाता है; इसका उपयोग करने से अनिर्धारित व्यवहार या सुरक्षा त्रुटि होती है।",
+    "shortcut_en": "A dangling pointer still points to deallocated memory; dereferencing it causes Undefined Behaviour or security vulnerabilities (Use-After-Fr",
+    "shortcut_hi": "मुक्त की गई मेमोरी को इंगित करता पॉइंटर डैंगलिंग पॉइंटर कहलाता है; इसका उपयोग करने से अनिर्धारित व्यवहार या सुरक्षा त्रुटि होती है।",
+    "formula_text": "Uninitialized = Wild | Points to freed/out-of-scope = Dangling",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — C Programming",
+    "topic_name": "2D Array Pointer Types",
+    "difficulty": "hard",
+    "question_en": "Given int a[3][4] = {{1,2,3,4},{5,6,7,8},{9,10,11,12}};, what exact expression accesses element 11 via pure pointer arithmetic?",
+    "question_hi": "दिए गए int a[3][4] = {{1,2,3,4},{5,6,7,8},{9,10,11,12}}; में शुद्ध पॉइंटर अंकगणित से तत्व 11 को किस व्यंजक द्वारा पढ़ा जाएगा?",
+    "options_en": [
+      "*(a + 2 + 2)",
+      "*(*(a + 2) + 2)",
+      "*(*(a + 1) + 3)",
+      "**(a + 2) + 3"
+    ],
+    "options_hi": [
+      "*(a + 2 + 2)",
+      "*(*(a + 2) + 2)",
+      "*(*(a + 1) + 3)",
+      "**(a + 2) + 3"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Element 11 is at a[2][2] (row index 2, col index 2). Using C pointer identity a[i][j] == *(*(a + i) + j) gives *(*(a + 2) + 2).",
+    "explanation_hi": "तत्व 11 स्थान a[2][2] पर है। पॉइंटर रूप *(*(a + i) + j) के अनुसार *(*(a + 2) + 2) सही है।",
+    "shortcut_en": "Element 11 is at a[2][2] (row index 2, col index 2). Using C pointer identity a[i][j] == *(*(a + i) + j) gives *(*(a + 2) + 2).",
+    "shortcut_hi": "तत्व 11 स्थान a[2][2] पर है। पॉइंटर रूप *(*(a + i) + j) के अनुसार *(*(a + 2) + 2) सही है।",
+    "formula_text": "a[i][j] <=> *(*(a + i) + j)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Digital Electronics",
+    "topic_name": "Minimal NAND Gate Count for XOR",
+    "difficulty": "hard",
+    "question_en": "What is the MINIMUM number of 2-input NAND gates required to realize a 2-input XOR gate (A XOR B)?",
+    "question_hi": "एक 2-इनपुट XOR गेट (A XOR B) को बनाने के लिए न्यूनतम कितने 2-इनपुट NAND गेट्स की आवश्यकता होती है?",
+    "options_en": [
+      "2 NAND gates",
+      "3 NAND gates",
+      "4 NAND gates",
+      "5 NAND gates"
+    ],
+    "options_hi": [
+      "2 NAND गेट्स",
+      "3 NAND गेट्स",
+      "4 NAND गेट्स",
+      "5 NAND गेट्स"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Standard minimal 4-NAND XOR: g1=NAND(A,B), g2=NAND(A,g1), g3=NAND(B,g1), Y=NAND(g2,g3). (XNOR requires 5 NANDs; XOR requires 5 NORs).",
+    "explanation_hi": "एक 2-इनपुट XOR गेट न्यूनतम 4 NAND गेट्स से बनता है (जबकि XNOR को 5 NAND गेट्स चाहिए)।",
+    "shortcut_en": "Standard minimal 4-NAND XOR: g1=NAND(A,B), g2=NAND(A,g1), g3=NAND(B,g1), Y=NAND(g2,g3). (XNOR requires 5 NANDs; XOR requires 5 NORs).",
+    "shortcut_hi": "एक 2-इनपुट XOR गेट न्यूनतम 4 NAND गेट्स से बनता है (जबकि XNOR को 5 NAND गेट्स चाहिए)।",
+    "formula_text": "2-input XOR = 4 NANDs (or 5 NORs)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Digital Electronics",
+    "topic_name": "2s Complement Overflow Rule",
+    "difficulty": "hard",
+    "question_en": "Using 4-bit 2s complement arithmetic (range -8 to +7), adding 0101 (+5) and 0100 (+4) yields 1001. How do digital ALUs detect that signed arithmetic overflow occurred?",
+    "question_hi": "4-बिट 2s कॉम्प्लिमेंट अंकगणित (सीमा -8 से +7) में 0101 (+5) व 0100 (+4) जोड़ने पर 1001 आता है। डिजिटल ALU यह कैसे पहचानता है कि साइन्ड ओवरफ्लो हुआ है?",
+    "options_en": [
+      "Carry-in to the MSB sign bit differs from Carry-out of the MSB sign bit (C_in XOR C_out = 1)",
+      "Whenever Carry-out of the MSB equals 1",
+      "Whenever both operands are negative and sum is negative",
+      "Whenever the LSB bit changes parity"
+    ],
+    "options_hi": [
+      "MSB साइन बिट में आने वाला कैरी (C_in) और बाहर निकलने वाला कैरी (C_out) भिन्न होते हैं (C_in XOR C_out = 1)",
+      "जब भी MSB से C_out = 1 हो",
+      "जब दोनों ऋणात्मक का योग ऋणात्मक हो",
+      "जब LSB पैरिटी बदले"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Two positive numbers summed to a negative MSB (1001) has C_in to sign bit = 1 and C_out = 0, so C_in XOR C_out = 1 signals signed overflow.",
+    "explanation_hi": "यहाँ साइन बिट में C_in = 1 और C_out = 0 है, अर्थात दोनों धनात्मक संख्याओं का योग ऋणात्मक MSB दे रहा है (C_in XOR C_out = 1 = ओवरफ्लो)।",
+    "shortcut_en": "Two positive numbers summed to a negative MSB (1001) has C_in to sign bit = 1 and C_out = 0, so C_in XOR C_out = 1 signals signed overflow.",
+    "shortcut_hi": "यहाँ साइन बिट में C_in = 1 और C_out = 0 है, अर्थात दोनों धनात्मक संख्याओं का योग ऋणात्मक MSB दे रहा है (C_in XOR C_out = 1 = ओवरफ्लो)।",
+    "formula_text": "Signed Overflow = C_in(MSB) XOR C_out(MSB)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Digital Electronics",
+    "topic_name": "Setup & Hold Timing Violations",
+    "difficulty": "hard",
+    "question_en": "In synchronous digital design, a clocked D flip-flop has setup time t_su = 3 ns, clk-to-Q delay t_cq = 4 ns, and combinational logic delay between registers t_comb = 8 ns. Find the minimum valid clock period T_min (maximum frequency f_max = 1 / T_min).",
+    "question_hi": "एक सिंक्रोनस डिजिटल परिपथ में D फ्लिप-फ्लॉप का सेटअप समय t_su = 3 ns, क्लॉक-टू-Q विलंब t_cq = 4 ns और रजिस्टरों के बीच कॉम्बिनेशनल लॉजिक विलंब t_comb = 8 ns है। न्यूनतम वैध क्लॉक आवर्तकाल T_min ज्ञात कीजिए।",
+    "options_en": [
+      "12 ns",
+      "11 ns",
+      "7 ns",
+      "15 ns"
+    ],
+    "options_hi": [
+      "12 ns",
+      "11 ns",
+      "7 ns",
+      "15 ns"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Data must launch, traverse combinational logic, and stabilize t_su before next clock edge: T_min >= t_cq + t_comb + t_su = 4 + 8 + 3 = 15 ns (f_max = 66.7 MHz).",
+    "explanation_hi": "अगली क्लॉक एज से पहले डेटा स्थिर होने हेतु न्यूनतम क्लॉक अवधि T_min = t_cq + t_comb + t_su = 4 + 8 + 3 = 15 ns होनी चाहिए।",
+    "shortcut_en": "Data must launch, traverse combinational logic, and stabilize t_su before next clock edge: T_min >= t_cq + t_comb + t_su = 4 + 8 + 3 = 15 ns",
+    "shortcut_hi": "अगली क्लॉक एज से पहले डेटा स्थिर होने हेतु न्यूनतम क्लॉक अवधि T_min = t_cq + t_comb + t_su = 4 + 8 + 3 = 15 ns होनी चाहिए।",
+    "formula_text": "T_min >= t_cq + t_comb + t_setup",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Digital Electronics",
+    "topic_name": "Johnson vs Ring Counter",
+    "difficulty": "hard",
+    "question_en": "Compare an n-flip-flop Ring Counter and an n-flip-flop Johnson (Twisted Ring) Counter in terms of the total number of distinct usable counting states:",
+    "question_hi": "n फ्लिप-फ्लॉप वाले एक रिंग काउंटर और एक जॉनसन (ट्विस्टेड रिंग) काउंटर में कुल विशिष्ट उपयोगी अवस्थाओं की संख्या की तुलना कीजिए:",
+    "options_en": [
+      "Ring Counter = n states; Johnson Counter = 2n states",
+      "Ring Counter = 2^n states; Johnson Counter = n states",
+      "Ring Counter = 2n states; Johnson Counter = n states",
+      "Both have 2^n - 1 states"
+    ],
+    "options_hi": [
+      "रिंग काउंटर = n अवस्थाएँ; जॉनसन काउंटर = 2n अवस्थाएँ",
+      "रिंग = 2^n; जॉनसन = n",
+      "रिंग = 2n; जॉनसन = n",
+      "दोनों में 2^n - 1"
+    ],
+    "correct_option": 0,
+    "explanation_en": "A standard Ring Counter cycles a single 1 through n states (MOD-n); feeding Q_bar back into D gives a Johnson Counter with 2n states (MOD-2n).",
+    "explanation_hi": "सामान्य रिंग काउंटर में n अवस्थाएँ होती हैं, जबकि अंतिम Q_bar को इनपुट पर वापस जोड़ने से बने जॉनसन काउंटर में 2n अवस्थाएँ होती हैं।",
+    "shortcut_en": "A standard Ring Counter cycles a single 1 through n states (MOD-n); feeding Q_bar back into D gives a Johnson Counter with 2n states (MOD-2n",
+    "shortcut_hi": "सामान्य रिंग काउंटर में n अवस्थाएँ होती हैं, जबकि अंतिम Q_bar को इनपुट पर वापस जोड़ने से बने जॉनसन काउंटर में 2n अवस्थाएँ होती हैं।",
+    "formula_text": "n-bit Ring = MOD-n | n-bit Johnson = MOD-2n",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — OOP Foundations",
+    "topic_name": "Abstract Class & Diamond Problem",
+    "difficulty": "hard",
+    "question_en": "In C++ multiple inheritance, how is the classic \"Diamond Problem\" (where Derived D inherits Base A twice via B and C) resolved cleanly?",
+    "question_hi": "C++ बहु-वंशानुक्रम (Multiple Inheritance) में क्लासिक \"डायमंड समस्या\" (जहाँ D, B और C के माध्यम से A की दो प्रतियाँ प्राप्त करता है) को कैसे हल किया जाता है?",
+    "options_en": [
+      "Using private inheritance for both B and C",
+      "Using Virtual Base Class inheritance (class B : virtual public A and class C : virtual public A)",
+      "Declaring all methods in A as static",
+      "Replacing constructors with friend functions"
+    ],
+    "options_hi": [
+      "दोनों में private इनहेरिटेंस से",
+      "वर्चुअल बेस क्लास इनहेरिटेंस (class B : virtual public A व class C : virtual public A) का उपयोग करके",
+      "A की सभी विधियाँ static करके",
+      "friend फंक्शन का उपयोग कर"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Virtual inheritance ensures only ONE shared subobject copy of Base A exists inside Derived D, preventing member ambiguity.",
+    "explanation_hi": "वर्चुअल इनहेरिटेंस यह सुनिश्चित करता है कि Derived D के अंदर Base A की केवल एक ही साझा प्रति मौजूद रहे।",
+    "shortcut_en": "Virtual inheritance ensures only ONE shared subobject copy of Base A exists inside Derived D, preventing member ambiguity.",
+    "shortcut_hi": "वर्चुअल इनहेरिटेंस यह सुनिश्चित करता है कि Derived D के अंदर Base A की केवल एक ही साझा प्रति मौजूद रहे।",
+    "formula_text": "C++ Diamond Problem -> virtual public inheritance",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — C Programming",
+    "topic_name": "Malloc 2D Matrix & Free Order",
+    "difficulty": "hard",
+    "question_en": "If a C program dynamically allocates an array of R row pointers (int **mat = malloc(R * sizeof(int*))) and then allocates each row mat[i] = malloc(C * sizeof(int)), what is the safe deallocation sequence to avoid memory leaks or dangling dereferences?",
+    "question_hi": "यदि कोई C प्रोग्राम R पंक्ति पॉइंटर्स और प्रत्येक पंक्ति mat[i] के लिए अलग-अलग malloc() द्वारा मेमोरी आवंटित करता है, तो मेमोरी लीक से बचने के लिए इसे मुक्त (free) करने का सही क्रम क्या है?",
+    "options_en": [
+      "Call free(mat) first and then loop free(mat[i])",
+      "Calling free(mat) alone automatically frees all inner rows",
+      "First loop i = 0..R-1 calling free(mat[i]), and THEN call free(mat)",
+      "Call free(*mat) once to free the entire 2D grid"
+    ],
+    "options_hi": [
+      "पहले free(mat) फिर free(mat[i])",
+      "केवल free(mat) से सब मुक्त हो जाता है",
+      "पहले लूप चलाकर प्रत्येक पंक्ति के लिए free(mat[i]) करें और अंत में free(mat) कॉल करें",
+      "केवल free(*mat) कॉल करें"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Freeing mat first loses access to the pointers mat[i], leaking every row; inner allocations must always be freed before the outer pointer array.",
+    "explanation_hi": "पहले mat मुक्त करने से mat[i] पते खो जाते हैं और मेमोरी लीक होता है; अतः सदैव पहले आंतरिक पंक्तियाँ मुक्त कर फिर बाहरी पॉइंटर सारणी मुक्त करें।",
+    "shortcut_en": "Freeing mat first loses access to the pointers mat[i], leaking every row; inner allocations must always be freed before the outer pointer ar",
+    "shortcut_hi": "पहले mat मुक्त करने से mat[i] पते खो जाते हैं और मेमोरी लीक होता है; अतः सदैव पहले आंतरिक पंक्तियाँ मुक्त कर फिर बाहरी पॉइंटर सारणी मुक्त कर",
+    "formula_text": "Free inner allocations before outer container pointer",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — C Programming",
+    "topic_name": "Endianness Byte Ordering",
+    "difficulty": "hard",
+    "question_en": "On a Little-Endian 32-bit machine, an unsigned int x = 0x12345678; is stored starting at byte address 0x2000. What byte value is stored at address 0x2000?",
+    "question_hi": "एक लिटिल-एंडियन (Little-Endian) 32-बिट मशीन पर unsigned int x = 0x12345678; पता 0x2000 से संग्रहीत है। पता 0x2000 पर कौन-सा बाइट मान होगा?",
+    "options_en": [
+      "0x12",
+      "0x87",
+      "0x34",
+      "0x78"
+    ],
+    "options_hi": [
+      "0x12",
+      "0x87",
+      "0x34",
+      "0x78"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Little-endian places the Least Significant Byte (0x78) at the lowest memory address (0x2000), and MSB (0x12) at 0x2003.",
+    "explanation_hi": "लिटिल-एंडियन प्रणाली में सबसे कम महत्वपूर्ण बाइट (LSB = 0x78) सबसे छोटे मेमोरी पते 0x2000 पर संग्रहीत होता है।",
+    "shortcut_en": "Little-endian places the Least Significant Byte (0x78) at the lowest memory address (0x2000), and MSB (0x12) at 0x2003.",
+    "shortcut_hi": "लिटिल-एंडियन प्रणाली में सबसे कम महत्वपूर्ण बाइट (LSB = 0x78) सबसे छोटे मेमोरी पते 0x2000 पर संग्रहीत होता है।",
+    "formula_text": "Little-Endian: LSB at lowest addr | Big-Endian: MSB at lowest addr",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  }
+]

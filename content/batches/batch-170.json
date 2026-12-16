@@ -1,0 +1,1652 @@
+[
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "Linear vs Non-Linear DS",
+    "difficulty": "easy",
+    "question_en": "Which of the following is an example of a non-linear data structure?",
+    "question_hi": "निम्नलिखित में से कौन-सी एक गैर-रैखिक (Non-linear) डेटा संरचना का उदाहरण है?",
+    "options_en": [
+      "Binary Tree",
+      "Array",
+      "Stack",
+      "Queue"
+    ],
+    "options_hi": [
+      "बाइनरी ट्री (Binary Tree)",
+      "ऐरे (Array)",
+      "स्टैक (Stack)",
+      "क्यू (Queue)"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Arrays, stacks, queues, and linked lists arrange elements sequentially (linear); trees and graphs organize elements hierarchically/networked (non-linear).",
+    "explanation_hi": "ऐरे, स्टैक और क्यू रैखिक डेटा संरचनाएं हैं जबकि ट्री व ग्राफ गैर-रैखिक संरचनाएं हैं।",
+    "shortcut_en": "Arrays, stacks, queues, and linked lists arrange elements sequentially (linear); trees and graphs organize elements hierarchically/networked",
+    "shortcut_hi": "ऐरे, स्टैक और क्यू रैखिक डेटा संरचनाएं हैं जबकि ट्री व ग्राफ गैर-रैखिक संरचनाएं हैं।",
+    "formula_text": "Linear: Array, LinkedList, Stack, Queue | Non-Linear: Tree, Graph",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "Queue Principles",
+    "difficulty": "easy",
+    "question_en": "In a standard Queue, at which ends do insertion (enqueue) and deletion (dequeue) take place respectively?",
+    "question_hi": "एक मानक क्यू (Queue) में क्रमशः निवेशन (Enqueue) और विलोपन (Dequeue) किन सिरों पर होते हैं?",
+    "options_en": [
+      "Insertion at Front, Deletion at Rear",
+      "Both at Front",
+      "Insertion at Rear, Deletion at Front",
+      "Both at Rear"
+    ],
+    "options_hi": [
+      "निवेशन Front पर, विलोपन Rear पर",
+      "दोनों Front पर",
+      "निवेशन Rear (पीछे) पर, विलोपन Front (आगे) पर",
+      "दोनों Rear पर"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Queues obey FIFO: items enter from the rear tail and leave from the front head.",
+    "explanation_hi": "क्यू FIFO सिद्धांत पर चलती है: तत्व पीछे (Rear) से जुड़ते हैं और आगे (Front) से निकलते हैं।",
+    "shortcut_en": "Queues obey FIFO: items enter from the rear tail and leave from the front head.",
+    "shortcut_hi": "क्यू FIFO सिद्धांत पर चलती है: तत्व पीछे (Rear) से जुड़ते हैं और आगे (Front) से निकलते हैं।",
+    "formula_text": "Queue: Enqueue at Rear, Dequeue at Front",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "Circular Queue Condition",
+    "difficulty": "easy",
+    "question_en": "For a Circular Queue implemented in an array of size MAX (where 1 slot is kept empty or tracked cleanly), if Front = 0 and Rear = 4 for MAX = 5, how do we advance Rear on the next insertion?",
+    "question_hi": "MAX = 5 आकार की सारणी में कार्यान्वित एक सर्कुलर क्यू में यदि Front = 0 और Rear = 4 है, तो अगले स्थान की गणना किस सूत्र से की जाती है?",
+    "options_en": [
+      "Rear + 1",
+      "(Rear - 1) % MAX",
+      "Rear * 2 % MAX",
+      "(Rear + 1) % MAX"
+    ],
+    "options_hi": [
+      "Rear + 1",
+      "(Rear - 1) % MAX",
+      "Rear * 2 % MAX",
+      "(Rear + 1) % MAX"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Modulo arithmetic wraps Rear back to index 0 after MAX - 1: (4 + 1) % 5 = 0.",
+    "explanation_hi": "मॉड्यूलो अंकगणित (Rear + 1) % MAX सूचकांक को MAX - 1 के बाद पुनः 0 पर ले आता है।",
+    "shortcut_en": "Modulo arithmetic wraps Rear back to index 0 after MAX - 1: (4 + 1) % 5 = 0.",
+    "shortcut_hi": "मॉड्यूलो अंकगणित (Rear + 1) % MAX सूचकांक को MAX - 1 के बाद पुनः 0 पर ले आता है।",
+    "formula_text": "Circular wrap = (index + 1) % MAX",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "Singly vs Doubly Linked List",
+    "difficulty": "easy",
+    "question_en": "How many pointer fields does each node in a standard Doubly Linked List contain?",
+    "question_hi": "एक मानक डबली लिंक्ड लिस्ट (Doubly Linked List) के प्रत्येक नोड में कितने पॉइंटर क्षेत्र होते हैं?",
+    "options_en": [
+      "1 pointer (next only)",
+      "2 pointers (prev and next)",
+      "3 pointers",
+      "0 pointers"
+    ],
+    "options_hi": [
+      "1 पॉइंटर",
+      "2 पॉइंटर (prev और next)",
+      "3 पॉइंटर",
+      "0 पॉइंटर"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Every node stores data plus a prev pointer (to predecessor) and a next pointer (to successor) for bidirectional traversal.",
+    "explanation_hi": "द्विदिशीय संचरण के लिए डबली लिंक्ड लिस्ट के प्रत्येक नोड में prev और next दो पॉइंटर होते हैं।",
+    "shortcut_en": "Every node stores data plus a prev pointer (to predecessor) and a next pointer (to successor) for bidirectional traversal.",
+    "shortcut_hi": "द्विदिशीय संचरण के लिए डबली लिंक्ड लिस्ट के प्रत्येक नोड में prev और next दो पॉइंटर होते हैं।",
+    "formula_text": "SLL: 1 ptr | DLL: 2 ptrs (prev, next)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "Postfix Notation",
+    "difficulty": "easy",
+    "question_en": "Convert the infix arithmetic expression A + B * C into Postfix (Reverse Polish) notation.",
+    "question_hi": "इनफिक्स अंकगणितीय व्यंजक A + B * C को पोस्टफिक्स (रिवर्स पोलिश) संकेतन में परिवर्तित कीजिए।",
+    "options_en": [
+      "A B C * +",
+      "A B + C *",
+      "+ A * B C",
+      "A * B + C"
+    ],
+    "options_hi": [
+      "A B C * +",
+      "A B + C *",
+      "+ A * B C",
+      "A * B + C"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Multiplication has higher precedence than addition: A + (B C *) => A B C * +.",
+    "explanation_hi": "गुणा की प्राथमिकता जोड़ से अधिक होने के कारण पहले B C * और फिर A के साथ + आता है: A B C * +।",
+    "shortcut_en": "Multiplication has higher precedence than addition: A + (B C *) => A B C * +.",
+    "shortcut_hi": "गुणा की प्राथमिकता जोड़ से अधिक होने के कारण पहले B C * और फिर A के साथ + आता है: A B C * +।",
+    "formula_text": "A + (B*C) -> A B C * +",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — DBMS & SQL",
+    "topic_name": "SQL Data Definition",
+    "difficulty": "easy",
+    "question_en": "Which SQL command removes a table completely along with its schema definition and stored rows from the database?",
+    "question_hi": "कौन-सा SQL कमांड डेटाबेस से तालिका की संरचना (Schema) और उसकी सभी पंक्तियों को स्थायी रूप से हटा देता है?",
+    "options_en": [
+      "DELETE FROM",
+      "TRUNCATE TABLE",
+      "REMOVE TABLE",
+      "DROP TABLE"
+    ],
+    "options_hi": [
+      "DELETE FROM",
+      "TRUNCATE TABLE",
+      "REMOVE TABLE",
+      "DROP TABLE"
+    ],
+    "correct_option": 3,
+    "explanation_en": "DROP TABLE deletes structure + data; TRUNCATE removes all rows while keeping the empty table; DELETE removes selected rows (DML).",
+    "explanation_hi": "DROP TABLE पूरी तालिका व संरचना हटा देता है; TRUNCATE केवल सभी पंक्तियाँ हटाता है।",
+    "shortcut_en": "DROP TABLE deletes structure + data; TRUNCATE removes all rows while keeping the empty table; DELETE removes selected rows (DML).",
+    "shortcut_hi": "DROP TABLE पूरी तालिका व संरचना हटा देता है; TRUNCATE केवल सभी पंक्तियाँ हटाता है।",
+    "formula_text": "DROP = structure+data | TRUNCATE = all rows | DELETE = filtered rows",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — DBMS & SQL",
+    "topic_name": "SQL Aggregate Functions",
+    "difficulty": "easy",
+    "question_en": "Which SQL aggregate clause groups rows sharing identical column values so functions like COUNT() or AVG() apply per group?",
+    "question_hi": "कौन-सा SQL क्लॉज़ समान स्तंभ मान वाली पंक्तियों को समूहित करता है ताकि COUNT() या AVG() प्रति समूह लागू हो सके?",
+    "options_en": [
+      "ORDER BY",
+      "GROUP BY",
+      "WHERE",
+      "DISTINCT"
+    ],
+    "options_hi": [
+      "ORDER BY",
+      "GROUP BY",
+      "WHERE",
+      "DISTINCT"
+    ],
+    "correct_option": 1,
+    "explanation_en": "GROUP BY collapses identical key values into summary groups; HAVING filters groups while WHERE filters individual rows before grouping.",
+    "explanation_hi": "GROUP BY समान मान वाली पंक्तियों के समूह बनाता है; समूहों को फ़िल्टर करने हेतु HAVING क्लॉज़ प्रयुक्त होता है।",
+    "shortcut_en": "GROUP BY collapses identical key values into summary groups; HAVING filters groups while WHERE filters individual rows before grouping.",
+    "shortcut_hi": "GROUP BY समान मान वाली पंक्तियों के समूह बनाता है; समूहों को फ़िल्टर करने हेतु HAVING क्लॉज़ प्रयुक्त होता है।",
+    "formula_text": "WHERE (rows) -> GROUP BY -> HAVING (groups) -> ORDER BY",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — DBMS & SQL",
+    "topic_name": "ER Model Attributes",
+    "difficulty": "easy",
+    "question_en": "In an Entity-Relationship (ER) diagram, how is a Multivalued Attribute (such as multiple phone numbers of a student) depicted?",
+    "question_hi": "एंटिटी-रिलेशनशिप (ER) आरेख में एक बहु-मान गुण (Multivalued Attribute, जैसे छात्र के कई फोन नंबर) को कैसे दर्शाया जाता है?",
+    "options_en": [
+      "Dashed oval",
+      "Rectangle",
+      "Double oval (double ellipse)",
+      "Diamond"
+    ],
+    "options_hi": [
+      "डैश्ड अंडाकार",
+      "आयत",
+      "दोहरा अंडाकार (Double oval)",
+      "समचतुर्भुज (Diamond)"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Double ellipse = multivalued; Dashed ellipse = derived; Underlined oval = key attribute; Diamond = relationship.",
+    "explanation_hi": "ER आरेख में दोहरा अंडाकार बहु-मान गुण, डैश्ड अंडाकार व्युत्पन्न गुण और रेखांकित अंडाकार कुंजी गुण दर्शाता है।",
+    "shortcut_en": "Double ellipse = multivalued; Dashed ellipse = derived; Underlined oval = key attribute; Diamond = relationship.",
+    "shortcut_hi": "ER आरेख में दोहरा अंडाकार बहु-मान गुण, डैश्ड अंडाकार व्युत्पन्न गुण और रेखांकित अंडाकार कुंजी गुण दर्शाता है।",
+    "formula_text": "Double oval=Multivalued | Dashed=Derived | Underlined=Key",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — DBMS & SQL",
+    "topic_name": "Primary Key Constraint",
+    "difficulty": "easy",
+    "question_en": "Which two properties must a relational Primary Key strictly satisfy?",
+    "question_hi": "एक रिलेशनल प्राइमरी की (Primary Key) को किन दो नियमों का अनिवार्यतः पालन करना चाहिए?",
+    "options_en": [
+      "Unique (no duplicates) and NOT NULL",
+      "Unique and can contain one NULL",
+      "Non-unique and auto-incremented",
+      "Always numeric only"
+    ],
+    "options_hi": [
+      "अद्वितीय (कोई डुप्लिकेट नहीं) और NOT NULL",
+      "अद्वितीय पर एक NULL संभव",
+      "गैर-अद्वितीय",
+      "केवल संख्यात्मक"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Primary key values uniquely identify every tuple and cannot ever be NULL (Entity Integrity).",
+    "explanation_hi": "प्राइमरी की प्रत्येक पंक्ति की विशिष्ट पहचान करती है, अतः यह अद्वितीय और शून्य-रहित (NOT NULL) होनी चाहिए।",
+    "shortcut_en": "Primary key values uniquely identify every tuple and cannot ever be NULL (Entity Integrity).",
+    "shortcut_hi": "प्राइमरी की प्रत्येक पंक्ति की विशिष्ट पहचान करती है, अतः यह अद्वितीय और शून्य-रहित (NOT NULL) होनी चाहिए।",
+    "formula_text": "Primary Key = UNIQUE + NOT NULL",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — DBMS & SQL",
+    "topic_name": "First Normal Form",
+    "difficulty": "easy",
+    "question_en": "What is the core requirement for a database table to satisfy First Normal Form (1NF)?",
+    "question_hi": "किसी डेटाबेस तालिका के प्रथम सामान्य रूप (1NF) में होने की मुख्य शर्त क्या है?",
+    "options_en": [
+      "No partial functional dependencies exist",
+      "No transitive dependencies exist",
+      "Every attribute value must be atomic (single-valued, no repeating groups)",
+      "Every determinant is a superkey"
+    ],
+    "options_hi": [
+      "कोई आंशिक निर्भरता नहीं",
+      "कोई संक्रामक निर्भरता नहीं",
+      "प्रत्येक गुण का मान परमाणु (Atomic / एकल मान) होना चाहिए, कोई दोहराए जाने वाले समूह नहीं",
+      "प्रत्येक निर्धारक सुपरकी"
+    ],
+    "correct_option": 2,
+    "explanation_en": "1NF disallows multi-valued cells and nested tables; 2NF eliminates partial dependencies; 3NF eliminates transitive dependencies.",
+    "explanation_hi": "1NF में प्रत्येक सेल में केवल एक परमाणु मान होना आवश्यक है; आंशिक निर्भरता 2NF और संक्रामक निर्भरता 3NF में हटती है।",
+    "shortcut_en": "1NF disallows multi-valued cells and nested tables; 2NF eliminates partial dependencies; 3NF eliminates transitive dependencies.",
+    "shortcut_hi": "1NF में प्रत्येक सेल में केवल एक परमाणु मान होना आवश्यक है; आंशिक निर्भरता 2NF और संक्रामक निर्भरता 3NF में हटती है।",
+    "formula_text": "1NF=Atomic | 2NF=No Partial | 3NF=No Transitive",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Operating Systems",
+    "topic_name": "Process States",
+    "difficulty": "easy",
+    "question_en": "When a Running process requests a slow disk I/O read, which state does the OS kernel immediately transition it to?",
+    "question_hi": "जब कोई Running प्रक्रिया धीमे डिस्क I/O रीड का अनुरोध करती है, तो OS कर्नेल उसे तुरंत किस अवस्था में भेजता है?",
+    "options_en": [
+      "Ready state",
+      "Terminated state",
+      "Waiting / Blocked state",
+      "New state"
+    ],
+    "options_hi": [
+      "रेडी (Ready) अवस्था",
+      "टर्मिनेटेड अवस्था",
+      "प्रतीक्षा / अवरुद्ध (Waiting / Blocked) अवस्था",
+      "न्यू अवस्था"
+    ],
+    "correct_option": 2,
+    "explanation_en": "While waiting for I/O completion, the process cannot use the CPU, so it moves to Blocked/Waiting; once I/O finishes, an interrupt moves it to Ready.",
+    "explanation_hi": "I/O पूर्ण होने की प्रतीक्षा में प्रक्रिया Blocked/Waiting अवस्था में जाती है और I/O समाप्त होने पर Ready कतार में लौटती है।",
+    "shortcut_en": "While waiting for I/O completion, the process cannot use the CPU, so it moves to Blocked/Waiting; once I/O finishes, an interrupt moves it t",
+    "shortcut_hi": "I/O पूर्ण होने की प्रतीक्षा में प्रक्रिया Blocked/Waiting अवस्था में जाती है और I/O समाप्त होने पर Ready कतार में लौटती है।",
+    "formula_text": "Running -> Blocked (on I/O) -> Ready (on I/O complete)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Operating Systems",
+    "topic_name": "Context Switching",
+    "difficulty": "easy",
+    "question_en": "Where does an Operating System save the register contents, Program Counter, and state of a paused process during a Context Switch?",
+    "question_hi": "कॉन्टेक्स्ट स्विच के दौरान ऑपरेटिंग सिस्टम रुकी हुई प्रक्रिया के रजिस्टर मान, प्रोग्राम काउंटर और अवस्था को कहाँ सुरक्षित रखता है?",
+    "options_en": [
+      "Process Control Block (PCB)",
+      "Translation Lookaside Buffer (TLB)",
+      "Master Boot Record (MBR)",
+      "File Allocation Table (FAT)"
+    ],
+    "options_hi": [
+      "प्रोसेस कंट्रोल ब्लॉक (PCB)",
+      "TLB",
+      "MBR",
+      "FAT"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Each process has a kernel PCB structure holding PID, PC, CPU registers, scheduling priority, and memory pointers.",
+    "explanation_hi": "प्रत्येक प्रक्रिया का कर्नेल में एक PCB होता है जो उसकी अवस्था, प्रोग्राम काउंटर व रजिस्टरों को सहेजता है।",
+    "shortcut_en": "Each process has a kernel PCB structure holding PID, PC, CPU registers, scheduling priority, and memory pointers.",
+    "shortcut_hi": "प्रत्येक प्रक्रिया का कर्नेल में एक PCB होता है जो उसकी अवस्था, प्रोग्राम काउंटर व रजिस्टरों को सहेजता है।",
+    "formula_text": "Context Switch saves/restores PCB",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Operating Systems",
+    "topic_name": "Unix/Linux Permissions",
+    "difficulty": "easy",
+    "question_en": "In Linux, what numeric octal permission mode does chmod 754 filename grant respectively to Owner, Group, and Others?",
+    "question_hi": "लिनक्स में chmod 754 filename क्रमशः Owner, Group और Others को कौन-सी अनुमतियाँ देता है?",
+    "options_en": [
+      "Owner: rw- (6), Group: rwx (7), Others: r-- (4)",
+      "Owner: rwx (7), Group: r-x (5), Others: r-- (4)",
+      "Owner: rwx (7), Group: r-- (4), Others: --x (1)",
+      "Owner: r-x (5), Group: rwx (7), Others: r-- (4)"
+    ],
+    "options_hi": [
+      "Owner: rw-, Group: rwx",
+      "Owner: rwx (7), Group: r-x (5), Others: r-- (4)",
+      "Owner: rwx, Group: r--",
+      "Owner: r-x, Group: rwx"
+    ],
+    "correct_option": 1,
+    "explanation_en": "r=4, w=2, x=1: 7 = 4+2+1 (rwx), 5 = 4+1 (r-x), 4 = 4 (r--).",
+    "explanation_hi": "r=4, w=2, x=1 होता है: अतः 7 = rwx, 5 = r-x, तथा 4 = r--।",
+    "shortcut_en": "r=4, w=2, x=1: 7 = 4+2+1 (rwx), 5 = 4+1 (r-x), 4 = 4 (r--).",
+    "shortcut_hi": "r=4, w=2, x=1 होता है: अतः 7 = rwx, 5 = r-x, तथा 4 = r--।",
+    "formula_text": "r=4, w=2, x=1 -> 754 = rwxr-xr--",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "Sparse Matrix Storage",
+    "difficulty": "easy",
+    "question_en": "What makes a matrix qualify as a Sparse Matrix in Data Structures?",
+    "question_hi": "डेटा संरचनाओं में किसी आव्यूह (Matrix) को स्पार्स मैट्रिक्स (Sparse Matrix) कब माना जाता है?",
+    "options_en": [
+      "All diagonal elements are zero",
+      "It has equal rows and columns",
+      "Its determinant equals 1",
+      "Majority of its elements are zero"
+    ],
+    "options_hi": [
+      "केवल विकर्ण शून्य हो",
+      "पंक्ति व स्तंभ बराबर हों",
+      "सारणिक 1 हो",
+      "इसके अधिकांश तत्व शून्य (Zero) होते हैं"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Sparse matrices store only non-zero entries (triplet <row, col, val> or CSR/CSC) to save vast amounts of memory and time.",
+    "explanation_hi": "जिस आव्यूह में अधिकांश तत्व शून्य हों, उसे स्पार्स मैट्रिक्स कहते हैं और मेमोरी बचाने हेतु केवल अशून्य तत्व संग्रहीत किए जाते हैं।",
+    "shortcut_en": "Sparse matrices store only non-zero entries (triplet <row, col, val> or CSR/CSC) to save vast amounts of memory and time.",
+    "shortcut_hi": "जिस आव्यूह में अधिकांश तत्व शून्य हों, उसे स्पार्स मैट्रिक्स कहते हैं और मेमोरी बचाने हेतु केवल अशून्य तत्व संग्रहीत किए जाते हैं।",
+    "formula_text": "Sparse Matrix = Mostly zeros -> Triplet/CSR storage",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — DBMS & SQL",
+    "topic_name": "SQL Pattern Matching",
+    "difficulty": "easy",
+    "question_en": "In SQL LIKE wildcard matching, what do % and _ represent respectively?",
+    "question_hi": "SQL LIKE वाइल्डकार्ड मिलान में % और _ क्रमशः क्या दर्शाते हैं?",
+    "options_en": [
+      "% matches one character; _ matches zero or more",
+      "Both match strictly one digit",
+      "% matches zero or more characters; _ matches exactly one character",
+      "% matches numbers only; _ matches letters only"
+    ],
+    "options_hi": [
+      "% एक अक्षर; _ अनेक",
+      "दोनों एक अंक",
+      "% शून्य या अधिक अक्षरों का मिलान करता है; _ ठीक एक अक्षर का मिलान करता है",
+      "% केवल संख्या; _ अक्षर"
+    ],
+    "correct_option": 2,
+    "explanation_en": "For example, LIKE \"A_%\" matches any string starting with A of length at least 2.",
+    "explanation_hi": "SQL में % कितनी भी लंबाई (0 सहित) से और _ ठीक 1 वर्ण से मिलान करता है।",
+    "shortcut_en": "For example, LIKE \"A_%\" matches any string starting with A of length at least 2.",
+    "shortcut_hi": "SQL में % कितनी भी लंबाई (0 सहित) से और _ ठीक 1 वर्ण से मिलान करता है।",
+    "formula_text": "SQL LIKE: % = 0+ chars | _ = exactly 1 char",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "Postfix Evaluation with Stack",
+    "difficulty": "moderate",
+    "question_en": "Evaluate the Postfix expression 5 3 + 6 2 - * 4 / using standard left-to-right stack evaluation.",
+    "question_hi": "स्टैक का उपयोग करके पोस्टफिक्स व्यंजक 5 3 + 6 2 - * 4 / का मान ज्ञात कीजिए:",
+    "options_en": [
+      "16",
+      "8",
+      "4",
+      "12"
+    ],
+    "options_hi": [
+      "16",
+      "8",
+      "4",
+      "12"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Step-by-step: (5 + 3) = 8; (6 - 2) = 4; 8 * 4 = 32; 32 / 4 = 8.",
+    "explanation_hi": "चरणबद्ध गणना: (5 + 3) = 8; (6 - 2) = 4; 8 * 4 = 32; 32 / 4 = 8।",
+    "shortcut_en": "Step-by-step: (5 + 3) = 8; (6 - 2) = 4; 8 * 4 = 32; 32 / 4 = 8.",
+    "shortcut_hi": "चरणबद्ध गणना: (5 + 3) = 8; (6 - 2) = 4; 8 * 4 = 32; 32 / 4 = 8।",
+    "formula_text": "Push operands, pop two on operator",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "Linked List Complexity",
+    "difficulty": "moderate",
+    "question_en": "In a Singly Linked List where only a head pointer is maintained (no tail pointer), what are the worst-case time complexities to insert at the beginning vs insert at the end of a list of n nodes?",
+    "question_hi": "यदि किसी सिंगली लिंक्ड लिस्ट में केवल head पॉइंटर है (tail पॉइंटर नहीं), तो n नोड्स वाली लिस्ट के प्रारंभ में बनाम अंत में नया नोड जोड़ने की सबसे खराब समय जटिलता क्रमशः क्या है?",
+    "options_en": [
+      "O(n) at beginning and O(1) at end",
+      "O(1) for both",
+      "O(n) for both",
+      "O(1) at beginning and O(n) at end"
+    ],
+    "options_hi": [
+      "प्रारंभ में O(n) व अंत में O(1)",
+      "दोनों में O(1)",
+      "दोनों में O(n)",
+      "प्रारंभ में O(1) और अंत में O(n)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Inserting at head only adjusts 2 pointers in O(1); inserting at the tail without a tail pointer requires traversing all n nodes in O(n).",
+    "explanation_hi": "head पर जोड़ने में O(1) समय लगता है, जबकि बिना tail पॉइंटर के अंत तक पहुँचने में O(n) समय लगता है।",
+    "shortcut_en": "Inserting at head only adjusts 2 pointers in O(1); inserting at the tail without a tail pointer requires traversing all n nodes in O(n).",
+    "shortcut_hi": "head पर जोड़ने में O(1) समय लगता है, जबकि बिना tail पॉइंटर के अंत तक पहुँचने में O(n) समय लगता है।",
+    "formula_text": "SLL (head only): InsertFront O(1), InsertEnd O(n)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "Binary Tree Traversals",
+    "difficulty": "moderate",
+    "question_en": "Given Preorder traversal [A, B, D, E, C, F] and Inorder traversal [D, B, E, A, F, C] of a binary tree, what is its Postorder traversal?",
+    "question_hi": "किसी बाइनरी ट्री का प्रीऑर्डर [A, B, D, E, C, F] और इनऑर्डर [D, B, E, A, F, C] है। इसका पोस्टऑर्डर ट्रैवर्सल क्या होगा?",
+    "options_en": [
+      "D, E, B, F, C, A",
+      "D, B, E, F, C, A",
+      "D, E, B, C, F, A",
+      "F, C, D, E, B, A"
+    ],
+    "options_hi": [
+      "D, E, B, F, C, A",
+      "D, B, E, F, C, A",
+      "D, E, B, C, F, A",
+      "F, C, D, E, B, A"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Root is A. Left inorder [D, B, E] with root B gives postorder [D, E, B]. Right inorder [F, C] with root C gives [F, C]. Combining Left-Right-Root yields D, E, B, F, C, A.",
+    "explanation_hi": "रूट A है। बाएँ उप-ट्री [D,B,E] से D, E, B और दाएँ [F,C] से F, C मिलता है, अतः पोस्टऑर्डर D, E, B, F, C, A होगा।",
+    "shortcut_en": "Root is A. Left inorder [D, B, E] with root B gives postorder [D, E, B]. Right inorder [F, C] with root C gives [F, C]. Combining Left-Right",
+    "shortcut_hi": "रूट A है। बाएँ उप-ट्री [D,B,E] से D, E, B और दाएँ [F,C] से F, C मिलता है, अतः पोस्टऑर्डर D, E, B, F, C, A होगा।",
+    "formula_text": "Reconstruct from Root (Preorder[0]) splitting Inorder",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "Leaf Nodes in Full Binary Tree",
+    "difficulty": "moderate",
+    "question_en": "In a strictly binary tree (every internal node has exactly 2 children) with 15 leaf nodes, how many internal nodes (and total nodes) are there?",
+    "question_hi": "15 पत्ती नोड्स (Leaf nodes) वाले एक सख्त बाइनरी ट्री (जिसमें प्रत्येक आंतरिक नोड के ठीक 2 चाइल्ड हों) में कितने आंतरिक नोड (और कुल नोड) होंगे?",
+    "options_en": [
+      "15 internal nodes (30 total nodes)",
+      "14 internal nodes (29 total nodes)",
+      "16 internal nodes (31 total nodes)",
+      "7 internal nodes (22 total nodes)"
+    ],
+    "options_hi": [
+      "15 आंतरिक (कुल 30)",
+      "14 आंतरिक नोड (कुल 29 नोड)",
+      "16 आंतरिक (कुल 31)",
+      "7 आंतरिक (कुल 22)"
+    ],
+    "correct_option": 1,
+    "explanation_en": "For a strictly binary tree, L = I + 1 => I = L - 1 = 15 - 1 = 14 internal nodes. Total = 15 + 14 = 29 nodes.",
+    "explanation_hi": "सख्त बाइनरी ट्री में पत्तियाँ L = I + 1 होती हैं, अतः आंतरिक नोड I = 15 - 1 = 14 और कुल नोड = 29 होंगे।",
+    "shortcut_en": "For a strictly binary tree, L = I + 1 => I = L - 1 = 15 - 1 = 14 internal nodes. Total = 15 + 14 = 29 nodes.",
+    "shortcut_hi": "सख्त बाइनरी ट्री में पत्तियाँ L = I + 1 होती हैं, अतः आंतरिक नोड I = 15 - 1 = 14 और कुल नोड = 29 होंगे।",
+    "formula_text": "Strictly Binary Tree: Leaves = Internal + 1",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "Sorting Best Cases & Adaptivity",
+    "difficulty": "moderate",
+    "question_en": "Which classic O(n^2) sorting algorithm runs in O(n) linear time when the input array is already sorted?",
+    "question_hi": "कौन-सी क्लासिक O(n^2) सॉर्टिंग एल्गोरिदम पहले से क्रमबद्ध (Already sorted) सारणी पर O(n) रैखिक समय में चलती है?",
+    "options_en": [
+      "Selection Sort",
+      "Heap Sort",
+      "Standard Merge Sort",
+      "Insertion Sort"
+    ],
+    "options_hi": [
+      "सिलेक्शन सॉर्ट",
+      "हीप सॉर्ट",
+      "मानक मर्ज सॉर्ट",
+      "इंसर्शन सॉर्ट (Insertion Sort)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Insertion Sort makes only 1 comparison and 0 shifts per element on sorted input (adaptive), whereas Selection Sort always takes Theta(n^2).",
+    "explanation_hi": "इंसर्शन सॉर्ट क्रमबद्ध डेटा पर प्रति तत्व केवल 1 तुलना कर O(n) समय लेता है; सिलेक्शन सॉर्ट सदैव Theta(n^2) लेता है।",
+    "shortcut_en": "Insertion Sort makes only 1 comparison and 0 shifts per element on sorted input (adaptive), whereas Selection Sort always takes Theta(n^2).",
+    "shortcut_hi": "इंसर्शन सॉर्ट क्रमबद्ध डेटा पर प्रति तत्व केवल 1 तुलना कर O(n) समय लेता है; सिलेक्शन सॉर्ट सदैव Theta(n^2) लेता है।",
+    "formula_text": "Best case O(n): Insertion Sort (and flagged Bubble Sort)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "Minimum Spanning Tree (MST)",
+    "difficulty": "moderate",
+    "question_en": "A connected undirected weighted graph has 10 vertices and 22 edges. How many edges will EVERY Minimum Spanning Tree (MST) of this graph contain?",
+    "question_hi": "10 शीर्षों और 22 कोरों वाले एक संबद्ध भारित ग्राफ के प्रत्येक न्यूनतम स्पैनिंग ट्री (MST) में कितनी कोरें होंगी?",
+    "options_en": [
+      "9 edges",
+      "10 edges",
+      "12 edges",
+      "21 edges"
+    ],
+    "options_hi": [
+      "9 कोरें",
+      "10 कोरें",
+      "12 कोरें",
+      "21 कोरें"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Every spanning tree of a connected graph with V vertices contains exactly V - 1 = 10 - 1 = 9 edges.",
+    "explanation_hi": "V शीर्षों वाले संबद्ध ग्राफ के किसी भी स्पैनिंग ट्री में ठीक V - 1 = 9 कोरें होती हैं।",
+    "shortcut_en": "Every spanning tree of a connected graph with V vertices contains exactly V - 1 = 10 - 1 = 9 edges.",
+    "shortcut_hi": "V शीर्षों वाले संबद्ध ग्राफ के किसी भी स्पैनिंग ट्री में ठीक V - 1 = 9 कोरें होती हैं।",
+    "formula_text": "Spanning Tree Edges = V - 1",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "Graph Representation Space",
+    "difficulty": "moderate",
+    "question_en": "For a very sparse graph with V = 10,000 vertices and E = 25,000 edges, which representation uses asymptotically less memory: Adjacency Matrix or Adjacency List?",
+    "question_hi": "V = 10,000 शीर्षों और E = 25,000 कोरों वाले एक अत्यंत विरल (Sparse) ग्राफ के लिए कौन-सा निरूपण कम मेमोरी लेता है?",
+    "options_en": [
+      "Adjacency Matrix (O(V)) uses less space",
+      "Adjacency List (O(V + E)) uses far less space than Adjacency Matrix (O(V^2))",
+      "Both use identical Theta(V * E) memory",
+      "Adjacency Matrix uses O(log V) memory"
+    ],
+    "options_hi": [
+      "मैट्रिक्स कम लेती है",
+      "एडजेसेंसी लिस्ट O(V + E), एडजेसेंसी मैट्रिक्स O(V^2) से बहुत कम मेमोरी लेती है",
+      "दोनों समान Theta(V*E)",
+      "मैट्रिक्स O(log V)"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Matrix stores V^2 = 10^8 entries regardless of E, whereas Adjacency List stores only V + 2E ~ 60,000 entries.",
+    "explanation_hi": "मैट्रिक्स में 10^8 स्थान लगते हैं जबकि लिस्ट केवल O(V + E) स्थान लेती है।",
+    "shortcut_en": "Matrix stores V^2 = 10^8 entries regardless of E, whereas Adjacency List stores only V + 2E ~ 60,000 entries.",
+    "shortcut_hi": "मैट्रिक्स में 10^8 स्थान लगते हैं जबकि लिस्ट केवल O(V + E) स्थान लेती है।",
+    "formula_text": "Sparse graph -> Adjacency List O(V+E) << Matrix O(V^2)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "AVL Tree Balance Factor",
+    "difficulty": "moderate",
+    "question_en": "In an AVL height-balanced BST, what are the ONLY valid values for the Balance Factor (height(left) - height(right)) of every node?",
+    "question_hi": "एक ऊँचाई-संतुलित AVL ट्री में प्रत्येक नोड के बैलेंस फैक्टर (बायाँ ऊँचाई - दायाँ ऊँचाई) के केवल कौन-से मान वैध होते हैं?",
+    "options_en": [
+      "{0, 1}",
+      "{-2, -1, 0, 1, 2}",
+      "{-1, 0, +1}",
+      "{0} only"
+    ],
+    "options_hi": [
+      "{0, 1}",
+      "{-2, -1, 0, 1, 2}",
+      "{-1, 0, +1}",
+      "केवल {0}"
+    ],
+    "correct_option": 2,
+    "explanation_en": "If any node balance factor hits +2 or -2 after insertion/deletion, LL/RR/LR/RL rotations restore {-1, 0, +1}.",
+    "explanation_hi": "AVL ट्री में बैलेंस फैक्टर सदैव -1, 0 या +1 रहता है; इससे बाहर जाने पर रोटेशन किया जाता है।",
+    "shortcut_en": "If any node balance factor hits +2 or -2 after insertion/deletion, LL/RR/LR/RL rotations restore {-1, 0, +1}.",
+    "shortcut_hi": "AVL ट्री में बैलेंस फैक्टर सदैव -1, 0 या +1 रहता है; इससे बाहर जाने पर रोटेशन किया जाता है।",
+    "formula_text": "AVL Balance Factor in {-1, 0, +1}",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — DBMS & SQL",
+    "topic_name": "SQL Joins Comparison",
+    "difficulty": "moderate",
+    "question_en": "Given Table A(5 rows) and Table B(4 rows), what does A LEFT OUTER JOIN B guarantee compared to A INNER JOIN B?",
+    "question_hi": "तालिका A (5 पंक्तियाँ) और B (4 पंक्तियाँ) के लिए, A INNER JOIN B की तुलना में A LEFT OUTER JOIN B क्या सुनिश्चित करता है?",
+    "options_en": [
+      "Only matching rows from A and B are returned",
+      "Cartesian product of 20 rows is always returned",
+      "Unmatched rows of Table B are preserved with NULLs for A",
+      "All rows from Table A are preserved even if there is no matching row in B (with NULLs for B columns)"
+    ],
+    "options_hi": [
+      "केवल मेल खाती पंक्तियाँ",
+      "सदैव 20 पंक्तियाँ",
+      "B की अनमेल पंक्तियाँ",
+      "तालिका A की सभी पंक्तियाँ सुरक्षित रहती हैं चाहे B में कोई मेल न हो (B स्तंभों के लिए NULL आता है)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "LEFT JOIN returns all inner-join matches plus unmatched left-table rows padded with NULLs on the right.",
+    "explanation_hi": "LEFT JOIN में बाईं तालिका की सभी पंक्तियाँ आती हैं; दाईं तालिका में मेल न होने पर NULL रखा जाता है।",
+    "shortcut_en": "LEFT JOIN returns all inner-join matches plus unmatched left-table rows padded with NULLs on the right.",
+    "shortcut_hi": "LEFT JOIN में बाईं तालिका की सभी पंक्तियाँ आती हैं; दाईं तालिका में मेल न होने पर NULL रखा जाता है।",
+    "formula_text": "LEFT JOIN keeps all rows of left table",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — DBMS & SQL",
+    "topic_name": "Candidate Key & Superkey Count",
+    "difficulty": "moderate",
+    "question_en": "A relation R(A, B, C, D) has ONLY one candidate key {A}. How many total superkeys does R possess?",
+    "question_hi": "एक रिलेशन R(A, B, C, D) की केवल एक कैंडिडेट की {A} है। R में कुल कितनी सुपरकी (Superkeys) होंगी?",
+    "options_en": [
+      "4 superkeys",
+      "8 superkeys",
+      "16 superkeys",
+      "7 superkeys"
+    ],
+    "options_hi": [
+      "4 सुपरकी",
+      "8 सुपरकी",
+      "16 सुपरकी",
+      "7 सुपरकी"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Every superkey must contain A, while the remaining 3 attributes (B, C, D) can each be included or excluded: 2^3 = 8 superkeys.",
+    "explanation_hi": "प्रत्येक सुपरकी में A होना अनिवार्य है और शेष 3 गुणों (B, C, D) के चुनने के 2^3 = 8 तरीके हैं।",
+    "shortcut_en": "Every superkey must contain A, while the remaining 3 attributes (B, C, D) can each be included or excluded: 2^3 = 8 superkeys.",
+    "shortcut_hi": "प्रत्येक सुपरकी में A होना अनिवार्य है और शेष 3 गुणों (B, C, D) के चुनने के 2^3 = 8 तरीके हैं।",
+    "formula_text": "1 CK of size k in n attrs => 2^(n - k) superkeys",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — DBMS & SQL",
+    "topic_name": "SQL Second Highest Salary",
+    "difficulty": "moderate",
+    "question_en": "Which SQL query reliably finds the second highest distinct salary from an Employee(id, salary) table?",
+    "question_hi": "Employee(id, salary) तालिका से दूसरी सबसे अधिक विशिष्ट (Second highest distinct) सैलरी ज्ञात करने के लिए कौन-सी SQL क्वेरी सही है?",
+    "options_en": [
+      "SELECT MAX(salary) FROM Employee WHERE salary < (SELECT MAX(salary) FROM Employee);",
+      "SELECT TOP 2 salary FROM Employee;",
+      "SELECT MIN(salary) FROM Employee GROUP BY salary;",
+      "SELECT MAX(salary) - 1 FROM Employee;"
+    ],
+    "options_hi": [
+      "SELECT MAX(salary) FROM Employee WHERE salary < (SELECT MAX(salary) FROM Employee);",
+      "SELECT TOP 2 salary...",
+      "SELECT MIN(salary)...",
+      "SELECT MAX(salary) - 1..."
+    ],
+    "correct_option": 0,
+    "explanation_en": "Filtering strictly below the overall MAX(salary) and taking MAX() cleanly returns the second highest salary regardless of duplicate max entries.",
+    "explanation_hi": "अधिकतम सैलरी से कम वाली सभी सैलरी में MAX() लेने से डुप्लिकेट अधिकतम सैलरी होने पर भी दूसरी उच्चतम सैलरी सही मिलती है।",
+    "shortcut_en": "Filtering strictly below the overall MAX(salary) and taking MAX() cleanly returns the second highest salary regardless of duplicate max entr",
+    "shortcut_hi": "अधिकतम सैलरी से कम वाली सभी सैलरी में MAX() लेने से डुप्लिकेट अधिकतम सैलरी होने पर भी दूसरी उच्चतम सैलरी सही मिलती है।",
+    "formula_text": "MAX below overall MAX -> exact 2nd highest",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — DBMS & SQL",
+    "topic_name": "Lossless Join Decomposition",
+    "difficulty": "moderate",
+    "question_en": "A relation R is decomposed into R1 and R2. What is the sufficient condition (in terms of Functional Dependencies) for this binary decomposition to be LOSSLESS?",
+    "question_hi": "एक रिलेशन R को R1 और R2 में विभाजित किया गया है। इस द्वि-विभाजन के हानिरहित (Lossless Join) होने की पर्याप्त शर्त क्या है?",
+    "options_en": [
+      "R1 and R2 have zero common attributes",
+      "R1 union R2 has fewer attributes than R",
+      "R1 intersect R2 contains only non-prime attributes",
+      "(R1 intersect R2) is a superkey of either R1 OR R2"
+    ],
+    "options_hi": [
+      "कोई साझा गुण न हो",
+      "कम गुण हों",
+      "केवल नॉन-प्राइम साझा हों",
+      "(R1 ∩ R2) या तो R1 की सुपरकी हो या R2 की सुपरकी हो"
+    ],
+    "correct_option": 3,
+    "explanation_en": "If the common attribute set R1 intersect R2 functionally determines either all of R1 or all of R2, joining R1 and R2 produces zero spurious tuples.",
+    "explanation_hi": "जब साझा गुणों का समुच्चय R1 या R2 में से किसी एक की सुपरकी हो, तो जुड़ने पर कोई अतिरिक्त गलत पंक्ति नहीं बनती (हानिरहित)।",
+    "shortcut_en": "If the common attribute set R1 intersect R2 functionally determines either all of R1 or all of R2, joining R1 and R2 produces zero spurious ",
+    "shortcut_hi": "जब साझा गुणों का समुच्चय R1 या R2 में से किसी एक की सुपरकी हो, तो जुड़ने पर कोई अतिरिक्त गलत पंक्ति नहीं बनती (हानिरहित)।",
+    "formula_text": "Lossless Binary: (R1 ∩ R2)->R1 OR (R1 ∩ R2)->R2",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — DBMS & SQL",
+    "topic_name": "Transaction Dirty Read",
+    "difficulty": "moderate",
+    "question_en": "Which concurrency anomaly occurs when Transaction T2 reads a value written by Transaction T1 that T1 later rolls back (aborts)?",
+    "question_hi": "जब ट्रांजैक्शन T2, ट्रांजैक्शन T1 द्वारा लिखे गए ऐसे मान को पढ़ लेता है जिसे T1 बाद में रोलबैक (रद्द) कर देता है, तो कौन-सी संगामिता विसंगति उत्पन्न होती है?",
+    "options_en": [
+      "Phantom Read",
+      "Lost Update",
+      "Dirty Read (WR Conflict)",
+      "Unrepeatable Read"
+    ],
+    "options_hi": [
+      "फैंटम रीड",
+      "लॉस्ट अपडेट",
+      "डर्टी रीड (Dirty Read)",
+      "अनरिपीटेबल रीड"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Reading uncommitted data that is subsequently aborted is a Dirty Read, prevented by Read Committed isolation or Strict 2PL.",
+    "explanation_hi": "बिना कमिट हुए डेटा को पढ़ना जिसे बाद में रद्द कर दिया जाए, डर्टी रीड कहलाता है।",
+    "shortcut_en": "Reading uncommitted data that is subsequently aborted is a Dirty Read, prevented by Read Committed isolation or Strict 2PL.",
+    "shortcut_hi": "बिना कमिट हुए डेटा को पढ़ना जिसे बाद में रद्द कर दिया जाए, डर्टी रीड कहलाता है।",
+    "formula_text": "Read uncommitted + rollback = Dirty Read",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — DBMS & SQL",
+    "topic_name": "Views & Materialized Views",
+    "difficulty": "moderate",
+    "question_en": "How does a standard SQL View differ from a base Table in RDBMS?",
+    "question_hi": "RDBMS में एक मानक SQL व्यू (View) एक मूल तालिका (Base Table) से किस प्रकार भिन्न होता है?",
+    "options_en": [
+      "A standard view is a virtual table storing only the SELECT query definition, not physical data rows",
+      "A view cannot be queried with SELECT",
+      "A view always duplicates all table bytes on disk",
+      "A view bypasses all user access permissions"
+    ],
+    "options_hi": [
+      "मानक व्यू एक आभासी तालिका है जो भौतिक डेटा के बजाय केवल SELECT क्वेरी परिभाषा संग्रहीत करता है",
+      "इस पर SELECT नहीं चलता",
+      "यह सदैव पूरा डेटा डुप्लिकेट करता है",
+      "यह अनुमतियाँ दरकिनार करता है"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Views compute results dynamically from underlying tables (improving security and logical data independence); Materialized Views cache rows physically.",
+    "explanation_hi": "मानक व्यू डिस्क पर डेटा नहीं रखता बल्कि क्वेरी चलने पर मूल तालिकाओं से परिणाम लाता है; मैटेरियलाइज्ड व्यू डेटा कैश करता है।",
+    "shortcut_en": "Views compute results dynamically from underlying tables (improving security and logical data independence); Materialized Views cache rows p",
+    "shortcut_hi": "मानक व्यू डिस्क पर डेटा नहीं रखता बल्कि क्वेरी चलने पर मूल तालिकाओं से परिणाम लाता है; मैटेरियलाइज्ड व्यू डेटा कैश करता है।",
+    "formula_text": "View = Virtual query | Materialized View = Cached rows",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Operating Systems",
+    "topic_name": "SJF Average Waiting Time",
+    "difficulty": "moderate",
+    "question_en": "Three processes arrive at t = 0 with CPU burst times: P1 = 6 ms, P2 = 2 ms, P3 = 4 ms. Under Non-Preemptive Shortest Job First (SJF), find the Average Waiting Time.",
+    "question_hi": "तीन प्रक्रियाएं t = 0 पर CPU बर्स्ट समय P1 = 6 ms, P2 = 2 ms, P3 = 4 ms के साथ आती हैं। नॉन-प्रीएम्प्टिव SJF शेड्यूलिंग के अंतर्गत औसत प्रतीक्षा समय (Average Waiting Time) ज्ञात करें।",
+    "options_en": [
+      "4.00 ms",
+      "2.67 ms",
+      "3.33 ms",
+      "2.00 ms"
+    ],
+    "options_hi": [
+      "4.00 ms",
+      "2.67 ms",
+      "3.33 ms",
+      "2.00 ms"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Execution order: P2 (0..2, wait=0), P3 (2..6, wait=2), P1 (6..12, wait=6). Total wait = 0 + 2 + 6 = 8 ms. Avg = 8 / 3 = 2.67 ms.",
+    "explanation_hi": "निष्पादन क्रम: P2(0-2, प्रतीक्षा 0), P3(2-6, प्रतीक्षा 2), P1(6-12, प्रतीक्षा 6)। औसत = (0+2+6)/3 = 2.67 ms।",
+    "shortcut_en": "Execution order: P2 (0..2, wait=0), P3 (2..6, wait=2), P1 (6..12, wait=6). Total wait = 0 + 2 + 6 = 8 ms. Avg = 8 / 3 = 2.67 ms.",
+    "shortcut_hi": "निष्पादन क्रम: P2(0-2, प्रतीक्षा 0), P3(2-6, प्रतीक्षा 2), P1(6-12, प्रतीक्षा 6)। औसत = (0+2+6)/3 = 2.67 ms।",
+    "formula_text": "SJF executes shortest burst first: 0 + b_short + ...",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Operating Systems",
+    "topic_name": "Banker Algorithm Safety",
+    "difficulty": "moderate",
+    "question_en": "What is the core purpose of Dijkstra Banker Algorithm in an Operating System?",
+    "question_hi": "ऑपरेटिंग सिस्टम में डायक्स्ट्रा के बैंकर एल्गोरिदम (Banker Algorithm) का मुख्य उद्देश्य क्या है?",
+    "options_en": [
+      "Deadlock Prevention by removing Hold-and-Wait",
+      "Deadlock Avoidance (checking whether granting a resource request leaves a Safe Sequence)",
+      "CPU Load Balancing across multi-core processors",
+      "Disk Head Arm Scheduling"
+    ],
+    "options_hi": [
+      "होल्ड-एंड-वेट हटाकर रोकथाम",
+      "डेडलॉक से बचाव (यह जांचना कि संसाधन आवंटन के बाद भी सिस्टम सुरक्षित अनुक्रम में रहे)",
+      "CPU लोड संतुलन",
+      "डिस्क शेड्यूलिंग"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Banker Algorithm simulates resource allocation against declared Max Needs to verify a safe completion sequence exists before granting requests.",
+    "explanation_hi": "बैंकर एल्गोरिदम संसाधन देने से पहले जांचता है कि सभी प्रक्रियाओं के सुरक्षित पूर्ण होने का क्रम मौजूद है या नहीं (डेडलॉक अवॉइडेंस)।",
+    "shortcut_en": "Banker Algorithm simulates resource allocation against declared Max Needs to verify a safe completion sequence exists before granting reques",
+    "shortcut_hi": "बैंकर एल्गोरिदम संसाधन देने से पहले जांचता है कि सभी प्रक्रियाओं के सुरक्षित पूर्ण होने का क्रम मौजूद है या नहीं (डेडलॉक अवॉइडेंस)।",
+    "formula_text": "Banker Algorithm = Deadlock Avoidance (Safe Sequence)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Operating Systems",
+    "topic_name": "Threads vs Processes",
+    "difficulty": "moderate",
+    "question_en": "Which memory/execution components do threads of the SAME process SHARE, and which does each thread keep PRIVATE?",
+    "question_hi": "एक ही प्रक्रिया के सभी थ्रेड्स (Threads) कौन-से घटक आपस में साझा करते हैं, और प्रत्येक थ्रेड क्या निजी (Private) रखता है?",
+    "options_en": [
+      "Share Stack and Registers; Private: Heap and Code",
+      "Share everything including Stack and PC",
+      "Share nothing at all, just like separate processes",
+      "Share Code, Data/Global, Heap, Open Files; Private: Stack, Registers, Program Counter"
+    ],
+    "options_hi": [
+      "स्टैक व रजिस्टर साझा",
+      "सब कुछ साझा",
+      "कुछ भी साझा नहीं",
+      "साझा: कोड, डेटा, हीप, खुली फाइलें; निजी: स्टैक, रजिस्टर, प्रोग्राम काउंटर"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Because threads share address space (code/data/heap) and only maintain private PC, registers, and stack, thread switching is vastly faster than process switching.",
+    "explanation_hi": "थ्रेड्स कोड, डेटा और हीप साझा करते हैं जबकि प्रत्येक थ्रेड का अपना स्टैक, रजिस्टर व प्रोग्राम काउंटर होता है, जिससे स्विचिंग तेज होती है।",
+    "shortcut_en": "Because threads share address space (code/data/heap) and only maintain private PC, registers, and stack, thread switching is vastly faster t",
+    "shortcut_hi": "थ्रेड्स कोड, डेटा और हीप साझा करते हैं जबकि प्रत्येक थ्रेड का अपना स्टैक, रजिस्टर व प्रोग्राम काउंटर होता है, जिससे स्विचिंग तेज होती है।",
+    "formula_text": "Shared: Code, Data, Heap, Files | Private: Stack, Regs, PC",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Operating Systems",
+    "topic_name": "Thrashing Cause & Fix",
+    "difficulty": "moderate",
+    "question_en": "What is Thrashing in Virtual Memory systems, and what triggers it?",
+    "question_hi": "वर्चुअल मेमोरी सिस्टम में थ्रैशिंग (Thrashing) क्या है और यह किस कारण उत्पन्न होती है?",
+    "options_en": [
+      "Excessive paging (disk swapping) causing CPU utilization to plummet when degree of multiprogramming exceeds available physical frames for active working sets",
+      "CPU executing an infinite arithmetic loop inside L1 cache",
+      "Deadlock between two printers",
+      "Fragmentation inside CPU registers"
+    ],
+    "options_hi": [
+      "सक्रिय वर्किंग सेट्स के लिए पर्याप्त फिजिकल फ्रेम न होने पर अत्यधिक पेजिंग (डिस्क स्वैपिंग), जिससे CPU उपयोग बहुत गिर जाता है",
+      "L1 कैश में अनंत लूप",
+      "प्रिंटर डेडलॉक",
+      "रजिस्टर खंडन"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Processes lacking their Working Set continuously page-fault, keeping the disk busy and CPU idle; fixed via Working Set model or lowering multiprogramming.",
+    "explanation_hi": "जब मल्टीप्रोग्रामिंग बहुत अधिक होने से प्रक्रियाओं को आवश्यक फ्रेम नहीं मिलते, तो सिस्टम निष्पादन के बजाय पेज बदलने में व्यस्त हो जाता है।",
+    "shortcut_en": "Processes lacking their Working Set continuously page-fault, keeping the disk busy and CPU idle; fixed via Working Set model or lowering mul",
+    "shortcut_hi": "जब मल्टीप्रोग्रामिंग बहुत अधिक होने से प्रक्रियाओं को आवश्यक फ्रेम नहीं मिलते, तो सिस्टम निष्पादन के बजाय पेज बदलने में व्यस्त हो जाता है।",
+    "formula_text": "Thrashing = High page-fault rate, low CPU util -> Working Set",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Operating Systems",
+    "topic_name": "Disk Scheduling SCAN vs SSTF",
+    "difficulty": "moderate",
+    "question_en": "Which disk arm scheduling algorithm behaves like an elevator — sweeping continuously from one end of the disk to the other servicing requests along the way before reversing?",
+    "question_hi": "कौन-सी डिस्क शेड्यूलिंग एल्गोरिदम लिफ्ट (Elevator) की तरह कार्य करती है — जो एक सिरे से दूसरे सिरे तक जाते हुए रास्ते के सभी अनुरोध पूरे कर फिर दिशा पलटती है?",
+    "options_en": [
+      "FCFS Disk Scheduling",
+      "SSTF (Shortest Seek Time First)",
+      "SCAN (Elevator) Algorithm",
+      "Round Robin"
+    ],
+    "options_hi": [
+      "FCFS डिस्क शेड्यूलिंग",
+      "SSTF",
+      "SCAN (एलिवेटर) एल्गोरिदम",
+      "राउंड रॉबिन"
+    ],
+    "correct_option": 2,
+    "explanation_en": "SCAN sweeps back and forth preventing starvation that SSTF can cause on distant outer/inner tracks.",
+    "explanation_hi": "SCAN डिस्क आर्म को एक छोर से दूसरे छोर तक ले जाती है और SSTF में होने वाले स्टार्वेशन से बचाती है।",
+    "shortcut_en": "SCAN sweeps back and forth preventing starvation that SSTF can cause on distant outer/inner tracks.",
+    "shortcut_hi": "SCAN डिस्क आर्म को एक छोर से दूसरे छोर तक ले जाती है और SSTF में होने वाले स्टार्वेशन से बचाती है।",
+    "formula_text": "SCAN = Elevator algorithm | C-SCAN wraps to start",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Operating Systems",
+    "topic_name": "Internal vs External Fragmentation",
+    "difficulty": "moderate",
+    "question_en": "How do Paging and Segmentation differ regarding memory fragmentation?",
+    "question_hi": "मेमोरी विखंडन (Fragmentation) के संदर्भ में पेजिंग और सेगमेंटेशन कैसे भिन्न हैं?",
+    "options_en": [
+      "Paging suffers severe External Fragmentation; Segmentation has zero fragmentation",
+      "Paging eliminates External Fragmentation (may have small Internal Fragmentation in last page); Segmentation suffers External Fragmentation",
+      "Both have identical Internal Fragmentation only",
+      "Segmentation uses fixed-size equal frames"
+    ],
+    "options_hi": [
+      "पेजिंग में बाह्य विखंडन होता है",
+      "पेजिंग बाह्य विखंडन समाप्त करती है (अंतिम पेज में हल्का आंतरिक विखंडन संभव); सेगमेंटेशन में बाह्य विखंडन होता है",
+      "दोनों में केवल आंतरिक",
+      "सेगमेंटेशन समान आकार के फ्रेम"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Fixed-size frames make every free frame interchangeable (zero external fragmentation in paging), whereas variable-length segments leave non-contiguous holes.",
+    "explanation_hi": "निश्चित आकार के फ्रेम होने से पेजिंग में बाह्य विखंडन नहीं होता, जबकि चर-लंबाई सेगमेंट के कारण सेगमेंटेशन में बाह्य विखंडन हो सकता है।",
+    "shortcut_en": "Fixed-size frames make every free frame interchangeable (zero external fragmentation in paging), whereas variable-length segments leave non-",
+    "shortcut_hi": "निश्चित आकार के फ्रेम होने से पेजिंग में बाह्य विखंडन नहीं होता, जबकि चर-लंबाई सेगमेंट के कारण सेगमेंटेशन में बाह्य विखंडन हो सकता है।",
+    "formula_text": "Paging: Internal only (last page) | Contiguous/Seg: External",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Operating Systems",
+    "topic_name": "Dining Philosophers Deadlock",
+    "difficulty": "moderate",
+    "question_en": "In the classic Dining Philosophers problem with 5 philosophers and 5 chopsticks, if all 5 pick up their LEFT chopstick simultaneously, what happens and what simple rule prevents deadlock?",
+    "question_hi": "5 दार्शनिकों और 5 चॉपस्टिक की क्लासिक डाइनिंग फिलॉसफर्स समस्या में यदि सभी एक साथ अपनी बाईं चॉपस्टिक उठा लें तो क्या होता है, और किस सरल नियम से डेडलॉक रुकता है?",
+    "options_en": [
+      "Starvation heals automatically in 1 second",
+      "Two philosophers can eat at once",
+      "Deadlock (Circular Wait) occurs; prevented by making 1 philosopher pick right chopstick first (asymmetric order) or limiting table to 4",
+      "Removing Mutual Exclusion solves it without locks"
+    ],
+    "options_hi": [
+      "1 सेकंड में ठीक होता है",
+      "दो एक साथ खा लेते हैं",
+      "डेडलॉक (सर्कुलर वेट) होता है; 1 दार्शनिक को पहले दाईं चॉपस्टिक उठाने देने या अधिकतम 4 को बैठाने से रुकता है",
+      "म्यूचुअल एक्सक्लूजन हटाना"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Breaking symmetry (e.g., odd picks left-first, even picks right-first) destroys Circular Wait completely.",
+    "explanation_hi": "विषम/सम क्रम से चॉपस्टिक उठाने का नियम या अधिकतम N-1 दार्शनिकों की अनुमति सर्कुलर वेट को तोड़कर डेडलॉक रोकती है।",
+    "shortcut_en": "Breaking symmetry (e.g., odd picks left-first, even picks right-first) destroys Circular Wait completely.",
+    "shortcut_hi": "विषम/सम क्रम से चॉपस्टिक उठाने का नियम या अधिकतम N-1 दार्शनिकों की अनुमति सर्कुलर वेट को तोड़कर डेडलॉक रोकती है।",
+    "formula_text": "Break Circular Wait -> Asymmetric pickup or at most N-1 seated",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "Hashing Load Factor",
+    "difficulty": "moderate",
+    "question_en": "A hash table using Separate Chaining has m = 20 buckets and stores n = 100 keys uniformly distributed. What is its Load Factor alpha (average chain length)?",
+    "question_hi": "सेपरेट चेनिंग का उपयोग करने वाली एक हैश तालिका में m = 20 बकेट हैं और n = 100 कुंजियाँ समान रूप से वितरित हैं। इसका लोड फैक्टर alpha (औसत चेन लंबाई) क्या है?",
+    "options_en": [
+      "5.0",
+      "0.2",
+      "20.0",
+      "4.0"
+    ],
+    "options_hi": [
+      "5.0",
+      "0.2",
+      "20.0",
+      "4.0"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Load factor alpha = n / m = 100 / 20 = 5.0 keys per bucket.",
+    "explanation_hi": "लोड फैक्टर alpha = n / m = 100 / 20 = 5.0।",
+    "shortcut_en": "Load factor alpha = n / m = 100 / 20 = 5.0 keys per bucket.",
+    "shortcut_hi": "लोड फैक्टर alpha = n / m = 100 / 20 = 5.0।",
+    "formula_text": "Load Factor alpha = n / m",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "Circular Linked List Advantage",
+    "difficulty": "moderate",
+    "question_en": "What is a primary real-world OS/application advantage of a Circular Linked List over a standard linear Singly Linked List?",
+    "question_hi": "एक मानक रैखिक सिंगली लिंक्ड लिस्ट की तुलना में सर्कुलर लिंक्ड लिस्ट का प्रमुख वास्तविक उपयोग लाभ क्या है?",
+    "options_en": [
+      "It prevents O(n) worst-case search completely",
+      "It halves the memory used by pointers",
+      "It allows O(1) random binary search",
+      "Round-Robin CPU task scheduling and continuous cyclic traversal from any starting node without NULL resets"
+    ],
+    "options_hi": [
+      "यह O(n) खोज रोकती है",
+      "पॉइंटर मेमोरी आधी करती है",
+      "O(1) बाइनरी सर्च देती है",
+      "राउंड-रॉबिन CPU शेड्यूलिंग और बिना NULL रीसेट के किसी भी नोड से निरंतर चक्रीय संचरण"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Since the last node points back to the first node, round-robin schedulers, multiplayer turn queues, and cyclic buffers iterate seamlessly.",
+    "explanation_hi": "अंतिम नोड पुनः प्रथम नोड की ओर इंगित करता है, जिससे राउंड-रॉबिन शेड्यूलिंग और चक्रीय बफर आसानी से चलते हैं।",
+    "shortcut_en": "Since the last node points back to the first node, round-robin schedulers, multiplayer turn queues, and cyclic buffers iterate seamlessly.",
+    "shortcut_hi": "अंतिम नोड पुनः प्रथम नोड की ओर इंगित करता है, जिससे राउंड-रॉबिन शेड्यूलिंग और चक्रीय बफर आसानी से चलते हैं।",
+    "formula_text": "Circular LL -> Round-Robin / Cyclic buffers",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — DBMS & SQL",
+    "topic_name": "Indexing Clustered vs Non-Clustered",
+    "difficulty": "moderate",
+    "question_en": "How many Clustered Indexes can exist on a single relational database table, and why?",
+    "question_hi": "एक रिलेशनल डेटाबेस तालिका पर अधिकतम कितने क्लस्टर्ड इंडेक्स (Clustered Indexes) हो सकते हैं, और क्यों?",
+    "options_en": [
+      "Unlimited, just like non-clustered indexes",
+      "Exactly 2 (one ascending, one descending)",
+      "At most 1, because a clustered index dictates the physical storage order of the table rows on disk",
+      "Zero, unless the table has no primary key"
+    ],
+    "options_hi": [
+      "असीमित",
+      "ठीक 2",
+      "अधिकतम 1, क्योंकि क्लस्टर्ड इंडेक्स डिस्क पर तालिका की पंक्तियों के भौतिक भंडारण क्रम को निर्धारित करता है",
+      "शून्य"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Rows on disk can be physically sorted in only one order, hence 1 clustered index per table (usually the Primary Key), alongside multiple non-clustered B+ tree indexes.",
+    "explanation_hi": "डिस्क पर डेटा पंक्तियाँ भौतिक रूप से केवल एक ही क्रम में क्रमबद्ध हो सकती हैं, अतः प्रति तालिका केवल 1 क्लस्टर्ड इंडेक्स संभव है।",
+    "shortcut_en": "Rows on disk can be physically sorted in only one order, hence 1 clustered index per table (usually the Primary Key), alongside multiple non",
+    "shortcut_hi": "डिस्क पर डेटा पंक्तियाँ भौतिक रूप से केवल एक ही क्रम में क्रमबद्ध हो सकती हैं, अतः प्रति तालिका केवल 1 क्लस्टर्ड इंडेक्स संभव है।",
+    "formula_text": "Clustered Index <= 1 per table | Non-Clustered = Many",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Operating Systems",
+    "topic_name": "Kernel vs User-Level Threads",
+    "difficulty": "moderate",
+    "question_en": "In a pure Many-to-One User-Level Thread (ULT) model, what happens if one thread invokes a blocking system call (e.g., blocking read())?",
+    "question_hi": "शुद्ध Many-to-One यूज़र-लेवल थ्रेड (ULT) मॉडल में यदि एक थ्रेड ब्लॉकिंग सिस्टम कॉल (जैसे read()) करे तो क्या होता है?",
+    "options_en": [
+      "The entire process blocks because the OS kernel sees only one single-threaded process",
+      "Only that thread sleeps while sibling ULTs keep running on other CPU cores",
+      "The kernel spawns an extra CPU core automatically",
+      "A deadlock immediately occurs"
+    ],
+    "options_hi": [
+      "पूरी प्रक्रिया अवरुद्ध (Block) हो जाती है क्योंकि OS कर्नेल को केवल एक ही प्रक्रिया दिखाई देती है",
+      "अन्य थ्रेड चलते रहते हैं",
+      "कर्नेल नया कोर बनाता है",
+      "तुरंत डेडलॉक होता है"
+    ],
+    "correct_option": 0,
+    "explanation_en": "ULTs cannot exploit true SMP multi-core parallelism; modern OSes (Linux/Windows) use One-to-One Kernel-Level Threads.",
+    "explanation_hi": "Many-to-One मॉडल में कर्नेल को थ्रेड्स की जानकारी नहीं होती, अतः एक ब्लॉकिंग कॉल पूरी प्रक्रिया को रोक देता है।",
+    "shortcut_en": "ULTs cannot exploit true SMP multi-core parallelism; modern OSes (Linux/Windows) use One-to-One Kernel-Level Threads.",
+    "shortcut_hi": "Many-to-One मॉडल में कर्नेल को थ्रेड्स की जानकारी नहीं होती, अतः एक ब्लॉकिंग कॉल पूरी प्रक्रिया को रोक देता है।",
+    "formula_text": "Many-to-One ULT: 1 blocks all, no multi-core | 1:1 KLT: true parallel",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "Page Faults FIFO & LRU Trace",
+    "difficulty": "hard",
+    "question_en": "Consider the page reference string: 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5 with 3 physical page frames (initially empty). How many page faults occur under FIFO page replacement?",
+    "question_hi": "3 खाली फिजिकल पेज फ्रेम के साथ संदर्भ अनुक्रम: 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5 पर FIFO पेज रिप्लेसमेंट में कितने पेज फॉल्ट (Page Faults) होंगे?",
+    "options_en": [
+      "10 page faults",
+      "7 page faults",
+      "12 page faults",
+      "9 page faults"
+    ],
+    "options_hi": [
+      "10 पेज फॉल्ट",
+      "7 पेज फॉल्ट",
+      "12 पेज फॉल्ट",
+      "9 पेज फॉल्ट"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Trace 3 frames (FIFO): 1(F)[1], 2(F)[1,2], 3(F)[1,2,3], 4(F)[2,3,4], 1(F)[3,4,1], 2(F)[4,1,2], 5(F)[1,2,5], 1(H), 2(H), 3(F)[2,5,3], 4(F)[5,3,4], 5(H) => 9 faults! (Note: with 4 frames FIFO gives 10 faults — classic Belady Anomaly!).",
+    "explanation_hi": "FIFO ट्रेस (3 फ्रेम): पहले 7 में 7 फॉल्ट [1,2,5], फिर 1 व 2 हिट, 3(F), 4(F), 5(H) => कुल 9 पेज फॉल्ट।",
+    "shortcut_en": "Trace 3 frames (FIFO): 1(F)[1], 2(F)[1,2], 3(F)[1,2,3], 4(F)[2,3,4], 1(F)[3,4,1], 2(F)[4,1,2], 5(F)[1,2,5], 1(H), 2(H), 3(F)[2,5,3], 4(F)[5,",
+    "shortcut_hi": "FIFO ट्रेस (3 फ्रेम): पहले 7 में 7 फॉल्ट [1,2,5], फिर 1 व 2 हिट, 3(F), 4(F), 5(H) => कुल 9 पेज फॉल्ट।",
+    "formula_text": "Simulate FIFO queue of length 3 step by step",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Operating Systems",
+    "topic_name": "LRU Page Faults Comparison",
+    "difficulty": "hard",
+    "question_en": "On the exact same reference string: 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5 with 3 frames (initially empty), how many page faults occur under LRU (Least Recently Used) replacement?",
+    "question_hi": "उसी संदर्भ अनुक्रम 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5 और 3 फ्रेम के लिए LRU (लीस्ट रीसेंटली यूज्ड) विधि में कितने पेज फॉल्ट होंगे?",
+    "options_en": [
+      "9 page faults",
+      "10 page faults",
+      "8 page faults",
+      "11 page faults"
+    ],
+    "options_hi": [
+      "9 पेज फॉल्ट",
+      "10 पेज फॉल्ट",
+      "8 पेज फॉल्ट",
+      "11 पेज फॉल्ट"
+    ],
+    "correct_option": 1,
+    "explanation_en": "LRU with 3 frames hits only on 1 and 2 after 5 (1->F,2->F,3->F,4->F,1->F,2->F,5->F,1->H,2->H,3->F,4->F,5->F), producing 10 faults.",
+    "explanation_hi": "3 फ्रेम पर LRU में केवल पांच के बाद 1 और 2 हिट होते हैं, शेष सभी 10 संदर्भों पर पेज फॉल्ट होता है।",
+    "shortcut_en": "LRU with 3 frames hits only on 1 and 2 after 5 (1->F,2->F,3->F,4->F,1->F,2->F,5->F,1->H,2->H,3->F,4->F,5->F), producing 10 faults.",
+    "shortcut_hi": "3 फ्रेम पर LRU में केवल पांच के बाद 1 और 2 हिट होते हैं, शेष सभी 10 संदर्भों पर पेज फॉल्ट होता है।",
+    "formula_text": "LRU evicts least recently referenced frame",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "QuickSort Partition Trace",
+    "difficulty": "hard",
+    "question_en": "How many comparisons does Binary Search need in the WORST case to conclude that a target key is NOT present in a sorted array of 1,024 elements?",
+    "question_hi": "1,024 तत्वों की एक क्रमबद्ध सारणी में यह निष्कर्ष निकालने के लिए कि कोई कुंजी मौजूद नहीं है, बाइनरी सर्च को सबसे खराब स्थिति में अधिकतम कितनी तुलनाएं करनी होंगी?",
+    "options_en": [
+      "10 comparisons",
+      "512 comparisons",
+      "11 comparisons",
+      "9 comparisons"
+    ],
+    "options_hi": [
+      "10 तुलनाएं",
+      "512 तुलनाएं",
+      "11 तुलनाएं",
+      "9 तुलनाएं"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Worst-case search length = floor(log2(N)) + 1 = floor(log2(1024)) + 1 = 10 + 1 = 11 comparisons.",
+    "explanation_hi": "सबसे खराब स्थिति में तुलनाएं = floor(log2(1024)) + 1 = 10 + 1 = 11।",
+    "shortcut_en": "Worst-case search length = floor(log2(N)) + 1 = floor(log2(1024)) + 1 = 10 + 1 = 11 comparisons.",
+    "shortcut_hi": "सबसे खराब स्थिति में तुलनाएं = floor(log2(1024)) + 1 = 10 + 1 = 11।",
+    "formula_text": "Binary Search worst comparisons = floor(log2 N) + 1",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — DBMS & SQL",
+    "topic_name": "BCNF Decomposition Verification",
+    "difficulty": "hard",
+    "question_en": "Consider relation R(A, B, C) with functional dependencies { A -> B, B -> C } and candidate key {A}. What is the HIGHEST Normal Form satisfied by R?",
+    "question_hi": "रिलेशन R(A, B, C) में कार्यात्मक निर्भरताएं { A -> B, B -> C } और कैंडिडेट की {A} हैं। R किस उच्चतम सामान्य रूप (Highest Normal Form) को संतुष्ट करता है?",
+    "options_en": [
+      "2NF (violates 3NF due to transitive dependency A -> B -> C)",
+      "BCNF",
+      "3NF (not BCNF)",
+      "1NF only (not 2NF)"
+    ],
+    "options_hi": [
+      "2NF (संक्रामक निर्भरता A -> B -> C के कारण 3NF का उल्लंघन करता है)",
+      "BCNF",
+      "3NF",
+      "केवल 1NF"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Since the only candidate key {A} has size 1, no partial dependencies exist (so R is in 2NF). However B -> C has non-superkey B and non-prime C, violating 3NF.",
+    "explanation_hi": "एकल-गुण कुंजी {A} होने से आंशिक निर्भरता नहीं है (अतः 2NF में है), किंतु गैर-प्राइम B -> C होने से यह 3NF में नहीं है।",
+    "shortcut_en": "Since the only candidate key {A} has size 1, no partial dependencies exist (so R is in 2NF). However B -> C has non-superkey B and non-prime",
+    "shortcut_hi": "एकल-गुण कुंजी {A} होने से आंशिक निर्भरता नहीं है (अतः 2NF में है), किंतु गैर-प्राइम B -> C होने से यह 3NF में नहीं है।",
+    "formula_text": "Single-attr CK => 2NF automatically | Non-prime->Non-prime breaks 3NF",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — DBMS & SQL",
+    "topic_name": "Armstrong Axioms Closure",
+    "difficulty": "hard",
+    "question_en": "Given R(A, B, C, D, E) and FDs { A -> BC, CD -> E, B -> D, E -> A }, compute the attribute closure (B)+.",
+    "question_hi": "यदि R(A, B, C, D, E) में FDs { A -> BC, CD -> E, B -> D, E -> A } हैं, तो गुण संवरक (Attribute Closure) (B)+ क्या होगा?",
+    "options_en": [
+      "{A, B, C, D, E}",
+      "{B, C, D}",
+      "{B, D, E}",
+      "{B, D}"
+    ],
+    "options_hi": [
+      "{A, B, C, D, E}",
+      "{B, C, D}",
+      "{B, D, E}",
+      "{B, D}"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Starting from {B}, B -> D yields {B, D}. No FD has LHS subset of {B, D} (CD requires C too), so closure stops at {B, D}.",
+    "explanation_hi": "{B} से B -> D द्वारा {B, D} मिलता है। CD -> E के लिए C आवश्यक है जो उपलब्ध नहीं है, अतः (B)+ = {B, D}।",
+    "shortcut_en": "Starting from {B}, B -> D yields {B, D}. No FD has LHS subset of {B, D} (CD requires C too), so closure stops at {B, D}.",
+    "shortcut_hi": "{B} से B -> D द्वारा {B, D} मिलता है। CD -> E के लिए C आवश्यक है जो उपलब्ध नहीं है, अतः (B)+ = {B, D}।",
+    "formula_text": "Compute X+ iteratively by checking LHS subset of X+",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Operating Systems",
+    "topic_name": "Deadlock Necessary Frames Formula",
+    "difficulty": "hard",
+    "question_en": "A system has 4 identical processes running concurrently, and each process requires up to 3 units of a single resource type R to finish. What is the MINIMUM number of units of R needed to GUARANTEE deadlock freedom?",
+    "question_hi": "एक सिस्टम में 4 समान प्रक्रियाएं एक साथ चल रही हैं और प्रत्येक को पूर्ण होने के लिए संसाधन R की अधिकतम 3 इकाइयाँ चाहिए। डेडलॉक से पूर्णतः मुक्त रहने के लिए R की न्यूनतम कितनी इकाइयाँ आवश्यक हैं?",
+    "options_en": [
+      "9 units",
+      "8 units",
+      "12 units",
+      "4 units"
+    ],
+    "options_hi": [
+      "9 इकाइयाँ",
+      "8 इकाइयाँ",
+      "12 इकाइयाँ",
+      "4 इकाइयाँ"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Worst deadlock allocation gives each process max - 1 = 2 units (4 * 2 = 8), leaving nobody able to finish. Adding 1 more unit guarantees at least one process reaches 3 and finishes: 8 + 1 = 9.",
+    "explanation_hi": "प्रत्येक प्रक्रिया को (3-1)=2 इकाइयाँ देने पर 4*2 = 8 इकाइयों पर डेडलॉक संभव है। 1 अतिरिक्त इकाई देने (8 + 1 = 9) पर कम से कम एक प्रक्रिया अवश्य पूर्ण होगी।",
+    "shortcut_en": "Worst deadlock allocation gives each process max - 1 = 2 units (4 * 2 = 8), leaving nobody able to finish. Adding 1 more unit guarantees at ",
+    "shortcut_hi": "प्रत्येक प्रक्रिया को (3-1)=2 इकाइयाँ देने पर 4*2 = 8 इकाइयों पर डेडलॉक संभव है। 1 अतिरिक्त इकाई देने (8 + 1 = 9) पर कम से कम एक प्रक्रिया अ",
+    "formula_text": "Min Safe Resources = sum(Max_i - 1) + 1",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Operating Systems",
+    "topic_name": "Inode Direct & Indirect Blocks",
+    "difficulty": "hard",
+    "question_en": "A Unix inode has 12 direct block pointers and 1 single-indirect block pointer. If each disk block is 4 KB and each block pointer is 4 bytes, what is the maximum file size addressable using ONLY the direct and single-indirect pointers?",
+    "question_hi": "एक Unix आइनोड (inode) में 12 डायरेक्ट ब्लॉक पॉइंटर और 1 सिंगल-इनडायरेक्ट ब्लॉक पॉइंटर है। यदि ब्लॉक आकार 4 KB और पॉइंटर 4 बाइट है, तो इन पॉइंटर्स से अधिकतम कितना फाइल आकार संबोधित हो सकता है?",
+    "options_en": [
+      "4096 KB (4 MB)",
+      "4144 KB (~4.05 MB)",
+      "512 KB",
+      "48 KB"
+    ],
+    "options_hi": [
+      "4096 KB (4 MB)",
+      "4144 KB (~4.05 MB)",
+      "512 KB",
+      "48 KB"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Pointers per indirect block = 4096 / 4 = 1024. Total blocks = 12 + 1024 = 1036 blocks. Size = 1036 * 4 KB = 4144 KB.",
+    "explanation_hi": "इनडायरेक्ट ब्लॉक में 4096/4 = 1024 पॉइंटर आते हैं। कुल ब्लॉक = 12 + 1024 = 1036 => आकार = 1036 * 4 KB = 4144 KB।",
+    "shortcut_en": "Pointers per indirect block = 4096 / 4 = 1024. Total blocks = 12 + 1024 = 1036 blocks. Size = 1036 * 4 KB = 4144 KB.",
+    "shortcut_hi": "इनडायरेक्ट ब्लॉक में 4096/4 = 1024 पॉइंटर आते हैं। कुल ब्लॉक = 12 + 1024 = 1036 => आकार = 1036 * 4 KB = 4144 KB।",
+    "formula_text": "Direct*B + (B/ptr)*B",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "MST Uniqueness & Kruskal",
+    "difficulty": "hard",
+    "question_en": "When are we mathematically guaranteed that an undirected connected weighted graph has a UNIQUE Minimum Spanning Tree (MST)?",
+    "question_hi": "कब यह गणितीय रूप से सुनिश्चित होता है कि किसी संबद्ध भारित ग्राफ का केवल एक अद्वितीय न्यूनतम स्पैनिंग ट्री (Unique MST) होगा?",
+    "options_en": [
+      "Whenever all edge weights are positive integers",
+      "Whenever the graph has no odd-length cycles",
+      "Whenever all edge weights in the graph are strictly distinct (all unique weights)",
+      "Whenever Kruskal starts from the minimum vertex ID"
+    ],
+    "options_hi": [
+      "जब सभी भार धनात्मक हों",
+      "जब विषम चक्र न हो",
+      "जब ग्राफ की सभी कोरों के भार परस्पर भिन्न (Strictly distinct) हों",
+      "जब न्यूनतम शीर्ष से शुरू हो"
+    ],
+    "correct_option": 2,
+    "explanation_en": "By the Cut Property, if all edge weights are distinct, the minimum-weight edge crossing every cut is unique, guaranteeing a single unique MST.",
+    "explanation_hi": "यदि सभी कोरों के भार भिन्न हों, तो कट प्रमेय के अनुसार न्यूनतम स्पैनिंग ट्री सदैव अद्वितीय होता है।",
+    "shortcut_en": "By the Cut Property, if all edge weights are distinct, the minimum-weight edge crossing every cut is unique, guaranteeing a single unique MS",
+    "shortcut_hi": "यदि सभी कोरों के भार भिन्न हों, तो कट प्रमेय के अनुसार न्यूनतम स्पैनिंग ट्री सदैव अद्वितीय होता है।",
+    "formula_text": "Distinct edge weights => Unique MST",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Data Structures",
+    "topic_name": "Topological Sort DAG",
+    "difficulty": "hard",
+    "question_en": "Which exact class of graphs admits a valid Topological Ordering of its vertices?",
+    "question_hi": "ग्राफ के किस सटीक वर्ग के शीर्षों का वैध टोपोलॉजिकल क्रमण (Topological Sort) संभव होता है?",
+    "options_en": [
+      "Any undirected connected graph",
+      "Any directed graph including graphs with cycles",
+      "Only complete bipartite graphs",
+      "Directed Acyclic Graphs (DAGs) only"
+    ],
+    "options_hi": [
+      "कोई भी अदिश संबद्ध ग्राफ",
+      "चक्र सहित कोई भी दिष्ट ग्राफ",
+      "केवल पूर्ण द्विभाज्य ग्राफ",
+      "केवल दिष्ट अचक्रीय ग्राफ (DAGs)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "A cycle u -> v -> ... -> u creates circular precedence constraints, making topological sorting impossible unless the graph is a DAG.",
+    "explanation_hi": "चक्र (Cycle) होने पर पूर्ववर्ती क्रम तय नहीं हो सकता, अतः टोपोलॉजिकल सॉर्ट केवल DAG में ही संभव है।",
+    "shortcut_en": "A cycle u -> v -> ... -> u creates circular precedence constraints, making topological sorting impossible unless the graph is a DAG.",
+    "shortcut_hi": "चक्र (Cycle) होने पर पूर्ववर्ती क्रम तय नहीं हो सकता, अतः टोपोलॉजिकल सॉर्ट केवल DAG में ही संभव है।",
+    "formula_text": "Topological Sort <=> DAG (Directed Acyclic Graph)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — DBMS & SQL",
+    "topic_name": "Two-Phase Locking Cascade",
+    "difficulty": "hard",
+    "question_en": "Why can Basic Two-Phase Locking (without Strict 2PL) still suffer from Cascading Rollbacks even though it guarantees Conflict-Serializability?",
+    "question_hi": "सामान्य टू-फेज़ लॉकिंग (Strict 2PL के बिना) कॉन्फ्लिक्ट-सीरियलाइज़ेबिलिटी की गारंटी देने के बावजूद कैस्केडिंग रोलबैक से क्यों पीड़ित हो सकती है?",
+    "options_en": [
+      "Because Basic 2PL forbids shared read locks",
+      "Because Basic 2PL allows a transaction to release an exclusive write-lock during its shrinking phase before committing, letting another transaction read uncommitted data",
+      "Because Basic 2PL allows dirty writes without any locks",
+      "Because timestamps overwrite lock tables"
+    ],
+    "options_hi": [
+      "क्योंकि यह रीड लॉक रोकता है",
+      "क्योंकि सामान्य 2PL कमिट से पहले ही श्रिंकिंग चरण में राइट-लॉक छोड़ने की अनुमति देता है जिससे दूसरा ट्रांजैक्शन अनकमिटेड डेटा पढ़ सकता है",
+      "यह बिना लॉक लिखता है",
+      "टाइमस्टैम्प ओवरराइट"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Strict 2PL fixes cascading rollbacks by holding ALL exclusive (X) locks until the transaction commits or aborts.",
+    "explanation_hi": "Strict 2PL कमिट/रद्द होने तक सभी X-लॉक पकड़े रखता है जिससे कैस्केडिंग रोलबैक रुक जाते हैं।",
+    "shortcut_en": "Strict 2PL fixes cascading rollbacks by holding ALL exclusive (X) locks until the transaction commits or aborts.",
+    "shortcut_hi": "Strict 2PL कमिट/रद्द होने तक सभी X-लॉक पकड़े रखता है जिससे कैस्केडिंग रोलबैक रुक जाते हैं।",
+    "formula_text": "Basic 2PL releases X-locks early -> Dirty Reads -> Cascading Rollback",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  }
+]

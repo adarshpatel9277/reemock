@@ -1,0 +1,1652 @@
+[
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.C.A. — Mathematics",
+    "topic_name": "Discrete Sets & Power Set",
+    "difficulty": "easy",
+    "question_en": "If a finite set A contains 5 elements, how many subsets belong to its Power Set P(A)?",
+    "question_hi": "यदि एक परिमित समुच्चय A में 5 अवयव हैं, तो इसके घात समुच्चय (Power Set) P(A) में कुल कितने उपसमुच्चय होंगे?",
+    "options_en": [
+      "32",
+      "25",
+      "10",
+      "31"
+    ],
+    "options_hi": [
+      "32",
+      "25",
+      "10",
+      "31"
+    ],
+    "correct_option": 0,
+    "explanation_en": "A set of n elements has 2^n subsets total (including empty set and itself): 2^5 = 32 (non-empty subsets = 31).",
+    "explanation_hi": "n अवयवों के समुच्चय में कुल 2^n = 2^5 = 32 उपसमुच्चय होते हैं।",
+    "shortcut_en": "A set of n elements has 2^n subsets total (including empty set and itself): 2^5 = 32 (non-empty subsets = 31).",
+    "shortcut_hi": "n अवयवों के समुच्चय में कुल 2^n = 2^5 = 32 उपसमुच्चय होते हैं।",
+    "formula_text": "|P(A)| = 2^n",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.C.A. — Mathematics",
+    "topic_name": "Propositional Logic Tautology",
+    "difficulty": "easy",
+    "question_en": "What is the truth value classification of the compound proposition (P OR (NOT P))?",
+    "question_hi": "मिश्र कथन (P OR (NOT P)) का सत्य-मान वर्गीकरण क्या है?",
+    "options_en": [
+      "Contradiction (always False)",
+      "Contingency",
+      "Tautology (always True)",
+      "Invalid syntax"
+    ],
+    "options_hi": [
+      "विरोधाभास (सदैव असत्य)",
+      "आकस्मिकता",
+      "पुनरुक्ति (Tautology — सदैव सत्य)",
+      "अमान्य सिंटैक्स"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Law of Excluded Middle: P or ~P evaluates to True for every possible truth assignment of P.",
+    "explanation_hi": "P के सत्य या असत्य दोनों मानों के लिए (P OR ~P) सदैव सत्य होता है, अतः यह एक टॉटोलॉजी है।",
+    "shortcut_en": "Law of Excluded Middle: P or ~P evaluates to True for every possible truth assignment of P.",
+    "shortcut_hi": "P के सत्य या असत्य दोनों मानों के लिए (P OR ~P) सदैव सत्य होता है, अतः यह एक टॉटोलॉजी है।",
+    "formula_text": "Always True = Tautology | Always False = Contradiction",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.C.A. — Computer Science",
+    "topic_name": "COA von Neumann Architecture",
+    "difficulty": "easy",
+    "question_en": "What is the hallmark principle of the von Neumann computer architecture (as opposed to Harvard architecture)?",
+    "question_hi": "हार्वर्ड आर्किटेक्चर के विपरीत वॉन न्यूमैन कंप्यूटर आर्किटेक्चर का प्रमुख सिद्धांत क्या है?",
+    "options_en": [
+      "Physically separate instruction RAM and data RAM with independent buses",
+      "Zero registers inside the CPU",
+      "Stored-Program concept: Both program instructions and data share a single unified memory and common bus",
+      "Hardwired punch-card control only"
+    ],
+    "options_hi": [
+      "अलग-अलग मेमोरी व बसें",
+      "शून्य रजिस्टर",
+      "संग्रहीत-प्रोग्राम अवधारणा: प्रोग्राम निर्देश और डेटा दोनों एक ही साझा मेमोरी और कॉमन बस में रहते हैं",
+      "केवल पंच कार्ड"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Shared bus leads to the \"von Neumann bottleneck\", whereas microcontrollers/DSPs often use Harvard separate instruction/data buses.",
+    "explanation_hi": "वॉन न्यूमैन में निर्देश व डेटा एक ही मेमोरी साझा करते हैं (हार्वर्ड में दोनों की मेमोरी और बसें पृथक होती हैं)।",
+    "shortcut_en": "Shared bus leads to the \"von Neumann bottleneck\", whereas microcontrollers/DSPs often use Harvard separate instruction/data buses.",
+    "shortcut_hi": "वॉन न्यूमैन में निर्देश व डेटा एक ही मेमोरी साझा करते हैं (हार्वर्ड में दोनों की मेमोरी और बसें पृथक होती हैं)।",
+    "formula_text": "von Neumann = Unified Memory/Bus | Harvard = Separate Inst/Data",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.C.A. — Computer Science",
+    "topic_name": "CPU Registers PC & MAR",
+    "difficulty": "easy",
+    "question_en": "Which special-purpose CPU register always holds the memory address of the NEXT instruction to be fetched?",
+    "question_hi": "कौन-सा विशेष-उद्देश्यीय CPU रजिस्टर सदैव फेच किए जाने वाले अगले निर्देश का मेमोरी पता (Address) रखता है?",
+    "options_en": [
+      "Program Counter (PC)",
+      "Instruction Register (IR)",
+      "Accumulator (AC)",
+      "Stack Pointer (SP)"
+    ],
+    "options_hi": [
+      "प्रोग्राम काउंटर (PC)",
+      "इंस्ट्रक्शन रजिस्टर (IR)",
+      "एक्यूमुलेटर (AC)",
+      "स्टैक पॉइंटर (SP)"
+    ],
+    "correct_option": 0,
+    "explanation_en": "PC points to the next instruction; IR holds the currently executing instruction opcode; MAR interfaces address lines to RAM.",
+    "explanation_hi": "प्रोग्राम काउंटर (PC) अगले निर्देश का पता रखता है, जबकि IR वर्तमान में डिकोड हो रहे निर्देश को रखता है।",
+    "shortcut_en": "PC points to the next instruction; IR holds the currently executing instruction opcode; MAR interfaces address lines to RAM.",
+    "shortcut_hi": "प्रोग्राम काउंटर (PC) अगले निर्देश का पता रखता है, जबकि IR वर्तमान में डिकोड हो रहे निर्देश को रखता है।",
+    "formula_text": "PC = Next instruction address | IR = Current instruction",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.C.A. — Computer Networks",
+    "topic_name": "Cybersecurity CIA Triad",
+    "difficulty": "easy",
+    "question_en": "In Information Security, what three core pillars make up the CIA Triad?",
+    "question_hi": "सूचना सुरक्षा (Cyber Security) में CIA त्रिक (CIA Triad) के तीन मूल स्तंभ कौन-से हैं?",
+    "options_en": [
+      "Cryptography, Internet, Antivirus",
+      "Confidentiality, Integrity, and Availability",
+      "Cookies, IP, Authentication",
+      "Compression, Indexing, Access"
+    ],
+    "options_hi": [
+      "क्रिप्टोग्राफी, इंटरनेट, एंटीवायरस",
+      "गोपनीयता (Confidentiality), अखंडता (Integrity) और उपलब्धता (Availability)",
+      "कुकी, IP, ऑथ",
+      "कम्प्रेशन, इंडेक्सिंग"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Confidentiality keeps secrets private; Integrity prevents unauthorized modification; Availability guarantees timely reliable uptime.",
+    "explanation_hi": "CIA त्रिक: गोपनीयता (अनाधिकृत पठन से बचाव), अखंडता (डेटा छेड़छाड़ से बचाव), उपलब्धता (समय पर सेवा सुलभ)।",
+    "shortcut_en": "Confidentiality keeps secrets private; Integrity prevents unauthorized modification; Availability guarantees timely reliable uptime.",
+    "shortcut_hi": "CIA त्रिक: गोपनीयता (अनाधिकृत पठन से बचाव), अखंडता (डेटा छेड़छाड़ से बचाव), उपलब्धता (समय पर सेवा सुलभ)।",
+    "formula_text": "CIA = Confidentiality, Integrity, Availability",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.C.A. — Computer Networks",
+    "topic_name": "Phishing & Social Engineering",
+    "difficulty": "easy",
+    "question_en": "What cyberattack sends fraudulent emails or SMS impersonating trusted banks/portals to trick victims into revealing passwords or OTPs?",
+    "question_hi": "कौन-सा साइबर हमला विश्वसनीय बैंकों या पोर्टल्स का रूप धारण कर नकली ईमेल/SMS द्वारा पीड़ितों से पासवर्ड या OTP चुराने का प्रयास करता है?",
+    "options_en": [
+      "DDoS Amplification",
+      "Buffer Overflow",
+      "ARP Cache Poisoning",
+      "Phishing"
+    ],
+    "options_hi": [
+      "DDoS हमला",
+      "बफर ओवरफ्लो",
+      "ARP पॉइज़निंग",
+      "फ़िशिंग (Phishing)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Phishing relies on social engineering deception (SMS variant = Smishing, Voice variant = Vishing).",
+    "explanation_hi": "फ़िशिंग सामाजिक इंजीनियरिंग द्वारा फर्जी लिंक भेजकर संवेदनशील क्रेडेंशियल चुराने की तकनीक है।",
+    "shortcut_en": "Phishing relies on social engineering deception (SMS variant = Smishing, Voice variant = Vishing).",
+    "shortcut_hi": "फ़िशिंग सामाजिक इंजीनियरिंग द्वारा फर्जी लिंक भेजकर संवेदनशील क्रेडेंशियल चुराने की तकनीक है।",
+    "formula_text": "Fake login/bank decoy = Phishing (SMS=Smishing, Call=Vishing)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.Sc. — Environmental Studies",
+    "topic_name": "Ozone Depletion & Montreal",
+    "difficulty": "easy",
+    "question_en": "Which landmark 1987 international treaty successfully phased out CFCs and halons to heal the stratospheric Ozone layer?",
+    "question_hi": "समतापमंडलीय ओज़ोन परत की रक्षा हेतु CFC व हैलॉन को चरणबद्ध समाप्त करने वाली 1987 की ऐतिहासिक अंतर्राष्ट्रीय संधि कौन-सी थी?",
+    "options_en": [
+      "Kyoto Protocol",
+      "Basel Convention",
+      "Montreal Protocol",
+      "Ramsar Convention"
+    ],
+    "options_hi": [
+      "क्योटो प्रोटोकॉल",
+      "बेसल कन्वेंशन",
+      "मॉन्ट्रियल प्रोटोकॉल (1987)",
+      "रामसर कन्वेंशन"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Montreal Protocol (1987) protects Ozone (16 Sept = World Ozone Day); Kyoto/Paris address Climate GHGs; Ramsar protects Wetlands; Basel regulates hazardous waste.",
+    "explanation_hi": "मॉन्ट्रियल प्रोटोकॉल (1987) ओज़ोन क्षरण रोकने, क्योटो ग्रीनहाउस गैस घटाने तथा रामसर आर्द्रभूमि संरक्षण से संबंधित है।",
+    "shortcut_en": "Montreal Protocol (1987) protects Ozone (16 Sept = World Ozone Day); Kyoto/Paris address Climate GHGs; Ramsar protects Wetlands; Basel regul",
+    "shortcut_hi": "मॉन्ट्रियल प्रोटोकॉल (1987) ओज़ोन क्षरण रोकने, क्योटो ग्रीनहाउस गैस घटाने तथा रामसर आर्द्रभूमि संरक्षण से संबंधित है।",
+    "formula_text": "Montreal=Ozone | Kyoto/Paris=Climate | Ramsar=Wetlands",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.Sc. — Environmental Studies",
+    "topic_name": "Food Chain Energy Law",
+    "difficulty": "easy",
+    "question_en": "Who formulated the 10% Law of energy transfer across successive trophic levels in ecological food chains?",
+    "question_hi": "पारिस्थितिक खाद्य श्रृंखलाओं में क्रमिक पोषी स्तरों के बीच ऊर्जा स्थानांतरण का 10% नियम किसने प्रतिपादित किया था?",
+    "options_en": [
+      "Arthur Tansley",
+      "Raymond Lindeman (1942)",
+      "Ernst Haeckel",
+      "Eugene Odum"
+    ],
+    "options_hi": [
+      "आर्थर टैन्सले",
+      "रेमंड लिंडमैन (1942)",
+      "अर्न्स्ट हेकेल",
+      "यूजीन ओडम"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Lindeman proposed 10% energy transfer; Tansley coined \"Ecosystem\" (1935); Haeckel coined \"Ecology\" (1869).",
+    "explanation_hi": "लिंडमैन ने 10% ऊर्जा नियम दिया, टैन्सले ने \"इकोसिस्टम\" शब्द और अर्न्स्ट हेकेल ने \"इकोलॉजी\" शब्द दिया।",
+    "shortcut_en": "Lindeman proposed 10% energy transfer; Tansley coined \"Ecosystem\" (1935); Haeckel coined \"Ecology\" (1869).",
+    "shortcut_hi": "लिंडमैन ने 10% ऊर्जा नियम दिया, टैन्सले ने \"इकोसिस्टम\" शब्द और अर्न्स्ट हेकेल ने \"इकोलॉजी\" शब्द दिया।",
+    "formula_text": "10% Law=Lindeman | Ecosystem=Tansley | Ecology=Haeckel",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.C.A. — Mathematics",
+    "topic_name": "Pigeonhole Principle",
+    "difficulty": "easy",
+    "question_en": "In a group of 13 randomly chosen people, why are at least 2 people GUARANTEED to be born in the same calendar month?",
+    "question_hi": "13 यादृच्छिक व्यक्तियों के समूह में कम से कम 2 व्यक्तियों का जन्म एक ही कैलेंडर माह में होना क्यों सुनिश्चित है?",
+    "options_en": [
+      "Because leap years have 366 days",
+      "By Conditional Bayes Probability of 50%",
+      "Because birthdays follow Normal distribution",
+      "By the Pigeonhole Principle (13 pigeons placed into 12 month-holes guarantees at least one hole has >= 2)"
+    ],
+    "options_hi": [
+      "अधिवर्ष के कारण",
+      "बेज़ प्रायिकता",
+      "प्रसामान्य बंटन",
+      "कबूतरखाना सिद्धांत (Pigeonhole Principle) के अनुसार (13 व्यक्तियों को 12 महीनों में रखने पर कम से कम 1 माह में >= 2 होंगे)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Pigeonhole Principle: placing N > k objects into k boxes guarantees some box gets at least ceil(N/k) objects.",
+    "explanation_hi": "13 वस्तुओं को 12 बक्सों में रखने पर कम से कम एक बक्से में 2 या अधिक वस्तुएं होना अनिवार्य है।",
+    "shortcut_en": "Pigeonhole Principle: placing N > k objects into k boxes guarantees some box gets at least ceil(N/k) objects.",
+    "shortcut_hi": "13 वस्तुओं को 12 बक्सों में रखने पर कम से कम एक बक्से में 2 या अधिक वस्तुएं होना अनिवार्य है।",
+    "formula_text": "Pigeonhole: N > k => >= ceil(N/k) in one box",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.C.A. — Mathematics",
+    "topic_name": "Graph Degree Handshaking Lemma",
+    "difficulty": "easy",
+    "question_en": "According to the Handshaking Lemma, in any simple undirected graph with E edges, what does the sum of degrees of all vertices equal?",
+    "question_hi": "हैंडशेकिंग प्रमेयिका के अनुसार E कोरों वाले किसी भी सरल अदिश ग्राफ में सभी शीर्षों की घातों (Degrees) का योग किसके बराबर होता है?",
+    "options_en": [
+      "2 * E (twice the number of edges, always even)",
+      "E",
+      "V * E",
+      "E^2"
+    ],
+    "options_hi": [
+      "2 * E (कोरों की संख्या का दोगुना, सदैव सम)",
+      "E",
+      "V * E",
+      "E^2"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Every edge contributes +1 to the degree of each of its two endpoints, so sum(deg(v)) = 2E (implying the number of odd-degree vertices is always EVEN!).",
+    "explanation_hi": "प्रत्येक कोर अपने दोनों सिरों की डिग्री में 1-1 जोड़ती है, अतः कुल योग 2E होता है (विषम डिग्री वाले शीर्ष सदैव सम संख्या में होते हैं)।",
+    "shortcut_en": "Every edge contributes +1 to the degree of each of its two endpoints, so sum(deg(v)) = 2E (implying the number of odd-degree vertices is alw",
+    "shortcut_hi": "प्रत्येक कोर अपने दोनों सिरों की डिग्री में 1-1 जोड़ती है, अतः कुल योग 2E होता है (विषम डिग्री वाले शीर्ष सदैव सम संख्या में होते हैं)।",
+    "formula_text": "Handshaking: sum(deg) = 2E | Even # of odd-deg vertices",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.Sc. — Research Methodology",
+    "topic_name": "Null vs Alternative Hypothesis",
+    "difficulty": "easy",
+    "question_en": "What statistical statement assumes \"there is NO significant effect or difference between two groups\" until sample data proves otherwise?",
+    "question_hi": "कौन-सा सांख्यिकीय कथन यह मानकर चलता है कि जब तक नमूना डेटा विपरीत सिद्ध न कर दे, तब तक \"दो समूहों के बीच कोई सार्थक अंतर नहीं है\"?",
+    "options_en": [
+      "Alternative Hypothesis (H_1)",
+      "Null Hypothesis (H_0)",
+      "Confidence Interval",
+      "Standard Error of Mean"
+    ],
+    "options_hi": [
+      "वैकल्पिक परिकल्पना (H_1)",
+      "शून्य परिकल्पना (Null Hypothesis H_0)",
+      "विश्वास अंतराल",
+      "माध्य मानक त्रुटि"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Statistical hypothesis testing evaluates whether observed data is rare enough (p-value < alpha) to reject H_0 in favor of H_1.",
+    "explanation_hi": "शून्य परिकल्पना (H_0) कोई अंतर या प्रभाव न होने की स्थिति मानती है जिसका परीक्षण p-मूल्य से किया जाता है।",
+    "shortcut_en": "Statistical hypothesis testing evaluates whether observed data is rare enough (p-value < alpha) to reject H_0 in favor of H_1.",
+    "shortcut_hi": "शून्य परिकल्पना (H_0) कोई अंतर या प्रभाव न होने की स्थिति मानती है जिसका परीक्षण p-मूल्य से किया जाता है।",
+    "formula_text": "H_0 = No effect/difference | Reject H_0 when p < alpha",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.C.A. — Computer Science",
+    "topic_name": "RISC vs CISC Architecture",
+    "difficulty": "easy",
+    "question_en": "Which characteristic belongs specifically to RISC (Reduced Instruction Set Computer, e.g., ARM/RISC-V) processors?",
+    "question_hi": "कौन-सी विशेषता विशेष रूप से RISC (जैसे ARM / RISC-V) प्रोसेसर से संबंधित है?",
+    "options_en": [
+      "Hundreds of variable-length complex multi-cycle microcoded instructions directly operating memory-to-memory",
+      "Zero pipelining support",
+      "Only 1 accumulator register",
+      "Fixed-length simple instructions executing mostly in 1 clock cycle using Load/Store architecture and many general-purpose registers"
+    ],
+    "options_hi": [
+      "सैकड़ों जटिल परिवर्तनीय निर्देश",
+      "पाइपलाइन नहीं",
+      "केवल 1 रजिस्टर",
+      "निश्चित-लंबाई वाले सरल निर्देश जो मुख्यतः 1 क्लॉक चक्र में चलते हैं, Load/Store आर्किटेक्चर और अधिक रजिस्टरों के साथ"
+    ],
+    "correct_option": 3,
+    "explanation_en": "RISC simplifies decoding so instructions pipeline cleanly; x86 historically follows CISC at ISA level (translating internally into RISC-like uOps).",
+    "explanation_hi": "RISC में सरल निश्चित लंबाई निर्देश व Load/Store आर्किटेक्चर होता है जिससे पाइपलाइनिंग आसान और ऊर्जा दक्ष होती है।",
+    "shortcut_en": "RISC simplifies decoding so instructions pipeline cleanly; x86 historically follows CISC at ISA level (translating internally into RISC-like",
+    "shortcut_hi": "RISC में सरल निश्चित लंबाई निर्देश व Load/Store आर्किटेक्चर होता है जिससे पाइपलाइनिंग आसान और ऊर्जा दक्ष होती है।",
+    "formula_text": "RISC = Fixed-length, Load/Store, 1-cycle, many registers",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.Sc. — Environmental Studies",
+    "topic_name": "Biodiversity Hotspots in India",
+    "difficulty": "easy",
+    "question_en": "How many of the world Biodiversity Hotspots (characterized by high endemism and habitat threat) partially or fully lie within India?",
+    "question_hi": "विश्व के कुल जैव विविधता हॉटस्पॉट्स (उच्च स्थानिकता व आवास संकट वाले क्षेत्र) में से कितने भारत के भीतर या आंशिक रूप से स्थित हैं?",
+    "options_en": [
+      "4 hotspots (Himalaya, Western Ghats, Indo-Burma, Sundaland)",
+      "1 hotspot only",
+      "2 hotspots only",
+      "12 hotspots"
+    ],
+    "options_hi": [
+      "4 हॉटस्पॉट (हिमालय, पश्चिमी घाट, इंडो-बर्मा, सुंडालैंड)",
+      "केवल 1",
+      "केवल 2",
+      "12"
+    ],
+    "correct_option": 0,
+    "explanation_en": "India encompasses 4 recognized global biodiversity hotspots: Himalayas, Indo-Burma, Sundaland (Nicobar Islands), and Western Ghats (+ Sri Lanka).",
+    "explanation_hi": "भारत में 4 वैश्विक जैव-विविधता हॉटस्पॉट हैं: हिमालय, पश्चिमी घाट, इंडो-बर्मा और सुंडालैंड (निकोबार द्वीप समूह)।",
+    "shortcut_en": "India encompasses 4 recognized global biodiversity hotspots: Himalayas, Indo-Burma, Sundaland (Nicobar Islands), and Western Ghats (+ Sri La",
+    "shortcut_hi": "भारत में 4 वैश्विक जैव-विविधता हॉटस्पॉट हैं: हिमालय, पश्चिमी घाट, इंडो-बर्मा और सुंडालैंड (निकोबार द्वीप समूह)।",
+    "formula_text": "India 4 Hotspots: Himalaya, W.Ghats, Indo-Burma, Sundaland",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.C.A. — Mathematics",
+    "topic_name": "Pigeonhole / Equivalence Relation",
+    "difficulty": "easy",
+    "question_en": "What three properties must a binary relation R on a set S satisfy to qualify as an Equivalence Relation?",
+    "question_hi": "किसी समुच्चय S पर एक द्विआधारी संबंध R को तुल्यता संबंध (Equivalence Relation) कहलाने के लिए किन तीन गुणों को संतुष्ट करना होता है?",
+    "options_en": [
+      "Reflexive, Antisymmetric, and Transitive (Partial Order)",
+      "Reflexive, Symmetric, and Transitive",
+      "Irreflexive and Asymmetric",
+      "Symmetric only"
+    ],
+    "options_hi": [
+      "स्वतुल्य, प्रतिसममित व संक्रामक (आंशिक क्रम)",
+      "स्वतुल्य (Reflexive), सममित (Symmetric) और संक्रामक (Transitive)",
+      "अस्वतुल्य",
+      "केवल सममित"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Equivalence relations partition S into disjoint equivalence classes; replacing Symmetric with Antisymmetric defines a Partial Order (Poset).",
+    "explanation_hi": "तुल्यता संबंध हेतु स्वतुल्य, सममित व संक्रामक होना अनिवार्य है (जबकि सममित की जगह प्रतिसममित होने पर आंशिक क्रम संबंध बनता है)।",
+    "shortcut_en": "Equivalence relations partition S into disjoint equivalence classes; replacing Symmetric with Antisymmetric defines a Partial Order (Poset).",
+    "shortcut_hi": "तुल्यता संबंध हेतु स्वतुल्य, सममित व संक्रामक होना अनिवार्य है (जबकि सममित की जगह प्रतिसममित होने पर आंशिक क्रम संबंध बनता है)।",
+    "formula_text": "Equivalence = R + S + T | Poset = R + Anti-S + T",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.Sc. — Research Methodology",
+    "topic_name": "Primary vs Secondary Data",
+    "difficulty": "easy",
+    "question_en": "Published Census of India tables or government RBI annual statistical reports used by a researcher are classified as:",
+    "question_hi": "किसी शोधकर्ता द्वारा उपयोग की जाने वाली प्रकाशित भारत की जनगणना सारणियाँ या RBI की वार्षिक सांख्यिकीय रिपोर्टें किस श्रेणी के डेटा में आती हैं?",
+    "options_en": [
+      "Primary Data",
+      "Experimental Lab Telemetry",
+      "Secondary Data",
+      "Unpublished Raw Field Interviews"
+    ],
+    "options_hi": [
+      "प्राथमिक आँकड़े",
+      "प्रयोगशाला टेलीमेट्री",
+      "द्वितीयक आँकड़े (Secondary Data)",
+      "क्षेत्रीय साक्षात्कार"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Primary data is collected firsthand for the current study (surveys, experiments); Secondary data reuses previously collected published records.",
+    "explanation_hi": "जो डेटा किसी अन्य एजेंसी द्वारा पहले ही एकत्र व प्रकाशित किया जा चुका हो, उसे द्वितीयक आँकड़े (Secondary Data) कहते हैं।",
+    "shortcut_en": "Primary data is collected firsthand for the current study (surveys, experiments); Secondary data reuses previously collected published recor",
+    "shortcut_hi": "जो डेटा किसी अन्य एजेंसी द्वारा पहले ही एकत्र व प्रकाशित किया जा चुका हो, उसे द्वितीयक आँकड़े (Secondary Data) कहते हैं।",
+    "formula_text": "Firsthand collected = Primary | Pre-existing records = Secondary",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.C.A. — Mathematics",
+    "topic_name": "Recurrence Relation Linear",
+    "difficulty": "moderate",
+    "question_en": "Solve the linear homogeneous recurrence relation a_n = 5 a_(n-1) - 6 a_(n-2) with initial conditions a_0 = 2, a_1 = 5.",
+    "question_hi": "प्रारंभिक शर्तों a_0 = 2, a_1 = 5 के साथ रैखिक पुनरावृत्ति संबंध a_n = 5 a_(n-1) - 6 a_(n-2) का बंद रूप हल ज्ञात कीजिए।",
+    "options_en": [
+      "a_n = 2 * 3^n",
+      "a_n = 5^n - 6^n",
+      "a_n = 3 * 2^n - 3^n",
+      "a_n = 2^n + 3^n"
+    ],
+    "options_hi": [
+      "2 * 3^n",
+      "5^n - 6^n",
+      "3*2^n - 3^n",
+      "a_n = 2^n + 3^n"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Characteristic equation r^2 - 5r + 6 = 0 gives roots 2 and 3 => a_n = A*2^n + B*3^n. A + B = 2 and 2A + 3B = 5 => A = 1, B = 1 => a_n = 2^n + 3^n (check a_2 = 4 + 9 = 13 = 5*5 - 6*2!).",
+    "explanation_hi": "अभिलक्षणिक समीकरण r^2 - 5r + 6 = 0 के मूल 2 व 3 हैं। प्रारंभिक मान रखने पर A = 1, B = 1 => a_n = 2^n + 3^n।",
+    "shortcut_en": "Characteristic equation r^2 - 5r + 6 = 0 gives roots 2 and 3 => a_n = A*2^n + B*3^n. A + B = 2 and 2A + 3B = 5 => A = 1, B = 1 => a_n = 2^n ",
+    "shortcut_hi": "अभिलक्षणिक समीकरण r^2 - 5r + 6 = 0 के मूल 2 व 3 हैं। प्रारंभिक मान रखने पर A = 1, B = 1 => a_n = 2^n + 3^n।",
+    "formula_text": "Solve r^2 - c1 r - c2 = 0",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.C.A. — Mathematics",
+    "topic_name": "Eulerian Path & Circuit Condition",
+    "difficulty": "moderate",
+    "question_en": "When does a connected undirected graph contain an Eulerian Circuit (closed walk traversing every EDGE exactly once)?",
+    "question_hi": "किसी संबद्ध अदिश ग्राफ में ऑयलर परिपथ (Eulerian Circuit — प्रत्येक कोर को ठीक एक बार पार करने वाला बंद पथ) कब विद्यमान होता है?",
+    "options_en": [
+      "When the graph has 4 odd-degree vertices",
+      "When EVERY vertex in the graph has an EVEN degree",
+      "When every vertex has degree >= 2 regardless of parity",
+      "Only when the graph is a tree"
+    ],
+    "options_hi": [
+      "4 विषम शीर्ष होने पर",
+      "जब ग्राफ के प्रत्येक शीर्ष की घात (Degree) सम (EVEN) हो",
+      "सभी की घात >= 2 होने पर",
+      "केवल ट्री में"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Eulerian Circuit <=> connected + 0 odd vertices; Eulerian Open Path <=> connected + strictly 2 odd-degree vertices (starting/ending at them).",
+    "explanation_hi": "सभी शीर्षों की घात सम हो तो ऑयलर परिपथ बनता है, और ठीक 2 विषम घात वाले शीर्ष हों तो खुला ऑयलर पथ मिलता है।",
+    "shortcut_en": "Eulerian Circuit <=> connected + 0 odd vertices; Eulerian Open Path <=> connected + strictly 2 odd-degree vertices (starting/ending at them)",
+    "shortcut_hi": "सभी शीर्षों की घात सम हो तो ऑयलर परिपथ बनता है, और ठीक 2 विषम घात वाले शीर्ष हों तो खुला ऑयलर पथ मिलता है।",
+    "formula_text": "Euler Circuit: 0 odd vertices | Euler Path: 2 odd vertices",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.C.A. — Mathematics",
+    "topic_name": "Planar Graph Euler Formula",
+    "difficulty": "moderate",
+    "question_en": "A connected planar graph drawn without edge crossings has V = 8 vertices and E = 13 edges. How many faces (regions, including the outer infinite region) does it divide the plane into?",
+    "question_hi": "बिना कोरों के कटे खींचे गए एक संबद्ध समतलीय ग्राफ में V = 8 शीर्ष और E = 13 कोरें हैं। यह समतल को कितने फलकों (बाहरी अनंत क्षेत्र सहित) में विभाजित करेगा?",
+    "options_en": [
+      "7 faces",
+      "5 faces",
+      "6 faces",
+      "21 faces"
+    ],
+    "options_hi": [
+      "7 फलक",
+      "5 फलक",
+      "6 फलक",
+      "21 फलक"
+    ],
+    "correct_option": 0,
+    "explanation_en": "By Euler planar graph formula V - E + F = 2 => F = 2 - V + E = 2 - 8 + 13 = 7 faces.",
+    "explanation_hi": "ऑयलर के समतलीय ग्राफ सूत्र V - E + F = 2 से F = 2 - 8 + 13 = 7 फलक।",
+    "shortcut_en": "By Euler planar graph formula V - E + F = 2 => F = 2 - V + E = 2 - 8 + 13 = 7 faces.",
+    "shortcut_hi": "ऑयलर के समतलीय ग्राफ सूत्र V - E + F = 2 से F = 2 - 8 + 13 = 7 फलक।",
+    "formula_text": "Euler Planar: V - E + F = 2",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.C.A. — Mathematics",
+    "topic_name": "Pigeonhole / Graph Coloring Planar",
+    "difficulty": "moderate",
+    "question_en": "According to the Four-Color Theorem, what is the MAXIMUM chromatic number needed to vertex-color any planar graph so no two adjacent vertices share the same color?",
+    "question_hi": "फोर-कलर प्रमेय (Four-Color Theorem) के अनुसार किसी भी समतलीय ग्राफ के शीर्षों को रंगने हेतु अधिकतम कितने रंगों (Chromatic number) की आवश्यकता पड़ सकती है?",
+    "options_en": [
+      "3 colors",
+      "5 colors",
+      "6 colors",
+      "4 colors (chi(G) <= 4)"
+    ],
+    "options_hi": [
+      "3 रंग",
+      "5 रंग",
+      "6 रंग",
+      "4 रंग (chi(G) <= 4)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Every planar graph (and political world map) is 4-colorable; bipartite graphs need <= 2 colors; K_n needs n colors (K_5 is non-planar).",
+    "explanation_hi": "प्रत्येक समतलीय ग्राफ को अधिकतम 4 रंगों से रंगा जा सकता है (जबकि द्विभाज्य ग्राफ को अधिकतम 2 रंग चाहिए)।",
+    "shortcut_en": "Every planar graph (and political world map) is 4-colorable; bipartite graphs need <= 2 colors; K_n needs n colors (K_5 is non-planar).",
+    "shortcut_hi": "प्रत्येक समतलीय ग्राफ को अधिकतम 4 रंगों से रंगा जा सकता है (जबकि द्विभाज्य ग्राफ को अधिकतम 2 रंग चाहिए)।",
+    "formula_text": "Planar chi <= 4 | Bipartite chi <= 2 | K_n chi = n",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.C.A. — Mathematics",
+    "topic_name": "Poset Hasse Diagram & Lattice",
+    "difficulty": "moderate",
+    "question_en": "In the Poset ({1, 2, 3, 6, 12}, | ) ordered by divisibility, what are the Greatest (Maximum) and Least (Minimum) elements respectively?",
+    "question_hi": "विभाज्यता संबंध द्वारा क्रमित आंशिक क्रम समुच्चय ({1, 2, 3, 6, 12}, | ) में क्रमशः सबसे बड़ा (Greatest) और सबसे छोटा (Least) अवयव क्या हैं?",
+    "options_en": [
+      "Greatest = 6, Least = 2",
+      "Greatest = 12, Least = 2",
+      "Greatest = 12, Least = 1",
+      "No greatest element exists"
+    ],
+    "options_hi": [
+      "6 और 2",
+      "12 और 2",
+      "सबसे बड़ा = 12, सबसे छोटा = 1",
+      "अस्तित्व नहीं"
+    ],
+    "correct_option": 2,
+    "explanation_en": "1 divides every element (Least = 1) and every element divides 12 (Greatest = 12). Note any finite subset of divisors of N forms a Boolean Lattice when N is squarefree (like 6 or 30)!",
+    "explanation_hi": "1 सभी अवयवों को विभाजित करता है (न्यूनतम = 1) और सभी अवयव 12 को विभाजित करते हैं (महत्तम = 12)।",
+    "shortcut_en": "1 divides every element (Least = 1) and every element divides 12 (Greatest = 12). Note any finite subset of divisors of N forms a Boolean La",
+    "shortcut_hi": "1 सभी अवयवों को विभाजित करता है (न्यूनतम = 1) और सभी अवयव 12 को विभाजित करते हैं (महत्तम = 12)।",
+    "formula_text": "Poset (D_n, |): Least=1, Greatest=n",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.C.A. — Mathematics",
+    "topic_name": "Boolean Logic Modus Ponens",
+    "difficulty": "moderate",
+    "question_en": "Identify the valid Rule of Inference shown by: Premises: (P -> Q) and (~Q); Conclusion: (~P).",
+    "question_hi": "निम्नलिखित वैध अनुमान नियम की पहचान कीजिए: आधार-वाक्य: (P -> Q) और (~Q); निष्कर्ष: (~P):",
+    "options_en": [
+      "Modus Tollens",
+      "Modus Ponens",
+      "Hypothetical Syllogism",
+      "Fallacy of Affirming the Consequent"
+    ],
+    "options_hi": [
+      "मोडस टोलेंस (Modus Tollens)",
+      "मोडस पोनेंस",
+      "परिकल्पित न्यायवाक्य",
+      "परिणामी पुष्टि भ्रम"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Modus Ponens: P->Q, P => Q. Modus Tollens: P->Q, ~Q => ~P. Affirming the consequent (P->Q, Q => P) is a logical FALLACY!",
+    "explanation_hi": "यदि P->Q और ~Q दिया हो तो ~P निष्कर्ष निकालना मोडस टोलेंस (Modus Tollens) कहलाता है।",
+    "shortcut_en": "Modus Ponens: P->Q, P => Q. Modus Tollens: P->Q, ~Q => ~P. Affirming the consequent (P->Q, Q => P) is a logical FALLACY!",
+    "shortcut_hi": "यदि P->Q और ~Q दिया हो तो ~P निष्कर्ष निकालना मोडस टोलेंस (Modus Tollens) कहलाता है।",
+    "formula_text": "P->Q, P => Q (Ponens) | P->Q, ~Q => ~P (Tollens)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.C.A. — Mathematics",
+    "topic_name": "Generating Functions Series",
+    "difficulty": "moderate",
+    "question_en": "What closed-form ordinary generating function G(x) corresponds to the infinite sequence 1, 1, 1, 1, ... (a_n = 1 for all n >= 0)?",
+    "question_hi": "अनंत अनुक्रम 1, 1, 1, 1, ... (सभी n >= 0 के लिए a_n = 1) का संवृत रूप जनक फलन (Generating Function G(x)) क्या होता है?",
+    "options_en": [
+      "1 / (1 + x)",
+      "1 / (1 - x)",
+      "e^x",
+      "1 / (1 - x)^2"
+    ],
+    "options_hi": [
+      "1 / (1 + x)",
+      "1 / (1 - x)",
+      "e^x",
+      "1 / (1 - x)^2"
+    ],
+    "correct_option": 1,
+    "explanation_en": "By infinite geometric series sum_{n=0}^inf x^n = 1 / (1 - x) for |x| < 1; note 1/(1 - x)^2 generates (n + 1) = 1, 2, 3, 4, ....",
+    "explanation_hi": "गुणोत्तर श्रेणी sum(x^n) = 1 / (1 - x) अनुक्रम 1, 1, 1... उत्पन्न करती है (जबकि 1/(1-x)^2 अनुक्रम 1, 2, 3, 4... उत्पन्न करता है)।",
+    "shortcut_en": "By infinite geometric series sum_{n=0}^inf x^n = 1 / (1 - x) for |x| < 1; note 1/(1 - x)^2 generates (n + 1) = 1, 2, 3, 4, ....",
+    "shortcut_hi": "गुणोत्तर श्रेणी sum(x^n) = 1 / (1 - x) अनुक्रम 1, 1, 1... उत्पन्न करती है (जबकि 1/(1-x)^2 अनुक्रम 1, 2, 3, 4... उत्पन्न करता है)।",
+    "formula_text": "1/(1-x) -> {1,1,1,...} | 1/(1-x)^2 -> {1,2,3,...}",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.C.A. — Computer Science",
+    "topic_name": "Cache Associativity Hit Rate",
+    "difficulty": "moderate",
+    "question_en": "In CPU cache design, how does a 4-way Set-Associative Cache reduce Conflict Misses compared to a Direct-Mapped Cache of the exact same total capacity?",
+    "question_hi": "समान कुल क्षमता वाले डायरेक्ट-मैप्ड कैश की तुलना में 4-वे सेट-एसोसिएटिव कैश कॉन्फ्लिक्ट मिस (Conflict Misses) को कैसे कम करता है?",
+    "options_en": [
+      "It quadruples main DRAM capacity physically",
+      "Any memory block mapping to a set can occupy ANY of the 4 blocks in that set instead of strictly 1 fixed line",
+      "It eliminates Cold (Compulsory) misses completely",
+      "It removes Tag bits from cache lines"
+    ],
+    "options_hi": [
+      "DRAM 4x बढ़ाता है",
+      "एक सेट पर मैप होने वाला कोई भी मेमोरी ब्लॉक केवल 1 तय लाइन के बजाय उस सेट के 4 में से किसी भी स्थान में रह सकता है",
+      "कोल्ड मिस मिटाता है",
+      "टैग बिट्स हटाता है"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Direct-mapped maps block -> 1 unique line (causing thrashing if two hot blocks hash to the same line); k-way associativity allows k competing blocks in each set.",
+    "explanation_hi": "डायरेक्ट-मैप्ड में दो सक्रिय ब्लॉक एक ही लाइन के लिए बार-बार आपस में बदलते हैं; 4-वे सेट-एसोसिएटिव प्रत्येक सेट में 4 विकल्प देकर कॉन्फ्लिक्ट मिस घटाता है।",
+    "shortcut_en": "Direct-mapped maps block -> 1 unique line (causing thrashing if two hot blocks hash to the same line); k-way associativity allows k competin",
+    "shortcut_hi": "डायरेक्ट-मैप्ड में दो सक्रिय ब्लॉक एक ही लाइन के लिए बार-बार आपस में बदलते हैं; 4-वे सेट-एसोसिएटिव प्रत्येक सेट में 4 विकल्प देकर कॉन्फ्लिक्",
+    "formula_text": "Set Associativity cuts Conflict Misses",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.C.A. — Computer Science",
+    "topic_name": "Write-Through vs Write-Back Cache",
+    "difficulty": "moderate",
+    "question_en": "Contrast Write-Through and Write-Back cache write policies regarding memory traffic and Dirty Bits:",
+    "question_hi": "मेमोरी ट्रैफिक और डर्टी बिट्स के संदर्भ में Write-Through और Write-Back कैश लेखन नीतियों की तुलना कीजिए:",
+    "options_en": [
+      "Write-Back updates DRAM on every single CPU write instruction",
+      "Write-Through requires a Dirty Bit per cache block",
+      "Write-Back increases memory bus write traffic 10x",
+      "Write-Through updates cache and main memory simultaneously on every write (high bus traffic, no dirty bit needed); Write-Back updates cache only and writes to RAM later on eviction (uses Dirty Bit)"
+    ],
+    "options_hi": [
+      "Write-Back हर बार RAM लिखता है",
+      "Write-Through को डर्टी बिट चाहिए",
+      "Write-Back ट्रैफिक बढ़ाता है",
+      "Write-Through हर लेखन पर कैश व मुख्य मेमोरी दोनों को तुरंत अपडेट करता है; Write-Back केवल कैश बदलता है व डर्टी बिट लगाकर निष्कासन के समय RAM अपडेट करता है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Write-Back dramatically cuts write bandwidth to DRAM when variables in loops are modified repeatedly.",
+    "explanation_hi": "Write-Back लूप के भीतर बार-बार होने वाले संशोधनों के लिए RAM बस ट्रैफिक को काफी कम कर देता है (इसके लिए डर्टी बिट की आवश्यकता होती है)।",
+    "shortcut_en": "Write-Back dramatically cuts write bandwidth to DRAM when variables in loops are modified repeatedly.",
+    "shortcut_hi": "Write-Back लूप के भीतर बार-बार होने वाले संशोधनों के लिए RAM बस ट्रैफिक को काफी कम कर देता है (इसके लिए डर्टी बिट की आवश्यकता होती है)।",
+    "formula_text": "Write-Through = Always RAM | Write-Back = Dirty bit + RAM on eviction",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.C.A. — Computer Science",
+    "topic_name": "DMA Direct Memory Access",
+    "difficulty": "moderate",
+    "question_en": "How does DMA (Direct Memory Access) dramatically improve I/O throughput compared to Programmed I/O or Interrupt-Driven I/O for large disk transfers?",
+    "question_hi": "बड़े डिस्क डेटा स्थानांतरण में प्रोग्राम्ड I/O या इंटरप्ट-संचालित I/O की तुलना में DMA (डायरेक्ट मेमोरी एक्सेस) थ्रूपुट को अत्यधिक कैसे बढ़ाता है?",
+    "options_en": [
+      "A DMA controller transfers entire blocks directly between I/O device and RAM via system bus without occupying the CPU on every byte, interrupting CPU only once at completion",
+      "DMA moves data through CPU ALU registers faster than the bus",
+      "DMA runs solely inside browser JavaScript",
+      "DMA replaces RAM with magnetic tape"
+    ],
+    "options_hi": [
+      "DMA नियंत्रक प्रत्येक बाइट पर CPU को व्यस्त किए बिना सीधे डिवाइस व RAM के बीच पूरा ब्लॉक स्थानांतरित करता है और कार्य समाप्त होने पर ही CPU को इंटरप्ट करता है",
+      "CPU ALU से भेजता है",
+      "JS में चलता है",
+      "टेप उपयोग करता है"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Using bus cycle stealing or burst mode, DMA frees the CPU to execute computations concurrently during disk/NIC bulk transfers.",
+    "explanation_hi": "DMA नियंत्रक बस नियंत्रण लेकर सीधे मेमोरी व I/O के बीच ब्लॉक कॉपी करता है जिससे CPU अन्य कार्य करने के लिए स्वतंत्र रहता है।",
+    "shortcut_en": "Using bus cycle stealing or burst mode, DMA frees the CPU to execute computations concurrently during disk/NIC bulk transfers.",
+    "shortcut_hi": "DMA नियंत्रक बस नियंत्रण लेकर सीधे मेमोरी व I/O के बीच ब्लॉक कॉपी करता है जिससे CPU अन्य कार्य करने के लिए स्वतंत्र रहता है।",
+    "formula_text": "DMA = Direct I/O <-> RAM block transfer without per-byte CPU overhead",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.C.A. — Computer Science",
+    "topic_name": "Branch Prediction & Control Hazard",
+    "difficulty": "moderate",
+    "question_en": "In a deeply pipelined CPU, which three classes of Pipeline Hazards can cause stalls, and which technique mitigates Control Hazards caused by conditional branches?",
+    "question_hi": "गहरी पाइपलाइन वाले CPU में पाइपलाइन हैज़र्ड (Pipeline Hazards) की तीन श्रेणियाँ कौन-सी हैं, और कंडीशनल ब्रांच के कारण होने वाले कंट्रोल हैज़र्ड को कौन-सी तकनीक कम करती है?",
+    "options_en": [
+      "Syntax, Semantic, and Runtime Hazards",
+      "Data hazards are solved by disabling CPU caches",
+      "Structural, Data, and Control Hazards; mitigated by Dynamic Branch Prediction and Delayed Branching",
+      "Control hazards occur only in non-pipelined CPUs"
+    ],
+    "options_hi": [
+      "सिंटैक्स, सिमेंटिक हैज़र्ड",
+      "कैश बंद करके",
+      "स्ट्रक्चरल, डेटा और कंट्रोल हैज़र्ड; कंट्रोल हैज़र्ड को डायनामिक ब्रांच प्रेडिक्शन (Branch Prediction) से कम किया जाता है",
+      "नॉन-पाइपलाइन में"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Structural = resource conflict; Data = RAW/WAR/WAW operand dependency (solved by forwarding); Control = branch target unknown (solved by branch predictor + BTB).",
+    "explanation_hi": "स्ट्रक्चरल (संसाधन टकराव), डेटा (फ़ॉरवर्डिंग से हल), तथा कंट्रोल हैज़र्ड (शाखा पूर्वानुमान व BTB द्वारा हल)।",
+    "shortcut_en": "Structural = resource conflict; Data = RAW/WAR/WAW operand dependency (solved by forwarding); Control = branch target unknown (solved by bra",
+    "shortcut_hi": "स्ट्रक्चरल (संसाधन टकराव), डेटा (फ़ॉरवर्डिंग से हल), तथा कंट्रोल हैज़र्ड (शाखा पूर्वानुमान व BTB द्वारा हल)।",
+    "formula_text": "Hazards: Structural | Data (Forwarding) | Control (Branch Prediction)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.C.A. — Computer Science",
+    "topic_name": "Booth Multiplication & Microcode",
+    "difficulty": "moderate",
+    "question_en": "What is the advantage of Booth Multiplication Algorithm over basic shift-and-add binary multiplication?",
+    "question_hi": "सामान्य शिफ्ट-एंड-ऐड द्विआधारी गुणन की तुलना में बूथ गुणन एल्गोरिदम (Booth Algorithm) का क्या लाभ है?",
+    "options_en": [
+      "Works exclusively on unsigned positive floats",
+      "Uniformly multiplies BOTH positive and negative signed 2s complement numbers directly while skipping long runs of consecutive 1s",
+      "Requires no shift operations at all",
+      "Always doubles the number of additions required"
+    ],
+    "options_hi": [
+      "केवल अनसाइंड फ्लोट हेतु",
+      "यह धनात्मक व ऋणात्मक दोनों 2s कॉम्प्लिमेंट चिह्नित संख्याओं को सीधे गुणा करता है और लगातार 1 की लंबी श्रृंखलाओं को स्किप कर जोड़ घटाता है",
+      "शिफ्ट नहीं करता",
+      "जोड़ दोगुने करता है"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Booth replaces k consecutive 1s (e.g. 00111110 = +64 - 2) with just 1 subtraction and 1 addition!",
+    "explanation_hi": "बूथ एल्गोरिदम चिह्नित (2s कॉम्प्लिमेंट) संख्याओं पर सीधे चलता है और लगातार 1 के ब्लॉक को केवल दो संक्रियाओं (+ और -) में निपटा देता है।",
+    "shortcut_en": "Booth replaces k consecutive 1s (e.g. 00111110 = +64 - 2) with just 1 subtraction and 1 addition!",
+    "shortcut_hi": "बूथ एल्गोरिदम चिह्नित (2s कॉम्प्लिमेंट) संख्याओं पर सीधे चलता है और लगातार 1 के ब्लॉक को केवल दो संक्रियाओं (+ और -) में निपटा देता है।",
+    "formula_text": "Booth = Signed 2s complement multiplication + skips runs of 1s",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.C.A. — Computer Networks",
+    "topic_name": "Firewalls Stateful vs Stateless",
+    "difficulty": "moderate",
+    "question_en": "How does a Stateful Inspection Firewall provide stronger security than a simple Stateless Packet-Filtering Firewall?",
+    "question_hi": "स्टेटफुल इंस्पेक्शन फ़ायरवॉल एक साधारण स्टेटलेस पैकेट-फ़िल्टरिंग फ़ायरवॉल की तुलना में अधिक मजबूत सुरक्षा कैसे प्रदान करता है?",
+    "options_en": [
+      "Stateless firewalls decrypt all TLS traffic automatically",
+      "Stateful firewalls examine only Ethernet MAC addresses",
+      "Stateful firewalls track active connection state (TCP handshakes, session tables) allowing incoming packets only if they belong to an established valid session",
+      "Stateless firewalls run AI deep learning on every byte"
+    ],
+    "options_hi": [
+      "स्टेटलेस TLS डिक्रिप्ट करता है",
+      "केवल MAC देखता है",
+      "स्टेटफुल फ़ायरवॉल सक्रिय कनेक्शन अवस्था (TCP हैंडशेक व सेशन टेबल) ट्रैक करता है और केवल वैध स्थापित सत्र के उत्तर पैकेट्स को अंदर आने देता है",
+      "AI चलाता है"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Stateless filters inspect headers of each packet in isolation, making them vulnerable to spoofed ACK scans.",
+    "explanation_hi": "स्टेटलेस फ़ायरवॉल प्रत्येक पैकेट को अलग से देखता है, जबकि स्टेटफुल सक्रिय कनेक्शन की स्थिति याद रखता है।",
+    "shortcut_en": "Stateless filters inspect headers of each packet in isolation, making them vulnerable to spoofed ACK scans.",
+    "shortcut_hi": "स्टेटलेस फ़ायरवॉल प्रत्येक पैकेट को अलग से देखता है, जबकि स्टेटफुल सक्रिय कनेक्शन की स्थिति याद रखता है।",
+    "formula_text": "Stateless = Per-packet header rules | Stateful = Tracks active connections",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.C.A. — Computer Networks",
+    "topic_name": "Salt & Bcrypt Password Hashing",
+    "difficulty": "moderate",
+    "question_en": "Why MUST user passwords stored in a backend database be hashed with a unique per-user cryptographic Salt and slow adaptive KDF (like bcrypt or Argon2) instead of plain SHA-256?",
+    "question_hi": "बैकएंड डेटाबेस में उपयोगकर्ता पासवर्ड संग्रहीत करते समय सादे SHA-256 के बजाय अद्वितीय प्रति-उपयोगकर्ता सॉल्ट (Salt) और धीमे KDF (जैसे bcrypt या Argon2) का उपयोग क्यों करना चाहिए?",
+    "options_en": [
+      "Unique salts defeat precomputed Rainbow Tables & identical-password detection, while slow memory-hard KDFs resist GPU brute-force cracking",
+      "SHA-256 is reversible back to plaintext mathematically",
+      "Salts encrypt user session JWT tokens directly",
+      "Bcrypt speeds up password cracking by 1000x"
+    ],
+    "options_hi": [
+      "अद्वितीय सॉल्ट रेनबो टेबल हमलों को विफल करते हैं और धीमे KDF (bcrypt/Argon2) GPU ब्रूट-फोर्स क्रैकिंग को अत्यंत कठिन बना देते हैं",
+      "SHA-256 व्युत्क्रमणीय है",
+      "JWT एन्क्रिप्ट करते हैं",
+      "क्रैकिंग तेज होती है"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Fast GPU rigs compute billions of unsalted SHA-256 hashes/sec; Argon2id/bcrypt artificially adds compute/memory cost.",
+    "explanation_hi": "सादा SHA-256 GPU पर अत्यंत तेज होने से आसानी से ब्रूट-फोर्स हो जाता है; सॉल्ट + Argon2/bcrypt दोनों खतरे रोकते हैं।",
+    "shortcut_en": "Fast GPU rigs compute billions of unsalted SHA-256 hashes/sec; Argon2id/bcrypt artificially adds compute/memory cost.",
+    "shortcut_hi": "सादा SHA-256 GPU पर अत्यंत तेज होने से आसानी से ब्रूट-फोर्स हो जाता है; सॉल्ट + Argon2/bcrypt दोनों खतरे रोकते हैं।",
+    "formula_text": "Passwords -> Unique Salt + Slow Memory-Hard KDF (Argon2/bcrypt)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.C.A. — Computer Networks",
+    "topic_name": "Zero-Day & Principle of Least Priv",
+    "difficulty": "moderate",
+    "question_en": "What security design principle dictates that every user, script, and microservice should receive ONLY the minimum permissions strictly required to perform its authorized task?",
+    "question_hi": "कौन-सा सुरक्षा डिज़ाइन सिद्धांत कहता है कि प्रत्येक उपयोगकर्ता, स्क्रिप्ट और माइक्रोसर्विस को केवल अपने अधिकृत कार्य के लिए न्यूनतम आवश्यक अनुमतियाँ ही मिलनी चाहिए?",
+    "options_en": [
+      "Security through Obscurity",
+      "Open Relay Policy",
+      "Single Point of Trust",
+      "Principle of Least Privilege (PoLP)"
+    ],
+    "options_hi": [
+      "अस्पष्टता द्वारा सुरक्षा",
+      "ओपन रिले नीति",
+      "एकल विश्वास बिंदु",
+      "न्यूनतम विशेषाधिकार का सिद्धांत (Principle of Least Privilege)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Least Privilege limits blast radius if an account or service key gets compromised.",
+    "explanation_hi": "न्यूनतम विशेषाधिकार सिद्धांत किसी खाते के हैक होने पर होने वाले नुकसान के दायरे को सीमित रखता है।",
+    "shortcut_en": "Least Privilege limits blast radius if an account or service key gets compromised.",
+    "shortcut_hi": "न्यूनतम विशेषाधिकार सिद्धांत किसी खाते के हैक होने पर होने वाले नुकसान के दायरे को सीमित रखता है।",
+    "formula_text": "Minimum required access only = Principle of Least Privilege",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.C.A. — Computer Networks",
+    "topic_name": "Digital Signatures Integrity & Non-Repudiation",
+    "difficulty": "moderate",
+    "question_en": "When Alice digitally signs a document using her Private Key and Bob verifies it using Alice Public Key, which security properties are achieved?",
+    "question_hi": "जब एलिस अपनी निजी कुंजी (Private Key) से किसी दस्तावेज़ पर डिजिटल हस्ताक्षर करती है और बॉब उसकी सार्वजनिक कुंजी (Public Key) से सत्यापित करता है, तो कौन-से सुरक्षा गुण प्राप्त होते हैं?",
+    "options_en": [
+      "Confidentiality only, without Integrity",
+      "Alice can easily deny signing the message later",
+      "Authentication, Data Integrity, and Non-Repudiation (while NOT Confidentiality unless encrypted separately)",
+      "Bob uses Bob private key to verify Alice signature"
+    ],
+    "options_hi": [
+      "केवल गोपनीयता",
+      "एलिस बाद में मुकर सकती है",
+      "प्रमाणीकरण, डेटा अखंडता और गैर-अस्वीकार्यता (जबकि गोपनीयता अलग एन्क्रिप्शन के बिना नहीं मिलती)",
+      "बॉब अपनी निजी कुंजी से जांचता है"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Signing hashes the message and signs the digest with Sender Private Key; encrypting for Confidentiality uses Receiver Public Key.",
+    "explanation_hi": "डिजिटल हस्ताक्षर प्रेषक की निजी कुंजी से बनता है, जिससे प्रमाणीकरण, अखंडता और गैर-अस्वीकार्यता (Non-repudiation) सिद्ध होती है।",
+    "shortcut_en": "Signing hashes the message and signs the digest with Sender Private Key; encrypting for Confidentiality uses Receiver Public Key.",
+    "shortcut_hi": "डिजिटल हस्ताक्षर प्रेषक की निजी कुंजी से बनता है, जिससे प्रमाणीकरण, अखंडता और गैर-अस्वीकार्यता (Non-repudiation) सिद्ध होती है।",
+    "formula_text": "Sign = Sender Private Key (Auth+Integrity+Non-repudiation) | Encrypt = Receiver Public Key",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.Sc. — Environmental Studies",
+    "topic_name": "BOD vs COD Water Pollution",
+    "difficulty": "moderate",
+    "question_en": "In water quality analysis, why is Chemical Oxygen Demand (COD) of an industrial wastewater sample almost always GREATER than or equal to its 5-day Biochemical Oxygen Demand (BOD_5)?",
+    "question_hi": "जल गुणवत्ता विश्लेषण में किसी औद्योगिक अपशिष्ट जल के नमूने की रासायनिक ऑक्सीजन मांग (COD) लगभग सदैव उसकी 5-दिवसीय जैव रासायनिक ऑक्सीजन मांग (BOD_5) से अधिक या बराबर क्यों होती है?",
+    "options_en": [
+      "COD chemically oxidizes BOTH biodegradable AND non-biodegradable organic/inorganic matter via strong K2Cr2O7, whereas BOD measures only biologically degradable organics in 5 days",
+      "BOD uses boiling sulfuric acid while COD uses living algae",
+      "Microbes decompose plastic faster than dichromate oxidizes glucose",
+      "High BOD indicates ultra-pure drinking water"
+    ],
+    "options_hi": [
+      "COD प्रबल ऑक्सीकारक द्वारा जैव-निम्नीकरणीय व गैर-जैव-निम्नीकरणीय दोनों पदार्थों को ऑक्सीकृत करता है, जबकि BOD केवल 5 दिनों में सूक्ष्मजीवों द्वारा अपघट्य कार्बनिक पदार्थ मापता है",
+      "BOD उबलता अम्ल लेता है",
+      "सूक्ष्मजीव प्लास्टिक जल्दी तोड़ते हैं",
+      "उच्च BOD शुद्ध जल है"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Clean unpolluted water has BOD < 5 ppm; polluted sewage shows BOD > 17 ppm; COD >= BOD always.",
+    "explanation_hi": "COD जैव-अपघट्य व अनपघट्य दोनों कार्बनिक पदार्थों को मापता है, अतः COD सदैव BOD से बड़ा या बराबर होता है।",
+    "shortcut_en": "Clean unpolluted water has BOD < 5 ppm; polluted sewage shows BOD > 17 ppm; COD >= BOD always.",
+    "shortcut_hi": "COD जैव-अपघट्य व अनपघट्य दोनों कार्बनिक पदार्थों को मापता है, अतः COD सदैव BOD से बड़ा या बराबर होता है।",
+    "formula_text": "COD >= BOD (Clean water BOD < 5 ppm)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.Sc. — Environmental Studies",
+    "topic_name": "Photochemical vs Classical Smog",
+    "difficulty": "moderate",
+    "question_en": "Contrast Classical (London / Sulphurous) Smog vs Photochemical (Los Angeles) Smog in chemistry and atmospheric conditions:",
+    "question_hi": "रासायनिक प्रकृति और मौसमी परिस्थितियों में शास्त्रीय (लंदन/सल्फरस) धूम-कोहरे बनाम प्रकाश-रासायनिक (लॉस एंजेलिस) धूम-कोहरे की तुलना कीजिए:",
+    "options_en": [
+      "Photochemical smog occurs exclusively during dark humid winter nights",
+      "Classical smog is strongly oxidizing due to Ozone and PAN",
+      "Both contain zero nitrogen oxides or sulfur",
+      "Classical Smog = cool humid climate, SO2 + smoke + fog (REDUCING); Photochemical Smog = warm dry sunny climate, NOx + VOCs -> Ozone + PAN (OXIDIZING)"
+    ],
+    "options_hi": [
+      "प्रकाश-रासायनिक केवल अंधेरी ठंडी रात में",
+      "शास्त्रीय में ओज़ोन अधिक",
+      "कोई ऑक्साइड नहीं",
+      "शास्त्रीय धूम-कोहरा: ठंडी नम जलवायु, SO2 + धुआँ (अपचायक); प्रकाश-रासायनिक: गर्म धूप वाली जलवायु, NOx + हाइड्रोकार्बन -> ओज़ोन व PAN (ऑक्सीकारक)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Photochemical smog produces irritating eye-stinging O3, acrolein, formaldehyde, and Peroxyacetyl Nitrate (PAN) under bright UV sunlight.",
+    "explanation_hi": "शास्त्रीय स्मॉग ठंडे नमी वाले मौसम में SO2 से (अपचायक), जबकि प्रकाश-रासायनिक स्मॉग तेज धूप में NOx व हाइड्रोकार्बन से O3 व PAN बनाकर (ऑक्सीकारक) बनता है।",
+    "shortcut_en": "Photochemical smog produces irritating eye-stinging O3, acrolein, formaldehyde, and Peroxyacetyl Nitrate (PAN) under bright UV sunlight.",
+    "shortcut_hi": "शास्त्रीय स्मॉग ठंडे नमी वाले मौसम में SO2 से (अपचायक), जबकि प्रकाश-रासायनिक स्मॉग तेज धूप में NOx व हाइड्रोकार्बन से O3 व PAN बनाकर (ऑक्सीक",
+    "formula_text": "Classical=Cold/SO2/Reducing | Photochemical=Sunny/NOx+VOC->O3+PAN/Oxidizing",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.Sc. — Environmental Studies",
+    "topic_name": "Ramsar Wetlands & IUCN Categories",
+    "difficulty": "moderate",
+    "question_en": "In the IUCN Red List classification, what do \"Critically Endangered\" vs \"Endangered\" vs \"Vulnerable\" represent, and which international convention specifically protects Wetlands of international importance?",
+    "question_hi": "IUCN रेड लिस्ट में \"घोर संकटग्रस्त\", \"संकटग्रस्त\" और \"सुभेद्य\" क्या दर्शाते हैं, और कौन-सी अंतर्राष्ट्रीय संधि विशेष रूप से आर्द्रभूमियों (Wetlands) की रक्षा करती है?",
+    "options_en": [
+      "CITES protects wetlands while Ramsar tracks air pollution",
+      "Three Threatened extinction-risk tiers; Ramsar Convention (1971, Iran) protects Wetlands",
+      "IUCN Threatened includes Extinct and Least Concern only",
+      "Basel Convention protects coral reefs"
+    ],
+    "options_hi": [
+      "CITES आर्द्रभूमि हेतु",
+      "संकट की तीन श्रेणियाँ; रामसर कन्वेंशन (1971, ईरान) आर्द्रभूमियों का संरक्षण करता है",
+      "केवल विलुप्त शामिल",
+      "बेसल प्रवाल हेतु"
+    ],
+    "correct_option": 1,
+    "explanation_en": "IUCN Red List Threatened umbrella = CR, EN, VU; Ramsar Convention (signed 2 Feb 1971 in Ramsar, Iran -> World Wetlands Day on Feb 2) protects Wetlands.",
+    "explanation_hi": "IUCN संकटग्रस्त श्रेणियाँ CR, EN, VU हैं तथा 2 फरवरी 1971 को ईरान के रामसर में हुई रामसर संधि आर्द्रभूमियों के संरक्षण हेतु है।",
+    "shortcut_en": "IUCN Red List Threatened umbrella = CR, EN, VU; Ramsar Convention (signed 2 Feb 1971 in Ramsar, Iran -> World Wetlands Day on Feb 2) protect",
+    "shortcut_hi": "IUCN संकटग्रस्त श्रेणियाँ CR, EN, VU हैं तथा 2 फरवरी 1971 को ईरान के रामसर में हुई रामसर संधि आर्द्रभूमियों के संरक्षण हेतु है।",
+    "formula_text": "IUCN Threatened = CR, EN, VU | Wetlands = Ramsar (2 Feb 1971)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.Sc. — Research Methodology",
+    "topic_name": "Type I vs Type II Statistical Errors",
+    "difficulty": "moderate",
+    "question_en": "Define Type I Error (alpha) and Type II Error (beta) in statistical hypothesis testing:",
+    "question_hi": "सांख्यिकीय परिकल्पना परीक्षण में टाइप-I त्रुटि (alpha) और टाइप-II त्रुटि (beta) को परिभाषित कीजिए:",
+    "options_en": [
+      "Type I = Accepting false H_0; Type II = Rejecting true H_0",
+      "Both mean setting sample size too large",
+      "Type I = Rejecting a TRUE Null Hypothesis H_0 (False Positive); Type II = Failing to reject a FALSE Null Hypothesis H_0 (False Negative)",
+      "Lowering alpha automatically shrinks beta to zero"
+    ],
+    "options_hi": [
+      "टाइप-I असत्य H_0 स्वीकारना",
+      "दोनों बड़ा नमूना",
+      "टाइप-I = सत्य शून्य परिकल्पना H_0 को अस्वीकार करना (False Positive); टाइप-II = असत्य H_0 को अस्वीकार न कर पाना (False Negative)",
+      "alpha घटाने पर beta शून्य"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Power of a test = 1 - beta. At fixed sample size n, tightening alpha (say 0.05 -> 0.01) increases beta.",
+    "explanation_hi": "टाइप-I (alpha) सत्य H_0 को गलत ठहराना है; टाइप-II (beta) गलत H_0 को पकड़ न पाना है (परीक्षण की शक्ति = 1 - beta)।",
+    "shortcut_en": "Power of a test = 1 - beta. At fixed sample size n, tightening alpha (say 0.05 -> 0.01) increases beta.",
+    "shortcut_hi": "टाइप-I (alpha) सत्य H_0 को गलत ठहराना है; टाइप-II (beta) गलत H_0 को पकड़ न पाना है (परीक्षण की शक्ति = 1 - beta)।",
+    "formula_text": "Type I = Reject True H0 | Type II = Fail to Reject False H0",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.Sc. — Research Methodology",
+    "topic_name": "Measurement Scales NOIR",
+    "difficulty": "moderate",
+    "question_en": "Arrange Stevens four scales of measurement from lowest information content to highest, noting which first introduces a TRUE absolute zero:",
+    "question_hi": "स्टीवेंस के चार मापन स्तरों को न्यूनतम से अधिकतम जानकारी क्रम में व्यवस्थित कीजिए तथा बताइए कि किस स्तर में पहली बार वास्तविक निरपेक्ष शून्य (True Zero) आता है?",
+    "options_en": [
+      "Nominal < Ordinal < Interval < Ratio (True absolute zero starts at Ratio scale!)",
+      "Ordinal < Nominal < Ratio < Interval",
+      "Interval scale already has a true absolute zero (like 0 deg C)",
+      "Nominal < Interval < Ordinal < Ratio"
+    ],
+    "options_hi": [
+      "नामित (Nominal) < क्रमित (Ordinal) < अंतराल (Interval) < अनुपात (Ratio — वास्तविक शून्य अनुपात स्तर पर!)",
+      "क्रमित < नामित",
+      "अंतराल में वास्तविक शून्य",
+      "नामित < अंतराल < क्रमित"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Nominal=categories (blood group); Ordinal=rank order (grades); Interval=equal gaps, arbitrary zero (Celsius temp); Ratio=true zero allowing ratios like \"twice as heavy\" (Kelvin, mass, income).",
+    "explanation_hi": "नामित (नाम), क्रमित (रैंक), अंतराल (समान अंतर पर कृत्रिम शून्य जैसे °C), अनुपात (वास्तविक शून्य जैसे किग्रा, केल्विन, आयु)।",
+    "shortcut_en": "Nominal=categories (blood group); Ordinal=rank order (grades); Interval=equal gaps, arbitrary zero (Celsius temp); Ratio=true zero allowing ",
+    "shortcut_hi": "नामित (नाम), क्रमित (रैंक), अंतराल (समान अंतर पर कृत्रिम शून्य जैसे °C), अनुपात (वास्तविक शून्य जैसे किग्रा, केल्विन, आयु)।",
+    "formula_text": "NOIR: Nominal < Ordinal < Interval (arbitrary 0) < Ratio (True 0)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.Sc. — Research Methodology",
+    "topic_name": "Sampling Probability vs Non-Probability",
+    "difficulty": "moderate",
+    "question_en": "Which of the following sampling designs is strictly a PROBABILITY sampling method (giving every member a known non-zero selection chance) vs Non-Probability?",
+    "question_hi": "निम्नलिखित में से कौन-सी प्रतिचयन (Sampling) विधि पूर्णतः प्रायिकता प्रतिचयन (Probability Sampling) है बनाम गैर-प्रायिकता प्रतिचयन?",
+    "options_en": [
+      "Convenience and Quota Sampling are Probability methods",
+      "Purposive Judgment Sampling ensures zero selection bias",
+      "Simple Random Sampling is Non-Probability",
+      "Stratified Random Sampling is Probability sampling; Snowball and Convenience Sampling are Non-Probability"
+    ],
+    "options_hi": [
+      "सुविधा व कोटा प्रायिकता हैं",
+      "उद्देश्यपूर्ण पक्षपात रहित",
+      "सरल यादृच्छिक गैर-प्रायिकता",
+      "स्तरीकृत यादृच्छिक प्रतिचयन (Stratified Random) प्रायिकता प्रतिचयन है; स्नोबॉल व सुविधा प्रतिचयन गैर-प्रायिकता हैं"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Probability: Simple Random, Systematic, Stratified, Cluster. Non-Probability: Convenience, Purposive, Quota, Snowball.",
+    "explanation_hi": "प्रायिकता प्रतिचयन: सरल यादृच्छिक, व्यवस्थित, स्तरीकृत, क्लस्टर। गैर-प्रायिकता: सुविधा, कोटा, स्नोबॉल।",
+    "shortcut_en": "Probability: Simple Random, Systematic, Stratified, Cluster. Non-Probability: Convenience, Purposive, Quota, Snowball.",
+    "shortcut_hi": "प्रायिकता प्रतिचयन: सरल यादृच्छिक, व्यवस्थित, स्तरीकृत, क्लस्टर। गैर-प्रायिकता: सुविधा, कोटा, स्नोबॉल।",
+    "formula_text": "Prob: SRS, Stratified, Cluster, Systematic | Non-Prob: Convenience, Quota, Snowball",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.Sc. — Research Methodology",
+    "topic_name": "Mean Median Mode Skewness",
+    "difficulty": "moderate",
+    "question_en": "In a unimodal positively skewed (right-skewed) empirical distribution such as household income, how do Mean, Median, and Mode typically order?",
+    "question_hi": "एकपदी धनात्मक विषम (दाएं झुके) बंटन जैसे घरेलू आय वितरण में माध्य (Mean), माध्यिका (Median) और बहुलक (Mode) किस क्रम में होते हैं?",
+    "options_en": [
+      "Mean > Median > Mode",
+      "Mode > Median > Mean",
+      "Mean = Median = Mode",
+      "Median > Mean > Mode"
+    ],
+    "options_hi": [
+      "माध्य (Mean) > माध्यिका (Median) > बहुलक (Mode)",
+      "बहुलक > माध्यिका > माध्य",
+      "तीनों बराबर",
+      "माध्यिका > माध्य > बहुलक"
+    ],
+    "correct_option": 0,
+    "explanation_en": "High right-tail outliers pull Mean upward most strongly, keeping Median in the middle and Mode at the peak: Mean > Median > Mode (Left-skewed reverses: Mean < Median < Mode).",
+    "explanation_hi": "दाईं पूंछ के बड़े मान माध्य को सबसे अधिक दाईं ओर खींचते हैं, अतः धनात्मक विषमता में माध्य > माध्यिका > बहुलक होता है।",
+    "shortcut_en": "High right-tail outliers pull Mean upward most strongly, keeping Median in the middle and Mode at the peak: Mean > Median > Mode (Left-skewe",
+    "shortcut_hi": "दाईं पूंछ के बड़े मान माध्य को सबसे अधिक दाईं ओर खींचते हैं, अतः धनात्मक विषमता में माध्य > माध्यिका > बहुलक होता है।",
+    "formula_text": "Right-skewed: Mean > Median > Mode | Left-skewed: Mean < Median < Mode",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.Sc. — Research Methodology",
+    "topic_name": "ANOVA vs t-test Purpose",
+    "difficulty": "moderate",
+    "question_en": "When testing whether the mean crop yields across FOUR different fertilizer treatments differ significantly without inflating Type I error, which statistical test is appropriate?",
+    "question_hi": "जब टाइप-I त्रुटि बढ़ाए बिना चार अलग-अलग उर्वरक उपचारों के औसत फसल उत्पादन में सार्थक अंतर की जांच करनी हो, तो कौन-सा सांख्यिकीय परीक्षण उपयुक्त है?",
+    "options_en": [
+      "Running six separate pairwise Student t-tests without correction",
+      "One-way ANOVA (F-test)",
+      "Simple Pearson correlation r",
+      "Chi-square test on raw yields directly"
+    ],
+    "options_hi": [
+      "छह अलग t-टेस्ट चलाना",
+      "एक-तरफा प्रसरण विश्लेषण — One-way ANOVA (F-परीक्षण)",
+      "पियर्सन सहसंबंध",
+      "काई-स्क्वायर"
+    ],
+    "correct_option": 1,
+    "explanation_en": "ANOVA compares 3 or more group means simultaneously via Between-group vs Within-group variance ratio (F-statistic).",
+    "explanation_hi": "तीन या अधिक समूहों के माध्यों की एक साथ तुलना करने हेतु One-way ANOVA (F-टेस्ट) का उपयोग किया जाता है।",
+    "shortcut_en": "ANOVA compares 3 or more group means simultaneously via Between-group vs Within-group variance ratio (F-statistic).",
+    "shortcut_hi": "तीन या अधिक समूहों के माध्यों की एक साथ तुलना करने हेतु One-way ANOVA (F-टेस्ट) का उपयोग किया जाता है।",
+    "formula_text": "2 means -> t-test | 3+ means -> ANOVA (F-test)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.C.A. — Computer Science",
+    "topic_name": "Little vs Big Endian & Amdahl",
+    "difficulty": "moderate",
+    "question_en": "According to Amdahl Law, if 80% of a program can be parallelized across an infinite number of CPU cores while 20% remains strictly sequential, what is the MAXIMUM possible speedup?",
+    "question_hi": "अमडाल के नियम (Amdahl Law) के अनुसार यदि किसी प्रोग्राम का 80% भाग समानांतर (Parallel) किया जा सकता है जबकि 20% भाग अनिवार्यतः अनुक्रमिक (Sequential) है, तो अनंत कोर होने पर भी अधिकतम संभव गति-वृद्धि (Speedup) क्या होगी?",
+    "options_en": [
+      "80x",
+      "20x",
+      "5x",
+      "Unlimited"
+    ],
+    "options_hi": [
+      "80x",
+      "20x",
+      "5x",
+      "असीमित"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Amdahl ceiling as N -> infinity: Speedup_max = 1 / (1 - P) = 1 / 0.20 = 5x.",
+    "explanation_hi": "अमडाल नियम से अधिकतम स्पीडअप = 1 / (1 - 0.80) = 1 / 0.20 = 5 गुना (अनुक्रमिक भाग सीमा तय करता है)।",
+    "shortcut_en": "Amdahl ceiling as N -> infinity: Speedup_max = 1 / (1 - P) = 1 / 0.20 = 5x.",
+    "shortcut_hi": "अमडाल नियम से अधिकतम स्पीडअप = 1 / (1 - 0.80) = 1 / 0.20 = 5 गुना (अनुक्रमिक भाग सीमा तय करता है)।",
+    "formula_text": "Amdahl max speedup = 1 / serial_fraction",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.C.A. — Mathematics",
+    "topic_name": "Inclusion-Exclusion Derangements",
+    "difficulty": "hard",
+    "question_en": "Four students hand in their admit cards and the proctor redistributes them completely at random. In how many ways can NO student receive his or her OWN admit card (Derangement D_4)?",
+    "question_hi": "चार छात्र अपने प्रवेश पत्र जमा करते हैं और निरीक्षक उन्हें यादृच्छया वापस बांटता है। कितने तरीकों से किसी भी छात्र को अपना स्वयं का प्रवेश पत्र न मिले (अपविन्यास D_4)?",
+    "options_en": [
+      "8 ways",
+      "12 ways",
+      "15 ways",
+      "9 ways"
+    ],
+    "options_hi": [
+      "8 तरीके",
+      "12 तरीके",
+      "15 तरीके",
+      "9 तरीके"
+    ],
+    "correct_option": 3,
+    "explanation_en": "D_n = n! * [1 - 1/1! + 1/2! - 1/3! + ... + (-1)^n / n!]. For n = 4: 24 * (1 - 1 + 1/2 - 1/6 + 1/24) = 12 - 4 + 1 = 9.",
+    "explanation_hi": "अपविन्यास सूत्र से D_4 = 4! * (1/2! - 1/3! + 1/4!) = 12 - 4 + 1 = 9 तरीके (D_1=0, D_2=1, D_3=2, D_4=9, D_5=44)।",
+    "shortcut_en": "D_n = n! * [1 - 1/1! + 1/2! - 1/3! + ... + (-1)^n / n!]. For n = 4: 24 * (1 - 1 + 1/2 - 1/6 + 1/24) = 12 - 4 + 1 = 9.",
+    "shortcut_hi": "अपविन्यास सूत्र से D_4 = 4! * (1/2! - 1/3! + 1/4!) = 12 - 4 + 1 = 9 तरीके (D_1=0, D_2=1, D_3=2, D_4=9, D_5=44)।",
+    "formula_text": "Derangement: D1=0, D2=1, D3=2, D4=9, D5=44",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.C.A. — Mathematics",
+    "topic_name": "Chromatic Polynomial of Cycle C4",
+    "difficulty": "hard",
+    "question_en": "Using proper vertex coloring of the 4-vertex cycle graph C_4 with k = 3 available colours, in how many distinct ways can C_4 be properly colored?",
+    "question_hi": "4-शीर्ष चक्र ग्राफ C_4 को k = 3 उपलब्ध रंगों से कितने भिन्न तरीकों से ठीक से (कोई दो संलग्न शीर्ष समान रंग न हों) रंगा जा सकता है?",
+    "options_en": [
+      "12 ways",
+      "18 ways",
+      "24 ways",
+      "6 ways"
+    ],
+    "options_hi": [
+      "12 तरीके",
+      "18 तरीके",
+      "24 तरीके",
+      "6 तरीके"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Chromatic polynomial of cycle C_n is P(C_n, k) = (k - 1)^n + (-1)^n (k - 1). For n = 4, k = 3: 2^4 + (+1)*2 = 16 + 2 = 18.",
+    "explanation_hi": "चक्र C_4 का क्रोमैटिक बहुपद (k-1)^4 + (k-1) है। k = 3 पर 2^4 + 2 = 16 + 2 = 18 तरीके।",
+    "shortcut_en": "Chromatic polynomial of cycle C_n is P(C_n, k) = (k - 1)^n + (-1)^n (k - 1). For n = 4, k = 3: 2^4 + (+1)*2 = 16 + 2 = 18.",
+    "shortcut_hi": "चक्र C_4 का क्रोमैटिक बहुपद (k-1)^4 + (k-1) है। k = 3 पर 2^4 + 2 = 16 + 2 = 18 तरीके।",
+    "formula_text": "P(C_n, k) = (k-1)^n + (-1)^n (k-1)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.C.A. — Mathematics",
+    "topic_name": "Catalan Number BST & Parens",
+    "difficulty": "hard",
+    "question_en": "Using the Catalan number formula C_n = (1/(n+1)) * C(2n, n), how many structurally distinct Binary Search Trees (BSTs) can be formed using 4 distinct sorted keys {1, 2, 3, 4}?",
+    "question_hi": "कैटलन संख्या सूत्र C_n = (1/(n+1)) * C(2n, n) का उपयोग कर 4 भिन्न कुंजियों {1, 2, 3, 4} से कितने संरचनात्मक रूप से भिन्न बाइनरी सर्च ट्री (BST) बन सकते हैं?",
+    "options_en": [
+      "14",
+      "5",
+      "24",
+      "42"
+    ],
+    "options_hi": [
+      "14",
+      "5",
+      "24",
+      "42"
+    ],
+    "correct_option": 0,
+    "explanation_en": "C_4 = C(8, 4) / 5 = 70 / 5 = 14 (sequence C_0=1, C_1=1, C_2=2, C_3=5, C_4=14, C_5=42).",
+    "explanation_hi": "4 कुंजियों से बने भिन्न BST की संख्या कैटलन संख्या C_4 = C(8,4)/5 = 70/5 = 14 होती है।",
+    "shortcut_en": "C_4 = C(8, 4) / 5 = 70 / 5 = 14 (sequence C_0=1, C_1=1, C_2=2, C_3=5, C_4=14, C_5=42).",
+    "shortcut_hi": "4 कुंजियों से बने भिन्न BST की संख्या कैटलन संख्या C_4 = C(8,4)/5 = 70/5 = 14 होती है।",
+    "formula_text": "Catalan C_n = C(2n, n) / (n + 1): 1, 1, 2, 5, 14, 42",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.C.A. — Computer Science",
+    "topic_name": "AMAT Multi-Level Cache Calculation",
+    "difficulty": "hard",
+    "question_en": "A processor has L1 Cache (hit time 1 ns, local miss rate 10%), L2 Cache (hit time 10 ns, local miss rate 20%), and Main Memory (access penalty 100 ns). Calculate the Average Memory Access Time (AMAT).",
+    "question_hi": "एक प्रोसेसर में L1 कैश (हिट समय 1 ns, मिस दर 10%), L2 कैश (हिट समय 10 ns, स्थानीय मिस दर 20%) और मुख्य मेमोरी (100 ns) है। औसत मेमोरी एक्सेस समय (AMAT) ज्ञात कीजिए।",
+    "options_en": [
+      "12.0 ns",
+      "2.0 ns",
+      "4.0 ns",
+      "11.0 ns"
+    ],
+    "options_hi": [
+      "12.0 ns",
+      "2.0 ns",
+      "4.0 ns",
+      "11.0 ns"
+    ],
+    "correct_option": 2,
+    "explanation_en": "AMAT = Hit_L1 + Miss_L1 * (Hit_L2 + Miss_L2 * Miss_Penalty_Mem) = 1 + 0.10 * (10 + 0.20 * 100) = 1 + 0.10 * (10 + 20) = 1 + 3.0 = 4.0 ns.",
+    "explanation_hi": "AMAT = 1 + 0.10 * (10 + 0.20 * 100) = 1 + 0.10 * 30 = 1 + 3 = 4.0 ns।",
+    "shortcut_en": "AMAT = Hit_L1 + Miss_L1 * (Hit_L2 + Miss_L2 * Miss_Penalty_Mem) = 1 + 0.10 * (10 + 0.20 * 100) = 1 + 0.10 * (10 + 20) = 1 + 3.0 = 4.0 ns.",
+    "shortcut_hi": "AMAT = 1 + 0.10 * (10 + 0.20 * 100) = 1 + 0.10 * 30 = 1 + 3 = 4.0 ns।",
+    "formula_text": "AMAT = H1 + M1*(H2 + M2*Mem)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.C.A. — Computer Science",
+    "topic_name": "RAID 0, 1, 5, 6 Fault Tolerance",
+    "difficulty": "hard",
+    "question_en": "An enterprise storage array uses 5 identical 4 TB disks in a RAID-5 configuration (distributed single parity). What are its usable storage capacity and drive-failure tolerance?",
+    "question_hi": "एक एंटरप्राइज स्टोरेज एरे RAID-5 विन्यास में 5 समान 4 TB डिस्क का उपयोग करता है। इसकी उपयोग योग्य भंडारण क्षमता और ड्राइव विफलता सहनशीलता कितनी होगी?",
+    "options_en": [
+      "20 TB usable; tolerates 0 failures",
+      "12 TB usable; tolerates 2 simultaneous disk failures",
+      "10 TB usable; RAID-1 mirroring",
+      "16 TB usable; tolerates 1 simultaneous disk failure without data loss"
+    ],
+    "options_hi": [
+      "20 TB, 0 सहनशीलता",
+      "12 TB, 2 विफलता",
+      "10 TB मिररिंग",
+      "16 TB उपयोगी क्षमता; बिना डेटा हानि के 1 डिस्क विफलता सहन कर सकता है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "RAID-5 uses 1 disk-equivalent for distributed XOR parity across N disks => usable = (N - 1)*C = 4 * 4 = 16 TB, tolerates 1 failed drive (RAID-6 gives N - 2 and tolerates 2).",
+    "explanation_hi": "RAID-5 में 1 डिस्क के बराबर वितरित समता (Parity) रखी जाती है, अतः क्षमता (5-1)*4 = 16 TB और यह 1 डिस्क खराबी सह सकता है (RAID-6 दो खराबियाँ सह सकता है)।",
+    "shortcut_en": "RAID-5 uses 1 disk-equivalent for distributed XOR parity across N disks => usable = (N - 1)*C = 4 * 4 = 16 TB, tolerates 1 failed drive (RAI",
+    "shortcut_hi": "RAID-5 में 1 डिस्क के बराबर वितरित समता (Parity) रखी जाती है, अतः क्षमता (5-1)*4 = 16 TB और यह 1 डिस्क खराबी सह सकता है (RAID-6 दो खराबियाँ ",
+    "formula_text": "RAID-5: (N-1) capacity, 1 fault | RAID-6: (N-2), 2 faults",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.C.A. — Computer Networks",
+    "topic_name": "RSA Public Key Encryption Numerical",
+    "difficulty": "hard",
+    "question_en": "In RSA cryptography, choose primes p = 3, q = 11, giving n = 33 and Euler totient phi(n) = 20. If public exponent e = 3, find the private decryption exponent d such that (e * d) mod 20 = 1.",
+    "question_hi": "RSA क्रिप्टोग्राफी में अभाज्य p = 3, q = 11 (अतः n = 33, phi(n) = 20) चुनें। यदि सार्वजनिक घातांक e = 3 है, तो निजी घातांक d ज्ञात करें जहाँ (e * d) mod 20 = 1 हो।",
+    "options_en": [
+      "3",
+      "7",
+      "11",
+      "17"
+    ],
+    "options_hi": [
+      "3",
+      "7",
+      "11",
+      "17"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Test (3 * d) mod 20 = 1: 3 * 7 = 21 = 1 (mod 20), so d = 7!",
+    "explanation_hi": "(3 * d) mod 20 = 1 के लिए 3 * 7 = 21 = 1 (mod 20), अतः निजी कुंजी d = 7 है।",
+    "shortcut_en": "Test (3 * d) mod 20 = 1: 3 * 7 = 21 = 1 (mod 20), so d = 7!",
+    "shortcut_hi": "(3 * d) mod 20 = 1 के लिए 3 * 7 = 21 = 1 (mod 20), अतः निजी कुंजी d = 7 है।",
+    "formula_text": "RSA: d = e^(-1) mod phi(n)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.C.A. — Computer Networks",
+    "topic_name": "Diffie-Hellman Shared Key Exchange",
+    "difficulty": "hard",
+    "question_en": "In Diffie-Hellman Key Exchange with public prime p = 23 and generator g = 5: Alice picks secret a = 6 (sends A = 5^6 mod 23 = 8) and Bob picks secret b = 15 (sends B = 5^15 mod 23 = 19). Compute their shared secret key K = B^a mod 23.",
+    "question_hi": "डिफी-हेलमैन कुंजी विनिमय में p = 23, g = 5 है। एलिस ने गुप्त a = 6 (सार्वजनिक A = 8) व बॉब ने b = 15 (सार्वजनिक B = 19) चुना। साझा गुप्त कुंजी K = B^a mod 23 ज्ञात करें।",
+    "options_en": [
+      "2",
+      "8",
+      "19",
+      "12"
+    ],
+    "options_hi": [
+      "2",
+      "8",
+      "19",
+      "12"
+    ],
+    "correct_option": 0,
+    "explanation_en": "K = 19^6 mod 23. Note 19 = -4 (mod 23), so (-4)^6 = 4^6 = (16)^3 = (-7)^3 (mod 23). (-7)^2 = 49 = 3 (mod 23); 3 * (-7) = -21 = 2 (mod 23)!",
+    "explanation_hi": "K = 19^6 mod 23 = (-4)^6 mod 23 = 4096 mod 23 = 2।",
+    "shortcut_en": "K = 19^6 mod 23. Note 19 = -4 (mod 23), so (-4)^6 = 4^6 = (16)^3 = (-7)^3 (mod 23). (-7)^2 = 49 = 3 (mod 23); 3 * (-7) = -21 = 2 (mod 23)!",
+    "shortcut_hi": "K = 19^6 mod 23 = (-4)^6 mod 23 = 4096 mod 23 = 2।",
+    "formula_text": "Diffie-Hellman Shared Secret K = (g^(ab)) mod p",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.Sc. — Environmental Studies",
+    "topic_name": "Species Diversity Shannon Index",
+    "difficulty": "hard",
+    "question_en": "Compare Alpha, Beta, and Gamma Diversity as defined by R.H. Whittaker in Biodiversity Ecology:",
+    "question_hi": "जैव विविधता पारिस्थितिकी में आर.एच. व्हिटेकर द्वारा परिभाषित अल्फा, बीटा और गामा विविधता की सही तुलना कीजिए:",
+    "options_en": [
+      "Gamma measures diversity inside 1 single square meter only",
+      "Beta equals total global species count",
+      "Alpha measures turnover rate between continents",
+      "Alpha = diversity WITHIN a single local habitat/community; Beta = species turnover BETWEEN adjacent habitats; Gamma = overall regional diversity across an entire landscape"
+    ],
+    "options_hi": [
+      "गामा एक वर्ग मीटर हेतु",
+      "बीटा कुल वैश्विक विविधता",
+      "अल्फा महाद्वीपीय बदलाव",
+      "अल्फा = एक स्थानीय आवास के भीतर विविधता; बीटा = दो आसन्न आवासों के बीच प्रजाति परिवर्तन की दर; गामा = संपूर्ण भूदृश्य की कुल क्षेत्रीय विविधता"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Whittaker relation: Gamma = Alpha * Beta (conceptually combining local richness and habitat turnover).",
+    "explanation_hi": "अल्फा स्थानीय समुदाय की समृद्धि, बीटा दो आवासों के बीच प्रजाति बदलाव, और गामा पूरे भौगोलिक क्षेत्र की कुल विविधता को दर्शाती है।",
+    "shortcut_en": "Whittaker relation: Gamma = Alpha * Beta (conceptually combining local richness and habitat turnover).",
+    "shortcut_hi": "अल्फा स्थानीय समुदाय की समृद्धि, बीटा दो आवासों के बीच प्रजाति बदलाव, और गामा पूरे भौगोलिक क्षेत्र की कुल विविधता को दर्शाती है।",
+    "formula_text": "Alpha (within) | Beta (between/turnover) | Gamma (landscape total)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.Sc. — Research Methodology",
+    "topic_name": "Standard Error & Sample Size Quad",
+    "difficulty": "hard",
+    "question_en": "If a survey researcher wants to cut the Standard Error of the Mean (SE = sigma / sqrt(n)) in HALF (reduce margin of error by factor of 2), by what factor must the random sample size n be multiplied?",
+    "question_hi": "यदि कोई सर्वेक्षण शोधकर्ता माध्य की मानक त्रुटि (SE = sigma / sqrt(n)) को आधा करना चाहता है, तो उसे यादृच्छिक नमूना आकार n को कितने गुना बढ़ाना होगा?",
+    "options_en": [
+      "2 times (doubled)",
+      "4 times (quadrupled)",
+      "8 times",
+      "1.41 times"
+    ],
+    "options_hi": [
+      "2 गुना",
+      "4 गुना (चौगुना)",
+      "8 गुना",
+      "1.41 गुना"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Because SE scales inversely with sqrt(n), cutting SE by 1/2 requires sqrt(n_new) = 2 * sqrt(n_old) => n_new = 4 * n_old.",
+    "explanation_hi": "चूंकि मानक त्रुटि 1 / sqrt(n) के समानुपाती है, अतः त्रुटि आधी करने के लिए नमूना आकार n को 2^2 = 4 गुना करना आवश्यक है।",
+    "shortcut_en": "Because SE scales inversely with sqrt(n), cutting SE by 1/2 requires sqrt(n_new) = 2 * sqrt(n_old) => n_new = 4 * n_old.",
+    "shortcut_hi": "चूंकि मानक त्रुटि 1 / sqrt(n) के समानुपाती है, अतः त्रुटि आधी करने के लिए नमूना आकार n को 2^2 = 4 गुना करना आवश्यक है।",
+    "formula_text": "SE ~ 1/sqrt(n) -> Halve error => 4x sample size",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 Core II",
+    "subject_name": "Interdisciplinary NEP-2020",
+    "chapter_name": "B.Sc. — Research Methodology",
+    "topic_name": "Plagiarism & Impact Factor Bibliometrics",
+    "difficulty": "hard",
+    "question_en": "What does an academic researcher h-index = 15 (proposed by Jorge Hirsch) specifically guarantee?",
+    "question_hi": "शोध पत्रिका व लेखक मूल्यांकन में किसी शोधकर्ता का h-इंडेक्स = 15 (जॉर्ज हिर्श द्वारा प्रस्तावित) सटीक रूप से क्या सुनिश्चित करता है?",
+    "options_en": [
+      "The researcher has received exactly 15 total citations across all papers combined",
+      "The researcher holds 15 PhD degrees",
+      "The researcher has published at least 15 papers, each of which has been cited at least 15 times",
+      "The journal Impact Factor equals 15.0"
+    ],
+    "options_hi": [
+      "कुल केवल 15 उद्धरण",
+      "15 पीएचडी डिग्रियाँ",
+      "शोधकर्ता ने कम से कम 15 ऐसे शोधपत्र प्रकाशित किए हैं जिनमें से प्रत्येक को कम से कम 15 बार उद्धृत (Cite) किया गया है",
+      "इम्पैक्ट फैक्टर 15"
+    ],
+    "correct_option": 2,
+    "explanation_en": "h-index balances productivity (number of papers) and impact (citations per paper), resisting distortion from one single blockbuster review paper.",
+    "explanation_hi": "h-इंडेक्स उत्पादकता और प्रभाव को संतुलित करता है: h = 15 का अर्थ है कम से कम 15 पेपर जिनके प्रत्येक के >= 15 साइटेशन हैं।",
+    "shortcut_en": "h-index balances productivity (number of papers) and impact (citations per paper), resisting distortion from one single blockbuster review p",
+    "shortcut_hi": "h-इंडेक्स उत्पादकता और प्रभाव को संतुलित करता है: h = 15 का अर्थ है कम से कम 15 पेपर जिनके प्रत्येक के >= 15 साइटेशन हैं।",
+    "formula_text": "h-index = h papers with >= h citations each",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  }
+]

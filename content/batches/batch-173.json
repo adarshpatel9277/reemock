@@ -1,0 +1,1652 @@
+[
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Classical Mechanics & Frames",
+    "difficulty": "easy",
+    "question_en": "Which conservation law is a direct consequence of the homogeneity of time according to Noether Theorem?",
+    "question_hi": "नोएदर प्रमेय के अनुसार समय की समरूपता (Homogeneity of time) का प्रत्यक्ष परिणाम कौन-सा संरक्षण नियम है?",
+    "options_en": [
+      "Conservation of Linear Momentum",
+      "Conservation of Energy",
+      "Conservation of Angular Momentum",
+      "Conservation of Electric Charge"
+    ],
+    "options_hi": [
+      "रेखीय संवेग संरक्षण",
+      "ऊर्जा संरक्षण का नियम",
+      "कोणीय संवेग संरक्षण",
+      "विद्युत आवेश संरक्षण"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Noether theorem links continuous symmetries to conservation laws: time-translation invariance -> Energy; space-translation -> Linear Momentum; rotational isotropy -> Angular Momentum.",
+    "explanation_hi": "समय समरूपता से ऊर्जा संरक्षण, स्थान समरूपता से रेखीय संवेग संरक्षण और घूर्णन समदैशिकता से कोणीय संवेग संरक्षण प्राप्त होता है।",
+    "shortcut_en": "Noether theorem links continuous symmetries to conservation laws: time-translation invariance -> Energy; space-translation -> Linear Momentu",
+    "shortcut_hi": "समय समरूपता से ऊर्जा संरक्षण, स्थान समरूपता से रेखीय संवेग संरक्षण और घूर्णन समदैशिकता से कोणीय संवेग संरक्षण प्राप्त होता है।",
+    "formula_text": "Time -> Energy | Space -> Linear Mom | Rotation -> Angular Mom",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Classical Mechanics & Central Force",
+    "difficulty": "easy",
+    "question_en": "When a particle moves under a central force F(r) = f(r) r_hat, which quantity remains strictly constant throughout its motion?",
+    "question_hi": "जब कोई कण केंद्रीय बल F(r) = f(r) r_hat के अंतर्गत गति करता है, तो पूरी गति के दौरान कौन-सी राशि सदैव नियत रहती है?",
+    "options_en": [
+      "Angular momentum vector L",
+      "Linear momentum vector p",
+      "Kinetic energy K alone",
+      "Instantaneous speed v"
+    ],
+    "options_hi": [
+      "कोणीय संवेग सदिश L",
+      "रेखीय संवेग सदिश p",
+      "केवल गतिज ऊर्जा K",
+      "तात्क्षणिक चाल v"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Because central force passes through the origin, torque tau = r x F = 0, so dL/dt = 0 and motion is confined to a fixed plane.",
+    "explanation_hi": "केंद्रीय बल सदैव मूल बिंदु से होकर गुजरता है, अतः बल आघूर्ण r x F = 0 और कोणीय संवेग L नियत रहता है।",
+    "shortcut_en": "Because central force passes through the origin, torque tau = r x F = 0, so dL/dt = 0 and motion is confined to a fixed plane.",
+    "shortcut_hi": "केंद्रीय बल सदैव मूल बिंदु से होकर गुजरता है, अतः बल आघूर्ण r x F = 0 और कोणीय संवेग L नियत रहता है।",
+    "formula_text": "Central Force: Torque = 0 => Angular Momentum conserved",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Fluid Elasticity",
+    "difficulty": "easy",
+    "question_en": "For an isotropic homogeneous elastic solid, what is the theoretical range of Poisson ratio sigma if Young modulus E, Bulk modulus K, and Shear modulus G are all positive?",
+    "question_hi": "एक समदैशिक समांगी प्रत्यास्थ ठोस के लिए, यदि यंग मापांक E, आयतन मापांक K और अपरूपण मापांक G सभी धनात्मक हैं, तो प्वासों अनुपात sigma की सैद्धांतिक सीमा क्या है?",
+    "options_en": [
+      "0 < sigma < 2",
+      "-0.5 < sigma < 1.5",
+      "0.5 < sigma < 1.0",
+      "-1 < sigma < 0.5"
+    ],
+    "options_hi": [
+      "0 < sigma < 2",
+      "-0.5 < sigma < 1.5",
+      "0.5 < sigma < 1.0",
+      "-1 < sigma < 0.5"
+    ],
+    "correct_option": 3,
+    "explanation_en": "From E = 3K(1 - 2*sigma) = 2G(1 + sigma), positivity of K and G requires 1 - 2*sigma > 0 (sigma < 0.5) and 1 + sigma > 0 (sigma > -1).",
+    "explanation_hi": "E = 3K(1 - 2*sigma) = 2G(1 + sigma) से K > 0 व G > 0 हेतु -1 < sigma < 0.5 अनिवार्य है।",
+    "shortcut_en": "From E = 3K(1 - 2*sigma) = 2G(1 + sigma), positivity of K and G requires 1 - 2*sigma > 0 (sigma < 0.5) and 1 + sigma > 0 (sigma > -1).",
+    "shortcut_hi": "E = 3K(1 - 2*sigma) = 2G(1 + sigma) से K > 0 व G > 0 हेतु -1 < sigma < 0.5 अनिवार्य है।",
+    "formula_text": "Theoretical Poisson ratio: -1 < sigma < 0.5 (most real solids 0..0.5)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Thermal Physics",
+    "difficulty": "easy",
+    "question_en": "According to the Equipartition of Energy Theorem, how much average kinetic energy is associated with each quadratic degree of freedom per molecule at temperature T?",
+    "question_hi": "ऊर्जा समविभाजन सिद्धांत के अनुसार तापमान T पर प्रति अणु प्रत्येक द्विघातीय स्वतंत्रता की कोटि से कितनी औसत गतिज ऊर्जा संबद्ध होती है?",
+    "options_en": [
+      "k_B T",
+      "(1/2) k_B T",
+      "(3/2) k_B T",
+      "(1/3) k_B T"
+    ],
+    "options_hi": [
+      "k_B T",
+      "(1/2) k_B T",
+      "(3/2) k_B T",
+      "(1/3) k_B T"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Each active quadratic energy term contributes (1/2) k_B T per molecule (or (1/2) RT per mole).",
+    "explanation_hi": "प्रत्येक सक्रिय द्विघातीय कोटि प्रति अणु (1/2) k_B T ऊर्जा का योगदान करती है।",
+    "shortcut_en": "Each active quadratic energy term contributes (1/2) k_B T per molecule (or (1/2) RT per mole).",
+    "shortcut_hi": "प्रत्येक सक्रिय द्विघातीय कोटि प्रति अणु (1/2) k_B T ऊर्जा का योगदान करती है।",
+    "formula_text": "Per DOF = (1/2) k_B T",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Thermodynamic Potentials",
+    "difficulty": "easy",
+    "question_en": "Which thermodynamic potential is defined as F = U - T S (decreasing during spontaneous isothermal-isochoric processes)?",
+    "question_hi": "कौन-सा ऊष्मागतिक विभव F = U - T S द्वारा परिभाषित होता है (जो समतापी-समआयतनिक स्वतः प्रक्रम में घटता है)?",
+    "options_en": [
+      "Gibbs Free Energy",
+      "Enthalpy",
+      "Helmholtz Free Energy",
+      "Internal Energy"
+    ],
+    "options_hi": [
+      "गिब्स मुक्त ऊर्जा",
+      "एन्थैल्पी",
+      "हेल्महोल्ट्ज़ मुक्त ऊर्जा (Helmholtz Free Energy)",
+      "आंतरिक ऊर्जा"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Helmholtz F = U - TS applies at constant (T, V); Gibbs G = H - TS = U + PV - TS applies at constant (T, P).",
+    "explanation_hi": "हेल्महोल्ट्ज़ ऊर्जा F = U - TS स्थिर (T, V) पर और गिब्स ऊर्जा G = H - TS स्थिर (T, P) पर लागू होती है।",
+    "shortcut_en": "Helmholtz F = U - TS applies at constant (T, V); Gibbs G = H - TS = U + PV - TS applies at constant (T, P).",
+    "shortcut_hi": "हेल्महोल्ट्ज़ ऊर्जा F = U - TS स्थिर (T, V) पर और गिब्स ऊर्जा G = H - TS स्थिर (T, P) पर लागू होती है।",
+    "formula_text": "Helmholtz F = U - TS | Gibbs G = H - TS",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Electromagnetism Divergence",
+    "difficulty": "easy",
+    "question_en": "Which Maxwell equation directly implies the physical absence of isolated magnetic monopoles in nature?",
+    "question_hi": "कौन-सा मैक्सवेल समीकरण प्रकृति में पृथक चुंबकीय एकध्रुवों (Magnetic Monopoles) की अनुपस्थिति को प्रत्यक्ष दर्शाता है?",
+    "options_en": [
+      "div B = 0 (Gauss Law for Magnetism)",
+      "div E = rho / epsilon_0",
+      "curl E = -dB/dt",
+      "curl B = mu_0 J"
+    ],
+    "options_hi": [
+      "div B = 0 (चुंबकत्व के लिए गॉस का नियम)",
+      "div E = rho / epsilon_0",
+      "curl E = -dB/dt",
+      "curl B = mu_0 J"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Since div B = 0 everywhere, net magnetic flux through any closed surface is zero, meaning field lines always form closed loops.",
+    "explanation_hi": "div B = 0 होने से किसी भी बंद पृष्ठ से शुद्ध चुंबकीय फ्लक्स शून्य होता है, अर्थात कोई स्वतंत्र चुंबकीय ध्रुव नहीं होता।",
+    "shortcut_en": "Since div B = 0 everywhere, net magnetic flux through any closed surface is zero, meaning field lines always form closed loops.",
+    "shortcut_hi": "div B = 0 होने से किसी भी बंद पृष्ठ से शुद्ध चुंबकीय फ्लक्स शून्य होता है, अर्थात कोई स्वतंत्र चुंबकीय ध्रुव नहीं होता।",
+    "formula_text": "div B = 0 <=> No Magnetic Monopoles",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Physical Optics Polarization",
+    "difficulty": "easy",
+    "question_en": "Which phenomenon proves conclusively that light waves are transverse (rather than longitudinal) in nature?",
+    "question_hi": "कौन-सी प्रकाशीय घटना निर्णायक रूप से सिद्ध करती है कि प्रकाश तरंगें अनुप्रस्थ (Transverse) प्रकृति की हैं न कि अनुदैर्ध्य?",
+    "options_en": [
+      "Interference",
+      "Diffraction",
+      "Polarization",
+      "Refraction"
+    ],
+    "options_hi": [
+      "व्यतिकरण",
+      "विवर्तन",
+      "ध्रुवण (Polarization)",
+      "अपवर्तन"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Interference and diffraction occur for both longitudinal sound and transverse light, whereas only transverse waves can be polarized.",
+    "explanation_hi": "व्यतिकरण व विवर्तन अनुदैर्ध्य ध्वनि में भी होते हैं, परंतु ध्रुवण केवल अनुप्रस्थ तरंगों का गुण है।",
+    "shortcut_en": "Interference and diffraction occur for both longitudinal sound and transverse light, whereas only transverse waves can be polarized.",
+    "shortcut_hi": "व्यतिकरण व विवर्तन अनुदैर्ध्य ध्वनि में भी होते हैं, परंतु ध्रुवण केवल अनुप्रस्थ तरंगों का गुण है।",
+    "formula_text": "Polarization = Proof of Transverse Waves",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Laser Physics",
+    "difficulty": "easy",
+    "question_en": "What is the essential non-equilibrium condition required inside an optical active medium for Laser amplification to occur?",
+    "question_hi": "लेज़र (LASER) प्रवर्धन होने के लिए किसी प्रकाशीय सक्रिय माध्यम के भीतर कौन-सी अनिवार्य गैर-साम्यावस्था स्थिति आवश्यक होती है?",
+    "options_en": [
+      "Thermal Equilibrium following Boltzmann decay",
+      "Zero Spontaneous Emission",
+      "Population Inversion (N_upper > N_lower)",
+      "Total Internal Absorption"
+    ],
+    "options_hi": [
+      "ऊष्मीय साम्यावस्था",
+      "शून्य स्वतः उत्सर्जन",
+      "जनसंख्या व्युत्क्रमण (Population Inversion: N2 > N1)",
+      "पूर्ण आंतरिक अवशोषण"
+    ],
+    "correct_option": 2,
+    "explanation_en": "When more atoms occupy the metastable excited state than the lower state, stimulated emission exceeds absorption.",
+    "explanation_hi": "जब निम्न ऊर्जा स्तर की तुलना में उच्च मितस्थायी (metastable) स्तर में अधिक परमाणु हों, तभी प्रेरित उत्सर्जन अवशोषण से अधिक होता है।",
+    "shortcut_en": "When more atoms occupy the metastable excited state than the lower state, stimulated emission exceeds absorption.",
+    "shortcut_hi": "जब निम्न ऊर्जा स्तर की तुलना में उच्च मितस्थायी (metastable) स्तर में अधिक परमाणु हों, तभी प्रेरित उत्सर्जन अवशोषण से अधिक होता है।",
+    "formula_text": "LASER requires Population Inversion + Optical Resonator",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Quantum Mechanics Operators",
+    "difficulty": "easy",
+    "question_en": "What is the quantum mechanical momentum operator p_x in the 1D position representation?",
+    "question_hi": "1D स्थिति निरूपण में क्वांटम यांत्रिक संवेग संकारक (Momentum operator) p_x क्या होता है?",
+    "options_en": [
+      "-i h_bar (d/dx)",
+      "i h_bar (d/dt)",
+      "-(h_bar^2 / 2m) d^2/dx^2",
+      "+i h_bar x"
+    ],
+    "options_hi": [
+      "-i h_bar (d/dx)",
+      "i h_bar (d/dt)",
+      "-(h_bar^2 / 2m) d^2/dx^2",
+      "+i h_bar x"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Momentum operator is -i*h_bar*(d/dx); Total Energy operator is +i*h_bar*(d/dt); Kinetic Energy is -(h_bar^2/2m) d^2/dx^2.",
+    "explanation_hi": "स्थिति निरूपण में संवेग संकारक -i h_bar (d/dx) होता है।",
+    "shortcut_en": "Momentum operator is -i*h_bar*(d/dx); Total Energy operator is +i*h_bar*(d/dt); Kinetic Energy is -(h_bar^2/2m) d^2/dx^2.",
+    "shortcut_hi": "स्थिति निरूपण में संवेग संकारक -i h_bar (d/dx) होता है।",
+    "formula_text": "p_x = -i hbar d/dx | E = i hbar d/dt",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Quantum Mechanics Wavefunction",
+    "difficulty": "easy",
+    "question_en": "According to Max Born probabilistic interpretation, what physical quantity does |psi(x, t)|^2 represent?",
+    "question_hi": "मैक्स बॉर्न की प्रायिकता व्याख्या के अनुसार |psi(x, t)|^2 किस भौतिक राशि को दर्शाता है?",
+    "options_en": [
+      "Exact deterministic trajectory of the particle",
+      "Probability Density of finding the particle near position x at time t",
+      "Electric charge density always",
+      "Instantaneous classical velocity"
+    ],
+    "options_hi": [
+      "कण का निश्चित पथ",
+      "समय t पर स्थिति x के निकट कण के पाए जाने का प्रायिकता घनत्व",
+      "विद्युत आवेश घनत्व",
+      "तात्क्षणिक शास्त्रीय वेग"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Integrating |psi|^2 dV over a volume gives the probability of detecting the particle in that region, normalized to 1 overall.",
+    "explanation_hi": "|psi|^2 प्रायिकता घनत्व दर्शाता है और पूरे आकाश में इसका समाकल 1 होना चाहिए।",
+    "shortcut_en": "Integrating |psi|^2 dV over a volume gives the probability of detecting the particle in that region, normalized to 1 overall.",
+    "shortcut_hi": "|psi|^2 प्रायिकता घनत्व दर्शाता है और पूरे आकाश में इसका समाकल 1 होना चाहिए।",
+    "formula_text": "Born rule: Probability density P = |psi|^2",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Special Relativity",
+    "difficulty": "easy",
+    "question_en": "A high-speed muon moves at speed v relative to Earth. How does its lifetime measured by an Earth observer compare to its proper lifetime tau_0?",
+    "question_hi": "एक तीव्र गति वाला म्यूऑन पृथ्वी के सापेक्ष वेग v से चलता है। पृथ्वी पर स्थित प्रेक्षक द्वारा मापा गया उसका जीवनकाल उसकी उचित आयु tau_0 से किस प्रकार तुलना करता है?",
+    "options_en": [
+      "Contracted (shorter than tau_0)",
+      "Strictly equal to tau_0",
+      "Zero as v approaches c",
+      "Dilated (longer than tau_0 by factor gamma = 1 / sqrt(1 - v^2/c^2))"
+    ],
+    "options_hi": [
+      "संकुचित (tau_0 से कम)",
+      "tau_0 के बराबर",
+      "शून्य",
+      "दीर्घीकृत (gamma गुणक से tau_0 से अधिक लंबा)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Moving clocks run slow: tau = gamma * tau_0 > tau_0 (Time Dilation).",
+    "explanation_hi": "समय विस्तारण (Time Dilation) के कारण गतिमान कण की आयु पृथ्वी प्रेक्षक के लिए gamma गुना बढ़ जाती है।",
+    "shortcut_en": "Moving clocks run slow: tau = gamma * tau_0 > tau_0 (Time Dilation).",
+    "shortcut_hi": "समय विस्तारण (Time Dilation) के कारण गतिमान कण की आयु पृथ्वी प्रेक्षक के लिए gamma गुना बढ़ जाती है।",
+    "formula_text": "Time Dilation: t = gamma * t0 > t0",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Solid State Crystal Lattice",
+    "difficulty": "easy",
+    "question_en": "How many distinct Bravais lattices exist in 3-dimensional crystallography?",
+    "question_hi": "त्रि-आयामी क्रिस्टल विज्ञान में कुल कितने भिन्न ब्रावे जालक (Bravais Lattices) विद्यमान हैं?",
+    "options_en": [
+      "7 Bravais lattices",
+      "230 Bravais lattices",
+      "14 Bravais lattices (across 7 crystal systems)",
+      "12 Bravais lattices"
+    ],
+    "options_hi": [
+      "7 ब्रावे जालक",
+      "230 ब्रावे जालक",
+      "14 ब्रावे जालक (7 क्रिस्टल तंत्रों में)",
+      "12 ब्रावे जालक"
+    ],
+    "correct_option": 2,
+    "explanation_en": "There are 7 crystal systems, 14 Bravais lattices, 32 point groups, and 230 space groups in 3D.",
+    "explanation_hi": "त्रि-आयामी क्रिस्टलों में 7 क्रिस्टल तंत्र और कुल 14 ब्रावे जालक होते हैं (तथा 230 स्पेस समूह)।",
+    "shortcut_en": "There are 7 crystal systems, 14 Bravais lattices, 32 point groups, and 230 space groups in 3D.",
+    "shortcut_hi": "त्रि-आयामी क्रिस्टलों में 7 क्रिस्टल तंत्र और कुल 14 ब्रावे जालक होते हैं (तथा 230 स्पेस समूह)।",
+    "formula_text": "3D: 7 systems, 14 Bravais, 32 point, 230 space",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Nuclear Physics",
+    "difficulty": "easy",
+    "question_en": "What is the approximate radius R of an atomic nucleus of mass number A = 64 given nuclear radius constant R0 = 1.2 fm?",
+    "question_hi": "नाभिकीय त्रिज्या स्थिरांक R0 = 1.2 fm मानते हुए द्रव्यमान संख्या A = 64 वाले नाभिक की लगभग त्रिज्या R क्या होगी?",
+    "options_en": [
+      "1.2 fm",
+      "4.8 fm",
+      "9.6 fm",
+      "76.8 fm"
+    ],
+    "options_hi": [
+      "1.2 fm",
+      "4.8 fm",
+      "9.6 fm",
+      "76.8 fm"
+    ],
+    "correct_option": 1,
+    "explanation_en": "R = R0 * A^(1/3) = 1.2 * 64^(1/3) = 1.2 * 4 = 4.8 fm.",
+    "explanation_hi": "R = R0 * A^(1/3) = 1.2 * 4 = 4.8 fm।",
+    "shortcut_en": "R = R0 * A^(1/3) = 1.2 * 64^(1/3) = 1.2 * 4 = 4.8 fm.",
+    "shortcut_hi": "R = R0 * A^(1/3) = 1.2 * 4 = 4.8 fm।",
+    "formula_text": "R = R0 * A^(1/3)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Semiconductors & Fermi Level",
+    "difficulty": "easy",
+    "question_en": "At absolute zero (T = 0 K), where does the Fermi Energy E_F sit for an intrinsic semiconductor?",
+    "question_hi": "परम शून्य (T = 0 K) पर किसी नैज अर्धचालक (Intrinsic Semiconductor) में फर्मी ऊर्जा स्तर E_F कहाँ स्थित होता है?",
+    "options_en": [
+      "Deep inside the valence band below Ev",
+      "Inside the conduction band above Ec",
+      "Coinciding with donor impurity level",
+      "Midway inside the forbidden band gap between valence band top and conduction band bottom"
+    ],
+    "options_hi": [
+      "संयोजकता बैंड के भीतर",
+      "चालन बैंड के भीतर",
+      "दाता स्तर पर",
+      "संयोजकता बैंड के शीर्ष और चालन बैंड के तल के ठीक मध्य वर्जित ऊर्जा अंतराल में"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Because electron and hole concentrations are equal in an intrinsic semiconductor, the Fermi level lies in the middle of the energy gap.",
+    "explanation_hi": "नैज अर्धचालक में इलेक्ट्रॉन व होल घनत्व समान होने से फर्मी स्तर बैंड गैप के ठीक बीच में स्थित होता है।",
+    "shortcut_en": "Because electron and hole concentrations are equal in an intrinsic semiconductor, the Fermi level lies in the middle of the energy gap.",
+    "shortcut_hi": "नैज अर्धचालक में इलेक्ट्रॉन व होल घनत्व समान होने से फर्मी स्तर बैंड गैप के ठीक बीच में स्थित होता है।",
+    "formula_text": "Intrinsic E_F ~ (Ec + Ev) / 2",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Wave Mechanics",
+    "difficulty": "easy",
+    "question_en": "What physical relation links Group Velocity v_g of a wave packet to angular frequency omega and wave vector k?",
+    "question_hi": "किसी तरंग पैकेट के समूह वेग (Group Velocity v_g) को कोणीय आवृत्ति omega और तरंग संचरण सदिश k से कौन-सा संबंध जोड़ता है?",
+    "options_en": [
+      "v_g = d(omega) / dk",
+      "v_g = omega / k",
+      "v_g = k / omega",
+      "v_g = d^2(omega) / dk^2"
+    ],
+    "options_hi": [
+      "v_g = d(omega) / dk",
+      "v_g = omega / k",
+      "v_g = k / omega",
+      "v_g = d^2(omega) / dk^2"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Phase velocity is v_p = omega / k, whereas Group velocity (velocity of wave packet envelope / energy transport) is v_g = d(omega) / dk.",
+    "explanation_hi": "कला वेग v_p = omega / k और समूह वेग v_g = d(omega) / dk होता है।",
+    "shortcut_en": "Phase velocity is v_p = omega / k, whereas Group velocity (velocity of wave packet envelope / energy transport) is v_g = d(omega) / dk.",
+    "shortcut_hi": "कला वेग v_p = omega / k और समूह वेग v_g = d(omega) / dk होता है।",
+    "formula_text": "Phase v_p = omega/k | Group v_g = d(omega)/dk",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Lagrangian Mechanics",
+    "difficulty": "moderate",
+    "question_en": "Given kinetic energy T and potential energy V (conservative system), how is the Lagrangian L defined and what is the Euler-Lagrange equation for generalized coordinate q_i?",
+    "question_hi": "संरक्षी निकाय में गतिज ऊर्जा T और स्थितिज ऊर्जा V के लिए लाग्रांजियन L कैसे परिभाषित होता है और व्यापक निर्देशांक q_i हेतु ऑयलर-लाग्रांज समीकरण क्या है?",
+    "options_en": [
+      "L = T + V; d/dt(dL / dq_i_dot) + dL / dq_i = 0",
+      "L = T - V; d/dt(dL / dq_i_dot) - dL / dq_i = 0",
+      "L = V - T; dL / dq_i = 0",
+      "L = T / V; dL / dq_i_dot = 0"
+    ],
+    "options_hi": [
+      "L = T + V; + चिह्न",
+      "L = T - V; d/dt(dL / dq_i_dot) - dL / dq_i = 0",
+      "L = V - T",
+      "L = T / V"
+    ],
+    "correct_option": 1,
+    "explanation_en": "L = T - V (whereas Hamiltonian H = T + V for natural conservative systems with time-independent constraints).",
+    "explanation_hi": "लाग्रांजियन L = T - V होता है और गति का समीकरण d/dt(dL/dq_dot) - dL/dq = 0 होता है।",
+    "shortcut_en": "L = T - V (whereas Hamiltonian H = T + V for natural conservative systems with time-independent constraints).",
+    "shortcut_hi": "लाग्रांजियन L = T - V होता है और गति का समीकरण d/dt(dL/dq_dot) - dL/dq = 0 होता है।",
+    "formula_text": "L = T - V | Euler-Lagrange: d/dt(dL/dq_dot) - dL/dq = 0",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Cyclic Coordinates & Hamiltonian",
+    "difficulty": "moderate",
+    "question_en": "If a generalized coordinate q_k is cyclic (ignorable, meaning it does NOT appear explicitly in the Lagrangian L), what quantity is strictly conserved?",
+    "question_hi": "यदि कोई व्यापक निर्देशांक q_k चक्रीय (Cyclic / Ignorable — अर्थात लाग्रांजियन L में स्पष्टतः उपस्थित न हो) है, तो कौन-सी राशि सदैव संरक्षित रहती है?",
+    "options_en": [
+      "Its generalized acceleration q_k_ddot",
+      "Potential energy V(q_k) alone",
+      "Total system temperature",
+      "Its conjugate generalized momentum p_k = dL / dq_k_dot"
+    ],
+    "options_hi": [
+      "त्वरण",
+      "केवल स्थितिज ऊर्जा",
+      "कुल तापमान",
+      "उसका संयुग्मी व्यापक संवेग p_k = dL / dq_k_dot"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Since dL/dq_k = 0, Euler-Lagrange gives dp_k/dt = 0 => conjugate momentum p_k = constant.",
+    "explanation_hi": "dL/dq_k = 0 होने से dp_k/dt = 0, अतः संयुग्मी संवेग p_k नियत रहता है।",
+    "shortcut_en": "Since dL/dq_k = 0, Euler-Lagrange gives dp_k/dt = 0 => conjugate momentum p_k = constant.",
+    "shortcut_hi": "dL/dq_k = 0 होने से dp_k/dt = 0, अतः संयुग्मी संवेग p_k नियत रहता है।",
+    "formula_text": "Cyclic coordinate q_k => Conjugate momentum p_k = const",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Moment of Inertia Tensor / Parallel Axis",
+    "difficulty": "moderate",
+    "question_en": "A uniform thin circular disc of mass M = 4 kg and radius R = 0.5 m rotates about a tangent axis lying IN the plane of the disc. Find its Moment of Inertia I.",
+    "question_hi": "M = 4 किग्रा द्रव्यमान और R = 0.5 मी त्रिज्या की एक समान पतली वृत्ताकार डिस्क अपने तल में स्थित एक स्पर्शरेखा अक्ष के परितः घूमती है। इसका जड़त्व आघूर्ण I ज्ञात कीजिए।",
+    "options_en": [
+      "1.25 kg m^2",
+      "0.50 kg m^2",
+      "1.50 kg m^2",
+      "0.25 kg m^2"
+    ],
+    "options_hi": [
+      "1.25 kg m^2",
+      "0.50 kg m^2",
+      "1.50 kg m^2",
+      "0.25 kg m^2"
+    ],
+    "correct_option": 0,
+    "explanation_en": "About a diameter I_d = (1/4)MR^2. By Parallel Axis Theorem, about an in-plane tangent I = (1/4)MR^2 + MR^2 = (5/4)MR^2 = 1.25 * 4 * 0.25 = 1.25 kg m^2.",
+    "explanation_hi": "व्यास के परितः I_d = (1/4)MR^2, समांतर अक्ष प्रमेय से तल में स्पर्शरेखा के परितः (5/4)MR^2 = 1.25 kg m^2।",
+    "shortcut_en": "About a diameter I_d = (1/4)MR^2. By Parallel Axis Theorem, about an in-plane tangent I = (1/4)MR^2 + MR^2 = (5/4)MR^2 = 1.25 * 4 * 0.25 = 1",
+    "shortcut_hi": "व्यास के परितः I_d = (1/4)MR^2, समांतर अक्ष प्रमेय से तल में स्पर्शरेखा के परितः (5/4)MR^2 = 1.25 kg m^2।",
+    "formula_text": "Disc tangent in-plane = (5/4) M R^2",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Damped Harmonic Oscillator",
+    "difficulty": "moderate",
+    "question_en": "In a lightly damped mechanical oscillator x(t) = A0 e^(-beta t) cos(omega_d t), what is the Quality Factor Q in terms of damping coefficient gamma (= 2*beta) and natural frequency omega_0?",
+    "question_hi": "एक हल्के अवमंदित दोलित्र में प्राकृतिक आवृत्ति omega_0 और अवमंदन गुणांक gamma के पदों में गुणवत्ता गुणांक (Quality Factor Q) क्या होता है?",
+    "options_en": [
+      "Q = gamma / omega_0",
+      "Q = omega_0 / gamma (or omega_0 / (2*beta))",
+      "Q = 2 * omega_0 * gamma",
+      "Q = omega_0^2 * beta"
+    ],
+    "options_hi": [
+      "Q = gamma / omega_0",
+      "Q = omega_0 / gamma (या omega_0 / (2*beta))",
+      "Q = 2*omega_0*gamma",
+      "Q = omega_0^2 * beta"
+    ],
+    "correct_option": 1,
+    "explanation_en": "High Q means low energy dissipation per radian/cycle: Q = 2*pi * (Energy stored / Energy lost per cycle) = omega_0 / (Delta omega_FWHM) = omega_0 / gamma.",
+    "explanation_hi": "उच्च Q का अर्थ कम ऊर्जा ह्रास है; Q = omega_0 / (बैंडविड्थ gamma) होता है।",
+    "shortcut_en": "High Q means low energy dissipation per radian/cycle: Q = 2*pi * (Energy stored / Energy lost per cycle) = omega_0 / (Delta omega_FWHM) = om",
+    "shortcut_hi": "उच्च Q का अर्थ कम ऊर्जा ह्रास है; Q = omega_0 / (बैंडविड्थ gamma) होता है।",
+    "formula_text": "Q = omega_0 / FWHM = omega_0 / (2*beta)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Carnot & Clausius Inequality",
+    "difficulty": "moderate",
+    "question_en": "According to Clausius Inequality for any cyclic thermodynamic process, how does the cyclic integral of dQ / T behave for Reversible vs Irreversible cycles?",
+    "question_hi": "किसी भी चक्रीय ऊष्मागतिक प्रक्रम के लिए क्लॉसियस असमिका के अनुसार उत्क्रमणीय बनाम अनुत्क्रमणीय चक्रों हेतु dQ / T का चक्रीय समाकल कैसा होता है?",
+    "options_en": [
+      "> 0 for Irreversible cycles; = 0 for Reversible cycles",
+      "Equals 0 for both Reversible and Irreversible cycles",
+      "Equals 0 for Reversible cycles; strictly < 0 for Irreversible cycles",
+      "Always > 0 for real engines"
+    ],
+    "options_hi": [
+      "अनुत्क्रमणीय हेतु > 0",
+      "दोनों हेतु 0",
+      "उत्क्रमणीय चक्रों के लिए = 0; अनुत्क्रमणीय चक्रों के लिए < 0",
+      "सदैव > 0"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Clausius theorem: cyclic int(dQ/T) <= 0 (equality strictly for reversible cycles).",
+    "explanation_hi": "क्लॉसियस असमिका: चक्रीय int(dQ/T) <= 0 (समानता केवल उत्क्रमणीय चक्र के लिए, अनुत्क्रमणीय के लिए < 0)।",
+    "shortcut_en": "Clausius theorem: cyclic int(dQ/T) <= 0 (equality strictly for reversible cycles).",
+    "shortcut_hi": "क्लॉसियस असमिका: चक्रीय int(dQ/T) <= 0 (समानता केवल उत्क्रमणीय चक्र के लिए, अनुत्क्रमणीय के लिए < 0)।",
+    "formula_text": "Clausius: int_cycle(dQ/T) <= 0",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Maxwell Thermodynamic Relations",
+    "difficulty": "moderate",
+    "question_en": "Using the Helmholtz Free Energy differential dF = -S dT - P dV, which Maxwell thermodynamic relation follows from equality of mixed second partials?",
+    "question_hi": "हेल्महोल्ट्ज़ मुक्त ऊर्जा अवकल dF = -S dT - P dV से मिश्रित द्वितीय आंशिक अवकलजों की समानता द्वारा कौन-सा मैक्सवेल संबंध प्राप्त होता है?",
+    "options_en": [
+      "(dS / dP)_T = (dV / dT)_P",
+      "(dT / dV)_S = (dP / dS)_V",
+      "(dS / dV)_T = -(dP / dT)_V",
+      "(dS / dV)_T = (dP / dT)_V"
+    ],
+    "options_hi": [
+      "(dS/dP)_T = (dV/dT)_P",
+      "(dT/dV)_S = (dP/dS)_V",
+      "-(dP/dT)_V",
+      "(dS / dV)_T = (dP / dT)_V"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Since d^2 F/(dV dT) = d^2 F/(dT dV), we get -(dS/dV)_T = -(dP/dT)_V => (dS/dV)_T = (dP/dT)_V.",
+    "explanation_hi": "dF = -S dT - P dV में प्रतिच्छेद अवकलज बराबर करने पर -(dS/dV)_T = -(dP/dT)_V => (dS/dV)_T = (dP/dT)_V मिलता है।",
+    "shortcut_en": "Since d^2 F/(dV dT) = d^2 F/(dT dV), we get -(dS/dV)_T = -(dP/dT)_V => (dS/dV)_T = (dP/dT)_V.",
+    "shortcut_hi": "dF = -S dT - P dV में प्रतिच्छेद अवकलज बराबर करने पर -(dS/dV)_T = -(dP/dT)_V => (dS/dV)_T = (dP/dT)_V मिलता है।",
+    "formula_text": "From F(T,V): (dS/dV)_T = (dP/dT)_V",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Clausius-Clapeyron Equation",
+    "difficulty": "moderate",
+    "question_en": "Why does increasing external pressure LOWER the melting point of ice (unlike most solids whose melting point rises with pressure)?",
+    "question_hi": "बाह्य दाब बढ़ाने पर अधिकांश ठोसों के विपरीत बर्फ का गलनांक कम क्यों हो जाता है?",
+    "options_en": [
+      "Because latent heat of fusion of ice is negative",
+      "Because water has smaller specific volume than ice (V_liquid < V_solid), so dP/dT = L / [T(V_liq - V_sol)] < 0",
+      "Because ice has higher density than liquid water at 0 deg C",
+      "Because temperature T is negative on Kelvin scale"
+    ],
+    "options_hi": [
+      "गलन गुप्त ऊष्मा ऋणात्मक है",
+      "क्योंकि द्रव जल का विशिष्ट आयतन ठोस बर्फ से कम होता है (V_liquid < V_solid), जिससे क्लॉसियस-क्लैपेरॉन ढाल dP/dT < 0 होती है",
+      "बर्फ का घनत्व अधिक है",
+      "T ऋणात्मक है"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Ice floats on water because V_ice > V_water; by Clausius-Clapeyron dT/dP < 0, so pressure melts ice below 0 deg C.",
+    "explanation_hi": "बर्फ का आयतन पानी से अधिक होने के कारण V_water - V_ice < 0 होता है, अतः दाब बढ़ाने पर गलनांक घटता है।",
+    "shortcut_en": "Ice floats on water because V_ice > V_water; by Clausius-Clapeyron dT/dP < 0, so pressure melts ice below 0 deg C.",
+    "shortcut_hi": "बर्फ का आयतन पानी से अधिक होने के कारण V_water - V_ice < 0 होता है, अतः दाब बढ़ाने पर गलनांक घटता है।",
+    "formula_text": "Clausius-Clapeyron: dP/dT = L / (T * Delta V)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Blackbody Wien & Stefan Law",
+    "difficulty": "moderate",
+    "question_en": "If the absolute temperature of a blackbody doubles from 1000 K to 2000 K, how do its peak emission wavelength lambda_m and total radiated power per unit area change?",
+    "question_hi": "यदि किसी कृष्णिका (Blackbody) का परम ताप 1000 K से दोगुना होकर 2000 K हो जाए, तो इसकी अधिकतम उत्सर्जन तरंगदैर्ध्य lambda_m और प्रति इकाई क्षेत्रफल कुल विकिरित शक्ति कैसे बदलेंगी?",
+    "options_en": [
+      "lambda_m halves; total radiated power increases 16 times",
+      "lambda_m doubles; power increases 4 times",
+      "lambda_m halves; power increases 8 times",
+      "lambda_m quarters; power increases 16 times"
+    ],
+    "options_hi": [
+      "lambda_m आधी हो जाती है; कुल विकिरित शक्ति 16 गुना हो जाती है",
+      "lambda_m दोगुनी; शक्ति 4 गुना",
+      "lambda_m आधी; शक्ति 8 गुना",
+      "lambda_m 1/4; शक्ति 16 गुना"
+    ],
+    "correct_option": 0,
+    "explanation_en": "By Wien Law lambda_m * T = b (halves as T doubles). By Stefan-Boltzmann Law E = sigma T^4 (2^4 = 16x).",
+    "explanation_hi": "वीन नियम से lambda_m आधी और स्टीफन-बोल्ट्ज़मान नियम (T^4) से कुल ऊर्जा उत्सर्जन 2^4 = 16 गुना हो जाता है।",
+    "shortcut_en": "By Wien Law lambda_m * T = b (halves as T doubles). By Stefan-Boltzmann Law E = sigma T^4 (2^4 = 16x).",
+    "shortcut_hi": "वीन नियम से lambda_m आधी और स्टीफन-बोल्ट्ज़मान नियम (T^4) से कुल ऊर्जा उत्सर्जन 2^4 = 16 गुना हो जाता है।",
+    "formula_text": "Wien: lambda_m ~ 1/T | Stefan: E ~ T^4",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Fermi-Dirac vs Bose-Einstein",
+    "difficulty": "moderate",
+    "question_en": "Which quantum statistical distribution applies to identical half-integer spin particles (Fermions like electrons) obeying the Pauli Exclusion Principle?",
+    "question_hi": "पाउली अपवर्जन सिद्धांत का पालन करने वाले समान अर्ध-पूर्णांक प्रचक्रण कणों (फर्मिऑन्स जैसे इलेक्ट्रॉन) पर कौन-सा क्वांटम सांख्यिकीय वितरण लागू होता है?",
+    "options_en": [
+      "Bose-Einstein Statistics",
+      "Maxwell-Boltzmann Statistics",
+      "Rayleigh-Jeans Law",
+      "Fermi-Dirac Statistics"
+    ],
+    "options_hi": [
+      "बोस-आइंस्टीन सांख्यिकी",
+      "मैक्सवेल-बोल्ट्ज़मान सांख्यिकी",
+      "रेले-जीन्स नियम",
+      "फर्मी-डिराक सांख्यिकी (Fermi-Dirac)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Fermions (half-odd spin, antisymmetric wavefunction) obey Fermi-Dirac; Bosons (integer spin, like photons/4He) obey Bose-Einstein; distinguishable classical particles obey Maxwell-Boltzmann.",
+    "explanation_hi": "अर्ध-पूर्णांक स्पिन वाले फर्मिऑन फर्मी-डिराक और पूर्णांक स्पिन वाले बोसॉन बोस-आइंस्टीन सांख्यिकी का पालन करते हैं।",
+    "shortcut_en": "Fermions (half-odd spin, antisymmetric wavefunction) obey Fermi-Dirac; Bosons (integer spin, like photons/4He) obey Bose-Einstein; distingui",
+    "shortcut_hi": "अर्ध-पूर्णांक स्पिन वाले फर्मिऑन फर्मी-डिराक और पूर्णांक स्पिन वाले बोसॉन बोस-आइंस्टीन सांख्यिकी का पालन करते हैं।",
+    "formula_text": "Fermions (half-spin) -> Fermi-Dirac | Bosons (int-spin) -> Bose-Einstein",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Displacement Current & Ampere",
+    "difficulty": "moderate",
+    "question_en": "What term did James Clerk Maxwell add to Ampere Circuital Law so it stays consistent with charge conservation (continuity equation) in time-varying fields such as between charging capacitor plates?",
+    "question_hi": "समय-परिवर्ती क्षेत्रों (जैसे आवेशित होती संधारित्र प्लेटों के बीच) में आवेश संरक्षण के अनुरूप रखने हेतु मैक्सवेल ने एम्पीयर के नियम में कौन-सा पद जोड़ा?",
+    "options_en": [
+      "Hall Current Density",
+      "Eddy Current Torque",
+      "Displacement Current Density J_d = epsilon_0 (dE / dt)",
+      "Lorentz Polarization Angle"
+    ],
+    "options_hi": [
+      "हॉल धारा",
+      "भंवर धारा",
+      "विस्थापन धारा घनत्व J_d = epsilon_0 (dE / dt)",
+      "लॉरेंत्ज़ ध्रुवण"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Taking div(curl B) = 0 requires adding epsilon_0 * dE/dt so div(J + J_d) = div J + d(rho)/dt = 0.",
+    "explanation_hi": "विस्थापन धारा I_d = epsilon_0 (dPhi_E / dt) संधारित्र के बीच चालन धारा की निरंतरता पूरी करती है और EM तरंगों का आधार बनती है।",
+    "shortcut_en": "Taking div(curl B) = 0 requires adding epsilon_0 * dE/dt so div(J + J_d) = div J + d(rho)/dt = 0.",
+    "shortcut_hi": "विस्थापन धारा I_d = epsilon_0 (dPhi_E / dt) संधारित्र के बीच चालन धारा की निरंतरता पूरी करती है और EM तरंगों का आधार बनती है।",
+    "formula_text": "curl B = mu_0*(J + epsilon_0 dE/dt)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Poynting Vector Energy Flux",
+    "difficulty": "moderate",
+    "question_en": "What physical quantity does the Poynting Vector S = (1 / mu_0)(E x B) represent in electromagnetism?",
+    "question_hi": "विद्युतचुंबकत्व में पॉयंटिंग सदिश S = (1 / mu_0)(E x B) किस भौतिक राशि को दर्शाता है?",
+    "options_en": [
+      "Directional energy flux density (power per unit area) carried by an electromagnetic wave",
+      "Magnetic dipole moment per unit mass",
+      "Total electrostatic charge enclosed",
+      "Dielectric breakdown voltage"
+    ],
+    "options_hi": [
+      "विद्युतचुंबकीय तरंग द्वारा प्रति इकाई क्षेत्रफल ले जाई जाने वाली दिशात्मक ऊर्जा प्रवाह दर (शक्ति घनत्व)",
+      "चुंबकीय द्विध्रुव आघूर्ण",
+      "कुल बंद आवेश",
+      "परावैद्युत भंजन वोल्टता"
+    ],
+    "correct_option": 0,
+    "explanation_en": "S points in the direction of wave propagation (E x B) with SI units W/m^2.",
+    "explanation_hi": "पॉयंटिंग सदिश S तरंग संचरण की दिशा में ऊर्जा प्रवाह दर (W/m^2) को दर्शाता है।",
+    "shortcut_en": "S points in the direction of wave propagation (E x B) with SI units W/m^2.",
+    "shortcut_hi": "पॉयंटिंग सदिश S तरंग संचरण की दिशा में ऊर्जा प्रवाह दर (W/m^2) को दर्शाता है।",
+    "formula_text": "Poynting S = (E x B)/mu_0 in W/m^2",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Skin Depth in Conductors",
+    "difficulty": "moderate",
+    "question_en": "When a high-frequency electromagnetic wave of angular frequency omega penetrates a good conductor of conductivity sigma, how does the Skin Depth delta vary with frequency omega?",
+    "question_hi": "जब कोणीय आवृत्ति omega की उच्च-आवृत्ति विद्युतचुंबकीय तरंग sigma चालकता वाले अच्छे चालक में प्रवेश करती है, तो स्किन डेप्थ (Skin Depth delta) आवृत्ति omega के साथ कैसे बदलती है?",
+    "options_en": [
+      "Directly proportional to omega^2",
+      "Inversely proportional to sqrt(omega) (delta = sqrt(2 / (omega * mu * sigma)))",
+      "Independent of frequency omega",
+      "Directly proportional to sigma"
+    ],
+    "options_hi": [
+      "omega^2 के अनुक्रमानुपाती",
+      "sqrt(omega) के व्युत्क्रमानुपाती (delta = sqrt(2 / (omega * mu * sigma)))",
+      "omega से स्वतंत्र",
+      "sigma के अनुक्रमानुपाती"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Higher frequency waves penetrate much less deeply into metals due to eddy-current cancellation (Skin Effect).",
+    "explanation_hi": "उच्च आवृत्ति पर स्किन डेप्थ 1/sqrt(omega) के अनुसार घटती है, इसलिए उच्च-आवृत्ति धारा केवल चालक की बाहरी सतह पर बहती है।",
+    "shortcut_en": "Higher frequency waves penetrate much less deeply into metals due to eddy-current cancellation (Skin Effect).",
+    "shortcut_hi": "उच्च आवृत्ति पर स्किन डेप्थ 1/sqrt(omega) के अनुसार घटती है, इसलिए उच्च-आवृत्ति धारा केवल चालक की बाहरी सतह पर बहती है।",
+    "formula_text": "Skin depth delta = sqrt(2 / (omega mu sigma))",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Newton Rings Interference",
+    "difficulty": "moderate",
+    "question_en": "In Newton Rings experiment using monochromatic light of wavelength lambda and a plano-convex lens of radius of curvature R on a flat glass plate (air film, reflected light), why is the central spot DARK?",
+    "question_hi": "वायु फिल्म के साथ समतल कांच प्लेट पर रखे उत्तल लेंस द्वारा परावर्तित प्रकाश में न्यूटन वलय (Newton Rings) प्रयोग में केंद्रीय धब्बा काला (Dark) क्यों दिखाई देता है?",
+    "options_en": [
+      "Light fails to pass through the center of the lens",
+      "At the point of contact thickness t = 0 (path diff = 0), reflection at the denser lower glass plate introduces a pi phase shift (lambda/2), causing destructive interference",
+      "Air pressure absorbs central photons completely",
+      "Interference is constructive at center producing darkness"
+    ],
+    "options_hi": [
+      "केंद्र से प्रकाश नहीं जाता",
+      "संपर्क बिंदु पर मोटाई t = 0 होती है और सघन निचले कांच से परावर्तन पर pi (lambda/2) कलांतर जुड़ने से विनाशी व्यतिकरण होता है",
+      "वायु दाब फोटॉन सोखता है",
+      "रचनात्मक व्यतिकरण काला होता है"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Stokes phase change of pi at the air-to-glass lower interface makes total path difference lambda/2 at t = 0 -> dark center in reflected light (bright in transmitted light!).",
+    "explanation_hi": "तली की कांच सतह पर परावर्तन से pi कलांतर आने के कारण t = 0 पर विनाशी व्यतिकरण होता है (परावर्तित में काला केंद्र, पारगमित में चमकीला केंद्र)।",
+    "shortcut_en": "Stokes phase change of pi at the air-to-glass lower interface makes total path difference lambda/2 at t = 0 -> dark center in reflected ligh",
+    "shortcut_hi": "तली की कांच सतह पर परावर्तन से pi कलांतर आने के कारण t = 0 पर विनाशी व्यतिकरण होता है (परावर्तित में काला केंद्र, पारगमित में चमकीला केंद्र)",
+    "formula_text": "Newton Rings reflected: Center = Dark (Stokes pi phase shift)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Rayleigh Criterion Resolving Power",
+    "difficulty": "moderate",
+    "question_en": "According to the Rayleigh Criterion, what is the Resolving Power of a diffraction grating of N total ruled lines in the m-th diffraction order?",
+    "question_hi": "रेले मानदंड के अनुसार, m-वीं विवर्तन कोटि में कुल N रेखित रेखाओं वाली विवर्तन ग्रेटिंग की विभेदन क्षमता (Resolving Power lambda / d_lambda) क्या होती है?",
+    "options_en": [
+      "m / N",
+      "N / m",
+      "m^2 * N",
+      "m * N"
+    ],
+    "options_hi": [
+      "m / N",
+      "N / m",
+      "m^2 * N",
+      "m * N"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Grating resolving power lambda / Delta_lambda = m * N depends solely on diffraction order m and total illuminated rulings N, NOT on grating spacing d.",
+    "explanation_hi": "विवर्तन ग्रेटिंग की विभेदन क्षमता m * N होती है (कोटि * प्रदीप्त रेखाओं की कुल संख्या)।",
+    "shortcut_en": "Grating resolving power lambda / Delta_lambda = m * N depends solely on diffraction order m and total illuminated rulings N, NOT on grating ",
+    "shortcut_hi": "विवर्तन ग्रेटिंग की विभेदन क्षमता m * N होती है (कोटि * प्रदीप्त रेखाओं की कुल संख्या)।",
+    "formula_text": "Grating Resolving Power = lambda / d_lambda = m * N",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Brewster Angle Polarization",
+    "difficulty": "moderate",
+    "question_en": "Unpolarized light reflects off a transparent glass plate of refractive index n = sqrt(3) in air. At what Brewster angle of incidence theta_B is the reflected light completely plane-polarized?",
+    "question_hi": "वायु में अपवर्तनांक n = sqrt(3) वाली पारदर्शी कांच की प्लेट से अध्रुवित प्रकाश परावर्तित होता है। किस ब्रूस्टर आपतन कोण theta_B पर परावर्तित प्रकाश पूर्णतः समतल-ध्रुवित होगा?",
+    "options_en": [
+      "60 degrees",
+      "30 degrees",
+      "45 degrees",
+      "53 degrees"
+    ],
+    "options_hi": [
+      "60 डिग्री",
+      "30 डिग्री",
+      "45 डिग्री",
+      "53 डिग्री"
+    ],
+    "correct_option": 0,
+    "explanation_en": "By Brewster Law, tan(theta_B) = n = sqrt(3) => theta_B = 60 degrees (reflected and refracted rays are perpendicular).",
+    "explanation_hi": "ब्रूस्टर के नियम से tan(theta_B) = n = sqrt(3) => theta_B = 60° (परावर्तित व अपवर्तित किरणें परस्पर लंबवत होती हैं)।",
+    "shortcut_en": "By Brewster Law, tan(theta_B) = n = sqrt(3) => theta_B = 60 degrees (reflected and refracted rays are perpendicular).",
+    "shortcut_hi": "ब्रूस्टर के नियम से tan(theta_B) = n = sqrt(3) => theta_B = 60° (परावर्तित व अपवर्तित किरणें परस्पर लंबवत होती हैं)।",
+    "formula_text": "tan(theta_B) = n2 / n1",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Particle in a 1D Infinite Box",
+    "difficulty": "moderate",
+    "question_en": "A particle of mass m is confined in a 1D infinite square well of width L (0 < x < L). How do its quantized energy levels E_n scale with quantum number n (n = 1, 2, 3, ...)?",
+    "question_hi": "m द्रव्यमान का एक कण L चौड़ाई के 1D अनंत विभव कूप में परिबद्ध है। इसके क्वांटीकृत ऊर्जा स्तर E_n क्वांटम संख्या n के साथ कैसे बदलते हैं?",
+    "options_en": [
+      "E_n proportional to n linearly",
+      "E_n proportional to 1 / n^2",
+      "E_n = (n^2 * h^2) / (8 m L^2) (proportional to n^2)",
+      "E_n = (n + 1/2) hbar omega"
+    ],
+    "options_hi": [
+      "n के रैखिक अनुपाती",
+      "1 / n^2 के अनुपाती",
+      "E_n = (n^2 * h^2) / (8 m L^2) (n^2 के अनुक्रमानुपाती)",
+      "(n + 1/2) hbar omega"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Ground state energy E_1 = h^2 / (8mL^2) is strictly non-zero (Zero-Point Energy required by Heisenberg uncertainty), and levels scale as n^2 E_1.",
+    "explanation_hi": "1D बॉक्स में ऊर्जा स्तर E_n = n^2 h^2 / (8 m L^2) अर्थात n^2 के समानुपाती होते हैं (जबकि सरल आवर्त दोलित्र में n + 1/2 रैखिक)।",
+    "shortcut_en": "Ground state energy E_1 = h^2 / (8mL^2) is strictly non-zero (Zero-Point Energy required by Heisenberg uncertainty), and levels scale as n^2",
+    "shortcut_hi": "1D बॉक्स में ऊर्जा स्तर E_n = n^2 h^2 / (8 m L^2) अर्थात n^2 के समानुपाती होते हैं (जबकि सरल आवर्त दोलित्र में n + 1/2 रैखिक)।",
+    "formula_text": "1D Box: E_n = n^2 E_1 | Harmonic Osc: (n + 1/2) hbar omega",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Heisenberg Uncertainty Principle",
+    "difficulty": "moderate",
+    "question_en": "An electron is localized within a region delta_x ~ 1 Angstrom (10^-10 m). Using delta_x * delta_p >= hbar / 2 (with hbar = 1.055 x 10^-34 J s), estimate the minimum order of magnitude of momentum uncertainty delta_p.",
+    "question_hi": "एक इलेक्ट्रॉन delta_x ~ 1 एंग्स्ट्रॉम (10^-10 मी) क्षेत्र में सीमित है। delta_x * delta_p >= hbar / 2 से संवेग अनिश्चितता delta_p का न्यूनतम परिमाण क्रम (order of magnitude) लगभग क्या होगा?",
+    "options_en": [
+      "~ 5 x 10^-34 kg m/s",
+      "~ 5 x 10^-25 kg m/s",
+      "~ 5 x 10^-15 kg m/s",
+      "~ 10^-10 kg m/s"
+    ],
+    "options_hi": [
+      "~ 5 x 10^-34 kg m/s",
+      "~ 5 x 10^-25 kg m/s",
+      "~ 5 x 10^-15 kg m/s",
+      "~ 10^-10 kg m/s"
+    ],
+    "correct_option": 1,
+    "explanation_en": "delta_p >= (1.055e-34 / 2) / 1e-10 ~ 5.27 x 10^-25 kg m/s.",
+    "explanation_hi": "delta_p >= (1.055e-34 / 2) / 10^-10 ~ 5.27 x 10^-25 kg m/s।",
+    "shortcut_en": "delta_p >= (1.055e-34 / 2) / 1e-10 ~ 5.27 x 10^-25 kg m/s.",
+    "shortcut_hi": "delta_p >= (1.055e-34 / 2) / 10^-10 ~ 5.27 x 10^-25 kg m/s।",
+    "formula_text": "delta_x * delta_p >= hbar / 2",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Quantum Harmonic Oscillator Zero-Point",
+    "difficulty": "moderate",
+    "question_en": "What is the ground-state (n = 0) Zero-Point Energy of a 1D Quantum Harmonic Oscillator of angular frequency omega?",
+    "question_hi": "कोणीय आवृत्ति omega वाले 1D क्वांटम सरल आवर्त दोलित्र की निम्नतम अवस्था (n = 0) की शून्य-बिंदु ऊर्जा (Zero-Point Energy) क्या होती है?",
+    "options_en": [
+      "0",
+      "h_bar omega",
+      "(1/2) h_bar omega",
+      "(3/2) h_bar omega"
+    ],
+    "options_hi": [
+      "0",
+      "h_bar omega",
+      "(1/2) h_bar omega",
+      "(3/2) h_bar omega"
+    ],
+    "correct_option": 2,
+    "explanation_en": "E_n = (n + 1/2) h_bar omega, so for n = 0, E_0 = (1/2) h_bar omega (3D isotropic harmonic oscillator has E_0 = (3/2) h_bar omega).",
+    "explanation_hi": "1D क्वांटम आवर्त दोलित्र के लिए E_n = (n + 1/2) h_bar omega, अतः n = 0 पर E_0 = (1/2) h_bar omega होता है।",
+    "shortcut_en": "E_n = (n + 1/2) h_bar omega, so for n = 0, E_0 = (1/2) h_bar omega (3D isotropic harmonic oscillator has E_0 = (3/2) h_bar omega).",
+    "shortcut_hi": "1D क्वांटम आवर्त दोलित्र के लिए E_n = (n + 1/2) h_bar omega, अतः n = 0 पर E_0 = (1/2) h_bar omega होता है।",
+    "formula_text": "1D QHO: E_0 = (1/2) hbar omega | spacing = hbar omega",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Compton Scattering Shift",
+    "difficulty": "moderate",
+    "question_en": "In Compton scattering of X-rays off a stationary free electron, at which scattering angle theta does the Compton wavelength shift Delta_lambda reach its MAXIMUM value?",
+    "question_hi": "स्थिर मुक्त इलेक्ट्रॉन से X-किरणों के कॉम्पटन प्रकीर्णन में किस प्रकीर्णन कोण theta पर तरंगदैर्ध्य विस्थापन Delta_lambda अधिकतम होता है?",
+    "options_en": [
+      "180 degrees (backscattering, giving Delta_lambda = 2 * lambda_C ~ 0.0485 Angstrom)",
+      "0 degrees",
+      "90 degrees",
+      "45 degrees"
+    ],
+    "options_hi": [
+      "180 डिग्री (पश्च प्रकीर्णन, Delta_lambda = 2 * lambda_C ~ 0.0485 A)",
+      "0 डिग्री",
+      "90 डिग्री",
+      "45 डिग्री"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Delta_lambda = (h / m_e c)(1 - cos theta). Maximum occurs at cos(180) = -1, yielding 2 * lambda_C.",
+    "explanation_hi": "Delta_lambda = (h/mc)(1 - cos theta)। theta = 180° पर cos(180) = -1 होने से अधिकतम विस्थापन 2*lambda_C मिलता है।",
+    "shortcut_en": "Delta_lambda = (h / m_e c)(1 - cos theta). Maximum occurs at cos(180) = -1, yielding 2 * lambda_C.",
+    "shortcut_hi": "Delta_lambda = (h/mc)(1 - cos theta)। theta = 180° पर cos(180) = -1 होने से अधिकतम विस्थापन 2*lambda_C मिलता है।",
+    "formula_text": "Delta lambda = lambda_C (1 - cos theta) | Max at 180 deg",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Bragg Diffraction Law",
+    "difficulty": "moderate",
+    "question_en": "X-rays of wavelength 1.54 Angstrom undergo first-order (n = 1) Bragg reflection from crystal planes spaced d = 1.54 Angstrom apart. What is the Bragg glancing angle theta?",
+    "question_hi": "1.54 A तरंगदैर्ध्य की X-किरणें d = 1.54 A अंतराल वाले क्रिस्टल तलों से प्रथम-कोटि (n = 1) ब्रैग परावर्तन करती हैं। ब्रैग कोण theta कितना होगा?",
+    "options_en": [
+      "45 degrees",
+      "60 degrees",
+      "90 degrees",
+      "30 degrees"
+    ],
+    "options_hi": [
+      "45 डिग्री",
+      "60 डिग्री",
+      "90 डिग्री",
+      "30 डिग्री"
+    ],
+    "correct_option": 3,
+    "explanation_en": "2 d sin(theta) = n lambda => sin(theta) = (1 * 1.54) / (2 * 1.54) = 0.5 => theta = 30 degrees.",
+    "explanation_hi": "2 d sin(theta) = n lambda => sin(theta) = 0.5 => theta = 30°।",
+    "shortcut_en": "2 d sin(theta) = n lambda => sin(theta) = (1 * 1.54) / (2 * 1.54) = 0.5 => theta = 30 degrees.",
+    "shortcut_hi": "2 d sin(theta) = n lambda => sin(theta) = 0.5 => theta = 30°।",
+    "formula_text": "Bragg Law: 2 d sin(theta) = n lambda",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Hall Effect Carrier Sign",
+    "difficulty": "moderate",
+    "question_en": "How does a Hall Effect measurement on a semiconductor bar distinguish n-type (electron-dominated) from p-type (hole-dominated) conduction?",
+    "question_hi": "किसी अर्धचालक छड़ पर हॉल प्रभाव (Hall Effect) मापन n-प्रकार (इलेक्ट्रॉन प्रधान) और p-प्रकार (होल प्रधान) चालन में भेद कैसे करता है?",
+    "options_en": [
+      "n-type always shows zero Hall voltage",
+      "Hall angle equals 90 degrees regardless of magnetic field",
+      "Polarity (sign) of the transverse Hall voltage V_H and Hall coefficient R_H is negative for n-type electrons and positive for p-type holes",
+      "Resistance drops to absolute zero in magnetic fields"
+    ],
+    "options_hi": [
+      "n-प्रकार में हॉल वोल्टेज शून्य",
+      "कोण सदैव 90 डिग्री",
+      "अनुप्रस्थ हॉल वोल्टेज V_H और हॉल गुणांक R_H का चिह्न n-प्रकार के लिए ऋणात्मक तथा p-प्रकार के लिए धनात्मक होता है",
+      "प्रतिरोध शून्य"
+    ],
+    "correct_option": 2,
+    "explanation_en": "R_H = -1/(n e) for electrons and +1/(p e) for holes, enabling direct measurement of carrier sign and concentration.",
+    "explanation_hi": "हॉल गुणांक R_H का चिह्न आवेश वाहक के चिह्न (इलेक्ट्रॉन ऋणात्मक, होल धनात्मक) और परिमाण सांद्रता दोनों बताता है।",
+    "shortcut_en": "R_H = -1/(n e) for electrons and +1/(p e) for holes, enabling direct measurement of carrier sign and concentration.",
+    "shortcut_hi": "हॉल गुणांक R_H का चिह्न आवेश वाहक के चिह्न (इलेक्ट्रॉन ऋणात्मक, होल धनात्मक) और परिमाण सांद्रता दोनों बताता है।",
+    "formula_text": "Hall R_H: Negative (n-type) | Positive (p-type)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Superconductivity Meissner Effect",
+    "difficulty": "moderate",
+    "question_en": "What is the Meissner Effect exhibited by superconductors cooled below their critical temperature Tc in a weak magnetic field?",
+    "question_hi": "दुर्बल चुंबकीय क्षेत्र में क्रांतिक ताप Tc से नीचे ठंडा किए जाने पर अतिचालकों (Superconductors) द्वारा प्रदर्शित माइसनर प्रभाव (Meissner Effect) क्या है?",
+    "options_en": [
+      "Active expulsion of magnetic flux lines from the bulk interior (making B = 0 inside, perfect diamagnetism chi = -1)",
+      "Permanent trapping of infinite magnetic field inside the core",
+      "Increase in electrical resistivity above critical current",
+      "Conversion into a strong ferromagnet"
+    ],
+    "options_hi": [
+      "आंतरिक आयतन से चुंबकीय फ्लक्स रेखाओं का पूर्ण निष्कासन (भीतर B = 0, पूर्ण प्रतिचुंबकत्व chi = -1)",
+      "असीमित चुंबकीय क्षेत्र फंसाना",
+      "प्रतिरोधकता बढ़ना",
+      "लौहचुंबक बनना"
+    ],
+    "correct_option": 0,
+    "explanation_en": "A superconductor is not merely zero-resistance (perfect conductor); it actively expels pre-existing magnetic fields below Tc (chi = -1).",
+    "explanation_hi": "माइसनर प्रभाव के कारण अतिचालक Tc के नीचे भीतर से चुंबकीय क्षेत्र को बाहर धकेल देता है (B = 0, पूर्ण प्रतिचुंबकीय)।",
+    "shortcut_en": "A superconductor is not merely zero-resistance (perfect conductor); it actively expels pre-existing magnetic fields below Tc (chi = -1).",
+    "shortcut_hi": "माइसनर प्रभाव के कारण अतिचालक Tc के नीचे भीतर से चुंबकीय क्षेत्र को बाहर धकेल देता है (B = 0, पूर्ण प्रतिचुंबकीय)।",
+    "formula_text": "Meissner Effect: B_inside = 0, mu_r = 0, chi_m = -1",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Relativistic Energy-Momentum",
+    "difficulty": "moderate",
+    "question_en": "For a particle of rest mass m_0 moving with relativistic momentum p, what is the exact Einstein invariant energy-momentum relation?",
+    "question_hi": "विराम द्रव्यमान m_0 और आपेक्षिक संवेग p से गतिमान कण के लिए सटीक आइंस्टीन ऊर्जा-संवेग संबंध क्या है?",
+    "options_en": [
+      "E = p c + m_0 c^2",
+      "E^2 = (p c)^2 - (m_0 c^2)^2",
+      "E = (1/2) m_0 v^2",
+      "E^2 = (p c)^2 + (m_0 c^2)^2"
+    ],
+    "options_hi": [
+      "E = pc + m_0 c^2",
+      "(pc)^2 - (m_0 c^2)^2",
+      "0.5 m v^2",
+      "E^2 = (p c)^2 + (m_0 c^2)^2"
+    ],
+    "correct_option": 3,
+    "explanation_en": "When m_0 = 0 (photon), it simplifies to E = p c; when p = 0 (rest), it gives E = m_0 c^2.",
+    "explanation_hi": "यह संबंध फोटॉन (m_0 = 0 => E = pc) और विराम कण (p = 0 => E = m_0 c^2) दोनों के लिए मान्य है।",
+    "shortcut_en": "When m_0 = 0 (photon), it simplifies to E = p c; when p = 0 (rest), it gives E = m_0 c^2.",
+    "shortcut_hi": "यह संबंध फोटॉन (m_0 = 0 => E = pc) और विराम कण (p = 0 => E = m_0 c^2) दोनों के लिए मान्य है।",
+    "formula_text": "E^2 = (pc)^2 + (m0 c^2)^2",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "OP-AMP Inverting Amplifier",
+    "difficulty": "moderate",
+    "question_en": "An ideal Inverting Operational Amplifier uses input resistor R_in = 10 kOhm and feedback resistor R_f = 100 kOhm. What is its closed-loop voltage gain A_v?",
+    "question_hi": "एक आदर्श इन्वर्टिंग OP-AMP में इनपुट प्रतिरोध R_in = 10 kOhm और फीडबैक प्रतिरोध R_f = 100 kOhm है। इसका क्लोज्ड-लूप वोल्टेज लाभ (A_v) क्या होगा?",
+    "options_en": [
+      "+10",
+      "-10",
+      "+11",
+      "-0.1"
+    ],
+    "options_hi": [
+      "+10",
+      "-10",
+      "+11",
+      "-0.1"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Inverting gain A_v = -R_f / R_in = -100 / 10 = -10 (non-inverting is 1 + R_f/R_in = +11).",
+    "explanation_hi": "इन्वर्टिंग OP-AMP लाभ = -R_f / R_in = -100 / 10 = -10।",
+    "shortcut_en": "Inverting gain A_v = -R_f / R_in = -100 / 10 = -10 (non-inverting is 1 + R_f/R_in = +11).",
+    "shortcut_hi": "इन्वर्टिंग OP-AMP लाभ = -R_f / R_in = -100 / 10 = -10।",
+    "formula_text": "Inverting Gain = -Rf/Rin | Non-Inverting = 1 + Rf/Rin",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "CRO / Oscilloscope Lissajous",
+    "difficulty": "moderate",
+    "question_en": "When two sinusoidal signals of equal frequency and equal amplitude with a 90 degree phase difference are applied to the X and Y plates of a CRO, what Lissajous figure appears?",
+    "question_hi": "जब समान आवृत्ति व समान आयाम के दो ज्यावक्रीय सिग्नल 90° कलांतर के साथ CRO की X और Y प्लेटों पर दिए जाते हैं, तो कौन-सी लिसाजू (Lissajous) आकृति बनती है?",
+    "options_en": [
+      "A straight line at 45 degrees",
+      "A Figure-of-8",
+      "A Circle",
+      "A stationary dot"
+    ],
+    "options_hi": [
+      "45° पर सीधी रेखा",
+      "8 की आकृति",
+      "एक वृत्त (Circle)",
+      "एक स्थिर बिंदु"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Phase diff 0/180 -> straight line; 90 deg with equal amplitudes -> circle (unequal amplitudes -> upright ellipse); 2:1 frequency -> figure-8.",
+    "explanation_hi": "0° पर सीधी रेखा, समान आयाम व 90° कलांतर पर वृत्त तथा 2:1 आवृत्ति पर 8 की आकृति बनती है।",
+    "shortcut_en": "Phase diff 0/180 -> straight line; 90 deg with equal amplitudes -> circle (unequal amplitudes -> upright ellipse); 2:1 frequency -> figure-8",
+    "shortcut_hi": "0° पर सीधी रेखा, समान आयाम व 90° कलांतर पर वृत्त तथा 2:1 आवृत्ति पर 8 की आकृति बनती है।",
+    "formula_text": "1:1 freq, equal amp, 90 deg -> Circle",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Quantum Commutator [x, p_x]",
+    "difficulty": "hard",
+    "question_en": "Compute the canonical commutation relation [x_hat, p_x_hat] psi(x) = (x p_x - p_x x) psi(x) in 1D quantum mechanics.",
+    "question_hi": "1D क्वांटम यांत्रिकी में विहित क्रमविनिमेय संबंध [x_hat, p_x_hat] = (x p_x - p_x x) का मान ज्ञात कीजिए।",
+    "options_en": [
+      "i h_bar",
+      "0",
+      "-i h_bar",
+      "h_bar"
+    ],
+    "options_hi": [
+      "i h_bar",
+      "0",
+      "-i h_bar",
+      "h_bar"
+    ],
+    "correct_option": 0,
+    "explanation_en": "[x, -i h_bar d/dx] psi = -i h_bar (x psi prime - d/dx(x psi)) = -i h_bar (x psi prime - psi - x psi prime) = +i h_bar psi. Thus [x, p_x] = i h_bar.",
+    "explanation_hi": "गणना करने पर (x p_x - p_x x) psi = i h_bar psi प्राप्त होता है, अर्थात [x, p_x] = i h_bar।",
+    "shortcut_en": "[x, -i h_bar d/dx] psi = -i h_bar (x psi prime - d/dx(x psi)) = -i h_bar (x psi prime - psi - x psi prime) = +i h_bar psi. Thus [x, p_x] = i",
+    "shortcut_hi": "गणना करने पर (x p_x - p_x x) psi = i h_bar psi प्राप्त होता है, अर्थात [x, p_x] = i h_bar।",
+    "formula_text": "[x, p_x] = i hbar (non-commuting observables => uncertainty)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Expectation Value in 1D Box",
+    "difficulty": "hard",
+    "question_en": "For a particle in a 1D infinite well (0 < x < L) in its n-th stationary eigenstate psi_n(x) = sqrt(2/L) sin(n pi x / L), what is the exact expectation value of position <x>?",
+    "question_hi": "1D अनंत विभव कूप (0 < x < L) में n-वीं स्थायी अवस्था psi_n(x) = sqrt(2/L) sin(n pi x / L) में कण की स्थिति का प्रत्याशित मान <x> क्या है?",
+    "options_en": [
+      "L / n",
+      "0",
+      "n L / 2",
+      "L / 2 (independent of n)"
+    ],
+    "options_hi": [
+      "L / n",
+      "0",
+      "n L / 2",
+      "L / 2 (n से स्वतंत्र)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Because |psi_n(x)|^2 is strictly symmetric about the midpoint x = L/2 for every integer n >= 1, the average position <x> = L/2 always.",
+    "explanation_hi": "प्रत्येक क्वांटम संख्या n के लिए |psi_n(x)|^2 मध्य बिंदु L/2 के परितः पूर्णतः सममित होता है, अतः औसत स्थिति सदैव L/2 रहती है।",
+    "shortcut_en": "Because |psi_n(x)|^2 is strictly symmetric about the midpoint x = L/2 for every integer n >= 1, the average position <x> = L/2 always.",
+    "shortcut_hi": "प्रत्येक क्वांटम संख्या n के लिए |psi_n(x)|^2 मध्य बिंदु L/2 के परितः पूर्णतः सममित होता है, अतः औसत स्थिति सदैव L/2 रहती है।",
+    "formula_text": "<x> = L/2 for all eigenstates by parity symmetry",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Stefan-Boltzmann Photon Gas Entropy",
+    "difficulty": "hard",
+    "question_en": "For blackbody radiation (photon gas) inside a cavity of volume V at temperature T, internal energy U = a V T^4 and pressure P = U / (3V). What is the entropy S of this photon gas?",
+    "question_hi": "तापमान T और आयतन V की गुहा में कृष्णिका विकिरण (फोटॉन गैस) की आंतरिक ऊर्जा U = a V T^4 और दाब P = U / (3V) है। इस फोटॉन गैस की एन्ट्रॉपी S क्या होगी?",
+    "options_en": [
+      "(4/3) a V T^3",
+      "4 a V T^3",
+      "a V T^3",
+      "(1/3) a V T^3"
+    ],
+    "options_hi": [
+      "(4/3) a V T^3",
+      "4 a V T^3",
+      "a V T^3",
+      "(1/3) a V T^3"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Using TdS = dU + P dV at constant V: S = int_0^T (1/T)(dU/dT)_V dT = int_0^T (4 a V T^2) dT = (4/3) a V T^3 (equivalently G = U + PV - TS = 0 => TS = U + U/3 = 4U/3).",
+    "explanation_hi": "स्थिर V पर dS = dU/T से समाकलन करने पर या शून्य रासायनिक विभव (G = 0 => TS = U + U/3) से S = (4/3) a V T^3 प्राप्त होता है।",
+    "shortcut_en": "Using TdS = dU + P dV at constant V: S = int_0^T (1/T)(dU/dT)_V dT = int_0^T (4 a V T^2) dT = (4/3) a V T^3 (equivalently G = U + PV - TS = ",
+    "shortcut_hi": "स्थिर V पर dS = dU/T से समाकलन करने पर या शून्य रासायनिक विभव (G = 0 => TS = U + U/3) से S = (4/3) a V T^3 प्राप्त होता है।",
+    "formula_text": "Photon Gas: G=0 => TS = 4U/3 => S = (4/3) a V T^3",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Relativistic Doppler / Velocity Addition",
+    "difficulty": "hard",
+    "question_en": "Spaceship A moves East at 0.8c and Spaceship B moves West at 0.8c, both measured from Earth. Using Einstein relativistic velocity addition, what is the relative speed between A and B?",
+    "question_hi": "पृथ्वी से मापने पर यान A पूर्व में 0.8c से और यान B पश्चिम में 0.8c से गतिमान हैं। आइंस्टीन के आपेक्षिक वेग योग सूत्र से A और B के बीच सापेक्ष चाल कितनी होगी?",
+    "options_en": [
+      "1.600 c",
+      "0.976 c (40/41 c)",
+      "1.000 c",
+      "0.800 c"
+    ],
+    "options_hi": [
+      "1.600 c",
+      "0.976 c (40/41 c)",
+      "1.000 c",
+      "0.800 c"
+    ],
+    "correct_option": 1,
+    "explanation_en": "u = (v1 + v2) / (1 + v1*v2/c^2) = (0.8c + 0.8c) / (1 + 0.64) = 1.6c / 1.64 = 40/41 c ~ 0.976 c (never exceeds c!).",
+    "explanation_hi": "आपेक्षिक वेग = (0.8 + 0.8)c / (1 + 0.64) = 1.6c / 1.64 = 40/41 c ~ 0.976 c।",
+    "shortcut_en": "u = (v1 + v2) / (1 + v1*v2/c^2) = (0.8c + 0.8c) / (1 + 0.64) = 1.6c / 1.64 = 40/41 c ~ 0.976 c (never exceeds c!).",
+    "shortcut_hi": "आपेक्षिक वेग = (0.8 + 0.8)c / (1 + 0.64) = 1.6c / 1.64 = 40/41 c ~ 0.976 c।",
+    "formula_text": "u = (v1 + v2) / (1 + v1 v2 / c^2)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Waveguide Cutoff Frequency",
+    "difficulty": "hard",
+    "question_en": "A hollow rectangular metallic waveguide has inner dimensions a = 3 cm and b = 1.5 cm (in air/vacuum). What is the cutoff frequency f_c for its dominant TE_10 mode (taking c = 3 x 10^8 m/s)?",
+    "question_hi": "एक खोखले आयताकार धात्विक वेवगाइड के आंतरिक आयाम a = 3 सेमी और b = 1.5 सेमी हैं। इसके प्रमुख TE_10 मोड की कटऑफ आवृत्ति f_c (c = 3 x 10^8 मी/से) ज्ञात कीजिए।",
+    "options_en": [
+      "10 GHz",
+      "2.5 GHz",
+      "5 GHz",
+      "20 GHz"
+    ],
+    "options_hi": [
+      "10 GHz",
+      "2.5 GHz",
+      "5 GHz",
+      "20 GHz"
+    ],
+    "correct_option": 2,
+    "explanation_en": "For TE_10 mode, lambda_c = 2a = 6 cm = 0.06 m. Cutoff frequency f_c = c / (2a) = 3e8 / 0.06 = 5 x 10^9 Hz = 5 GHz.",
+    "explanation_hi": "TE_10 मोड के लिए lambda_c = 2a = 0.06 मी। कटऑफ आवृत्ति f_c = c / (2a) = 5 GHz।",
+    "shortcut_en": "For TE_10 mode, lambda_c = 2a = 6 cm = 0.06 m. Cutoff frequency f_c = c / (2a) = 3e8 / 0.06 = 5 x 10^9 Hz = 5 GHz.",
+    "shortcut_hi": "TE_10 मोड के लिए lambda_c = 2a = 0.06 मी। कटऑफ आवृत्ति f_c = c / (2a) = 5 GHz।",
+    "formula_text": "TE10 cutoff: lambda_c = 2a, f_c = c / (2a)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Curie-Weiss Ferromagnetic Susceptibility",
+    "difficulty": "hard",
+    "question_en": "Above the ferromagnetic Curie temperature Tc, how does the paramagnetic magnetic susceptibility chi_m of a ferromagnet vary with temperature T according to the Curie-Weiss Law?",
+    "question_hi": "लौहचुंबकीय क्यूरी ताप Tc के ऊपर किसी लौहचुंबकीय पदार्थ की चुंबकीय प्रवृत्ति chi_m क्यूरी-वीस नियम के अनुसार तापमान T के साथ कैसे बदलती है?",
+    "options_en": [
+      "chi_m = C / (T + Tc)",
+      "chi_m = C * (T - Tc)",
+      "chi_m = constant independent of T",
+      "chi_m = C / (T - Tc) (diverges as T approaches Tc from above)"
+    ],
+    "options_hi": [
+      "chi_m = C / (T + Tc)",
+      "C * (T - Tc)",
+      "नियत",
+      "chi_m = C / (T - Tc) (ऊपर से Tc के पास आने पर अनंत की ओर जाती है)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Curie Law (chi = C/T) applies to simple paramagnets; Curie-Weiss Law chi = C/(T - Theta) describes ferromagnets above Tc.",
+    "explanation_hi": "Tc से ऊपर लौहचुंबक क्यूरी-वीस नियम chi_m = C / (T - Tc) का पालन कर अनुचुंबक की तरह व्यवहार करते हैं।",
+    "shortcut_en": "Curie Law (chi = C/T) applies to simple paramagnets; Curie-Weiss Law chi = C/(T - Theta) describes ferromagnets above Tc.",
+    "shortcut_hi": "Tc से ऊपर लौहचुंबक क्यूरी-वीस नियम chi_m = C / (T - Tc) का पालन कर अनुचुंबक की तरह व्यवहार करते हैं।",
+    "formula_text": "Curie-Weiss (T > Tc): chi = C / (T - Tc)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Dulong-Petit vs Debye T^3 Law",
+    "difficulty": "hard",
+    "question_en": "According to the Debye Quantum Theory of lattice specific heat of crystalline solids, how does molar heat capacity C_v vary at very LOW temperatures (T << Theta_D)?",
+    "question_hi": "क्रिस्टलीय ठोसों की जालक विशिष्ट ऊष्मा के डीबाई (Debye) क्वांटम सिद्धांत के अनुसार अत्यल्प तापमान (T << Theta_D) पर मोलर ऊष्मा धारिता C_v कैसे बदलती है?",
+    "options_en": [
+      "C_v remains constant at 3R down to 0 K (Dulong-Petit)",
+      "C_v is proportional to T^3 (Debye T-cubed Law)",
+      "C_v is proportional to T linearly like conduction electrons",
+      "C_v diverges as 1/T"
+    ],
+    "options_hi": [
+      "स्थिर 3R रहती है",
+      "C_v, T^3 के अनुक्रमानुपाती होती है (डीबाई T^3 नियम)",
+      "T के रैखिक अनुपाती",
+      "1/T के अनुपाती"
+    ],
+    "correct_option": 1,
+    "explanation_en": "At high T, Debye reduces to Dulong-Petit 3R; at very low T, lattice phonons give C_v proportional to T^3 (whereas free electron gas gives gamma*T).",
+    "explanation_hi": "उच्च ताप पर डुलोंग-पेटिट (3R) और निम्न ताप पर फोनॉन के कारण जालक C_v समानुपाती T^3 होती है (जबकि मुक्त इलेक्ट्रॉन योगदान T के रैखिक)।",
+    "shortcut_en": "At high T, Debye reduces to Dulong-Petit 3R; at very low T, lattice phonons give C_v proportional to T^3 (whereas free electron gas gives ga",
+    "shortcut_hi": "उच्च ताप पर डुलोंग-पेटिट (3R) और निम्न ताप पर फोनॉन के कारण जालक C_v समानुपाती T^3 होती है (जबकि मुक्त इलेक्ट्रॉन योगदान T के रैखिक)।",
+    "formula_text": "Low T: Lattice C_v ~ T^3 | Electronic C_v ~ T",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Liquid Drop Semi-Empirical Mass",
+    "difficulty": "hard",
+    "question_en": "In the Weizsacker Semi-Empirical Mass Formula for Nuclear Binding Energy, why does the Coulomb repulsion term carry a negative sign proportional to Z(Z - 1) / A^(1/3)?",
+    "question_hi": "नाभिकीय बंधन ऊर्जा के वाइज़सैकर अर्ध-अनुभवजन्य द्रव्यमान सूत्र में कूलॉम्ब प्रतिकर्षण पद Z(Z - 1) / A^(1/3) के साथ ऋणात्मक चिह्न क्यों रखता है?",
+    "options_en": [
+      "Electrostatic repulsion among the Z protons lowers overall nuclear binding energy, making heavy proton-rich nuclei less tightly bound unless N > Z",
+      "Coulomb attraction between neutrons increases binding energy",
+      "Only surface nucleons feel Coulomb repulsion",
+      "Strong force is weaker than gravity inside nuclei"
+    ],
+    "options_hi": [
+      "Z प्रोटॉनों के बीच स्थिरवैद्युत प्रतिकर्षण नाभिकीय बंधन ऊर्जा को घटाता है, जिससे भारी नाभिकों में स्थायित्व हेतु न्यूट्रॉन अधिक (N > Z) होते हैं",
+      "न्यूट्रॉन आकर्षण से बढ़ता है",
+      "केवल सतही न्यूक्लिऑन पर लगता है",
+      "गुरुत्वाकर्षण अधिक है"
+    ],
+    "correct_option": 0,
+    "explanation_en": "While Volume (+A) and Pairing (+delta for even-even) raise binding energy, Surface (-A^(2/3)), Coulomb (-Z(Z-1)/A^(1/3)), and Asymmetry (-(N-Z)^2/A) reduce it.",
+    "explanation_hi": "प्रोटॉनों के आपसी कूलॉम्ब प्रतिकर्षण से बंधन ऊर्जा घटती है (ऋणात्मक पद), जिसे संतुलित करने हेतु भारी नाभिकों में न्यूट्रॉनों की संख्या प्रोटॉनों से अधिक होती है।",
+    "shortcut_en": "While Volume (+A) and Pairing (+delta for even-even) raise binding energy, Surface (-A^(2/3)), Coulomb (-Z(Z-1)/A^(1/3)), and Asymmetry (-(N",
+    "shortcut_hi": "प्रोटॉनों के आपसी कूलॉम्ब प्रतिकर्षण से बंधन ऊर्जा घटती है (ऋणात्मक पद), जिसे संतुलित करने हेतु भारी नाभिकों में न्यूट्रॉनों की संख्या प्रोट",
+    "formula_text": "SEMF negative terms: Surface, Coulomb, Asymmetry",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Michelson Interferometer Fringe Shift",
+    "difficulty": "hard",
+    "question_en": "In a Michelson Interferometer illuminated with wavelength lambda = 600 nm, how far must the movable mirror M1 be translated for 100 circular fringes to cross the field of view?",
+    "question_hi": "600 nm तरंगदैर्ध्य से प्रदीप्त एक माइकलसन व्यतिकरणमापी में 100 फ्रिंजों के विस्थापन के लिए चल दर्पण M1 को कितनी दूरी तक खिसकाना होगा?",
+    "options_en": [
+      "60 micrometers",
+      "15 micrometers",
+      "30 micrometers (0.03 mm)",
+      "6 micrometers"
+    ],
+    "options_hi": [
+      "60 माइक्रोमीटर",
+      "15 माइक्रोमीटर",
+      "30 माइक्रोमीटर (0.03 मिमी)",
+      "6 माइक्रोमीटर"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Because light traverses the arm twice, mirror displacement d produces path change 2d = N * lambda => d = N * lambda / 2 = (100 * 600e-9) / 2 = 30e-6 m = 30 micrometers.",
+    "explanation_hi": "प्रकाश पथ दो बार तय होता है, अतः 2d = N*lambda => d = (100 * 600 nm)/2 = 30 माइक्रोमीटर।",
+    "shortcut_en": "Because light traverses the arm twice, mirror displacement d produces path change 2d = N * lambda => d = N * lambda / 2 = (100 * 600e-9) / 2",
+    "shortcut_hi": "प्रकाश पथ दो बार तय होता है, अतः 2d = N*lambda => d = (100 * 600 nm)/2 = 30 माइक्रोमीटर।",
+    "formula_text": "Michelson Mirror Move: d = N * lambda / 2",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Physics",
+    "chapter_name": "B.Sc. — Physics",
+    "topic_name": "Schrodinger Tunneling Barrier",
+    "difficulty": "hard",
+    "question_en": "According to Quantum Tunneling across a rectangular potential barrier of height V0 > E, how does transmission probability T depend qualitatively on barrier width L and particle mass m?",
+    "question_hi": "ऊँचाई V0 > E वाले एक आयताकार विभव अवरोध से क्वांटम टनलिंग में पारगमन प्रायिकता T अवरोध चौड़ाई L और कण द्रव्यमान m पर गुणात्मक रूप से कैसे निर्भर करती है?",
+    "options_en": [
+      "T increases linearly with barrier width L",
+      "T is independent of particle mass m",
+      "Tunneling occurs only when particle energy E exceeds V0",
+      "T decays exponentially as exp(-2 * kappa * L) where kappa = sqrt(2m(V0 - E)) / h_bar, so wider barriers and heavier masses exponentially suppress tunneling"
+    ],
+    "options_hi": [
+      "चौड़ाई के साथ बढ़ती है",
+      "द्रव्यमान से स्वतंत्र है",
+      "केवल E > V0 पर होती है",
+      "T चरघातांकी रूप से exp(-2 * kappa * L) के अनुसार घटती है, अतः अधिक चौड़े अवरोध व भारी कण टनलिंग को अत्यंत कम कर देते हैं"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Exponential sensitivity explains why electrons tunnel easily (STM, tunnel diodes) and why alpha decay half-lives vary over 20+ orders of magnitude!",
+    "explanation_hi": "टर्म exp(-2*L*sqrt(2m(V0-E))/hbar) के कारण ही इलेक्ट्रॉन आसानी से टनल करते हैं और अल्फा क्षय की अर्ध-आयु में अत्यधिक भिन्नता मिलती है।",
+    "shortcut_en": "Exponential sensitivity explains why electrons tunnel easily (STM, tunnel diodes) and why alpha decay half-lives vary over 20+ orders of mag",
+    "shortcut_hi": "टर्म exp(-2*L*sqrt(2m(V0-E))/hbar) के कारण ही इलेक्ट्रॉन आसानी से टनल करते हैं और अल्फा क्षय की अर्ध-आयु में अत्यधिक भिन्नता मिलती है।",
+    "formula_text": "Tunneling T ~ exp(-2 L sqrt(2m(V0-E)) / hbar)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  }
+]

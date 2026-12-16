@@ -1,0 +1,1652 @@
+[
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Differential Calculus Leibnitz",
+    "difficulty": "easy",
+    "question_en": "What is the n-th derivative of y = e^(a x) with respect to x?",
+    "question_hi": "x के सापेक्ष y = e^(a x) का n-वां अवकलज क्या होता है?",
+    "options_en": [
+      "n a e^(a x)",
+      "e^(n a x)",
+      "a^(n-1) e^(a x)",
+      "a^n e^(a x)"
+    ],
+    "options_hi": [
+      "n a e^(a x)",
+      "e^(n a x)",
+      "a^(n-1) e^(a x)",
+      "a^n e^(a x)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Each differentiation multiplies by constant a, so d^n/dx^n (e^(ax)) = a^n e^(ax).",
+    "explanation_hi": "प्रत्येक अवकलन में गुणांक a बाहर आता है, अतः n-वां अवकलज a^n e^(ax) होता है।",
+    "shortcut_en": "Each differentiation multiplies by constant a, so d^n/dx^n (e^(ax)) = a^n e^(ax).",
+    "shortcut_hi": "प्रत्येक अवकलन में गुणांक a बाहर आता है, अतः n-वां अवकलज a^n e^(ax) होता है।",
+    "formula_text": "D^n (e^(ax)) = a^n e^(ax)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Partial Derivatives",
+    "difficulty": "easy",
+    "question_en": "If f(x, y) = x^3 y^2 + 5y, find the first-order partial derivative df / dx.",
+    "question_hi": "यदि f(x, y) = x^3 y^2 + 5y है, तो प्रथम-कोटि आंशिक अवकलज df / dx ज्ञात कीजिए।",
+    "options_en": [
+      "2 x^3 y + 5",
+      "3 x^2 y^2",
+      "3 x^2 y^2 + 5",
+      "6 x y"
+    ],
+    "options_hi": [
+      "2 x^3 y + 5",
+      "3 x^2 y^2",
+      "3 x^2 y^2 + 5",
+      "6 x y"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Treating y as a constant while differentiating with respect to x makes d(5y)/dx = 0 and d(x^3 y^2)/dx = 3 x^2 y^2.",
+    "explanation_hi": "x के सापेक्ष आंशिक अवकलन में y को अचर मानते हैं, अतः 5y का अवकलज 0 और उत्तर 3x^2 y^2 आता है।",
+    "shortcut_en": "Treating y as a constant while differentiating with respect to x makes d(5y)/dx = 0 and d(x^3 y^2)/dx = 3 x^2 y^2.",
+    "shortcut_hi": "x के सापेक्ष आंशिक अवकलन में y को अचर मानते हैं, अतः 5y का अवकलज 0 और उत्तर 3x^2 y^2 आता है।",
+    "formula_text": "Partial df/dx holds y constant",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Matrices Skew-Symmetric",
+    "difficulty": "easy",
+    "question_en": "In a real Skew-Symmetric matrix A (satisfying A^T = -A), what must every principal diagonal element a_ii equal?",
+    "question_hi": "एक वास्तविक विषम-सममित आव्यूह A (जहाँ A^T = -A) के प्रत्येक मुख्य विकर्ण तत्व a_ii का मान क्या होना अनिवार्य है?",
+    "options_en": [
+      "1",
+      "-1",
+      "0",
+      "Any real number"
+    ],
+    "options_hi": [
+      "1",
+      "-1",
+      "0",
+      "कोई भी वास्तविक संख्या"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Diagonal elements satisfy a_ii = -a_ii => 2 a_ii = 0 => a_ii = 0 always.",
+    "explanation_hi": "विकर्ण तत्वों के लिए a_ii = -a_ii => 2 a_ii = 0 => सदैव 0 होना आवश्यक है।",
+    "shortcut_en": "Diagonal elements satisfy a_ii = -a_ii => 2 a_ii = 0 => a_ii = 0 always.",
+    "shortcut_hi": "विकर्ण तत्वों के लिए a_ii = -a_ii => 2 a_ii = 0 => सदैव 0 होना आवश्यक है।",
+    "formula_text": "Skew-symmetric: a_ii = 0",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Group Theory Definition",
+    "difficulty": "easy",
+    "question_en": "In Abstract Algebra, what four axioms must a non-empty set G with a binary operation * satisfy to form a Group?",
+    "question_hi": "अमूर्त बीजगणित में एक अरिक्त समुच्चय G को द्विआधारी संक्रिया * के अंतर्गत समूह (Group) कहलाने के लिए किन चार अभिगृहीतों का पालन करना होता है?",
+    "options_en": [
+      "Closure, Associativity, Identity element, and Inverse element for every member",
+      "Closure and Commutativity only",
+      "Associativity and Zero Divisors",
+      "Distributivity without Identity"
+    ],
+    "options_hi": [
+      "संवरक, साहचर्य, तत्समक अवयव और प्रत्येक अवयव का प्रतिलोम",
+      "केवल संवरक व क्रमविनिमेयता",
+      "शून्य भाजक",
+      "बिना तत्समक वितरण"
+    ],
+    "correct_option": 0,
+    "explanation_en": "A Monoid has Closure, Associativity, and Identity; adding Inverses creates a Group (adding Commutativity makes it an Abelian Group).",
+    "explanation_hi": "संवरक, साहचर्य, तत्समक व प्रतिलोम चारों गुण होने पर ही समूह (Group) बनता है; क्रमविनिमेयता जुड़ने पर यह आबेली समूह बनता है।",
+    "shortcut_en": "A Monoid has Closure, Associativity, and Identity; adding Inverses creates a Group (adding Commutativity makes it an Abelian Group).",
+    "shortcut_hi": "संवरक, साहचर्य, तत्समक व प्रतिलोम चारों गुण होने पर ही समूह (Group) बनता है; क्रमविनिमेयता जुड़ने पर यह आबेली समूह बनता है।",
+    "formula_text": "Group = Closure + Assoc + Identity + Inverse",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Vector Calculus Curl of Grad",
+    "difficulty": "easy",
+    "question_en": "For any twice continuously differentiable scalar field phi(x, y, z), what does curl(grad phi) always equal?",
+    "question_hi": "किसी भी दो बार सतत अवकलनीय अदिश क्षेत्र phi(x, y, z) के लिए curl(grad phi) का मान सदैव क्या होता है?",
+    "options_en": [
+      "Laplacian(phi)",
+      "1",
+      "Zero vector (0)",
+      "grad(phi)"
+    ],
+    "options_hi": [
+      "लाप्लासियन(phi)",
+      "1",
+      "शून्य सदिश (0)",
+      "grad(phi)"
+    ],
+    "correct_option": 2,
+    "explanation_en": "The curl of any gradient vector field is identically the zero vector (conservative irrotational field); similarly div(curl F) = 0.",
+    "explanation_hi": "किसी भी प्रवणता क्षेत्र का कर्ल सदैव शून्य सदिश होता है (और किसी भी कर्ल का अपसरण सदैव शून्य होता है)।",
+    "shortcut_en": "The curl of any gradient vector field is identically the zero vector (conservative irrotational field); similarly div(curl F) = 0.",
+    "shortcut_hi": "किसी भी प्रवणता क्षेत्र का कर्ल सदैव शून्य सदिश होता है (और किसी भी कर्ल का अपसरण सदैव शून्य होता है)।",
+    "formula_text": "curl(grad phi) = 0 | div(curl F) = 0",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Exact Differential Equations",
+    "difficulty": "easy",
+    "question_en": "For a first-order differential equation M(x, y) dx + N(x, y) dy = 0 to be Exact, which necessary and sufficient condition must hold?",
+    "question_hi": "प्रथम-कोटि अवकल समीकरण M(x, y) dx + N(x, y) dy = 0 के यथार्थ (Exact) होने की आवश्यक व पर्याप्त शर्त क्या है?",
+    "options_en": [
+      "dM / dx = dN / dy",
+      "dM / dy = -dN / dx",
+      "dM / dy = dN / dx",
+      "M * N = 0"
+    ],
+    "options_hi": [
+      "dM / dx = dN / dy",
+      "dM / dy = -dN / dx",
+      "dM / dy = dN / dx",
+      "M * N = 0"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Exactness implies M dx + N dy = dF, requiring mixed partials dM/dy = d^2F/(dy dx) = dN/dx.",
+    "explanation_hi": "समीकरण M dx + N dy = 0 के यथार्थ होने की शर्त dM/dy = dN/dx है।",
+    "shortcut_en": "Exactness implies M dx + N dy = dF, requiring mixed partials dM/dy = d^2F/(dy dx) = dN/dx.",
+    "shortcut_hi": "समीकरण M dx + N dy = 0 के यथार्थ होने की शर्त dM/dy = dN/dx है।",
+    "formula_text": "Exact ODE <=> dM/dy = dN/dx",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Real Analysis Sequences",
+    "difficulty": "easy",
+    "question_en": "What does the sequence a_n = (-1)^n for n >= 1 do as n tends to infinity?",
+    "question_hi": "जैसे-जैसे n अनंत की ओर बढ़ता है, अनुक्रम a_n = (-1)^n का व्यवहार कैसा होता है?",
+    "options_en": [
+      "Oscillates finitely between -1 and +1 (Divergent)",
+      "Converges to 0",
+      "Diverges to +infinity",
+      "Converges to +1"
+    ],
+    "options_hi": [
+      "-1 और +1 के बीच परिमित रूप से दोलन करता है (अपसारी)",
+      "0 पर अभिसरित होता है",
+      "+अनंत पर अपसरित",
+      "+1 पर अभिसरित"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Because (-1)^n has two distinct limit points (-1 and +1), it does not approach a single limit and oscillates finitely.",
+    "explanation_hi": "(-1)^n के दो सीमा बिंदु (-1 व +1) हैं, अतः यह एक निश्चित सीमा पर अभिसरित न होकर परिमित दोलन करता है।",
+    "shortcut_en": "Because (-1)^n has two distinct limit points (-1 and +1), it does not approach a single limit and oscillates finitely.",
+    "shortcut_hi": "(-1)^n के दो सीमा बिंदु (-1 व +1) हैं, अतः यह एक निश्चित सीमा पर अभिसरित न होकर परिमित दोलन करता है।",
+    "formula_text": "(-1)^n -> Oscillatory divergent sequence",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Gamma Function Integral",
+    "difficulty": "easy",
+    "question_en": "What is the exact value of Gamma(1/2)?",
+    "question_hi": "गामा फलन Gamma(1/2) का सटीक मान क्या होता है?",
+    "options_en": [
+      "pi",
+      "sqrt(pi)",
+      "pi / 2",
+      "1 / 2"
+    ],
+    "options_hi": [
+      "pi",
+      "sqrt(pi)",
+      "pi / 2",
+      "1 / 2"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Using Euler Gamma function properties and Beta(1/2, 1/2) = [Gamma(1/2)]^2 = pi => Gamma(1/2) = sqrt(pi).",
+    "explanation_hi": "गामा और बीटा संबंध से Gamma(1/2) = sqrt(pi) होता है (तथा Gamma(n+1) = n! होता है)।",
+    "shortcut_en": "Using Euler Gamma function properties and Beta(1/2, 1/2) = [Gamma(1/2)]^2 = pi => Gamma(1/2) = sqrt(pi).",
+    "shortcut_hi": "गामा और बीटा संबंध से Gamma(1/2) = sqrt(pi) होता है (तथा Gamma(n+1) = n! होता है)।",
+    "formula_text": "Gamma(1/2) = sqrt(pi) | Gamma(n) = (n-1)!",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Complex Numbers Euler Formula",
+    "difficulty": "easy",
+    "question_en": "Using Euler identity e^(i theta) = cos(theta) + i sin(theta), what is the principal value of i^i?",
+    "question_hi": "ऑयलर सूत्र e^(i theta) = cos(theta) + i sin(theta) का उपयोग करते हुए i^i का मुख्य मान क्या होता है?",
+    "options_en": [
+      "i",
+      "-1",
+      "e^(pi / 2)",
+      "e^(-pi / 2) (a purely real number!)"
+    ],
+    "options_hi": [
+      "i",
+      "-1",
+      "e^(pi / 2)",
+      "e^(-pi / 2) (एक शुद्ध वास्तविक संख्या!)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Since principal i = e^(i pi / 2), raising to power i gives (e^(i pi / 2))^i = e^(i^2 pi / 2) = e^(-pi/2) ~ 0.20788.",
+    "explanation_hi": "चूंकि i = e^(i pi / 2), अतः i^i = (e^(i pi/2))^i = e^(-pi/2) जो एक शुद्ध वास्तविक संख्या है।",
+    "shortcut_en": "Since principal i = e^(i pi / 2), raising to power i gives (e^(i pi / 2))^i = e^(i^2 pi / 2) = e^(-pi/2) ~ 0.20788.",
+    "shortcut_hi": "चूंकि i = e^(i pi / 2), अतः i^i = (e^(i pi/2))^i = e^(-pi/2) जो एक शुद्ध वास्तविक संख्या है।",
+    "formula_text": "i = e^(i pi/2) => i^i = e^(-pi/2)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Linear Algebra Orthogonal Matrix",
+    "difficulty": "easy",
+    "question_en": "A real square matrix Q is called an Orthogonal Matrix if it satisfies:",
+    "question_hi": "एक वास्तविक वर्ग आव्यूह Q को लांबिक आव्यूह (Orthogonal Matrix) कब कहा जाता है?",
+    "options_en": [
+      "Q^T = -Q",
+      "det(Q) = 0",
+      "Q^T Q = Q Q^T = I (i.e., Q^(-1) = Q^T)",
+      "Q^2 = 0"
+    ],
+    "options_hi": [
+      "Q^T = -Q",
+      "det(Q) = 0",
+      "Q^T Q = Q Q^T = I (अर्थात Q^(-1) = Q^T)",
+      "Q^2 = 0"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Columns (and rows) of an orthogonal matrix form an orthonormal basis, so Q^T = Q^(-1) and det(Q) = +1 or -1.",
+    "explanation_hi": "लांबिक आव्यूह की विशेषता है कि उसका परिवर्त उसके व्युत्क्रम के बराबर होता है (Q^T = Q^-1) और det(Q) = +-1 होता है।",
+    "shortcut_en": "Columns (and rows) of an orthogonal matrix form an orthonormal basis, so Q^T = Q^(-1) and det(Q) = +1 or -1.",
+    "shortcut_hi": "लांबिक आव्यूह की विशेषता है कि उसका परिवर्त उसके व्युत्क्रम के बराबर होता है (Q^T = Q^-1) और det(Q) = +-1 होता है।",
+    "formula_text": "Orthogonal: Q^T = Q^-1, |det(Q)| = 1",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Convergence of p-Series",
+    "difficulty": "easy",
+    "question_en": "For what values of p does the infinite series sum_{n=1 to infinity} (1 / n^p) converge?",
+    "question_hi": "p के किन मानों के लिए अनंत श्रेणी sum_{n=1 to infinity} (1 / n^p) अभिसरित (Converge) होती है?",
+    "options_en": [
+      "p >= 1",
+      "p > 1",
+      "p > 0",
+      "0 < p < 1"
+    ],
+    "options_hi": [
+      "p >= 1",
+      "p > 1",
+      "p > 0",
+      "0 < p < 1"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Harmonic series p = 1 diverges; p-series converges strictly when p > 1 and diverges for p <= 1.",
+    "explanation_hi": "p-श्रेणी केवल p > 1 के लिए अभिसारी होती है; p = 1 (हरात्मक श्रेणी) सहित p <= 1 पर अपसारी होती है।",
+    "shortcut_en": "Harmonic series p = 1 diverges; p-series converges strictly when p > 1 and diverges for p <= 1.",
+    "shortcut_hi": "p-श्रेणी केवल p > 1 के लिए अभिसारी होती है; p = 1 (हरात्मक श्रेणी) सहित p <= 1 पर अपसारी होती है।",
+    "formula_text": "sum(1/n^p) converges iff p > 1",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Numerical Interpolation",
+    "difficulty": "easy",
+    "question_en": "Which numerical interpolation formula works efficiently for UNEQUALLY spaced tabular data points (x_i, y_i)?",
+    "question_hi": "असमान अंतराल वाले सारणीबद्ध बिंदुओं (x_i, y_i) के लिए कौन-सा संख्यात्मक अंतर्वेशन सूत्र प्रभावी रूप से कार्य करता है?",
+    "options_en": [
+      "Newton Forward Difference Formula only",
+      "Bessel Central Difference Formula",
+      "Stirling Formula",
+      "Lagrange Interpolation Formula (or Newton Divided Difference)"
+    ],
+    "options_hi": [
+      "केवल न्यूटन अग्र अंतर",
+      "बेसेल केंद्रीय अंतर",
+      "स्टर्लिंग सूत्र",
+      "लाग्रांज अंतर्वेशन सूत्र (या न्यूटन विभाजित अंतर सूत्र)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Newton Forward/Backward/Stirling require uniform step size h, whereas Lagrange and Newton Divided Differences work for arbitrary spacing.",
+    "explanation_hi": "न्यूटन अग्र/पश्च सूत्रों को समान अंतराल h चाहिए, जबकि लाग्रांज और विभाजित अंतर असमान अंतरालों पर भी कार्य करते हैं।",
+    "shortcut_en": "Newton Forward/Backward/Stirling require uniform step size h, whereas Lagrange and Newton Divided Differences work for arbitrary spacing.",
+    "shortcut_hi": "न्यूटन अग्र/पश्च सूत्रों को समान अंतराल h चाहिए, जबकि लाग्रांज और विभाजित अंतर असमान अंतरालों पर भी कार्य करते हैं।",
+    "formula_text": "Unequal spacing -> Lagrange / Divided Difference",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Beta-Gamma Relation",
+    "difficulty": "easy",
+    "question_en": "Which identity relates the Beta function B(m, n) to the Gamma function?",
+    "question_hi": "कौन-सी सर्वसमिका बीटा फलन B(m, n) को गामा फलन से जोड़ती है?",
+    "options_en": [
+      "B(m, n) = [Gamma(m) * Gamma(n)] / Gamma(m + n)",
+      "B(m, n) = Gamma(m + n) / [Gamma(m) * Gamma(n)]",
+      "B(m, n) = Gamma(m) * Gamma(n)",
+      "B(m, n) = Gamma(m * n)"
+    ],
+    "options_hi": [
+      "B(m, n) = [Gamma(m) * Gamma(n)] / Gamma(m + n)",
+      "Gamma(m+n) / (Gamma(m)Gamma(n))",
+      "Gamma(m)*Gamma(n)",
+      "Gamma(m*n)"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Symmetric identity B(m, n) = B(n, m) = Gamma(m)Gamma(n)/Gamma(m + n) holds for Re(m), Re(n) > 0.",
+    "explanation_hi": "बीटा और गामा फलनों के बीच मानक संबंध B(m, n) = Gamma(m)Gamma(n) / Gamma(m + n) है।",
+    "shortcut_en": "Symmetric identity B(m, n) = B(n, m) = Gamma(m)Gamma(n)/Gamma(m + n) holds for Re(m), Re(n) > 0.",
+    "shortcut_hi": "बीटा और गामा फलनों के बीच मानक संबंध B(m, n) = Gamma(m)Gamma(n) / Gamma(m + n) है।",
+    "formula_text": "B(m,n) = Gamma(m)Gamma(n)/Gamma(m+n)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Vector Calculus Laplacian",
+    "difficulty": "easy",
+    "question_en": "What differential operator is obtained by taking the Divergence of the Gradient of a scalar field f: div(grad f)?",
+    "question_hi": "किसी अदिश क्षेत्र f की प्रवणता का अपसरण div(grad f) लेने पर कौन-सा अवकल संकारक प्राप्त होता है?",
+    "options_en": [
+      "Curl vector",
+      "Laplacian operator (del^2 f = d^2f/dx^2 + d^2f/dy^2 + d^2f/dz^2)",
+      "Jacobian determinant",
+      "Unit normal vector"
+    ],
+    "options_hi": [
+      "कर्ल सदिश",
+      "लाप्लासियन संकारक (del^2 f)",
+      "जैकोबियन सारणिक",
+      "इकाई अभिलंब सदिश"
+    ],
+    "correct_option": 1,
+    "explanation_en": "del dot (del f) = del^2 f is the scalar Laplacian; functions satisfying del^2 f = 0 are called Harmonic functions.",
+    "explanation_hi": "div(grad f) = del^2 f को लाप्लासियन संकारक कहते हैं (और del^2 f = 0 को संतुष्ट करने वाले फलन हार्मोनिक कहलाते हैं)।",
+    "shortcut_en": "del dot (del f) = del^2 f is the scalar Laplacian; functions satisfying del^2 f = 0 are called Harmonic functions.",
+    "shortcut_hi": "div(grad f) = del^2 f को लाप्लासियन संकारक कहते हैं (और del^2 f = 0 को संतुष्ट करने वाले फलन हार्मोनिक कहलाते हैं)।",
+    "formula_text": "div(grad f) = Laplacian(f)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Cayley Group Order & Lagrange",
+    "difficulty": "easy",
+    "question_en": "According to Lagrange Theorem in Group Theory, if H is any subgroup of a finite group G of order 12, which of the following CANNOT be the order of H?",
+    "question_hi": "समूह सिद्धांत में लाग्रांज प्रमेय के अनुसार, यदि H कोटि 12 के एक परिमित समूह G का कोई उपसमूह है, तो निम्नलिखित में से कौन H की कोटि नहीं हो सकती?",
+    "options_en": [
+      "3",
+      "4",
+      "6",
+      "5"
+    ],
+    "options_hi": [
+      "3",
+      "4",
+      "6",
+      "5"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Lagrange Theorem states the order of every subgroup H must divide |G| = 12. Valid divisors are {1, 2, 3, 4, 6, 12}; 5 does not divide 12.",
+    "explanation_hi": "लाग्रांज प्रमेय से प्रत्येक उपसमूह की कोटि समूह की कोटि (12) को विभाजित करती है; 5, 12 को विभाजित नहीं करता।",
+    "shortcut_en": "Lagrange Theorem states the order of every subgroup H must divide |G| = 12. Valid divisors are {1, 2, 3, 4, 6, 12}; 5 does not divide 12.",
+    "shortcut_hi": "लाग्रांज प्रमेय से प्रत्येक उपसमूह की कोटि समूह की कोटि (12) को विभाजित करती है; 5, 12 को विभाजित नहीं करता।",
+    "formula_text": "Lagrange: |H| always divides |G|",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Maclaurin Series Expansion",
+    "difficulty": "moderate",
+    "question_en": "What are the first three non-zero terms of the Maclaurin series expansion of sin(x) around x = 0?",
+    "question_hi": "x = 0 के परितः sin(x) के मैकलॉरिन श्रेणी प्रसार के प्रथम तीन अशून्य पद क्या हैं?",
+    "options_en": [
+      "x - (x^3 / 3!) + (x^5 / 5!)",
+      "1 - (x^2 / 2!) + (x^4 / 4!)",
+      "x + (x^3 / 3!) + (x^5 / 5!)",
+      "x - (x^2 / 2!) + (x^3 / 3!)"
+    ],
+    "options_hi": [
+      "x - (x^3 / 3!) + (x^5 / 5!)",
+      "1 - x^2/2! + x^4/4!",
+      "x + x^3/3! + x^5/5!",
+      "x - x^2/2! + x^3/3!"
+    ],
+    "correct_option": 0,
+    "explanation_en": "sin(x) is odd, having alternating odd powers with factorials in denominators: x - x^3/6 + x^5/120 - ... (cos(x) has even powers 1 - x^2/2! + x^4/4!).",
+    "explanation_hi": "sin(x) एक विषम फलन है जिसका प्रसार x - x^3/3! + x^5/5! - ... होता है (cos(x) में सम घातें आती हैं)।",
+    "shortcut_en": "sin(x) is odd, having alternating odd powers with factorials in denominators: x - x^3/6 + x^5/120 - ... (cos(x) has even powers 1 - x^2/2! +",
+    "shortcut_hi": "sin(x) एक विषम फलन है जिसका प्रसार x - x^3/3! + x^5/5! - ... होता है (cos(x) में सम घातें आती हैं)।",
+    "formula_text": "sin(x) = x - x^3/3! + x^5/5! - ...",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Leibnitz nth Derivative Product",
+    "difficulty": "moderate",
+    "question_en": "Using Leibnitz Theorem, find the 2nd derivative d^2/dx^2 (x^2 * e^x).",
+    "question_hi": "लाइबनिट्ज़ प्रमेय का उपयोग करते हुए x^2 * e^x का द्वितीय अवकलज d^2/dx^2 (x^2 * e^x) ज्ञात कीजिए।",
+    "options_en": [
+      "(x^2 + 2x + 1) e^x",
+      "(x^2 + 4x + 2) e^x",
+      "(x^2 + 2) e^x",
+      "(2x + 2) e^x"
+    ],
+    "options_hi": [
+      "(x^2 + 2x + 1) e^x",
+      "(x^2 + 4x + 2) e^x",
+      "(x^2 + 2) e^x",
+      "(2x + 2) e^x"
+    ],
+    "correct_option": 1,
+    "explanation_en": "D^2(e^x * x^2) = e^x * x^2 + 2 * e^x * (2x) + 1 * e^x * (2) = (x^2 + 4x + 2) e^x.",
+    "explanation_hi": "लाइबनिट्ज़ सूत्र से C(2,0)e^x(x^2) + C(2,1)e^x(2x) + C(2,2)e^x(2) = (x^2 + 4x + 2) e^x।",
+    "shortcut_en": "D^2(e^x * x^2) = e^x * x^2 + 2 * e^x * (2x) + 1 * e^x * (2) = (x^2 + 4x + 2) e^x.",
+    "shortcut_hi": "लाइबनिट्ज़ सूत्र से C(2,0)e^x(x^2) + C(2,1)e^x(2x) + C(2,2)e^x(2) = (x^2 + 4x + 2) e^x।",
+    "formula_text": "D^n(uv) = sum C(n,k) D^(n-k)u D^k v",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Jacobian Transformation",
+    "difficulty": "moderate",
+    "question_en": "If polar coordinates relate to Cartesian coordinates via x = r cos(theta) and y = r sin(theta), calculate the Jacobian determinant J = d(x, y) / d(r, theta).",
+    "question_hi": "यदि ध्रुवीय निर्देशांक x = r cos(theta) और y = r sin(theta) द्वारा कार्तीय निर्देशांकों से जुड़े हैं, तो जैकोबियन सारणिक J = d(x, y) / d(r, theta) का मान ज्ञात कीजिए।",
+    "options_en": [
+      "1",
+      "r^2",
+      "r",
+      "cos(theta) sin(theta)"
+    ],
+    "options_hi": [
+      "1",
+      "r^2",
+      "r",
+      "cos(theta) sin(theta)"
+    ],
+    "correct_option": 2,
+    "explanation_en": "det([[cos theta, -r sin theta], [sin theta, r cos theta]]) = r cos^2 theta + r sin^2 theta = r (explaining dA = r dr d_theta!).",
+    "explanation_hi": "सारणिक [[cos t, -r sin t], [sin t, r cos t]] = r(cos^2 t + sin^2 t) = r (अतः dx dy = r dr d_theta)।",
+    "shortcut_en": "det([[cos theta, -r sin theta], [sin theta, r cos theta]]) = r cos^2 theta + r sin^2 theta = r (explaining dA = r dr d_theta!).",
+    "shortcut_hi": "सारणिक [[cos t, -r sin t], [sin t, r cos t]] = r(cos^2 t + sin^2 t) = r (अतः dx dy = r dr d_theta)।",
+    "formula_text": "2D Polar Jacobian d(x,y)/d(r,theta) = r",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Asymptotes & Curvature",
+    "difficulty": "moderate",
+    "question_en": "What is the Radius of Curvature rho of a circle of constant radius R = 5 units at any point on its circumference?",
+    "question_hi": "नियत त्रिज्या R = 5 इकाई वाले वृत्त की परिधि के किसी भी बिंदु पर वक्रता त्रिज्या (Radius of Curvature rho) कितनी होती है?",
+    "options_en": [
+      "1/5 units",
+      "10 units",
+      "0 units",
+      "5 units"
+    ],
+    "options_hi": [
+      "1/5 इकाई",
+      "10 इकाई",
+      "0 इकाई",
+      "5 इकाई"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Curvature kappa = 1 / R everywhere on a circle, so Radius of Curvature rho = 1 / kappa = R = 5 units (for a straight line rho = infinity).",
+    "explanation_hi": "वृत्त के हर बिंदु पर वक्रता त्रिज्या उसकी वास्तविक त्रिज्या R = 5 के ही बराबर होती है (सीधी रेखा की वक्रता त्रिज्या अनंत होती है)।",
+    "shortcut_en": "Curvature kappa = 1 / R everywhere on a circle, so Radius of Curvature rho = 1 / kappa = R = 5 units (for a straight line rho = infinity).",
+    "shortcut_hi": "वृत्त के हर बिंदु पर वक्रता त्रिज्या उसकी वास्तविक त्रिज्या R = 5 के ही बराबर होती है (सीधी रेखा की वक्रता त्रिज्या अनंत होती है)।",
+    "formula_text": "Circle radius R => rho = R everywhere",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Reduction Formula Walli Integral",
+    "difficulty": "moderate",
+    "question_en": "Using Wallis reduction formula, evaluate the definite integral of sin^4(x) dx from x = 0 to x = pi/2.",
+    "question_hi": "वैलिस अपचयन सूत्र (Wallis Formula) से x = 0 से x = pi/2 तक sin^4(x) dx का निश्चित समाकल ज्ञात कीजिए।",
+    "options_en": [
+      "3 pi / 8",
+      "3 pi / 16",
+      "pi / 4",
+      "3 / 8"
+    ],
+    "options_hi": [
+      "3 pi / 8",
+      "3 pi / 16",
+      "pi / 4",
+      "3 / 8"
+    ],
+    "correct_option": 1,
+    "explanation_en": "For even n = 4: [(3 * 1) / (4 * 2)] * (pi / 2) = (3 / 8) * (pi / 2) = 3 pi / 16.",
+    "explanation_hi": "सम घात n = 4 के लिए: [(3 * 1)/(4 * 2)] * (pi/2) = 3 pi / 16।",
+    "shortcut_en": "For even n = 4: [(3 * 1) / (4 * 2)] * (pi / 2) = (3 / 8) * (pi / 2) = 3 pi / 16.",
+    "shortcut_hi": "सम घात n = 4 के लिए: [(3 * 1)/(4 * 2)] * (pi/2) = 3 pi / 16।",
+    "formula_text": "Wallis (n=4 even): ((n-1)/n)*((n-3)/(n-2))*...*(pi/2)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Gauss Divergence Theorem",
+    "difficulty": "moderate",
+    "question_en": "Using Gauss Divergence Theorem, evaluate the closed surface flux integral of F = x i + y j + z k outward across a sphere of radius R = 2 (volume V = 32 pi / 3).",
+    "question_hi": "गॉस अपसरण प्रमेय से त्रिज्या R = 2 वाले गोले के बंद पृष्ठ से बाहर की ओर सदिश F = x i + y j + z k का कुल फ्लक्स ज्ञात कीजिए।",
+    "options_en": [
+      "32 pi",
+      "16 pi",
+      "8 pi",
+      "64 pi"
+    ],
+    "options_hi": [
+      "32 pi",
+      "16 pi",
+      "8 pi",
+      "64 pi"
+    ],
+    "correct_option": 0,
+    "explanation_en": "div(F) = 1 + 1 + 1 = 3. By Gauss Divergence Theorem, surface flux = triple integral of div(F) dV = 3 * (4/3 * pi * 2^3) = 4 * pi * 8 = 32 pi.",
+    "explanation_hi": "div(F) = 1 + 1 + 1 = 3। गॉस अपसरण प्रमेय से फ्लक्स = 3 * गोले का आयतन = 3 * (4/3 pi 8) = 32 pi।",
+    "shortcut_en": "div(F) = 1 + 1 + 1 = 3. By Gauss Divergence Theorem, surface flux = triple integral of div(F) dV = 3 * (4/3 * pi * 2^3) = 4 * pi * 8 = 32 pi",
+    "shortcut_hi": "div(F) = 1 + 1 + 1 = 3। गॉस अपसरण प्रमेय से फ्लक्स = 3 * गोले का आयतन = 3 * (4/3 pi 8) = 32 pi।",
+    "formula_text": "Flux = triple_int div(F) dV",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Vector Space Dimension & Basis",
+    "difficulty": "moderate",
+    "question_en": "In the vector space R^3 over R, do the three vectors v1 = (1, 0, 0), v2 = (1, 1, 0), and v3 = (1, 1, 1) form a Basis of R^3?",
+    "question_hi": "सदिश समष्टि R^3 में क्या तीनों सदिश v1 = (1, 0, 0), v2 = (1, 1, 0) और v3 = (1, 1, 1) R^3 का एक आधार (Basis) बनाते हैं?",
+    "options_en": [
+      "No, because they are linearly dependent",
+      "No, because R^3 requires 4 basis vectors",
+      "No, because they are not orthogonal",
+      "Yes, because their determinant is 1 (non-zero), proving linear independence and spanning in R^3"
+    ],
+    "options_hi": [
+      "नहीं, वे आश्रित हैं",
+      "4 सदिश चाहिए",
+      "लांबिक नहीं हैं",
+      "हाँ, क्योंकि इनका सारणिक 1 (शून्येतर) है जो रैखिक स्वतंत्रता व विस्तृति सिद्ध करता है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "A triangular matrix with 1s on the diagonal has determinant = 1 != 0, so the 3 vectors are linearly independent and span all of R^3.",
+    "explanation_hi": "इन सदिशों से बने त्रिभुजाकार आव्यूह का सारणिक 1 (अशून्य) है, अतः ये रैखिकतः स्वतंत्र हैं और R^3 का आधार बनाते हैं (आधार हेतु लांबिक होना आवश्यक नहीं)।",
+    "shortcut_en": "A triangular matrix with 1s on the diagonal has determinant = 1 != 0, so the 3 vectors are linearly independent and span all of R^3.",
+    "shortcut_hi": "इन सदिशों से बने त्रिभुजाकार आव्यूह का सारणिक 1 (अशून्य) है, अतः ये रैखिकतः स्वतंत्र हैं और R^3 का आधार बनाते हैं (आधार हेतु लांबिक होना आवश",
+    "formula_text": "n vectors in R^n form Basis <=> det != 0",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Hermitian Matrix Eigenvalues",
+    "difficulty": "moderate",
+    "question_en": "Every eigenvalue of a Hermitian matrix (satisfying A^* = A, conjugate transpose equals self) is guaranteed to be:",
+    "question_hi": "प्रत्येक हर्मिटियन आव्यूह (A^* = A) के सभी अभिलक्षणिक मान (Eigenvalues) सदैव कैसे होते हैं?",
+    "options_en": [
+      "Purely Imaginary numbers",
+      "Strictly positive integers",
+      "Purely Real numbers",
+      "Strictly zero"
+    ],
+    "options_hi": [
+      "शुद्ध काल्पनिक",
+      "केवल धनात्मक पूर्णांक",
+      "शुद्ध वास्तविक संख्याएं",
+      "शून्य"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Hermitian (and real Symmetric) matrices always possess purely real eigenvalues and orthogonal eigenvectors for distinct eigenvalues; Skew-Hermitian has purely imaginary/zero eigenvalues.",
+    "explanation_hi": "हर्मिटियन (और वास्तविक सममित) आव्यूह के सभी आइगन मान सदैव शुद्ध वास्तविक होते हैं (जबकि स्क्यू-हर्मिटियन के शुद्ध काल्पनिक या शून्य)।",
+    "shortcut_en": "Hermitian (and real Symmetric) matrices always possess purely real eigenvalues and orthogonal eigenvectors for distinct eigenvalues; Skew-He",
+    "shortcut_hi": "हर्मिटियन (और वास्तविक सममित) आव्यूह के सभी आइगन मान सदैव शुद्ध वास्तविक होते हैं (जबकि स्क्यू-हर्मिटियन के शुद्ध काल्पनिक या शून्य)।",
+    "formula_text": "Hermitian/Real Symmetric -> Real eigenvalues | Skew-Hermitian -> Pure imag/0",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Diagonalizability Criterion",
+    "difficulty": "moderate",
+    "question_en": "Under what condition on a 3x3 matrix A is A guaranteed to be Diagonalizable (similar to a diagonal matrix)?",
+    "question_hi": "किस स्थिति में एक 3x3 आव्यूह A का विकर्णीय (Diagonalizable) होना सदैव सुनिश्चित होता है?",
+    "options_en": [
+      "Whenever A has 3 distinct eigenvalues (or more generally, geometric multiplicity equals algebraic multiplicity for every eigenvalue)",
+      "Only when A is invertible (det != 0)",
+      "Whenever all entries of A are non-zero",
+      "Only when trace(A) = 0"
+    ],
+    "options_hi": [
+      "जब A के 3 भिन्न अभिलक्षणिक मान हों (या प्रत्येक आइगन मान हेतु ज्यामितीय व बीजीय बहुलता समान हो)",
+      "केवल जब व्युत्क्रमणीय हो",
+      "सभी प्रविष्टियाँ अशून्य हों",
+      "ट्रेस 0 हो"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Distinct eigenvalues always have linearly independent eigenvectors; a zero eigenvalue does NOT prevent diagonalizability!",
+    "explanation_hi": "यदि सभी n आइगन मान भिन्न हों तो n स्वतंत्र आइगन सदिश मिलते हैं और आव्यूह सदैव विकर्णीय होता है (det=0 होने पर भी विकर्णीय हो सकता है)।",
+    "shortcut_en": "Distinct eigenvalues always have linearly independent eigenvectors; a zero eigenvalue does NOT prevent diagonalizability!",
+    "shortcut_hi": "यदि सभी n आइगन मान भिन्न हों तो n स्वतंत्र आइगन सदिश मिलते हैं और आव्यूह सदैव विकर्णीय होता है (det=0 होने पर भी विकर्णीय हो सकता है)।",
+    "formula_text": "Distinct eigenvalues => Always Diagonalizable (even if det=0)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Subgroup & Cyclic Generator",
+    "difficulty": "moderate",
+    "question_en": "In the cyclic group (Z_6, +) under addition modulo 6, which elements generate the ENTIRE group Z_6?",
+    "question_hi": "योग मॉड्यूलो 6 के अंतर्गत चक्रीय समूह (Z_6, +) में कौन-से अवयव संपूर्ण समूह Z_6 के जनक (Generators) हैं?",
+    "options_en": [
+      "1, 2, and 3",
+      "1 and 5 (those coprime to 6)",
+      "1, 3, and 5",
+      "Only 1"
+    ],
+    "options_hi": [
+      "1, 2, 3",
+      "1 और 5 (6 के सह-अभाज्य अवयव)",
+      "1, 3, 5",
+      "केवल 1"
+    ],
+    "correct_option": 1,
+    "explanation_en": "In Z_n, element k is a generator iff gcd(k, n) = 1. For n = 6, phi(6) = 2 generators: 1 and 5.",
+    "explanation_hi": "Z_n में k तभी जनक होता है जब gcd(k, n) = 1 हो। n = 6 के लिए केवल 1 और 5 सह-अभाज्य हैं।",
+    "shortcut_en": "In Z_n, element k is a generator iff gcd(k, n) = 1. For n = 6, phi(6) = 2 generators: 1 and 5.",
+    "shortcut_hi": "Z_n में k तभी जनक होता है जब gcd(k, n) = 1 हो। n = 6 के लिए केवल 1 और 5 सह-अभाज्य हैं।",
+    "formula_text": "Generators of Z_n = {k : gcd(k, n) = 1}, count = phi(n)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Ring Integral Domain vs Field",
+    "difficulty": "moderate",
+    "question_en": "How does a Field differ from a general Commutative Ring with Unity (such as the ring of integers Z)?",
+    "question_hi": "एक क्षेत्र (Field), इकाई सहित एक सामान्य क्रमविनिमेय वलय (जैसे पूर्णांकों का वलय Z) से किस प्रकार भिन्न होता है?",
+    "options_en": [
+      "A Field has zero additive identity",
+      "In a Field, every non-zero element possesses a multiplicative inverse (e.g., Q, R, Z_p for prime p), whereas in Z only +1 and -1 have integer multiplicative inverses",
+      "In Z, 2 * 3 = 0 so Z has zero divisors",
+      "Every finite Integral Domain is non-commutative"
+    ],
+    "options_hi": [
+      "शून्य योज्य तत्समक",
+      "क्षेत्र (Field) में प्रत्येक अशून्य अवयव का गुणनात्मक प्रतिलोम विद्यमान होता है, जबकि Z में केवल +1 और -1 के ही प्रतिलोम हैं",
+      "Z में शून्य भाजक हैं",
+      "अक्रमविनिमेय"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Notice Wedderburn/finite theorem: Every finite Integral Domain (no zero divisors) is automatically a Field (e.g., Z_5 is a field, Z_6 is not!).",
+    "explanation_hi": "क्षेत्र में हर अशून्य तत्व व्युत्क्रमणीय होता है; प्रत्येक परिमित पूर्णांकीय प्रांत (जैसे अभाज्य p हेतु Z_p) एक क्षेत्र होता है।",
+    "shortcut_en": "Notice Wedderburn/finite theorem: Every finite Integral Domain (no zero divisors) is automatically a Field (e.g., Z_5 is a field, Z_6 is not",
+    "shortcut_hi": "क्षेत्र में हर अशून्य तत्व व्युत्क्रमणीय होता है; प्रत्येक परिमित पूर्णांकीय प्रांत (जैसे अभाज्य p हेतु Z_p) एक क्षेत्र होता है।",
+    "formula_text": "Field = Commutative Division Ring | Z = Integral Domain (not Field)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Homogeneous ODE Particular",
+    "difficulty": "moderate",
+    "question_en": "Find the Particular Integral (PI) of the linear ODE (D^2 + 4)y = e^(2x).",
+    "question_hi": "रैखिक अवकल समीकरण (D^2 + 4)y = e^(2x) का विशेष समाकल (Particular Integral) ज्ञात कीजिए।",
+    "options_en": [
+      "(1/4) e^(2x)",
+      "(x/4) e^(2x)",
+      "(1/2) e^(2x)",
+      "(1/8) e^(2x)"
+    ],
+    "options_hi": [
+      "(1/4) e^(2x)",
+      "(x/4) e^(2x)",
+      "(1/2) e^(2x)",
+      "(1/8) e^(2x)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Put D = a = 2 in f(D) = D^2 + 4: 2^2 + 4 = 8 != 0, so PI = e^(2x) / 8.",
+    "explanation_hi": "f(D) में D = 2 रखने पर 2^2 + 4 = 8, अतः विशेष समाकल e^(2x) / 8 होगा।",
+    "shortcut_en": "Put D = a = 2 in f(D) = D^2 + 4: 2^2 + 4 = 8 != 0, so PI = e^(2x) / 8.",
+    "shortcut_hi": "f(D) में D = 2 रखने पर 2^2 + 4 = 8, अतः विशेष समाकल e^(2x) / 8 होगा।",
+    "formula_text": "1/f(D) e^(ax) = e^(ax)/f(a) when f(a) != 0",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Cauchy-Euler Equidimensional ODE",
+    "difficulty": "moderate",
+    "question_en": "Which substitution transforms a Cauchy-Euler linear ODE x^2 y double-prime + a x y prime + b y = 0 into a linear ODE with CONSTANT coefficients?",
+    "question_hi": "कौन-सा प्रतिस्थापन कॉशी-ऑयलर अवकल समीकरण x^2 y double-prime + a x y prime + b y = 0 को अचर गुणांकों वाले रैखिक अवकल समीकरण में बदल देता है?",
+    "options_en": [
+      "x = e^z (i.e., z = ln x)",
+      "y = v x",
+      "x = sin z",
+      "z = x^2"
+    ],
+    "options_hi": [
+      "x = e^z (अर्थात z = ln x)",
+      "y = v x",
+      "x = sin z",
+      "z = x^2"
+    ],
+    "correct_option": 0,
+    "explanation_en": "With x = e^z and theta = d/dz, x y prime becomes theta y and x^2 y double-prime becomes theta(theta - 1)y, yielding constant coefficients.",
+    "explanation_hi": "x = e^z रखने पर x d/dx = d/dz तथा x^2 d^2/dx^2 = theta(theta - 1) बन जाता है जिससे समीकरण अचर गुणांक में बदल जाता है।",
+    "shortcut_en": "With x = e^z and theta = d/dz, x y prime becomes theta y and x^2 y double-prime becomes theta(theta - 1)y, yielding constant coefficients.",
+    "shortcut_hi": "x = e^z रखने पर x d/dx = d/dz तथा x^2 d^2/dx^2 = theta(theta - 1) बन जाता है जिससे समीकरण अचर गुणांक में बदल जाता है।",
+    "formula_text": "Cauchy-Euler ODE -> substitute x = e^z",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Partial Differential Eq Classification",
+    "difficulty": "moderate",
+    "question_en": "Classify the 2nd-order linear PDE: u_xx + u_yy = 0 (Laplace Equation) as Elliptic, Parabolic, or Hyperbolic.",
+    "question_hi": "द्वितीय कोटि के रैखिक आंशिक अवकल समीकरण u_xx + u_yy = 0 (लाप्लास समीकरण) को दीर्घवृत्तीय, परवलयिक या अतिपरवलयिक के रूप में वर्गीकृत कीजिए।",
+    "options_en": [
+      "Hyperbolic (B^2 - 4AC > 0)",
+      "Parabolic (B^2 - 4AC = 0)",
+      "Elliptic (B^2 - 4AC < 0)",
+      "Degenerate first-order"
+    ],
+    "options_hi": [
+      "अतिपरवलयिक",
+      "परवलयिक",
+      "दीर्घवृत्तीय (Elliptic: B^2 - 4AC < 0)",
+      "प्रथम कोटि"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Here A = 1, B = 0, C = 1 => B^2 - 4AC = -4 < 0 -> Elliptic! (Heat u_t = k u_xx is Parabolic; Wave u_tt = c^2 u_xx is Hyperbolic).",
+    "explanation_hi": "A=1, B=0, C=1 से B^2 - 4AC = -4 < 0 => दीर्घवृत्तीय (लाप्लास = दीर्घवृत्तीय, ऊष्मा = परवलयिक, तरंग = अतिपरवलयिक)।",
+    "shortcut_en": "Here A = 1, B = 0, C = 1 => B^2 - 4AC = -4 < 0 -> Elliptic! (Heat u_t = k u_xx is Parabolic; Wave u_tt = c^2 u_xx is Hyperbolic).",
+    "shortcut_hi": "A=1, B=0, C=1 से B^2 - 4AC = -4 < 0 => दीर्घवृत्तीय (लाप्लास = दीर्घवृत्तीय, ऊष्मा = परवलयिक, तरंग = अतिपरवलयिक)।",
+    "formula_text": "Laplace=Elliptic (<0) | Heat=Parabolic (=0) | Wave=Hyperbolic (>0)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Riemann Integrability & Continuity",
+    "difficulty": "moderate",
+    "question_en": "Which classical sufficient theorem in Real Analysis guarantees that every function continuous on a closed bounded interval [a, b] is Riemann integrable on [a, b]?",
+    "question_hi": "वास्तविक विश्लेषण में यह कथन किस प्रमेय से सिद्ध होता है कि संवृत परिबद्ध अंतराल [a, b] पर प्रत्येक सतत फलन रीमान समाकलनीय होता है?",
+    "options_en": [
+      "Mean Value Theorem only",
+      "Uniform Continuity on compact intervals [a, b] (Heine-Cantor Theorem)",
+      "Bolzano-Weierstrass without boundedness",
+      "L Hopital Indeterminate Theorem"
+    ],
+    "options_hi": [
+      "केवल मध्यमान प्रमेय",
+      "संहत अंतराल [a, b] पर एकसमान सातत्य (हाइने-कैंटर प्रमेय)",
+      "अपरिबद्ध बोल्ज़ानो",
+      "एल-हॉस्पिटल प्रमेय"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Continuous functions on compact [a, b] are uniformly continuous, allowing upper and lower Darboux sums to come arbitrarily close.",
+    "explanation_hi": "संवृत परिबद्ध [a, b] पर सतत फलन एकसमान सतत (Uniformly Continuous) होता है, जिससे ऊपरी व निचले डार्बू योग एक सीमा पर मिल जाते हैं।",
+    "shortcut_en": "Continuous functions on compact [a, b] are uniformly continuous, allowing upper and lower Darboux sums to come arbitrarily close.",
+    "shortcut_hi": "संवृत परिबद्ध [a, b] पर सतत फलन एकसमान सतत (Uniformly Continuous) होता है, जिससे ऊपरी व निचले डार्बू योग एक सीमा पर मिल जाते हैं।",
+    "formula_text": "Continuous on closed [a,b] => Uniformly continuous => Riemann integrable",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Ratio Test for Infinite Series",
+    "difficulty": "moderate",
+    "question_en": "Using D Alembert Ratio Test, test the convergence of the series sum_{n=1 to infinity} (2^n / n!).",
+    "question_hi": "डी-अलम्बर्ट अनुपात परीक्षण का उपयोग करके श्रेणी sum_{n=1 to infinity} (2^n / n!) के अभिसरण की जांच कीजिए।",
+    "options_en": [
+      "Diverges (L = 2 > 1)",
+      "Inconclusive (L = 1)",
+      "Converges (limit ratio L = 0 < 1)",
+      "Oscillates infinitely"
+    ],
+    "options_hi": [
+      "अपसारी",
+      "अनिर्णायक (L = 1)",
+      "अभिसारी (सीमा अनुपात L = 0 < 1)",
+      "दोलनशील"
+    ],
+    "correct_option": 2,
+    "explanation_en": "L = lim(n->inf) [2^(n+1)/(n+1)!] / [2^n/n!] = lim 2 / (n + 1) = 0 < 1, so the series converges rapidly (in fact to e^2 - 1).",
+    "explanation_hi": "अनुपात a_{n+1}/a_n = 2/(n+1) की सीमा 0 < 1 है, अतः श्रेणी निश्चित रूप से अभिसारी है।",
+    "shortcut_en": "L = lim(n->inf) [2^(n+1)/(n+1)!] / [2^n/n!] = lim 2 / (n + 1) = 0 < 1, so the series converges rapidly (in fact to e^2 - 1).",
+    "shortcut_hi": "अनुपात a_{n+1}/a_n = 2/(n+1) की सीमा 0 < 1 है, अतः श्रेणी निश्चित रूप से अभिसारी है।",
+    "formula_text": "Ratio Test: L < 1 Converges | L > 1 Diverges | L = 1 Test fails",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Complex Analytic Residue Pole",
+    "difficulty": "moderate",
+    "question_en": "Locate the singularities of f(z) = 1 / (z^2 + 4) and determine their type.",
+    "question_hi": "f(z) = 1 / (z^2 + 4) की विचित्रताओं (Singularities) का स्थान और उनका प्रकार ज्ञात कीजिए।",
+    "options_en": [
+      "Two Simple Poles at z = +2i and z = -2i",
+      "Essential singularity at z = 0",
+      "Double pole at z = 2",
+      "Removable singularity at z = i"
+    ],
+    "options_hi": [
+      "z = +2i और z = -2i पर दो सरल अनंतक (Simple Poles)",
+      "z = 0 पर आवश्यक विचित्रता",
+      "z = 2 पर द्वि-अनंतक",
+      "हटाने योग्य विचित्रता"
+    ],
+    "correct_option": 0,
+    "explanation_en": "z^2 + 4 = (z - 2i)(z + 2i) has two distinct simple roots, yielding simple poles (order 1) at +-2i.",
+    "explanation_hi": "z^2 + 4 = (z - 2i)(z + 2i) के दो भिन्न एकघात मूल +2i व -2i हैं, अतः ये दो सरल अनंतक (Simple Poles) हैं।",
+    "shortcut_en": "z^2 + 4 = (z - 2i)(z + 2i) has two distinct simple roots, yielding simple poles (order 1) at +-2i.",
+    "shortcut_hi": "z^2 + 4 = (z - 2i)(z + 2i) के दो भिन्न एकघात मूल +2i व -2i हैं, अतः ये दो सरल अनंतक (Simple Poles) हैं।",
+    "formula_text": "Simple distinct roots in denominator -> Simple Poles",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Taylor vs Laurent Series",
+    "difficulty": "moderate",
+    "question_en": "When expanding a complex function f(z) inside an annular region r < |z - z0| < R around an isolated singularity z0, which series includes negative powers (z - z0)^(-n)?",
+    "question_hi": "एक विलगित विचित्रता z0 के चारों ओर वलयाकार क्षेत्र r < |z - z0| < R में किसी सम्मिश्र फलन f(z) का प्रसार करने पर किस श्रेणी में ऋणात्मक घातें (z - z0)^(-n) शामिल होती हैं?",
+    "options_en": [
+      "Maclaurin Series",
+      "Taylor Series",
+      "Binomial Integer Expansion",
+      "Laurent Series"
+    ],
+    "options_hi": [
+      "मैकलॉरिन श्रेणी",
+      "टेलर श्रेणी",
+      "द्विपद पूर्णांक प्रसार",
+      "लॉरेंट श्रेणी (Laurent Series)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "The Principal Part of a Laurent series consists of negative-power terms characterizing removable (0 terms), pole (finite N terms), or essential (infinite terms) singularities.",
+    "explanation_hi": "लॉरेंट श्रेणी के मुख्य भाग में ऋणात्मक घात वाले पद होते हैं जो विचित्रता के प्रकार की पहचान कराते हैं।",
+    "shortcut_en": "The Principal Part of a Laurent series consists of negative-power terms characterizing removable (0 terms), pole (finite N terms), or essent",
+    "shortcut_hi": "लॉरेंट श्रेणी के मुख्य भाग में ऋणात्मक घात वाले पद होते हैं जो विचित्रता के प्रकार की पहचान कराते हैं।",
+    "formula_text": "Laurent = Taylor (analytic part) + Principal part (negative powers)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Numerical Rungekutta & Euler",
+    "difficulty": "moderate",
+    "question_en": "What is the Local Truncation Error order vs Global Truncation Error order of the classical 4th-order Runge-Kutta (RK4) method for ODE dy/dx = f(x, y)?",
+    "question_hi": "अवकल समीकरण dy/dx = f(x, y) के लिए क्लासिक चतुर्थ-कोटि रंगे-कुट्टा (RK4) विधि की स्थानीय बनाम वैश्विक त्रुटि कोटि क्रमशः क्या है?",
+    "options_en": [
+      "O(h^2) local and O(h) global",
+      "O(h^4) local and O(h^5) global",
+      "O(h^5) local truncation error and O(h^4) global accuracy",
+      "O(h) local and O(h^4) global"
+    ],
+    "options_hi": [
+      "स्थानीय O(h^2), वैश्विक O(h)",
+      "स्थानीय O(h^4), वैश्विक O(h^5)",
+      "स्थानीय त्रुटि O(h^5) और वैश्विक सटीकता O(h^4)",
+      "स्थानीय O(h), वैश्विक O(h^4)"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Integrating over O(1/h) steps drops error order by 1: Euler is O(h^2) local / O(h) global; RK4 is O(h^5) local / O(h^4) global.",
+    "explanation_hi": "RK4 की एक चरण की स्थानीय त्रुटि O(h^5) तथा पूरे अंतराल पर संचयी वैश्विक त्रुटि O(h^4) होती है।",
+    "shortcut_en": "Integrating over O(1/h) steps drops error order by 1: Euler is O(h^2) local / O(h) global; RK4 is O(h^5) local / O(h^4) global.",
+    "shortcut_hi": "RK4 की एक चरण की स्थानीय त्रुटि O(h^5) तथा पूरे अंतराल पर संचयी वैश्विक त्रुटि O(h^4) होती है।",
+    "formula_text": "RK4: Local O(h^5) | Global O(h^4)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Laplace Transform of Derivative",
+    "difficulty": "moderate",
+    "question_en": "If L{y(t)} = Y(s), what is the Laplace transform of the first derivative L{y prime(t)}?",
+    "question_hi": "यदि L{y(t)} = Y(s) है, तो प्रथम अवकलज का लाप्लास रूपांतरण L{y prime(t)} क्या होगा?",
+    "options_en": [
+      "s Y(s) - y(0)",
+      "s Y(s) + y(0)",
+      "Y(s) / s",
+      "s^2 Y(s) - y(0)"
+    ],
+    "options_hi": [
+      "s Y(s) - y(0)",
+      "s Y(s) + y(0)",
+      "Y(s) / s",
+      "s^2 Y(s) - y(0)"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Integrating by parts gives L{y prime(t)} = s Y(s) - y(0); for 2nd derivative L{y double-prime} = s^2 Y(s) - s y(0) - y prime(0).",
+    "explanation_hi": "खंडशः समाकलन से L{y prime(t)} = s Y(s) - y(0) प्राप्त होता है, जिससे प्रारंभिक मान समस्याएं सीधे बीजगणित में बदल जाती हैं।",
+    "shortcut_en": "Integrating by parts gives L{y prime(t)} = s Y(s) - y(0); for 2nd derivative L{y double-prime} = s^2 Y(s) - s y(0) - y prime(0).",
+    "shortcut_hi": "खंडशः समाकलन से L{y prime(t)} = s Y(s) - y(0) प्राप्त होता है, जिससे प्रारंभिक मान समस्याएं सीधे बीजगणित में बदल जाती हैं।",
+    "formula_text": "L{y prime} = s Y(s) - y(0)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Fourier Series Odd Function",
+    "difficulty": "moderate",
+    "question_en": "For an ODD periodic function f(-x) = -f(x) defined on [-pi, pi], which Fourier coefficients vanish identically?",
+    "question_hi": "[-pi, pi] पर परिभाषित एक विषम आवर्ती फलन f(-x) = -f(x) के लिए कौन-से फूरियर गुणांक सदैव शून्य होते हैं?",
+    "options_en": [
+      "All sine coefficients b_n = 0",
+      "Both a_n = 0 and b_n = 0",
+      "Only a_0 = 0 while a_n != 0",
+      "a_0 = 0 and all cosine coefficients a_n = 0 (yielding a pure Sine series)"
+    ],
+    "options_hi": [
+      "सभी b_n = 0",
+      "a_n व b_n दोनों 0",
+      "केवल a_0 = 0",
+      "a_0 = 0 तथा सभी कोसाइन गुणांक a_n = 0 (केवल साइन श्रेणी प्राप्त होती है)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Since cos(nx) is even, f(x) cos(nx) is odd, integrating to 0 over symmetric [-pi, pi], leaving only b_n sin(nx).",
+    "explanation_hi": "विषम फलन का cos(nx) से गुणनफल विषम होता है जिसका [-pi, pi] पर समाकल 0 होता है, अतः केवल b_n sin(nx) बचते हैं।",
+    "shortcut_en": "Since cos(nx) is even, f(x) cos(nx) is odd, integrating to 0 over symmetric [-pi, pi], leaving only b_n sin(nx).",
+    "shortcut_hi": "विषम फलन का cos(nx) से गुणनफल विषम होता है जिसका [-pi, pi] पर समाकल 0 होता है, अतः केवल b_n sin(nx) बचते हैं।",
+    "formula_text": "Odd f(x) -> Sine series (a0=an=0) | Even f(x) -> Cosine series (bn=0)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Simplex Linear Programming",
+    "difficulty": "moderate",
+    "question_en": "In Linear Programming Problems (LPP), where does the optimal value (maximum or minimum) of a linear objective function over a bounded convex feasible polygon always occur?",
+    "question_hi": "रैखिक प्रोग्रामन समस्या (LPP) में एक परिबद्ध उत्तल सुसंगत बहुभुज पर रैखिक उद्देश्य फलन का इष्टतम मान सदैव कहाँ प्राप्त होता है?",
+    "options_en": [
+      "Strictly at the geometric centroid inside the polygon",
+      "At one or more Extreme Points (Corner Vertices) of the feasible region",
+      "Only outside the feasible constraints",
+      "At the origin (0, 0) always"
+    ],
+    "options_hi": [
+      "सदैव केंद्रक पर",
+      "सुसंगत क्षेत्र के एक या अधिक कोणीय बिंदुओं (Corner Vertices) पर",
+      "अवरोधों के बाहर",
+      "सदैव मूल बिंदु (0,0) पर"
+    ],
+    "correct_option": 1,
+    "explanation_en": "By the Fundamental Theorem of Linear Programming, if an optimal solution exists on a bounded feasible polytope, at least one extreme vertex achieves it.",
+    "explanation_hi": "रैखिक प्रोग्रामन के मूलभूत प्रमेय से इष्टतम हल सदैव सुसंगत क्षेत्र के कोणीय शीर्षों पर ही प्राप्त होता है।",
+    "shortcut_en": "By the Fundamental Theorem of Linear Programming, if an optimal solution exists on a bounded feasible polytope, at least one extreme vertex ",
+    "shortcut_hi": "रैखिक प्रोग्रामन के मूलभूत प्रमेय से इष्टतम हल सदैव सुसंगत क्षेत्र के कोणीय शीर्षों पर ही प्राप्त होता है।",
+    "formula_text": "LPP optimum always lies at a Corner / Extreme Vertex",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Statics & Dynamics Radial/Transverse",
+    "difficulty": "moderate",
+    "question_en": "For a particle moving in plane polar coordinates (r, theta), what is the Transverse component of acceleration a_theta?",
+    "question_hi": "समतल ध्रुवीय निर्देशांक (r, theta) में गतिमान किसी कण के त्वरण का अनुप्रस्थ घटक (Transverse acceleration a_theta) क्या होता है?",
+    "options_en": [
+      "r_ddot - r theta_dot^2",
+      "r_dot theta_dot alone",
+      "r theta_ddot + 2 r_dot theta_dot (equivalently (1/r) d/dt(r^2 theta_dot))",
+      "r^2 theta_ddot"
+    ],
+    "options_hi": [
+      "r_ddot - r theta_dot^2",
+      "केवल r_dot theta_dot",
+      "r theta_ddot + 2 r_dot theta_dot (या (1/r) d/dt(r^2 theta_dot))",
+      "r^2 theta_ddot"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Radial component is a_r = r_ddot - r theta_dot^2, and transverse component is a_theta = (1/r) d/dt(r^2 theta_dot) = 0 under central forces (Kepler 2nd law!).",
+    "explanation_hi": "त्रिज्यीय त्वरण r_ddot - r theta_dot^2 और अनुप्रस्थ त्वरण r theta_ddot + 2 r_dot theta_dot होता है; केंद्रीय बल में a_theta = 0 से क्षेत्रीय वेग नियत रहता है।",
+    "shortcut_en": "Radial component is a_r = r_ddot - r theta_dot^2, and transverse component is a_theta = (1/r) d/dt(r^2 theta_dot) = 0 under central forces (",
+    "shortcut_hi": "त्रिज्यीय त्वरण r_ddot - r theta_dot^2 और अनुप्रस्थ त्वरण r theta_ddot + 2 r_dot theta_dot होता है; केंद्रीय बल में a_theta = 0 से क्षेत्रीय",
+    "formula_text": "Polar accel: a_r = r_dd - r*th_d^2 | a_th = (1/r) d/dt(r^2 th_d)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Moments & Moment Generating Fn",
+    "difficulty": "moderate",
+    "question_en": "In Mathematical Statistics, if M_X(t) = E[e^(tX)] is the Moment Generating Function (MGF) of X, how is the k-th raw moment E[X^k] extracted?",
+    "question_hi": "गणितीय सांख्यिकी में यदि X का आघूर्ण जनक फलन M_X(t) = E[e^(tX)] है, तो k-वां मूल आघूर्ण E[X^k] कैसे प्राप्त किया जाता है?",
+    "options_en": [
+      "Take the k-th derivative of M_X(t) with respect to t and evaluate at t = 0",
+      "Integrate M_X(t) from 0 to k",
+      "Evaluate M_X(k) directly without differentiation",
+      "Take the k-th root of M_X(0)"
+    ],
+    "options_hi": [
+      "t के सापेक्ष M_X(t) का k-वां अवकलज लेकर t = 0 पर मान निकालकर",
+      "0 से k तक समाकलन",
+      "सीधे M_X(k) रखकर",
+      "M_X(0) का k-वां मूल"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Since e^(tX) = sum (t^k X^k / k!), differentiating k times with respect to t and setting t = 0 isolates E[X^k].",
+    "explanation_hi": "M_X(t) की श्रेणी में t^k/k! का गुणांक E[X^k] होता है, अतः t के सापेक्ष k बार अवकलन कर t = 0 रखने पर E[X^k] मिलता है।",
+    "shortcut_en": "Since e^(tX) = sum (t^k X^k / k!), differentiating k times with respect to t and setting t = 0 isolates E[X^k].",
+    "shortcut_hi": "M_X(t) की श्रेणी में t^k/k! का गुणांक E[X^k] होता है, अतः t के सापेक्ष k बार अवकलन कर t = 0 रखने पर E[X^k] मिलता है।",
+    "formula_text": "E[X^k] = M_X^(k)(0)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Metric Spaces Completeness",
+    "difficulty": "moderate",
+    "question_en": "Why is the set of Rational Numbers Q (with standard metric |x - y|) an INCOMPLETE metric space, whereas R is Complete?",
+    "question_hi": "मानक दूरी मापक |x - y| के साथ परिमेय संख्याओं का समुच्चय Q एक अपूर्ण (Incomplete) दूरीक समष्टि क्यों है, जबकि R पूर्ण (Complete) है?",
+    "options_en": [
+      "Q has no open balls defined on it",
+      "Every sequence in Q diverges to infinity",
+      "The triangle inequality fails for negative rationals",
+      "There exist Cauchy sequences of rationals (e.g., decimal approximations of sqrt(2)) whose limits do NOT belong to Q"
+    ],
+    "options_hi": [
+      "Q में विवृत गोलक नहीं हैं",
+      "हर अनुक्रम अपसारी है",
+      "त्रिभुज असमिका विफल है",
+      "Q में परिमेय संख्याओं के ऐसे कॉशी अनुक्रम मौजूद हैं (जैसे sqrt(2) के दशमलव सन्निकटन) जिनकी सीमा Q में नहीं आती"
+    ],
+    "correct_option": 3,
+    "explanation_en": "A metric space is Complete iff EVERY Cauchy sequence converges to a point INSIDE the space itself.",
+    "explanation_hi": "पूर्ण समष्टि में प्रत्येक कॉशी अनुक्रम की सीमा उसी समष्टि के अंदर होनी चाहिए; sqrt(2) की ओर जाने वाला परिमेय कॉशी अनुक्रम Q से बाहर जाता है।",
+    "shortcut_en": "A metric space is Complete iff EVERY Cauchy sequence converges to a point INSIDE the space itself.",
+    "shortcut_hi": "पूर्ण समष्टि में प्रत्येक कॉशी अनुक्रम की सीमा उसी समष्टि के अंदर होनी चाहिए; sqrt(2) की ओर जाने वाला परिमेय कॉशी अनुक्रम Q से बाहर जाता है।",
+    "formula_text": "Complete metric space <=> Every Cauchy sequence converges inside X",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Stoke & Curl Plane Circulation",
+    "difficulty": "hard",
+    "question_en": "Using Green Theorem, compute the counterclockwise line integral of (3y - e^(sin x)) dx + (7x + sqrt(y^4 + 1)) dy around the circle x^2 + y^2 = 9.",
+    "question_hi": "ग्रीन प्रमेय का उपयोग कर वृत्त x^2 + y^2 = 9 के अनुदिश वामावर्त रेखा समाकल (3y - e^(sin x)) dx + (7x + sqrt(y^4 + 1)) dy का मान ज्ञात कीजिए।",
+    "options_en": [
+      "36 pi",
+      "9 pi",
+      "18 pi",
+      "90 pi"
+    ],
+    "options_hi": [
+      "36 pi",
+      "9 pi",
+      "18 pi",
+      "90 pi"
+    ],
+    "correct_option": 0,
+    "explanation_en": "P = 3y - e^(sin x) => dP/dy = 3. Q = 7x + sqrt(y^4+1) => dQ/dx = 7. Notice complicated x-only and y-only terms vanish! Integral = DoubleInt(7 - 3) dA = 4 * Area(radius 3) = 4 * 9 pi = 36 pi.",
+    "explanation_hi": "dQ/dx - dP/dy = 7 - 3 = 4 (जटिल एकल-चर पद शून्य हो जाते हैं)। समाकल = 4 * वृत्त का क्षेत्रफल = 4 * (pi * 3^2) = 36 pi।",
+    "shortcut_en": "P = 3y - e^(sin x) => dP/dy = 3. Q = 7x + sqrt(y^4+1) => dQ/dx = 7. Notice complicated x-only and y-only terms vanish! Integral = DoubleInt(",
+    "shortcut_hi": "dQ/dx - dP/dy = 7 - 3 = 4 (जटिल एकल-चर पद शून्य हो जाते हैं)। समाकल = 4 * वृत्त का क्षेत्रफल = 4 * (pi * 3^2) = 36 pi।",
+    "formula_text": "Green: Int Pdx + Qdy = IntInt (Qx - Py) dA",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Eigenvalues of A^2 + 3A + 2I",
+    "difficulty": "hard",
+    "question_en": "A 3x3 matrix A has eigenvalues -1, 2, and 4. Find the determinant of the matrix B = A^2 + 3A + 2I.",
+    "question_hi": "एक 3x3 आव्यूह A के अभिलक्षणिक मान -1, 2 और 4 हैं। आव्यूह B = A^2 + 3A + 2I का सारणिक (Determinant) ज्ञात कीजिए।",
+    "options_en": [
+      "120",
+      "0",
+      "360",
+      "72"
+    ],
+    "options_hi": [
+      "120",
+      "0",
+      "360",
+      "72"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Eigenvalues of B = p(A) are p(lambda): for lambda = -1, (-1)^2 + 3(-1) + 2 = 1 - 3 + 2 = 0! Since 0 is an eigenvalue of B, det(B) = product of eigenvalues = 0.",
+    "explanation_hi": "B के आइगन मान p(lambda) होंगे: lambda = -1 पर 1 - 3 + 2 = 0 मिलता है, अतः सारणिक (आइगन मानों का गुणनफल) = 0।",
+    "shortcut_en": "Eigenvalues of B = p(A) are p(lambda): for lambda = -1, (-1)^2 + 3(-1) + 2 = 1 - 3 + 2 = 0! Since 0 is an eigenvalue of B, det(B) = product ",
+    "shortcut_hi": "B के आइगन मान p(lambda) होंगे: lambda = -1 पर 1 - 3 + 2 = 0 मिलता है, अतः सारणिक (आइगन मानों का गुणनफल) = 0।",
+    "formula_text": "Eigenvalue of f(A) = f(lambda); det(B) = prod(f(lambda_i))",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Group Sylow Order 15 Abelian",
+    "difficulty": "hard",
+    "question_en": "How many distinct finite groups of order 15 exist up to isomorphism?",
+    "question_hi": "समरूपता (Isomorphism) के अंतर्गत कोटि 15 के कितने भिन्न परिमित समूह विद्यमान हैं?",
+    "options_en": [
+      "2",
+      "3",
+      "1 (every group of order 15 is Cyclic Z_15!)",
+      "15"
+    ],
+    "options_hi": [
+      "2",
+      "3",
+      "1 (कोटि 15 का प्रत्येक समूह चक्रीय Z_15 होता है!)",
+      "15"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Order 15 = 3 * 5 with 3 < 5 and 3 does NOT divide (5 - 1 = 4). By Sylow theorems (when p does not divide q-1 for p<q), n_3 = 1 and n_5 = 1 => unique cyclic group Z_15.",
+    "explanation_hi": "कोटि 15 = 3 * 5 में 3, (5 - 1 = 4) को विभाजित नहीं करता; सिलो प्रमेय से n_3 = 1 व n_5 = 1 होने के कारण केवल 1 अद्वितीय चक्रीय समूह Z_15 होता है।",
+    "shortcut_en": "Order 15 = 3 * 5 with 3 < 5 and 3 does NOT divide (5 - 1 = 4). By Sylow theorems (when p does not divide q-1 for p<q), n_3 = 1 and n_5 = 1 =",
+    "shortcut_hi": "कोटि 15 = 3 * 5 में 3, (5 - 1 = 4) को विभाजित नहीं करता; सिलो प्रमेय से n_3 = 1 व n_5 = 1 होने के कारण केवल 1 अद्वितीय चक्रीय समूह Z_15 होता",
+    "formula_text": "Order pq (p<q, p does not divide q-1) => Unique Cyclic group",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Rolle / Uniform Convergence Weierstrass",
+    "difficulty": "hard",
+    "question_en": "According to Weierstrass M-test, if a series of functions sum f_n(x) satisfies |f_n(x)| <= M_n for all x in S where sum M_n converges, what does sum f_n(x) exhibit on S?",
+    "question_hi": "वाइयरस्ट्रास M-परीक्षण के अनुसार यदि फलन श्रेणी sum f_n(x) सभी x के लिए |f_n(x)| <= M_n संतुष्ट करे जहाँ sum M_n अभिसारी है, तो sum f_n(x) क्या दर्शाती है?",
+    "options_en": [
+      "Conditional convergence only",
+      "Divergence at endpoints of S",
+      "Discontinuity even when every f_n is continuous",
+      "Uniform Convergence and Absolute Convergence on S"
+    ],
+    "options_hi": [
+      "केवल सप्रतिबंध अभिसरण",
+      "सिरों पर अपसरण",
+      "सतत होने पर भी असततता",
+      "S पर एकसमान अभिसरण (Uniform Convergence) और निरपेक्ष अभिसरण"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Weierstrass M-test is the primary tool proving uniform + absolute convergence (hence preserving continuity and term-by-term integration).",
+    "explanation_hi": "वाइयरस्ट्रास M-परीक्षण एकसमान और निरपेक्ष अभिसरण दोनों सिद्ध करता है (जिससे सातत्य व पद-दर-पद समाकलन सुरक्षित रहता है)।",
+    "shortcut_en": "Weierstrass M-test is the primary tool proving uniform + absolute convergence (hence preserving continuity and term-by-term integration).",
+    "shortcut_hi": "वाइयरस्ट्रास M-परीक्षण एकसमान और निरपेक्ष अभिसरण दोनों सिद्ध करता है (जिससे सातत्य व पद-दर-पद समाकलन सुरक्षित रहता है)।",
+    "formula_text": "Weierstrass M-test => Uniform + Absolute Convergence",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Cauchy Residue at Pole of Order 2",
+    "difficulty": "hard",
+    "question_en": "Find the Residue of f(z) = e^z / (z - 1)^2 at its double pole z = 1.",
+    "question_hi": "द्वि-अनंतक (Double pole) z = 1 पर फलन f(z) = e^z / (z - 1)^2 का अवशेष (Residue) ज्ञात कीजिए।",
+    "options_en": [
+      "0",
+      "e",
+      "e / 2",
+      "2 e"
+    ],
+    "options_hi": [
+      "0",
+      "e",
+      "e / 2",
+      "2 e"
+    ],
+    "correct_option": 1,
+    "explanation_en": "For a pole of order m = 2 at z = a, Res = (1 / 1!) lim(z->1) d/dz [(z-1)^2 f(z)] = d/dz(e^z)|_{z=1} = e^1 = e.",
+    "explanation_hi": "कोटि 2 के अनंतक z = 1 पर Res = lim(z->1) d/dz [e^z] = e^1 = e।",
+    "shortcut_en": "For a pole of order m = 2 at z = a, Res = (1 / 1!) lim(z->1) d/dz [(z-1)^2 f(z)] = d/dz(e^z)|_{z=1} = e^1 = e.",
+    "shortcut_hi": "कोटि 2 के अनंतक z = 1 पर Res = lim(z->1) d/dz [e^z] = e^1 = e।",
+    "formula_text": "Pole order m: Res = 1/(m-1)! lim d^(m-1)/dz^(m-1) [(z-a)^m f(z)]",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Wronskian Linear Independence ODE",
+    "difficulty": "hard",
+    "question_en": "Compute the Wronskian W(e^(2x), e^(-3x)) at x = 0 to check linear independence of the two solutions.",
+    "question_hi": "दो हलों e^(2x) और e^(-3x) की रैखिक स्वतंत्रता जांचने के लिए x = 0 पर रॉन्स्कियन W(e^(2x), e^(-3x)) ज्ञात कीजिए।",
+    "options_en": [
+      "-5",
+      "0",
+      "5",
+      "1"
+    ],
+    "options_hi": [
+      "-5",
+      "0",
+      "5",
+      "1"
+    ],
+    "correct_option": 0,
+    "explanation_en": "W = det([[e^(2x), e^(-3x)], [2e^(2x), -3e^(-3x)]]) = (-3 - 2) e^(-x) = -5 e^(-x). At x = 0, W = -5 != 0 (linearly independent).",
+    "explanation_hi": "W(0) = det([[1, 1], [2, -3]]) = -3 - 2 = -5 (अशून्य => रैखिकतः स्वतंत्र)।",
+    "shortcut_en": "W = det([[e^(2x), e^(-3x)], [2e^(2x), -3e^(-3x)]]) = (-3 - 2) e^(-x) = -5 e^(-x). At x = 0, W = -5 != 0 (linearly independent).",
+    "shortcut_hi": "W(0) = det([[1, 1], [2, -3]]) = -3 - 2 = -5 (अशून्य => रैखिकतः स्वतंत्र)।",
+    "formula_text": "W = y1 y2_prime - y2 y1_prime",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Eigenvalue Diagonal Product & Sum",
+    "difficulty": "hard",
+    "question_en": "For the matrix A = [[3, 1, 4], [0, 2, 6], [0, 0, 5]], what are the eigenvalues and trace of A^(-1)?",
+    "question_hi": "आव्यूह A = [[3, 1, 4], [0, 2, 6], [0, 0, 5]] के अभिलक्षणिक मान और A^(-1) का ट्रेस (Trace) क्रमशः क्या हैं?",
+    "options_en": [
+      "Eigenvalues of A: 1, 6, 5; Trace(A^-1) = 10",
+      "Eigenvalues of A: 3, 2, 5; Trace(A^-1) = 1/10",
+      "Eigenvalues of A: 3, 2, 5; Trace(A^-1) = 31/30",
+      "Eigenvalues of A: 0, 2, 5; A^-1 does not exist"
+    ],
+    "options_hi": [
+      "1, 6, 5; 10",
+      "3, 2, 5; 1/10",
+      "A के आइगन मान: 3, 2, 5; Trace(A^-1) = 31/30",
+      "0, 2, 5; व्युत्क्रम नहीं"
+    ],
+    "correct_option": 2,
+    "explanation_en": "A is upper-triangular, so its eigenvalues are its diagonal entries: 3, 2, 5. Eigenvalues of A^-1 are 1/3, 1/2, 1/5 => sum = 10/30 + 15/30 + 6/30 = 31/30.",
+    "explanation_hi": "ऊपरी त्रिभुजाकार आव्यूह के आइगन मान विकर्ण तत्व (3, 2, 5) होते हैं। A^-1 के आइगन मान 1/3, 1/2, 1/5 होंगे जिनका योग (ट्रेस) = 31/30।",
+    "shortcut_en": "A is upper-triangular, so its eigenvalues are its diagonal entries: 3, 2, 5. Eigenvalues of A^-1 are 1/3, 1/2, 1/5 => sum = 10/30 + 15/30 + ",
+    "shortcut_hi": "ऊपरी त्रिभुजाकार आव्यूह के आइगन मान विकर्ण तत्व (3, 2, 5) होते हैं। A^-1 के आइगन मान 1/3, 1/2, 1/5 होंगे जिनका योग (ट्रेस) = 31/30।",
+    "formula_text": "Triangular EV = diagonal | EV(A^-1) = 1/lambda",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Rank-Nullity Linear Transform",
+    "difficulty": "hard",
+    "question_en": "Let T : R^6 -> R^4 be a linear transformation that is ONTO (surjective, Image = R^4). Find the dimension of the Kernel (null space) of T.",
+    "question_hi": "मान लें T : R^6 -> R^4 एक आच्छादक (Onto / Surjective, Image = R^4) रैखिक रूपांतरण है। T के कर्नेल (Null space) की विमा क्या होगी?",
+    "options_en": [
+      "4",
+      "0",
+      "6",
+      "2"
+    ],
+    "options_hi": [
+      "4",
+      "0",
+      "6",
+      "2"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Rank(T) = dim(Image) = 4 (since onto R^4). By Rank-Nullity: Rank(T) + Nullity(T) = dim(domain) = 6 => Nullity = 6 - 4 = 2.",
+    "explanation_hi": "आच्छादक होने से Rank(T) = 4। कोटि-शून्यता प्रमेय से 4 + Nullity = 6 => कर्नेल की विमा = 2।",
+    "shortcut_en": "Rank(T) = dim(Image) = 4 (since onto R^4). By Rank-Nullity: Rank(T) + Nullity(T) = dim(domain) = 6 => Nullity = 6 - 4 = 2.",
+    "shortcut_hi": "आच्छादक होने से Rank(T) = 4। कोटि-शून्यता प्रमेय से 4 + Nullity = 6 => कर्नेल की विमा = 2।",
+    "formula_text": "dim(Image) + dim(Ker) = dim(Domain)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Exact ODE Integrating Factor",
+    "difficulty": "hard",
+    "question_en": "For the non-exact ODE (y^2 + x) dx - x y dy = 0, note M = y^2 + x and N = -x y. Since (dM/dy - dN/dx) / N = (2y - (-y)) / (-xy) = -3/x (function of x alone!), what is the Integrating Factor?",
+    "question_hi": "गैर-यथार्थ अवकल समीकरण (y^2 + x) dx - x y dy = 0 में (dM/dy - dN/dx) / N = -3/x केवल x का फलन है। इसका समाकलन गुणक (Integrating Factor) क्या होगा?",
+    "options_en": [
+      "x^3",
+      "1 / x^3 (i.e., x^-3)",
+      "e^(-3x)",
+      "1 / y^3"
+    ],
+    "options_hi": [
+      "x^3",
+      "1 / x^3 (अर्थात x^-3)",
+      "e^(-3x)",
+      "1 / y^3"
+    ],
+    "correct_option": 1,
+    "explanation_en": "IF = exp(int (-3/x) dx) = exp(-3 ln x) = x^(-3) = 1 / x^3.",
+    "explanation_hi": "IF = exp(int (-3/x) dx) = e^(-3 ln x) = x^-3 = 1/x^3।",
+    "shortcut_en": "IF = exp(int (-3/x) dx) = exp(-3 ln x) = x^(-3) = 1 / x^3.",
+    "shortcut_hi": "IF = exp(int (-3/x) dx) = e^(-3 ln x) = x^-3 = 1/x^3।",
+    "formula_text": "If (My - Nx)/N = f(x) => IF = exp(int f(x) dx)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Mathematics",
+    "chapter_name": "B.Sc. — Mathematics",
+    "topic_name": "Simpson 1/3 Error Bound Behavior",
+    "difficulty": "hard",
+    "question_en": "For integrating any cubic polynomial P(x) = a x^3 + b x^2 + c x + d numerically, how accurate is Simpson 1/3rd rule (with even n >= 2)?",
+    "question_hi": "किसी भी त्रिघातीय बहुपद P(x) = a x^3 + b x^2 + c x + d का संख्यात्मक समाकलन करने पर सिम्पसन 1/3 नियम (सम n >= 2 के साथ) कितना सटीक होता है?",
+    "options_en": [
+      "Exact (zero truncation error, because Simpson 1/3 error depends on the 4th derivative f^(4)(xi) which vanishes for cubics!)",
+      "Exact only up to degree 1 linear functions",
+      "Exact up to degree 2 quadratics only, fails on cubics",
+      "Always underestimates cubics by 5%"
+    ],
+    "options_hi": [
+      "पूर्णतः सटीक (शून्य त्रुटि, क्योंकि सिम्पसन 1/3 की त्रुटि चतुर्थ अवकलज पर निर्भर करती है जो त्रिघातीय बहुपद हेतु 0 होता है)",
+      "केवल घात 1 तक सटीक",
+      "घात 3 पर विफल",
+      "5% कम मान देता है"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Even though derived using quadratic parabolas, symmetry cancels the x^3 error term, giving Degree of Precision = 3 (error proportional to h^4 f^(4)).",
+    "explanation_hi": "सममिति के कारण त्रिघातीय पद की त्रुटि निरस्त हो जाती है; सिम्पसन 1/3 नियम डिग्री 3 तक के बहुपदों का सटीक मान देता है।",
+    "shortcut_en": "Even though derived using quadratic parabolas, symmetry cancels the x^3 error term, giving Degree of Precision = 3 (error proportional to h^",
+    "shortcut_hi": "सममिति के कारण त्रिघातीय पद की त्रुटि निरस्त हो जाती है; सिम्पसन 1/3 नियम डिग्री 3 तक के बहुपदों का सटीक मान देता है।",
+    "formula_text": "Simpson 1/3 Degree of Precision = 3 (exact for cubics!)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "cuet-ug"
+    ]
+  }
+]

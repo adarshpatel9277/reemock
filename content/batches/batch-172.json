@@ -1,0 +1,1652 @@
+[
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Computer Networks",
+    "topic_name": "TCP vs UDP",
+    "difficulty": "easy",
+    "question_en": "Which Transport Layer protocol provides connection-oriented, reliable, ordered byte-stream delivery with acknowledgements?",
+    "question_hi": "कौन-सा ट्रांसपोर्ट लेयर प्रोटोकॉल पावती (ACK) के साथ कनेक्शन-उन्मुख, विश्वसनीय और क्रमबद्ध बाइट-स्ट्रीम डिलीवरी प्रदान करता है?",
+    "options_en": [
+      "UDP",
+      "ICMP",
+      "ARP",
+      "TCP (Transmission Control Protocol)"
+    ],
+    "options_hi": [
+      "UDP",
+      "ICMP",
+      "ARP",
+      "TCP (ट्रांसमिशन कंट्रोल प्रोटोकॉल)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "TCP establishes a 3-way handshake and guarantees ordered delivery; UDP is connectionless and faster for real-time VoIP/DNS.",
+    "explanation_hi": "TCP 3-वे हैंडशेक द्वारा विश्वसनीय क्रमबद्ध डेटा भेजता है जबकि UDP कनेक्शन-रहित और तीव्र है।",
+    "shortcut_en": "TCP establishes a 3-way handshake and guarantees ordered delivery; UDP is connectionless and faster for real-time VoIP/DNS.",
+    "shortcut_hi": "TCP 3-वे हैंडशेक द्वारा विश्वसनीय क्रमबद्ध डेटा भेजता है जबकि UDP कनेक्शन-रहित और तीव्र है।",
+    "formula_text": "TCP = Reliable/Ordered | UDP = Fast/Connectionless",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Computer Networks",
+    "topic_name": "ARP Protocol",
+    "difficulty": "easy",
+    "question_en": "Which protocol resolves a known IPv4 logical address into its corresponding physical MAC (Ethernet) address on a local network?",
+    "question_hi": "लोकल नेटवर्क पर ज्ञात IPv4 तार्किक पते को उसके संगत भौतिक MAC पते में कौन-सा प्रोटोकॉल बदलता है?",
+    "options_en": [
+      "DNS",
+      "ARP (Address Resolution Protocol)",
+      "DHCP",
+      "SMTP"
+    ],
+    "options_hi": [
+      "DNS",
+      "ARP (एड्रेस रेजोल्यूशन प्रोटोकॉल)",
+      "DHCP",
+      "SMTP"
+    ],
+    "correct_option": 1,
+    "explanation_en": "ARP broadcasts \"Who has IP X?\" on the LAN and receives the target MAC address.",
+    "explanation_hi": "ARP लोकल नेटवर्क पर IP पते के बदले डिवाइस का MAC पता प्राप्त करता है।",
+    "shortcut_en": "ARP broadcasts \"Who has IP X?\" on the LAN and receives the target MAC address.",
+    "shortcut_hi": "ARP लोकल नेटवर्क पर IP पते के बदले डिवाइस का MAC पता प्राप्त करता है।",
+    "formula_text": "IP -> MAC = ARP | Domain -> IP = DNS",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Software Engineering",
+    "topic_name": "SDLC Models",
+    "difficulty": "easy",
+    "question_en": "Which Software Development Life Cycle (SDLC) model arranges phases strictly sequentially (Requirements -> Design -> Implementation -> Verification -> Maintenance) with little backward iteration?",
+    "question_hi": "कौन-सा SDLC मॉडल चरणों को कठोर अनुक्रम में (आवश्यकता -> डिज़ाइन -> कोडिंग -> परीक्षण -> रखरखाव) व्यवस्थित करता है?",
+    "options_en": [
+      "Waterfall Model",
+      "Agile Scrum Model",
+      "Spiral Model",
+      "RAD Model"
+    ],
+    "options_hi": [
+      "वॉटरफॉल मॉडल (Waterfall Model)",
+      "एजाइल स्क्रम",
+      "स्पाइरल मॉडल",
+      "RAD मॉडल"
+    ],
+    "correct_option": 0,
+    "explanation_en": "The Waterfall model flows strictly downward through discrete phases; best only when requirements are completely stable upfront.",
+    "explanation_hi": "वॉटरफॉल मॉडल एक-एक चरण पूर्ण होने के बाद ही अगले चरण में जाता है।",
+    "shortcut_en": "The Waterfall model flows strictly downward through discrete phases; best only when requirements are completely stable upfront.",
+    "shortcut_hi": "वॉटरफॉल मॉडल एक-एक चरण पूर्ण होने के बाद ही अगले चरण में जाता है।",
+    "formula_text": "Sequential fixed-req = Waterfall | Risk-driven = Spiral | Iterative = Agile",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Software Engineering",
+    "topic_name": "Agile Scrum Roles",
+    "difficulty": "easy",
+    "question_en": "In Agile Scrum, what is a fixed short time-boxed iteration (typically 1 to 4 weeks) in which a potentially shippable product increment is built?",
+    "question_hi": "एजाइल स्क्रम (Agile Scrum) में वह निश्चित लघु समय-सीमित चक्र (सामान्यतः 1 से 4 सप्ताह) क्या कहलाता है जिसमें एक उपयोगी उत्पाद वृद्धि तैयार होती है?",
+    "options_en": [
+      "Use Case",
+      "Gantt Milestone",
+      "Baseline Freeze",
+      "Sprint"
+    ],
+    "options_hi": [
+      "यूज़ केस",
+      "गैंट माइलस्टोन",
+      "बेसलाइन फ्रीज़",
+      "स्प्रिंट (Sprint)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Scrum breaks work into fixed-length Sprints led by Product Owner (backlog), Scrum Master (process), and Dev Team.",
+    "explanation_hi": "स्क्रम में कार्य को 1-4 सप्ताह के निश्चित स्प्रिंट (Sprint) में बांटकर पूरा किया जाता है।",
+    "shortcut_en": "Scrum breaks work into fixed-length Sprints led by Product Owner (backlog), Scrum Master (process), and Dev Team.",
+    "shortcut_hi": "स्क्रम में कार्य को 1-4 सप्ताह के निश्चित स्प्रिंट (Sprint) में बांटकर पूरा किया जाता है।",
+    "formula_text": "Scrum iteration = Sprint (1-4 weeks)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Software Engineering",
+    "topic_name": "Black Box vs White Box Testing",
+    "difficulty": "easy",
+    "question_en": "Which software testing methodology evaluates functional behaviour against specifications WITHOUT inspecting internal source code?",
+    "question_hi": "कौन-सी सॉफ्टवेयर परीक्षण पद्धति आंतरिक स्रोत कोड को देखे बिना विनिर्देशों के विरुद्ध कार्यात्मक व्यवहार का परीक्षण करती है?",
+    "options_en": [
+      "White-Box Testing",
+      "Black-Box Testing",
+      "Unit Code Coverage Testing",
+      "Cyclomatic Path Testing"
+    ],
+    "options_hi": [
+      "व्हाइट-बॉक्स टेस्टिंग",
+      "ब्लैक-बॉक्स टेस्टिंग (Black-Box Testing)",
+      "कोड कवरेज टेस्टिंग",
+      "साइक्लोमैटिक पाथ टेस्टिंग"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Black-Box testing checks inputs/outputs (Equivalence Partitioning, Boundary Value Analysis); White-Box examines internal paths/branches.",
+    "explanation_hi": "ब्लैक-बॉक्स परीक्षण में आंतरिक कोड देखे बिना इनपुट-आउटपुट की जांच की जाती है।",
+    "shortcut_en": "Black-Box testing checks inputs/outputs (Equivalence Partitioning, Boundary Value Analysis); White-Box examines internal paths/branches.",
+    "shortcut_hi": "ब्लैक-बॉक्स परीक्षण में आंतरिक कोड देखे बिना इनपुट-आउटपुट की जांच की जाती है।",
+    "formula_text": "Black-Box = Functional/Specs | White-Box = Code/Structure",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Cloud Computing",
+    "topic_name": "IaaS vs PaaS vs SaaS",
+    "difficulty": "easy",
+    "question_en": "Which Cloud Computing service model provides ready-to-use software applications directly to end users over the internet (such as Gmail, Google Docs, or Salesforce)?",
+    "question_hi": "कौन-सा क्लाउड कंप्यूटिंग सेवा मॉडल इंटरनेट पर अंतिम उपयोगकर्ताओं को सीधे उपयोग के लिए तैयार सॉफ्टवेयर एप्लिकेशन (जैसे Gmail या Google Docs) प्रदान करता है?",
+    "options_en": [
+      "IaaS (Infrastructure as a Service)",
+      "PaaS (Platform as a Service)",
+      "SaaS (Software as a Service)",
+      "Bare-Metal Colocation"
+    ],
+    "options_hi": [
+      "IaaS",
+      "PaaS",
+      "SaaS (सॉफ्टवेयर एज़ अ सर्विस)",
+      "बेयर-मेटल कोलोकेशन"
+    ],
+    "correct_option": 2,
+    "explanation_en": "IaaS rents VMs/storage/network (AWS EC2); PaaS rents managed app runtime/DB (Heroku, Vercel); SaaS delivers finished apps (Gmail).",
+    "explanation_hi": "IaaS वर्चुअल हार्डवेयर, PaaS ऐप रनटाइम प्लेटफॉर्म और SaaS तैयार सॉफ्टवेयर सेवा प्रदान करता है।",
+    "shortcut_en": "IaaS rents VMs/storage/network (AWS EC2); PaaS rents managed app runtime/DB (Heroku, Vercel); SaaS delivers finished apps (Gmail).",
+    "shortcut_hi": "IaaS वर्चुअल हार्डवेयर, PaaS ऐप रनटाइम प्लेटफॉर्म और SaaS तैयार सॉफ्टवेयर सेवा प्रदान करता है।",
+    "formula_text": "IaaS (VMs) -> PaaS (Runtime) -> SaaS (Finished App)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Cloud Computing",
+    "topic_name": "Virtualization Hypervisor",
+    "difficulty": "easy",
+    "question_en": "What software layer creates and runs multiple isolated Virtual Machines (VMs) sharing a single physical host server?",
+    "question_hi": "कौन-सी सॉफ्टवेयर परत एक भौतिक होस्ट सर्वर पर कई पृथक वर्चुअल मशीनें (VMs) बनाती और चलाती है?",
+    "options_en": [
+      "Hypervisor (Virtual Machine Monitor)",
+      "Compiler",
+      "DNS Resolver",
+      "Load Balancer"
+    ],
+    "options_hi": [
+      "हाइपरवाइज़र (Hypervisor)",
+      "कंपाइलर",
+      "DNS रिज़ॉल्वर",
+      "लोड बैलेंसर"
+    ],
+    "correct_option": 0,
+    "explanation_en": "A Hypervisor (Type 1 bare-metal like ESXi/KVM, or Type 2 hosted like VirtualBox) virtualizes CPU, RAM, and I/O across VMs.",
+    "explanation_hi": "हाइपरवाइज़र एक ही भौतिक सर्वर के CPU, RAM और I/O को विभाजित कर अनेक वर्चुअल मशीनें चलाता है।",
+    "shortcut_en": "A Hypervisor (Type 1 bare-metal like ESXi/KVM, or Type 2 hosted like VirtualBox) virtualizes CPU, RAM, and I/O across VMs.",
+    "shortcut_hi": "हाइपरवाइज़र एक ही भौतिक सर्वर के CPU, RAM और I/O को विभाजित कर अनेक वर्चुअल मशीनें चलाता है।",
+    "formula_text": "VM virtualization layer = Hypervisor",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Cloud Computing",
+    "topic_name": "Containers vs VMs",
+    "difficulty": "easy",
+    "question_en": "Why do Docker Containers start much faster and consume far less memory than traditional Virtual Machines?",
+    "question_hi": "पारंपरिक वर्चुअल मशीनों की तुलना में डॉकर कंटेनर बहुत तेजी से क्यों शुरू होते हैं और कम मेमोरी क्यों लेते हैं?",
+    "options_en": [
+      "Containers compile all code into FPGA hardware",
+      "Containers never use CPU or RAM",
+      "Containers share the host OS kernel via namespaces/cgroups instead of booting an entire separate Guest OS per instance",
+      "Containers run without any operating system kernel anywhere"
+    ],
+    "options_hi": [
+      "FPGA हार्डवेयर में चलते हैं",
+      "RAM नहीं लेते",
+      "कंटेनर प्रत्येक इंस्टेंस के लिए अलग गेस्ट OS बूट करने के बजाय होस्ट OS कर्नेल साझा करते हैं",
+      "कर्नेल नहीं होता"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Each VM packages a full Guest OS; containers isolate user-space dependencies while sharing the host Linux kernel.",
+    "explanation_hi": "कंटेनर हल्के होते हैं क्योंकि वे अलग गेस्ट OS चलाने के बजाय होस्ट कर्नेल को सुरक्षित रूप से साझा करते हैं।",
+    "shortcut_en": "Each VM packages a full Guest OS; containers isolate user-space dependencies while sharing the host Linux kernel.",
+    "shortcut_hi": "कंटेनर हल्के होते हैं क्योंकि वे अलग गेस्ट OS चलाने के बजाय होस्ट कर्नेल को सुरक्षित रूप से साझा करते हैं।",
+    "formula_text": "VM = Full Guest OS | Container = Shared Host Kernel (OS-level virt)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Data Mining & Warehousing",
+    "topic_name": "OLTP vs OLAP",
+    "difficulty": "easy",
+    "question_en": "Which system type is optimized for historical multi-dimensional analytical queries and business intelligence reporting rather than high-speed daily transactions?",
+    "question_hi": "कौन-सी प्रणाली तीव्र दैनिक लेनदेन के बजाय ऐतिहासिक बहु-आयामी विश्लेषणात्मक क्वेरी और बिजनेस इंटेलिजेंस रिपोर्टिंग के लिए अनुकूलित होती है?",
+    "options_en": [
+      "OLTP (Transactional Database)",
+      "DNS Cache",
+      "OLAP (Data Warehouse)",
+      "BIOS Firmware"
+    ],
+    "options_hi": [
+      "OLTP (ट्रांजैक्शनल डेटाबेस)",
+      "DNS कैश",
+      "OLAP (डेटा वेयरहाउस)",
+      "BIOS फर्मवेयर"
+    ],
+    "correct_option": 2,
+    "explanation_en": "OLTP handles fast concurrent CRUD transactions (normalized); OLAP runs complex aggregations over historical Data Warehouses (Star/Snowflake schema).",
+    "explanation_hi": "OLTP दैनिक लेनदेन के लिए जबकि OLAP (डेटा वेयरहाउस) ऐतिहासिक डेटा विश्लेषण और निर्णय-समर्थन के लिए होता है।",
+    "shortcut_en": "OLTP handles fast concurrent CRUD transactions (normalized); OLAP runs complex aggregations over historical Data Warehouses (Star/Snowflake ",
+    "shortcut_hi": "OLTP दैनिक लेनदेन के लिए जबकि OLAP (डेटा वेयरहाउस) ऐतिहासिक डेटा विश्लेषण और निर्णय-समर्थन के लिए होता है।",
+    "formula_text": "OLTP = Daily ops (CRUD) | OLAP = Analytics (Warehouse)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Data Mining & Warehousing",
+    "topic_name": "ETL Pipeline",
+    "difficulty": "easy",
+    "question_en": "What does the acronym ETL stand for in Data Warehousing?",
+    "question_hi": "डेटा वेयरहाउसिंग में संक्षिप्त रूप ETL का पूर्ण रूप क्या है?",
+    "options_en": [
+      "Extract, Transform, Load",
+      "Encrypt, Transmit, Log",
+      "Evaluate, Test, Launch",
+      "Edit, Track, Link"
+    ],
+    "options_hi": [
+      "एक्सट्रैक्ट, ट्रांसफॉर्म, लोड (Extract, Transform, Load)",
+      "एन्क्रिप्ट, ट्रांसमिट, लॉग",
+      "इवैल्यूएट, टेस्ट, लॉन्च",
+      "एडिट, ट्रैक, लिंक"
+    ],
+    "correct_option": 0,
+    "explanation_en": "ETL extracts data from heterogeneous operational sources, cleans/transforms formats, and loads into the Data Warehouse.",
+    "explanation_hi": "ETL विभिन्न स्रोतों से डेटा निकालकर (Extract), स्वच्छ व रूपांतरित कर (Transform) डेटा वेयरहाउस में लोड (Load) करता है।",
+    "shortcut_en": "ETL extracts data from heterogeneous operational sources, cleans/transforms formats, and loads into the Data Warehouse.",
+    "shortcut_hi": "ETL विभिन्न स्रोतों से डेटा निकालकर (Extract), स्वच्छ व रूपांतरित कर (Transform) डेटा वेयरहाउस में लोड (Load) करता है।",
+    "formula_text": "ETL = Extract, Transform, Load",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Artificial Intelligence",
+    "topic_name": "Turing Test",
+    "difficulty": "easy",
+    "question_en": "Who proposed the famous \"Imitation Game\" (Turing Test) in 1950 to evaluate whether a machine exhibits intelligent behaviour indistinguishable from a human?",
+    "question_hi": "1950 में मशीन के मानव-सदृश बुद्धिमान व्यवहार का मूल्यांकन करने के लिए प्रसिद्ध \"इमिटेशन गेम\" (ट्यूरिंग टेस्ट) किसने प्रस्तावित किया था?",
+    "options_en": [
+      "John McCarthy",
+      "Alan Turing",
+      "Marvin Minsky",
+      "Geoffrey Hinton"
+    ],
+    "options_hi": [
+      "जॉन मैकार्थी",
+      "एलन ट्यूरिंग",
+      "मार्विन मिंस्की",
+      "जेफ्री हिंटन"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Alan Turing introduced the Turing Test in his 1950 paper \"Computing Machinery and Intelligence\"; John McCarthy coined the term \"Artificial Intelligence\" in 1956.",
+    "explanation_hi": "एलन ट्यूरिंग ने 1950 में ट्यूरिंग टेस्ट प्रस्तुत किया, जबकि 1956 में जॉन मैकार्थी ने \"आर्टिफिशियल इंटेलिजेंस\" नाम दिया।",
+    "shortcut_en": "Alan Turing introduced the Turing Test in his 1950 paper \"Computing Machinery and Intelligence\"; John McCarthy coined the term \"Artificial I",
+    "shortcut_hi": "एलन ट्यूरिंग ने 1950 में ट्यूरिंग टेस्ट प्रस्तुत किया, जबकि 1956 में जॉन मैकार्थी ने \"आर्टिफिशियल इंटेलिजेंस\" नाम दिया।",
+    "formula_text": "1950 Turing Test = Alan Turing | 1956 \"AI\" term = John McCarthy",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Artificial Intelligence",
+    "topic_name": "Supervised vs Unsupervised ML",
+    "difficulty": "easy",
+    "question_en": "Which Machine Learning paradigm trains models on UNLABELED data to discover hidden patterns or clusters (e.g., K-Means Clustering)?",
+    "question_hi": "कौन-सी मशीन लर्निंग पद्धति छिपे हुए पैटर्न या समूह (जैसे K-मीन्स क्लस्टरिंग) खोजने के लिए बिना लेबल वाले (Unlabeled) डेटा पर मॉडल प्रशिक्षित करती है?",
+    "options_en": [
+      "Supervised Learning",
+      "Reinforcement Learning",
+      "Rule-Based Hardcoding",
+      "Unsupervised Learning"
+    ],
+    "options_hi": [
+      "सुपरवाइज्ड लर्निंग",
+      "रीइन्फोर्समेंट लर्निंग",
+      "नियम-आधारित कोडिंग",
+      "अनसुपरवाइज्ड लर्निंग (Unsupervised Learning)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Supervised uses labeled (X, y) pairs; Unsupervised finds structure in X alone; Reinforcement learns via reward/penalty feedback.",
+    "explanation_hi": "सुपरवाइज्ड में लेबल होते हैं, अनसुपरवाइज्ड बिना लेबल के क्लस्टर खोजता है और रीइन्फोर्समेंट पुरस्कार-दंड से सीखता है।",
+    "shortcut_en": "Supervised uses labeled (X, y) pairs; Unsupervised finds structure in X alone; Reinforcement learns via reward/penalty feedback.",
+    "shortcut_hi": "सुपरवाइज्ड में लेबल होते हैं, अनसुपरवाइज्ड बिना लेबल के क्लस्टर खोजता है और रीइन्फोर्समेंट पुरस्कार-दंड से सीखता है।",
+    "formula_text": "Labeled = Supervised | Unlabeled = Unsupervised | Reward = RL",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Computer Networks",
+    "topic_name": "Network Devices",
+    "difficulty": "easy",
+    "question_en": "Which Layer-2 networking device forwards Ethernet frames selectively based on destination MAC addresses rather than blindly flooding all ports like a Hub?",
+    "question_hi": "कौन-सा लेयर-2 नेटवर्किंग उपकरण हब की तरह सभी पोर्ट्स पर डेटा भेजने के बजाय गंतव्य MAC पते के आधार पर चुनिंदा रूप से ईथरनेट फ्रेम भेजता है?",
+    "options_en": [
+      "Passive Hub",
+      "Repeater",
+      "Network Switch",
+      "RJ-45 Splitter"
+    ],
+    "options_hi": [
+      "पैसिव हब",
+      "रिपीटर",
+      "नेटवर्क स्विच (Switch)",
+      "स्प्लिटर"
+    ],
+    "correct_option": 2,
+    "explanation_en": "A Switch builds a CAM MAC-address table per port, isolating collision domains per port.",
+    "explanation_hi": "स्विच प्रत्येक पोर्ट से जुड़े डिवाइस का MAC पता सीखता है और केवल सही गंतव्य पोर्ट पर फ्रेम भेजता है।",
+    "shortcut_en": "A Switch builds a CAM MAC-address table per port, isolating collision domains per port.",
+    "shortcut_hi": "स्विच प्रत्येक पोर्ट से जुड़े डिवाइस का MAC पता सीखता है और केवल सही गंतव्य पोर्ट पर फ्रेम भेजता है।",
+    "formula_text": "Hub = L1 broadcast | Switch = L2 MAC table | Router = L3 IP",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Software Engineering",
+    "topic_name": "Cohesion & Coupling",
+    "difficulty": "easy",
+    "question_en": "In good modular software architecture, what is the ideal design goal regarding Coupling and Cohesion?",
+    "question_hi": "उत्कृष्ट मॉड्यूलर सॉफ्टवेयर आर्किटेक्चर में कपलिंग (Coupling) और कोहेशन (Cohesion) के संबंध में आदर्श लक्ष्य क्या होता है?",
+    "options_en": [
+      "High Coupling and Low Cohesion",
+      "Low Coupling (minimal inter-module dependency) and High Cohesion (focused single-purpose modules)",
+      "High Coupling and High Cohesion",
+      "Low Coupling and Low Cohesion"
+    ],
+    "options_hi": [
+      "उच्च कपलिंग, कम कोहेशन",
+      "कम कपलिंग (मॉड्यूलों के बीच न्यूनतम निर्भरता) और उच्च कोहेशन (एक स्पष्ट कार्य पर केंद्रित मॉड्यूल)",
+      "दोनों उच्च",
+      "दोनों कम"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Low coupling limits ripple effects when code changes; high cohesion keeps each module clean, testable, and reusable.",
+    "explanation_hi": "अच्छे सॉफ्टवेयर डिज़ाइन का मूल मंत्र \"लो कपलिंग व हाई कोहेशन\" है ताकि मॉड्यूल स्वतंत्र व केंद्रित रहें।",
+    "shortcut_en": "Low coupling limits ripple effects when code changes; high cohesion keeps each module clean, testable, and reusable.",
+    "shortcut_hi": "अच्छे सॉफ्टवेयर डिज़ाइन का मूल मंत्र \"लो कपलिंग व हाई कोहेशन\" है ताकि मॉड्यूल स्वतंत्र व केंद्रित रहें।",
+    "formula_text": "Best Software Design = Low Coupling + High Cohesion",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Data Mining & Warehousing",
+    "topic_name": "Data Mining Tasks",
+    "difficulty": "easy",
+    "question_en": "Market Basket Analysis (\"customers who buy bread and butter also frequently buy milk\") is a classic application of which Data Mining technique?",
+    "question_hi": "मार्केट बास्केट विश्लेषण (\"ब्रेड व मक्खन खरीदने वाले ग्राहक अक्सर दूध भी खरीदते हैं\") किस डेटा माइनिंग तकनीक का प्रमुख उदाहरण है?",
+    "options_en": [
+      "Linear Regression",
+      "Principal Component Analysis",
+      "K-Nearest Neighbors",
+      "Association Rule Mining (e.g., Apriori algorithm)"
+    ],
+    "options_hi": [
+      "लीनियर रिग्रेशन",
+      "PCA",
+      "KNN",
+      "एसोसिएशन रूल माइनिंग (जैसे Apriori एल्गोरिदम)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Association rule mining finds frequent itemsets and strong co-occurrence rules measured by Support and Confidence.",
+    "explanation_hi": "एसोसिएशन रूल माइनिंग वस्तुओं के साथ खरीदे जाने के सह-संबंध नियम (Support व Confidence) खोजती है।",
+    "shortcut_en": "Association rule mining finds frequent itemsets and strong co-occurrence rules measured by Support and Confidence.",
+    "shortcut_hi": "एसोसिएशन रूल माइनिंग वस्तुओं के साथ खरीदे जाने के सह-संबंध नियम (Support व Confidence) खोजती है।",
+    "formula_text": "Market Basket -> Association Rules (Support & Confidence)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Computer Networks",
+    "topic_name": "TCP Three-Way Handshake",
+    "difficulty": "moderate",
+    "question_en": "What is the exact sequence of control flags exchanged during a TCP Three-Way Handshake to establish a connection?",
+    "question_hi": "कनेक्शन स्थापित करने के लिए TCP थ्री-वे हैंडशेक के दौरान भेजे जाने वाले नियंत्रण ध्वजों (Control flags) का सटीक क्रम क्या है?",
+    "options_en": [
+      "Client: SYN -> Server: SYN + ACK -> Client: ACK",
+      "Client: ACK -> Server: SYN -> Client: FIN",
+      "Client: SYN -> Server: ACK -> Client: RST",
+      "Client: FIN -> Server: FIN + ACK -> Client: ACK"
+    ],
+    "options_hi": [
+      "क्लाइंट: SYN -> सर्वर: SYN + ACK -> क्लाइंट: ACK",
+      "ACK -> SYN -> FIN",
+      "SYN -> ACK -> RST",
+      "FIN -> FIN+ACK -> ACK"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Three-way handshake synchronizes initial sequence numbers bidirectionally before data transfer; connection teardown uses FIN/ACK.",
+    "explanation_hi": "थ्री-वे हैंडशेक क्रमशः SYN, SYN+ACK और ACK द्वारा अनुक्रम संख्याओं का समन्वय कर कनेक्शन शुरू करता है।",
+    "shortcut_en": "Three-way handshake synchronizes initial sequence numbers bidirectionally before data transfer; connection teardown uses FIN/ACK.",
+    "shortcut_hi": "थ्री-वे हैंडशेक क्रमशः SYN, SYN+ACK और ACK द्वारा अनुक्रम संख्याओं का समन्वय कर कनेक्शन शुरू करता है।",
+    "formula_text": "Connect: SYN -> SYN+ACK -> ACK | Close: FIN/ACK",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Computer Networks",
+    "topic_name": "Routing Protocols Distance vs Link State",
+    "difficulty": "moderate",
+    "question_en": "How do Distance Vector routing (RIP) and Link State routing (OSPF) differ in the topology knowledge they share?",
+    "question_hi": "डिस्टेंस वेक्टर रूटिंग (RIP) और लिंक स्टेट रूटिंग (OSPF) साझा की जाने वाली टोपोलॉजी जानकारी में किस प्रकार भिन्न हैं?",
+    "options_en": [
+      "OSPF uses Bellman-Ford while RIP uses Dijkstra",
+      "Distance Vector shares entire routing tables ONLY with direct neighbours (Bellman-Ford); Link State floods link costs to ALL routers in the area (Dijkstra)",
+      "RIP broadcasts full topology maps to every router worldwide",
+      "Link State suffers from Count-to-Infinity loops much worse than RIP"
+    ],
+    "options_hi": [
+      "OSPF बेलमैन-फोर्ड चलाता है",
+      "डिस्टेंस वेक्टर केवल पड़ोसियों से रूटिंग तालिका साझा करता है (बेलमैन-फोर्ड); लिंक स्टेट पूरे क्षेत्र में लिंक लागत भेजकर डायक्स्ट्रा चलाता है",
+      "RIP वैश्विक मानचित्र भेजता है",
+      "OSPF में काउंट-टू-इनफिनिटी होता है"
+    ],
+    "correct_option": 1,
+    "explanation_en": "RIP has max hop limit 15 and converges slowly; OSPF knows the full network graph and computes shortest paths locally via Dijkstra.",
+    "explanation_hi": "RIP (हॉप सीमा 15) बेलमैन-फोर्ड से पड़ोसियों से सीखता है, जबकि OSPF पूरे नेटवर्क का ग्राफ जानकर डायक्स्ट्रा से मार्ग निकालता है।",
+    "shortcut_en": "RIP has max hop limit 15 and converges slowly; OSPF knows the full network graph and computes shortest paths locally via Dijkstra.",
+    "shortcut_hi": "RIP (हॉप सीमा 15) बेलमैन-फोर्ड से पड़ोसियों से सीखता है, जबकि OSPF पूरे नेटवर्क का ग्राफ जानकर डायक्स्ट्रा से मार्ग निकालता है।",
+    "formula_text": "RIP = Distance Vector (Bellman-Ford) | OSPF = Link State (Dijkstra)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Computer Networks",
+    "topic_name": "IPv4 Private Address Ranges",
+    "difficulty": "moderate",
+    "question_en": "Which of the following IPv4 blocks are reserved specifically as Private (non-routable on public internet, RFC 1918) address ranges?",
+    "question_hi": "निम्नलिखित में से कौन-से IPv4 ब्लॉक विशेष रूप से निजी (RFC 1918, सार्वजनिक इंटरनेट पर गैर-रूटेबल) पतों के लिए आरक्षित हैं?",
+    "options_en": [
+      "11.0.0.0/8 and 172.32.0.0/16",
+      "127.0.0.0/8 and 8.8.8.0/24",
+      "192.169.0.0/16 and 169.254.0.0/16",
+      "10.0.0.0/8, 172.16.0.0/12, and 192.168.0.0/16"
+    ],
+    "options_hi": [
+      "11.0.0.0/8",
+      "8.8.8.0/24",
+      "192.169.0.0/16",
+      "10.0.0.0/8, 172.16.0.0/12 और 192.168.0.0/16"
+    ],
+    "correct_option": 3,
+    "explanation_en": "RFC 1918 defines 10.0.0.0-10.255.255.255, 172.16.0.0-172.31.255.255, and 192.168.0.0-192.168.255.255 as private; 127.0.0.0/8 is loopback.",
+    "explanation_hi": "RFC 1918 के निजी IPv4 ब्लॉक हैं: 10.0.0.0/8, 172.16.0.0-172.31.255.255, और 192.168.0.0/16।",
+    "shortcut_en": "RFC 1918 defines 10.0.0.0-10.255.255.255, 172.16.0.0-172.31.255.255, and 192.168.0.0-192.168.255.255 as private; 127.0.0.0/8 is loopback.",
+    "shortcut_hi": "RFC 1918 के निजी IPv4 ब्लॉक हैं: 10.0.0.0/8, 172.16.0.0-172.31.255.255, और 192.168.0.0/16।",
+    "formula_text": "Private IPv4 (RFC 1918): 10.x, 172.16-31.x, 192.168.x",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Software Engineering",
+    "topic_name": "Cyclomatic Complexity",
+    "difficulty": "moderate",
+    "question_en": "A function control-flow graph has E = 14 edges, N = 11 nodes, and P = 1 connected component. Compute McCabe Cyclomatic Complexity V(G).",
+    "question_hi": "एक फंक्शन के कंट्रोल-फ्लो ग्राफ में E = 14 कोरें, N = 11 नोड्स और P = 1 संबद्ध घटक है। मैककेब साइक्लोमैटिक जटिलता V(G) ज्ञात कीजिए।",
+    "options_en": [
+      "5",
+      "3",
+      "4",
+      "6"
+    ],
+    "options_hi": [
+      "5",
+      "3",
+      "4",
+      "6"
+    ],
+    "correct_option": 0,
+    "explanation_en": "V(G) = E - N + 2P = 14 - 11 + 2(1) = 5 linearly independent paths (also minimum basis-path tests needed).",
+    "explanation_hi": "V(G) = E - N + 2P = 14 - 11 + 2 = 5 स्वतंत्र पथ।",
+    "shortcut_en": "V(G) = E - N + 2P = 14 - 11 + 2(1) = 5 linearly independent paths (also minimum basis-path tests needed).",
+    "shortcut_hi": "V(G) = E - N + 2P = 14 - 11 + 2 = 5 स्वतंत्र पथ।",
+    "formula_text": "Cyclomatic V(G) = E - N + 2P",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Software Engineering",
+    "topic_name": "COCOMO Effort Estimation",
+    "difficulty": "moderate",
+    "question_en": "In Boehm Basic COCOMO model, what are the three software project modes ordered from lowest complexity/constraint to highest?",
+    "question_hi": "बोहम के बेसिक COCOMO मॉडल में सबसे कम जटिलता से सबसे अधिक जटिलता तक सॉफ्टवेयर परियोजना के तीन मोड कौन-से हैं?",
+    "options_en": [
+      "Embedded -> Organic -> Semi-Detached",
+      "Organic -> Semi-Detached -> Embedded",
+      "Waterfall -> Spiral -> Agile",
+      "Functional -> Modular -> Object-Oriented"
+    ],
+    "options_hi": [
+      "एम्बेडेड -> ऑर्गेनिक",
+      "ऑर्गेनिक -> सेमी-डिटैच्ड -> एम्बेडेड",
+      "वॉटरफॉल -> स्पाइरल",
+      "फंक्शनल -> मॉड्यूलर"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Organic = small experienced team familiar domain; Semi-Detached = mixed size/constraints; Embedded = tight real-time hardware/flight constraints.",
+    "explanation_hi": "ऑर्गेनिक छोटे परिचित प्रोजेक्ट हेतु, सेमी-डिटैच्ड मध्यम हेतु और एम्बेडेड कठोर हार्डवेयर/रियल-टाइम बाधाओं वाले प्रोजेक्ट हेतु है।",
+    "shortcut_en": "Organic = small experienced team familiar domain; Semi-Detached = mixed size/constraints; Embedded = tight real-time hardware/flight constra",
+    "shortcut_hi": "ऑर्गेनिक छोटे परिचित प्रोजेक्ट हेतु, सेमी-डिटैच्ड मध्यम हेतु और एम्बेडेड कठोर हार्डवेयर/रियल-टाइम बाधाओं वाले प्रोजेक्ट हेतु है।",
+    "formula_text": "COCOMO Modes: Organic < Semi-Detached < Embedded",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Software Engineering",
+    "topic_name": "Testing Levels Sequence",
+    "difficulty": "moderate",
+    "question_en": "Arrange the four classical levels of software testing from smallest scope to full real-environment acceptance:",
+    "question_hi": "सॉफ्टवेयर परीक्षण के चार क्लासिक स्तरों को सबसे छोटे दायरे से पूर्ण स्वीकृति के सही क्रम में व्यवस्थित कीजिए:",
+    "options_en": [
+      "System -> Unit -> Integration -> Acceptance",
+      "Integration -> Unit -> Acceptance -> System",
+      "Unit Testing -> Integration Testing -> System Testing -> Acceptance Testing",
+      "Acceptance -> System -> Integration -> Unit"
+    ],
+    "options_hi": [
+      "सिस्टम -> यूनिट",
+      "इंटीग्रेशन -> यूनिट",
+      "यूनिट टेस्टिंग -> इंटीग्रेशन टेस्टिंग -> सिस्टम टेस्टिंग -> एक्सेप्टेंस टेस्टिंग",
+      "एक्सेप्टेंस -> सिस्टम"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Developers verify isolated units first, then combined modules, then the entire integrated system, and finally client acceptance (Alpha/Beta/UAT).",
+    "explanation_hi": "परीक्षण क्रम: यूनिट (अकेला मॉड्यूल) -> इंटीग्रेशन (मॉड्यूल मेल) -> सिस्टम (संपूर्ण प्रणाली) -> एक्सेप्टेंस (उपयोगकर्ता स्वीकृति)।",
+    "shortcut_en": "Developers verify isolated units first, then combined modules, then the entire integrated system, and finally client acceptance (Alpha/Beta/",
+    "shortcut_hi": "परीक्षण क्रम: यूनिट (अकेला मॉड्यूल) -> इंटीग्रेशन (मॉड्यूल मेल) -> सिस्टम (संपूर्ण प्रणाली) -> एक्सेप्टेंस (उपयोगकर्ता स्वीकृति)।",
+    "formula_text": "Unit -> Integration -> System -> Acceptance (UAT)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Software Engineering",
+    "topic_name": "Alpha vs Beta Testing",
+    "difficulty": "moderate",
+    "question_en": "How does Alpha Testing differ from Beta Testing during Acceptance Testing?",
+    "question_hi": "एक्सेप्टेंस टेस्टिंग के दौरान अल्फा टेस्टिंग, बीटा टेस्टिंग से किस प्रकार भिन्न होती है?",
+    "options_en": [
+      "Beta happens before Unit testing; Alpha happens after release",
+      "Alpha involves zero human testers",
+      "Beta can only be performed by internal company developers",
+      "Alpha testing is performed in a controlled developer-site environment before external release; Beta testing is performed by real end-users in their own uncontrolled environments"
+    ],
+    "options_hi": [
+      "बीटा पहले होता है",
+      "अल्फा स्वचालित है",
+      "बीटा केवल डेवलपर करते हैं",
+      "अल्फा परीक्षण डेवलपर के नियंत्रित वातावरण में होता है; बीटा परीक्षण वास्तविक उपयोगकर्ताओं द्वारा उनके स्वयं के वातावरण में किया जाता है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Alpha catches major bugs in-house under observation; Beta gathers real-world feedback across diverse user hardware/workflows.",
+    "explanation_hi": "अल्फा टेस्टिंग कंपनी परिसर के भीतर और बीटा टेस्टिंग वास्तविक ग्राहकों के वास्तविक उपकरणों पर की जाती है।",
+    "shortcut_en": "Alpha catches major bugs in-house under observation; Beta gathers real-world feedback across diverse user hardware/workflows.",
+    "shortcut_hi": "अल्फा टेस्टिंग कंपनी परिसर के भीतर और बीटा टेस्टिंग वास्तविक ग्राहकों के वास्तविक उपकरणों पर की जाती है।",
+    "formula_text": "Alpha = In-house controlled | Beta = Real users in the wild",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Software Engineering",
+    "topic_name": "Regression Testing",
+    "difficulty": "moderate",
+    "question_en": "What is the purpose of Regression Testing whenever a bug fix or new feature is merged into an existing codebase?",
+    "question_hi": "मौजूदा कोडबेस में बग फिक्स या नया फीचर जोड़ने के बाद रिग्रेशन टेस्टिंग (Regression Testing) का उद्देश्य क्या होता है?",
+    "options_en": [
+      "To measure initial requirement feasibility before coding",
+      "To verify that existing previously working functionality has NOT been broken by recent changes",
+      "To test software under 10x hardware failure",
+      "To check spelling in user manuals"
+    ],
+    "options_hi": [
+      "कोडिंग से पहले जांच",
+      "यह सुनिश्चित करना कि नए बदलावों से पहले से ठीक काम करने वाली पुरानी सुविधाएं खराब (Break) तो नहीं हुई हैं",
+      "हार्डवेयर विफलता जांच",
+      "मैनुअल वर्तनी जांच"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Automated CI regression suites prevent unintended side effects across modules.",
+    "explanation_hi": "नया कोड जोड़ने पर पुराने फीचर्स सुरक्षित रहें, यह जांचने के लिए रिग्रेशन टेस्टिंग चलाई जाती है।",
+    "shortcut_en": "Automated CI regression suites prevent unintended side effects across modules.",
+    "shortcut_hi": "नया कोड जोड़ने पर पुराने फीचर्स सुरक्षित रहें, यह जांचने के लिए रिग्रेशन टेस्टिंग चलाई जाती है।",
+    "formula_text": "Regression Testing = Ensure old features still work after edits",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Cloud Computing",
+    "topic_name": "Vertical vs Horizontal Scaling",
+    "difficulty": "moderate",
+    "question_en": "Contrast Vertical Scaling (Scale-Up) vs Horizontal Scaling (Scale-Out) in Cloud Architecture:",
+    "question_hi": "क्लाउड आर्किटेक्चर में वर्टिकल स्केलिंग (Scale-Up) बनाम हॉरिजॉन्टल स्केलिंग (Scale-Out) की तुलना कीजिए:",
+    "options_en": [
+      "Vertical adds more CPU/RAM to a single server (has hardware ceiling); Horizontal adds more server nodes behind a load balancer (elastic high availability)",
+      "Vertical adds multiple servers; Horizontal upgrades one CPU",
+      "Horizontal has zero load-balancing needs and hits hardware limits fast",
+      "Both require shutting down cloud services for days"
+    ],
+    "options_hi": [
+      "वर्टिकल एक ही सर्वर में अधिक CPU/RAM जोड़ता है; हॉरिजॉन्टल लोड बैलेंसर के पीछे अधिक सर्वर नोड जोड़ता है",
+      "वर्टिकल सर्वर जोड़ता है",
+      "हॉरिजॉन्टल एक CPU बढ़ाता है",
+      "दोनों बंद करके होते हैं"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Horizontal scaling with stateless app tiers provides fault tolerance and virtually unlimited cloud elasticity.",
+    "explanation_hi": "वर्टिकल एक ही मशीन को बड़ा बनाता है जबकि हॉरिजॉन्टल कई मशीनें जोड़कर फॉल्ट टॉलरेंस और असीमित क्षमता देता है।",
+    "shortcut_en": "Horizontal scaling with stateless app tiers provides fault tolerance and virtually unlimited cloud elasticity.",
+    "shortcut_hi": "वर्टिकल एक ही मशीन को बड़ा बनाता है जबकि हॉरिजॉन्टल कई मशीनें जोड़कर फॉल्ट टॉलरेंस और असीमित क्षमता देता है।",
+    "formula_text": "Vertical = Bigger box | Horizontal = More boxes",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Cloud Computing",
+    "topic_name": "CAP Theorem Tradeoff",
+    "difficulty": "moderate",
+    "question_en": "According to Eric Brewer CAP Theorem for distributed cloud data stores, during a network Partition (P), what fundamental tradeoff must a distributed system choose between?",
+    "question_hi": "वितरित क्लाउड डेटा स्टोर के लिए एरिक ब्रूअर के CAP प्रमेय के अनुसार, नेटवर्क विभाजन (Partition - P) होने पर सिस्टम को किन दो गुणों के बीच चयन करना पड़ता है?",
+    "options_en": [
+      "Compression OR Authentication",
+      "Concurrency OR Atomicity",
+      "Cost OR Latency",
+      "Consistency (C) OR Availability (A)"
+    ],
+    "options_hi": [
+      "कम्प्रेशन या ऑथेंटिकेशन",
+      "कन्करेंसी या एटॉमिकिटी",
+      "लागत या विलंबता",
+      "संगति (Consistency - C) या उपलब्धता (Availability - A)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Since network partitions (P) are unavoidable in real distributed networks, systems choose CP (reject/block stale reads, like ZooKeeper/Spanner) or AP (serve available possibly stale data, like Dynamo/Cassandra).",
+    "explanation_hi": "नेटवर्क विभाजन (P) की स्थिति में वितरित सिस्टम को या तो सख्त संगति (CP) चुननी होती है या निरंतर उपलब्धता (AP)।",
+    "shortcut_en": "Since network partitions (P) are unavoidable in real distributed networks, systems choose CP (reject/block stale reads, like ZooKeeper/Spann",
+    "shortcut_hi": "नेटवर्क विभाजन (P) की स्थिति में वितरित सिस्टम को या तो सख्त संगति (CP) चुननी होती है या निरंतर उपलब्धता (AP)।",
+    "formula_text": "CAP during Partition (P): Choose CP or AP",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Cloud Computing",
+    "topic_name": "Load Balancer & Health Checks",
+    "difficulty": "moderate",
+    "question_en": "How does an Application Load Balancer handle a backend instance whose health check starts failing?",
+    "question_hi": "जब किसी बैकएंड इंस्टेंस का हेल्थ चेक विफल होने लगता है, तो एप्लिकेशन लोड बैलेंसर क्या करता है?",
+    "options_en": [
+      "It deletes all user databases immediately",
+      "It doubles traffic to the failing instance to warm it up",
+      "It stops routing new requests to the unhealthy instance until health probes pass again, shifting traffic to healthy nodes",
+      "It permanently turns off HTTPS across all nodes"
+    ],
+    "options_hi": [
+      "डेटाबेस हटाता है",
+      "दोगुना ट्रैफिक भेजता है",
+      "यह हेल्थ जांच पुनः पास होने तक अस्वस्थ इंस्टेंस को ट्रैफिक भेजना बंद कर देता है और स्वस्थ नोड्स पर ट्रैफिक मोड़ देता है",
+      "HTTPS बंद करता है"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Automated health probes plus load balancing prevent single-node crashes from causing user downtime.",
+    "explanation_hi": "हेल्थ चेक विफल होने पर लोड बैलेंसर तुरंत उस नोड को पूल से अलग कर देता है ताकि उपयोगकर्ताओं को त्रुटि न दिखे।",
+    "shortcut_en": "Automated health probes plus load balancing prevent single-node crashes from causing user downtime.",
+    "shortcut_hi": "हेल्थ चेक विफल होने पर लोड बैलेंसर तुरंत उस नोड को पूल से अलग कर देता है ताकि उपयोगकर्ताओं को त्रुटि न दिखे।",
+    "formula_text": "Unhealthy target -> Drained from Load Balancer rotation",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Cloud Computing",
+    "topic_name": "Object Storage vs Block Storage",
+    "difficulty": "moderate",
+    "question_en": "How does Cloud Object Storage (e.g., AWS S3) differ from Cloud Block Storage (e.g., AWS EBS)?",
+    "question_hi": "क्लाउड ऑब्जेक्ट स्टोरेज (जैसे AWS S3) क्लाउड ब्लॉक स्टोरेज (जैसे AWS EBS) से किस प्रकार भिन्न है?",
+    "options_en": [
+      "Object storage accesses immutable files + metadata via HTTP REST APIs for vast unstructured media; Block storage provides low-latency fixed-size raw volumes mounted as OS disks",
+      "Block storage uses HTTP URLs instead of OS filesystems",
+      "Object storage can boot a Linux OS kernel directly as root disk",
+      "Object storage is limited to 10 MB per bucket"
+    ],
+    "options_hi": [
+      "ऑब्जेक्ट स्टोरेज HTTP API द्वारा असंरचित फाइलें रखता है; ब्लॉक स्टोरेज OS डिस्क की तरह माउंट होने वाले कम-विलंब वॉल्यूम देता है",
+      "ब्लॉक स्टोरेज HTTP URL लेता है",
+      "ऑब्जेक्ट रूट डिस्क बूट करता है",
+      "10 MB सीमा"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Databases needing high-IOPS random disk updates use Block Storage; backups, PDFs, and web media use durable Object Storage.",
+    "explanation_hi": "OS व डेटाबेस डिस्क के लिए ब्लॉक स्टोरेज और इमेज, PDF, बैकअप के लिए ऑब्जेक्ट स्टोरेज (S3) श्रेष्ठ होता है।",
+    "shortcut_en": "Databases needing high-IOPS random disk updates use Block Storage; backups, PDFs, and web media use durable Object Storage.",
+    "shortcut_hi": "OS व डेटाबेस डिस्क के लिए ब्लॉक स्टोरेज और इमेज, PDF, बैकअप के लिए ऑब्जेक्ट स्टोरेज (S3) श्रेष्ठ होता है।",
+    "formula_text": "Object (S3) = HTTP/media/scalable | Block (EBS) = Mounted VM disks/DBs",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Data Mining & Warehousing",
+    "topic_name": "Star vs Snowflake Schema",
+    "difficulty": "moderate",
+    "question_en": "How does a Star Schema differ from a Snowflake Schema in a Data Warehouse?",
+    "question_hi": "डेटा वेयरहाउस में स्टार स्कीमा (Star Schema) स्नोफ्लेक स्कीमा (Snowflake Schema) से किस प्रकार भिन्न होता है?",
+    "options_en": [
+      "Star Schema has zero fact tables",
+      "Star Schema keeps dimension tables denormalized (fewer joins, faster OLAP queries); Snowflake Schema normalizes dimension tables into sub-dimensions (less redundancy, more joins)",
+      "Snowflake Schema eliminates all foreign keys completely",
+      "Star Schema requires more joins than Snowflake Schema"
+    ],
+    "options_hi": [
+      "स्टार में फैक्ट टेबल नहीं होती",
+      "स्टार स्कीमा में डाइमेंशन तालिकाएं डीनॉर्मलाइज्ड रहती हैं (कम जॉइन, तेज क्वेरी); स्नोफ्लेक में वे उप-तालिकाओं में नॉर्मलाइज्ड होती हैं",
+      "स्नोफ्लेक में फॉरेन की नहीं",
+      "स्टार में अधिक जॉइन"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Both center around one Fact Table storing quantitative metrics and foreign keys to Dimension Tables.",
+    "explanation_hi": "स्टार स्कीमा में तेज क्वेरी के लिए कम जॉइन होते हैं, जबकि स्नोफ्लेक स्टोरेज बचाने हेतु डाइमेंशन को नॉर्मलाइज करता है।",
+    "shortcut_en": "Both center around one Fact Table storing quantitative metrics and foreign keys to Dimension Tables.",
+    "shortcut_hi": "स्टार स्कीमा में तेज क्वेरी के लिए कम जॉइन होते हैं, जबकि स्नोफ्लेक स्टोरेज बचाने हेतु डाइमेंशन को नॉर्मलाइज करता है।",
+    "formula_text": "Star = Denormalized dimensions (fast) | Snowflake = Normalized dims",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Data Mining & Warehousing",
+    "topic_name": "Apriori Support & Confidence",
+    "difficulty": "moderate",
+    "question_en": "Out of 200 supermarket transactions, 80 contain {Milk}, 60 contain {Bread}, and 40 contain BOTH {Milk, Bread}. Calculate the Support and Confidence of the association rule {Milk} -> {Bread}.",
+    "question_hi": "200 सुपरमार्केट लेनदेन में से 80 में {Milk}, 60 में {Bread}, और 40 में दोनों {Milk, Bread} हैं। एसोसिएशन नियम {Milk} -> {Bread} का सपोर्ट (Support) और कॉन्फिडेंस (Confidence) ज्ञात कीजिए।",
+    "options_en": [
+      "Support = 40%, Confidence = 66.7%",
+      "Support = 20%, Confidence = 50%",
+      "Support = 20%, Confidence = 66.7%",
+      "Support = 30%, Confidence = 50%"
+    ],
+    "options_hi": [
+      "सपोर्ट 40%, कॉन्फिडेंस 66.7%",
+      "सपोर्ट = 20%, कॉन्फिडेंस = 50%",
+      "सपोर्ट 20%, कॉन्फिडेंस 66.7%",
+      "सपोर्ट 30%, कॉन्फिडेंस 50%"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Support(Milk, Bread) = 40 / 200 = 0.20 = 20%. Confidence(Milk -> Bread) = P(Bread | Milk) = 40 / 80 = 0.50 = 50%.",
+    "explanation_hi": "सपोर्ट = 40/200 = 20%। कॉन्फिडेंस(Milk -> Bread) = 40/80 = 50%।",
+    "shortcut_en": "Support(Milk, Bread) = 40 / 200 = 0.20 = 20%. Confidence(Milk -> Bread) = P(Bread | Milk) = 40 / 80 = 0.50 = 50%.",
+    "shortcut_hi": "सपोर्ट = 40/200 = 20%। कॉन्फिडेंस(Milk -> Bread) = 40/80 = 50%।",
+    "formula_text": "Supp(A,B)=count(A,B)/N | Conf(A->B)=count(A,B)/count(A)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Data Mining & Warehousing",
+    "topic_name": "K-Means Objective",
+    "difficulty": "moderate",
+    "question_en": "What iterative steps form the K-Means clustering algorithm?",
+    "question_hi": "K-मीन्स क्लस्टरिंग एल्गोरिदम में कौन-से पुनरावृत्ति चरण शामिल होते हैं?",
+    "options_en": [
+      "Build a decision tree using maximum entropy split",
+      "Assign labels using gradient descent on cross-entropy",
+      "Sort all distances globally in O(1)",
+      "Initialize K centroids -> Assign each point to nearest centroid -> Update each centroid to the mean of its assigned points until convergence"
+    ],
+    "options_hi": [
+      "एंट्रॉपी से निर्णय वृक्ष बनाना",
+      "क्रॉस-एंट्रॉपी ग्रेडिएंट डिसेंट",
+      "O(1) सॉर्टिंग",
+      "K सेंट्रॉइड चुनें -> प्रत्येक बिंदु को निकटतम सेंट्रॉइड से जोड़ें -> जुड़े बिंदुओं के माध्य से सेंट्रॉइड अपडेट करें"
+    ],
+    "correct_option": 3,
+    "explanation_en": "K-Means minimizes Within-Cluster Sum of Squares (WCSS) iteratively; K must be chosen beforehand and it is sensitive to outliers.",
+    "explanation_hi": "K-मीन्स प्रत्येक बिंदु को निकटतम केंद्रक में रखकर और फिर माध्य निकालकर क्लस्टरों के भीतर विचरण कम करता है।",
+    "shortcut_en": "K-Means minimizes Within-Cluster Sum of Squares (WCSS) iteratively; K must be chosen beforehand and it is sensitive to outliers.",
+    "shortcut_hi": "K-मीन्स प्रत्येक बिंदु को निकटतम केंद्रक में रखकर और फिर माध्य निकालकर क्लस्टरों के भीतर विचरण कम करता है।",
+    "formula_text": "K-Means: Assign to nearest centroid -> Recompute cluster mean",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Data Mining & Warehousing",
+    "topic_name": "Overfitting vs Underfitting",
+    "difficulty": "moderate",
+    "question_en": "A Machine Learning model achieves 99.5% accuracy on Training data but only 62% accuracy on unseen Validation/Test data. What phenomenon is this, and how is it mitigated?",
+    "question_hi": "एक मशीन लर्निंग मॉडल प्रशिक्षण डेटा पर 99.5% सटीकता लेकिन अनदेखे परीक्षण डेटा पर केवल 62% सटीकता देता है। यह क्या कहलाता है और इसे कैसे कम किया जाता है?",
+    "options_en": [
+      "Overfitting (high variance); mitigated by regularization (L1/L2), dropout, cross-validation, pruning, or more training data",
+      "Underfitting (high bias); mitigated by making the model smaller",
+      "Data Leakage; mitigated by removing test set evaluation",
+      "Gradient Vanishing; solved by lowering training data size"
+    ],
+    "options_hi": [
+      "ओवरफिटिंग (उच्च प्रसरण); रेगुलराइज़ेशन (L1/L2), ड्रॉपआउट, क्रॉस-वैलिडेशन या अधिक डेटा द्वारा कम किया जाता है",
+      "अंडरफिटिंग (छोटा मॉडल)",
+      "डेटा लीकेज",
+      "वैनिशिंग ग्रेडिएंट"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Overfitting memorizes training noise rather than generalizing underlying patterns.",
+    "explanation_hi": "ओवरफिटिंग में मॉडल प्रशिक्षण डेटा के शोर को भी रट लेता है जिससे नए डेटा पर प्रदर्शन गिर जाता है।",
+    "shortcut_en": "Overfitting memorizes training noise rather than generalizing underlying patterns.",
+    "shortcut_hi": "ओवरफिटिंग में मॉडल प्रशिक्षण डेटा के शोर को भी रट लेता है जिससे नए डेटा पर प्रदर्शन गिर जाता है।",
+    "formula_text": "High train + Low test = Overfitting (High Variance)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Artificial Intelligence",
+    "topic_name": "BFS vs DFS vs A* Search",
+    "difficulty": "moderate",
+    "question_en": "In heuristic AI search, how does A* Search compute the priority evaluation function f(n) for node n?",
+    "question_hi": "ह्यूरिस्टिक AI खोज में A* सर्च किसी नोड n के लिए प्राथमिकता मूल्यांकन फलन f(n) की गणना कैसे करता है?",
+    "options_en": [
+      "f(n) = h(n) alone (Greedy Best-First)",
+      "f(n) = g(n) - h(n)",
+      "f(n) = g(n) + h(n), where g(n) is actual path cost from start and h(n) is estimated heuristic cost to goal",
+      "f(n) = g(n) * h(n)"
+    ],
+    "options_hi": [
+      "केवल h(n)",
+      "g(n) - h(n)",
+      "f(n) = g(n) + h(n), जहाँ g(n) प्रारंभ से वास्तविक लागत व h(n) लक्ष्य तक अनुमानित ह्यूरिस्टिक लागत है",
+      "g(n) * h(n)"
+    ],
+    "correct_option": 2,
+    "explanation_en": "When heuristic h(n) is admissible (never overestimates true remaining cost h*(n)), A* is guaranteed optimal and complete.",
+    "explanation_hi": "यदि ह्यूरिस्टिक h(n) ग्राह्य (Admissible — वास्तविक लागत से अधिक अनुमान न लगाए) हो, तो A* सदैव इष्टतम पथ खोजता है।",
+    "shortcut_en": "When heuristic h(n) is admissible (never overestimates true remaining cost h*(n)), A* is guaranteed optimal and complete.",
+    "shortcut_hi": "यदि ह्यूरिस्टिक h(n) ग्राह्य (Admissible — वास्तविक लागत से अधिक अनुमान न लगाए) हो, तो A* सदैव इष्टतम पथ खोजता है।",
+    "formula_text": "A*: f(n) = g(n) + h(n) | Admissible: h(n) <= h*(n)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Artificial Intelligence",
+    "topic_name": "Alpha-Beta Pruning",
+    "difficulty": "moderate",
+    "question_en": "In adversarial game-playing AI (like Chess), what does Alpha-Beta Pruning accomplish relative to standard Minimax search?",
+    "question_hi": "प्रतिद्वंद्वी गेम-प्लेइंग AI (जैसे शतरंज) में मानक मिनिमैक्स खोज की तुलना में अल्फा-बीटा प्रूनिंग (Alpha-Beta Pruning) क्या करती है?",
+    "options_en": [
+      "Approximates random moves by discarding optimal subtrees",
+      "Prunes branches that cannot influence the final decision, returning the EXACT SAME optimal Minimax move much faster",
+      "Changes the game outcome arbitrarily",
+      "Doubles the branching factor b"
+    ],
+    "options_hi": [
+      "यादृच्छिक चाल चुनती है",
+      "उन शाखाओं को काट देती है जो अंतिम निर्णय को प्रभावित नहीं कर सकतीं, जिससे बिल्कुल वही इष्टतम मिनिमैक्स चाल बहुत तेजी से मिलती है",
+      "परिणाम बदलती है",
+      "ब्रांचिंग बढ़ाती है"
+    ],
+    "correct_option": 1,
+    "explanation_en": "With optimal move ordering, alpha-beta cuts effective branching factor from O(b^d) down toward O(b^(d/2)) without losing optimality.",
+    "explanation_hi": "अल्फा-बीटा प्रूनिंग अनावश्यक शाखाओं की छंटाई कर बिना गुणवत्ता खोए खोज की गहराई लगभग दोगुनी कर देती है।",
+    "shortcut_en": "With optimal move ordering, alpha-beta cuts effective branching factor from O(b^d) down toward O(b^(d/2)) without losing optimality.",
+    "shortcut_hi": "अल्फा-बीटा प्रूनिंग अनावश्यक शाखाओं की छंटाई कर बिना गुणवत्ता खोए खोज की गहराई लगभग दोगुनी कर देती है।",
+    "formula_text": "Alpha-Beta = Same exact Minimax result, far fewer nodes",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Artificial Intelligence",
+    "topic_name": "Confusion Matrix Metrics",
+    "difficulty": "moderate",
+    "question_en": "In binary classification with TP = 40, FP = 10, FN = 20, TN = 30, compute Precision.",
+    "question_hi": "द्विआधारी वर्गीकरण में TP = 40, FP = 10, FN = 20, TN = 30 होने पर प्रिसिजन (Precision) ज्ञात कीजिए।",
+    "options_en": [
+      "0.67 (66.7%)",
+      "0.70 (70%)",
+      "0.80 (80%)",
+      "0.75 (75%)"
+    ],
+    "options_hi": [
+      "0.67 (66.7%)",
+      "0.70 (70%)",
+      "0.80 (80%)",
+      "0.75 (75%)"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Precision = TP / (TP + FP) = 40 / (40 + 10) = 40 / 50 = 0.80 (80%). (Recall = TP / (TP + FN) = 40/60 = 66.7%).",
+    "explanation_hi": "प्रिसिजन = TP / (TP + FP) = 40 / 50 = 0.80 (80%)।",
+    "shortcut_en": "Precision = TP / (TP + FP) = 40 / (40 + 10) = 40 / 50 = 0.80 (80%). (Recall = TP / (TP + FN) = 40/60 = 66.7%).",
+    "shortcut_hi": "प्रिसिजन = TP / (TP + FP) = 40 / 50 = 0.80 (80%)।",
+    "formula_text": "Precision = TP/(TP+FP) | Recall = TP/(TP+FN)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Artificial Intelligence",
+    "topic_name": "Activation Functions in Neural Nets",
+    "difficulty": "moderate",
+    "question_en": "Why do modern deep neural networks predominantly use ReLU (max(0, x)) in hidden layers rather than Sigmoid?",
+    "question_hi": "आधुनिक डीप न्यूरल नेटवर्क हिडन लेयर्स में सिग्मॉइड के बजाय मुख्यतः ReLU (max(0, x)) का उपयोग क्यों करते हैं?",
+    "options_en": [
+      "ReLU avoids gradient saturation (vanishing gradient) for positive inputs and is computationally very fast",
+      "ReLU always outputs probabilities summing to 1 across classes",
+      "Sigmoid is non-differentiable everywhere",
+      "ReLU works only without backpropagation"
+    ],
+    "options_hi": [
+      "ReLU धनात्मक इनपुट पर वैनिशिंग ग्रेडिएंट समस्या से बचाता है और गणना में अत्यंत तीव्र है",
+      "ReLU प्रायिकता योग 1 देता है",
+      "सिग्मॉइड अवकलनीय नहीं है",
+      "बिना बैकप्रोपेगेशन चलता है"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Sigmoid derivative maxes at 0.25 causing exponential gradient decay across deep layers; ReLU has gradient 1 for x > 0.",
+    "explanation_hi": "सिग्मॉइड का अवकलज <= 0.25 होने से गहरी परतों में ग्रेडिएंट लुप्त हो जाता है, जबकि ReLU में x > 0 पर ढलान 1 रहता है।",
+    "shortcut_en": "Sigmoid derivative maxes at 0.25 causing exponential gradient decay across deep layers; ReLU has gradient 1 for x > 0.",
+    "shortcut_hi": "सिग्मॉइड का अवकलज <= 0.25 होने से गहरी परतों में ग्रेडिएंट लुप्त हो जाता है, जबकि ReLU में x > 0 पर ढलान 1 रहता है।",
+    "formula_text": "ReLU: f(x)=max(0,x) prevents vanishing gradients",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Computer Networks",
+    "topic_name": "NAT & Subnet Mask",
+    "difficulty": "moderate",
+    "question_en": "Why was Network Address Translation (NAT) widely deployed in home and enterprise IPv4 routers?",
+    "question_hi": "घरेलू और एंटरप्राइज IPv4 राउटरों में नेटवर्क एड्रेस ट्रांसलेशन (NAT) का व्यापक उपयोग क्यों किया गया?",
+    "options_en": [
+      "To replace TCP with ICMP packets",
+      "To increase Ethernet cable physical bandwidth 10x",
+      "To eliminate DNS lookups completely",
+      "To map many internal private IPv4 devices onto one or few public IPv4 addresses, conserving global IPv4 address space"
+    ],
+    "options_hi": [
+      "TCP बदलने हेतु",
+      "बैंडविड्थ 10x करने हेतु",
+      "DNS हटाने हेतु",
+      "अनेक आंतरिक निजी IPv4 उपकरणों को एक या कुछ सार्वजनिक IP पतों पर मैप करके IPv4 पतों की कमी से बचने हेतु"
+    ],
+    "correct_option": 3,
+    "explanation_en": "NAPT/PAT tracks (private IP, port) tuples mapped to (public IP, translated port) in a translation table.",
+    "explanation_hi": "NAT कई निजी लोकल पतों को एक ही सार्वजनिक IP पर साझा करके सीमित IPv4 पतों की बचत करता है।",
+    "shortcut_en": "NAPT/PAT tracks (private IP, port) tuples mapped to (public IP, translated port) in a translation table.",
+    "shortcut_hi": "NAT कई निजी लोकल पतों को एक ही सार्वजनिक IP पर साझा करके सीमित IPv4 पतों की बचत करता है।",
+    "formula_text": "NAT maps Private IPs <-> Public IPv4",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Computer Networks",
+    "topic_name": "Symmetric vs Asymmetric Crypto",
+    "difficulty": "moderate",
+    "question_en": "In TLS/HTTPS handshake key exchange, why do browsers use Asymmetric cryptography first and then switch to Symmetric cryptography (e.g., AES-GCM) for bulk data?",
+    "question_hi": "TLS/HTTPS हैंडशेक में ब्राउज़र पहले असममित (Asymmetric) क्रिप्टोग्राफी और फिर मुख्य डेटा के लिए सममित (Symmetric) क्रिप्टोग्राफी (जैसे AES) क्यों अपनाते हैं?",
+    "options_en": [
+      "Symmetric crypto is insecure even with 256-bit keys",
+      "Asymmetric RSA can encrypt 10 Gbps video faster than AES hardware",
+      "Asymmetric crypto solves key distribution over insecure networks, while symmetric AES encrypts bulk streams orders of magnitude faster",
+      "Symmetric crypto requires no shared secret key"
+    ],
+    "options_hi": [
+      "सममित असुरक्षित है",
+      "RSA तेज है",
+      "असममित क्रिप्टोग्राफी असुरक्षित नेटवर्क पर सुरक्षित कुंजी विनिमय करती है, और सममित AES भारी डेटा को अत्यंत तीव्रता से एन्क्रिप्ट करता है",
+      "सममित में कुंजी नहीं"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Hybrid cryptography combines RSA/ECDHE key agreement with ultra-fast AES-GCM/ChaCha20 bulk encryption.",
+    "explanation_hi": "हाइब्रिड क्रिप्टोग्राफी दोनों के गुण मिलाती है: असुरक्षित चैनल पर सुरक्षित कुंजी साझाकरण (ECDHE/RSA) + तीव्र डेटा एन्क्रिप्शन (AES)।",
+    "shortcut_en": "Hybrid cryptography combines RSA/ECDHE key agreement with ultra-fast AES-GCM/ChaCha20 bulk encryption.",
+    "shortcut_hi": "हाइब्रिड क्रिप्टोग्राफी दोनों के गुण मिलाती है: असुरक्षित चैनल पर सुरक्षित कुंजी साझाकरण (ECDHE/RSA) + तीव्र डेटा एन्क्रिप्शन (AES)।",
+    "formula_text": "Hybrid TLS = Asymmetric key exchange + Symmetric AES bulk data",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Software Engineering",
+    "topic_name": "Black-Box Boundary Value Analysis",
+    "difficulty": "moderate",
+    "question_en": "An input age field accepts valid integers from 18 to 60 inclusive. Using standard 5-point Boundary Value Analysis (min-, min, nominal, max, max+), which test value set is generated?",
+    "question_hi": "एक आयु इनपुट क्षेत्र 18 से 60 (दोनों सम्मिलित) तक पूर्णांक स्वीकार करता है। मानक 5-बिंदु बाउंड्री वैल्यू एनालिसिस (BVA) द्वारा कौन-सा परीक्षण सेट बनेगा?",
+    "options_en": [
+      "{17, 18, 39, 60, 61}",
+      "{18, 19, 40, 59, 60}",
+      "{0, 18, 60, 100}",
+      "{17, 61} only"
+    ],
+    "options_hi": [
+      "{17, 18, 39, 60, 61}",
+      "{18, 19, 40, 59, 60}",
+      "{0, 18, 60, 100}",
+      "केवल {17, 61}"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Standard BVA tests just below/at min (17, 18), a nominal interior value (e.g. 39), and at/just above max (60, 61) where off-by-one bugs cluster.",
+    "explanation_hi": "BVA सीमा के ठीक बाहर और भीतर के मान (17, 18, मध्य मान 39, 60, 61) जांचता है जहाँ अधिकांश सीमा-संबंधी बग मिलते हैं।",
+    "shortcut_en": "Standard BVA tests just below/at min (17, 18), a nominal interior value (e.g. 39), and at/just above max (60, 61) where off-by-one bugs clus",
+    "shortcut_hi": "BVA सीमा के ठीक बाहर और भीतर के मान (17, 18, मध्य मान 39, 60, 61) जांचता है जहाँ अधिकांश सीमा-संबंधी बग मिलते हैं।",
+    "formula_text": "BVA = {min-1, min, nominal, max, max+1}",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Data Mining & Warehousing",
+    "topic_name": "Decision Tree Entropy & Split",
+    "difficulty": "moderate",
+    "question_en": "What metric does ID3/C4.5 Decision Tree learning maximize when choosing the best attribute to split a dataset at each node?",
+    "question_hi": "प्रत्येक नोड पर डेटासेट को विभाजित करने हेतु सर्वश्रेष्ठ गुण चुनते समय ID3/C4.5 डिसीजन ट्री किस माप को अधिकतम करता है?",
+    "options_en": [
+      "Euclidean Distance",
+      "Mean Squared Residual without splitting",
+      "Cosine Similarity",
+      "Information Gain (reduction in Shannon Entropy)"
+    ],
+    "options_hi": [
+      "यूक्लिडियन दूरी",
+      "माध्य वर्ग अवशेष",
+      "कोसाइन समानता",
+      "इंफॉर्मेशन गेन (शैनन एंट्रॉपी में कमी)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Information Gain = Entropy(Parent) - Weighted Sum of Entropy(Children); CART alternatively minimizes Gini Impurity.",
+    "explanation_hi": "ID3 सबसे अधिक इंफॉर्मेशन गेन (अर्थात एंट्रॉपी में सर्वाधिक गिरावट) देने वाले गुण से विभाजन करता है (CART गिनी अशुद्धि देखता है)।",
+    "shortcut_en": "Information Gain = Entropy(Parent) - Weighted Sum of Entropy(Children); CART alternatively minimizes Gini Impurity.",
+    "shortcut_hi": "ID3 सबसे अधिक इंफॉर्मेशन गेन (अर्थात एंट्रॉपी में सर्वाधिक गिरावट) देने वाले गुण से विभाजन करता है (CART गिनी अशुद्धि देखता है)।",
+    "formula_text": "ID3/C4.5 = Max Information Gain | CART = Min Gini Impurity",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Artificial Intelligence",
+    "topic_name": "Backpropagation & Chain Rule",
+    "difficulty": "moderate",
+    "question_en": "Which mathematical calculus rule enables Backpropagation to propagate loss gradients backward layer-by-layer to update neural network weights?",
+    "question_hi": "कौन-सा गणितीय कलन नियम बैकप्रोपेगेशन को त्रुटि ग्रेडिएंट को परत-दर-परत पीछे भेजकर न्यूरल नेटवर्क भार अपडेट करने में सक्षम बनाता है?",
+    "options_en": [
+      "Bayes Inversion Theorem",
+      "Chain Rule of Differentiation",
+      "L Hopital Limit Rule",
+      "Simpsons Integration Rule"
+    ],
+    "options_hi": [
+      "बेज़ प्रमेय",
+      "अवकलन का श्रृंखला नियम (Chain Rule)",
+      "एल-हॉस्पिटल नियम",
+      "सिम्पसन नियम"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Computing dL/dw via intermediate activations dL/dy * dy/dz * dz/dw directly applies the multivariable Chain Rule.",
+    "explanation_hi": "बैकप्रोपेगेशन हानि फलन के अवकलज की परत-दर-परत गणना अवकलन के चेन रूल द्वारा करता है।",
+    "shortcut_en": "Computing dL/dw via intermediate activations dL/dy * dy/dz * dz/dw directly applies the multivariable Chain Rule.",
+    "shortcut_hi": "बैकप्रोपेगेशन हानि फलन के अवकलज की परत-दर-परत गणना अवकलन के चेन रूल द्वारा करता है।",
+    "formula_text": "Backpropagation = Gradient Descent + Chain Rule",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Computer Networks",
+    "topic_name": "CIDR Subnet Mask Host Calculation",
+    "difficulty": "hard",
+    "question_en": "A company is assigned the IPv4 block 192.168.10.0/24 and needs to divide it into 4 equal-sized subnets. What will be the new subnet prefix mask and the exact number of usable hosts per subnet?",
+    "question_hi": "एक कंपनी को 192.168.10.0/24 IPv4 ब्लॉक दिया गया है और इसे 4 समान आकार के सबनेट में बांटना है। नया सबनेट मास्क प्रीफिक्स और प्रति सबनेट उपयोग योग्य होस्ट की संख्या क्या होगी?",
+    "options_en": [
+      "/25 (255.255.255.128), 126 usable hosts",
+      "/26 (255.255.255.192), 64 usable hosts",
+      "/26 (255.255.255.192), with 62 usable hosts per subnet",
+      "/28 (255.255.255.240), 14 usable hosts"
+    ],
+    "options_hi": [
+      "/25, 126 होस्ट",
+      "/26, 64 होस्ट",
+      "/26 (255.255.255.192), प्रति सबनेट 62 उपयोग योग्य होस्ट",
+      "/28, 14 होस्ट"
+    ],
+    "correct_option": 2,
+    "explanation_en": "4 subnets require borrowing 2 bits (2^2 = 4) => prefix becomes 24 + 2 = /26 (mask .192). Remaining host bits = 32 - 26 = 6 => 2^6 - 2 = 62 usable hosts.",
+    "explanation_hi": "4 सबनेट के लिए 2 बिट उधार लेने पर प्रीफिक्स /26 (255.255.255.192) हो जाता है। शेष 6 होस्ट बिट्स से 2^6 - 2 = 62 उपयोगी होस्ट मिलते हैं।",
+    "shortcut_en": "4 subnets require borrowing 2 bits (2^2 = 4) => prefix becomes 24 + 2 = /26 (mask .192). Remaining host bits = 32 - 26 = 6 => 2^6 - 2 = 62 u",
+    "shortcut_hi": "4 सबनेट के लिए 2 बिट उधार लेने पर प्रीफिक्स /26 (255.255.255.192) हो जाता है। शेष 6 होस्ट बिट्स से 2^6 - 2 = 62 उपयोगी होस्ट मिलते हैं।",
+    "formula_text": "Borrow k bits for 2^k subnets; usable = 2^h - 2",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Computer Networks",
+    "topic_name": "CRC Error Detection Division",
+    "difficulty": "hard",
+    "question_en": "A 4-bit generator polynomial G(x) = x^3 + x + 1 (binary 1011) is used for Cyclic Redundancy Check (CRC). How many zero bits are appended to the dataword before modulo-2 division, and what is the CRC checksum for dataword 1101?",
+    "question_hi": "CRC त्रुटि जांच में जनरेटर बहुपद x^3 + x + 1 (द्विआधारी 1011) प्रयुक्त है। डेटावर्ड 1101 में मॉड्यूलो-2 विभाजन से पहले कितने शून्य जोड़े जाएंगे और CRC शेषफल (Checksum) क्या होगा?",
+    "options_en": [
+      "3 zero bits appended; CRC remainder = 001",
+      "4 zero bits appended; CRC remainder = 101",
+      "3 zero bits appended; CRC remainder = 110",
+      "2 zero bits appended; CRC remainder = 01"
+    ],
+    "options_hi": [
+      "3 शून्य बिट्स जोड़े जाएंगे; CRC शेषफल = 001",
+      "4 शून्य; शेष 101",
+      "3 शून्य; शेष 110",
+      "2 शून्य; शेष 01"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Degree of G(x) is 3, so append 3 zeroes -> 1101000. Modulo-2 (XOR) divide 1101000 by 1011: 1101^1011=0110 -> bring 0 (1100)^1011=0111 -> bring 0 (1110)^1011=0101 -> bring 0 (1010)^1011 = 001!",
+    "explanation_hi": "बहुपद की घात 3 होने से 3 शून्य (1101000) जोड़ते हैं। 1011 से XOR विभाजन करने पर शेषफल 001 प्राप्त होता है।",
+    "shortcut_en": "Degree of G(x) is 3, so append 3 zeroes -> 1101000. Modulo-2 (XOR) divide 1101000 by 1011: 1101^1011=0110 -> bring 0 (1100)^1011=0111 -> bri",
+    "shortcut_hi": "बहुपद की घात 3 होने से 3 शून्य (1101000) जोड़ते हैं। 1011 से XOR विभाजन करने पर शेषफल 001 प्राप्त होता है।",
+    "formula_text": "CRC appends degree(G) zeroes and XOR divides",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Software Engineering",
+    "topic_name": "Function Point Analysis Complexity",
+    "difficulty": "hard",
+    "question_en": "In Function Point Analysis (FPA), an application has Unadjusted Function Points UFP = 120 and sum of the 14 Value Adjustment Factors sum(Fi) = 45. Using VAF = 0.65 + 0.01 * sum(Fi), compute the Adjusted Function Points (FP).",
+    "question_hi": "फंक्शन पॉइंट विश्लेषण (FPA) में यदि अनएडजस्टेड फंक्शन पॉइंट UFP = 120 और 14 कारकों का योग sum(Fi) = 45 है, तो VAF = 0.65 + 0.01 * sum(Fi) से समायोजित FP ज्ञात कीजिए।",
+    "options_en": [
+      "120",
+      "165",
+      "108",
+      "132"
+    ],
+    "options_hi": [
+      "120",
+      "165",
+      "108",
+      "132"
+    ],
+    "correct_option": 3,
+    "explanation_en": "VAF = 0.65 + 0.01 * 45 = 0.65 + 0.45 = 1.10. Adjusted FP = UFP * VAF = 120 * 1.10 = 132.",
+    "explanation_hi": "VAF = 0.65 + 0.45 = 1.10। समायोजित FP = 120 * 1.10 = 132।",
+    "shortcut_en": "VAF = 0.65 + 0.01 * 45 = 0.65 + 0.45 = 1.10. Adjusted FP = UFP * VAF = 120 * 1.10 = 132.",
+    "shortcut_hi": "VAF = 0.65 + 0.45 = 1.10। समायोजित FP = 120 * 1.10 = 132।",
+    "formula_text": "FP = UFP * (0.65 + 0.01 * sum(Fi))",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Cloud Computing",
+    "topic_name": "Availability & SLA Nines Calculation",
+    "difficulty": "hard",
+    "question_en": "A cloud service commits to a 99.9% (\"Three Nines\") monthly uptime SLA over a 30-day month (43,200 minutes). What is the maximum permissible downtime before SLA breach?",
+    "question_hi": "एक क्लाउड सेवा 30-दिन के महीने (43,200 मिनट) में 99.9% (\"थ्री नाइन्स\") अपटाइम SLA की गारंटी देती है। SLA उल्लंघन से पहले अधिकतम अनुमत डाउनटाइम कितना है?",
+    "options_en": [
+      "43.2 minutes",
+      "4.32 minutes",
+      "432 minutes",
+      "1.44 minutes"
+    ],
+    "options_hi": [
+      "43.2 मिनट",
+      "4.32 मिनट",
+      "432 मिनट",
+      "1.44 मिनट"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Downtime fraction = 1 - 0.999 = 0.001 (0.1%). Max downtime = 0.001 * 43,200 = 43.2 minutes per 30-day month.",
+    "explanation_hi": "डाउनटाइम = 0.1% of 43,200 मिनट = 0.001 * 43,200 = 43.2 मिनट प्रति माह।",
+    "shortcut_en": "Downtime fraction = 1 - 0.999 = 0.001 (0.1%). Max downtime = 0.001 * 43,200 = 43.2 minutes per 30-day month.",
+    "shortcut_hi": "डाउनटाइम = 0.1% of 43,200 मिनट = 0.001 * 43,200 = 43.2 मिनट प्रति माह।",
+    "formula_text": "Downtime = (1 - Availability) * Total Minutes",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Cloud Computing",
+    "topic_name": "Parallel Redundancy Availability",
+    "difficulty": "hard",
+    "question_en": "Two independent stateless web servers run in parallel behind a load balancer, each with individual availability 0.90 (90%). What is the combined system availability if the service stays up as long as AT LEAST ONE server is running?",
+    "question_hi": "एक लोड बैलेंसर के पीछे दो स्वतंत्र वेब सर्वर समानांतर चलते हैं, जिनमें से प्रत्येक की उपलब्धता 0.90 (90%) है। यदि कम से कम एक सर्वर चालू रहने पर सेवा उपलब्ध रहती है, तो संयुक्त सिस्टम उपलब्धता क्या होगी?",
+    "options_en": [
+      "0.81 (81%)",
+      "0.99 (99%)",
+      "0.90 (90%)",
+      "0.95 (95%)"
+    ],
+    "options_hi": [
+      "0.81 (81%)",
+      "0.99 (99%)",
+      "0.90 (90%)",
+      "0.95 (95%)"
+    ],
+    "correct_option": 1,
+    "explanation_en": "System fails only if BOTH fail: P(fail) = (1 - 0.9)*(1 - 0.9) = 0.1 * 0.1 = 0.01. Thus Availability = 1 - 0.01 = 0.99 (99%).",
+    "explanation_hi": "दोनों के एक साथ विफल होने की प्रायिकता = 0.1 * 0.1 = 0.01। अतः उपलब्धता = 1 - 0.01 = 0.99 (99%)।",
+    "shortcut_en": "System fails only if BOTH fail: P(fail) = (1 - 0.9)*(1 - 0.9) = 0.1 * 0.1 = 0.01. Thus Availability = 1 - 0.01 = 0.99 (99%).",
+    "shortcut_hi": "दोनों के एक साथ विफल होने की प्रायिकता = 0.1 * 0.1 = 0.01। अतः उपलब्धता = 1 - 0.01 = 0.99 (99%)।",
+    "formula_text": "Parallel Availability = 1 - prod(1 - A_i)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Data Mining & Warehousing",
+    "topic_name": "F1-Score Calculation",
+    "difficulty": "hard",
+    "question_en": "A classifier achieves Precision P = 0.60 and Recall R = 0.40 on an imbalanced fraud dataset. Calculate its F1-Score.",
+    "question_hi": "एक असंतुलित फ्रॉड डेटासेट पर एक क्लासिफायर प्रिसिजन P = 0.60 और रिकॉल R = 0.40 प्राप्त करता है। इसका F1-स्कोर ज्ञात कीजिए।",
+    "options_en": [
+      "0.50",
+      "0.24",
+      "0.48",
+      "0.60"
+    ],
+    "options_hi": [
+      "0.50",
+      "0.24",
+      "0.48",
+      "0.60"
+    ],
+    "correct_option": 2,
+    "explanation_en": "F1-Score is the harmonic mean of Precision and Recall: F1 = 2 * P * R / (P + R) = 2 * 0.60 * 0.40 / (0.60 + 0.40) = 0.48.",
+    "explanation_hi": "F1-स्कोर प्रिसिजन व रिकॉल का हरात्मक माध्य है: 2 * 0.60 * 0.40 / (0.60 + 0.40) = 0.48।",
+    "shortcut_en": "F1-Score is the harmonic mean of Precision and Recall: F1 = 2 * P * R / (P + R) = 2 * 0.60 * 0.40 / (0.60 + 0.40) = 0.48.",
+    "shortcut_hi": "F1-स्कोर प्रिसिजन व रिकॉल का हरात्मक माध्य है: 2 * 0.60 * 0.40 / (0.60 + 0.40) = 0.48।",
+    "formula_text": "F1 = 2PR / (P + R)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Data Mining & Warehousing",
+    "topic_name": "Entropy Numerical Binary Split",
+    "difficulty": "hard",
+    "question_en": "A dataset node has 8 positive examples and 8 negative examples (balanced 50/50 binary split). Compute its Shannon Entropy H(S) in bits.",
+    "question_hi": "एक डेटासेट नोड में 8 धनात्मक और 8 ऋणात्मक उदाहरण (संतुलित 50/50 विभाजन) हैं। बिट्स में इसकी शैनन एंट्रॉपी H(S) ज्ञात कीजिए।",
+    "options_en": [
+      "0.0 bits",
+      "0.5 bits",
+      "2.0 bits",
+      "1.0 bit"
+    ],
+    "options_hi": [
+      "0.0 बिट्स",
+      "0.5 बिट्स",
+      "2.0 बिट्स",
+      "1.0 बिट"
+    ],
+    "correct_option": 3,
+    "explanation_en": "H(S) = -0.5 log2(0.5) - 0.5 log2(0.5) = -0.5(-1) - 0.5(-1) = 1.0 bit (maximum binary uncertainty).",
+    "explanation_hi": "संतुलित 50/50 द्विआधारी समुच्चय के लिए एंट्रॉपी = -0.5*(-1) - 0.5*(-1) = 1.0 बिट (अधिकतम अनिश्चितता)।",
+    "shortcut_en": "H(S) = -0.5 log2(0.5) - 0.5 log2(0.5) = -0.5(-1) - 0.5(-1) = 1.0 bit (maximum binary uncertainty).",
+    "shortcut_hi": "संतुलित 50/50 द्विआधारी समुच्चय के लिए एंट्रॉपी = -0.5*(-1) - 0.5*(-1) = 1.0 बिट (अधिकतम अनिश्चितता)।",
+    "formula_text": "H = -sum(p_i log2 p_i)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Artificial Intelligence",
+    "topic_name": "Bayes Posterior Spam Filter",
+    "difficulty": "hard",
+    "question_en": "In a Naive Bayes spam filter: 20% of emails are Spam. The word \"lottery\" appears in 50% of Spam emails and 5% of Non-Spam (Ham) emails. If an incoming email contains \"lottery\", what is the posterior probability P(Spam | lottery)?",
+    "question_hi": "एक नाइव बेज़ स्पैम फ़िल्टर में: 20% ईमेल स्पैम हैं। \"lottery\" शब्द 50% स्पैम ईमेल में और 5% सामान्य ईमेल में आता है। यदि किसी ईमेल में \"lottery\" है, तो इसके स्पैम होने की प्रायिकता क्या होगी?",
+    "options_en": [
+      "50.0%",
+      "10/14 (~71.4%)",
+      "20.0%",
+      "90.0%"
+    ],
+    "options_hi": [
+      "50.0%",
+      "10/14 (~71.4%)",
+      "20.0%",
+      "90.0%"
+    ],
+    "correct_option": 1,
+    "explanation_en": "P(Spam & L) = 0.20 * 0.50 = 0.10. P(Ham & L) = 0.80 * 0.05 = 0.04. Total P(L) = 0.14. Posterior = 0.10 / 0.14 = 10/14 ~ 71.4%.",
+    "explanation_hi": "P(Spam, L) = 0.10 और P(Ham, L) = 0.04 => कुल 0.14। पश्च प्रायिकता = 0.10 / 0.14 = 10/14 (~71.4%)।",
+    "shortcut_en": "P(Spam & L) = 0.20 * 0.50 = 0.10. P(Ham & L) = 0.80 * 0.05 = 0.04. Total P(L) = 0.14. Posterior = 0.10 / 0.14 = 10/14 ~ 71.4%.",
+    "shortcut_hi": "P(Spam, L) = 0.10 और P(Ham, L) = 0.04 => कुल 0.14। पश्च प्रायिकता = 0.10 / 0.14 = 10/14 (~71.4%)।",
+    "formula_text": "Bayes: P(S|L) = P(L|S)P(S) / [P(L|S)P(S) + P(L|H)P(H)]",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Artificial Intelligence",
+    "topic_name": "First-Order Predicate Negation",
+    "difficulty": "hard",
+    "question_en": "In Predicate Logic, what is the logical equivalent of NOT (forall x P(x)) using De Morgan law for quantifiers?",
+    "question_hi": "विधेय तर्क (Predicate Logic) में परिमाणक के लिए डी मॉर्गन नियम से NOT (forall x P(x)) किसके तार्किक समतुल्य होता है?",
+    "options_en": [
+      "exists x (NOT P(x))",
+      "forall x (NOT P(x))",
+      "NOT (exists x P(x))",
+      "exists x P(x)"
+    ],
+    "options_hi": [
+      "exists x (NOT P(x))",
+      "forall x (NOT P(x))",
+      "NOT (exists x P(x))",
+      "exists x P(x)"
+    ],
+    "correct_option": 0,
+    "explanation_en": "\"Not every x satisfies P\" is equivalent to \"There exists at least one x that does NOT satisfy P\".",
+    "explanation_hi": "\"सभी x के लिए P सत्य नहीं है\" का तार्किक अर्थ है \"कम से कम एक ऐसा x मौजूद है जिसके लिए P असत्य है\"।",
+    "shortcut_en": "\"Not every x satisfies P\" is equivalent to \"There exists at least one x that does NOT satisfy P\".",
+    "shortcut_hi": "\"सभी x के लिए P सत्य नहीं है\" का तार्किक अर्थ है \"कम से कम एक ऐसा x मौजूद है जिसके लिए P असत्य है\"।",
+    "formula_text": "~(forall x P(x)) <=> exists x (~P(x))",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Computer Networks",
+    "topic_name": "TCP Flow Control Window & BDP",
+    "difficulty": "hard",
+    "question_en": "A network path has bandwidth 10 Mbps and Round-Trip Time (RTT) = 80 ms. Calculate the Bandwidth-Delay Product (BDP) in kilobytes (KB, using 1 KB = 1,000 bytes) required as the minimum TCP window size to saturate the link.",
+    "question_hi": "एक नेटवर्क पथ की बैंडविड्थ 10 Mbps और राउंड-ट्रिप समय (RTT) = 80 ms है। लिंक को पूर्णतः उपयोग करने के लिए न्यूनतम आवश्यक TCP विंडो आकार (BDP, 1 KB = 1,000 बाइट मानकर) ज्ञात कीजिए।",
+    "options_en": [
+      "800 KB",
+      "10 KB",
+      "100 KB",
+      "50 KB"
+    ],
+    "options_hi": [
+      "800 KB",
+      "10 KB",
+      "100 KB",
+      "50 KB"
+    ],
+    "correct_option": 2,
+    "explanation_en": "BDP = Bandwidth * RTT = 10e6 bits/s * 0.080 s = 800,000 bits = 100,000 bytes = 100 KB.",
+    "explanation_hi": "BDP = 10 Mbps * 0.080 s = 800,000 बिट्स = 100,000 बाइट्स = 100 KB।",
+    "shortcut_en": "BDP = Bandwidth * RTT = 10e6 bits/s * 0.080 s = 800,000 bits = 100,000 bytes = 100 KB.",
+    "shortcut_hi": "BDP = 10 Mbps * 0.080 s = 800,000 बिट्स = 100,000 बाइट्स = 100 KB।",
+    "formula_text": "BDP (bytes) = Bandwidth(bps) * RTT(s) / 8",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  }
+]

@@ -1,0 +1,1652 @@
+[
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Java Programming",
+    "topic_name": "JVM & Bytecode",
+    "difficulty": "easy",
+    "question_en": "Which component of the Java platform translates compiled .class bytecode into native machine instructions at runtime?",
+    "question_hi": "जावा प्लेटफॉर्म का कौन-सा घटक रनटाइम पर संकलित .class बाइटकोड को मूल मशीन निर्देशों में अनुवादित करता है?",
+    "options_en": [
+      "Java Source Compiler (javac)",
+      "Javadoc Generator",
+      "Java Virtual Machine (JVM)",
+      "JAR Archiver"
+    ],
+    "options_hi": [
+      "जावा स्रोत संकलक (javac)",
+      "जावाडॉक जनरेटर",
+      "जावा वर्चुअल मशीन (JVM)",
+      "JAR आर्काइवर"
+    ],
+    "correct_option": 2,
+    "explanation_en": "javac compiles .java into platform-independent bytecode (.class), and the JVM (with JIT compiler) executes it on host hardware.",
+    "explanation_hi": "javac .java को बाइटकोड (.class) में बदलता है और JVM उसे होस्ट हार्डवेयर पर निष्पादित करता है।",
+    "shortcut_en": "javac compiles .java into platform-independent bytecode (.class), and the JVM (with JIT compiler) executes it on host hardware.",
+    "shortcut_hi": "javac .java को बाइटकोड (.class) में बदलता है और JVM उसे होस्ट हार्डवेयर पर निष्पादित करता है।",
+    "formula_text": "Write Once, Run Anywhere = Bytecode + JVM",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Java Programming",
+    "topic_name": "Java Keywords",
+    "difficulty": "easy",
+    "question_en": "Which Java keyword prevents a class from being subclassed (inherited) and also prevents a method from being overridden?",
+    "question_hi": "कौन-सा जावा कीवर्ड किसी क्लास के इनहेरिट होने (सबक्लास बनाने) और किसी विधि के ओवरराइड होने दोनों को रोकता है?",
+    "options_en": [
+      "static",
+      "abstract",
+      "volatile",
+      "final"
+    ],
+    "options_hi": [
+      "static",
+      "abstract",
+      "volatile",
+      "final"
+    ],
+    "correct_option": 3,
+    "explanation_en": "In Java, final on a variable makes it constant, final on a method forbids overriding, and final on a class forbids inheritance.",
+    "explanation_hi": "जावा में final कीवर्ड क्लास को इनहेरिट होने से और विधि को ओवरराइड होने से रोकता है।",
+    "shortcut_en": "In Java, final on a variable makes it constant, final on a method forbids overriding, and final on a class forbids inheritance.",
+    "shortcut_hi": "जावा में final कीवर्ड क्लास को इनहेरिट होने से और विधि को ओवरराइड होने से रोकता है।",
+    "formula_text": "final class = no subclass | final method = no override",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Java Programming",
+    "topic_name": "String Immutability",
+    "difficulty": "easy",
+    "question_en": "In Java, why are objects of java.lang.String immutable whereas StringBuilder objects are mutable?",
+    "question_hi": "जावा में java.lang.String के ऑब्जेक्ट अपरिवर्तनीय (Immutable) क्यों होते हैं जबकि StringBuilder परिवर्तनीय होता है?",
+    "options_en": [
+      "StringBuilder cannot concatenate text",
+      "String allows safe String Constant Pool sharing, thread safety, and hashcode caching; StringBuilder mutates an internal char/byte buffer in-place",
+      "String variables cannot hold more than 255 characters",
+      "String objects are stored directly on the CPU stack"
+    ],
+    "options_hi": [
+      "StringBuilder टेक्स्ट नहीं जोड़ सकता",
+      "String सुरक्षित पूल साझाकरण, थ्रेड सुरक्षा व हैशकोड कैशिंग देता है; StringBuilder इन-प्लेस बफर बदलता है",
+      "String केवल 255 वर्ण रखता है",
+      "String स्टैक पर रहता है"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Immutability lets Java share literals in the String Pool and safely cache hashCodes for HashMap keys.",
+    "explanation_hi": "अपरिवर्तनीयता से जावा स्ट्रिंग पूल में लिटरल्स साझा कर पाता है और String सुरक्षा व हैशिंग तेज रहती है।",
+    "shortcut_en": "Immutability lets Java share literals in the String Pool and safely cache hashCodes for HashMap keys.",
+    "shortcut_hi": "अपरिवर्तनीयता से जावा स्ट्रिंग पूल में लिटरल्स साझा कर पाता है और String सुरक्षा व हैशिंग तेज रहती है।",
+    "formula_text": "String = Immutable | StringBuilder = Mutable (non-sync) | StringBuffer = Mutable (sync)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Java Programming",
+    "topic_name": "Exception Handling",
+    "difficulty": "easy",
+    "question_en": "Which Java block in try-catch-finally ALWAYS executes (barring JVM crash / System.exit), whether an exception is thrown or not?",
+    "question_hi": "जावा में try-catch-finally के भीतर कौन-सा ब्लॉक अपवाद (Exception) आने या न आने पर भी सदैव निष्पादित होता है?",
+    "options_en": [
+      "finally block",
+      "catch block",
+      "throw block",
+      "throws clause"
+    ],
+    "options_hi": [
+      "finally ब्लॉक",
+      "catch ब्लॉक",
+      "throw ब्लॉक",
+      "throws क्लॉज़"
+    ],
+    "correct_option": 0,
+    "explanation_en": "The finally block is designed for guaranteed resource cleanup (closing streams, DB connections).",
+    "explanation_hi": "finally ब्लॉक फाइल स्ट्रीम या डेटाबेस कनेक्शन बंद करने जैसे अनिवार्य क्लीनअप हेतु सदैव चलता है।",
+    "shortcut_en": "The finally block is designed for guaranteed resource cleanup (closing streams, DB connections).",
+    "shortcut_hi": "finally ब्लॉक फाइल स्ट्रीम या डेटाबेस कनेक्शन बंद करने जैसे अनिवार्य क्लीनअप हेतु सदैव चलता है।",
+    "formula_text": "try -> catch (if thrown) -> finally (always)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Java Programming",
+    "topic_name": "Interfaces vs Classes",
+    "difficulty": "easy",
+    "question_en": "How does a Java class achieve multiple inheritance of type (inheriting method contracts from multiple parents)?",
+    "question_hi": "एक जावा क्लास कई स्रोतों से विधि अनुबंधों का बहु-वंशानुक्रम (Multiple Inheritance of type) कैसे प्राप्त करती है?",
+    "options_en": [
+      "By extending multiple concrete classes separated by commas",
+      "Using pointer casting inside constructors",
+      "By declaring all fields public",
+      "By implementing multiple interfaces using the implements keyword"
+    ],
+    "options_hi": [
+      "कई क्लास को extends करके",
+      "पॉइंटर कास्टिंग द्वारा",
+      "सभी फ़ील्ड public करके",
+      "implements कीवर्ड द्वारा एक साथ कई इंटरफेस लागू करके"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Java forbids extending multiple classes (avoiding Diamond ambiguity on state), yet allows class X implements I1, I2, I3.",
+    "explanation_hi": "जावा एक से अधिक क्लास extends करने की अनुमति नहीं देता, किंतु एक क्लास कई interfaces को implements कर सकती है।",
+    "shortcut_en": "Java forbids extending multiple classes (avoiding Diamond ambiguity on state), yet allows class X implements I1, I2, I3.",
+    "shortcut_hi": "जावा एक से अधिक क्लास extends करने की अनुमति नहीं देता, किंतु एक क्लास कई interfaces को implements कर सकती है।",
+    "formula_text": "extends 1 class | implements many interfaces",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Java Programming",
+    "topic_name": "Default Constructors",
+    "difficulty": "easy",
+    "question_en": "When does the Java compiler automatically supply a default no-argument constructor for a class?",
+    "question_hi": "जावा कंपाइलर किसी क्लास के लिए स्वतः डिफ़ॉल्ट नो-आर्ग्युमेंट कंस्ट्रक्टर कब प्रदान करता है?",
+    "options_en": [
+      "Always, even when parameterized constructors exist",
+      "Only when the programmer defines NO explicit constructors in that class",
+      "Only when the class is marked abstract",
+      "Only inside the main() method"
+    ],
+    "options_hi": [
+      "सदैव, चाहे अन्य कंस्ट्रक्टर हों",
+      "केवल तब जब प्रोग्रामर उस क्लास में कोई भी स्पष्ट कंस्ट्रक्टर परिभाषित न करे",
+      "केवल abstract क्लास में",
+      "केवल main() में"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Defining any parameterized constructor suppresses automatic default constructor generation unless explicitly written.",
+    "explanation_hi": "यदि आप कोई पैरामीटरीकृत कंस्ट्रक्टर लिख देते हैं, तो कंपाइलर स्वतः डिफ़ॉल्ट कंस्ट्रक्टर नहीं बनाता।",
+    "shortcut_en": "Defining any parameterized constructor suppresses automatic default constructor generation unless explicitly written.",
+    "shortcut_hi": "यदि आप कोई पैरामीटरीकृत कंस्ट्रक्टर लिख देते हैं, तो कंपाइलर स्वतः डिफ़ॉल्ट कंस्ट्रक्टर नहीं बनाता।",
+    "formula_text": "Auto no-arg constructor generated ONLY if 0 constructors written",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Web Technologies",
+    "topic_name": "HTML5 Semantic Tags",
+    "difficulty": "easy",
+    "question_en": "Which HTML5 semantic element specifically wraps the primary navigation links of a webpage?",
+    "question_hi": "कौन-सा HTML5 सिमेंटिक एलिमेंट विशेष रूप से वेबपेज के मुख्य नेविगेशन लिंक को समूहित करता है?",
+    "options_en": [
+      "<aside>",
+      "<article>",
+      "<nav>",
+      "<figure>"
+    ],
+    "options_hi": [
+      "<aside>",
+      "<article>",
+      "<nav>",
+      "<figure>"
+    ],
+    "correct_option": 2,
+    "explanation_en": "HTML5 introduced semantic elements (<header>, <nav>, <main>, <article>, <section>, <footer>) improving accessibility and SEO.",
+    "explanation_hi": "HTML5 में <nav> मुख्य नेविगेशन लिंक के लिए मानक सिमेंटिक टैग है जो एक्सेसिबिलिटी व SEO बेहतर बनाता है।",
+    "shortcut_en": "HTML5 introduced semantic elements (<header>, <nav>, <main>, <article>, <section>, <footer>) improving accessibility and SEO.",
+    "shortcut_hi": "HTML5 में <nav> मुख्य नेविगेशन लिंक के लिए मानक सिमेंटिक टैग है जो एक्सेसिबिलिटी व SEO बेहतर बनाता है।",
+    "formula_text": "<nav> = navigation links | <main> = dominant page content",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Web Technologies",
+    "topic_name": "CSS Box Model",
+    "difficulty": "easy",
+    "question_en": "In the standard CSS Box Model, order the four layers from the INNERMOST content outward:",
+    "question_hi": "मानक CSS बॉक्स मॉडल में चारों परतों को सबसे भीतर से बाहर के सही क्रम में व्यवस्थित कीजिए:",
+    "options_en": [
+      "Content -> Padding -> Border -> Margin",
+      "Content -> Margin -> Border -> Padding",
+      "Margin -> Border -> Padding -> Content",
+      "Content -> Border -> Padding -> Margin"
+    ],
+    "options_hi": [
+      "Content -> Padding -> Border -> Margin",
+      "Content -> Margin -> Border -> Padding",
+      "Margin -> Border -> Padding -> Content",
+      "Content -> Border -> Padding -> Margin"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Padding cushions content inside the border; Margin creates outer spacing outside the border.",
+    "explanation_hi": "पैडिंग बॉर्डर के अंदर रिक्त स्थान बनाती है और मार्जिन बॉर्डर के बाहर दूरी रखता है।",
+    "shortcut_en": "Padding cushions content inside the border; Margin creates outer spacing outside the border.",
+    "shortcut_hi": "पैडिंग बॉर्डर के अंदर रिक्त स्थान बनाती है और मार्जिन बॉर्डर के बाहर दूरी रखता है।",
+    "formula_text": "Inner-to-Outer: Content -> Padding -> Border -> Margin",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Web Technologies",
+    "topic_name": "HTTP Status Codes",
+    "difficulty": "easy",
+    "question_en": "What does the HTTP status code 404 indicate when returned by a web server?",
+    "question_hi": "वेब सर्वर द्वारा लौटाया गया HTTP स्टेटस कोड 404 क्या दर्शाता है?",
+    "options_en": [
+      "OK (Request succeeded)",
+      "Unauthorized (Authentication required)",
+      "Not Found (the requested resource does not exist on the server)",
+      "Internal Server Error"
+    ],
+    "options_hi": [
+      "OK (सफल अनुरोध)",
+      "अनधिकृत (401)",
+      "नॉट फाउंड (अनुरोधित संसाधन सर्वर पर उपलब्ध नहीं है)",
+      "आंतरिक सर्वर त्रुटि (500)"
+    ],
+    "correct_option": 2,
+    "explanation_en": "200=OK, 201=Created, 301=Moved Permanently, 401=Unauthorized, 403=Forbidden, 404=Not Found, 500=Internal Server Error.",
+    "explanation_hi": "HTTP 404 का अर्थ है कि मांगा गया संसाधन सर्वर पर नहीं मिला।",
+    "shortcut_en": "200=OK, 201=Created, 301=Moved Permanently, 401=Unauthorized, 403=Forbidden, 404=Not Found, 500=Internal Server Error.",
+    "shortcut_hi": "HTTP 404 का अर्थ है कि मांगा गया संसाधन सर्वर पर नहीं मिला।",
+    "formula_text": "2xx Success | 3xx Redirect | 4xx Client Error (404 Not Found) | 5xx Server",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Web Technologies",
+    "topic_name": "JavaScript Variable Scope",
+    "difficulty": "easy",
+    "question_en": "In modern ES6+ JavaScript, how do let and const differ from var regarding scoping?",
+    "question_hi": "आधुनिक ES6+ जावास्क्रिप्ट में स्कोप के मामले में let और const, var से किस प्रकार भिन्न हैं?",
+    "options_en": [
+      "var is block-scoped while let is global",
+      "const variables are hoisted with undefined values usable before declaration",
+      "let and const are block-scoped ({...}), whereas var is function-scoped (or global)",
+      "let cannot be reassigned inside the same block"
+    ],
+    "options_hi": [
+      "var ब्लॉक-स्कोप्ड है",
+      "const पहले प्रयोग हो सकता है",
+      "let और const ब्लॉक-स्कोप्ड ({...}) होते हैं, जबकि var फंक्शन-स्कोप्ड होता है",
+      "let को पुनः मान नहीं दे सकते"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Block scoping prevents accidental loop-counter leakage across if/for blocks.",
+    "explanation_hi": "ब्लॉक-स्कोपिंग के कारण let/const लूप या if ब्लॉक के बाहर लीक नहीं होते।",
+    "shortcut_en": "Block scoping prevents accidental loop-counter leakage across if/for blocks.",
+    "shortcut_hi": "ब्लॉक-स्कोपिंग के कारण let/const लूप या if ब्लॉक के बाहर लीक नहीं होते।",
+    "formula_text": "var = function-scoped | let & const = block-scoped",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Web Technologies",
+    "topic_name": "DOM Manipulation",
+    "difficulty": "easy",
+    "question_en": "Which JavaScript DOM method selects the FIRST HTML element matching a CSS selector such as \".card-title\"?",
+    "question_hi": "कौन-सी जावास्क्रिप्ट DOM विधि \".card-title\" जैसे CSS सिलेक्टर से मेल खाने वाले पहले HTML एलिमेंट को चुनती है?",
+    "options_en": [
+      "document.querySelector(\".card-title\")",
+      "document.getElementById(\".card-title\")",
+      "document.querySelectorAll(\".card-title\")",
+      "document.getElementsByTagName(\".card-title\")"
+    ],
+    "options_hi": [
+      "document.querySelector(\".card-title\")",
+      "getElementById",
+      "querySelectorAll",
+      "getElementsByTagName"
+    ],
+    "correct_option": 0,
+    "explanation_en": "querySelector returns the first matching Element node (or null); querySelectorAll returns a static NodeList of all matches.",
+    "explanation_hi": "querySelector पहला मेल खाने वाला तत्व लौटाता है जबकि querySelectorAll सभी मिलानों की NodeList लौटाता है।",
+    "shortcut_en": "querySelector returns the first matching Element node (or null); querySelectorAll returns a static NodeList of all matches.",
+    "shortcut_hi": "querySelector पहला मेल खाने वाला तत्व लौटाता है जबकि querySelectorAll सभी मिलानों की NodeList लौटाता है।",
+    "formula_text": "querySelector = 1st match | querySelectorAll = NodeList",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Web Technologies",
+    "topic_name": "JSON Data Format",
+    "difficulty": "easy",
+    "question_en": "In JSON (JavaScript Object Notation), which syntax rule is strictly mandatory for object property keys?",
+    "question_hi": "JSON डेटा प्रारूप में किसी ऑब्जेक्ट की प्रॉपर्टी कुंजियों (keys) के लिए कौन-सा सिंटैक्स नियम अनिवार्य है?",
+    "options_en": [
+      "Keys must use single quotes only",
+      "Keys must be enclosed in double quotes (\"key\")",
+      "Trailing commas are required after the last property",
+      "JavaScript functions are valid JSON values"
+    ],
+    "options_hi": [
+      "केवल एकल उद्धरण",
+      "कुंजियों का दोहरे उद्धरण चिह्नों (\"key\") में बंद होना अनिवार्य है",
+      "अंतिम कॉमा अनिवार्य",
+      "फंक्शन मान्य मान हैं"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Unlike JS object literals, RFC 8259 JSON forbids single quotes, unquoted keys, trailing commas, and functions.",
+    "explanation_hi": "JSON मानक में हर कुंजी को डबल कोट्स में लिखना अनिवार्य है और trailing comma या फंक्शन की अनुमति नहीं होती।",
+    "shortcut_en": "Unlike JS object literals, RFC 8259 JSON forbids single quotes, unquoted keys, trailing commas, and functions.",
+    "shortcut_hi": "JSON मानक में हर कुंजी को डबल कोट्स में लिखना अनिवार्य है और trailing comma या फंक्शन की अनुमति नहीं होती।",
+    "formula_text": "JSON: Double-quoted keys, no trailing commas, no functions",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Java Programming",
+    "topic_name": "Access Modifiers",
+    "difficulty": "easy",
+    "question_en": "Which Java access modifier makes a member visible inside its own class, within the same package, AND to subclasses in other packages?",
+    "question_hi": "जावा में कौन-सा एक्सेस मॉडिफायर किसी सदस्य को अपनी क्लास, समान पैकेज तथा अन्य पैकेजों की सबक्लासों में दृश्यमान बनाता है?",
+    "options_en": [
+      "private",
+      "default (package-private)",
+      "public",
+      "protected"
+    ],
+    "options_hi": [
+      "private",
+      "default (package-private)",
+      "public",
+      "protected"
+    ],
+    "correct_option": 3,
+    "explanation_en": "private = same class only; default = same package only; protected = same package + external subclasses; public = everywhere.",
+    "explanation_hi": "protected सदस्य समान पैकेज के साथ-साथ बाहरी पैकेज की सबक्लास में भी सुलभ रहते हैं।",
+    "shortcut_en": "private = same class only; default = same package only; protected = same package + external subclasses; public = everywhere.",
+    "shortcut_hi": "protected सदस्य समान पैकेज के साथ-साथ बाहरी पैकेज की सबक्लास में भी सुलभ रहते हैं।",
+    "formula_text": "protected = package + subclasses anywhere",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Web Technologies",
+    "topic_name": "HTTPS Port & Security",
+    "difficulty": "easy",
+    "question_en": "What is the default well-known TCP port used by HTTPS (HTTP over TLS)?",
+    "question_hi": "HTTPS (HTTP over TLS) द्वारा प्रयुक्त डिफ़ॉल्ट मानक TCP पोर्ट संख्या क्या है?",
+    "options_en": [
+      "80",
+      "21",
+      "443",
+      "22"
+    ],
+    "options_hi": [
+      "80",
+      "21",
+      "443",
+      "22"
+    ],
+    "correct_option": 2,
+    "explanation_en": "HTTP uses port 80, HTTPS uses 443, FTP uses 20/21, and SSH uses 22.",
+    "explanation_hi": "HTTP पोर्ट 80, HTTPS पोर्ट 443, FTP पोर्ट 21 और SSH पोर्ट 22 का उपयोग करता है।",
+    "shortcut_en": "HTTP uses port 80, HTTPS uses 443, FTP uses 20/21, and SSH uses 22.",
+    "shortcut_hi": "HTTP पोर्ट 80, HTTPS पोर्ट 443, FTP पोर्ट 21 और SSH पोर्ट 22 का उपयोग करता है।",
+    "formula_text": "HTTP=80 | HTTPS=443 | SSH=22 | FTP=21",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Java Programming",
+    "topic_name": "Java Packages & Object Root",
+    "difficulty": "easy",
+    "question_en": "Which class sits at the root of the entire class hierarchy in Java (implicitly extended by every class)?",
+    "question_hi": "जावा में संपूर्ण क्लास पदानुक्रम के शीर्ष (Root) पर कौन-सी क्लास स्थित है जिसे प्रत्येक क्लास स्वतः विस्तृत करती है?",
+    "options_en": [
+      "java.lang.Class",
+      "java.lang.Object",
+      "java.lang.System",
+      "java.util.Collection"
+    ],
+    "options_hi": [
+      "java.lang.Class",
+      "java.lang.Object",
+      "java.lang.System",
+      "java.util.Collection"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Every class in Java directly or indirectly inherits java.lang.Object (providing equals, hashCode, toString, notify, wait).",
+    "explanation_hi": "जावा की प्रत्येक क्लास प्रत्यक्ष या परोक्ष रूप से java.lang.Object से इनहेरिट होती है।",
+    "shortcut_en": "Every class in Java directly or indirectly inherits java.lang.Object (providing equals, hashCode, toString, notify, wait).",
+    "shortcut_hi": "जावा की प्रत्येक क्लास प्रत्यक्ष या परोक्ष रूप से java.lang.Object से इनहेरिट होती है।",
+    "formula_text": "Root of all Java classes = java.lang.Object",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Java Programming",
+    "topic_name": "Checked vs Unchecked Exceptions",
+    "difficulty": "moderate",
+    "question_en": "How do Checked Exceptions differ from Unchecked Exceptions in Java?",
+    "question_hi": "जावा में Checked Exceptions और Unchecked Exceptions किस प्रकार भिन्न होते हैं?",
+    "options_en": [
+      "Unchecked exceptions must always be listed in a throws clause",
+      "IOException is an Unchecked exception while ArithmeticException is Checked",
+      "Checked exceptions inherit from java.lang.Error only",
+      "Checked exceptions (e.g., IOException, SQLException) are verified at compile time and must be caught or declared with throws; Unchecked (RuntimeException subclasses like NullPointerException) are not enforced at compile time"
+    ],
+    "options_hi": [
+      "Unchecked को throws में लिखना अनिवार्य है",
+      "IOException Unchecked है",
+      "Checked केवल Error से आते हैं",
+      "Checked अपवाद कंपाइल समय पर जाँचे जाते हैं (IOException आदि); Unchecked (RuntimeException जैसे NullPointerException) पर कंपाइलर बाध्यता नहीं लगाता"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Compiler enforces handling of Exception subclasses (except RuntimeException and its children, plus Error).",
+    "explanation_hi": "कंपाइलर IOException जैसे Checked अपवादों के लिए try-catch या throws अनिवार्य करता है, जबकि RuntimeException वर्ग के अपवाद Unchecked होते हैं।",
+    "shortcut_en": "Compiler enforces handling of Exception subclasses (except RuntimeException and its children, plus Error).",
+    "shortcut_hi": "कंपाइलर IOException जैसे Checked अपवादों के लिए try-catch या throws अनिवार्य करता है, जबकि RuntimeException वर्ग के अपवाद Unchecked होते हैं",
+    "formula_text": "Checked = IOException, SQLException | Unchecked = RuntimeException & Error",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Java Programming",
+    "topic_name": "Collections HashMap vs HashSet",
+    "difficulty": "moderate",
+    "question_en": "Which Java Collection preserves insertion order, allows duplicate elements, and provides O(1) amortized random index lookup?",
+    "question_hi": "जावा का कौन-सा कलेक्शन निवेशन क्रम सुरक्षित रखता है, डुप्लिकेट तत्वों की अनुमति देता है, और O(1) अमॉर्टाइज्ड इंडेक्स एक्सेस देता है?",
+    "options_en": [
+      "ArrayList",
+      "HashSet",
+      "TreeSet",
+      "PriorityQueue"
+    ],
+    "options_hi": [
+      "ArrayList",
+      "HashSet",
+      "TreeSet",
+      "PriorityQueue"
+    ],
+    "correct_option": 0,
+    "explanation_en": "ArrayList is backed by a resizable array (O(1) get(i)); HashSet disallows duplicates & has no index order; TreeSet sorts elements in O(log n).",
+    "explanation_hi": "ArrayList आकार बदलने योग्य ऐरे पर आधारित है जो क्रम सुरक्षित रखता है, डुप्लिकेट मानता है व O(1) इंडेक्स एक्सेस देता है।",
+    "shortcut_en": "ArrayList is backed by a resizable array (O(1) get(i)); HashSet disallows duplicates & has no index order; TreeSet sorts elements in O(log n",
+    "shortcut_hi": "ArrayList आकार बदलने योग्य ऐरे पर आधारित है जो क्रम सुरक्षित रखता है, डुप्लिकेट मानता है व O(1) इंडेक्स एक्सेस देता है।",
+    "formula_text": "ArrayList: ordered, indexed, dups | HashSet: unordered, unique",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Java Programming",
+    "topic_name": "equals vs == Operator",
+    "difficulty": "moderate",
+    "question_en": "Consider String s1 = new String(\"ReeMock\"); String s2 = new String(\"ReeMock\"); in Java. What do (s1 == s2) and s1.equals(s2) evaluate to respectively?",
+    "question_hi": "जावा में String s1 = new String(\"ReeMock\"); और String s2 = new String(\"ReeMock\"); के लिए (s1 == s2) और s1.equals(s2) क्रमशः क्या परिणाम देंगे?",
+    "options_en": [
+      "true and true",
+      "false and true",
+      "true and false",
+      "false and false"
+    ],
+    "options_hi": [
+      "true और true",
+      "false और true",
+      "true और false",
+      "false और false"
+    ],
+    "correct_option": 1,
+    "explanation_en": "== compares heap object references (two distinct new String objects -> false), whereas String.equals() compares character contents (-> true).",
+    "explanation_hi": "== ऑब्जेक्ट संदर्भ (पते) की तुलना करता है (अतः false), जबकि .equals() वर्ण सामग्री की तुलना करता है (अतः true)।",
+    "shortcut_en": "== compares heap object references (two distinct new String objects -> false), whereas String.equals() compares character contents (-> true)",
+    "shortcut_hi": "== ऑब्जेक्ट संदर्भ (पते) की तुलना करता है (अतः false), जबकि .equals() वर्ण सामग्री की तुलना करता है (अतः true)।",
+    "formula_text": "== checks reference identity | .equals() checks logical value",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Java Programming",
+    "topic_name": "Multithreading Lifecycle",
+    "difficulty": "moderate",
+    "question_en": "In Java, what critical difference exists between calling thread.start() and calling thread.run() directly?",
+    "question_hi": "जावा में thread.start() कॉल करने और सीधे thread.run() कॉल करने के बीच क्या महत्वपूर्ण अंतर है?",
+    "options_en": [
+      "Calling run() spawns two parallel threads",
+      "start() freezes the main thread until run() finishes",
+      "Both execute identically on a new worker thread",
+      "start() creates a new OS/JVM call stack and runs run() concurrently in a new thread; calling run() executes synchronously inside the caller current thread"
+    ],
+    "options_hi": [
+      "run() दो थ्रेड बनाता है",
+      "start() मुख्य थ्रेड रोक देता है",
+      "दोनों समान हैं",
+      "start() एक नया कॉल स्टैक बनाकर समानांतर नया थ्रेड चलाता है; सीधे run() कॉल करने पर वह वर्तमान थ्रेड में सामान्य विधि की तरह चलता है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Always invoke start() to register the thread with the JVM Thread Scheduler.",
+    "explanation_hi": "नए समवर्ती थ्रेड के निर्माण हेतु सदैव start() कॉल किया जाता है; सीधे run() से नया थ्रेड नहीं बनता।",
+    "shortcut_en": "Always invoke start() to register the thread with the JVM Thread Scheduler.",
+    "shortcut_hi": "नए समवर्ती थ्रेड के निर्माण हेतु सदैव start() कॉल किया जाता है; सीधे run() से नया थ्रेड नहीं बनता।",
+    "formula_text": "t.start() = new thread | t.run() = normal synchronous call",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Java Programming",
+    "topic_name": "Synchronized & Race Conditions",
+    "difficulty": "moderate",
+    "question_en": "What happens internally when a Java thread enters a synchronized instance method on object obj?",
+    "question_hi": "जब कोई जावा थ्रेड किसी ऑब्जेक्ट obj की synchronized इंस्टेंस विधि में प्रवेश करता है, तो आंतरिक रूप से क्या होता है?",
+    "options_en": [
+      "The thread acquires the intrinsic monitor lock associated with object obj, blocking other threads from synchronized methods on the same obj until exit",
+      "The entire JVM freezes all unrelated classes globally",
+      "The thread bypasses CPU caches forever",
+      "Java converts the method to static automatically"
+    ],
+    "options_hi": [
+      "थ्रेड obj से जुड़ा आंतरिक मॉनिटर लॉक प्राप्त कर लेता है, जिससे बाहर निकलने तक अन्य थ्रेड उसी obj की synchronized विधियों पर रुक जाते हैं",
+      "पूरी JVM रुक जाती है",
+      "CPU कैश बंद हो जाता है",
+      "विधि static बन जाती है"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Instance synchronized locks on this; static synchronized locks on the Class object.",
+    "explanation_hi": "इंस्टेंस synchronized विधि ऑब्जेक्ट मॉनिटर (this) पर लॉक लेती है, जिससे रेस कंडीशन रुकती है।",
+    "shortcut_en": "Instance synchronized locks on this; static synchronized locks on the Class object.",
+    "shortcut_hi": "इंस्टेंस synchronized विधि ऑब्जेक्ट मॉनिटर (this) पर लॉक लेती है, जिससे रेस कंडीशन रुकती है।",
+    "formula_text": "synchronized instance method -> monitor lock on `this`",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Java Programming",
+    "topic_name": "Abstract Class vs Interface Java 8+",
+    "difficulty": "moderate",
+    "question_en": "Since Java 8, interfaces can include default and static methods. What key capability still distinguishes an Abstract Class from an Interface in Java?",
+    "question_hi": "जावा 8 से इंटरफेस में default व static विधियाँ हो सकती हैं। फिर भी जावा में एक एब्स्ट्रैक्ट क्लास को इंटरफेस से अलग करने वाली मुख्य क्षमता क्या है?",
+    "options_en": [
+      "Interfaces cannot contain any method bodies at all",
+      "An abstract class can have instance state (non-static mutable fields) and constructors, whereas an interface cannot maintain instance fields or constructors",
+      "Abstract classes support multiple inheritance of classes",
+      "All fields in abstract classes are implicitly final"
+    ],
+    "options_hi": [
+      "इंटरफेस में विधि बॉडी नहीं होती",
+      "एब्स्ट्रैक्ट क्लास में इंस्टेंस स्टेट (गैर-स्टैटिक चर) और कंस्ट्रक्टर हो सकते हैं, जबकि इंटरफेस में इंस्टेंस फील्ड या कंस्ट्रक्टर नहीं हो सकते",
+      "एब्स्ट्रैक्ट क्लास बहु-वंशानुक्रम देती है",
+      "सभी फील्ड final होते हैं"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Interface variables are implicitly public static final constants, whereas abstract classes encapsulate mutable shared state and constructor logic.",
+    "explanation_hi": "इंटरफेस के सभी चर स्वतः public static final अचर होते हैं; एब्स्ट्रैक्ट क्लास में कंस्ट्रक्टर व इंस्टेंस चर रखे जा सकते हैं।",
+    "shortcut_en": "Interface variables are implicitly public static final constants, whereas abstract classes encapsulate mutable shared state and constructor ",
+    "shortcut_hi": "इंटरफेस के सभी चर स्वतः public static final अचर होते हैं; एब्स्ट्रैक्ट क्लास में कंस्ट्रक्टर व इंस्टेंस चर रखे जा सकते हैं।",
+    "formula_text": "Abstract class = state + constructors | Interface = contract + default/static methods",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Java Programming",
+    "topic_name": "Garbage Collection Eligibility",
+    "difficulty": "moderate",
+    "question_en": "When does an object created on the Java heap become eligible for Garbage Collection (GC)?",
+    "question_hi": "जावा हीप पर बना कोई ऑब्जेक्ट गारबेज कलेक्शन (GC) के लिए योग्य कब हो जाता है?",
+    "options_en": [
+      "Immediately after System.gc() is called regardless of live references",
+      "Only when the user calls delete(obj) explicitly",
+      "When it becomes unreachable from any live GC root reference (e.g., all active references are nulled or out of scope)",
+      "When its constructor finishes executing"
+    ],
+    "options_hi": [
+      "System.gc() चलते ही चाहे संदर्भ हो",
+      "delete(obj) कॉल करने पर",
+      "जब वह किसी भी जीवित GC रूट संदर्भ से अप्राप्य (Unreachable) हो जाए",
+      "कंस्ट्रक्टर पूरा होते ही"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Java JVM marks unreachable object graphs (even islands of isolation with circular references!) for automatic reclamation.",
+    "explanation_hi": "JVM किसी भी जीवित थ्रेड/रूट से अप्राप्य सभी ऑब्जेक्ट्स (चक्रीय संदर्भों के द्वीप सहित) को स्वतः एकत्र करने योग्य मानता है।",
+    "shortcut_en": "Java JVM marks unreachable object graphs (even islands of isolation with circular references!) for automatic reclamation.",
+    "shortcut_hi": "JVM किसी भी जीवित थ्रेड/रूट से अप्राप्य सभी ऑब्जेक्ट्स (चक्रीय संदर्भों के द्वीप सहित) को स्वतः एकत्र करने योग्य मानता है।",
+    "formula_text": "GC Eligibility = Unreachable from GC Roots",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Java Programming",
+    "topic_name": "Method Overloading vs Overriding",
+    "difficulty": "moderate",
+    "question_en": "Which statement accurately distinguishes Method Overloading from Method Overriding in Java?",
+    "question_hi": "जावा में मेथड ओवरलोडिंग और मेथड ओवरराइडिंग के बीच कौन-सा कथन सटीक अंतर स्पष्ट करता है?",
+    "options_en": [
+      "Changing ONLY return type achieves valid Method Overloading",
+      "Private methods can be overridden in subclasses",
+      "Overriding is resolved strictly at compile time",
+      "Overloading uses same method name with different parameter lists (compile-time); Overriding redefines an inherited method with identical signature in a subclass (runtime)"
+    ],
+    "options_hi": [
+      "केवल रिटर्न प्रकार बदलने से ओवरलोडिंग होती है",
+      "private विधि ओवरराइड होती है",
+      "ओवरराइडिंग कंपाइल समय पर तय होती है",
+      "ओवरलोडिंग समान नाम व भिन्न पैरामीटर सूची से होती है (कंपाइल टाइम); ओवरराइडिंग सबक्लास में समान सिग्नेचर के साथ विधि पुनर्परिभाषित करती है (रनटाइम)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Return type alone cannot overload a method because callers may ignore the return value; private/static/final methods cannot be overridden.",
+    "explanation_hi": "केवल रिटर्न टाइप बदलकर ओवरलोडिंग नहीं की जा सकती; ओवरराइडिंग रनटाइम पॉलीमॉर्फिज़्म पर आधारित है।",
+    "shortcut_en": "Return type alone cannot overload a method because callers may ignore the return value; private/static/final methods cannot be overridden.",
+    "shortcut_hi": "केवल रिटर्न टाइप बदलकर ओवरलोडिंग नहीं की जा सकती; ओवरराइडिंग रनटाइम पॉलीमॉर्फिज़्म पर आधारित है।",
+    "formula_text": "Overload = different params | Override = same signature in subclass",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Web Technologies",
+    "topic_name": "CSS Flexbox Alignment",
+    "difficulty": "moderate",
+    "question_en": "In a CSS Flex container with default flex-direction: row, which two properties center child items BOTH horizontally (main axis) and vertically (cross axis)?",
+    "question_hi": "डिफ़ॉल्ट flex-direction: row वाले CSS फ्लेक्स कंटेनर में कौन-से दो गुण चाइल्ड आइटम्स को क्षैतिज (मुख्य अक्ष) और ऊर्ध्वाधर (क्रॉस अक्ष) दोनों तरह से केंद्र में लाते हैं?",
+    "options_en": [
+      "text-align: center; vertical-align: middle;",
+      "justify-content: center; align-items: center;",
+      "align-content: center; justify-self: center;",
+      "margin: 0; padding: center;"
+    ],
+    "options_hi": [
+      "text-align; vertical-align",
+      "justify-content: center; align-items: center;",
+      "align-content; justify-self",
+      "margin: 0; padding: center"
+    ],
+    "correct_option": 1,
+    "explanation_en": "justify-content aligns along the main axis (row -> horizontal), and align-items aligns along the cross axis (vertical).",
+    "explanation_hi": "justify-content मुख्य अक्ष के अनुदिश और align-items क्रॉस अक्ष के अनुदिश संरेखण करता है।",
+    "shortcut_en": "justify-content aligns along the main axis (row -> horizontal), and align-items aligns along the cross axis (vertical).",
+    "shortcut_hi": "justify-content मुख्य अक्ष के अनुदिश और align-items क्रॉस अक्ष के अनुदिश संरेखण करता है।",
+    "formula_text": "justify-content = Main axis | align-items = Cross axis",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Web Technologies",
+    "topic_name": "CSS Specificity Ranking",
+    "difficulty": "moderate",
+    "question_en": "Arrange the following CSS selectors from LOWEST specificity to HIGHEST specificity:",
+    "question_hi": "निम्नलिखित CSS सिलेक्टर्स को सबसे कम प्राथमिकता (Specificity) से सबसे अधिक प्राथमिकता के क्रम में व्यवस्थित कीजिए:",
+    "options_en": [
+      "Element selector (p) < Class selector (.box) < ID selector (#nav) < Inline style=\"...\"",
+      "Class < Element < ID < Inline",
+      "ID < Class < Element < Inline",
+      "Inline < ID < Class < Element"
+    ],
+    "options_hi": [
+      "तत्व सिलेक्टर (p) < क्लास सिलेक्टर (.box) < ID सिलेक्टर (#nav) < इनलाइन style=\"...\"",
+      "Class < Element < ID < Inline",
+      "ID < Class < Element < Inline",
+      "Inline < ID < Class < Element"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Specificity tuple (inline, ID, class/attr/pseudo-class, element): inline (1,0,0,0) > #id (0,1,0,0) > .class (0,0,1,0) > p (0,0,0,1).",
+    "explanation_hi": "CSS प्राथमिकता क्रम: तत्व (0,0,1) < क्लास (0,1,0) < ID (1,0,0) < इनलाइन स्टाइल।",
+    "shortcut_en": "Specificity tuple (inline, ID, class/attr/pseudo-class, element): inline (1,0,0,0) > #id (0,1,0,0) > .class (0,0,1,0) > p (0,0,0,1).",
+    "shortcut_hi": "CSS प्राथमिकता क्रम: तत्व (0,0,1) < क्लास (0,1,0) < ID (1,0,0) < इनलाइन स्टाइल।",
+    "formula_text": "Element < Class < ID < Inline style",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Web Technologies",
+    "topic_name": "REST API Methods Idempotency",
+    "difficulty": "moderate",
+    "question_en": "In RESTful HTTP APIs, which HTTP methods are defined as IDEMPOTENT (repeating the exact same request multiple times leaves server resource state identical to executing it once)?",
+    "question_hi": "RESTful HTTP API में कौन-सी HTTP विधियाँ आइडम्पोटेंट (Idempotent — एक ही अनुरोध बार-बार भेजने पर सर्वर की स्थिति पहली बार जैसी ही रहना) होती हैं?",
+    "options_en": [
+      "POST and PUT only",
+      "GET and POST only",
+      "Only POST is idempotent",
+      "GET, PUT, and DELETE (whereas POST is NOT idempotent)"
+    ],
+    "options_hi": [
+      "केवल POST व PUT",
+      "केवल GET व POST",
+      "केवल POST आइडम्पोटेंट",
+      "GET, PUT और DELETE (जबकि POST आइडम्पोटेंट नहीं है)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Multiple identical PUT replacements or DELETEs produce the same resource state, whereas multiple POSTs typically create multiple new records.",
+    "explanation_hi": "GET, PUT और DELETE आइडम्पोटेंट हैं, जबकि POST बार-बार चलाने पर नए संसाधन या डुप्लिकेट बना सकता है।",
+    "shortcut_en": "Multiple identical PUT replacements or DELETEs produce the same resource state, whereas multiple POSTs typically create multiple new records",
+    "shortcut_hi": "GET, PUT और DELETE आइडम्पोटेंट हैं, जबकि POST बार-बार चलाने पर नए संसाधन या डुप्लिकेट बना सकता है।",
+    "formula_text": "Idempotent: GET, HEAD, PUT, DELETE | Non-idempotent: POST",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Web Technologies",
+    "topic_name": "JavaScript Event Loop & Promises",
+    "difficulty": "moderate",
+    "question_en": "In a browser JavaScript runtime, which queue receives resolved Promise (.then) callbacks and runs BEFORE the macrotask queue (setTimeout) once the call stack clears?",
+    "question_hi": "ब्राउज़र जावास्क्रिप्ट रनटाइम में कॉल स्टैक खाली होने पर कौन-सी कतार Promise (.then) कॉलबैक प्राप्त करती है और setTimeout जैसी मैक्रोटास्क कतार से पहले चलती है?",
+    "options_en": [
+      "Callback/Macrotask Queue",
+      "Render Repaint Queue",
+      "Microtask Queue",
+      "DOM Attribute Pool"
+    ],
+    "options_hi": [
+      "मैक्रोटास्क कतार",
+      "रेंडर कतार",
+      "माइक्रोटास्क कतार (Microtask Queue)",
+      "DOM पूल"
+    ],
+    "correct_option": 2,
+    "explanation_en": "After every script/task, the Event Loop drains the entire Microtask Queue (Promises, queueMicrotask) before picking the next Macrotask (setTimeout, setInterval).",
+    "explanation_hi": "प्रत्येक कार्य के बाद इवेंट लूप मैक्रोटास्क (setTimeout) से पहले पूरी माइक्रोटास्क कतार (Promise .then) को खाली करता है।",
+    "shortcut_en": "After every script/task, the Event Loop drains the entire Microtask Queue (Promises, queueMicrotask) before picking the next Macrotask (setT",
+    "shortcut_hi": "प्रत्येक कार्य के बाद इवेंट लूप मैक्रोटास्क (setTimeout) से पहले पूरी माइक्रोटास्क कतार (Promise .then) को खाली करता है।",
+    "formula_text": "Sync Stack -> Microtasks (Promises) -> Macrotasks (setTimeout)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Web Technologies",
+    "topic_name": "JavaScript Closures",
+    "difficulty": "moderate",
+    "question_en": "What is a JavaScript Closure?",
+    "question_hi": "जावास्क्रिप्ट में क्लोज़र (Closure) क्या होता है?",
+    "options_en": [
+      "A function bundled together with references to its surrounding lexical environment, remembering outer scope variables even after the outer function returns",
+      "Closing a browser tab via window.close()",
+      "Converting JSON strings to objects with JSON.parse()",
+      "A syntax error caused by missing curly braces"
+    ],
+    "options_hi": [
+      "एक फंक्शन जो अपने परिवेशी लेक्सिकल वातावरण से जुड़ा रहता है और बाहरी फंक्शन के समाप्त होने के बाद भी उसके चरों को याद रखता है",
+      "टैब बंद करना",
+      "JSON पार्सिंग",
+      "सिंटैक्स त्रुटि"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Closures enable data privacy (module pattern), currying, and stateful event callbacks in JS.",
+    "explanation_hi": "क्लोज़र के माध्यम से आंतरिक फंक्शन बाहरी फंक्शन के रिटर्न होने के बाद भी उसके स्थानीय चरों तक पहुँच सकता है।",
+    "shortcut_en": "Closures enable data privacy (module pattern), currying, and stateful event callbacks in JS.",
+    "shortcut_hi": "क्लोज़र के माध्यम से आंतरिक फंक्शन बाहरी फंक्शन के रिटर्न होने के बाद भी उसके स्थानीय चरों तक पहुँच सकता है।",
+    "formula_text": "Closure = Function + Lexical Environment",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Web Technologies",
+    "topic_name": "Cookies vs LocalStorage vs SessionStorage",
+    "difficulty": "moderate",
+    "question_en": "How do localStorage, sessionStorage, and HTTP Cookies compare in web browsers?",
+    "question_hi": "वेब ब्राउज़र में localStorage, sessionStorage और HTTP कुकीज़ आपस में किस प्रकार भिन्न हैं?",
+    "options_en": [
+      "localStorage is sent automatically on every HTTP image request",
+      "localStorage persists across restarts (~5 MB); sessionStorage clears when tab closes; Cookies (~4 KB) are automatically sent with HTTP requests and support HttpOnly",
+      "sessionStorage is shared globally across all tabs and survives reboots",
+      "Cookies can store 50 MB of video files"
+    ],
+    "options_hi": [
+      "localStorage हर अनुरोध में जाता है",
+      "localStorage ब्राउज़र बंद होने पर भी रहता है (~5 MB); sessionStorage टैब बंद होने पर मिट जाता है; कुकीज़ (~4 KB) हर HTTP अनुरोध के साथ भेजी जाती हैं",
+      "sessionStorage रीबूट पर रहता है",
+      "कुकी 50 MB रखती है"
+    ],
+    "correct_option": 1,
+    "explanation_en": "HttpOnly cookies protect auth tokens from JS XSS reads, while localStorage is accessible to any client script on the origin.",
+    "explanation_hi": "HttpOnly कुकीज़ सुरक्षा हेतु JS से छिपी रहती हैं और सर्वर को स्वतः भेजी जाती हैं, जबकि localStorage केवल क्लाइंट पर स्थायी रहता है।",
+    "shortcut_en": "HttpOnly cookies protect auth tokens from JS XSS reads, while localStorage is accessible to any client script on the origin.",
+    "shortcut_hi": "HttpOnly कुकीज़ सुरक्षा हेतु JS से छिपी रहती हैं और सर्वर को स्वतः भेजी जाती हैं, जबकि localStorage केवल क्लाइंट पर स्थायी रहता है।",
+    "formula_text": "localStorage=Persistent | sessionStorage=Per-tab | Cookie=Sent to server",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Web Technologies",
+    "topic_name": "CORS Mechanism",
+    "difficulty": "moderate",
+    "question_en": "Why do browsers enforce CORS (Cross-Origin Resource Sharing) checks on fetch/XHR API requests?",
+    "question_hi": "ब्राउज़र fetch/XHR API अनुरोधों पर CORS (क्रॉस-ओरिजिन रिसोर्स शेयरिंग) जांच क्यों लागू करते हैं?",
+    "options_en": [
+      "To compress HTML stylesheets automatically",
+      "To enforce Same-Origin Policy security by requiring servers to explicitly permit which external origins (scheme + host + port) may read their responses",
+      "To encrypt DNS UDP packets",
+      "To accelerate static image caching"
+    ],
+    "options_hi": [
+      "CSS संपीड़ित करने हेतु",
+      "समान-मूल नीति (Same-Origin Policy) सुरक्षा लागू करने हेतु, ताकि सर्वर स्पष्ट अनुमति दे कि कौन-से बाहरी डोमेन उसका डेटा पढ़ सकते हैं",
+      "DNS एन्क्रिप्ट करने हेतु",
+      "इमेज कैशिंग हेतु"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Without Access-Control-Allow-Origin headers from the target API, browsers block cross-origin JS scripts from reading responses.",
+    "explanation_hi": "यदि लक्ष्य सर्वर Access-Control-Allow-Origin हेडर न भेजे, तो ब्राउज़र सुरक्षा कारणों से क्रॉस-ओरिजिन डेटा पढ़ने से रोक देता है।",
+    "shortcut_en": "Without Access-Control-Allow-Origin headers from the target API, browsers block cross-origin JS scripts from reading responses.",
+    "shortcut_hi": "यदि लक्ष्य सर्वर Access-Control-Allow-Origin हेडर न भेजे, तो ब्राउज़र सुरक्षा कारणों से क्रॉस-ओरिजिन डेटा पढ़ने से रोक देता है।",
+    "formula_text": "Same Origin = Same Protocol + Host + Port",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Web Technologies",
+    "topic_name": "SQL Injection Prevention",
+    "difficulty": "moderate",
+    "question_en": "What is the most effective defense against SQL Injection vulnerabilities in server-side web backends?",
+    "question_hi": "सर्वर-साइड वेब बैकएंड में SQL इंजेक्शन सुरक्षा भेद्यता से बचाव का सबसे प्रभावी तरीका क्या है?",
+    "options_en": [
+      "Hiding HTML forms with CSS display: none",
+      "Checking password length on the frontend only",
+      "Using GET instead of POST",
+      "Parameterized Queries (Prepared Statements) separating SQL code from user-supplied data"
+    ],
+    "options_hi": [
+      "CSS से फॉर्म छिपाना",
+      "केवल फ्रंटएंड जांच",
+      "GET का उपयोग",
+      "पैरामीटराइज्ड क्वेरीज़ (Prepared Statements) जो SQL कोड को उपयोगकर्ता डेटा से अलग रखती हैं"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Prepared statements bind parameters strictly as literal data so injected quotes/OR 1=1 cannot alter query structure.",
+    "explanation_hi": "Prepared Statements उपयोगकर्ता इनपुट को केवल डेटा के रूप में बांधते हैं, जिससे वह SQL कमांड में परिवर्तित नहीं हो पाता।",
+    "shortcut_en": "Prepared statements bind parameters strictly as literal data so injected quotes/OR 1=1 cannot alter query structure.",
+    "shortcut_hi": "Prepared Statements उपयोगकर्ता इनपुट को केवल डेटा के रूप में बांधते हैं, जिससे वह SQL कमांड में परिवर्तित नहीं हो पाता।",
+    "formula_text": "Prevent SQLi -> Parameterized Queries / Prepared Statements",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Java Programming",
+    "topic_name": "Java Stream API Filter Map",
+    "difficulty": "moderate",
+    "question_en": "In Java 8 Streams, which operations are lazy intermediate operations vs terminal operations?",
+    "question_hi": "जावा 8 स्ट्रीम API में कौन-से ऑपरेशन लेज़ी इंटरमीडिएट (मध्यवर्ती) और कौन-से टर्मिनल (अंतिम) होते हैं?",
+    "options_en": [
+      "filter() and map() are lazy intermediate operations; collect(), forEach(), and count() are terminal operations",
+      "collect() is intermediate; filter() triggers immediate loop execution",
+      "Both map() and reduce() return another Stream",
+      "Streams permanently mutate the underlying List in-place"
+    ],
+    "options_hi": [
+      "filter() व map() इंटरमीडिएट हैं; collect(), forEach() व count() टर्मिनल ऑपरेशन हैं",
+      "collect() मध्यवर्ती है",
+      "reduce() स्ट्रीम लौटाता है",
+      "स्ट्रीम मूल सूची बदल देती है"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Intermediate operations return a Stream and do no work until a terminal operation triggers pipeline evaluation.",
+    "explanation_hi": "इंटरमीडिएट ऑपरेशन स्ट्रीम लौटाते हैं और तभी चलते हैं जब अंत में collect() या count() जैसा टर्मिनल ऑपरेशन कॉल हो।",
+    "shortcut_en": "Intermediate operations return a Stream and do no work until a terminal operation triggers pipeline evaluation.",
+    "shortcut_hi": "इंटरमीडिएट ऑपरेशन स्ट्रीम लौटाते हैं और तभी चलते हैं जब अंत में collect() या count() जैसा टर्मिनल ऑपरेशन कॉल हो।",
+    "formula_text": "Intermediate (lazy): filter, map, sorted | Terminal: collect, reduce, count",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Java Programming",
+    "topic_name": "Comparable vs Comparator",
+    "difficulty": "moderate",
+    "question_en": "How do java.lang.Comparable and java.util.Comparator differ for sorting custom objects?",
+    "question_hi": "कस्टम ऑब्जेक्ट्स को सॉर्ट करने के लिए java.lang.Comparable और java.util.Comparator किस प्रकार भिन्न हैं?",
+    "options_en": [
+      "Comparator must always be implemented inside the entity class itself",
+      "Comparable defines two-argument compare(a, b)",
+      "Comparable defines natural ordering inside the class via compareTo(T); Comparator defines external custom sort strategies via compare(T, T)",
+      "Collections.sort() works only with Comparator"
+    ],
+    "options_hi": [
+      "Comparator क्लास में ही बनता है",
+      "Comparable दो तर्क लेता है",
+      "Comparable क्लास के भीतर compareTo(T) से प्राकृतिक क्रम तय करता है; Comparator बाहर से compare(T, T) द्वारा अनेक कस्टम क्रम देता है",
+      "sort केवल Comparator पर चलता है"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Using Comparator lets you sort Employees by salary, name, or joining date independently without modifying the Employee class.",
+    "explanation_hi": "Comparator की मदद से मूल क्लास को बदले बिना कई भिन्न आधारों (जैसे वेतन या नाम) पर सॉर्टिंग की जा सकती है।",
+    "shortcut_en": "Using Comparator lets you sort Employees by salary, name, or joining date independently without modifying the Employee class.",
+    "shortcut_hi": "Comparator की मदद से मूल क्लास को बदले बिना कई भिन्न आधारों (जैसे वेतन या नाम) पर सॉर्टिंग की जा सकती है।",
+    "formula_text": "Comparable: compareTo(o) natural | Comparator: compare(o1, o2) external",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Java Programming",
+    "topic_name": "JDBC Execution Flow",
+    "difficulty": "moderate",
+    "question_en": "In Java JDBC, which method of PreparedStatement is used to run SELECT queries vs INSERT/UPDATE/DELETE DML statements?",
+    "question_hi": "जावा JDBC में PreparedStatement की कौन-सी विधियाँ क्रमशः SELECT क्वेरी और INSERT/UPDATE/DELETE चलाने के लिए प्रयुक्त होती हैं?",
+    "options_en": [
+      "executeUpdate() for SELECT; executeQuery() for DELETE",
+      "executeQuery() returning ResultSet for SELECT; executeUpdate() returning affected row count (int) for DML",
+      "runSQL() for both queries",
+      "connectQuery() returning String"
+    ],
+    "options_hi": [
+      "SELECT हेतु executeUpdate()",
+      "SELECT के लिए executeQuery() (ResultSet लौटाता है); DML के लिए executeUpdate() (प्रभावित पंक्ति संख्या int)",
+      "दोनों हेतु runSQL()",
+      "String वापसी"
+    ],
+    "correct_option": 1,
+    "explanation_en": "executeQuery() fetches a ResultSet cursor; executeUpdate() modifies rows/DDL and returns row count.",
+    "explanation_hi": "SELECT डेटा पढ़ने हेतु executeQuery() (ResultSet) तथा डेटा बदलने हेतु executeUpdate() (प्रभावित पंक्तियाँ) प्रयोग होता है।",
+    "shortcut_en": "executeQuery() fetches a ResultSet cursor; executeUpdate() modifies rows/DDL and returns row count.",
+    "shortcut_hi": "SELECT डेटा पढ़ने हेतु executeQuery() (ResultSet) तथा डेटा बदलने हेतु executeUpdate() (प्रभावित पंक्तियाँ) प्रयोग होता है।",
+    "formula_text": "SELECT -> executeQuery() | INSERT/UPDATE/DELETE -> executeUpdate()",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Web Technologies",
+    "topic_name": "Responsive Design & Media Queries",
+    "difficulty": "moderate",
+    "question_en": "What CSS feature applies conditional layout rules dynamically based on viewport width, orientation, or screen resolution?",
+    "question_hi": "कौन-सी CSS विशेषता व्यूपोर्ट चौड़ाई, ओरिएंटेशन या स्क्रीन रिज़ॉल्यूशन के आधार पर गतिशील लेआउट नियम लागू करती है?",
+    "options_en": [
+      "CSS @import only",
+      "HTML <meta charset>",
+      "CSS Media Queries (@media)",
+      "CSS z-index"
+    ],
+    "options_hi": [
+      "केवल @import",
+      "meta charset",
+      "CSS मीडिया क्वेरीज़ (@media)",
+      "z-index"
+    ],
+    "correct_option": 2,
+    "explanation_en": "@media (min-width: 768px) { ... } enables responsive breakpoints across mobile, tablet, and desktop.",
+    "explanation_hi": "@media क्वेरीज़ मोबाइल, टैबलेट और डेस्कटॉप स्क्रीन आकार के अनुसार लेआउट अनुकूलित करती हैं।",
+    "shortcut_en": "@media (min-width: 768px) { ... } enables responsive breakpoints across mobile, tablet, and desktop.",
+    "shortcut_hi": "@media क्वेरीज़ मोबाइल, टैबलेट और डेस्कटॉप स्क्रीन आकार के अनुसार लेआउट अनुकूलित करती हैं।",
+    "formula_text": "Responsive breakpoints = @media queries",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Web Technologies",
+    "topic_name": "HTTP Cookies Flags & XSS/CSRF",
+    "difficulty": "moderate",
+    "question_en": "Which HTTP Set-Cookie attribute prevents client-side JavaScript (document.cookie) from reading a session cookie, protecting it from XSS theft?",
+    "question_hi": "कौन-सा HTTP Set-Cookie गुण क्लाइंट-साइड जावास्क्रिप्ट (document.cookie) को सेशन कुकी पढ़ने से रोककर XSS चोरी से बचाता है?",
+    "options_en": [
+      "HttpOnly",
+      "Max-Age",
+      "Path=/",
+      "Domain"
+    ],
+    "options_hi": [
+      "HttpOnly",
+      "Max-Age",
+      "Path=/",
+      "Domain"
+    ],
+    "correct_option": 0,
+    "explanation_en": "HttpOnly blocks JS access; Secure forces HTTPS transmission; SameSite mitigates CSRF attacks.",
+    "explanation_hi": "HttpOnly कुकी को जावास्क्रिप्ट द्वारा पढ़े जाने से रोकता है; Secure इसे केवल HTTPS तक सीमित करता है और SameSite CSRF से बचाता है।",
+    "shortcut_en": "HttpOnly blocks JS access; Secure forces HTTPS transmission; SameSite mitigates CSRF attacks.",
+    "shortcut_hi": "HttpOnly कुकी को जावास्क्रिप्ट द्वारा पढ़े जाने से रोकता है; Secure इसे केवल HTTPS तक सीमित करता है और SameSite CSRF से बचाता है।",
+    "formula_text": "HttpOnly (anti-XSS) | SameSite (anti-CSRF) | Secure (HTTPS only)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Java Programming",
+    "topic_name": "Pass by Value for Object Refs",
+    "difficulty": "moderate",
+    "question_en": "When passing a Java object reference (say Dog d) into a method change(Dog x), can change() reassign x = new Dog(\"Max\") and make the caller d point to Max?",
+    "question_hi": "जावा में जब किसी विधि change(Dog x) को ऑब्जेक्ट संदर्भ d भेजा जाता है, तो क्या x = new Dog(\"Max\") लिखने से कॉल करने वाले का d भी Max की ओर इंगित करने लगेगा?",
+    "options_en": [
+      "Yes, Java uses C++ reference parameters (&) by default",
+      "No, even x.setName() cannot mutate the object fields",
+      "Compilation fails whenever an object is passed to a method",
+      "No, Java passes object references by VALUE; reassigning local parameter x does NOT rebind caller reference d (though mutating x.name modifies the shared object)"
+    ],
+    "options_hi": [
+      "हाँ, संदर्भ बदल जाता है",
+      "नहीं, फील्ड भी नहीं बदल सकते",
+      "कंपाइल त्रुटि",
+      "नहीं, जावा में ऑब्जेक्ट संदर्भ भी मान द्वारा (Pass-by-Value) जाते हैं; स्थानीय x को नया ऑब्जेक्ट देने से कॉल करने वाले का d नहीं बदलता"
+    ],
+    "correct_option": 3,
+    "explanation_en": "In Java everything is Pass-by-Value: the value copied into x is the memory reference, so mutating fields affects the shared object, whereas rebinding x stays local.",
+    "explanation_hi": "जावा में सदैव संदर्भ का मान कॉपी होता है: ऑब्जेक्ट के अंदर के गुण बदले जा सकते हैं, किंतु मूल संदर्भ चर को नया ऑब्जेक्ट नहीं दिया जा सकता।",
+    "shortcut_en": "In Java everything is Pass-by-Value: the value copied into x is the memory reference, so mutating fields affects the shared object, whereas ",
+    "shortcut_hi": "जावा में सदैव संदर्भ का मान कॉपी होता है: ऑब्जेक्ट के अंदर के गुण बदले जा सकते हैं, किंतु मूल संदर्भ चर को नया ऑब्जेक्ट नहीं दिया जा सकता।",
+    "formula_text": "Java is ALWAYS Pass-by-Value (copies object reference value)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Web Technologies",
+    "topic_name": "Async Await Error Handling",
+    "difficulty": "moderate",
+    "question_en": "In JavaScript, if an awaited Promise rejects inside an async function, how is that rejection cleanly caught?",
+    "question_hi": "जावास्क्रिप्ट में यदि किसी async फंक्शन के भीतर await किया गया Promise अस्वीकृत (Reject) हो जाए, तो उसे कैसे संभाला जाता है?",
+    "options_en": [
+      "Using finally without try",
+      "Async functions automatically ignore all rejections silently",
+      "Wrapping the await statement inside a standard try { ... } catch (err) { ... } block",
+      "By adding a return null line before await"
+    ],
+    "options_hi": [
+      "बिना try के finally से",
+      "स्वतः अनदेखा होता है",
+      "await कथन को मानक try { ... } catch (err) { ... } ब्लॉक में रखकर",
+      "return null लिखकर"
+    ],
+    "correct_option": 2,
+    "explanation_en": "async/await turns rejected promises into throwable errors inside try/catch blocks.",
+    "explanation_hi": "async/await में अस्वीकृत प्रॉमिस एक अपवाद बन जाता है जिसे सीधे try/catch ब्लॉक से पकड़ा जा सकता है।",
+    "shortcut_en": "async/await turns rejected promises into throwable errors inside try/catch blocks.",
+    "shortcut_hi": "async/await में अस्वीकृत प्रॉमिस एक अपवाद बन जाता है जिसे सीधे try/catch ब्लॉक से पकड़ा जा सकता है।",
+    "formula_text": "async/await rejection -> try / catch",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Java Programming",
+    "topic_name": "Java Memory Heap vs Stack",
+    "difficulty": "moderate",
+    "question_en": "Where are Java class instances (created with new) and local primitive variables stored respectively inside the JVM runtime?",
+    "question_hi": "JVM रनटाइम के भीतर जावा क्लास के ऑब्जेक्ट (new से बने) और स्थानीय प्रिमिटिव चर क्रमशः कहाँ संग्रहीत होते हैं?",
+    "options_en": [
+      "Objects on the Heap (shared); local primitives & references on Thread Stacks (private)",
+      "Both on the Heap",
+      "Objects on Stack; primitives on Heap",
+      "Both inside the Method Area / Metaspace"
+    ],
+    "options_hi": [
+      "ऑब्जेक्ट हीप (Heap) पर; स्थानीय प्रिमिटिव व संदर्भ थ्रेड स्टैक (Stack) पर",
+      "दोनों हीप पर",
+      "ऑब्जेक्ट स्टैक पर",
+      "दोनों मेटास्पेस में"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Each thread owns a private JVM stack holding local frames, while all objects live in the shared Garbage-Collected Heap.",
+    "explanation_hi": "प्रत्येक थ्रेड का अपना स्टैक होता है जहाँ स्थानीय चर रहते हैं, जबकि सभी new ऑब्जेक्ट साझा हीप पर बनते हैं।",
+    "shortcut_en": "Each thread owns a private JVM stack holding local frames, while all objects live in the shared Garbage-Collected Heap.",
+    "shortcut_hi": "प्रत्येक थ्रेड का अपना स्टैक होता है जहाँ स्थानीय चर रहते हैं, जबकि सभी new ऑब्जेक्ट साझा हीप पर बनते हैं।",
+    "formula_text": "Objects -> Heap | Local vars/frames -> Thread Stack",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Web Technologies",
+    "topic_name": "DNS Resolution & TTL",
+    "difficulty": "moderate",
+    "question_en": "Which DNS record type maps a human-readable domain name (e.g. reemock.in) directly to an IPv4 address, vs creating an alias to another hostname?",
+    "question_hi": "कौन-सा DNS रिकॉर्ड प्रकार किसी डोमेन नाम को सीधे IPv4 पते से जोड़ता है, बनाम किसी अन्य होस्टनाम का उपनाम (Alias) बनाता है?",
+    "options_en": [
+      "MX record maps to IPv4; PTR creates aliases",
+      "NS record maps to IPv4; TXT maps to IPv6",
+      "CNAME maps directly to MAC address",
+      "A record maps to IPv4; CNAME record creates a domain alias (and AAAA maps to IPv6)"
+    ],
+    "options_hi": [
+      "MX IPv4 हेतु",
+      "NS IPv4 हेतु",
+      "CNAME MAC हेतु",
+      "A रिकॉर्ड IPv4 पते से जोड़ता है; CNAME रिकॉर्ड दूसरे डोमेन का उपनाम बनाता है (AAAA IPv6 हेतु)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "A=IPv4, AAAA=IPv6, CNAME=canonical alias, MX=mail exchanger, TXT=verification/SPF.",
+    "explanation_hi": "A रिकॉर्ड IPv4 पते, AAAA IPv6 पते, CNAME डोमेन उपनाम और MX ईमेल सर्वर के लिए होता है।",
+    "shortcut_en": "A=IPv4, AAAA=IPv6, CNAME=canonical alias, MX=mail exchanger, TXT=verification/SPF.",
+    "shortcut_hi": "A रिकॉर्ड IPv4 पते, AAAA IPv6 पते, CNAME डोमेन उपनाम और MX ईमेल सर्वर के लिए होता है।",
+    "formula_text": "A=IPv4 | AAAA=IPv6 | CNAME=Alias | MX=Mail",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Java Programming",
+    "topic_name": "HashMap Contract hashCode & equals",
+    "difficulty": "hard",
+    "question_en": "In Java, if you override equals() on a custom class Employee used as a HashMap key WITHOUT overriding hashCode(), what subtle bug happens?",
+    "question_hi": "जावा में यदि HashMap कुंजी के रूप में प्रयुक्त कस्टम क्लास Employee में आप equals() को ओवरराइड करते हैं परंतु hashCode() को ओवरराइड नहीं करते, तो कौन-सा गंभीर बग उत्पन्न होगा?",
+    "options_en": [
+      "The JVM throws a Compile-Time Syntax Error",
+      "Two logically equal Employee objects produce different default Object.hashCode() bucket indices, so map.get(new Employee(id)) fails to find the entry (returns null)",
+      "HashMap automatically calls toString() as fallback key",
+      "equals() always returns false inside HashMap"
+    ],
+    "options_hi": [
+      "कंपाइल त्रुटि आएगी",
+      "दो तार्किक रूप से समान Employee ऑब्जेक्ट भिन्न हैश बकेट में चले जाएंगे, जिससे map.get() डेटा होने पर भी null लौटाएगा",
+      "HashMap स्वतः toString() उपयोग करेगा",
+      "equals() सदैव false देगा"
+    ],
+    "correct_option": 1,
+    "explanation_en": "The Java Object contract mandates: if a.equals(b) is true, a.hashCode() MUST equal b.hashCode(). HashMap checks hash bucket before equals().",
+    "explanation_hi": "जावा का अनुबंध कहता है कि यदि दो ऑब्जेक्ट equals() से समान हैं, तो उनका hashCode() भी समान होना अनिवार्य है अन्यथा HashMap गलत बकेट में खोजेगा।",
+    "shortcut_en": "The Java Object contract mandates: if a.equals(b) is true, a.hashCode() MUST equal b.hashCode(). HashMap checks hash bucket before equals().",
+    "shortcut_hi": "जावा का अनुबंध कहता है कि यदि दो ऑब्जेक्ट equals() से समान हैं, तो उनका hashCode() भी समान होना अनिवार्य है अन्यथा HashMap गलत बकेट में खोजे",
+    "formula_text": "equals() true => MUST have identical hashCode()",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Java Programming",
+    "topic_name": "Java Thread Deadlock Prevention",
+    "difficulty": "hard",
+    "question_en": "Thread T1 locks Resource A then attempts to lock B; Thread T2 locks B then attempts to lock A. What minimal code change eliminates this Java deadlock permanently?",
+    "question_hi": "थ्रेड T1 पहले संसाधन A और फिर B को लॉक करता है; थ्रेड T2 पहले B और फिर A को लॉक करता है। किस न्यूनतम कोड सुधार से यह जावा डेडलॉक स्थायी रूप से समाप्त हो जाएगा?",
+    "options_en": [
+      "Mark both run() methods as volatile",
+      "Replace synchronized blocks with wait() before locking",
+      "Enforce a strict global lock acquisition ordering so BOTH T1 and T2 always acquire lock A before lock B",
+      "Increase JVM heap memory -Xmx"
+    ],
+    "options_hi": [
+      "दोनों को volatile बनाकर",
+      "लॉक से पहले wait() लिखकर",
+      "एक कठोर वैश्विक लॉक क्रम लागू करके ताकि T1 और T2 दोनों सदैव पहले लॉक A और फिर लॉक B प्राप्त करें",
+      "हीप मेमोरी बढ़ाकर"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Consistent global lock ordering prevents the Circular Wait condition across all threads.",
+    "explanation_hi": "सभी थ्रेड्स द्वारा समान वैश्विक क्रम (पहले A, फिर B) में लॉक लेने से सर्कुलर वेट समाप्त होकर डेडलॉक असंभव हो जाता है।",
+    "shortcut_en": "Consistent global lock ordering prevents the Circular Wait condition across all threads.",
+    "shortcut_hi": "सभी थ्रेड्स द्वारा समान वैश्विक क्रम (पहले A, फिर B) में लॉक लेने से सर्कुलर वेट समाप्त होकर डेडलॉक असंभव हो जाता है।",
+    "formula_text": "Global Lock Ordering eliminates Circular Wait deadlock",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Java Programming",
+    "topic_name": "Functional Interfaces & Lambdas",
+    "difficulty": "hard",
+    "question_en": "Which exact requirement defines a Java Functional Interface eligible to be the target type of a Lambda expression (e.g., Runnable, Comparator, Predicate)?",
+    "question_hi": "जावा फंक्शनल इंटरफेस (जिसे लैम्ब्डा एक्सप्रेशन का लक्ष्य बनाया जा सके, जैसे Runnable या Predicate) के लिए कौन-सी सटीक शर्त अनिवार्य है?",
+    "options_en": [
+      "It must contain strictly ONE abstract method (any number of default, static, or Object methods are allowed)",
+      "It must have zero methods of any kind (marker interface)",
+      "It cannot declare any default methods",
+      "It must extend java.lang.Thread"
+    ],
+    "options_hi": [
+      "इसमें ठीक एक ही अमूर्त विधि (Single Abstract Method) होनी चाहिए (default व static विधियाँ कितनी भी हो सकती हैं)",
+      "इसमें शून्य विधियाँ होनी चाहिए",
+      "default विधि नहीं हो सकती",
+      "Thread को extend करे"
+    ],
+    "correct_option": 0,
+    "explanation_en": "@FunctionalInterface enforces the Single Abstract Method (SAM) rule at compile time.",
+    "explanation_hi": "फंक्शनल इंटरफेस में ठीक एक अमूर्त विधि (SAM) होना आवश्यक है; default या static विधियों से यह बाधित नहीं होता।",
+    "shortcut_en": "@FunctionalInterface enforces the Single Abstract Method (SAM) rule at compile time.",
+    "shortcut_hi": "फंक्शनल इंटरफेस में ठीक एक अमूर्त विधि (SAM) होना आवश्यक है; default या static विधियों से यह बाधित नहीं होता।",
+    "formula_text": "Functional Interface = Strictly 1 abstract method (SAM)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Web Technologies",
+    "topic_name": "JavaScript Event Loop Ordering Trace",
+    "difficulty": "hard",
+    "question_en": "Predict the exact console output sequence of: console.log(\"1\"); setTimeout(() => console.log(\"2\"), 0); Promise.resolve().then(() => console.log(\"3\")); console.log(\"4\");",
+    "question_hi": "निम्नलिखित जावास्क्रिप्ट कोड का सटीक कंसोल आउटपुट क्रम बताइए: console.log(\"1\"); setTimeout(() => console.log(\"2\"), 0); Promise.resolve().then(() => console.log(\"3\")); console.log(\"4\");",
+    "options_en": [
+      "1, 2, 3, 4",
+      "1, 3, 4, 2",
+      "1, 4, 2, 3",
+      "1, 4, 3, 2"
+    ],
+    "options_hi": [
+      "1, 2, 3, 4",
+      "1, 3, 4, 2",
+      "1, 4, 2, 3",
+      "1, 4, 3, 2"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Synchronous logs run first (\"1\", \"4\"). Next, Microtask Queue runs resolved Promise (\"3\") BEFORE Macrotask setTimeout (\"2\").",
+    "explanation_hi": "पहले सिंक्रोनस कोड (\"1\", \"4\") चलता है, फिर माइक्रोटास्क कतार (\"3\" - Promise), और अंत में मैक्रोटास्क (\"2\" - setTimeout)।",
+    "shortcut_en": "Synchronous logs run first (\"1\", \"4\"). Next, Microtask Queue runs resolved Promise (\"3\") BEFORE Macrotask setTimeout (\"2\").",
+    "shortcut_hi": "पहले सिंक्रोनस कोड (\"1\", \"4\") चलता है, फिर माइक्रोटास्क कतार (\"3\" - Promise), और अंत में मैक्रोटास्क (\"2\" - setTimeout)।",
+    "formula_text": "Sync (1, 4) -> Microtask (3) -> Macrotask (2)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Web Technologies",
+    "topic_name": "XSS vs CSRF Security",
+    "difficulty": "hard",
+    "question_en": "Compare Cross-Site Scripting (XSS) and Cross-Site Request Forgery (CSRF) regarding how each attacks a web application:",
+    "question_hi": "क्रॉस-साइट स्क्रिप्टिंग (XSS) और क्रॉस-साइट रिक्वेस्ट फोर्जरी (CSRF) वेब एप्लिकेशन पर किस प्रकार भिन्न आक्रमण करते हैं?",
+    "options_en": [
+      "XSS injects malicious client scripts into a trusted site to steal data/act in the victim browser; CSRF tricks an authenticated user browser into sending unintended state-changing requests to a target site",
+      "XSS targets only backend SQL servers; CSRF targets CSS files",
+      "CSRF injects JavaScript into HTML DOM; XSS relies on forged cookies",
+      "Both are completely prevented merely by adding SSL/HTTPS"
+    ],
+    "options_hi": [
+      "XSS किसी विश्वसनीय साइट में दुर्भावनापूर्ण स्क्रिप्ट डालता है; CSRF प्रमाणित उपयोगकर्ता के ब्राउज़र का दुरुपयोग कर दूसरी साइट को अनचाहा अनुरोध भेजता है",
+      "XSS केवल SQL पर हमला करता है",
+      "CSRF DOM में JS डालता है",
+      "दोनों केवल HTTPS से रुक जाते हैं"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Mitigate XSS with output escaping/CSP/HttpOnly; mitigate CSRF with anti-CSRF tokens and SameSite=Lax/Strict cookies.",
+    "explanation_hi": "XSS से बचने हेतु इनपुट/आउटपुट सैनिटाइजेशन व CSP, तथा CSRF से बचने हेतु Anti-CSRF टोकन व SameSite कुकी का उपयोग होता है।",
+    "shortcut_en": "Mitigate XSS with output escaping/CSP/HttpOnly; mitigate CSRF with anti-CSRF tokens and SameSite=Lax/Strict cookies.",
+    "shortcut_hi": "XSS से बचने हेतु इनपुट/आउटपुट सैनिटाइजेशन व CSP, तथा CSRF से बचने हेतु Anti-CSRF टोकन व SameSite कुकी का उपयोग होता है।",
+    "formula_text": "XSS = Inject malicious JS | CSRF = Forge authenticated request",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Web Technologies",
+    "topic_name": "JWT Structure & Tamper Proofing",
+    "difficulty": "hard",
+    "question_en": "A JSON Web Token (JWT) consists of Header.Payload.Signature encoded in Base64Url. Does standard signed JWT (JWS) encrypt the Payload so users cannot decode it?",
+    "question_hi": "एक JWT (Header.Payload.Signature) Base64Url में एन्कोडेड होता है। क्या मानक हस्ताक्षरित JWT पेलोड को एन्क्रिप्ट करता है ताकि कोई उसे डिकोड न कर सके?",
+    "options_en": [
+      "Yes, Base64Url is strong 256-bit AES encryption",
+      "No: Base64Url Payload is readable by anyone; the Signature guarantees integrity (detects tampering) rather than confidentiality",
+      "Yes, only the server CPU can read the JSON payload",
+      "No, anyone can edit claims without breaking the signature"
+    ],
+    "options_hi": [
+      "हाँ, Base64Url AES एन्क्रिप्शन है",
+      "नहीं: Base64Url पेलोड कोई भी पढ़ सकता है; सिग्नेचर गोपनीयता नहीं बल्कि अखंडता (छेड़छाड़ से सुरक्षा) सुनिश्चित करता है",
+      "हाँ, केवल सर्वर पढ़ सकता है",
+      "कोई भी क्लेम बदल सकता है"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Never store secrets (like passwords) in a signed JWT payload; anyone decoding Base64 can read claims, yet modifying any bit invalidates the HMAC/RSA signature.",
+    "explanation_hi": "JWT पेलोड केवल Base64Url एन्कोडेड होता है (एन्क्रिप्टेड नहीं), अतः इसमें पासवर्ड न रखें; किंतु डिजिटल सिग्नेचर किसी भी बदलाव को तुरंत पकड़ लेता है।",
+    "shortcut_en": "Never store secrets (like passwords) in a signed JWT payload; anyone decoding Base64 can read claims, yet modifying any bit invalidates the ",
+    "shortcut_hi": "JWT पेलोड केवल Base64Url एन्कोडेड होता है (एन्क्रिप्टेड नहीं), अतः इसमें पासवर्ड न रखें; किंतु डिजिटल सिग्नेचर किसी भी बदलाव को तुरंत पकड़ ल",
+    "formula_text": "JWT JWS = Integrity (signed), NOT Confidentiality (Base64 is public!)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Java Programming",
+    "topic_name": "JVM Generics Type Erasure",
+    "difficulty": "hard",
+    "question_en": "How does Java implement Generics (such as List<String> vs List<Integer>) during compilation?",
+    "question_hi": "जावा कंपाइलेशन के दौरान जेनेरिक्स (जैसे List<String> बनाम List<Integer>) को कैसे कार्यान्वित करता है?",
+    "options_en": [
+      "Java generates distinct native machine classes for every type like C++ templates",
+      "Generic type info creates separate runtime List<String>.class files",
+      "Type Erasure: the compiler enforces type checks at compile time and erases type parameters to raw types/Object (or bounds) in bytecode",
+      "JVM ignores generics at compile time and checks only at runtime"
+    ],
+    "options_hi": [
+      "C++ टेम्पलेट की तरह अलग क्लास बनाता है",
+      "अलग .class फाइलें बनती हैं",
+      "टाइप इरेज़र (Type Erasure): कंपाइलर कंपाइल समय पर प्रकार जांचता है और बाइटकोड में टाइप पैरामीटर को Object/सीमा में बदल देता है",
+      "कंपाइल पर जांच नहीं होती"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Because of Type Erasure, runtime checks like obj instanceof List<String> or new T() are disallowed in Java.",
+    "explanation_hi": "टाइप इरेज़र के कारण रनटाइम पर List<String> और List<Integer> समान बाइटकोड क्लास में रहते हैं।",
+    "shortcut_en": "Because of Type Erasure, runtime checks like obj instanceof List<String> or new T() are disallowed in Java.",
+    "shortcut_hi": "टाइप इरेज़र के कारण रनटाइम पर List<String> और List<Integer> समान बाइटकोड क्लास में रहते हैं।",
+    "formula_text": "Java Generics = Compile-time check + Type Erasure in bytecode",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Web Technologies",
+    "topic_name": "Critical Rendering Path & Reflow",
+    "difficulty": "hard",
+    "question_en": "In browser rendering performance, why is animating CSS transform: translateX() far smoother (60/120 fps) than animating CSS left or width?",
+    "question_hi": "ब्राउज़र रेंडरिंग प्रदर्शन में CSS left या width को एनीमेट करने की तुलना में CSS transform: translateX() को एनीमेट करना बहुत अधिक स्मूथ क्यों होता है?",
+    "options_en": [
+      "transform disables DOM JavaScript events",
+      "left forces network re-download of stylesheets",
+      "width is unsupported in modern Flexbox",
+      "transform skips Layout (Reflow) and Paint stages, executing directly on the GPU Compositor thread"
+    ],
+    "options_hi": [
+      "transform JS इवेंट रोकता है",
+      "left CSS डाउनलोड कराता है",
+      "width फ्लेक्सबॉक्स में नहीं चलता",
+      "transform लेआउट (Reflow) और पेंट चरणों को छोड़कर सीधे GPU कम्पोज़िटर थ्रेड पर चलता है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Layout (geometry) -> Paint (pixels) -> Composite (layers): modifying transform or opacity only triggers Composite.",
+    "explanation_hi": "left/width पूरे पेज का लेआउट (Reflow) व पेंट दोबारा कराते हैं, जबकि transform व opacity सीधे GPU कम्पोज़िटिंग से 60fps+ पर चलते हैं।",
+    "shortcut_en": "Layout (geometry) -> Paint (pixels) -> Composite (layers): modifying transform or opacity only triggers Composite.",
+    "shortcut_hi": "left/width पूरे पेज का लेआउट (Reflow) व पेंट दोबारा कराते हैं, जबकि transform व opacity सीधे GPU कम्पोज़िटिंग से 60fps+ पर चलते हैं।",
+    "formula_text": "transform/opacity -> Composite only (GPU) | width/left -> Reflow + Paint",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Java Programming",
+    "topic_name": "Singleton Thread-Safe Double-Checked",
+    "difficulty": "hard",
+    "question_en": "In Java Double-Checked Locking for a lazy thread-safe Singleton, why MUST the static instance field be declared volatile?",
+    "question_hi": "जावा में थ्रेड-सेफ सिंगलटन के लिए डबल-चेक्ड लॉकिंग में static instance फील्ड को volatile घोषित करना क्यों अनिवार्य है?",
+    "options_en": [
+      "Because volatile makes constructor calls atomic for free",
+      "To prevent instruction reordering by CPU/JIT so another thread never sees a non-null yet partially constructed Singleton object",
+      "Because synchronized methods cannot assign static fields without volatile",
+      "To store the Singleton on disk rather than heap"
+    ],
+    "options_hi": [
+      "क्योंकि volatile कंस्ट्रक्टर एटॉमिक बनाता है",
+      "CPU/JIT द्वारा निर्देशों के पुनर्व्यवस्थापन (Reordering) को रोकने हेतु, ताकि किसी थ्रेड को अधूरा निर्मित ऑब्जेक्ट न दिखे",
+      "synchronized में static असाइन नहीं होता",
+      "डिस्क पर रखने हेतु"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Object allocation involves allocate -> initialize -> assign reference; without volatile, JIT may reorder assign before initialize!",
+    "explanation_hi": "volatile मेमोरी हैपन्स-बिफोर गारंटी देकर अधूरे ऑब्जेक्ट के संदर्भ को अन्य थ्रेड्स को दिखने से रोकता है।",
+    "shortcut_en": "Object allocation involves allocate -> initialize -> assign reference; without volatile, JIT may reorder assign before initialize!",
+    "shortcut_hi": "volatile मेमोरी हैपन्स-बिफोर गारंटी देकर अधूरे ऑब्जेक्ट के संदर्भ को अन्य थ्रेड्स को दिखने से रोकता है।",
+    "formula_text": "Double-Checked Locking Singleton requires volatile",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.C.A.",
+    "subject_name": "Computer Science",
+    "chapter_name": "B.C.A. — Web Technologies",
+    "topic_name": "HTTP/2 Multiplexing vs HTTP/1.1",
+    "difficulty": "hard",
+    "question_en": "What major transport-level bottleneck of HTTP/1.1 did HTTP/2 solve using binary framing and multiplexing?",
+    "question_hi": "HTTP/2 ने बाइनरी फ्रेमिंग और मल्टीप्लेक्सिंग का उपयोग करके HTTP/1.1 की किस बड़ी सीमा का समाधान किया?",
+    "options_en": [
+      "Application-layer Head-of-Line (HoL) blocking over a single TCP connection, enabling concurrent interleaved streams without 6+ parallel TCP connections",
+      "HTTP/2 eliminated IP addresses completely",
+      "HTTP/2 ran exclusively over unencrypted port 21",
+      "HTTP/2 removed HTTP headers entirely"
+    ],
+    "options_hi": [
+      "एक ही TCP कनेक्शन पर एप्लिकेशन-परत Head-of-Line (HoL) ब्लॉकिंग को दूर कर समानांतर इंटरलीव्ड स्ट्रीमिंग संभव बनाई",
+      "IP पते समाप्त किए",
+      "पोर्ट 21 पर चला",
+      "हेडर हटा दिए"
+    ],
+    "correct_option": 0,
+    "explanation_en": "HTTP/2 multiplexes dozens of parallel request/response streams over one TCP connection with HPACK header compression (HTTP/3 later moves to QUIC/UDP to fix TCP HoL).",
+    "explanation_hi": "HTTP/2 एक ही TCP कनेक्शन पर कई अनुरोध-प्रतिक्रिया स्ट्रीम एक साथ भेजकर HTTP/1.1 की HoL ब्लॉकिंग दूर करता है (HTTP/3 ने QUIC पर जाकर TCP HoL भी हटाया)।",
+    "shortcut_en": "HTTP/2 multiplexes dozens of parallel request/response streams over one TCP connection with HPACK header compression (HTTP/3 later moves to ",
+    "shortcut_hi": "HTTP/2 एक ही TCP कनेक्शन पर कई अनुरोध-प्रतिक्रिया स्ट्रीम एक साथ भेजकर HTTP/1.1 की HoL ब्लॉकिंग दूर करता है (HTTP/3 ने QUIC पर जाकर TCP HoL ",
+    "formula_text": "HTTP/2 = Multiplexing + Binary framing + HPACK over TCP",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "gate-2026",
+      "cuet-ug"
+    ]
+  }
+]

@@ -266,3 +266,17 @@
 - **Milestone 2F Checkpoint 7 (`batch-159.json` through `batch-168.json`, +500 new questions → 8,892 live total)**:
   - Covered JEE Main & NEET UG Physics/Chemistry/Mathematics/Biology (Botany & Zoology), GATE 2026 General Aptitude, Engineering Math & CS Core, CUET UG Domain (Accountancy, Business Studies, Macroeconomics, Polity, History) & General Test, plus High-Weightage PCM Numericals.
   - `#17 question_exam_map`: `+1,050` links (`37,343` total mappings); `build-tests-from-bank.mjs` assembled sectionals across `jee-main`, `neet-ug`, `gate-2026`, `cuet-ug` (`1,039` total `mock_tests`). Verified `TS_FILES_FOUND=0` and `npx eslint src` clean.
+| 2026-12-16T14:02:19.744Z | `content/batches/batch-169.json` | `published` | 50 | 50 | 0 | 0 | 50 | 100 links (`cuet-ug`, `gate-2026`) |
+| 2026-12-16T14:02:29.336Z | `content/batches/batch-170.json` | `published` | 50 | 50 | 0 | 0 | 50 | 100 links (`cuet-ug`, `gate-2026`) |
+| 2026-12-16T14:02:38.894Z | `content/batches/batch-171.json` | `published` | 50 | 50 | 0 | 0 | 50 | 100 links (`cuet-ug`, `gate-2026`) |
+| 2026-12-16T14:02:51.248Z | `content/batches/batch-172.json` | `published` | 50 | 50 | 0 | 0 | 50 | 100 links (`cuet-ug`, `gate-2026`) |
+| 2026-12-16T14:03:02.394Z | `content/batches/batch-173.json` | `published` | 50 | 50 | 0 | 0 | 50 | 100 links (`cuet-ug`, `jee-main`) |
+| 2026-12-16T14:03:16.650Z | `content/batches/batch-174.json` | `published` | 50 | 50 | 0 | 0 | 50 | 150 links (`cuet-ug`, `jee-main`, `neet-ug`) |
+| 2026-12-16T14:03:30.780Z | `content/batches/batch-175.json` | `published` | 50 | 50 | 0 | 0 | 50 | 100 links (`cuet-ug`, `jee-main`) |
+| 2026-12-16T14:03:43.270Z | `content/batches/batch-176.json` | `published` | 50 | 50 | 0 | 0 | 50 | 100 links (`cuet-ug`, `neet-ug`) |
+| 2026-12-16T14:03:56.039Z | `content/batches/batch-177.json` | `published` | 50 | 50 | 0 | 0 | 50 | 100 links (`cuet-ug`, `neet-ug`) |
+| 2026-12-16T14:04:08.460Z | `content/batches/batch-178.json` | `published` | 50 | 50 | 0 | 0 | 50 | 100 links (`cuet-ug`, `gate-2026`) |
+
+- **Milestone 2F Checkpoint 8 (`batch-169.json` through `batch-178.json`, +500 new questions → 9,392 live total)**:
+  - Covered University NEP-2020 Core across `B.C.A.` (C/OOP, Digital Electronics, OS/DBMS, Data Structures, Computer Networks, Java/Web Tech, Software Engg, AI/Cloud/Data Mining) and `B.Sc.` (Calculus, Linear Algebra, Mechanics, Optics, Electromagnetism, Quantum, Organic/Physical/Inorganic Chemistry, Botany, Zoology), cross-mapped to `gate-2026`, `jee-main`, `neet-ug`, and `cuet-ug`.
+  - `#17 question_exam_map`: `+1,050` links (`38,393` total mappings); ran `align-2026-mocks-and-university.mjs` + `build-tests-from-bank.mjs` (`1,058` total `mock_tests`; `bca` expanded from `21` to `26` mocks across `24` subjects). Verified `TS_FILES_FOUND=0`.

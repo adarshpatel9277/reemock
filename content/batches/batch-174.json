@@ -1,0 +1,1702 @@
+[
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Physical Chemistry",
+    "topic_name": "Quantum Chemistry Postulates",
+    "difficulty": "easy",
+    "question_en": "What is the physical condition for an atomic orbital wavefunction psi to be normalized over all 3D space?",
+    "question_hi": "संपूर्ण त्रि-आयामी आकाश में किसी परमाण्विक कक्षक तरंगफलन psi के प्रसामान्यीकृत (Normalized) होने की भौतिक शर्त क्या है?",
+    "options_en": [
+      "Integral of |psi|^2 dV over all space equals 1",
+      "Integral of psi dV equals 0",
+      "psi vanishes at origin always",
+      "Integral of |psi|^2 dV equals infinity"
+    ],
+    "options_hi": [
+      "संपूर्ण आकाश में |psi|^2 dV का समाकल 1 के बराबर हो",
+      "psi dV = 0",
+      "मूल बिंदु पर 0",
+      "अनंत"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Total probability of finding the electron somewhere in the universe must equal 100% = 1.",
+    "explanation_hi": "पूरे ब्रह्मांड में इलेक्ट्रॉन मिलने की कुल प्रायिकता 1 होनी आवश्यक है, अतः int |psi|^2 dV = 1।",
+    "shortcut_en": "Total probability of finding the electron somewhere in the universe must equal 100% = 1.",
+    "shortcut_hi": "पूरे ब्रह्मांड में इलेक्ट्रॉन मिलने की कुल प्रायिकता 1 होनी आवश्यक है, अतः int |psi|^2 dV = 1।",
+    "formula_text": "Normalization: int |psi|^2 dV = 1",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Physical Chemistry",
+    "topic_name": "Degeneracy of Hydrogen Orbitals",
+    "difficulty": "easy",
+    "question_en": "In a single-electron hydrogen atom (ignoring spin-orbit coupling), what is the total spatial orbital degeneracy of the n = 4 principal energy level?",
+    "question_hi": "एक-इलेक्ट्रॉन हाइड्रोजन परमाणु में मुख्य ऊर्जा स्तर n = 4 की कुल कक्षीय अपभ्रष्टता (Orbital degeneracy) कितनी होती है?",
+    "options_en": [
+      "4",
+      "8",
+      "32",
+      "16"
+    ],
+    "options_hi": [
+      "4",
+      "8",
+      "32",
+      "16"
+    ],
+    "correct_option": 3,
+    "explanation_en": "In hydrogenic atoms, energy depends only on n, so all n^2 = 4^2 = 16 orbitals (one 4s, three 4p, five 4d, seven 4f) are degenerate.",
+    "explanation_hi": "हाइड्रोजन में ऊर्जा केवल n पर निर्भर करती है, अतः n^2 = 16 कक्षक समान ऊर्जा वाले होते हैं।",
+    "shortcut_en": "In hydrogenic atoms, energy depends only on n, so all n^2 = 4^2 = 16 orbitals (one 4s, three 4p, five 4d, seven 4f) are degenerate.",
+    "shortcut_hi": "हाइड्रोजन में ऊर्जा केवल n पर निर्भर करती है, अतः n^2 = 16 कक्षक समान ऊर्जा वाले होते हैं।",
+    "formula_text": "H-atom orbital degeneracy = n^2",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Physical Chemistry",
+    "topic_name": "Gibb Phase Rule",
+    "difficulty": "easy",
+    "question_en": "Write the standard Gibbs Phase Rule equation relating Degrees of Freedom (F), Components (C), and Phases (P) when pressure and temperature are both variable.",
+    "question_hi": "जब दाब व तापमान दोनों चर हों, तो स्वतंत्रता की कोटि (F), घटक (C) और प्रावस्थाओं (P) को जोड़ने वाला मानक गिब्स प्रावस्था नियम क्या है?",
+    "options_en": [
+      "F = C + P - 2",
+      "F = C - P + 2",
+      "F = P - C + 2",
+      "F = C - P + 1"
+    ],
+    "options_hi": [
+      "F = C + P - 2",
+      "F = C - P + 2",
+      "F = P - C + 2",
+      "F = C - P + 1"
+    ],
+    "correct_option": 1,
+    "explanation_en": "At the triple point of a pure 1-component water system (C=1, P=3), F = 1 - 3 + 2 = 0 (invariant).",
+    "explanation_hi": "गिब्स प्रावस्था नियम F = C - P + 2 है (शुद्ध जल के त्रिक बिंदु पर C=1, P=3 => F = 0)।",
+    "shortcut_en": "At the triple point of a pure 1-component water system (C=1, P=3), F = 1 - 3 + 2 = 0 (invariant).",
+    "shortcut_hi": "गिब्स प्रावस्था नियम F = C - P + 2 है (शुद्ध जल के त्रिक बिंदु पर C=1, P=3 => F = 0)।",
+    "formula_text": "Gibbs Phase Rule: F = C - P + 2 (Condensed: C - P + 1)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Physical Chemistry",
+    "topic_name": "Spectroscopy Electromagnetic Order",
+    "difficulty": "easy",
+    "question_en": "In molecular spectroscopy, rotational transitions (microwave) vs vibrational transitions (IR) vs electronic transitions (UV-Vis) require increasing photon energy in which order?",
+    "question_hi": "आण्विक स्पेक्ट्रोस्कोपी में घूर्णन (माइक्रोवेव), कंपन (IR) और इलेक्ट्रॉनिक (UV-Vis) संक्रमणों के लिए आवश्यक फोटॉन ऊर्जा का बढ़ता क्रम क्या है?",
+    "options_en": [
+      "Electronic < Vibrational < Rotational",
+      "Vibrational < Rotational < Electronic",
+      "Rotational (Microwave) < Vibrational (Infrared) < Electronic (UV-Visible)",
+      "Rotational < Electronic < Vibrational"
+    ],
+    "options_hi": [
+      "इलेक्ट्रॉनिक < कंपन < घूर्णन",
+      "कंपन < घूर्णन < इलेक्ट्रॉनिक",
+      "घूर्णन (माइक्रोवेव) < कंपन (अवरक्त IR) < इलेक्ट्रॉनिक (UV-दृश्य)",
+      "घूर्णन < इलेक्ट्रॉनिक < कंपन"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Delta E_electronic >> Delta E_vibrational >> Delta E_rotational (roughly 1000 : 10 : 1 factor steps).",
+    "explanation_hi": "ऊर्जा अंतराल का बढ़ता क्रम है: घूर्णन (माइक्रोवेव) < कंपन (IR) < इलेक्ट्रॉनिक (UV-Vis)।",
+    "shortcut_en": "Delta E_electronic >> Delta E_vibrational >> Delta E_rotational (roughly 1000 : 10 : 1 factor steps).",
+    "shortcut_hi": "ऊर्जा अंतराल का बढ़ता क्रम है: घूर्णन (माइक्रोवेव) < कंपन (IR) < इलेक्ट्रॉनिक (UV-Vis)।",
+    "formula_text": "E_rot (MW) < E_vib (IR) < E_elec (UV-Vis)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Inorganic Chemistry",
+    "topic_name": "HSAB Hard-Soft Acid Base",
+    "difficulty": "easy",
+    "question_en": "According to Pearson HSAB principle, hard acids prefer to bind to:",
+    "question_hi": "पियर्सन के HSAB (कठोर-मृदु अम्ल-क्षार) सिद्धांत के अनुसार कठोर अम्ल (Hard Acids) किससे बंध बनाना पसंद करते हैं?",
+    "options_en": [
+      "Hard bases (ionic/electrostatic bonding, e.g., F-, O2-, OH-)",
+      "Soft bases only (e.g., I-, S2-, CO)",
+      "Neutral noble gases only",
+      "Heavy polarizable ligands exclusively"
+    ],
+    "options_hi": [
+      "कठोर क्षारों से (जैसे F-, O2-, OH- के साथ आयनिक बंध)",
+      "केवल मृदु क्षारों से",
+      "उत्कृष्ट गैसों से",
+      "भारी ध्रुवणीय लिगैंड्स से"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Hard-Hard (small, high-charge, low-polarizability like Al3+ + F-) and Soft-Soft (large, polarizable, covalent like Hg2+ + S2- or I-) form the most stable complexes.",
+    "explanation_hi": "पियर्सन नियम: कठोर अम्ल कठोर क्षारों के साथ और मृदु अम्ल मृदु क्षारों (जैसे Hg2+ + S2-) के साथ सर्वाधिक स्थायी यौगिक बनाते हैं।",
+    "shortcut_en": "Hard-Hard (small, high-charge, low-polarizability like Al3+ + F-) and Soft-Soft (large, polarizable, covalent like Hg2+ + S2- or I-) form th",
+    "shortcut_hi": "पियर्सन नियम: कठोर अम्ल कठोर क्षारों के साथ और मृदु अम्ल मृदु क्षारों (जैसे Hg2+ + S2-) के साथ सर्वाधिक स्थायी यौगिक बनाते हैं।",
+    "formula_text": "HSAB: Hard likes Hard (F-, O2-) | Soft likes Soft (I-, S2-)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Inorganic Chemistry",
+    "topic_name": "18-Electron Rule Organometallics",
+    "difficulty": "easy",
+    "question_en": "How many total valence electrons surround the central Chromium atom in the neutral carbonyl complex Cr(CO)6 (Cr atomic number 24)?",
+    "question_hi": "उदासीन कार्बोनिल संकुल Cr(CO)6 में केंद्रीय क्रोमियम (Cr, परमाणु संख्या 24) के चारों ओर कुल कितने संयोजकता इलेक्ट्रॉन होते हैं?",
+    "options_en": [
+      "12 electrons",
+      "16 electrons",
+      "18 electrons",
+      "24 electrons"
+    ],
+    "options_hi": [
+      "12 इलेक्ट्रॉन",
+      "16 इलेक्ट्रॉन",
+      "18 इलेक्ट्रॉन",
+      "24 इलेक्ट्रॉन"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Cr (Group 6) supplies 6 valence electrons + 6 CO ligands * 2 electrons each (12) = 18 electrons (obeys Sidgwick EAN / 18-electron rule).",
+    "explanation_hi": "Cr के 6 संयोजकता इलेक्ट्रॉन + 6 CO लिगैंड्स से 12 इलेक्ट्रॉन = कुल 18 इलेक्ट्रॉन (18-इलेक्ट्रॉन नियम का पालन)।",
+    "shortcut_en": "Cr (Group 6) supplies 6 valence electrons + 6 CO ligands * 2 electrons each (12) = 18 electrons (obeys Sidgwick EAN / 18-electron rule).",
+    "shortcut_hi": "Cr के 6 संयोजकता इलेक्ट्रॉन + 6 CO लिगैंड्स से 12 इलेक्ट्रॉन = कुल 18 इलेक्ट्रॉन (18-इलेक्ट्रॉन नियम का पालन)।",
+    "formula_text": "18e Rule: Metal group e- + sum(ligand donations)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Inorganic Chemistry",
+    "topic_name": "Bioinorganic Chlorophyll vs Haem",
+    "difficulty": "easy",
+    "question_en": "Which metal ions sit at the center of the tetrapyrrole macrocycle rings in Chlorophyll and Haemoglobin respectively?",
+    "question_hi": "क्लोरोफिल और हीमोग्लोबिन के टेट्रापायरॉल वलयों के केंद्र में क्रमशः कौन-से धातु आयन स्थित होते हैं?",
+    "options_en": [
+      "Fe2+ in Chlorophyll and Mg2+ in Haemoglobin",
+      "Co3+ in Chlorophyll and Cu2+ in Haemoglobin",
+      "Mg2+ in Chlorophyll (porphyrin/chlorin) and Fe2+ in Haemoglobin",
+      "Zn2+ in Chlorophyll and Mn2+ in Haemoglobin"
+    ],
+    "options_hi": [
+      "क्लोरोफिल में Fe2+",
+      "Co3+ और Cu2+",
+      "क्लोरोफिल में Mg2+ और हीमोग्लोबिन में Fe2+",
+      "Zn2+ और Mn2+"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Mg2+ coordinates the chlorin ring in Chlorophyll; Fe2+ coordinates protoporphyrin IX in Haemoglobin/Myoglobin; Co sits in Vitamin B12.",
+    "explanation_hi": "क्लोरोफिल में Mg2+, हीमोग्लोबिन में Fe2+ और विटामिन B12 में कोबाल्ट (Co) पाया जाता है।",
+    "shortcut_en": "Mg2+ coordinates the chlorin ring in Chlorophyll; Fe2+ coordinates protoporphyrin IX in Haemoglobin/Myoglobin; Co sits in Vitamin B12.",
+    "shortcut_hi": "क्लोरोफिल में Mg2+, हीमोग्लोबिन में Fe2+ और विटामिन B12 में कोबाल्ट (Co) पाया जाता है।",
+    "formula_text": "Chlorophyll=Mg2+ | Haem=Fe2+ | Vit B12=Co | Carbonic anhydrase=Zn2+",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Organic Chemistry",
+    "topic_name": "Aromaticity Huckel Rule",
+    "difficulty": "easy",
+    "question_en": "According to Huckel Rule, how many conjugated planar cyclic pi-electrons must a monocyclic ring possess to be Aromatic?",
+    "question_hi": "हकेल नियम (Huckel Rule) के अनुसार एक समतलीय चक्रीय संयुग्मित वलय के एरोमैटिक होने के लिए उसमें कितने पाई-इलेक्ट्रॉन होने चाहिए?",
+    "options_en": [
+      "(4n + 2) pi-electrons (e.g., 2, 6, 10, 14)",
+      "4n pi-electrons (e.g., 4, 8, 12)",
+      "(2n + 1) pi-electrons",
+      "Any odd number of pi-electrons"
+    ],
+    "options_hi": [
+      "(4n + 2) पाई-इलेक्ट्रॉन (जैसे 2, 6, 10, 14)",
+      "4n पाई-इलेक्ट्रॉन",
+      "(2n + 1) पाई-इलेक्ट्रॉन",
+      "कोई विषम संख्या"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Planar, cyclic, fully conjugated rings with (4n + 2) pi electrons (like benzene=6, cyclopentadienyl anion=6, tropylium cation=6) are aromatic; 4n planar conjugated are anti-aromatic.",
+    "explanation_hi": "समतलीय चक्रीय संयुग्मन के साथ (4n + 2) पाई-इलेक्ट्रॉन होने पर वलय एरोमैटिक होता है (4n होने पर एंटी-एरोमैटिक)।",
+    "shortcut_en": "Planar, cyclic, fully conjugated rings with (4n + 2) pi electrons (like benzene=6, cyclopentadienyl anion=6, tropylium cation=6) are aromati",
+    "shortcut_hi": "समतलीय चक्रीय संयुग्मन के साथ (4n + 2) पाई-इलेक्ट्रॉन होने पर वलय एरोमैटिक होता है (4n होने पर एंटी-एरोमैटिक)।",
+    "formula_text": "Aromatic = Cyclic + Planar + Conjugated + (4n + 2) pi e-",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Organic Chemistry",
+    "topic_name": "Stereochemistry Chiral Center",
+    "difficulty": "easy",
+    "question_en": "What makes a carbon atom a stereogenic chiral center in an organic molecule?",
+    "question_hi": "किसी कार्बनिक अणु में कौन-सा गुण एक कार्बन परमाणु को काइरल केंद्र (Chiral Center) बनाता है?",
+    "options_en": [
+      "sp2-hybridized carbon with a double bond",
+      "sp3-hybridized carbon bonded to four DIFFERENT atoms or groups",
+      "Carbon bonded to two identical methyl groups",
+      "Any terminal -CH3 carbon"
+    ],
+    "options_hi": [
+      "द्वि-आबंधित sp2 कार्बन",
+      "चार भिन्न परमाणुओं या समूहों से जुड़ा sp3-संकरित कार्बन परमाणु",
+      "दो समान मेथिल समूह",
+      "कोई भी -CH3 कार्बन"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Four distinct substituents on tetrahedral sp3 carbon lack an internal plane/center of symmetry, giving non-superimposable mirror-image enantiomers.",
+    "explanation_hi": "चतुष्फलकीय sp3 कार्बन से 4 अलग-अलग समूह जुड़े होने पर वह काइरल केंद्र बन जाता है।",
+    "shortcut_en": "Four distinct substituents on tetrahedral sp3 carbon lack an internal plane/center of symmetry, giving non-superimposable mirror-image enant",
+    "shortcut_hi": "चतुष्फलकीय sp3 कार्बन से 4 अलग-अलग समूह जुड़े होने पर वह काइरल केंद्र बन जाता है।",
+    "formula_text": "Chiral C = 4 distinct groups on sp3 carbon",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Organic Chemistry",
+    "topic_name": "IR Spectroscopy Carbonyl Peak",
+    "difficulty": "easy",
+    "question_en": "In Infrared (IR) absorption spectroscopy, around which characteristic wavenumber region does a strong sharp C=O (carbonyl) stretching band appear?",
+    "question_hi": "अवरक्त (IR) अवशोषण स्पेक्ट्रोस्कोपी में एक तीव्र व तीक्ष्ण C=O (कार्बोनिल) तनन (stretching) बैंड किस अभिलक्षणिक तरंगसंख्या क्षेत्र में प्राप्त होता है?",
+    "options_en": [
+      "~ 3300 to 3500 cm^-1",
+      "~ 2100 to 2250 cm^-1",
+      "~ 600 to 800 cm^-1",
+      "~ 1680 to 1760 cm^-1"
+    ],
+    "options_hi": [
+      "~ 3300 से 3500 cm^-1",
+      "~ 2100 से 2250 cm^-1",
+      "~ 600 से 800 cm^-1",
+      "~ 1680 से 1760 cm^-1"
+    ],
+    "correct_option": 3,
+    "explanation_en": "O-H/N-H appear around 3200-3600 cm^-1; triple bonds C#N/C#C near 2100-2260 cm^-1; strong C=O sits prominently at ~1700 cm^-1.",
+    "explanation_hi": "IR में ~3300 पर O-H/N-H, ~2200 पर त्रि-आबंध, तथा ~1700 cm^-1 (1680-1760) पर तीव्र C=O शिखर आता है।",
+    "shortcut_en": "O-H/N-H appear around 3200-3600 cm^-1; triple bonds C#N/C#C near 2100-2260 cm^-1; strong C=O sits prominently at ~1700 cm^-1.",
+    "shortcut_hi": "IR में ~3300 पर O-H/N-H, ~2200 पर त्रि-आबंध, तथा ~1700 cm^-1 (1680-1760) पर तीव्र C=O शिखर आता है।",
+    "formula_text": "IR: O-H ~3400 | C#C ~2150 | C=O ~1715 cm^-1",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Organic Chemistry",
+    "topic_name": "NMR TMS Reference Standard",
+    "difficulty": "easy",
+    "question_en": "Why is Tetramethylsilane (TMS, Si(CH3)4) chosen as the universal chemical shift standard (delta = 0 ppm) in 1H NMR spectroscopy?",
+    "question_hi": "1H NMR स्पेक्ट्रोस्कोपी में टेट्रामेथिलसिलेन (TMS, Si(CH3)4) को सार्वभौमिक रासायनिक विस्थापन मानक (delta = 0 ppm) क्यों चुना जाता है?",
+    "options_en": [
+      "It contains strongly deshielded aldehyde protons at 10 ppm",
+      "It reacts rapidly with all organic solvents",
+      "It gives a single sharp intense signal from 12 equivalent highly shielded protons upfield of almost all organic protons, is chemically inert, and volatile (bp 27 deg C)",
+      "It has zero symmetry and produces 12 distinct multiplets"
+    ],
+    "options_hi": [
+      "10 ppm पर शिखर देता है",
+      "विलायकों से क्रिया करता है",
+      "यह 12 समतुल्य उच्च परिरक्षित प्रोटॉनों से एकल तीव्र शिखर देता है, रासायनिक रूप से निष्क्रिय तथा वाष्पशील है",
+      "12 अलग शिखर देता है"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Electropositive Silicon shields the 12 CH3 protons strongly so TMS appears at 0 ppm upfield.",
+    "explanation_hi": "सिलिकॉन के कम विद्युत-ऋणात्मक होने से 12 समतुल्य प्रोटॉन अत्यधिक परिरक्षित रहते हैं और delta = 0 ppm पर तीक्ष्ण सिग्नल देते हैं।",
+    "shortcut_en": "Electropositive Silicon shields the 12 CH3 protons strongly so TMS appears at 0 ppm upfield.",
+    "shortcut_hi": "सिलिकॉन के कम विद्युत-ऋणात्मक होने से 12 समतुल्य प्रोटॉन अत्यधिक परिरक्षित रहते हैं और delta = 0 ppm पर तीक्ष्ण सिग्नल देते हैं।",
+    "formula_text": "TMS = 0 ppm (12 shielded equivalent protons, volatile, inert)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Physical Chemistry",
+    "topic_name": "Kohlrausch Law",
+    "difficulty": "easy",
+    "question_en": "According to Kohlrausch Law of Independent Migration of Ions, the limiting molar conductivity Lambda_m^0 of an electrolyte equals:",
+    "question_hi": "आयनों के स्वतंत्र अभिगमन के कोलराउश नियम के अनुसार किसी विद्युत-अपघट्य की सीमांत मोलर चालकता Lambda_m^0 किसके बराबर होती है?",
+    "options_en": [
+      "The product of ionic radii and viscosity only",
+      "The sum of individual limiting ionic conductivities of its cations and anions (nu+ lambda+^0 + nu- lambda-^0)",
+      "Zero at infinite dilution",
+      "Always equal to 100 S cm^2 mol^-1"
+    ],
+    "options_hi": [
+      "त्रिज्या व श्यानता का गुणनफल",
+      "इसके धनायनों और ऋणायनों की व्यक्तिगत सीमांत आयनिक चालकताओं के योग के बराबर",
+      "अनंत तनुता पर शून्य",
+      "सदैव 100"
+    ],
+    "correct_option": 1,
+    "explanation_en": "At infinite dilution interionic attractions vanish, so each ion contributes independently (allowing indirect calculation of weak acid Lambda_m^0 like CH3COOH).",
+    "explanation_hi": "अनंत तनुता पर अंतर-आयनिक आकर्षण समाप्त हो जाते हैं और प्रत्येक आयन स्वतंत्र रूप से चालकता में योगदान देता है।",
+    "shortcut_en": "At infinite dilution interionic attractions vanish, so each ion contributes independently (allowing indirect calculation of weak acid Lambda",
+    "shortcut_hi": "अनंत तनुता पर अंतर-आयनिक आकर्षण समाप्त हो जाते हैं और प्रत्येक आयन स्वतंत्र रूप से चालकता में योगदान देता है।",
+    "formula_text": "Kohlrausch: Lambda^0 = nu+ * lam+^0 + nu- * lam-^0",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Inorganic Chemistry",
+    "topic_name": "Jahn-Teller Distortion",
+    "difficulty": "easy",
+    "question_en": "In an octahedral transition-metal complex, when does strong Jahn-Teller distortion occur?",
+    "question_hi": "अष्टफलकीय संक्रमण-धातु संकुल में प्रबल यान-टेलर विरूपण (Jahn-Teller Distortion) कब होता है?",
+    "options_en": [
+      "Whenever all d-orbitals are completely empty (d0) or completely full (d10)",
+      "Only in perfectly symmetric high-spin d5 octahedral complexes",
+      "Only in tetrahedral complexes with zero ligands",
+      "When the degenerate eg (or t2g) d-orbitals are UNSYMMETRICALLY filled (especially strong in d9 Cu2+ and high-spin d4 Cr2+)"
+    ],
+    "options_hi": [
+      "d0 व d10 में",
+      "उच्च-चक्रण d5 में",
+      "बिना लिगैंड संकुल में",
+      "जब अपभ्रष्ट eg (या t2g) d-कक्षक असममित रूप से भरे हों (विशेषतः d9 Cu2+ व उच्च-चक्रण d4 में प्रबल)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Unsymmetrical filling of eg orbitals (like d9 t2g6 eg3 in [Cu(H2O)6]2+) leads to axial bond elongation (z-out) or compression to remove degeneracy and lower energy.",
+    "explanation_hi": "eg कक्षकों के असममित भराव (जैसे d9 Cu2+ में) से कक्षीय अपभ्रष्टता तोड़कर ऊर्जा घटाने हेतु अक्षीय बंध लंबे हो जाते हैं।",
+    "shortcut_en": "Unsymmetrical filling of eg orbitals (like d9 t2g6 eg3 in [Cu(H2O)6]2+) leads to axial bond elongation (z-out) or compression to remove dege",
+    "shortcut_hi": "eg कक्षकों के असममित भराव (जैसे d9 Cu2+ में) से कक्षीय अपभ्रष्टता तोड़कर ऊर्जा घटाने हेतु अक्षीय बंध लंबे हो जाते हैं।",
+    "formula_text": "Strong Jahn-Teller = Unsymmetrical eg (d9 Cu2+, HS d4, LS d7)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Organic Chemistry",
+    "topic_name": "Carbocation Rearrangement",
+    "difficulty": "easy",
+    "question_en": "During acid-catalyzed dehydration of 3-methylbutan-2-ol, why does a 1,2-hydride shift occur on the initially formed secondary carbocation?",
+    "question_hi": "3-मेथिलब्यूटेन-2-ऑल के अम्ल-उत्प्रेरित निर्जलीकरण के दौरान प्रारंभ में बने द्वितीयक कार्बधनायन में 1,2-हाइड्राइड विस्थापन क्यों होता है?",
+    "options_en": [
+      "To rearrange into a more stable tertiary (3 deg) carbocation intermediate",
+      "To convert a stable tertiary carbocation into an unstable methyl cation",
+      "To eliminate carbon dioxide gas",
+      "To invert stereochemistry by SN2 displacement"
+    ],
+    "options_hi": [
+      "अधिक स्थायी तृतीयक (3°) कार्बधनायन मध्यवर्ती में परिवर्तित होने के लिए",
+      "अधिक स्थायी को अस्थायी में बदलने",
+      "CO2 निकालने",
+      "SN2 द्वारा विन्यास पलटने"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Carbocations always rearrange rapidly via 1,2-H or 1,2-methyl shifts whenever a more stable carbocation (e.g., 2 deg -> 3 deg or allylic/benzylic) results.",
+    "explanation_hi": "कार्बधनायन अधिक स्थायित्व (2° से 3°) प्राप्त करने हेतु तीव्र 1,2-हाइड्राइड या मेथिल शिफ्ट करते हैं।",
+    "shortcut_en": "Carbocations always rearrange rapidly via 1,2-H or 1,2-methyl shifts whenever a more stable carbocation (e.g., 2 deg -> 3 deg or allylic/ben",
+    "shortcut_hi": "कार्बधनायन अधिक स्थायित्व (2° से 3°) प्राप्त करने हेतु तीव्र 1,2-हाइड्राइड या मेथिल शिफ्ट करते हैं।",
+    "formula_text": "1,2-shift driven by Carbocation stability (2 deg -> 3 deg)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Physical Chemistry",
+    "topic_name": "Surface Adsorption Freundlich",
+    "difficulty": "easy",
+    "question_en": "In the empirical Freundlich Adsorption Isotherm x/m = k * P^(1/n) for gases on solids, what is the typical valid range of the exponent 1/n?",
+    "question_hi": "ठोसों पर गैसों के अधिशोषण के लिए फ्रॉइंडलिख अधिशोषण समतापी समीकरण x/m = k * P^(1/n) में घातांक 1/n की सामान्य वैध सीमा क्या होती है?",
+    "options_en": [
+      "1/n > 2 always",
+      "0 < 1/n < 1 (or 0 <= 1/n <= 1)",
+      "1/n < 0 (negative)",
+      "1/n = 10 strictly"
+    ],
+    "options_hi": [
+      "सदैव > 2",
+      "0 < 1/n < 1 (अथवा 0 से 1 के बीच)",
+      "ऋणात्मक",
+      "ठीक 10"
+    ],
+    "correct_option": 1,
+    "explanation_en": "At low pressure 1/n ~ 1 (linear), at moderate pressure 0 < 1/n < 1, and at saturation 1/n -> 0 (independent of pressure).",
+    "explanation_hi": "निम्न दाब पर 1/n ~ 1, मध्यम दाब पर 0 < 1/n < 1 और संतृप्ति पर 1/n = 0 होता है।",
+    "shortcut_en": "At low pressure 1/n ~ 1 (linear), at moderate pressure 0 < 1/n < 1, and at saturation 1/n -> 0 (independent of pressure).",
+    "shortcut_hi": "निम्न दाब पर 1/n ~ 1, मध्यम दाब पर 0 < 1/n < 1 और संतृप्ति पर 1/n = 0 होता है।",
+    "formula_text": "Freundlich exponent 1/n lies between 0 and 1",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Physical Chemistry",
+    "topic_name": "Radial Nodes & Angular Nodes",
+    "difficulty": "moderate",
+    "question_en": "Calculate the exact number of Radial Nodes and Angular (Nodal Plane) Nodes for a 4d atomic orbital (n = 4, l = 2).",
+    "question_hi": "4d परमाण्विक कक्षक (n = 4, l = 2) के लिए त्रिज्यीय नोड्स (Radial Nodes) और कोणीय नोड्स (Angular Nodes) की सटीक संख्या ज्ञात कीजिए।",
+    "options_en": [
+      "2 radial nodes and 2 angular nodes",
+      "2 radial nodes and 1 angular node",
+      "3 radial nodes and 1 angular node",
+      "1 radial node and 2 angular nodes (total = 3)"
+    ],
+    "options_hi": [
+      "2 त्रिज्यीय, 2 कोणीय",
+      "2 त्रिज्यीय, 1 कोणीय",
+      "3 त्रिज्यीय, 1 कोणीय",
+      "1 त्रिज्यीय नोड और 2 कोणीय नोड (कुल = 3)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Radial nodes = n - l - 1 = 4 - 2 - 1 = 1. Angular nodes = l = 2. Total nodes = n - 1 = 3.",
+    "explanation_hi": "त्रिज्यीय नोड्स = n - l - 1 = 4 - 2 - 1 = 1। कोणीय नोड्स = l = 2। कुल नोड्स = n - 1 = 3।",
+    "shortcut_en": "Radial nodes = n - l - 1 = 4 - 2 - 1 = 1. Angular nodes = l = 2. Total nodes = n - 1 = 3.",
+    "shortcut_hi": "त्रिज्यीय नोड्स = n - l - 1 = 4 - 2 - 1 = 1। कोणीय नोड्स = l = 2। कुल नोड्स = n - 1 = 3।",
+    "formula_text": "Radial = n-l-1 | Angular = l | Total = n-1",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Physical Chemistry",
+    "topic_name": "Rotational Spectroscopy Spacing",
+    "difficulty": "moderate",
+    "question_en": "In the rigid-rotor microwave (pure rotational) spectrum of a diatomic molecule with rotational constant B, what is the wavenumber spacing between successive rotational absorption lines (J -> J+1)?",
+    "question_hi": "घूर्णन स्थिरांक B वाले एक द्विपरमाणुक अणु के दृढ़-घूर्णी सूक्ष्मतरंग (घूर्णन) स्पेक्ट्रम में क्रमिक अवशोषण रेखाओं (J -> J+1) के बीच तरंगसंख्या अंतराल कितना होता है?",
+    "options_en": [
+      "2 B",
+      "B",
+      "4 B",
+      "B / 2"
+    ],
+    "options_hi": [
+      "2 B",
+      "B",
+      "4 B",
+      "B / 2"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Energy levels E_J = B J(J+1). Transition J -> J+1 absorbs at nu_bar = 2B(J + 1), so adjacent lines (at 2B, 4B, 6B, ...) are uniformly spaced by 2B.",
+    "explanation_hi": "संक्रमण आवृत्तियां 2B, 4B, 6B... पर प्राप्त होती हैं, अतः क्रमागत रेखाओं के बीच का अंतराल सदैव 2B होता है।",
+    "shortcut_en": "Energy levels E_J = B J(J+1). Transition J -> J+1 absorbs at nu_bar = 2B(J + 1), so adjacent lines (at 2B, 4B, 6B, ...) are uniformly spaced",
+    "shortcut_hi": "संक्रमण आवृत्तियां 2B, 4B, 6B... पर प्राप्त होती हैं, अतः क्रमागत रेखाओं के बीच का अंतराल सदैव 2B होता है।",
+    "formula_text": "Rigid Rotor: Line positions = 2B(J+1) | Spacing = 2B",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Physical Chemistry",
+    "topic_name": "Selection Rules Rotational & Vibrational",
+    "difficulty": "moderate",
+    "question_en": "What fundamental molecular property must a molecule possess to exhibit a pure Rotational (Microwave) spectrum vs an Infrared Vibrational spectrum?",
+    "question_hi": "शुद्ध घूर्णन (माइक्रोवेव) स्पेक्ट्रम बनाम अवरक्त (IR) कंपन स्पेक्ट्रम प्रदर्शित करने के लिए अणु में क्रमशः कौन-सा मूलभूत गुण होना अनिवार्य है?",
+    "options_en": [
+      "Zero dipole moment for both spectra",
+      "Permanent electric dipole moment for Microwave; Dynamic change in dipole moment during vibration for IR",
+      "Change in polarizability for IR; permanent quadrupole for Microwave",
+      "Homogeneous symmetric N2 and O2 are strongly Microwave active"
+    ],
+    "options_hi": [
+      "दोनों हेतु शून्य द्विध्रुव",
+      "माइक्रोवेव हेतु स्थायी द्विध्रुव आघूर्ण; IR हेतु कंपन के दौरान द्विध्रुव आघूर्ण में परिवर्तन",
+      "IR हेतु ध्रुवणीयता परिवर्तन",
+      "N2, O2 माइक्रोवेव सक्रिय"
+    ],
+    "correct_option": 1,
+    "explanation_en": "CO2 has zero permanent dipole (Microwave INACTIVE), yet asymmetric stretch and bending vibrate with dipole change (IR ACTIVE); HCl is both; N2 is neither (Raman active!).",
+    "explanation_hi": "स्थायी द्विध्रुव होने पर माइक्रोवेव सक्रिय (जैसे HCl; CO2 नहीं); कंपन में द्विध्रुव बदलने पर IR सक्रिय (जैसे CO2 का असममित कंपन)।",
+    "shortcut_en": "CO2 has zero permanent dipole (Microwave INACTIVE), yet asymmetric stretch and bending vibrate with dipole change (IR ACTIVE); HCl is both; ",
+    "shortcut_hi": "स्थायी द्विध्रुव होने पर माइक्रोवेव सक्रिय (जैसे HCl; CO2 नहीं); कंपन में द्विध्रुव बदलने पर IR सक्रिय (जैसे CO2 का असममित कंपन)।",
+    "formula_text": "MW = Permanent Dipole | IR = Dipole Change | Raman = Polarizability Change",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Physical Chemistry",
+    "topic_name": "Phase Equilibria Water & Eutectic",
+    "difficulty": "moderate",
+    "question_en": "In a simple binary eutectic two-component system at constant pressure (Condensed Phase Rule F prime = C - P + 1), what are the degrees of freedom at the Eutectic Point where liquid coexists with both pure solid A and solid B?",
+    "question_hi": "स्थिर दाब पर एक सरल द्वि-घटकीय यूटेक्टिक तंत्र में (संघनित प्रावस्था नियम F = C - P + 1), उस यूटेक्टिक बिंदु पर स्वतंत्रता की कोटि क्या होगी जहाँ द्रव दोनों शुद्ध ठोस A और B के साथ सह-अस्तित्व में हो?",
+    "options_en": [
+      "1",
+      "2",
+      "0 (Eutectic invariant point)",
+      "3"
+    ],
+    "options_hi": [
+      "1",
+      "2",
+      "0 (यूटेक्टिक अचर बिंदु)",
+      "3"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Here C = 2 and P = 3 (Solid A + Solid B + Melt), so condensed F prime = 2 - 3 + 1 = 0 (fixed temperature and fixed eutectic composition).",
+    "explanation_hi": "यहाँ C = 2 और P = 3 (ठोस A + ठोस B + द्रव मिश्रण), अतः F = 2 - 3 + 1 = 0 (निश्चित ताप व निश्चित संघटन)।",
+    "shortcut_en": "Here C = 2 and P = 3 (Solid A + Solid B + Melt), so condensed F prime = 2 - 3 + 1 = 0 (fixed temperature and fixed eutectic composition).",
+    "shortcut_hi": "यहाँ C = 2 और P = 3 (ठोस A + ठोस B + द्रव मिश्रण), अतः F = 2 - 3 + 1 = 0 (निश्चित ताप व निश्चित संघटन)।",
+    "formula_text": "Condensed F = C - P + 1",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Physical Chemistry",
+    "topic_name": "Joule-Thomson Inversion Temp",
+    "difficulty": "moderate",
+    "question_en": "For a van der Waals real gas experiencing throttling (isenthalpic Joule-Thomson expansion), under what temperature condition does the gas COOL upon expansion (positive mu_JT)?",
+    "question_hi": "वैन डर वाल्स वास्तविक गैस के थ्रॉटलिंग (समएन्थैल्पिक जूल-थॉमसन प्रसार) में किस तापमान स्थिति पर गैस प्रसारित होने पर ठंडी (धनात्मक mu_JT) होती है?",
+    "options_en": [
+      "Only when T exceeds T_i = 2a / (Rb)",
+      "An ideal gas always cools strongly during Joule-Thomson expansion",
+      "Cooling happens only above critical pressure regardless of T",
+      "When initial temperature T is BELOW its Inversion Temperature T_i = 2a / (Rb)"
+    ],
+    "options_hi": [
+      "जब T > T_i हो",
+      "आदर्श गैस सदैव ठंडी होती है",
+      "T से स्वतंत्र",
+      "जब प्रारंभिक ताप T उसके व्युत्क्रमण ताप T_i = 2a / (Rb) से कम हो"
+    ],
+    "correct_option": 3,
+    "explanation_en": "For Hydrogen and Helium at room temperature, T_room > T_i, so they actually WARM upon Joule-Thomson expansion unless pre-cooled below T_i; ideal gas has mu_JT = 0 always.",
+    "explanation_hi": "कमरे के ताप पर H2 व He का व्युत्क्रमण ताप बहुत कम होने से वे प्रसार पर गर्म होते हैं; व्युत्क्रमण ताप T_i = 2a/(Rb) से नीचे ही गैस ठंडी होती है।",
+    "shortcut_en": "For Hydrogen and Helium at room temperature, T_room > T_i, so they actually WARM upon Joule-Thomson expansion unless pre-cooled below T_i; i",
+    "shortcut_hi": "कमरे के ताप पर H2 व He का व्युत्क्रमण ताप बहुत कम होने से वे प्रसार पर गर्म होते हैं; व्युत्क्रमण ताप T_i = 2a/(Rb) से नीचे ही गैस ठंडी होती",
+    "formula_text": "Joule-Thomson cooling: T < Ti = 2a/(Rb) | Ideal gas: mu_JT = 0",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Physical Chemistry",
+    "topic_name": "Ostwald Dilution & Conductance",
+    "difficulty": "moderate",
+    "question_en": "A 0.1 M solution of a weak monobasic acid HA has molar conductivity Lambda_m = 10 S cm^2/mol, while its limiting molar conductivity Lambda_m^0 = 400 S cm^2/mol. Find its degree of dissociation alpha and Ka.",
+    "question_hi": "दुर्बल एकलक्षारकीय अम्ल HA के 0.1 M विलयन की मोलर चालकता 10 S cm^2/mol और सीमांत मोलर चालकता 400 S cm^2/mol है। इसका वियोजन अंश alpha और वियोजन स्थिरांक Ka ज्ञात कीजिए।",
+    "options_en": [
+      "alpha = 0.25, Ka = 6.25 x 10^-3",
+      "alpha = 0.025, Ka = 6.25 x 10^-5",
+      "alpha = 0.025, Ka = 2.5 x 10^-3",
+      "alpha = 0.05, Ka = 2.5 x 10^-4"
+    ],
+    "options_hi": [
+      "alpha = 0.25, Ka = 6.25e-3",
+      "alpha = 0.025, Ka = 6.25 x 10^-5",
+      "alpha = 0.025, Ka = 2.5e-3",
+      "alpha = 0.05, Ka = 2.5e-4"
+    ],
+    "correct_option": 1,
+    "explanation_en": "alpha = Lambda_m / Lambda_m^0 = 10 / 400 = 0.025. Approximate Ka ~ C * alpha^2 = 0.1 * (0.025)^2 = 0.1 * 0.000625 = 6.25 x 10^-5.",
+    "explanation_hi": "alpha = 10 / 400 = 0.025। अतः Ka ~ C * alpha^2 = 0.1 * (0.025)^2 = 6.25 x 10^-5।",
+    "shortcut_en": "alpha = Lambda_m / Lambda_m^0 = 10 / 400 = 0.025. Approximate Ka ~ C * alpha^2 = 0.1 * (0.025)^2 = 0.1 * 0.000625 = 6.25 x 10^-5.",
+    "shortcut_hi": "alpha = 10 / 400 = 0.025। अतः Ka ~ C * alpha^2 = 0.1 * (0.025)^2 = 6.25 x 10^-5।",
+    "formula_text": "alpha = Lm / Lm0 | Ka = C * alpha^2 / (1 - alpha)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Physical Chemistry",
+    "topic_name": "Beer-Lambert Photochemistry",
+    "difficulty": "moderate",
+    "question_en": "In UV-Vis spectrophotometry using Beer-Lambert Law A = epsilon * c * l, if Absorbance A = 1.0, what percentage of incident monochromatic light is TRANSMITTED?",
+    "question_hi": "बीयर-लैम्बर्ट नियम A = epsilon * c * l के अनुसार, यदि किसी विलयन का अवशोषांक (Absorbance) A = 1.0 है, तो आपतित एकवर्णी प्रकाश का कितना प्रतिशत पारगमित (Transmitted) होगा?",
+    "options_en": [
+      "10%",
+      "90%",
+      "1%",
+      "50%"
+    ],
+    "options_hi": [
+      "10%",
+      "90%",
+      "1%",
+      "50%"
+    ],
+    "correct_option": 0,
+    "explanation_en": "A = -log10(T) => T = 10^(-A) = 10^(-1) = 0.10 = 10% transmitted (90% absorbed).",
+    "explanation_hi": "A = -log10(T) => T = 10^(-1.0) = 0.10 अर्थात 10% प्रकाश पारगमित होता है (90% अवशोषित)।",
+    "shortcut_en": "A = -log10(T) => T = 10^(-A) = 10^(-1) = 0.10 = 10% transmitted (90% absorbed).",
+    "shortcut_hi": "A = -log10(T) => T = 10^(-1.0) = 0.10 अर्थात 10% प्रकाश पारगमित होता है (90% अवशोषित)।",
+    "formula_text": "A = -log10(I / I0) = epsilon c l",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Physical Chemistry",
+    "topic_name": "Quantum Yield Photochemistry",
+    "difficulty": "moderate",
+    "question_en": "Why does the photochemical H2 + Cl2 -> 2 HCl reaction exhibit a huge Quantum Yield phi ~ 10^4 to 10^6 (far exceeding 1)?",
+    "question_hi": "प्रकाश-रासायनिक अभिक्रिया H2 + Cl2 -> 2 HCl की क्वांटम लब्धि (Quantum Yield phi) अत्यंत उच्च (~10^4 से 10^6, अर्थात 1 से बहुत अधिक) क्यों होती है?",
+    "options_en": [
+      "Because Stark-Einstein Law of photochemical equivalence is false",
+      "Because HCl molecules emit new UV photons continuously",
+      "Because thermal collisions destroy Cl radicals instantly",
+      "Because a single absorbed photon initiates a self-sustaining free-radical chain propagation loop yielding thousands of HCl molecules"
+    ],
+    "options_hi": [
+      "स्टार्क-आइंस्टीन नियम गलत है",
+      "HCl UV फोटॉन छोड़ता है",
+      "तापीय टक्कर रोकती है",
+      "क्योंकि एक अवशोषित फोटॉन स्व-पोषित मुक्त-मूलक श्रृंखला अभिक्रिया शुरू कर देता है जिससे एक फोटॉन से हजारों HCl अणु बनते हैं"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Primary photo-dissociation obeys Stark-Einstein (1 photon -> 2 Cl* radicals), then rapid chain propagation steps repeat thousands of times.",
+    "explanation_hi": "प्रारंभिक फोटॉन अवशोषण Cl2 को 2 Cl* मूलकों में तोड़ता है, फिर तीव्र श्रृंखला संचरण से हजारों HCl अणु बनते हैं।",
+    "shortcut_en": "Primary photo-dissociation obeys Stark-Einstein (1 photon -> 2 Cl* radicals), then rapid chain propagation steps repeat thousands of times.",
+    "shortcut_hi": "प्रारंभिक फोटॉन अवशोषण Cl2 को 2 Cl* मूलकों में तोड़ता है, फिर तीव्र श्रृंखला संचरण से हजारों HCl अणु बनते हैं।",
+    "formula_text": "High Quantum Yield (>1) -> Free-radical chain reaction",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Inorganic Chemistry",
+    "topic_name": "Orgel & CFSE Tetrahedral vs Oct",
+    "difficulty": "moderate",
+    "question_en": "How does the crystal field splitting parameter Delta_t of a Tetrahedral complex compare quantitatively to Delta_o of an Octahedral complex with identical metal and ligands at equal bond length?",
+    "question_hi": "समान धातु, लिगैंड व बंध दूरी के लिए चतुष्फलकीय संकुल का क्रिस्टल क्षेत्र विपाटन Delta_t, अष्टफलकीय विपाटन Delta_o से मात्रात्मक रूप से कैसे संबंधित होता है?",
+    "options_en": [
+      "Delta_t = (9/4) Delta_o",
+      "Delta_t = 2 Delta_o",
+      "Delta_t = (4/9) Delta_o (therefore almost all tetrahedral complexes are High-Spin)",
+      "Delta_t = (1/4) Delta_o"
+    ],
+    "options_hi": [
+      "(9/4) Delta_o",
+      "2 Delta_o",
+      "Delta_t = (4/9) Delta_o (अतः लगभग सभी चतुष्फलकीय संकुल उच्च-चक्रण होते हैं)",
+      "(1/4) Delta_o"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Having only 4 ligands instead of 6 (2/3 factor) and non-direct orbital approach (2/3 factor) yields Delta_t ~ (4/9) Delta_o < P.",
+    "explanation_hi": "6 के बजाय 4 लिगैंड और अक्षों के बीच से आने के कारण Delta_t = (4/9) Delta_o < P होता है, जिससे चतुष्फलकीय संकुल प्रायः उच्च-चक्रण होते हैं।",
+    "shortcut_en": "Having only 4 ligands instead of 6 (2/3 factor) and non-direct orbital approach (2/3 factor) yields Delta_t ~ (4/9) Delta_o < P.",
+    "shortcut_hi": "6 के बजाय 4 लिगैंड और अक्षों के बीच से आने के कारण Delta_t = (4/9) Delta_o < P होता है, जिससे चतुष्फलकीय संकुल प्रायः उच्च-चक्रण होते हैं।",
+    "formula_text": "Delta_t = (4/9) Delta_o (always < P -> High Spin)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Inorganic Chemistry",
+    "topic_name": "Trans Effect in Square Planar Pt",
+    "difficulty": "moderate",
+    "question_en": "In ligand substitution reactions of square-planar Pt(II) complexes (like synthesizing cis- vs trans-platin), arrange the following ligands in DECREASING order of their Trans-Directing ability (Trans Effect):",
+    "question_hi": "वर्ग-समतलीय Pt(II) संकुलों की लिगैंड प्रतिस्थापन अभिक्रियाओं में निम्नलिखित लिगैंड्स को उनके ट्रांस-प्रभाव (Trans Effect) के घटते क्रम में व्यवस्थित कीजिए:",
+    "options_en": [
+      "CN- > NO2- > Cl- > NH3",
+      "NH3 > Cl- > NO2- > CN-",
+      "Cl- > NH3 > CN- > NO2-",
+      "NO2- > NH3 > CN- > Cl-"
+    ],
+    "options_hi": [
+      "CN- > NO2- > Cl- > NH3",
+      "NH3 > Cl- > NO2- > CN-",
+      "Cl- > NH3 > CN- > NO2-",
+      "NO2- > NH3 > CN- > Cl-"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Strong pi-acceptors (CO, CN-, C2H4) exert the highest trans effect, allowing selective stereospecific synthesis of cis-platin from [PtCl4]2- + NH3 vs trans-platin from [Pt(NH3)4]2+ + Cl-.",
+    "explanation_hi": "प्रबल पाई-ग्राही (CN-, CO, C2H4) का ट्रांस-प्रभाव सर्वाधिक होता है; इसी से [PtCl4]2- से सिस-प्लैटिन और [Pt(NH3)4]2+ से ट्रांस-प्लैटिन बनाया जाता है।",
+    "shortcut_en": "Strong pi-acceptors (CO, CN-, C2H4) exert the highest trans effect, allowing selective stereospecific synthesis of cis-platin from [PtCl4]2-",
+    "shortcut_hi": "प्रबल पाई-ग्राही (CN-, CO, C2H4) का ट्रांस-प्रभाव सर्वाधिक होता है; इसी से [PtCl4]2- से सिस-प्लैटिन और [Pt(NH3)4]2+ से ट्रांस-प्लैटिन बनाया ",
+    "formula_text": "Trans Effect: CO/CN- > PR3 > NO2- > I- > Br- > Cl- > NH3 > H2O",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Inorganic Chemistry",
+    "topic_name": "Latimer & Frost Diagrams",
+    "difficulty": "moderate",
+    "question_en": "In a Frost oxidation-state diagram (plotting n*E0 vs oxidation state n), what does a species lying at a SHARP PEAK (above the line joining its immediate left and right neighbours) thermodynamically tend to undergo?",
+    "question_hi": "फ्रॉस्ट ऑक्सीकरण-अवस्था आरेख (n*E0 बनाम ऑक्सीकरण अवस्था n) में यदि कोई प्रजाति अपने दोनों निकटतम पड़ोसियों को जोड़ने वाली रेखा से ऊपर एक तीक्ष्ण शिखर (Convex peak) पर स्थित हो, तो वह ऊष्मागतिक रूप से क्या करने की प्रवृत्ति रखती है?",
+    "options_en": [
+      "Comproportionation only",
+      "Disproportionation into its adjacent lower and higher oxidation states",
+      "Complete inertness to redox reactions",
+      "Conversion exclusively to metallic state"
+    ],
+    "options_hi": [
+      "केवल समानुपातन",
+      "अपने निकटतम निम्न व उच्च ऑक्सीकरण अवस्थाओं में असमानुपातन (Disproportionation)",
+      "पूर्णतः अक्रिय रहना",
+      "केवल धातु में बदलना"
+    ],
+    "correct_option": 1,
+    "explanation_en": "A convex peak on a Frost diagram is higher in free energy than the average of its neighbours, so it spontaneously disproportionates (e.g., MnO4^2- in acid); a deep valley/trough is thermodynamically stable.",
+    "explanation_hi": "फ्रॉस्ट आरेख में शिखर (ऊँची मुक्त ऊर्जा) पर स्थित प्रजाति स्वतः असमानुपातन (Disproportionation) करती है, जबकि घाटी (Trough) में स्थित प्रजाति सर्वाधिक स्थायी होती है।",
+    "shortcut_en": "A convex peak on a Frost diagram is higher in free energy than the average of its neighbours, so it spontaneously disproportionates (e.g., M",
+    "shortcut_hi": "फ्रॉस्ट आरेख में शिखर (ऊँची मुक्त ऊर्जा) पर स्थित प्रजाति स्वतः असमानुपातन (Disproportionation) करती है, जबकि घाटी (Trough) में स्थित प्रजात",
+    "formula_text": "Frost Peak = Unstable (Disproportionates) | Trough = Most Stable",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Inorganic Chemistry",
+    "topic_name": "Borazine & Phosphazenes",
+    "difficulty": "moderate",
+    "question_en": "How does inorganic benzene Borazine (B3N3H6) differ chemically from organic Benzene (C6H6) despite being isoelectronic and isostructural?",
+    "question_hi": "सम-इलेक्ट्रॉनिक व सम-संरचनात्मक होने के बावजूद अकार्बनिक बेंजीन बोराज़ीन (B3N3H6), कार्बनिक बेंजीन (C6H6) से रासायनिक रूप से कैसे भिन्न है?",
+    "options_en": [
+      "Borazine is non-planar and tetrahedral at every atom",
+      "B-N bonds are polar (N_delta- vs B_delta+), making Borazine far more reactive toward polar addition (e.g., 3 HCl adds to yield B3N3H9Cl3), whereas Benzene prefers aromatic substitution",
+      "Borazine is completely unreactive with HCl and H2O",
+      "Benzene undergoes addition faster than Borazine"
+    ],
+    "options_hi": [
+      "बोराज़ीन असमतलीय है",
+      "B-N बंध ध्रुवीय होने के कारण बोराज़ीन ध्रुवीय योगात्मक अभिक्रियाओं (जैसे HCl का योग) के प्रति अधिक क्रियाशील है, जबकि बेंजीन प्रतिस्थापन करती है",
+      "HCl से क्रिया नहीं करता",
+      "बेंजीन में योग तेज"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Electronegativity difference between N (3.04) and B (2.04) localizes pi-density on N atoms, reducing aromatic resonance stabilization compared to Benzene.",
+    "explanation_hi": "B और N की विद्युत-ऋणात्मकता में अंतर से B-N बंध ध्रुवीय हो जाता है, जिससे बोराज़ीन में योगात्मक अभिक्रियाएँ आसानी से होती हैं।",
+    "shortcut_en": "Electronegativity difference between N (3.04) and B (2.04) localizes pi-density on N atoms, reducing aromatic resonance stabilization compar",
+    "shortcut_hi": "B और N की विद्युत-ऋणात्मकता में अंतर से B-N बंध ध्रुवीय हो जाता है, जिससे बोराज़ीन में योगात्मक अभिक्रियाएँ आसानी से होती हैं।",
+    "formula_text": "Borazine B3N3H6: Polar B-N -> undergoes addition unlike C6H6",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Inorganic Chemistry",
+    "topic_name": "Lanthanide Contraction & Separation",
+    "difficulty": "moderate",
+    "question_en": "Because trivalent Lanthanide ions (Ln3+ from La3+ to Lu3+) share nearly identical sizes and +3 oxidation states, which modern method separates them cleanly?",
+    "question_hi": "त्रिसंयोजी लैंथेनॉइड आयनों (Ln3+) के आकार व +3 ऑक्सीकरण अवस्था में अत्यधिक समानता होने के कारण इन्हें शुद्ध रूप से पृथक करने की आधुनिक विधि कौन-सी है?",
+    "options_en": [
+      "Simple fractional distillation at 100 deg C",
+      "Steam distillation",
+      "Sublimation under atmospheric pressure",
+      "Ion-Exchange Chromatography using complexing eluents (like citrate or EDTA solutions)"
+    ],
+    "options_hi": [
+      "सरल प्रभाजी आसवन",
+      "भाप आसवन",
+      "ऊर्ध्वपातन",
+      "संकुलक इल्यूएंट्स (जैसे साइट्रेट या EDTA) के साथ आयन-विनिमय क्रोमैटोग्राफी (Ion-Exchange Chromatography)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Smaller heavier Ln3+ ions (Lu3+) have higher charge density, bind more strongly to citrate/EDTA complexing eluents, and elute FIRST from cation-exchange resin.",
+    "explanation_hi": "आयन-विनिमय क्रोमैटोग्राफी में छोटे आकार व उच्च आवेश घनत्व वाले भारी Ln3+ आयन EDTA/साइट्रेट से प्रबल संकुल बनाकर पहले बाहर निकलते हैं।",
+    "shortcut_en": "Smaller heavier Ln3+ ions (Lu3+) have higher charge density, bind more strongly to citrate/EDTA complexing eluents, and elute FIRST from cat",
+    "shortcut_hi": "आयन-विनिमय क्रोमैटोग्राफी में छोटे आकार व उच्च आवेश घनत्व वाले भारी Ln3+ आयन EDTA/साइट्रेट से प्रबल संकुल बनाकर पहले बाहर निकलते हैं।",
+    "formula_text": "Ln3+ separation = Ion-exchange chromatography",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Organic Chemistry",
+    "topic_name": "R/S CIP Stereochemistry Rules",
+    "difficulty": "moderate",
+    "question_en": "Using Cahn-Ingold-Prelog (CIP) priority rules around a chiral carbon bonded to -OH, -CHO, -CH2OH, and -H, rank these four groups from Priority 1 (highest) to Priority 4 (lowest).",
+    "question_hi": "काइरल कार्बन से जुड़े समूहों -OH, -CHO, -CH2OH और -H को कान-इंगोल्ड-प्रिलॉग (CIP) वरीयता नियमों के अनुसार उच्चतम (1) से निम्नतम (4) क्रम में व्यवस्थित कीजिए।",
+    "options_en": [
+      "-OH (1) > -CHO (2) > -CH2OH (3) > -H (4)",
+      "-CHO (1) > -OH (2) > -CH2OH (3) > -H (4)",
+      "-OH (1) > -CH2OH (2) > -CHO (3) > -H (4)",
+      "-OH (1) > -CHO (2) > -H (3) > -CH2OH (4)"
+    ],
+    "options_hi": [
+      "-OH (1) > -CHO (2) > -CH2OH (3) > -H (4)",
+      "-CHO पहले",
+      "-CH2OH दूसरे पर",
+      "-H तीसरे पर"
+    ],
+    "correct_option": 0,
+    "explanation_en": "First atom attached: O (atomic no. 8) beats C (6) beats H (1) => -OH is #1, -H is #4. Between -CHO (C bonded to (O,O,H)) and -CH2OH (C bonded to (O,H,H)), -CHO wins #2.",
+    "explanation_hi": "प्रथम परमाणु परमाणु क्रमांक: O(8) > C(6) > H(1)। -CHO में कार्बन (O,O,H) से जुड़ा है जो -CH2OH के (O,H,H) से अधिक वरीयता रखता है।",
+    "shortcut_en": "First atom attached: O (atomic no. 8) beats C (6) beats H (1) => -OH is #1, -H is #4. Between -CHO (C bonded to (O,O,H)) and -CH2OH (C bonde",
+    "shortcut_hi": "प्रथम परमाणु परमाणु क्रमांक: O(8) > C(6) > H(1)। -CHO में कार्बन (O,O,H) से जुड़ा है जो -CH2OH के (O,H,H) से अधिक वरीयता रखता है।",
+    "formula_text": "CIP: Higher atomic number first; double bond = duplicate atoms",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Organic Chemistry",
+    "topic_name": "Meso Compounds & Optical Activity",
+    "difficulty": "moderate",
+    "question_en": "What characterizes a Meso compound such as meso-tartaric acid (2R, 3S)-tartaric acid?",
+    "question_hi": "मेसो यौगिक (जैसे मेसो-टार्टरिक अम्ल) की क्या विशेषता होती है?",
+    "options_en": [
+      "Contains zero chiral centers and rotates plane-polarized light",
+      "Cannot exist in any diastereomeric relationship",
+      "Contains multiple chiral centers yet is optically INACTIVE due to an internal Plane of Symmetry (or Center of Inversion)",
+      "Is a 50:50 external mixture of separate (+) and (-) crystals"
+    ],
+    "options_hi": [
+      "शून्य काइरल केंद्र",
+      "कोई डायास्टीरियोमर नहीं",
+      "इसमें कई काइरल केंद्र होते हैं फिर भी आंतरिक सममिति तल (Plane of Symmetry) के कारण यह प्रकाशिक अक्रिय होता है",
+      "बाहरी रेसिमिक मिश्रण"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Unlike an external racemic mixture (separable by resolution), a meso molecule is internally compensated and achiral as a single pure species.",
+    "explanation_hi": "मेसो यौगिक में दो विपरीत काइरल केंद्र एक सममिति तल से परस्पर घूर्णन निरस्त कर देते हैं (आंतरिक प्रतिकार से प्रकाशिक अक्रिय)।",
+    "shortcut_en": "Unlike an external racemic mixture (separable by resolution), a meso molecule is internally compensated and achiral as a single pure species",
+    "shortcut_hi": "मेसो यौगिक में दो विपरीत काइरल केंद्र एक सममिति तल से परस्पर घूर्णन निरस्त कर देते हैं (आंतरिक प्रतिकार से प्रकाशिक अक्रिय)।",
+    "formula_text": "Meso = Chiral centers + Internal Symmetry => Optically Inactive",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Organic Chemistry",
+    "topic_name": "E1 vs E2 Stereochemistry Anti",
+    "difficulty": "moderate",
+    "question_en": "What geometric requirement must the C-H and C-X bonds satisfy for a concerted E2 elimination reaction to proceed at its fastest rate?",
+    "question_hi": "एक समकालिक E2 विलोपन अभिक्रिया के तीव्रतम दर से होने के लिए C-H और C-X बंधों को किस ज्यामितीय शर्त का पालन करना आवश्यक है?",
+    "options_en": [
+      "90 degrees perpendicular to each other",
+      "Anti-periplanar (180 degrees dihedral angle between leaving X and beta-H)",
+      "Any random dihedral angle works equally well",
+      "Strict cis-syn-periplanar at 0 degrees only"
+    ],
+    "options_hi": [
+      "90° लंबवत",
+      "एंटी-पेरीप्लैनर (निकलने वाले X और बीटा-H के बीच 180° द्वितल कोण)",
+      "कोई भी कोण समान",
+      "केवल 0° सिस"
+    ],
+    "correct_option": 1,
+    "explanation_en": "In cyclohexane rings, E2 strictly requires both leaving group and beta-H to occupy trans-diaxial positions (anti-periplanar).",
+    "explanation_hi": "E2 विलोपन में दोनों समूहों का एक-दूसरे के ठीक विपरीत 180° (एंटी-पेरीप्लैनर / साइक्लोहेक्सेन में ट्रांस-डाईएक्सियल) होना आवश्यक है।",
+    "shortcut_en": "In cyclohexane rings, E2 strictly requires both leaving group and beta-H to occupy trans-diaxial positions (anti-periplanar).",
+    "shortcut_hi": "E2 विलोपन में दोनों समूहों का एक-दूसरे के ठीक विपरीत 180° (एंटी-पेरीप्लैनर / साइक्लोहेक्सेन में ट्रांस-डाईएक्सियल) होना आवश्यक है।",
+    "formula_text": "E2 stereoelectronic requirement = Anti-periplanar (180 deg)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Organic Chemistry",
+    "topic_name": "Pericyclic Woodward-Hoffmann",
+    "difficulty": "moderate",
+    "question_en": "According to Woodward-Hoffmann orbital symmetry rules, how does thermal vs photochemical electrocyclic ring closure of 1,3,5-hexatriene (6 pi-electrons, 4n+2) proceed?",
+    "question_hi": "वुडवर्ड-हॉफमैन कक्षीय सममिति नियमों के अनुसार 1,3,5-हेक्साट्राइन (6 पाई-इलेक्ट्रॉन, 4n+2) का तापीय बनाम प्रकाश-रासायनिक वलय समापन कैसे होता है?",
+    "options_en": [
+      "Conrotatory under Thermal; Disrotatory under Photochemical",
+      "Always Conrotatory under both",
+      "Disrotatory under Thermal conditions; Conrotatory under Photochemical conditions",
+      "Always Disrotatory under both"
+    ],
+    "options_hi": [
+      "तापीय में कॉनरोटेटरी",
+      "सदैव कॉनरोटेटरी",
+      "तापीय स्थिति में डिसरोटेटरी (Disrotatory); प्रकाश-रासायनिक स्थिति में कॉनरोटेटरी (Conrotatory)",
+      "सदैव डिसरोटेटरी"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Mnemonic (4n+2 Thermal = Disrotatory; 4n Thermal = Conrotatory — and Photochemical reverses both).",
+    "explanation_hi": "4n+2 प्रणाली (जैसे 6 pi e-) तापीय में डिसरोटेटरी तथा प्रकाश में कॉनरोटेटरी मार्ग से जुड़ती है।",
+    "shortcut_en": "Mnemonic (4n+2 Thermal = Disrotatory; 4n Thermal = Conrotatory — and Photochemical reverses both).",
+    "shortcut_hi": "4n+2 प्रणाली (जैसे 6 pi e-) तापीय में डिसरोटेटरी तथा प्रकाश में कॉनरोटेटरी मार्ग से जुड़ती है।",
+    "formula_text": "(4n+2): Heat=Dis, hv=Con | (4n): Heat=Con, hv=Dis",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Organic Chemistry",
+    "topic_name": "Aldol vs Claisen vs Michael",
+    "difficulty": "moderate",
+    "question_en": "Which named C-C bond-forming reaction reacts two molecules of an ester (like ethyl acetate) containing alpha-hydrogens in the presence of sodium ethoxide (NaOEt) followed by acid workup to give a beta-keto ester?",
+    "question_hi": "कौन-सी नामित C-C बंध निर्माण अभिक्रिया सोडियम एथॉक्साइड (NaOEt) की उपस्थिति में अल्फा-हाइड्रोजन युक्त एस्टर के दो अणुओं से बीटा-कीटो एस्टर बनाती है?",
+    "options_en": [
+      "Claisen Condensation",
+      "Cannizzaro Reaction",
+      "Hoffmann Bromamide Degradation",
+      "Wittig Reaction"
+    ],
+    "options_hi": [
+      "क्लेज़न संघनन (Claisen Condensation)",
+      "कैनिज़ारो अभिक्रिया",
+      "हॉफमैन ब्रोमामाइड",
+      "विटिग अभिक्रिया"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Self-condensation of esters having >=2 alpha-H with alkoxide base yields beta-keto esters (e.g., ethyl acetoacetate).",
+    "explanation_hi": "एस्टर के दो अणु NaOEt के साथ संघनित होकर बीटा-कीटो एस्टर बनाते हैं जिसे क्लेज़न संघनन कहते हैं।",
+    "shortcut_en": "Self-condensation of esters having >=2 alpha-H with alkoxide base yields beta-keto esters (e.g., ethyl acetoacetate).",
+    "shortcut_hi": "एस्टर के दो अणु NaOEt के साथ संघनित होकर बीटा-कीटो एस्टर बनाते हैं जिसे क्लेज़न संघनन कहते हैं।",
+    "formula_text": "2 Esters + NaOEt -> beta-Keto Ester (Claisen)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Organic Chemistry",
+    "topic_name": "Wittig Reaction Alkene Synthesis",
+    "difficulty": "moderate",
+    "question_en": "What two starting reactants combine in the Wittig Reaction to unambiguously synthesize an alkene at a known C=C position?",
+    "question_hi": "विटिग अभिक्रिया (Wittig Reaction) में निश्चित स्थान पर C=C द्वि-आबंध वाला ऐल्कीन बनाने हेतु कौन-से दो अभिकारक संयोजित होते हैं?",
+    "options_en": [
+      "Two carboxylic acids + PCl5",
+      "Alkyl halide + aqueous KOH",
+      "Alkene + O3 / Zn",
+      "An Aldehyde or Ketone + a Phosphorus Ylide (triphenylphosphonium ylide)"
+    ],
+    "options_hi": [
+      "दो कार्बोक्सिलिक अम्ल",
+      "ऐल्किल हैलाइड + जलीय KOH",
+      "ऐल्कीन + ओज़ोन",
+      "एक एल्डिहाइड या कीटोन + एक फॉस्फोरस यलाइड (ट्राइफेनिलफॉस्फोनियम यलाइड)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "The Wittig reaction converts C=O cleanly into C=C without carbocation rearrangement issues, driving forward by forming stable Ph3P=O.",
+    "explanation_hi": "विटिग अभिक्रिया में एल्डिहाइड/कीटोन और फॉस्फोरस यलाइड मिलकर निश्चित स्थान पर C=C द्वि-आबंध व Ph3P=O बनाते हैं।",
+    "shortcut_en": "The Wittig reaction converts C=O cleanly into C=C without carbocation rearrangement issues, driving forward by forming stable Ph3P=O.",
+    "shortcut_hi": "विटिग अभिक्रिया में एल्डिहाइड/कीटोन और फॉस्फोरस यलाइड मिलकर निश्चित स्थान पर C=C द्वि-आबंध व Ph3P=O बनाते हैं।",
+    "formula_text": "Wittig: C=O + Ph3P=CR2 -> C=CR2 + Ph3P=O",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Organic Chemistry",
+    "topic_name": "1H NMR Splitting n+1 Rule",
+    "difficulty": "moderate",
+    "question_en": "In the 1H NMR spectrum of pure ethanol (CH3-CH2-OH, slow exchange or trace acid absent? Better take dry bromoethane CH3-CH2-Br!), what multiplicity patterns appear for the CH3 and CH2 protons respectively?",
+    "question_hi": "शुद्ध ब्रोमोएथेन (CH3-CH2-Br) के 1H NMR स्पेक्ट्रम में CH3 और CH2 प्रोटॉनों के लिए क्रमशः कौन-से बहुलता पैटर्न (Splitting patterns) दिखते हैं?",
+    "options_en": [
+      "CH3 as Quartet; CH2 as Triplet",
+      "Both appear as singlets",
+      "CH3 appears as a Triplet (3 peaks); CH2 appears as a Quartet (4 peaks)",
+      "CH3 as Doublet; CH2 as Triplet"
+    ],
+    "options_hi": [
+      "CH3 चतुष्क व CH2 त्रिक",
+      "दोनों एकल (Singlet)",
+      "CH3 त्रिक (Triplet) के रूप में और CH2 चतुष्क (Quartet) के रूप में",
+      "CH3 द्विक व CH2 त्रिक"
+    ],
+    "correct_option": 2,
+    "explanation_en": "By the (n + 1) rule: CH3 neighbours 2 CH2 protons (2 + 1 = 3 Triplet); CH2 neighbours 3 CH3 protons (3 + 1 = 4 Quartet) — classic ethyl quartet-triplet signature!",
+    "explanation_hi": "(n + 1) नियम से CH3 के पड़ोस में 2 प्रोटॉन हैं (अतः 2+1 = 3 त्रिक) और CH2 के पड़ोस में 3 प्रोटॉन हैं (अतः 3+1 = 4 चतुष्क)।",
+    "shortcut_en": "By the (n + 1) rule: CH3 neighbours 2 CH2 protons (2 + 1 = 3 Triplet); CH2 neighbours 3 CH3 protons (3 + 1 = 4 Quartet) — classic ethyl quar",
+    "shortcut_hi": "(n + 1) नियम से CH3 के पड़ोस में 2 प्रोटॉन हैं (अतः 2+1 = 3 त्रिक) और CH2 के पड़ोस में 3 प्रोटॉन हैं (अतः 3+1 = 4 चतुष्क)।",
+    "formula_text": "Ethyl (-CH2-CH3) = Quartet (CH2) + Triplet (CH3)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Organic Chemistry",
+    "topic_name": "Beckmann Rearrangement",
+    "difficulty": "moderate",
+    "question_en": "Acid-catalyzed treatment of a Ketoxime (R2C=N-OH) converts it cleanly into an N-substituted Amide (R-CONH-R) via anti-group migration. Name this reaction.",
+    "question_hi": "अम्ल की उपस्थिति में कीटॉक्सिम (R2C=N-OH) का एंटी-समूह अभिगमन द्वारा N-प्रतिस्थापित ऐमाइड (R-CONH-R) में रूपांतरण क्या कहलाता है?",
+    "options_en": [
+      "Beckmann Rearrangement",
+      "Curtius Rearrangement",
+      "Fries Rearrangement",
+      "Pinacol-Pinacolone Rearrangement"
+    ],
+    "options_hi": [
+      "बेकमान पुनर्विन्यास (Beckmann Rearrangement)",
+      "कर्टियस पुनर्विन्यास",
+      "फ्रीज़ पुनर्विन्यास",
+      "पिनाकॉल पुनर्विन्यास"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Used industrially to convert cyclohexanone oxime into caprolactam (monomer of Nylon-6), where the group ANTI to -OH migrates.",
+    "explanation_hi": "बेकमान पुनर्विन्यास द्वारा साइक्लोहेक्सानोन ऑक्सिम से नायलॉन-6 का एकलक कैप्रोलैक्टम बनता है (इसमें -OH के विपरीत वाला समूह जुड़ता है)।",
+    "shortcut_en": "Used industrially to convert cyclohexanone oxime into caprolactam (monomer of Nylon-6), where the group ANTI to -OH migrates.",
+    "shortcut_hi": "बेकमान पुनर्विन्यास द्वारा साइक्लोहेक्सानोन ऑक्सिम से नायलॉन-6 का एकलक कैप्रोलैक्टम बनता है (इसमें -OH के विपरीत वाला समूह जुड़ता है)।",
+    "formula_text": "Ketoxime + H+ -> Amide (anti migration) = Beckmann",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Physical Chemistry",
+    "topic_name": "Colligative Osmotic Pressure Polymers",
+    "difficulty": "moderate",
+    "question_en": "Why is Osmotic Pressure (pi = CRT) strongly preferred over Boiling Point Elevation or Freezing Point Depression for determining the molar mass of high-molecular-weight polymers and proteins?",
+    "question_hi": "उच्च अणुभार वाले बहुलकों और प्रोटीनों का मोलर द्रव्यमान ज्ञात करने के लिए क्वथनांक उन्नयन या हिमांक अवनमन की तुलना में परासरण दाब (pi = CRT) को प्राथमिकता क्यों दी जाती है?",
+    "options_en": [
+      "Because osmotic pressure is independent of solute molarity",
+      "Because polymers ionize into 100 ions in boiling water",
+      "Because elevation of boiling point is 1000 times larger than osmotic pressure",
+      "Because osmotic pressure yields a large measurable pressure magnitude even for very dilute macromolecular solutions at room temperature (avoiding thermal denaturation)"
+    ],
+    "options_hi": [
+      "मोलरता से स्वतंत्र",
+      "उबलते जल में 100 आयन",
+      "क्वथनांक उन्नयन बड़ा होता है",
+      "क्योंकि कमरे के ताप पर अत्यंत तनु वृहद-अणु विलयनों के लिए भी परासरण दाब का मापन योग्य परिमाण पर्याप्त बड़ा होता है और प्रोटीन विकृत नहीं होते"
+    ],
+    "correct_option": 3,
+    "explanation_en": "A 10^-4 M protein gives delta_Tb ~ 0.00005 K (unmeasurable), yet pi ~ 2.5 x 10^-3 atm ~ 19 mm water column (easily measurable).",
+    "explanation_hi": "अत्यंत तनु बहुलक विलयनों में delta_Tb या delta_Tf नगण्य होता है जबकि परासरण दाब कमरे के ताप पर स्पष्ट मापा जा सकता है।",
+    "shortcut_en": "A 10^-4 M protein gives delta_Tb ~ 0.00005 K (unmeasurable), yet pi ~ 2.5 x 10^-3 atm ~ 19 mm water column (easily measurable).",
+    "shortcut_hi": "अत्यंत तनु बहुलक विलयनों में delta_Tb या delta_Tf नगण्य होता है जबकि परासरण दाब कमरे के ताप पर स्पष्ट मापा जा सकता है।",
+    "formula_text": "Macromolecules/Proteins molar mass -> Osmotic Pressure",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Inorganic Chemistry",
+    "topic_name": "Silicates Structural Classification",
+    "difficulty": "moderate",
+    "question_en": "What is the basic tetrahedral building block anion of all Silicate minerals, and how many oxygen atoms are shared per SiO4 tetrahedron in Single-Chain Pyroxenes vs 3D Quartz?",
+    "question_hi": "सभी सिलिकेट खनिजों का मूल चतुष्फलकीय ऋणायन क्या है, और सिंगल-चेन पाइरोक्सीन बनाम 3D क्वार्ट्ज़ में प्रति SiO4 चतुष्फलक कितने ऑक्सीजन परमाणु साझा होते हैं?",
+    "options_en": [
+      "SiO2^2-; Quartz shares 1 oxygen",
+      "SiO4^4-; Pyroxenes share 2 oxygens per tetrahedron ((SiO3)^2n-); 3D Tectosilicates like Quartz share all 4 oxygens (SiO2)",
+      "SiO3^2-; Pyroxenes share 4 oxygens",
+      "SiO4^2-; Sheet silicates share 0 oxygens"
+    ],
+    "options_hi": [
+      "SiO2^2-",
+      "SiO4^4-; पाइरोक्सीन 2 ऑक्सीजन साझा करते हैं; 3D क्वार्ट्ज़ सभी 4 ऑक्सीजन साझा करता है",
+      "पाइरोक्सीन 4 साझा",
+      "शीट 0 साझा"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Shared oxygens per SiO4: Ortho=0, Pyro=1, Cyclic/Single-chain=2, Double-chain=2.5, Sheet(mica/clay)=3, 3D Tectosilicate(quartz)=4.",
+    "explanation_hi": "साझा ऑक्सीजन संख्या: ऑर्थो (0), पायरो (1), चक्रीय/सिंगल चेन (2), शीट/अभ्रक (3), 3D क्वार्ट्ज़ (4)।",
+    "shortcut_en": "Shared oxygens per SiO4: Ortho=0, Pyro=1, Cyclic/Single-chain=2, Double-chain=2.5, Sheet(mica/clay)=3, 3D Tectosilicate(quartz)=4.",
+    "shortcut_hi": "साझा ऑक्सीजन संख्या: ऑर्थो (0), पायरो (1), चक्रीय/सिंगल चेन (2), शीट/अभ्रक (3), 3D क्वार्ट्ज़ (4)।",
+    "formula_text": "Shared O: Ortho 0 | Pyro 1 | Chain 2 | Sheet 3 | 3D 4",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Physical Chemistry",
+    "topic_name": "Ionic Strength Debye-Huckel",
+    "difficulty": "moderate",
+    "question_en": "Calculate the Ionic Strength I of a 0.10 molal aqueous CaCl2 solution (assuming complete dissociation into Ca2+ and 2 Cl-).",
+    "question_hi": "0.10 मोलल जलीय CaCl2 विलयन (Ca2+ और 2 Cl- में पूर्ण वियोजन मानते हुए) की आयनिक शक्ति (Ionic Strength I) ज्ञात कीजिए।",
+    "options_en": [
+      "0.10 mol/kg",
+      "0.20 mol/kg",
+      "0.30 mol/kg",
+      "0.60 mol/kg"
+    ],
+    "options_hi": [
+      "0.10 mol/kg",
+      "0.20 mol/kg",
+      "0.30 mol/kg",
+      "0.60 mol/kg"
+    ],
+    "correct_option": 2,
+    "explanation_en": "I = (1/2) * sum(m_i * z_i^2) = 0.5 * [0.10*(2^2) + 0.20*(-1)^2] = 0.5 * (0.40 + 0.20) = 0.30 mol/kg.",
+    "explanation_hi": "I = (1/2) * [0.10*(2^2) + 0.20*(1^2)] = 0.5 * 0.60 = 0.30 mol/kg।",
+    "shortcut_en": "I = (1/2) * sum(m_i * z_i^2) = 0.5 * [0.10*(2^2) + 0.20*(-1)^2] = 0.5 * (0.40 + 0.20) = 0.30 mol/kg.",
+    "shortcut_hi": "I = (1/2) * [0.10*(2^2) + 0.20*(1^2)] = 0.5 * 0.60 = 0.30 mol/kg।",
+    "formula_text": "I = 0.5 * sum(c_i * z_i^2)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Organic Chemistry",
+    "topic_name": "Heterocyclic Pyrrole vs Pyridine Basicity",
+    "difficulty": "moderate",
+    "question_en": "Why is Pyridine (pKb ~ 8.8) MUCH stronger as a Bronsted base than Pyrrole (pKb ~ 13.6) in water?",
+    "question_hi": "जल में पिरिडीन (pKb ~ 8.8), पायरॉल (pKb ~ 13.6) की तुलना में बहुत अधिक प्रबल ब्रॉन्स्टेड क्षार क्यों होता है?",
+    "options_en": [
+      "In Pyridine the N lone pair resides in an sp2 orbital perpendicular to the aromatic pi-system (available for H+); in Pyrrole the N lone pair is part of the 6 pi-electron aromatic sextet",
+      "Pyridine is non-aromatic so it accepts protons easily",
+      "Pyrrole has three nitrogen atoms stabilizing the acid",
+      "Pyridine nitrogen is sp3 hybridized"
+    ],
+    "options_hi": [
+      "पिरिडीन में N का एकाकी युग्म sp2 कक्षक में एरोमैटिक तंत्र से बाहर उपलब्ध रहता है, जबकि पायरॉल में वह 6-पाई एरोमैटिक षट्क का हिस्सा है",
+      "पिरिडीन गैर-एरोमैटिक है",
+      "पायरॉल में तीन N हैं",
+      "पिरिडीन sp3 है"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Protonating Pyrrole destroys its aromaticity, whereas protonating Pyridine preserves the intact 6-pi aromatic sextet.",
+    "explanation_hi": "पायरॉल के प्रोटोनेशन से उसकी एरोमैटिकता नष्ट हो जाती है जबकि पिरिडीन प्रोटोनेशन के बाद भी एरोमैटिक बना रहता है।",
+    "shortcut_en": "Protonating Pyrrole destroys its aromaticity, whereas protonating Pyridine preserves the intact 6-pi aromatic sextet.",
+    "shortcut_hi": "पायरॉल के प्रोटोनेशन से उसकी एरोमैटिकता नष्ट हो जाती है जबकि पिरिडीन प्रोटोनेशन के बाद भी एरोमैटिक बना रहता है।",
+    "formula_text": "Pyridine lone pair = sp2 outside ring (Basic) | Pyrrole = inside pi-sextet",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Physical Chemistry",
+    "topic_name": "Quantum Particle in 3D Cube Degeneracy",
+    "difficulty": "hard",
+    "question_en": "For a particle in a 3D cubic box of side L, energy levels are E_(nx,ny,nz) = (nx^2 + ny^2 + nz^2) * E_0. What is the degeneracy of the energy level 14 * E_0 (where nx, ny, nz >= 1)?",
+    "question_hi": "L भुजा वाले 3D घनाकार बॉक्स में ऊर्जा स्तर E = (nx^2 + ny^2 + nz^2) * E_0 है। ऊर्जा स्तर 14 * E_0 (जहाँ nx, ny, nz >= 1) की अपभ्रष्टता (Degeneracy) कितनी होगी?",
+    "options_en": [
+      "3-fold degenerate",
+      "1-fold (non-degenerate)",
+      "12-fold degenerate",
+      "6-fold degenerate"
+    ],
+    "options_hi": [
+      "3-गुना",
+      "अ-अपभ्रष्ट (1)",
+      "12-गुना",
+      "6-गुना अपभ्रष्ट (6-fold)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Find positive integer triplets satisfying nx^2 + ny^2 + nz^2 = 14: 1^2 + 2^2 + 3^2 = 1 + 4 + 9 = 14. Since {1, 2, 3} are 3 distinct numbers, there are 3! = 6 distinct permutations!",
+    "explanation_hi": "1^2 + 2^2 + 3^2 = 1 + 4 + 9 = 14। चूंकि तीनों पूर्णांक {1, 2, 3} भिन्न हैं, अतः इनके 3! = 6 क्रमचय = 6-गुना अपभ्रष्टता।",
+    "shortcut_en": "Find positive integer triplets satisfying nx^2 + ny^2 + nz^2 = 14: 1^2 + 2^2 + 3^2 = 1 + 4 + 9 = 14. Since {1, 2, 3} are 3 distinct numbers,",
+    "shortcut_hi": "1^2 + 2^2 + 3^2 = 1 + 4 + 9 = 14। चूंकि तीनों पूर्णांक {1, 2, 3} भिन्न हैं, अतः इनके 3! = 6 क्रमचय = 6-गुना अपभ्रष्टता।",
+    "formula_text": "Count positive integer triplets (nx,ny,nz) summing squares to 14",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Physical Chemistry",
+    "topic_name": "Steady-State Approximation Kinetics",
+    "difficulty": "hard",
+    "question_en": "Consider the consecutive/Lindemann-like mechanism: A + A ->(k1) A* + A, A* + A ->(k-1) A + A, and A* ->(k2) P. Using the Steady-State Approximation d[A*]/dt = 0, what order does product formation exhibit at VERY LOW pressure ([A] -> 0)?",
+    "question_hi": "लिंडमान एकआण्विक क्रियाविधि में: A + A <=>(k1,k-1) A* + A, तथा A* ->(k2) P। स्थिर-अवस्था सन्निकटन (d[A*]/dt = 0) से अत्यंत निम्न दाब ([A] -> 0) पर अभिक्रिया की कोटि क्या होगी?",
+    "options_en": [
+      "Second Order (Rate ~ k1 [A]^2, collisional activation is rate-determining)",
+      "First Order (Rate ~ k2 [A])",
+      "Zero Order",
+      "Third Order"
+    ],
+    "options_hi": [
+      "द्वितीय कोटि (वेग ~ k1 [A]^2, संघट्ट सक्रियण वेग-निर्धारक)",
+      "प्रथम कोटि",
+      "शून्य कोटि",
+      "तृतीय कोटि"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Steady state gives Rate = k1 k2 [A]^2 / (k-1 [A] + k2). At low [A], k-1[A] << k2 => Rate ~ k1 [A]^2 (2nd order); at high [A], Rate ~ (k1 k2 / k-1) [A] (1st order).",
+    "explanation_hi": "निम्न दाब पर k-1[A] << k2 होने से वेग ~ k1[A]^2 (द्वितीय कोटि), जबकि उच्च दाब पर प्रथम कोटि होती है।",
+    "shortcut_en": "Steady state gives Rate = k1 k2 [A]^2 / (k-1 [A] + k2). At low [A], k-1[A] << k2 => Rate ~ k1 [A]^2 (2nd order); at high [A], Rate ~ (k1 k2 ",
+    "shortcut_hi": "निम्न दाब पर k-1[A] << k2 होने से वेग ~ k1[A]^2 (द्वितीय कोटि), जबकि उच्च दाब पर प्रथम कोटि होती है।",
+    "formula_text": "Lindemann: High P -> 1st order | Low P -> 2nd order",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Physical Chemistry",
+    "topic_name": "Eyring Transition State Entropy",
+    "difficulty": "hard",
+    "question_en": "In Eyring Transition State Theory, if two gas-phase molecules combine into a single rigid cyclic activated complex (bimolecular association), what is the expected sign of Entropy of Activation Delta S_ddagger?",
+    "question_hi": "आयरिंग संक्रमण अवस्था सिद्धांत में यदि दो गैसीय अणु जुड़कर एक कठोर चक्रीय सक्रियित संकुल बनाते हैं, तो सक्रियण एन्ट्रॉपी Delta S_ddagger का चिह्न क्या होगा?",
+    "options_en": [
+      "Strongly positive (Delta S_ddagger >> 0)",
+      "Negative (Delta S_ddagger < 0, loss of translational/rotational freedom)",
+      "Strictly zero always",
+      "Independent of molecularity"
+    ],
+    "options_hi": [
+      "अत्यधिक धनात्मक",
+      "ऋणात्मक (Delta S_ddagger < 0, गतिज व घूर्णन स्वतंत्रता में कमी)",
+      "सदैव शून्य",
+      "अणुसंख्यता से स्वतंत्र"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Two independent molecules losing 3 translational + rotational degrees of freedom to form one constrained transition state sharply decreases entropy (negative Delta S_ddagger).",
+    "explanation_hi": "दो स्वतंत्र अणुओं के एक साथ बंधकर एक जटिल संकुल बनाने से अव्यवस्था घटती है, अतः Delta S_ddagger ऋणात्मक होता है।",
+    "shortcut_en": "Two independent molecules losing 3 translational + rotational degrees of freedom to form one constrained transition state sharply decreases ",
+    "shortcut_hi": "दो स्वतंत्र अणुओं के एक साथ बंधकर एक जटिल संकुल बनाने से अव्यवस्था घटती है, अतः Delta S_ddagger ऋणात्मक होता है।",
+    "formula_text": "Association TS -> Delta S_ddagger < 0 | Bond cleavage TS -> > 0",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Inorganic Chemistry",
+    "topic_name": "Orgel / Tanabe-Sugano Spin Selection",
+    "difficulty": "hard",
+    "question_en": "Why is an aqueous octahedral [Mn(H2O)6]2+ complex almost colourless (extremely pale pink, molar absorptivity epsilon ~ 0.01), whereas [Ti(H2O)6]3+ is distinct purple?",
+    "question_hi": "जलीय अष्टफलकीय [Mn(H2O)6]2+ संकुल लगभग रंगहीन (अत्यंत हल्का गुलाबी, epsilon ~ 0.01) क्यों होता है, जबकि [Ti(H2O)6]3+ गहरा बैंगनी होता है?",
+    "options_en": [
+      "Mn2+ has zero d-electrons",
+      "[Mn(H2O)6]2+ is tetrahedral with strong CT absorption in visible red",
+      "High-spin d5 [Mn(H2O)6]2+ has no spin-allowed d-d transitions (both Spin-Forbidden AND Laporte-Forbidden), whereas d1 [Ti(H2O)6]3+ has a Spin-Allowed transition",
+      "Ti3+ violates the Pauli Exclusion Principle"
+    ],
+    "options_hi": [
+      "Mn2+ में 0 d-इलेक्ट्रॉन हैं",
+      "Mn2+ चतुष्फलकीय है",
+      "उच्च-चक्रण d5 [Mn(H2O)6]2+ में कोई भी स्पिन-अनुमत d-d संक्रमण नहीं होता (स्पिन-निषिद्ध व लापोर्टे-निषिद्ध दोनों), जबकि d1 [Ti(H2O)6]3+ स्पिन-अनुमत है",
+      "Ti3+ पाउली नियम तोड़ता है"
+    ],
+    "correct_option": 2,
+    "explanation_en": "In high-spin d5 (t2g3 eg2, ground state 6A1g), every electron has parallel spin, so promoting any d-electron requires flipping spin (Delta S != 0, forbidden!).",
+    "explanation_hi": "उच्च-चक्रण d5 में पांचों इलेक्ट्रॉन समानांतर स्पिन रखते हैं, अतः d-d संक्रमण में स्पिन पलटना पड़ता है जो स्पिन चयन नियम से निषिद्ध है।",
+    "shortcut_en": "In high-spin d5 (t2g3 eg2, ground state 6A1g), every electron has parallel spin, so promoting any d-electron requires flipping spin (Delta S",
+    "shortcut_hi": "उच्च-चक्रण d5 में पांचों इलेक्ट्रॉन समानांतर स्पिन रखते हैं, अतः d-d संक्रमण में स्पिन पलटना पड़ता है जो स्पिन चयन नियम से निषिद्ध है।",
+    "formula_text": "HS d5 [Mn(H2O)6]2+: Spin & Laporte Forbidden -> Pale/Colourless",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Inorganic Chemistry",
+    "topic_name": "Group Theory Point Group C2v vs D3h",
+    "difficulty": "hard",
+    "question_en": "Determine the molecular Point Groups of H2O and BF3 (trigonal planar) respectively:",
+    "question_hi": "क्रमशः H2O (कोणीय) और BF3 (त्रिकोणीय समतलीय) अणुओं के आण्विक बिंदु समूह (Point Groups) क्या हैं?",
+    "options_en": [
+      "H2O is D2h; BF3 is C3v",
+      "H2O is C2h; BF3 is Td",
+      "H2O is C3v; BF3 is Oh",
+      "H2O is C2v; BF3 is D3h"
+    ],
+    "options_hi": [
+      "H2O: D2h; BF3: C3v",
+      "H2O: C2h; BF3: Td",
+      "H2O: C3v; BF3: Oh",
+      "H2O: C2v; BF3: D3h"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Bent H2O has {E, C2, 2 sigma_v} => C2v; Planar BF3 has principal C3, three perpendicular C2 axes, and horizontal mirror plane sigma_h => D3h.",
+    "explanation_hi": "H2O में {E, C2, 2 sigma_v} => C2v; समतलीय BF3 में C3, 3 लंबवत C2 और sigma_h तल => D3h।",
+    "shortcut_en": "Bent H2O has {E, C2, 2 sigma_v} => C2v; Planar BF3 has principal C3, three perpendicular C2 axes, and horizontal mirror plane sigma_h => D3h",
+    "shortcut_hi": "H2O में {E, C2, 2 sigma_v} => C2v; समतलीय BF3 में C3, 3 लंबवत C2 और sigma_h तल => D3h।",
+    "formula_text": "H2O/SO2 = C2v | NH3 = C3v | BF3 = D3h | CH4 = Td | SF6 = Oh",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Inorganic Chemistry",
+    "topic_name": "18e Metal-Metal Bond Count",
+    "difficulty": "hard",
+    "question_en": "In dimeric Manganese carbonyl Mn2(CO)10 (Mn atomic no. = 25, Group 7), how many Mn-Mn single bonds exist so each Mn center obeys the 18-electron rule?",
+    "question_hi": "डाइमेरिक मैंगनीज कार्बोनिल Mn2(CO)10 (Mn, समूह 7) में प्रत्येक Mn द्वारा 18-इलेक्ट्रॉन नियम का पालन करने हेतु कितने Mn-Mn बंध होते हैं?",
+    "options_en": [
+      "0 Mn-Mn bonds (only bridging CO)",
+      "1 Mn-Mn single bond",
+      "2 Mn=Mn double bonds",
+      "3 Mn#Mn triple bonds"
+    ],
+    "options_hi": [
+      "0 बंध",
+      "1 Mn-Mn एकल बंध",
+      "2 द्वि-बंध",
+      "3 त्रि-बंध"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Total valence electrons = 2*(7) + 10*(2) = 14 + 20 = 34. Two independent 18e centers require 36. M-M bonds = (36 - 34) / 2 = 1.",
+    "explanation_hi": "कुल इलेक्ट्रॉन = 2*7 + 10*2 = 34। दो Mn के लिए 18*2 = 36 चाहिए => धातु-धातु बंध = (36 - 34)/2 = 1।",
+    "shortcut_en": "Total valence electrons = 2*(7) + 10*(2) = 14 + 20 = 34. Two independent 18e centers require 36. M-M bonds = (36 - 34) / 2 = 1.",
+    "shortcut_hi": "कुल इलेक्ट्रॉन = 2*7 + 10*2 = 34। दो Mn के लिए 18*2 = 36 चाहिए => धातु-धातु बंध = (36 - 34)/2 = 1।",
+    "formula_text": "M-M bonds = (18n - TVE) / 2",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Organic Chemistry",
+    "topic_name": "Robinson / Diels-Alder Endo Rule",
+    "difficulty": "hard",
+    "question_en": "In a thermal [4+2] Diels-Alder cycloaddition between 1,3-butadiene (diene) and maleic anhydride (electron-poor dienophile), which stereochemical preference is observed kinetically?",
+    "question_hi": "1,3-ब्यूटाडाइईन (डाइईन) और मैलिक एनहाइड्राइड (इलेक्ट्रॉन-न्यून डाइईनोफाइल) के बीच तापीय [4+2] डील्स-एल्डर चक्रयोग में गतिकीय रूप से कौन-सी त्रिविम-रासायनिक वरीयता देखी जाती है?",
+    "options_en": [
+      "Syn-addition favoring the kinetic Endo adduct (stabilized by secondary orbital interactions)",
+      "Anti-addition favoring exclusively trans-Exo product",
+      "Stepwise free-radical chain polymerization",
+      "Photochemical [2+2] requirement"
+    ],
+    "options_hi": [
+      "सिन-योग जिसमें द्वितीयक कक्षीय अंतःक्रिया से गतिकीय एंडो (Endo) उत्पाद प्रमुख होता है",
+      "एंटी-योग एक्सो प्रमुख",
+      "मुक्त मूलक बहुलकीकरण",
+      "केवल प्रकाश [2+2]"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Diels-Alder is a concerted stereospecific syn [4+2] cycloaddition where secondary pi-overlap lowers the Endo transition-state energy.",
+    "explanation_hi": "डील्स-एल्डर एक समकालिक सिन-[4+2] चक्रयोग है जिसमें द्वितीयक कक्षीय अतिव्यापन के कारण एंडो (Endo) उत्पाद गतिकीय रूप से प्रमुख होता है।",
+    "shortcut_en": "Diels-Alder is a concerted stereospecific syn [4+2] cycloaddition where secondary pi-overlap lowers the Endo transition-state energy.",
+    "shortcut_hi": "डील्स-एल्डर एक समकालिक सिन-[4+2] चक्रयोग है जिसमें द्वितीयक कक्षीय अतिव्यापन के कारण एंडो (Endo) उत्पाद गतिकीय रूप से प्रमुख होता है।",
+    "formula_text": "Diels-Alder: Concerted syn [4+2], Endo kinetic major",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Organic Chemistry",
+    "topic_name": "E1cb vs E1 vs E2 Kinetic Isotope",
+    "difficulty": "hard",
+    "question_en": "If replacing a beta-hydrogen atom with Deuterium (C-D instead of C-H) produces a large primary Kinetic Isotope Effect (k_H / k_D ~ 5 to 7) on reaction rate, which elimination mechanisms break the C-H bond IN the rate-determining step?",
+    "question_hi": "यदि बीटा-हाइड्रोजन को ड्यूटेरियम (C-D) से बदलने पर अभिक्रिया दर में बड़ा प्राथमिक गतिक समस्थानिक प्रभाव (k_H / k_D ~ 5 से 7) दिखता है, तो वेग-निर्धारक चरण में C-H बंध किस क्रियाविधि में टूटता है?",
+    "options_en": [
+      "E1 (where slow step is C-X ionization alone)",
+      "SN1 solvolysis",
+      "E2 (concerted single-step elimination)",
+      "Pure physical diffusion"
+    ],
+    "options_hi": [
+      "E1 (जहाँ केवल C-X आयनन धीमा है)",
+      "SN1 विलायक-अपघटन",
+      "E2 (समकालिक एकल-चरणीय विलोपन)",
+      "भौतिक विसरण"
+    ],
+    "correct_option": 2,
+    "explanation_en": "In E1, the rate-determining step forms the carbocation (C-X breaks, C-H untouched -> k_H/k_D ~ 1); in E2, C-H breaks in the concerted transition state (strong primary KIE).",
+    "explanation_hi": "E1 के धीमे चरण में केवल C-X टूटता है (कोई KIE नहीं), जबकि E2 के एकल संक्रमण अवस्था चरण में C-H भी टूटता है (बड़ा KIE)।",
+    "shortcut_en": "In E1, the rate-determining step forms the carbocation (C-X breaks, C-H untouched -> k_H/k_D ~ 1); in E2, C-H breaks in the concerted transi",
+    "shortcut_hi": "E1 के धीमे चरण में केवल C-X टूटता है (कोई KIE नहीं), जबकि E2 के एकल संक्रमण अवस्था चरण में C-H भी टूटता है (बड़ा KIE)।",
+    "formula_text": "Large beta-D KIE -> C-H breaks in RDS -> E2",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Organic Chemistry",
+    "topic_name": "Hofmann vs Saytzeff Bulky Base",
+    "difficulty": "hard",
+    "question_en": "Treating 2-bromobutane with bulky potassium tert-butoxide (t-BuOK in t-BuOH) yields which major alkene product and why?",
+    "question_hi": "2-ब्रोमोब्यूटेन को स्थूल (bulky) पोटैशियम तृतीयक-ब्यूटॉक्साइड (t-BuOK / t-BuOH) के साथ अभिकृत करने पर मुख्य ऐल्कीन उत्पाद कौन-सा बनता है और क्यों?",
+    "options_en": [
+      "trans-But-2-ene as 95% Zaitsev product",
+      "Butan-2-ol via SN2 inversion",
+      "2-Methylpropene via rearrangement",
+      "But-1-ene (Hofmann product) due to steric hindrance blocking approach to internal C3 beta-protons"
+    ],
+    "options_hi": [
+      "ट्रांस-ब्यूट-2-ईन (ज़ैत्सेफ़)",
+      "ब्यूटेन-2-ऑल",
+      "2-मेथिलप्रोपीन",
+      "ब्यूट-1-ईन (हॉफमैन उत्पाद) क्योंकि स्थूल क्षार के लिए आंतरिक C3 प्रोटॉनों तक पहुँचना कठिन होता है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Small bases (NaOEt) yield more substituted Zaitsev alkene (But-2-ene); bulky t-BuOK kinetically removes the less hindered terminal C1 proton yielding Hofmann alkene (But-1-ene).",
+    "explanation_hi": "छोटे क्षार ज़ैत्सेफ़ ऐल्कीन देते हैं जबकि स्थूल क्षार (t-BuOK) कम बाधित बाहरी प्रोटॉन निकालकर कम प्रतिस्थापित हॉफमैन ऐल्कीन (ब्यूट-1-ईन) बनाता है।",
+    "shortcut_en": "Small bases (NaOEt) yield more substituted Zaitsev alkene (But-2-ene); bulky t-BuOK kinetically removes the less hindered terminal C1 proton",
+    "shortcut_hi": "छोटे क्षार ज़ैत्सेफ़ ऐल्कीन देते हैं जबकि स्थूल क्षार (t-BuOK) कम बाधित बाहरी प्रोटॉन निकालकर कम प्रतिस्थापित हॉफमैन ऐल्कीन (ब्यूट-1-ईन) बना",
+    "formula_text": "Small base -> Zaitsev (But-2-ene) | Bulky base t-BuOK -> Hofmann (But-1-ene)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  },
+  {
+    "section": "University NEP-2020 B.Sc.",
+    "subject_name": "Chemistry",
+    "chapter_name": "B.Sc. — Physical Chemistry",
+    "topic_name": "Nernst Concentration Cell EMF",
+    "difficulty": "hard",
+    "question_en": "Compute the EMF at 298 K (2.303 RT/F = 0.059 V) of the silver concentration cell: Ag | Ag+(0.001 M) || Ag+(0.1 M) | Ag.",
+    "question_hi": "298 K पर (2.303 RT/F = 0.059 V) चांदी सांद्रता सेल Ag | Ag+(0.001 M) || Ag+(0.1 M) | Ag का वि.वा.ब. (EMF) ज्ञात कीजिए।",
+    "options_en": [
+      "0.059 V",
+      "0.118 V",
+      "0.236 V",
+      "0.0295 V"
+    ],
+    "options_hi": [
+      "0.059 V",
+      "0.118 V",
+      "0.236 V",
+      "0.0295 V"
+    ],
+    "correct_option": 1,
+    "explanation_en": "For a concentration cell E0_cell = 0 and n = 1. E = (0.059 / 1) * log10(C_cathode / C_anode) = 0.059 * log10(0.1 / 0.001) = 0.059 * log10(100) = 0.059 * 2 = 0.118 V.",
+    "explanation_hi": "सांद्रता सेल में E0 = 0 व n = 1। E = 0.059 * log10(0.1 / 0.001) = 0.059 * 2 = 0.118 V।",
+    "shortcut_en": "For a concentration cell E0_cell = 0 and n = 1. E = (0.059 / 1) * log10(C_cathode / C_anode) = 0.059 * log10(0.1 / 0.001) = 0.059 * log10(10",
+    "shortcut_hi": "सांद्रता सेल में E0 = 0 व n = 1। E = 0.059 * log10(0.1 / 0.001) = 0.059 * 2 = 0.118 V।",
+    "formula_text": "Concentration cell: E = (0.059/n) log(C_right / C_left)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "jee-main",
+      "neet-ug",
+      "cuet-ug"
+    ]
+  }
+]
