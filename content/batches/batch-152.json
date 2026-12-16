@@ -1,0 +1,1652 @@
+[
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "Language Acquisition",
+    "topic_name": "Acquisition vs Learning Krashen Distinction",
+    "difficulty": "easy",
+    "question_en": "In language pedagogy (`Stephen Krashen`), what is the core difference between **Language Acquisition (`भाषा अर्जन`)** and **Language Learning (`भाषा अधिगम`)**?",
+    "question_hi": "भाषा शिक्षण में (`स्टीफन क्रैशन` के अनुसार) **भाषा अर्जन (`Acquisition`)** और **भाषा अधिगम (`Learning`)** में मूल अंतर क्या है?",
+    "options_en": [
+      "**Acquisition** occurs **subconsciously & naturally** in real-life social settings (`mother tongue`); **Learning** is **conscious, formal, rule-guided** instruction (`school second language`)",
+      "Acquisition requires strict grammar drills; Learning requires zero teachers",
+      "Acquisition happens exclusively after age 25; Learning happens at birth",
+      "Both refer solely to copying dictionary spellings"
+    ],
+    "options_hi": [
+      "**भाषा अर्जन** स्वाभाविक व **अचेतन** रूप से परिवेश में होता है (`मातृभाषा`); जबकि **भाषा अधिगम** विद्यालय में **सचेत व नियमबद्ध प्रयास** से होता है",
+      "अर्जन में व्याकरण अनिवार्य",
+      "अर्जन 25 वर्ष बाद होता है",
+      "दोनों केवल शब्दकोश रटना"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Krashen's Acquisition-Learning Hypothesis: authentic communicative exposure fosters natural fluency (`acquisition`), whereas conscious rules monitor accuracy (`learning`).",
+    "explanation_hi": "भाषा अर्जन सहज व अचेतन प्रक्रिया है (घर-परिवेश से मातृभाषा); भाषा अधिगम सचेत व औपचारिक (विद्यालय, व्याकरण व नियम सहित)।",
+    "shortcut_en": "Krashen's Acquisition-Learning Hypothesis: authentic communicative exposure fosters natural fluency (`acquisition`), whereas conscious rules",
+    "shortcut_hi": "भाषा अर्जन सहज व अचेतन प्रक्रिया है (घर-परिवेश से मातृभाषा); भाषा अधिगम सचेत व औपचारिक (विद्यालय, व्याकरण व नियम सहित)।",
+    "formula_text": "Acquisition=Subconscious/Natural | Learning=Conscious/Formal",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "Language Skills",
+    "topic_name": "LSRW Four Foundational Language Skills Order",
+    "difficulty": "easy",
+    "question_en": "What is the natural developmental sequence (**LSRW**) of the four foundational language skills, and which pair represents **Receptive** vs **Productive** skills?",
+    "question_hi": "भाषा के चार आधारभूत कौशलों (**LSRW**) का स्वाभाविक क्रम क्या है, तथा इनमें **ग्रहणात्मक (`Receptive`)** व **अभिव्यक्तात्मक (`Productive`)** कौशल कौन से हैं?",
+    "options_en": [
+      "Writing -> Reading -> Speaking -> Listening; Receptive = Speaking & Writing",
+      "Reading -> Writing -> Listening -> Speaking; Productive = Listening & Reading",
+      "Order: **Listening -> Speaking -> Reading -> Writing**; **Receptive** = `Listening & Reading`; **Productive/Expressive** = `Speaking & Writing`",
+      "All four skills develop solely through silent copying"
+    ],
+    "options_hi": [
+      "लिखना -> पढ़ना -> बोलना -> सुनना",
+      "पढ़ना -> लिखना -> सुनना -> बोलना",
+      "क्रम: **सुनना -> बोलना -> पढ़ना -> लिखना (`सुबोपलि`)**; **ग्रहणात्मक** = `सुनना व पढ़ना`; **उत्पादक/अभिव्यक्तात्मक** = `बोलना व लिखना`",
+      "केवल मौन नकल"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Note: While LSRW is the natural sequence, **Maria Montessori** famously introduced **Writing before Reading (`trace sandpaper letters -> build words`)**, though standard pedagogy pairs LSRW holistically!",
+    "explanation_hi": "भाषा कौशल का स्वाभाविक क्रम सुनना-बोलना-पढ़ना-लिखना (`सुबोपलि`) है; सुनना व पढ़ना ग्रहणात्मक और बोलना व लिखना अभिव्यक्तात्मक कौशल हैं।",
+    "shortcut_en": "Note: While LSRW is the natural sequence, **Maria Montessori** famously introduced **Writing before Reading (`trace sandpaper letters -> bui",
+    "shortcut_hi": "भाषा कौशल का स्वाभाविक क्रम सुनना-बोलना-पढ़ना-लिखना (`सुबोपलि`) है; सुनना व पढ़ना ग्रहणात्मक और बोलना व लिखना अभिव्यक्तात्मक कौशल हैं।",
+    "formula_text": "LSRW: Receptive=L+R | Productive=S+W",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "Phonetics & Morphology",
+    "topic_name": "Phoneme vs Morpheme Linguistic Definition",
+    "difficulty": "easy",
+    "question_en": "Distinguish clearly between a **Phoneme (`स्वनिम`)** and a **Morpheme (`रूपिम`)** in linguistics:",
+    "question_hi": "भाषाविज्ञान में **स्वनिम (`Phoneme`)** और **रूपिम (`Morpheme`)** के मध्य सटीक अंतर क्या है?",
+    "options_en": [
+      "Phoneme is a 10-page essay; Morpheme is a punctuation comma only",
+      "**Phoneme** = smallest unit of **sound** distinguishing words (`/p/` vs `/b/` in *pat/bat*); **Morpheme** = smallest **meaningful** grammatical unit (`un-`, `book`, `-s`)",
+      "Morpheme has no meaning whatsoever; Phoneme carries dictionary synonyms",
+      "Both terms strictly refer to cursive penmanship"
+    ],
+    "options_hi": [
+      "स्वनिम 10 पृष्ठ का निबंध है",
+      "**स्वनिम (`Phoneme`)** = भाषा की **सबसे छोटी ध्वनि इकाई** (`अर्थहीन ध्वनि`, जैसे `/क/`, `/प/`); **रूपिम (`Morpheme`)** = भाषा की **सबसे छोटी सार्थक इकाई** (`जैसे अन-, किताब, -ता`)",
+      "रूपिम अर्थहीन होता है",
+      "दोनों हस्तलेखन हैं"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Quick pyramid: `Phoneme` (smallest sound) -> `Morpheme` (smallest meaningful unit) -> `Word` -> `Syntax` (sentence grammar) -> `Semantics` (literal meaning) -> `Pragmatics` (social context meaning).",
+    "explanation_hi": "स्वनिम = सबसे छोटी ध्वनि (अर्थ रहित); रूपिम = सबसे छोटी अर्थपूर्ण इकाई; वाक्य-विन्यास (Syntax) = वाक्य संरचना; अर्थ-विज्ञान (Semantics) = अर्थ।",
+    "shortcut_en": "Quick pyramid: `Phoneme` (smallest sound) -> `Morpheme` (smallest meaningful unit) -> `Word` -> `Syntax` (sentence grammar) -> `Semantics` (",
+    "shortcut_hi": "स्वनिम = सबसे छोटी ध्वनि (अर्थ रहित); रूपिम = सबसे छोटी अर्थपूर्ण इकाई; वाक्य-विन्यास (Syntax) = वाक्य संरचना; अर्थ-विज्ञान (Semantics) = अर",
+    "formula_text": "Phoneme=Sound | Morpheme=Meaning",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "Reading Methods",
+    "topic_name": "Skimming vs Scanning Sub-Skills of Reading",
+    "difficulty": "easy",
+    "question_en": "How do the two rapid reading techniques **Skimming (`सरसरी दृष्टि से पढ़ना`)** and **Scanning (`बारीकी से खोजना`)** differ?",
+    "question_hi": "पठन के दो त्वरित उप-कौशलों — **स्किमिंग (`Skimming`)** और **स्कैनिंग (`Scanning`)** — में क्या अंतर है?",
+    "options_en": [
+      "Skimming searches for a single phone number; Scanning analyzes poetry meter slowly",
+      "Both mean memorizing every word backward line-by-line",
+      "**Skimming** = reading rapidly to get the **general idea / gist** of a passage; **Scanning** = searching rapidly for a **specific fact, date, name, or number** (`e.g., railway timetable/dictionary entry`)",
+      "Scanning is only done with closed eyes"
+    ],
+    "options_hi": [
+      "स्किमिंग केवल फोन नंबर खोजती है",
+      "दोनों रटना हैं",
+      "**स्किमिंग** = पाठ का **मुख्य भाव या सारांश (`Gist`)** जानने हेतु तेज़ी से पढ़ना; **स्कैनिंग** = किसी **विशिष्ट तथ्य, तिथि, नाम या अंक** को खोजने हेतु पढ़ना",
+      "आँख बंद करके पढ़ना"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Reading types summary: `Skimming` (Gist), `Scanning` (Specific info), `Intensive` (deep study of short text — grammar/vocab), `Extensive` (reading long stories/novels for **pleasure & fluency**).",
+    "explanation_hi": "स्किमिंग = मुख्य विचार/सारांश हेतु; स्कैनिंग = विशिष्ट सूचना खोजने हेतु; गहन पठन (Intensive) = सूक्ष्म अध्ययन हेतु; व्यापक पठन (Extensive) = आनंद व प्रवाह हेतु।",
+    "shortcut_en": "Reading types summary: `Skimming` (Gist), `Scanning` (Specific info), `Intensive` (deep study of short text — grammar/vocab), `Extensive` (r",
+    "shortcut_hi": "स्किमिंग = मुख्य विचार/सारांश हेतु; स्कैनिंग = विशिष्ट सूचना खोजने हेतु; गहन पठन (Intensive) = सूक्ष्म अध्ययन हेतु; व्यापक पठन (Extensive) =",
+    "formula_text": "Skimming=Gist | Scanning=Specific detail",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "Chomsky Nativism",
+    "topic_name": "Noam Chomsky LAD Universal Grammar",
+    "difficulty": "easy",
+    "question_en": "Psycholinguist **Noam Chomsky** proposed that every human child is born with an innate biological mechanism to acquire language naturally. What did he name it?",
+    "question_hi": "मनोभाषाविद् **नोआम चॉम्स्की** ने माना कि प्रत्येक बालक में भाषा सीखने की **जन्मजात जैविक क्षमता** होती है। उन्होंने इस जन्मजात तंत्र को क्या नाम दिया?",
+    "options_en": [
+      "**LAD (`Language Acquisition Device` — भाषा अर्जन यंत्र)** grounded in **Universal Grammar**",
+      "Operant Conditioning Reinforcement Box (`Skinner`)",
+      "Zone of Proximal Development (`Vygotsky`)",
+      "Tabula Rasa Blank Slate (`Locke`)"
+    ],
+    "options_hi": [
+      "**LAD (`Language Acquisition Device` / भाषा अर्जन यंत्र)** व **सार्वभौमिक व्याकरण (`Universal Grammar`)**",
+      "क्रियाप्रसूत बॉक्स (स्किनर)",
+      "समीपस्थ विकास क्षेत्र (वाइगोत्स्की)",
+      "कोरी स्लेट (लॉक)"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Contrast: `Skinner` (Behaviourist — imitation & reinforcement), `Chomsky` (Nativist — innate LAD & Universal Grammar), `Piaget` (Cognitive — egocentric speech -> social), `Vygotsky` (Socio-cultural — social speech -> private speech -> inner speech).",
+    "explanation_hi": "चॉम्स्की ने भाषा को जन्मजात माना (`LAD + Universal Grammar`); स्किनर ने अनुकरण व पुनर्बलन पर बल दिया; वाइगोत्स्की ने सामाजिक अंतःक्रिया को प्रमुख माना।",
+    "shortcut_en": "Contrast: `Skinner` (Behaviourist — imitation & reinforcement), `Chomsky` (Nativist — innate LAD & Universal Grammar), `Piaget` (Cognitive —",
+    "shortcut_hi": "चॉम्स्की ने भाषा को जन्मजात माना (`LAD + Universal Grammar`); स्किनर ने अनुकरण व पुनर्बलन पर बल दिया; वाइगोत्स्की ने सामाजिक अंतःक्रिया को प",
+    "formula_text": "Chomsky = Innate LAD & Universal Grammar",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "Teaching Methods",
+    "topic_name": "Grammar-Translation Method vs Direct Method",
+    "difficulty": "easy",
+    "question_en": "In traditional Indian classrooms, which classical method translates every English sentence word-for-word into the **mother tongue** (`over-emphasizing reading/writing rules while neglecting spoken fluency`), whereas the **Direct Method** bans mother-tongue translation?",
+    "question_hi": "पारंपरिक भारतीय कक्षाओं में किस प्राचीन विधि में प्रत्येक अंग्रेजी वाक्य का **मातृभाषा में शब्दशः अनुवाद** कर व्याकरण नियमों पर बल दिया जाता है (`बोलचाल की उपेक्षा करते हुए`), जबकि **प्रत्यक्ष विधि (`Direct Method`)** मातृभाषा अनुवाद को वर्जित मानती है?",
+    "options_en": [
+      "Communicative Language Teaching (`CLT`)",
+      "Total Physical Response (`TPR`)",
+      "Audio-Lingual Spoken Mimicry",
+      "Grammar-Translation Method (`व्याकरण-अनुवाद विधि`)"
+    ],
+    "options_hi": [
+      "संप्रेषणात्मक भाषा शिक्षण",
+      "संपूर्ण शारीरिक प्रतिक्रिया",
+      "श्रव्य-भाषिक विधि",
+      "व्याकरण-अनुवाद विधि (`Grammar-Translation Method`)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "GTM (`unit = word`): teaches rules **deductively** via mother tongue, neglects pronunciation/speaking. `Direct Method` (`unit = sentence`): thinks directly in target language using visuals/demonstration, teaches grammar **inductively**.",
+    "explanation_hi": "व्याकरण-अनुवाद विधि की इकाई \"शब्द\" है और यह मातृभाषा के माध्यम से निगमनात्मक व्याकरण पढ़ाती है; प्रत्यक्ष विधि की इकाई \"वाक्य\" है और यह सीधे लक्ष्य भाषा में बोलचाल सिखाती है।",
+    "shortcut_en": "GTM (`unit = word`): teaches rules **deductively** via mother tongue, neglects pronunciation/speaking. `Direct Method` (`unit = sentence`): ",
+    "shortcut_hi": "व्याकरण-अनुवाद विधि की इकाई \"शब्द\" है और यह मातृभाषा के माध्यम से निगमनात्मक व्याकरण पढ़ाती है; प्रत्यक्ष विधि की इकाई \"वाक्य\" है और यह सीधे",
+    "formula_text": "Mother-tongue word translation = GTM",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "Hindi Pedagogy",
+    "topic_name": "गहन पठन बनाम मौन पठन उद्देश्य",
+    "difficulty": "easy",
+    "question_en": "कक्षा में छात्रों को एक लंबी कहानी की किताब **आनंद, प्रवाह व सामान्य समझ** के लिए पढ़ने को दी जाती है। हिंदी भाषा शिक्षण में इसे क्या कहते हैं?",
+    "question_hi": "कक्षा में छात्रों को एक लंबी कहानी की किताब **आनंद, प्रवाह व सामान्य समझ** के लिए पढ़ने को दी जाती है। हिंदी भाषा शिक्षण में इसे क्या कहते हैं?",
+    "options_en": [
+      "गहन पठन (`Intensive Reading` — सूक्ष्म व्याकरण विश्लेषण हेतु)",
+      "केवल उच्च स्वर अनुकरण वाचन",
+      "विस्तृत/व्यापक पठन (`Extensive Reading`) — प्रवाह, शब्द-भंडार व पठन-रुचि विकसित करने हेतु",
+      "श्रुतलेखन अभ्यास"
+    ],
+    "options_hi": [
+      "गहन पठन (सूक्ष्म व्याकरण हेतु)",
+      "सस्वर अनुकरण वाचन",
+      "विस्तृत/व्यापक पठन (`Extensive Reading`) — प्रवाह, शब्द-भंडार व पठन-रुचि विकसित करने हेतु",
+      "श्रुतलेखन अभ्यास"
+    ],
+    "correct_option": 2,
+    "explanation_en": "पठन के दो प्रमुख प्रकार: **गहन पठन (`Intensive`)** छोटे पाठ के सूक्ष्म अर्थ/व्याकरण समझने हेतु; **व्यापक/द्रुत पठन (`Extensive`)** कहानियों/उपन्यासों से आनंद व पठन गति बढ़ाने हेतु।",
+    "explanation_hi": "विस्तृत पठन (Extensive Reading) का उद्देश्य आनंद की अनुभूति, पठन प्रवाह व स्वाध्याय की रुचि बढ़ाना है।",
+    "shortcut_en": "पठन के दो प्रमुख प्रकार: **गहन पठन (`Intensive`)** छोटे पाठ के सूक्ष्म अर्थ/व्याकरण समझने हेतु; **व्यापक/द्रुत पठन (`Extensive`)** कहानियों/",
+    "shortcut_hi": "विस्तृत पठन (Extensive Reading) का उद्देश्य आनंद की अनुभूति, पठन प्रवाह व स्वाध्याय की रुचि बढ़ाना है।",
+    "formula_text": "आनंद व प्रवाह पठन = विस्तृत पठन (Extensive)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "Hindi Pedagogy",
+    "topic_name": "रचनात्मक लेखन बनाम अनुलेख व सुलेख",
+    "difficulty": "easy",
+    "question_en": "हिंदी शिक्षण में लेखन कौशल की तीन प्रारंभिक अवस्थाओं — **अनुलेख (`Tracing/Copy`)**, **प्रतिलेख (`Transcript`)**, और **श्रुतलेख (`Dictation`)** — में से **सुनकर लिखने** और वर्तनी शुद्ध करने की कौन-सी विधि है?",
+    "question_hi": "हिंदी शिक्षण में लेखन कौशल की तीन अवस्थाओं — **अनुलेख**, **प्रतिलेख**, और **श्रुतलेख** — में से **ध्यान से सुनकर लिखने (`अशुद्धियों के सुधार हेतु`)** की विधि कौन-सी है?",
+    "options_en": [
+      "श्रुतलेख (`Dictation`)",
+      "अनुलेख (`रेखाओं/अक्षरों के ऊपर लिखकर अभ्यास`)",
+      "प्रतिलेख (`पुस्तक देखकर सुंदर अक्षरों में उतारना`)",
+      "आशुभाषण (`बिना तैयारी बोलना`)"
+    ],
+    "options_hi": [
+      "श्रुतलेख (`Dictation`)",
+      "अनुलेख",
+      "प्रतिलेख",
+      "आशुभाषण"
+    ],
+    "correct_option": 0,
+    "explanation_en": "स्पष्ट अंतर: `अनुलेख` = आदर्श अक्षर के ऊपर या नीचे देख कर लिखना; `प्रतिलेख` = पुस्तक से पृष्ठ ज्यों का त्यों उतारना; `श्रुतलेख` = सुनकर लिखना (श्रवण-लेखन समन्वय व वर्तनी सुधार); `मौलिक/रचनात्मक लेखन` = अपने विचारों को लिखना।",
+    "explanation_hi": "श्रुतलेख = सुनकर लिखना (वर्तनी शुद्धि व एकाग्रता); अनुलेख = अक्षरों के नीचे/ऊपर नकल; प्रतिलेख = पुस्तक देखकर उतारना।",
+    "shortcut_en": "स्पष्ट अंतर: `अनुलेख` = आदर्श अक्षर के ऊपर या नीचे देख कर लिखना; `प्रतिलेख` = पुस्तक से पृष्ठ ज्यों का त्यों उतारना; `श्रुतलेख` = सुनकर लिखन",
+    "shortcut_hi": "श्रुतलेख = सुनकर लिखना (वर्तनी शुद्धि व एकाग्रता); अनुलेख = अक्षरों के नीचे/ऊपर नकल; प्रतिलेख = पुस्तक देखकर उतारना।",
+    "formula_text": "सुनकर लिखना = श्रुतलेख",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "NEP & TLM",
+    "topic_name": "Three-Language Formula NEP 2020 & NCF",
+    "difficulty": "easy",
+    "question_en": "Under **NEP 2020** (`upholding flexibility without imposition`), what is the core principle of the **Three-Language Formula (`त्रिभाषा सूत्र`)** and **Medium of Instruction till Grade 5 (preferably Grade 8)**?",
+    "question_hi": "**NEP 2020** के अनुसार **त्रिभाषा सूत्र (`Three-Language Formula`)** तथा कक्षा 5 (संभव हो तो कक्षा 8) तक शिक्षण के माध्यम का मुख्य सिद्धांत क्या है?",
+    "options_en": [
+      "Mandatory single-language English medium from Nursery across every village",
+      "Only European foreign languages permitted in Grade I",
+      "Banning mother tongues strictly inside playgrounds",
+      "Home language / Mother tongue / Regional language as medium of instruction till at least **Grade 5**, and **3 languages** learned (`with at least 2 native to India`, no language imposed on any state)"
+    ],
+    "options_hi": [
+      "नर्सरी से केवल अंग्रेजी अनिवार्य",
+      "केवल विदेशी भाषाएँ",
+      "खेल मैदान में मातृभाषा वर्जित",
+      "कम से कम **कक्षा 5 तक शिक्षा का माध्यम मातृभाषा/स्थानीय भाषा** हो, तथा **त्रिभाषा सूत्र में कम से कम 2 भाषाएँ भारतीय मूल की** हों (किसी राज्य पर कोई भाषा थोपी नहीं जाएगी)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "NEP 2020 emphasizes **multilingualism as a cognitive asset** (`early home-language foundation accelerates learning all subsequent subjects & English`).",
+    "explanation_hi": "NEP 2020 में कक्षा 5 (अधिमानतः 8) तक मातृभाषा/स्थानीय भाषा में शिक्षण और त्रिभाषा सूत्र में कम से कम दो भारतीय भाषाओं का लचीला प्रावधान है।",
+    "shortcut_en": "NEP 2020 emphasizes **multilingualism as a cognitive asset** (`early home-language foundation accelerates learning all subsequent subjects &",
+    "shortcut_hi": "NEP 2020 में कक्षा 5 (अधिमानतः 8) तक मातृभाषा/स्थानीय भाषा में शिक्षण और त्रिभाषा सूत्र में कम से कम दो भारतीय भाषाओं का लचीला प्रावधान है।",
+    "formula_text": "NEP 2020: Mother tongue till Gr 5+ & 2 Indian langs",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "English Pedagogy",
+    "topic_name": "Authentic Materials vs Artificial Textbook Dialogues",
+    "difficulty": "easy",
+    "question_en": "In an English classroom, using a **real newspaper clipping, restaurant menu card, train ticket, or weather forecast** as teaching material is known as using:",
+    "question_hi": "अंग्रेजी भाषा की कक्षा में शिक्षण सामग्री के रूप में **वास्तविक समाचार पत्र की कतरन, रेस्तरां मेनू कार्ड, रेल टिकट या मौसम रिपोर्ट** का उपयोग करना क्या कहलाता है?",
+    "options_en": [
+      "Artificial Drills",
+      "Authentic Materials (`प्रामाणिक सामग्री`)",
+      "Dead-Language Lexicons",
+      "Rote Spelling Lists"
+    ],
+    "options_hi": [
+      "कृत्रिम अभ्यास",
+      "प्रामाणिक सामग्री (`Authentic Materials`)",
+      "मृत भाषा शब्दकोश",
+      "वर्तनी सूची"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Authentic materials are real-world texts written for genuine communication (`not simplified artificially just for learners`), making language relevant and practical.",
+    "explanation_hi": "प्रामाणिक सामग्री (Authentic Materials) दैनिक वास्तविक जीवन में प्रयुक्त सामग्री (जैसे मेनू, समाचार पत्र, टिकट) होती है जो भाषा को सजीव बनाती है।",
+    "shortcut_en": "Authentic materials are real-world texts written for genuine communication (`not simplified artificially just for learners`), making languag",
+    "shortcut_hi": "प्रामाणिक सामग्री (Authentic Materials) दैनिक वास्तविक जीवन में प्रयुक्त सामग्री (जैसे मेनू, समाचार पत्र, टिकट) होती है जो भाषा को सजीव बनात",
+    "formula_text": "Real menu/newspaper/ticket = Authentic Materials",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "Hindi Pedagogy",
+    "topic_name": "व्याकरण शिक्षण की सर्वश्रेष्ठ आगमनात्मक विधि",
+    "difficulty": "easy",
+    "question_en": "प्राथमिक व उच्च प्राथमिक स्तर पर **व्याकरण (`Grammar`)** पढ़ाने की सर्वाधिक प्रभावी और मनोवैज्ञानिक **आगमनात्मक विधि (`Inductive Method`)** किस क्रम में चलती है?",
+    "question_hi": "प्राथमिक व उच्च प्राथमिक स्तर पर **व्याकरण** पढ़ाने की सर्वाधिक प्रभावी **आगमनात्मक विधि (`Inductive Method`)** किस क्रम में चलती है?",
+    "options_en": [
+      "पहले परिभाषा रटवाना -> बाद में कभी उदाहरण न देना",
+      "नियम से उदाहरण की ओर रटना केवल",
+      "प्रत्यक्ष **उदाहरण -> अवलोकन/तुलना -> नियम निर्माण** (`उदाहरण से नियम की ओर / ज्ञात से अज्ञात`)",
+      "व्याकरण को बिल्कुल अलग संस्कृत छंदों से रटना"
+    ],
+    "options_hi": [
+      "पहले परिभाषा रटवाना",
+      "केवल नियम से उदाहरण",
+      "प्रत्यक्ष **उदाहरण -> अवलोकन/तुलना -> नियम निर्माण** (`उदाहरण से नियम की ओर / ज्ञात से अज्ञात`)",
+      "छंद रटवाना"
+    ],
+    "correct_option": 2,
+    "explanation_en": "`आगमन विधि` = उदाहरण से नियम (छात्र-केंद्रित, स्थायी ज्ञान); `निगमन विधि` = नियम से उदाहरण (समय बचाती है किंतु रटने की प्रवृत्ति बढ़ सकती है); `आगमन-निगमन` व `प्रसंगानुकूल (Contextual)` व्याकरण सर्वश्रेष्ठ हैं।",
+    "explanation_hi": "आगमन विधि उदाहरणों से सामान्य नियम निकालने पर आधारित है; पाठ के संदर्भ में प्रसंगानुकूल (In-context) व्याकरण शिक्षण सर्वोत्तम है।",
+    "shortcut_en": "`आगमन विधि` = उदाहरण से नियम (छात्र-केंद्रित, स्थायी ज्ञान); `निगमन विधि` = नियम से उदाहरण (समय बचाती है किंतु रटने की प्रवृत्ति बढ़ सकती है",
+    "shortcut_hi": "आगमन विधि उदाहरणों से सामान्य नियम निकालने पर आधारित है; पाठ के संदर्भ में प्रसंगानुकूल (In-context) व्याकरण शिक्षण सर्वोत्तम है।",
+    "formula_text": "आगमन विधि = उदाहरण -> नियम",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "Language Acquisition",
+    "topic_name": "BICS vs CALP Jim Cummins",
+    "difficulty": "easy",
+    "question_en": "Sociolinguist **Jim Cummins** coined two acronyms for bilingual proficiency: **BICS** and **CALP**. What does **BICS** represent?",
+    "question_hi": "भाषाविद् **जिम कमिंस** द्वारा दिए गए दो संक्षिप्ताक्षरों **BICS** और **CALP** में से **BICS** का अर्थ क्या है?",
+    "options_en": [
+      "**Basic Interpersonal Communicative Skills** (`everyday social playground/cafeteria conversation`, typically acquired in **1–2 years**)",
+      "Advanced doctoral research writing in astrophysics",
+      "Ancient poetic Sanskrit literary criticism",
+      "Formal constitutional law drafting"
+    ],
+    "options_hi": [
+      "**बुनियादी अंतर्वैयक्तिक संप्रेषण कौशल (`BICS`)** — दैनिक बोलचाल व खेल के मैदान की अनौपचारिक भाषा (लगभग 1–2 वर्ष में अर्जित)",
+      "उच्च शोध लेखन",
+      "संस्कृत काव्यशास्त्र",
+      "संवैधानिक विधि लेखन"
+    ],
+    "correct_option": 0,
+    "explanation_en": "**BICS** = day-to-day social fluency (`context-embedded`, 1–2 yrs); **CALP** = **Cognitive Academic Language Proficiency** (`textbooks, essays, abstract reasoning`, takes **5–7 years**!).",
+    "explanation_hi": "BICS = दैनिक सामाजिक बोलचाल (1–2 वर्ष); CALP (Cognitive Academic Language Proficiency) = पाठ्यपुस्तकों व अकादमिक तर्क की उच्च भाषा (5–7 वर्ष)।",
+    "shortcut_en": "**BICS** = day-to-day social fluency (`context-embedded`, 1–2 yrs); **CALP** = **Cognitive Academic Language Proficiency** (`textbooks, essa",
+    "shortcut_hi": "BICS = दैनिक सामाजिक बोलचाल (1–2 वर्ष); CALP (Cognitive Academic Language Proficiency) = पाठ्यपुस्तकों व अकादमिक तर्क की उच्च भाषा (5–7 वर्ष",
+    "formula_text": "BICS=Everyday social talk | CALP=Academic language",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "English Pedagogy",
+    "topic_name": "Total Physical Response TPR James Asher",
+    "difficulty": "easy",
+    "question_en": "When teaching young learners action verbs (`\"Stand up, Touch your nose, Open the door, Jump\"`), the teacher models the action physically and students respond with full body movements before speaking. This method created by **James Asher** is:",
+    "question_hi": "छोटे बच्चों को क्रिया शब्द (`\"खड़े हो जाओ, दरवाजा खोलो, कूदो\"`) सिखाते समय शिक्षक स्वयं अभिनय करता है और छात्र बोलने से पहले शारीरिक क्रियाओं से प्रतिक्रिया देते हैं। **जेम्स एशर** की यह विधि क्या कहलाती है?",
+    "options_en": [
+      "Silent Way (`Cuisenaire rods with minimal teacher talk`)",
+      "Suggestopedia (`baroque music relaxation`)",
+      "Grammar-Translation Method",
+      "Total Physical Response (`TPR` — संपूर्ण शारीरिक प्रतिक्रिया)"
+    ],
+    "options_hi": [
+      "साइलेंट वे",
+      "सजेस्टोपीडिया",
+      "व्याकरण-अनुवाद",
+      "टोटल फिजिकल रिस्पॉन्स (`TPR` — संपूर्ण शारीरिक प्रतिक्रिया विधि)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "TPR mirrors how infants first understand parents' spoken commands physically before producing speech, reducing anxiety!",
+    "explanation_hi": "जेम्स एशर की TPR विधि सुनने के साथ शारीरिक गतिविधि/अभिनय जोड़ती है, जो प्रारंभिक कक्षाओं में तनाव-मुक्त भाषा अधिगम कराती है।",
+    "shortcut_en": "TPR mirrors how infants first understand parents' spoken commands physically before producing speech, reducing anxiety!",
+    "shortcut_hi": "जेम्स एशर की TPR विधि सुनने के साथ शारीरिक गतिविधि/अभिनय जोड़ती है, जो प्रारंभिक कक्षाओं में तनाव-मुक्त भाषा अधिगम कराती है।",
+    "formula_text": "Asher = TPR (Action + Listening)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "Hindi Pedagogy",
+    "topic_name": "मौखिक अभिव्यक्ति के विकास हेतु श्रेष्ठ गतिविधि",
+    "difficulty": "easy",
+    "question_en": "प्राथमिक स्तर पर बच्चों की **मौखिक अभिव्यक्ति (`Speaking Skill`)** और कल्पनाशीलता को स्वाभाविक रूप से विकसित करने के लिए कौन-सी कक्षा गतिविधि सर्वाधिक प्रभावी है?",
+    "question_hi": "प्राथमिक स्तर पर बच्चों की **मौखिक अभिव्यक्ति (`Speaking Skill`)** और कल्पनाशीलता को स्वाभाविक रूप से विकसित करने के लिए कौन-सी गतिविधि सर्वाधिक प्रभावी है?",
+    "options_en": [
+      "**विभिन्न संदर्भों में संवाद, रोल-प्ले (`भूमिका निर्वाह`), व अधूरी कहानी को अपने शब्दों में पूरा करना**",
+      "केवल मौन रहकर 20 पेज सुलेख उतारना",
+      "समान शब्द 100 बार एक ही सुर में रटना",
+      "बिना अर्थ समझे कठिन अनुच्छेद की नकल"
+    ],
+    "options_hi": [
+      "**विभिन्न संदर्भों में संवाद, रोल-प्ले (`भूमिका निर्वाह`), व अधूरी कहानी को अपने शब्दों में पूरा करना**",
+      "केवल 20 पेज सुलेख",
+      "100 बार रटना",
+      "बिना समझे नकल"
+    ],
+    "correct_option": 0,
+    "explanation_en": "रोल-प्ले, चित्र-वर्णन और कहानी-कथन बच्चों को वास्तविक परिवेश में स्वतंत्र व आत्मविश्वासपूर्ण बोलने का अवसर देते हैं।",
+    "explanation_hi": "रोल-प्ले (अभिनय), संवाद और कहानी आगे बढ़ाना मौखिक अभिव्यक्ति व सृजनात्मकता के सर्वश्रेष्ठ साधन हैं।",
+    "shortcut_en": "रोल-प्ले, चित्र-वर्णन और कहानी-कथन बच्चों को वास्तविक परिवेश में स्वतंत्र व आत्मविश्वासपूर्ण बोलने का अवसर देते हैं।",
+    "shortcut_hi": "रोल-प्ले (अभिनय), संवाद और कहानी आगे बढ़ाना मौखिक अभिव्यक्ति व सृजनात्मकता के सर्वश्रेष्ठ साधन हैं।",
+    "formula_text": "मौखिक अभिव्यक्ति = रोल-प्ले + कहानी कथन",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "English Pedagogy",
+    "topic_name": "Sight Words High-Frequency Whole-Word Recognition",
+    "difficulty": "easy",
+    "question_en": "In early reading instruction, why are words like **`the, said, was, because, once, could`** taught as **Sight Words** (`recognized instantly on sight without sounding letter-by-letter`)?",
+    "question_hi": "प्रारंभिक पठन शिक्षण में **`the, said, was, could, once`** जैसे शब्दों को **साइट वर्ड्स (`Sight Words` — बिना अलग-अलग अक्षर जोड़े देखते ही पहचानना)** के रूप में क्यों सिखाया जाता है?",
+    "options_en": [
+      "Because they have zero meaning in any English sentence",
+      "They appear very frequently in print and often do **not follow regular phonetic spelling rules**, so instant recognition speeds up **reading fluency**",
+      "Because they are longest 15-letter scientific terms",
+      "To force students to ignore punctuation completely"
+    ],
+    "options_hi": [
+      "इनका कोई अर्थ नहीं होता",
+      "ये पाठ में बहुत अधिक बार आते हैं और कई बार नियमित **ध्वन्यात्मक वर्तनी नियमों का पालन नहीं करते**, अतः इनकी त्वरित पहचान **पठन प्रवाह** बढ़ाती है",
+      "सबसे लंबे वैज्ञानिक शब्द हैं",
+      "विराम चिह्न हटाने हेतु"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Pair `Phonics` (`sound-symbol decoding for regular words like cat/ship`) with `Sight Words` (`irregular high-frequency words like said/one`) for balanced reading fluency!",
+    "explanation_hi": "अत्यधिक आवृत्ति व अनियमित वर्तनी के कारण Sight Words को संपूर्ण शब्द के रूप में तुरंत पहचानना सिखाया जाता है ताकि पठन में गति व प्रवाह आ सके।",
+    "shortcut_en": "Pair `Phonics` (`sound-symbol decoding for regular words like cat/ship`) with `Sight Words` (`irregular high-frequency words like said/one`)",
+    "shortcut_hi": "अत्यधिक आवृत्ति व अनियमित वर्तनी के कारण Sight Words को संपूर्ण शब्द के रूप में तुरंत पहचानना सिखाया जाता है ताकि पठन में गति व प्रवाह आ सके",
+    "formula_text": "Sight words = High-frequency irregular words",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "English Pedagogy",
+    "topic_name": "Communicative Language Teaching CLT Core Principle",
+    "difficulty": "moderate",
+    "question_en": "Which statement BEST captures the core philosophy of **Communicative Language Teaching (`CLT`)**?",
+    "question_hi": "निम्नलिखित में से कौन-सा कथन **संप्रेषणात्मक भाषा शिक्षण (`CLT`)** के मूल सिद्धांत को सबसे सटीक रूप से व्यक्त करता है?",
+    "options_en": [
+      "Memorizing 500 isolated Latin grammatical declensions in silence",
+      "Punishing every spoken slip immediately mid-sentence before meaning is heard",
+      "Primary goal is **Communicative Competence** (`conveying real meaning appropriately in social contexts`) — **fluency & meaningful interaction** come before hyper-corrective grammatical perfection",
+      "Prohibiting pair work and group role-plays in classrooms"
+    ],
+    "options_hi": [
+      "500 व्याकरण नियम रटना",
+      "बोलते समय बीच में टोककर दंड देना",
+      "इसका मुख्य लक्ष्य **संप्रेषण दक्षता (`Communicative Competence`)** है — सामाजिक संदर्भ में सार्थक बातचीत व प्रवाह, मात्र व्याकरणिक त्रुटि खोजने से अधिक महत्वपूर्ण है",
+      "समूह कार्य वर्जित करना"
+    ],
+    "correct_option": 2,
+    "explanation_en": "CLT (`Dell Hymes` coined *Communicative Competence* against Chomsky's pure *Linguistic Competence*): uses **information-gap tasks, role-plays, pair discussions, authentic texts**, treating errors as natural developmental stages.",
+    "explanation_hi": "CLT (डेल हाइम्स की संप्रेषण दक्षता पर आधारित) में जोड़ी कार्य, रोल-प्ले, और प्रामाणिक संदर्भों में अर्थपूर्ण संवाद को व्याकरण रटने से ऊपर रखा जाता है।",
+    "shortcut_en": "CLT (`Dell Hymes` coined *Communicative Competence* against Chomsky's pure *Linguistic Competence*): uses **information-gap tasks, role-play",
+    "shortcut_hi": "CLT (डेल हाइम्स की संप्रेषण दक्षता पर आधारित) में जोड़ी कार्य, रोल-प्ले, और प्रामाणिक संदर्भों में अर्थपूर्ण संवाद को व्याकरण रटने से ऊपर रख",
+    "formula_text": "CLT = Meaning & Communication first",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "English Pedagogy",
+    "topic_name": "Top-Down vs Bottom-Up Reading Models",
+    "difficulty": "moderate",
+    "question_en": "Compare **Bottom-Up** vs **Top-Down** models of reading comprehension:",
+    "question_hi": "पठन बोध (`Reading Comprehension`) के **बॉटम-अप (`Bottom-Up`)** और **टॉप-डाउन (`Top-Down`)** मॉडलों की तुलना करें:",
+    "options_en": [
+      "Bottom-Up reads upside-down pages; Top-Down reads only footnotes",
+      "Top-Down forbids using any prior background knowledge",
+      "Bottom-Up only applies to listening to radio",
+      "**Bottom-Up** builds meaning strictly from **small parts upward (`letters -> sounds -> words -> sentences`)**; **Top-Down** starts from the reader's **prior knowledge, predictions, and overall context** down to text verification"
+    ],
+    "options_hi": [
+      "बॉटम-अप उल्टा पढ़ना है",
+      "टॉप-डाउन में पूर्व ज्ञान वर्जित है",
+      "केवल रेडियो हेतु",
+      "**बॉटम-अप** अक्षरों/ध्वनियों से शब्दों व वाक्यों की ओर (**छोटी इकाई से बड़े अर्थ**) जाता है; **टॉप-डाउन** पाठक के **पूर्व ज्ञान, अनुमान व समग्र संदर्भ** से पाठ के अर्थ की ओर जाता है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Best readers use the **Interactive Model** (`David Rumelhart`): blending fast **Bottom-Up** decoding (`phonics`) with **Top-Down** background schema & prediction simultaneously!",
+    "explanation_hi": "बॉटम-अप अक्षर-शब्द से वाक्य की ओर (अंश से पूर्ण) बढ़ता है; टॉप-डाउन पूर्व ज्ञान व अनुमान से अर्थ ग्रहण करता है (पूर्ण से अंश)। दोनों का समन्वय सर्वोत्तम है।",
+    "shortcut_en": "Best readers use the **Interactive Model** (`David Rumelhart`): blending fast **Bottom-Up** decoding (`phonics`) with **Top-Down** backgroun",
+    "shortcut_hi": "बॉटम-अप अक्षर-शब्द से वाक्य की ओर (अंश से पूर्ण) बढ़ता है; टॉप-डाउन पूर्व ज्ञान व अनुमान से अर्थ ग्रहण करता है (पूर्ण से अंश)। दोनों का समन्",
+    "formula_text": "Bottom-Up=Letters->Text | Top-Down=Prior Schema->Text",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "English Pedagogy",
+    "topic_name": "Krashen Five Hypotheses i+1 & Affective Filter",
+    "difficulty": "moderate",
+    "question_en": "Explain two famous hypotheses from **Stephen Krashen's Monitor Model**: **Comprehensible Input (`i + 1`)** and **Affective Filter**:",
+    "question_hi": "**स्टीफन क्रैशन** के मॉडल की दो प्रमुख परिकल्पनाओं — **बोधगम्य आगत (`Comprehensible Input: i + 1`)** और **भावात्मक फ़िल्टर (`Affective Filter`)** — का सही अर्थ क्या है?",
+    "options_en": [
+      "`i + 1` means giving university PhD texts to Class I beginners; High Affective Filter improves fluency",
+      "**`i + 1`** = language input **just slightly above** the learner's current level (`i`); **High Affective Filter** (`high anxiety, low self-confidence, fear`) blocks acquisition, so classrooms must feel **low-anxiety & supportive**",
+      "Affective Filter is a physical water purifier inside schools",
+      "`i + 1` means teaching ONLY what the child already knows at level `i - 5`"
+    ],
+    "options_hi": [
+      "कक्षा 1 को पीएचडी पाठ देना",
+      "**`i + 1`** = छात्र के वर्तमान स्तर (`i`) से **थोड़ा ऊपर** का बोधगम्य भाषिक स्तर; उच्च **भावात्मक फ़िल्टर (`डर, चिंता, आत्मविश्वास की कमी`)** भाषा अर्जन को रोकता है, अतः कक्षा तनाव-मुक्त होनी चाहिए",
+      "उच्च तनाव अर्जन बढ़ाता है",
+      "अति सरल स्तर पर रुकना"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Key exam trap: **Low** Affective Filter (`relaxed, motivated, confident`) = **HIGH** Language Acquisition; **High** Affective Filter (`fear/embarrassment`) = **LOW** Acquisition!",
+    "explanation_hi": "यदि कक्षा में तनाव/भय कम हो (`Low Affective Filter`) और स्तर `i + 1` (वर्तमान समझ से एक कदम आगे बोधगम्य सामग्री) मिले, तो भाषा अर्जन सर्वाधिक होता है।",
+    "shortcut_en": "Key exam trap: **Low** Affective Filter (`relaxed, motivated, confident`) = **HIGH** Language Acquisition; **High** Affective Filter (`fear/",
+    "shortcut_hi": "यदि कक्षा में तनाव/भय कम हो (`Low Affective Filter`) और स्तर `i + 1` (वर्तमान समझ से एक कदम आगे बोधगम्य सामग्री) मिले, तो भाषा अर्जन सर्वाधि",
+    "formula_text": "i+1 = Slightly above current level | Low anxiety = Low Affective Filter",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "Hindi Pedagogy",
+    "topic_name": "भाषायी त्रुटियाँ सीखने का स्वाभाविक हिस्सा हैं",
+    "difficulty": "moderate",
+    "question_en": "कक्षा में दूसरी भाषा या हिंदी लिखते समय बच्चा *\"मैंने कल बाज़ार जाना है\"* या *\"चिड़ियाँ उड़तीं हैं\"* जैसी त्रुटियाँ करता है। एक संवेदनशील भाषा शिक्षक के रूप में आप इन त्रुटियों को कैसे देखेंगे?",
+    "question_hi": "कक्षा में दूसरी भाषा या हिंदी लिखते समय बच्चा *\"मैंने कल बाज़ार जाना है\"* या व्याकरणिक त्रुटियाँ करता है। एक संवेदनशील भाषा शिक्षक के रूप में आप इन त्रुटियों को कैसे देखेंगे?",
+    "options_en": [
+      "ये त्रुटियाँ **सीखने की प्रक्रिया का स्वाभाविक और अनिवार्य पड़ाव** हैं (`बच्चे की अंतःभाषा व नियमों के सामान्यीकरण को दर्शाती हैं`) जिन्हें रचनात्मक प्रतिपुष्टि से सुधारा जाता है",
+      "तुरंत लाल पेन से काटकर कक्षा के सामने शर्मिंदा करेंगे",
+      "इन्हें भाषा सीखने में पूर्ण अक्षमता मानकर लिखना बंद कराएंगे",
+      "हर त्रुटि पर 50 बार दंड-लेख लिखवाएंगे"
+    ],
+    "options_hi": [
+      "ये त्रुटियाँ **सीखने की प्रक्रिया का स्वाभाविक और अनिवार्य पड़ाव** हैं (`बच्चे की भाषा निर्माण प्रक्रिया को दर्शाती हैं`) जिन्हें रचनात्मक प्रतिपुष्टि से सुधारा जाता है",
+      "लाल पेन से शर्मिंदा करना",
+      "लिखना बंद कराना",
+      "50 बार दंड-लेख"
+    ],
+    "correct_option": 0,
+    "explanation_en": "भाषा शिक्षण का स्वर्णिम नियम (`Interlanguage / Error Analysis`): बच्चों की त्रुटियाँ यह बताती हैं कि **बच्चा नियम गढ़ रहा है** (`जैसे ओवर-जनरलाइजेशन`) — वे अज्ञानता नहीं, प्रगति की खिड़की हैं।",
+    "explanation_hi": "भाषायी त्रुटियाँ सीखने का स्वाभाविक व सार्थक हिस्सा हैं; वे शिक्षक को बताती हैं कि बच्चा किस प्रकार भाषा के नियम बना रहा है।",
+    "shortcut_en": "भाषा शिक्षण का स्वर्णिम नियम (`Interlanguage / Error Analysis`): बच्चों की त्रुटियाँ यह बताती हैं कि **बच्चा नियम गढ़ रहा है** (`जैसे ओवर-जन",
+    "shortcut_hi": "भाषायी त्रुटियाँ सीखने का स्वाभाविक व सार्थक हिस्सा हैं; वे शिक्षक को बताती हैं कि बच्चा किस प्रकार भाषा के नियम बना रहा है।",
+    "formula_text": "त्रुटियाँ = सीखने की स्वाभाविक खिड़की",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "Hindi Pedagogy",
+    "topic_name": "प्रिंट-समृद्ध वातावरण Print-Rich Environment प्राथमिक कक्षा",
+    "difficulty": "moderate",
+    "question_en": "प्राथमिक कक्षा की दीवारों पर **लेबल लगी वस्तुएं, चित्र-कहानी पोस्टर, बच्चों द्वारा बनाए चार्ट, व शब्द-दीवार (`Word Wall`)** लगाना क्या कहलाता है और इसका लाभ क्या है?",
+    "question_hi": "प्राथमिक कक्षा की दीवारों पर **लेबल लगी वस्तुएं (`दरवाजा, खिड़की`), चित्र-कहानी पोस्टर व बच्चों के स्व-लिखित चार्ट** लगाने का मुख्य उद्देश्य क्या है?",
+    "options_en": [
+      "केवल स्कूल निरीक्षण अधिकारी को दीवार सजावट दिखाना",
+      "बच्चों का ध्यान पढ़ाई से भटकाकर चित्रकारी में लगाना",
+      "**प्रिंट-समृद्ध वातावरण (`Print-Rich Environment`)** निर्मित करना ताकि बच्चे अनौपचारिक रूप से **लिखित भाषा की अर्थपूर्णता व पठन-रुचि** से स्वतः जुड़ सकें",
+      "पाठ्यपुस्तकों को पूर्णतः बंद करना"
+    ],
+    "options_hi": [
+      "निरीक्षण अधिकारी को दिखाना",
+      "ध्यान भटकाना",
+      "**प्रिंट-समृद्ध वातावरण (`Print-Rich Environment`)** निर्मित करना ताकि बच्चे अनौपचारिक रूप से **लिखित भाषा की अर्थपूर्णता व पठन-रुचि** से स्वतः जुड़ सकें",
+      "पुस्तकें बंद करना"
+    ],
+    "correct_option": 2,
+    "explanation_en": "प्रिंट-समृद्ध परिवेश में बच्चे प्रतिदिन लिखित शब्दों को वास्तविक वस्तुओं और संदर्भों से जोड़कर देखते हैं जिससे प्रारंभिक साक्षरता (`Emergent Literacy`) सहज बनती है।",
+    "explanation_hi": "प्रिंट-समृद्ध वातावरण में बच्चा अनौपचारिक रूप से शब्दों व अर्थों से परिचित होता है, जो प्रारंभिक साक्षरता की नींव रखता है।",
+    "shortcut_en": "प्रिंट-समृद्ध परिवेश में बच्चे प्रतिदिन लिखित शब्दों को वास्तविक वस्तुओं और संदर्भों से जोड़कर देखते हैं जिससे प्रारंभिक साक्षरता (`Emergent",
+    "shortcut_hi": "प्रिंट-समृद्ध वातावरण में बच्चा अनौपचारिक रूप से शब्दों व अर्थों से परिचित होता है, जो प्रारंभिक साक्षरता की नींव रखता है।",
+    "formula_text": "Word walls & labels = Print-Rich Environment",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "Hindi Pedagogy",
+    "topic_name": "बहुभाषिकता कक्षा में संसाधन Multilingualism as Resource",
+    "difficulty": "moderate",
+    "question_en": "आपकी कक्षा में **अवधी, भोजपुरी, मराठी और संथाली** भाषी बच्चे एक साथ हिंदी/अंग्रेजी सीख रहे हैं। **NCF 2005 व NEP 2020** के अनुसार कक्षा में इस **बहुभाषिकता (`Multilingualism`)** का उपयोग कैसे किया जाना चाहिए?",
+    "question_hi": "आपकी कक्षा में विभिन्न मातृभाषाओं (`भोजपुरी, मराठी, अवधी, संथाली`) के बच्चे हैं। **NCF 2005 व NEP 2020** के अनुसार शिक्षक को इस **बहुभाषिकता** से कैसे निपटना चाहिए?",
+    "options_en": [
+      "कक्षा में मातृभाषा बोलने पर जुर्माना लगाना क्योंकि वह बाधा है",
+      "अलग-अलग भाषा वाले बच्चों को अलग-अलग कमरों में बंद करना",
+      "केवल मानक खड़ी बोली बोलने वालों को प्रश्न पूछने देना",
+      "सभी बच्चों की मातृभाषाओं को **स्वीकार व सम्मान देते हुए उन्हें एक शिक्षण संसाधन (`Resource`)** मानना और तुलनात्मक शब्द-साझाकरण से नई भाषा से जोड़ना"
+    ],
+    "options_hi": [
+      "मातृभाषा पर जुर्माना",
+      "अलग कमरों में बिठाना",
+      "केवल मानक भाषी को अनुमति",
+      "सभी बच्चों की मातृभाषाओं को **स्वीकार व सम्मान देते हुए उन्हें एक शिक्षण संसाधन (`Resource`)** मानना और तुलनात्मक शब्द-साझाकरण से नई भाषा से जोड़ना"
+    ],
+    "correct_option": 3,
+    "explanation_en": "अत्यंत महत्वपूर्ण CTET सिद्धांत: बहुभाषिकता **बाधा या बोझ नहीं, बल्कि संज्ञानात्मक विकास, सहिष्णुता व भाषा सीखने का सशक्त संसाधन (`Asset/Resource`)** है।",
+    "explanation_hi": "कक्षा में बहुभाषिकता कोई समस्या नहीं बल्कि एक मूल्यवान संसाधन (Resource) है जो संज्ञानात्मक लचीलापन व आत्मीयता बढ़ाती है।",
+    "shortcut_en": "अत्यंत महत्वपूर्ण CTET सिद्धांत: बहुभाषिकता **बाधा या बोझ नहीं, बल्कि संज्ञानात्मक विकास, सहिष्णुता व भाषा सीखने का सशक्त संसाधन (`Asset/Res",
+    "shortcut_hi": "कक्षा में बहुभाषिकता कोई समस्या नहीं बल्कि एक मूल्यवान संसाधन (Resource) है जो संज्ञानात्मक लचीलापन व आत्मीयता बढ़ाती है।",
+    "formula_text": "बहुभाषिकता = शिक्षण संसाधन (Resource)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "English Pedagogy",
+    "topic_name": "Whole Language Approach vs Synthetic Phonics",
+    "difficulty": "moderate",
+    "question_en": "Compare the **Whole Language Approach (`समग्र भाषा दृष्टिकोण`)** vs **Phonics (`ध्वनि-वर्ण विधि`)** in early literacy:",
+    "question_hi": "प्रारंभिक साक्षरता में **समग्र भाषा दृष्टिकोण (`Whole Language Approach`)** और **ध्वन्यात्मक विधि (`Phonics`)** की तुलना करें:",
+    "options_en": [
+      "Whole Language teaches single consonants with zero stories; Phonics uses exclusively silent reading",
+      "**Whole Language** treats language as a **meaningful whole** (`real stories, context guessing, top-down`), whereas **Phonics** explicitly teaches **letter-sound correspondence & blending** (`bottom-up decoding`, e.g., `/k/-/æ/-/t/ = cat`)",
+      "Phonics prohibits pronouncing words aloud",
+      "Both reject storybooks inside schools"
+    ],
+    "options_hi": [
+      "समग्र केवल वर्णमाला रटता है",
+      "**समग्र भाषा दृष्टिकोण** भाषा को **अर्थपूर्ण समग्र इकाई** (`कहानियों व संदर्भ से पढ़ना`) मानता है, जबकि **फॉनिक्स (`Phonics`)** अक्षर-ध्वनि संबंध व ध्वनि-मिश्रण (`/क/-/अ/-/ट/`) सिखाता है",
+      "फॉनिक्स उच्चारण रोकता है",
+      "कहानियां वर्जित"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Best evidence-based practice (**Balanced Literacy / NIPUN Bharat**): combine **systematic Phonics** (`accurate decoding`) WITH **rich Whole-Language stories/print exposure** (`meaning & joy`)!",
+    "explanation_hi": "ध्वन्यात्मक विधि (Phonics) अक्षर-ध्वनि मिलान से शब्द डिकोड करना सिखाती है, जबकि समग्र भाषा दृष्टिकोण अर्थ व संदर्भ को केंद्र में रखता है।",
+    "shortcut_en": "Best evidence-based practice (**Balanced Literacy / NIPUN Bharat**): combine **systematic Phonics** (`accurate decoding`) WITH **rich Whole-",
+    "shortcut_hi": "ध्वन्यात्मक विधि (Phonics) अक्षर-ध्वनि मिलान से शब्द डिकोड करना सिखाती है, जबकि समग्र भाषा दृष्टिकोण अर्थ व संदर्भ को केंद्र में रखता है।",
+    "formula_text": "Whole Lang=Meaning/Context | Phonics=Sound-letter",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "English Pedagogy",
+    "topic_name": "Process Approach to Writing Brainstorm Draft Revise Edit",
+    "difficulty": "moderate",
+    "question_en": "In the **Process Approach to Writing** (`used in modern classrooms instead of only grading a one-shot final essay`), what is the logical sequence of stages?",
+    "question_hi": "लेखन शिक्षण की **प्रक्रिया आधारित विधि (`Process Approach to Writing`)** में चरणों का सही तार्किक क्रम क्या है?",
+    "options_en": [
+      "**Brainstorming (`Pre-writing`) -> Outlining/Drafting -> Revising (`ideas/structure`) -> Proofreading/Editing (`grammar/spelling`) -> Publishing/Final Draft**",
+      "Final Fair Copy -> Spelling Punishment -> Brainstorming -> Discarding",
+      "Grammar Proofreading First -> Never write a rough draft -> Grade only handwriting",
+      "Memorize textbook essay verbatim -> Write once without review"
+    ],
+    "options_hi": [
+      "**विचार-मंथन (`Brainstorming`) -> प्रारूपण (`Drafting`) -> पुनरीक्षण (`Revising`) -> संपादन (`Editing — वर्तनी/व्याकरण`) -> अंतिम प्रकाशन**",
+      "अंतिम प्रति पहले बनाना",
+      "रफ ड्राफ्ट न लिखना",
+      "निबंध रटकर लिखना"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Notice the crucial distinction: **Revising** fixes **ideas, clarity & organization** (`macro`), whereas **Editing** fixes **grammar, spelling & punctuation** (`micro`) BEFORE final publishing.",
+    "explanation_hi": "प्रक्रिया लेखन: विचार-मंथन -> प्रारूपण -> पुनरीक्षण (विचार सुधार) -> संपादन (वर्तनी/व्याकरण सुधार) -> अंतिम रूप।",
+    "shortcut_en": "Notice the crucial distinction: **Revising** fixes **ideas, clarity & organization** (`macro`), whereas **Editing** fixes **grammar, spellin",
+    "shortcut_hi": "प्रक्रिया लेखन: विचार-मंथन -> प्रारूपण -> पुनरीक्षण (विचार सुधार) -> संपादन (वर्तनी/व्याकरण सुधार) -> अंतिम रूप।",
+    "formula_text": "Writing Process: Brainstorm -> Draft -> Revise -> Edit -> Publish",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "Hindi Pedagogy",
+    "topic_name": "सस्वर वाचन बनाम मौन वाचन का उचित स्तर",
+    "difficulty": "moderate",
+    "question_en": "हिंदी शिक्षण में **सस्वर वाचन (`Loud Reading`)** किस कक्षा स्तर पर सर्वाधिक महत्वपूर्ण है, और **मौन वाचन (`Silent Reading`)** किस उद्देश्य से विकसित किया जाता है?",
+    "question_hi": "हिंदी शिक्षण में **सस्वर वाचन (`Loud Reading`)** और **मौन वाचन (`Silent Reading`)** के प्रमुख स्तर व उद्देश्य क्या हैं?",
+    "options_en": [
+      "मौन वाचन केवल बोलने के डर से दंड के रूप में कराया जाता है",
+      "सस्वर वाचन केवल विश्वविद्यालय की मौन परीक्षाओं में होता है",
+      "दोनों का अर्थ बिना अक्षर देखे सुनना मात्र है",
+      "**सस्वर वाचन** प्राथमिक स्तर पर **शुद्ध उच्चारण, विराम-चिह्न, बलाघात व लय** सिखाने हेतु; **मौन वाचन** उच्च कक्षाओं में **तीव्र गति व गहन अर्थ-ग्रहण (`चिंतन`)** विकसित करने हेतु"
+    ],
+    "options_hi": [
+      "मौन वाचन दंड है",
+      "सस्वर केवल विश्वविद्यालय हेतु",
+      "बिना अक्षर देखे सुनना",
+      "**सस्वर वाचन** प्राथमिक स्तर पर **शुद्ध उच्चारण, विराम-चिह्न, बलाघात व लय** सिखाने हेतु; **मौन वाचन** उच्च कक्षाओं में **तीव्र गति व गहन अर्थ-ग्रहण (`चिंतन`)** विकसित करने हेतु"
+    ],
+    "correct_option": 3,
+    "explanation_en": "ध्यान रखें: प्राथमिक स्तर (कक्षा 1–3) पर `सस्वर वाचन` उच्चारण व ध्वनि-बोध सुधारता है; कक्षा 4–5 से `मौन वाचन` प्रारंभ होता है (होंठ हिलाना व उंगली रखकर पढ़ना मौन पठन के दोष हैं)।",
+    "explanation_hi": "सस्वर वाचन शुद्ध उच्चारण व अभिव्यक्ति हेतु (प्रारंभिक स्तर) तथा मौन वाचन तीव्र पठन व गहन चिंतन/अर्थग्रहण हेतु प्रयुक्त होता है।",
+    "shortcut_en": "ध्यान रखें: प्राथमिक स्तर (कक्षा 1–3) पर `सस्वर वाचन` उच्चारण व ध्वनि-बोध सुधारता है; कक्षा 4–5 से `मौन वाचन` प्रारंभ होता है (होंठ हिलाना व",
+    "shortcut_hi": "सस्वर वाचन शुद्ध उच्चारण व अभिव्यक्ति हेतु (प्रारंभिक स्तर) तथा मौन वाचन तीव्र पठन व गहन चिंतन/अर्थग्रहण हेतु प्रयुक्त होता है।",
+    "formula_text": "सस्वर=उच्चारण/लय | मौन=गति/गहन अर्थ",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "English Pedagogy",
+    "topic_name": "Code-Switching vs Code-Mixing Multilingual Classroom",
+    "difficulty": "moderate",
+    "question_en": "Listen to a bilingual student saying: *\"Aaj traffic बहुत था, so I got slightly late — let's check the notes.\"* In sociolinguistics, mixing words inside one clause vs alternating sentences/clauses across languages is analyzed as:",
+    "question_hi": "एक द्विभाषी छात्र कहता है: *\"आज traffic बहुत था, so I got slightly late — चलो notes देखते हैं।\"* समाजभाषाविज्ञान में दो भाषाओं के शब्दों या उपवाक्यों का सहज मिश्रण क्रमशः किस प्रक्रिया के अंतर्गत आता है?",
+    "options_en": [
+      "Severe neurological brain damage requiring speech therapy",
+      "**Code-Mixing (`शब्दांश मिश्रण within a sentence`)** and **Code-Switching (`वाक्य/प्रसंग स्तर पर भाषा परिवर्तन`)** — natural signs of bilingual fluency (`Translanguaging`)",
+      "Complete absence of vocabulary in every language",
+      "Intentional refusal to learn reading"
+    ],
+    "options_hi": [
+      "गंभीर मस्तिष्क रोग",
+      "**कोड-मिक्सिंग (`एक ही वाक्य में दूसरी भाषा के शब्द`)** व **कोड-स्विचिंग (`संदर्भ/उपवाक्य के अनुसार भाषा बदलना`)** — जो स्वाभाविक द्विभाषी दक्षता के लक्षण हैं",
+      "शब्दावली का पूर्ण अभाव",
+      "पढ़ने से इनकार"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Modern pedagogy (`Translanguaging`) views smooth code-switching/mixing as strategic multilingual resourcefulness rather than \"impurity\".",
+    "explanation_hi": "कोड-मिक्सिंग (वाक्य में दूसरी भाषा के शब्द मिलाना) व कोड-स्विचिंग (वाक्य/संदर्भ बदलते ही भाषा बदलना) द्विभाषी वक्ताओं की स्वाभाविक व सक्षम रणनीतियाँ हैं।",
+    "shortcut_en": "Modern pedagogy (`Translanguaging`) views smooth code-switching/mixing as strategic multilingual resourcefulness rather than \"impurity\".",
+    "shortcut_hi": "कोड-मिक्सिंग (वाक्य में दूसरी भाषा के शब्द मिलाना) व कोड-स्विचिंग (वाक्य/संदर्भ बदलते ही भाषा बदलना) द्विभाषी वक्ताओं की स्वाभाविक व सक्षम र",
+    "formula_text": "Intra-sentential=Mixing | Inter-sentential/context=Switching",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "English Pedagogy",
+    "topic_name": "Active Vocabulary vs Passive Vocabulary",
+    "difficulty": "moderate",
+    "question_en": "What distinguishes a learner's **Active (`Productive`) Vocabulary** from their **Passive (`Receptive`) Vocabulary**?",
+    "question_hi": "किसी शिक्षार्थी के **सक्रिय शब्द-भंडार (`Active Vocabulary`)** और **निष्क्रिय शब्द-भंडार (`Passive Vocabulary`)** में क्या अंतर है?",
+    "options_en": [
+      "Passive vocabulary means forgotten dead words never understood even when heard",
+      "Active vocabulary is always smaller in native speakers than foreign beginners",
+      "**Active Vocabulary** = words the learner **understands AND uses spontaneously** when speaking/writing; **Passive Vocabulary** = larger set of words **recognized when reading/hearing** yet rarely produced spontaneously",
+      "Passive vocabulary strictly consists of punctuation marks"
+    ],
+    "options_hi": [
+      "निष्क्रिय शब्द समझ भी न आएँ",
+      "मूल वक्ताओं में कम",
+      "**सक्रिय शब्द-भंडार** = वे शब्द जिन्हें शिक्षार्थी **समझता भी है व बोलते-लिखते समय स्वयं प्रयोग भी करता है**; **निष्क्रिय शब्द-भंडार** = वे शब्द जिन्हें वह **सुनकर/पढ़कर समझ लेता है पर स्वयं प्रयोग नहीं करता**",
+      "केवल विराम चिह्न"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Every fluent speaker's **Passive Vocabulary > Active Vocabulary** (`like \"ubiquitous\" — we understand it in newspapers effortlessly even if we rarely speak it daily!`).",
+    "explanation_hi": "प्रत्येक व्यक्ति का निष्क्रिय शब्द-भंडार (जिसे पढ़-सुनकर समझ लें) उसके सक्रिय शब्द-भंडार (जिसे स्वयं बोलें-लिखें) से बड़ा होता है।",
+    "shortcut_en": "Every fluent speaker's **Passive Vocabulary > Active Vocabulary** (`like \"ubiquitous\" — we understand it in newspapers effortlessly even if ",
+    "shortcut_hi": "प्रत्येक व्यक्ति का निष्क्रिय शब्द-भंडार (जिसे पढ़-सुनकर समझ लें) उसके सक्रिय शब्द-भंडार (जिसे स्वयं बोलें-लिखें) से बड़ा होता है।",
+    "formula_text": "Active=Use | Passive=Recognize only",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "Hindi Pedagogy",
+    "topic_name": "हिंदी भाषा के प्रमुख शिक्षण सिद्धांत स्वाभाविकता व क्रियाशीलता",
+    "difficulty": "moderate",
+    "question_en": "निम्नलिखित में से कौन-सा विकल्प **हिंदी भाषा शिक्षण के प्रमुख मनोवैज्ञानिक सिद्धांतों** का सही अनुप्रयोग दर्शाता है?",
+    "question_hi": "निम्नलिखित में से कौन-सा विकल्प **हिंदी भाषा शिक्षण के प्रमुख मनोवैज्ञानिक सिद्धांतों** का सही अनुप्रयोग दर्शाता है?",
+    "options_en": [
+      "**स्वाभाविकता, क्रियाशीलता, जीवन-जगत से जुड़ाव, व वैयक्तिक भिन्नता के अनुरूप आवृत्ति/अभ्यास**",
+      "केवल शिक्षक केंद्रित एकतरफा व्याख्यान बिना छात्र सहभागिता के",
+      "सभी 40 बच्चों के लिए एक ही यांत्रिक दंड व रटाई नीति",
+      "केवल व्याकरणिक अपवाद रटकर दैनिक जीवन से कटना"
+    ],
+    "options_hi": [
+      "**स्वाभाविकता, क्रियाशीलता, जीवन-जगत से जुड़ाव, व वैयक्तिक भिन्नता के अनुरूप आवृत्ति/अभ्यास**",
+      "केवल शिक्षक व्याख्यान",
+      "एकसमान यांत्रिक दंड",
+      "दैनिक जीवन से कटना"
+    ],
+    "correct_option": 0,
+    "explanation_en": "भाषा शिक्षण के स्वर्णिम सिद्धांत: `प्रेरणा, स्वाभाविकता, क्रियाशीलता (करके सीखना), व्यक्तिगत भिन्नता का सम्मान, आवृत्ति (पुनरावृत्ति) व बोलचाल की प्रधानता`।",
+    "explanation_hi": "भाषा शिक्षण में छात्र की सक्रिय भागीदारी (क्रियाशीलता), स्वाभाविक परिवेश, रुचि/प्रेरणा व वैयक्तिक भिन्नता का सम्मान सर्वोपरि है।",
+    "shortcut_en": "भाषा शिक्षण के स्वर्णिम सिद्धांत: `प्रेरणा, स्वाभाविकता, क्रियाशीलता (करके सीखना), व्यक्तिगत भिन्नता का सम्मान, आवृत्ति (पुनरावृत्ति) व बोलच",
+    "shortcut_hi": "भाषा शिक्षण में छात्र की सक्रिय भागीदारी (क्रियाशीलता), स्वाभाविक परिवेश, रुचि/प्रेरणा व वैयक्तिक भिन्नता का सम्मान सर्वोपरि है।",
+    "formula_text": "स्वाभाविकता + क्रियाशीलता + जीवन से जुड़ाव",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "English Pedagogy",
+    "topic_name": "Cloze Test Assessment Purpose Comprehension & Grammar",
+    "difficulty": "moderate",
+    "question_en": "A passage deletes every `7th` word (`or selected content/function words`) leaving blanks for students to fill contextually. This **Cloze Procedure** (`Wilson Taylor`) primarily measures:",
+    "question_hi": "एक गद्यांश में प्रत्येक निश्चित अंतराल (`जैसे हर 7वाँ शब्द`) को रिक्त छोड़कर छात्रों से संदर्भानुसार शब्द भरवाने वाला **क्लोज़ परीक्षण (`Cloze Test`)** मुख्यतः किसका मापन करता है?",
+    "options_en": [
+      "Pure cursive penmanship speed",
+      "Oral pronunciation pitch in isolation",
+      "Integrative **reading comprehension, contextual vocabulary, and syntactic grammar prediction** simultaneously",
+      "Memory of author biography dates"
+    ],
+    "options_hi": [
+      "केवल लिखावट की गति",
+      "एकाकी उच्चारण",
+      "समेकित रूप से **पठन बोध, संदर्भानुसार शब्दावली व व्याकरणिक वाक्य-संरचना के अनुमान** की क्षमता",
+      "लेखक जन्म वर्ष"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Unlike isolated fill-in-the-blank grammar drills, a `Cloze Test` evaluates holistic discourse comprehension (`both meaning + grammar cues across sentences`).",
+    "explanation_hi": "क्लोज़ परीक्षण (Cloze Test) संदर्भ के आधार पर अर्थ, शब्दावली और व्याकरण — तीनों की समेकित पठन समझ की जाँच करता है।",
+    "shortcut_en": "Unlike isolated fill-in-the-blank grammar drills, a `Cloze Test` evaluates holistic discourse comprehension (`both meaning + grammar cues ac",
+    "shortcut_hi": "क्लोज़ परीक्षण (Cloze Test) संदर्भ के आधार पर अर्थ, शब्दावली और व्याकरण — तीनों की समेकित पठन समझ की जाँच करता है।",
+    "formula_text": "Cloze = Integrative Comprehension + Grammar/Vocab",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "Language Acquisition",
+    "topic_name": "Diphthong vs Consonant Cluster vs Homophone/Homograph",
+    "difficulty": "moderate",
+    "question_en": "In English phonetics & vocabulary pedagogy, identify the exact pair of **Homophones (`समध्वनि भिन्नार्थक`)** and **Diphthong (`संयुक्त स्वर glide`)**:",
+    "question_hi": "अंग्रेजी ध्वनिविज्ञान व शब्द-शिक्षण में **होमोफोन (`Homophones`: समान उच्चारण, भिन्न अर्थ/वर्तनी)** और **डिफ्थॉन्ग (`Diphthong`: एक ही शब्दांश में दो स्वर ध्वनियों का मिलन)** का सही उदाहरण कौन-सा है?",
+    "options_en": [
+      "Homophone = `bat (animal) / bat (cricket)` spelt identically; Diphthong = consonant `tr`",
+      "Homophone = opposite antonyms `hot / cold`; Diphthong = silent `k`",
+      "Homophones = **`pair / pear`** (`or knight / night`); Diphthong = **`/aɪ/`** in *my/high* or **`/ɔɪ/`** in *boy* (`2 vowel qualities gliding smoothly within 1 syllable`, `8 diphthongs in RP English`)",
+      "RP English has 26 vowel diphthongs matching 26 letters"
+    ],
+    "options_hi": [
+      "bat/bat होमोफोन (यह होमोनिम है)",
+      "विलोम शब्द",
+      "होमोफोन = **`pair / pear` (`समान ध्वनि, भिन्न अर्थ`)**; डिफ्थॉन्ग = **`boy` में `/ɔɪ/` या `my` में `/aɪ/`** (`1 शब्दांश में दो स्वरों का सरकना`, अंग्रेजी में कुल **8 डिफ्थॉन्ग व 12 शुद्ध मोनोफ्थॉन्ग**)",
+      "26 डिफ्थॉन्ग"
+    ],
+    "correct_option": 2,
+    "explanation_en": "RP English 44 sounds breakdown (`frequent TET question!`): **20 Vowels** (`12 Pure Monophthongs + 8 Diphthongs`) + **24 Consonants**! And `bat/bat` (same spelling & sound, different meaning) = **Homonym**; `lead/lead` (same spelling, diff sound) = **Homograph**; `knight/night` = **Homophone**.",
+    "explanation_hi": "मानक अंग्रेजी (RP) में कुल **44 ध्वनियाँ** होती हैं: **20 स्वर (`12 शुद्ध स्वर + 8 संयुक्त/Diphthongs`)** व **24 व्यंजन**। समान उच्चारण-भिन्न वर्तनी = Homophone (`knight/night`)।",
+    "shortcut_en": "RP English 44 sounds breakdown (`frequent TET question!`): **20 Vowels** (`12 Pure Monophthongs + 8 Diphthongs`) + **24 Consonants**! And `b",
+    "shortcut_hi": "मानक अंग्रेजी (RP) में कुल **44 ध्वनियाँ** होती हैं: **20 स्वर (`12 शुद्ध स्वर + 8 संयुक्त/Diphthongs`)** व **24 व्यंजन**। समान उच्चारण-भिन्",
+    "formula_text": "RP=44 sounds (12 Mono+8 Diph+24 Cons) | Homophone=knight/night",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "English Pedagogy",
+    "topic_name": "Interactive Reading & Pre-While-Post Reading Tasks",
+    "difficulty": "moderate",
+    "question_en": "How should an effective English teacher structure a Reading Lesson across **Pre-reading**, **While-reading**, and **Post-reading** phases?",
+    "question_hi": "एक प्रभावी भाषा शिक्षक को पठन पाठ (`Reading Lesson`) के **पूर्व-पठन (`Pre-reading`)**, **पठन के दौरान (`While-reading`)**, और **पठन के बाद (`Post-reading`)** के चरणों को कैसे नियोजित करना चाहिए?",
+    "options_en": [
+      "**Pre-reading** (`activate schema, predict from title/pictures`) -> **While-reading** (`monitor comprehension, infer vocabulary in context`) -> **Post-reading** (`summarize, connect to real life, critical reflection/creative writing`)",
+      "Pre-reading = final exam -> While-reading = silent copying -> Post-reading = erase blackboard",
+      "Start with Post-reading grammar quiz before opening the book",
+      "Skip Pre-reading and test vocabulary lists mechanically first"
+    ],
+    "options_hi": [
+      "**पूर्व-पठन** (`पूर्व ज्ञान व चित्रों से अनुमान`) -> **पठन दौरान** (`अर्थ-निर्माण व संदर्भ में शब्द समझ`) -> **पठन उपरांत** (`सारांश, समीक्षा व सृजनात्मक लेखन`)",
+      "पहले अंतिम परीक्षा",
+      "पुस्तक से पहले क्विज",
+      "शब्दावली रटाई पहले"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Pre-reading lowers cognitive load by awakening relevant background **schema (`स्कीमा`)** before text decoding begins.",
+    "explanation_hi": "पूर्व-पठन पृष्ठभूमि (Schema) जगाता है, पठन-दौरान मुख्य अर्थ ग्रहण कराता है और पठन-पश्चात् समीक्षा व रचनात्मक विस्तार करता है।",
+    "shortcut_en": "Pre-reading lowers cognitive load by awakening relevant background **schema (`स्कीमा`)** before text decoding begins.",
+    "shortcut_hi": "पूर्व-पठन पृष्ठभूमि (Schema) जगाता है, पठन-दौरान मुख्य अर्थ ग्रहण कराता है और पठन-पश्चात् समीक्षा व रचनात्मक विस्तार करता है।",
+    "formula_text": "Pre=Schema/Predict | While=Infer | Post=Reflect/Extend",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "Hindi Pedagogy",
+    "topic_name": "बाल साहित्य व चित्रकथाओं का भाषा शिक्षण में महत्व",
+    "difficulty": "moderate",
+    "question_en": "प्राथमिक स्तर के पाठ्यक्रम में **बाल साहित्य (`कहानियाँ, कविताएँ, चित्रकथाएँ`)** को प्रमुख स्थान क्यों दिया जाता है?",
+    "question_hi": "प्राथमिक स्तर के पाठ्यक्रम में **बाल साहित्य (`कहानियाँ, कविताएँ, चित्रकथाएँ`)** को प्रमुख स्थान क्यों दिया जाता है?",
+    "options_en": [
+      "क्योंकि इसमें कठिन व्याकरण की परिभाषाएँ भरी होती हैं",
+      "यह बच्चों को **विविध भाषिक छटाओं, कल्पनाशीलता, व प्रामाणिक अर्थपूर्ण पठन-सामग्री** से जोड़ता है और पढ़ने की स्वाभाविक रुचि जगाता है",
+      "केवल पाठकों का समय काटने हेतु",
+      "ताकि बच्चे वास्तविक जीवन की घटनाओं से दूर रहें"
+    ],
+    "options_hi": [
+      "कठिन व्याकरण परिभाषा",
+      "यह बच्चों को **विविध भाषिक छटाओं, कल्पनाशीलता, व प्रामाणिक अर्थपूर्ण पठन-सामग्री** से जोड़ता है और पढ़ने की स्वाभाविक रुचि जगाता है",
+      "केवल समय काटना",
+      "जीवन से दूर"
+    ],
+    "correct_option": 1,
+    "explanation_en": "बाल साहित्य (`Children's Literature`) में भाषा की **सहजता, लय और विविध रंग** होते हैं, जो बिना बोझ के शब्द-भंडार व संवेदनशीलता बढ़ाते हैं।",
+    "explanation_hi": "बाल साहित्य बच्चों की कल्पनाशक्ति, पठन-रुचि व विविध भाषिक प्रयोगों से स्वाभाविक परिचय कराता है।",
+    "shortcut_en": "बाल साहित्य (`Children's Literature`) में भाषा की **सहजता, लय और विविध रंग** होते हैं, जो बिना बोझ के शब्द-भंडार व संवेदनशीलता बढ़ाते हैं।",
+    "shortcut_hi": "बाल साहित्य बच्चों की कल्पनाशक्ति, पठन-रुचि व विविध भाषिक प्रयोगों से स्वाभाविक परिचय कराता है।",
+    "formula_text": "बाल साहित्य = विविध भाषिक छटाएँ + कल्पना",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "English Pedagogy",
+    "topic_name": "Scaffolding & Peer-Assisted Reading Vygotsky",
+    "difficulty": "moderate",
+    "question_en": "When a student struggles to comprehend a paragraph alone, the teacher gives a helpful **clue, breaking the task into guiding prompts** until the student manages independently, then gradually removes support. This technique is:",
+    "question_hi": "जब कोई छात्र अकेले एक अनुच्छेद नहीं समझ पाता, तो शिक्षक उसे **संकेत (`Clues`) व मार्गदर्शक प्रश्न** देकर मदद करता है और सक्षम होते ही सहायता धीरे-धीरे हटा लेता है। यह प्रक्रिया क्या कहलाती है?",
+    "options_en": [
+      "Negative Punishment (`Skinner`)",
+      "Permanent Dependence",
+      "Classical Conditioning",
+      "Scaffolding (`पाड़ / ढाँचा निर्माण` — operating within Vygotsky's **ZPD**)"
+    ],
+    "options_hi": [
+      "नकारात्मक दंड",
+      "स्थायी निर्भरता",
+      "शास्त्रीय अनुबंधन",
+      "पाड़/ढाँचा निर्माण (`Scaffolding` — वाइगोत्स्की के समीपस्थ विकास क्षेत्र `ZPD` में सहायता)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "**ZPD (`Zone of Proximal Development`)** = gap between independent ability and potential ability with an MKO (`More Knowledgeable Other`); **Scaffolding** = temporary tailored support (`faded away` once mastered).",
+    "explanation_hi": "समीपस्थ विकास क्षेत्र (ZPD) में दिया जाने वाला अस्थायी सहारा/संकेत **पाड़ (Scaffolding)** कहलाता है (यह शब्द जेरोम ब्रूनर ने लोकप्रिय किया व वाइगोत्स्की सिद्धांत से जुड़ा है)।",
+    "shortcut_en": "**ZPD (`Zone of Proximal Development`)** = gap between independent ability and potential ability with an MKO (`More Knowledgeable Other`); *",
+    "shortcut_hi": "समीपस्थ विकास क्षेत्र (ZPD) में दिया जाने वाला अस्थायी सहारा/संकेत **पाड़ (Scaffolding)** कहलाता है (यह शब्द जेरोम ब्रूनर ने लोकप्रिय किया व",
+    "formula_text": "Temporary clue faded away = Scaffolding in ZPD",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "Hindi Pedagogy",
+    "topic_name": "रसास्वादन व कविता शिक्षण का मुख्य उद्देश्य",
+    "difficulty": "moderate",
+    "question_en": "कक्षा में **कविता शिक्षण (`Poetry Teaching`)** करते समय शिक्षक को व्याकरणिक संधि-विच्छेद या शब्द-अर्थ खंडन पर अत्यधिक जोर देने के बजाय किस पर बल देना चाहिए?",
+    "question_hi": "कक्षा में **कविता शिक्षण (`Poetry Teaching`)** करते समय शिक्षक को व्याकरणिक खंडन पर अत्यधिक जोर देने के बजाय मुख्य रूप से किस पर बल देना चाहिए?",
+    "options_en": [
+      "कविता की हर पंक्ति से 10 कठिन पर्यायवाची रटना",
+      "कविता को गद्य में बदलकर व्याकरण की परीक्षा लेना",
+      "**लय, ताल, उचित सस्वर वाचन, भावानुभूति और सौंदर्यानुभूति (`रसास्वादन`)**",
+      "बिना गाए मौन रहकर केवल कवि का जन्मस्थान रटना"
+    ],
+    "options_hi": [
+      "10 पर्यायवाची रटना",
+      "गद्य बनाकर व्याकरण परीक्षा",
+      "**लय, ताल, उचित सस्वर वाचन, भावानुभूति और सौंदर्यानुभूति (`रसास्वादन`)**",
+      "मौन रहकर जन्मस्थान रटना"
+    ],
+    "correct_option": 2,
+    "explanation_en": "कविता शिक्षण का प्राण **रसानुभूति, लय, भाव व कल्पना** है। अत्यधिक व्याकरणिक विश्लेषण कविता के आनंद व सौंदर्य को नष्ट कर देता है।",
+    "explanation_hi": "कविता शिक्षण का मुख्य उद्देश्य भावानुभूति, रसास्वादन व सौंदर्यानुभूति (लय व सस्वर गायन सहित) है, न कि शुष्क व्याकरण परीक्षण।",
+    "shortcut_en": "कविता शिक्षण का प्राण **रसानुभूति, लय, भाव व कल्पना** है। अत्यधिक व्याकरणिक विश्लेषण कविता के आनंद व सौंदर्य को नष्ट कर देता है।",
+    "shortcut_hi": "कविता शिक्षण का मुख्य उद्देश्य भावानुभूति, रसास्वादन व सौंदर्यानुभूति (लय व सस्वर गायन सहित) है, न कि शुष्क व्याकरण परीक्षण।",
+    "formula_text": "कविता शिक्षण = लय + भाव + रसास्वादन",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "English Pedagogy",
+    "topic_name": "Remedial Teaching vs Diagnostic Testing in English",
+    "difficulty": "moderate",
+    "question_en": "A teacher conducts a Diagnostic Test on **Subject-Verb Agreement** (`e.g., \"She don't know\" / \"Everyone are\"`) and organizes small targeted workshop groups. Which principle governs effective **Remedial Teaching (`उपचारात्मक शिक्षण`)**?",
+    "question_hi": "**कर्ता-क्रिया अन्विति (`Subject-Verb Agreement`)** में निदानात्मक परीक्षण के बाद शिक्षक छोटे लक्षित समूह बनाता है। प्रभावी **उपचारात्मक शिक्षण (`Remedial Teaching`)** का मुख्य सिद्धांत क्या है?",
+    "options_en": [
+      "Repeat the exact same 45-minute lecture twice at higher volume",
+      "Instruction must be **individualized/small-group based on exact diagnosed errors**, re-teaching via **fresh simplified examples & multi-sensory drills** rather than repeating the same failed lecture faster",
+      "Exclude struggling students from class assessments permanently",
+      "Assign 200 mechanical blank sentences without explanation"
+    ],
+    "options_hi": [
+      "वही व्याख्यान तेज आवाज में दोहराना",
+      "शिक्षण **निदान की गई विशिष्ट त्रुटियों पर आधारित व्यक्तिगत/लघु-समूह** का हो तथा वही पुराना व्याख्यान दोहराने के बजाय **नए सरल उदाहरणों व रोचक तरीकों** से पढ़ाया जाए",
+      "परीक्षा से वंचित करना",
+      "बिना समझाए 200 वाक्य"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Remedial teaching is NOT merely \"more homework\" — it is **diagnostic-driven, empathetic, varied-strategy re-teaching**.",
+    "explanation_hi": "उपचारात्मक शिक्षण निदान के तुरंत बाद होता है और इसमें वैकल्पिक, सरल व बहु-संवेदी विधियों द्वारा विशिष्ट कमी को दूर किया जाता है।",
+    "shortcut_en": "Remedial teaching is NOT merely \"more homework\" — it is **diagnostic-driven, empathetic, varied-strategy re-teaching**.",
+    "shortcut_hi": "उपचारात्मक शिक्षण निदान के तुरंत बाद होता है और इसमें वैकल्पिक, सरल व बहु-संवेदी विधियों द्वारा विशिष्ट कमी को दूर किया जाता है।",
+    "formula_text": "Remedial = Targeted varied re-teaching",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "Language Acquisition",
+    "topic_name": "Semantics vs Syntax vs Pragmatics Linguistic Subfields",
+    "difficulty": "moderate",
+    "question_en": "Compare the sentence: *\"Colourless green ideas sleep furiously.\"* (`Noam Chomsky`). It is grammatically well-formed yet nonsensical; conversely *\"Could you pass the salt?\"* is grammatically a yes/no question yet socially a polite request. Match these two properties cleanly:",
+    "question_hi": "वाक्य *\"Colourless green ideas sleep furiously.\"* व्याकरणिक रूप से सही होकर भी अर्थहीन है; वहीं *\"क्या आप नमक पास कर सकते हैं?\"* प्रश्न होकर भी विनम्र निवेदन है। भाषा के इन दो पक्षों का सही मिलान करें:",
+    "options_en": [
+      "Chomsky's sentence is Pragmatics; Salt request is Phonology",
+      "Both demonstrate pure Morphological spelling mistakes",
+      "Semantics solely deals with calligraphy font size",
+      "Chomsky's sentence shows valid **Syntax (`वाक्य-विन्यास`)** despite absurd **Semantics (`अर्थ-विज्ञान`)**; *\"Pass the salt?\"* illustrates **Pragmatics (`संदर्भगत व्यावहारिक प्रयोग`)**"
+    ],
+    "options_hi": [
+      "प्रथम प्रैगमैटिक्स व द्वितीय स्वनिम",
+      "दोनों वर्तनी दोष हैं",
+      "केवल सुलेख आकार",
+      "चॉम्स्की का वाक्य सही **वाक्य-विन्यास (`Syntax`)** पर अर्थहीन **अर्थ-विज्ञान (`Semantics`)** दर्शाता है; *\"नमक पास करें?\"* **व्यावहारिक संदर्भ-प्रयोग (`Pragmatics`)** दर्शाता है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Essential linguistic trio: `Syntax` (structural word order rules), `Semantics` (literal dictionary/sentence meaning), `Pragmatics` (speaker intention & social context meaning).",
+    "explanation_hi": "सिंटैक्स (वाक्य संरचना), सिमैंटिक्स (शाब्दिक/वाक्य अर्थ), और प्रैगमैटिक्स (सामाजिक संदर्भ व आशय के अनुसार प्रयोग)।",
+    "shortcut_en": "Essential linguistic trio: `Syntax` (structural word order rules), `Semantics` (literal dictionary/sentence meaning), `Pragmatics` (speaker ",
+    "shortcut_hi": "सिंटैक्स (वाक्य संरचना), सिमैंटिक्स (शाब्दिक/वाक्य अर्थ), और प्रैगमैटिक्स (सामाजिक संदर्भ व आशय के अनुसार प्रयोग)।",
+    "formula_text": "Syntax=Structure | Semantics=Meaning | Pragmatics=Context",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "Hindi Pedagogy",
+    "topic_name": "सतत एवं व्यापक मूल्यांकन CCE व पोर्टफोलियो",
+    "difficulty": "moderate",
+    "question_en": "भाषा कक्षा में छात्रों की **प्रगति का क्रमिक लेखा-जोखा (`पूरे वर्ष के चयनित लिखित कार्य, कहानियाँ, सुधार ड्राफ्ट व चित्र`)** किस मूल्यांकन उपकरण में सुरक्षित रखा जाता है ताकि शिक्षक व अभिभावक विकास देख सकें?",
+    "question_hi": "भाषा कक्षा में छात्रों की **प्रगति का क्रमिक लेखा-जोखा (`पूरे वर्ष के चयनित लिखित कार्य, ड्राफ्ट व रचनात्मक कार्य`)** किस मूल्यांकन उपकरण में सुरक्षित रखा जाता है?",
+    "options_en": [
+      "पोर्टफोलियो (`Portfolio`)",
+      "केवल एक अंतिम बहुविकल्पीय उत्तर पत्रक (`OMR`)",
+      "केवल वार्षिक उपस्थिति रजिस्टर",
+      "रफ कॉपी का कचरा डिब्बा"
+    ],
+    "options_hi": [
+      "पोर्टफोलियो (`Portfolio`)",
+      "केवल OMR शीट",
+      "उपस्थिति रजिस्टर",
+      "रफ कॉपी"
+    ],
+    "correct_option": 0,
+    "explanation_en": "याद रखें: **पोर्टफोलियो (`Portfolio`)** = छात्र के क्रमिक कार्यों का उद्देश्यपूर्ण संग्रह (अधिगम विकास दर्शाने हेतु); **उपाख्यानात्मक अभिलेख (`Anecdotal Record`)** = विशेष व्यवहार घटनाओं का संक्षिप्त विवरण; **चेकलिस्ट** = हाँ/नहीं सूचक।",
+    "explanation_hi": "पोर्टफोलियो किसी छात्र के समय के साथ किए गए उत्कृष्ट व क्रमिक कार्यों का व्यवस्थित संग्रह है जो उसके निरंतर विकास को प्रमाणित करता है।",
+    "shortcut_en": "याद रखें: **पोर्टफोलियो (`Portfolio`)** = छात्र के क्रमिक कार्यों का उद्देश्यपूर्ण संग्रह (अधिगम विकास दर्शाने हेतु); **उपाख्यानात्मक अभिलेख",
+    "shortcut_hi": "पोर्टफोलियो किसी छात्र के समय के साथ किए गए उत्कृष्ट व क्रमिक कार्यों का व्यवस्थित संग्रह है जो उसके निरंतर विकास को प्रमाणित करता है।",
+    "formula_text": "क्रमिक कार्यों का संग्रह = पोर्टफोलियो",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "English Pedagogy",
+    "topic_name": "Teaching Grammar Contextually In-Context vs Isolated Drills",
+    "difficulty": "moderate",
+    "question_en": "How should an English teacher teach **Past Simple Tense** (`went, saw, played`) under modern **Constructivist / CLT** pedagogy?",
+    "question_hi": "आधुनिक **रचनावादी / संप्रेषणात्मक (`CLT`)** शिक्षण शास्त्र के अनुसार अंग्रेजी शिक्षक को **Past Simple Tense (`went, saw, played`)** कैसे पढ़ाना चाहिए?",
+    "options_en": [
+      "Make students chant 100 irregular verb triplets `go-went-gone` with zero sentences for two weeks",
+      "Begin with a **meaningful real-life narrative** (`\"What did you do last Sunday?\"` / short diary story), let students **notice verb patterns in context**, derive the rule together, and use it in conversation",
+      "Ban storytelling until every tense chart is memorized",
+      "Translate Latin declension tables orally"
+    ],
+    "options_hi": [
+      "बिना वाक्य के 100 क्रिया रूप रटाना",
+      "एक **सार्थक वास्तविक प्रसंग** (`\"पिछले रविवार आपने क्या किया?\"` या छोटी डायरी/कहानी) से प्रारंभ कर, संदर्भ में क्रिया रूप पहचानवाना, नियम निकलवाना और संवाद में प्रयोग कराना",
+      "कहानी बंद करना",
+      "लैटिन तालिका रटना"
+    ],
+    "correct_option": 1,
+    "explanation_en": "**Grammar in Context (`प्रसंग में व्याकरण`)** attaches form directly to **meaning and use** (`Form-Meaning-Use triangle` — Diane Larsen-Freeman).",
+    "explanation_hi": "संदर्भ में व्याकरण (Grammar in Context) पहले सार्थक संवाद/कहानी से रूप (Form), अर्थ (Meaning) और प्रयोग (Use) को जोड़कर सिखाता है।",
+    "shortcut_en": "**Grammar in Context (`प्रसंग में व्याकरण`)** attaches form directly to **meaning and use** (`Form-Meaning-Use triangle` — Diane Larsen-Free",
+    "shortcut_hi": "संदर्भ में व्याकरण (Grammar in Context) पहले सार्थक संवाद/कहानी से रूप (Form), अर्थ (Meaning) और प्रयोग (Use) को जोड़कर सिखाता है।",
+    "formula_text": "Grammar in Context = Story/Dialogue -> Pattern -> Use",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "Language Acquisition",
+    "topic_name": "Critical Period Hypothesis Lenneberg",
+    "difficulty": "moderate",
+    "question_en": "According to **Eric Lenneberg's Critical Period Hypothesis (`नाजुक/संवेदनशील काल परिकल्पना`)**, why do young children pick up native-like pronunciation and accents effortlessly compared to adults?",
+    "question_hi": "**एरिक लेनेबर्ग की संवेदनशील/नाजुक काल परिकल्पना (`Critical Period Hypothesis`)** के अनुसार छोटे बच्चे वयस्कों की तुलना में किसी भाषा का स्वाभाविक उच्चारण इतनी सहजता से क्यों सीख लेते हैं?",
+    "options_en": [
+      "Because children have larger adult vocal cords than 30-year-olds",
+      "Because children never listen to parents before age 12",
+      "Because adults lose the ability to memorize nouns permanently",
+      "Because **brain neuroplasticity & lateralization (`before puberty`)** are optimal during early childhood (`roughly age 2 to puberty`) for natural language acquisition"
+    ],
+    "options_hi": [
+      "बच्चों के बड़े स्वर-तंतु",
+      "12 वर्ष तक न सुनना",
+      "वयस्क संज्ञा नहीं रट सकते",
+      "क्योंकि **किशोरावस्था/यौवनारंभ से पूर्व मस्तिष्क की तंत्रिका लचीलेपन (`Brain Plasticity`)** की अवस्था भाषा अर्जन के लिए सर्वाधिक अनुकूल व संवेदनशील होती है"
+    ],
+    "correct_option": 3,
+    "explanation_en": "While adults can still learn vocabulary & grammar effectively (`often faster cognitively!`), **native phonology/accent** is strongly linked to early childhood brain plasticity.",
+    "explanation_hi": "लेनेबर्ग के अनुसार बचपन (2 वर्ष से किशोरावस्था पूर्व) भाषा अर्जन का नाजुक/संवेदनशील काल (Critical Period) है क्योंकि तब मस्तिष्क अत्यंत लचीला होता है।",
+    "shortcut_en": "While adults can still learn vocabulary & grammar effectively (`often faster cognitively!`), **native phonology/accent** is strongly linked ",
+    "shortcut_hi": "लेनेबर्ग के अनुसार बचपन (2 वर्ष से किशोरावस्था पूर्व) भाषा अर्जन का नाजुक/संवेदनशील काल (Critical Period) है क्योंकि तब मस्तिष्क अत्यंत लचील",
+    "formula_text": "Lenneberg Critical Period = Pre-puberty brain plasticity",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "Hindi Pedagogy",
+    "topic_name": "डिस्लेक्सिया और लिखने में अक्षर पलटने (b/d या स/श) की पहचान",
+    "difficulty": "moderate",
+    "question_en": "एक प्राथमिक छात्र पढ़ते समय शब्द छोड़ता है, पंक्तियाँ भटकता है और **`\"कमल\"` को `\"कलम\"`** या **`b` को `d`** जैसा उलटकर पढ़ता-लिखता है। यह किस संभावित कठिनाई का लक्षण हो सकता है?",
+    "question_hi": "एक प्राथमिक छात्र पढ़ते समय शब्द छोड़ता है, पंक्तियाँ भटकता है और **`\"कमल\"` को `\"कलम\"`** या **`b` को `d`** जैसा उलटकर पढ़ता-लिखता है। यह किस संभावित कठिनाई का लक्षण हो सकता है?",
+    "options_en": [
+      "डिस्लेक्सिया (`Dyslexia` — पठन/ध्वनि-संकेत प्रसंस्करण विकार, न कि कम बुद्धि या आलस्य)",
+      "गणितीय डिस्कैल्कुलिया (`संख्या गणना विकार`)",
+      "अत्यधिक उच्च दृष्टि दोष केवल",
+      "जानबूझकर की गई अनुशासनहीनता"
+    ],
+    "options_hi": [
+      "डिस्लेक्सिया (`Dyslexia` — पठन/ध्वनि-संकेत प्रसंस्करण विकार, न कि कम बुद्धि या आलस्य)",
+      "डिस्कैल्कुलिया",
+      "केवल चश्मे की कमी",
+      "जानबूझकर अनुशासनहीनता"
+    ],
+    "correct_option": 0,
+    "explanation_en": "डिस्लेक्सिया में छात्र की बुद्धि सामान्य या उच्च हो सकती है (`जैसे \"तारे ज़मीन पर\"`), किंतु वह ध्वनियों व अक्षरों (`phoneme-grapheme mapping`) के मिलान व क्रम में अटकता है।",
+    "explanation_hi": "डिस्लेक्सिया पठन व ध्वनि-अक्षर मिलान से जुड़ी अधिगम अक्षमता है (`जैसे \"saw\" को \"was\", \"कमल\" को \"कलम\" पढ़ना`) — इसका अर्थ कम बुद्धि बिल्कुल नहीं है।",
+    "shortcut_en": "डिस्लेक्सिया में छात्र की बुद्धि सामान्य या उच्च हो सकती है (`जैसे \"तारे ज़मीन पर\"`), किंतु वह ध्वनियों व अक्षरों (`phoneme-grapheme mapping",
+    "shortcut_hi": "डिस्लेक्सिया पठन व ध्वनि-अक्षर मिलान से जुड़ी अधिगम अक्षमता है (`जैसे \"saw\" को \"was\", \"कमल\" को \"कलम\" पढ़ना`) — इसका अर्थ कम बुद्धि बिल्कुल न",
+    "formula_text": "कमल/कलम या b/d उलटना = डिस्लेक्सिया",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "English Pedagogy",
+    "topic_name": "Audio-Lingual vs Eclectic Approach in Indian Classrooms",
+    "difficulty": "moderate",
+    "question_en": "Why is the **Eclectic Approach (`समुच्चयात्मक / समन्वित दृष्टिकोण`)** most widely recommended for diverse Indian English classrooms rather than clinging dogmatically to any single method?",
+    "question_hi": "भारत की विविधतापूर्ण अंग्रेजी कक्षाओं में किसी एक ही विधि से चिपके रहने के बजाय **समुच्चयात्मक दृष्टिकोण (`Eclectic Approach`)** की सर्वाधिक सिफारिश क्यों की जाती है?",
+    "options_en": [
+      "It mixes random unrelated subjects without any lesson plan",
+      "It thoughtfully **combines strengths of multiple methods** (`CLT interaction, TPR for beginners, contextual grammar, mother-tongue scaffolding when needed`) suited to **learners' varying ages, levels, and objectives**",
+      "It forbids teachers from ever using audio-visual aids",
+      "It relies exclusively on 19th-century rote Latin drills"
+    ],
+    "options_hi": [
+      "बिना योजना विषय मिलाना",
+      "यह छात्रों की आयु, स्तर व कक्षा की आवश्यकताओं के अनुसार **विभिन्न विधियों के श्रेष्ठ गुणों (`CLT संवाद, TPR, आवश्यकता पड़ने पर मातृभाषा सहारा, संदर्भित व्याकरण`) का समन्वय** करता है",
+      "श्रव्य-दृश्य सामग्री वर्जित",
+      "केवल 19वीं सदी की रटाई"
+    ],
+    "correct_option": 1,
+    "explanation_en": "No single method fits every learner everywhere! `Eclectic` (`Henry Sweet / Palmer roots`) = principled blending of **communicative fluency + meaningful accuracy + learner context**.",
+    "explanation_hi": "समन्वित/समुच्चयात्मक दृष्टिकोण (Eclectic Approach) एकल कट्टर विधि के स्थान पर परिस्थिति व शिक्षार्थी की आवश्यकतानुसार सर्वश्रेष्ठ शिक्षण तकनीकों का समन्वय करता है।",
+    "shortcut_en": "No single method fits every learner everywhere! `Eclectic` (`Henry Sweet / Palmer roots`) = principled blending of **communicative fluency +",
+    "shortcut_hi": "समन्वित/समुच्चयात्मक दृष्टिकोण (Eclectic Approach) एकल कट्टर विधि के स्थान पर परिस्थिति व शिक्षार्थी की आवश्यकतानुसार सर्वश्रेष्ठ शिक्षण तकन",
+    "formula_text": "Eclectic = Principled blend suited to learners",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "Language Acquisition",
+    "topic_name": "Krashen Monitor, Natural Order & Input Hypotheses Synthesis",
+    "difficulty": "hard",
+    "question_en": "Identify the CORRECT alignment among ALL FIVE of **Stephen Krashen's Second Language Acquisition Hypotheses**: *(1) Acquisition-Learning, (2) Monitor, (3) Natural Order, (4) Input (`i+1`), (5) Affective Filter*. Which statement accurately describes **(2) Monitor** and **(3) Natural Order**?",
+    "question_hi": "**स्टीफन क्रैशन की पाँच परिकल्पनाओं** में से **(2) मॉनिटर परिकल्पना (`Monitor Hypothesis`)** और **(3) प्राकृतिक क्रम परिकल्पना (`Natural Order Hypothesis`)** के विषय में कौन-सा कथन पूर्णतः सत्य है?",
+    "options_en": [
+      "Monitor states unconscious fluency acts as a rigid textbook; Natural Order states harder idioms are learned before plural `-s`",
+      "Monitor encourages shouting grammar rules loudly mid-speech; Natural Order depends 100% on textbook chapter index",
+      "**Monitor** = consciously learned grammar acts ONLY as an **editor** (`when speaker has time, focuses on form, and knows the rule`); **Natural Order** = grammatical structures are acquired in a **predictable sequence** regardless of textbook teaching order",
+      "Natural Order proves adults never acquire grammatical morphemes"
+    ],
+    "options_hi": [
+      "मॉनिटर जोर से बोलना है",
+      "पाठ्यपुस्तक क्रम पर पूर्ण निर्भर",
+      "**मॉनिटर** = सचेत रूप से सीखा व्याकरण केवल एक **संपादक (`Editor`)** का कार्य करता है (`जब समय व ध्यान हो`); **प्राकृतिक क्रम** = व्याकरणिक संरचनाएं शिक्षण क्रम की परवाह किए बिना एक **निश्चित प्राकृतिक क्रम** में अर्जित होती हैं",
+      "वयस्क रूपिम नहीं सीखते"
+    ],
+    "correct_option": 2,
+    "explanation_en": "High-depth CTET/UP-TGT nuance: `3 conditions for Monitor use`: (i) Sufficient **Time**, (ii) **Focus on Form**, (iii) **Know the Rule**. Over-users become hesitant; Under-users make sloppy errors; **Optimal users** edit gently when appropriate!",
+    "explanation_hi": "मॉनिटर (संपादक) केवल तब कार्य करता है जब वक्ता के पास समय हो, रूप (Form) पर ध्यान हो व नियम ज्ञात हो; प्राकृतिक क्रम कहता है कि भाषिक संरचनाओं के अर्जन का एक पूर्वानुमेय क्रम होता है।",
+    "shortcut_en": "High-depth CTET/UP-TGT nuance: `3 conditions for Monitor use`: (i) Sufficient **Time**, (ii) **Focus on Form**, (iii) **Know the Rule**. Ove",
+    "shortcut_hi": "मॉनिटर (संपादक) केवल तब कार्य करता है जब वक्ता के पास समय हो, रूप (Form) पर ध्यान हो व नियम ज्ञात हो; प्राकृतिक क्रम कहता है कि भाषिक संरचना",
+    "formula_text": "Monitor=Conscious editor | Natural Order=Predictable sequence",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "Hindi Pedagogy",
+    "topic_name": "उपचारात्मक शिक्षण बनाम निदानात्मक व अभिक्रमित अनुदेशन",
+    "difficulty": "hard",
+    "question_en": "भाषा शिक्षण के चार मूल्यांकन व अनुदेशन रूपों का सटीक विश्लेषण चुनें: *(i) निदानात्मक, (ii) उपचारात्मक, (iii) स्थानन (`Placement`), (iv) नैदानिक-पूर्व मानक बनाम कसौटी (`Norm vs Criterion-Referenced`)*:",
+    "question_hi": "भाषा मूल्यांकन के संदर्भ में **मानक-संदर्भित (`Norm-Referenced`)** बनाम **कसौटी-संदर्भित (`Criterion-Referenced`)** परीक्षण का मूल अंतर क्या है?",
+    "options_en": [
+      "Norm-Referenced checks attendance; Criterion-Referenced measures height only",
+      "Criterion-Referenced strictly ranks top 1% of the state against each other",
+      "Both terms mean grading essays purely by page length",
+      "**Norm-Referenced** compares a student's performance **against peers/group percentile** (`e.g., competitive rank`); **Criterion-Referenced** measures whether a student mastered a **pre-defined competency/criterion** (`e.g., NIPUN FLN 45 wpm reading`) regardless of peers"
+    ],
+    "options_hi": [
+      "मानक उपस्थिति जांचता है",
+      "कसौटी केवल शीर्ष 1% रैंक बनाता है",
+      "दोनों पृष्ठ संख्या मापते हैं",
+      "**मानक-संदर्भित (`Norm-Referenced`)** छात्र की तुलना **अन्य सहपाठियों/समूह से (`रैंक/पर्सेंटाइल`)** करता है; **कसौटी-संदर्भित (`Criterion-Referenced`)** किसी **पूर्व-निर्धारित दक्षता/मानदंड की प्राप्ति** जांचता है (`अन्य छात्रों से तुलना किए बिना`)"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Essential assessment distinction: `JEE/UPSC rank list` = **Norm-Referenced** (`student vs student`); `Classroom mastery test / CTET 60% qualifying / Driving License` = **Criterion-Referenced** (`student vs target standard`).",
+    "explanation_hi": "मानक-संदर्भित (Norm) छात्रों की परस्पर तुलना व रैंकिंग करता है; कसौटी-संदर्भित (Criterion) यह देखता है कि छात्र ने निर्धारित अधिगम लक्ष्य/दक्षता प्राप्त की या नहीं।",
+    "shortcut_en": "Essential assessment distinction: `JEE/UPSC rank list` = **Norm-Referenced** (`student vs student`); `Classroom mastery test / CTET 60% qual",
+    "shortcut_hi": "मानक-संदर्भित (Norm) छात्रों की परस्पर तुलना व रैंकिंग करता है; कसौटी-संदर्भित (Criterion) यह देखता है कि छात्र ने निर्धारित अधिगम लक्ष्य/दक",
+    "formula_text": "Norm=Peer Rank | Criterion=Fixed Competency Standard",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "English Pedagogy",
+    "topic_name": "Interactive Top-Down/Bottom-Up Schema & Discourse Cohesion vs Coherence",
+    "difficulty": "hard",
+    "question_en": "In reading/writing discourse analysis, distinguish cleanly between **Cohesion (`संसक्ति`)** and **Coherence (`संबद्धता / सुसंगति`)**:",
+    "question_hi": "लेखन और पठन विश्लेषण में **कोहीजन (`Cohesion` — भाषिक संसक्ति)** और **कोहीरेंस (`Coherence` — वैचारिक सुसंगति)** के मध्य सटीक अंतर क्या है?",
+    "options_en": [
+      "Cohesion means handwriting neatness; Coherence means dictionary alphabetical order",
+      "**Cohesion** = surface grammatical/lexical **linking devices** (`pronouns, conjunctions like \"however, therefore, firstly\"`) tying sentences; **Coherence** = underlying **logical flow & unity of ideas** making total sense to the reader",
+      "Coherence refers exclusively to rhyming poetry couplets",
+      "A paragraph with conjunctions automatically makes logical sense even if ideas contradict"
+    ],
+    "options_hi": [
+      "कोहीजन केवल सुलेख है",
+      "**कोहीजन (`Cohesion`)** वाक्यों को जोड़ने वाले **बाह्य व्याकरणिक/शब्दावली योजक** (`सर्वनाम, संयोजक जैसे \"किंतु, इसलिए\"`) हैं; **कोहीरेंस (`Coherence`)** संपूर्ण पाठ में **विचारों की आंतरिक तार्किक सुसंगति व अर्थपूर्ण प्रवाह** है",
+      "कोहीरेंस केवल तुकबंदी है",
+      "योजक होने से तर्क स्वतः सही"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Example: *\"I bought a car. Therefore, Mars has two moons.\"* has a surface **cohesive** connector (`Therefore`) yet **ZERO coherence** (`no logical connection`)!",
+    "explanation_hi": "कोहीजन वाक्यों को जोड़ने वाले भाषिक सेतु (जैसे योजक, सर्वनाम) हैं; कोहीरेंस संपूर्ण अनुच्छेद के विचारों की आंतरिक तार्किक संगति है।",
+    "shortcut_en": "Example: *\"I bought a car. Therefore, Mars has two moons.\"* has a surface **cohesive** connector (`Therefore`) yet **ZERO coherence** (`no l",
+    "shortcut_hi": "कोहीजन वाक्यों को जोड़ने वाले भाषिक सेतु (जैसे योजक, सर्वनाम) हैं; कोहीरेंस संपूर्ण अनुच्छेद के विचारों की आंतरिक तार्किक संगति है।",
+    "formula_text": "Cohesion=Surface links | Coherence=Logical idea unity",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "Hindi Pedagogy",
+    "topic_name": "वाचन कौशल की विधियाँ: देखो और कहो, ध्वनिसाम्य व कहानी विधि",
+    "difficulty": "hard",
+    "question_en": "प्रारंभिक हिंदी पठन सिखाने की विभिन्न विधियों — **अक्षर बोध विधि**, **देखो और कहो (`Look & Say`)**, **ध्वनिसाम्य विधि**, और **कहानी/वाक्य विधि** — का उनके सही शिक्षण क्रम व सिद्धांत से मिलान करें:",
+    "question_hi": "प्रारंभिक हिंदी पठन सिखाने की विधियों का उनके मुख्य आधार से **सही मिलान** चुनिए:",
+    "options_en": [
+      "**अक्षर बोध** (`अंश से पूर्ण: वर्ण -> शब्द -> वाक्य`), **देखो और कहो** (`चित्र के साथ संपूर्ण शब्द पहचान`), **ध्वनिसाम्य** (`समान ध्वनि शब्द: कल-चल-फल`), **कहानी/वाक्य विधि** (`पूर्ण से अंश — गेस्टाल्ट सिद्धांत पर आधारित सार्थक संदर्भ`)",
+      "वाक्य विधि पूर्णतः केवल एक अकेले वर्ण के उच्चारण से शुरू होती है",
+      "ध्वनिसाम्य विधि चित्रों को बिना किसी ध्वनि के मौन दिखाती है",
+      "अक्षर बोध विधि गेस्टाल्ट मनोविज्ञान की \"पूर्ण से अंश\" नीति अपनाती है"
+    ],
+    "options_hi": [
+      "**अक्षर बोध** (`वर्ण -> शब्द`), **देखो और कहो** (`चित्र सहित समग्र शब्द`), **ध्वनिसाम्य** (`समान तुक वाले शब्द: नल-फल-चल`), **वाक्य/कहानी विधि** (`पूर्ण से अंश — गेस्टाल्ट आधारित सार्थक संदर्भ`)",
+      "वाक्य विधि वर्ण से शुरू",
+      "ध्वनिसाम्य मौन चित्र",
+      "अक्षर बोध पूर्ण से अंश"
+    ],
+    "correct_option": 0,
+    "explanation_en": "मनोवैज्ञानिक पठन भेद: `अक्षर बोध` (परंपरागत, अंश से पूर्ण, नीरस हो सकती है) बनाम `वाक्य/कहानी/देखो-और-कहो` (मनोवैज्ञानिक गेस्टाल्ट सिद्धांत — \"पूर्ण से अंश\", सार्थक अर्थ से आरंभ)।",
+    "explanation_hi": "अक्षर बोध विधि अंश से पूर्ण की ओर जाती है, जबकि वाक्य, कहानी और देखो-और-कहो विधियाँ गेस्टाल्ट के \"पूर्ण से अंश\" मनोवैज्ञानिक सिद्धांत का पालन करती हैं।",
+    "shortcut_en": "मनोवैज्ञानिक पठन भेद: `अक्षर बोध` (परंपरागत, अंश से पूर्ण, नीरस हो सकती है) बनाम `वाक्य/कहानी/देखो-और-कहो` (मनोवैज्ञानिक गेस्टाल्ट सिद्धांत ",
+    "shortcut_hi": "अक्षर बोध विधि अंश से पूर्ण की ओर जाती है, जबकि वाक्य, कहानी और देखो-और-कहो विधियाँ गेस्टाल्ट के \"पूर्ण से अंश\" मनोवैज्ञानिक सिद्धांत का पाल",
+    "formula_text": "अक्षर=अंश से पूर्ण | वाक्य/कहानी=पूर्ण से अंश (गेस्टाल्ट)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "English Pedagogy",
+    "topic_name": "Washback Effect, Reliability, Validity & Usability of Language Tests",
+    "difficulty": "hard",
+    "question_en": "In Language Testing & Evaluation, explain **Washback (`Backwash`) Effect**, **Construct Validity**, and **Reliability**:",
+    "question_hi": "भाषा परीक्षण और मूल्यांकन में **वॉशबैक प्रभाव (`Washback Effect`)**, **वैधता (`Validity`)**, और **विश्वसनीयता (`Reliability`)** का सटीक अर्थ क्या है?",
+    "options_en": [
+      "Washback means erasing blackboards cleanly; Validity means a test has 500 hard questions; Reliability means high scores only",
+      "A test can be valid even if it never measures what it was designed for",
+      "MCQ grammar trivia tests real oral speaking fluency with 100% Construct Validity",
+      "**Washback** = how an exam shapes classroom teaching/study (`positive or negative`); **Validity** = test measures **what it claims to measure** (`testing writing via real writing, not MCQ spelling`); **Reliability** = **consistent scores** across raters/occasions"
+    ],
+    "options_hi": [
+      "वॉशबैक बोर्ड साफ करना है",
+      "अवैध परीक्षण भी उपयोगी",
+      "MCQ से बोलने की वैधता",
+      "**वॉशबैक प्रभाव** = परीक्षा के स्वरूप का कक्षा शिक्षण व छात्र अध्ययन पर प्रभाव; **वैधता** = परीक्षण **उसी कौशल को मापे जिसके लिए बना है**; **विश्वसनीयता** = विभिन्न मूल्यांकनकर्ताओं/बार-बार प्रयोग पर **अंकों की संगति/स्थिरता**"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Important relationship: a test can be **Reliable without being Valid** (`e.g., an MCQ test measuring handwriting speed consistently does NOT validly measure essay creativity`), whereas a **Valid test MUST be reliable**!",
+    "explanation_hi": "विश्वसनीयता = अंकों में स्थिरता/संगति; वैधता = निर्धारित उद्देश्य का सटीक मापन; वॉशबैक = परीक्षा पद्धति का शिक्षण प्रक्रिया पर पड़ने वाला प्रभाव।",
+    "shortcut_en": "Important relationship: a test can be **Reliable without being Valid** (`e.g., an MCQ test measuring handwriting speed consistently does NOT",
+    "shortcut_hi": "विश्वसनीयता = अंकों में स्थिरता/संगति; वैधता = निर्धारित उद्देश्य का सटीक मापन; वॉशबैक = परीक्षा पद्धति का शिक्षण प्रक्रिया पर पड़ने वाला प्",
+    "formula_text": "Washback=Test->Teaching | Valid=Measures right skill | Reliable=Consistent",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "Language Acquisition",
+    "topic_name": "Fossilization, Interlanguage Larry Selinker & Transfer",
+    "difficulty": "hard",
+    "question_en": "In Second Language Acquisition (`Larry Selinker`), define **Interlanguage (`अंतःभाषा`)**, **Negative L1 Transfer (`Interference`)**, and **Fossilization (`जीवाश्मीकरण`)**:",
+    "question_hi": "द्वितीय भाषा अर्जन सिद्धांत में (`लैरी सेलिंकर` द्वारा प्रदत्त) **अंतःभाषा (`Interlanguage`)**, **नकारात्मक अंतरण (`L1 Interference`)**, और **जीवाश्मीकरण (`Fossilization`)** की सटीक व्याख्या चुनिए:",
+    "options_en": [
+      "Fossilization means studying prehistoric stone inscriptions in Hindi",
+      "Interlanguage refers solely to translating via electronic dictionaries",
+      "**Interlanguage** = learner's evolving rule-governed intermediate system between L1 & L2; **Negative L1 Transfer** = applying native grammar incorrectly to L2 (`e.g., \"I am having a brother\"`); **Fossilization** = when an error becomes **permanently fixed** despite continued exposure",
+      "Positive transfer causes zero fluency gains"
+    ],
+    "options_hi": [
+      "प्राचीन शिलालेख अध्ययन",
+      "केवल शब्दकोश अनुवाद",
+      "**अंतःभाषा** = मातृभाषा व लक्ष्य भाषा के बीच शिक्षार्थी की विकसित होती नियमबद्ध मध्यवर्ती भाषिक प्रणाली; **नकारात्मक अंतरण** = मातृभाषा के नियमों का लक्ष्य भाषा में गलत प्रयोग; **जीवाश्मीकरण** = निरंतर संपर्क के बाद भी किसी त्रुटि का **स्थायी रूप से जम जाना**",
+      "सकारात्मक अंतरण व्यर्थ"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Selinker (`1972`) introduced **Interlanguage** showing errors are systematic cognitive steps, NOT chaos — though unchecked habits can **fossilize** if corrective feedback never occurs.",
+    "explanation_hi": "सेलिंकर की अंतःभाषा बताती है कि छात्र त्रुटिपूर्ण होते हुए भी एक अस्थायी नियम-प्रणाली गढ़ता है; यदि कोई त्रुटि लंबे समय तक अपरिवर्तित जम जाए तो उसे जीवाश्मीकरण (Fossilization) कहते हैं।",
+    "shortcut_en": "Selinker (`1972`) introduced **Interlanguage** showing errors are systematic cognitive steps, NOT chaos — though unchecked habits can **foss",
+    "shortcut_hi": "सेलिंकर की अंतःभाषा बताती है कि छात्र त्रुटिपूर्ण होते हुए भी एक अस्थायी नियम-प्रणाली गढ़ता है; यदि कोई त्रुटि लंबे समय तक अपरिवर्तित जम जाए",
+    "formula_text": "Interlanguage=Mid system | Fossilization=Permanent error",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "English Pedagogy",
+    "topic_name": "Bilingual Method Dodson vs Structural Approach Hornby",
+    "difficulty": "hard",
+    "question_en": "Compare **C. J. Dodson's Bilingual Method** with the **Structural-Oral-Situational (`S-O-S`) Approach**:",
+    "question_hi": "**सी. जे. डॉडसन की द्विभाषी विधि (`Bilingual Method`)** और **संरचनात्मक-मौखिक-परिस्थितिजन्य उपागम (`S-O-S / Structural Approach`)** के बीच सटीक अंतर स्पष्ट करें:",
+    "options_en": [
+      "**Dodson's Bilingual Method** permits the **teacher ONLY (`not endless word-for-word student translation`)** to give mother-tongue equivalents of whole **sentences/situations** to save time before pattern practice; **Structural Approach** emphasizes graded selection & oral drilling of **275 basic sentence structures/patterns** in real situations",
+      "Dodson's Bilingual Method completely prohibits teachers from speaking the mother tongue in any crisis",
+      "Structural Approach relies solely on memorizing random ungraded poetry lines",
+      "GTM and Bilingual Method are 100% identical with zero teacher-only distinction"
+    ],
+    "options_hi": [
+      "**डोडसन की द्विभाषी विधि** में **केवल शिक्षक** समय बचाने व अर्थ स्पष्ट करने हेतु मातृभाषा का सटीक उपयोग वाक्य/प्रसंग समझाने में करता है (`शब्दशः अनुवाद नहीं`); **संरचनात्मक उपागम** श्रेणीबद्ध **वाक्य संरचनाओं (`Sentence Patterns`)** के मौखिक अभ्यास व चयन पर बल देता है",
+      "मातृभाषा पूर्णतः प्रतिबंधित",
+      "अनियमित कविता रटाई",
+      "GTM से कोई अंतर नहीं"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Classic exam contrast (`GTM vs Bilingual`): In **GTM**, unit is **word** & both teacher/student translate every word; in **Dodson's Bilingual Method**, unit is **sentence**, **only teacher** uses L1 minimally (`Sandwich technique`: L2 -> L1 meaning -> L2 drill) without ruining oral fluency!",
+    "explanation_hi": "व्याकरण-अनुवाद (GTM) में इकाई शब्द है व छात्र-शिक्षक दोनों अनुवाद करते हैं; डॉडसन की द्विभाषी विधि में इकाई वाक्य है व केवल शिक्षक संक्षिप्त मातृभाषा सहारा (`Sandwich Technique`) लेता है।",
+    "shortcut_en": "Classic exam contrast (`GTM vs Bilingual`): In **GTM**, unit is **word** & both teacher/student translate every word; in **Dodson's Bilingua",
+    "shortcut_hi": "व्याकरण-अनुवाद (GTM) में इकाई शब्द है व छात्र-शिक्षक दोनों अनुवाद करते हैं; डॉडसन की द्विभाषी विधि में इकाई वाक्य है व केवल शिक्षक संक्षिप्त",
+    "formula_text": "Dodson=Teacher-only L1 sandwich | SOS=Graded structures",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "Hindi Pedagogy",
+    "topic_name": "निपुण भारत (NIPUN Bharat) FLN व विद्या प्रवेश 2026 लक्ष्य",
+    "difficulty": "hard",
+    "question_en": "**निपुण भारत मिशन (`NIPUN Bharat` — आधारभूत साक्षरता एवं संख्याज्ञान FLN)** तथा **विद्या प्रवेश (`Vidya Pravesh` — कक्षा 1 हेतु 3 माह का खेल-आधारित स्कूल तैयारी मॉड्यूल)** के तहत कक्षा **3 के अंत (`आयु 8–9 वर्ष`)** तक निर्धारित प्रमुख भाषा-पठन दक्षता क्या है?",
+    "question_hi": "**निपुण भारत मिशन (`NIPUN Bharat`)** के अंतर्गत बालवाटिका से **कक्षा 3 के अंत** तक भाषा में बुनियादी साक्षरता (`FLN`) का सटीक मानदंड क्या निर्धारित किया गया है?",
+    "options_en": [
+      "कक्षा 3 तक केवल 5 शब्द प्रति मिनट बिना अर्थ समझे पढ़ना",
+      "अर्थपूर्ण समझ के साथ **कम से कम 60 शब्द प्रति मिनट (`Grade 3`: `45–60+ wpm`)** की गति से आयु-उपयुक्त अपरिचित पाठ पढ़ पाना व सरल वाक्य लिख पाना (`कक्षा 2: 45–60 wpm` समझ सहित)",
+      "कक्षा 1 में ही 500 पृष्ठ के उपन्यास का संस्कृत अनुवाद करना",
+      "संख्याज्ञान में केवल ऋणात्मक वास्तविक संख्याएँ व त्रिकोणमिति सिखाना"
+    ],
+    "options_hi": [
+      "5 शब्द प्रति मिनट बिना समझ",
+      "अर्थपूर्ण समझ के साथ **कम से कम 60 शब्द प्रति मिनट (`Grade 3`: `60 wpm`; `Grade 2: 45–60 wpm`)** की गति से आयु-उपयुक्त पाठ पढ़ पाना व अर्थ समझकर सरल वाक्य लिख पाना",
+      "संस्कृत अनुवाद उपन्यास",
+      "केवल त्रिकोणमिति"
+    ],
+    "correct_option": 1,
+    "explanation_en": "NIPUN Bharat (`5 July 2021`, target by 2026-27): `Balvatika -> Grade 3`. Language लक्ष्या: **Grade 2** = `45–60 wpm` with comprehension; **Grade 3** = **`minimum 60 words per minute`** with comprehension + `9999` place value / basic 4 operations in Numeracy!",
+    "explanation_hi": "निपुण भारत लक्ष्य: कक्षा 2 तक `45–60 शब्द/मिनट` व कक्षा 3 के अंत तक अर्थपूर्ण समझ के साथ **कम से कम `60 शब्द प्रति मिनट`** पढ़ना तथा 9,999 तक संख्या ज्ञान/जोड़-घटाव-गुणा-भाग।",
+    "shortcut_en": "NIPUN Bharat (`5 July 2021`, target by 2026-27): `Balvatika -> Grade 3`. Language लक्ष्या: **Grade 2** = `45–60 wpm` with comprehension; **G",
+    "shortcut_hi": "निपुण भारत लक्ष्य: कक्षा 2 तक `45–60 शब्द/मिनट` व कक्षा 3 के अंत तक अर्थपूर्ण समझ के साथ **कम से कम `60 शब्द प्रति मिनट`** पढ़ना तथा 9,999 त",
+    "formula_text": "NIPUN Gr 3 = min 60 wpm w/ comprehension",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "English Pedagogy",
+    "topic_name": "Suggestopedia, Silent Way & Community Language Learning",
+    "difficulty": "hard",
+    "question_en": "Match three specialized humanist/alternative language teaching methods accurately to their creators and signature classroom techniques:",
+    "question_hi": "भाषा शिक्षण की तीन विशिष्ट वैकल्पिक विधियों — **साइलेंट वे (`Silent Way`)**, **सजेस्टोपीडिया (`Suggestopedia`)**, और **कम्युनिटी लैंग्वेज लर्निंग (`CLL`)** — का उनके प्रवर्तक व मुख्य तकनीक से सही मिलान चुनिए:",
+    "options_en": [
+      "Silent Way uses continuous screaming drills with baroque trumpets",
+      "**Silent Way** (`Caleb Gattegno — colour-coded Fidel charts & Cuisenaire rods; teacher mostly silent`), **Suggestopedia** (`Georgi Lozanov — relaxing baroque music, comfortable chairs, positive suggestion to remove anxiety`), **CLL** (`Charles Curran — teacher acts as empathetic counsellor translating learner-chosen utterances`)",
+      "Suggestopedia bans music and punishes comfortable posture",
+      "Gattegno invented the Grammar-Translation textbook in 1750"
+    ],
+    "options_hi": [
+      "साइलेंट वे शोर-शराबे पर आधारित",
+      "**साइलेंट वे** (`कालेब गेटेग्नो — क्यूसेनेयर रॉड्स व शिक्षक की न्यूनतम वाणी`), **सजेस्टोपीडिया** (`जॉर्जी लोज़ानोव — शांत शास्त्रीय संगीत व तनावमुक्त परिवेश`), **कम्युनिटी लैंग्वेज लर्निंग** (`चार्ल्स करन — शिक्षक परामर्शदाता की भूमिका में`)",
+      "सजेस्टोपीडिया संगीत वर्जित",
+      "गेटेग्नो ने GTM बनाया"
+    ],
+    "correct_option": 1,
+    "explanation_en": "High-yield teaching methodology summary: `Silent Way` = **Caleb Gattegno** (learner autonomy); `Suggestopedia` = **Georgi Lozanov** (desuggestion of fear); `CLL` = **Charles Curran** (whole-person counselling); `TPR` = **James Asher**.",
+    "explanation_hi": "साइलेंट वे (कालेब गेटेग्नो — रंगीन छड़ें/स्वावलंबन), सजेस्टोपीडिया (जॉर्जी लोज़ानोव — संगीत व विश्राम), कम्युनिटी लैंग्वेज लर्निंग (चार्ल्स करन — परामर्शदाता शिक्षक)।",
+    "shortcut_en": "High-yield teaching methodology summary: `Silent Way` = **Caleb Gattegno** (learner autonomy); `Suggestopedia` = **Georgi Lozanov** (desugge",
+    "shortcut_hi": "साइलेंट वे (कालेब गेटेग्नो — रंगीन छड़ें/स्वावलंबन), सजेस्टोपीडिया (जॉर्जी लोज़ानोव — संगीत व विश्राम), कम्युनिटी लैंग्वेज लर्निंग (चार्ल्स ",
+    "formula_text": "Gattegno=SilentWay | Lozanov=Suggestopedia | Curran=CLL",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  },
+  {
+    "section": "English & Hindi Language Pedagogy",
+    "subject_name": "Language Acquisition & Teaching Methods",
+    "chapter_name": "Hindi Pedagogy",
+    "topic_name": "भाषा के कार्य, स्कीमा व रचनावादी शिक्षण संश्लेषण",
+    "difficulty": "hard",
+    "question_en": "**पियाजे के स्कीमा व आत्मसात्करण (`Assimilation`)/समायोजन (`Accommodation`)**, **हेलिडे के भाषा कार्यों (`Halliday's 7 Functions`)**, तथा **रचनावादी भाषा कक्षा** का सही विश्लेषण चुनिए:",
+    "question_hi": "भाषा शिक्षण में **एम.ए.के. हेलिडे (`M.A.K. Halliday`)** के **7 भाषिक कार्यों** में से `\"Regulatory\"`, `\"Heuristic\"`, और `\"Imaginative\"` का सटीक युग्म कौन-सा है?",
+    "options_en": [
+      "Heuristic = controlling traffic fines; Regulatory = writing fairy tales exclusively",
+      "Instrumental = silent handwriting; Personal = banning emotional expression",
+      "Halliday claimed children acquire 0 language functions before age 10",
+      "**Regulatory** (`controlling behaviour — \"Don't touch that!\"`), **Heuristic** (`asking questions to explore & learn — \"Why does the sky look blue?\"`), **Imaginative** (`storytelling, pretend play & poetry`)"
+    ],
+    "options_hi": [
+      "ह्यूरिस्टिक = यातायात नियम",
+      "पर्सनल = भावना निषेध",
+      "10 वर्ष तक शून्य कार्य",
+      "**नियामक (`Regulatory` — दूसरों के व्यवहार को नियंत्रित करना)**, **अन्वेषणकारी (`Heuristic` — प्रश्न पूछकर जगत की खोज करना)**, **कल्पनात्मक (`Imaginative` — कहानियाँ व काल्पनिक संसार रचना)**"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Halliday's 7 Language Functions (`remember acronym II-R-P-H-I-I`): **I**nstrumental (needs: \"Want juice\"), **R**egulatory (control others), **I**nteractional (social bonding), **P**ersonal (feelings/identity), **H**euristic (\"Why?\" curiosity), **I**maginative (stories/play), **I**nformative/Representational (conveying facts).",
+    "explanation_hi": "हेलिडे के 7 कार्य: उपकरणात्मक (आवश्यकता पूर्ति), नियामक (नियंत्रण), अंतःक्रियात्मक (संबंध), वैयक्तिक (स्व-भावना), अन्वेषणकारी (`क्यों/कैसे` प्रश्न), कल्पनात्मक (कहानी-सृजन), व सूचनात्मक।",
+    "shortcut_en": "Halliday's 7 Language Functions (`remember acronym II-R-P-H-I-I`): **I**nstrumental (needs: \"Want juice\"), **R**egulatory (control others), ",
+    "shortcut_hi": "हेलिडे के 7 कार्य: उपकरणात्मक (आवश्यकता पूर्ति), नियामक (नियंत्रण), अंतःक्रियात्मक (संबंध), वैयक्तिक (स्व-भावना), अन्वेषणकारी (`क्यों/कैसे` ",
+    "formula_text": "Halliday: Regulatory=Control | Heuristic=Ask Why | Imaginative=Create",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "ctet",
+      "up-tgt-pgt"
+    ]
+  }
+]

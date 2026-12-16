@@ -238,3 +238,17 @@
   - Covered UPSC CSE Prelims, UPPSC PCS, UPPSC RO/ARO & UPSSSC Lekhpal/PET: Indian Polity & Constitution, Modern History & Freedom Struggle, Physical/Indian Geography & Ecology, Economy/Budget & Schemes, Ancient/Medieval/Art & Culture, Space/Biotech/Defence/AI, UPPSC RO/ARO Hindi Vocabulary & Usage, UPSSSC Lekhpal UP GK/Rural Dev/IT, UPSC CSAT Comprehension/Quant/Logic, and National Policies & Governance.
   - Added `+1,950` `#17 question_exam_map` rows (`35,493` total) and ran `build-tests-from-bank.mjs` (`upsc-cse-prelims`, `uppsc-pcs`, `uppsc-ro-aro`, `upsssc-lekhpal`). Verified `TS_FILES_FOUND=0` and `npx eslint src` clean. Live `mock_tests`: `985`.
 
+| 2026-12-16T05:10:28.360Z | `content/batches/batch-149.json` | `published` | 50 | 50 | 0 | 0 | 50 | 100 links (`ctet`, `up-tgt-pgt`) |
+| 2026-12-16T05:10:37.783Z | `content/batches/batch-150.json` | `published` | 50 | 50 | 0 | 0 | 50 | 100 links (`ctet`, `up-tgt-pgt`) |
+| 2026-12-16T05:10:47.307Z | `content/batches/batch-151.json` | `published` | 50 | 50 | 0 | 0 | 50 | 50 links (`ctet`) |
+| 2026-12-16T05:10:58.989Z | `content/batches/batch-152.json` | `published` | 50 | 50 | 0 | 0 | 50 | 100 links (`ctet`, `up-tgt-pgt`) |
+| 2026-12-16T05:11:10.452Z | `content/batches/batch-153.json` | `published` | 50 | 50 | 0 | 0 | 50 | 50 links (`up-tgt-pgt`) |
+| 2026-12-16T05:11:21.041Z | `content/batches/batch-154.json` | `published` | 50 | 50 | 0 | 0 | 50 | 100 links (`ctet`, `up-tgt-pgt`) |
+| 2026-12-16T05:11:33.385Z | `content/batches/batch-155.json` | `published` | 50 | 50 | 0 | 0 | 50 | 50 links (`upsc-cds`) |
+| 2026-12-16T05:11:44.646Z | `content/batches/batch-156.json` | `published` | 50 | 50 | 0 | 0 | 50 | 100 links (`ssc-cgl`, `upsc-cds`) |
+| 2026-12-16T05:12:06.196Z | `content/batches/batch-157.json` | `published` | 50 | 50 | 0 | 0 | 50 | 100 links (`ssc-cgl`, `upsc-cds`) |
+| 2026-12-16T05:12:18.321Z | `content/batches/batch-158.json` | `published` | 50 | 50 | 0 | 0 | 50 | 50 links (`upsc-cds`) |
+
+- **Milestone 2F Checkpoint 6 (`batch-149.json` through `batch-158.json`, +500 new questions → 8,392 live total)**:
+  - Covered CTET 2026 (CDP & Inclusive Education, Mathematics & Science Pedagogy, Social Studies/EVS & Hindi/English Language Pedagogy), UP TGT/PGT 2026 (General Studies, Teaching Aptitude, Hindi Literature/Grammar, Science & Mathematics), and UPSC CDS 2026 (Elementary Mathematics, English Grammar/Vocabulary, Defence Static GK & Science).
+  - `#17 question_exam_map`: `+800` links (`36,293` total mappings); `build-tests-from-bank.mjs` assembled sectionals across `up-tgt-pgt`, `ctet`, `upsc-cds` (`1,008` total `mock_tests`). Verified `TS_FILES_FOUND=0` and `npx eslint src` clean.

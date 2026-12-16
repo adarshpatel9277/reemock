@@ -1,0 +1,1602 @@
+[
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Number System",
+    "topic_name": "Unit Digit of Large Power Cyclicity 7^2025",
+    "difficulty": "easy",
+    "question_en": "What is the **unit digit** of **`(347)²⁰²⁵`**?",
+    "question_hi": "**`(347)²⁰²⁵`** के प्रसार में **इकाई का अंक (`Unit Digit`)** क्या होगा?",
+    "options_en": [
+      "9",
+      "3",
+      "7",
+      "1"
+    ],
+    "options_hi": [
+      "9",
+      "3",
+      "7",
+      "1"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Unit digit depends only on `7²⁰²⁵`. Cyclicity of `7` is `4` (`7, 9, 3, 1`). `2025 mod 4 = 1`, so unit digit matches `7¹ = 7`.",
+    "explanation_hi": "`7` की चक्रीयता `4` (`7, 9, 3, 1`) है। `2025 ÷ 4` करने पर शेष `1` बचता है, अतः इकाई अंक `7¹ = 7` होगा।",
+    "shortcut_en": "Unit digit depends only on `7²⁰²⁵`. Cyclicity of `7` is `4` (`7, 9, 3, 1`). `2025 mod 4 = 1`, so unit digit matches `7¹ = 7`.",
+    "shortcut_hi": "`7` की चक्रीयता `4` (`7, 9, 3, 1`) है। `2025 ÷ 4` करने पर शेष `1` बचता है, अतः इकाई अंक `7¹ = 7` होगा।",
+    "formula_text": "2025 mod 4 = 1 -> 7^1 = 7",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Number System",
+    "topic_name": "Trailing Zeros in 125 Factorial CDS Easy",
+    "difficulty": "easy",
+    "question_en": "Find the exact number of **trailing zeros** at the end of **`125!`** (`1 × 2 × 3 × ... × 125`):",
+    "question_hi": "**`125!`** (`1 × 2 × 3 × ... × 125`) के मान के अंत में **कुल कितने शून्य (`Trailing Zeros`)** होंगे?",
+    "options_en": [
+      "31",
+      "25",
+      "30",
+      "32"
+    ],
+    "options_hi": [
+      "31",
+      "25",
+      "30",
+      "32"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Legendre's formula for power of `5` in `125!`: `⌊125/5⌋ + ⌊125/25⌋ + ⌊125/125⌋ = 25 + 5 + 1 = 31` trailing zeros.",
+    "explanation_hi": "`125!` में शून्यों की संख्या (`5` की उच्चतम घात) = `⌊125/5⌋ + ⌊125/25⌋ + ⌊125/125⌋ = 25 + 5 + 1 = 31`।",
+    "shortcut_en": "Legendre's formula for power of `5` in `125!`: `⌊125/5⌋ + ⌊125/25⌋ + ⌊125/125⌋ = 25 + 5 + 1 = 31` trailing zeros.",
+    "shortcut_hi": "`125!` में शून्यों की संख्या (`5` की उच्चतम घात) = `⌊125/5⌋ + ⌊125/25⌋ + ⌊125/125⌋ = 25 + 5 + 1 = 31`।",
+    "formula_text": "25 + 5 + 1 = 31",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Algebra",
+    "topic_name": "Sum and Product of Roots Quadratic Equations",
+    "difficulty": "easy",
+    "question_en": "If `α` and `β` are the roots of **`2x² - 11x + 12 = 0`**, find the exact value of **`α² + β²`**:",
+    "question_hi": "यदि द्विघात समीकरण **`2x² - 11x + 12 = 0`** के मूल `α` व `β` हों, तो **`α² + β²`** का मान ज्ञात कीजिए:",
+    "options_en": [
+      "24.25",
+      "12.25",
+      "30.25",
+      "18.25"
+    ],
+    "options_hi": [
+      "24.25",
+      "12.25",
+      "30.25",
+      "18.25"
+    ],
+    "correct_option": 3,
+    "explanation_en": "`α + β = 11/2 = 5.5` and `αβ = 12/2 = 6`. Thus `α² + β² = (α + β)² - 2αβ = 30.25 - 12 = 18.25`.",
+    "explanation_hi": "`α + β = 5.5` और `αβ = 6`। अतः `α² + β² = (5.5)² - 2(6) = 30.25 - 12 = 18.25`।",
+    "shortcut_en": "`α + β = 11/2 = 5.5` and `αβ = 12/2 = 6`. Thus `α² + β² = (α + β)² - 2αβ = 30.25 - 12 = 18.25`.",
+    "shortcut_hi": "`α + β = 5.5` और `αβ = 6`। अतः `α² + β² = (5.5)² - 2(6) = 30.25 - 12 = 18.25`।",
+    "formula_text": "α²+β² = (α+β)² - 2αβ",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Logarithms",
+    "topic_name": "Logarithmic Equation Solving Base 10 CDS",
+    "difficulty": "easy",
+    "question_en": "If **`log₁₀(5x + 1) + log₁₀(2) = 2`**, what is the value of **`x`**?",
+    "question_hi": "यदि **`log₁₀(5x + 1) + log₁₀(2) = 2`** हो, तो **`x`** का मान क्या होगा?",
+    "options_en": [
+      "10",
+      "9.6",
+      "9.8",
+      "19.8"
+    ],
+    "options_hi": [
+      "10",
+      "9.6",
+      "9.8",
+      "19.8"
+    ],
+    "correct_option": 2,
+    "explanation_en": "`log₁₀(2(5x + 1)) = 2` => `2(5x + 1) = 10² = 100` => `5x + 1 = 50` => `5x = 49` => **`x = 9.8`**.",
+    "explanation_hi": "`log₁₀[2(5x+1)] = 2 => 2(5x+1) = 100 => 5x+1 = 50 => x = 49/5 = 9.8`।",
+    "shortcut_en": "`log₁₀(2(5x + 1)) = 2` => `2(5x + 1) = 10² = 100` => `5x + 1 = 50` => `5x = 49` => **`x = 9.8`**.",
+    "shortcut_hi": "`log₁₀[2(5x+1)] = 2 => 2(5x+1) = 100 => 5x+1 = 50 => x = 49/5 = 9.8`।",
+    "formula_text": "log(a)+log(b)=log(ab)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Number System",
+    "topic_name": "HCF and LCM of Two Numbers Product Property",
+    "difficulty": "easy",
+    "question_en": "The **HCF** and **LCM** of two positive integers are **`18`** and **`378`** respectively. If one number is **`54`**, find the **other number**:",
+    "question_hi": "दो धनात्मक पूर्णांकों का **म.स. (`HCF`) `18`** तथा **ल.स. (`LCM`) `378`** है। यदि एक संख्या **`54`** हो, तो **दूसरी संख्या** क्या होगी?",
+    "options_en": [
+      "126",
+      "108",
+      "144",
+      "162"
+    ],
+    "options_hi": [
+      "126",
+      "108",
+      "144",
+      "162"
+    ],
+    "correct_option": 0,
+    "explanation_en": "`First × Second = HCF × LCM` => `Second = (18 × 378) / 54 = 378 / 3 = 126`.",
+    "explanation_hi": "दूसरी संख्या = `(18 × 378) / 54 = 126`।",
+    "shortcut_en": "`First × Second = HCF × LCM` => `Second = (18 × 378) / 54 = 378 / 3 = 126`.",
+    "shortcut_hi": "दूसरी संख्या = `(18 × 378) / 54 = 126`।",
+    "formula_text": "a × b = HCF × LCM",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Algebra",
+    "topic_name": "Remainder Theorem Cubic Polynomial Division",
+    "difficulty": "easy",
+    "question_en": "Using the **Remainder Theorem**, find the remainder when **`P(x) = 3x³ - 4x² + 5x - 7`** is divided by **`(x - 2)`**:",
+    "question_hi": "**शेषफल प्रमेय** का उपयोग करते हुए बताइए कि **`P(x) = 3x³ - 4x² + 5x - 7`** को **`(x - 2)`** से भाग देने पर क्या शेषफल प्राप्त होगा?",
+    "options_en": [
+      "9",
+      "13",
+      "17",
+      "11"
+    ],
+    "options_hi": [
+      "9",
+      "13",
+      "17",
+      "11"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Substitute `x = 2`: `P(2) = 3(8) - 4(4) + 5(2) - 7 = 24 - 16 + 10 - 7 = 11`.",
+    "explanation_hi": "`x = 2` रखने पर `P(2) = 24 - 16 + 10 - 7 = 11`।",
+    "shortcut_en": "Substitute `x = 2`: `P(2) = 3(8) - 4(4) + 5(2) - 7 = 24 - 16 + 10 - 7 = 11`.",
+    "shortcut_hi": "`x = 2` रखने पर `P(2) = 24 - 16 + 10 - 7 = 11`।",
+    "formula_text": "Remainder = P(2)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Algebra",
+    "topic_name": "Linear System No Solution Parallel Lines Condition",
+    "difficulty": "easy",
+    "question_en": "For what value of **`k`** does the pair of linear equations **`4x + 6y = 11`** and **`2x + ky = 7`** have **NO solution**?",
+    "question_hi": "**`k`** के किस मान के लिए रैखिक समीकरण युग्म **`4x + 6y = 11`** व **`2x + ky = 7`** का **कोई हल नहीं (`No Solution`)** होगा?",
+    "options_en": [
+      "2",
+      "3",
+      "6",
+      "-3"
+    ],
+    "options_hi": [
+      "2",
+      "3",
+      "6",
+      "-3"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Parallel inconsistent lines require `a₁/a₂ = b₁/b₂ ≠ c₁/c₂` => `4/2 = 6/k` => `k = 3`, and `4/2 ≠ 11/7` holds.",
+    "explanation_hi": "कोई हल न होने की शर्त: `4/2 = 6/k ≠ 11/7` => `k = 3`।",
+    "shortcut_en": "Parallel inconsistent lines require `a₁/a₂ = b₁/b₂ ≠ c₁/c₂` => `4/2 = 6/k` => `k = 3`, and `4/2 ≠ 11/7` holds.",
+    "shortcut_hi": "कोई हल न होने की शर्त: `4/2 = 6/k ≠ 11/7` => `k = 3`।",
+    "formula_text": "a1/a2 = b1/b2 ≠ c1/c2",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Number System",
+    "topic_name": "Number of Factors & Sum of Divisors of 360",
+    "difficulty": "easy",
+    "question_en": "Find the **total number of positive factors (divisors)** of **`360`**:",
+    "question_hi": "**`360`** के **कुल धनात्मक गुणनखंडों (`Factors`) की संख्या** कितनी है?",
+    "options_en": [
+      "18",
+      "20",
+      "24",
+      "30"
+    ],
+    "options_hi": [
+      "18",
+      "20",
+      "24",
+      "30"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Prime factorization: `360 = 2³ × 3² × 5¹`. Total positive divisors = `(3 + 1)(2 + 1)(1 + 1) = 4 × 3 × 2 = 24`.",
+    "explanation_hi": "`360 = 2³ × 3² × 5¹`। कुल गुणनखंड = `(3+1)(2+1)(1+1) = 24`।",
+    "shortcut_en": "Prime factorization: `360 = 2³ × 3² × 5¹`. Total positive divisors = `(3 + 1)(2 + 1)(1 + 1) = 4 × 3 × 2 = 24`.",
+    "shortcut_hi": "`360 = 2³ × 3² × 5¹`। कुल गुणनखंड = `(3+1)(2+1)(1+1) = 24`।",
+    "formula_text": "360 = 2^3 × 3^2 × 5^1 -> 4×3×2 = 24",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Algebra",
+    "topic_name": "Symmetric Expression x + 1/x to x^3 + 1/x^3",
+    "difficulty": "easy",
+    "question_en": "If **`x + (1/x) = 5`**, calculate the exact value of **`x³ + (1/x³)`**:",
+    "question_hi": "यदि **`x + (1/x) = 5`** हो, तो **`x³ + (1/x³)`** का मान ज्ञात कीजिए:",
+    "options_en": [
+      "110",
+      "125",
+      "140",
+      "100"
+    ],
+    "options_hi": [
+      "110",
+      "125",
+      "140",
+      "100"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Using `a³ + 1/a³ = (a + 1/a)³ - 3(a + 1/a)`: `5³ - 3(5) = 125 - 15 = 110`.",
+    "explanation_hi": "`x³ + 1/x³ = 5³ - 3(5) = 125 - 15 = 110`।",
+    "shortcut_en": "Using `a³ + 1/a³ = (a + 1/a)³ - 3(a + 1/a)`: `5³ - 3(5) = 125 - 15 = 110`.",
+    "shortcut_hi": "`x³ + 1/x³ = 5³ - 3(5) = 125 - 15 = 110`।",
+    "formula_text": "k³ - 3k",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Set Theory",
+    "topic_name": "Set Cardinality Venn Union Intersection CDS",
+    "difficulty": "easy",
+    "question_en": "In a survey of **`120`** cadets, **`72`** play Football, **`58`** play Hockey, and **`10`** play neither game. How many cadets play **BOTH Football and Hockey**?",
+    "question_hi": "**`120`** कैडेटों में से **`72`** फुटबॉल, **`58`** हॉकी खेलते हैं तथा **`10`** दोनों में से कोई खेल नहीं खेलते। **दोनों खेल खेलने वाले कैडेटों** की संख्या क्या है?",
+    "options_en": [
+      "10",
+      "30",
+      "40",
+      "20"
+    ],
+    "options_hi": [
+      "10",
+      "30",
+      "40",
+      "20"
+    ],
+    "correct_option": 3,
+    "explanation_en": "`n(F ∪ H) = 120 - 10 = 110`. Therefore `n(F ∩ H) = 72 + 58 - 110 = 20`.",
+    "explanation_hi": "कम से कम एक खेल खेलने वाले = `120 - 10 = 110`। दोनों खेल खेलने वाले = `72 + 58 - 110 = 20`।",
+    "shortcut_en": "`n(F ∪ H) = 120 - 10 = 110`. Therefore `n(F ∩ H) = 72 + 58 - 110 = 20`.",
+    "shortcut_hi": "कम से कम एक खेल खेलने वाले = `120 - 10 = 110`। दोनों खेल खेलने वाले = `72 + 58 - 110 = 20`।",
+    "formula_text": "n(A∩B) = n(A)+n(B)-n(A∪B)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Surds & Indices",
+    "topic_name": "Simplifying Nested Square Root Infinity Radical",
+    "difficulty": "easy",
+    "question_en": "Find the positive value of the infinite continued radical **`√(42 + √(42 + √(42 + ... ∞)))`**:",
+    "question_hi": "अनंत श्रेणी **`√(42 + √(42 + √(42 + ... ∞)))`** का धनात्मक मान ज्ञात कीजिए:",
+    "options_en": [
+      "7",
+      "6",
+      "8",
+      "21"
+    ],
+    "options_hi": [
+      "7",
+      "6",
+      "8",
+      "21"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Since `42 = 6 × 7` (consecutive integers) with `+` sign, the positive root of `x² - x - 42 = 0` is the **larger factor `7`**. (For `-` sign, it would be `6`!).",
+    "explanation_hi": "`42 = 6 × 7` (क्रमागत गुणनखंड) व `+` चिह्न होने से उत्तर बड़ा गुणनखंड **`7`** होगा (`x² - x - 42 = 0`)।",
+    "shortcut_en": "Since `42 = 6 × 7` (consecutive integers) with `+` sign, the positive root of `x² - x - 42 = 0` is the **larger factor `7`**. (For `-` sign,",
+    "shortcut_hi": "`42 = 6 × 7` (क्रमागत गुणनखंड) व `+` चिह्न होने से उत्तर बड़ा गुणनखंड **`7`** होगा (`x² - x - 42 = 0`)।",
+    "formula_text": "n(n+1) with + -> n+1",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Ratio & Proportion",
+    "topic_name": "Mean & Third Proportional CDS Basic",
+    "difficulty": "easy",
+    "question_en": "Find the sum of the **Mean Proportional between `9` and `25`** and the **Third Proportional to `4` and `12`**:",
+    "question_hi": "**`9` व `25` के मध्यानुपाती (`Mean Proportional`)** और **`4` व `12` के तृतीयानुपाती (`Third Proportional`)** का योग कितना होगा?",
+    "options_en": [
+      "45",
+      "51",
+      "54",
+      "48"
+    ],
+    "options_hi": [
+      "45",
+      "51",
+      "54",
+      "48"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Mean Proportional `= √(9 × 25) = 15`; Third Proportional `= 12² / 4 = 36`. Sum `= 15 + 36 = 51`.",
+    "explanation_hi": "मध्यानुपाती = `√(9×25) = 15`; तृतीयानुपाती = `12²/4 = 36`; योग = `15 + 36 = 51`।",
+    "shortcut_en": "Mean Proportional `= √(9 × 25) = 15`; Third Proportional `= 12² / 4 = 36`. Sum `= 15 + 36 = 51`.",
+    "shortcut_hi": "मध्यानुपाती = `√(9×25) = 15`; तृतीयानुपाती = `12²/4 = 36`; योग = `15 + 36 = 51`।",
+    "formula_text": "√(ab) + b²/a",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Progressions",
+    "topic_name": "Arithmetic Progression Sum of First 20 Odd Terms",
+    "difficulty": "easy",
+    "question_en": "In an Arithmetic Progression (`AP`), the `5th` term is **`17`** and the `12th` term is **`45`**. Find the **`20th` term**:",
+    "question_hi": "एक समांतर श्रेणी (`AP`) का `5वाँ` पद **`17`** और `12वाँ` पद **`45`** है। श्रेणी का **`20वाँ` पद** क्या होगा?",
+    "options_en": [
+      "73",
+      "81",
+      "77",
+      "69"
+    ],
+    "options_hi": [
+      "73",
+      "81",
+      "77",
+      "69"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Common difference `d = (45 - 17)/(12 - 5) = 28/7 = 4`. First term `a = 17 - 4(4) = 1`. Thus `a₂₀ = 1 + 19(4) = 77`.",
+    "explanation_hi": "`d = (45-17)/7 = 4`, `a = 17 - 16 = 1`। अतः `a₂₀ = 1 + 19 × 4 = 77`।",
+    "shortcut_en": "Common difference `d = (45 - 17)/(12 - 5) = 28/7 = 4`. First term `a = 17 - 4(4) = 1`. Thus `a₂₀ = 1 + 19(4) = 77`.",
+    "shortcut_hi": "`d = (45-17)/7 = 4`, `a = 17 - 16 = 1`। अतः `a₂₀ = 1 + 19 × 4 = 77`।",
+    "formula_text": "d=(T12-T5)/7 -> T20=T12+8d",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Number System",
+    "topic_name": "Rationalization Difference of Square Roots",
+    "difficulty": "easy",
+    "question_en": "Evaluate **`1/(√9 - √8) - 1/(√8 - √7) + 1/(√7 - √6) - 1/(√6 - √5) + 1/(√5 - √4)`**:",
+    "question_hi": "**`1/(√9 - √8) - 1/(√8 - √7) + 1/(√7 - √6) - 1/(√6 - √5) + 1/(√5 - √4)`** का मान ज्ञात कीजिए:",
+    "options_en": [
+      "1",
+      "3",
+      "7",
+      "5"
+    ],
+    "options_hi": [
+      "1",
+      "3",
+      "7",
+      "5"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Rationalizing each term: `(√9+√8) - (√8+√7) + (√7+√6) - (√6+√5) + (√5+√4) = √9 + √4 = 3 + 2 = 5`.",
+    "explanation_hi": "परिमेयीकरण करने पर मध्य के सभी पद कट जाते हैं और `√9 + √4 = 3 + 2 = 5` शेष बचता है।",
+    "shortcut_en": "Rationalizing each term: `(√9+√8) - (√8+√7) + (√7+√6) - (√6+√5) + (√5+√4) = √9 + √4 = 3 + 2 = 5`.",
+    "shortcut_hi": "परिमेयीकरण करने पर मध्य के सभी पद कट जाते हैं और `√9 + √4 = 3 + 2 = 5` शेष बचता है।",
+    "formula_text": "Telescoping rationalized surds = 3 + 2",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Time & Work",
+    "topic_name": "Pipes Cistern Leak Emptying Time CDS Easy",
+    "difficulty": "easy",
+    "question_en": "A pipe can fill an empty tank in **`12 hours`**, while an outlet leak empties the full tank in **`36 hours`**. If BOTH are opened simultaneously, in how many hours will the tank fill completely?",
+    "question_hi": "एक पाइप किसी खाली टंकी को **`12 घंटे`** में भर सकता है, जबकि एक रिसाव भरी टंकी को **`36 घंटे`** में खाली कर सकता है। यदि दोनों एक साथ खोल दिए जाएँ, तो टंकी कितने घंटे में भर जाएगी?",
+    "options_en": [
+      "16 hours",
+      "18 hours",
+      "24 hours",
+      "9 hours"
+    ],
+    "options_hi": [
+      "16 घंटे",
+      "18 घंटे",
+      "24 घंटे",
+      "9 घंटे"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Net rate `= 1/12 - 1/36 = 2/36 = 1/18` tank per hour -> **`18 hours`**. (`Shortcut: ab/(b-a) = 432/24 = 18`).",
+    "explanation_hi": "शुद्ध दर `= 1/12 - 1/36 = 2/36 = 1/18` प्रति घंटा => **`18 घंटे`**।",
+    "shortcut_en": "Net rate `= 1/12 - 1/36 = 2/36 = 1/18` tank per hour -> **`18 hours`**. (`Shortcut: ab/(b-a) = 432/24 = 18`).",
+    "shortcut_hi": "शुद्ध दर `= 1/12 - 1/36 = 2/36 = 1/18` प्रति घंटा => **`18 घंटे`**।",
+    "formula_text": "ab / (b - a)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Number System",
+    "topic_name": "Euler Totient Remainder Fermat Theorem 3^98 mod 7",
+    "difficulty": "moderate",
+    "question_en": "Find the **remainder** when **`3⁹⁸`** is divided by **`7`**:",
+    "question_hi": "**`3⁹⁸`** को **`7`** से विभाजित करने पर **शेषफल** क्या प्राप्त होगा?",
+    "options_en": [
+      "2",
+      "1",
+      "3",
+      "5"
+    ],
+    "options_hi": [
+      "2",
+      "1",
+      "3",
+      "5"
+    ],
+    "correct_option": 0,
+    "explanation_en": "By Fermat's Little Theorem, `3⁶ ≡ 1 (mod 7)`. Since `98 = 6 × 16 + 2`, `3⁹⁸ ≡ 3² = 9 ≡ 2 (mod 7)`.",
+    "explanation_hi": "फर्मेट प्रमेय से `3⁶ ≡ 1 (mod 7)`। `98 = 6 × 16 + 2`, अतः `3⁹⁸ ≡ 3² = 9 ≡ 2 (mod 7)`।",
+    "shortcut_en": "By Fermat's Little Theorem, `3⁶ ≡ 1 (mod 7)`. Since `98 = 6 × 16 + 2`, `3⁹⁸ ≡ 3² = 9 ≡ 2 (mod 7)`.",
+    "shortcut_hi": "फर्मेट प्रमेय से `3⁶ ≡ 1 (mod 7)`। `98 = 6 × 16 + 2`, अतः `3⁹⁸ ≡ 3² = 9 ≡ 2 (mod 7)`।",
+    "formula_text": "Fermat: 3^6 ≡ 1 mod 7",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Number System",
+    "topic_name": "LCM HCF Bells Tolling & Divisibility Remainders",
+    "difficulty": "moderate",
+    "question_en": "Find the **largest 4-digit number** which when divided by **`12, 15, 18, and 27`** leaves a remainder of **`5`** in each case:",
+    "question_hi": "**`4` अंकों की वह सबसे बड़ी संख्या** ज्ञात कीजिए जिसे **`12, 15, 18 व 27`** से भाग देने पर प्रत्येक स्थिति में **`5`** शेष बचे:",
+    "options_en": [
+      "9720",
+      "9185",
+      "9725",
+      "9995"
+    ],
+    "options_hi": [
+      "9720",
+      "9185",
+      "9725",
+      "9995"
+    ],
+    "correct_option": 2,
+    "explanation_en": "`LCM(12, 15, 18, 27) = 540`. Largest 4-digit multiple of `540`: `⌊9999/540⌋ × 540 = 18 × 540 = 9,720`. Add remainder `5`: **`9,725`**. (`Check: 9725 <= 9999`).",
+    "explanation_hi": "`LCM(12,15,18,27) = 540`। `9999 ÷ 540` करने पर सबसे बड़ा 4-अंकीय गुणज `9720` मिलता है; `9720 + 5 = 9,725`।",
+    "shortcut_en": "`LCM(12, 15, 18, 27) = 540`. Largest 4-digit multiple of `540`: `⌊9999/540⌋ × 540 = 18 × 540 = 9,720`. Add remainder `5`: **`9,725`**. (`Che",
+    "shortcut_hi": "`LCM(12,15,18,27) = 540`। `9999 ÷ 540` करने पर सबसे बड़ा 4-अंकीय गुणज `9720` मिलता है; `9720 + 5 = 9,725`।",
+    "formula_text": "Multiple of LCM + 5",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Algebra",
+    "topic_name": "Conditional Identity a+b+c = 0 Polynomial Simplification",
+    "difficulty": "moderate",
+    "question_en": "If **`a + b + c = 0`** (`a, b, c ≠ 0`), compute the numerical value of **`(a²/bc) + (b²/ca) + (c²/ab)`**:",
+    "question_hi": "यदि **`a + b + c = 0`** (`a, b, c ≠ 0`) हो, तो **`(a²/bc) + (b²/ca) + (c²/ab)`** का आंकिक मान ज्ञात कीजिए:",
+    "options_en": [
+      "0",
+      "1",
+      "-3",
+      "3"
+    ],
+    "options_hi": [
+      "0",
+      "1",
+      "-3",
+      "3"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Common denominator `abc` yields `(a³ + b³ + c³) / (abc)`. When `a + b + c = 0`, `a³ + b³ + c³ = 3abc`, so `3abc / abc = 3`.",
+    "explanation_hi": "ल.स. `abc` लेने पर `(a³+b³+c³)/abc` बनता है। जब `a+b+c = 0`, तो `a³+b³+c³ = 3abc`, अतः मान **`3`** होगा।",
+    "shortcut_en": "Common denominator `abc` yields `(a³ + b³ + c³) / (abc)`. When `a + b + c = 0`, `a³ + b³ + c³ = 3abc`, so `3abc / abc = 3`.",
+    "shortcut_hi": "ल.स. `abc` लेने पर `(a³+b³+c³)/abc` बनता है। जब `a+b+c = 0`, तो `a³+b³+c³ = 3abc`, अतः मान **`3`** होगा।",
+    "formula_text": "a+b+c=0 => a³+b³+c³ = 3abc",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Quadratic Equations",
+    "topic_name": "Nature of Roots Real Equal Distinct Discriminant Parameter k",
+    "difficulty": "moderate",
+    "question_en": "For what positive value of **`k`** does the quadratic equation **`(k + 4)x² + (k + 1)x + 1 = 0`** have **real and equal roots**?",
+    "question_hi": "**`k`** के किस धनात्मक मान के लिए द्विघात समीकरण **`(k + 4)x² + (k + 1)x + 1 = 0`** के **मूल वास्तविक व समान (`Real & Equal`)** होंगे?",
+    "options_en": [
+      "3",
+      "5",
+      "4",
+      "8"
+    ],
+    "options_hi": [
+      "3",
+      "5",
+      "4",
+      "8"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Discriminant `D = b² - 4ac = 0`: `(k + 1)² - 4(k + 4)(1) = 0` => `k² + 2k + 1 - 4k - 16 = 0` => `k² - 2k - 15 = 0` => `(k - 5)(k + 3) = 0`. Positive value **`k = 5`** (`other root -3 is negative`).",
+    "explanation_hi": "`D = (k+1)² - 4(k+4) = k² - 2k - 15 = 0` => `(k-5)(k+3) = 0`। धनात्मक मान **`k = 5`**।",
+    "shortcut_en": "Discriminant `D = b² - 4ac = 0`: `(k + 1)² - 4(k + 4)(1) = 0` => `k² + 2k + 1 - 4k - 16 = 0` => `k² - 2k - 15 = 0` => `(k - 5)(k + 3) = 0`. ",
+    "shortcut_hi": "`D = (k+1)² - 4(k+4) = k² - 2k - 15 = 0` => `(k-5)(k+3) = 0`। धनात्मक मान **`k = 5`**।",
+    "formula_text": "b² - 4ac = 0 -> (k-5)(k+3)=0",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Logarithms",
+    "topic_name": "Change of Base Product Chain Rule CDS",
+    "difficulty": "moderate",
+    "question_en": "Evaluate **`log₃(4) × log₄(5) × log₅(6) × log₆(7) × log₇(8) × log₈(9)`**:",
+    "question_hi": "**`log₃(4) × log₄(5) × log₅(6) × log₆(7) × log₇(8) × log₈(9)`** का सटीक मान ज्ञात कीजिए:",
+    "options_en": [
+      "2",
+      "3",
+      "1",
+      "9"
+    ],
+    "options_hi": [
+      "2",
+      "3",
+      "1",
+      "9"
+    ],
+    "correct_option": 0,
+    "explanation_en": "By Change of Base (`log_a(b) = ln b / ln a`), intermediate factors cancel telescopically leaving `ln(9)/ln(3) = log₃(9) = log₃(3²) = 2`.",
+    "explanation_hi": "आधार परिवर्तन नियम से मध्य सभी पद कट जाते हैं व `log₃(9) = 2` शेष बचता है।",
+    "shortcut_en": "By Change of Base (`log_a(b) = ln b / ln a`), intermediate factors cancel telescopically leaving `ln(9)/ln(3) = log₃(9) = log₃(3²) = 2`.",
+    "shortcut_hi": "आधार परिवर्तन नियम से मध्य सभी पद कट जाते हैं व `log₃(9) = 2` शेष बचता है।",
+    "formula_text": "Telescoping log_a(b) × log_b(c) = log_a(c)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Number System",
+    "topic_name": "Repeating Decimal Conversion 0.236 bar to Fraction",
+    "difficulty": "moderate",
+    "question_en": "Express the mixed recurring decimal **`0.2363636...`** (`0.2` followed by `36` repeating) as a **simplest fraction `p/q`**:",
+    "question_hi": "आवर्ती दशमलव **`0.2363636...`** (`0.2` के बाद `36` पर बार) को **सरलतम भिन्न `p/q`** के रूप में व्यक्त कीजिए:",
+    "options_en": [
+      "26/99",
+      "236/999",
+      "7/30",
+      "13/55"
+    ],
+    "options_hi": [
+      "26/99",
+      "236/999",
+      "7/30",
+      "13/55"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Formula: `(236 - 2) / 990 = 234 / 990`. Divide numerator & denominator by `18`: **`13 / 55`**. (`Verify: 13/55 = 0.2363636...`).",
+    "explanation_hi": "सूत्र: `(236 - 2) / 990 = 234 / 990`। `18` से सरल करने पर **`13/55`** प्राप्त होता है।",
+    "shortcut_en": "Formula: `(236 - 2) / 990 = 234 / 990`. Divide numerator & denominator by `18`: **`13 / 55`**. (`Verify: 13/55 = 0.2363636...`).",
+    "shortcut_hi": "सूत्र: `(236 - 2) / 990 = 234 / 990`। `18` से सरल करने पर **`13/55`** प्राप्त होता है।",
+    "formula_text": "(236 - 2) / 990 = 13/55",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Algebra",
+    "topic_name": "Divisibility of Polynomial a^n + b^n & 7^19 + 2 Mod 6",
+    "difficulty": "moderate",
+    "question_en": "If **`n`** is ANY positive odd integer, **`(7ⁿ + 5ⁿ)`** is ALWAYS divisible by which number below, AND what is the remainder when **`(19²³ + 23²³)`** is divided by **`21`**?",
+    "question_hi": "यदि **`n`** कोई विषम धनात्मक पूर्णांक हो तो **`(7ⁿ + 5ⁿ)`** सदैव `12` से विभाज्य है; इसी सिद्धांत से **`(19²³ + 23²³)`** को **`21`** से भाग देने पर क्या शेषफल प्राप्त होगा?",
+    "options_en": [
+      "1",
+      "0",
+      "4",
+      "19"
+    ],
+    "options_hi": [
+      "1",
+      "0",
+      "4",
+      "19"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Since power `23` is **ODD**, `aⁿ + bⁿ` is divisible by **`a + b = 19 + 23 = 42`**, and since `21` divides `42`, the remainder is **`0`**. (`Also check mod 21: (-2)²³ + 2²³ = 0`).",
+    "explanation_hi": "चूँकि घात `23` विषम है, `(19²³ + 23²³)` सदैव `(19 + 23) = 42` से विभाज्य है, और `42` संख्या `21` का गुणज है, अतः शेषफल **`0`**।",
+    "shortcut_en": "Since power `23` is **ODD**, `aⁿ + bⁿ` is divisible by **`a + b = 19 + 23 = 42`**, and since `21` divides `42`, the remainder is **`0`**. (`",
+    "shortcut_hi": "चूँकि घात `23` विषम है, `(19²³ + 23²³)` सदैव `(19 + 23) = 42` से विभाज्य है, और `42` संख्या `21` का गुणज है, अतः शेषफल **`0`**।",
+    "formula_text": "Odd power: a^n+b^n divisible by (a+b)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Ratio & Mixtures",
+    "topic_name": "Two Vessel Mixture Milk Water Equal Quantity CDS",
+    "difficulty": "moderate",
+    "question_en": "Two identical vessels contain Milk and Water in ratios **`4 : 3`** and **`5 : 2`** respectively. If their contents are poured together into a third large vessel in **equal quantities**, find the new ratio of **Milk : Water**:",
+    "question_hi": "दो समान बर्तनों में दूध व पानी का अनुपात क्रमशः **`4 : 3`** व **`5 : 2`** है। यदि दोनों को **बराबर मात्रा** में तीसरे बड़े बर्तन में मिलाया जाए, तो नए मिश्रण में **दूध : पानी** का अनुपात क्या होगा?",
+    "options_en": [
+      "7 : 5",
+      "9 : 7",
+      "9 : 5",
+      "20 : 6"
+    ],
+    "options_hi": [
+      "7 : 5",
+      "9 : 7",
+      "9 : 5",
+      "20 : 6"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Both ratios already have total parts `4 + 3 = 7` and `5 + 2 = 7` (`equal totals!`). Direct sum gives Milk : Water `= (4 + 5) : (3 + 2) = 9 : 5`.",
+    "explanation_hi": "दोनों अनुपातों का कुल भाग `4+3=7` व `5+2=7` पहले से समान है, अतः सीधे जोड़ने पर दूध : पानी = **`9 : 5`**।",
+    "shortcut_en": "Both ratios already have total parts `4 + 3 = 7` and `5 + 2 = 7` (`equal totals!`). Direct sum gives Milk : Water `= (4 + 5) : (3 + 2) = 9 :",
+    "shortcut_hi": "दोनों अनुपातों का कुल भाग `4+3=7` व `5+2=7` पहले से समान है, अतः सीधे जोड़ने पर दूध : पानी = **`9 : 5`**।",
+    "formula_text": "Equal total parts -> direct sum",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Time Speed Distance",
+    "topic_name": "Boat Downstream Upstream CDS Average Speed",
+    "difficulty": "moderate",
+    "question_en": "A boat goes **`30 km upstream`** and **`44 km downstream`** in **`10 hours`**. In **`13 hours`**, it can go **`40 km upstream`** and **`55 km downstream`**. Find the **speed of the stream** (`km/h`):",
+    "question_hi": "एक नाव **`30 किमी` धारा के प्रतिकूल** व **`44 किमी` धारा के अनुकूल `10 घंटे`** में जाती है, तथा **`40 किमी` प्रतिकूल** व **`55 किमी` अनुकूल `13 घंटे`** में जाती है। **धारा की चाल (`किमी/घंटा`)** ज्ञात कीजिए:",
+    "options_en": [
+      "3 km/h",
+      "5 km/h",
+      "8 km/h",
+      "2 km/h"
+    ],
+    "options_hi": [
+      "3 किमी/घंटा",
+      "5 किमी/घंटा",
+      "8 किमी/घंटा",
+      "2 किमी/घंटा"
+    ],
+    "correct_option": 0,
+    "explanation_en": "By HCF inspection: `HCF(44, 55) = 11` (`try D = 11 km/h -> 44/11 = 4h, 55/11 = 5h`), leaving `6h` for `30 km` & `8h` for `40 km` -> `U = 5 km/h`! Verify: `30/5 + 44/11 = 10` & `40/5 + 55/11 = 13`. Stream `y = (11 - 5)/2 = 3 km/h`.",
+    "explanation_hi": "`D = 11 किमी/घंटा` व `U = 5 किमी/घंटा` दोनों समीकरण संतुष्ट करते हैं। अतः धारा की चाल `y = (11 - 5)/2 = 3 किमी/घंटा`।",
+    "shortcut_en": "By HCF inspection: `HCF(44, 55) = 11` (`try D = 11 km/h -> 44/11 = 4h, 55/11 = 5h`), leaving `6h` for `30 km` & `8h` for `40 km` -> `U = 5 k",
+    "shortcut_hi": "`D = 11 किमी/घंटा` व `U = 5 किमी/घंटा` दोनों समीकरण संतुष्ट करते हैं। अतः धारा की चाल `y = (11 - 5)/2 = 3 किमी/घंटा`।",
+    "formula_text": "y = (D - U) / 2",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Algebra",
+    "topic_name": "Difference of Roots Quadratic Equation Parameter p",
+    "difficulty": "moderate",
+    "question_en": "If the roots of **`x² - px + 12 = 0`** differ by **`1`** (`|α - β| = 1`), find the **positive value of `p`**:",
+    "question_hi": "यदि समीकरण **`x² - px + 12 = 0`** के मूलों का अंतर **`1`** हो (`|α - β| = 1`), तो **`p` का धनात्मक मान** क्या होगा?",
+    "options_en": [
+      "5",
+      "6",
+      "7",
+      "13"
+    ],
+    "options_hi": [
+      "5",
+      "6",
+      "7",
+      "13"
+    ],
+    "correct_option": 2,
+    "explanation_en": "`(α - β)² = (α + β)² - 4αβ` => `1² = p² - 4(12)` => `p² = 49` => positive `p = 7` (`roots 3 and 4`).",
+    "explanation_hi": "`(α-β)² = p² - 4(12) => 1 = p² - 48 => p² = 49 => p = 7`।",
+    "shortcut_en": "`(α - β)² = (α + β)² - 4αβ` => `1² = p² - 4(12)` => `p² = 49` => positive `p = 7` (`roots 3 and 4`).",
+    "shortcut_hi": "`(α-β)² = p² - 4(12) => 1 = p² - 48 => p² = 49 => p = 7`।",
+    "formula_text": "p² - 48 = 1 -> p = 7",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Number System",
+    "topic_name": "Clock Hands Angle & Time Between 3 and 4 Right Angle",
+    "difficulty": "moderate",
+    "question_en": "At what exact time between **`3:00` and `4:00`** are the hour and minute hands of a clock **coincident (`0°` apart)**?",
+    "question_hi": "**`3:00` से `4:00` बजे** के बीच घड़ी की घंटे व मिनट की सुइयाँ **किस समय एक-दूसरे के संपाती (`0°` पर)** होंगी?",
+    "options_en": [
+      "3 hr 15 min",
+      "3 hr 18 2/11 min",
+      "3 hr 16 4/11 min",
+      "3 hr 17 3/11 min"
+    ],
+    "options_hi": [
+      "3 बजकर 15 मिनट",
+      "3 बजकर 18 2/11 मिनट",
+      "3 बजकर 16 4/11 मिनट",
+      "3 बजकर 17 3/11 मिनट"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Coincident formula after `H` o'clock: `m = (60/11) × H = 180/11 = 16 4/11 minutes` past `3`.",
+    "explanation_hi": "`0°` कोण का समय = `(60/11) × H = 180/11 = 16 सही 4/11 मिनट` (`3 बजकर 16 4/11 मिनट`)।",
+    "shortcut_en": "Coincident formula after `H` o'clock: `m = (60/11) × H = 180/11 = 16 4/11 minutes` past `3`.",
+    "shortcut_hi": "`0°` कोण का समय = `(60/11) × H = 180/11 = 16 सही 4/11 मिनट` (`3 बजकर 16 4/11 मिनट`)।",
+    "formula_text": "m = 60H/11",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Profit & Loss",
+    "topic_name": "Dishonest Dealer False Weight Gain Percent CDS",
+    "difficulty": "moderate",
+    "question_en": "A merchant professes to sell goods at **cost price**, yet uses a **`800 g` false weight instead of `1 kg` (`1,000 g`)**. Find his exact **profit percentage**:",
+    "question_hi": "एक दुकानदार अपना सामान **क्रय मूल्य पर बेचने** का दावा करता है किंतु **`1 किग्रा` (`1,000 ग्राम`) के स्थान पर `800 ग्राम`** का बाट उपयोग करता है। उसका सटीक **लाभ प्रतिशत** ज्ञात कीजिए:",
+    "options_en": [
+      "25%",
+      "20%",
+      "22.5%",
+      "16.67%"
+    ],
+    "options_hi": [
+      "25%",
+      "20%",
+      "22.5%",
+      "16.67%"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Profit % `= (Error / True weight delivered) × 100 = (200 / 800) × 100 = 25%`.",
+    "explanation_hi": "लाभ % `= (200 / 800) × 100 = 25%`।",
+    "shortcut_en": "Profit % `= (Error / True weight delivered) × 100 = (200 / 800) × 100 = 25%`.",
+    "shortcut_hi": "लाभ % `= (200 / 800) × 100 = 25%`।",
+    "formula_text": "Error / Delivered × 100",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Compound Interest",
+    "topic_name": "CI vs SI Difference for 3 Years 10% CDS",
+    "difficulty": "moderate",
+    "question_en": "The difference between **Compound Interest (`compounded annually`)** and **Simple Interest** on a principal sum for **`3 years` at `10% p.a.`** is **`₹465`**. Find the **Principal Sum**:",
+    "question_hi": "किसी धनराशि पर **`10%` वार्षिक दर से `3 वर्षों`** के **चक्रवृद्धि ब्याज (`वार्षिक संयोजित`)** व **साधारण ब्याज** का अंतर **`₹465`** है। वह **मूलधन** क्या है?",
+    "options_en": [
+      "₹12,000",
+      "₹15,000",
+      "₹18,000",
+      "₹20,000"
+    ],
+    "options_hi": [
+      "₹12,000",
+      "₹15,000",
+      "₹18,000",
+      "₹20,000"
+    ],
+    "correct_option": 1,
+    "explanation_en": "3-year CI − SI formula: `Diff = P · (r/100)² · (3 + r/100) = P × (0.01) × (3.1) = 0.031 P`. Thus `P = 465 / 0.031 = ₹15,000`.",
+    "explanation_hi": "`3` वर्ष का अंतर `= P × (0.1)² × (3 + 0.1) = 0.031 P = 465` => `P = ₹15,000`।",
+    "shortcut_en": "3-year CI − SI formula: `Diff = P · (r/100)² · (3 + r/100) = P × (0.01) × (3.1) = 0.031 P`. Thus `P = 465 / 0.031 = ₹15,000`.",
+    "shortcut_hi": "`3` वर्ष का अंतर `= P × (0.1)² × (3 + 0.1) = 0.031 P = 465` => `P = ₹15,000`।",
+    "formula_text": "3-yr CI-SI = P(r/100)^2(3 + r/100)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Permutations",
+    "topic_name": "Word Arrangement Vowels Always Together BANANA vs LEADER",
+    "difficulty": "moderate",
+    "question_en": "In how many distinct ways can the letters of the word **`LEADER`** be arranged (`all 6 letters`)?",
+    "question_hi": "शब्द **`LEADER`** के सभी अक्षरों को कुल कितने विभिन्न तरीकों से व्यवस्थित किया जा सकता है?",
+    "options_en": [
+      "720",
+      "120",
+      "180",
+      "360"
+    ],
+    "options_hi": [
+      "720",
+      "120",
+      "180",
+      "360"
+    ],
+    "correct_option": 3,
+    "explanation_en": "`LEADER` has `6` letters with `E` appearing **twice** (`2!`). Total arrangements `= 6! / 2! = 720 / 2 = 360`.",
+    "explanation_hi": "`LEADER` में `6` अक्षर हैं जिनमें `E` दो बार आया है। कुल व्यवस्थाएँ `= 6! / 2! = 360`।",
+    "shortcut_en": "`LEADER` has `6` letters with `E` appearing **twice** (`2!`). Total arrangements `= 6! / 2! = 720 / 2 = 360`.",
+    "shortcut_hi": "`LEADER` में `6` अक्षर हैं जिनमें `E` दो बार आया है। कुल व्यवस्थाएँ `= 6! / 2! = 360`।",
+    "formula_text": "6! / 2! = 360",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Algebra",
+    "topic_name": "HCF & LCM of Two Algebraic Polynomials",
+    "difficulty": "moderate",
+    "question_en": "Find the **HCF (`Greatest Common Divisor`)** of **`(x² - 9)`** and **`(x² - 5x + 6)`**:",
+    "question_hi": "**`(x² - 9)`** और **`(x² - 5x + 6)`** का **महत्तम समापवर्तक (`HCF`)** ज्ञात कीजिए:",
+    "options_en": [
+      "x + 3",
+      "x - 2",
+      "x - 3",
+      "(x - 3)(x + 3)"
+    ],
+    "options_hi": [
+      "x + 3",
+      "x - 2",
+      "x - 3",
+      "(x - 3)(x + 3)"
+    ],
+    "correct_option": 2,
+    "explanation_en": "`x² - 9 = (x - 3)(x + 3)` and `x² - 5x + 6 = (x - 3)(x - 2)`. Common factor **`(x - 3)`**.",
+    "explanation_hi": "`x²-9 = (x-3)(x+3)` तथा `x²-5x+6 = (x-3)(x-2)`, अतः `HCF = (x - 3)`।",
+    "shortcut_en": "`x² - 9 = (x - 3)(x + 3)` and `x² - 5x + 6 = (x - 3)(x - 2)`. Common factor **`(x - 3)`**.",
+    "shortcut_hi": "`x²-9 = (x-3)(x+3)` तथा `x²-5x+6 = (x-3)(x-2)`, अतः `HCF = (x - 3)`।",
+    "formula_text": "Common linear factor = (x-3)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Number System",
+    "topic_name": "Minimum LCM & Remainder Chinese Remainder Theorem CDS",
+    "difficulty": "moderate",
+    "question_en": "What is the **smallest positive integer** which when divided by **`5, 6, and 7`** leaves remainders **`2, 3, and 4`** respectively (`constant difference`)?",
+    "question_hi": "वह **सबसे छोटा धनात्मक पूर्णांक** कौन-सा है जिसे **`5, 6 व 7`** से भाग देने पर क्रमशः **`2, 3 व 4`** शेषफल प्राप्त हों?",
+    "options_en": [
+      "213",
+      "207",
+      "102",
+      "417"
+    ],
+    "options_hi": [
+      "213",
+      "207",
+      "102",
+      "417"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Constant gap `d = 5 - 2 = 6 - 3 = 7 - 4 = 3`. Smallest number `= LCM(5, 6, 7) - 3 = 210 - 3 = 207`.",
+    "explanation_hi": "समान अंतर `3` (`5-2 = 6-3 = 7-4`)। अभीष्ट संख्या `= LCM(5,6,7) - 3 = 210 - 3 = 207`।",
+    "shortcut_en": "Constant gap `d = 5 - 2 = 6 - 3 = 7 - 4 = 3`. Smallest number `= LCM(5, 6, 7) - 3 = 210 - 3 = 207`.",
+    "shortcut_hi": "समान अंतर `3` (`5-2 = 6-3 = 7-4`)। अभीष्ट संख्या `= LCM(5,6,7) - 3 = 210 - 3 = 207`।",
+    "formula_text": "LCM - common gap",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Time & Work",
+    "topic_name": "Men Women Boys Combined Efficiency CDS",
+    "difficulty": "moderate",
+    "question_en": "If **`4 men` or `6 women`** can finish a fortification wall in **`24 days`**, in how many days can **`2 men and 9 women`** finish the same work?",
+    "question_hi": "यदि **`4 पुरुष` या `6 महिलाएँ`** किसी काम को **`24 दिनों`** में पूरा कर सकते हैं, तो **`2 पुरुष व 9 महिलाएँ`** मिलकर उसी काम को कितने दिनों में पूरा करेंगे?",
+    "options_en": [
+      "10 days",
+      "16 days",
+      "8 days",
+      "12 days"
+    ],
+    "options_hi": [
+      "10 दिन",
+      "16 दिन",
+      "8 दिन",
+      "12 दिन"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Equivalence: `4M = 6W` => `2M = 3W`. So `2M + 9W = 3W + 9W = 12W` (double of `6W`), finishing in half the time `= 24 / 2 = 12 days`!",
+    "explanation_hi": "`4M = 6W => 2M = 3W`। अतः `2M + 9W = 12W` (जो `6W` का दोगुना है), इसलिए समय आधा = `24/2 = 12 दिन`।",
+    "shortcut_en": "Equivalence: `4M = 6W` => `2M = 3W`. So `2M + 9W = 3W + 9W = 12W` (double of `6W`), finishing in half the time `= 24 / 2 = 12 days`!",
+    "shortcut_hi": "`4M = 6W => 2M = 3W`। अतः `2M + 9W = 12W` (जो `6W` का दोगुना है), इसलिए समय आधा = `24/2 = 12 दिन`।",
+    "formula_text": "AND/OR shortcut",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Number System",
+    "topic_name": "Average Speed Over 3 Equal Distances Harmonic Mean",
+    "difficulty": "moderate",
+    "question_en": "A military convoy travels three **equal segments** of a highway at **`30 km/h`**, **`40 km/h`**, and **`60 km/h`**. Calculate its **average speed** for the entire journey:",
+    "question_hi": "एक सैन्य काफिला तीन **समान दूरियाँ** क्रमशः **`30 किमी/घंटा`**, **`40 किमी/घंटा`**, और **`60 किमी/घंटा`** की चाल से तय करता है। पूरी यात्रा की **औसत चाल** ज्ञात कीजिए:",
+    "options_en": [
+      "40 km/h",
+      "43.33 km/h",
+      "45 km/h",
+      "36 km/h"
+    ],
+    "options_hi": [
+      "40 किमी/घंटा",
+      "43.33 किमी/घंटा",
+      "45 किमी/घंटा",
+      "36 किमी/घंटा"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Let each segment `= 120 km`. Times `= 4h, 3h, 2h` (`total 9h` for `360 km`). Avg speed `= 360 / 9 = 40 km/h` (`Harmonic Mean`).",
+    "explanation_hi": "प्रत्येक भाग `120 किमी` मानें -> समय `4 + 3 + 2 = 9 घंटे`, कुल दूरी `360 किमी` -> औसत चाल `360/9 = 40 किमी/घंटा`।",
+    "shortcut_en": "Let each segment `= 120 km`. Times `= 4h, 3h, 2h` (`total 9h` for `360 km`). Avg speed `= 360 / 9 = 40 km/h` (`Harmonic Mean`).",
+    "shortcut_hi": "प्रत्येक भाग `120 किमी` मानें -> समय `4 + 3 + 2 = 9 घंटे`, कुल दूरी `360 किमी` -> औसत चाल `360/9 = 40 किमी/घंटा`।",
+    "formula_text": "3xyz / (xy+yz+zx)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Algebra",
+    "topic_name": "Sum of Squares from Symmetric Sum and Pairwise Products",
+    "difficulty": "moderate",
+    "question_en": "If **`a + b + c = 12`** and **`ab + bc + ca = 47`**, find the value of **`a² + b² + c²`** AND **`a³ + b³ + c³ - 3abc`**:",
+    "question_hi": "यदि **`a + b + c = 12`** और **`ab + bc + ca = 47`** हो, तो **`a³ + b³ + c³ - 3abc`** का मान ज्ञात कीजिए:",
+    "options_en": [
+      "50",
+      "36",
+      "600",
+      "360"
+    ],
+    "options_hi": [
+      "50",
+      "36",
+      "600",
+      "360"
+    ],
+    "correct_option": 1,
+    "explanation_en": "`a² + b² + c² = 12² - 2(47) = 144 - 94 = 50`. Then `a³ + b³ + c³ - 3abc = (a + b + c)[(a+b+c)² - 3(ab+bc+ca)] = 12 × (144 - 141) = 12 × 3 = 36`.",
+    "explanation_hi": "`a³+b³+c³-3abc = (a+b+c)[(a+b+c)² - 3(ab+bc+ca)] = 12 × (144 - 141) = 36`।",
+    "shortcut_en": "`a² + b² + c² = 12² - 2(47) = 144 - 94 = 50`. Then `a³ + b³ + c³ - 3abc = (a + b + c)[(a+b+c)² - 3(ab+bc+ca)] = 12 × (144 - 141) = 12 × 3 = ",
+    "shortcut_hi": "`a³+b³+c³-3abc = (a+b+c)[(a+b+c)² - 3(ab+bc+ca)] = 12 × (144 - 141) = 36`।",
+    "formula_text": "(a+b+c)[(a+b+c)^2 - 3(ab+bc+ca)]",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Speed & Distance",
+    "topic_name": "Circular Track Opposite vs Same Direction Meeting",
+    "difficulty": "moderate",
+    "question_en": "Two runners start together from the same point on a **`1,200 m` circular track** running in **OPPOSITE directions** at **`8 m/s`** and **`4 m/s`**. After how many seconds do they meet **for the first time**?",
+    "question_hi": "दो धावक **`1,200 मीटर`** लंबे वृत्ताकार पथ पर एक ही बिंदु से **विपरीत दिशाओं** में **`8 मी/से`** और **`4 मी/से`** की चाल से दौड़ते हैं। वे **पहली बार** कितने सेकंड बाद मिलेंगे?",
+    "options_en": [
+      "300 seconds",
+      "150 seconds",
+      "90 seconds",
+      "100 seconds"
+    ],
+    "options_hi": [
+      "300 सेकंड",
+      "150 सेकंड",
+      "90 सेकंड",
+      "100 सेकंड"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Relative speed in opposite directions `= 8 + 4 = 12 m/s`. First meeting time `= 1200 / 12 = 100 seconds`.",
+    "explanation_hi": "विपरीत दिशा में सापेक्ष चाल `= 8 + 4 = 12 मी/से`। समय `= 1200/12 = 100 सेकंड`।",
+    "shortcut_en": "Relative speed in opposite directions `= 8 + 4 = 12 m/s`. First meeting time `= 1200 / 12 = 100 seconds`.",
+    "shortcut_hi": "विपरीत दिशा में सापेक्ष चाल `= 8 + 4 = 12 मी/से`। समय `= 1200/12 = 100 सेकंड`।",
+    "formula_text": "Track Length / (v1 + v2)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Number System",
+    "topic_name": "Sum of All Two-Digit Numbers Divisible by 7",
+    "difficulty": "moderate",
+    "question_en": "Find the **sum of ALL positive two-digit numbers** that are divisible by **`7`**:",
+    "question_hi": "**`7` से विभाज्य सभी दो-अंकीय धनात्मक संख्याओं** का कुल योग ज्ञात कीजिए:",
+    "options_en": [
+      "728",
+      "651",
+      "721",
+      "686"
+    ],
+    "options_hi": [
+      "728",
+      "651",
+      "721",
+      "686"
+    ],
+    "correct_option": 0,
+    "explanation_en": "AP: `14, 21, ..., 98`. Count `n = (98 - 14)/7 + 1 = 13`. Sum `= (13/2)(14 + 98) = 13 × 56 = 728`.",
+    "explanation_hi": "श्रेणी: `14, 21, ..., 98` (`n = 13` पद)। योग `= (13/2)(14 + 98) = 13 × 56 = 728`।",
+    "shortcut_en": "AP: `14, 21, ..., 98`. Count `n = (98 - 14)/7 + 1 = 13`. Sum `= (13/2)(14 + 98) = 13 × 56 = 728`.",
+    "shortcut_hi": "श्रेणी: `14, 21, ..., 98` (`n = 13` पद)। योग `= (13/2)(14 + 98) = 13 × 56 = 728`।",
+    "formula_text": "(13/2)(14 + 98) = 728",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Percentage",
+    "topic_name": "Successive Population Growth & Depreciation CDS",
+    "difficulty": "moderate",
+    "question_en": "A town's population increases by **`20%`** in the 1st year and decreases by **`15%`** in the 2nd year. If its initial population was **`50,000`**, what is the population after **`2 years`**?",
+    "question_hi": "एक कस्बे की जनसंख्या पहले वर्ष **`20%` बढ़ती** है व दूसरे वर्ष **`15%` घटती** है। यदि प्रारंभिक जनसंख्या **`50,000`** हो, तो **`2 वर्ष` बाद जनसंख्या** क्या होगी?",
+    "options_en": [
+      "52,500",
+      "51,000",
+      "50,500",
+      "49,000"
+    ],
+    "options_hi": [
+      "52,500",
+      "51,000",
+      "50,500",
+      "49,000"
+    ],
+    "correct_option": 1,
+    "explanation_en": "`50,000 × 1.20 × 0.85 = 50,000 × 1.02 = 51,000` (`net +2% change`).",
+    "explanation_hi": "`50,000 × 1.20 × 0.85 = 51,000` (`कुल +2% वृद्धि`)।",
+    "shortcut_en": "`50,000 × 1.20 × 0.85 = 50,000 × 1.02 = 51,000` (`net +2% change`).",
+    "shortcut_hi": "`50,000 × 1.20 × 0.85 = 51,000` (`कुल +2% वृद्धि`)।",
+    "formula_text": "20 - 15 - 3 = +2%",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Surds & Indices",
+    "topic_name": "Solving Exponential Equation 2^(x+3) + 2^x = 288",
+    "difficulty": "moderate",
+    "question_en": "Solve for **`x`** in **`2^(x + 3) + 2^x = 288`**:",
+    "question_hi": "यदि **`2^(x + 3) + 2^x = 288`** हो, तो **`x`** का मान ज्ञात कीजिए:",
+    "options_en": [
+      "4",
+      "6",
+      "5",
+      "8"
+    ],
+    "options_hi": [
+      "4",
+      "6",
+      "5",
+      "8"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Factor out `2^x`: `2^x(8 + 1) = 288` => `9 · 2^x = 288` => `2^x = 32 = 2⁵` => **`x = 5`**.",
+    "explanation_hi": "`2^x(2³ + 1) = 288 => 9 · 2^x = 288 => 2^x = 32 = 2⁵ => x = 5`।",
+    "shortcut_en": "Factor out `2^x`: `2^x(8 + 1) = 288` => `9 · 2^x = 288` => `2^x = 32 = 2⁵` => **`x = 5`**.",
+    "shortcut_hi": "`2^x(2³ + 1) = 288 => 9 · 2^x = 288 => 2^x = 32 = 2⁵ => x = 5`।",
+    "formula_text": "2^x(8+1) = 288 -> 2^x = 32",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Age & Average",
+    "topic_name": "Average of Remaining Numbers After Exclusion CDS",
+    "difficulty": "moderate",
+    "question_en": "The average of **`11` numbers** is **`50`**. The average of the first **`6`** numbers is **`49`**, and that of the last **`6`** numbers is **`52`**. Find the **`6th` number**:",
+    "question_hi": "**`11` संख्याओं** का औसत **`50`** है। प्रथम **`6`** संख्याओं का औसत **`49`** व अंतिम **`6`** संख्याओं का औसत **`52`** है। **`6ठीं` संख्या** क्या होगी?",
+    "options_en": [
+      "50",
+      "52",
+      "60",
+      "56"
+    ],
+    "options_hi": [
+      "50",
+      "52",
+      "60",
+      "56"
+    ],
+    "correct_option": 3,
+    "explanation_en": "`6th number = (6 × 49 + 6 × 52) - (11 × 50) = (294 + 312) - 550 = 606 - 550 = 56`. (`Deviation check: 50 + 6(-1) + 6(+2) = 56!`).",
+    "explanation_hi": "`6ठीं संख्या = (6×49 + 6×52) - 11×50 = 606 - 550 = 56`।",
+    "shortcut_en": "`6th number = (6 × 49 + 6 × 52) - (11 × 50) = (294 + 312) - 550 = 606 - 550 = 56`. (`Deviation check: 50 + 6(-1) + 6(+2) = 56!`).",
+    "shortcut_hi": "`6ठीं संख्या = (6×49 + 6×52) - 11×50 = 606 - 550 = 56`।",
+    "formula_text": "Deviation: 50 + (-6) + (+12) = 56",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Number System",
+    "topic_name": "Divisibility Rules 72 and 88 Unknown Digits x y",
+    "difficulty": "moderate",
+    "question_en": "If the 8-digit number **`5432x17y`** is completely divisible by **`72`**, find the value of **`(3x + 2y)`** for the **largest valid `(x, y)`** (`where 0 ≤ x, y ≤ 9`):",
+    "question_hi": "यदि 8-अंकीय संख्या **`5432x17y`** पूर्णतः **`72`** से विभाज्य है, तो **`x` व `y`** के मान (`0 ≤ x, y ≤ 9`) निकालकर **`(3x + 2y)`** ज्ञात कीजिए:",
+    "options_en": [
+      "18",
+      "36",
+      "24",
+      "21"
+    ],
+    "options_hi": [
+      "18",
+      "36",
+      "24",
+      "21"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Divisible by `8`: `17y` must divide by `8` -> `176 / 8 = 22` -> unique `y = 6`. Digit sum `= 5+4+3+2+x+1+7+6 = 28 + x` divisible by `9` -> unique `x = 8` (`28+8=36`). Thus **`3(8) + 2(6) = 24 + 12 = 36`**!",
+    "explanation_hi": "`8` से विभाज्यता (`17y`): `y = 6` (`176`)। `9` से विभाज्यता (`28 + x`): `x = 8` (`36`)। अतः `3(8) + 2(6) = 36`।",
+    "shortcut_en": "Divisible by `8`: `17y` must divide by `8` -> `176 / 8 = 22` -> unique `y = 6`. Digit sum `= 5+4+3+2+x+1+7+6 = 28 + x` divisible by `9` -> u",
+    "shortcut_hi": "`8` से विभाज्यता (`17y`): `y = 6` (`176`)। `9` से विभाज्यता (`28 + x`): `x = 8` (`36`)। अतः `3(8) + 2(6) = 36`।",
+    "formula_text": "72 = 8 × 9 -> y=6, x=8 -> 3(8)+2(6)=36",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Algebra",
+    "topic_name": "Maximum & Minimum Value of Quadratic & AM-GM Inequality",
+    "difficulty": "hard",
+    "question_en": "For any positive real number **`x > 0`**, find the **minimum possible value** of **`9x + (16 / x) + 5`**:",
+    "question_hi": "किसी भी धनात्मक वास्तविक संख्या **`x > 0`** के लिए व्यंजक **`9x + (16 / x) + 5`** का **न्यूनतम संभव मान** क्या होगा?",
+    "options_en": [
+      "29",
+      "24",
+      "17",
+      "31"
+    ],
+    "options_hi": [
+      "29",
+      "24",
+      "17",
+      "31"
+    ],
+    "correct_option": 0,
+    "explanation_en": "By AM–GM inequality: `(9x + 16/x) / 2 ≥ √(9x · 16/x) = √144 = 12` => `9x + 16/x ≥ 24` (`attained at 9x = 16/x => x = 4/3`). Adding `5` gives minimum **`24 + 5 = 29`**.",
+    "explanation_hi": "AM–GM असमिका से `9x + 16/x ≥ 2√(9×16) = 24`। अतः न्यूनतम मान `24 + 5 = 29`।",
+    "shortcut_en": "By AM–GM inequality: `(9x + 16/x) / 2 ≥ √(9x · 16/x) = √144 = 12` => `9x + 16/x ≥ 24` (`attained at 9x = 16/x => x = 4/3`). Adding `5` gives",
+    "shortcut_hi": "AM–GM असमिका से `9x + 16/x ≥ 2√(9×16) = 24`। अतः न्यूनतम मान `24 + 5 = 29`।",
+    "formula_text": "2√(ab) + c = 2(12) + 5 = 29",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Number System",
+    "topic_name": "Unit Digit + Remainder 2^2025 mod 100 Last Two Digits",
+    "difficulty": "hard",
+    "question_en": "Find the **last two digits** (tens and units digits) of **`7²⁰²⁴`**:",
+    "question_hi": "**`7²⁰²⁴`** के मान के **अंतिम दो अंक (`दहाई व इकाई अंक`)** क्या होंगे?",
+    "options_en": [
+      "49",
+      "43",
+      "07",
+      "01"
+    ],
+    "options_hi": [
+      "49",
+      "43",
+      "07",
+      "01"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Notice `7⁴ = 2,401 ≡ 01 (mod 100)`! Since `2024 = 4 × 506`, **`7²⁰²⁴ = (7⁴)⁵⁰⁶ ≡ (01)⁵⁰⁶ ≡ 01 (mod 100)`**.",
+    "explanation_hi": "`7⁴ = 2401 ≡ 01 (mod 100)`। चूँकि `2024`, `4` का गुणज है (`4 × 506`), इसलिए अंतिम दो अंक **`01`** होंगे।",
+    "shortcut_en": "Notice `7⁴ = 2,401 ≡ 01 (mod 100)`! Since `2024 = 4 × 506`, **`7²⁰²⁴ = (7⁴)⁵⁰⁶ ≡ (01)⁵⁰⁶ ≡ 01 (mod 100)`**.",
+    "shortcut_hi": "`7⁴ = 2401 ≡ 01 (mod 100)`। चूँकि `2024`, `4` का गुणज है (`4 × 506`), इसलिए अंतिम दो अंक **`01`** होंगे।",
+    "formula_text": "7^4 = 2401 -> ends in 01",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Algebra",
+    "topic_name": "Reciprocal Sum of Roots Quadratic x^2 - 7x + 10 = 0 vs Transform",
+    "difficulty": "hard",
+    "question_en": "If `α` and `β` are the roots of **`3x² - 7x + 2 = 0`**, find the exact value of **`(α/β) + (β/α)`**:",
+    "question_hi": "यदि **`3x² - 7x + 2 = 0`** के मूल `α` व `β` हों, तो **`(α/β) + (β/α)`** का मान क्या होगा?",
+    "options_en": [
+      "49/6",
+      "25/6",
+      "37/6",
+      "13/6"
+    ],
+    "options_hi": [
+      "49/6",
+      "25/6",
+      "37/6",
+      "13/6"
+    ],
+    "correct_option": 2,
+    "explanation_en": "`α/β + β/α = (α² + β²)/(αβ) = [(α + β)² - 2αβ] / (αβ)`. With `α+β = 7/3` & `αβ = 2/3`: `[(49/9) - (4/3)] / (2/3) = (37/9) / (6/9) = 37/6`!",
+    "explanation_hi": "`(α²+β²)/(αβ) = [(7/3)² - 4/3] / (2/3) = (37/9) / (2/3) = 37/6`।",
+    "shortcut_en": "`α/β + β/α = (α² + β²)/(αβ) = [(α + β)² - 2αβ] / (αβ)`. With `α+β = 7/3` & `αβ = 2/3`: `[(49/9) - (4/3)] / (2/3) = (37/9) / (6/9) = 37/6`!",
+    "shortcut_hi": "`(α²+β²)/(αβ) = [(7/3)² - 4/3] / (2/3) = (37/9) / (2/3) = 37/6`।",
+    "formula_text": "(b² - 2ac) / ac",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Progressions",
+    "topic_name": "Infinite Geometric Progression Sum CDS Hard",
+    "difficulty": "hard",
+    "question_en": "Find the **sum to infinity** of the geometric series **`5 - (5/3) + (5/9) - (5/27) + ... ∞`**:",
+    "question_hi": "अनंत गुणोत्तर श्रेणी **`5 - (5/3) + (5/9) - (5/27) + ... ∞`** का **योगफल** ज्ञात कीजिए:",
+    "options_en": [
+      "3.75",
+      "7.5",
+      "10/3",
+      "2.5"
+    ],
+    "options_hi": [
+      "3.75",
+      "7.5",
+      "10/3",
+      "2.5"
+    ],
+    "correct_option": 0,
+    "explanation_en": "First term `a = 5`, common ratio `r = -1/3` (`|r| < 1`). `S_∞ = a / (1 - r) = 5 / (1 + 1/3) = 5 / (4/3) = 15/4 = 3.75`.",
+    "explanation_hi": "प्रथम पद `a = 5`, सार्वअनुपात `r = -1/3`। अनंत योग `S_∞ = 5 / (1 - (-1/3)) = 15/4 = 3.75`।",
+    "shortcut_en": "First term `a = 5`, common ratio `r = -1/3` (`|r| < 1`). `S_∞ = a / (1 - r) = 5 / (1 + 1/3) = 5 / (4/3) = 15/4 = 3.75`.",
+    "shortcut_hi": "प्रथम पद `a = 5`, सार्वअनुपात `r = -1/3`। अनंत योग `S_∞ = 5 / (1 - (-1/3)) = 15/4 = 3.75`।",
+    "formula_text": "S_∞ = a / (1 - r)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Quadratic Equations",
+    "topic_name": "Common Root Parameter Sum CDS Hard",
+    "difficulty": "hard",
+    "question_en": "If the equations **`x² + px + 12 = 0`** and **`x² + qx + 15 = 0`** have a **common root `α = -3`**, find the exact value of **`(p + q)`**:",
+    "question_hi": "यदि समीकरण **`x² + px + 12 = 0`** और **`x² + qx + 15 = 0`** का एक **उभयनिष्ठ मूल `α = -3`** हो, तो **`(p + q)`** का मान क्या होगा?",
+    "options_en": [
+      "12",
+      "15",
+      "18",
+      "-15"
+    ],
+    "options_hi": [
+      "12",
+      "15",
+      "18",
+      "-15"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Substitute `x = -3`: `9 - 3p + 12 = 0` => `p = 7`; `9 - 3q + 15 = 0` => `q = 8`. Thus `p + q = 15`.",
+    "explanation_hi": "`x = -3` रखने पर `p = 7` व `q = 8`, अतः `p + q = 15`।",
+    "shortcut_en": "Substitute `x = -3`: `9 - 3p + 12 = 0` => `p = 7`; `9 - 3q + 15 = 0` => `q = 8`. Thus `p + q = 15`.",
+    "shortcut_hi": "`x = -3` रखने पर `p = 7` व `q = 8`, अतः `p + q = 15`।",
+    "formula_text": "Substitute common root x = -3",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Number System",
+    "topic_name": "Highest Power of 6 Dividing 100 Factorial CDS",
+    "difficulty": "hard",
+    "question_en": "Find the **highest power of `6`** that completely divides **`100!`**:",
+    "question_hi": "**`100!`** को पूर्णतः विभाजित करने वाली **`6` की उच्चतम घात (`Highest Power`)** क्या है?",
+    "options_en": [
+      "33",
+      "48",
+      "50",
+      "97"
+    ],
+    "options_hi": [
+      "33",
+      "48",
+      "50",
+      "97"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Since `6 = 2 × 3`, count powers of the limiting factor **`3`** in `100!`: `⌊100/3⌋ + ⌊100/9⌋ + ⌊100/27⌋ + ⌊100/81⌋ = 33 + 11 + 3 + 1 = 48`.",
+    "explanation_hi": "`6 = 2 × 3` में सीमित अभाज्य गुणनखंड `3` की घात = `33 + 11 + 3 + 1 = 48`।",
+    "shortcut_en": "Since `6 = 2 × 3`, count powers of the limiting factor **`3`** in `100!`: `⌊100/3⌋ + ⌊100/9⌋ + ⌊100/27⌋ + ⌊100/81⌋ = 33 + 11 + 3 + 1 = 48`.",
+    "shortcut_hi": "`6 = 2 × 3` में सीमित अभाज्य गुणनखंड `3` की घात = `33 + 11 + 3 + 1 = 48`।",
+    "formula_text": "Limiting prime 3 in 100! = 48",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Algebra",
+    "topic_name": "Cubic Identity Root Value CDS Hard",
+    "difficulty": "hard",
+    "question_en": "If **`x + y + z = 0`** and **`x³ + y³ + z³ = 81`**, find the positive value of **`√(3 · xyz)`**:",
+    "question_hi": "यदि **`x + y + z = 0`** और **`x³ + y³ + z³ = 81`** हो, तो **`√(3 · xyz)`** का धनात्मक मान ज्ञात कीजिए:",
+    "options_en": [
+      "27",
+      "3",
+      "18",
+      "9"
+    ],
+    "options_hi": [
+      "27",
+      "3",
+      "18",
+      "9"
+    ],
+    "correct_option": 3,
+    "explanation_en": "When `x + y + z = 0`, `x³ + y³ + z³ = 3xyz = 81`. Hence `√(3xyz) = √81 = 9`.",
+    "explanation_hi": "`x + y + z = 0 => 3xyz = 81`, अतः `√(3xyz) = √81 = 9`।",
+    "shortcut_en": "When `x + y + z = 0`, `x³ + y³ + z³ = 3xyz = 81`. Hence `√(3xyz) = √81 = 9`.",
+    "shortcut_hi": "`x + y + z = 0 => 3xyz = 81`, अतः `√(3xyz) = √81 = 9`।",
+    "formula_text": "3xyz = 81 -> √81 = 9",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Probability",
+    "topic_name": "Two Fair Dice Sum At Least 9 Probability CDS",
+    "difficulty": "hard",
+    "question_en": "Two fair six-sided dice are thrown simultaneously. What is the probability of obtaining a **sum of AT LEAST `9`** (`sum ≥ 9`)?",
+    "question_hi": "दो निष्पक्ष पासों को एक साथ फेंकने पर **योग कम से कम `9` (`sum ≥ 9`)** आने की प्रायिकता क्या होगी?",
+    "options_en": [
+      "5/18",
+      "1/4",
+      "1/3",
+      "7/36"
+    ],
+    "options_hi": [
+      "5/18",
+      "1/4",
+      "1/3",
+      "7/36"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Favourable sums (`9, 10, 11, 12`) = `4 + 3 + 2 + 1 = 10` out of `36` outcomes -> `10/36 = 5/18`.",
+    "explanation_hi": "अनुकूल परिणाम (`9` से `12`) = `4 + 3 + 2 + 1 = 10` में से `36` => `5/18`।",
+    "shortcut_en": "Favourable sums (`9, 10, 11, 12`) = `4 + 3 + 2 + 1 = 10` out of `36` outcomes -> `10/36 = 5/18`.",
+    "shortcut_hi": "अनुकूल परिणाम (`9` से `12`) = `4 + 3 + 2 + 1 = 10` में से `36` => `5/18`।",
+    "formula_text": "10/36 = 5/18",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Algebra",
+    "topic_name": "Factor Theorem Cubic Unknown Parameters a b CDS",
+    "difficulty": "hard",
+    "question_en": "If **`(x + 2)`** and **`(x - 1)`** are exact factors of **`x³ + ax² + bx + 6`**, find the value of **`(2a + b)`**:",
+    "question_hi": "यदि **`(x + 2)`** व **`(x - 1)`** बहुपद **`x³ + ax² + bx + 6`** के पूर्ण गुणनखंड हों, तो **`(2a + b)`** का मान क्या होगा?",
+    "options_en": [
+      "-11",
+      "7",
+      "-9",
+      "-3"
+    ],
+    "options_hi": [
+      "-11",
+      "7",
+      "-9",
+      "-3"
+    ],
+    "correct_option": 2,
+    "explanation_en": "By Factor Theorem: `P(-2) = 0 => 2a - b = 1`, `P(1) = 0 => a + b = -7`. Adding gives `3a = -6 => a = -2, b = -5`. Hence `2a + b = -9`.",
+    "explanation_hi": "`2a - b = 1` व `a + b = -7` से `a = -2, b = -5`। अतः `2(-2) + (-5) = -9`।",
+    "shortcut_en": "By Factor Theorem: `P(-2) = 0 => 2a - b = 1`, `P(1) = 0 => a + b = -7`. Adding gives `3a = -6 => a = -2, b = -5`. Hence `2a + b = -9`.",
+    "shortcut_hi": "`2a - b = 1` व `a + b = -7` से `a = -2, b = -5`। अतः `2(-2) + (-5) = -9`।",
+    "formula_text": "a=-2, b=-5 -> 2a+b = -9",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Number System & Algebra",
+    "chapter_name": "Time & Work",
+    "topic_name": "Alternating Inlet Outlet Pipe Tank Filling Trap CDS",
+    "difficulty": "hard",
+    "question_en": "Pipe A fills a tank in **`12 hours`** and Pipe B empties it in **`15 hours`**. If they are opened **alternately for 1 hour each starting with Pipe A** (`A in hour 1, B in hour 2...`), in how many total hours will the tank first become **completely full**?",
+    "question_hi": "पाइप A एक टंकी को **`12 घंटे`** में भरता है तथा पाइप B **`15 घंटे`** में खाली करता है। यदि **पाइप A से शुरू करते हुए प्रत्येक घंटे बारी-बारी से** खोला जाए, तो टंकी पहली बार **कुल कितने घंटे** में पूरी भर जाएगी?",
+    "options_en": [
+      "120 hours",
+      "111 hours",
+      "119 hours",
+      "113 hours"
+    ],
+    "options_hi": [
+      "120 घंटे",
+      "111 घंटे",
+      "119 घंटे",
+      "113 घंटे"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Total capacity `LCM(12, 15) = 60 units`. Every `2-hour` cycle (`A: +5, B: -4`) yields net `+1 unit`. Reach `60 - 5 = 55 units` in `55 × 2 = 110 hours`; then in hour **`111`**, Pipe A fills `+5` to reach `60` without letting B drain!",
+    "explanation_hi": "कुल धारिता `60 इकाई` (`A: +5`, `B: -4` -> `2 घंटे में +1`)। `55 × 2 = 110 घंटे` में `55 इकाई`, तथा `111वें` घंटे में पाइप A `+5` भरकर टंकी पूरी (`60`) कर देगा!",
+    "shortcut_en": "Total capacity `LCM(12, 15) = 60 units`. Every `2-hour` cycle (`A: +5, B: -4`) yields net `+1 unit`. Reach `60 - 5 = 55 units` in `55 × 2 = ",
+    "shortcut_hi": "कुल धारिता `60 इकाई` (`A: +5`, `B: -4` -> `2 घंटे में +1`)। `55 × 2 = 110 घंटे` में `55 इकाई`, तथा `111वें` घंटे में पाइप A `+5` भरकर टंकी प",
+    "formula_text": "110h (+55) + 1h (+5) = 111h",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds"
+    ]
+  }
+]

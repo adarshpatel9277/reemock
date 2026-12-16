@@ -1,0 +1,1652 @@
+[
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Trigonometry",
+    "topic_name": "Standard Trigonometric Identity sec^2 - tan^2 & sin^2+cos^2",
+    "difficulty": "easy",
+    "question_en": "If **`tan θ + sec θ = 3`** (`where 0° < θ < 90°`), find the exact value of **`sin θ`**:",
+    "question_hi": "यदि **`tan θ + sec θ = 3`** (`0° < θ < 90°`) हो, तो **`sin θ`** का सटीक मान ज्ञात कीजिए:",
+    "options_en": [
+      "0.7999999999999999",
+      "0.6",
+      "0.5",
+      "0.75"
+    ],
+    "options_hi": [
+      "0.7999999999999999",
+      "0.6",
+      "0.5",
+      "0.75"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Since `sec²θ - tan²θ = 1`, `sec θ - tan θ = 1/3`. Adding: `2 sec θ = 10/3 => sec θ = 5/3 => cos θ = 3/5`. Hence `sin θ = √(1 - 9/25) = 4/5 = 0.8`.",
+    "explanation_hi": "`sec θ + tan θ = 3` व `sec θ - tan θ = 1/3` से `sec θ = 5/3` अर्थात `cos θ = 3/5`, अतः `sin θ = 4/5 = 0.8`।",
+    "shortcut_en": "Since `sec²θ - tan²θ = 1`, `sec θ - tan θ = 1/3`. Adding: `2 sec θ = 10/3 => sec θ = 5/3 => cos θ = 3/5`. Hence `sin θ = √(1 - 9/25) = 4/5 =",
+    "shortcut_hi": "`sec θ + tan θ = 3` व `sec θ - tan θ = 1/3` से `sec θ = 5/3` अर्थात `cos θ = 3/5`, अतः `sin θ = 4/5 = 0.8`।",
+    "formula_text": "(k² - 1)/(k² + 1) = 8/10 = 0.8",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Geometry",
+    "topic_name": "Interior Angle Sum of Regular Octagon CDS",
+    "difficulty": "easy",
+    "question_en": "Calculate the measure of **EACH interior angle** of a **regular octagon (`8` sides)**:",
+    "question_hi": "एक **सम अष्टभुज (`Regular Octagon`, 8 भुजाएँ)** के **प्रत्येक अंतःकोण** की माप कितनी होती है?",
+    "options_en": [
+      "120°",
+      "140°",
+      "150°",
+      "135°"
+    ],
+    "options_hi": [
+      "120°",
+      "140°",
+      "150°",
+      "135°"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Exterior angle `= 360° / 8 = 45°`. Therefore each interior angle `= 180° - 45° = 135°`.",
+    "explanation_hi": "प्रत्येक बाह्य कोण `= 360°/8 = 45°`, अतः प्रत्येक अंतःकोण `= 180° - 45° = 135°`।",
+    "shortcut_en": "Exterior angle `= 360° / 8 = 45°`. Therefore each interior angle `= 180° - 45° = 135°`.",
+    "shortcut_hi": "प्रत्येक बाह्य कोण `= 360°/8 = 45°`, अतः प्रत्येक अंतःकोण `= 180° - 45° = 135°`।",
+    "formula_text": "180° - 360°/n",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Geometry",
+    "topic_name": "Pythagorean Triplet Right Triangle Circumradius",
+    "difficulty": "easy",
+    "question_en": "In a right-angled triangle with sides **`12 cm, 35 cm, and 37 cm`**, find the length of its **circumradius (`R`)**:",
+    "question_hi": "यदि एक समकोण त्रिभुज की भुजाएँ **`12 सेमी, 35 सेमी व 37 सेमी`** हों, तो इसके **परिवृत्त की त्रिज्या (`R`)** कितनी होगी?",
+    "options_en": [
+      "6 cm",
+      "17.5 cm",
+      "18.5 cm",
+      "12.5 cm"
+    ],
+    "options_hi": [
+      "6 सेमी",
+      "17.5 सेमी",
+      "18.5 सेमी",
+      "12.5 सेमी"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Notice `12² + 35² = 144 + 1225 = 1369 = 37²` (right triangle!). Circumradius of a right triangle is half its hypotenuse: `37 / 2 = 18.5 cm`.",
+    "explanation_hi": "`(12, 35, 37)` समकोण त्रिक है। समकोण त्रिभुज की परित्रिज्या `R = कर्ण/2 = 37/2 = 18.5 सेमी`।",
+    "shortcut_en": "Notice `12² + 35² = 144 + 1225 = 1369 = 37²` (right triangle!). Circumradius of a right triangle is half its hypotenuse: `37 / 2 = 18.5 cm`.",
+    "shortcut_hi": "`(12, 35, 37)` समकोण त्रिक है। समकोण त्रिभुज की परित्रिज्या `R = कर्ण/2 = 37/2 = 18.5 सेमी`।",
+    "formula_text": "Right Δ Circumradius = Hypotenuse / 2",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Mensuration 2D",
+    "topic_name": "Sector Area & Arc Length Circle Radius 14",
+    "difficulty": "easy",
+    "question_en": "Find the **area** (`in cm²`) of a circular sector of radius **`14 cm`** subtending a central angle of **`90°`** (`take π = 22/7`):",
+    "question_hi": "**`14 सेमी`** त्रिज्या वाले वृत्त के **`90°`** केंद्रीय कोण वाले त्रिज्यखंड का **क्षेत्रफल (`सेमी²`)** ज्ञात कीजिए (`π = 22/7`):",
+    "options_en": [
+      "154 cm²",
+      "616 cm²",
+      "308 cm²",
+      "77 cm²"
+    ],
+    "options_hi": [
+      "154 सेमी²",
+      "616 सेमी²",
+      "308 सेमी²",
+      "77 सेमी²"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Sector Area `= (θ/360) πr² = (1/4) × (22/7) × 14 × 14 = 154 cm²`.",
+    "explanation_hi": "त्रिज्यखंड क्षेत्रफल `= (90/360) × (22/7) × 196 = 154 सेमी²`।",
+    "shortcut_en": "Sector Area `= (θ/360) πr² = (1/4) × (22/7) × 14 × 14 = 154 cm²`.",
+    "shortcut_hi": "त्रिज्यखंड क्षेत्रफल `= (90/360) × (22/7) × 196 = 154 सेमी²`।",
+    "formula_text": "(θ/360)πr²",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Sphere Recast Into Cone Radius Equal Height CDS",
+    "difficulty": "easy",
+    "question_en": "A solid sphere of radius **`6 cm`** is melted and recast into a solid **right circular cone** of base radius **`6 cm`**. Find the **height (`h`) of the cone**:",
+    "question_hi": "**`6 सेमी`** त्रिज्या वाले एक ठोस गोले को पिघलाकर **`6 सेमी` आधार त्रिज्या** वाला एक ठोस शंकु बनाया जाता है। **शंकु की ऊँचाई (`h`)** कितनी होगी?",
+    "options_en": [
+      "12 cm",
+      "18 cm",
+      "6 cm",
+      "24 cm"
+    ],
+    "options_hi": [
+      "12 सेमी",
+      "18 सेमी",
+      "6 सेमी",
+      "24 सेमी"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Equate volumes: `(4/3)πr³ = (1/3)πr²h` => `h = 4r = 4 × 6 = 24 cm`.",
+    "explanation_hi": "आयतन समान रखने पर `(4/3)πr³ = (1/3)πr²h => h = 4r = 24 सेमी`।",
+    "shortcut_en": "Equate volumes: `(4/3)πr³ = (1/3)πr²h` => `h = 4r = 4 × 6 = 24 cm`.",
+    "shortcut_hi": "आयतन समान रखने पर `(4/3)πr³ = (1/3)πr²h => h = 4r = 24 सेमी`।",
+    "formula_text": "h = 4r = 24 cm",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Heights & Distances",
+    "topic_name": "Angle of Elevation Shadow Length Equal Tower Height",
+    "difficulty": "easy",
+    "question_en": "A vertical pole stands on level ground. When the **angle of elevation of the Sun is `60°`**, the pole casts a shadow **`10 m`** long. What is the **height of the pole** (`in meters`, in exact surd form)?",
+    "question_hi": "समतल भूमि पर खड़े एक खंभे की छाया की लंबाई **`10 मीटर`** है जब सूर्य का **उन्नयन कोण `60°`** हो। खंभे की **ऊँचाई (`मीटर` में)** क्या है?",
+    "options_en": [
+      "10/√3 m",
+      "10√3 m",
+      "10 m",
+      "20 m"
+    ],
+    "options_hi": [
+      "10/√3 मी",
+      "10√3 मी",
+      "10 मी",
+      "20 मी"
+    ],
+    "correct_option": 1,
+    "explanation_en": "`tan 60° = Height / Shadow` => `Height = 10 × √3 = 10√3 m`.",
+    "explanation_hi": "`tan 60° = h / 10 => h = 10√3 मीटर`।",
+    "shortcut_en": "`tan 60° = Height / Shadow` => `Height = 10 × √3 = 10√3 m`.",
+    "shortcut_hi": "`tan 60° = h / 10 => h = 10√3 मीटर`।",
+    "formula_text": "h = shadow × tan 60°",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Statistics",
+    "topic_name": "Mean Median Mode Empirical Relation CDS Easy",
+    "difficulty": "easy",
+    "question_en": "In a moderately skewed frequency distribution, if **`Mean = 24`** and **`Median = 26`**, find the approximate **Mode** using Pearson's empirical relationship:",
+    "question_hi": "एक मध्यम विषम बंटन में यदि **माध्य (`Mean`) `= 24`** और **माध्यिका (`Median`) `= 26`** हो, तो पियर्सन के आनुभविक संबंध से **बहुलक (`Mode`)** ज्ञात कीजिए:",
+    "options_en": [
+      "25",
+      "28",
+      "30",
+      "32"
+    ],
+    "options_hi": [
+      "25",
+      "28",
+      "30",
+      "32"
+    ],
+    "correct_option": 2,
+    "explanation_en": "`Mode = 3 × Median - 2 × Mean = 3(26) - 2(24) = 78 - 48 = 30`.",
+    "explanation_hi": "`बहुलक = 3 × माध्यिका - 2 × माध्य = 78 - 48 = 30`।",
+    "shortcut_en": "`Mode = 3 × Median - 2 × Mean = 3(26) - 2(24) = 78 - 48 = 30`.",
+    "shortcut_hi": "`बहुलक = 3 × माध्यिका - 2 × माध्य = 78 - 48 = 30`।",
+    "formula_text": "Mode = 3 Median - 2 Mean",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Geometry",
+    "topic_name": "Number of Diagonals in Dodecagon 12-gon",
+    "difficulty": "easy",
+    "question_en": "How many **diagonals** does a convex **`12`-sided polygon (`dodecagon`)** have?",
+    "question_hi": "एक उत्तल **`12`-भुजाओं वाले बहुभुज** में कुल **कितने विकर्ण (`Diagonals`)** होते हैं?",
+    "options_en": [
+      "54",
+      "44",
+      "66",
+      "48"
+    ],
+    "options_hi": [
+      "54",
+      "44",
+      "66",
+      "48"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Diagonals `= n(n - 3) / 2 = (12 × 9) / 2 = 54`.",
+    "explanation_hi": "विकर्णों की संख्या `= n(n-3)/2 = 12 × 9 / 2 = 54`।",
+    "shortcut_en": "Diagonals `= n(n - 3) / 2 = (12 × 9) / 2 = 54`.",
+    "shortcut_hi": "विकर्णों की संख्या `= n(n-3)/2 = 12 × 9 / 2 = 54`।",
+    "formula_text": "n(n-3)/2",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Trigonometry",
+    "topic_name": "Complementary Angles sin(A) = cos(B) Identity",
+    "difficulty": "easy",
+    "question_en": "If **`sin(3x - 20°) = cos(2x + 10°)`** where `(3x - 20°)` and `(2x + 10°)` are positive acute angles, find **`x`**:",
+    "question_hi": "यदि **`sin(3x - 20°) = cos(2x + 10°)`** (न्यून कोण) हो, तो **`x`** का मान ज्ञात कीजिए:",
+    "options_en": [
+      "18°",
+      "22°",
+      "25°",
+      "20°"
+    ],
+    "options_hi": [
+      "18°",
+      "22°",
+      "25°",
+      "20°"
+    ],
+    "correct_option": 3,
+    "explanation_en": "When `sin A = cos B`, `A + B = 90°` => `(3x - 20) + (2x + 10) = 90` => `5x - 10 = 90` => `5x = 100` => **`x = 20°`**.",
+    "explanation_hi": "`3x - 20 + 2x + 10 = 90 => 5x = 100 => x = 20°`।",
+    "shortcut_en": "When `sin A = cos B`, `A + B = 90°` => `(3x - 20) + (2x + 10) = 90` => `5x - 10 = 90` => `5x = 100` => **`x = 20°`**.",
+    "shortcut_hi": "`3x - 20 + 2x + 10 = 90 => 5x = 100 => x = 20°`।",
+    "formula_text": "A + B = 90°",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Mensuration 2D",
+    "topic_name": "Equilateral Triangle Height Given Area Formula",
+    "difficulty": "easy",
+    "question_en": "If the **height (altitude)** of an equilateral triangle is **`6√3 cm`**, find its **area** (`in cm²`):",
+    "question_hi": "यदि एक समबाहु त्रिभुज की **ऊँचाई `6√3 सेमी`** हो, तो उसका **क्षेत्रफल** (`सेमी²` में) ज्ञात कीजिए:",
+    "options_en": [
+      "36√3 cm²",
+      "18√3 cm²",
+      "72√3 cm²",
+      "24√3 cm²"
+    ],
+    "options_hi": [
+      "36√3 सेमी²",
+      "18√3 सेमी²",
+      "72√3 सेमी²",
+      "24√3 सेमी²"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Altitude `h = (√3/2)a = 6√3` => side `a = 12 cm`. Area `= (√3/4)a² = (√3/4) × 144 = 36√3 cm²` (`or Area = h²/√3 = 108/√3 = 36√3`).",
+    "explanation_hi": "`h = (√3/2)a = 6√3 => a = 12`। क्षेत्रफल `= (√3/4)×12² = 36√3 सेमी²`।",
+    "shortcut_en": "Altitude `h = (√3/2)a = 6√3` => side `a = 12 cm`. Area `= (√3/4)a² = (√3/4) × 144 = 36√3 cm²` (`or Area = h²/√3 = 108/√3 = 36√3`).",
+    "shortcut_hi": "`h = (√3/2)a = 6√3 => a = 12`। क्षेत्रफल `= (√3/4)×12² = 36√3 सेमी²`।",
+    "formula_text": "Area = h² / √3",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Geometry",
+    "topic_name": "Inradius Right Triangle & Circle Chord Distance",
+    "difficulty": "easy",
+    "question_en": "A chord of length **`16 cm`** is drawn inside a circle of radius **`10 cm`**. What is the **perpendicular distance** of this chord from the centre of the circle?",
+    "question_hi": "**`10 सेमी`** त्रिज्या वाले वृत्त में **`16 सेमी`** लंबी एक जीवा खींची गई है। वृत्त के केंद्र से इस जीवा की **लंबवत दूरी** कितनी होगी?",
+    "options_en": [
+      "8 cm",
+      "6 cm",
+      "4 cm",
+      "5 cm"
+    ],
+    "options_hi": [
+      "8 सेमी",
+      "6 सेमी",
+      "4 सेमी",
+      "5 सेमी"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Perpendicular from centre bisects the chord into `8 cm + 8 cm`. Distance `d = √(10² - 8²) = √(100 - 64) = √36 = 6 cm`.",
+    "explanation_hi": "केंद्र से डाला गया लंब जीवा को समद्विभाजित (`8 सेमी`) करता है। दूरी `= √(10² - 8²) = 6 सेमी`।",
+    "shortcut_en": "Perpendicular from centre bisects the chord into `8 cm + 8 cm`. Distance `d = √(10² - 8²) = √(100 - 64) = √36 = 6 cm`.",
+    "shortcut_hi": "केंद्र से डाला गया लंब जीवा को समद्विभाजित (`8 सेमी`) करता है। दूरी `= √(10² - 8²) = 6 सेमी`।",
+    "formula_text": "√(R² - (c/2)²)",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Cube Diagonal to Total Surface Area CDS",
+    "difficulty": "easy",
+    "question_en": "The **longest diagonal (`space diagonal`)** of a cube measures **`9√3 cm`**. Calculate the **Total Surface Area (`TSA`)** of the cube:",
+    "question_hi": "एक घन के **सबसे लंबे विकर्ण** की लंबाई **`9√3 सेमी`** है। इस घन का **संपूर्ण पृष्ठीय क्षेत्रफल (`TSA`)** ज्ञात कीजिए:",
+    "options_en": [
+      "729 cm²",
+      "324 cm²",
+      "486 cm²",
+      "648 cm²"
+    ],
+    "options_hi": [
+      "729 सेमी²",
+      "324 सेमी²",
+      "486 सेमी²",
+      "648 सेमी²"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Cube diagonal `= a√3 = 9√3` => edge `a = 9 cm`. Total Surface Area `= 6a² = 6 × 81 = 486 cm²`.",
+    "explanation_hi": "`a√3 = 9√3 => a = 9 सेमी`। संपूर्ण पृष्ठीय क्षेत्रफल `= 6a² = 6 × 81 = 486 सेमी²`।",
+    "shortcut_en": "Cube diagonal `= a√3 = 9√3` => edge `a = 9 cm`. Total Surface Area `= 6a² = 6 × 81 = 486 cm²`.",
+    "shortcut_hi": "`a√3 = 9√3 => a = 9 सेमी`। संपूर्ण पृष्ठीय क्षेत्रफल `= 6a² = 6 × 81 = 486 सेमी²`।",
+    "formula_text": "d = a√3 -> TSA = 6a²",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Trigonometry",
+    "topic_name": "Converting Degrees to Radians 75 Degrees CDS",
+    "difficulty": "easy",
+    "question_en": "Express **`75°`** in **radians** (`in terms of π`):",
+    "question_hi": "**`75°`** कोण को **रेडियन (`π` के पदों में)** व्यक्त कीजिए:",
+    "options_en": [
+      "5π/6",
+      "3π/8",
+      "7π/12",
+      "5π/12"
+    ],
+    "options_hi": [
+      "5π/6",
+      "3π/8",
+      "7π/12",
+      "5π/12"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Multiply by `π / 180`: `75π / 180 = (15 × 5)π / (15 × 12) = 5π / 12` radians.",
+    "explanation_hi": "`75 × (π / 180) = 5π / 12` रेडियन।",
+    "shortcut_en": "Multiply by `π / 180`: `75π / 180 = (15 × 5)π / (15 × 12) = 5π / 12` radians.",
+    "shortcut_hi": "`75 × (π / 180) = 5π / 12` रेडियन।",
+    "formula_text": "deg × π/180",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Statistics",
+    "topic_name": "Variance & Standard Deviation Scaling CDS Easy",
+    "difficulty": "easy",
+    "question_en": "If the **Variance (`σ²`)** of a dataset is **`49`** and every observation is multiplied by **`2`** (`then +5 added`), what is the **NEW Standard Deviation (`σ'`)**?",
+    "question_hi": "यदि किसी आंकड़ा समुच्चय का **प्रसरण (`Variance`) `49`** है और प्रत्येक मान को **`2` से गुणा** कर दिया जाए (`फिर 5 जोड़ा जाए`), तो **नया मानक विचलन (`New SD`)** क्या होगा?",
+    "options_en": [
+      "7",
+      "14",
+      "98",
+      "19"
+    ],
+    "options_hi": [
+      "7",
+      "14",
+      "98",
+      "19"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Original `SD = √49 = 7`. Adding `+5` (`origin shift`) does NOT affect SD; multiplying by `2` (`scale`) multiplies SD by `|2|`: **`2 × 7 = 14`**!",
+    "explanation_hi": "प्रारंभिक `SD = √49 = 7`। जोड़ने (`+5`) से SD नहीं बदलता, परंतु `2` से गुणा करने पर `SD = 2 × 7 = 14` हो जाता है।",
+    "shortcut_en": "Original `SD = √49 = 7`. Adding `+5` (`origin shift`) does NOT affect SD; multiplying by `2` (`scale`) multiplies SD by `|2|`: **`2 × 7 = 14",
+    "shortcut_hi": "प्रारंभिक `SD = √49 = 7`। जोड़ने (`+5`) से SD नहीं बदलता, परंतु `2` से गुणा करने पर `SD = 2 × 7 = 14` हो जाता है।",
+    "formula_text": "SD unaffected by shift; scales by |k|",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Geometry",
+    "topic_name": "Parallel Lines Transversal Interior Co-interior Angles",
+    "difficulty": "easy",
+    "question_en": "Two parallel lines are cut by a transversal such that the two **consecutive interior (`co-interior`) angles** on the same side are **`(3x + 15)°`** and **`(2x + 15)°`**. Find the **smaller angle**:",
+    "question_hi": "दो समांतर रेखाओं को एक तिर्यक रेखा इस प्रकार काटती है कि एक ही ओर बने दो **अंतःकोण (`Co-interior angles`)** **`(3x + 15)°`** और **`(2x + 15)°`** हैं। इनमें से **छोटा कोण** कितना होगा?",
+    "options_en": [
+      "75°",
+      "105°",
+      "30°",
+      "60°"
+    ],
+    "options_hi": [
+      "75°",
+      "105°",
+      "30°",
+      "60°"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Co-interior angles sum to `180°`: `(3x + 15) + (2x + 15) = 180` => `5x + 30 = 180` => `x = 30`. Angles are `105°` and **`75°`**, so the smaller angle is **`75°`**.",
+    "explanation_hi": "एक ही ओर के अंतःकोणों का योग `180°`: `(3x + 15) + (2x + 15) = 180 => x = 30`। दोनों कोण `105°` व **`75°`** हैं, अतः छोटा कोण **`75°`** होगा।",
+    "shortcut_en": "Co-interior angles sum to `180°`: `(3x + 15) + (2x + 15) = 180` => `5x + 30 = 180` => `x = 30`. Angles are `105°` and **`75°`**, so the smal",
+    "shortcut_hi": "एक ही ओर के अंतःकोणों का योग `180°`: `(3x + 15) + (2x + 15) = 180 => x = 30`। दोनों कोण `105°` व **`75°`** हैं, अतः छोटा कोण **`75°`** होगा।",
+    "formula_text": "5x + 30 = 180 -> x = 30",
+    "est_time_sec": 35,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Trigonometry",
+    "topic_name": "sin^2 + cos^2 & sin^4 - cos^4 Algebraic Reduction CDS",
+    "difficulty": "moderate",
+    "question_en": "If **`sin θ + cos θ = √2 cos θ`** (`θ ≠ 90°`), find the exact value of **`cot θ`**:",
+    "question_hi": "यदि **`sin θ + cos θ = √2 cos θ`** (`θ ≠ 90°`) हो, तो **`cot θ`** का मान ज्ञात कीजिए:",
+    "options_en": [
+      "√2 - 1",
+      "1",
+      "√2 + 1",
+      "√2"
+    ],
+    "options_hi": [
+      "√2 - 1",
+      "1",
+      "√2 + 1",
+      "√2"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Divide throughout by `sin θ`: `1 + cot θ = √2 cot θ` => `cot θ (√2 - 1) = 1` => `cot θ = 1/(√2 - 1) = √2 + 1` (`after rationalizing`).",
+    "explanation_hi": "`sin θ` से भाग देने पर `1 + cot θ = √2 cot θ => cot θ = 1/(√2 - 1) = √2 + 1`।",
+    "shortcut_en": "Divide throughout by `sin θ`: `1 + cot θ = √2 cot θ` => `cot θ (√2 - 1) = 1` => `cot θ = 1/(√2 - 1) = √2 + 1` (`after rationalizing`).",
+    "shortcut_hi": "`sin θ` से भाग देने पर `1 + cot θ = √2 cot θ => cot θ = 1/(√2 - 1) = √2 + 1`।",
+    "formula_text": "1 / (√2 - 1) = √2 + 1",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Trigonometry",
+    "topic_name": "Trigonometric Series tan 1° tan 2° ... tan 89° Product",
+    "difficulty": "moderate",
+    "question_en": "Find the numerical value of **`cos²(5°) + cos²(10°) + cos²(15°) + ... + cos²(85°) + cos²(90°)`**:",
+    "question_hi": "**`cos²(5°) + cos²(10°) + cos²(15°) + ... + cos²(85°) + cos²(90°)`** का मान ज्ञात कीजिए:",
+    "options_en": [
+      "9",
+      "9.5",
+      "8",
+      "8.5"
+    ],
+    "options_hi": [
+      "9",
+      "9.5",
+      "8",
+      "8.5"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Pair `5°+85°, 10°+80°, ..., 40°+50°` (`8 pairs`, each `cos²θ + sin²θ = 1` -> sum `8`) + middle **`cos²(45°) = 0.5`** + **`cos²(90°) = 0`**. Total `= 8 + 0.5 + 0 = 8.5`.",
+    "explanation_hi": "`8` पूरक जोड़ों (`5°+85°` से `40°+50°`) का योग `= 8`, मध्य पद `cos²(45°) = 0.5` तथा `cos²(90°) = 0`। कुल योग = `8.5`।",
+    "shortcut_en": "Pair `5°+85°, 10°+80°, ..., 40°+50°` (`8 pairs`, each `cos²θ + sin²θ = 1` -> sum `8`) + middle **`cos²(45°) = 0.5`** + **`cos²(90°) = 0`**. ",
+    "shortcut_hi": "`8` पूरक जोड़ों (`5°+85°` से `40°+50°`) का योग `= 8`, मध्य पद `cos²(45°) = 0.5` तथा `cos²(90°) = 0`। कुल योग = `8.5`।",
+    "formula_text": "8 pairs × 1 + 0.5 + 0 = 8.5",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Geometry",
+    "topic_name": "Alternate Segment Theorem Tangent Chord Circle Angle",
+    "difficulty": "moderate",
+    "question_en": "Line `PT` is tangent to a circle at point `A`, and `AB` is a chord such that **`∠BAT = 58°`** (`acute`). If `C` is a point on the major arc `AB`, find **`∠ACB`**:",
+    "question_hi": "रेखा `PT` एक वृत्त को बिंदु `A` पर स्पर्श करती है और जीवा `AB` इस प्रकार है कि **`∠BAT = 58°`** है। यदि दीर्घ चाप `AB` पर कोई बिंदु `C` हो, तो **`∠ACB`** का मान क्या होगा?",
+    "options_en": [
+      "116°",
+      "58°",
+      "29°",
+      "122°"
+    ],
+    "options_hi": [
+      "116°",
+      "58°",
+      "29°",
+      "122°"
+    ],
+    "correct_option": 1,
+    "explanation_en": "By the **Alternate Segment Theorem**, the angle between a tangent and a chord through the point of contact equals the angle subtended by the chord in the **alternate segment**: `∠ACB = ∠BAT = 58°`.",
+    "explanation_hi": "एकांतर वृत्तखंड प्रमेय (`Alternate Segment Theorem`) से स्पर्श रेखा व जीवा के मध्य कोण एकांतर वृत्तखंड में बने कोण के बराबर होता है, अतः `∠ACB = 58°`।",
+    "shortcut_en": "By the **Alternate Segment Theorem**, the angle between a tangent and a chord through the point of contact equals the angle subtended by the",
+    "shortcut_hi": "एकांतर वृत्तखंड प्रमेय (`Alternate Segment Theorem`) से स्पर्श रेखा व जीवा के मध्य कोण एकांतर वृत्तखंड में बने कोण के बराबर होता है, अतः `∠A",
+    "formula_text": "Alternate Segment Theorem",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Geometry",
+    "topic_name": "Intersecting Secants External Point PA PB = PC PD Circle",
+    "difficulty": "moderate",
+    "question_en": "Two secants `PAB` and `PCD` intersect outside a circle at `P`. If **`PA = 6 cm`**, **`AB = 10 cm`**, and **`PC = 8 cm`**, find the length of chord **`CD`**:",
+    "question_hi": "दो छेदक रेखाएँ `PAB` और `PCD` वृत्त के बाहर बिंदु `P` पर प्रतिच्छेद करती हैं। यदि **`PA = 6 सेमी`**, **`AB = 10 सेमी`** तथा **`PC = 8 सेमी`** हो, तो जीवा **`CD`** की लंबाई क्या होगी?",
+    "options_en": [
+      "4 cm",
+      "12 cm",
+      "6 cm",
+      "8 cm"
+    ],
+    "options_hi": [
+      "4 सेमी",
+      "12 सेमी",
+      "6 सेमी",
+      "8 सेमी"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Intersecting Secants theorem: `PA × PB = PC × PD` => `6 × (6 + 10) = 8 × (8 + CD)` => `96 = 8(8 + CD)` => `8 + CD = 12` => **`CD = 4 cm`**.",
+    "explanation_hi": "`PA × PB = PC × PD => 6 × 16 = 8 × PD => PD = 12 सेमी`। अतः `CD = 12 - 8 = 4 सेमी`।",
+    "shortcut_en": "Intersecting Secants theorem: `PA × PB = PC × PD` => `6 × (6 + 10) = 8 × (8 + CD)` => `96 = 8(8 + CD)` => `8 + CD = 12` => **`CD = 4 cm`**.",
+    "shortcut_hi": "`PA × PB = PC × PD => 6 × 16 = 8 × PD => PD = 12 सेमी`। अतः `CD = 12 - 8 = 4 सेमी`।",
+    "formula_text": "PA·PB = PC·PD (Note PB = PA+AB)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Geometry",
+    "topic_name": "Angle Bisector Theorem Incenter ∠BIC = 90 + A/2",
+    "difficulty": "moderate",
+    "question_en": "In triangle `ABC`, the internal angle bisectors of `∠B` and `∠C` meet at incenter **`I`**. If **`∠BIC = 124°`**, find **`∠BAC`**:",
+    "question_hi": "त्रिभुज `ABC` में `∠B` व `∠C` के आंतरिक समद्विभाजक अंतःकेंद्र **`I`** पर मिलते हैं। यदि **`∠BIC = 124°`** हो, तो **`∠BAC`** का मान ज्ञात कीजिए:",
+    "options_en": [
+      "56°",
+      "34°",
+      "62°",
+      "68°"
+    ],
+    "options_hi": [
+      "56°",
+      "34°",
+      "62°",
+      "68°"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Internal bisectors formula: `∠BIC = 90° + ∠A / 2` => `124° = 90° + ∠A / 2` => `∠A / 2 = 34°` => **`∠A = 68°`**.",
+    "explanation_hi": "`∠BIC = 90° + ∠A/2 => 124° = 90° + ∠A/2 => ∠A = 2 × 34° = 68°`।",
+    "shortcut_en": "Internal bisectors formula: `∠BIC = 90° + ∠A / 2` => `124° = 90° + ∠A / 2` => `∠A / 2 = 34°` => **`∠A = 68°`**.",
+    "shortcut_hi": "`∠BIC = 90° + ∠A/2 => 124° = 90° + ∠A/2 => ∠A = 2 × 34° = 68°`।",
+    "formula_text": "∠BIC = 90° + A/2",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Geometry",
+    "topic_name": "Median Centroid 2:1 & Area of Similar Triangles CDS",
+    "difficulty": "moderate",
+    "question_en": "Two triangles `ABC` and `DEF` are similar (`ΔABC ~ ΔDEF`) with **`Area(ABC) = 196 cm²`** and **`Area(DEF) = 121 cm²`**. If side **`EF = 22 cm`**, find the corresponding side **`BC`**:",
+    "question_hi": "दो त्रिभुज `ABC` व `DEF` समरूप हैं (`ΔABC ~ ΔDEF`) जिनका क्षेत्रफल क्रमशः **`196 सेमी²`** व **`121 सेमी²`** है। यदि **`EF = 22 सेमी`** हो, तो संगत भुजा **`BC`** कितनी होगी?",
+    "options_en": [
+      "24 cm",
+      "28 cm",
+      "35.6 cm",
+      "26 cm"
+    ],
+    "options_hi": [
+      "24 सेमी",
+      "28 सेमी",
+      "35.6 सेमी",
+      "26 सेमी"
+    ],
+    "correct_option": 1,
+    "explanation_en": "`Area(ABC) / Area(DEF) = (BC / EF)²` => `196 / 121 = (BC / 22)²` => `BC / 22 = 14 / 11` => **`BC = 28 cm`**.",
+    "explanation_hi": "समरूप त्रिभुजों में क्षेत्रफलों का अनुपात संगत भुजाओं के वर्ग के बराबर होता है: `BC/22 = √(196/121) = 14/11 => BC = 28 सेमी`।",
+    "shortcut_en": "`Area(ABC) / Area(DEF) = (BC / EF)²` => `196 / 121 = (BC / 22)²` => `BC / 22 = 14 / 11` => **`BC = 28 cm`**.",
+    "shortcut_hi": "समरूप त्रिभुजों में क्षेत्रफलों का अनुपात संगत भुजाओं के वर्ग के बराबर होता है: `BC/22 = √(196/121) = 14/11 => BC = 28 सेमी`।",
+    "formula_text": "BC/EF = √(Area1/Area2)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Mensuration 2D",
+    "topic_name": "Circular Path Around Garden Area Ring Difference",
+    "difficulty": "moderate",
+    "question_en": "A circular park of radius **`21 m`** is surrounded externally by a uniform gravel path of width **`7 m`**. Find the **area of the path** (`in m²`, `π = 22/7`):",
+    "question_hi": "**`21 मीटर`** त्रिज्या वाले एक वृत्ताकार पार्क के चारों ओर बाहर **`7 मीटर` चौड़ा** रास्ता बना है। उस **रास्ते का क्षेत्रफल (`मी²`)** ज्ञात कीजिए (`π = 22/7`):",
+    "options_en": [
+      "1,540 m²",
+      "2,464 m²",
+      "1078 m²",
+      "924 m²"
+    ],
+    "options_hi": [
+      "1,540 मी²",
+      "2,464 मी²",
+      "1078 मी²",
+      "924 मी²"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Outer radius `R = 21 + 7 = 28 m`. Path Area `= π(R² - r²) = (22/7)(28² - 21²) = (22/7)(49 × 7) = 22 × 49 = 1,078 m²` (`using (R-r)(R+r) = 7 × 49`).",
+    "explanation_hi": "बाहरी त्रिज्या `R = 28 मी`। रास्ते का क्षेत्रफल `= π(R² - r²) = (22/7)(28-21)(28+21) = 22 × 49 = 1,078 मी²`।",
+    "shortcut_en": "Outer radius `R = 21 + 7 = 28 m`. Path Area `= π(R² - r²) = (22/7)(28² - 21²) = (22/7)(49 × 7) = 22 × 49 = 1,078 m²` (`using (R-r)(R+r) = 7 ",
+    "shortcut_hi": "बाहरी त्रिज्या `R = 28 मी`। रास्ते का क्षेत्रफल `= π(R² - r²) = (22/7)(28-21)(28+21) = 22 × 49 = 1,078 मी²`।",
+    "formula_text": "π(R - r)(R + r)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Mensuration 2D",
+    "topic_name": "Rhombus Diagonals Perimeter and Area Calculation",
+    "difficulty": "moderate",
+    "question_en": "The diagonals of a rhombus measure **`16 cm`** and **`30 cm`**. Find the sum of its **Perimeter (`in cm`)** and **Area (`in cm²`)** numerically (`i.e., P + A`):",
+    "question_hi": "एक समचतुर्भुज (`Rhombus`) के विकर्ण **`16 सेमी`** व **`30 सेमी`** हैं। इसके **परिमाप** और **क्षेत्रफल** का आंकिक योग (`P + A`) कितना होगा?",
+    "options_en": [
+      "308",
+      "274",
+      "296",
+      "240"
+    ],
+    "options_hi": [
+      "308",
+      "274",
+      "296",
+      "240"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Half-diagonals `= 8 cm` and `15 cm`. Side `= √(8² + 15²) = 17 cm`, so Perimeter `= 4 × 17 = 68 cm`. Area `= (1/2) × 16 × 30 = 240 cm²`. Total `68 + 240 = 308`.",
+    "explanation_hi": "अर्ध-विकर्ण `8 व 15 सेमी` => भुजा `17 सेमी`, परिमाप `= 68 सेमी`। क्षेत्रफल `= 240 सेमी²`। कुल योग `= 68 + 240 = 308`।",
+    "shortcut_en": "Half-diagonals `= 8 cm` and `15 cm`. Side `= √(8² + 15²) = 17 cm`, so Perimeter `= 4 × 17 = 68 cm`. Area `= (1/2) × 16 × 30 = 240 cm²`. Tota",
+    "shortcut_hi": "अर्ध-विकर्ण `8 व 15 सेमी` => भुजा `17 सेमी`, परिमाप `= 68 सेमी`। क्षेत्रफल `= 240 सेमी²`। कुल योग `= 68 + 240 = 308`।",
+    "formula_text": "4·√((d1/2)²+(d2/2)²) + (d1·d2)/2",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Hollow Cylinder Volume & Lateral Surface Area",
+    "difficulty": "moderate",
+    "question_en": "A hollow metallic cylindrical pipe is **`21 cm`** long with external radius **`5 cm`** and internal radius **`3 cm`**. Find the **volume of metal** (`in cm³`, `π = 22/7`):",
+    "question_hi": "**`21 सेमी`** लंबी एक खोखली धातु की बेलनाकार नली की बाहरी त्रिज्या **`5 सेमी`** व आंतरिक त्रिज्या **`3 सेमी`** है। नली में प्रयुक्त **धातु का आयतन (`सेमी³`)** ज्ञात कीजिए (`π = 22/7`):",
+    "options_en": [
+      "528 cm³",
+      "1,650 cm³",
+      "1056 cm³",
+      "924 cm³"
+    ],
+    "options_hi": [
+      "528 सेमी³",
+      "1,650 सेमी³",
+      "1056 सेमी³",
+      "924 सेमी³"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Volume `= π(R² - r²)h = (22/7) × (25 - 9) × 21 = 22 × 16 × 3 = 1,056 cm³`.",
+    "explanation_hi": "आयतन `= (22/7) × (5² - 3²) × 21 = 22 × 16 × 3 = 1,056 सेमी³`।",
+    "shortcut_en": "Volume `= π(R² - r²)h = (22/7) × (25 - 9) × 21 = 22 × 16 × 3 = 1,056 cm³`.",
+    "shortcut_hi": "आयतन `= (22/7) × (5² - 3²) × 21 = 22 × 16 × 3 = 1,056 सेमी³`।",
+    "formula_text": "π(R² - r²)h",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Cone Curved Surface Area Slant Height 3-4-5 Triplet",
+    "difficulty": "moderate",
+    "question_en": "A right circular conical tent has vertical height **`24 m`** and base radius **`7 m`**. How many square meters of canvas (`Curved Surface Area`) are needed to make it (`π = 22/7`)?",
+    "question_hi": "एक लम्बवृत्तीय शंक्वाकार तंबू की ऊर्ध्वाधर ऊँचाई **`24 मीटर`** व आधार त्रिज्या **`7 मीटर`** है। इसे बनाने हेतु कितने वर्ग मीटर कैनवास (**वक्र पृष्ठीय क्षेत्रफल**) की आवश्यकता होगी (`π = 22/7`)?",
+    "options_en": [
+      "528 m²",
+      "704 m²",
+      "550 m²",
+      "385 m²"
+    ],
+    "options_hi": [
+      "528 मी²",
+      "704 मी²",
+      "550 मी²",
+      "385 मी²"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Slant height `l = √(7² + 24²) = 25 m`. Canvas area `= πrl = (22/7) × 7 × 25 = 550 m²`.",
+    "explanation_hi": "तिर्यक ऊँचाई `l = √(7² + 24²) = 25 मी`। वक्र पृष्ठ `= πrl = 22 × 25 = 550 मी²`।",
+    "shortcut_en": "Slant height `l = √(7² + 24²) = 25 m`. Canvas area `= πrl = (22/7) × 7 × 25 = 550 m²`.",
+    "shortcut_hi": "तिर्यक ऊँचाई `l = √(7² + 24²) = 25 मी`। वक्र पृष्ठ `= πrl = 22 × 25 = 550 मी²`।",
+    "formula_text": "l=√(r²+h²)=25 -> CSA=πrl",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Trigonometry",
+    "topic_name": "Algebraic Elimination sec theta and tan theta Ratio",
+    "difficulty": "moderate",
+    "question_en": "If **`x = a sec θ`** and **`y = b tan θ`**, simplify **`(x²/a²) - (y²/b²)`**:",
+    "question_hi": "यदि **`x = a sec θ`** तथा **`y = b tan θ`** हो, तो **`(x²/a²) - (y²/b²)`** का मान क्या होगा?",
+    "options_en": [
+      "1",
+      "0",
+      "-1",
+      "2"
+    ],
+    "options_hi": [
+      "1",
+      "0",
+      "-1",
+      "2"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Substitute directly: `(x²/a²) - (y²/b²) = sec²θ - tan²θ = 1`.",
+    "explanation_hi": "`sec²θ - tan²θ = 1` सर्वसमिका से मान सदैव **`1`** होगा।",
+    "shortcut_en": "Substitute directly: `(x²/a²) - (y²/b²) = sec²θ - tan²θ = 1`.",
+    "shortcut_hi": "`sec²θ - tan²θ = 1` सर्वसमिका से मान सदैव **`1`** होगा।",
+    "formula_text": "sec²θ - tan²θ = 1",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Heights & Distances",
+    "topic_name": "Two Observation Angles Distance Moving Toward Tower",
+    "difficulty": "moderate",
+    "question_en": "From a point on level ground, the angle of elevation of the top of a tower is **`30°`**. Moving **`40 m`** closer toward the foot of the tower, the angle of elevation becomes **`60°`**. Find the **height of the tower**:",
+    "question_hi": "समतल भूमि के एक बिंदु से एक मीनार के शीर्ष का उन्नयन कोण **`30°`** है। मीनार के आधार की ओर **`40 मीटर`** बढ़ने पर उन्नयन कोण **`60°`** हो जाता है। **मीनार की ऊँचाई** क्या होगी?",
+    "options_en": [
+      "40√3 m",
+      "20√3 m",
+      "20 m",
+      "40/√3 m"
+    ],
+    "options_hi": [
+      "40√3 मी",
+      "20√3 मी",
+      "20 मी",
+      "40/√3 मी"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Distance `d = h(cot 30° - cot 60°) = h(√3 - 1/√3) = 2h / √3 = 40` => **`h = 20√3 m`**. (`Shortcut: in 30°->60°, near segment = d/2 = 20 m -> h = 20√3 m!`).",
+    "explanation_hi": "`d = h(cot 30° - cot 60°) => 40 = 2h/√3 => h = 20√3 मीटर`।",
+    "shortcut_en": "Distance `d = h(cot 30° - cot 60°) = h(√3 - 1/√3) = 2h / √3 = 40` => **`h = 20√3 m`**. (`Shortcut: in 30°->60°, near segment = d/2 = 20 m ->",
+    "shortcut_hi": "`d = h(cot 30° - cot 60°) => 40 = 2h/√3 => h = 20√3 मीटर`।",
+    "formula_text": "30°->60°: h = (d/2)√3",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Geometry",
+    "topic_name": "Cyclic Quadrilateral Opposite Angles Ratio Circle",
+    "difficulty": "moderate",
+    "question_en": "In a cyclic quadrilateral `ABCD`, side `AB` is a diameter of the circle and **`∠ADC = 128°`**. Find **`∠BAC`**:",
+    "question_hi": "एक चक्रीय चतुर्भुज `ABCD` में भुजा `AB` वृत्त का व्यास है तथा **`∠ADC = 128°`** है। **`∠BAC`** का मान ज्ञात कीजिए:",
+    "options_en": [
+      "52°",
+      "42°",
+      "64°",
+      "38°"
+    ],
+    "options_hi": [
+      "52°",
+      "42°",
+      "64°",
+      "38°"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Cyclic property: `∠ABC = 180° - 128° = 52°`. Angle in semicircle `∠ACB = 90°`. Therefore in `ΔABC`: `∠BAC = 180° - 90° - 52° = 38°`!",
+    "explanation_hi": "चक्रीय गुण से `∠ABC = 180° - 128° = 52°`, तथा अर्धवृत्त का कोण `∠ACB = 90°`। अतः `∠BAC = 90° - 52° = 38°`।",
+    "shortcut_en": "Cyclic property: `∠ABC = 180° - 128° = 52°`. Angle in semicircle `∠ACB = 90°`. Therefore in `ΔABC`: `∠BAC = 180° - 90° - 52° = 38°`!",
+    "shortcut_hi": "चक्रीय गुण से `∠ABC = 180° - 128° = 52°`, तथा अर्धवृत्त का कोण `∠ACB = 90°`। अतः `∠BAC = 90° - 52° = 38°`।",
+    "formula_text": "∠BAC = 90° - (180° - ∠ADC)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Geometry",
+    "topic_name": "Two Tangents External Point Angle ∠APB vs ∠AOB",
+    "difficulty": "moderate",
+    "question_en": "Two tangents `PA` and `PB` are drawn from an external point `P` to a circle with centre `O`. If the angle between the tangents **`∠APB = 72°`**, find **`∠OAB`**:",
+    "question_hi": "केंद्र `O` वाले वृत्त पर बाह्य बिंदु `P` से दो स्पर्श रेखाएँ `PA` और `PB` खींची गई हैं। यदि **`∠APB = 72°`** हो, तो **`∠OAB`** का मान क्या होगा?",
+    "options_en": [
+      "54°",
+      "18°",
+      "36°",
+      "108°"
+    ],
+    "options_hi": [
+      "54°",
+      "18°",
+      "36°",
+      "108°"
+    ],
+    "correct_option": 2,
+    "explanation_en": "`∠AOB = 180° - 72° = 108°`. Since `OA = OB` (radii), `ΔOAB` is isosceles: `∠OAB = (180° - 108°)/2 = 36°` (`Shortcut: ∠OAB = ∠APB / 2!`).",
+    "explanation_hi": "`∠AOB = 180° - 72° = 108°`। समद्विबाहु `ΔOAB` में `∠OAB = (180°-108°)/2 = 36°` (`शॉर्टकट: ∠APB / 2`)।",
+    "shortcut_en": "`∠AOB = 180° - 72° = 108°`. Since `OA = OB` (radii), `ΔOAB` is isosceles: `∠OAB = (180° - 108°)/2 = 36°` (`Shortcut: ∠OAB = ∠APB / 2!`).",
+    "shortcut_hi": "`∠AOB = 180° - 72° = 108°`। समद्विबाहु `ΔOAB` में `∠OAB = (180°-108°)/2 = 36°` (`शॉर्टकट: ∠APB / 2`)।",
+    "formula_text": "∠OAB = ∠APB / 2",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Coordinate Geometry",
+    "topic_name": "Distance Between Points & Collinear Area Zero Triangle",
+    "difficulty": "moderate",
+    "question_en": "Find the **distance between points `(-4, 7)` and `(4, -8)`** AND determine if **`(0, 0)`** is closer to `(4, -8)` than `(-4, 7)`:",
+    "question_hi": "दो बिंदुओं **`(-4, 7)`** और **`(4, -8)`** के बीच की **सटीक दूरी** ज्ञात कीजिए:",
+    "options_en": [
+      "15 units",
+      "17 units",
+      "23 units",
+      "13 units"
+    ],
+    "options_hi": [
+      "15 इकाई",
+      "17 इकाई",
+      "23 इकाई",
+      "13 इकाई"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Distance `= √[(4 - (-4))² + (-8 - 7)²] = √(8² + (-15)²) = √(64 + 225) = √289 = 17 units`.",
+    "explanation_hi": "दूरी `= √[(4+4)² + (-8-7)²] = √(8² + 15²) = √289 = 17 इकाई`।",
+    "shortcut_en": "Distance `= √[(4 - (-4))² + (-8 - 7)²] = √(8² + (-15)²) = √(64 + 225) = √289 = 17 units`.",
+    "shortcut_hi": "दूरी `= √[(4+4)² + (-8-7)²] = √(8² + 15²) = √289 = 17 इकाई`।",
+    "formula_text": "√(8² + 15²) = 17",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Statistics",
+    "topic_name": "Median of Grouped Frequency Class Interval CDS",
+    "difficulty": "moderate",
+    "question_en": "Find the **Median** of the following `9` ungrouped observations: **`18, 25, 12, 30, 15, 22, 19, 28, 14`** — after arranging, what is the **difference between the Median and the Range**?",
+    "question_hi": "निम्नलिखित `9` प्रेक्षणों **`18, 25, 12, 30, 15, 22, 19, 28, 14`** की **माध्यिका (`Median`)** और **परिसर (`Range`)** का अंतर (`|Range - Median|`) ज्ञात कीजिए:",
+    "options_en": [
+      "3",
+      "19",
+      "18",
+      "1"
+    ],
+    "options_hi": [
+      "3",
+      "19",
+      "18",
+      "1"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Sorted: `12, 14, 15, 18, [19], 22, 25, 28, 30`. Median (`5th term`) `= 19`. Range `= Max - Min = 30 - 12 = 18`. Difference `= |18 - 19| = 1`.",
+    "explanation_hi": "आरोही क्रम: `12, 14, 15, 18, [19], 22, 25, 28, 30` -> माध्यिका `19`, परिसर `30 - 12 = 18`, अंतर `= 1`।",
+    "shortcut_en": "Sorted: `12, 14, 15, 18, [19], 22, 25, 28, 30`. Median (`5th term`) `= 19`. Range `= Max - Min = 30 - 12 = 18`. Difference `= |18 - 19| = 1`",
+    "shortcut_hi": "आरोही क्रम: `12, 14, 15, 18, [19], 22, 25, 28, 30` -> माध्यिका `19`, परिसर `30 - 12 = 18`, अंतर `= 1`।",
+    "formula_text": "Median=19, Range=18 -> Diff=1",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Hemisphere Total Surface Area vs Sphere Ratio",
+    "difficulty": "moderate",
+    "question_en": "What is the ratio of the **Total Surface Area (`TSA`) of a solid hemisphere** of radius `r` to the **Total Surface Area of a solid sphere** of the **SAME radius `r`**?",
+    "question_hi": "समान त्रिज्या `r` वाले एक **ठोस अर्धगोले के संपूर्ण पृष्ठीय क्षेत्रफल** और एक **ठोस गोले के संपूर्ण पृष्ठीय क्षेत्रफल** का अनुपात क्या होगा?",
+    "options_en": [
+      "3 : 4",
+      "1 : 2",
+      "2 : 3",
+      "3 : 2"
+    ],
+    "options_hi": [
+      "3 : 4",
+      "1 : 2",
+      "2 : 3",
+      "3 : 2"
+    ],
+    "correct_option": 0,
+    "explanation_en": "Hemisphere TSA `= 2πr² + πr² = 3πr²` (includes flat circular base!). Sphere TSA `= 4πr²`. Ratio `= 3 : 4`.",
+    "explanation_hi": "अर्धगोले का TSA `= 3πr²` व गोले का TSA `= 4πr²`। अनुपात `= 3 : 4`।",
+    "shortcut_en": "Hemisphere TSA `= 2πr² + πr² = 3πr²` (includes flat circular base!). Sphere TSA `= 4πr²`. Ratio `= 3 : 4`.",
+    "shortcut_hi": "अर्धगोले का TSA `= 3πr²` व गोले का TSA `= 4πr²`। अनुपात `= 3 : 4`।",
+    "formula_text": "3πr² : 4πr² = 3 : 4",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Trigonometry",
+    "topic_name": "Maximum & Minimum Value of a sin x + b cos x CDS",
+    "difficulty": "moderate",
+    "question_en": "Find the **minimum** and **maximum** values respectively of **`3 sin θ + 4 cos θ + 7`** for real `θ`:",
+    "question_hi": "वास्तविक `θ` के लिए **`3 sin θ + 4 cos θ + 7`** का क्रमशः **न्यूनतम व अधिकतम मान** क्या होगा?",
+    "options_en": [
+      "0 and 14",
+      "2 and 12",
+      "3 and 11",
+      "-5 and +5"
+    ],
+    "options_hi": [
+      "0 तथा 14",
+      "2 तथा 12",
+      "3 तथा 11",
+      "-5 तथा +5"
+    ],
+    "correct_option": 1,
+    "explanation_en": "`a sin θ + b cos θ` lies in `[-√(a²+b²), +√(a²+b²)]` = `[-5, +5]`. Adding `+7` shifts the range to `[7 - 5, 7 + 5] = [2, 12]`.",
+    "explanation_hi": "`3 sin θ + 4 cos θ` की सीमा `[-√(3²+4²), +√(3²+4²)] = [-5, +5]`। इसमें `7` जोड़ने पर सीमा **`2` तथा `12`** होगी।",
+    "shortcut_en": "`a sin θ + b cos θ` lies in `[-√(a²+b²), +√(a²+b²)]` = `[-5, +5]`. Adding `+7` shifts the range to `[7 - 5, 7 + 5] = [2, 12]`.",
+    "shortcut_hi": "`3 sin θ + 4 cos θ` की सीमा `[-√(3²+4²), +√(3²+4²)] = [-5, +5]`। इसमें `7` जोड़ने पर सीमा **`2` तथा `12`** होगी।",
+    "formula_text": "c ± √(a² + b²)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Mensuration 2D",
+    "topic_name": "Wheel Revolutions Covering Distance 1.76 km CDS",
+    "difficulty": "moderate",
+    "question_en": "The diameter of a military truck wheel is **`70 cm`**. How many **complete revolutions** will it make to cover a distance of **`1.76 km`** (`take π = 22/7`)?",
+    "question_hi": "एक सैन्य ट्रक के पहिये का व्यास **`70 सेमी`** है। **`1.76 किमी`** की दूरी तय करने में यह पहिया **कितने पूरे चक्कर** लगाएगा (`π = 22/7`)?",
+    "options_en": [
+      "400",
+      "1,000",
+      "1,600",
+      "800"
+    ],
+    "options_hi": [
+      "400",
+      "1,000",
+      "1,600",
+      "800"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Circumference `= πd = (22/7) × 70 = 220 cm = 2.2 m`. Total distance `= 1,760 m`. Revolutions `= 1760 / 2.2 = 800`.",
+    "explanation_hi": "परिधि `= (22/7) × 70 = 220 सेमी = 2.2 मी`। चक्कर `= 1760 / 2.2 = 800`।",
+    "shortcut_en": "Circumference `= πd = (22/7) × 70 = 220 cm = 2.2 m`. Total distance `= 1,760 m`. Revolutions `= 1760 / 2.2 = 800`.",
+    "shortcut_hi": "परिधि `= (22/7) × 70 = 220 सेमी = 2.2 मी`। चक्कर `= 1760 / 2.2 = 800`।",
+    "formula_text": "Dist / (π d)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Geometry",
+    "topic_name": "Exterior Angle Bisector Triangle ∠BOC = 90 - A/2",
+    "difficulty": "moderate",
+    "question_en": "In `ΔPQR`, sides `PQ` and `PR` are produced to `S` and `T` respectively. The **external angle bisectors** of `∠SQR` and `∠TRQ` meet at `O`. If **`∠P = 64°`**, find **`∠QOR`**:",
+    "question_hi": "`ΔPQR` की भुजाएँ `PQ` व `PR` आगे बढ़ाने पर बने बाह्य कोणों `∠SQR` व `∠TRQ` के समद्विभाजक `O` पर मिलते हैं। यदि **`∠P = 64°`** हो, तो **`∠QOR`** ज्ञात कीजिए:",
+    "options_en": [
+      "58°",
+      "122°",
+      "64°",
+      "32°"
+    ],
+    "options_hi": [
+      "58°",
+      "122°",
+      "64°",
+      "32°"
+    ],
+    "correct_option": 0,
+    "explanation_en": "External angle bisectors formula: `∠QOR = 90° - ∠P / 2 = 90° - 32° = 58°`.",
+    "explanation_hi": "बाह्य समद्विभाजकों के मध्य कोण `= 90° - ∠P/2 = 90° - 32° = 58°`।",
+    "shortcut_en": "External angle bisectors formula: `∠QOR = 90° - ∠P / 2 = 90° - 32° = 58°`.",
+    "shortcut_hi": "बाह्य समद्विभाजकों के मध्य कोण `= 90° - ∠P/2 = 90° - 32° = 58°`।",
+    "formula_text": "90° - P/2 = 58°",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Cube Cut Into Identical Small Cubes Painted Faces",
+    "difficulty": "moderate",
+    "question_en": "A solid painted wooden cube of side **`5 cm`** is cut into **`125` identical `1 cm`** unit cubes. How many small cubes have **EXACTLY TWO faces painted**?",
+    "question_hi": "**`5 सेमी`** भुजा वाले एक रंगे हुए ठोस घन को **`1 सेमी`** भुजा वाले **`125` छोटे घनों** में काटा जाता है। **ठीक दो सतह रंगी हुई** छोटे घनों की संख्या कितनी होगी?",
+    "options_en": [
+      "54",
+      "36",
+      "8",
+      "27"
+    ],
+    "options_hi": [
+      "54",
+      "36",
+      "8",
+      "27"
+    ],
+    "correct_option": 1,
+    "explanation_en": "For `n = 5/1 = 5`: **3 faces** = `8` corners; **2 faces** = `12(n - 2) = 12 × 3 = 36` (edges); **1 face** = `6(n - 2)² = 54`; **0 faces** = `(n - 2)³ = 27`. (`8+36+54+27 = 125!`).",
+    "explanation_hi": "`n = 5` के लिए `2` सतह रंगे घन `= 12(n - 2) = 12 × 3 = 36`।",
+    "shortcut_en": "For `n = 5/1 = 5`: **3 faces** = `8` corners; **2 faces** = `12(n - 2) = 12 × 3 = 36` (edges); **1 face** = `6(n - 2)² = 54`; **0 faces** = ",
+    "shortcut_hi": "`n = 5` के लिए `2` सतह रंगे घन `= 12(n - 2) = 12 × 3 = 36`।",
+    "formula_text": "2 painted faces = 12(n - 2)",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Mensuration 2D",
+    "topic_name": "Four Equal Circles Enclosed Area Touching Externally",
+    "difficulty": "moderate",
+    "question_en": "Four identical circles of radius **`7 cm`** touch each other externally so that their centres form a square. Find the **area enclosed BETWEEN the four circles** (`π = 22/7`):",
+    "question_hi": "**`7 सेमी`** त्रिज्या वाले चार समान वृत्त परस्पर बाह्य रूप से स्पर्श करते हैं जिनके केंद्र एक वर्ग बनाते हैं। इन **चारों वृत्तों के बीच घिरे भाग का क्षेत्रफल** क्या होगा (`π = 22/7`)?",
+    "options_en": [
+      "154 cm²",
+      "196 cm²",
+      "42 cm²",
+      "84 cm²"
+    ],
+    "options_hi": [
+      "154 सेमी²",
+      "196 सेमी²",
+      "42 सेमी²",
+      "84 सेमी²"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Square side `= 2r = 14 cm` -> Square Area `= 14² = 196 cm²`. Inside lie four `90°` quadrants = `1` full circle of area `πr² = (22/7) × 49 = 154 cm²`. Enclosed gap `= 196 - 154 = 42 cm²` (`= (4 - π)r² = (6/7)r²`)!",
+    "explanation_hi": "वर्ग का क्षेत्रफल `= 14² = 196 सेमी²` और `4` चतुर्थांश (`1` वृत्त) का क्षेत्रफल `= 154 सेमी²`। बीच का क्षेत्रफल `= 196 - 154 = 42 सेमी²`।",
+    "shortcut_en": "Square side `= 2r = 14 cm` -> Square Area `= 14² = 196 cm²`. Inside lie four `90°` quadrants = `1` full circle of area `πr² = (22/7) × 49 = ",
+    "shortcut_hi": "वर्ग का क्षेत्रफल `= 14² = 196 सेमी²` और `4` चतुर्थांश (`1` वृत्त) का क्षेत्रफल `= 154 सेमी²`। बीच का क्षेत्रफल `= 196 - 154 = 42 सेमी²`।",
+    "formula_text": "(4 - π)r² = (6/7)r²",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Trigonometry",
+    "topic_name": "sin A + cosec A = 2 Power n Reduction",
+    "difficulty": "moderate",
+    "question_en": "If **`sin θ + cosec θ = 2`**, find the exact value of **`sin²⁰²⁵θ + cosec²⁰²⁶θ`**:",
+    "question_hi": "यदि **`sin θ + cosec θ = 2`** हो, तो **`sin²⁰²⁵θ + cosec²⁰²⁶θ`** का मान क्या होगा?",
+    "options_en": [
+      "0",
+      "1",
+      "4",
+      "2"
+    ],
+    "options_hi": [
+      "0",
+      "1",
+      "4",
+      "2"
+    ],
+    "correct_option": 3,
+    "explanation_en": "`x + 1/x = 2` holds strictly when `x = 1` (`sin θ = 1 => θ = 90°`). Thus `1²⁰²⁵ + 1²⁰²⁶ = 1 + 1 = 2`.",
+    "explanation_hi": "`sin θ + 1/sin θ = 2` तभी संभव है जब `sin θ = 1` हो। अतः `1²⁰²⁵ + 1²⁰²⁶ = 2`।",
+    "shortcut_en": "`x + 1/x = 2` holds strictly when `x = 1` (`sin θ = 1 => θ = 90°`). Thus `1²⁰²⁵ + 1²⁰²⁶ = 1 + 1 = 2`.",
+    "shortcut_hi": "`sin θ + 1/sin θ = 2` तभी संभव है जब `sin θ = 1` हो। अतः `1²⁰²⁵ + 1²⁰²⁶ = 2`।",
+    "formula_text": "sin θ = 1 -> 1+1 = 2",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Geometry",
+    "topic_name": "Quadrilateral Midpoint Area & Trapezium Diagonals Line",
+    "difficulty": "moderate",
+    "question_en": "In trapezium `ABCD` (`AB || DC`), **`AB = 24 cm`** and **`DC = 14 cm`**. Find the length of the line segment joining the **midpoints of its two DIAGONALS (`AC` and `BD`)**:",
+    "question_hi": "समलंब चतुर्भुज `ABCD` (`AB || DC`) में **`AB = 24 सेमी`** व **`DC = 14 सेमी`** है। इसके **दोनों विकर्णों (`AC` व `BD`) के मध्य बिंदुओं को मिलाने वाले रेखाखंड** की लंबाई क्या होगी?",
+    "options_en": [
+      "19 cm",
+      "5 cm",
+      "10 cm",
+      "38 cm"
+    ],
+    "options_hi": [
+      "19 सेमी",
+      "5 सेमी",
+      "10 सेमी",
+      "38 सेमी"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Trapezium theorem: Segment joining midpoints of **non-parallel sides** `= (AB + DC)/2 = 19 cm`, whereas segment joining midpoints of **diagonals** `= |AB - DC|/2 = (24 - 14)/2 = 5 cm`!",
+    "explanation_hi": "विकर्णों के मध्य बिंदुओं को जोड़ने वाले रेखाखंड की लंबाई `= |AB - DC|/2 = (24 - 14)/2 = 5 सेमी` (`जबकि असमांतर भुजाओं के मध्य बिंदु = (AB+DC)/2`)।",
+    "shortcut_en": "Trapezium theorem: Segment joining midpoints of **non-parallel sides** `= (AB + DC)/2 = 19 cm`, whereas segment joining midpoints of **diago",
+    "shortcut_hi": "विकर्णों के मध्य बिंदुओं को जोड़ने वाले रेखाखंड की लंबाई `= |AB - DC|/2 = (24 - 14)/2 = 5 सेमी` (`जबकि असमांतर भुजाओं के मध्य बिंदु = (AB+DC",
+    "formula_text": "Midpoints of diagonals = (AB - DC)/2",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Right Circular Cylinder Volume Max Change Percentage",
+    "difficulty": "moderate",
+    "question_en": "If the **radius** of a right circular cylinder is increased by **`20%`** and its **height** is decreased by **`25%`**, find the net **percentage change in its Volume**:",
+    "question_hi": "यदि एक लम्बवृत्तीय बेलन की **त्रिज्या में `20%` की वृद्धि** और **ऊँचाई में `25%` की कमी** की जाए, तो उसके **आयतन में कुल प्रतिशत परिवर्तन** क्या होगा?",
+    "options_en": [
+      "8% increase",
+      "8% decrease",
+      "5% decrease",
+      "15% increase"
+    ],
+    "options_hi": [
+      "8% वृद्धि",
+      "8% कमी",
+      "5% कमी",
+      "15% वृद्धि"
+    ],
+    "correct_option": 0,
+    "explanation_en": "`V ∝ r²h`. Factor `= (1.20)² × (0.75) = 1.44 × 0.75 = 1.08`, meaning **`+8%` (`8% increase`)**!",
+    "explanation_hi": "नया आयतन गुणक `= (1.2)² × 0.75 = 1.44 × 0.75 = 1.08` => **`8% वृद्धि`**।",
+    "shortcut_en": "`V ∝ r²h`. Factor `= (1.20)² × (0.75) = 1.44 × 0.75 = 1.08`, meaning **`+8%` (`8% increase`)**!",
+    "shortcut_hi": "नया आयतन गुणक `= (1.2)² × 0.75 = 1.44 × 0.75 = 1.08` => **`8% वृद्धि`**।",
+    "formula_text": "1.2² × 0.75 = 1.08 -> +8%",
+    "est_time_sec": 55,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Trigonometry",
+    "topic_name": "sin^6 + cos^6 Identity Reduction CDS Hard",
+    "difficulty": "hard",
+    "question_en": "Simplify **`2(sin⁶θ + cos⁶θ) - 3(sin⁴θ + cos⁴θ) + 1`**:",
+    "question_hi": "**`2(sin⁶θ + cos⁶θ) - 3(sin⁴θ + cos⁴θ) + 1`** को सरल करने पर क्या प्राप्त होगा?",
+    "options_en": [
+      "1",
+      "-1",
+      "2",
+      "0"
+    ],
+    "options_hi": [
+      "1",
+      "-1",
+      "2",
+      "0"
+    ],
+    "correct_option": 3,
+    "explanation_en": "Recall `sin⁶θ + cos⁶θ = 1 - 3sin²θ cos²θ` and `sin⁴θ + cos⁴θ = 1 - 2sin²θ cos²θ`. Then `2(1 - 3k) - 3(1 - 2k) + 1 = 2 - 6k - 3 + 6k + 1 = 0`!",
+    "explanation_hi": "`2(1 - 3k) - 3(1 - 2k) + 1 = 2 - 3 + 1 = 0` (जहाँ `k = sin²θ cos²θ`)।",
+    "shortcut_en": "Recall `sin⁶θ + cos⁶θ = 1 - 3sin²θ cos²θ` and `sin⁴θ + cos⁴θ = 1 - 2sin²θ cos²θ`. Then `2(1 - 3k) - 3(1 - 2k) + 1 = 2 - 6k - 3 + 6k + 1 = 0`",
+    "shortcut_hi": "`2(1 - 3k) - 3(1 - 2k) + 1 = 2 - 3 + 1 = 0` (जहाँ `k = sin²θ cos²θ`)।",
+    "formula_text": "2(1-3k)-3(1-2k)+1 = 0",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Geometry",
+    "topic_name": "Direct Common Tangent Two Circles Touching Externally",
+    "difficulty": "hard",
+    "question_en": "Two circles of radii **`9 cm`** and **`4 cm`** touch each other **externally**. Find the exact length of their **Direct Common Tangent (`PQ`)**:",
+    "question_hi": "**`9 सेमी`** और **`4 सेमी`** त्रिज्या वाले दो वृत्त एक-दूसरे को **बाह्य रूप से स्पर्श** करते हैं। उनकी **उभयनिष्ठ अनुस्पर्श रेखा (`Direct Common Tangent`)** की लंबाई क्या होगी?",
+    "options_en": [
+      "13 cm",
+      "5 cm",
+      "12 cm",
+      "6 cm"
+    ],
+    "options_hi": [
+      "13 सेमी",
+      "5 सेमी",
+      "12 सेमी",
+      "6 सेमी"
+    ],
+    "correct_option": 2,
+    "explanation_en": "General DCT formula `= √(d² - (R - r)²)`. When circles touch externally, `d = R + r`, simplifying cleanly to **`2√(Rr) = 2√(9 × 4) = 2 × 6 = 12 cm`**!",
+    "explanation_hi": "बाह्य स्पर्श पर `d = R + r` होता है, अतः `DCT = 2√(Rr) = 2√(9×4) = 12 सेमी`।",
+    "shortcut_en": "General DCT formula `= √(d² - (R - r)²)`. When circles touch externally, `d = R + r`, simplifying cleanly to **`2√(Rr) = 2√(9 × 4) = 2 × 6 =",
+    "shortcut_hi": "बाह्य स्पर्श पर `d = R + r` होता है, अतः `DCT = 2√(Rr) = 2√(9×4) = 12 सेमी`।",
+    "formula_text": "External touch DCT = 2√(R·r)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Cone Cut Parallel to Base Half Height Volume Ratio",
+    "difficulty": "hard",
+    "question_en": "A right circular cone is cut by a plane parallel to its base at **half its height (`h/2`)** into a small upper cone and a lower frustum. What is the **ratio of the volume of the small upper cone to the lower frustum**?",
+    "question_hi": "एक लम्बवृत्तीय शंकु को उसके आधार के समांतर **आधी ऊँचाई (`h/2`)** से काटा जाता है। ऊपरी **छोटे शंकु के आयतन** और निचले **छिन्नक (`Frustum`) के आयतन** का अनुपात क्या होगा?",
+    "options_en": [
+      "1 : 7",
+      "1 : 8",
+      "1 : 4",
+      "1 : 3"
+    ],
+    "options_hi": [
+      "1 : 7",
+      "1 : 8",
+      "1 : 4",
+      "1 : 3"
+    ],
+    "correct_option": 0,
+    "explanation_en": "By similarity, linear ratio `1 : 2` => volume ratio `(1/2)³ = 1 : 8` (`small cone = 1 part, total original cone = 8 parts`). Thus **Frustum = `8 - 1 = 7 parts`** => **`1 : 7`**!",
+    "explanation_hi": "समरूपता से आयतन अनुपात `= (1/2)³ = 1 : 8`। अतः छिन्नक `= 8 - 1 = 7 भाग` => छोटे शंकु व छिन्नक का अनुपात **`1 : 7`**।",
+    "shortcut_en": "By similarity, linear ratio `1 : 2` => volume ratio `(1/2)³ = 1 : 8` (`small cone = 1 part, total original cone = 8 parts`). Thus **Frustum ",
+    "shortcut_hi": "समरूपता से आयतन अनुपात `= (1/2)³ = 1 : 8`। अतः छिन्नक `= 8 - 1 = 7 भाग` => छोटे शंकु व छिन्नक का अनुपात **`1 : 7`**।",
+    "formula_text": "Cone : Frustum = 1 : (2³ - 1) = 1 : 7",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Sphere Surrounded or Cube Inscribed Maximum Sphere Radius",
+    "difficulty": "hard",
+    "question_en": "A right circular cylinder is **circumscribed** tightly around a solid sphere of radius `R` (`cylinder height = 2R, radius = R`), and a solid cone of base radius `R` and height `2R` is compared. What is the ratio **Volume(Cone) : Volume(Sphere) : Volume(Cylinder)**?",
+    "question_hi": "त्रिज्या `R` वाले एक ठोस गोले के परिगत (`Circumscribed`) एक बेलन (`त्रिज्या R, ऊँचाई 2R`) और समान आधार व ऊँचाई (`R, 2R`) वाला एक शंकु है। **शंकु : गोला : बेलन** के आयतनों का अनुपात क्या होगा?",
+    "options_en": [
+      "1 : 3 : 4",
+      "1 : 2 : 3",
+      "2 : 3 : 4",
+      "1 : 4 : 6"
+    ],
+    "options_hi": [
+      "1 : 3 : 4",
+      "1 : 2 : 3",
+      "2 : 3 : 4",
+      "1 : 4 : 6"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Archimedes' classic theorem (`h = 2R`): `V_cone = (1/3)πR²(2R) = (2/3)πR³`; `V_sphere = (4/3)πR³`; `V_cylinder = πR²(2R) = (6/3)πR³`. Ratio **`2 : 4 : 6 = 1 : 2 : 3`**!",
+    "explanation_hi": "आर्किमिडीज प्रमेय (`h = 2R`): `शंकु : गोला : बेलन = 2/3 : 4/3 : 2 = 1 : 2 : 3`।",
+    "shortcut_en": "Archimedes' classic theorem (`h = 2R`): `V_cone = (1/3)πR²(2R) = (2/3)πR³`; `V_sphere = (4/3)πR³`; `V_cylinder = πR²(2R) = (6/3)πR³`. Ratio ",
+    "shortcut_hi": "आर्किमिडीज प्रमेय (`h = 2R`): `शंकु : गोला : बेलन = 2/3 : 4/3 : 2 = 1 : 2 : 3`।",
+    "formula_text": "Archimedes 1 : 2 : 3",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Geometry",
+    "topic_name": "Intersecting Chords Inside Circle + Stewart/Appollonius Median",
+    "difficulty": "hard",
+    "question_en": "In `ΔABC`, side lengths are **`AB = 7 cm`**, **`BC = 8 cm`**, and **`AC = 9 cm`**. Using **Apollonius's Theorem**, find the exact length of the median **`AD`** drawn to side `BC`:",
+    "question_hi": "त्रिभुज `ABC` में **`AB = 7 सेमी`**, **`BC = 8 सेमी`** व **`AC = 9 सेमी`** हैं। **अपोलोनियस प्रमेय (`Apollonius's Theorem`)** से भुजा `BC` पर खींची गई माध्यिका **`AD`** की लंबाई ज्ञात कीजिए:",
+    "options_en": [
+      "8 cm",
+      "7 cm",
+      "6 cm",
+      "9 cm"
+    ],
+    "options_hi": [
+      "8 सेमी",
+      "7 सेमी",
+      "6 सेमी",
+      "9 सेमी"
+    ],
+    "correct_option": 1,
+    "explanation_en": "Apollonius's Theorem: `AB² + AC² = 2(AD² + BD²)` where `BD = BC/2 = 4`. Thus `49 + 81 = 2(AD² + 16)` => `65 = AD² + 16` => `AD² = 49` => **`AD = 7 cm`**!",
+    "explanation_hi": "`AB² + AC² = 2(AD² + BD²) => 49 + 81 = 2(AD² + 16) => AD² = 65 - 16 = 49 => AD = 7 सेमी`।",
+    "shortcut_en": "Apollonius's Theorem: `AB² + AC² = 2(AD² + BD²)` where `BD = BC/2 = 4`. Thus `49 + 81 = 2(AD² + 16)` => `65 = AD² + 16` => `AD² = 49` => **`",
+    "shortcut_hi": "`AB² + AC² = 2(AD² + BD²) => 49 + 81 = 2(AD² + 16) => AD² = 65 - 16 = 49 => AD = 7 सेमी`।",
+    "formula_text": "AB² + AC² = 2(AD² + (BC/2)²)",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Trigonometry",
+    "topic_name": "1 + tan A tan B Or 15 Degree Exact Value CDS Hard",
+    "difficulty": "hard",
+    "question_en": "If **`A + B = 45°`**, compute the exact value of **`(1 + tan A)(1 + tan B)`**:",
+    "question_hi": "यदि **`A + B = 45°`** हो, तो **`(1 + tan A)(1 + tan B)`** का मान क्या होगा?",
+    "options_en": [
+      "1",
+      "4",
+      "0",
+      "2"
+    ],
+    "options_hi": [
+      "1",
+      "4",
+      "0",
+      "2"
+    ],
+    "correct_option": 3,
+    "explanation_en": "`tan(A + B) = (tan A + tan B)/(1 - tan A tan B) = tan 45° = 1` => `tan A + tan B + tan A tan B = 1`. Adding `1` to both sides: **`(1 + tan A)(1 + tan B) = 2`**!",
+    "explanation_hi": "`A + B = 45° => tan A + tan B + tan A tan B = 1`, अतः `(1 + tan A)(1 + tan B) = 1 + 1 = 2`।",
+    "shortcut_en": "`tan(A + B) = (tan A + tan B)/(1 - tan A tan B) = tan 45° = 1` => `tan A + tan B + tan A tan B = 1`. Adding `1` to both sides: **`(1 + tan A",
+    "shortcut_hi": "`A + B = 45° => tan A + tan B + tan A tan B = 1`, अतः `(1 + tan A)(1 + tan B) = 1 + 1 = 2`।",
+    "formula_text": "A+B=45° -> (1+tanA)(1+tanB) = 2",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Mensuration 2D",
+    "topic_name": "Inradius & Circumradius Ratio Equilateral Triangle CDS",
+    "difficulty": "hard",
+    "question_en": "In an equilateral triangle, what is the ratio of the **area of its Incircle** to the **area of its Circumcircle**?",
+    "question_hi": "एक समबाहु त्रिभुज के **अंतःवृत्त के क्षेत्रफल** और उसके **परिवृत्त के क्षेत्रफल** का अनुपात क्या होगा?",
+    "options_en": [
+      "1 : 4",
+      "1 : 2",
+      "1 : 3",
+      "1 : 8"
+    ],
+    "options_hi": [
+      "1 : 4",
+      "1 : 2",
+      "1 : 3",
+      "1 : 8"
+    ],
+    "correct_option": 0,
+    "explanation_en": "In an equilateral triangle, `r : R = 1 : 2` (`since Centroid divides altitude in 2:1`). Area ratio `= πr² : πR² = 1² : 2² = 1 : 4`!",
+    "explanation_hi": "समबाहु त्रिभुज में `r : R = 1 : 2` होता है, अतः क्षेत्रफलों का अनुपात `= 1² : 2² = 1 : 4`।",
+    "shortcut_en": "In an equilateral triangle, `r : R = 1 : 2` (`since Centroid divides altitude in 2:1`). Area ratio `= πr² : πR² = 1² : 2² = 1 : 4`!",
+    "shortcut_hi": "समबाहु त्रिभुज में `r : R = 1 : 2` होता है, अतः क्षेत्रफलों का अनुपात `= 1² : 2² = 1 : 4`।",
+    "formula_text": "r:R = 1:2 -> Area = 1:4",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Heights & Distances",
+    "topic_name": "Tree Broken by Wind Touching Ground 30 Degrees Total Height",
+    "difficulty": "hard",
+    "question_en": "A vertical tree is broken by wind at a height such that its top bends down (remaining attached) and touches the level ground **`12√3 m`** away from the base at an angle of **`30°`** with the ground. What was the **ORIGINAL total height** of the tree before breaking?",
+    "question_hi": "एक ऊर्ध्वाधर पेड़ आंधी से टूटकर इस प्रकार झुकता है कि उसका शीर्ष जड़ से **`12√3 मीटर`** दूर समतल भूमि को **`30°` के कोण** पर छूता है। टूटने से पहले पेड़ की **कुल मूल ऊँचाई** क्या थी?",
+    "options_en": [
+      "24 m",
+      "12√3 m",
+      "36 m",
+      "24√3 m"
+    ],
+    "options_hi": [
+      "24 मी",
+      "12√3 मी",
+      "36 मी",
+      "24√3 मी"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Standing vertical height `h₁ = 12√3 · tan 30° = 12√3 × (1/√3) = 12 m`. Bent hypotenuse `h₂ = 12√3 / cos 30° = 12√3 / (√3/2) = 24 m`. Total height `= h₁ + h₂ = 12 + 24 = 36 m`!",
+    "explanation_hi": "खड़ी ऊँचाई `= 12√3 tan 30° = 12 मी`, झुका हुआ भाग (कर्ण) `= 12√3 / cos 30° = 24 मी`। कुल ऊँचाई `= 12 + 24 = 36 मी`।",
+    "shortcut_en": "Standing vertical height `h₁ = 12√3 · tan 30° = 12√3 × (1/√3) = 12 m`. Bent hypotenuse `h₂ = 12√3 / cos 30° = 12√3 / (√3/2) = 24 m`. Total h",
+    "shortcut_hi": "खड़ी ऊँचाई `= 12√3 tan 30° = 12 मी`, झुका हुआ भाग (कर्ण) `= 12√3 / cos 30° = 24 मी`। कुल ऊँचाई `= 12 + 24 = 36 मी`।",
+    "formula_text": "Total = h1 + hypotenuse",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Geometry",
+    "topic_name": "Cosine Rule Non-Right Triangle Side Calculation CDS",
+    "difficulty": "hard",
+    "question_en": "In `ΔABC`, sides **`a = 5 cm`**, **`b = 8 cm`**, and the included angle **`∠C = 60°`**. Find the length of the third side **`c`** (`AB`):",
+    "question_hi": "त्रिभुज `ABC` में **`a = 5 सेमी`**, **`b = 8 सेमी`** और उनके बीच का कोण **`∠C = 60°`** है। तीसरी भुजा **`c`** की लंबाई ज्ञात कीजिए:",
+    "options_en": [
+      "9 cm",
+      "7 cm",
+      "√89 cm",
+      "6 cm"
+    ],
+    "options_hi": [
+      "9 सेमी",
+      "7 सेमी",
+      "√89 सेमी",
+      "6 सेमी"
+    ],
+    "correct_option": 1,
+    "explanation_en": "By Law of Cosines: `c² = a² + b² - 2ab cos C = 25 + 64 - 2(5)(8)(1/2) = 89 - 40 = 49` => **`c = 7 cm`**!",
+    "explanation_hi": "कोज्या नियम (`Cosine Rule`) से: `c² = 5² + 8² - 2(5)(8)cos 60° = 25 + 64 - 40 = 49 => c = 7 सेमी`।",
+    "shortcut_en": "By Law of Cosines: `c² = a² + b² - 2ab cos C = 25 + 64 - 2(5)(8)(1/2) = 89 - 40 = 49` => **`c = 7 cm`**!",
+    "shortcut_hi": "कोज्या नियम (`Cosine Rule`) से: `c² = 5² + 8² - 2(5)(8)cos 60° = 25 + 64 - 40 = 49 => c = 7 सेमी`।",
+    "formula_text": "c² = a² + b² - 2ab cos C",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  },
+  {
+    "section": "Elementary Mathematics",
+    "subject_name": "Trigonometry, Geometry & Mensuration",
+    "chapter_name": "Mensuration 3D",
+    "topic_name": "Sphere Cylinder Cone Combined Water Rise Archimedes",
+    "difficulty": "hard",
+    "question_en": "A solid sphere of radius **`3 cm`** is completely submerged into a vertical cylindrical vessel of base radius **`6 cm`** partly filled with water. By how many **centimeters** does the water level rise?",
+    "question_hi": "**`3 सेमी`** त्रिज्या वाले एक ठोस गोले को पानी से आंशिक भरे **`6 सेमी`** त्रिज्या वाले ऊर्ध्वाधर बेलनाकार बर्तन में पूर्णतः डुबोया जाता है। बर्तन में **पानी का स्तर कितने सेमी** ऊपर उठेगा?",
+    "options_en": [
+      "0.5 cm",
+      "2 cm",
+      "1 cm",
+      "1.5 cm"
+    ],
+    "options_hi": [
+      "0.5 सेमी",
+      "2 सेमी",
+      "1 सेमी",
+      "1.5 सेमी"
+    ],
+    "correct_option": 2,
+    "explanation_en": "Displaced water volume `πR²h = (4/3)πr³` => `6² × h = (4/3) × 3³ = 36` => `36h = 36` => **`h = 1 cm`**.",
+    "explanation_hi": "विस्थापित जल आयतन: `π(6²)h = (4/3)π(3³) => 36h = 36 => h = 1 सेमी`।",
+    "shortcut_en": "Displaced water volume `πR²h = (4/3)πr³` => `6² × h = (4/3) × 3³ = 36` => `36h = 36` => **`h = 1 cm`**.",
+    "shortcut_hi": "विस्थापित जल आयतन: `π(6²)h = (4/3)π(3³) => 36h = 36 => h = 1 सेमी`।",
+    "formula_text": "πR²h = (4/3)πr³ -> h=1 cm",
+    "est_time_sec": 75,
+    "authenticity_type": "pattern_practice",
+    "exam_slugs": [
+      "upsc-cds",
+      "ssc-cgl"
+    ]
+  }
+]
