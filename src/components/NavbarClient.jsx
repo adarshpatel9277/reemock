@@ -42,42 +42,56 @@ export default function NavbarClient({
         : 'border-transparent text-slate-600 hover:text-[#0E1324]'
     }`;
 
+  const mobileLinkClass = (active, accent = false) =>
+    `rounded-lg px-3 py-2 transition ${
+      active
+        ? 'bg-orange-50 font-semibold text-[#FF6B00]'
+        : accent
+          ? 'font-semibold text-[#FF6B00] hover:bg-orange-50'
+          : 'hover:bg-[#F8FAFC]'
+    }`;
+
+  const navItems = [
+    { href: '/batches', label: 'Batches', show: true },
+    {
+      href: '/leaderboard',
+      label: 'Leaderboard',
+      show: flags.leaderboard_enabled !== false,
+    },
+    { href: '/speed-maths', label: 'Speed Maths', show: true },
+    { href: '/typing-test', label: 'Typing Test', show: true },
+    {
+      href: '/dashboard',
+      label: 'Dashboard',
+      show: isLoggedIn,
+      isDashboard: true,
+    },
+  ].filter((item) => item.show);
+
   return (
     <header className="no-print sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur-md">
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
         <ReeMockLogo href="/" />
 
-        {/* Desktop Nav — Clean 3 Primary Links */}
-        <nav className="hidden items-center gap-6 md:flex lg:gap-7">
-          <Link
-            href="/batches"
-            prefetch={true}
-            onClick={() => setMobileOpen(false)}
-            className={navLinkClass(pathname?.startsWith('/batches'))}
-          >
-            <span>Batches</span>
-          </Link>
-
-          {flags.leaderboard_enabled !== false && (
-            <Link
-              href="/leaderboard"
-              prefetch={true}
-              onClick={() => setMobileOpen(false)}
-              className={navLinkClass(pathname?.startsWith('/leaderboard'))}
-            >
-              <span>Leaderboard</span>
-            </Link>
-          )}
-
-          <Link
-            href="/dashboard"
-            prefetch={true}
-            onClick={() => setMobileOpen(false)}
-            className={navLinkClass(pathname?.startsWith('/dashboard'))}
-          >
-            <LayoutDashboard className="h-3.5 w-3.5 text-[#FF6B00]" />
-            <span>Dashboard</span>
-          </Link>
+        {/* Desktop Nav — Single-line auth-aware links */}
+        <nav className="hidden items-center gap-4 md:flex lg:gap-6">
+          {navItems.map((item) => {
+            const active = pathname?.startsWith(item.href);
+            return (
+              <Link
+                key={item.href}
+                href={item.href}
+                prefetch={true}
+                onClick={() => setMobileOpen(false)}
+                className={navLinkClass(active)}
+              >
+                {item.isDashboard && (
+                  <LayoutDashboard className="h-3.5 w-3.5 text-[#FF6B00]" />
+                )}
+                <span>{item.label}</span>
+              </Link>
+            );
+          })}
         </nav>
 
         {/* Desktop Right Controls */}
@@ -160,29 +174,20 @@ export default function NavbarClient({
       {mobileOpen && (
         <div className="border-t border-slate-200 bg-white px-4 py-4 md:hidden">
           <div className="grid gap-1.5 text-sm font-medium text-[#0E1324]">
-            <Link
-              href="/batches"
-              onClick={() => setMobileOpen(false)}
-              className="rounded-lg px-3 py-2 hover:bg-[#F8FAFC]"
-            >
-              Batches
-            </Link>
-            {flags.leaderboard_enabled !== false && (
-              <Link
-                href="/leaderboard"
-                onClick={() => setMobileOpen(false)}
-                className="rounded-lg px-3 py-2 hover:bg-[#F8FAFC]"
-              >
-                Leaderboard
-              </Link>
-            )}
-            <Link
-              href="/dashboard"
-              onClick={() => setMobileOpen(false)}
-              className="rounded-lg px-3 py-2 font-semibold text-[#FF6B00] hover:bg-orange-50"
-            >
-              Dashboard
-            </Link>
+            {navItems.map((item) => {
+              const active = pathname?.startsWith(item.href);
+              return (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  prefetch={true}
+                  onClick={() => setMobileOpen(false)}
+                  className={mobileLinkClass(active, Boolean(item.isDashboard))}
+                >
+                  {item.label}
+                </Link>
+              );
+            })}
 
             {isLoggedIn ? (
               <>
