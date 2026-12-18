@@ -6,7 +6,6 @@ import {
   AlertCircle,
   ArrowRight,
   BookX,
-  Flame,
   Target,
   TrendingUp,
 } from 'lucide-react';
@@ -15,7 +14,6 @@ import EmptyStateGraphic from '@/components/graphics/EmptyStateGraphic';
 export default function StudentAnalyticsClient({
   trendAttempts = [],
   weakSections = [],
-  streakDays = 0,
   mistakeCount = 0,
 }) {
   const chartPoints = trendAttempts.slice(0, 10).reverse();
@@ -59,25 +57,6 @@ export default function StudentAnalyticsClient({
         </div>
 
         <div className="flex flex-wrap items-center gap-2.5">
-          <div
-            className={`inline-flex items-center gap-2 rounded-xl border px-3.5 py-1.5 text-xs font-semibold ${
-              streakDays > 0
-                ? 'border-orange-200 bg-orange-50 text-[#C2410C]'
-                : 'border-slate-200 bg-white text-slate-600'
-            }`}
-          >
-            <Flame
-              className={`h-4 w-4 ${
-                streakDays > 0 ? 'text-[#FF6B00]' : 'text-slate-400'
-              }`}
-            />
-            <span>
-              {streakDays > 0
-                ? `${streakDays}-Day Streak (IST)`
-                : '0-Day Streak'}
-            </span>
-          </div>
-
           <Link
             href="/mistakes"
             className="inline-flex items-center gap-2 rounded-xl border border-rose-200 bg-rose-50 px-3.5 py-1.5 text-xs font-semibold text-rose-700 transition hover:bg-rose-100"

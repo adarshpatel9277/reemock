@@ -8,13 +8,11 @@ import {
   Clock,
   Crown,
   FileText,
-  Flame,
   Lock,
   Play,
+  Radio,
   Sparkles,
-  Swords,
   TrendingUp,
-  Trophy,
   Zap,
 } from 'lucide-react';
 import { createClient, getCachedUserProfile } from '@/lib/supabase/server';
@@ -31,7 +29,6 @@ import { getSiteSettings } from '@/lib/siteSettings';
 import { getMemoryRescueSummary } from '@/lib/memoryRescue';
 import { withTimeout } from '@/lib/async';
 import StudentAnalyticsClient from '@/components/StudentAnalyticsClient';
-import SpeedMathsQuickCard from '@/components/SpeedMathsQuickCard';
 import FreeTrialBanner from '@/components/FreeTrialBanner';
 import GoogleNameConfirmModal from '@/components/GoogleNameConfirmModal';
 import ResumeUnfinishedBanner from '@/components/ResumeUnfinishedBanner';
@@ -244,11 +241,28 @@ export default async function DashboardPage({ searchParams }) {
   const hasAllAccess = activeEnrollments.some(
     (e) => e.batches?.plan_type === 'all_access_pass'
   );
+  const primaryEnrollment =
+    activeEnrollments.find((e) => e.batches?.plan_type === 'all_access_pass') ||
+    activeEnrollments[0] ||
+    null;
+  const primaryExpiry = primaryEnrollment?.expires_at
+    ? new Date(primaryEnrollment.expires_at).toLocaleDateString('en-IN', {
+        day: 'numeric',
+        month: 'short',
+        year: 'numeric',
+      })
+    : '';
   const showTrialBanner =
     flags.free_trial_enabled !== false &&
     profile?.trial_used !== true &&
     !hasAllAccess;
   const paidPayments = paymentsRes.data ?? [];
+  const recommendedTests = [...tests]
+    .sort((a, b) => {
+      const rank = { full_mock: 0, sectional: 1, pyq_mock: 2, topic: 3 };
+      return (rank[a.test_type] ?? 4) - (rank[b.test_type] ?? 4);
+    })
+    .slice(0, 3);
 
   return (
     <div className="space-y-8">
@@ -268,371 +282,368 @@ export default async function DashboardPage({ searchParams }) {
         serverInProgress={inProgressAttempt}
       />
 
-      {/* #5 Smart Revision Recommendation */}
-      {(weakestChapter || weakestSection) && (
-        <div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-xs">
-          <div className="flex items-start gap-3">
-            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#F3F8FF] text-[#0E1324]">
-              <TrendingUp className="h-5 w-5 text-[#FF6B00]" />
-            </div>
+      {/* Section 1: Compact Welcome Header + Integrated Active Pass */}
+      <section className="flex flex-col gap-4 rounded-2xl border border-slate-200 bg-white p-5 shadow-xs sm:flex-row sm:items-center sm:justify-between sm:p-6">
+        <div className="min-w-0">
+          <p className="text-xs font-bold uppercase tracking-wider text-[#FF6B00]">
+            Student Dashboard
+          </p>
+          <h1 className="mt-1 text-2xl font-extrabold text-[#0E1324] sm:text-3xl">
+            Welcome back, {studentName}
+          </h1>
+          <p className="mt-1 text-sm text-slate-600">
+            {settings.tagline || 'Zero Noise. Pure Practice.'} Pick a mock test
+            or review past attempts.
+          </p>
+        </div>
+
+        <div className="flex flex-wrap items-center gap-2.5 sm:shrink-0">
+          {primaryEnrollment ? (
+            <>
+              <span className="inline-flex items-center gap-1.5 rounded-xl border border-emerald-200 bg-emerald-50 px-3 py-2 text-xs font-semibold text-emerald-700">
+                <CheckCircle2 className="h-4 w-4 shrink-0" />
+                <span>
+                  Active:{' '}
+                  {primaryEnrollment.batches?.title ||
+                    (hasAllAccess ? 'All-Access Pass' : 'Enrolled Plan')}
+                  {primaryExpiry ? ` • Valid till ${primaryExpiry}` : ''}
+                </span>
+              </span>
+              <Link
+                href="/batches"
+                prefetch={true}
+                className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-[#F8FAFC] px-3.5 py-2 text-xs font-semibold text-[#0E1324] transition hover:border-[#FF6B00] hover:text-[#FF6B00]"
+              >
+                <span>Manage</span>
+              </Link>
+            </>
+          ) : (
+            <Link
+              href="/batches"
+              prefetch={true}
+              className="inline-flex items-center gap-1.5 rounded-xl bg-[#0E1324] px-4 py-2.5 text-xs font-semibold text-white transition hover:bg-slate-800 sm:text-sm"
+            >
+              <Crown className="h-4 w-4 text-amber-400" />
+              <span>Upgrade to Pass</span>
+            </Link>
+          )}
+        </div>
+      </section>
+
+      {/* Section 2: Today's Study Plan (3 Equal-Height Cards) */}
+      <section className="space-y-3">
+        <h2 className="text-lg font-bold text-[#0E1324]">
+          Today&apos;s Study Plan
+        </h2>
+
+        <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
+          {/* Card 1: Recommended Revision */}
+          <div className="flex flex-col justify-between rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-xs">
             <div>
-              <span className="rounded-full bg-[#FFF7ED] px-2.5 py-0.5 text-[10px] font-extrabold uppercase tracking-wide text-[#FF6B00]">
+              <span className="inline-flex items-center gap-1 rounded-full bg-[#FFF7ED] px-2.5 py-0.5 text-[10px] font-extrabold uppercase tracking-wide text-[#FF6B00]">
                 Recommended Revision
               </span>
-              <h2 className="mt-1 text-base font-extrabold text-[#0E1324]">
+              <h3 className="mt-2.5 text-base font-extrabold leading-snug text-[#0E1324]">
                 Focus Next:{' '}
                 {weakestChapter
-                  ? `${weakestChapter.chapterName} (${weakestChapter.accuracy}% Accuracy)`
-                  : `${weakestSection.sectionName} (${weakestSection.accuracy}% Accuracy)`}
-              </h2>
-              <p className="text-xs text-slate-500">
-                Targeted 10-question adaptive drill generated directly from your
-                lowest-accuracy topic.
+                  ? weakestChapter.chapterName
+                  : weakestSection
+                    ? weakestSection.sectionName
+                    : 'Adaptive Practice'}
+              </h3>
+              <p className="mt-1 text-xs leading-relaxed text-slate-600">
+                {weakestChapter
+                  ? `${weakestChapter.accuracy}% accuracy — targeted 10-question drill from your weakest chapter.`
+                  : weakestSection
+                    ? `${weakestSection.accuracy}% accuracy — targeted 10-question drill from your weakest section.`
+                    : 'Attempt a quick 10-question adaptive drill to pinpoint your focus areas.'}
               </p>
             </div>
+
+            <Link
+              href={
+                weakestChapter
+                  ? `/practice?chapter=${encodeURIComponent(
+                      weakestChapter.chapterName
+                    )}&count=10`
+                  : weakestSection
+                    ? `/practice?section=${encodeURIComponent(
+                        weakestSection.sectionName
+                      )}&count=10`
+                    : '/practice?count=10'
+              }
+              prefetch={true}
+              className="mt-4 inline-flex items-center justify-center gap-1.5 rounded-xl bg-[#FF6B00] px-4 py-2.5 text-xs font-bold text-white shadow-xs transition hover:bg-[#EA580C]"
+            >
+              <span>Revise 10 Qs &rarr;</span>
+            </Link>
           </div>
 
-          <Link
-            href={
-              weakestChapter
-                ? `/practice?chapter=${encodeURIComponent(
-                    weakestChapter.chapterName
-                  )}&count=10`
-                : `/practice?section=${encodeURIComponent(
-                    weakestSection.sectionName
-                  )}&count=10`
-            }
-            className="inline-flex items-center gap-1.5 rounded-xl bg-[#FF6B00] px-4 py-2.5 text-xs font-bold text-white shadow-xs hover:bg-[#EA580C]"
-          >
-            <span>Revise Weak Chapter (10 Qs) →</span>
-          </Link>
-        </div>
-      )}
-
-      {/* Compact Daily Memory Rescue & Speed Maths Gym Row */}
-      <div className="grid gap-4 lg:grid-cols-2">
-        <div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-[#E2E8F0] bg-[#FFFFFF] p-5 shadow-xs">
-          <div className="flex items-start gap-3.5">
-            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#FFF7ED] text-[#FF6B00]">
-              <Brain className="h-5 w-5" />
-            </div>
+          {/* Card 2: Spaced Repetition */}
+          <div className="flex flex-col justify-between rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-xs">
             <div>
               <div className="flex flex-wrap items-center gap-2">
-                <span className="rounded-full bg-[#F3F8FF] px-2.5 py-0.5 text-[10px] font-extrabold uppercase tracking-wide text-[#0E1324]">
+                <span className="inline-flex items-center gap-1 rounded-full bg-[#F3F8FF] px-2.5 py-0.5 text-[10px] font-extrabold uppercase tracking-wide text-[#0E1324]">
+                  <Brain className="h-3 w-3 text-[#FF6B00]" />
                   Spaced Repetition
                 </span>
                 <span className="rounded-full bg-emerald-50 px-2.5 py-0.5 text-[10px] font-bold text-emerald-700">
                   {rescueSummary.masteredCount} Mastered
                 </span>
               </div>
-              <h2 className="mt-1 text-base font-extrabold text-[#0E1324]">
+              <h3 className="mt-2.5 text-base font-extrabold leading-snug text-[#0E1324]">
                 Today&apos;s 5 Memory Rescues
-              </h2>
-              {rescueSummary.dueCount > 0 ? (
-                <p className="mt-0.5 text-xs text-slate-600">
-                  {sprintCount} {sprintCount === 1 ? 'Card' : 'Cards'} &bull; ~{sprintMins}{' '}
-                  {sprintMins === 1 ? 'Min' : 'Mins'}
-                  {rescueSummary.dueCount > 5
-                    ? ` (${rescueSummary.dueCount} total due in queue)`
-                    : ' • Recall your past mistakes to master them'}
-                </p>
-              ) : (
-                <p className="mt-0.5 text-xs text-slate-600">
-                  All caught up for today! Next review scheduled automatically.
-                </p>
-              )}
-            </div>
-          </div>
-
-          <div className="flex items-center gap-2.5">
-            {rescueSummary.dueCount > 0 ? (
-              <Link
-                href="/memory-rescue"
-                className="inline-flex items-center gap-1.5 rounded-xl bg-[#FF6B00] px-4 py-2.5 text-xs font-bold text-white shadow-xs transition hover:bg-[#EA580C]"
-              >
-                <span>Start 5-Min Rescue →</span>
-              </Link>
-            ) : (
-              <Link
-                href="/memory-rescue"
-                className="inline-flex items-center gap-1.5 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-4 py-2 text-xs font-bold text-[#0E1324] transition hover:border-[#FF6B00] hover:text-[#FF6B00]"
-              >
-                <span>Open Memory Rescue</span>
-              </Link>
-            )}
-          </div>
-        </div>
-
-        <SpeedMathsQuickCard />
-      </div>
-
-      {/* Header */}
-      <div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
-        <div>
-          <p className="text-xs font-bold uppercase tracking-wider text-[#FF6B00]">
-            Student Dashboard
-          </p>
-          <h1 className="mt-1 text-2xl font-extrabold text-[#0E1324] sm:text-3xl">
-            Welcome, {studentName}
-          </h1>
-          <p className="mt-1 text-sm text-slate-600">
-            {settings.tagline} Pick a mock test or review past attempts.
-          </p>
-        </div>
-        <div className="flex flex-wrap items-center gap-2.5">
-          <Link
-            href="/mocks"
-            style={{ backgroundColor: 'var(--brand-accent, #FF6B00)' }}
-            className="rounded-xl px-4 py-2 text-xs font-semibold text-white transition hover:opacity-95 sm:text-sm"
-          >
-            Mock Tests
-          </Link>
-          {flags.pyq_library_enabled !== false && (
-            <Link
-              href="/pyq"
-              className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-4 py-2 text-xs font-semibold text-[#0E1324] transition hover:bg-slate-100 sm:text-sm"
-            >
-              PYQ Library
-            </Link>
-          )}
-          <Link
-            href="/battle"
-            className="inline-flex items-center gap-1.5 rounded-xl border border-orange-200 bg-[#FFF7ED] px-4 py-2 text-xs font-bold text-[#FF6B00] transition hover:border-[#FF6B00] sm:text-sm"
-          >
-            <Swords className="h-3.5 w-3.5" />
-            <span>Challenge a Friend</span>
-          </Link>
-          <Link
-            href="/batches"
-            className="inline-flex items-center gap-1.5 rounded-xl bg-[#0E1324] px-4 py-2 text-xs font-semibold text-white transition hover:bg-slate-800 sm:text-sm"
-          >
-            <Crown className="h-4 w-4 text-amber-400" />
-            <span>{hasAllAccess ? 'Manage Plans' : 'Upgrade to Pass'}</span>
-          </Link>
-        </div>
-      </div>
-
-      {/* Active Batches / Pass */}
-      <section>
-        <h2 className="text-lg font-extrabold text-[#0E1324]">
-          Active Batches &amp; All-Access Pass
-        </h2>
-        {activeEnrollments.length > 0 ? (
-          <div className="mt-3 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {activeEnrollments.map((enr) => {
-              const isPass = enr.batches?.plan_type === 'all_access_pass';
-              return (
-                <div
-                  key={enr.id}
-                  className={`rounded-2xl border p-4 shadow-xs ${
-                    isPass
-                      ? 'border-[#FF6B00]/50 bg-orange-50/50'
-                      : 'border-slate-200 bg-white'
-                  }`}
-                >
-                  <div className="flex items-center justify-between gap-2">
-                    <span className="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-700">
-                      <CheckCircle2 className="h-4 w-4" />
-                      Active
-                    </span>
-                    <span className="rounded bg-white px-2 py-0.5 text-[11px] font-semibold text-slate-600 shadow-2xs">
-                      {isPass ? 'All-Access Pass' : 'Paid Batch'}
-                    </span>
-                  </div>
-                  <h3 className="mt-2 font-bold text-[#0E1324]">
-                    {enr.batches?.title ?? 'Enrolled Plan'}
-                  </h3>
-                  <p className="mt-1 text-xs text-slate-500">
-                    Expires on{' '}
-                    {new Date(enr.expires_at).toLocaleDateString('en-IN', {
-                      day: 'numeric',
-                      month: 'short',
-                      year: 'numeric',
-                    })}
-                  </p>
-                </div>
-              );
-            })}
-          </div>
-        ) : (
-          <div className="mt-3 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-dashed border-slate-300 bg-white p-5">
-            <div>
-              <p className="text-sm font-semibold text-[#0E1324]">
-                No active paid batches or All-Access Pass
-              </p>
-              <p className="text-xs text-slate-500">
-                You can attempt all Free Mock Tests right now, or unlock every
-                exam series.
+              </h3>
+              <p className="mt-1 text-xs leading-relaxed text-slate-600">
+                {rescueSummary.dueCount > 0
+                  ? `${sprintCount} ${sprintCount === 1 ? 'Card' : 'Cards'} • ~${sprintMins} ${sprintMins === 1 ? 'Min' : 'Mins'} (${rescueSummary.dueCount} total due in queue)`
+                  : 'All caught up for today! 0 due in queue — review mastered cards anytime.'}
               </p>
             </div>
+
             <Link
-              href="/batches"
-              className="inline-flex items-center gap-1.5 rounded-xl bg-[#0E1324] px-4 py-2 text-xs font-semibold text-white hover:bg-slate-800"
+              href="/memory-rescue"
+              prefetch={true}
+              className="mt-4 inline-flex items-center justify-center gap-1.5 rounded-xl bg-[#FF6B00] px-4 py-2.5 text-xs font-bold text-white shadow-xs transition hover:bg-[#EA580C]"
             >
-              <span>Explore Batches</span>
-              <ArrowRight className="h-3.5 w-3.5" />
+              <span>Start 5-Min Rescue &rarr;</span>
             </Link>
           </div>
-        )}
-      </section>
 
-      {/* Gamification: Streak, Total XP, Achievement Badges & Daily Quiz */}
-      <section className="grid gap-4 lg:grid-cols-3">
-        <div
-          className={`rounded-2xl border border-slate-200 bg-white p-5 shadow-xs ${
-            flags.daily_quiz_enabled !== false ? 'lg:col-span-2' : 'lg:col-span-3'
-          }`}
-        >
-          <div className="flex flex-wrap items-center justify-between gap-3">
-            <div className="flex flex-wrap items-center gap-3">
-              <div className="inline-flex items-center gap-2 rounded-xl border border-orange-200 bg-orange-50 px-3.5 py-2 text-xs font-bold text-[#C2410C]">
-                <Flame className="h-4 w-4 text-[#FF6B00]" />
-                <span>{streakDays}-Day Streak (IST)</span>
-              </div>
-              <div className="inline-flex items-center gap-2 rounded-xl border border-blue-200 bg-blue-50 px-3.5 py-2 text-xs font-bold text-blue-700">
-                <Zap className="h-4 w-4 text-blue-600" />
-                <span>{gamification.totalXp} Total XP</span>
-              </div>
-            </div>
-            {flags.leaderboard_enabled !== false && (
-              <Link
-                href="/leaderboard"
-                className="inline-flex items-center gap-1 text-xs font-semibold text-[#FF6B00] hover:underline"
-              >
-                <Trophy className="h-3.5 w-3.5" />
-                <span>Leaderboard</span>
-              </Link>
-            )}
-          </div>
-
-          <div className="mt-4 grid grid-cols-2 gap-2.5 sm:grid-cols-4">
-            {gamification.badges.map((badge) => (
-              <div
-                key={badge.id}
-                className={`rounded-xl border p-3 ${
-                  badge.unlocked
-                    ? 'border-emerald-200 bg-emerald-50/70'
-                    : 'border-slate-200 bg-[#F8FAFC] opacity-75'
-                }`}
-              >
-                <div className="flex items-center gap-1.5 text-xs font-bold text-[#0E1324]">
-                  {badge.unlocked ? (
-                    <Award className="h-3.5 w-3.5 text-emerald-600" />
-                  ) : (
-                    <Lock className="h-3.5 w-3.5 text-slate-400" />
-                  )}
-                  <span className="truncate">{badge.label}</span>
+          {/* Card 3: Daily Challenge */}
+          {flags.daily_quiz_enabled !== false ? (
+            <div className="flex flex-col justify-between rounded-2xl border border-orange-200 bg-gradient-to-b from-[#FFF7ED] to-white p-5 shadow-xs">
+              <div>
+                <div className="flex items-center justify-between gap-2">
+                  <span className="inline-flex items-center gap-1 rounded-full bg-orange-100 px-2.5 py-0.5 text-[10px] font-extrabold uppercase tracking-wide text-[#FF6B00]">
+                    <Sparkles className="h-3 w-3" />
+                    Daily Challenge
+                  </span>
+                  <Link
+                    href="/daily-quiz"
+                    prefetch={true}
+                    className="text-xs font-semibold text-[#FF6B00] hover:underline"
+                  >
+                    View All
+                  </Link>
                 </div>
-                <p className="mt-1 text-[11px] text-slate-500">
-                  {badge.description}
-                </p>
-              </div>
-            ))}
-          </div>
-        </div>
 
-        {/* Today's Daily Quiz Card */}
-        {flags.daily_quiz_enabled !== false && (
-          <div className="flex flex-col justify-between rounded-2xl border border-orange-200 bg-gradient-to-b from-[#FFF7ED] to-white p-5 shadow-xs">
-            <div>
-              <div className="flex items-center justify-between gap-2">
-                <span className="inline-flex items-center gap-1 rounded-md bg-orange-100 px-2 py-0.5 text-[11px] font-bold text-[#FF6B00]">
-                  <Sparkles className="h-3 w-3" /> Today&apos;s Daily Quiz
-                </span>
-                <Link
-                  href="/daily-quiz"
-                  className="text-xs font-semibold text-[#FF6B00] hover:underline"
-                >
-                  View All
-                </Link>
+                {todaysQuiz ? (
+                  <>
+                    <h3 className="mt-2.5 line-clamp-2 text-base font-extrabold leading-snug text-[#0E1324]">
+                      {todaysQuiz.title}
+                    </h3>
+                    <p className="mt-1 text-xs text-slate-600">
+                      {todaysQuiz.exams?.name || "Today's Daily Quiz"} •{' '}
+                      {todaysQuiz.duration_minutes} mins
+                    </p>
+                  </>
+                ) : (
+                  <>
+                    <h3 className="mt-2.5 text-base font-extrabold text-[#0E1324]">
+                      Today&apos;s Daily Quiz
+                    </h3>
+                    <p className="mt-1 text-xs text-slate-600">
+                      No Daily Quiz published yet today. Browse past daily sets
+                      anytime.
+                    </p>
+                  </>
+                )}
               </div>
 
               {todaysQuiz ? (
-                <>
-                  <h3 className="mt-3 font-bold text-[#0E1324]">
-                    {todaysQuiz.title}
-                  </h3>
-                  <p className="mt-1 text-xs text-slate-500">
-                    {todaysQuiz.exams?.name || 'Daily Practice'} •{' '}
-                    {todaysQuiz.duration_minutes} mins
-                  </p>
-                </>
+                completedQuizAttempt ? (
+                  <Link
+                    href={`/test/${todaysQuiz.id}/result/${completedQuizAttempt.id}`}
+                    prefetch={true}
+                    className="mt-4 inline-flex items-center justify-center gap-1.5 rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-2.5 text-xs font-bold text-emerald-700 transition hover:bg-emerald-100"
+                  >
+                    <CheckCircle2 className="h-3.5 w-3.5" />
+                    <span>Completed — Solutions &rarr;</span>
+                  </Link>
+                ) : (
+                  <Link
+                    href={`/test/${todaysQuiz.id}`}
+                    prefetch={true}
+                    className="mt-4 inline-flex items-center justify-center gap-1.5 rounded-xl bg-[#FF6B00] px-4 py-2.5 text-xs font-bold text-white shadow-xs transition hover:bg-[#EA580C]"
+                  >
+                    <span>Attempt Quiz &rarr;</span>
+                  </Link>
+                )
               ) : (
-                <p className="mt-3 text-xs text-slate-500">
-                  No Daily Quiz published yet today.
-                </p>
+                <Link
+                  href="/daily-quiz"
+                  prefetch={true}
+                  className="mt-4 inline-flex items-center justify-center gap-1.5 rounded-xl bg-[#FF6B00] px-4 py-2.5 text-xs font-bold text-white shadow-xs transition hover:bg-[#EA580C]"
+                >
+                  <span>Attempt Quiz &rarr;</span>
+                </Link>
               )}
             </div>
-
-            {todaysQuiz ? (
-              completedQuizAttempt ? (
-                <Link
-                  href={`/test/${todaysQuiz.id}/result/${completedQuizAttempt.id}`}
-                  className="mt-4 inline-flex items-center justify-center gap-1.5 rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-2 text-xs font-semibold text-emerald-700 hover:bg-emerald-100"
-                >
-                  <CheckCircle2 className="h-3.5 w-3.5" />
-                  <span>Completed — View Solutions</span>
-                </Link>
-              ) : (
-                <Link
-                  href={`/test/${todaysQuiz.id}`}
-                  style={{ backgroundColor: 'var(--brand-accent, #FF6B00)' }}
-                  className="mt-4 inline-flex items-center justify-center gap-1.5 rounded-xl px-4 py-2 text-xs font-bold text-white hover:opacity-95"
-                >
-                  <Play className="h-3.5 w-3.5" />
-                  <span>Attempt Today&apos;s Quiz</span>
-                </Link>
-              )
-            ) : (
+          ) : (
+            <div className="flex flex-col justify-between rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-xs">
+              <div>
+                <span className="inline-flex items-center gap-1 rounded-full bg-[#FFF7ED] px-2.5 py-0.5 text-[10px] font-extrabold uppercase tracking-wide text-[#FF6B00]">
+                  <Radio className="h-3 w-3" />
+                  Daily Challenge
+                </span>
+                <h3 className="mt-2.5 text-base font-extrabold text-[#0E1324]">
+                  Live All-India Tests
+                </h3>
+                <p className="mt-1 text-xs text-slate-600">
+                  Compete in scheduled nationwide CBT exams and benchmark your
+                  accuracy.
+                </p>
+              </div>
               <Link
-                href="/daily-quiz"
-                className="mt-4 inline-flex items-center justify-center gap-1.5 rounded-xl border border-slate-200 bg-white px-4 py-2 text-xs font-semibold text-[#0E1324] hover:border-[#FF6B00]"
+                href="/live"
+                prefetch={true}
+                className="mt-4 inline-flex items-center justify-center gap-1.5 rounded-xl bg-[#FF6B00] px-4 py-2.5 text-xs font-bold text-white shadow-xs transition hover:bg-[#EA580C]"
               >
-                <span>Open Daily Quiz</span>
-                <ArrowRight className="h-3.5 w-3.5" />
+                <span>Open Live Tests &rarr;</span>
               </Link>
-            )}
+            </div>
+          )}
+        </div>
+      </section>
+
+      {/* Section 3: Full-Width Compact XP & Achievements Strip */}
+      <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div className="inline-flex items-center gap-2 rounded-xl border border-blue-200 bg-blue-50 px-3.5 py-1.5 text-xs font-bold text-blue-700">
+            <Zap className="h-4 w-4 text-blue-600" />
+            <span>{gamification.totalXp} Total XP</span>
+          </div>
+          <span className="text-xs font-medium text-slate-500">
+            Earn XP from every submitted mock &amp; accurate answer
+          </span>
+        </div>
+
+        <div className="mt-4 grid grid-cols-2 gap-3 lg:grid-cols-4">
+          {gamification.badges.map((badge) => (
+            <div
+              key={badge.id}
+              className={`rounded-xl border p-3.5 ${
+                badge.unlocked
+                  ? 'border-emerald-200 bg-emerald-50/70'
+                  : 'border-slate-200 bg-[#F8FAFC]'
+              }`}
+            >
+              <div className="flex items-start gap-2 text-xs font-bold text-[#0E1324]">
+                {badge.unlocked ? (
+                  <Award className="mt-0.5 h-3.5 w-3.5 shrink-0 text-emerald-600" />
+                ) : (
+                  <Lock className="mt-0.5 h-3.5 w-3.5 shrink-0 text-slate-400" />
+                )}
+                <span className="leading-snug">{badge.label}</span>
+              </div>
+              <p className="mt-1 text-[11px] leading-relaxed text-slate-600">
+                {badge.description}
+              </p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Section 4: Deep Performance Analytics */}
+      <StudentAnalyticsClient
+        trendAttempts={allSubmittedAttempts.slice(0, 10)}
+        weakSections={weakSections}
+        mistakeCount={mistakeCount}
+      />
+
+      {/* Section 5: Recent Attempts */}
+      <section>
+        <div className="flex items-center gap-2">
+          <TrendingUp className="h-5 w-5 text-[#FF6B00]" />
+          <h2 className="text-lg font-extrabold text-[#0E1324]">
+            Recent Attempts
+          </h2>
+        </div>
+
+        {attempts.length > 0 ? (
+          <div className="mt-3 overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xs">
+            <div className="overflow-x-auto">
+              <table className="w-full text-left text-sm">
+                <thead className="border-b border-slate-200 bg-[#F8FAFC] text-xs uppercase text-slate-500">
+                  <tr>
+                    <th className="px-4 py-3">Test</th>
+                    <th className="px-4 py-3">Score</th>
+                    <th className="px-4 py-3">Accuracy</th>
+                    <th className="px-4 py-3">C / W / U</th>
+                    <th className="px-4 py-3 text-right">Action</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-slate-100">
+                  {attempts.map((att) => (
+                    <tr key={att.id} className="hover:bg-[#F8FAFC]">
+                      <td className="px-4 py-3">
+                        <p className="font-semibold text-[#0E1324]">
+                          {att.mock_tests?.title ?? 'Mock Test'}
+                        </p>
+                        <p className="text-xs text-slate-500">
+                          {att.mock_tests?.exams?.name ?? ''}
+                        </p>
+                      </td>
+                      <td className="px-4 py-3 font-bold text-[#0E1324]">
+                        {Number(att.score).toFixed(2)}
+                      </td>
+                      <td className="px-4 py-3 font-semibold text-emerald-700">
+                        {Number(att.accuracy).toFixed(1)}%
+                      </td>
+                      <td className="px-4 py-3 text-xs font-medium text-slate-600">
+                        <span className="text-emerald-700">
+                          {att.correct_count}
+                        </span>{' '}
+                        /{' '}
+                        <span className="text-rose-600">{att.wrong_count}</span>{' '}
+                        /{' '}
+                        <span className="text-slate-400">
+                          {att.unattempted_count}
+                        </span>
+                      </td>
+                      <td className="px-4 py-3 text-right">
+                        <Link
+                          href={`/test/${att.test_id}/result/${att.id}`}
+                          className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-[#F8FAFC] px-3 py-1 text-xs font-semibold text-[#0E1324] hover:border-[#FF6B00] hover:text-[#FF6B00]"
+                        >
+                          <Award className="h-3.5 w-3.5" />
+                          <span>Solutions</span>
+                        </Link>
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        ) : (
+          <div className="mt-3 rounded-2xl border border-dashed border-slate-300 bg-white p-6 text-center text-sm text-slate-500">
+            You haven&apos;t submitted any mock tests yet. Start a test below to
+            see your score &amp; accuracy analytics here.
           </div>
         )}
       </section>
 
-      {/* Performance Analytics */}
-      <StudentAnalyticsClient
-        trendAttempts={allSubmittedAttempts.slice(0, 10)}
-        weakSections={weakSections}
-        streakDays={streakDays}
-        mistakeCount={mistakeCount}
-      />
-
-      {/* Available Mock Tests */}
+      {/* Section 6: Recommended Mock Tests (1 Row of 3 Cards) */}
       <section>
         <div className="flex flex-wrap items-center justify-between gap-2">
           <h2 className="text-lg font-extrabold text-[#0E1324]">
-            Available Mock Tests
+            Recommended Mock Tests
           </h2>
-          <div className="flex items-center gap-3">
-            <span className="text-xs font-medium text-slate-500">
-              {tests.length} published
-            </span>
-            <Link
-              href="/mocks"
-              className="inline-flex items-center gap-1 text-xs font-semibold text-[#FF6B00] hover:underline"
-            >
-              <span>Filter All Mock Tests</span>
-              <ArrowRight className="h-3.5 w-3.5" />
-            </Link>
-          </div>
+          <Link
+            href="/mocks"
+            prefetch={true}
+            className="inline-flex items-center gap-1 text-xs font-semibold text-[#FF6B00] hover:underline"
+          >
+            <span>View All {tests.length}+ Mocks</span>
+            <ArrowRight className="h-3.5 w-3.5" />
+          </Link>
         </div>
 
-        {tests.length > 0 ? (
-          <div className="mt-3 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {[...tests]
-              .sort((a, b) => {
-                const rank = { full_mock: 0, sectional: 1, pyq_mock: 2, topic: 3 };
-                return (rank[a.test_type] ?? 4) - (rank[b.test_type] ?? 4);
-              })
-              .slice(0, 6)
-              .map((test) => {
+        {recommendedTests.length > 0 ? (
+          <div className="mt-3 grid grid-cols-1 gap-4 md:grid-cols-3">
+            {recommendedTests.map((test) => {
               const unlocked = hasContentAccess(activeEnrollments, {
                 is_free: test.is_free,
                 batch_id: test.batch_id,
@@ -714,79 +725,6 @@ export default async function DashboardPage({ searchParams }) {
             <p className="mt-3 text-sm font-semibold text-[#0E1324]">
               No published mock tests found yet.
             </p>
-          </div>
-        )}
-      </section>
-
-      {/* Recent Attempts */}
-      <section>
-        <div className="flex items-center gap-2">
-          <TrendingUp className="h-5 w-5 text-[#FF6B00]" />
-          <h2 className="text-lg font-extrabold text-[#0E1324]">
-            Recent Attempts
-          </h2>
-        </div>
-
-        {attempts.length > 0 ? (
-          <div className="mt-3 overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xs">
-            <div className="overflow-x-auto">
-              <table className="w-full text-left text-sm">
-                <thead className="border-b border-slate-200 bg-[#F8FAFC] text-xs uppercase text-slate-500">
-                  <tr>
-                    <th className="px-4 py-3">Test</th>
-                    <th className="px-4 py-3">Score</th>
-                    <th className="px-4 py-3">Accuracy</th>
-                    <th className="px-4 py-3">C / W / U</th>
-                    <th className="px-4 py-3 text-right">Action</th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-slate-100">
-                  {attempts.map((att) => (
-                    <tr key={att.id} className="hover:bg-[#F8FAFC]">
-                      <td className="px-4 py-3">
-                        <p className="font-semibold text-[#0E1324]">
-                          {att.mock_tests?.title ?? 'Mock Test'}
-                        </p>
-                        <p className="text-xs text-slate-500">
-                          {att.mock_tests?.exams?.name ?? ''}
-                        </p>
-                      </td>
-                      <td className="px-4 py-3 font-bold text-[#0E1324]">
-                        {Number(att.score).toFixed(2)}
-                      </td>
-                      <td className="px-4 py-3 font-semibold text-emerald-700">
-                        {Number(att.accuracy).toFixed(1)}%
-                      </td>
-                      <td className="px-4 py-3 text-xs font-medium text-slate-600">
-                        <span className="text-emerald-700">
-                          {att.correct_count}
-                        </span>{' '}
-                        /{' '}
-                        <span className="text-rose-600">{att.wrong_count}</span>{' '}
-                        /{' '}
-                        <span className="text-slate-400">
-                          {att.unattempted_count}
-                        </span>
-                      </td>
-                      <td className="px-4 py-3 text-right">
-                        <Link
-                          href={`/test/${att.test_id}/result/${att.id}`}
-                          className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-[#F8FAFC] px-3 py-1 text-xs font-semibold text-[#0E1324] hover:border-[#FF6B00] hover:text-[#FF6B00]"
-                        >
-                          <Award className="h-3.5 w-3.5" />
-                          <span>Solutions</span>
-                        </Link>
-                      </td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          </div>
-        ) : (
-          <div className="mt-3 rounded-2xl border border-dashed border-slate-300 bg-white p-6 text-center text-sm text-slate-500">
-            You haven&apos;t submitted any mock tests yet. Start a test above to
-            see your score &amp; accuracy analytics here.
           </div>
         )}
       </section>

@@ -21,7 +21,7 @@ import {
 } from 'lucide-react';
 import { createClient } from '@/lib/supabase/client';
 import UserAvatar from '@/components/UserAvatar';
-import SignOutButton from '@/components/SignOutButton';
+import HoldToSignOutButton from '@/components/HoldToSignOutButton';
 import { useSiteSettings } from '@/components/SiteSettingsContext';
 
 const TARGET_EXAM_OPTIONS = [
@@ -473,7 +473,7 @@ export default function ProfileClient({
           )}
 
           <div className="border-t border-slate-100 pt-3">
-            <SignOutButton className="w-full justify-center py-2.5 text-xs" />
+            <HoldToSignOutButton className="w-full" />
           </div>
         </div>
       </div>
