@@ -85,7 +85,7 @@ export function ExplorerBreadcrumb({ items = [], onBack = null }) {
 }
 
 /**
- * Clean vertical list of 50 unlocked mock slots (#001 to #050) without lock icons or "Coming Soon" labels.
+ * Clean vertical list of 50 unlocked mocks (#001 to #050) without lock icons or "Coming Soon" labels.
  */
 export function MockSlotList({
   titlePrefix,
@@ -103,11 +103,11 @@ export function MockSlotList({
             Mock Tests (#001 – #050)
           </h2>
           <p className="text-xs text-slate-500">
-            All 50 numbered practice slots open in Fullscreen CBT Exam Mode.
+            All 50 numbered practice mocks open in Fullscreen CBT Exam Mode.
           </p>
         </div>
         <span className="rounded-full bg-[#F3F8FF] px-3 py-1 text-xs font-bold text-[#0E1324]">
-          50 Mock Slots
+          50 Practice Mocks
         </span>
       </div>
 
@@ -215,7 +215,7 @@ export function EmptySlotPromptModal({
             </div>
             <div>
               <p className="text-xs font-bold uppercase tracking-wider text-[#FF6B00]">
-                Slot {formatSlotCode(slotNumber)}
+                Mock {formatSlotCode(slotNumber)}
               </p>
               <h3 className="text-base font-extrabold text-[#0E1324]">
                 {slotLabel}
@@ -233,7 +233,7 @@ export function EmptySlotPromptModal({
         </div>
 
         <p className="mt-4 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-4 text-sm font-medium text-[#0E1324]">
-          Questions are being added to this slot — try Mock #001 or Custom
+          Questions are being added to this mock — try Mock #001 or Custom
           Practice.
         </p>
 

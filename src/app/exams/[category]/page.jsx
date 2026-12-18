@@ -19,7 +19,7 @@ export async function generateMetadata({ params }) {
   if (catRow) {
     return {
       title: `${catRow.name} Exams & Mock Tests | ReeMock`,
-      description: `Browse verified ${catRow.name} exams, subject-wise mocks, PYQs, and 50 unlocked practice slots per subject.`,
+      description: `Browse verified ${catRow.name} exams, subject-wise mocks, PYQs, and 50 unlocked practice mocks per subject.`,
     };
   }
   const legacyExam = exams.find((e) => matchesSlug(e, category, [e.name]));
@@ -73,7 +73,7 @@ export default async function ExamCategoryPage({ params }) {
             {catRow.name} Examinations
           </h1>
           <p className="mt-1.5 text-sm text-slate-600">
-            Select an exam below to explore subjects, full-length mocks, and 50 unlocked practice slots per subject.
+            Select an exam below to explore subjects, full-length mocks, and 50 unlocked practice mocks per subject.
           </p>
         </div>
 

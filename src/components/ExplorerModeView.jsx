@@ -69,7 +69,7 @@ export default function ExplorerModeView({
   practiceHref = '/practice',
   isUniversityOddTheory = false,
   theoryQuestions = [],
-  emptyMocksHint = 'All 50 unlocked practice slots are also available inside each Subject tab.',
+  emptyMocksHint = 'All 50 unlocked practice mocks are also available inside each Subject tab.',
 }) {
   const [activeTab, setActiveTab] = useState(() => normalizeTab(initialTab));
   const [selectedYear, setSelectedYear] = useState(() => normalizeYear(initialYear));
@@ -297,7 +297,7 @@ export default function ExplorerModeView({
             <div className="rounded-2xl border border-[#E2E8F0] bg-[#F8FAFC] p-8 text-center">
               <BookOpen className="mx-auto h-8 w-8 text-[#FF6B00]" />
               <p className="mt-2 text-sm font-bold text-[#0E1324]">
-                Explore Subject Slots or Year-Wise PYQs
+                Explore Subject Mocks or Year-Wise PYQs
               </p>
               <p className="mt-1 text-xs text-slate-600">{emptyMocksHint}</p>
               <div className="mt-4 flex flex-wrap justify-center gap-3">
@@ -538,7 +538,7 @@ export default function ExplorerModeView({
         </div>
       )}
 
-      {/* TAB 3: SUBJECTS (Dedicated 50-Slot URLs) */}
+      {/* TAB 3: SUBJECTS (Dedicated 50-Mock URLs) */}
       {activeTab === 'subjects' && (
         <div>
           <div className="mb-3 flex items-center justify-between">
@@ -546,7 +546,7 @@ export default function ExplorerModeView({
               Subjects ({subjects.length})
             </h2>
             <span className="text-xs font-semibold text-slate-500">
-              50 Unlocked Practice Slots per Subject
+              50 Unlocked Practice Mocks per Subject
             </span>
           </div>
 
@@ -555,7 +555,7 @@ export default function ExplorerModeView({
               {subjects.map((subj) => {
                 const slotCountLabel = isUniversityOddTheory
                   ? 'Theory Q&A + 5 Model Papers'
-                  : `${subj.slotCountLabel || '50 Unlocked Mock Slots'}`;
+                  : `${subj.slotCountLabel || '50 Unlocked Practice Mocks'}`;
                 return (
                   <Link
                     key={subj.id}
@@ -584,10 +584,10 @@ export default function ExplorerModeView({
                     <div className="mt-4 flex items-center justify-between border-t border-slate-100 pt-3 text-xs font-bold text-[#FF6B00]">
                       <span className="inline-flex items-center gap-1.5 text-slate-600">
                         <Layers className="h-3.5 w-3.5 text-[#FF6B00]" />
-                        {isUniversityOddTheory ? 'Study Q&A' : '#001 – #050 Slots'}
+                        {isUniversityOddTheory ? 'Study Q&A' : '#001 – #050 Mocks'}
                       </span>
                       <span className="inline-flex items-center gap-1">
-                        Open Slots{' '}
+                        Open Mocks{' '}
                         <ArrowRight className="h-3.5 w-3.5 transition group-hover:translate-x-0.5" />
                       </span>
                     </div>

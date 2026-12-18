@@ -89,7 +89,7 @@ export default async function UniversitySemesterPage({ params, searchParams }) {
       slug,
       badge: isEven ? 'MCQ · 0 Negative' : 'Theory Q&A',
       slotCountLabel: isEven
-        ? '50 Unlocked MCQ Slots'
+        ? '50 Unlocked MCQ Mocks'
         : 'Expected Theory Q&A + Model Papers',
       liveCount,
     };
@@ -156,7 +156,7 @@ export default async function UniversitySemesterPage({ params, searchParams }) {
               </h1>
               <p className="mt-1.5 text-sm text-slate-600">
                 {isEven
-                  ? 'Practice semester mock tests, attempt Year-Wise Previous Question Papers in Fullscreen CBT mode, or open 50 unlocked slots per subject.'
+                  ? 'Practice semester mock tests, attempt Year-Wise Previous Question Papers in Fullscreen CBT mode, or open 50 unlocked mocks per subject.'
                   : 'Study Expected Theory Q&A, attempt model papers, or practice Year-Wise University PYQ papers in CBT mode.'}
               </p>
             </div>
@@ -180,7 +180,7 @@ export default async function UniversitySemesterPage({ params, searchParams }) {
           practiceHref="/practice"
           isUniversityOddTheory={!isEven}
           theoryQuestions={semTheory}
-          emptyMocksHint={`Open the PYQ (Year-Wise) tab for ${courseCode} Semester ${semRow.semester_number} papers or select a Subject for 50 unlocked practice slots.`}
+          emptyMocksHint={`Open the PYQ (Year-Wise) tab for ${courseCode} Semester ${semRow.semester_number} papers or select a Subject for 50 unlocked practice mocks.`}
         />
       </main>
       <Footer />

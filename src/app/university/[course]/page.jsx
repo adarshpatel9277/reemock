@@ -65,7 +65,7 @@ export default async function UniversityCoursePage({ params }) {
             {courseRow.name} ({courseRow.short_code})
           </h1>
           <p className="mt-1.5 text-sm text-slate-600">
-            Select a semester below. Odd semesters feature Expected Theory Q&amp;A, while Even semesters feature 50 unlocked MCQ slots with zero negative marking.
+            Select a semester below. Odd semesters feature Expected Theory Q&amp;A, while Even semesters feature 50 unlocked MCQ mocks with zero negative marking.
           </p>
         </div>
 
@@ -109,7 +109,7 @@ export default async function UniversityCoursePage({ params }) {
                     ) : (
                       <FileText className="h-3.5 w-3.5 text-[#FF6B00]" />
                     )}
-                    {isEven ? '50 MCQ Slots / Subject' : 'Expected Theory Q&A'}
+                    {isEven ? '50 MCQ Mocks / Subject' : 'Expected Theory Q&A'}
                   </span>
                   <span className="inline-flex items-center gap-1 text-[#FF6B00]">
                     Open <ArrowRight className="h-3.5 w-3.5" />

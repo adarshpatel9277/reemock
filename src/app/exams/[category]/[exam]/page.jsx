@@ -29,7 +29,7 @@ export async function generateMetadata({ params }) {
     title: `${examRow.name} Mock Tests & PYQs | ReeMock`,
     description:
       examRow.description ||
-      `Practice ${examRow.name} full-length mocks, year-wise PYQ papers, and subject-wise practice slots.`,
+      `Practice ${examRow.name} full-length mocks, year-wise PYQ papers, and subject-wise practice mocks.`,
   };
 }
 
@@ -73,7 +73,7 @@ export default async function ExamDetailExplorerPage({ params, searchParams }) {
         ...s,
         slug,
         badge: s.question_count ? `${s.question_count} Qs Section` : catRow.name,
-        slotCountLabel: '50 Unlocked Practice Slots',
+        slotCountLabel: '50 Unlocked Practice Mocks',
         liveCount,
       };
     });
@@ -154,7 +154,7 @@ export default async function ExamDetailExplorerPage({ params, searchParams }) {
           subjects={examSubjects}
           subjectHrefBase={`/exams/${catSlug}/${examSlug}`}
           practiceHref={`/practice?exam=${encodeURIComponent(examRow.id)}`}
-          emptyMocksHint={`Explore ${examSubjects.length} subjects with 50 unlocked practice slots each or switch to Year-Wise PYQs.`}
+          emptyMocksHint={`Explore ${examSubjects.length} subjects with 50 unlocked practice mocks each or switch to Year-Wise PYQs.`}
         />
       </main>
       <Footer />

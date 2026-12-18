@@ -4,6 +4,7 @@ import { Play } from 'lucide-react';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import ExplorerBreadcrumb from '@/components/ExplorerBreadcrumb';
+import PracticeMockList from '@/components/PracticeMockList';
 import {
   canonicalSlug,
   formatSemesterSlug,
@@ -42,7 +43,7 @@ export async function generateMetadata({ params }) {
   return {
     title: `${subjRow.name} — ${courseCode} Sem ${semRow.semester_number} | ReeMock`,
     description: isEven
-      ? `Practice 50 unlocked MCQ mock slots with zero negative marking for ${subjRow.name} (${courseCode} Semester ${semRow.semester_number}).`
+      ? `Practice 50 unlocked MCQ mocks with zero negative marking for ${subjRow.name} (${courseCode} Semester ${semRow.semester_number}).`
       : `Study expected theory questions and model answers for ${subjRow.name} (${courseCode} Semester ${semRow.semester_number}).`,
   };
 }
@@ -103,55 +104,25 @@ export default async function UniversitySubjectPage({ params }) {
             {courseRow.short_code} • Semester {semRow.semester_number}
           </p>
           <h1 className="mt-1 text-2xl font-extrabold text-[#0E1324] sm:text-3xl">
-            {subjRow.name}
+            {isEven ? `${subjRow.name} — 50 Practice Mocks` : subjRow.name}
           </h1>
           <p className="mt-1.5 text-sm text-slate-600">
             {isEven
-              ? '50 unlocked MCQ practice slots with zero negative marking.'
+              ? 'All mocks are unlocked for practice. Click Start Mock on any live test to launch the fullscreen bilingual CBT exam room, or practice from the question bank.'
               : 'Expected Theory Questions & Answers for Semester Exam preparation.'}
           </p>
         </div>
 
         {isEven ? (
-          <div className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-5">
-            {Array.from({ length: 50 }, (_, idx) => {
-              const slotNum = idx + 1;
-              const code = `#${String(slotNum).padStart(3, '0')}`;
-              const test = slotsBucket[slotNum] || null;
-              const href = test
-                ? `/test/${test.id}`
-                : `/practice?subject=${encodeURIComponent(subjRow.name)}&slot=${slotNum}`;
-              return (
-                <Link
-                  key={slotNum}
-                  href={href}
-                  className="group flex flex-col justify-between rounded-2xl border border-[#E2E8F0] bg-white p-4 shadow-xs transition hover:border-[#FF6B00] hover:shadow-md"
-                >
-                  <div>
-                    <div className="flex items-center justify-between gap-2">
-                      <span className="font-mono text-xs font-bold text-[#0E1324]">
-                        Slot {code}
-                      </span>
-                      <span
-                        className={`rounded-full px-2 py-0.5 text-[10px] font-bold ${
-                          test ? 'bg-emerald-50 text-emerald-700' : 'bg-[#F3F8FF] text-[#0E1324]'
-                        }`}
-                      >
-                        {test ? 'Live' : 'Open'}
-                      </span>
-                    </div>
-                    <p className="mt-2 line-clamp-2 min-h-[2.25rem] text-xs font-semibold leading-snug text-slate-700">
-                      {test ? test.title : `${subjRow.name} MCQ Set ${code}`}
-                    </p>
-                  </div>
-                  <div className="mt-3 inline-flex items-center gap-1 text-xs font-bold text-[#FF6B00] group-hover:underline">
-                    <Play className="h-3.5 w-3.5" />
-                    <span>Start Slot</span>
-                  </div>
-                </Link>
-              );
-            })}
-          </div>
+          <PracticeMockList
+            subjectName={subjRow.name}
+            mocksByNumber={slotsBucket}
+            defaultMeta="0 Negative"
+            zeroNegativeMeta={true}
+            getPracticeHref={(mockNum) =>
+              `/practice?subject=${encodeURIComponent(subjRow.name)}&slot=${mockNum}`
+            }
+          />
         ) : (
           <div className="mt-6 space-y-4">
             {subjectTheory.length > 0 ? (
@@ -183,30 +154,31 @@ export default async function UniversitySubjectPage({ params }) {
               <div className="overflow-hidden rounded-2xl border border-[#E2E8F0] bg-white shadow-xs">
                 <div className="border-b border-[#E2E8F0] bg-[#F8FAFC] px-5 py-3.5">
                   <h2 className="text-sm font-extrabold text-[#0E1324]">
-                    University Model Paper Slots
+                    University Model Papers
                   </h2>
                 </div>
                 <div className="divide-y divide-[#E2E8F0]">
-                  {modelPaperSlots.map(({ slotNum, test }) => {
-                    const code = `#${String(slotNum).padStart(3, '0')}`;
+                  {modelPaperSlots.map(({ slotNum, test }, idx) => {
+                    const code = `#${String(idx + 1).padStart(3, '0')}`;
                     return (
                       <div
                         key={slotNum}
-                        className="flex flex-wrap items-center justify-between gap-3 px-5 py-3.5"
+                        className="flex flex-col gap-3 px-4 py-3.5 transition-colors hover:bg-[#F8FAFC] sm:flex-row sm:items-center sm:justify-between sm:px-5"
                       >
-                        <div className="flex items-center gap-3">
-                          <span className="inline-flex w-14 items-center justify-center rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-2 py-1.5 font-mono text-xs font-extrabold text-[#0E1324]">
-                            {code}
+                        <div className="flex min-w-0 flex-1 items-center gap-3">
+                          <span className="inline-flex w-[92px] shrink-0 items-center justify-center rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] px-2.5 py-1 font-mono text-xs font-semibold text-[#64748B]">
+                            Mock {code}
                           </span>
-                          <p className="text-sm font-bold text-[#0E1324]">
+                          <p className="truncate text-sm font-bold text-[#0E1324]">
                             {test.title || `${subjRow.name} Model Paper ${code}`}
                           </p>
                         </div>
                         <Link
                           href={`/test/${test.id}`}
-                          className="rounded-xl bg-[#FF6B00] px-4 py-2 text-xs font-bold text-white hover:bg-[#EA580C]"
+                          className="inline-flex shrink-0 items-center gap-1.5 self-end rounded-xl bg-[#FF6B00] px-4 py-2 text-xs font-bold text-white transition hover:bg-[#E65C00] sm:self-center"
                         >
-                          Open Paper →
+                          <Play className="h-3.5 w-3.5" />
+                          <span>Start Mock</span>
                         </Link>
                       </div>
                     );

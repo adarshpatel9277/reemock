@@ -14,7 +14,7 @@ export const dynamic = 'force-dynamic';
 export const metadata = {
   title: 'Competitive Exam Explorer | ReeMock',
   description:
-    'Browse 2026 verified Indian competitive exams by Category, Exam, Subject, and 50 numbered Mock Test slots.',
+    'Browse 2026 verified Indian competitive exams by Category, Exam, Subject, and 50 numbered Mock Tests.',
 };
 
 function firstParam(value) {
