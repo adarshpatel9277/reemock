@@ -1,3 +1,8 @@
+import {
+  getCompetitiveMockSortRank,
+  pickBestSubjectForMock,
+} from '@/lib/subjectMatch';
+
 export const TOTAL_MOCK_SLOTS = 50;
 
 export function formatSlotCode(slotNumber) {
@@ -160,50 +165,103 @@ export function buildCompetitiveSlotsIndex(mocks, examSubjects, questionCountMap
         : questionCountMap?.get(m.id) ?? 0,
   });
 
-  // 1. Place explicit slot_number tests first
+  // 1. Place explicit slot_number tests first (primarily full_mock / admin-assigned slots)
   (mocks ?? []).forEach((m) => {
     if (!m.exam_id || m.university_subject_id) return;
+    if (m.exam_subject_id) return; // Subject mocks sorted together in step 2 below
     const slotNum = Number(m.slot_number);
     if (slotNum >= 1 && slotNum <= TOTAL_MOCK_SLOTS) {
-      const bucketKey = m.exam_subject_id || 'full';
-      ensureBucket(m.exam_id, bucketKey)[slotNum] = withCount(m);
+      ensureBucket(m.exam_id, 'full')[slotNum] = withCount(m);
     }
   });
 
-  // 2. Map legacy published tests without slot_number into open slots if they have questions
+  // 2. Collect ALL published competitive subject mocks (existing sectional, topic-wise, and generated sectional)
+  const subjectQueues = new Map();
+  const pushToQueue = (examId, bucketKey, mock) => {
+    const qKey = `${examId}::${bucketKey}`;
+    if (!subjectQueues.has(qKey)) subjectQueues.set(qKey, { examId, bucketKey, list: [] });
+    subjectQueues.get(qKey).list.push(mock);
+  };
+
   (mocks ?? []).forEach((m) => {
-    if (!m.exam_id || m.university_subject_id || m.slot_number) return;
+    if (!m.exam_id || m.university_subject_id) return;
     const qCount =
       typeof m.questionCount === 'number'
         ? m.questionCount
         : questionCountMap?.get(m.id) ?? 0;
     if (qCount === 0) return;
 
-    let bucketKey = 'full';
-    if (m.exam_subject_id) {
-      bucketKey = m.exam_subject_id;
-    } else if (m.test_type === 'sectional') {
-      const subjects = subjectsByExam.get(m.exam_id) || [];
-      const hay = `${m.subject_name || ''} ${m.title || ''}`.toLowerCase();
-      const matched = subjects.find((s) =>
-        hay.includes(String(s.name || '').toLowerCase())
-      );
-      bucketKey = matched ? matched.id : 'full';
-    }
+    // Skip full_mock / legacy tests already pinned by slot_number
+    if (!m.exam_subject_id && m.slot_number) return;
 
-    const bucket = ensureBucket(m.exam_id, bucketKey);
-    const hashMatch = String(m.title || '').match(/#\s*0*(\d{1,2})\b/);
-    const preferred = hashMatch ? Number(hashMatch[1]) : 1;
-    if (preferred >= 1 && preferred <= TOTAL_MOCK_SLOTS && !bucket[preferred]) {
-      bucket[preferred] = withCount(m);
+    if (m.test_type === 'sectional' || m.test_type === 'topic' || m.exam_subject_id) {
+      const subjects = subjectsByExam.get(m.exam_id) || [];
+      const matched = pickBestSubjectForMock(m, subjects);
+      if (matched) {
+        pushToQueue(m.exam_id, matched.id, m);
+        return;
+      }
+      if (m.exam_subject_id) {
+        pushToQueue(m.exam_id, m.exam_subject_id, m);
+        return;
+      }
+      // Unmatched sectional/topic mocks fall back to full-length queue only for sectionals
+      if (m.test_type === 'sectional') {
+        pushToQueue(m.exam_id, 'full', m);
+      }
       return;
     }
-    for (let s = 1; s <= TOTAL_MOCK_SLOTS; s += 1) {
-      if (!bucket[s]) {
-        bucket[s] = withCount(m);
-        break;
-      }
+
+    pushToQueue(m.exam_id, 'full', m);
+  });
+
+  const extractHashNum = (m) => {
+    const match = String(m?.title || '').match(/#\s*0*(\d+)\b/);
+    return match ? Number(match[1]) : 9999;
+  };
+
+  const compareMocks = (a, b) => {
+    const rankDiff = getCompetitiveMockSortRank(a) - getCompetitiveMockSortRank(b);
+    if (rankDiff !== 0) return rankDiff;
+    if (rankDiff === 0 && getCompetitiveMockSortRank(a) === 2) {
+      const hashDiff = extractHashNum(a) - extractHashNum(b);
+      if (hashDiff !== 0) return hashDiff;
     }
+    const slotA = Number(a.slot_number) || 9999;
+    const slotB = Number(b.slot_number) || 9999;
+    if (slotA !== slotB) return slotA - slotB;
+    const timeA = a.created_at ? Date.parse(a.created_at) : 0;
+    const timeB = b.created_at ? Date.parse(b.created_at) : 0;
+    if (timeA !== timeB) return timeA - timeB;
+    return String(a.title || '').localeCompare(String(b.title || ''));
+  };
+
+  subjectQueues.forEach(({ examId, bucketKey, list }) => {
+    const bucket = ensureBucket(examId, bucketKey);
+    const sorted = [...list].sort(compareMocks);
+
+    if (bucketKey === 'full') {
+      sorted.forEach((m) => {
+        const hashMatch = String(m.title || '').match(/#\s*0*(\d{1,2})\b/);
+        const preferred = hashMatch ? Number(hashMatch[1]) : 1;
+        if (preferred >= 1 && preferred <= TOTAL_MOCK_SLOTS && !bucket[preferred]) {
+          bucket[preferred] = withCount(m);
+          return;
+        }
+        for (let s = 1; s <= TOTAL_MOCK_SLOTS; s += 1) {
+          if (!bucket[s]) {
+            bucket[s] = withCount(m);
+            break;
+          }
+        }
+      });
+      return;
+    }
+
+    // Subject buckets: existing sectional -> topic-wise -> generated sectional, capped cleanly at #001..#050.
+    sorted.slice(0, TOTAL_MOCK_SLOTS).forEach((m, idx) => {
+      bucket[idx + 1] = withCount(m);
+    });
   });
 
   return index;

@@ -2,6 +2,10 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { createCliSupabase, normalizeTextKey } from './supabase-cli.mjs';
+import {
+  pickBestSubjectForMock,
+  questionMatchesExamSubject,
+} from '../src/lib/subjectMatch.js';
 
 const PAGE_SIZE = 1000;
 
@@ -26,119 +30,9 @@ async function fetchAllRows(db, table, selectCols) {
   return rows;
 }
 
-const SUBJECT_TOKEN_RULES = [
-  {
-    match: ['hindi'],
-    needles: ['hindi'],
-  },
-  {
-    match: ['english'],
-    needles: ['english'],
-  },
-  {
-    match: ['reasoning', 'mental aptitude', 'iq', 'intelligence'],
-    needles: ['reasoning', 'intelligence', 'puzzle', 'mental aptitude', 'iq'],
-  },
-  {
-    match: ['quantitative', 'mathematics', 'maths', 'numerical', 'elementary math', 'arithmetic'],
-    needles: ['quantitative', 'quant', 'math', 'numerical', 'arithmetic', 'algebra', 'calculus', 'geometry', 'trigonometry', 'di'],
-  },
-  {
-    match: ['computer', 'information technology', 'it'],
-    needles: ['computer', 'software', 'database', 'operating system', 'network'],
-  },
-  {
-    match: ['physics'],
-    needles: ['physics', 'mechanics', 'optics', 'quantum'],
-  },
-  {
-    match: ['chemistry'],
-    needles: ['chemistry', 'organic', 'inorganic'],
-  },
-  {
-    match: ['biology', 'botany', 'zoology'],
-    needles: ['biology', 'botany', 'zoology'],
-  },
-  {
-    match: ['general science', 'science'],
-    needles: ['general science', 'science', 'physics', 'chemistry', 'biology'],
-  },
-  {
-    match: ['economy', 'economics', 'banking', 'financial'],
-    needles: ['economy', 'economics', 'banking', 'financial', 'commerce'],
-  },
-  {
-    match: ['polity', 'constitution', 'law', 'mool vidhi', 'civics'],
-    needles: ['polity', 'constitution', 'law', 'civics', 'governance'],
-  },
-  {
-    match: ['history'],
-    needles: ['history'],
-  },
-  {
-    match: ['geography', 'environment', 'ecology'],
-    needles: ['geography', 'environment', 'ecology'],
-  },
-  {
-    match: ['up special', 'uttar pradesh', 'up gk'],
-    needles: ['up special', 'up gk', 'uttar pradesh'],
-  },
-  {
-    match: ['child development', 'pedagogy', 'cdp', 'teaching'],
-    needles: ['pedagogy', 'child development', 'cdp', 'teaching'],
-  },
-  {
-    match: ['general knowledge', 'general awareness', 'general studies', 'gk', 'ga', 'gs', 'current affairs', 'static gk'],
-    needles: ['general knowledge', 'general awareness', 'general studies', 'static gk', 'current affairs', 'gk', 'up gk', 'history', 'geography', 'polity', 'economy'],
-  },
-];
-
-function buildNeedleSet(subjectName) {
-  const norm = normalizeTextKey(subjectName);
-  const needles = new Set([norm]);
-  for (const rule of SUBJECT_TOKEN_RULES) {
-    if (rule.match.some((m) => norm.includes(m))) {
-      for (const n of rule.needles) needles.add(n);
-    }
-  }
-  return Array.from(needles);
-}
-
-function questionMatchesExamSubject(q, subjectName) {
-  const sec = normalizeTextKey(q.section_name);
-  const sub = normalizeTextKey(q.subject);
-  const ch = normalizeTextKey(q.chapter_name);
-  const normTarget = normalizeTextKey(subjectName);
-
-  if (sec === normTarget || sub === normTarget) return true;
-  // Combine distinct subject tokens split by /, &, or comma (e.g. "Law / Constitution & GK")
-  const parts = normTarget
-    .split(/[/&,]+/)
-    .map((p) => p.trim())
-    .filter((p) => p.length >= 2);
-  if (parts.some((p) => p === sec || p === sub)) return true;
-
-  const needles = buildNeedleSet(subjectName);
-  return needles.some((needle) => {
-    if (needle.length <= 2) {
-      const re = new RegExp(`\\b${needle}\\b`);
-      return re.test(sec) || re.test(sub);
-    }
-    return sec.includes(needle) || sub.includes(needle) || ch.includes(needle);
-  });
-}
-
-function mockMatchesExamSubject(mock, subject) {
-  if (mock.exam_subject_id && mock.exam_subject_id === subject.id) return true;
-  if (mock.test_type !== 'sectional' && mock.test_type !== 'topic') return false;
-  const hay = normalizeTextKey(`${mock.subject_name || ''} ${mock.title || ''}`);
-  const normTarget = normalizeTextKey(subject.name);
-  if (hay.includes(normTarget)) return true;
-  const parts = normTarget
-    .split(/[/&,]+/)
-    .map((p) => p.trim())
-    .filter((p) => p.length >= 3);
-  return parts.some((p) => hay.includes(p));
+function mockMatchesExamSubject(mock, subject, examSubjects) {
+  const matched = pickBestSubjectForMock(mock, examSubjects);
+  return matched ? matched.id === subject.id : false;
 }
 
 function csvCell(val) {
@@ -328,7 +222,7 @@ async function main() {
 
       for (const subj of subjs) {
         const matchedQIds = new Set();
-        const subjMocks = examMocks.filter((m) => mockMatchesExamSubject(m, subj));
+        const subjMocks = examMocks.filter((m) => mockMatchesExamSubject(m, subj, subjs));
 
         for (const m of subjMocks) {
           const mQSet = qIdsByTestId.get(m.id);

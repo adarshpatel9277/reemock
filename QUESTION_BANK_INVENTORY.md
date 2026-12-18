@@ -1,6 +1,6 @@
 # ReeMock Question Bank Inventory
 
-Generated: `2026-12-18T17:00:55.681Z` (18 Dec 2026, 10:30:55 pm IST)
+Generated: `2026-12-18T19:55:23.311Z` (19 Dec 2026, 1:25:23 am IST)
 
 > Read-only paginated audit of live Supabase tables (`range(from, to)` in batches of 1,000 rows). No database rows were modified.
 
@@ -11,13 +11,13 @@ Generated: `2026-12-18T17:00:55.681Z` (18 Dec 2026, 10:30:55 pm IST)
 | Total Unique Questions (`questions`) | 10,042 |
 | Published Questions (`status = 'published'`) | 10,042 |
 | Total Cross-Exam Mappings (`question_exam_map`) | 40,193 |
-| Total Live Mock Tests (`is_published = true`) | 1,090 |
+| Total Live Mock Tests (`is_published = true`) | 3,756 |
 | — Competitive Full-Length Mocks | 32 |
-| — Competitive Sectional Mocks | 355 |
+| — Competitive Sectional Mocks | 3,021 |
 | — Competitive Topic Mocks | 525 |
 | — Competitive PYQ Mocks | 17 |
 | — University Live Mocks | 161 |
-| Total Question-to-Mock Links (`mock_test_questions`) | 23,512 |
+| Total Question-to-Mock Links (`mock_test_questions`) | 90,162 |
 | Total Bilingual Questions (EN + HI non-empty) | 10,042 (100.0%) |
 | PYQ-Flagged Questions (`is_pyq = true`) | 0 |
 | Shared `University NEP-2020 Core` Pool Questions | 650 |
@@ -30,15 +30,15 @@ Generated: `2026-12-18T17:00:55.681Z` (18 Dec 2026, 10:30:55 pm IST)
 | Category | Exams | Unique Questions | Total Mappings | Live Mocks |
 | :--- | ---: | ---: | ---: | ---: |
 | SSC, Banking & Railways | 0 | 0 | 0 | 0 |
-| SSC | 4 | 5,842 | 11,801 | 251 |
+| SSC | 4 | 5,842 | 11,801 | 846 |
 | State PSC, Police & Teaching | 0 | 0 | 0 | 0 |
-| Police | 2 | 3,505 | 4,699 | 128 |
-| Railways | 2 | 3,830 | 4,829 | 127 |
-| Banking | 2 | 2,110 | 3,450 | 95 |
-| UPSC & State PSC | 5 | 3,972 | 7,460 | 159 |
-| Teaching | 2 | 1,030 | 1,480 | 29 |
-| Defence | 1 | 1,000 | 1,000 | 26 |
-| Engineering & Medical | 4 | 3,106 | 5,474 | 114 |
+| Police | 2 | 3,505 | 4,699 | 422 |
+| Railways | 2 | 3,830 | 4,829 | 365 |
+| Banking | 2 | 2,110 | 3,450 | 329 |
+| UPSC & State PSC | 5 | 3,972 | 7,460 | 735 |
+| Teaching | 2 | 1,030 | 1,480 | 218 |
+| Defence | 1 | 1,000 | 1,000 | 153 |
+| Engineering & Medical | 4 | 3,106 | 5,474 | 527 |
 
 _Note: Legacy categories with `0` exams (if listed above) are hidden in the live `/exams` UI. `Unique Questions` counts distinct `question_id`s mapped via `question_exam_map` or linked inside published competitive mocks for that category._
 
@@ -46,30 +46,28 @@ _Note: Legacy categories with `0` exams (if listed above) are hidden in the live
 
 | Rank | Category | Exam | Subject | Questions Count | Live Mocks Count |
 | ---: | :--- | :--- | :--- | ---: | ---: |
-| 1 | SSC | SSC CGL | Quantitative Aptitude | 1,975 | 34 |
-| 2 | SSC | SSC CHSL | Quantitative Aptitude | 1,744 | 31 |
-| 3 | Railways | RRB NTPC | Mathematics | 1,474 | 0 |
-| 4 | SSC | SSC CGL | Reasoning | 1,102 | 22 |
-| 5 | SSC | SSC CGL | General Awareness | 948 | 5 |
-| 6 | Railways | RRB NTPC | General Intelligence & Reasoning | 896 | 23 |
-| 7 | UPSC & State PSC | UPSSSC PET | General Studies & Polity | 848 | 0 |
-| 8 | SSC | SSC CHSL | Reasoning | 846 | 21 |
-| 9 | Police | UP Police Constable | Numerical & Mental Ability | 813 | 0 |
-| 10 | Police | UP Police Constable | Mental Aptitude & Reasoning | 804 | 21 |
-| 11 | UPSC & State PSC | UPPSC PCS | General Studies Paper I | 738 | 0 |
-| 12 | Railways | RRB NTPC | General Awareness | 691 | 2 |
-| 13 | Banking | IBPS PO Prelims | Quantitative Aptitude | 665 | 11 |
-| 14 | UPSC & State PSC | UPSSSC PET | Arithmetic, Graphs & DI | 646 | 0 |
-| 15 | Banking | IBPS PO Prelims | Reasoning Ability | 618 | 10 |
+| 1 | SSC | SSC CGL | Quantitative Aptitude | 1,796 | 50 |
+| 2 | SSC | SSC CHSL | Quantitative Aptitude | 1,504 | 50 |
+| 3 | Railways | RRB NTPC | Mathematics | 1,480 | 50 |
+| 4 | SSC | SSC CGL | General Awareness | 1,351 | 50 |
+| 5 | SSC | SSC CGL | Reasoning | 1,154 | 50 |
+| 6 | Railways | RRB NTPC | General Awareness | 1,056 | 50 |
+| 7 | UPSC & State PSC | UPSSSC PET | General Studies & Polity | 970 | 50 |
+| 8 | Railways | RRB NTPC | General Intelligence & Reasoning | 947 | 50 |
+| 9 | UPSC & State PSC | UPPSC PCS | General Studies Paper I | 888 | 50 |
+| 10 | Police | UP Police Constable | General Knowledge | 848 | 50 |
+| 11 | SSC | SSC CHSL | Reasoning | 847 | 50 |
+| 12 | Police | UP Police Constable | Numerical & Mental Ability | 769 | 50 |
+| 13 | Police | UP Police Constable | Mental Aptitude & Reasoning | 759 | 50 |
+| 14 | SSC | SSC CHSL | General Awareness | 715 | 50 |
+| 15 | UPSC & State PSC | UPPSC RO/ARO Prelims | General Studies | 683 | 50 |
 
 ## Subjects Needing More Questions (< 50 Qs)
 
-### Competitive Exam Subjects (< 50 Qs): 6
+### Competitive Exam Subjects (< 50 Qs): 4
 
 | Category | Exam | Subject | Questions Count | Live Mocks Count |
 | :--- | :--- | :--- | ---: | ---: |
-| UPSC & State PSC | UPPSC PCS | CSAT Paper II | 0 | 0 |
-| UPSC & State PSC | UPSC CSE Prelims | CSAT Paper II | 0 | 0 |
 | Teaching | CTET Paper I & II | Language I & II | 0 | 0 |
 | Teaching | UP TGT / PGT | Subject-Specific Paper | 0 | 0 |
 | Engineering & Medical | CUET UG | Languages | 0 | 0 |
@@ -85,77 +83,77 @@ _Methodology: `Questions Count` counts unique questions mapped to the exam (via 
 
 | Category | Exam | Subject | Questions Count | Live Mocks Count |
 | :--- | :--- | :--- | ---: | ---: |
-| SSC | SSC CGL | Reasoning | 1,102 | 22 |
-| SSC | SSC CGL | General Awareness | 948 | 5 |
-| SSC | SSC CGL | Quantitative Aptitude | 1,975 | 34 |
-| SSC | SSC CGL | English Comprehension | 369 | 10 |
-| SSC | SSC CHSL | Reasoning | 846 | 21 |
-| SSC | SSC CHSL | General Awareness | 571 | 1 |
-| SSC | SSC CHSL | Quantitative Aptitude | 1,744 | 31 |
-| SSC | SSC CHSL | English Comprehension | 353 | 11 |
-| SSC | SSC CPO | Reasoning | 250 | 2 |
-| SSC | SSC CPO | GK & General Awareness | 175 | 1 |
-| SSC | SSC CPO | Quantitative Aptitude | 349 | 2 |
-| SSC | SSC CPO | English Comprehension | 316 | 4 |
-| SSC | SSC GD | Reasoning | 376 | 6 |
-| SSC | SSC GD | GK & General Awareness | 181 | 0 |
-| SSC | SSC GD | Elementary Mathematics | 548 | 0 |
-| SSC | SSC GD | English / Hindi | 300 | 0 |
-| Police | UP Police Constable | General Knowledge | 581 | 9 |
-| Police | UP Police Constable | General Hindi | 450 | 8 |
-| Police | UP Police Constable | Numerical & Mental Ability | 813 | 0 |
-| Police | UP Police Constable | Mental Aptitude & Reasoning | 804 | 21 |
-| Police | UP Police SI / Daroga | General Hindi | 456 | 5 |
-| Police | UP Police SI / Daroga | Law / Constitution & GK | 426 | 4 |
-| Police | UP Police SI / Daroga | Numerical & Mental Ability | 352 | 0 |
-| Police | UP Police SI / Daroga | Mental Aptitude / IQ & Reasoning | 570 | 12 |
-| Railways | RRB Group D | General Science | 470 | 6 |
-| Railways | RRB Group D | Mathematics | 220 | 0 |
-| Railways | RRB Group D | Reasoning | 121 | 2 |
-| Railways | RRB Group D | General Awareness & CA | 276 | 0 |
-| Railways | RRB NTPC | Mathematics | 1,474 | 0 |
-| Railways | RRB NTPC | General Intelligence & Reasoning | 896 | 23 |
-| Railways | RRB NTPC | General Awareness | 691 | 2 |
-| Banking | IBPS PO Prelims | English Language | 200 | 1 |
-| Banking | IBPS PO Prelims | Quantitative Aptitude | 665 | 11 |
-| Banking | IBPS PO Prelims | Reasoning Ability | 618 | 10 |
-| Banking | SBI PO Prelims | English Language | 150 | 1 |
-| Banking | SBI PO Prelims | Quantitative Aptitude | 351 | 6 |
-| Banking | SBI PO Prelims | Reasoning Ability | 304 | 5 |
-| UPSC & State PSC | UPPSC PCS | General Studies Paper I | 738 | 0 |
-| UPSC & State PSC | UPPSC PCS | CSAT Paper II | 0 | 0 |
-| UPSC & State PSC | UPPSC RO/ARO Prelims | General Studies | 539 | 1 |
-| UPSC & State PSC | UPPSC RO/ARO Prelims | General Hindi | 359 | 4 |
-| UPSC & State PSC | UPSC CSE Prelims | General Studies Paper I | 509 | 0 |
-| UPSC & State PSC | UPSC CSE Prelims | CSAT Paper II | 0 | 0 |
-| UPSC & State PSC | UPSSSC Lekhpal | General Hindi | 450 | 5 |
-| UPSC & State PSC | UPSSSC Lekhpal | General Studies & Rural Dev | 401 | 4 |
-| UPSC & State PSC | UPSSSC Lekhpal | Computer & IT | 280 | 4 |
-| UPSC & State PSC | UPSSSC Lekhpal | UP Special | 275 | 4 |
-| UPSC & State PSC | UPSSSC PET | General Studies & Polity | 848 | 0 |
-| UPSC & State PSC | UPSSSC PET | Arithmetic, Graphs & DI | 646 | 0 |
-| UPSC & State PSC | UPSSSC PET | General Hindi & English | 400 | 3 |
-| UPSC & State PSC | UPSSSC PET | Reasoning, Science & CA | 586 | 14 |
-| Teaching | CTET Paper I & II | Child Development & Pedagogy | 332 | 4 |
+| SSC | SSC CGL | Reasoning | 1,154 | 50 |
+| SSC | SSC CGL | General Awareness | 1,351 | 50 |
+| SSC | SSC CGL | Quantitative Aptitude | 1,796 | 50 |
+| SSC | SSC CGL | English Comprehension | 521 | 50 |
+| SSC | SSC CHSL | Reasoning | 847 | 50 |
+| SSC | SSC CHSL | General Awareness | 715 | 50 |
+| SSC | SSC CHSL | Quantitative Aptitude | 1,504 | 50 |
+| SSC | SSC CHSL | English Comprehension | 453 | 50 |
+| SSC | SSC CPO | Reasoning | 250 | 50 |
+| SSC | SSC CPO | GK & General Awareness | 175 | 50 |
+| SSC | SSC CPO | Quantitative Aptitude | 362 | 50 |
+| SSC | SSC CPO | English Comprehension | 316 | 50 |
+| SSC | SSC GD | Reasoning | 376 | 50 |
+| SSC | SSC GD | GK & General Awareness | 233 | 50 |
+| SSC | SSC GD | Elementary Mathematics | 552 | 50 |
+| SSC | SSC GD | English / Hindi | 300 | 50 |
+| Police | UP Police Constable | General Knowledge | 848 | 50 |
+| Police | UP Police Constable | General Hindi | 450 | 50 |
+| Police | UP Police Constable | Numerical & Mental Ability | 769 | 50 |
+| Police | UP Police Constable | Mental Aptitude & Reasoning | 759 | 50 |
+| Police | UP Police SI / Daroga | General Hindi | 456 | 50 |
+| Police | UP Police SI / Daroga | Law / Constitution & GK | 473 | 50 |
+| Police | UP Police SI / Daroga | Numerical & Mental Ability | 328 | 50 |
+| Police | UP Police SI / Daroga | Mental Aptitude / IQ & Reasoning | 520 | 50 |
+| Railways | RRB Group D | General Science | 472 | 50 |
+| Railways | RRB Group D | Mathematics | 222 | 50 |
+| Railways | RRB Group D | Reasoning | 121 | 50 |
+| Railways | RRB Group D | General Awareness & CA | 536 | 50 |
+| Railways | RRB NTPC | Mathematics | 1,480 | 50 |
+| Railways | RRB NTPC | General Intelligence & Reasoning | 947 | 50 |
+| Railways | RRB NTPC | General Awareness | 1,056 | 50 |
+| Banking | IBPS PO Prelims | English Language | 300 | 50 |
+| Banking | IBPS PO Prelims | Quantitative Aptitude | 579 | 50 |
+| Banking | IBPS PO Prelims | Reasoning Ability | 504 | 50 |
+| Banking | SBI PO Prelims | English Language | 250 | 50 |
+| Banking | SBI PO Prelims | Quantitative Aptitude | 379 | 50 |
+| Banking | SBI PO Prelims | Reasoning Ability | 304 | 50 |
+| UPSC & State PSC | UPPSC PCS | General Studies Paper I | 888 | 50 |
+| UPSC & State PSC | UPPSC PCS | CSAT Paper II | 222 | 50 |
+| UPSC & State PSC | UPPSC RO/ARO Prelims | General Studies | 683 | 50 |
+| UPSC & State PSC | UPPSC RO/ARO Prelims | General Hindi | 359 | 50 |
+| UPSC & State PSC | UPSC CSE Prelims | General Studies Paper I | 607 | 50 |
+| UPSC & State PSC | UPSC CSE Prelims | CSAT Paper II | 292 | 50 |
+| UPSC & State PSC | UPSSSC Lekhpal | General Hindi | 450 | 50 |
+| UPSC & State PSC | UPSSSC Lekhpal | General Studies & Rural Dev | 607 | 50 |
+| UPSC & State PSC | UPSSSC Lekhpal | Computer & IT | 280 | 50 |
+| UPSC & State PSC | UPSSSC Lekhpal | UP Special | 275 | 50 |
+| UPSC & State PSC | UPSSSC PET | General Studies & Polity | 970 | 50 |
+| UPSC & State PSC | UPSSSC PET | Arithmetic, Graphs & DI | 671 | 50 |
+| UPSC & State PSC | UPSSSC PET | General Hindi & English | 450 | 50 |
+| UPSC & State PSC | UPSSSC PET | Reasoning, Science & CA | 636 | 50 |
+| Teaching | CTET Paper I & II | Child Development & Pedagogy | 353 | 50 |
 | Teaching | CTET Paper I & II | Language I & II | 0 | 0 |
-| Teaching | CTET Paper I & II | Mathematics & EVS (Paper I) | 157 | 0 |
-| Teaching | CTET Paper I & II | Maths & Science / Social Studies (Paper II) | 251 | 2 |
+| Teaching | CTET Paper I & II | Mathematics & EVS (Paper I) | 157 | 51 |
+| Teaching | CTET Paper I & II | Maths & Science / Social Studies (Paper II) | 251 | 49 |
 | Teaching | UP TGT / PGT | Subject-Specific Paper | 0 | 0 |
-| Teaching | UP TGT / PGT | General Studies | 214 | 0 |
-| Defence | UPSC CDS | English | 166 | 4 |
-| Defence | UPSC CDS | General Knowledge | 253 | 2 |
-| Defence | UPSC CDS | Elementary Mathematics | 355 | 0 |
+| Teaching | UP TGT / PGT | General Studies | 304 | 50 |
+| Defence | UPSC CDS | English | 216 | 50 |
+| Defence | UPSC CDS | General Knowledge | 379 | 50 |
+| Defence | UPSC CDS | Elementary Mathematics | 367 | 50 |
 | Engineering & Medical | CUET UG | Languages | 0 | 0 |
 | Engineering & Medical | CUET UG | Domain Subjects | 0 | 0 |
-| Engineering & Medical | CUET UG | General Test | 50 | 1 |
-| Engineering & Medical | GATE | General Aptitude | 484 | 0 |
-| Engineering & Medical | GATE | Core Subject & Engineering Mathematics | 232 | 1 |
-| Engineering & Medical | JEE Main | Physics | 341 | 5 |
-| Engineering & Medical | JEE Main | Chemistry | 311 | 5 |
-| Engineering & Medical | JEE Main | Mathematics | 304 | 2 |
-| Engineering & Medical | NEET UG | Physics | 351 | 4 |
-| Engineering & Medical | NEET UG | Chemistry | 363 | 5 |
-| Engineering & Medical | NEET UG | Biology | 369 | 3 |
+| Engineering & Medical | CUET UG | General Test | 50 | 50 |
+| Engineering & Medical | GATE | General Aptitude | 247 | 50 |
+| Engineering & Medical | GATE | Core Subject & Engineering Mathematics | 232 | 50 |
+| Engineering & Medical | JEE Main | Physics | 341 | 50 |
+| Engineering & Medical | JEE Main | Chemistry | 311 | 50 |
+| Engineering & Medical | JEE Main | Mathematics | 304 | 50 |
+| Engineering & Medical | NEET UG | Physics | 351 | 50 |
+| Engineering & Medical | NEET UG | Chemistry | 363 | 50 |
+| Engineering & Medical | NEET UG | Biology | 417 | 50 |
 
 ## Breakdown by University (NEP-2020)
 

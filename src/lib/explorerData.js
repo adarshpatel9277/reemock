@@ -8,7 +8,7 @@ import { createPublicClient } from '@/lib/supabase/public';
 import { withTimeout } from '@/lib/async';
 
 const COMPETITIVE_MOCK_BASE_FIELDS =
-  'id, exam_id, exam_subject_id, university_subject_id, slot_number, title, test_type, subject_name, year, shift, duration_minutes, positive_marks, negative_marks, is_free, is_published';
+  'id, exam_id, exam_subject_id, university_subject_id, slot_number, title, test_type, subject_name, topic_name, year, shift, duration_minutes, positive_marks, negative_marks, is_free, is_published, created_at';
 
 const UNIVERSITY_MOCK_BASE_FIELDS =
   'id, university_subject_id, slot_number, title, test_type, subject_name, year, shift, duration_minutes, positive_marks, negative_marks, is_free, is_published';
@@ -90,13 +90,16 @@ function emptyUniversityData() {
   };
 }
 
-async function fetchMocksSafely(db, { isUniversity = false } = {}) {
-  const baseFields = isUniversity
-    ? UNIVERSITY_MOCK_BASE_FIELDS
-    : COMPETITIVE_MOCK_BASE_FIELDS;
+const MOCK_PAGE_SIZE = 1000;
+const MAX_MOCK_PAGES = 10;
 
-  const buildBase = (fields) => {
-    let q = db.from('mock_tests').select(fields).eq('is_published', true);
+async function fetchPaginatedMocks(db, fields, { isUniversity = false } = {}) {
+  const buildQuery = (withCount = false) => {
+    let q = db
+      .from('mock_tests')
+      .select(fields, withCount ? { count: 'exact' } : undefined)
+      .eq('is_published', true)
+      .order('id', { ascending: true });
     if (isUniversity) {
       q = q.not('university_subject_id', 'is', null);
     } else {
@@ -105,11 +108,62 @@ async function fetchMocksSafely(db, { isUniversity = false } = {}) {
     return q;
   };
 
+  const first = await withTimeout(
+    buildQuery(true).range(0, MOCK_PAGE_SIZE - 1),
+    10000,
+    { data: null, count: null, error: { message: 'Timed out' } }
+  );
+  if (first?.error || !Array.isArray(first?.data)) {
+    return { data: null, error: first?.error || new Error('Query failed') };
+  }
+
+  const all = [...first.data];
+  const totalCount = typeof first.count === 'number' ? first.count : null;
+
+  if (totalCount !== null && totalCount > all.length) {
+    const pageCount = Math.min(MAX_MOCK_PAGES, Math.ceil(totalCount / MOCK_PAGE_SIZE));
+    const rest = await Promise.allSettled(
+      Array.from({ length: pageCount - 1 }, (_, i) => {
+        const from = (i + 1) * MOCK_PAGE_SIZE;
+        return withTimeout(
+          buildQuery(false).range(from, from + MOCK_PAGE_SIZE - 1),
+          10000,
+          { data: [], error: null }
+        );
+      })
+    );
+    rest.forEach((res) => {
+      if (res.status === 'fulfilled' && !res.value?.error && Array.isArray(res.value?.data)) {
+        all.push(...res.value.data);
+      }
+    });
+  } else if (totalCount === null && first.data.length === MOCK_PAGE_SIZE) {
+    for (let page = 1; page < MAX_MOCK_PAGES; page += 1) {
+      const from = page * MOCK_PAGE_SIZE;
+      const next = await withTimeout(
+        buildQuery(false).range(from, from + MOCK_PAGE_SIZE - 1),
+        10000,
+        { data: [], error: null }
+      );
+      if (next?.error || !Array.isArray(next?.data) || next.data.length === 0) break;
+      all.push(...next.data);
+      if (next.data.length < MOCK_PAGE_SIZE) break;
+    }
+  }
+
+  return { data: all, error: null };
+}
+
+async function fetchMocksSafely(db, { isUniversity = false } = {}) {
+  const baseFields = isUniversity
+    ? UNIVERSITY_MOCK_BASE_FIELDS
+    : COMPETITIVE_MOCK_BASE_FIELDS;
+
   try {
-    const withCounts = await withTimeout(
-      buildBase(`${baseFields}, mock_test_questions(count)`),
-      8000,
-      { data: null, error: { message: 'Timed out' } }
+    const withCounts = await fetchPaginatedMocks(
+      db,
+      `${baseFields}, mock_test_questions(count)`,
+      { isUniversity }
     );
     if (!withCounts?.error && Array.isArray(withCounts?.data)) {
       return withCounts.data;
@@ -119,11 +173,7 @@ async function fetchMocksSafely(db, { isUniversity = false } = {}) {
   }
 
   try {
-    const plain = await withTimeout(
-      buildBase(baseFields),
-      8000,
-      { data: [], error: null }
-    );
+    const plain = await fetchPaginatedMocks(db, baseFields, { isUniversity });
     return Array.isArray(plain?.data) ? plain.data : [];
   } catch {
     return [];
