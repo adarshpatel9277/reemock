@@ -4,16 +4,34 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import ExplorerBreadcrumb from '@/components/ExplorerBreadcrumb';
 import ExplorerModeView from '@/components/ExplorerModeView';
-import { createPublicClient } from '@/lib/supabase/public';
 import { getExamPatternPills } from '@/lib/catalogData';
 import {
   buildPyqCards,
-  decodeSlug,
-  getCompetitiveExplorerData,
-  toSlug,
+  canonicalSlug,
+  getCachedCompetitiveExplorerData,
+  matchesSlug,
 } from '@/lib/explorerData';
 
 export const dynamic = 'force-dynamic';
+
+export async function generateMetadata({ params }) {
+  const { category, exam } = await params;
+  const { categories, exams } = await getCachedCompetitiveExplorerData();
+  const catRow = categories.find((c) => matchesSlug(c, category, [c.name]));
+  const examRow = exams.find(
+    (e) =>
+      matchesSlug(e, exam, [e.name]) && (!catRow || e.category_id === catRow.id)
+  );
+  if (!catRow || !examRow) {
+    return { title: 'Exam Not Found | ReeMock' };
+  }
+  return {
+    title: `${examRow.name} Mock Tests & PYQs | ReeMock`,
+    description:
+      examRow.description ||
+      `Practice ${examRow.name} full-length mocks, year-wise PYQ papers, and subject-wise practice slots.`,
+  };
+}
 
 export default async function ExamDetailExplorerPage({ params, searchParams }) {
   const [{ category, exam }, resolvedSearch] = await Promise.all([
@@ -21,10 +39,6 @@ export default async function ExamDetailExplorerPage({ params, searchParams }) {
     searchParams,
   ]);
 
-  const cleanCategory = decodeSlug(category);
-  const cleanExam = decodeSlug(exam);
-
-  const db = createPublicClient();
   const {
     categories,
     exams,
@@ -33,25 +47,24 @@ export default async function ExamDetailExplorerPage({ params, searchParams }) {
     pyqMocks,
     questionCountMap,
     slotsIndex,
-  } = await getCompetitiveExplorerData(db);
+  } = await getCachedCompetitiveExplorerData();
 
-  const catRow = categories.find(
-    (c) => decodeSlug(c.slug) === cleanCategory || toSlug(c.name) === cleanCategory
-  );
+  const catRow = categories.find((c) => matchesSlug(c, category, [c.name]));
   const examRow = exams.find(
     (e) =>
-      (decodeSlug(e.slug) === cleanExam || toSlug(e.name) === cleanExam) &&
-      (!catRow || e.category_id === catRow.id)
+      matchesSlug(e, exam, [e.name]) && (!catRow || e.category_id === catRow.id)
   );
   if (!catRow || !examRow) {
     notFound();
   }
 
+  const catSlug = canonicalSlug(catRow.slug, catRow.name);
+  const examSlug = canonicalSlug(examRow.slug, examRow.name);
   const patternPills = getExamPatternPills(examRow);
   const examSubjects = subjects
     .filter((s) => s.exam_id === examRow.id)
     .map((s) => {
-      const slug = s.slug || toSlug(s.name);
+      const slug = canonicalSlug(s.slug, s.name);
       const bucket = slotsIndex?.[examRow.id]?.[s.id] || {};
       const liveCount = Object.values(bucket).filter(
         (t) => Number(t?.questionCount || 0) > 0
@@ -90,7 +103,7 @@ export default async function ExamDetailExplorerPage({ params, searchParams }) {
         <ExplorerBreadcrumb
           items={[
             { label: 'Exams', href: '/exams' },
-            { label: catRow.name, href: `/exams/${catRow.slug}` },
+            { label: catRow.name, href: `/exams/${catSlug}` },
             { label: examRow.name },
           ]}
         />
@@ -112,7 +125,7 @@ export default async function ExamDetailExplorerPage({ params, searchParams }) {
             </div>
 
             <Link
-              href={`/exams/${catRow.slug}`}
+              href={`/exams/${catSlug}`}
               className="rounded-xl border border-[#E2E8F0] bg-white px-4 py-2 text-xs font-bold text-[#0E1324] transition hover:border-[#FF6B00] hover:text-[#FF6B00]"
             >
               All {catRow.name} Exams
@@ -139,7 +152,7 @@ export default async function ExamDetailExplorerPage({ params, searchParams }) {
           mocks={examMocks}
           pyqCards={pyqCards}
           subjects={examSubjects}
-          subjectHrefBase={`/exams/${catRow.slug}/${examRow.slug}`}
+          subjectHrefBase={`/exams/${catSlug}/${examSlug}`}
           practiceHref={`/practice?exam=${encodeURIComponent(examRow.id)}`}
           emptyMocksHint={`Explore ${examSubjects.length} subjects with 50 unlocked practice slots each or switch to Year-Wise PYQs.`}
         />

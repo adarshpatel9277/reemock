@@ -4,32 +4,46 @@ import { ArrowRight, BookOpenCheck, FileText } from 'lucide-react';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import ExplorerBreadcrumb from '@/components/ExplorerBreadcrumb';
-import { createPublicClient } from '@/lib/supabase/public';
 import {
-  decodeSlug,
-  getUniversityExplorerData,
-  toSlug,
+  canonicalSlug,
+  formatSemesterSlug,
+  getCachedUniversityExplorerData,
+  matchesSlug,
 } from '@/lib/explorerData';
 
 export const dynamic = 'force-dynamic';
 
+export async function generateMetadata({ params }) {
+  const { course } = await params;
+  const { courses } = await getCachedUniversityExplorerData();
+  const courseRow = courses.find((c) =>
+    matchesSlug(c, course, [c.short_code, c.name])
+  );
+  if (!courseRow) {
+    return { title: 'Course Not Found | ReeMock' };
+  }
+  const courseCode = courseRow.short_code || courseRow.name;
+  return {
+    title: `${courseCode} (${courseRow.name}) Semesters | ReeMock`,
+    description: `Browse ${courseRow.name} semester-wise MCQ mocks (even semesters) and expected theory Q&A (odd semesters) under NEP-2020.`,
+  };
+}
+
 export default async function UniversityCoursePage({ params }) {
   const { course } = await params;
-  const cleanCourse = decodeSlug(course);
+  const { courses, semesters, subjects } = await getCachedUniversityExplorerData();
 
-  const db = createPublicClient();
-  const { courses, semesters, subjects } = await getUniversityExplorerData(db);
-
-  const courseRow = courses.find(
-    (c) =>
-      decodeSlug(c.slug) === cleanCourse ||
-      toSlug(c.short_code) === cleanCourse ||
-      toSlug(c.name) === cleanCourse
+  const courseRow = courses.find((c) =>
+    matchesSlug(c, course, [c.short_code, c.name])
   );
   if (!courseRow) {
     notFound();
   }
 
+  const courseSlug = canonicalSlug(
+    courseRow.slug,
+    courseRow.short_code || courseRow.name
+  );
   const courseSemesters = semesters.filter((s) => s.course_id === courseRow.id);
 
   return (
@@ -62,7 +76,7 @@ export default async function UniversityCoursePage({ params }) {
             return (
               <Link
                 key={sem.id}
-                href={`/university/${courseRow.slug}/semester-${sem.semester_number}`}
+                href={`/university/${courseSlug}/${formatSemesterSlug(sem.semester_number)}`}
                 className="group flex flex-col justify-between rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-xs transition hover:border-[#FF6B00] hover:shadow-md"
               >
                 <div>

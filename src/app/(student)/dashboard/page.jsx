@@ -68,7 +68,7 @@ export default async function DashboardPage({ searchParams }) {
       supabase
         .from('mock_tests')
         .select(
-          'id, title, test_type, duration_minutes, positive_marks, negative_marks, is_free, batch_id, exams(name, slug)'
+          'id, title, test_type, duration_minutes, positive_marks, negative_marks, is_free, batch_id, exams(name, slug, exam_categories(slug))'
         )
         .eq('is_published', true)
         .order('created_at', { ascending: false }),
@@ -173,7 +173,7 @@ export default async function DashboardPage({ searchParams }) {
         ? fallbackAdmin
             .from('mock_tests')
             .select(
-              'id, title, test_type, duration_minutes, positive_marks, negative_marks, is_free, batch_id, exams(name, slug)'
+              'id, title, test_type, duration_minutes, positive_marks, negative_marks, is_free, batch_id, exams(name, slug, exam_categories(slug))'
             )
             .eq('is_published', true)
             .order('created_at', { ascending: false })
@@ -679,7 +679,11 @@ export default async function DashboardPage({ searchParams }) {
                     </h3>
                     {test.exams?.name && (
                       <Link
-                        href={`/exams/${test.exams.slug}`}
+                        href={
+                          test.exams.exam_categories?.slug
+                            ? `/exams/${test.exams.exam_categories.slug}/${test.exams.slug}`
+                            : `/exams/${test.exams.slug}`
+                        }
                         className="mt-1 inline-block text-xs font-semibold text-[#FF6B00] hover:underline"
                       >
                         {test.exams.name}

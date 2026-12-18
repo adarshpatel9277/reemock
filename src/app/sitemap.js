@@ -35,13 +35,15 @@ export default async function sitemap() {
       : await createClient();
     const { data: exams } = await db
       .from('exams')
-      .select('slug')
+      .select('slug, exam_categories(slug)')
       .eq('is_active', true);
 
     const examRoutes = (exams ?? [])
       .filter((e) => Boolean(e.slug))
       .map((e) => ({
-        url: `${BASE_URL}/exams/${e.slug}`,
+        url: e.exam_categories?.slug
+          ? `${BASE_URL}/exams/${e.exam_categories.slug}/${e.slug}`
+          : `${BASE_URL}/exams/${e.slug}`,
         lastModified: new Date(),
         changeFrequency: 'weekly',
         priority: 0.9,

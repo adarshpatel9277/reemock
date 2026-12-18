@@ -1,3 +1,4 @@
+import { cache } from 'react';
 import {
   buildCompetitiveSlotsIndex,
   buildCountMapFromEmbeddedMocks,
@@ -28,6 +29,41 @@ export function decodeSlug(raw) {
     return str.toLowerCase().trim();
   }
 }
+
+export function canonicalSlug(value, fallback = '') {
+  return toSlug(value) || toSlug(fallback);
+}
+
+export function parseSemesterNumber(raw) {
+  const clean = decodeSlug(raw);
+  const stripped = clean.replace(/^(?:semester|sem)-/i, '');
+  if (!/^\d+$/.test(stripped)) return null;
+  const num = Number(stripped);
+  return Number.isInteger(num) && num > 0 ? num : null;
+}
+
+export function formatSemesterSlug(num) {
+  return `sem-${Number(num)}`;
+}
+
+export function matchesSlug(row, rawValue, extraFields = []) {
+  const clean = decodeSlug(rawValue);
+  const normalized = toSlug(clean);
+  if (!clean) return false;
+  const candidates = [row?.slug, ...extraFields];
+  return candidates.some((val) => {
+    if (!val) return false;
+    return decodeSlug(val) === clean || (normalized && toSlug(val) === normalized);
+  });
+}
+
+export const getCachedCompetitiveExplorerData = cache(() =>
+  getCompetitiveExplorerData()
+);
+
+export const getCachedUniversityExplorerData = cache(() =>
+  getUniversityExplorerData()
+);
 
 function emptyCompetitiveData() {
   return {

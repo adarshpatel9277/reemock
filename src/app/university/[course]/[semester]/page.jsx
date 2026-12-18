@@ -4,25 +4,48 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import ExplorerBreadcrumb from '@/components/ExplorerBreadcrumb';
 import ExplorerModeView from '@/components/ExplorerModeView';
-import { createPublicClient } from '@/lib/supabase/public';
 import {
   buildPyqCards,
-  decodeSlug,
-  getUniversityExplorerData,
-  toSlug,
+  canonicalSlug,
+  formatSemesterSlug,
+  getCachedUniversityExplorerData,
+  matchesSlug,
+  parseSemesterNumber,
 } from '@/lib/explorerData';
 
 export const dynamic = 'force-dynamic';
+
+export async function generateMetadata({ params }) {
+  const { course, semester } = await params;
+  const { courses, semesters } = await getCachedUniversityExplorerData();
+  const courseRow = courses.find((c) =>
+    matchesSlug(c, course, [c.short_code, c.name])
+  );
+  const semNum = parseSemesterNumber(semester);
+  const semRow =
+    courseRow && semNum
+      ? semesters.find(
+          (s) => s.course_id === courseRow.id && s.semester_number === semNum
+        )
+      : null;
+
+  if (!courseRow || !semRow) {
+    return { title: 'Semester Not Found | ReeMock' };
+  }
+  const courseCode = courseRow.short_code || courseRow.name;
+  const isEven = semRow.semester_number % 2 === 0 || semRow.exam_mode === 'mcq';
+  return {
+    title: `${courseCode} Sem ${semRow.semester_number} — ${isEven ? 'MCQ Mocks' : 'Theory Q&A'} | ReeMock`,
+    description: `Explore subjects, ${isEven ? 'MCQ mock tests' : 'expected theory questions'}, and PYQs for ${courseRow.name} Semester ${semRow.semester_number}.`,
+  };
+}
 
 export default async function UniversitySemesterPage({ params, searchParams }) {
   const [{ course, semester }, resolvedSearch] = await Promise.all([
     params,
     searchParams,
   ]);
-  const cleanCourse = decodeSlug(course);
-  const cleanSemester = decodeSlug(semester);
 
-  const db = createPublicClient();
   const {
     courses,
     semesters,
@@ -32,29 +55,31 @@ export default async function UniversitySemesterPage({ params, searchParams }) {
     pyqMocks,
     questionCountMap,
     slotsIndex,
-  } = await getUniversityExplorerData(db);
+  } = await getCachedUniversityExplorerData();
 
-  const courseRow = courses.find(
-    (c) =>
-      decodeSlug(c.slug) === cleanCourse ||
-      toSlug(c.short_code) === cleanCourse ||
-      toSlug(c.name) === cleanCourse
+  const courseRow = courses.find((c) =>
+    matchesSlug(c, course, [c.short_code, c.name])
   );
   if (!courseRow) notFound();
 
-  const semNum = Number(cleanSemester.replace(/^semester-/i, ''));
-  if (!Number.isFinite(semNum) || semNum <= 0) notFound();
+  const semNum = parseSemesterNumber(semester);
+  if (!semNum) notFound();
   const semRow = semesters.find(
     (s) => s.course_id === courseRow.id && s.semester_number === semNum
   );
   if (!semRow) notFound();
 
+  const courseSlug = canonicalSlug(
+    courseRow.slug,
+    courseRow.short_code || courseRow.name
+  );
+  const semSlug = formatSemesterSlug(semRow.semester_number);
   const isEven = semRow.semester_number % 2 === 0 || semRow.exam_mode === 'mcq';
   const semSubjectsRaw = subjects.filter((s) => s.semester_id === semRow.id);
   const semSubjectIdSet = new Set(semSubjectsRaw.map((s) => s.id));
 
   const semSubjects = semSubjectsRaw.map((s) => {
-    const slug = s.slug || toSlug(s.name);
+    const slug = canonicalSlug(s.slug, s.name);
     const bucket = slotsIndex?.[s.id] || {};
     const liveCount = Object.values(bucket).filter(
       (t) => Number(t?.questionCount || 0) > 0
@@ -104,7 +129,7 @@ export default async function UniversitySemesterPage({ params, searchParams }) {
         <ExplorerBreadcrumb
           items={[
             { label: 'University', href: '/university' },
-            { label: courseCode, href: `/university/${courseRow.slug}` },
+            { label: courseCode, href: `/university/${courseSlug}` },
             { label: `Semester ${semRow.semester_number}` },
           ]}
         />
@@ -137,7 +162,7 @@ export default async function UniversitySemesterPage({ params, searchParams }) {
             </div>
 
             <Link
-              href={`/university/${courseRow.slug}`}
+              href={`/university/${courseSlug}`}
               className="rounded-xl border border-[#E2E8F0] bg-white px-4 py-2 text-xs font-bold text-[#0E1324] transition hover:border-[#FF6B00] hover:text-[#FF6B00]"
             >
               All {courseCode} Semesters
@@ -151,7 +176,7 @@ export default async function UniversitySemesterPage({ params, searchParams }) {
           mocks={semMocks}
           pyqCards={pyqCards}
           subjects={semSubjects}
-          subjectHrefBase={`/university/${courseRow.slug}/semester-${semRow.semester_number}`}
+          subjectHrefBase={`/university/${courseSlug}/${semSlug}`}
           practiceHref="/practice"
           isUniversityOddTheory={!isEven}
           theoryQuestions={semTheory}

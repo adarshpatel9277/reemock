@@ -4,32 +4,54 @@ import { ArrowRight, BookOpen, Layers } from 'lucide-react';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import ExplorerBreadcrumb from '@/components/ExplorerBreadcrumb';
-import { createPublicClient } from '@/lib/supabase/public';
-import { decodeSlug, getCompetitiveExplorerData, toSlug } from '@/lib/explorerData';
+import {
+  canonicalSlug,
+  getCachedCompetitiveExplorerData,
+  matchesSlug,
+} from '@/lib/explorerData';
 
 export const dynamic = 'force-dynamic';
 
+export async function generateMetadata({ params }) {
+  const { category } = await params;
+  const { categories, exams } = await getCachedCompetitiveExplorerData();
+  const catRow = categories.find((c) => matchesSlug(c, category, [c.name]));
+  if (catRow) {
+    return {
+      title: `${catRow.name} Exams & Mock Tests | ReeMock`,
+      description: `Browse verified ${catRow.name} exams, subject-wise mocks, PYQs, and 50 unlocked practice slots per subject.`,
+    };
+  }
+  const legacyExam = exams.find((e) => matchesSlug(e, category, [e.name]));
+  if (legacyExam) {
+    return {
+      title: `${legacyExam.name} Mock Tests | ReeMock`,
+    };
+  }
+  return { title: 'Category Not Found | ReeMock' };
+}
+
 export default async function ExamCategoryPage({ params }) {
   const { category } = await params;
-  const cleanCategory = decodeSlug(category);
 
-  const db = createPublicClient();
-  const { categories, exams, subjects, mocks } = await getCompetitiveExplorerData(db);
+  const { categories, exams, subjects, mocks } =
+    await getCachedCompetitiveExplorerData();
 
-  const catRow = categories.find(
-    (c) => decodeSlug(c.slug) === cleanCategory || toSlug(c.name) === cleanCategory
-  );
+  const catRow = categories.find((c) => matchesSlug(c, category, [c.name]));
   if (!catRow) {
-    const legacyExam = exams.find((e) => decodeSlug(e.slug) === cleanCategory);
+    const legacyExam = exams.find((e) => matchesSlug(e, category, [e.name]));
     if (legacyExam) {
       const parentCat = categories.find((c) => c.id === legacyExam.category_id);
-      if (parentCat?.slug) {
-        redirect(`/exams/${parentCat.slug}/${legacyExam.slug}`);
+      if (parentCat) {
+        redirect(
+          `/exams/${canonicalSlug(parentCat.slug, parentCat.name)}/${canonicalSlug(legacyExam.slug, legacyExam.name)}`
+        );
       }
     }
     notFound();
   }
 
+  const catSlug = canonicalSlug(catRow.slug, catRow.name);
   const categoryExams = exams.filter((e) => e.category_id === catRow.id);
 
   return (
@@ -63,7 +85,7 @@ export default async function ExamCategoryPage({ params }) {
               return (
                 <Link
                   key={exam.id}
-                  href={`/exams/${catRow.slug}/${exam.slug}`}
+                  href={`/exams/${catSlug}/${canonicalSlug(exam.slug, exam.name)}`}
                   className="group flex flex-col justify-between rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-xs transition hover:border-[#FF6B00] hover:shadow-md"
                 >
                   <div>

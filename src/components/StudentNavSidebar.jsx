@@ -89,12 +89,12 @@ export default function StudentNavSidebar({
   ].filter((g) => g.items.length > 0);
 
   return (
-    <aside className="no-print no-scrollbar w-full shrink-0 lg:sticky lg:top-[76px] lg:w-60 lg:self-start lg:max-h-[calc(100vh-88px)] lg:overflow-y-auto">
-      <div className="rounded-2xl border border-slate-300/80 bg-[#F1F5F9] p-2.5 shadow-sm">
+    <aside className="no-print w-full shrink-0 lg:sticky lg:top-[80px] lg:w-60 lg:self-start">
+      <div className="flex flex-col overflow-hidden rounded-2xl border border-[#CBD5E1]/80 bg-[#EEF2F6] p-2.5 shadow-sm lg:max-h-[calc(100vh-96px)]">
         <Link
           href="/profile"
           prefetch={true}
-          className="mb-1.5 flex items-center gap-2.5 rounded-xl border border-slate-200/90 bg-white/90 p-2 transition hover:border-[#FF6B00]/50 hover:bg-white"
+          className="mb-1.5 flex shrink-0 items-center gap-2.5 rounded-xl border border-slate-200/90 bg-white/90 p-2.5 transition hover:border-[#FF6B00]/50 hover:bg-white"
         >
           <UserAvatar src={avatarUrl} name={userName} size={36} />
           <div className="min-w-0">
@@ -107,17 +107,13 @@ export default function StudentNavSidebar({
           </div>
         </Link>
 
-        <nav className="no-scrollbar flex gap-1 overflow-x-auto pb-1 lg:flex-col lg:gap-0.5 lg:overflow-visible lg:pb-0">
-          {groups.map((group, groupIdx) => (
+        <nav className="flex min-h-0 flex-1 gap-1 overflow-x-auto pb-1 [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden lg:flex-col lg:gap-0 lg:space-y-0.5 lg:overflow-x-hidden lg:overflow-y-auto lg:pb-0">
+          {groups.map((group) => (
             <div
               key={group.title}
-              className="contents lg:flex lg:flex-col lg:gap-0.5"
+              className="contents lg:flex lg:flex-col lg:space-y-0.5"
             >
-              <p
-                className={`hidden px-3 pb-1 text-[11px] font-semibold uppercase tracking-wider text-slate-400 lg:block ${
-                  groupIdx === 0 ? 'pt-2' : 'pt-3'
-                }`}
-              >
+              <p className="hidden px-3 pt-2 pb-1 text-[10px] font-semibold uppercase tracking-wider text-slate-400 lg:block">
                 {group.title}
               </p>
               {group.items.map((item) => {
@@ -131,7 +127,7 @@ export default function StudentNavSidebar({
                     key={item.href}
                     href={item.href}
                     prefetch={true}
-                    className={`inline-flex shrink-0 items-center gap-2.5 rounded-xl px-2.5 py-1.5 text-xs font-semibold transition ${
+                    className={`inline-flex shrink-0 items-center gap-2.5 rounded-xl px-3 py-1.5 text-[13.5px] font-semibold leading-snug transition ${
                       active
                         ? 'bg-[#0E1324] text-white shadow-xs'
                         : 'text-slate-700 hover:bg-white/80 hover:text-[#0E1324]'
@@ -145,7 +141,7 @@ export default function StudentNavSidebar({
                     <span className="flex-1 whitespace-nowrap">{item.label}</span>
                     {item.badge && (
                       <span
-                        className={`rounded-full px-2 py-0.5 text-[10px] font-bold ${
+                        className={`shrink-0 rounded-full px-2 py-0.5 text-[10px] font-bold ${
                           active
                             ? 'bg-[#FF6B00] text-white'
                             : 'bg-orange-100 text-[#FF6B00]'

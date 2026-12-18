@@ -4,47 +4,69 @@ import { Play } from 'lucide-react';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import ExplorerBreadcrumb from '@/components/ExplorerBreadcrumb';
-import { createPublicClient } from '@/lib/supabase/public';
 import {
+  canonicalSlug,
   decodeSlug,
-  getCompetitiveExplorerData,
-  toSlug,
+  getCachedCompetitiveExplorerData,
+  matchesSlug,
 } from '@/lib/explorerData';
 
 export const dynamic = 'force-dynamic';
 
-export default async function ExamSubjectSlotsPage({ params }) {
-  const { category, exam, subject } = await params;
-  const cleanCategory = decodeSlug(category);
-  const cleanExam = decodeSlug(exam);
-  const cleanSubject = decodeSlug(subject);
-
-  const db = createPublicClient();
-  const { categories, exams, subjects, slotsIndex } =
-    await getCompetitiveExplorerData(db);
-
-  const catRow = categories.find(
-    (c) => decodeSlug(c.slug) === cleanCategory || toSlug(c.name) === cleanCategory
-  );
+function resolveExamAndSubject({ categories, exams, subjects }, category, exam, subject) {
+  const catRow = categories.find((c) => matchesSlug(c, category, [c.name]));
   const examRow = exams.find(
     (e) =>
-      (decodeSlug(e.slug) === cleanExam || toSlug(e.name) === cleanExam) &&
-      (!catRow || e.category_id === catRow.id)
+      matchesSlug(e, exam, [e.name]) && (!catRow || e.category_id === catRow.id)
   );
-  if (!catRow || !examRow) {
+  if (!catRow || !examRow) return { catRow: null, examRow: null, subjectRow: null };
+
+  const isFull = decodeSlug(subject) === 'full';
+  const subjectRow = isFull
+    ? { id: 'full', name: 'Full-Length Mocks', slug: 'full' }
+    : subjects.find(
+        (s) => s.exam_id === examRow.id && matchesSlug(s, subject, [s.name])
+      );
+  return { catRow, examRow, subjectRow: subjectRow || null };
+}
+
+export async function generateMetadata({ params }) {
+  const { category, exam, subject } = await params;
+  const data = await getCachedCompetitiveExplorerData();
+  const { catRow, examRow, subjectRow } = resolveExamAndSubject(
+    data,
+    category,
+    exam,
+    subject
+  );
+  if (!catRow || !examRow || !subjectRow) {
+    return { title: 'Subject Not Found | ReeMock' };
+  }
+  return {
+    title:
+      subjectRow.id === 'full'
+        ? `${examRow.name} Full-Length Mocks | ReeMock`
+        : `${examRow.name} ${subjectRow.name} Mocks | ReeMock`,
+    description: `Practice 50 unlocked ${subjectRow.name} mock test slots for ${examRow.name} in fullscreen bilingual CBT mode.`,
+  };
+}
+
+export default async function ExamSubjectSlotsPage({ params }) {
+  const { category, exam, subject } = await params;
+  const data = await getCachedCompetitiveExplorerData();
+  const { catRow, examRow, subjectRow } = resolveExamAndSubject(
+    data,
+    category,
+    exam,
+    subject
+  );
+  if (!catRow || !examRow || !subjectRow) {
     notFound();
   }
 
-  const subjectRow = subjects.find(
-    (s) =>
-      s.exam_id === examRow.id &&
-      (decodeSlug(s.slug) === cleanSubject || toSlug(s.name) === cleanSubject)
-  );
-  if (!subjectRow) {
-    notFound();
-  }
-
-  const slotsBucket = slotsIndex?.[examRow.id]?.[subjectRow.id] || {};
+  const catSlug = canonicalSlug(catRow.slug, catRow.name);
+  const examSlug = canonicalSlug(examRow.slug, examRow.name);
+  const slotsBucket = data.slotsIndex?.[examRow.id]?.[subjectRow.id] || {};
   const slots = Array.from({ length: 50 }, (_, idx) => {
     const slotNum = idx + 1;
     const matched = slotsBucket[slotNum] || null;
@@ -62,8 +84,8 @@ export default async function ExamSubjectSlotsPage({ params }) {
         <ExplorerBreadcrumb
           items={[
             { label: 'Exams', href: '/exams' },
-            { label: catRow.name, href: `/exams/${catRow.slug}` },
-            { label: examRow.name, href: `/exams/${catRow.slug}/${examRow.slug}` },
+            { label: catRow.name, href: `/exams/${catSlug}` },
+            { label: examRow.name, href: `/exams/${catSlug}/${examSlug}` },
             { label: subjectRow.name },
           ]}
         />
@@ -84,7 +106,9 @@ export default async function ExamSubjectSlotsPage({ params }) {
           {slots.map(({ slotNum, code, test }) => {
             const href = test
               ? `/test/${test.id}`
-              : `/practice?exam=${encodeURIComponent(examRow.id)}&section=${encodeURIComponent(subjectRow.name)}`;
+              : subjectRow.id === 'full'
+                ? `/practice?exam=${encodeURIComponent(examRow.id)}`
+                : `/practice?exam=${encodeURIComponent(examRow.id)}&section=${encodeURIComponent(subjectRow.name)}`;
             return (
               <Link
                 key={slotNum}

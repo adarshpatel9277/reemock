@@ -4,49 +4,83 @@ import { Play } from 'lucide-react';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import ExplorerBreadcrumb from '@/components/ExplorerBreadcrumb';
-import { createPublicClient } from '@/lib/supabase/public';
 import {
-  decodeSlug,
-  getUniversityExplorerData,
-  toSlug,
+  canonicalSlug,
+  formatSemesterSlug,
+  getCachedUniversityExplorerData,
+  matchesSlug,
+  parseSemesterNumber,
 } from '@/lib/explorerData';
 
 export const dynamic = 'force-dynamic';
 
+export async function generateMetadata({ params }) {
+  const { course, semester, subject } = await params;
+  const { courses, semesters, subjects } = await getCachedUniversityExplorerData();
+
+  const courseRow = courses.find((c) =>
+    matchesSlug(c, course, [c.short_code, c.name])
+  );
+  const semNum = parseSemesterNumber(semester);
+  const semRow =
+    courseRow && semNum
+      ? semesters.find(
+          (s) => s.course_id === courseRow.id && s.semester_number === semNum
+        )
+      : null;
+  const subjRow = semRow
+    ? subjects.find(
+        (s) => s.semester_id === semRow.id && matchesSlug(s, subject, [s.name])
+      )
+    : null;
+
+  if (!courseRow || !semRow || !subjRow) {
+    return { title: 'Subject Not Found | ReeMock' };
+  }
+  const courseCode = courseRow.short_code || courseRow.name;
+  const isEven = semRow.semester_number % 2 === 0 || semRow.exam_mode === 'mcq';
+  return {
+    title: `${subjRow.name} — ${courseCode} Sem ${semRow.semester_number} | ReeMock`,
+    description: isEven
+      ? `Practice 50 unlocked MCQ mock slots with zero negative marking for ${subjRow.name} (${courseCode} Semester ${semRow.semester_number}).`
+      : `Study expected theory questions and model answers for ${subjRow.name} (${courseCode} Semester ${semRow.semester_number}).`,
+  };
+}
+
 export default async function UniversitySubjectPage({ params }) {
   const { course, semester, subject } = await params;
-  const cleanCourse = decodeSlug(course);
-  const cleanSemester = decodeSlug(semester);
-  const cleanSubject = decodeSlug(subject);
 
-  const db = createPublicClient();
   const { courses, semesters, subjects, theoryQuestions, slotsIndex } =
-    await getUniversityExplorerData(db);
+    await getCachedUniversityExplorerData();
 
-  const courseRow = courses.find(
-    (c) =>
-      decodeSlug(c.slug) === cleanCourse ||
-      toSlug(c.short_code) === cleanCourse ||
-      toSlug(c.name) === cleanCourse
+  const courseRow = courses.find((c) =>
+    matchesSlug(c, course, [c.short_code, c.name])
   );
   if (!courseRow) notFound();
 
-  const semNum = Number(cleanSemester.replace(/^semester-/i, ''));
-  if (!Number.isFinite(semNum) || semNum <= 0) notFound();
+  const semNum = parseSemesterNumber(semester);
+  if (!semNum) notFound();
   const semRow = semesters.find(
     (s) => s.course_id === courseRow.id && s.semester_number === semNum
   );
   if (!semRow) notFound();
 
   const subjRow = subjects.find(
-    (s) =>
-      s.semester_id === semRow.id &&
-      (decodeSlug(s.slug) === cleanSubject || toSlug(s.name) === cleanSubject)
+    (s) => s.semester_id === semRow.id && matchesSlug(s, subject, [s.name])
   );
   if (!subjRow) notFound();
 
+  const courseSlug = canonicalSlug(
+    courseRow.slug,
+    courseRow.short_code || courseRow.name
+  );
+  const semSlug = formatSemesterSlug(semRow.semester_number);
   const isEven = semRow.semester_number % 2 === 0 || semRow.exam_mode === 'mcq';
   const slotsBucket = slotsIndex?.[subjRow.id] || {};
+  const modelPaperSlots = Object.entries(slotsBucket)
+    .map(([slotNum, test]) => ({ slotNum: Number(slotNum), test }))
+    .filter(({ slotNum, test }) => slotNum >= 1 && slotNum <= 5 && test?.id)
+    .sort((a, b) => a.slotNum - b.slotNum);
   const subjectTheory = theoryQuestions.filter(
     (q) => (q.university_subject_id || q.subject_id) === subjRow.id
   );
@@ -58,8 +92,8 @@ export default async function UniversitySubjectPage({ params }) {
         <ExplorerBreadcrumb
           items={[
             { label: 'University', href: '/university' },
-            { label: courseRow.short_code || courseRow.name, href: `/university/${courseRow.slug}` },
-            { label: `Semester ${semRow.semester_number}`, href: `/university/${courseRow.slug}/semester-${semRow.semester_number}` },
+            { label: courseRow.short_code || courseRow.name, href: `/university/${courseSlug}` },
+            { label: `Semester ${semRow.semester_number}`, href: `/university/${courseSlug}/${semSlug}` },
             { label: subjRow.name },
           ]}
         />
@@ -142,6 +176,42 @@ export default async function UniversitySubjectPage({ params }) {
             ) : (
               <div className="rounded-2xl border border-dashed border-[#E2E8F0] bg-[#F8FAFC] p-8 text-center text-sm text-slate-600">
                 Expected theory questions and model answers for {subjRow.name} will appear here once published.
+              </div>
+            )}
+
+            {modelPaperSlots.length > 0 && (
+              <div className="overflow-hidden rounded-2xl border border-[#E2E8F0] bg-white shadow-xs">
+                <div className="border-b border-[#E2E8F0] bg-[#F8FAFC] px-5 py-3.5">
+                  <h2 className="text-sm font-extrabold text-[#0E1324]">
+                    University Model Paper Slots
+                  </h2>
+                </div>
+                <div className="divide-y divide-[#E2E8F0]">
+                  {modelPaperSlots.map(({ slotNum, test }) => {
+                    const code = `#${String(slotNum).padStart(3, '0')}`;
+                    return (
+                      <div
+                        key={slotNum}
+                        className="flex flex-wrap items-center justify-between gap-3 px-5 py-3.5"
+                      >
+                        <div className="flex items-center gap-3">
+                          <span className="inline-flex w-14 items-center justify-center rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-2 py-1.5 font-mono text-xs font-extrabold text-[#0E1324]">
+                            {code}
+                          </span>
+                          <p className="text-sm font-bold text-[#0E1324]">
+                            {test.title || `${subjRow.name} Model Paper ${code}`}
+                          </p>
+                        </div>
+                        <Link
+                          href={`/test/${test.id}`}
+                          className="rounded-xl bg-[#FF6B00] px-4 py-2 text-xs font-bold text-white hover:bg-[#EA580C]"
+                        >
+                          Open Paper →
+                        </Link>
+                      </div>
+                    );
+                  })}
+                </div>
               </div>
             )}
           </div>
