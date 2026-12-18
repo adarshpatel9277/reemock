@@ -96,7 +96,7 @@ export default async function ExamSubjectMocksPage({ params }) {
           subjectName={subjectRow.name}
           mocksByNumber={mocksBucket}
           defaultMeta="Bilingual"
-          getPracticeHref={() =>
+          practiceHref={
             subjectRow.id === 'full'
               ? `/practice?exam=${encodeURIComponent(examRow.id)}`
               : `/practice?exam=${encodeURIComponent(examRow.id)}&section=${encodeURIComponent(subjectRow.name)}`

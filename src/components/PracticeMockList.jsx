@@ -1,37 +1,67 @@
+'use client';
+
+import { useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import { Play } from 'lucide-react';
+
+const PAGE_SIZE = 25;
 
 export default function PracticeMockList({
   subjectName,
   mocksByNumber = {},
   totalMocks = 50,
-  getPracticeHref,
+  practiceHref = '/practice',
+  appendSlotParam = false,
   defaultMeta = 'Bilingual',
   zeroNegativeMeta = false,
 }) {
-  const liveEntries = [];
-  const openEntries = [];
+  const [currentPage, setCurrentPage] = useState(1);
+  const containerRef = useRef(null);
 
-  for (let num = 1; num <= totalMocks; num += 1) {
-    const test = mocksByNumber[num] || null;
-    if (test?.id) {
-      liveEntries.push({ num, test });
-    } else {
-      openEntries.push({ num, test: null });
+  const rows = useMemo(() => {
+    const liveEntries = [];
+    const openEntries = [];
+
+    for (let num = 1; num <= totalMocks; num += 1) {
+      const test = mocksByNumber[num] || null;
+      if (test?.id) {
+        liveEntries.push({ num, test });
+      } else {
+        openEntries.push({ num, test: null });
+      }
     }
+
+    // Keep live DB-backed mocks pinned at the top and number display rows #001..#050 sequentially.
+    return [...liveEntries, ...openEntries].map((entry, idx) => ({
+      ...entry,
+      displayCode: `#${String(idx + 1).padStart(3, '0')}`,
+    }));
+  }, [mocksByNumber, totalMocks]);
+
+  const totalPages = Math.max(1, Math.ceil(rows.length / PAGE_SIZE));
+  const safePage = Math.min(totalPages, Math.max(1, currentPage));
+  const startIndex = (safePage - 1) * PAGE_SIZE;
+  const visibleRows = rows.slice(startIndex, startIndex + PAGE_SIZE);
+
+  function goToPage(nextPage) {
+    const clamped = Math.min(totalPages, Math.max(1, nextPage));
+    if (clamped === safePage) return;
+    setCurrentPage(clamped);
+    containerRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
 
-  // Keep live DB-backed mocks pinned at the top and number display rows #001..#050 sequentially.
-  const rows = [...liveEntries, ...openEntries].map((entry, idx) => ({
-    ...entry,
-    displayCode: `#${String(idx + 1).padStart(3, '0')}`,
-  }));
-
   return (
-    <div className="mt-6 overflow-hidden rounded-2xl border border-[#E2E8F0] bg-white divide-y divide-[#E2E8F0]">
-      {rows.map(({ num, test, displayCode }) => {
+    <div
+      ref={containerRef}
+      className="mt-6 scroll-mt-24 overflow-hidden rounded-2xl border border-[#E2E8F0] bg-white divide-y divide-[#E2E8F0]"
+    >
+      {visibleRows.map(({ num, test, displayCode }) => {
         const isLive = Boolean(test?.id);
-        const href = isLive ? `/test/${test.id}` : getPracticeHref(num);
+        const href = isLive
+          ? `/test/${test.id}`
+          : appendSlotParam
+            ? `${practiceHref}&slot=${num}`
+            : practiceHref;
         const title = isLive
           ? test.title
           : `${subjectName} Practice Mock ${displayCode}`;
@@ -60,8 +90,8 @@ export default function PracticeMockList({
             className="flex flex-col gap-3 px-4 py-3.5 transition-colors hover:bg-[#F8FAFC] sm:flex-row sm:items-center sm:justify-between sm:px-5"
           >
             <div className="flex min-w-0 flex-1 items-start gap-3 sm:items-center sm:gap-4">
-              <span className="inline-flex w-[92px] shrink-0 items-center justify-center rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] px-2.5 py-1 font-mono text-xs font-semibold text-[#64748B]">
-                Mock {displayCode}
+              <span className="inline-flex w-[64px] shrink-0 items-center justify-center rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] px-2.5 py-1 font-mono text-xs font-semibold text-[#64748B]">
+                {displayCode}
               </span>
 
               <div className="min-w-0 flex-1">
@@ -78,18 +108,13 @@ export default function PracticeMockList({
 
             <div className="flex shrink-0 items-center gap-2.5 self-end sm:self-center">
               {isLive ? (
-                <>
-                  <span className="inline-flex items-center rounded-full border border-emerald-200 bg-emerald-50 px-2.5 py-0.5 text-[11px] font-bold text-emerald-700">
-                    Live
-                  </span>
-                  <Link
-                    href={href}
-                    className="inline-flex items-center gap-1.5 rounded-xl bg-[#FF6B00] px-4 py-2 text-xs font-bold text-white transition hover:bg-[#E65C00]"
-                  >
-                    <Play className="h-3.5 w-3.5" />
-                    <span>Start Mock</span>
-                  </Link>
-                </>
+                <Link
+                  href={href}
+                  className="inline-flex items-center gap-1.5 rounded-xl bg-[#FF6B00] px-4 py-2 text-xs font-bold text-white transition hover:bg-[#E65C00]"
+                >
+                  <Play className="h-3.5 w-3.5" />
+                  <span>Start Mock</span>
+                </Link>
               ) : (
                 <>
                   <span className="inline-flex items-center rounded-full border border-slate-200 bg-slate-50 px-2.5 py-0.5 text-[11px] font-semibold text-slate-600">
@@ -108,6 +133,52 @@ export default function PracticeMockList({
           </div>
         );
       })}
+
+      <div className="flex flex-col gap-3 bg-[#F8FAFC] px-4 py-3 sm:flex-row sm:items-center sm:justify-between sm:px-5">
+        <p className="text-xs font-medium text-slate-600">
+          Page {safePage} of {totalPages} • {visibleRows.length} items
+        </p>
+
+        <div className="flex items-center gap-1.5">
+          <button
+            type="button"
+            onClick={() => goToPage(safePage - 1)}
+            disabled={safePage <= 1}
+            className="rounded-lg border border-[#E2E8F0] bg-white px-3 py-1.5 text-xs font-semibold text-[#0E1324] transition hover:border-[#0E1324]/30 disabled:cursor-not-allowed disabled:opacity-40"
+          >
+            Prev
+          </button>
+
+          {Array.from({ length: totalPages }, (_, idx) => {
+            const pageNum = idx + 1;
+            const isActive = pageNum === safePage;
+            return (
+              <button
+                key={pageNum}
+                type="button"
+                onClick={() => goToPage(pageNum)}
+                aria-current={isActive ? 'page' : undefined}
+                className={`min-w-[32px] rounded-lg border px-2.5 py-1.5 text-xs font-bold transition ${
+                  isActive
+                    ? 'border-[#0E1324] bg-[#0E1324] text-white'
+                    : 'border-[#E2E8F0] bg-white text-[#0E1324] hover:border-[#0E1324]/30'
+                }`}
+              >
+                {pageNum}
+              </button>
+            );
+          })}
+
+          <button
+            type="button"
+            onClick={() => goToPage(safePage + 1)}
+            disabled={safePage >= totalPages}
+            className="rounded-lg border border-[#E2E8F0] bg-white px-3 py-1.5 text-xs font-semibold text-[#0E1324] transition hover:border-[#0E1324]/30 disabled:cursor-not-allowed disabled:opacity-40"
+          >
+            Next
+          </button>
+        </div>
+      </div>
     </div>
   );
 }

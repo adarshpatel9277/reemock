@@ -119,9 +119,8 @@ export default async function UniversitySubjectPage({ params }) {
             mocksByNumber={slotsBucket}
             defaultMeta="0 Negative"
             zeroNegativeMeta={true}
-            getPracticeHref={(mockNum) =>
-              `/practice?subject=${encodeURIComponent(subjRow.name)}&slot=${mockNum}`
-            }
+            practiceHref={`/practice?subject=${encodeURIComponent(subjRow.name)}`}
+            appendSlotParam={true}
           />
         ) : (
           <div className="mt-6 space-y-4">
@@ -166,8 +165,8 @@ export default async function UniversitySubjectPage({ params }) {
                         className="flex flex-col gap-3 px-4 py-3.5 transition-colors hover:bg-[#F8FAFC] sm:flex-row sm:items-center sm:justify-between sm:px-5"
                       >
                         <div className="flex min-w-0 flex-1 items-center gap-3">
-                          <span className="inline-flex w-[92px] shrink-0 items-center justify-center rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] px-2.5 py-1 font-mono text-xs font-semibold text-[#64748B]">
-                            Mock {code}
+                          <span className="inline-flex w-[64px] shrink-0 items-center justify-center rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] px-2.5 py-1 font-mono text-xs font-semibold text-[#64748B]">
+                            {code}
                           </span>
                           <p className="truncate text-sm font-bold text-[#0E1324]">
                             {test.title || `${subjRow.name} Model Paper ${code}`}
