@@ -12,6 +12,11 @@ import {
 } from 'lucide-react';
 import ReeMockLogo from '@/components/ReeMockLogo';
 import ExamCalculator from '@/components/ExamCalculator';
+import {
+  exitFullscreenSafely,
+  isFullscreenActive,
+  requestFullscreenSafely,
+} from '@/lib/fullscreen';
 
 const PALETTE_STATE_CLASSES = {
   locked:
@@ -58,27 +63,25 @@ export default function FullscreenExamShell({
     document.body.style.overflow = 'hidden';
 
     function syncFullscreenState() {
-      setIsBrowserFullscreen(Boolean(document.fullscreenElement));
+      setIsBrowserFullscreen(isFullscreenActive());
     }
     syncFullscreenState();
     document.addEventListener('fullscreenchange', syncFullscreenState);
+    document.addEventListener('webkitfullscreenchange', syncFullscreenState);
 
     return () => {
       document.body.style.overflow = prevOverflow;
       document.removeEventListener('fullscreenchange', syncFullscreenState);
+      document.removeEventListener('webkitfullscreenchange', syncFullscreenState);
+      exitFullscreenSafely();
     };
   }, []);
 
   const toggleBrowserFullscreen = useCallback(async () => {
-    if (typeof document === 'undefined') return;
-    try {
-      if (document.fullscreenElement) {
-        await document.exitFullscreen?.();
-      } else if (document.documentElement?.requestFullscreen) {
-        await document.documentElement.requestFullscreen();
-      }
-    } catch {
-      // Ignore if browser blocks programmatic fullscreen
+    if (isFullscreenActive()) {
+      await exitFullscreenSafely();
+    } else {
+      await requestFullscreenSafely();
     }
   }, []);
 

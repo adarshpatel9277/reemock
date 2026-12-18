@@ -1,6 +1,6 @@
 'use client';
 
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import {
   ArrowLeft,
@@ -25,6 +25,7 @@ import {
 import { createClient } from '@/lib/supabase/client';
 import { computeCutoffReadiness } from '@/lib/analytics';
 import VideoSolutionToggle from '@/components/VideoSolutionToggle';
+import { exitFullscreenSafely } from '@/lib/fullscreen';
 
 function formatDuration(sec) {
   const safe = Math.max(0, Math.floor(sec || 0));
@@ -63,6 +64,10 @@ export default function ResultSolutionsClient({
   const [reportedIds, setReportedIds] = useState(() => new Set());
   const [reportError, setReportError] = useState('');
   const [challengeCopied, setChallengeCopied] = useState(false);
+
+  useEffect(() => {
+    exitFullscreenSafely();
+  }, []);
 
   const sectionSummary = useMemo(() => {
     const grouped = {};

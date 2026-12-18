@@ -21,6 +21,7 @@ import EmptyStateGraphic from '@/components/graphics/EmptyStateGraphic';
 import FullscreenExamShell from '@/components/FullscreenExamShell';
 import { getYouTubeEmbedUrl } from '@/lib/youtube';
 import { triggerStreakRepairSignal } from '@/components/StreakCapsule';
+import { exitFullscreenSafely } from '@/lib/fullscreen';
 
 const QUESTION_COUNTS = [10, 20, 30];
 const TIMER_OPTIONS = [
@@ -130,6 +131,12 @@ export default function CustomPracticeClient({
   const [sharing, setSharing] = useState(false);
   const [sharedUrl, setSharedUrl] = useState('');
   const [copiedShare, setCopiedShare] = useState(false);
+
+  useEffect(() => {
+    return () => {
+      exitFullscreenSafely();
+    };
+  }, []);
 
   const sectionOptions = useMemo(() => {
     const filtered =
@@ -723,6 +730,7 @@ export default function CustomPracticeClient({
         timerUrgent={timerMinutes > 0 && secondsValue <= 60}
         submitLabel="Submit Test"
         onSubmit={() => {
+          exitFullscreenSafely();
           triggerStreakRepairSignal();
           setPhase('summary');
         }}
@@ -936,6 +944,7 @@ export default function CustomPracticeClient({
               <button
                 type="button"
                 onClick={() => {
+                  exitFullscreenSafely();
                   triggerStreakRepairSignal();
                   setPhase('summary');
                 }}

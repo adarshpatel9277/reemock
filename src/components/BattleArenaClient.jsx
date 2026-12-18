@@ -27,6 +27,7 @@ import {
   formatBattleTime,
   sortBattleParticipants,
 } from '@/lib/battleRules';
+import { exitFullscreenSafely } from '@/lib/fullscreen';
 
 const OPTION_LETTERS = ['A', 'B', 'C', 'D', 'E'];
 
@@ -90,6 +91,12 @@ export default function BattleArenaClient({
       // Ignore transient poll hiccup
     }
   }, [room.room_code]);
+
+  useEffect(() => {
+    return () => {
+      exitFullscreenSafely();
+    };
+  }, []);
 
   // Supabase Realtime subscription + 3-second fallback poll while room isn't completed
   useEffect(() => {
@@ -169,6 +176,7 @@ export default function BattleArenaClient({
       if (Array.isArray(data?.questions)) {
         setQuestions(data.questions);
       }
+      exitFullscreenSafely();
     } catch (err) {
       setActionError(err.message || 'Submit failed. Please retry.');
     } finally {

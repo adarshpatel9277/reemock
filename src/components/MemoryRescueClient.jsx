@@ -1,6 +1,6 @@
 'use client';
 
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import {
@@ -17,6 +17,7 @@ import {
 } from 'lucide-react';
 import { getIntervalLabel } from '@/lib/memoryRescueRules';
 import { triggerStreakRepairSignal } from '@/components/StreakCapsule';
+import { exitFullscreenSafely } from '@/lib/fullscreen';
 
 const OPTION_LETTERS = ['A', 'B', 'C', 'D', 'E'];
 
@@ -42,6 +43,12 @@ export default function MemoryRescueClient({
   const [masteredCount, setMasteredCount] = useState(initialMasteredCount);
   const [streakDays, setStreakDays] = useState(initialStreakDays);
   const streakSignaledRef = useRef(false);
+
+  useEffect(() => {
+    return () => {
+      exitFullscreenSafely();
+    };
+  }, []);
   const [batchStats, setBatchStats] = useState({
     total: initialCards.length,
     rescued: 0,

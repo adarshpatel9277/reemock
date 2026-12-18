@@ -29,6 +29,11 @@ import {
 import { createClient } from '@/lib/supabase/client';
 import FullscreenExamShell from '@/components/FullscreenExamShell';
 import { triggerStreakRepairSignal } from '@/components/StreakCapsule';
+import {
+  exitFullscreenSafely,
+  isFullscreenActive,
+  requestFullscreenSafely as enterFullscreen,
+} from '@/lib/fullscreen';
 
 const DRAFT_MAX_AGE_MS = 24 * 60 * 60 * 1000;
 
@@ -240,17 +245,9 @@ export default function CbtTestEngine({
   }, [draftKey]);
 
   const requestFullscreenSafely = useCallback(async () => {
-    try {
-      if (
-        typeof document !== 'undefined' &&
-        document.documentElement?.requestFullscreen &&
-        !document.fullscreenElement
-      ) {
-        await document.documentElement.requestFullscreen();
-        wasFullscreenRef.current = true;
-      }
-    } catch {
-      // Graceful fallback if browser blocks fullscreen
+    const entered = await enterFullscreen();
+    if (entered) {
+      wasFullscreenRef.current = true;
     }
   }, []);
 
@@ -375,9 +372,7 @@ export default function CbtTestEngine({
 
       clearDraft();
       triggerStreakRepairSignal();
-      if (typeof document !== 'undefined' && document.fullscreenElement) {
-        document.exitFullscreen?.().catch(() => {});
-      }
+      await exitFullscreenSafely();
 
       const resultUrl = `/test/${test.id}/result/${payload.attemptId}`;
       router.replace(resultUrl);
@@ -407,6 +402,19 @@ export default function CbtTestEngine({
     questionTimeMapRef.current = questionTimeMap;
   }, [secondsLeft, selectedMap, reviewMap, questionTimeMap]);
 
+  // Guarantee fullscreen exits if user leaves the test route or sits on the intro screen
+  useEffect(() => {
+    if (!started) {
+      exitFullscreenSafely();
+    }
+  }, [started]);
+
+  useEffect(() => {
+    return () => {
+      exitFullscreenSafely();
+    };
+  }, []);
+
   // Fullscreen exit monitor (active non-reattempt tests when enforced)
   useEffect(() => {
     if (
@@ -421,7 +429,7 @@ export default function CbtTestEngine({
 
     function handleFullscreenChange() {
       if (isSubmittingRef.current) return;
-      if (document.fullscreenElement) {
+      if (isFullscreenActive()) {
         wasFullscreenRef.current = true;
         setShowFullscreenModal(false);
       } else if (wasFullscreenRef.current) {
@@ -430,8 +438,10 @@ export default function CbtTestEngine({
     }
 
     document.addEventListener('fullscreenchange', handleFullscreenChange);
+    document.addEventListener('webkitfullscreenchange', handleFullscreenChange);
     return () => {
       document.removeEventListener('fullscreenchange', handleFullscreenChange);
+      document.removeEventListener('webkitfullscreenchange', handleFullscreenChange);
     };
   }, [started, submitting, isReattempt, enforceFullscreen]);
 

@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { Inter, Noto_Sans_Devanagari, Geist_Mono } from 'next/font/google';
 import { Megaphone } from 'lucide-react';
 import TopNavProgress from '@/components/TopNavProgress';
+import FullscreenGuard from '@/components/FullscreenGuard';
 import PwaInstallPrompt from '@/components/PwaInstallPrompt';
 import SiteSettingsProvider from '@/components/SiteSettingsContext';
 import { getSiteSettings } from '@/lib/siteSettings';
@@ -73,6 +74,7 @@ export default async function RootLayout({ children }) {
     >
       <body className="min-h-full bg-white font-sans text-[#0E1324] antialiased">
         <TopNavProgress />
+        <FullscreenGuard />
         {settings.announcement_enabled && settings.announcement_text && (
           <div
             style={{ backgroundColor: settings.brand_primary }}
