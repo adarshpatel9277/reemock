@@ -7,18 +7,14 @@ import {
   BookX,
   Bookmark,
   Brain,
-  Calculator,
   ClipboardList,
-  Crown,
   FileText,
   Gift,
-  Keyboard,
   LayoutDashboard,
   Newspaper,
   Radio,
   SlidersHorizontal,
   Swords,
-  Trophy,
   User,
   Zap,
 } from 'lucide-react';
@@ -70,13 +66,6 @@ export default function StudentNavSidebar({
       Icon: FileText,
       show: flags.pyq_library_enabled !== false,
     },
-    { href: '/batches', label: 'Batches', Icon: Crown, show: true },
-    {
-      href: '/leaderboard',
-      label: 'Leaderboard',
-      Icon: Trophy,
-      show: flags.leaderboard_enabled !== false,
-    },
     { href: '/bookmarks', label: 'Bookmarks', Icon: Bookmark, show: true },
     { href: '/mistakes', label: 'Mistake Notebook', Icon: BookX, show: true },
     {
@@ -84,18 +73,6 @@ export default function StudentNavSidebar({
       label: 'Memory Rescue',
       Icon: Brain,
       badge: memoryRescueDueCount > 0 ? `${memoryRescueDueCount} due` : null,
-      show: true,
-    },
-    {
-      href: '/typing-test',
-      label: 'Typing Test',
-      Icon: Keyboard,
-      show: true,
-    },
-    {
-      href: '/speed-maths',
-      label: 'Speed Maths',
-      Icon: Calculator,
       show: true,
     },
     {
@@ -114,14 +91,14 @@ export default function StudentNavSidebar({
   ].filter((item) => item.show);
 
   return (
-    <aside className="no-print sidebar-scroll w-full shrink-0 lg:sticky lg:top-[64px] lg:w-60 lg:self-start lg:max-h-[calc(100vh-72px)] lg:overflow-y-auto">
-      <div className="rounded-2xl border border-slate-200 bg-white p-3 shadow-xs">
+    <aside className="no-print no-scrollbar w-full shrink-0 lg:sticky lg:top-[76px] lg:w-60 lg:self-start lg:max-h-[calc(100vh-88px)] lg:overflow-y-auto">
+      <div className="rounded-2xl border border-slate-300/80 bg-[#F1F5F9] p-2.5 shadow-sm">
         <Link
           href="/profile"
           prefetch={true}
-          className="mb-3 flex items-center gap-3 rounded-xl border border-slate-100 bg-[#F8FAFC] p-2.5 transition hover:border-[#FF6B00]/40"
+          className="mb-2 flex items-center gap-2.5 rounded-xl border border-slate-200/90 bg-white/90 p-2 transition hover:border-[#FF6B00]/50 hover:bg-white"
         >
-          <UserAvatar src={avatarUrl} name={userName} size={38} />
+          <UserAvatar src={avatarUrl} name={userName} size={36} />
           <div className="min-w-0">
             <p className="truncate text-sm font-bold text-[#0E1324]">
               {userName || 'Aspirant'}
@@ -132,7 +109,7 @@ export default function StudentNavSidebar({
           </div>
         </Link>
 
-        <nav className="no-scrollbar flex gap-1.5 overflow-x-auto pb-1 lg:flex-col lg:overflow-visible lg:pb-0">
+        <nav className="no-scrollbar flex gap-1 overflow-x-auto pb-1 lg:flex-col lg:gap-0.5 lg:overflow-visible lg:pb-0">
           {items.map((item) => {
             const Icon = item.Icon;
             const active =
@@ -143,16 +120,26 @@ export default function StudentNavSidebar({
                 key={item.href}
                 href={item.href}
                 prefetch={true}
-                className={`inline-flex shrink-0 items-center gap-2.5 rounded-xl px-3 py-2 text-xs font-semibold transition ${
+                className={`inline-flex shrink-0 items-center gap-2.5 rounded-xl px-2.5 py-1.5 text-xs font-semibold transition ${
                   active
-                    ? 'bg-orange-50 text-[#FF6B00]'
-                    : 'text-slate-600 hover:bg-[#F8FAFC] hover:text-[#0E1324]'
+                    ? 'bg-[#0E1324] text-white shadow-xs'
+                    : 'text-slate-700 hover:bg-white/80 hover:text-[#0E1324]'
                 }`}
               >
-                <Icon className="h-4 w-4 shrink-0" />
-                <span className="flex-1">{item.label}</span>
+                <Icon
+                  className={`h-4 w-4 shrink-0 ${
+                    active ? 'text-[#FF6B00]' : 'text-slate-500'
+                  }`}
+                />
+                <span className="flex-1 whitespace-nowrap">{item.label}</span>
                 {item.badge && (
-                  <span className="rounded-full bg-orange-100 px-2 py-0.5 text-[10px] font-bold text-[#FF6B00]">
+                  <span
+                    className={`rounded-full px-2 py-0.5 text-[10px] font-bold ${
+                      active
+                        ? 'bg-[#FF6B00] text-white'
+                        : 'bg-orange-100 text-[#FF6B00]'
+                    }`}
+                  >
                     {item.badge}
                   </span>
                 )}
@@ -161,8 +148,8 @@ export default function StudentNavSidebar({
           })}
         </nav>
 
-        <div className="mt-3 hidden border-t border-slate-100 pt-3 lg:block">
-          <SignOutButton className="w-full justify-center" />
+        <div className="mt-2.5 hidden border-t border-slate-300/70 pt-2.5 lg:block">
+          <SignOutButton className="w-full justify-center bg-white hover:bg-rose-50" />
         </div>
       </div>
     </aside>

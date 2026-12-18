@@ -22,11 +22,12 @@ export default function StudentAnalyticsClient({
   const [hoveredIdx, setHoveredIdx] = useState(null);
 
   const svgWidth = 560;
-  const svgHeight = 180;
+  const svgHeight = 205;
   const padX = 28;
-  const padY = 22;
+  const padTop = 48;
+  const padBottom = 18;
   const plotW = svgWidth - padX * 2;
-  const plotH = svgHeight - padY * 2;
+  const plotH = svgHeight - padTop - padBottom;
 
   const coordinates = chartPoints.map((item, idx) => {
     const x =
@@ -34,7 +35,7 @@ export default function StudentAnalyticsClient({
         ? padX + plotW / 2
         : padX + (idx / (chartPoints.length - 1)) * plotW;
     const acc = Math.min(100, Math.max(0, Number(item.accuracy || 0)));
-    const y = padY + plotH - (acc / 100) * plotH;
+    const y = padTop + plotH - (acc / 100) * plotH;
     return { x, y, acc, item, idx };
   });
 
@@ -105,29 +106,44 @@ export default function StudentAnalyticsClient({
 
           {chartPoints.length > 0 ? (
             <div className="mt-4 space-y-3">
-              <div className="relative rounded-xl border border-slate-200 bg-[#F8FAFC] p-3">
-                {hoveredPoint && (
-                  <div className="mb-2 flex flex-wrap items-center justify-between gap-2 rounded-lg border border-orange-200 bg-orange-50 px-3 py-1.5 text-xs">
-                    <span className="truncate font-semibold text-[#0E1324]">
-                      {hoveredPoint.item.mock_tests?.title || 'Mock Test'}
-                    </span>
-                    <span className="font-mono font-bold text-[#FF6B00]">
-                      Score: {Number(hoveredPoint.item.score).toFixed(2)} •{' '}
-                      {hoveredPoint.acc.toFixed(1)}% Accuracy
-                    </span>
-                  </div>
-                )}
+              <div className="relative h-[240px] w-full overflow-hidden rounded-xl border border-slate-200 bg-[#F8FAFC] p-3">
+                {/* Fixed-height, pointer-events-none floating tooltip — zero layout shift */}
+                <div
+                  aria-hidden={!hoveredPoint}
+                  style={{
+                    left: hoveredPoint
+                      ? `clamp(10px, calc(${(hoveredPoint.x / svgWidth) * 100}% - 115px), calc(100% - 240px))`
+                      : '10px',
+                  }}
+                  className={`pointer-events-none absolute top-2.5 z-10 w-[230px] rounded-lg border border-orange-200 bg-white/95 px-3 py-1.5 text-xs shadow-sm backdrop-blur-xs transition-opacity duration-150 ${
+                    hoveredPoint ? 'opacity-100' : 'opacity-0'
+                  }`}
+                >
+                  {hoveredPoint && (
+                    <>
+                      <p className="truncate font-semibold text-[#0E1324]">
+                        {hoveredPoint.item.mock_tests?.title ||
+                          `Mock #${hoveredPoint.idx + 1}`}
+                      </p>
+                      <p className="mt-0.5 font-mono text-[11px] font-bold text-[#FF6B00]">
+                        Score: {Number(hoveredPoint.item.score).toFixed(2)} •{' '}
+                        {hoveredPoint.acc.toFixed(1)}% Accuracy
+                      </p>
+                    </>
+                  )}
+                </div>
 
                 <svg
                   viewBox={`0 0 ${svgWidth} ${svgHeight}`}
-                  className="h-44 w-full overflow-visible"
+                  className="h-full w-full select-none"
                   role="img"
                   aria-label="Last 10 mock tests score and accuracy trend"
+                  onMouseLeave={() => setHoveredIdx(null)}
                 >
                   {[0, 25, 50, 75, 100].map((tick) => {
-                    const y = padY + plotH - (tick / 100) * plotH;
+                    const y = padTop + plotH - (tick / 100) * plotH;
                     return (
-                      <g key={tick}>
+                      <g key={tick} className="pointer-events-none">
                         <line
                           x1={padX}
                           y1={y}
@@ -145,6 +161,7 @@ export default function StudentAnalyticsClient({
 
                   {coordinates.length > 1 && (
                     <polyline
+                      className="pointer-events-none"
                       fill="none"
                       stroke="#FF6B00"
                       strokeWidth="2.5"
@@ -154,19 +171,41 @@ export default function StudentAnalyticsClient({
                     />
                   )}
 
+                  {/* Vertical crosshair line behind active dot */}
+                  {hoveredPoint && (
+                    <line
+                      x1={hoveredPoint.x}
+                      y1={padTop}
+                      x2={hoveredPoint.x}
+                      y2={svgHeight - padBottom}
+                      stroke="#CBD5E1"
+                      strokeWidth="1.5"
+                      strokeDasharray="3 3"
+                      className="pointer-events-none transition-opacity duration-150"
+                    />
+                  )}
+
+                  {/* Visual dots & labels — pointer-events-none so hover targets never jitter */}
                   {coordinates.map((pt) => {
                     const isHovered = hoveredIdx === pt.idx;
                     return (
                       <g
-                        key={pt.item.id}
-                        className="cursor-pointer"
-                        onMouseEnter={() => setHoveredIdx(pt.idx)}
-                        onMouseLeave={() => setHoveredIdx(null)}
+                        key={`dot-${pt.item.id}`}
+                        className="pointer-events-none"
                       >
+                        {isHovered && (
+                          <circle
+                            cx={pt.x}
+                            cy={pt.y}
+                            r="11"
+                            fill="#FF6B00"
+                            fillOpacity="0.16"
+                          />
+                        )}
                         <circle
                           cx={pt.x}
                           cy={pt.y}
-                          r={isHovered ? '7' : '5'}
+                          r={isHovered ? '6.5' : '4.5'}
                           fill={isHovered ? '#0E1324' : '#FF6B00'}
                           stroke="#FFFFFF"
                           strokeWidth="2"
@@ -182,6 +221,28 @@ export default function StudentAnalyticsClient({
                           {pt.acc.toFixed(0)}%
                         </text>
                       </g>
+                    );
+                  })}
+
+                  {/* Full-height contiguous hit bands — stable hover with zero gaps */}
+                  {coordinates.map((pt, idx) => {
+                    const prevX =
+                      idx === 0 ? 0 : (coordinates[idx - 1].x + pt.x) / 2;
+                    const nextX =
+                      idx === coordinates.length - 1
+                        ? svgWidth
+                        : (pt.x + coordinates[idx + 1].x) / 2;
+                    return (
+                      <rect
+                        key={`hit-${pt.item.id}`}
+                        x={prevX}
+                        y={0}
+                        width={Math.max(12, nextX - prevX)}
+                        height={svgHeight}
+                        fill="transparent"
+                        className="cursor-pointer"
+                        onMouseEnter={() => setHoveredIdx(pt.idx)}
+                      />
                     );
                   })}
                 </svg>
