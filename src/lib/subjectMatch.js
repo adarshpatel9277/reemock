@@ -120,8 +120,14 @@ const DOMAIN_GROUPS = [
   {
     key: 'economy',
     score: 45,
-    subjectTokens: ['economy', 'economics', 'banking', 'financial'],
-    textNeedles: ['economy', 'economics', 'banking', 'financial', 'commerce', 'rbi', 'monetary', 'insurance'],
+    subjectTokens: ['economy', 'economics', 'banking awareness', 'financial', 'monetary', 'rbi', 'insurance'],
+    textNeedles: ['economy', 'economics', 'banking awareness', 'financial', 'rbi', 'monetary', 'insurance'],
+  },
+  {
+    key: 'commerce',
+    score: 50,
+    subjectTokens: ['commerce', 'accounting', 'costing'],
+    textNeedles: ['commerce', 'accounting', 'costing'],
   },
   {
     key: 'rural_dev',
@@ -278,6 +284,113 @@ export function pickBestSubjectForMock(mock, examSubjects = []) {
   }
 
   return bestScore >= 45 ? bestSubj : null;
+}
+
+const BROAD_GK_KEYS = new Set([
+  'gk',
+  'history',
+  'geography',
+  'polity',
+  'economy',
+  'science',
+  'up_special',
+]);
+
+// Composite paper labels that span multiple core sections; only match in Pass 1 (subjectTokens).
+const COMPOSITE_PAPER_KEYS = new Set(['csat', 'general_aptitude']);
+
+// Core single-subject targets where multi-subject bundle labels (e.g. "Social Studies & Hindi") must not leak in.
+const STRICT_SINGLE_SUBJECT_KEYS = new Set([
+  'hindi',
+  'english',
+  'reasoning',
+  'quant',
+  'computer',
+]);
+
+function stripNonSciencePhrases(normText) {
+  return normText.replace(/\b(political|social|computer)\s+sciences?\b/g, ' ');
+}
+
+function groupTokenMatches(group, normText) {
+  const haystack =
+    group.key === 'science' ? stripNonSciencePhrases(normText) : normText;
+  return group.subjectTokens.some((tok) => containsNeedle(haystack, tok));
+}
+
+function isMultiDomainBundle(normText, targetKey) {
+  if (!normText || !STRICT_SINGLE_SUBJECT_KEYS.has(targetKey)) return false;
+  if (normText.includes('social studies')) return true;
+  for (const group of DOMAIN_GROUPS) {
+    if (group.key === targetKey || COMPOSITE_PAPER_KEYS.has(group.key)) continue;
+    if (group.key === 'gk' || group.key === 'economy') continue;
+    if (groupTokenMatches(group, normText)) return true;
+  }
+  return false;
+}
+
+/**
+ * Classifies a subject/section label into its single highest-scoring canonical domain key.
+ */
+export function getCanonicalSubjectKey(text) {
+  const norm = normalizeMatchText(text);
+  if (!norm || norm === 'all' || norm === 'general' || norm === 'mixed practice') {
+    return null;
+  }
+
+  let bestKey = null;
+  let bestScore = 0;
+
+  for (const group of DOMAIN_GROUPS) {
+    if (groupTokenMatches(group, norm) && group.score > bestScore) {
+      bestScore = group.score;
+      bestKey = group.key;
+    }
+  }
+
+  if (bestKey) return bestKey;
+
+  for (const group of DOMAIN_GROUPS) {
+    if (COMPOSITE_PAPER_KEYS.has(group.key)) continue;
+    const haystack = group.key === 'science' ? stripNonSciencePhrases(norm) : norm;
+    const matched = group.textNeedles.some(
+      (needle) => needle.length >= 4 && containsNeedle(haystack, needle)
+    );
+    if (matched && group.score > bestScore) {
+      bestScore = group.score;
+      bestKey = group.key;
+    }
+  }
+
+  return bestKey;
+}
+
+/**
+ * Strict subject filter for 1v1 Custom Battle Rooms — zero cross-subject leakage.
+ */
+export function questionStrictlyMatchesSubject(q, targetSubject) {
+  const normTarget = normalizeMatchText(targetSubject);
+  if (!normTarget || normTarget === 'all') return true;
+
+  const s1 = normalizeMatchText(q?.subject);
+  const s2 = normalizeMatchText(q?.section_name);
+  if (!s1 && !s2) return false;
+
+  if (s1 === normTarget || s2 === normTarget) return true;
+
+  const targetKey = getCanonicalSubjectKey(targetSubject);
+  if (!targetKey) return false;
+
+  if (isMultiDomainBundle(s1 || s2, targetKey)) return false;
+
+  const qKey = getCanonicalSubjectKey(s1) || getCanonicalSubjectKey(s2);
+  if (!qKey) return false;
+
+  if (targetKey === 'gk') {
+    return BROAD_GK_KEYS.has(qKey);
+  }
+
+  return qKey === targetKey;
 }
 
 export function getCompetitiveMockSortRank(mock) {

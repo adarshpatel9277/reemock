@@ -5,6 +5,7 @@ import {
   MAX_BATTLE_PARTICIPANTS,
   normalizeRoomCode,
 } from '@/lib/battleRules';
+import { questionStrictlyMatchesSubject } from '@/lib/subjectMatch';
 
 const BLOCKED_STATUSES = new Set([
   'draft',
@@ -12,6 +13,9 @@ const BLOCKED_STATUSES = new Set([
   'rejected',
   'archived',
 ]);
+const PAGE_SIZE = 1000;
+const ID_CHUNK_SIZE = 500;
+const MAX_PAGES = 25;
 
 function shuffleIds(list) {
   const arr = [...list];
@@ -32,16 +36,46 @@ function isUsableQuestion(q) {
   return true;
 }
 
-function matchesSubject(q, subject) {
-  if (!subject || subject === 'all') return true;
-  const target = String(subject).trim().toLowerCase();
-  const s1 = String(q.subject || '').trim().toLowerCase();
-  const s2 = String(q.section_name || '').trim().toLowerCase();
-  return s1 === target || s2 === target || s1.includes(target) || s2.includes(target);
+async function fetchPaginated(makeQuery) {
+  const all = [];
+  for (let page = 0; page < MAX_PAGES; page += 1) {
+    const from = page * PAGE_SIZE;
+    const to = from + PAGE_SIZE - 1;
+    const { data, error } = await withTimeout(
+      makeQuery(from, to),
+      6000,
+      { data: [], error: null }
+    );
+    if (error || !Array.isArray(data) || data.length === 0) break;
+    all.push(...data);
+    if (data.length < PAGE_SIZE) break;
+  }
+  return all;
+}
+
+async function fetchQuestionMetaByIds(db, idList) {
+  const rows = [];
+  for (let i = 0; i < idList.length; i += ID_CHUNK_SIZE) {
+    const chunk = idList.slice(i, i + ID_CHUNK_SIZE);
+    const { data, error } = await withTimeout(
+      db
+        .from('questions')
+        .select('id, subject, section_name, status')
+        .in('id', chunk),
+      6000,
+      { data: [], error: null }
+    );
+    if (!error && Array.isArray(data)) {
+      rows.push(...data);
+    }
+  }
+  return rows.filter(isUsableQuestion);
 }
 
 /**
- * Selects randomized published question IDs matching an optional examSlug & subject.
+ * Strictly selects randomized published question IDs matching BOTH examSlug AND subject.
+ * ZERO cross-subject padding or fallback: if fewer matching questions exist than requested,
+ * caps strictly to available matching count.
  */
 export async function selectBattleQuestionIds(
   db,
@@ -50,10 +84,12 @@ export async function selectBattleQuestionIds(
   const targetCount = Math.max(1, Math.min(50, Number(count) || 15));
   const cleanExamSlug = String(examSlug || 'all').trim();
   const cleanSubject = String(subject || 'all').trim();
+  const hasExamFilter = Boolean(cleanExamSlug && cleanExamSlug !== 'all');
+  const hasSubjectFilter = Boolean(cleanSubject && cleanSubject !== 'all');
 
-  let candidateIds = new Set();
+  let poolRows = [];
 
-  if (cleanExamSlug && cleanExamSlug !== 'all' && !cleanExamSlug.startsWith('university:')) {
+  if (hasExamFilter && !cleanExamSlug.startsWith('university:')) {
     const { data: examRow } = await withTimeout(
       db
         .from('exams')
@@ -65,67 +101,54 @@ export async function selectBattleQuestionIds(
     );
 
     if (examRow?.id) {
-      const [mapSettled, directSettled] = await Promise.allSettled([
-        withTimeout(
+      const candidateIds = new Set();
+
+      const [mapRows, testRows] = await Promise.all([
+        fetchPaginated((from, to) =>
           db
             .from('question_exam_map')
             .select('question_id')
             .eq('exam_id', examRow.id)
-            .limit(1200),
-          5000,
-          { data: [] }
+            .order('question_id', { ascending: true })
+            .range(from, to)
         ),
-        withTimeout(
-          db
-            .from('questions')
-            .select('id, mock_tests!inner(exam_id)')
-            .eq('mock_tests.exam_id', examRow.id)
-            .limit(800),
-          5000,
-          { data: [] }
-        ),
-      ]);
-
-      if (mapSettled.status === 'fulfilled') {
-        (mapSettled.value?.data ?? []).forEach((r) => {
-          if (r?.question_id) candidateIds.add(r.question_id);
-        });
-      }
-      if (directSettled.status === 'fulfilled') {
-        (directSettled.value?.data ?? []).forEach((r) => {
-          if (r?.id) candidateIds.add(r.id);
-        });
-      }
-
-      if (candidateIds.size === 0) {
-        const { data: testIdsRes } = await withTimeout(
+        fetchPaginated((from, to) =>
           db
             .from('mock_tests')
             .select('id')
             .eq('exam_id', examRow.id)
             .eq('is_published', true)
-            .limit(40),
-          5000,
-          { data: [] }
-        );
-        const testIds = (testIdsRes ?? []).map((t) => t.id);
-        if (testIds.length > 0) {
-          const { data: mtqRows } = await withTimeout(
+            .order('id', { ascending: true })
+            .range(from, to)
+        ),
+      ]);
+
+      mapRows.forEach((r) => {
+        if (r?.question_id) candidateIds.add(r.question_id);
+      });
+
+      const testIds = testRows.map((t) => t.id).filter(Boolean);
+      if (testIds.length > 0 && candidateIds.size === 0) {
+        for (let i = 0; i < testIds.length; i += 100) {
+          const batch = testIds.slice(i, i + 100);
+          const mtqRows = await fetchPaginated((from, to) =>
             db
               .from('mock_test_questions')
               .select('question_id')
-              .in('test_id', testIds)
-              .limit(1000),
-            5000,
-            { data: [] }
+              .in('test_id', batch)
+              .range(from, to)
           );
-          (mtqRows ?? []).forEach((r) => {
+          mtqRows.forEach((r) => {
             if (r?.question_id) candidateIds.add(r.question_id);
           });
         }
       }
+
+      if (candidateIds.size > 0) {
+        poolRows = await fetchQuestionMetaByIds(db, Array.from(candidateIds));
+      }
     }
-  } else if (cleanExamSlug.startsWith('university:')) {
+  } else if (hasExamFilter && cleanExamSlug.startsWith('university:')) {
     const courseSlug = cleanExamSlug.replace(/^university:/, '').trim();
     const { data: courseRow } = await withTimeout(
       db.from('university_courses').select('id').eq('slug', courseSlug).maybeSingle(),
@@ -149,81 +172,51 @@ export async function selectBattleQuestionIds(
             .from('mock_tests')
             .select('id')
             .in('university_subject_id', subjIds)
-            .eq('is_published', true)
-            .limit(50);
+            .eq('is_published', true);
           const testIds = (testRows ?? []).map((t) => t.id);
           if (testIds.length > 0) {
-            const { data: mtqRows } = await db
-              .from('mock_test_questions')
-              .select('question_id')
-              .in('test_id', testIds)
-              .limit(1000);
-            (mtqRows ?? []).forEach((r) => {
-              if (r?.question_id) candidateIds.add(r.question_id);
-            });
+            const candidateIds = new Set();
+            for (let i = 0; i < testIds.length; i += 100) {
+              const batch = testIds.slice(i, i + 100);
+              const mtqRows = await fetchPaginated((from, to) =>
+                db
+                  .from('mock_test_questions')
+                  .select('question_id')
+                  .in('test_id', batch)
+                  .range(from, to)
+              );
+              mtqRows.forEach((r) => {
+                if (r?.question_id) candidateIds.add(r.question_id);
+              });
+            }
+            if (candidateIds.size > 0) {
+              poolRows = await fetchQuestionMetaByIds(db, Array.from(candidateIds));
+            }
           }
         }
       }
     }
-  }
-
-  let examPoolRows = [];
-  if (candidateIds.size > 0) {
-    const idList = Array.from(candidateIds).slice(0, 600);
-    const { data } = await withTimeout(
+  } else {
+    const allRows = await fetchPaginated((from, to) =>
       db
         .from('questions')
         .select('id, subject, section_name, status')
-        .in('id', idList),
-      6000,
-      { data: [] }
+        .order('id', { ascending: true })
+        .range(from, to)
     );
-    examPoolRows = (data ?? []).filter(isUsableQuestion);
+    poolRows = allRows.filter(isUsableQuestion);
   }
 
-  const pickedSet = new Set();
-  const subjectMatched = examPoolRows
-    .filter((q) => matchesSubject(q, cleanSubject))
-    .map((q) => q.id);
+  const matchedIds = Array.from(
+    new Set(
+      (hasSubjectFilter
+        ? poolRows.filter((q) => questionStrictlyMatchesSubject(q, cleanSubject))
+        : poolRows
+      ).map((q) => q.id)
+    )
+  );
 
-  shuffleIds(subjectMatched)
-    .slice(0, targetCount)
-    .forEach((id) => pickedSet.add(id));
-
-  // Top up from the selected exam if subject filter yielded fewer than targetCount
-  if (pickedSet.size < targetCount && examPoolRows.length > 0) {
-    shuffleIds(examPoolRows.map((q) => q.id)).forEach((id) => {
-      if (pickedSet.size < targetCount) pickedSet.add(id);
-    });
-  }
-
-  // Fallback to general published questions if still under targetCount
-  if (pickedSet.size < targetCount) {
-    const { data: generalRows } = await withTimeout(
-      db
-        .from('questions')
-        .select('id, subject, section_name, status')
-        .limit(800),
-      6000,
-      { data: [] }
-    );
-    const usableGeneral = (generalRows ?? []).filter(isUsableQuestion);
-    const generalSubj = usableGeneral
-      .filter((q) => matchesSubject(q, cleanSubject))
-      .map((q) => q.id);
-
-    shuffleIds(generalSubj).forEach((id) => {
-      if (pickedSet.size < targetCount) pickedSet.add(id);
-    });
-
-    if (pickedSet.size < targetCount) {
-      shuffleIds(usableGeneral.map((q) => q.id)).forEach((id) => {
-        if (pickedSet.size < targetCount) pickedSet.add(id);
-      });
-    }
-  }
-
-  return Array.from(pickedSet).slice(0, targetCount);
+  return shuffleIds(matchedIds).slice(0, targetCount);
 }
 
 export async function createBattleRoomRecord(
@@ -238,23 +231,43 @@ export async function createBattleRoomRecord(
     title = '',
   }
 ) {
+  const cleanSubject = String(subject || 'all').trim();
+  const hasSubject = cleanSubject && cleanSubject !== 'all';
+  const requestedCount = Math.max(1, Math.min(50, Number(count) || 15));
+
   const questionIds = await selectBattleQuestionIds(db, {
     examSlug,
-    subject,
-    count,
+    subject: cleanSubject,
+    count: requestedCount,
   });
 
   if (questionIds.length === 0) {
-    return { error: 'No published questions available to start a battle room.' };
+    return {
+      notFound: true,
+      error: hasSubject
+        ? `No ${cleanSubject} questions found for this selection. Try choosing another exam or "All Subjects".`
+        : 'No published questions available to start a battle room.',
+    };
   }
 
-  const roomTitle =
-    String(title || '').trim() ||
+  const actualCount = questionIds.length;
+  const baseTitle = String(title || '')
+    .trim()
+    .replace(/\(\d+\s*Qs\)$/i, '')
+    .trim();
+  const roomTitle = `${
+    baseTitle ||
     `${
       examSlug === 'all'
         ? 'All Exams Mixed'
         : examSlug.replace(/^university:/, '').toUpperCase()
-    }${subject && subject !== 'all' ? ` • ${subject}` : ''} (${questionIds.length} Qs)`;
+    }${hasSubject ? ` • ${cleanSubject}` : ''}`
+  } (${actualCount} Qs)`;
+
+  const safeDuration =
+    actualCount < requestedCount
+      ? Math.max(120, Math.round(((Number(durationSeconds) || 720) * actualCount) / requestedCount))
+      : Math.max(120, Number(durationSeconds) || 720);
 
   let room = null;
   let lastError = null;
@@ -267,10 +280,10 @@ export async function createBattleRoomRecord(
         room_code: code,
         host_user_id: userId,
         exam_slug: examSlug || 'all',
-        subject: subject && subject !== 'all' ? subject : null,
+        subject: hasSubject ? cleanSubject : null,
         title: roomTitle,
         question_ids: questionIds,
-        duration_seconds: Math.max(120, Number(durationSeconds) || 720),
+        duration_seconds: safeDuration,
         status: 'waiting',
       })
       .select('*')
@@ -300,7 +313,16 @@ export async function createBattleRoomRecord(
     return { error: partErr.message || 'Failed to join created battle room.' };
   }
 
-  return { room };
+  return {
+    room,
+    availableCount: actualCount,
+    requestedCount,
+    capped: actualCount < requestedCount,
+    notice:
+      actualCount < requestedCount
+        ? `Only ${actualCount} ${hasSubject ? cleanSubject : ''} questions found — created a ${actualCount}-question battle instead.`
+        : null,
+  };
 }
 
 export async function hydrateBattleRoomState(

@@ -8,6 +8,7 @@ import {
   getUserAccessState,
   resolveRequiredPassKeyForBattle,
 } from '@/lib/server-access';
+import { PRIVATE_NO_STORE_HEADERS, safeErrorResponse } from '@/lib/security';
 
 export async function POST(request) {
   try {
@@ -58,9 +59,9 @@ export async function POST(request) {
     });
 
     if (result.error || !result.room) {
-      return NextResponse.json(
-        { error: result.error || 'Could not create battle room.' },
-        { status: 500 }
+      return safeErrorResponse(
+        result.error || 'Could not create battle room.',
+        result.notFound ? 404 : 500
       );
     }
 
@@ -69,8 +70,12 @@ export async function POST(request) {
         roomCode: result.room.room_code,
         roomId: result.room.id,
         room: result.room,
+        availableCount: result.availableCount,
+        requestedCount: result.requestedCount,
+        capped: Boolean(result.capped),
+        notice: result.notice || null,
       },
-      { status: 201 }
+      { status: 201, headers: PRIVATE_NO_STORE_HEADERS }
     );
   } catch {
     return NextResponse.json(
