@@ -17,7 +17,7 @@ export default function HeroSection() {
   const [demoOpen, setDemoOpen] = useState(false);
   const [selectedOpt, setSelectedOpt] = useState(null);
 
-  const heroTitle = settings.hero_title || 'Your Exam. Your Preparation.';
+  const heroTitle = settings.hero_title ?? 'Your Exam. Your Preparation.';
   const dotParts = heroTitle
     .split('.')
     .map((s) => s.trim())
@@ -53,17 +53,17 @@ export default function HeroSection() {
           </h1>
 
           <p className="mt-3.5 max-w-md text-base leading-relaxed text-slate-600 sm:text-lg">
-            {settings.hero_subtitle ||
+            {settings.hero_subtitle ??
               'Practice smarter. Prepare better. Perform with confidence.'}
           </p>
 
           <div className="mt-6 flex flex-wrap items-center gap-4">
             <Link
-              href={settings.hero_cta_link || '/mocks'}
+              href={settings.hero_cta_link ?? '/mocks'}
               style={{ backgroundColor: 'var(--brand-accent, #FF6B00)' }}
               className="inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-semibold text-white shadow-md shadow-orange-500/20 transition hover:opacity-95"
             >
-              <span>{settings.hero_cta_text || 'Explore Mock Tests'}</span>
+              <span>{settings.hero_cta_text ?? 'Explore Mock Tests'}</span>
               <ArrowRight className="h-4 w-4" />
             </Link>
 

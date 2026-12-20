@@ -180,10 +180,11 @@ export default function AdminSettingsClient({ initialSettings }) {
     try {
       const res = await fetch('/api/admin/settings', {
         method: 'POST',
+        cache: 'no-store',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(form),
       });
-      const data = await res.json();
+      const data = await res.json().catch(() => ({}));
       if (!res.ok) {
         setErrorMsg(data?.error || 'Could not save site settings.');
         return;
@@ -192,7 +193,7 @@ export default function AdminSettingsClient({ initialSettings }) {
       if (data?.settings) {
         setForm(data.settings);
       }
-      setStatusMsg('All settings published live across ReeMock!');
+      setStatusMsg('Saved & Live!');
       router.refresh();
     } catch {
       setErrorMsg('Network error while publishing settings.');
@@ -225,9 +226,21 @@ export default function AdminSettingsClient({ initialSettings }) {
       </div>
 
       {statusMsg && (
-        <div className="flex items-center gap-2 rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm font-medium text-emerald-800">
-          <CheckCircle2 className="h-4 w-4 shrink-0 text-emerald-600" />
-          <span>{statusMsg}</span>
+        <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm font-medium text-emerald-800">
+          <div className="flex items-center gap-2">
+            <CheckCircle2 className="h-4 w-4 shrink-0 text-emerald-600" />
+            <span>{statusMsg}</span>
+          </div>
+          {statusMsg === 'Saved & Live!' && (
+            <a
+              href="/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-xs font-bold text-emerald-900 underline underline-offset-2 hover:text-[#FF6B00]"
+            >
+              Preview Live Site ↗
+            </a>
+          )}
         </div>
       )}
       {errorMsg && (

@@ -1,5 +1,5 @@
 import { cache } from 'react';
-import { unstable_cache } from 'next/cache';
+import { unstable_noStore as noStore } from 'next/cache';
 import { createClient as createSupabaseClient } from '@supabase/supabase-js';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import { withTimeout } from '@/lib/async';
@@ -9,6 +9,14 @@ import {
 } from '@/lib/siteSettingsDefaults';
 
 export { DEFAULT_SITE_SETTINGS, normalizeSiteSettings };
+
+export const LIVE_SETTINGS_CACHE_HEADERS = {
+  'Cache-Control': 'no-store, no-cache, must-revalidate, max-age=0',
+};
+
+// Exact columns present in live public.site_settings (never include non-existent columns that fail PostgREST select).
+const SITE_SETTINGS_COLUMNS =
+  'id, site_name, tagline, logo_url, support_email, footer_text, hero_badge, hero_title, hero_subtitle, hero_cta_text, hero_cta_link, announcement_enabled, announcement_text, announcement_link, primary_color, accent_color, tint_color, social_links, feature_flags, cbt_settings, updated_at';
 
 function getCookielessClient() {
   if (hasServiceRoleKey()) {
@@ -24,43 +32,46 @@ function getCookielessClient() {
       autoRefreshToken: false,
       persistSession: false,
     },
+    global: {
+      fetch: (input, init) => fetch(input, { ...init, cache: 'no-store' }),
+    },
   });
 }
 
-const fetchCachedSiteSettings = unstable_cache(
-  async () => {
-    try {
-      const db = getCookielessClient();
-      if (!db) {
-        return DEFAULT_SITE_SETTINGS;
-      }
+async function fetchLiveSiteSettings() {
+  noStore();
+  try {
+    const db = getCookielessClient();
+    if (!db) {
+      return DEFAULT_SITE_SETTINGS;
+    }
 
-      const result = await withTimeout(
-        db
-          .from('site_settings')
-          .select(
-            'id, site_name, tagline, logo_url, support_email, footer_text, hero_badge, hero_title, hero_subtitle, hero_cta_text, hero_cta_link, announcement_enabled, announcement_text, announcement_link, brand_primary, brand_accent, brand_tint, primary_color, accent_color, tint_color, theme, theme_colors, feature_flags, cbt_settings, social_links'
-          )
-          .eq('id', 'global')
-          .maybeSingle(),
+    let result = await withTimeout(
+      db
+        .from('site_settings')
+        .select(SITE_SETTINGS_COLUMNS)
+        .eq('id', 'global')
+        .maybeSingle(),
+      4500,
+      { data: null, error: null }
+    );
+
+    if (result?.error) {
+      result = await withTimeout(
+        db.from('site_settings').select('*').eq('id', 'global').maybeSingle(),
         4500,
         { data: null, error: null }
       );
+    }
 
-      if (!result || result.error || !result.data) {
-        return DEFAULT_SITE_SETTINGS;
-      }
-
-      return normalizeSiteSettings(result.data);
-    } catch {
+    if (!result || result.error || !result.data) {
       return DEFAULT_SITE_SETTINGS;
     }
-  },
-  ['site-settings-global'],
-  {
-    revalidate: 300,
-    tags: ['site-settings'],
-  }
-);
 
-export const getSiteSettings = cache(async () => fetchCachedSiteSettings());
+    return normalizeSiteSettings(result.data);
+  } catch {
+    return DEFAULT_SITE_SETTINGS;
+  }
+}
+
+export const getSiteSettings = cache(async () => fetchLiveSiteSettings());

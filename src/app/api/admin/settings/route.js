@@ -6,12 +6,38 @@ import {
   getUserRole,
   hasServiceRoleKey,
 } from '@/lib/supabase/admin';
-import { getSiteSettings, normalizeSiteSettings } from '@/lib/siteSettings';
+import {
+  getSiteSettings,
+  LIVE_SETTINGS_CACHE_HEADERS,
+  normalizeSiteSettings,
+} from '@/lib/siteSettings';
 import { isAdminOrOwner } from '@/lib/rbac';
-import { logAdminAction } from '@/lib/auditLog';
+import { logSecurityEvent } from '@/lib/audit-log';
+import { checkRateLimit } from '@/lib/security';
 
-function buildSettingsPayload(input) {
-  const normalized = normalizeSiteSettings(input);
+export const dynamic = 'force-dynamic';
+
+function buildSettingsPayload(input, existingRow = null) {
+  const mergedInput = existingRow
+    ? {
+        ...existingRow,
+        ...input,
+        feature_flags: {
+          ...(existingRow.feature_flags || {}),
+          ...(input?.feature_flags || {}),
+        },
+        cbt_settings: {
+          ...(existingRow.cbt_settings || {}),
+          ...(input?.cbt_settings || {}),
+        },
+        social_links: {
+          ...(existingRow.social_links || {}),
+          ...(input?.social_links || {}),
+        },
+      }
+    : input;
+
+  const normalized = normalizeSiteSettings(mergedInput);
   return {
     id: 'global',
     site_name: normalized.site_name,
@@ -27,25 +53,13 @@ function buildSettingsPayload(input) {
     announcement_enabled: normalized.announcement_enabled,
     announcement_text: normalized.announcement_text,
     announcement_link: normalized.announcement_link,
-    brand_primary: normalized.brand_primary,
-    brand_accent: normalized.brand_accent,
-    brand_tint: normalized.brand_tint,
     primary_color: normalized.brand_primary,
     accent_color: normalized.brand_accent,
     tint_color: normalized.brand_tint,
-    theme: {
-      primary: normalized.brand_primary,
-      accent: normalized.brand_accent,
-      tint: normalized.brand_tint,
-    },
-    theme_colors: {
-      primary: normalized.brand_primary,
-      accent: normalized.brand_accent,
-      tint: normalized.brand_tint,
-    },
     feature_flags: normalized.feature_flags,
     cbt_settings: normalized.cbt_settings,
     social_links: normalized.social_links,
+    updated_at: new Date().toISOString(),
   };
 }
 
@@ -56,15 +70,38 @@ async function saveSiteSettings(request) {
   } = await supabase.auth.getUser();
 
   if (!user) {
-    return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
+    return NextResponse.json(
+      { error: 'Unauthorized' },
+      { status: 401, headers: LIVE_SETTINGS_CACHE_HEADERS }
+    );
   }
 
   const role = await getUserRole(supabase, user.id);
   if (!isAdminOrOwner(role)) {
-    return NextResponse.json({ error: 'Forbidden' }, { status: 403 });
+    return NextResponse.json(
+      { error: 'Forbidden' },
+      { status: 403, headers: LIVE_SETTINGS_CACHE_HEADERS }
+    );
   }
 
-  const body = await request.json();
+  const limited = checkRateLimit(request, {
+    key: 'admin-site-settings',
+    limit: 30,
+    windowMs: 60_000,
+    userId: user.id,
+  });
+  if (limited) return limited;
+
+  let body;
+  try {
+    body = await request.json();
+  } catch {
+    return NextResponse.json(
+      { error: 'Invalid JSON payload.' },
+      { status: 400, headers: LIVE_SETTINGS_CACHE_HEADERS }
+    );
+  }
+
   const db = hasServiceRoleKey() ? createAdminClient() : supabase;
 
   const { data: existing } = await db
@@ -73,9 +110,8 @@ async function saveSiteSettings(request) {
     .eq('id', 'global')
     .maybeSingle();
 
-  const fullPayload = buildSettingsPayload(body);
+  const fullPayload = buildSettingsPayload(body, existing);
 
-  // If existing row shows exact schema columns, filter payload to known columns first
   let payload = { ...fullPayload };
   if (existing && typeof existing === 'object') {
     const existingKeys = new Set(Object.keys(existing));
@@ -90,70 +126,86 @@ async function saveSiteSettings(request) {
   let savedRow = null;
   let lastError = null;
 
-  // Retry cleanly if any speculative column name does not exist in site_settings
-  for (let attempt = 0; attempt < 10; attempt += 1) {
+  for (let attempt = 0; attempt < 8; attempt += 1) {
     const { data, error } = await db
       .from('site_settings')
       .upsert(payload, { onConflict: 'id' })
       .select('*')
       .single();
 
-    if (!error) {
+    if (!error && data) {
       savedRow = data;
       lastError = null;
       break;
     }
 
-    lastError = error;
-    const msg = String(error.message || '');
+    lastError = error || new Error('Database did not return saved settings row.');
+    const msg = String(lastError.message || '');
     const match =
       msg.match(/column ["']?([a-zA-Z0-9_]+)["']?/i) ||
       msg.match(/Could not find the ['"]([a-zA-Z0-9_]+)['"] column/i);
     const badCol = match?.[1];
 
-    if (badCol && badCol !== 'id' && Object.prototype.hasOwnProperty.call(payload, badCol)) {
+    if (
+      badCol &&
+      badCol !== 'id' &&
+      Object.prototype.hasOwnProperty.call(payload, badCol)
+    ) {
       delete payload[badCol];
       continue;
     }
     break;
   }
 
-  if (lastError && !savedRow) {
+  if (lastError || !savedRow) {
     return NextResponse.json(
-      { error: lastError.message || 'Failed to update site settings' },
-      { status: 500 }
+      { error: lastError?.message || 'Failed to save site settings.' },
+      { status: 500, headers: LIVE_SETTINGS_CACHE_HEADERS }
     );
   }
 
-  await logAdminAction(db, {
+  await logSecurityEvent(db, {
     actorId: user.id,
     actorRole: role,
     action: 'settings_updated',
-    entityType: 'site_settings',
-    entityId: 'global',
-    summary: 'Updated site branding, feature toggles, or CBT rules',
+    targetType: 'site_settings',
+    targetId: 'global',
+    outcome: 'success',
+    summary: 'Updated Site Customizer & Live Controls settings',
+    metadata: {
+      changed_keys: Object.keys(body && typeof body === 'object' ? body : {}).slice(0, 30),
+    },
   });
 
   revalidateTag('site-settings', { expire: 0 });
   revalidatePath('/', 'layout');
+  revalidatePath('/exams', 'layout');
+  revalidatePath('/university', 'layout');
+  revalidatePath('/batches');
+  revalidatePath('/dashboard');
+  revalidatePath('/admin/settings');
 
-  return NextResponse.json({
-    settings: normalizeSiteSettings(savedRow || fullPayload),
-  });
+  return NextResponse.json(
+    { settings: normalizeSiteSettings(savedRow), updatedAt: savedRow.updated_at || null },
+    { headers: LIVE_SETTINGS_CACHE_HEADERS }
+  );
 }
 
 export async function GET() {
   const settings = await getSiteSettings();
-  return NextResponse.json({ settings });
+  return NextResponse.json(
+    { settings },
+    { headers: LIVE_SETTINGS_CACHE_HEADERS }
+  );
 }
 
 export async function POST(request) {
   try {
     return await saveSiteSettings(request);
-  } catch (err) {
+  } catch {
     return NextResponse.json(
-      { error: err.message || 'Failed to update site settings' },
-      { status: 500 }
+      { error: 'Failed to update site settings.' },
+      { status: 500, headers: LIVE_SETTINGS_CACHE_HEADERS }
     );
   }
 }
@@ -161,10 +213,10 @@ export async function POST(request) {
 export async function PATCH(request) {
   try {
     return await saveSiteSettings(request);
-  } catch (err) {
+  } catch {
     return NextResponse.json(
-      { error: err.message || 'Failed to update site settings' },
-      { status: 500 }
+      { error: 'Failed to update site settings.' },
+      { status: 500, headers: LIVE_SETTINGS_CACHE_HEADERS }
     );
   }
 }

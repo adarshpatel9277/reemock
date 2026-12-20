@@ -16,6 +16,9 @@ export const DEFAULT_SITE_SETTINGS = {
   brand_primary: '#0E1324',
   brand_accent: '#FF6B00',
   brand_tint: '#F3F8FF',
+  primary_color: '#0E1324',
+  accent_color: '#FF6B00',
+  tint_color: '#F3F8FF',
   feature_flags: {
     payments_enabled: false,
     free_trial_enabled: true,
@@ -47,6 +50,29 @@ function sanitizeHexColor(value, fallback) {
   return /^#[0-9a-fA-F]{3,8}$/.test(trimmed) ? trimmed : fallback;
 }
 
+function normalizeRequiredText(value, fallback) {
+  if (typeof value !== 'string') return fallback;
+  const trimmed = value.trim();
+  return trimmed.length > 0 ? trimmed : fallback;
+}
+
+function normalizeOptionalText(value, fallback) {
+  return typeof value === 'string' ? value.trim() : fallback;
+}
+
+function normalizeBooleanMap(defaults, rawObj) {
+  const out = { ...defaults };
+  if (!rawObj || typeof rawObj !== 'object') return out;
+  for (const [k, v] of Object.entries(rawObj)) {
+    if (typeof defaults[k] === 'boolean') {
+      out[k] = typeof v === 'boolean' ? v : Boolean(v);
+    } else if (v !== undefined && v !== null) {
+      out[k] = v;
+    }
+  }
+  return out;
+}
+
 export function normalizeSiteSettings(raw) {
   const row = raw && typeof raw === 'object' ? raw : {};
   const themeObj =
@@ -67,92 +93,117 @@ export function normalizeSiteSettings(raw) {
       ? row.social_links
       : {};
 
+  const primary = sanitizeHexColor(
+    row.brand_primary ?? row.primary_color ?? themeObj.primary,
+    DEFAULT_SITE_SETTINGS.brand_primary
+  );
+  const accent = sanitizeHexColor(
+    row.brand_accent ?? row.accent_color ?? themeObj.accent,
+    DEFAULT_SITE_SETTINGS.brand_accent
+  );
+  const tint = sanitizeHexColor(
+    row.brand_tint ?? row.tint_color ?? themeObj.tint,
+    DEFAULT_SITE_SETTINGS.brand_tint
+  );
+
+  const rawMaxSwitches =
+    rawCbt.max_tab_switches ??
+    DEFAULT_SITE_SETTINGS.cbt_settings.max_tab_switches;
+  const rawAutosave =
+    rawCbt.autosave_seconds ??
+    DEFAULT_SITE_SETTINGS.cbt_settings.autosave_seconds;
+
   return {
     id: 'global',
-    site_name:
-      typeof row.site_name === 'string' && row.site_name.trim()
-        ? row.site_name.trim()
-        : DEFAULT_SITE_SETTINGS.site_name,
-    tagline:
-      typeof row.tagline === 'string' && row.tagline.trim()
-        ? row.tagline.trim()
-        : DEFAULT_SITE_SETTINGS.tagline,
-    logo_url:
-      typeof row.logo_url === 'string' && row.logo_url.trim()
-        ? row.logo_url.trim()
-        : DEFAULT_SITE_SETTINGS.logo_url,
-    support_email:
-      typeof row.support_email === 'string' && row.support_email.trim()
-        ? row.support_email.trim()
-        : DEFAULT_SITE_SETTINGS.support_email,
-    footer_text:
-      typeof row.footer_text === 'string' && row.footer_text.trim()
-        ? row.footer_text.trim()
-        : DEFAULT_SITE_SETTINGS.footer_text,
-    hero_badge:
-      typeof row.hero_badge === 'string' && row.hero_badge.trim()
-        ? row.hero_badge.trim()
-        : DEFAULT_SITE_SETTINGS.hero_badge,
-    hero_title:
-      typeof row.hero_title === 'string' && row.hero_title.trim()
-        ? row.hero_title.trim()
-        : DEFAULT_SITE_SETTINGS.hero_title,
-    hero_subtitle:
-      typeof row.hero_subtitle === 'string' && row.hero_subtitle.trim()
-        ? row.hero_subtitle.trim()
-        : DEFAULT_SITE_SETTINGS.hero_subtitle,
-    hero_cta_text:
-      typeof row.hero_cta_text === 'string' && row.hero_cta_text.trim()
-        ? row.hero_cta_text.trim()
-        : DEFAULT_SITE_SETTINGS.hero_cta_text,
-    hero_cta_link:
-      typeof row.hero_cta_link === 'string' && row.hero_cta_link.trim()
-        ? row.hero_cta_link.trim()
-        : DEFAULT_SITE_SETTINGS.hero_cta_link,
-    announcement_enabled: Boolean(row.announcement_enabled),
-    announcement_text:
-      typeof row.announcement_text === 'string' ? row.announcement_text : '',
-    announcement_link:
-      typeof row.announcement_link === 'string' && row.announcement_link.trim()
-        ? row.announcement_link.trim()
-        : DEFAULT_SITE_SETTINGS.announcement_link,
-    brand_primary: sanitizeHexColor(
-      row.brand_primary || row.primary_color || themeObj.primary,
-      DEFAULT_SITE_SETTINGS.brand_primary
+    site_name: normalizeRequiredText(
+      row.site_name,
+      DEFAULT_SITE_SETTINGS.site_name
     ),
-    brand_accent: sanitizeHexColor(
-      row.brand_accent || row.accent_color || themeObj.accent,
-      DEFAULT_SITE_SETTINGS.brand_accent
+    tagline: normalizeOptionalText(row.tagline, DEFAULT_SITE_SETTINGS.tagline),
+    logo_url: normalizeRequiredText(
+      row.logo_url,
+      DEFAULT_SITE_SETTINGS.logo_url
     ),
-    brand_tint: sanitizeHexColor(
-      row.brand_tint || row.tint_color || themeObj.tint,
-      DEFAULT_SITE_SETTINGS.brand_tint
+    support_email: normalizeRequiredText(
+      row.support_email,
+      DEFAULT_SITE_SETTINGS.support_email
     ),
-    feature_flags: {
-      ...DEFAULT_SITE_SETTINGS.feature_flags,
-      ...rawFlags,
-    },
+    footer_text: normalizeOptionalText(
+      row.footer_text,
+      DEFAULT_SITE_SETTINGS.footer_text
+    ),
+    hero_badge: normalizeOptionalText(
+      row.hero_badge,
+      DEFAULT_SITE_SETTINGS.hero_badge
+    ),
+    hero_title: normalizeRequiredText(
+      row.hero_title,
+      DEFAULT_SITE_SETTINGS.hero_title
+    ),
+    hero_subtitle: normalizeOptionalText(
+      row.hero_subtitle,
+      DEFAULT_SITE_SETTINGS.hero_subtitle
+    ),
+    hero_cta_text: normalizeRequiredText(
+      row.hero_cta_text,
+      DEFAULT_SITE_SETTINGS.hero_cta_text
+    ),
+    hero_cta_link: normalizeRequiredText(
+      row.hero_cta_link,
+      DEFAULT_SITE_SETTINGS.hero_cta_link
+    ),
+    announcement_enabled:
+      typeof row.announcement_enabled === 'boolean'
+        ? row.announcement_enabled
+        : DEFAULT_SITE_SETTINGS.announcement_enabled,
+    announcement_text: normalizeOptionalText(
+      row.announcement_text,
+      DEFAULT_SITE_SETTINGS.announcement_text
+    ),
+    announcement_link: normalizeOptionalText(
+      row.announcement_link,
+      DEFAULT_SITE_SETTINGS.announcement_link
+    ),
+    brand_primary: primary,
+    brand_accent: accent,
+    brand_tint: tint,
+    primary_color: primary,
+    accent_color: accent,
+    tint_color: tint,
+    feature_flags: normalizeBooleanMap(
+      DEFAULT_SITE_SETTINGS.feature_flags,
+      rawFlags
+    ),
     cbt_settings: {
       ...DEFAULT_SITE_SETTINGS.cbt_settings,
       ...rawCbt,
+      enforce_fullscreen:
+        typeof rawCbt.enforce_fullscreen === 'boolean'
+          ? rawCbt.enforce_fullscreen
+          : DEFAULT_SITE_SETTINGS.cbt_settings.enforce_fullscreen,
+      calculator_enabled:
+        typeof rawCbt.calculator_enabled === 'boolean'
+          ? rawCbt.calculator_enabled
+          : DEFAULT_SITE_SETTINGS.cbt_settings.calculator_enabled,
       max_tab_switches: Math.max(
         1,
-        Number(
-          rawCbt.max_tab_switches ??
-            DEFAULT_SITE_SETTINGS.cbt_settings.max_tab_switches
-        )
+        Number.isFinite(Number(rawMaxSwitches))
+          ? Math.floor(Number(rawMaxSwitches))
+          : DEFAULT_SITE_SETTINGS.cbt_settings.max_tab_switches
       ),
       autosave_seconds: Math.max(
         5,
-        Number(
-          rawCbt.autosave_seconds ??
-            DEFAULT_SITE_SETTINGS.cbt_settings.autosave_seconds
-        )
+        Number.isFinite(Number(rawAutosave))
+          ? Math.floor(Number(rawAutosave))
+          : DEFAULT_SITE_SETTINGS.cbt_settings.autosave_seconds
       ),
     },
     social_links: {
       ...DEFAULT_SITE_SETTINGS.social_links,
-      ...rawSocials,
+      youtube: typeof rawSocials.youtube === 'string' ? rawSocials.youtube.trim() : '',
+      telegram: typeof rawSocials.telegram === 'string' ? rawSocials.telegram.trim() : '',
+      github: typeof rawSocials.github === 'string' ? rawSocials.github.trim() : '',
+      instagram: typeof rawSocials.instagram === 'string' ? rawSocials.instagram.trim() : '',
     },
   };
 }

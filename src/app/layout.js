@@ -30,6 +30,8 @@ const geistMono = Geist_Mono({
   subsets: ['latin'],
 });
 
+export const dynamic = 'force-dynamic';
+
 export async function generateMetadata() {
   const settings = await getSiteSettings();
   const iconUrl = settings.logo_url || '/logo.png';

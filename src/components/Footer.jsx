@@ -8,8 +8,8 @@ import { useSiteSettings } from '@/components/SiteSettingsContext';
 export default function Footer() {
   const settings = useSiteSettings();
   const socials = settings.social_links || {};
-  const siteName = settings.site_name || 'ReeMock';
-  const footerText = settings.footer_text || 'Practice. Prepare. Perform.';
+  const siteName = settings.site_name ?? 'ReeMock';
+  const footerText = settings.footer_text ?? 'Practice. Prepare. Perform.';
 
   return (
     <footer className="no-print border-t border-slate-200 bg-white py-6 text-sm text-slate-600">
