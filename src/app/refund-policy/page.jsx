@@ -52,8 +52,8 @@ export default async function RefundPolicyPage() {
             <li>
               <strong>How to Request Assistance:</strong> Email{' '}
               <span className="font-bold text-[#0E1324]">{supportEmail}</span>{' '}
-              with your registered email and Razorpay Payment ID or GST Invoice
-              number.
+              with your registered email and 12-digit UPI UTR number (or legacy
+              Razorpay Payment ID / GST Invoice number).
             </li>
           </ul>
         </div>

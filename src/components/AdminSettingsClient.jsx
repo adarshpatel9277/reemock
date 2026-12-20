@@ -21,8 +21,8 @@ import { DEFAULT_SITE_SETTINGS } from '@/lib/siteSettingsDefaults';
 const FEATURE_TOGGLES = [
   {
     key: 'payments_enabled',
-    label: 'Razorpay Paid Checkout',
-    desc: 'Enable online payment orders & checkout for Paid Batches / Passes.',
+    label: 'Direct UPI Paid Checkout',
+    desc: 'Direct UPI QR & 12-digit UTR checkout is active on /batches.',
   },
   {
     key: 'free_trial_enabled',

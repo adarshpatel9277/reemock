@@ -26,7 +26,8 @@ export default function PrivacyPage() {
               sharing on student accounts.
             </li>
             <li>
-              Payment processing uses verified Razorpay signatures and webhooks.
+              Payment submissions are verified via 12-digit UPI UTR references
+              (alongside verified legacy Razorpay receipts).
             </li>
           </ul>
         </div>
