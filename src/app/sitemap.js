@@ -1,8 +1,7 @@
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import { createClient } from '@/lib/supabase/server';
 
-const BASE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL || 'https://www.reemock.site';
+const BASE_URL = 'https://www.reemock.site';
 
 export default async function sitemap() {
   const staticRoutes = [
@@ -32,10 +31,27 @@ export default async function sitemap() {
     const db = hasServiceRoleKey()
       ? createAdminClient()
       : await createClient();
-    const { data: exams } = await db
-      .from('exams')
-      .select('slug, exam_categories(slug)')
-      .eq('is_active', true);
+    const [{ data: categories }, { data: exams }, { data: courses }] =
+      await Promise.all([
+        db.from('exam_categories').select('slug'),
+        db
+          .from('exams')
+          .select('slug, exam_categories(slug)')
+          .eq('is_active', true),
+        db
+          .from('university_courses')
+          .select('slug')
+          .eq('is_active', true),
+      ]);
+
+    const categoryRoutes = (categories ?? [])
+      .filter((c) => Boolean(c.slug))
+      .map((c) => ({
+        url: `${BASE_URL}/exams/${c.slug}`,
+        lastModified: new Date(),
+        changeFrequency: 'weekly',
+        priority: 0.9,
+      }));
 
     const examRoutes = (exams ?? [])
       .filter((e) => Boolean(e.slug))
@@ -48,7 +64,26 @@ export default async function sitemap() {
         priority: 0.9,
       }));
 
-    return [...staticRoutes, ...examRoutes];
+    const courseRoutes = (courses ?? [])
+      .filter((c) => Boolean(c.slug))
+      .map((c) => ({
+        url: `${BASE_URL}/university/${c.slug}`,
+        lastModified: new Date(),
+        changeFrequency: 'weekly',
+        priority: 0.85,
+      }));
+
+    const uniqueByUrl = new Map();
+    for (const entry of [
+      ...staticRoutes,
+      ...categoryRoutes,
+      ...examRoutes,
+      ...courseRoutes,
+    ]) {
+      if (!uniqueByUrl.has(entry.url)) uniqueByUrl.set(entry.url, entry);
+    }
+
+    return Array.from(uniqueByUrl.values());
   } catch {
     return staticRoutes;
   }

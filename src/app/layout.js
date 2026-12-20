@@ -46,6 +46,9 @@ export async function generateMetadata() {
       shortcut: iconUrl,
       apple: iconUrl,
     },
+    verification: {
+      google: 'zYp8w2CPLGq_DLvCeCnEFIWvdQ4N9OnwPBQqdYJauaM',
+    },
   };
 }
 
