@@ -46,6 +46,7 @@ export default function BatchesStoreClient({
   legacyAllAccessExpiresAt = null,
   showTrialBanner = false,
   initialAccessState = null,
+  initialPlanKey = null,
   paidPayments = [],
   initialUpiRequests = [],
   upiId = '',
@@ -56,7 +57,14 @@ export default function BatchesStoreClient({
   const settings = useSiteSettings();
   const siteName = settings.site_name || 'ReeMock';
 
-  const [selectedPlan, setSelectedPlan] = useState(null);
+  const [selectedPlan, setSelectedPlan] = useState(() => {
+    if (!user || !initialPlanKey || hasAllAccess) return null;
+    const isAlreadyOwned = activeUserPasses.some(
+      (row) => row?.pass_key === initialPlanKey
+    );
+    if (isAlreadyOwned) return null;
+    return passPlans.find((p) => p.pass_key === initialPlanKey) || null;
+  });
   const [upiRequests, setUpiRequests] = useState(initialUpiRequests);
 
   const activePassMap = useMemo(() => {
@@ -158,7 +166,7 @@ export default function BatchesStoreClient({
       </div>
 
       {/* SECTION 1: Competitive Exam Category Passes (₹9 each) */}
-      <section className="space-y-4">
+      <section id="competitive" className="scroll-mt-20 space-y-4">
         <div className="flex flex-wrap items-end justify-between gap-2">
           <div className="flex items-center gap-2">
             <Layers className="h-5 w-5 text-[#FF6B00]" />
@@ -255,7 +263,7 @@ export default function BatchesStoreClient({
       </section>
 
       {/* SECTION 2: University (NEP-2020) Passes */}
-      <section className="space-y-4">
+      <section id="university" className="scroll-mt-20 space-y-4">
         <div className="flex flex-wrap items-end justify-between gap-2">
           <div className="flex items-center gap-2">
             <GraduationCap className="h-5 w-5 text-[#FF6B00]" />

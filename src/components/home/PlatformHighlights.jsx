@@ -8,16 +8,81 @@ import {
   Clock,
   Quote,
   Radio,
-  ShieldCheck,
   Sparkles,
 } from 'lucide-react';
-import { getBatchDiscountPercent, getBatchFeaturesList } from '@/lib/pricing';
 
 export default function PlatformHighlights({
   liveTests = [],
-  batches = [],
+  passPlans = [],
   testimonials = [],
 }) {
+  const competitiveSample = passPlans.find(
+    (p) => p.pass_group === 'competitive'
+  );
+  const universityCourseSample = passPlans.find(
+    (p) => p.pass_group === 'university_course'
+  );
+  const universityAllPlan = passPlans.find(
+    (p) => p.pass_key === 'uni:all' || p.pass_group === 'university_all'
+  );
+
+  const compPrice = Number(competitiveSample?.price_inr ?? 9);
+  const compDays = Number(competitiveSample?.validity_days ?? 30);
+  const uniCoursePrice = Number(universityCourseSample?.price_inr ?? 9);
+  const uniCourseDays = Number(universityCourseSample?.validity_days ?? 30);
+  const uniAllPrice = Number(universityAllPlan?.price_inr ?? 29);
+  const uniAllDays = Number(universityAllPlan?.validity_days ?? 30);
+
+  const summaryCards = [
+    {
+      key: 'competitive',
+      badge: 'Competitive Exams',
+      title: 'Competitive Category Pass',
+      subtitle:
+        'Choose any single category: SSC, Railways, Banking, Police, UPSC & State PSC, Teaching, Defence, or Engineering & Medical.',
+      price: compPrice,
+      days: compDays,
+      features: [
+        'All full-length, sectional & topic mocks for 1 category',
+        'Bilingual CBT tests (EN & HI) & question-based PYQs',
+      ],
+      cta: 'Choose Category',
+      href: '/batches#competitive',
+      highlight: false,
+    },
+    {
+      key: 'university-course',
+      badge: 'University NEP-2020',
+      title: 'University Course Pass',
+      subtitle:
+        'Focused access for any 1 NEP-2020 course: BA, BSc, BCA, BCom, or BBA.',
+      price: uniCoursePrice,
+      days: uniCourseDays,
+      features: [
+        'All semester mocks & unit-wise practice for 1 course',
+        'Bilingual CBT mode (EN & HI) with instant analysis',
+      ],
+      cta: 'Choose Course',
+      href: '/batches#university',
+      highlight: false,
+    },
+    {
+      key: 'uni:all',
+      badge: 'All 5 Courses',
+      title: 'Complete University Pass',
+      subtitle:
+        'Unlock all 5 university courses (BA, BSc, BCA, BCom & BBA) together.',
+      price: uniAllPrice,
+      days: uniAllDays,
+      features: [
+        'Unlimited mocks across all 5 NEP-2020 courses',
+        'All semesters, subjects & instant score analytics',
+      ],
+      cta: 'Get Pass',
+      href: '/batches?plan=uni:all',
+      highlight: true,
+    },
+  ];
   return (
     <div className="border-t border-slate-200/80 bg-[#F5F7FA]">
       {/* All-India Live Tests (only when real scheduled live tests exist) */}
@@ -83,16 +148,16 @@ export default function PlatformHighlights({
         </section>
       )}
 
-      {/* Paid Batches & All-Access Pass */}
+      {/* Passes & Plans (Live pass_plans single source of truth) */}
       <section className="mx-auto max-w-7xl px-4 py-12 sm:px-6">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
             <h2 className="text-xl font-extrabold text-[#101827] sm:text-2xl">
-              Batches &amp; All-Access Pass
+              Passes &amp; Plans
             </h2>
             <p className="mt-1 text-sm text-slate-600">
-              Unlock targeted exam batches or get unlimited access across all
-              mock tests and PYQ PDFs.
+              Unlock focused 30-day passes for competitive exams or university
+              semesters.
             </p>
           </div>
           <Link
@@ -104,149 +169,74 @@ export default function PlatformHighlights({
           </Link>
         </div>
 
-        {batches.length > 0 ? (
-          <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {batches.map((batch) => {
-              const isPass = batch.plan_type === 'all_access_pass';
-              const isPopular = Boolean(batch.is_popular);
-              const mrpVal = batch.original_price_inr ?? batch.mrp_inr;
-              const discountPct = getBatchDiscountPercent(
-                batch.price_inr,
-                mrpVal
-              );
-              const highlights = getBatchFeaturesList(batch).slice(0, 2);
-              return (
-                <div
-                  key={batch.id}
-                  className={`relative flex h-full flex-col justify-between rounded-lg bg-white p-6 shadow-sm ${
-                    isPopular
-                      ? 'border-2 border-[#FF6B00] shadow-md'
-                      : isPass
-                        ? 'border border-[#FF6B00]/60'
-                        : 'border border-[#E2E8F0]'
+        <div className="mt-6 grid gap-5 md:grid-cols-3">
+          {summaryCards.map((card) => (
+            <div
+              key={card.key}
+              className={`relative flex h-full flex-col justify-between rounded-lg bg-white p-6 shadow-sm ${
+                card.highlight
+                  ? 'border-2 border-[#FF6B00] shadow-md'
+                  : 'border border-[#E2E8F0]'
+              }`}
+            >
+              {card.highlight && (
+                <span className="absolute -top-2.5 right-4 rounded bg-[#FF6B00] px-2.5 py-0.5 text-[10px] font-extrabold uppercase tracking-wide text-white shadow-xs">
+                  Most Popular
+                </span>
+              )}
+              <div>
+                <span
+                  className={`inline-flex items-center gap-1 rounded px-2.5 py-0.5 text-xs font-semibold ${
+                    card.highlight
+                      ? 'bg-[#FFF7ED] text-[#FF6B00]'
+                      : 'bg-[#F8FAFC] text-[#0E1324] border border-[#E2E8F0]'
                   }`}
                 >
-                  {isPopular && (
-                    <span className="absolute -top-2.5 right-4 rounded-md bg-[#FF6B00] px-2.5 py-0.5 text-[10px] font-extrabold uppercase tracking-wide text-white shadow-xs">
-                      Most Popular
-                    </span>
-                  )}
-                  <div>
-                    <span
-                      className={`inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-semibold ${
-                        isPass
-                          ? 'bg-[#FFF7ED] text-[#FF6B00]'
-                          : 'bg-[#F3F8FF] text-[#0E1324]'
-                      }`}
-                    >
-                      {isPass ? (
-                        <>
-                          <Sparkles className="h-3 w-3" /> All-Access Pass
-                        </>
-                      ) : (
-                        batch.exams?.name ?? 'Exam Batch'
-                      )}
-                    </span>
-                    <h3 className="mt-3 text-base font-bold text-[#0E1324]">
-                      {batch.title}
-                    </h3>
-                    <p className="mt-1.5 line-clamp-2 text-xs text-slate-600">
-                      {batch.description ||
-                        'Full bilingual test series, solutions, and PYQ PDFs.'}
-                    </p>
-                    <div className="mt-4 flex flex-wrap items-baseline gap-2">
-                      <span className="text-2xl font-extrabold text-[#0E1324]">
-                        ₹{batch.price_inr}
-                      </span>
-                      {Number(mrpVal) > Number(batch.price_inr) && (
-                        <span className="text-xs font-semibold text-slate-400 line-through">
-                          ₹{mrpVal}
-                        </span>
-                      )}
-                      {discountPct > 0 && (
-                        <span className="rounded-md bg-emerald-50 px-2 py-0.5 text-[10px] font-extrabold text-emerald-700">
-                          {discountPct}% OFF
-                        </span>
-                      )}
-                    </div>
-                    <p className="mt-1.5 inline-flex items-center gap-1 text-[11px] font-semibold text-slate-500">
-                      <Clock className="h-3 w-3 text-[#FF6B00]" />
-                      Valid for {batch.validity_days} Days
-                    </p>
-                    <ul className="mt-3 space-y-1.5 border-t border-slate-100 pt-3">
-                      {highlights.map((item, idx) => (
-                        <li
-                          key={idx}
-                          className="flex items-start gap-1.5 text-[11px] text-slate-600"
-                        >
-                          <CheckCircle2 className="mt-0.5 h-3.5 w-3.5 shrink-0 text-emerald-600" />
-                          <span className="line-clamp-1">{item}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-
-                  <Link
-                    href="/batches"
-                    className={`mt-5 inline-flex w-full items-center justify-center gap-1.5 rounded-md px-4 py-2.5 text-xs font-bold transition ${
-                      isPass || isPopular
-                        ? 'bg-[#FF6B00] text-white hover:bg-[#EA580C]'
-                        : 'bg-[#0E1324] text-white hover:bg-[#1e293b]'
-                    }`}
-                  >
-                    <span>Explore Plan</span>
-                    <ArrowRight className="h-3.5 w-3.5" />
-                  </Link>
-                </div>
-              );
-            })}
-          </div>
-        ) : (
-          <div className="mt-6 grid gap-4 md:grid-cols-2">
-            <div className="rounded-lg border border-slate-200 bg-white p-6">
-              <h3 className="text-base font-bold text-[#101827]">
-                Individual Exam Batches
-              </h3>
-              <p className="mt-1.5 text-sm text-slate-600">
-                Focused test series and PYQ packs tailored to a single exam
-                target.
-              </p>
-              <ul className="mt-4 space-y-2 text-xs text-slate-600">
-                <li className="flex items-center gap-2">
-                  <CheckCircle2 className="h-4 w-4 text-emerald-600" />
-                  Full mocks, sectionals &amp; shift-wise PYQs
-                </li>
-                <li className="flex items-center gap-2">
-                  <CheckCircle2 className="h-4 w-4 text-emerald-600" />
-                  Detailed English &amp; Hindi explanations
-                </li>
-              </ul>
-            </div>
-
-            <div className="rounded-lg border border-[#F36B21]/40 bg-white p-6">
-              <div className="flex items-center gap-2 text-[#101827]">
-                <ShieldCheck className="h-5 w-5 text-[#F36B21]" />
-                <h3 className="text-base font-bold">
-                  ReeMock All-Access Pass
+                  {card.highlight && <Sparkles className="h-3 w-3" />}
+                  {card.badge}
+                </span>
+                <h3 className="mt-3 text-lg font-extrabold text-[#0E1324]">
+                  {card.title}
                 </h3>
+                <p className="mt-1.5 text-xs leading-relaxed text-slate-600">
+                  {card.subtitle}
+                </p>
+                <div className="mt-4 flex flex-wrap items-baseline gap-2">
+                  <span className="text-3xl font-extrabold text-[#0E1324]">
+                    ₹{card.price}
+                  </span>
+                  <span className="inline-flex items-center gap-1 text-xs font-semibold text-slate-500">
+                    <Clock className="h-3.5 w-3.5 text-[#FF6B00]" />
+                    Valid for {card.days} Days
+                  </span>
+                </div>
+                <ul className="mt-4 space-y-2 border-t border-slate-100 pt-4">
+                  {card.features.map((item, idx) => (
+                    <li
+                      key={idx}
+                      className="flex items-start gap-2 text-xs text-slate-600"
+                    >
+                      <CheckCircle2 className="mt-0.5 h-3.5 w-3.5 shrink-0 text-emerald-600" />
+                      <span>{item}</span>
+                    </li>
+                  ))}
+                </ul>
               </div>
-              <p className="mt-1.5 text-sm text-slate-600">
-                One pass that unlocks every published exam batch, premium mock
-                test, and PYQ PDF on the platform.
-              </p>
-              <ul className="mt-4 space-y-2 text-xs text-slate-600">
-                <li className="flex items-center gap-2">
-                  <CheckCircle2 className="h-4 w-4 text-emerald-600" />
-                  SSC, Banking, Railway, UPSC, UPPSC &amp; Police coverage
-                </li>
-                <li className="flex items-center gap-2">
-                  <CheckCircle2 className="h-4 w-4 text-emerald-600" />
-                  24-Hour Free Trial &amp; Refer-and-Earn bonus days
-                </li>
-              </ul>
+
+              <Link
+                href={card.href}
+                className={`mt-6 inline-flex w-full items-center justify-center gap-1.5 rounded-md px-4 py-2.5 text-xs font-bold transition ${
+                  card.highlight
+                    ? 'bg-[#FF6B00] text-white hover:bg-[#EA580C]'
+                    : 'bg-[#0E1324] text-white hover:bg-[#1e293b]'
+                }`}
+              >
+                <span>{card.cta}</span>
+                <ArrowRight className="h-3.5 w-3.5" />
+              </Link>
             </div>
-          </div>
-        )}
+          ))}
+        </div>
       </section>
 
       {/* Toppers Wall & Aspirant Stories (100% real testimonials only) */}

@@ -23,7 +23,7 @@ export function getBatchFeaturesList(batch) {
     return [
       'Unlimited access to all published exam batches & test series',
       'Full-length bilingual (EN & HI) CBT mock tests',
-      'All chapter-wise PYQ PDFs, formula sheets & solutions',
+      'Question-based PYQs, formula sheets & detailed solutions',
       'All-India rank predictor, topper comparison & analytics',
     ];
   }

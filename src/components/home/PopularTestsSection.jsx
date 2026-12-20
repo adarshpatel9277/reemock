@@ -53,6 +53,7 @@ export default function PopularTestsSection({ tests = [] }) {
           {tests.map((test) => {
             const { Icon, wrap } = getTestBadgeIcon(test);
             const hasCount = Number(test.questionCount) > 0;
+            const attempts = Number(test.attemptCount) || 0;
             return (
               <div
                 key={test.id}
@@ -80,11 +81,17 @@ export default function PopularTestsSection({ tests = [] }) {
                         ? `${test.questionCount} Questions • ${test.duration_minutes} Min`
                         : `${test.duration_minutes} Min • +${test.positive_marks}/-${test.negative_marks}`}
                     </p>
-                    {test.exams?.name && (
-                      <p className="mt-0.5 truncate text-[11px] font-medium text-slate-400">
-                        {test.exams.name}
-                      </p>
-                    )}
+                    <div className="mt-0.5 flex flex-wrap items-center gap-x-2 gap-y-0.5 text-[11px] font-medium text-slate-400">
+                      {test.exams?.name && (
+                        <span className="truncate">{test.exams.name}</span>
+                      )}
+                      {attempts > 0 && (
+                        <span className="whitespace-nowrap font-semibold text-slate-500">
+                          • {attempts.toLocaleString('en-IN')}{' '}
+                          {attempts === 1 ? 'attempt' : 'attempts'}
+                        </span>
+                      )}
+                    </div>
                   </div>
                 </div>
 

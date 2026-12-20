@@ -9,12 +9,14 @@ import BatchesStoreClient from '@/components/BatchesStoreClient';
 
 export const dynamic = 'force-dynamic';
 
-export default async function BatchesPage() {
-  const [supabase, { user, profile }, settings] = await Promise.all([
+export default async function BatchesPage({ searchParams }) {
+  const [supabase, { user, profile }, settings, resolvedSearch] = await Promise.all([
     createClient(),
     getCachedUserProfile(),
     getSiteSettings(),
+    searchParams,
   ]);
+  const initialPlanKey = String(resolvedSearch?.plan || '').trim() || null;
 
   const dbForUserReads = hasServiceRoleKey() ? createAdminClient() : supabase;
   const dbForPublic = hasServiceRoleKey()
@@ -134,6 +136,7 @@ export default async function BatchesPage() {
       legacyAllAccessExpiresAt={legacyAllAccessEnrollment?.expires_at || null}
       showTrialBanner={showTrialBanner}
       initialAccessState={initialAccessState}
+      initialPlanKey={initialPlanKey}
       paidPayments={paymentsData}
       initialUpiRequests={upiRequestsData}
       upiId={String(process.env.NEXT_PUBLIC_UPI_ID || '').trim()}
