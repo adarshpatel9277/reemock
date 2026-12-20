@@ -74,6 +74,39 @@ export default function StreakCapsule({
   );
   const completedToday = Boolean(initialCompletedToday || optimisticBoost);
 
+  if (compact) {
+    return (
+      <Link
+        href="/dashboard"
+        prefetch={true}
+        aria-label={
+          effectiveStreak > 0
+            ? `${effectiveStreak} day streak`
+            : '0 day streak'
+        }
+        title={
+          effectiveStreak > 0
+            ? `${effectiveStreak} Day Practice Streak`
+            : '0d — complete a mock test or practice today to start your streak'
+        }
+        className={`inline-flex shrink-0 cursor-pointer items-center gap-1 whitespace-nowrap rounded border px-2 py-1 text-xs font-semibold transition ${
+          effectiveStreak > 0
+            ? 'border-orange-200 bg-orange-50/90 text-[#0E1324] hover:border-[#FF6B00]'
+            : 'border-[#E2E8F0] bg-[#F8FAFC] text-slate-600 hover:border-amber-300'
+        } ${animatingJoin ? 'animate-streak-join' : ''}`}
+      >
+        <Flame
+          className={`h-3.5 w-3.5 shrink-0 ${
+            effectiveStreak > 0
+              ? `text-[#FF6B00] ${completedToday ? 'fill-[#FF6B00]' : ''}`
+              : 'text-slate-400'
+          }`}
+        />
+        <span>{effectiveStreak}</span>
+      </Link>
+    );
+  }
+
   if (effectiveStreak > 0) {
     return (
       <Link

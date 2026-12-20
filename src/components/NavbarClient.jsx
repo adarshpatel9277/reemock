@@ -138,13 +138,13 @@ export default function NavbarClient({
           </div>
         </div>
 
-        {/* Mobile Top Navbar (< lg only: 3-column Logo | Sign In or Streak | Menu) */}
-        <div className="grid h-14 grid-cols-[1fr_auto_1fr] items-center px-4 lg:hidden">
-          <div className="justify-self-start">
+        {/* Mobile Top Navbar (< lg only: non-overlapping Flexbox row) */}
+        <div className="flex h-14 w-full min-w-0 items-center justify-between gap-2 px-3 sm:px-4 lg:hidden">
+          <div className="flex min-w-0 shrink-0 items-center">
             <ReeMockLogo href="/" size="sm" />
           </div>
 
-          <div className="justify-self-center">
+          <div className="flex shrink-0 items-center gap-2">
             {isLoggedIn ? (
               <StreakCapsule
                 compact
@@ -155,19 +155,16 @@ export default function NavbarClient({
               <Link
                 href="/login"
                 prefetch={true}
-                className="inline-flex items-center justify-center rounded-md border border-[#E2E8F0] bg-white px-3.5 py-1.5 text-sm font-semibold text-[#0E1324] transition hover:border-[#FF6B00]/60"
+                className="inline-flex shrink-0 items-center justify-center whitespace-nowrap rounded-md border border-[#E2E8F0] bg-white px-2.5 py-1.5 text-xs font-semibold text-[#0E1324] transition hover:border-[#FF6B00]/60"
               >
                 Sign In
               </Link>
             )}
-          </div>
-
-          <div className="justify-self-end">
             <button
               type="button"
               onClick={() => setMobileOpen(true)}
               aria-label="Open menu"
-              className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-[#E2E8F0] bg-white text-[#0E1324] transition hover:bg-[#F8FAFC]"
+              className="inline-flex h-9 w-9 shrink-0 cursor-pointer items-center justify-center rounded-md border border-[#E2E8F0] bg-white text-[#0E1324] transition hover:bg-[#F8FAFC]"
             >
               <Menu className="h-5 w-5" />
             </button>

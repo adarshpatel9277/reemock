@@ -30,6 +30,11 @@ import { getMemoryRescueSummary } from '@/lib/memoryRescue';
 import { getUserAccessState } from '@/lib/server-access';
 import { getCategoryPassKey, getCoursePassKey } from '@/lib/pass-access';
 import { formatGoalLabel } from '@/lib/onboarding';
+import {
+  getGoalScope,
+  normalizeCategoryKey,
+  pickRecommendedMocks,
+} from '@/lib/recommendations';
 import { withTimeout } from '@/lib/async';
 import StudentAnalyticsClient from '@/components/StudentAnalyticsClient';
 import FreeTrialBanner from '@/components/FreeTrialBanner';
@@ -61,8 +66,132 @@ export default async function DashboardPage({ searchParams }) {
   }
 
   const flags = settings.feature_flags || {};
+  const goalScope = getGoalScope(profile);
 
   const rescueDb = hasServiceRoleKey() ? createAdminClient() : supabase;
+  const mockTestSelect =
+    'id, title, test_type, subject_name, duration_minutes, positive_marks, negative_marks, is_free, batch_id, exams(name, slug, exam_categories(slug)), university_subjects(university_semesters(semester_number, university_courses(slug, short_code, name)))';
+
+  async function fetchGoalScopedPublishedTests() {
+    if (!goalScope.hasExplicitGoal) {
+      const res = await withTimeout(
+        supabase
+          .from('mock_tests')
+          .select(mockTestSelect)
+          .eq('is_published', true)
+          .order('test_type', { ascending: true })
+          .order('created_at', { ascending: false })
+          .limit(120),
+        8000,
+        { data: [], error: null }
+      );
+      return !res?.error && Array.isArray(res?.data) ? res.data : [];
+    }
+
+    const queries = [];
+
+    if (goalScope.targetCategoryKeys.length > 0) {
+      queries.push(
+        (async () => {
+          const { data: catRows } = await withTimeout(
+            supabase.from('exam_categories').select('id, slug'),
+            5000,
+            { data: [] }
+          );
+          const catIds = (catRows ?? [])
+            .filter((c) =>
+              goalScope.targetCategoryKeys.includes(normalizeCategoryKey(c.slug))
+            )
+            .map((c) => c.id);
+          if (catIds.length === 0) return [];
+
+          const { data: examRows } = await withTimeout(
+            supabase.from('exams').select('id').in('category_id', catIds),
+            5000,
+            { data: [] }
+          );
+          const examIds = (examRows ?? []).map((e) => e.id).filter(Boolean);
+          if (examIds.length === 0) return [];
+
+          const res = await withTimeout(
+            supabase
+              .from('mock_tests')
+              .select(mockTestSelect)
+              .eq('is_published', true)
+              .in('exam_id', examIds)
+              .order('test_type', { ascending: true })
+              .order('created_at', { ascending: false })
+              .limit(1000),
+            8000,
+            { data: [], error: null }
+          );
+          return !res?.error && Array.isArray(res?.data) ? res.data : [];
+        })()
+      );
+    }
+
+    if (goalScope.targetCourseKey) {
+      queries.push(
+        (async () => {
+          const { data: courseRow } = await withTimeout(
+            supabase
+              .from('university_courses')
+              .select('id')
+              .eq('slug', goalScope.targetCourseKey)
+              .maybeSingle(),
+            5000,
+            { data: null }
+          );
+          if (!courseRow?.id) return [];
+
+          const { data: semRows } = await withTimeout(
+            supabase
+              .from('university_semesters')
+              .select('id')
+              .eq('course_id', courseRow.id),
+            5000,
+            { data: [] }
+          );
+          const semIds = (semRows ?? []).map((s) => s.id).filter(Boolean);
+          if (semIds.length === 0) return [];
+
+          const { data: subjRows } = await withTimeout(
+            supabase
+              .from('university_subjects')
+              .select('id')
+              .in('semester_id', semIds),
+            5000,
+            { data: [] }
+          );
+          const subjIds = (subjRows ?? []).map((s) => s.id).filter(Boolean);
+          if (subjIds.length === 0) return [];
+
+          const res = await withTimeout(
+            supabase
+              .from('mock_tests')
+              .select(mockTestSelect)
+              .eq('is_published', true)
+              .in('university_subject_id', subjIds)
+              .order('test_type', { ascending: true })
+              .order('created_at', { ascending: false })
+              .limit(300),
+            8000,
+            { data: [], error: null }
+          );
+          return !res?.error && Array.isArray(res?.data) ? res.data : [];
+        })()
+      );
+    }
+
+    const groups = await Promise.all(queries);
+    const byId = new Map();
+    for (const rows of groups) {
+      for (const row of rows) {
+        if (row?.id && !byId.has(row.id)) byId.set(row.id, row);
+      }
+    }
+    return Array.from(byId.values());
+  }
 
   const [
     enrollmentsSettled,
@@ -76,17 +205,7 @@ export default async function DashboardPage({ searchParams }) {
     accessStateSettled,
   ] = await Promise.allSettled([
     getActiveEnrollments(supabase, user.id),
-    withTimeout(
-      supabase
-        .from('mock_tests')
-        .select(
-          'id, title, test_type, duration_minutes, positive_marks, negative_marks, is_free, batch_id, exams(name, slug, exam_categories(slug)), university_subjects(university_semesters(semester_number, university_courses(slug, short_code, name)))'
-        )
-        .eq('is_published', true)
-        .order('created_at', { ascending: false }),
-      8000,
-      { data: [], error: null }
-    ),
+    fetchGoalScopedPublishedTests().then((data) => ({ data, error: null })),
     withTimeout(
       supabase
         .from('test_attempts')
@@ -293,15 +412,6 @@ export default async function DashboardPage({ searchParams }) {
       !initialAccessState.trialBannerDismissed
   );
   const paidPayments = paymentsRes.data ?? [];
-  const targetCats = new Set(
-    Array.isArray(profile?.target_categories) ? profile.target_categories : []
-  );
-  const targetCourseSlug = profile?.target_course
-    ? String(profile.target_course).toLowerCase()
-    : null;
-  const targetSemNum = profile?.target_semester
-    ? Number(profile.target_semester)
-    : null;
   const goalLabel = formatGoalLabel(profile);
 
   const activePassKeys = Array.isArray(initialAccessState?.activePassKeys)
@@ -321,30 +431,15 @@ export default async function DashboardPage({ searchParams }) {
     return reqKey.startsWith('uni:') && activePassKeys.includes('uni:all');
   };
 
-  const typeRank = { full_mock: 0, sectional: 1, pyq_mock: 2, topic: 3 };
-  const goalMatchScore = (t) => {
-    if (isOwnedByActivePass(t)) return 0;
-    const catSlug = t.exams?.exam_categories?.slug || '';
-    const uniCourseSlug =
-      t.university_subjects?.university_semesters?.university_courses?.slug || '';
-    const uniSemNum =
-      Number(t.university_subjects?.university_semesters?.semester_number || 0);
-    if (targetCourseSlug && uniCourseSlug === targetCourseSlug) {
-      return targetSemNum && uniSemNum === targetSemNum ? 1 : 2;
-    }
-    if (targetCats.size > 0 && catSlug && targetCats.has(catSlug)) {
-      return 1;
-    }
-    return 3;
-  };
-
-  const recommendedTests = [...tests]
-    .sort((a, b) => {
-      const gmDiff = goalMatchScore(a) - goalMatchScore(b);
-      if (gmDiff !== 0) return gmDiff;
-      return (typeRank[a.test_type] ?? 4) - (typeRank[b.test_type] ?? 4);
-    })
-    .slice(0, 3);
+  const completedTestIds = new Set(
+    allSubmittedAttempts.map((a) => a?.test_id).filter(Boolean)
+  );
+  const recommendedTests = pickRecommendedMocks(tests, {
+    goalScope,
+    completedTestIds,
+    activePassKeys,
+    limit: 3,
+  });
 
   return (
     <div className="space-y-8">
@@ -748,11 +843,11 @@ export default async function DashboardPage({ searchParams }) {
             )}
           </div>
           <Link
-            href="/mocks"
+            href={goalScope.viewAllHref}
             prefetch={true}
             className="inline-flex items-center gap-1 text-xs font-semibold text-[#FF6B00] hover:underline"
           >
-            <span>View All {tests.length}+ Mocks</span>
+            <span>{goalScope.viewAllLabel}</span>
             <ArrowRight className="h-3.5 w-3.5" />
           </Link>
         </div>
@@ -865,8 +960,18 @@ export default async function DashboardPage({ searchParams }) {
           <div className="mt-3 rounded-lg border border-dashed border-slate-300 bg-white p-8 text-center">
             <EmptyStateGraphic />
             <p className="mt-3 text-sm font-semibold text-[#0E1324]">
-              No published mock tests found yet.
+              {goalLabel
+                ? `No new published mock tests found for ${goalLabel} yet.`
+                : 'No published mock tests found yet.'}
             </p>
+            <Link
+              href={goalScope.viewAllHref || '/exams'}
+              prefetch={true}
+              className="mt-4 inline-flex items-center gap-1.5 rounded-md bg-[#FF6B00] px-4 py-2 text-xs font-semibold text-white transition hover:bg-[#EA580C]"
+            >
+              <span>Browse Exams</span>
+              <ArrowRight className="h-3.5 w-3.5" />
+            </Link>
           </div>
         )}
       </section>

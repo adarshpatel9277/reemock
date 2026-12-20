@@ -15,15 +15,15 @@ export default function ReeMockLogo({
 
   const imgClass =
     size === 'sm'
-      ? 'h-7 w-auto select-none pointer-events-none object-contain'
-      : 'h-8 w-auto select-none pointer-events-none object-contain';
+      ? 'h-6 w-auto sm:h-7 shrink-0 select-none pointer-events-none object-contain'
+      : 'h-8 w-auto shrink-0 select-none pointer-events-none object-contain';
   const textClass =
     size === 'sm'
-      ? 'text-lg font-extrabold tracking-tight text-[var(--brand-primary,#0E1324)]'
-      : 'text-xl font-extrabold tracking-tight text-[var(--brand-primary,#0E1324)]';
+      ? 'whitespace-nowrap text-base sm:text-lg font-extrabold tracking-tight text-[var(--brand-primary,#0E1324)]'
+      : 'whitespace-nowrap text-xl font-extrabold tracking-tight text-[var(--brand-primary,#0E1324)]';
 
   const content = (
-    <span className="inline-flex select-none items-center gap-2">
+    <span className="inline-flex shrink-0 select-none items-center gap-1.5 whitespace-nowrap sm:gap-2">
       <img
         src={logoSrc}
         alt={siteName}
