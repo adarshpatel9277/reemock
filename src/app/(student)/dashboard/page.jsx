@@ -283,10 +283,15 @@ export default async function DashboardPage({ searchParams }) {
         year: 'numeric',
       })
     : '';
-  const showTrialBanner =
+  const showTrialBanner = Boolean(
     flags.free_trial_enabled !== false &&
-    profile?.trial_used !== true &&
-    !hasAllAccess;
+      initialAccessState?.authenticated &&
+      !initialAccessState.isAdmin &&
+      !initialAccessState.hasLegacyAllAccess &&
+      initialAccessState.isTrialActive === true &&
+      !initialAccessState.trialExpired &&
+      !initialAccessState.trialBannerDismissed
+  );
   const paidPayments = paymentsRes.data ?? [];
   const targetCats = new Set(
     Array.isArray(profile?.target_categories) ? profile.target_categories : []
@@ -353,7 +358,7 @@ export default async function DashboardPage({ searchParams }) {
         }
         showWelcome={showWelcomeGoogle}
       />
-      {showTrialBanner && <FreeTrialBanner userLoggedIn />}
+      {showTrialBanner && <FreeTrialBanner initialAccess={initialAccessState} />}
       <ResumeUnfinishedBanner
         publishedTests={tests}
         serverInProgress={inProgressAttempt}

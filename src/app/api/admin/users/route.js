@@ -44,23 +44,10 @@ export async function PATCH(request) {
     const targetCurrentRole = existingProfile?.role || 'student';
 
     if (action === 'reset_trial') {
-      const { error } = await auth.db
-        .from('profiles')
-        .update({ trial_used: false })
-        .eq('id', targetUserId);
-
-      if (error) {
-        return safeErrorResponse('Failed to reset trial status.', 500);
-      }
-      await logAdminAction(auth.db, {
-        actorId: auth.user.id,
-        actorRole: auth.normalizedRole,
-        action: 'reset_trial',
-        entityType: 'profile',
-        entityId: targetUserId,
-        summary: `Reset 24h free trial for user ${existingProfile?.full_name || targetUserId}`,
-      });
-      return NextResponse.json({ trial_used: false });
+      return safeErrorResponse(
+        'One-time 24-hour free trials cannot be reset or re-granted.',
+        403
+      );
     }
 
     if (action === 'suspend' || action === 'restore') {

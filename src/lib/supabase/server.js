@@ -5,7 +5,7 @@ import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import { computeIstPracticeStreak, toIstDateKey } from '@/lib/analytics';
 
 const PROFILE_SELECT_FULL =
-  'id, role, full_name, avatar_url, target_exam, phone, preferred_lang, preferred_language, onboarding_completed, target_track, target_categories, target_course, target_semester, referral_code, referred_by, trial_used, created_at';
+  'id, role, full_name, avatar_url, target_exam, phone, preferred_lang, preferred_language, onboarding_completed, target_track, target_categories, target_course, target_semester, referral_code, referred_by, trial_used, trial_started_at, trial_banner_dismissed, created_at';
 const PROFILE_SELECT_CORE =
   'id, role, full_name, preferred_lang, created_at';
 

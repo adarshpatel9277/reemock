@@ -81,11 +81,27 @@ export async function resolveRequiredPassKeyForBattle(db, examSlug) {
   }
 }
 
+function pickEarliestIso(a, b) {
+  const msA = a ? Date.parse(a) : NaN;
+  const msB = b ? Date.parse(b) : NaN;
+  const validA = Number.isFinite(msA);
+  const validB = Number.isFinite(msB);
+  if (validA && validB) return new Date(Math.min(msA, msB)).toISOString();
+  if (validA) return new Date(msA).toISOString();
+  if (validB) return new Date(msB).toISOString();
+  return null;
+}
+
 export async function getUserAccessState(supabase, user) {
   if (!user?.id) {
     return {
       authenticated: false,
       isTrialActive: false,
+      trialExpired: false,
+      trialBannerDismissed: false,
+      hoursLeft: 0,
+      minutesLeft: 0,
+      label: '',
       activePassKeys: [],
     };
   }
@@ -93,7 +109,7 @@ export async function getUserAccessState(supabase, user) {
   const db = hasServiceRoleKey() ? createAdminClient() : supabase;
   const nowIso = new Date().toISOString();
 
-  const [roleSettled, passesSettled, enrollmentsSettled] =
+  const [roleSettled, passesSettled, enrollmentsSettled, profileSettled] =
     await Promise.allSettled([
       getUserRole(db, user.id),
       withTimeout(
@@ -106,6 +122,15 @@ export async function getUserAccessState(supabase, user) {
         { data: [], error: null }
       ),
       getActiveEnrollments(db, user.id),
+      withTimeout(
+        db
+          .from('profiles')
+          .select('id, trial_started_at, trial_banner_dismissed')
+          .eq('id', user.id)
+          .maybeSingle(),
+        5000,
+        { data: null, error: null }
+      ),
     ]);
 
   const role =
@@ -134,7 +159,30 @@ export async function getUserAccessState(supabase, user) {
     (e) => e?.batches?.plan_type === 'all_access_pass'
   );
 
-  const trialStatus = computeTrialStatus(user.created_at);
+  const profileRow =
+    profileSettled.status === 'fulfilled' && !profileSettled.value?.error
+      ? profileSettled.value?.data || null
+      : null;
+
+  // Immutable one-time trial start: always pick earliest of profile.trial_started_at and auth.users.created_at.
+  const trialStartIso = pickEarliestIso(
+    profileRow?.trial_started_at,
+    user.created_at
+  );
+
+  if (profileRow && !profileRow.trial_started_at && user.created_at) {
+    // Persist trial_started_at exactly once without ever overwriting an existing timestamp.
+    db.from('profiles')
+      .update({ trial_started_at: user.created_at })
+      .eq('id', user.id)
+      .is('trial_started_at', null)
+      .then(
+        () => {},
+        () => {}
+      );
+  }
+
+  const trialStatus = computeTrialStatus(trialStartIso);
 
   return {
     authenticated: true,
@@ -142,6 +190,7 @@ export async function getUserAccessState(supabase, user) {
     isAdmin,
     hasLegacyAllAccess,
     activePassKeys,
+    trialBannerDismissed: Boolean(profileRow?.trial_banner_dismissed),
     ...trialStatus,
   };
 }

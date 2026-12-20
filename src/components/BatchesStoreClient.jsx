@@ -45,6 +45,7 @@ export default function BatchesStoreClient({
   legacyAllAccessTitle = 'All-Access Pass',
   legacyAllAccessExpiresAt = null,
   showTrialBanner = false,
+  initialAccessState = null,
   paidPayments = [],
   initialUpiRequests = [],
   upiId = '',
@@ -116,7 +117,7 @@ export default function BatchesStoreClient({
 
   return (
     <div className="space-y-8">
-      {showTrialBanner && <FreeTrialBanner userLoggedIn={Boolean(user)} />}
+      {showTrialBanner && <FreeTrialBanner initialAccess={initialAccessState} />}
 
       {/* Legacy Active All-Access Pass Banner */}
       {hasAllAccess && (

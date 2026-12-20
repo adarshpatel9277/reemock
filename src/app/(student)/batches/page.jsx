@@ -2,6 +2,7 @@ import { createClient, getCachedUserProfile } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import { createPublicClient } from '@/lib/supabase/public';
 import { getActiveEnrollments } from '@/lib/access';
+import { getUserAccessState } from '@/lib/server-access';
 import { getSiteSettings } from '@/lib/siteSettings';
 import { withTimeout } from '@/lib/async';
 import BatchesStoreClient from '@/components/BatchesStoreClient';
@@ -27,6 +28,7 @@ export default async function BatchesPage() {
     enrollmentsResult,
     paymentsResult,
     upiResult,
+    accessStateResult,
   ] = await Promise.allSettled([
     withTimeout(
       dbForPublic
@@ -80,6 +82,7 @@ export default async function BatchesPage() {
           { data: [], error: null }
         )
       : Promise.resolve({ data: [] }),
+    user ? getUserAccessState(supabase, user) : Promise.resolve(null),
   ]);
 
   const passPlans =
@@ -104,15 +107,20 @@ export default async function BatchesPage() {
       ? upiResult.value?.data ?? []
       : [];
 
+  const initialAccessState =
+    accessStateResult.status === 'fulfilled' ? accessStateResult.value : null;
   const legacyAllAccessEnrollment =
     activeEnrollments.find((e) => e.batches?.plan_type === 'all_access_pass') ||
     null;
   const hasAllAccess = Boolean(legacyAllAccessEnrollment);
   const showTrialBanner = Boolean(
     settings.feature_flags?.free_trial_enabled !== false &&
-      user &&
-      profile?.trial_used !== true &&
-      !hasAllAccess
+      initialAccessState?.authenticated &&
+      !initialAccessState.isAdmin &&
+      !initialAccessState.hasLegacyAllAccess &&
+      initialAccessState.isTrialActive === true &&
+      !initialAccessState.trialExpired &&
+      !initialAccessState.trialBannerDismissed
   );
 
   return (
@@ -125,6 +133,7 @@ export default async function BatchesPage() {
       }
       legacyAllAccessExpiresAt={legacyAllAccessEnrollment?.expires_at || null}
       showTrialBanner={showTrialBanner}
+      initialAccessState={initialAccessState}
       paidPayments={paymentsData}
       initialUpiRequests={upiRequestsData}
       upiId={String(process.env.NEXT_PUBLIC_UPI_ID || '').trim()}

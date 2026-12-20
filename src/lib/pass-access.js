@@ -8,6 +8,7 @@ export function computeTrialStatus(createdAtIso, nowMs = Date.now()) {
       trialStartedAt: null,
       trialEndsAt: null,
       isTrialActive: false,
+      trialExpired: true,
       msLeft: 0,
       hoursLeft: 0,
       minutesLeft: 0,
@@ -18,6 +19,7 @@ export function computeTrialStatus(createdAtIso, nowMs = Date.now()) {
   const endMs = createdMs + TRIAL_DURATION_MS;
   const msLeft = Math.max(0, endMs - nowMs);
   const isTrialActive = msLeft > 0;
+  const trialExpired = !isTrialActive;
   const hoursLeft = Math.floor(msLeft / (60 * 60 * 1000));
   const minutesLeft = Math.floor((msLeft % (60 * 60 * 1000)) / (60 * 1000));
 
@@ -33,6 +35,7 @@ export function computeTrialStatus(createdAtIso, nowMs = Date.now()) {
     trialStartedAt: new Date(createdMs).toISOString(),
     trialEndsAt: new Date(endMs).toISOString(),
     isTrialActive,
+    trialExpired,
     msLeft,
     hoursLeft,
     minutesLeft,

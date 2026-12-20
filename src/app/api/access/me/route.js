@@ -15,6 +15,11 @@ export async function GET() {
     : {
         authenticated: false,
         isTrialActive: false,
+        trialExpired: false,
+        trialBannerDismissed: false,
+        hoursLeft: 0,
+        minutesLeft: 0,
+        label: '',
         activePassKeys: [],
       };
 
