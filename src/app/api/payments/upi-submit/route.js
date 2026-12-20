@@ -3,6 +3,7 @@ import { createClient } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 
 const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+const PASS_KEY_RE = /^(cat|uni):[a-z0-9-]+$/i;
 const UTR_RE = /^\d{12}$/;
 
 export async function POST(request) {
@@ -25,10 +26,25 @@ export async function POST(request) {
     return NextResponse.json({ error: 'Invalid request body.' }, { status: 400 });
   }
 
+  const rawPassKey = String(body?.passKey || '').trim().toLowerCase();
   const batchId = String(body?.batchId || '').trim();
   const utrNumber = String(body?.utrNumber || '').trim();
 
-  if (!UUID_RE.test(batchId)) {
+  if (!rawPassKey && !batchId) {
+    return NextResponse.json(
+      { error: 'Missing passKey or batchId.' },
+      { status: 400 }
+    );
+  }
+
+  if (rawPassKey && !PASS_KEY_RE.test(rawPassKey)) {
+    return NextResponse.json(
+      { error: 'Invalid pass selected.' },
+      { status: 400 }
+    );
+  }
+
+  if (!rawPassKey && !UUID_RE.test(batchId)) {
     return NextResponse.json(
       { error: 'Invalid batch selected.' },
       { status: 400 }
@@ -44,26 +60,66 @@ export async function POST(request) {
 
   const db = hasServiceRoleKey() ? createAdminClient() : supabase;
 
-  // Authoritative lookup: never trust price, plan name, or validity from client input.
-  const { data: batch, error: batchErr } = await db
-    .from('batches')
-    .select('id, title, price_inr, validity_days, is_published')
-    .eq('id', batchId)
-    .maybeSingle();
+  // Authoritative server-side lookup: never trust price, title, or validity from client body.
+  let planMeta = null;
+  if (rawPassKey) {
+    const { data: passPlan, error: passErr } = await db
+      .from('pass_plans')
+      .select('pass_key, title, price_inr, validity_days, is_active')
+      .eq('pass_key', rawPassKey)
+      .maybeSingle();
 
-  if (batchErr || !batch || batch.is_published === false) {
-    return NextResponse.json(
-      { error: 'Selected plan is not available.' },
-      { status: 404 }
-    );
-  }
+    if (passErr || !passPlan || passPlan.is_active === false) {
+      return NextResponse.json(
+        { error: 'Selected pass is not available.' },
+        { status: 404 }
+      );
+    }
 
-  const authoritativeAmount = Number(batch.price_inr);
-  if (!Number.isFinite(authoritativeAmount) || authoritativeAmount <= 0) {
-    return NextResponse.json(
-      { error: 'This plan does not require a UPI payment.' },
-      { status: 400 }
-    );
+    const price = Number(passPlan.price_inr);
+    if (!Number.isFinite(price) || price <= 0) {
+      return NextResponse.json(
+        { error: 'This pass does not require a UPI payment.' },
+        { status: 400 }
+      );
+    }
+
+    planMeta = {
+      batch_id: null,
+      pass_key: passPlan.pass_key,
+      plan_name: passPlan.title,
+      amount_inr: price,
+      validity_days: Math.max(1, Number(passPlan.validity_days) || 30),
+    };
+  } else {
+    const { data: batch, error: batchErr } = await db
+      .from('batches')
+      .select('id, title, price_inr, validity_days, is_published')
+      .eq('id', batchId)
+      .maybeSingle();
+
+    if (batchErr || !batch || batch.is_published === false) {
+      return NextResponse.json(
+        { error: 'Selected plan is not available.' },
+        { status: 404 }
+      );
+    }
+
+    const price = Number(batch.price_inr);
+    if (!Number.isFinite(price) || price <= 0) {
+      return NextResponse.json(
+        { error: 'This plan does not require a UPI payment.' },
+        { status: 400 }
+      );
+    }
+
+    planMeta = {
+      batch_id: batch.id,
+      pass_key: null,
+      plan_name: batch.title,
+      amount_inr: price,
+      validity_days: Math.max(1, Number(batch.validity_days) || 365),
+    };
   }
 
   const { data: existingUtr } = await db
@@ -94,10 +150,7 @@ export async function POST(request) {
       user.user_metadata?.name ||
       user.email?.split('@')[0] ||
       'Student',
-    batch_id: batch.id,
-    plan_name: batch.title,
-    amount_inr: authoritativeAmount,
-    validity_days: Math.max(1, Number(batch.validity_days) || 365),
+    ...planMeta,
     utr_number: utrNumber,
     status: 'pending',
   };
@@ -106,7 +159,7 @@ export async function POST(request) {
     .from('upi_payment_requests')
     .insert(payload)
     .select(
-      'id, user_id, user_email, user_name, batch_id, plan_name, amount_inr, validity_days, utr_number, status, admin_note, created_at'
+      'id, user_id, user_email, user_name, batch_id, pass_key, plan_name, amount_inr, validity_days, utr_number, status, admin_note, created_at'
     )
     .single();
 

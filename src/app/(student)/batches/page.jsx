@@ -1,5 +1,6 @@
 import { createClient, getCachedUserProfile } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
+import { createPublicClient } from '@/lib/supabase/public';
 import { getActiveEnrollments } from '@/lib/access';
 import { getSiteSettings } from '@/lib/siteSettings';
 import { withTimeout } from '@/lib/async';
@@ -15,54 +16,79 @@ export default async function BatchesPage() {
   ]);
 
   const dbForUserReads = hasServiceRoleKey() ? createAdminClient() : supabase;
+  const dbForPublic = hasServiceRoleKey()
+    ? createAdminClient()
+    : createPublicClient() || supabase;
+  const nowIso = new Date().toISOString();
 
-  const [batchesResult, enrollmentsResult, paymentsResult, upiResult] =
-    await Promise.allSettled([
-      withTimeout(
-        supabase
-          .from('batches')
-          .select('*, exams(name)')
-          .eq('is_published', true)
-          .order('plan_type', { ascending: false })
-          .order('price_inr', { ascending: true }),
-        8000,
-        { data: [], error: null }
-      ),
-      getActiveEnrollments(supabase, user?.id),
-      user
-        ? withTimeout(
-            supabase
-              .from('payments')
-              .select(
-                'id, batch_id, razorpay_payment_id, amount_inr, status, created_at, batches(title)'
-              )
-              .eq('user_id', user.id)
-              .eq('status', 'paid')
-              .order('created_at', { ascending: false })
-              .limit(15),
-            8000,
-            { data: [], error: null }
-          )
-        : Promise.resolve({ data: [] }),
-      user
-        ? withTimeout(
-            dbForUserReads
-              .from('upi_payment_requests')
-              .select(
-                'id, batch_id, plan_name, amount_inr, validity_days, utr_number, status, admin_note, created_at, reviewed_at'
-              )
-              .eq('user_id', user.id)
-              .order('created_at', { ascending: false })
-              .limit(20),
-            8000,
-            { data: [], error: null }
-          )
-        : Promise.resolve({ data: [] }),
-    ]);
+  const [
+    passPlansResult,
+    userPassesResult,
+    enrollmentsResult,
+    paymentsResult,
+    upiResult,
+  ] = await Promise.allSettled([
+    withTimeout(
+      dbForPublic
+        .from('pass_plans')
+        .select(
+          'id, pass_key, pass_group, title, description, target_slug, price_inr, validity_days, sort_order, is_active'
+        )
+        .eq('is_active', true)
+        .order('sort_order', { ascending: true }),
+      8000,
+      { data: [], error: null }
+    ),
+    user
+      ? withTimeout(
+          dbForUserReads
+            .from('user_passes')
+            .select('pass_key, starts_at, expires_at, source')
+            .eq('user_id', user.id)
+            .gt('expires_at', nowIso),
+          8000,
+          { data: [], error: null }
+        )
+      : Promise.resolve({ data: [] }),
+    getActiveEnrollments(supabase, user?.id),
+    user
+      ? withTimeout(
+          supabase
+            .from('payments')
+            .select(
+              'id, batch_id, razorpay_payment_id, amount_inr, status, created_at, batches(title)'
+            )
+            .eq('user_id', user.id)
+            .eq('status', 'paid')
+            .order('created_at', { ascending: false })
+            .limit(15),
+          8000,
+          { data: [], error: null }
+        )
+      : Promise.resolve({ data: [] }),
+    user
+      ? withTimeout(
+          dbForUserReads
+            .from('upi_payment_requests')
+            .select(
+              'id, batch_id, pass_key, plan_name, amount_inr, validity_days, utr_number, status, admin_note, created_at, reviewed_at'
+            )
+            .eq('user_id', user.id)
+            .order('created_at', { ascending: false })
+            .limit(20),
+          8000,
+          { data: [], error: null }
+        )
+      : Promise.resolve({ data: [] }),
+  ]);
 
-  const batchesData =
-    batchesResult.status === 'fulfilled'
-      ? batchesResult.value?.data ?? []
+  const passPlans =
+    passPlansResult.status === 'fulfilled' && !passPlansResult.value?.error
+      ? passPlansResult.value?.data ?? []
+      : [];
+  const activeUserPasses =
+    userPassesResult.status === 'fulfilled' && !userPassesResult.value?.error
+      ? userPassesResult.value?.data ?? []
       : [];
   const activeEnrollments =
     enrollmentsResult.status === 'fulfilled' &&
@@ -78,10 +104,10 @@ export default async function BatchesPage() {
       ? upiResult.value?.data ?? []
       : [];
 
-  const hasAllAccess = activeEnrollments.some(
-    (e) => e.batches?.plan_type === 'all_access_pass'
-  );
-  const activeBatchIds = activeEnrollments.map((e) => e.batch_id);
+  const legacyAllAccessEnrollment =
+    activeEnrollments.find((e) => e.batches?.plan_type === 'all_access_pass') ||
+    null;
+  const hasAllAccess = Boolean(legacyAllAccessEnrollment);
   const showTrialBanner = Boolean(
     settings.feature_flags?.free_trial_enabled !== false &&
       user &&
@@ -91,9 +117,13 @@ export default async function BatchesPage() {
 
   return (
     <BatchesStoreClient
-      batches={batchesData}
-      activeBatchIds={activeBatchIds}
+      passPlans={passPlans}
+      activeUserPasses={activeUserPasses}
       hasAllAccess={hasAllAccess}
+      legacyAllAccessTitle={
+        legacyAllAccessEnrollment?.batches?.title || 'All-Access Pass'
+      }
+      legacyAllAccessExpiresAt={legacyAllAccessEnrollment?.expires_at || null}
       showTrialBanner={showTrialBanner}
       paidPayments={paymentsData}
       initialUpiRequests={upiRequestsData}

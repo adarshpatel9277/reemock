@@ -24,7 +24,7 @@ export default async function AdminPaymentsPage() {
     db
       .from('upi_payment_requests')
       .select(
-        'id, user_id, user_email, user_name, batch_id, plan_name, amount_inr, validity_days, utr_number, status, admin_note, reviewed_by, reviewed_at, created_at'
+        'id, user_id, user_email, user_name, batch_id, pass_key, plan_name, amount_inr, validity_days, utr_number, status, admin_note, reviewed_by, reviewed_at, created_at'
       )
       .order('created_at', { ascending: false })
       .limit(500),

@@ -17,20 +17,24 @@ import {
 const UTR_RE = /^\d{12}$/;
 
 export default function UpiCheckoutModal({
+  plan,
   batch,
   upiId: upiIdProp = '',
   upiPayeeName: upiPayeeNameProp = '',
   onClose,
   onSubmitted,
 }) {
+  const item = plan || batch;
   const upiId = String(upiIdProp || process.env.NEXT_PUBLIC_UPI_ID || '').trim();
   const payeeName =
     String(
       upiPayeeNameProp || process.env.NEXT_PUBLIC_UPI_PAYEE_NAME || 'ReeMock'
     ).trim() || 'ReeMock';
 
-  const amount = Number(batch?.price_inr || 0);
-  const planName = String(batch?.title || 'ReeMock Plan').trim();
+  const isPassPlan = Boolean(item?.pass_key);
+  const amount = Number(item?.price_inr || 0);
+  const planName = String(item?.title || 'ReeMock Pass').trim();
+  const validityDays = Number(item?.validity_days) || (isPassPlan ? 30 : 365);
   const upiUri = upiId
     ? `upi://pay?pa=${encodeURIComponent(upiId)}&pn=${encodeURIComponent(payeeName)}&am=${amount}&cu=INR&tn=${encodeURIComponent('ReeMock ' + planName)}`
     : '';
@@ -101,13 +105,14 @@ export default function UpiCheckoutModal({
 
     setSubmitting(true);
     try {
+      const payload = isPassPlan
+        ? { passKey: item.pass_key, utrNumber: cleanUtr }
+        : { batchId: item.id, utrNumber: cleanUtr };
+
       const res = await fetch('/api/payments/upi-submit', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          batchId: batch.id,
-          utrNumber: cleanUtr,
-        }),
+        body: JSON.stringify(payload),
       });
       const data = await res.json().catch(() => ({}));
       if (!res.ok) {
@@ -124,7 +129,7 @@ export default function UpiCheckoutModal({
     }
   }
 
-  if (!batch) return null;
+  if (!item) return null;
 
   return (
     <div
@@ -155,7 +160,7 @@ export default function UpiCheckoutModal({
             </h2>
             <p className="mt-0.5 text-xs font-medium text-slate-500">
               Exact Amount: <strong className="text-[#0E1324]">₹{amount}</strong> • Valid for{' '}
-              {Number(batch.validity_days) || 365} Days
+              {validityDays} Days
             </p>
           </div>
           <button

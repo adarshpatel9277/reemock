@@ -1,24 +1,24 @@
 'use client';
 
-import { useState } from 'react';
+import { useMemo, useState } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import {
-  Check,
   CheckCircle2,
   Clock,
   Crown,
   FileText,
+  GraduationCap,
+  Layers,
   QrCode,
   ShieldCheck,
   Sparkles,
-  Zap,
 } from 'lucide-react';
 import FreeTrialBanner from '@/components/FreeTrialBanner';
 import UpiCheckoutModal from '@/components/UpiCheckoutModal';
 import EmptyStateGraphic from '@/components/graphics/EmptyStateGraphic';
 import { useSiteSettings } from '@/components/SiteSettingsContext';
-import { getBatchDiscountPercent, getBatchFeaturesList } from '@/lib/pricing';
+import { formatPassExpiry, UNIVERSITY_ALL_PASS_KEY } from '@/lib/pass-access';
 
 const UPI_STATUS_META = {
   pending: {
@@ -29,7 +29,7 @@ const UPI_STATUS_META = {
   approved: {
     label: 'Approved',
     className: 'border-emerald-200 bg-emerald-50 text-emerald-700',
-    note: 'Active pass unlocked',
+    note: 'Pass unlocked and active',
   },
   rejected: {
     label: 'Rejected',
@@ -39,9 +39,11 @@ const UPI_STATUS_META = {
 };
 
 export default function BatchesStoreClient({
-  batches,
-  activeBatchIds,
-  hasAllAccess,
+  passPlans = [],
+  activeUserPasses = [],
+  hasAllAccess = false,
+  legacyAllAccessTitle = 'All-Access Pass',
+  legacyAllAccessExpiresAt = null,
   showTrialBanner = false,
   paidPayments = [],
   initialUpiRequests = [],
@@ -53,21 +55,46 @@ export default function BatchesStoreClient({
   const settings = useSiteSettings();
   const siteName = settings.site_name || 'ReeMock';
 
-  const [selectedBatch, setSelectedBatch] = useState(null);
+  const [selectedPlan, setSelectedPlan] = useState(null);
   const [upiRequests, setUpiRequests] = useState(initialUpiRequests);
 
-  const activeSet = new Set(activeBatchIds);
-  const passes = batches.filter((b) => b.plan_type === 'all_access_pass');
-  const individualBatches = batches.filter(
-    (b) => b.plan_type !== 'all_access_pass'
+  const activePassMap = useMemo(() => {
+    const map = new Map();
+    for (const row of activeUserPasses || []) {
+      if (row?.pass_key) map.set(row.pass_key, row);
+    }
+    return map;
+  }, [activeUserPasses]);
+
+  const hasUniAll = activePassMap.has(UNIVERSITY_ALL_PASS_KEY) || hasAllAccess;
+  const uniAllExpiry =
+    activePassMap.get(UNIVERSITY_ALL_PASS_KEY)?.expires_at ||
+    legacyAllAccessExpiresAt;
+
+  const competitivePlans = useMemo(
+    () => passPlans.filter((p) => p.pass_group === 'competitive'),
+    [passPlans]
+  );
+  const uniAllPlan = useMemo(
+    () =>
+      passPlans.find(
+        (p) =>
+          p.pass_group === 'university_all' ||
+          p.pass_key === UNIVERSITY_ALL_PASS_KEY
+      ) || null,
+    [passPlans]
+  );
+  const uniCoursePlans = useMemo(
+    () => passPlans.filter((p) => p.pass_group === 'university_course'),
+    [passPlans]
   );
 
-  function handleOpenCheckout(batch) {
+  function handleOpenCheckout(plan) {
     if (!user) {
       router.push('/login?next=/batches');
       return;
     }
-    setSelectedBatch(batch);
+    setSelectedPlan(plan);
   }
 
   function handleUpiSubmitted(createdReq) {
@@ -80,107 +107,10 @@ export default function BatchesStoreClient({
     router.refresh();
   }
 
-  function renderPlanPrice(item) {
-    const finalPrice = Number(item.price_inr || 0);
-    const mrpInr = Number(item.original_price_inr ?? item.mrp_inr ?? 0);
-    const strikePrice = mrpInr > finalPrice ? mrpInr : 0;
-    const discountPercent = getBatchDiscountPercent(finalPrice, strikePrice);
-
+  function getPendingRequest(passKey) {
     return (
-      <div className="mt-4">
-        <div className="flex flex-wrap items-baseline gap-2.5">
-          <span className="text-3xl font-extrabold tracking-tight text-[#0E1324]">
-            ₹{finalPrice}
-          </span>
-          {strikePrice > finalPrice && (
-            <span className="text-sm font-semibold text-slate-400 line-through">
-              ₹{strikePrice}
-            </span>
-          )}
-          {discountPercent > 0 && (
-            <span className="rounded-full bg-emerald-50 px-2.5 py-0.5 text-xs font-extrabold text-emerald-700">
-              {discountPercent}% OFF
-            </span>
-          )}
-        </div>
-
-        <div className="mt-2.5 inline-flex items-center gap-1.5 rounded-lg bg-[#F8FAFC] px-2.5 py-1 text-xs font-semibold text-slate-600">
-          <Clock className="h-3.5 w-3.5 text-[#FF6B00]" />
-          <span>Valid for {item.validity_days} Days</span>
-        </div>
-      </div>
-    );
-  }
-
-  function renderPlanFeatures(item) {
-    const features = getBatchFeaturesList(item);
-    return (
-      <ul className="mt-5 space-y-2.5 border-t border-slate-100 pt-4">
-        {features.map((feat, idx) => (
-          <li
-            key={`${idx}-${feat}`}
-            className="flex items-start gap-2.5 text-xs font-medium leading-relaxed text-slate-700"
-          >
-            <span className="mt-0.5 flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-emerald-50 text-emerald-600">
-              <Check className="h-3 w-3" />
-            </span>
-            <span>{feat}</span>
-          </li>
-        ))}
-      </ul>
-    );
-  }
-
-  function renderPlanAction(item, isActive, isPass) {
-    if (isActive) {
-      return (
-        <div className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-2.5 text-sm font-bold text-emerald-700">
-          <CheckCircle2 className="h-4 w-4" />
-          <span>Enrolled ✓</span>
-        </div>
-      );
-    }
-
-    const pendingForBatch = upiRequests.find(
-      (r) => r.batch_id === item.id && r.status === 'pending'
-    );
-
-    if (pendingForBatch) {
-      return (
-        <button
-          type="button"
-          onClick={() => handleOpenCheckout(item)}
-          className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-xl border border-amber-200 bg-amber-50 px-4 py-2.5 text-sm font-bold text-amber-800 transition hover:bg-amber-100"
-        >
-          <Clock className="h-4 w-4" />
-          <span>Pending Verification</span>
-        </button>
-      );
-    }
-
-    return (
-      <button
-        type="button"
-        onClick={() => handleOpenCheckout(item)}
-        style={{
-          backgroundColor:
-            isPass || item.is_popular
-              ? 'var(--brand-accent, #FF6B00)'
-              : 'var(--brand-primary, #0E1324)',
-        }}
-        className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-xl px-4 py-3 text-sm font-bold text-white shadow-sm transition hover:opacity-95"
-      >
-        {isPass || item.is_popular ? (
-          <Zap className="h-4 w-4" />
-        ) : (
-          <QrCode className="h-4 w-4" />
-        )}
-        <span>
-          {isPass
-            ? `Buy Pass — ₹${item.price_inr}`
-            : `Enroll Now — ₹${item.price_inr}`}
-        </span>
-      </button>
+      upiRequests.find((r) => r.pass_key === passKey && r.status === 'pending') ||
+      null
     );
   }
 
@@ -188,143 +118,321 @@ export default function BatchesStoreClient({
     <div className="space-y-8">
       {showTrialBanner && <FreeTrialBanner userLoggedIn={Boolean(user)} />}
 
-      <div className="rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-xs">
-        <div className="flex flex-wrap items-center justify-between gap-4">
-          <div>
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-orange-50 px-3 py-1 text-xs font-semibold text-[#FF6B00]">
-              <ShieldCheck className="h-3.5 w-3.5" />
-              0% Fee • Direct UPI QR &amp; UTR
-            </span>
-            <h1 className="mt-3 text-2xl font-extrabold text-[#0E1324] sm:text-3xl">
-              Paid Batches &amp; All-Access Pass
-            </h1>
-            <p className="mt-1 text-sm text-slate-600">
-              Pick a single exam batch or unlock every exam test series and PYQ
-              paper with an All-Access Pass. Pay directly via PhonePe, GPay, or Paytm.
-            </p>
+      {/* Legacy Active All-Access Pass Banner */}
+      {hasAllAccess && (
+        <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-emerald-200 bg-emerald-50 px-5 py-4">
+          <div className="flex items-center gap-3">
+            <CheckCircle2 className="h-5 w-5 shrink-0 text-emerald-600" />
+            <div>
+              <p className="text-sm font-extrabold text-emerald-900">
+                {legacyAllAccessTitle} Active
+              </p>
+              <p className="text-xs text-emerald-700">
+                All competitive exam categories and university courses are unlocked
+                {legacyAllAccessExpiresAt
+                  ? ` until ${formatPassExpiry(legacyAllAccessExpiresAt)}`
+                  : ''}
+                .
+              </p>
+            </div>
           </div>
-          {hasAllAccess && (
-            <span className="inline-flex items-center gap-2 rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-2 text-sm font-semibold text-emerald-700">
-              <CheckCircle2 className="h-4 w-4" />
-              All-Access Pass Active
-            </span>
-          )}
+          <span className="rounded-full border border-emerald-200 bg-white px-3 py-1 text-[11px] font-bold text-emerald-700">
+            Active
+          </span>
         </div>
-      </div>
-
-      {/* All-Access Passes */}
-      {passes.length > 0 && (
-        <section className="space-y-4">
-          <div className="flex items-center gap-2">
-            <Crown className="h-5 w-5 text-[#FF6B00]" />
-            <h2 className="text-xl font-extrabold text-[#0E1324]">
-              All-Access Pass Plans
-            </h2>
-          </div>
-
-          <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-            {passes.map((plan) => {
-              const isActive = activeSet.has(plan.id) || hasAllAccess;
-              const highlightPopular = Boolean(plan.is_popular);
-              return (
-                <div
-                  key={plan.id}
-                  className={`relative flex h-full flex-col justify-between rounded-2xl bg-white p-6 shadow-sm ${
-                    highlightPopular
-                      ? 'border-2 border-[#FF6B00] shadow-md'
-                      : 'border-2 border-[#FF6B00]/60 shadow-sm'
-                  }`}
-                >
-                  <div className="absolute -top-3 right-5 inline-flex items-center gap-1 rounded-full bg-[#FF6B00] px-3 py-1 text-[11px] font-extrabold uppercase tracking-wide text-white shadow-xs">
-                    <Sparkles className="h-3 w-3" />
-                    <span>{highlightPopular ? 'Most Popular' : 'Best Value'}</span>
-                  </div>
-
-                  <div>
-                    <span className="inline-flex items-center gap-1.5 rounded-full bg-[#FFF7ED] px-3 py-1 text-xs font-bold text-[#FF6B00]">
-                      <Crown className="h-3.5 w-3.5" />
-                      All-Access Pass
-                    </span>
-                    <h3 className="mt-3 text-xl font-extrabold text-[#0E1324]">
-                      {plan.title}
-                    </h3>
-                    <p className="mt-2 text-sm leading-relaxed text-slate-600">
-                      {plan.description ||
-                        'Unlimited access to all exam mock tests, sectional tests, and PYQ papers.'}
-                    </p>
-                    {renderPlanPrice(plan)}
-                    {renderPlanFeatures(plan)}
-                  </div>
-
-                  {renderPlanAction(plan, isActive, true)}
-                </div>
-              );
-            })}
-          </div>
-        </section>
       )}
 
-      {/* Individual Batches */}
+      {/* Store Header */}
+      <div className="rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-xs">
+        <span className="inline-flex items-center gap-1.5 rounded-full bg-orange-50 px-3 py-1 text-xs font-semibold text-[#FF6B00]">
+          <ShieldCheck className="h-3.5 w-3.5" />
+          0% Fee • Direct UPI QR &amp; UTR
+        </span>
+        <h1 className="mt-3 text-2xl font-extrabold text-[#0E1324] sm:text-3xl">
+          ReeMock Micro-Passes
+        </h1>
+        <p className="mt-1 text-sm text-slate-600">
+          Pick only the exam category or university course you need for 30 days — or unlock all 5 NEP-2020 courses at once. Pay directly via PhonePe, GPay, or Paytm.
+        </p>
+      </div>
+
+      {/* SECTION 1: Competitive Exam Category Passes (₹9 each) */}
       <section className="space-y-4">
-        <h2 className="text-xl font-extrabold text-[#0E1324]">
-          Individual Exam Batches
-        </h2>
-        {individualBatches.length > 0 ? (
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {individualBatches.map((batch) => {
-              const isActive = activeSet.has(batch.id) || hasAllAccess;
-              const isPopular = Boolean(batch.is_popular);
+        <div className="flex flex-wrap items-end justify-between gap-2">
+          <div className="flex items-center gap-2">
+            <Layers className="h-5 w-5 text-[#FF6B00]" />
+            <h2 className="text-xl font-extrabold text-[#0E1324]">
+              Competitive Exam Category Passes
+            </h2>
+          </div>
+          <span className="text-xs font-semibold text-slate-500">
+            ₹9 each • 30 days validity
+          </span>
+        </div>
+
+        {competitivePlans.length > 0 ? (
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {competitivePlans.map((plan) => {
+              const ownedPass = activePassMap.get(plan.pass_key) || null;
+              const isActive = Boolean(ownedPass) || hasAllAccess;
+              const expiryLabel = formatPassExpiry(
+                ownedPass?.expires_at || legacyAllAccessExpiresAt
+              );
+              const pendingReq = !isActive ? getPendingRequest(plan.pass_key) : null;
+
               return (
                 <div
-                  key={batch.id}
-                  className={`relative flex h-full flex-col justify-between rounded-2xl bg-white p-6 shadow-sm transition-shadow hover:shadow-md ${
-                    isPopular
-                      ? 'border-2 border-[#FF6B00]'
-                      : 'border border-[#E2E8F0]'
+                  key={plan.pass_key}
+                  className={`flex h-full flex-col justify-between rounded-2xl border bg-white p-5 shadow-xs transition ${
+                    isActive
+                      ? 'border-emerald-200'
+                      : 'border-[#E2E8F0] hover:border-[#FF6B00]/60 hover:shadow-sm'
                   }`}
                 >
-                  {isPopular && (
-                    <div className="absolute -top-3 right-5 inline-flex items-center gap-1 rounded-full bg-[#FF6B00] px-3 py-1 text-[11px] font-extrabold uppercase tracking-wide text-white shadow-xs">
-                      <Sparkles className="h-3 w-3" />
-                      Most Popular
-                    </div>
-                  )}
-
                   <div>
-                    <span className="inline-flex rounded-full bg-[#F3F8FF] px-3 py-1 text-xs font-bold text-[#0E1324]">
-                      {batch.exams?.name || 'Exam Batch'}
-                    </span>
-                    <h3 className="mt-3 text-lg font-extrabold text-[#0E1324]">
-                      {batch.title}
+                    <h3 className="text-base font-extrabold text-[#0E1324]">
+                      {plan.title}
                     </h3>
                     <p className="mt-1.5 text-xs leading-relaxed text-slate-600">
-                      {batch.description ||
-                        'Targeted mock test series & bilingual PYQ material.'}
+                      {plan.description}
                     </p>
-                    {renderPlanPrice(batch)}
-                    {renderPlanFeatures(batch)}
+                    <div className="mt-4 flex items-baseline gap-1.5">
+                      <span className="text-2xl font-extrabold text-[#0E1324]">
+                        ₹{Number(plan.price_inr || 9)}
+                      </span>
+                      <span className="text-xs font-semibold text-slate-500">
+                        / {Number(plan.validity_days) || 30} days
+                      </span>
+                    </div>
                   </div>
 
-                  {renderPlanAction(batch, isActive, false)}
+                  <div className="mt-5">
+                    {isActive ? (
+                      <div className="flex flex-col gap-1 rounded-xl border border-emerald-200 bg-emerald-50 px-3 py-2 text-center">
+                        <span className="inline-flex items-center justify-center gap-1.5 text-xs font-bold text-emerald-700">
+                          <CheckCircle2 className="h-3.5 w-3.5" />
+                          Active
+                        </span>
+                        {expiryLabel && (
+                          <span className="text-[11px] font-medium text-emerald-700">
+                            Valid till {expiryLabel}
+                          </span>
+                        )}
+                      </div>
+                    ) : pendingReq ? (
+                      <button
+                        type="button"
+                        onClick={() => handleOpenCheckout(plan)}
+                        className="inline-flex w-full items-center justify-center gap-1.5 rounded-xl border border-amber-200 bg-amber-50 px-3 py-2.5 text-xs font-bold text-amber-800 transition hover:bg-amber-100"
+                      >
+                        <Clock className="h-3.5 w-3.5" />
+                        <span>Pending Verification</span>
+                      </button>
+                    ) : (
+                      <button
+                        type="button"
+                        onClick={() => handleOpenCheckout(plan)}
+                        className="inline-flex w-full items-center justify-center gap-1.5 rounded-xl bg-[#FF6B00] px-3 py-2.5 text-xs font-bold text-white transition hover:bg-[#E65C00]"
+                      >
+                        <QrCode className="h-3.5 w-3.5" />
+                        <span>Buy Pass — ₹{Number(plan.price_inr || 9)}</span>
+                      </button>
+                    )}
+                  </div>
                 </div>
               );
             })}
           </div>
         ) : (
-          <div className="rounded-2xl border border-[#E2E8F0] bg-white p-8 text-center shadow-sm">
-            <EmptyStateGraphic className="mx-auto h-32 w-44" />
-            <p className="mt-2 text-sm font-bold text-[#0E1324]">
-              No Individual Exam Batches Yet
+          <div className="rounded-2xl border border-dashed border-[#E2E8F0] bg-white p-8 text-center">
+            <EmptyStateGraphic className="mx-auto h-28 w-36" />
+            <p className="mt-2 text-sm font-semibold text-[#0E1324]">
+              No category passes are active right now.
             </p>
-            <p className="mt-1 text-xs text-slate-500">
-              Start practicing free full-length mock tests while new exam batches are published.
-            </p>
-            <Link
-              href="/mocks"
-              className="mt-4 inline-flex items-center rounded-xl bg-[#FF6B00] px-4 py-2 text-xs font-bold text-white hover:bg-[#EA580C]"
-            >
-              Explore Free Mock Tests
-            </Link>
+          </div>
+        )}
+      </section>
+
+      {/* SECTION 2: University (NEP-2020) Passes */}
+      <section className="space-y-4">
+        <div className="flex flex-wrap items-end justify-between gap-2">
+          <div className="flex items-center gap-2">
+            <GraduationCap className="h-5 w-5 text-[#FF6B00]" />
+            <h2 className="text-xl font-extrabold text-[#0E1324]">
+              University (NEP-2020) Passes
+            </h2>
+          </div>
+          <span className="text-xs font-semibold text-slate-500">
+            All 6 semesters • Odd Theory + Even MCQ
+          </span>
+        </div>
+
+        {/* Highlighted Complete University Pass Banner (₹29) */}
+        {uniAllPlan && (() => {
+          const ownedUniAll = activePassMap.get(uniAllPlan.pass_key) || null;
+          const isActive = Boolean(ownedUniAll) || hasAllAccess;
+          const expiryLabel = formatPassExpiry(
+            ownedUniAll?.expires_at || legacyAllAccessExpiresAt
+          );
+          const pendingReq = !isActive
+            ? getPendingRequest(uniAllPlan.pass_key)
+            : null;
+
+          return (
+            <div className="relative flex flex-col gap-5 rounded-2xl border-2 border-[#FF6B00] bg-white p-6 shadow-sm sm:flex-row sm:items-center sm:justify-between">
+              <span className="absolute -top-3 left-5 inline-flex items-center gap-1 rounded-full bg-[#FF6B00] px-3 py-1 text-[11px] font-extrabold uppercase tracking-wide text-white shadow-xs">
+                <Sparkles className="h-3 w-3" />
+                Best Value — Save ₹16
+              </span>
+
+              <div className="min-w-0 flex-1 pt-1 sm:pt-0">
+                <div className="flex items-center gap-2">
+                  <Crown className="h-5 w-5 text-[#FF6B00]" />
+                  <h3 className="text-lg font-extrabold text-[#0E1324] sm:text-xl">
+                    Complete University Pass (All 5 Courses)
+                  </h3>
+                </div>
+                <p className="mt-1.5 text-sm text-slate-600">
+                  {uniAllPlan.description ||
+                    'Unlocks B.A., B.Sc., B.C.A., B.Com., and B.B.A. across all 6 semesters.'}
+                </p>
+              </div>
+
+              <div className="flex shrink-0 flex-col items-start gap-3 sm:items-end">
+                <div className="flex items-baseline gap-2">
+                  <span className="text-3xl font-extrabold text-[#0E1324]">
+                    ₹{Number(uniAllPlan.price_inr || 29)}
+                  </span>
+                  <span className="text-xs font-semibold text-slate-500 line-through">
+                    ₹45
+                  </span>
+                  <span className="text-xs font-semibold text-slate-500">
+                    / {Number(uniAllPlan.validity_days) || 30} days
+                  </span>
+                </div>
+
+                {isActive ? (
+                  <div className="inline-flex items-center gap-2 rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-2 text-xs font-bold text-emerald-700">
+                    <CheckCircle2 className="h-4 w-4" />
+                    <span>
+                      Active{expiryLabel ? ` • Valid till ${expiryLabel}` : ''}
+                    </span>
+                  </div>
+                ) : pendingReq ? (
+                  <button
+                    type="button"
+                    onClick={() => handleOpenCheckout(uniAllPlan)}
+                    className="inline-flex items-center justify-center gap-1.5 rounded-xl border border-amber-200 bg-amber-50 px-5 py-2.5 text-sm font-bold text-amber-800 transition hover:bg-amber-100"
+                  >
+                    <Clock className="h-4 w-4" />
+                    <span>Pending Verification</span>
+                  </button>
+                ) : (
+                  <button
+                    type="button"
+                    onClick={() => handleOpenCheckout(uniAllPlan)}
+                    className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#FF6B00] px-5 py-2.5 text-sm font-bold text-white shadow-xs transition hover:bg-[#E65C00]"
+                  >
+                    <QrCode className="h-4 w-4" />
+                    <span>Buy Pass — ₹{Number(uniAllPlan.price_inr || 29)}</span>
+                  </button>
+                )}
+              </div>
+            </div>
+          );
+        })()}
+
+        {/* 5 University Course Passes (₹9 each) */}
+        {uniCoursePlans.length > 0 && (
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-5">
+            {uniCoursePlans.map((plan) => {
+              const ownedPass = activePassMap.get(plan.pass_key) || null;
+              const unlockedViaAll = hasUniAll;
+              const isActive = Boolean(ownedPass) && !unlockedViaAll;
+              const expiryLabel = formatPassExpiry(ownedPass?.expires_at);
+              const pendingReq =
+                !unlockedViaAll && !isActive
+                  ? getPendingRequest(plan.pass_key)
+                  : null;
+              const shortTitle = String(plan.title || '').replace(
+                /\s*Course Pass.*$/i,
+                ''
+              );
+
+              return (
+                <div
+                  key={plan.pass_key}
+                  className={`flex h-full flex-col justify-between rounded-2xl border bg-white p-5 shadow-xs transition ${
+                    unlockedViaAll || isActive
+                      ? 'border-emerald-200'
+                      : 'border-[#E2E8F0] hover:border-[#FF6B00]/60 hover:shadow-sm'
+                  }`}
+                >
+                  <div>
+                    <h3 className="text-base font-extrabold text-[#0E1324]">
+                      {shortTitle || plan.title}
+                    </h3>
+                    <p className="mt-1 text-xs leading-relaxed text-slate-600">
+                      {plan.description}
+                    </p>
+                    <div className="mt-4 flex items-baseline gap-1.5">
+                      <span className="text-2xl font-extrabold text-[#0E1324]">
+                        ₹{Number(plan.price_inr || 9)}
+                      </span>
+                      <span className="text-xs font-semibold text-slate-500">
+                        / {Number(plan.validity_days) || 30} days
+                      </span>
+                    </div>
+                  </div>
+
+                  <div className="mt-5">
+                    {unlockedViaAll ? (
+                      <div className="flex flex-col gap-0.5 rounded-xl border border-emerald-200 bg-emerald-50 px-3 py-2 text-center">
+                        <span className="inline-flex items-center justify-center gap-1 text-[11px] font-bold text-emerald-700">
+                          <CheckCircle2 className="h-3.5 w-3.5 shrink-0" />
+                          Unlocked via Complete Pass
+                        </span>
+                        {uniAllExpiry && (
+                          <span className="text-[10px] font-medium text-emerald-700">
+                            Valid till {formatPassExpiry(uniAllExpiry)}
+                          </span>
+                        )}
+                      </div>
+                    ) : isActive ? (
+                      <div className="flex flex-col gap-1 rounded-xl border border-emerald-200 bg-emerald-50 px-3 py-2 text-center">
+                        <span className="inline-flex items-center justify-center gap-1.5 text-xs font-bold text-emerald-700">
+                          <CheckCircle2 className="h-3.5 w-3.5" />
+                          Active
+                        </span>
+                        {expiryLabel && (
+                          <span className="text-[11px] font-medium text-emerald-700">
+                            Valid till {expiryLabel}
+                          </span>
+                        )}
+                      </div>
+                    ) : pendingReq ? (
+                      <button
+                        type="button"
+                        onClick={() => handleOpenCheckout(plan)}
+                        className="inline-flex w-full items-center justify-center gap-1.5 rounded-xl border border-amber-200 bg-amber-50 px-3 py-2.5 text-xs font-bold text-amber-800 transition hover:bg-amber-100"
+                      >
+                        <Clock className="h-3.5 w-3.5" />
+                        <span>Pending Verification</span>
+                      </button>
+                    ) : (
+                      <button
+                        type="button"
+                        onClick={() => handleOpenCheckout(plan)}
+                        className="inline-flex w-full items-center justify-center gap-1.5 rounded-xl bg-[#FF6B00] px-3 py-2.5 text-xs font-bold text-white transition hover:bg-[#E65C00]"
+                      >
+                        <QrCode className="h-3.5 w-3.5" />
+                        <span>Buy Pass — ₹{Number(plan.price_inr || 9)}</span>
+                      </button>
+                    )}
+                  </div>
+                </div>
+              );
+            })}
           </div>
         )}
       </section>
@@ -342,6 +450,9 @@ export default function BatchesStoreClient({
           <div className="divide-y divide-[#E2E8F0] overflow-hidden rounded-2xl border border-[#E2E8F0] bg-white shadow-xs">
             {upiRequests.map((req) => {
               const meta = UPI_STATUS_META[req.status] || UPI_STATUS_META.pending;
+              const retryPlan = req.pass_key
+                ? passPlans.find((p) => p.pass_key === req.pass_key)
+                : null;
               return (
                 <div
                   key={req.id}
@@ -350,7 +461,7 @@ export default function BatchesStoreClient({
                   <div className="min-w-0">
                     <div className="flex flex-wrap items-center gap-2">
                       <p className="font-bold text-[#0E1324]">
-                        {req.plan_name || `${siteName} Batch`}
+                        {req.plan_name || `${siteName} Pass`}
                       </p>
                       <span
                         className={`inline-flex items-center rounded-full border px-2.5 py-0.5 text-[11px] font-bold ${meta.className}`}
@@ -379,13 +490,10 @@ export default function BatchesStoreClient({
                     </p>
                   </div>
 
-                  {req.status === 'rejected' && req.batch_id && (
+                  {req.status === 'rejected' && retryPlan && (
                     <button
                       type="button"
-                      onClick={() => {
-                        const retryBatch = batches.find((b) => b.id === req.batch_id);
-                        if (retryBatch) handleOpenCheckout(retryBatch);
-                      }}
+                      onClick={() => handleOpenCheckout(retryPlan)}
                       className="shrink-0 self-start rounded-xl border border-[#FF6B00]/40 bg-white px-3.5 py-1.5 text-xs font-bold text-[#FF6B00] transition hover:bg-[#FFF5ED] sm:self-center"
                     >
                       Retry Payment
@@ -398,7 +506,7 @@ export default function BatchesStoreClient({
         </section>
       )}
 
-      {/* Legacy Razorpay Receipts (if any exist) */}
+      {/* Legacy Receipts (if any exist) */}
       {paidPayments.length > 0 && (
         <section className="space-y-4 border-t border-slate-200 pt-8">
           <div className="flex items-center gap-2">
@@ -441,12 +549,12 @@ export default function BatchesStoreClient({
         </section>
       )}
 
-      {selectedBatch && (
+      {selectedPlan && (
         <UpiCheckoutModal
-          batch={selectedBatch}
+          plan={selectedPlan}
           upiId={upiId}
           upiPayeeName={upiPayeeName}
-          onClose={() => setSelectedBatch(null)}
+          onClose={() => setSelectedPlan(null)}
           onSubmitted={handleUpiSubmitted}
         />
       )}

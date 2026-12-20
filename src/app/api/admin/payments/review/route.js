@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import { requireAdminApi } from '@/lib/adminAuth';
 import {
+  computeExtendedExpiry,
   ensureAllAccessBatch,
   extendUserEnrollmentByHours,
 } from '@/lib/enrollments';
@@ -71,7 +72,7 @@ export async function POST(request) {
     .eq('id', reqRow.id)
     .eq('status', 'pending')
     .select(
-      'id, user_id, user_email, user_name, batch_id, plan_name, amount_inr, validity_days, utr_number, status, admin_note, reviewed_by, reviewed_at, created_at'
+      'id, user_id, user_email, user_name, batch_id, pass_key, plan_name, amount_inr, validity_days, utr_number, status, admin_note, reviewed_by, reviewed_at, created_at'
     )
     .maybeSingle();
 
@@ -91,20 +92,49 @@ export async function POST(request) {
   let expiresAt = null;
   if (action === 'approve') {
     try {
-      let targetBatchId = reqRow.batch_id;
-      if (!targetBatchId) {
-        const passBatch = await ensureAllAccessBatch(db);
-        targetBatchId = passBatch.id;
+      if (reqRow.pass_key) {
+        const validityDays = Math.max(1, Number(reqRow.validity_days) || 30);
+        const { data: existingPass } = await db
+          .from('user_passes')
+          .select('expires_at')
+          .eq('user_id', reqRow.user_id)
+          .eq('pass_key', reqRow.pass_key)
+          .maybeSingle();
+
+        expiresAt = computeExtendedExpiry(
+          existingPass?.expires_at,
+          validityDays * 24
+        );
+
+        const { error: upsertErr } = await db.from('user_passes').upsert(
+          {
+            user_id: reqRow.user_id,
+            pass_key: reqRow.pass_key,
+            starts_at: nowIso,
+            expires_at: expiresAt,
+            source: 'upi_manual',
+          },
+          { onConflict: 'user_id,pass_key' }
+        );
+        if (upsertErr) {
+          throw new Error(upsertErr.message);
+        }
+      } else {
+        let targetBatchId = reqRow.batch_id;
+        if (!targetBatchId) {
+          const passBatch = await ensureAllAccessBatch(db);
+          targetBatchId = passBatch.id;
+        }
+        const validityDays = Math.max(1, Number(reqRow.validity_days) || 365);
+        expiresAt = await extendUserEnrollmentByHours(
+          db,
+          reqRow.user_id,
+          targetBatchId,
+          validityDays * 24
+        );
       }
-      const validityDays = Math.max(1, Number(reqRow.validity_days) || 365);
-      expiresAt = await extendUserEnrollmentByHours(
-        db,
-        reqRow.user_id,
-        targetBatchId,
-        validityDays * 24
-      );
-    } catch (enrollErr) {
-      // Revert approval so the admin never leaves an approved request without access unlocked.
+    } catch (unlockErr) {
+      // Revert approval so an approved request is never left without unlocked access.
       await db
         .from('upi_payment_requests')
         .update({
@@ -118,8 +148,8 @@ export async function POST(request) {
       return NextResponse.json(
         {
           error:
-            enrollErr?.message ||
-            'Failed to unlock student enrollment. Request reverted to pending.',
+            unlockErr?.message ||
+            'Failed to unlock student pass. Request reverted to pending.',
         },
         { status: 500 }
       );
