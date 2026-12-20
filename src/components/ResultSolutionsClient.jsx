@@ -25,6 +25,7 @@ import {
 import { createClient } from '@/lib/supabase/client';
 import { computeCutoffReadiness } from '@/lib/analytics';
 import VideoSolutionToggle from '@/components/VideoSolutionToggle';
+import ReportIssueModal from '@/components/ReportIssueModal';
 import { exitFullscreenSafely } from '@/lib/fullscreen';
 
 function formatDuration(sec) {
@@ -34,13 +35,6 @@ function formatDuration(sec) {
   return `${mins}m ${rem}s`;
 }
 
-const REPORT_PRESETS = [
-  'Wrong Answer Key',
-  'Hindi Translation Error',
-  'Typo / Unclear Question',
-  'Custom Note',
-];
-
 export default function ResultSolutionsClient({
   test,
   attempt,
@@ -48,6 +42,7 @@ export default function ResultSolutionsClient({
   answerMap,
   userId,
   initialBookmarkedIds,
+  initialReportedIds = [],
   topperStats = null,
   studentName = 'Aspirant',
   rankInfo = { rank: 1, totalParticipants: 1, percentile: 100 },
@@ -57,12 +52,11 @@ export default function ResultSolutionsClient({
   const [bookmarkedSet, setBookmarkedSet] = useState(
     () => new Set(initialBookmarkedIds)
   );
-  const [reportingQuestionId, setReportingQuestionId] = useState(null);
-  const [reportPreset, setReportPreset] = useState(REPORT_PRESETS[0]);
-  const [reportNote, setReportNote] = useState('');
-  const [reportBusy, setReportBusy] = useState(false);
-  const [reportedIds, setReportedIds] = useState(() => new Set());
-  const [reportError, setReportError] = useState('');
+  const [reportTarget, setReportTarget] = useState(null);
+  const [reportedIds, setReportedIds] = useState(
+    () => new Set(initialReportedIds)
+  );
+  const [reportToast, setReportToast] = useState('');
   const [challengeCopied, setChallengeCopied] = useState(false);
 
   useEffect(() => {
@@ -115,56 +109,21 @@ export default function ResultSolutionsClient({
     }
   }
 
-  function openReportForm(questionId) {
-    setReportError('');
-    if (reportingQuestionId === questionId) {
-      setReportingQuestionId(null);
-      return;
-    }
-    setReportingQuestionId(questionId);
-    setReportPreset(REPORT_PRESETS[0]);
-    setReportNote('');
+  function openReportModal(e, question, questionNumber) {
+    e.preventDefault();
+    e.stopPropagation();
+    if (reportedIds.has(question.id)) return;
+    setReportTarget({
+      questionId: question.id,
+      questionNumber,
+      sectionName: question.section_name || '',
+    });
   }
 
-  async function submitQuestionReport(e, questionId) {
-    e.preventDefault();
-    setReportError('');
-
-    const trimmedNote = reportNote.trim();
-    const finalReason =
-      reportPreset === 'Custom Note'
-        ? trimmedNote
-        : trimmedNote
-          ? `${reportPreset}: ${trimmedNote}`
-          : reportPreset;
-
-    if (!finalReason) {
-      setReportError('Please enter a brief description of the issue.');
-      return;
-    }
-
-    setReportBusy(true);
-    try {
-      const supabase = createClient();
-      const { error } = await supabase.from('question_reports').insert({
-        user_id: userId,
-        question_id: questionId,
-        test_id: test.id,
-        reason: finalReason,
-        status: 'open',
-      });
-
-      if (error) {
-        setReportError(error.message);
-        return;
-      }
-
-      setReportedIds((prev) => new Set(prev).add(questionId));
-      setReportingQuestionId(null);
-      setReportNote('');
-    } finally {
-      setReportBusy(false);
-    }
+  function handleReportSubmitted(questionId) {
+    setReportedIds((prev) => new Set(prev).add(questionId));
+    setReportToast('Issue reported. Thanks for helping improve ReeMock.');
+    window.setTimeout(() => setReportToast(''), 4500);
   }
 
   const wrongOrSkippedCount =
@@ -753,12 +712,12 @@ export default function ResultSolutionsClient({
                 <div className="flex items-center gap-2">
                   <button
                     type="button"
-                    onClick={() => openReportForm(q.id)}
+                    onClick={(e) => openReportModal(e, q, idx + 1)}
                     disabled={reportedIds.has(q.id)}
-                    className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1 text-xs font-medium transition ${
+                    className={`inline-flex items-center gap-1.5 rounded-md border px-2.5 py-1 text-xs font-medium transition ${
                       reportedIds.has(q.id)
-                        ? 'border-emerald-200 bg-emerald-50 text-emerald-700'
-                        : 'border-slate-200 bg-white text-slate-600 hover:border-rose-300 hover:text-rose-600'
+                        ? 'cursor-default border-emerald-200 bg-emerald-50 text-emerald-700'
+                        : 'cursor-pointer border-[#E2E8F0] bg-white text-slate-600 hover:border-[#FF6B00] hover:text-[#FF6B00]'
                     }`}
                   >
                     <Flag className="h-3.5 w-3.5" />
@@ -904,67 +863,33 @@ export default function ResultSolutionsClient({
               )}
 
               <VideoSolutionToggle url={q.video_solution_url} />
-
-              {reportingQuestionId === q.id && (
-                <form
-                  onSubmit={(e) => submitQuestionReport(e, q.id)}
-                  className="mt-4 space-y-3 rounded-md border border-rose-200 bg-rose-50/50 p-3.5"
-                >
-                  <p className="text-xs font-semibold text-rose-700">
-                    Report Question Issue
-                  </p>
-                  <div className="flex flex-wrap gap-1.5">
-                    {REPORT_PRESETS.map((preset) => (
-                      <button
-                        key={preset}
-                        type="button"
-                        onClick={() => setReportPreset(preset)}
-                        className={`rounded-lg px-2.5 py-1 text-xs font-medium transition ${
-                          reportPreset === preset
-                            ? 'bg-rose-600 text-white'
-                            : 'border border-slate-200 bg-white text-slate-700 hover:border-slate-300'
-                        }`}
-                      >
-                        {preset}
-                      </button>
-                    ))}
-                  </div>
-                  <input
-                    type="text"
-                    value={reportNote}
-                    onChange={(e) => setReportNote(e.target.value)}
-                    placeholder={
-                      reportPreset === 'Custom Note'
-                        ? 'Describe the issue...'
-                        : 'Optional note (e.g. option B should be 120)...'
-                    }
-                    className="w-full rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs text-[#0E1324] placeholder-slate-400 focus:border-[#FF6B00] focus:outline-none"
-                  />
-                  {reportError && (
-                    <p className="text-xs text-rose-600">{reportError}</p>
-                  )}
-                  <div className="flex items-center justify-end gap-2">
-                    <button
-                      type="button"
-                      onClick={() => setReportingQuestionId(null)}
-                      className="rounded-lg border border-slate-200 bg-white px-3 py-1 text-xs text-slate-700 hover:bg-slate-50"
-                    >
-                      Cancel
-                    </button>
-                    <button
-                      type="submit"
-                      disabled={reportBusy}
-                      className="rounded-lg bg-rose-600 px-3 py-1 text-xs font-semibold text-white hover:bg-rose-700 disabled:opacity-50"
-                    >
-                      {reportBusy ? 'Submitting...' : 'Submit Report'}
-                    </button>
-                  </div>
-                </form>
-              )}
             </div>
           );
         })}
       </div>
+
+      {reportToast && (
+        <div
+          role="status"
+          aria-live="polite"
+          className="no-print fixed bottom-5 right-5 z-50 flex items-center gap-2 rounded-lg border border-emerald-200 bg-emerald-50 px-4 py-3 text-xs font-semibold text-emerald-800 shadow-lg"
+        >
+          <CheckCircle2 className="h-4 w-4 shrink-0 text-emerald-600" />
+          <span>{reportToast}</span>
+        </div>
+      )}
+
+      <ReportIssueModal
+        key={reportTarget?.questionId || 'closed'}
+        isOpen={Boolean(reportTarget)}
+        onClose={() => setReportTarget(null)}
+        questionId={reportTarget?.questionId || null}
+        questionNumber={reportTarget?.questionNumber || null}
+        sectionName={reportTarget?.sectionName || ''}
+        testId={test?.id || null}
+        isLoggedIn={Boolean(userId)}
+        onSubmitted={handleReportSubmitted}
+      />
     </div>
   );
 }

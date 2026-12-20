@@ -30,6 +30,7 @@ export default async function TestResultPage({ params }) {
     attemptRes,
     questionsRes,
     bookmarksRes,
+    reportsRes,
     topperRes,
     testScoresRes,
   ] = await Promise.all([
@@ -49,6 +50,11 @@ export default async function TestResultPage({ params }) {
       .maybeSingle(),
     fetchQuestionsForTest(readDb, testId, '*'),
     supabase.from('bookmarks').select('question_id').eq('user_id', user.id),
+    readDb
+      .from('question_reports')
+      .select('question_id')
+      .eq('user_id', user.id)
+      .eq('test_id', testId),
     supabase.rpc('get_test_topper_stats', { p_test_id: testId }),
     readDb
       .from('test_attempts')
@@ -128,6 +134,9 @@ export default async function TestResultPage({ params }) {
   const initialBookmarkedIds = (bookmarksRes.data ?? []).map(
     (b) => b.question_id
   );
+  const initialReportedIds = (reportsRes?.data ?? [])
+    .map((r) => r.question_id)
+    .filter(Boolean);
 
   return (
     <div className="flex min-h-screen flex-col bg-[#F8FAFC] text-[#0E1324]">
@@ -140,6 +149,7 @@ export default async function TestResultPage({ params }) {
           answerMap={answerMap}
           userId={user.id}
           initialBookmarkedIds={initialBookmarkedIds}
+          initialReportedIds={initialReportedIds}
           topperStats={topperStats}
           studentName={studentName}
           rankInfo={{ rank, totalParticipants, percentile }}
