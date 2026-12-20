@@ -36,7 +36,7 @@ export const DEFAULT_SITE_SETTINGS = {
   social_links: {
     youtube: '',
     telegram: '',
-    github: 'https://github.com/adarshpatel9277/reemock',
+    github: '',
     instagram: '',
   },
 };

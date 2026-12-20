@@ -2,7 +2,7 @@ import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import { createClient } from '@/lib/supabase/server';
 
 const BASE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL || 'https://reemock.vercel.app';
+  process.env.NEXT_PUBLIC_SITE_URL || 'https://www.reemock.site';
 
 export default async function sitemap() {
   const staticRoutes = [
@@ -20,7 +20,7 @@ export default async function sitemap() {
     '/about',
     '/privacy',
     '/terms',
-    '/refund-policy',
+    '/refund',
     '/contact',
   ].map((route) => ({
     url: `${BASE_URL}${route}`,

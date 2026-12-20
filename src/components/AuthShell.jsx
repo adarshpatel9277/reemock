@@ -132,17 +132,6 @@ export default function AuthShell({ children }) {
               >
                 <Send className="h-3.5 w-3.5" />
               </a>
-              <a
-                href={socials.github || 'https://github.com/adarshpatel9277/reemock'}
-                target="_blank"
-                rel="noreferrer"
-                aria-label={`${siteName} GitHub`}
-                className="transition hover:text-[#0E1324]"
-              >
-                <svg className="h-3.5 w-3.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M12 .5A12 12 0 0 0 8.2 23.9c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.8-1.3-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.7-2.8 5.7-5.5 6 .4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z" />
-                </svg>
-              </a>
             </div>
 
             <nav className="flex items-center gap-2.5 text-slate-600">
@@ -154,13 +143,21 @@ export default function AuthShell({ children }) {
                 Privacy
               </Link>
               <span className="text-slate-300">·</span>
+              <Link href="/terms" className="hover:text-[#0E1324]">
+                Terms
+              </Link>
+              <span className="text-slate-300">·</span>
+              <Link href="/refund" className="hover:text-[#0E1324]">
+                Refund
+              </Link>
+              <span className="text-slate-300">·</span>
               <Link href="/contact" className="hover:text-[#0E1324]">
                 Contact
               </Link>
             </nav>
 
             <span className="text-slate-400">
-              © {new Date().getFullYear()} {siteName}. All rights reserved.
+              © 2026 {siteName} (www.reemock.site). All rights reserved.
             </span>
           </div>
         </div>
