@@ -4,6 +4,7 @@ import { Receipt } from 'lucide-react';
 import { createClient, getCachedUserProfile } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import { isAdminOrOwner } from '@/lib/rbac';
+import { getActivePassPlans } from '@/lib/server-access';
 import AdminPaymentsClient from '@/components/AdminPaymentsClient';
 
 export const dynamic = 'force-dynamic';
@@ -20,7 +21,7 @@ export default async function AdminPaymentsPage() {
   const supabase = await createClient();
   const db = hasServiceRoleKey() ? createAdminClient() : supabase;
 
-  const [upiRes, razorpayRes] = await Promise.allSettled([
+  const [upiRes, razorpayRes, passPlans] = await Promise.all([
     db
       .from('upi_payment_requests')
       .select(
@@ -35,16 +36,11 @@ export default async function AdminPaymentsPage() {
       )
       .order('created_at', { ascending: false })
       .limit(50),
+    getActivePassPlans(db),
   ]);
 
-  const upiRequests =
-    upiRes.status === 'fulfilled' && !upiRes.value?.error
-      ? upiRes.value?.data ?? []
-      : [];
-  const legacyPayments =
-    razorpayRes.status === 'fulfilled' && !razorpayRes.value?.error
-      ? razorpayRes.value?.data ?? []
-      : [];
+  const upiRequests = !upiRes?.error ? upiRes?.data ?? [] : [];
+  const legacyPayments = !razorpayRes?.error ? razorpayRes?.data ?? [] : [];
 
   return (
     <div className="space-y-8">
@@ -57,7 +53,7 @@ export default async function AdminPaymentsPage() {
         </p>
       </div>
 
-      <AdminPaymentsClient initialRequests={upiRequests} />
+      <AdminPaymentsClient initialRequests={upiRequests} passPlans={passPlans} />
 
       {legacyPayments.length > 0 && (
         <section className="space-y-3 border-t border-[#E2E8F0] pt-6">

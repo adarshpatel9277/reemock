@@ -7,6 +7,7 @@ import {
   CheckCircle2,
   Clock,
   Copy,
+  Gift,
   IndianRupee,
   Loader2,
   X,
@@ -49,7 +50,10 @@ function formatDateTime(iso) {
   });
 }
 
-export default function AdminPaymentsClient({ initialRequests = [] }) {
+export default function AdminPaymentsClient({
+  initialRequests = [],
+  passPlans = [],
+}) {
   const router = useRouter();
   const [requests, setRequests] = useState(() => sortRequests(initialRequests));
   const [activeFilter, setActiveFilter] = useState('pending');
@@ -59,6 +63,15 @@ export default function AdminPaymentsClient({ initialRequests = [] }) {
 
   const [rejectTarget, setRejectTarget] = useState(null);
   const [rejectReason, setRejectReason] = useState('');
+
+  const [grantOpen, setGrantOpen] = useState(false);
+  const [grantEmail, setGrantEmail] = useState('');
+  const [grantPassKey, setGrantPassKey] = useState(
+    () => passPlans[0]?.pass_key || ''
+  );
+  const [grantDays, setGrantDays] = useState('30');
+  const [grantBusy, setGrantBusy] = useState(false);
+  const [grantError, setGrantError] = useState('');
 
   const summary = useMemo(() => {
     return requests.reduce(
@@ -139,6 +152,51 @@ export default function AdminPaymentsClient({ initialRequests = [] }) {
     }
   }
 
+  async function handleManualGrant(e) {
+    e.preventDefault();
+    setGrantError('');
+    setFeedback({ type: '', text: '' });
+    setGrantBusy(true);
+    try {
+      const res = await fetch('/api/admin/payments/grant', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          email: grantEmail.trim(),
+          passKey: grantPassKey,
+          validityDays: Number(grantDays) || 30,
+        }),
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) {
+        setGrantError(data?.error || 'Could not grant pass.');
+        return;
+      }
+
+      const grant = data?.grant || {};
+      const expiryLabel = grant.expiresAt
+        ? new Date(grant.expiresAt).toLocaleDateString('en-IN', {
+            day: '2-digit',
+            month: 'short',
+            year: 'numeric',
+          })
+        : `${grant.validityDays || 30} days`;
+
+      setGrantOpen(false);
+      setGrantEmail('');
+      setGrantDays('30');
+      setFeedback({
+        type: 'success',
+        text: `Granted ${grant.planTitle || grant.passKey} to ${grant.email} until ${expiryLabel}.`,
+      });
+      router.refresh();
+    } catch {
+      setGrantError('Network error while granting pass.');
+    } finally {
+      setGrantBusy(false);
+    }
+  }
+
   const filterCounts = {
     pending: summary.pendingCount,
     approved: summary.approvedCount,
@@ -152,7 +210,7 @@ export default function AdminPaymentsClient({ initialRequests = [] }) {
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         <div className="rounded-2xl border border-amber-200 bg-amber-50 p-4">
           <div className="flex items-center justify-between text-amber-800">
-            <span className="text-xs font-bold uppercase tracking-wider">Pending Count</span>
+            <span className="text-xs font-bold uppercase tracking-wider">Pending Requests</span>
             <Clock className="h-4 w-4" />
           </div>
           <p className="mt-2 text-2xl font-extrabold text-amber-900">
@@ -162,7 +220,7 @@ export default function AdminPaymentsClient({ initialRequests = [] }) {
 
         <div className="rounded-2xl border border-emerald-200 bg-emerald-50 p-4">
           <div className="flex items-center justify-between text-emerald-700">
-            <span className="text-xs font-bold uppercase tracking-wider">Approved Count</span>
+            <span className="text-xs font-bold uppercase tracking-wider">Approved Passes</span>
             <CheckCircle2 className="h-4 w-4" />
           </div>
           <p className="mt-2 text-2xl font-extrabold text-emerald-800">
@@ -182,7 +240,7 @@ export default function AdminPaymentsClient({ initialRequests = [] }) {
 
         <div className="rounded-2xl border border-rose-200 bg-rose-50 p-4">
           <div className="flex items-center justify-between text-rose-700">
-            <span className="text-xs font-bold uppercase tracking-wider">Rejected Count</span>
+            <span className="text-xs font-bold uppercase tracking-wider">Rejected</span>
             <XCircle className="h-4 w-4" />
           </div>
           <p className="mt-2 text-2xl font-extrabold text-rose-800">
@@ -221,6 +279,22 @@ export default function AdminPaymentsClient({ initialRequests = [] }) {
             );
           })}
         </div>
+
+        <button
+          type="button"
+          onClick={() => {
+            setGrantError('');
+            if (!grantPassKey && passPlans[0]?.pass_key) {
+              setGrantPassKey(passPlans[0].pass_key);
+            }
+            setGrantOpen(true);
+          }}
+          disabled={passPlans.length === 0}
+          className="inline-flex items-center gap-1.5 rounded-xl bg-[#FF6B00] px-4 py-2 text-xs font-bold text-white transition hover:bg-[#E65C00] disabled:cursor-not-allowed disabled:opacity-50"
+        >
+          <Gift className="h-3.5 w-3.5" />
+          <span>Grant Pass Manually</span>
+        </button>
       </div>
 
       {feedback.text && (
@@ -446,6 +520,133 @@ export default function AdminPaymentsClient({ initialRequests = [] }) {
                 <span>Confirm Reject</span>
               </button>
             </div>
+          </div>
+        </div>
+      )}
+
+      {/* Manual Grant Pass Modal */}
+      {grantOpen && (
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center bg-[#0E1324]/45 p-4 backdrop-blur-xs"
+          onClick={() => {
+            if (!grantBusy) setGrantOpen(false);
+          }}
+        >
+          <div
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="grant-pass-title"
+            className="w-full max-w-md rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-2xl"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <div className="flex items-start justify-between gap-2">
+              <div>
+                <h3
+                  id="grant-pass-title"
+                  className="text-lg font-extrabold text-[#0E1324]"
+                >
+                  Grant Pass Manually
+                </h3>
+                <p className="mt-0.5 text-xs text-slate-500">
+                  Unlock or extend a student&apos;s pass directly for support or testing.
+                </p>
+              </div>
+              <button
+                type="button"
+                disabled={grantBusy}
+                onClick={() => setGrantOpen(false)}
+                aria-label="Close manual grant dialog"
+                className="rounded-lg p-1 text-slate-400 hover:bg-[#F8FAFC] hover:text-[#0E1324]"
+              >
+                <X className="h-4 w-4" />
+              </button>
+            </div>
+
+            <form onSubmit={handleManualGrant} className="mt-4 space-y-4">
+              <div>
+                <label
+                  htmlFor="grant-email-input"
+                  className="block text-xs font-bold uppercase tracking-wider text-slate-600"
+                >
+                  Student Email
+                </label>
+                <input
+                  id="grant-email-input"
+                  type="email"
+                  required
+                  value={grantEmail}
+                  onChange={(e) => setGrantEmail(e.target.value)}
+                  placeholder="student@example.com"
+                  className="mt-1.5 w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+                />
+              </div>
+
+              <div>
+                <label
+                  htmlFor="grant-pass-select"
+                  className="block text-xs font-bold uppercase tracking-wider text-slate-600"
+                >
+                  Pass Plan
+                </label>
+                <select
+                  id="grant-pass-select"
+                  required
+                  value={grantPassKey}
+                  onChange={(e) => setGrantPassKey(e.target.value)}
+                  className="mt-1.5 w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+                >
+                  {passPlans.map((p) => (
+                    <option key={p.pass_key} value={p.pass_key}>
+                      {p.title} — ₹{Number(p.price_inr || 0)} ({p.pass_key})
+                    </option>
+                  ))}
+                </select>
+              </div>
+
+              <div>
+                <label
+                  htmlFor="grant-days-input"
+                  className="block text-xs font-bold uppercase tracking-wider text-slate-600"
+                >
+                  Validity (Days)
+                </label>
+                <input
+                  id="grant-days-input"
+                  type="number"
+                  min={1}
+                  max={3650}
+                  required
+                  value={grantDays}
+                  onChange={(e) => setGrantDays(e.target.value)}
+                  className="mt-1.5 w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+                />
+              </div>
+
+              {grantError && (
+                <p className="rounded-xl border border-rose-200 bg-rose-50 px-3 py-2 text-xs font-medium text-rose-700">
+                  {grantError}
+                </p>
+              )}
+
+              <div className="flex items-center justify-end gap-2.5 pt-1">
+                <button
+                  type="button"
+                  disabled={grantBusy}
+                  onClick={() => setGrantOpen(false)}
+                  className="rounded-xl border border-[#E2E8F0] bg-white px-4 py-2 text-xs font-bold text-slate-700 hover:bg-[#F8FAFC]"
+                >
+                  Cancel
+                </button>
+                <button
+                  type="submit"
+                  disabled={grantBusy}
+                  className="inline-flex items-center gap-1.5 rounded-xl bg-[#FF6B00] px-4 py-2 text-xs font-bold text-white transition hover:bg-[#E65C00] disabled:opacity-50"
+                >
+                  {grantBusy && <Loader2 className="h-3.5 w-3.5 animate-spin" />}
+                  <span>Grant Pass</span>
+                </button>
+              </div>
+            </form>
           </div>
         </div>
       )}

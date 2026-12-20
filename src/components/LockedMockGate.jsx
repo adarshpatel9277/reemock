@@ -140,7 +140,24 @@ export default function LockedMockGate({
           </div>
         )}
 
-        <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-[#E2E8F0] pt-4">
+        <p className="mt-5 text-center text-xs text-slate-500">
+          Free forever:{' '}
+          <Link
+            href="/speed-maths"
+            className="font-semibold text-[#0E1324] underline decoration-slate-300 underline-offset-2 hover:text-[#FF6B00] hover:decoration-[#FF6B00]"
+          >
+            Speed Maths
+          </Link>{' '}
+          &amp;{' '}
+          <Link
+            href="/typing-test"
+            className="font-semibold text-[#0E1324] underline decoration-slate-300 underline-offset-2 hover:text-[#FF6B00] hover:decoration-[#FF6B00]"
+          >
+            Typing Test
+          </Link>
+        </p>
+
+        <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-[#E2E8F0] pt-4">
           <Link
             href={backHref}
             className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-600 hover:text-[#0E1324]"
