@@ -42,9 +42,9 @@ export default async function LeaderboardPage() {
 
   return (
     <div className="space-y-8">
-      <div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
+      <div className="flex flex-wrap items-center justify-between gap-4 rounded-lg border border-slate-200 bg-white p-6 shadow-xs">
         <div>
-          <span className="inline-flex items-center gap-1.5 rounded-full bg-orange-50 px-3 py-1 text-xs font-semibold text-[#FF6B00]">
+          <span className="inline-flex items-center gap-1.5 rounded-md bg-orange-50 px-3 py-1 text-xs font-semibold text-[#FF6B00]">
             <Trophy className="h-3.5 w-3.5" />
             100% Real Verified Rankings
           </span>
@@ -60,7 +60,7 @@ export default async function LeaderboardPage() {
         <Link
           href="/mocks"
           style={{ backgroundColor: 'var(--brand-accent, #FF6B00)' }}
-          className="inline-flex items-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold text-white hover:opacity-95"
+          className="inline-flex items-center gap-2 rounded-md px-4 py-2.5 text-sm font-semibold text-white hover:opacity-95"
         >
           <Play className="h-4 w-4" />
           <span>Attempt a Mock</span>
@@ -68,13 +68,13 @@ export default async function LeaderboardPage() {
       </div>
 
       {rpcError && (
-        <div className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-xs font-medium text-rose-700">
+        <div className="rounded-md border border-rose-200 bg-rose-50 px-4 py-3 text-xs font-medium text-rose-700">
           Could not load leaderboard: {rpcError}
         </div>
       )}
 
       {rows.length === 0 ? (
-        <div className="rounded-2xl border border-dashed border-slate-300 bg-white p-12 text-center">
+        <div className="rounded-lg border border-dashed border-slate-300 bg-white p-12 text-center">
           <EmptyStateGraphic />
           <h2 className="mt-4 text-lg font-extrabold text-[#0E1324]">
             Be the first to top the {settings.site_name} All-India Leaderboard!
@@ -85,7 +85,7 @@ export default async function LeaderboardPage() {
           <Link
             href="/mocks"
             style={{ backgroundColor: 'var(--brand-accent, #FF6B00)' }}
-            className="mt-5 inline-flex items-center gap-2 rounded-xl px-5 py-2.5 text-sm font-semibold text-white hover:opacity-95"
+            className="mt-5 inline-flex items-center gap-2 rounded-md px-5 py-2.5 text-sm font-semibold text-white hover:opacity-95"
           >
             <Play className="h-4 w-4" />
             <span>Start Practicing</span>
@@ -111,7 +111,7 @@ export default async function LeaderboardPage() {
               return (
                 <div
                   key={`${entry.rank}-${entry.student_name}`}
-                  className={`rounded-2xl border p-5 shadow-xs ${podiumStyles[idx]}`}
+                  className={`rounded-lg border p-5 shadow-xs ${podiumStyles[idx]}`}
                 >
                   <div className="flex items-center justify-between">
                     <span
@@ -153,7 +153,7 @@ export default async function LeaderboardPage() {
           </section>
 
           {/* Ranked Table */}
-          <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xs">
+          <div className="overflow-hidden rounded-lg border border-slate-200 bg-white shadow-xs">
             <div className="overflow-x-auto">
               <table className="w-full text-left text-sm">
                 <thead className="border-b border-slate-200 bg-[#F8FAFC] text-xs uppercase text-slate-500">

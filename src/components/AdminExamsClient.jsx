@@ -276,13 +276,13 @@ export default function AdminExamsClient({ initialCategories, initialExams }) {
       </div>
 
       {statusMsg && (
-        <div className="flex items-center gap-2 rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm font-medium text-emerald-800">
+        <div className="flex items-center gap-2 rounded-md border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm font-medium text-emerald-800">
           <CheckCircle2 className="h-4 w-4 shrink-0 text-emerald-600" />
           <span>{statusMsg}</span>
         </div>
       )}
       {errorMsg && (
-        <div className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm font-medium text-rose-700">
+        <div className="rounded-md border border-rose-200 bg-rose-50 px-4 py-3 text-sm font-medium text-rose-700">
           {errorMsg}
         </div>
       )}
@@ -291,7 +291,7 @@ export default function AdminExamsClient({ initialCategories, initialExams }) {
         {/* Category Form */}
         <form
           onSubmit={handleSaveCategory}
-          className="space-y-3 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm"
+          className="space-y-3 rounded-lg border border-slate-200 bg-white p-6 shadow-sm"
         >
           <div className="flex items-center justify-between">
             <h2 className="flex items-center gap-2 text-base font-bold text-[#0E1324]">
@@ -321,7 +321,7 @@ export default function AdminExamsClient({ initialCategories, initialExams }) {
               value={catName}
               onChange={(e) => setCatName(e.target.value)}
               placeholder="Category Name (e.g. SSC / Banking / Railways)"
-              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
             />
           </AdminField>
           <div className="grid grid-cols-2 gap-3">
@@ -334,14 +334,14 @@ export default function AdminExamsClient({ initialCategories, initialExams }) {
                 value={catSlug}
                 onChange={(e) => setCatSlug(e.target.value)}
                 placeholder="e.g. ssc"
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 font-mono text-xs text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 font-mono text-xs text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
               />
             </AdminField>
             <AdminField
               label="Display Order"
               helper="Lower numbers appear first."
             >
-              <div className="flex items-center overflow-hidden rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] focus-within:border-[#FF6B00] focus-within:bg-white">
+              <div className="flex items-center overflow-hidden rounded-md border border-[#E2E8F0] bg-[#F8FAFC] focus-within:border-[#FF6B00] focus-within:bg-white">
                 <input
                   type="number"
                   min={1}
@@ -358,7 +358,7 @@ export default function AdminExamsClient({ initialCategories, initialExams }) {
           <button
             type="submit"
             disabled={busyId === 'cat'}
-            className="rounded-xl bg-[#0E1324] px-4 py-2 text-sm font-semibold text-white hover:bg-slate-800 disabled:opacity-50"
+            className="rounded-md bg-[#0E1324] px-4 py-2 text-sm font-semibold text-white hover:bg-slate-800 disabled:opacity-50"
           >
             {editingCatId ? 'Update Category' : 'Create Category'}
           </button>
@@ -367,7 +367,7 @@ export default function AdminExamsClient({ initialCategories, initialExams }) {
         {/* Exam Form */}
         <form
           onSubmit={handleSaveExam}
-          className="space-y-3 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm"
+          className="space-y-3 rounded-lg border border-slate-200 bg-white p-6 shadow-sm"
         >
           <div className="flex items-center justify-between">
             <h2 className="flex items-center gap-2 text-base font-bold text-[#0E1324]">
@@ -393,7 +393,7 @@ export default function AdminExamsClient({ initialCategories, initialExams }) {
               required
               value={examCatId}
               onChange={(e) => setExamCatId(e.target.value)}
-              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
             >
               <option value="">Select Category</option>
               {categories.map((cat) => (
@@ -411,7 +411,7 @@ export default function AdminExamsClient({ initialCategories, initialExams }) {
                 value={examName}
                 onChange={(e) => setExamName(e.target.value)}
                 placeholder="e.g. SSC CGL"
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
               />
             </AdminField>
             <AdminField label="URL Slug">
@@ -420,7 +420,7 @@ export default function AdminExamsClient({ initialCategories, initialExams }) {
                 value={examSlug}
                 onChange={(e) => setExamSlug(e.target.value)}
                 placeholder="e.g. ssc-cgl"
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 font-mono text-xs text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 font-mono text-xs text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
               />
             </AdminField>
           </div>
@@ -430,7 +430,7 @@ export default function AdminExamsClient({ initialCategories, initialExams }) {
               value={examDesc}
               onChange={(e) => setExamDesc(e.target.value)}
               placeholder="One-line exam overview for students"
-              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
             />
           </AdminField>
           <div className="grid gap-3 sm:grid-cols-2">
@@ -443,7 +443,7 @@ export default function AdminExamsClient({ initialCategories, initialExams }) {
                 value={officialSourceUrl}
                 onChange={(e) => setOfficialSourceUrl(e.target.value)}
                 placeholder="https://ssc.gov.in"
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
               />
             </AdminField>
             <AdminField
@@ -455,7 +455,7 @@ export default function AdminExamsClient({ initialCategories, initialExams }) {
                 value={stagesText}
                 onChange={(e) => setStagesText(e.target.value)}
                 placeholder="Tier-1, Tier-2"
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
               />
             </AdminField>
           </div>
@@ -468,7 +468,7 @@ export default function AdminExamsClient({ initialCategories, initialExams }) {
               value={patternSummary}
               onChange={(e) => setPatternSummary(e.target.value)}
               placeholder="100 Questions • 200 Marks • 60 Minutes • +2 / -0.5 Marking"
-              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
             />
           </AdminField>
           <AdminField
@@ -479,7 +479,7 @@ export default function AdminExamsClient({ initialCategories, initialExams }) {
               rows={3}
               value={syllabusInput}
               onChange={(e) => setSyllabusInput(e.target.value)}
-              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-3 font-mono text-xs text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-3 font-mono text-xs text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
             />
           </AdminField>
           <label className="flex items-center gap-2 text-xs font-semibold text-slate-600">
@@ -494,7 +494,7 @@ export default function AdminExamsClient({ initialCategories, initialExams }) {
           <button
             type="submit"
             disabled={busyId === 'exam'}
-            className="rounded-xl bg-[#FF6B00] px-4 py-2 text-sm font-semibold text-white hover:bg-[#EA580C] disabled:opacity-50"
+            className="rounded-md bg-[#FF6B00] px-4 py-2 text-sm font-semibold text-white hover:bg-[#EA580C] disabled:opacity-50"
           >
             {editingExamId ? 'Update Exam' : 'Create Exam'}
           </button>
@@ -502,7 +502,7 @@ export default function AdminExamsClient({ initialCategories, initialExams }) {
       </div>
 
       {/* Existing Categories */}
-      <section className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
+      <section className="overflow-hidden rounded-lg border border-slate-200 bg-white shadow-sm">
         <div className="border-b border-slate-200 px-5 py-3">
           <h2 className="flex items-center gap-2 text-sm font-bold text-[#0E1324]">
             <FolderTree className="h-4 w-4 text-[#FF6B00]" />
@@ -544,7 +544,7 @@ export default function AdminExamsClient({ initialCategories, initialExams }) {
       </section>
 
       {/* Existing Exams */}
-      <section className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
+      <section className="overflow-hidden rounded-lg border border-slate-200 bg-white shadow-sm">
         <div className="border-b border-slate-200 px-5 py-3">
           <h2 className="text-sm font-bold text-[#0E1324]">
             Exams ({exams.length})

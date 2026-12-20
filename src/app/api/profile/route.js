@@ -3,6 +3,13 @@ import { revalidatePath } from 'next/cache';
 import { createClient } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import {
+  ALLOWED_CATEGORY_SLUGS,
+  ALLOWED_COURSE_SLUGS,
+  formatGoalLabel,
+  INDIAN_PHONE_RE,
+  normalizeIndianPhone,
+} from '@/lib/onboarding';
+import {
   isSafeHttpUrl,
   PRIVATE_NO_STORE_HEADERS,
   safeErrorResponse,
@@ -40,11 +47,68 @@ export async function PATCH(request) {
     }
 
     if ('phone' in body) {
-      patch.phone = body.phone ? String(body.phone).trim() : null;
+      const rawPhone = body.phone ? String(body.phone).trim() : '';
+      if (!rawPhone) {
+        patch.phone = null;
+      } else {
+        const normalizedPhone = normalizeIndianPhone(rawPhone);
+        if (!INDIAN_PHONE_RE.test(normalizedPhone)) {
+          return safeErrorResponse(
+            'Please enter a valid 10-digit Indian mobile number.',
+            400
+          );
+        }
+        patch.phone = normalizedPhone;
+      }
     }
 
     if (body.preferred_lang === 'en' || body.preferred_lang === 'hi') {
       patch.preferred_lang = body.preferred_lang;
+      patch.preferred_language = body.preferred_lang;
+    }
+    if (body.preferred_language === 'en' || body.preferred_language === 'hi') {
+      patch.preferred_language = body.preferred_language;
+      patch.preferred_lang = body.preferred_language;
+    }
+
+    if ('target_track' in body) {
+      const rawTrack = String(body.target_track || '').toLowerCase();
+      if (['competitive', 'university', 'both'].includes(rawTrack)) {
+        patch.target_track = rawTrack;
+      }
+    }
+
+    if ('target_categories' in body && Array.isArray(body.target_categories)) {
+      patch.target_categories = Array.from(
+        new Set(
+          body.target_categories
+            .map((s) => String(s || '').trim().toLowerCase())
+            .filter((s) => ALLOWED_CATEGORY_SLUGS.has(s))
+        )
+      );
+    }
+
+    if ('target_course' in body) {
+      const c = String(body.target_course || '').trim().toLowerCase();
+      patch.target_course = ALLOWED_COURSE_SLUGS.has(c) ? c : null;
+    }
+
+    if ('target_semester' in body) {
+      const s = Number(body.target_semester);
+      patch.target_semester =
+        Number.isInteger(s) && s >= 1 && s <= 6 ? s : null;
+    }
+
+    if (
+      'target_track' in patch ||
+      'target_categories' in patch ||
+      'target_course' in patch ||
+      'target_semester' in patch
+    ) {
+      const computedLabel = formatGoalLabel(patch);
+      if (computedLabel) {
+        patch.target_exam = computedLabel;
+      }
     }
 
     if ('avatar_url' in body) {

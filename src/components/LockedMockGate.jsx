@@ -29,8 +29,8 @@ export default function LockedMockGate({
 
   return (
     <div className="flex min-h-screen items-center justify-center bg-[#F8FAFC] p-4">
-      <div className="w-full max-w-lg rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-xs sm:p-8">
-        <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl border border-amber-200 bg-amber-50 text-amber-700">
+      <div className="w-full max-w-lg rounded-lg border border-[#E2E8F0] bg-white p-6 shadow-xs sm:p-8">
+        <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-lg border border-amber-200 bg-amber-50 text-amber-700">
           <Lock className="h-6 w-6" />
         </div>
 
@@ -49,7 +49,7 @@ export default function LockedMockGate({
         </div>
 
         {!isUniversity && matchingPlan && (
-          <div className="mt-6 rounded-2xl border border-[#E2E8F0] bg-[#F8FAFC] p-5">
+          <div className="mt-6 rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] p-5">
             <div className="flex items-center justify-between gap-3">
               <div>
                 <p className="text-sm font-extrabold text-[#0E1324]">
@@ -66,7 +66,7 @@ export default function LockedMockGate({
             <button
               type="button"
               onClick={() => setCheckoutPlan(matchingPlan)}
-              className="mt-4 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#FF6B00] px-4 py-2.5 text-sm font-bold text-white transition hover:bg-[#E65C00]"
+              className="mt-4 inline-flex w-full items-center justify-center gap-2 rounded-md bg-[#FF6B00] px-4 py-2.5 text-sm font-bold text-white transition hover:bg-[#E65C00]"
             >
               <span>Unlock Now — ₹{Number(matchingPlan.price_inr || 9)}</span>
               <ArrowRight className="h-4 w-4" />
@@ -77,7 +77,7 @@ export default function LockedMockGate({
         {isUniversity && (matchingPlan || uniAllPlan) && (
           <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2">
             {matchingPlan && matchingPlan.pass_key !== UNIVERSITY_ALL_PASS_KEY && (
-              <div className="flex flex-col justify-between rounded-2xl border border-[#E2E8F0] bg-[#F8FAFC] p-4">
+              <div className="flex flex-col justify-between rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] p-4">
                 <div>
                   <p className="text-sm font-extrabold text-[#0E1324]">
                     {matchingPlan.title}
@@ -92,7 +92,7 @@ export default function LockedMockGate({
                 <button
                   type="button"
                   onClick={() => setCheckoutPlan(matchingPlan)}
-                  className="mt-4 inline-flex w-full items-center justify-center rounded-xl border border-[#FF6B00] bg-white px-3 py-2 text-xs font-bold text-[#FF6B00] transition hover:bg-[#FFF5ED]"
+                  className="mt-4 inline-flex w-full items-center justify-center rounded-md border border-[#FF6B00] bg-white px-3 py-2 text-xs font-bold text-[#FF6B00] transition hover:bg-[#FFF5ED]"
                 >
                   Unlock Now — ₹{Number(matchingPlan.price_inr || 9)}
                 </button>
@@ -100,9 +100,9 @@ export default function LockedMockGate({
             )}
 
             {uniAllPlan && (
-              <div className="flex flex-col justify-between rounded-2xl border border-[#FF6B00]/40 bg-[#FFF7ED] p-4">
+              <div className="flex flex-col justify-between rounded-lg border border-[#FF6B00]/40 bg-[#FFF7ED] p-4">
                 <div>
-                  <span className="inline-flex items-center gap-1 rounded-full bg-[#FF6B00] px-2.5 py-0.5 text-[10px] font-bold text-white">
+                  <span className="inline-flex items-center gap-1 rounded-md bg-[#FF6B00] px-2.5 py-0.5 text-[10px] font-bold text-white">
                     <Sparkles className="h-3 w-3" />
                     <span>Best Value</span>
                   </span>
@@ -119,7 +119,7 @@ export default function LockedMockGate({
                 <button
                   type="button"
                   onClick={() => setCheckoutPlan(uniAllPlan)}
-                  className="mt-4 inline-flex w-full items-center justify-center rounded-xl bg-[#FF6B00] px-3 py-2 text-xs font-bold text-white transition hover:bg-[#E65C00]"
+                  className="mt-4 inline-flex w-full items-center justify-center rounded-md bg-[#FF6B00] px-3 py-2 text-xs font-bold text-white transition hover:bg-[#E65C00]"
                 >
                   ₹{Number(uniAllPlan.price_inr || 29)} Complete University
                 </button>
@@ -132,7 +132,7 @@ export default function LockedMockGate({
           <div className="mt-6">
             <Link
               href="/batches"
-              className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#FF6B00] px-5 py-2.5 text-sm font-bold text-white transition hover:bg-[#E65C00]"
+              className="inline-flex w-full items-center justify-center gap-2 rounded-md bg-[#FF6B00] px-5 py-2.5 text-sm font-bold text-white transition hover:bg-[#E65C00]"
             >
               <span>Unlock a Pass — from ₹9</span>
               <ArrowRight className="h-4 w-4" />

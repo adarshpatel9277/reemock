@@ -383,14 +383,14 @@ export default function BattleArenaClient({
             <ArrowLeft className="h-3.5 w-3.5" />
             <span>Back to Lobby</span>
           </Link>
-          <span className="rounded-full bg-[#F3F8FF] px-3 py-1 text-xs font-bold text-[#0E1324]">
+          <span className="rounded-md bg-[#F3F8FF] px-3 py-1 text-xs font-bold text-[#0E1324]">
             {totalQuestions} Qs &bull; {Math.round((room.duration_seconds || 720) / 60)} Min &bull; Marking {marking.label}
           </span>
         </div>
 
-        <div className="rounded-2xl border border-[#E2E8F0] bg-[#FFFFFF] p-6 shadow-xs sm:p-8">
+        <div className="rounded-lg border border-[#E2E8F0] bg-[#FFFFFF] p-6 shadow-xs sm:p-8">
           <div className="text-center">
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-[#FFF7ED] px-3 py-1 text-xs font-bold text-[#FF6B00]">
+            <span className="inline-flex items-center gap-1.5 rounded-md bg-[#FFF7ED] px-3 py-1 text-xs font-bold text-[#FF6B00]">
               <Swords className="h-3.5 w-3.5" />
               <span>WAITING ROOM</span>
             </span>
@@ -399,7 +399,7 @@ export default function BattleArenaClient({
             </h1>
 
             {/* Copyable 6-Digit Room Code */}
-            <div className="mt-5 inline-flex flex-col items-center rounded-2xl border border-[#E2E8F0] bg-[#F8FAFC] px-8 py-4">
+            <div className="mt-5 inline-flex flex-col items-center rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] px-8 py-4">
               <span className="text-[11px] font-bold uppercase tracking-wider text-slate-500">
                 Room Code
               </span>
@@ -413,7 +413,7 @@ export default function BattleArenaClient({
               <button
                 type="button"
                 onClick={handleCopyInvite}
-                className="inline-flex cursor-pointer items-center gap-2 rounded-xl border border-[#E2E8F0] bg-[#FFFFFF] px-4 py-2.5 text-xs font-bold text-[#0E1324] shadow-xs transition hover:border-[#FF6B00] hover:text-[#FF6B00]"
+                className="inline-flex cursor-pointer items-center gap-2 rounded-md border border-[#E2E8F0] bg-[#FFFFFF] px-4 py-2.5 text-xs font-bold text-[#0E1324] shadow-xs transition hover:border-[#FF6B00] hover:text-[#FF6B00]"
               >
                 {copiedLink ? (
                   <>
@@ -431,7 +431,7 @@ export default function BattleArenaClient({
               <button
                 type="button"
                 onClick={handleShareWhatsAppInvite}
-                className="inline-flex cursor-pointer items-center gap-2 rounded-xl bg-emerald-600 px-4 py-2.5 text-xs font-bold text-white shadow-xs transition hover:bg-emerald-700"
+                className="inline-flex cursor-pointer items-center gap-2 rounded-md bg-emerald-600 px-4 py-2.5 text-xs font-bold text-white shadow-xs transition hover:bg-emerald-700"
               >
                 <Share2 className="h-4 w-4" />
                 <span>Share on WhatsApp</span>
@@ -458,7 +458,7 @@ export default function BattleArenaClient({
                 return (
                   <div
                     key={p.id}
-                    className={`flex items-center justify-between rounded-xl border px-4 py-3 text-sm ${
+                    className={`flex items-center justify-between rounded-md border px-4 py-3 text-sm ${
                       isMe
                         ? 'border-[#FF6B00]/50 bg-[#FFF7ED]'
                         : 'border-[#E2E8F0] bg-[#F8FAFC]'
@@ -469,11 +469,11 @@ export default function BattleArenaClient({
                       {isMe ? ' (You)' : ''}
                     </span>
                     {isPlayerHost ? (
-                      <span className="inline-flex items-center gap-1 rounded-full bg-[#0E1324] px-2.5 py-0.5 text-[10px] font-bold text-white">
+                      <span className="inline-flex items-center gap-1 rounded-md bg-[#0E1324] px-2.5 py-0.5 text-[10px] font-bold text-white">
                         <Crown className="h-3 w-3 text-[#FF6B00]" /> Host
                       </span>
                     ) : (
-                      <span className="rounded-full bg-emerald-50 px-2.5 py-0.5 text-[10px] font-bold text-emerald-700">
+                      <span className="rounded-md bg-emerald-50 px-2.5 py-0.5 text-[10px] font-bold text-emerald-700">
                         Ready
                       </span>
                     )}
@@ -496,7 +496,7 @@ export default function BattleArenaClient({
                 type="button"
                 disabled={starting}
                 onClick={handleHostStart}
-                className="inline-flex cursor-pointer items-center gap-2 rounded-xl bg-[#FF6B00] px-7 py-3 text-sm font-extrabold text-white shadow-xs transition hover:bg-[#EA580C] disabled:opacity-60"
+                className="inline-flex cursor-pointer items-center gap-2 rounded-md bg-[#FF6B00] px-7 py-3 text-sm font-extrabold text-white shadow-xs transition hover:bg-[#EA580C] disabled:opacity-60"
               >
                 <Play className="h-4 w-4" />
                 <span>
@@ -504,7 +504,7 @@ export default function BattleArenaClient({
                 </span>
               </button>
             ) : (
-              <p className="inline-flex items-center gap-2 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-5 py-3 text-xs font-bold text-slate-600">
+              <p className="inline-flex items-center gap-2 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-5 py-3 text-xs font-bold text-slate-600">
                 <Clock className="h-4 w-4 text-[#FF6B00]" />
                 <span>Waiting for host to start the battle...</span>
               </p>
@@ -554,7 +554,7 @@ export default function BattleArenaClient({
 
             <div className="flex flex-wrap items-center gap-2.5">
               {/* Active Battle EN / HI Toggle */}
-              <div className="inline-flex items-center gap-1 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-1">
+              <div className="inline-flex items-center gap-1 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-1">
                 <Languages className="ml-1.5 h-3.5 w-3.5 text-[#FF6B00]" />
                 <button
                   type="button"
@@ -581,7 +581,7 @@ export default function BattleArenaClient({
               </div>
 
               <div
-                className={`inline-flex items-center gap-1.5 rounded-xl border px-3 py-1.5 font-mono text-sm font-extrabold ${
+                className={`inline-flex items-center gap-1.5 rounded-md border px-3 py-1.5 font-mono text-sm font-extrabold ${
                   remainingSec <= 60
                     ? 'border-rose-300 bg-rose-50 text-rose-700'
                     : 'border-[#E2E8F0] bg-[#F8FAFC] text-[#0E1324]'
@@ -595,7 +595,7 @@ export default function BattleArenaClient({
                 type="button"
                 disabled={submitting}
                 onClick={handleSubmitBattle}
-                className="cursor-pointer rounded-xl bg-[#FF6B00] px-4 py-2 text-xs font-bold text-white shadow-xs transition hover:bg-[#EA580C] disabled:opacity-60"
+                className="cursor-pointer rounded-md bg-[#FF6B00] px-4 py-2 text-xs font-bold text-white shadow-xs transition hover:bg-[#EA580C] disabled:opacity-60"
               >
                 {submitting ? 'Submitting...' : 'Submit Battle'}
               </button>
@@ -645,7 +645,7 @@ export default function BattleArenaClient({
         <div className="mx-auto grid w-full max-w-6xl flex-1 gap-6 px-4 py-6 sm:px-6 lg:grid-cols-12">
           <div className="space-y-5 lg:col-span-8">
             {activeQ ? (
-              <div className="rounded-2xl border border-[#E2E8F0] bg-[#FFFFFF] p-6 shadow-xs">
+              <div className="rounded-lg border border-[#E2E8F0] bg-[#FFFFFF] p-6 shadow-xs">
                 <div className="mb-4 flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3 text-xs">
                   <span className="font-extrabold text-[#0E1324]">
                     Question {currentIdx + 1} of {totalQuestions}
@@ -656,7 +656,7 @@ export default function BattleArenaClient({
                 </div>
 
                 {qPassage && (
-                  <div className="mb-4 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-4 text-sm leading-relaxed text-slate-700">
+                  <div className="mb-4 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-4 text-sm leading-relaxed text-slate-700">
                     {qPassage}
                   </div>
                 )}
@@ -673,7 +673,7 @@ export default function BattleArenaClient({
                         key={idx}
                         type="button"
                         onClick={() => handleSelectOption(activeQ.id, idx)}
-                        className={`flex w-full cursor-pointer items-start gap-3 rounded-xl border px-4 py-3 text-left text-sm transition ${
+                        className={`flex w-full cursor-pointer items-start gap-3 rounded-md border px-4 py-3 text-left text-sm transition ${
                           selected
                             ? 'border-[#FF6B00] bg-[#FFF7ED] font-semibold text-[#0E1324]'
                             : 'border-[#E2E8F0] bg-[#FFFFFF] text-[#0E1324] hover:border-[#FF6B00]/60 hover:bg-[#F8FAFC]'
@@ -706,14 +706,14 @@ export default function BattleArenaClient({
                       type="button"
                       disabled={currentIdx === 0}
                       onClick={() => setCurrentIdx((i) => Math.max(0, i - 1))}
-                      className="cursor-pointer rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2 text-xs font-bold text-[#0E1324] disabled:opacity-40"
+                      className="cursor-pointer rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2 text-xs font-bold text-[#0E1324] disabled:opacity-40"
                     >
                       Previous
                     </button>
                     <button
                       type="button"
                       onClick={() => handleClearAnswer(activeQ.id)}
-                      className="cursor-pointer rounded-xl border border-[#E2E8F0] bg-white px-3.5 py-2 text-xs font-semibold text-slate-600 hover:border-slate-300"
+                      className="cursor-pointer rounded-md border border-[#E2E8F0] bg-white px-3.5 py-2 text-xs font-semibold text-slate-600 hover:border-slate-300"
                     >
                       Clear
                     </button>
@@ -725,7 +725,7 @@ export default function BattleArenaClient({
                       onClick={() =>
                         setCurrentIdx((i) => Math.min(totalQuestions - 1, i + 1))
                       }
-                      className="inline-flex cursor-pointer items-center gap-1 rounded-xl bg-[#0E1324] px-4 py-2 text-xs font-bold text-white hover:bg-slate-800"
+                      className="inline-flex cursor-pointer items-center gap-1 rounded-md bg-[#0E1324] px-4 py-2 text-xs font-bold text-white hover:bg-slate-800"
                     >
                       <span>Save &amp; Next</span>
                       <ArrowRight className="h-3.5 w-3.5" />
@@ -735,7 +735,7 @@ export default function BattleArenaClient({
                       type="button"
                       disabled={submitting}
                       onClick={handleSubmitBattle}
-                      className="inline-flex cursor-pointer items-center gap-1 rounded-xl bg-[#FF6B00] px-5 py-2 text-xs font-bold text-white hover:bg-[#EA580C] disabled:opacity-60"
+                      className="inline-flex cursor-pointer items-center gap-1 rounded-md bg-[#FF6B00] px-5 py-2 text-xs font-bold text-white hover:bg-[#EA580C] disabled:opacity-60"
                     >
                       <span>{submitting ? 'Submitting...' : 'Submit Battle'}</span>
                     </button>
@@ -747,7 +747,7 @@ export default function BattleArenaClient({
 
           {/* Question Navigator Pills */}
           <div className="lg:col-span-4">
-            <div className="rounded-2xl border border-[#E2E8F0] bg-[#F8FAFC] p-5">
+            <div className="rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] p-5">
               <h3 className="text-xs font-extrabold uppercase tracking-wider text-[#0E1324]">
                 Question Navigator
               </h3>
@@ -789,16 +789,16 @@ export default function BattleArenaClient({
   return (
     <div className="mx-auto max-w-4xl space-y-6">
       {/* Winner Banner */}
-      <div className="rounded-2xl border border-[#E2E8F0] bg-[#FFFFFF] p-6 shadow-xs">
+      <div className="rounded-lg border border-[#E2E8F0] bg-[#FFFFFF] p-6 shadow-xs">
         <div className="flex flex-wrap items-center justify-between gap-4 border-b border-slate-100 pb-5">
           <div>
             <div className="flex flex-wrap items-center gap-2">
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-[#FFF7ED] px-3 py-1 text-xs font-bold text-[#FF6B00]">
+              <span className="inline-flex items-center gap-1.5 rounded-md bg-[#FFF7ED] px-3 py-1 text-xs font-bold text-[#FF6B00]">
                 <Trophy className="h-3.5 w-3.5" />
                 <span>BATTLE SCORECARD &bull; ROOM {room.room_code}</span>
               </span>
               {anyStillPlaying && (
-                <span className="inline-flex items-center gap-1 rounded-full bg-[#F3F8FF] px-3 py-1 text-xs font-bold text-[#0E1324]">
+                <span className="inline-flex items-center gap-1 rounded-md bg-[#F3F8FF] px-3 py-1 text-xs font-bold text-[#0E1324]">
                   <Clock className="h-3 w-3 text-[#FF6B00]" />
                   <span>Waiting for opponents to finish...</span>
                 </span>
@@ -824,7 +824,7 @@ export default function BattleArenaClient({
             <button
               type="button"
               onClick={() => handleShareResultWhatsApp(rankedParticipants)}
-              className="inline-flex cursor-pointer items-center gap-1.5 rounded-xl bg-emerald-600 px-4 py-2.5 text-xs font-bold text-white shadow-xs transition hover:bg-emerald-700"
+              className="inline-flex cursor-pointer items-center gap-1.5 rounded-md bg-emerald-600 px-4 py-2.5 text-xs font-bold text-white shadow-xs transition hover:bg-emerald-700"
             >
               <Share2 className="h-3.5 w-3.5" />
               <span>Share Result on WhatsApp</span>
@@ -834,7 +834,7 @@ export default function BattleArenaClient({
               type="button"
               disabled={rematching}
               onClick={handleRematch}
-              className="inline-flex cursor-pointer items-center gap-1.5 rounded-xl bg-[#FF6B00] px-4 py-2.5 text-xs font-bold text-white shadow-xs transition hover:bg-[#EA580C] disabled:opacity-60"
+              className="inline-flex cursor-pointer items-center gap-1.5 rounded-md bg-[#FF6B00] px-4 py-2.5 text-xs font-bold text-white shadow-xs transition hover:bg-[#EA580C] disabled:opacity-60"
             >
               <RotateCcw className="h-3.5 w-3.5" />
               <span>{rematching ? 'Creating...' : 'Rematch (New Room)'}</span>
@@ -842,7 +842,7 @@ export default function BattleArenaClient({
 
             <Link
               href="/battle"
-              className="inline-flex items-center gap-1 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-4 py-2.5 text-xs font-bold text-[#0E1324] hover:border-[#0E1324]"
+              className="inline-flex items-center gap-1 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-4 py-2.5 text-xs font-bold text-[#0E1324] hover:border-[#0E1324]"
             >
               <span>Battle Lobby</span>
             </Link>
@@ -924,7 +924,7 @@ export default function BattleArenaClient({
       </div>
 
       {/* Expandable Bilingual Solution Review */}
-      <div className="rounded-2xl border border-[#E2E8F0] bg-[#FFFFFF] p-6 shadow-xs">
+      <div className="rounded-lg border border-[#E2E8F0] bg-[#FFFFFF] p-6 shadow-xs">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <button
             type="button"
@@ -940,7 +940,7 @@ export default function BattleArenaClient({
           </button>
 
           {showSolutions && (
-            <div className="inline-flex items-center gap-1 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-1">
+            <div className="inline-flex items-center gap-1 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-1">
               <Languages className="ml-1.5 h-3.5 w-3.5 text-[#FF6B00]" />
               <button
                 type="button"
@@ -989,7 +989,7 @@ export default function BattleArenaClient({
               return (
                 <div
                   key={q.id}
-                  className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-4"
+                  className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-4"
                 >
                   <div className="mb-2 flex flex-wrap items-center justify-between gap-2 text-xs">
                     <span className="font-bold text-[#0E1324]">

@@ -25,7 +25,7 @@ export default async function RefundPage() {
   const supportEmail = settings?.support_email || SUPPORT_EMAIL;
 
   const summaryBox = (
-    <div className="flex items-start gap-3 rounded-2xl border border-[#FF6B00]/30 bg-[#FFF7ED] p-5">
+    <div className="flex items-start gap-3 rounded-lg border border-[#FF6B00]/30 bg-[#FFF7ED] p-5">
       <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-[#FF6B00]" />
       <div>
         <p className="text-sm font-extrabold text-[#0E1324]">
@@ -67,7 +67,7 @@ export default async function RefundPage() {
         <h2 className="text-xl font-extrabold text-[#0E1324]">
           2. When Refunds Are Eligible
         </h2>
-        <div className="rounded-2xl border border-emerald-200 bg-emerald-50/60 p-5">
+        <div className="rounded-lg border border-emerald-200 bg-emerald-50/60 p-5">
           <ul className="space-y-2.5 text-slate-800">
             <li className="flex items-start gap-2.5">
               <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-emerald-600" />
@@ -103,7 +103,7 @@ export default async function RefundPage() {
         <h2 className="text-xl font-extrabold text-[#0E1324]">
           3. When Refunds Are Not Eligible
         </h2>
-        <div className="rounded-2xl border border-rose-200 bg-rose-50/50 p-5">
+        <div className="rounded-lg border border-rose-200 bg-rose-50/50 p-5">
           <ul className="space-y-2.5 text-slate-800">
             <li className="flex items-start gap-2.5">
               <XCircle className="mt-0.5 h-4 w-4 shrink-0 text-rose-600" />
@@ -179,7 +179,7 @@ export default async function RefundPage() {
         <h2 className="text-xl font-extrabold text-[#0E1324]">
           6. Review &amp; Refund Timeline
         </h2>
-        <div className="flex items-start gap-3 rounded-2xl border border-[#E2E8F0] bg-[#F8FAFC] p-5">
+        <div className="flex items-start gap-3 rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] p-5">
           <Clock className="mt-0.5 h-5 w-5 shrink-0 text-[#FF6B00]" />
           <div className="space-y-1.5 text-sm">
             <p>

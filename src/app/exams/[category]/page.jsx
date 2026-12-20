@@ -65,7 +65,7 @@ export default async function ExamCategoryPage({ params }) {
           ]}
         />
 
-        <div className="rounded-2xl border border-[#E2E8F0] bg-[#F8FAFC] p-6">
+        <div className="rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] p-6">
           <p className="text-xs font-bold uppercase tracking-wider text-[#FF6B00]">
             Exam Category
           </p>
@@ -86,7 +86,7 @@ export default async function ExamCategoryPage({ params }) {
                 <Link
                   key={exam.id}
                   href={`/exams/${catSlug}/${canonicalSlug(exam.slug, exam.name)}`}
-                  className="group flex flex-col justify-between rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-xs transition hover:border-[#FF6B00] hover:shadow-md"
+                  className="group flex flex-col justify-between rounded-lg border border-[#E2E8F0] bg-white p-5 shadow-xs transition hover:border-[#FF6B00] hover:shadow-md"
                 >
                   <div>
                     <div className="flex items-center justify-between gap-2">
@@ -121,14 +121,14 @@ export default async function ExamCategoryPage({ params }) {
             })}
           </div>
         ) : (
-          <div className="mt-6 rounded-2xl border border-dashed border-[#E2E8F0] bg-[#F8FAFC] p-10 text-center">
+          <div className="mt-6 rounded-lg border border-dashed border-[#E2E8F0] bg-[#F8FAFC] p-10 text-center">
             <BookOpen className="mx-auto h-8 w-8 text-slate-400" />
             <p className="mt-2 text-sm font-semibold text-[#0E1324]">
               No active exams found in {catRow.name} yet.
             </p>
             <Link
               href="/exams"
-              className="mt-4 inline-flex items-center gap-1.5 rounded-xl bg-[#FF6B00] px-4 py-2 text-xs font-semibold text-white hover:bg-[#EA580C]"
+              className="mt-4 inline-flex items-center gap-1.5 rounded-md bg-[#FF6B00] px-4 py-2 text-xs font-semibold text-white hover:bg-[#EA580C]"
             >
               Browse All Categories
             </Link>

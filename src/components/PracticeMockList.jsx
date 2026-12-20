@@ -55,7 +55,7 @@ export default function PracticeMockList({
   return (
     <div
       ref={containerRef}
-      className="mt-6 scroll-mt-24 overflow-hidden rounded-2xl border border-[#E2E8F0] bg-white divide-y divide-[#E2E8F0]"
+      className="mt-6 scroll-mt-24 overflow-hidden rounded-lg border border-[#E2E8F0] bg-white divide-y divide-[#E2E8F0]"
     >
       {visibleRows.map(({ num, test, displayCode }) => {
         const isLive = Boolean(test?.id);
@@ -114,21 +114,21 @@ export default function PracticeMockList({
                   href={href}
                   requiredPassKey={requiredPassKey}
                   targetTitle={targetTitle || title}
-                  className="inline-flex items-center gap-1.5 rounded-xl bg-[#FF6B00] px-4 py-2 text-xs font-bold text-white transition hover:bg-[#E65C00]"
+                  className="inline-flex items-center gap-1.5 rounded-md bg-[#FF6B00] px-4 py-2 text-xs font-bold text-white transition hover:bg-[#E65C00]"
                 >
                   <Play className="h-3.5 w-3.5" />
                   <span>Start Mock</span>
                 </GatedStartButton>
               ) : (
                 <>
-                  <span className="inline-flex items-center rounded-full border border-slate-200 bg-slate-50 px-2.5 py-0.5 text-[11px] font-semibold text-slate-600">
+                  <span className="inline-flex items-center rounded-md border border-slate-200 bg-slate-50 px-2.5 py-0.5 text-[11px] font-semibold text-slate-600">
                     Open
                   </span>
                   <GatedStartButton
                     href={href}
                     requiredPassKey={requiredPassKey}
                     targetTitle={targetTitle || title}
-                    className="inline-flex items-center gap-1.5 rounded-xl border border-[#FF6B00]/40 bg-white px-4 py-2 text-xs font-bold text-[#FF6B00] transition hover:bg-[#FFF5ED]"
+                    className="inline-flex items-center gap-1.5 rounded-md border border-[#FF6B00]/40 bg-white px-4 py-2 text-xs font-bold text-[#FF6B00] transition hover:bg-[#FFF5ED]"
                   >
                     <Play className="h-3.5 w-3.5" />
                     <span>Start Mock</span>

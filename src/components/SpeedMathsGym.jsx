@@ -406,10 +406,10 @@ export default function SpeedMathsGym() {
     <div className="space-y-6">
       {/* SETUP OR SUMMARY OR ACTIVE DRILL */}
       {phase === 'setup' && (
-        <div className="rounded-2xl border border-[#E2E8F0] bg-[#FFFFFF] p-6 shadow-xs">
+        <div className="rounded-lg border border-[#E2E8F0] bg-[#FFFFFF] p-6 shadow-xs">
           <div className="flex flex-wrap items-start justify-between gap-4 border-b border-slate-100 pb-5">
             <div>
-              <div className="inline-flex items-center gap-1.5 rounded-full bg-[#FFF7ED] px-3 py-1 text-xs font-bold text-[#FF6B00]">
+              <div className="inline-flex items-center gap-1.5 rounded-md bg-[#FFF7ED] px-3 py-1 text-xs font-bold text-[#FF6B00]">
                 <Calculator className="h-3.5 w-3.5" />
                 <span>ZERO SERVER LOAD • SPEED MATHS GYM</span>
               </div>
@@ -422,7 +422,7 @@ export default function SpeedMathsGym() {
               </p>
             </div>
 
-            <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-4 py-2.5 text-right">
+            <div className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-4 py-2.5 text-right">
               <p className="text-[10px] font-bold uppercase tracking-wider text-slate-500">
                 Personal Best
               </p>
@@ -445,7 +445,7 @@ export default function SpeedMathsGym() {
                     key={m.id}
                     type="button"
                     onClick={() => setMode(m.id)}
-                    className={`cursor-pointer rounded-xl border p-4 text-left transition ${
+                    className={`cursor-pointer rounded-md border p-4 text-left transition ${
                       selected
                         ? 'border-[#FF6B00] bg-[#FFF7ED] shadow-xs'
                         : 'border-[#E2E8F0] bg-[#F8FAFC] hover:border-[#FF6B00]/60 hover:bg-white'
@@ -479,7 +479,7 @@ export default function SpeedMathsGym() {
                     key={d}
                     type="button"
                     onClick={() => setDurationMin(d)}
-                    className={`cursor-pointer rounded-xl border px-4 py-2 text-xs font-bold transition ${
+                    className={`cursor-pointer rounded-md border px-4 py-2 text-xs font-bold transition ${
                       durationMin === d
                         ? 'border-[#0E1324] bg-[#0E1324] text-white'
                         : 'border-[#E2E8F0] bg-[#F8FAFC] text-[#0E1324] hover:border-[#FF6B00]'
@@ -501,7 +501,7 @@ export default function SpeedMathsGym() {
                     key={df.id}
                     type="button"
                     onClick={() => setDifficulty(df.id)}
-                    className={`cursor-pointer rounded-xl border px-3.5 py-2 text-xs font-bold transition ${
+                    className={`cursor-pointer rounded-md border px-3.5 py-2 text-xs font-bold transition ${
                       difficulty === df.id
                         ? 'border-[#0E1324] bg-[#0E1324] text-white'
                         : 'border-[#E2E8F0] bg-[#F8FAFC] text-[#0E1324] hover:border-[#FF6B00]'
@@ -517,7 +517,7 @@ export default function SpeedMathsGym() {
               <p className="mb-2 text-xs font-bold uppercase tracking-wider text-slate-500">
                 4. Input Mode
               </p>
-              <div className="inline-flex rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-1">
+              <div className="inline-flex rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-1">
                 <button
                   type="button"
                   onClick={() => setInputMode('type')}
@@ -560,7 +560,7 @@ export default function SpeedMathsGym() {
             <button
               type="button"
               onClick={handleStartDrill}
-              className="inline-flex cursor-pointer items-center gap-2 rounded-xl bg-[#FF6B00] px-6 py-3 text-sm font-extrabold text-white shadow-xs transition hover:bg-[#EA580C]"
+              className="inline-flex cursor-pointer items-center gap-2 rounded-md bg-[#FF6B00] px-6 py-3 text-sm font-extrabold text-white shadow-xs transition hover:bg-[#EA580C]"
             >
               <Play className="h-4 w-4" />
               <span>Start {durationMin}-Min Speed Drill →</span>
@@ -572,8 +572,8 @@ export default function SpeedMathsGym() {
       {phase === 'active' && (
         <div className="mx-auto max-w-2xl space-y-5">
           {/* Active HUD */}
-          <div className="grid grid-cols-2 gap-3 rounded-2xl border border-[#E2E8F0] bg-[#FFFFFF] p-4 shadow-xs sm:grid-cols-6">
-            <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2">
+          <div className="grid grid-cols-2 gap-3 rounded-lg border border-[#E2E8F0] bg-[#FFFFFF] p-4 shadow-xs sm:grid-cols-6">
+            <div className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2">
               <p className="text-[10px] font-bold uppercase tracking-wider text-slate-500">
                 Timer
               </p>
@@ -587,7 +587,7 @@ export default function SpeedMathsGym() {
               </p>
             </div>
 
-            <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2">
+            <div className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2">
               <p className="text-[10px] font-bold uppercase tracking-wider text-slate-500">
                 Score
               </p>
@@ -596,7 +596,7 @@ export default function SpeedMathsGym() {
               </p>
             </div>
 
-            <div className="rounded-xl border border-orange-200 bg-[#FFF7ED] px-3 py-2">
+            <div className="rounded-md border border-orange-200 bg-[#FFF7ED] px-3 py-2">
               <p className="text-[10px] font-bold uppercase tracking-wider text-[#FF6B00]">
                 Streak
               </p>
@@ -606,7 +606,7 @@ export default function SpeedMathsGym() {
               </p>
             </div>
 
-            <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2">
+            <div className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2">
               <p className="text-[10px] font-bold uppercase tracking-wider text-slate-500">
                 Accuracy
               </p>
@@ -615,7 +615,7 @@ export default function SpeedMathsGym() {
               </p>
             </div>
 
-            <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2">
+            <div className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2">
               <p className="text-[10px] font-bold uppercase tracking-wider text-slate-500">
                 Avg Sec/Q
               </p>
@@ -634,7 +634,7 @@ export default function SpeedMathsGym() {
                       : 1
                   )
                 }
-                className="w-full cursor-pointer rounded-xl bg-[#0E1324] px-3 py-2.5 text-xs font-bold text-white transition hover:bg-slate-800"
+                className="w-full cursor-pointer rounded-md bg-[#0E1324] px-3 py-2.5 text-xs font-bold text-white transition hover:bg-slate-800"
               >
                 Finish Early
               </button>
@@ -643,7 +643,7 @@ export default function SpeedMathsGym() {
 
           {/* Question Arena */}
           <div
-            className={`rounded-2xl border p-6 shadow-xs transition-colors sm:p-8 ${
+            className={`rounded-lg border p-6 shadow-xs transition-colors sm:p-8 ${
               flashState?.kind === 'correct'
                 ? 'border-emerald-400 bg-emerald-50/70'
                 : flashState?.kind === 'wrong'
@@ -652,7 +652,7 @@ export default function SpeedMathsGym() {
             }`}
           >
             <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
-              <span className="rounded-full bg-[#F3F8FF] px-3 py-1 font-bold text-[#0E1324]">
+              <span className="rounded-md bg-[#F3F8FF] px-3 py-1 font-bold text-[#0E1324]">
                 {CATEGORY_LABELS[currentQ.category] || 'Speed Drill'}
               </span>
               <span className="font-semibold text-slate-500">
@@ -667,7 +667,7 @@ export default function SpeedMathsGym() {
             </div>
 
             {flashState?.kind === 'wrong' ? (
-              <div className="mx-auto max-w-md rounded-xl border border-rose-200 bg-white p-4 text-center">
+              <div className="mx-auto max-w-md rounded-md border border-rose-200 bg-white p-4 text-center">
                 <p className="text-sm font-extrabold text-rose-700">
                   Correct Answer: {flashState.expected}
                 </p>
@@ -701,11 +701,11 @@ export default function SpeedMathsGym() {
                     value={typedValue}
                     onChange={(e) => handleTypedChange(e.target.value)}
                     placeholder="Type answer..."
-                    className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-4 py-3 text-center font-mono text-2xl font-extrabold text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+                    className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-4 py-3 text-center font-mono text-2xl font-extrabold text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
                   />
                   <button
                     type="submit"
-                    className="cursor-pointer rounded-xl bg-[#FF6B00] px-5 py-3 text-sm font-bold text-white transition hover:bg-[#EA580C]"
+                    className="cursor-pointer rounded-md bg-[#FF6B00] px-5 py-3 text-sm font-bold text-white transition hover:bg-[#EA580C]"
                   >
                     Go
                   </button>
@@ -719,7 +719,7 @@ export default function SpeedMathsGym() {
                         key={k}
                         type="button"
                         onClick={() => handleKeypadPress(k)}
-                        className="cursor-pointer rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] py-3 text-lg font-bold text-[#0E1324] active:bg-orange-50"
+                        className="cursor-pointer rounded-md border border-[#E2E8F0] bg-[#F8FAFC] py-3 text-lg font-bold text-[#0E1324] active:bg-orange-50"
                       >
                         {k}
                       </button>
@@ -729,7 +729,7 @@ export default function SpeedMathsGym() {
                     type="button"
                     onClick={() => handleKeypadPress('back')}
                     aria-label="Backspace"
-                    className="flex cursor-pointer items-center justify-center rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] py-3 text-[#0E1324] active:bg-rose-50"
+                    className="flex cursor-pointer items-center justify-center rounded-md border border-[#E2E8F0] bg-[#F8FAFC] py-3 text-[#0E1324] active:bg-rose-50"
                   >
                     <Delete className="h-5 w-5" />
                   </button>
@@ -753,7 +753,7 @@ export default function SpeedMathsGym() {
                       key={opt}
                       type="button"
                       onClick={() => submitNumericAnswer(opt)}
-                      className="cursor-pointer rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] py-4 font-mono text-xl font-extrabold text-[#0E1324] transition hover:border-[#FF6B00] hover:bg-[#FFF7ED]"
+                      className="cursor-pointer rounded-md border border-[#E2E8F0] bg-[#F8FAFC] py-4 font-mono text-xl font-extrabold text-[#0E1324] transition hover:border-[#FF6B00] hover:bg-[#FFF7ED]"
                     >
                       {opt}
                     </button>
@@ -776,16 +776,16 @@ export default function SpeedMathsGym() {
       )}
 
       {phase === 'summary' && summaryData && (
-        <div className="rounded-2xl border border-[#E2E8F0] bg-[#FFFFFF] p-6 shadow-xs">
+        <div className="rounded-lg border border-[#E2E8F0] bg-[#FFFFFF] p-6 shadow-xs">
           <div className="flex flex-wrap items-center justify-between gap-4 border-b border-slate-100 pb-4">
             <div>
               <div className="flex flex-wrap items-center gap-2">
-                <span className="inline-flex items-center gap-1.5 rounded-full bg-[#F3F8FF] px-3 py-1 text-xs font-bold text-[#0E1324]">
+                <span className="inline-flex items-center gap-1.5 rounded-md bg-[#F3F8FF] px-3 py-1 text-xs font-bold text-[#0E1324]">
                   <Sparkles className="h-3.5 w-3.5 text-[#FF6B00]" />
                   <span>{summaryData.modeLabel}</span>
                 </span>
                 {summaryData.isNewPersonalBest && (
-                  <span className="inline-flex items-center gap-1 rounded-full bg-emerald-100 px-3 py-1 text-xs font-extrabold text-emerald-800">
+                  <span className="inline-flex items-center gap-1 rounded-md bg-emerald-100 px-3 py-1 text-xs font-extrabold text-emerald-800">
                     <Trophy className="h-3.5 w-3.5" />
                     <span>New Personal Best!</span>
                   </span>
@@ -804,7 +804,7 @@ export default function SpeedMathsGym() {
               <button
                 type="button"
                 onClick={handleStartDrill}
-                className="inline-flex cursor-pointer items-center gap-1.5 rounded-xl bg-[#FF6B00] px-4 py-2.5 text-xs font-bold text-white shadow-xs transition hover:bg-[#EA580C]"
+                className="inline-flex cursor-pointer items-center gap-1.5 rounded-md bg-[#FF6B00] px-4 py-2.5 text-xs font-bold text-white shadow-xs transition hover:bg-[#EA580C]"
               >
                 <RotateCcw className="h-3.5 w-3.5" />
                 <span>Drill Again</span>
@@ -812,7 +812,7 @@ export default function SpeedMathsGym() {
               <button
                 type="button"
                 onClick={() => setPhase('setup')}
-                className="inline-flex cursor-pointer items-center gap-1.5 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-4 py-2.5 text-xs font-bold text-[#0E1324] transition hover:border-[#0E1324]"
+                className="inline-flex cursor-pointer items-center gap-1.5 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-4 py-2.5 text-xs font-bold text-[#0E1324] transition hover:border-[#0E1324]"
               >
                 <span>Change Mode</span>
               </button>
@@ -820,7 +820,7 @@ export default function SpeedMathsGym() {
           </div>
 
           <div className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
-            <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-4">
+            <div className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-4">
               <p className="text-xs font-semibold text-slate-500">Speed (QPM)</p>
               <p className="mt-1 text-2xl font-extrabold text-[#FF6B00]">
                 {summaryData.qpm}
@@ -828,7 +828,7 @@ export default function SpeedMathsGym() {
               <p className="text-[11px] text-slate-500">Questions / Min</p>
             </div>
 
-            <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-4">
+            <div className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-4">
               <p className="text-xs font-semibold text-slate-500">
                 Total Solved
               </p>
@@ -841,7 +841,7 @@ export default function SpeedMathsGym() {
               </p>
             </div>
 
-            <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-4">
+            <div className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-4">
               <p className="text-xs font-semibold text-slate-500">Accuracy</p>
               <p className="mt-1 text-2xl font-extrabold text-emerald-700">
                 {summaryData.accuracyPct}%
@@ -851,7 +851,7 @@ export default function SpeedMathsGym() {
               </p>
             </div>
 
-            <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-4">
+            <div className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-4">
               <p className="text-xs font-semibold text-slate-500">
                 Best Combo Streak
               </p>
@@ -862,7 +862,7 @@ export default function SpeedMathsGym() {
               <p className="text-[11px] text-slate-500">Consecutive right</p>
             </div>
 
-            <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-4">
+            <div className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-4">
               <p className="text-xs font-semibold text-slate-500">
                 Personal Best
               </p>
@@ -883,7 +883,7 @@ export default function SpeedMathsGym() {
             </h3>
 
             {summaryData.mistakes.length === 0 ? (
-              <div className="mt-3 flex items-center gap-2 rounded-xl border border-emerald-200 bg-emerald-50 p-4 text-xs font-bold text-emerald-800">
+              <div className="mt-3 flex items-center gap-2 rounded-md border border-emerald-200 bg-emerald-50 p-4 text-xs font-bold text-emerald-800">
                 <CheckCircle2 className="h-4 w-4" />
                 <span>Clean sweep! Zero wrong or skipped questions in this sprint.</span>
               </div>
@@ -892,7 +892,7 @@ export default function SpeedMathsGym() {
                 {summaryData.mistakes.map((item, idx) => (
                   <div
                     key={`${item.id}-${idx}`}
-                    className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-3.5 text-xs"
+                    className="flex flex-wrap items-center justify-between gap-3 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-3.5 text-xs"
                   >
                     <div>
                       <div className="flex flex-wrap items-center gap-2">
@@ -926,7 +926,7 @@ export default function SpeedMathsGym() {
       )}
 
       {/* Local Personal Best & Last 10 Drills Table */}
-      <div className="rounded-2xl border border-[#E2E8F0] bg-[#FFFFFF] p-6 shadow-xs">
+      <div className="rounded-lg border border-[#E2E8F0] bg-[#FFFFFF] p-6 shadow-xs">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="flex items-center gap-2">
             <History className="h-4 w-4 text-[#FF6B00]" />
@@ -937,7 +937,7 @@ export default function SpeedMathsGym() {
 
           <div className="flex items-center gap-3">
             {history.length > 0 && (
-              <span className="inline-flex items-center gap-1 rounded-full bg-[#F3F8FF] px-3 py-1 text-xs font-bold text-[#0E1324]">
+              <span className="inline-flex items-center gap-1 rounded-md bg-[#F3F8FF] px-3 py-1 text-xs font-bold text-[#0E1324]">
                 <Award className="h-3.5 w-3.5 text-[#FF6B00]" />
                 <span>
                   Best: {personalBest.qpm} QPM ({personalBest.accuracy}%)

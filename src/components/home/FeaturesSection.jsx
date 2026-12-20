@@ -36,7 +36,7 @@ const FEATURES = [
 export default function FeaturesSection() {
   return (
     <section className="mx-auto max-w-7xl px-4 py-6 sm:px-6">
-      <div className="grid grid-cols-1 divide-y divide-slate-200/80 rounded-2xl border border-slate-200/70 bg-white sm:grid-cols-2 sm:divide-y-0 lg:grid-cols-4 lg:divide-x">
+      <div className="grid grid-cols-1 divide-y divide-slate-200/80 rounded-lg border border-slate-200/70 bg-white sm:grid-cols-2 sm:divide-y-0 lg:grid-cols-4 lg:divide-x">
         {FEATURES.map((item) => {
           const Icon = item.Icon;
           return (

@@ -667,7 +667,7 @@ export default function CbtTestEngine({
   if (!currentQuestion) {
     return (
       <div className="flex min-h-screen items-center justify-center bg-[#F8FAFC] p-6 text-center text-[#0E1324]">
-        <div className="max-w-md rounded-2xl border border-slate-200 bg-white p-8 shadow-sm">
+        <div className="max-w-md rounded-lg border border-slate-200 bg-white p-8 shadow-sm">
           <h1 className="text-xl font-bold text-[#0E1324]">{test.title}</h1>
           <p className="mt-2 text-sm text-slate-600">
             {isReattempt
@@ -683,9 +683,9 @@ export default function CbtTestEngine({
   if (!started) {
     return (
       <div className="flex min-h-screen items-center justify-center bg-gradient-to-br from-[#F3F8FF] via-white to-[#EEF5FF] px-4 py-10 text-[#0E1324]">
-        <div className="w-full max-w-2xl rounded-3xl border border-slate-200 bg-white p-6 shadow-xl shadow-blue-900/5 sm:p-8">
+        <div className="w-full max-w-2xl rounded-lg border border-slate-200 bg-white p-6 shadow-xl shadow-blue-900/5 sm:p-8">
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <span className="rounded-full border border-orange-200 bg-[#FFF3EB] px-3 py-1 text-xs font-semibold text-[#FF6B00]">
+            <span className="rounded-md border border-orange-200 bg-[#FFF3EB] px-3 py-1 text-xs font-semibold text-[#FF6B00]">
               {isReattempt
                 ? 'Practice Re-Attempt Mode'
                 : 'TCS iON-Style Pro CBT Exam Room'}
@@ -706,7 +706,7 @@ export default function CbtTestEngine({
           )}
 
           {challengeSummary && (
-            <div className="mt-4 flex items-center gap-3 rounded-xl border border-amber-200 bg-amber-50 p-3.5 text-sm text-amber-950">
+            <div className="mt-4 flex items-center gap-3 rounded-md border border-amber-200 bg-amber-50 p-3.5 text-sm text-amber-950">
               <Swords className="h-5 w-5 shrink-0 text-[#FF6B00]" />
               <p>
                 Challenge from{' '}
@@ -722,7 +722,7 @@ export default function CbtTestEngine({
           )}
 
           <div className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-4">
-            <div className="rounded-xl border border-slate-200 bg-[#F8FAFC] p-3">
+            <div className="rounded-md border border-slate-200 bg-[#F8FAFC] p-3">
               <p className="text-[11px] font-medium uppercase text-slate-500">
                 Questions
               </p>
@@ -730,7 +730,7 @@ export default function CbtTestEngine({
                 {questions.length}
               </p>
             </div>
-            <div className="rounded-xl border border-slate-200 bg-[#F8FAFC] p-3">
+            <div className="rounded-md border border-slate-200 bg-[#F8FAFC] p-3">
               <p className="text-[11px] font-medium uppercase text-slate-500">
                 Duration
               </p>
@@ -738,7 +738,7 @@ export default function CbtTestEngine({
                 {test.duration_minutes} min
               </p>
             </div>
-            <div className="rounded-xl border border-slate-200 bg-emerald-50/70 p-3">
+            <div className="rounded-md border border-slate-200 bg-emerald-50/70 p-3">
               <p className="text-[11px] font-medium uppercase text-emerald-700">
                 Correct
               </p>
@@ -746,7 +746,7 @@ export default function CbtTestEngine({
                 +{test.positive_marks}
               </p>
             </div>
-            <div className="rounded-xl border border-slate-200 bg-rose-50/70 p-3">
+            <div className="rounded-md border border-slate-200 bg-rose-50/70 p-3">
               <p className="text-[11px] font-medium uppercase text-rose-700">
                 Negative
               </p>
@@ -756,7 +756,7 @@ export default function CbtTestEngine({
             </div>
           </div>
 
-          <div className="mt-6 space-y-2 rounded-xl border border-blue-100 bg-[#F3F8FF] p-4 text-xs leading-relaxed text-slate-700">
+          <div className="mt-6 space-y-2 rounded-md border border-blue-100 bg-[#F3F8FF] p-4 text-xs leading-relaxed text-slate-700">
             <p className="font-bold text-[#0E1324]">Exam Instructions:</p>
             <ul className="list-disc space-y-1 pl-4">
               <li>
@@ -787,7 +787,7 @@ export default function CbtTestEngine({
               <p className="text-xs font-semibold text-slate-600">
                 Default Exam Language
               </p>
-              <div className="mt-1.5 inline-flex rounded-xl border border-slate-200 bg-[#F8FAFC] p-1">
+              <div className="mt-1.5 inline-flex rounded-md border border-slate-200 bg-[#F8FAFC] p-1">
                 <button
                   type="button"
                   onClick={() => setLang('en')}
@@ -818,7 +818,7 @@ export default function CbtTestEngine({
                 <button
                   type="button"
                   onClick={resumeSavedDraft}
-                  className="inline-flex items-center gap-2 rounded-xl border border-emerald-300 bg-emerald-50 px-4 py-2.5 text-sm font-semibold text-emerald-700 transition hover:bg-emerald-100"
+                  className="inline-flex items-center gap-2 rounded-md border border-emerald-300 bg-emerald-50 px-4 py-2.5 text-sm font-semibold text-emerald-700 transition hover:bg-emerald-100"
                 >
                   <RotateCcw className="h-4 w-4" />
                   <span>Resume Previous Attempt</span>
@@ -828,7 +828,7 @@ export default function CbtTestEngine({
               <button
                 type="button"
                 onClick={startFreshTest}
-                className="inline-flex items-center gap-2 rounded-xl bg-[#FF6B00] px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-[#EA580C]"
+                className="inline-flex items-center gap-2 rounded-md bg-[#FF6B00] px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-[#EA580C]"
               >
                 {isReattempt || !enforceFullscreen ? (
                   <>
@@ -1046,7 +1046,7 @@ export default function CbtTestEngine({
       {/* Blocking Fullscreen Exited Modal */}
       {showFullscreenModal && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-[#0E1324]/50 p-4 backdrop-blur-sm">
-          <div className="w-full max-w-md rounded-2xl border border-rose-200 bg-white p-6 text-[#0E1324] shadow-2xl">
+          <div className="w-full max-w-md rounded-lg border border-rose-200 bg-white p-6 text-[#0E1324] shadow-2xl">
             <div className="flex items-center gap-2.5 text-rose-600">
               <Maximize2 className="h-5 w-5" />
               <h3 className="text-lg font-bold text-[#0E1324]">
@@ -1062,7 +1062,7 @@ export default function CbtTestEngine({
                 type="button"
                 disabled={submitting}
                 onClick={handleSubmitTest}
-                className="inline-flex items-center gap-1.5 rounded-xl border border-rose-200 bg-rose-50 px-4 py-2 text-sm font-semibold text-rose-700 hover:bg-rose-100 disabled:opacity-60"
+                className="inline-flex items-center gap-1.5 rounded-md border border-rose-200 bg-rose-50 px-4 py-2 text-sm font-semibold text-rose-700 hover:bg-rose-100 disabled:opacity-60"
               >
                 {submitting && <Loader2 className="h-4 w-4 animate-spin" />}
                 <span>{submitting ? 'Submitting...' : 'Submit Test Now'}</span>
@@ -1073,7 +1073,7 @@ export default function CbtTestEngine({
                   await requestFullscreenSafely();
                   setShowFullscreenModal(false);
                 }}
-                className="inline-flex items-center gap-1.5 rounded-xl bg-[#FF6B00] px-4 py-2 text-sm font-semibold text-white hover:bg-[#EA580C]"
+                className="inline-flex items-center gap-1.5 rounded-md bg-[#FF6B00] px-4 py-2 text-sm font-semibold text-white hover:bg-[#EA580C]"
               >
                 <Maximize2 className="h-4 w-4" />
                 <span>Return to Fullscreen</span>
@@ -1086,7 +1086,7 @@ export default function CbtTestEngine({
       {/* Submit Confirmation Modal */}
       {showSubmitModal && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-[#0E1324]/45 p-4 backdrop-blur-sm">
-          <div className="w-full max-w-md rounded-2xl border border-slate-200 bg-white p-6 text-[#0E1324] shadow-2xl">
+          <div className="w-full max-w-md rounded-lg border border-slate-200 bg-white p-6 text-[#0E1324] shadow-2xl">
             <div className="flex items-center gap-2 text-[#FF6B00]">
               <AlertTriangle className="h-5 w-5" />
               <h3 className="text-lg font-bold text-[#0E1324]">
@@ -1098,7 +1098,7 @@ export default function CbtTestEngine({
               will be taken to your bilingual scorecard &amp; solutions.
             </p>
 
-            <div className="mt-4 grid grid-cols-2 gap-2 rounded-xl border border-slate-200 bg-[#F8FAFC] p-3 text-xs">
+            <div className="mt-4 grid grid-cols-2 gap-2 rounded-md border border-slate-200 bg-[#F8FAFC] p-3 text-xs">
               <div className="text-emerald-700">
                 Answered: <strong>{stats.answered}</strong>
               </div>
@@ -1124,7 +1124,7 @@ export default function CbtTestEngine({
                 type="button"
                 disabled={submitting}
                 onClick={() => setShowSubmitModal(false)}
-                className="rounded-xl border border-slate-200 bg-white px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50"
+                className="rounded-md border border-slate-200 bg-white px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50"
               >
                 Resume Test
               </button>
@@ -1132,7 +1132,7 @@ export default function CbtTestEngine({
                 type="button"
                 disabled={submitting}
                 onClick={handleSubmitTest}
-                className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-600 px-4 py-2 text-sm font-semibold text-white hover:bg-emerald-700 disabled:opacity-60"
+                className="inline-flex items-center gap-1.5 rounded-md bg-emerald-600 px-4 py-2 text-sm font-semibold text-white hover:bg-emerald-700 disabled:opacity-60"
               >
                 {submitting && <Loader2 className="h-4 w-4 animate-spin" />}
                 <span>{submitting ? 'Submitting...' : 'Confirm & Submit'}</span>
@@ -1165,7 +1165,7 @@ export default function CbtTestEngine({
       modals={modals}
     >
       <div
-        className={`rounded-2xl border p-5 shadow-sm ${
+        className={`rounded-lg border p-5 shadow-sm ${
           eyeCareWarm
             ? 'border-[#E6DEC8] bg-[#FFFDF8]'
             : 'border-slate-200 bg-white'
@@ -1203,7 +1203,7 @@ export default function CbtTestEngine({
 
         <div className="mt-5 space-y-5">
           {(currentQuestion.passage_en || currentQuestion.passage_hi) && (
-            <div className="rounded-xl border border-blue-200 bg-[#F3F8FF] p-4 text-xs leading-relaxed text-[#0E1324]">
+            <div className="rounded-md border border-blue-200 bg-[#F3F8FF] p-4 text-xs leading-relaxed text-[#0E1324]">
               <p className="mb-1 text-[11px] font-extrabold uppercase tracking-wide text-blue-700">
                 Directions / Passage
               </p>
@@ -1226,7 +1226,7 @@ export default function CbtTestEngine({
             <img
               src={currentQuestion.image_url}
               alt={`Question ${currentIndex + 1} figure`}
-              className="max-h-72 rounded-xl border border-slate-200 bg-white object-contain p-2"
+              className="max-h-72 rounded-md border border-slate-200 bg-white object-contain p-2"
             />
           )}
 
@@ -1238,7 +1238,7 @@ export default function CbtTestEngine({
                   key={idx}
                   type="button"
                   onClick={() => selectOption(currentQuestion.id, idx)}
-                  className={`flex w-full items-start gap-3 rounded-xl border p-3.5 text-left transition ${fontScale.option} ${
+                  className={`flex w-full items-start gap-3 rounded-md border p-3.5 text-left transition ${fontScale.option} ${
                     isSelected
                       ? 'border-[#FF6B00] bg-[#FFF3EB] text-[#0E1324]'
                       : eyeCareWarm
@@ -1271,7 +1271,7 @@ export default function CbtTestEngine({
           <button
             type="button"
             onClick={toggleMarkForReview}
-            className={`inline-flex items-center gap-1.5 rounded-xl border px-3.5 py-2 text-xs font-semibold transition sm:text-sm ${
+            className={`inline-flex items-center gap-1.5 rounded-md border px-3.5 py-2 text-xs font-semibold transition sm:text-sm ${
               isCurrentMarked
                 ? 'border-purple-300 bg-purple-50 text-purple-700'
                 : controlBtn
@@ -1287,7 +1287,7 @@ export default function CbtTestEngine({
             type="button"
             onClick={clearResponse}
             disabled={selectedOpt === undefined}
-            className={`inline-flex items-center gap-1.5 rounded-xl border px-3.5 py-2 text-xs font-semibold transition disabled:opacity-40 sm:text-sm ${controlBtn}`}
+            className={`inline-flex items-center gap-1.5 rounded-md border px-3.5 py-2 text-xs font-semibold transition disabled:opacity-40 sm:text-sm ${controlBtn}`}
           >
             <Eraser className="h-4 w-4" />
             <span>Clear Response</span>
@@ -1299,7 +1299,7 @@ export default function CbtTestEngine({
             type="button"
             onClick={() => goToQuestion(currentIndex - 1)}
             disabled={currentIndex === 0}
-            className={`inline-flex items-center gap-1 rounded-xl border px-3.5 py-2 text-xs font-semibold transition disabled:opacity-40 sm:text-sm ${controlBtn}`}
+            className={`inline-flex items-center gap-1 rounded-md border px-3.5 py-2 text-xs font-semibold transition disabled:opacity-40 sm:text-sm ${controlBtn}`}
           >
             <ChevronLeft className="h-4 w-4" />
             <span>Previous</span>
@@ -1312,7 +1312,7 @@ export default function CbtTestEngine({
                 currentIndex + 1 < questions.length ? currentIndex + 1 : 0
               )
             }
-            className="inline-flex items-center gap-1 rounded-xl bg-[#FF6B00] px-4 py-2 text-xs font-semibold text-white shadow-sm transition hover:bg-[#EA580C] sm:text-sm"
+            className="inline-flex items-center gap-1 rounded-md bg-[#FF6B00] px-4 py-2 text-xs font-semibold text-white shadow-sm transition hover:bg-[#EA580C] sm:text-sm"
           >
             <span>Save &amp; Next</span>
             <ChevronRight className="h-4 w-4" />

@@ -34,10 +34,10 @@ export default function UniversityExplorerClient({ courses = [] }) {
     <div className="space-y-6">
       <ExplorerBreadcrumb items={[{ label: 'University' }]} />
 
-      <div className="rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-xs">
+      <div className="rounded-lg border border-[#E2E8F0] bg-white p-6 shadow-xs">
         <div className="flex flex-wrap items-start justify-between gap-4">
           <div>
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-[#FFF7ED] px-3 py-1 text-xs font-bold text-[#FF6B00]">
+            <span className="inline-flex items-center gap-1.5 rounded-md bg-[#FFF7ED] px-3 py-1 text-xs font-bold text-[#FF6B00]">
               <GraduationCap className="h-3.5 w-3.5" />
               NEP-2020 3-Year University Semester Explorer
             </span>
@@ -50,10 +50,10 @@ export default function UniversityExplorerClient({ courses = [] }) {
           </div>
 
           <div className="flex flex-wrap items-center gap-2">
-            <span className="rounded-xl border border-[#E2E8F0] bg-[#F3F8FF] px-3 py-1.5 text-xs font-bold text-[#0E1324]">
+            <span className="rounded-md border border-[#E2E8F0] bg-[#F3F8FF] px-3 py-1.5 text-xs font-bold text-[#0E1324]">
               Even Sem: MCQ · 0 Negative
             </span>
-            <span className="rounded-xl border border-[#E2E8F0] bg-[#FFF7ED] px-3 py-1.5 text-xs font-bold text-[#FF6B00]">
+            <span className="rounded-md border border-[#E2E8F0] bg-[#FFF7ED] px-3 py-1.5 text-xs font-bold text-[#FF6B00]">
               Odd Sem: Theory Q&amp;A
             </span>
           </div>
@@ -70,14 +70,14 @@ export default function UniversityExplorerClient({ courses = [] }) {
               <Link
                 key={course.id}
                 href={`/university/${slug}`}
-                className="group flex flex-col justify-between rounded-2xl border border-[#E2E8F0] bg-white p-5 text-left shadow-xs transition hover:border-[#FF6B00]/70 hover:shadow-md"
+                className="group flex flex-col justify-between rounded-lg border border-[#E2E8F0] bg-white p-5 text-left shadow-xs transition hover:border-[#FF6B00]/70 hover:shadow-md"
               >
                 <div>
                   <div className="flex items-center justify-between gap-2">
-                    <div className="flex h-11 w-11 items-center justify-center rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] text-[#0E1324] transition-colors group-hover:border-[#FF6B00]/40 group-hover:bg-[#FFF7ED] group-hover:text-[#FF6B00]">
+                    <div className="flex h-11 w-11 items-center justify-center rounded-md border border-[#E2E8F0] bg-[#F8FAFC] text-[#0E1324] transition-colors group-hover:border-[#FF6B00]/40 group-hover:bg-[#FFF7ED] group-hover:text-[#FF6B00]">
                       <Icon className="h-5 w-5" />
                     </div>
-                    <span className="rounded-full bg-[#F3F8FF] px-2.5 py-0.5 text-[11px] font-bold text-[#0E1324]">
+                    <span className="rounded-md bg-[#F3F8FF] px-2.5 py-0.5 text-[11px] font-bold text-[#0E1324]">
                       {course.semesterCount || course.total_semesters || 6} Sem
                     </span>
                   </div>
@@ -99,7 +99,7 @@ export default function UniversityExplorerClient({ courses = [] }) {
           })}
         </div>
       ) : (
-        <div className="rounded-2xl border border-dashed border-[#E2E8F0] bg-white p-10 text-center">
+        <div className="rounded-lg border border-dashed border-[#E2E8F0] bg-white p-10 text-center">
           <GraduationCap className="mx-auto h-8 w-8 text-slate-400" />
           <p className="mt-2 text-sm font-semibold text-[#0E1324]">
             No university courses are available right now.

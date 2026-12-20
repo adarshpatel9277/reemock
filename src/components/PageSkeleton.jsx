@@ -12,12 +12,12 @@ export default function PageSkeleton({ variant = 'catalog' }) {
         <div className="flex flex-1 flex-col lg:flex-row">
           <div className="flex-1 space-y-5 p-6">
             <div className="h-6 w-40 animate-pulse rounded bg-slate-200" />
-            <div className="h-24 w-full animate-pulse rounded-xl border border-slate-200 bg-white" />
+            <div className="h-24 w-full animate-pulse rounded-md border border-slate-200 bg-white" />
             <div className="space-y-3">
               {[1, 2, 3, 4].map((i) => (
                 <div
                   key={i}
-                  className="h-12 w-full animate-pulse rounded-xl border border-slate-200 bg-white"
+                  className="h-12 w-full animate-pulse rounded-md border border-slate-200 bg-white"
                 />
               ))}
             </div>
@@ -40,7 +40,7 @@ export default function PageSkeleton({ variant = 'catalog' }) {
 
   return (
     <div className="space-y-6">
-      <div className="rounded-2xl border border-slate-200 bg-white p-6">
+      <div className="rounded-lg border border-slate-200 bg-white p-6">
         <div className="h-4 w-32 animate-pulse rounded bg-slate-200" />
         <div className="mt-3 h-8 w-64 animate-pulse rounded bg-slate-200" />
         <div className="mt-2 h-4 w-96 max-w-full animate-pulse rounded bg-slate-100" />
@@ -48,8 +48,8 @@ export default function PageSkeleton({ variant = 'catalog' }) {
 
       {variant === 'dashboard' && (
         <div className="grid gap-4 lg:grid-cols-3">
-          <div className="h-44 animate-pulse rounded-2xl border border-slate-200 bg-white lg:col-span-2" />
-          <div className="h-44 animate-pulse rounded-2xl border border-slate-200 bg-white" />
+          <div className="h-44 animate-pulse rounded-lg border border-slate-200 bg-white lg:col-span-2" />
+          <div className="h-44 animate-pulse rounded-lg border border-slate-200 bg-white" />
         </div>
       )}
 
@@ -58,7 +58,7 @@ export default function PageSkeleton({ variant = 'catalog' }) {
           {[1, 2, 3].map((i) => (
             <div
               key={i}
-              className="h-36 animate-pulse rounded-2xl border border-slate-200 bg-white"
+              className="h-36 animate-pulse rounded-lg border border-slate-200 bg-white"
             />
           ))}
         </div>
@@ -69,7 +69,7 @@ export default function PageSkeleton({ variant = 'catalog' }) {
           {[1, 2, 3, 4].map((i) => (
             <div
               key={i}
-              className="h-28 animate-pulse rounded-2xl border border-slate-200 bg-white"
+              className="h-28 animate-pulse rounded-lg border border-slate-200 bg-white"
             />
           ))}
         </div>
@@ -79,14 +79,14 @@ export default function PageSkeleton({ variant = 'catalog' }) {
         {[1, 2, 3, 4, 5, 6].map((i) => (
           <div
             key={i}
-            className="flex h-48 flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5"
+            className="flex h-48 flex-col justify-between rounded-lg border border-slate-200 bg-white p-5"
           >
             <div className="space-y-3">
               <div className="h-4 w-20 animate-pulse rounded bg-slate-200" />
               <div className="h-5 w-3/4 animate-pulse rounded bg-slate-200" />
               <div className="h-3 w-1/2 animate-pulse rounded bg-slate-100" />
             </div>
-            <div className="h-9 w-full animate-pulse rounded-xl bg-slate-200" />
+            <div className="h-9 w-full animate-pulse rounded-md bg-slate-200" />
           </div>
         ))}
       </div>

@@ -109,7 +109,7 @@ export default async function ExamDetailExplorerPage({ params, searchParams }) {
           ]}
         />
 
-        <div className="rounded-2xl border border-[#E2E8F0] bg-[#F8FAFC] p-6">
+        <div className="rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] p-6">
           <div className="flex flex-wrap items-start justify-between gap-4">
             <div className="max-w-3xl">
               <p className="text-xs font-bold uppercase tracking-wider text-[#FF6B00]">
@@ -127,7 +127,7 @@ export default async function ExamDetailExplorerPage({ params, searchParams }) {
 
             <Link
               href={`/exams/${catSlug}`}
-              className="rounded-xl border border-[#E2E8F0] bg-white px-4 py-2 text-xs font-bold text-[#0E1324] transition hover:border-[#FF6B00] hover:text-[#FF6B00]"
+              className="rounded-md border border-[#E2E8F0] bg-white px-4 py-2 text-xs font-bold text-[#0E1324] transition hover:border-[#FF6B00] hover:text-[#FF6B00]"
             >
               All {catRow.name} Exams
             </Link>
@@ -138,7 +138,7 @@ export default async function ExamDetailExplorerPage({ params, searchParams }) {
               {patternPills.map((pill) => (
                 <span
                   key={pill}
-                  className="rounded-full border border-[#E2E8F0] bg-white px-3 py-1 text-xs font-semibold text-[#0E1324]"
+                  className="rounded-md border border-[#E2E8F0] bg-white px-3 py-1 text-xs font-semibold text-[#0E1324]"
                 >
                   {pill}
                 </span>

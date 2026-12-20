@@ -74,7 +74,7 @@ export default function ExamCalculator({ onClose, paperWarm = false }) {
 
   return (
     <div
-      className={`fixed bottom-4 right-4 z-50 w-72 rounded-2xl border p-3.5 shadow-xl ${
+      className={`fixed bottom-4 right-4 z-50 w-72 rounded-lg border p-3.5 shadow-xl ${
         paperWarm
           ? 'border-[#E6DEC8] bg-[#FAF7F0] text-[#0E1324]'
           : 'border-slate-200 bg-white text-[#0E1324]'
@@ -96,7 +96,7 @@ export default function ExamCalculator({ onClose, paperWarm = false }) {
       </div>
 
       <div
-        className={`mb-2.5 rounded-xl border px-3 py-2 text-right font-mono ${
+        className={`mb-2.5 rounded-md border px-3 py-2 text-right font-mono ${
           paperWarm
             ? 'border-[#E6DEC8] bg-[#F5F0E6] text-[#0E1324]'
             : 'border-slate-200 bg-slate-50 text-[#0E1324]'

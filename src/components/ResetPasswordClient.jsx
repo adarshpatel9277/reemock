@@ -84,13 +84,13 @@ export default function ResetPasswordClient() {
         </p>
 
         {error && (
-          <div className="mt-4 rounded-xl border border-rose-200 bg-rose-50 px-3.5 py-3 text-xs font-medium text-rose-700">
+          <div className="mt-4 rounded-md border border-rose-200 bg-rose-50 px-3.5 py-3 text-xs font-medium text-rose-700">
             {error}
           </div>
         )}
 
         {success && (
-          <div className="mt-4 flex items-start gap-2 rounded-xl border border-emerald-200 bg-emerald-50 px-3.5 py-3 text-xs font-medium text-emerald-800">
+          <div className="mt-4 flex items-start gap-2 rounded-md border border-emerald-200 bg-emerald-50 px-3.5 py-3 text-xs font-medium text-emerald-800">
             <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-emerald-600" />
             <span>{success}</span>
           </div>
@@ -110,7 +110,7 @@ export default function ResetPasswordClient() {
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 placeholder="••••••••"
-                className="w-full rounded-xl border border-slate-200 bg-slate-50/70 py-2.5 pl-10 pr-10 text-sm text-[#0E1324] placeholder-slate-400 focus:border-blue-500 focus:bg-white focus:outline-none"
+                className="w-full rounded-md border border-slate-200 bg-slate-50/70 py-2.5 pl-10 pr-10 text-sm text-[#0E1324] placeholder-slate-400 focus:border-blue-500 focus:bg-white focus:outline-none"
               />
               <button
                 type="button"
@@ -140,7 +140,7 @@ export default function ResetPasswordClient() {
                 value={confirmPassword}
                 onChange={(e) => setConfirmPassword(e.target.value)}
                 placeholder="••••••••"
-                className={`w-full rounded-xl border bg-slate-50/70 py-2.5 pl-10 pr-10 text-sm text-[#0E1324] placeholder-slate-400 focus:bg-white focus:outline-none ${
+                className={`w-full rounded-md border bg-slate-50/70 py-2.5 pl-10 pr-10 text-sm text-[#0E1324] placeholder-slate-400 focus:bg-white focus:outline-none ${
                   mismatch
                     ? 'border-rose-400 focus:border-rose-500'
                     : 'border-slate-200 focus:border-blue-500'
@@ -169,7 +169,7 @@ export default function ResetPasswordClient() {
           <button
             type="submit"
             disabled={loading || mismatch}
-            className="flex w-full items-center justify-center gap-2 rounded-xl bg-[#FF6B00] px-4 py-2.5 text-sm font-semibold text-white shadow-md shadow-orange-500/20 transition hover:bg-[#EA580C] disabled:opacity-50"
+            className="flex w-full items-center justify-center gap-2 rounded-md bg-[#FF6B00] px-4 py-2.5 text-sm font-semibold text-white shadow-md shadow-orange-500/20 transition hover:bg-[#EA580C] disabled:opacity-50"
           >
             <span>{loading ? 'Updating...' : 'Update Password'}</span>
             <ArrowRight className="h-4 w-4" />

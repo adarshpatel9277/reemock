@@ -162,8 +162,15 @@ export default async function ProfilePage() {
         full_name: syncedProfile.full_name || fallbackName,
         avatar_url: syncedProfile.avatar_url || googleAvatar || '',
         target_exam: syncedProfile.target_exam || 'SSC CGL',
+        target_track: syncedProfile.target_track || 'competitive',
+        target_categories: Array.isArray(syncedProfile.target_categories)
+          ? syncedProfile.target_categories
+          : [],
+        target_course: syncedProfile.target_course || '',
+        target_semester: syncedProfile.target_semester || 1,
         phone: syncedProfile.phone || '',
-        preferred_lang: syncedProfile.preferred_lang || 'en',
+        preferred_lang:
+          syncedProfile.preferred_language || syncedProfile.preferred_lang || 'en',
         referral_code: syncedProfile.referral_code || '',
       }}
       stats={{

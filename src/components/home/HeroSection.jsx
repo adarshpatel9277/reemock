@@ -61,7 +61,7 @@ export default function HeroSection() {
             <Link
               href={settings.hero_cta_link ?? '/mocks'}
               style={{ backgroundColor: 'var(--brand-accent, #FF6B00)' }}
-              className="inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-semibold text-white shadow-md shadow-orange-500/20 transition hover:opacity-95"
+              className="inline-flex items-center gap-2 rounded-md px-6 py-3 text-sm font-semibold text-white shadow-md shadow-orange-500/20 transition hover:opacity-95"
             >
               <span>{settings.hero_cta_text ?? 'Explore Mock Tests'}</span>
               <ArrowRight className="h-4 w-4" />
@@ -73,7 +73,7 @@ export default function HeroSection() {
                 setSelectedOpt(null);
                 setDemoOpen(true);
               }}
-              className="inline-flex items-center gap-2.5 rounded-full px-3 py-2 text-sm font-semibold text-[#0E1324] transition hover:bg-[#F8FAFC]"
+              className="inline-flex items-center gap-2.5 rounded-md px-3 py-2 text-sm font-semibold text-[#0E1324] transition hover:bg-[#F8FAFC]"
             >
               <span className="flex h-8 w-8 items-center justify-center rounded-full border border-slate-300 bg-[#F8FAFC] text-[#0E1324]">
                 <Play className="h-3.5 w-3.5 fill-[#0E1324]" />
@@ -96,7 +96,7 @@ export default function HeroSection() {
           onClick={() => setDemoOpen(false)}
         >
           <div
-            className="w-full max-w-lg rounded-2xl border border-slate-200 bg-white p-6 shadow-2xl"
+            className="w-full max-w-lg rounded-lg border border-slate-200 bg-white p-6 shadow-2xl"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-center justify-between border-b border-slate-100 pb-3">
@@ -150,7 +150,7 @@ export default function HeroSection() {
                     key={idx}
                     type="button"
                     onClick={() => setSelectedOpt(idx)}
-                    className={`rounded-xl border px-3 py-2.5 text-left text-sm transition ${btnStyle}`}
+                    className={`rounded-md border px-3 py-2.5 text-left text-sm transition ${btnStyle}`}
                   >
                     <span className="mr-2 font-bold text-slate-400">
                       {String.fromCharCode(65 + idx)}.
@@ -162,7 +162,7 @@ export default function HeroSection() {
             </div>
 
             {selectedOpt !== null && (
-              <div className="mt-4 flex items-start gap-2 rounded-xl border border-emerald-200 bg-emerald-50 p-3 text-xs text-emerald-900">
+              <div className="mt-4 flex items-start gap-2 rounded-md border border-emerald-200 bg-emerald-50 p-3 text-xs text-emerald-900">
                 <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-emerald-600" />
                 <span>{DEMO_QUESTION.explanation}</span>
               </div>
@@ -172,14 +172,14 @@ export default function HeroSection() {
               <button
                 type="button"
                 onClick={() => setDemoOpen(false)}
-                className="rounded-full border border-slate-200 px-4 py-2 text-xs font-semibold text-slate-600 hover:bg-[#F8FAFC]"
+                className="rounded-md border border-slate-200 px-4 py-2 text-xs font-semibold text-slate-600 hover:bg-[#F8FAFC]"
               >
                 Close
               </button>
               <Link
                 href="/mocks"
                 style={{ backgroundColor: 'var(--brand-accent, #FF6B00)' }}
-                className="inline-flex items-center gap-1.5 rounded-full px-5 py-2 text-xs font-semibold text-white hover:opacity-95"
+                className="inline-flex items-center gap-1.5 rounded-md px-5 py-2 text-xs font-semibold text-white hover:opacity-95"
               >
                 <span>Open Full Mock Tests</span>
                 <ArrowRight className="h-3.5 w-3.5" />

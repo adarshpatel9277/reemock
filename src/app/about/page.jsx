@@ -71,10 +71,10 @@ export default function AboutPage() {
       <main className="mx-auto w-full max-w-4xl flex-1 px-4 py-10 sm:px-6 sm:py-14">
         <div className="border-b border-[#E2E8F0] pb-8">
           <div className="flex flex-wrap items-center gap-2.5">
-            <span className="inline-block rounded-full bg-[#FFF7ED] px-3 py-1 text-xs font-bold text-[#FF6B00]">
+            <span className="inline-block rounded-md bg-[#FFF7ED] px-3 py-1 text-xs font-bold text-[#FF6B00]">
               About {SITE_NAME}
             </span>
-            <span className="inline-block rounded-full border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-1 text-xs font-medium text-slate-600">
+            <span className="inline-block rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-1 text-xs font-medium text-slate-600">
               Last Updated: {LAST_UPDATED}
             </span>
           </div>
@@ -100,7 +100,7 @@ export default function AboutPage() {
             ].map((stat) => (
               <div
                 key={stat.label}
-                className="rounded-2xl border border-[#E2E8F0] bg-[#F8FAFC] p-4 text-center"
+                className="rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] p-4 text-center"
               >
                 <p className="text-xl font-extrabold text-[#0E1324]">
                   {stat.value}
@@ -123,9 +123,9 @@ export default function AboutPage() {
               return (
                 <div
                   key={item.title}
-                  className="rounded-2xl border border-[#E2E8F0] bg-[#F8FAFC] p-5"
+                  className="rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] p-5"
                 >
-                  <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-white text-[#FF6B00] border border-[#E2E8F0]">
+                  <div className="flex h-9 w-9 items-center justify-center rounded-md bg-white text-[#FF6B00] border border-[#E2E8F0]">
                     <Icon className="h-4.5 w-4.5" />
                   </div>
                   <h3 className="mt-3 text-sm font-extrabold text-[#0E1324]">
@@ -139,7 +139,7 @@ export default function AboutPage() {
             })}
           </div>
 
-          <div className="rounded-2xl border border-[#E2E8F0] bg-white p-5">
+          <div className="rounded-lg border border-[#E2E8F0] bg-white p-5">
             <p className="text-xs font-bold uppercase tracking-wider text-slate-500">
               8 Competitive Exam Categories Covered
             </p>
@@ -147,7 +147,7 @@ export default function AboutPage() {
               {CATEGORIES.map((cat) => (
                 <span
                   key={cat}
-                  className="rounded-full border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-1 text-xs font-semibold text-[#0E1324]"
+                  className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-1 text-xs font-semibold text-[#0E1324]"
                 >
                   {cat}
                 </span>
@@ -158,7 +158,7 @@ export default function AboutPage() {
           <div className="grid gap-4 sm:grid-cols-2">
             <Link
               href="/speed-maths"
-              className="flex items-start gap-3 rounded-2xl border border-[#E2E8F0] bg-white p-5 transition hover:border-[#FF6B00]"
+              className="flex items-start gap-3 rounded-lg border border-[#E2E8F0] bg-white p-5 transition hover:border-[#FF6B00]"
             >
               <Calculator className="mt-0.5 h-5 w-5 shrink-0 text-[#FF6B00]" />
               <div>
@@ -170,7 +170,7 @@ export default function AboutPage() {
             </Link>
             <Link
               href="/typing-test"
-              className="flex items-start gap-3 rounded-2xl border border-[#E2E8F0] bg-white p-5 transition hover:border-[#FF6B00]"
+              className="flex items-start gap-3 rounded-lg border border-[#E2E8F0] bg-white p-5 transition hover:border-[#FF6B00]"
             >
               <Keyboard className="mt-0.5 h-5 w-5 shrink-0 text-[#FF6B00]" />
               <div>
@@ -185,7 +185,7 @@ export default function AboutPage() {
           </div>
         </section>
 
-        <section className="mt-10 rounded-2xl border border-[#FF6B00]/30 bg-[#FFF7ED] p-6">
+        <section className="mt-10 rounded-lg border border-[#FF6B00]/30 bg-[#FFF7ED] p-6">
           <div className="flex items-center gap-2 text-[#FF6B00]">
             <Sparkles className="h-4.5 w-4.5" />
             <h2 className="text-lg font-extrabold text-[#0E1324]">
@@ -203,7 +203,7 @@ export default function AboutPage() {
           </p>
         </section>
 
-        <section className="mt-10 rounded-2xl border border-[#E2E8F0] bg-[#F8FAFC] p-5">
+        <section className="mt-10 rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] p-5">
           <div className="flex items-start gap-3">
             <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-[#0E1324]" />
             <div>
@@ -224,14 +224,14 @@ export default function AboutPage() {
         <div className="mt-10 flex flex-wrap gap-3">
           <Link
             href="/exams"
-            className="inline-flex items-center gap-2 rounded-xl bg-[#FF6B00] px-6 py-3 text-sm font-bold text-white transition hover:bg-[#E65C00]"
+            className="inline-flex items-center gap-2 rounded-md bg-[#FF6B00] px-6 py-3 text-sm font-bold text-white transition hover:bg-[#E65C00]"
           >
             <BookOpen className="h-4 w-4" />
             <span>Explore Mock Tests</span>
           </Link>
           <Link
             href="/contact"
-            className="inline-flex items-center gap-2 rounded-xl border border-[#E2E8F0] bg-white px-6 py-3 text-sm font-bold text-[#0E1324] transition hover:border-[#FF6B00] hover:text-[#FF6B00]"
+            className="inline-flex items-center gap-2 rounded-md border border-[#E2E8F0] bg-white px-6 py-3 text-sm font-bold text-[#0E1324] transition hover:border-[#FF6B00] hover:text-[#FF6B00]"
           >
             <span>Contact Us</span>
           </Link>

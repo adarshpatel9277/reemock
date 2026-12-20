@@ -69,19 +69,19 @@ function MiniBarChart({
   const barW = Math.max(4, Math.min(28, barSlot * 0.68));
 
   return (
-    <div className="rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-xs">
+    <div className="rounded-lg border border-[#E2E8F0] bg-white p-5 shadow-xs">
       <div className="flex items-start justify-between gap-2">
         <div>
           <h3 className="text-sm font-extrabold text-[#0E1324]">{title}</h3>
           <p className="text-xs text-slate-500">{subtitle}</p>
         </div>
-        <span className="rounded-full bg-[#F8FAFC] px-2.5 py-1 text-xs font-extrabold text-[#0E1324]">
+        <span className="rounded-md bg-[#F8FAFC] px-2.5 py-1 text-xs font-extrabold text-[#0E1324]">
           {totalVal} {valueLabel}
         </span>
       </div>
 
       {series.length === 0 ? (
-        <div className="mt-4 flex h-32 items-center justify-center rounded-xl border border-dashed border-slate-200 bg-[#F8FAFC] text-xs text-slate-500">
+        <div className="mt-4 flex h-32 items-center justify-center rounded-md border border-dashed border-slate-200 bg-[#F8FAFC] text-xs text-slate-500">
           No activity recorded in this date window.
         </div>
       ) : (
@@ -182,7 +182,7 @@ export default function AdminOverviewClient({
           </p>
         </div>
 
-        <div className="flex flex-wrap items-center gap-2 rounded-2xl border border-[#E2E8F0] bg-white p-2 shadow-xs">
+        <div className="flex flex-wrap items-center gap-2 rounded-lg border border-[#E2E8F0] bg-white p-2 shadow-xs">
           <Calendar className="ml-1.5 h-4 w-4 text-[#FF6B00]" />
           {[
             { key: 'today', label: 'Today' },
@@ -193,7 +193,7 @@ export default function AdminOverviewClient({
               key={opt.key}
               type="button"
               onClick={() => selectRange(opt.key)}
-              className={`rounded-xl px-3 py-1.5 text-xs font-bold transition ${
+              className={`rounded-md px-3 py-1.5 text-xs font-bold transition ${
                 rangeKey === opt.key
                   ? 'bg-[#0E1324] text-white'
                   : 'text-slate-600 hover:bg-[#F8FAFC] hover:text-[#0E1324]'
@@ -222,7 +222,7 @@ export default function AdminOverviewClient({
               type="button"
               onClick={() => selectRange('custom')}
               disabled={!fromInput || !toInput}
-              className="rounded-xl bg-[#FF6B00] px-3 py-1.5 text-xs font-bold text-white hover:bg-[#EA580C] disabled:opacity-40"
+              className="rounded-md bg-[#FF6B00] px-3 py-1.5 text-xs font-bold text-white hover:bg-[#EA580C] disabled:opacity-40"
             >
               Apply
             </button>
@@ -232,7 +232,7 @@ export default function AdminOverviewClient({
 
       {/* Live KPIs + #17 Unique Questions vs Exam Mappings */}
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6">
-        <div className="rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-xs">
+        <div className="rounded-lg border border-[#E2E8F0] bg-white p-5 shadow-xs">
           <div className="flex items-center gap-2 text-xs font-semibold text-slate-500">
             <Database className="h-4 w-4 text-[#FF6B00]" />
             <span>Unique Questions</span>
@@ -245,7 +245,7 @@ export default function AdminOverviewClient({
           </p>
         </div>
 
-        <div className="rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-xs">
+        <div className="rounded-lg border border-[#E2E8F0] bg-white p-5 shadow-xs">
           <div className="flex items-center gap-2 text-xs font-semibold text-slate-500">
             <Layers className="h-4 w-4 text-blue-600" />
             <span>Exam Mappings (#17)</span>
@@ -258,7 +258,7 @@ export default function AdminOverviewClient({
           </p>
         </div>
 
-        <div className="rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-xs">
+        <div className="rounded-lg border border-[#E2E8F0] bg-white p-5 shadow-xs">
           <div className="flex items-center gap-2 text-xs font-semibold text-slate-500">
             <Activity className="h-4 w-4 text-emerald-600" />
             <span>Range Attempts</span>
@@ -271,7 +271,7 @@ export default function AdminOverviewClient({
           </p>
         </div>
 
-        <div className="rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-xs">
+        <div className="rounded-lg border border-[#E2E8F0] bg-white p-5 shadow-xs">
           <div className="flex items-center gap-2 text-xs font-semibold text-slate-500">
             <Flag className="h-4 w-4 text-rose-600" />
             <span>Open Reports</span>
@@ -286,7 +286,7 @@ export default function AdminOverviewClient({
 
         {isAdmin && (
           <>
-            <div className="rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-xs">
+            <div className="rounded-lg border border-[#E2E8F0] bg-white p-5 shadow-xs">
               <div className="flex items-center gap-2 text-xs font-semibold text-slate-500">
                 <Users className="h-4 w-4 text-[#0E1324]" />
                 <span>Total Learners</span>
@@ -299,7 +299,7 @@ export default function AdminOverviewClient({
               </p>
             </div>
 
-            <div className="rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-xs">
+            <div className="rounded-lg border border-[#E2E8F0] bg-white p-5 shadow-xs">
               <div className="flex items-center gap-2 text-xs font-semibold text-slate-500">
                 <IndianRupee className="h-4 w-4 text-emerald-600" />
                 <span>Paid Revenue</span>
@@ -338,7 +338,7 @@ export default function AdminOverviewClient({
           color="#2563EB"
           valueLabel="questions"
         />
-        <div className="flex flex-col justify-between rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-xs">
+        <div className="flex flex-col justify-between rounded-lg border border-[#E2E8F0] bg-white p-5 shadow-xs">
           <div>
             <div className="flex items-center justify-between gap-2">
               <div>
@@ -349,7 +349,7 @@ export default function AdminOverviewClient({
                   Submitted attempts vs total started attempts in range
                 </p>
               </div>
-              <span className="inline-flex items-center gap-1 rounded-full bg-emerald-50 px-3 py-1 text-xs font-extrabold text-emerald-700">
+              <span className="inline-flex items-center gap-1 rounded-md bg-emerald-50 px-3 py-1 text-xs font-extrabold text-emerald-700">
                 <CheckCircle2 className="h-3.5 w-3.5" />
                 {kpis.completionRate}%
               </span>
@@ -363,7 +363,7 @@ export default function AdminOverviewClient({
                 />
               </div>
               <div className="grid grid-cols-3 gap-3 pt-2 text-center">
-                <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-3">
+                <div className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-3">
                   <p className="text-lg font-extrabold text-[#0E1324]">
                     {kpis.rangeAttempts}
                   </p>
@@ -371,7 +371,7 @@ export default function AdminOverviewClient({
                     Started
                   </p>
                 </div>
-                <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-3">
+                <div className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-3">
                   <p className="text-lg font-extrabold text-emerald-700">
                     {kpis.rangeSubmitted}
                   </p>
@@ -379,7 +379,7 @@ export default function AdminOverviewClient({
                     Submitted
                   </p>
                 </div>
-                <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-3">
+                <div className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-3">
                   <p className="text-lg font-extrabold text-amber-600">
                     {Math.max(0, kpis.rangeAttempts - kpis.rangeSubmitted)}
                   </p>
@@ -405,7 +405,7 @@ export default function AdminOverviewClient({
               <Link
                 key={card.href}
                 href={card.href}
-                className="group flex h-full flex-col justify-between rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-xs transition hover:border-[#FF6B00]"
+                className="group flex h-full flex-col justify-between rounded-lg border border-[#E2E8F0] bg-white p-5 shadow-xs transition hover:border-[#FF6B00]"
               >
                 <div>
                   <Icon className={`h-6 w-6 ${card.accent}`} />

@@ -35,8 +35,8 @@ export default async function TestPage({ params, searchParams }) {
   if (profile?.is_suspended) {
     return (
       <div className="flex min-h-screen items-center justify-center bg-[#F8FAFC] p-4">
-        <div className="w-full max-w-md rounded-2xl border border-rose-200 bg-white p-8 text-center shadow-sm">
-          <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl bg-rose-50 text-rose-600">
+        <div className="w-full max-w-md rounded-lg border border-rose-200 bg-white p-8 text-center shadow-sm">
+          <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-lg bg-rose-50 text-rose-600">
             <Ban className="h-6 w-6" />
           </div>
           <h1 className="mt-4 text-xl font-extrabold text-[#0E1324]">
@@ -56,13 +56,13 @@ export default async function TestPage({ params, searchParams }) {
           <div className="mt-6 flex justify-center gap-3">
             <Link
               href="/contact"
-              className="rounded-xl bg-[#FF6B00] px-4 py-2 text-xs font-bold text-white hover:bg-[#EA580C]"
+              className="rounded-md bg-[#FF6B00] px-4 py-2 text-xs font-bold text-white hover:bg-[#EA580C]"
             >
               Contact Support
             </Link>
             <Link
               href="/dashboard"
-              className="rounded-xl border border-[#E2E8F0] px-4 py-2 text-xs font-bold text-[#0E1324]"
+              className="rounded-md border border-[#E2E8F0] px-4 py-2 text-xs font-bold text-[#0E1324]"
             >
               Back to Dashboard
             </Link>
@@ -264,7 +264,7 @@ export default async function TestPage({ params, searchParams }) {
       test={test}
       questions={questions}
       userId={user.id}
-      initialLang={profile?.preferred_lang ?? 'en'}
+      initialLang={profile?.preferred_language || profile?.preferred_lang || 'en'}
       initialBookmarkedIds={initialBookmarkedIds}
       isReattempt={isReattempt}
       challengeSummary={challengeSummary}

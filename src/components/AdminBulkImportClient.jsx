@@ -211,7 +211,7 @@ export default function AdminBulkImportClient({
 
         <Link
           href="/admin/questions"
-          className="inline-flex items-center gap-1.5 rounded-xl border border-[#E2E8F0] bg-white px-4 py-2 text-xs font-bold text-[#0E1324] hover:border-[#FF6B00]"
+          className="inline-flex items-center gap-1.5 rounded-md border border-[#E2E8F0] bg-white px-4 py-2 text-xs font-bold text-[#0E1324] hover:border-[#FF6B00]"
         >
           <span>Back to Question Bank</span>
           <ArrowRight className="h-3.5 w-3.5" />
@@ -219,7 +219,7 @@ export default function AdminBulkImportClient({
       </div>
 
       {/* Step 1: Downloadable Templates */}
-      <section className="rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-xs">
+      <section className="rounded-lg border border-[#E2E8F0] bg-white p-6 shadow-xs">
         <h2 className="text-base font-extrabold text-[#0E1324]">
           Step 1: Download Import Template
         </h2>
@@ -232,7 +232,7 @@ export default function AdminBulkImportClient({
           <button
             type="button"
             onClick={handleDownloadXlsxTemplate}
-            className="inline-flex items-center gap-1.5 rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-2 text-xs font-bold text-emerald-800 hover:bg-emerald-100"
+            className="inline-flex items-center gap-1.5 rounded-md border border-emerald-200 bg-emerald-50 px-4 py-2 text-xs font-bold text-emerald-800 hover:bg-emerald-100"
           >
             <FileSpreadsheet className="h-4 w-4" />
             <span>Download Excel (.xlsx) Template</span>
@@ -246,7 +246,7 @@ export default function AdminBulkImportClient({
                 'text/csv;charset=utf-8;'
               )
             }
-            className="inline-flex items-center gap-1.5 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-4 py-2 text-xs font-bold text-[#0E1324] hover:border-[#FF6B00]"
+            className="inline-flex items-center gap-1.5 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-4 py-2 text-xs font-bold text-[#0E1324] hover:border-[#FF6B00]"
           >
             <Download className="h-4 w-4 text-[#FF6B00]" />
             <span>Download CSV Template</span>
@@ -260,7 +260,7 @@ export default function AdminBulkImportClient({
                 'application/json'
               )
             }
-            className="inline-flex items-center gap-1.5 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-4 py-2 text-xs font-bold text-[#0E1324] hover:border-[#FF6B00]"
+            className="inline-flex items-center gap-1.5 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-4 py-2 text-xs font-bold text-[#0E1324] hover:border-[#FF6B00]"
           >
             <FileJson className="h-4 w-4 text-blue-600" />
             <span>Download JSON Template</span>
@@ -269,7 +269,7 @@ export default function AdminBulkImportClient({
       </section>
 
       {/* Step 2: Select Target Exams (#17) & Defaults */}
-      <section className="space-y-4 rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-xs">
+      <section className="space-y-4 rounded-lg border border-[#E2E8F0] bg-white p-6 shadow-xs">
         <div>
           <h2 className="flex items-center gap-2 text-base font-extrabold text-[#0E1324]">
             <Layers className="h-4 w-4 text-[#FF6B00]" />
@@ -312,7 +312,7 @@ export default function AdminBulkImportClient({
               value={defaultSubject}
               onChange={(e) => setDefaultSubject(e.target.value)}
               placeholder="e.g. General Awareness"
-              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
+              className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
             />
           </AdminField>
 
@@ -325,7 +325,7 @@ export default function AdminBulkImportClient({
               value={defaultTopic}
               onChange={(e) => setDefaultTopic(e.target.value)}
               placeholder="e.g. Indian Polity"
-              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
+              className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
             />
           </AdminField>
 
@@ -340,7 +340,7 @@ export default function AdminBulkImportClient({
             <select
               value={targetStatus}
               onChange={(e) => setTargetStatus(e.target.value)}
-              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
+              className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
             >
               {canPublish && <option value="published">Published Live</option>}
               {canPublish && <option value="approved">Approved</option>}
@@ -353,7 +353,7 @@ export default function AdminBulkImportClient({
             label="Duplicate Protection"
             helper="Skips exact matching questions already in DB."
           >
-            <label className="flex h-[40px] cursor-pointer items-center gap-2 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 text-xs font-bold text-[#0E1324]">
+            <label className="flex h-[40px] cursor-pointer items-center gap-2 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 text-xs font-bold text-[#0E1324]">
               <input
                 type="checkbox"
                 checked={skipDuplicates}
@@ -367,7 +367,7 @@ export default function AdminBulkImportClient({
       </section>
 
       {/* Step 3: Upload & Validate */}
-      <section className="space-y-4 rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-xs">
+      <section className="space-y-4 rounded-lg border border-[#E2E8F0] bg-white p-6 shadow-xs">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
             <h2 className="text-base font-extrabold text-[#0E1324]">
@@ -378,7 +378,7 @@ export default function AdminBulkImportClient({
             </p>
           </div>
 
-          <label className="inline-flex cursor-pointer items-center gap-2 rounded-xl bg-[#0E1324] px-5 py-2.5 text-xs font-bold text-white hover:bg-[#1e293b]">
+          <label className="inline-flex cursor-pointer items-center gap-2 rounded-md bg-[#0E1324] px-5 py-2.5 text-xs font-bold text-white hover:bg-[#1e293b]">
             <Upload className="h-4 w-4 text-[#FF6B00]" />
             <span>
               {parsing ? 'Validating File...' : 'Choose .xlsx / .csv / .json'}
@@ -394,7 +394,7 @@ export default function AdminBulkImportClient({
         </div>
 
         {errorMsg && (
-          <div className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-xs font-semibold text-rose-700">
+          <div className="rounded-md border border-rose-200 bg-rose-50 px-4 py-3 text-xs font-semibold text-rose-700">
             {errorMsg}
           </div>
         )}
@@ -403,13 +403,13 @@ export default function AdminBulkImportClient({
           <div className="space-y-4 border-t border-slate-100 pt-4">
             <div className="flex flex-wrap items-center justify-between gap-3">
               <div className="flex flex-wrap gap-2 text-xs font-bold">
-                <span className="rounded-full bg-[#F8FAFC] px-3 py-1 text-[#0E1324]">
+                <span className="rounded-md bg-[#F8FAFC] px-3 py-1 text-[#0E1324]">
                   File: {fileName}
                 </span>
-                <span className="rounded-full bg-emerald-50 px-3 py-1 text-emerald-700">
+                <span className="rounded-md bg-emerald-50 px-3 py-1 text-emerald-700">
                   {validRows.length} Valid Rows
                 </span>
-                <span className="rounded-full bg-rose-50 px-3 py-1 text-rose-700">
+                <span className="rounded-md bg-rose-50 px-3 py-1 text-rose-700">
                   {errorRows.length} Error Rows
                 </span>
               </div>
@@ -418,7 +418,7 @@ export default function AdminBulkImportClient({
                 type="button"
                 disabled={importing || validRows.length === 0}
                 onClick={handleConfirmImport}
-                className="inline-flex items-center gap-2 rounded-xl bg-[#FF6B00] px-5 py-2.5 text-xs font-bold text-white shadow-sm hover:bg-[#EA580C] disabled:opacity-50"
+                className="inline-flex items-center gap-2 rounded-md bg-[#FF6B00] px-5 py-2.5 text-xs font-bold text-white shadow-sm hover:bg-[#EA580C] disabled:opacity-50"
               >
                 <CheckCircle2 className="h-4 w-4" />
                 <span>
@@ -430,7 +430,7 @@ export default function AdminBulkImportClient({
             </div>
 
             {errorRows.length > 0 && (
-              <div className="rounded-xl border border-rose-200 bg-rose-50 p-4">
+              <div className="rounded-md border border-rose-200 bg-rose-50 p-4">
                 <p className="flex items-center gap-1.5 text-xs font-extrabold text-rose-800">
                   <AlertTriangle className="h-4 w-4" />
                   Rows Skipped Due to Validation Errors (Showing up to 10):
@@ -446,7 +446,7 @@ export default function AdminBulkImportClient({
             )}
 
             {validRows.length > 0 && (
-              <div className="space-y-2 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-4">
+              <div className="space-y-2 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-4">
                 <p className="text-xs font-bold text-[#0E1324]">
                   Preview of Valid Questions (First 5):
                 </p>
@@ -464,7 +464,7 @@ export default function AdminBulkImportClient({
         )}
 
         {report && (
-          <div className="rounded-2xl border border-emerald-200 bg-emerald-50 p-5 text-sm text-emerald-900">
+          <div className="rounded-lg border border-emerald-200 bg-emerald-50 p-5 text-sm text-emerald-900">
             <p className="flex items-center gap-2 font-extrabold">
               <CheckCircle2 className="h-5 w-5 text-emerald-600" />
               Import Completed Successfully!

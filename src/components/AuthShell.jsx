@@ -52,7 +52,7 @@ export default function AuthShell({ children }) {
             <button
               type="button"
               onClick={handleGoBack}
-              className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-[#0E1324] transition hover:border-slate-300 hover:bg-slate-50"
+              className="inline-flex items-center gap-1.5 rounded-md border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-[#0E1324] transition hover:border-slate-300 hover:bg-slate-50"
             >
               <ArrowLeft className="h-3.5 w-3.5" />
               <span>Go Back</span>
@@ -88,7 +88,7 @@ export default function AuthShell({ children }) {
           </div>
 
           {/* Right Side: Clean White Auth Card */}
-          <div className="w-full rounded-3xl border border-slate-100 bg-white p-6 shadow-xl shadow-blue-900/5 sm:p-8">
+          <div className="w-full rounded-lg border border-slate-100 bg-white p-6 shadow-xl shadow-blue-900/5 sm:p-8">
             {children}
           </div>
         </div>

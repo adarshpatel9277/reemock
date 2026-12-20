@@ -6,7 +6,7 @@ export default function GuestModeBanner({ nextPath = '/speed-maths' }) {
     : '/login';
 
   return (
-    <div className="mb-4 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-[#E2E8F0] bg-[#FFFFFF] px-4 py-2.5 text-xs text-slate-600 shadow-xs">
+    <div className="mb-4 flex flex-wrap items-center justify-between gap-2 rounded-md border border-[#E2E8F0] bg-[#FFFFFF] px-4 py-2.5 text-xs text-slate-600 shadow-xs">
       <div className="flex items-center gap-2">
         <span
           className="inline-block h-2 w-2 shrink-0 rounded-full bg-[#FF6B00]"

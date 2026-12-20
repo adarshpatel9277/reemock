@@ -197,7 +197,7 @@ export default function AuthExperience({ initialMode = 'signin' }) {
             .from('profiles')
             .upsert({ id: data.user.id, full_name: fullName.trim() });
           await Promise.all([claimDeviceSession(), tryClaimStoredReferral()]);
-          router.push(nextPath);
+          router.push('/onboarding');
           router.refresh();
           return;
         }
@@ -320,7 +320,7 @@ export default function AuthExperience({ initialMode = 'signin' }) {
         )}
 
         {kickedFromDevice && (
-          <div className="mb-4 flex items-start gap-2.5 rounded-xl border border-amber-200 bg-amber-50 px-3.5 py-3 text-xs font-medium text-amber-800">
+          <div className="mb-4 flex items-start gap-2.5 rounded-md border border-amber-200 bg-amber-50 px-3.5 py-3 text-xs font-medium text-amber-800">
             <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0 text-amber-600" />
             <span>
               You were signed out because your account was logged in on another
@@ -330,19 +330,19 @@ export default function AuthExperience({ initialMode = 'signin' }) {
         )}
 
         {oauthFailed && !error && (
-          <div className="mb-4 rounded-xl border border-rose-200 bg-rose-50 px-3.5 py-3 text-xs font-medium text-rose-700">
+          <div className="mb-4 rounded-md border border-rose-200 bg-rose-50 px-3.5 py-3 text-xs font-medium text-rose-700">
             Google sign-in could not be completed. Please try again.
           </div>
         )}
 
         {error && (
-          <div className="mb-4 rounded-xl border border-rose-200 bg-rose-50 px-3.5 py-3 text-xs font-medium text-rose-700">
+          <div className="mb-4 rounded-md border border-rose-200 bg-rose-50 px-3.5 py-3 text-xs font-medium text-rose-700">
             {error}
           </div>
         )}
 
         {message && (
-          <div className="mb-4 flex items-start gap-2 rounded-xl border border-emerald-200 bg-emerald-50 px-3.5 py-3 text-xs font-medium text-emerald-800">
+          <div className="mb-4 flex items-start gap-2 rounded-md border border-emerald-200 bg-emerald-50 px-3.5 py-3 text-xs font-medium text-emerald-800">
             <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-emerald-600" />
             <span>{message}</span>
           </div>
@@ -362,7 +362,7 @@ export default function AuthExperience({ initialMode = 'signin' }) {
                   value={fullName}
                   onChange={(e) => setFullName(e.target.value)}
                   placeholder="Aarav Sharma"
-                  className="w-full rounded-xl border border-slate-200 bg-slate-50/70 py-2.5 pl-10 pr-3 text-sm text-[#0E1324] placeholder-slate-400 transition focus:border-blue-500 focus:bg-white focus:outline-none"
+                  className="w-full rounded-md border border-slate-200 bg-slate-50/70 py-2.5 pl-10 pr-3 text-sm text-[#0E1324] placeholder-slate-400 transition focus:border-blue-500 focus:bg-white focus:outline-none"
                 />
               </div>
             </div>
@@ -380,7 +380,7 @@ export default function AuthExperience({ initialMode = 'signin' }) {
                 value={email}
                 onChange={(e) => setEmailInput(e.target.value)}
                 placeholder="you@example.com"
-                className="w-full rounded-xl border border-slate-200 bg-slate-50/70 py-2.5 pl-10 pr-3 text-sm text-[#0E1324] placeholder-slate-400 transition focus:border-blue-500 focus:bg-white focus:outline-none"
+                className="w-full rounded-md border border-slate-200 bg-slate-50/70 py-2.5 pl-10 pr-3 text-sm text-[#0E1324] placeholder-slate-400 transition focus:border-blue-500 focus:bg-white focus:outline-none"
               />
             </div>
           </div>
@@ -399,7 +399,7 @@ export default function AuthExperience({ initialMode = 'signin' }) {
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
                   placeholder="••••••••"
-                  className="w-full rounded-xl border border-slate-200 bg-slate-50/70 py-2.5 pl-10 pr-10 text-sm text-[#0E1324] placeholder-slate-400 transition focus:border-blue-500 focus:bg-white focus:outline-none"
+                  className="w-full rounded-md border border-slate-200 bg-slate-50/70 py-2.5 pl-10 pr-10 text-sm text-[#0E1324] placeholder-slate-400 transition focus:border-blue-500 focus:bg-white focus:outline-none"
                 />
                 <button
                   type="button"
@@ -431,7 +431,7 @@ export default function AuthExperience({ initialMode = 'signin' }) {
                   value={confirmPassword}
                   onChange={(e) => setConfirmPassword(e.target.value)}
                   placeholder="••••••••"
-                  className={`w-full rounded-xl border bg-slate-50/70 py-2.5 pl-10 pr-10 text-sm text-[#0E1324] placeholder-slate-400 transition focus:bg-white focus:outline-none ${
+                  className={`w-full rounded-md border bg-slate-50/70 py-2.5 pl-10 pr-10 text-sm text-[#0E1324] placeholder-slate-400 transition focus:bg-white focus:outline-none ${
                     passwordsMismatch
                       ? 'border-rose-400 focus:border-rose-500'
                       : 'border-slate-200 focus:border-blue-500'
@@ -516,7 +516,7 @@ export default function AuthExperience({ initialMode = 'signin' }) {
           <button
             type="submit"
             disabled={loading || googleLoading || passwordsMismatch}
-            className="flex w-full items-center justify-center gap-2 rounded-xl bg-[#FF6B00] px-4 py-2.5 text-sm font-semibold text-white shadow-md shadow-orange-500/20 transition hover:bg-[#EA580C] disabled:opacity-50"
+            className="flex w-full items-center justify-center gap-2 rounded-md bg-[#FF6B00] px-4 py-2.5 text-sm font-semibold text-white shadow-md shadow-orange-500/20 transition hover:bg-[#EA580C] disabled:opacity-50"
           >
             <span>
               {loading
@@ -551,7 +551,7 @@ export default function AuthExperience({ initialMode = 'signin' }) {
                   type="button"
                   onClick={handleGoogleAuth}
                   disabled={googleLoading || loading}
-                  className="flex w-full items-center justify-center gap-2.5 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold text-[#0E1324] shadow-xs transition hover:bg-slate-50 disabled:opacity-50"
+                  className="flex w-full items-center justify-center gap-2.5 rounded-md border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold text-[#0E1324] shadow-xs transition hover:bg-slate-50 disabled:opacity-50"
                 >
                   <svg className="h-4 w-4" viewBox="0 0 24 24" aria-hidden="true">
                     <path

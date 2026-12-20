@@ -184,11 +184,11 @@ export default function MemoryRescueClient({
   if (totalCards === 0 && !sprintDone) {
     return (
       <div className="mx-auto max-w-2xl space-y-6">
-        <div className="rounded-2xl border border-[#E2E8F0] bg-[#FFFFFF] p-8 text-center shadow-xs">
-          <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-emerald-50 text-emerald-600">
+        <div className="rounded-lg border border-[#E2E8F0] bg-[#FFFFFF] p-8 text-center shadow-xs">
+          <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-lg bg-emerald-50 text-emerald-600">
             <CheckCircle2 className="h-7 w-7" />
           </div>
-          <span className="mt-4 inline-flex items-center gap-1.5 rounded-full bg-[#F3F8FF] px-3 py-1 text-xs font-bold text-[#0E1324]">
+          <span className="mt-4 inline-flex items-center gap-1.5 rounded-md bg-[#F3F8FF] px-3 py-1 text-xs font-bold text-[#0E1324]">
             <Award className="h-3.5 w-3.5 text-[#FF6B00]" />
             <span>{masteredCount} Cards Mastered</span>
           </span>
@@ -204,14 +204,14 @@ export default function MemoryRescueClient({
           <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
             <Link
               href="/dashboard"
-              className="inline-flex items-center gap-1.5 rounded-xl bg-[#FF6B00] px-5 py-2.5 text-xs font-bold text-white shadow-xs transition hover:bg-[#EA580C]"
+              className="inline-flex items-center gap-1.5 rounded-md bg-[#FF6B00] px-5 py-2.5 text-xs font-bold text-white shadow-xs transition hover:bg-[#EA580C]"
             >
               <span>Back to Dashboard</span>
               <ArrowRight className="h-3.5 w-3.5" />
             </Link>
             <Link
               href="/mocks"
-              className="inline-flex items-center gap-1.5 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-4 py-2.5 text-xs font-bold text-[#0E1324] transition hover:border-[#FF6B00] hover:text-[#FF6B00]"
+              className="inline-flex items-center gap-1.5 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-4 py-2.5 text-xs font-bold text-[#0E1324] transition hover:border-[#FF6B00] hover:text-[#FF6B00]"
             >
               <Play className="h-3.5 w-3.5 text-[#FF6B00]" />
               <span>Attempt a Mock Test</span>
@@ -226,10 +226,10 @@ export default function MemoryRescueClient({
   if (sprintDone) {
     return (
       <div className="mx-auto max-w-2xl space-y-6">
-        <div className="rounded-2xl border border-[#E2E8F0] bg-[#FFFFFF] p-7 shadow-xs">
+        <div className="rounded-lg border border-[#E2E8F0] bg-[#FFFFFF] p-7 shadow-xs">
           <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-4">
             <div>
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-[#FFF7ED] px-3 py-1 text-xs font-bold text-[#FF6B00]">
+              <span className="inline-flex items-center gap-1.5 rounded-md bg-[#FFF7ED] px-3 py-1 text-xs font-bold text-[#FF6B00]">
                 <Sparkles className="h-3.5 w-3.5" />
                 <span>5-Minute Sprint Complete</span>
               </span>
@@ -237,20 +237,20 @@ export default function MemoryRescueClient({
                 Memory Rescue Summary
               </h1>
             </div>
-            <div className="inline-flex items-center gap-1.5 rounded-xl border border-orange-200 bg-orange-50 px-3.5 py-2 text-xs font-bold text-[#C2410C]">
+            <div className="inline-flex items-center gap-1.5 rounded-md border border-orange-200 bg-orange-50 px-3.5 py-2 text-xs font-bold text-[#C2410C]">
               <Flame className="h-4 w-4 text-[#FF6B00]" />
               <span>{streakDays}-Day Streak (IST)</span>
             </div>
           </div>
 
           <div className="mt-5 grid gap-3 sm:grid-cols-3">
-            <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-4">
+            <div className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-4">
               <p className="text-xs font-semibold text-slate-500">Rescued</p>
               <p className="mt-1 text-2xl font-extrabold text-emerald-700">
                 {batchStats.rescued}/{batchStats.total}
               </p>
             </div>
-            <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-4">
+            <div className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-4">
               <p className="text-xs font-semibold text-slate-500">
                 Newly Mastered
               </p>
@@ -258,7 +258,7 @@ export default function MemoryRescueClient({
                 {batchStats.newlyMastered}
               </p>
             </div>
-            <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-4">
+            <div className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-4">
               <p className="text-xs font-semibold text-slate-500">
                 Total Mastered
               </p>
@@ -286,7 +286,7 @@ export default function MemoryRescueClient({
                 type="button"
                 disabled={loadingNextBatch}
                 onClick={handleStartAnotherBatch}
-                className="inline-flex cursor-pointer items-center gap-1.5 rounded-xl bg-[#FF6B00] px-5 py-2.5 text-xs font-bold text-white shadow-xs transition hover:bg-[#EA580C] disabled:opacity-60"
+                className="inline-flex cursor-pointer items-center gap-1.5 rounded-md bg-[#FF6B00] px-5 py-2.5 text-xs font-bold text-white shadow-xs transition hover:bg-[#EA580C] disabled:opacity-60"
               >
                 <RotateCcw className="h-3.5 w-3.5" />
                 <span>
@@ -299,7 +299,7 @@ export default function MemoryRescueClient({
 
             <Link
               href="/dashboard"
-              className="inline-flex items-center gap-1.5 rounded-xl bg-[#0E1324] px-5 py-2.5 text-xs font-bold text-white transition hover:bg-slate-800"
+              className="inline-flex items-center gap-1.5 rounded-md bg-[#0E1324] px-5 py-2.5 text-xs font-bold text-white transition hover:bg-slate-800"
             >
               <span>Back to Dashboard</span>
               <ArrowRight className="h-3.5 w-3.5" />
@@ -307,7 +307,7 @@ export default function MemoryRescueClient({
 
             <Link
               href="/mistakes"
-              className="inline-flex items-center gap-1.5 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-4 py-2.5 text-xs font-bold text-[#0E1324] transition hover:border-[#FF6B00] hover:text-[#FF6B00]"
+              className="inline-flex items-center gap-1.5 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-4 py-2.5 text-xs font-bold text-[#0E1324] transition hover:border-[#FF6B00] hover:text-[#FF6B00]"
             >
               <span>Mistake Notebook</span>
             </Link>
@@ -341,10 +341,10 @@ export default function MemoryRescueClient({
   return (
     <div className="mx-auto max-w-3xl space-y-5">
       {/* Top Progress Header */}
-      <div className="rounded-2xl border border-[#E2E8F0] bg-[#FFFFFF] p-5 shadow-xs">
+      <div className="rounded-lg border border-[#E2E8F0] bg-[#FFFFFF] p-5 shadow-xs">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="flex items-center gap-2.5">
-            <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#FFF7ED] text-[#FF6B00]">
+            <div className="flex h-9 w-9 items-center justify-center rounded-md bg-[#FFF7ED] text-[#FF6B00]">
               <Brain className="h-5 w-5" />
             </div>
             <div>
@@ -358,19 +358,19 @@ export default function MemoryRescueClient({
           </div>
 
           <div className="flex flex-wrap items-center gap-2">
-            <span className="rounded-full border border-[#E2E8F0] bg-[#F3F8FF] px-3 py-1 text-xs font-bold text-[#0E1324]">
+            <span className="rounded-md border border-[#E2E8F0] bg-[#F3F8FF] px-3 py-1 text-xs font-bold text-[#0E1324]">
               {activeStage}
             </span>
 
             {feedback?.updatedCard?.is_mastered && (
-              <span className="inline-flex items-center gap-1 rounded-full bg-emerald-100 px-3 py-1 text-xs font-extrabold text-emerald-800">
+              <span className="inline-flex items-center gap-1 rounded-md bg-emerald-100 px-3 py-1 text-xs font-extrabold text-emerald-800">
                 <Award className="h-3.5 w-3.5" />
                 <span>Mastered!</span>
               </span>
             )}
 
             {/* Strict Card-Only English / Hindi Toggle */}
-            <div className="inline-flex items-center gap-1 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-1">
+            <div className="inline-flex items-center gap-1 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-1">
               <Languages className="ml-1.5 h-3.5 w-3.5 text-[#FF6B00]" />
               <button
                 type="button"
@@ -407,7 +407,7 @@ export default function MemoryRescueClient({
       </div>
 
       {/* Main Question Card */}
-      <div className="rounded-2xl border border-[#E2E8F0] bg-[#FFFFFF] p-6 shadow-xs">
+      <div className="rounded-lg border border-[#E2E8F0] bg-[#FFFFFF] p-6 shadow-xs">
         <div className="mb-4 flex flex-wrap items-center gap-2 text-xs">
           {currentCard.subject && (
             <span className="rounded-md bg-[#F3F8FF] px-2.5 py-1 font-bold text-[#0E1324]">
@@ -450,7 +450,7 @@ export default function MemoryRescueClient({
                 type="button"
                 disabled={submitting || Boolean(feedback)}
                 onClick={() => handleSelectOption(idx)}
-                className={`flex w-full cursor-pointer items-center justify-between gap-3 rounded-xl border px-4 py-3 text-left text-sm transition disabled:cursor-default ${optionStyle}`}
+                className={`flex w-full cursor-pointer items-center justify-between gap-3 rounded-md border px-4 py-3 text-left text-sm transition disabled:cursor-default ${optionStyle}`}
               >
                 <div className="flex items-start gap-3">
                   <span
@@ -486,7 +486,7 @@ export default function MemoryRescueClient({
         {feedback && (
           <div className="mt-6 space-y-4 border-t border-slate-100 pt-5">
             <div
-              className={`flex flex-wrap items-center justify-between gap-2 rounded-xl border p-3.5 text-xs font-bold ${
+              className={`flex flex-wrap items-center justify-between gap-2 rounded-md border p-3.5 text-xs font-bold ${
                 feedback.isCorrect
                   ? 'border-emerald-200 bg-emerald-50 text-emerald-800'
                   : 'border-rose-200 bg-rose-50 text-rose-800'
@@ -503,7 +503,7 @@ export default function MemoryRescueClient({
               </span>
 
               {feedback.updatedCard?.is_mastered && (
-                <span className="inline-flex items-center gap-1 rounded-full bg-emerald-600 px-2.5 py-0.5 text-[11px] font-bold text-white">
+                <span className="inline-flex items-center gap-1 rounded-md bg-emerald-600 px-2.5 py-0.5 text-[11px] font-bold text-white">
                   <Award className="h-3 w-3" />
                   Mastered!
                 </span>
@@ -511,7 +511,7 @@ export default function MemoryRescueClient({
             </div>
 
             {explanationText && (
-              <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-4">
+              <div className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-4">
                 <p className="text-xs font-bold uppercase tracking-wider text-[#0E1324]">
                   {lang === 'hi' ? 'व्याख्या (Solution)' : 'Explanation'}
                 </p>
@@ -525,7 +525,7 @@ export default function MemoryRescueClient({
               <button
                 type="button"
                 onClick={handleNextCard}
-                className="inline-flex cursor-pointer items-center gap-1.5 rounded-xl bg-[#FF6B00] px-5 py-2.5 text-xs font-bold text-white shadow-xs transition hover:bg-[#EA580C]"
+                className="inline-flex cursor-pointer items-center gap-1.5 rounded-md bg-[#FF6B00] px-5 py-2.5 text-xs font-bold text-white shadow-xs transition hover:bg-[#EA580C]"
               >
                 <span>
                   {currentIdx + 1 < totalCards

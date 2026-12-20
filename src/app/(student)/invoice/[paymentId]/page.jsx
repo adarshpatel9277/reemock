@@ -88,7 +88,7 @@ export default async function InvoicePage({ params }) {
         <InvoicePrintButton />
       </div>
 
-      <div className="print-scorecard rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
+      <div className="print-scorecard rounded-lg border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
         {/* Header */}
         <div className="flex flex-wrap items-start justify-between gap-4 border-b border-slate-200 pb-6">
           <div>

@@ -37,10 +37,10 @@ export default async function ContactPage() {
       <main className="mx-auto w-full max-w-5xl flex-1 px-4 py-10 sm:px-6 sm:py-14">
         <div className="border-b border-[#E2E8F0] pb-6">
           <div className="flex flex-wrap items-center gap-2.5">
-            <span className="inline-block rounded-full bg-[#FFF7ED] px-3 py-1 text-xs font-bold text-[#FF6B00]">
+            <span className="inline-block rounded-md bg-[#FFF7ED] px-3 py-1 text-xs font-bold text-[#FF6B00]">
               Support &amp; Help
             </span>
-            <span className="inline-block rounded-full border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-1 text-xs font-medium text-slate-600">
+            <span className="inline-block rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-1 text-xs font-medium text-slate-600">
               Last Updated: {LAST_UPDATED}
             </span>
           </div>
@@ -57,8 +57,8 @@ export default async function ContactPage() {
         <div className="mt-8 grid gap-6 lg:grid-cols-5">
           {/* Left column: Support cards */}
           <div className="space-y-4 lg:col-span-2">
-            <div className="rounded-2xl border border-[#E2E8F0] bg-[#F8FAFC] p-5">
-              <div className="flex h-9 w-9 items-center justify-center rounded-xl border border-[#E2E8F0] bg-white text-[#FF6B00]">
+            <div className="rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] p-5">
+              <div className="flex h-9 w-9 items-center justify-center rounded-md border border-[#E2E8F0] bg-white text-[#FF6B00]">
                 <Mail className="h-4.5 w-4.5" />
               </div>
               <h2 className="mt-3 text-sm font-extrabold text-[#0E1324]">
@@ -78,8 +78,8 @@ export default async function ContactPage() {
               </div>
             </div>
 
-            <div className="rounded-2xl border border-[#E2E8F0] bg-[#F8FAFC] p-5">
-              <div className="flex h-9 w-9 items-center justify-center rounded-xl border border-[#E2E8F0] bg-white text-[#0E1324]">
+            <div className="rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] p-5">
+              <div className="flex h-9 w-9 items-center justify-center rounded-md border border-[#E2E8F0] bg-white text-[#0E1324]">
                 <Clock className="h-4.5 w-4.5" />
               </div>
               <h2 className="mt-3 text-sm font-extrabold text-[#0E1324]">
@@ -94,7 +94,7 @@ export default async function ContactPage() {
               </p>
             </div>
 
-            <div className="rounded-2xl border border-[#E2E8F0] bg-white p-5">
+            <div className="rounded-lg border border-[#E2E8F0] bg-white p-5">
               <div className="flex items-center gap-2 text-sm font-extrabold text-[#0E1324]">
                 <HelpCircle className="h-4 w-4 text-[#FF6B00]" />
                 <span>Quick Self-Help Topics</span>
@@ -121,7 +121,7 @@ export default async function ContactPage() {
               </div>
             </div>
 
-            <div className="flex items-start gap-2.5 rounded-2xl border border-[#E2E8F0] bg-[#F8FAFC] p-4 text-xs text-slate-600">
+            <div className="flex items-start gap-2.5 rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] p-4 text-xs text-slate-600">
               <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-emerald-600" />
               <span>
                 We will never ask for your password, OTP, UPI PIN, or bank

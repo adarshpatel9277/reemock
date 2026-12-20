@@ -263,7 +263,7 @@ export default function AdminQuestionEditorModal({
 
   return (
     <div className="fixed inset-0 z-50 flex items-start justify-center overflow-y-auto bg-slate-900/45 p-4 backdrop-blur-xs">
-      <div className="my-6 w-full max-w-4xl rounded-3xl border border-[#E2E8F0] bg-white p-6 shadow-2xl">
+      <div className="my-6 w-full max-w-4xl rounded-lg border border-[#E2E8F0] bg-white p-6 shadow-2xl">
         <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-4">
           <div>
             <h2 className="text-xl font-extrabold text-[#0E1324]">
@@ -279,7 +279,7 @@ export default function AdminQuestionEditorModal({
                 type="button"
                 disabled={saving}
                 onClick={handleCloneAsDraft}
-                className="inline-flex items-center gap-1 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-1.5 text-xs font-bold text-[#0E1324] hover:border-[#FF6B00]"
+                className="inline-flex items-center gap-1 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-1.5 text-xs font-bold text-[#0E1324] hover:border-[#FF6B00]"
               >
                 <Copy className="h-3.5 w-3.5" /> Clone as Draft
               </button>
@@ -287,7 +287,7 @@ export default function AdminQuestionEditorModal({
             <button
               type="button"
               onClick={onClose}
-              className="rounded-xl border border-[#E2E8F0] p-2 text-slate-500 hover:text-[#0E1324]"
+              className="rounded-md border border-[#E2E8F0] p-2 text-slate-500 hover:text-[#0E1324]"
             >
               <X className="h-4 w-4" />
             </button>
@@ -295,14 +295,14 @@ export default function AdminQuestionEditorModal({
         </div>
 
         {errorMsg && (
-          <div className="mt-4 rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-xs font-semibold text-rose-700">
+          <div className="mt-4 rounded-md border border-rose-200 bg-rose-50 px-4 py-3 text-xs font-semibold text-rose-700">
             {errorMsg}
           </div>
         )}
 
         <form onSubmit={handleSubmit} className="mt-5 space-y-6">
           {/* #17 Multi-Exam Mapping Pills */}
-          <div className="rounded-2xl border border-orange-200 bg-[#FFF7ED]/50 p-4">
+          <div className="rounded-lg border border-orange-200 bg-[#FFF7ED]/50 p-4">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <span className="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wide text-[#FF6B00]">
                 <Layers className="h-4 w-4" />
@@ -346,7 +346,7 @@ export default function AdminQuestionEditorModal({
                 value={subject}
                 onChange={(e) => setSubject(e.target.value)}
                 placeholder="e.g. Quantitative Aptitude"
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
               />
             </AdminField>
             <AdminField label="Chapter / Topic">
@@ -355,7 +355,7 @@ export default function AdminQuestionEditorModal({
                 value={topic}
                 onChange={(e) => setTopic(e.target.value)}
                 placeholder="e.g. Percentage"
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
               />
             </AdminField>
             <AdminField label="Subtopic (Optional)">
@@ -364,14 +364,14 @@ export default function AdminQuestionEditorModal({
                 value={subtopic}
                 onChange={(e) => setSubtopic(e.target.value)}
                 placeholder="e.g. Successive Change"
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
               />
             </AdminField>
             <AdminField label="Difficulty">
               <select
                 value={difficulty}
                 onChange={(e) => setDifficulty(e.target.value)}
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
               >
                 <option value="easy">Easy</option>
                 <option value="moderate">Moderate</option>
@@ -382,7 +382,7 @@ export default function AdminQuestionEditorModal({
               <select
                 value={status}
                 onChange={(e) => setStatus(e.target.value)}
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
               >
                 {STATUS_OPTIONS.map((opt) => (
                   <option
@@ -402,7 +402,7 @@ export default function AdminQuestionEditorModal({
               <select
                 value={correctOpt}
                 onChange={(e) => setCorrectOpt(Number(e.target.value))}
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
               >
                 <option value={0}>Option A</option>
                 <option value={1}>Option B</option>
@@ -416,7 +416,7 @@ export default function AdminQuestionEditorModal({
                 value={tagsText}
                 onChange={(e) => setTagsText(e.target.value)}
                 placeholder="tcs-pattern, arithmetic, high-yield"
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
               />
             </AdminField>
           </div>
@@ -431,7 +431,7 @@ export default function AdminQuestionEditorModal({
                 value={reviewerComment}
                 onChange={(e) => setReviewerComment(e.target.value)}
                 placeholder="Note on verification, answer key check, or translation fix"
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
               />
             </AdminField>
           )}
@@ -444,7 +444,7 @@ export default function AdminQuestionEditorModal({
                 value={passageEn}
                 onChange={(e) => setPassageEn(e.target.value)}
                 placeholder="Optional shared reading or DI passage in English..."
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-sm text-[#0E1324]"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-sm text-[#0E1324]"
               />
             </AdminField>
             <AdminField label="Comprehension Passage (Hindi - Optional)">
@@ -453,7 +453,7 @@ export default function AdminQuestionEditorModal({
                 value={passageHi}
                 onChange={(e) => setPassageHi(e.target.value)}
                 placeholder="Optional Hindi passage text..."
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-sm text-[#0E1324]"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-sm text-[#0E1324]"
               />
             </AdminField>
           </div>
@@ -484,7 +484,7 @@ export default function AdminQuestionEditorModal({
             </div>
 
             {duplicates.length > 0 && (
-              <div className="rounded-xl border border-amber-200 bg-amber-50 p-3 text-xs text-amber-900">
+              <div className="rounded-md border border-amber-200 bg-amber-50 p-3 text-xs text-amber-900">
                 <p className="flex items-center gap-1.5 font-bold">
                   <AlertTriangle className="h-3.5 w-3.5" />
                   Possible existing similar question(s) in bank:
@@ -507,7 +507,7 @@ export default function AdminQuestionEditorModal({
                   value={qEn}
                   onChange={(e) => setQEn(e.target.value)}
                   placeholder="Enter question statement (supports $...$ math expressions)..."
-                  className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-sm text-[#0E1324]"
+                  className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-sm text-[#0E1324]"
                 />
               </AdminField>
               <AdminField label="Question Text (Hindi - Optional)">
@@ -516,13 +516,13 @@ export default function AdminQuestionEditorModal({
                   value={qHi}
                   onChange={(e) => setQHi(e.target.value)}
                   placeholder="Optional Hindi translation..."
-                  className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-sm text-[#0E1324]"
+                  className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-sm text-[#0E1324]"
                 />
               </AdminField>
             </div>
 
             {showMathPreview && qEn && (
-              <div className="rounded-xl border border-blue-200 bg-[#F3F8FF] p-3 text-xs text-[#0E1324]">
+              <div className="rounded-md border border-blue-200 bg-[#F3F8FF] p-3 text-xs text-[#0E1324]">
                 <span className="font-bold text-blue-700">Math Preview: </span>
                 {formatMathPreview(qEn)}
               </div>
@@ -547,7 +547,7 @@ export default function AdminQuestionEditorModal({
                     setOptsEn(next);
                   }}
                   placeholder={`Option ${String.fromCharCode(65 + i)}`}
-                  className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
+                  className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
                 />
               ))}
             </div>
@@ -566,7 +566,7 @@ export default function AdminQuestionEditorModal({
                     setOptsHi(next);
                   }}
                   placeholder={`Option ${String.fromCharCode(65 + i)} (Hindi)`}
-                  className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
+                  className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
                 />
               ))}
             </div>
@@ -581,9 +581,9 @@ export default function AdminQuestionEditorModal({
                   value={imageUrl}
                   onChange={(e) => setImageUrl(e.target.value)}
                   placeholder="https://..."
-                  className="min-w-0 flex-1 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
+                  className="min-w-0 flex-1 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
                 />
-                <label className="inline-flex shrink-0 cursor-pointer items-center gap-1.5 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-xs font-bold text-[#0E1324] hover:border-[#FF6B00]">
+                <label className="inline-flex shrink-0 cursor-pointer items-center gap-1.5 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-xs font-bold text-[#0E1324] hover:border-[#FF6B00]">
                   <ImagePlus className="h-4 w-4 text-[#FF6B00]" />
                   <span>{uploadingImage ? 'Uploading...' : 'Upload'}</span>
                   <input
@@ -603,7 +603,7 @@ export default function AdminQuestionEditorModal({
                 value={videoUrl}
                 onChange={(e) => setVideoUrl(e.target.value)}
                 placeholder="https://youtube.com/watch?v=..."
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
               />
             </AdminField>
 
@@ -613,7 +613,7 @@ export default function AdminQuestionEditorModal({
                 value={expEn}
                 onChange={(e) => setExpEn(e.target.value)}
                 placeholder="Step-by-step detailed solution..."
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-sm text-[#0E1324]"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-sm text-[#0E1324]"
               />
             </AdminField>
             <AdminField label="Detailed Explanation (Hindi - Optional)">
@@ -622,13 +622,13 @@ export default function AdminQuestionEditorModal({
                 value={expHi}
                 onChange={(e) => setExpHi(e.target.value)}
                 placeholder="Optional Hindi explanation..."
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-sm text-[#0E1324]"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-sm text-[#0E1324]"
               />
             </AdminField>
           </div>
 
           {/* #18 Pro Solution Fields */}
-          <div className="space-y-4 rounded-2xl border border-[#E2E8F0] bg-[#F8FAFC] p-4">
+          <div className="space-y-4 rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] p-4">
             <p className="flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wide text-[#0E1324]">
               <Sparkles className="h-4 w-4 text-[#FF6B00]" />
               <span>Pro Solution Enhancements (#18)</span>
@@ -640,7 +640,7 @@ export default function AdminQuestionEditorModal({
                   value={shortcutEn}
                   onChange={(e) => setShortcutEn(e.target.value)}
                   placeholder="Fast mental shortcut or option elimination trick"
-                  className="w-full rounded-xl border border-[#E2E8F0] bg-white px-3 py-2 text-sm text-[#0E1324]"
+                  className="w-full rounded-md border border-[#E2E8F0] bg-white px-3 py-2 text-sm text-[#0E1324]"
                 />
               </AdminField>
               <AdminField label="Shortcut / Exam Trick (Hindi - Optional)">
@@ -649,7 +649,7 @@ export default function AdminQuestionEditorModal({
                   value={shortcutHi}
                   onChange={(e) => setShortcutHi(e.target.value)}
                   placeholder="Optional Hindi shortcut trick"
-                  className="w-full rounded-xl border border-[#E2E8F0] bg-white px-3 py-2 text-sm text-[#0E1324]"
+                  className="w-full rounded-md border border-[#E2E8F0] bg-white px-3 py-2 text-sm text-[#0E1324]"
                 />
               </AdminField>
               <AdminField label="Key Formula (Optional)">
@@ -658,11 +658,11 @@ export default function AdminQuestionEditorModal({
                   value={formula}
                   onChange={(e) => setFormula(e.target.value)}
                   placeholder="e.g. Net % = a + b + (ab)/100"
-                  className="w-full rounded-xl border border-[#E2E8F0] bg-white px-3 py-2 font-mono text-xs text-[#0E1324]"
+                  className="w-full rounded-md border border-[#E2E8F0] bg-white px-3 py-2 font-mono text-xs text-[#0E1324]"
                 />
               </AdminField>
               <AdminField label="Estimated Solving Time">
-                <div className="flex items-center overflow-hidden rounded-xl border border-[#E2E8F0] bg-white">
+                <div className="flex items-center overflow-hidden rounded-md border border-[#E2E8F0] bg-white">
                   <input
                     type="number"
                     min={5}
@@ -682,7 +682,7 @@ export default function AdminQuestionEditorModal({
                   value={commonMistakeEn}
                   onChange={(e) => setCommonMistakeEn(e.target.value)}
                   placeholder="Typical trap students make here"
-                  className="w-full rounded-xl border border-[#E2E8F0] bg-white px-3 py-2 text-sm text-[#0E1324]"
+                  className="w-full rounded-md border border-[#E2E8F0] bg-white px-3 py-2 text-sm text-[#0E1324]"
                 />
               </AdminField>
               <AdminField label="Common Mistake Alert (Hindi - Optional)">
@@ -691,14 +691,14 @@ export default function AdminQuestionEditorModal({
                   value={commonMistakeHi}
                   onChange={(e) => setCommonMistakeHi(e.target.value)}
                   placeholder="Optional Hindi trap alert"
-                  className="w-full rounded-xl border border-[#E2E8F0] bg-white px-3 py-2 text-sm text-[#0E1324]"
+                  className="w-full rounded-md border border-[#E2E8F0] bg-white px-3 py-2 text-sm text-[#0E1324]"
                 />
               </AdminField>
             </div>
           </div>
 
           {/* #19 PYQ Authenticity Metadata */}
-          <div className="space-y-3 rounded-2xl border border-[#E2E8F0] bg-white p-4">
+          <div className="space-y-3 rounded-lg border border-[#E2E8F0] bg-white p-4">
             <label className="flex cursor-pointer items-center gap-2 text-xs font-extrabold uppercase tracking-wide text-[#0E1324]">
               <input
                 type="checkbox"
@@ -716,7 +716,7 @@ export default function AdminQuestionEditorModal({
                     value={pyqYear}
                     onChange={(e) => setPyqYear(e.target.value)}
                     placeholder="2024"
-                    className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
+                    className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
                   />
                 </AdminField>
                 <AdminField label="Stage">
@@ -725,7 +725,7 @@ export default function AdminQuestionEditorModal({
                     value={pyqStage}
                     onChange={(e) => setPyqStage(e.target.value)}
                     placeholder="Tier-1 / Prelims"
-                    className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
+                    className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
                   />
                 </AdminField>
                 <AdminField label="Shift">
@@ -734,14 +734,14 @@ export default function AdminQuestionEditorModal({
                     value={pyqShift}
                     onChange={(e) => setPyqShift(e.target.value)}
                     placeholder="Shift 2"
-                    className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
+                    className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
                   />
                 </AdminField>
                 <AdminField label="Authenticity">
                   <select
                     value={pyqAuthenticity}
                     onChange={(e) => setPyqAuthenticity(e.target.value)}
-                    className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
+                    className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
                   >
                     <option value="verified_official">Verified Official PYQ</option>
                     <option value="pattern_practice">PYQ-Pattern Practice</option>
@@ -755,14 +755,14 @@ export default function AdminQuestionEditorModal({
             <button
               type="button"
               onClick={onClose}
-              className="rounded-xl border border-[#E2E8F0] px-5 py-2.5 text-xs font-bold text-[#0E1324]"
+              className="rounded-md border border-[#E2E8F0] px-5 py-2.5 text-xs font-bold text-[#0E1324]"
             >
               Cancel
             </button>
             <button
               type="submit"
               disabled={saving}
-              className="inline-flex items-center gap-2 rounded-xl bg-[#FF6B00] px-6 py-2.5 text-sm font-bold text-white shadow-sm hover:bg-[#EA580C] disabled:opacity-50"
+              className="inline-flex items-center gap-2 rounded-md bg-[#FF6B00] px-6 py-2.5 text-sm font-bold text-white shadow-sm hover:bg-[#EA580C] disabled:opacity-50"
             >
               <Save className="h-4 w-4" />
               <span>

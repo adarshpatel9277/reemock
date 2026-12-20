@@ -79,9 +79,9 @@ export default function ResumeUnfinishedBanner({
     'Saved Mock Test Attempt';
 
   return (
-    <div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border-2 border-[#FF6B00]/50 bg-[#FFF7ED] p-4 shadow-xs sm:px-6">
+    <div className="flex flex-wrap items-center justify-between gap-4 rounded-lg border-2 border-[#FF6B00]/50 bg-[#FFF7ED] p-4 shadow-xs sm:px-6">
       <div className="flex items-center gap-3">
-        <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#FF6B00] text-white">
+        <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-md bg-[#FF6B00] text-white">
           <PlayCircle className="h-5 w-5" />
         </div>
         <div>
@@ -100,7 +100,7 @@ export default function ResumeUnfinishedBanner({
 
       <Link
         href={`/test/${targetTestId}`}
-        className="inline-flex items-center gap-1.5 rounded-xl bg-[#0E1324] px-4 py-2.5 text-xs font-bold text-white transition hover:bg-[#FF6B00]"
+        className="inline-flex items-center gap-1.5 rounded-md bg-[#0E1324] px-4 py-2.5 text-xs font-bold text-white transition hover:bg-[#FF6B00]"
       >
         <span>Continue Unfinished Test</span>
         <ArrowRight className="h-3.5 w-3.5" />

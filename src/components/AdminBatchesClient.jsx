@@ -280,7 +280,7 @@ export default function AdminBatchesClient({ exams, initialBatches }) {
 
         <Link
           href="/admin/coupons"
-          className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-4 py-2 text-xs font-semibold text-[#0E1324] shadow-sm transition-colors hover:border-[#FF6B00] hover:text-[#FF6B00]"
+          className="inline-flex items-center gap-1.5 rounded-md border border-slate-200 bg-white px-4 py-2 text-xs font-semibold text-[#0E1324] shadow-sm transition-colors hover:border-[#FF6B00] hover:text-[#FF6B00]"
         >
           <Tag className="h-4 w-4 text-[#FF6B00]" />
           <span>Manage Discount Coupons</span>
@@ -288,13 +288,13 @@ export default function AdminBatchesClient({ exams, initialBatches }) {
       </div>
 
       {statusMsg && (
-        <div className="flex items-center gap-2 rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm font-medium text-emerald-800">
+        <div className="flex items-center gap-2 rounded-md border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm font-medium text-emerald-800">
           <CheckCircle2 className="h-4 w-4 shrink-0 text-emerald-600" />
           <span>{statusMsg}</span>
         </div>
       )}
       {errorMsg && (
-        <div className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm font-medium text-rose-700">
+        <div className="rounded-md border border-rose-200 bg-rose-50 px-4 py-3 text-sm font-medium text-rose-700">
           {errorMsg}
         </div>
       )}
@@ -307,7 +307,7 @@ export default function AdminBatchesClient({ exams, initialBatches }) {
         {/* Left Column: Divided Form Sections */}
         <div className="space-y-6 lg:col-span-7 xl:col-span-8">
           {/* Section 1: Basic Info */}
-          <section className="rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-sm">
+          <section className="rounded-lg border border-[#E2E8F0] bg-white p-6 shadow-sm">
             <div className="mb-5 flex items-center justify-between border-b border-slate-100 pb-3">
               <div>
                 <h2 className="text-base font-bold text-[#0E1324]">
@@ -333,7 +333,7 @@ export default function AdminBatchesClient({ exams, initialBatches }) {
                 label="Plan Type"
                 helper="All-Access Pass unlocks every published batch and mock test across exams."
               >
-                <div className="grid grid-cols-2 gap-2 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-1">
+                <div className="grid grid-cols-2 gap-2 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-1">
                   <button
                     type="button"
                     onClick={() => setPlanType('batch')}
@@ -375,7 +375,7 @@ export default function AdminBatchesClient({ exams, initialBatches }) {
                       if (!editingId) setSlug(toSlug(val));
                     }}
                     placeholder="e.g. SSC CGL Tier-1 + Tier-2 Complete Pass"
-                    className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+                    className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
                   />
                 </AdminField>
 
@@ -391,7 +391,7 @@ export default function AdminBatchesClient({ exams, initialBatches }) {
                     <select
                       value={examId}
                       onChange={(e) => setExamId(e.target.value)}
-                      className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+                      className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
                     >
                       <option value="">All Exams / General</option>
                       {exams.map((exam) => (
@@ -401,7 +401,7 @@ export default function AdminBatchesClient({ exams, initialBatches }) {
                       ))}
                     </select>
                   ) : (
-                    <div className="flex h-[42px] items-center gap-2 rounded-xl border border-amber-200 bg-amber-50 px-3.5 text-xs font-semibold text-amber-800">
+                    <div className="flex h-[42px] items-center gap-2 rounded-md border border-amber-200 bg-amber-50 px-3.5 text-xs font-semibold text-amber-800">
                       <Crown className="h-4 w-4 text-[#FF6B00]" />
                       <span>Unlocks All Exams Platform-Wide</span>
                     </div>
@@ -419,7 +419,7 @@ export default function AdminBatchesClient({ exams, initialBatches }) {
                     value={slug}
                     onChange={(e) => setSlug(toSlug(e.target.value))}
                     placeholder="ssc-cgl-complete-pass"
-                    className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 font-mono text-xs text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+                    className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 font-mono text-xs text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
                   />
                 </AdminField>
 
@@ -459,14 +459,14 @@ export default function AdminBatchesClient({ exams, initialBatches }) {
                   value={description}
                   onChange={(e) => setDescription(e.target.value)}
                   placeholder="Covers latest TCS pattern bilingual mocks, sectionals, and full PYQ solutions."
-                  className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+                  className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
                 />
               </AdminField>
             </div>
           </section>
 
           {/* Section 2: Pricing & Validity */}
-          <section className="rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-sm">
+          <section className="rounded-lg border border-[#E2E8F0] bg-white p-6 shadow-sm">
             <div className="mb-5 flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3">
               <div>
                 <h2 className="text-base font-bold text-[#0E1324]">
@@ -477,7 +477,7 @@ export default function AdminBatchesClient({ exams, initialBatches }) {
                 </p>
               </div>
               {discountPercent > 0 && (
-                <span className="rounded-full bg-emerald-50 px-3 py-1 text-xs font-extrabold text-emerald-700">
+                <span className="rounded-md bg-emerald-50 px-3 py-1 text-xs font-extrabold text-emerald-700">
                   {discountPercent}% OFF Calculated
                 </span>
               )}
@@ -489,7 +489,7 @@ export default function AdminBatchesClient({ exams, initialBatches }) {
                 required
                 helper="Final amount students pay in INR."
               >
-                <div className="flex items-center overflow-hidden rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] focus-within:border-[#FF6B00] focus-within:bg-white">
+                <div className="flex items-center overflow-hidden rounded-md border border-[#E2E8F0] bg-[#F8FAFC] focus-within:border-[#FF6B00] focus-within:bg-white">
                   <span className="border-r border-[#E2E8F0] bg-slate-100 px-3 py-2.5 text-xs font-extrabold text-slate-700">
                     ₹
                   </span>
@@ -509,7 +509,7 @@ export default function AdminBatchesClient({ exams, initialBatches }) {
                 label="Original MRP (Optional)"
                 helper="Must be higher than selling price to show strikethrough and % OFF."
               >
-                <div className="flex items-center overflow-hidden rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] focus-within:border-[#FF6B00] focus-within:bg-white">
+                <div className="flex items-center overflow-hidden rounded-md border border-[#E2E8F0] bg-[#F8FAFC] focus-within:border-[#FF6B00] focus-within:bg-white">
                   <span className="border-r border-[#E2E8F0] bg-slate-100 px-3 py-2.5 text-xs font-extrabold text-slate-700">
                     ₹
                   </span>
@@ -543,7 +543,7 @@ export default function AdminBatchesClient({ exams, initialBatches }) {
                         key={preset}
                         type="button"
                         onClick={() => setValidityDays(String(preset))}
-                        className={`rounded-xl border px-3.5 py-2 text-xs font-bold transition-colors ${
+                        className={`rounded-md border px-3.5 py-2 text-xs font-bold transition-colors ${
                           active
                             ? 'border-[#FF6B00] bg-[#FFF7ED] text-[#FF6B00]'
                             : 'border-[#E2E8F0] bg-[#F8FAFC] text-slate-700 hover:border-slate-300'
@@ -554,7 +554,7 @@ export default function AdminBatchesClient({ exams, initialBatches }) {
                     );
                   })}
 
-                  <div className="flex w-36 items-center overflow-hidden rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] focus-within:border-[#FF6B00] focus-within:bg-white">
+                  <div className="flex w-36 items-center overflow-hidden rounded-md border border-[#E2E8F0] bg-[#F8FAFC] focus-within:border-[#FF6B00] focus-within:bg-white">
                     <input
                       type="number"
                       min={1}
@@ -573,7 +573,7 @@ export default function AdminBatchesClient({ exams, initialBatches }) {
           </section>
 
           {/* Section 3: Batch Features Builder */}
-          <section className="rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-sm">
+          <section className="rounded-lg border border-[#E2E8F0] bg-white p-6 shadow-sm">
             <div className="mb-4 border-b border-slate-100 pb-3">
               <h2 className="text-base font-bold text-[#0E1324]">
                 3. Included Features Checklist
@@ -595,12 +595,12 @@ export default function AdminBatchesClient({ exams, initialBatches }) {
                   }
                 }}
                 placeholder="e.g. 25 Full-Length Bilingual Mocks"
-                className="flex-1 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+                className="flex-1 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
               />
               <button
                 type="button"
                 onClick={addFeatureItem}
-                className="inline-flex shrink-0 items-center gap-1 rounded-xl bg-[#0E1324] px-4 py-2.5 text-xs font-bold text-white hover:bg-[#1E293B]"
+                className="inline-flex shrink-0 items-center gap-1 rounded-md bg-[#0E1324] px-4 py-2.5 text-xs font-bold text-white hover:bg-[#1E293B]"
               >
                 <Plus className="h-4 w-4" />
                 <span>Add</span>
@@ -609,14 +609,14 @@ export default function AdminBatchesClient({ exams, initialBatches }) {
 
             <div className="mt-4 space-y-2">
               {features.length === 0 ? (
-                <p className="rounded-xl border border-dashed border-slate-200 bg-[#F8FAFC] px-4 py-3 text-xs text-slate-500">
+                <p className="rounded-md border border-dashed border-slate-200 bg-[#F8FAFC] px-4 py-3 text-xs text-slate-500">
                   No custom items added yet — standard feature highlights will display automatically.
                 </p>
               ) : (
                 features.map((item, idx) => (
                   <div
                     key={`${idx}-${item}`}
-                    className="flex items-center justify-between gap-3 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5"
+                    className="flex items-center justify-between gap-3 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5"
                   >
                     <div className="flex min-w-0 items-center gap-2.5">
                       <Check className="h-4 w-4 shrink-0 text-emerald-600" />
@@ -664,7 +664,7 @@ export default function AdminBatchesClient({ exams, initialBatches }) {
               <button
                 type="submit"
                 disabled={saving}
-                className="inline-flex items-center gap-2 rounded-xl bg-[#FF6B00] px-6 py-2.5 text-sm font-bold text-white shadow-sm transition-colors hover:bg-[#EA580C] disabled:opacity-60"
+                className="inline-flex items-center gap-2 rounded-md bg-[#FF6B00] px-6 py-2.5 text-sm font-bold text-white shadow-sm transition-colors hover:bg-[#EA580C] disabled:opacity-60"
               >
                 <Plus className="h-4 w-4" />
                 <span>
@@ -681,23 +681,23 @@ export default function AdminBatchesClient({ exams, initialBatches }) {
 
         {/* Right Column: Sticky Live Student Preview Card */}
         <div className="lg:sticky lg:top-24 lg:col-span-5 xl:col-span-4">
-          <div className="rounded-2xl border border-slate-200 bg-[#F8FAFC] p-4">
+          <div className="rounded-lg border border-slate-200 bg-[#F8FAFC] p-4">
             <p className="mb-3 flex items-center justify-between text-xs font-bold uppercase tracking-wider text-slate-500">
               <span>Live Student Store Preview</span>
-              <span className="rounded-full bg-white px-2.5 py-0.5 text-[10px] font-semibold text-[#0E1324] shadow-sm">
+              <span className="rounded-md bg-white px-2.5 py-0.5 text-[10px] font-semibold text-[#0E1324] shadow-sm">
                 Real-Time
               </span>
             </p>
 
             <div
-              className={`relative flex flex-col justify-between rounded-2xl bg-white p-6 shadow-sm ${
+              className={`relative flex flex-col justify-between rounded-lg bg-white p-6 shadow-sm ${
                 isPopular
                   ? 'border-2 border-[#FF6B00] shadow-md'
                   : 'border border-[#E2E8F0]'
               }`}
             >
               {isPopular && (
-                <div className="absolute -top-3 right-5 inline-flex items-center gap-1 rounded-full bg-[#FF6B00] px-3 py-1 text-[11px] font-extrabold uppercase tracking-wide text-white shadow-sm">
+                <div className="absolute -top-3 right-5 inline-flex items-center gap-1 rounded-md bg-[#FF6B00] px-3 py-1 text-[11px] font-extrabold uppercase tracking-wide text-white shadow-sm">
                   <Sparkles className="h-3 w-3" />
                   Most Popular
                 </div>
@@ -717,7 +717,7 @@ export default function AdminBatchesClient({ exams, initialBatches }) {
                       : selectedExamName}
                   </span>
                   {!isPublished && (
-                    <span className="rounded-full bg-slate-100 px-2.5 py-0.5 text-[11px] font-bold text-slate-600">
+                    <span className="rounded-md bg-slate-100 px-2.5 py-0.5 text-[11px] font-bold text-slate-600">
                       Draft
                     </span>
                   )}
@@ -742,7 +742,7 @@ export default function AdminBatchesClient({ exams, initialBatches }) {
                     </span>
                   )}
                   {discountPercent > 0 && (
-                    <span className="rounded-full bg-emerald-50 px-2.5 py-0.5 text-xs font-extrabold text-emerald-700">
+                    <span className="rounded-md bg-emerald-50 px-2.5 py-0.5 text-xs font-extrabold text-emerald-700">
                       {discountPercent}% OFF
                     </span>
                   )}
@@ -769,7 +769,7 @@ export default function AdminBatchesClient({ exams, initialBatches }) {
               </div>
 
               <div className="mt-6">
-                <div className="w-full rounded-xl bg-[#FF6B00] px-4 py-3 text-center text-sm font-bold text-white shadow-sm">
+                <div className="w-full rounded-md bg-[#FF6B00] px-4 py-3 text-center text-sm font-bold text-white shadow-sm">
                   Enroll Now
                 </div>
               </div>
@@ -797,7 +797,7 @@ export default function AdminBatchesClient({ exams, initialBatches }) {
             return (
               <div
                 key={b.id}
-                className={`flex h-full flex-col justify-between rounded-2xl bg-white p-5 shadow-sm ${
+                className={`flex h-full flex-col justify-between rounded-lg bg-white p-5 shadow-sm ${
                   b.is_popular
                     ? 'border-2 border-[#FF6B00]'
                     : 'border border-[#E2E8F0]'
@@ -819,7 +819,7 @@ export default function AdminBatchesClient({ exams, initialBatches }) {
                       </span>
 
                       {b.is_popular && (
-                        <span className="rounded-full bg-[#FF6B00] px-2.5 py-0.5 text-[11px] font-bold text-white">
+                        <span className="rounded-md bg-[#FF6B00] px-2.5 py-0.5 text-[11px] font-bold text-white">
                           Most Popular
                         </span>
                       )}
@@ -895,7 +895,7 @@ export default function AdminBatchesClient({ exams, initialBatches }) {
                     type="button"
                     disabled={busyId === b.id}
                     onClick={() => togglePublish(b)}
-                    className="rounded-xl border border-slate-200 px-3 py-1.5 text-xs font-semibold text-[#0E1324] hover:border-[#FF6B00] hover:text-[#FF6B00] disabled:opacity-50"
+                    className="rounded-md border border-slate-200 px-3 py-1.5 text-xs font-semibold text-[#0E1324] hover:border-[#FF6B00] hover:text-[#FF6B00] disabled:opacity-50"
                   >
                     {b.is_published ? 'Move to Draft' : 'Publish Batch'}
                   </button>

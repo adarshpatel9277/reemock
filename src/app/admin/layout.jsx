@@ -23,9 +23,9 @@ export default async function AdminLayout({ children }) {
       <div className="min-h-screen bg-[#F8FAFC] text-[#0E1324]">
         <Navbar />
         <main className="mx-auto flex max-w-2xl px-4 py-14 sm:px-6">
-          <div className="w-full rounded-2xl border border-amber-200 bg-white p-6 shadow-sm sm:p-8">
+          <div className="w-full rounded-lg border border-amber-200 bg-white p-6 shadow-sm sm:p-8">
             <div className="flex items-center gap-3 text-[#FF6B00]">
-              <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#FFF3EB]">
+              <div className="flex h-11 w-11 items-center justify-center rounded-md bg-[#FFF3EB]">
                 <ShieldAlert className="h-6 w-6" />
               </div>
               <div>
@@ -40,7 +40,7 @@ export default async function AdminLayout({ children }) {
               </div>
             </div>
 
-            <div className="mt-6 space-y-2.5 rounded-xl border border-slate-200 bg-[#F8FAFC] p-4 text-xs sm:text-sm">
+            <div className="mt-6 space-y-2.5 rounded-md border border-slate-200 bg-[#F8FAFC] p-4 text-xs sm:text-sm">
               <div className="flex flex-wrap justify-between gap-2">
                 <span className="text-slate-500">Logged-in Email:</span>
                 <span className="font-mono font-medium text-[#0E1324]">
@@ -71,7 +71,7 @@ export default async function AdminLayout({ children }) {
               <p className="text-xs font-bold uppercase tracking-wider text-slate-500">
                 Run this 1-line SQL in Supabase SQL Editor to grant admin role:
               </p>
-              <pre className="mt-2 overflow-x-auto rounded-xl border border-blue-100 bg-[#F3F8FF] p-3 font-mono text-xs text-[#0E1324]">
+              <pre className="mt-2 overflow-x-auto rounded-md border border-blue-100 bg-[#F3F8FF] p-3 font-mono text-xs text-[#0E1324]">
                 {fixSql}
               </pre>
             </div>
@@ -79,7 +79,7 @@ export default async function AdminLayout({ children }) {
             <div className="mt-6">
               <Link
                 href="/dashboard"
-                className="inline-flex items-center gap-2 rounded-xl bg-[#FF6B00] px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-[#EA580C]"
+                className="inline-flex items-center gap-2 rounded-md bg-[#FF6B00] px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-[#EA580C]"
               >
                 <ArrowLeft className="h-4 w-4" />
                 <span>Back to Dashboard</span>

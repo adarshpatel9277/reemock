@@ -69,9 +69,9 @@ export default function MocksCatalogClient({
 
   return (
     <div className="space-y-6">
-      <div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
+      <div className="flex flex-wrap items-center justify-between gap-4 rounded-lg border border-slate-200 bg-white p-6 shadow-xs">
         <div>
-          <span className="inline-flex items-center gap-1.5 rounded-full bg-orange-50 px-3 py-1 text-xs font-semibold text-[#FF6B00]">
+          <span className="inline-flex items-center gap-1.5 rounded-md bg-orange-50 px-3 py-1 text-xs font-semibold text-[#FF6B00]">
             <ClipboardList className="h-3.5 w-3.5" />
             Bilingual EN / Hindi CBT Practice
           </span>
@@ -86,12 +86,12 @@ export default function MocksCatalogClient({
         <div className="flex flex-wrap items-center gap-3">
           <Link
             href="/practice"
-            className="inline-flex items-center gap-2 rounded-xl bg-[#FF6B00] px-4 py-2.5 text-xs font-bold text-white shadow-xs transition hover:bg-[#EA580C]"
+            className="inline-flex items-center gap-2 rounded-md bg-[#FF6B00] px-4 py-2.5 text-xs font-bold text-white shadow-xs transition hover:bg-[#EA580C]"
           >
             <SlidersHorizontal className="h-4 w-4" />
             <span>Custom Practice</span>
           </Link>
-          <div className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-4 py-2 text-right">
+          <div className="rounded-md border border-slate-200 bg-[#F8FAFC] px-4 py-2 text-right">
             <p className="text-xl font-extrabold text-[#0E1324]">
               {tests.length}
             </p>
@@ -109,31 +109,31 @@ export default function MocksCatalogClient({
 
       {/* Browse Specialized Views (#20 Sectional & Topic-Wise Links) */}
       <div className="flex flex-wrap items-center gap-2">
-        <span className="rounded-xl bg-[#0E1324] px-3.5 py-2 text-xs font-bold text-white">
+        <span className="rounded-md bg-[#0E1324] px-3.5 py-2 text-xs font-bold text-white">
           All Mocks Catalog
         </span>
         <Link
           href="/tests/sectional"
-          className="rounded-xl border border-[#E2E8F0] bg-white px-3.5 py-2 text-xs font-bold text-[#0E1324] hover:border-[#FF6B00] hover:text-[#FF6B00]"
+          className="rounded-md border border-[#E2E8F0] bg-white px-3.5 py-2 text-xs font-bold text-[#0E1324] hover:border-[#FF6B00] hover:text-[#FF6B00]"
         >
           Sectional Tests
         </Link>
         <Link
           href="/tests/topic-wise"
-          className="rounded-xl border border-[#E2E8F0] bg-white px-3.5 py-2 text-xs font-bold text-[#0E1324] hover:border-[#FF6B00] hover:text-[#FF6B00]"
+          className="rounded-md border border-[#E2E8F0] bg-white px-3.5 py-2 text-xs font-bold text-[#0E1324] hover:border-[#FF6B00] hover:text-[#FF6B00]"
         >
           Topic-Wise Practice
         </Link>
         <Link
           href="/practice"
-          className="rounded-xl border border-[#E2E8F0] bg-white px-3.5 py-2 text-xs font-bold text-[#FF6B00] hover:border-[#FF6B00]"
+          className="rounded-md border border-[#E2E8F0] bg-white px-3.5 py-2 text-xs font-bold text-[#FF6B00] hover:border-[#FF6B00]"
         >
           Custom Builder →
         </Link>
       </div>
 
       {/* Category, Exam & Search Filters */}
-      <div className="grid gap-3 rounded-2xl border border-slate-200 bg-white p-4 shadow-xs sm:grid-cols-3">
+      <div className="grid gap-3 rounded-lg border border-slate-200 bg-white p-4 shadow-xs sm:grid-cols-3">
         <div>
           <label className="mb-1 flex items-center gap-1 text-xs font-semibold text-slate-600">
             <Search className="h-3 w-3" /> Search Exam / Test
@@ -143,7 +143,7 @@ export default function MocksCatalogClient({
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
             placeholder="SSC, Banking, Railway..."
-            className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] placeholder-slate-400 focus:border-blue-500 focus:bg-white focus:outline-none"
+            className="w-full rounded-md border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] placeholder-slate-400 focus:border-blue-500 focus:bg-white focus:outline-none"
           />
         </div>
 
@@ -154,7 +154,7 @@ export default function MocksCatalogClient({
           <select
             value={categoryFilter}
             onChange={(e) => handleCategoryChange(e.target.value)}
-            className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-blue-500 focus:bg-white focus:outline-none"
+            className="w-full rounded-md border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-blue-500 focus:bg-white focus:outline-none"
           >
             <option value="all">All Categories</option>
             {categories.map((cat) => (
@@ -172,7 +172,7 @@ export default function MocksCatalogClient({
           <select
             value={examFilter}
             onChange={(e) => setExamFilter(e.target.value)}
-            className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-blue-500 focus:bg-white focus:outline-none"
+            className="w-full rounded-md border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-blue-500 focus:bg-white focus:outline-none"
           >
             <option value="all">All Exams</option>
             {visibleExams.map((ex) => (
@@ -185,7 +185,7 @@ export default function MocksCatalogClient({
       </div>
 
       {queryError ? (
-        <div className="rounded-2xl border border-rose-200 bg-rose-50 p-6 text-sm text-rose-700">
+        <div className="rounded-lg border border-rose-200 bg-rose-50 p-6 text-sm text-rose-700">
           <div className="flex items-center gap-2 font-semibold text-rose-800">
             <AlertTriangle className="h-4 w-4 shrink-0 text-rose-600" />
             <span>Failed to load mock tests from Supabase</span>
@@ -195,7 +195,7 @@ export default function MocksCatalogClient({
           </p>
         </div>
       ) : tests.length === 0 ? (
-        <div className="rounded-2xl border border-dashed border-slate-300 bg-white p-10 text-center">
+        <div className="rounded-lg border border-dashed border-slate-300 bg-white p-10 text-center">
           <EmptyStateGraphic />
           <p className="mt-4 text-base font-bold text-[#0E1324]">
             No mock tests have been published yet
@@ -206,7 +206,7 @@ export default function MocksCatalogClient({
           </p>
         </div>
       ) : filteredTests.length === 0 ? (
-        <div className="rounded-2xl border border-dashed border-slate-300 bg-white p-8 text-center">
+        <div className="rounded-lg border border-dashed border-slate-300 bg-white p-8 text-center">
           <EmptyStateGraphic />
           <p className="mt-3 text-sm font-semibold text-slate-600">
             No published mock tests match the selected filter.
@@ -247,7 +247,7 @@ export default function MocksCatalogClient({
                     <h2 className="text-lg font-extrabold text-[#0E1324]">
                       {group.title}
                     </h2>
-                    <span className="rounded-full bg-[#F8FAFC] px-3 py-1 text-xs font-semibold text-slate-600 border border-[#E2E8F0]">
+                    <span className="rounded-md bg-[#F8FAFC] px-3 py-1 text-xs font-semibold text-slate-600 border border-[#E2E8F0]">
                       Showing {visibleItems.length} of {group.items.length}
                     </span>
                   </div>
@@ -255,7 +255,7 @@ export default function MocksCatalogClient({
                     {visibleItems.map((test) => (
             <div
               key={test.id}
-              className="flex h-full flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-xs transition hover:border-[#FF6B00]/50 hover:shadow-md"
+              className="flex h-full flex-col justify-between rounded-lg border border-slate-200 bg-white p-5 shadow-xs transition hover:border-[#FF6B00]/50 hover:shadow-md"
             >
               <div>
                 <div className="flex items-center justify-between gap-2">
@@ -308,7 +308,7 @@ export default function MocksCatalogClient({
               <Link
                 href={`/test/${test.id}`}
                 style={{ backgroundColor: 'var(--brand-accent, #FF6B00)' }}
-                className="mt-5 inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold text-white shadow-xs transition hover:opacity-95"
+                className="mt-5 inline-flex items-center justify-center gap-2 rounded-md px-4 py-2.5 text-sm font-semibold text-white shadow-xs transition hover:opacity-95"
               >
                 <Play className="h-4 w-4" />
                 <span>Start Mock Test</span>
@@ -326,7 +326,7 @@ export default function MocksCatalogClient({
                             [group.key]: (prev[group.key] ?? 6) + group.step,
                           }))
                         }
-                        className="rounded-xl border border-[#E2E8F0] bg-white px-5 py-2 text-xs font-bold text-[#0E1324] shadow-xs transition hover:border-[#FF6B00] hover:bg-orange-50 hover:text-[#FF6B00]"
+                        className="rounded-md border border-[#E2E8F0] bg-white px-5 py-2 text-xs font-bold text-[#0E1324] shadow-xs transition hover:border-[#FF6B00] hover:bg-orange-50 hover:text-[#FF6B00]"
                       >
                         View More ({remaining} more)
                       </button>

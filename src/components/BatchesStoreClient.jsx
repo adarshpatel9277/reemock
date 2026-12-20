@@ -120,7 +120,7 @@ export default function BatchesStoreClient({
 
       {/* Legacy Active All-Access Pass Banner */}
       {hasAllAccess && (
-        <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-emerald-200 bg-emerald-50 px-5 py-4">
+        <div className="flex flex-wrap items-center justify-between gap-3 rounded-lg border border-emerald-200 bg-emerald-50 px-5 py-4">
           <div className="flex items-center gap-3">
             <CheckCircle2 className="h-5 w-5 shrink-0 text-emerald-600" />
             <div>
@@ -136,15 +136,15 @@ export default function BatchesStoreClient({
               </p>
             </div>
           </div>
-          <span className="rounded-full border border-emerald-200 bg-white px-3 py-1 text-[11px] font-bold text-emerald-700">
+          <span className="rounded-md border border-emerald-200 bg-white px-3 py-1 text-[11px] font-bold text-emerald-700">
             Active
           </span>
         </div>
       )}
 
       {/* Store Header */}
-      <div className="rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-xs">
-        <span className="inline-flex items-center gap-1.5 rounded-full bg-orange-50 px-3 py-1 text-xs font-semibold text-[#FF6B00]">
+      <div className="rounded-lg border border-[#E2E8F0] bg-white p-6 shadow-xs">
+        <span className="inline-flex items-center gap-1.5 rounded-md bg-orange-50 px-3 py-1 text-xs font-semibold text-[#FF6B00]">
           <ShieldCheck className="h-3.5 w-3.5" />
           0% Fee • Direct UPI QR &amp; UTR
         </span>
@@ -183,7 +183,7 @@ export default function BatchesStoreClient({
               return (
                 <div
                   key={plan.pass_key}
-                  className={`flex h-full flex-col justify-between rounded-2xl border bg-white p-5 shadow-xs transition ${
+                  className={`flex h-full flex-col justify-between rounded-lg border bg-white p-5 shadow-xs transition ${
                     isActive
                       ? 'border-emerald-200'
                       : 'border-[#E2E8F0] hover:border-[#FF6B00]/60 hover:shadow-sm'
@@ -208,7 +208,7 @@ export default function BatchesStoreClient({
 
                   <div className="mt-5">
                     {isActive ? (
-                      <div className="flex flex-col gap-1 rounded-xl border border-emerald-200 bg-emerald-50 px-3 py-2 text-center">
+                      <div className="flex flex-col gap-1 rounded-md border border-emerald-200 bg-emerald-50 px-3 py-2 text-center">
                         <span className="inline-flex items-center justify-center gap-1.5 text-xs font-bold text-emerald-700">
                           <CheckCircle2 className="h-3.5 w-3.5" />
                           Active
@@ -223,7 +223,7 @@ export default function BatchesStoreClient({
                       <button
                         type="button"
                         onClick={() => handleOpenCheckout(plan)}
-                        className="inline-flex w-full items-center justify-center gap-1.5 rounded-xl border border-amber-200 bg-amber-50 px-3 py-2.5 text-xs font-bold text-amber-800 transition hover:bg-amber-100"
+                        className="inline-flex w-full items-center justify-center gap-1.5 rounded-md border border-amber-200 bg-amber-50 px-3 py-2.5 text-xs font-bold text-amber-800 transition hover:bg-amber-100"
                       >
                         <Clock className="h-3.5 w-3.5" />
                         <span>Pending Verification</span>
@@ -232,7 +232,7 @@ export default function BatchesStoreClient({
                       <button
                         type="button"
                         onClick={() => handleOpenCheckout(plan)}
-                        className="inline-flex w-full items-center justify-center gap-1.5 rounded-xl bg-[#FF6B00] px-3 py-2.5 text-xs font-bold text-white transition hover:bg-[#E65C00]"
+                        className="inline-flex w-full items-center justify-center gap-1.5 rounded-md bg-[#FF6B00] px-3 py-2.5 text-xs font-bold text-white transition hover:bg-[#E65C00]"
                       >
                         <QrCode className="h-3.5 w-3.5" />
                         <span>Buy Pass — ₹{Number(plan.price_inr || 9)}</span>
@@ -244,7 +244,7 @@ export default function BatchesStoreClient({
             })}
           </div>
         ) : (
-          <div className="rounded-2xl border border-dashed border-[#E2E8F0] bg-white p-8 text-center">
+          <div className="rounded-lg border border-dashed border-[#E2E8F0] bg-white p-8 text-center">
             <EmptyStateGraphic className="mx-auto h-28 w-36" />
             <p className="mt-2 text-sm font-semibold text-[#0E1324]">
               No category passes are active right now.
@@ -279,8 +279,8 @@ export default function BatchesStoreClient({
             : null;
 
           return (
-            <div className="relative flex flex-col gap-5 rounded-2xl border-2 border-[#FF6B00] bg-white p-6 shadow-sm sm:flex-row sm:items-center sm:justify-between">
-              <span className="absolute -top-3 left-5 inline-flex items-center gap-1 rounded-full bg-[#FF6B00] px-3 py-1 text-[11px] font-extrabold uppercase tracking-wide text-white shadow-xs">
+            <div className="relative flex flex-col gap-5 rounded-lg border-2 border-[#FF6B00] bg-white p-6 shadow-sm sm:flex-row sm:items-center sm:justify-between">
+              <span className="absolute -top-3 left-5 inline-flex items-center gap-1 rounded-md bg-[#FF6B00] px-3 py-1 text-[11px] font-extrabold uppercase tracking-wide text-white shadow-xs">
                 <Sparkles className="h-3 w-3" />
                 Best Value — Save ₹16
               </span>
@@ -312,7 +312,7 @@ export default function BatchesStoreClient({
                 </div>
 
                 {isActive ? (
-                  <div className="inline-flex items-center gap-2 rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-2 text-xs font-bold text-emerald-700">
+                  <div className="inline-flex items-center gap-2 rounded-md border border-emerald-200 bg-emerald-50 px-4 py-2 text-xs font-bold text-emerald-700">
                     <CheckCircle2 className="h-4 w-4" />
                     <span>
                       Active{expiryLabel ? ` • Valid till ${expiryLabel}` : ''}
@@ -322,7 +322,7 @@ export default function BatchesStoreClient({
                   <button
                     type="button"
                     onClick={() => handleOpenCheckout(uniAllPlan)}
-                    className="inline-flex items-center justify-center gap-1.5 rounded-xl border border-amber-200 bg-amber-50 px-5 py-2.5 text-sm font-bold text-amber-800 transition hover:bg-amber-100"
+                    className="inline-flex items-center justify-center gap-1.5 rounded-md border border-amber-200 bg-amber-50 px-5 py-2.5 text-sm font-bold text-amber-800 transition hover:bg-amber-100"
                   >
                     <Clock className="h-4 w-4" />
                     <span>Pending Verification</span>
@@ -331,7 +331,7 @@ export default function BatchesStoreClient({
                   <button
                     type="button"
                     onClick={() => handleOpenCheckout(uniAllPlan)}
-                    className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#FF6B00] px-5 py-2.5 text-sm font-bold text-white shadow-xs transition hover:bg-[#E65C00]"
+                    className="inline-flex items-center justify-center gap-2 rounded-md bg-[#FF6B00] px-5 py-2.5 text-sm font-bold text-white shadow-xs transition hover:bg-[#E65C00]"
                   >
                     <QrCode className="h-4 w-4" />
                     <span>Buy Pass — ₹{Number(uniAllPlan.price_inr || 29)}</span>
@@ -362,7 +362,7 @@ export default function BatchesStoreClient({
               return (
                 <div
                   key={plan.pass_key}
-                  className={`flex h-full flex-col justify-between rounded-2xl border bg-white p-5 shadow-xs transition ${
+                  className={`flex h-full flex-col justify-between rounded-lg border bg-white p-5 shadow-xs transition ${
                     unlockedViaAll || isActive
                       ? 'border-emerald-200'
                       : 'border-[#E2E8F0] hover:border-[#FF6B00]/60 hover:shadow-sm'
@@ -387,7 +387,7 @@ export default function BatchesStoreClient({
 
                   <div className="mt-5">
                     {unlockedViaAll ? (
-                      <div className="flex flex-col gap-0.5 rounded-xl border border-emerald-200 bg-emerald-50 px-3 py-2 text-center">
+                      <div className="flex flex-col gap-0.5 rounded-md border border-emerald-200 bg-emerald-50 px-3 py-2 text-center">
                         <span className="inline-flex items-center justify-center gap-1 text-[11px] font-bold text-emerald-700">
                           <CheckCircle2 className="h-3.5 w-3.5 shrink-0" />
                           Unlocked via Complete Pass
@@ -399,7 +399,7 @@ export default function BatchesStoreClient({
                         )}
                       </div>
                     ) : isActive ? (
-                      <div className="flex flex-col gap-1 rounded-xl border border-emerald-200 bg-emerald-50 px-3 py-2 text-center">
+                      <div className="flex flex-col gap-1 rounded-md border border-emerald-200 bg-emerald-50 px-3 py-2 text-center">
                         <span className="inline-flex items-center justify-center gap-1.5 text-xs font-bold text-emerald-700">
                           <CheckCircle2 className="h-3.5 w-3.5" />
                           Active
@@ -414,7 +414,7 @@ export default function BatchesStoreClient({
                       <button
                         type="button"
                         onClick={() => handleOpenCheckout(plan)}
-                        className="inline-flex w-full items-center justify-center gap-1.5 rounded-xl border border-amber-200 bg-amber-50 px-3 py-2.5 text-xs font-bold text-amber-800 transition hover:bg-amber-100"
+                        className="inline-flex w-full items-center justify-center gap-1.5 rounded-md border border-amber-200 bg-amber-50 px-3 py-2.5 text-xs font-bold text-amber-800 transition hover:bg-amber-100"
                       >
                         <Clock className="h-3.5 w-3.5" />
                         <span>Pending Verification</span>
@@ -423,7 +423,7 @@ export default function BatchesStoreClient({
                       <button
                         type="button"
                         onClick={() => handleOpenCheckout(plan)}
-                        className="inline-flex w-full items-center justify-center gap-1.5 rounded-xl bg-[#FF6B00] px-3 py-2.5 text-xs font-bold text-white transition hover:bg-[#E65C00]"
+                        className="inline-flex w-full items-center justify-center gap-1.5 rounded-md bg-[#FF6B00] px-3 py-2.5 text-xs font-bold text-white transition hover:bg-[#E65C00]"
                       >
                         <QrCode className="h-3.5 w-3.5" />
                         <span>Buy Pass — ₹{Number(plan.price_inr || 9)}</span>
@@ -447,7 +447,7 @@ export default function BatchesStoreClient({
             </h2>
           </div>
 
-          <div className="divide-y divide-[#E2E8F0] overflow-hidden rounded-2xl border border-[#E2E8F0] bg-white shadow-xs">
+          <div className="divide-y divide-[#E2E8F0] overflow-hidden rounded-lg border border-[#E2E8F0] bg-white shadow-xs">
             {upiRequests.map((req) => {
               const meta = UPI_STATUS_META[req.status] || UPI_STATUS_META.pending;
               const retryPlan = req.pass_key
@@ -464,7 +464,7 @@ export default function BatchesStoreClient({
                         {req.plan_name || `${siteName} Pass`}
                       </p>
                       <span
-                        className={`inline-flex items-center rounded-full border px-2.5 py-0.5 text-[11px] font-bold ${meta.className}`}
+                        className={`inline-flex items-center rounded-md border px-2.5 py-0.5 text-[11px] font-bold ${meta.className}`}
                       >
                         {meta.label}
                       </span>
@@ -494,7 +494,7 @@ export default function BatchesStoreClient({
                     <button
                       type="button"
                       onClick={() => handleOpenCheckout(retryPlan)}
-                      className="shrink-0 self-start rounded-xl border border-[#FF6B00]/40 bg-white px-3.5 py-1.5 text-xs font-bold text-[#FF6B00] transition hover:bg-[#FFF5ED] sm:self-center"
+                      className="shrink-0 self-start rounded-md border border-[#FF6B00]/40 bg-white px-3.5 py-1.5 text-xs font-bold text-[#FF6B00] transition hover:bg-[#FFF5ED] sm:self-center"
                     >
                       Retry Payment
                     </button>
@@ -516,7 +516,7 @@ export default function BatchesStoreClient({
             </h2>
           </div>
 
-          <div className="divide-y divide-slate-100 overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xs">
+          <div className="divide-y divide-slate-100 overflow-hidden rounded-lg border border-slate-200 bg-white shadow-xs">
             {paidPayments.map((p) => (
               <div
                 key={p.id}
@@ -538,7 +538,7 @@ export default function BatchesStoreClient({
 
                 <Link
                   href={`/invoice/${p.id}`}
-                  className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-[#F8FAFC] px-3.5 py-1.5 text-xs font-semibold text-[#0E1324] hover:border-[#FF6B00] hover:text-[#FF6B00]"
+                  className="inline-flex items-center gap-1.5 rounded-md border border-slate-200 bg-[#F8FAFC] px-3.5 py-1.5 text-xs font-semibold text-[#0E1324] hover:border-[#FF6B00] hover:text-[#FF6B00]"
                 >
                   <FileText className="h-3.5 w-3.5" />
                   <span>View Receipt</span>

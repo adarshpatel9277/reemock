@@ -103,7 +103,7 @@ export default async function UniversitySubjectPage({ params }) {
           ]}
         />
 
-        <div className="rounded-2xl border border-[#E2E8F0] bg-[#F8FAFC] p-6">
+        <div className="rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] p-6">
           <p className="text-xs font-bold uppercase tracking-wider text-[#FF6B00]">
             {courseRow.short_code} • Semester {semRow.semester_number}
           </p>
@@ -134,7 +134,7 @@ export default async function UniversitySubjectPage({ params }) {
               subjectTheory.map((q, idx) => (
                 <div
                   key={q.id}
-                  className="rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-xs"
+                  className="rounded-lg border border-[#E2E8F0] bg-white p-5 shadow-xs"
                 >
                   <p className="text-xs font-bold uppercase tracking-wide text-[#FF6B00]">
                     Expected Question #{idx + 1}
@@ -143,20 +143,20 @@ export default async function UniversitySubjectPage({ params }) {
                       {q.question_en || q.question_text || q.question}
                     </h2>
                     {(q.model_answer_en || q.answer_text || q.answer) && (
-                      <p className="mt-3 whitespace-pre-line rounded-xl bg-[#F8FAFC] p-4 text-sm leading-relaxed text-slate-700">
+                      <p className="mt-3 whitespace-pre-line rounded-md bg-[#F8FAFC] p-4 text-sm leading-relaxed text-slate-700">
                         {q.model_answer_en || q.answer_text || q.answer}
                       </p>
                     )}
                 </div>
               ))
             ) : (
-              <div className="rounded-2xl border border-dashed border-[#E2E8F0] bg-[#F8FAFC] p-8 text-center text-sm text-slate-600">
+              <div className="rounded-lg border border-dashed border-[#E2E8F0] bg-[#F8FAFC] p-8 text-center text-sm text-slate-600">
                 Expected theory questions and model answers for {subjRow.name} will appear here once published.
               </div>
             )}
 
             {modelPaperSlots.length > 0 && (
-              <div className="overflow-hidden rounded-2xl border border-[#E2E8F0] bg-white shadow-xs">
+              <div className="overflow-hidden rounded-lg border border-[#E2E8F0] bg-white shadow-xs">
                 <div className="border-b border-[#E2E8F0] bg-[#F8FAFC] px-5 py-3.5">
                   <h2 className="text-sm font-extrabold text-[#0E1324]">
                     University Model Papers
@@ -182,7 +182,7 @@ export default async function UniversitySubjectPage({ params }) {
                           href={`/test/${test.id}`}
                           requiredPassKey={requiredPassKey}
                           targetTitle={targetTitle}
-                          className="inline-flex shrink-0 items-center gap-1.5 self-end rounded-xl bg-[#FF6B00] px-4 py-2 text-xs font-bold text-white transition hover:bg-[#E65C00] sm:self-center"
+                          className="inline-flex shrink-0 items-center gap-1.5 self-end rounded-md bg-[#FF6B00] px-4 py-2 text-xs font-bold text-white transition hover:bg-[#E65C00] sm:self-center"
                         >
                           <Play className="h-3.5 w-3.5" />
                           <span>Start Mock</span>

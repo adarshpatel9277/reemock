@@ -194,7 +194,7 @@ export default function AdminReportInspectorModal({
       }}
     >
       <div
-        className="my-4 w-full max-w-4xl rounded-3xl border border-[#E2E8F0] bg-white p-5 shadow-2xl sm:p-6"
+        className="my-4 w-full max-w-4xl rounded-lg border border-[#E2E8F0] bg-white p-5 shadow-2xl sm:p-6"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Header */}
@@ -207,7 +207,7 @@ export default function AdminReportInspectorModal({
               </h2>
               {report && (
                 <span
-                  className={`rounded-full border px-2.5 py-0.5 text-[11px] font-bold uppercase ${statusBadge}`}
+                  className={`rounded-md border px-2.5 py-0.5 text-[11px] font-bold uppercase ${statusBadge}`}
                 >
                   {report.status}
                 </span>
@@ -222,14 +222,14 @@ export default function AdminReportInspectorModal({
             disabled={saving}
             onClick={onClose}
             aria-label="Close modal"
-            className="rounded-xl border border-[#E2E8F0] p-2 text-slate-500 hover:bg-[#F8FAFC] hover:text-[#0E1324]"
+            className="rounded-md border border-[#E2E8F0] p-2 text-slate-500 hover:bg-[#F8FAFC] hover:text-[#0E1324]"
           >
             <X className="h-4 w-4" />
           </button>
         </div>
 
         {errorMsg && (
-          <div className="mt-4 flex items-center gap-2 rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-xs font-semibold text-rose-700">
+          <div className="mt-4 flex items-center gap-2 rounded-md border border-rose-200 bg-rose-50 px-4 py-3 text-xs font-semibold text-rose-700">
             <AlertTriangle className="h-4 w-4 shrink-0" />
             <span>{errorMsg}</span>
           </div>
@@ -246,7 +246,7 @@ export default function AdminReportInspectorModal({
           <div className="mt-5 space-y-6">
             {/* Report Details Summary Card */}
             {report && (
-              <div className="grid gap-3 rounded-2xl border border-[#E2E8F0] bg-[#F8FAFC] p-4 sm:grid-cols-2 lg:grid-cols-3">
+              <div className="grid gap-3 rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] p-4 sm:grid-cols-2 lg:grid-cols-3">
                 <div className="space-y-1">
                   <span className="inline-flex items-center gap-1 text-[11px] font-bold uppercase tracking-wider text-slate-500">
                     <User className="h-3.5 w-3.5 text-[#FF6B00]" />
@@ -319,7 +319,7 @@ export default function AdminReportInspectorModal({
                       type="text"
                       value={subject}
                       onChange={(e) => setSubject(e.target.value)}
-                      className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
+                      className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
                     />
                   </AdminField>
                   <AdminField label="Topic / Chapter">
@@ -327,14 +327,14 @@ export default function AdminReportInspectorModal({
                       type="text"
                       value={topic}
                       onChange={(e) => setTopic(e.target.value)}
-                      className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
+                      className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
                     />
                   </AdminField>
                   <AdminField label="Difficulty">
                     <select
                       value={difficulty}
                       onChange={(e) => setDifficulty(e.target.value)}
-                      className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
+                      className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
                     >
                       <option value="easy">Easy</option>
                       <option value="moderate">Moderate</option>
@@ -349,7 +349,7 @@ export default function AdminReportInspectorModal({
                       rows={3}
                       value={questionEn}
                       onChange={(e) => setQuestionEn(e.target.value)}
-                      className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-sm text-[#0E1324]"
+                      className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-sm text-[#0E1324]"
                     />
                   </AdminField>
                   <AdminField label="Question Text (Hindi)">
@@ -357,7 +357,7 @@ export default function AdminReportInspectorModal({
                       rows={3}
                       value={questionHi}
                       onChange={(e) => setQuestionHi(e.target.value)}
-                      className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-sm text-[#0E1324]"
+                      className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-sm text-[#0E1324]"
                     />
                   </AdminField>
                 </div>
@@ -378,7 +378,7 @@ export default function AdminReportInspectorModal({
                           onChange={(e) =>
                             updateOption(setOptionsEn, idx, e.target.value)
                           }
-                          className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-1.5 text-sm text-[#0E1324]"
+                          className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-1.5 text-sm text-[#0E1324]"
                         />
                       </div>
                     ))}
@@ -399,7 +399,7 @@ export default function AdminReportInspectorModal({
                           onChange={(e) =>
                             updateOption(setOptionsHi, idx, e.target.value)
                           }
-                          className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-1.5 text-sm text-[#0E1324]"
+                          className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-1.5 text-sm text-[#0E1324]"
                         />
                       </div>
                     ))}
@@ -415,7 +415,7 @@ export default function AdminReportInspectorModal({
                           key={label}
                           type="button"
                           onClick={() => setCorrectOption(idx)}
-                          className={`rounded-xl border px-3 py-2 text-xs font-extrabold transition ${
+                          className={`rounded-md border px-3 py-2 text-xs font-extrabold transition ${
                             active
                               ? 'border-emerald-600 bg-emerald-600 text-white shadow-xs'
                               : 'border-[#E2E8F0] bg-[#F8FAFC] text-[#0E1324] hover:border-[#FF6B00]'
@@ -434,7 +434,7 @@ export default function AdminReportInspectorModal({
                       rows={3}
                       value={explanationEn}
                       onChange={(e) => setExplanationEn(e.target.value)}
-                      className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-sm text-[#0E1324]"
+                      className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-sm text-[#0E1324]"
                     />
                   </AdminField>
                   <AdminField label="Explanation (Hindi)">
@@ -442,13 +442,13 @@ export default function AdminReportInspectorModal({
                       rows={3}
                       value={explanationHi}
                       onChange={(e) => setExplanationHi(e.target.value)}
-                      className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-sm text-[#0E1324]"
+                      className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-sm text-[#0E1324]"
                     />
                   </AdminField>
                 </div>
               </div>
             ) : (
-              <div className="rounded-2xl border border-dashed border-slate-200 bg-[#F8FAFC] p-5 text-center text-xs text-slate-600">
+              <div className="rounded-lg border border-dashed border-slate-200 bg-[#F8FAFC] p-5 text-center text-xs text-slate-600">
                 The linked question could not be found in the bank (it may have been deleted). You can still mark this report resolved or dismiss it below.
               </div>
             )}
@@ -460,7 +460,7 @@ export default function AdminReportInspectorModal({
                   type="button"
                   disabled={saving}
                   onClick={() => submitAction('resolved', false)}
-                  className="inline-flex items-center gap-1.5 rounded-xl border border-emerald-200 bg-emerald-50 px-3.5 py-2 text-xs font-bold text-emerald-700 transition hover:bg-emerald-100 disabled:opacity-50"
+                  className="inline-flex items-center gap-1.5 rounded-md border border-emerald-200 bg-emerald-50 px-3.5 py-2 text-xs font-bold text-emerald-700 transition hover:bg-emerald-100 disabled:opacity-50"
                 >
                   <CheckCircle2 className="h-3.5 w-3.5" />
                   <span>Mark Resolved (No Edit)</span>
@@ -469,7 +469,7 @@ export default function AdminReportInspectorModal({
                   type="button"
                   disabled={saving}
                   onClick={() => submitAction('dismissed', false)}
-                  className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-[#F8FAFC] px-3.5 py-2 text-xs font-bold text-slate-700 transition hover:border-rose-200 hover:bg-rose-50 hover:text-rose-700 disabled:opacity-50"
+                  className="inline-flex items-center gap-1.5 rounded-md border border-slate-200 bg-[#F8FAFC] px-3.5 py-2 text-xs font-bold text-slate-700 transition hover:border-rose-200 hover:bg-rose-50 hover:text-rose-700 disabled:opacity-50"
                 >
                   <XCircle className="h-3.5 w-3.5" />
                   <span>Dismiss Report</span>
@@ -481,7 +481,7 @@ export default function AdminReportInspectorModal({
                   type="button"
                   disabled={saving}
                   onClick={() => submitAction('resolved', true)}
-                  className="inline-flex items-center gap-2 rounded-xl bg-[#FF6B00] px-5 py-2.5 text-xs font-bold text-white shadow-sm transition hover:bg-[#EA580C] disabled:opacity-50"
+                  className="inline-flex items-center gap-2 rounded-md bg-[#FF6B00] px-5 py-2.5 text-xs font-bold text-white shadow-sm transition hover:bg-[#EA580C] disabled:opacity-50"
                 >
                   <Save className="h-4 w-4" />
                   <span>

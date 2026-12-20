@@ -169,7 +169,7 @@ export default function AdminPyqClient({
 
         <Link
           href="/admin/mocks/builder"
-          className="inline-flex items-center gap-2 rounded-xl bg-[#FF6B00] px-4 py-2.5 text-xs font-bold text-white shadow-xs transition hover:bg-[#EA580C]"
+          className="inline-flex items-center gap-2 rounded-md bg-[#FF6B00] px-4 py-2.5 text-xs font-bold text-white shadow-xs transition hover:bg-[#EA580C]"
         >
           <Sparkles className="h-4 w-4" />
           <span>Create New PYQ Test</span>
@@ -178,7 +178,7 @@ export default function AdminPyqClient({
 
       <form
         onSubmit={handleSave}
-        className="rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-xs"
+        className="rounded-lg border border-[#E2E8F0] bg-white p-6 shadow-xs"
       >
         <div className="mb-4 flex items-center justify-between border-b border-slate-100 pb-3">
           <div className="flex items-center gap-2">
@@ -210,7 +210,7 @@ export default function AdminPyqClient({
                     const picked = availableCandidates.find((c) => c.id === id);
                     if (picked && !title) setTitle(picked.title || '');
                   }}
-                  className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
+                  className="w-full rounded-md border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
                 >
                   {availableCandidates.length === 0 ? (
                     <option value="">No untagged mock tests available</option>
@@ -234,7 +234,7 @@ export default function AdminPyqClient({
                 value={title}
                 onChange={(e) => setTitle(e.target.value)}
                 placeholder="e.g. SSC CGL 2024 Tier-I Official Paper (12 Sep Shift 1)"
-                className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
+                className="w-full rounded-md border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
               />
             </AdminField>
           </div>
@@ -247,7 +247,7 @@ export default function AdminPyqClient({
               max="2099"
               value={year}
               onChange={(e) => setYear(e.target.value)}
-              className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
+              className="w-full rounded-md border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
             />
           </AdminField>
 
@@ -257,12 +257,12 @@ export default function AdminPyqClient({
               value={shift}
               onChange={(e) => setShift(e.target.value)}
               placeholder="e.g. Shift 1 • 12 Sep"
-              className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
+              className="w-full rounded-md border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
             />
           </AdminField>
 
           <AdminField label="Access Mode">
-            <label className="flex h-[38px] items-center gap-2 rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 text-sm font-medium text-[#0E1324]">
+            <label className="flex h-[38px] items-center gap-2 rounded-md border border-slate-200 bg-[#F8FAFC] px-3 text-sm font-medium text-[#0E1324]">
               <input
                 type="checkbox"
                 checked={isFree}
@@ -274,7 +274,7 @@ export default function AdminPyqClient({
           </AdminField>
 
           <AdminField label="Visibility">
-            <label className="flex h-[38px] items-center gap-2 rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 text-sm font-medium text-[#0E1324]">
+            <label className="flex h-[38px] items-center gap-2 rounded-md border border-slate-200 bg-[#F8FAFC] px-3 text-sm font-medium text-[#0E1324]">
               <input
                 type="checkbox"
                 checked={isPublished}
@@ -290,7 +290,7 @@ export default function AdminPyqClient({
           <button
             type="submit"
             disabled={saving || (!editingId && availableCandidates.length === 0)}
-            className="rounded-xl bg-[#FF6B00] px-5 py-2.5 text-sm font-semibold text-white shadow-xs transition hover:bg-[#EA580C] disabled:opacity-50"
+            className="rounded-md bg-[#FF6B00] px-5 py-2.5 text-sm font-semibold text-white shadow-xs transition hover:bg-[#EA580C] disabled:opacity-50"
           >
             {saving
               ? 'Saving...'
@@ -311,7 +311,7 @@ export default function AdminPyqClient({
         </div>
       </form>
 
-      <div className="rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-xs">
+      <div className="rounded-lg border border-[#E2E8F0] bg-white p-6 shadow-xs">
         <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
           <h2 className="flex items-center gap-2 text-base font-bold text-[#0E1324]">
             <FileText className="h-4 w-4 text-[#FF6B00]" />
@@ -321,7 +321,7 @@ export default function AdminPyqClient({
           <select
             value={filterExamId}
             onChange={(e) => setFilterExamId(e.target.value)}
-            className="rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-1.5 text-xs font-medium text-[#0E1324]"
+            className="rounded-md border border-slate-200 bg-[#F8FAFC] px-3 py-1.5 text-xs font-medium text-[#0E1324]"
           >
             <option value="all">All Exams</option>
             {exams.map((ex) => (

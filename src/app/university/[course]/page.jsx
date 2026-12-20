@@ -57,7 +57,7 @@ export default async function UniversityCoursePage({ params }) {
           ]}
         />
 
-        <div className="rounded-2xl border border-[#E2E8F0] bg-[#F8FAFC] p-6">
+        <div className="rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] p-6">
           <p className="text-xs font-bold uppercase tracking-wider text-[#FF6B00]">
             NEP-2020 Degree Program
           </p>
@@ -77,7 +77,7 @@ export default async function UniversityCoursePage({ params }) {
               <Link
                 key={sem.id}
                 href={`/university/${courseSlug}/${formatSemesterSlug(sem.semester_number)}`}
-                className="group flex flex-col justify-between rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-xs transition hover:border-[#FF6B00] hover:shadow-md"
+                className="group flex flex-col justify-between rounded-lg border border-[#E2E8F0] bg-white p-5 shadow-xs transition hover:border-[#FF6B00] hover:shadow-md"
               >
                 <div>
                   <div className="flex items-center justify-between gap-2">

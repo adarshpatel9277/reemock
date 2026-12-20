@@ -386,7 +386,7 @@ export default function AdminSlotQuestionStudio({
   return (
     <div className="space-y-6">
       {/* 50-Slot Picker Grid (#001 to #050) */}
-      <div className="rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-xs">
+      <div className="rounded-lg border border-[#E2E8F0] bg-white p-5 shadow-xs">
         <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#E2E8F0] pb-3">
           <div>
             <h3 className="text-sm font-extrabold text-[#0E1324]">
@@ -396,7 +396,7 @@ export default function AdminSlotQuestionStudio({
               Empty slots auto-create their mock test record the moment you add or bulk-import questions.
             </p>
           </div>
-          <span className="rounded-full bg-[#FFF7ED] px-3 py-1 text-xs font-bold text-[#FF6B00]">
+          <span className="rounded-md bg-[#FFF7ED] px-3 py-1 text-xs font-bold text-[#FF6B00]">
             Active: Slot {formatSlotCode(slotNumber)}
           </span>
         </div>
@@ -411,7 +411,7 @@ export default function AdminSlotQuestionStudio({
                 key={num}
                 type="button"
                 onClick={() => handleSelectSlot(num)}
-                className={`flex flex-col items-center justify-center rounded-xl border px-1.5 py-2 text-center transition ${
+                className={`flex flex-col items-center justify-center rounded-md border px-1.5 py-2 text-center transition ${
                   selected
                     ? 'border-[#FF6B00] bg-[#FF6B00] text-white shadow-xs'
                     : count > 0
@@ -440,7 +440,7 @@ export default function AdminSlotQuestionStudio({
       </div>
 
       {/* Slot Settings Bar */}
-      <div className="rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-xs">
+      <div className="rounded-lg border border-[#E2E8F0] bg-white p-5 shadow-xs">
         <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#E2E8F0] pb-3">
           <div className="flex items-center gap-2">
             <h3 className="text-sm font-extrabold text-[#0E1324]">
@@ -463,7 +463,7 @@ export default function AdminSlotQuestionStudio({
               type="button"
               disabled={savingMeta}
               onClick={handleSaveSlotMeta}
-              className="inline-flex items-center gap-1.5 rounded-xl bg-[#0E1324] px-3.5 py-1.5 text-xs font-bold text-white hover:bg-slate-800 disabled:opacity-50"
+              className="inline-flex items-center gap-1.5 rounded-md bg-[#0E1324] px-3.5 py-1.5 text-xs font-bold text-white hover:bg-slate-800 disabled:opacity-50"
             >
               <CheckCircle2 className="h-3.5 w-3.5" />
               <span>{savingMeta ? 'Saving...' : 'Update Slot Settings'}</span>
@@ -477,7 +477,7 @@ export default function AdminSlotQuestionStudio({
               type="text"
               value={slotTitle}
               onChange={(e) => setSlotTitle(e.target.value)}
-              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-xs font-semibold text-[#0E1324]"
+              className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-xs font-semibold text-[#0E1324]"
             />
           </AdminField>
           <AdminField label="Duration (Min)">
@@ -486,7 +486,7 @@ export default function AdminSlotQuestionStudio({
               min={1}
               value={durationMin}
               onChange={(e) => setDurationMin(e.target.value)}
-              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-xs font-bold text-[#0E1324]"
+              className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-xs font-bold text-[#0E1324]"
             />
           </AdminField>
           <AdminField label="+ Marks">
@@ -495,7 +495,7 @@ export default function AdminSlotQuestionStudio({
               step="0.25"
               value={posMarks}
               onChange={(e) => setPosMarks(e.target.value)}
-              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-xs font-bold text-[#0E1324]"
+              className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-xs font-bold text-[#0E1324]"
             />
           </AdminField>
           <AdminField label="- Negative">
@@ -505,11 +505,11 @@ export default function AdminSlotQuestionStudio({
               min={0}
               value={negMarks}
               onChange={(e) => setNegMarks(e.target.value)}
-              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-xs font-bold text-[#0E1324]"
+              className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-xs font-bold text-[#0E1324]"
             />
           </AdminField>
           <AdminField label="Access & Status">
-            <div className="flex h-[34px] items-center gap-3 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 text-xs font-semibold text-[#0E1324]">
+            <div className="flex h-[34px] items-center gap-3 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 text-xs font-semibold text-[#0E1324]">
               <label className="flex items-center gap-1">
                 <input
                   type="checkbox"
@@ -534,7 +534,7 @@ export default function AdminSlotQuestionStudio({
       </div>
 
       {/* Bulk Import Directly Into Slot */}
-      <div className="space-y-3 rounded-2xl border border-blue-200 bg-[#F3F8FF] p-5">
+      <div className="space-y-3 rounded-lg border border-blue-200 bg-[#F3F8FF] p-5">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
             <h3 className="flex items-center gap-2 text-sm font-extrabold text-[#0E1324]">
@@ -551,18 +551,18 @@ export default function AdminSlotQuestionStudio({
             <button
               type="button"
               onClick={() => downloadTemplate('csv')}
-              className="inline-flex items-center gap-1 rounded-xl border border-[#E2E8F0] bg-white px-3 py-1.5 text-xs font-semibold text-[#0E1324] hover:border-[#FF6B00]"
+              className="inline-flex items-center gap-1 rounded-md border border-[#E2E8F0] bg-white px-3 py-1.5 text-xs font-semibold text-[#0E1324] hover:border-[#FF6B00]"
             >
               <Download className="h-3.5 w-3.5 text-emerald-600" /> Sample CSV
             </button>
             <button
               type="button"
               onClick={() => downloadTemplate('json')}
-              className="inline-flex items-center gap-1 rounded-xl border border-[#E2E8F0] bg-white px-3 py-1.5 text-xs font-semibold text-[#0E1324] hover:border-[#FF6B00]"
+              className="inline-flex items-center gap-1 rounded-md border border-[#E2E8F0] bg-white px-3 py-1.5 text-xs font-semibold text-[#0E1324] hover:border-[#FF6B00]"
             >
               <FileJson className="h-3.5 w-3.5 text-[#FF6B00]" /> Sample JSON
             </button>
-            <label className="inline-flex cursor-pointer items-center gap-1.5 rounded-xl bg-[#0E1324] px-3.5 py-1.5 text-xs font-bold text-white hover:bg-slate-800">
+            <label className="inline-flex cursor-pointer items-center gap-1.5 rounded-md bg-[#0E1324] px-3.5 py-1.5 text-xs font-bold text-white hover:bg-slate-800">
               <Upload className="h-3.5 w-3.5" />
               <span>{bulkBusy ? 'Reading...' : 'Choose File'}</span>
               <input
@@ -577,7 +577,7 @@ export default function AdminSlotQuestionStudio({
         </div>
 
         {bulkPreviewRows.length > 0 && (
-          <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-emerald-200 bg-white p-3.5">
+          <div className="flex flex-wrap items-center justify-between gap-3 rounded-md border border-emerald-200 bg-white p-3.5">
             <p className="text-xs font-bold text-emerald-700">
               {bulkPreviewRows.length} questions parsed from {bulkFileName}
             </p>
@@ -610,7 +610,7 @@ export default function AdminSlotQuestionStudio({
       {/* Add / Edit Single Question in Slot */}
       <form
         onSubmit={handleSaveQuestion}
-        className="space-y-4 rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-xs"
+        className="space-y-4 rounded-lg border border-[#E2E8F0] bg-white p-5 shadow-xs"
       >
         <div className="flex items-center justify-between">
           <h3 className="text-sm font-extrabold text-[#0E1324]">
@@ -636,7 +636,7 @@ export default function AdminSlotQuestionStudio({
               required
               value={qSection}
               onChange={(e) => setQSection(e.target.value)}
-              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-xs font-semibold text-[#0E1324]"
+              className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-xs font-semibold text-[#0E1324]"
             />
           </AdminField>
           <AdminField label="Chapter / Topic">
@@ -645,7 +645,7 @@ export default function AdminSlotQuestionStudio({
               value={qChapter}
               onChange={(e) => setQChapter(e.target.value)}
               placeholder="Optional"
-              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-xs text-[#0E1324]"
+              className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-xs text-[#0E1324]"
             />
           </AdminField>
           <AdminField label="Order #" required>
@@ -655,7 +655,7 @@ export default function AdminSlotQuestionStudio({
               required
               value={qOrder}
               onChange={(e) => setQOrder(e.target.value)}
-              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-xs font-bold text-[#0E1324]"
+              className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-xs font-bold text-[#0E1324]"
             />
           </AdminField>
         </div>
@@ -667,7 +667,7 @@ export default function AdminSlotQuestionStudio({
               rows={2}
               value={qEn}
               onChange={(e) => setQEn(e.target.value)}
-              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-2.5 text-xs text-[#0E1324]"
+              className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-2.5 text-xs text-[#0E1324]"
             />
           </AdminField>
           <AdminField label="Question (Hindi - Optional)">
@@ -675,7 +675,7 @@ export default function AdminSlotQuestionStudio({
               rows={2}
               value={qHi}
               onChange={(e) => setQHi(e.target.value)}
-              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-2.5 text-xs text-[#0E1324]"
+              className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-2.5 text-xs text-[#0E1324]"
             />
           </AdminField>
         </div>
@@ -697,7 +697,7 @@ export default function AdminSlotQuestionStudio({
                   setOptsEn(next);
                 }}
                 placeholder={`Option ${String.fromCharCode(65 + i)}`}
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-1.5 text-xs text-[#0E1324]"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-1.5 text-xs text-[#0E1324]"
               />
             ))}
           </div>
@@ -716,7 +716,7 @@ export default function AdminSlotQuestionStudio({
                   setOptsHi(next);
                 }}
                 placeholder={`Option ${String.fromCharCode(65 + i)} (Hindi)`}
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-1.5 text-xs text-[#0E1324]"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-1.5 text-xs text-[#0E1324]"
               />
             ))}
           </div>
@@ -727,7 +727,7 @@ export default function AdminSlotQuestionStudio({
             <select
               value={qCorrect}
               onChange={(e) => setQCorrect(Number(e.target.value))}
-              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-xs font-bold text-[#0E1324]"
+              className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-xs font-bold text-[#0E1324]"
             >
               <option value={0}>Option A</option>
               <option value={1}>Option B</option>
@@ -740,7 +740,7 @@ export default function AdminSlotQuestionStudio({
               type="text"
               value={expEn}
               onChange={(e) => setExpEn(e.target.value)}
-              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-xs text-[#0E1324]"
+              className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-xs text-[#0E1324]"
             />
           </AdminField>
           <AdminField label="Explanation (Hindi - Optional)">
@@ -748,7 +748,7 @@ export default function AdminSlotQuestionStudio({
               type="text"
               value={expHi}
               onChange={(e) => setExpHi(e.target.value)}
-              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-xs text-[#0E1324]"
+              className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-xs text-[#0E1324]"
             />
           </AdminField>
         </div>
@@ -756,7 +756,7 @@ export default function AdminSlotQuestionStudio({
         <button
           type="submit"
           disabled={savingQ}
-          className="inline-flex items-center gap-1.5 rounded-xl bg-[#FF6B00] px-5 py-2 text-xs font-bold text-white hover:bg-[#EA580C] disabled:opacity-50"
+          className="inline-flex items-center gap-1.5 rounded-md bg-[#FF6B00] px-5 py-2 text-xs font-bold text-white hover:bg-[#EA580C] disabled:opacity-50"
         >
           <Plus className="h-3.5 w-3.5" />
           <span>
@@ -770,7 +770,7 @@ export default function AdminSlotQuestionStudio({
       </form>
 
       {/* Questions in Selected Slot */}
-      <div className="overflow-hidden rounded-2xl border border-[#E2E8F0] bg-white shadow-xs">
+      <div className="overflow-hidden rounded-lg border border-[#E2E8F0] bg-white shadow-xs">
         <div className="border-b border-[#E2E8F0] bg-[#F8FAFC] px-5 py-3">
           <h3 className="text-xs font-extrabold uppercase tracking-wider text-[#0E1324]">
             Questions in Slot {formatSlotCode(slotNumber)} ({questions.length})

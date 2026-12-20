@@ -30,22 +30,22 @@ export default function SpeedMathsQuickCard() {
   }, []);
 
   return (
-    <div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-[#E2E8F0] bg-[#FFFFFF] p-5 shadow-xs">
+    <div className="flex flex-wrap items-center justify-between gap-4 rounded-lg border border-[#E2E8F0] bg-[#FFFFFF] p-5 shadow-xs">
       <div className="flex items-start gap-3.5">
-        <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#F3F8FF] text-[#0E1324]">
+        <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-md bg-[#F3F8FF] text-[#0E1324]">
           <Calculator className="h-5 w-5 text-[#FF6B00]" />
         </div>
         <div>
           <div className="flex flex-wrap items-center gap-2">
-            <span className="rounded-full bg-[#F3F8FF] px-2.5 py-0.5 text-[10px] font-extrabold uppercase tracking-wide text-[#0E1324]">
+            <span className="rounded-md bg-[#F3F8FF] px-2.5 py-0.5 text-[10px] font-extrabold uppercase tracking-wide text-[#0E1324]">
               Calculation Gym
             </span>
             {bestQpm > 0 ? (
-              <span className="rounded-full bg-[#FFF7ED] px-2.5 py-0.5 text-[10px] font-bold text-[#FF6B00]">
+              <span className="rounded-md bg-[#FFF7ED] px-2.5 py-0.5 text-[10px] font-bold text-[#FF6B00]">
                 Best: {bestQpm} QPM
               </span>
             ) : (
-              <span className="rounded-full bg-slate-100 px-2.5 py-0.5 text-[10px] font-semibold text-slate-600">
+              <span className="rounded-md bg-slate-100 px-2.5 py-0.5 text-[10px] font-semibold text-slate-600">
                 Zero Server Load
               </span>
             )}
@@ -63,7 +63,7 @@ export default function SpeedMathsQuickCard() {
 
       <Link
         href="/speed-maths"
-        className="inline-flex items-center gap-1.5 rounded-xl bg-[#0E1324] px-4 py-2.5 text-xs font-bold text-white shadow-xs transition hover:bg-slate-800"
+        className="inline-flex items-center gap-1.5 rounded-md bg-[#0E1324] px-4 py-2.5 text-xs font-bold text-white shadow-xs transition hover:bg-slate-800"
       >
         <span>Start 2-Min Drill →</span>
       </Link>

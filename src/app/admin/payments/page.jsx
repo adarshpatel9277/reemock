@@ -60,7 +60,7 @@ export default async function AdminPaymentsPage() {
           <h2 className="text-lg font-extrabold text-[#0E1324]">
             Legacy Razorpay History
           </h2>
-          <div className="overflow-hidden rounded-2xl border border-[#E2E8F0] bg-white shadow-xs">
+          <div className="overflow-hidden rounded-lg border border-[#E2E8F0] bg-white shadow-xs">
             <div className="overflow-x-auto">
               <table className="w-full text-left text-xs sm:text-sm">
                 <thead className="border-b border-[#E2E8F0] bg-[#F8FAFC] text-[11px] font-bold uppercase text-slate-500">

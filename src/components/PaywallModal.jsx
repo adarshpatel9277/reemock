@@ -64,7 +64,7 @@ export default function PaywallModal({
       onClick={onClose}
     >
       <div
-        className="relative w-full max-w-lg rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-xl"
+        className="relative w-full max-w-lg rounded-lg border border-[#E2E8F0] bg-white p-6 shadow-xl"
         onClick={(e) => e.stopPropagation()}
       >
         <button
@@ -76,7 +76,7 @@ export default function PaywallModal({
           <X className="h-4 w-4" />
         </button>
 
-        <div className="inline-flex items-center gap-1.5 rounded-full border border-amber-200 bg-amber-50 px-3 py-1 text-xs font-bold text-amber-800">
+        <div className="inline-flex items-center gap-1.5 rounded-md border border-amber-200 bg-amber-50 px-3 py-1 text-xs font-bold text-amber-800">
           <Lock className="h-3.5 w-3.5" />
           <span>Free Trial Ended</span>
         </div>
@@ -94,7 +94,7 @@ export default function PaywallModal({
         </p>
 
         {!isUniversity && matchingPlan && (
-          <div className="mt-5 rounded-2xl border border-[#E2E8F0] bg-[#F8FAFC] p-5">
+          <div className="mt-5 rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] p-5">
             <div className="flex items-start justify-between gap-3">
               <div>
                 <p className="text-sm font-extrabold text-[#0E1324]">
@@ -119,7 +119,7 @@ export default function PaywallModal({
             <button
               type="button"
               onClick={() => setCheckoutPlan(matchingPlan)}
-              className="mt-4 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#FF6B00] px-4 py-2.5 text-sm font-bold text-white transition hover:bg-[#E65C00]"
+              className="mt-4 inline-flex w-full items-center justify-center gap-2 rounded-md bg-[#FF6B00] px-4 py-2.5 text-sm font-bold text-white transition hover:bg-[#E65C00]"
             >
               <span>Unlock Now — ₹{Number(matchingPlan.price_inr || 9)}</span>
               <ArrowRight className="h-4 w-4" />
@@ -130,7 +130,7 @@ export default function PaywallModal({
         {isUniversity && (matchingPlan || uniAllPlan) && (
           <div className="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-2">
             {matchingPlan && matchingPlan.pass_key !== UNIVERSITY_ALL_PASS_KEY && (
-              <div className="flex flex-col justify-between rounded-2xl border border-[#E2E8F0] bg-[#F8FAFC] p-4">
+              <div className="flex flex-col justify-between rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] p-4">
                 <div>
                   <p className="text-sm font-extrabold text-[#0E1324]">
                     {matchingPlan.title}
@@ -148,7 +148,7 @@ export default function PaywallModal({
                 <button
                   type="button"
                   onClick={() => setCheckoutPlan(matchingPlan)}
-                  className="mt-4 inline-flex w-full items-center justify-center rounded-xl border border-[#FF6B00] bg-white px-3 py-2 text-xs font-bold text-[#FF6B00] transition hover:bg-[#FFF5ED]"
+                  className="mt-4 inline-flex w-full items-center justify-center rounded-md border border-[#FF6B00] bg-white px-3 py-2 text-xs font-bold text-[#FF6B00] transition hover:bg-[#FFF5ED]"
                 >
                   Unlock Course — ₹{Number(matchingPlan.price_inr || 9)}
                 </button>
@@ -156,9 +156,9 @@ export default function PaywallModal({
             )}
 
             {uniAllPlan && (
-              <div className="flex flex-col justify-between rounded-2xl border border-[#FF6B00]/40 bg-[#FFF7ED] p-4">
+              <div className="flex flex-col justify-between rounded-lg border border-[#FF6B00]/40 bg-[#FFF7ED] p-4">
                 <div>
-                  <span className="inline-flex items-center gap-1 rounded-full bg-[#FF6B00] px-2.5 py-0.5 text-[10px] font-bold text-white">
+                  <span className="inline-flex items-center gap-1 rounded-md bg-[#FF6B00] px-2.5 py-0.5 text-[10px] font-bold text-white">
                     <Sparkles className="h-3 w-3" />
                     <span>Best Value</span>
                   </span>
@@ -178,7 +178,7 @@ export default function PaywallModal({
                 <button
                   type="button"
                   onClick={() => setCheckoutPlan(uniAllPlan)}
-                  className="mt-4 inline-flex w-full items-center justify-center rounded-xl bg-[#FF6B00] px-3 py-2 text-xs font-bold text-white transition hover:bg-[#E65C00]"
+                  className="mt-4 inline-flex w-full items-center justify-center rounded-md bg-[#FF6B00] px-3 py-2 text-xs font-bold text-white transition hover:bg-[#E65C00]"
                 >
                   Unlock All — ₹{Number(uniAllPlan.price_inr || 29)}
                 </button>
@@ -188,7 +188,7 @@ export default function PaywallModal({
         )}
 
         {!matchingPlan && !isUniversity && (
-          <div className="mt-5 rounded-2xl border border-[#E2E8F0] bg-[#F8FAFC] p-4 text-center">
+          <div className="mt-5 rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] p-4 text-center">
             <p className="text-xs leading-relaxed text-slate-600">
               Choose any ₹9 Exam Category Pass or ₹9/₹29 University Pass to
               unlock full practice access.
@@ -196,7 +196,7 @@ export default function PaywallModal({
             <Link
               href="/batches"
               onClick={onClose}
-              className="mt-3 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#FF6B00] px-4 py-2.5 text-sm font-bold text-white transition hover:bg-[#E65C00]"
+              className="mt-3 inline-flex w-full items-center justify-center gap-2 rounded-md bg-[#FF6B00] px-4 py-2.5 text-sm font-bold text-white transition hover:bg-[#E65C00]"
             >
               <span>Choose a Pass — from ₹9</span>
               <ArrowRight className="h-4 w-4" />

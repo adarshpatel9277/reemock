@@ -121,10 +121,10 @@ export default function PyqLibraryClient({
   return (
     <div className="space-y-6">
       {/* Compact Header */}
-      <div className="rounded-2xl border border-[#E2E8F0] bg-[#FFFFFF] p-6 shadow-xs">
+      <div className="rounded-lg border border-[#E2E8F0] bg-[#FFFFFF] p-6 shadow-xs">
         <div className="flex flex-wrap items-center justify-between gap-4">
           <div>
-            <div className="inline-flex items-center gap-1.5 rounded-full bg-[#FFF7ED] px-3 py-1 text-xs font-bold text-[#FF6B00]">
+            <div className="inline-flex items-center gap-1.5 rounded-md bg-[#FFF7ED] px-3 py-1 text-xs font-bold text-[#FF6B00]">
               <FileText className="h-3.5 w-3.5" />
               <span>QUESTION-ONLY PYQ LIBRARY</span>
             </div>
@@ -136,7 +136,7 @@ export default function PyqLibraryClient({
             </p>
           </div>
 
-          <div className="flex items-center gap-2 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-4 py-2.5">
+          <div className="flex items-center gap-2 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-4 py-2.5">
             <span className="text-xl font-extrabold text-[#0E1324]">
               {papers.length}
             </span>
@@ -156,7 +156,7 @@ export default function PyqLibraryClient({
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="Search by exam, course, subject, or year (e.g. SSC CGL, UP Police, BCA, 2024, 2025)..."
               aria-label="Search previous year question papers"
-              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] py-2.5 pl-10 pr-9 text-sm text-[#0E1324] placeholder:text-slate-400 focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] py-2.5 pl-10 pr-9 text-sm text-[#0E1324] placeholder:text-slate-400 focus:border-[#FF6B00] focus:bg-white focus:outline-none"
             />
             {searchQuery && (
               <button
@@ -175,7 +175,7 @@ export default function PyqLibraryClient({
               value={selectedGroup}
               onChange={(e) => setSelectedGroup(e.target.value)}
               aria-label="Filter by exam or course"
-              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm font-medium text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm font-medium text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
             >
               <option value="all">All Exams &amp; Courses</option>
               {competitiveOptions.length > 0 && (
@@ -309,7 +309,7 @@ export default function PyqLibraryClient({
           {filteredPapers.map((paper) => (
             <div
               key={paper.id}
-              className="flex flex-col justify-between rounded-2xl border border-[#E2E8F0] bg-[#FFFFFF] p-5 shadow-xs transition hover:border-[#FF6B00] hover:shadow-md"
+              className="flex flex-col justify-between rounded-lg border border-[#E2E8F0] bg-[#FFFFFF] p-5 shadow-xs transition hover:border-[#FF6B00] hover:shadow-md"
             >
               <div>
                 <div className="flex flex-wrap items-center justify-between gap-2">
@@ -367,7 +367,7 @@ export default function PyqLibraryClient({
                     href={`/test/${paper.id}`}
                     requiredPassKey={paper.requiredPassKey || null}
                     targetTitle={paper.targetTitle || paper.title}
-                    className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#FF6B00] px-4 py-2.5 text-xs font-bold text-white transition hover:bg-[#EA580C]"
+                    className="inline-flex w-full items-center justify-center gap-2 rounded-md bg-[#FF6B00] px-4 py-2.5 text-xs font-bold text-white transition hover:bg-[#EA580C]"
                   >
                     <Play className="h-3.5 w-3.5" />
                     <span>Start CBT Paper →</span>
@@ -375,7 +375,7 @@ export default function PyqLibraryClient({
                 ) : (
                   <Link
                     href="/batches"
-                    className="inline-flex w-full items-center justify-center gap-2 rounded-xl border border-amber-200 bg-amber-50 px-4 py-2.5 text-xs font-bold text-amber-800 transition hover:bg-amber-100"
+                    className="inline-flex w-full items-center justify-center gap-2 rounded-md border border-amber-200 bg-amber-50 px-4 py-2.5 text-xs font-bold text-amber-800 transition hover:bg-amber-100"
                   >
                     <Lock className="h-3.5 w-3.5" />
                     <span>Unlock via Batch →</span>
@@ -386,7 +386,7 @@ export default function PyqLibraryClient({
           ))}
         </div>
       ) : (
-        <div className="rounded-2xl border border-dashed border-[#E2E8F0] bg-[#FFFFFF] p-10 text-center">
+        <div className="rounded-lg border border-dashed border-[#E2E8F0] bg-[#FFFFFF] p-10 text-center">
           <div className="mx-auto w-28">
             <EmptyStateGraphic />
           </div>
@@ -405,14 +405,14 @@ export default function PyqLibraryClient({
               <button
                 type="button"
                 onClick={resetAllFilters}
-                className="cursor-pointer rounded-xl bg-[#0E1324] px-4 py-2 text-xs font-bold text-white hover:bg-slate-800"
+                className="cursor-pointer rounded-md bg-[#0E1324] px-4 py-2 text-xs font-bold text-white hover:bg-slate-800"
               >
                 Show All PYQ Papers
               </button>
             )}
             <Link
               href="/practice"
-              className="inline-flex items-center gap-1.5 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-4 py-2 text-xs font-bold text-[#0E1324] hover:border-[#FF6B00] hover:text-[#FF6B00]"
+              className="inline-flex items-center gap-1.5 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-4 py-2 text-xs font-bold text-[#0E1324] hover:border-[#FF6B00] hover:text-[#FF6B00]"
             >
               <Sparkles className="h-3.5 w-3.5 text-[#FF6B00]" />
               <span>Custom Practice Builder</span>

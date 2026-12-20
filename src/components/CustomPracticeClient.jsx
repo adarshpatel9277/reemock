@@ -59,25 +59,25 @@ function ProSolutionCards({ q, lang }) {
   return (
     <div className="mt-3 grid gap-2.5 sm:grid-cols-2">
       {shortcut && (
-        <div className="rounded-xl border border-orange-200 bg-[#FFF7ED] p-3 text-xs text-[#0E1324]">
+        <div className="rounded-md border border-orange-200 bg-[#FFF7ED] p-3 text-xs text-[#0E1324]">
           <p className="font-extrabold text-[#FF6B00]">Shortcut / Trick</p>
           <p className="mt-1 leading-relaxed text-slate-700">{shortcut}</p>
         </div>
       )}
       {q.formula && (
-        <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-xs text-[#0E1324]">
+        <div className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-xs text-[#0E1324]">
           <p className="font-extrabold text-[#0E1324]">Key Formula</p>
           <p className="mt-1 font-mono text-[11px] text-slate-700">{q.formula}</p>
         </div>
       )}
       {mistake && (
-        <div className="rounded-xl border border-rose-200 bg-rose-50/70 p-3 text-xs text-rose-900">
+        <div className="rounded-md border border-rose-200 bg-rose-50/70 p-3 text-xs text-rose-900">
           <p className="font-extrabold text-rose-700">Common Mistake Alert</p>
           <p className="mt-1 leading-relaxed">{mistake}</p>
         </div>
       )}
       {q.estimated_seconds && (
-        <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-xs text-slate-600">
+        <div className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-xs text-slate-600">
           <p className="font-extrabold text-[#0E1324]">Ideal Solving Time</p>
           <p className="mt-1 font-bold text-[#FF6B00]">
             ~{q.estimated_seconds} seconds
@@ -386,9 +386,9 @@ export default function CustomPracticeClient({
   if (phase === 'config') {
     return (
       <div className="space-y-6">
-        <div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-sm">
+        <div className="flex flex-wrap items-center justify-between gap-4 rounded-lg border border-[#E2E8F0] bg-white p-6 shadow-sm">
           <div>
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-[#FFF7ED] px-3 py-1 text-xs font-bold text-[#FF6B00]">
+            <span className="inline-flex items-center gap-1.5 rounded-md bg-[#FFF7ED] px-3 py-1 text-xs font-bold text-[#FF6B00]">
               <SlidersHorizontal className="h-3.5 w-3.5" />
               Smart Practice Generator (#17 + #21)
             </span>
@@ -400,7 +400,7 @@ export default function CustomPracticeClient({
               Bookmarked pools and generate shareable drills.
             </p>
           </div>
-          <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-4 py-2.5 text-right">
+          <div className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-4 py-2.5 text-right">
             <p className="text-2xl font-extrabold text-[#0E1324]">
               {matchingAvailableCount}
             </p>
@@ -411,7 +411,7 @@ export default function CustomPracticeClient({
         </div>
 
         {!isLoggedIn && (
-          <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-blue-200 bg-[#F3F8FF] px-5 py-3.5 text-xs font-medium text-[#0E1324]">
+          <div className="flex flex-wrap items-center justify-between gap-3 rounded-lg border border-blue-200 bg-[#F3F8FF] px-5 py-3.5 text-xs font-medium text-[#0E1324]">
             <span>
               Practicing free questions as a guest. Sign in to unlock My Wrong,
               Unattempted &amp; Bookmarked smart filters.
@@ -426,14 +426,14 @@ export default function CustomPracticeClient({
         )}
 
         {errorMsg && (
-          <div className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm font-medium text-rose-700">
+          <div className="rounded-md border border-rose-200 bg-rose-50 px-4 py-3 text-sm font-medium text-rose-700">
             {errorMsg}
           </div>
         )}
 
         <form
           onSubmit={handleStartPractice}
-          className="space-y-6 rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-sm"
+          className="space-y-6 rounded-lg border border-[#E2E8F0] bg-white p-6 shadow-sm"
         >
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             <div>
@@ -443,7 +443,7 @@ export default function CustomPracticeClient({
               <select
                 value={examId}
                 onChange={(e) => handleExamChange(e.target.value)}
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324]"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324]"
               >
                 <option value="all">All Exams</option>
                 {exams.map((ex) => (
@@ -461,7 +461,7 @@ export default function CustomPracticeClient({
               <select
                 value={section}
                 onChange={(e) => handleSectionChange(e.target.value)}
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324]"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324]"
               >
                 <option value="all">All Subjects</option>
                 {sectionOptions.map((sec) => (
@@ -479,7 +479,7 @@ export default function CustomPracticeClient({
               <select
                 value={chapter}
                 onChange={(e) => setChapter(e.target.value)}
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324]"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324]"
               >
                 <option value="all">All Chapters</option>
                 {chapterOptions.map((ch) => (
@@ -497,7 +497,7 @@ export default function CustomPracticeClient({
               <select
                 value={difficulty}
                 onChange={(e) => setDifficulty(e.target.value)}
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324]"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324]"
               >
                 <option value="all">Mixed Difficulty</option>
                 <option value="easy">Easy Only</option>
@@ -521,7 +521,7 @@ export default function CustomPracticeClient({
                     type="button"
                     disabled={locked}
                     onClick={() => setPoolMode(opt.key)}
-                    className={`rounded-xl border px-3 py-2.5 text-xs font-bold transition ${
+                    className={`rounded-md border px-3 py-2.5 text-xs font-bold transition ${
                       poolMode === opt.key
                         ? 'border-[#FF6B00] bg-[#FFF7ED] text-[#FF6B00]'
                         : 'border-[#E2E8F0] bg-[#F8FAFC] text-[#0E1324] hover:border-slate-300 disabled:opacity-45'
@@ -545,7 +545,7 @@ export default function CustomPracticeClient({
                     key={cnt}
                     type="button"
                     onClick={() => setQuestionCount(cnt)}
-                    className={`rounded-xl border px-4 py-2.5 text-sm font-bold transition-colors ${
+                    className={`rounded-md border px-4 py-2.5 text-sm font-bold transition-colors ${
                       questionCount === cnt
                         ? 'border-[#FF6B00] bg-[#FFF7ED] text-[#FF6B00]'
                         : 'border-[#E2E8F0] bg-[#F8FAFC] text-[#0E1324]'
@@ -567,7 +567,7 @@ export default function CustomPracticeClient({
                     key={opt.minutes}
                     type="button"
                     onClick={() => setTimerMinutes(opt.minutes)}
-                    className={`rounded-xl border px-3 py-2.5 text-xs font-bold transition-colors ${
+                    className={`rounded-md border px-3 py-2.5 text-xs font-bold transition-colors ${
                       timerMinutes === opt.minutes
                         ? 'border-[#FF6B00] bg-[#FFF7ED] text-[#FF6B00]'
                         : 'border-[#E2E8F0] bg-[#F8FAFC] text-[#0E1324]'
@@ -588,7 +588,7 @@ export default function CustomPracticeClient({
               <button
                 type="button"
                 onClick={() => setPracticeMode('learning')}
-                className={`rounded-xl border p-4 text-left transition-colors ${
+                className={`rounded-md border p-4 text-left transition-colors ${
                   practiceMode === 'learning'
                     ? 'border-[#FF6B00] bg-[#FFF7ED]'
                     : 'border-[#E2E8F0] bg-[#F8FAFC]'
@@ -605,7 +605,7 @@ export default function CustomPracticeClient({
               <button
                 type="button"
                 onClick={() => setPracticeMode('exam')}
-                className={`rounded-xl border p-4 text-left transition-colors ${
+                className={`rounded-md border p-4 text-left transition-colors ${
                   practiceMode === 'exam'
                     ? 'border-[#FF6B00] bg-[#FFF7ED]'
                     : 'border-[#E2E8F0] bg-[#F8FAFC]'
@@ -623,7 +623,7 @@ export default function CustomPracticeClient({
 
           {matchingAvailableCount > 0 &&
             matchingAvailableCount < questionCount && (
-              <div className="flex items-center gap-2 rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-xs font-medium text-amber-800">
+              <div className="flex items-center gap-2 rounded-md border border-amber-200 bg-amber-50 px-4 py-3 text-xs font-medium text-amber-800">
                 <Info className="h-4 w-4 shrink-0" />
                 <span>
                   Only {matchingAvailableCount} questions match this Exam /
@@ -634,7 +634,7 @@ export default function CustomPracticeClient({
             )}
 
           {matchingAvailableCount === 0 && (
-            <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-6 text-center">
+            <div className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-6 text-center">
               <EmptyStateGraphic className="mx-auto h-28 w-40" />
               <p className="mt-2 text-sm font-bold text-[#0E1324]">
                 No Questions Found for This Combination
@@ -655,7 +655,7 @@ export default function CustomPracticeClient({
             <button
               type="submit"
               disabled={generating || matchingAvailableCount === 0}
-              className="inline-flex items-center gap-2 rounded-xl bg-[#FF6B00] px-6 py-3 text-sm font-bold text-white shadow-sm transition-colors hover:bg-[#EA580C] disabled:opacity-50"
+              className="inline-flex items-center gap-2 rounded-md bg-[#FF6B00] px-6 py-3 text-sm font-bold text-white shadow-sm transition-colors hover:bg-[#EA580C] disabled:opacity-50"
             >
               <Play className="h-4 w-4" />
               <span>
@@ -794,7 +794,7 @@ export default function CustomPracticeClient({
         }}
         paletteItems={paletteItems}
       >
-        <div className="space-y-5 rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-sm">
+        <div className="space-y-5 rounded-lg border border-[#E2E8F0] bg-white p-6 shadow-sm">
           <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3">
             <div className="flex flex-wrap items-center gap-2 text-xs">
               <span className="rounded-md bg-[#FFF3EB] px-2.5 py-1 font-bold text-[#FF6B00]">
@@ -815,7 +815,7 @@ export default function CustomPracticeClient({
           </div>
 
           {(currentQuestion.passage_en || currentQuestion.passage_hi) && (
-            <div className="rounded-xl border border-blue-200 bg-[#F3F8FF] p-4 text-xs leading-relaxed text-[#0E1324]">
+            <div className="rounded-md border border-blue-200 bg-[#F3F8FF] p-4 text-xs leading-relaxed text-[#0E1324]">
               <p className="mb-1 text-[11px] font-extrabold uppercase text-blue-700">
                 Directions / Passage
               </p>
@@ -836,7 +836,7 @@ export default function CustomPracticeClient({
             <img
               src={currentQuestion.image_url}
               alt="Question illustration"
-              className="max-h-60 rounded-xl border border-[#E2E8F0] object-contain"
+              className="max-h-60 rounded-md border border-[#E2E8F0] object-contain"
             />
           )}
 
@@ -869,7 +869,7 @@ export default function CustomPracticeClient({
                   key={idx}
                   type="button"
                   onClick={() => selectAnswer(currentQuestion.id, idx)}
-                  className={`flex w-full items-center gap-3 rounded-xl border px-4 py-3 text-left text-sm transition-colors ${optClass}`}
+                  className={`flex w-full items-center gap-3 rounded-md border px-4 py-3 text-left text-sm transition-colors ${optClass}`}
                 >
                   <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-current/25 bg-white text-xs font-extrabold">
                     {String.fromCharCode(65 + idx)}
@@ -888,7 +888,7 @@ export default function CustomPracticeClient({
 
           {showInstantSolution && (
             <div className="space-y-3">
-              <div className="rounded-xl border border-emerald-200 bg-emerald-50/70 p-4 text-sm text-[#0E1324]">
+              <div className="rounded-md border border-emerald-200 bg-emerald-50/70 p-4 text-sm text-[#0E1324]">
                 <p className="text-xs font-extrabold uppercase tracking-wide text-emerald-800">
                   Explanation (Correct Answer:{' '}
                   {String.fromCharCode(
@@ -912,7 +912,7 @@ export default function CustomPracticeClient({
                 <button
                   type="button"
                   onClick={() => toggleMarkForReview(currentQuestion.id)}
-                  className={`rounded-xl border px-3.5 py-2 text-xs font-bold ${
+                  className={`rounded-md border px-3.5 py-2 text-xs font-bold ${
                     marked[currentQuestion.id]
                       ? 'border-purple-300 bg-purple-50 text-purple-700'
                       : 'border-[#E2E8F0] bg-white text-slate-600 hover:border-purple-300'
@@ -925,7 +925,7 @@ export default function CustomPracticeClient({
                 <button
                   type="button"
                   onClick={() => clearAnswer(currentQuestion.id)}
-                  className="rounded-xl border border-[#E2E8F0] bg-white px-3.5 py-2 text-xs font-semibold text-slate-600 hover:text-[#0E1324]"
+                  className="rounded-md border border-[#E2E8F0] bg-white px-3.5 py-2 text-xs font-semibold text-slate-600 hover:text-[#0E1324]"
                 >
                   Clear Response
                 </button>
@@ -938,7 +938,7 @@ export default function CustomPracticeClient({
               type="button"
               disabled={currentIndex === 0}
               onClick={() => setCurrentIndex((i) => Math.max(0, i - 1))}
-              className="inline-flex items-center gap-1 rounded-xl border border-[#E2E8F0] bg-white px-3.5 py-2 text-xs font-bold text-[#0E1324] disabled:opacity-40"
+              className="inline-flex items-center gap-1 rounded-md border border-[#E2E8F0] bg-white px-3.5 py-2 text-xs font-bold text-[#0E1324] disabled:opacity-40"
             >
               <ArrowLeft className="h-3.5 w-3.5" /> Previous
             </button>
@@ -950,7 +950,7 @@ export default function CustomPracticeClient({
                     Math.min(questions.length - 1, i + 1)
                   )
                 }
-                className="inline-flex items-center gap-1 rounded-xl bg-[#FF6B00] px-4 py-2 text-xs font-bold text-white hover:bg-[#EA580C]"
+                className="inline-flex items-center gap-1 rounded-md bg-[#FF6B00] px-4 py-2 text-xs font-bold text-white hover:bg-[#EA580C]"
               >
                 Save &amp; Next <ArrowRight className="h-3.5 w-3.5" />
               </button>
@@ -962,7 +962,7 @@ export default function CustomPracticeClient({
                   triggerStreakRepairSignal();
                   setPhase('summary');
                 }}
-                className="inline-flex items-center gap-1 rounded-xl bg-emerald-600 px-4 py-2 text-xs font-bold text-white hover:bg-emerald-700"
+                className="inline-flex items-center gap-1 rounded-md bg-emerald-600 px-4 py-2 text-xs font-bold text-white hover:bg-emerald-700"
               >
                 Submit &amp; View Scorecard
               </button>
@@ -976,10 +976,10 @@ export default function CustomPracticeClient({
   // ======================== VIEW 3: SUMMARY & SOLUTIONS ========================
   return (
     <div className="space-y-6">
-      <div className="rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-sm">
+      <div className="rounded-lg border border-[#E2E8F0] bg-white p-6 shadow-sm">
         <div className="flex flex-wrap items-center justify-between gap-4 border-b border-slate-100 pb-4">
           <div>
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 px-3 py-1 text-xs font-bold text-emerald-700">
+            <span className="inline-flex items-center gap-1.5 rounded-md bg-emerald-50 px-3 py-1 text-xs font-bold text-emerald-700">
               <Award className="h-3.5 w-3.5" />
               Practice Session Complete
             </span>
@@ -994,7 +994,7 @@ export default function CustomPracticeClient({
                 type="button"
                 disabled={sharing}
                 onClick={handleShareTest}
-                className="inline-flex items-center gap-1.5 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-xs font-bold text-[#0E1324] hover:border-[#FF6B00]"
+                className="inline-flex items-center gap-1.5 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-xs font-bold text-[#0E1324] hover:border-[#FF6B00]"
               >
                 <Share2 className="h-3.5 w-3.5 text-[#FF6B00]" />
                 <span>{copiedShare ? 'Share Link Copied!' : 'Share Set'}</span>
@@ -1003,7 +1003,7 @@ export default function CustomPracticeClient({
             <button
               type="button"
               onClick={() => setLang((prev) => (prev === 'en' ? 'hi' : 'en'))}
-              className="inline-flex items-center gap-1.5 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-xs font-bold text-[#0E1324] hover:border-[#FF6B00]"
+              className="inline-flex items-center gap-1.5 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-xs font-bold text-[#0E1324] hover:border-[#FF6B00]"
             >
               <Languages className="h-3.5 w-3.5 text-[#FF6B00]" />
               <span>{lang === 'en' ? 'English | हिंदी' : 'हिंदी | English'}</span>
@@ -1011,7 +1011,7 @@ export default function CustomPracticeClient({
             <button
               type="button"
               onClick={handleResetToConfig}
-              className="inline-flex items-center gap-1.5 rounded-xl bg-[#FF6B00] px-4 py-2 text-xs font-bold text-white hover:bg-[#EA580C]"
+              className="inline-flex items-center gap-1.5 rounded-md bg-[#FF6B00] px-4 py-2 text-xs font-bold text-white hover:bg-[#EA580C]"
             >
               <RotateCcw className="h-3.5 w-3.5" />
               <span>Build New Practice Set</span>
@@ -1020,19 +1020,19 @@ export default function CustomPracticeClient({
         </div>
 
         <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-4">
+          <div className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-4">
             <p className="text-xs font-semibold text-slate-500">Score (Correct)</p>
             <p className="mt-1 text-2xl font-extrabold text-[#0E1324]">
               {summaryStats.correct} / {summaryStats.total}
             </p>
           </div>
-          <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-4">
+          <div className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-4">
             <p className="text-xs font-semibold text-slate-500">Accuracy</p>
             <p className="mt-1 text-2xl font-extrabold text-emerald-600">
               {summaryStats.accuracy}%
             </p>
           </div>
-          <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-4">
+          <div className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-4">
             <p className="text-xs font-semibold text-slate-500">
               Wrong / Skipped
             </p>
@@ -1040,7 +1040,7 @@ export default function CustomPracticeClient({
               {summaryStats.wrong} / {summaryStats.skipped}
             </p>
           </div>
-          <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-4">
+          <div className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-4">
             <p className="text-xs font-semibold text-slate-500">Time Taken</p>
             <p className="mt-1 text-2xl font-extrabold text-[#0E1324]">
               {formatTime(elapsedSeconds)}
@@ -1080,7 +1080,7 @@ export default function CustomPracticeClient({
           return (
             <div
               key={q.id}
-              className="rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-sm"
+              className="rounded-lg border border-[#E2E8F0] bg-white p-5 shadow-sm"
             >
               <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-3">
                 <div className="flex flex-wrap items-center gap-2 text-xs">
@@ -1119,7 +1119,7 @@ export default function CustomPracticeClient({
                   return (
                     <div
                       key={optIdx}
-                      className={`rounded-xl border px-3 py-2 text-xs font-medium ${
+                      className={`rounded-md border px-3 py-2 text-xs font-medium ${
                         isCorrectOpt
                           ? 'border-emerald-300 bg-emerald-50 text-emerald-900 font-semibold'
                           : isUserChoice
@@ -1136,7 +1136,7 @@ export default function CustomPracticeClient({
                 })}
               </div>
 
-              <div className="mt-3 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-3.5 text-xs leading-relaxed text-slate-700">
+              <div className="mt-3 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-3.5 text-xs leading-relaxed text-slate-700">
                 <span className="font-extrabold text-[#0E1324]">Solution: </span>
                 {expText || 'Correct option is marked in green above.'}
               </div>
@@ -1153,7 +1153,7 @@ export default function CustomPracticeClient({
                         [q.id]: !prev[q.id],
                       }))
                     }
-                    className="inline-flex items-center gap-1.5 rounded-xl border border-[#E2E8F0] bg-white px-3 py-1.5 text-xs font-bold text-[#0E1324] hover:border-[#FF6B00] hover:text-[#FF6B00]"
+                    className="inline-flex items-center gap-1.5 rounded-md border border-[#E2E8F0] bg-white px-3 py-1.5 text-xs font-bold text-[#0E1324] hover:border-[#FF6B00] hover:text-[#FF6B00]"
                   >
                     <Video className="h-3.5 w-3.5 text-[#FF6B00]" />
                     <span>
@@ -1161,7 +1161,7 @@ export default function CustomPracticeClient({
                     </span>
                   </button>
                   {showVideo && (
-                    <div className="mt-3 aspect-video overflow-hidden rounded-xl border border-[#E2E8F0]">
+                    <div className="mt-3 aspect-video overflow-hidden rounded-md border border-[#E2E8F0]">
                       <iframe
                         src={embedUrl}
                         title={`Video solution Q${idx + 1}`}

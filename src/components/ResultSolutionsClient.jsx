@@ -382,7 +382,7 @@ export default function ResultSolutionsClient({
           <button
             type="button"
             onClick={handlePrintScorecard}
-            className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-xs font-semibold text-[#0E1324] shadow-sm transition hover:border-[#FF6B00] sm:text-sm"
+            className="inline-flex items-center gap-1.5 rounded-md border border-slate-200 bg-white px-3.5 py-2 text-xs font-semibold text-[#0E1324] shadow-sm transition hover:border-[#FF6B00] sm:text-sm"
           >
             <Printer className="h-4 w-4 text-[#FF6B00]" />
             <span>Download / Print Scorecard (PDF)</span>
@@ -391,7 +391,7 @@ export default function ResultSolutionsClient({
           <button
             type="button"
             onClick={handleDownloadRankCard}
-            className="inline-flex items-center gap-1.5 rounded-xl border border-amber-300 bg-amber-50 px-3.5 py-2 text-xs font-semibold text-amber-800 transition hover:bg-amber-100 sm:text-sm"
+            className="inline-flex items-center gap-1.5 rounded-md border border-amber-300 bg-amber-50 px-3.5 py-2 text-xs font-semibold text-amber-800 transition hover:bg-amber-100 sm:text-sm"
           >
             <ImageIcon className="h-4 w-4 text-amber-600" />
             <Download className="h-3.5 w-3.5" />
@@ -401,7 +401,7 @@ export default function ResultSolutionsClient({
           <button
             type="button"
             onClick={handleChallengeFriend}
-            className="inline-flex items-center gap-2 rounded-xl border border-emerald-300 bg-emerald-50 px-3.5 py-2 text-xs font-semibold text-emerald-700 transition hover:bg-emerald-100 sm:text-sm"
+            className="inline-flex items-center gap-2 rounded-md border border-emerald-300 bg-emerald-50 px-3.5 py-2 text-xs font-semibold text-emerald-700 transition hover:bg-emerald-100 sm:text-sm"
           >
             {challengeCopied ? (
               <>
@@ -419,14 +419,14 @@ export default function ResultSolutionsClient({
           {wrongOrSkippedCount > 0 && (
             <Link
               href={`/test/${test.id}?mode=reattempt&from=${attempt.id}`}
-              className="inline-flex items-center gap-2 rounded-xl bg-[#FF6B00] px-3.5 py-2 text-xs font-semibold text-white shadow-sm transition hover:bg-[#EA580C] sm:text-sm"
+              className="inline-flex items-center gap-2 rounded-md bg-[#FF6B00] px-3.5 py-2 text-xs font-semibold text-white shadow-sm transition hover:bg-[#EA580C] sm:text-sm"
             >
               <RotateCcw className="h-4 w-4" />
               <span>Re-Attempt Wrong &amp; Skipped Questions</span>
             </Link>
           )}
 
-          <div className="inline-flex items-center gap-1 rounded-xl border border-slate-200 bg-white p-1 shadow-sm">
+          <div className="inline-flex items-center gap-1 rounded-md border border-slate-200 bg-white p-1 shadow-sm">
           <Languages className="ml-2 h-4 w-4 text-[#FF6B00]" />
           <button
             type="button"
@@ -457,7 +457,7 @@ export default function ResultSolutionsClient({
       {/* Scorecard (Printable Container) */}
       <div className="print-scorecard space-y-6">
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
-        <div className="rounded-2xl border border-orange-200 bg-[#FFF3EB] p-4 shadow-sm">
+        <div className="rounded-lg border border-orange-200 bg-[#FFF3EB] p-4 shadow-sm">
           <div className="flex items-center gap-2 text-xs font-semibold text-[#FF6B00]">
             <Trophy className="h-4 w-4" /> Total Score
           </div>
@@ -466,7 +466,7 @@ export default function ResultSolutionsClient({
           </p>
         </div>
 
-        <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
+        <div className="rounded-lg border border-slate-200 bg-white p-4 shadow-sm">
           <div className="flex items-center gap-2 text-xs font-medium text-slate-500">
             <Target className="h-4 w-4 text-blue-600" /> Accuracy
           </div>
@@ -475,7 +475,7 @@ export default function ResultSolutionsClient({
           </p>
         </div>
 
-        <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
+        <div className="rounded-lg border border-slate-200 bg-white p-4 shadow-sm">
           <div className="flex items-center gap-2 text-xs font-semibold text-emerald-700">
             <CheckCircle2 className="h-4 w-4" /> Correct
           </div>
@@ -484,7 +484,7 @@ export default function ResultSolutionsClient({
           </p>
         </div>
 
-        <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
+        <div className="rounded-lg border border-slate-200 bg-white p-4 shadow-sm">
           <div className="flex items-center gap-2 text-xs font-semibold text-rose-600">
             <XCircle className="h-4 w-4" /> Wrong
           </div>
@@ -493,7 +493,7 @@ export default function ResultSolutionsClient({
           </p>
         </div>
 
-        <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
+        <div className="rounded-lg border border-slate-200 bg-white p-4 shadow-sm">
           <div className="flex items-center gap-2 text-xs font-medium text-slate-500">
             <Clock className="h-4 w-4 text-amber-600" /> Time Spent
           </div>
@@ -508,7 +508,7 @@ export default function ResultSolutionsClient({
 
       {/* You vs Topper vs Average & Cutoff Readiness Meter */}
       <div className="grid gap-5 lg:grid-cols-2">
-        <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+        <div className="rounded-lg border border-slate-200 bg-white p-5 shadow-sm">
           <div className="flex items-center justify-between">
             <h2 className="flex items-center gap-2 text-sm font-bold text-[#0E1324]">
               <Users className="h-4 w-4 text-[#FF6B00]" />
@@ -577,7 +577,7 @@ export default function ResultSolutionsClient({
           </div>
         </div>
 
-        <div className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+        <div className="flex flex-col justify-between rounded-lg border border-slate-200 bg-white p-5 shadow-sm">
           <div>
             <div className="flex flex-wrap items-center justify-between gap-2">
               <h2 className="flex items-center gap-2 text-sm font-bold text-[#0E1324]">
@@ -642,7 +642,7 @@ export default function ResultSolutionsClient({
 
       {/* Section-wise Summary */}
       {sectionSummary.length > 0 && (
-        <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
+        <div className="overflow-hidden rounded-lg border border-slate-200 bg-white shadow-sm">
           <div className="border-b border-slate-200 px-5 py-3">
             <h2 className="text-sm font-bold text-[#0E1324]">
               Section-wise Summary
@@ -723,7 +723,7 @@ export default function ResultSolutionsClient({
           return (
             <div
               key={q.id}
-              className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm"
+              className="rounded-lg border border-slate-200 bg-white p-5 shadow-sm"
             >
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <div className="flex flex-wrap items-center gap-2 text-xs">
@@ -795,7 +795,7 @@ export default function ResultSolutionsClient({
                 <img
                   src={q.image_url}
                   alt={`Question ${idx + 1} diagram`}
-                  className="mt-3 max-h-60 rounded-xl border border-slate-200 object-contain"
+                  className="mt-3 max-h-60 rounded-md border border-slate-200 object-contain"
                 />
               )}
 
@@ -817,7 +817,7 @@ export default function ResultSolutionsClient({
                   return (
                     <div
                       key={optIdx}
-                      className={`flex items-center justify-between gap-2 rounded-xl border px-3 py-2 text-xs ${optStyle}`}
+                      className={`flex items-center justify-between gap-2 rounded-md border px-3 py-2 text-xs ${optStyle}`}
                     >
                       <div className="flex items-start gap-2">
                         <span className="font-bold">
@@ -837,7 +837,7 @@ export default function ResultSolutionsClient({
               </div>
 
               {explanation && (
-                <div className="mt-4 rounded-xl border border-blue-100 bg-[#F3F8FF] p-3 text-xs leading-relaxed text-slate-700">
+                <div className="mt-4 rounded-md border border-blue-100 bg-[#F3F8FF] p-3 text-xs leading-relaxed text-slate-700">
                   <span className="font-bold text-[#0E1324]">
                     Explanation:{' '}
                   </span>
@@ -854,7 +854,7 @@ export default function ResultSolutionsClient({
                 q.estimated_seconds) && (
                 <div className="mt-3 grid gap-2.5 sm:grid-cols-2">
                   {(q.shortcut_en || q.shortcut_hi) && (
-                    <div className="rounded-xl border border-orange-200 bg-[#FFF7ED] p-3 text-xs text-[#0E1324]">
+                    <div className="rounded-md border border-orange-200 bg-[#FFF7ED] p-3 text-xs text-[#0E1324]">
                       <p className="font-extrabold text-[#FF6B00]">
                         Shortcut / Exam Trick
                       </p>
@@ -867,7 +867,7 @@ export default function ResultSolutionsClient({
                   )}
 
                   {q.formula && (
-                    <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-xs text-[#0E1324]">
+                    <div className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-xs text-[#0E1324]">
                       <p className="font-extrabold text-[#0E1324]">
                         Key Formula
                       </p>
@@ -878,7 +878,7 @@ export default function ResultSolutionsClient({
                   )}
 
                   {(q.common_mistake_en || q.common_mistake_hi) && (
-                    <div className="rounded-xl border border-rose-200 bg-rose-50/70 p-3 text-xs text-rose-900">
+                    <div className="rounded-md border border-rose-200 bg-rose-50/70 p-3 text-xs text-rose-900">
                       <p className="font-extrabold text-rose-700">
                         Common Mistake Alert
                       </p>
@@ -891,7 +891,7 @@ export default function ResultSolutionsClient({
                   )}
 
                   {q.estimated_seconds && (
-                    <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-xs text-slate-600">
+                    <div className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-xs text-slate-600">
                       <p className="font-extrabold text-[#0E1324]">
                         Benchmark Solving Time
                       </p>
@@ -908,7 +908,7 @@ export default function ResultSolutionsClient({
               {reportingQuestionId === q.id && (
                 <form
                   onSubmit={(e) => submitQuestionReport(e, q.id)}
-                  className="mt-4 space-y-3 rounded-xl border border-rose-200 bg-rose-50/50 p-3.5"
+                  className="mt-4 space-y-3 rounded-md border border-rose-200 bg-rose-50/50 p-3.5"
                 >
                   <p className="text-xs font-semibold text-rose-700">
                     Report Question Issue

@@ -149,7 +149,7 @@ function TopNavProgressInner() {
           width: '0%',
           opacity: 0,
         }}
-        className="h-full rounded-r-full shadow-[0_0_10px_rgba(255,107,0,0.65)]"
+        className="h-full rounded-r-md shadow-[0_0_10px_rgba(255,107,0,0.65)]"
       />
     </div>
   );

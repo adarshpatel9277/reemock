@@ -652,7 +652,7 @@ export default function AdminTestsClient({
         {isAdmin && (
           <Link
             href="/admin/exams"
-            className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-4 py-2 text-xs font-semibold text-[#0E1324] shadow-sm hover:border-[#FF6B00] hover:text-[#FF6B00]"
+            className="inline-flex items-center gap-1.5 rounded-md border border-slate-200 bg-white px-4 py-2 text-xs font-semibold text-[#0E1324] shadow-sm hover:border-[#FF6B00] hover:text-[#FF6B00]"
           >
             <FolderTree className="h-4 w-4 text-[#FF6B00]" />
             <span>Manage Exams &amp; Categories</span>
@@ -661,11 +661,11 @@ export default function AdminTestsClient({
       </div>
 
       {/* Mode Switcher: 4-Level Slot Studio vs Classic / Live / Daily */}
-      <div className="inline-flex flex-wrap gap-1.5 rounded-2xl border border-[#E2E8F0] bg-white p-1.5 shadow-xs">
+      <div className="inline-flex flex-wrap gap-1.5 rounded-lg border border-[#E2E8F0] bg-white p-1.5 shadow-xs">
         <button
           type="button"
           onClick={() => setStudioMode('slots')}
-          className={`inline-flex items-center gap-1.5 rounded-xl px-4 py-2 text-xs font-bold transition ${
+          className={`inline-flex items-center gap-1.5 rounded-md px-4 py-2 text-xs font-bold transition ${
             studioMode === 'slots'
               ? 'bg-[#0E1324] text-white'
               : 'text-slate-600 hover:bg-[#F8FAFC] hover:text-[#0E1324]'
@@ -677,7 +677,7 @@ export default function AdminTestsClient({
         <button
           type="button"
           onClick={() => setStudioMode('classic')}
-          className={`inline-flex items-center gap-1.5 rounded-xl px-4 py-2 text-xs font-bold transition ${
+          className={`inline-flex items-center gap-1.5 rounded-md px-4 py-2 text-xs font-bold transition ${
             studioMode === 'classic'
               ? 'bg-[#0E1324] text-white'
               : 'text-slate-600 hover:bg-[#F8FAFC] hover:text-[#0E1324]'
@@ -689,25 +689,25 @@ export default function AdminTestsClient({
       </div>
 
       {statusMsg && (
-        <div className="flex items-center gap-2 rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm font-medium text-emerald-800">
+        <div className="flex items-center gap-2 rounded-md border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm font-medium text-emerald-800">
           <CheckCircle2 className="h-4 w-4 shrink-0 text-emerald-600" />
           <span>{statusMsg}</span>
         </div>
       )}
       {errorMsg && (
-        <div className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm font-medium text-rose-700">
+        <div className="rounded-md border border-rose-200 bg-rose-50 px-4 py-3 text-sm font-medium text-rose-700">
           {errorMsg}
         </div>
       )}
 
       {studioMode === 'slots' && initialCategories.length > 0 && (
         <div className="space-y-6">
-          <div className="grid gap-4 rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-xs sm:grid-cols-3">
+          <div className="grid gap-4 rounded-lg border border-[#E2E8F0] bg-white p-5 shadow-xs sm:grid-cols-3">
             <AdminField label="1. Select Category" required>
               <select
                 value={slotCatId}
                 onChange={(e) => handleSlotCategoryChange(e.target.value)}
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm font-bold text-[#0E1324]"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm font-bold text-[#0E1324]"
               >
                 {initialCategories.map((cat) => (
                   <option key={cat.id} value={cat.id}>
@@ -721,7 +721,7 @@ export default function AdminTestsClient({
               <select
                 value={activeSlotExam?.id || ''}
                 onChange={(e) => handleSlotExamChange(e.target.value)}
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm font-bold text-[#0E1324]"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm font-bold text-[#0E1324]"
               >
                 {examsInCategory.map((ex) => (
                   <option key={ex.id} value={ex.id}>
@@ -735,7 +735,7 @@ export default function AdminTestsClient({
               <select
                 value={slotSubjectId}
                 onChange={(e) => setSlotSubjectId(e.target.value)}
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm font-bold text-[#0E1324]"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm font-bold text-[#0E1324]"
               >
                 <option value="full">Full-Length Mocks (All Sections)</option>
                 {subjectsForExam.map((subj) => (
@@ -805,7 +805,7 @@ export default function AdminTestsClient({
       {/* Create / Edit Mock Test */}
       <form
         onSubmit={handleSaveTest}
-        className="space-y-6 rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-sm"
+        className="space-y-6 rounded-lg border border-[#E2E8F0] bg-white p-6 shadow-sm"
       >
         <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-4">
           <div>
@@ -845,7 +845,7 @@ export default function AdminTestsClient({
                 value={testTitle}
                 onChange={(e) => setTestTitle(e.target.value)}
                 placeholder="e.g. SSC CGL Full Mock #1"
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
               />
             </AdminField>
 
@@ -858,7 +858,7 @@ export default function AdminTestsClient({
                 required
                 value={testExamId}
                 onChange={(e) => setTestExamId(e.target.value)}
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
               >
                 <option value="">Select Exam</option>
                 {initialExams.map((ex) => (
@@ -876,7 +876,7 @@ export default function AdminTestsClient({
               <select
                 value={testType}
                 onChange={(e) => setTestType(e.target.value)}
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
               >
                 <option value="full_mock">Full-Length Mock</option>
                 <option value="sectional">Sectional Test</option>
@@ -888,7 +888,7 @@ export default function AdminTestsClient({
               label="Access Type"
               helper="Free tests are open to all signed-in aspirants."
             >
-              <div className="grid grid-cols-2 gap-1.5 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-1">
+              <div className="grid grid-cols-2 gap-1.5 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-1">
                 <button
                   type="button"
                   onClick={() => setTestIsFree(true)}
@@ -921,7 +921,7 @@ export default function AdminTestsClient({
               <select
                 value={testBatchId}
                 onChange={(e) => setTestBatchId(e.target.value)}
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
               >
                 <option value="">No specific batch (Free / All-Access Pass)</option>
                 {initialBatches.map((b) => (
@@ -941,7 +941,7 @@ export default function AdminTestsClient({
                 value={testYear}
                 onChange={(e) => setTestYear(e.target.value)}
                 placeholder="e.g. 2024"
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
               />
             </AdminField>
 
@@ -954,7 +954,7 @@ export default function AdminTestsClient({
                 value={testShift}
                 onChange={(e) => setTestShift(e.target.value)}
                 placeholder="e.g. Shift 1"
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
               />
             </AdminField>
 
@@ -962,7 +962,7 @@ export default function AdminTestsClient({
               label="Visibility Status"
               helper="Draft tests remain visible only inside Admin Panel."
             >
-              <label className="flex h-[42px] cursor-pointer items-center gap-2.5 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 text-xs font-bold text-[#0E1324]">
+              <label className="flex h-[42px] cursor-pointer items-center gap-2.5 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 text-xs font-bold text-[#0E1324]">
                 <input
                   type="checkbox"
                   checked={testIsPublished}
@@ -982,7 +982,7 @@ export default function AdminTestsClient({
               2. Marking Scheme &amp; Cutoff
             </p>
             {Number(totalMarks) > 0 && cutoffMarks !== '' && (
-              <span className="rounded-full bg-[#FFF7ED] px-3 py-1 text-xs font-extrabold text-[#FF6B00]">
+              <span className="rounded-md bg-[#FFF7ED] px-3 py-1 text-xs font-extrabold text-[#FF6B00]">
                 Passing Benchmark: {cutoffMarks} / {totalMarks} (
                 {Math.round((Number(cutoffMarks) / Number(totalMarks)) * 100)}%)
               </span>
@@ -995,7 +995,7 @@ export default function AdminTestsClient({
               required
               helper="Total countdown minutes in CBT exam room."
             >
-              <div className="flex items-center overflow-hidden rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] focus-within:border-[#FF6B00] focus-within:bg-white">
+              <div className="flex items-center overflow-hidden rounded-md border border-[#E2E8F0] bg-[#F8FAFC] focus-within:border-[#FF6B00] focus-within:bg-white">
                 <input
                   type="number"
                   required
@@ -1014,7 +1014,7 @@ export default function AdminTestsClient({
               label="Total Marks (Optional)"
               helper="Used to calculate live passing cutoff percentage."
             >
-              <div className="flex items-center overflow-hidden rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] focus-within:border-[#FF6B00] focus-within:bg-white">
+              <div className="flex items-center overflow-hidden rounded-md border border-[#E2E8F0] bg-[#F8FAFC] focus-within:border-[#FF6B00] focus-within:bg-white">
                 <input
                   type="number"
                   step="0.5"
@@ -1035,7 +1035,7 @@ export default function AdminTestsClient({
               required
               helper="Marks awarded for every correct response."
             >
-              <div className="flex items-center overflow-hidden rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] focus-within:border-[#FF6B00] focus-within:bg-white">
+              <div className="flex items-center overflow-hidden rounded-md border border-[#E2E8F0] bg-[#F8FAFC] focus-within:border-[#FF6B00] focus-within:bg-white">
                 <input
                   type="number"
                   step="0.25"
@@ -1055,7 +1055,7 @@ export default function AdminTestsClient({
               label="Passing / Cutoff Marks"
               helper="Target score benchmark shown on result card."
             >
-              <div className="flex items-center overflow-hidden rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] focus-within:border-[#FF6B00] focus-within:bg-white">
+              <div className="flex items-center overflow-hidden rounded-md border border-[#E2E8F0] bg-[#F8FAFC] focus-within:border-[#FF6B00] focus-within:bg-white">
                 <input
                   type="number"
                   step="0.5"
@@ -1085,7 +1085,7 @@ export default function AdminTestsClient({
                       key={preset}
                       type="button"
                       onClick={() => setNegMarks(preset)}
-                      className={`rounded-xl border px-3.5 py-2 text-xs font-bold transition-colors ${
+                      className={`rounded-md border px-3.5 py-2 text-xs font-bold transition-colors ${
                         active
                           ? 'border-[#FF6B00] bg-[#FFF7ED] text-[#FF6B00]'
                           : 'border-[#E2E8F0] bg-[#F8FAFC] text-slate-700 hover:border-slate-300'
@@ -1095,7 +1095,7 @@ export default function AdminTestsClient({
                     </button>
                   );
                 })}
-                <div className="flex w-40 items-center overflow-hidden rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] focus-within:border-[#FF6B00] focus-within:bg-white">
+                <div className="flex w-40 items-center overflow-hidden rounded-md border border-[#E2E8F0] bg-[#F8FAFC] focus-within:border-[#FF6B00] focus-within:bg-white">
                   <input
                     type="number"
                     step="0.01"
@@ -1124,7 +1124,7 @@ export default function AdminTestsClient({
             label="Test Mode"
             helper="Regular mocks are always open; Live Mocks unlock inside a time window; Daily Quizzes appear on the Daily Quiz hub."
           >
-            <div className="grid gap-2 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-1 sm:grid-cols-3">
+            <div className="grid gap-2 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-1 sm:grid-cols-3">
               {[
                 { key: 'regular', label: 'Regular Mock' },
                 { key: 'live', label: 'Live All-India Mock' },
@@ -1151,7 +1151,7 @@ export default function AdminTestsClient({
           </AdminField>
 
           {testIsLive && (
-            <div className="grid gap-4 rounded-xl border border-emerald-200 bg-emerald-50/70 p-4 sm:grid-cols-2">
+            <div className="grid gap-4 rounded-md border border-emerald-200 bg-emerald-50/70 p-4 sm:grid-cols-2">
               <AdminField
                 label="Live Window Start Time"
                 helper="Students see a countdown until this exact time."
@@ -1160,7 +1160,7 @@ export default function AdminTestsClient({
                   type="datetime-local"
                   value={liveStartsAt}
                   onChange={(e) => setLiveStartsAt(e.target.value)}
-                  className="w-full rounded-xl border border-[#E2E8F0] bg-white px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:outline-none"
+                  className="w-full rounded-md border border-[#E2E8F0] bg-white px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:outline-none"
                 />
               </AdminField>
               <AdminField
@@ -1171,7 +1171,7 @@ export default function AdminTestsClient({
                   type="datetime-local"
                   value={liveEndsAt}
                   onChange={(e) => setLiveEndsAt(e.target.value)}
-                  className="w-full rounded-xl border border-[#E2E8F0] bg-white px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:outline-none"
+                  className="w-full rounded-md border border-[#E2E8F0] bg-white px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:outline-none"
                 />
               </AdminField>
             </div>
@@ -1181,7 +1181,7 @@ export default function AdminTestsClient({
         <button
           type="submit"
           disabled={savingTest}
-          className="inline-flex items-center gap-1.5 rounded-xl bg-[#FF6B00] px-6 py-2.5 text-sm font-bold text-white shadow-sm hover:bg-[#EA580C] disabled:opacity-50"
+          className="inline-flex items-center gap-1.5 rounded-md bg-[#FF6B00] px-6 py-2.5 text-sm font-bold text-white shadow-sm hover:bg-[#EA580C] disabled:opacity-50"
         >
           <Plus className="h-4 w-4" />
           <span>
@@ -1195,7 +1195,7 @@ export default function AdminTestsClient({
       </form>
 
       {/* Bulk Excel / CSV / JSON Uploader */}
-      <div className="space-y-4 rounded-2xl border border-blue-200 bg-[#F3F8FF] p-5">
+      <div className="space-y-4 rounded-lg border border-blue-200 bg-[#F3F8FF] p-5">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
             <h2 className="flex items-center gap-2 text-base font-bold text-[#0E1324]">
@@ -1212,7 +1212,7 @@ export default function AdminTestsClient({
             <button
               type="button"
               onClick={downloadSampleCsv}
-              className="inline-flex items-center gap-1.5 rounded-xl border border-emerald-300 bg-white px-3 py-1.5 text-xs font-semibold text-emerald-700 hover:bg-emerald-50"
+              className="inline-flex items-center gap-1.5 rounded-md border border-emerald-300 bg-white px-3 py-1.5 text-xs font-semibold text-emerald-700 hover:bg-emerald-50"
             >
               <Download className="h-3.5 w-3.5" />
               <span>Download Sample CSV Template</span>
@@ -1220,7 +1220,7 @@ export default function AdminTestsClient({
             <button
               type="button"
               onClick={downloadSampleJson}
-              className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-[#0E1324] hover:border-[#FF6B00]"
+              className="inline-flex items-center gap-1.5 rounded-md border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-[#0E1324] hover:border-[#FF6B00]"
             >
               <FileJson className="h-3.5 w-3.5" />
               <span>Download Sample JSON</span>
@@ -1232,7 +1232,7 @@ export default function AdminTestsClient({
           <select
             value={bulkTestId}
             onChange={(e) => setBulkTestId(e.target.value)}
-            className="rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm text-[#0E1324]"
+            className="rounded-md border border-slate-200 bg-white px-3 py-2 text-sm text-[#0E1324]"
           >
             <option value="">Select Target Mock Test</option>
             {tests.map((t) => (
@@ -1242,7 +1242,7 @@ export default function AdminTestsClient({
             ))}
           </select>
 
-          <label className="inline-flex cursor-pointer items-center gap-2 rounded-xl bg-[#0E1324] px-4 py-2 text-sm font-semibold text-white hover:bg-slate-800">
+          <label className="inline-flex cursor-pointer items-center gap-2 rounded-md bg-[#0E1324] px-4 py-2 text-sm font-semibold text-white hover:bg-slate-800">
             <Upload className="h-4 w-4" />
             <span>
               {bulkBusy
@@ -1260,7 +1260,7 @@ export default function AdminTestsClient({
         </div>
 
         {bulkPreviewRows.length > 0 && (
-          <div className="space-y-3 rounded-xl border border-emerald-200 bg-white p-4">
+          <div className="space-y-3 rounded-md border border-emerald-200 bg-white p-4">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div>
                 <p className="text-sm font-bold text-emerald-700">
@@ -1321,7 +1321,7 @@ export default function AdminTestsClient({
       {/* Add / Edit Individual Bilingual Question */}
       <form
         onSubmit={handleSaveQuestion}
-        className="space-y-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm"
+        className="space-y-4 rounded-lg border border-slate-200 bg-white p-6 shadow-sm"
       >
         <div className="flex flex-wrap items-center justify-between gap-2">
           <h2 className="text-base font-bold text-[#0E1324]">
@@ -1334,7 +1334,7 @@ export default function AdminTestsClient({
               <button
                 type="button"
                 onClick={() => loadQuestionsForTest(qTestId)}
-                className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-1.5 text-xs font-semibold text-[#0E1324] hover:border-[#FF6B00]"
+                className="inline-flex items-center gap-1.5 rounded-md border border-slate-200 bg-[#F8FAFC] px-3 py-1.5 text-xs font-semibold text-[#0E1324] hover:border-[#FF6B00]"
               >
                 <ListChecks className="h-3.5 w-3.5 text-[#FF6B00]" />
                 <span>
@@ -1360,7 +1360,7 @@ export default function AdminTestsClient({
               required
               value={qTestId}
               onChange={(e) => setQTestId(e.target.value)}
-              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
             >
               <option value="">Select Mock Test</option>
               {tests.map((t) => (
@@ -1378,7 +1378,7 @@ export default function AdminTestsClient({
               value={qSection}
               onChange={(e) => setQSection(e.target.value)}
               placeholder="e.g. Quantitative Aptitude"
-              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
             />
           </AdminField>
 
@@ -1390,7 +1390,7 @@ export default function AdminTestsClient({
               value={qOrder}
               onChange={(e) => setQOrder(e.target.value)}
               placeholder="1"
-              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
             />
           </AdminField>
 
@@ -1400,7 +1400,7 @@ export default function AdminTestsClient({
               value={qChapter}
               onChange={(e) => setQChapter(e.target.value)}
               placeholder="e.g. Percentage"
-              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
             />
           </AdminField>
 
@@ -1410,7 +1410,7 @@ export default function AdminTestsClient({
               value={qTopic}
               onChange={(e) => setQTopic(e.target.value)}
               placeholder="e.g. Profit & Loss Basics"
-              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
             />
           </AdminField>
 
@@ -1420,7 +1420,7 @@ export default function AdminTestsClient({
               value={qVideoUrl}
               onChange={(e) => setQVideoUrl(e.target.value)}
               placeholder="https://youtube.com/watch?v=..."
-              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
             />
           </AdminField>
         </div>
@@ -1433,7 +1433,7 @@ export default function AdminTestsClient({
               value={qEn}
               onChange={(e) => setQEn(e.target.value)}
               placeholder="Enter full question statement in English..."
-              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
             />
           </AdminField>
           <AdminField label="Question Text (Hindi Translation - Optional)">
@@ -1442,7 +1442,7 @@ export default function AdminTestsClient({
               value={qHi}
               onChange={(e) => setQHi(e.target.value)}
               placeholder="Enter Hindi translation of this question (optional)..."
-              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
             />
           </AdminField>
         </div>
@@ -1464,7 +1464,7 @@ export default function AdminTestsClient({
                   setOptsEn(next);
                 }}
                 placeholder={`Option ${String.fromCharCode(65 + i)} (English)`}
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
               />
             ))}
           </div>
@@ -1484,7 +1484,7 @@ export default function AdminTestsClient({
                   setOptsHi(next);
                 }}
                 placeholder={`Option ${String.fromCharCode(65 + i)} (Hindi - Optional)`}
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
               />
             ))}
           </div>
@@ -1495,7 +1495,7 @@ export default function AdminTestsClient({
             <select
               value={qCorrect}
               onChange={(e) => setQCorrect(Number(e.target.value))}
-              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
             >
               <option value={0}>Correct Answer: Option A</option>
               <option value={1}>Correct Answer: Option B</option>
@@ -1510,7 +1510,7 @@ export default function AdminTestsClient({
               value={qImageUrl}
               onChange={(e) => setQImageUrl(e.target.value)}
               placeholder="https://..."
-              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
             />
           </AdminField>
         </div>
@@ -1522,7 +1522,7 @@ export default function AdminTestsClient({
               value={expEn}
               onChange={(e) => setExpEn(e.target.value)}
               placeholder="Step-by-step explanation in English..."
-              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
             />
           </AdminField>
           <AdminField label="Solution Explanation (Hindi - Optional)">
@@ -1531,7 +1531,7 @@ export default function AdminTestsClient({
               value={expHi}
               onChange={(e) => setExpHi(e.target.value)}
               placeholder="Optional Hindi explanation..."
-              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
             />
           </AdminField>
         </div>
@@ -1539,7 +1539,7 @@ export default function AdminTestsClient({
         <button
           type="submit"
           disabled={savingQ}
-          className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-emerald-700 disabled:opacity-50"
+          className="inline-flex items-center gap-1.5 rounded-md bg-emerald-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-emerald-700 disabled:opacity-50"
         >
           <Plus className="h-4 w-4" />
           <span>
@@ -1554,7 +1554,7 @@ export default function AdminTestsClient({
 
       {/* Loaded Questions Bank for Editing/Deleting */}
       {loadedQuestionsTestId && (
-        <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
+        <div className="overflow-hidden rounded-lg border border-slate-200 bg-white shadow-sm">
           <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 px-5 py-3">
             <h2 className="text-sm font-bold text-[#0E1324]">
               Questions in Selected Test ({loadedQuestions.length})
@@ -1627,7 +1627,7 @@ export default function AdminTestsClient({
       )}
 
       {/* Existing Mock Tests List */}
-      <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
+      <div className="overflow-hidden rounded-lg border border-slate-200 bg-white shadow-sm">
         <div className="border-b border-slate-200 px-5 py-3">
           <h2 className="text-sm font-bold text-[#0E1324]">
             Existing Mock Tests ({tests.length})
@@ -1643,12 +1643,12 @@ export default function AdminTestsClient({
                 <div className="flex flex-wrap items-center gap-2">
                   <p className="font-bold text-[#0E1324]">{test.title}</p>
                   {test.is_live && (
-                    <span className="inline-flex items-center gap-1 rounded-full bg-emerald-50 px-2 py-0.5 text-[10px] font-bold text-emerald-700">
+                    <span className="inline-flex items-center gap-1 rounded-md bg-emerald-50 px-2 py-0.5 text-[10px] font-bold text-emerald-700">
                       <Radio className="h-3 w-3" /> LIVE
                     </span>
                   )}
                   {test.is_daily_quiz && (
-                    <span className="inline-flex items-center gap-1 rounded-full bg-amber-50 px-2 py-0.5 text-[10px] font-bold text-amber-700">
+                    <span className="inline-flex items-center gap-1 rounded-md bg-amber-50 px-2 py-0.5 text-[10px] font-bold text-amber-700">
                       <Sparkles className="h-3 w-3" /> DAILY QUIZ
                     </span>
                   )}

@@ -74,8 +74,8 @@ export default function PwaInstallPrompt() {
   }
 
   return (
-    <div className="no-print fixed bottom-4 right-4 z-50 flex max-w-xs items-center gap-3 rounded-2xl border border-slate-200 bg-white p-3 shadow-xl shadow-slate-900/10">
-      <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-orange-50 text-[var(--brand-accent,#FF6B00)]">
+    <div className="no-print fixed bottom-4 right-4 z-50 flex max-w-xs items-center gap-3 rounded-lg border border-slate-200 bg-white p-3 shadow-xl shadow-slate-900/10">
+      <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-md bg-orange-50 text-[var(--brand-accent,#FF6B00)]">
         <Smartphone className="h-5 w-5" />
       </div>
       <div className="min-w-0 flex-1">

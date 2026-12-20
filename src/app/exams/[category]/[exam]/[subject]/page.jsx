@@ -81,7 +81,7 @@ export default async function ExamSubjectMocksPage({ params }) {
           ]}
         />
 
-        <div className="rounded-2xl border border-[#E2E8F0] bg-[#F8FAFC] p-6">
+        <div className="rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] p-6">
           <p className="text-xs font-bold uppercase tracking-wider text-[#FF6B00]">
             {examRow.name} • Subject Practice
           </p>

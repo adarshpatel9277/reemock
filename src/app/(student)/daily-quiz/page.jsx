@@ -83,8 +83,8 @@ export default async function DailyQuizPage() {
 
   return (
     <div className="space-y-8">
-      <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
-        <span className="inline-flex items-center gap-1.5 rounded-full bg-orange-50 px-3 py-1 text-xs font-semibold text-[#FF6B00]">
+      <div className="rounded-lg border border-slate-200 bg-white p-6 shadow-xs">
+        <span className="inline-flex items-center gap-1.5 rounded-md bg-orange-50 px-3 py-1 text-xs font-semibold text-[#FF6B00]">
           <Sparkles className="h-3.5 w-3.5" />
           Daily Free Mini Quiz
         </span>
@@ -106,7 +106,7 @@ export default async function DailyQuizPage() {
             return (
               <div
                 key={quiz.id}
-                className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-xs"
+                className="flex flex-col justify-between rounded-lg border border-slate-200 bg-white p-5 shadow-xs"
               >
                 <div>
                   <div className="flex items-center justify-between gap-2">
@@ -152,7 +152,7 @@ export default async function DailyQuizPage() {
                   <div className="mt-5 flex gap-2">
                     <Link
                       href={`/test/${quiz.id}/result/${completedAttempt.id}`}
-                      className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-xs font-semibold text-[#0E1324] hover:border-slate-300"
+                      className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-md border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-xs font-semibold text-[#0E1324] hover:border-slate-300"
                     >
                       <Award className="h-3.5 w-3.5" />
                       <span>Solutions</span>
@@ -160,7 +160,7 @@ export default async function DailyQuizPage() {
                     <Link
                       href={`/test/${quiz.id}`}
                       style={{ backgroundColor: 'var(--brand-accent, #FF6B00)' }}
-                      className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-xl px-3 py-2 text-xs font-semibold text-white hover:opacity-95"
+                      className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-md px-3 py-2 text-xs font-semibold text-white hover:opacity-95"
                     >
                       <Play className="h-3.5 w-3.5" />
                       <span>Re-Attempt</span>
@@ -170,7 +170,7 @@ export default async function DailyQuizPage() {
                   <Link
                     href={`/test/${quiz.id}`}
                     style={{ backgroundColor: 'var(--brand-accent, #FF6B00)' }}
-                    className="mt-5 inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold text-white hover:opacity-95"
+                    className="mt-5 inline-flex items-center justify-center gap-2 rounded-md px-4 py-2.5 text-sm font-semibold text-white hover:opacity-95"
                   >
                     <Play className="h-4 w-4" />
                     <span>Attempt Today&apos;s Quiz</span>
@@ -181,7 +181,7 @@ export default async function DailyQuizPage() {
           })}
         </div>
       ) : (
-        <div className="rounded-2xl border border-dashed border-slate-300 bg-white p-10 text-center">
+        <div className="rounded-lg border border-dashed border-slate-300 bg-white p-10 text-center">
           <EmptyStateGraphic />
           <p className="mt-3 text-sm font-semibold text-[#0E1324]">
             No Daily Free Quizzes published yet.

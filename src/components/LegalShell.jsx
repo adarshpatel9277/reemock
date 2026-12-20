@@ -18,11 +18,11 @@ export default function LegalShell({
         <div className="border-b border-[#E2E8F0] pb-6">
           <div className="flex flex-wrap items-center gap-2.5">
             {badge && (
-              <span className="inline-block rounded-full bg-[#FFF7ED] px-3 py-1 text-xs font-bold text-[#FF6B00]">
+              <span className="inline-block rounded-md bg-[#FFF7ED] px-3 py-1 text-xs font-bold text-[#FF6B00]">
                 {badge}
               </span>
             )}
-            <span className="inline-block rounded-full border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-1 text-xs font-medium text-slate-600">
+            <span className="inline-block rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-1 text-xs font-medium text-slate-600">
               Last Updated: {LAST_UPDATED}
             </span>
           </div>
@@ -42,7 +42,7 @@ export default function LegalShell({
         {toc.length > 0 && (
           <nav
             aria-label="Table of contents"
-            className="mt-6 rounded-2xl border border-[#E2E8F0] bg-[#F8FAFC] p-5"
+            className="mt-6 rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] p-5"
           >
             <p className="text-xs font-bold uppercase tracking-wider text-slate-500">
               Table of Contents

@@ -95,14 +95,14 @@ export default function AdminCoverageClient({
         <div className="flex flex-wrap items-center gap-2.5">
           <Link
             href="/admin/questions"
-            className="inline-flex items-center gap-1.5 rounded-xl border border-[#E2E8F0] bg-white px-4 py-2 text-xs font-bold text-[#0E1324] hover:border-[#FF6B00] hover:text-[#FF6B00]"
+            className="inline-flex items-center gap-1.5 rounded-md border border-[#E2E8F0] bg-white px-4 py-2 text-xs font-bold text-[#0E1324] hover:border-[#FF6B00] hover:text-[#FF6B00]"
           >
             <Database className="h-3.5 w-3.5" />
             <span>Question Bank</span>
           </Link>
           <Link
             href="/admin/questions/import"
-            className="inline-flex items-center gap-1.5 rounded-xl bg-[#FF6B00] px-4 py-2 text-xs font-bold text-white shadow-xs hover:bg-[#EA580C]"
+            className="inline-flex items-center gap-1.5 rounded-md bg-[#FF6B00] px-4 py-2 text-xs font-bold text-white shadow-xs hover:bg-[#EA580C]"
           >
             <Upload className="h-3.5 w-3.5" />
             <span>Bulk Import Wizard</span>
@@ -112,7 +112,7 @@ export default function AdminCoverageClient({
 
       {/* KPI Summary Cards */}
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-        <div className="rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-xs">
+        <div className="rounded-lg border border-[#E2E8F0] bg-white p-5 shadow-xs">
           <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">
             Topics Tracked
           </p>
@@ -124,7 +124,7 @@ export default function AdminCoverageClient({
           </p>
         </div>
 
-        <div className="rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-xs">
+        <div className="rounded-lg border border-[#E2E8F0] bg-white p-5 shadow-xs">
           <p className="text-xs font-semibold uppercase tracking-wide text-emerald-700">
             Published Questions
           </p>
@@ -136,7 +136,7 @@ export default function AdminCoverageClient({
           </p>
         </div>
 
-        <div className="rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-xs">
+        <div className="rounded-lg border border-[#E2E8F0] bg-white p-5 shadow-xs">
           <p className="text-xs font-semibold uppercase tracking-wide text-amber-700">
             Pending Questions
           </p>
@@ -148,7 +148,7 @@ export default function AdminCoverageClient({
           </p>
         </div>
 
-        <div className="rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-xs">
+        <div className="rounded-lg border border-[#E2E8F0] bg-white p-5 shadow-xs">
           <p className="text-xs font-semibold uppercase tracking-wide text-[#FF6B00]">
             Total Question Deficit
           </p>
@@ -162,7 +162,7 @@ export default function AdminCoverageClient({
       </div>
 
       {/* Filters Bar */}
-      <div className="grid gap-4 rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-xs sm:grid-cols-2 lg:grid-cols-5">
+      <div className="grid gap-4 rounded-lg border border-[#E2E8F0] bg-white p-5 shadow-xs sm:grid-cols-2 lg:grid-cols-5">
         <AdminField label="Filter by Exam" helper="Scope topics to one exam.">
           <select
             value={examFilter}
@@ -170,7 +170,7 @@ export default function AdminCoverageClient({
               setExamFilter(e.target.value);
               setSubjectFilter('all');
             }}
-            className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+            className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
           >
             <option value="all">All Exams ({exams.length})</option>
             {exams.map((ex) => (
@@ -185,7 +185,7 @@ export default function AdminCoverageClient({
           <select
             value={subjectFilter}
             onChange={(e) => setSubjectFilter(e.target.value)}
-            className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+            className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
           >
             <option value="all">All Subjects</option>
             {availableSubjects.map((subj) => (
@@ -200,7 +200,7 @@ export default function AdminCoverageClient({
           label="Default Target / Topic"
           helper="Used when syllabus JSON has no custom count."
         >
-          <div className="flex items-center overflow-hidden rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] focus-within:border-[#FF6B00] focus-within:bg-white">
+          <div className="flex items-center overflow-hidden rounded-md border border-[#E2E8F0] bg-[#F8FAFC] focus-within:border-[#FF6B00] focus-within:bg-white">
             <input
               type="number"
               min={1}
@@ -216,7 +216,7 @@ export default function AdminCoverageClient({
         </AdminField>
 
         <AdminField label="Search Topic" helper="Match exam, subject, or topic.">
-          <div className="flex items-center gap-2 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 focus-within:border-[#FF6B00] focus-within:bg-white">
+          <div className="flex items-center gap-2 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 focus-within:border-[#FF6B00] focus-within:bg-white">
             <Search className="h-4 w-4 shrink-0 text-slate-400" />
             <input
               type="text"
@@ -229,7 +229,7 @@ export default function AdminCoverageClient({
         </AdminField>
 
         <AdminField label="Deficit View" helper="Focus only on gap topics.">
-          <label className="flex h-[38px] cursor-pointer items-center gap-2 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 text-xs font-bold text-[#0E1324]">
+          <label className="flex h-[38px] cursor-pointer items-center gap-2 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 text-xs font-bold text-[#0E1324]">
             <input
               type="checkbox"
               checked={deficitOnly}
@@ -243,7 +243,7 @@ export default function AdminCoverageClient({
       </div>
 
       {unmappedCount > 0 && (
-        <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-amber-200 bg-amber-50 px-5 py-3 text-xs text-amber-900">
+        <div className="flex flex-wrap items-center justify-between gap-3 rounded-lg border border-amber-200 bg-amber-50 px-5 py-3 text-xs text-amber-900">
           <span className="flex items-center gap-2 font-semibold">
             <AlertCircle className="h-4 w-4 shrink-0 text-amber-600" />
             {unmappedCount} question(s) in the bank are not yet mapped to any
@@ -259,7 +259,7 @@ export default function AdminCoverageClient({
       )}
 
       {/* Coverage Table */}
-      <div className="overflow-hidden rounded-2xl border border-[#E2E8F0] bg-white shadow-xs">
+      <div className="overflow-hidden rounded-lg border border-[#E2E8F0] bg-white shadow-xs">
         <div className="overflow-x-auto">
           <table className="min-w-full divide-y divide-slate-200 text-left text-sm">
             <thead className="bg-[#F8FAFC] text-xs font-bold uppercase tracking-wide text-slate-600">

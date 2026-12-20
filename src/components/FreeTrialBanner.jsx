@@ -37,10 +37,10 @@ export default function FreeTrialBanner({ userLoggedIn = true }) {
   }
 
   return (
-    <div className="rounded-2xl border border-orange-200 bg-gradient-to-r from-[#FFF7ED] via-white to-[#F3F8FF] p-5 shadow-xs">
+    <div className="rounded-lg border border-orange-200 bg-gradient-to-r from-[#FFF7ED] via-white to-[#F3F8FF] p-5 shadow-xs">
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div className="space-y-1">
-          <span className="inline-flex items-center gap-1.5 rounded-full bg-orange-100 px-2.5 py-0.5 text-xs font-bold text-[#FF6B00]">
+          <span className="inline-flex items-center gap-1.5 rounded-md bg-orange-100 px-2.5 py-0.5 text-xs font-bold text-[#FF6B00]">
             <Sparkles className="h-3.5 w-3.5" />
             LIMITED WELCOME OFFER
           </span>
@@ -53,7 +53,7 @@ export default function FreeTrialBanner({ userLoggedIn = true }) {
         </div>
 
         {activatedMsg ? (
-          <span className="inline-flex items-center gap-2 rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-2.5 text-sm font-semibold text-emerald-700">
+          <span className="inline-flex items-center gap-2 rounded-md border border-emerald-200 bg-emerald-50 px-4 py-2.5 text-sm font-semibold text-emerald-700">
             <CheckCircle2 className="h-4 w-4" />
             <span>{activatedMsg}</span>
           </span>
@@ -63,7 +63,7 @@ export default function FreeTrialBanner({ userLoggedIn = true }) {
             disabled={loading}
             onClick={handleActivateTrial}
             style={{ backgroundColor: 'var(--brand-accent, #FF6B00)' }}
-            className="inline-flex items-center gap-2 rounded-xl px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:opacity-95 disabled:opacity-50"
+            className="inline-flex items-center gap-2 rounded-md px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:opacity-95 disabled:opacity-50"
           >
             <Zap className="h-4 w-4" />
             <span>

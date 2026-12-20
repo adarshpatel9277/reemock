@@ -198,20 +198,20 @@ export default function AdminCouponsClient({ initialCoupons = [] }) {
       </div>
 
       {statusMsg && (
-        <div className="flex items-center gap-2 rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm font-medium text-emerald-800">
+        <div className="flex items-center gap-2 rounded-md border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm font-medium text-emerald-800">
           <CheckCircle2 className="h-4 w-4 shrink-0 text-emerald-600" />
           <span>{statusMsg}</span>
         </div>
       )}
       {errorMsg && (
-        <div className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm font-medium text-rose-700">
+        <div className="rounded-md border border-rose-200 bg-rose-50 px-4 py-3 text-sm font-medium text-rose-700">
           {errorMsg}
         </div>
       )}
 
       <form
         onSubmit={handleSaveCoupon}
-        className="space-y-6 rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-sm"
+        className="space-y-6 rounded-lg border border-[#E2E8F0] bg-white p-6 shadow-sm"
       >
         <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-4">
           <div>
@@ -224,7 +224,7 @@ export default function AdminCouponsClient({ initialCoupons = [] }) {
           </div>
 
           <div className="flex items-center gap-2">
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-orange-200 bg-[#FFF7ED] px-3.5 py-1.5 text-xs font-extrabold text-[#FF6B00]">
+            <span className="inline-flex items-center gap-1.5 rounded-md border border-orange-200 bg-[#FFF7ED] px-3.5 py-1.5 text-xs font-extrabold text-[#FF6B00]">
               <Tag className="h-3.5 w-3.5" />
               <span>{previewSummary}</span>
             </span>
@@ -252,7 +252,7 @@ export default function AdminCouponsClient({ initialCoupons = [] }) {
               value={couponCode}
               onChange={(e) => setCouponCode(e.target.value.toUpperCase())}
               placeholder="SAVE20"
-              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm font-extrabold uppercase tracking-wider text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm font-extrabold uppercase tracking-wider text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
             />
           </AdminField>
 
@@ -260,7 +260,7 @@ export default function AdminCouponsClient({ initialCoupons = [] }) {
             label="Discount Mode"
             helper="Choose percentage discount with cap or fixed rupee off."
           >
-            <div className="grid grid-cols-2 gap-1.5 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-1">
+            <div className="grid grid-cols-2 gap-1.5 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-1">
               <button
                 type="button"
                 onClick={() => setDiscountType('percent')}
@@ -299,7 +299,7 @@ export default function AdminCouponsClient({ initialCoupons = [] }) {
                 : 'Fixed rupees deducted from batch selling price.'
             }
           >
-            <div className="flex items-center overflow-hidden rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] focus-within:border-[#FF6B00] focus-within:bg-white">
+            <div className="flex items-center overflow-hidden rounded-md border border-[#E2E8F0] bg-[#F8FAFC] focus-within:border-[#FF6B00] focus-within:bg-white">
               <span className="border-r border-[#E2E8F0] bg-slate-100 px-3 py-2.5 text-xs font-extrabold text-slate-700">
                 {discountType === 'percent' ? '%' : '₹'}
               </span>
@@ -321,7 +321,7 @@ export default function AdminCouponsClient({ initialCoupons = [] }) {
               label="Max Discount Cap (Optional)"
               helper="Maximum rupee savings allowed per order for percentage coupons."
             >
-              <div className="flex items-center overflow-hidden rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] focus-within:border-[#FF6B00] focus-within:bg-white">
+              <div className="flex items-center overflow-hidden rounded-md border border-[#E2E8F0] bg-[#F8FAFC] focus-within:border-[#FF6B00] focus-within:bg-white">
                 <span className="border-r border-[#E2E8F0] bg-slate-100 px-3 py-2.5 text-xs font-extrabold text-slate-700">
                   ₹
                 </span>
@@ -341,7 +341,7 @@ export default function AdminCouponsClient({ initialCoupons = [] }) {
             label="Max Total Uses (Optional)"
             helper="Leave blank for unlimited redemptions across students."
           >
-            <div className="flex items-center overflow-hidden rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] focus-within:border-[#FF6B00] focus-within:bg-white">
+            <div className="flex items-center overflow-hidden rounded-md border border-[#E2E8F0] bg-[#F8FAFC] focus-within:border-[#FF6B00] focus-within:bg-white">
               <input
                 type="number"
                 min={1}
@@ -364,7 +364,7 @@ export default function AdminCouponsClient({ initialCoupons = [] }) {
               type="datetime-local"
               value={expiresAt}
               onChange={(e) => setExpiresAt(e.target.value)}
-              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
             />
           </AdminField>
 
@@ -372,7 +372,7 @@ export default function AdminCouponsClient({ initialCoupons = [] }) {
             label="Coupon Status"
             helper="Inactive coupons remain saved without deleting redemption history."
           >
-            <div className="grid grid-cols-2 gap-1.5 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-1">
+            <div className="grid grid-cols-2 gap-1.5 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-1">
               <button
                 type="button"
                 onClick={() => setIsActive(true)}
@@ -406,7 +406,7 @@ export default function AdminCouponsClient({ initialCoupons = [] }) {
           <button
             type="submit"
             disabled={saving}
-            className="inline-flex items-center gap-1.5 rounded-xl bg-[#FF6B00] px-6 py-2.5 text-sm font-bold text-white shadow-sm transition-colors hover:bg-[#EA580C] disabled:opacity-60"
+            className="inline-flex items-center gap-1.5 rounded-md bg-[#FF6B00] px-6 py-2.5 text-sm font-bold text-white shadow-sm transition-colors hover:bg-[#EA580C] disabled:opacity-60"
           >
             <Plus className="h-4 w-4" />
             <span>
@@ -421,7 +421,7 @@ export default function AdminCouponsClient({ initialCoupons = [] }) {
       </form>
 
       {/* Coupons List */}
-      <div className="rounded-2xl border border-[#E2E8F0] bg-white shadow-sm">
+      <div className="rounded-lg border border-[#E2E8F0] bg-white shadow-sm">
         <div className="border-b border-slate-100 px-6 py-4">
           <h2 className="text-base font-bold text-[#0E1324]">
             Configured Promo Codes ({coupons.length})

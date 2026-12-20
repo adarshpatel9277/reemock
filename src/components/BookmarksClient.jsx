@@ -30,7 +30,7 @@ export default function BookmarksClient({ initialBookmarks, userId }) {
 
   return (
     <div className="space-y-6">
-      <div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
+      <div className="flex flex-wrap items-center justify-between gap-4 rounded-lg border border-slate-200 bg-white p-6 shadow-xs">
         <div>
           <h1 className="text-2xl font-extrabold text-[#0E1324]">
             Bookmarked Questions
@@ -40,7 +40,7 @@ export default function BookmarksClient({ initialBookmarks, userId }) {
           </p>
         </div>
 
-        <div className="inline-flex items-center gap-1 rounded-xl border border-slate-200 bg-[#F8FAFC] p-1">
+        <div className="inline-flex items-center gap-1 rounded-md border border-slate-200 bg-[#F8FAFC] p-1">
           <Languages className="ml-2 h-4 w-4 text-[#FF6B00]" />
           <button
             type="button"
@@ -68,7 +68,7 @@ export default function BookmarksClient({ initialBookmarks, userId }) {
       </div>
 
       {bookmarks.length === 0 ? (
-        <div className="rounded-2xl border border-dashed border-slate-300 bg-white p-10 text-center">
+        <div className="rounded-lg border border-dashed border-slate-300 bg-white p-10 text-center">
           <EmptyStateGraphic />
           <p className="mt-3 text-sm font-semibold text-[#0E1324]">
             No bookmarked questions yet.
@@ -98,7 +98,7 @@ export default function BookmarksClient({ initialBookmarks, userId }) {
             return (
               <div
                 key={q.id}
-                className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs"
+                className="rounded-lg border border-slate-200 bg-white p-5 shadow-xs"
               >
                 <div className="flex flex-wrap items-start justify-between gap-3">
                   <div className="flex flex-wrap items-center gap-2 text-xs">
@@ -139,7 +139,7 @@ export default function BookmarksClient({ initialBookmarks, userId }) {
                   <img
                     src={q.image_url}
                     alt="Question diagram"
-                    className="mt-3 max-h-60 rounded-xl border border-slate-200 object-contain"
+                    className="mt-3 max-h-60 rounded-md border border-slate-200 object-contain"
                   />
                 )}
 
@@ -149,7 +149,7 @@ export default function BookmarksClient({ initialBookmarks, userId }) {
                     return (
                       <div
                         key={optIdx}
-                        className={`flex items-center gap-2 rounded-xl border px-3 py-2 text-xs ${
+                        className={`flex items-center gap-2 rounded-md border px-3 py-2 text-xs ${
                           isCorrect
                             ? 'border-emerald-300 bg-emerald-50 font-semibold text-emerald-900'
                             : 'border-slate-200 bg-[#F8FAFC] text-slate-700'
@@ -168,7 +168,7 @@ export default function BookmarksClient({ initialBookmarks, userId }) {
                 </div>
 
                 {explanation && (
-                  <div className="mt-4 rounded-xl border border-blue-200 bg-[#F3F8FF] p-3 text-xs leading-relaxed text-slate-700">
+                  <div className="mt-4 rounded-md border border-blue-200 bg-[#F3F8FF] p-3 text-xs leading-relaxed text-slate-700">
                     <span className="font-bold text-[#0E1324]">
                       Explanation:{' '}
                     </span>

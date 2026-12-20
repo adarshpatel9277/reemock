@@ -4,9 +4,9 @@ import EmptyStateGraphic from '@/components/graphics/EmptyStateGraphic';
 
 export default function FeatureDisabledNotice({ title = 'This feature' }) {
   return (
-    <div className="rounded-2xl border border-slate-200 bg-white p-10 text-center shadow-xs">
+    <div className="rounded-lg border border-slate-200 bg-white p-10 text-center shadow-xs">
       <EmptyStateGraphic />
-      <div className="mt-4 inline-flex items-center gap-1.5 rounded-full bg-orange-50 px-3 py-1 text-xs font-semibold text-[#FF6B00]">
+      <div className="mt-4 inline-flex items-center gap-1.5 rounded-md bg-orange-50 px-3 py-1 text-xs font-semibold text-[#FF6B00]">
         <Lock className="h-3.5 w-3.5" />
         <span>Temporarily Unavailable</span>
       </div>
@@ -20,13 +20,13 @@ export default function FeatureDisabledNotice({ title = 'This feature' }) {
       <div className="mt-5 flex justify-center gap-3">
         <Link
           href="/dashboard"
-          className="rounded-xl bg-[#0E1324] px-4 py-2 text-xs font-semibold text-white hover:bg-slate-800"
+          className="rounded-md bg-[#0E1324] px-4 py-2 text-xs font-semibold text-white hover:bg-slate-800"
         >
           Dashboard
         </Link>
         <Link
           href="/mocks"
-          className="rounded-xl bg-[#FF6B00] px-4 py-2 text-xs font-semibold text-white hover:bg-[#EA580C]"
+          className="rounded-md bg-[#FF6B00] px-4 py-2 text-xs font-semibold text-white hover:bg-[#EA580C]"
         >
           Mock Tests
         </Link>

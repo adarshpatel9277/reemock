@@ -161,7 +161,7 @@ export default function ExplorerModeView({
       <div
         role="tablist"
         aria-label="Explorer sections"
-        className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-[#E2E8F0] bg-[#F8FAFC] p-2"
+        className="flex flex-wrap items-center justify-between gap-3 rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] p-2"
       >
         <div className="flex flex-wrap items-center gap-1.5">
           {TAB_ITEMS.map((tab) => {
@@ -180,7 +180,7 @@ export default function ExplorerModeView({
                 role="tab"
                 aria-selected={isActive}
                 onClick={() => handleSelectTab(tab.id)}
-                className={`inline-flex items-center gap-2 rounded-xl px-4 py-2.5 text-sm font-bold transition ${
+                className={`inline-flex items-center gap-2 rounded-md px-4 py-2.5 text-sm font-bold transition ${
                   isActive
                     ? 'bg-[#0E1324] text-white shadow-xs'
                     : 'bg-transparent text-slate-600 hover:bg-white hover:text-[#0E1324]'
@@ -203,7 +203,7 @@ export default function ExplorerModeView({
 
         <Link
           href={practiceHref}
-          className="inline-flex items-center gap-1.5 rounded-xl border border-[#E2E8F0] bg-white px-3.5 py-2 text-xs font-bold text-[#0E1324] transition hover:border-[#FF6B00] hover:text-[#FF6B00]"
+          className="inline-flex items-center gap-1.5 rounded-md border border-[#E2E8F0] bg-white px-3.5 py-2 text-xs font-bold text-[#0E1324] transition hover:border-[#FF6B00] hover:text-[#FF6B00]"
         >
           <Sparkles className="h-3.5 w-3.5 text-[#FF6B00]" />
           <span>Custom Practice Builder</span>
@@ -228,7 +228,7 @@ export default function ExplorerModeView({
                       <h2 className="text-lg font-extrabold text-[#0E1324]">
                         {label}
                       </h2>
-                      <span className="rounded-full bg-[#F3F8FF] px-2.5 py-0.5 text-xs font-bold text-[#0E1324]">
+                      <span className="rounded-md bg-[#F3F8FF] px-2.5 py-0.5 text-xs font-bold text-[#0E1324]">
                         {items.length}
                       </span>
                     </div>
@@ -249,7 +249,7 @@ export default function ExplorerModeView({
                     {visibleItems.map((m) => (
                       <div
                         key={m.id}
-                        className="flex flex-col justify-between rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-xs transition hover:border-[#FF6B00]"
+                        className="flex flex-col justify-between rounded-lg border border-[#E2E8F0] bg-white p-5 shadow-xs transition hover:border-[#FF6B00]"
                       >
                         <div>
                           <div className="flex items-center justify-between gap-2">
@@ -287,7 +287,7 @@ export default function ExplorerModeView({
                           href={`/test/${m.id}`}
                           requiredPassKey={requiredPassKey}
                           targetTitle={targetTitle || m.title}
-                          className="mt-4 inline-flex items-center justify-center gap-2 rounded-xl bg-[#FF6B00] px-4 py-2.5 text-xs font-bold text-white transition hover:bg-[#EA580C]"
+                          className="mt-4 inline-flex items-center justify-center gap-2 rounded-md bg-[#FF6B00] px-4 py-2.5 text-xs font-bold text-white transition hover:bg-[#EA580C]"
                         >
                           <Play className="h-3.5 w-3.5" />
                           <span>Start Test →</span>
@@ -299,7 +299,7 @@ export default function ExplorerModeView({
               );
             })
           ) : isUniversityOddTheory && theoryQuestions.length > 0 ? null : (
-            <div className="rounded-2xl border border-[#E2E8F0] bg-[#F8FAFC] p-8 text-center">
+            <div className="rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] p-8 text-center">
               <BookOpen className="mx-auto h-8 w-8 text-[#FF6B00]" />
               <p className="mt-2 text-sm font-bold text-[#0E1324]">
                 Explore Subject Mocks or Year-Wise PYQs
@@ -309,14 +309,14 @@ export default function ExplorerModeView({
                 <button
                   type="button"
                   onClick={() => handleSelectTab('pyq')}
-                  className="rounded-xl bg-[#0E1324] px-4 py-2 text-xs font-bold text-white hover:bg-slate-800"
+                  className="rounded-md bg-[#0E1324] px-4 py-2 text-xs font-bold text-white hover:bg-slate-800"
                 >
                   Open Year-Wise PYQs ({pyqCards.length})
                 </button>
                 <button
                   type="button"
                   onClick={() => handleSelectTab('subjects')}
-                  className="rounded-xl bg-[#FF6B00] px-4 py-2 text-xs font-bold text-white hover:bg-[#EA580C]"
+                  className="rounded-md bg-[#FF6B00] px-4 py-2 text-xs font-bold text-white hover:bg-[#EA580C]"
                 >
                   Browse {subjects.length} Subjects →
                 </button>
@@ -340,7 +340,7 @@ export default function ExplorerModeView({
                 </button>
               </div>
 
-              <div className="divide-y divide-[#E2E8F0] overflow-hidden rounded-2xl border border-[#E2E8F0] bg-white">
+              <div className="divide-y divide-[#E2E8F0] overflow-hidden rounded-lg border border-[#E2E8F0] bg-white">
                 {theoryQuestions.slice(0, 8).map((tq, idx) => {
                   const isOpen = Boolean(openTheoryIds[tq.id]);
                   const answerText =
@@ -358,7 +358,7 @@ export default function ExplorerModeView({
                               Q{idx + 1}
                             </span>
                             {tq.unit_name && (
-                              <span className="rounded-full bg-[#F3F8FF] px-2.5 py-0.5 text-[10px] font-bold text-[#0E1324]">
+                              <span className="rounded-md bg-[#F3F8FF] px-2.5 py-0.5 text-[10px] font-bold text-[#0E1324]">
                                 {tq.unit_name}
                               </span>
                             )}
@@ -458,7 +458,7 @@ export default function ExplorerModeView({
               {filteredPyqCards.map((card) => (
                 <div
                   key={card.key}
-                  className="flex flex-col justify-between rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-xs transition hover:border-[#FF6B00]"
+                  className="flex flex-col justify-between rounded-lg border border-[#E2E8F0] bg-white p-5 shadow-xs transition hover:border-[#FF6B00]"
                 >
                   <div>
                     <div className="flex flex-wrap items-center justify-between gap-2">
@@ -509,7 +509,7 @@ export default function ExplorerModeView({
                       href={card.mockId ? `/test/${card.mockId}` : practiceHref}
                       requiredPassKey={requiredPassKey}
                       targetTitle={targetTitle || card.title}
-                      className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#FF6B00] px-4 py-2.5 text-xs font-bold text-white transition hover:bg-[#EA580C]"
+                      className="inline-flex items-center justify-center gap-2 rounded-md bg-[#FF6B00] px-4 py-2.5 text-xs font-bold text-white transition hover:bg-[#EA580C]"
                     >
                       <Play className="h-3.5 w-3.5" />
                       <span>Attempt as CBT Mock →</span>
@@ -519,7 +519,7 @@ export default function ExplorerModeView({
               ))}
             </div>
           ) : (
-            <div className="rounded-2xl border border-dashed border-[#E2E8F0] bg-[#F8FAFC] p-10 text-center">
+            <div className="rounded-lg border border-dashed border-[#E2E8F0] bg-[#F8FAFC] p-10 text-center">
               <FileText className="mx-auto h-8 w-8 text-slate-400" />
               <p className="mt-2 text-sm font-bold text-[#0E1324]">
                 {selectedYear === 'all'
@@ -535,7 +535,7 @@ export default function ExplorerModeView({
                 <button
                   type="button"
                   onClick={() => handleSelectYear('all')}
-                  className="mt-4 rounded-xl bg-[#0E1324] px-4 py-2 text-xs font-bold text-white hover:bg-slate-800"
+                  className="mt-4 rounded-md bg-[#0E1324] px-4 py-2 text-xs font-bold text-white hover:bg-slate-800"
                 >
                   Show All Years
                 </button>
@@ -567,7 +567,7 @@ export default function ExplorerModeView({
                   <Link
                     key={subj.id}
                     href={`${subjectHrefBase}/${subj.slug}`}
-                    className="group flex flex-col justify-between rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-xs transition hover:border-[#FF6B00] hover:shadow-md"
+                    className="group flex flex-col justify-between rounded-lg border border-[#E2E8F0] bg-white p-5 shadow-xs transition hover:border-[#FF6B00] hover:shadow-md"
                   >
                     <div>
                       <div className="flex items-center justify-between gap-2">
@@ -575,7 +575,7 @@ export default function ExplorerModeView({
                           {subj.badge || 'Subject'}
                         </span>
                         {subj.liveCount > 0 && (
-                          <span className="rounded-full bg-emerald-50 px-2.5 py-0.5 text-[11px] font-bold text-emerald-700">
+                          <span className="rounded-md bg-emerald-50 px-2.5 py-0.5 text-[11px] font-bold text-emerald-700">
                             {subj.liveCount} Ready
                           </span>
                         )}
@@ -603,7 +603,7 @@ export default function ExplorerModeView({
               })}
             </div>
           ) : (
-            <div className="rounded-2xl border border-dashed border-[#E2E8F0] bg-[#F8FAFC] p-10 text-center text-sm text-slate-500">
+            <div className="rounded-lg border border-dashed border-[#E2E8F0] bg-[#F8FAFC] p-10 text-center text-sm text-slate-500">
               Subjects for this selection are managed in Admin Studio.
             </div>
           )}

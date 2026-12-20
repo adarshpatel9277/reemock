@@ -243,7 +243,7 @@ export default function AdminQuestionsBankClient({
         <div className="flex flex-wrap items-center gap-2.5">
           <Link
             href="/admin/questions/import"
-            className="inline-flex items-center gap-1.5 rounded-xl border border-[#E2E8F0] bg-white px-4 py-2.5 text-xs font-bold text-[#0E1324] shadow-xs hover:border-[#FF6B00]"
+            className="inline-flex items-center gap-1.5 rounded-md border border-[#E2E8F0] bg-white px-4 py-2.5 text-xs font-bold text-[#0E1324] shadow-xs hover:border-[#FF6B00]"
           >
             <Upload className="h-4 w-4 text-[#FF6B00]" />
             <span>Bulk Import Wizard</span>
@@ -251,7 +251,7 @@ export default function AdminQuestionsBankClient({
           <button
             type="button"
             onClick={() => setEditorQuestion(null)}
-            className="inline-flex items-center gap-1.5 rounded-xl bg-[#FF6B00] px-4 py-2.5 text-xs font-bold text-white shadow-xs hover:bg-[#EA580C]"
+            className="inline-flex items-center gap-1.5 rounded-md bg-[#FF6B00] px-4 py-2.5 text-xs font-bold text-white shadow-xs hover:bg-[#EA580C]"
           >
             <Plus className="h-4 w-4" />
             <span>Add Question</span>
@@ -261,7 +261,7 @@ export default function AdminQuestionsBankClient({
 
       {/* #17 Unique vs Exam Mappings KPIs + Validation Toggle */}
       <div className="grid gap-4 sm:grid-cols-3">
-        <div className="rounded-2xl border border-[#E2E8F0] bg-white p-4 shadow-xs">
+        <div className="rounded-lg border border-[#E2E8F0] bg-white p-4 shadow-xs">
           <p className="text-xs font-semibold text-slate-500">
             Matching Unique Questions
           </p>
@@ -269,7 +269,7 @@ export default function AdminQuestionsBankClient({
             {totalCount}
           </p>
         </div>
-        <div className="rounded-2xl border border-[#E2E8F0] bg-white p-4 shadow-xs">
+        <div className="rounded-lg border border-[#E2E8F0] bg-white p-4 shadow-xs">
           <p className="text-xs font-semibold text-slate-500">
             Total Exam Mappings (#17 Appearances)
           </p>
@@ -277,7 +277,7 @@ export default function AdminQuestionsBankClient({
             {totalMappings}
           </p>
         </div>
-        <div className="flex items-center justify-between rounded-2xl border border-[#E2E8F0] bg-white p-4 shadow-xs">
+        <div className="flex items-center justify-between rounded-lg border border-[#E2E8F0] bg-white p-4 shadow-xs">
           <div>
             <p className="text-xs font-bold text-[#0E1324]">
               Question Validation Report
@@ -292,7 +292,7 @@ export default function AdminQuestionsBankClient({
               setValidationTab((v) => !v);
               setPage(1);
             }}
-            className={`rounded-xl px-3.5 py-2 text-xs font-bold transition ${
+            className={`rounded-md px-3.5 py-2 text-xs font-bold transition ${
               validationTab
                 ? 'bg-amber-600 text-white'
                 : 'border border-[#E2E8F0] bg-[#F8FAFC] text-[#0E1324]'
@@ -304,19 +304,19 @@ export default function AdminQuestionsBankClient({
       </div>
 
       {statusMsg && (
-        <div className="flex items-center gap-2 rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm font-medium text-emerald-800">
+        <div className="flex items-center gap-2 rounded-md border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm font-medium text-emerald-800">
           <CheckCircle2 className="h-4 w-4 shrink-0 text-emerald-600" />
           <span>{statusMsg}</span>
         </div>
       )}
       {errorMsg && (
-        <div className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm font-medium text-rose-700">
+        <div className="rounded-md border border-rose-200 bg-rose-50 px-4 py-3 text-sm font-medium text-rose-700">
           {errorMsg}
         </div>
       )}
 
       {/* Search & Multi-Filters */}
-      <div className="grid gap-3 rounded-2xl border border-[#E2E8F0] bg-white p-4 shadow-xs sm:grid-cols-2 lg:grid-cols-6">
+      <div className="grid gap-3 rounded-lg border border-[#E2E8F0] bg-white p-4 shadow-xs sm:grid-cols-2 lg:grid-cols-6">
         <div className="relative lg:col-span-2">
           <Search className="pointer-events-none absolute left-3 top-2.5 h-4 w-4 text-slate-400" />
           <input
@@ -324,7 +324,7 @@ export default function AdminQuestionsBankClient({
             value={qText}
             onChange={(e) => setQText(e.target.value)}
             placeholder="Debounced search across questions..."
-            className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] py-2 pl-9 pr-3 text-xs text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+            className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] py-2 pl-9 pr-3 text-xs text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
           />
         </div>
 
@@ -334,7 +334,7 @@ export default function AdminQuestionsBankClient({
             setExamFilter(e.target.value);
             setPage(1);
           }}
-          className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-xs font-semibold text-[#0E1324]"
+          className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-xs font-semibold text-[#0E1324]"
         >
           <option value="all">All Mapped Exams</option>
           {exams.map((ex) => (
@@ -350,7 +350,7 @@ export default function AdminQuestionsBankClient({
             setSubjectFilter(e.target.value);
             setPage(1);
           }}
-          className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-xs font-semibold text-[#0E1324]"
+          className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-xs font-semibold text-[#0E1324]"
         >
           <option value="all">All Subjects</option>
           {subjects.map((s) => (
@@ -366,7 +366,7 @@ export default function AdminQuestionsBankClient({
             setTopicFilter(e.target.value);
             setPage(1);
           }}
-          className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-xs font-semibold text-[#0E1324]"
+          className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-xs font-semibold text-[#0E1324]"
         >
           <option value="all">All Topics</option>
           {topics.map((t) => (
@@ -383,7 +383,7 @@ export default function AdminQuestionsBankClient({
               setDifficultyFilter(e.target.value);
               setPage(1);
             }}
-            className="w-1/2 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-2 py-2 text-xs font-semibold text-[#0E1324]"
+            className="w-1/2 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-2 py-2 text-xs font-semibold text-[#0E1324]"
           >
             <option value="all">Difficulty</option>
             <option value="easy">Easy</option>
@@ -397,7 +397,7 @@ export default function AdminQuestionsBankClient({
               setStatusFilter(e.target.value);
               setPage(1);
             }}
-            className="w-1/2 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-2 py-2 text-xs font-semibold text-[#0E1324]"
+            className="w-1/2 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-2 py-2 text-xs font-semibold text-[#0E1324]"
           >
             <option value="all">Status</option>
             <option value="draft">Draft</option>
@@ -411,9 +411,9 @@ export default function AdminQuestionsBankClient({
 
       {/* MANDATORY Select All + Bulk Action Bar (#1) */}
       {(selectedIds.length > 0 || selectAllMatching) && (
-        <div className="space-y-3 rounded-2xl border-2 border-[#FF6B00] bg-[#FFF7ED] p-4 shadow-sm">
+        <div className="space-y-3 rounded-lg border-2 border-[#FF6B00] bg-[#FFF7ED] p-4 shadow-sm">
           {allOnPageSelected && !selectAllMatching && totalCount > questions.length && (
-            <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-orange-200 bg-white px-3.5 py-2 text-xs">
+            <div className="flex flex-wrap items-center justify-between gap-2 rounded-md border border-orange-200 bg-white px-3.5 py-2 text-xs">
               <span className="font-medium text-[#0E1324]">
                 All <strong>{questions.length}</strong> questions on this page
                 are selected.
@@ -429,7 +429,7 @@ export default function AdminQuestionsBankClient({
           )}
 
           {selectAllMatching && (
-            <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-orange-300 bg-white px-3.5 py-2 text-xs">
+            <div className="flex flex-wrap items-center justify-between gap-2 rounded-md border border-orange-300 bg-white px-3.5 py-2 text-xs">
               <span className="font-bold text-[#FF6B00]">
                 Selected ALL {totalCount} matching questions across all pages!
               </span>
@@ -456,7 +456,7 @@ export default function AdminQuestionsBankClient({
                   type="button"
                   disabled={bulkBusy}
                   onClick={() => executeBulk('publish')}
-                  className="inline-flex items-center gap-1 rounded-xl bg-emerald-600 px-3.5 py-1.5 text-xs font-bold text-white hover:bg-emerald-700 disabled:opacity-50"
+                  className="inline-flex items-center gap-1 rounded-md bg-emerald-600 px-3.5 py-1.5 text-xs font-bold text-white hover:bg-emerald-700 disabled:opacity-50"
                 >
                   <Send className="h-3.5 w-3.5" /> Bulk Publish
                 </button>
@@ -466,7 +466,7 @@ export default function AdminQuestionsBankClient({
                   type="button"
                   disabled={bulkBusy}
                   onClick={() => executeBulk('approve')}
-                  className="inline-flex items-center gap-1 rounded-xl bg-blue-600 px-3.5 py-1.5 text-xs font-bold text-white hover:bg-blue-700 disabled:opacity-50"
+                  className="inline-flex items-center gap-1 rounded-md bg-blue-600 px-3.5 py-1.5 text-xs font-bold text-white hover:bg-blue-700 disabled:opacity-50"
                 >
                   <ShieldCheck className="h-3.5 w-3.5" /> Bulk Approve
                 </button>
@@ -475,7 +475,7 @@ export default function AdminQuestionsBankClient({
                 type="button"
                 disabled={bulkBusy}
                 onClick={() => executeBulk('draft')}
-                className="rounded-xl border border-[#E2E8F0] bg-white px-3 py-1.5 text-xs font-bold text-[#0E1324] hover:border-[#FF6B00]"
+                className="rounded-md border border-[#E2E8F0] bg-white px-3 py-1.5 text-xs font-bold text-[#0E1324] hover:border-[#FF6B00]"
               >
                 Move to Draft
               </button>
@@ -486,7 +486,7 @@ export default function AdminQuestionsBankClient({
                   setBulkExamIds([]);
                   setShowBulkMapModal(true);
                 }}
-                className="inline-flex items-center gap-1 rounded-xl bg-[#FF6B00] px-3.5 py-1.5 text-xs font-bold text-white hover:bg-[#EA580C]"
+                className="inline-flex items-center gap-1 rounded-md bg-[#FF6B00] px-3.5 py-1.5 text-xs font-bold text-white hover:bg-[#EA580C]"
               >
                 <Layers className="h-3.5 w-3.5" /> Bulk Map to Exams (#17)
               </button>
@@ -494,7 +494,7 @@ export default function AdminQuestionsBankClient({
                 type="button"
                 disabled={bulkBusy}
                 onClick={() => setShowBulkTaxModal(true)}
-                className="rounded-xl border border-[#E2E8F0] bg-white px-3 py-1.5 text-xs font-bold text-[#0E1324] hover:border-[#FF6B00]"
+                className="rounded-md border border-[#E2E8F0] bg-white px-3 py-1.5 text-xs font-bold text-[#0E1324] hover:border-[#FF6B00]"
               >
                 Assign Subject/Topic
               </button>
@@ -503,7 +503,7 @@ export default function AdminQuestionsBankClient({
                   type="button"
                   disabled={bulkBusy}
                   onClick={() => executeBulk('restore')}
-                  className="inline-flex items-center gap-1 rounded-xl border border-emerald-200 bg-emerald-50 px-3 py-1.5 text-xs font-bold text-emerald-700"
+                  className="inline-flex items-center gap-1 rounded-md border border-emerald-200 bg-emerald-50 px-3 py-1.5 text-xs font-bold text-emerald-700"
                 >
                   <RotateCcw className="h-3.5 w-3.5" /> Bulk Restore
                 </button>
@@ -512,7 +512,7 @@ export default function AdminQuestionsBankClient({
                   type="button"
                   disabled={bulkBusy}
                   onClick={() => executeBulk('archive')}
-                  className="inline-flex items-center gap-1 rounded-xl border border-rose-200 bg-rose-50 px-3 py-1.5 text-xs font-bold text-rose-700"
+                  className="inline-flex items-center gap-1 rounded-md border border-rose-200 bg-rose-50 px-3 py-1.5 text-xs font-bold text-rose-700"
                 >
                   <Archive className="h-3.5 w-3.5" /> Bulk Archive
                 </button>
@@ -524,7 +524,7 @@ export default function AdminQuestionsBankClient({
 
       {/* Bulk Map to Exams Modal */}
       {showBulkMapModal && (
-        <div className="rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-md">
+        <div className="rounded-lg border border-[#E2E8F0] bg-white p-5 shadow-md">
           <h3 className="text-sm font-extrabold text-[#0E1324]">
             Bulk Map {effectiveSelectedCount} Question(s) to Exams (#17)
           </h3>
@@ -563,14 +563,14 @@ export default function AdminQuestionsBankClient({
               onClick={() =>
                 executeBulk('map_exams', { examIds: bulkExamIds })
               }
-              className="rounded-xl bg-[#FF6B00] px-4 py-2 text-xs font-bold text-white disabled:opacity-50"
+              className="rounded-md bg-[#FF6B00] px-4 py-2 text-xs font-bold text-white disabled:opacity-50"
             >
               Confirm Exam Mapping
             </button>
             <button
               type="button"
               onClick={() => setShowBulkMapModal(false)}
-              className="rounded-xl border border-[#E2E8F0] px-4 py-2 text-xs font-bold text-slate-600"
+              className="rounded-md border border-[#E2E8F0] px-4 py-2 text-xs font-bold text-slate-600"
             >
               Cancel
             </button>
@@ -580,7 +580,7 @@ export default function AdminQuestionsBankClient({
 
       {/* Bulk Assign Subject / Topic Modal */}
       {showBulkTaxModal && (
-        <div className="rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-md">
+        <div className="rounded-lg border border-[#E2E8F0] bg-white p-5 shadow-md">
           <h3 className="text-sm font-extrabold text-[#0E1324]">
             Bulk Assign Subject &amp; Topic ({effectiveSelectedCount} Questions)
           </h3>
@@ -590,14 +590,14 @@ export default function AdminQuestionsBankClient({
               value={bulkSubjectInput}
               onChange={(e) => setBulkSubjectInput(e.target.value)}
               placeholder="New Subject (leave blank to keep)"
-              className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
+              className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
             />
             <input
               type="text"
               value={bulkTopicInput}
               onChange={(e) => setBulkTopicInput(e.target.value)}
               placeholder="New Chapter / Topic (leave blank to keep)"
-              className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
+              className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324]"
             />
           </div>
           <div className="mt-4 flex gap-2">
@@ -610,14 +610,14 @@ export default function AdminQuestionsBankClient({
                   topic: bulkTopicInput,
                 })
               }
-              className="rounded-xl bg-[#0E1324] px-4 py-2 text-xs font-bold text-white"
+              className="rounded-md bg-[#0E1324] px-4 py-2 text-xs font-bold text-white"
             >
               Apply Taxonomy
             </button>
             <button
               type="button"
               onClick={() => setShowBulkTaxModal(false)}
-              className="rounded-xl border border-[#E2E8F0] px-4 py-2 text-xs font-bold text-slate-600"
+              className="rounded-md border border-[#E2E8F0] px-4 py-2 text-xs font-bold text-slate-600"
             >
               Cancel
             </button>
@@ -626,7 +626,7 @@ export default function AdminQuestionsBankClient({
       )}
 
       {/* Paginated Question Bank Table */}
-      <div className="overflow-hidden rounded-2xl border border-[#E2E8F0] bg-white shadow-xs">
+      <div className="overflow-hidden rounded-lg border border-[#E2E8F0] bg-white shadow-xs">
         <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 px-5 py-3 text-xs">
           <div className="flex items-center gap-3">
             <span className="font-bold text-[#0E1324]">
@@ -749,7 +749,7 @@ export default function AdminQuestionsBankClient({
                             q.mapped_exam_ids.map((eid) => (
                               <span
                                 key={eid}
-                                className="rounded-full bg-[#F3F8FF] px-2 py-0.5 text-[10px] font-bold text-[#0E1324]"
+                                className="rounded-md bg-[#F3F8FF] px-2 py-0.5 text-[10px] font-bold text-[#0E1324]"
                               >
                                 {examNameById[eid] || 'Exam'}
                               </span>
@@ -766,7 +766,7 @@ export default function AdminQuestionsBankClient({
                       <td className="px-4 py-3 align-top">
                         <div className="flex flex-col gap-1">
                           <span
-                            className={`inline-block w-fit rounded-full px-2.5 py-0.5 text-[10px] font-bold uppercase ${
+                            className={`inline-block w-fit rounded-md px-2.5 py-0.5 text-[10px] font-bold uppercase ${
                               STATUS_BADGE[q.status] || STATUS_BADGE.draft
                             }`}
                           >
@@ -811,7 +811,7 @@ export default function AdminQuestionsBankClient({
             type="button"
             disabled={page <= 1}
             onClick={() => setPage((p) => Math.max(1, p - 1))}
-            className="inline-flex items-center gap-1 rounded-xl border border-[#E2E8F0] px-3 py-1.5 font-bold text-[#0E1324] disabled:opacity-40"
+            className="inline-flex items-center gap-1 rounded-md border border-[#E2E8F0] px-3 py-1.5 font-bold text-[#0E1324] disabled:opacity-40"
           >
             <ChevronLeft className="h-3.5 w-3.5" /> Previous
           </button>
@@ -822,7 +822,7 @@ export default function AdminQuestionsBankClient({
             type="button"
             disabled={page >= totalPages}
             onClick={() => setPage((p) => Math.min(totalPages, p + 1))}
-            className="inline-flex items-center gap-1 rounded-xl border border-[#E2E8F0] px-3 py-1.5 font-bold text-[#0E1324] disabled:opacity-40"
+            className="inline-flex items-center gap-1 rounded-md border border-[#E2E8F0] px-3 py-1.5 font-bold text-[#0E1324] disabled:opacity-40"
           >
             Next <ChevronRight className="h-3.5 w-3.5" />
           </button>

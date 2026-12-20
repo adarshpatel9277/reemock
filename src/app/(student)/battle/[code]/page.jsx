@@ -84,8 +84,8 @@ export default async function BattleRoomPage({ params }) {
 
   if (state.notFound) {
     return (
-      <div className="mx-auto max-w-lg rounded-2xl border border-[#E2E8F0] bg-[#FFFFFF] p-8 text-center shadow-xs">
-        <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl bg-orange-50 text-[#FF6B00]">
+      <div className="mx-auto max-w-lg rounded-lg border border-[#E2E8F0] bg-[#FFFFFF] p-8 text-center shadow-xs">
+        <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-lg bg-orange-50 text-[#FF6B00]">
           <ShieldAlert className="h-6 w-6" />
         </div>
         <h1 className="mt-4 text-xl font-extrabold text-[#0E1324]">
@@ -97,7 +97,7 @@ export default async function BattleRoomPage({ params }) {
         </p>
         <Link
           href="/battle"
-          className="mt-6 inline-flex items-center gap-1.5 rounded-xl bg-[#FF6B00] px-5 py-2.5 text-xs font-bold text-white hover:bg-[#EA580C]"
+          className="mt-6 inline-flex items-center gap-1.5 rounded-md bg-[#FF6B00] px-5 py-2.5 text-xs font-bold text-white hover:bg-[#EA580C]"
         >
           <ArrowLeft className="h-3.5 w-3.5" />
           <span>Back to Battle Lobby</span>
@@ -108,7 +108,7 @@ export default async function BattleRoomPage({ params }) {
 
   if (state.roomFull) {
     return (
-      <div className="mx-auto max-w-lg rounded-2xl border border-[#E2E8F0] bg-[#FFFFFF] p-8 text-center shadow-xs">
+      <div className="mx-auto max-w-lg rounded-lg border border-[#E2E8F0] bg-[#FFFFFF] p-8 text-center shadow-xs">
         <h1 className="text-xl font-extrabold text-[#0E1324]">
           Battle Room Is Full
         </h1>
@@ -118,7 +118,7 @@ export default async function BattleRoomPage({ params }) {
         </p>
         <Link
           href="/battle"
-          className="mt-6 inline-flex items-center gap-1.5 rounded-xl bg-[#0E1324] px-5 py-2.5 text-xs font-bold text-white hover:bg-slate-800"
+          className="mt-6 inline-flex items-center gap-1.5 rounded-md bg-[#0E1324] px-5 py-2.5 text-xs font-bold text-white hover:bg-slate-800"
         >
           <ArrowLeft className="h-3.5 w-3.5" />
           <span>Create Your Own Room</span>

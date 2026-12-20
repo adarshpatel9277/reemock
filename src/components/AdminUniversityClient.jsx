@@ -202,7 +202,7 @@ export default function AdminUniversityClient({
   return (
     <div className="space-y-6">
       <div>
-        <span className="inline-flex items-center gap-1.5 rounded-full bg-[#FFF7ED] px-3 py-1 text-xs font-bold text-[#FF6B00]">
+        <span className="inline-flex items-center gap-1.5 rounded-md bg-[#FFF7ED] px-3 py-1 text-xs font-bold text-[#FF6B00]">
           <GraduationCap className="h-3.5 w-3.5" />
           NEP-2020 University Studio
         </span>
@@ -215,24 +215,24 @@ export default function AdminUniversityClient({
       </div>
 
       {statusMsg && (
-        <div className="flex items-center gap-2 rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm font-medium text-emerald-800">
+        <div className="flex items-center gap-2 rounded-md border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm font-medium text-emerald-800">
           <CheckCircle2 className="h-4 w-4 shrink-0 text-emerald-600" />
           <span>{statusMsg}</span>
         </div>
       )}
       {errorMsg && (
-        <div className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm font-medium text-rose-700">
+        <div className="rounded-md border border-rose-200 bg-rose-50 px-4 py-3 text-sm font-medium text-rose-700">
           {errorMsg}
         </div>
       )}
 
       {/* 3-Step Course -> Semester -> Subject Drill-Down Selector */}
-      <div className="grid gap-4 rounded-2xl border border-[#E2E8F0] bg-white p-5 shadow-xs sm:grid-cols-3">
+      <div className="grid gap-4 rounded-lg border border-[#E2E8F0] bg-white p-5 shadow-xs sm:grid-cols-3">
         <AdminField label="1. Select Course" required>
           <select
             value={selectedCourse?.id || ''}
             onChange={(e) => handleCourseChange(e.target.value)}
-            className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm font-bold text-[#0E1324]"
+            className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm font-bold text-[#0E1324]"
           >
             {initialCourses.map((c) => (
               <option key={c.id} value={c.id}>
@@ -246,7 +246,7 @@ export default function AdminUniversityClient({
           <select
             value={selectedSemester?.id || ''}
             onChange={(e) => handleSemesterChange(e.target.value)}
-            className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm font-bold text-[#0E1324]"
+            className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm font-bold text-[#0E1324]"
           >
             {(selectedCourse?.semesters || []).map((s) => (
               <option key={s.id} value={s.id}>
@@ -263,7 +263,7 @@ export default function AdminUniversityClient({
               setSelectedSubjId(e.target.value);
               resetTheoryForm();
             }}
-            className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm font-bold text-[#0E1324]"
+            className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm font-bold text-[#0E1324]"
           >
             {(selectedSemester?.subjects || []).map((subj) => (
               <option key={subj.id} value={subj.id}>
@@ -295,11 +295,11 @@ export default function AdminUniversityClient({
             {/* Odd Theory Question Form */}
             <form
               onSubmit={handleSaveTheory}
-              className="space-y-4 rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-xs"
+              className="space-y-4 rounded-lg border border-[#E2E8F0] bg-white p-6 shadow-xs"
             >
               <div className="flex items-center justify-between border-b border-[#E2E8F0] pb-3">
                 <div>
-                  <span className="inline-flex items-center gap-1 rounded-full bg-[#FFF7ED] px-2.5 py-0.5 text-[11px] font-bold text-[#FF6B00]">
+                  <span className="inline-flex items-center gap-1 rounded-md bg-[#FFF7ED] px-2.5 py-0.5 text-[11px] font-bold text-[#FF6B00]">
                     <Layers className="h-3 w-3" /> Odd Semester Theory Mode
                   </span>
                   <h2 className="mt-1.5 text-base font-extrabold text-[#0E1324]">
@@ -327,7 +327,7 @@ export default function AdminUniversityClient({
                     value={unitName}
                     onChange={(e) => setUnitName(e.target.value)}
                     placeholder="e.g. Unit 1"
-                    className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2 text-sm font-semibold text-[#0E1324]"
+                    className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2 text-sm font-semibold text-[#0E1324]"
                   />
                 </AdminField>
 
@@ -335,7 +335,7 @@ export default function AdminUniversityClient({
                   <select
                     value={qType}
                     onChange={(e) => setQType(e.target.value)}
-                    className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2 text-sm font-bold text-[#0E1324]"
+                    className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2 text-sm font-bold text-[#0E1324]"
                   >
                     <option value="long">Long Answer</option>
                     <option value="short">Short Answer</option>
@@ -343,7 +343,7 @@ export default function AdminUniversityClient({
                 </AdminField>
 
                 <AdminField label="Priority Flag">
-                  <label className="flex h-[38px] cursor-pointer items-center gap-2 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 text-xs font-bold text-[#0E1324]">
+                  <label className="flex h-[38px] cursor-pointer items-center gap-2 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 text-xs font-bold text-[#0E1324]">
                     <input
                       type="checkbox"
                       checked={isExpected}
@@ -362,7 +362,7 @@ export default function AdminUniversityClient({
                   value={theoryQEn}
                   onChange={(e) => setTheoryQEn(e.target.value)}
                   placeholder="Enter expected university exam question..."
-                  className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-sm text-[#0E1324]"
+                  className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-sm text-[#0E1324]"
                 />
               </AdminField>
 
@@ -372,14 +372,14 @@ export default function AdminUniversityClient({
                   value={theoryAnsEn}
                   onChange={(e) => setTheoryAnsEn(e.target.value)}
                   placeholder="Enter structured model answer or bulleted outline..."
-                  className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-sm text-[#0E1324]"
+                  className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-sm text-[#0E1324]"
                 />
               </AdminField>
 
               <button
                 type="submit"
                 disabled={savingTheory}
-                className="inline-flex items-center gap-1.5 rounded-xl bg-[#FF6B00] px-5 py-2.5 text-xs font-bold text-white hover:bg-[#EA580C] disabled:opacity-50"
+                className="inline-flex items-center gap-1.5 rounded-md bg-[#FF6B00] px-5 py-2.5 text-xs font-bold text-white hover:bg-[#EA580C] disabled:opacity-50"
               >
                 <Plus className="h-4 w-4" />
                 <span>
@@ -393,7 +393,7 @@ export default function AdminUniversityClient({
             </form>
 
             {/* Theory Questions List */}
-            <div className="overflow-hidden rounded-2xl border border-[#E2E8F0] bg-white shadow-xs">
+            <div className="overflow-hidden rounded-lg border border-[#E2E8F0] bg-white shadow-xs">
               <div className="border-b border-[#E2E8F0] bg-[#F8FAFC] px-5 py-3">
                 <h3 className="text-xs font-extrabold uppercase tracking-wider text-[#0E1324]">
                   {selectedSubject.name} Expected Theory Questions (

@@ -97,7 +97,7 @@ export default function AdminAnalyticsClient({
         <button
           type="button"
           onClick={handleExportCsv}
-          className="inline-flex items-center gap-2 rounded-xl bg-[#0E1324] px-4 py-2.5 text-xs font-bold text-white shadow-xs transition hover:bg-[#1e293b]"
+          className="inline-flex items-center gap-2 rounded-md bg-[#0E1324] px-4 py-2.5 text-xs font-bold text-white shadow-xs transition hover:bg-[#1e293b]"
         >
           <Download className="h-4 w-4 text-[#FF6B00]" />
           <span>Export Current View CSV</span>
@@ -105,7 +105,7 @@ export default function AdminAnalyticsClient({
       </div>
 
       {/* Tabs */}
-      <div className="flex flex-wrap gap-2 rounded-2xl border border-[#E2E8F0] bg-white p-2 shadow-xs">
+      <div className="flex flex-wrap gap-2 rounded-lg border border-[#E2E8F0] bg-white p-2 shadow-xs">
         {[
           { key: 'exams', label: `Most Attempted Exams (${topExams.length})`, icon: Layers },
           { key: 'tests', label: `Most Attempted Tests (${topTests.length})`, icon: TrendingUp },
@@ -119,7 +119,7 @@ export default function AdminAnalyticsClient({
               key={item.key}
               type="button"
               onClick={() => setTab(item.key)}
-              className={`inline-flex items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs font-bold transition ${
+              className={`inline-flex items-center gap-1.5 rounded-md px-3.5 py-2 text-xs font-bold transition ${
                 active
                   ? 'bg-[#FF6B00] text-white'
                   : 'text-slate-600 hover:bg-[#F8FAFC] hover:text-[#0E1324]'
@@ -133,7 +133,7 @@ export default function AdminAnalyticsClient({
       </div>
 
       {/* Content Tables */}
-      <div className="overflow-hidden rounded-2xl border border-[#E2E8F0] bg-white shadow-xs">
+      <div className="overflow-hidden rounded-lg border border-[#E2E8F0] bg-white shadow-xs">
         {tab === 'exams' && (
           <div className="overflow-x-auto">
             <table className="w-full min-w-[600px] text-left text-sm">
@@ -159,7 +159,7 @@ export default function AdminAnalyticsClient({
                       <td className="px-6 py-3.5 font-semibold text-slate-700">{e.attempts}</td>
                       <td className="px-6 py-3.5 text-slate-600">{e.submitted}</td>
                       <td className="px-6 py-3.5">
-                        <span className="rounded-full bg-emerald-50 px-2.5 py-0.5 text-xs font-bold text-emerald-700">
+                        <span className="rounded-md bg-emerald-50 px-2.5 py-0.5 text-xs font-bold text-emerald-700">
                           {e.avgAccuracy}%
                         </span>
                       </td>
@@ -198,7 +198,7 @@ export default function AdminAnalyticsClient({
                       <td className="px-6 py-3.5 font-semibold text-slate-700">{t.attempts}</td>
                       <td className="px-6 py-3.5 font-semibold text-[#0E1324]">{t.avgScore}</td>
                       <td className="px-6 py-3.5">
-                        <span className="rounded-full bg-blue-50 px-2.5 py-0.5 text-xs font-bold text-blue-700">
+                        <span className="rounded-md bg-blue-50 px-2.5 py-0.5 text-xs font-bold text-blue-700">
                           {t.avgAccuracy}%
                         </span>
                       </td>
@@ -258,7 +258,7 @@ export default function AdminAnalyticsClient({
                         </span>
                       </td>
                       <td className="px-6 py-3.5">
-                        <span className="rounded-full bg-slate-100 px-2.5 py-0.5 text-xs font-bold text-slate-700">
+                        <span className="rounded-md bg-slate-100 px-2.5 py-0.5 text-xs font-bold text-slate-700">
                           {q.skipPct}%
                         </span>
                       </td>

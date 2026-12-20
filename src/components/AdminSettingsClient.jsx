@@ -218,7 +218,7 @@ export default function AdminSettingsClient({ initialSettings }) {
         <button
           type="submit"
           disabled={saving}
-          className="inline-flex items-center gap-2 rounded-xl bg-[#FF6B00] px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-[#EA580C] disabled:opacity-50"
+          className="inline-flex items-center gap-2 rounded-md bg-[#FF6B00] px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-[#EA580C] disabled:opacity-50"
         >
           <Save className="h-4 w-4" />
           <span>{saving ? 'Publishing...' : 'Save & Publish Live'}</span>
@@ -226,7 +226,7 @@ export default function AdminSettingsClient({ initialSettings }) {
       </div>
 
       {statusMsg && (
-        <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm font-medium text-emerald-800">
+        <div className="flex flex-wrap items-center justify-between gap-2 rounded-md border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm font-medium text-emerald-800">
           <div className="flex items-center gap-2">
             <CheckCircle2 className="h-4 w-4 shrink-0 text-emerald-600" />
             <span>{statusMsg}</span>
@@ -244,14 +244,14 @@ export default function AdminSettingsClient({ initialSettings }) {
         </div>
       )}
       {errorMsg && (
-        <div className="flex items-center gap-2 rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm font-medium text-rose-700">
+        <div className="flex items-center gap-2 rounded-md border border-rose-200 bg-rose-50 px-4 py-3 text-sm font-medium text-rose-700">
           <AlertTriangle className="h-4 w-4 shrink-0" />
           <span>{errorMsg}</span>
         </div>
       )}
 
       {/* 1. Branding & Logo */}
-      <section className="space-y-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+      <section className="space-y-4 rounded-lg border border-slate-200 bg-white p-6 shadow-sm">
         <h2 className="flex items-center gap-2 text-base font-bold text-[#0E1324]">
           <Sparkles className="h-4 w-4 text-[#FF6B00]" />
           <span>Branding &amp; Logo</span>
@@ -267,7 +267,7 @@ export default function AdminSettingsClient({ initialSettings }) {
               required
               value={form.site_name}
               onChange={(e) => updateField('site_name', e.target.value)}
-              className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              className="w-full rounded-md border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
             />
           </div>
 
@@ -279,7 +279,7 @@ export default function AdminSettingsClient({ initialSettings }) {
               type="text"
               value={form.tagline}
               onChange={(e) => updateField('tagline', e.target.value)}
-              className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              className="w-full rounded-md border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
             />
           </div>
 
@@ -291,7 +291,7 @@ export default function AdminSettingsClient({ initialSettings }) {
               type="email"
               value={form.support_email}
               onChange={(e) => updateField('support_email', e.target.value)}
-              className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              className="w-full rounded-md border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
             />
           </div>
 
@@ -303,13 +303,13 @@ export default function AdminSettingsClient({ initialSettings }) {
               type="text"
               value={form.footer_text}
               onChange={(e) => updateField('footer_text', e.target.value)}
-              className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              className="w-full rounded-md border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
             />
           </div>
         </div>
 
-        <div className="flex flex-wrap items-center gap-4 rounded-xl border border-slate-200 bg-[#F8FAFC] p-4">
-          <div className="flex h-14 w-14 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-slate-200 bg-white p-1.5">
+        <div className="flex flex-wrap items-center gap-4 rounded-md border border-slate-200 bg-[#F8FAFC] p-4">
+          <div className="flex h-14 w-14 shrink-0 items-center justify-center overflow-hidden rounded-md border border-slate-200 bg-white p-1.5">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={form.logo_url || '/logo.png'}
@@ -327,11 +327,11 @@ export default function AdminSettingsClient({ initialSettings }) {
               value={form.logo_url}
               onChange={(e) => updateField('logo_url', e.target.value)}
               placeholder="/logo.png"
-              className="w-full rounded-xl border border-slate-200 bg-white px-3 py-1.5 text-xs text-[#0E1324] focus:border-[#FF6B00] focus:outline-none"
+              className="w-full rounded-md border border-slate-200 bg-white px-3 py-1.5 text-xs text-[#0E1324] focus:border-[#FF6B00] focus:outline-none"
             />
           </div>
           <div className="flex flex-wrap items-center gap-2">
-            <label className="inline-flex cursor-pointer items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-xs font-semibold text-[#0E1324] transition hover:border-[#FF6B00] hover:text-[#FF6B00]">
+            <label className="inline-flex cursor-pointer items-center gap-1.5 rounded-md border border-slate-200 bg-white px-3.5 py-2 text-xs font-semibold text-[#0E1324] transition hover:border-[#FF6B00] hover:text-[#FF6B00]">
               <ImagePlus className="h-4 w-4" />
               <span>{uploadingLogo ? 'Uploading...' : 'Upload Logo'}</span>
               <input
@@ -345,7 +345,7 @@ export default function AdminSettingsClient({ initialSettings }) {
             <button
               type="button"
               onClick={() => updateField('logo_url', '/logo.png')}
-              className="rounded-xl border border-slate-200 bg-white px-3 py-2 text-xs font-medium text-slate-600 hover:bg-slate-50"
+              className="rounded-md border border-slate-200 bg-white px-3 py-2 text-xs font-medium text-slate-600 hover:bg-slate-50"
             >
               Reset Default
             </button>
@@ -354,7 +354,7 @@ export default function AdminSettingsClient({ initialSettings }) {
       </section>
 
       {/* 2. Homepage Hero & Announcement Bar */}
-      <section className="space-y-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+      <section className="space-y-4 rounded-lg border border-slate-200 bg-white p-6 shadow-sm">
         <h2 className="flex items-center gap-2 text-base font-bold text-[#0E1324]">
           <Megaphone className="h-4 w-4 text-[#FF6B00]" />
           <span>Homepage Hero &amp; Announcement Bar</span>
@@ -369,7 +369,7 @@ export default function AdminSettingsClient({ initialSettings }) {
               type="text"
               value={form.hero_badge}
               onChange={(e) => updateField('hero_badge', e.target.value)}
-              className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              className="w-full rounded-md border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
             />
           </div>
 
@@ -381,7 +381,7 @@ export default function AdminSettingsClient({ initialSettings }) {
               type="text"
               value={form.hero_title}
               onChange={(e) => updateField('hero_title', e.target.value)}
-              className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              className="w-full rounded-md border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
             />
           </div>
 
@@ -393,7 +393,7 @@ export default function AdminSettingsClient({ initialSettings }) {
               rows={2}
               value={form.hero_subtitle}
               onChange={(e) => updateField('hero_subtitle', e.target.value)}
-              className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              className="w-full rounded-md border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
             />
           </div>
 
@@ -405,7 +405,7 @@ export default function AdminSettingsClient({ initialSettings }) {
               type="text"
               value={form.hero_cta_text}
               onChange={(e) => updateField('hero_cta_text', e.target.value)}
-              className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              className="w-full rounded-md border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
             />
           </div>
 
@@ -417,12 +417,12 @@ export default function AdminSettingsClient({ initialSettings }) {
               type="text"
               value={form.hero_cta_link}
               onChange={(e) => updateField('hero_cta_link', e.target.value)}
-              className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              className="w-full rounded-md border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
             />
           </div>
         </div>
 
-        <div className="space-y-3 rounded-xl border border-blue-100 bg-[#F3F8FF] p-4">
+        <div className="space-y-3 rounded-md border border-blue-100 bg-[#F3F8FF] p-4">
           <label className="flex items-center justify-between gap-3">
             <div>
               <p className="text-sm font-bold text-[#0E1324]">
@@ -449,21 +449,21 @@ export default function AdminSettingsClient({ initialSettings }) {
               value={form.announcement_text}
               onChange={(e) => updateField('announcement_text', e.target.value)}
               placeholder="Announcement text (e.g. SSC CGL 2025 All-India Live Test this Sunday!)"
-              className="rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:outline-none"
+              className="rounded-md border border-slate-200 bg-white px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:outline-none"
             />
             <input
               type="text"
               value={form.announcement_link}
               onChange={(e) => updateField('announcement_link', e.target.value)}
               placeholder="Target URL (e.g. /live)"
-              className="rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:outline-none"
+              className="rounded-md border border-slate-200 bg-white px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:outline-none"
             />
           </div>
         </div>
       </section>
 
       {/* 3. Theme Colors */}
-      <section className="space-y-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+      <section className="space-y-4 rounded-lg border border-slate-200 bg-white p-6 shadow-sm">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <h2 className="flex items-center gap-2 text-base font-bold text-[#0E1324]">
             <Palette className="h-4 w-4 text-[#FF6B00]" />
@@ -472,7 +472,7 @@ export default function AdminSettingsClient({ initialSettings }) {
           <button
             type="button"
             onClick={handleResetColors}
-            className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-1.5 text-xs font-semibold text-[#0E1324] hover:border-[#FF6B00]"
+            className="inline-flex items-center gap-1.5 rounded-md border border-slate-200 bg-[#F8FAFC] px-3 py-1.5 text-xs font-semibold text-[#0E1324] hover:border-[#FF6B00]"
           >
             <RotateCcw className="h-3.5 w-3.5" />
             <span>Reset to ReeMock Default</span>
@@ -496,7 +496,7 @@ export default function AdminSettingsClient({ initialSettings }) {
           ].map((item) => (
             <div
               key={item.key}
-              className="rounded-xl border border-slate-200 bg-[#F8FAFC] p-3.5"
+              className="rounded-md border border-slate-200 bg-[#F8FAFC] p-3.5"
             >
               <label className="mb-2 block text-xs font-semibold text-slate-600">
                 {item.label}
@@ -512,7 +512,7 @@ export default function AdminSettingsClient({ initialSettings }) {
                   type="text"
                   value={form[item.key]}
                   onChange={(e) => updateField(item.key, e.target.value)}
-                  className="min-w-0 flex-1 rounded-xl border border-slate-200 bg-white px-3 py-1.5 font-mono text-xs text-[#0E1324] uppercase focus:border-[#FF6B00] focus:outline-none"
+                  className="min-w-0 flex-1 rounded-md border border-slate-200 bg-white px-3 py-1.5 font-mono text-xs text-[#0E1324] uppercase focus:border-[#FF6B00] focus:outline-none"
                 />
               </div>
             </div>
@@ -521,7 +521,7 @@ export default function AdminSettingsClient({ initialSettings }) {
       </section>
 
       {/* 4. Feature ON/OFF Switches */}
-      <section className="space-y-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+      <section className="space-y-4 rounded-lg border border-slate-200 bg-white p-6 shadow-sm">
         <h2 className="flex items-center gap-2 text-base font-bold text-[#0E1324]">
           <Sliders className="h-4 w-4 text-[#FF6B00]" />
           <span>Feature ON / OFF Switches</span>
@@ -533,7 +533,7 @@ export default function AdminSettingsClient({ initialSettings }) {
             return (
               <label
                 key={item.key}
-                className={`flex cursor-pointer items-start justify-between gap-3 rounded-xl border p-3.5 transition ${
+                className={`flex cursor-pointer items-start justify-between gap-3 rounded-md border p-3.5 transition ${
                   item.danger && enabled
                     ? 'border-rose-300 bg-rose-50'
                     : enabled
@@ -564,14 +564,14 @@ export default function AdminSettingsClient({ initialSettings }) {
       </section>
 
       {/* 5. CBT Exam Room Controls */}
-      <section className="space-y-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+      <section className="space-y-4 rounded-lg border border-slate-200 bg-white p-6 shadow-sm">
         <h2 className="flex items-center gap-2 text-base font-bold text-[#0E1324]">
           <Shield className="h-4 w-4 text-[#FF6B00]" />
           <span>CBT Exam Room Rules</span>
         </h2>
 
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          <label className="flex items-center justify-between gap-3 rounded-xl border border-slate-200 bg-[#F8FAFC] p-3.5">
+          <label className="flex items-center justify-between gap-3 rounded-md border border-slate-200 bg-[#F8FAFC] p-3.5">
             <span className="text-xs font-bold text-[#0E1324]">
               Enforce Fullscreen
             </span>
@@ -585,7 +585,7 @@ export default function AdminSettingsClient({ initialSettings }) {
             />
           </label>
 
-          <label className="flex items-center justify-between gap-3 rounded-xl border border-slate-200 bg-[#F8FAFC] p-3.5">
+          <label className="flex items-center justify-between gap-3 rounded-md border border-slate-200 bg-[#F8FAFC] p-3.5">
             <span className="text-xs font-bold text-[#0E1324]">
               On-Screen Calculator
             </span>
@@ -599,7 +599,7 @@ export default function AdminSettingsClient({ initialSettings }) {
             />
           </label>
 
-          <div className="rounded-xl border border-slate-200 bg-[#F8FAFC] p-3">
+          <div className="rounded-md border border-slate-200 bg-[#F8FAFC] p-3">
             <label className="mb-1 block text-xs font-bold uppercase tracking-wide text-[#0E1324]">
               Max Tab Warnings
             </label>
@@ -626,7 +626,7 @@ export default function AdminSettingsClient({ initialSettings }) {
             </p>
           </div>
 
-          <div className="rounded-xl border border-slate-200 bg-[#F8FAFC] p-3">
+          <div className="rounded-md border border-slate-200 bg-[#F8FAFC] p-3">
             <label className="mb-1 block text-xs font-bold uppercase tracking-wide text-[#0E1324]">
               Auto-Save Interval
             </label>
@@ -656,7 +656,7 @@ export default function AdminSettingsClient({ initialSettings }) {
       </section>
 
       {/* 6. Social Links */}
-      <section className="space-y-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+      <section className="space-y-4 rounded-lg border border-slate-200 bg-white p-6 shadow-sm">
         <h2 className="flex items-center gap-2 text-base font-bold text-[#0E1324]">
           <Share2 className="h-4 w-4 text-[#FF6B00]" />
           <span>Social &amp; Community Links</span>
@@ -678,7 +678,7 @@ export default function AdminSettingsClient({ initialSettings }) {
                 value={form.social_links?.[soc.key] || ''}
                 onChange={(e) => updateSocialLink(soc.key, e.target.value)}
                 placeholder={soc.placeholder}
-                className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+                className="w-full rounded-md border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
               />
             </div>
           ))}
@@ -689,7 +689,7 @@ export default function AdminSettingsClient({ initialSettings }) {
         <button
           type="submit"
           disabled={saving}
-          className="inline-flex items-center gap-2 rounded-xl bg-[#FF6B00] px-6 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-[#EA580C] disabled:opacity-50"
+          className="inline-flex items-center gap-2 rounded-md bg-[#FF6B00] px-6 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-[#EA580C] disabled:opacity-50"
         >
           <Save className="h-4 w-4" />
           <span>{saving ? 'Publishing...' : 'Save & Publish Live'}</span>

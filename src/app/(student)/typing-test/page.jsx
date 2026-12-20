@@ -18,9 +18,9 @@ export default async function TypingTestPage() {
       {!user && <GuestModeBanner nextPath="/typing-test" />}
 
       {/* Mobile Friendly Notice (< md only; desktop unaffected) */}
-      <div className="mb-4 rounded-2xl border border-[#E2E8F0] bg-[#F8FAFC] p-5 md:hidden">
+      <div className="mb-4 rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] p-5 md:hidden">
         <div className="flex items-start gap-3">
-          <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-[#E2E8F0] bg-white text-[#FF6B00]">
+          <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-md border border-[#E2E8F0] bg-white text-[#FF6B00]">
             <Keyboard className="h-5 w-5" />
           </div>
           <div className="min-w-0">
@@ -33,7 +33,7 @@ export default async function TypingTestPage() {
             </p>
             <Link
               href="/speed-maths"
-              className="mt-3 inline-flex items-center rounded-xl bg-[#FF6B00] px-4 py-2 text-xs font-bold text-white transition hover:bg-[#E65C00]"
+              className="mt-3 inline-flex items-center rounded-md bg-[#FF6B00] px-4 py-2 text-xs font-bold text-white transition hover:bg-[#E65C00]"
             >
               Try Speed Maths (Mobile Ready) →
             </Link>

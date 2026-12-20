@@ -69,9 +69,9 @@ export default function LiveTestsClient({ liveTests }) {
 
   return (
     <div className="space-y-8">
-      <div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
+      <div className="flex flex-wrap items-center justify-between gap-4 rounded-lg border border-slate-200 bg-white p-6 shadow-xs">
         <div>
-          <span className="inline-flex items-center gap-2 rounded-full bg-emerald-50 px-3 py-1 text-xs font-semibold text-emerald-700">
+          <span className="inline-flex items-center gap-2 rounded-md bg-emerald-50 px-3 py-1 text-xs font-semibold text-emerald-700">
             <Radio className="h-3.5 w-3.5 animate-pulse" />
             All-India Live Tests
           </span>
@@ -86,7 +86,7 @@ export default function LiveTestsClient({ liveTests }) {
 
         <Link
           href="/leaderboard"
-          className="inline-flex items-center gap-2 rounded-xl border border-orange-200 bg-orange-50 px-4 py-2.5 text-sm font-semibold text-[#FF6B00] transition hover:bg-orange-100"
+          className="inline-flex items-center gap-2 rounded-md border border-orange-200 bg-orange-50 px-4 py-2.5 text-sm font-semibold text-[#FF6B00] transition hover:bg-orange-100"
         >
           <Trophy className="h-4 w-4" />
           <span>View Global Leaderboard</span>
@@ -105,7 +105,7 @@ export default function LiveTestsClient({ liveTests }) {
             key={item.key}
             type="button"
             onClick={() => setTab(item.key)}
-            className={`rounded-xl px-4 py-2 text-xs font-semibold transition sm:text-sm ${
+            className={`rounded-md px-4 py-2 text-xs font-semibold transition sm:text-sm ${
               tab === item.key
                 ? 'bg-[#0E1324] text-white'
                 : 'border border-slate-200 bg-white text-slate-600 hover:text-[#0E1324]'
@@ -117,7 +117,7 @@ export default function LiveTestsClient({ liveTests }) {
       </div>
 
       {liveTests.length === 0 ? (
-        <div className="rounded-2xl border border-dashed border-slate-300 bg-white p-10 text-center">
+        <div className="rounded-lg border border-dashed border-slate-300 bg-white p-10 text-center">
           <EmptyStateGraphic />
           <p className="mt-3 text-sm font-semibold text-[#0E1324]">
             No All-India Live Tests scheduled right now.
@@ -140,11 +140,11 @@ export default function LiveTestsClient({ liveTests }) {
                   {liveNow.map((t) => (
                     <div
                       key={t.id}
-                      className="flex h-full flex-col justify-between rounded-2xl border border-emerald-300 bg-white p-5 shadow-xs"
+                      className="flex h-full flex-col justify-between rounded-lg border border-emerald-300 bg-white p-5 shadow-xs"
                     >
                       <div>
                         <div className="flex items-center justify-between">
-                          <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 px-2.5 py-0.5 text-xs font-bold text-emerald-700">
+                          <span className="inline-flex items-center gap-1.5 rounded-md bg-emerald-50 px-2.5 py-0.5 text-xs font-bold text-emerald-700">
                             <span className="h-2 w-2 animate-pulse rounded-full bg-emerald-500" />
                             LIVE NOW
                           </span>
@@ -179,7 +179,7 @@ export default function LiveTestsClient({ liveTests }) {
 
                       <Link
                         href={`/test/${t.id}`}
-                        className="mt-5 inline-flex items-center justify-center gap-2 rounded-xl bg-emerald-600 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-emerald-700"
+                        className="mt-5 inline-flex items-center justify-center gap-2 rounded-md bg-emerald-600 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-emerald-700"
                       >
                         <Play className="h-4 w-4" />
                         <span>Attempt Live Test</span>
@@ -188,7 +188,7 @@ export default function LiveTestsClient({ liveTests }) {
                   ))}
                 </div>
               ) : (
-                <p className="rounded-xl border border-dashed border-slate-300 bg-white p-5 text-xs text-slate-500">
+                <p className="rounded-md border border-dashed border-slate-300 bg-white p-5 text-xs text-slate-500">
                   No tests are currently live at this exact moment.
                 </p>
               )}
@@ -207,7 +207,7 @@ export default function LiveTestsClient({ liveTests }) {
                   {upcoming.map((t) => (
                     <div
                       key={t.id}
-                      className="flex h-full flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-xs"
+                      className="flex h-full flex-col justify-between rounded-lg border border-slate-200 bg-white p-5 shadow-xs"
                     >
                       <div>
                         <span className="rounded-md bg-blue-50 px-2.5 py-0.5 text-xs font-semibold text-blue-700">
@@ -225,7 +225,7 @@ export default function LiveTestsClient({ liveTests }) {
                           <span>{t.questionCount} Qs</span>
                           <span>{t.duration_minutes} min</span>
                         </div>
-                        <div className="mt-4 rounded-xl border border-orange-200 bg-orange-50/70 p-3">
+                        <div className="mt-4 rounded-md border border-orange-200 bg-orange-50/70 p-3">
                           <p className="text-[11px] font-semibold uppercase tracking-wider text-[#FF6B00]">
                             Starts In
                           </p>
@@ -237,7 +237,7 @@ export default function LiveTestsClient({ liveTests }) {
 
                       <Link
                         href={`/test/${t.id}`}
-                        className="mt-4 inline-flex items-center justify-center gap-2 rounded-xl border border-slate-200 bg-[#F8FAFC] px-4 py-2 text-xs font-semibold text-[#0E1324] hover:border-slate-300"
+                        className="mt-4 inline-flex items-center justify-center gap-2 rounded-md border border-slate-200 bg-[#F8FAFC] px-4 py-2 text-xs font-semibold text-[#0E1324] hover:border-slate-300"
                       >
                         <Clock className="h-3.5 w-3.5" />
                         <span>View Waiting Room</span>
@@ -246,7 +246,7 @@ export default function LiveTestsClient({ liveTests }) {
                   ))}
                 </div>
               ) : (
-                <p className="rounded-xl border border-dashed border-slate-300 bg-white p-5 text-xs text-slate-500">
+                <p className="rounded-md border border-dashed border-slate-300 bg-white p-5 text-xs text-slate-500">
                   No upcoming live tests scheduled right now.
                 </p>
               )}
@@ -265,7 +265,7 @@ export default function LiveTestsClient({ liveTests }) {
                   {completed.map((t) => (
                     <div
                       key={t.id}
-                      className="flex h-full flex-col justify-between rounded-2xl border border-slate-200 bg-white p-5 shadow-xs"
+                      className="flex h-full flex-col justify-between rounded-lg border border-slate-200 bg-white p-5 shadow-xs"
                     >
                       <div>
                         <span className="rounded-md bg-slate-100 px-2.5 py-0.5 text-xs font-semibold text-slate-600">
@@ -288,14 +288,14 @@ export default function LiveTestsClient({ liveTests }) {
                       <div className="mt-5 flex flex-col gap-2">
                         <Link
                           href="/leaderboard"
-                          className="inline-flex items-center justify-center gap-1.5 rounded-xl border border-orange-200 bg-orange-50 px-4 py-2 text-xs font-semibold text-[#FF6B00] hover:bg-orange-100"
+                          className="inline-flex items-center justify-center gap-1.5 rounded-md border border-orange-200 bg-orange-50 px-4 py-2 text-xs font-semibold text-[#FF6B00] hover:bg-orange-100"
                         >
                           <Trophy className="h-3.5 w-3.5" />
                           <span>View Real AIR Leaderboard</span>
                         </Link>
                         <Link
                           href={`/test/${t.id}`}
-                          className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-[#0E1324] px-4 py-2 text-xs font-semibold text-white hover:bg-slate-800"
+                          className="inline-flex items-center justify-center gap-1.5 rounded-md bg-[#0E1324] px-4 py-2 text-xs font-semibold text-white hover:bg-slate-800"
                         >
                           <span>Practice Now</span>
                           <ArrowRight className="h-3.5 w-3.5" />
@@ -305,7 +305,7 @@ export default function LiveTestsClient({ liveTests }) {
                   ))}
                 </div>
               ) : (
-                <p className="rounded-xl border border-dashed border-slate-300 bg-white p-5 text-xs text-slate-500">
+                <p className="rounded-md border border-dashed border-slate-300 bg-white p-5 text-xs text-slate-500">
                   No completed live tests yet.
                 </p>
               )}

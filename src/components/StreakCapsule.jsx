@@ -115,7 +115,7 @@ export default function StreakCapsule({
       title="Streak broken — complete a mock test or practice today to repair your streak"
       className="group inline-flex cursor-pointer items-center whitespace-nowrap transition hover:opacity-95"
     >
-      <span className="inline-flex items-center rounded-l-full border border-r-0 border-slate-300 bg-[#F8FAFC] py-1.5 pl-2.5 pr-1.5 text-slate-400 transition group-hover:border-amber-300 group-hover:text-amber-600">
+      <span className="inline-flex items-center rounded-l-md border border-r-0 border-slate-300 bg-[#F8FAFC] py-1.5 pl-2.5 pr-1.5 text-slate-400 transition group-hover:border-amber-300 group-hover:text-amber-600">
         <Flame className="h-3.5 w-3.5" />
       </span>
 
@@ -144,7 +144,7 @@ export default function StreakCapsule({
         />
       </svg>
 
-      <span className="inline-flex items-center rounded-r-full border border-l-0 border-slate-300 bg-[#F8FAFC] py-1.5 pl-1.5 pr-3 text-xs font-semibold text-slate-600 transition group-hover:border-amber-300 group-hover:text-[#0E1324]">
+      <span className="inline-flex items-center rounded-r-md border border-l-0 border-slate-300 bg-[#F8FAFC] py-1.5 pl-1.5 pr-3 text-xs font-semibold text-slate-600 transition group-hover:border-amber-300 group-hover:text-[#0E1324]">
         {compact ? '0d • Broken' : '0d • Streak Broken'}
       </span>
     </Link>

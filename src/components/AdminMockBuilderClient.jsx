@@ -200,7 +200,7 @@ export default function AdminMockBuilderClient({
 
   if (publishedResult) {
     return (
-      <div className="rounded-3xl border border-emerald-200 bg-white p-8 text-center shadow-sm">
+      <div className="rounded-lg border border-emerald-200 bg-white p-8 text-center shadow-sm">
         <CheckCircle2 className="mx-auto h-12 w-12 text-emerald-600" />
         <h1 className="mt-4 text-2xl font-extrabold text-[#0E1324]">
           Mock Test Published Live!
@@ -211,7 +211,7 @@ export default function AdminMockBuilderClient({
           question(s).
         </p>
 
-        <div className="mx-auto mt-6 flex max-w-lg items-center justify-between gap-2 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-4 py-2.5 text-xs">
+        <div className="mx-auto mt-6 flex max-w-lg items-center justify-between gap-2 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-4 py-2.5 text-xs">
           <span className="truncate font-mono font-bold text-[#0E1324]">
             {publishedResult.testUrl}
           </span>
@@ -228,7 +228,7 @@ export default function AdminMockBuilderClient({
         <div className="mt-6 flex flex-wrap justify-center gap-3">
           <Link
             href={publishedResult.testUrl}
-            className="rounded-xl bg-[#0E1324] px-5 py-2.5 text-xs font-bold text-white"
+            className="rounded-md bg-[#0E1324] px-5 py-2.5 text-xs font-bold text-white"
           >
             Open Live CBT Room
           </Link>
@@ -240,7 +240,7 @@ export default function AdminMockBuilderClient({
               setManualPicked([]);
               setStep(1);
             }}
-            className="rounded-xl border border-[#E2E8F0] bg-white px-5 py-2.5 text-xs font-bold text-[#0E1324]"
+            className="rounded-md border border-[#E2E8F0] bg-white px-5 py-2.5 text-xs font-bold text-[#0E1324]"
           >
             Build Another Mock
           </button>
@@ -265,14 +265,14 @@ export default function AdminMockBuilderClient({
 
         <Link
           href="/admin/mocks"
-          className="rounded-xl border border-[#E2E8F0] bg-white px-4 py-2 text-xs font-bold text-[#0E1324] hover:border-[#FF6B00]"
+          className="rounded-md border border-[#E2E8F0] bg-white px-4 py-2 text-xs font-bold text-[#0E1324] hover:border-[#FF6B00]"
         >
           Manage Existing Mocks
         </Link>
       </div>
 
       {/* Wizard Step Indicator */}
-      <div className="grid grid-cols-2 gap-2 rounded-2xl border border-[#E2E8F0] bg-white p-2 sm:grid-cols-4">
+      <div className="grid grid-cols-2 gap-2 rounded-lg border border-[#E2E8F0] bg-white p-2 sm:grid-cols-4">
         {[
           { num: 1, label: '1. Test Basics' },
           { num: 2, label: '2. Rules & Timing' },
@@ -283,7 +283,7 @@ export default function AdminMockBuilderClient({
             key={s.num}
             type="button"
             onClick={() => setStep(s.num)}
-            className={`rounded-xl px-3 py-2.5 text-xs font-extrabold transition ${
+            className={`rounded-md px-3 py-2.5 text-xs font-extrabold transition ${
               step === s.num
                 ? 'bg-[#FF6B00] text-white shadow-xs'
                 : 'text-slate-600 hover:bg-[#F8FAFC] hover:text-[#0E1324]'
@@ -295,14 +295,14 @@ export default function AdminMockBuilderClient({
       </div>
 
       {errorMsg && (
-        <div className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-xs font-semibold text-rose-700">
+        <div className="rounded-md border border-rose-200 bg-rose-50 px-4 py-3 text-xs font-semibold text-rose-700">
           {errorMsg}
         </div>
       )}
 
       {/* STEP 1: BASICS */}
       {step === 1 && (
-        <div className="space-y-5 rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-xs">
+        <div className="space-y-5 rounded-lg border border-[#E2E8F0] bg-white p-6 shadow-xs">
           <h2 className="text-base font-extrabold text-[#0E1324]">
             Step 1: Basic Test Configuration
           </h2>
@@ -313,7 +313,7 @@ export default function AdminMockBuilderClient({
                 value={title}
                 onChange={(e) => setTitle(e.target.value)}
                 placeholder="e.g. SSC CGL Tier-1 Pattern Full Mock #4"
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324]"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324]"
               />
             </AdminField>
 
@@ -324,7 +324,7 @@ export default function AdminMockBuilderClient({
                   setExamId(e.target.value);
                   setFilterExamId(e.target.value || 'all');
                 }}
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324]"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324]"
               >
                 <option value="">General / Multi-Exam</option>
                 {exams.map((ex) => (
@@ -339,7 +339,7 @@ export default function AdminMockBuilderClient({
               <select
                 value={testType}
                 onChange={(e) => setTestType(e.target.value)}
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324]"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324]"
               >
                 <option value="full_mock">Full-Length Mock</option>
                 <option value="sectional">Sectional Test</option>
@@ -355,7 +355,7 @@ export default function AdminMockBuilderClient({
                 value={subjectName}
                 onChange={(e) => setSubjectName(e.target.value)}
                 placeholder="e.g. Quantitative Aptitude"
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324]"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324]"
               />
             </AdminField>
 
@@ -365,12 +365,12 @@ export default function AdminMockBuilderClient({
                 value={topicName}
                 onChange={(e) => setTopicName(e.target.value)}
                 placeholder="e.g. Percentage"
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324]"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324]"
               />
             </AdminField>
 
             <AdminField label="Duration">
-              <div className="flex items-center overflow-hidden rounded-xl border border-[#E2E8F0] bg-[#F8FAFC]">
+              <div className="flex items-center overflow-hidden rounded-md border border-[#E2E8F0] bg-[#F8FAFC]">
                 <input
                   type="number"
                   min={1}
@@ -392,7 +392,7 @@ export default function AdminMockBuilderClient({
                   value={posMarks}
                   onChange={(e) => setPosMarks(e.target.value)}
                   placeholder="+2"
-                  className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2.5 text-sm font-bold text-[#0E1324]"
+                  className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2.5 text-sm font-bold text-[#0E1324]"
                 />
                 <input
                   type="number"
@@ -400,7 +400,7 @@ export default function AdminMockBuilderClient({
                   value={negMarks}
                   onChange={(e) => setNegMarks(e.target.value)}
                   placeholder="-0.5"
-                  className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2.5 text-sm font-bold text-[#0E1324]"
+                  className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2.5 text-sm font-bold text-[#0E1324]"
                 />
               </div>
             </AdminField>
@@ -412,7 +412,7 @@ export default function AdminMockBuilderClient({
                 value={cutoffMarks}
                 onChange={(e) => setCutoffMarks(e.target.value)}
                 placeholder="Optional"
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324]"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324]"
               />
             </AdminField>
 
@@ -428,7 +428,7 @@ export default function AdminMockBuilderClient({
                     setBatchId(e.target.value);
                   }
                 }}
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324]"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324]"
               >
                 <option value="free">Free for All Students</option>
                 {batches.map((b) => (
@@ -444,7 +444,7 @@ export default function AdminMockBuilderClient({
             <button
               type="button"
               onClick={() => setStep(2)}
-              className="rounded-xl bg-[#FF6B00] px-6 py-2.5 text-xs font-bold text-white"
+              className="rounded-md bg-[#FF6B00] px-6 py-2.5 text-xs font-bold text-white"
             >
               Next: Rules &amp; Timing →
             </button>
@@ -454,7 +454,7 @@ export default function AdminMockBuilderClient({
 
       {/* STEP 2: RULES */}
       {step === 2 && (
-        <div className="space-y-5 rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-xs">
+        <div className="space-y-5 rounded-lg border border-[#E2E8F0] bg-white p-6 shadow-xs">
           <h2 className="text-base font-extrabold text-[#0E1324]">
             Step 2: Exam Hall Rules (#9)
           </h2>
@@ -492,7 +492,7 @@ export default function AdminMockBuilderClient({
             ].map((rule) => (
               <label
                 key={rule.key}
-                className={`flex cursor-pointer items-start justify-between gap-3 rounded-2xl border p-4 ${
+                className={`flex cursor-pointer items-start justify-between gap-3 rounded-lg border p-4 ${
                   rule.checked
                     ? 'border-[#FF6B00] bg-[#FFF7ED]'
                     : 'border-[#E2E8F0] bg-[#F8FAFC]'
@@ -515,7 +515,7 @@ export default function AdminMockBuilderClient({
           </div>
 
           {sectionalTiming && distinctPickedSections.length > 0 && (
-            <div className="space-y-3 rounded-2xl border border-[#E2E8F0] bg-[#F8FAFC] p-4">
+            <div className="space-y-3 rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] p-4">
               <p className="text-xs font-extrabold uppercase text-[#0E1324]">
                 Per-Section Minutes (Optional)
               </p>
@@ -533,7 +533,7 @@ export default function AdminMockBuilderClient({
                         }))
                       }
                       placeholder="Auto split"
-                      className="w-full rounded-xl border border-[#E2E8F0] bg-white px-3 py-2 text-xs font-bold text-[#0E1324]"
+                      className="w-full rounded-md border border-[#E2E8F0] bg-white px-3 py-2 text-xs font-bold text-[#0E1324]"
                     />
                   </AdminField>
                 ))}
@@ -545,14 +545,14 @@ export default function AdminMockBuilderClient({
             <button
               type="button"
               onClick={() => setStep(1)}
-              className="rounded-xl border border-[#E2E8F0] px-5 py-2.5 text-xs font-bold text-[#0E1324]"
+              className="rounded-md border border-[#E2E8F0] px-5 py-2.5 text-xs font-bold text-[#0E1324]"
             >
               ← Back
             </button>
             <button
               type="button"
               onClick={() => setStep(3)}
-              className="rounded-xl bg-[#FF6B00] px-6 py-2.5 text-xs font-bold text-white"
+              className="rounded-md bg-[#FF6B00] px-6 py-2.5 text-xs font-bold text-white"
             >
               Next: Pick Shared Questions →
             </button>
@@ -562,7 +562,7 @@ export default function AdminMockBuilderClient({
 
       {/* STEP 3: QUESTION PICKER (#17 question_exam_map) */}
       {step === 3 && (
-        <div className="space-y-5 rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-xs">
+        <div className="space-y-5 rounded-lg border border-[#E2E8F0] bg-white p-6 shadow-xs">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div>
               <h2 className="flex items-center gap-2 text-base font-extrabold text-[#0E1324]">
@@ -574,7 +574,7 @@ export default function AdminMockBuilderClient({
               </p>
             </div>
 
-            <div className="inline-flex rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-1">
+            <div className="inline-flex rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-1">
               <button
                 type="button"
                 onClick={() => setPickMode('auto')}
@@ -601,11 +601,11 @@ export default function AdminMockBuilderClient({
           </div>
 
           {/* Pool Filter Row */}
-          <div className="grid gap-3 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-4 sm:grid-cols-2 lg:grid-cols-5">
+          <div className="grid gap-3 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-4 sm:grid-cols-2 lg:grid-cols-5">
             <select
               value={filterExamId}
               onChange={(e) => setFilterExamId(e.target.value)}
-              className="rounded-xl border border-[#E2E8F0] bg-white px-3 py-2 text-xs font-semibold text-[#0E1324]"
+              className="rounded-md border border-[#E2E8F0] bg-white px-3 py-2 text-xs font-semibold text-[#0E1324]"
             >
               <option value="all">All Mapped Exams</option>
               {exams.map((ex) => (
@@ -618,7 +618,7 @@ export default function AdminMockBuilderClient({
             <select
               value={filterSubject}
               onChange={(e) => setFilterSubject(e.target.value)}
-              className="rounded-xl border border-[#E2E8F0] bg-white px-3 py-2 text-xs font-semibold text-[#0E1324]"
+              className="rounded-md border border-[#E2E8F0] bg-white px-3 py-2 text-xs font-semibold text-[#0E1324]"
             >
               <option value="all">All Subjects</option>
               {subjects.map((s) => (
@@ -631,7 +631,7 @@ export default function AdminMockBuilderClient({
             <select
               value={filterTopic}
               onChange={(e) => setFilterTopic(e.target.value)}
-              className="rounded-xl border border-[#E2E8F0] bg-white px-3 py-2 text-xs font-semibold text-[#0E1324]"
+              className="rounded-md border border-[#E2E8F0] bg-white px-3 py-2 text-xs font-semibold text-[#0E1324]"
             >
               <option value="all">All Topics</option>
               {topics.map((t) => (
@@ -644,7 +644,7 @@ export default function AdminMockBuilderClient({
             <select
               value={filterDifficulty}
               onChange={(e) => setFilterDifficulty(e.target.value)}
-              className="rounded-xl border border-[#E2E8F0] bg-white px-3 py-2 text-xs font-semibold text-[#0E1324]"
+              className="rounded-md border border-[#E2E8F0] bg-white px-3 py-2 text-xs font-semibold text-[#0E1324]"
             >
               <option value="all">All Difficulties</option>
               <option value="easy">Easy</option>
@@ -652,13 +652,13 @@ export default function AdminMockBuilderClient({
               <option value="hard">Hard</option>
             </select>
 
-            <div className="flex items-center justify-center rounded-xl border border-orange-200 bg-[#FFF7ED] px-3 py-2 text-xs font-extrabold text-[#FF6B00]">
+            <div className="flex items-center justify-center rounded-md border border-orange-200 bg-[#FFF7ED] px-3 py-2 text-xs font-extrabold text-[#FF6B00]">
               {loadingPool ? 'Counting...' : `${availableCount} Available`}
             </div>
           </div>
 
           {pickMode === 'auto' ? (
-            <div className="rounded-2xl border border-[#E2E8F0] bg-[#F8FAFC] p-5">
+            <div className="rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] p-5">
               <AdminField
                 label="Questions to Auto-Pick"
                 helper={`Randomly samples up to your target count from the ${availableCount} matching shared questions.`}
@@ -669,7 +669,7 @@ export default function AdminMockBuilderClient({
                       key={c}
                       type="button"
                       onClick={() => setAutoCount(c)}
-                      className={`rounded-xl border px-4 py-2 text-xs font-bold ${
+                      className={`rounded-md border px-4 py-2 text-xs font-bold ${
                         autoCount === c
                           ? 'border-[#FF6B00] bg-[#FFF7ED] text-[#FF6B00]'
                           : 'border-[#E2E8F0] bg-white text-[#0E1324]'
@@ -684,7 +684,7 @@ export default function AdminMockBuilderClient({
                     max={200}
                     value={autoCount}
                     onChange={(e) => setAutoCount(Number(e.target.value) || 1)}
-                    className="w-24 rounded-xl border border-[#E2E8F0] bg-white px-3 py-2 text-xs font-bold text-[#0E1324]"
+                    className="w-24 rounded-md border border-[#E2E8F0] bg-white px-3 py-2 text-xs font-bold text-[#0E1324]"
                   />
                 </div>
               </AdminField>
@@ -698,11 +698,11 @@ export default function AdminMockBuilderClient({
                   value={searchQ}
                   onChange={(e) => setSearchQ(e.target.value)}
                   placeholder="Search bank questions to manually pick..."
-                  className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] py-2 pl-9 pr-3 text-xs text-[#0E1324]"
+                  className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] py-2 pl-9 pr-3 text-xs text-[#0E1324]"
                 />
               </div>
 
-              <div className="max-h-72 divide-y divide-slate-100 overflow-y-auto rounded-xl border border-[#E2E8F0]">
+              <div className="max-h-72 divide-y divide-slate-100 overflow-y-auto rounded-md border border-[#E2E8F0]">
                 {poolQuestions.map((q) => {
                   const picked = manualPickedIds.has(q.id);
                   return (
@@ -744,7 +744,7 @@ export default function AdminMockBuilderClient({
               </div>
 
               {manualPicked.length > 0 && (
-                <div className="rounded-xl border border-emerald-200 bg-emerald-50/50 p-3">
+                <div className="rounded-md border border-emerald-200 bg-emerald-50/50 p-3">
                   <p className="text-xs font-extrabold text-emerald-800">
                     Picked Questions ({manualPicked.length})
                   </p>
@@ -752,7 +752,7 @@ export default function AdminMockBuilderClient({
                     {manualPicked.map((q, i) => (
                       <span
                         key={q.id}
-                        className="inline-flex items-center gap-1.5 rounded-full bg-white px-2.5 py-1 text-[11px] font-semibold text-[#0E1324] shadow-xs"
+                        className="inline-flex items-center gap-1.5 rounded-md bg-white px-2.5 py-1 text-[11px] font-semibold text-[#0E1324] shadow-xs"
                       >
                         <span>
                           #{i + 1} {q.section_name}
@@ -776,14 +776,14 @@ export default function AdminMockBuilderClient({
             <button
               type="button"
               onClick={() => setStep(2)}
-              className="rounded-xl border border-[#E2E8F0] px-5 py-2.5 text-xs font-bold text-[#0E1324]"
+              className="rounded-md border border-[#E2E8F0] px-5 py-2.5 text-xs font-bold text-[#0E1324]"
             >
               ← Back
             </button>
             <button
               type="button"
               onClick={() => setStep(4)}
-              className="rounded-xl bg-[#FF6B00] px-6 py-2.5 text-xs font-bold text-white"
+              className="rounded-md bg-[#FF6B00] px-6 py-2.5 text-xs font-bold text-white"
             >
               Next: Preview &amp; Publish →
             </button>
@@ -793,7 +793,7 @@ export default function AdminMockBuilderClient({
 
       {/* STEP 4: CBT PREVIEW & PUBLISH */}
       {step === 4 && (
-        <div className="space-y-5 rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-xs">
+        <div className="space-y-5 rounded-lg border border-[#E2E8F0] bg-white p-6 shadow-xs">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <h2 className="text-base font-extrabold text-[#0E1324]">
               Step 4: Validation, Student CBT Preview &amp; Publish
@@ -802,7 +802,7 @@ export default function AdminMockBuilderClient({
               type="button"
               disabled={previewQuestions.length === 0}
               onClick={() => setShowCbtPreview((p) => !p)}
-              className="inline-flex items-center gap-1.5 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2 text-xs font-bold text-[#0E1324] hover:border-[#FF6B00] disabled:opacity-40"
+              className="inline-flex items-center gap-1.5 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2 text-xs font-bold text-[#0E1324] hover:border-[#FF6B00] disabled:opacity-40"
             >
               <Eye className="h-4 w-4 text-[#FF6B00]" />
               <span>
@@ -812,25 +812,25 @@ export default function AdminMockBuilderClient({
           </div>
 
           <div className="grid gap-4 sm:grid-cols-4">
-            <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-4">
+            <div className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-4">
               <p className="text-xs text-slate-500">Title</p>
               <p className="mt-1 truncate text-sm font-extrabold text-[#0E1324]">
                 {title || 'Untitled Mock'}
               </p>
             </div>
-            <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-4">
+            <div className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-4">
               <p className="text-xs text-slate-500">Shared Questions</p>
               <p className="mt-1 text-sm font-extrabold text-[#FF6B00]">
                 {effectiveCount} Qs
               </p>
             </div>
-            <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-4">
+            <div className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-4">
               <p className="text-xs text-slate-500">Duration &amp; Marking</p>
               <p className="mt-1 text-sm font-extrabold text-[#0E1324]">
                 {durationMinutes} Min (+{posMarks} / -{negMarks})
               </p>
             </div>
-            <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-4">
+            <div className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-4">
               <p className="text-xs text-slate-500">CBT Security Rules</p>
               <p className="mt-1 text-xs font-bold text-[#0E1324]">
                 {sectionalTiming ? 'Sectional Timer • ' : ''}
@@ -841,18 +841,18 @@ export default function AdminMockBuilderClient({
           </div>
 
           {validationErrors.length > 0 ? (
-            <div className="rounded-xl border border-rose-200 bg-rose-50 p-4 text-xs font-semibold text-rose-700">
+            <div className="rounded-md border border-rose-200 bg-rose-50 p-4 text-xs font-semibold text-rose-700">
               {validationErrors.join(' ')}
             </div>
           ) : (
-            <div className="rounded-xl border border-emerald-200 bg-emerald-50 p-4 text-xs font-semibold text-emerald-800">
+            <div className="rounded-md border border-emerald-200 bg-emerald-50 p-4 text-xs font-semibold text-emerald-800">
               Validation Passed: Test metadata, marking rules, and{' '}
               {effectiveCount} question(s) are ready to go live.
             </div>
           )}
 
           {showCbtPreview && previewQuestions[0] && (
-            <div className="rounded-2xl border-2 border-slate-200 bg-[#F8FAFC] p-5">
+            <div className="rounded-lg border-2 border-slate-200 bg-[#F8FAFC] p-5">
               <div className="flex items-center justify-between border-b border-slate-200 pb-3 text-xs">
                 <span className="font-extrabold text-[#0E1324]">
                   CBT Preview — {title || 'Mock Test'}
@@ -868,7 +868,7 @@ export default function AdminMockBuilderClient({
                 {(previewQuestions[0].options_en ?? []).map((opt, idx) => (
                   <div
                     key={idx}
-                    className="rounded-xl border border-[#E2E8F0] bg-white px-3 py-2 text-xs text-[#0E1324]"
+                    className="rounded-md border border-[#E2E8F0] bg-white px-3 py-2 text-xs text-[#0E1324]"
                   >
                     <strong>{String.fromCharCode(65 + idx)}.</strong> {opt}
                   </div>
@@ -881,7 +881,7 @@ export default function AdminMockBuilderClient({
             <button
               type="button"
               onClick={() => setStep(3)}
-              className="rounded-xl border border-[#E2E8F0] px-5 py-2.5 text-xs font-bold text-[#0E1324]"
+              className="rounded-md border border-[#E2E8F0] px-5 py-2.5 text-xs font-bold text-[#0E1324]"
             >
               ← Back
             </button>
@@ -889,7 +889,7 @@ export default function AdminMockBuilderClient({
               type="button"
               disabled={publishing || validationErrors.length > 0}
               onClick={handlePublishMock}
-              className="inline-flex items-center gap-2 rounded-xl bg-[#FF6B00] px-6 py-3 text-sm font-bold text-white shadow-sm hover:bg-[#EA580C] disabled:opacity-50"
+              className="inline-flex items-center gap-2 rounded-md bg-[#FF6B00] px-6 py-3 text-sm font-bold text-white shadow-sm hover:bg-[#EA580C] disabled:opacity-50"
             >
               <CheckCircle2 className="h-4 w-4" />
               <span>

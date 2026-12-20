@@ -122,8 +122,8 @@ export default function BattleLobbyClient({
   return (
     <div className="space-y-6">
       {/* Header Banner */}
-      <div className="rounded-2xl border border-[#E2E8F0] bg-[#FFFFFF] p-6 shadow-xs">
-        <div className="inline-flex items-center gap-1.5 rounded-full bg-[#FFF7ED] px-3 py-1 text-xs font-bold text-[#FF6B00]">
+      <div className="rounded-lg border border-[#E2E8F0] bg-[#FFFFFF] p-6 shadow-xs">
+        <div className="inline-flex items-center gap-1.5 rounded-md bg-[#FFF7ED] px-3 py-1 text-xs font-bold text-[#FF6B00]">
           <Swords className="h-3.5 w-3.5" />
           <span>1V1 &amp; GROUP LIVE CHALLENGE</span>
         </div>
@@ -142,11 +142,11 @@ export default function BattleLobbyClient({
         {/* Card 1: Create Battle Room */}
         <form
           onSubmit={handleCreateRoom}
-          className="flex flex-col justify-between rounded-2xl border border-[#E2E8F0] bg-[#FFFFFF] p-6 shadow-xs lg:col-span-7"
+          className="flex flex-col justify-between rounded-lg border border-[#E2E8F0] bg-[#FFFFFF] p-6 shadow-xs lg:col-span-7"
         >
           <div className="space-y-5">
             <div className="flex items-center gap-2.5 border-b border-slate-100 pb-3">
-              <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#FFF7ED] text-[#FF6B00]">
+              <div className="flex h-9 w-9 items-center justify-center rounded-md bg-[#FFF7ED] text-[#FF6B00]">
                 <Swords className="h-5 w-5" />
               </div>
               <div>
@@ -169,7 +169,7 @@ export default function BattleLobbyClient({
                   setExamSlug(e.target.value);
                   setSubject('all');
                 }}
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm font-medium text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm font-medium text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
               >
                 <option value="all">All Exams Mixed</option>
                 {exams.length > 0 && (
@@ -200,7 +200,7 @@ export default function BattleLobbyClient({
               <select
                 value={subject}
                 onChange={(e) => setSubject(e.target.value)}
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm font-medium text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm font-medium text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
               >
                 <option value="all">All Subjects</option>
                 {subjectOptions.map((s) => (
@@ -223,7 +223,7 @@ export default function BattleLobbyClient({
                       key={opt.count}
                       type="button"
                       onClick={() => setBattleCount(opt.count)}
-                      className={`cursor-pointer rounded-xl border px-3 py-2.5 text-xs font-bold transition ${
+                      className={`cursor-pointer rounded-md border px-3 py-2.5 text-xs font-bold transition ${
                         active
                           ? 'border-[#FF6B00] bg-[#FFF7ED] text-[#FF6B00] shadow-xs'
                           : 'border-[#E2E8F0] bg-[#F8FAFC] text-[#0E1324] hover:border-[#FF6B00]/60'
@@ -246,7 +246,7 @@ export default function BattleLobbyClient({
           <button
             type="submit"
             disabled={creating}
-            className="mt-6 inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-xl bg-[#FF6B00] px-5 py-3 text-sm font-bold text-white shadow-xs transition hover:bg-[#EA580C] disabled:opacity-60"
+            className="mt-6 inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-md bg-[#FF6B00] px-5 py-3 text-sm font-bold text-white shadow-xs transition hover:bg-[#EA580C] disabled:opacity-60"
           >
             <Play className="h-4 w-4" />
             <span>
@@ -258,11 +258,11 @@ export default function BattleLobbyClient({
         {/* Card 2: Join Friend's Room */}
         <form
           onSubmit={handleJoinRoom}
-          className="flex flex-col justify-between rounded-2xl border border-[#E2E8F0] bg-[#FFFFFF] p-6 shadow-xs lg:col-span-5"
+          className="flex flex-col justify-between rounded-lg border border-[#E2E8F0] bg-[#FFFFFF] p-6 shadow-xs lg:col-span-5"
         >
           <div className="space-y-4">
             <div className="flex items-center gap-2.5 border-b border-slate-100 pb-3">
-              <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#F3F8FF] text-[#0E1324]">
+              <div className="flex h-9 w-9 items-center justify-center rounded-md bg-[#F3F8FF] text-[#0E1324]">
                 <Users className="h-5 w-5 text-[#FF6B00]" />
               </div>
               <div>
@@ -289,7 +289,7 @@ export default function BattleLobbyClient({
                     setJoinCode(normalizeRoomCode(e.target.value))
                   }
                   placeholder="E.g. K7M9P2"
-                  className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] py-3 pl-10 pr-4 font-mono text-xl font-extrabold uppercase tracking-widest text-[#0E1324] placeholder:text-sm placeholder:font-normal placeholder:tracking-normal placeholder:text-slate-400 focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+                  className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] py-3 pl-10 pr-4 font-mono text-xl font-extrabold uppercase tracking-widest text-[#0E1324] placeholder:text-sm placeholder:font-normal placeholder:tracking-normal placeholder:text-slate-400 focus:border-[#FF6B00] focus:bg-white focus:outline-none"
                 />
               </div>
               {joinError && (
@@ -302,7 +302,7 @@ export default function BattleLobbyClient({
 
           <button
             type="submit"
-            className="mt-6 inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-xl bg-[#0E1324] px-5 py-3 text-sm font-bold text-white shadow-xs transition hover:bg-slate-800"
+            className="mt-6 inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-md bg-[#0E1324] px-5 py-3 text-sm font-bold text-white shadow-xs transition hover:bg-slate-800"
           >
             <span>Join Battle →</span>
           </button>
@@ -310,7 +310,7 @@ export default function BattleLobbyClient({
       </div>
 
       {/* Your Recent Battles */}
-      <div className="rounded-2xl border border-[#E2E8F0] bg-[#FFFFFF] p-6 shadow-xs">
+      <div className="rounded-lg border border-[#E2E8F0] bg-[#FFFFFF] p-6 shadow-xs">
         <div className="flex items-center justify-between gap-2">
           <h2 className="flex items-center gap-2 text-base font-extrabold text-[#0E1324]">
             <Clock className="h-4 w-4 text-[#FF6B00]" />
@@ -346,7 +346,7 @@ export default function BattleLobbyClient({
                 <Link
                   key={b.roomCode}
                   href={`/battle/${b.roomCode}`}
-                  className="flex flex-wrap items-center justify-between gap-3 py-3 transition hover:bg-[#F8FAFC] sm:px-2 sm:rounded-xl"
+                  className="flex flex-wrap items-center justify-between gap-3 py-3 transition hover:bg-[#F8FAFC] sm:px-2 sm:rounded-md"
                 >
                   <div className="min-w-0">
                     <div className="flex flex-wrap items-center gap-2">
@@ -354,7 +354,7 @@ export default function BattleLobbyClient({
                         {b.roomCode}
                       </span>
                       <span
-                        className={`rounded-full px-2.5 py-0.5 text-[10px] font-bold ${badgeClass}`}
+                        className={`rounded-md px-2.5 py-0.5 text-[10px] font-bold ${badgeClass}`}
                       >
                         {badgeLabel}
                       </span>

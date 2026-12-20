@@ -137,7 +137,7 @@ export default function HoldToSignOutButton({ className = '' }) {
         onKeyUp={handleKeyUp}
         onContextMenu={(e) => e.preventDefault()}
         aria-label="Press and hold for 1.5 seconds to sign out"
-        className={`relative select-none touch-none overflow-hidden rounded-xl border border-red-200 bg-white px-4 py-2.5 text-xs font-semibold text-red-600 transition-colors hover:border-red-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-red-400 disabled:cursor-wait ${className}`}
+        className={`relative select-none touch-none overflow-hidden rounded-md border border-red-200 bg-white px-4 py-2.5 text-xs font-semibold text-red-600 transition-colors hover:border-red-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-red-400 disabled:cursor-wait ${className}`}
       >
         <span
           aria-hidden="true"

@@ -22,7 +22,7 @@ export default function VideoSolutionToggle({ url }) {
       </button>
 
       {open && (
-        <div className="aspect-video w-full max-w-2xl overflow-hidden rounded-xl border border-slate-200 bg-slate-100">
+        <div className="aspect-video w-full max-w-2xl overflow-hidden rounded-md border border-slate-200 bg-slate-100">
           <iframe
             src={embedUrl}
             title="Question Video Solution"

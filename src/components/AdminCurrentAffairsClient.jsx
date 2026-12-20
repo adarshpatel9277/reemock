@@ -190,13 +190,13 @@ export default function AdminCurrentAffairsClient({
       </div>
 
       {statusMsg && (
-        <div className="flex items-center gap-2 rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm font-medium text-emerald-800">
+        <div className="flex items-center gap-2 rounded-md border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm font-medium text-emerald-800">
           <CheckCircle2 className="h-4 w-4 shrink-0 text-emerald-600" />
           <span>{statusMsg}</span>
         </div>
       )}
       {errorMsg && (
-        <div className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm font-medium text-rose-700">
+        <div className="rounded-md border border-rose-200 bg-rose-50 px-4 py-3 text-sm font-medium text-rose-700">
           {errorMsg}
         </div>
       )}
@@ -206,7 +206,7 @@ export default function AdminCurrentAffairsClient({
         onSubmit={handleSave}
         className="grid gap-6 lg:grid-cols-12 lg:items-start"
       >
-        <div className="space-y-4 rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-sm lg:col-span-7">
+        <div className="space-y-4 rounded-lg border border-[#E2E8F0] bg-white p-6 shadow-sm lg:col-span-7">
           <div className="flex items-center justify-between border-b border-slate-100 pb-3">
             <h2 className="text-base font-bold text-[#0E1324]">
               {editingId ? 'Edit Capsule' : 'Publish New Capsule'}
@@ -233,7 +233,7 @@ export default function AdminCurrentAffairsClient({
               value={title}
               onChange={(e) => setTitle(e.target.value)}
               placeholder="e.g. RBI Launches Unified Digital Credit Regulatory Framework"
-              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
             />
           </AdminField>
 
@@ -242,7 +242,7 @@ export default function AdminCurrentAffairsClient({
               <select
                 value={periodType}
                 onChange={(e) => setPeriodType(e.target.value)}
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
               >
                 {PERIOD_TYPES.map((p) => (
                   <option key={p.value} value={p.value}>
@@ -256,7 +256,7 @@ export default function AdminCurrentAffairsClient({
               <select
                 value={category}
                 onChange={(e) => setCategory(e.target.value)}
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
               >
                 {CATEGORIES.map((cat) => (
                   <option key={cat} value={cat}>
@@ -272,7 +272,7 @@ export default function AdminCurrentAffairsClient({
                 required
                 value={publishedDate}
                 onChange={(e) => setPublishedDate(e.target.value)}
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
               />
             </AdminField>
           </div>
@@ -286,7 +286,7 @@ export default function AdminCurrentAffairsClient({
                 type="date"
                 value={eventDate}
                 onChange={(e) => setEventDate(e.target.value)}
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
               />
             </AdminField>
 
@@ -299,7 +299,7 @@ export default function AdminCurrentAffairsClient({
                 value={sourceUrl}
                 onChange={(e) => setSourceUrl(e.target.value)}
                 placeholder="https://pib.gov.in/..."
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
               />
             </AdminField>
           </div>
@@ -317,7 +317,7 @@ export default function AdminCurrentAffairsClient({
               placeholder={
                 'Key regulatory objective and governing body\nEffective timeline for banks and NBFCs\nKey statistics relevant for Prelims and Mains'
               }
-              className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-3.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-3.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
             />
           </AdminField>
 
@@ -329,7 +329,7 @@ export default function AdminCurrentAffairsClient({
               <select
                 value={linkedMockId}
                 onChange={(e) => setLinkedMockId(e.target.value)}
-                className="w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+                className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
               >
                 <option value="">No linked quiz</option>
                 {mockTests.map((t) => (
@@ -344,7 +344,7 @@ export default function AdminCurrentAffairsClient({
               label="Visibility"
               helper="Publish immediately to the student Current Affairs feed."
             >
-              <label className="flex h-[42px] cursor-pointer items-center gap-2 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 text-xs font-bold text-[#0E1324]">
+              <label className="flex h-[42px] cursor-pointer items-center gap-2 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 text-xs font-bold text-[#0E1324]">
                 <input
                   type="checkbox"
                   checked={isPublished}
@@ -359,7 +359,7 @@ export default function AdminCurrentAffairsClient({
           <button
             type="submit"
             disabled={saving}
-            className="inline-flex items-center gap-1.5 rounded-xl bg-[#FF6B00] px-6 py-2.5 text-sm font-bold text-white shadow-sm hover:bg-[#EA580C] disabled:opacity-50"
+            className="inline-flex items-center gap-1.5 rounded-md bg-[#FF6B00] px-6 py-2.5 text-sm font-bold text-white shadow-sm hover:bg-[#EA580C] disabled:opacity-50"
           >
             <Plus className="h-4 w-4" />
             <span>
@@ -374,17 +374,17 @@ export default function AdminCurrentAffairsClient({
 
         {/* Right Sticky Live Card Preview */}
         <div className="lg:sticky lg:top-24 lg:col-span-5">
-          <div className="rounded-2xl border border-[#E2E8F0] bg-[#F8FAFC] p-4">
+          <div className="rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] p-4">
             <p className="mb-3 text-xs font-bold uppercase tracking-wider text-slate-500">
               Live Magazine Card Preview
             </p>
-            <div className="rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-sm">
+            <div className="rounded-lg border border-[#E2E8F0] bg-white p-6 shadow-sm">
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <div className="flex flex-wrap items-center gap-1.5">
-                  <span className="rounded-full bg-[#FFF7ED] px-3 py-1 text-xs font-bold text-[#FF6B00]">
+                  <span className="rounded-md bg-[#FFF7ED] px-3 py-1 text-xs font-bold text-[#FF6B00]">
                     {category}
                   </span>
-                  <span className="rounded-full bg-[#F3F8FF] px-2.5 py-1 text-[11px] font-bold uppercase text-[#0E1324]">
+                  <span className="rounded-md bg-[#F3F8FF] px-2.5 py-1 text-[11px] font-bold uppercase text-[#0E1324]">
                     {periodType}
                   </span>
                 </div>
@@ -441,7 +441,7 @@ export default function AdminCurrentAffairsClient({
       </form>
 
       {/* Existing Capsules */}
-      <div className="rounded-2xl border border-[#E2E8F0] bg-white shadow-sm">
+      <div className="rounded-lg border border-[#E2E8F0] bg-white shadow-sm">
         <div className="border-b border-slate-100 px-6 py-4">
           <h2 className="text-base font-bold text-[#0E1324]">
             Published &amp; Draft Capsules ({items.length})
@@ -461,10 +461,10 @@ export default function AdminCurrentAffairsClient({
               >
                 <div className="min-w-0 flex-1">
                   <div className="flex flex-wrap items-center gap-2">
-                    <span className="rounded-full bg-[#FFF7ED] px-2.5 py-0.5 text-[11px] font-bold text-[#FF6B00]">
+                    <span className="rounded-md bg-[#FFF7ED] px-2.5 py-0.5 text-[11px] font-bold text-[#FF6B00]">
                       {item.category || 'National'}
                     </span>
-                    <span className="rounded-full bg-[#F3F8FF] px-2.5 py-0.5 text-[10px] font-bold uppercase text-[#0E1324]">
+                    <span className="rounded-md bg-[#F3F8FF] px-2.5 py-0.5 text-[10px] font-bold uppercase text-[#0E1324]">
                       {item.period_type || 'daily'}
                     </span>
                     <span className="text-xs font-semibold text-slate-500">

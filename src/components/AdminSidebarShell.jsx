@@ -284,7 +284,7 @@ export default function AdminSidebarShell({
               href={item.href}
               prefetch={true}
               onClick={() => setMobileOpen(false)}
-              className={`flex items-center justify-between gap-2 rounded-xl px-3 py-2 text-xs font-semibold transition ${
+              className={`flex items-center justify-between gap-2 rounded-md px-3 py-2 text-xs font-semibold transition ${
                 active
                   ? 'bg-[#FFF3EB] text-[#FF6B00]'
                   : 'text-slate-600 hover:bg-[#F8FAFC] hover:text-[#0E1324]'
@@ -324,7 +324,7 @@ export default function AdminSidebarShell({
   return (
     <div className="mx-auto flex w-full max-w-[1440px] flex-1 flex-col gap-6 px-4 py-6 sm:px-6 lg:flex-row">
       {/* Mobile Header Strip */}
-      <div className="flex items-center justify-between rounded-2xl border border-[#E2E8F0] bg-white px-4 py-3 shadow-xs lg:hidden">
+      <div className="flex items-center justify-between rounded-lg border border-[#E2E8F0] bg-white px-4 py-3 shadow-xs lg:hidden">
         <div className="flex items-center gap-2.5">
           <UserAvatar src={avatarUrl} name={fullName || email} size={32} />
           <div>
@@ -339,12 +339,12 @@ export default function AdminSidebarShell({
         <div className="flex items-center gap-2">
           <Link
             href="/admin/reports"
-            className="relative rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-2 text-[#0E1324]"
+            className="relative rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-2 text-[#0E1324]"
             aria-label="Admin notifications"
           >
             <Bell className="h-4 w-4" />
             {totalNotifications > 0 && (
-              <span className="absolute -right-1 -top-1 flex h-4 min-w-4 items-center justify-center rounded-full bg-[#FF6B00] px-1 text-[9px] font-bold text-white">
+              <span className="absolute -right-1 -top-1 flex h-4 min-w-4 items-center justify-center rounded-md bg-[#FF6B00] px-1 text-[9px] font-bold text-white">
                 {totalNotifications}
               </span>
             )}
@@ -352,7 +352,7 @@ export default function AdminSidebarShell({
           <button
             type="button"
             onClick={() => setMobileOpen((prev) => !prev)}
-            className="inline-flex items-center gap-1.5 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-1.5 text-xs font-semibold text-[#0E1324]"
+            className="inline-flex items-center gap-1.5 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-1.5 text-xs font-semibold text-[#0E1324]"
           >
             {mobileOpen ? (
               <X className="h-4 w-4" />
@@ -370,8 +370,8 @@ export default function AdminSidebarShell({
           mobileOpen ? 'block' : 'hidden'
         } w-full shrink-0 lg:block lg:w-64`}
       >
-        <div className="space-y-5 rounded-2xl border border-[#E2E8F0] bg-white p-4 shadow-xs lg:sticky lg:top-20">
-          <div className="flex items-center gap-3 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-3">
+        <div className="space-y-5 rounded-lg border border-[#E2E8F0] bg-white p-4 shadow-xs lg:sticky lg:top-20">
+          <div className="flex items-center gap-3 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-3">
             <UserAvatar src={avatarUrl} name={fullName || email} size={38} />
             <div className="min-w-0">
               <p className="truncate text-sm font-bold text-[#0E1324]">
@@ -394,7 +394,7 @@ export default function AdminSidebarShell({
           <div className="border-t border-slate-100 pt-3">
             <Link
               href="/dashboard"
-              className="flex items-center gap-2 rounded-xl px-3 py-2 text-xs font-semibold text-slate-600 hover:bg-[#F8FAFC] hover:text-[#0E1324]"
+              className="flex items-center gap-2 rounded-md px-3 py-2 text-xs font-semibold text-slate-600 hover:bg-[#F8FAFC] hover:text-[#0E1324]"
             >
               <ArrowLeft className="h-4 w-4" />
               <span>Exit to Student Portal</span>
@@ -405,7 +405,7 @@ export default function AdminSidebarShell({
 
       {/* Main Content Area with Pro Topbar: Breadcrumbs + Global Search + Notification Center */}
       <main className="min-w-0 flex-1 space-y-5">
-        <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-[#E2E8F0] bg-white px-4 py-3 shadow-xs">
+        <div className="flex flex-wrap items-center justify-between gap-3 rounded-lg border border-[#E2E8F0] bg-white px-4 py-3 shadow-xs">
           {/* Breadcrumbs */}
           <nav
             aria-label="Admin Breadcrumb"
@@ -435,7 +435,7 @@ export default function AdminSidebarShell({
           {/* Search + Notification Bell */}
           <div className="flex flex-wrap items-center gap-2.5">
             <div ref={searchRef} className="relative w-64 sm:w-72">
-              <div className="flex items-center gap-2 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-1.5 focus-within:border-[#FF6B00] focus-within:bg-white">
+              <div className="flex items-center gap-2 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-1.5 focus-within:border-[#FF6B00] focus-within:bg-white">
                 <Search className="h-3.5 w-3.5 shrink-0 text-slate-400" />
                 <input
                   type="text"
@@ -470,7 +470,7 @@ export default function AdminSidebarShell({
               </div>
 
               {searchOpen && searchTerm.trim().length >= 2 && (
-                <div className="absolute right-0 top-full z-40 mt-2 w-80 max-w-[90vw] rounded-2xl border border-[#E2E8F0] bg-white p-3 shadow-xl">
+                <div className="absolute right-0 top-full z-40 mt-2 w-80 max-w-[90vw] rounded-lg border border-[#E2E8F0] bg-white p-3 shadow-xl">
                   {searching ? (
                     <p className="p-2 text-xs text-slate-500">Searching...</p>
                   ) : !hasSearchHits ? (
@@ -566,18 +566,18 @@ export default function AdminSidebarShell({
                 type="button"
                 onClick={() => setNotifOpen((prev) => !prev)}
                 aria-label="Toggle notification center"
-                className="relative flex h-9 w-9 items-center justify-center rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] text-[#0E1324] transition hover:border-[#FF6B00]"
+                className="relative flex h-9 w-9 items-center justify-center rounded-md border border-[#E2E8F0] bg-[#F8FAFC] text-[#0E1324] transition hover:border-[#FF6B00]"
               >
                 <Bell className="h-4 w-4" />
                 {totalNotifications > 0 && (
-                  <span className="absolute -right-1 -top-1 flex h-4 min-w-4 items-center justify-center rounded-full bg-[#FF6B00] px-1 text-[9px] font-bold text-white">
+                  <span className="absolute -right-1 -top-1 flex h-4 min-w-4 items-center justify-center rounded-md bg-[#FF6B00] px-1 text-[9px] font-bold text-white">
                     {totalNotifications}
                   </span>
                 )}
               </button>
 
               {notifOpen && (
-                <div className="absolute right-0 top-full z-40 mt-2 w-72 rounded-2xl border border-[#E2E8F0] bg-white p-4 shadow-xl">
+                <div className="absolute right-0 top-full z-40 mt-2 w-72 rounded-lg border border-[#E2E8F0] bg-white p-4 shadow-xl">
                   <p className="text-xs font-extrabold uppercase tracking-wider text-[#0E1324]">
                     Admin Notification Center
                   </p>
@@ -585,12 +585,12 @@ export default function AdminSidebarShell({
                     <Link
                       href="/admin/reports"
                       onClick={() => setNotifOpen(false)}
-                      className="flex items-center justify-between rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2.5 text-xs hover:border-[#FF6B00]"
+                      className="flex items-center justify-between rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2.5 text-xs hover:border-[#FF6B00]"
                     >
                       <span className="font-semibold text-[#0E1324]">
                         Open Question Reports
                       </span>
-                      <span className="rounded-full bg-rose-100 px-2 py-0.5 text-[11px] font-extrabold text-rose-700">
+                      <span className="rounded-md bg-rose-100 px-2 py-0.5 text-[11px] font-extrabold text-rose-700">
                         {openReportsCount}
                       </span>
                     </Link>
@@ -598,12 +598,12 @@ export default function AdminSidebarShell({
                     <Link
                       href="/admin/questions?status=pending_review"
                       onClick={() => setNotifOpen(false)}
-                      className="flex items-center justify-between rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2.5 text-xs hover:border-[#FF6B00]"
+                      className="flex items-center justify-between rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2.5 text-xs hover:border-[#FF6B00]"
                     >
                       <span className="font-semibold text-[#0E1324]">
                         Pending Review Questions
                       </span>
-                      <span className="rounded-full bg-amber-100 px-2 py-0.5 text-[11px] font-extrabold text-amber-800">
+                      <span className="rounded-md bg-amber-100 px-2 py-0.5 text-[11px] font-extrabold text-amber-800">
                         {pendingReviewCount}
                       </span>
                     </Link>

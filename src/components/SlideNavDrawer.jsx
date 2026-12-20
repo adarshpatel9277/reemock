@@ -29,7 +29,7 @@ import UserAvatar from '@/components/UserAvatar';
 import { useSiteSettings } from '@/components/SiteSettingsContext';
 import { isStaffRole } from '@/lib/rbac';
 
-export default function MobileNavDrawer({
+export default function SlideNavDrawer({
   isOpen,
   onClose,
   isLoggedIn = false,
@@ -132,9 +132,9 @@ export default function MobileNavDrawer({
     : [];
 
   const groups = [
-    { title: 'EXPLORE', items: exploreItems },
-    { title: 'STUDY', items: studyItems },
-    { title: 'REVISION', items: revisionItems },
+    { title: 'EXPLORE', items: exploreItems, mobileOnly: true },
+    { title: 'STUDY', items: studyItems, mobileOnly: false },
+    { title: 'REVISION', items: revisionItems, mobileOnly: false },
   ].filter((g) => g.items.length > 0);
 
   function renderNavLink(item) {
@@ -149,9 +149,9 @@ export default function MobileNavDrawer({
         href={item.href}
         prefetch={true}
         onClick={() => onClose?.()}
-        className={`flex items-center gap-2.5 rounded-xl px-3 py-2 text-sm font-semibold transition ${
+        className={`flex items-center gap-2.5 rounded-md px-3 py-2 text-sm font-semibold transition ${
           active
-            ? 'bg-[#0E1324] text-white shadow-xs'
+            ? 'bg-[#0E1324] text-white shadow-sm'
             : 'text-slate-700 hover:bg-[#F8FAFC] hover:text-[#0E1324]'
         }`}
       >
@@ -174,7 +174,7 @@ export default function MobileNavDrawer({
         )}
         {item.badge && (
           <span
-            className={`shrink-0 rounded-full px-2 py-0.5 text-[10px] font-bold ${
+            className={`shrink-0 rounded px-2 py-0.5 text-[10px] font-bold ${
               active
                 ? 'bg-[#FF6B00] text-white'
                 : 'bg-orange-100 text-[#FF6B00]'
@@ -189,7 +189,7 @@ export default function MobileNavDrawer({
 
   return (
     <div
-      className={`fixed inset-0 z-50 lg:hidden ${
+      className={`fixed inset-0 z-50 ${
         isOpen ? 'pointer-events-auto' : 'pointer-events-none'
       }`}
       aria-hidden={!isOpen}
@@ -197,17 +197,17 @@ export default function MobileNavDrawer({
       {/* Backdrop */}
       <div
         onClick={() => onClose?.()}
-        className={`fixed inset-0 bg-black/35 backdrop-blur-[2px] transition-opacity duration-300 ${
+        className={`fixed inset-0 bg-[#0E1324]/25 backdrop-blur-[3px] transition-opacity duration-300 ${
           isOpen ? 'opacity-100' : 'opacity-0'
         }`}
       />
 
-      {/* Right-to-Left Slide Panel */}
+      {/* Right-to-Left Slide Panel (Shared Desktop & Mobile) */}
       <div
         role="dialog"
         aria-modal="true"
-        aria-label="Mobile navigation menu"
-        className={`fixed right-0 top-0 flex h-full w-[82%] max-w-[320px] flex-col bg-white shadow-2xl transition-transform duration-300 ease-out ${
+        aria-label="Navigation menu"
+        className={`fixed right-0 top-0 flex h-full w-[86%] max-w-[340px] flex-col border-l border-[#E2E8F0] bg-white shadow-xl transition-transform duration-300 ease-out ${
           isOpen ? 'translate-x-0' : 'translate-x-full'
         }`}
       >
@@ -218,7 +218,7 @@ export default function MobileNavDrawer({
               href="/profile"
               prefetch={true}
               onClick={() => onClose?.()}
-              className="flex min-w-0 flex-1 items-center gap-2.5 rounded-xl p-1 transition hover:bg-[#F8FAFC]"
+              className="flex min-w-0 flex-1 items-center gap-2.5 rounded-md p-1 transition hover:bg-[#F8FAFC]"
             >
               <UserAvatar src={avatarUrl} name={userName} size={38} />
               <div className="min-w-0">
@@ -238,7 +238,7 @@ export default function MobileNavDrawer({
             type="button"
             onClick={() => onClose?.()}
             aria-label="Close menu"
-            className="shrink-0 rounded-lg border border-[#E2E8F0] p-1.5 text-[#0E1324] transition hover:bg-[#F8FAFC]"
+            className="shrink-0 rounded-md border border-[#E2E8F0] p-1.5 text-[#0E1324] transition hover:bg-[#F8FAFC]"
           >
             <X className="h-4.5 w-4.5" />
           </button>
@@ -248,7 +248,10 @@ export default function MobileNavDrawer({
         <nav className="flex-1 overflow-y-auto px-3 py-3 [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden">
           <div className="space-y-4">
             {groups.map((group) => (
-              <div key={group.title} className="space-y-1">
+              <div
+                key={group.title}
+                className={`space-y-1 ${group.mobileOnly ? 'lg:hidden' : ''}`}
+              >
                 <p className="px-3 pb-0.5 text-[10px] font-bold uppercase tracking-wider text-slate-400">
                   {group.title}
                 </p>
@@ -262,7 +265,7 @@ export default function MobileNavDrawer({
                   href="/admin"
                   prefetch={true}
                   onClick={() => onClose?.()}
-                  className={`flex items-center gap-2.5 rounded-xl px-3 py-2 text-sm font-bold transition ${
+                  className={`flex items-center gap-2.5 rounded-md px-3 py-2 text-sm font-bold transition ${
                     pathname?.startsWith('/admin')
                       ? 'bg-[#0E1324] text-white'
                       : 'border border-orange-200 bg-orange-50 text-[#FF6B00] hover:bg-orange-100'
@@ -276,14 +279,14 @@ export default function MobileNavDrawer({
           </div>
         </nav>
 
-        {/* Footer (Logged out only — Sign Out stays exclusively in /profile) */}
+        {/* Footer (Logged out only — Sign Out remains exclusively inside /profile) */}
         {!isLoggedIn && (
           <div className="grid shrink-0 grid-cols-2 gap-2.5 border-t border-[#E2E8F0] bg-[#F8FAFC] p-4 pb-[calc(1rem+env(safe-area-inset-bottom))]">
             <Link
               href="/login"
               prefetch={true}
               onClick={() => onClose?.()}
-              className="inline-flex items-center justify-center rounded-xl border border-[#E2E8F0] bg-white px-4 py-2.5 text-xs font-bold text-[#0E1324] transition hover:border-[#FF6B00]/60"
+              className="inline-flex items-center justify-center rounded-md border border-[#E2E8F0] bg-white px-4 py-2.5 text-xs font-bold text-[#0E1324] transition hover:border-[#FF6B00]/60"
             >
               Sign In
             </Link>
@@ -291,7 +294,7 @@ export default function MobileNavDrawer({
               href="/signup"
               prefetch={true}
               onClick={() => onClose?.()}
-              className="inline-flex items-center justify-center gap-1 rounded-xl bg-[#FF6B00] px-4 py-2.5 text-xs font-bold text-white transition hover:bg-[#E65C00]"
+              className="inline-flex items-center justify-center gap-1 rounded-md bg-[#FF6B00] px-4 py-2.5 text-xs font-bold text-white transition hover:bg-[#E65C00]"
             >
               <span>Get Started</span>
               <ArrowRight className="h-3.5 w-3.5" />

@@ -52,7 +52,7 @@ function CardCbtPreview() {
   ];
 
   return (
-    <div className="flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white text-[#0E1324]">
+    <div className="flex h-full flex-col overflow-hidden rounded-lg border border-slate-200 bg-white text-[#0E1324]">
       {/* Midnight Navy CBT Top Bar */}
       <div className="flex items-center justify-between gap-2 bg-[#0E1324] px-3.5 py-2 text-white">
         <div className="flex min-w-0 items-center gap-2">
@@ -198,7 +198,7 @@ function CardScorecardPreview() {
   ];
 
   return (
-    <div className="flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white text-[#0E1324]">
+    <div className="flex h-full flex-col overflow-hidden rounded-lg border border-slate-200 bg-white text-[#0E1324]">
       {/* Header */}
       <div className="flex items-center justify-between border-b border-slate-200 bg-[#0E1324] px-3.5 py-2 text-white">
         <div className="flex items-center gap-2">
@@ -292,7 +292,7 @@ function CardAnalyticsPreview() {
   ];
 
   return (
-    <div className="flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white text-[#0E1324]">
+    <div className="flex h-full flex-col overflow-hidden rounded-lg border border-slate-200 bg-white text-[#0E1324]">
       {/* Header */}
       <div className="flex items-center justify-between border-b border-slate-200 bg-[#0E1324] px-3.5 py-2 text-white">
         <div className="flex items-center gap-2">
@@ -436,7 +436,7 @@ export default function HeroPreviewCarousel() {
         {/* Subtle ambient radial tint */}
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-x-6 top-4 bottom-8 rounded-3xl bg-gradient-to-br from-[#F3F8FF] via-white to-[#FFF7ED]"
+          className="pointer-events-none absolute inset-x-6 top-4 bottom-8 rounded-lg bg-gradient-to-br from-[#F3F8FF] via-white to-[#FFF7ED]"
         />
 
         {/* 3D Coverflow Stage */}
@@ -479,7 +479,7 @@ export default function HeroPreviewCarousel() {
                     setActiveIndex(idx);
                   }
                 }}
-                className={`absolute h-[286px] w-[84%] rounded-2xl transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] sm:h-[304px] sm:w-[76%] ${positionClasses}`}
+                className={`absolute h-[286px] w-[84%] rounded-lg transition-all duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] sm:h-[304px] sm:w-[76%] ${positionClasses}`}
               >
                 <div className={offset !== 0 ? 'pointer-events-none h-full' : 'h-full'}>
                   <SlideComponent />

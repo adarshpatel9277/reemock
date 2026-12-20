@@ -12,7 +12,7 @@ import {
 } from 'lucide-react';
 import ReeMockLogo from '@/components/ReeMockLogo';
 import StreakCapsule from '@/components/StreakCapsule';
-import MobileNavDrawer from '@/components/MobileNavDrawer';
+import SlideNavDrawer from '@/components/SlideNavDrawer';
 import { useSiteSettings } from '@/components/SiteSettingsContext';
 import { getRoleDisplayLabel, isStaffRole } from '@/lib/rbac';
 
@@ -96,7 +96,7 @@ export default function NavbarClient({
                   <Link
                     href="/admin"
                     prefetch={true}
-                    className="inline-flex cursor-pointer items-center gap-1 whitespace-nowrap rounded-full border border-orange-200 bg-orange-50 px-3 py-1.5 text-xs font-semibold text-[#FF6B00] transition hover:bg-orange-100"
+                    className="inline-flex cursor-pointer items-center gap-1 whitespace-nowrap rounded-md border border-orange-200 bg-orange-50 px-3 py-1.5 text-xs font-semibold text-[#FF6B00] transition hover:bg-orange-100"
                   >
                     <ShieldCheck className="h-3.5 w-3.5" />
                     <span>{getRoleDisplayLabel(role)}</span>
@@ -106,13 +106,21 @@ export default function NavbarClient({
                   initialStreak={streakDays}
                   initialCompletedToday={streakCompletedToday}
                 />
+                <button
+                  type="button"
+                  onClick={() => setMobileOpen(true)}
+                  aria-label="Open menu"
+                  className="inline-flex h-9 w-9 cursor-pointer items-center justify-center rounded-md border border-[#E2E8F0] bg-white p-2 text-[#0E1324] transition hover:bg-[#F8FAFC]"
+                >
+                  <Menu className="h-5 w-5" />
+                </button>
               </div>
             ) : (
               <div className="flex items-center gap-2">
                 <Link
                   href="/login"
                   prefetch={true}
-                  className="inline-flex cursor-pointer items-center gap-1.5 rounded-full border border-slate-200 bg-white px-4 py-1.5 text-xs font-semibold text-[#0E1324] shadow-xs transition hover:border-[#FF6B00]/60 hover:bg-orange-50"
+                  className="inline-flex cursor-pointer items-center gap-1.5 rounded-md border border-slate-200 bg-white px-4 py-1.5 text-xs font-semibold text-[#0E1324] shadow-xs transition hover:border-[#FF6B00]/60 hover:bg-orange-50"
                 >
                   <User className="h-3.5 w-3.5 text-[#FF6B00]" />
                   <span>Sign In</span>
@@ -120,7 +128,7 @@ export default function NavbarClient({
                 <Link
                   href="/signup"
                   prefetch={true}
-                  className="inline-flex cursor-pointer items-center gap-1 rounded-full bg-[#FF6B00] px-4 py-1.5 text-xs font-semibold text-white shadow-xs transition hover:bg-[#EA580C]"
+                  className="inline-flex cursor-pointer items-center gap-1 rounded-md bg-[#FF6B00] px-4 py-1.5 text-xs font-semibold text-white shadow-xs transition hover:bg-[#EA580C]"
                 >
                   <span>Get Started</span>
                   <ArrowRight className="h-3.5 w-3.5" />
@@ -147,7 +155,7 @@ export default function NavbarClient({
               <Link
                 href="/login"
                 prefetch={true}
-                className="inline-flex items-center justify-center rounded-full border border-[#E2E8F0] bg-white px-3.5 py-1.5 text-sm font-semibold text-[#0E1324] transition hover:border-[#FF6B00]/60"
+                className="inline-flex items-center justify-center rounded-md border border-[#E2E8F0] bg-white px-3.5 py-1.5 text-sm font-semibold text-[#0E1324] transition hover:border-[#FF6B00]/60"
               >
                 Sign In
               </Link>
@@ -167,8 +175,8 @@ export default function NavbarClient({
         </div>
       </header>
 
-      {/* Right-to-Left Slide-Out Drawer (Mobile only) */}
-      <MobileNavDrawer
+      {/* Right-to-Left Slide-Out Drawer (Unified Desktop & Mobile) */}
+      <SlideNavDrawer
         isOpen={mobileOpen}
         onClose={() => setMobileOpen(false)}
         isLoggedIn={isLoggedIn}

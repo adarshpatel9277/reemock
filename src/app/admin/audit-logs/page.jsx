@@ -49,7 +49,7 @@ export default async function AdminAuditLogsPage({ searchParams }) {
       </div>
 
       {res.error ? (
-        <div className="rounded-2xl border border-amber-200 bg-amber-50 p-6 text-sm text-amber-900">
+        <div className="rounded-lg border border-amber-200 bg-amber-50 p-6 text-sm text-amber-900">
           <p className="font-bold">Audit Logs Table Not Initialized Yet</p>
           <p className="mt-1 text-xs">
             Run <code>supabase/migrations/20261211_pro_24_upgrade.sql</code> in
@@ -57,7 +57,7 @@ export default async function AdminAuditLogsPage({ searchParams }) {
           </p>
         </div>
       ) : (
-        <div className="overflow-hidden rounded-2xl border border-[#E2E8F0] bg-white shadow-xs">
+        <div className="overflow-hidden rounded-lg border border-[#E2E8F0] bg-white shadow-xs">
           <div className="overflow-x-auto">
             <table className="w-full min-w-[760px] text-left text-sm">
               <thead className="bg-[#F8FAFC] text-xs font-bold uppercase text-slate-500">
@@ -119,7 +119,7 @@ export default async function AdminAuditLogsPage({ searchParams }) {
             <div className="flex items-center justify-between border-t border-slate-100 px-5 py-3 text-xs">
               <Link
                 href={`/admin/audit-logs?page=${Math.max(1, page - 1)}`}
-                className={`inline-flex items-center gap-1 rounded-xl border border-[#E2E8F0] px-3 py-1.5 font-bold ${
+                className={`inline-flex items-center gap-1 rounded-md border border-[#E2E8F0] px-3 py-1.5 font-bold ${
                   page <= 1 ? 'pointer-events-none opacity-40' : ''
                 }`}
               >
@@ -130,7 +130,7 @@ export default async function AdminAuditLogsPage({ searchParams }) {
               </span>
               <Link
                 href={`/admin/audit-logs?page=${Math.min(totalPages, page + 1)}`}
-                className={`inline-flex items-center gap-1 rounded-xl border border-[#E2E8F0] px-3 py-1.5 font-bold ${
+                className={`inline-flex items-center gap-1 rounded-md border border-[#E2E8F0] px-3 py-1.5 font-bold ${
                   page >= totalPages ? 'pointer-events-none opacity-40' : ''
                 }`}
               >

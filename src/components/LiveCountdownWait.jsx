@@ -35,15 +35,15 @@ export default function LiveCountdownWait({ title, startsAt }) {
 
   return (
     <div className="flex min-h-screen items-center justify-center bg-[#F8FAFC] p-4 text-[#0E1324]">
-      <div className="w-full max-w-md rounded-2xl border border-slate-200 bg-white p-8 text-center shadow-lg">
-        <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-2xl bg-orange-50 text-[#FF6B00]">
+      <div className="w-full max-w-md rounded-lg border border-slate-200 bg-white p-8 text-center shadow-lg">
+        <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-lg bg-orange-50 text-[#FF6B00]">
           {isReady ? (
             <Radio className="h-6 w-6 animate-pulse text-emerald-600" />
           ) : (
             <CalendarClock className="h-6 w-6" />
           )}
         </div>
-        <span className="mt-4 inline-block rounded-full bg-orange-50 px-3 py-1 text-xs font-semibold text-[#FF6B00]">
+        <span className="mt-4 inline-block rounded-md bg-orange-50 px-3 py-1 text-xs font-semibold text-[#FF6B00]">
           All-India Live Test Waiting Room
         </span>
         <h1 className="mt-3 text-xl font-bold text-[#0E1324]">{title}</h1>
@@ -55,7 +55,7 @@ export default function LiveCountdownWait({ title, startsAt }) {
           })}
         </p>
 
-        <div className="mt-6 rounded-xl border border-slate-200 bg-[#F8FAFC] p-4">
+        <div className="mt-6 rounded-md border border-slate-200 bg-[#F8FAFC] p-4">
           <p className="text-xs font-semibold uppercase tracking-wider text-slate-500">
             {isReady ? 'Live Window Open!' : 'Starts In'}
           </p>
@@ -69,7 +69,7 @@ export default function LiveCountdownWait({ title, startsAt }) {
             <button
               type="button"
               onClick={() => router.refresh()}
-              className="rounded-xl bg-[#FF6B00] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#EA580C]"
+              className="rounded-md bg-[#FF6B00] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#EA580C]"
             >
               Enter Live Test Now
             </button>

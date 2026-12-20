@@ -357,10 +357,10 @@ export default function TypingTestSimulator() {
   return (
     <div className="space-y-6">
       {/* Header + Presets Bar */}
-      <div className="rounded-2xl border border-[#E2E8F0] bg-[#FFFFFF] p-6 shadow-xs">
+      <div className="rounded-lg border border-[#E2E8F0] bg-[#FFFFFF] p-6 shadow-xs">
         <div className="flex flex-wrap items-start justify-between gap-4">
           <div>
-            <div className="inline-flex items-center gap-1.5 rounded-full bg-[#FFF7ED] px-3 py-1 text-xs font-bold text-[#FF6B00]">
+            <div className="inline-flex items-center gap-1.5 rounded-md bg-[#FFF7ED] px-3 py-1 text-xs font-bold text-[#FF6B00]">
               <Keyboard className="h-3.5 w-3.5" />
               <span>ZERO SERVER LOAD • OFFICIAL SSC &amp; HC SIMULATOR</span>
             </div>
@@ -375,7 +375,7 @@ export default function TypingTestSimulator() {
           </div>
 
           <div className="flex flex-wrap items-center gap-2">
-            <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2 text-right">
+            <div className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2 text-right">
               <p className="text-[10px] font-bold uppercase tracking-wider text-slate-500">
                 Personal Best
               </p>
@@ -395,7 +395,7 @@ export default function TypingTestSimulator() {
                 key={preset.id}
                 type="button"
                 onClick={() => handleSelectPreset(preset.id)}
-                className={`cursor-pointer rounded-xl border p-3.5 text-left transition ${
+                className={`cursor-pointer rounded-md border p-3.5 text-left transition ${
                   active
                     ? 'border-[#FF6B00] bg-[#FFF7ED] shadow-xs'
                     : 'border-[#E2E8F0] bg-[#F8FAFC] hover:border-[#FF6B00]/60 hover:bg-white'
@@ -431,7 +431,7 @@ export default function TypingTestSimulator() {
                       setQuickMinutes(Number(e.target.value));
                       resetSession();
                     }}
-                    className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-xs font-bold text-[#0E1324]"
+                    className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-xs font-bold text-[#0E1324]"
                   >
                     {QUICK_DURATIONS.map((m) => (
                       <option key={m} value={m}>
@@ -448,7 +448,7 @@ export default function TypingTestSimulator() {
                   <select
                     value={quickLang}
                     onChange={(e) => handleSelectQuickLang(e.target.value)}
-                    className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-xs font-bold text-[#0E1324]"
+                    className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-xs font-bold text-[#0E1324]"
                   >
                     <option value="en">English</option>
                     <option value="hi">Hindi (Unicode)</option>
@@ -464,7 +464,7 @@ export default function TypingTestSimulator() {
               <select
                 value={activePassage?.id || ''}
                 onChange={(e) => resetSession(e.target.value)}
-                className="max-w-[280px] rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-xs font-semibold text-[#0E1324] sm:max-w-xs"
+                className="max-w-[280px] rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-xs font-semibold text-[#0E1324] sm:max-w-xs"
               >
                 {languagePassages.map((p) => (
                   <option key={p.id} value={p.id}>
@@ -477,7 +477,7 @@ export default function TypingTestSimulator() {
 
           {/* Mode Toggle + Strict Exam Switches */}
           <div className="flex flex-wrap items-center gap-3">
-            <div className="inline-flex rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-1">
+            <div className="inline-flex rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-1">
               <button
                 type="button"
                 onClick={() => handleSelectMode('practice')}
@@ -534,8 +534,8 @@ export default function TypingTestSimulator() {
       </div>
 
       {/* Live HUD Bar */}
-      <div className="grid grid-cols-2 gap-3 rounded-2xl border border-[#E2E8F0] bg-[#FFFFFF] p-4 shadow-xs sm:grid-cols-5">
-        <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5">
+      <div className="grid grid-cols-2 gap-3 rounded-lg border border-[#E2E8F0] bg-[#FFFFFF] p-4 shadow-xs sm:grid-cols-5">
+        <div className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5">
           <p className="text-[10px] font-bold uppercase tracking-wider text-slate-500">
             Timer
           </p>
@@ -549,7 +549,7 @@ export default function TypingTestSimulator() {
           </p>
         </div>
 
-        <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5">
+        <div className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5">
           <p className="text-[10px] font-bold uppercase tracking-wider text-slate-500">
             Live WPM
           </p>
@@ -561,7 +561,7 @@ export default function TypingTestSimulator() {
           </p>
         </div>
 
-        <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5">
+        <div className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5">
           <p className="text-[10px] font-bold uppercase tracking-wider text-slate-500">
             Key Depressions
           </p>
@@ -576,7 +576,7 @@ export default function TypingTestSimulator() {
           </p>
         </div>
 
-        <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5">
+        <div className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3.5 py-2.5">
           <p className="text-[10px] font-bold uppercase tracking-wider text-slate-500">
             Live Accuracy
           </p>
@@ -590,7 +590,7 @@ export default function TypingTestSimulator() {
             type="button"
             onClick={() => resetSession()}
             title="Reset test"
-            className="inline-flex cursor-pointer items-center gap-1 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2.5 text-xs font-bold text-[#0E1324] transition hover:border-[#0E1324]"
+            className="inline-flex cursor-pointer items-center gap-1 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2.5 text-xs font-bold text-[#0E1324] transition hover:border-[#0E1324]"
           >
             <RotateCcw className="h-3.5 w-3.5" />
             <span>Reset</span>
@@ -600,7 +600,7 @@ export default function TypingTestSimulator() {
             <button
               type="button"
               onClick={handleFinishEarly}
-              className="inline-flex cursor-pointer items-center gap-1 rounded-xl bg-[#FF6B00] px-3.5 py-2.5 text-xs font-bold text-white shadow-xs transition hover:bg-[#EA580C]"
+              className="inline-flex cursor-pointer items-center gap-1 rounded-md bg-[#FF6B00] px-3.5 py-2.5 text-xs font-bold text-white shadow-xs transition hover:bg-[#EA580C]"
             >
               <span>Finish</span>
             </button>
@@ -617,7 +617,7 @@ export default function TypingTestSimulator() {
             onCopy={(e) => e.preventDefault()}
             onCut={(e) => e.preventDefault()}
             onContextMenu={(e) => e.preventDefault()}
-            className="h-56 select-none overflow-y-auto rounded-2xl border border-[#E2E8F0] bg-[#FFFFFF] p-6 shadow-xs sm:h-64"
+            className="h-56 select-none overflow-y-auto rounded-lg border border-[#E2E8F0] bg-[#FFFFFF] p-6 shadow-xs sm:h-64"
           >
             <div className="mb-3 flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-2 text-xs text-slate-500">
               <span className="font-bold text-[#0E1324]">
@@ -663,7 +663,7 @@ export default function TypingTestSimulator() {
           </div>
 
           {/* Typing Input Box */}
-          <div className="rounded-2xl border border-[#E2E8F0] bg-[#FFFFFF] p-4 shadow-xs">
+          <div className="rounded-lg border border-[#E2E8F0] bg-[#FFFFFF] p-4 shadow-xs">
             <div className="mb-2 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500">
               <span>
                 {status === 'idle'
@@ -671,7 +671,7 @@ export default function TypingTestSimulator() {
                   : `Typing active • Words typed: ${liveMetrics.typedWordCount}`}
               </span>
               {disableBackspace && (
-                <span className="inline-flex items-center gap-1 rounded-full bg-orange-50 px-2.5 py-0.5 text-[11px] font-bold text-[#FF6B00]">
+                <span className="inline-flex items-center gap-1 rounded-md bg-orange-50 px-2.5 py-0.5 text-[11px] font-bold text-[#FF6B00]">
                   <ShieldAlert className="h-3 w-3" />
                   Backspace Locked
                 </span>
@@ -695,17 +695,17 @@ export default function TypingTestSimulator() {
                   ? 'यहाँ टाइप करना शुरू करें (अपने सिस्टम की हिंदी इनपुट विधि का उपयोग करें)...'
                   : 'Click here and start typing the passage above...'
               }
-              className="w-full resize-none rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-4 text-lg font-normal leading-relaxed text-[#0E1324] placeholder:text-slate-400 focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              className="w-full resize-none rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-4 text-lg font-normal leading-relaxed text-[#0E1324] placeholder:text-slate-400 focus:border-[#FF6B00] focus:bg-white focus:outline-none"
             />
           </div>
         </div>
       ) : (
         /* SSC-Style End-of-Test Scorecard */
         result && (
-          <div className="rounded-2xl border border-[#E2E8F0] bg-[#FFFFFF] p-6 shadow-xs">
+          <div className="rounded-lg border border-[#E2E8F0] bg-[#FFFFFF] p-6 shadow-xs">
             <div className="flex flex-wrap items-center justify-between gap-4 border-b border-slate-100 pb-4">
               <div>
-                <span className="inline-flex items-center gap-1.5 rounded-full bg-[#F3F8FF] px-3 py-1 text-xs font-bold text-[#0E1324]">
+                <span className="inline-flex items-center gap-1.5 rounded-md bg-[#F3F8FF] px-3 py-1 text-xs font-bold text-[#0E1324]">
                   <Sparkles className="h-3.5 w-3.5 text-[#FF6B00]" />
                   <span>{effectivePreset.label} Evaluation</span>
                 </span>
@@ -742,7 +742,7 @@ export default function TypingTestSimulator() {
                 <button
                   type="button"
                   onClick={() => resetSession()}
-                  className="inline-flex cursor-pointer items-center gap-1.5 rounded-xl bg-[#FF6B00] px-4 py-2 text-xs font-bold text-white shadow-xs transition hover:bg-[#EA580C]"
+                  className="inline-flex cursor-pointer items-center gap-1.5 rounded-md bg-[#FF6B00] px-4 py-2 text-xs font-bold text-white shadow-xs transition hover:bg-[#EA580C]"
                 >
                   <RotateCcw className="h-3.5 w-3.5" />
                   <span>Practice Again</span>
@@ -752,7 +752,7 @@ export default function TypingTestSimulator() {
 
             {/* Headline KPI Grid */}
             <div className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
-              <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-4">
+              <div className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-4">
                 <p className="text-xs font-semibold text-slate-500">Net WPM</p>
                 <p className="mt-1 text-2xl font-extrabold text-[#0E1324]">
                   {result.netWpm}
@@ -762,7 +762,7 @@ export default function TypingTestSimulator() {
                 </p>
               </div>
 
-              <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-4">
+              <div className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-4">
                 <p className="text-xs font-semibold text-slate-500">Gross WPM</p>
                 <p className="mt-1 text-2xl font-extrabold text-[#0E1324]">
                   {result.grossWpm}
@@ -772,7 +772,7 @@ export default function TypingTestSimulator() {
                 </p>
               </div>
 
-              <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-4">
+              <div className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-4">
                 <p className="text-xs font-semibold text-slate-500">
                   Key Depressions
                 </p>
@@ -786,7 +786,7 @@ export default function TypingTestSimulator() {
                 </p>
               </div>
 
-              <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-4">
+              <div className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-4">
                 <p className="text-xs font-semibold text-slate-500">Accuracy</p>
                 <p className="mt-1 text-2xl font-extrabold text-emerald-700">
                   {result.accuracyPct}%
@@ -796,7 +796,7 @@ export default function TypingTestSimulator() {
                 </p>
               </div>
 
-              <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-4">
+              <div className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-4">
                 <p className="text-xs font-semibold text-slate-500">
                   SSC Error %
                 </p>
@@ -817,12 +817,12 @@ export default function TypingTestSimulator() {
 
             {/* SSC Full vs Half Mistake Breakdown */}
             <div className="mt-5 grid gap-4 sm:grid-cols-2">
-              <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-4">
+              <div className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-4">
                 <div className="flex items-center justify-between">
                   <p className="text-xs font-extrabold uppercase tracking-wider text-rose-700">
                     Full Mistakes (1.0 Error Each)
                   </p>
-                  <span className="rounded-full bg-rose-100 px-2.5 py-0.5 text-xs font-bold text-rose-800">
+                  <span className="rounded-md bg-rose-100 px-2.5 py-0.5 text-xs font-bold text-rose-800">
                     {result.fullMistakes}
                   </span>
                 </div>
@@ -848,12 +848,12 @@ export default function TypingTestSimulator() {
                 </div>
               </div>
 
-              <div className="rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-4">
+              <div className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-4">
                 <div className="flex items-center justify-between">
                   <p className="text-xs font-extrabold uppercase tracking-wider text-[#FF6B00]">
                     Half Mistakes (0.5 Error Each)
                   </p>
-                  <span className="rounded-full bg-orange-100 px-2.5 py-0.5 text-xs font-bold text-[#C2410C]">
+                  <span className="rounded-md bg-orange-100 px-2.5 py-0.5 text-xs font-bold text-[#C2410C]">
                     {result.halfMistakes} (={result.halfMistakes * 0.5} Penalty)
                   </span>
                 </div>
@@ -914,7 +914,7 @@ export default function TypingTestSimulator() {
               </div>
 
               {showWordDiff && (
-                <div className="mt-3 max-h-72 overflow-y-auto rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] p-4">
+                <div className="mt-3 max-h-72 overflow-y-auto rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-4">
                   {visibleDiffItems.length === 0 ? (
                     <p className="text-xs font-semibold text-emerald-700">
                       Zero mistakes found across {result.totalWordsTyped} typed
@@ -986,7 +986,7 @@ export default function TypingTestSimulator() {
       )}
 
       {/* Local Personal Best & Recent 10 History Table */}
-      <div className="rounded-2xl border border-[#E2E8F0] bg-[#FFFFFF] p-6 shadow-xs">
+      <div className="rounded-lg border border-[#E2E8F0] bg-[#FFFFFF] p-6 shadow-xs">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="flex items-center gap-2">
             <History className="h-4 w-4 text-[#FF6B00]" />
@@ -997,7 +997,7 @@ export default function TypingTestSimulator() {
 
           <div className="flex items-center gap-3">
             {history.length > 0 && (
-              <span className="inline-flex items-center gap-1 rounded-full bg-[#F3F8FF] px-3 py-1 text-xs font-bold text-[#0E1324]">
+              <span className="inline-flex items-center gap-1 rounded-md bg-[#F3F8FF] px-3 py-1 text-xs font-bold text-[#0E1324]">
                 <Trophy className="h-3.5 w-3.5 text-[#FF6B00]" />
                 <span>
                   Best: {personalBest.wpm} WPM ({personalBest.accuracy}%)

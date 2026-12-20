@@ -72,7 +72,7 @@ export default function ContactFormClient({ supportEmail }) {
   }
 
   return (
-    <div className="rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-xs sm:p-7">
+    <div className="rounded-lg border border-[#E2E8F0] bg-white p-6 shadow-xs sm:p-7">
       <h2 className="text-lg font-extrabold text-[#0E1324]">
         Send a Support Message
       </h2>
@@ -81,7 +81,7 @@ export default function ContactFormClient({ supportEmail }) {
       </p>
 
       {result ? (
-        <div className="mt-5 rounded-2xl border border-emerald-200 bg-emerald-50 p-5 text-sm text-emerald-900">
+        <div className="mt-5 rounded-lg border border-emerald-200 bg-emerald-50 p-5 text-sm text-emerald-900">
           <div className="flex items-start gap-2.5">
             <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-emerald-600" />
             <div>
@@ -95,7 +95,7 @@ export default function ContactFormClient({ supportEmail }) {
                 {result.mailtoUrl && (
                   <a
                     href={result.mailtoUrl}
-                    className="inline-flex items-center gap-1.5 rounded-xl bg-[#FF6B00] px-4 py-2 text-xs font-bold text-white transition hover:bg-[#E65C00]"
+                    className="inline-flex items-center gap-1.5 rounded-md bg-[#FF6B00] px-4 py-2 text-xs font-bold text-white transition hover:bg-[#E65C00]"
                   >
                     <span>Send via Email</span>
                     <ExternalLink className="h-3.5 w-3.5" />
@@ -104,7 +104,7 @@ export default function ContactFormClient({ supportEmail }) {
                 <button
                   type="button"
                   onClick={() => setResult(null)}
-                  className="rounded-xl border border-emerald-300 bg-white px-4 py-2 text-xs font-bold text-emerald-800 transition hover:bg-emerald-100/60"
+                  className="rounded-md border border-emerald-300 bg-white px-4 py-2 text-xs font-bold text-emerald-800 transition hover:bg-emerald-100/60"
                 >
                   Write Another Message
                 </button>
@@ -131,7 +131,7 @@ export default function ContactFormClient({ supportEmail }) {
                 value={name}
                 onChange={(e) => setName(e.target.value)}
                 placeholder="Your full name"
-                className="mt-1.5 w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+                className="mt-1.5 w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
               />
             </div>
 
@@ -150,7 +150,7 @@ export default function ContactFormClient({ supportEmail }) {
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="you@example.com"
-                className="mt-1.5 w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+                className="mt-1.5 w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
               />
             </div>
           </div>
@@ -166,7 +166,7 @@ export default function ContactFormClient({ supportEmail }) {
               id="contact-topic"
               value={topic}
               onChange={(e) => setTopic(e.target.value)}
-              className="mt-1.5 w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              className="mt-1.5 w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
             >
               {TOPICS.map((t) => (
                 <option key={t} value={t}>
@@ -193,7 +193,7 @@ export default function ContactFormClient({ supportEmail }) {
                 value={utrNumber}
                 onChange={(e) => setUtrNumber(e.target.value.replace(/\D/g, '').slice(0, 12))}
                 placeholder="e.g. 435212345678"
-                className="mt-1.5 w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2.5 font-mono text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+                className="mt-1.5 w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2.5 font-mono text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
               />
             </div>
           )}
@@ -214,12 +214,12 @@ export default function ContactFormClient({ supportEmail }) {
               value={message}
               onChange={(e) => setMessage(e.target.value)}
               placeholder="Tell us how we can help..."
-              className="mt-1.5 w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+              className="mt-1.5 w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2.5 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
             />
           </div>
 
           {errorMsg && (
-            <p className="rounded-xl border border-rose-200 bg-rose-50 px-3 py-2 text-xs font-medium text-rose-700">
+            <p className="rounded-md border border-rose-200 bg-rose-50 px-3 py-2 text-xs font-medium text-rose-700">
               {errorMsg}
             </p>
           )}
@@ -227,7 +227,7 @@ export default function ContactFormClient({ supportEmail }) {
           <button
             type="submit"
             disabled={submitting}
-            className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#FF6B00] px-5 py-3 text-sm font-bold text-white transition hover:bg-[#E65C00] disabled:opacity-60"
+            className="inline-flex w-full items-center justify-center gap-2 rounded-md bg-[#FF6B00] px-5 py-3 text-sm font-bold text-white transition hover:bg-[#E65C00] disabled:opacity-60"
           >
             {submitting ? (
               <Loader2 className="h-4 w-4 animate-spin" />

@@ -68,7 +68,7 @@ export default async function AdminBackupPage() {
 
         <a
           href="/api/admin/backup?dataset=all&format=json"
-          className="inline-flex items-center gap-2 rounded-xl bg-[#FF6B00] px-5 py-2.5 text-xs font-bold text-white shadow-xs transition hover:bg-[#EA580C]"
+          className="inline-flex items-center gap-2 rounded-md bg-[#FF6B00] px-5 py-2.5 text-xs font-bold text-white shadow-xs transition hover:bg-[#EA580C]"
         >
           <Download className="h-4 w-4" />
           <span>Download Complete JSON Backup</span>
@@ -81,14 +81,14 @@ export default async function AdminBackupPage() {
           return (
             <div
               key={card.dataset}
-              className="flex h-full flex-col justify-between rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-xs"
+              className="flex h-full flex-col justify-between rounded-lg border border-[#E2E8F0] bg-white p-6 shadow-xs"
             >
               <div>
                 <div className="flex items-center justify-between gap-2">
-                  <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#FFF7ED] text-[#FF6B00]">
+                  <span className="flex h-10 w-10 items-center justify-center rounded-md bg-[#FFF7ED] text-[#FF6B00]">
                     <Icon className="h-5 w-5" />
                   </span>
-                  <span className="rounded-full bg-[#F8FAFC] px-3 py-1 text-xs font-extrabold text-[#0E1324]">
+                  <span className="rounded-md bg-[#F8FAFC] px-3 py-1 text-xs font-extrabold text-[#0E1324]">
                     {card.count} Records
                   </span>
                 </div>
@@ -103,7 +103,7 @@ export default async function AdminBackupPage() {
               <div className="mt-5 flex flex-wrap gap-2.5 border-t border-slate-100 pt-4">
                 <a
                   href={`/api/admin/backup?dataset=${card.dataset}&format=json`}
-                  className="inline-flex items-center gap-1.5 rounded-xl bg-[#0E1324] px-4 py-2 text-xs font-bold text-white hover:bg-[#1e293b]"
+                  className="inline-flex items-center gap-1.5 rounded-md bg-[#0E1324] px-4 py-2 text-xs font-bold text-white hover:bg-[#1e293b]"
                 >
                   <Download className="h-3.5 w-3.5" />
                   <span>Export JSON</span>
@@ -111,7 +111,7 @@ export default async function AdminBackupPage() {
                 {card.supportsCsv && (
                   <a
                     href={`/api/admin/backup?dataset=${card.dataset}&format=csv`}
-                    className="inline-flex items-center gap-1.5 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-4 py-2 text-xs font-bold text-[#0E1324] hover:border-[#FF6B00] hover:text-[#FF6B00]"
+                    className="inline-flex items-center gap-1.5 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-4 py-2 text-xs font-bold text-[#0E1324] hover:border-[#FF6B00] hover:text-[#FF6B00]"
                   >
                     <Download className="h-3.5 w-3.5" />
                     <span>Export CSV</span>

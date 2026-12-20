@@ -85,9 +85,9 @@ export default function MistakeNotebookClient({
 
   return (
     <div className="space-y-6">
-      <div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
+      <div className="flex flex-wrap items-center justify-between gap-4 rounded-lg border border-slate-200 bg-white p-6 shadow-xs">
         <div>
-          <span className="inline-flex items-center gap-1.5 rounded-full bg-rose-50 px-3 py-1 text-xs font-semibold text-rose-700">
+          <span className="inline-flex items-center gap-1.5 rounded-md bg-rose-50 px-3 py-1 text-xs font-semibold text-rose-700">
             <BookX className="h-3.5 w-3.5" />
             Auto-Collected From Latest Attempts
           </span>
@@ -100,7 +100,7 @@ export default function MistakeNotebookClient({
           </p>
         </div>
 
-        <div className="inline-flex items-center gap-1 rounded-xl border border-slate-200 bg-[#F8FAFC] p-1">
+        <div className="inline-flex items-center gap-1 rounded-md border border-slate-200 bg-[#F8FAFC] p-1">
           <Languages className="ml-2 h-4 w-4 text-[#FF6B00]" />
           <button
             type="button"
@@ -128,7 +128,7 @@ export default function MistakeNotebookClient({
       </div>
 
       {/* Filters */}
-      <div className="grid gap-3 rounded-2xl border border-slate-200 bg-white p-4 shadow-xs sm:grid-cols-2">
+      <div className="grid gap-3 rounded-lg border border-slate-200 bg-white p-4 shadow-xs sm:grid-cols-2">
         <div>
           <label className="mb-1 flex items-center gap-1 text-xs font-semibold text-slate-600">
             <Filter className="h-3 w-3" /> Section Name
@@ -136,7 +136,7 @@ export default function MistakeNotebookClient({
           <select
             value={sectionFilter}
             onChange={(e) => setSectionFilter(e.target.value)}
-            className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-blue-500 focus:bg-white focus:outline-none"
+            className="w-full rounded-md border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-blue-500 focus:bg-white focus:outline-none"
           >
             <option value="all">All Sections</option>
             {filterOptions.sections.map((sec) => (
@@ -154,7 +154,7 @@ export default function MistakeNotebookClient({
           <select
             value={testFilter}
             onChange={(e) => setTestFilter(e.target.value)}
-            className="w-full rounded-xl border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-blue-500 focus:bg-white focus:outline-none"
+            className="w-full rounded-md border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-blue-500 focus:bg-white focus:outline-none"
           >
             <option value="all">All Mock Tests</option>
             {filterOptions.tests.map((t) => (
@@ -167,7 +167,7 @@ export default function MistakeNotebookClient({
       </div>
 
       {mistakes.length === 0 ? (
-        <div className="rounded-2xl border border-dashed border-slate-300 bg-white p-10 text-center">
+        <div className="rounded-lg border border-dashed border-slate-300 bg-white p-10 text-center">
           <EmptyStateGraphic />
           <p className="mt-3 text-base font-bold text-[#0E1324]">
             Zero active mistakes!
@@ -178,7 +178,7 @@ export default function MistakeNotebookClient({
           </p>
         </div>
       ) : filteredMistakes.length === 0 ? (
-        <div className="rounded-2xl border border-dashed border-slate-300 bg-white p-8 text-center text-sm text-slate-500">
+        <div className="rounded-lg border border-dashed border-slate-300 bg-white p-8 text-center text-sm text-slate-500">
           No mistakes match the selected section or mock test filter.
         </div>
       ) : (
@@ -203,7 +203,7 @@ export default function MistakeNotebookClient({
             return (
               <div
                 key={item.questionId}
-                className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs"
+                className="rounded-lg border border-slate-200 bg-white p-5 shadow-xs"
               >
                 <div className="flex flex-wrap items-center justify-between gap-3">
                   <div className="flex flex-wrap items-center gap-2 text-xs">
@@ -258,7 +258,7 @@ export default function MistakeNotebookClient({
                   <img
                     src={item.imageUrl}
                     alt={`Mistake ${idx + 1} figure`}
-                    className="mt-3 max-h-60 rounded-xl border border-slate-200 object-contain"
+                    className="mt-3 max-h-60 rounded-md border border-slate-200 object-contain"
                   />
                 )}
 
@@ -280,7 +280,7 @@ export default function MistakeNotebookClient({
                     return (
                       <div
                         key={optIdx}
-                        className={`flex items-center justify-between gap-2 rounded-xl border px-3 py-2 text-xs ${optStyle}`}
+                        className={`flex items-center justify-between gap-2 rounded-md border px-3 py-2 text-xs ${optStyle}`}
                       >
                         <div className="flex items-start gap-2">
                           <span className="font-bold">
@@ -300,7 +300,7 @@ export default function MistakeNotebookClient({
                 </div>
 
                 {explanation && (
-                  <div className="mt-4 rounded-xl border border-blue-200 bg-[#F3F8FF] p-3 text-xs leading-relaxed text-slate-700">
+                  <div className="mt-4 rounded-md border border-blue-200 bg-[#F3F8FF] p-3 text-xs leading-relaxed text-slate-700">
                     <span className="font-bold text-[#0E1324]">
                       Explanation:{' '}
                     </span>

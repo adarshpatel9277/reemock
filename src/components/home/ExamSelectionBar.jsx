@@ -56,7 +56,7 @@ export default function ExamSelectionBar({ categories = [] }) {
 
   return (
     <section className="mx-auto max-w-7xl px-4 sm:px-6">
-      <div className="rounded-2xl border border-[#E2E8F0] bg-white p-4 shadow-[0_8px_30px_rgba(14,19,36,0.05)] sm:p-5">
+      <div className="rounded-lg border border-[#E2E8F0] bg-white p-4 shadow-[0_8px_30px_rgba(14,19,36,0.05)] sm:p-5">
         <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:gap-6">
           <div className="shrink-0 lg:w-44 lg:border-r lg:border-[#E2E8F0] lg:pr-5">
             <h2 className="text-base font-bold leading-snug text-[#0E1324]">
@@ -82,7 +82,7 @@ export default function ExamSelectionBar({ categories = [] }) {
                   key={item.key}
                   href={targetHref}
                   prefetch={true}
-                  className="group flex min-w-[96px] shrink-0 flex-col items-center justify-center gap-1.5 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-3 text-center transition hover:border-[#FF6B00]/70 hover:bg-[#FFF7ED]/50 hover:shadow-xs lg:min-w-0"
+                  className="group flex min-w-[96px] shrink-0 flex-col items-center justify-center gap-1.5 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-3 text-center transition hover:border-[#FF6B00]/70 hover:bg-[#FFF7ED]/50 hover:shadow-xs lg:min-w-0"
                 >
                   <Icon className="h-6 w-6 text-[#0E1324] transition group-hover:text-[#FF6B00]" />
                   <span className="text-xs font-semibold text-[#0E1324]">
@@ -95,7 +95,7 @@ export default function ExamSelectionBar({ categories = [] }) {
             <Link
               href="/exams"
               prefetch={true}
-              className="group flex min-w-[96px] shrink-0 flex-col items-center justify-center gap-1.5 rounded-xl border border-[#E2E8F0] bg-[#F3F8FF] px-3 py-3 text-center text-[#0E1324] transition hover:border-[#FF6B00] hover:bg-[#FFF7ED] lg:min-w-0"
+              className="group flex min-w-[96px] shrink-0 flex-col items-center justify-center gap-1.5 rounded-md border border-[#E2E8F0] bg-[#F3F8FF] px-3 py-3 text-center text-[#0E1324] transition hover:border-[#FF6B00] hover:bg-[#FFF7ED] lg:min-w-0"
             >
               <LayoutGrid className="h-6 w-6 text-[#0E1324] transition group-hover:text-[#FF6B00]" />
               <span className="inline-flex items-center gap-1 text-xs font-bold">

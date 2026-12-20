@@ -208,7 +208,7 @@ export default function AdminPaymentsClient({
     <div className="space-y-6">
       {/* KPI Summary Row */}
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-        <div className="rounded-2xl border border-amber-200 bg-amber-50 p-4">
+        <div className="rounded-lg border border-amber-200 bg-amber-50 p-4">
           <div className="flex items-center justify-between text-amber-800">
             <span className="text-xs font-bold uppercase tracking-wider">Pending Requests</span>
             <Clock className="h-4 w-4" />
@@ -218,7 +218,7 @@ export default function AdminPaymentsClient({
           </p>
         </div>
 
-        <div className="rounded-2xl border border-emerald-200 bg-emerald-50 p-4">
+        <div className="rounded-lg border border-emerald-200 bg-emerald-50 p-4">
           <div className="flex items-center justify-between text-emerald-700">
             <span className="text-xs font-bold uppercase tracking-wider">Approved Passes</span>
             <CheckCircle2 className="h-4 w-4" />
@@ -228,7 +228,7 @@ export default function AdminPaymentsClient({
           </p>
         </div>
 
-        <div className="rounded-2xl border border-[#E2E8F0] bg-white p-4">
+        <div className="rounded-lg border border-[#E2E8F0] bg-white p-4">
           <div className="flex items-center justify-between text-slate-600">
             <span className="text-xs font-bold uppercase tracking-wider">Total Collected</span>
             <IndianRupee className="h-4 w-4 text-[#FF6B00]" />
@@ -238,7 +238,7 @@ export default function AdminPaymentsClient({
           </p>
         </div>
 
-        <div className="rounded-2xl border border-rose-200 bg-rose-50 p-4">
+        <div className="rounded-lg border border-rose-200 bg-rose-50 p-4">
           <div className="flex items-center justify-between text-rose-700">
             <span className="text-xs font-bold uppercase tracking-wider">Rejected</span>
             <XCircle className="h-4 w-4" />
@@ -290,7 +290,7 @@ export default function AdminPaymentsClient({
             setGrantOpen(true);
           }}
           disabled={passPlans.length === 0}
-          className="inline-flex items-center gap-1.5 rounded-xl bg-[#FF6B00] px-4 py-2 text-xs font-bold text-white transition hover:bg-[#E65C00] disabled:cursor-not-allowed disabled:opacity-50"
+          className="inline-flex items-center gap-1.5 rounded-md bg-[#FF6B00] px-4 py-2 text-xs font-bold text-white transition hover:bg-[#E65C00] disabled:cursor-not-allowed disabled:opacity-50"
         >
           <Gift className="h-3.5 w-3.5" />
           <span>Grant Pass Manually</span>
@@ -299,7 +299,7 @@ export default function AdminPaymentsClient({
 
       {feedback.text && (
         <div
-          className={`rounded-xl border px-4 py-3 text-sm font-medium ${
+          className={`rounded-md border px-4 py-3 text-sm font-medium ${
             feedback.type === 'error'
               ? 'border-rose-200 bg-rose-50 text-rose-700'
               : 'border-emerald-200 bg-emerald-50 text-emerald-800'
@@ -311,14 +311,14 @@ export default function AdminPaymentsClient({
 
       {/* Requests Table */}
       {filteredRequests.length === 0 ? (
-        <div className="flex flex-col items-center rounded-2xl border border-dashed border-[#E2E8F0] bg-white p-10 text-center">
+        <div className="flex flex-col items-center rounded-lg border border-dashed border-[#E2E8F0] bg-white p-10 text-center">
           <EmptyStateGraphic className="h-32 w-40" />
           <p className="mt-3 text-sm font-bold text-[#0E1324]">
             No {activeFilter === 'all' ? '' : activeFilter} UPI payment requests found.
           </p>
         </div>
       ) : (
-        <div className="overflow-hidden rounded-2xl border border-[#E2E8F0] bg-white shadow-xs">
+        <div className="overflow-hidden rounded-lg border border-[#E2E8F0] bg-white shadow-xs">
           <div className="overflow-x-auto">
             <table className="w-full text-left text-xs sm:text-sm">
               <thead className="border-b border-[#E2E8F0] bg-[#F8FAFC] text-[11px] font-bold uppercase text-slate-500">
@@ -392,7 +392,7 @@ export default function AdminPaymentsClient({
 
                       <td className="px-4 py-3">
                         <span
-                          className={`inline-block rounded-full border px-2.5 py-0.5 text-[10px] font-bold uppercase ${statusClass}`}
+                          className={`inline-block rounded-md border px-2.5 py-0.5 text-[10px] font-bold uppercase ${statusClass}`}
                         >
                           {row.status}
                         </span>
@@ -455,7 +455,7 @@ export default function AdminPaymentsClient({
           <div
             role="dialog"
             aria-modal="true"
-            className="w-full max-w-md rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-2xl"
+            className="w-full max-w-md rounded-lg border border-[#E2E8F0] bg-white p-6 shadow-2xl"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-start justify-between gap-2">
@@ -493,7 +493,7 @@ export default function AdminPaymentsClient({
                 value={rejectReason}
                 onChange={(e) => setRejectReason(e.target.value)}
                 placeholder="UTR not matched"
-                className="mt-1.5 w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-rose-400 focus:bg-white focus:outline-none"
+                className="mt-1.5 w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-rose-400 focus:bg-white focus:outline-none"
               />
             </div>
 
@@ -502,7 +502,7 @@ export default function AdminPaymentsClient({
                 type="button"
                 disabled={Boolean(busyId)}
                 onClick={() => setRejectTarget(null)}
-                className="rounded-xl border border-[#E2E8F0] bg-white px-4 py-2 text-xs font-bold text-slate-700 hover:bg-[#F8FAFC]"
+                className="rounded-md border border-[#E2E8F0] bg-white px-4 py-2 text-xs font-bold text-slate-700 hover:bg-[#F8FAFC]"
               >
                 Cancel
               </button>
@@ -512,7 +512,7 @@ export default function AdminPaymentsClient({
                 onClick={() =>
                   submitReview(rejectTarget.id, 'reject', rejectReason.trim())
                 }
-                className="inline-flex items-center gap-1.5 rounded-xl bg-rose-600 px-4 py-2 text-xs font-bold text-white transition hover:bg-rose-700 disabled:opacity-50"
+                className="inline-flex items-center gap-1.5 rounded-md bg-rose-600 px-4 py-2 text-xs font-bold text-white transition hover:bg-rose-700 disabled:opacity-50"
               >
                 {busyId === rejectTarget.id && (
                   <Loader2 className="h-3.5 w-3.5 animate-spin" />
@@ -536,7 +536,7 @@ export default function AdminPaymentsClient({
             role="dialog"
             aria-modal="true"
             aria-labelledby="grant-pass-title"
-            className="w-full max-w-md rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-2xl"
+            className="w-full max-w-md rounded-lg border border-[#E2E8F0] bg-white p-6 shadow-2xl"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-start justify-between gap-2">
@@ -577,7 +577,7 @@ export default function AdminPaymentsClient({
                   value={grantEmail}
                   onChange={(e) => setGrantEmail(e.target.value)}
                   placeholder="student@example.com"
-                  className="mt-1.5 w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+                  className="mt-1.5 w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
                 />
               </div>
 
@@ -593,7 +593,7 @@ export default function AdminPaymentsClient({
                   required
                   value={grantPassKey}
                   onChange={(e) => setGrantPassKey(e.target.value)}
-                  className="mt-1.5 w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+                  className="mt-1.5 w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
                 >
                   {passPlans.map((p) => (
                     <option key={p.pass_key} value={p.pass_key}>
@@ -618,12 +618,12 @@ export default function AdminPaymentsClient({
                   required
                   value={grantDays}
                   onChange={(e) => setGrantDays(e.target.value)}
-                  className="mt-1.5 w-full rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+                  className="mt-1.5 w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-sm text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
                 />
               </div>
 
               {grantError && (
-                <p className="rounded-xl border border-rose-200 bg-rose-50 px-3 py-2 text-xs font-medium text-rose-700">
+                <p className="rounded-md border border-rose-200 bg-rose-50 px-3 py-2 text-xs font-medium text-rose-700">
                   {grantError}
                 </p>
               )}
@@ -633,14 +633,14 @@ export default function AdminPaymentsClient({
                   type="button"
                   disabled={grantBusy}
                   onClick={() => setGrantOpen(false)}
-                  className="rounded-xl border border-[#E2E8F0] bg-white px-4 py-2 text-xs font-bold text-slate-700 hover:bg-[#F8FAFC]"
+                  className="rounded-md border border-[#E2E8F0] bg-white px-4 py-2 text-xs font-bold text-slate-700 hover:bg-[#F8FAFC]"
                 >
                   Cancel
                 </button>
                 <button
                   type="submit"
                   disabled={grantBusy}
-                  className="inline-flex items-center gap-1.5 rounded-xl bg-[#FF6B00] px-4 py-2 text-xs font-bold text-white transition hover:bg-[#E65C00] disabled:opacity-50"
+                  className="inline-flex items-center gap-1.5 rounded-md bg-[#FF6B00] px-4 py-2 text-xs font-bold text-white transition hover:bg-[#E65C00] disabled:opacity-50"
                 >
                   {grantBusy && <Loader2 className="h-3.5 w-3.5 animate-spin" />}
                   <span>Grant Pass</span>
