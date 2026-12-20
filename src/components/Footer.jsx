@@ -1,105 +1,34 @@
 'use client';
 
 import Link from 'next/link';
-import { Send } from 'lucide-react';
 import ReeMockLogo from '@/components/ReeMockLogo';
-import { useSiteSettings } from '@/components/SiteSettingsContext';
 
 export default function Footer() {
-  const settings = useSiteSettings();
-  const socials = settings.social_links || {};
-  const siteName = settings.site_name ?? 'ReeMock';
-  const footerText = settings.footer_text ?? 'Practice. Prepare. Perform.';
-
   return (
-    <footer className="no-print border-t border-slate-200 bg-white py-6 text-sm text-slate-600">
-      <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-4 sm:flex-row sm:px-6">
-        <div className="flex flex-wrap items-center justify-center gap-3 sm:justify-start">
-          <ReeMockLogo href="/" size="sm" />
-          <span className="hidden h-4 w-px bg-slate-200 sm:inline-block" />
-          <span className="text-xs font-medium text-slate-500">
-            {footerText}
-          </span>
-        </div>
+    <footer className="no-print border-t border-slate-200 bg-white">
+      <div className="mx-auto flex max-w-7xl flex-col items-center justify-center gap-3 px-4 py-6 sm:px-6">
+        <ReeMockLogo href="/" size="sm" />
 
-        <div className="flex flex-wrap items-center justify-center gap-5">
-          <div className="flex items-center gap-2 text-slate-500">
-            <a
-              href={socials.youtube || '/mocks'}
-              target={socials.youtube ? '_blank' : undefined}
-              rel={socials.youtube ? 'noreferrer' : undefined}
-              aria-label={`${siteName} YouTube`}
-              className="rounded-lg p-1.5 transition hover:bg-[#F8FAFC] hover:text-[#0E1324]"
-            >
-              <svg
-                className="h-4 w-4"
-                viewBox="0 0 24 24"
-                fill="currentColor"
-                aria-hidden="true"
-              >
-                <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.2 31.2 0 0 0 0 12a31.2 31.2 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-5.8.5-5.8s0-3.9-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z" />
-              </svg>
-            </a>
-            <a
-              href={socials.telegram || '/live'}
-              target={socials.telegram ? '_blank' : undefined}
-              rel={socials.telegram ? 'noreferrer' : undefined}
-              aria-label={`${siteName} Telegram`}
-              className="rounded-lg p-1.5 transition hover:bg-[#F8FAFC] hover:text-[#0E1324]"
-            >
-              <Send className="h-4 w-4" />
-            </a>
-            {socials.instagram && (
-              <a
-                href={socials.instagram}
-                target="_blank"
-                rel="noreferrer"
-                aria-label={`${siteName} Instagram`}
-                className="rounded-lg p-1.5 transition hover:bg-[#F8FAFC] hover:text-[#0E1324]"
-              >
-                <svg
-                  className="h-4 w-4"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="2"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  aria-hidden="true"
-                >
-                  <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
-                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
-                  <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
-                </svg>
-              </a>
-            )}
-          </div>
-
-          <nav className="flex flex-wrap items-center justify-center gap-4 text-xs font-medium text-slate-600">
-            <Link href="/about" className="transition hover:text-[#0E1324]">
-              About
-            </Link>
-            <Link href="/privacy" className="transition hover:text-[#0E1324]">
-              Privacy Policy
-            </Link>
-            <Link href="/terms" className="transition hover:text-[#0E1324]">
-              Terms &amp; Conditions
-            </Link>
-            <Link
-              href="/refund"
-              className="transition hover:text-[#0E1324]"
-            >
-              Refund Policy
-            </Link>
-            <Link href="/contact" className="transition hover:text-[#0E1324]">
-              Contact Us
-            </Link>
-          </nav>
-
-          <p className="text-xs text-slate-400">
-            © 2026 {siteName} (www.reemock.site). All rights reserved.
-          </p>
-        </div>
+        <nav
+          aria-label="Footer links"
+          className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-sm text-[#475569]"
+        >
+          <Link href="/about" className="transition hover:text-[#0E1324]">
+            About
+          </Link>
+          <Link href="/privacy" className="transition hover:text-[#0E1324]">
+            Privacy Policy
+          </Link>
+          <Link href="/terms" className="transition hover:text-[#0E1324]">
+            Terms &amp; Conditions
+          </Link>
+          <Link href="/refund" className="transition hover:text-[#0E1324]">
+            Refund Policy
+          </Link>
+          <Link href="/contact" className="transition hover:text-[#0E1324]">
+            Contact Us
+          </Link>
+        </nav>
       </div>
     </footer>
   );

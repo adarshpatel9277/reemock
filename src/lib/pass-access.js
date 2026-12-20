@@ -66,7 +66,7 @@ export function canAccessTarget(accessState, requiredPassKey) {
   if (accessState.isTrialActive) {
     return { allowed: true, reason: 'trial' };
   }
-  return { allowed: false, reason: 'trial_expired' };
+  return { allowed: false, reason: 'pass_required' };
 }
 
 export function canAccessTargetOrAny(accessState, requiredPassKey) {
@@ -87,7 +87,7 @@ export function canAccessTargetOrAny(accessState, requiredPassKey) {
     return { allowed: true, reason: 'pass' };
   }
   if (accessState.isTrialActive) return { allowed: true, reason: 'trial' };
-  return { allowed: false, reason: 'trial_expired' };
+  return { allowed: false, reason: 'pass_required' };
 }
 
 const CATEGORY_PASS_KEY_MAP = {

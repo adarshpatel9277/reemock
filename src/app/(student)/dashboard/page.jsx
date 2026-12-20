@@ -299,20 +299,38 @@ export default async function DashboardPage({ searchParams }) {
     : null;
   const goalLabel = formatGoalLabel(profile);
 
+  const activePassKeys = Array.isArray(initialAccessState?.activePassKeys)
+    ? initialAccessState.activePassKeys
+    : [];
+  const getTestPassKey = (t) => {
+    const uniCourseSlug =
+      t.university_subjects?.university_semesters?.university_courses?.slug || '';
+    if (uniCourseSlug) return getCoursePassKey(uniCourseSlug);
+    return getCategoryPassKey(t.exams?.exam_categories?.slug);
+  };
+  const isOwnedByActivePass = (t) => {
+    if (activePassKeys.length === 0) return false;
+    const reqKey = getTestPassKey(t);
+    if (!reqKey) return false;
+    if (activePassKeys.includes(reqKey)) return true;
+    return reqKey.startsWith('uni:') && activePassKeys.includes('uni:all');
+  };
+
   const typeRank = { full_mock: 0, sectional: 1, pyq_mock: 2, topic: 3 };
   const goalMatchScore = (t) => {
+    if (isOwnedByActivePass(t)) return 0;
     const catSlug = t.exams?.exam_categories?.slug || '';
     const uniCourseSlug =
       t.university_subjects?.university_semesters?.university_courses?.slug || '';
     const uniSemNum =
       Number(t.university_subjects?.university_semesters?.semester_number || 0);
     if (targetCourseSlug && uniCourseSlug === targetCourseSlug) {
-      return targetSemNum && uniSemNum === targetSemNum ? 0 : 1;
+      return targetSemNum && uniSemNum === targetSemNum ? 1 : 2;
     }
     if (targetCats.size > 0 && catSlug && targetCats.has(catSlug)) {
-      return 0;
+      return 1;
     }
-    return 2;
+    return 3;
   };
 
   const recommendedTests = [...tests]
@@ -737,10 +755,13 @@ export default async function DashboardPage({ searchParams }) {
         {recommendedTests.length > 0 ? (
           <div className="mt-3 grid grid-cols-1 gap-4 md:grid-cols-3">
             {recommendedTests.map((test) => {
-              const unlocked = hasContentAccess(activeEnrollments, {
-                is_free: test.is_free,
-                batch_id: test.batch_id,
-              });
+              const ownedPass = isOwnedByActivePass(test);
+              const unlocked =
+                ownedPass ||
+                hasContentAccess(activeEnrollments, {
+                  is_free: test.is_free,
+                  batch_id: test.batch_id,
+                });
 
               return (
                 <div
@@ -749,7 +770,11 @@ export default async function DashboardPage({ searchParams }) {
                 >
                   <div>
                     <div className="flex items-center justify-between gap-2">
-                      {test.is_free ? (
+                      {ownedPass ? (
+                        <span className="rounded bg-emerald-50 border border-emerald-200 px-2 py-0.5 text-[11px] font-semibold text-emerald-700">
+                          Unlocked • Your Active Pass
+                        </span>
+                      ) : test.is_free ? (
                         <span className="rounded-md bg-emerald-50 px-2.5 py-0.5 text-xs font-semibold text-emerald-700">
                           FREE
                         </span>

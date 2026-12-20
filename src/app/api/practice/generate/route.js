@@ -4,7 +4,13 @@ import { createClient, getCachedUser } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import { buildQuestionExamLookup } from '@/lib/questionSharing';
 import { getActiveEnrollments } from '@/lib/access';
-import { canAccessTarget, canAccessTargetOrAny, getCategoryPassKey } from '@/lib/pass-access';
+import {
+  canAccessTarget,
+  canAccessTargetOrAny,
+  getCategoryPassKey,
+  getCoursePassKey,
+} from '@/lib/pass-access';
+import { safeErrorResponse } from '@/lib/security';
 import {
   getUserAccessState,
   resolveRequiredPassKeyForExamId,
@@ -145,21 +151,42 @@ export async function POST(request) {
       }
     }
 
-    // Core #17: Combine question_exam_map + accessible mock_tests
-    const [testsRes, lookup] = await Promise.all([
+    // Core #17: Combine question_exam_map + accessible mock_tests (strict per-category isolation)
+    const [testsRes, examsRes, lookup] = await Promise.all([
       db
         .from('mock_tests')
-        .select('id, exam_id, batch_id, is_free, exams(name, exam_categories(slug))')
+        .select(
+          'id, exam_id, batch_id, is_free, exams(name, exam_categories(slug)), university_subjects(university_semesters(university_courses(slug)))'
+        )
         .eq('is_published', true),
+      db.from('exams').select('id, exam_categories(slug)'),
       buildQuestionExamLookup(db),
     ]);
 
     if (testsRes.error) {
-      return NextResponse.json({ error: testsRes.error.message }, { status: 500 });
+      return safeErrorResponse('Failed to load accessible tests.', 500);
     }
 
+    const hasUnrestrictedAccess = Boolean(
+      accessState.isAdmin ||
+        accessState.hasLegacyAllAccess ||
+        accessState.isTrialActive
+    );
+
+    const allowedExamIds = new Set();
+    (examsRes.data ?? []).forEach((ex) => {
+      const catKey = getCategoryPassKey(ex.exam_categories?.slug);
+      if (canAccessTarget(accessState, catKey).allowed) {
+        allowedExamIds.add(ex.id);
+      }
+    });
+
     const accessibleTests = (testsRes.data ?? []).filter((t) => {
-      const testPassKey = getCategoryPassKey(t.exams?.exam_categories?.slug);
+      const uniCourseSlug =
+        t.university_subjects?.university_semesters?.university_courses?.slug;
+      const testPassKey = uniCourseSlug
+        ? getCoursePassKey(uniCourseSlug)
+        : getCategoryPassKey(t.exams?.exam_categories?.slug);
       if (canAccessTarget(accessState, testPassKey).allowed) return true;
       return Boolean(t.batch_id && activeBatchIds.has(t.batch_id));
     });
@@ -191,14 +218,22 @@ export async function POST(request) {
     }
 
     if (rowsRes.error) {
-      return NextResponse.json({ error: rowsRes.error.message }, { status: 500 });
+      return safeErrorResponse('Failed to load practice questions.', 500);
     }
 
     const pool = (rowsRes.data ?? [])
       .filter((row) => {
         if (row.status === 'archived' || row.status === 'draft') return false;
-        // Access gate: free standalone bank Qs (test_id null) OR accessible test
-        if (row.test_id && !accessibleTestIds.has(row.test_id)) return false;
+        // Strict per-category isolation: never leak unrelated categories through test_id=null bank rows.
+        if (row.test_id) {
+          if (!accessibleTestIds.has(row.test_id)) return false;
+        } else if (!hasUnrestrictedAccess) {
+          const mappedExams = lookup.examIdsByQuestion.get(row.id) ?? new Set();
+          const hasAllowedMapping = Array.from(mappedExams).some((id) =>
+            allowedExamIds.has(id)
+          );
+          if (!hasAllowedMapping) return false;
+        }
         // #17 Multi-Exam filter via question_exam_map
         if (mappedExamQIds && !mappedExamQIds.has(row.id)) return false;
         if (excludeAttemptedIds && excludeAttemptedIds.has(row.id)) return false;

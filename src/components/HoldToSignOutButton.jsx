@@ -8,7 +8,15 @@ import { clearStudentBrowserState } from '@/lib/clientLogout';
 
 const HOLD_DURATION_MS = 1500;
 
-export default function HoldToSignOutButton({ className = '' }) {
+export default function HoldToSignOutButton({
+  className = '',
+  idleLabel = 'Hold to Sign Out',
+  holdingLabel = 'Keep holding...',
+  signingOutLabel = 'Signing out...',
+  hintText = 'Hold for 1.5s to sign out',
+  redirectTo = '/login',
+  onSignedOut,
+}) {
   const router = useRouter();
   const [holding, setHolding] = useState(false);
   const [progress, setProgress] = useState(0);
@@ -49,7 +57,8 @@ export default function HoldToSignOutButton({ className = '' }) {
       clearStudentBrowserState();
       const supabase = createClient();
       await supabase.auth.signOut();
-      router.push('/login');
+      onSignedOut?.();
+      router.push(redirectTo);
       router.refresh();
     } catch {
       completedRef.current = false;
@@ -117,10 +126,10 @@ export default function HoldToSignOutButton({ className = '' }) {
   }
 
   const label = signingOut
-    ? 'Signing out...'
+    ? signingOutLabel
     : holding
-      ? 'Keep holding...'
-      : 'Hold to Sign Out';
+      ? holdingLabel
+      : idleLabel;
 
   return (
     <div className="space-y-1.5">
@@ -166,7 +175,7 @@ export default function HoldToSignOutButton({ className = '' }) {
 
       {showHint && !holding && !signingOut && (
         <p className="text-center text-[11px] font-medium text-slate-500">
-          Hold for 1.5s to sign out
+          {hintText}
         </p>
       )}
     </div>

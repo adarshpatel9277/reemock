@@ -26,6 +26,7 @@ import {
 } from 'lucide-react';
 import ReeMockLogo from '@/components/ReeMockLogo';
 import UserAvatar from '@/components/UserAvatar';
+import HoldToSignOutButton from '@/components/HoldToSignOutButton';
 import { useSiteSettings } from '@/components/SiteSettingsContext';
 import { isStaffRole } from '@/lib/rbac';
 
@@ -149,7 +150,7 @@ export default function SlideNavDrawer({
         href={item.href}
         prefetch={true}
         onClick={() => onClose?.()}
-        className={`flex items-center gap-2.5 rounded-md px-3 py-2 text-sm font-semibold transition ${
+        className={`flex items-center gap-2 rounded-md px-2.5 py-1.5 text-[13px] font-semibold transition lg:gap-2.5 lg:px-3 lg:py-2 lg:text-sm ${
           active
             ? 'bg-[#0E1324] text-white shadow-sm'
             : 'text-slate-700 hover:bg-[#F8FAFC] hover:text-[#0E1324]'
@@ -207,7 +208,7 @@ export default function SlideNavDrawer({
         role="dialog"
         aria-modal="true"
         aria-label="Navigation menu"
-        className={`fixed right-0 top-0 flex h-full w-[86%] max-w-[340px] flex-col border-l border-[#E2E8F0] bg-white shadow-xl transition-transform duration-300 ease-out ${
+        className={`fixed right-0 top-0 flex h-full w-[60%] min-w-[215px] max-w-[256px] flex-col overflow-hidden rounded-l-2xl border-l border-[#E2E8F0] bg-white shadow-xl transition-transform duration-300 ease-out lg:w-[320px] lg:max-w-[320px] lg:rounded-l-none ${
           isOpen ? 'translate-x-0' : 'translate-x-full'
         }`}
       >
@@ -279,14 +280,26 @@ export default function SlideNavDrawer({
           </div>
         </nav>
 
-        {/* Footer (Logged out only — Sign Out remains exclusively inside /profile) */}
-        {!isLoggedIn && (
-          <div className="grid shrink-0 grid-cols-2 gap-2.5 border-t border-[#E2E8F0] bg-[#F8FAFC] p-4 pb-[calc(1rem+env(safe-area-inset-bottom))]">
+        {/* Footer: Hold-to-Log-Out when logged in, Sign In / Get Started when logged out */}
+        {isLoggedIn ? (
+          <div className="mt-auto shrink-0 border-t border-[#E2E8F0] bg-[#F8FAFC] p-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))]">
+            <HoldToSignOutButton
+              className="w-full"
+              idleLabel="Log Out"
+              holdingLabel="Hold to Log Out"
+              signingOutLabel="Logging out..."
+              hintText="Hold for 1.5s to log out"
+              redirectTo="/"
+              onSignedOut={() => onClose?.()}
+            />
+          </div>
+        ) : (
+          <div className="grid shrink-0 grid-cols-2 gap-2.5 border-t border-[#E2E8F0] bg-[#F8FAFC] p-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))] lg:p-4">
             <Link
               href="/login"
               prefetch={true}
               onClick={() => onClose?.()}
-              className="inline-flex items-center justify-center rounded-md border border-[#E2E8F0] bg-white px-4 py-2.5 text-xs font-bold text-[#0E1324] transition hover:border-[#FF6B00]/60"
+              className="inline-flex items-center justify-center rounded-md border border-[#E2E8F0] bg-white px-3 py-2 text-xs font-bold text-[#0E1324] transition hover:border-[#FF6B00]/60 lg:px-4 lg:py-2.5"
             >
               Sign In
             </Link>
@@ -294,7 +307,7 @@ export default function SlideNavDrawer({
               href="/signup"
               prefetch={true}
               onClick={() => onClose?.()}
-              className="inline-flex items-center justify-center gap-1 rounded-md bg-[#FF6B00] px-4 py-2.5 text-xs font-bold text-white transition hover:bg-[#E65C00]"
+              className="inline-flex items-center justify-center gap-1 rounded-md bg-[#FF6B00] px-3 py-2 text-xs font-bold text-white transition hover:bg-[#E65C00] lg:px-4 lg:py-2.5"
             >
               <span>Get Started</span>
               <ArrowRight className="h-3.5 w-3.5" />
