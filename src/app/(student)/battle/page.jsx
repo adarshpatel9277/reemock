@@ -7,7 +7,7 @@ import BattleLobbyClient from '@/components/BattleLobbyClient';
 export const dynamic = 'force-dynamic';
 
 export const metadata = {
-  title: '1v1 Live Battle Room | ReeMock',
+  title: '1v1 Mock Battle',
   description:
     'Challenge friends in real-time 1v1 or group mock test battles with live progress tracking and bilingual solutions.',
 };

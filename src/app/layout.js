@@ -35,16 +35,31 @@ export const dynamic = 'force-dynamic';
 
 export async function generateMetadata() {
   const settings = await getSiteSettings();
-  const iconUrl = settings.logo_url || '/logo.png';
+  const siteName = settings.site_name || 'ReeMock';
+  const description =
+    'Bilingual (English + Hindi) Indian competitive exam mock tests, real CBT exam interface, PYQ library, and detailed accuracy analysis.';
   return {
-    title: `${settings.site_name} — ${settings.tagline}`,
-    description:
-      'Bilingual (English + Hindi) Indian competitive exam mock tests, real CBT exam interface, PYQ library, and detailed accuracy analysis.',
+    metadataBase: new URL('https://www.reemock.site'),
+    alternates: {
+      canonical: '/',
+    },
+    title: {
+      default: `${siteName} — Mock Tests for Competitive & University Exams`,
+      template: `%s | ${siteName}`,
+    },
+    description,
+    openGraph: {
+      siteName: 'ReeMock',
+      url: 'https://www.reemock.site',
+      type: 'website',
+      title: `${siteName} — Mock Tests for Competitive & University Exams`,
+      description,
+    },
     manifest: '/manifest.json',
     icons: {
-      icon: iconUrl,
-      shortcut: iconUrl,
-      apple: iconUrl,
+      icon: '/icon.png',
+      shortcut: '/icon.png',
+      apple: '/apple-icon.png',
     },
     verification: {
       google: 'zYp8w2CPLGq_DLvCeCnEFIWvdQ4N9OnwPBQqdYJauaM',
@@ -77,12 +92,38 @@ export default async function RootLayout({ children }) {
     '--brand-tint': settings.brand_tint,
   };
 
+  const websiteJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: 'ReeMock',
+    alternateName: ['ReeMock Site', 'reemock.site'],
+    url: 'https://www.reemock.site',
+  };
+
+  const organizationJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    name: 'ReeMock',
+    url: 'https://www.reemock.site',
+    logo: 'https://www.reemock.site/icon.png',
+  };
+
   return (
     <html
       lang="en"
       style={themeVars}
       className={`${inter.variable} ${devanagari.variable} ${geistMono.variable} h-full antialiased`}
     >
+      <head>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
+        />
+      </head>
       <body className="min-h-full overflow-x-clip bg-white font-sans text-[#0E1324] antialiased">
         <TopNavProgress />
         <FullscreenGuard />

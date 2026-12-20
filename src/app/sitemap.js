@@ -13,6 +13,7 @@ export default async function sitemap() {
     '/tests/topic-wise',
     '/pyq',
     '/current-affairs',
+    '/battle',
     '/batches',
     '/leaderboard',
     '/about',

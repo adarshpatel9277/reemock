@@ -18,17 +18,17 @@ export async function generateMetadata({ params }) {
   const catRow = categories.find((c) => matchesSlug(c, category, [c.name]));
   if (catRow) {
     return {
-      title: `${catRow.name} Exams & Mock Tests | ReeMock`,
+      title: `${catRow.name} Exams`,
       description: `Browse verified ${catRow.name} exams, subject-wise mocks, PYQs, and topic-wise practice tests.`,
     };
   }
   const legacyExam = exams.find((e) => matchesSlug(e, category, [e.name]));
   if (legacyExam) {
     return {
-      title: `${legacyExam.name} Mock Tests | ReeMock`,
+      title: `${legacyExam.name} Mock Tests`,
     };
   }
-  return { title: 'Category Not Found | ReeMock' };
+  return { title: 'Category Not Found' };
 }
 
 export default async function ExamCategoryPage({ params }) {

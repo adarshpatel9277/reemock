@@ -20,11 +20,12 @@ export async function generateMetadata({ params }) {
     matchesSlug(c, course, [c.short_code, c.name])
   );
   if (!courseRow) {
-    return { title: 'Course Not Found | ReeMock' };
+    return { title: 'Course Not Found' };
   }
   const courseCode = courseRow.short_code || courseRow.name;
+  const compactCode = String(courseCode).replace(/\./g, '');
   return {
-    title: `${courseCode} (${courseRow.name}) Semesters | ReeMock`,
+    title: `${compactCode} Mock Tests`,
     description: `Browse ${courseRow.name} semester-wise MCQ mocks (even semesters) and expected theory Q&A (odd semesters) under NEP-2020.`,
   };
 }

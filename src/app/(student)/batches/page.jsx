@@ -9,6 +9,12 @@ import BatchesStoreClient from '@/components/BatchesStoreClient';
 
 export const dynamic = 'force-dynamic';
 
+export const metadata = {
+  title: 'Passes & Plans',
+  description:
+    'Affordable 30-day passes for competitive exam categories and NEP-2020 university courses on ReeMock.',
+};
+
 export default async function BatchesPage({ searchParams }) {
   const [supabase, { user, profile }, settings, resolvedSearch] = await Promise.all([
     createClient(),
