@@ -27,9 +27,11 @@ import {
 } from '@/lib/analytics';
 import { getSiteSettings } from '@/lib/siteSettings';
 import { getMemoryRescueSummary } from '@/lib/memoryRescue';
+import { getUserAccessState } from '@/lib/server-access';
 import { withTimeout } from '@/lib/async';
 import StudentAnalyticsClient from '@/components/StudentAnalyticsClient';
 import FreeTrialBanner from '@/components/FreeTrialBanner';
+import TrialStatusBadge from '@/components/TrialStatusBadge';
 import GoogleNameConfirmModal from '@/components/GoogleNameConfirmModal';
 import ResumeUnfinishedBanner from '@/components/ResumeUnfinishedBanner';
 import EmptyStateGraphic from '@/components/graphics/EmptyStateGraphic';
@@ -63,6 +65,7 @@ export default async function DashboardPage({ searchParams }) {
     paymentsSettled,
     rescueSettled,
     pendingUpiSettled,
+    accessStateSettled,
   ] = await Promise.allSettled([
     getActiveEnrollments(supabase, user.id),
     withTimeout(
@@ -139,6 +142,7 @@ export default async function DashboardPage({ searchParams }) {
       5000,
       { data: null, error: null }
     ),
+    getUserAccessState(supabase, user),
   ]);
 
   const activeEnrollments =
@@ -170,6 +174,8 @@ export default async function DashboardPage({ searchParams }) {
     pendingUpiSettled.status === 'fulfilled' && !pendingUpiSettled.value?.error
       ? pendingUpiSettled.value?.data ?? null
       : null;
+  const initialAccessState =
+    accessStateSettled.status === 'fulfilled' ? accessStateSettled.value : null;
   const sprintCount = Math.min(5, rescueSummary.dueCount);
   const sprintMins = Math.max(1, Math.round(sprintCount * 0.6));
 
@@ -315,6 +321,7 @@ export default async function DashboardPage({ searchParams }) {
         </div>
 
         <div className="flex flex-wrap items-center gap-2.5 sm:shrink-0">
+          <TrialStatusBadge initialAccess={initialAccessState} />
           {pendingUpiRequest && (
             <Link
               href="/batches"
