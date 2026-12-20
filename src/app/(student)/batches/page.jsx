@@ -1,4 +1,5 @@
 import { createClient, getCachedUserProfile } from '@/lib/supabase/server';
+import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import { getActiveEnrollments } from '@/lib/access';
 import { getSiteSettings } from '@/lib/siteSettings';
 import { withTimeout } from '@/lib/async';
@@ -13,7 +14,9 @@ export default async function BatchesPage() {
     getSiteSettings(),
   ]);
 
-  const [batchesResult, enrollmentsResult, paymentsResult] =
+  const dbForUserReads = hasServiceRoleKey() ? createAdminClient() : supabase;
+
+  const [batchesResult, enrollmentsResult, paymentsResult, upiResult] =
     await Promise.allSettled([
       withTimeout(
         supabase
@@ -41,6 +44,20 @@ export default async function BatchesPage() {
             { data: [], error: null }
           )
         : Promise.resolve({ data: [] }),
+      user
+        ? withTimeout(
+            dbForUserReads
+              .from('upi_payment_requests')
+              .select(
+                'id, batch_id, plan_name, amount_inr, validity_days, utr_number, status, admin_note, created_at, reviewed_at'
+              )
+              .eq('user_id', user.id)
+              .order('created_at', { ascending: false })
+              .limit(20),
+            8000,
+            { data: [], error: null }
+          )
+        : Promise.resolve({ data: [] }),
     ]);
 
   const batchesData =
@@ -55,6 +72,10 @@ export default async function BatchesPage() {
   const paymentsData =
     paymentsResult.status === 'fulfilled'
       ? paymentsResult.value?.data ?? []
+      : [];
+  const upiRequestsData =
+    upiResult.status === 'fulfilled' && !upiResult.value?.error
+      ? upiResult.value?.data ?? []
       : [];
 
   const hasAllAccess = activeEnrollments.some(
@@ -75,6 +96,12 @@ export default async function BatchesPage() {
       hasAllAccess={hasAllAccess}
       showTrialBanner={showTrialBanner}
       paidPayments={paymentsData}
+      initialUpiRequests={upiRequestsData}
+      upiId={String(process.env.NEXT_PUBLIC_UPI_ID || '').trim()}
+      upiPayeeName={
+        String(process.env.NEXT_PUBLIC_UPI_PAYEE_NAME || 'ReeMock').trim() ||
+        'ReeMock'
+      }
       user={
         user
           ? {

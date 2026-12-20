@@ -62,6 +62,7 @@ export default async function DashboardPage({ searchParams }) {
     dailyQuizSettled,
     paymentsSettled,
     rescueSettled,
+    pendingUpiSettled,
   ] = await Promise.allSettled([
     getActiveEnrollments(supabase, user.id),
     withTimeout(
@@ -126,6 +127,18 @@ export default async function DashboardPage({ searchParams }) {
       { data: [], error: null }
     ),
     getMemoryRescueSummary(rescueDb, user.id, { autoBackfill: true }),
+    withTimeout(
+      rescueDb
+        .from('upi_payment_requests')
+        .select('id, plan_name, amount_inr, utr_number, created_at')
+        .eq('user_id', user.id)
+        .eq('status', 'pending')
+        .order('created_at', { ascending: false })
+        .limit(1)
+        .maybeSingle(),
+      5000,
+      { data: null, error: null }
+    ),
   ]);
 
   const activeEnrollments =
@@ -153,6 +166,10 @@ export default async function DashboardPage({ searchParams }) {
     rescueSettled.status === 'fulfilled'
       ? rescueSettled.value
       : { dueCount: 0, masteredCount: 0, totalCount: 0, reviewTimestamps: [] };
+  const pendingUpiRequest =
+    pendingUpiSettled.status === 'fulfilled' && !pendingUpiSettled.value?.error
+      ? pendingUpiSettled.value?.data ?? null
+      : null;
   const sprintCount = Math.min(5, rescueSummary.dueCount);
   const sprintMins = Math.max(1, Math.round(sprintCount * 0.6));
 
@@ -298,6 +315,16 @@ export default async function DashboardPage({ searchParams }) {
         </div>
 
         <div className="flex flex-wrap items-center gap-2.5 sm:shrink-0">
+          {pendingUpiRequest && (
+            <Link
+              href="/batches"
+              prefetch={true}
+              className="inline-flex items-center gap-1.5 rounded-xl border border-amber-200 bg-amber-50 px-3 py-2 text-xs font-semibold text-amber-800 transition hover:bg-amber-100"
+            >
+              <Clock className="h-3.5 w-3.5 shrink-0" />
+              <span>UPI Pending: {pendingUpiRequest.plan_name}</span>
+            </Link>
+          )}
           {primaryEnrollment ? (
             <>
               <span className="inline-flex items-center gap-1.5 rounded-xl border border-emerald-200 bg-emerald-50 px-3 py-2 text-xs font-semibold text-emerald-700">

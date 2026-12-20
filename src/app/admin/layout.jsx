@@ -94,16 +94,21 @@ export default async function AdminLayout({ children }) {
   const supabase = await createClient();
   const db = hasServiceRoleKey() ? createAdminClient() : supabase;
 
-  const [reportsCountRes, pendingCountRes] = await Promise.allSettled([
-    db
-      .from('question_reports')
-      .select('id', { count: 'exact', head: true })
-      .eq('status', 'open'),
-    db
-      .from('questions')
-      .select('id', { count: 'exact', head: true })
-      .eq('status', 'pending_review'),
-  ]);
+  const [reportsCountRes, pendingCountRes, pendingUpiCountRes] =
+    await Promise.allSettled([
+      db
+        .from('question_reports')
+        .select('id', { count: 'exact', head: true })
+        .eq('status', 'open'),
+      db
+        .from('questions')
+        .select('id', { count: 'exact', head: true })
+        .eq('status', 'pending_review'),
+      db
+        .from('upi_payment_requests')
+        .select('id', { count: 'exact', head: true })
+        .eq('status', 'pending'),
+    ]);
 
   const openReportsCount =
     reportsCountRes.status === 'fulfilled' && !reportsCountRes.value?.error
@@ -112,6 +117,10 @@ export default async function AdminLayout({ children }) {
   const pendingReviewCount =
     pendingCountRes.status === 'fulfilled' && !pendingCountRes.value?.error
       ? pendingCountRes.value.count ?? 0
+      : 0;
+  const pendingUpiCount =
+    pendingUpiCountRes.status === 'fulfilled' && !pendingUpiCountRes.value?.error
+      ? pendingUpiCountRes.value.count ?? 0
       : 0;
 
   return (
@@ -124,6 +133,7 @@ export default async function AdminLayout({ children }) {
         email={user.email}
         openReportsCount={openReportsCount}
         pendingReviewCount={pendingReviewCount}
+        pendingUpiCount={pendingUpiCount}
       >
         {children}
       </AdminSidebarShell>

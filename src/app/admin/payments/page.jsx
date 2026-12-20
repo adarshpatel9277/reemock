@@ -1,10 +1,10 @@
 import Link from 'next/link';
 import { redirect } from 'next/navigation';
-import { IndianRupee, Receipt } from 'lucide-react';
+import { Receipt } from 'lucide-react';
 import { createClient, getCachedUserProfile } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import { isAdminOrOwner } from '@/lib/rbac';
-import EmptyStateGraphic from '@/components/graphics/EmptyStateGraphic';
+import AdminPaymentsClient from '@/components/AdminPaymentsClient';
 
 export const dynamic = 'force-dynamic';
 
@@ -20,138 +20,76 @@ export default async function AdminPaymentsPage() {
   const supabase = await createClient();
   const db = hasServiceRoleKey() ? createAdminClient() : supabase;
 
-  const { data: payments } = await db
-    .from('payments')
-    .select(
-      'id, user_id, batch_id, razorpay_order_id, razorpay_payment_id, amount_inr, status, created_at, batches(title, plan_type)'
-    )
-    .order('created_at', { ascending: false })
-    .limit(150);
+  const [upiRes, razorpayRes] = await Promise.allSettled([
+    db
+      .from('upi_payment_requests')
+      .select(
+        'id, user_id, user_email, user_name, batch_id, plan_name, amount_inr, validity_days, utr_number, status, admin_note, reviewed_by, reviewed_at, created_at'
+      )
+      .order('created_at', { ascending: false })
+      .limit(500),
+    db
+      .from('payments')
+      .select(
+        'id, user_id, batch_id, razorpay_order_id, razorpay_payment_id, amount_inr, status, created_at, batches(title, plan_type)'
+      )
+      .order('created_at', { ascending: false })
+      .limit(50),
+  ]);
 
-  const list = payments ?? [];
-  const userIds = Array.from(new Set(list.map((p) => p.user_id).filter(Boolean)));
-  const profileById = {};
-  const emailById = {};
-
-  if (userIds.length > 0) {
-    const { data: profs } = await db
-      .from('profiles')
-      .select('id, full_name')
-      .in('id', userIds);
-    (profs ?? []).forEach((p) => {
-      profileById[p.id] = p.full_name || 'Student';
-    });
-
-    if (hasServiceRoleKey()) {
-      try {
-        const { data: usersPage } = await db.auth.admin.listUsers({
-          page: 1,
-          perPage: 1000,
-        });
-        (usersPage?.users ?? []).forEach((u) => {
-          emailById[u.id] = u.email || '';
-        });
-      } catch {
-        // Ignore auth admin list failure
-      }
-    }
-  }
-
-  const totalPaidInr = list
-    .filter((p) => p.status === 'paid')
-    .reduce((sum, p) => sum + Number(p.amount_inr || 0), 0);
+  const upiRequests =
+    upiRes.status === 'fulfilled' && !upiRes.value?.error
+      ? upiRes.value?.data ?? []
+      : [];
+  const legacyPayments =
+    razorpayRes.status === 'fulfilled' && !razorpayRes.value?.error
+      ? razorpayRes.value?.data ?? []
+      : [];
 
   return (
-    <div className="space-y-6">
-      <div className="flex flex-wrap items-center justify-between gap-4">
-        <div>
-          <h1 className="text-2xl font-extrabold text-[#0E1324]">
-            Razorpay Payment History
-          </h1>
-          <p className="mt-1 text-sm text-slate-600">
-            Live record of checkout orders, paid transactions, and downloadable
-            GST invoices.
-          </p>
-        </div>
-
-        <div className="rounded-2xl border border-emerald-200 bg-emerald-50 px-4 py-2.5 text-right">
-          <p className="text-[11px] font-bold uppercase text-emerald-700">
-            Total Paid Revenue
-          </p>
-          <p className="flex items-center justify-end gap-1 text-xl font-extrabold text-emerald-800">
-            <IndianRupee className="h-4 w-4" />
-            <span>{totalPaidInr.toLocaleString('en-IN')}</span>
-          </p>
-        </div>
+    <div className="space-y-8">
+      <div>
+        <h1 className="text-2xl font-extrabold text-[#0E1324]">
+          UPI Payment Approvals
+        </h1>
+        <p className="mt-1 text-sm text-slate-600">
+          Verify 12-digit UTR references from PhonePe, GPay, or Paytm and unlock student passes in one click.
+        </p>
       </div>
 
-      {list.length === 0 ? (
-        <div className="flex flex-col items-center rounded-2xl border border-dashed border-slate-200 bg-white p-10 text-center">
-          <EmptyStateGraphic className="h-32 w-40" />
-          <p className="mt-3 text-sm font-semibold text-[#0E1324]">
-            No payment transactions recorded yet.
-          </p>
-        </div>
-      ) : (
-        <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
-          <div className="overflow-x-auto">
-            <table className="w-full text-left text-xs sm:text-sm">
-              <thead className="border-b border-slate-200 bg-[#F8FAFC] text-[11px] font-bold uppercase text-slate-500">
-                <tr>
-                  <th className="px-4 py-3">Student</th>
-                  <th className="px-4 py-3">Batch / Plan</th>
-                  <th className="px-4 py-3">Amount</th>
-                  <th className="px-4 py-3">Status</th>
-                  <th className="px-4 py-3">Payment / Order ID</th>
-                  <th className="px-4 py-3">Date</th>
-                  <th className="px-4 py-3 text-right">Receipt</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-slate-100">
-                {list.map((p) => {
-                  const statusColor =
-                    p.status === 'paid'
-                      ? 'bg-emerald-50 text-emerald-700 border-emerald-200'
-                      : p.status === 'failed'
-                        ? 'bg-rose-50 text-rose-700 border-rose-200'
-                        : 'bg-amber-50 text-amber-700 border-amber-200';
+      <AdminPaymentsClient initialRequests={upiRequests} />
 
-                  return (
+      {legacyPayments.length > 0 && (
+        <section className="space-y-3 border-t border-[#E2E8F0] pt-6">
+          <h2 className="text-lg font-extrabold text-[#0E1324]">
+            Legacy Razorpay History
+          </h2>
+          <div className="overflow-hidden rounded-2xl border border-[#E2E8F0] bg-white shadow-xs">
+            <div className="overflow-x-auto">
+              <table className="w-full text-left text-xs sm:text-sm">
+                <thead className="border-b border-[#E2E8F0] bg-[#F8FAFC] text-[11px] font-bold uppercase text-slate-500">
+                  <tr>
+                    <th className="px-4 py-3">Batch / Plan</th>
+                    <th className="px-4 py-3">Amount</th>
+                    <th className="px-4 py-3">Status</th>
+                    <th className="px-4 py-3">Payment ID</th>
+                    <th className="px-4 py-3 text-right">Receipt</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-slate-100">
+                  {legacyPayments.map((p) => (
                     <tr key={p.id}>
-                      <td className="px-4 py-3">
-                        <p className="font-semibold text-[#0E1324]">
-                          {profileById[p.user_id] || 'Student'}
-                        </p>
-                        {emailById[p.user_id] && (
-                          <p className="text-[11px] text-slate-500">
-                            {emailById[p.user_id]}
-                          </p>
-                        )}
-                      </td>
                       <td className="px-4 py-3 font-medium text-[#0E1324]">
                         {p.batches?.title || 'Batch'}
                       </td>
                       <td className="px-4 py-3 font-bold text-[#0E1324]">
                         ₹{Number(p.amount_inr || 0).toLocaleString('en-IN')}
                       </td>
-                      <td className="px-4 py-3">
-                        <span
-                          className={`inline-block rounded-full border px-2.5 py-0.5 text-[10px] font-bold uppercase ${statusColor}`}
-                        >
-                          {p.status}
-                        </span>
+                      <td className="px-4 py-3 uppercase text-[11px] font-bold text-slate-600">
+                        {p.status}
                       </td>
                       <td className="px-4 py-3 font-mono text-[11px] text-slate-500">
                         {p.razorpay_payment_id || p.razorpay_order_id || '—'}
-                      </td>
-                      <td className="px-4 py-3 text-xs text-slate-500">
-                        {p.created_at
-                          ? new Date(p.created_at).toLocaleDateString('en-IN', {
-                              day: '2-digit',
-                              month: 'short',
-                              year: 'numeric',
-                            })
-                          : '—'}
                       </td>
                       <td className="px-4 py-3 text-right">
                         {p.status === 'paid' ? (
@@ -167,12 +105,12 @@ export default async function AdminPaymentsPage() {
                         )}
                       </td>
                     </tr>
-                  );
-                })}
-              </tbody>
-            </table>
+                  ))}
+                </tbody>
+              </table>
+            </div>
           </div>
-        </div>
+        </section>
       )}
     </div>
   );

@@ -62,7 +62,7 @@ const SEGMENT_LABELS = {
   coupons: 'Discount Coupons',
   users: 'Users & 5-Role RBAC',
   testimonials: 'Testimonials',
-  payments: 'Payment History',
+  payments: 'UPI Payments',
 };
 
 export default function AdminSidebarShell({
@@ -72,6 +72,7 @@ export default function AdminSidebarShell({
   email,
   openReportsCount = 0,
   pendingReviewCount = 0,
+  pendingUpiCount = 0,
   children,
 }) {
   const pathname = usePathname() || '/admin';
@@ -195,8 +196,10 @@ export default function AdminSidebarShell({
     },
     {
       href: '/admin/payments',
-      label: 'Payment History',
+      label: 'UPI Payments',
       icon: IndianRupee,
+      badge: pendingUpiCount > 0 ? pendingUpiCount : null,
+      badgeClassName: 'bg-amber-100 text-amber-800',
     },
   ];
 
@@ -296,7 +299,11 @@ export default function AdminSidebarShell({
                 <span className="truncate">{item.label}</span>
               </span>
               {item.badge ? (
-                <span className="rounded-full bg-rose-100 px-2 py-0.5 text-[10px] font-extrabold text-rose-700">
+                <span
+                  className={`rounded-full px-2 py-0.5 text-[10px] font-extrabold ${
+                    item.badgeClassName || 'bg-rose-100 text-rose-700'
+                  }`}
+                >
                   {item.badge}
                 </span>
               ) : null}

@@ -9,30 +9,34 @@ import {
   Clock,
   Crown,
   FileText,
+  QrCode,
   ShieldCheck,
   Sparkles,
-  Tag,
-  X,
   Zap,
 } from 'lucide-react';
 import FreeTrialBanner from '@/components/FreeTrialBanner';
+import UpiCheckoutModal from '@/components/UpiCheckoutModal';
 import EmptyStateGraphic from '@/components/graphics/EmptyStateGraphic';
 import { useSiteSettings } from '@/components/SiteSettingsContext';
 import { getBatchDiscountPercent, getBatchFeaturesList } from '@/lib/pricing';
 
-function loadRazorpayScript() {
-  return new Promise((resolve) => {
-    if (typeof window !== 'undefined' && window.Razorpay) {
-      resolve(true);
-      return;
-    }
-    const script = document.createElement('script');
-    script.src = 'https://checkout.razorpay.com/v1/checkout.js';
-    script.onload = () => resolve(true);
-    script.onerror = () => resolve(false);
-    document.body.appendChild(script);
-  });
-}
+const UPI_STATUS_META = {
+  pending: {
+    label: 'Pending',
+    className: 'border-amber-200 bg-amber-50 text-amber-800',
+    note: 'Awaiting admin verification',
+  },
+  approved: {
+    label: 'Approved',
+    className: 'border-emerald-200 bg-emerald-50 text-emerald-700',
+    note: 'Active pass unlocked',
+  },
+  rejected: {
+    label: 'Rejected',
+    className: 'border-rose-200 bg-rose-50 text-rose-700',
+    note: 'UTR could not be verified — you can submit a new request.',
+  },
+};
 
 export default function BatchesStoreClient({
   batches,
@@ -40,23 +44,17 @@ export default function BatchesStoreClient({
   hasAllAccess,
   showTrialBanner = false,
   paidPayments = [],
+  initialUpiRequests = [],
+  upiId = '',
+  upiPayeeName = 'ReeMock',
   user,
 }) {
   const router = useRouter();
   const settings = useSiteSettings();
-  const PAYMENTS_ENABLED = Boolean(settings.feature_flags?.payments_enabled);
   const siteName = settings.site_name || 'ReeMock';
 
-  const [loadingId, setLoadingId] = useState(null);
-  const [error, setError] = useState('');
-  const [successMsg, setSuccessMsg] = useState('');
-
-  const [couponInput, setCouponInput] = useState('');
-  const [applyingCoupon, setApplyingCoupon] = useState(false);
-  const [appliedCode, setAppliedCode] = useState('');
-  const [couponFeedback, setCouponFeedback] = useState('');
-  const [couponError, setCouponError] = useState('');
-  const [discountsByBatch, setDiscountsByBatch] = useState({});
+  const [selectedBatch, setSelectedBatch] = useState(null);
+  const [upiRequests, setUpiRequests] = useState(initialUpiRequests);
 
   const activeSet = new Set(activeBatchIds);
   const passes = batches.filter((b) => b.plan_type === 'all_access_pass');
@@ -64,187 +62,34 @@ export default function BatchesStoreClient({
     (b) => b.plan_type !== 'all_access_pass'
   );
 
-  async function handleApplyCoupon(e) {
-    e.preventDefault();
-    const code = couponInput.trim().toUpperCase();
-    setCouponError('');
-    setCouponFeedback('');
-
-    if (!code) {
-      setCouponError('Please enter a coupon code.');
-      return;
-    }
-
-    if (batches.length === 0) {
-      setCouponError('No published plans available to apply this coupon.');
-      return;
-    }
-
-    setApplyingCoupon(true);
-    try {
-      const results = await Promise.all(
-        batches.map(async (batch) => {
-          const res = await fetch('/api/coupons/validate', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ code, batchId: batch.id }),
-          });
-          const data = await res.json();
-          return { batchId: batch.id, ok: res.ok, data };
-        })
-      );
-
-      const firstValid = results.find((r) => r.ok && r.data?.valid);
-      if (!firstValid) {
-        setAppliedCode('');
-        setDiscountsByBatch({});
-        setCouponError(
-          results[0]?.data?.message || 'Invalid or expired coupon code.'
-        );
-        return;
-      }
-
-      const nextMap = {};
-      results.forEach((r) => {
-        if (r.ok && r.data?.valid) {
-          nextMap[r.batchId] = {
-            discountInr: r.data.discountInr,
-            finalPriceInr: r.data.finalPriceInr,
-          };
-        }
-      });
-
-      setAppliedCode(code);
-      setCouponInput(code);
-      setDiscountsByBatch(nextMap);
-      setCouponFeedback(
-        `Coupon "${code}" applied! Discounted prices are shown on each plan below.`
-      );
-    } catch {
-      setCouponError('Could not validate coupon. Please try again.');
-    } finally {
-      setApplyingCoupon(false);
-    }
-  }
-
-  function clearCoupon() {
-    setCouponInput('');
-    setAppliedCode('');
-    setDiscountsByBatch({});
-    setCouponFeedback('');
-    setCouponError('');
-  }
-
-  async function handleBuy(batch) {
-    if (!PAYMENTS_ENABLED) return;
-    setError('');
-    setSuccessMsg('');
-
+  function handleOpenCheckout(batch) {
     if (!user) {
       router.push('/login?next=/batches');
       return;
     }
-
-    setLoadingId(batch.id);
-    try {
-      const sdkLoaded = await loadRazorpayScript();
-      if (!sdkLoaded) {
-        setError('Failed to load Razorpay checkout SDK. Check your connection.');
-        setLoadingId(null);
-        return;
-      }
-
-      const res = await fetch('/api/razorpay/order', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          batchId: batch.id,
-          couponCode: appliedCode || undefined,
-        }),
-      });
-
-      const data = await res.json();
-      if (!res.ok) {
-        setError(data.error || 'Could not initiate payment order.');
-        setLoadingId(null);
-        return;
-      }
-
-      const options = {
-        key: data.keyId,
-        amount: data.amount,
-        currency: 'INR',
-        name: siteName,
-        description: batch.title,
-        order_id: data.orderId,
-        prefill: {
-          name: user.fullName || '',
-          email: user.email || '',
-        },
-        theme: {
-          color: settings.brand_accent || '#FF6B00',
-        },
-        handler: async (response) => {
-          try {
-            const verifyRes = await fetch('/api/razorpay/verify', {
-              method: 'POST',
-              headers: { 'Content-Type': 'application/json' },
-              body: JSON.stringify({
-                razorpay_order_id: response.razorpay_order_id,
-                razorpay_payment_id: response.razorpay_payment_id,
-                razorpay_signature: response.razorpay_signature,
-                couponCode: appliedCode || undefined,
-              }),
-            });
-            if (verifyRes.ok) {
-              setSuccessMsg(
-                `Payment verified for "${batch.title}"! Your plan is now active.`
-              );
-            } else {
-              setSuccessMsg(
-                `Payment received for "${batch.title}"! Your enrollment is activating now.`
-              );
-            }
-          } catch {
-            setSuccessMsg(
-              `Payment received for "${batch.title}"! Your enrollment is activating now.`
-            );
-          }
-          router.refresh();
-          setTimeout(() => router.refresh(), 2500);
-        },
-      };
-
-      const rzp = new window.Razorpay(options);
-      rzp.on('payment.failed', (resp) => {
-        setError(resp.error?.description || 'Payment failed or cancelled.');
-      });
-      rzp.open();
-    } catch {
-      setError('Something went wrong while starting checkout.');
-    } finally {
-      setLoadingId(null);
-    }
+    setSelectedBatch(batch);
   }
 
-  function renderPlanPrice(item, isLarge) {
-    const discount = discountsByBatch[item.id];
-    const hasCouponDiscount = Boolean(discount && discount.discountInr > 0);
-    const finalPrice = hasCouponDiscount ? discount.finalPriceInr : item.price_inr;
+  function handleUpiSubmitted(createdReq) {
+    if (createdReq?.id) {
+      setUpiRequests((prev) => [
+        createdReq,
+        ...prev.filter((item) => item.id !== createdReq.id),
+      ]);
+    }
+    router.refresh();
+  }
+
+  function renderPlanPrice(item) {
+    const finalPrice = Number(item.price_inr || 0);
     const mrpInr = Number(item.original_price_inr ?? item.mrp_inr ?? 0);
-    const strikePrice = hasCouponDiscount
-      ? Math.max(mrpInr, Number(item.price_inr || 0))
-      : mrpInr > Number(item.price_inr || 0)
-        ? mrpInr
-        : 0;
+    const strikePrice = mrpInr > finalPrice ? mrpInr : 0;
     const discountPercent = getBatchDiscountPercent(finalPrice, strikePrice);
 
     return (
-      <div className={isLarge ? 'mt-5' : 'mt-4'}>
+      <div className="mt-4">
         <div className="flex flex-wrap items-baseline gap-2.5">
-          <span
-            className={`${isLarge ? 'text-3xl' : 'text-3xl'} font-extrabold tracking-tight text-[#0E1324]`}
-          >
+          <span className="text-3xl font-extrabold tracking-tight text-[#0E1324]">
             ₹{finalPrice}
           </span>
           {strikePrice > finalPrice && (
@@ -263,12 +108,6 @@ export default function BatchesStoreClient({
           <Clock className="h-3.5 w-3.5 text-[#FF6B00]" />
           <span>Valid for {item.validity_days} Days</span>
         </div>
-
-        {hasCouponDiscount && (
-          <p className="mt-1.5 text-xs font-semibold text-emerald-700">
-            Extra ₹{discount.discountInr} saved with {appliedCode}
-          </p>
-        )}
       </div>
     );
   }
@@ -302,40 +141,44 @@ export default function BatchesStoreClient({
       );
     }
 
-    if (!PAYMENTS_ENABLED) {
+    const pendingForBatch = upiRequests.find(
+      (r) => r.batch_id === item.id && r.status === 'pending'
+    );
+
+    if (pendingForBatch) {
       return (
         <button
           type="button"
-          disabled
-          className="mt-6 inline-flex w-full cursor-not-allowed items-center justify-center gap-2 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] px-4 py-2.5 text-xs font-semibold text-slate-500 sm:text-sm"
+          onClick={() => handleOpenCheckout(item)}
+          className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-xl border border-amber-200 bg-amber-50 px-4 py-2.5 text-sm font-bold text-amber-800 transition hover:bg-amber-100"
         >
-          <Clock className="h-4 w-4 text-[#FF6B00]" />
-          <span>Coming Soon — Payments Opening Shortly</span>
+          <Clock className="h-4 w-4" />
+          <span>Pending Verification</span>
         </button>
       );
     }
 
-    const discount = discountsByBatch[item.id];
-    const payablePrice = discount ? discount.finalPriceInr : item.price_inr;
-
     return (
       <button
         type="button"
-        disabled={loadingId === item.id}
-        onClick={() => handleBuy(item)}
+        onClick={() => handleOpenCheckout(item)}
         style={{
           backgroundColor:
             isPass || item.is_popular
               ? 'var(--brand-accent, #FF6B00)'
               : 'var(--brand-primary, #0E1324)',
         }}
-        className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-xl px-4 py-3 text-sm font-bold text-white shadow-sm transition hover:opacity-95 disabled:opacity-50"
+        className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-xl px-4 py-3 text-sm font-bold text-white shadow-sm transition hover:opacity-95"
       >
-        {(isPass || item.is_popular) && <Zap className="h-4 w-4" />}
+        {isPass || item.is_popular ? (
+          <Zap className="h-4 w-4" />
+        ) : (
+          <QrCode className="h-4 w-4" />
+        )}
         <span>
-          {loadingId === item.id
-            ? 'Starting Checkout...'
-            : `Enroll Now — ₹${payablePrice}`}
+          {isPass
+            ? `Buy Pass — ₹${item.price_inr}`
+            : `Enroll Now — ₹${item.price_inr}`}
         </span>
       </button>
     );
@@ -345,29 +188,19 @@ export default function BatchesStoreClient({
     <div className="space-y-8">
       {showTrialBanner && <FreeTrialBanner userLoggedIn={Boolean(user)} />}
 
-      {!PAYMENTS_ENABLED && (
-        <div className="flex items-center gap-2.5 rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm font-medium text-amber-800">
-          <Clock className="h-4 w-4 shrink-0 text-[#FF6B00]" />
-          <span>
-            Paid batches &amp; All-Access Pass checkout is launching soon. Enjoy
-            our Free Mock Tests &amp; PYQs right now!
-          </span>
-        </div>
-      )}
-
-      <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
+      <div className="rounded-2xl border border-[#E2E8F0] bg-white p-6 shadow-xs">
         <div className="flex flex-wrap items-center justify-between gap-4">
           <div>
             <span className="inline-flex items-center gap-1.5 rounded-full bg-orange-50 px-3 py-1 text-xs font-semibold text-[#FF6B00]">
               <ShieldCheck className="h-3.5 w-3.5" />
-              UPI • Cards • NetBanking via Razorpay
+              0% Fee • Direct UPI QR &amp; UTR
             </span>
             <h1 className="mt-3 text-2xl font-extrabold text-[#0E1324] sm:text-3xl">
               Paid Batches &amp; All-Access Pass
             </h1>
             <p className="mt-1 text-sm text-slate-600">
               Pick a single exam batch or unlock every exam test series and PYQ
-              PDF with an All-Access Pass.
+              paper with an All-Access Pass. Pay directly via PhonePe, GPay, or Paytm.
             </p>
           </div>
           {hasAllAccess && (
@@ -377,66 +210,7 @@ export default function BatchesStoreClient({
             </span>
           )}
         </div>
-
-        {/* Coupon Code Bar */}
-        <form
-          onSubmit={handleApplyCoupon}
-          className="mt-5 border-t border-slate-100 pt-5"
-        >
-          <label className="mb-2 flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-slate-600">
-            <Tag className="h-3.5 w-3.5 text-[#FF6B00]" />
-            <span>Have a Coupon Code?</span>
-          </label>
-          <div className="flex flex-wrap items-center gap-2">
-            <input
-              type="text"
-              value={couponInput}
-              onChange={(e) => setCouponInput(e.target.value.toUpperCase())}
-              placeholder="Enter promo code (e.g. REEMOCK50)"
-              className="w-full max-w-xs rounded-xl border border-slate-200 bg-[#F8FAFC] px-3.5 py-2 text-sm uppercase text-[#0E1324] placeholder-slate-400 focus:border-blue-500 focus:bg-white focus:outline-none"
-            />
-            <button
-              type="submit"
-              disabled={applyingCoupon}
-              className="rounded-xl bg-[#0E1324] px-4 py-2 text-sm font-semibold text-white transition hover:bg-slate-800 disabled:opacity-50"
-            >
-              {applyingCoupon ? 'Checking...' : 'Apply'}
-            </button>
-            {appliedCode && (
-              <button
-                type="button"
-                onClick={clearCoupon}
-                className="inline-flex items-center gap-1 rounded-xl border border-slate-200 bg-white px-3 py-2 text-xs font-semibold text-slate-600 hover:bg-slate-50"
-              >
-                <X className="h-3.5 w-3.5" />
-                Clear
-              </button>
-            )}
-          </div>
-          {couponFeedback && (
-            <p className="mt-2 text-xs font-semibold text-emerald-700">
-              {couponFeedback}
-            </p>
-          )}
-          {couponError && (
-            <p className="mt-2 text-xs font-semibold text-rose-600">
-              {couponError}
-            </p>
-          )}
-        </form>
       </div>
-
-      {error && (
-        <div className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm font-medium text-rose-700">
-          {error}
-        </div>
-      )}
-
-      {successMsg && (
-        <div className="rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm font-medium text-emerald-800">
-          {successMsg}
-        </div>
-      )}
 
       {/* All-Access Passes */}
       {passes.length > 0 && (
@@ -476,9 +250,9 @@ export default function BatchesStoreClient({
                     </h3>
                     <p className="mt-2 text-sm leading-relaxed text-slate-600">
                       {plan.description ||
-                        'Unlimited access to all exam mock tests, sectional tests, and PYQ PDFs.'}
+                        'Unlimited access to all exam mock tests, sectional tests, and PYQ papers.'}
                     </p>
-                    {renderPlanPrice(plan, true)}
+                    {renderPlanPrice(plan)}
                     {renderPlanFeatures(plan)}
                   </div>
 
@@ -527,7 +301,7 @@ export default function BatchesStoreClient({
                       {batch.description ||
                         'Targeted mock test series & bilingual PYQ material.'}
                     </p>
-                    {renderPlanPrice(batch, false)}
+                    {renderPlanPrice(batch)}
                     {renderPlanFeatures(batch)}
                   </div>
 
@@ -555,7 +329,76 @@ export default function BatchesStoreClient({
         )}
       </section>
 
-      {/* Payment Receipts */}
+      {/* Student UPI Payment Requests */}
+      {upiRequests.length > 0 && (
+        <section className="space-y-4 border-t border-[#E2E8F0] pt-8">
+          <div className="flex items-center gap-2">
+            <QrCode className="h-5 w-5 text-[#FF6B00]" />
+            <h2 className="text-xl font-extrabold text-[#0E1324]">
+              Your UPI Payment Requests
+            </h2>
+          </div>
+
+          <div className="divide-y divide-[#E2E8F0] overflow-hidden rounded-2xl border border-[#E2E8F0] bg-white shadow-xs">
+            {upiRequests.map((req) => {
+              const meta = UPI_STATUS_META[req.status] || UPI_STATUS_META.pending;
+              return (
+                <div
+                  key={req.id}
+                  className="flex flex-col gap-3 px-5 py-4 text-sm sm:flex-row sm:items-center sm:justify-between"
+                >
+                  <div className="min-w-0">
+                    <div className="flex flex-wrap items-center gap-2">
+                      <p className="font-bold text-[#0E1324]">
+                        {req.plan_name || `${siteName} Batch`}
+                      </p>
+                      <span
+                        className={`inline-flex items-center rounded-full border px-2.5 py-0.5 text-[11px] font-bold ${meta.className}`}
+                      >
+                        {meta.label}
+                      </span>
+                    </div>
+                    <p className="mt-1 text-xs text-slate-500">
+                      ₹{Number(req.amount_inr || 0).toLocaleString('en-IN')} • UTR:{' '}
+                      <span className="font-mono font-semibold text-[#0E1324]">
+                        {req.utr_number}
+                      </span>{' '}
+                      •{' '}
+                      {req.created_at
+                        ? new Date(req.created_at).toLocaleDateString('en-IN', {
+                            day: '2-digit',
+                            month: 'short',
+                            year: 'numeric',
+                          })
+                        : 'Just now'}
+                    </p>
+                    <p className="mt-1 text-xs text-slate-600">
+                      {req.status === 'rejected' && req.admin_note
+                        ? `Reason: ${req.admin_note}`
+                        : meta.note}
+                    </p>
+                  </div>
+
+                  {req.status === 'rejected' && req.batch_id && (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        const retryBatch = batches.find((b) => b.id === req.batch_id);
+                        if (retryBatch) handleOpenCheckout(retryBatch);
+                      }}
+                      className="shrink-0 self-start rounded-xl border border-[#FF6B00]/40 bg-white px-3.5 py-1.5 text-xs font-bold text-[#FF6B00] transition hover:bg-[#FFF5ED] sm:self-center"
+                    >
+                      Retry Payment
+                    </button>
+                  )}
+                </div>
+              );
+            })}
+          </div>
+        </section>
+      )}
+
+      {/* Legacy Razorpay Receipts (if any exist) */}
       {paidPayments.length > 0 && (
         <section className="space-y-4 border-t border-slate-200 pt-8">
           <div className="flex items-center gap-2">
@@ -576,8 +419,7 @@ export default function BatchesStoreClient({
                     {p.batches?.title || `${siteName} Batch`}
                   </p>
                   <p className="text-xs text-slate-500">
-                    ₹{p.amount_inr} •{' '}
-                    {p.razorpay_payment_id || 'Razorpay Paid'} •{' '}
+                    ₹{p.amount_inr} • {p.razorpay_payment_id || 'Paid'} •{' '}
                     {new Date(p.created_at).toLocaleDateString('en-IN', {
                       day: 'numeric',
                       month: 'short',
@@ -597,6 +439,16 @@ export default function BatchesStoreClient({
             ))}
           </div>
         </section>
+      )}
+
+      {selectedBatch && (
+        <UpiCheckoutModal
+          batch={selectedBatch}
+          upiId={upiId}
+          upiPayeeName={upiPayeeName}
+          onClose={() => setSelectedBatch(null)}
+          onSubmitted={handleUpiSubmitted}
+        />
       )}
     </div>
   );
