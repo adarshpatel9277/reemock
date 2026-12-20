@@ -1,11 +1,36 @@
-import { getCachedUserProfile, getCachedUserStreak } from '@/lib/supabase/server';
+import { createClient, getCachedUserProfile, getCachedUserStreak } from '@/lib/supabase/server';
+import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
+import { getMemoryRescueSummary } from '@/lib/memoryRescue';
 import NavbarClient from '@/components/NavbarClient';
 
 export default async function Navbar() {
-  const [{ user, role }, { streakDays, completedToday }] = await Promise.all([
-    getCachedUserProfile(),
-    getCachedUserStreak(),
-  ]);
+  const [{ user, profile, role }, { streakDays, completedToday }] =
+    await Promise.all([getCachedUserProfile(), getCachedUserStreak()]);
+
+  let memoryRescueDueCount = 0;
+  if (user?.id) {
+    try {
+      const db = hasServiceRoleKey() ? createAdminClient() : await createClient();
+      const summary = await getMemoryRescueSummary(db, user.id, {
+        autoBackfill: false,
+      });
+      memoryRescueDueCount = summary?.dueCount || 0;
+    } catch {
+      memoryRescueDueCount = 0;
+    }
+  }
+
+  const userName =
+    profile?.full_name ||
+    user?.user_metadata?.full_name ||
+    user?.user_metadata?.name ||
+    user?.email?.split('@')[0] ||
+    '';
+  const avatarUrl =
+    profile?.avatar_url ||
+    user?.user_metadata?.avatar_url ||
+    user?.user_metadata?.picture ||
+    '';
 
   return (
     <NavbarClient
@@ -13,6 +38,10 @@ export default async function Navbar() {
       role={role}
       streakDays={streakDays}
       streakCompletedToday={completedToday}
+      userName={userName}
+      avatarUrl={avatarUrl}
+      targetExam={profile?.target_exam || ''}
+      memoryRescueDueCount={memoryRescueDueCount}
     />
   );
 }

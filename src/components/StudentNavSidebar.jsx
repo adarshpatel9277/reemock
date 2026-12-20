@@ -89,7 +89,7 @@ export default function StudentNavSidebar({
   ].filter((g) => g.items.length > 0);
 
   return (
-    <aside className="no-print w-full shrink-0 lg:sticky lg:top-[80px] lg:w-60 lg:self-start">
+    <aside className="no-print hidden w-full shrink-0 lg:sticky lg:top-[80px] lg:block lg:w-60 lg:self-start">
       <div className="flex flex-col overflow-hidden rounded-2xl border border-[#CBD5E1]/80 bg-[#EEF2F6] p-2.5 shadow-sm lg:max-h-[calc(100vh-96px)]">
         <Link
           href="/profile"

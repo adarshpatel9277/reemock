@@ -4,6 +4,7 @@ import { Megaphone } from 'lucide-react';
 import TopNavProgress from '@/components/TopNavProgress';
 import FullscreenGuard from '@/components/FullscreenGuard';
 import PwaInstallPrompt from '@/components/PwaInstallPrompt';
+import MobileBottomNav from '@/components/MobileBottomNav';
 import SiteSettingsProvider from '@/components/SiteSettingsContext';
 import AccessProvider from '@/components/AccessProvider';
 import { getSiteSettings } from '@/lib/siteSettings';
@@ -62,12 +63,10 @@ export default async function RootLayout({ children }) {
   ]);
   const upiId = process.env.NEXT_PUBLIC_UPI_ID || '';
   const upiPayeeName = process.env.NEXT_PUBLIC_UPI_PAYEE_NAME || 'ReeMock';
-  let isAdmin = false;
-
-  if (settings.feature_flags?.maintenance_mode) {
-    const { role } = await getCachedUserProfile();
-    isAdmin = isAdminOrOwner(role);
-  }
+  const { user, role } = await getCachedUserProfile();
+  const isAdmin = settings.feature_flags?.maintenance_mode
+    ? isAdminOrOwner(role)
+    : false;
 
   const themeVars = {
     '--brand-primary': settings.brand_primary,
@@ -81,7 +80,7 @@ export default async function RootLayout({ children }) {
       style={themeVars}
       className={`${inter.variable} ${devanagari.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full bg-white font-sans text-[#0E1324] antialiased">
+      <body className="min-h-full overflow-x-clip bg-white font-sans text-[#0E1324] antialiased">
         <TopNavProgress />
         <FullscreenGuard />
         {settings.announcement_enabled && settings.announcement_text && (
@@ -114,6 +113,7 @@ export default async function RootLayout({ children }) {
             upiPayeeName={upiPayeeName}
           >
             {children}
+            <MobileBottomNav isLoggedIn={Boolean(user)} />
           </AccessProvider>
         </SiteSettingsProvider>
         <PwaInstallPrompt />
