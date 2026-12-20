@@ -2,10 +2,27 @@ import { NextResponse } from 'next/server';
 import { createClient } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import { getActiveEnrollments, hasContentAccess } from '@/lib/access';
+import {
+  canAccessTarget,
+  getCategoryPassKey,
+  getCoursePassKey,
+} from '@/lib/pass-access';
+import { getUserAccessState } from '@/lib/server-access';
 import { fetchQuestionsForTest } from '@/lib/questionSharing';
 import { enqueueWrongQuestionsForUser } from '@/lib/memoryRescue';
+import { scoreTestSubmission } from '@/lib/scoring';
+import {
+  checkRateLimit,
+  PRIVATE_NO_STORE_HEADERS,
+  safeErrorResponse,
+} from '@/lib/security';
+
+const GRACE_WINDOW_SECONDS = 60;
+const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+const IN_FLIGHT_SUBMITS = new Set();
 
 export async function POST(request) {
+  let flightKey = null;
   try {
     const [supabase, body] = await Promise.all([
       createClient(),
@@ -17,150 +34,198 @@ export async function POST(request) {
     } = await supabase.auth.getUser();
 
     if (!user) {
-      return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
+      return safeErrorResponse('Unauthorized', 401);
     }
 
+    const limited = checkRateLimit(request, {
+      key: 'test-submit',
+      limit: 20,
+      windowMs: 60_000,
+      userId: user.id,
+    });
+    if (limited) return limited;
+
     const { testId, startedAt, timeSpentSeconds, answers } = body ?? {};
-    if (!testId || !Array.isArray(answers)) {
-      return NextResponse.json(
-        { error: 'Invalid submission payload' },
-        { status: 400 }
-      );
+    if (!testId || !UUID_RE.test(String(testId)) || !Array.isArray(answers)) {
+      return safeErrorResponse('Invalid submission payload.', 400);
     }
 
     const db = hasServiceRoleKey() ? createAdminClient() : supabase;
+    const nowMs = Date.now();
+    const nowIso = new Date(nowMs).toISOString();
 
-    // Fetch suspension status, test rules, answer key, and user enrollments in parallel
-    const [profileRes, testRes, questions, activeEnrollments] =
-      await Promise.all([
-        db
-          .from('profiles')
-          .select('is_suspended')
-          .eq('id', user.id)
-          .maybeSingle(),
-        db
-          .from('mock_tests')
-          .select(
-            'id, is_free, batch_id, is_published, positive_marks, negative_marks'
-          )
-          .eq('id', testId)
-          .maybeSingle(),
-        fetchQuestionsForTest(db, testId, 'id, correct_option, question_order'),
-        getActiveEnrollments(supabase, user.id),
-      ]);
+    const parsedStartedMs = startedAt ? Date.parse(String(startedAt)) : NaN;
+    const hasValidStartedAt =
+      Number.isFinite(parsedStartedMs) && parsedStartedMs <= nowMs + GRACE_WINDOW_SECONDS * 1000;
+    const safeStartedMs = hasValidStartedAt
+      ? Math.min(parsedStartedMs, nowMs)
+      : nowMs;
+    const serverStartedAt = new Date(safeStartedMs).toISOString();
+
+    // Prevent concurrent duplicate submits for the exact same session
+    flightKey = `${user.id}:${testId}:${serverStartedAt}`;
+    if (IN_FLIGHT_SUBMITS.has(flightKey)) {
+      flightKey = null;
+      return safeErrorResponse('Submission already in progress. Please wait.', 409);
+    }
+    IN_FLIGHT_SUBMITS.add(flightKey);
+
+    const TEST_META_SELECT =
+      'id, is_free, batch_id, is_published, duration_minutes, positive_marks, negative_marks, exams(exam_categories(slug)), university_subjects(university_semesters(university_courses(slug)))';
+
+    const [
+      profileRes,
+      testRes,
+      accessState,
+      activeEnrollments,
+      existingAttemptRes,
+    ] = await Promise.all([
+      db
+        .from('profiles')
+        .select('is_suspended')
+        .eq('id', user.id)
+        .maybeSingle(),
+      db.from('mock_tests').select(TEST_META_SELECT).eq('id', testId).maybeSingle(),
+      getUserAccessState(supabase, user),
+      getActiveEnrollments(supabase, user.id),
+      hasValidStartedAt
+        ? db
+            .from('test_attempts')
+            .select('id, score, accuracy')
+            .eq('user_id', user.id)
+            .eq('test_id', testId)
+            .eq('status', 'submitted')
+            .eq('started_at', serverStartedAt)
+            .maybeSingle()
+        : Promise.resolve({ data: null }),
+    ]);
 
     if (profileRes.data?.is_suspended) {
+      return safeErrorResponse('Account suspended. Contact support for help.', 403);
+    }
+
+    // Idempotent retry handling (Control 06): return saved result instead of recalculating twice
+    if (existingAttemptRes?.data?.id) {
       return NextResponse.json(
-        { error: 'Account suspended. Contact support for help.' },
-        { status: 403 }
+        {
+          attemptId: existingAttemptRes.data.id,
+          score: Number(existingAttemptRes.data.score),
+          accuracy: Number(existingAttemptRes.data.accuracy),
+          alreadySubmitted: true,
+        },
+        { headers: PRIVATE_NO_STORE_HEADERS }
       );
     }
 
-    const test = testRes.data;
-    if (testRes.error || !test || !test.is_published) {
-      return NextResponse.json({ error: 'Test not found' }, { status: 404 });
+    let test = testRes.data;
+    if (testRes.error) {
+      const retry = await db
+        .from('mock_tests')
+        .select('id, is_free, batch_id, is_published, duration_minutes, positive_marks, negative_marks')
+        .eq('id', testId)
+        .maybeSingle();
+      test = retry.data ?? null;
     }
 
-    const allowed = hasContentAccess(activeEnrollments, {
-      is_free: test.is_free,
-      batch_id: test.batch_id,
-    });
-
-    if (!allowed) {
-      return NextResponse.json({ error: 'Access denied' }, { status: 403 });
+    if (!test || !test.is_published) {
+      return safeErrorResponse('Test not found.', 404);
     }
+
+    const embeddedCourseSlug =
+      test.university_subjects?.university_semesters?.university_courses?.slug || '';
+    const embeddedCategorySlug = test.exams?.exam_categories?.slug || '';
+    const requiredPassKey = embeddedCourseSlug
+      ? getCoursePassKey(embeddedCourseSlug)
+      : embeddedCategorySlug
+        ? getCategoryPassKey(embeddedCategorySlug)
+        : null;
+
+    const passAllowed = canAccessTarget(accessState, requiredPassKey).allowed;
+    const directBatchAllowed = Boolean(
+      test.batch_id &&
+        hasContentAccess(activeEnrollments, {
+          is_free: false,
+          batch_id: test.batch_id,
+        })
+    );
+
+    if (!passAllowed && !directBatchAllowed) {
+      return safeErrorResponse('Access denied. An active pass or trial is required.', 403);
+    }
+
+    // Server-side deadline verification (Control 05): allow small 60s network grace window
+    const durationMinutes = Number(test.duration_minutes) || 0;
+    const serverElapsedSec = Math.max(0, Math.floor((nowMs - safeStartedMs) / 1000));
+    if (durationMinutes > 0 && hasValidStartedAt) {
+      const maxAllowedSec = durationMinutes * 60 + GRACE_WINDOW_SECONDS;
+      if (serverElapsedSec > maxAllowedSec) {
+        return NextResponse.json(
+          {
+            error: 'Test submission window has expired.',
+            code: 'ATTEMPT_EXPIRED',
+          },
+          { status: 409, headers: PRIVATE_NO_STORE_HEADERS }
+        );
+      }
+    }
+
+    // Fetch authoritative answer key + option bounds strictly server-side
+    const questions = await fetchQuestionsForTest(
+      db,
+      testId,
+      'id, correct_option, question_order, options_en, options_hi'
+    );
 
     if (!Array.isArray(questions)) {
-      return NextResponse.json(
-        { error: 'Failed to load test answer key' },
-        { status: 500 }
+      return safeErrorResponse('Failed to load test answer key.', 500);
+    }
+
+    const scored = scoreTestSubmission({
+      questions,
+      answers,
+      positiveMarks: test.positive_marks ?? 1,
+      negativeMarks: test.negative_marks ?? 0,
+    });
+
+    if (scored.invalidOption) {
+      return safeErrorResponse(
+        'Invalid answer option submitted for one or more questions.',
+        400
       );
     }
 
-    const answerByQuestionId = new Map();
-    answers.forEach((ans) => {
-      if (ans?.question_id) {
-        answerByQuestionId.set(ans.question_id, ans);
-      }
-    });
+    const clientReportedSec = Number.isFinite(Number(timeSpentSeconds))
+      ? Math.max(0, Math.floor(Number(timeSpentSeconds)))
+      : 0;
+    const cappedTimeSec =
+      durationMinutes > 0
+        ? Math.min(durationMinutes * 60 + GRACE_WINDOW_SECONDS, Math.max(clientReportedSec, serverElapsedSec))
+        : Math.max(clientReportedSec, serverElapsedSec);
 
-    let correctCount = 0;
-    let wrongCount = 0;
-    let unattemptedCount = 0;
-    const wrongQuestionIds = [];
-
-    const positiveMarks = Number(test.positive_marks ?? 1);
-    const negativeMarks = Number(test.negative_marks ?? 0);
-
-    const answerRows = questions.map((q) => {
-      const submitted = answerByQuestionId.get(q.id);
-      const selected =
-        submitted?.selected_option !== null &&
-        submitted?.selected_option !== undefined
-          ? Number(submitted.selected_option)
-          : null;
-
-      if (selected === null || Number.isNaN(selected)) {
-        unattemptedCount += 1;
-      } else if (selected === q.correct_option) {
-        correctCount += 1;
-      } else {
-        wrongCount += 1;
-        wrongQuestionIds.push(q.id);
-      }
-
-      return {
-        question_id: q.id,
-        selected_option: selected,
-        is_marked_for_review: Boolean(submitted?.is_marked_for_review),
-        time_spent_seconds: Math.max(
-          0,
-          Math.floor(Number(submitted?.time_spent_seconds ?? 0))
-        ),
-      };
-    });
-
-    const score = Number(
-      (correctCount * positiveMarks - wrongCount * negativeMarks).toFixed(2)
-    );
-    const attemptedTotal = correctCount + wrongCount;
-    const accuracy =
-      attemptedTotal > 0
-        ? Number(((correctCount / attemptedTotal) * 100).toFixed(2))
-        : 0;
-
-    // Insert attempt row using verified user.id
     const { data: attempt, error: attemptError } = await db
       .from('test_attempts')
       .insert({
         user_id: user.id,
         test_id: testId,
         status: 'submitted',
-        started_at: startedAt || new Date().toISOString(),
-        submitted_at: new Date().toISOString(),
-        time_spent_seconds: Math.max(
-          0,
-          Math.floor(Number(timeSpentSeconds ?? 0))
-        ),
-        score,
-        correct_count: correctCount,
-        wrong_count: wrongCount,
-        unattempted_count: unattemptedCount,
-        accuracy,
+        started_at: serverStartedAt,
+        submitted_at: nowIso,
+        time_spent_seconds: cappedTimeSec,
+        score: scored.score,
+        correct_count: scored.correctCount,
+        wrong_count: scored.wrongCount,
+        unattempted_count: scored.unattemptedCount,
+        accuracy: scored.accuracy,
       })
       .select('id')
       .single();
 
     if (attemptError || !attempt) {
-      return NextResponse.json(
-        { error: attemptError?.message || 'Failed to save test attempt' },
-        { status: 500 }
-      );
+      return safeErrorResponse('Failed to save test attempt.', 500);
     }
 
-    // Single bulk insert for all answer rows (zero row-by-row loops)
-    if (answerRows.length > 0) {
-      const rowsWithAttempt = answerRows.map((row) => ({
+    if (scored.answerRows.length > 0) {
+      const rowsWithAttempt = scored.answerRows.map((row) => ({
         ...row,
         attempt_id: attempt.id,
       }));
@@ -169,26 +234,25 @@ export async function POST(request) {
         .insert(rowsWithAttempt);
 
       if (answersError) {
-        return NextResponse.json(
-          { error: answersError.message || 'Failed to save answers' },
-          { status: 500 }
-        );
+        return safeErrorResponse('Failed to save submitted answers.', 500);
       }
     }
 
-    if (wrongQuestionIds.length > 0) {
-      await enqueueWrongQuestionsForUser(db, user.id, wrongQuestionIds);
+    if (scored.wrongQuestionIds.length > 0) {
+      await enqueueWrongQuestionsForUser(db, user.id, scored.wrongQuestionIds);
     }
 
-    return NextResponse.json({
-      attemptId: attempt.id,
-      score,
-      accuracy,
-    });
-  } catch {
     return NextResponse.json(
-      { error: 'Unexpected error submitting test' },
-      { status: 500 }
+      {
+        attemptId: attempt.id,
+        score: scored.score,
+        accuracy: scored.accuracy,
+      },
+      { headers: PRIVATE_NO_STORE_HEADERS }
     );
+  } catch {
+    return safeErrorResponse('Unexpected error submitting test.', 500);
+  } finally {
+    if (flightKey) IN_FLIGHT_SUBMITS.delete(flightKey);
   }
 }

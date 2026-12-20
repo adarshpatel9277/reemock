@@ -5,6 +5,11 @@ import {
   ensureAllAccessBatch,
   extendUserEnrollmentByHours,
 } from '@/lib/enrollments';
+import {
+  checkRateLimit,
+  PRIVATE_NO_STORE_HEADERS,
+  safeErrorResponse,
+} from '@/lib/security';
 
 const REWARD_DAYS = 7;
 
@@ -16,8 +21,16 @@ export async function POST(request) {
     } = await supabase.auth.getUser();
 
     if (!user) {
-      return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
+      return safeErrorResponse('Unauthorized', 401);
     }
+
+    const limited = checkRateLimit(request, {
+      key: 'referral-claim',
+      limit: 10,
+      windowMs: 60_000,
+      userId: user.id,
+    });
+    if (limited) return limited;
 
     const body = await request.json();
     const normalizedCode = String(body?.refCode || '')
@@ -86,10 +99,7 @@ export async function POST(request) {
     });
 
     if (profileUpdErr) {
-      return NextResponse.json(
-        { error: profileUpdErr.message || 'Failed to update profile referral' },
-        { status: 500 }
-      );
+      return safeErrorResponse('Failed to apply referral code.', 500);
     }
 
     const { error: refInsertErr } = await admin.from('referrals').insert({
@@ -100,10 +110,7 @@ export async function POST(request) {
     });
 
     if (refInsertErr) {
-      return NextResponse.json(
-        { error: refInsertErr.message || 'Failed to record referral' },
-        { status: 500 }
-      );
+      return safeErrorResponse('Failed to record referral reward.', 500);
     }
 
     const passBatch = await ensureAllAccessBatch(admin);
@@ -114,17 +121,17 @@ export async function POST(request) {
       extendUserEnrollmentByHours(admin, user.id, passBatch.id, rewardHours),
     ]);
 
-    return NextResponse.json({
-      claimed: true,
-      rewardDays: REWARD_DAYS,
-      message: `Referral applied! +${REWARD_DAYS} days All-Access Pass unlocked for both you and ${
-        referrer.full_name || 'your friend'
-      }.`,
-    });
-  } catch (err) {
     return NextResponse.json(
-      { error: err.message || 'Failed to claim referral code' },
-      { status: 500 }
+      {
+        claimed: true,
+        rewardDays: REWARD_DAYS,
+        message: `Referral applied! +${REWARD_DAYS} days All-Access Pass unlocked for both you and ${
+          referrer.full_name || 'your friend'
+        }.`,
+      },
+      { headers: PRIVATE_NO_STORE_HEADERS }
     );
+  } catch {
+    return safeErrorResponse('Failed to claim referral code.', 500);
   }
 }

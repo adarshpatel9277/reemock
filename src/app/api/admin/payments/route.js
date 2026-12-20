@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
 import { requireAdminApi } from '@/lib/adminAuth';
+import { PRIVATE_NO_STORE_HEADERS, safeErrorResponse } from '@/lib/security';
 
 const STATUS_PRIORITY = {
   pending: 0,
@@ -32,10 +33,7 @@ export async function GET() {
     .limit(500);
 
   if (error) {
-    return NextResponse.json(
-      { error: error.message || 'Failed to load UPI payment requests.' },
-      { status: 500 }
-    );
+    return safeErrorResponse('Failed to load UPI payment requests.', 500);
   }
 
   const requests = sortUpiRequests(data);
@@ -56,5 +54,8 @@ export async function GET() {
     }
   );
 
-  return NextResponse.json({ requests, summary });
+  return NextResponse.json(
+    { requests, summary },
+    { headers: PRIVATE_NO_STORE_HEADERS }
+  );
 }

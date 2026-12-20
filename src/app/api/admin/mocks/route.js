@@ -4,6 +4,8 @@ import { requireAdminApi } from '@/lib/adminAuth';
 import { extractMissingColumnName, runWithColumnFallback } from '@/lib/dbSafe';
 import { bulkAddQuestionExamMappings } from '@/lib/questionSharing';
 import { TOTAL_MOCK_SLOTS, formatSlotCode } from '@/lib/catalogData';
+import { logSecurityEvent } from '@/lib/audit-log';
+import { PRIVATE_NO_STORE_HEADERS, safeErrorResponse } from '@/lib/security';
 
 function revalidateTestViews() {
   revalidatePath('/');
@@ -303,15 +305,24 @@ export async function POST(request) {
     );
 
     if (error) {
-      return NextResponse.json({ error: error.message }, { status: 500 });
+      return safeErrorResponse('Failed to create mock test.', 500);
     }
+    await logSecurityEvent(auth.db, {
+      actorId: auth.user.id,
+      actorRole: auth.normalizedRole,
+      action: 'mock_created',
+      targetType: 'mock_test',
+      targetId: data?.id || null,
+      outcome: 'success',
+      summary: `Created mock test "${data?.title || ''}"`,
+    });
     revalidateTestViews();
-    return NextResponse.json({ test: data }, { status: 201 });
-  } catch (err) {
     return NextResponse.json(
-      { error: err?.message || 'Failed to create mock test or question.' },
-      { status: 500 }
+      { test: data },
+      { status: 201, headers: PRIVATE_NO_STORE_HEADERS }
     );
+  } catch {
+    return safeErrorResponse('Failed to create mock test or question.', 500);
   }
 }
 
@@ -340,10 +351,22 @@ export async function PATCH(request) {
       );
 
       if (error) {
-        return NextResponse.json({ error: error.message }, { status: 500 });
+        return safeErrorResponse('Failed to update question.', 500);
       }
+      await logSecurityEvent(auth.db, {
+        actorId: auth.user.id,
+        actorRole: auth.normalizedRole,
+        action: 'question_updated',
+        targetType: 'question',
+        targetId: id,
+        outcome: 'success',
+        summary: `Updated question ${id} via mock editor`,
+      });
       revalidateTestViews();
-      return NextResponse.json({ question: data });
+      return NextResponse.json(
+        { question: data },
+        { headers: PRIVATE_NO_STORE_HEADERS }
+      );
     }
 
     const { data, error } = await runWithColumnFallback(body.payload, (payload) =>
@@ -356,10 +379,22 @@ export async function PATCH(request) {
     );
 
     if (error) {
-      return NextResponse.json({ error: error.message }, { status: 500 });
+      return safeErrorResponse('Failed to update mock test.', 500);
     }
+    await logSecurityEvent(auth.db, {
+      actorId: auth.user.id,
+      actorRole: auth.normalizedRole,
+      action: body?.payload?.is_published === true ? 'mock_published' : 'mock_updated',
+      targetType: 'mock_test',
+      targetId: id,
+      outcome: 'success',
+      summary: `Updated mock test "${data?.title || id}"`,
+    });
     revalidateTestViews();
-    return NextResponse.json({ test: data });
+    return NextResponse.json(
+      { test: data },
+      { headers: PRIVATE_NO_STORE_HEADERS }
+    );
   } catch {
     return NextResponse.json(
       { error: 'Failed to update mock test or question.' },
@@ -395,10 +430,22 @@ export async function DELETE(request) {
     const { error } = await auth.db.from(table).delete().eq('id', id);
 
     if (error) {
-      return NextResponse.json({ error: error.message }, { status: 500 });
+      return safeErrorResponse('Failed to delete record.', 500);
     }
+    await logSecurityEvent(auth.db, {
+      actorId: auth.user.id,
+      actorRole: auth.normalizedRole,
+      action: kind === 'question' ? 'question_deleted' : 'mock_deleted',
+      targetType: kind === 'question' ? 'question' : 'mock_test',
+      targetId: id,
+      outcome: 'success',
+      summary: `Deleted ${kind === 'question' ? 'question' : 'mock test'} ${id}`,
+    });
     revalidateTestViews();
-    return NextResponse.json({ deleted: true });
+    return NextResponse.json(
+      { deleted: true },
+      { headers: PRIVATE_NO_STORE_HEADERS }
+    );
   } catch {
     return NextResponse.json(
       { error: 'Failed to delete record.' },

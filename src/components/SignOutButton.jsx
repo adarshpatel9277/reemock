@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { LogOut } from 'lucide-react';
 import { createClient } from '@/lib/supabase/client';
+import { clearStudentBrowserState } from '@/lib/clientLogout';
 
 export default function SignOutButton({ className = '' }) {
   const router = useRouter();
@@ -12,11 +13,7 @@ export default function SignOutButton({ className = '' }) {
   async function handleSignOut() {
     setLoading(true);
     try {
-      try {
-        window.localStorage.removeItem('nullmock_device_token');
-      } catch {
-        // Ignore storage errors
-      }
+      clearStudentBrowserState();
       const supabase = createClient();
       await supabase.auth.signOut();
       router.push('/login');

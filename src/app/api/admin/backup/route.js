@@ -2,6 +2,11 @@ import { NextResponse } from 'next/server';
 import { requireAdminApi } from '@/lib/adminAuth';
 import { buildQuestionExamLookup } from '@/lib/questionSharing';
 import { logAdminAction } from '@/lib/auditLog';
+import {
+  checkRateLimit,
+  PRIVATE_NO_STORE_HEADERS,
+  safeErrorResponse,
+} from '@/lib/security';
 
 function toCsv(rows) {
   if (!Array.isArray(rows) || rows.length === 0) return '';
@@ -32,8 +37,19 @@ export async function GET(request) {
     const auth = await requireAdminApi({ allowTeacher: false });
     if (auth.error) return auth.error;
 
+    const limited = checkRateLimit(request, {
+      key: 'admin-backup',
+      limit: 5,
+      windowMs: 60_000,
+      userId: auth.user.id,
+    });
+    if (limited) return limited;
+
     const { searchParams } = new URL(request.url);
-    const dataset = searchParams.get('dataset') || 'all';
+    const rawDataset = searchParams.get('dataset') || 'all';
+    const dataset = ['all', 'exams', 'questions', 'tests'].includes(rawDataset)
+      ? rawDataset
+      : 'all';
     const format = searchParams.get('format') === 'csv' ? 'csv' : 'json';
 
     const db = auth.db;
@@ -87,6 +103,7 @@ export async function GET(request) {
       return new NextResponse(csvBody, {
         status: 200,
         headers: {
+          ...PRIVATE_NO_STORE_HEADERS,
           'Content-Type': 'text/csv; charset=utf-8',
           'Content-Disposition': `attachment; filename="reemock-${dataset}-${new Date()
             .toISOString()
@@ -98,16 +115,14 @@ export async function GET(request) {
     return new NextResponse(JSON.stringify(output, null, 2), {
       status: 200,
       headers: {
+        ...PRIVATE_NO_STORE_HEADERS,
         'Content-Type': 'application/json; charset=utf-8',
         'Content-Disposition': `attachment; filename="reemock-backup-${dataset}-${new Date()
           .toISOString()
           .slice(0, 10)}.json"`,
       },
     });
-  } catch (err) {
-    return NextResponse.json(
-      { error: err.message || 'Export failed.' },
-      { status: 500 }
-    );
+  } catch {
+    return safeErrorResponse('Export failed.', 500);
   }
 }

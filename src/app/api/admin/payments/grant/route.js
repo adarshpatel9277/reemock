@@ -2,6 +2,12 @@ import { NextResponse } from 'next/server';
 import { requireAdminApi } from '@/lib/adminAuth';
 import { hasServiceRoleKey } from '@/lib/supabase/admin';
 import { computeExtendedExpiry } from '@/lib/enrollments';
+import { logSecurityEvent } from '@/lib/audit-log';
+import {
+  checkRateLimit,
+  PRIVATE_NO_STORE_HEADERS,
+  safeErrorResponse,
+} from '@/lib/security';
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const MAX_USER_PAGES = 20;
@@ -37,7 +43,15 @@ export async function POST(request) {
     );
   }
 
-  const { db } = auth;
+  const { user: adminUser, normalizedRole, db } = auth;
+
+  const limited = checkRateLimit(request, {
+    key: 'admin-pass-grant',
+    limit: 30,
+    windowMs: 60_000,
+    userId: adminUser.id,
+  });
+  if (limited) return limited;
 
   let body;
   try {
@@ -128,22 +142,38 @@ export async function POST(request) {
   );
 
   if (upsertErr) {
-    return NextResponse.json(
-      { error: upsertErr.message || 'Failed to grant pass.' },
-      { status: 500 }
-    );
+    return safeErrorResponse('Failed to grant pass.', 500);
   }
 
-  return NextResponse.json({
-    ok: true,
-    grant: {
-      userId: targetUser.id,
-      email: targetUser.email || email,
-      passKey: plan.pass_key,
-      planTitle: plan.title,
-      validityDays,
-      expiresAt,
+  await logSecurityEvent(db, {
+    actorId: adminUser.id,
+    actorRole: normalizedRole,
+    action: 'manual_pass_granted',
+    targetType: 'user_pass',
+    targetId: `${targetUser.id}:${plan.pass_key}`,
+    outcome: 'success',
+    summary: `Manually granted ${plan.title} (${validityDays} days)`,
+    metadata: {
+      target_user_id: targetUser.id,
+      pass_key: plan.pass_key,
+      validity_days: validityDays,
       source: 'admin_grant',
     },
   });
+
+  return NextResponse.json(
+    {
+      ok: true,
+      grant: {
+        userId: targetUser.id,
+        email: targetUser.email || email,
+        passKey: plan.pass_key,
+        planTitle: plan.title,
+        validityDays,
+        expiresAt,
+        source: 'admin_grant',
+      },
+    },
+    { headers: PRIVATE_NO_STORE_HEADERS }
+  );
 }

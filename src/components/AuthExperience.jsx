@@ -167,18 +167,12 @@ export default function AuthExperience({ initialMode = 'signin' }) {
       const supabase = createClient();
 
       if (mode === 'forgot') {
-        const { error: resetErr } = await supabase.auth.resetPasswordForEmail(
-          email.trim(),
-          {
-            redirectTo: `${window.location.origin}/reset-password`,
-          }
-        );
-        if (resetErr) {
-          setError(resetErr.message);
-          return;
-        }
+        await supabase.auth.resetPasswordForEmail(email.trim(), {
+          redirectTo: `${window.location.origin}/reset-password`,
+        });
+        // Generic neutral message prevents email/account enumeration (Control 08)
         setMessage(
-          'Password reset link sent! Please check your email inbox (and spam folder) to set a new password.'
+          'If an account exists for this email, a reset link has been sent.'
         );
         return;
       }

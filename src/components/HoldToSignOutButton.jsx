@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { LogOut } from 'lucide-react';
 import { createClient } from '@/lib/supabase/client';
+import { clearStudentBrowserState } from '@/lib/clientLogout';
 
 const HOLD_DURATION_MS = 1500;
 
@@ -45,11 +46,7 @@ export default function HoldToSignOutButton({ className = '' }) {
     setShowHint(false);
 
     try {
-      try {
-        window.localStorage.removeItem('nullmock_device_token');
-      } catch {
-        // Ignore storage access errors
-      }
+      clearStudentBrowserState();
       const supabase = createClient();
       await supabase.auth.signOut();
       router.push('/login');

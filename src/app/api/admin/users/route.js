@@ -9,11 +9,20 @@ import {
 } from '@/lib/rbac';
 import { runWithColumnFallback } from '@/lib/dbSafe';
 import { logAdminAction } from '@/lib/auditLog';
+import { checkRateLimit, safeErrorResponse } from '@/lib/security';
 
 export async function PATCH(request) {
   try {
     const auth = await requireAdminApi({ allowTeacher: false });
     if (auth.error) return auth.error;
+
+    const limited = checkRateLimit(request, {
+      key: 'admin-users-patch',
+      limit: 40,
+      windowMs: 60_000,
+      userId: auth.user.id,
+    });
+    if (limited) return limited;
 
     const body = await request.json();
     const targetUserId = body?.userId;
@@ -41,7 +50,7 @@ export async function PATCH(request) {
         .eq('id', targetUserId);
 
       if (error) {
-        return NextResponse.json({ error: error.message }, { status: 500 });
+        return safeErrorResponse('Failed to reset trial status.', 500);
       }
       await logAdminAction(auth.db, {
         actorId: auth.user.id,
@@ -90,7 +99,7 @@ export async function PATCH(request) {
       );
 
       if (error) {
-        return NextResponse.json({ error: error.message }, { status: 500 });
+        return safeErrorResponse('Failed to update user status.', 500);
       }
 
       await logAdminAction(auth.db, {
@@ -140,7 +149,7 @@ export async function PATCH(request) {
       .single();
 
     if (error) {
-      return NextResponse.json({ error: error.message }, { status: 500 });
+      return safeErrorResponse('Failed to update user role.', 500);
     }
 
     await logAdminAction(auth.db, {
@@ -168,6 +177,14 @@ export async function POST(request) {
   try {
     const auth = await requireAdminApi({ allowTeacher: false });
     if (auth.error) return auth.error;
+
+    const limited = checkRateLimit(request, {
+      key: 'admin-users-patch',
+      limit: 40,
+      windowMs: 60_000,
+      userId: auth.user.id,
+    });
+    if (limited) return limited;
 
     const body = await request.json();
     const userId = body?.userId;
@@ -218,11 +235,8 @@ export async function POST(request) {
 
     revalidatePath('/admin/users');
     return NextResponse.json({ enrollment }, { status: 201 });
-  } catch (err) {
-    return NextResponse.json(
-      { error: err.message || 'Failed to enroll user.' },
-      { status: 500 }
-    );
+  } catch {
+    return safeErrorResponse('Failed to enroll user.', 500);
   }
 }
 
@@ -230,6 +244,14 @@ export async function DELETE(request) {
   try {
     const auth = await requireAdminApi({ allowTeacher: false });
     if (auth.error) return auth.error;
+
+    const limited = checkRateLimit(request, {
+      key: 'admin-users-patch',
+      limit: 40,
+      windowMs: 60_000,
+      userId: auth.user.id,
+    });
+    if (limited) return limited;
 
     const { searchParams } = new URL(request.url);
     let enrollmentId = searchParams.get('enrollmentId');
@@ -255,7 +277,7 @@ export async function DELETE(request) {
       .eq('id', enrollmentId);
 
     if (error) {
-      return NextResponse.json({ error: error.message }, { status: 500 });
+      return safeErrorResponse('Failed to revoke enrollment.', 500);
     }
 
     await logAdminAction(auth.db, {

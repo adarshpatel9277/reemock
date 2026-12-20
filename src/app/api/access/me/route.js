@@ -20,7 +20,7 @@ export async function GET() {
 
   return NextResponse.json(state, {
     headers: {
-      'Cache-Control': 'no-store',
+      'Cache-Control': 'no-store, private',
     },
   });
 }

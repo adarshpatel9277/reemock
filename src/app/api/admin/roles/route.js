@@ -11,6 +11,11 @@ import {
   normalizeRole,
 } from '@/lib/rbac';
 import { logAdminAction } from '@/lib/auditLog';
+import {
+  checkRateLimit,
+  PRIVATE_NO_STORE_HEADERS,
+  safeErrorResponse,
+} from '@/lib/security';
 
 const ALLOWED_TARGET_ROLES = ['owner', 'admin', 'editor', 'reviewer', 'student'];
 
@@ -51,8 +56,16 @@ export async function POST(request) {
 
     const callerRole = normalizeRole(await getUserRole(supabase, user.id));
     if (!isAdminOrOwner(callerRole)) {
-      return NextResponse.json({ error: 'Forbidden' }, { status: 403 });
+      return safeErrorResponse('Forbidden', 403);
     }
+
+    const limited = checkRateLimit(request, {
+      key: 'admin-roles',
+      limit: 20,
+      windowMs: 60_000,
+      userId: user.id,
+    });
+    if (limited) return limited;
 
     if (!hasServiceRoleKey()) {
       return NextResponse.json(
@@ -107,7 +120,7 @@ export async function POST(request) {
         .update({ role: nextRole })
         .eq('id', targetUser.id);
       if (updateErr) {
-        return NextResponse.json({ error: updateErr.message }, { status: 500 });
+        return safeErrorResponse('Failed to update user role.', 500);
       }
     } else {
       const { error: insertErr } = await admin.from('profiles').insert({
@@ -116,7 +129,7 @@ export async function POST(request) {
         role: nextRole,
       });
       if (insertErr) {
-        return NextResponse.json({ error: insertErr.message }, { status: 500 });
+        return safeErrorResponse('Failed to create profile for role update.', 500);
       }
     }
 

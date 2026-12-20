@@ -1,5 +1,9 @@
 import { createServerClient } from '@supabase/ssr';
 import { NextResponse } from 'next/server';
+import { verifySameOrigin } from '@/lib/security';
+
+const STATE_CHANGING_METHODS = new Set(['POST', 'PUT', 'PATCH', 'DELETE']);
+const CSRF_EXEMPT_PREFIXES = ['/api/razorpay/webhook'];
 
 const PROTECTED_PREFIXES = [
   '/dashboard',
@@ -26,6 +30,20 @@ export async function middleware(request) {
     pathname.startsWith('/_next') ||
     /\.(?:svg|png|jpg|jpeg|gif|webp|ico|css|js|woff2?)$/i.test(pathname)
   ) {
+    return NextResponse.next({ request });
+  }
+
+  if (
+    pathname.startsWith('/api/') &&
+    STATE_CHANGING_METHODS.has(request.method) &&
+    !CSRF_EXEMPT_PREFIXES.some((prefix) => pathname.startsWith(prefix))
+  ) {
+    if (!verifySameOrigin(request)) {
+      return NextResponse.json(
+        { error: 'Cross-site request blocked.' },
+        { status: 403 }
+      );
+    }
     return NextResponse.next({ request });
   }
 
@@ -87,5 +105,6 @@ export const config = {
     '/refer/:path*',
     '/invoice/:path*',
     '/admin/:path*',
+    '/api/:path*',
   ],
 };

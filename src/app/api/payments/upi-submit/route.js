@@ -1,6 +1,11 @@
 import { NextResponse } from 'next/server';
 import { createClient } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
+import {
+  checkRateLimit,
+  PRIVATE_NO_STORE_HEADERS,
+  safeErrorResponse,
+} from '@/lib/security';
 
 const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 const PASS_KEY_RE = /^(cat|uni):[a-z0-9-]+$/i;
@@ -13,11 +18,16 @@ export async function POST(request) {
   } = await supabase.auth.getUser();
 
   if (!user) {
-    return NextResponse.json(
-      { error: 'Please sign in before submitting a payment.' },
-      { status: 401 }
-    );
+    return safeErrorResponse('Please sign in before submitting a payment.', 401);
   }
+
+  const limited = checkRateLimit(request, {
+    key: 'upi-submit',
+    limit: 10,
+    windowMs: 60_000,
+    userId: user.id,
+  });
+  if (limited) return limited;
 
   let body;
   try {
@@ -178,5 +188,8 @@ export async function POST(request) {
     );
   }
 
-  return NextResponse.json({ ok: true, request: created }, { status: 201 });
+  return NextResponse.json(
+    { ok: true, request: created },
+    { status: 201, headers: PRIVATE_NO_STORE_HEADERS }
+  );
 }

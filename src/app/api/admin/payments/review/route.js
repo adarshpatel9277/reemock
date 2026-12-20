@@ -5,6 +5,12 @@ import {
   ensureAllAccessBatch,
   extendUserEnrollmentByHours,
 } from '@/lib/enrollments';
+import { logSecurityEvent } from '@/lib/audit-log';
+import {
+  checkRateLimit,
+  PRIVATE_NO_STORE_HEADERS,
+  safeErrorResponse,
+} from '@/lib/security';
 
 const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
@@ -12,7 +18,15 @@ export async function POST(request) {
   const auth = await requireAdminApi();
   if (auth.error) return auth.error;
 
-  const { user: adminUser, db } = auth;
+  const { user: adminUser, normalizedRole, db } = auth;
+
+  const limited = checkRateLimit(request, {
+    key: 'admin-upi-review',
+    limit: 60,
+    windowMs: 60_000,
+    userId: adminUser.id,
+  });
+  if (limited) return limited;
 
   let body;
   try {
@@ -156,9 +170,27 @@ export async function POST(request) {
     }
   }
 
-  return NextResponse.json({
-    ok: true,
-    request: updated,
-    expiresAt,
+  await logSecurityEvent(db, {
+    actorId: adminUser.id,
+    actorRole: normalizedRole,
+    action: action === 'approve' ? 'upi_payment_approved' : 'upi_payment_rejected',
+    targetType: 'upi_payment_request',
+    targetId: reqRow.id,
+    outcome: 'success',
+    summary: `${action === 'approve' ? 'Approved' : 'Rejected'} UPI request for ${reqRow.plan_name} (₹${reqRow.amount_inr})`,
+    metadata: {
+      pass_key: reqRow.pass_key || null,
+      amount_inr: reqRow.amount_inr,
+      validity_days: reqRow.validity_days,
+    },
   });
+
+  return NextResponse.json(
+    {
+      ok: true,
+      request: updated,
+      expiresAt,
+    },
+    { headers: PRIVATE_NO_STORE_HEADERS }
+  );
 }

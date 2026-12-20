@@ -29,7 +29,6 @@ export default async function TestResultPage({ params }) {
     testRes,
     attemptRes,
     questionsRes,
-    answersRes,
     bookmarksRes,
     topperRes,
     testScoresRes,
@@ -49,12 +48,6 @@ export default async function TestResultPage({ params }) {
       .eq('user_id', user.id)
       .maybeSingle(),
     fetchQuestionsForTest(readDb, testId, '*'),
-    supabase
-      .from('attempt_answers')
-      .select(
-        'question_id, selected_option, is_marked_for_review, time_spent_seconds'
-      )
-      .eq('attempt_id', attemptId),
     supabase.from('bookmarks').select('question_id').eq('user_id', user.id),
     supabase.rpc('get_test_topper_stats', { p_test_id: testId }),
     readDb
@@ -77,6 +70,14 @@ export default async function TestResultPage({ params }) {
   if (!testData || !attemptRes.data) {
     notFound();
   }
+
+  // Fetch attempt answers strictly after ownership check passes (Control 01)
+  const answersRes = await supabase
+    .from('attempt_answers')
+    .select(
+      'question_id, selected_option, is_marked_for_review, time_spent_seconds'
+    )
+    .eq('attempt_id', attemptRes.data.id);
 
   const questions = Array.isArray(questionsRes) ? questionsRes : [];
 

@@ -8,7 +8,7 @@ import {
   isStaffRole,
 } from '@/lib/supabase/admin';
 
-const NO_STORE_HEADERS = { 'Cache-Control': 'no-store' };
+const NO_STORE_HEADERS = { 'Cache-Control': 'no-store, private' };
 
 export async function POST() {
   try {
@@ -37,7 +37,7 @@ export async function POST() {
 
     if (updateErr) {
       return NextResponse.json(
-        { error: updateErr.message },
+        { error: 'Failed to update session lock.' },
         { status: 500, headers: NO_STORE_HEADERS }
       );
     }
@@ -49,7 +49,7 @@ export async function POST() {
 
       if (insertErr) {
         return NextResponse.json(
-          { error: insertErr.message },
+          { error: 'Failed to initialize session lock.' },
           { status: 500, headers: NO_STORE_HEADERS }
         );
       }

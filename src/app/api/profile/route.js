@@ -2,6 +2,11 @@ import { NextResponse } from 'next/server';
 import { revalidatePath } from 'next/cache';
 import { createClient } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
+import {
+  isSafeHttpUrl,
+  PRIVATE_NO_STORE_HEADERS,
+  safeErrorResponse,
+} from '@/lib/security';
 
 export async function PATCH(request) {
   try {
@@ -43,7 +48,11 @@ export async function PATCH(request) {
     }
 
     if ('avatar_url' in body) {
-      patch.avatar_url = body.avatar_url ? String(body.avatar_url) : null;
+      const nextAvatar = body.avatar_url ? String(body.avatar_url).trim() : null;
+      if (nextAvatar && !isSafeHttpUrl(nextAvatar)) {
+        return safeErrorResponse('Invalid avatar URL.', 400);
+      }
+      patch.avatar_url = nextAvatar;
     }
 
     if (Object.keys(patch).length === 0) {
@@ -71,11 +80,14 @@ export async function PATCH(request) {
           .single();
 
     if (error) {
-      return NextResponse.json({ error: error.message }, { status: 500 });
+      return safeErrorResponse('Failed to update profile.', 500);
     }
 
     revalidatePath('/', 'layout');
-    return NextResponse.json({ profile: data });
+    return NextResponse.json(
+      { profile: data },
+      { headers: PRIVATE_NO_STORE_HEADERS }
+    );
   } catch {
     return NextResponse.json(
       { error: 'Failed to update profile.' },

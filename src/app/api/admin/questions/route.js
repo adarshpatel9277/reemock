@@ -8,6 +8,7 @@ import {
 } from '@/lib/questionSharing';
 import { canPublishQuestions, canReviewQuestions } from '@/lib/rbac';
 import { logAdminAction } from '@/lib/auditLog';
+import { PRIVATE_NO_STORE_HEADERS, safeErrorResponse } from '@/lib/security';
 
 function revalidateBankRoutes() {
   revalidatePath('/admin/questions');
@@ -286,10 +287,7 @@ export async function POST(request) {
     );
 
     if (error || !data) {
-      return NextResponse.json(
-        { error: error?.message || 'Failed to create question.' },
-        { status: 500 }
-      );
+      return safeErrorResponse('Failed to create question.', 500);
     }
 
     if (mappedExamIds.length > 0) {
@@ -310,11 +308,8 @@ export async function POST(request) {
       { question: { ...data, mapped_exam_ids: mappedExamIds } },
       { status: 201 }
     );
-  } catch (err) {
-    return NextResponse.json(
-      { error: err.message || 'Failed to create question.' },
-      { status: 500 }
-    );
+  } catch {
+    return safeErrorResponse('Failed to create question.', 500);
   }
 }
 
@@ -386,10 +381,7 @@ export async function PATCH(request) {
     );
 
     if (error || !data) {
-      return NextResponse.json(
-        { error: error?.message || 'Failed to update question.' },
-        { status: 500 }
-      );
+      return safeErrorResponse('Failed to update question.', 500);
     }
 
     if (mappedExamIds !== null) {
@@ -412,11 +404,8 @@ export async function PATCH(request) {
         mapped_exam_ids: mappedExamIds ?? [],
       },
     });
-  } catch (err) {
-    return NextResponse.json(
-      { error: err.message || 'Failed to update question.' },
-      { status: 500 }
-    );
+  } catch {
+    return safeErrorResponse('Failed to update question.', 500);
   }
 }
 
@@ -460,7 +449,7 @@ export async function DELETE(request) {
 
     const { error } = await auth.db.from('questions').delete().eq('id', id);
     if (error) {
-      return NextResponse.json({ error: error.message }, { status: 500 });
+      return safeErrorResponse('Failed to delete question.', 500);
     }
 
     await logAdminAction(auth.db, {
@@ -474,10 +463,7 @@ export async function DELETE(request) {
 
     revalidateBankRoutes();
     return NextResponse.json({ deleted: true });
-  } catch (err) {
-    return NextResponse.json(
-      { error: err.message || 'Failed to delete question.' },
-      { status: 500 }
-    );
+  } catch {
+    return safeErrorResponse('Failed to delete question.', 500);
   }
 }

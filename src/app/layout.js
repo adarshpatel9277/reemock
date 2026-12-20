@@ -31,12 +31,7 @@ const geistMono = Geist_Mono({
 });
 
 export async function generateMetadata() {
-  const [settings, passPlans] = await Promise.all([
-    getSiteSettings(),
-    getActivePassPlans(),
-  ]);
-  const upiId = process.env.NEXT_PUBLIC_UPI_ID || '';
-  const upiPayeeName = process.env.NEXT_PUBLIC_UPI_PAYEE_NAME || 'ReeMock';
+  const settings = await getSiteSettings();
   const iconUrl = settings.logo_url || '/logo.png';
   return {
     title: `${settings.site_name} — ${settings.tagline}`,
@@ -52,12 +47,7 @@ export async function generateMetadata() {
 }
 
 export async function generateViewport() {
-  const [settings, passPlans] = await Promise.all([
-    getSiteSettings(),
-    getActivePassPlans(),
-  ]);
-  const upiId = process.env.NEXT_PUBLIC_UPI_ID || '';
-  const upiPayeeName = process.env.NEXT_PUBLIC_UPI_PAYEE_NAME || 'ReeMock';
+  const settings = await getSiteSettings();
   return {
     themeColor: settings.brand_accent || '#FF6B00',
   };
