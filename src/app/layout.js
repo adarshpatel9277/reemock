@@ -5,7 +5,9 @@ import TopNavProgress from '@/components/TopNavProgress';
 import FullscreenGuard from '@/components/FullscreenGuard';
 import PwaInstallPrompt from '@/components/PwaInstallPrompt';
 import SiteSettingsProvider from '@/components/SiteSettingsContext';
+import AccessProvider from '@/components/AccessProvider';
 import { getSiteSettings } from '@/lib/siteSettings';
+import { getActivePassPlans } from '@/lib/server-access';
 import { getCachedUserProfile } from '@/lib/supabase/server';
 import { isAdminOrOwner } from '@/lib/rbac';
 import './globals.css';
@@ -29,7 +31,12 @@ const geistMono = Geist_Mono({
 });
 
 export async function generateMetadata() {
-  const settings = await getSiteSettings();
+  const [settings, passPlans] = await Promise.all([
+    getSiteSettings(),
+    getActivePassPlans(),
+  ]);
+  const upiId = process.env.NEXT_PUBLIC_UPI_ID || '';
+  const upiPayeeName = process.env.NEXT_PUBLIC_UPI_PAYEE_NAME || 'ReeMock';
   const iconUrl = settings.logo_url || '/logo.png';
   return {
     title: `${settings.site_name} — ${settings.tagline}`,
@@ -45,14 +52,24 @@ export async function generateMetadata() {
 }
 
 export async function generateViewport() {
-  const settings = await getSiteSettings();
+  const [settings, passPlans] = await Promise.all([
+    getSiteSettings(),
+    getActivePassPlans(),
+  ]);
+  const upiId = process.env.NEXT_PUBLIC_UPI_ID || '';
+  const upiPayeeName = process.env.NEXT_PUBLIC_UPI_PAYEE_NAME || 'ReeMock';
   return {
     themeColor: settings.brand_accent || '#FF6B00',
   };
 }
 
 export default async function RootLayout({ children }) {
-  const settings = await getSiteSettings();
+  const [settings, passPlans] = await Promise.all([
+    getSiteSettings(),
+    getActivePassPlans(),
+  ]);
+  const upiId = process.env.NEXT_PUBLIC_UPI_ID || '';
+  const upiPayeeName = process.env.NEXT_PUBLIC_UPI_PAYEE_NAME || 'ReeMock';
   let isAdmin = false;
 
   if (settings.feature_flags?.maintenance_mode) {
@@ -99,7 +116,13 @@ export default async function RootLayout({ children }) {
           </div>
         )}
         <SiteSettingsProvider settings={settings} isAdmin={isAdmin}>
-          {children}
+          <AccessProvider
+            passPlans={passPlans}
+            upiId={upiId}
+            upiPayeeName={upiPayeeName}
+          >
+            {children}
+          </AccessProvider>
         </SiteSettingsProvider>
         <PwaInstallPrompt />
       </body>

@@ -15,6 +15,7 @@ import {
   BATTLE_LENGTH_OPTIONS,
   normalizeRoomCode,
 } from '@/lib/battleRules';
+import { useAccess } from '@/components/AccessProvider';
 
 export default function BattleLobbyClient({
   exams = [],
@@ -23,6 +24,7 @@ export default function BattleLobbyClient({
   recentBattles = [],
 }) {
   const router = useRouter();
+  const { openPaywall } = useAccess();
 
   const [examSlug, setExamSlug] = useState('all');
   const [subject, setSubject] = useState('all');
@@ -87,6 +89,14 @@ export default function BattleLobbyClient({
         }),
       });
       const data = await res.json();
+      if (res.status === 403 && data?.error === 'PASS_REQUIRED') {
+        openPaywall({
+          requiredPassKey: data.requiredPassKey || null,
+          targetTitle: baseLabel,
+        });
+        setCreating(false);
+        return;
+      }
       if (!res.ok || !data?.roomCode) {
         throw new Error(data?.error || 'Could not create battle room.');
       }

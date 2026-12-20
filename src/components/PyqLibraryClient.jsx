@@ -14,6 +14,7 @@ import {
   X,
 } from 'lucide-react';
 import EmptyStateGraphic from '@/components/graphics/EmptyStateGraphic';
+import GatedStartButton from '@/components/GatedStartButton';
 
 const PINNED_YEARS = ['all', '2025', '2024', '2023', '2022', '2021'];
 
@@ -362,13 +363,15 @@ export default function PyqLibraryClient({
 
               <div className="mt-4 pt-2">
                 {paper.unlocked ? (
-                  <Link
+                  <GatedStartButton
                     href={`/test/${paper.id}`}
+                    requiredPassKey={paper.requiredPassKey || null}
+                    targetTitle={paper.targetTitle || paper.title}
                     className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#FF6B00] px-4 py-2.5 text-xs font-bold text-white transition hover:bg-[#EA580C]"
                   >
                     <Play className="h-3.5 w-3.5" />
                     <span>Start CBT Paper →</span>
-                  </Link>
+                  </GatedStartButton>
                 ) : (
                   <Link
                     href="/batches"

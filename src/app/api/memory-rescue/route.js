@@ -1,6 +1,8 @@
 import { NextResponse } from 'next/server';
 import { createClient } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
+import { canAccessTargetOrAny } from '@/lib/pass-access';
+import { getUserAccessState } from '@/lib/server-access';
 import {
   backfillMemoryRescuesIfEmpty,
   computeCombinedUserStreak,
@@ -19,6 +21,14 @@ export async function GET() {
 
     if (!user) {
       return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
+    }
+
+    const accessState = await getUserAccessState(supabase, user);
+    if (!canAccessTargetOrAny(accessState, null).allowed) {
+      return NextResponse.json(
+        { error: 'PASS_REQUIRED', requiredPassKey: null },
+        { status: 403 }
+      );
     }
 
     const db = hasServiceRoleKey() ? createAdminClient() : supabase;
@@ -59,6 +69,14 @@ export async function POST(request) {
       return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
     }
 
+    const accessState = await getUserAccessState(supabase, user);
+    if (!canAccessTargetOrAny(accessState, null).allowed) {
+      return NextResponse.json(
+        { error: 'PASS_REQUIRED', requiredPassKey: null },
+        { status: 403 }
+      );
+    }
+
     const db = hasServiceRoleKey() ? createAdminClient() : supabase;
     const action = String(body?.action || '').trim();
 
@@ -73,6 +91,14 @@ export async function POST(request) {
     }
 
     if (action === 'review') {
+      const accessState = await getUserAccessState(supabase, user);
+      if (!canAccessTargetOrAny(accessState, null).allowed) {
+        return NextResponse.json(
+          { error: 'PASS_REQUIRED', requiredPassKey: null },
+          { status: 403 }
+        );
+      }
+
       const rescueId = String(body?.rescueId || '').trim();
       const selectedOption =
         body?.selectedOption !== null && body?.selectedOption !== undefined

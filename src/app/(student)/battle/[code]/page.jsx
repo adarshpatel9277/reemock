@@ -5,7 +5,14 @@ import { createClient, getCachedUserProfile } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import { normalizeRoomCode } from '@/lib/battleRules';
 import { hydrateBattleRoomState } from '@/lib/battleRoom';
+import { canAccessTargetOrAny } from '@/lib/pass-access';
+import {
+  getActivePassPlans,
+  getUserAccessState,
+  resolveRequiredPassKeyForBattle,
+} from '@/lib/server-access';
 import BattleArenaClient from '@/components/BattleArenaClient';
+import LockedMockGate from '@/components/LockedMockGate';
 
 export const dynamic = 'force-dynamic';
 
@@ -28,6 +35,38 @@ export default async function BattleRoomPage({ params }) {
 
   const supabase = await createClient();
   const db = hasServiceRoleKey() ? createAdminClient() : supabase;
+
+  const [roomMetaRes, accessState] = await Promise.all([
+    db
+      .from('battle_rooms')
+      .select('id, title, exam_slug, status')
+      .eq('room_code', cleanCode)
+      .maybeSingle(),
+    getUserAccessState(supabase, user),
+  ]);
+
+  if (roomMetaRes.data) {
+    const requiredPassKey = await resolveRequiredPassKeyForBattle(
+      db,
+      roomMetaRes.data.exam_slug
+    );
+    const accessDecision = canAccessTargetOrAny(accessState, requiredPassKey);
+    if (!accessDecision.allowed) {
+      const passPlans = await getActivePassPlans(db);
+      return (
+        <LockedMockGate
+          testTitle={roomMetaRes.data.title || `Battle Room ${cleanCode}`}
+          requiredPassKey={requiredPassKey}
+          targetTitle={roomMetaRes.data.title || 'Battle Mode'}
+          passPlans={passPlans}
+          upiId={process.env.NEXT_PUBLIC_UPI_ID || ''}
+          upiPayeeName={process.env.NEXT_PUBLIC_UPI_PAYEE_NAME || 'ReeMock'}
+          backHref="/battle"
+          backLabel="Back to Battle Lobby"
+        />
+      );
+    }
+  }
 
   const displayName =
     profile?.full_name ||

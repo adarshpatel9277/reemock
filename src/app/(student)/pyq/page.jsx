@@ -4,15 +4,16 @@ import { getSiteSettings } from '@/lib/siteSettings';
 import { createPublicClient } from '@/lib/supabase/public';
 import { createClient, getCachedUser } from '@/lib/supabase/server';
 import { getActiveEnrollments, hasContentAccess } from '@/lib/access';
+import { getCategoryPassKey, getCoursePassKey } from '@/lib/pass-access';
 import { withTimeout } from '@/lib/async';
 
 export const dynamic = 'force-dynamic';
 
 const PYQ_SELECT_FULL =
-  'id, exam_id, batch_id, university_subject_id, subject_name, title, test_type, year, shift, duration_minutes, positive_marks, negative_marks, is_free, exams(id, name, slug), university_subjects(id, name, slug, university_semesters(semester_number, university_courses(id, name, short_code, slug))), mock_test_questions(count)';
+  'id, exam_id, batch_id, university_subject_id, subject_name, title, test_type, year, shift, duration_minutes, positive_marks, negative_marks, is_free, exams(id, name, slug, exam_categories(slug)), university_subjects(id, name, slug, university_semesters(semester_number, university_courses(id, name, short_code, slug))), mock_test_questions(count)';
 
 const PYQ_SELECT_PLAIN =
-  'id, exam_id, batch_id, university_subject_id, subject_name, title, test_type, year, shift, duration_minutes, positive_marks, negative_marks, is_free, exams(id, name, slug)';
+  'id, exam_id, batch_id, university_subject_id, subject_name, title, test_type, year, shift, duration_minutes, positive_marks, negative_marks, is_free, exams(id, name, slug, exam_categories(slug))';
 
 async function fetchPyqMocksSafely(db) {
   if (!db) return [];
@@ -144,6 +145,10 @@ export default async function PyqPage({ searchParams }) {
       ? Number(test.mock_test_questions[0]?.count ?? 0)
       : 0;
 
+    const requiredPassKey = isUniversity
+      ? getCoursePassKey(embeddedCourse?.slug || courseLabel)
+      : getCategoryPassKey(test?.exams?.exam_categories?.slug);
+
     return {
       id: test.id,
       title: test.title || 'Previous Year Question Paper',
@@ -154,6 +159,8 @@ export default async function PyqPage({ searchParams }) {
       groupKey,
       groupLabel,
       groupType: isUniversity ? 'course' : 'exam',
+      requiredPassKey,
+      targetTitle: `${groupLabel} PYQ`,
       durationMinutes: Number(test.duration_minutes) || 60,
       positiveMarks: Number(test.positive_marks ?? 1),
       negativeMarks: Number(test.negative_marks ?? 0),

@@ -13,6 +13,7 @@ import {
   Play,
   Sparkles,
 } from 'lucide-react';
+import GatedStartButton from '@/components/GatedStartButton';
 
 const CORE_YEARS = ['all', '2025', '2024', '2023', '2022', '2021'];
 
@@ -67,6 +68,8 @@ export default function ExplorerModeView({
   subjects = [],
   subjectHrefBase = '/exams',
   practiceHref = '/practice',
+  requiredPassKey = null,
+  targetTitle = '',
   isUniversityOddTheory = false,
   theoryQuestions = [],
   emptyMocksHint = 'All 50 unlocked practice mocks are also available inside each Subject tab.',
@@ -280,13 +283,15 @@ export default function ExplorerModeView({
                           </div>
                         </div>
 
-                        <Link
+                        <GatedStartButton
                           href={`/test/${m.id}`}
+                          requiredPassKey={requiredPassKey}
+                          targetTitle={targetTitle || m.title}
                           className="mt-4 inline-flex items-center justify-center gap-2 rounded-xl bg-[#FF6B00] px-4 py-2.5 text-xs font-bold text-white transition hover:bg-[#EA580C]"
                         >
                           <Play className="h-3.5 w-3.5" />
                           <span>Start Test →</span>
-                        </Link>
+                        </GatedStartButton>
                       </div>
                     ))}
                   </div>
@@ -500,13 +505,15 @@ export default function ExplorerModeView({
                   </div>
 
                   <div className="mt-4 flex flex-col gap-2">
-                    <Link
+                    <GatedStartButton
                       href={card.mockId ? `/test/${card.mockId}` : practiceHref}
+                      requiredPassKey={requiredPassKey}
+                      targetTitle={targetTitle || card.title}
                       className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#FF6B00] px-4 py-2.5 text-xs font-bold text-white transition hover:bg-[#EA580C]"
                     >
                       <Play className="h-3.5 w-3.5" />
                       <span>Attempt as CBT Mock →</span>
-                    </Link>
+                    </GatedStartButton>
                   </div>
                 </div>
               ))}

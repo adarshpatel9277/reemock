@@ -69,6 +69,27 @@ export function canAccessTarget(accessState, requiredPassKey) {
   return { allowed: false, reason: 'trial_expired' };
 }
 
+export function canAccessTargetOrAny(accessState, requiredPassKey) {
+  if (requiredPassKey) {
+    return canAccessTarget(accessState, requiredPassKey);
+  }
+  if (!accessState?.authenticated) {
+    return { allowed: false, reason: 'login_required' };
+  }
+  if (accessState.isAdmin) return { allowed: true, reason: 'admin' };
+  if (accessState.hasLegacyAllAccess) {
+    return { allowed: true, reason: 'legacy_pass' };
+  }
+  if (
+    Array.isArray(accessState.activePassKeys) &&
+    accessState.activePassKeys.length > 0
+  ) {
+    return { allowed: true, reason: 'pass' };
+  }
+  if (accessState.isTrialActive) return { allowed: true, reason: 'trial' };
+  return { allowed: false, reason: 'trial_expired' };
+}
+
 const CATEGORY_PASS_KEY_MAP = {
   ssc: 'cat:ssc',
   police: 'cat:police',

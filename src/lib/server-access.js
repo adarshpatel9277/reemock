@@ -6,7 +6,80 @@ import {
 } from '@/lib/supabase/admin';
 import { getActiveEnrollments } from '@/lib/access';
 import { withTimeout } from '@/lib/async';
-import { computeTrialStatus } from '@/lib/pass-access';
+import {
+  computeTrialStatus,
+  getCategoryPassKey,
+  getCoursePassKey,
+} from '@/lib/pass-access';
+import { createPublicClient } from '@/lib/supabase/public';
+
+export async function getActivePassPlans(dbOverride = null) {
+  const db =
+    dbOverride ||
+    (hasServiceRoleKey() ? createAdminClient() : createPublicClient());
+  if (!db) return [];
+
+  try {
+    const res = await withTimeout(
+      db
+        .from('pass_plans')
+        .select(
+          'id, pass_key, pass_group, title, description, target_slug, price_inr, validity_days, is_active, sort_order'
+        )
+        .eq('is_active', true)
+        .order('sort_order', { ascending: true }),
+      5000,
+      { data: [], error: null }
+    );
+    return !res?.error && Array.isArray(res?.data) ? res.data : [];
+  } catch {
+    return [];
+  }
+}
+
+export async function resolveRequiredPassKeyForExamId(db, examId) {
+  const cleanId = String(examId || '').trim();
+  if (!db || !cleanId || cleanId === 'all') return null;
+
+  try {
+    const { data } = await withTimeout(
+      db
+        .from('exams')
+        .select('id, exam_categories(slug)')
+        .eq('id', cleanId)
+        .maybeSingle(),
+      4000,
+      { data: null }
+    );
+    return getCategoryPassKey(data?.exam_categories?.slug);
+  } catch {
+    return null;
+  }
+}
+
+export async function resolveRequiredPassKeyForBattle(db, examSlug) {
+  const cleanSlug = String(examSlug || '').trim();
+  if (!cleanSlug || cleanSlug === 'all') return null;
+  if (cleanSlug.startsWith('university:')) {
+    return getCoursePassKey(cleanSlug.replace(/^university:/, ''));
+  }
+  if (!db) return null;
+
+  try {
+    const { data } = await withTimeout(
+      db
+        .from('exams')
+        .select('id, exam_categories(slug)')
+        .eq('slug', cleanSlug)
+        .maybeSingle(),
+      4000,
+      { data: null }
+    );
+    return getCategoryPassKey(data?.exam_categories?.slug);
+  } catch {
+    return null;
+  }
+}
 
 export async function getUserAccessState(supabase, user) {
   if (!user?.id) {

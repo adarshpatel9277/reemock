@@ -18,6 +18,7 @@ import {
 import { getIntervalLabel } from '@/lib/memoryRescueRules';
 import { triggerStreakRepairSignal } from '@/components/StreakCapsule';
 import { exitFullscreenSafely } from '@/lib/fullscreen';
+import { useAccess } from '@/components/AccessProvider';
 
 const OPTION_LETTERS = ['A', 'B', 'C', 'D', 'E'];
 
@@ -28,6 +29,7 @@ export default function MemoryRescueClient({
   initialStreakDays = 0,
 }) {
   const router = useRouter();
+  const { openPaywall } = useAccess();
 
   const [cards, setCards] = useState(initialCards);
   const [currentIdx, setCurrentIdx] = useState(0);
@@ -79,6 +81,14 @@ export default function MemoryRescueClient({
         }),
       });
       const data = await res.json();
+      if (res.status === 403 && data?.error === 'PASS_REQUIRED') {
+        openPaywall({
+          requiredPassKey: data.requiredPassKey || null,
+          targetTitle: 'Memory Rescue',
+        });
+        setSelectedOption(null);
+        return;
+      }
       if (!res.ok) {
         throw new Error(data.error || 'Could not record review.');
       }
@@ -138,6 +148,13 @@ export default function MemoryRescueClient({
     try {
       const res = await fetch('/api/memory-rescue');
       const data = await res.json();
+      if (res.status === 403 && data?.error === 'PASS_REQUIRED') {
+        openPaywall({
+          requiredPassKey: data.requiredPassKey || null,
+          targetTitle: 'Memory Rescue',
+        });
+        return;
+      }
       if (!res.ok) {
         throw new Error(data.error || 'Could not load next batch.');
       }

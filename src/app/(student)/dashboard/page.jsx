@@ -28,10 +28,12 @@ import {
 import { getSiteSettings } from '@/lib/siteSettings';
 import { getMemoryRescueSummary } from '@/lib/memoryRescue';
 import { getUserAccessState } from '@/lib/server-access';
+import { getCategoryPassKey } from '@/lib/pass-access';
 import { withTimeout } from '@/lib/async';
 import StudentAnalyticsClient from '@/components/StudentAnalyticsClient';
 import FreeTrialBanner from '@/components/FreeTrialBanner';
 import TrialStatusBadge from '@/components/TrialStatusBadge';
+import GatedStartButton from '@/components/GatedStartButton';
 import GoogleNameConfirmModal from '@/components/GoogleNameConfirmModal';
 import ResumeUnfinishedBanner from '@/components/ResumeUnfinishedBanner';
 import EmptyStateGraphic from '@/components/graphics/EmptyStateGraphic';
@@ -107,7 +109,7 @@ export default async function DashboardPage({ searchParams }) {
     withTimeout(
       supabase
         .from('mock_tests')
-        .select('id, title, duration_minutes, exams(name)')
+        .select('id, title, duration_minutes, exams(name, exam_categories(slug))')
         .eq('is_published', true)
         .eq('is_daily_quiz', true)
         .order('created_at', { ascending: false })
@@ -394,7 +396,7 @@ export default async function DashboardPage({ searchParams }) {
               </p>
             </div>
 
-            <Link
+            <GatedStartButton
               href={
                 weakestChapter
                   ? `/practice?chapter=${encodeURIComponent(
@@ -406,11 +408,12 @@ export default async function DashboardPage({ searchParams }) {
                       )}&count=10`
                     : '/practice?count=10'
               }
-              prefetch={true}
+              requiredPassKey={null}
+              targetTitle="Targeted Revision Practice"
               className="mt-4 inline-flex items-center justify-center gap-1.5 rounded-xl bg-[#FF6B00] px-4 py-2.5 text-xs font-bold text-white shadow-xs transition hover:bg-[#EA580C]"
             >
               <span>Revise 10 Qs &rarr;</span>
-            </Link>
+            </GatedStartButton>
           </div>
 
           {/* Card 2: Spaced Repetition */}
@@ -435,13 +438,14 @@ export default async function DashboardPage({ searchParams }) {
               </p>
             </div>
 
-            <Link
+            <GatedStartButton
               href="/memory-rescue"
-              prefetch={true}
+              requiredPassKey={null}
+              targetTitle="Memory Rescue"
               className="mt-4 inline-flex items-center justify-center gap-1.5 rounded-xl bg-[#FF6B00] px-4 py-2.5 text-xs font-bold text-white shadow-xs transition hover:bg-[#EA580C]"
             >
               <span>Start 5-Min Rescue &rarr;</span>
-            </Link>
+            </GatedStartButton>
           </div>
 
           {/* Card 3: Daily Challenge */}
@@ -496,22 +500,26 @@ export default async function DashboardPage({ searchParams }) {
                     <span>Completed — Solutions &rarr;</span>
                   </Link>
                 ) : (
-                  <Link
+                  <GatedStartButton
                     href={`/test/${todaysQuiz.id}`}
-                    prefetch={true}
+                    requiredPassKey={getCategoryPassKey(
+                      todaysQuiz.exams?.exam_categories?.slug
+                    )}
+                    targetTitle={todaysQuiz.exams?.name || todaysQuiz.title}
                     className="mt-4 inline-flex items-center justify-center gap-1.5 rounded-xl bg-[#FF6B00] px-4 py-2.5 text-xs font-bold text-white shadow-xs transition hover:bg-[#EA580C]"
                   >
                     <span>Attempt Quiz &rarr;</span>
-                  </Link>
+                  </GatedStartButton>
                 )
               ) : (
-                <Link
+                <GatedStartButton
                   href="/daily-quiz"
-                  prefetch={true}
+                  requiredPassKey={null}
+                  targetTitle="Daily Quiz"
                   className="mt-4 inline-flex items-center justify-center gap-1.5 rounded-xl bg-[#FF6B00] px-4 py-2.5 text-xs font-bold text-white shadow-xs transition hover:bg-[#EA580C]"
                 >
                   <span>Attempt Quiz &rarr;</span>
-                </Link>
+                </GatedStartButton>
               )}
             </div>
           ) : (
@@ -736,14 +744,18 @@ export default async function DashboardPage({ searchParams }) {
                   </div>
 
                   {unlocked ? (
-                    <Link
+                    <GatedStartButton
                       href={`/test/${test.id}`}
+                      requiredPassKey={getCategoryPassKey(
+                        test.exams?.exam_categories?.slug
+                      )}
+                      targetTitle={test.exams?.name || test.title}
                       style={{ backgroundColor: 'var(--brand-accent, #FF6B00)' }}
                       className="mt-5 inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold text-white transition hover:opacity-95"
                     >
                       <Play className="h-4 w-4" />
                       <span>Start Test</span>
-                    </Link>
+                    </GatedStartButton>
                   ) : (
                     <Link
                       href="/batches"

@@ -3,6 +3,7 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import ExplorerBreadcrumb from '@/components/ExplorerBreadcrumb';
 import PracticeMockList from '@/components/PracticeMockList';
+import { getCategoryPassKey } from '@/lib/pass-access';
 import {
   canonicalSlug,
   decodeSlug,
@@ -96,6 +97,8 @@ export default async function ExamSubjectMocksPage({ params }) {
           subjectName={subjectRow.name}
           mocksByNumber={mocksBucket}
           defaultMeta="Bilingual"
+          requiredPassKey={getCategoryPassKey(catSlug)}
+          targetTitle={`${catRow.name} — ${examRow.name}`}
           practiceHref={
             subjectRow.id === 'full'
               ? `/practice?exam=${encodeURIComponent(examRow.id)}`

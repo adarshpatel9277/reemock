@@ -4,6 +4,7 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import ExplorerBreadcrumb from '@/components/ExplorerBreadcrumb';
 import ExplorerModeView from '@/components/ExplorerModeView';
+import { getCategoryPassKey } from '@/lib/pass-access';
 import { getExamPatternPills } from '@/lib/catalogData';
 import {
   buildPyqCards,
@@ -154,6 +155,8 @@ export default async function ExamDetailExplorerPage({ params, searchParams }) {
           subjects={examSubjects}
           subjectHrefBase={`/exams/${catSlug}/${examSlug}`}
           practiceHref={`/practice?exam=${encodeURIComponent(examRow.id)}`}
+          requiredPassKey={getCategoryPassKey(catSlug)}
+          targetTitle={`${catRow.name} — ${examRow.name}`}
           emptyMocksHint={`Explore ${examSubjects.length} subjects with 50 unlocked practice mocks each or switch to Year-Wise PYQs.`}
         />
       </main>

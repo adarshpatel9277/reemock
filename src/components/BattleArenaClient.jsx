@@ -28,6 +28,7 @@ import {
   sortBattleParticipants,
 } from '@/lib/battleRules';
 import { exitFullscreenSafely } from '@/lib/fullscreen';
+import { useAccess } from '@/components/AccessProvider';
 
 const OPTION_LETTERS = ['A', 'B', 'C', 'D', 'E'];
 
@@ -39,6 +40,7 @@ export default function BattleArenaClient({
   currentUserId,
 }) {
   const router = useRouter();
+  const { openPaywall } = useAccess();
 
   const [room, setRoom] = useState(initialRoom);
   const [participants, setParticipants] = useState(initialParticipants);
@@ -78,7 +80,18 @@ export default function BattleArenaClient({
       const res = await fetch(`/api/battle/${room.room_code}`, {
         cache: 'no-store',
       });
-      if (!res.ok) return;
+      if (!res.ok) {
+        if (res.status === 403) {
+          const data = await res.json().catch(() => null);
+          if (data?.error === 'PASS_REQUIRED') {
+            openPaywall({
+              requiredPassKey: data.requiredPassKey || null,
+              targetTitle: room?.title || 'Battle Mode',
+            });
+          }
+        }
+        return;
+      }
       const data = await res.json();
       if (data?.room) setRoom(data.room);
       if (Array.isArray(data?.participants)) {
@@ -258,6 +271,13 @@ export default function BattleArenaClient({
         body: JSON.stringify({ action: 'start' }),
       });
       const data = await res.json();
+      if (res.status === 403 && data?.error === 'PASS_REQUIRED') {
+        openPaywall({
+          requiredPassKey: data.requiredPassKey || null,
+          targetTitle: room?.title || 'Battle Mode',
+        });
+        return;
+      }
       if (!res.ok) {
         throw new Error(data?.error || 'Could not start battle.');
       }
@@ -325,6 +345,14 @@ export default function BattleArenaClient({
         }),
       });
       const data = await res.json();
+      if (res.status === 403 && data?.error === 'PASS_REQUIRED') {
+        openPaywall({
+          requiredPassKey: data.requiredPassKey || null,
+          targetTitle: room?.title || 'Battle Mode',
+        });
+        setRematching(false);
+        return;
+      }
       if (!res.ok || !data?.roomCode) {
         throw new Error(data?.error || 'Could not create rematch room.');
       }

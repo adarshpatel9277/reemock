@@ -3,6 +3,11 @@ import { createClient, getCachedUserProfile } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import { BATTLE_LENGTH_OPTIONS } from '@/lib/battleRules';
 import { createBattleRoomRecord } from '@/lib/battleRoom';
+import { canAccessTargetOrAny } from '@/lib/pass-access';
+import {
+  getUserAccessState,
+  resolveRequiredPassKeyForBattle,
+} from '@/lib/server-access';
 
 export async function POST(request) {
   try {
@@ -22,6 +27,18 @@ export async function POST(request) {
 
     const supabase = await createClient();
     const db = hasServiceRoleKey() ? createAdminClient() : supabase;
+    const examSlug = String(body?.examSlug || 'all').trim();
+
+    const [accessState, requiredPassKey] = await Promise.all([
+      getUserAccessState(supabase, user),
+      resolveRequiredPassKeyForBattle(db, examSlug),
+    ]);
+    if (!canAccessTargetOrAny(accessState, requiredPassKey).allowed) {
+      return NextResponse.json(
+        { error: 'PASS_REQUIRED', requiredPassKey },
+        { status: 403 }
+      );
+    }
 
     const displayName =
       profile?.full_name ||
@@ -33,7 +50,7 @@ export async function POST(request) {
     const result = await createBattleRoomRecord(db, {
       userId: user.id,
       displayName,
-      examSlug: String(body?.examSlug || 'all').trim(),
+      examSlug,
       subject: String(body?.subject || 'all').trim(),
       count: preset.count,
       durationSeconds: Number(body?.durationSeconds) || preset.durationSeconds,

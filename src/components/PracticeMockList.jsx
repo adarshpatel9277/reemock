@@ -1,8 +1,8 @@
 'use client';
 
 import { useMemo, useRef, useState } from 'react';
-import Link from 'next/link';
 import { Play } from 'lucide-react';
+import GatedStartButton from '@/components/GatedStartButton';
 
 const PAGE_SIZE = 25;
 
@@ -14,6 +14,8 @@ export default function PracticeMockList({
   appendSlotParam = false,
   defaultMeta = 'Bilingual',
   zeroNegativeMeta = false,
+  requiredPassKey = null,
+  targetTitle = '',
 }) {
   const [currentPage, setCurrentPage] = useState(1);
   const containerRef = useRef(null);
@@ -108,25 +110,29 @@ export default function PracticeMockList({
 
             <div className="flex shrink-0 items-center gap-2.5 self-end sm:self-center">
               {isLive ? (
-                <Link
+                <GatedStartButton
                   href={href}
+                  requiredPassKey={requiredPassKey}
+                  targetTitle={targetTitle || title}
                   className="inline-flex items-center gap-1.5 rounded-xl bg-[#FF6B00] px-4 py-2 text-xs font-bold text-white transition hover:bg-[#E65C00]"
                 >
                   <Play className="h-3.5 w-3.5" />
                   <span>Start Mock</span>
-                </Link>
+                </GatedStartButton>
               ) : (
                 <>
                   <span className="inline-flex items-center rounded-full border border-slate-200 bg-slate-50 px-2.5 py-0.5 text-[11px] font-semibold text-slate-600">
                     Open
                   </span>
-                  <Link
+                  <GatedStartButton
                     href={href}
+                    requiredPassKey={requiredPassKey}
+                    targetTitle={targetTitle || title}
                     className="inline-flex items-center gap-1.5 rounded-xl border border-[#FF6B00]/40 bg-white px-4 py-2 text-xs font-bold text-[#FF6B00] transition hover:bg-[#FFF5ED]"
                   >
                     <Play className="h-3.5 w-3.5" />
                     <span>Start Mock</span>
-                  </Link>
+                  </GatedStartButton>
                 </>
               )}
             </div>

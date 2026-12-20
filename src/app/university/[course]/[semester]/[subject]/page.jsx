@@ -5,6 +5,8 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import ExplorerBreadcrumb from '@/components/ExplorerBreadcrumb';
 import PracticeMockList from '@/components/PracticeMockList';
+import GatedStartButton from '@/components/GatedStartButton';
+import { getCoursePassKey } from '@/lib/pass-access';
 import {
   canonicalSlug,
   formatSemesterSlug,
@@ -77,6 +79,8 @@ export default async function UniversitySubjectPage({ params }) {
   );
   const semSlug = formatSemesterSlug(semRow.semester_number);
   const isEven = semRow.semester_number % 2 === 0 || semRow.exam_mode === 'mcq';
+  const requiredPassKey = getCoursePassKey(courseSlug);
+  const targetTitle = `${courseRow.short_code || courseRow.name} — Sem ${semRow.semester_number}`;
   const slotsBucket = slotsIndex?.[subjRow.id] || {};
   const modelPaperSlots = Object.entries(slotsBucket)
     .map(([slotNum, test]) => ({ slotNum: Number(slotNum), test }))
@@ -119,6 +123,8 @@ export default async function UniversitySubjectPage({ params }) {
             mocksByNumber={slotsBucket}
             defaultMeta="0 Negative"
             zeroNegativeMeta={true}
+            requiredPassKey={requiredPassKey}
+            targetTitle={targetTitle}
             practiceHref={`/practice?subject=${encodeURIComponent(subjRow.name)}`}
             appendSlotParam={true}
           />
@@ -172,13 +178,15 @@ export default async function UniversitySubjectPage({ params }) {
                             {test.title || `${subjRow.name} Model Paper ${code}`}
                           </p>
                         </div>
-                        <Link
+                        <GatedStartButton
                           href={`/test/${test.id}`}
+                          requiredPassKey={requiredPassKey}
+                          targetTitle={targetTitle}
                           className="inline-flex shrink-0 items-center gap-1.5 self-end rounded-xl bg-[#FF6B00] px-4 py-2 text-xs font-bold text-white transition hover:bg-[#E65C00] sm:self-center"
                         >
                           <Play className="h-3.5 w-3.5" />
                           <span>Start Mock</span>
-                        </Link>
+                        </GatedStartButton>
                       </div>
                     );
                   })}

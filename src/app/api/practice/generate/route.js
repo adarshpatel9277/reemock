@@ -4,6 +4,11 @@ import { createClient, getCachedUser } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import { buildQuestionExamLookup } from '@/lib/questionSharing';
 import { getActiveEnrollments } from '@/lib/access';
+import { canAccessTarget, canAccessTargetOrAny, getCategoryPassKey } from '@/lib/pass-access';
+import {
+  getUserAccessState,
+  resolveRequiredPassKeyForExamId,
+} from '@/lib/server-access';
 
 function shuffleArray(items) {
   const arr = [...items];
@@ -31,29 +36,43 @@ export async function POST(request) {
       getCachedUser(),
     ]);
 
-    if (user) {
-      const { data: prof } = await supabase
+    if (!user) {
+      return NextResponse.json(
+        { error: 'Please sign in to start a practice session.', code: 'LOGIN_REQUIRED' },
+        { status: 401 }
+      );
+    }
+
+    const db = hasServiceRoleKey() ? createAdminClient() : supabase;
+    const [profRes, accessState, requiredPassKey] = await Promise.all([
+      supabase
         .from('profiles')
         .select('is_suspended')
         .eq('id', user.id)
-        .maybeSingle();
-      if (prof?.is_suspended) {
-        return NextResponse.json(
-          {
-            error:
-              'Your account is currently suspended. Contact support for help.',
-          },
-          { status: 403 }
-        );
-      }
+        .maybeSingle(),
+      getUserAccessState(supabase, user),
+      resolveRequiredPassKeyForExamId(db, examId),
+    ]);
+    if (profRes.data?.is_suspended) {
+      return NextResponse.json(
+        {
+          error:
+            'Your account is currently suspended. Contact support for help.',
+        },
+        { status: 403 }
+      );
     }
 
-    const enrollments = user ? await getActiveEnrollments(supabase, user.id) : [];
-    const hasAllAccess = enrollments.some(
-      (item) => item.batches?.plan_type === 'all_access_pass'
-    );
+    const accessDecision = canAccessTargetOrAny(accessState, requiredPassKey);
+    if (!accessDecision.allowed) {
+      return NextResponse.json(
+        { error: 'PASS_REQUIRED', requiredPassKey },
+        { status: 403 }
+      );
+    }
+
+    const enrollments = await getActiveEnrollments(supabase, user.id);
     const activeBatchIds = new Set(enrollments.map((item) => item.batch_id));
-    const db = hasServiceRoleKey() ? createAdminClient() : supabase;
 
     // Smart pool filters (#21) for authenticated users
     let includeQuestionIds = null;
@@ -130,7 +149,7 @@ export async function POST(request) {
     const [testsRes, lookup] = await Promise.all([
       db
         .from('mock_tests')
-        .select('id, exam_id, batch_id, is_free, exams(name)')
+        .select('id, exam_id, batch_id, is_free, exams(name, exam_categories(slug))')
         .eq('is_published', true),
       buildQuestionExamLookup(db),
     ]);
@@ -140,9 +159,8 @@ export async function POST(request) {
     }
 
     const accessibleTests = (testsRes.data ?? []).filter((t) => {
-      if (t.is_free) return true;
-      if (!user) return false;
-      if (hasAllAccess) return true;
+      const testPassKey = getCategoryPassKey(t.exams?.exam_categories?.slug);
+      if (canAccessTarget(accessState, testPassKey).allowed) return true;
       return Boolean(t.batch_id && activeBatchIds.has(t.batch_id));
     });
 

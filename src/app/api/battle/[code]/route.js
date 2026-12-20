@@ -7,6 +7,11 @@ import {
   normalizeRoomCode,
 } from '@/lib/battleRules';
 import { hydrateBattleRoomState } from '@/lib/battleRoom';
+import { canAccessTargetOrAny } from '@/lib/pass-access';
+import {
+  getUserAccessState,
+  resolveRequiredPassKeyForBattle,
+} from '@/lib/server-access';
 
 export async function GET(_request, { params }) {
   try {
@@ -21,6 +26,30 @@ export async function GET(_request, { params }) {
 
     const supabase = await createClient();
     const db = hasServiceRoleKey() ? createAdminClient() : supabase;
+    const cleanCode = normalizeRoomCode(code);
+
+    const [roomMetaRes, accessState] = await Promise.all([
+      db
+        .from('battle_rooms')
+        .select('id, exam_slug')
+        .eq('room_code', cleanCode)
+        .maybeSingle(),
+      getUserAccessState(supabase, user),
+    ]);
+    if (!roomMetaRes.data) {
+      return NextResponse.json({ error: 'Room not found' }, { status: 404 });
+    }
+    const requiredPassKey = await resolveRequiredPassKeyForBattle(
+      db,
+      roomMetaRes.data.exam_slug
+    );
+    if (!canAccessTargetOrAny(accessState, requiredPassKey).allowed) {
+      return NextResponse.json(
+        { error: 'PASS_REQUIRED', requiredPassKey },
+        { status: 403 }
+      );
+    }
+
     const displayName =
       profile?.full_name ||
       user.user_metadata?.full_name ||
@@ -88,6 +117,17 @@ export async function POST(request, { params }) {
       'Challenger';
 
     if (action === 'start') {
+      const [accessState, requiredPassKey] = await Promise.all([
+        getUserAccessState(supabase, user),
+        resolveRequiredPassKeyForBattle(db, room.exam_slug),
+      ]);
+      if (!canAccessTargetOrAny(accessState, requiredPassKey).allowed) {
+        return NextResponse.json(
+          { error: 'PASS_REQUIRED', requiredPassKey },
+          { status: 403 }
+        );
+      }
+
       if (room.host_user_id !== user.id) {
         return NextResponse.json(
           { error: 'Only the host can start the battle.' },

@@ -22,6 +22,7 @@ import FullscreenExamShell from '@/components/FullscreenExamShell';
 import { getYouTubeEmbedUrl } from '@/lib/youtube';
 import { triggerStreakRepairSignal } from '@/components/StreakCapsule';
 import { exitFullscreenSafely } from '@/lib/fullscreen';
+import { useAccess } from '@/components/AccessProvider';
 
 const QUESTION_COUNTS = [10, 20, 30];
 const TIMER_OPTIONS = [
@@ -94,6 +95,7 @@ export default function CustomPracticeClient({
   initialFilters = null,
   initialSharedTest = null,
 }) {
+  const { openPaywall } = useAccess();
   const [examId, setExamId] = useState(initialFilters?.examId || 'all');
   const [section, setSection] = useState(initialFilters?.section || 'all');
   const [chapter, setChapter] = useState(initialFilters?.chapter || 'all');
@@ -199,6 +201,18 @@ export default function CustomPracticeClient({
         }),
       });
       const data = await res.json();
+      if (res.status === 401 && data?.code === 'LOGIN_REQUIRED') {
+        window.location.assign('/login?next=/practice');
+        return;
+      }
+      if (res.status === 403 && data?.error === 'PASS_REQUIRED') {
+        const selectedExam = exams.find((ex) => ex.id === examId);
+        openPaywall({
+          requiredPassKey: data.requiredPassKey || null,
+          targetTitle: selectedExam?.name || 'Custom Practice',
+        });
+        return;
+      }
       if (!res.ok) {
         setErrorMsg(data?.error || 'Could not generate practice test.');
         return;

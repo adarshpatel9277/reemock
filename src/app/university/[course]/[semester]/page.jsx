@@ -4,6 +4,7 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import ExplorerBreadcrumb from '@/components/ExplorerBreadcrumb';
 import ExplorerModeView from '@/components/ExplorerModeView';
+import { getCoursePassKey } from '@/lib/pass-access';
 import {
   buildPyqCards,
   canonicalSlug,
@@ -178,6 +179,8 @@ export default async function UniversitySemesterPage({ params, searchParams }) {
           subjects={semSubjects}
           subjectHrefBase={`/university/${courseSlug}/${semSlug}`}
           practiceHref="/practice"
+          requiredPassKey={getCoursePassKey(courseSlug)}
+          targetTitle={`${courseCode} — Sem ${semRow.semester_number}`}
           isUniversityOddTheory={!isEven}
           theoryQuestions={semTheory}
           emptyMocksHint={`Open the PYQ (Year-Wise) tab for ${courseCode} Semester ${semRow.semester_number} papers or select a Subject for 50 unlocked practice mocks.`}

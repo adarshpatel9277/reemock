@@ -1,7 +1,10 @@
-import { notFound } from 'next/navigation';
+import { notFound, redirect } from 'next/navigation';
 import { createClient, getCachedUser } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
+import { canAccessTargetOrAny } from '@/lib/pass-access';
+import { getActivePassPlans, getUserAccessState } from '@/lib/server-access';
 import CustomPracticeClient from '@/components/CustomPracticeClient';
+import LockedMockGate from '@/components/LockedMockGate';
 
 export const dynamic = 'force-dynamic';
 
@@ -11,16 +14,39 @@ export default async function SharedCustomPracticePage({ params }) {
     createClient(),
     getCachedUser(),
   ]);
+  if (!user) {
+    redirect(`/login?next=${encodeURIComponent(`/practice/shared/${shareCode}`)}`);
+  }
+
   const db = hasServiceRoleKey() ? createAdminClient() : supabase;
 
-  const { data: shared, error } = await db
-    .from('shared_custom_tests')
-    .select('*')
-    .eq('share_code', shareCode)
-    .maybeSingle();
+  const [{ data: shared, error }, accessState] = await Promise.all([
+    db
+      .from('shared_custom_tests')
+      .select('*')
+      .eq('share_code', shareCode)
+      .maybeSingle(),
+    getUserAccessState(supabase, user),
+  ]);
 
   if (error || !shared) {
     notFound();
+  }
+
+  if (!canAccessTargetOrAny(accessState, null).allowed) {
+    const passPlans = await getActivePassPlans(db);
+    return (
+      <LockedMockGate
+        testTitle={shared.title || 'Shared Practice Set'}
+        requiredPassKey={null}
+        targetTitle={shared.title || 'Shared Practice Set'}
+        passPlans={passPlans}
+        upiId={process.env.NEXT_PUBLIC_UPI_ID || ''}
+        upiPayeeName={process.env.NEXT_PUBLIC_UPI_PAYEE_NAME || 'ReeMock'}
+        backHref="/practice"
+        backLabel="Back to Practice Builder"
+      />
+    );
   }
 
   const questionIds = Array.isArray(shared.question_ids)
