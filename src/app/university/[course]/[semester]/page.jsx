@@ -90,7 +90,7 @@ export default async function UniversitySemesterPage({ params, searchParams }) {
       slug,
       badge: isEven ? 'MCQ · 0 Negative' : 'Theory Q&A',
       slotCountLabel: isEven
-        ? '50 Unlocked MCQ Mocks'
+        ? 'MCQ Practice Mocks'
         : 'Expected Theory Q&A + Model Papers',
       liveCount,
     };
@@ -157,7 +157,7 @@ export default async function UniversitySemesterPage({ params, searchParams }) {
               </h1>
               <p className="mt-1.5 text-sm text-slate-600">
                 {isEven
-                  ? 'Practice semester mock tests, attempt Year-Wise Previous Question Papers in Fullscreen CBT mode, or open 50 unlocked mocks per subject.'
+                  ? 'Practice semester mock tests, attempt Year-Wise Previous Question Papers in Fullscreen CBT mode, or explore subject-wise practice tests.'
                   : 'Study Expected Theory Q&A, attempt model papers, or practice Year-Wise University PYQ papers in CBT mode.'}
               </p>
             </div>

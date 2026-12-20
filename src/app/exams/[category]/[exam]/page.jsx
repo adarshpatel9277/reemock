@@ -74,7 +74,7 @@ export default async function ExamDetailExplorerPage({ params, searchParams }) {
         ...s,
         slug,
         badge: s.question_count ? `${s.question_count} Qs Section` : catRow.name,
-        slotCountLabel: '50 Unlocked Practice Mocks',
+        slotCountLabel: 'Subject-Wise Practice Mocks',
         liveCount,
       };
     });
@@ -134,11 +134,11 @@ export default async function ExamDetailExplorerPage({ params, searchParams }) {
           </div>
 
           {patternPills.length > 0 && (
-            <div className="mt-4 flex flex-wrap gap-2">
+            <div className="mt-4 flex flex-nowrap items-center gap-1.5 overflow-x-auto sm:gap-2">
               {patternPills.map((pill) => (
                 <span
                   key={pill}
-                  className="rounded-md border border-[#E2E8F0] bg-white px-3 py-1 text-xs font-semibold text-[#0E1324]"
+                  className="inline-flex h-7 shrink-0 items-center justify-center whitespace-nowrap rounded border border-[#E2E8F0] bg-[#F8FAFC] px-2 text-[11px] font-medium text-[#0E1324] sm:h-8 sm:px-3 sm:text-xs"
                 >
                   {pill}
                 </span>
@@ -157,7 +157,7 @@ export default async function ExamDetailExplorerPage({ params, searchParams }) {
           practiceHref={`/practice?exam=${encodeURIComponent(examRow.id)}`}
           requiredPassKey={getCategoryPassKey(catSlug)}
           targetTitle={`${catRow.name} — ${examRow.name}`}
-          emptyMocksHint={`Explore ${examSubjects.length} subjects with 50 unlocked practice mocks each or switch to Year-Wise PYQs.`}
+          emptyMocksHint={`Explore ${examSubjects.length} subjects for topic-wise practice tests or switch to Year-Wise PYQs.`}
         />
       </main>
       <Footer />

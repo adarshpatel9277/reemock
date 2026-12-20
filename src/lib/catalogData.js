@@ -27,14 +27,14 @@ export function getExamPatternPills(exam) {
   if (p.negative_label) {
     pills.push(
       p.negative_label === 'No Negative'
-        ? 'No Negative'
-        : `${p.negative_label} Negative`
+        ? 'No Neg'
+        : `${p.negative_label} Neg`
     );
   } else if (p.negative_marks !== undefined && p.negative_marks !== null) {
     pills.push(
       Number(p.negative_marks) === 0
-        ? 'No Negative'
-        : `-${p.negative_marks} Negative`
+        ? 'No Neg'
+        : `-${p.negative_marks} Neg`
     );
   }
   if (pills.length === 0 && typeof p.summary === 'string' && p.summary.trim()) {

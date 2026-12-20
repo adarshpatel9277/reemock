@@ -398,7 +398,7 @@ export default function PyqLibraryClient({
           <p className="mt-1 text-xs text-slate-600">
             {hasActiveFilters
               ? 'Try another year, exam, or clear your search filter.'
-              : 'You can generate custom question practice sets anytime in Custom Practice Builder.'}
+              : 'Browse full-length and subject-wise mock tests across exams.'}
           </p>
           <div className="mt-4 flex flex-wrap items-center justify-center gap-3">
             {hasActiveFilters && (
@@ -411,11 +411,10 @@ export default function PyqLibraryClient({
               </button>
             )}
             <Link
-              href="/practice"
+              href="/exams"
               className="inline-flex items-center gap-1.5 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-4 py-2 text-xs font-bold text-[#0E1324] hover:border-[#FF6B00] hover:text-[#FF6B00]"
             >
-              <Sparkles className="h-3.5 w-3.5 text-[#FF6B00]" />
-              <span>Custom Practice Builder</span>
+              <span>Browse Exams</span>
             </Link>
           </div>
         </div>

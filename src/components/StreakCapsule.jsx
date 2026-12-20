@@ -89,14 +89,12 @@ export default function StreakCapsule({
             ? `${effectiveStreak} Day Practice Streak`
             : '0d — complete a mock test or practice today to start your streak'
         }
-        className={`inline-flex shrink-0 cursor-pointer items-center gap-1 whitespace-nowrap rounded border px-2 py-1 text-xs font-semibold transition ${
-          effectiveStreak > 0
-            ? 'border-orange-200 bg-orange-50/90 text-[#0E1324] hover:border-[#FF6B00]'
-            : 'border-[#E2E8F0] bg-[#F8FAFC] text-slate-600 hover:border-amber-300'
-        } ${animatingJoin ? 'animate-streak-join' : ''}`}
+        className={`inline-flex h-9 shrink-0 cursor-pointer items-center justify-center gap-1.5 whitespace-nowrap rounded-md border border-[#E2E8F0] bg-white px-3 text-sm font-semibold text-[#0E1324] transition hover:border-[#FF6B00] ${
+          animatingJoin ? 'animate-streak-join' : ''
+        }`}
       >
         <Flame
-          className={`h-3.5 w-3.5 shrink-0 ${
+          className={`h-4 w-4 shrink-0 ${
             effectiveStreak > 0
               ? `text-[#FF6B00] ${completedToday ? 'fill-[#FF6B00]' : ''}`
               : 'text-slate-400'

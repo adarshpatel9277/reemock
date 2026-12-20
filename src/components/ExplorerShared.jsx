@@ -85,7 +85,7 @@ export function ExplorerBreadcrumb({ items = [], onBack = null }) {
 }
 
 /**
- * Clean vertical list of 50 unlocked mocks (#001 to #050) without lock icons or "Coming Soon" labels.
+ * Clean vertical list of numbered mocks (#001 to #050).
  */
 export function MockSlotList({
   titlePrefix,
@@ -233,8 +233,8 @@ export function EmptySlotPromptModal({
         </div>
 
         <p className="mt-4 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-4 text-sm font-medium text-[#0E1324]">
-          Questions are being added to this mock — try Mock #001 or Custom
-          Practice.
+          Questions are being added to this mock — try Mock #001 or explore
+          another mock in this subject.
         </p>
 
         <div className="mt-5 flex flex-wrap items-center justify-end gap-2.5">
@@ -253,12 +253,6 @@ export function EmptySlotPromptModal({
               Try Mock #001 →
             </Link>
           )}
-          <Link
-            href={practiceHref}
-            className="rounded-md bg-[#FF6B00] px-4 py-2 text-xs font-bold text-white hover:bg-[#EA580C]"
-          >
-            Custom Practice →
-          </Link>
         </div>
       </div>
     </div>

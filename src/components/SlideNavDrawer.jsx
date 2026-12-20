@@ -85,12 +85,6 @@ export default function SlideNavDrawer({
         { href: '/analytics', label: 'Analytics', Icon: BarChart3, show: true },
         { href: '/mocks', label: 'Mock Tests', Icon: ClipboardList, show: true },
         {
-          href: '/practice',
-          label: 'Custom Practice',
-          Icon: SlidersHorizontal,
-          show: true,
-        },
-        {
           href: '/current-affairs',
           label: 'Current Affairs',
           Icon: Newspaper,

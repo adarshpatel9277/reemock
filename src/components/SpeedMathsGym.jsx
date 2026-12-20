@@ -249,7 +249,7 @@ export default function SpeedMathsGym() {
       })
     );
     if (configRef.current.inputMode === 'type') {
-      window.setTimeout(() => inputRef.current?.focus(), 10);
+      // Do not focus the input on touch devices so native mobile OS keyboards never pop up.
     }
   }
 
@@ -281,9 +281,6 @@ export default function SpeedMathsGym() {
       generateSpeedMathsQuestion({ mode, difficulty, index: 0 })
     );
     setPhase('active');
-    if (inputMode === 'type') {
-      window.setTimeout(() => inputRef.current?.focus(), 30);
-    }
   }
 
   function submitNumericAnswer(rawVal) {
@@ -365,13 +362,14 @@ export default function SpeedMathsGym() {
 
   function handleTypedChange(nextRaw) {
     if (phase !== 'active' || lockedRef.current) return;
-    const cleaned = String(nextRaw || '').replace(/[^0-9-]/g, '');
+    const cleaned = String(nextRaw || '').replace(/[^0-9.-]/g, '');
     setTypedValue(cleaned);
 
     if (
       autoSubmitMatch &&
       cleaned !== '' &&
       cleaned !== '-' &&
+      cleaned !== '.' &&
       cleaned === String(currentQ.answer)
     ) {
       submitNumericAnswer(cleaned);
@@ -380,15 +378,53 @@ export default function SpeedMathsGym() {
 
   function handleKeypadPress(key) {
     if (phase !== 'active' || lockedRef.current) return;
-    if (key === 'back') {
+    if (key === 'clear') {
+      handleTypedChange('');
+    } else if (key === 'back') {
       handleTypedChange(typedValue.slice(0, -1));
     } else if (key === '-') {
       handleTypedChange(typedValue.startsWith('-') ? typedValue.slice(1) : `-${typedValue}`);
+    } else if (key === '.') {
+      if (!typedValue.includes('.')) handleTypedChange(`${typedValue}.`);
     } else {
       handleTypedChange(`${typedValue}${key}`);
     }
-    inputRef.current?.focus();
   }
+
+  // Seamless desktop physical keyboard input without ever opening native mobile keyboards.
+  useEffect(() => {
+    if (phase !== 'active' || inputMode !== 'type') return undefined;
+
+    function onKeyDown(e) {
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      const tag = e.target?.tagName;
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+      if (lockedRef.current) return;
+
+      if (e.key >= '0' && e.key <= '9') {
+        e.preventDefault();
+        handleTypedChange(`${typedValue}${e.key}`);
+      } else if (e.key === '.') {
+        e.preventDefault();
+        if (!typedValue.includes('.')) handleTypedChange(`${typedValue}.`);
+      } else if (e.key === '-') {
+        e.preventDefault();
+        handleTypedChange(
+          typedValue.startsWith('-') ? typedValue.slice(1) : `-${typedValue}`
+        );
+      } else if (e.key === 'Backspace') {
+        e.preventDefault();
+        handleTypedChange(typedValue.slice(0, -1));
+      } else if (e.key === 'Enter') {
+        e.preventDefault();
+        submitNumericAnswer(typedValue);
+      }
+    }
+
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [phase, inputMode, typedValue, currentQ, autoSubmitMatch]);
 
   function handleClearHistory() {
     setHistory([]);
@@ -697,11 +733,15 @@ export default function SpeedMathsGym() {
                   <input
                     ref={inputRef}
                     type="text"
-                    inputMode="numeric"
+                    readOnly
+                    inputMode="none"
+                    tabIndex={-1}
+                    aria-live="polite"
+                    aria-label="Speed Maths answer"
                     value={typedValue}
-                    onChange={(e) => handleTypedChange(e.target.value)}
-                    placeholder="Type answer..."
-                    className="w-full rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-4 py-3 text-center font-mono text-2xl font-extrabold text-[#0E1324] focus:border-[#FF6B00] focus:bg-white focus:outline-none"
+                    onFocus={(e) => e.target.blur()}
+                    placeholder="Enter answer..."
+                    className="w-full cursor-default rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-4 py-3 text-center font-mono text-2xl font-extrabold text-[#0E1324] select-none focus:outline-none"
                   />
                   <button
                     type="submit"
@@ -711,15 +751,15 @@ export default function SpeedMathsGym() {
                   </button>
                 </form>
 
-                {/* Mobile On-Screen Keypad */}
+                {/* Built-in Mobile On-Screen Numeric Keypad (native OS keyboard suppressed) */}
                 <div className="grid grid-cols-3 gap-2 sm:hidden">
-                  {['1', '2', '3', '4', '5', '6', '7', '8', '9', '-', '0'].map(
+                  {['1', '2', '3', '4', '5', '6', '7', '8', '9', '-', '0', '.'].map(
                     (k) => (
                       <button
                         key={k}
                         type="button"
                         onClick={() => handleKeypadPress(k)}
-                        className="cursor-pointer rounded-md border border-[#E2E8F0] bg-[#F8FAFC] py-3 text-lg font-bold text-[#0E1324] active:bg-orange-50"
+                        className="cursor-pointer rounded-md border border-[#E2E8F0] bg-[#F8FAFC] py-2.5 text-lg font-bold text-[#0E1324] active:bg-orange-50"
                       >
                         {k}
                       </button>
@@ -727,11 +767,25 @@ export default function SpeedMathsGym() {
                   )}
                   <button
                     type="button"
+                    onClick={() => handleKeypadPress('clear')}
+                    className="cursor-pointer rounded-md border border-[#E2E8F0] bg-[#F8FAFC] py-2.5 text-xs font-bold uppercase tracking-wide text-slate-600 active:bg-slate-100"
+                  >
+                    Clear
+                  </button>
+                  <button
+                    type="button"
                     onClick={() => handleKeypadPress('back')}
                     aria-label="Backspace"
-                    className="flex cursor-pointer items-center justify-center rounded-md border border-[#E2E8F0] bg-[#F8FAFC] py-3 text-[#0E1324] active:bg-rose-50"
+                    className="flex cursor-pointer items-center justify-center rounded-md border border-[#E2E8F0] bg-[#F8FAFC] py-2.5 text-[#0E1324] active:bg-rose-50"
                   >
                     <Delete className="h-5 w-5" />
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => submitNumericAnswer(typedValue)}
+                    className="cursor-pointer rounded-md bg-[#FF6B00] py-2.5 text-sm font-bold text-white active:bg-[#EA580C]"
+                  >
+                    Submit
                   </button>
                 </div>
 

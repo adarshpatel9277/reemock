@@ -84,13 +84,6 @@ export default function MocksCatalogClient({
           </p>
         </div>
         <div className="flex flex-wrap items-center gap-3">
-          <Link
-            href="/practice"
-            className="inline-flex items-center gap-2 rounded-md bg-[#FF6B00] px-4 py-2.5 text-xs font-bold text-white shadow-xs transition hover:bg-[#EA580C]"
-          >
-            <SlidersHorizontal className="h-4 w-4" />
-            <span>Custom Practice</span>
-          </Link>
           <div className="rounded-md border border-slate-200 bg-[#F8FAFC] px-4 py-2 text-right">
             <p className="text-xl font-extrabold text-[#0E1324]">
               {tests.length}
@@ -123,12 +116,6 @@ export default function MocksCatalogClient({
           className="rounded-md border border-[#E2E8F0] bg-white px-3.5 py-2 text-xs font-bold text-[#0E1324] hover:border-[#FF6B00] hover:text-[#FF6B00]"
         >
           Topic-Wise Practice
-        </Link>
-        <Link
-          href="/practice"
-          className="rounded-md border border-[#E2E8F0] bg-white px-3.5 py-2 text-xs font-bold text-[#FF6B00] hover:border-[#FF6B00]"
-        >
-          Custom Builder →
         </Link>
       </div>
 

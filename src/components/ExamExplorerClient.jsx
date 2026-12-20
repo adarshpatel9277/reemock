@@ -49,7 +49,7 @@ export default function ExamExplorerClient({ categories = [] }) {
           Choose Your Examination Category
         </h1>
         <p className="mt-1 text-sm text-slate-600">
-          Drill down from Category → Exam → Subject → 50 Unlocked Practice Mocks.
+          Drill down from Category → Exam → Subject → Topic-Wise Practice Tests.
         </p>
       </div>
 

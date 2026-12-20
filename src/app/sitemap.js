@@ -12,7 +12,6 @@ export default async function sitemap() {
     '/mocks',
     '/tests/sectional',
     '/tests/topic-wise',
-    '/practice',
     '/pyq',
     '/current-affairs',
     '/batches',

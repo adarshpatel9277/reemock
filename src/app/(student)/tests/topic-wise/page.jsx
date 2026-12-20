@@ -160,13 +160,13 @@ export default async function TopicWiseTestsPage({ searchParams }) {
             No Tagged Topics Found for This Filter
           </p>
           <p className="mt-1 text-xs text-slate-500">
-            Select All Exams or explore the Custom Practice Builder.
+            Select All Exams to browse available topic-wise tests.
           </p>
           <Link
-            href="/practice"
+            href="/exams"
             className="mt-4 inline-flex rounded-md bg-[#FF6B00] px-4 py-2 text-xs font-bold text-white"
           >
-            Open Custom Builder
+            Browse All Exams
           </Link>
         </div>
       )}

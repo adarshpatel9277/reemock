@@ -261,7 +261,7 @@ export async function POST(request) {
     });
   } catch {
     return NextResponse.json(
-      { error: 'Failed to generate custom practice set.' },
+      { error: 'Failed to generate practice set.' },
       { status: 500 }
     );
   }

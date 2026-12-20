@@ -197,7 +197,7 @@ export default function MemoryRescueClient({
           </h1>
           <p className="mt-2 text-sm text-slate-600">
             Next review scheduled automatically. Any wrong answers from mock
-            tests or custom practice sessions are added to your Memory Rescue
+            tests or practice sessions are added to your Memory Rescue
             queue automatically.
           </p>
 

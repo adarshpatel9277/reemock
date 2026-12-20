@@ -209,7 +209,7 @@ export default function CustomPracticeClient({
         const selectedExam = exams.find((ex) => ex.id === examId);
         openPaywall({
           requiredPassKey: data.requiredPassKey || null,
-          targetTitle: selectedExam?.name || 'Custom Practice',
+          targetTitle: selectedExam?.name || 'Practice Mode',
         });
         return;
       }
@@ -393,7 +393,7 @@ export default function CustomPracticeClient({
               Smart Practice Generator (#17 + #21)
             </span>
             <h1 className="mt-3 text-2xl font-extrabold text-[#0E1324] sm:text-3xl">
-              Custom Practice Test Builder
+              Practice Mode
             </h1>
             <p className="mt-1 text-sm text-slate-600">
               Filter by Exam, Subject, Chapter, Difficulty, or your Wrong &amp;
@@ -659,7 +659,7 @@ export default function CustomPracticeClient({
             >
               <Play className="h-4 w-4" />
               <span>
-                {generating ? 'Building Set...' : 'Start Custom Practice'}
+                {generating ? 'Building Set...' : 'Start Practice'}
               </span>
             </button>
           </div>
@@ -725,7 +725,7 @@ export default function CustomPracticeClient({
         ? `${chapter} Practice`
         : section !== 'all'
           ? `${section} Practice`
-          : 'Custom Practice Session';
+          : 'Practice Session';
 
     return (
       <FullscreenExamShell
@@ -984,7 +984,7 @@ export default function CustomPracticeClient({
               Practice Session Complete
             </span>
             <h1 className="mt-2 text-2xl font-extrabold text-[#0E1324]">
-              Your Custom Practice Scorecard
+              Your Practice Scorecard
             </h1>
           </div>
 

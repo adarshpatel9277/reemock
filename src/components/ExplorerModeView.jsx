@@ -72,7 +72,7 @@ export default function ExplorerModeView({
   targetTitle = '',
   isUniversityOddTheory = false,
   theoryQuestions = [],
-  emptyMocksHint = 'All 50 unlocked practice mocks are also available inside each Subject tab.',
+  emptyMocksHint = 'Subject-wise practice mocks are also available inside each Subject tab.',
 }) {
   const [activeTab, setActiveTab] = useState(() => normalizeTab(initialTab));
   const [selectedYear, setSelectedYear] = useState(() => normalizeYear(initialYear));
@@ -200,14 +200,6 @@ export default function ExplorerModeView({
             );
           })}
         </div>
-
-        <Link
-          href={practiceHref}
-          className="inline-flex items-center gap-1.5 rounded-md border border-[#E2E8F0] bg-white px-3.5 py-2 text-xs font-bold text-[#0E1324] transition hover:border-[#FF6B00] hover:text-[#FF6B00]"
-        >
-          <Sparkles className="h-3.5 w-3.5 text-[#FF6B00]" />
-          <span>Custom Practice Builder</span>
-        </Link>
       </div>
 
       {/* TAB 1: MOCK TESTS (Curated 6 / 6 / 4 limits + View More) */}
@@ -553,7 +545,7 @@ export default function ExplorerModeView({
               Subjects ({subjects.length})
             </h2>
             <span className="text-xs font-semibold text-slate-500">
-              50 Unlocked Practice Mocks per Subject
+              Subject-Wise Practice Mocks
             </span>
           </div>
 
@@ -562,7 +554,7 @@ export default function ExplorerModeView({
               {subjects.map((subj) => {
                 const slotCountLabel = isUniversityOddTheory
                   ? 'Theory Q&A + 5 Model Papers'
-                  : `${subj.slotCountLabel || '50 Unlocked Practice Mocks'}`;
+                  : `${subj.slotCountLabel || 'Subject-Wise Practice Mocks'}`;
                 return (
                   <Link
                     key={subj.id}

@@ -7,7 +7,7 @@ import CustomPracticeClient from '@/components/CustomPracticeClient';
 
 export const dynamic = 'force-dynamic';
 
-export default async function PracticeBuilderPage({ searchParams }) {
+export default async function PracticePage({ searchParams }) {
   const [resolvedSearch, supabase, user] = await Promise.all([
     searchParams,
     createClient(),
