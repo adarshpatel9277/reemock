@@ -136,15 +136,21 @@ export default function SyllabusDrawer({
               <span
                 className="inline-flex h-6 items-center rounded border border-[#E2E8F0] px-2 text-[10px] font-extrabold tracking-wide"
                 style={{
-                  backgroundColor: category.logoBg,
-                  color: category.logoColor,
+                  backgroundColor: category.logoBg || '#EEF2F6',
+                  color: category.logoColor || '#0E1324',
                 }}
               >
-                {category.shortCode}
+                {category.shortLabel || category.shortCode}
               </span>
-              <span className="text-xs font-medium text-slate-500">
-                {subExam.conductingBody}
-              </span>
+              {subExam.conductingBody &&
+                String(subExam.conductingBody).trim().toLowerCase() !==
+                  String(category.shortLabel || category.shortCode)
+                    .trim()
+                    .toLowerCase() && (
+                  <span className="text-xs font-medium text-slate-500">
+                    {subExam.conductingBody}
+                  </span>
+                )}
               <span
                 className={`inline-flex items-center rounded border px-2 py-0.5 text-[11px] font-semibold ${diffClass}`}
               >
@@ -336,7 +342,9 @@ export default function SyllabusDrawer({
             onClick={onClose}
             className="inline-flex h-9 items-center justify-center gap-1.5 rounded-md bg-[#FF6B00] px-4 text-xs font-bold text-white transition hover:bg-[#E65C00] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FF6B00]"
           >
-            <span>Explore Live {category.shortCode} Mocks</span>
+            <span>
+              Explore Live {category.shortLabel || category.shortCode} Mocks
+            </span>
             <ArrowRight className="h-3.5 w-3.5" />
           </Link>
         </div>

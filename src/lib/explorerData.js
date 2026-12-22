@@ -180,6 +180,37 @@ async function fetchMocksSafely(db, { isUniversity = false } = {}) {
   }
 }
 
+/**
+ * Deduplicates mock_tests strictly by ID and canonical (exam_id, test_type, title),
+ * keeping the row with the highest questionCount so zero real questions are lost.
+ */
+function dedupeMocks(mocks = []) {
+  const byId = new Map();
+  (mocks ?? []).forEach((m) => {
+    if (!m?.id) return;
+    const prev = byId.get(m.id);
+    if (!prev || Number(m.questionCount || 0) > Number(prev.questionCount || 0)) {
+      byId.set(m.id, m);
+    }
+  });
+
+  const byCanonical = new Map();
+  byId.forEach((m) => {
+    const scopeId = m.university_subject_id || m.exam_id || 'global';
+    const normTitle = String(m.title || '')
+      .trim()
+      .toLowerCase()
+      .replace(/\s+/g, ' ');
+    const key = `${scopeId}::${m.test_type || ''}::${normTitle}`;
+    const prev = byCanonical.get(key);
+    if (!prev || Number(m.questionCount || 0) > Number(prev.questionCount || 0)) {
+      byCanonical.set(key, m);
+    }
+  });
+
+  return Array.from(byCanonical.values());
+}
+
 export async function getCompetitiveExplorerData(passedDb = null) {
   const db = passedDb || createPublicClient();
   if (!db) return emptyCompetitiveData();
@@ -235,13 +266,15 @@ export async function getCompetitiveExplorerData(passedDb = null) {
         : [];
 
     const questionCountMap = buildCountMapFromEmbeddedMocks(allMocks);
-    const enrichedMocks = allMocks.map((m) => {
-      const { mock_test_questions: _mtq, questions: _qs, ...plain } = m;
-      return {
-        ...plain,
-        questionCount: questionCountMap.get(m.id) ?? 0,
-      };
-    });
+    const enrichedMocks = dedupeMocks(
+      allMocks.map((m) => {
+        const { mock_test_questions: _mtq, questions: _qs, ...plain } = m;
+        return {
+          ...plain,
+          questionCount: questionCountMap.get(m.id) ?? 0,
+        };
+      })
+    ).filter((m) => Number(m.questionCount || 0) > 0);
 
     const mocks = enrichedMocks.filter((m) => m.test_type !== 'pyq_mock');
     const pyqMocks = enrichedMocks.filter((m) => m.test_type === 'pyq_mock');
@@ -337,13 +370,15 @@ export async function getUniversityExplorerData(passedDb = null) {
         : [];
 
     const questionCountMap = buildCountMapFromEmbeddedMocks(allMocks);
-    const enrichedMocks = allMocks.map((m) => {
-      const { mock_test_questions: _mtq, questions: _qs, ...plain } = m;
-      return {
-        ...plain,
-        questionCount: questionCountMap.get(m.id) ?? 0,
-      };
-    });
+    const enrichedMocks = dedupeMocks(
+      allMocks.map((m) => {
+        const { mock_test_questions: _mtq, questions: _qs, ...plain } = m;
+        return {
+          ...plain,
+          questionCount: questionCountMap.get(m.id) ?? 0,
+        };
+      })
+    ).filter((m) => Number(m.questionCount || 0) > 0);
 
     const mocks = enrichedMocks.filter((m) => m.test_type !== 'pyq_mock');
     const pyqMocks = enrichedMocks.filter((m) => m.test_type === 'pyq_mock');

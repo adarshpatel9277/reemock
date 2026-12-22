@@ -26,6 +26,22 @@ const nextConfig = {
       },
     ],
   },
+  async redirects() {
+    return [
+      { source: '/ssc', destination: '/exams/ssc', permanent: false },
+      { source: '/banking', destination: '/exams/banking', permanent: false },
+      { source: '/ibps', destination: '/exams/banking', permanent: false },
+      { source: '/railway', destination: '/exams/railways', permanent: false },
+      { source: '/railways', destination: '/exams/railways', permanent: false },
+      { source: '/upsc', destination: '/exams/upsc-state-psc', permanent: false },
+      { source: '/police', destination: '/exams/police', permanent: false },
+      { source: '/teaching', destination: '/exams/teaching', permanent: false },
+      { source: '/defence', destination: '/exams/defence', permanent: false },
+      { source: '/engineering-medical', destination: '/exams/engineering-medical', permanent: false },
+      { source: '/exams/railway', destination: '/exams/railways', permanent: false },
+      { source: '/exams/upsc', destination: '/exams/upsc-state-psc', permanent: false },
+    ];
+  },
   async headers() {
     return [
       {

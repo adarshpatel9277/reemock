@@ -3,6 +3,11 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import ExamExplorerClient from '@/components/ExamExplorerClient';
 import {
+  buildEnrichedCategories,
+  findCatalogCategoryBySlug,
+  getCanonicalCategoryRouteSlug,
+} from '@/lib/examCatalogBridge';
+import {
   canonicalSlug,
   getCachedCompetitiveExplorerData,
   matchesSlug,
@@ -14,7 +19,7 @@ export const dynamic = 'force-dynamic';
 export const metadata = {
   title: 'Competitive Exam Explorer | ReeMock',
   description:
-    'Browse 2026 verified Indian competitive exams by Category, Exam, Subject, and 50 numbered Mock Tests.',
+    'Browse 2026 verified Indian competitive exams by Category, Exam, Subject, and numbered Mock Tests.',
 };
 
 function firstParam(value) {
@@ -32,6 +37,9 @@ export default async function ExamsExplorerPage({ searchParams }) {
     categories: rawCategories,
     exams: rawExams,
     subjects: rawSubjects,
+    mocks: rawMocks,
+    pyqMocks: rawPyqMocks,
+    questionCountMap,
   } = explorerData;
 
   const rawCategory = firstParam(resolvedSearch?.category);
@@ -39,6 +47,10 @@ export default async function ExamsExplorerPage({ searchParams }) {
   const rawSubject = firstParam(resolvedSearch?.subject);
 
   if (rawCategory || rawExam) {
+    const catalogMatch = rawCategory
+      ? findCatalogCategoryBySlug(rawCategory)
+      : null;
+
     let catRow = rawCategory
       ? rawCategories.find((c) => matchesSlug(c, rawCategory, [c.name]))
       : null;
@@ -57,7 +69,9 @@ export default async function ExamsExplorerPage({ searchParams }) {
 
     const catSlug = catRow
       ? canonicalSlug(catRow.slug, catRow.name)
-      : toSlug(rawCategory);
+      : catalogMatch
+        ? getCanonicalCategoryRouteSlug(catalogMatch)
+        : toSlug(rawCategory);
 
     if (catSlug) {
       let targetPath = `/exams/${catSlug}`;
@@ -90,24 +104,20 @@ export default async function ExamsExplorerPage({ searchParams }) {
     }
   }
 
-  const examsByCatId = new Map();
-  rawExams.forEach((ex) => {
-    if (!examsByCatId.has(ex.category_id)) examsByCatId.set(ex.category_id, []);
-    examsByCatId.get(ex.category_id).push(ex);
+  const enrichedCategories = buildEnrichedCategories({
+    dbCategories: rawCategories,
+    dbExams: rawExams,
+    dbMocks: rawMocks,
+    dbPyqMocks: rawPyqMocks,
+    dbSubjects: rawSubjects,
+    questionCountMap,
   });
-
-  const categories = rawCategories
-    .map((cat) => ({
-      ...cat,
-      exams: examsByCatId.get(cat.id) ?? [],
-    }))
-    .filter((cat) => cat.exams.length > 0);
 
   return (
     <div className="flex min-h-screen flex-col bg-[#F8FAFC] text-[#0E1324]">
       <Navbar />
       <main className="mx-auto w-full max-w-7xl flex-1 px-4 py-8 sm:px-6">
-        <ExamExplorerClient categories={categories} />
+        <ExamExplorerClient categories={enrichedCategories} />
       </main>
       <Footer />
     </div>

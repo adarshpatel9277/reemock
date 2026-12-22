@@ -11,9 +11,10 @@ import {
   FileText,
   Layers,
   Play,
-  Sparkles,
+  Search,
 } from 'lucide-react';
 import GatedStartButton from '@/components/GatedStartButton';
+import ExplorerSearchBar from '@/components/ExplorerSearchBar';
 
 const CORE_YEARS = ['all', '2025', '2024', '2023', '2022', '2021'];
 
@@ -82,6 +83,8 @@ export default function ExplorerModeView({
     topic: false,
   });
   const [openTheoryIds, setOpenTheoryIds] = useState({});
+  const [searchQuery, setSearchQuery] = useState('');
+  const normalizedQuery = searchQuery.trim().toLowerCase();
 
   useEffect(() => {
     const onPopState = () => {
@@ -117,13 +120,36 @@ export default function ExplorerModeView({
     const full = [];
     const sectional = [];
     const topic = [];
+    const seenIds = new Set();
     (mocks ?? []).forEach((m) => {
+      if (!m?.id || seenIds.has(m.id)) return;
+      seenIds.add(m.id);
+      if (normalizedQuery) {
+        const match = [m.title, m.subject_name, m.topic_name, m.test_type].some(
+          (val) =>
+            String(val || '')
+              .toLowerCase()
+              .includes(normalizedQuery)
+        );
+        if (!match) return;
+      }
       if (m.test_type === 'topic') topic.push(m);
       else if (m.test_type === 'sectional') sectional.push(m);
       else full.push(m);
     });
     return { full, sectional, topic };
-  }, [mocks]);
+  }, [mocks, normalizedQuery]);
+
+  const filteredSubjects = useMemo(() => {
+    if (!normalizedQuery) return subjects;
+    return (subjects ?? []).filter((s) =>
+      [s.name, s.badge].some((val) =>
+        String(val || '')
+          .toLowerCase()
+          .includes(normalizedQuery)
+      )
+    );
+  }, [subjects, normalizedQuery]);
 
   const yearCountMap = useMemo(() => {
     const counts = new Map();
@@ -143,9 +169,19 @@ export default function ExplorerModeView({
   }, [yearCountMap]);
 
   const filteredPyqCards = useMemo(() => {
-    if (selectedYear === 'all') return pyqCards;
-    return (pyqCards ?? []).filter((c) => String(c.year || '') === selectedYear);
-  }, [pyqCards, selectedYear]);
+    const byYear =
+      selectedYear === 'all'
+        ? pyqCards
+        : (pyqCards ?? []).filter((c) => String(c.year || '') === selectedYear);
+    if (!normalizedQuery) return byYear;
+    return byYear.filter((c) =>
+      [c.title, c.shiftOrSubject, c.year].some((val) =>
+        String(val || '')
+          .toLowerCase()
+          .includes(normalizedQuery)
+      )
+    );
+  }, [pyqCards, selectedYear, normalizedQuery]);
 
   const toggleGroupExpand = (key) => {
     setExpandedGroups((prev) => ({ ...prev, [key]: !prev[key] }));
@@ -200,12 +236,31 @@ export default function ExplorerModeView({
             );
           })}
         </div>
+
+        <div className="w-full sm:w-auto sm:min-w-[280px] sm:max-w-sm">
+          <ExplorerSearchBar
+            value={searchQuery}
+            onChange={setSearchQuery}
+            onClear={() => setSearchQuery('')}
+            placeholder={
+              activeTab === 'pyq'
+                ? 'Search PYQ papers...'
+                : activeTab === 'subjects'
+                  ? 'Search subjects...'
+                  : 'Search mocks or topics...'
+            }
+            ariaLabel="Search mocks, PYQs, or subjects"
+          />
+        </div>
       </div>
 
       {/* TAB 1: MOCK TESTS (Curated 6 / 6 / 4 limits + View More) */}
       {activeTab === 'mocks' && (
         <div className="space-y-8">
-          {mocks.length > 0 ? (
+          {groupedMocks.full.length +
+            groupedMocks.sectional.length +
+            groupedMocks.topic.length >
+          0 ? (
             GROUP_CONFIG.map(({ key, label, limit }) => {
               const items = groupedMocks[key] || [];
               if (items.length === 0) return null;
@@ -241,7 +296,11 @@ export default function ExplorerModeView({
                     {visibleItems.map((m) => (
                       <div
                         key={m.id}
-                        className="flex flex-col justify-between rounded-lg border border-[#E2E8F0] bg-white p-5 shadow-xs transition hover:border-[#FF6B00]"
+                        className={`flex flex-col justify-between rounded-lg border bg-white p-5 shadow-xs transition ${
+                          Number(m.questionCount) > 0
+                            ? 'border-[#FF6B00]/50 hover:border-[#FF6B00]'
+                            : 'border-[#E2E8F0] hover:border-[#0E1324]/40'
+                        }`}
                       >
                         <div>
                           <div className="flex items-center justify-between gap-2">
@@ -279,7 +338,11 @@ export default function ExplorerModeView({
                           href={`/test/${m.id}`}
                           requiredPassKey={requiredPassKey}
                           targetTitle={targetTitle || m.title}
-                          className="mt-4 inline-flex items-center justify-center gap-2 rounded-md bg-[#FF6B00] px-4 py-2.5 text-xs font-bold text-white transition hover:bg-[#EA580C]"
+                          className={`mt-4 inline-flex items-center justify-center gap-2 rounded-md px-4 py-2.5 text-xs font-bold text-white transition ${
+                            Number(m.questionCount) > 0
+                              ? 'bg-[#FF6B00] hover:bg-[#EA580C]'
+                              : 'bg-[#0E1324] hover:bg-slate-800'
+                          }`}
                         >
                           <Play className="h-3.5 w-3.5" />
                           <span>Start Test →</span>
@@ -290,6 +353,20 @@ export default function ExplorerModeView({
                 </section>
               );
             })
+          ) : normalizedQuery && mocks.length > 0 ? (
+            <div className="rounded-lg border border-dashed border-[#E2E8F0] bg-[#F8FAFC] p-10 text-center">
+              <Search className="mx-auto h-7 w-7 text-slate-400" />
+              <p className="mt-2 text-sm font-bold text-[#0E1324]">
+                No mock tests match &ldquo;{searchQuery}&rdquo;.
+              </p>
+              <button
+                type="button"
+                onClick={() => setSearchQuery('')}
+                className="mt-4 rounded-md bg-[#0E1324] px-4 py-2 text-xs font-bold text-white hover:bg-[#FF6B00]"
+              >
+                Clear Search
+              </button>
+            </div>
           ) : isUniversityOddTheory && theoryQuestions.length > 0 ? null : (
             <div className="rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] p-8 text-center">
               <BookOpen className="mx-auto h-8 w-8 text-[#FF6B00]" />
@@ -542,37 +619,50 @@ export default function ExplorerModeView({
         <div>
           <div className="mb-3 flex items-center justify-between">
             <h2 className="text-lg font-extrabold text-[#0E1324]">
-              Subjects ({subjects.length})
+              Subjects ({filteredSubjects.length})
             </h2>
             <span className="text-xs font-semibold text-slate-500">
               Subject-Wise Practice Mocks
             </span>
           </div>
 
-          {subjects.length > 0 ? (
+          {filteredSubjects.length > 0 ? (
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-              {subjects.map((subj) => {
+              {filteredSubjects.map((subj) => {
                 const slotCountLabel = isUniversityOddTheory
                   ? 'Theory Q&A + 5 Model Papers'
                   : `${subj.slotCountLabel || 'Subject-Wise Practice Mocks'}`;
+                const hasLive = Number(subj.liveCount || 0) > 0;
                 return (
                   <Link
                     key={subj.id}
                     href={`${subjectHrefBase}/${subj.slug}`}
-                    className="group flex flex-col justify-between rounded-lg border border-[#E2E8F0] bg-white p-5 shadow-xs transition hover:border-[#FF6B00] hover:shadow-md"
+                    className={`group flex flex-col justify-between rounded-lg border bg-white p-5 shadow-xs transition hover:shadow-md ${
+                      hasLive
+                        ? 'border-[#FF6B00]/50 hover:border-[#FF6B00]'
+                        : 'border-[#E2E8F0] hover:border-[#0E1324]/40'
+                    }`}
                   >
                     <div>
                       <div className="flex items-center justify-between gap-2">
                         <span className="rounded-lg bg-[#F3F8FF] px-2.5 py-1 text-[11px] font-bold text-[#0E1324]">
                           {subj.badge || 'Subject'}
                         </span>
-                        {subj.liveCount > 0 && (
-                          <span className="rounded-md bg-emerald-50 px-2.5 py-0.5 text-[11px] font-bold text-emerald-700">
+                        {hasLive ? (
+                          <span className="rounded-md bg-[#FFF7ED] px-2.5 py-0.5 text-[11px] font-bold text-[#FF6B00]">
                             {subj.liveCount} Ready
+                          </span>
+                        ) : (
+                          <span className="rounded-md bg-[#F8FAFC] px-2.5 py-0.5 text-[11px] font-semibold text-slate-500">
+                            0 Live
                           </span>
                         )}
                       </div>
-                      <h3 className="mt-3 text-base font-extrabold text-[#0E1324] group-hover:text-[#FF6B00]">
+                      <h3
+                        className={`mt-3 text-base font-extrabold text-[#0E1324] ${
+                          hasLive ? 'group-hover:text-[#FF6B00]' : ''
+                        }`}
+                      >
                         {subj.name}
                       </h3>
                       <p className="mt-1 text-xs text-slate-500">
@@ -580,9 +670,17 @@ export default function ExplorerModeView({
                       </p>
                     </div>
 
-                    <div className="mt-4 flex items-center justify-between border-t border-slate-100 pt-3 text-xs font-bold text-[#FF6B00]">
+                    <div
+                      className={`mt-4 flex items-center justify-between border-t border-slate-100 pt-3 text-xs font-bold ${
+                        hasLive ? 'text-[#FF6B00]' : 'text-[#0E1324]'
+                      }`}
+                    >
                       <span className="inline-flex items-center gap-1.5 text-slate-600">
-                        <Layers className="h-3.5 w-3.5 text-[#FF6B00]" />
+                        <Layers
+                          className={`h-3.5 w-3.5 ${
+                            hasLive ? 'text-[#FF6B00]' : 'text-slate-400'
+                          }`}
+                        />
                         {isUniversityOddTheory ? 'Study Q&A' : '#001 – #050 Mocks'}
                       </span>
                       <span className="inline-flex items-center gap-1">
@@ -593,6 +691,20 @@ export default function ExplorerModeView({
                   </Link>
                 );
               })}
+            </div>
+          ) : normalizedQuery && subjects.length > 0 ? (
+            <div className="rounded-lg border border-dashed border-[#E2E8F0] bg-[#F8FAFC] p-10 text-center">
+              <Search className="mx-auto h-7 w-7 text-slate-400" />
+              <p className="mt-2 text-sm font-bold text-[#0E1324]">
+                No subjects match &ldquo;{searchQuery}&rdquo;.
+              </p>
+              <button
+                type="button"
+                onClick={() => setSearchQuery('')}
+                className="mt-4 rounded-md bg-[#0E1324] px-4 py-2 text-xs font-bold text-white hover:bg-[#FF6B00]"
+              >
+                Clear Search
+              </button>
             </div>
           ) : (
             <div className="rounded-lg border border-dashed border-[#E2E8F0] bg-[#F8FAFC] p-10 text-center text-sm text-slate-500">
