@@ -246,17 +246,17 @@ export default function MocksCatalogClient({
             >
               <div>
                 <div className="flex items-center justify-between gap-2">
-                  {test.is_free ? (
+                  {test.is_free === true && test.is_demo === true ? (
                     <span className="inline-flex items-center gap-1 rounded-md bg-emerald-50 px-2.5 py-0.5 text-xs font-semibold text-emerald-700">
                       <Sparkles className="h-3 w-3" /> Free
                     </span>
                   ) : test.unlocked ? (
                     <span className="rounded-md bg-blue-50 px-2.5 py-0.5 text-xs font-semibold text-blue-700">
-                      Premium • Unlocked
+                      Paid • Unlocked
                     </span>
                   ) : (
-                    <span className="inline-flex items-center gap-1 rounded-md bg-orange-50 px-2.5 py-0.5 text-xs font-semibold text-[#FF6B00]">
-                      <Lock className="h-3 w-3" /> Premium
+                    <span className="inline-flex items-center gap-1 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-2.5 py-0.5 text-xs font-semibold text-[#0E1324]">
+                      <Lock className="h-3 w-3 text-[#FF6B00]" /> Paid
                     </span>
                   )}
 

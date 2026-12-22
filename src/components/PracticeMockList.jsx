@@ -1,7 +1,7 @@
 'use client';
 
 import { useMemo, useRef, useState } from 'react';
-import { Play, Search } from 'lucide-react';
+import { Lock, Play, Search } from 'lucide-react';
 import GatedStartButton from '@/components/GatedStartButton';
 import ExplorerSearchBar from '@/components/ExplorerSearchBar';
 
@@ -117,11 +117,8 @@ export default function PracticeMockList({
       ) : null}
       {visibleRows.map(({ num, test, displayCode }) => {
         const isLive = Boolean(test?.id) && Number(test?.questionCount || 0) > 0;
-        const href = isLive
-          ? `/test/${test.id}`
-          : appendSlotParam
-            ? `${practiceHref}&slot=${num}`
-            : practiceHref;
+        const href = isLive ? `/test/${test.id}` : null;
+        const isFreeDemo = isLive && test?.is_free === true && test?.is_demo === true;
         const title = isLive
           ? test.title
           : `${subjectName} Practice Mock ${displayCode}`;
@@ -139,27 +136,42 @@ export default function PracticeMockList({
           } else if (defaultMeta) {
             metaParts.push(defaultMeta);
           }
-        } else if (defaultMeta) {
-          metaParts.push('Question Bank Practice');
-          metaParts.push(defaultMeta);
+        } else {
+          metaParts.push('No questions published yet');
         }
 
         return (
           <div
             key={num}
-            className="flex flex-col gap-3 px-4 py-3.5 transition-colors hover:bg-[#F8FAFC] sm:flex-row sm:items-center sm:justify-between sm:px-5"
+            className={`flex flex-col gap-3 px-4 py-3.5 transition-colors sm:flex-row sm:items-center sm:justify-between sm:px-5 ${
+              isLive ? 'bg-white hover:bg-[#FFF7ED]/30' : 'bg-white'
+            }`}
           >
             <div className="flex min-w-0 flex-1 items-start gap-3 sm:items-center sm:gap-4">
-              <span className="inline-flex w-[64px] shrink-0 items-center justify-center rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] px-2.5 py-1 font-mono text-xs font-semibold text-[#64748B]">
+              <span
+                className={`inline-flex w-[64px] shrink-0 items-center justify-center rounded-md border px-2.5 py-1 font-mono text-xs font-semibold ${
+                  isLive
+                    ? 'border-[#FF6B00]/30 bg-[#FFF7ED] text-[#FF6B00]'
+                    : 'border-[#E2E8F0] bg-white text-slate-400'
+                }`}
+              >
                 {displayCode}
               </span>
 
               <div className="min-w-0 flex-1">
-                <p className="truncate text-sm font-bold text-[#0E1324]">
+                <p
+                  className={`truncate text-sm font-bold ${
+                    isLive ? 'text-[#0E1324]' : 'text-slate-400'
+                  }`}
+                >
                   {title}
                 </p>
                 {metaParts.length > 0 && (
-                  <p className="mt-0.5 text-xs text-slate-500">
+                  <p
+                    className={`mt-0.5 text-xs ${
+                      isLive ? 'text-slate-500' : 'text-slate-400'
+                    }`}
+                  >
                     {metaParts.join(' • ')}
                   </p>
                 )}
@@ -168,30 +180,36 @@ export default function PracticeMockList({
 
             <div className="flex shrink-0 items-center gap-2.5 self-end sm:self-center">
               {isLive ? (
-                <GatedStartButton
-                  href={href}
-                  requiredPassKey={requiredPassKey}
-                  targetTitle={targetTitle || title}
-                  className="inline-flex items-center gap-1.5 rounded-md bg-[#FF6B00] px-4 py-2 text-xs font-bold text-white transition hover:bg-[#E65C00]"
-                >
-                  <Play className="h-3.5 w-3.5" />
-                  <span>Start Mock</span>
-                </GatedStartButton>
-              ) : (
                 <>
-                  <span className="inline-flex items-center rounded-md border border-slate-200 bg-slate-50 px-2.5 py-0.5 text-[11px] font-semibold text-slate-600">
-                    Open
-                  </span>
+                  {isFreeDemo ? (
+                    <span className="inline-flex items-center rounded border border-emerald-200 bg-emerald-50 px-2 py-0.5 text-[11px] font-semibold text-emerald-700">
+                      Free
+                    </span>
+                  ) : (
+                    <span className="inline-flex items-center gap-1 rounded border border-[#E2E8F0] bg-[#F8FAFC] px-2 py-0.5 text-[11px] font-semibold text-[#0E1324]">
+                      <Lock className="h-2.5 w-2.5 text-[#FF6B00]" />
+                      Paid
+                    </span>
+                  )}
                   <GatedStartButton
                     href={href}
                     requiredPassKey={requiredPassKey}
                     targetTitle={targetTitle || title}
-                    className="inline-flex items-center gap-1.5 rounded-md border border-[#E2E8F0] bg-white px-4 py-2 text-xs font-bold text-[#0E1324] transition hover:border-[#0E1324] hover:bg-[#F8FAFC]"
+                    className="inline-flex items-center gap-1.5 rounded-md bg-[#FF6B00] px-4 py-2 text-xs font-bold text-white transition hover:bg-[#E65C00]"
                   >
                     <Play className="h-3.5 w-3.5" />
                     <span>Start Mock</span>
                   </GatedStartButton>
                 </>
+              ) : (
+                <button
+                  type="button"
+                  disabled
+                  aria-disabled="true"
+                  className="inline-flex cursor-not-allowed items-center gap-1.5 rounded-md border border-[#E2E8F0] bg-white px-4 py-2 text-xs font-semibold text-slate-400"
+                >
+                  <span>Unavailable</span>
+                </button>
               )}
             </div>
           </div>

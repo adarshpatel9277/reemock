@@ -70,11 +70,9 @@ export default function PopularTestsSection({ tests = [] }) {
                       <h3 className="line-clamp-2 min-h-[2.5rem] text-sm font-bold leading-snug text-[#0E1324]">
                         {test.title}
                       </h3>
-                      {test.is_free && (
-                        <span className="shrink-0 rounded bg-emerald-50 px-1.5 py-0.5 text-[10px] font-bold uppercase text-emerald-700">
-                          Free
-                        </span>
-                      )}
+                      <span className="shrink-0 rounded border border-[#E2E8F0] bg-[#F8FAFC] px-1.5 py-0.5 text-[10px] font-bold uppercase text-[#0E1324]">
+                        {test.is_free === true && test.is_demo === true ? 'Free' : 'Paid'}
+                      </span>
                     </div>
                     <p className="mt-1 text-xs font-medium text-slate-500">
                       {hasCount

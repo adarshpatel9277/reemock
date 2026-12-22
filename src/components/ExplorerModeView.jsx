@@ -10,6 +10,7 @@ import {
   Clock,
   FileText,
   Layers,
+  Lock,
   Play,
   Search,
 } from 'lucide-react';
@@ -73,6 +74,7 @@ function buildTypeSubjectBadge(mock) {
 
 function MockTestCard({ m, requiredPassKey, targetTitle }) {
   const hasLive = Number(m.questionCount || 0) > 0;
+  const isFreeDemo = m?.is_free === true && m?.is_demo === true;
   return (
     <div
       className={`flex flex-col justify-between rounded-lg border bg-white p-5 shadow-xs transition ${
@@ -86,13 +88,16 @@ function MockTestCard({ m, requiredPassKey, targetTitle }) {
           <span className="inline-flex items-center rounded bg-[#EEF2F6] px-2 py-0.5 text-[11px] font-bold text-[#0E1324]">
             {buildTypeSubjectBadge(m)}
           </span>
-          <span
-            className={`text-[11px] font-semibold ${
-              hasLive ? 'text-emerald-700' : 'text-slate-400'
-            }`}
-          >
-            {m.is_free === false ? 'Batch Access' : 'Free Test'}
-          </span>
+          {isFreeDemo ? (
+            <span className="inline-flex items-center rounded bg-emerald-50 px-2 py-0.5 text-[11px] font-semibold text-emerald-700">
+              Free
+            </span>
+          ) : (
+            <span className="inline-flex items-center gap-1 rounded border border-[#E2E8F0] bg-[#F8FAFC] px-2 py-0.5 text-[11px] font-semibold text-[#0E1324]">
+              <Lock className="h-2.5 w-2.5 text-[#FF6B00]" />
+              Paid
+            </span>
+          )}
         </div>
 
         <h3 className="mt-2.5 line-clamp-2 min-h-[2.5rem] text-sm font-bold leading-snug text-[#0E1324]">
@@ -156,13 +161,11 @@ export default function ExplorerModeView({
   const [selectedYear, setSelectedYear] = useState(() =>
     normalizeYear(initialYear)
   );
-  const [selectedSubjectKey, setSelectedSubjectKey] = useState('all');
   const [expandedGroups, setExpandedGroups] = useState({
     full: false,
     sectional: false,
     topic: false,
   });
-  const [expandedSubjectSections, setExpandedSubjectSections] = useState({});
   const [openTheoryIds, setOpenTheoryIds] = useState({});
   const [searchQuery, setSearchQuery] = useState('');
   const normalizedQuery = searchQuery.trim().toLowerCase();
@@ -322,37 +325,6 @@ export default function ExplorerModeView({
       });
   }, [cleanMocks, subjects]);
 
-  const visibleSubjectGroups = useMemo(() => {
-    const byChip =
-      selectedSubjectKey === 'all'
-        ? subjectGroups
-        : subjectGroups.filter((g) => g.key === selectedSubjectKey);
-
-    if (!normalizedQuery) return byChip;
-
-    return byChip
-      .map((g) => {
-        const labelMatch =
-          g.label.toLowerCase().includes(normalizedQuery) ||
-          g.shortLabel.toLowerCase().includes(normalizedQuery);
-        const sectional = labelMatch
-          ? g.sectional
-          : g.sectional.filter(matchesSearch);
-        const topic = labelMatch ? g.topic : g.topic.filter(matchesSearch);
-        if (!labelMatch && sectional.length === 0 && topic.length === 0) {
-          return null;
-        }
-        return {
-          ...g,
-          sectional,
-          topic,
-          totalCount: sectional.length + topic.length,
-        };
-      })
-      .filter(Boolean);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [subjectGroups, selectedSubjectKey, normalizedQuery]);
-
   const yearCountMap = useMemo(() => {
     const counts = new Map();
     (pyqCards ?? []).forEach((c) => {
@@ -387,13 +359,6 @@ export default function ExplorerModeView({
 
   const toggleGroupExpand = (key) => {
     setExpandedGroups((prev) => ({ ...prev, [key]: !prev[key] }));
-  };
-
-  const toggleSubjectSectionExpand = (sectionKey) => {
-    setExpandedSubjectSections((prev) => ({
-      ...prev,
-      [sectionKey]: !prev[sectionKey],
-    }));
   };
 
   const toggleTheory = (id) => {
@@ -704,8 +669,9 @@ export default function ExplorerModeView({
                           </span>
                         )}
                       </div>
-                      <span className="text-[11px] font-semibold text-emerald-700">
-                        {card.isFree ? 'Free PYQ' : 'Unlocked'}
+                    <span className="inline-flex items-center gap-1 rounded border border-[#E2E8F0] bg-[#F8FAFC] px-2 py-0.5 text-[11px] font-semibold text-[#0E1324]">
+                        <Lock className="h-2.5 w-2.5 text-[#FF6B00]" />
+                        {card.isDemo ? 'Free' : 'Paid'}
                       </span>
                     </div>
 
@@ -769,218 +735,146 @@ export default function ExplorerModeView({
         </div>
       )}
 
-      {/* TAB 3: SUBJECTS — BOTH Sectional & Topic-Wise grouped by parent Subject */}
+      {/* TAB 3: ORIGINAL SUBJECT CARDS GRID (dedicated 50-mock list view per subject) */}
       {activeTab === 'subjects' && (
-        <div className="space-y-6">
-          {/* Subject Filter Chips */}
-          {subjectGroups.length > 0 && (
-            <div className="flex flex-wrap items-center gap-2">
-              <button
-                type="button"
-                onClick={() => setSelectedSubjectKey('all')}
-                className={`inline-flex h-8 items-center gap-1.5 rounded-md border px-3 text-xs font-bold transition ${
-                  selectedSubjectKey === 'all'
-                    ? 'border-[#0E1324] bg-[#0E1324] text-white'
-                    : 'border-[#E2E8F0] bg-white text-slate-600 hover:border-[#0E1324] hover:text-[#0E1324]'
-                }`}
-              >
-                <span>All Subjects</span>
-                <span
-                  className={`rounded px-1.5 py-0.5 text-[10px] ${
-                    selectedSubjectKey === 'all'
-                      ? 'bg-[#FF6B00] text-white'
-                      : 'bg-[#EEF2F6] text-[#0E1324]'
-                  }`}
-                >
-                  {subjectGroups.reduce((sum, g) => sum + g.totalCount, 0)}
-                </span>
-              </button>
+        <div>
+          <div className="mb-3 flex items-center justify-between gap-2">
+            <h2 className="text-lg font-extrabold text-[#0E1324]">
+              Subjects ({subjects.length})
+            </h2>
+            <span className="text-xs font-semibold text-slate-500">
+              Subject-Wise Practice Mocks
+            </span>
+          </div>
 
-              {subjectGroups.map((g) => {
-                const isSelected = selectedSubjectKey === g.key;
-                const hasLive = g.totalCount > 0;
-                return (
-                  <button
-                    key={g.key}
-                    type="button"
-                    onClick={() => setSelectedSubjectKey(g.key)}
-                    className={`inline-flex h-8 items-center gap-1.5 rounded-md border px-3 text-xs font-semibold transition ${
-                      isSelected
-                        ? hasLive
-                          ? 'border-[#FF6B00] bg-[#FF6B00] text-white'
-                          : 'border-[#0E1324] bg-[#0E1324] text-white'
-                        : 'border-[#E2E8F0] bg-white text-[#0E1324] hover:border-[#FF6B00]/60'
-                    }`}
-                  >
-                    <span>{g.label}</span>
-                    <span
-                      className={`rounded px-1.5 py-0.5 text-[10px] font-bold ${
-                        isSelected
-                          ? 'bg-white/20 text-white'
-                          : hasLive
-                            ? 'bg-[#FFF7ED] text-[#FF6B00]'
-                            : 'bg-[#EEF2F6] text-slate-500'
+          {(() => {
+            const mappedCountsBySlug = new Map();
+            subjectGroups.forEach((g) => {
+              if (g.slug) {
+                mappedCountsBySlug.set(g.slug, {
+                  sectional: g.sectional.length,
+                  topic: g.topic.length,
+                  total: g.totalCount,
+                });
+              }
+            });
+
+            const filteredSubjectCards = (subjects ?? []).filter((subj) => {
+              if (!normalizedQuery) return true;
+              const matchName =
+                String(subj.name || '')
+                  .toLowerCase()
+                  .includes(normalizedQuery) ||
+                String(subj.badge || '')
+                  .toLowerCase()
+                  .includes(normalizedQuery);
+              if (matchName) return true;
+              const grp = subjectGroups.find((g) => g.slug === subj.slug);
+              if (!grp) return false;
+              return [...grp.sectional, ...grp.topic].some(matchesSearch);
+            });
+
+            if (filteredSubjectCards.length === 0) {
+              return (
+                <div className="rounded-lg border border-dashed border-[#E2E8F0] bg-[#F8FAFC] p-10 text-center text-sm text-slate-500">
+                  {normalizedQuery ? (
+                    <>
+                      <p className="font-semibold text-[#0E1324]">
+                        No subjects match &ldquo;{searchQuery}&rdquo;.
+                      </p>
+                      <button
+                        type="button"
+                        onClick={() => setSearchQuery('')}
+                        className="mt-3 rounded-md bg-[#0E1324] px-4 py-2 text-xs font-bold text-white hover:bg-[#FF6B00]"
+                      >
+                        Clear Search
+                      </button>
+                    </>
+                  ) : (
+                    'Subjects for this selection are managed in Admin Studio.'
+                  )}
+                </div>
+              );
+            }
+
+            return (
+              <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                {filteredSubjectCards.map((subj) => {
+                  const counts = mappedCountsBySlug.get(subj.slug);
+                  const liveCount = Math.max(
+                    Number(subj.liveCount || 0),
+                    Number(counts?.total || 0)
+                  );
+                  const hasLive = liveCount > 0;
+                  const metaLabel = isUniversityOddTheory
+                    ? 'Theory Q&A + 5 Model Papers'
+                    : counts && counts.total > 0
+                      ? `${counts.sectional} Sectional • ${counts.topic} Topic-Wise`
+                      : subj.slotCountLabel || 'Subject-Wise Practice Mocks';
+
+                  return (
+                    <Link
+                      key={subj.id}
+                      href={`${subjectHrefBase}/${subj.slug}`}
+                      className={`group flex flex-col justify-between rounded-lg border bg-white p-5 shadow-xs transition hover:shadow-md ${
+                        hasLive
+                          ? 'border-[#FF6B00]/50 hover:border-[#FF6B00]'
+                          : 'border-[#E2E8F0] hover:border-[#0E1324]/40'
                       }`}
                     >
-                      {g.totalCount}
-                    </span>
-                  </button>
-                );
-              })}
-            </div>
-          )}
-
-          {/* Subject Sections with Sectional + Topic-Wise Tests */}
-          {visibleSubjectGroups.length > 0 ? (
-            <div className="space-y-8">
-              {visibleSubjectGroups.map((group) => {
-                const secKey = `${group.key}::sectional`;
-                const topKey = `${group.key}::topic`;
-                const isSecExpanded = Boolean(
-                  expandedSubjectSections[secKey] || normalizedQuery
-                );
-                const isTopExpanded = Boolean(
-                  expandedSubjectSections[topKey] || normalizedQuery
-                );
-                const secLimit = selectedSubjectKey === 'all' ? 6 : 12;
-                const topLimit = selectedSubjectKey === 'all' ? 6 : 12;
-                const visibleSec = isSecExpanded
-                  ? group.sectional
-                  : group.sectional.slice(0, secLimit);
-                const visibleTop = isTopExpanded
-                  ? group.topic
-                  : group.topic.slice(0, topLimit);
-
-                return (
-                  <section
-                    key={group.key}
-                    className="space-y-4 rounded-lg border border-[#E2E8F0] bg-[#F8FAFC]/60 p-4 sm:p-5"
-                  >
-                    <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#E2E8F0] pb-3">
                       <div>
-                        <h2 className="text-lg font-extrabold text-[#0E1324]">
-                          {group.label}
-                        </h2>
-                        <p className="text-xs text-slate-500">
-                          {group.sectional.length} Sectional • {group.topic.length}{' '}
-                          Topic-Wise
-                        </p>
-                      </div>
-
-                      {group.slug && (
-                        <Link
-                          href={`${subjectHrefBase}/${group.slug}`}
-                          className={`inline-flex items-center gap-1 rounded-md border px-3 py-1.5 text-xs font-bold transition ${
-                            group.totalCount > 0
-                              ? 'border-[#FF6B00]/40 bg-white text-[#FF6B00] hover:bg-[#FFF7ED]'
-                              : 'border-[#E2E8F0] bg-white text-[#0E1324] hover:border-[#0E1324]'
+                        <div className="flex items-center justify-between gap-2">
+                          <span className="rounded-lg bg-[#F3F8FF] px-2.5 py-1 text-[11px] font-bold text-[#0E1324]">
+                            {subj.badge || 'Subject'}
+                          </span>
+                          {hasLive ? (
+                            <span className="rounded-md bg-[#FFF7ED] px-2.5 py-0.5 text-[11px] font-bold text-[#FF6B00]">
+                              {liveCount} Ready
+                            </span>
+                          ) : (
+                            <span className="rounded-md bg-[#F8FAFC] px-2.5 py-0.5 text-[11px] font-semibold text-slate-500">
+                              0 Live
+                            </span>
+                          )}
+                        </div>
+                        <h3
+                          className={`mt-3 text-base font-extrabold text-[#0E1324] ${
+                            hasLive ? 'group-hover:text-[#FF6B00]' : ''
                           }`}
                         >
-                          <Layers className="h-3.5 w-3.5" />
-                          <span>
-                            {isUniversityOddTheory
-                              ? 'Study Q&A'
-                              : 'Full 50-Mock List →'}
-                          </span>
-                        </Link>
-                      )}
-                    </div>
-
-                    {/* Sectional Tests Sub-Group (natural #01, #02, #03... order) */}
-                    {group.sectional.length > 0 && (
-                      <div className="space-y-3">
-                        <div className="flex items-center justify-between gap-2">
-                          <h3 className="text-xs font-bold uppercase tracking-wider text-slate-600">
-                            Sectional Tests ({group.sectional.length})
-                          </h3>
-                          {group.sectional.length > secLimit &&
-                            !normalizedQuery && (
-                              <button
-                                type="button"
-                                onClick={() => toggleSubjectSectionExpand(secKey)}
-                                className="text-xs font-bold text-[#FF6B00] hover:underline"
-                              >
-                                {isSecExpanded
-                                  ? `Show Top ${secLimit}`
-                                  : `View All ${group.sectional.length} →`}
-                              </button>
-                            )}
-                        </div>
-                        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-                          {visibleSec.map((m) => (
-                            <MockTestCard
-                              key={m.id}
-                              m={m}
-                              requiredPassKey={requiredPassKey}
-                              targetTitle={targetTitle}
-                            />
-                          ))}
-                        </div>
-                      </div>
-                    )}
-
-                    {/* Topic-Wise Tests Sub-Group (alphabetical order) */}
-                    {group.topic.length > 0 && (
-                      <div className="space-y-3 pt-1">
-                        <div className="flex items-center justify-between gap-2">
-                          <h3 className="text-xs font-bold uppercase tracking-wider text-slate-600">
-                            Topic-Wise Tests ({group.topic.length})
-                          </h3>
-                          {group.topic.length > topLimit &&
-                            !normalizedQuery && (
-                              <button
-                                type="button"
-                                onClick={() => toggleSubjectSectionExpand(topKey)}
-                                className="text-xs font-bold text-[#FF6B00] hover:underline"
-                              >
-                                {isTopExpanded
-                                  ? `Show Top ${topLimit}`
-                                  : `View All ${group.topic.length} →`}
-                              </button>
-                            )}
-                        </div>
-                        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-                          {visibleTop.map((m) => (
-                            <MockTestCard
-                              key={m.id}
-                              m={m}
-                              requiredPassKey={requiredPassKey}
-                              targetTitle={targetTitle}
-                            />
-                          ))}
-                        </div>
-                      </div>
-                    )}
-
-                    {group.sectional.length === 0 &&
-                      group.topic.length === 0 && (
-                        <p className="py-2 text-xs text-slate-500">
-                          No live sectional or topic tests published under{' '}
-                          {group.label} yet.
+                          {subj.name}
+                        </h3>
+                        <p className="mt-1 text-xs text-slate-500">
+                          {metaLabel}
                         </p>
-                      )}
-                  </section>
-                );
-              })}
-            </div>
-          ) : (
-            <div className="rounded-lg border border-dashed border-[#E2E8F0] bg-[#F8FAFC] p-10 text-center">
-              <Search className="mx-auto h-7 w-7 text-slate-400" />
-              <p className="mt-2 text-sm font-bold text-[#0E1324]">
-                No subjects or tests match &ldquo;{searchQuery}&rdquo;.
-              </p>
-              <button
-                type="button"
-                onClick={() => {
-                  setSearchQuery('');
-                  setSelectedSubjectKey('all');
-                }}
-                className="mt-4 rounded-md bg-[#0E1324] px-4 py-2 text-xs font-bold text-white hover:bg-[#FF6B00]"
-              >
-                Reset Filters
-              </button>
-            </div>
-          )}
+                      </div>
+
+                      <div
+                        className={`mt-4 flex items-center justify-between border-t border-slate-100 pt-3 text-xs font-bold ${
+                          hasLive ? 'text-[#FF6B00]' : 'text-[#0E1324]'
+                        }`}
+                      >
+                        <span className="inline-flex items-center gap-1.5 text-slate-600">
+                          <Layers
+                            className={`h-3.5 w-3.5 ${
+                              hasLive ? 'text-[#FF6B00]' : 'text-slate-400'
+                            }`}
+                          />
+                          {isUniversityOddTheory
+                            ? 'Study Q&A'
+                            : '#001 – #050 Mocks'}
+                        </span>
+                        <span className="inline-flex items-center gap-1">
+                          Open Mocks{' '}
+                          <ArrowRight className="h-3.5 w-3.5 transition group-hover:translate-x-0.5" />
+                        </span>
+                      </div>
+                    </Link>
+                  );
+                })}
+              </div>
+            );
+          })()}
         </div>
       )}
     </div>

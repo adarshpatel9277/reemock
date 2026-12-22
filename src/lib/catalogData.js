@@ -196,6 +196,11 @@ export function buildCompetitiveSlotsIndex(mocks, examSubjects, questionCountMap
 
     if (m.test_type === 'sectional' || m.test_type === 'topic' || m.exam_subject_id) {
       const subjects = subjectsByExam.get(m.exam_id) || [];
+      const canonicalSubjId = m.canonicalSubject?.matchedExamSubjectId;
+      if (canonicalSubjId && subjects.some((s) => s.id === canonicalSubjId)) {
+        pushToQueue(m.exam_id, canonicalSubjId, m);
+        return;
+      }
       const matched = pickBestSubjectForMock(m, subjects);
       if (matched) {
         pushToQueue(m.exam_id, matched.id, m);
@@ -223,17 +228,16 @@ export function buildCompetitiveSlotsIndex(mocks, examSubjects, questionCountMap
   const compareMocks = (a, b) => {
     const rankDiff = getCompetitiveMockSortRank(a) - getCompetitiveMockSortRank(b);
     if (rankDiff !== 0) return rankDiff;
-    if (rankDiff === 0 && getCompetitiveMockSortRank(a) === 2) {
-      const hashDiff = extractHashNum(a) - extractHashNum(b);
-      if (hashDiff !== 0) return hashDiff;
-    }
+    const numA = extractHashNum(a);
+    const numB = extractHashNum(b);
+    if (numA !== numB) return numA - numB;
     const slotA = Number(a.slot_number) || 9999;
     const slotB = Number(b.slot_number) || 9999;
     if (slotA !== slotB) return slotA - slotB;
-    const timeA = a.created_at ? Date.parse(a.created_at) : 0;
-    const timeB = b.created_at ? Date.parse(b.created_at) : 0;
-    if (timeA !== timeB) return timeA - timeB;
-    return String(a.title || '').localeCompare(String(b.title || ''));
+    return String(a.title || '').localeCompare(String(b.title || ''), undefined, {
+      numeric: true,
+      sensitivity: 'base',
+    });
   };
 
   subjectQueues.forEach(({ examId, bucketKey, list }) => {

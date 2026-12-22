@@ -89,7 +89,7 @@ export default async function ExamSubjectMocksPage({ params }) {
             {subjectRow.name} — 50 Practice Mocks
           </h1>
           <p className="mt-1.5 text-sm text-slate-600">
-            All mocks are unlocked for practice. Click Start Mock on any live test to launch the fullscreen bilingual CBT exam room, or practice from the question bank.
+            Click Start Mock on any live test to launch the fullscreen bilingual CBT exam room. Empty upcoming slots stay disabled until questions are published.
           </p>
         </div>
 
