@@ -1,14 +1,16 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import {
   AlertTriangle,
   ArrowRight,
   BookOpen,
   ChevronDown,
+  Search,
   X,
 } from 'lucide-react';
+import ExplorerSearchBar from '@/components/ExplorerSearchBar';
 
 const DIFFICULTY_STYLES = {
   Easy: 'bg-emerald-50 text-emerald-700 border-emerald-200',
@@ -23,15 +25,16 @@ export default function SyllabusDrawer({
   subExam,
 }) {
   const [openSubjects, setOpenSubjects] = useState({});
+  const [topicQuery, setTopicQuery] = useState('');
 
   useEffect(() => {
     if (!isOpen || !subExam) return;
-    // Open the first subject by default so the drawer feels immediately useful.
     const initial = {};
     if (subExam.subjects?.length) {
       initial[0] = true;
     }
     setOpenSubjects(initial);
+    setTopicQuery('');
   }, [isOpen, subExam]);
 
   useEffect(() => {
@@ -51,6 +54,44 @@ export default function SyllabusDrawer({
     };
   }, [isOpen, onClose]);
 
+  const normalizedQuery = topicQuery.trim().toLowerCase();
+
+  const filteredSubjects = useMemo(() => {
+    const subjects = subExam?.subjects || [];
+    if (!normalizedQuery) {
+      return subjects.map((subject, idx) => ({
+        ...subject,
+        originalIndex: idx,
+        matchedTopics: subject.topics || [],
+      }));
+    }
+
+    return subjects
+      .map((subject, idx) => {
+        const subjectNameMatches = String(subject.name || '')
+          .toLowerCase()
+          .includes(normalizedQuery);
+        const matchedTopics = subjectNameMatches
+          ? subject.topics || []
+          : (subject.topics || []).filter((topic) =>
+              String(topic || '')
+                .toLowerCase()
+                .includes(normalizedQuery)
+            );
+
+        if (!subjectNameMatches && matchedTopics.length === 0) {
+          return null;
+        }
+
+        return {
+          ...subject,
+          originalIndex: idx,
+          matchedTopics,
+        };
+      })
+      .filter(Boolean);
+  }, [subExam, normalizedQuery]);
+
   if (!isOpen || !subExam || !category) return null;
 
   const toggleSubject = (idx) => {
@@ -69,6 +110,10 @@ export default function SyllabusDrawer({
     { label: 'Min. Qualifying', value: subExam.qualifyingCutoff },
     { label: 'Stages', value: subExam.stages },
   ];
+
+  const allExpanded =
+    filteredSubjects.length > 0 &&
+    filteredSubjects.every((s) => Boolean(openSubjects[s.originalIndex]));
 
   return (
     <div
@@ -113,7 +158,7 @@ export default function SyllabusDrawer({
               {subExam.name}
             </h2>
             <p className="mt-0.5 text-xs text-slate-500">
-              2026 Pattern & Subject-Wise Syllabus · Bilingual (EN + HI)
+              2026 Pattern & Subject-Wise Syllabus · bilingual (EN + HI)
             </p>
           </div>
 
@@ -140,7 +185,7 @@ export default function SyllabusDrawer({
             </div>
           )}
 
-          {/* Compact Key-Value Pattern List (zero cards) */}
+          {/* Exam Pattern Summary Block */}
           <div className="mb-6">
             <h3 className="mb-2 text-[11px] font-bold uppercase tracking-wider text-slate-500">
               Exam Pattern & Marking Scheme
@@ -162,82 +207,112 @@ export default function SyllabusDrawer({
             </dl>
           </div>
 
-          {/* Subject-Wise Topic Accordion List */}
+          {/* Subject & Topic Search Bar */}
+          <div className="mb-4">
+            <ExplorerSearchBar
+              value={topicQuery}
+              onChange={setTopicQuery}
+              onClear={() => setTopicQuery('')}
+              placeholder="Search subjects or topics..."
+              ariaLabel={`Search subjects and topics in ${subExam.name}`}
+            />
+          </div>
+
+          {/* Subject-Wise Topic Blocks */}
           <div>
             <div className="mb-2 flex items-center justify-between gap-2">
               <h3 className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-slate-500">
                 <BookOpen className="h-3.5 w-3.5 text-[#FF6B00]" />
-                Subject-Wise Syllabus ({subExam.subjects?.length || 0})
+                Subject-Wise Syllabus ({filteredSubjects.length}
+                {normalizedQuery ? ` / ${subExam.subjects?.length || 0}` : ''})
               </h3>
-              <button
-                type="button"
-                onClick={() => {
-                  const allOpen = (subExam.subjects || []).every(
-                    (_, i) => openSubjects[i]
+              {filteredSubjects.length > 0 && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    if (allExpanded) {
+                      setOpenSubjects({});
+                    } else {
+                      const next = {};
+                      filteredSubjects.forEach((s) => {
+                        next[s.originalIndex] = true;
+                      });
+                      setOpenSubjects(next);
+                    }
+                  }}
+                  className="text-xs font-semibold text-[#FF6B00] transition hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FF6B00]"
+                >
+                  {allExpanded ? 'Collapse all' : 'Expand all'}
+                </button>
+              )}
+            </div>
+
+            {filteredSubjects.length > 0 ? (
+              <div className="space-y-2.5">
+                {filteredSubjects.map((subject) => {
+                  const isExpanded = Boolean(
+                    normalizedQuery || openSubjects[subject.originalIndex]
                   );
-                  if (allOpen) {
-                    setOpenSubjects({});
-                  } else {
-                    const next = {};
-                    (subExam.subjects || []).forEach((_, i) => {
-                      next[i] = true;
-                    });
-                    setOpenSubjects(next);
-                  }
-                }}
-                className="text-xs font-semibold text-[#FF6B00] transition hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#FF6B00]"
-              >
-                {(subExam.subjects || []).every((_, i) => openSubjects[i])
-                  ? 'Collapse all'
-                  : 'Expand all'}
-              </button>
-            </div>
+                  const topicCount = subject.matchedTopics?.length || 0;
 
-            <div className="divide-y divide-[#E2E8F0] overflow-hidden rounded-lg border border-[#E2E8F0] bg-white">
-              {(subExam.subjects || []).map((subject, idx) => {
-                const isExpanded = Boolean(openSubjects[idx]);
-                const topicCount = subject.topics?.length || 0;
-
-                return (
-                  <div key={`${subject.name}-${idx}`}>
-                    <button
-                      type="button"
-                      onClick={() => toggleSubject(idx)}
-                      aria-expanded={isExpanded}
-                      className="flex w-full items-center justify-between gap-3 px-4 py-3 text-left transition hover:bg-[#F8FAFC] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#FF6B00]"
+                  return (
+                    <div
+                      key={`${subject.name}-${subject.originalIndex}`}
+                      className="overflow-hidden rounded-lg border border-[#E2E8F0] bg-white"
                     >
-                      <span className="text-sm font-semibold text-[#0E1324]">
-                        {subject.name}
-                      </span>
-                      <span className="flex shrink-0 items-center gap-2">
-                        <span className="rounded bg-[#EEF2F6] px-2 py-0.5 text-[11px] font-semibold text-[#0E1324]">
-                          {topicCount} {topicCount === 1 ? 'group' : 'groups'}
+                      <button
+                        type="button"
+                        onClick={() => toggleSubject(subject.originalIndex)}
+                        aria-expanded={isExpanded}
+                        className="flex w-full items-center justify-between gap-3 px-4 py-3 text-left transition hover:bg-[#F8FAFC] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#FF6B00]"
+                      >
+                        <span className="text-sm font-semibold text-[#0E1324]">
+                          {subject.name}
                         </span>
-                        <ChevronDown
-                          className={`h-4 w-4 text-slate-400 transition-transform duration-200 ${
-                            isExpanded ? 'rotate-180 text-[#FF6B00]' : ''
-                          }`}
-                        />
-                      </span>
-                    </button>
+                        <span className="flex shrink-0 items-center gap-2">
+                          <span className="rounded bg-[#EEF2F6] px-2 py-0.5 text-[11px] font-semibold text-[#0E1324]">
+                            {topicCount} {topicCount === 1 ? 'group' : 'groups'}
+                          </span>
+                          <ChevronDown
+                            className={`h-4 w-4 text-slate-400 transition-transform duration-200 ${
+                              isExpanded ? 'rotate-180 text-[#FF6B00]' : ''
+                            }`}
+                          />
+                        </span>
+                      </button>
 
-                    {isExpanded && (
-                      <ul className="space-y-1.5 border-t border-[#E2E8F0] bg-[#F8FAFC]/60 px-4 py-3 text-[13px] leading-relaxed text-slate-700">
-                        {(subject.topics || []).map((topic, tIdx) => (
-                          <li key={tIdx} className="flex items-start gap-2">
-                            <span
-                              className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#FF6B00]"
-                              aria-hidden="true"
-                            />
-                            <span>{topic}</span>
-                          </li>
-                        ))}
-                      </ul>
-                    )}
-                  </div>
-                );
-              })}
-            </div>
+                      {isExpanded && (
+                        <ul className="space-y-1.5 border-t border-[#E2E8F0] bg-[#F8FAFC]/60 px-4 py-3 text-[13px] leading-relaxed text-slate-700">
+                          {(subject.matchedTopics || []).map((topic, tIdx) => (
+                            <li key={tIdx} className="flex items-start gap-2">
+                              <span
+                                className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#FF6B00]"
+                                aria-hidden="true"
+                              />
+                              <span>{topic}</span>
+                            </li>
+                          ))}
+                        </ul>
+                      )}
+                    </div>
+                  );
+                })}
+              </div>
+            ) : (
+              <div className="rounded-lg border border-dashed border-[#E2E8F0] bg-[#F8FAFC] px-4 py-8 text-center">
+                <Search className="mx-auto h-6 w-6 text-slate-400" />
+                <p className="mt-2 text-xs font-semibold text-[#0E1324]">
+                  No subjects or topics match &ldquo;{topicQuery}&rdquo;
+                </p>
+                <button
+                  type="button"
+                  onClick={() => setTopicQuery('')}
+                  className="mt-3 inline-flex h-8 items-center rounded-md bg-[#0E1324] px-3 text-xs font-semibold text-white transition hover:bg-[#FF6B00]"
+                >
+                  Clear Search
+                </button>
+              </div>
+            )}
           </div>
 
           <p className="mt-4 text-[11px] text-slate-400">

@@ -1,9 +1,10 @@
 import Link from 'next/link';
 import { notFound, redirect } from 'next/navigation';
-import { ArrowRight, BookOpen, Layers } from 'lucide-react';
+import { BookOpen } from 'lucide-react';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import ExplorerBreadcrumb from '@/components/ExplorerBreadcrumb';
+import CategoryExamsGridClient from '@/components/CategoryExamsGridClient';
 import {
   canonicalSlug,
   getCachedCompetitiveExplorerData,
@@ -52,12 +53,26 @@ export default async function ExamCategoryPage({ params }) {
   }
 
   const catSlug = canonicalSlug(catRow.slug, catRow.name);
-  const categoryExams = exams.filter((e) => e.category_id === catRow.id);
+  const categoryExams = exams
+    .filter((e) => e.category_id === catRow.id)
+    .map((exam) => {
+      const examSubjs = subjects.filter((s) => s.exam_id === exam.id);
+      const examMocks = mocks.filter((m) => m.exam_id === exam.id);
+      return {
+        id: exam.id,
+        name: exam.name,
+        description: exam.description || '',
+        slugPath: canonicalSlug(exam.slug, exam.name),
+        subjectCount: examSubjs.length,
+        subjectNames: examSubjs.map((s) => s.name),
+        mockCount: examMocks.length,
+      };
+    });
 
   return (
     <div className="min-h-screen bg-[#FFFFFF] text-[#0E1324]">
       <Navbar />
-      <main className="mx-auto max-w-7xl px-4 py-8 sm:px-6">
+      <main className="mx-auto max-w-7xl overflow-x-clip px-4 py-8 sm:px-6">
         <ExplorerBreadcrumb
           items={[
             { label: 'Exams', href: '/exams' },
@@ -78,48 +93,11 @@ export default async function ExamCategoryPage({ params }) {
         </div>
 
         {categoryExams.length > 0 ? (
-          <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {categoryExams.map((exam) => {
-              const examSubjs = subjects.filter((s) => s.exam_id === exam.id);
-              const examMocks = mocks.filter((m) => m.exam_id === exam.id);
-              return (
-                <Link
-                  key={exam.id}
-                  href={`/exams/${catSlug}/${canonicalSlug(exam.slug, exam.name)}`}
-                  className="group flex flex-col justify-between rounded-lg border border-[#E2E8F0] bg-white p-5 shadow-xs transition hover:border-[#FF6B00] hover:shadow-md"
-                >
-                  <div>
-                    <div className="flex items-center justify-between gap-2">
-                      <span className="rounded-lg bg-[#F3F8FF] px-2.5 py-1 text-xs font-bold text-[#0E1324]">
-                        {catRow.name}
-                      </span>
-                      <span className="text-xs font-semibold text-slate-500">
-                        {examMocks.length} Mocks
-                      </span>
-                    </div>
-                    <h2 className="mt-3 text-lg font-extrabold text-[#0E1324] group-hover:text-[#FF6B00]">
-                      {exam.name}
-                    </h2>
-                    {exam.description && (
-                      <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-slate-600">
-                        {exam.description}
-                      </p>
-                    )}
-                  </div>
-
-                  <div className="mt-4 flex items-center justify-between border-t border-slate-100 pt-3 text-xs font-semibold text-slate-600">
-                    <span className="inline-flex items-center gap-1.5">
-                      <Layers className="h-3.5 w-3.5 text-[#FF6B00]" />
-                      {examSubjs.length > 0 ? `${examSubjs.length} Subjects` : 'All Subjects'}
-                    </span>
-                    <span className="inline-flex items-center gap-1 text-[#FF6B00]">
-                      Explore <ArrowRight className="h-3.5 w-3.5 transition group-hover:translate-x-0.5" />
-                    </span>
-                  </div>
-                </Link>
-              );
-            })}
-          </div>
+          <CategoryExamsGridClient
+            categoryName={catRow.name}
+            categorySlug={catSlug}
+            exams={categoryExams}
+          />
         ) : (
           <div className="mt-6 rounded-lg border border-dashed border-[#E2E8F0] bg-[#F8FAFC] p-10 text-center">
             <BookOpen className="mx-auto h-8 w-8 text-slate-400" />
