@@ -264,8 +264,7 @@ export default async function ExamDetailExplorerPage({ params, searchParams }) {
     .map((m) => ({
       ...m,
       questionCount: Number(m.questionCount ?? questionCountMap.get(m.id) ?? 0),
-    }))
-    .sort((a, b) => Number(b.questionCount || 0) - Number(a.questionCount || 0));
+    }));
 
   const examPyqMocks = pyqMocks.filter(
     (m) => m.exam_id === examRow.id && Number(m.questionCount || 0) > 0
