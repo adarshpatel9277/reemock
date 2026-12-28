@@ -3,6 +3,7 @@
 import { useEffect, useRef } from 'react';
 import { useRouter } from 'next/navigation';
 import { createClient } from '@/lib/supabase/client';
+import { useAuth } from '@/context/AuthContext';
 import { isStaffRole } from '@/lib/rbac';
 
 const STORAGE_KEY = 'nullmock_device_token';
@@ -12,7 +13,10 @@ function isStaff(role) {
   return isStaffRole(role);
 }
 
-export default function SingleDeviceGuard({ userId, role }) {
+export default function SingleDeviceGuard({ userId: userIdProp, role: roleProp }) {
+  const { user, role: authRole } = useAuth();
+  const userId = userIdProp || user?.id || null;
+  const role = roleProp ?? authRole ?? null;
   const router = useRouter();
   const routerRef = useRef(router);
   const checkingRef = useRef(false);

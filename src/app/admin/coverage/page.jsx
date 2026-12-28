@@ -2,7 +2,6 @@ import { redirect } from 'next/navigation';
 import { createClient, getCachedUserProfile } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import { isStaffRole } from '@/lib/rbac';
-import { buildQuestionExamLookup, fetchAllPaginated } from '@/lib/questionSharing';
 import { withTimeout } from '@/lib/async';
 import AdminCoverageClient from '@/components/AdminCoverageClient';
 
@@ -23,30 +22,26 @@ export default async function AdminCoveragePage() {
   const supabase = await createClient();
   const db = hasServiceRoleKey() ? createAdminClient() : supabase;
 
-  const [examsSettled, questionsSettled, lookupSettled] =
-    await Promise.allSettled([
-      withTimeout(
-        db
-          .from('exams')
-          .select('id, name, slug, syllabus_json, is_active')
-          .order('name', { ascending: true }),
-        8000,
-        { data: null, error: { message: 'timeout' } }
-      ),
-      withTimeout(
-        fetchAllPaginated((from, to) =>
-          db
-            .from('questions')
-            .select('id, test_id, section_name, subject, chapter_name, topic, status')
-            .range(from, to)
-        ),
-        10000,
-        { data: null, error: { message: 'timeout' } }
-      ),
-      withTimeout(buildQuestionExamLookup(db), 8000, {
-        examIdsByQuestion: new Map(),
-      }),
-    ]);
+  const [examsSettled, questionsSettled] = await Promise.allSettled([
+    withTimeout(
+      db
+        .from('exams')
+        .select('id, name, slug, syllabus_json, is_active')
+        .order('name', { ascending: true }),
+      8000,
+      { data: null, error: { message: 'timeout' } }
+    ),
+    withTimeout(
+      db
+        .from('questions')
+        .select(
+          'id, test_id, section_name, subject, chapter_name, topic, status, mock_tests(exam_id)'
+        )
+        .limit(2000),
+      10000,
+      { data: null, error: { message: 'timeout' } }
+    ),
+  ]);
 
   let exams =
     examsSettled.status === 'fulfilled' && !examsSettled.value?.error
@@ -67,16 +62,43 @@ export default async function AdminCoveragePage() {
       : [];
 
   if (questionsSettled.status === 'fulfilled' && questionsSettled.value?.error) {
-    const basicQs = await fetchAllPaginated((from, to) =>
-      db.from('questions').select('id, test_id, section_name, chapter_name').range(from, to)
-    );
+    const basicQs = await db
+      .from('questions')
+      .select('id, test_id, section_name, chapter_name, mock_tests(exam_id)')
+      .limit(2000);
     questions = basicQs.data ?? [];
   }
 
-  const lookup =
-    lookupSettled.status === 'fulfilled'
-      ? lookupSettled.value
-      : { examIdsByQuestion: new Map() };
+  const examIdsByQuestion = new Map();
+  const questionIds = questions.map((q) => q.id).filter(Boolean);
+  for (let i = 0; i < questionIds.length; i += 200) {
+    const chunk = questionIds.slice(i, i + 200);
+    const { data: mapRows } = await withTimeout(
+      db
+        .from('question_exam_map')
+        .select('question_id, exam_id')
+        .in('question_id', chunk),
+      6000,
+      { data: [] }
+    );
+    (mapRows ?? []).forEach((m) => {
+      if (!m?.question_id || !m?.exam_id) return;
+      if (!examIdsByQuestion.has(m.question_id)) {
+        examIdsByQuestion.set(m.question_id, new Set());
+      }
+      examIdsByQuestion.get(m.question_id).add(m.exam_id);
+    });
+  }
+  questions.forEach((q) => {
+    const legacyExamId = q.mock_tests?.exam_id;
+    if (legacyExamId) {
+      if (!examIdsByQuestion.has(q.id)) {
+        examIdsByQuestion.set(q.id, new Set());
+      }
+      examIdsByQuestion.get(q.id).add(legacyExamId);
+    }
+  });
+  const lookup = { examIdsByQuestion };
 
   const examById = new Map(exams.map((e) => [e.id, e]));
   const coverageMap = new Map();

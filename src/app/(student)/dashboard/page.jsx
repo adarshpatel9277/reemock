@@ -26,10 +26,13 @@ import {
   extractLatestMistakes,
 } from '@/lib/analytics';
 import {
+  getCachedMockTestsByFilter,
   getExamCategories,
   getExams,
   getSiteSettings,
   getUniversityCourses,
+  getUniversitySemesters,
+  getUniversitySubjects,
 } from '@/lib/cachedData';
 import { getMemoryRescueSummary } from '@/lib/memoryRescue';
 import { getUserAccessState } from '@/lib/server-access';
@@ -74,23 +77,13 @@ export default async function DashboardPage({ searchParams }) {
   const goalScope = getGoalScope(profile);
 
   const rescueDb = hasServiceRoleKey() ? createAdminClient() : supabase;
-  const mockTestSelect =
-    'id, title, test_type, subject_name, duration_minutes, positive_marks, negative_marks, is_free, batch_id, exams(name, slug, exam_categories(slug)), university_subjects(university_semesters(semester_number, university_courses(slug, short_code, name)))';
 
   async function fetchGoalScopedPublishedTests() {
     if (!goalScope.hasExplicitGoal) {
-      const res = await withTimeout(
-        supabase
-          .from('mock_tests')
-          .select(mockTestSelect)
-          .eq('is_published', true)
-          .order('test_type', { ascending: true })
-          .order('created_at', { ascending: false })
-          .limit(120),
-        8000,
-        { data: [], error: null }
-      );
-      return !res?.error && Array.isArray(res?.data) ? res.data : [];
+      return getCachedMockTestsByFilter({
+        includeExamMeta: true,
+        limit: 120,
+      });
     }
 
     const queries = [];
@@ -116,19 +109,11 @@ export default async function DashboardPage({ searchParams }) {
             .filter(Boolean);
           if (examIds.length === 0) return [];
 
-          const res = await withTimeout(
-            supabase
-              .from('mock_tests')
-              .select(mockTestSelect)
-              .eq('is_published', true)
-              .in('exam_id', examIds)
-              .order('test_type', { ascending: true })
-              .order('created_at', { ascending: false })
-              .limit(150),
-            8000,
-            { data: [], error: null }
-          );
-          return !res?.error && Array.isArray(res?.data) ? res.data : [];
+          return getCachedMockTestsByFilter({
+            examIds,
+            includeExamMeta: true,
+            limit: 150,
+          });
         })()
       );
     }
@@ -136,46 +121,49 @@ export default async function DashboardPage({ searchParams }) {
     if (goalScope.targetCourseKey) {
       queries.push(
         (async () => {
-          const courses = await getUniversityCourses();
+          const [courses, semesters, subjects] = await Promise.all([
+            getUniversityCourses(),
+            getUniversitySemesters(),
+            getUniversitySubjects(),
+          ]);
           const courseRow =
             courses.find((c) => c.slug === goalScope.targetCourseKey) || null;
           if (!courseRow?.id) return [];
 
-          const { data: semRows } = await withTimeout(
-            supabase
-              .from('university_semesters')
-              .select('id')
-              .eq('course_id', courseRow.id),
-            5000,
-            { data: [] }
+          const semNumById = new Map(
+            semesters
+              .filter((s) => s.course_id === courseRow.id)
+              .map((s) => [s.id, s.semester_number])
           );
-          const semIds = (semRows ?? []).map((s) => s.id).filter(Boolean);
-          if (semIds.length === 0) return [];
+          if (semNumById.size === 0) return [];
 
-          const { data: subjRows } = await withTimeout(
-            supabase
-              .from('university_subjects')
-              .select('id')
-              .in('semester_id', semIds),
-            5000,
-            { data: [] }
-          );
-          const subjIds = (subjRows ?? []).map((s) => s.id).filter(Boolean);
+          const semNumBySubjId = new Map();
+          const subjIds = [];
+          for (const s of subjects) {
+            if (!s?.id || !semNumById.has(s.semester_id)) continue;
+            subjIds.push(s.id);
+            semNumBySubjId.set(s.id, semNumById.get(s.semester_id));
+          }
           if (subjIds.length === 0) return [];
 
-          const res = await withTimeout(
-            supabase
-              .from('mock_tests')
-              .select(mockTestSelect)
-              .eq('is_published', true)
-              .in('university_subject_id', subjIds)
-              .order('test_type', { ascending: true })
-              .order('created_at', { ascending: false })
-              .limit(300),
-            8000,
-            { data: [], error: null }
-          );
-          return !res?.error && Array.isArray(res?.data) ? res.data : [];
+          const rows = await getCachedMockTestsByFilter({
+            universitySubjectIds: subjIds,
+            limit: 200,
+          });
+          return rows.map((row) => ({
+            ...row,
+            university_subjects: {
+              university_semesters: {
+                semester_number:
+                  semNumBySubjId.get(row.university_subject_id) ?? null,
+                university_courses: {
+                  slug: courseRow.slug,
+                  short_code: courseRow.short_code,
+                  name: courseRow.name,
+                },
+              },
+            },
+          }));
         })()
       );
     }
@@ -191,18 +179,17 @@ export default async function DashboardPage({ searchParams }) {
   }
 
   const [
-    enrollmentsSettled,
-    testsSettled,
+    activeEnrollments,
+    tests,
     attemptsSettled,
     inProgressSettled,
-    dailyQuizSettled,
+    dailyQuizRows,
     paymentsSettled,
     rescueSettled,
     pendingUpiSettled,
-    accessStateSettled,
-  ] = await Promise.allSettled([
+  ] = await Promise.all([
     getActiveEnrollments(supabase, user.id),
-    fetchGoalScopedPublishedTests().then((data) => ({ data, error: null })),
+    fetchGoalScopedPublishedTests().catch(() => []),
     withTimeout(
       supabase
         .from('test_attempts')
@@ -228,18 +215,11 @@ export default async function DashboardPage({ searchParams }) {
       5000,
       { data: null, error: null }
     ),
-    withTimeout(
-      supabase
-        .from('mock_tests')
-        .select('id, title, duration_minutes, exams(name, exam_categories(slug))')
-        .eq('is_published', true)
-        .eq('is_daily_quiz', true)
-        .order('created_at', { ascending: false })
-        .limit(1)
-        .maybeSingle(),
-      6000,
-      { data: null, error: null }
-    ),
+    getCachedMockTestsByFilter({
+      isDailyQuiz: true,
+      includeExamMeta: true,
+      limit: 1,
+    }),
     withTimeout(
       supabase
         .from('payments')
@@ -253,7 +233,7 @@ export default async function DashboardPage({ searchParams }) {
       6000,
       { data: [], error: null }
     ),
-    getMemoryRescueSummary(rescueDb, user.id, { autoBackfill: true }),
+    getMemoryRescueSummary(rescueDb, user.id, { autoBackfill: false }),
     withTimeout(
       rescueDb
         .from('upi_payment_requests')
@@ -266,40 +246,27 @@ export default async function DashboardPage({ searchParams }) {
       5000,
       { data: null, error: null }
     ),
-    getUserAccessState(supabase, user),
   ]);
 
-  const activeEnrollments =
-    enrollmentsSettled.status === 'fulfilled' &&
-    Array.isArray(enrollmentsSettled.value)
-      ? enrollmentsSettled.value
-      : [];
-  const testsRes =
-    testsSettled.status === 'fulfilled'
-      ? testsSettled.value
-      : { data: [], error: null };
-  const attemptsRes =
-    attemptsSettled.status === 'fulfilled'
-      ? attemptsSettled.value
-      : { data: [], error: null };
-  const dailyQuizRes =
-    dailyQuizSettled.status === 'fulfilled'
-      ? dailyQuizSettled.value
-      : { data: null, error: null };
-  const paymentsRes =
-    paymentsSettled.status === 'fulfilled'
-      ? paymentsSettled.value
-      : { data: [], error: null };
-  const rescueSummary =
-    rescueSettled.status === 'fulfilled'
-      ? rescueSettled.value
-      : { dueCount: 0, masteredCount: 0, totalCount: 0, reviewTimestamps: [] };
-  const pendingUpiRequest =
-    pendingUpiSettled.status === 'fulfilled' && !pendingUpiSettled.value?.error
-      ? pendingUpiSettled.value?.data ?? null
-      : null;
-  const initialAccessState =
-    accessStateSettled.status === 'fulfilled' ? accessStateSettled.value : null;
+  // Reuse already-fetched profile, role, and activeEnrollments so zero duplicate queries fire.
+  const initialAccessState = await getUserAccessState(supabase, user, {
+    existingProfile: profile,
+    existingRole: role,
+    existingEnrollments: activeEnrollments,
+  }).catch(() => null);
+
+  const attemptsRes = attemptsSettled ?? { data: [], error: null };
+  const todaysQuiz = Array.isArray(dailyQuizRows) ? dailyQuizRows[0] ?? null : null;
+  const paymentsRes = paymentsSettled ?? { data: [], error: null };
+  const rescueSummary = rescueSettled ?? {
+    dueCount: 0,
+    masteredCount: 0,
+    totalCount: 0,
+    reviewTimestamps: [],
+  };
+  const pendingUpiRequest = !pendingUpiSettled?.error
+    ? pendingUpiSettled?.data ?? null
+    : null;
   const sprintCount = Math.min(5, rescueSummary.dueCount);
   const sprintMins = Math.max(1, Math.round(sprintCount * 0.6));
 
@@ -309,36 +276,6 @@ export default async function DashboardPage({ searchParams }) {
     user.user_metadata?.name ||
     user.email?.split('@')[0] ||
     'Aspirant';
-
-  const fallbackAdmin = hasServiceRoleKey() ? createAdminClient() : null;
-  let tests = testsRes.data ?? [];
-  let todaysQuiz = dailyQuizRes.data ?? null;
-
-  if (fallbackAdmin && (testsRes.error || dailyQuizRes.error)) {
-    const [tRetry, qRetry] = await Promise.all([
-      testsRes.error
-        ? fallbackAdmin
-            .from('mock_tests')
-            .select(
-              'id, title, test_type, duration_minutes, positive_marks, negative_marks, is_free, batch_id, exams(name, slug, exam_categories(slug))'
-            )
-            .eq('is_published', true)
-            .order('created_at', { ascending: false })
-        : Promise.resolve(testsRes),
-      dailyQuizRes.error
-        ? fallbackAdmin
-            .from('mock_tests')
-            .select('id, title, duration_minutes, exams(name)')
-            .eq('is_published', true)
-            .eq('is_daily_quiz', true)
-            .order('created_at', { ascending: false })
-            .limit(1)
-            .maybeSingle()
-        : Promise.resolve(dailyQuizRes),
-    ]);
-    tests = tRetry.data ?? [];
-    todaysQuiz = qRetry.data ?? null;
-  }
 
   const allSubmittedAttempts = attemptsRes.data ?? [];
   const attempts = allSubmittedAttempts.slice(0, 10);
@@ -355,11 +292,9 @@ export default async function DashboardPage({ searchParams }) {
     streakDays
   );
 
-  const attemptIds = allSubmittedAttempts.map((a) => a.id);
-  const inProgressAttempt =
-    inProgressSettled.status === 'fulfilled'
-      ? inProgressSettled.value?.data ?? null
-      : null;
+  // Strictly cap attempt_answers to the latest 10 submitted attempts (prevents unbounded egress).
+  const attemptIds = allSubmittedAttempts.slice(0, 10).map((a) => a.id);
+  const inProgressAttempt = inProgressSettled?.data ?? null;
   let weakSections = [];
   let weakChapters = [];
   let mistakeCount = 0;
@@ -371,7 +306,8 @@ export default async function DashboardPage({ searchParams }) {
         .select(
           'attempt_id, question_id, selected_option, questions(id, section_name, chapter_name, correct_option)'
         )
-        .in('attempt_id', attemptIds),
+        .in('attempt_id', attemptIds)
+        .limit(1000),
       6000,
       { data: [] }
     );

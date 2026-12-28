@@ -22,7 +22,9 @@ export default async function AdminUsersPage() {
     await Promise.allSettled([
       db
         .from('profiles')
-        .select('*')
+        .select(
+          'id, full_name, avatar_url, target_exam, phone, role, is_suspended, suspended_reason, trial_used, created_at'
+        )
         .order('created_at', { ascending: false })
         .limit(1000),
       db
@@ -30,13 +32,14 @@ export default async function AdminUsersPage() {
         .select(
           'id, user_id, batch_id, starts_at, expires_at, batches(id, title, plan_type)'
         )
-        .order('expires_at', { ascending: false }),
+        .order('expires_at', { ascending: false })
+        .limit(1000),
       db
         .from('batches')
         .select('id, title, plan_type, validity_days')
         .order('plan_type', { ascending: false }),
-      db.from('test_attempts').select('user_id').limit(5000),
-      db.from('question_reports').select('user_id').limit(5000),
+      db.from('test_attempts').select('user_id').limit(1000),
+      db.from('question_reports').select('user_id').limit(1000),
     ]);
 
   const profileRows =

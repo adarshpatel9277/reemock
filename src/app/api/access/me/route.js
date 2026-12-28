@@ -77,6 +77,7 @@ export async function GET() {
     preferred_lang:
       profile?.preferred_language || profile?.preferred_lang || 'en',
     onboarding_completed: profile?.onboarding_completed,
+    referred_by: Boolean(profile?.referred_by),
     trial_banner_dismissed: Boolean(profile?.trial_banner_dismissed),
   };
 

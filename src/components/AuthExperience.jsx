@@ -198,7 +198,6 @@ export default function AuthExperience({ initialMode = 'signin' }) {
             .upsert({ id: data.user.id, full_name: fullName.trim() });
           await Promise.all([claimDeviceSession(), tryClaimStoredReferral()]);
           router.push('/onboarding');
-          router.refresh();
           return;
         }
 
@@ -232,7 +231,6 @@ export default function AuthExperience({ initialMode = 'signin' }) {
 
       await Promise.all([claimDeviceSession(), tryClaimStoredReferral()]);
       router.push(nextPath);
-      router.refresh();
     } catch {
       setError('Something went wrong. Please try again.');
     } finally {

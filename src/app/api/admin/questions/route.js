@@ -135,13 +135,45 @@ export async function GET(request) {
     const archived = searchParams.get('archived') || 'exclude'; // exclude | only | all
     const validationOnly = searchParams.get('validation') === 'issues';
 
-    const lookup = await buildQuestionExamLookup(auth.db);
+    const ADMIN_QUESTION_COLUMNS =
+      'id, test_id, question_order, section_name, chapter_name, topic_name, subject, topic, subtopic, difficulty, status, reviewer_comment, tags, passage_en, passage_hi, question_en, question_hi, options_en, options_hi, correct_option, explanation_en, explanation_hi, shortcut_en, shortcut_hi, formula, common_mistake_en, common_mistake_hi, estimated_seconds, image_url, video_solution_url, is_pyq, pyq_year, pyq_stage, pyq_shift, pyq_authenticity, mock_tests(id, title, exam_id)';
+    const ADMIN_QUESTION_FALLBACK_COLUMNS =
+      'id, test_id, question_order, section_name, chapter_name, question_en, question_hi, options_en, options_hi, correct_option, explanation_en, explanation_hi, image_url, video_solution_url, mock_tests(id, title, exam_id)';
+
+    const totalMappingsRes = await auth.db
+      .from('question_exam_map')
+      .select('id', { count: 'exact', head: true });
+    const totalMappingsCount = totalMappingsRes.count ?? 0;
 
     let examQuestionIds = null;
     if (examId && examId !== 'all') {
-      examQuestionIds = Array.from(
-        lookup.questionIdsByExam.get(examId) ?? []
+      const [{ data: mappedRows }, { data: examTests }] = await Promise.all([
+        auth.db
+          .from('question_exam_map')
+          .select('question_id')
+          .eq('exam_id', examId)
+          .limit(500),
+        auth.db
+          .from('mock_tests')
+          .select('id')
+          .eq('exam_id', examId)
+          .limit(200),
+      ]);
+      const idSet = new Set(
+        (mappedRows ?? []).map((r) => r.question_id).filter(Boolean)
       );
+      const testIds = (examTests ?? []).map((t) => t.id).filter(Boolean);
+      if (testIds.length > 0 && idSet.size < 500) {
+        const { data: legacyQs } = await auth.db
+          .from('questions')
+          .select('id')
+          .in('test_id', testIds)
+          .limit(500);
+        (legacyQs ?? []).forEach((r) => {
+          if (r?.id) idSet.add(r.id);
+        });
+      }
+      examQuestionIds = Array.from(idSet);
       if (examQuestionIds.length === 0) {
         return NextResponse.json({
           questions: [],
@@ -150,14 +182,14 @@ export async function GET(request) {
           pageSize,
           totalPages: 1,
           uniqueQuestions: 0,
-          totalMappings: lookup.totalMappings,
+          totalMappings: totalMappingsCount,
         });
       }
     }
 
     let query = auth.db
       .from('questions')
-      .select('*, mock_tests(id, title, exam_id)', { count: 'exact' });
+      .select(ADMIN_QUESTION_COLUMNS, { count: 'exact' });
 
     if (qText) {
       query = query.or(
@@ -200,7 +232,7 @@ export async function GET(request) {
     if (res.error) {
       let basicQuery = auth.db
         .from('questions')
-        .select('*, mock_tests(id, title, exam_id)', { count: 'exact' });
+        .select(ADMIN_QUESTION_FALLBACK_COLUMNS, { count: 'exact' });
       if (qText) {
         basicQuery = basicQuery.ilike('question_en', `%${qText}%`);
       }
@@ -222,7 +254,34 @@ export async function GET(request) {
       return NextResponse.json({ error: res.error.message }, { status: 500 });
     }
 
-    let rows = (res.data ?? []).map((row) => ({
+    const pageRows = res.data ?? [];
+    const pageIds = pageRows.map((row) => row.id).filter(Boolean);
+    const examIdsByQuestion = new Map();
+    if (pageIds.length > 0) {
+      const { data: mapRows } = await auth.db
+        .from('question_exam_map')
+        .select('question_id, exam_id')
+        .in('question_id', pageIds);
+      (mapRows ?? []).forEach((m) => {
+        if (!m?.question_id || !m?.exam_id) return;
+        if (!examIdsByQuestion.has(m.question_id)) {
+          examIdsByQuestion.set(m.question_id, new Set());
+        }
+        examIdsByQuestion.get(m.question_id).add(m.exam_id);
+      });
+    }
+    pageRows.forEach((row) => {
+      const legacyExamId = row.mock_tests?.exam_id;
+      if (legacyExamId) {
+        if (!examIdsByQuestion.has(row.id)) {
+          examIdsByQuestion.set(row.id, new Set());
+        }
+        examIdsByQuestion.get(row.id).add(legacyExamId);
+      }
+    });
+    const lookup = { examIdsByQuestion, totalMappings: totalMappingsCount };
+
+    let rows = pageRows.map((row) => ({
       ...row,
       mapped_exam_ids: Array.from(lookup.examIdsByQuestion.get(row.id) ?? []),
       subject: row.subject || row.section_name || 'General',

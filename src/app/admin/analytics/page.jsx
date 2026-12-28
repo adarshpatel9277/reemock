@@ -21,13 +21,14 @@ export default async function AdminAnalyticsPage() {
       db
         .from('test_attempts')
         .select('id, test_id, status, score, accuracy')
-        .limit(5000),
+        .order('started_at', { ascending: false })
+        .limit(1000),
       db
         .from('attempt_answers')
         .select(
           'question_id, selected_option, questions(id, question_en, section_name, chapter_name, correct_option)'
         )
-        .limit(10000),
+        .limit(2000),
     ]);
 
   const exams = examsRes.status === 'fulfilled' ? examsRes.value?.data ?? [] : [];

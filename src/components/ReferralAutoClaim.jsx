@@ -2,9 +2,19 @@
 
 import { useEffect } from 'react';
 import { useRouter } from 'next/navigation';
+import { useAuth } from '@/context/AuthContext';
 
-export default function ReferralAutoClaim({ userId, alreadyReferred }) {
+export default function ReferralAutoClaim({
+  userId: userIdProp,
+  alreadyReferred: alreadyReferredProp,
+}) {
   const router = useRouter();
+  const { user, profile } = useAuth();
+  const userId = userIdProp || user?.id || null;
+  const alreadyReferred =
+    typeof alreadyReferredProp === 'boolean'
+      ? alreadyReferredProp
+      : Boolean(profile?.referred_by);
 
   useEffect(() => {
     if (!userId || alreadyReferred) return;

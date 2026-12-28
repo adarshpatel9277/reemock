@@ -94,7 +94,7 @@ function pickEarliestIso(a, b) {
 export async function getUserAccessState(
   supabase,
   user,
-  { existingProfile = null, existingRole = null } = {}
+  { existingProfile = null, existingRole = null, existingEnrollments = null } = {}
 ) {
   if (!user?.id) {
     return {
@@ -129,7 +129,9 @@ export async function getUserAccessState(
         6000,
         { data: [], error: null }
       ),
-      getActiveEnrollments(db, user.id),
+      Array.isArray(existingEnrollments)
+        ? Promise.resolve(existingEnrollments)
+        : getActiveEnrollments(db, user.id),
       hasProfileRow &&
       ('trial_started_at' in existingProfile ||
         'trial_banner_dismissed' in existingProfile)

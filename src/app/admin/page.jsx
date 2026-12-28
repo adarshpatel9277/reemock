@@ -1,7 +1,6 @@
 import { createClient, getCachedUserProfile } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import { isAdminOrOwner } from '@/lib/rbac';
-import { buildQuestionExamLookup } from '@/lib/questionSharing';
 import AdminOverviewClient from '@/components/AdminOverviewClient';
 
 export const dynamic = 'force-dynamic';
@@ -91,7 +90,7 @@ export default async function AdminOverviewPage({ searchParams }) {
     testsRes,
     attemptsRangeRes,
     uniqueQCountRes,
-    qLookup,
+    qMappingCountRes,
     reportsCountRes,
     reportsRes,
     questionGrowthRes,
@@ -105,9 +104,10 @@ export default async function AdminOverviewPage({ searchParams }) {
       .select('id, status, started_at')
       .gte('started_at', range.startIso)
       .lte('started_at', range.endIso)
-      .limit(5000),
+      .order('started_at', { ascending: false })
+      .limit(1000),
     db.from('questions').select('id', { count: 'exact', head: true }),
-    buildQuestionExamLookup(db),
+    db.from('question_exam_map').select('id', { count: 'exact', head: true }),
     db
       .from('question_reports')
       .select('id', { count: 'exact', head: true })
@@ -125,7 +125,8 @@ export default async function AdminOverviewPage({ searchParams }) {
       .select('id, created_at')
       .gte('created_at', range.startIso)
       .lte('created_at', range.endIso)
-      .limit(5000),
+      .order('created_at', { ascending: false })
+      .limit(1000),
   ]);
 
   let totalStudents = 0;
@@ -145,12 +146,18 @@ export default async function AdminOverviewPage({ searchParams }) {
           .select('id, created_at')
           .gte('created_at', range.startIso)
           .lte('created_at', range.endIso)
-          .limit(5000),
+          .order('created_at', { ascending: false })
+          .limit(1000),
         db
           .from('user_enrollments')
           .select('id', { count: 'exact', head: true })
           .gt('expires_at', nowIso),
-        db.from('payments').select('amount_inr').eq('status', 'paid'),
+        db
+          .from('payments')
+          .select('amount_inr')
+          .eq('status', 'paid')
+          .order('created_at', { ascending: false })
+          .limit(1000),
       ]);
 
     totalStudents = studentsRes.count ?? 0;
@@ -319,7 +326,7 @@ export default async function AdminOverviewPage({ searchParams }) {
       customTo={range.customTo}
       kpis={{
         uniqueQuestions: uniqueQCountRes.count ?? 0,
-        totalExamMappings: qLookup.totalMappings ?? 0,
+        totalExamMappings: qMappingCountRes.count ?? 0,
         publishedTests: testsRes.count ?? 0,
         rangeAttempts,
         rangeSubmitted,

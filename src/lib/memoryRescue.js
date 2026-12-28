@@ -161,67 +161,48 @@ export async function getMemoryRescueSummary(
       await backfillMemoryRescuesIfEmpty(db, userId, 15);
     }
 
-    const nowIso = new Date().toISOString();
-    const [dueSettled, masteredSettled, totalSettled, reviewedSettled] =
-      await Promise.allSettled([
-        withTimeout(
-          db
-            .from('memory_rescues')
-            .select('id', { count: 'exact', head: true })
-            .eq('user_id', userId)
-            .eq('is_mastered', false)
-            .lte('next_review_at', nowIso),
-          5000,
-          { count: 0 }
-        ),
-        withTimeout(
-          db
-            .from('memory_rescues')
-            .select('id', { count: 'exact', head: true })
-            .eq('user_id', userId)
-            .eq('is_mastered', true),
-          5000,
-          { count: 0 }
-        ),
-        withTimeout(
-          db
-            .from('memory_rescues')
-            .select('id', { count: 'exact', head: true })
-            .eq('user_id', userId),
-          5000,
-          { count: 0 }
-        ),
-        withTimeout(
-          db
-            .from('memory_rescues')
-            .select('last_reviewed_at')
-            .eq('user_id', userId)
-            .not('last_reviewed_at', 'is', null)
-            .order('last_reviewed_at', { ascending: false })
-            .limit(90),
-          5000,
-          { data: [] }
-        ),
-      ]);
+    // Single bounded read replaces 4 separate memory_rescues HEAD/GET calls per visit.
+    const { data, error } = await withTimeout(
+      db
+        .from('memory_rescues')
+        .select('is_mastered, next_review_at, last_reviewed_at')
+        .eq('user_id', userId)
+        .limit(500),
+      5000,
+      { data: null, error: { message: 'Timed out loading memory rescues' } }
+    );
 
-    const dueCount =
-      dueSettled.status === 'fulfilled' ? Number(dueSettled.value?.count ?? 0) : 0;
-    const masteredCount =
-      masteredSettled.status === 'fulfilled'
-        ? Number(masteredSettled.value?.count ?? 0)
-        : 0;
-    const totalCount =
-      totalSettled.status === 'fulfilled'
-        ? Number(totalSettled.value?.count ?? 0)
-        : 0;
-    const reviewTimestamps =
-      reviewedSettled.status === 'fulfilled'
-        ? (reviewedSettled.value?.data ?? [])
-            .map((r) => r.last_reviewed_at)
-            .filter(Boolean)
-        : [];
+    if (error || !Array.isArray(data)) {
+      return {
+        dueCount: 0,
+        masteredCount: 0,
+        totalCount: 0,
+        reviewTimestamps: [],
+      };
+    }
 
-    return { dueCount, masteredCount, totalCount, reviewTimestamps };
+    const nowMs = Date.now();
+    let dueCount = 0;
+    let masteredCount = 0;
+    const reviewTimestamps = [];
+
+    for (const row of data) {
+      if (row.is_mastered) {
+        masteredCount += 1;
+      } else if (!row.next_review_at || Date.parse(row.next_review_at) <= nowMs) {
+        dueCount += 1;
+      }
+      if (row.last_reviewed_at) {
+        reviewTimestamps.push(row.last_reviewed_at);
+      }
+    }
+
+    return {
+      dueCount,
+      masteredCount,
+      totalCount: data.length,
+      reviewTimestamps,
+    };
   } catch {
     return {
       dueCount: 0,
