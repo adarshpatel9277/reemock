@@ -14,22 +14,53 @@ import ReeMockLogo from '@/components/ReeMockLogo';
 import StreakCapsule from '@/components/StreakCapsule';
 import SlideNavDrawer from '@/components/SlideNavDrawer';
 import { useSiteSettings } from '@/components/SiteSettingsContext';
+import { useAuth } from '@/context/AuthContext';
 import { getRoleDisplayLabel, isStaffRole } from '@/lib/rbac';
 
 export default function NavbarClient({
-  isLoggedIn = false,
-  role = null,
-  streakDays = 0,
-  streakCompletedToday = false,
-  userName = '',
-  avatarUrl = '',
-  targetExam = '',
-  memoryRescueDueCount = 0,
+  useClientAuth = false,
+  isLoggedIn: isLoggedInProp = false,
+  role: roleProp = null,
+  streakDays: streakDaysProp = 0,
+  streakCompletedToday: streakCompletedTodayProp = false,
+  userName: userNameProp = '',
+  avatarUrl: avatarUrlProp = '',
+  targetExam: targetExamProp = '',
+  memoryRescueDueCount: memoryRescueDueCountProp = 0,
 }) {
   const pathname = usePathname();
   const settings = useSiteSettings();
+  const auth = useAuth();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [prevPath, setPrevPath] = useState(pathname);
+
+  const isLoggedIn = useClientAuth ? Boolean(auth.user) : isLoggedInProp;
+  const role = useClientAuth ? auth.role : roleProp;
+  const streakDays = useClientAuth
+    ? Number(auth.streak?.streakDays) || 0
+    : streakDaysProp;
+  const streakCompletedToday = useClientAuth
+    ? Boolean(auth.streak?.completedToday)
+    : streakCompletedTodayProp;
+  const userName = useClientAuth
+    ? auth.profile?.full_name ||
+      auth.user?.user_metadata?.full_name ||
+      auth.user?.user_metadata?.name ||
+      auth.user?.email?.split('@')[0] ||
+      ''
+    : userNameProp;
+  const avatarUrl = useClientAuth
+    ? auth.profile?.avatar_url ||
+      auth.user?.user_metadata?.avatar_url ||
+      auth.user?.user_metadata?.picture ||
+      ''
+    : avatarUrlProp;
+  const targetExam = useClientAuth
+    ? auth.profile?.target_exam || ''
+    : targetExamProp;
+  const memoryRescueDueCount = useClientAuth
+    ? auth.memoryRescueDueCount || 0
+    : memoryRescueDueCountProp;
 
   if (prevPath !== pathname) {
     setPrevPath(pathname);

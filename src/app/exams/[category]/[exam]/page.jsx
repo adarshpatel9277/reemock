@@ -9,15 +9,16 @@ import { getExamPatternPills } from '@/lib/catalogData';
 import {
   buildPyqCards,
   canonicalSlug,
-  getCachedCompetitiveExplorerData,
+  getCompetitiveCatalogMeta,
+  getExamExplorerData,
   matchesSlug,
 } from '@/lib/explorerData';
 
-export const dynamic = 'force-dynamic';
+export const revalidate = 3600;
 
 export async function generateMetadata({ params }) {
   const { category, exam } = await params;
-  const { categories, exams } = await getCachedCompetitiveExplorerData();
+  const { categories, exams } = await getCompetitiveCatalogMeta();
   const catRow = categories.find((c) => matchesSlug(c, category, [c.name]));
   const examRow = exams.find(
     (e) =>
@@ -40,15 +41,7 @@ export default async function ExamDetailExplorerPage({ params, searchParams }) {
     searchParams,
   ]);
 
-  const {
-    categories,
-    exams,
-    subjects,
-    mocks,
-    pyqMocks,
-    questionCountMap,
-    slotsIndex,
-  } = await getCachedCompetitiveExplorerData();
+  const { categories, exams, subjects } = await getCompetitiveCatalogMeta();
 
   const catRow = categories.find((c) => matchesSlug(c, category, [c.name]));
   const examRow = exams.find(
@@ -59,11 +52,14 @@ export default async function ExamDetailExplorerPage({ params, searchParams }) {
     notFound();
   }
 
+  const rawExamSubjects = subjects.filter((s) => s.exam_id === examRow.id);
+  const { mocks, pyqMocks, questionCountMap, slotsIndex } =
+    await getExamExplorerData(examRow.id, rawExamSubjects);
+
   const catSlug = canonicalSlug(catRow.slug, catRow.name);
   const examSlug = canonicalSlug(examRow.slug, examRow.name);
   const patternPills = getExamPatternPills(examRow);
-  const examSubjects = subjects
-    .filter((s) => s.exam_id === examRow.id)
+  const examSubjects = rawExamSubjects
     .map((s) => {
       const slug = canonicalSlug(s.slug, s.name);
       const bucket = slotsIndex?.[examRow.id]?.[s.id] || {};

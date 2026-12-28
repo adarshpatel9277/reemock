@@ -7,10 +7,8 @@ import PwaInstallPrompt from '@/components/PwaInstallPrompt';
 import MobileBottomNav from '@/components/MobileBottomNav';
 import SiteSettingsProvider from '@/components/SiteSettingsContext';
 import AccessProvider from '@/components/AccessProvider';
-import { getSiteSettings } from '@/lib/siteSettings';
-import { getActivePassPlans } from '@/lib/server-access';
-import { getCachedUserProfile } from '@/lib/supabase/server';
-import { isAdminOrOwner } from '@/lib/rbac';
+import { AuthProvider } from '@/context/AuthContext';
+import { getPassPlans, getSiteSettings } from '@/lib/cachedData';
 import './globals.css';
 
 const inter = Inter({
@@ -31,7 +29,7 @@ const geistMono = Geist_Mono({
   subsets: ['latin'],
 });
 
-export const dynamic = 'force-dynamic';
+export const revalidate = 3600;
 
 export async function generateMetadata() {
   const settings = await getSiteSettings();
@@ -77,14 +75,10 @@ export async function generateViewport() {
 export default async function RootLayout({ children }) {
   const [settings, passPlans] = await Promise.all([
     getSiteSettings(),
-    getActivePassPlans(),
+    getPassPlans(),
   ]);
   const upiId = process.env.NEXT_PUBLIC_UPI_ID || '';
   const upiPayeeName = process.env.NEXT_PUBLIC_UPI_PAYEE_NAME || 'ReeMock';
-  const { user, role } = await getCachedUserProfile();
-  const isAdmin = settings.feature_flags?.maintenance_mode
-    ? isAdminOrOwner(role)
-    : false;
 
   const themeVars = {
     '--brand-primary': settings.brand_primary,
@@ -150,16 +144,18 @@ export default async function RootLayout({ children }) {
             </div>
           </div>
         )}
-        <SiteSettingsProvider settings={settings} isAdmin={isAdmin}>
-          <AccessProvider
-            passPlans={passPlans}
-            upiId={upiId}
-            upiPayeeName={upiPayeeName}
-          >
-            {children}
-            <MobileBottomNav isLoggedIn={Boolean(user)} />
-          </AccessProvider>
-        </SiteSettingsProvider>
+        <AuthProvider>
+          <SiteSettingsProvider settings={settings}>
+            <AccessProvider
+              passPlans={passPlans}
+              upiId={upiId}
+              upiPayeeName={upiPayeeName}
+            >
+              {children}
+              <MobileBottomNav />
+            </AccessProvider>
+          </SiteSettingsProvider>
+        </AuthProvider>
         <PwaInstallPrompt />
       </body>
     </html>

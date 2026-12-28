@@ -1,3 +1,4 @@
+import { revalidatePath, revalidateTag } from 'next/cache';
 import { NextResponse } from 'next/server';
 import { createClient } from '@/lib/supabase/server';
 import {
@@ -63,6 +64,8 @@ export async function POST(request) {
       return NextResponse.json({ error: error.message }, { status: 500 });
     }
 
+    revalidateTag('testimonials', { expire: 0 });
+    revalidatePath('/');
     return NextResponse.json({ testimonial: data }, { status: 201 });
   } catch {
     return NextResponse.json(
@@ -99,6 +102,8 @@ export async function PATCH(request) {
       return NextResponse.json({ error: error.message }, { status: 500 });
     }
 
+    revalidateTag('testimonials', { expire: 0 });
+    revalidatePath('/');
     return NextResponse.json({ testimonial: data });
   } catch {
     return NextResponse.json(
@@ -135,6 +140,8 @@ export async function DELETE(request) {
       return NextResponse.json({ error: error.message }, { status: 500 });
     }
 
+    revalidateTag('testimonials', { expire: 0 });
+    revalidatePath('/');
     return NextResponse.json({ deleted: true });
   } catch {
     return NextResponse.json(

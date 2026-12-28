@@ -1,9 +1,8 @@
 import { createClient, getCachedUserProfile } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
-import { createPublicClient } from '@/lib/supabase/public';
 import { getActiveEnrollments } from '@/lib/access';
 import { getUserAccessState } from '@/lib/server-access';
-import { getSiteSettings } from '@/lib/siteSettings';
+import { getPassPlans, getSiteSettings } from '@/lib/cachedData';
 import { withTimeout } from '@/lib/async';
 import BatchesStoreClient from '@/components/BatchesStoreClient';
 
@@ -25,9 +24,6 @@ export default async function BatchesPage({ searchParams }) {
   const initialPlanKey = String(resolvedSearch?.plan || '').trim() || null;
 
   const dbForUserReads = hasServiceRoleKey() ? createAdminClient() : supabase;
-  const dbForPublic = hasServiceRoleKey()
-    ? createAdminClient()
-    : createPublicClient() || supabase;
   const nowIso = new Date().toISOString();
 
   const [
@@ -38,17 +34,7 @@ export default async function BatchesPage({ searchParams }) {
     upiResult,
     accessStateResult,
   ] = await Promise.allSettled([
-    withTimeout(
-      dbForPublic
-        .from('pass_plans')
-        .select(
-          'id, pass_key, pass_group, title, description, target_slug, price_inr, validity_days, sort_order, is_active'
-        )
-        .eq('is_active', true)
-        .order('sort_order', { ascending: true }),
-      8000,
-      { data: [], error: null }
-    ),
+    getPassPlans(),
     user
       ? withTimeout(
           dbForUserReads
@@ -94,8 +80,8 @@ export default async function BatchesPage({ searchParams }) {
   ]);
 
   const passPlans =
-    passPlansResult.status === 'fulfilled' && !passPlansResult.value?.error
-      ? passPlansResult.value?.data ?? []
+    passPlansResult.status === 'fulfilled' && Array.isArray(passPlansResult.value)
+      ? passPlansResult.value
       : [];
   const activeUserPasses =
     userPassesResult.status === 'fulfilled' && !userPassesResult.value?.error

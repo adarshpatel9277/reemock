@@ -1,31 +1,24 @@
 import Link from 'next/link';
 import { Clock, Layers, Play } from 'lucide-react';
-import { createClient } from '@/lib/supabase/server';
-import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
-import { buildQuestionExamLookup, fetchAllPaginated } from '@/lib/questionSharing';
+import {
+  getCachedBankSummary,
+  getCachedMockTestsByFilter,
+} from '@/lib/cachedData';
 import EmptyStateGraphic from '@/components/graphics/EmptyStateGraphic';
 
-export const dynamic = 'force-dynamic';
+export const revalidate = 3600;
 
 export default async function SectionalTestsPage() {
-  const supabase = await createClient();
-  const db = hasServiceRoleKey() ? createAdminClient() : supabase;
-
-  const [testsRes, questionsRes, lookup] = await Promise.all([
-    db
-      .from('mock_tests')
-      .select('id, title, subject_name, test_type, duration_minutes, positive_marks, negative_marks, is_free, exams(id, name)')
-      .eq('is_published', true)
-      .is('university_subject_id', null)
-      .eq('test_type', 'sectional')
-      .order('created_at', { ascending: false }),
-    fetchAllPaginated((from, to) =>
-      db.from('questions').select('id, section_name').range(from, to)
-    ),
-    buildQuestionExamLookup(db),
+  const [sectionalTests, bankSummary] = await Promise.all([
+    getCachedMockTestsByFilter({
+      isUniversity: false,
+      testType: 'sectional',
+      includeExamMeta: true,
+      limit: 120,
+    }),
+    getCachedBankSummary(),
   ]);
 
-  const sectionalTests = testsRes.data ?? [];
   const groupedTests = new Map();
   sectionalTests.forEach((t) => {
     const subj = t.subject_name || t.exams?.name || 'General Practice';
@@ -33,15 +26,7 @@ export default async function SectionalTestsPage() {
     groupedTests.get(subj).push(t);
   });
 
-  // Also count bank questions per Subject from shared question pool (#17)
-  const subjectCounts = new Map();
-  (questionsRes.data ?? []).forEach((q) => {
-    const sec = q.section_name || 'General';
-    subjectCounts.set(sec, (subjectCounts.get(sec) || 0) + 1);
-  });
-  const sharedSubjects = Array.from(subjectCounts.entries()).sort(
-    (a, b) => b[1] - a[1]
-  );
+  const sharedSubjects = bankSummary.sectionCounts ?? [];
 
   return (
     <div className="space-y-8">
@@ -80,7 +65,7 @@ export default async function SectionalTestsPage() {
       <section className="space-y-4">
         <div className="flex items-center justify-between">
           <h2 className="text-lg font-extrabold text-[#0E1324]">
-            Instant Subject Drills ({lookup.totalMappings} Exam Mappings)
+            Instant Subject Drills ({bankSummary.totalMappings} Exam Mappings)
           </h2>
         </div>
         {sharedSubjects.length > 0 ? (
@@ -103,6 +88,7 @@ export default async function SectionalTestsPage() {
                 </div>
                 <Link
                   href={`/practice?section=${encodeURIComponent(subjectName)}&count=20`}
+                  prefetch={false}
                   className="mt-5 inline-flex items-center justify-center gap-1.5 rounded-md bg-[#FF6B00] px-4 py-2.5 text-xs font-bold text-white hover:bg-[#EA580C]"
                 >
                   <Play className="h-3.5 w-3.5" />
@@ -144,6 +130,7 @@ export default async function SectionalTestsPage() {
                       </div>
                       <Link
                         href={`/test/${t.id}`}
+                        prefetch={false}
                         className="mt-4 inline-flex items-center justify-center rounded-md bg-[#0E1324] px-4 py-2 text-xs font-bold text-white hover:bg-[#FF6B00]"
                       >
                         Start Sectional Test →

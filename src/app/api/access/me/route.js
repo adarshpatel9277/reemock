@@ -1,18 +1,22 @@
 import { NextResponse } from 'next/server';
-import { createClient } from '@/lib/supabase/server';
+import {
+  createClient,
+  getCachedUserProfile,
+  getCachedUserStreak,
+} from '@/lib/supabase/server';
+import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import { getUserAccessState } from '@/lib/server-access';
+import { getMemoryRescueSummary } from '@/lib/memoryRescue';
 
 export const dynamic = 'force-dynamic';
 
 export async function GET() {
   const supabase = await createClient();
-  const {
-    data: { user },
-  } = await supabase.auth.getUser();
+  const { user, profile } = await getCachedUserProfile();
 
-  const state = user
-    ? await getUserAccessState(supabase, user)
-    : {
+  if (!user) {
+    return NextResponse.json(
+      {
         authenticated: false,
         isTrialActive: false,
         trialExpired: false,
@@ -21,11 +25,64 @@ export async function GET() {
         minutesLeft: 0,
         label: '',
         activePassKeys: [],
-      };
+        profile: null,
+        streak: { streakDays: 0, completedToday: false },
+        memoryRescueDueCount: 0,
+      },
+      {
+        headers: {
+          'Cache-Control': 'no-store, private',
+        },
+      }
+    );
+  }
 
-  return NextResponse.json(state, {
-    headers: {
-      'Cache-Control': 'no-store, private',
+  const db = hasServiceRoleKey() ? createAdminClient() : supabase;
+
+  const [accessState, streak, rescueSummary] = await Promise.all([
+    getUserAccessState(supabase, user),
+    getCachedUserStreak(),
+    getMemoryRescueSummary(db, user.id, { autoBackfill: false }).catch(() => ({
+      dueCount: 0,
+    })),
+  ]);
+
+  const minimalProfile = {
+    id: user.id,
+    role: profile?.role ? String(profile.role).trim().toLowerCase() : null,
+    full_name:
+      profile?.full_name ||
+      user.user_metadata?.full_name ||
+      user.user_metadata?.name ||
+      user.email?.split('@')[0] ||
+      '',
+    avatar_url:
+      profile?.avatar_url ||
+      user.user_metadata?.avatar_url ||
+      user.user_metadata?.picture ||
+      '',
+    target_exam: profile?.target_exam || '',
+    preferred_lang:
+      profile?.preferred_language || profile?.preferred_lang || 'en',
+    onboarding_completed: profile?.onboarding_completed,
+    trial_banner_dismissed: Boolean(profile?.trial_banner_dismissed),
+  };
+
+  return NextResponse.json(
+    {
+      ...accessState,
+      user: {
+        id: user.id,
+        email: user.email || '',
+      },
+      profile: minimalProfile,
+      streak,
+      memoryRescueDueCount: rescueSummary?.dueCount || 0,
     },
-  });
+    {
+      headers: {
+        'Cache-Control': 'no-store, private',
+      },
+    }
+  );
 }

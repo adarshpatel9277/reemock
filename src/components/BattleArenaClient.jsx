@@ -103,7 +103,7 @@ export default function BattleArenaClient({
     } catch {
       // Ignore transient poll hiccup
     }
-  }, [room.room_code]);
+  }, [room.room_code, room?.title, openPaywall]);
 
   useEffect(() => {
     return () => {
@@ -144,7 +144,10 @@ export default function BattleArenaClient({
       )
       .subscribe();
 
-    const pollId = window.setInterval(refreshState, 3000);
+    const pollId = window.setInterval(() => {
+      if (typeof document !== 'undefined' && document.hidden) return;
+      refreshState();
+    }, 5000);
 
     return () => {
       window.clearInterval(pollId);

@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import { revalidatePath } from 'next/cache';
+import { revalidatePath, revalidateTag } from 'next/cache';
 import { requireAdminApi } from '@/lib/adminAuth';
 import { extractMissingColumnName, runWithColumnFallback } from '@/lib/dbSafe';
 import { bulkAddQuestionExamMappings } from '@/lib/questionSharing';
@@ -8,6 +8,8 @@ import { logSecurityEvent } from '@/lib/audit-log';
 import { PRIVATE_NO_STORE_HEADERS, safeErrorResponse } from '@/lib/security';
 
 function revalidateTestViews() {
+  revalidateTag('mock-tests', { expire: 0 });
+  revalidateTag('live-tests', { expire: 0 });
   revalidatePath('/');
   revalidatePath('/exams');
   revalidatePath('/mocks');

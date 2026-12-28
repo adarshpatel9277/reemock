@@ -7,11 +7,12 @@ import { getCategoryPassKey } from '@/lib/pass-access';
 import {
   canonicalSlug,
   decodeSlug,
-  getCachedCompetitiveExplorerData,
+  getCompetitiveCatalogMeta,
+  getExamExplorerData,
   matchesSlug,
 } from '@/lib/explorerData';
 
-export const dynamic = 'force-dynamic';
+export const revalidate = 3600;
 
 function resolveExamAndSubject({ categories, exams, subjects }, category, exam, subject) {
   const catRow = categories.find((c) => matchesSlug(c, category, [c.name]));
@@ -32,7 +33,7 @@ function resolveExamAndSubject({ categories, exams, subjects }, category, exam, 
 
 export async function generateMetadata({ params }) {
   const { category, exam, subject } = await params;
-  const data = await getCachedCompetitiveExplorerData();
+  const data = await getCompetitiveCatalogMeta();
   const { catRow, examRow, subjectRow } = resolveExamAndSubject(
     data,
     category,
@@ -53,7 +54,7 @@ export async function generateMetadata({ params }) {
 
 export default async function ExamSubjectMocksPage({ params }) {
   const { category, exam, subject } = await params;
-  const data = await getCachedCompetitiveExplorerData();
+  const data = await getCompetitiveCatalogMeta();
   const { catRow, examRow, subjectRow } = resolveExamAndSubject(
     data,
     category,
@@ -66,7 +67,9 @@ export default async function ExamSubjectMocksPage({ params }) {
 
   const catSlug = canonicalSlug(catRow.slug, catRow.name);
   const examSlug = canonicalSlug(examRow.slug, examRow.name);
-  const mocksBucket = data.slotsIndex?.[examRow.id]?.[subjectRow.id] || {};
+  const examSubjects = data.subjects.filter((s) => s.exam_id === examRow.id);
+  const { slotsIndex } = await getExamExplorerData(examRow.id, examSubjects);
+  const mocksBucket = slotsIndex?.[examRow.id]?.[subjectRow.id] || {};
 
   return (
     <div className="min-h-screen bg-[#FFFFFF] text-[#0E1324]">

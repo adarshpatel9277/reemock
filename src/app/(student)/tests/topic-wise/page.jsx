@@ -1,62 +1,39 @@
 import Link from 'next/link';
 import { BookOpen, Clock, Play } from 'lucide-react';
-import { createClient } from '@/lib/supabase/server';
-import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
-import { buildQuestionExamLookup, fetchAllPaginated } from '@/lib/questionSharing';
+import {
+  getCachedBankSummary,
+  getCachedMockTestsByFilter,
+  getExams,
+} from '@/lib/cachedData';
 import EmptyStateGraphic from '@/components/graphics/EmptyStateGraphic';
 
-export const dynamic = 'force-dynamic';
+export const revalidate = 3600;
 
 export default async function TopicWiseTestsPage({ searchParams }) {
   const resolvedSearch = await searchParams;
   const selectedExamFilter = resolvedSearch?.exam || 'all';
 
-  const supabase = await createClient();
-  const db = hasServiceRoleKey() ? createAdminClient() : supabase;
-
-  const [examsRes, topicTestsRes, questionsRes, lookup] = await Promise.all([
-    db
-      .from('exams')
-      .select('id, name')
-      .eq('is_active', true)
-      .order('name', { ascending: true }),
-    db
-      .from('mock_tests')
-      .select('id, title, topic_name, subject_name, duration_minutes, positive_marks, negative_marks, exams(name)')
-      .eq('is_published', true)
-      .eq('test_type', 'topic')
-      .order('created_at', { ascending: false }),
-    fetchAllPaginated((from, to) =>
-      db.from('questions').select('id, section_name, chapter_name').range(from, to)
-    ),
-    buildQuestionExamLookup(db),
+  const [exams, topicTests, bankSummary] = await Promise.all([
+    getExams(),
+    getCachedMockTestsByFilter({
+      testType: 'topic',
+      includeExamMeta: true,
+      limit: 120,
+    }),
+    getCachedBankSummary(),
   ]);
 
-  const exams = examsRes.data ?? [];
-  const topicTests = topicTestsRes.data ?? [];
-
-  const topicMap = new Map();
-  (questionsRes.data ?? []).forEach((q) => {
-    const ch = q.chapter_name;
-    if (!ch) return;
-    if (selectedExamFilter !== 'all') {
-      const mapped = lookup.examIdsByQuestion.get(q.id);
-      if (!mapped || !mapped.has(selectedExamFilter)) return;
-    }
-    const key = `${q.section_name || 'General'}::${ch}`;
-    if (!topicMap.has(key)) {
-      topicMap.set(key, {
-        subject: q.section_name || 'General',
-        topic: ch,
-        count: 0,
-      });
-    }
-    topicMap.get(key).count += 1;
-  });
-
-  const topicCards = Array.from(topicMap.values()).sort(
-    (a, b) => b.count - a.count
-  );
+  const topicCards = (bankSummary.topicCounts ?? [])
+    .map((entry) => ({
+      subject: entry.subject,
+      topic: entry.topic,
+      count:
+        selectedExamFilter === 'all'
+          ? entry.count
+          : Number(entry.examCounts?.[selectedExamFilter] || 0),
+    }))
+    .filter((entry) => entry.count > 0)
+    .sort((a, b) => b.count - a.count);
 
   return (
     <div className="space-y-8">
@@ -108,6 +85,7 @@ export default async function TopicWiseTestsPage({ searchParams }) {
             <Link
               key={ex.id}
               href={`/tests/topic-wise?exam=${ex.id}`}
+              prefetch={false}
               className={`shrink-0 rounded-full border px-4 py-1.5 text-xs font-bold ${
                 selectedExamFilter === ex.id
                   ? 'border-[#FF6B00] bg-[#FF6B00] text-white'
@@ -145,6 +123,7 @@ export default async function TopicWiseTestsPage({ searchParams }) {
                     ? `exam=${selectedExamFilter}&`
                     : ''
                 }chapter=${encodeURIComponent(item.topic)}&count=10`}
+                prefetch={false}
                 className="mt-5 inline-flex items-center justify-center gap-1.5 rounded-md bg-[#FF6B00] px-4 py-2.5 text-xs font-bold text-white hover:bg-[#EA580C]"
               >
                 <Play className="h-3.5 w-3.5" />
@@ -199,6 +178,7 @@ export default async function TopicWiseTestsPage({ searchParams }) {
                 </div>
                 <Link
                   href={`/test/${t.id}`}
+                  prefetch={false}
                   className="mt-4 inline-flex items-center justify-center rounded-md bg-[#0E1324] px-4 py-2 text-xs font-bold text-white hover:bg-[#FF6B00]"
                 >
                   Start Topic Test →

@@ -46,7 +46,9 @@ export async function validateCouponForPrice(db, code, priceInr) {
 
   const { data: coupon, error } = await db
     .from('coupons')
-    .select('*')
+    .select(
+      'id, code, discount_type, discount_value, max_discount_inr, is_active, expires_at, max_uses, used_count'
+    )
     .eq('code', normalizedCode)
     .maybeSingle();
 

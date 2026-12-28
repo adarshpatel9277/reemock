@@ -1,38 +1,19 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { ArrowRight, Sparkles, X } from 'lucide-react';
+import { useAuth } from '@/context/AuthContext';
 
 export default function FreeTrialBanner({ initialAccess = null }) {
   const router = useRouter();
-  const [access, setAccess] = useState(initialAccess);
+  const { accessState, refreshAuth } = useAuth();
+  const access = accessState?.authenticated ? accessState : initialAccess;
   const [dismissed, setDismissed] = useState(
     Boolean(initialAccess?.trialBannerDismissed)
   );
   const [dismissing, setDismissing] = useState(false);
-
-  useEffect(() => {
-    let cancelled = false;
-
-    fetch('/api/access/me', { cache: 'no-store' })
-      .then((res) => (res.ok ? res.json() : null))
-      .then((data) => {
-        if (cancelled || !data) return;
-        setAccess(data);
-        if (data.trialBannerDismissed) {
-          setDismissed(true);
-        }
-      })
-      .catch(() => {
-        // Keep server-provided access state if refresh fails
-      });
-
-    return () => {
-      cancelled = true;
-    };
-  }, []);
 
   const shouldShow =
     Boolean(access?.authenticated) &&
@@ -56,6 +37,7 @@ export default function FreeTrialBanner({ initialAccess = null }) {
         method: 'POST',
         cache: 'no-store',
       });
+      await refreshAuth({ force: true });
       router.refresh();
     } catch {
       // Keep optimistic dismiss locally; next page load syncs from server

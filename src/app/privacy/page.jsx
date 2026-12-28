@@ -3,7 +3,7 @@ import LegalShell from '@/components/LegalShell';
 import { getSiteSettings } from '@/lib/siteSettings';
 import { SITE_NAME, SITE_URL, SUPPORT_EMAIL } from '@/lib/site-config';
 
-export const dynamic = 'force-dynamic';
+export const revalidate = 86400;
 
 export const generateMetadata = () => ({
   title: `Privacy Policy | ${SITE_NAME}`,

@@ -1,6 +1,11 @@
 import { redirect } from 'next/navigation';
 import { createClient, getCachedUser } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
+import {
+  getExams,
+  getExamSubjects,
+  getUniversityCourses,
+} from '@/lib/cachedData';
 import { withTimeout } from '@/lib/async';
 import BattleLobbyClient from '@/components/BattleLobbyClient';
 
@@ -24,60 +29,25 @@ export default async function BattleLobbyPage() {
 
   const db = hasServiceRoleKey() ? createAdminClient() : supabase;
 
-  const [examsSettled, coursesSettled, subjectsSettled, recentSettled] =
-    await Promise.allSettled([
-      withTimeout(
-        db
-          .from('exams')
-          .select('id, name, slug')
-          .eq('is_active', true)
-          .order('name', { ascending: true }),
-        6000,
-        { data: [] }
-      ),
-      withTimeout(
-        db
-          .from('university_courses')
-          .select('id, name, short_code, slug')
-          .eq('is_active', true)
-          .order('sort_order', { ascending: true }),
-        6000,
-        { data: [] }
-      ),
-      withTimeout(
-        db
-          .from('exam_subjects')
-          .select('exam_id, name')
-          .order('sort_order', { ascending: true }),
-        6000,
-        { data: [] }
-      ),
-      withTimeout(
-        db
-          .from('battle_participants')
-          .select(
-            'score, accuracy, is_finished, joined_at, battle_rooms(id, room_code, title, status, question_ids, duration_seconds, created_at)'
-          )
-          .eq('user_id', user.id)
-          .order('joined_at', { ascending: false })
-          .limit(5),
-        6000,
-        { data: [] }
-      ),
-    ]);
+  const [exams, courses, examSubjects, recentSettled] = await Promise.all([
+    getExams(),
+    getUniversityCourses(),
+    getExamSubjects(),
+    withTimeout(
+      db
+        .from('battle_participants')
+        .select(
+          'score, accuracy, is_finished, joined_at, battle_rooms(id, room_code, title, status, question_ids, duration_seconds, created_at)'
+        )
+        .eq('user_id', user.id)
+        .order('joined_at', { ascending: false })
+        .limit(5),
+      6000,
+      { data: [] }
+    ),
+  ]);
 
-  const exams =
-    examsSettled.status === 'fulfilled' ? examsSettled.value?.data ?? [] : [];
-  const courses =
-    coursesSettled.status === 'fulfilled'
-      ? coursesSettled.value?.data ?? []
-      : [];
-  const examSubjects =
-    subjectsSettled.status === 'fulfilled'
-      ? subjectsSettled.value?.data ?? []
-      : [];
-  const recentRows =
-    recentSettled.status === 'fulfilled' ? recentSettled.value?.data ?? [] : [];
+  const recentRows = recentSettled?.data ?? [];
 
   const recentBattles = recentRows
     .map((r) => {

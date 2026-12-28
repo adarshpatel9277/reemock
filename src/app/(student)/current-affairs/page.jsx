@@ -1,27 +1,9 @@
-import { createClient } from '@/lib/supabase/server';
-import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
-import { withTimeout } from '@/lib/async';
+import { getCachedCurrentAffairs } from '@/lib/cachedData';
 import CurrentAffairsClient from '@/components/CurrentAffairsClient';
 
-export const dynamic = 'force-dynamic';
+export const revalidate = 3600;
 
 export default async function CurrentAffairsPage() {
-  const supabase = await createClient();
-  const db = hasServiceRoleKey() ? createAdminClient() : supabase;
-
-  const result = await withTimeout(
-    db
-      .from('current_affairs')
-      .select('*')
-      .eq('is_published', true)
-      .order('published_date', { ascending: false })
-      .order('created_at', { ascending: false })
-      .limit(100),
-    8000,
-    { data: [], error: null }
-  );
-
-  const items = !result?.error && Array.isArray(result?.data) ? result.data : [];
-
+  const items = await getCachedCurrentAffairs();
   return <CurrentAffairsClient items={items} />;
 }

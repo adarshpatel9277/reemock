@@ -1,10 +1,12 @@
 import { NextResponse } from 'next/server';
-import { revalidatePath } from 'next/cache';
+import { revalidatePath, revalidateTag } from 'next/cache';
 import { requireAdminApi } from '@/lib/adminAuth';
 import { extractMissingColumnName, runWithColumnFallback } from '@/lib/dbSafe';
 import { TOTAL_MOCK_SLOTS, formatSlotCode } from '@/lib/catalogData';
 
 function revalidateUniversityViews() {
+  revalidateTag('mock-tests', { expire: 0 });
+  revalidateTag('catalog', { expire: 0 });
   revalidatePath('/');
   revalidatePath('/university');
   revalidatePath('/admin/university');

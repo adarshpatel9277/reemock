@@ -137,6 +137,7 @@ export default function PlatformHighlights({
                 </div>
                 <Link
                   href={`/test/${lt.id}`}
+                  prefetch={false}
                   className="mt-4 inline-flex items-center justify-center gap-1.5 rounded-md bg-[#101827] px-4 py-2 text-xs font-semibold text-white transition hover:bg-[#1e293b]"
                 >
                   <span>Join Live Test</span>

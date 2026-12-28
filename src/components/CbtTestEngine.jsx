@@ -27,6 +27,7 @@ import {
   Swords,
 } from 'lucide-react';
 import { createClient } from '@/lib/supabase/client';
+import { setCachedTestQuestions } from '@/lib/questionCache';
 import FullscreenExamShell from '@/components/FullscreenExamShell';
 import { triggerStreakRepairSignal } from '@/components/StreakCapsule';
 import {
@@ -479,6 +480,12 @@ export default function CbtTestEngine({
       document.removeEventListener('keydown', handleKeyDown);
     };
   }, [started, submitting]);
+
+  useEffect(() => {
+    if (!isReattempt && test?.id && Array.isArray(questions) && questions.length > 0) {
+      setCachedTestQuestions(test.id, userId, questions);
+    }
+  }, [isReattempt, test?.id, userId, questions]);
 
   // Auto-submit when maxTabWarnings reached
   useEffect(() => {

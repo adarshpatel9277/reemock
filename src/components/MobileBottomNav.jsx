@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { ClipboardCheck, Home, Ticket, User } from 'lucide-react';
+import { useAuth } from '@/context/AuthContext';
 
 const HIDDEN_PREFIXES = [
   '/test/',
@@ -55,10 +56,13 @@ function shouldShowBottomNav(pathname, isLoggedIn) {
   );
 }
 
-export default function MobileBottomNav({ isLoggedIn = false }) {
+export default function MobileBottomNav({ isLoggedIn }) {
   const pathname = usePathname() || '/';
+  const { user } = useAuth();
+  const effectiveLoggedIn =
+    typeof isLoggedIn === 'boolean' ? isLoggedIn : Boolean(user);
 
-  if (!shouldShowBottomNav(pathname, isLoggedIn)) {
+  if (!shouldShowBottomNav(pathname, effectiveLoggedIn)) {
     return null;
   }
 

@@ -48,7 +48,11 @@ export default async function TestResultPage({ params }) {
       .eq('test_id', testId)
       .eq('user_id', user.id)
       .maybeSingle(),
-    fetchQuestionsForTest(readDb, testId, '*'),
+    fetchQuestionsForTest(
+      readDb,
+      testId,
+      'id, test_id, section_name, chapter_name, question_order, question_en, question_hi, options_en, options_hi, correct_option, explanation_en, explanation_hi, shortcut_en, shortcut_hi, formula, common_mistake_en, common_mistake_hi, image_url, video_solution_url, passage_en, passage_hi, estimated_seconds'
+    ),
     supabase.from('bookmarks').select('question_id').eq('user_id', user.id),
     readDb
       .from('question_reports')

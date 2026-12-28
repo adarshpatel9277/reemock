@@ -10,16 +10,17 @@ import { getCoursePassKey } from '@/lib/pass-access';
 import {
   canonicalSlug,
   formatSemesterSlug,
-  getCachedUniversityExplorerData,
+  getUniversityCatalogMeta,
+  getUniversitySubjectExplorerData,
   matchesSlug,
   parseSemesterNumber,
 } from '@/lib/explorerData';
 
-export const dynamic = 'force-dynamic';
+export const revalidate = 3600;
 
 export async function generateMetadata({ params }) {
   const { course, semester, subject } = await params;
-  const { courses, semesters, subjects } = await getCachedUniversityExplorerData();
+  const { courses, semesters, subjects } = await getUniversityCatalogMeta();
 
   const courseRow = courses.find((c) =>
     matchesSlug(c, course, [c.short_code, c.name])
@@ -53,8 +54,7 @@ export async function generateMetadata({ params }) {
 export default async function UniversitySubjectPage({ params }) {
   const { course, semester, subject } = await params;
 
-  const { courses, semesters, subjects, theoryQuestions, slotsIndex } =
-    await getCachedUniversityExplorerData();
+  const { courses, semesters, subjects } = await getUniversityCatalogMeta();
 
   const courseRow = courses.find((c) =>
     matchesSlug(c, course, [c.short_code, c.name])
@@ -79,6 +79,10 @@ export default async function UniversitySubjectPage({ params }) {
   );
   const semSlug = formatSemesterSlug(semRow.semester_number);
   const isEven = semRow.semester_number % 2 === 0 || semRow.exam_mode === 'mcq';
+  const { theoryQuestions, slotsIndex } = await getUniversitySubjectExplorerData(
+    subjRow.id,
+    { includeTheory: !isEven }
+  );
   const requiredPassKey = getCoursePassKey(courseSlug);
   const targetTitle = `${courseRow.short_code || courseRow.name} — Sem ${semRow.semester_number}`;
   const slotsBucket = slotsIndex?.[subjRow.id] || {};

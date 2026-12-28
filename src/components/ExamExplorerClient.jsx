@@ -64,6 +64,7 @@ export default function ExamExplorerClient({ categories = [] }) {
               <Link
                 key={cat.id}
                 href={`/exams/${slug}`}
+                prefetch={false}
                 className="group flex flex-col justify-between rounded-lg border border-[#E2E8F0] bg-white p-5 text-left shadow-xs transition hover:border-[#FF6B00]/70 hover:bg-[#F3F8FF]/40 hover:shadow-md"
               >
                 <div>

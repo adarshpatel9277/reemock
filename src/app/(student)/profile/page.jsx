@@ -2,9 +2,13 @@ import { redirect } from 'next/navigation';
 import { createClient, getCachedUserProfile } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import { computeCombinedUserStreak } from '@/lib/memoryRescue';
+import { getGlobalLeaderboard } from '@/lib/cachedData';
 import ProfileClient from '@/components/ProfileClient';
 
 export const dynamic = 'force-dynamic';
+
+const PROFILE_UPSERT_SELECT =
+  'id, full_name, avatar_url, target_exam, target_track, target_categories, target_course, target_semester, phone, preferred_lang, preferred_language, referral_code, created_at';
 
 async function safeUpsertProfile(supabase, db, userId, payload) {
   const tryClients = db && db !== supabase ? [db, supabase] : [supabase];
@@ -14,7 +18,7 @@ async function safeUpsertProfile(supabase, db, userId, payload) {
       const { data, error } = await client
         .from('profiles')
         .upsert({ id: userId, ...payload }, { onConflict: 'id' })
-        .select('*')
+        .select(PROFILE_UPSERT_SELECT)
         .maybeSingle();
 
       if (!error && data) return data;
@@ -29,7 +33,7 @@ async function safeUpsertProfile(supabase, db, userId, payload) {
       const { data, error } = await client
         .from('profiles')
         .upsert(minimalPayload, { onConflict: 'id' })
-        .select('*')
+        .select('id, full_name, preferred_lang, created_at')
         .maybeSingle();
 
       if (!error && data) return data;
@@ -58,14 +62,8 @@ async function safeFetchAttempts(supabase, userId) {
   }
 }
 
-async function safeFetchLeaderboard(supabase) {
-  try {
-    const { data, error } = await supabase.rpc('get_global_leaderboard');
-    if (error) return [];
-    return Array.isArray(data) ? data : [];
-  } catch {
-    return [];
-  }
+async function safeFetchLeaderboard() {
+  return getGlobalLeaderboard();
 }
 
 export default async function ProfilePage() {
@@ -117,7 +115,7 @@ export default async function ProfilePage() {
 
   const [attempts, boardRows] = await Promise.all([
     safeFetchAttempts(supabase, user.id),
-    safeFetchLeaderboard(supabase),
+    safeFetchLeaderboard(),
   ]);
 
   const streakDays = await computeCombinedUserStreak(

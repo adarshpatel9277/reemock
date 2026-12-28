@@ -1,6 +1,7 @@
 import { createClient, getCachedUser } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import { getActiveEnrollments } from '@/lib/access';
+import { getCachedMockTestsByFilter, getExams } from '@/lib/cachedData';
 import { buildQuestionExamLookup, fetchAllPaginated } from '@/lib/questionSharing';
 import { withTimeout } from '@/lib/async';
 import CustomPracticeClient from '@/components/CustomPracticeClient';
@@ -21,35 +22,13 @@ export default async function PracticePage({ searchParams }) {
   );
   const activeBatchIds = new Set(enrollments.map((item) => item.batch_id));
 
-  const [examsRes, testsRes, lookup] = await Promise.allSettled([
-    withTimeout(
-      db
-        .from('exams')
-        .select('id, name, slug')
-        .eq('is_active', true)
-        .order('name', { ascending: true }),
-      6000,
-      { data: [] }
-    ),
-    withTimeout(
-      db
-        .from('mock_tests')
-        .select('id, exam_id, batch_id, is_free')
-        .eq('is_published', true),
-      6000,
-      { data: [] }
-    ),
-    buildQuestionExamLookup(db),
+  const [exams, tests, lookup] = await Promise.all([
+    getExams(),
+    getCachedMockTestsByFilter({ limit: 250 }),
+    buildQuestionExamLookup(db).catch(() => ({ examIdsByQuestion: new Map() })),
   ]);
 
-  const exams =
-    examsRes.status === 'fulfilled' ? examsRes.value?.data ?? [] : [];
-  const tests =
-    testsRes.status === 'fulfilled' ? testsRes.value?.data ?? [] : [];
-  const qLookup =
-    lookup.status === 'fulfilled'
-      ? lookup.value
-      : { examIdsByQuestion: new Map() };
+  const qLookup = lookup || { examIdsByQuestion: new Map() };
 
   const accessibleTests = tests.filter((t) => {
     if (t.is_free) return true;

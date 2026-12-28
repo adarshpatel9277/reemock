@@ -3,7 +3,12 @@ import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import { getMemoryRescueSummary } from '@/lib/memoryRescue';
 import NavbarClient from '@/components/NavbarClient';
 
-export default async function Navbar() {
+export default async function Navbar({ useServerAuth = false }) {
+  // Keep public routes cookieless & ISR-cacheable; hydrate auth from AuthContext on the client.
+  if (!useServerAuth) {
+    return <NavbarClient useClientAuth={true} />;
+  }
+
   const [{ user, profile, role }, { streakDays, completedToday }] =
     await Promise.all([getCachedUserProfile(), getCachedUserStreak()]);
 
@@ -34,6 +39,7 @@ export default async function Navbar() {
 
   return (
     <NavbarClient
+      useClientAuth={false}
       isLoggedIn={Boolean(user)}
       role={role}
       streakDays={streakDays}

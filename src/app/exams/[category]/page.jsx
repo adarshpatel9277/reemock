@@ -6,15 +6,16 @@ import Footer from '@/components/Footer';
 import ExplorerBreadcrumb from '@/components/ExplorerBreadcrumb';
 import {
   canonicalSlug,
-  getCachedCompetitiveExplorerData,
+  getCategoryMockCounts,
+  getCompetitiveCatalogMeta,
   matchesSlug,
 } from '@/lib/explorerData';
 
-export const dynamic = 'force-dynamic';
+export const revalidate = 3600;
 
 export async function generateMetadata({ params }) {
   const { category } = await params;
-  const { categories, exams } = await getCachedCompetitiveExplorerData();
+  const { categories, exams } = await getCompetitiveCatalogMeta();
   const catRow = categories.find((c) => matchesSlug(c, category, [c.name]));
   if (catRow) {
     return {
@@ -34,8 +35,7 @@ export async function generateMetadata({ params }) {
 export default async function ExamCategoryPage({ params }) {
   const { category } = await params;
 
-  const { categories, exams, subjects, mocks } =
-    await getCachedCompetitiveExplorerData();
+  const { categories, exams, subjects } = await getCompetitiveCatalogMeta();
 
   const catRow = categories.find((c) => matchesSlug(c, category, [c.name]));
   if (!catRow) {
@@ -53,6 +53,9 @@ export default async function ExamCategoryPage({ params }) {
 
   const catSlug = canonicalSlug(catRow.slug, catRow.name);
   const categoryExams = exams.filter((e) => e.category_id === catRow.id);
+  const mockCountsByExamId = await getCategoryMockCounts(
+    categoryExams.map((e) => e.id)
+  );
 
   return (
     <div className="min-h-screen bg-[#FFFFFF] text-[#0E1324]">
@@ -81,11 +84,12 @@ export default async function ExamCategoryPage({ params }) {
           <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {categoryExams.map((exam) => {
               const examSubjs = subjects.filter((s) => s.exam_id === exam.id);
-              const examMocks = mocks.filter((m) => m.exam_id === exam.id);
+              const examMockCount = Number(mockCountsByExamId?.[exam.id] || 0);
               return (
                 <Link
                   key={exam.id}
                   href={`/exams/${catSlug}/${canonicalSlug(exam.slug, exam.name)}`}
+                  prefetch={false}
                   className="group flex flex-col justify-between rounded-lg border border-[#E2E8F0] bg-white p-5 shadow-xs transition hover:border-[#FF6B00] hover:shadow-md"
                 >
                   <div>
@@ -94,7 +98,7 @@ export default async function ExamCategoryPage({ params }) {
                         {catRow.name}
                       </span>
                       <span className="text-xs font-semibold text-slate-500">
-                        {examMocks.length} Mocks
+                        {examMockCount} Mocks
                       </span>
                     </div>
                     <h2 className="mt-3 text-lg font-extrabold text-[#0E1324] group-hover:text-[#FF6B00]">

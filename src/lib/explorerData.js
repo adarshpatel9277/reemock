@@ -4,14 +4,17 @@ import {
   buildCountMapFromEmbeddedMocks,
   buildUniversitySlotsIndex,
 } from '@/lib/catalogData';
-import { createPublicClient } from '@/lib/supabase/public';
-import { withTimeout } from '@/lib/async';
-
-const COMPETITIVE_MOCK_BASE_FIELDS =
-  'id, exam_id, exam_subject_id, university_subject_id, slot_number, title, test_type, subject_name, topic_name, year, shift, duration_minutes, positive_marks, negative_marks, is_free, is_published, created_at';
-
-const UNIVERSITY_MOCK_BASE_FIELDS =
-  'id, university_subject_id, slot_number, title, test_type, subject_name, year, shift, duration_minutes, positive_marks, negative_marks, is_free, is_published';
+import {
+  getCachedExamMockCounts,
+  getCachedMockTestsByFilter,
+  getExamCategories,
+  getExams,
+  getExamSubjects,
+  getUniversityCourses,
+  getUniversitySemesters,
+  getUniversitySubjects,
+  getUniversityTheoryQuestionsBySubjectIds,
+} from '@/lib/cachedData';
 
 export function toSlug(value) {
   return String(value || '')
@@ -57,19 +60,138 @@ export function matchesSlug(row, rawValue, extraFields = []) {
   });
 }
 
-export const getCachedCompetitiveExplorerData = cache(() =>
-  getCompetitiveExplorerData()
-);
-
-export const getCachedUniversityExplorerData = cache(() =>
-  getUniversityExplorerData()
-);
-
-function emptyCompetitiveData() {
+function enrichMockList(rawMocks = []) {
+  const questionCountMap = buildCountMapFromEmbeddedMocks(rawMocks);
+  const enriched = rawMocks.map((m) => {
+    const { mock_test_questions: _mtq, questions: _qs, ...plain } = m;
+    return {
+      ...plain,
+      questionCount: questionCountMap.get(m.id) ?? 0,
+    };
+  });
   return {
-    categories: [],
-    exams: [],
-    subjects: [],
+    questionCountMap,
+    mocks: enriched.filter((m) => m.test_type !== 'pyq_mock'),
+    pyqMocks: enriched.filter((m) => m.test_type === 'pyq_mock'),
+  };
+}
+
+// Catalog-only metadata (cached 24h in Vercel Data Cache, zero mock_tests scan)
+export const getCompetitiveCatalogMeta = cache(async () => {
+  const [categories, exams, subjects] = await Promise.all([
+    getExamCategories(),
+    getExams(),
+    getExamSubjects(),
+  ]);
+  return { categories, exams, subjects };
+});
+
+export const getUniversityCatalogMeta = cache(async () => {
+  const [courses, semesters, subjects] = await Promise.all([
+    getUniversityCourses(),
+    getUniversitySemesters(),
+    getUniversitySubjects(),
+  ]);
+  return { courses, semesters, subjects };
+});
+
+export const getCategoryMockCounts = cache(async (examIds = []) => {
+  return getCachedExamMockCounts(examIds);
+});
+
+// Scoped to a single exam (zero full-table range loop)
+export const getExamExplorerData = cache(async (examId, subjectsForExam = []) => {
+  if (!examId) {
+    return {
+      mocks: [],
+      pyqMocks: [],
+      questionCountMap: new Map(),
+      slotsIndex: {},
+    };
+  }
+  const rawMocks = await getCachedMockTestsByFilter({
+    examId,
+    isUniversity: false,
+    includeQuestionCount: true,
+    limit: 200,
+  });
+  const { mocks, pyqMocks, questionCountMap } = enrichMockList(rawMocks);
+  const slotsIndex = buildCompetitiveSlotsIndex(
+    mocks,
+    subjectsForExam,
+    questionCountMap
+  );
+  return { mocks, pyqMocks, questionCountMap, slotsIndex };
+});
+
+// Scoped to a single university semester's subjects (zero full-table range loop)
+export const getUniversitySemesterExplorerData = cache(
+  async (subjectIds = [], { includeTheory = false } = {}) => {
+    if (!Array.isArray(subjectIds) || subjectIds.length === 0) {
+      return {
+        mocks: [],
+        pyqMocks: [],
+        theoryQuestions: [],
+        questionCountMap: new Map(),
+        slotsIndex: {},
+      };
+    }
+
+    const [rawMocks, theoryQuestions] = await Promise.all([
+      getCachedMockTestsByFilter({
+        universitySubjectIds: subjectIds,
+        includeQuestionCount: true,
+        limit: 200,
+      }),
+      includeTheory
+        ? getUniversityTheoryQuestionsBySubjectIds(subjectIds)
+        : Promise.resolve([]),
+    ]);
+
+    const { mocks, pyqMocks, questionCountMap } = enrichMockList(rawMocks);
+    const slotsIndex = buildUniversitySlotsIndex(mocks, questionCountMap);
+    return { mocks, pyqMocks, theoryQuestions, questionCountMap, slotsIndex };
+  }
+);
+
+// Scoped to a single university subject
+export const getUniversitySubjectExplorerData = cache(
+  async (subjectId, { includeTheory = false } = {}) => {
+    if (!subjectId) {
+      return {
+        mocks: [],
+        pyqMocks: [],
+        theoryQuestions: [],
+        questionCountMap: new Map(),
+        slotsIndex: {},
+      };
+    }
+
+    const [rawMocks, theoryQuestions] = await Promise.all([
+      getCachedMockTestsByFilter({
+        universitySubjectId: subjectId,
+        includeQuestionCount: true,
+        limit: 100,
+      }),
+      includeTheory
+        ? getUniversityTheoryQuestionsBySubjectIds([subjectId])
+        : Promise.resolve([]),
+    ]);
+
+    const { mocks, pyqMocks, questionCountMap } = enrichMockList(rawMocks);
+    const slotsIndex = buildUniversitySlotsIndex(mocks, questionCountMap);
+    return { mocks, pyqMocks, theoryQuestions, questionCountMap, slotsIndex };
+  }
+);
+
+// Backwards-compatible exports (now cached & catalog-only without full-table mock loops)
+export const getCachedCompetitiveExplorerData = getCompetitiveCatalogMeta;
+export const getCachedUniversityExplorerData = getUniversityCatalogMeta;
+
+export async function getCompetitiveExplorerData() {
+  const meta = await getCompetitiveCatalogMeta();
+  return {
+    ...meta,
     mocks: [],
     pyqMocks: [],
     questionCountMap: new Map(),
@@ -77,291 +199,16 @@ function emptyCompetitiveData() {
   };
 }
 
-function emptyUniversityData() {
+export async function getUniversityExplorerData() {
+  const meta = await getUniversityCatalogMeta();
   return {
-    courses: [],
-    semesters: [],
-    subjects: [],
+    ...meta,
     theoryQuestions: [],
     mocks: [],
     pyqMocks: [],
     questionCountMap: new Map(),
     slotsIndex: {},
   };
-}
-
-const MOCK_PAGE_SIZE = 1000;
-const MAX_MOCK_PAGES = 10;
-
-async function fetchPaginatedMocks(db, fields, { isUniversity = false } = {}) {
-  const buildQuery = (withCount = false) => {
-    let q = db
-      .from('mock_tests')
-      .select(fields, withCount ? { count: 'exact' } : undefined)
-      .eq('is_published', true)
-      .order('id', { ascending: true });
-    if (isUniversity) {
-      q = q.not('university_subject_id', 'is', null);
-    } else {
-      q = q.is('university_subject_id', null).not('exam_id', 'is', null);
-    }
-    return q;
-  };
-
-  const first = await withTimeout(
-    buildQuery(true).range(0, MOCK_PAGE_SIZE - 1),
-    10000,
-    { data: null, count: null, error: { message: 'Timed out' } }
-  );
-  if (first?.error || !Array.isArray(first?.data)) {
-    return { data: null, error: first?.error || new Error('Query failed') };
-  }
-
-  const all = [...first.data];
-  const totalCount = typeof first.count === 'number' ? first.count : null;
-
-  if (totalCount !== null && totalCount > all.length) {
-    const pageCount = Math.min(MAX_MOCK_PAGES, Math.ceil(totalCount / MOCK_PAGE_SIZE));
-    const rest = await Promise.allSettled(
-      Array.from({ length: pageCount - 1 }, (_, i) => {
-        const from = (i + 1) * MOCK_PAGE_SIZE;
-        return withTimeout(
-          buildQuery(false).range(from, from + MOCK_PAGE_SIZE - 1),
-          10000,
-          { data: [], error: null }
-        );
-      })
-    );
-    rest.forEach((res) => {
-      if (res.status === 'fulfilled' && !res.value?.error && Array.isArray(res.value?.data)) {
-        all.push(...res.value.data);
-      }
-    });
-  } else if (totalCount === null && first.data.length === MOCK_PAGE_SIZE) {
-    for (let page = 1; page < MAX_MOCK_PAGES; page += 1) {
-      const from = page * MOCK_PAGE_SIZE;
-      const next = await withTimeout(
-        buildQuery(false).range(from, from + MOCK_PAGE_SIZE - 1),
-        10000,
-        { data: [], error: null }
-      );
-      if (next?.error || !Array.isArray(next?.data) || next.data.length === 0) break;
-      all.push(...next.data);
-      if (next.data.length < MOCK_PAGE_SIZE) break;
-    }
-  }
-
-  return { data: all, error: null };
-}
-
-async function fetchMocksSafely(db, { isUniversity = false } = {}) {
-  const baseFields = isUniversity
-    ? UNIVERSITY_MOCK_BASE_FIELDS
-    : COMPETITIVE_MOCK_BASE_FIELDS;
-
-  try {
-    const withCounts = await fetchPaginatedMocks(
-      db,
-      `${baseFields}, mock_test_questions(count)`,
-      { isUniversity }
-    );
-    if (!withCounts?.error && Array.isArray(withCounts?.data)) {
-      return withCounts.data;
-    }
-  } catch {
-    // Fall back to plain query without embedded counts below
-  }
-
-  try {
-    const plain = await fetchPaginatedMocks(db, baseFields, { isUniversity });
-    return Array.isArray(plain?.data) ? plain.data : [];
-  } catch {
-    return [];
-  }
-}
-
-export async function getCompetitiveExplorerData(passedDb = null) {
-  const db = passedDb || createPublicClient();
-  if (!db) return emptyCompetitiveData();
-
-  try {
-    const [catSettled, examSettled, subjSettled, mocksSettled] =
-      await Promise.allSettled([
-        withTimeout(
-          db
-            .from('exam_categories')
-            .select('id, name, slug, display_order')
-            .order('display_order', { ascending: true }),
-          8000,
-          { data: [], error: null }
-        ),
-        withTimeout(
-          db
-            .from('exams')
-            .select(
-              'id, category_id, name, slug, description, is_active, official_source_url, stages_json, pattern_json'
-            )
-            .eq('is_active', true)
-            .order('name', { ascending: true }),
-          8000,
-          { data: [], error: null }
-        ),
-        withTimeout(
-          db
-            .from('exam_subjects')
-            .select('id, exam_id, name, slug, question_count, max_marks, sort_order')
-            .order('sort_order', { ascending: true }),
-          8000,
-          { data: [], error: null }
-        ),
-        fetchMocksSafely(db, { isUniversity: false }),
-      ]);
-
-    const categories =
-      catSettled.status === 'fulfilled' && !catSettled.value?.error
-        ? catSettled.value?.data ?? []
-        : [];
-    const exams =
-      examSettled.status === 'fulfilled' && !examSettled.value?.error
-        ? examSettled.value?.data ?? []
-        : [];
-    const subjects =
-      subjSettled.status === 'fulfilled' && !subjSettled.value?.error
-        ? subjSettled.value?.data ?? []
-        : [];
-    const allMocks =
-      mocksSettled.status === 'fulfilled' && Array.isArray(mocksSettled.value)
-        ? mocksSettled.value
-        : [];
-
-    const questionCountMap = buildCountMapFromEmbeddedMocks(allMocks);
-    const enrichedMocks = allMocks.map((m) => {
-      const { mock_test_questions: _mtq, questions: _qs, ...plain } = m;
-      return {
-        ...plain,
-        questionCount: questionCountMap.get(m.id) ?? 0,
-      };
-    });
-
-    const mocks = enrichedMocks.filter((m) => m.test_type !== 'pyq_mock');
-    const pyqMocks = enrichedMocks.filter((m) => m.test_type === 'pyq_mock');
-    const slotsIndex = buildCompetitiveSlotsIndex(
-      mocks,
-      subjects,
-      questionCountMap
-    );
-
-    return {
-      categories,
-      exams,
-      subjects,
-      mocks,
-      pyqMocks,
-      questionCountMap,
-      slotsIndex,
-    };
-  } catch {
-    return emptyCompetitiveData();
-  }
-}
-
-export async function getUniversityExplorerData(passedDb = null) {
-  const db = passedDb || createPublicClient();
-  if (!db) return emptyUniversityData();
-
-  try {
-    const [
-      courseSettled,
-      semSettled,
-      subjSettled,
-      theorySettled,
-      mocksSettled,
-    ] = await Promise.allSettled([
-      withTimeout(
-        db
-          .from('university_courses')
-          .select(
-            'id, name, slug, short_code, duration_years, total_semesters, sort_order, is_active'
-          )
-          .eq('is_active', true)
-          .order('sort_order', { ascending: true }),
-        8000,
-        { data: [], error: null }
-      ),
-      withTimeout(
-        db
-          .from('university_semesters')
-          .select('id, course_id, semester_number, exam_mode, title')
-          .order('semester_number', { ascending: true }),
-        8000,
-        { data: [], error: null }
-      ),
-      withTimeout(
-        db
-          .from('university_subjects')
-          .select('id, semester_id, name, slug, sort_order')
-          .order('sort_order', { ascending: true }),
-        8000,
-        { data: [], error: null }
-      ),
-      withTimeout(
-        db
-          .from('university_theory_questions')
-          .select('*')
-          .order('sort_order', { ascending: true }),
-        8000,
-        { data: [], error: null }
-      ),
-      fetchMocksSafely(db, { isUniversity: true }),
-    ]);
-
-    const courses =
-      courseSettled.status === 'fulfilled' && !courseSettled.value?.error
-        ? courseSettled.value?.data ?? []
-        : [];
-    const semesters =
-      semSettled.status === 'fulfilled' && !semSettled.value?.error
-        ? semSettled.value?.data ?? []
-        : [];
-    const subjects =
-      subjSettled.status === 'fulfilled' && !subjSettled.value?.error
-        ? subjSettled.value?.data ?? []
-        : [];
-    const theoryQuestions =
-      theorySettled.status === 'fulfilled' && !theorySettled.value?.error
-        ? theorySettled.value?.data ?? []
-        : [];
-    const allMocks =
-      mocksSettled.status === 'fulfilled' && Array.isArray(mocksSettled.value)
-        ? mocksSettled.value
-        : [];
-
-    const questionCountMap = buildCountMapFromEmbeddedMocks(allMocks);
-    const enrichedMocks = allMocks.map((m) => {
-      const { mock_test_questions: _mtq, questions: _qs, ...plain } = m;
-      return {
-        ...plain,
-        questionCount: questionCountMap.get(m.id) ?? 0,
-      };
-    });
-
-    const mocks = enrichedMocks.filter((m) => m.test_type !== 'pyq_mock');
-    const pyqMocks = enrichedMocks.filter((m) => m.test_type === 'pyq_mock');
-    const slotsIndex = buildUniversitySlotsIndex(mocks, questionCountMap);
-
-    return {
-      courses,
-      semesters,
-      subjects,
-      theoryQuestions,
-      mocks,
-      pyqMocks,
-      questionCountMap,
-      slotsIndex,
-    };
-  } catch {
-    return emptyUniversityData();
-  }
 }
 
 /**

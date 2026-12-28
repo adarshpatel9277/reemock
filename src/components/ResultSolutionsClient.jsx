@@ -23,6 +23,7 @@ import {
   XCircle,
 } from 'lucide-react';
 import { createClient } from '@/lib/supabase/client';
+import { setCachedSolutionQuestions } from '@/lib/questionCache';
 import { computeCutoffReadiness } from '@/lib/analytics';
 import VideoSolutionToggle from '@/components/VideoSolutionToggle';
 import ReportIssueModal from '@/components/ReportIssueModal';
@@ -62,6 +63,12 @@ export default function ResultSolutionsClient({
   useEffect(() => {
     exitFullscreenSafely();
   }, []);
+
+  useEffect(() => {
+    if (attempt?.id && Array.isArray(questions) && questions.length > 0) {
+      setCachedSolutionQuestions(attempt.id, userId, questions);
+    }
+  }, [attempt?.id, userId, questions]);
 
   const sectionSummary = useMemo(() => {
     const grouped = {};

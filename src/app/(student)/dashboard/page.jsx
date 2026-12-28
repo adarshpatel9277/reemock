@@ -25,7 +25,12 @@ import {
   computeIstPracticeStreak,
   extractLatestMistakes,
 } from '@/lib/analytics';
-import { getSiteSettings } from '@/lib/siteSettings';
+import {
+  getExamCategories,
+  getExams,
+  getSiteSettings,
+  getUniversityCourses,
+} from '@/lib/cachedData';
 import { getMemoryRescueSummary } from '@/lib/memoryRescue';
 import { getUserAccessState } from '@/lib/server-access';
 import { getCategoryPassKey, getCoursePassKey } from '@/lib/pass-access';
@@ -93,11 +98,10 @@ export default async function DashboardPage({ searchParams }) {
     if (goalScope.targetCategoryKeys.length > 0) {
       queries.push(
         (async () => {
-          const { data: catRows } = await withTimeout(
-            supabase.from('exam_categories').select('id, slug'),
-            5000,
-            { data: [] }
-          );
+          const [catRows, allExams] = await Promise.all([
+            getExamCategories(),
+            getExams(),
+          ]);
           const catIds = (catRows ?? [])
             .filter((c) =>
               goalScope.targetCategoryKeys.includes(normalizeCategoryKey(c.slug))
@@ -105,12 +109,11 @@ export default async function DashboardPage({ searchParams }) {
             .map((c) => c.id);
           if (catIds.length === 0) return [];
 
-          const { data: examRows } = await withTimeout(
-            supabase.from('exams').select('id').in('category_id', catIds),
-            5000,
-            { data: [] }
-          );
-          const examIds = (examRows ?? []).map((e) => e.id).filter(Boolean);
+          const catIdSet = new Set(catIds);
+          const examIds = (allExams ?? [])
+            .filter((e) => catIdSet.has(e.category_id))
+            .map((e) => e.id)
+            .filter(Boolean);
           if (examIds.length === 0) return [];
 
           const res = await withTimeout(
@@ -121,7 +124,7 @@ export default async function DashboardPage({ searchParams }) {
               .in('exam_id', examIds)
               .order('test_type', { ascending: true })
               .order('created_at', { ascending: false })
-              .limit(1000),
+              .limit(150),
             8000,
             { data: [], error: null }
           );
@@ -133,15 +136,9 @@ export default async function DashboardPage({ searchParams }) {
     if (goalScope.targetCourseKey) {
       queries.push(
         (async () => {
-          const { data: courseRow } = await withTimeout(
-            supabase
-              .from('university_courses')
-              .select('id')
-              .eq('slug', goalScope.targetCourseKey)
-              .maybeSingle(),
-            5000,
-            { data: null }
-          );
+          const courses = await getUniversityCourses();
+          const courseRow =
+            courses.find((c) => c.slug === goalScope.targetCourseKey) || null;
           if (!courseRow?.id) return [];
 
           const { data: semRows } = await withTimeout(

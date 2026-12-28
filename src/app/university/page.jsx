@@ -11,7 +11,7 @@ import {
   toSlug,
 } from '@/lib/explorerData';
 
-export const dynamic = 'force-dynamic';
+export const revalidate = 3600;
 
 export const metadata = {
   title: 'University Courses Explorer (NEP-2020) | ReeMock',

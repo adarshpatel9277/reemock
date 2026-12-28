@@ -1,72 +1,29 @@
 import PyqLibraryClient from '@/components/PyqLibraryClient';
 import FeatureDisabledNotice from '@/components/FeatureDisabledNotice';
-import { getSiteSettings } from '@/lib/siteSettings';
-import { createPublicClient } from '@/lib/supabase/public';
+import {
+  getCachedPyqMocks,
+  getExams,
+  getSiteSettings,
+  getUniversityCourses,
+} from '@/lib/cachedData';
 import { createClient, getCachedUser } from '@/lib/supabase/server';
 import { getActiveEnrollments, hasContentAccess } from '@/lib/access';
 import { getCategoryPassKey, getCoursePassKey } from '@/lib/pass-access';
 import { withTimeout } from '@/lib/async';
 
-export const dynamic = 'force-dynamic';
-
-const PYQ_SELECT_FULL =
-  'id, exam_id, batch_id, university_subject_id, subject_name, title, test_type, year, shift, duration_minutes, positive_marks, negative_marks, is_free, exams(id, name, slug, exam_categories(slug)), university_subjects(id, name, slug, university_semesters(semester_number, university_courses(id, name, short_code, slug))), mock_test_questions(count)';
-
-const PYQ_SELECT_PLAIN =
-  'id, exam_id, batch_id, university_subject_id, subject_name, title, test_type, year, shift, duration_minutes, positive_marks, negative_marks, is_free, exams(id, name, slug, exam_categories(slug))';
-
-async function fetchPyqMocksSafely(db) {
-  if (!db) return [];
-
-  try {
-    const richRes = await withTimeout(
-      db
-        .from('mock_tests')
-        .select(PYQ_SELECT_FULL)
-        .eq('is_published', true)
-        .or('test_type.eq.pyq_mock,year.not.is.null')
-        .order('year', { ascending: false, nullsFirst: false })
-        .order('created_at', { ascending: false }),
-      8000,
-      { data: null, error: { message: 'Timed out' } }
-    );
-    if (!richRes?.error && Array.isArray(richRes?.data)) {
-      return richRes.data;
-    }
-  } catch {
-    // Fall back to plain query below
-  }
-
-  try {
-    const plainRes = await withTimeout(
-      db
-        .from('mock_tests')
-        .select(PYQ_SELECT_PLAIN)
-        .eq('is_published', true)
-        .or('test_type.eq.pyq_mock,year.not.is.null')
-        .order('year', { ascending: false, nullsFirst: false }),
-      8000,
-      { data: [], error: null }
-    );
-    return Array.isArray(plainRes?.data) ? plainRes.data : [];
-  } catch {
-    return [];
-  }
-}
+export const revalidate = 3600;
 
 export default async function PyqPage({ searchParams }) {
   const [resolvedSearch, settings] = await Promise.all([
     searchParams.catch?.(() => ({})) ?? Promise.resolve(searchParams || {}),
-    getSiteSettings().catch(() => ({})),
+    getSiteSettings(),
   ]);
 
   if (settings?.feature_flags?.pyq_library_enabled === false) {
     return <FeatureDisabledNotice title="PYQ Library" />;
   }
 
-  const publicDb = createPublicClient();
   let activeEnrollments = [];
-
   try {
     const user = await getCachedUser();
     if (user?.id) {
@@ -82,49 +39,17 @@ export default async function PyqPage({ searchParams }) {
     activeEnrollments = [];
   }
 
-  const [pyqSettled, examsSettled, coursesSettled] = await Promise.allSettled([
-    fetchPyqMocksSafely(publicDb),
-    publicDb
-      ? withTimeout(
-          publicDb
-            .from('exams')
-            .select('id, name, slug')
-            .eq('is_active', true)
-            .order('name', { ascending: true }),
-          6000,
-          { data: [], error: null }
-        )
-      : Promise.resolve({ data: [], error: null }),
-    publicDb
-      ? withTimeout(
-          publicDb
-            .from('university_courses')
-            .select('id, name, short_code, slug')
-            .eq('is_active', true)
-            .order('sort_order', { ascending: true }),
-          6000,
-          { data: [], error: null }
-        )
-      : Promise.resolve({ data: [], error: null }),
+  const [rawPyqs, examsData, coursesData] = await Promise.all([
+    getCachedPyqMocks(),
+    getExams(),
+    getUniversityCourses(),
   ]);
-
-  const rawPyqs =
-    pyqSettled.status === 'fulfilled' && Array.isArray(pyqSettled.value)
-      ? pyqSettled.value
-      : [];
-  const examsData =
-    examsSettled.status === 'fulfilled' && !examsSettled.value?.error
-      ? examsSettled.value?.data ?? []
-      : [];
-  const coursesData =
-    coursesSettled.status === 'fulfilled' && !coursesSettled.value?.error
-      ? coursesSettled.value?.data ?? []
-      : [];
 
   const papers = rawPyqs.map((test) => {
     const embeddedCourse =
       test?.university_subjects?.university_semesters?.university_courses || null;
-    const semNum = test?.university_subjects?.university_semesters?.semester_number || null;
+    const semNum =
+      test?.university_subjects?.university_semesters?.semester_number || null;
     const courseLabel =
       embeddedCourse?.short_code || embeddedCourse?.name || '';
     const examLabel = test?.exams?.name || '';

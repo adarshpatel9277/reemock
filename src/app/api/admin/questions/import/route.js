@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import { revalidatePath } from 'next/cache';
+import { revalidatePath, revalidateTag } from 'next/cache';
 import { requireAdminApi } from '@/lib/adminAuth';
 import { extractMissingColumnName } from '@/lib/dbSafe';
 import { bulkAddQuestionExamMappings } from '@/lib/questionSharing';
@@ -134,6 +134,8 @@ export async function POST(request) {
       summary: `Imported ${insertedIds.length} questions (${skippedDuplicates} duplicates skipped) mapped to ${examIds.length} exam(s) as "${targetStatus}"`,
     });
 
+    revalidateTag('mock-tests', { expire: 0 });
+    revalidateTag('catalog', { expire: 0 });
     revalidatePath('/admin/questions');
     revalidatePath('/practice');
 

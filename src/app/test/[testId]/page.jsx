@@ -83,7 +83,12 @@ export default async function TestPage({ params, searchParams }) {
   const serverRead = fallback ?? supabase;
 
   const TEST_META_SELECT =
-    '*, exams(slug, name, exam_categories(slug, name)), university_subjects(name, university_semesters(semester_number, university_courses(slug, short_code, name)))';
+    'id, title, exam_id, batch_id, university_subject_id, duration_minutes, positive_marks, negative_marks, cutoff_marks, is_free, is_published, is_live, live_starts_at, live_ends_at, sectional_timing_enabled, sectional_locking_enabled, section_durations, shuffle_questions, shuffle_options, exams(slug, name, exam_categories(slug, name)), university_subjects(name, university_semesters(semester_number, university_courses(slug, short_code, name)))';
+  const TEST_META_FALLBACK_SELECT =
+    'id, title, exam_id, batch_id, duration_minutes, positive_marks, negative_marks, is_free, is_published, is_live, live_starts_at, live_ends_at';
+  const QUESTION_CBT_SELECT =
+    'id, test_id, section_name, chapter_name, question_order, question_en, question_hi, options_en, options_hi, image_url, video_solution_url, passage_en, passage_hi, estimated_seconds';
+  const QUESTION_CBT_REATTEMPT_SELECT = `${QUESTION_CBT_SELECT}, correct_option`;
 
   // Fetch test metadata and access state FIRST — never fetch questions before authorization.
   const [testRes, accessState, activeEnrollments] = await Promise.all([
@@ -100,7 +105,7 @@ export default async function TestPage({ params, searchParams }) {
   if (testRes.error) {
     const retry = await serverRead
       .from('mock_tests')
-      .select('*')
+      .select(TEST_META_FALLBACK_SELECT)
       .eq('id', testId)
       .maybeSingle();
     test = retry.data ?? null;
@@ -179,7 +184,11 @@ export default async function TestPage({ params, searchParams }) {
     prevAnswersRes,
     challengeRes,
   ] = await Promise.all([
-    fetchQuestionsForTest(serverRead, testId, '*'),
+    fetchQuestionsForTest(
+      serverRead,
+      testId,
+      fromAttemptId ? QUESTION_CBT_REATTEMPT_SELECT : QUESTION_CBT_SELECT
+    ),
     supabase.from('bookmarks').select('question_id').eq('user_id', user.id),
     fromAttemptId
       ? supabase

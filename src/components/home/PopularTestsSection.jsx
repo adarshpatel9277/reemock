@@ -97,6 +97,7 @@ export default function PopularTestsSection({ tests = [] }) {
 
                 <Link
                   href={`/test/${test.id}`}
+                  prefetch={false}
                   className="mt-4 inline-flex w-full items-center justify-center gap-1.5 rounded-md bg-[#FF6B00] px-4 py-2 text-xs font-semibold text-white transition hover:bg-[#EA580C]"
                 >
                   <span>Start Test</span>

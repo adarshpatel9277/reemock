@@ -1,7 +1,8 @@
-import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
-import { createClient } from '@/lib/supabase/server';
+import { getCachedSitemapData } from '@/lib/cachedData';
 
 const BASE_URL = 'https://www.reemock.site';
+
+export const revalidate = 86400;
 
 export default async function sitemap() {
   const staticRoutes = [
@@ -29,21 +30,7 @@ export default async function sitemap() {
   }));
 
   try {
-    const db = hasServiceRoleKey()
-      ? createAdminClient()
-      : await createClient();
-    const [{ data: categories }, { data: exams }, { data: courses }] =
-      await Promise.all([
-        db.from('exam_categories').select('slug'),
-        db
-          .from('exams')
-          .select('slug, exam_categories(slug)')
-          .eq('is_active', true),
-        db
-          .from('university_courses')
-          .select('slug')
-          .eq('is_active', true),
-      ]);
+    const { categories, exams, courses } = await getCachedSitemapData();
 
     const categoryRoutes = (categories ?? [])
       .filter((c) => Boolean(c.slug))
@@ -57,8 +44,8 @@ export default async function sitemap() {
     const examRoutes = (exams ?? [])
       .filter((e) => Boolean(e.slug))
       .map((e) => ({
-        url: e.exam_categories?.slug
-          ? `${BASE_URL}/exams/${e.exam_categories.slug}/${e.slug}`
+        url: e.categorySlug
+          ? `${BASE_URL}/exams/${e.categorySlug}/${e.slug}`
           : `${BASE_URL}/exams/${e.slug}`,
         lastModified: new Date(),
         changeFrequency: 'weekly',

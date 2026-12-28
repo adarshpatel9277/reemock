@@ -106,19 +106,8 @@ export async function getQuestionCountsByTestId(db, testIds = null) {
         }
       });
     } else {
-      const [directRes, junctionRes] = await Promise.allSettled([
-        db.from('questions').select('id, test_id').not('test_id', 'is', null).limit(1000),
-        db.from('mock_test_questions').select('question_id, test_id').limit(1000),
-      ]);
-
-      if (directRes.status === 'fulfilled' && !directRes.value?.error) {
-        (directRes.value.data ?? []).forEach((row) => track(row.test_id, row.id));
-      }
-      if (junctionRes.status === 'fulfilled' && !junctionRes.value?.error) {
-        (junctionRes.value.data ?? []).forEach((row) =>
-          track(row.test_id, row.question_id)
-        );
-      }
+      // Never scan 1000-row unindexed tables when no testIds filter is provided.
+      return countMap;
     }
 
     seenPerTest.forEach((set, testId) => {

@@ -9,16 +9,17 @@ import {
   buildPyqCards,
   canonicalSlug,
   formatSemesterSlug,
-  getCachedUniversityExplorerData,
+  getUniversityCatalogMeta,
+  getUniversitySemesterExplorerData,
   matchesSlug,
   parseSemesterNumber,
 } from '@/lib/explorerData';
 
-export const dynamic = 'force-dynamic';
+export const revalidate = 3600;
 
 export async function generateMetadata({ params }) {
   const { course, semester } = await params;
-  const { courses, semesters } = await getCachedUniversityExplorerData();
+  const { courses, semesters } = await getUniversityCatalogMeta();
   const courseRow = courses.find((c) =>
     matchesSlug(c, course, [c.short_code, c.name])
   );
@@ -47,16 +48,7 @@ export default async function UniversitySemesterPage({ params, searchParams }) {
     searchParams,
   ]);
 
-  const {
-    courses,
-    semesters,
-    subjects,
-    theoryQuestions,
-    mocks,
-    pyqMocks,
-    questionCountMap,
-    slotsIndex,
-  } = await getCachedUniversityExplorerData();
+  const { courses, semesters, subjects } = await getUniversityCatalogMeta();
 
   const courseRow = courses.find((c) =>
     matchesSlug(c, course, [c.short_code, c.name])
@@ -77,7 +69,13 @@ export default async function UniversitySemesterPage({ params, searchParams }) {
   const semSlug = formatSemesterSlug(semRow.semester_number);
   const isEven = semRow.semester_number % 2 === 0 || semRow.exam_mode === 'mcq';
   const semSubjectsRaw = subjects.filter((s) => s.semester_id === semRow.id);
-  const semSubjectIdSet = new Set(semSubjectsRaw.map((s) => s.id));
+  const semSubjectIds = semSubjectsRaw.map((s) => s.id);
+  const semSubjectIdSet = new Set(semSubjectIds);
+
+  const { mocks, pyqMocks, theoryQuestions, questionCountMap, slotsIndex } =
+    await getUniversitySemesterExplorerData(semSubjectIds, {
+      includeTheory: !isEven,
+    });
 
   const semSubjects = semSubjectsRaw.map((s) => {
     const slug = canonicalSlug(s.slug, s.name);

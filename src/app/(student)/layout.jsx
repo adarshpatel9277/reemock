@@ -9,7 +9,7 @@ export default async function StudentLayout({ children }) {
 
   return (
     <div className="flex min-h-screen flex-col overflow-x-clip bg-[#F8FAFC] text-[#0E1324]">
-      <Navbar />
+      <Navbar useServerAuth={true} />
       {user && (
         <>
           <SingleDeviceGuard userId={user.id} role={role} />

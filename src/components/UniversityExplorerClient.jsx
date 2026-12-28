@@ -70,6 +70,7 @@ export default function UniversityExplorerClient({ courses = [] }) {
               <Link
                 key={course.id}
                 href={`/university/${slug}`}
+                prefetch={false}
                 className="group flex flex-col justify-between rounded-lg border border-[#E2E8F0] bg-white p-5 text-left shadow-xs transition hover:border-[#FF6B00]/70 hover:shadow-md"
               >
                 <div>

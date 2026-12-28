@@ -5,6 +5,8 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { Wrench } from 'lucide-react';
 import { DEFAULT_SITE_SETTINGS } from '@/lib/siteSettingsDefaults';
+import { useAuth } from '@/context/AuthContext';
+import { isAdminOrOwner } from '@/lib/rbac';
 
 const SiteSettingsContext = createContext(DEFAULT_SITE_SETTINGS);
 
@@ -29,9 +31,11 @@ export default function SiteSettingsProvider({
   children,
 }) {
   const pathname = usePathname() || '/';
+  const { role } = useAuth();
   const inMaintenance = Boolean(settings?.feature_flags?.maintenance_mode);
+  const effectiveIsAdmin = isAdmin || (inMaintenance && isAdminOrOwner(role));
   const bypass =
-    isAdmin ||
+    effectiveIsAdmin ||
     BYPASS_MAINTENANCE_PREFIXES.some(
       (p) => pathname === p || pathname.startsWith(`${p}/`)
     );

@@ -1,20 +1,21 @@
 'use client';
 
 import { useEffect, useRef } from 'react';
-import { usePathname, useRouter } from 'next/navigation';
+import { useRouter } from 'next/navigation';
 import { createClient } from '@/lib/supabase/client';
 import { isStaffRole } from '@/lib/rbac';
 
 const STORAGE_KEY = 'nullmock_device_token';
+const CHECK_THROTTLE_MS = 60_000;
 
 function isStaff(role) {
   return isStaffRole(role);
 }
 
 export default function SingleDeviceGuard({ userId, role }) {
-  const pathname = usePathname();
   const router = useRouter();
   const checkingRef = useRef(false);
+  const lastCheckRef = useRef(0);
 
   useEffect(() => {
     if (!userId || isStaff(role) || typeof window === 'undefined') {
@@ -23,9 +24,14 @@ export default function SingleDeviceGuard({ userId, role }) {
 
     let cancelled = false;
 
-    async function verifyOrClaim() {
+    async function verifyOrClaim(force = false) {
       if (checkingRef.current || cancelled) return;
+      const now = Date.now();
+      if (!force && lastCheckRef.current && now - lastCheckRef.current < CHECK_THROTTLE_MS) {
+        return;
+      }
       checkingRef.current = true;
+      lastCheckRef.current = now;
 
       try {
         let localToken = '';
@@ -84,14 +90,15 @@ export default function SingleDeviceGuard({ userId, role }) {
       }
     }
 
-    verifyOrClaim();
-    window.addEventListener('focus', verifyOrClaim);
+    const handleFocus = () => verifyOrClaim(false);
+    verifyOrClaim(true);
+    window.addEventListener('focus', handleFocus);
 
     return () => {
       cancelled = true;
-      window.removeEventListener('focus', verifyOrClaim);
+      window.removeEventListener('focus', handleFocus);
     };
-  }, [userId, role, pathname, router]);
+  }, [userId, role, router]);
 
   return null;
 }

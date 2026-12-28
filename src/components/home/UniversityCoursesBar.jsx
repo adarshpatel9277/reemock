@@ -60,7 +60,7 @@ export default function UniversityCoursesBar({ courses = [] }) {
                 <Link
                   key={course.slug}
                   href={`/university/${encodeURIComponent(course.slug)}`}
-                  prefetch={true}
+                  prefetch={false}
                   className="group flex min-w-[104px] shrink-0 flex-col items-center justify-center gap-1.5 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-3 text-center transition hover:border-[#FF6B00]/70 hover:bg-[#FFF7ED]/50 hover:shadow-xs lg:min-w-0"
                 >
                   <Icon className="h-5 w-5 text-[#0E1324] transition group-hover:text-[#FF6B00]" />
@@ -73,7 +73,7 @@ export default function UniversityCoursesBar({ courses = [] }) {
 
             <Link
               href="/university"
-              prefetch={true}
+              prefetch={false}
               className="group flex min-w-[104px] shrink-0 flex-col items-center justify-center gap-1.5 rounded-md border border-[#E2E8F0] bg-[#F3F8FF] px-3 py-3 text-center text-[#0E1324] transition hover:border-[#FF6B00] hover:bg-[#FFF7ED] lg:min-w-0"
             >
               <GraduationCap className="h-5 w-5 text-[#0E1324] transition group-hover:text-[#FF6B00]" />

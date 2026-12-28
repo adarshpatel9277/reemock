@@ -375,6 +375,7 @@ export default function PyqLibraryClient({
                 ) : (
                   <Link
                     href="/batches"
+                    prefetch={false}
                     className="inline-flex w-full items-center justify-center gap-2 rounded-md border border-amber-200 bg-amber-50 px-4 py-2.5 text-xs font-bold text-amber-800 transition hover:bg-amber-100"
                   >
                     <Lock className="h-3.5 w-3.5" />

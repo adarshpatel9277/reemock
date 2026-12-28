@@ -9,7 +9,7 @@ import {
 } from 'lucide-react';
 import { createClient, getCachedUser } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
-import { getSiteSettings } from '@/lib/siteSettings';
+import { getCachedMockTestsByFilter, getSiteSettings } from '@/lib/cachedData';
 import FeatureDisabledNotice from '@/components/FeatureDisabledNotice';
 import EmptyStateGraphic from '@/components/graphics/EmptyStateGraphic';
 
@@ -21,43 +21,28 @@ export default async function DailyQuizPage() {
     return <FeatureDisabledNotice title="Daily Quiz" />;
   }
 
-  const [supabase, user] = await Promise.all([
+  const [supabase, user, rawQuizzes] = await Promise.all([
     createClient(),
     getCachedUser(),
+    getCachedMockTestsByFilter({
+      isDailyQuiz: true,
+      includeExamMeta: true,
+      includeQuestionCount: true,
+      limit: 50,
+    }),
   ]);
   const fallback = hasServiceRoleKey() ? createAdminClient() : null;
-
-  let { data: quizzes, error } = await supabase
-    .from('mock_tests')
-    .select(
-      'id, title, duration_minutes, positive_marks, negative_marks, created_at, exams(name, slug)'
-    )
-    .eq('is_published', true)
-    .eq('is_daily_quiz', true)
-    .order('created_at', { ascending: false });
-
-  if (error && fallback) {
-    const retry = await fallback
-      .from('mock_tests')
-      .select(
-        'id, title, duration_minutes, positive_marks, negative_marks, created_at, exams(name, slug)'
-      )
-      .eq('is_published', true)
-      .eq('is_daily_quiz', true)
-      .order('created_at', { ascending: false });
-    quizzes = retry.data ?? [];
-  }
-
-  const rawQuizzes = quizzes ?? [];
   const countClient = fallback ?? supabase;
 
   const [counts, userAttemptsRes] = await Promise.all([
     Promise.all(
       rawQuizzes.map((q) =>
-        countClient
-          .from('questions')
-          .select('id', { count: 'exact', head: true })
-          .eq('test_id', q.id)
+        Array.isArray(q.mock_test_questions) && q.mock_test_questions[0]?.count
+          ? Promise.resolve({ count: Number(q.mock_test_questions[0].count) })
+          : countClient
+              .from('questions')
+              .select('id', { count: 'exact', head: true })
+              .eq('test_id', q.id)
       )
     ),
     user && rawQuizzes.length > 0
@@ -152,6 +137,7 @@ export default async function DailyQuizPage() {
                   <div className="mt-5 flex gap-2">
                     <Link
                       href={`/test/${quiz.id}/result/${completedAttempt.id}`}
+                      prefetch={false}
                       className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-md border border-slate-200 bg-[#F8FAFC] px-3 py-2 text-xs font-semibold text-[#0E1324] hover:border-slate-300"
                     >
                       <Award className="h-3.5 w-3.5" />
@@ -159,6 +145,7 @@ export default async function DailyQuizPage() {
                     </Link>
                     <Link
                       href={`/test/${quiz.id}`}
+                      prefetch={false}
                       style={{ backgroundColor: 'var(--brand-accent, #FF6B00)' }}
                       className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-md px-3 py-2 text-xs font-semibold text-white hover:opacity-95"
                     >
@@ -169,6 +156,7 @@ export default async function DailyQuizPage() {
                 ) : (
                   <Link
                     href={`/test/${quiz.id}`}
+                    prefetch={false}
                     style={{ backgroundColor: 'var(--brand-accent, #FF6B00)' }}
                     className="mt-5 inline-flex items-center justify-center gap-2 rounded-md px-4 py-2.5 text-sm font-semibold text-white hover:opacity-95"
                   >

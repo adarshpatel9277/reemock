@@ -559,6 +559,7 @@ export default function ExplorerModeView({
                   <Link
                     key={subj.id}
                     href={`${subjectHrefBase}/${subj.slug}`}
+                    prefetch={false}
                     className="group flex flex-col justify-between rounded-lg border border-[#E2E8F0] bg-white p-5 shadow-xs transition hover:border-[#FF6B00] hover:shadow-md"
                   >
                     <div>

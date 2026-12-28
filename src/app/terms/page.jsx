@@ -8,7 +8,7 @@ import {
   SUPPORT_EMAIL,
 } from '@/lib/site-config';
 
-export const dynamic = 'force-dynamic';
+export const revalidate = 86400;
 
 export const generateMetadata = () => ({
   title: `Terms & Conditions | ${SITE_NAME}`,

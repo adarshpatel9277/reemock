@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import { revalidatePath } from 'next/cache';
+import { revalidatePath, revalidateTag } from 'next/cache';
 import { requireAdminApi } from '@/lib/adminAuth';
 import { runWithColumnFallback } from '@/lib/dbSafe';
 import {
@@ -169,6 +169,8 @@ export async function POST(request) {
       summary: `Executed bulk "${action}" on ${targetIds.length} question(s)`,
     });
 
+    revalidateTag('mock-tests', { expire: 0 });
+    revalidateTag('catalog', { expire: 0 });
     revalidatePath('/admin/questions');
     revalidatePath('/practice');
     return NextResponse.json({ affected: targetIds.length, action });

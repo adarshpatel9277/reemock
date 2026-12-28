@@ -4,12 +4,12 @@ import {
   createContext,
   useCallback,
   useContext,
-  useEffect,
   useMemo,
   useState,
 } from 'react';
 import { useRouter } from 'next/navigation';
 import PaywallModal from '@/components/PaywallModal';
+import { useAuth } from '@/context/AuthContext';
 import { canAccessTargetOrAny } from '@/lib/pass-access';
 
 const AccessContext = createContext({
@@ -31,8 +31,7 @@ export default function AccessProvider({
   upiPayeeName = 'ReeMock',
 }) {
   const router = useRouter();
-  const [accessState, setAccessState] = useState(null);
-  const [loading, setLoading] = useState(true);
+  const { accessState, loading, refreshAuth } = useAuth();
   const [paywall, setPaywall] = useState({
     isOpen: false,
     requiredPassKey: null,
@@ -40,22 +39,8 @@ export default function AccessProvider({
   });
 
   const refreshAccess = useCallback(async () => {
-    try {
-      const res = await fetch('/api/access/me', { cache: 'no-store' });
-      if (!res.ok) return null;
-      const data = await res.json();
-      setAccessState(data);
-      return data;
-    } catch {
-      return null;
-    } finally {
-      setLoading(false);
-    }
-  }, []);
-
-  useEffect(() => {
-    refreshAccess();
-  }, [refreshAccess]);
+    return refreshAuth({ force: true });
+  }, [refreshAuth]);
 
   const openPaywall = useCallback(({ requiredPassKey = null, targetTitle = '' } = {}) => {
     setPaywall({

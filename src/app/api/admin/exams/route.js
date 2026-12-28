@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import { revalidatePath } from 'next/cache';
+import { revalidatePath, revalidateTag } from 'next/cache';
 import { requireAdminApi } from '@/lib/adminAuth';
 import { runWithColumnFallback } from '@/lib/dbSafe';
 import { logAdminAction } from '@/lib/auditLog';
@@ -67,6 +67,7 @@ export async function POST(request) {
         entityId: data.id,
         summary: `Created exam category "${name}"`,
       });
+      revalidateTag('catalog', { expire: 0 });
       revalidatePath('/', 'layout');
       return NextResponse.json({ category: data }, { status: 201 });
     }
@@ -117,6 +118,7 @@ export async function POST(request) {
       entityId: data.id,
       summary: `Created exam "${name}"`,
     });
+    revalidateTag('catalog', { expire: 0 });
     revalidatePath('/', 'layout');
     return NextResponse.json({ exam: data }, { status: 201 });
   } catch {
@@ -157,6 +159,7 @@ export async function PATCH(request) {
       if (error) {
         return NextResponse.json({ error: error.message }, { status: 500 });
       }
+      revalidateTag('catalog', { expire: 0 });
       revalidatePath('/', 'layout');
       return NextResponse.json({ category: data });
     }
@@ -217,6 +220,7 @@ export async function PATCH(request) {
       entityId: data.id,
       summary: `Updated exam "${data.name}"`,
     });
+    revalidateTag('catalog', { expire: 0 });
     revalidatePath('/', 'layout');
     revalidatePath(`/exams/${data.slug}`);
     return NextResponse.json({ exam: data });
@@ -244,6 +248,7 @@ export async function DELETE(request) {
     if (error) {
       return NextResponse.json({ error: error.message }, { status: 500 });
     }
+    revalidateTag('catalog', { expire: 0 });
     revalidatePath('/', 'layout');
     return NextResponse.json({ deleted: true });
   } catch {

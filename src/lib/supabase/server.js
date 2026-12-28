@@ -49,26 +49,12 @@ async function fetchProfileSafely(client, userId) {
   try {
     const first = await client
       .from('profiles')
-      .select('*')
+      .select(PROFILE_SELECT_FULL)
       .eq('id', userId)
       .maybeSingle();
 
     if (!first.error) {
       return { data: first.data ?? null, error: null };
-    }
-  } catch {
-    // Fall back below
-  }
-
-  try {
-    const second = await client
-      .from('profiles')
-      .select(PROFILE_SELECT_FULL)
-      .eq('id', userId)
-      .maybeSingle();
-
-    if (!second.error) {
-      return { data: second.data ?? null, error: null };
     }
   } catch {
     // Fall back below

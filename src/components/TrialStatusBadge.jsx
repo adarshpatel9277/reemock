@@ -1,28 +1,12 @@
 'use client';
 
-import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { CheckCircle2, Clock, Sparkles } from 'lucide-react';
+import { useAuth } from '@/context/AuthContext';
 
 export default function TrialStatusBadge({ initialAccess = null }) {
-  const [access, setAccess] = useState(initialAccess);
-
-  useEffect(() => {
-    let cancelled = false;
-
-    fetch('/api/access/me', { cache: 'no-store' })
-      .then((res) => (res.ok ? res.json() : null))
-      .then((data) => {
-        if (!cancelled && data) setAccess(data);
-      })
-      .catch(() => {
-        // Keep initial SSR state if refresh fails
-      });
-
-    return () => {
-      cancelled = true;
-    };
-  }, []);
+  const { accessState } = useAuth();
+  const access = accessState?.authenticated ? accessState : initialAccess;
 
   if (!access?.authenticated || access.isAdmin || access.hasLegacyAllAccess) {
     return null;

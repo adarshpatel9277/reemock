@@ -11,17 +11,16 @@ import {
   getCategoryPassKey,
   getCoursePassKey,
 } from '@/lib/pass-access';
-import { createPublicClient } from '@/lib/supabase/public';
+import { getPassPlans } from '@/lib/cachedData';
 
 export async function getActivePassPlans(dbOverride = null) {
-  const db =
-    dbOverride ||
-    (hasServiceRoleKey() ? createAdminClient() : createPublicClient());
-  if (!db) return [];
+  if (!dbOverride) {
+    return getPassPlans();
+  }
 
   try {
     const res = await withTimeout(
-      db
+      dbOverride
         .from('pass_plans')
         .select(
           'id, pass_key, pass_group, title, description, target_slug, price_inr, validity_days, is_active, sort_order'

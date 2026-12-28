@@ -294,6 +294,7 @@ export default function MocksCatalogClient({
 
               <Link
                 href={`/test/${test.id}`}
+                prefetch={false}
                 style={{ backgroundColor: 'var(--brand-accent, #FF6B00)' }}
                 className="mt-5 inline-flex items-center justify-center gap-2 rounded-md px-4 py-2.5 text-sm font-semibold text-white shadow-xs transition hover:opacity-95"
               >

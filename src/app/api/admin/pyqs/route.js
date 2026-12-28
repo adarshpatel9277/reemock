@@ -1,9 +1,10 @@
 import { NextResponse } from 'next/server';
-import { revalidatePath } from 'next/cache';
+import { revalidatePath, revalidateTag } from 'next/cache';
 import { requireAdminApi } from '@/lib/adminAuth';
 import { logAdminAction } from '@/lib/auditLog';
 
 function revalidatePyqRoutes() {
+  revalidateTag('mock-tests', { expire: 0 });
   revalidatePath('/pyq');
   revalidatePath('/admin/pyqs');
   revalidatePath('/exams');

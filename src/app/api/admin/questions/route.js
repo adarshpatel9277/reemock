@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import { revalidatePath } from 'next/cache';
+import { revalidatePath, revalidateTag } from 'next/cache';
 import { requireAdminApi } from '@/lib/adminAuth';
 import { runWithColumnFallback } from '@/lib/dbSafe';
 import {
@@ -11,6 +11,8 @@ import { logAdminAction } from '@/lib/auditLog';
 import { PRIVATE_NO_STORE_HEADERS, safeErrorResponse } from '@/lib/security';
 
 function revalidateBankRoutes() {
+  revalidateTag('mock-tests', { expire: 0 });
+  revalidateTag('catalog', { expire: 0 });
   revalidatePath('/admin/questions');
   revalidatePath('/admin/mocks');
   revalidatePath('/practice');
