@@ -14,6 +14,9 @@ import {
   XCircle,
 } from 'lucide-react';
 import EmptyStateGraphic from '@/components/graphics/EmptyStateGraphic';
+import AdminPaginationBar from '@/components/AdminPaginationBar';
+
+const PAYMENTS_PAGE_SIZE = 25;
 
 const STATUS_PRIORITY = {
   pending: 0,
@@ -57,6 +60,7 @@ export default function AdminPaymentsClient({
   const router = useRouter();
   const [requests, setRequests] = useState(() => sortRequests(initialRequests));
   const [activeFilter, setActiveFilter] = useState('pending');
+  const [page, setPage] = useState(1);
   const [busyId, setBusyId] = useState(null);
   const [copiedId, setCopiedId] = useState(null);
   const [feedback, setFeedback] = useState({ type: '', text: '' });
@@ -96,6 +100,13 @@ export default function AdminPaymentsClient({
     if (activeFilter === 'all') return requests;
     return requests.filter((r) => r.status === activeFilter);
   }, [requests, activeFilter]);
+
+  const totalPages = Math.max(1, Math.ceil(filteredRequests.length / PAYMENTS_PAGE_SIZE));
+  const safePage = Math.min(page, totalPages);
+  const pagedRequests = filteredRequests.slice(
+    (safePage - 1) * PAYMENTS_PAGE_SIZE,
+    safePage * PAYMENTS_PAGE_SIZE
+  );
 
   async function handleCopyUtr(row) {
     try {
@@ -258,7 +269,10 @@ export default function AdminPaymentsClient({
               <button
                 key={f.key}
                 type="button"
-                onClick={() => setActiveFilter(f.key)}
+                onClick={() => {
+                  setActiveFilter(f.key);
+                  setPage(1);
+                }}
                 className={`inline-flex items-center gap-1.5 rounded-full border px-3.5 py-1.5 text-xs font-bold transition ${
                   isActive
                     ? 'border-[#0E1324] bg-[#0E1324] text-white'
@@ -333,7 +347,7 @@ export default function AdminPaymentsClient({
                 </tr>
               </thead>
               <tbody className="divide-y divide-slate-100">
-                {filteredRequests.map((row) => {
+                {pagedRequests.map((row) => {
                   const isBusy = busyId === row.id;
                   const statusClass =
                     row.status === 'approved'
@@ -440,6 +454,16 @@ export default function AdminPaymentsClient({
                 })}
               </tbody>
             </table>
+          </div>
+          <div className="border-t border-[#E2E8F0] p-3">
+            <AdminPaginationBar
+              page={safePage}
+              totalPages={totalPages}
+              totalCount={filteredRequests.length}
+              pageSize={PAYMENTS_PAGE_SIZE}
+              label="payment requests"
+              onPageChange={setPage}
+            />
           </div>
         </div>
       )}

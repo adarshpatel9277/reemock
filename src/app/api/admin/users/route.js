@@ -1,6 +1,10 @@
 import { NextResponse } from 'next/server';
 import { revalidatePath } from 'next/cache';
 import { requireAdminApi } from '@/lib/adminAuth';
+import {
+  ADMIN_USERS_PAGE_SIZE,
+  fetchAdminUsersPage,
+} from '@/lib/adminUsers';
 import { extendUserEnrollmentByHours } from '@/lib/enrollments';
 import {
   ALL_ROLES,
@@ -9,7 +13,36 @@ import {
 } from '@/lib/rbac';
 import { runWithColumnFallback } from '@/lib/dbSafe';
 import { logAdminAction } from '@/lib/auditLog';
-import { checkRateLimit, safeErrorResponse } from '@/lib/security';
+import { checkRateLimit, PRIVATE_NO_STORE_HEADERS, safeErrorResponse } from '@/lib/security';
+
+export async function GET(request) {
+  try {
+    const auth = await requireAdminApi({ allowTeacher: false });
+    if (auth.error) return auth.error;
+
+    const { searchParams } = new URL(request.url);
+    const page = Math.max(1, Number(searchParams.get('page') || 1) || 1);
+    const pageSize = Math.min(
+      ADMIN_USERS_PAGE_SIZE,
+      Math.max(1, Number(searchParams.get('pageSize') || ADMIN_USERS_PAGE_SIZE))
+    );
+    const q = String(searchParams.get('q') || '').trim();
+    const activity = String(searchParams.get('activity') || 'all');
+    const role = String(searchParams.get('role') || 'all');
+
+    const result = await fetchAdminUsersPage(auth.db, {
+      page,
+      pageSize,
+      q,
+      activity,
+      role,
+    });
+
+    return NextResponse.json(result, { headers: PRIVATE_NO_STORE_HEADERS });
+  } catch {
+    return safeErrorResponse('Failed to load users.', 500);
+  }
+}
 
 export async function PATCH(request) {
   try {

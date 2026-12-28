@@ -10,6 +10,9 @@ import {
   Trash2,
 } from 'lucide-react';
 import AdminReportInspectorModal from '@/components/AdminReportInspectorModal';
+import AdminPaginationBar from '@/components/AdminPaginationBar';
+
+const REPORTS_PAGE_SIZE = 25;
 
 export default function AdminReportsList({
   initialReports,
@@ -18,6 +21,7 @@ export default function AdminReportsList({
   const router = useRouter();
   const [reports, setReports] = useState(initialReports);
   const [filter, setFilter] = useState('open');
+  const [page, setPage] = useState(1);
   const [busyId, setBusyId] = useState(null);
   const [inspectReportId, setInspectReportId] = useState(null);
   const [noticeMsg, setNoticeMsg] = useState('');
@@ -111,6 +115,12 @@ export default function AdminReportsList({
       ? reports
       : reports.filter((r) => (r.status || 'open') === filter)
     : reports;
+  const totalPages = Math.max(1, Math.ceil(visibleReports.length / REPORTS_PAGE_SIZE));
+  const safePage = Math.min(page, totalPages);
+  const pagedReports = visibleReports.slice(
+    (safePage - 1) * REPORTS_PAGE_SIZE,
+    safePage * REPORTS_PAGE_SIZE
+  );
 
   return (
     <section className="space-y-4">
@@ -135,7 +145,10 @@ export default function AdminReportsList({
               <button
                 key={tab.id}
                 type="button"
-                onClick={() => setFilter(tab.id)}
+                onClick={() => {
+                  setFilter(tab.id);
+                  setPage(1);
+                }}
                 className={`rounded-lg px-3 py-1 text-xs font-semibold transition ${
                   filter === tab.id
                     ? 'bg-[#0E1324] text-white'
@@ -162,8 +175,9 @@ export default function AdminReportsList({
       )}
 
       {visibleReports.length > 0 ? (
-        <div className="divide-y divide-slate-100 overflow-hidden rounded-lg border border-slate-200 bg-white shadow-sm">
-          {visibleReports.map((report) => {
+        <div className="overflow-hidden rounded-lg border border-slate-200 bg-white shadow-sm">
+          <div className="divide-y divide-slate-100">
+          {pagedReports.map((report) => {
             const isOpen = (report.status || 'open') === 'open';
             return (
               <div
@@ -255,6 +269,19 @@ export default function AdminReportsList({
               </div>
             );
           })}
+          </div>
+          {visibleReports.length > REPORTS_PAGE_SIZE && (
+            <div className="border-t border-slate-200 p-3">
+              <AdminPaginationBar
+                page={safePage}
+                totalPages={totalPages}
+                totalCount={visibleReports.length}
+                pageSize={REPORTS_PAGE_SIZE}
+                label="reports"
+                onPageChange={setPage}
+              />
+            </div>
+          )}
         </div>
       ) : (
         <div className="rounded-lg border border-dashed border-slate-200 bg-white p-6 text-center text-sm text-slate-500">

@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import { DEFAULT_AVATAR, resolveAvatarSrc } from '@/lib/avatarPresets';
 
 /* eslint-disable @next/next/no-img-element */
 export default function UserAvatar({
@@ -11,6 +12,17 @@ export default function UserAvatar({
 }) {
   const [failedSrc, setFailedSrc] = useState('');
 
+  const pxSize =
+    typeof size === 'number'
+      ? size
+      : size === 'sm'
+        ? 28
+        : size === 'lg'
+          ? 56
+          : size === 'xl'
+            ? 84
+            : 36;
+
   const cleanName = String(name || 'ReeMock').trim();
   const initials =
     cleanName
@@ -19,24 +31,20 @@ export default function UserAvatar({
       .map((w) => w.charAt(0).toUpperCase())
       .join('') || 'RM';
 
-  const trimmedSrc = typeof src === 'string' ? src.trim() : '';
-  const isValidSrc =
-    trimmedSrc.length > 0 &&
-    (/^https?:\/\//i.test(trimmedSrc) || trimmedSrc.startsWith('/'));
+  const resolvedSrc = resolveAvatarSrc(src);
+  const effectiveSrc = failedSrc === resolvedSrc ? DEFAULT_AVATAR : resolvedSrc;
+  const bothFailed = failedSrc === DEFAULT_AVATAR;
 
-  const imgError = failedSrc === trimmedSrc;
-
-  if (isValidSrc && !imgError) {
+  if (!bothFailed) {
     return (
       <span
-        style={{ width: size, height: size }}
+        style={{ width: pxSize, height: pxSize }}
         className={`inline-flex shrink-0 overflow-hidden rounded-full border border-slate-200 bg-slate-100 ${className}`}
       >
         <img
-          src={trimmedSrc}
+          src={effectiveSrc}
           alt={cleanName}
-          referrerPolicy="no-referrer"
-          onError={() => setFailedSrc(trimmedSrc)}
+          onError={() => setFailedSrc(effectiveSrc)}
           className="h-full w-full rounded-full object-cover"
         />
       </span>
@@ -46,10 +54,10 @@ export default function UserAvatar({
   return (
     <span
       style={{
-        width: size,
-        height: size,
+        width: pxSize,
+        height: pxSize,
         backgroundColor: 'var(--brand-primary, #0E1324)',
-        fontSize: Math.max(10, Math.round(size * 0.36)),
+        fontSize: Math.max(10, Math.round(pxSize * 0.36)),
       }}
       className={`inline-flex shrink-0 items-center justify-center rounded-full font-bold text-white ring-2 ring-[#FF6B00]/25 ${className}`}
     >

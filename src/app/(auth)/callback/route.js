@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import { createClient } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
+import { DEFAULT_AVATAR } from '@/lib/avatarPresets';
 
 export async function GET(request) {
   const { searchParams, origin } = new URL(request.url);
@@ -29,9 +30,6 @@ export async function GET(request) {
         const googleName = String(
           user.user_metadata?.full_name || user.user_metadata?.name || ''
         ).trim();
-        const googleAvatar = String(
-          user.user_metadata?.avatar_url || user.user_metadata?.picture || ''
-        ).trim();
 
         const { data: existingProfile } = await db
           .from('profiles')
@@ -43,15 +41,15 @@ export async function GET(request) {
           await db.from('profiles').insert({
             id: user.id,
             full_name: googleName || null,
-            avatar_url: googleAvatar || null,
+            avatar_url: DEFAULT_AVATAR,
           });
         } else {
           const patch = {};
           if (!existingProfile.full_name && googleName) {
             patch.full_name = googleName;
           }
-          if (!existingProfile.avatar_url && googleAvatar) {
-            patch.avatar_url = googleAvatar;
+          if (!existingProfile.avatar_url) {
+            patch.avatar_url = DEFAULT_AVATAR;
           }
           if (Object.keys(patch).length > 0) {
             await db.from('profiles').update(patch).eq('id', user.id);

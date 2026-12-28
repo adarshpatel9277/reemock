@@ -21,11 +21,10 @@ import {
   IndianRupee,
   LayoutGrid,
   Menu,
-  Newspaper,
+  RefreshCw,
   Search,
   ShieldCheck,
   Sliders,
-  Sparkles,
   Tag,
   Target,
   Upload,
@@ -44,14 +43,12 @@ const SEGMENT_LABELS = {
   admin: 'Admin',
   mocks: 'Mock Tests',
   tests: 'Mock Tests',
-  builder: 'Smart Builder',
   university: 'University Courses (NEP)',
   questions: 'Question Bank',
-  import: 'Bulk Import Wizard',
+  import: 'Bulk Import & 50 Slots',
   pyqs: 'PYQ Papers',
   pyq: 'PYQ Papers',
   coverage: 'Syllabus Coverage',
-  'current-affairs': 'Current Affairs',
   reports: 'Question Reports',
   analytics: 'Content Analytics',
   'audit-logs': 'Audit Logs',
@@ -60,7 +57,7 @@ const SEGMENT_LABELS = {
   exams: 'Exams & Hierarchy',
   batches: 'Batches & Pricing',
   coupons: 'Discount Coupons',
-  users: 'Users & 5-Role RBAC',
+  users: 'Users & Roles',
   testimonials: 'Testimonials',
   payments: 'UPI Payments',
 };
@@ -78,9 +75,14 @@ export default function AdminSidebarShell({
   const pathname = usePathname() || '/admin';
   const [mobileOpen, setMobileOpen] = useState(false);
 
-  // Notification center dropdown (#6)
+  // Notification center dropdown (fetched once on mount + manual refresh, zero polling)
   const [notifOpen, setNotifOpen] = useState(false);
+  const [notifData, setNotifData] = useState(null);
+  const [notifLoading, setNotifLoading] = useState(false);
+  const [notifError, setNotifError] = useState('');
   const notifRef = useRef(null);
+  const mobileNotifRef = useRef(null);
+  const notifMountedRef = useRef(false);
 
   // Global Admin Search (#6)
   const [searchTerm, setSearchTerm] = useState('');
@@ -91,7 +93,66 @@ export default function AdminSidebarShell({
 
   const normRole = normalizeRole(role);
   const isAdmin = isAdminOrOwner(normRole);
-  const totalNotifications = Number(openReportsCount) + Number(pendingReviewCount);
+
+  async function fetchNotifications() {
+    setNotifLoading(true);
+    setNotifError('');
+    try {
+      const res = await fetch('/api/admin/notifications', { cache: 'no-store' });
+      const data = await res.json();
+      if (!res.ok) {
+        setNotifError(data?.error || 'Could not load alerts.');
+        return;
+      }
+      setNotifData(data);
+    } catch {
+      setNotifError('Could not load alerts.');
+    } finally {
+      setNotifLoading(false);
+    }
+  }
+
+  useEffect(() => {
+    if (notifMountedRef.current) return;
+    notifMountedRef.current = true;
+    fetchNotifications();
+  }, []);
+
+  const liveOpenReports = notifData?.openReportsCount ?? Number(openReportsCount);
+  const livePendingUpi = notifData?.pendingUpiCount ?? Number(pendingUpiCount);
+  const notificationItems = Array.isArray(notifData?.items)
+    ? notifData.items
+    : [
+        ...(isAdmin
+          ? [
+              {
+                key: 'pending_payments',
+                label: 'Pending UPI Approvals',
+                count: Number(pendingUpiCount),
+                href: '/admin/payments',
+                tone: 'amber',
+              },
+            ]
+          : []),
+        {
+          key: 'open_reports',
+          label: 'Open Question Reports',
+          count: Number(openReportsCount),
+          href: '/admin/reports',
+          tone: 'rose',
+        },
+        {
+          key: 'pending_questions',
+          label: 'Pending Review Questions',
+          count: Number(pendingReviewCount),
+          href: '/admin/questions?status=pending_review',
+          tone: 'amber',
+        },
+      ];
+  const totalNotifications =
+    typeof notifData?.total === 'number'
+      ? notifData.total
+      : notificationItems.reduce((sum, item) => sum + Number(item.count || 0), 0);
 
   const coreLinks = [
     { href: '/admin', label: 'Overview', icon: LayoutGrid, exact: true },
@@ -104,7 +165,7 @@ export default function AdminSidebarShell({
     },
     {
       href: '/admin/questions/import',
-      label: 'Bulk Import Wizard',
+      label: 'Bulk Import & 50 Slots',
       icon: Upload,
     },
     {
@@ -115,14 +176,8 @@ export default function AdminSidebarShell({
     {
       href: '/admin/mocks',
       matchPrefixes: ['/admin/mocks', '/admin/tests'],
-      exactExclude: '/admin/mocks/builder',
       label: 'Mock Tests',
       icon: BookOpen,
-    },
-    {
-      href: '/admin/mocks/builder',
-      label: 'Smart Mock Builder',
-      icon: Sparkles,
     },
     {
       href: '/admin/university',
@@ -136,15 +191,10 @@ export default function AdminSidebarShell({
       icon: FileText,
     },
     {
-      href: '/admin/current-affairs',
-      label: 'Current Affairs',
-      icon: Newspaper,
-    },
-    {
       href: '/admin/reports',
       label: 'Question Reports',
       icon: Flag,
-      badge: openReportsCount > 0 ? openReportsCount : null,
+      badge: liveOpenReports > 0 ? liveOpenReports : null,
     },
   ];
 
@@ -198,7 +248,7 @@ export default function AdminSidebarShell({
       href: '/admin/payments',
       label: 'UPI Payments',
       icon: IndianRupee,
-      badge: pendingUpiCount > 0 ? pendingUpiCount : null,
+      badge: livePendingUpi > 0 ? livePendingUpi : null,
       badgeClassName: 'bg-amber-100 text-amber-800',
     },
   ];
@@ -213,7 +263,11 @@ export default function AdminSidebarShell({
 
   useEffect(() => {
     function handleOutside(e) {
-      if (notifRef.current && !notifRef.current.contains(e.target)) {
+      const insideDesktopNotif =
+        notifRef.current && notifRef.current.contains(e.target);
+      const insideMobileNotif =
+        mobileNotifRef.current && mobileNotifRef.current.contains(e.target);
+      if (!insideDesktopNotif && !insideMobileNotif) {
         setNotifOpen(false);
       }
       if (searchRef.current && !searchRef.current.contains(e.target)) {
@@ -337,18 +391,69 @@ export default function AdminSidebarShell({
           </div>
         </div>
         <div className="flex items-center gap-2">
-          <Link
-            href="/admin/reports"
-            className="relative rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-2 text-[#0E1324]"
-            aria-label="Admin notifications"
-          >
-            <Bell className="h-4 w-4" />
-            {totalNotifications > 0 && (
-              <span className="absolute -right-1 -top-1 flex h-4 min-w-4 items-center justify-center rounded-md bg-[#FF6B00] px-1 text-[9px] font-bold text-white">
-                {totalNotifications}
-              </span>
+          <div ref={mobileNotifRef} className="relative">
+            <button
+              type="button"
+              onClick={() => setNotifOpen((prev) => !prev)}
+              className="relative rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-2 text-[#0E1324]"
+              aria-label="Admin notifications"
+            >
+              <Bell className="h-4 w-4" />
+              {totalNotifications > 0 && (
+                <span className="absolute -right-1 -top-1 flex h-4 min-w-4 items-center justify-center rounded-md bg-[#FF6B00] px-1 text-[9px] font-bold text-white">
+                  {totalNotifications}
+                </span>
+              )}
+            </button>
+            {notifOpen && (
+              <div className="absolute right-0 top-full z-40 mt-2 w-72 rounded-lg border border-[#E2E8F0] bg-white p-3.5 shadow-xl">
+                <div className="flex items-center justify-between gap-2">
+                  <p className="text-xs font-extrabold uppercase tracking-wider text-[#0E1324]">
+                    Admin Alerts
+                  </p>
+                  <button
+                    type="button"
+                    disabled={notifLoading}
+                    onClick={fetchNotifications}
+                    aria-label="Refresh notifications"
+                    className="inline-flex items-center gap-1 rounded border border-[#E2E8F0] px-2 py-0.5 text-[10px] font-bold text-slate-600 hover:border-[#FF6B00] hover:text-[#FF6B00] disabled:opacity-50"
+                  >
+                    <RefreshCw className={`h-3 w-3 ${notifLoading ? 'animate-spin' : ''}`} />
+                    <span>Refresh</span>
+                  </button>
+                </div>
+                {notifError && (
+                  <p className="mt-2 rounded bg-rose-50 px-2 py-1 text-[11px] font-semibold text-rose-700">
+                    {notifError}
+                  </p>
+                )}
+                <div className="mt-2.5 space-y-1.5">
+                  {notificationItems.map((item) => (
+                    <Link
+                      key={item.key}
+                      href={item.href}
+                      prefetch={false}
+                      onClick={() => setNotifOpen(false)}
+                      className="flex items-center justify-between rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-xs hover:border-[#FF6B00]"
+                    >
+                      <span className="font-semibold text-[#0E1324]">{item.label}</span>
+                      <span
+                        className={`rounded-md px-2 py-0.5 text-[11px] font-extrabold ${
+                          item.count === 0
+                            ? 'bg-emerald-50 text-emerald-700'
+                            : item.tone === 'amber'
+                              ? 'bg-amber-100 text-amber-800'
+                              : 'bg-rose-100 text-rose-700'
+                        }`}
+                      >
+                        {item.count}
+                      </span>
+                    </Link>
+                  ))}
+                </div>
+              </div>
             )}
-          </Link>
+          </div>
           <button
             type="button"
             onClick={() => setMobileOpen((prev) => !prev)}
@@ -577,37 +682,60 @@ export default function AdminSidebarShell({
               </button>
 
               {notifOpen && (
-                <div className="absolute right-0 top-full z-40 mt-2 w-72 rounded-lg border border-[#E2E8F0] bg-white p-4 shadow-xl">
-                  <p className="text-xs font-extrabold uppercase tracking-wider text-[#0E1324]">
-                    Admin Notification Center
-                  </p>
-                  <div className="mt-3 space-y-2">
-                    <Link
-                      href="/admin/reports"
-                      onClick={() => setNotifOpen(false)}
-                      className="flex items-center justify-between rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2.5 text-xs hover:border-[#FF6B00]"
+                <div className="absolute right-0 top-full z-40 mt-2 w-80 rounded-lg border border-[#E2E8F0] bg-white p-4 shadow-xl">
+                  <div className="flex items-center justify-between gap-2">
+                    <p className="text-xs font-extrabold uppercase tracking-wider text-[#0E1324]">
+                      Admin Notification Center
+                    </p>
+                    <button
+                      type="button"
+                      disabled={notifLoading}
+                      onClick={fetchNotifications}
+                      aria-label="Refresh notifications"
+                      className="inline-flex items-center gap-1 rounded border border-[#E2E8F0] bg-[#F8FAFC] px-2 py-1 text-[10px] font-bold text-slate-600 transition hover:border-[#FF6B00] hover:text-[#FF6B00] disabled:opacity-50"
                     >
-                      <span className="font-semibold text-[#0E1324]">
-                        Open Question Reports
-                      </span>
-                      <span className="rounded-md bg-rose-100 px-2 py-0.5 text-[11px] font-extrabold text-rose-700">
-                        {openReportsCount}
-                      </span>
-                    </Link>
-
-                    <Link
-                      href="/admin/questions?status=pending_review"
-                      onClick={() => setNotifOpen(false)}
-                      className="flex items-center justify-between rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2.5 text-xs hover:border-[#FF6B00]"
-                    >
-                      <span className="font-semibold text-[#0E1324]">
-                        Pending Review Questions
-                      </span>
-                      <span className="rounded-md bg-amber-100 px-2 py-0.5 text-[11px] font-extrabold text-amber-800">
-                        {pendingReviewCount}
-                      </span>
-                    </Link>
+                      <RefreshCw
+                        className={`h-3 w-3 ${notifLoading ? 'animate-spin' : ''}`}
+                      />
+                      <span>Refresh</span>
+                    </button>
                   </div>
+                  {notifError && (
+                    <p className="mt-2 rounded border border-rose-200 bg-rose-50 px-2.5 py-1.5 text-[11px] font-semibold text-rose-700">
+                      {notifError}
+                    </p>
+                  )}
+                  <div className="mt-3 space-y-2">
+                    {notificationItems.map((item) => (
+                      <Link
+                        key={item.key}
+                        href={item.href}
+                        prefetch={false}
+                        onClick={() => setNotifOpen(false)}
+                        className="flex items-center justify-between gap-2 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-2 text-xs hover:border-[#FF6B00]"
+                      >
+                        <span className="font-semibold text-[#0E1324]">
+                          {item.label}
+                        </span>
+                        <span
+                          className={`rounded-md px-2 py-0.5 text-[11px] font-extrabold ${
+                            item.count === 0
+                              ? 'bg-emerald-50 text-emerald-700'
+                              : item.tone === 'amber'
+                                ? 'bg-amber-100 text-amber-800'
+                                : 'bg-rose-100 text-rose-700'
+                          }`}
+                        >
+                          {item.count}
+                        </span>
+                      </Link>
+                    ))}
+                  </div>
+                  {notifData?.fetchedAt && (
+                    <p className="mt-2.5 text-[10px] text-slate-400">
+                      Updated {new Date(notifData.fetchedAt).toLocaleTimeString('en-IN')}
+                    </p>
+                  )}
                 </div>
               )}
             </div>

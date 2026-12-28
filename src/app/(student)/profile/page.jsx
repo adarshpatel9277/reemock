@@ -3,6 +3,12 @@ import { createClient, getCachedUserProfile } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import { computeCombinedUserStreak } from '@/lib/memoryRescue';
 import { getGlobalLeaderboard } from '@/lib/cachedData';
+import {
+  DEFAULT_AVATAR,
+  DEFAULT_BANNER,
+  resolveAvatarSrc,
+  resolveBannerPreset,
+} from '@/lib/avatarPresets';
 import ProfileClient from '@/components/ProfileClient';
 
 export const dynamic = 'force-dynamic';
@@ -79,9 +85,6 @@ export default async function ProfilePage() {
   const googleName = String(
     user.user_metadata?.full_name || user.user_metadata?.name || ''
   ).trim();
-  const googleAvatar = String(
-    user.user_metadata?.avatar_url || user.user_metadata?.picture || ''
-  ).trim();
   const emailPrefix = String(user.email || '').split('@')[0] || 'Aspirant';
   const fallbackName = googleName || emailPrefix;
 
@@ -91,18 +94,18 @@ export default async function ProfilePage() {
   if (!syncedProfile) {
     const created = await safeUpsertProfile(supabase, db, user.id, {
       full_name: fallbackName,
-      ...(googleAvatar ? { avatar_url: googleAvatar } : {}),
+      avatar_url: DEFAULT_AVATAR,
     });
     syncedProfile = created || {
       id: user.id,
       full_name: fallbackName,
-      avatar_url: googleAvatar,
+      avatar_url: DEFAULT_AVATAR,
     };
   } else {
     const patch = {};
     if (!syncedProfile.full_name && fallbackName) patch.full_name = fallbackName;
-    if (!syncedProfile.avatar_url && googleAvatar) {
-      patch.avatar_url = googleAvatar;
+    if (!syncedProfile.avatar_url) {
+      patch.avatar_url = DEFAULT_AVATAR;
     }
 
     if (Object.keys(patch).length > 0) {
@@ -158,7 +161,11 @@ export default async function ProfilePage() {
       isEmailAccount={isEmailAccount}
       initialProfile={{
         full_name: syncedProfile.full_name || fallbackName,
-        avatar_url: syncedProfile.avatar_url || googleAvatar || '',
+        avatar_url: resolveAvatarSrc(syncedProfile.avatar_url),
+        banner_preset:
+          resolveBannerPreset(
+            syncedProfile.banner_preset || user.user_metadata?.banner_preset
+          )?.key || DEFAULT_BANNER,
         target_exam: syncedProfile.target_exam || 'SSC CGL',
         target_track: syncedProfile.target_track || 'competitive',
         target_categories: Array.isArray(syncedProfile.target_categories)

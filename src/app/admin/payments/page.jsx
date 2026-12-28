@@ -9,14 +9,22 @@ import AdminPaymentsClient from '@/components/AdminPaymentsClient';
 
 export const dynamic = 'force-dynamic';
 
-export default async function AdminPaymentsPage() {
-  const { user, role } = await getCachedUserProfile();
+export default async function AdminPaymentsPage({ searchParams }) {
+  const [resolvedSearch, { user, role }] = await Promise.all([
+    searchParams,
+    getCachedUserProfile(),
+  ]);
   if (!user) {
     redirect('/login?next=/admin/payments');
   }
   if (!isAdminOrOwner(role)) {
     redirect('/admin');
   }
+
+  const LEGACY_PAGE_SIZE = 25;
+  const legacyPage = Math.max(1, Number(resolvedSearch?.legacyPage || 1) || 1);
+  const legacyFrom = (legacyPage - 1) * LEGACY_PAGE_SIZE;
+  const legacyTo = legacyFrom + LEGACY_PAGE_SIZE - 1;
 
   const supabase = await createClient();
   const db = hasServiceRoleKey() ? createAdminClient() : supabase;
@@ -32,15 +40,20 @@ export default async function AdminPaymentsPage() {
     db
       .from('payments')
       .select(
-        'id, user_id, batch_id, razorpay_order_id, razorpay_payment_id, amount_inr, status, created_at, batches(title, plan_type)'
+        'id, user_id, batch_id, razorpay_order_id, razorpay_payment_id, amount_inr, status, created_at, batches(title, plan_type)',
+        { count: 'exact' }
       )
       .order('created_at', { ascending: false })
-      .limit(50),
+      .range(legacyFrom, legacyTo),
     getActivePassPlans(db),
   ]);
 
   const upiRequests = !upiRes?.error ? upiRes?.data ?? [] : [];
   const legacyPayments = !razorpayRes?.error ? razorpayRes?.data ?? [] : [];
+  const legacyTotalCount = !razorpayRes?.error
+    ? Number(razorpayRes?.count ?? legacyPayments.length)
+    : 0;
+  const legacyTotalPages = Math.max(1, Math.ceil(legacyTotalCount / LEGACY_PAGE_SIZE));
 
   return (
     <div className="space-y-8">
@@ -105,6 +118,31 @@ export default async function AdminPaymentsPage() {
                 </tbody>
               </table>
             </div>
+            {legacyTotalPages > 1 && (
+              <div className="flex items-center justify-between border-t border-[#E2E8F0] px-4 py-2.5 text-xs text-slate-600">
+                <span>
+                  Page {legacyPage} of {legacyTotalPages} ({legacyTotalCount} records)
+                </span>
+                <div className="flex items-center gap-2">
+                  {legacyPage > 1 && (
+                    <Link
+                      href={`/admin/payments?legacyPage=${legacyPage - 1}`}
+                      className="rounded border border-[#E2E8F0] px-2.5 py-1 font-semibold hover:border-[#FF6B00]"
+                    >
+                      Previous
+                    </Link>
+                  )}
+                  {legacyPage < legacyTotalPages && (
+                    <Link
+                      href={`/admin/payments?legacyPage=${legacyPage + 1}`}
+                      className="rounded border border-[#E2E8F0] px-2.5 py-1 font-semibold hover:border-[#FF6B00]"
+                    >
+                      Next
+                    </Link>
+                  )}
+                </div>
+              </div>
+            )}
           </div>
         </section>
       )}

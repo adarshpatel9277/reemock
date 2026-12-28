@@ -13,6 +13,15 @@ import {
   Target,
 } from 'lucide-react';
 import ReeMockLogo from '@/components/ReeMockLogo';
+import UserAvatar from '@/components/UserAvatar';
+import {
+  AVATAR_PRESETS,
+  BANNER_PRESETS,
+  DEFAULT_AVATAR,
+  DEFAULT_BANNER,
+  resolveAvatarSrc,
+  resolveBannerPreset,
+} from '@/lib/avatarPresets';
 import {
   COMPETITIVE_CATEGORIES,
   INDIAN_PHONE_RE,
@@ -47,6 +56,12 @@ export default function OnboardingWizard({ initialProfile = {} }) {
   const [step, setStep] = useState(1);
 
   const [fullName, setFullName] = useState(initialProfile.fullName || '');
+  const [avatarUrl, setAvatarUrl] = useState(
+    resolveAvatarSrc(initialProfile.avatarUrl) || DEFAULT_AVATAR
+  );
+  const [bannerPreset, setBannerPreset] = useState(
+    resolveBannerPreset(initialProfile.bannerPreset)?.key || DEFAULT_BANNER
+  );
   const [phone, setPhone] = useState(
     normalizeIndianPhone(initialProfile.phone || '')
   );
@@ -123,6 +138,8 @@ export default function OnboardingWizard({ initialProfile = {} }) {
         ? { skip: true }
         : {
             fullName: fullName.trim(),
+            avatarUrl,
+            bannerPreset,
             phone: phone.trim(),
             preferredLanguage,
             targetTrack,
@@ -247,6 +264,69 @@ export default function OnboardingWizard({ initialProfile = {} }) {
                       Private — used only for important updates &amp; account support.
                     </span>
                   </p>
+                </div>
+
+                <div>
+                  <p className="mb-2 text-xs font-bold uppercase tracking-wider text-slate-600">
+                    Choose Avatar &amp; Profile Banner
+                  </p>
+                  <div className="space-y-3 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-3.5">
+                    <div className="flex flex-wrap items-center gap-2.5">
+                      {AVATAR_PRESETS.map((preset) => {
+                        const active = avatarUrl === preset.path;
+                        return (
+                          <button
+                            key={preset.key}
+                            type="button"
+                            onClick={() => setAvatarUrl(preset.path)}
+                            title={preset.label}
+                            className={`relative rounded-full p-0.5 transition ${
+                              active
+                                ? 'ring-2 ring-[#FF6B00] ring-offset-2'
+                                : 'ring-1 ring-slate-200 hover:ring-[#FF6B00]/60'
+                            }`}
+                          >
+                            <UserAvatar src={preset.path} name={preset.label} size={42} />
+                            {active && (
+                              <span className="absolute -bottom-0.5 -right-0.5 flex h-4 w-4 items-center justify-center rounded-full bg-[#FF6B00] text-white">
+                                <Check className="h-2.5 w-2.5" />
+                              </span>
+                            )}
+                          </button>
+                        );
+                      })}
+                    </div>
+                    <div className="grid grid-cols-3 gap-2 sm:grid-cols-6">
+                      {BANNER_PRESETS.map((preset) => {
+                        const active = bannerPreset === preset.key;
+                        return (
+                          <button
+                            key={preset.key}
+                            type="button"
+                            onClick={() => setBannerPreset(preset.key)}
+                            title={preset.label}
+                            className={`relative h-9 overflow-hidden rounded border transition ${
+                              active
+                                ? 'border-[#FF6B00] ring-2 ring-[#FF6B00]/30'
+                                : 'border-slate-200 hover:border-[#FF6B00]/60'
+                            }`}
+                          >
+                            {/* eslint-disable-next-line @next/next/no-img-element */}
+                            <img
+                              src={preset.path}
+                              alt={preset.label}
+                              className="h-full w-full object-cover"
+                            />
+                            {active && (
+                              <span className="absolute right-0.5 top-0.5 flex h-3.5 w-3.5 items-center justify-center rounded-full bg-[#FF6B00] text-white">
+                                <Check className="h-2 w-2" />
+                              </span>
+                            )}
+                          </button>
+                        );
+                      })}
+                    </div>
+                  </div>
                 </div>
 
                 <div>

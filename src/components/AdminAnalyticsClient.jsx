@@ -2,6 +2,9 @@
 
 import { useState } from 'react';
 import { BarChart3, Download, HelpCircle, Layers, TrendingUp } from 'lucide-react';
+import AdminPaginationBar from '@/components/AdminPaginationBar';
+
+const ANALYTICS_PAGE_SIZE = 25;
 
 function downloadCsv(filename, headers, rows) {
   const esc = (val) => {
@@ -31,6 +34,20 @@ export default function AdminAnalyticsClient({
   skippedQuestions = [],
 }) {
   const [tab, setTab] = useState('exams');
+  const [page, setPage] = useState(1);
+
+  const activeRows =
+    tab === 'exams'
+      ? topExams
+      : tab === 'tests'
+        ? topTests
+        : tab === 'accuracy'
+          ? questionStats
+          : skippedQuestions;
+  const totalPages = Math.max(1, Math.ceil(activeRows.length / ANALYTICS_PAGE_SIZE));
+  const safePage = Math.min(page, totalPages);
+  const sliceStart = (safePage - 1) * ANALYTICS_PAGE_SIZE;
+  const pagedRows = activeRows.slice(sliceStart, sliceStart + ANALYTICS_PAGE_SIZE);
 
   function handleExportCsv() {
     if (tab === 'exams') {
@@ -118,7 +135,10 @@ export default function AdminAnalyticsClient({
             <button
               key={item.key}
               type="button"
-              onClick={() => setTab(item.key)}
+              onClick={() => {
+                setTab(item.key);
+                setPage(1);
+              }}
               className={`inline-flex items-center gap-1.5 rounded-md px-3.5 py-2 text-xs font-bold transition ${
                 active
                   ? 'bg-[#FF6B00] text-white'
@@ -153,7 +173,7 @@ export default function AdminAnalyticsClient({
                     </td>
                   </tr>
                 ) : (
-                  topExams.map((e) => (
+                  pagedRows.map((e) => (
                     <tr key={e.id} className="hover:bg-[#F8FAFC]/60">
                       <td className="px-6 py-3.5 font-bold text-[#0E1324]">{e.name}</td>
                       <td className="px-6 py-3.5 font-semibold text-slate-700">{e.attempts}</td>
@@ -191,7 +211,7 @@ export default function AdminAnalyticsClient({
                     </td>
                   </tr>
                 ) : (
-                  topTests.map((t) => (
+                  pagedRows.map((t) => (
                     <tr key={t.id} className="hover:bg-[#F8FAFC]/60">
                       <td className="px-6 py-3.5 font-bold text-[#0E1324]">{t.title}</td>
                       <td className="px-6 py-3.5 text-xs font-semibold text-[#FF6B00]">{t.examName}</td>
@@ -230,7 +250,7 @@ export default function AdminAnalyticsClient({
                     </td>
                   </tr>
                 ) : (
-                  (tab === 'accuracy' ? questionStats : skippedQuestions).map((q) => (
+                  pagedRows.map((q) => (
                     <tr key={q.id} className="hover:bg-[#F8FAFC]/60">
                       <td className="max-w-md px-6 py-3.5">
                         <p className="line-clamp-2 text-xs font-medium text-[#0E1324]">
@@ -269,6 +289,16 @@ export default function AdminAnalyticsClient({
             </table>
           </div>
         )}
+        <div className="border-t border-[#E2E8F0] p-3">
+          <AdminPaginationBar
+            page={safePage}
+            totalPages={totalPages}
+            totalCount={activeRows.length}
+            pageSize={ANALYTICS_PAGE_SIZE}
+            label="rows"
+            onPageChange={setPage}
+          />
+        </div>
       </div>
     </div>
   );

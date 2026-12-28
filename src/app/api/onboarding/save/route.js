@@ -10,6 +10,13 @@ import {
   normalizeIndianPhone,
 } from '@/lib/onboarding';
 import {
+  DEFAULT_AVATAR,
+  DEFAULT_BANNER,
+  normalizeAvatarPreset,
+  normalizeBannerPreset,
+} from '@/lib/avatarPresets';
+import { runWithColumnFallback } from '@/lib/dbSafe';
+import {
   checkRateLimit,
   PRIVATE_NO_STORE_HEADERS,
   safeErrorResponse,
@@ -143,9 +150,14 @@ export async function POST(request) {
       target_semester: targetSemester,
     });
 
+    const avatarUrl = normalizeAvatarPreset(body?.avatarUrl) || DEFAULT_AVATAR;
+    const bannerPreset = normalizeBannerPreset(body?.bannerPreset) || DEFAULT_BANNER;
+
     const patch = {
       id: user.id,
       full_name: fullName,
+      avatar_url: avatarUrl,
+      banner_preset: bannerPreset,
       phone: normalizedPhone || null,
       preferred_language: preferredLanguage,
       preferred_lang: preferredLanguage,
@@ -157,15 +169,21 @@ export async function POST(request) {
       onboarding_completed: true,
     };
 
-    const { data, error } = await db
-      .from('profiles')
-      .upsert(patch, { onConflict: 'id' })
-      .select('*')
-      .single();
+    const { data, error } = await runWithColumnFallback(patch, (safePatch) =>
+      db
+        .from('profiles')
+        .upsert(safePatch, { onConflict: 'id' })
+        .select('id, full_name, avatar_url, target_exam, target_track, target_categories, target_course, target_semester, phone, preferred_lang, preferred_language, onboarding_completed')
+        .single()
+    );
 
     if (error) {
       return safeErrorResponse('Could not save onboarding preferences.', 500);
     }
+
+    await supabase.auth
+      .updateUser({ data: { banner_preset: bannerPreset } })
+      .catch(() => {});
 
     revalidatePath('/dashboard');
     revalidatePath('/profile');
@@ -173,7 +191,7 @@ export async function POST(request) {
     revalidatePath('/', 'layout');
 
     return NextResponse.json(
-      { ok: true, profile: data },
+      { ok: true, profile: { ...data, banner_preset: bannerPreset } },
       { headers: PRIVATE_NO_STORE_HEADERS }
     );
   } catch {

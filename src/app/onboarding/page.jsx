@@ -1,5 +1,11 @@
 import { redirect } from 'next/navigation';
 import { getCachedUserProfile } from '@/lib/supabase/server';
+import {
+  DEFAULT_AVATAR,
+  DEFAULT_BANNER,
+  resolveAvatarSrc,
+  resolveBannerPreset,
+} from '@/lib/avatarPresets';
 import OnboardingWizard from '@/components/OnboardingWizard';
 
 export const dynamic = 'force-dynamic';
@@ -28,6 +34,11 @@ export default async function OnboardingPage() {
     <OnboardingWizard
       initialProfile={{
         fullName: prefillName,
+        avatarUrl: resolveAvatarSrc(profile?.avatar_url) || DEFAULT_AVATAR,
+        bannerPreset:
+          resolveBannerPreset(
+            profile?.banner_preset || user.user_metadata?.banner_preset
+          )?.key || DEFAULT_BANNER,
         phone: profile?.phone || '',
         preferredLanguage:
           profile?.preferred_language || profile?.preferred_lang || 'en',

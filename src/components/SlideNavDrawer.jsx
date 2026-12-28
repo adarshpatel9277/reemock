@@ -14,7 +14,6 @@ import {
   FileText,
   Keyboard,
   LayoutDashboard,
-  Newspaper,
   Radio,
   ShieldCheck,
   SlidersHorizontal,
@@ -84,12 +83,6 @@ export default function SlideNavDrawer({
         { href: '/dashboard', label: 'Dashboard', Icon: LayoutDashboard, show: true },
         { href: '/analytics', label: 'Analytics', Icon: BarChart3, show: true },
         { href: '/mocks', label: 'Mock Tests', Icon: ClipboardList, show: true },
-        {
-          href: '/current-affairs',
-          label: 'Current Affairs',
-          Icon: Newspaper,
-          show: true,
-        },
         {
           href: '/live',
           label: 'Live Tests',

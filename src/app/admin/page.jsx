@@ -216,17 +216,10 @@ export default async function AdminOverviewPage({ searchParams }) {
     },
     {
       href: '/admin/questions/import',
-      title: 'Guided Bulk Import Wizard',
-      desc: 'Import CSV, XLSX, or JSON files with duplicate check, validation & multi-exam tagging.',
+      title: 'Bulk Import & 50-Slot Manager',
+      desc: 'Cascading Category/Exam/Subject 50-slot mock manager with JSON, CSV, and Excel bulk upload.',
       iconName: 'Upload',
       accent: 'text-emerald-600',
-    },
-    {
-      href: '/admin/mocks/builder',
-      title: 'Smart Mock Test Builder',
-      desc: 'Multi-step wizard with auto-pick from shared question bank, rules & CBT preview.',
-      iconName: 'Sparkles',
-      accent: 'text-blue-600',
     },
     {
       href: '/admin/mocks',
@@ -241,13 +234,6 @@ export default async function AdminOverviewPage({ searchParams }) {
       desc: 'Tag and manage Year-Wise Previous Year Question CBT papers.',
       iconName: 'FileText',
       accent: 'text-blue-600',
-    },
-    {
-      href: '/admin/current-affairs',
-      title: 'Current Affairs Capsules',
-      desc: 'Publish Daily, Weekly & Monthly digests with source URLs & related quizzes.',
-      iconName: 'Newspaper',
-      accent: 'text-[#FF6B00]',
     },
     ...(isAdmin
       ? [

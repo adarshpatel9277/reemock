@@ -7,7 +7,7 @@ import { getRoleDisplayLabel, isAdminOrOwner } from '@/lib/rbac';
 
 export const dynamic = 'force-dynamic';
 
-const PAGE_SIZE = 30;
+const PAGE_SIZE = 25;
 
 export default async function AdminAuditLogsPage({ searchParams }) {
   const [resolvedSearch, { user, role }] = await Promise.all([
@@ -27,7 +27,7 @@ export default async function AdminAuditLogsPage({ searchParams }) {
 
   const res = await db
     .from('admin_audit_logs')
-    .select('*, profiles(full_name)', { count: 'exact' })
+    .select('id, actor_id, actor_role, action, entity_type, entity_id, summary, created_at, profiles(full_name)', { count: 'exact' })
     .order('created_at', { ascending: false })
     .range(from, to);
 

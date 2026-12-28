@@ -38,9 +38,6 @@ const PYQ_SELECT_PLAIN =
 const THEORY_QUESTION_COLUMNS =
   'id, university_subject_id, unit_name, question_type, question_en, question_hi, model_answer_en, model_answer_hi, is_expected, sort_order';
 
-const CURRENT_AFFAIRS_COLUMNS =
-  'id, title, category, period_type, published_date, event_date, source_url, summary, linked_mock_id, is_published, created_at';
-
 const POPULAR_TYPE_RANK = {
   full_mock: 0,
   sectional: 1,
@@ -348,30 +345,6 @@ export const getGlobalLeaderboard = makeCachedGetter(
   },
   ['global-leaderboard'],
   { revalidate: 900, tags: ['leaderboard'] },
-  []
-);
-
-export const getCachedCurrentAffairs = makeCachedGetter(
-  async () => {
-    const db = getPublicDbOrThrow();
-    const res = await withTimeout(
-      db
-        .from('current_affairs')
-        .select(CURRENT_AFFAIRS_COLUMNS)
-        .eq('is_published', true)
-        .order('published_date', { ascending: false })
-        .order('created_at', { ascending: false })
-        .limit(100),
-      6000,
-      { data: null, error: { message: 'Timed out loading current_affairs' } }
-    );
-    if (res?.error) {
-      throw new Error(res.error.message || 'current_affairs error');
-    }
-    return Array.isArray(res?.data) ? res.data : [];
-  },
-  ['current-affairs-published'],
-  { revalidate: 3600, tags: ['catalog'] },
   []
 );
 

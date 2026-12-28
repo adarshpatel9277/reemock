@@ -20,9 +20,7 @@ import {
   History,
   IndianRupee,
   Layers,
-  Newspaper,
   Sliders,
-  Sparkles,
   Tag,
   Upload,
   Users,
@@ -43,11 +41,9 @@ const ICON_MAP = {
   Flag,
   Database,
   Upload,
-  Sparkles,
   BarChart3,
   History,
   Download,
-  Newspaper,
 };
 
 function MiniBarChart({

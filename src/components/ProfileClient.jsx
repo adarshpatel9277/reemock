@@ -1,13 +1,14 @@
 'use client';
 
-import { useRef, useState } from 'react';
+import {
+  useState,
+} from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import {
   Award,
   BarChart3,
   Calendar,
-  Camera,
   Check,
   CheckCircle2,
   ClipboardCheck,
@@ -16,13 +17,18 @@ import {
   KeyRound,
   Mail,
   Save,
-  Trash2,
   Trophy,
 } from 'lucide-react';
 import { createClient } from '@/lib/supabase/client';
 import UserAvatar from '@/components/UserAvatar';
 import HoldToSignOutButton from '@/components/HoldToSignOutButton';
 import { useSiteSettings } from '@/components/SiteSettingsContext';
+import {
+  AVATAR_PRESETS,
+  BANNER_PRESETS,
+  resolveAvatarSrc,
+  resolveBannerPreset,
+} from '@/lib/avatarPresets';
 import {
   COMPETITIVE_CATEGORIES,
   formatGoalLabel,
@@ -45,11 +51,7 @@ const TARGET_EXAM_OPTIONS = [
   'CUET',
 ];
 
-const MAX_AVATAR_BYTES = 2 * 1024 * 1024;
-const ALLOWED_MIME_TYPES = ['image/jpeg', 'image/png', 'image/webp'];
-
 export default function ProfileClient({
-  userId,
   email,
   emailVerified,
   memberSince,
@@ -59,7 +61,6 @@ export default function ProfileClient({
 }) {
   const router = useRouter();
   const settings = useSiteSettings();
-  const fileInputRef = useRef(null);
 
   const [fullName, setFullName] = useState(initialProfile?.full_name || '');
   const [targetExam, setTargetExam] = useState(
@@ -85,13 +86,20 @@ export default function ProfileClient({
     initialProfile?.preferred_lang === 'hi' ? 'hi' : 'en'
   );
   const [phone, setPhone] = useState(initialProfile?.phone || '');
-  const [avatarUrl, setAvatarUrl] = useState(initialProfile?.avatar_url || '');
+  const [avatarUrl, setAvatarUrl] = useState(
+    resolveAvatarSrc(initialProfile?.avatar_url)
+  );
+  const [bannerPreset, setBannerPreset] = useState(
+    resolveBannerPreset(initialProfile?.banner_preset).key
+  );
 
   const [saving, setSaving] = useState(false);
-  const [uploadingPhoto, setUploadingPhoto] = useState(false);
+  const [savingPreset, setSavingPreset] = useState('');
   const [copiedRef, setCopiedRef] = useState(false);
   const [statusMsg, setStatusMsg] = useState('');
   const [errorMsg, setErrorMsg] = useState('');
+
+  const activeBanner = resolveBannerPreset(bannerPreset);
 
   const referralCode = initialProfile?.referral_code || '';
   const referralsEnabled = settings.feature_flags?.referral_enabled !== false;
@@ -109,73 +117,35 @@ export default function ProfileClient({
     return data?.profile;
   }
 
-  async function handleAvatarChange(e) {
-    const file = e.target.files?.[0];
-    e.target.value = '';
-    if (!file) return;
-
+  async function handleSelectAvatar(nextAvatarPath) {
     setErrorMsg('');
     setStatusMsg('');
-
-    if (!ALLOWED_MIME_TYPES.includes(file.type)) {
-      setErrorMsg('Please select a JPEG, PNG, or WebP image.');
-      return;
-    }
-    if (file.size > MAX_AVATAR_BYTES) {
-      setErrorMsg('Profile photo must be 2 MB or smaller.');
-      return;
-    }
-
-    setUploadingPhoto(true);
+    setSavingPreset(nextAvatarPath);
     try {
-      const supabase = createClient();
-      const rawExt = file.name.split('.').pop()?.toLowerCase() || 'png';
-      const ext = ['jpg', 'jpeg', 'png', 'webp'].includes(rawExt)
-        ? rawExt
-        : 'png';
-      const path = `${userId}/avatar-${Date.now()}.${ext}`;
-
-      const { error: uploadErr } = await supabase.storage
-        .from('avatars')
-        .upload(path, file, {
-          contentType: file.type,
-          upsert: true,
-        });
-
-      if (uploadErr) {
-        setErrorMsg(uploadErr.message || 'Avatar upload failed.');
-        return;
-      }
-
-      const { data: urlData } = supabase.storage
-        .from('avatars')
-        .getPublicUrl(path);
-      const nextUrl = urlData?.publicUrl || '';
-
-      await saveProfilePatch({ avatar_url: nextUrl });
-      setAvatarUrl(nextUrl);
-      setStatusMsg('Profile photo updated.');
+      await saveProfilePatch({ avatar_url: nextAvatarPath });
+      setAvatarUrl(nextAvatarPath);
+      setStatusMsg('Avatar updated.');
       router.refresh();
     } catch (err) {
-      setErrorMsg(err.message || 'Could not update profile photo.');
+      setErrorMsg(err.message || 'Could not update avatar.');
     } finally {
-      setUploadingPhoto(false);
+      setSavingPreset('');
     }
   }
 
-  async function handleRemoveAvatar() {
+  async function handleSelectBanner(nextBannerKey) {
     setErrorMsg('');
     setStatusMsg('');
-    setUploadingPhoto(true);
+    setSavingPreset(nextBannerKey);
     try {
-      await saveProfilePatch({ avatar_url: null });
-      setAvatarUrl('');
-      setStatusMsg('Profile photo removed.');
+      await saveProfilePatch({ banner_preset: nextBannerKey });
+      setBannerPreset(nextBannerKey);
+      setStatusMsg('Profile banner updated.');
       router.refresh();
     } catch (err) {
-      setErrorMsg(err.message || 'Failed to remove photo.');
+      setErrorMsg(err.message || 'Could not update banner.');
     } finally {
-      setUploadingPhoto(false);
+      setSavingPreset('');
     }
   }
 
@@ -241,90 +211,130 @@ export default function ProfileClient({
 
   return (
     <div className="space-y-6">
-      {/* Profile Header Card */}
-      <div className="rounded-lg border border-slate-200 bg-white p-6 shadow-xs">
-        <div className="flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
-          <div className="flex flex-col items-start gap-5 sm:flex-row sm:items-center">
-            <div className="relative">
-              <UserAvatar src={avatarUrl} name={fullName || email} size={88} />
-              <button
-                type="button"
-                disabled={uploadingPhoto}
-                onClick={() => fileInputRef.current?.click()}
-                aria-label="Upload profile photo"
-                className="absolute -bottom-1 -right-1 flex h-8 w-8 items-center justify-center rounded-full border-2 border-white bg-[#FF6B00] text-white shadow-md transition hover:bg-[#EA580C] disabled:opacity-50"
-              >
-                <Camera className="h-4 w-4" />
-              </button>
-              <input
-                ref={fileInputRef}
-                type="file"
-                accept="image/jpeg,image/png,image/webp"
-                onChange={handleAvatarChange}
-                className="hidden"
-              />
-            </div>
-
-            <div>
-              <div className="flex flex-wrap items-center gap-2">
-                <h1 className="text-2xl font-extrabold text-[#0E1324]">
-                  {fullName || 'ReeMock Aspirant'}
-                </h1>
-                {targetExam && (
-                  <span className="inline-flex items-center gap-1 rounded-md bg-orange-50 px-2.5 py-0.5 text-xs font-semibold text-[#FF6B00]">
-                    <Award className="h-3.5 w-3.5" />
-                    <span>{targetExam}</span>
-                  </span>
-                )}
+      {/* Profile Header Card with Preset Banner */}
+      <div className="overflow-hidden rounded-lg border border-slate-200 bg-white shadow-xs">
+        <div className="relative h-28 w-full overflow-hidden border-b border-slate-200 sm:h-32">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={activeBanner.path}
+            alt={activeBanner.label}
+            className="h-full w-full object-cover"
+          />
+        </div>
+        <div className="p-6">
+          <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
+            <div className="flex flex-col items-start gap-4 sm:flex-row sm:items-end">
+              <div className="-mt-14 shrink-0 rounded-full border-4 border-white bg-white shadow-sm">
+                <UserAvatar src={avatarUrl} name={fullName || email} size={88} />
               </div>
 
-              <div className="mt-1.5 flex flex-wrap items-center gap-3 text-xs text-slate-500">
-                <span className="inline-flex items-center gap-1.5">
-                  <Mail className="h-3.5 w-3.5 text-slate-400" />
-                  <span>{email}</span>
-                  {emailVerified && (
-                    <span className="inline-flex items-center gap-0.5 rounded bg-emerald-50 px-1.5 py-0.5 text-[10px] font-bold text-emerald-700">
-                      <CheckCircle2 className="h-3 w-3" /> Verified
+              <div>
+                <div className="flex flex-wrap items-center gap-2">
+                  <h1 className="text-2xl font-extrabold text-[#0E1324]">
+                    {fullName || 'ReeMock Aspirant'}
+                  </h1>
+                  {targetExam && (
+                    <span className="inline-flex items-center gap-1 rounded-md bg-orange-50 px-2.5 py-0.5 text-xs font-semibold text-[#FF6B00]">
+                      <Award className="h-3.5 w-3.5" />
+                      <span>{targetExam}</span>
                     </span>
                   )}
-                </span>
-                {memberSince && (
-                  <span className="inline-flex items-center gap-1">
-                    <Calendar className="h-3.5 w-3.5 text-slate-400" />
-                    <span>Joined {memberSince}</span>
-                  </span>
-                )}
-              </div>
+                </div>
 
-              <div className="mt-3 flex flex-wrap items-center gap-2">
-                <button
-                  type="button"
-                  disabled={uploadingPhoto}
-                  onClick={() => fileInputRef.current?.click()}
-                  className="rounded-lg border border-slate-200 bg-[#F8FAFC] px-3 py-1.5 text-xs font-semibold text-[#0E1324] transition hover:border-slate-300 hover:bg-slate-100 disabled:opacity-50"
-                >
-                  {uploadingPhoto ? 'Uploading...' : 'Change Photo'}
-                </button>
-                {avatarUrl && (
-                  <button
-                    type="button"
-                    disabled={uploadingPhoto}
-                    onClick={handleRemoveAvatar}
-                    className="inline-flex items-center gap-1 rounded-lg border border-rose-200 bg-rose-50 px-3 py-1.5 text-xs font-semibold text-rose-700 transition hover:bg-rose-100 disabled:opacity-50"
-                  >
-                    <Trash2 className="h-3.5 w-3.5" />
-                    <span>Remove Photo</span>
-                  </button>
-                )}
-                <span className="text-[11px] text-slate-400">
-                  JPG, PNG, WebP (max 2MB)
-                </span>
+                <div className="mt-1.5 flex flex-wrap items-center gap-3 text-xs text-slate-500">
+                  <span className="inline-flex items-center gap-1.5">
+                    <Mail className="h-3.5 w-3.5 text-slate-400" />
+                    <span>{email}</span>
+                    {emailVerified && (
+                      <span className="inline-flex items-center gap-0.5 rounded bg-emerald-50 px-1.5 py-0.5 text-[10px] font-bold text-emerald-700">
+                        <CheckCircle2 className="h-3 w-3" /> Verified
+                      </span>
+                    )}
+                  </span>
+                  {memberSince && (
+                    <span className="inline-flex items-center gap-1">
+                      <Calendar className="h-3.5 w-3.5 text-slate-400" />
+                      <span>Joined {memberSince}</span>
+                    </span>
+                  )}
+                </div>
               </div>
             </div>
           </div>
-        </div>
 
-        {/* 100% Real Performance Strip */}
+          {/* Preset Avatar & Banner Pickers (0 Storage egress) */}
+          <div className="mt-5 grid gap-5 border-t border-slate-100 pt-5 md:grid-cols-2">
+            <div>
+              <p className="mb-2 text-xs font-bold uppercase tracking-wider text-slate-500">
+                Choose Preset Avatar
+              </p>
+              <div className="flex flex-wrap items-center gap-2.5">
+                {AVATAR_PRESETS.map((preset) => {
+                  const selected = avatarUrl === preset.path;
+                  return (
+                    <button
+                      key={preset.key}
+                      type="button"
+                      disabled={Boolean(savingPreset)}
+                      onClick={() => handleSelectAvatar(preset.path)}
+                      title={preset.label}
+                      className={`relative rounded-full p-0.5 transition disabled:opacity-60 ${
+                        selected
+                          ? 'ring-2 ring-[#FF6B00] ring-offset-2'
+                          : 'ring-1 ring-slate-200 hover:ring-[#FF6B00]/60'
+                      }`}
+                    >
+                      <UserAvatar src={preset.path} name={preset.label} size={44} />
+                      {selected && (
+                        <span className="absolute -bottom-0.5 -right-0.5 flex h-4 w-4 items-center justify-center rounded-full bg-[#FF6B00] text-white">
+                          <Check className="h-2.5 w-2.5" />
+                        </span>
+                      )}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+
+            <div>
+              <p className="mb-2 text-xs font-bold uppercase tracking-wider text-slate-500">
+                Choose Preset Banner
+              </p>
+              <div className="grid grid-cols-3 gap-2">
+                {BANNER_PRESETS.map((preset) => {
+                  const selected = bannerPreset === preset.key;
+                  return (
+                    <button
+                      key={preset.key}
+                      type="button"
+                      disabled={Boolean(savingPreset)}
+                      onClick={() => handleSelectBanner(preset.key)}
+                      title={preset.label}
+                      className={`relative h-11 overflow-hidden rounded-md border transition disabled:opacity-60 ${
+                        selected
+                          ? 'border-[#FF6B00] ring-2 ring-[#FF6B00]/30'
+                          : 'border-slate-200 hover:border-[#FF6B00]/60'
+                      }`}
+                    >
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img
+                        src={preset.path}
+                        alt={preset.label}
+                        className="h-full w-full object-cover"
+                      />
+                      {selected && (
+                        <span className="absolute right-1 top-1 flex h-4 w-4 items-center justify-center rounded-full bg-[#FF6B00] text-white">
+                          <Check className="h-2.5 w-2.5" />
+                        </span>
+                      )}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+          </div>
+
+          {/* 100% Real Performance Strip */}
         <div className="mt-6 grid grid-cols-2 gap-3 border-t border-slate-100 pt-5 lg:grid-cols-4">
           <div className="rounded-md border border-slate-200 bg-[#F8FAFC] p-3.5">
             <div className="flex items-center gap-1.5 text-xs font-semibold text-slate-500">
@@ -365,6 +375,7 @@ export default function ProfileClient({
               {stats.avgAccuracy}%
             </p>
           </div>
+        </div>
         </div>
       </div>
 

@@ -10,7 +10,13 @@ import {
   normalizeIndianPhone,
 } from '@/lib/onboarding';
 import {
-  isSafeHttpUrl,
+  DEFAULT_AVATAR,
+  DEFAULT_BANNER,
+  normalizeAvatarPreset,
+  normalizeBannerPreset,
+} from '@/lib/avatarPresets';
+import { runWithColumnFallback } from '@/lib/dbSafe';
+import {
   PRIVATE_NO_STORE_HEADERS,
   safeErrorResponse,
 } from '@/lib/security';
@@ -112,11 +118,21 @@ export async function PATCH(request) {
     }
 
     if ('avatar_url' in body) {
-      const nextAvatar = body.avatar_url ? String(body.avatar_url).trim() : null;
-      if (nextAvatar && !isSafeHttpUrl(nextAvatar)) {
-        return safeErrorResponse('Invalid avatar URL.', 400);
+      const presetPath = normalizeAvatarPreset(body.avatar_url);
+      if (body.avatar_url && !presetPath) {
+        return safeErrorResponse('Please select one of the preset avatars.', 400);
       }
-      patch.avatar_url = nextAvatar;
+      patch.avatar_url = presetPath || DEFAULT_AVATAR;
+    }
+
+    let nextBannerKey = null;
+    if ('banner_preset' in body) {
+      const bannerKey = normalizeBannerPreset(body.banner_preset);
+      if (body.banner_preset && !bannerKey) {
+        return safeErrorResponse('Please select one of the preset banners.', 400);
+      }
+      nextBannerKey = bannerKey || DEFAULT_BANNER;
+      patch.banner_preset = nextBannerKey;
     }
 
     if (Object.keys(patch).length === 0) {
@@ -130,26 +146,43 @@ export async function PATCH(request) {
       .eq('id', user.id)
       .maybeSingle();
 
-    const { data, error } = existing
-      ? await db
-          .from('profiles')
-          .update(patch)
-          .eq('id', user.id)
-          .select('*')
-          .single()
-      : await db
-          .from('profiles')
-          .insert({ id: user.id, ...patch })
-          .select('*')
-          .single();
+    const { data, error } = await runWithColumnFallback(patch, (safePatch) =>
+      existing
+        ? db
+            .from('profiles')
+            .update(safePatch)
+            .eq('id', user.id)
+            .select('id, full_name, avatar_url, target_exam, target_track, target_categories, target_course, target_semester, phone, preferred_lang, preferred_language, referral_code, created_at')
+            .single()
+        : db
+            .from('profiles')
+            .insert({ id: user.id, ...safePatch })
+            .select('id, full_name, avatar_url, target_exam, target_track, target_categories, target_course, target_semester, phone, preferred_lang, preferred_language, referral_code, created_at')
+            .single()
+    );
 
     if (error) {
       return safeErrorResponse('Failed to update profile.', 500);
     }
 
+    if (nextBannerKey) {
+      await supabase.auth.updateUser({
+        data: { banner_preset: nextBannerKey },
+      }).catch(() => {});
+    }
+
     revalidatePath('/', 'layout');
     return NextResponse.json(
-      { profile: data },
+      {
+        profile: {
+          ...data,
+          banner_preset:
+            nextBannerKey ||
+            data?.banner_preset ||
+            user.user_metadata?.banner_preset ||
+            DEFAULT_BANNER,
+        },
+      },
       { headers: PRIVATE_NO_STORE_HEADERS }
     );
   } catch {

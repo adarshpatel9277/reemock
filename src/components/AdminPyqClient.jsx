@@ -163,16 +163,16 @@ export default function AdminPyqClient({
             Question-Based PYQ Manager
           </h1>
           <p className="mt-1 text-sm text-slate-600">
-            Manage year-wise Previous Year Question CBT papers. Build new PYQ sets in Smart Mock Builder or edit year &amp; shift tags here.
+            Manage year-wise Previous Year Question CBT papers. Create mocks in Mock Tests Manager or edit year &amp; shift tags here.
           </p>
         </div>
 
         <Link
-          href="/admin/mocks/builder"
+          href="/admin/mocks"
           className="inline-flex items-center gap-2 rounded-md bg-[#FF6B00] px-4 py-2.5 text-xs font-bold text-white shadow-xs transition hover:bg-[#EA580C]"
         >
           <Sparkles className="h-4 w-4" />
-          <span>Create New PYQ Test</span>
+          <span>Open Mock Tests Manager</span>
         </Link>
       </div>
 

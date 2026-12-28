@@ -26,7 +26,10 @@ import {
 } from '@/lib/questionImport';
 import { getExamPatternPills } from '@/lib/catalogData';
 import AdminField from '@/components/AdminField';
+import AdminPaginationBar from '@/components/AdminPaginationBar';
 import AdminSlotQuestionStudio from '@/components/AdminSlotQuestionStudio';
+
+const MOCKS_PAGE_SIZE = 25;
 
 const NEGATIVE_MARK_PRESETS = [0, 0.25, 0.33, 0.5];
 
@@ -72,6 +75,7 @@ export default function AdminTestsClient({
     initialCategories.length > 0 ? 'slots' : 'classic'
   );
   const [tests, setTests] = useState(initialTests);
+  const [testsPage, setTestsPage] = useState(1);
   const [statusMsg, setStatusMsg] = useState('');
   const [errorMsg, setErrorMsg] = useState('');
 
@@ -1634,7 +1638,12 @@ export default function AdminTestsClient({
           </h2>
         </div>
         <div className="divide-y divide-slate-100">
-          {tests.map((test) => (
+          {tests
+            .slice(
+              (Math.min(testsPage, Math.max(1, Math.ceil(tests.length / MOCKS_PAGE_SIZE))) - 1) * MOCKS_PAGE_SIZE,
+              Math.min(testsPage, Math.max(1, Math.ceil(tests.length / MOCKS_PAGE_SIZE))) * MOCKS_PAGE_SIZE
+            )
+            .map((test) => (
             <div
               key={test.id}
               className="flex flex-wrap items-center justify-between gap-3 px-5 py-3.5 text-sm"
@@ -1722,6 +1731,16 @@ export default function AdminTestsClient({
               </div>
             </div>
           ))}
+        </div>
+        <div className="border-t border-slate-200 p-3">
+          <AdminPaginationBar
+            page={testsPage}
+            totalPages={Math.max(1, Math.ceil(tests.length / MOCKS_PAGE_SIZE))}
+            totalCount={tests.length}
+            pageSize={MOCKS_PAGE_SIZE}
+            label="mock tests"
+            onPageChange={setTestsPage}
+          />
         </div>
       </div>
         </>
