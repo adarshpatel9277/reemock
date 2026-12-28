@@ -82,7 +82,7 @@ export default function MobileBottomNav({ isLoggedIn }) {
               <Link
                 key={tab.href}
                 href={tab.href}
-                prefetch={true}
+                prefetch={false}
                 className={`relative flex flex-col items-center justify-center gap-1 text-[11px] transition ${
                   active
                     ? 'font-bold text-[#FF6B00]'

@@ -142,7 +142,7 @@ export default function SlideNavDrawer({
       <Link
         key={item.href}
         href={item.href}
-        prefetch={true}
+        prefetch={false}
         onClick={() => onClose?.()}
         className={`flex items-center gap-2 rounded-md px-2.5 py-1.5 text-[13px] font-semibold transition lg:gap-2.5 lg:px-3 lg:py-2 lg:text-sm ${
           active
@@ -211,7 +211,7 @@ export default function SlideNavDrawer({
           {isLoggedIn ? (
             <Link
               href="/profile"
-              prefetch={true}
+              prefetch={false}
               onClick={() => onClose?.()}
               className="flex min-w-0 flex-1 items-center gap-2.5 rounded-md p-1 transition hover:bg-[#F8FAFC]"
             >
@@ -258,7 +258,7 @@ export default function SlideNavDrawer({
               <div className="space-y-1 border-t border-[#E2E8F0] pt-3">
                 <Link
                   href="/admin"
-                  prefetch={true}
+                  prefetch={false}
                   onClick={() => onClose?.()}
                   className={`flex items-center gap-2.5 rounded-md px-3 py-2 text-sm font-bold transition ${
                     pathname?.startsWith('/admin')
@@ -291,7 +291,7 @@ export default function SlideNavDrawer({
           <div className="grid shrink-0 grid-cols-2 gap-2.5 border-t border-[#E2E8F0] bg-[#F8FAFC] p-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))] lg:p-4">
             <Link
               href="/login"
-              prefetch={true}
+              prefetch={false}
               onClick={() => onClose?.()}
               className="inline-flex items-center justify-center rounded-md border border-[#E2E8F0] bg-white px-3 py-2 text-xs font-bold text-[#0E1324] transition hover:border-[#FF6B00]/60 lg:px-4 lg:py-2.5"
             >
@@ -299,7 +299,7 @@ export default function SlideNavDrawer({
             </Link>
             <Link
               href="/signup"
-              prefetch={true}
+              prefetch={false}
               onClick={() => onClose?.()}
               className="inline-flex items-center justify-center gap-1 rounded-md bg-[#FF6B00] px-3 py-2 text-xs font-bold text-white transition hover:bg-[#E65C00] lg:px-4 lg:py-2.5"
             >

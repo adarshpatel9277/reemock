@@ -20,7 +20,7 @@ export default function TrialStatusBadge({ initialAccess = null }) {
     return (
       <Link
         href="/batches"
-        prefetch={true}
+        prefetch={false}
         className="inline-flex items-center gap-1.5 rounded-md border border-emerald-200 bg-emerald-50 px-3 py-2 text-xs font-semibold text-emerald-700 transition hover:bg-emerald-100"
       >
         <CheckCircle2 className="h-3.5 w-3.5 shrink-0" />
@@ -35,7 +35,7 @@ export default function TrialStatusBadge({ initialAccess = null }) {
     return (
       <Link
         href="/batches"
-        prefetch={true}
+        prefetch={false}
         className="inline-flex items-center gap-1.5 rounded-md border border-[#FF6B00]/30 bg-[#FFF7ED] px-3 py-2 text-xs font-semibold text-[#FF6B00] transition hover:bg-orange-100"
       >
         <Sparkles className="h-3.5 w-3.5 shrink-0" />
@@ -47,7 +47,7 @@ export default function TrialStatusBadge({ initialAccess = null }) {
   return (
     <Link
       href="/batches"
-      prefetch={true}
+      prefetch={false}
       className="inline-flex items-center gap-1.5 rounded-md border border-amber-200 bg-amber-50 px-3 py-2 text-xs font-semibold text-amber-800 transition hover:bg-amber-100"
     >
       <Clock className="h-3.5 w-3.5 shrink-0" />

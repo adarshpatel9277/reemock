@@ -21,7 +21,7 @@ export default function GuestModeBanner({ nextPath = '/speed-maths' }) {
       </div>
       <Link
         href={loginHref}
-        prefetch={true}
+        prefetch={false}
         className="whitespace-nowrap font-semibold text-[#FF6B00] transition hover:underline"
       >
         Sign In &rarr;

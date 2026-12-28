@@ -77,7 +77,7 @@ export default function FreeTrialBanner({ initialAccess = null }) {
         <div className="flex flex-wrap items-center gap-2.5">
           <Link
             href="/exams"
-            prefetch={true}
+            prefetch={false}
             className="inline-flex items-center gap-1.5 rounded-md bg-[#FF6B00] px-4 py-2 text-xs font-semibold text-white transition hover:bg-[#EA580C]"
           >
             <span>Explore Mocks</span>
@@ -85,7 +85,7 @@ export default function FreeTrialBanner({ initialAccess = null }) {
           </Link>
           <Link
             href="/batches"
-            prefetch={true}
+            prefetch={false}
             className="inline-flex items-center rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-4 py-2 text-xs font-semibold text-[#0E1324] transition hover:border-[#FF6B00]"
           >
             View Passes

@@ -108,7 +108,7 @@ export default function NavbarClient({
                 <Link
                   key={item.href}
                   href={item.href}
-                  prefetch={true}
+                  prefetch={false}
                   className={navLinkClass(active)}
                 >
                   {item.isDashboard && (
@@ -126,7 +126,7 @@ export default function NavbarClient({
                 {isStaff && (
                   <Link
                     href="/admin"
-                    prefetch={true}
+                    prefetch={false}
                     className="inline-flex cursor-pointer items-center gap-1 whitespace-nowrap rounded-md border border-orange-200 bg-orange-50 px-3 py-1.5 text-xs font-semibold text-[#FF6B00] transition hover:bg-orange-100"
                   >
                     <ShieldCheck className="h-3.5 w-3.5" />
@@ -150,7 +150,7 @@ export default function NavbarClient({
               <div className="flex items-center gap-2">
                 <Link
                   href="/login"
-                  prefetch={true}
+                  prefetch={false}
                   className="inline-flex cursor-pointer items-center gap-1.5 rounded-md border border-slate-200 bg-white px-4 py-1.5 text-xs font-semibold text-[#0E1324] shadow-xs transition hover:border-[#FF6B00]/60 hover:bg-orange-50"
                 >
                   <User className="h-3.5 w-3.5 text-[#FF6B00]" />
@@ -158,7 +158,7 @@ export default function NavbarClient({
                 </Link>
                 <Link
                   href="/signup"
-                  prefetch={true}
+                  prefetch={false}
                   className="inline-flex cursor-pointer items-center gap-1 rounded-md bg-[#FF6B00] px-4 py-1.5 text-xs font-semibold text-white shadow-xs transition hover:bg-[#EA580C]"
                 >
                   <span>Get Started</span>
@@ -185,7 +185,7 @@ export default function NavbarClient({
             ) : (
               <Link
                 href="/login"
-                prefetch={true}
+                prefetch={false}
                 className="inline-flex shrink-0 items-center justify-center whitespace-nowrap rounded-md border border-[#E2E8F0] bg-white px-2.5 py-1.5 text-xs font-semibold text-[#0E1324] transition hover:border-[#FF6B00]/60"
               >
                 Sign In

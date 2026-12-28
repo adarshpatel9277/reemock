@@ -282,7 +282,7 @@ export default function AdminSidebarShell({
             <Link
               key={item.href}
               href={item.href}
-              prefetch={true}
+              prefetch={false}
               onClick={() => setMobileOpen(false)}
               className={`flex items-center justify-between gap-2 rounded-md px-3 py-2 text-xs font-semibold transition ${
                 active

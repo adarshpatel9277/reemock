@@ -476,7 +476,7 @@ export default async function DashboardPage({ searchParams }) {
           {pendingUpiRequest && (
             <Link
               href="/batches"
-              prefetch={true}
+              prefetch={false}
               className="inline-flex items-center gap-1.5 rounded-md border border-amber-200 bg-amber-50 px-3 py-2 text-xs font-semibold text-amber-800 transition hover:bg-amber-100"
             >
               <Clock className="h-3.5 w-3.5 shrink-0" />
@@ -496,7 +496,7 @@ export default async function DashboardPage({ searchParams }) {
               </span>
               <Link
                 href="/batches"
-                prefetch={true}
+                prefetch={false}
                 className="inline-flex items-center gap-1.5 rounded-md border border-slate-200 bg-[#F8FAFC] px-3.5 py-2 text-xs font-semibold text-[#0E1324] transition hover:border-[#FF6B00] hover:text-[#FF6B00]"
               >
                 <span>Manage</span>
@@ -505,7 +505,7 @@ export default async function DashboardPage({ searchParams }) {
           ) : (
             <Link
               href="/batches"
-              prefetch={true}
+              prefetch={false}
               className="inline-flex items-center gap-1.5 rounded-md bg-[#0E1324] px-4 py-2.5 text-xs font-semibold text-white transition hover:bg-slate-800 sm:text-sm"
             >
               <Crown className="h-4 w-4 text-amber-400" />
@@ -608,7 +608,7 @@ export default async function DashboardPage({ searchParams }) {
                   </span>
                   <Link
                     href="/daily-quiz"
-                    prefetch={true}
+                    prefetch={false}
                     className="text-xs font-semibold text-[#FF6B00] hover:underline"
                   >
                     View All
@@ -642,7 +642,7 @@ export default async function DashboardPage({ searchParams }) {
                 completedQuizAttempt ? (
                   <Link
                     href={`/test/${todaysQuiz.id}/result/${completedQuizAttempt.id}`}
-                    prefetch={true}
+                    prefetch={false}
                     className="mt-4 inline-flex items-center justify-center gap-1.5 rounded-md border border-emerald-200 bg-emerald-50 px-4 py-2.5 text-xs font-bold text-emerald-700 transition hover:bg-emerald-100"
                   >
                     <CheckCircle2 className="h-3.5 w-3.5" />
@@ -688,7 +688,7 @@ export default async function DashboardPage({ searchParams }) {
               </div>
               <Link
                 href="/live"
-                prefetch={true}
+                prefetch={false}
                 className="mt-4 inline-flex items-center justify-center gap-1.5 rounded-md bg-[#FF6B00] px-4 py-2.5 text-xs font-bold text-white shadow-xs transition hover:bg-[#EA580C]"
               >
                 <span>Open Live Tests &rarr;</span>
@@ -841,7 +841,7 @@ export default async function DashboardPage({ searchParams }) {
           </div>
           <Link
             href={goalScope.viewAllHref}
-            prefetch={true}
+            prefetch={false}
             className="inline-flex items-center gap-1 text-xs font-semibold text-[#FF6B00] hover:underline"
           >
             <span>{goalScope.viewAllLabel}</span>
@@ -963,7 +963,7 @@ export default async function DashboardPage({ searchParams }) {
             </p>
             <Link
               href={goalScope.viewAllHref || '/exams'}
-              prefetch={true}
+              prefetch={false}
               className="mt-4 inline-flex items-center gap-1.5 rounded-md bg-[#FF6B00] px-4 py-2 text-xs font-semibold text-white transition hover:bg-[#EA580C]"
             >
               <span>Browse Exams</span>

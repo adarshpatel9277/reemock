@@ -6,13 +6,13 @@ import {
 } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
 import { getUserAccessState } from '@/lib/server-access';
-import { getMemoryRescueSummary } from '@/lib/memoryRescue';
+import { withTimeout } from '@/lib/async';
 
 export const dynamic = 'force-dynamic';
 
 export async function GET() {
   const supabase = await createClient();
-  const { user, profile } = await getCachedUserProfile();
+  const { user, profile, role } = await getCachedUserProfile();
 
   if (!user) {
     return NextResponse.json(
@@ -38,18 +38,30 @@ export async function GET() {
   }
 
   const db = hasServiceRoleKey() ? createAdminClient() : supabase;
+  const nowIso = new Date().toISOString();
 
-  const [accessState, streak, rescueSummary] = await Promise.all([
-    getUserAccessState(supabase, user),
+  // Reuse already-fetched profile/role and run a single head:true due count instead of 4 redundant queries.
+  const [accessState, streak, dueRes] = await Promise.all([
+    getUserAccessState(supabase, user, {
+      existingProfile: profile,
+      existingRole: role,
+    }),
     getCachedUserStreak(),
-    getMemoryRescueSummary(db, user.id, { autoBackfill: false }).catch(() => ({
-      dueCount: 0,
-    })),
+    withTimeout(
+      db
+        .from('memory_rescues')
+        .select('id', { count: 'exact', head: true })
+        .eq('user_id', user.id)
+        .eq('is_mastered', false)
+        .lte('next_review_at', nowIso),
+      4000,
+      { count: 0 }
+    ),
   ]);
 
   const minimalProfile = {
     id: user.id,
-    role: profile?.role ? String(profile.role).trim().toLowerCase() : null,
+    role: role || null,
     full_name:
       profile?.full_name ||
       user.user_metadata?.full_name ||
@@ -77,7 +89,7 @@ export async function GET() {
       },
       profile: minimalProfile,
       streak,
-      memoryRescueDueCount: rescueSummary?.dueCount || 0,
+      memoryRescueDueCount: Number(dueRes?.count ?? 0),
     },
     {
       headers: {

@@ -78,7 +78,7 @@ export default function StreakCapsule({
     return (
       <Link
         href="/dashboard"
-        prefetch={true}
+        prefetch={false}
         aria-label={
           effectiveStreak > 0
             ? `${effectiveStreak} day streak`
@@ -109,7 +109,7 @@ export default function StreakCapsule({
     return (
       <Link
         href="/dashboard"
-        prefetch={true}
+        prefetch={false}
         title={
           completedToday
             ? `${effectiveStreak} Day Practice Streak active today`
@@ -142,7 +142,7 @@ export default function StreakCapsule({
   return (
     <Link
       href="/dashboard"
-      prefetch={true}
+      prefetch={false}
       title="Streak broken — complete a mock test or practice today to repair your streak"
       className="group inline-flex cursor-pointer items-center whitespace-nowrap transition hover:opacity-95"
     >

@@ -1,6 +1,6 @@
 import { createClient, getCachedUserProfile, getCachedUserStreak } from '@/lib/supabase/server';
 import { createAdminClient, hasServiceRoleKey } from '@/lib/supabase/admin';
-import { getMemoryRescueSummary } from '@/lib/memoryRescue';
+import { withTimeout } from '@/lib/async';
 import NavbarClient from '@/components/NavbarClient';
 
 export default async function Navbar({ useServerAuth = false }) {
@@ -16,10 +16,17 @@ export default async function Navbar({ useServerAuth = false }) {
   if (user?.id) {
     try {
       const db = hasServiceRoleKey() ? createAdminClient() : await createClient();
-      const summary = await getMemoryRescueSummary(db, user.id, {
-        autoBackfill: false,
-      });
-      memoryRescueDueCount = summary?.dueCount || 0;
+      const dueRes = await withTimeout(
+        db
+          .from('memory_rescues')
+          .select('id', { count: 'exact', head: true })
+          .eq('user_id', user.id)
+          .eq('is_mastered', false)
+          .lte('next_review_at', new Date().toISOString()),
+        4000,
+        { count: 0 }
+      );
+      memoryRescueDueCount = Number(dueRes?.count ?? 0);
     } catch {
       memoryRescueDueCount = 0;
     }

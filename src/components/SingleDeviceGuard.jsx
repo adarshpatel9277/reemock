@@ -14,8 +14,13 @@ function isStaff(role) {
 
 export default function SingleDeviceGuard({ userId, role }) {
   const router = useRouter();
+  const routerRef = useRef(router);
   const checkingRef = useRef(false);
   const lastCheckRef = useRef(0);
+
+  useEffect(() => {
+    routerRef.current = router;
+  }, [router]);
 
   useEffect(() => {
     if (!userId || isStaff(role) || typeof window === 'undefined') {
@@ -79,8 +84,8 @@ export default function SingleDeviceGuard({ userId, role }) {
           const supabase = createClient();
           await supabase.auth.signOut();
           if (!cancelled) {
-            router.replace('/sign-in?reason=another_device');
-            router.refresh();
+            routerRef.current.replace('/sign-in?reason=another_device');
+            routerRef.current.refresh();
           }
         }
       } catch {
@@ -98,7 +103,7 @@ export default function SingleDeviceGuard({ userId, role }) {
       cancelled = true;
       window.removeEventListener('focus', handleFocus);
     };
-  }, [userId, role, router]);
+  }, [userId, role]);
 
   return null;
 }

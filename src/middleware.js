@@ -23,12 +23,17 @@ const PROTECTED_PREFIXES = [
 export async function middleware(request) {
   const { pathname } = request.nextUrl;
 
-  // Skip middleware auth overhead on RSC prefetches and static asset requests
+  // Skip middleware auth overhead on RSC/segment prefetches and static asset requests
   if (
     request.headers.get('next-router-prefetch') ||
+    request.headers.get('next-router-segment-prefetch') ||
+    request.headers.get('x-middleware-prefetch') ||
     request.headers.get('purpose') === 'prefetch' ||
+    pathname === '/favicon.ico' ||
     pathname.startsWith('/_next') ||
-    /\.(?:svg|png|jpg|jpeg|gif|webp|ico|css|js|woff2?)$/i.test(pathname)
+    /\.(?:svg|png|jpg|jpeg|gif|webp|ico|css|js|mjs|woff2?|json|xml|txt|map)$/i.test(
+      pathname
+    )
   ) {
     return NextResponse.next({ request });
   }
