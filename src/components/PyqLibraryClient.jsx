@@ -326,13 +326,11 @@ export default function PyqLibraryClient({
                   </div>
 
                   <span
-                    className={`rounded border px-2 py-0.5 text-[11px] font-semibold ${
-                      paper.unlocked
-                        ? 'border-blue-200 bg-blue-50 text-blue-700'
-                        : 'border-[#E2E8F0] bg-[#F8FAFC] text-[#0E1324]'
+                    className={`text-[11px] font-semibold ${
+                      paper.unlocked ? 'text-emerald-700' : 'text-amber-700'
                     }`}
                   >
-                    {paper.unlocked ? 'Paid • Unlocked' : 'Paid'}
+                    {paper.isFree ? 'Free CBT' : paper.unlocked ? 'Unlocked' : 'Batch'}
                   </span>
                 </div>
 
