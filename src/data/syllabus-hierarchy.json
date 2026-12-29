@@ -1,0 +1,1683 @@
+{
+  "meta": {
+    "source": "reemock syllabus PDFs (December 2026)",
+    "notes": "Idempotent hierarchy metadata only. Existing categories, exams, subjects, and linked mock tests are never overwritten or deleted."
+  },
+  "categories": [
+    {
+      "name": "SSC",
+      "slug": "ssc",
+      "display_order": 1,
+      "exams": [
+        {
+          "name": "SSC CGL",
+          "slug": "ssc-cgl",
+          "description": "Combined Graduate Level examination for Group B & C central government posts across Tier 1 and Tier 2 CBT.",
+          "official_source_url": "https://ssc.gov.in",
+          "stages_json": ["Tier 1 (CBT)", "Tier 2 Paper I (CBT)", "Paper II (Statistics - JSO)"],
+          "pattern_json": {
+            "questions": 100,
+            "marks": 200,
+            "duration_minutes": 60,
+            "positive_marks": 2,
+            "negative_marks": 0.5,
+            "negative_label": "-0.50",
+            "summary": "Tier 1: 100 Qs · 200 Marks · 60 Min · +2 / -0.50 | Tier 2: 150 Qs (2h 30m)"
+          },
+          "subjects": [
+            { "name": "General Intelligence & Reasoning", "slug": "general-intelligence-reasoning", "question_count": 25, "max_marks": 50, "sort_order": 1 },
+            { "name": "General Awareness", "slug": "general-awareness", "question_count": 25, "max_marks": 50, "sort_order": 2 },
+            { "name": "Quantitative Aptitude", "slug": "quantitative-aptitude", "question_count": 25, "max_marks": 50, "sort_order": 3 },
+            { "name": "English Comprehension", "slug": "english-comprehension", "question_count": 25, "max_marks": 50, "sort_order": 4 },
+            { "name": "Computer Knowledge", "slug": "computer-knowledge", "question_count": 20, "max_marks": 60, "sort_order": 5 },
+            { "name": "Statistics (JSO Paper II)", "slug": "statistics", "question_count": 100, "max_marks": 200, "sort_order": 6 }
+          ],
+          "syllabus_json": [
+            { "stage": "Tier 1 & 2", "subject": "Quantitative Aptitude", "topics": ["Number System", "Decimals & Fractions", "Percentages", "Ratio & Proportion", "Averages", "SI & CI", "Profit, Loss & Discount", "Partnership", "Mixture & Alligation", "Time & Distance", "Time & Work", "Algebra & Surds", "Linear Equations", "Geometry (Triangles, Circles, Polygons)", "Mensuration 2D & 3D", "Trigonometry & Heights/Distances", "Statistical Charts & Probability"] },
+            { "stage": "Tier 1 & 2", "subject": "General Intelligence & Reasoning", "topics": ["Analogies", "Classification", "Number & Figural Series", "Coding-Decoding", "Numerical Operations", "Venn Diagrams", "Syllogism", "Blood Relations", "Direction Sense", "Seating Arrangement & Ranking", "Space Visualization", "Paper Folding & Punched Hole", "Embedded Figures", "Mirror & Water Images", "Critical Thinking"] },
+            { "stage": "Tier 1 & 2", "subject": "English Comprehension", "topics": ["Error Spotting", "Fill in the Blanks", "Sentence Improvement", "Active & Passive Voice", "Direct & Indirect Narration", "Synonyms & Antonyms", "Spelling Correction", "Idioms & Phrases", "One-Word Substitution", "Para Jumbles", "Cloze Passage", "Reading Comprehension"] },
+            { "stage": "Tier 1 & 2", "subject": "General Awareness", "topics": ["Ancient, Medieval & Modern History", "Culture & Heritage", "Indian & World Geography", "Basic Economics", "Polity & Constitution", "Everyday Physics, Chemistry & Biology", "Scientific Research", "Environment", "Current Affairs & Static GK"] },
+            { "stage": "Tier 2", "subject": "Computer Knowledge", "topics": ["Computer Basics (CPU, I/O, Memory)", "Operating Systems & Shortcuts", "MS Word, Excel & PowerPoint", "Internet & Emails", "Networking & Protocols", "Cyber Security & Threats"] },
+            { "stage": "Tier 2 Paper II", "subject": "Statistics", "topics": ["Data Collection & Presentation", "Central Tendency & Dispersion", "Moments, Skewness & Kurtosis", "Correlation & Regression", "Probability & Bayes Theorem", "Probability Distributions", "Sampling Theory", "Z, t, Chi-Square & F Tests", "ANOVA", "Time Series & Index Numbers"] }
+          ]
+        },
+        {
+          "name": "SSC CHSL",
+          "slug": "ssc-chsl",
+          "description": "Combined Higher Secondary (10+2) examination for LDC, JSA, and DEO posts across Tier 1, Tier 2, and Skill/Typing test.",
+          "official_source_url": "https://ssc.gov.in",
+          "stages_json": ["Tier 1 (CBT)", "Tier 2 (CBT)", "Skill / Typing Test"],
+          "pattern_json": {
+            "questions": 100,
+            "marks": 200,
+            "duration_minutes": 60,
+            "positive_marks": 2,
+            "negative_marks": 0.5,
+            "negative_label": "-0.50",
+            "summary": "Tier 1: 100 Qs · 200 Marks · 60 Min (15m/sec) · -0.50 | Tier 2: Merit (-1.00) + Typing"
+          },
+          "subjects": [
+            { "name": "English Language", "slug": "english-language", "question_count": 25, "max_marks": 50, "sort_order": 1 },
+            { "name": "General Intelligence & Reasoning", "slug": "general-intelligence-reasoning", "question_count": 25, "max_marks": 50, "sort_order": 2 },
+            { "name": "Quantitative Aptitude", "slug": "quantitative-aptitude", "question_count": 25, "max_marks": 50, "sort_order": 3 },
+            { "name": "General Awareness", "slug": "general-awareness", "question_count": 25, "max_marks": 50, "sort_order": 4 },
+            { "name": "Computer Knowledge", "slug": "computer-knowledge", "question_count": 15, "max_marks": 45, "sort_order": 5 }
+          ],
+          "syllabus_json": [
+            { "stage": "Tier 1 & 2", "subject": "Quantitative Aptitude", "topics": ["Number System", "Percentage", "Ratio & Proportion", "Square Roots & Averages", "SI & CI", "Profit, Loss & Discount", "Partnership & Mixture", "Time & Distance", "Time & Work", "Algebra & Surds", "Geometry", "Mensuration 2D & 3D", "Trigonometry", "Statistics & Probability"] },
+            { "stage": "Tier 1 & 2", "subject": "General Intelligence & Reasoning", "topics": ["Verbal & Non-Verbal Analogies", "Classification & Series", "Coding-Decoding", "Venn Diagrams", "Syllogism", "Blood Relations", "Seating Arrangement", "Direction Sense", "Embedded Figures", "Paper Folding & Punching", "Critical Thinking"] },
+            { "stage": "Tier 1 & 2", "subject": "English Language", "topics": ["Spot the Error", "Fill in the Blanks", "Sentence Improvement", "Voice & Narration", "Synonyms & Antonyms", "Spelling Check", "Idioms & Phrases", "One-Word Substitution", "Para Jumbles", "Cloze Passage", "Reading Comprehension"] },
+            { "stage": "Tier 1 & 2", "subject": "General Awareness & Computer", "topics": ["History & Culture", "Geography", "Economic Scene", "Polity & Constitution", "Scientific Research", "Current Events & Static GK", "Computer Basics & OS", "MS Office", "Internet, Networking & Cyber Security"] }
+          ]
+        },
+        {
+          "name": "SSC CPO",
+          "slug": "ssc-cpo",
+          "description": "Sub-Inspector recruitment in Delhi Police and CAPFs across Paper 1, PET/PST, and English-heavy Paper 2.",
+          "official_source_url": "https://ssc.gov.in",
+          "stages_json": ["Paper 1 (CBT)", "PET / PST", "Paper 2 (CBT)"],
+          "pattern_json": {
+            "questions": 100,
+            "marks": 100,
+            "duration_minutes": 60,
+            "positive_marks": 1,
+            "negative_marks": 0.25,
+            "negative_label": "-0.25",
+            "summary": "Paper 1: 100 Qs · 100M · 60 Min (-0.25) | Paper 2: 160 Qs · 320M · 120 Min (-0.50)"
+          },
+          "subjects": [
+            { "name": "General Intelligence & Reasoning", "slug": "general-intelligence-reasoning", "question_count": 25, "max_marks": 25, "sort_order": 1 },
+            { "name": "General Knowledge & Awareness", "slug": "general-knowledge-awareness", "question_count": 25, "max_marks": 25, "sort_order": 2 },
+            { "name": "Quantitative Aptitude", "slug": "quantitative-aptitude", "question_count": 25, "max_marks": 25, "sort_order": 3 },
+            { "name": "English Language & Comprehension", "slug": "english-comprehension", "question_count": 25, "max_marks": 25, "sort_order": 4 }
+          ],
+          "syllabus_json": [
+            { "stage": "Paper 1 & 2", "subject": "General Intelligence & Reasoning", "topics": ["Analogy, Classification & Series", "Word Building & Coding-Decoding", "Address/Date/City Matching", "Venn Diagrams & Syllogism", "Blood Relations", "Arithmetical Reasoning", "Space Visualization & Punched Hole", "Embedded Figures", "Visual Memory"] },
+            { "stage": "Paper 1 & 2", "subject": "Quantitative Aptitude", "topics": ["Number System", "Percentage & Ratio", "Averages & Interest", "Profit, Loss & Discount", "Mixture & Partnership", "Time & Distance / Work", "Algebra & Surds", "Geometry & Mensuration 2D/3D", "Trigonometry & Heights/Distances", "Data Interpretation"] },
+            { "stage": "Paper 1 & 2", "subject": "General Knowledge & Awareness", "topics": ["Current Events", "Indian History & Culture", "India & World Geography", "Economic Scene", "Polity & Constitution", "Scientific Research & Everyday Science", "Environment", "Sports, Awards & Books"] },
+            { "stage": "Paper 1 & 2", "subject": "English Language & Comprehension", "topics": ["Error Recognition", "Fill in the Blanks", "Grammar & Vocabulary", "Synonyms & Antonyms", "Idioms & Phrases", "One-Word Substitution", "Voice & Narration", "Para Jumbles", "Cloze Tests", "Reading Comprehension"] }
+          ]
+        },
+        {
+          "name": "SSC MTS & Havaldar",
+          "slug": "ssc-mts",
+          "description": "10th-level SSC recruitment for Multi-Tasking Staff and Havaldar (CBIC & CBN) with qualifying Session 1 and merit Session 2.",
+          "official_source_url": "https://ssc.gov.in",
+          "stages_json": ["Session 1 (Qualifying)", "Session 2 (Merit)", "PET / PST (Havaldar)"],
+          "pattern_json": {
+            "questions": 90,
+            "marks": 270,
+            "duration_minutes": 90,
+            "positive_marks": 3,
+            "negative_marks": 1,
+            "negative_label": "-1 (Session 2)",
+            "summary": "S1: 40 Qs / 120M (0 Neg) · S2: 50 Qs / 150M (-1 Neg) · 45m each"
+          },
+          "subjects": [
+            { "name": "Numerical & Mathematical Ability", "slug": "numerical-mathematical-ability", "question_count": 20, "max_marks": 60, "sort_order": 1 },
+            { "name": "Reasoning Ability & Problem Solving", "slug": "reasoning-ability", "question_count": 20, "max_marks": 60, "sort_order": 2 },
+            { "name": "General Awareness", "slug": "general-awareness", "question_count": 25, "max_marks": 75, "sort_order": 3 },
+            { "name": "English Language & Comprehension", "slug": "english-language", "question_count": 25, "max_marks": 75, "sort_order": 4 }
+          ],
+          "syllabus_json": [
+            { "stage": "Session 1", "subject": "Numerical & Mathematical Ability", "topics": ["Integers & Whole Numbers", "LCM & HCF", "Decimals & Fractions", "BODMAS & Squares/Square Roots", "Percentage & Ratio", "Direct & Inverse Proportion", "Averages & Simple Interest", "Profit, Loss & Discount", "Time & Work / Distance", "Basic Geometry, Area & Perimeter", "Simple Graphs & DI"] },
+            { "stage": "Session 1", "subject": "Reasoning Ability & Problem Solving", "topics": ["Alpha-Numeric Series", "Coding-Decoding", "Analogy & Direction Sense", "Odd One Out", "Jumbling & Problem Solving", "Non-Verbal Diagram Reasoning", "Age, Calendar & Clock"] },
+            { "stage": "Session 2", "subject": "General Awareness", "topics": ["Indian History & Freedom Struggle", "Geography", "Art & Culture", "Civics & Constitution Basics", "Basic Economics & Budget", "Class 10 General Science", "Environmental Studies", "Current Affairs, Books & Awards"] },
+            { "stage": "Session 2", "subject": "English Language & Comprehension", "topics": ["Basic Grammar & Vocabulary", "Synonyms & Antonyms", "Spot the Error", "Fill in the Blanks", "Spellings", "Idioms & One-Word Substitution", "Sentence Improvement", "Reading Comprehension"] }
+          ]
+        },
+        {
+          "name": "SSC GD",
+          "slug": "ssc-gd",
+          "description": "Constable (GD) examination for CAPFs, SSF, and Assam Rifles featuring CBT, PET/PST, and Medical stages.",
+          "official_source_url": "https://ssc.gov.in",
+          "stages_json": ["CBT", "PET / PST", "Medical Exam"],
+          "pattern_json": {
+            "questions": 80,
+            "marks": 160,
+            "duration_minutes": 60,
+            "positive_marks": 2,
+            "negative_marks": 0.25,
+            "negative_label": "-0.25",
+            "summary": "80 Qs · 160 Marks · 60 Min · +2 / -0.25 Negative"
+          },
+          "subjects": [
+            { "name": "General Intelligence & Reasoning", "slug": "general-intelligence-reasoning", "question_count": 20, "max_marks": 40, "sort_order": 1 },
+            { "name": "General Knowledge & Awareness", "slug": "general-knowledge-awareness", "question_count": 20, "max_marks": 40, "sort_order": 2 },
+            { "name": "Elementary Mathematics", "slug": "elementary-mathematics", "question_count": 20, "max_marks": 40, "sort_order": 3 },
+            { "name": "English Language", "slug": "english-language", "question_count": 20, "max_marks": 40, "sort_order": 4 },
+            { "name": "Hindi Language", "slug": "hindi-language", "question_count": 20, "max_marks": 40, "sort_order": 5 }
+          ],
+          "syllabus_json": [
+            { "stage": "CBT", "subject": "General Intelligence & Reasoning", "topics": ["Analogy & Odd One Out", "Spatial Visualization", "Visual Memory", "Blood Relations", "Direction Sense", "Coding-Decoding", "Series", "Arithmetical Reasoning", "Syllogism & Puzzles", "Mirror/Water Images & Paper Folding"] },
+            { "stage": "CBT", "subject": "General Knowledge & Awareness", "topics": ["History & Freedom Movement", "India & World Geography", "Indian Polity & Constitution", "Basic Economy & Budget", "General Science", "Environment & Culture", "Sports, Awards & Current Affairs"] },
+            { "stage": "CBT", "subject": "Elementary Mathematics", "topics": ["Number System", "Decimals & Fractions", "LCM & HCF", "Simplification", "Percentage & Ratio", "Average", "Profit, Loss & Discount", "SI & CI", "Time & Work / Distance", "Mensuration 2D/3D", "Basic Algebra, Geometry & DI"] },
+            { "stage": "CBT", "subject": "English / Hindi", "topics": ["Reading Comprehension", "Grammar & Vocabulary", "Synonyms & Antonyms", "Error Spotting", "Sentence Correction", "Cloze Test", "Idioms & Phrases", "Hindi: संधि, समास, उपसर्ग-प्रत्यय, पर्यायवाची, विलोम, मुहावरे, शुद्ध वर्तनी, गद्यांश"] }
+          ]
+        },
+        {
+          "name": "SSC Stenographer (Grade C & D)",
+          "slug": "ssc-stenographer",
+          "description": "12th-level CBT recruitment for Stenographer Grade C & D with 50% English weightage and no Mathematics section.",
+          "official_source_url": "https://ssc.gov.in",
+          "stages_json": ["CBT (200 Qs)", "Shorthand Skill Test"],
+          "pattern_json": {
+            "questions": 200,
+            "marks": 200,
+            "duration_minutes": 120,
+            "positive_marks": 1,
+            "negative_marks": 0.25,
+            "negative_label": "-0.25",
+            "summary": "200 Qs (50 Reas + 50 GA + 100 Eng) · 200M · 120 Min · -0.25"
+          },
+          "subjects": [
+            { "name": "General Intelligence & Reasoning", "slug": "general-intelligence-reasoning", "question_count": 50, "max_marks": 50, "sort_order": 1 },
+            { "name": "General Awareness", "slug": "general-awareness", "question_count": 50, "max_marks": 50, "sort_order": 2 },
+            { "name": "English Language & Comprehension", "slug": "english-comprehension", "question_count": 100, "max_marks": 100, "sort_order": 3 }
+          ],
+          "syllabus_json": [
+            { "stage": "CBT", "subject": "General Intelligence & Reasoning", "topics": ["Analogy & Classification", "Matrix Coding-Decoding", "Missing Term & Alphabet Series", "Blood Relations", "Space Visualization", "Problem Solving & Decision Making", "Visual Memory"] },
+            { "stage": "CBT", "subject": "General Awareness", "topics": ["Indian & World History", "Geography", "Polity & Constitution", "Economics", "General Science & Environment", "Culture, Current Affairs & Static GK"] },
+            { "stage": "CBT", "subject": "English Language & Comprehension", "topics": ["Error Spotting", "Fill in the Blanks", "Sentence Improvement", "Direct & Indirect Speech", "Active & Passive Voice", "Para Jumbles", "Synonyms & Antonyms", "Idioms & One-Word Substitution", "Spellings", "Cloze Test & RC"] }
+          ]
+        },
+        {
+          "name": "SSC JE",
+          "slug": "ssc-je",
+          "description": "Junior Engineer recruitment for Civil, Electrical, and Mechanical disciplines across Paper 1 and Paper 2 CBT.",
+          "official_source_url": "https://ssc.gov.in",
+          "stages_json": ["Paper 1 (CBT)", "Paper 2 (Technical CBT)"],
+          "pattern_json": {
+            "questions": 200,
+            "marks": 200,
+            "duration_minutes": 120,
+            "positive_marks": 1,
+            "negative_marks": 0.25,
+            "negative_label": "-0.25",
+            "summary": "Paper 1: 200 Qs (50 Reas + 50 GA + 100 Tech) · 200M · 120m | Paper 2: 100 Qs / 300M"
+          },
+          "subjects": [
+            { "name": "General Intelligence & Reasoning", "slug": "general-intelligence-reasoning", "question_count": 50, "max_marks": 50, "sort_order": 1 },
+            { "name": "General Awareness", "slug": "general-awareness", "question_count": 50, "max_marks": 50, "sort_order": 2 },
+            { "name": "Civil & Structural Engineering", "slug": "civil-engineering", "question_count": 100, "max_marks": 100, "sort_order": 3 },
+            { "name": "Electrical Engineering", "slug": "electrical-engineering", "question_count": 100, "max_marks": 100, "sort_order": 4 },
+            { "name": "Mechanical Engineering", "slug": "mechanical-engineering", "question_count": 100, "max_marks": 100, "sort_order": 5 }
+          ],
+          "syllabus_json": [
+            { "stage": "Paper 1", "subject": "Non-Tech (Reasoning & GA)", "topics": ["Analogies & Series", "Spatial Visualization", "Coding-Decoding", "Decision Making", "History, Culture & Geography", "Economy & Polity", "Scientific Research & Current Affairs"] },
+            { "stage": "Paper 1 & 2", "subject": "Civil & Structural Engineering", "topics": ["Building Materials", "Estimating, Costing & Valuation", "Surveying", "Soil Mechanics", "Hydraulics & Irrigation", "Transportation Engineering", "Environmental Engineering", "Theory of Structures, Concrete, RCC & Steel Design"] },
+            { "stage": "Paper 1 & 2", "subject": "Electrical Engineering", "topics": ["Circuit Laws & AC Fundamentals", "Magnetic Circuits", "Measurements & Instruments", "Electrical Machines & Transformers", "Generation, Transmission & Distribution", "Utilization & Estimation", "Basic Electronics"] },
+            { "stage": "Paper 1 & 2", "subject": "Mechanical Engineering", "topics": ["Theory of Machines & Design", "Engineering Mechanics & SOM", "Thermodynamics & Boilers", "IC Engines", "Refrigeration & Compressors", "Fluid Mechanics & Hydraulic Machines", "Production Engineering & Casting"] }
+          ]
+        },
+        {
+          "name": "SSC Selection Post (Phase XIII/XIV)",
+          "slug": "ssc-selection-post",
+          "description": "Single-CBT recruitment across Matriculation (10th), Higher Secondary (10+2), and Graduation post levels.",
+          "official_source_url": "https://ssc.gov.in",
+          "stages_json": ["CBT (100 Qs)", "Document Scrutiny & Skill Test"],
+          "pattern_json": {
+            "questions": 100,
+            "marks": 200,
+            "duration_minutes": 60,
+            "positive_marks": 2,
+            "negative_marks": 0.5,
+            "negative_label": "-0.50",
+            "summary": "100 Qs · 200 Marks · 60 Min (15m/sec) · +2 / -0.50"
+          },
+          "subjects": [
+            { "name": "General Intelligence", "slug": "general-intelligence", "question_count": 25, "max_marks": 50, "sort_order": 1 },
+            { "name": "General Awareness", "slug": "general-awareness", "question_count": 25, "max_marks": 50, "sort_order": 2 },
+            { "name": "Quantitative Aptitude", "slug": "quantitative-aptitude", "question_count": 25, "max_marks": 50, "sort_order": 3 },
+            { "name": "English Language", "slug": "english-language", "question_count": 25, "max_marks": 50, "sort_order": 4 }
+          ],
+          "syllabus_json": [
+            { "stage": "CBT", "subject": "General Intelligence", "topics": ["Verbal & Non-Verbal Reasoning", "Series & Analogies", "Venn Diagrams", "Punched Hole & Space Orientation", "Coding-Decoding & Syllogism"] },
+            { "stage": "CBT", "subject": "Quantitative Aptitude", "topics": ["Number System & Arithmetic", "Percentage, Ratio & Average", "Interest, Profit/Loss & Discount", "Time & Work / Distance", "Algebra, Geometry, Mensuration & Trigonometry (10+2 / Grad)", "Statistical Charts"] },
+            { "stage": "CBT", "subject": "English Language", "topics": ["Grammar & Vocabulary", "Synonyms & Antonyms", "Error Spotting", "Sentence Improvement", "Comprehension & Cloze"] },
+            { "stage": "CBT", "subject": "General Awareness", "topics": ["History, Geography & Culture", "Polity & Economy", "Everyday Science", "Current Events & Static GK"] }
+          ]
+        },
+        {
+          "name": "SSC JHT / CHT",
+          "slug": "ssc-jht-cht",
+          "description": "Combined Hindi Translators exam covering degree-level General Hindi, General English, translation, and essay writing.",
+          "official_source_url": "https://ssc.gov.in",
+          "stages_json": ["Paper 1 (Objective CBT)", "Paper 2 (Descriptive Translation & Essay)"],
+          "pattern_json": {
+            "questions": 200,
+            "marks": 200,
+            "duration_minutes": 120,
+            "positive_marks": 1,
+            "negative_marks": 0.25,
+            "negative_label": "-0.25",
+            "summary": "Paper 1: 200 MCQs (100 HI + 100 EN) · 120m (-0.25) | Paper 2: Translation & Essays"
+          },
+          "subjects": [
+            { "name": "General Hindi", "slug": "general-hindi", "question_count": 100, "max_marks": 100, "sort_order": 1 },
+            { "name": "General English", "slug": "general-english", "question_count": 100, "max_marks": 100, "sort_order": 2 },
+            { "name": "Translation & Essay (Paper II)", "slug": "translation-essay", "question_count": 4, "max_marks": 200, "sort_order": 3 }
+          ],
+          "syllabus_json": [
+            { "stage": "Paper 1", "subject": "General Hindi & General English", "topics": ["Grammar & Syntax", "Correct Word Usage", "Idioms & Phrases", "Sentence Correction & Error Detection", "Synonyms & Antonyms", "Spelling & Comprehension"] },
+            { "stage": "Paper 2", "subject": "Translation & Essay", "topics": ["Hindi to English Passage Translation", "English to Hindi Passage Translation", "Hindi Essay", "English Essay"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Police",
+      "slug": "police",
+      "display_order": 2,
+      "exams": [
+        {
+          "name": "UP Police Constable",
+          "slug": "up-police",
+          "description": "UPPRPB Constable recruitment covering General Knowledge, General Hindi, Numerical Ability, and Mental Aptitude/IQ.",
+          "official_source_url": "https://uppbpb.gov.in",
+          "stages_json": ["Written Exam (OMR)", "DV / PST", "PET"],
+          "pattern_json": {
+            "questions": 150,
+            "marks": 300,
+            "duration_minutes": 120,
+            "positive_marks": 2,
+            "negative_marks": 0.5,
+            "negative_label": "-0.50",
+            "summary": "150 Qs · 300 Marks · 120 Min · +2 / -0.50 (verify CEN)"
+          },
+          "subjects": [
+            { "name": "General Knowledge", "slug": "general-knowledge", "question_count": 38, "max_marks": 76, "sort_order": 1 },
+            { "name": "General Hindi", "slug": "general-hindi", "question_count": 37, "max_marks": 74, "sort_order": 2 },
+            { "name": "Numerical & Mental Ability", "slug": "numerical-mental-ability", "question_count": 38, "max_marks": 76, "sort_order": 3 },
+            { "name": "Mental Aptitude & Reasoning", "slug": "mental-aptitude-reasoning", "question_count": 37, "max_marks": 74, "sort_order": 4 }
+          ],
+          "syllabus_json": [
+            { "stage": "Written", "subject": "General Hindi", "topics": ["वर्णमाला व तत्सम-तद्भव", "पर्यायवाची व विलोम", "अनेकार्थक व एक शब्द", "संधि व समास", "उपसर्ग व प्रत्यय", "कारक, सर्वनाम, विशेषण, क्रिया, काल", "मुहावरे व लोकोक्तियाँ", "रस, छंद व अलंकार", "अपठित गद्यांश", "कवि एवं रचनाएँ"] },
+            { "stage": "Written", "subject": "General Knowledge", "topics": ["Indian History & National Movement", "Geography & UP Special", "Indian Constitution & Economy", "General Science", "Current Affairs"] },
+            { "stage": "Written", "subject": "Numerical & Mental Ability", "topics": ["Number System & Simplification", "HCF/LCM", "Percentage & Ratio", "Profit, Loss & Discount", "SI & CI", "Partnership & Average", "Time & Work / Distance", "DI & Mensuration"] },
+            { "stage": "Written", "subject": "Mental Aptitude & Reasoning", "topics": ["Public Interest & Law & Order", "Police System & Rule of Law", "Series & Coding-Decoding", "Blood Relations & Directions", "Venn Diagrams & Syllogism", "Clocks, Calendars & Non-Verbal"] }
+          ]
+        },
+        {
+          "name": "UP Police SI / Daroga",
+          "slug": "up-police-si",
+          "description": "UPPRPB Sub-Inspector exam featuring General Hindi, Mool Vidhi/Constitution, Numerical Ability, and Mental Aptitude with no negative marking.",
+          "official_source_url": "https://uppbpb.gov.in",
+          "stages_json": ["Online Written Exam", "DV / PST", "PET"],
+          "pattern_json": {
+            "questions": 160,
+            "marks": 400,
+            "duration_minutes": 120,
+            "positive_marks": 2.5,
+            "negative_marks": 0,
+            "negative_label": "No Negative",
+            "summary": "160 Qs · 400M · 120 Min · No Neg. (35% Sec / 50% Overall)"
+          },
+          "subjects": [
+            { "name": "General Hindi", "slug": "general-hindi", "question_count": 40, "max_marks": 100, "sort_order": 1 },
+            { "name": "Law / Constitution & GK", "slug": "law-constitution-gk", "question_count": 40, "max_marks": 100, "sort_order": 2 },
+            { "name": "Numerical & Mental Ability", "slug": "numerical-mental-ability", "question_count": 40, "max_marks": 100, "sort_order": 3 },
+            { "name": "Mental Aptitude / IQ & Reasoning", "slug": "mental-aptitude-iq-reasoning", "question_count": 40, "max_marks": 100, "sort_order": 4 }
+          ],
+          "syllabus_json": [
+            { "stage": "Written", "subject": "Mool Vidhi & Constitution", "topics": ["BNS / BNSS / BSA Basics", "Crime against Women & Children", "SC/ST Act", "Motor Vehicles Act", "Cyber Crime & RTI", "Fundamental Rights, DPSP, Parliament & Judiciary", "UP Special GK"] },
+            { "stage": "Written", "subject": "General Hindi", "topics": ["हिंदी व्याकरण", "तत्सम-तद्भव, संधि, समास", "रस, छंद, अलंकार", "मुहावरे व लोकोक्तियाँ", "साहित्य अकादमी, कवि एवं रचनाएँ", "अपठित बोध"] },
+            { "stage": "Written", "subject": "Numerical & Mental Ability", "topics": ["Arithmetic", "Installment CI", "Probability & P&C", "DI Tables & Mensuration 3D"] },
+            { "stage": "Written", "subject": "Mental Aptitude / IQ & Reasoning", "topics": ["Police Ethics & Rule of Law", "Data Sufficiency", "Decision Making", "Puzzles & Input-Output", "Coding-Decoding & Syllogism"] }
+          ]
+        },
+        {
+          "name": "Delhi Police Constable (Executive)",
+          "slug": "delhi-police-constable",
+          "description": "SSC-conducted Delhi Police Constable Executive CBT with 50% General Awareness weightage and mandatory LMV licence for males.",
+          "official_source_url": "https://ssc.gov.in",
+          "stages_json": ["CBT (100 Qs)", "PE & MT"],
+          "pattern_json": {
+            "questions": 100,
+            "marks": 100,
+            "duration_minutes": 90,
+            "positive_marks": 1,
+            "negative_marks": 0.25,
+            "negative_label": "-0.25",
+            "summary": "100 Qs (50 GA, 25 Reas, 15 Maths, 10 Comp) · 100M · 90m · -0.25"
+          },
+          "subjects": [
+            { "name": "General Knowledge & Current Affairs", "slug": "general-knowledge-ca", "question_count": 50, "max_marks": 50, "sort_order": 1 },
+            { "name": "Reasoning", "slug": "reasoning", "question_count": 25, "max_marks": 25, "sort_order": 2 },
+            { "name": "Numerical Ability", "slug": "numerical-ability", "question_count": 15, "max_marks": 15, "sort_order": 3 },
+            { "name": "Computer Fundamentals", "slug": "computer-fundamentals", "question_count": 10, "max_marks": 10, "sort_order": 4 }
+          ],
+          "syllabus_json": [
+            { "stage": "CBT", "subject": "General Knowledge & Current Affairs", "topics": ["Art & Culture", "History & Polity Amendments", "Geography & Science", "6-Month Current Affairs", "Static GK"] },
+            { "stage": "CBT", "subject": "Reasoning & Numerical Ability", "topics": ["Verbal & Non-Verbal Reasoning", "Coding-Decoding & Paper Folding", "Number System & HCF/LCM", "Percentage, Ratio, Profit/Loss", "SI/CI, Time & Work/Distance"] },
+            { "stage": "CBT", "subject": "Computer Fundamentals", "topics": ["MS Word Formatting", "MS Excel Formulas & Cells", "Email Basics", "Internet, WWW & Browsers"] }
+          ]
+        },
+        {
+          "name": "Delhi Police Head Constable (Ministerial)",
+          "slug": "delhi-police-hcm",
+          "description": "Delhi Police Head Constable (Ministerial) CBT covering GA, Maths, Reasoning, English, and Computer plus Typing Test.",
+          "official_source_url": "https://ssc.gov.in",
+          "stages_json": ["CBT (100 Qs)", "PE & MT", "Typing Test (25M)"],
+          "pattern_json": {
+            "questions": 100,
+            "marks": 100,
+            "duration_minutes": 90,
+            "positive_marks": 1,
+            "negative_marks": 0.25,
+            "negative_label": "-0.25 / -0.50*",
+            "summary": "100 Qs (20 GA, 20 Maths, 25 Reas, 25 Eng, 10 Comp) · 100M · 90m"
+          },
+          "subjects": [
+            { "name": "General Awareness", "slug": "general-awareness", "question_count": 20, "max_marks": 20, "sort_order": 1 },
+            { "name": "Quantitative Aptitude", "slug": "quantitative-aptitude", "question_count": 20, "max_marks": 20, "sort_order": 2 },
+            { "name": "General Intelligence & Reasoning", "slug": "general-intelligence-reasoning", "question_count": 25, "max_marks": 25, "sort_order": 3 },
+            { "name": "English Language", "slug": "english-language", "question_count": 25, "max_marks": 25, "sort_order": 4 },
+            { "name": "Computer Fundamentals", "slug": "computer-fundamentals", "question_count": 10, "max_marks": 10, "sort_order": 5 }
+          ],
+          "syllabus_json": [
+            { "stage": "CBT", "subject": "Quantitative Aptitude", "topics": ["Arithmetic", "Algebra & Geometry", "Trigonometry", "Mensuration 2D/3D", "Histogram, Bar & Pie DI"] },
+            { "stage": "CBT", "subject": "English Language", "topics": ["Spotting Errors", "Fill in the Blanks", "Synonyms & Antonyms", "Idioms & One-Word", "Voice & Narration", "Cloze & RC"] },
+            { "stage": "CBT", "subject": "Reasoning & Computer", "topics": ["Figural Series & Embedded Figures", "Address/Date Matching", "MS Word, MS Excel, Email & WWW"] }
+          ]
+        },
+        {
+          "name": "Delhi Police HC (AWO / TPO)",
+          "slug": "delhi-police-awo-tpo",
+          "description": "Assistant Wireless Operator / Tele-Printer Operator exam replacing English with General Science (25 Marks).",
+          "official_source_url": "https://ssc.gov.in",
+          "stages_json": ["CBT (100 Qs)", "PE & MT", "Trade Test"],
+          "pattern_json": {
+            "questions": 100,
+            "marks": 100,
+            "duration_minutes": 90,
+            "positive_marks": 1,
+            "negative_marks": 0,
+            "negative_label": "As per notice",
+            "summary": "100 Qs (20 GA, 25 Sci, 25 Maths, 20 Reas, 10 Comp) · 100M · 90m"
+          },
+          "subjects": [
+            { "name": "General Awareness", "slug": "general-awareness", "question_count": 20, "max_marks": 20, "sort_order": 1 },
+            { "name": "General Science", "slug": "general-science", "question_count": 25, "max_marks": 25, "sort_order": 2 },
+            { "name": "Mathematics", "slug": "mathematics", "question_count": 25, "max_marks": 25, "sort_order": 3 },
+            { "name": "Reasoning", "slug": "reasoning", "question_count": 20, "max_marks": 20, "sort_order": 4 },
+            { "name": "Computer Fundamentals", "slug": "computer-fundamentals", "question_count": 10, "max_marks": 10, "sort_order": 5 }
+          ],
+          "syllabus_json": [
+            { "stage": "CBT", "subject": "General Science", "topics": ["Physics Fundamentals", "Electricity & Magnetism", "Optics & Waves", "Chemistry Basics", "Matter & Reactions"] },
+            { "stage": "CBT", "subject": "Mathematics & Reasoning", "topics": ["Arithmetic", "Algebra, Geometry & Mensuration", "Trigonometry & DI", "Verbal & Non-Verbal Reasoning"] },
+            { "stage": "CBT", "subject": "Computer Fundamentals", "topics": ["MS Word & Excel", "Internet, WWW & Email"] }
+          ]
+        },
+        {
+          "name": "Bihar Police SI (BPSSC)",
+          "slug": "bihar-police-si",
+          "description": "BPSSC Daroga three-stage officer exam: Prelims GK screening, Mains Hindi + GS merit, and qualifying PET/PST.",
+          "official_source_url": "https://bpssc.bihar.gov.in",
+          "stages_json": ["Prelims (OMR)", "Mains Paper 1 & 2", "PET / PST"],
+          "pattern_json": {
+            "questions": 100,
+            "marks": 200,
+            "duration_minutes": 120,
+            "positive_marks": 2,
+            "negative_marks": 0.2,
+            "negative_label": "-0.20",
+            "summary": "Pre: 100 Qs / 200M / 120m (-0.2) | Mains: 100 HI + 100 GS (400M)"
+          },
+          "subjects": [
+            { "name": "General Knowledge & Current Affairs", "slug": "general-knowledge-ca", "question_count": 100, "max_marks": 200, "sort_order": 1 },
+            { "name": "General Hindi (Mains Paper 1)", "slug": "general-hindi", "question_count": 100, "max_marks": 200, "sort_order": 2 },
+            { "name": "General Studies, Science & Maths (Mains P2)", "slug": "general-studies-maths", "question_count": 100, "max_marks": 200, "sort_order": 3 }
+          ],
+          "syllabus_json": [
+            { "stage": "Prelims", "subject": "General Knowledge & Current Affairs", "topics": ["Current Affairs", "Static GK", "Indian History & Polity", "Geography & Economy", "Bihar Special GK"] },
+            { "stage": "Mains", "subject": "General Hindi & GS Paper 2", "topics": ["General Hindi (Qualifying 30%)", "General Science", "Civics & Indian History", "Geography & Polity", "Mathematics & Reasoning"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Railways",
+      "slug": "railways",
+      "display_order": 3,
+      "exams": [
+        {
+          "name": "RRB NTPC",
+          "slug": "rrb-ntpc",
+          "description": "Graduate & Undergraduate Non-Technical Popular Categories CBT 1 and CBT 2 with no English language section.",
+          "official_source_url": "https://indianrailways.gov.in",
+          "stages_json": ["CBT 1 (Screening)", "CBT 2 (Merit)", "DV & Medical"],
+          "pattern_json": {
+            "questions": 100,
+            "marks": 100,
+            "duration_minutes": 90,
+            "positive_marks": 1,
+            "negative_marks": 0.33,
+            "negative_label": "-1/3",
+            "summary": "CBT 1: 100 Qs / 100M (40 GA, 30 Math, 30 Reas) | CBT 2: 120 Qs / 120M · -1/3"
+          },
+          "subjects": [
+            { "name": "Mathematics", "slug": "mathematics", "question_count": 30, "max_marks": 30, "sort_order": 1 },
+            { "name": "General Intelligence & Reasoning", "slug": "general-intelligence-reasoning", "question_count": 30, "max_marks": 30, "sort_order": 2 },
+            { "name": "General Awareness", "slug": "general-awareness", "question_count": 40, "max_marks": 40, "sort_order": 3 }
+          ],
+          "syllabus_json": [
+            { "stage": "CBT 1 & 2", "subject": "Mathematics", "topics": ["Number System & BODMAS", "Decimals, Fractions & LCM/HCF", "Ratio, Percentage & SI/CI", "Profit, Loss & Discount", "Time & Work / Pipes", "Time & Distance / Trains / Boats", "Mensuration 2D/3D", "Algebra, Geometry & Trigonometry", "Elementary Statistics & DI"] },
+            { "stage": "CBT 1 & 2", "subject": "General Intelligence & Reasoning", "topics": ["Analogies & Series", "Coding-Decoding", "Math Operations", "Blood Relations", "Syllogism & Venn Diagrams", "Puzzles & Seating", "Data Sufficiency", "Statement-Conclusion & Decision Making"] },
+            { "stage": "CBT 1 & 2", "subject": "General Awareness", "topics": ["Current Affairs", "Sports, Art & Culture", "General Science (Class 10)", "History & Freedom Struggle", "India & World Geography", "Polity & Economy", "Space/Nuclear & Computers", "UN, Transport & Environment"] }
+          ]
+        },
+        {
+          "name": "RRB Group D",
+          "slug": "rrb-group-d",
+          "description": "RRC Level-1 recruitment featuring single CBT followed by qualifying PET, DV, and Medical.",
+          "official_source_url": "https://indianrailways.gov.in",
+          "stages_json": ["CBT (100 Qs)", "PET (Qualifying)", "DV & Medical"],
+          "pattern_json": {
+            "questions": 100,
+            "marks": 100,
+            "duration_minutes": 90,
+            "positive_marks": 1,
+            "negative_marks": 0.33,
+            "negative_label": "-1/3",
+            "summary": "100 Qs (25 Sci, 25 Math, 30 Reas, 20 GA) · 100M · 90m · -1/3"
+          },
+          "subjects": [
+            { "name": "General Science", "slug": "general-science", "question_count": 25, "max_marks": 25, "sort_order": 1 },
+            { "name": "Mathematics", "slug": "mathematics", "question_count": 25, "max_marks": 25, "sort_order": 2 },
+            { "name": "Reasoning", "slug": "reasoning", "question_count": 30, "max_marks": 30, "sort_order": 3 },
+            { "name": "General Awareness & CA", "slug": "general-awareness-ca", "question_count": 20, "max_marks": 20, "sort_order": 4 }
+          ],
+          "syllabus_json": [
+            { "stage": "CBT", "subject": "General Science", "topics": ["Physics (Motion, Force, Energy, Light, Electricity)", "Chemistry (Reactions, Acids/Bases, Periodic Table, Metals)", "Life Sciences (Human Body, Kingdoms, Diseases)"] },
+            { "stage": "CBT", "subject": "Mathematics", "topics": ["Number System & BODMAS", "LCM/HCF & Fractions", "Ratio, %, SI/CI & Profit/Loss", "Time & Work / Distance", "Algebra, Geometry, Trigonometry & Statistics"] },
+            { "stage": "CBT", "subject": "Reasoning & GA", "topics": ["Analogies, Series & Coding", "Syllogism & Venn Diagram", "Data Sufficiency & Directions", "6–8 Month Current Affairs", "Science & Tech, Sports, Culture, History & Polity"] }
+          ]
+        },
+        {
+          "name": "RRB ALP",
+          "slug": "rrb-alp",
+          "description": "Assistant Loco Pilot revised CEN 01/2026 pattern: CBT 1 (no GA), CBT 2 (Part A + Trade Part B), and CBAT.",
+          "official_source_url": "https://indianrailways.gov.in",
+          "stages_json": ["CBT 1 (Qualifying)", "CBT 2 Part A & B", "CBAT (50% Merit)"],
+          "pattern_json": {
+            "questions": 75,
+            "marks": 75,
+            "duration_minutes": 60,
+            "positive_marks": 1,
+            "negative_marks": 0.33,
+            "negative_label": "-1/3",
+            "summary": "CBT 1: 75 Qs / 60m | CBT 2: 175 Qs / 150m (50% Merit + 50% CBAT) · -1/3"
+          },
+          "subjects": [
+            { "name": "Mathematics", "slug": "mathematics", "question_count": 20, "max_marks": 20, "sort_order": 1 },
+            { "name": "Mental Ability & Reasoning", "slug": "mental-ability-reasoning", "question_count": 25, "max_marks": 25, "sort_order": 2 },
+            { "name": "General Science", "slug": "general-science", "question_count": 20, "max_marks": 20, "sort_order": 3 },
+            { "name": "Basic Science & Engineering (CBT 2)", "slug": "basic-science-engineering", "question_count": 40, "max_marks": 40, "sort_order": 4 },
+            { "name": "Relevant Trade (CBT 2 Part B)", "slug": "relevant-trade", "question_count": 75, "max_marks": 75, "sort_order": 5 }
+          ],
+          "syllabus_json": [
+            { "stage": "CBT 1 & 2", "subject": "Mathematics & Reasoning", "topics": ["Number System, BODMAS, LCM/HCF", "Ratio, %, SI/CI & Profit/Loss", "Algebra, Geometry & Trigonometry", "Calendar, Clock & Pipes", "Series, Coding, Syllogism, Venn & DI"] },
+            { "stage": "CBT 1", "subject": "General Science", "topics": ["10th CBSE Physics", "10th CBSE Chemistry", "10th CBSE Life Sciences"] },
+            { "stage": "CBT 2 Part A", "subject": "Basic Science & Engineering", "topics": ["Engineering Drawing & Projections", "Units, Mass, Weight & Density", "Work, Power & Energy", "Heat, Temperature & Basic Electricity", "Levers & Simple Machines", "Safety, Health, Environment & IT Literacy"] }
+          ]
+        },
+        {
+          "name": "RRB Technician (Grade I & III)",
+          "slug": "rrb-technician",
+          "description": "Single-stage CBT for Technician Grade I Signal (Basic Science & Computers focus) and Grade III (General Science 40M).",
+          "official_source_url": "https://indianrailways.gov.in",
+          "stages_json": ["Single CBT (100 Qs)", "DV & Medical"],
+          "pattern_json": {
+            "questions": 100,
+            "marks": 100,
+            "duration_minutes": 90,
+            "positive_marks": 1,
+            "negative_marks": 0.33,
+            "negative_label": "-1/3",
+            "summary": "Gr I: 35 BSE, 20 Comp, 20 Math, 15 Reas, 10 GA | Gr III: 40 Sci, 25 Math, 25 Reas, 10 GA"
+          },
+          "subjects": [
+            { "name": "Basic Science & Engineering (Gr I)", "slug": "basic-science-engineering", "question_count": 35, "max_marks": 35, "sort_order": 1 },
+            { "name": "General Science (Gr III)", "slug": "general-science", "question_count": 40, "max_marks": 40, "sort_order": 2 },
+            { "name": "Basics of Computers & Apps (Gr I)", "slug": "computer-applications", "question_count": 20, "max_marks": 20, "sort_order": 3 },
+            { "name": "Mathematics", "slug": "mathematics", "question_count": 25, "max_marks": 25, "sort_order": 4 },
+            { "name": "General Intelligence & Reasoning", "slug": "general-intelligence-reasoning", "question_count": 25, "max_marks": 25, "sort_order": 5 },
+            { "name": "General Awareness", "slug": "general-awareness", "question_count": 10, "max_marks": 10, "sort_order": 6 }
+          ],
+          "syllabus_json": [
+            { "stage": "Gr I CBT", "subject": "Basic Science & Engineering", "topics": ["Physics Fundamentals", "Electricity & Magnetism", "Faraday & Ampere Laws", "Basic & Digital Electronics", "Microprocessors & Measurements", "CRO, LCD/LED & Transducers"] },
+            { "stage": "Gr I CBT", "subject": "Basics of Computers", "topics": ["Computer Architecture & I/O", "Storage & Networking", "OS (Windows/Unix/Linux)", "MS Office, Internet & Email", "Viruses & Data Representation"] },
+            { "stage": "Gr III CBT", "subject": "General Science & Common", "topics": ["10th Physics, Chemistry & Life Sciences", "Quadratic, AP, Triangles, Trig & Stats", "Analytical Reasoning & Syllogism", "Current Affairs, Polity & History"] }
+          ]
+        },
+        {
+          "name": "RRB JE / DMS / CMA",
+          "slug": "rrb-je",
+          "description": "Two-stage CBT recruitment for Junior Engineer, DMS, and CMA across Civil, Electrical, Electronics, and Mechanical branches.",
+          "official_source_url": "https://indianrailways.gov.in",
+          "stages_json": ["CBT 1 (Screening)", "CBT 2 (Merit)", "DV & Medical"],
+          "pattern_json": {
+            "questions": 100,
+            "marks": 100,
+            "duration_minutes": 90,
+            "positive_marks": 1,
+            "negative_marks": 0.33,
+            "negative_label": "-1/3",
+            "summary": "CBT 1: 100 Qs / 90m | CBT 2: 150 Qs / 120m (100 Tech + 50 Non-Tech) · -1/3"
+          },
+          "subjects": [
+            { "name": "Mathematics", "slug": "mathematics", "question_count": 30, "max_marks": 30, "sort_order": 1 },
+            { "name": "General Science", "slug": "general-science", "question_count": 30, "max_marks": 30, "sort_order": 2 },
+            { "name": "General Intelligence & Reasoning", "slug": "general-intelligence-reasoning", "question_count": 25, "max_marks": 25, "sort_order": 3 },
+            { "name": "General Awareness", "slug": "general-awareness", "question_count": 15, "max_marks": 15, "sort_order": 4 },
+            { "name": "Environment & Pollution Control (CBT 2)", "slug": "environment-pollution-control", "question_count": 10, "max_marks": 10, "sort_order": 5 },
+            { "name": "Basics of Computers (CBT 2)", "slug": "computer-applications", "question_count": 10, "max_marks": 10, "sort_order": 6 },
+            { "name": "Technical Abilities (CBT 2)", "slug": "technical-abilities", "question_count": 100, "max_marks": 100, "sort_order": 7 }
+          ],
+          "syllabus_json": [
+            { "stage": "CBT 2", "subject": "Environment & Computers", "topics": ["Pollution Types & Control", "Waste Management", "Global Warming, Acid Rain & Ozone", "Computer Architecture, OS & MS Office", "Networking, Internet & Viruses"] },
+            { "stage": "CBT 2", "subject": "Technical Abilities", "topics": ["Civil: Structures, Soil, Concrete, Surveying, Highway & Hydraulics", "Electrical: Circuits, Machines, Power Systems & Measurements", "Electronics: Digital, Linear IC, Microprocessors & Networks", "Mechanical: SOM, Thermal, Fluids, Machining & Welding"] }
+          ]
+        },
+        {
+          "name": "RPF Constable",
+          "slug": "rpf-constable",
+          "description": "Railway Protection Force Constable 10th-level CBT (no English) followed by rigorous qualifying PET & PMT.",
+          "official_source_url": "https://indianrailways.gov.in",
+          "stages_json": ["CBT (120 Qs)", "PET & PMT", "DV"],
+          "pattern_json": {
+            "questions": 120,
+            "marks": 120,
+            "duration_minutes": 90,
+            "positive_marks": 1,
+            "negative_marks": 0.33,
+            "negative_label": "-1/3",
+            "summary": "120 Qs (50 GA, 35 Math, 35 Reas) · 120M · 90m · -1/3"
+          },
+          "subjects": [
+            { "name": "General Awareness", "slug": "general-awareness", "question_count": 50, "max_marks": 50, "sort_order": 1 },
+            { "name": "Basic Arithmetic", "slug": "basic-arithmetic", "question_count": 35, "max_marks": 35, "sort_order": 2 },
+            { "name": "General Intelligence & Reasoning", "slug": "general-intelligence-reasoning", "question_count": 35, "max_marks": 35, "sort_order": 3 }
+          ],
+          "syllabus_json": [
+            { "stage": "CBT", "subject": "General Awareness", "topics": ["Current Affairs", "Indian History & Culture", "Geography & Economy", "Polity & Constitution", "General Science & Sports"] },
+            { "stage": "CBT", "subject": "Basic Arithmetic & Reasoning", "topics": ["Number System, Fractions, Ratio & %", "SI/CI, Profit/Loss & Discount", "DI Tables, Mensuration, Time & Work/Distance", "Analogy, Series, Spatial, Syllogism & Coding"] }
+          ]
+        },
+        {
+          "name": "RPF Sub-Inspector (SI)",
+          "slug": "rpf-si",
+          "description": "Railway Protection Force SI Graduate-level CBT (no English) deciding 100% merit alongside qualifying PET & PMT.",
+          "official_source_url": "https://indianrailways.gov.in",
+          "stages_json": ["CBT (120 Qs)", "PET & PMT", "DV"],
+          "pattern_json": {
+            "questions": 120,
+            "marks": 120,
+            "duration_minutes": 90,
+            "positive_marks": 1,
+            "negative_marks": 0.33,
+            "negative_label": "-1/3",
+            "summary": "120 Qs (50 GA, 35 Math, 35 Reas) · 120M · 90m · -1/3"
+          },
+          "subjects": [
+            { "name": "General Awareness", "slug": "general-awareness", "question_count": 50, "max_marks": 50, "sort_order": 1 },
+            { "name": "Basic Arithmetic", "slug": "basic-arithmetic", "question_count": 35, "max_marks": 35, "sort_order": 2 },
+            { "name": "General Intelligence & Reasoning", "slug": "general-intelligence-reasoning", "question_count": 35, "max_marks": 35, "sort_order": 3 }
+          ],
+          "syllabus_json": [
+            { "stage": "CBT", "subject": "General Awareness", "topics": ["Current Affairs", "Ancient/Medieval/Modern History", "India & World Geography", "Constitution, Polity & Economy", "General Science & Environment"] },
+            { "stage": "CBT", "subject": "Basic Arithmetic & Reasoning", "topics": ["Arithmetic & Mensuration", "Tables & Graphs (DI)", "Syllogism & Statement-Conclusion", "Coding-Decoding & Non-Verbal Series"] }
+          ]
+        },
+        {
+          "name": "RRB Paramedical Categories",
+          "slug": "rrb-paramedical",
+          "description": "Single-stage CBT for Nursing Superintendent, Pharmacist, ECG Technician, and Lab posts with 70% Professional Ability.",
+          "official_source_url": "https://indianrailways.gov.in",
+          "stages_json": ["Single CBT (100 Qs)", "DV & Medical"],
+          "pattern_json": {
+            "questions": 100,
+            "marks": 100,
+            "duration_minutes": 90,
+            "positive_marks": 1,
+            "negative_marks": 0.33,
+            "negative_label": "-1/3",
+            "summary": "100 Qs (70 Prof, 10 GA, 10 Math/Reas, 10 Sci) · 100M · 90m · -1/3"
+          },
+          "subjects": [
+            { "name": "Professional Ability", "slug": "professional-ability", "question_count": 70, "max_marks": 70, "sort_order": 1 },
+            { "name": "General Awareness", "slug": "general-awareness", "question_count": 10, "max_marks": 10, "sort_order": 2 },
+            { "name": "General Arithmetic, GI & Reasoning", "slug": "arithmetic-gi-reasoning", "question_count": 10, "max_marks": 10, "sort_order": 3 },
+            { "name": "General Science", "slug": "general-science", "question_count": 10, "max_marks": 10, "sort_order": 4 }
+          ],
+          "syllabus_json": [
+            { "stage": "CBT", "subject": "Professional Ability", "topics": ["Nursing: Anatomy, Physiology, Med-Surg, Pediatric, OBG & Community Health", "Pharmacy: Pharmaceutics, Pharmacology & Clinical Pharmacy", "ECG: Biochemistry & Cardiovascular Investigations"] },
+            { "stage": "CBT", "subject": "Non-Technical (30M)", "topics": ["RRB Arithmetic & Reasoning", "10th Physics, Chemistry & Life Sciences", "Current Affairs, Polity & Geography"] }
+          ]
+        },
+        {
+          "name": "RRB Ministerial & Isolated Categories",
+          "slug": "rrb-ministerial-isolated",
+          "description": "Specialized railway CBT covering Teachers, Jr. Translator (Hindi), Stenographer, Welfare Inspector, and Law posts.",
+          "official_source_url": "https://indianrailways.gov.in",
+          "stages_json": ["Single CBT (100 Qs)", "Skill / Teaching / Translation Test", "DV"],
+          "pattern_json": {
+            "questions": 100,
+            "marks": 100,
+            "duration_minutes": 90,
+            "positive_marks": 1,
+            "negative_marks": 0.33,
+            "negative_label": "-1/3",
+            "summary": "100 Qs (50 Prof, 15 GA, 15 Reas, 10 Math, 10 Sci) · 90m · -1/3"
+          },
+          "subjects": [
+            { "name": "Professional Ability", "slug": "professional-ability", "question_count": 50, "max_marks": 50, "sort_order": 1 },
+            { "name": "General Awareness", "slug": "general-awareness", "question_count": 15, "max_marks": 15, "sort_order": 2 },
+            { "name": "General Intelligence & Reasoning", "slug": "general-intelligence-reasoning", "question_count": 15, "max_marks": 15, "sort_order": 3 },
+            { "name": "Mathematics", "slug": "mathematics", "question_count": 10, "max_marks": 10, "sort_order": 4 },
+            { "name": "General Science", "slug": "general-science", "question_count": 10, "max_marks": 10, "sort_order": 5 }
+          ],
+          "syllabus_json": [
+            { "stage": "CBT", "subject": "Common & Translator Topics", "topics": ["RRB Arithmetic & Reasoning", "10th General Science", "Computer Fundamentals & MS Office", "English/Hindi Grammar & Translation"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Banking",
+      "slug": "banking",
+      "display_order": 4,
+      "exams": [
+        {
+          "name": "IBPS PO Prelims",
+          "slug": "ibps-po-prelims",
+          "description": "Revised 2026 IBPS PO (CRP PO/MT-XVI) Prelims & Mains covering locked sectional timers, DI, Reasoning, and Descriptive.",
+          "official_source_url": "https://www.ibps.in",
+          "stages_json": ["Prelims", "Mains (Obj + Descriptive)", "Personality Test & Interview"],
+          "pattern_json": {
+            "questions": 100,
+            "marks": 100,
+            "duration_minutes": 60,
+            "positive_marks": 1,
+            "negative_marks": 0.25,
+            "negative_label": "-0.25",
+            "summary": "Pre: 100 Qs (30 Eng, 35 Quant/30M, 35 Reas/40M) · 60m | Mains: 170+2 Qs / 225M"
+          },
+          "subjects": [
+            { "name": "English Language", "slug": "english-language", "question_count": 30, "max_marks": 30, "sort_order": 1 },
+            { "name": "Quantitative Aptitude", "slug": "quantitative-aptitude", "question_count": 35, "max_marks": 30, "sort_order": 2 },
+            { "name": "Reasoning Ability", "slug": "reasoning-ability", "question_count": 35, "max_marks": 40, "sort_order": 3 },
+            { "name": "General / Banking Awareness (Mains)", "slug": "general-banking-awareness", "question_count": 50, "max_marks": 60, "sort_order": 4 }
+          ],
+          "syllabus_json": [
+            { "stage": "Prelims & Mains", "subject": "Reasoning Ability", "topics": ["Puzzles & Seating (Floor/Flat/Box/Scheduling)", "Syllogism & Coded Inequalities", "Blood Relations & Directions", "Coding-Decoding & Input-Output", "Data Sufficiency & Critical Reasoning"] },
+            { "stage": "Prelims & Mains", "subject": "Quantitative Aptitude & DI", "topics": ["Simplification & Approximation", "Number Series & Quadratic Equations", "Table, Bar, Line, Pie, Caselet & Missing DI", "Arithmetic, Mensuration, P&C & Probability", "Quantity Comparison & Data Sufficiency"] },
+            { "stage": "Prelims & Mains", "subject": "English & Banking Awareness", "topics": ["Reading Comprehension & Cloze", "Para Jumbles, Error Spotting & Word Swap", "Connectors & Descriptive Essay/Comprehension", "6-Month CA, RBI Circulars, Digital Banking, Budget & Schemes"] }
+          ]
+        },
+        {
+          "name": "SBI PO Prelims",
+          "slug": "sbi-po-prelims",
+          "description": "Revised 2026 SBI PO examination featuring overall-only Prelims cutoff, tough Mains DI/Reasoning, and Descriptive Email/Report tasks.",
+          "official_source_url": "https://sbi.co.in/web/careers",
+          "stages_json": ["Prelims", "Mains (Obj + Descriptive)", "Psychometric, GE & Interview"],
+          "pattern_json": {
+            "questions": 100,
+            "marks": 100,
+            "duration_minutes": 60,
+            "positive_marks": 1,
+            "negative_marks": 0.25,
+            "negative_label": "-0.25",
+            "summary": "Pre: 100 Qs (40 Eng, 30 Quant, 30 Reas) · 60m | Mains: 170+3 Qs / 230M"
+          },
+          "subjects": [
+            { "name": "English Language", "slug": "english-language", "question_count": 40, "max_marks": 40, "sort_order": 1 },
+            { "name": "Quantitative Aptitude", "slug": "quantitative-aptitude", "question_count": 30, "max_marks": 30, "sort_order": 2 },
+            { "name": "Reasoning Ability", "slug": "reasoning-ability", "question_count": 30, "max_marks": 30, "sort_order": 3 },
+            { "name": "General / Banking Knowledge (Mains)", "slug": "general-banking-knowledge", "question_count": 60, "max_marks": 60, "sort_order": 4 }
+          ],
+          "syllabus_json": [
+            { "stage": "Prelims & Mains", "subject": "Reasoning & Computer Aptitude", "topics": ["Multi-Variable Floor+Flat Puzzles", "Machine Input-Output", "Coded Syllogism & Critical Reasoning", "Computer Fundamentals, OS, Networking & DBMS"] },
+            { "stage": "Prelims & Mains", "subject": "Data Analysis & Interpretation", "topics": ["Missing-Data Caselet DI", "Variable-Based Arithmetic", "Quantity I/II/III & Data Sufficiency", "Number Series & Quadratic Equations"] },
+            { "stage": "Mains", "subject": "English Descriptive & GA", "topics": ["Email, Report & Situation Analysis/Precis", "Editorial RC & Sentence Connectors", "RBI Circulars, Basel Norms, Economy & Budget"] }
+          ]
+        },
+        {
+          "name": "IBPS Clerk / CSA",
+          "slug": "ibps-clerk",
+          "description": "Revised CRP CSA-XVI pattern: 100-question Prelims and 160-question Mains (200M / 125m) with no interview, followed by LLPT.",
+          "official_source_url": "https://www.ibps.in",
+          "stages_json": ["Prelims", "Mains (160 Qs)", "LLPT"],
+          "pattern_json": {
+            "questions": 100,
+            "marks": 100,
+            "duration_minutes": 60,
+            "positive_marks": 1,
+            "negative_marks": 0.25,
+            "negative_label": "-0.25",
+            "summary": "Pre: 100 Qs / 60m | Mains: 160 Qs / 200M / 125m · -1/4th"
+          },
+          "subjects": [
+            { "name": "English Language", "slug": "english-language", "question_count": 30, "max_marks": 30, "sort_order": 1 },
+            { "name": "Numerical Ability", "slug": "numerical-ability", "question_count": 35, "max_marks": 35, "sort_order": 2 },
+            { "name": "Reasoning Ability", "slug": "reasoning-ability", "question_count": 35, "max_marks": 35, "sort_order": 3 },
+            { "name": "General / Financial Awareness (Mains)", "slug": "financial-awareness", "question_count": 40, "max_marks": 40, "sort_order": 4 }
+          ],
+          "syllabus_json": [
+            { "stage": "Prelims & Mains", "subject": "Numerical Ability", "topics": ["Simplification & Approximation", "Number Series & Quadratic", "Arithmetic & 2-Layer DI", "Mensuration & Probability"] },
+            { "stage": "Prelims & Mains", "subject": "Reasoning & Financial Awareness", "topics": ["Puzzles, Seating & Syllogism", "Inequalities, Coding & Input-Output", "RBI, SEBI, IRDAI, Budget & Static GK", "Computer Aptitude Basics"] }
+          ]
+        },
+        {
+          "name": "SBI Clerk (Junior Associate)",
+          "slug": "sbi-clerk",
+          "description": "High-speed clerical recruitment with no sectional cut-offs in Prelims (100 Qs) and Mains (190 Qs / 200M) plus qualifying LPT.",
+          "official_source_url": "https://sbi.co.in/web/careers",
+          "stages_json": ["Prelims", "Mains (190 Qs)", "LPT"],
+          "pattern_json": {
+            "questions": 100,
+            "marks": 100,
+            "duration_minutes": 60,
+            "positive_marks": 1,
+            "negative_marks": 0.25,
+            "negative_label": "-0.25",
+            "summary": "Pre: 100 Qs / 60m | Mains: 190 Qs / 200M / 160m · -0.25"
+          },
+          "subjects": [
+            { "name": "English Language", "slug": "english-language", "question_count": 30, "max_marks": 30, "sort_order": 1 },
+            { "name": "Numerical Ability", "slug": "numerical-ability", "question_count": 35, "max_marks": 35, "sort_order": 2 },
+            { "name": "Reasoning Ability", "slug": "reasoning-ability", "question_count": 35, "max_marks": 35, "sort_order": 3 },
+            { "name": "General / Financial Awareness (Mains)", "slug": "financial-awareness", "question_count": 50, "max_marks": 50, "sort_order": 4 }
+          ],
+          "syllabus_json": [
+            { "stage": "Prelims & Mains", "subject": "Quant, Reasoning & English", "topics": ["Simplification, Series & Quadratic", "DI & Full Arithmetic", "Puzzles, Seating, Syllogism & Coding", "RC, Cloze, Error Spotting & Column Matching"] },
+            { "stage": "Mains", "subject": "Financial Awareness", "topics": ["National/International Current Affairs", "Banking Terms & Economy", "Reports, Indexes & Static GK"] }
+          ]
+        },
+        {
+          "name": "IBPS RRB PO (Scale I)",
+          "slug": "ibps-rrb-po",
+          "description": "Regional Rural Bank Officer Scale I recruitment with no English in Prelims and Hindi/English language choice in Mains.",
+          "official_source_url": "https://www.ibps.in",
+          "stages_json": ["Prelims (80 Qs)", "Mains (200 Qs)", "Interview"],
+          "pattern_json": {
+            "questions": 80,
+            "marks": 80,
+            "duration_minutes": 45,
+            "positive_marks": 1,
+            "negative_marks": 0.25,
+            "negative_label": "-0.25",
+            "summary": "Pre: 80 Qs (40 Reas, 40 Quant) · 45m | Mains: 200 Qs / 200M · -0.25"
+          },
+          "subjects": [
+            { "name": "Reasoning Ability", "slug": "reasoning-ability", "question_count": 40, "max_marks": 40, "sort_order": 1 },
+            { "name": "Quantitative Aptitude", "slug": "quantitative-aptitude", "question_count": 40, "max_marks": 40, "sort_order": 2 },
+            { "name": "Computer Knowledge (Mains)", "slug": "computer-knowledge", "question_count": 40, "max_marks": 20, "sort_order": 3 },
+            { "name": "General Awareness (Mains)", "slug": "general-awareness", "question_count": 40, "max_marks": 40, "sort_order": 4 },
+            { "name": "English / Hindi Language (Mains)", "slug": "english-hindi-language", "question_count": 40, "max_marks": 40, "sort_order": 5 }
+          ],
+          "syllabus_json": [
+            { "stage": "Prelims & Mains", "subject": "Reasoning & Quant", "topics": ["Puzzles, Seating & Input-Output", "Inequalities, Syllogism & Coding", "Simplification, Series & Quadratic", "DI, Arithmetic, P&C & Probability"] },
+            { "stage": "Mains", "subject": "Computer, GA & Language", "topics": ["OS, DBMS, Networking, MS Office & Cyber Security", "Rural Banking, RRBs, RBI & Current Affairs", "English RC/Cloze or Hindi व्याकरण व गद्यांश"] }
+          ]
+        },
+        {
+          "name": "IBPS RRB Clerk (Office Assistant)",
+          "slug": "ibps-rrb-clerk",
+          "description": "High-speed Office Assistant (Multipurpose) exam with no interview; final merit strictly on Mains normalized score.",
+          "official_source_url": "https://www.ibps.in",
+          "stages_json": ["Prelims (80 Qs)", "Mains (200 Qs)"],
+          "pattern_json": {
+            "questions": 80,
+            "marks": 80,
+            "duration_minutes": 45,
+            "positive_marks": 1,
+            "negative_marks": 0.25,
+            "negative_label": "-0.25",
+            "summary": "Pre: 80 Qs (40 Reas, 40 Num) · 45m | Mains: 200 Qs / 200M (No Interview)"
+          },
+          "subjects": [
+            { "name": "Reasoning Ability", "slug": "reasoning-ability", "question_count": 40, "max_marks": 40, "sort_order": 1 },
+            { "name": "Numerical Ability", "slug": "numerical-ability", "question_count": 40, "max_marks": 40, "sort_order": 2 },
+            { "name": "Computer Knowledge (Mains)", "slug": "computer-knowledge", "question_count": 40, "max_marks": 20, "sort_order": 3 },
+            { "name": "General Awareness (Mains)", "slug": "general-awareness", "question_count": 40, "max_marks": 40, "sort_order": 4 },
+            { "name": "English / Hindi Language (Mains)", "slug": "english-hindi-language", "question_count": 40, "max_marks": 40, "sort_order": 5 }
+          ],
+          "syllabus_json": [
+            { "stage": "Prelims & Mains", "subject": "Core RRB Clerk", "topics": ["Speed Simplification & Series", "Arithmetic & Tabular/Bar DI", "Linear/Circular Seating & Puzzles", "Computer Knowledge & Rural Banking GA", "English or Hindi Language"] }
+          ]
+        },
+        {
+          "name": "RBI Grade B",
+          "slug": "rbi-grade-b",
+          "description": "Premier banking regulator Officer exam featuring high-weightage Phase 1 GA (80M) and Phase 2 ESI, English, and FM.",
+          "official_source_url": "https://opportunities.rbi.org.in",
+          "stages_json": ["Phase 1 (200 Qs)", "Phase 2 (ESI, Eng, FM)", "Interview (75M)"],
+          "pattern_json": {
+            "questions": 200,
+            "marks": 200,
+            "duration_minutes": 120,
+            "positive_marks": 1,
+            "negative_marks": 0.25,
+            "negative_label": "-0.25",
+            "summary": "Phase 1: 200 Qs / 200M / 120m | Phase 2: 300M (ESI, Eng, FM) + Interview 75M"
+          },
+          "subjects": [
+            { "name": "General Awareness", "slug": "general-awareness", "question_count": 80, "max_marks": 80, "sort_order": 1 },
+            { "name": "Reasoning Ability", "slug": "reasoning-ability", "question_count": 60, "max_marks": 60, "sort_order": 2 },
+            { "name": "Quantitative Aptitude", "slug": "quantitative-aptitude", "question_count": 30, "max_marks": 30, "sort_order": 3 },
+            { "name": "English Language", "slug": "english-language", "question_count": 30, "max_marks": 30, "sort_order": 4 },
+            { "name": "Economic & Social Issues (Phase 2)", "slug": "economic-social-issues", "question_count": 30, "max_marks": 100, "sort_order": 5 },
+            { "name": "Finance & Management (Phase 2)", "slug": "finance-management", "question_count": 30, "max_marks": 100, "sort_order": 6 }
+          ],
+          "syllabus_json": [
+            { "stage": "Phase 2", "subject": "Economic & Social Issues (ESI)", "topics": ["GDP, HDI & SDGs", "Inflation (CPI/WPI)", "Monetary & Fiscal Policy", "Globalisation, BoP, IMF/WTO", "Poverty, Urbanisation, Budget & Survey"] },
+            { "stage": "Phase 2", "subject": "Finance & Management (FM)", "topics": ["Indian Financial System & Regulators", "Money & Capital Markets", "NPAs & Basel Norms", "Motivation & Leadership Theories", "Corporate Governance & Ethics", "Communication & Conflict Management"] }
+          ]
+        },
+        {
+          "name": "RBI Assistant",
+          "slug": "rbi-assistant",
+          "description": "Fast-paced Reserve Bank Assistant exam across Prelims (100 Qs), Mains (200 Qs with Computer), and LPT.",
+          "official_source_url": "https://opportunities.rbi.org.in",
+          "stages_json": ["Prelims (100 Qs)", "Mains (200 Qs)", "LPT"],
+          "pattern_json": {
+            "questions": 100,
+            "marks": 100,
+            "duration_minutes": 60,
+            "positive_marks": 1,
+            "negative_marks": 0.25,
+            "negative_label": "-0.25",
+            "summary": "Pre: 100 Qs / 60m | Mains: 200 Qs / 200M / 135m + LPT · -0.25"
+          },
+          "subjects": [
+            { "name": "English Language", "slug": "english-language", "question_count": 30, "max_marks": 30, "sort_order": 1 },
+            { "name": "Numerical Ability", "slug": "numerical-ability", "question_count": 35, "max_marks": 35, "sort_order": 2 },
+            { "name": "Reasoning Ability", "slug": "reasoning-ability", "question_count": 35, "max_marks": 35, "sort_order": 3 },
+            { "name": "Computer Knowledge (Mains)", "slug": "computer-knowledge", "question_count": 40, "max_marks": 40, "sort_order": 4 },
+            { "name": "General Awareness (Mains)", "slug": "general-awareness", "question_count": 40, "max_marks": 40, "sort_order": 5 }
+          ],
+          "syllabus_json": [
+            { "stage": "Prelims & Mains", "subject": "Core Syllabus", "topics": ["Simplification, Series, HCF/LCM & DI", "Puzzles, Seating, Syllogism & Coding", "RC, Cloze & Error Detection", "Computer Basics, Networking, MS Office & Viruses", "RBI Banking Terms & Current Affairs"] }
+          ]
+        },
+        {
+          "name": "IBPS SO",
+          "slug": "ibps-so",
+          "description": "Revised 2026 Specialist Officer exam (IT, AFO, Law, HR, Marketing, Rajbhasha) with Professional Knowledge in Prelims & Mains.",
+          "official_source_url": "https://www.ibps.in",
+          "stages_json": ["Prelims (100 Qs / 125M)", "Mains (Obj + Desc)", "Interview"],
+          "pattern_json": {
+            "questions": 100,
+            "marks": 125,
+            "duration_minutes": 80,
+            "positive_marks": 1,
+            "negative_marks": 0.25,
+            "negative_label": "-0.25",
+            "summary": "Revised 2026 Pre: 100 Qs / 125M / 80m (incl. PK) | Mains: 150+2 Qs / 225M"
+          },
+          "subjects": [
+            { "name": "English Language", "slug": "english-language", "question_count": 25, "max_marks": 25, "sort_order": 1 },
+            { "name": "Reasoning", "slug": "reasoning", "question_count": 25, "max_marks": 25, "sort_order": 2 },
+            { "name": "Quantitative Aptitude / GA", "slug": "quant-or-ga", "question_count": 25, "max_marks": 25, "sort_order": 3 },
+            { "name": "Professional Knowledge", "slug": "professional-knowledge", "question_count": 25, "max_marks": 50, "sort_order": 4 }
+          ],
+          "syllabus_json": [
+            { "stage": "Mains", "subject": "IT Officer", "topics": ["DBMS & SQL", "OSI/TCP-IP Networking", "Operating Systems", "Data Structures & Algorithms", "Software Engineering", "OOP & Computer Organization"] },
+            { "stage": "Mains", "subject": "Law, HR, Marketing, AFO & Rajbhasha", "topics": ["SARFAESI, PMLA, Banking Regulation & NI Act", "HRD, Labour Laws & OB", "Market Segmentation & PLC", "Soil Science, Agronomy & Animal Husbandry", "Official Language Rules & Translation"] }
+          ]
+        },
+        {
+          "name": "NABARD Grade A",
+          "slug": "nabard-grade-a",
+          "description": "Assistant Manager (RDBS) examination featuring ESI & ARD merit sections alongside qualifying aptitude papers.",
+          "official_source_url": "https://www.nabard.org",
+          "stages_json": ["Phase 1 (200 Qs)", "Phase 2 (English + ESI/ARD)", "Interview (50M)"],
+          "pattern_json": {
+            "questions": 200,
+            "marks": 200,
+            "duration_minutes": 120,
+            "positive_marks": 1,
+            "negative_marks": 0.25,
+            "negative_label": "-0.25",
+            "summary": "Phase 1: 200 Qs / 200M / 120m (No Sec. Timer) | Phase 2: 200M · -1/4th"
+          },
+          "subjects": [
+            { "name": "General Awareness", "slug": "general-awareness", "question_count": 20, "max_marks": 20, "sort_order": 1 },
+            { "name": "Economic & Social Issues (ESI)", "slug": "economic-social-issues", "question_count": 40, "max_marks": 40, "sort_order": 2 },
+            { "name": "Agriculture & Rural Development (ARD)", "slug": "agriculture-rural-development", "question_count": 40, "max_marks": 40, "sort_order": 3 },
+            { "name": "Reasoning & Quant", "slug": "reasoning-quant", "question_count": 40, "max_marks": 40, "sort_order": 4 },
+            { "name": "English, Computer & Decision Making", "slug": "english-computer-dm", "question_count": 60, "max_marks": 60, "sort_order": 5 }
+          ],
+          "syllabus_json": [
+            { "stage": "Phase 1 & 2", "subject": "Agriculture & Rural Development (ARD)", "topics": ["Soil & Water Conservation", "Agronomy & Horticulture", "Animal Husbandry & Fisheries", "Rural Credit & NABARD Schemes", "Forestry & Farm Engineering"] },
+            { "stage": "Phase 1 & 2", "subject": "ESI & Descriptive English", "topics": ["Indian Economy & Fiscal/Monetary Policy", "Sustainable Development & Social Justice", "Essay, Precis & Comprehension"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "UPSC & State PSC",
+      "slug": "upsc-state-psc",
+      "display_order": 5,
+      "exams": [
+        {
+          "name": "UPSC CSE Prelims",
+          "slug": "upsc-cse-prelims",
+          "description": "Civil Services Examination (IAS/IPS/IFS) Prelims GS Paper I and qualifying CSAT Paper II (33%).",
+          "official_source_url": "https://upsc.gov.in",
+          "stages_json": ["Prelims (GS + CSAT)", "Mains (9 Papers)", "Personality Test (275M)"],
+          "pattern_json": {
+            "questions": 180,
+            "marks": 400,
+            "duration_minutes": 240,
+            "positive_marks": 2,
+            "negative_marks": 0.66,
+            "negative_label": "-1/3",
+            "summary": "GS1: 100 Qs / 200M (-0.66) | CSAT: 80 Qs / 200M (-0.83, 33% Qual.)"
+          },
+          "subjects": [
+            { "name": "General Studies Paper I", "slug": "gs-paper-i", "question_count": 100, "max_marks": 200, "sort_order": 1 },
+            { "name": "CSAT Paper II", "slug": "csat-paper-ii", "question_count": 80, "max_marks": 200, "sort_order": 2 }
+          ],
+          "syllabus_json": [
+            { "stage": "Prelims", "subject": "General Studies Paper I", "topics": ["Current Events", "History & Indian National Movement", "Indian & World Geography", "Polity, Constitution & Governance", "Economic & Social Development", "Environment, Biodiversity & Climate", "General Science"] },
+            { "stage": "Prelims", "subject": "CSAT Paper II", "topics": ["Comprehension", "Logical Reasoning & Analytical Ability", "Decision Making", "General Mental Ability", "Basic Numeracy (Class X)", "Data Interpretation"] },
+            { "stage": "Mains", "subject": "GS Papers I–IV & Essay", "topics": ["Heritage, History, Society & Geography", "Constitution, Governance, Social Justice & IR", "Economy, Agriculture, S&T, Environment & Security", "Ethics, Integrity & Case Studies"] }
+          ]
+        },
+        {
+          "name": "UPSC Indian Forest Service (IFoS)",
+          "slug": "upsc-ifos",
+          "description": "Indian Forest Service sharing CSE Prelims with 6 descriptive English-only Mains papers and 300M interview.",
+          "official_source_url": "https://upsc.gov.in",
+          "stages_json": ["Common Prelims", "Mains (6 Papers)", "Interview (300M)"],
+          "pattern_json": {
+            "questions": 180,
+            "marks": 1700,
+            "duration_minutes": 240,
+            "positive_marks": 2,
+            "negative_marks": 0.66,
+            "negative_label": "-1/3 (Prelims)",
+            "summary": "Common CSE Prelims | Mains: 1400M (Eng.) + Interview 300M = 1700M"
+          },
+          "subjects": [
+            { "name": "General English (Mains Paper I)", "slug": "general-english", "question_count": 4, "max_marks": 300, "sort_order": 1 },
+            { "name": "General Knowledge (Mains Paper II)", "slug": "general-knowledge", "question_count": 6, "max_marks": 300, "sort_order": 2 },
+            { "name": "Optional Subjects (Papers III–VI)", "slug": "optional-subjects", "question_count": 4, "max_marks": 800, "sort_order": 3 }
+          ],
+          "syllabus_json": [
+            { "stage": "Mains", "subject": "Core & Optional", "topics": ["General English (Essay, Precis, Grammar)", "General Knowledge (CA, Polity, History, Geography)", "Two Approved Science/Forestry/Engg. Optionals"] }
+          ]
+        },
+        {
+          "name": "UPSC ESE / IES",
+          "slug": "upsc-ese",
+          "description": "Engineering Services Exam for Civil, Mechanical, Electrical, and E&TC Group A officers (1300M total merit).",
+          "official_source_url": "https://upsc.gov.in",
+          "stages_json": ["Prelims (500M)", "Mains Conv. (600M)", "Interview (200M)"],
+          "pattern_json": {
+            "questions": 250,
+            "marks": 500,
+            "duration_minutes": 300,
+            "positive_marks": 2,
+            "negative_marks": 0.66,
+            "negative_label": "-1/3",
+            "summary": "Pre: P1 (200M) + P2 (300M) | Mains: 600M | Interview: 200M"
+          },
+          "subjects": [
+            { "name": "GS & Engineering Aptitude (P1)", "slug": "gs-engineering-aptitude", "question_count": 100, "max_marks": 200, "sort_order": 1 },
+            { "name": "Discipline Core Engineering (P2)", "slug": "core-engineering", "question_count": 150, "max_marks": 300, "sort_order": 2 }
+          ],
+          "syllabus_json": [
+            { "stage": "Prelims P1", "subject": "GS & Engineering Aptitude", "topics": ["Current Issues", "Logical Reasoning", "Engineering Maths", "Design, Drawing & Safety", "Standards & Quality", "Energy, Environment & Project Mgmt.", "Material Science, ICT & Ethics"] },
+            { "stage": "Prelims P2 & Mains", "subject": "Core Branches", "topics": ["Civil Engineering", "Mechanical Engineering", "Electrical Engineering", "Electronics & Telecommunication"] }
+          ]
+        },
+        {
+          "name": "UPSC CMS (Combined Medical Services)",
+          "slug": "upsc-cms",
+          "description": "Online CBT for MBBS graduates covering General Medicine, Paediatrics, Surgery, OBG, and PSM (600M merit).",
+          "official_source_url": "https://upsc.gov.in",
+          "stages_json": ["Paper I CBT", "Paper II CBT", "Personality Test (100M)"],
+          "pattern_json": {
+            "questions": 240,
+            "marks": 500,
+            "duration_minutes": 240,
+            "positive_marks": 2.08,
+            "negative_marks": 0.69,
+            "negative_label": "-1/3",
+            "summary": "P1: 120 Qs / 250M | P2: 120 Qs / 250M | Interview: 100M · -1/3"
+          },
+          "subjects": [
+            { "name": "General Medicine & Paediatrics (P1)", "slug": "medicine-paediatrics", "question_count": 120, "max_marks": 250, "sort_order": 1 },
+            { "name": "Surgery, OBG & PSM (P2)", "slug": "surgery-obg-psm", "question_count": 120, "max_marks": 250, "sort_order": 2 }
+          ],
+          "syllabus_json": [
+            { "stage": "Paper I", "subject": "General Medicine & Paediatrics", "topics": ["Cardiology, Respiratory, GI, Neurology", "Hematology, Endocrinology & Infectious Diseases", "Emergency Care & Psychiatry", "Newborn Care, Milestones & Immunization"] },
+            { "stage": "Paper II", "subject": "Surgery, OBG & PSM", "topics": ["General Surgery, ENT, Ophth. & Ortho.", "Antenatal, Labour & Gynaecology", "Epidemiology, Biostatistics & National Health Programmes"] }
+          ]
+        },
+        {
+          "name": "UPSC IES / ISS",
+          "slug": "upsc-ies-iss",
+          "description": "Indian Economic Service & Indian Statistical Service 6-paper examination plus Viva Voce (1200M total).",
+          "official_source_url": "https://upsc.gov.in",
+          "stages_json": ["Written (6 Papers - 1000M)", "Viva Voce (200M)"],
+          "pattern_json": {
+            "questions": 6,
+            "marks": 1000,
+            "duration_minutes": 1080,
+            "positive_marks": 1,
+            "negative_marks": 0.33,
+            "negative_label": "-1/3 (Obj.)",
+            "summary": "6 Written Papers (1000M) + Viva Voce (200M) = 1200M"
+          },
+          "subjects": [
+            { "name": "General English & General Studies", "slug": "english-general-studies", "question_count": 2, "max_marks": 200, "sort_order": 1 },
+            { "name": "General & Indian Economics (IES)", "slug": "economics", "question_count": 4, "max_marks": 800, "sort_order": 2 },
+            { "name": "Statistics I–IV (ISS)", "slug": "statistics", "question_count": 4, "max_marks": 800, "sort_order": 3 }
+          ],
+          "syllabus_json": [
+            { "stage": "Written", "subject": "IES & ISS", "topics": ["General English & General Studies (Descriptive)", "General Economics I–III & Indian Economics", "Statistics I–II (Objective) & III–IV (Descriptive)"] }
+          ]
+        },
+        {
+          "name": "UPSC Combined Geo-Scientist (CGSE)",
+          "slug": "upsc-geo-scientist",
+          "description": "Three-stage English-only recruitment for GSI & CGWB across Geology, Geophysics, and Chemistry streams.",
+          "official_source_url": "https://upsc.gov.in",
+          "stages_json": ["Prelims (400M)", "Mains (600M)", "Interview (200M)"],
+          "pattern_json": {
+            "questions": 200,
+            "marks": 400,
+            "duration_minutes": 240,
+            "positive_marks": 2,
+            "negative_marks": 0.66,
+            "negative_label": "-1/3",
+            "summary": "Pre: 400M (-1/3) | Mains: 3×200M Conv. | Interview: 200M = 1200M"
+          },
+          "subjects": [
+            { "name": "General Studies (Prelims P1)", "slug": "general-studies", "question_count": 100, "max_marks": 100, "sort_order": 1 },
+            { "name": "Geology / Geophysics / Chemistry (P2)", "slug": "stream-subject", "question_count": 120, "max_marks": 300, "sort_order": 2 }
+          ],
+          "syllabus_json": [
+            { "stage": "Prelims & Mains", "subject": "Stream Papers", "topics": ["General Studies (Prelims)", "Geology / Geophysics / Chemistry (Prelims & 3 Descriptive Mains Papers)"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Teaching",
+      "slug": "teaching",
+      "display_order": 6,
+      "exams": [
+        {
+          "name": "CTET Paper I & II",
+          "slug": "ctet",
+          "description": "CBSE Central Teacher Eligibility Test for Classes 1–5 (Paper I) and 6–8 (Paper II) with no negative marking.",
+          "official_source_url": "https://ctet.nic.in",
+          "stages_json": ["Paper I (1–5)", "Paper II (6–8)"],
+          "pattern_json": {
+            "questions": 150,
+            "marks": 150,
+            "duration_minutes": 150,
+            "positive_marks": 1,
+            "negative_marks": 0,
+            "negative_label": "0 Negative",
+            "summary": "150 Qs · 150 Marks · 150 Min · +1 / No Negative"
+          },
+          "subjects": [
+            { "name": "Child Development & Pedagogy (CDP)", "slug": "cdp", "question_count": 30, "max_marks": 30, "sort_order": 1 },
+            { "name": "Language I & II", "slug": "language-i-ii", "question_count": 60, "max_marks": 60, "sort_order": 2 },
+            { "name": "Mathematics & EVS (Paper I)", "slug": "mathematics-evs-paper-i", "question_count": 60, "max_marks": 60, "sort_order": 3 },
+            { "name": "Maths & Science / Social Studies (Paper II)", "slug": "maths-science-social-studies-paper-ii", "question_count": 60, "max_marks": 60, "sort_order": 4 }
+          ],
+          "syllabus_json": [
+            { "stage": "Paper I & II", "subject": "CDP & Pedagogy", "topics": ["Growth & Development", "Piaget, Kohlberg & Vygotsky", "Gardner Intelligence & Individual Differences", "Inclusive Education & CWSN", "CCE & Learning Theories", "NEP 2020, NCF 2023 & RTE 2009"] },
+            { "stage": "Paper I & II", "subject": "Languages, EVS & Content", "topics": ["Unseen Prose/Poetry & Language Pedagogy", "6 EVS Themes", "NCERT 1–8 Mathematics & Science", "History, Geography & Polity (SST)"] }
+          ]
+        },
+        {
+          "name": "UPTET Paper I & II",
+          "slug": "uptet",
+          "description": "UPESSC State Teacher Eligibility Test with fixed Hindi Language I, no negative marking, and lifetime validity.",
+          "official_source_url": "https://upessc.up.gov.in",
+          "stages_json": ["Paper I (1–5)", "Paper II (6–8)"],
+          "pattern_json": {
+            "questions": 150,
+            "marks": 150,
+            "duration_minutes": 150,
+            "positive_marks": 1,
+            "negative_marks": 0,
+            "negative_label": "0 Negative",
+            "summary": "150 Qs · 150 Marks · 150 Min · +1 / No Negative"
+          },
+          "subjects": [
+            { "name": "Child Development & Pedagogy", "slug": "cdp", "question_count": 30, "max_marks": 30, "sort_order": 1 },
+            { "name": "Hindi (Language I)", "slug": "hindi-language-i", "question_count": 30, "max_marks": 30, "sort_order": 2 },
+            { "name": "English / Urdu / Sanskrit (Lang II)", "slug": "language-ii", "question_count": 30, "max_marks": 30, "sort_order": 3 },
+            { "name": "Mathematics", "slug": "mathematics", "question_count": 30, "max_marks": 30, "sort_order": 4 },
+            { "name": "EVS / Social Studies (UP Special)", "slug": "evs-social-studies", "question_count": 30, "max_marks": 30, "sort_order": 5 }
+          ],
+          "syllabus_json": [
+            { "stage": "Paper I & II", "subject": "UPTET Core", "topics": ["Child Psychology & Learning Theories", "Hindi Grammar & Pedagogy", "English / Sanskrit / Urdu", "Mathematics & EVS (UP Geography/Polity)"] }
+          ]
+        },
+        {
+          "name": "UP Super TET",
+          "slug": "up-super-tet",
+          "description": "Revised UPESSC 2026 Assistant Teacher selection exam (120 Qs / 360M / 100% written merit, verify final Advt.).",
+          "official_source_url": "https://upessc.up.gov.in",
+          "stages_json": ["Written Exam (120 Qs / 360M)"],
+          "pattern_json": {
+            "questions": 120,
+            "marks": 360,
+            "duration_minutes": 120,
+            "positive_marks": 3,
+            "negative_marks": 1,
+            "negative_label": "-1",
+            "summary": "120 Qs · 360 Marks · 120 Min · +3 / -1 (verify Advt. 05/2026)"
+          },
+          "subjects": [
+            { "name": "Language (Hindi, English, Sanskrit)", "slug": "languages", "question_count": 30, "max_marks": 90, "sort_order": 1 },
+            { "name": "GK & Current Affairs", "slug": "gk-current-affairs", "question_count": 25, "max_marks": 75, "sort_order": 2 },
+            { "name": "Mathematics", "slug": "mathematics", "question_count": 16, "max_marks": 48, "sort_order": 3 },
+            { "name": "Science & EVS/SST", "slug": "science-evs-sst", "question_count": 16, "max_marks": 48, "sort_order": 4 },
+            { "name": "Teaching Methodology & Child Psych", "slug": "teaching-methodology-cdp", "question_count": 16, "max_marks": 48, "sort_order": 5 },
+            { "name": "Life Skills, Reasoning & IT", "slug": "life-skills-reasoning-it", "question_count": 17, "max_marks": 51, "sort_order": 6 }
+          ],
+          "syllabus_json": [
+            { "stage": "Written", "subject": "Super TET 2026", "topics": ["Hindi, English & Sanskrit Grammar", "GK, CA & UP Special", "Class 10 Maths & Science", "Teaching Methodology, Child Psychology & Life Skills", "Logical Reasoning & IT"] }
+          ]
+        },
+        {
+          "name": "KVS (PRT / TGT / PGT)",
+          "slug": "kvs",
+          "description": "Revised 2026 two-tier Kendriya Vidyalaya Sangathan recruitment: Tier 1 screening (300M) + Tier 2 Subject (85%) + Interview (15%).",
+          "official_source_url": "https://kvsangathan.nic.in",
+          "stages_json": ["Tier 1 (OMR Screening)", "Tier 2 (Obj + Desc)", "Interview (15%)"],
+          "pattern_json": {
+            "questions": 100,
+            "marks": 300,
+            "duration_minutes": 120,
+            "positive_marks": 3,
+            "negative_marks": 1,
+            "negative_label": "-1 (Tier 1)",
+            "summary": "Tier 1: 100 Qs / 300M (-1) | Tier 2: 60 Obj + 10 Desc (85% + 15% Int.)"
+          },
+          "subjects": [
+            { "name": "General Reasoning & Numeric Ability", "slug": "reasoning-numeric-ability", "question_count": 40, "max_marks": 120, "sort_order": 1 },
+            { "name": "Basic Computer Literacy", "slug": "computer-literacy", "question_count": 20, "max_marks": 60, "sort_order": 2 },
+            { "name": "General Knowledge", "slug": "general-knowledge", "question_count": 20, "max_marks": 60, "sort_order": 3 },
+            { "name": "English & MIL", "slug": "english-mil", "question_count": 20, "max_marks": 60, "sort_order": 4 },
+            { "name": "Subject Knowledge (Tier 2)", "slug": "subject-knowledge", "question_count": 70, "max_marks": 100, "sort_order": 5 }
+          ],
+          "syllabus_json": [
+            { "stage": "Tier 1 & 2", "subject": "KVS 2026 Revised", "topics": ["Reasoning, Numeric Ability & Computer Literacy", "General Knowledge, English & MIL", "Subject Objective & Descriptive Case Answers", "Curriculum Design & Reflective Teaching"] }
+          ]
+        },
+        {
+          "name": "BPSC TRE 4.0",
+          "slug": "bpsc-tre",
+          "description": "Bihar Teacher Recruitment (Classes 1–12) 5-option OMR exam with -1/3 penalty (including unmarked blanks without Option E).",
+          "official_source_url": "https://www.bpsc.bih.nic.in",
+          "stages_json": ["Single OMR Paper (150 Qs)"],
+          "pattern_json": {
+            "questions": 150,
+            "marks": 150,
+            "duration_minutes": 150,
+            "positive_marks": 1,
+            "negative_marks": 0.33,
+            "negative_label": "-1/3 (5 Opt.)",
+            "summary": "150 Qs (30 Lang Qual. + 40 GS + 80 Subj) · 150M · 5 Options · -1/3"
+          },
+          "subjects": [
+            { "name": "Part I: Language (Qualifying)", "slug": "language-qualifying", "question_count": 30, "max_marks": 30, "sort_order": 1 },
+            { "name": "Part II: General Studies", "slug": "general-studies", "question_count": 40, "max_marks": 40, "sort_order": 2 },
+            { "name": "Part III: Concerned Subject", "slug": "concerned-subject", "question_count": 80, "max_marks": 80, "sort_order": 3 }
+          ],
+          "syllabus_json": [
+            { "stage": "OMR", "subject": "BPSC TRE 4.0", "topics": ["Qualifying English + Hindi/Urdu/Bangla (30%)", "GS, Maths, Reasoning, Science & Bihar Special", "NCERT + Exemplar Depth Concerned Subject (Classes 1–12)"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Defence",
+      "slug": "defence",
+      "display_order": 7,
+      "exams": [
+        {
+          "name": "UPSC CDS",
+          "slug": "upsc-cds",
+          "description": "Combined Defence Services (IMA, INA, AFA & OTA) offline OMR exam with 20% minimum per paper followed by 5-day SSB.",
+          "official_source_url": "https://upsc.gov.in",
+          "stages_json": ["Written Exam (OMR)", "SSB Interview (5 Days)", "Medical"],
+          "pattern_json": {
+            "questions": 340,
+            "marks": 300,
+            "duration_minutes": 360,
+            "positive_marks": 1,
+            "negative_marks": 0.33,
+            "negative_label": "-1/3",
+            "summary": "IMA/INA/AFA: Eng+GK+Math (300M) | OTA: Eng+GK (200M) · 20% min/paper · -1/3"
+          },
+          "subjects": [
+            { "name": "English", "slug": "english", "question_count": 120, "max_marks": 100, "sort_order": 1 },
+            { "name": "General Knowledge", "slug": "general-knowledge", "question_count": 120, "max_marks": 100, "sort_order": 2 },
+            { "name": "Elementary Mathematics", "slug": "elementary-mathematics", "question_count": 100, "max_marks": 100, "sort_order": 3 }
+          ],
+          "syllabus_json": [
+            { "stage": "Written", "subject": "English, GK & Elementary Maths", "topics": ["RC, Ordering (PQRS), Spotting Errors & Parts of Speech", "History, Geography, Polity, Economy, Science & Defence CA", "Number System, Arithmetic, Algebra, Geometry, Mensuration 2D/3D, Trig & Stats"] }
+          ]
+        },
+        {
+          "name": "UPSC NDA & NA",
+          "slug": "upsc-nda",
+          "description": "10+2 Officer entry into Army, Navy, and Air Force wings: Maths (300M) + GAT (600M) + SSB (900M).",
+          "official_source_url": "https://upsc.gov.in",
+          "stages_json": ["Paper I Maths (300M)", "Paper II GAT (600M)", "SSB (900M)"],
+          "pattern_json": {
+            "questions": 270,
+            "marks": 900,
+            "duration_minutes": 300,
+            "positive_marks": 2.5,
+            "negative_marks": 0.83,
+            "negative_label": "-1/3",
+            "summary": "Maths: 120 Qs/300M (-0.83) | GAT: 150 Qs/600M (-1.33) | SSB: 900M"
+          },
+          "subjects": [
+            { "name": "Mathematics (Paper I)", "slug": "mathematics", "question_count": 120, "max_marks": 300, "sort_order": 1 },
+            { "name": "English (GAT Part A)", "slug": "english-gat", "question_count": 50, "max_marks": 200, "sort_order": 2 },
+            { "name": "General Knowledge (GAT Part B)", "slug": "general-knowledge-gat", "question_count": 100, "max_marks": 400, "sort_order": 3 }
+          ],
+          "syllabus_json": [
+            { "stage": "Paper I", "subject": "Mathematics (11–12)", "topics": ["Sets, Complex Numbers, Quadratics, P&C, Binomial", "Matrices & Determinants", "Trigonometry & Inverse Trig", "2D/3D Analytical Geometry & Vectors", "Calculus & Differential Equations", "Statistics & Probability"] },
+            { "stage": "Paper II", "subject": "GAT (English & GK)", "topics": ["Grammar, Vocab, Cohesion & RC", "Physics (100M), Chemistry (60M), Bio (40M)", "History (80M), Geography (80M) & Current Events (40M)"] }
+          ]
+        },
+        {
+          "name": "AFCAT",
+          "slug": "afcat",
+          "description": "Indian Air Force CBT for Flying & Ground Duty branches followed by 5-day AFSB.",
+          "official_source_url": "https://afcat.cdac.in",
+          "stages_json": ["Online CBT (300M)", "5-Day AFSB", "Medical"],
+          "pattern_json": {
+            "questions": 100,
+            "marks": 300,
+            "duration_minutes": 120,
+            "positive_marks": 3,
+            "negative_marks": 1,
+            "negative_label": "-1",
+            "summary": "100 Qs · 300 Marks · 120 Min · +3 / -1 Negative"
+          },
+          "subjects": [
+            { "name": "Verbal Ability in English", "slug": "verbal-ability-english", "question_count": 25, "max_marks": 75, "sort_order": 1 },
+            { "name": "Numerical Ability", "slug": "numerical-ability", "question_count": 20, "max_marks": 60, "sort_order": 2 },
+            { "name": "Reasoning & Military Aptitude", "slug": "reasoning-military-aptitude", "question_count": 30, "max_marks": 90, "sort_order": 3 },
+            { "name": "General Awareness", "slug": "general-awareness", "question_count": 25, "max_marks": 75, "sort_order": 4 }
+          ],
+          "syllabus_json": [
+            { "stage": "CBT", "subject": "AFCAT Core", "topics": ["RC, Error Spotting, Cloze & Idioms", "TSD, Time & Work, SI/CI & Profit/Loss", "Spatial Ability, Dot Situation, Venn & 3D Rotations", "Defence Exercises, Missiles, Sports & 12-Month CA"] }
+          ]
+        },
+        {
+          "name": "UPSC CAPF (Assistant Commandant)",
+          "slug": "upsc-capf-ac",
+          "description": "Group A Officer entry for BSF, CRPF, CISF, ITBP & SSB: Paper I Objective + Paper II Descriptive + PET/PST + Interview.",
+          "official_source_url": "https://upsc.gov.in",
+          "stages_json": ["Paper I (Obj.)", "Paper II (Desc.)", "PET / PST & Interview"],
+          "pattern_json": {
+            "questions": 125,
+            "marks": 250,
+            "duration_minutes": 120,
+            "positive_marks": 2,
+            "negative_marks": 0.66,
+            "negative_label": "-1/3",
+            "summary": "P1: 125 Qs / 250M (-0.66) | P2: 200M Desc. | Interview: 150M = 600M"
+          },
+          "subjects": [
+            { "name": "General Ability & Intelligence (P1)", "slug": "general-ability-intelligence", "question_count": 125, "max_marks": 250, "sort_order": 1 },
+            { "name": "GS, Essay & Comprehension (P2)", "slug": "gs-essay-comprehension", "question_count": 6, "max_marks": 200, "sort_order": 2 }
+          ],
+          "syllabus_json": [
+            { "stage": "Paper I & II", "subject": "CAPF AC", "topics": ["Reasoning, Quant, DI, Science & IT/Biotech", "Polity, Economy, History, Geo & Security Issues", "Essays (EN/HI), Counter-Arguments, Report & Precis Writing"] }
+          ]
+        },
+        {
+          "name": "Agniveer Army GD",
+          "slug": "agniveer-army-gd",
+          "description": "10th-level Indian Army Agniveer General Duty online CEE followed by Rally PFT and Medical.",
+          "official_source_url": "https://joinindianarmy.nic.in",
+          "stages_json": ["Online CEE (50 Qs)", "Rally PFT", "Medical"],
+          "pattern_json": {
+            "questions": 50,
+            "marks": 100,
+            "duration_minutes": 60,
+            "positive_marks": 2,
+            "negative_marks": 0.5,
+            "negative_label": "-0.50*",
+            "summary": "50 Qs · 100 Marks · 60 Min · +2 / -0.50 (verify rally notice)"
+          },
+          "subjects": [
+            { "name": "General Knowledge", "slug": "general-knowledge", "question_count": 15, "max_marks": 30, "sort_order": 1 },
+            { "name": "General Science", "slug": "general-science", "question_count": 15, "max_marks": 30, "sort_order": 2 },
+            { "name": "Mathematics", "slug": "mathematics", "question_count": 15, "max_marks": 30, "sort_order": 3 },
+            { "name": "Logical Reasoning", "slug": "logical-reasoning", "question_count": 5, "max_marks": 10, "sort_order": 4 }
+          ],
+          "syllabus_json": [
+            { "stage": "CEE", "subject": "Army GD", "topics": ["Static GK, Awards, Battles & Defence", "Everyday Physics, Chemistry & Human Body", "Class 8–10 Arithmetic & Mensuration", "Series, Coding & Blood Relations"] }
+          ]
+        },
+        {
+          "name": "Agniveer Army Technical",
+          "slug": "agniveer-army-tech",
+          "description": "12th PCM Indian Army Agniveer Technical online CEE (200M) plus Rally PFT and Medical.",
+          "official_source_url": "https://joinindianarmy.nic.in",
+          "stages_json": ["Online CEE (50 Qs)", "Rally PFT", "Medical"],
+          "pattern_json": {
+            "questions": 50,
+            "marks": 200,
+            "duration_minutes": 60,
+            "positive_marks": 4,
+            "negative_marks": 1,
+            "negative_label": "-1",
+            "summary": "50 Qs · 200 Marks · 60 Min · +4 / -1"
+          },
+          "subjects": [
+            { "name": "General Knowledge", "slug": "general-knowledge", "question_count": 10, "max_marks": 40, "sort_order": 1 },
+            { "name": "Mathematics", "slug": "mathematics", "question_count": 15, "max_marks": 60, "sort_order": 2 },
+            { "name": "Physics", "slug": "physics", "question_count": 15, "max_marks": 60, "sort_order": 3 },
+            { "name": "Chemistry", "slug": "chemistry", "question_count": 10, "max_marks": 40, "sort_order": 4 }
+          ],
+          "syllabus_json": [
+            { "stage": "CEE", "subject": "Army Technical", "topics": ["Class 11–12 Physics & Chemistry", "Algebra, Trigonometry & Arithmetic", "Static GK & Defence Awareness"] }
+          ]
+        },
+        {
+          "name": "Agniveer Army Clerk / SKT",
+          "slug": "agniveer-army-clerk",
+          "description": "12th-level Agniveer Clerk/SKT online CEE featuring high-weightage English plus Computer Science.",
+          "official_source_url": "https://joinindianarmy.nic.in",
+          "stages_json": ["Online CEE (50 Qs)", "Rally PFT", "Medical"],
+          "pattern_json": {
+            "questions": 50,
+            "marks": 200,
+            "duration_minutes": 60,
+            "positive_marks": 4,
+            "negative_marks": 1,
+            "negative_label": "-1",
+            "summary": "50 Qs · 200 Marks · 60 Min · +4 / -1"
+          },
+          "subjects": [
+            { "name": "GK & General Science", "slug": "gk-general-science", "question_count": 10, "max_marks": 40, "sort_order": 1 },
+            { "name": "Mathematics", "slug": "mathematics", "question_count": 10, "max_marks": 40, "sort_order": 2 },
+            { "name": "Computer Science", "slug": "computer-science", "question_count": 5, "max_marks": 20, "sort_order": 3 },
+            { "name": "General English", "slug": "general-english", "question_count": 25, "max_marks": 100, "sort_order": 4 }
+          ],
+          "syllabus_json": [
+            { "stage": "CEE", "subject": "Army Clerk / SKT", "topics": ["Grammar, Comprehension, Vocab & Usage", "Arithmetic & Mensuration", "Computer Basics, OS & MS Office", "GK & Everyday Science"] }
+          ]
+        },
+        {
+          "name": "Agniveer Navy SSR / MR",
+          "slug": "agniveer-navy-ssr-mr",
+          "description": "Indian Navy Agniveer SSR (12th PCM) and MR (10th) objective CBT followed by PFT and Medical.",
+          "official_source_url": "https://agniveernavy.cdac.in",
+          "stages_json": ["CBT (100 Qs)", "PFT", "Medical"],
+          "pattern_json": {
+            "questions": 100,
+            "marks": 100,
+            "duration_minutes": 60,
+            "positive_marks": 1,
+            "negative_marks": 0.25,
+            "negative_label": "-0.25",
+            "summary": "100 Qs · 100 Marks · 60 Min · +1 / -0.25"
+          },
+          "subjects": [
+            { "name": "English", "slug": "english", "question_count": 25, "max_marks": 25, "sort_order": 1 },
+            { "name": "Science", "slug": "science", "question_count": 25, "max_marks": 25, "sort_order": 2 },
+            { "name": "Mathematics", "slug": "mathematics", "question_count": 25, "max_marks": 25, "sort_order": 3 },
+            { "name": "General Awareness", "slug": "general-awareness", "question_count": 25, "max_marks": 25, "sort_order": 4 }
+          ],
+          "syllabus_json": [
+            { "stage": "CBT", "subject": "Navy SSR / MR", "topics": ["Class 11–12 Physics & Maths (SSR)", "10th Science & Arithmetic (MR)", "English Grammar & RC", "Naval Awareness, Static GK & CA"] }
+          ]
+        },
+        {
+          "name": "Agniveer Vayu (IAF X / Y)",
+          "slug": "agniveer-vayu",
+          "description": "Indian Air Force Agniveer Vayu Science (X: 70 Qs) and Non-Science (Y: 50 Qs) online CBT plus Adaptability & PFT.",
+          "official_source_url": "https://agnipathvayu.cdac.in",
+          "stages_json": ["Online CBT", "PFT", "Adaptability Test I & II"],
+          "pattern_json": {
+            "questions": 70,
+            "marks": 70,
+            "duration_minutes": 60,
+            "positive_marks": 1,
+            "negative_marks": 0.25,
+            "negative_label": "-0.25",
+            "summary": "X: 70 Qs/60m | Y: 50 Qs/45m | X+Y: 85 Qs/85m · -0.25"
+          },
+          "subjects": [
+            { "name": "English", "slug": "english", "question_count": 20, "max_marks": 20, "sort_order": 1 },
+            { "name": "Physics (Group X)", "slug": "physics", "question_count": 25, "max_marks": 25, "sort_order": 2 },
+            { "name": "Mathematics (Group X)", "slug": "mathematics", "question_count": 25, "max_marks": 25, "sort_order": 3 },
+            { "name": "RAGA (Group Y)", "slug": "raga", "question_count": 30, "max_marks": 30, "sort_order": 4 }
+          ],
+          "syllabus_json": [
+            { "stage": "CBT", "subject": "Vayu X & Y", "topics": ["English Grammar, Vocab & RC", "Class 11–12 Physics & Calculus/Vectors (Group X)", "Reasoning, Arithmetic & GA (RAGA - Group Y)"] }
+          ]
+        },
+        {
+          "name": "Indian Coast Guard Navik (CGEPT)",
+          "slug": "coast-guard-navik",
+          "description": "Stage I CBT for Navik GD, DB, and Yantrik with ZERO negative marking followed by continuous PFT & Medical.",
+          "official_source_url": "https://joinindiancoastguard.cdac.in",
+          "stages_json": ["Stage I CBT (0 Neg.)", "Stage II PFT & Adaptability", "Medical"],
+          "pattern_json": {
+            "questions": 100,
+            "marks": 100,
+            "duration_minutes": 60,
+            "positive_marks": 1,
+            "negative_marks": 0,
+            "negative_label": "No Negative",
+            "summary": "100 Qs · 100 Marks · 60 Min · Zero Negative Marking"
+          },
+          "subjects": [
+            { "name": "Mathematics", "slug": "mathematics", "question_count": 20, "max_marks": 20, "sort_order": 1 },
+            { "name": "Science", "slug": "science", "question_count": 10, "max_marks": 10, "sort_order": 2 },
+            { "name": "English", "slug": "english", "question_count": 15, "max_marks": 15, "sort_order": 3 },
+            { "name": "Reasoning", "slug": "reasoning", "question_count": 10, "max_marks": 10, "sort_order": 4 },
+            { "name": "General Knowledge", "slug": "general-knowledge", "question_count": 5, "max_marks": 5, "sort_order": 5 }
+          ],
+          "syllabus_json": [
+            { "stage": "Stage I", "subject": "CGEPT", "topics": ["Arithmetic & 10+2 Physics/Maths (GD)", "English Grammar & Vocab", "Reasoning, Static GK & Science"] }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Engineering & Medical",
+      "slug": "engineering-medical",
+      "display_order": 8,
+      "exams": [
+        {
+          "name": "JEE Main",
+          "slug": "jee-main",
+          "description": "NTA Paper 1 (B.E./B.Tech) gateway to NITs, IIITs, GFTIs, and JEE Advanced across Jan & Apr CBT sessions.",
+          "official_source_url": "https://jeemain.nta.nic.in",
+          "stages_json": ["Session 1 (Jan)", "Session 2 (Apr)"],
+          "pattern_json": {
+            "questions": 75,
+            "marks": 300,
+            "duration_minutes": 180,
+            "positive_marks": 4,
+            "negative_marks": 1,
+            "negative_label": "-1",
+            "summary": "75 Qs (25 Phy + 25 Chem + 25 Math) · 300M · 180m · +4 / -1"
+          },
+          "subjects": [
+            { "name": "Physics", "slug": "physics", "question_count": 25, "max_marks": 100, "sort_order": 1 },
+            { "name": "Chemistry", "slug": "chemistry", "question_count": 25, "max_marks": 100, "sort_order": 2 },
+            { "name": "Mathematics", "slug": "mathematics", "question_count": 25, "max_marks": 100, "sort_order": 3 }
+          ],
+          "syllabus_json": [
+            { "stage": "Paper 1", "subject": "Physics", "topics": ["Mechanics & Rotational Motion", "Electrostatics, Current & Magnetism", "EMI, AC & Optics", "Modern Physics, Semiconductors & Experimental Skills"] },
+            { "stage": "Paper 1", "subject": "Chemistry", "topics": ["Physical: Mole, Thermo, Equilibrium, Kinetics, Electrochemistry", "Inorganic: Periodicity, Bonding, d/f-Block & Coordination", "Organic: GOC, Hydrocarbons, Carbonyls, Amines & Biomolecules"] },
+            { "stage": "Paper 1", "subject": "Mathematics", "topics": ["Algebra, Matrices, Binomial & P&C", "Calculus & Differential Equations", "Coordinate Geometry, Vectors & 3D", "Probability & Statistics"] }
+          ]
+        },
+        {
+          "name": "JEE Advanced",
+          "slug": "jee-advanced",
+          "description": "IIT entrance with two compulsory 3-hour papers featuring single-correct, multi-correct (partial credit), and NAT questions.",
+          "official_source_url": "https://jeeadv.ac.in",
+          "stages_json": ["Paper 1 (180M)", "Paper 2 (180M)"],
+          "pattern_json": {
+            "questions": 108,
+            "marks": 360,
+            "duration_minutes": 360,
+            "positive_marks": 4,
+            "negative_marks": 2,
+            "negative_label": "Multi-Tier",
+            "summary": "P1 + P2: 360M · 6 hrs · Single (+3/-1), Multi (+4 partial), NAT (0 Neg.)"
+          },
+          "subjects": [
+            { "name": "Physics", "slug": "physics", "question_count": 36, "max_marks": 120, "sort_order": 1 },
+            { "name": "Chemistry", "slug": "chemistry", "question_count": 36, "max_marks": 120, "sort_order": 2 },
+            { "name": "Mathematics", "slug": "mathematics", "question_count": 36, "max_marks": 120, "sort_order": 3 }
+          ],
+          "syllabus_json": [
+            { "stage": "Paper 1 & 2", "subject": "PCM Advanced", "topics": ["Multi-Concept Calculus-Based Physics", "Stereochemistry, Multi-Step Synthesis & Quantum Chemistry", "Olympiad-Style Blended Calculus, Algebra & 3D Geometry"] }
+          ]
+        },
+        {
+          "name": "NEET UG",
+          "slug": "neet-ug",
+          "description": "Revised 2026 national offline OMR exam for MBBS, BDS, BAMS, BHMS & B.Sc Nursing: 180 compulsory MCQs / 720M / 3 hrs.",
+          "official_source_url": "https://neet.nta.nic.in",
+          "stages_json": ["Offline OMR (180 Compulsory MCQs)"],
+          "pattern_json": {
+            "questions": 180,
+            "marks": 720,
+            "duration_minutes": 180,
+            "positive_marks": 4,
+            "negative_marks": 1,
+            "negative_label": "-1",
+            "summary": "180 Qs (45 Phy + 45 Chem + 90 Bio) · 720M · 180m · +4 / -1"
+          },
+          "subjects": [
+            { "name": "Physics", "slug": "physics", "question_count": 45, "max_marks": 180, "sort_order": 1 },
+            { "name": "Chemistry", "slug": "chemistry", "question_count": 45, "max_marks": 180, "sort_order": 2 },
+            { "name": "Biology", "slug": "biology", "question_count": 90, "max_marks": 360, "sort_order": 3 }
+          ],
+          "syllabus_json": [
+            { "stage": "OMR", "subject": "Biology (Class 11 & 12)", "topics": ["Diversity, Plant & Animal Kingdoms", "Cell Structure, Cycle & Biomolecules", "Plant & Human Physiology", "Reproduction & Genetics", "Biotechnology, Ecology & Biodiversity"] },
+            { "stage": "OMR", "subject": "Physics & Chemistry", "topics": ["Mechanics, Thermo, EM, Optics & Modern Physics", "Physical, Inorganic & Organic NCERT Chemistry"] }
+          ]
+        },
+        {
+          "name": "GATE",
+          "slug": "gate-2026",
+          "description": "IIT-conducted CBT for M.Tech, Ph.D & PSUs across 30 disciplines using MCQ, MSQ (0 neg), and NAT (0 neg).",
+          "official_source_url": "https://gate2026.iitg.ac.in",
+          "stages_json": ["CBT (65 Qs / 100M / 3 hrs)"],
+          "pattern_json": {
+            "questions": 65,
+            "marks": 100,
+            "duration_minutes": 180,
+            "positive_marks": 1.54,
+            "negative_marks": 0.51,
+            "negative_label": "-1/3 (MCQ)",
+            "summary": "65 Qs (10 GA + 55 Core/Engg Math) · 100M · 180m · MSQ/NAT 0 Neg."
+          },
+          "subjects": [
+            { "name": "General Aptitude", "slug": "general-aptitude", "question_count": 10, "max_marks": 15, "sort_order": 1 },
+            { "name": "Core Subject & Engineering Mathematics", "slug": "core-subject-engineering-mathematics", "question_count": 55, "max_marks": 85, "sort_order": 2 }
+          ],
+          "syllabus_json": [
+            { "stage": "CBT", "subject": "Engineering Mathematics", "topics": ["Linear Algebra & Eigenvalues", "Calculus & Vector Calculus", "Differential Equations", "Probability, Statistics & Numerical Methods"] },
+            { "stage": "CBT", "subject": "Core Disciplines", "topics": ["CS: Discrete, DL, COA, DSA, Algo, TOC, Compiler, OS, DBMS, CN", "DA: Prob/Stat, Linear Algebra, Python/DSA, ML & AI", "EE/EC/ME/CE Core Engineering Papers"] }
+          ]
+        },
+        {
+          "name": "CUET UG",
+          "slug": "cuet-ug",
+          "description": "NTA CBT for 200+ Central/State Universities across 37 subjects (13 Languages + 23 Domain + GAT), up to 5 subjects.",
+          "official_source_url": "https://cuet.nta.nic.in",
+          "stages_json": ["CBT (Up to 5 Subjects)"],
+          "pattern_json": {
+            "questions": 50,
+            "marks": 250,
+            "duration_minutes": 60,
+            "positive_marks": 5,
+            "negative_marks": 1,
+            "negative_label": "-1",
+            "summary": "50 Qs/subj · 250M · 60m · +5 / -1 (max 5 subjects)"
+          },
+          "subjects": [
+            { "name": "Languages (Section I)", "slug": "languages", "question_count": 50, "max_marks": 250, "sort_order": 1 },
+            { "name": "Domain Subjects (Section II)", "slug": "domain-subjects", "question_count": 50, "max_marks": 250, "sort_order": 2 },
+            { "name": "General Test (Section III)", "slug": "general-test", "question_count": 50, "max_marks": 250, "sort_order": 3 }
+          ],
+          "syllabus_json": [
+            { "stage": "CBT", "subject": "CUET UG 2026", "topics": ["RC, Vocab & Grammar (Languages)", "NCERT Class 12 Syllabus (23 Domain Subjects)", "GK, CA, Class 8 Maths & Reasoning (GAT)"] }
+          ]
+        },
+        {
+          "name": "BITSAT",
+          "slug": "bitsat",
+          "description": "BITS Pilani computer-based admission test (150 std + 12 bonus Qs, raw score ranking, +3 / -1).",
+          "official_source_url": "https://www.bitsadmission.com",
+          "stages_json": ["CBT (150 + 12 Bonus Qs)"],
+          "pattern_json": {
+            "questions": 150,
+            "marks": 450,
+            "duration_minutes": 180,
+            "positive_marks": 3,
+            "negative_marks": 1,
+            "negative_label": "-1",
+            "summary": "150 Qs (450M) + 12 Bonus (486M max) · 180m · +3 / -1"
+          },
+          "subjects": [
+            { "name": "Physics", "slug": "physics", "question_count": 40, "max_marks": 120, "sort_order": 1 },
+            { "name": "Chemistry", "slug": "chemistry", "question_count": 40, "max_marks": 120, "sort_order": 2 },
+            { "name": "Mathematics / Biology", "slug": "mathematics-biology", "question_count": 45, "max_marks": 135, "sort_order": 3 },
+            { "name": "English & Logical Reasoning", "slug": "english-logical-reasoning", "question_count": 25, "max_marks": 75, "sort_order": 4 }
+          ],
+          "syllabus_json": [
+            { "stage": "CBT", "subject": "BITSAT 2026", "topics": ["NCERT Class 11–12 Physics & Chemistry", "Mathematics or Biology", "English Proficiency & Logical Reasoning"] }
+          ]
+        },
+        {
+          "name": "VITEEE",
+          "slug": "viteee",
+          "description": "VIT Vellore engineering CBT introducing negative marking (+4 / -1) for the first time in 2026 across 125 MCQs.",
+          "official_source_url": "https://viteee.vit.ac.in",
+          "stages_json": ["CBT (125 MCQs / 2.5 hrs)"],
+          "pattern_json": {
+            "questions": 125,
+            "marks": 500,
+            "duration_minutes": 150,
+            "positive_marks": 4,
+            "negative_marks": 1,
+            "negative_label": "-1 (NEW 2026)",
+            "summary": "125 Qs · 500M · 150m · +4 / -1 (New Negative Marking in 2026)"
+          },
+          "subjects": [
+            { "name": "Mathematics / Biology", "slug": "mathematics-biology", "question_count": 40, "max_marks": 160, "sort_order": 1 },
+            { "name": "Physics", "slug": "physics", "question_count": 35, "max_marks": 140, "sort_order": 2 },
+            { "name": "Chemistry", "slug": "chemistry", "question_count": 35, "max_marks": 140, "sort_order": 3 },
+            { "name": "Aptitude & English", "slug": "aptitude-english", "question_count": 15, "max_marks": 60, "sort_order": 4 }
+          ],
+          "syllabus_json": [
+            { "stage": "CBT", "subject": "VITEEE 2026", "topics": ["NCERT Class 11–12 PCM/B", "Comprehension & Grammar", "Data Interpretation & Reasoning"] }
+          ]
+        }
+      ]
+    }
+  ]
+}
