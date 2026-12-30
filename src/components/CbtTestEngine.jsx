@@ -60,8 +60,8 @@ function subscribeStorage(callback) {
 
 const FONT_SIZE_CLASSES = {
   sm: { question: 'text-sm', option: 'text-sm' },
-  base: { question: 'text-base', option: 'text-base' },
-  lg: { question: 'text-lg', option: 'text-lg' },
+  base: { question: 'text-[15px] sm:text-base', option: 'text-[15px] sm:text-base' },
+  lg: { question: 'text-base sm:text-lg', option: 'text-base sm:text-lg' },
 };
 
 export default function CbtTestEngine({
@@ -86,7 +86,8 @@ export default function CbtTestEngine({
     test.sectional_locking_enabled || test.sectional_timing_enabled
   );
   const sectionalTiming = Boolean(test.sectional_timing_enabled);
-  const draftKey = `nullmock_draft_${test.id}`;
+  const draftKey = `reemock_attempt_${test.id}`;
+  const legacyDraftKey = `nullmock_draft_${test.id}`;
   const maxTabWarnings = Math.max(
     1,
     Number(cbtSettings?.max_tab_switches ?? 3)
@@ -120,6 +121,7 @@ export default function CbtTestEngine({
   );
   const [tabWarnings, setTabWarnings] = useState(0);
   const [showFullscreenModal, setShowFullscreenModal] = useState(false);
+  const [showExitModal, setShowExitModal] = useState(false);
   const [showSubmitModal, setShowSubmitModal] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState('');
@@ -129,6 +131,10 @@ export default function CbtTestEngine({
   const activeTickQuestionRef = useRef(questions[0]?.id ?? null);
   const hasAutoSubmittedRef = useRef(false);
   const isSubmittingRef = useRef(false);
+  const isSubmittedRef = useRef(false);
+  const allowExitRef = useRef(false);
+  const guardPushedRef = useRef(false);
+  const autoRestoredRef = useRef(false);
   const wasFullscreenRef = useRef(false);
   const secondsLeftRef = useRef(totalDurationSec);
   const selectedMapRef = useRef(selectedMap);
@@ -137,9 +143,11 @@ export default function CbtTestEngine({
   const draftSnapshotRef = useRef({
     answers: {},
     marked: {},
+    visited: questions.length > 0 ? { [questions[0].id]: true } : {},
     currentIndex: 0,
     timeLeft: totalDurationSec,
     lang: initialLang === 'hi' ? 'hi' : 'en',
+    active: false,
   });
 
   // Read saved draft safely from localStorage without SSR mismatch or effect setState
@@ -148,7 +156,10 @@ export default function CbtTestEngine({
     () => {
       if (isReattempt) return null;
       try {
-        return window.localStorage.getItem(draftKey);
+        return (
+          window.localStorage.getItem(draftKey) ||
+          window.localStorage.getItem(legacyDraftKey)
+        );
       } catch {
         return null;
       }
@@ -213,19 +224,22 @@ export default function CbtTestEngine({
     draftSnapshotRef.current = {
       answers: selectedMap,
       marked: reviewMap,
+      visited: visitedMap,
       currentIndex,
       timeLeft: secondsLeft,
       lang,
+      active: started && !isSubmittedRef.current,
     };
-  }, [selectedMap, reviewMap, currentIndex, secondsLeft, lang]);
+  }, [selectedMap, reviewMap, visitedMap, currentIndex, secondsLeft, lang, started]);
 
   const persistDraft = useCallback(
     (overrides = {}) => {
-      if (isReattempt) return;
+      if (isReattempt || isSubmittedRef.current) return;
       try {
         const nextPayload = {
           ...draftSnapshotRef.current,
           ...overrides,
+          active: overrides.active !== undefined ? overrides.active : true,
           savedAt: Date.now(),
         };
         window.localStorage.setItem(draftKey, JSON.stringify(nextPayload));
@@ -240,10 +254,40 @@ export default function CbtTestEngine({
   const clearDraft = useCallback(() => {
     try {
       window.localStorage.removeItem(draftKey);
+      window.localStorage.removeItem(legacyDraftKey);
     } catch {
       // Ignore storage errors
     }
-  }, [draftKey]);
+  }, [draftKey, legacyDraftKey]);
+
+  // Seamlessly restore active mid-test progress if mobile browser force-reloaded or crashed
+  useEffect(() => {
+    if (isReattempt || autoRestoredRef.current || started || !savedDraft?.active) {
+      return;
+    }
+    autoRestoredRef.current = true;
+    const restoredAnswers = savedDraft.answers || {};
+    const restoredMarked = savedDraft.marked || {};
+    const safeIdx = Math.min(
+      Math.max(0, Number(savedDraft.currentIndex || 0)),
+      Math.max(0, questions.length - 1)
+    );
+    const restoredVisited = { ...(savedDraft.visited || {}) };
+    Object.keys(restoredAnswers).forEach((qId) => {
+      restoredVisited[qId] = true;
+    });
+    if (questions[safeIdx]?.id) {
+      restoredVisited[questions[safeIdx].id] = true;
+    }
+    setSelectedMap(restoredAnswers);
+    setReviewMap(restoredMarked);
+    setVisitedMap(restoredVisited);
+    setCurrentIndex(safeIdx);
+    setSecondsLeft(Math.min(totalDurationSec, Math.max(1, savedDraft.timeLeft)));
+    setLang(savedDraft.lang === 'hi' ? 'hi' : 'en');
+    setSavedLabel('Restored');
+    setStarted(true);
+  }, [isReattempt, started, savedDraft, questions, totalDurationSec]);
 
   const requestFullscreenSafely = useCallback(async () => {
     const entered = await enterFullscreen();
@@ -371,6 +415,8 @@ export default function CbtTestEngine({
         return;
       }
 
+      isSubmittedRef.current = true;
+      allowExitRef.current = true;
       clearDraft();
       triggerStreakRepairSignal();
       await exitFullscreenSafely();
@@ -445,6 +491,47 @@ export default function CbtTestEngine({
       document.removeEventListener('webkitfullscreenchange', handleFullscreenChange);
     };
   }, [started, submitting, isReattempt, enforceFullscreen]);
+
+  // Browser refresh / tab close warning while test is active
+  useEffect(() => {
+    if (!started || submitting || isSubmittedRef.current) return undefined;
+
+    function handleBeforeUnload(e) {
+      if (isSubmittedRef.current || allowExitRef.current) return undefined;
+      persistDraft();
+      e.preventDefault();
+      e.returnValue = '';
+      return '';
+    }
+
+    window.addEventListener('beforeunload', handleBeforeUnload);
+    return () => {
+      window.removeEventListener('beforeunload', handleBeforeUnload);
+    };
+  }, [started, submitting, persistDraft]);
+
+  // Mobile Back-Button guard via history state + popstate
+  useEffect(() => {
+    if (!started || submitting || isSubmittedRef.current) return undefined;
+
+    if (!guardPushedRef.current) {
+      window.history.pushState({ reemockGuard: test.id }, '', window.location.href);
+      guardPushedRef.current = true;
+    }
+
+    function handlePopState() {
+      if (allowExitRef.current || isSubmittingRef.current || isSubmittedRef.current) {
+        return;
+      }
+      window.history.pushState({ reemockGuard: test.id }, '', window.location.href);
+      setShowExitModal(true);
+    }
+
+    window.addEventListener('popstate', handlePopState);
+    return () => {
+      window.removeEventListener('popstate', handlePopState);
+    };
+  }, [started, submitting, test.id]);
 
   // Strict Anti-Cheat: visibilitychange, contextmenu, copy/cut/paste/view-source shortcuts
   useEffect(() => {
@@ -625,12 +712,14 @@ export default function CbtTestEngine({
         return;
       }
       const targetId = target?.id;
-      if (targetId) {
-        setVisitedMap((prev) =>
-          prev[targetId] ? prev : { ...prev, [targetId]: true }
-        );
+      const nextVisited = targetId && !visitedMap[targetId]
+        ? { ...visitedMap, [targetId]: true }
+        : visitedMap;
+      if (targetId && !visitedMap[targetId]) {
+        setVisitedMap(nextVisited);
       }
       setCurrentIndex(idx);
+      persistDraft({ currentIndex: idx, visited: nextVisited });
     }
   }
 
@@ -1050,6 +1139,46 @@ export default function CbtTestEngine({
 
   const modals = (
     <>
+      {/* Back-Button Exit Confirmation Modal */}
+      {showExitModal && (
+        <div className="fixed inset-0 z-[80] flex items-center justify-center bg-[#0E1324]/55 p-4 backdrop-blur-sm">
+          <div className="w-full max-w-md rounded-lg border border-slate-200 bg-white p-6 text-[#0E1324] shadow-2xl">
+            <div className="flex items-center gap-2 text-[#FF6B00]">
+              <AlertTriangle className="h-5 w-5" />
+              <h3 className="text-lg font-bold text-[#0E1324]">
+                Leave Mock Test?
+              </h3>
+            </div>
+            <p className="mt-2 text-sm leading-relaxed text-slate-600">
+              Mock test is in progress. Leaving or refreshing now may disturb
+              your session. What would you like to do?
+            </p>
+            <div className="mt-6 flex flex-wrap items-center justify-end gap-3">
+              <button
+                type="button"
+                onClick={async () => {
+                  allowExitRef.current = true;
+                  persistDraft({ active: false });
+                  setShowExitModal(false);
+                  await exitFullscreenSafely();
+                  router.push('/dashboard');
+                }}
+                className="rounded-md border border-rose-300 bg-white px-4 py-2 text-sm font-semibold text-rose-700 hover:bg-rose-50"
+              >
+                Exit Test
+              </button>
+              <button
+                type="button"
+                onClick={() => setShowExitModal(false)}
+                className="rounded-md bg-[#FF6B00] px-4 py-2 text-sm font-semibold text-white hover:bg-[#EA580C]"
+              >
+                Resume Test
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
+
       {/* Blocking Fullscreen Exited Modal */}
       {showFullscreenModal && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-[#0E1324]/50 p-4 backdrop-blur-sm">
@@ -1109,14 +1238,14 @@ export default function CbtTestEngine({
               <div className="text-emerald-700">
                 Answered: <strong>{stats.answered}</strong>
               </div>
+              <div className="text-slate-700">
+                Remaining: <strong>{stats.unansweredVisited + stats.notVisited}</strong>
+              </div>
               <div className="text-purple-700">
-                Marked Review: <strong>{stats.marked}</strong>
+                Marked: <strong>{stats.marked}</strong>
               </div>
               <div className="text-rose-700">
-                Unanswered: <strong>{stats.unansweredVisited}</strong>
-              </div>
-              <div className="text-slate-600">
-                Not Visited: <strong>{stats.notVisited}</strong>
+                Skipped: <strong>{stats.unansweredVisited}</strong>
               </div>
             </div>
 
@@ -1151,11 +1280,72 @@ export default function CbtTestEngine({
     </>
   );
 
+  const footerBar = (
+    <div
+      className={`shrink-0 border-t px-3 py-2.5 pb-[calc(0.625rem+env(safe-area-inset-bottom))] sm:px-6 ${
+        eyeCareWarm
+          ? 'border-[#E6DEC8] bg-[#FFFDF8]'
+          : 'border-[#E2E8F0] bg-white'
+      }`}
+    >
+      <div className="flex items-center justify-between gap-2">
+        <button
+          type="button"
+          onClick={() => goToQuestion(currentIndex - 1)}
+          disabled={currentIndex === 0}
+          className={`inline-flex h-10 shrink-0 items-center justify-center gap-1 rounded-md border px-3 text-xs font-semibold transition active:scale-[0.98] disabled:opacity-40 sm:px-4 sm:text-sm ${controlBtn}`}
+        >
+          <ChevronLeft className="h-4 w-4" />
+          <span className="hidden xs:inline sm:inline">Previous</span>
+        </button>
+
+        <div className="flex items-center gap-1.5 sm:gap-2">
+          <button
+            type="button"
+            onClick={toggleMarkForReview}
+            className={`inline-flex h-10 items-center justify-center gap-1 rounded-md border px-2.5 text-xs font-semibold transition active:scale-[0.98] sm:px-3.5 ${
+              isCurrentMarked
+                ? 'border-purple-300 bg-purple-50 text-purple-700'
+                : controlBtn
+            }`}
+          >
+            <Flag className="h-3.5 w-3.5" />
+            <span>{isCurrentMarked ? 'Marked' : 'Mark'}</span>
+          </button>
+          <button
+            type="button"
+            onClick={clearResponse}
+            disabled={selectedOpt === undefined}
+            aria-label="Clear selected answer"
+            className={`inline-flex h-10 items-center justify-center gap-1 rounded-md border px-2.5 text-xs font-semibold transition active:scale-[0.98] disabled:opacity-40 sm:px-3.5 ${controlBtn}`}
+          >
+            <Eraser className="h-3.5 w-3.5" />
+            <span>Clear</span>
+          </button>
+        </div>
+
+        <button
+          type="button"
+          onClick={() =>
+            goToQuestion(
+              currentIndex + 1 < questions.length ? currentIndex + 1 : 0
+            )
+          }
+          className="inline-flex h-10 shrink-0 items-center justify-center gap-1 rounded-md bg-[#FF6B00] px-3.5 text-xs font-bold text-white shadow-xs transition hover:bg-[#EA580C] active:scale-[0.98] sm:px-5 sm:text-sm"
+        >
+          <span>Save &amp; Next</span>
+          <ChevronRight className="h-4 w-4" />
+        </button>
+      </div>
+    </div>
+  );
+
   return (
     <FullscreenExamShell
       title={test.title}
       subtitle={`+${test.positive_marks} / -${test.negative_marks} marking • ${questions.length} Questions`}
       badge={isReattempt ? 'Practice Re-Attempt Mode' : ''}
+      currentBadge={`Q ${currentIndex + 1} / ${questions.length}`}
       lang={lang}
       onLangChange={setLang}
       timerText={formatSeconds(secondsLeft)}
@@ -1165,8 +1355,10 @@ export default function CbtTestEngine({
       onSubmit={() => setShowSubmitModal(true)}
       calculatorEnabled={calculatorEnabled}
       eyeCareWarm={eyeCareWarm}
+      onToggleEyeCare={() => setEyeCareWarm((prev) => !prev)}
       extraHeaderActions={extraHeaderActions}
       subHeader={subHeader}
+      footerBar={footerBar}
       paletteStats={stats}
       paletteItems={paletteItems}
       modals={modals}
@@ -1245,7 +1437,7 @@ export default function CbtTestEngine({
                   key={idx}
                   type="button"
                   onClick={() => selectOption(currentQuestion.id, idx)}
-                  className={`flex w-full items-start gap-3 rounded-md border p-3.5 text-left transition ${fontScale.option} ${
+                  className={`flex min-h-[48px] w-full items-start gap-3 rounded-md border p-3.5 text-left transition active:scale-[0.98] ${fontScale.option} ${
                     isSelected
                       ? 'border-[#FF6B00] bg-[#FFF3EB] text-[#0E1324]'
                       : eyeCareWarm
@@ -1267,63 +1459,6 @@ export default function CbtTestEngine({
               );
             })}
           </div>
-        </div>
-      </div>
-
-      {/* Bottom Controls */}
-      <div
-        className={`mt-6 flex flex-wrap items-center justify-between gap-3 border-t pt-4 ${subtleBorder}`}
-      >
-        <div className="flex flex-wrap items-center gap-2">
-          <button
-            type="button"
-            onClick={toggleMarkForReview}
-            className={`inline-flex items-center gap-1.5 rounded-md border px-3.5 py-2 text-xs font-semibold transition sm:text-sm ${
-              isCurrentMarked
-                ? 'border-purple-300 bg-purple-50 text-purple-700'
-                : controlBtn
-            }`}
-          >
-            <Flag className="h-4 w-4" />
-            <span>
-              {isCurrentMarked ? 'Unmark Review' : 'Mark for Review'}
-            </span>
-          </button>
-
-          <button
-            type="button"
-            onClick={clearResponse}
-            disabled={selectedOpt === undefined}
-            className={`inline-flex items-center gap-1.5 rounded-md border px-3.5 py-2 text-xs font-semibold transition disabled:opacity-40 sm:text-sm ${controlBtn}`}
-          >
-            <Eraser className="h-4 w-4" />
-            <span>Clear Response</span>
-          </button>
-        </div>
-
-        <div className="flex items-center gap-2">
-          <button
-            type="button"
-            onClick={() => goToQuestion(currentIndex - 1)}
-            disabled={currentIndex === 0}
-            className={`inline-flex items-center gap-1 rounded-md border px-3.5 py-2 text-xs font-semibold transition disabled:opacity-40 sm:text-sm ${controlBtn}`}
-          >
-            <ChevronLeft className="h-4 w-4" />
-            <span>Previous</span>
-          </button>
-
-          <button
-            type="button"
-            onClick={() =>
-              goToQuestion(
-                currentIndex + 1 < questions.length ? currentIndex + 1 : 0
-              )
-            }
-            className="inline-flex items-center gap-1 rounded-md bg-[#FF6B00] px-4 py-2 text-xs font-semibold text-white shadow-sm transition hover:bg-[#EA580C] sm:text-sm"
-          >
-            <span>Save &amp; Next</span>
-            <ChevronRight className="h-4 w-4" />
-          </button>
         </div>
       </div>
     </FullscreenExamShell>

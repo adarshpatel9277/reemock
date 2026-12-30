@@ -7,6 +7,8 @@ import {
   Bookmark,
   Check,
   CheckCircle2,
+  ChevronDown,
+  ChevronUp,
   Clock,
   Download,
   Flag,
@@ -50,6 +52,8 @@ export default function ResultSolutionsClient({
   siteName = 'ReeMock',
 }) {
   const [lang, setLang] = useState('en');
+  const [solutionFilter, setSolutionFilter] = useState('attempted'); // attempted | skipped | incorrect | all
+  const [expandedSolutions, setExpandedSolutions] = useState(() => new Set());
   const [bookmarkedSet, setBookmarkedSet] = useState(
     () => new Set(initialBookmarkedIds)
   );
@@ -69,6 +73,50 @@ export default function ResultSolutionsClient({
       setCachedSolutionQuestions(attempt.id, userId, questions);
     }
   }, [attempt?.id, userId, questions]);
+
+  const questionMeta = useMemo(() => {
+    const items = questions.map((q, idx) => {
+      const ans = answerMap[q.id];
+      const selected =
+        ans?.selected_option !== null && ans?.selected_option !== undefined
+          ? ans.selected_option
+          : null;
+      const isAttempted = selected !== null;
+      const isCorrect = isAttempted && selected === q.correct_option;
+      const isIncorrect = isAttempted && !isCorrect;
+      const isSkipped = !isAttempted;
+      return { q, idx, selected, isAttempted, isCorrect, isIncorrect, isSkipped };
+    });
+    return {
+      items,
+      attemptedCount: items.filter((i) => i.isAttempted).length,
+      skippedCount: items.filter((i) => i.isSkipped).length,
+      incorrectCount: items.filter((i) => i.isIncorrect).length,
+      allCount: items.length,
+    };
+  }, [questions, answerMap]);
+
+  const filteredQuestions = useMemo(() => {
+    if (solutionFilter === 'attempted') {
+      return questionMeta.items.filter((i) => i.isAttempted);
+    }
+    if (solutionFilter === 'skipped') {
+      return questionMeta.items.filter((i) => i.isSkipped);
+    }
+    if (solutionFilter === 'incorrect') {
+      return questionMeta.items.filter((i) => i.isIncorrect);
+    }
+    return questionMeta.items;
+  }, [questionMeta.items, solutionFilter]);
+
+  function toggleExplanation(questionId) {
+    setExpandedSolutions((prev) => {
+      const next = new Set(prev);
+      if (next.has(questionId)) next.delete(questionId);
+      else next.add(questionId);
+      return next;
+    });
+  }
 
   const sectionSummary = useMemo(() => {
     const grouped = {};
@@ -657,21 +705,51 @@ export default function ResultSolutionsClient({
 
       </div>
 
-      {/* Question-by-Question Review */}
+      {/* Question-by-Question Review with Clean Filter Tabs */}
       <div className="no-print space-y-4">
-        <h2 className="text-lg font-extrabold text-[#0E1324]">
-          Question-by-Question Review
-        </h2>
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <h2 className="text-lg font-extrabold text-[#0E1324]">
+            Solution Review
+          </h2>
 
-        {questions.map((q, idx) => {
-          const ans = answerMap[q.id];
-          const selected =
-            ans?.selected_option !== null && ans?.selected_option !== undefined
-              ? ans.selected_option
-              : null;
-          const isCorrect = selected !== null && selected === q.correct_option;
-          const isUnattempted = selected === null;
+          <div className="flex flex-wrap items-center gap-1.5 rounded-md border border-[#E2E8F0] bg-white p-1">
+            {[
+              { id: 'attempted', label: `Attempted (${questionMeta.attemptedCount})` },
+              { id: 'skipped', label: `Skipped (${questionMeta.skippedCount})` },
+              { id: 'incorrect', label: `Incorrect (${questionMeta.incorrectCount})` },
+              { id: 'all', label: `All (${questionMeta.allCount})` },
+            ].map((tab) => (
+              <button
+                key={tab.id}
+                type="button"
+                onClick={() => setSolutionFilter(tab.id)}
+                className={`rounded px-3 py-1.5 text-xs font-bold transition ${
+                  solutionFilter === tab.id
+                    ? 'bg-[#FF6B00] text-white'
+                    : 'text-slate-600 hover:bg-[#F8FAFC] hover:text-[#0E1324]'
+                }`}
+              >
+                {tab.label}
+              </button>
+            ))}
+          </div>
+        </div>
 
+        {filteredQuestions.length === 0 ? (
+          <div className="rounded-lg border border-dashed border-[#E2E8F0] bg-white p-8 text-center">
+            <p className="text-sm font-semibold text-[#0E1324]">
+              No questions in &ldquo;{solutionFilter}&rdquo;.
+            </p>
+            <button
+              type="button"
+              onClick={() => setSolutionFilter('all')}
+              className="mt-3 rounded-md bg-[#0E1324] px-4 py-1.5 text-xs font-bold text-white hover:bg-slate-800"
+            >
+              View All ({questionMeta.allCount})
+            </button>
+          </div>
+        ) : (
+        filteredQuestions.map(({ q, idx, selected, isCorrect, isSkipped: isUnattempted }) => {
           const questionText =
             lang === 'hi' && q.question_hi ? q.question_hi : q.question_en;
           const options =
@@ -684,6 +762,17 @@ export default function ResultSolutionsClient({
             lang === 'hi' && q.explanation_hi
               ? q.explanation_hi
               : q.explanation_en;
+          const hasExtras = Boolean(
+            explanation ||
+              q.shortcut_en ||
+              q.shortcut_hi ||
+              q.formula ||
+              q.common_mistake_en ||
+              q.common_mistake_hi ||
+              q.estimated_seconds ||
+              q.video_solution_url
+          );
+          const isExpanded = expandedSolutions.has(q.id);
           const isBookmarked = bookmarkedSet.has(q.id);
 
           return (
@@ -802,77 +891,104 @@ export default function ResultSolutionsClient({
                 })}
               </div>
 
-              {explanation && (
-                <div className="mt-4 rounded-md border border-blue-100 bg-[#F3F8FF] p-3 text-xs leading-relaxed text-slate-700">
-                  <span className="font-bold text-[#0E1324]">
-                    Explanation:{' '}
-                  </span>
-                  {explanation}
+              {hasExtras && (
+                <div className="mt-4">
+                  <button
+                    type="button"
+                    onClick={() => toggleExplanation(q.id)}
+                    aria-expanded={isExpanded}
+                    className="inline-flex items-center gap-1.5 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] px-3 py-1.5 text-xs font-bold text-[#0E1324] transition hover:border-[#FF6B00] hover:text-[#FF6B00]"
+                  >
+                    {isExpanded ? (
+                      <>
+                        <ChevronUp className="h-3.5 w-3.5" />
+                        <span>Hide Explanation</span>
+                      </>
+                    ) : (
+                      <>
+                        <ChevronDown className="h-3.5 w-3.5" />
+                        <span>Show Explanation</span>
+                      </>
+                    )}
+                  </button>
+
+                  {isExpanded && (
+                    <div className="mt-3 space-y-3">
+                      {explanation && (
+                        <div className="rounded-md border border-blue-100 bg-[#F3F8FF] p-3 text-xs leading-relaxed text-slate-700">
+                          <span className="font-bold text-[#0E1324]">
+                            Explanation:{' '}
+                          </span>
+                          {explanation}
+                        </div>
+                      )}
+
+                      {(q.shortcut_en ||
+                        q.shortcut_hi ||
+                        q.formula ||
+                        q.common_mistake_en ||
+                        q.common_mistake_hi ||
+                        q.estimated_seconds) && (
+                        <div className="grid gap-2.5 sm:grid-cols-2">
+                          {(q.shortcut_en || q.shortcut_hi) && (
+                            <div className="rounded-md border border-orange-200 bg-[#FFF7ED] p-3 text-xs text-[#0E1324]">
+                              <p className="font-extrabold text-[#FF6B00]">
+                                Shortcut / Exam Trick
+                              </p>
+                              <p className="mt-1 leading-relaxed text-slate-700">
+                                {lang === 'hi' && q.shortcut_hi
+                                  ? q.shortcut_hi
+                                  : q.shortcut_en || q.shortcut_hi}
+                              </p>
+                            </div>
+                          )}
+
+                          {q.formula && (
+                            <div className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-xs text-[#0E1324]">
+                              <p className="font-extrabold text-[#0E1324]">
+                                Key Formula
+                              </p>
+                              <p className="mt-1 font-mono text-[11px] text-slate-700">
+                                {q.formula}
+                              </p>
+                            </div>
+                          )}
+
+                          {(q.common_mistake_en || q.common_mistake_hi) && (
+                            <div className="rounded-md border border-rose-200 bg-rose-50/70 p-3 text-xs text-rose-900">
+                              <p className="font-extrabold text-rose-700">
+                                Common Mistake Alert
+                              </p>
+                              <p className="mt-1 leading-relaxed">
+                                {lang === 'hi' && q.common_mistake_hi
+                                  ? q.common_mistake_hi
+                                  : q.common_mistake_en || q.common_mistake_hi}
+                              </p>
+                            </div>
+                          )}
+
+                          {q.estimated_seconds && (
+                            <div className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-xs text-slate-600">
+                              <p className="font-extrabold text-[#0E1324]">
+                                Benchmark Solving Time
+                              </p>
+                              <p className="mt-1 font-bold text-[#FF6B00]">
+                                ~{q.estimated_seconds} seconds recommended
+                              </p>
+                            </div>
+                          )}
+                        </div>
+                      )}
+
+                      <VideoSolutionToggle url={q.video_solution_url} />
+                    </div>
+                  )}
                 </div>
               )}
-
-              {/* #18 Pro Solution Enhancements */}
-              {(q.shortcut_en ||
-                q.shortcut_hi ||
-                q.formula ||
-                q.common_mistake_en ||
-                q.common_mistake_hi ||
-                q.estimated_seconds) && (
-                <div className="mt-3 grid gap-2.5 sm:grid-cols-2">
-                  {(q.shortcut_en || q.shortcut_hi) && (
-                    <div className="rounded-md border border-orange-200 bg-[#FFF7ED] p-3 text-xs text-[#0E1324]">
-                      <p className="font-extrabold text-[#FF6B00]">
-                        Shortcut / Exam Trick
-                      </p>
-                      <p className="mt-1 leading-relaxed text-slate-700">
-                        {lang === 'hi' && q.shortcut_hi
-                          ? q.shortcut_hi
-                          : q.shortcut_en || q.shortcut_hi}
-                      </p>
-                    </div>
-                  )}
-
-                  {q.formula && (
-                    <div className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-xs text-[#0E1324]">
-                      <p className="font-extrabold text-[#0E1324]">
-                        Key Formula
-                      </p>
-                      <p className="mt-1 font-mono text-[11px] text-slate-700">
-                        {q.formula}
-                      </p>
-                    </div>
-                  )}
-
-                  {(q.common_mistake_en || q.common_mistake_hi) && (
-                    <div className="rounded-md border border-rose-200 bg-rose-50/70 p-3 text-xs text-rose-900">
-                      <p className="font-extrabold text-rose-700">
-                        Common Mistake Alert
-                      </p>
-                      <p className="mt-1 leading-relaxed">
-                        {lang === 'hi' && q.common_mistake_hi
-                          ? q.common_mistake_hi
-                          : q.common_mistake_en || q.common_mistake_hi}
-                      </p>
-                    </div>
-                  )}
-
-                  {q.estimated_seconds && (
-                    <div className="rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-3 text-xs text-slate-600">
-                      <p className="font-extrabold text-[#0E1324]">
-                        Benchmark Solving Time
-                      </p>
-                      <p className="mt-1 font-bold text-[#FF6B00]">
-                        ~{q.estimated_seconds} seconds recommended
-                      </p>
-                    </div>
-                  )}
-                </div>
-              )}
-
-              <VideoSolutionToggle url={q.video_solution_url} />
             </div>
           );
-        })}
+        })
+        )}
       </div>
 
       {reportToast && (
