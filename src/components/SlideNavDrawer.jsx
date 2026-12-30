@@ -33,6 +33,7 @@ export default function SlideNavDrawer({
   isOpen,
   onClose,
   isLoggedIn = false,
+  authLoading = false,
   role = null,
   userName = '',
   avatarUrl = '',
@@ -267,8 +268,16 @@ export default function SlideNavDrawer({
           </div>
         </nav>
 
-        {/* Footer: Hold-to-Log-Out when logged in, Sign In / Get Started when logged out */}
-        {isLoggedIn ? (
+        {/* Footer: Skeleton while resolving auth, Hold-to-Log-Out when logged in, Sign In / Get Started when logged out */}
+        {authLoading ? (
+          <div
+            aria-hidden="true"
+            className="grid shrink-0 grid-cols-2 gap-2.5 border-t border-[#E2E8F0] bg-[#F8FAFC] p-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))] lg:p-4"
+          >
+            <div className="h-9 animate-pulse rounded-md bg-gray-200/80" />
+            <div className="h-9 animate-pulse rounded-md bg-gray-200/80" />
+          </div>
+        ) : isLoggedIn ? (
           <div className="mt-auto shrink-0 border-t border-[#E2E8F0] bg-[#F8FAFC] p-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))]">
             <HoldToSignOutButton
               className="w-full"

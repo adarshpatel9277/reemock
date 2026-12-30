@@ -34,6 +34,7 @@ export default function NavbarClient({
   const [mobileOpen, setMobileOpen] = useState(false);
   const [prevPath, setPrevPath] = useState(pathname);
 
+  const authLoading = useClientAuth && auth.loading;
   const isLoggedIn = useClientAuth ? Boolean(auth.user) : isLoggedInProp;
   const role = useClientAuth ? auth.role : roleProp;
   const streakDays = useClientAuth
@@ -121,7 +122,12 @@ export default function NavbarClient({
           </nav>
 
           <div className="flex items-center gap-2.5">
-            {isLoggedIn ? (
+            {authLoading ? (
+              <div className="flex items-center gap-2" aria-hidden="true">
+                <div className="h-8 w-[84px] animate-pulse rounded-md bg-gray-200/80" />
+                <div className="h-8 w-[108px] animate-pulse rounded-md bg-gray-200/80" />
+              </div>
+            ) : isLoggedIn ? (
               <div className="flex items-center gap-2.5">
                 {isStaff && (
                   <Link
@@ -176,7 +182,12 @@ export default function NavbarClient({
           </div>
 
           <div className="flex shrink-0 items-center gap-2">
-            {isLoggedIn ? (
+            {authLoading ? (
+              <div
+                aria-hidden="true"
+                className="h-8 w-[64px] shrink-0 animate-pulse rounded-md bg-gray-200/80"
+              />
+            ) : isLoggedIn ? (
               <StreakCapsule
                 compact
                 initialStreak={streakDays}
@@ -208,6 +219,7 @@ export default function NavbarClient({
         isOpen={mobileOpen}
         onClose={() => setMobileOpen(false)}
         isLoggedIn={isLoggedIn}
+        authLoading={authLoading}
         role={role}
         userName={userName}
         avatarUrl={avatarUrl}

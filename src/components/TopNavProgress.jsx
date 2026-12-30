@@ -48,19 +48,19 @@ function TopNavProgressInner() {
       if (!bar) return;
 
       bar.style.transition = 'none';
-      bar.style.width = '14%';
+      bar.style.width = '20%';
       bar.style.opacity = '1';
       void bar.offsetWidth;
 
       bar.style.transition =
         'width 650ms cubic-bezier(0.22, 1, 0.36, 1), opacity 150ms ease';
-      bar.style.width = '68%';
+      bar.style.width = '72%';
 
       timersRef.current.push(
         setTimeout(() => {
           if (activeRef.current && barRef.current) {
             barRef.current.style.transition = 'width 1400ms ease-out';
-            barRef.current.style.width = '88%';
+            barRef.current.style.width = '85%';
           }
         }, 680)
       );

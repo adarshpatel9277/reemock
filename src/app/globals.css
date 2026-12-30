@@ -38,6 +38,20 @@ body::-webkit-scrollbar {
   scrollbar-width: none;
 }
 
+@layer base {
+  a[href]:not([aria-disabled="true"]),
+  button:not(:disabled) {
+    cursor: pointer;
+    transition: transform 150ms ease, opacity 150ms ease, border-color 150ms ease, background-color 150ms ease, color 150ms ease;
+  }
+
+  a[href]:not([aria-disabled="true"]):active,
+  button:not(:disabled):active {
+    transform: scale(0.98);
+    opacity: 0.85;
+  }
+}
+
 @keyframes authIllustrationEnter {
   0% {
     opacity: 0;
@@ -211,6 +225,12 @@ body::-webkit-scrollbar {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  a[href]:not([aria-disabled="true"]):active,
+  button:not(:disabled):active {
+    transform: none;
+    opacity: 1;
+  }
+
   .animate-explorer-in,
   .animate-explorer-out,
   .animate-streak-join,

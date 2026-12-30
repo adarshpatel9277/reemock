@@ -56,25 +56,26 @@ export default function AccessProvider({
 
   const checkAndNavigate = useCallback(
     ({ requiredPassKey = null, targetTitle = '', href }) => {
-      if (!href) return;
+      if (!href) return 'blocked';
       // Avoid falsely blocking while initial access state is still loading; server gates backstop every test route.
       if (loading && !accessState) {
         router.push(href);
-        return;
+        return 'navigated';
       }
 
       if (!accessState?.authenticated) {
         router.push(`/login?next=${encodeURIComponent(href)}`);
-        return;
+        return 'navigated';
       }
 
       const decision = canAccessTargetOrAny(accessState, requiredPassKey);
       if (decision.allowed) {
         router.push(href);
-        return;
+        return 'navigated';
       }
 
       openPaywall({ requiredPassKey, targetTitle });
+      return 'paywall';
     },
     [accessState, loading, openPaywall, router]
   );
